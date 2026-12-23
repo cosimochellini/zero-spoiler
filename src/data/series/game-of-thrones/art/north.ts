@@ -270,23 +270,17 @@ const SUNBURST: Stroke[] = [
  * accent is the ropes. Every stage of Roose's drawing keeps it.
  */
 const FLAYED_MAN: Stroke[] = [
+  { d: 'M46 45 L17 23 L29 12 L53 38 M114 45 L143 23 L131 12 L107 38' },
+  { d: 'M41 121 L15 145 L26 154 L51 133 M119 121 L145 145 L134 154 L109 133' },
   {
-    d: 'M43 36.3 L31.8 20.3 L38.4 15.7 L49.6 31.7 M120.1 131.7 L132.8 149.7 L126.2 154.3 L113.5 136.3',
-    role: 'ambient',
+    d: 'M80 66 L50 34 L41 42 L61 72 L64 87 L43 121 L51 132 L76 102 H84 L109 132 L117 121 L96 87 L99 72 L119 42 L110 34 Z',
   },
+  { d: circle(80, 114, 12) },
+  { d: 'M68 79 H92 M68 88 H92 M68 96 L58 113 M92 96 L102 113', role: 'soft' },
   {
-    d: 'M117 36.3 L128.2 20.3 L121.6 15.7 L110.4 31.7 M39.9 131.7 L27.2 149.7 L33.8 154.3 L46.5 136.3',
-    role: 'ambient',
-  },
-  {
-    d: 'M80 72 L58 44 L54 36 L49 38 L52 46 L66 70 L69 80 L64 94 L48 120 L43 127 L47 131 L52 124 L70 98 H90 L108 124 L113 131 L117 127 L112 120 L96 94 L91 80 L94 70 L108 46 L111 38 L106 36 L102 44 Z',
-  },
-  { d: circle(80, 108, 9) },
-  {
-    d: 'M40.2 32.3 L46.8 27.7 M37.4 28.3 L44 23.7 M119.8 32.3 L113.2 27.7 M122.6 28.3 L116 23.7 M37 135.7 L43.6 140.3 M34.2 139.7 L40.8 144.3 M123 135.7 L116.4 140.3 M125.8 139.7 L119.2 144.3',
+    d: 'M30 33 L41 22 M37 39 L48 28 M130 33 L119 22 M123 39 L112 28 M28 135 L37 145 M35 128 L44 138 M132 135 L123 145 M125 128 L116 138',
     role: 'accent',
   },
-  { d: 'M74 80 H86 M74 86 H86', role: 'soft' },
 ]
 /**
  * Roose Bolton: the flayed man on the X-cross of the Bolton banner, for
@@ -295,7 +289,7 @@ const FLAYED_MAN: Stroke[] = [
  */
 const X_CROSS: Stroke[] = [
   ...FLAYED_MAN,
-  { d: 'M86 92 l4 -3 M86 78 l4 -3', role: 'ambient' },
+  { d: 'M77 95 l11 -5 M72 86 l11 -5', role: 'ambient' },
   shadow(80, 160, 48),
 ]
 
@@ -474,10 +468,17 @@ const LIZARD_LION: Stroke[] = [
 
 /** The chopping block the knife stands in, its top in 3/4 with a ring. */
 const KNIFE_BLOCK: Stroke[] = [
-  { d: ellipse(80, 124, 38, 10) },
-  { d: 'M42 124 V144 Q80 160 118 144 V124' },
-  { d: ellipse(80, 124, 24, 6), role: 'soft' },
-  { d: 'M104 138 l6 -3 M106 148 l6 -3 M96 146 l5 -3', role: 'ambient' },
+  { d: 'M66 96 C-8 101 4 131 80 131 C152 131 168 103 94 96' },
+  { d: 'M16 113 L13 141 Q73 169 147 141 L144 113' },
+  {
+    d: 'M60 104 Q17 111 53 119 Q108 132 127 112 Q125 106 86 104',
+    role: 'soft',
+  },
+  {
+    d: 'M31 126 L28 147 M56 132 L60 146 M98 132 L101 151 M130 125 L132 143',
+    role: 'soft',
+  },
+  { d: 'M109 140 l13 -7 M110 147 l14 -7', role: 'ambient' },
 ]
 
 /**
@@ -485,18 +486,13 @@ const KNIFE_BLOCK: Stroke[] = [
  * accent, a plain guard and a riveted grip hatched on its far side.
  */
 const FLAYING_KNIFE: Stroke[] = [
-  { d: 'M72 126 L70 76 Q92 84 92 126' },
-  { d: 'M70 76 Q86 92 86 126', role: 'accent' },
-  { d: 'M64 72 H88 V77 H64 Z' },
-  { d: 'M70 72 V42 Q76 36 82 42 V72' },
-  {
-    d: dots([
-      [76, 50],
-      [76, 62],
-    ]),
-    role: 'soft',
-  },
-  { d: 'M78 46 l3 -2 M78 56 l3 -2 M78 66 l3 -2', role: 'ambient' },
+  { d: 'M66 70 Q74 94 55 113 Q101 126 109 69 Z' },
+  { d: 'M55 113 Q89 109 94 70', role: 'accent' },
+  { d: 'M59 70 L60 61 H113 L114 70 Z' },
+  { d: 'M71 61 L62 24 Q67 10 87 15 L98 61' },
+  { d: circle(77, 28, 4) },
+  { d: circle(83, 48, 4) },
+  { d: 'M87 36 l5 -3 M91 46 l4 -3 M91 55 l5 -3', role: 'ambient' },
 ]
 
 /**
@@ -729,24 +725,23 @@ const ROOT_SEAT: Stroke[] = [
  * show's alone.
  */
 const CRYSTAL_FALX: Stroke[] = [
-  { d: 'M80 12 L86 19 L80 26 L74 19 Z' },
-  { d: 'M76 26 V54 M84 26 V54' },
-  { d: 'M76 31 l8 5 M76 39 l8 5 M76 47 l8 5', role: 'soft' },
-  { d: 'M62 60 L70 54 H92 L100 60 L92 64 H70 Z' },
-  { d: 'M72 64 L66 86 L67 108 L74 128 L88 144 L108 154' },
-  { d: 'M90 64 Q90 110 108 154', role: 'accent' },
-  { d: 'M81 64 L78 86 L80 110 L88 130 L104 150', role: 'soft' },
+  { d: 'M57 9 L70 21 L57 32 L44 21 Z M57 9 V32' },
+  { d: 'M49 28 L52 59 H66 L65 26' },
+  { d: 'M50 35 L65 43 M51 44 L66 52 M52 52 L63 58', role: 'soft' },
+  { d: 'M21 57 L51 54 L70 50 L98 55 L81 66 L47 74 Z' },
+  { d: 'M47 74 L24 91 L31 121 L58 146 L127 156' },
+  { d: 'M81 66 C73 103 97 138 127 156', role: 'accent' },
+  { d: 'M65 70 L58 98 L66 120 L90 141 L127 156' },
   {
-    d: 'M66 86 L78 86 M67 108 L80 110 M74 128 L88 130 M72 64 L78 86 M90 84 L78 86',
+    d: 'M24 91 L58 98 L47 74 M58 98 L83 89 M31 121 L66 120 L91 113 M58 146 L66 120 M90 141 L103 134',
     role: 'soft',
   },
-  { d: 'M68 96 l-6 4 M70 116 l-6 4 M78 136 l-6 4', role: 'ambient' },
-  { d: 'M10 150 Q48 142 84 148 Q122 154 150 144', role: 'ambient' },
+  { d: 'M40 106 l13 -5 M43 115 l12 -6 M68 135 l8 -4', role: 'ambient' },
   {
-    d: 'M96 152 l-8 -8 M118 152 l8 -10 M124 156 l10 -2 M92 156 l-12 0',
-    role: 'soft',
+    d: 'M9 150 Q32 144 62 151 M115 156 l-5 8 M132 151 l9 -9 M134 158 l17 -3',
+    role: 'ambient',
   },
-  shadow(98, 162, 40),
+  shadow(80, 169, 46),
 ]
 
 /**
@@ -1217,7 +1212,7 @@ export const northRedrawn: Redrawings = {
       value: [
         ...moved(
           FLAYED_MAN,
-          'translate(0 152) scale(1 0.42) translate(0 -152)',
+          'translate(80 110) rotate(-12) scale(0.94 0.54) translate(-80 -85)',
         ),
         { d: 'M10 156 H150', role: 'ambient', dashed: true },
       ],
@@ -1354,7 +1349,10 @@ export const northRedrawn: Redrawings = {
       chapter: 344,
       source: 'episode',
       value: [
-        ...moved(FLAYING_KNIFE, 'translate(0 66) rotate(90 80 80)'),
+        ...moved(
+          FLAYING_KNIFE,
+          'translate(80 110) rotate(68) translate(-84 -68)',
+        ),
         { d: 'M8 158 H152', role: 'ambient', dashed: true },
       ],
     },

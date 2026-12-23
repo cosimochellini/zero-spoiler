@@ -2166,8 +2166,8 @@ export const wholeCake: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Cavalca una bestia simile a un coccodrillo alla testa di una banda di pirati che, su un’isola strana, dà la caccia a una ragazza e a un samurai. I suoi uomini lo chiamano Sheepshead-sama, e con chiunque sembri sospetto la sua regola è semplice: ucciderlo. Quando combatte le sue mani diventano corna ricurve di montone, e carica con quelle come con la spada che porta sulla schiena.',
-        en: 'He rides a crocodile-like mount at the head of a band of pirates hunting a girl and a samurai across a strange island. His men call him Sheepshead-sama, and his rule for anyone who looks suspicious is a simple one: kill them. When he fights, his hands turn into a ram’s curled horns, and he charges with them as readily as with the sword on his back.',
+        it: 'Cavalca una bestia simile a un coccodrillo alla testa di una banda di pirati che, su un’isola strana, dà la caccia a un samurai. I suoi uomini lo chiamano Sheepshead-sama, ed è sempre pronto a uccidere chi ha davanti. Quando combatte le sue mani diventano corna ricurve di montone, e sulla schiena porta una spada.',
+        en: 'He rides a crocodile-like mount at the head of a band of pirates hunting a samurai across a strange island. His men call him Sheepshead-sama, and he is quick to kill whoever stands in his way. When he fights, his hands turn into a ram’s curled horns, and he carries a sword on his back.',
       },
       status: [{ episode: 739, value: 'unknown' }],
       affiliation: [

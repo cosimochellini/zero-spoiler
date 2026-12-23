@@ -1973,10 +1973,11 @@ export const season2: ThronesSaga = {
         // again; in "The Door" (episode 55) he sits at Jon's war council and
         // rides out with Jon to raise the North (Game of Thrones Wiki, Davos
         // Seaworth and "The Door"). The books keep him on Stannis's errand
-        // in White Harbor; chapter 344 orders it.
+        // in White Harbor. Jon VII (307), which the episode page lists for
+        // the northern houses of the war council, orders it (#1973).
         {
           episode: 55,
-          chapter: 344,
+          chapter: 307,
           source: 'episode',
           value: {
             it: 'Cavaliere al servizio di Jon Snow',
@@ -3587,9 +3588,11 @@ export const season2: ThronesSaga = {
             en: 'Brother of the Night’s Watch, in command of Castle Black',
           },
         },
+        // Jon VII (307), which "The Door" lists for the war council, orders
+        // it (#1973).
         {
           episode: 55,
-          chapter: 344,
+          chapter: 307,
           source: 'episode',
           value: {
             it: 'Lord Comandante facente funzione dei Guardiani della notte',

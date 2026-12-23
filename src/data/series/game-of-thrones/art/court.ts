@@ -666,24 +666,30 @@ const ANTLERED_HELM: Stroke[] = [
 
 /** A wedge of cheese in 3/4, its rind along the back, the top face given. */
 const CHEESE_WEDGE: Stroke[] = [
-  { d: 'M30 112 Q44 98 62 96 L84 120 Z', role: 'accent' },
-  { d: 'M30 112 V124 L84 134 V120' },
-  { d: 'M34 112 Q46 101 61 99', role: 'soft' },
+  { d: 'M24 79 Q36 55 65 51 L87 99 Z', role: 'accent' },
+  { d: 'M24 79 V105 L87 124 V99' },
+  { d: 'M32 81 Q41 63 67 56 M26 98 L87 116', role: 'soft' },
+  { d: circle(46, 94, 4), role: 'soft' },
+  { d: circle(68, 104, 3), role: 'soft' },
+  { d: 'M75 112 l8 -5 M77 105 l6 -4', role: 'ambient' },
 ]
 
 /** Two small round cakes, each a top and its side. */
 const LEMON_CAKES: Stroke[] = [
-  { d: `${ellipse(108, 112, 11, 4)} ${ellipse(120, 126, 11, 4)}` },
-  {
-    d: 'M97 112 V118 Q108 124 119 118 V112 M109 126 V132 Q120 138 131 132 V126',
-  },
-  { d: 'M114 120 l3 -2 M126 134 l3 -2', role: 'ambient' },
+  { d: ellipse(111, 67, 20, 9) },
+  { d: 'M91 67 V82 Q111 95 131 82 V67' },
+  { d: 'M96 65 Q109 57 124 66 M92 76 Q112 86 130 76', role: 'soft' },
+  { d: ellipse(117, 99, 21, 9) },
+  { d: 'M96 99 V111 Q119 124 138 110 V99' },
+  { d: 'M102 97 Q114 91 127 98 M99 106 Q118 116 136 105', role: 'soft' },
+  { d: 'M119 83 l7 -3 M127 114 l6 -4', role: 'ambient' },
 ]
 
 /** An oval platter seen from above, its rim showing at the front. */
 const PLATTER: Stroke[] = [
-  { d: ellipse(80, 122, 58, 18) },
-  { d: 'M22 122 V126 Q24 144 80 144 Q136 144 138 126 V122', role: 'soft' },
+  { d: 'M72 65 L91 65 M131 76 C174 92 141 134 81 134 C15 134 -12 97 24 83' },
+  { d: 'M12 104 Q15 141 80 143 Q144 143 148 101' },
+  { d: 'M31 112 Q47 127 77 128 M98 126 L113 122', role: 'soft' },
 ]
 
 /**
@@ -784,12 +790,15 @@ const ROSE_ROUNDEL: Stroke[] = [
  * hatched. The blade is the accent.
  */
 const SPEAR: Stroke[] = [
-  { d: 'M80 6 L87 42 Q87 56 82 62 H78 Q73 56 73 42 Z', role: 'accent' },
-  { d: 'M80 14 V58', role: 'soft' },
-  { d: 'M83 36 l3 -2 M83 50 l3 -2', role: 'ambient' },
-  { d: 'M78 62 L77 72 H83 L82 62 M77 72 L76 76 H84 L83 72' },
-  { d: 'M78 76 V146 Q80 149 82 146 V76' },
-  { d: 'M78 96 L82 93 M78 101 L82 98 M78 106 L82 103', role: 'soft' },
+  { d: 'M80 6 C77 29 44 58 76 75 H84 C116 58 83 29 80 6 Z', role: 'accent' },
+  { d: 'M80 15 L74 55 L80 72 L86 55 Z' },
+  { d: 'M65 54 L73 62 M95 54 L87 62', role: 'soft' },
+  { d: 'M87 46 l4 -3 M88 53 l7 -4 M87 64 l7 -5', role: 'ambient' },
+  { d: 'M74 75 H86 L88 86 H72 Z M75 86 V159 Q80 163 85 159 V86' },
+  {
+    d: 'M73 80 H87 M75 107 L85 101 M75 116 L85 110 M75 125 L85 119 M75 134 L85 128',
+    role: 'soft',
+  },
 ]
 
 /**
@@ -798,7 +807,10 @@ const SPEAR: Stroke[] = [
  * (episode 38) and in Tyrion X (chapter 214), the season and the book that
  * bring him to King's Landing.
  */
-const STANDING_SPEAR: Stroke[] = [...SPEAR, shadow(80, 152, 18)]
+const STANDING_SPEAR: Stroke[] = [
+  ...moved(SPEAR, 'rotate(21 80 83)'),
+  shadow(53, 166, 31),
+]
 
 /**
  * Ellaria Sand: the banner of House Martell on its pole, the sun pierced by
@@ -846,17 +858,19 @@ const HORN_OF_PLENTY: Stroke[] = [
 
 /** The High Sparrow's wooden bowl: its rim, body, foot and the soup. */
 const WOODEN_BOWL: Stroke[] = [
-  { d: ellipse(92, 108, 40, 10) },
-  { d: 'M52 108 Q54 142 92 144 Q130 142 132 108' },
-  { d: 'M80 143.6 L79 150 H105 L104 143.6' },
-  { d: 'M58 111 Q92 120 126 111', role: 'soft' },
+  { d: ellipse(94, 90, 54, 18) },
+  { d: 'M40 90 C44 152 134 162 148 90' },
+  { d: 'M78 138 L73 148 Q92 154 113 148 L109 139' },
+  { d: 'M48 99 Q92 76 140 99', role: 'soft' },
+  { d: 'M46 111 Q88 137 141 111', role: 'soft' },
+  { d: 'M105 132 l14 -7 M117 120 l13 -7', role: 'ambient' },
 ]
 
 /** The round loaf beside it, scored on top and hatched on its far side. */
 const ROUND_LOAF: Stroke[] = [
-  { d: 'M8 150 Q6 126 27 124 Q48 126 46 150 Z' },
-  { d: 'M16 136 l8 6 M26 131 l9 6 M36 132 l6 5', role: 'soft' },
-  { d: 'M40 146 l4 -3 M42 138 l3 -2', role: 'ambient' },
+  { d: 'M9 143 Q6 119 27 114 Q53 108 59 141 Q42 155 9 143 Z' },
+  { d: 'M16 126 L27 134 M25 119 L37 129 M38 118 L49 127', role: 'soft' },
+  { d: 'M42 142 l10 -6 M30 143 l6 -3', role: 'ambient' },
 ]
 
 /** The floor the bowl and the loaf stand on. */
@@ -877,15 +891,16 @@ const SPARROW_GROUND: Stroke = {
  * of the loaf is hatched; the accent is the ladle.
  */
 const SOUP_BOWL: Stroke[] = [
-  ...WOODEN_BOWL,
+  ...WOODEN_BOWL.slice(1, 3),
   {
-    d: 'M104 108 L134 54 Q138 48 143 52 Q143 56 139 57 L110 109',
-    role: 'accent',
+    d: 'M40 90 C40 73 83 70 107 73 M119 74 C177 84 140 110 94 108 Q44 108 40 90',
   },
-  { d: 'M122 122 l6 -3 M118 132 l6 -3 M110 140 l5 -3', role: 'ambient' },
+  { d: 'M48 99 Q77 88 95 90 M111 91 Q133 94 140 99', role: 'soft' },
+  { d: 'M94 97 L132 25 Q144 14 146 30 L106 99 Q99 95 94 97 Z', role: 'accent' },
+  ...WOODEN_BOWL.slice(4),
   ...ROUND_LOAF,
   SPARROW_GROUND,
-  shadow(92, 156, 44),
+  shadow(92, 160, 52),
 ]
 
 /**
@@ -1608,14 +1623,17 @@ export const courtRedrawn: Redrawings = {
       chapter: 344,
       source: 'episode',
       value: [
-        ...PLATTER,
-        ...EMPTY_SETTING_NECKLACE,
-        shadow(80, 152, 56),
         ...moved(
-          softened(CHEESE_WEDGE),
-          'translate(-12 62) rotate(-16 57 115)',
+          [
+            { d: ellipse(80, 98, 68, 36) },
+            ...PLATTER.slice(1),
+            ...EMPTY_SETTING_NECKLACE,
+          ],
+          'translate(0 -50) scale(1 0.9)',
         ),
-        ...moved(LEMON_CAKES, 'translate(10 50)'),
+        shadow(80, 152, 56),
+        ...moved(softened(CHEESE_WEDGE), 'translate(1 68) scale(0.69)'),
+        ...moved(LEMON_CAKES, 'translate(25 70) scale(0.71)'),
       ],
     },
   ],
@@ -1626,7 +1644,13 @@ export const courtRedrawn: Redrawings = {
     {
       episode: 38,
       chapter: 214,
-      value: [...moved(SPEAR, 'translate(0 62) rotate(-90 80 80)'), GROUND],
+      value: [
+        ...moved(
+          SPEAR,
+          'translate(80 122) rotate(-74) scale(0.92) translate(-80 -84)',
+        ),
+        GROUND,
+      ],
     },
   ],
   'gyles-rosby': [
@@ -1688,9 +1712,12 @@ export const courtRedrawn: Redrawings = {
       chapter: 344,
       source: 'episode',
       value: [
-        ...moved(WOODEN_BOWL, 'translate(0 -12) rotate(80 92 126)'),
+        ...moved(
+          WOODEN_BOWL,
+          'translate(100 98) rotate(78) scale(0.86) translate(-94 -112)',
+        ),
         {
-          d: 'M114 152 Q126 158 142 156 Q152 153 146 150',
+          d: 'M113 144 Q133 132 151 146 Q146 154 115 151',
           role: 'ambient',
           dashed: true,
         },

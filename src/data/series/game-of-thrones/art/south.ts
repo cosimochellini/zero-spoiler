@@ -168,7 +168,7 @@ const RIBBON: Stroke[] = [
 
 /** The dome of Tommen Baratheon's applecake. */
 const APPLECAKE_TOP: Stroke = {
-  d: 'M32 124 Q28 92 64 88 Q100 92 98 126 Q64 136 32 124',
+  d: 'M23 119 Q16 61 63 58 Q105 58 100 120 Q63 137 23 119',
 }
 
 /**
@@ -178,22 +178,24 @@ const APPLECAKE_TOP: Stroke = {
  * drawing in both media (#1051). The accent is the glaze.
  */
 const APPLECAKE: Stroke[] = [
-  { d: ellipse(80, 126, 60, 15) },
-  { d: 'M20 128 Q26 144 80 146 Q134 144 140 128' },
+  { d: 'M23 108 Q-10 120 31 135 Q85 152 139 133 Q163 122 139 112' },
+  { d: 'M12 124 Q22 155 79 154 Q138 154 149 124' },
   APPLECAKE_TOP,
   {
-    d: 'M33 106 q5 10 11 2 q6 14 12 2 q6 12 12 0 q6 10 12 0 q6 8 16 -4',
+    d: 'M23 90 Q31 105 39 97 C46 121 56 98 61 104 Q73 119 80 99 Q94 110 99 89',
     role: 'accent',
   },
-  { d: 'M50 98 Q60 90 72 96', role: 'soft' },
-  { d: 'M106 120 Q100 98 118 98 Q136 98 130 120 Q118 128 106 120' },
+  { d: 'M38 81 Q59 58 82 77 M38 109 L40 123 M90 110 L89 123', role: 'soft' },
   {
-    d: 'M118 98 Q118 92 122 88 M122 92 Q130 88 134 92 Q128 98 122 94',
+    d: 'M109 116 C94 93 105 77 124 86 C153 72 153 113 133 123 Q117 128 109 116 Z',
+  },
+  {
+    d: 'M124 86 Q119 73 127 61 M124 75 Q136 57 147 68 Q139 79 124 75',
     role: 'soft',
   },
-  { d: 'M84 118 l7 -4 M122 112 l5 -3', role: 'ambient' },
-  { d: 'M30 132 Q80 146 130 132', role: 'soft' },
-  shadow(80, 151, 54),
+  { d: 'M129 114 l10 -7 M134 100 l7 -5 M80 88 l10 -6', role: 'ambient' },
+  { d: 'M31 132 Q84 146 136 129', role: 'soft' },
+  shadow(80, 164, 58),
 ]
 
 /**
@@ -202,13 +204,15 @@ const APPLECAKE: Stroke[] = [
  * it.
  */
 const HORN: Stroke[] = [
-  { d: ellipse(102, 46, 25, 7) },
-  { d: ellipse(102, 46, 21, 5), role: 'soft' },
-  { d: 'M77 46 Q76 92 30 112 Q24 116 28 120 Q110 128 127 46' },
-  { d: 'M78 60 Q102 70 125 60', role: 'accent' },
-  { d: 'M71 82 Q90 96 113 84 M58 96 Q72 112 94 102', role: 'soft' },
-  { d: 'M42 106 Q48 114 56 114', role: 'soft' },
-  { d: 'M108 76 l7 -3 M106 88 l6 -3 M96 100 l6 -3', role: 'ambient' },
+  { d: ellipse(101, 38, 34, 13) },
+  { d: ellipse(101, 38, 27, 7), role: 'soft' },
+  { d: 'M67 38 C72 96 29 122 13 107 Q8 122 29 127 Q120 135 135 38' },
+  { d: 'M68 52 Q99 75 133 52 L131 63 Q98 85 67 63 Z', role: 'accent' },
+  {
+    d: 'M63 81 Q83 102 118 92 M52 99 Q66 117 94 114 M34 111 Q39 125 52 126',
+    role: 'soft',
+  },
+  { d: 'M107 81 l16 -9 M103 89 l15 -8 M89 107 l15 -9', role: 'ambient' },
 ]
 
 /**
@@ -217,7 +221,10 @@ const HORN: Stroke[] = [
  */
 const STANDING_HORN: Stroke[] = [
   ...HORN,
-  { d: 'M62 118 L54 150 M100 112 L110 150 M46 150 H118', role: 'soft' },
+  {
+    d: 'M62 125 L46 150 H125 L99 109 M67 122 L64 141 H107 L93 113',
+    role: 'soft',
+  },
   shadow(82, 154, 40),
 ]
 
@@ -306,17 +313,18 @@ const GLOVE_DAGGER: Stroke[] = [
  */
 const FOLDED_CLOAK: Stroke[] = [
   {
-    d: 'M68 42 Q42 46 34 72 Q26 110 22 146 Q60 158 104 150 Q122 158 142 148 Q124 138 116 118 Q108 76 90 42',
+    d: 'M64 46 Q32 42 27 81 Q36 109 10 140 Q29 157 55 146 Q87 163 112 146 Q135 151 151 133 Q122 118 119 83 Q116 43 94 46',
   },
-  { d: `${circle(79, 40, 9)} ${circle(79, 40, 4)}`, role: 'accent' },
+  { d: `${circle(79, 50, 14)} ${circle(79, 50, 7)}`, role: 'accent' },
+  { d: 'M35 58 Q42 80 71 59 M88 59 Q109 83 114 63' },
+  { d: 'M28 75 Q49 97 70 68 M90 67 Q107 96 119 82', role: 'soft' },
   {
-    d: 'M70 50 Q52 88 48 148 M78 50 Q72 100 76 152 M86 50 Q92 96 102 148',
+    d: 'M43 90 Q42 124 25 139 M67 80 Q50 118 55 146 M79 65 Q92 109 79 149 M96 90 Q110 123 112 146',
     role: 'soft',
   },
-  { d: 'M104 150 Q112 138 112 124', role: 'soft' },
-  { d: 'M60 30 H98', role: 'ambient' },
-  { d: 'M104 92 l7 -3 M108 106 l7 -3 M112 120 l7 -3', role: 'ambient' },
-  shadow(82, 158, 56),
+  { d: 'M40 35 H119 M54 35 L63 47 M102 35 L95 46' },
+  { d: 'M108 102 l9 -5 M113 113 l7 -4 M118 125 l9 -5', role: 'ambient' },
+  shadow(80, 161, 58),
 ]
 
 /**
@@ -383,13 +391,13 @@ const DOLL: Stroke[] = [
  * and a bare blade.
  */
 const SWORD_BELOW_POMMEL: Stroke[] = [
-  { d: 'M76 27 H84 V48 H76 Z' },
-  { d: 'M76 33 L84 37 M76 40 L84 44', role: 'accent' },
-  { d: 'M60 48 H100 V54 H60 Z' },
-  { d: 'M72 54 V136 L80 150 L88 136 V54' },
-  { d: 'M80 56 V146', role: 'soft' },
+  { d: 'M73 27 H87 L86 53 H74 Z' },
+  { d: 'M74 30 L86 37 L74 44 L86 51 M74 38 L86 45', role: 'accent' },
+  { d: 'M43 46 L64 53 H96 L117 46 L114 57 L93 63 H67 L46 57 Z' },
+  { d: 'M67 63 L71 128 L80 150 L89 128 L93 63' },
+  { d: 'M80 63 L76 77 L80 136 L84 77 Z', role: 'soft' },
   {
-    d: 'M83 64 l4 -3 M83 78 l4 -3 M83 92 l4 -3 M83 106 l4 -3 M83 120 l4 -3',
+    d: 'M85 84 l6 -5 M85 96 l5 -4 M85 108 l5 -4 M84 121 l5 -4',
     role: 'ambient',
   },
 ]
@@ -397,16 +405,19 @@ const SWORD_BELOW_POMMEL: Stroke[] = [
 /**
  * A longsword, the wrapped grip, a plain guard and a bare blade.
  */
-const LONGSWORD: Stroke[] = [{ d: circle(80, 22, 5) }, ...SWORD_BELOW_POMMEL]
+const LONGSWORD: Stroke[] = [{ d: circle(80, 20, 7) }, ...SWORD_BELOW_POMMEL]
 
 /** Bronn's planted sword's ground and shadow, the same in every stage. */
 const SWORD_GROUND: Stroke[] = [
-  { d: 'M64 150 H96 M70 150 l-6 4 M90 150 l7 3', role: 'soft' },
+  {
+    d: 'M25 151 H135 M76 150 L57 140 L51 146 M84 150 L99 142 L112 146',
+    role: 'soft',
+  },
   shadow(84, 158, 34),
 ]
 
 /** The slant Bronn's sword stands at, pivoted on its point. */
-const PLANTED = 'rotate(18 80 150)'
+const PLANTED = 'rotate(24 80 150)'
 
 /**
  * Bronn: a bare longsword planted point down in the ground at a slant, for
@@ -421,10 +432,11 @@ const PLANTED_SWORD: Stroke[] = [...moved(LONGSWORD, PLANTED), ...SWORD_GROUND]
  * Barristan Selmy's sword in its scabbard and his broken blade share it.
  */
 const WHITE_HILT: Stroke[] = [
-  { d: circle(80, 26, 6) },
-  { d: 'M76 32 H84 V54 H76 Z' },
-  { d: 'M76 38 L84 42 M76 45 L84 49', role: 'accent' },
-  { d: 'M60 54 H100 V60 H60 Z' },
+  { d: 'M70 24 L76 14 H84 L90 24 L85 31 H75 Z' },
+  { d: 'M74 31 H86 V53 H74 Z' },
+  { d: 'M74 33 L86 40 L74 46 L86 52', role: 'accent' },
+  { d: 'M47 49 Q80 58 113 49 L108 60 Q80 65 52 60 Z' },
+  { d: circle(80, 23, 4), role: 'soft' },
 ]
 
 /**
@@ -433,9 +445,15 @@ const WHITE_HILT: Stroke[] = [
  */
 export const SCABBARDED_SWORD: Stroke[] = [
   ...WHITE_HILT,
-  { d: 'M72 60 V144 Q80 152 88 144 V60' },
-  { d: 'M72 70 H88 M72 134 H88', role: 'soft' },
-  { d: 'M84 84 l4 -3 M84 98 l4 -3 M84 112 l4 -3', role: 'ambient' },
+  { d: 'M68 62 L70 143 L80 152 L90 143 L92 62' },
+  {
+    d: 'M68 72 H92 M68 78 H92 M70 132 H90 M70 138 H90 M77 81 V129',
+    role: 'soft',
+  },
+  {
+    d: 'M82 91 l8 -5 M82 102 l8 -5 M82 113 l8 -5 M82 124 l8 -5',
+    role: 'ambient',
+  },
 ]
 
 /**
@@ -444,10 +462,14 @@ export const SCABBARDED_SWORD: Stroke[] = [
  * in Sansa I (chapter 16).
  */
 const RACKED_SWORD: Stroke[] = [
-  ...moved(SCABBARDED_SWORD, 'translate(0 18) rotate(-90 80 85)'),
-  { d: 'M46 116 V150 M114 116 V150 M38 150 H54 M106 150 H122' },
-  { d: 'M40 116 L46 122 L52 116 M108 116 L114 122 L120 116', role: 'soft' },
-  shadow(80, 154, 50),
+  ...moved(SCABBARDED_SWORD, 'translate(0 -7) rotate(-90 80 85)'),
+  {
+    d: 'M65 90 V107 M65 117 V135 L52 150 H85 L75 135 V117 M75 107 V90 M117 89 V107 M117 117 V135 L105 150 H138 L127 135 V117 M127 107 V89',
+  },
+  { d: 'M61 107 H131 V117 H61 Z' },
+  { d: 'M60 97 Q70 107 80 97 M112 97 Q122 107 132 97', role: 'soft' },
+  { d: 'M120 126 l6 -4 M120 133 l6 -4', role: 'ambient' },
+  shadow(92, 159, 57),
 ]
 
 /**
@@ -456,18 +478,24 @@ const RACKED_SWORD: Stroke[] = [
  * 63). The dark inside is hatched; the accent is the cord on the flap.
  */
 const TENT: Stroke[] = [
-  { d: 'M80 34 L18 150 H142 L80 34 M80 34 V22' },
-  { d: 'M80 36 Q72 96 56 150' },
-  { d: 'M80 36 Q88 76 108 94 Q106 124 118 150' },
-  { d: 'M100 88 Q106 96 116 92 M100 96 Q108 102 116 100', role: 'accent' },
-  { d: 'M80 44 V66', role: 'soft' },
-  { d: 'M73 66 H87 L84 88 H76 Z M80 72 V82', role: 'soft' },
+  { d: 'M80 25 Q59 71 10 107 L18 150 H142 L150 107 Q103 72 80 25 V13' },
+  { d: 'M80 25 Q62 83 40 95 Q52 123 34 150' },
+  { d: 'M80 25 Q94 85 119 92 Q111 119 126 150' },
   {
-    d: 'M70 110 l8 -4 M66 122 l10 -5 M64 134 l12 -6 M62 146 l14 -7 M88 118 l6 -3 M86 134 l10 -5',
+    d: 'M110 83 Q117 98 134 90 L133 99 Q111 105 108 92 Z M117 100 L104 122 M122 102 L131 122',
+    role: 'accent',
+  },
+  { d: 'M80 43 V74', role: 'soft' },
+  { d: 'M66 82 L80 74 L94 82 L90 106 H70 Z M67 84 H93 M80 90 V100' },
+  {
+    d: 'M50 114 l11 -6 M50 126 l14 -7 M49 138 l16 -8 M85 130 l16 -9 M85 141 l19 -9',
     role: 'ambient',
   },
-  { d: 'M44 104 Q40 128 36 150 M124 114 Q128 130 130 150', role: 'soft' },
-  shadow(80, 154, 58),
+  {
+    d: 'M10 107 L44 103 M121 103 L150 107 M23 114 L26 140 M138 115 L135 142',
+    role: 'soft',
+  },
+  shadow(80, 159, 60),
 ]
 
 /**
@@ -476,19 +504,26 @@ const TENT: Stroke[] = [
  * (chapter 60). The accent is the stick's crook.
  */
 const WALKING_STICK: Stroke[] = [
-  { d: 'M50 104 L68 92 H126 L108 104 Z' },
-  { d: 'M50 104 V150 M108 104 V150 M126 92 V140' },
-  { d: 'M68 92 V36 M126 92 V36' },
-  { d: 'M68 36 Q97 28 126 36 M68 50 Q97 42 126 50' },
-  { d: 'M82 46 V92 M97 44 V92 M112 46 V92', role: 'soft' },
-  { d: 'M50 110 H108', role: 'soft' },
-  { d: 'M18 150 L38 82 M23 151 L43 84' },
   {
-    d: 'M38 82 Q42 66 54 68 Q62 72 58 80 Q54 84 50 80 M43 84 Q44 74 52 74',
+    d: 'M47 96 L70 78 H140 L116 96 Z M47 96 V107 H116 L140 88 V78 M116 96 V107',
+  },
+  {
+    d: 'M50 107 V150 H60 L62 107 M102 107 L106 150 H116 V107 M133 92 V135 H141 V88',
+  },
+  { d: 'M70 78 V29 Q106 12 140 29 V78' },
+  { d: 'M70 43 Q106 25 140 43 M78 75 V40 M132 75 V40' },
+  {
+    d: 'M91 36 V78 M119 36 V78 M105 33 L97 55 L105 77 L113 55 Z',
+    role: 'soft',
+  },
+  { d: 'M61 123 H104 V131 H61 M65 90 H113 L125 83', role: 'soft' },
+  { d: 'M18 150 L33 66 M26 150 L41 68 M18 150 H26' },
+  {
+    d: 'M33 66 C39 35 71 41 61 64 Q53 78 45 63 Q56 65 52 54 Q44 51 41 68',
     role: 'accent',
   },
-  { d: 'M114 58 l6 -3 M114 70 l6 -3 M114 82 l6 -3', role: 'ambient' },
-  shadow(78, 154, 56),
+  { d: 'M123 53 l7 -5 M123 64 l7 -5 M123 74 l7 -5', role: 'ambient' },
+  shadow(80, 160, 63),
 ]
 
 /**
@@ -724,15 +759,17 @@ const WATCH_SPEAR: Stroke[] = [
 /** The bull's-head helm alone, side on, with no eye or muzzle. */
 const BULL_HELM_SHELL: Stroke[] = [
   {
-    d: 'M48 130 Q42 78 80 66 Q116 66 122 100 L138 112 Q142 122 132 126 L118 124 L112 130 Q80 140 48 130',
+    d: 'M36 116 Q31 67 72 59 Q110 51 119 92 L144 105 Q150 121 136 128 L114 124 L106 135 Q62 143 37 130 Z',
   },
   {
-    d: 'M68 70 Q58 34 26 30 Q42 46 50 74 Q58 80 68 70 M94 68 Q104 36 136 30 Q124 50 112 76 Q102 78 94 68',
+    d: 'M61 63 Q24 64 12 20 Q12 73 41 83 Z M81 59 Q121 53 130 14 Q141 49 106 74 Z',
     role: 'accent',
   },
-  { d: 'M50 112 Q80 122 112 112', role: 'soft' },
-  { d: 'M84 72 Q98 84 120 98', role: 'soft' },
-  { d: 'M64 92 l8 -4 M58 100 l8 -4 M54 108 l8 -4', role: 'ambient' },
+  { d: 'M38 105 Q64 112 96 88 L79 72 Q64 64 54 70' },
+  { d: 'M37 118 Q78 124 98 98 L114 124 M119 92 L101 89 L114 106 L140 110' },
+  { d: 'M47 125 Q70 133 98 118 M112 113 L133 120', role: 'soft' },
+  { d: circle(54, 91, 5), role: 'soft' },
+  { d: 'M69 90 l8 -5 M67 82 l7 -4 M79 101 l7 -5', role: 'ambient' },
 ]
 
 /**
@@ -742,7 +779,7 @@ const BULL_HELM_SHELL: Stroke[] = [
  */
 const BULL_HELM: Stroke[] = [
   ...BULL_HELM_SHELL,
-  { d: 'M60 136 L54 148 H118 L110 134' },
+  { d: 'M54 134 L42 152 H116 L105 135' },
   shadow(84, 153, 42),
 ]
 
@@ -755,17 +792,23 @@ const BULL_HELM: Stroke[] = [
 const BROKEN_LANCE: Stroke[] = [
   ...moved(
     [
-      { d: 'M74 118 V58 M86 118 V54' },
-      { d: 'M74 58 L70 42 L77 52 L80 32 L83 48 L90 38 L86 54', role: 'accent' },
-      { d: 'M74 118 L52 134 Q80 146 108 134 L86 118' },
-      { d: 'M60 132 Q80 140 100 132', role: 'soft' },
-      { d: 'M76 141 V156 H84 V141' },
-      { d: 'M80 62 V112', role: 'soft' },
-      { d: 'M92 128 l6 -3 M86 134 l6 -3', role: 'ambient' },
+      { d: 'M70 111 L74 50 M90 111 L86 44 M74 50 L76 54 M86 44 L84 48' },
+      {
+        d: 'M74 50 L64 22 L77 37 L80 9 L84 34 L96 17 L86 44 M76 54 L78 72 M84 48 L83 61',
+        role: 'accent',
+      },
+      { d: 'M70 111 L39 130 Q80 153 121 130 L90 111 Z' },
+      { d: 'M49 125 Q80 144 111 125 M62 118 Q80 129 98 118', role: 'soft' },
+      { d: 'M73 141 V158 H87 V141' },
+      {
+        d: 'M80 62 V109 M75 80 L86 73 M74 92 L87 85 M73 104 L88 97',
+        role: 'soft',
+      },
+      { d: 'M90 123 l7 -4 M96 129 l9 -5', role: 'ambient' },
     ],
-    'rotate(26 80 150)',
+    'translate(-22 0) rotate(31 80 150)',
   ),
-  { d: 'M116 146 L132 142 L136 150 L120 154 Z', role: 'soft' },
+  { d: 'M106 149 L133 126 L129 138 L145 134 L125 153 Z', role: 'soft' },
   shadow(80, 158, 44),
 ]
 
@@ -777,21 +820,21 @@ const BROKEN_LANCE: Stroke[] = [
 const FALLEN_LANCE: Stroke[] = [
   ...moved(
     [
-      { d: 'M74 118 V92 M86 118 V92' },
-      { d: 'M74 92 L77 86 L80 94 L83 84 L86 92', role: 'soft' },
-      { d: 'M74 118 L52 134 Q80 146 108 134 L86 118' },
-      { d: 'M60 132 Q80 140 100 132', role: 'soft' },
-      { d: 'M76 141 V156 H84 V141' },
-      { d: 'M92 128 l6 -3 M86 134 l6 -3', role: 'ambient' },
+      { d: 'M70 111 L74 84 M90 111 L86 84' },
+      { d: 'M74 84 L75 66 L80 86 L88 72 L86 84', role: 'soft' },
+      { d: 'M70 111 L39 130 Q80 153 121 130 L90 111 Z' },
+      { d: 'M49 125 Q80 144 111 125 M62 118 Q80 129 98 118', role: 'soft' },
+      { d: 'M73 141 V158 H87 V141' },
+      { d: 'M90 123 l7 -4 M96 129 l9 -5', role: 'ambient' },
     ],
-    'translate(-28 12) rotate(90 80 120)',
+    'translate(54 111) rotate(90) translate(-80 -120)',
   ),
-  { d: 'M92 150 H136 M92 158 H136' },
+  { d: 'M86 132 L129 106 M93 144 L136 118' },
   {
-    d: 'M92 150 L88 153 L93 154 L89 158 M136 150 L141 152 L137 154 L142 157 L136 158',
+    d: 'M86 132 L77 143 L90 138 L83 149 L93 144 M129 106 L143 92 L137 108 L151 106 L136 118',
     role: 'accent',
   },
-  { d: 'M100 154 H130', role: 'soft' },
+  { d: 'M97 132 L128 113', role: 'soft' },
   { d: 'M14 160 H146', role: 'ambient', dashed: true },
 ]
 
@@ -801,22 +844,29 @@ const FALLEN_LANCE: Stroke[] = [
  * drawn in it.
  */
 const WHITE_GREAT_HELM: Stroke[] = [
-  { d: 'M52 62 Q80 42 108 62 Q80 56 52 62' },
-  { d: 'M52 62 V134 Q80 146 108 134 V62' },
-  { d: 'M80 54 V142', role: 'soft' },
-  { d: 'M56 90 Q80 96 104 90 M56 98 Q80 104 104 98', role: 'accent' },
+  { d: 'M31 41 Q76 12 125 35 L133 122 L98 144 L31 129 Z' },
+  { d: 'M31 41 L94 54 L125 35 M94 54 L98 144' },
   {
-    d: dots([
-      [88, 114],
-      [95, 113],
-      [88, 122],
-      [95, 121],
-      [102, 112],
-      [102, 120],
-    ]),
+    d: 'M38 69 L88 78 V90 L38 81 Z M101 77 L121 63 L122 74 L102 89 Z',
+    role: 'accent',
+  },
+  {
+    d: 'M39 48 L40 61 M87 59 V68 M103 56 L117 46 M31 118 L97 134 L132 112',
     role: 'soft',
   },
-  { d: 'M52 112 Q60 116 66 114', role: 'soft' },
+  {
+    d: 'M45 95 V108 M55 97 V111 M65 99 V114 M75 101 V117 M107 98 V117 M117 93 V110 M126 87 V103',
+  },
+  { d: 'M46 39 L93 47 L109 37', role: 'soft' },
+  {
+    d: dots([
+      [48, 58],
+      [67, 62],
+      [109, 63],
+      [85, 122],
+      [39, 113],
+    ]),
+  },
 ]
 
 /**
@@ -826,19 +876,21 @@ const WHITE_GREAT_HELM: Stroke[] = [
  * is the stem and its leaves, green in both.
  */
 const ROSE: Stroke[] = [
-  { d: 'M56 60 Q50 34 80 28 Q110 34 104 60 Q96 78 80 78 Q64 78 56 60' },
   {
-    d: 'M70 44 Q80 36 90 44 Q94 54 82 58 Q72 56 76 48 Q82 44 86 50',
-    role: 'soft',
+    d: 'M45 52 C37 31 56 24 68 27 Q82 9 101 27 Q126 26 119 54 C137 74 105 96 80 92 Q44 97 34 63 Q30 50 45 52 Z',
   },
-  { d: 'M56 60 Q70 54 72 72 M104 60 Q92 54 90 72', role: 'soft' },
-  { d: 'M72 76 L64 88 M88 76 L96 88', role: 'soft' },
-  { d: 'M80 78 Q86 116 78 150', role: 'accent' },
-  { d: 'M82 104 Q62 94 50 106 Q64 120 82 110', role: 'accent' },
-  { d: 'M82 124 Q102 112 114 124 Q98 136 81 130', role: 'accent' },
-  { d: 'M84 92 l5 -2 M78 138 l-5 -2', role: 'soft' },
-  { d: 'M96 44 l5 -3 M98 54 l5 -3 M94 66 l5 -3', role: 'ambient' },
-  shadow(80, 154, 26),
+  { d: 'M45 52 Q76 50 94 83 M119 54 Q95 51 85 68 M80 76 L70 88' },
+  {
+    d: 'M52 50 Q67 23 93 38 Q116 43 98 60 Q68 66 70 46 Q90 36 90 49 Q89 55 82 49',
+  },
+  { d: 'M43 66 Q57 68 64 82 M105 78 L117 65 M68 27 L70 34', role: 'soft' },
+  {
+    d: 'M80 92 Q93 124 73 161 M83 121 Q45 128 29 99 Q71 96 83 121 M82 139 Q97 108 135 113 Q117 142 82 139',
+    role: 'accent',
+  },
+  { d: 'M46 106 L73 117 M93 133 L119 119 M77 153 L70 145', role: 'soft' },
+  { d: 'M107 46 l7 -5 M99 72 l8 -6', role: 'ambient' },
+  shadow(78, 169, 32),
 ]
 
 /** The first season's southern cast (#1051), keyed by record id. */
@@ -1008,10 +1060,11 @@ const STOKEWORTH_BANNER: Stroke[] = [
 ]
 
 /** Walder Frey's chair and stick, smaller and lower, under two banners. */
-const UNDER_BANNERS = 'translate(4 30) scale(0.8)'
+const UNDER_BANNERS = 'translate(0 42) scale(0.73)'
 
 /** Walder Frey's stick fallen flat on the floor in front of the chair. */
-const STICK_FALLEN = 'translate(122 0) rotate(-106 18 150)'
+const STICK_FALLEN =
+  'translate(139 144) rotate(-99) scale(0.99) translate(-18 -150)'
 
 /** The southern cast drawn again later in the story. */
 export const southRedrawn: Redrawings = {
@@ -1024,7 +1077,7 @@ export const southRedrawn: Redrawings = {
       episode: 13,
       chapter: 93,
       value: [
-        ...moved(BULL_HELM_SHELL, 'translate(4 20) rotate(-12 48 130)'),
+        ...moved(BULL_HELM_SHELL, 'translate(3 23) rotate(-9 48 130)'),
         shadow(86, 153, 48),
       ],
     },
@@ -1281,7 +1334,7 @@ export const southRedrawn: Redrawings = {
         ...APPLECAKE.slice(0, 3),
         ...softened(APPLECAKE.slice(3, 4)),
         ...APPLECAKE.slice(4),
-        ...TOMMEN_CROWN,
+        ...moved(TOMMEN_CROWN, 'translate(0 -35)'),
       ],
     },
     // The plate upside down, the cake rolled off on its side and the apple
@@ -1301,9 +1354,9 @@ export const southRedrawn: Redrawings = {
             { ...APPLECAKE_TOP, role: 'accent' },
             ...softened(APPLECAKE.slice(3, 5)),
           ],
-          'translate(-24 22) rotate(-30 64 128)',
+          'translate(45 144) rotate(-32) scale(0.76) translate(-64 -124)',
         ),
-        ...moved(APPLECAKE.slice(5, 7), 'translate(22 30)'),
+        ...moved(APPLECAKE.slice(5, 7), 'translate(8 28)'),
         { d: 'M108 146 l5 -3 M114 149 l5 -3', role: 'ambient' },
         FLOOR,
       ],
@@ -1321,7 +1374,7 @@ export const southRedrawn: Redrawings = {
       chapter: 96,
       value: [
         ...FOLDED_CLOAK,
-        ...moved(ANTLER_CROWN, 'translate(79 24) scale(0.8)'),
+        ...moved(ANTLER_CROWN, 'translate(79 29) scale(0.95)'),
       ],
     },
     // The cloak in a heap on the floor and the clasp come away, lying far
@@ -1332,16 +1385,18 @@ export const southRedrawn: Redrawings = {
       chapter: 107,
       value: [
         {
-          d: 'M18 150 Q24 128 46 132 Q60 116 82 124 Q102 114 116 132 Q128 136 128 150 Q72 160 18 150',
+          d: 'M13 144 Q9 119 31 107 Q40 66 72 79 Q95 65 109 96 Q139 102 138 123 Q115 115 102 143 Q57 160 13 144 Z',
         },
         {
-          d: 'M36 148 Q44 138 56 140 M64 152 Q72 134 88 132 M96 152 Q102 140 114 140',
+          d: 'M31 107 Q52 106 64 94 Q90 86 109 96 M43 133 C52 103 104 119 111 101',
+        },
+        {
+          d: 'M15 134 Q32 113 50 114 M63 144 Q66 123 97 122 M45 88 Q64 95 72 79',
           role: 'soft',
         },
-        { d: 'M46 132 Q56 136 60 126 M82 124 Q90 130 100 120', role: 'soft' },
-        { d: 'M112 142 l6 -3 M116 148 l6 -3', role: 'ambient' },
+        { d: 'M91 134 l9 -6 M80 142 l9 -6', role: 'ambient' },
         {
-          d: `${ellipse(142, 151, 8, 3.5)} ${ellipse(142, 151, 3.5, 1.5)}`,
+          d: `${ellipse(126, 141, 18, 11)} ${ellipse(126, 141, 10, 5)}`,
           role: 'accent',
         },
         FLOOR,
@@ -1411,14 +1466,17 @@ export const southRedrawn: Redrawings = {
       chapter: 221,
       value: [
         ...TENT.slice(0, 2),
-        { d: 'M80 36 Q82 98 74 150' },
+        { d: 'M80 30 Q90 97 71 150 M99 80 L112 122' },
         ...TENT.slice(4, 5),
-        { d: 'M64 140 l8 -4 M62 148 l10 -5', role: 'ambient' },
+        { d: 'M59 133 l8 -4 M55 144 l10 -5', role: 'ambient' },
         {
-          d: 'M94 150 L98 136 L114 140 L112 152 Z M102 140 L106 150',
+          d: 'M80 135 L101 120 L118 133 L96 150 Z M81 135 L83 147 L96 150 M88 130 L103 144',
           role: 'soft',
         },
-        { d: 'M118 150 Q124 144 130 150 Q136 156 142 150', role: 'accent' },
+        {
+          d: 'M100 153 C116 138 123 170 142 148 Q150 134 137 137 Q123 142 152 157',
+          role: 'accent',
+        },
         ...TENT.slice(7),
       ],
     },
@@ -1456,9 +1514,9 @@ export const southRedrawn: Redrawings = {
       chapter: 344,
       source: 'episode',
       value: [
-        ...WALKING_STICK.slice(0, 6),
+        ...moved(WALKING_STICK.slice(0, 6), 'translate(29 -7) scale(0.82)'),
         ...moved(WALKING_STICK.slice(6, 8), STICK_FALLEN),
-        ...WALKING_STICK.slice(8, 9),
+        ...moved(WALKING_STICK.slice(8, 9), 'translate(29 -7) scale(0.82)'),
         FLOOR,
       ],
     },
@@ -1471,7 +1529,7 @@ export const southRedrawn: Redrawings = {
       episode: 7,
       chapter: 50,
       value: [
-        ...moved(HORN, 'translate(4 42) rotate(38 80 90)'),
+        ...moved(HORN, 'translate(4 31) rotate(38 80 90)'),
         { d: 'M26 146 Q44 138 60 146 Q50 154 30 152 Z', role: 'ambient' },
         { d: 'M18 156 H142', role: 'ambient', dashed: true },
       ],
@@ -1484,7 +1542,7 @@ export const southRedrawn: Redrawings = {
       episode: 8,
       chapter: 58,
       value: [
-        ...moved(SCABBARDED_SWORD, 'translate(0 58) rotate(-74 80 85)'),
+        ...moved(SCABBARDED_SWORD, 'translate(0 36) rotate(-64 80 85)'),
         { d: 'M18 156 H142', role: 'ambient', dashed: true },
       ],
     },
@@ -1503,8 +1561,11 @@ export const southRedrawn: Redrawings = {
           role: 'soft',
         },
         { d: 'M142 52 l6 -3 M142 84 l6 -3 M142 112 l6 -3', role: 'ambient' },
-        { d: 'M52 150 L102 30 Q107 22 112 28 L63 152 Z', role: 'accent' },
-        { d: 'M70 126 L98 58', role: 'soft' },
+        {
+          d: 'M30 146 L95 46 Q91 35 103 24 Q117 20 110 37 L45 152 Z',
+          role: 'accent',
+        },
+        { d: 'M51 130 L98 51 M100 39 L108 34', role: 'soft' },
         { d: 'M14 154 H112', role: 'ambient', dashed: true },
         shadow(58, 158, 18),
       ],
@@ -1536,10 +1597,10 @@ export const southRedrawn: Redrawings = {
             { d: 'M74 60 V98 L78 92 L81 102 L86 94 V60' },
             { d: 'M80 62 V94', role: 'soft' },
           ],
-          'translate(-20 80) rotate(-80 80 60)',
+          'translate(55 108) rotate(-67) translate(-80 -60)',
         ),
-        { d: 'M110 150 L144 144 L152 148 L144 152 L112 158 L114 153 Z' },
-        { d: 'M118 152 L144 148', role: 'soft' },
+        { d: 'M99 130 L137 104 L150 102 L143 114 L105 141 L108 133 Z' },
+        { d: 'M112 129 L143 108', role: 'soft' },
         { d: 'M14 160 H146', role: 'ambient', dashed: true },
       ],
     },
@@ -1747,8 +1808,11 @@ export const southRedrawn: Redrawings = {
       source: 'episode',
       value: [
         ...FALLEN_HOUND_HELM,
-        ...moved(softened(LONGSWORD), 'translate(0 80) rotate(-86 80 85)'),
-        { d: 'M14 172 H146', role: 'ambient', dashed: true },
+        ...moved(
+          softened(LONGSWORD),
+          'translate(84 155) rotate(-86) scale(0.75) translate(-80 -85)',
+        ),
+        { d: 'M14 184 H146', role: 'ambient', dashed: true },
       ],
     },
   ],
@@ -1832,7 +1896,7 @@ export const southRedrawn: Redrawings = {
       source: 'episode',
       value: [
         ...WHITE_GREAT_HELM,
-        { d: 'M52 134 L46 150 H114 L108 134' },
+        { d: 'M52 134 L46 153 H121 L112 136' },
         shadow(80, 156, 40),
       ],
     },
@@ -1845,10 +1909,10 @@ export const southRedrawn: Redrawings = {
       chapter: 344,
       source: 'episode',
       value: [
-        ...moved(softened(FALLEN_LANCE), 'translate(3.5 40) scale(0.75)'),
+        ...moved(softened(FALLEN_LANCE), 'translate(1 48) scale(0.62)'),
         ...moved(
           WHITE_GREAT_HELM,
-          'translate(132 146) scale(0.5) rotate(-90) translate(-80 -94)',
+          'translate(129 137) scale(0.44) rotate(-90) translate(-80 -94)',
         ),
         { d: 'M112 160 H152', role: 'ambient', dashed: true },
       ],
@@ -1864,15 +1928,18 @@ export const southRedrawn: Redrawings = {
       chapter: 344,
       source: 'episode',
       value: [
-        { d: 'M78 150 Q84 112 92 84 Q98 62 86 54' },
-        { d: 'M86 54 Q76 52 72 62 Q68 76 76 88 Q86 86 88 72 Q90 62 86 54' },
-        { d: 'M76 88 Q72 94 66 94 M76 88 Q80 96 86 96', role: 'soft' },
-        { d: 'M78 64 Q82 72 80 82', role: 'soft' },
-        { d: 'M86 108 Q68 110 58 124 Q74 126 85 116', role: 'accent' },
-        { d: 'M89 94 Q106 98 112 114 Q98 112 90 102', role: 'soft' },
-        { d: 'M84 70 l4 -2 M83 78 l4 -2', role: 'ambient' },
-        { d: 'M100 150 Q106 144 114 149 Q106 154 100 150', role: 'soft' },
-        shadow(84, 154, 30),
+        { d: 'M85 155 C102 100 119 18 62 37' },
+        { d: 'M62 37 Q34 32 21 73 Q29 98 54 101 Q93 84 78 46 Z' },
+        { d: 'M33 88 Q66 81 62 37 M49 97 Q76 80 70 44 M22 65 Q37 75 49 69' },
+        { d: 'M47 40 L38 27 M58 37 L57 23 M72 42 L82 36', role: 'soft' },
+        { d: 'M94 118 Q61 103 30 134 Q71 140 94 118', role: 'accent' },
+        {
+          d: 'M101 84 Q129 83 140 108 Q113 109 98 94 M50 128 L83 119',
+          role: 'soft',
+        },
+        { d: 'M112 151 Q117 130 137 139 Q137 155 112 151 Z' },
+        { d: 'M65 80 l9 -5 M70 70 l7 -4', role: 'ambient' },
+        shadow(82, 163, 56),
       ],
     },
   ],

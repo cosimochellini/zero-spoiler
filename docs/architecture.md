@@ -1171,8 +1171,8 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Line drawings             | 746, one per record, plus 438 redrawings of 241 records |
 | Chronicle stories         | 1918, for 353 characters                                |
 | Dated timelines           | 2922                                                    |
-| Affiliation steps         | 849                                                     |
-| Status steps              | 931                                                     |
+| Affiliation steps         | 850                                                     |
+| Status steps              | 933                                                     |
 | Origins that link a place | 120                                                     |
 | Later visits to places    | 13                                                      |
 
@@ -1202,8 +1202,8 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
 | Line drawings          | 478, one per record and 6 for the seasons' headings, plus 304 redrawings of 216 records |
-| Chronicle stories      | 2564, for 306 characters                                                                |
-| Dated timelines        | 1657                                                                                    |
+| Chronicle stories      | 2667, for 312 characters                                                                |
+| Dated timelines        | 1664                                                                                    |
 | Affiliation steps      | 407                                                                                     |
 | Status steps           | 647                                                                                     |
 | Later visits to places | 50                                                                                      |

@@ -21,17 +21,14 @@ import {
 import { JUST_THIS_ONCE, NEVER_HANDED_OVER } from './whole-cake.chronicle'
 
 /** Wicca names the three who wiped out the army: Wicca, Trebol, Diamante, Pica. */
-const LEFT_NO_SWORDS = {
+const THREE_AT_THE_TOP = {
   episode: 652,
   chapter: 722,
   value: {
-    title: {
-      it: 'La sinistra è dove non ci sono le spade',
-      en: 'Left is where the swords are not',
-    },
+    title: { it: 'I tre in cima', en: 'The three at the top' },
     body: {
-      it: 'In spalla a [[roronoa-zoro|Zoro]] per le vie di Acacia, Wicca rinuncia alla destra e alla sinistra e gli spiega che la sinistra è il lato dove non porta le spade. Intanto lo informa: a dare l’assalto alla sua nave è [[jora|Jora]], che disarma gli avversari in modo artistico, e lei ha imparato i nomi, le facce e i poteri di tutti gli ufficiali, soprattutto dei tre che dieci anni fa hanno annientato l’intero esercito di Dressrosa, Trebol, Diamante e Pica. Zoro non riesce a credere all’età che dice di avere. Poi li raggiungono [[sanji|Sanji]] e [[kinemon|Kin’emon]], e [[viola|Violet]] rivela che la nave è stata dirottata verso Green Bit.',
-      en: 'Riding with [[roronoa-zoro|Zoro]] through the streets of Acacia, Wicca gives up on right and left and tells him that left is the side without his swords. On the way she briefs him: the officer attacking his ship is [[jora|Jora]], who disarms her opponents in an artistic way, and she has learned the names, faces and powers of every executive, above all the three who wiped out the whole Dressrosa army ten years ago, Trebol, Diamante and Pica. Zoro cannot believe the age she tells him. Then [[sanji|Sanji]] and [[kinemon|Kin’emon]] catch up with them, and [[viola|Violet]] reveals that the ship has been hijacked and taken toward Green Bit.',
+      it: 'In spalla a [[roronoa-zoro|Zoro]] per le vie di Acacia, Wicca prova a guidarlo e intanto lo informa: a dare l’assalto alla sua nave è [[jora|Jora]], e gli spiega che cosa può fare il potere di lei. Dice di non poter dimenticare i nomi, le facce e i poteri dei tre che dieci anni fa hanno annientato l’intero esercito di Dressrosa: Trebol, Diamante e Pica. Poi li raggiungono [[sanji|Sanji]] e [[kinemon|Kin’emon]], e [[viola|Violet]] rivela che la nave è stata dirottata verso Green Bit.',
+      en: 'Riding with [[roronoa-zoro|Zoro]] through the streets of Acacia, Wicca tries to guide him and briefs him on the way: the one attacking his ship is [[jora|Jora]], and she tells him what Jora’s power can do. She says that she cannot forget the names, faces and powers of the three who wiped out the whole Dressrosa army ten years ago: Trebol, Diamante and Pica. Then [[sanji|Sanji]] and [[kinemon|Kin’emon]] catch up with them, and [[viola|Violet]] reveals that the ship has been hijacked and taken toward Green Bit.',
     },
   },
 } satisfies Dated<Story>
@@ -244,8 +241,8 @@ const ONE_QUESTION = {
   value: {
     title: { it: 'Una domanda di troppo', en: 'One question too many' },
     body: {
-      it: 'Mentre il colosseo esulta ancora per il blocco A, Gambia il Missionario, ufficiale di stato maggiore del Barto Club, sorprende un gladiatore che prende appunti e parla sottovoce in un lumacofono. Gli ha sentito pronunciare nomi famosi, compreso il suo, e lo incalza: parla da solo? Che cos’è quel foglio? Non sarà mica un soldato della Marina? Il gladiatore dice a chi è in linea che richiamerà fra dieci minuti, e un attimo dopo Gambia ha smesso di fare domande. Quando riprende la chiamata, Maynard, viceammiraglio sotto copertura, dice che il Missionario si può cancellare dalla lista: non era lui quello che aveva visto.',
-      en: 'While the colosseum is still roaring over block A, Gambia the Missionary, staff officer of the Barto Club, walks in on a gladiator who is taking notes and murmuring into a transponder snail. He has heard famous names on the man’s lips, his own among them, and he presses him: is he talking to himself? What is that note? Is he a Marine? The gladiator tells his caller he will ring back in ten minutes, and a moment later Gambia has stopped asking. When the call resumes, Maynard, a vice admiral undercover, says the Missionary can be crossed off the list: it was not him he saw after all.',
+      it: 'Finito il blocco A, Gambia il Missionario, ufficiale di stato maggiore del Barto Club, sorprende un gladiatore che prende appunti e riferisce in un lumacofono notizie sugli altri concorrenti. Ha sentito tutto, e gli chiede se stia parlando con qualcuno all’esterno o da solo. Il gladiatore è Maynard, viceammiraglio della Marina sotto copertura: mette Gambia fuori combattimento e lo lascia privo di sensi in una stanza.',
+      en: 'After block A, Gambia the Missionary, staff officer of the Barto Club, walks in on a gladiator who is taking notes and reporting on the other competitors over a transponder snail. Gambia has overheard him, and asks whether he is talking to someone outside or to himself. The gladiator is Maynard, a Marine vice admiral undercover: he knocks Gambia out and leaves him unconscious in a room.',
     },
   },
 } satisfies Dated<Story>
@@ -352,23 +349,24 @@ export const dressrosaChronicles = {
     {
       episode: 591,
       value: {
-        title: { it: 'Guarirò?', en: 'Will I get better?' },
+        title: { it: 'La caramella di ogni giorno', en: 'The daily candy' },
         body: {
-          it: 'Fra i bambini portati via dal laboratorio, Mocia è una di quelli diventati grandi come giganti, anche se sull’isola era arrivata piccola come tutti. Chiede a [[nami|Nami]] se guarirà e se potrà rivedere la mamma e il papà, e Nami le promette di riportarla a casa a qualunque costo. Poco dopo i bambini più grandi cominciano a crollare uno dopo l’altro, e chiedono la caramella che ricevono ogni giorno dopo la visita. [[tony-tony-chopper|Chopper]] trova una droga nel loro corpo: non erano malati, li tenevano lì così.',
-          en: 'Among the children taken out of the laboratory, Mocha is one of those grown to a giant’s size, though she came to the island as small as the rest. She asks [[nami|Nami]] whether she will get better and see her mother and father again, and Nami promises to take her home whatever it costs. Soon afterwards the biggest children start collapsing one after another, asking for the candy they are given every day after their check-up. [[tony-tony-chopper|Chopper]] finds a drug in their bodies: they were never ill, only kept.',
+          it: 'Fra i bambini portati via dal laboratorio, Mocia è una di quelli diventati grandi come giganti, anche se sull’isola era arrivata piccola come tutti. Il più grande di tutti cade a terra dal dolore, poi crollano uno dopo l’altro anche gli altri bambini giganti: ogni giorno, dopo la visita, ricevono una caramella, e oggi non c’è stata. [[tony-tony-chopper|Chopper]] trova una droga nel loro corpo: non erano malati, li tenevano lì così.',
+          en: 'Among the children taken out of the laboratory, Mocha is one of those grown to a giant’s size, though she came to the island as small as the rest. The biggest of them falls to the ground in pain, then the other giant children collapse one after another: every day, after their check-up, they are given a candy, and today it has not come. [[tony-tony-chopper|Chopper]] finds a drug in their bodies: they were never ill, only kept.',
         },
       },
     },
     {
       episode: 614,
+      chapter: 688,
       value: {
         title: {
           it: 'Tutte le caramelle in un boccone',
           en: 'All the candy at once',
         },
         body: {
-          it: '[[tony-tony-chopper|Chopper]] le ha detto la verità: le caramelle di [[caesar-clown|Caesar]] sono veleno, i bambini sono le sue cavie, e nessuno di loro diventerà grande se non scappa adesso. Lei promette di custodire la scorta perché gli altri non la mangino. Quando i bambini la mettono alle strette urlando per averla, se la ingoia tutta perché nessuno possa averne, e sputa sangue. [[sanji|Sanji]] e i marine arrivano a sedare gli altri, e mentre la portano in un ambulatorio Chopper le promette che diventerà grande.',
-          en: '[[tony-tony-chopper|Chopper]] has told her the truth: [[caesar-clown|Caesar]]’s candy is poison, the children are his test subjects, and none of them will grow up unless they escape now. She promises to guard the batch so the others cannot eat it. When the children corner her screaming for it, she swallows the whole lot so that none of them can have it, and coughs up blood. [[sanji|Sanji]] and the Marines arrive to sedate the rest, and as she is carried to an examination room Chopper promises her that she will grow up.',
+          it: '[[tony-tony-chopper|Chopper]] le ha detto la verità: le caramelle di [[caesar-clown|Caesar]] sono veleno, i bambini sono le sue cavie, e continuando così nessuno di loro diventerà grande. Lei promette di custodire la scorta perché gli altri non la mangino. Quando i bambini la mettono alle strette urlando per averla, se la ingoia tutta perché nessuno possa averne, e sputa sangue.',
+          en: '[[tony-tony-chopper|Chopper]] has told her the truth: [[caesar-clown|Caesar]]’s candy is poison, the children are his test subjects, and none of them will live to grow up this way. She promises to guard the batch so the others cannot eat it. When the children corner her screaming for it, she swallows the whole lot so that none of them can have it, and coughs up blood.',
         },
       },
     },
@@ -378,8 +376,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'L’ultima a svegliarsi', en: 'The last to wake' },
         body: {
-          it: '[[trafalgar-law|Law]] taglia via la droga dal corpo di ogni bambino, e gli altri si svegliano affamati, ridendo di essere stati fatti a pezzi; Mocia è l’unica che dorme ancora. Si ricordano che ha combattuto per loro e che ha sputato sangue prima di svenire, e chiedono a [[tony-tony-chopper|Chopper]] se potrà tornare a casa con loro: certo, risponde lui. I marine annunciano che d’ora in poi dei bambini si occuperanno loro. Alla festa che segue, fra i pirati e i marine, Mocia finalmente si sveglia.',
-          en: '[[trafalgar-law|Law]] cuts the drug out of every child’s body, and the others wake up hungry, laughing about being chopped to pieces; Mocha is the only one still asleep. They remember that she fought for them and coughed up blood before she passed out, and ask [[tony-tony-chopper|Chopper]] whether she can go home with them: of course, he says. The Marines announce that they will look after the children from now on. At the banquet that follows, pirates and Marines together, Mocha wakes at last.',
+          it: '[[trafalgar-law|Law]] taglia via la droga dal corpo di ogni bambino, e gli altri raccontano che essere fatti a pezzi è stato bello ma spaventoso; Mocia è l’unica che dorme ancora. Si ricordano che ha contribuito a salvarli e che è crollata sputando sangue, e chiedono a [[tony-tony-chopper|Chopper]] se starà bene: sì, risponde lui, e torneranno tutti a casa. I marine annunciano che d’ora in poi dei bambini si occuperanno loro. Alla festa che segue, fra i pirati e i marine, Mocia finalmente si sveglia.',
+          en: '[[trafalgar-law|Law]] cuts the drug out of every child’s body, and the others say that being in pieces was cool but scary; Mocha is the only one still asleep. They remember that she helped save them and collapsed coughing up blood, and ask [[tony-tony-chopper|Chopper]] whether she will be all right: she will, he says, and everyone is going home. The Marines announce that they will look after the children from now on. At the banquet that follows, pirates and Marines together, Mocha wakes at last.',
         },
       },
     },
@@ -393,21 +391,22 @@ export const dressrosaChronicles = {
           en: 'Nobody has seen their faces',
         },
         body: {
-          it: 'Riferiscono via radio che tre pirati giacciono morti in fondo a un dirupo, poi si presentano al laboratorio in rovina dove si riparano gli altri. Lì, incatenato, [[brownbeard|Barbabruna]] è sicuro che siano venuti a liberarlo e racconta il poco che si sa di loro: giganti pelosi, voci profonde, un prezzo per qualunque omicidio, i nomi Rock e Scotch. Scotch gli fa ascoltare l’ordine di [[caesar-clown|Caesar]] di ucciderlo, e spara. Quando [[monkey-d-luffy|Rufy]] li carica i fratelli spariscono, portandosi via il corpo di [[franky|Franky]] con dentro [[nami|Nami]], l’unico che dovevano riportare vivo.',
-          en: 'They radio in that three of the pirates lie dead at the foot of a cliff, then turn up at the ruined laboratory where the rest are sheltering. Chained there, [[brownbeard|Brownbeard]] is sure they have come to free him and tells what little anyone knows: furry giants, low voices, a price for any killing, the names Rock and Scotch. Scotch plays him [[caesar-clown|Caesar]]’s order to kill him, and shoots. When [[monkey-d-luffy|Luffy]] charges, the brothers vanish, carrying off [[franky|Franky]]’s body with [[nami|Nami]] inside it, the only one they were told to bring back alive.',
+          it: 'Riferiscono via radio di aver ucciso tre dei pirati, poi si presentano al laboratorio in rovina dove si riparano gli altri. Lì, incatenato, [[brownbeard|Barbabruna]] spera che qualcuno sia venuto a liberarlo, poi capisce chi sta arrivando e racconta il poco che si sa di loro: due assassini pelosi, un prezzo per qualunque omicidio, i nomi Rock e Scotch. Scotch gli fa ascoltare l’ordine di [[caesar-clown|Caesar]] di ucciderlo, e spara. Quando [[monkey-d-luffy|Rufy]] li carica i fratelli spariscono, portandosi via il corpo di [[franky|Franky]] con dentro [[nami|Nami]], l’unico che dovevano riportare vivo.',
+          en: 'They radio in that they have killed three of the pirates, then turn up at the ruined laboratory where the rest are sheltering. Chained there, [[brownbeard|Brownbeard]] hopes that somebody has come to free him, then realises who is coming and tells what little anyone knows: two hairy killers, a price for any killing, the names Rock and Scotch. Scotch plays him [[caesar-clown|Caesar]]’s order to kill him, and shoots. When [[monkey-d-luffy|Luffy]] charges, the brothers vanish, carrying off [[franky|Franky]]’s body with [[nami|Nami]] inside it, the only one they were told to bring back alive.',
         },
       },
     },
     {
       episode: 593,
+      chapter: 667,
       value: {
         title: {
           it: 'Punte di ghiaccio e una vetta che crolla',
           en: 'Ice spikes and a falling peak',
         },
         body: {
-          it: 'Sulla montagna si lamentano del freddo con l’ostaggio, che gli dice di mettersi dei vestiti, e aspettano che i pirati seguano le loro tracce. [[monkey-d-luffy|Rufy]] corre giù dal dirupo sul loro letto di spuntoni di ghiaccio e lo frantuma con un pugno annerito, poi prende al volo i proiettili di Rock e glieli rispedisce con il doppio della forza. Scotch fa crollare la punta della vetta, ma [[franky|Franky]], infuriato nel corpo di [[tony-tony-chopper|Chopper]], la scaglia contro di loro. Scotch fugge con [[nami|Nami]] e sull’altopiano trova [[trafalgar-law|Law]], che lo taglia in due e lo stende con una scarica elettrica.',
-          en: 'On the mountain they complain about the cold to their hostage, who tells them to put some clothes on, and wait for the pirates to follow their tracks. [[monkey-d-luffy|Luffy]] runs off the cliff onto their bed of ice spikes and smashes it with a blackened fist, then catches Rock’s bullets and sends them back twice as hard. Scotch shoots down the tip of the peak, but [[franky|Franky]], raging in [[tony-tony-chopper|Chopper]]’s body, hurls it back at them. Scotch runs with [[nami|Nami]] and meets [[trafalgar-law|Law]] on the plateau, who cuts him in half and knocks him out with an electric shock.',
+          it: 'Sulla montagna si lamentano del freddo con l’ostaggio, che gli dice di mettersi dei vestiti. [[monkey-d-luffy|Rufy]] cade sul loro letto di spuntoni di ghiaccio e lo frantuma con l’Haki, poi rimanda a Rock il suo stesso colpo. Scotch fa crollare la punta della vetta, ma [[franky|Franky]], infuriato nel corpo di [[tony-tony-chopper|Chopper]], la scaglia contro Rock e lo mette fuori combattimento. Scotch fugge con [[nami|Nami]] e sull’altopiano trova [[trafalgar-law|Law]], che lo taglia in due e lo stende con una scarica elettrica.',
+          en: 'On the mountain they complain about the cold to their hostage, who tells them to put some clothes on. [[monkey-d-luffy|Luffy]] falls onto their bed of ice spikes and smashes it with his Haki, then sends Rock’s own shot back at him. Scotch shoots down the tip of the peak, but [[franky|Franky]], raging in [[tony-tony-chopper|Chopper]]’s body, hurls it at Rock and knocks him out. Scotch runs with [[nami|Nami]] and meets [[trafalgar-law|Law]] on the plateau, who cuts him in half and knocks him out with an electric shock.',
         },
       },
     },
@@ -421,8 +420,8 @@ export const dressrosaChronicles = {
           en: 'Out of the Burning Lands',
         },
         body: {
-          it: 'Per ordine di [[caesar-clown|Caesar]] i centauri aprono una porta sul lato in fiamme dell’isola, e dall’edificio esce qualcosa. Uccide quasi tutti, e i due che scappano si ritrovano alle spalle una cosa più grande di una montagna, poi soffocano nel suo gas. Chiamano il loro padrone perché li aiuti, ma lui non risponde. Nel laboratorio Caesar presenta il suo animale, una creatura rarissima fatta di melma, e annuncia che ormai nessuno potrà lasciare l’isola. Poi la saluta per nome, come chi rivede qualcuno liberato dopo tanto tempo: Smiley.',
-          en: 'On [[caesar-clown|Caesar]]’s orders his centaurs open a door on the burning half of the island, and something comes out of the building. It kills almost all of them, and the two who run find the thing behind them bigger than a mountain, then choke on its gas. They call their master for help; he does not answer. In his laboratory Caesar introduces his pet, a very rare slime-type creature, and says that nobody can leave the island now. Then he greets it by name, like someone let out after a long time: Smiley.',
+          it: 'Per ordine di [[caesar-clown|Caesar]] i centauri aprono una porta sul lato in fiamme dell’isola, e dall’edificio esce qualcosa. Uccide quasi tutti, e i due che scappano sono inseguiti da una massa informe, poi soffocano nel suo gas. Chiamano il loro padrone perché li aiuti, ma lui non risponde. Nel laboratorio Caesar presenta il suo animale, una creatura fatta di melma, e annuncia che ormai nessuno potrà lasciare l’isola. La creatura si chiama Smiley.',
+          en: 'On [[caesar-clown|Caesar]]’s orders his centaurs open a door on the burning half of the island, and something comes out of the building. It kills almost all of them, and the two who run are chased by a shapeless mass, then choke on its gas. They call their master for help; he does not answer. In his laboratory Caesar introduces his pet, a creature made of slime, and says that nobody can leave the island now. The creature is called Smiley.',
         },
       },
     },
@@ -431,8 +430,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Odia l’acqua', en: 'It hates water' },
         body: {
-          it: 'Pezzi di qualcosa cadono dal cielo vicino alla nave che i marine della G-5 hanno appena rubato, si fondono l’uno con l’altro e crescono. Chi lo tocca si ustiona, chi lo taglia respira veleno, e quando un marine gli dà fuoco esplode, portandosi via la nave e gli uomini a bordo. [[caesar-clown|Caesar]] si fa avanti a spiegare: il suo animale teme l’acqua, così attraversa il lago lanciando sé stesso a pezzi, dalle terre in fiamme a quelle ghiacciate, e quando sarà arrivato tutto l’isola rivivrà quello che le è successo quattro anni fa.',
-          en: 'Lumps of something fall out of the sky by the ship the G-5 Marines have just stolen, merge into one another and grow. Whoever touches it is burned, whoever cuts it breathes poison, and when a Marine sets it alight it explodes, taking the ship and the men aboard with it. [[caesar-clown|Caesar]] steps out to explain: his pet is weak to water, so it is flinging itself across the lake piece by piece, from the Burning Lands to the Ice Lands, and once all of it is over, the island will live again what happened to it four years ago.',
+          it: 'Pezzi di qualcosa cadono dal cielo sulla nave che i marine della G-5 hanno appena rubato, si fondono l’uno con l’altro e crescono. Chi lo tocca si ustiona, chi lo attacca respira veleno, e quando un marine gli dà fuoco esplode, portandosi via la nave. [[caesar-clown|Caesar]] spiega che il suo animale teme l’acqua: per questo attraversa il lago lanciando sé stesso a pezzi, dalle terre in fiamme a quelle ghiacciate, e quando sarà arrivato tutto l’isola rivivrà quello che le è successo quattro anni fa.',
+          en: 'Lumps of something fall out of the sky onto the ship the G-5 Marines have just stolen, merge into one another and grow. Whoever touches it is burned, whoever attacks it breathes poison, and when a Marine sets it alight it explodes, taking the ship with it. [[caesar-clown|Caesar]] explains that his pet is weak to water, so it is flinging itself across the lake piece by piece, from the Burning Lands to the Ice Lands, and once all of it is over, the island will live again what happened to it four years ago.',
         },
       },
     },
@@ -442,8 +441,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'L’ultima caramella', en: 'The last candy' },
         body: {
-          it: 'Una caramella enorme arriva sulla neve su una slitta, e Smiley la inghiotte in un boccone. [[caesar-clown|Caesar]] ne è felice: la caramella era la spinta che avrebbe trasformato l’arma di quattro anni prima in qualcosa di nuovo. Smiley si gonfia e ribolle mentre insegue [[roronoa-zoro|Zoro]], [[sanji|Sanji]], [[brook|Brook]] e [[kinemon|Kin’emon]]; Caesar lo ringrazia, lo saluta e chiama per nome lo Shinokuni. La melma si dissolve in un gas viola che trasforma in pietra chiunque raggiunga.',
-          en: 'A huge candy comes across the snow on a sled, and Smiley swallows it in one gulp. [[caesar-clown|Caesar]] is delighted: the candy was the boost that would turn the weapon of four years ago into something new. Smiley swells and bubbles as it chases [[roronoa-zoro|Zoro]], [[sanji|Sanji]], [[brook|Brook]] and [[kinemon|Kin’emon]]; Caesar thanks it, says goodbye, and calls out the name Shinokuni. The slime comes apart into a purple gas that turns everyone it catches to stone.',
+          it: 'Una caramella enorme arriva sulla neve su una slitta, e Smiley la inghiotte in un boccone. [[caesar-clown|Caesar]] ne è felice: la caramella era la spinta che avrebbe trasformato l’arma di quattro anni prima in qualcosa di nuovo. Smiley ribolle mentre insegue [[roronoa-zoro|Zoro]], [[sanji|Sanji]], [[brook|Brook]] e [[kinemon|Kin’emon]]; Caesar dice quanto ne è fiero, lo saluta e chiama per nome lo Shinokuni. La melma si dissolve in un gas che trasforma in pietra chiunque raggiunga.',
+          en: 'A huge candy comes across the snow on a sled, and Smiley swallows it in one gulp. [[caesar-clown|Caesar]] is delighted: the candy was the boost that would turn the weapon of four years ago into something new. Smiley bubbles as it chases [[roronoa-zoro|Zoro]], [[sanji|Sanji]], [[brook|Brook]] and [[kinemon|Kin’emon]]; Caesar says how proud of it he is, says goodbye, and calls out the name Shinokuni. The slime comes apart into a gas that turns everyone it catches to stone.',
         },
       },
     },
@@ -451,24 +450,26 @@ export const dressrosaChronicles = {
   'spartan': [
     {
       episode: 633,
+      chapter: 704,
       value: {
         title: {
           it: 'Cinquantuno vittorie e una proiezione',
           en: 'Fifty-one wins and one throw',
         },
         body: {
-          it: 'Nella sala d’attesa dei gladiatori Spartan, una delle stelle del colosseo, che ha vinto il torneo mensile cinquantuno volte, decide che il nuovo arrivato piccolo e barbuto è uno scherzo. L’arena, dice, è per i forti, e il pubblico si scalda solo quando si scontrano loro. Lo attacca a pugni. Il nuovo arrivato, [[monkey-d-luffy|Rufy]] sotto il nome di Lucy, lo schiva, lo fa girare in aria e lo pianta nel pavimento. Un addetto vuole squalificare l’ometto, finché [[sai|Sai]] non dice che è stato il grosso a cominciare: il cacciato è Spartan.',
-          en: 'In the gladiators’ waiting room Spartan, one of the colosseum’s stars and winner of its monthly tournament fifty-one times, decides the small bearded newcomer is a joke. The arena, he says, is for the strong; the crowd only gets excited when they clash. He goes at him with his fists. The newcomer, [[monkey-d-luffy|Luffy]] under the name Lucy, dodges, spins him through the air and plants him in the floor. A referee wants the little man disqualified, until [[sai|Sai]] says the big one started it: Spartan is the one thrown out.',
+          it: 'Nella sala d’attesa dei gladiatori Spartan, che ha vinto il torneo mensile del colosseo cinquantuno volte, prende per un insulto l’arrivo di un nuovo concorrente piccolo e barbuto, e cerca di colpirlo. Il nuovo arrivato, [[monkey-d-luffy|Rufy]] sotto il nome di Lucy, lo schiva, lo ribalta e lo pianta nel pavimento. Un addetto vuole squalificare Rufy, finché altri concorrenti non dicono che a cominciare è stato Spartan, e Rufy resta nel torneo.',
+          en: 'In the gladiators’ waiting room Spartan, who has won the colosseum’s monthly tournament fifty-one times, takes the arrival of a small, bearded newcomer as an insult and tries to punch him. The newcomer, [[monkey-d-luffy|Luffy]] under the name Lucy, dodges, flips him over and drives him into the floor. A referee wants to disqualify Luffy, until other contestants say that Spartan started the fight, and Luffy stays in the tournament.',
         },
       },
     },
     {
       episode: 634,
+      chapter: 706,
       value: {
         title: { it: 'La ragazza che tormentava', en: 'The girl he bullied' },
         body: {
-          it: '[[rebecca|Rebecca]] trova il piccolo gladiatore che ha steso Spartan e lo ringrazia: Spartan non le è mai piaciuto. Alcuni tifosi di passaggio le spiegano perché, secondo loro, se la sarà goduta. La acclamano come la ragazza imbattuta, poi la deridono: sarà stata contenta di vedere prendere una lezione l’uomo che la tormentava da tanto tempo, e tutto il pubblico non vede l’ora di vederla perdere. Lei dice a [[monkey-d-luffy|Rufy]] di non farci caso, e gli racconta per chi combatterà oggi.',
-          en: '[[rebecca|Rebecca]] finds the small gladiator who knocked Spartan out and thanks him for it: she never liked Spartan. Some passing fans explain why they think she enjoyed it. They cheer her as the undefeated girl, then jeer that she must have been glad to see the man who bullied her for so long get beaten, and that the whole crowd is looking forward to watching her lose. She tells [[monkey-d-luffy|Luffy]] to pay them no attention, and tells him what she is fighting for today.',
+          it: '[[rebecca|Rebecca]] ringrazia [[monkey-d-luffy|Rufy]], il piccolo gladiatore che ha steso Spartan. Due combattenti la punzecchiano: sarà contenta, dicono, che Spartan sia fuori gioco, dato che la tormentava da tempo. Rufy chiede che cosa intendano, e Rebecca gli dice di non farci caso, anche se quelle parole la feriscono. Poi dichiara che vincerà il Frutto Foco Foco e che sconfiggerà [[donquixote-doflamingo|Do Flamingo]].',
+          en: '[[rebecca|Rebecca]] thanks [[monkey-d-luffy|Luffy]], the small gladiator who knocked Spartan out. Two fighters needle her: she must be glad, they say, that Spartan is out, since he had been bullying her for a long time. Luffy asks what they mean, and Rebecca tells him to pay them no attention, though the words sting. Then she declares that she will win the Flame-Flame Fruit and defeat [[donquixote-doflamingo|Doflamingo]].',
         },
       },
     },
@@ -476,11 +477,12 @@ export const dressrosaChronicles = {
   'gatz': [
     {
       episode: 638,
+      chapter: 709,
       value: {
-        title: { it: 'Devi essere imparziale', en: 'You have to be fair' },
+        title: { it: 'Il tifo per Hack', en: 'Rooting for Hack' },
         body: {
-          it: 'Dalla postazione dell’annunciatore Gats racconta il blocco B colpo per colpo. Quando [[bartolomeo|Bartolomeo]] mette fuori combattimento [[hack|Hack]], che non è mai riuscito a raggiungerlo, si dimentica del suo ruolo e si lamenta che tifava per Hack, e un collega gli ricorda che deve essere imparziale. Poi [[elizabello-ii|Elizabello II]] sferra il suo pugno e ripulisce il ring, [[bellamy|Bellamy]] e [[blue-gilly|Blue Gilly]] compresi, e Gats ha già cominciato ad annunciare il vincitore di Prodence quando dagli spalti qualcuno indica: Bartolomeo è ancora in piedi. Un colpo dopo, Gats lo proclama vincitore fra i fischi.',
-          en: 'From the announcer’s booth Gatz calls Block B blow by blow. When [[bartolomeo|Bartolomeo]] floors [[hack|Hack]], who never even reached him, he forgets himself and groans that he was rooting for Hack, and a colleague reminds him he has to be fair. Then [[elizabello-ii|Elizabello II]] throws his punch and clears the ring, [[bellamy|Bellamy]] and [[blue-gilly|Blue Gilly]] included, and Gatz has already begun to name the winner from Prodence when someone in the stands points: Bartolomeo is still standing. One blow later, Gatz announces him as the winner, to boos.',
+          it: 'Dalla postazione dell’annunciatore Gats racconta il blocco B. Quando [[bartolomeo|Bartolomeo]] mette fuori combattimento [[hack|Hack]], che non è riuscito nemmeno a ferirlo, Gats lascia capire che tifava per Hack, poi si ricompone. Quindi [[elizabello-ii|Elizabello II]] sferra il suo pugno e ripulisce il ring, [[bellamy|Bellamy]] e [[blue-gilly|Blue Gilly]] compresi. Gats sta per proclamare vincitore Elizabello quando dagli spalti qualcuno fa notare che Bartolomeo è ancora in piedi. Un attimo dopo Gats annuncia che ha vinto Bartolomeo, e il pubblico non la prende bene.',
+          en: 'From the announcer’s booth Gatz calls block B. When [[bartolomeo|Bartolomeo]] floors [[hack|Hack]], who could not even hurt him, Gatz lets it show that he was rooting for Hack, then pulls himself together. Next [[elizabello-ii|Elizabello II]] throws his punch and clears the ring, [[bellamy|Bellamy]] and [[blue-gilly|Blue Gilly]] included. Gatz is about to declare Elizabello the winner when someone in the stands points out that Bartolomeo is still standing. A moment later Gatz announces that Bartolomeo has won, and the crowd does not take it well.',
         },
       },
     },
@@ -489,31 +491,33 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'La stella e il toro', en: 'The star and the bull' },
         body: {
-          it: 'Nel blocco C Gats presenta [[hajrudin|Hajrudin]], un gigante che sovrasta tutti, poi il tristo mietitore del colosseo, un toro da combattimento che in quel ring ha ucciso dei condannati a morte, e infine il gladiatore che lo cavalca: Lucy, lo sconosciuto diventato il beniamino del pubblico, cioè [[monkey-d-luffy|Rufy]] con la barba finta. Ammette che piace anche a lui, e di nuovo gli ricordano di essere imparziale. Quando il gigante schiaccia a terra Lucy e [[ucy|Ucy]] parla di una delusione, di uno scontro impari; un attimo dopo grida che il gigante è a terra.',
-          en: 'In Block C Gatz presents [[hajrudin|Hajrudin]], a giant who towers over everyone, then the colosseum’s Grim Reaper, a fighting bull that has killed condemned prisoners in this very ring, and last the gladiator riding it: Lucy, the unknown who has become the crowd’s favourite, who is [[monkey-d-luffy|Luffy]] in a false beard. He admits he likes him too, and is told again to stay impartial. When the giant smashes Lucy and [[ucy|Ucy]] into the ground he calls it a disappointment, an obvious mismatch; a moment later he is shouting that the giant is down.',
+          it: 'Nel blocco C Gats presenta [[hajrudin|Hajrudin]], un gigante che sovrasta tutti, poi il tristo mietitore del colosseo, un toro da combattimento che in quel ring ha ucciso dei condannati a morte, e il gladiatore che lo cavalca: Lucy, lo sconosciuto diventato il beniamino del pubblico, cioè [[monkey-d-luffy|Rufy]] con la barba finta. Lucy piace anche a Gats. Quando il gigante schiaccia a terra Lucy e [[ucy|Ucy]], l’annunciatore ci rimane male; poi Lucy si rialza e mette al tappeto il gigante con un pugno solo.',
+          en: 'In block C Gatz presents [[hajrudin|Hajrudin]], a giant who towers over everyone, then the colosseum’s Grim Reaper, a fighting bull that has killed condemned prisoners in this very ring, and the gladiator riding it: Lucy, the unknown who has become the crowd’s favourite, who is [[monkey-d-luffy|Luffy]] in a false beard. Gatz likes Lucy too. When the giant smashes Lucy and [[ucy|Ucy]] into the ground, the announcer is let down; then Lucy gets up and knocks the giant out with one punch.',
         },
       },
     },
     {
       episode: 729,
+      chapter: 787,
       value: {
         title: { it: 'Dieci minuti per Lucy', en: 'Ten minutes for Lucy' },
         body: {
-          it: 'Nelle strade sotto la gabbia trova sfinito il gladiatore per cui aveva tifato, e lo riconosce: lo sconosciuto Lucy era [[monkey-d-luffy|Rufy]]. A Rufy servono dieci minuti prima che il suo Haki torni, e promette che allora abbatterà [[donquixote-doflamingo|Do Flamingo]] con un colpo solo. Gats raduna i combattenti del torneo perché gli guadagnino quel tempo, e se lo porta via. Quando [[jesus-burgess|Burgess]] li attacca, [[sabo|Sabo]] lo allontana con un calcio, e durante la fuga Gats scopre che a vincere la finale al posto di Lucy era stato Sabo: contro il regolamento, dice, ma è contento che il frutto sia andato ai due fratelli.',
-          en: 'In the streets under the Birdcage he finds the gladiator he cheered for lying spent, and recognises him: the unknown Lucy was [[monkey-d-luffy|Luffy]] all along. Luffy needs ten minutes before his Haki comes back, and promises that then he will finish [[donquixote-doflamingo|Doflamingo]] with one blow. Gatz calls the tournament’s fighters together to buy that time, and carries him off. When [[jesus-burgess|Burgess]] attacks them, [[sabo|Sabo]] kicks him away, and on the run Gatz learns that it was Sabo who won the final in Lucy’s place: against the rules, he says, but he is glad the fruit went to the two brothers.',
+          it: 'Nelle strade sotto la gabbia trova senza più forze [[monkey-d-luffy|Rufy]], il gladiatore Lucy per cui aveva tifato. A Rufy servono dieci minuti prima che il suo Haki torni, e dice che allora batterà [[donquixote-doflamingo|Do Flamingo]] con un colpo solo. Gats raduna i combattenti del torneo perché gli guadagnino quel tempo, e porta via Rufy. Quando [[jesus-burgess|Burgess]] li attacca, [[sabo|Sabo]] lo allontana con un calcio. Durante la fuga Gats viene a sapere che a vincere la finale al posto di Lucy era stato Sabo: è contro il regolamento, dice, ma è contento che il frutto sia andato ai due fratelli.',
+          en: 'In the streets under the Birdcage he finds [[monkey-d-luffy|Luffy]], the gladiator Lucy he cheered for, with no strength left. Luffy needs ten minutes before his Haki comes back, and says that then he will beat [[donquixote-doflamingo|Doflamingo]] with one blow. Gatz calls the tournament’s fighters together to buy that time, and carries Luffy away. When [[jesus-burgess|Burgess]] attacks them, [[sabo|Sabo]] kicks him away. On the run Gatz learns that it was Sabo who won the final in Lucy’s place: it is against the rules, he says, but he is glad the fruit went to the two brothers.',
         },
       },
     },
     {
       episode: 732,
+      chapter: 789,
       value: {
         title: {
           it: 'Il conto alla rovescia dal palazzo',
           en: 'The countdown from the palace',
         },
         body: {
-          it: 'Si arrampica sull’altopiano del palazzo e parla a tutta l’isola: ricordatevi della stella nata oggi nel colosseo, dice, perché quella stella era [[monkey-d-luffy|Monkey D. Rufy]], e ha promesso di abbattere [[donquixote-doflamingo|Do Flamingo]] con un colpo solo. Poi si rivolge a Do Flamingo in persona, lo chiama falso re, uno che ha manovrato il loro sovrano come un burattino, e lo sfida a prendersela con lui invece che con [[viola|Viola]] e [[rebecca|Rebecca]]. Guida la folla che scandisce il nome di Lucy e conta gli ultimi secondi. Al due, i fili di Do Flamingo lo trafiggono, e lui crolla.',
-          en: 'He climbs the palace plateau and speaks to the whole island: remember the star born in the colosseum today, he says, because that star was [[monkey-d-luffy|Monkey D. Luffy]], and he has promised to bring [[donquixote-doflamingo|Doflamingo]] down with one blow. Then he turns on Doflamingo himself, calls him a false king who worked their own king like a puppet, and dares him to come for him instead of [[viola|Viola]] and [[rebecca|Rebecca]]. He leads the crowd in chanting Lucy’s name and counts down the last seconds. At two, Doflamingo’s strings run him through, and he falls.',
+          it: 'Si arrampica sull’altopiano del palazzo e parla a tutta l’isola: ricordatevi della stella del torneo di oggi nel colosseo, dice, perché quella stella era [[monkey-d-luffy|Monkey D. Rufy]], che ha promesso di abbattere [[donquixote-doflamingo|Do Flamingo]] con un colpo solo. Poi si rivolge a Do Flamingo in persona, lo condanna e lo provoca per distoglierlo da [[viola|Viola]] e [[rebecca|Rebecca]]. Annuncia che mancano dieci secondi al ritorno di Rufy, ma prima che il conto finisca i fili di Do Flamingo lo trafiggono, e lui crolla.',
+          en: 'He climbs the palace plateau and speaks to the whole island: remember the star of today’s tournament in the colosseum, he says, because that star was [[monkey-d-luffy|Monkey D. Luffy]], who has promised to bring [[donquixote-doflamingo|Doflamingo]] down with one blow. Then he turns on Doflamingo himself, condemns him and taunts him to draw him away from [[viola|Viola]] and [[rebecca|Rebecca]]. He announces that Luffy will be back in ten seconds, but before the count is over Doflamingo’s strings run him through, and he falls.',
         },
       },
     },
@@ -524,8 +528,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Lucy e Ucy', en: 'Lucy and Ucy' },
         body: {
-          it: 'Il toro da combattimento che l’annunciatore chiama il tristo mietitore del colosseo ha ucciso dei condannati a morte in quel ring, e nel blocco C travolge un gladiatore dopo l’altro. Poi un piccolo combattente con la barba lo doma e gli salta in groppa: è [[monkey-d-luffy|Rufy]], iscritto come Lucy. Chiama il toro Ucy e lo lancia contro il resto del blocco, e il pubblico si innamora di tutti e due. Finiscono dritti contro la gamba di [[hajrudin|Hajrudin]], che li schiaccia tutti e due a terra. Ucy non si rialza. Rufy sì, vede cosa ha fatto il gigante al suo nuovo amico e lo stende con un pugno solo.',
-          en: 'The fighting bull the announcer calls the colosseum’s Grim Reaper has killed condemned prisoners in this ring, and in Block C it tramples gladiator after gladiator. Then a small bearded fighter tames it and climbs on its back: [[monkey-d-luffy|Luffy]], entered as Lucy. He names the bull Ucy and sends it at the rest of the block, and the crowd falls for both of them. They run straight into the leg of [[hajrudin|Hajrudin]], who smashes them both into the ground. Ucy stays down. Luffy gets up, sees what the giant has done to his new friend, and knocks him out with one punch.',
+          it: 'Il toro da combattimento che l’annunciatore chiama il tristo mietitore del colosseo ha ucciso dei condannati a morte in quel ring, e nel blocco C travolge un gladiatore dopo l’altro. Poi un piccolo combattente con la barba lo doma e gli salta in groppa: è [[monkey-d-luffy|Rufy]], iscritto come Lucy. Chiama il toro Ucy e lo lancia contro il resto del blocco, e il pubblico si innamora di tutti e due. Vanno a sbattere contro [[hajrudin|Hajrudin]], che li schiaccia a terra. Ucy non si rialza. Rufy sì, vede che cosa è successo al suo nuovo amico e stende il gigante con un pugno solo.',
+          en: 'The fighting bull the announcer calls the colosseum’s Grim Reaper has killed condemned prisoners in this ring, and in block C it tramples gladiator after gladiator. Then a small bearded fighter tames it and climbs on its back: [[monkey-d-luffy|Luffy]], entered as Lucy. He names the bull Ucy and sends it at the rest of the block, and the crowd falls for both of them. They run into [[hajrudin|Hajrudin]], who smashes them into the ground. Ucy stays down. Luffy gets up, sees what has happened to his new friend, and knocks the giant out with one punch.',
         },
       },
     },
@@ -538,8 +542,8 @@ export const dressrosaChronicles = {
           en: 'The bull runs up the arm',
         },
         body: {
-          it: 'Ucy ricompare nelle strade accanto a [[monkey-d-luffy|Rufy]], che ha un’idea, e corre verso il palazzo con lui, [[roronoa-zoro|Zoro]], [[trafalgar-law|Law]] e due gladiatori in groppa. Quando il gigante di pietra di [[pica|Pica]] abbatte un braccio sui combattenti che marciano dietro di loro, il toro ci corre sopra. Rufy frantuma la testa del gigante, ma scopre che era soltanto un guscio; Pica esce dalla pietra con una spada enorme, e Rufy solleva il toro intero lontano dalla lama. Zoro resta indietro a trattenere Pica, e Ucy riparte lungo la schiena del gigante verso il palazzo.',
-          en: 'Ucy turns up in the streets beside [[monkey-d-luffy|Luffy]], who has an idea, and runs for the palace with him, [[roronoa-zoro|Zoro]], [[trafalgar-law|Law]] and two gladiators on his back. When [[pica|Pica]]’s stone giant brings an arm down on the fighters marching behind them, the bull runs up it. Luffy shatters the giant’s head, only to learn it was a shell; Pica steps out of the stone with a massive sword, and Luffy lifts the whole bull clear of the blade. Zoro stays behind to hold Pica, and Ucy runs on down the giant’s back toward the palace.',
+          it: 'Ucy corre verso il palazzo con [[monkey-d-luffy|Rufy]], [[roronoa-zoro|Zoro]], [[trafalgar-law|Law]] e due gladiatori in groppa. Quando il gigante di pietra di [[pica|Pica]] abbatte un braccio sui combattenti, il toro ci corre sopra. Rufy frantuma la testa del gigante, ma scopre che era soltanto un guscio; Pica esce dalla pietra con una spada enorme, e Rufy solleva il toro intero lontano dalla lama. Zoro resta indietro a trattenere Pica, e Ucy porta Rufy avanti verso il palazzo.',
+          en: 'Ucy runs for the palace with [[monkey-d-luffy|Luffy]], [[roronoa-zoro|Zoro]], [[trafalgar-law|Law]] and two gladiators on his back. When [[pica|Pica]]’s stone giant brings an arm down on the fighters, the bull runs up it. Luffy shatters the giant’s head, only to learn it was a shell; Pica steps out of the stone with a massive sword, and Luffy lifts the whole bull clear of the blade. Zoro stays behind to hold Pica, and Ucy carries Luffy on toward the palace.',
         },
       },
     },
@@ -549,8 +553,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Un vicolo cieco', en: 'A dead end' },
         body: {
-          it: 'Sull’altopiano un combattente che dice di stare dalla loro parte indica una scorciatoia per il livello superiore, e Ucy porta [[monkey-d-luffy|Rufy]] e [[trafalgar-law|Law]] dentro il tunnel. Finisce sopra un pozzo pieno d’acqua: è una trappola. Lì li aspetta [[donquixote-doflamingo|Do Flamingo]], e il suo primo proiettile di filo abbatte il toro. Il Do Flamingo che hanno davanti si rivela un pupazzo di fili: i due gladiatori caduti lungo la strada arrivano a colpirlo alle spalle, e Rufy apre a pugni un buco verso il livello successivo, lasciando Ucy alle loro cure.',
-          en: 'On the plateau a fighter who says he is on their side points out a shortcut to the upper level, and Ucy carries [[monkey-d-luffy|Luffy]] and [[trafalgar-law|Law]] into the tunnel. It ends above a well of water: a trap. [[donquixote-doflamingo|Doflamingo]] is waiting there, and his first shot of string brings the bull down. The Doflamingo in front of them turns out to be a puppet of string; the two gladiators who fell off on the way arrive and strike it from behind, and Luffy punches a hole through to the next level, leaving Ucy in their care.',
+          it: 'Sull’altopiano un combattente che dice di stare dalla loro parte indica una scorciatoia per il livello superiore, e Ucy porta [[monkey-d-luffy|Rufy]] e [[trafalgar-law|Law]] dentro il tunnel. La galleria finisce sopra un pozzo pieno d’acqua: è una trappola. Lì li aspetta [[donquixote-doflamingo|Do Flamingo]], che abbatte il toro con i suoi fili. Il Do Flamingo che hanno davanti si rivela un pupazzo di fili: i due gladiatori caduti lungo la strada arrivano a colpirlo alle spalle, e Rufy apre a pugni un buco verso il livello successivo, lasciando Ucy alle loro cure.',
+          en: 'On the plateau a fighter who says he is on their side points out a shortcut to the upper level, and Ucy carries [[monkey-d-luffy|Luffy]] and [[trafalgar-law|Law]] into the tunnel. It ends above a well of water: a trap. [[donquixote-doflamingo|Doflamingo]] is waiting there, and he brings the bull down with his strings. The Doflamingo in front of them turns out to be a puppet of string; the two gladiators who fell off on the way arrive and strike it from behind, and Luffy punches a hole through to the next level, leaving Ucy in their care.',
         },
       },
     },
@@ -558,11 +562,12 @@ export const dressrosaChronicles = {
   'kelly-funk': [
     {
       episode: 633,
+      chapter: 704,
       value: {
         title: { it: 'Una lite sulle mazzette', en: 'A quarrel over bribes' },
         body: {
-          it: 'Nella sala d’attesa del colosseo Kelly Funk se la prende con [[dagama|Dagama]], lo stratega del Regno di Prodence: la smetta di allearsi con i più forti del suo blocco, gli intima, e di comprarsi la gente, perché gli fa schifo. Il fratello minore [[bobby-funk|Bobby]] aggiunge che un combattimento è una faccenda personale. Dagama non si scompone. Anche loro due sono lì per ordine del proprio paese, ribatte, perché chi possiede il Frutto Foco Foco avrà il coltello dalla parte del manico nella diplomazia, e ogni faccia famigerata nella stanza sta tramando qualcosa. Poi chiede se i due fratelli abbiano pagato qualcuno per finire nello stesso blocco. È solo una coincidenza, rispondono entrambi.',
-          en: 'In the colosseum’s waiting room Kelly Funk rounds on [[dagama|Dagama]], the tactician of the Prodence Kingdom: stop ganging up with the powerhouses of your block, he snaps, and stop paying people off, because it makes him sick. His younger brother [[bobby-funk|Bobby]] adds that a fight is a personal matter. Dagama is not impressed. The two of them are here on their own country’s orders too, he says, because whoever holds the Flame-Flame Fruit will have the upper hand in diplomacy, and every notorious face in the room is plotting something. Then he asks whether the brothers paid somebody off to land in the same block. It is just a coincidence, they both answer.',
+          it: 'Nella sala d’attesa del colosseo Kelly Funk se la prende con [[dagama|Dagama]], un gladiatore del Regno di Prodence: la smetta di accordarsi con i più forti del suo blocco, gli intima, e lo accusa di farsi strada a forza di mazzette. Il fratello minore [[bobby-funk|Bobby]] aggiunge che un combattimento è una faccenda personale. Dagama non si scompone. Anche loro due, ribatte, devono essere lì per ordine del proprio paese, perché avere il Frutto Foco Foco darebbe a una nazione un gran peso nella diplomazia e in guerra, e stanno tramando come tutti gli altri nella sala. Poi chiede se i due fratelli abbiano pagato qualcuno per finire nello stesso blocco. È solo una coincidenza, risponde Bobby.',
+          en: 'In the colosseum’s waiting room Kelly Funk rounds on [[dagama|Dagama]], a gladiator from the Prodence Kingdom: stop conspiring with the strong fighters of your block, he demands, and accuses him of getting his way by bribery. His younger brother [[bobby-funk|Bobby]] adds that a fight is a personal matter. Dagama is not impressed. The two of them must be there on their own country’s orders too, he says, since holding the Flame-Flame Fruit would give a nation great weight in diplomacy and war, and they are scheming like everyone else in the room. Then he asks whether the brothers paid somebody off to land in the same block. It is just a coincidence, Bobby answers.',
         },
       },
     },
@@ -575,8 +580,8 @@ export const dressrosaChronicles = {
           en: 'Nobody calls him short',
         },
         body: {
-          it: 'Nella battaglia reale del blocco C Kelly continua a picchiare un avversario che ha perso i sensi da un pezzo, e il pubblico gli urla di smettere. [[bobby-funk|Bobby]] prova a trattenere il fratello e per due volte afferra la vittima al posto suo. Quello gli ha dato del tappo, spiega Kelly: è forse un tappo? No, lo rassicura Bobby, è un uomo grande. Il cronista li presenta come i fratelli Funk, assassini del Regno di Mogaro, famosi per aver tolto di mezzo pirati con taglie oltre i cento milioni. Poi [[boo|Boo]] della Flotta Happo lo stende con un solo diretto, chiamandolo gamberetto. Kelly dice a Bobby di indossarlo, e poco dopo un Kelly molto più grosso, o così sembra al cronista, sta massacrando Boo e minaccia di aprirgli la gola a morsi.',
-          en: 'In the block C battle royale Kelly goes on pounding a fighter long after the man has passed out, and the crowd shouts at him to stop. [[bobby-funk|Bobby]] tries to hold his brother back and grabs the victim instead, twice. The man called him a shorty, Kelly explains; is he a shorty? No, Bobby assures him, he is a big man. The announcer names them the Funk Brothers, assassins from the Mogaro Kingdom, said to have taken down pirates worth over a hundred million. Then [[boo|Boo]] of the Happo Navy drops Kelly with a single jab, calling him a shrimp. Kelly tells Bobby to put it on, and moments later a much bigger Kelly, or so the announcer guesses, is beating Boo senseless and threatening to chew a hole in his throat.',
+          it: 'Nella battaglia reale del blocco C Kelly continua a picchiare un avversario che ha perso i sensi da un pezzo, e il pubblico gli urla di smettere. [[bobby-funk|Bobby]] prova a trattenere il fratello e per due volte afferra la vittima al posto suo. Quello gli ha dato del tappo, spiega Kelly: è forse un tappo? No, lo rassicura Bobby. Il cronista li presenta come i fratelli Funk, assassini del Regno di Mogaro, che si dice abbiano tolto di mezzo pirati con taglie oltre i cento milioni. Poi [[boo|Boo]] della Flotta Happo lo scaraventa via con un diretto al mento, dandogli del tappo anche lui. «Mettilo», ordina Kelly a Bobby, e quello che sembra un Kelly molto più grosso tempesta Boo di pugni finché non perde i sensi, poi minaccia di aprirgli la gola a morsi.',
+          en: 'In the block C battle royale Kelly goes on pounding a fighter long after the man has passed out, and the crowd shouts at him to stop. [[bobby-funk|Bobby]] tries to hold his brother back and grabs the victim instead, twice. The man called him a midget, Kelly explains; is he a midget? No, Bobby assures him. The announcer names them the Funk Brothers, assassins from the Mogaro Kingdom, rumoured to have taken down pirates worth over a hundred million. Then [[boo|Boo]] of the Happo Navy sends Kelly flying with a jab to the chin, calling him a midget too. Kelly tells Bobby to put it on, and what looks like a much bigger Kelly batters Boo until he is out cold, then threatens to bite his throat out.',
         },
       },
     },
@@ -586,21 +591,22 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Una giacca che combatte', en: 'A jacket that fights' },
         body: {
-          it: 'I combattenti volano fuori dal ring sotto una raffica di pugni, e il cronista non sa più se il gigante che li tira sia Kelly o [[bobby-funk|Bobby]]. Uno degli sconfitti ha visto tutto: Kelly è diventato una giacca e il fratello se l’è messa addosso. Kelly lo spiega di persona. Ha mangiato il Frutto Giacca Giacca: chi lo indossa, uomo o bestia che sia, passa sotto il suo controllo, e il corpo robusto di Bobby, sprecato per un fifone, diventa suo per combattere. Allora [[sai|Sai]] si fa avanti per vendicare [[boo|Boo]], il suo sottoposto. Kelly lo deride e scatena un altro Rah-Rah-Rah Rampage; Sai para ogni pugno e lo mette fuori combattimento con un solo calcio del Pugno degli Otto Impatti.',
-          en: 'Fighters are blown out of the ring by a barrage of punches, and the announcer can no longer tell whether the giant throwing them is Kelly or [[bobby-funk|Bobby]]. One of the fallen saw it happen: Kelly turned into a jacket, and his brother put him on. Kelly explains it himself. He ate the Jacket-Jacket Fruit: whoever wears him, man or beast, comes under his control, and Bobby’s strong body, wasted on a wimp, becomes his to fight with. Then [[sai|Sai]] steps up to avenge [[boo|Boo]], his subordinate. Kelly mocks him and fires another Rah-Rah-Rah Rampage; Sai blocks every punch and takes him down with a single kick of the Eight-Impact Fist.',
+          it: 'I combattenti volano fuori dal ring sotto una raffica di pugni, e a tirarli è un Kelly molto più grosso e più forte. Uno degli sconfitti ha visto che cosa è successo: Kelly è diventato una giacca e [[bobby-funk|Bobby]] se l’è messa addosso. Kelly lo spiega di persona. Ha mangiato il Frutto Giacca Giacca, che gli permette di farsi indossare e di prendere il controllo di chi lo indossa, e il corpo robusto di Bobby, sprecato per un uomo senza grinta, diventa suo per combattere. Allora [[sai|Sai]] si fa avanti per vendicare [[boo|Boo]], il suo sottoposto. Kelly lo deride e scatena un’altra raffica; Sai supera tutti i pugni e lo mette fuori combattimento con un solo calcio del Pugno degli Otto Impatti.',
+          en: 'Fighters are blown out of the ring by a barrage of punches, and the one throwing them is a much bigger, stronger Kelly. One of the fallen saw what happened: Kelly turned into a jacket, and [[bobby-funk|Bobby]] put him on. Kelly explains it himself. He ate the Jacket-Jacket Fruit, which lets him be worn and take control of whoever wears him, and Bobby’s strong body, wasted on a man with no fight in him, becomes his to use. Then [[sai|Sai]] steps up to avenge [[boo|Boo]], his subordinate. Kelly mocks him and lets fly another barrage; Sai gets past every punch and takes him down with a single kick of the Eight-Impact Fist.',
         },
       },
     },
     {
       episode: 689,
+      chapter: 752,
       value: {
         title: {
           it: 'La scorciatoia che non c’era',
           en: 'The shortcut that was not',
         },
         body: {
-          it: 'Sull’altopiano Kelly, sempre indossato da [[bobby-funk|Bobby]], respinge i soldati che sparano a [[monkey-d-luffy|Rufy]], racconta che [[usopp|Usop]] ha salvato anche lui come tutti gli altri e gli indica una scorciatoia fino al Campo di girasoli davanti al palazzo. Rufy lo ringrazia di cuore e si infila nel tunnel in groppa a [[ucy|Ucy]] insieme a [[trafalgar-law|Law]], mentre i fratelli restano a guardia dell’ingresso, soddisfatti che ci sia cascato. Il tunnel è un pozzo inclinato pieno d’acqua, e non porta da nessuna parte. [[abdullah|Abdullah]] e [[jeet|Jeet]], che hanno sentito i fratelli vantarsene, tirano fuori dall’acqua Rufy e Law e raccontano il resto: quando hanno provato a fermare Kelly, una marionetta di fili di [[donquixote-doflamingo|Do Flamingo]] ha tolto di mezzo il famigerato assassino in un attimo.',
-          en: 'On the plateau Kelly, still worn by [[bobby-funk|Bobby]], fights off the soldiers shooting at [[monkey-d-luffy|Luffy]], says [[usopp|Usopp]] saved him like all the others, and offers a shortcut to the Sunflower Field in front of the palace. Luffy thanks him warmly and rides [[ucy|Ucy]] into the tunnel with [[trafalgar-law|Law]], while the brothers stay to guard the entrance, pleased that he fell for it. The tunnel is a slanted well full of water, and it leads nowhere. [[abdullah|Abdullah]] and [[jeet|Jeet]], who heard the brothers gloating, pull Luffy and Law out of the water and tell them the rest: when they tried to stop Kelly, a string puppet of [[donquixote-doflamingo|Doflamingo]] took the infamous assassin out in a split second.',
+          it: 'Sull’altopiano Kelly, sempre indossato da [[bobby-funk|Bobby]], respinge i soldati che sparano a [[monkey-d-luffy|Rufy]] e gli indica un passaggio segreto che porta dritto in cima. Rufy ci si infila in groppa a [[ucy|Ucy]] insieme a [[trafalgar-law|Law]]. La scorciatoia è un condotto inclinato con l’acqua sul fondo, e non porta da nessuna parte: Kelly ha mentito. [[abdullah|Abdullah]] e [[jeet|Jeet]] colpiscono il [[donquixote-doflamingo|Do Flamingo]] in agguato lì dentro, che si rivela fatto di fili, e tirano fuori dall’acqua Rufy e Law. Jeet racconta che Kelly li ha traditi, e che poi un Do Flamingo di fili lo ha abbattuto.',
+          en: 'On the plateau Kelly, still worn by [[bobby-funk|Bobby]], fights off the soldiers shooting at [[monkey-d-luffy|Luffy]] and shows him a secret passage that leads straight to the top. Luffy rides [[ucy|Ucy]] into it with [[trafalgar-law|Law]]. The shortcut is a slanted shaft with water at the bottom, and it leads nowhere: Kelly has lied. [[abdullah|Abdullah]] and [[jeet|Jeet]] strike the [[donquixote-doflamingo|Doflamingo]] lying in wait inside, who turns out to be made of string, and pull Luffy and Law out of the water. Jeet says that Kelly betrayed them, and that a Doflamingo made of string then cut him down.',
         },
       },
     },
@@ -608,11 +614,12 @@ export const dressrosaChronicles = {
   'bobby-funk': [
     {
       episode: 633,
+      chapter: 704,
       value: {
         title: { it: 'È una coincidenza', en: 'It’s a coincidence' },
         body: {
-          it: 'Bobby Funk e il fratello maggiore [[kelly-funk|Kelly]], assassini venuti da un paese vicino, aspettano nella sala d’attesa del colosseo di battersi per il Frutto Foco Foco. Quando Kelly accusa [[dagama|Dagama]] di stringere alleanze e di corrompere i combattenti, Bobby ci mette del suo: un combattimento è una faccenda personale. Dagama risponde che i fratelli sono lì per ordine del proprio paese come tutti gli altri, e che anche i nomi famigerati intorno a loro stanno tramando qualcosa. Poi chiede se abbiano pagato qualcuno per finire nello stesso blocco. È solo una coincidenza, dice Bobby, e il fratello ripete lo stesso.',
-          en: 'Bobby Funk and his older brother [[kelly-funk|Kelly]], assassins from a neighbouring country, are waiting in the colosseum’s waiting room to fight for the Flame-Flame Fruit. When Kelly accuses [[dagama|Dagama]] of forming alliances and bribing fighters, Bobby puts in his own piece: a fight is a personal matter. Dagama answers that the brothers are here on their country’s orders like everyone else, and that the notorious names all around them are scheming too. Then he asks whether they paid somebody off to land in the same block. It is just a coincidence, Bobby says, and his brother says the same.',
+          it: 'Bobby Funk e il fratello maggiore [[kelly-funk|Kelly]], due assassini, aspettano nella sala d’attesa del colosseo di battersi per il Frutto Foco Foco. Quando Kelly accusa [[dagama|Dagama]] di tramare con altri combattenti e di corromperli, Bobby ci mette del suo: un combattimento è una faccenda personale. Dagama risponde che anche i due fratelli devono essere lì per ordine del proprio paese, e che stanno tramando come tutti gli altri. Poi chiede se abbiano pagato qualcuno per finire nello stesso blocco. È solo una coincidenza, dice Bobby.',
+          en: 'Bobby Funk and his older brother [[kelly-funk|Kelly]], two assassins, are in the colosseum’s waiting room, ready to fight for the Flame-Flame Fruit. When Kelly accuses [[dagama|Dagama]] of conspiring with other fighters and bribing them, Bobby puts in his own piece: a fight is a personal matter. Dagama answers that the brothers must be there on their country’s orders too, and that they are scheming like everyone else. Then he asks whether they paid somebody off to land in the same block. It is just a coincidence, Bobby says.',
         },
       },
     },
@@ -624,18 +631,19 @@ export const dressrosaChronicles = {
           en: 'The back that breaks an axe',
         },
         body: {
-          it: 'Mentre [[kelly-funk|Kelly]] continua a picchiare un avversario svenuto, Bobby lo prega di smettere, per due volte afferra l’uomo sbagliato e gli ricorda con un filo di voce che quella è una gara. Poi [[boo|Boo]] della Flotta Happo stende Kelly e si volta verso di lui. Bobby dice di non aver mai fatto a botte in vita sua e gli volta le spalle, e l’ascia che gli cala sulla schiena va in pezzi, anche se era rinforzata con l’Haki dell’Armatura. Il fratello, quasi senza sensi, gli dice di indossarlo. Bobby risponde di sì, e poco dopo un combattente molto più grosso, che il cronista prende per Kelly, sta massacrando il loro aggressore.',
-          en: 'While [[kelly-funk|Kelly]] goes on pounding an unconscious fighter, Bobby begs him to stop, grabs the wrong man twice, and meekly reminds him that this is a competition. Then [[boo|Boo]] of the Happo Navy knocks Kelly flat and turns on Bobby. Bobby says he has never been in a fight in his life and turns his back, and the axe that comes down on it shatters, though it was infused with Armament Haki. His brother, barely conscious, tells him to put it on. Bobby says okay, and moments later a much bigger fighter, whom the announcer takes for Kelly, is beating their attacker senseless.',
+          it: 'Mentre [[kelly-funk|Kelly]] continua a picchiare un avversario svenuto, Bobby gli dice di smettere, per due volte afferra l’uomo sbagliato e gli ricorda con un filo di voce che quello è un incontro. Poi [[boo|Boo]] della Flotta Happo scaraventa via Kelly e si volta verso di lui. Bobby dice di non aver mai fatto a botte e gli volta le spalle, e l’ascia che gli cala sulla schiena va in pezzi, anche se era rinforzata con l’Haki dell’Armatura. Il fratello, quasi senza sensi, gli dice: «Mettilo». Poco dopo un combattente molto più grosso sta pestando Boo fino a fargli perdere i sensi, e il cronista immagina che Kelly si sia trasformato in un altro uomo.',
+          en: 'While [[kelly-funk|Kelly]] goes on pounding an unconscious fighter, Bobby tells him to stop, grabs the wrong man twice, and meekly reminds him that this is a match. Then [[boo|Boo]] of the Happo Navy sends Kelly flying and turns on Bobby. Bobby says he has never been in a fight and turns his back, and the axe that comes down on it shatters, though it was infused with Armament Haki. His brother, barely conscious, tells him to put it on. Moments later a much bigger fighter is battering Boo senseless, and the announcer guesses that Kelly has turned into a different man.',
         },
       },
     },
     {
       episode: 646,
+      chapter: 716,
       value: {
         title: { it: 'Indossare il fratello', en: 'Wearing his brother' },
         body: {
-          it: 'Il cronista si chiede dove sia finito Bobby, visto che sul ring resta solo un [[kelly-funk|Kelly]] più grosso e più forte che scaraventa i combattenti fuori. Uno degli sconfitti ha visto com’è andata. Bobby ha detto al fratello, come sempre, che non voleva combattere; Kelly gli ha detto di smettere di pensare e di indossarlo, e Bobby lo ha fatto, portandolo addosso come una giacca. Kelly spiega di aver mangiato il Frutto Giacca Giacca: Bobby è nato con un corpo robusto e il cuore di un fifone, e quando lo indossa è Kelly a prendere il comando e a combattere con quel corpo. Insieme sono i fratelli Funk, finché [[sai|Sai]] non li abbatte con un solo calcio.',
-          en: 'The announcer wonders where Bobby has gone, since only a bigger, stronger [[kelly-funk|Kelly]] is left punching fighters out of the ring. A fallen fighter saw what happened. Bobby told his brother, as he always does, that he did not want to fight; Kelly told him to stop thinking and put him on, and Bobby did, wearing him like a coat. Kelly explains that he ate the Jacket-Jacket Fruit: Bobby was born with a strong body and the heart of a wimp, and once he wears Kelly, Kelly takes over and fights with it. Together they are the Funk Brothers, until [[sai|Sai]] takes them down with a single kick.',
+          it: 'Sul ring sembra essere rimasto solo un [[kelly-funk|Kelly]] molto più grosso e più forte, che scaraventa fuori i combattenti. Uno degli sconfitti ha visto dove è finito Bobby: Kelly è diventato una giacca e Bobby se l’è messa addosso. Kelly spiega di aver mangiato il Frutto Giacca Giacca. Bobby è nato con un corpo robusto ma non ha nessuna voglia di battersi, così, quando lo indossa, è Kelly a prendere il controllo e a combattere con quel corpo. Insieme i fratelli Funk lottano come un uomo solo, finché [[sai|Sai]] non li abbatte tutti e due con un solo calcio.',
+          en: 'Only a much bigger, stronger [[kelly-funk|Kelly]] seems to be left, punching fighters out of the ring. A fallen fighter saw where Bobby went: Kelly turned into a jacket, and Bobby put him on. Kelly explains that he ate the Jacket-Jacket Fruit. Bobby was born with a strong body but has no will to fight, so once he wears Kelly, Kelly takes control and fights with it. Together the Funk Brothers fight as one man, until [[sai|Sai]] takes them both down with a single kick.',
         },
       },
     },
@@ -650,18 +658,19 @@ export const dressrosaChronicles = {
           en: 'Plots in the waiting room',
         },
         body: {
-          it: '[[kelly-funk|Kelly Funk]] accusa Dagama, lo stratega del Regno di Prodence, di allearsi con i più forti del suo blocco e di comprarsi la gente, e il fratello [[bobby-funk|Bobby]] aggiunge che un combattimento è una faccenda personale. Dagama taglia corto: anche loro sono lì per ordine del proprio paese, perché il Frutto Foco Foco darebbe a qualunque nazione il coltello dalla parte del manico nella diplomazia. Indica i volti famigerati intorno a loro, [[suleiman|Suleiman]] il tagliatore di teste, gli ex cacciatori di taglie [[abdullah|Abdullah]] e [[jeet|Jeet]], [[bellamy|Bellamy]] e Bartolomeo, e chiede se qualcuno creda davvero che non stiano tramando niente. Poi domanda ai fratelli se si siano comprati il posto nello stesso blocco.',
-          en: '[[kelly-funk|Kelly Funk]] accuses Dagama, the tactician of the Prodence Kingdom, of ganging up with the strongest fighters in his block and paying people off, and his brother [[bobby-funk|Bobby]] adds that a fight is a personal matter. Dagama tells them to cut the crap: they are here on their country’s orders too, because the Flame-Flame Fruit would give any nation the upper hand in diplomacy. He points out the notorious faces around them, [[suleiman|Suleiman]] the Beheader, the former bounty hunters [[abdullah|Abdullah]] and [[jeet|Jeet]], [[bellamy|Bellamy]] and Bartolomeo, and asks whether anyone really believes they are not plotting something. Then he asks the brothers whether they bribed their way into the same block.',
+          it: '[[kelly-funk|Kelly Funk]] e il fratello [[bobby-funk|Bobby]] se la prendono con Dagama, lo stratega del Regno di Prodence, perché sta stringendo alleanze con altri combattenti del suo blocco. Dagama ricorda che il Frutto Foco Foco darebbe a qualunque nazione il coltello dalla parte del manico nella diplomazia, e indica i volti famigerati nella sala: [[suleiman|Suleiman]] il tagliatore di teste, gli ex cacciatori di taglie [[abdullah|Abdullah]] e [[jeet|Jeet]], [[bellamy|Bellamy]] e Bartolomeo.',
+          en: '[[kelly-funk|Kelly Funk]] and his brother [[bobby-funk|Bobby]] take Dagama, the tactician of the Prodence Kingdom, to task for forming alliances with other fighters in his block. Dagama points out that the Flame-Flame Fruit would give any nation the upper hand in diplomacy, and picks out the notorious faces in the room: [[suleiman|Suleiman]] the Beheader, the former bounty hunters [[abdullah|Abdullah]] and [[jeet|Jeet]], [[bellamy|Bellamy]] and Bartolomeo.',
         },
       },
     },
     {
       episode: 636,
+      chapter: 708,
       value: {
         title: { it: 'L’alleanza del blocco B', en: 'The alliance of block B' },
         body: {
-          it: 'Appena comincia la battaglia reale del blocco B, un gruppo di combattenti si avventa tutto insieme su [[bellamy|Bellamy]], e il pubblico protesta che così non è più una battaglia reale. Dagama risponde che potranno dargli del vigliacco quando saranno morti: il vincitore è uno solo, e conta soltanto vincere. Il cronista lo indica come la mente dietro il trucco. Il suo piano è proteggere [[elizabello-ii|Elizabello II]], il cui Pugno del Re abbatte un forte ma richiede un’ora di preparazione, mentre i suoi uomini pagati sfoltiscono il campo; perfino [[tank-lepanto|Tank Lepanto]], capitano dell’Esercito di autodifesa di Dressrosa, ha preso i suoi soldi. Bellamy e gli altri più pericolosi vanno eliminati per primi, decide, prima che la sua parte perda troppi uomini.',
-          en: 'The moment the block B battle royale begins, a group of fighters turns on [[bellamy|Bellamy]] together, and the crowd protests that this is no battle royale any more. Dagama answers that they can call him a coward once they are dead: there is only one winner, and winning is all that counts. The announcer names him as the man behind the trick. His plan is to guard [[elizabello-ii|Elizabello II]], whose King Punch can bring down a fort but takes an hour to prepare, while his hired men thin out the field; even [[tank-lepanto|Tank Lepanto]], captain of Dressrosa’s Self-Defense Army, has taken his money. Bellamy and the other dangerous ones must go first, he decides, before his own side loses too many men.',
+          it: 'Appena comincia la battaglia reale del blocco B, Dagama decide con i suoi che [[bellamy|Bellamy]] va eliminato per primo, finché dalla loro parte hanno ancora i numeri. [[bartolomeo|Bartolomeo]] osserva che questa non è più una battaglia reale, e Dagama ribatte che potranno lamentarsi quando saranno morti: conta soltanto chi resta in piedi per ultimo. Il cronista lo indica come la mente dell’alleanza. Il piano è proteggere [[elizabello-ii|Elizabello II]], il cui Pugno del Re abbatte un forte ma richiede un’ora di preparazione, mentre i combattenti pagati sfoltiscono il campo. Perfino [[tank-lepanto|Tank Lepanto]], comandante dell’Esercito di autodifesa di Dressrosa, ha preso i suoi soldi.',
+          en: 'The moment the block B battle royale begins, Dagama decides with his side that [[bellamy|Bellamy]] must go first, while they still have the numbers. [[bartolomeo|Bartolomeo]] remarks that this is no battle royale any more, and Dagama answers that they can complain once they are dead: all that counts is who is left standing at the end. The announcer names him as the mind behind the alliance. The plan is to guard [[elizabello-ii|Elizabello II]], whose King Punch can bring down a fort but takes an hour to prepare, while the paid fighters thin out the field. Even [[tank-lepanto|Tank Lepanto]], captain of Dressrosa’s Self-Defence Army, has taken his money.',
         },
       },
     },
@@ -671,21 +680,22 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Pedine e un complice', en: 'Pawns and a partner' },
         body: {
-          it: 'Quando il campo si è sfoltito, Dagama si rivolta contro i combattenti che ha pagato prima ancora di dare il segnale convenuto: [[blue-gilly|Blue Gilly]], l’uomo dalle gambe lunghe che dovevano tenere a bada, era il suo complice, e i due li colpiscono alle spalle. Dagama li ringrazia per l’ottimo lavoro e promette di pagarli più tardi; i guerrieri che non usano la testa, dice, finiscono per fare da burattini a qualcun altro. Poi prova lo stesso trucco con Blue Gilly, che non si è mai fidato di lui e lo scaraventa con un calcio fuori dal ring, in acqua tra i pesci combattenti. Rimasto solo, [[elizabello-ii|Elizabello II]] dice che Dagama ha fatto un ottimo lavoro: il Pugno del Re è pronto.',
-          en: 'With the field thinned out, Dagama turns on the fighters he hired before he has even given them the agreed signal: [[blue-gilly|Blue Gilly]], the long-legged man they were meant to hold off, was his partner all along, and the two of them cut them down from behind. Dagama thanks them for a fine job and promises to pay them later; warriors who cannot use their heads, he says, end up as someone else’s puppets. Then he tries the same trick on Blue Gilly, who never trusted him and kicks him clean out of the ring, into the water and the fighting fish. Left alone, [[elizabello-ii|Elizabello II]] says Dagama did a great job: the King Punch is ready.',
+          it: 'Quando il campo si è sfoltito, Dagama si rivolta contro i combattenti che aveva comprato: [[blue-gilly|Blue Gilly]], l’uomo dalle gambe lunghe che sembrava un avversario, era il suo complice, e i due li colpiscono alle spalle. Dagama li ringrazia per il buon lavoro e promette di pagarli più tardi; chi non usa la testa, dice, può fare soltanto da pedina. Poi prova lo stesso trucco con Blue Gilly, che non si è mai fidato di lui e con un calcio lo scaraventa fuori dal ring, tra i pesci combattenti. Circondato, [[elizabello-ii|Elizabello II]] è pronto a sferrare il suo pugno.',
+          en: 'With the field thinned out, Dagama turns on the fighters he bought: [[blue-gilly|Blue Gilly]], the long-legged man who seemed to be an opponent, was his partner, and the two of them strike them from behind. Dagama thanks them for good work and promises to pay them later; people who do not use their heads, he says, can only serve as pawns. Then he tries the same trick on Blue Gilly, who never trusted him and kicks him out of the ring, among the fighting fish. Surrounded, [[elizabello-ii|Elizabello II]] is ready to throw his punch.',
         },
       },
     },
     {
       episode: 691,
+      chapter: 753,
       value: {
         title: {
           it: 'Lo stratega tiene la linea',
           en: 'The tactician holds the line',
         },
         body: {
-          it: 'Sull’altopiano sotto il palazzo i combattenti del colosseo, che fino a poco prima facevano a gara per arrivare per primi a [[donquixote-doflamingo|Do Flamingo]], si mettono in riga dietro Dagama: questa è una guerra, dice loro, e se ognuno corre per conto suo nessuno arriva in cima. Trattengono gli ufficiali supremi della famiglia perché [[cavendish|Cavendish]] possa portare [[monkey-d-luffy|Rufy]] più su sul suo cavallo, mentre [[ideo|Ideo]], [[hajrudin|Hajrudin]] e gli altri tengono lontani i soldati. [[dellinger|Dellinger]] capisce chi sta dando gli ordini e trafigge Dagama con una testata. Dagama resta in piedi, gli si avvinghia addosso e grida a Rufy di arrivare in cima.',
-          en: 'On the plateau below the palace, the colosseum fighters who had been racing one another to [[donquixote-doflamingo|Doflamingo]] fall into line behind Dagama: this is a war, he tells them, and if everyone runs wild nobody reaches the top. They hold back the family’s executives so that [[cavendish|Cavendish]] can carry [[monkey-d-luffy|Luffy]] higher on his horse, while [[ideo|Ideo]], [[hajrudin|Hajrudin]] and the others keep the soldiers off. [[dellinger|Dellinger]] works out who is giving the orders and runs Dagama through with a headbutt. Dagama stays on his feet, wraps himself around him and shouts at Luffy to get to the top.',
+          it: 'Sull’altopiano del palazzo i combattenti del colosseo si uniscono e si organizzano agli ordini di Dagama: trattengono gli ufficiali della famiglia perché [[monkey-d-luffy|Rufy]], in sella al cavallo di [[cavendish|Cavendish]], possa andare avanti verso [[donquixote-doflamingo|Do Flamingo]]. [[dellinger|Dellinger]] capisce chi sta guidando gli altri e trafigge Dagama con una testata. Dagama resta cosciente, gli si avvinghia addosso e grida a Rufy di proseguire.',
+          en: 'On the palace plateau the colosseum fighters come together and get organised under Dagama: they hold back the family’s officers so that [[monkey-d-luffy|Luffy]], riding [[cavendish|Cavendish]]’s horse, can go on towards [[donquixote-doflamingo|Doflamingo]]. [[dellinger|Dellinger]] works out who is leading the others and runs Dagama through with a headbutt. Dagama stays conscious, wraps himself around him and shouts at Luffy to keep going.',
         },
       },
     },
@@ -693,47 +703,51 @@ export const dressrosaChronicles = {
   'suleiman': [
     {
       episode: 633,
+      chapter: 704,
       value: {
         title: {
           it: 'Un nome nell’elenco di Dagama',
           en: 'A name on Dagama’s list',
         },
         body: {
-          it: 'Mentre litiga con [[kelly-funk|Kelly]] e [[bobby-funk|Bobby Funk]] nella sala d’attesa del colosseo, [[dagama|Dagama]] dice loro di guardarsi intorno: ogni nazione vuole il Frutto Foco Foco, e la stanza è piena di nomi famigerati. Il primo che indica è Suleiman il tagliatore di teste, un criminale di guerra di prima classe che ha combattuto nella battaglia navale di Dias. Dopo di lui vengono gli ex cacciatori di taglie [[abdullah|Abdullah]] e [[jeet|Jeet]], che hanno fatto saltare in aria un’istituzione governativa, e [[bellamy|Bellamy]], che ha l’appoggio della famiglia Donquijote. Qualcuno crede davvero, chiede Dagama, che gente simile non stia tramando niente?',
-          en: 'Arguing with [[kelly-funk|Kelly]] and [[bobby-funk|Bobby Funk]] in the colosseum’s waiting room, [[dagama|Dagama]] tells them to look around: every nation wants the Flame-Flame Fruit, and the room is full of notorious names. The first he points to is Suleiman the Beheader, a class-A war criminal who fought in the Sea Battle of Dias. After him come the former bounty hunters [[abdullah|Abdullah]] and [[jeet|Jeet]], who bombed a government institution, and [[bellamy|Bellamy]], who is sponsored by the Donquixote Family. Does anyone really believe, Dagama asks, that people like these are not plotting something?',
+          it: 'Nella sala d’attesa del colosseo [[dagama|Dagama]] litiga con [[kelly-funk|Kelly]] e [[bobby-funk|Bobby Funk]], e risponde alle loro accuse dicendo che lì tutti stanno tramando qualcosa per il Frutto Foco Foco. Per dimostrarlo indica i nomi famigerati presenti. C’è Suleiman il tagliatore di teste, un criminale di guerra di prima classe che ha combattuto nella battaglia navale di Dias. Ci sono gli ex cacciatori di taglie [[abdullah|Abdullah]] e [[jeet|Jeet]], che hanno fatto saltare in aria un’istituzione governativa. E c’è [[bellamy|Bellamy]], che ha l’appoggio della famiglia Donquijote.',
+          en: 'In the colosseum’s waiting room [[dagama|Dagama]] is quarrelling with [[kelly-funk|Kelly]] and [[bobby-funk|Bobby Funk]], and he answers their accusations by saying that everyone there is scheming for the Flame-Flame Fruit. To prove it he points out the notorious names in the room. There is Suleiman the Beheader, a class-A war criminal who fought in the Sea Battle of Dias. There are the former bounty hunters [[abdullah|Abdullah]] and [[jeet|Jeet]], who bombed a government institution. And there is [[bellamy|Bellamy]], who is sponsored by the Donquixote Family.',
         },
       },
     },
     {
       episode: 666,
+      chapter: 734,
       value: {
         title: { it: 'Contro Rebecca', en: 'Against Rebecca' },
         body: {
-          it: 'Nella battaglia reale del blocco D Suleiman mette [[rebecca|Rebecca]] alle strette, mentre il cronista ricorda un eroe della battaglia navale di Dias esiliato dal suo paese come criminale di guerra e diventato un tristo mietitore del lato oscuro del mondo. Ha fatto tutto per il suo paese, le dice Suleiman, e lo amava; come fa lei a respirare in un paese che la odia tanto? Lei risponde che non le importa di essere odiata. Poi [[cavendish|Cavendish]] si addormenta in mezzo al ring, si risveglia con un’altra espressione e abbatte tutti i combattenti ancora in piedi, più veloce di quanto chiunque riesca a vedere, Suleiman compreso. Solo Rebecca riesce a schivarlo.',
-          en: 'In the block D battle royale Suleiman presses [[rebecca|Rebecca]] hard, while the announcer recalls a hero of the Dias naval battle who was exiled from his country as a war criminal and became a grim reaper of the world’s dark side. He did everything for his country, Suleiman tells her, and he loved it; how can she even breathe in a country that hates her so? She answers that she does not mind being hated. Then [[cavendish|Cavendish]] falls asleep in the middle of the ring, wakes with a different look on his face and cuts down every fighter left standing faster than anyone can see, Suleiman among them. Only Rebecca dodges.',
+          it: 'Nella battaglia reale del blocco D Suleiman, un criminale di guerra esiliato, affronta [[rebecca|Rebecca]]. Le dice che tutto quello che ha fatto lo ha fatto per il suo paese, che amava, e le chiede come faccia a vivere in un paese che la disprezza tanto. Poi [[cavendish|Cavendish]] si addormenta nel mezzo dello scontro, si risveglia con un’aria sinistra e abbatte gli altri combattenti più in fretta di quanto riescano a vedere, Suleiman compreso. Solo Rebecca riesce a schivarlo.',
+          en: 'In the block D battle royale Suleiman, an exiled war criminal, fights [[rebecca|Rebecca]]. He tells her that everything he did was for his country, which he loved, and asks how she can live in a country that despises her so. Then [[cavendish|Cavendish]] falls asleep in the middle of the fight, wakes with a sinister look and cuts down the other fighters faster than they can see, Suleiman among them. Only Rebecca dodges.',
         },
       },
     },
     {
       episode: 690,
+      chapter: 753,
       value: {
         title: { it: 'Il bersaglio di Dellinger', en: 'Dellinger’s target' },
         body: {
-          it: 'Mentre i combattenti del colosseo risalgono l’altopiano verso il palazzo, [[dellinger|Dellinger]] ne sceglie uno. Gli sfreccia intorno troppo veloce per essere seguito, punzecchiandolo sul suo passato da boia di guerra, e Suleiman giura che per quanto sia rapido non lo perderà di vista. Poi Dellinger gli si scaglia contro a testa bassa e lo trafigge, e Suleiman crolla. Gli altri combattenti restano a guardare, poi si voltano verso gli ufficiali supremi della famiglia che stanno entrando nella mischia.',
-          en: 'As the colosseum fighters storm up the plateau towards the palace, [[dellinger|Dellinger]] picks out one of them. He darts around Suleiman too fast to follow, needling him about his past as a war executioner, and Suleiman swears that however quick he is, he will not lose sight of him. Then Dellinger rams into him headfirst and runs him through, and Suleiman goes down. The other fighters stare, then turn to face the family’s executives now joining the fight.',
+          it: 'Mentre i combattenti del colosseo risalgono l’altopiano verso il palazzo, [[dellinger|Dellinger]] ne sceglie uno. Prende in giro Suleiman, lo circonda di immagini di sé, poi gli si scaglia contro a testa bassa e lo trafigge con le corna. Suleiman crolla. Gli altri combattenti restano sconvolti, poi si voltano ad affrontare gli altri ufficiali.',
+          en: 'As the colosseum fighters push up the plateau towards the palace, [[dellinger|Dellinger]] picks out one of them. He mocks Suleiman, surrounds him with afterimages of himself, then rams him headfirst and runs him through with his horns. Suleiman goes down. The other fighters are shocked, then turn to face the other officers.',
         },
       },
     },
     {
       episode: 744,
+      chapter: 799,
       value: {
         title: {
           it: 'Con la ciurma di Cavendish',
           en: 'With Cavendish’s crew',
         },
         body: {
-          it: 'Al porto, quando i combattenti del colosseo raggiungono l’enorme nave ammiraglia di [[orlumbus|Orlumbus]], uno dopo l’altro dicono a [[monkey-d-luffy|Rufy]] che vogliono andare per mare con lui: [[hajrudin|Hajrudin]] e i suoi giganti, la flotta di Orlumbus, [[leo|Leo]] e i suoi, la nuova alleanza di [[ideo|Ideo]]. Suleiman si è unito a [[cavendish|Cavendish]], che lo prende a bordo della sua nave; si sono accordati durante i due giorni passati al palazzo. Le ciurme vengono presentate in un ordine tirato a sorte, e la prima sono i Pirati Beautiful, con Suleiman tra i loro membri. Poi [[bartolomeo|Bartolomeo]] chiede a Rufy di prendere tutte e sette le ciurme come suoi sottoposti.',
-          en: 'At the port, as the colosseum fighters reach [[orlumbus|Orlumbus]]’s enormous flagship, one after another they tell [[monkey-d-luffy|Luffy]] they mean to go to sea with him: [[hajrudin|Hajrudin]] and his giants, Orlumbus’s fleet, [[leo|Leo]] and his people, [[ideo|Ideo]]’s new alliance. Suleiman has thrown in his lot with [[cavendish|Cavendish]], who is taking him aboard his ship; they settled it during the two days at the palace. The crews are presented in an order drawn by lot, and the first are the Beautiful Pirates, with Suleiman among their members. Then [[bartolomeo|Bartolomeo]] asks Luffy to take all seven crews on as his subordinates.',
+          it: 'In fuga da Dressrosa, i combattenti del colosseo raggiungono l’enorme nave ammiraglia di [[orlumbus|Orlumbus]], e lì, una ciurma dopo l’altra, dicono a [[monkey-d-luffy|Rufy]] che vogliono mettersi ai suoi ordini: [[hajrudin|Hajrudin]] e i suoi giganti, la flotta di Orlumbus, [[leo|Leo]] e i nani, la nuova alleanza di [[ideo|Ideo]]. Suleiman annuncia di essersi unito a [[cavendish|Cavendish]]. Hanno deciso tutto mentre erano al palazzo. Poi [[bartolomeo|Bartolomeo]] chiede a Rufy di prendere tutte e sette le ciurme come sue sottoposte.',
+          en: 'Fleeing Dressrosa, the colosseum fighters reach [[orlumbus|Orlumbus]]’s enormous flagship, and there, crew after crew, they tell [[monkey-d-luffy|Luffy]] they mean to serve under him: [[hajrudin|Hajrudin]] and his giants, Orlumbus’s fleet, [[leo|Leo]] and the dwarves, [[ideo|Ideo]]’s new alliance. Suleiman announces that he has joined [[cavendish|Cavendish]]. They settled all this during their stay at the palace. Then [[bartolomeo|Bartolomeo]] asks Luffy to take all seven crews on as his subordinates.',
         },
       },
     },
@@ -745,41 +759,44 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Ex cacciatori di taglie', en: 'Former bounty hunters' },
         body: {
-          it: 'Nella sala d’attesa del colosseo [[dagama|Dagama]] sta litigando con [[kelly-funk|Kelly]] e [[bobby-funk|Bobby Funk]] su chi stia tramando per il Frutto Foco Foco, e per dimostrare che lo fanno tutti indica i nomi famigerati presenti. Dopo [[suleiman|Suleiman]] il tagliatore di teste vengono Abdullah e il suo compagno [[jeet|Jeet]]: ex cacciatori di taglie, dice Dagama, che hanno fatto saltare in aria un’istituzione governativa. Poi passa a [[bellamy|Bellamy]] e Bartolomeo, e chiede se qualcuno creda davvero che gente simile non stia tramando niente.',
-          en: 'In the colosseum’s waiting room [[dagama|Dagama]] is quarrelling with [[kelly-funk|Kelly]] and [[bobby-funk|Bobby Funk]] over who is scheming for the Flame-Flame Fruit, and to prove that everyone is, he points out the notorious names in the room. After [[suleiman|Suleiman]] the Beheader come Abdullah and his partner [[jeet|Jeet]]: former bounty hunters, Dagama says, who bombed a government institution. Then he moves on to [[bellamy|Bellamy]] and Bartolomeo, and asks whether anyone really believes that people like these are not plotting something.',
+          it: 'Nella sala d’attesa del colosseo [[dagama|Dagama]] sta litigando con [[kelly-funk|Kelly]] e [[bobby-funk|Bobby Funk]] su chi stia tramando per il Frutto Foco Foco, e per dimostrare che lo fanno tutti indica i nomi famigerati presenti. Ci sono [[suleiman|Suleiman]] il tagliatore di teste, e Abdullah con il suo compagno [[jeet|Jeet]]: ex cacciatori di taglie, dice Dagama, che hanno fatto saltare in aria un’istituzione governativa. Ci sono anche [[bellamy|Bellamy]] e Bartolomeo. Gente così, sostiene Dagama, ha di sicuro un piano.',
+          en: 'In the colosseum’s waiting room [[dagama|Dagama]] is quarrelling with [[kelly-funk|Kelly]] and [[bobby-funk|Bobby Funk]] over who is scheming for the Flame-Flame Fruit, and to prove that everyone is, he points out the notorious names in the room. There is [[suleiman|Suleiman]] the Beheader, and there are Abdullah and his partner [[jeet|Jeet]]: former bounty hunters, Dagama says, who bombed a government institution. There are [[bellamy|Bellamy]] and Bartolomeo too. People like these, Dagama holds, are sure to have a plan.',
         },
       },
     },
     {
       episode: 637,
+      chapter: 708,
       value: {
         title: {
           it: 'Di fronte e alle spalle',
           en: 'From the front and from behind',
         },
         body: {
-          it: 'Nella battaglia reale del blocco B Abdullah affronta gli avversari di fronte mentre [[jeet|Jeet]] li colpisce alle spalle, e quando una delle vittime li chiama vigliacchi, i due ridono che il suono della parola gli piace. Il cronista li chiama una coppia di malvagi. Con gli stessi trucchi sporchi mettono fuori gioco anche [[tank-lepanto|Tank Lepanto]], capitano dell’Esercito di autodifesa di Dressrosa, tra le proteste del pubblico, poi restano sul ring a sfidare chiunque voglia sanguinare a farsi avanti. Si fa avanti [[bellamy|Bellamy]], che li abbatte tutti e due, e il pubblico lo chiama atroce.',
-          en: 'In the block B battle royale Abdullah takes on fighters from the front while [[jeet|Jeet]] cuts them down from behind, and when one of their victims calls them cowards, the pair only laugh that they like the sound of it. The announcer calls them a pair of evils. With the same dirty tricks they put [[tank-lepanto|Tank Lepanto]], captain of Dressrosa’s Self-Defense Army, out of the tournament, to the crowd’s outrage, then stand in the ring daring anyone who wants to bleed to come at them. [[bellamy|Bellamy]] does, and takes them both down, and the crowd calls it atrocious.',
+          it: 'Nella battaglia reale del blocco B Abdullah affronta gli avversari di fronte mentre [[jeet|Jeet]] li colpisce alle spalle. Una delle vittime protesta che così è barare, e Abdullah dice quanto gli piaccia il rumore della battaglia. Con i loro trucchi sporchi i due mettono fuori gioco anche [[tank-lepanto|Tank Lepanto]], comandante dell’Esercito di autodifesa di Dressrosa: il pubblico invoca il suo nome e dice che quei due giocano sempre sporco. Poi compare [[bellamy|Bellamy]], che li abbatte tutti e due, e il pubblico grida alla sua crudeltà.',
+          en: 'In the block B battle royale Abdullah takes on fighters from the front while [[jeet|Jeet]] strikes them from behind. One of their victims protests that this is cheating, and Abdullah says how much he loves the sound of fighting. With their dirty tricks the two also put [[tank-lepanto|Tank Lepanto]], captain of Dressrosa’s Self-Defence Army, out of the tournament: the crowd calls out his name and says that those two always play dirty. Then [[bellamy|Bellamy]] appears and defeats them both, and the crowd cries out at his cruelty.',
         },
       },
     },
     {
       episode: 689,
+      chapter: 752,
       value: {
         title: { it: 'Fuori dal pozzo', en: 'Out of the well' },
         body: {
-          it: 'Abdullah e [[jeet|Jeet]] cadono da [[ucy|Ucy]] all’imbocco della scorciatoia che [[kelly-funk|Kelly Funk]] indica a [[monkey-d-luffy|Rufy]], e sentono i fratelli vantarsi che ci è cascato. Il tunnel è un pozzo senza uscita; quando dentro compare [[donquixote-doflamingo|Do Flamingo]] e spara al toro, i due lo colpiscono alle spalle con lama e punta, e lui si rivela una marionetta di fili. Tirano fuori dall’acqua Rufy, [[trafalgar-law|Law]] e il toro, e raccontano come un Do Flamingo abbia tolto di mezzo Kelly in un attimo quando loro sono andati a fermarlo. Poi Abdullah riferisce che i combattenti del colosseo hanno già raggiunto il secondo livello.',
-          en: 'Abdullah and [[jeet|Jeet]] fall off [[ucy|Ucy]] at the mouth of the shortcut [[kelly-funk|Kelly Funk]] shows [[monkey-d-luffy|Luffy]], and overhear the brothers gloating that he fell for it. The tunnel is a dead-end well; when [[donquixote-doflamingo|Doflamingo]] appears inside and fires at the bull, the two of them slash and stab him from behind, and he turns out to be a string puppet. They pull Luffy, [[trafalgar-law|Law]] and the bull out of the water, and tell them how a Doflamingo took Kelly out in a split second when they went to stop him. Then Abdullah reports that the colosseum fighters have already reached the second level.',
+          it: 'Abdullah e [[jeet|Jeet]] cadono da [[ucy|Ucy]] all’imbocco della scorciatoia che [[kelly-funk|Kelly Funk]] indica a [[monkey-d-luffy|Rufy]]. Il tunnel è un pozzo senza uscita; quando dentro compare [[donquixote-doflamingo|Do Flamingo]] e spara al toro, i due lo colpiscono alle spalle con lama e punta, e lui si rivela fatto di fili. Tirano fuori dall’acqua Rufy, [[trafalgar-law|Law]] e il toro, e spiegano che Kelly li ha traditi e che poi un Do Flamingo di fili lo ha abbattuto. Abdullah riferisce anche che i combattenti del colosseo hanno già raggiunto il secondo livello.',
+          en: 'Abdullah and [[jeet|Jeet]] fall off [[ucy|Ucy]] at the mouth of the shortcut [[kelly-funk|Kelly Funk]] shows [[monkey-d-luffy|Luffy]]. The tunnel is a dead-end well; when [[donquixote-doflamingo|Doflamingo]] appears inside and fires at the bull, the two of them slash and stab him from behind, and he turns out to be made of string. They pull Luffy, [[trafalgar-law|Law]] and the bull out of the water, and explain that Kelly betrayed them and that a Doflamingo made of string then cut him down. Abdullah also reports that the colosseum fighters have already reached the second level.',
         },
       },
     },
     {
       episode: 744,
+      chapter: 799,
       value: {
         title: { it: 'Una nuova alleanza', en: 'A new alliance' },
         body: {
-          it: 'Al porto, quando i combattenti del colosseo raggiungono l’enorme nave ammiraglia di [[orlumbus|Orlumbus]], uno dopo l’altro dicono a [[monkey-d-luffy|Rufy]] che vogliono andare per mare con lui. [[ideo|Ideo]] ha stretto un’alleanza con [[blue-gilly|Blue Gilly]], Abdullah e [[jeet|Jeet]]: non possono dirsi campioni, spiegano, senza battersi con i pirati. Quando le ciurme vengono presentate, in un ordine tirato a sorte, i quattro compaiono come l’Alleanza di arti marziali della palestra XXX, con Ideo come rappresentante. Poi [[bartolomeo|Bartolomeo]] chiede a Rufy di prendere tutte e sette le ciurme come suoi sottoposti.',
-          en: 'At the port, as the colosseum fighters reach [[orlumbus|Orlumbus]]’s enormous flagship, one after another they tell [[monkey-d-luffy|Luffy]] they mean to go to sea with him. [[ideo|Ideo]] has joined hands with [[blue-gilly|Blue Gilly]], Abdullah and [[jeet|Jeet]]: they cannot call themselves champions, they explain, without fighting pirates. When the crews are presented, in an order drawn by lot, the four appear as the XXX Gym Martial Arts Alliance, with Ideo as its representative. Then [[bartolomeo|Bartolomeo]] asks Luffy to take all seven crews on as his subordinates.',
+          it: 'In fuga da Dressrosa, i combattenti del colosseo raggiungono l’enorme nave ammiraglia di [[orlumbus|Orlumbus]], e lì, una ciurma dopo l’altra, dicono a [[monkey-d-luffy|Rufy]] che vogliono mettersi ai suoi ordini. [[ideo|Ideo]] ha stretto un’alleanza con [[blue-gilly|Blue Gilly]], Abdullah e [[jeet|Jeet]], e i quattro si presentano insieme come l’Alleanza di arti marziali della palestra XXX, con Ideo come rappresentante. Lo avevano deciso mentre erano al palazzo. Poi [[bartolomeo|Bartolomeo]] chiede a Rufy di prendere tutte e sette le ciurme come sue sottoposte.',
+          en: 'Fleeing Dressrosa, the colosseum fighters reach [[orlumbus|Orlumbus]]’s enormous flagship, and there, crew after crew, they tell [[monkey-d-luffy|Luffy]] they mean to serve under him. [[ideo|Ideo]] has joined forces with [[blue-gilly|Blue Gilly]], Abdullah and [[jeet|Jeet]], and the four come forward together as the XXX Gym Martial Arts Alliance, with Ideo as its representative. They had settled it during their stay at the palace. Then [[bartolomeo|Bartolomeo]] asks Luffy to take all seven crews on as his subordinates.',
         },
       },
     },
@@ -791,41 +808,44 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Nominati in un fiato', en: 'Named in one breath' },
         body: {
-          it: 'Accusato da [[kelly-funk|Kelly]] e [[bobby-funk|Bobby Funk]] di comprarsi gli alleati, [[dagama|Dagama]] ribatte che nella sala d’attesa del colosseo tutti vogliono il Frutto Foco Foco e tutti stanno tramando qualcosa, e passa in rassegna i nomi famigerati presenti. C’è [[suleiman|Suleiman]] il tagliatore di teste, criminale di guerra della battaglia navale di Dias. Ci sono Jeet e il suo compagno [[abdullah|Abdullah]], ex cacciatori di taglie che hanno fatto saltare in aria un’istituzione governativa. E ci sono [[bellamy|Bellamy]] e Bartolomeo. È da pazzi, conclude Dagama, pensare che non abbiano un piano.',
-          en: 'Accused by [[kelly-funk|Kelly]] and [[bobby-funk|Bobby Funk]] of buying himself allies, [[dagama|Dagama]] retorts that everyone in the colosseum’s waiting room wants the Flame-Flame Fruit and everyone is plotting something, and he runs through the notorious names present. There is [[suleiman|Suleiman]] the Beheader, a war criminal from the Sea Battle of Dias. There are Jeet and his partner [[abdullah|Abdullah]], former bounty hunters who bombed a government institution. And there are [[bellamy|Bellamy]] and Bartolomeo. It would be crazy, Dagama concludes, to think they have no plan.',
+          it: 'Accusato da [[kelly-funk|Kelly]] e [[bobby-funk|Bobby Funk]] di comprarsi gli alleati, [[dagama|Dagama]] ribatte che nella sala d’attesa del colosseo tutti vogliono il Frutto Foco Foco e tutti stanno tramando qualcosa, e passa in rassegna i nomi famigerati presenti. C’è [[suleiman|Suleiman]] il tagliatore di teste, criminale di guerra della battaglia navale di Dias. Ci sono Jeet e il suo compagno [[abdullah|Abdullah]], ex cacciatori di taglie che hanno fatto saltare in aria un’istituzione governativa. E ci sono [[bellamy|Bellamy]] e Bartolomeo. Gente così, sostiene Dagama, ha di sicuro un piano.',
+          en: 'Accused by [[kelly-funk|Kelly]] and [[bobby-funk|Bobby Funk]] of buying himself allies, [[dagama|Dagama]] retorts that everyone in the colosseum’s waiting room wants the Flame-Flame Fruit and everyone is plotting something, and he runs through the notorious names present. There is [[suleiman|Suleiman]] the Beheader, a war criminal from the Sea Battle of Dias. There are Jeet and his partner [[abdullah|Abdullah]], former bounty hunters who bombed a government institution. And there are [[bellamy|Bellamy]] and Bartolomeo. People like these, Dagama holds, are sure to have a plan.',
         },
       },
     },
     {
       episode: 637,
+      chapter: 708,
       value: {
-        title: {
-          it: 'Vigliacchi, e fieri di esserlo',
-          en: 'Cowards, and proud of it',
-        },
+        title: { it: 'Quei due giocano sporco', en: 'Those two play dirty' },
         body: {
-          it: 'Nella battaglia reale del blocco B [[abdullah|Abdullah]] tiene impegnati gli avversari di fronte, e Jeet arriva alle loro spalle e li abbatte. Una delle vittime grida che sono dei vigliacchi; ai due la parola piace. Il cronista li chiama una coppia di malvagi che batte gli uomini forti due alla volta, e con gli stessi trucchi sporchi eliminano perfino [[tank-lepanto|Tank Lepanto]], capitano dell’Esercito di autodifesa di Dressrosa, mentre il pubblico protesta. Poi restano a sfidare chiunque voglia sanguinare. Arriva [[bellamy|Bellamy]], che li mette al tappeto tutti e due, e il pubblico lo acclama come atroce e malvagio.',
-          en: 'In the block B battle royale [[abdullah|Abdullah]] keeps their opponents busy from the front, and Jeet comes in behind them and cuts them down. One of their victims yells that they are cowards; the two of them like the sound of that. The announcer calls them a pair of evils who beat strong men two at a time, and with the same dirty tricks they even put out [[tank-lepanto|Tank Lepanto]], captain of Dressrosa’s Self-Defense Army, while the crowd protests. Then they stand daring anyone who wants to bleed. [[bellamy|Bellamy]] comes, puts them both down, and the crowd hails him as atrocious and evil.',
+          it: 'Nella battaglia reale del blocco B [[abdullah|Abdullah]] tiene impegnati gli avversari di fronte, e Jeet li colpisce alle spalle. Una delle vittime protesta che così è barare, ma i due continuano e con gli stessi trucchi sporchi eliminano perfino [[tank-lepanto|Tank Lepanto]], comandante dell’Esercito di autodifesa di Dressrosa. Il pubblico dice che quei due giocano sempre sporco. Poi compare [[bellamy|Bellamy]], che li mette al tappeto tutti e due, e il pubblico grida alla sua crudeltà.',
+          en: 'In the block B battle royale [[abdullah|Abdullah]] keeps their opponents busy from the front, and Jeet strikes them from behind. One of their victims protests that this is cheating, but the two carry on, and with the same dirty tricks they even put out [[tank-lepanto|Tank Lepanto]], captain of Dressrosa’s Self-Defence Army. The crowd says that those two always play dirty. Then [[bellamy|Bellamy]] appears and puts them both down, and the crowd cries out at his cruelty.',
         },
       },
     },
     {
       episode: 685,
+      chapter: 749,
       value: {
         title: { it: 'Un passaggio sul toro', en: 'A ride on the bull' },
         body: {
-          it: 'Quando il gigante di pietra [[pica|Pica]] solleva il braccio sull’altopiano, [[monkey-d-luffy|Rufy]] ci risale sopra in groppa a [[ucy|Ucy]], diretto al palazzo, e dietro di lui ci sono Jeet e [[abdullah|Abdullah]] che esultano. Jeet si scusa per non essersi presentato prima: lui è Jeet, e l’omone alle sue spalle è Abdullah. Rufy, che non l’ha chiesto, gli dice di scendere perché così il toro fa più fatica a correre. Sono ancora in groppa quando Rufy manda in frantumi la testa di pietra di Pica, e quando Pica esce dalla pietra e cala su di loro una spada gigantesca, Rufy solleva il toro fuori dalla traiettoria e [[roronoa-zoro|Zoro]] para il colpo successivo con una spada sola.',
-          en: 'When the stone giant [[pica|Pica]] raises his arm over the plateau, [[monkey-d-luffy|Luffy]] rides [[ucy|Ucy]] straight up it towards the palace, and Jeet and [[abdullah|Abdullah]] are riding along behind him, cheering. Jeet apologises for not introducing himself sooner: he is Jeet, and the big man behind him is Abdullah. Luffy, who never asked, tells them to get off because they are making it harder for the bull to run. They are still aboard when Luffy shatters Pica’s stone head, and when Pica steps out of the stone and swings a giant sword at them, Luffy lifts the bull clear and [[roronoa-zoro|Zoro]] stops the next blow with a single sword.',
+          it: 'Quando il gigante di pietra [[pica|Pica]] cala il braccio sui combattenti, [[monkey-d-luffy|Rufy]] ci risale sopra in groppa a [[ucy|Ucy]], diretto al palazzo, e dietro di lui ci sono Jeet e [[abdullah|Abdullah]], saliti anche loro, che esultano. Rufy urla loro di scendere. Sono ancora in groppa quando Rufy manda in frantumi la testa di pietra di Pica. Pica esce dalla pietra e cala su di loro una spada gigantesca: Rufy si mette sotto il toro e lo scaglia fuori dalla traiettoria, e [[roronoa-zoro|Zoro]] para il colpo successivo con una spada sola.',
+          en: 'When the stone giant [[pica|Pica]] brings his arm down on the fighters, [[monkey-d-luffy|Luffy]] rides [[ucy|Ucy]] straight up it towards the palace, and Jeet and [[abdullah|Abdullah]], who have climbed on as well, are cheering behind him. Luffy yells at them to get off. They are still aboard when Luffy shatters Pica’s stone head. Pica steps out of the stone and swings a giant sword at them: Luffy gets under the bull and throws it clear, and [[roronoa-zoro|Zoro]] stops the next blow with a single sword.',
         },
       },
     },
     {
       episode: 689,
+      chapter: 752,
       value: {
-        title: { it: 'Salvati da un burattino', en: 'Saved by a puppet' },
+        title: {
+          it: 'Il Do Flamingo di fili',
+          en: 'The Doflamingo made of string',
+        },
         body: {
-          it: 'Jeet e [[abdullah|Abdullah]] cadono da [[ucy|Ucy]] all’ingresso della scorciatoia di [[kelly-funk|Kelly Funk]], e sentono i fratelli ridere di quanto sia stato facile ingannare [[monkey-d-luffy|Rufy]]. Nel pozzo senza uscita trovano [[donquixote-doflamingo|Do Flamingo]] che spara al toro, e lo colpiscono alle spalle: è solo una marionetta di fili. Tirano fuori dall’acqua Rufy, [[trafalgar-law|Law]] e il toro, e Jeet racconta che Kelly li stava prendendo in giro: quando hanno provato a fermarlo, il famigerato assassino è stato tolto di mezzo in un attimo da un altro Do Flamingo.',
-          en: 'Jeet and [[abdullah|Abdullah]] fall off [[ucy|Ucy]] at the entrance of [[kelly-funk|Kelly Funk]]’s shortcut, and hear the brothers laughing at how easily [[monkey-d-luffy|Luffy]] was fooled. In the dead-end well they find [[donquixote-doflamingo|Doflamingo]] shooting at the bull, and strike him from behind: he is only a string puppet. They pull Luffy, [[trafalgar-law|Law]] and the bull out of the water, and Jeet tells them Kelly was fooling them all: when the two of them tried to stop him, the infamous assassin was taken out in a split second by another Doflamingo.',
+          it: 'Jeet e [[abdullah|Abdullah]] cadono da [[ucy|Ucy]] all’ingresso della scorciatoia di [[kelly-funk|Kelly Funk]]. Nel pozzo senza uscita trovano [[donquixote-doflamingo|Do Flamingo]] che spara al toro, e lo colpiscono alle spalle: è fatto di fili. Tirano fuori dall’acqua [[monkey-d-luffy|Rufy]], [[trafalgar-law|Law]] e il toro, e Jeet racconta che Kelly li ha traditi e che poi un Do Flamingo di fili lo ha abbattuto.',
+          en: 'Jeet and [[abdullah|Abdullah]] fall off [[ucy|Ucy]] at the entrance of [[kelly-funk|Kelly Funk]]’s shortcut. In the dead-end well they find [[donquixote-doflamingo|Doflamingo]] shooting at the bull, and strike him from behind: he is made of string. They pull [[monkey-d-luffy|Luffy]], [[trafalgar-law|Law]] and the bull out of the water, and Jeet says that Kelly betrayed them and that a Doflamingo made of string then cut him down.',
         },
       },
     },
@@ -836,8 +856,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Due fratelli da Kano', en: 'Two brothers from Kano' },
         body: {
-          it: 'Nella sala d’attesa del colosseo uno sconosciuto con la barba finta, [[monkey-d-luffy|Rufy]] iscritto con il nome di Lucy, stende uno dei gladiatori più acclamati, e una guardia fa per squalificarlo. Due uomini si mettono in mezzo, e la folla li riconosce subito: sono Boo e suo fratello [[sai|Sai]] della famiglia Chinjao, dal regno di Kano, e con loro c’è il leggendario [[don-chinjao|Don Chinjao]]. Ha cominciato quello grosso, dicono, quindi è lui che deve andarsene. Quando Rufy li ringrazia, Sai gli si scaglia contro solo per quella parola. Boo trattiene il fratello e si scusa con lo sconosciuto: si scalda facilmente.',
-          en: 'In the colosseum’s waiting room a stranger in a fake beard, [[monkey-d-luffy|Luffy]] entered under the name Lucy, knocks down one of the house’s star gladiators, and a guard moves to disqualify him. Two men step in, and the crowd knows them at once: Boo and his brother [[sai|Sai]] of the Chinjao Family, from the Kano Kingdom, with the legendary [[don-chinjao|Don Chinjao]] beside them. The big one started it, they say, so he is the one who has to go. When Luffy thanks them, Sai flies at him for saying the word at all. Boo holds his brother back and apologises to the stranger: he is easily excited.',
+          it: 'Nella sala d’attesa del colosseo uno sconosciuto con la barba finta, [[monkey-d-luffy|Rufy]] iscritto con il nome di Lucy, stende un enorme gladiatore, e un addetto fa per squalificarlo. Si mette in mezzo la famiglia Chinjao, del Paese di Kano: Boo e suo fratello [[sai|Sai]], con accanto [[don-chinjao|Don Chinjao]]. Ha cominciato quello grosso, dicono, quindi è lui che va buttato fuori. Quando Rufy li ringrazia, Sai gli si scaglia contro proprio per questo. Boo trattiene il fratello e si scusa con lo sconosciuto: Sai, gli spiega, si scalda facilmente.',
+          en: 'In the colosseum’s waiting room a stranger in a fake beard, [[monkey-d-luffy|Luffy]] entered under the name Lucy, knocks out a huge gladiator, and a staff member moves to disqualify him. The Chinjao Family of Kano Country steps in: Boo and his brother [[sai|Sai]], with [[don-chinjao|Don Chinjao]] beside them. The big man started it, they say, so he is the one who should be thrown out. When Luffy thanks them, Sai flies at him for doing so. Boo holds his brother back and apologises to the stranger: Sai, he explains, is easily fired up.',
         },
       },
     },
@@ -847,21 +867,22 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Secoli di storia', en: 'Centuries of history' },
         body: {
-          it: 'Nel blocco C il cronista dice che la Flotta Happo, con i suoi secoli di storia, è semplicemente imbattibile, e Boo lo dimostra: con un solo pugno della sua arte marziale manda a volare [[kelly-funk|Kelly Funk]], e mentre lo fa lo chiama gamberetto. Poi se la prende con il fratello minore dell’assassino, che gli volta le spalle e lo implora di non combattere perché non ha mai fatto a botte in vita sua, e gli cala addosso un’ascia rivestita di ambizione. L’ascia si spezza. Mentre Boo si chiede quanto sia duro quel corpo, Kelly torna ingrandito, come un altro uomo, e lo tempesta di pugni finché non perde i sensi.',
-          en: 'In block C the announcer says the Happo Navy, with its centuries of history, is simply unbeatable, and Boo shows why: a single punch of his martial art sends [[kelly-funk|Kelly Funk]] flying, and he calls the boxer a shrimp while he does it. He turns next on the assassin’s younger brother, who turns his back and begs not to fight, since he has never been in a fight in his life, and brings an axe coated in Armament Haki down on him. The axe breaks. While Boo is still wondering how hard that body is, Kelly comes back bigger, like a different man, and batters him until he is out cold.',
+          it: 'Nel blocco C il cronista esalta la Flotta Happo e i suoi secoli di esperienza nelle arti marziali. Boo scaraventa via [[kelly-funk|Kelly Funk]] con un solo pugno, e gli dà del tappo. Poi se la prende con il fratello minore dell’assassino, che gli volta le spalle e dice di non aver mai fatto a botte, e Boo gli cala addosso un’ascia rinforzata con l’Haki dell’Armatura. L’ascia si spezza. Mentre Boo si chiede quanto sia duro quel corpo, quello che sembra un Kelly molto più grosso gli si rivolta contro e lo tempesta di pugni finché non perde i sensi.',
+          en: 'In block C the announcer praises the Happo Navy and its centuries of martial experience. Boo sends [[kelly-funk|Kelly Funk]] flying with a single punch, and calls him a midget. He turns next on the assassin’s younger brother, who turns his back and says he has never been in a fight, and brings an axe infused with Armament Haki down on him. The axe breaks. While Boo is still wondering how hard that body is, what looks like a much bigger Kelly turns on him and batters him until he is out cold.',
         },
       },
     },
     {
       episode: 660,
+      chapter: 728,
       value: {
         title: {
           it: 'Un nipote che nessuno ricorda',
           en: 'A grandson nobody remembers',
         },
         body: {
-          it: 'Eliminato dal torneo, Boo precipita in una discarica sotto il colosseo, dove ritrova suo fratello [[sai|Sai]] e il nonno [[don-chinjao|Don Chinjao]]. Laggiù la famiglia Chinjao confessa perché è venuta: la Flotta Happo è stata mandata dal re di Kano a smantellare il traffico d’armi che tiene in guerra il suo paese, e l’intermediario che lo gestisce, Joker, è [[donquixote-doflamingo|Do Flamingo]]. Poi qualcosa di appiccicoso trascina via Sai. Poco dopo il corpo di Boo si muove da solo, trasformato in un giocattolo, e lui grida al nonno di aiutarlo. Il nonno, nella stessa discarica, sta dicendo a un altro prigioniero che gli sarebbe piaciuto avere un nipote.',
-          en: 'Knocked out of the tournament, Boo is dropped into a junkyard beneath the colosseum, where he finds his brother [[sai|Sai]] and their grandfather [[don-chinjao|Don Chinjao]]. Down there the Chinjao Family admits what it came for: the Happo Navy was sent by the king of Kano to break the arms trade that keeps his country at war, and the broker who runs it, Joker, is [[donquixote-doflamingo|Doflamingo]]. Then something sticky drags Sai away. Soon after, Boo’s body starts moving on its own, turned into a toy, and he cries out for his grandfather to help him. His grandfather, in the same junkyard, is telling another prisoner that he wishes he had a grandson.',
+          it: 'Eliminato dal torneo, Boo precipita in una fossa piena di giocattoli rotti sotto il colosseo, dove ritrova suo fratello [[sai|Sai]] e il nonno [[don-chinjao|Don Chinjao]]. Laggiù la famiglia Chinjao spiega perché è venuta: il re di Kano ha ordinato alla Flotta Happo di stroncare il traffico d’armi di [[donquixote-doflamingo|Do Flamingo]], che rifornisce i nemici del paese. Poi qualcosa di appiccicoso trascina via Sai. Più tardi Boo viene trasformato in un giocattolo: in preda al panico perché il corpo si muove da solo, spera in silenzio che il nonno venga a salvarlo. Il nonno, nella stessa fossa, sta dicendo a un altro prigioniero che non ha nipoti a cui lasciare la flotta.',
+          en: 'Knocked out of the tournament, Boo is dropped into a pit full of broken toys beneath the colosseum, where he finds his brother [[sai|Sai]] and their grandfather [[don-chinjao|Don Chinjao]]. Down there the Chinjao Family says why it came: the king of Kano ordered the Happo Navy to break the weapons trade [[donquixote-doflamingo|Doflamingo]] runs, which supplies his country’s enemies. Then something sticky drags Sai away. Later Boo is turned into a toy: panicking as his body moves on its own, he silently wishes his grandfather would come to save him. His grandfather, in the same pit, is telling another prisoner that he has no grandchildren to leave his fleet to.',
         },
       },
     },
@@ -870,12 +891,13 @@ export const dressrosaChronicles = {
   'tank-lepanto': [
     {
       episode: 636,
+      chapter: 708,
       value: {
         title: { it: 'Soldi facili', en: 'Easy money' },
         body: {
-          it: 'Il blocco B si riempie dei nomi che il pubblico è venuto a vedere, e fra questi c’è Tank Lepanto, il comandante dell’Esercito di autodifesa della stessa Dressrosa. Suonata la campana, si schiera con [[dagama|Dagama]], lo stratega di Prodence che raduna combattenti da tutto il ring a fare da scudo a [[elizabello-ii|Elizabello II]] mentre il re carica il suo pugno. [[bellamy|Bellamy]] gli chiede se al comandante dell’esercito di Dressrosa stia bene aiutare lo stratega di un altro paese. È il denaro a far girare il mondo, risponde Tank, e con il permesso di Dagama attacca Bellamy per primo: meglio i soldi facili che un grande sogno.',
+          it: 'Il blocco B si riempie di nomi da tenere d’occhio, e fra questi c’è Tank Lepanto, il comandante dell’Esercito di autodifesa della stessa Dressrosa. Suonata la campana, si schiera con [[dagama|Dagama]], lo stratega di Prodence, i cui alleati fanno da scudo a [[elizabello-ii|Elizabello II]] mentre il re prepara il suo pugno. [[bellamy|Bellamy]] lo schernisce: il comandante dell’esercito di Dressrosa aiuta lo stratega di un altro paese. È il denaro a far girare il mondo, risponde Tank, che preferisce i soldi facili a un grande sogno, e i due si scontrano.',
 
-          en: 'Block B fills with the names the crowd has come to see, and among them is Tank Lepanto, military captain of Dressrosa’s own Self-Defence Army. Once the bell goes he sides with [[dagama|Dagama]], the Prodence tactician who has fighters from all over the ring shielding [[elizabello-ii|Elizabello II]] while the king charges his punch. [[bellamy|Bellamy]] asks whether it is all right for the captain of Dressrosa’s army to help a tactician from another country. Money makes the world go round, Tank answers, and with Dagama’s leave he goes for Bellamy first: he would rather take easy money than chase a big dream.',
+          en: 'Block B fills with names to watch, and among them is Tank Lepanto, military captain of Dressrosa’s own Self-Defence Army. Once the bell goes he sides with [[dagama|Dagama]], the Prodence tactician, whose allies shield [[elizabello-ii|Elizabello II]] while the king prepares his punch. [[bellamy|Bellamy]] mocks him: the captain of Dressrosa’s army is helping a tactician from another country. Money makes the world go round, answers Tank, who would rather take easy money than chase a big dream, and the two of them clash.',
         },
       },
     },
@@ -883,10 +905,10 @@ export const dressrosaChronicles = {
       episode: 637,
       chapter: 708,
       value: {
-        title: { it: 'La coppia dei malvagi', en: 'The pair of evils' },
+        title: { it: 'Trucchi sporchi', en: 'Dirty tricks' },
         body: {
-          it: 'Mentre i combattenti del blocco B si logorano a vicenda, [[abdullah|Abdullah]] e [[jeet|Jeet]] si ritrovano davanti Tank Lepanto. Il pubblico non ci può credere: il comandante dell’Esercito di autodifesa di Dressrosa va giù ed è eliminato, e qualcuno grida il suo nome. Il cronista chiama i due vincitori la coppia dei malvagi e dice che continuano a usare trucchi sporchi. Gli uomini di [[dagama|Dagama]] fanno ancora da scudo a [[elizabello-ii|Elizabello II]], che carica il suo pugno, mentre la coppia che ha steso il forzuto Tank resta in mezzo al ring a cercare la prossima vittima.',
-          en: 'While the fighters of block B wear each other down, [[abdullah|Abdullah]] and [[jeet|Jeet]] square up to Tank Lepanto. The crowd can hardly believe it: the military captain of Dressrosa’s Self-Defence Army goes down and is out of the tournament, and someone cries out for Captain Tank. The announcer calls the two winners the pair of evils and says they keep using dirty tricks. [[dagama|Dagama]]’s men are still shielding [[elizabello-ii|Elizabello II]] as he charges his punch, while the pair who took the strong man down stand in the middle of the ring looking for their next victim.',
+          it: 'Mentre i combattenti del blocco B si logorano a vicenda, [[abdullah|Abdullah]] e [[jeet|Jeet]] stendono Tank Lepanto: il comandante dell’Esercito di autodifesa di Dressrosa è eliminato. Dal pubblico si grida il suo nome, e c’è chi dice che quei due giocano sempre sporco. In campo restano una trentina di combattenti, e [[dagama|Dagama]] è sicuro: finché il suo regno ha il Pugno del Re, vincerà.',
+          en: 'While the fighters of block B wear each other down, [[abdullah|Abdullah]] and [[jeet|Jeet]] lay Tank Lepanto out: the military captain of Dressrosa’s Self-Defence Army is eliminated. People in the crowd call out his name, and some say those two always play dirty. About thirty fighters are left, and [[dagama|Dagama]] is sure: as long as his kingdom has the King Punch, it will win.',
         },
       },
     },
@@ -895,12 +917,12 @@ export const dressrosaChronicles = {
       chapter: 726,
       value: {
         title: {
-          it: 'Il capitano che riconobbe il suo re',
+          it: 'Il comandante che riconobbe il suo re',
           en: 'The captain who knew his king',
         },
         body: {
-          it: 'Gli eliminati precipitano in una discarica sotto il colosseo, e Tank Lepanto si avvicina a un vecchio gladiatore e gli chiede, scusandosi se sbaglia, se non sia lui l’ex re di Dressrosa. Lo è: il vecchio si toglie il travestimento e Tank piange di gioia nel vederlo vivo. Da quando c’è il nuovo re Tank lavora per lui, e comincia a dirlo, ma il vecchio lo ferma: lo sa, e sa perché Tank è rimasto. Quando [[dagama|Dagama]] accusa il vecchio re delle guerre che sono seguite alla sua caduta, Tank lo zittisce: nessuno che non c’era sa che cosa sia successo davvero quel giorno.',
-          en: 'The fighters knocked out of the tournament are dropped into a junkyard under the colosseum, and Tank Lepanto walks up to an old gladiator and asks, apologising in case he is wrong, whether he is not the former king of Dressrosa. He is: the old man takes off his disguise, and Tank weeps to see him alive. Tank has served the new king ever since, and starts to say so, but the old man stops him: he knows, and he knows why Tank stayed. When [[dagama|Dagama]] blames the old king for the wars that followed his fall, Tank shouts him down: nobody who was not there knows what really happened that day.',
+          it: 'Gli eliminati vengono scaricati in una fossa piena di giocattoli rotti, sotto il colosseo, e Tank Lepanto, che un tempo serviva nell’esercito del re, si avvicina esitante a un vecchio gladiatore e gli chiede se non sia lui l’ex re di Dressrosa. Lo è: il vecchio si toglie l’elmo, e Tank piange di gioia. Tank era entrato nel torneo per vegliare su [[rebecca|Rebecca]]. Quando [[dagama|Dagama]] accusa il vecchio re delle guerre che sono seguite alla sua caduta, Tank lo zittisce: Dagama non sa che cosa sia successo davvero. Il vecchio li ferma tutti e due.',
+          en: 'The losers are dumped into a pit full of broken toys under the colosseum, and Tank Lepanto, who once served in the king’s army, steps up to an old gladiator and hesitantly asks whether he is not the former king of Dressrosa. He is: the old man takes off his helmet, and Tank weeps for joy. Tank had entered the tournament to keep watch over [[rebecca|Rebecca]]. When [[dagama|Dagama]] blames the old king for the wars that followed his fall, Tank shouts him down: Dagama does not know what really happened. The old man stops them both.',
         },
       },
     },
@@ -908,15 +930,16 @@ export const dressrosaChronicles = {
   'wicca': [
     {
       episode: 640,
+      chapter: 711,
       value: {
         title: { it: 'Una fata con la spada', en: 'A fairy with a sword' },
         body: {
-          it: 'Nella città portuale di Acacia [[roronoa-zoro|Zoro]] insegue per le strade la spada che gli hanno rubato, finché la ladra non va a sbattere e lui la acchiappa. Non è un giocattolo, protesta: è Wicca della tribù dei Tontatta, e lui non deve dire a nessuno di averla vista. Gli isolani chiamano fate quelli del suo popolo e regalano loro delle cose, spiega, e poi non riesce più a smettere di spiegare. È una ricognitrice, ha visto la famiglia Donquijote partire per attaccare la nave dei Cappello di Paglia, e con una caviglia storta ha bisogno che Zoro la porti dal suo comandante al campo di fiori.',
-          en: 'In the port town of Acacia [[roronoa-zoro|Zoro]] chases his stolen sword through the streets until the thief crashes and he catches her. She is not a toy, she protests: she is Wicca of the Tontatta tribe, and he must tell nobody that he saw her. The islanders call her people fairies and give them things, she explains, and then she cannot stop explaining. She is a scout, she has seen the Donquixote Family setting out to attack the Straw Hats’ ship, and with a twisted ankle she needs Zoro to carry her to her commander at the flower field.',
+          it: 'Nella città portuale di Acacia [[roronoa-zoro|Zoro]] insegue per le strade la spada che gli hanno rubato, finché la ladra cade e lui la acchiappa. La presunta fata è Wicca, una nana della tribù dei Tontatta, che fa la ricognitrice. Ha scoperto che la famiglia Donquijote sta andando ad attaccare la nave dei Cappello di Paglia, e con una caviglia slogata ha bisogno che Zoro la porti al campo di fiori a fare rapporto.',
+          en: 'In the port town of Acacia [[roronoa-zoro|Zoro]] chases his stolen sword through the streets until the thief falls and he catches her. The supposed fairy is Wicca, a dwarf of the Tontatta tribe, who works as a scout. She has found out that the Donquixote Family is on its way to attack the Straw Hats’ ship, and with a sprained ankle she needs Zoro to carry her to the flower field to report.',
         },
       },
     },
-    LEFT_NO_SWORDS,
+    THREE_AT_THE_TOP,
     {
       episode: 667,
       chapter: 735,
@@ -941,8 +964,8 @@ export const dressrosaChronicles = {
           en: 'Bullets off the floor',
         },
         body: {
-          it: 'Quando l’ambizione del re conquistatore di [[don-chinjao|Don Chinjao]] stende i combattenti intorno a lui, un uomo resta in piedi e si mette a raccogliere le armi da terra, ringraziando il vecchio pirata. È Jean Ango, Jean il Bandito, un cacciatore di taglie con cui ce l’hanno tutti i grandi pirati del Nuovo Mondo. Un gladiatore lo insegue per avergli mandato in prigione il compagno, e Jean gli spiega che quelle armi sono i suoi proiettili, perché lui è un cecchino. Se il compagno gli stava tanto a cuore, lo deride, avrebbe dovuto assaltare la prigione, come ha fatto un idiota due anni fa. Poi fa saltare l’elmo di Lucy, [[monkey-d-luffy|Rufy]] travestito, e gli racconta una strana voce: Cappello di Paglia Rufy combatterebbe nel torneo in segreto.',
-          en: 'When [[don-chinjao|Don Chinjao]]’s Conqueror’s Haki drops the fighters around him, one man stays on his feet and starts picking the weapons up off the floor, thanking the old pirate for them. He is Jean Ango, Jean the Bandit, a bounty hunter every big pirate in the New World bears a grudge against. A gladiator chases him for sending his partner to prison, and Jean tells him those weapons are his bullets, since he is a sniper. If the partner mattered so much, he sneers, the man should have raided the prison, like the idiot who did it two years ago. Then he knocks the helmet off Lucy, [[monkey-d-luffy|Luffy]] in disguise, and tells him a strange rumour: Straw Hat Luffy is secretly fighting in the tournament.',
+          it: 'Quando l’ambizione del re conquistatore di [[don-chinjao|Don Chinjao]] stende i combattenti intorno a lui, un uomo resta in piedi e si mette a raccogliere le armi da terra, ringraziando il vecchio pirata. È Jean Ango, Jean il Bandito, un cacciatore di taglie con cui ce l’hanno molti pirati del Nuovo Mondo. Un gladiatore gli si scaglia contro perché gli ha mandato in prigione il compagno, e Jean gli spiega che quelle armi sono i suoi proiettili, perché lui è un cecchino. Se il compagno gli stava tanto a cuore, lo deride, avrebbe dovuto assaltare la prigione, come ha fatto un idiota due anni fa. Poi si ritrova in mano l’elmo di Lucy, [[monkey-d-luffy|Rufy]] travestito, e gli riferisce una voce: Cappello di Paglia Rufy combatterebbe nel torneo in segreto.',
+          en: 'When [[don-chinjao|Don Chinjao]]’s Conqueror’s Haki drops the fighters around him, one man stays on his feet and starts picking the weapons up off the floor, thanking the old pirate for them. He is Jean Ango, Jean the Bandit, a bounty hunter many pirates in the New World bear a grudge against. A gladiator rushes him for sending his partner to prison, and Jean tells him those weapons are his bullets, since he is a sniper. If the partner mattered so much, he sneers, the man should have raided the prison, like the idiot who did it two years ago. Then he gets hold of the helmet of Lucy, [[monkey-d-luffy|Luffy]] in disguise, and passes on a rumour: Straw Hat Luffy is secretly fighting in the tournament.',
         },
       },
     },
@@ -950,10 +973,10 @@ export const dressrosaChronicles = {
       episode: 646,
       chapter: 716,
       value: {
-        title: { it: 'Una lista di evasi', en: 'A list of escaped prisoners' },
+        title: { it: 'I prigionieri evasi', en: 'The escaped prisoners' },
         body: {
-          it: 'Inseguito per il ring dal ragazzo che ha derubato, Jean il Bandito non restituisce l’elmo: lui non ridà mai quello che ruba. Ha già capito chi è Lucy, e quando [[don-chinjao|Don Chinjao]] gli urla dietro «nipote di [[monkey-d-garp|Garp]]» ne è certo. Tempesta [[monkey-d-luffy|Rufy]] con il suo mucchio di armi, vantandosi di essersi arricchito negli ultimi due anni catturando i prigionieri che Rufy ha liberato da Impel Down; ora vuole [[buggy|Bagy]], [[jinbe|Jinbe]], [[crocodile|Crocodile]], [[emporio-ivankov|Ivankov]] e [[shiryu|Shiryu]], e sa dove si nascondono altri evasi di cui il pubblico non sa nulla. Rufy schiva ogni lama. Finiscono tutte addosso a Chinjao, alle sue spalle, e il vecchio con una testata lo sbatte fuori dal ring.',
-          en: 'Chased across the ring by the boy he robbed, Jean the Bandit will not give the helmet back: he never returns what he steals. He has already guessed who Lucy is, and when [[don-chinjao|Don Chinjao]] shouts “[[monkey-d-garp|Garp]]’s grandson!” he is sure. He pelts [[monkey-d-luffy|Luffy]] with his hoard of weapons, boasting that the last two years made him rich, because he has been catching the prisoners Luffy freed from Impel Down; next he wants [[buggy|Buggy]], [[jinbe|Jinbe]], [[crocodile|Crocodile]], [[emporio-ivankov|Ivankov]] and [[shiryu|Shiryu]], and he knows where other escapees the public was never told about are hiding. Luffy dodges every blade. They all land in Chinjao, standing behind him, and the old man head-butts Jean out of the ring.',
+          it: '[[monkey-d-luffy|Rufy]] vuole riprendersi l’elmo, ma Jean il Bandito gli sfugge. Jean sospettava già chi fosse Lucy, e quando sente [[don-chinjao|Don Chinjao]] prendersela con il nipote di [[monkey-d-garp|Garp]] ne è certo. Tempesta Rufy con il suo mucchio di armi, e intanto si vanta di aver catturato molti dei prigionieri evasi da Impel Down con Rufy, e di voler prendere anche gli altri, compresi quelli del sesto livello. Rufy schiva ogni lama. Finiscono addosso a Chinjao, alle spalle di Rufy, che si riprende l’elmo prima che il vecchio, con una testata, elimini Jean.',
+          en: '[[monkey-d-luffy|Luffy]] wants his helmet back, but Jean the Bandit slips away from him. Jean already suspected who Lucy was, and when he hears [[don-chinjao|Don Chinjao]] go after [[monkey-d-garp|Garp]]’s grandson he is sure. He pelts Luffy with his hoard of weapons, boasting all the while that he has caught many of the prisoners who broke out of Impel Down with Luffy, and that he means to take the rest, those from Level 6 included. Luffy dodges every blade. They hit Chinjao, behind Luffy, who takes his helmet back before the old man head-butts Jean out of the contest.',
         },
       },
     },
@@ -967,8 +990,8 @@ export const dressrosaChronicles = {
           en: 'The factory manager',
         },
         body: {
-          it: 'Dentro la fabbrica di Smile i piccoli operai si sono ribellati e stanno girando la ruota che apre la porta, quando la direttrice, Swuuush, piomba su di loro. Sono stati schiavi per fabbricare Smile fin dall’inizio, gli dice, e sono degli sciocchi a non essersene accorti. Non lascerà uscire nessuno. La sua arma è un aspirapolvere, e risucchia i ribelli a manciate mentre loro si gridano l’un l’altro di stare attenti all’aspirazione. Continuano a girare la ruota lo stesso, e fuori [[franky|Franky]] ha appena spedito [[senor-pink|Senor Pink]] a soccorrere una vecchietta in difficoltà che non esiste.',
-          en: 'Inside the SMILE Factory the little workers have risen and are turning the wheel that opens the door when the manager, Kyuin, comes down on them. They were slaves for making SMILEs from the very start, she tells them, and they are fools not to have noticed. She will not let one of them out. Her weapon is a vacuum machine, and she sucks the rebels up by the handful while they shout to each other to mind the suction. They keep turning the wheel anyway, and outside [[franky|Franky]] has just sent [[senor-pink|Señor Pink]] off to help an old woman in trouble who does not exist.',
+          it: 'Dentro la fabbrica di Smile i piccoli operai si sono ribellati e cercano di aprire la porta, quando la direttrice, Swuuush, li ferma. Sono nati per essere soltanto schiavi, dice loro, e non li lascerà andare. La sua arma è un aspirapolvere, con cui risucchia diversi ribelli. Fuori, intanto, [[franky|Franky]] ha allontanato [[senor-pink|Senor Pink]] parlandogli di una vecchietta in difficoltà che non esiste.',
+          en: 'Inside the SMILE Factory the little workers have risen and are trying to open the door when the manager, Kyuin, stops them. They were born to be nothing but slaves, she tells them, and she will not let them go. Her weapon is a vacuum machine, and she sucks several of the rebels up. Outside, meanwhile, [[franky|Franky]] has got rid of [[senor-pink|Señor Pink]] with a story about an old woman in trouble who does not exist.',
         },
       },
     },
@@ -977,8 +1000,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Un bacio in fabbrica', en: 'A kiss in the factory' },
         body: {
-          it: 'La porta si apre, e Swuuush trova i piccoli operai a festeggiare un cyborg che riconosce: [[franky|Franky]] di Cappello di Paglia, un criminale da una stella. La fabbrica è la sua vita, proclama, e lei è la persona più potente lì dentro. Franky la abbraccia e la usa come un martello contro la testa di [[senor-pink|Senor Pink]], appena tornato furioso. Lei giura di farlo a pezzi e di risucchiargli le budella con l’aspirapolvere, e lui la zittisce con un bacio. Rossa in viso, gli chiede di prendersi le sue responsabilità e diventare il suo fidanzato. Senor Pink le dice che una donna che si intromette in una lotta fra uomini se l’è cercata, e i due tornano a battersi.',
-          en: 'The door opens, and Kyuin finds the little workers cheering a cyborg she recognises: [[franky|Franky]] of the Straw Hats, a one-star criminal. The factory is her life, she declares, and she is the most powerful figure in it. Franky answers by hugging her and using her head as a hammer on [[senor-pink|Señor Pink]], who has just come back furious. She swears to cut him up and suck his guts into her vacuum, and he shuts her up with a kiss. Blushing, she tells him to be a man about it and become her boyfriend. Señor Pink tells her that a woman who cuts into a fight between men has it coming, and the two men go back to their fight.',
+          it: 'La porta si apre, e Swuuush riconosce il cyborg venuto ad aiutare gli operai: è [[franky|Franky]]. Franky la afferra e usa la sua testa come un martello contro [[senor-pink|Senor Pink]], appena tornato furioso. Il capo della fabbrica è lei, proclama, e giura di farlo a pezzi; Franky la zittisce con un bacio. Di colpo intimidita, gli chiede di prendersi le sue responsabilità e di diventare il suo fidanzato. Senor Pink le dice di restarne fuori, perché quella è una lotta fra uomini, e i due tornano a battersi.',
+          en: 'The door opens, and Kyuin recognises the cyborg who has come to help the workers: [[franky|Franky]]. Franky grabs her and uses her head as a hammer on [[senor-pink|Señor Pink]], who has just come back furious. She is the boss of the factory, she declares, and she swears to rip Franky to pieces; he shuts her up with a kiss. Suddenly shy, she tells him to take responsibility and become her boyfriend. Señor Pink tells her to stay out of it, because this is a fight between men, and the two men go back to it.',
         },
       },
     },
@@ -987,10 +1010,10 @@ export const dressrosaChronicles = {
     {
       episode: 651,
       value: {
-        title: { it: 'Scappate, Lady Scarlet!', en: 'Run, Lady Scarlet!' },
+        title: { it: 'Fiori in città', en: 'Flowers in town' },
         body: {
-          it: 'Passa una giornata a vendere fiori in città con la sua bambina, [[rebecca|Rebecca]], e quando i fiori sono finiti mangiano insieme. Poi il palazzo prende fuoco, uomini armati le inseguono per le strade e un soldatino giocattolo con una gamba sola le grida di scappare. Per due giorni non c’è niente da mangiare. Dice a Rebecca di aspettarla lì e va a comprare del cibo; il soldatino torna portando il suo corpo e il cibo che voleva dare alla figlia, e piange perché non è riuscito a proteggerla. Sua madre era di nobile famiglia, spiega alla bambina, e il nuovo re, [[donquixote-doflamingo|Do Flamingo]], vuole catturare tutta la vecchia nobiltà, lei compresa.',
-          en: 'She spends a day selling flowers in town with her little daughter, [[rebecca|Rebecca]], and once every flower is gone they eat together. Then the palace catches fire, armed men chase them through the streets, and a one-legged toy soldier shouts at her to run. For two days there is nothing to eat. She tells Rebecca to wait there and goes to buy food; the toy soldier comes back carrying her body and the food she meant for her daughter, weeping that he could not protect her. Her mother was high-born, he tells the girl, and the new king, [[donquixote-doflamingo|Doflamingo]], means to capture all the old nobility, her included.',
+          it: 'Passa una giornata a vendere fiori in città con la sua bambina, [[rebecca|Rebecca]], e poi mangiano insieme. Il palazzo prende fuoco, e le due fuggono dagli uomini armati con l’aiuto di un soldatino giocattolo con una gamba sola. Più tardi dice a Rebecca di aspettarla e va a cercare da mangiare. Il soldatino torna portando il suo corpo e il cibo che voleva dare alla figlia: non è riuscito a proteggerla. Alla bambina spiega che sua madre era una persona importante, e che per questo gli uomini del nuovo re, [[donquixote-doflamingo|Do Flamingo]], cercano anche lei.',
+          en: 'She spends a day selling flowers in town with her little daughter, [[rebecca|Rebecca]], and then they eat together. The palace catches fire, and the two flee from armed men with the help of a one-legged toy soldier. Later she tells Rebecca to wait for her and goes to find something to eat. The toy soldier comes back carrying her body and the food she meant for her daughter: he could not protect her. He tells the girl that her mother was somebody important, and that this is why the men of the new king, [[donquixote-doflamingo|Doflamingo]], are after her too.',
         },
       },
     },
@@ -1002,18 +1025,19 @@ export const dressrosaChronicles = {
           en: 'The princess and the commander',
         },
         body: {
-          it: 'Anni prima era la principessa di Dressrosa, e non sopportava il nuovo comandante dell’esercito, [[kyros|Kyros]], il più grande eroe del colosseo e un tempo un assassino: gli ordinava di stare lontano da lei e dalla sorellina [[viola|Viola]]. Poi alcuni pirati la rapirono per chiedere un riscatto e venderla, e fu Kyros a liberarla. Poco dopo cucinava per lui. Suo padre, re [[riku-doldo-iii|Riku]], non poteva dare una principessa a un uomo con quei precedenti; lei disse che piuttosto sarebbe morta, e al regno fu annunciato che era morta di una malattia improvvisa. Lasciò la famiglia reale, sposò Kyros ed ebbero una figlia, [[rebecca|Rebecca]].',
-          en: 'Years before, she was the princess of Dressrosa, and she could not stand the army’s new commander, [[kyros|Kyros]], the colosseum’s greatest hero and once a murderer: she ordered him to keep away from her and her little sister [[viola|Viola]]. Then pirates kidnapped her to ransom and sell, and it was Kyros who got her back. Soon she was cooking for him. Her father, King [[riku-doldo-iii|Riku]], could not give a princess to a man with that record; she said she would rather die, and the kingdom was told she had died of a sudden illness. She left the royal family, married Kyros, and they had a daughter, [[rebecca|Rebecca]].',
+          it: 'Anni prima era la principessa di Dressrosa, e non si fidava del nuovo comandante dell’esercito, [[kyros|Kyros]], grande eroe del colosseo con un passato da assassino: gli intimava di stare lontano da lei e dalla sorellina [[viola|Viola]]. Poi alcuni pirati la rapirono, e fu Kyros a salvarla. I due si innamorarono. Per via del passato di lui, convinse il padre, re [[riku-doldo-iii|Riku]], a fingere la sua morte, lasciò la famiglia reale e andò a vivere con Kyros. Ebbero una figlia, [[rebecca|Rebecca]].',
+          en: 'Years before, she was the princess of Dressrosa, and she did not trust the army’s new commander, [[kyros|Kyros]], a great hero of the colosseum with a past as a murderer: she told him to keep away from her and her little sister [[viola|Viola]]. Then pirates kidnapped her, and it was Kyros who saved her. The two fell in love. Because of his past, she persuaded her father, King [[riku-doldo-iii|Riku]], to fake her death, left the royal family and went to live with Kyros. They had a daughter, [[rebecca|Rebecca]].',
         },
       },
     },
     {
       episode: 676,
+      chapter: 742,
       value: {
         title: { it: 'Il campo di fiori rossi', en: 'The Red Flower Field' },
         body: {
-          it: 'La notte in cui il palazzo brucia, [[kyros|Kyros]] parte a cavallo e dice a lei e a [[rebecca|Rebecca]] di aspettarlo al campo di fiori rossi, se le cose si mettono male. Non torna più come se stesso: trasformato in un giocattolo, viene dimenticato da tutti, lei compresa. Due giorni dopo la ritrova in città, colpita da un proiettile mentre comprava da mangiare. Lei non lo riconosce, e a quello sconosciuto chiede soltanto di aiutare sua figlia, che la aspetta affamata. Muore fra le sue braccia di latta. Dieci anni più tardi, nel colosseo, [[diamante|Diamante]] dice in faccia a Rebecca di essere stato lui a sparare a sua madre.',
-          en: 'The night the palace burns, [[kyros|Kyros]] rides for it and tells her and [[rebecca|Rebecca]] to wait for him at the Red Flower Field if things turn dangerous. He never comes back as himself: turned into a toy, he is forgotten by everyone, her included. Two days later he finds her in town, shot while buying food. She does not know him, and asks the stranger only to help her daughter, who is waiting for her, hungry. She dies in his tin arms. Ten years later, in the colosseum, [[diamante|Diamante]] tells Rebecca to her face that he was the one who shot her mother.',
+          it: 'La notte in cui il palazzo brucia, [[kyros|Kyros]] va a vedere che cosa succede e dice a lei e a [[rebecca|Rebecca]] di aspettarlo al campo di fiori rossi. Non torna più come se stesso: trasformato in un giocattolo, viene dimenticato da tutti, lei compresa. Qualche giorno dopo lei va in città a comprare da mangiare per la figlia e viene colpita da un proiettile. Muore fra le braccia del soldatino, che lei non riconosce. Dieci anni più tardi, nel colosseo, [[diamante|Diamante]] dice in faccia a Rebecca di essere stato lui a sparare a sua madre.',
+          en: 'The night the palace burns, [[kyros|Kyros]] goes to see what is happening and tells her and [[rebecca|Rebecca]] to wait for him at the Red Flower Field. He never comes back as himself: turned into a toy, he is forgotten by everyone, her included. Some days later she goes into town to buy food for her daughter and is shot. She dies in the arms of the toy soldier, whom she does not recognise. Ten years later, in the colosseum, [[diamante|Diamante]] tells Rebecca to her face that he was the one who shot her mother.',
         },
       },
     },
@@ -1022,10 +1046,10 @@ export const dressrosaChronicles = {
     {
       episode: 701,
       value: {
-        title: { it: 'Andiamo alla festa!', en: 'Let’s go to the festival!' },
+        title: { it: 'La festa là fuori', en: 'The festival outside' },
         body: {
-          it: 'Nella Città Bianca, Flevance, trascina il fratello maggiore [[trafalgar-law|Law]] via dai libri di medicina: vuole andare alla festa, e convince anche la mamma a venire. Lungo la strada si ferma di colpo, stringendosi il petto, e sul braccio le compare una macchia bianca; il padre, medico, scoppia a piangere. Il piombo ambrato ha avvelenato tutta la città. Quando i paesi vicini mandano i soldati a uccidere i malati, Law resta accanto al suo letto d’ospedale e le racconta che il rumore là fuori è una festa. La lascia sola per pochi minuti; quando torna, l’ospedale è in fiamme con lei dentro.',
-          en: 'In the White Town, Flevance, she drags her big brother [[trafalgar-law|Law]] away from his medical books: she wants to go to the festival, and she talks their mother into coming too. On the way she stops short, clutching her chest, and a white patch shows on her arm; their father, a doctor, begins to cry. Amber lead has poisoned the whole town. When the neighbouring countries send soldiers to kill the sick, Law stays by her hospital bed and tells her the noise outside is a festival. He leaves her alone for a few minutes; when he comes back, the hospital is burning with her inside.',
+          it: 'Nella Città Bianca, Flevance, tutti si ammalano insieme: il piombo ambrato ha avvelenato la città. I paesi vicini credono che il male sia contagioso e mandano i soldati a uccidere i malati. Il fratello maggiore, [[trafalgar-law|Law]], va a trovarla in ospedale e le dice che il loro padre troverà una cura. Quando lei chiede che cosa sia il rumore là fuori, Law le risponde che è una festa. I soldati danno fuoco all’ospedale con lei dentro, e davanti alle fiamme Law crolla.',
+          en: 'In the White Town, Flevance, everyone falls ill at once: amber lead has poisoned the town. The neighbouring countries believe the illness is contagious and send soldiers to kill the sick. Her big brother, [[trafalgar-law|Law]], visits her in hospital and tells her that their father will find a cure. When she asks what the noise outside is, Law answers that it is a festival. The soldiers set the hospital on fire with her inside, and Law breaks down in front of the flames.',
         },
       },
     },
@@ -1035,20 +1059,21 @@ export const dressrosaChronicles = {
       episode: 702,
       chapter: 764,
       value: {
-        title: { it: 'Umano dalla nascita', en: 'Human since birth' },
+        title: { it: 'Soltanto un essere umano', en: 'Only a human being' },
         body: {
-          it: 'A Mary Geoise, San Homing annuncia agli altri Nobili Mondiali che rinuncia al proprio rango: è un essere umano dalla nascita, e gli esseri umani sono meravigliosi. Lo chiamano traditore. Porta la moglie e i due figli, fra cui [[donquixote-doflamingo|Do Flamingo]], in una casa all’estremo nord del mondo, fuori dal Governo, deciso a insegnare ai ragazzi una vita umile. La gente del posto scopre che cosa erano, dà fuoco alla casa e li bracca. Lui supplica Mary Geoise di riprendersi almeno la moglie e i figli, e si sente rispondere di non chiamare mai più. La moglie muore di malattia, e quando la folla li cattura lui implora: lasciate i miei ragazzi, prendete me.',
-          en: 'At Mary Geoise, Saint Homing tells the other World Nobles that he is giving up his rank: he has been a human being since birth, and humans are wonderful. They call him a traitor. He takes his wife and two sons, [[donquixote-doflamingo|Doflamingo]] among them, to a house at the north end of the world, outside the Government, meaning to teach the boys a humble life. The locals find out what the family was, burn the house and hunt them. He begs Mary Geoise to take back at least his wife and children, and is told never to call again. His wife dies of illness, and when the mob catches them he pleads: spare my boys, take me.',
+          it: 'A Mary Geoise, San Homing rinuncia al proprio rango di Nobile Mondiale, e gli altri Nobili Mondiali restano sconcertati e furiosi: dice di essere soltanto un essere umano. Porta la moglie e i due figli, fra cui [[donquixote-doflamingo|Do Flamingo]], in una casa in un paese del Nord, fuori dal Governo Mondiale, per vivere lì una vita modesta. La gente del posto scopre che cosa erano, dà fuoco alla casa e li bracca. Lui chiama Mary Geoise e chiede di riprendersi almeno la moglie e i figli, e si sente rispondere di non chiamare mai più. La moglie si ammala e muore, e quando la folla li cattura lui implora: lasciate i miei ragazzi, prendete me.',
+          en: 'At Mary Geoise, Saint Homing gives up his rank as a World Noble, and the other World Nobles are shocked and angry: he says that he is only a human being. He takes his wife and two sons, [[donquixote-doflamingo|Doflamingo]] among them, to a house in a northern country outside the World Government, to live a modest life there. The locals find out what the family was, burn the house and hunt them. He calls Mary Geoise and asks them to take back at least his wife and children, and is told never to call again. His wife falls ill and dies, and when the mob catches them he pleads: spare my boys, take me.',
         },
       },
     },
     {
       episode: 706,
+      chapter: 768,
       value: {
         title: { it: 'Un padre come me', en: 'A father like me' },
         body: {
-          it: 'Il figlio maggiore, [[donquixote-doflamingo|Do Flamingo]], ha dieci anni e gli punta contro una pistola. Homing stringe il figlio minore, [[donquixote-rosinante|Rosinante]], che singhiozza e supplica il fratello di fermarsi. Do Flamingo gli chiede perché gli abbia tolto anche il potere che aveva, e gli dice che tornerà alla Terra Santa portando la sua testa: quello che è fatto non si può disfare. Le ultime parole di Homing sono per tutti e due i ragazzi: gli dispiace che abbiano dovuto avere un padre come lui. Poi Do Flamingo spara.',
-          en: 'His elder son, [[donquixote-doflamingo|Doflamingo]], is ten years old and has a pistol pointed at him. Homing holds his younger son, [[donquixote-rosinante|Rosinante]], who sobs and begs his brother to stop. Doflamingo asks why he took away even the power he had, and says he is going back to the Holy Land with his father’s head: what is done cannot be undone. Homing’s last words are for both boys: he is sorry they had to have a father like him. Then Doflamingo fires.',
+          it: 'Il figlio maggiore, [[donquixote-doflamingo|Do Flamingo]], ha dieci anni e gli punta contro una pistola. Homing stringe il figlio minore, [[donquixote-rosinante|Rosinante]], che singhiozza e supplica il fratello di fermarsi. Do Flamingo chiede al padre perché abbia tolto loro il potere, e gli dice che tornerà a Mary Geoise portando la testa del padre. Le ultime parole di Homing sono per tutti e due i ragazzi: gli dispiace che abbiano dovuto avere un padre come lui. Poi Do Flamingo spara.',
+          en: 'His elder son, [[donquixote-doflamingo|Doflamingo]], is ten years old and has a pistol pointed at him. Homing holds his younger son, [[donquixote-rosinante|Rosinante]], who sobs and begs his brother to stop. Doflamingo asks his father why he took their power away, and says that he will go back to Mary Geoise with his father’s head. Homing’s last words are for both boys: he is sorry they had to have a father like him. Then Doflamingo fires.',
         },
       },
     },
@@ -1062,18 +1087,19 @@ export const dressrosaChronicles = {
           en: 'A five-billion deal',
         },
         body: {
-          it: '[[sengoku|Sengoku]] dà a [[donquixote-rosinante|Rosinante]] il nome del pirata che ha il Frutto Ope Ope: Diez Barrels, un ex ufficiale della Marina, che si nasconde con la ciurma in una città fantasma su Minion Island, vicino a Rubeck, dove farà lo scambio. Nel covo Barrels beve e reclama altro liquore, mentre i suoi ridono dei cinque miliardi offerti: con quei soldi non ci sarà più motivo di fare i pirati. Uno ricorda che un medico, con quel frutto, diventerebbe famoso in tutto il mondo; gli altri preferiscono il denaro. Poi, senza un rumore, il deposito del tesoro esplode, le lampade vanno in pezzi e Rosinante scappa con il frutto.',
-          en: '[[sengoku|Sengoku]] gives [[donquixote-rosinante|Rosinante]] the name of the pirate who holds the Op-Op Fruit: Diez Barrels, a former Marine officer, hiding with his crew in a ghost town on Minion Island, near Rubeck, where the trade will take place. In the hideout Barrels drinks and shouts for more booze while his men laugh at the five billion on offer: with that much money there will be no reason to be pirates. One of them says a doctor who ate the fruit would be famous all over the world; the rest would rather have the money. Then, without a sound, the treasure house explodes, the lamps shatter, and Rosinante runs off with the fruit.',
+          it: '[[sengoku|Sengoku]] dà a [[donquixote-rosinante|Rosinante]] il nome del pirata che ha il Frutto Ope Ope: Diez Barrels, un ex ufficiale della Marina, che si trova con la ciurma su Minion Island, vicino a Rubeck, dove è previsto lo scambio. Nel covo, in una città fantasma, Barrels beve con i suoi e ricorda che un medico, con quel frutto, diventerebbe famoso in tutto il mondo. Poi il covo salta in aria senza il minimo rumore, e Rosinante scappa con il frutto.',
+          en: '[[sengoku|Sengoku]] gives [[donquixote-rosinante|Rosinante]] the name of the pirate who holds the Op-Op Fruit: Diez Barrels, a former Marine officer, who is with his crew on Minion Island, near Rubeck, where the trade is due. In the hideout, in a ghost town, Barrels drinks with his men and recalls that a doctor who ate the fruit would be famous all over the world. Then the hideout blows up without the slightest sound, and Rosinante runs off with the fruit.',
         },
       },
     },
     {
       episode: 706,
+      chapter: 767,
       value: {
         title: { it: 'Dentro la gabbia', en: 'Inside the cage' },
         body: {
-          it: 'Ferito, Barrels allontana chi vuole medicarlo e ordina ai suoi di dimenticare le sue ferite e ritrovare il frutto: è un affare da cinque miliardi di berry. Poi una gabbia gigantesca si chiude sulla città fantasma, e dentro i suoi uomini cominciano ad ammazzarsi fra loro. Chiama a gran voce il più forte dei suoi, un ragazzo senza fegato, ma quello è rimasto fuori dalla gabbia e scappa. [[donquixote-doflamingo|Do Flamingo]] sfonda la sua porta; Barrels lo accusa di aver rubato il frutto, e Do Flamingo risponde che, se fosse così, non avrebbe bisogno di essere lì. Gli dà dell’ubriacone idiota per esserselo fatto rubare, e gli spara.',
-          en: 'Wounded, Barrels throws off the man trying to help him and tells his crew to forget his injuries and get the fruit back: it is a five-billion-berry deal. Then a giant cage closes over the ghost town, and inside it his men start killing one another. He shouts for the strongest of his men, a boy with no guts, but that one is outside the cage and runs away. [[donquixote-doflamingo|Doflamingo]] cuts through his door; Barrels accuses him of stealing the fruit, and Doflamingo answers that if he had, he would not need to be there. He calls Barrels a drunken idiot for letting it be stolen, and shoots him.',
+          it: 'Ferito, Barrels allontana chi vuole medicarlo e ordina ai suoi di recuperare il frutto, perché c’è in ballo un affare da cinque miliardi di berry. Poi una gabbia gigantesca si chiude sulla città fantasma, e dentro i suoi uomini cominciano ad ammazzarsi fra loro. Barrels maledice un ragazzo della ciurma, che è rimasto fuori dalla gabbia ed è scappato invece di aiutare. [[donquixote-doflamingo|Do Flamingo]] lo raggiunge nel covo; Barrels lo accusa di aver rubato il frutto, ma Do Flamingo risponde che, se fosse così, non avrebbe bisogno di essere lì. Lo rimprovera per esserselo fatto rubare, e gli spara.',
+          en: 'Wounded, Barrels throws off those who try to treat him and orders his men to get the fruit back, because a five-billion-berry deal is at stake. Then a giant cage closes over the ghost town, and inside it his men start killing one another. Barrels curses a boy of his crew, who was left outside the cage and has run away instead of helping. [[donquixote-doflamingo|Doflamingo]] reaches him in the hideout; Barrels accuses him of stealing the fruit, but Doflamingo answers that if he had, he would not need to be there. He scolds Barrels for letting it be stolen, and shoots him.',
         },
       },
     },
@@ -1083,8 +1109,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Nessun rancore', en: 'No grudge' },
         body: {
-          it: 'Lontano da Dressrosa, la notizia della sconfitta di [[donquixote-doflamingo|Do Flamingo]] arriva alla ciurma di [[x-drake|X Drake]], e i suoi uomini restano di sasso quando scoprono che è stato Do Flamingo a uccidere il padre del loro capitano. Drake non si scompone: è successo tanto tempo fa, dice, e non gli serba rancore. I suoi lo trovano freddo, ma hanno una fretta più grande, perché la sconfitta di Do Flamingo significa che non arriveranno più SMILE, e qualcuno dovrà dirlo a chi li aspetta.',
-          en: 'Far from Dressrosa, news of [[donquixote-doflamingo|Doflamingo]]’s defeat reaches the crew of [[x-drake|X Drake]], and his men are stunned to learn that it was Doflamingo who killed their captain’s father. Drake does not turn a hair: it was a long time ago, he says, and he holds no grudge. His men find him cold, but they have something more urgent on their minds, because Doflamingo’s fall means there will be no more SMILEs, and someone has to tell the one who is waiting for them.',
+          it: 'Lontano da Dressrosa, dopo la sconfitta di [[donquixote-doflamingo|Do Flamingo]], [[x-drake|X Drake]] parla con i suoi uomini del proprio padre: fu Do Flamingo a ucciderlo, ma Drake non gli serba rancore. I suoi hanno una notizia più urgente da riferire: con Do Flamingo sconfitto, non arriveranno più SMILE.',
+          en: 'Far from Dressrosa, after [[donquixote-doflamingo|Doflamingo]]’s defeat, [[x-drake|X Drake]] speaks with his men about his father: it was Doflamingo who killed him, but Drake holds no grudge. His men have more urgent news to report: with Doflamingo beaten, there will be no more SMILEs.',
         },
       },
     },
@@ -1541,7 +1567,7 @@ export const dressrosaChronicles = {
         },
       },
     },
-    LEFT_NO_SWORDS,
+    THREE_AT_THE_TOP,
     ONE_NIGHT,
     {
       episode: 672,
@@ -1569,7 +1595,7 @@ export const dressrosaChronicles = {
     SEASTONE_FOR_THE_FAMILY,
   ],
   'pica': [
-    LEFT_NO_SWORDS,
+    THREE_AT_THE_TOP,
     ONE_NIGHT,
     {
       episode: 670,
@@ -1660,7 +1686,7 @@ export const dressrosaChronicles = {
         },
       },
     },
-    LEFT_NO_SWORDS,
+    THREE_AT_THE_TOP,
     ONE_NIGHT,
     UNDERGROUND_PORT,
     NEVER_SIGNED,

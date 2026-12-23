@@ -47,22 +47,23 @@ const BURNING_LETTER: Stroke[] = [
  * her own in its season, so the book's pair is drawn.
  */
 const DIRK: Stroke[] = [
-  { d: 'M36 66 L46 58 L112 136 L110 142 L104 140 Z' },
-  { d: 'M44 64 L106 136', role: 'soft' },
-  { d: 'M28 80 L52 52' },
-  { d: 'M40 66 L28 54 M34 60 l-3 3', role: 'soft' },
-  { d: circle(24, 50, 4) },
+  { d: 'M37 67 L53 53 L75 81 M87 91 L121 146 L111 144 L77 102 M65 95 L37 67' },
+  { d: 'M45 61 L69 88 M82 97 L116 142', role: 'soft' },
+  { d: 'M24 77 L64 41 L68 48 L30 83 Z' },
+  { d: 'M35 65 L16 41 L26 32 L47 54 Z' },
+  { d: circle(17, 33, 8) },
+  { d: 'M25 51 L33 42 M32 58 L40 49', role: 'soft' },
 ]
 
 const THROWING_AXE: Stroke[] = [
-  { d: 'M34 146 L112 50 M40 150 L118 54' },
-  { d: 'M44 128 l5 4 M50 120 l5 4 M56 112 l5 4', role: 'soft' },
+  { d: 'M21 144 L101 51 M110 63 L33 153 L21 144' },
+  { d: 'M33 131 L44 139 M41 122 L52 130 M49 113 L60 121', role: 'soft' },
   {
-    d: 'M104 58 Q96 40 108 26 Q126 30 140 44 Q130 58 118 66 Q122 56 114 54',
+    d: 'M95 57 Q78 41 83 14 Q124 16 151 48 Q140 74 114 84 Q127 63 106 63 Z',
     role: 'accent',
   },
-  { d: 'M112 36 Q124 38 132 46', role: 'soft' },
-  { d: 'M108 46 l6 -2 M112 54 l5 -2', role: 'ambient' },
+  { d: 'M84 23 Q118 23 146 55 M99 57 L115 36 L128 45 L114 65' },
+  { d: 'M91 42 l8 -6 M95 50 l9 -7 M128 60 l10 -7', role: 'ambient' },
 ]
 
 /**
