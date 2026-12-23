@@ -65,19 +65,22 @@ const LIGHTBRINGER: Stroke[] = [
   ...STANNIS_SWORD,
   { d: FULLER, role: 'soft' },
   {
-    d: 'M72 136 Q60 128 64 116 Q68 122 72 120 Q58 108 64 96 Q68 104 72 102 Q60 88 68 76 Q70 84 72 84 M88 128 Q100 118 96 106 Q92 112 88 110 Q102 98 94 86 Q92 94 88 92 Q98 80 90 70',
+    d: 'M73 135 C31 114 62 92 34 65 Q56 70 61 91 Q68 78 65 67 Q76 81 69 102 Q58 91 57 87 Q59 111 72 116 M87 135 C109 118 95 102 117 88 Q112 100 117 106 C144 70 106 62 125 28 Q102 47 118 76 Q105 73 100 65 Q91 72 97 87 L88 79',
     role: 'accent',
   },
   {
+    d: 'M45 109 Q28 100 32 86 Q42 90 45 109 M128 94 Q141 80 134 69 Q135 82 128 94',
+  },
+  {
     d: dots([
-      [52, 104],
-      [108, 80],
-      [56, 74],
-      [112, 116],
+      [29, 56],
+      [47, 42],
+      [138, 54],
+      [127, 116],
     ]),
     role: 'ambient',
   },
-  shadow(80, 153, 26),
+  shadow(80, 156, 37),
 ]
 
 /**
@@ -96,15 +99,17 @@ const FLAME_CROWN: Stroke[] = [
 
 /**
  * Melisandre's choker of red gold, a deep stiff band in 3/4, its far side
- * hidden by the throat it closes round, a groove along its middle, and the
+ * hidden by the throat it closes round, an open lattice, and the
  * great oval ruby set at its front, its flat top facet drawn inside it.
  */
 const CHOKER: Stroke[] = [
-  { d: 'M52 82 A28 10 0 0 0 108 82 V94 A28 10 0 0 1 52 94 Z' },
-  { d: 'M52 88 A28 10 0 0 0 108 88', role: 'soft' },
-  { d: ellipse(80, 117, 11, 14), role: 'accent' },
-  { d: polygon(80, 117, 7, 8), role: 'soft' },
-  { d: 'M98 98 l4 -5 M104 95 l3 -4', role: 'ambient' },
+  { d: 'M36 72 Q80 93 124 72 L120 98 L100 105 M60 105 L40 98 L36 72' },
+  { d: 'M37 78 L49 100 L58 81 L65 96 M123 78 L111 100 L102 81 L95 96' },
+  { d: 'M42 93 L50 78 M118 93 L110 78', role: 'soft' },
+  { d: ellipse(80, 108, 20, 25), role: 'accent' },
+  { d: polygon(80, 108, 12, 8), role: 'soft' },
+  { d: 'M80 83 V96 M80 120 V133 M60 108 H68 M92 108 H100', role: 'soft' },
+  { d: 'M113 96 l6 -6 M115 88 l6 -6', role: 'ambient' },
 ]
 
 /**
@@ -113,12 +118,16 @@ const CHOKER: Stroke[] = [
  * its far side hatched.
  */
 const THROAT_STAND: Stroke[] = [
-  { d: 'M58 82 Q65 62 60 44 M102 82 Q95 62 100 44' },
-  { d: ellipse(80, 44, 20, 5), role: 'soft' },
+  { d: 'M42 75 Q58 47 49 28 M118 75 Q102 47 111 28' },
+  { d: ellipse(80, 28, 31, 8), role: 'soft' },
   {
-    d: 'M58 100 Q56 112 44 118 Q28 124 24 140 H136 Q132 124 116 118 Q104 112 102 100',
+    d: 'M46 101 Q44 115 26 123 Q12 130 10 148 H150 Q148 130 134 123 Q116 115 114 101',
   },
-  { d: 'M96 52 l4 -3 M96 66 l4 -3 M118 126 l5 -3', role: 'ambient' },
+  { d: 'M22 138 Q40 137 59 125 M138 138 Q120 137 101 125', role: 'soft' },
+  {
+    d: 'M99 49 l8 -6 M100 59 l8 -6 M102 69 l8 -6 M127 130 l5 -4',
+    role: 'ambient',
+  },
 ]
 
 /**
@@ -151,20 +160,22 @@ const CHOKER_LAID: Stroke[] = [
  * and tells Melisandre what is in it in "Garden of Bones" (episode 14).
  */
 const BONE_POUCH: Stroke[] = [
-  { d: 'M58 88 Q42 116 50 140 Q76 154 104 142 Q114 116 102 88' },
-  { d: 'M58 88 Q60 76 68 80 Q72 72 80 78 Q88 72 92 80 Q100 76 102 88' },
-  { d: 'M60 90 Q80 98 100 90', role: 'soft' },
+  { d: 'M37 69 Q20 38 44 43 Q56 28 70 42 Q98 34 86 69' },
+  { d: 'M33 48 Q56 61 90 47' },
+  { d: 'M37 69 Q61 77 86 69 L87 78 Q63 86 36 78 Z' },
+  { d: 'M36 78 C31 95 5 109 21 138 Q42 158 85 144 C113 134 95 95 87 78' },
+  { d: 'M87 73 C147 10 158 85 117 99 Q101 104 95 96' },
+  { d: 'M90 77 C145 22 147 81 115 93', role: 'soft' },
   {
-    d: 'M66 94 Q36 96 30 120 Q26 140 44 150 M94 94 Q120 92 128 112',
+    d: 'M45 84 Q25 111 33 131 M58 85 Q48 104 53 117 M75 83 Q91 104 78 139 M45 45 L50 62 M72 49 L66 68',
     role: 'soft',
   },
-  { d: 'M64 112 Q70 128 66 140 M84 104 Q90 124 86 146', role: 'soft' },
   {
-    d: 'M112 144 Q114 140 118 142 L128 138 Q132 134 134 138 Q138 140 134 143 L124 147 Q122 151 118 149 Q114 148 116 146 M120 128 Q120 124 124 125 L130 130 Q134 128 135 132 Q134 136 130 135 L124 130 Q120 132 120 128',
+    d: 'M100 149 Q96 141 105 139 L127 130 Q134 121 139 129 Q149 133 141 140 Q138 145 130 141 L111 149 Q106 160 100 149 Z M109 111 Q112 102 119 109 L134 111 Q144 105 145 115 Q147 124 136 121 L118 118 Q106 123 109 111 Z',
     role: 'accent',
   },
-  { d: 'M98 112 l6 -3 M100 124 l6 -3 M98 136 l6 -3', role: 'ambient' },
-  shadow(84, 154, 50),
+  { d: 'M87 112 l8 -5 M88 123 l8 -5 M86 134 l8 -5', role: 'ambient' },
+  shadow(77, 161, 62),
 ]
 
 /** A chain link as `[x, y, angle]`: its centre, and its turn in degrees. */
@@ -354,20 +365,30 @@ const SHIREEN_BOOK: Stroke[] = [...OPEN_BOOK, shadow(80, 160, 58)]
  * side hatched. The accent is the breastplate itself.
  */
 const BREASTPLATE: Stroke[] = [
-  { d: 'M62 40 Q80 48 98 40 L98 34 Q80 42 62 34 Z' },
+  { d: 'M57 24 Q80 33 103 24 L106 41 L80 54 L54 41 Z' },
+  { d: 'M55 33 Q80 47 105 33', role: 'soft' },
   {
-    d: 'M60 44 Q80 56 100 44 L114 50 Q106 60 108 74 Q112 94 104 112 Q100 120 102 128 Q80 136 58 128 Q60 120 56 112 Q48 94 52 74 Q54 60 46 50 Z',
+    d: 'M54 41 L80 54 L106 41 L117 55 Q105 70 113 86 Q104 110 104 119 L80 130 L56 119 Q56 110 47 86 Q55 70 43 55 Z',
     role: 'accent',
   },
-  { d: 'M80 54 Q84 92 80 132', role: 'soft' },
   {
-    d: 'M46 50 Q32 52 28 68 Q38 72 48 64 M114 50 Q128 52 132 68 Q122 72 112 64',
+    d: 'M43 55 Q41 42 54 41 C31 30 16 49 12 67 Q31 72 48 62 M117 55 Q119 42 106 41 C129 30 144 49 148 67 Q129 72 112 62',
   },
-  { d: 'M32 60 Q38 62 44 58 M128 60 Q122 62 116 58', role: 'soft' },
-  { d: 'M58 128 Q80 136 102 128 L104 136 Q80 144 56 136 Z' },
-  { d: 'M100 72 l6 -4 M102 90 l6 -4 M98 108 l6 -4', role: 'ambient' },
-  { d: 'M80 142 V150 M66 150 H94', role: 'soft' },
-  shadow(80, 154, 30),
+  { d: 'M16 68 L14 85 Q32 89 48 76 M144 68 L146 85 Q128 89 112 76' },
+  { d: 'M17 76 Q31 80 47 69 M143 76 Q129 80 113 69', role: 'soft' },
+  { d: 'M80 54 L75 97 L80 130 L85 97 Z' },
+  {
+    d: 'M50 72 Q64 91 75 97 M110 72 Q96 91 85 97 M55 94 L72 109 M105 94 L88 109',
+    role: 'soft',
+  },
+  { d: 'M56 119 L46 141 L80 150 L114 141 L104 119' },
+  { d: 'M51 130 L80 140 L109 130', role: 'soft' },
+  {
+    d: 'M121 56 l9 -8 M129 61 l8 -7 M98 84 l8 -7 M97 92 l9 -8',
+    role: 'ambient',
+  },
+  { d: 'M80 150 V158 M59 158 H101' },
+  shadow(80, 165, 42),
 ]
 
 /**
@@ -438,17 +459,25 @@ const RAINBOW_CLOAK: Stroke[] = [
  * falling to the floor in folds, its far side hatched.
  */
 const GOWN: Stroke[] = [
-  { d: `${ellipse(80, 34, 8, 4)} M80 38 V48`, role: 'soft' },
-  { d: 'M58 56 Q80 48 102 56', role: 'soft' },
-  { d: 'M58 56 L64 66 Q70 90 72 96 Q80 104 88 96 Q90 90 96 66 L102 56' },
-  { d: 'M64 66 L80 96 L96 66', role: 'accent' },
-  { d: 'M72 96 Q56 120 40 150 Q80 160 120 150 Q104 120 88 96' },
+  { d: ellipse(80, 43, 10, 5), role: 'soft' },
   {
-    d: 'M74 104 Q64 128 58 152 M80 106 V156 M86 104 Q96 128 102 152',
+    d: 'M70 43 L68 52 Q48 53 37 64 L53 71 L68 100 M90 43 L92 52 Q112 53 123 64 L107 71 L92 100',
+  },
+  {
+    d: 'M37 64 Q64 56 80 96 Q96 56 123 64 M51 67 Q63 73 73 93 M109 67 Q97 73 87 93',
+    role: 'accent',
+  },
+  { d: 'M68 100 Q80 106 92 100 L96 92 Q80 99 64 92 Z' },
+  {
+    d: 'M68 100 C51 112 57 136 19 153 Q42 166 62 156 Q77 166 98 156 Q122 164 141 153 C103 136 109 112 92 100',
+  },
+  {
+    d: 'M71 104 Q66 141 42 155 M76 106 Q76 133 62 156 M84 106 Q84 133 98 156 M89 104 Q94 141 118 155',
     role: 'soft',
   },
-  { d: 'M104 128 l6 -3 M110 140 l6 -3', role: 'ambient' },
-  shadow(80, 160, 46),
+  { d: 'M68 52 Q68 62 59 66 M92 52 Q92 62 101 66', role: 'soft' },
+  { d: 'M101 137 l6 -4 M106 145 l7 -5 M112 152 l8 -5', role: 'ambient' },
+  shadow(80, 170, 56),
 ]
 
 /**
@@ -761,9 +790,9 @@ export const stormlandsRedrawn: Redrawings = {
           d: 'M64 46 L84 22 M60 72 L96 34 M46 100 L102 52 M38 126 L72 98 M110 92 L120 84',
           role: 'ambient',
         },
-        ...moved(CHOKER, 'translate(32 64) scale(0.6)'),
+        ...moved(CHOKER, 'translate(49.6 86) scale(0.38)'),
         {
-          d: 'M80 104 V96 M66 110 l-6 -4 M94 110 l6 -4 M62 124 h-8 M98 124 h8',
+          d: 'M80 107 V98 M60 111 l-6 -5 M100 111 l6 -5 M59 126 h-8 M101 126 h8',
           role: 'ambient',
         },
         shadow(80, 152, 50),

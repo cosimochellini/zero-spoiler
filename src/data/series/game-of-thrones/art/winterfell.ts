@@ -13,16 +13,24 @@ import { circle, dots, ellipse, shadow } from '~/lib/svg/primitives'
  * wax seal on the paper; the accent is the cord round the roll.
  */
 const LETTER: Stroke[] = [
-  { d: ellipse(50, 96, 7, 14) },
-  { d: ellipse(50, 96, 2.5, 6), role: 'soft' },
-  { d: 'M50 82 L104 76 M50 110 L104 104' },
-  { d: 'M104 76 Q110 90 104 104', role: 'soft' },
-  { d: 'M50 110 L40 140 L116 132 L104 104' },
-  { d: 'M40 140 Q34 148 42 150 Q48 148 46 142', role: 'soft' },
-  { d: 'M74 79 Q70 94 76 107 M80 78 Q76 93 82 106', role: 'accent' },
-  { d: circle(80, 122, 6) },
-  { d: 'M94 108 l6 -2 M96 96 l6 -2 M96 86 l6 -2', role: 'ambient' },
-  shadow(78, 150, 44),
+  { d: ellipse(34, 68, 13, 22) },
+  {
+    d: 'M34 82 C24 73 28 54 34 55 C43 56 41 74 35 73 Q32 72 33 65',
+    role: 'soft',
+  },
+  { d: 'M34 46 L116 30 C131 28 141 66 122 73 L34 90' },
+  { d: 'M35 90 Q39 112 22 137 L116 150 Q137 123 119 74' },
+  { d: 'M22 137 C12 150 23 161 33 151 L116 158 Q122 156 116 150' },
+  { d: 'M33 151 Q37 145 32 139 M110 75 Q125 108 112 131', role: 'soft' },
+  {
+    d: 'M68 40 Q86 53 75 82 L86 80 Q97 52 78 38 Z M81 81 Q64 103 58 86 Q59 78 81 81 Q102 62 104 83 Q101 91 81 81 L86 102',
+    role: 'accent',
+  },
+  { d: 'M69 122 L59 137 L73 132 L82 142 L87 125' },
+  { d: circle(80, 113, 14) },
+  { d: circle(80, 113, 8), role: 'soft' },
+  { d: 'M112 42 l8 -3 M117 51 l9 -3 M119 61 l8 -3', role: 'ambient' },
+  shadow(73, 169, 55),
 ]
 
 /**
@@ -46,22 +54,24 @@ const LETTER_DROPPED: Stroke[] = [
  * Steel would be Ice, so the blade stays sheathed.
  */
 const SHEATHED_SWORD: Stroke[] = [
-  { d: circle(80, 26, 6) },
-  { d: 'M76 32 H84 V56 H76 Z' },
-  { d: 'M76 38 L84 42 M76 45 L84 49 M76 52 L84 56', role: 'soft' },
-  { d: 'M56 56 H104 V62 H56 Z' },
-  { d: 'M72 62 V142 Q80 156 88 142 V62' },
-  { d: 'M72 70 H88 M72 76 H88', role: 'accent' },
-  { d: 'M74 136 Q80 146 86 136', role: 'soft' },
+  { d: 'M70 25 L75 15 H85 L90 25 L85 32 H75 Z' },
+  { d: circle(80, 24, 4), role: 'soft' },
+  { d: 'M74 32 H86 L85 56 H75 Z' },
+  { d: 'M74 36 L86 42 M75 43 L86 49 M75 50 L85 55', role: 'soft' },
+  { d: 'M44 52 Q80 60 116 52 L114 62 L89 65 L80 71 L71 65 L46 62 Z' },
+  { d: 'M68 65 L71 141 L80 154 L89 141 L92 65' },
+  { d: 'M66 74 L94 79 V89 L66 84 Z', role: 'accent' },
+  { d: 'M66 78 C28 75 28 110 53 120 L51 110 L60 109 Q34 91 66 84' },
+  { d: 'M94 81 Q125 83 120 111 L109 121 L110 106 Q114 91 94 88' },
+  { d: 'M71 133 L80 141 L89 133 M76 90 L78 128', role: 'soft' },
   {
-    d: 'M84 84 l4 -3 M84 96 l4 -3 M84 108 l4 -3 M84 120 l4 -3',
+    d: 'M83 98 l6 -4 M83 108 l6 -4 M83 118 l5 -3 M83 128 l5 -3',
     role: 'ambient',
   },
-  { d: 'M72 73 Q60 74 54 82 M88 75 Q100 76 104 84', role: 'soft' },
 ]
 
 /** Robb's first drawing: the sheathed sword at a slant, as it stands. */
-const ROBB_SWORD: Stroke[] = moved(SHEATHED_SWORD, 'rotate(-28 80 90)')
+const ROBB_SWORD: Stroke[] = moved(SHEATHED_SWORD, 'rotate(-38 80 90)')
 
 /**
  * The crown the book forges for him as King in the North, a circlet of
@@ -414,14 +424,20 @@ const FLAME: Stroke = {
  * the accent is one arm.
  */
 const KRAKEN_BODY: Stroke[] = [
-  { d: 'M64 76 Q60 40 80 28 Q100 40 96 76 Q88 82 80 82 Q72 82 64 76' },
-  { d: 'M66 50 Q80 56 94 50', role: 'soft' },
-  { d: 'M66 78 Q56 104 40 112 Q28 116 30 104', role: 'soft' },
-  { d: 'M72 82 Q66 112 56 128 Q48 140 58 142' },
-  { d: 'M80 82 Q82 116 76 136 Q72 150 84 148', role: 'accent' },
-  { d: 'M88 82 Q100 112 104 130 Q108 144 98 144' },
-  { d: 'M94 78 Q110 100 126 104 Q136 104 132 94', role: 'soft' },
-  { d: 'M86 40 l6 -3 M90 52 l5 -3 M90 64 l5 -3', role: 'ambient' },
+  { d: 'M63 76 C56 53 59 34 80 19 C101 34 104 53 97 76 Q80 85 63 76 Z' },
+  { d: 'M60 55 Q42 48 59 33 L80 19 M100 55 Q118 48 101 33 L80 19' },
+  { d: 'M68 63 Q65 43 80 27 M64 68 Q80 76 96 68', role: 'soft' },
+  { d: 'M63 76 C31 81 48 37 22 54 C11 63 26 74 29 62' },
+  { d: 'M97 76 C129 81 112 37 138 54 C149 63 134 74 131 62' },
+  { d: 'M65 79 C46 113 12 70 16 103 C18 118 39 111 30 101' },
+  { d: 'M95 79 C114 113 148 70 144 103 C142 118 121 111 130 101' },
+  { d: 'M71 81 C63 119 28 112 43 133 C52 145 68 134 57 126' },
+  { d: 'M89 81 C97 119 132 112 117 133 C108 145 92 134 103 126' },
+  {
+    d: 'M78 83 C80 105 53 149 81 149 C99 149 96 130 85 136 Q79 139 85 142 C68 140 88 107 83 83',
+    role: 'accent',
+  },
+  { d: 'M85 42 l6 -4 M89 51 l6 -4 M90 61 l6 -4', role: 'ambient' },
 ]
 
 /** The two rows of sea under the kraken. */
@@ -449,7 +465,7 @@ const KRAKEN_BANNER: Stroke[] = [
   { d: `${circle(40, 14, 4)} M40 18 V112` },
   { d: 'M40 26 H134' },
   { d: 'M48 26 V100 L91 88 L134 100 V26' },
-  ...moved(KRAKEN_BODY, 'translate(91 58) scale(0.56) translate(-80 -88)'),
+  ...moved(KRAKEN_BODY, 'translate(91 56) scale(0.42) translate(-80 -88)'),
   { d: 'M54 32 Q52 64 56 94 M128 32 Q130 64 126 94', role: 'soft' },
   {
     d: 'M14 150 V118 H24 V112 H34 V118 H46 V112 H56 V118 H68 V112 H78 V118 H90 V112 H100 V118 H112 V112 H122 V118 H134 V112 H146 V150',
@@ -861,7 +877,11 @@ export const winterfellRedrawn: Redrawings = {
       episode: 10,
       chapter: 81,
       source: 'chapter',
-      value: [...ROBB_SWORD, shadow(80, 156, 40), ...NORTHERN_CROWN],
+      value: [
+        ...moved(ROBB_SWORD, 'translate(18 -8)'),
+        shadow(96, 156, 40),
+        ...moved(NORTHERN_CROWN, 'translate(-8 12)'),
+      ],
     },
     // The sword fallen flat across the ground, without the crown: he dies at
     // the Red Wedding, in "The Rains of Castamere" (episode 29) and in
@@ -870,7 +890,7 @@ export const winterfellRedrawn: Redrawings = {
       episode: 29,
       chapter: 195,
       value: [
-        ...moved(SHEATHED_SWORD, 'translate(2 52) rotate(-78 80 90)'),
+        ...moved(SHEATHED_SWORD, 'translate(2 23) rotate(-78 80 90)'),
         { d: 'M14 158 H146', role: 'ambient', dashed: true },
       ],
     },
@@ -1090,7 +1110,10 @@ export const winterfellRedrawn: Redrawings = {
       chapter: 344,
       source: 'episode',
       value: [
-        ...moved(KRAKEN_BODY, 'translate(0 66) rotate(-96 80 80)'),
+        ...moved(
+          KRAKEN_BODY,
+          'translate(80 102) rotate(-96) scale(0.76) translate(-80 -80)',
+        ),
         ...KRAKEN_SEA,
       ],
     },

@@ -355,7 +355,6 @@ export const ACCENT_EXCEPTIONS: Record<
   'game-of-thrones/biter@first': [2, OLD],
   'game-of-thrones/aemon@9': [2, OLD],
   'game-of-thrones/viserys-targaryen@6': [2, OLD],
-  'game-of-thrones/jorah-mormont@5': [2, OLD],
   'game-of-thrones/mirri-maz-duur@9': [2, OLD],
   'game-of-thrones/rickard-karstark@25': [2, OLD],
   'game-of-thrones/lancel-lannister@60': [2, OLD],
