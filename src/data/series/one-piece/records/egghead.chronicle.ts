@@ -447,13 +447,10 @@ export const eggheadChronicles = {
     {
       episode: 1128,
       value: {
-        title: {
-          it: 'Il Pacifista che le obbedisce',
-          en: 'The Pacifista that obeys her',
-        },
+        title: { it: 'Il Pacifista di Bluegrass', en: 'Bluegrass’s Pacifista' },
         body: {
-          it: 'Nella Fabiriophase un viceammiraglio trova [[jewelry-bonney|Bonney]] nascosta, e Bluegrass le dà addosso con un Pacifista. Le macchine hanno appena cominciato ad attaccare la Marina, ma questa obbedisce ancora a lei, che la comanda con il suo Frutto del Diavolo. Bluegrass ordina al Pacifista di sparare sulla ragazza. [[sanji|Sanji]] toglie Bonney dalla linea di tiro e la riporta al carro armato dove li aspetta [[vegapunk|Vegapunk]].',
-          en: 'In the Fabiriophase, a vice admiral finds [[jewelry-bonney|Bonney]] hiding, and Bluegrass goes after her with a Pacifista. The machines have just begun attacking the Marines, but this one still obeys her: she controls it with her Devil Fruit. She sets it to fire on the girl. [[sanji|Sanji]] pulls Bonney out of the way and takes her back to the tank where [[vegapunk|Vegapunk]] is waiting.',
+          it: 'Nella Fabiriophase un viceammiraglio trova [[jewelry-bonney|Bonney]] nascosta, e Bluegrass le dà addosso con un Pacifista. Le macchine hanno appena cominciato ad attaccare la Marina, ma questa obbedisce ancora a Bluegrass, che la comanda con il suo Frutto del Diavolo e le ordina di sparare sulla ragazza. [[sanji|Sanji]] toglie Bonney dalla linea di tiro e la riporta al carro armato dove li aspetta [[vegapunk|Vegapunk]].',
+          en: 'In the Fabiriophase, a vice admiral finds [[jewelry-bonney|Bonney]] hiding, and Bluegrass goes after her with a Pacifista. The machines have just begun attacking the Marines, but this one still obeys Bluegrass, who controls it with her Devil Fruit and sets it to fire on the girl. [[sanji|Sanji]] pulls Bonney out of the way and takes her back to the tank where [[vegapunk|Vegapunk]] is waiting.',
         },
       },
     },

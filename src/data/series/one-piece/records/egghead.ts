@@ -548,8 +548,8 @@ export const egghead: OnePieceSaga = {
       revealedAtChapter: 1108,
       name: { it: 'Guillotine', en: 'Guillotine' },
       summary: {
-        it: 'Un viceammiraglio della Marina alto, con una lunga barba arancione arricciata e una lama a mezzaluna sulla testa, che non vuole fermare il Buster Call finché una pirata comanda i Pacifista.',
-        en: 'A tall Marine vice admiral with a long curled orange beard and a crescent blade worn on his head, who will not stop the Buster Call while a pirate commands the Pacifistas.',
+        it: 'Un viceammiraglio della Marina alto, con una lunga barba arancione arricciata e una lama a mezzaluna sulla testa, che non vuole fermare il Buster Call perché a comandare i Pacifista è una pirata.',
+        en: 'A tall Marine vice admiral with a long curled orange beard and a crescent blade worn on his head, who will not stop the Buster Call because a pirate commands the Pacifistas.',
       },
       visual: { art: 'guillotine', tint: 'green' },
     },
