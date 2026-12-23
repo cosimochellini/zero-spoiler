@@ -289,9 +289,6 @@ export const NAMES_KEPT = {
   'baro': 'Baro',
   'baital': 'Baital',
   'hagya': 'Hagya',
-  'doli-city': 'Doli City',
-  'pata-city': 'Pata City',
-  'tri-orb-hotel': 'Tri-Orb Hotel',
   // No Michael entry in the Italian character/Hunter lists; dub unviewed (#1032).
   'michael': 'Michael',
   // No Jitonoda entry in the Italian character/Hunter lists; dub unviewed (#1019).

@@ -107,6 +107,11 @@ export const PLACE_ITALIAN_TITLES = {
  * @type {Record<string, string>}
  */
 export const PLACE_NAMES_KEPT = {
+  // Hunter x Hunter. No section of their own in the Italian
+  // geography page; dub unviewed (#1021).
+  'doli-city': 'Doli City',
+  'pata-city': 'Pata City',
+  'tri-orb-hotel': 'Tri-Orb Hotel',
   // Game of Thrones. Italian Wikipedia's places page names Eastwatch and the
   // Neck in its prose (under La Barriera and Westeros), not in a section.
   'eastwatch': 'Forte Orientale',

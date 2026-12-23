@@ -171,81 +171,81 @@ function shelfOf(id: string, reader: Reader): Slot<RecordView>[] {
   return page.detail.slot.record.dossier?.filedHere ?? []
 }
 
+const EPISODE = 'episode'
+const CHAPTER = 'chapter'
+
 describe('the shelves of the arc’s places', () => {
+  // Every tile of each shelf, in order, with the pair it opens at.
   const SHELVES = [
     {
       place: 'yorknew-city',
-      ids: ['shizuku'],
-      episodes: [41],
-      chapters: [70, 71],
+      episodes: [41, 42],
+      chapters: [70, 71, 72],
+      tiles: [
+        { id: 'shizuku', episode: 42, chapter: 72 },
+        { id: 'uvogin', episode: 43, chapter: 74 },
+        { id: 'feitan', episode: 43, chapter: 74 },
+        { id: 'franklin', episode: 44, chapter: 76 },
+        { id: 'nobunaga', episode: 45, chapter: 77 },
+        { id: 'phinks', episode: 45, chapter: 78 },
+        { id: 'shalnark', episode: 46, chapter: 79 },
+        { id: 'pakunoda', episode: 49, chapter: 90 },
+        { id: 'kortopi', episode: 53, chapter: 100 },
+        { id: 'chrollo', episode: 54, chapter: 71 },
+        { id: 'bonolenov', episode: 55, chapter: 108 },
+        { id: 'zepile', episode: 48, chapter: 86 },
+      ],
     },
     {
       place: 'lingon-airport',
-      ids: ['ivlenkov', 'linssen'],
-      episodes: [41],
-      chapters: [71],
+      episodes: [41, 42],
+      chapters: [71, 72],
+      tiles: [
+        { id: 'ivlenkov', episode: 42, chapter: 72 },
+        { id: 'linssen', episode: 42, chapter: 72 },
+      ],
     },
   ]
 
+  const COUNTS = SHELVES.flatMap(({ place, tiles, episodes, chapters }) => [
+    ...episodes.map((count) => ({ place, tiles, unit: EPISODE, count })),
+    ...chapters.map((count) => ({ place, tiles, unit: CHAPTER, count })),
+  ])
+
   it.each(
-    SHELVES.flatMap((shelf) =>
-      LOCALES.flatMap((locale) => [
-        {
-          ...shelf,
-          locale,
-          unit: 'episode',
-          covered: shelf.episodes,
-          open: 42,
-        },
-        {
-          ...shelf,
-          locale,
-          unit: 'chapter',
-          covered: shelf.chapters,
-          open: 72,
-        },
-      ]),
-    ),
+    COUNTS.flatMap((row) => LOCALES.map((locale) => ({ ...row, locale }))),
   )(
-    'covers $place’s tiles until 42 / 72 by $unit ($locale)',
-    ({ place, ids, locale, unit, covered, open }) => {
-      for (const count of covered) {
-        const shelf = shelfOf(
-          place,
-          readerFor(archive, at(unit, count), locale),
-        )
+    'covers each tile of $place until its own $unit, at $count ($locale)',
+    ({ place, tiles, locale, unit, count }) => {
+      const shelf = shelfOf(place, readerFor(archive, at(unit, count), locale))
 
-        expect(shelf).toHaveLength(ids.length)
-
-        // Exactly the handle, the kind and the thresholds: no name, no id.
-        for (const slot of shelf) {
-          const tile = slot.open ? undefined : slot.covered
-
-          expect(tile?.handle).toBeTypeOf('string')
-          expect({ ...tile, handle: 'opaque' }).toStrictEqual({
-            handle: 'opaque',
-            kind: 'character',
-            revealedAtChapter: 72,
-            revealedAtEpisode: 42,
-          })
+      // A covered tile is exactly the handle, the kind and the thresholds.
+      const expected = tiles.map(({ id, episode, chapter }) => {
+        const gate = unit === EPISODE ? episode : chapter
+        const covered = {
+          handle: 'opaque',
+          kind: 'character',
+          revealedAtChapter: chapter,
+          revealedAtEpisode: episode,
         }
-
-        const text = JSON.stringify(shelf)
-
-        for (const id of ids) {
-          const record = recordIn(archive, id)
-
-          expect(text).not.toContain(id)
-          expect(text).not.toContain(record.name.en)
-          expect(text).not.toContain(record.name.it)
-        }
-      }
-
-      const reached = shelfOf(place, readerFor(archive, at(unit, open), locale))
+        return count >= gate ? id : covered
+      })
 
       expect(
-        reached.map((slot) => (slot.open ? slot.record.id : undefined)),
-      ).toStrictEqual(ids)
+        shelf.map((slot) =>
+          slot.open ? slot.record.id : { ...slot.covered, handle: 'opaque' },
+        ),
+      ).toStrictEqual(expected)
+
+      const covered = JSON.stringify(shelf.filter((slot) => !slot.open))
+
+      for (const { id } of tiles) {
+        const record = recordIn(archive, id)
+
+        expect(covered).not.toContain(id)
+        expect(covered).not.toContain(record.name.en)
+        expect(covered).not.toContain(record.name.it)
+      }
     },
   )
 })
