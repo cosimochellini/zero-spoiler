@@ -786,7 +786,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 58,
     chapter: 330,
-    title: 'The gold arm bands',
+    title: 'The crossing at Castle Black',
   },
   {
     id: 'tormund',

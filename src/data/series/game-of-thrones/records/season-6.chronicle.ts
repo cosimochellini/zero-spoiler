@@ -191,8 +191,8 @@ export const season6Chronicles = {
       [57, 341],
       { it: 'Ai piedi della torre', en: 'At the foot of the tower' },
       {
-        it: 'La regina [[selyse-baratheon|Selyse]] decide che ser Patrek sposerà [[val|Val]]; Patrek è invaghito di Val dal suo ritorno. Il Lord Comandante [[jon-snow|Jon Snow]] spiega che tra il popolo libero un uomo deve rapire la propria sposa e dimostrare la sua forza. Poco dopo Patrek viene ucciso alla Torre di Hardin, dove vive Val, dal gigante [[wun-weg-wun-dar-wun|Wun Wun]] che la sorveglia: il gigante strappa al cavaliere il braccio della spada e ne sbatte il corpo contro la torre.',
-        en: 'Queen [[selyse-baratheon|Selyse]] decides that Ser Patrek shall marry [[val|Val]]; Patrek has been taken with Val since her return. Lord Commander [[jon-snow|Jon Snow]] explains that among the free folk a man must steal his wife and prove his strength. Soon after, Patrek is killed at Hardin’s Tower, where Val is staying, by the giant [[wun-weg-wun-dar-wun|Wun Wun]] who guards it: the giant tears off the knight’s sword arm and smashes his body against the tower.',
+        it: 'La regina [[selyse-baratheon|Selyse]] decide che ser Patrek sposerà [[val|Val]]; Patrek è invaghito di Val. Il Lord Comandante [[jon-snow|Jon Snow]] spiega che tra il popolo libero un uomo deve rapire la propria sposa e dimostrare la sua forza. Poco dopo Patrek viene ucciso alla Torre di Hardin, dove vive Val, dal gigante [[wun-weg-wun-dar-wun|Wun Wun]] che la sorveglia: il gigante strappa al cavaliere il braccio della spada e ne sbatte il corpo contro la torre.',
+        en: 'Queen [[selyse-baratheon|Selyse]] decides that Ser Patrek shall marry [[val|Val]]; Patrek is taken with Val. Lord Commander [[jon-snow|Jon Snow]] explains that among the free folk a man must steal his wife and prove his strength. Soon after, Patrek is killed at Hardin’s Tower, where Val is staying, by the giant [[wun-weg-wun-dar-wun|Wun Wun]] who guards it: the giant tears off the knight’s sword arm and smashes his body against the tower.',
       },
     ),
   ],

@@ -697,7 +697,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '52:341': {
       source: EPISODE_52,
-      note: 'Show: the Wall synopsis (GOT602) and the Game of Thrones Wiki’s Alliser Thorne page: the battering, Edd’s return with the wildlings and the giant, the call to fight, the archer smashed, the surrender, Thorne seized, the ice cells. The episode page lists Jon XIII (341) for the giant smashing a man, which orders it; his imprisoned status of 52 is ordered at 344.',
+      note: 'Show: the Wall synopsis (GOT602) and the Game of Thrones Wiki’s Alliser Thorne page: the battering, Edd’s return with the wildlings and the giant, the call to fight, the archer smashed, the surrender, Thorne seized, the ice cells. The episode page lists Jon XIII (341) for the giant smashing a man, which orders it; his captured status of 52 is ordered at 341 too.',
     },
     '53:344': {
       source: EPISODE_53,
@@ -761,7 +761,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '55:307': {
       source: WALL6_307,
-      note: 'Books: Jon VII (site 307), cached synopsis: Mance gone south with six spearwives for the girl Jon believes is Arya, at Melisandre’s request, as Jon recalls; the glamour known to Jon and Melisandre since Melisandre I (303); Jon’s doubt about the girl. The pair is Mance’s books role step of 55 / 307 (#1984). The Door (55) lists Jon VII and orders it.',
+      note: 'Books: Jon VII (site 307), cached synopsis: Mance gone south with six spearwives for the girl Jon believes is Arya, at Melisandre’s request, as Jon recalls; the man in the bones gone from the castle; Jon’s doubt about the girl. The pair is Mance’s books role step of 55 / 307 (#1984). The Door (55) lists Jon VII and orders it.',
     },
   },
   'lord-of-bones': {

@@ -1665,8 +1665,8 @@ export const season3Chronicles = {
       [55, 307],
       { it: 'Partito verso sud', en: 'Gone south' },
       {
-        it: 'Mance Rayder ha lasciato Castello Nero con sei mogli di lancia per salvare la ragazza che [[jon-snow|Jon]] crede sua sorella [[arya-stark|Arya]], come gli ha chiesto [[melisandre|Melisandre]]. L’uomo che a Castello Nero tutti credevano il Lord delle Ossa se n’è andato, e solo Jon e Melisandre sanno che era Mance, risparmiato dalle fiamme grazie all’incantesimo di lei. Jon si chiede se la ragazza che Mance cerca sia davvero Arya.',
-        en: 'Mance Rayder has left Castle Black with six spearwives to rescue the girl [[jon-snow|Jon]] believes is his sister [[arya-stark|Arya]], as [[melisandre|Melisandre]] asked. The man Castle Black took for the Lord of Bones is gone, and only Jon and Melisandre know that he was Mance, spared from the fire under her glamour. Jon wonders whether the girl Mance seeks is truly Arya.',
+        it: 'Mance Rayder ha lasciato Castello Nero con sei mogli di lancia per salvare la ragazza che [[jon-snow|Jon]] crede sua sorella [[arya-stark|Arya]], come gli ha chiesto [[melisandre|Melisandre]]. L’uomo che a Castello Nero tutti credevano il Lord delle Ossa non è più al castello. Jon si chiede se la ragazza che Mance cerca sia davvero Arya.',
+        en: 'Mance Rayder has left Castle Black with six spearwives to rescue the girl [[jon-snow|Jon]] believes is his sister [[arya-stark|Arya]], as [[melisandre|Melisandre]] asked. The man Castle Black took for the Lord of Bones is no longer at the castle. Jon wonders whether the girl Mance seeks is truly Arya.',
       },
     ),
   ],
@@ -1835,7 +1835,10 @@ export const season3Chronicles = {
     ),
     inBooks(
       [58, 330],
-      { it: 'I bracciali d’oro', en: 'The gold arm bands' },
+      {
+        it: 'Il passaggio a Castello Nero',
+        en: 'The crossing at Castle Black',
+      },
       {
         it: 'Tormund guida più di tremila bruti del popolo libero attraverso la Barriera a Castello Nero, mentre [[jon-snow|Jon]] sorveglia gli ostaggi e i beni che lasciano. Tormund consegna anche suo figlio tra i cento ostaggi, e Jon prende il ragazzo al proprio servizio. Tormund racconta a Jon che il corno bruciato da [[melisandre|Melisandre]] non era il vero Corno di Joramun. Nella retroguardia cammina un warg con il suo cinghiale, e [[ghost-direwolf|Spettro]] si innervosisce alla vista della bestia.',
         en: 'Tormund leads more than three thousand free folk through the Wall at Castle Black, with [[jon-snow|Jon]] watching the hostages and the valuables they leave. Tormund gives his own son as one of the hundred hostages, and Jon takes the boy into his service. Tormund tells Jon that the horn [[melisandre|Melisandre]] burned was not the true Horn of Joramun. In the rear guard a warg walks with his boar, and [[ghost-direwolf|Ghost]] bristles at it.',
