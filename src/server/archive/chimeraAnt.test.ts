@@ -1574,6 +1574,7 @@ describe.each([
   { id: 'meleoron', episode: 102, chapter: 242 },
   { id: 'cheetu', episode: 103, chapter: 245 },
   { id: 'ikalgo', episode: 111, chapter: 263 },
+  { id: 'ikalgo', episode: 115, chapter: 273 },
   { id: 'ikalgo', episode: 118, chapter: 279 },
   { id: 'bloster', episode: 118, chapter: 279 },
 ])(
@@ -1762,8 +1763,9 @@ const NEN_SHOWN = [
     paths: [RABBIT, RABBIT],
     before: [ch(199), ch(200), ch(201)],
     shown: [ch(202), ep(86)],
-    after: [],
-    stages: ['86/202 episode', '86/202 chapter'],
+    // Smoky Jail redraws his smoke (#2171).
+    after: [ch(270), ep(113)],
+    stages: ['86/202 episode', '86/202 chapter', '113/270'],
   },
   {
     id: 'knov',
@@ -2367,7 +2369,7 @@ describe('Chimera Ant dated facts', () => {
   })
 })
 
-// The stages #1330 adds or redraws, each at its true pair: the drawing there
+// The stages #1330 and #2171 add or redraw, each at its true pair: the drawing there
 // differs from the one a unit before, in both media and each locale.
 describe.each([
   { id: 'neferpitou', episode: 86, chapter: 200, change: 'Doctor Blythe' },
@@ -2376,8 +2378,11 @@ describe.each([
   { id: 'neferpitou', episode: 131, chapter: 307, change: 'death' },
   { id: 'shaiapouf', episode: 104, chapter: 246, change: 'cocoon' },
   { id: 'shaiapouf', episode: 109, chapter: 259, change: 'scales' },
+  { id: 'shaiapouf', episode: 118, chapter: 279, change: 'bugs' },
   { id: 'shaiapouf', episode: 120, chapter: 284, change: 'Beelzebub' },
   { id: 'shaiapouf', episode: 135, chapter: 314, change: 'death' },
+  { id: 'morel-mackernasey', episode: 113, chapter: 270, change: 'jail' },
+  { id: 'palm-siberia', episode: 128, chapter: 301, change: 'Wink Blue' },
   { id: 'menthuthuyoupi', episode: 91, chapter: 213, change: 'wings' },
   { id: 'menthuthuyoupi', episode: 117, chapter: 278, change: 'rage blast' },
   { id: 'meruem', episode: 128, chapter: 301, change: 'wings' },

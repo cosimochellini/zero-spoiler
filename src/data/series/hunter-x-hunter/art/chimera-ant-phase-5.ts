@@ -52,6 +52,39 @@ const POUF_SCALES: Stroke = {
 }
 
 /**
+ * The microscopic bugs he breaks into, in a trail of dots, and the unbroken
+ * bank of Morel's smoke they pass through.
+ */
+const POUF_BUGS: Stroke[] = [
+  {
+    d: 'M43 31 A8 8 0 0 1 52 20 A10 10 0 0 1 71 20 A12 12 0 0 1 90 20 A10 10 0 0 1 109 20 A8 8 0 0 1 118 31',
+    role: 'ambient',
+  },
+  {
+    d: dots([
+      [79, 51],
+      [75, 47],
+      [82, 45],
+      [86, 49],
+      [78, 40],
+      [84, 37],
+      [80, 33],
+      [76, 35],
+      [83, 29],
+      [78, 26],
+      [82, 22],
+      [80, 11],
+      [87, 11],
+      [72, 9],
+      [83, 6],
+      [77, 5],
+      [91, 6],
+      [68, 4],
+    ]),
+  },
+]
+
+/**
  * Neferpitou's head from behind: the mop of wavy white hair, the two cat
  * ears rising from it in tint with their fur soft, the far side of the
  * hair hatched, and the collar of the blue overcoat below. No face. Every
@@ -251,9 +284,24 @@ export const chimeraAntPhase5Redrawn: Redrawings = {
       chapter: 259,
       value: [...POUF, ...POUF_COCOON, POUF_SCALES, shadow(80, 172, 40)],
     },
+    // The same, with a trail of microscopic bugs, drawn as dots, passing
+    // through Morel's smoke: from inside his own cocoon he lets them out of
+    // Smoky Jail a few at a time, episode 118 / chapter 279. The copies of
+    // him come later.
+    {
+      episode: 118,
+      chapter: 279,
+      value: [
+        ...POUF,
+        ...POUF_COCOON,
+        POUF_SCALES,
+        ...POUF_BUGS,
+        shadow(80, 172, 40),
+      ],
+    },
     // The same, with a swarm of small winged copies of him: Beelzebub, he
-    // breaks his body into tiny clones to leave Morel's smoke, episode 120
-    // / chapter 284. Wings only, no faces.
+    // divides into hundreds of small clones once Morel has let the smoke go,
+    // episode 120 / chapter 284. Wings only, no faces.
     {
       episode: 120,
       chapter: 284,
