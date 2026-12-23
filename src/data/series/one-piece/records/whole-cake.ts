@@ -1721,8 +1721,8 @@ export const wholeCake: OnePieceSaga = {
       relationships: wholeCakeRelationships['charlotte-chiffon'],
       role: { it: 'Moglie di Capone Bege', en: 'Capone Bege’s wife' },
       log: {
-        it: 'È la ventiduesima figlia della famiglia Charlotte e la moglie di Capone Bege, e ha un figlio piccolo che ride quando il padre gli fa le smorfie. Quando uno degli uomini del marito punta un’arma contro Sanji, lei lo trascina fuori per un orecchio: se lo sposo si fa male, Big Mom farà saltare la testa di Bege.',
-        en: 'She is the 22nd daughter of the Charlotte family and Capone Bege’s wife, with a small son who laughs when his father pulls faces at him. When one of her husband’s men aims a gun at Sanji, she drags him out by the ear: if the groom is harmed, Big Mom will have Bege’s head.',
+        it: 'È la ventiduesima figlia della famiglia Charlotte e la moglie di Capone Bege, e ha un figlio piccolo che ride quando il padre gli fa le smorfie. Quando uno degli uomini del marito punta un’arma contro Sanji, lei lo trascina fuori per un orecchio: chi fa del male allo sposo la paga cara.',
+        en: 'She is the 22nd daughter of the Charlotte family and Capone Bege’s wife, with a small son who laughs when his father pulls faces at him. When one of her husband’s men aims a gun at Sanji, she drags him out by the ear: harming the groom has a price.',
       },
       // Named and captioned at 795 (chapter 834); the likeness to Lola and
       // Pound's wish to see her are 797.
