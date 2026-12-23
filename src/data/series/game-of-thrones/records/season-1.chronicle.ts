@@ -13575,7 +13575,10 @@ export const season1Chronicles = {
     ),
     inBooks(
       [54, 334],
-      { it: 'Irriconoscibile per la sorella', en: 'Unrecognised by his sister' },
+      {
+        it: 'Irriconoscibile per la sorella',
+        en: 'Unrecognised by his sister',
+      },
       {
         it: 'Dei cavalieri raggiungono il campo di [[stannis-baratheon|Stannis]], bloccato dalla neve tra i laghi: l’inviato della Banca di Ferro, due uomini dei Guardiani della notte e sette uomini di ferro riscattati. Sono passati da Grande Inverno, e portano con sé Theon e [[jeyne-poole|Jeyne]]. Il naso di Jeyne è annerito dal gelo. Theon sembra più vecchio di decenni, e la sorella [[asha-greyjoy|Asha]], prigioniera al campo, non lo riconosce finché lui non le dice chi è.',
         en: 'Riders reach the snowbound camp of [[stannis-baratheon|Stannis]] between the lakes: the Iron Bank’s envoy, two men of the Night’s Watch and seven ransomed ironborn. They have come by way of Winterfell, and they bring Theon and [[jeyne-poole|Jeyne]] with them. Jeyne’s nose is black with frostbite. Theon looks decades older than his years, and his sister [[asha-greyjoy|Asha]], a prisoner in the camp, does not recognise him until he tells her who he is.',
@@ -15587,7 +15590,10 @@ export const season1Chronicles = {
     // The sixth stage, the North (#1974).
     onScreen(
       [57, 291],
-      { it: 'Un’accoglienza gelida a Deepwood Motte', en: 'A cold welcome at Deepwood Motte' },
+      {
+        it: 'Un’accoglienza gelida a Deepwood Motte',
+        en: 'A cold welcome at Deepwood Motte',
+      },
       {
         it: '[[jon-snow|Jon Snow]] e [[sansa-stark|Sansa Stark]] arrivano a Deepwood Motte per conquistare l’appoggio di Casa Glover. Robett li riceve con freddezza. Ricorda loro che, quando gli uomini di ferro hanno preso Deepwood Motte, imprigionato la moglie e i figli di Robett e maltrattato la sua gente, re [[robb-stark|Robb]] non è accorso in aiuto dei Glover. Quando Sansa gli fa notare che i Glover hanno giurato fedeltà a Casa Stark, Robett risponde di averli ricevuti per rispetto verso il loro padre, ma che hanno abusato della sua ospitalità.',
         en: '[[jon-snow|Jon Snow]] and [[sansa-stark|Sansa Stark]] come to Deepwood Motte to win House Glover to their cause. Robett receives them coldly. He reminds them that when the ironborn took Deepwood Motte, imprisoned his wife and children and brutalised his people, King [[robb-stark|Robb]] did not come to his aid. When Sansa points out that the Glovers pledged fealty to House Stark, Robett answers that he has received them out of respect for their father, but that they have outstayed their welcome.',

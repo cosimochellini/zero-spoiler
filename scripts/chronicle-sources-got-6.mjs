@@ -88,7 +88,8 @@ const NORTH6_318 = `${ADWD_AWOIAF}46`
 const NORTH6_323 = `${ADWD_AWOIAF}51`
 const NORTH6_334 = `${ADWD_AWOIAF}62`
 const NORTH6_341 = `${ADWD_AWOIAF}69`
-const WALDA_IAF = 'https://iceandfire.fandom.com/wiki/Walda_Frey_(daughter_of_Merrett)'
+const WALDA_IAF =
+  'https://iceandfire.fandom.com/wiki/Walda_Frey_(daughter_of_Merrett)'
 const WYLLA_AWOIAF = `${AWOIAF}Wylla_Manderly`
 const SHOW_HARALD = `${SHOW}Harald_Karstark`
 const SHOW_YOHN = `${SHOW}Yohn_Royce`
