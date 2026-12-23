@@ -9656,6 +9656,14 @@ const beyond6 = {
       it: 'Il cavaliere in nero, che li porta alla grotta e combatte i morti davanti all’ingresso. Le protezioni della grotta tengono fuori Manifredde.',
     },
   },
+  meHodor285: {
+    character: 'hodor',
+    type: { en: 'Companion', it: 'Compagno di viaggio' },
+    summary: {
+      en: 'The giant who carries Bran, up the hill to the cave and then inside it.',
+      it: 'Il gigante che porta Bran, su per la collina fino alla grotta e poi al suo interno.',
+    },
+  },
   meJojen306: {
     character: 'jojen-reed',
     type: { en: 'Brother', it: 'Fratello' },
@@ -11894,7 +11902,7 @@ export const season2Relationships = {
         beyond6.meJojen285,
         beyond6.meBran285,
         beyond6.meColdhands285,
-        beyond6.meHodor276,
+        beyond6.meHodor285,
       ],
     },
     {
@@ -11905,7 +11913,7 @@ export const season2Relationships = {
         beyond6.meJojen306,
         beyond6.meBran306,
         beyond6.meCrow306,
-        beyond6.meHodor276,
+        beyond6.meHodor285,
       ],
     },
   ],

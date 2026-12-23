@@ -217,6 +217,11 @@ The group's sweep, from 51 / 272 to 60 / 344 in both locales:
   Gate and Bran II of the third book, at 276), Meera's show card on Hodor (the
   thunder at the mill, at 52) and Benjen's show card on Jon (raised as his
   brother's bastard, at 60, once the show tells whose son Jon is).
+- Review round 1 (#2372): book cards that still had the party travelling north
+  after it reaches the cave are replaced from 285 (Hodor's on Meera and Jojen,
+  Meera's on Hodor, Summer's on Meera); Bran's show card on Ned at 60 calls
+  Lyanna Ned's sister; the crow's show cards on Meera (53) and Jojen (from 40)
+  name who speaks; Benjen's show card on Jon is in the past from 56.
 - No card names a record still pending: Leaf is "a child of the forest", Howland
   Reed "Meera's father", Arthur Dayne and Gerold Hightower "two knights of the
   Kingsguard", and the Tower of Joy "a tower". Lyanna is named in prose only.

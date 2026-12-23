@@ -276,8 +276,8 @@ const wall = {
     character: 'jojen-reed',
     type: { en: 'Bran’s companion', it: 'Compagno di Bran' },
     summary: {
-      en: 'Bran’s companion, who died at the heart tree. He says Jojen knew he would die helping Bran reach the cave, and came anyway.',
-      it: 'Il compagno di Bran, morto presso l’albero del cuore. Dice che Jojen sapeva che sarebbe morto aiutando Bran a raggiungere la grotta, e che è venuto lo stesso.',
+      en: 'Bran’s companion, who died at the heart tree. The old man says Jojen knew the road to the cave would end in Jojen’s death, and came anyway.',
+      it: 'Il compagno di Bran, morto presso l’albero del cuore. Il vecchio dice che Jojen sapeva che sarebbe morto lungo la strada verso la grotta, e che è venuto lo stesso.',
     },
   },
   tcMeera40: {
@@ -523,8 +523,8 @@ const beyond6 = {
     character: 'meera-reed',
     type: { en: 'Bran’s companion', it: 'Compagna di Bran' },
     summary: {
-      en: 'Jojen’s sister. In the vision of the tower he shows Bran her father, fighting at Ned’s side.',
-      it: 'La sorella di Jojen. Nella visione della torre mostra a Bran il padre di lei, che combatte al fianco di Ned.',
+      en: 'Jojen’s sister. In the vision of the tower the Three-Eyed Raven shows Bran Meera’s father, fighting at Ned’s side.',
+      it: 'La sorella di Jojen. Nella visione della torre il Corvo con tre occhi mostra a Bran il padre di Meera, che combatte al fianco di Ned.',
     },
   },
   tcBran55: {

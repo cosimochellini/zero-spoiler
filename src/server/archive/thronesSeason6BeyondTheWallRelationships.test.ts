@@ -9,6 +9,7 @@ import {
   pinnedSteps,
   type RelationshipPin,
   stageSixSteps,
+  typeOn,
 } from '~/test/thronesRelationships'
 
 // The sixth stage beyond the Wall (#1966): one step per row, in the unit
@@ -576,8 +577,8 @@ const PINS: RelationshipPin[] = [
     at: 53,
     order: 344,
     words: {
-      en: 'he shows Bran her father',
-      it: 'mostra a Bran il padre di lei',
+      en: 'shows Bran Meera’s father',
+      it: 'mostra a Bran il padre di Meera',
     },
   },
   {
@@ -669,20 +670,20 @@ const PINS: RelationshipPin[] = [
 ]
 
 /**
- * Cards that replace an earlier stage's card on the same person, where the
- * earlier one no longer held. A card stays on the page until the owner's
- * next snapshot, so each row checks the new words at the pin and the stale
- * ones at every count from the pin to the count before the owner's next
- * snapshot. `both` rows are shared in words across
- * the media and are checked at every stage-6 count of the other medium too.
+ * Cards that replace a card that no longer held: an earlier stage's card on
+ * the same person, or one reused into a later snapshot after it stopped
+ * being true (review round 1). Each row checks the new words and the card's
+ * type at the pin, then the type and the absence of the stale words at every
+ * count the page keeps showing the same card, across any later snapshot that
+ * reuses it, up to the stage's end.
  */
 interface Refreshed {
   at: number
-  both?: boolean
   fresh: Record<Locale, string>
   owner: string
   person: string
   stale: Record<Locale, string[]>
+  type: Record<Locale, string>
   unit: Unit
 }
 
@@ -700,6 +701,7 @@ const REFRESHED: Refreshed[] = [
       en: ['Sam and Gilly describe'],
       it: ['di cui parlano Sam e Gilly'],
     },
+    type: { en: 'Guide', it: 'Guida' },
   },
   {
     owner: 'hodor',
@@ -711,6 +713,7 @@ const REFRESHED: Refreshed[] = [
       it: 'Il ragazzo che porta a nord',
     },
     stale: { en: ['At the Nightfort'], it: ['Al Forte della Notte'] },
+    type: { en: 'Boy he carries', it: 'Ragazzo che porta' },
   },
   {
     owner: 'meera-reed',
@@ -719,6 +722,7 @@ const REFRESHED: Refreshed[] = [
     at: 276,
     fresh: { en: 'led by Coldhands', it: 'guidati da Manifredde' },
     stale: { en: ['through the Black Gate'], it: ['attraverso la Porta Nera'] },
+    type: { en: 'Boy lord', it: 'Giovane lord' },
   },
   {
     owner: 'jojen-reed',
@@ -727,6 +731,7 @@ const REFRESHED: Refreshed[] = [
     at: 276,
     fresh: { en: 'not the day he dies', it: 'non è questo il giorno' },
     stale: { en: ['ruined tower'], it: ['torre in rovina'] },
+    type: { en: 'Sister', it: 'Sorella' },
   },
   {
     owner: 'summer-direwolf',
@@ -735,6 +740,55 @@ const REFRESHED: Refreshed[] = [
     at: 276,
     fresh: { en: 'takes over the pack', it: 'ne prende il comando' },
     stale: { en: ['the village by the lake'], it: ['villaggio sul lago'] },
+    type: { en: 'Master', it: 'Padrone' },
+  },
+  {
+    owner: 'hodor',
+    person: 'meera-reed',
+    unit: 'chapter',
+    at: 285,
+    fresh: {
+      en: 'reached the cave with them',
+      it: 'arrivata alla grotta con loro',
+    },
+    stale: { en: ['goes north'], it: ['va a nord'] },
+    type: { en: 'Companion', it: 'Compagna di viaggio' },
+  },
+  {
+    owner: 'hodor',
+    person: 'jojen-reed',
+    unit: 'chapter',
+    at: 285,
+    fresh: {
+      en: 'too weak to climb alone',
+      it: 'troppo debole per salire da solo',
+    },
+    stale: { en: ['goes north'], it: ['va a nord'] },
+    type: { en: 'Companion', it: 'Compagno di viaggio' },
+  },
+  {
+    owner: 'meera-reed',
+    person: 'hodor',
+    unit: 'chapter',
+    at: 285,
+    fresh: {
+      en: 'up the hill to the cave',
+      it: 'su per la collina fino alla grotta',
+    },
+    stale: { en: ['carries Bran north'], it: ['porta Bran a nord'] },
+    type: { en: 'Companion', it: 'Compagno di viaggio' },
+  },
+  {
+    owner: 'summer-direwolf',
+    person: 'meera-reed',
+    unit: 'chapter',
+    at: 285,
+    fresh: {
+      en: 'reached the cave with Bran',
+      it: 'arrivata alla grotta con Bran',
+    },
+    stale: { en: ['goes north'], it: ['va a nord'] },
+    type: { en: 'Bran’s friend', it: 'Amica di Bran' },
   },
   {
     owner: 'meera-reed',
@@ -743,6 +797,46 @@ const REFRESHED: Refreshed[] = [
     at: 52,
     fresh: { en: 'brings Bran out to her', it: 'lo accompagna da lei' },
     stale: { en: ['shouting at the thunder'], it: ['urla per il tuono'] },
+    type: { en: 'Companion', it: 'Compagno di viaggio' },
+  },
+  {
+    owner: 'three-eyed-crow',
+    person: 'jojen-reed',
+    unit: 'episode',
+    at: 52,
+    fresh: {
+      en: 'would end in Jojen’s death',
+      it: 'sapeva che sarebbe morto lungo la strada',
+    },
+    stale: { en: ['He says Jojen knew'], it: ['Dice che Jojen sapeva'] },
+    type: { en: 'Bran’s companion', it: 'Compagno di Bran' },
+  },
+  {
+    owner: 'three-eyed-crow',
+    person: 'meera-reed',
+    unit: 'episode',
+    at: 53,
+    fresh: {
+      en: 'the Three-Eyed Raven shows Bran Meera’s father',
+      it: 'il Corvo con tre occhi mostra a Bran il padre di Meera',
+    },
+    stale: {
+      en: ['he shows Bran her father'],
+      it: ['mostra a Bran il padre di lei'],
+    },
+    type: { en: 'Bran’s companion', it: 'Compagna di Bran' },
+  },
+  {
+    owner: 'benjen-stark',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 56,
+    fresh: {
+      en: 'whom Benjen took north',
+      it: 'che Benjen ha portato al nord',
+    },
+    stale: { en: ['whom he takes north'], it: ['che porta al nord'] },
+    type: { en: 'Nephew', it: 'Nipote' },
   },
   {
     owner: 'benjen-stark',
@@ -754,17 +848,16 @@ const REFRESHED: Refreshed[] = [
       it: 'cresciuto come figlio bastardo',
     },
     stale: { en: ['whom he takes north'], it: ['che porta al nord'] },
+    type: { en: 'Nephew', it: 'Nipote' },
   },
   {
-    owner: 'night-king',
-    person: 'bran-stark',
+    owner: 'bran-stark',
+    person: 'eddard-stark',
     unit: 'episode',
-    at: 55,
-    fresh: {
-      en: 'the cave that hid Bran',
-      it: 'la grotta che nascondeva Bran',
-    },
-    stale: { en: ['where Bran hides'], it: ['dove Bran si nasconde'] },
+    at: 60,
+    fresh: { en: 'Ned’s sister Lyanna', it: 'Lyanna, la sorella di Ned' },
+    stale: { en: ['their sister'], it: ['trova la sorella Lyanna'] },
+    type: { en: 'Father', it: 'Padre' },
   },
 ]
 
@@ -780,19 +873,27 @@ function countsFrom(from: number, to: number): number[] {
 }
 
 /**
- * The counts a row's new card stays on the page: from its pin to the count
- * before the owner's next stage-6 snapshot in the same unit, or to the
- * stage's end.
+ * The counts a row's card stays on the page: from its pin for as long as the
+ * page shows the same card, across any later snapshot that reuses it, up to
+ * the stage's end.
  */
-function inForce({ owner, unit, at }: Refreshed): number[] {
+function inForce(
+  { owner, person, unit, at }: Refreshed,
+  locale: Locale,
+): number[] {
   const [, end] = STAGE_SIX_COUNTS[unit]
-  const later = stageSixSteps(owner)
-    .filter((label) => label.startsWith(`${unit} `))
-    .map((label) => Number(label.slice(unit.length + 1)))
-    .filter((count) => count > at)
-  const next = later.length > 0 ? Math.min(...later) : end + 1
+  const shown = cardOn([owner, person], [unit, at], locale)
+  const counts = [at]
+  const later = countsFrom(at + 1, end)
 
-  return countsFrom(at, next - 1)
+  for (const count of later) {
+    if (cardOn([owner, person], [unit, count], locale) !== shown) {
+      break
+    }
+    counts.push(count)
+  }
+
+  return counts
 }
 
 /** The group's dead in the show, and the episode each dies in. */
@@ -822,30 +923,25 @@ describe.each(LOCALES)(
     checkPins(PINS, locale)
 
     it.each(REFRESHED)(
-      'keeps $owner’s card on $person at $unit $at true until the next snapshot',
+      'keeps $owner’s card on $person at $unit $at true while the page shows it',
       (row) => {
-        const { owner, person, unit, at, both, fresh, stale } = row
+        const { owner, person, unit, at, fresh, stale, type } = row
 
         expect(cardOn([owner, person], [unit, at], locale)).toContain(
           fresh[locale],
         )
 
-        const other: Unit = unit === 'episode' ? 'chapter' : 'episode'
-        const checks: [Unit, number][] = [
-          ...inForce(row).map((count): [Unit, number] => [unit, count]),
-          ...(both === true ?
-            countsFrom(...STAGE_SIX_COUNTS[other]).map(
-              (count): [Unit, number] => [other, count],
-            )
-          : []),
-        ]
-
-        for (const [where, count] of checks) {
-          const summary = cardOn([owner, person], [where, count], locale) ?? ''
+        for (const count of inForce(row, locale)) {
+          const summary = cardOn([owner, person], [unit, count], locale) ?? ''
           const words = stale[locale]
 
+          expect(
+            typeOn([owner, person], [unit, count], locale),
+            `${unit} ${String(count)}`,
+          ).toBe(type[locale])
+
           for (const word of words) {
-            expect(summary, `${where} ${String(count)}`).not.toContain(word)
+            expect(summary, `${unit} ${String(count)}`).not.toContain(word)
           }
         }
       },

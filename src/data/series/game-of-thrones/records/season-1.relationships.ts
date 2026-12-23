@@ -32790,8 +32790,8 @@ const beyond6 = {
     character: 'eddard-stark',
     type: { en: 'Father', it: 'Padre' },
     summary: {
-      en: 'His father, dead. Back in the vision of the tower, Bran follows Ned inside and finds their sister Lyanna dying after giving birth. Lyanna begs Ned to keep her newborn son safe from Robert.',
-      it: 'Suo padre, morto. Tornato nella visione della torre, Bran segue Ned all’interno e trova la sorella Lyanna che muore dopo il parto. Lyanna supplica Ned di proteggere da Robert il figlio appena nato.',
+      en: 'His father, dead. Back in the vision of the tower, Bran follows Ned inside and finds Ned’s sister Lyanna dying after giving birth. Lyanna begs Ned to keep her newborn son safe from Robert.',
+      it: 'Suo padre, morto. Tornato nella visione della torre, Bran segue Ned all’interno e trova Lyanna, la sorella di Ned, che muore dopo il parto. Lyanna supplica Ned di proteggere da Robert il figlio appena nato.',
     },
   },
   brJon60: {
@@ -33013,6 +33013,22 @@ const beyond6 = {
       it: 'Il cavaliere in nero, che combatte i morti davanti alla grotta e non può seguirli all’interno.',
     },
   },
+  hoMeera285: {
+    character: 'meera-reed',
+    type: { en: 'Companion', it: 'Compagna di viaggio' },
+    summary: {
+      en: 'The Reed girl, who reached the cave with them as the dead attacked.',
+      it: 'La ragazza dei Reed, arrivata alla grotta con loro mentre i morti attaccavano.',
+    },
+  },
+  hoJojen285: {
+    character: 'jojen-reed',
+    type: { en: 'Companion', it: 'Compagno di viaggio' },
+    summary: {
+      en: 'The Reed boy, too weak to climb alone, who reached the cave with them.',
+      it: 'Il ragazzo dei Reed, troppo debole per salire da solo, arrivato alla grotta con loro.',
+    },
+  },
   hoBran306: {
     character: 'bran-stark',
     type: { en: 'Boy he carries', it: 'Ragazzo che porta' },
@@ -33079,6 +33095,14 @@ const beyond6 = {
       it: 'La ragazza dei Reed, che va a nord con Bran.',
     },
   },
+  suMeera285: {
+    character: 'meera-reed',
+    type: { en: 'Bran’s friend', it: 'Amica di Bran' },
+    summary: {
+      en: 'The Reed girl, who reached the cave with Bran.',
+      it: 'La ragazza dei Reed, arrivata alla grotta con Bran.',
+    },
+  },
   suBran285: {
     character: 'bran-stark',
     type: { en: 'Master', it: 'Padrone' },
@@ -33118,6 +33142,14 @@ const beyond6 = {
     summary: {
       en: 'The old man in the roots of the cave, who sent Benjen to find Bran.',
       it: 'Il vecchio tra le radici della grotta, che ha mandato Benjen a cercare Bran.',
+    },
+  },
+  beJon56: {
+    character: 'jon-snow',
+    type: { en: 'Nephew', it: 'Nipote' },
+    summary: {
+      en: 'His brother’s bastard son, whom Benjen took north to join the Night’s Watch.',
+      it: 'Il figlio bastardo di suo fratello, che Benjen ha portato al nord perché si unisse ai Guardiani della notte.',
     },
   },
   beBran60: {
@@ -37301,7 +37333,7 @@ export const season1Relationships = {
         beyond6.beBran56,
         beyond6.beMeera56,
         beyond6.beCrow56,
-        north.benJonRoad,
+        beyond6.beJon56,
         north.benEddardDead,
       ],
     },
@@ -37466,7 +37498,7 @@ export const season1Relationships = {
       episode: 56,
       chapter: 285,
       source: 'chapter',
-      value: [beyond6.suBran285, beyond6.suColdhands285, beyond6.suMeera276],
+      value: [beyond6.suBran285, beyond6.suColdhands285, beyond6.suMeera285],
     },
   ],
   'shaggydog': [
@@ -38237,8 +38269,8 @@ export const season1Relationships = {
       value: [
         beyond6.hoBran285,
         beyond6.hoColdhands285,
-        beyond6.hoJojen276,
-        winterfell2.hoBMeera143,
+        beyond6.hoJojen285,
+        beyond6.hoMeera285,
       ],
     },
     {
@@ -38248,8 +38280,8 @@ export const season1Relationships = {
       value: [
         beyond6.hoBran306,
         beyond6.hoCrow306,
-        beyond6.hoJojen276,
-        winterfell2.hoBMeera143,
+        beyond6.hoJojen285,
+        beyond6.hoMeera285,
       ],
     },
   ],
