@@ -4951,8 +4951,10 @@ export const season1: ThronesSaga = {
         // #1984, the show's alone: once Jon is back in "Home" (episode 52)
         // he, Olly and the officers who mutinied with him are led to the ice
         // cells (Game of Thrones Wiki, "Home"), until the hanging at 53.
-        // Chapter 344 orders it.
-        { episode: 52, chapter: 344, source: 'episode', value: 'imprisoned' },
+        // Captured, not imprisoned: held without a sentence (#1973,
+        // chronicle verifier). Jon XIII (341), which the episode page lists
+        // for the giant at the gate, orders it.
+        { episode: 52, chapter: 341, source: 'episode', value: 'captured' },
         { episode: 53, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
@@ -10304,8 +10306,9 @@ export const season1: ThronesSaga = {
       status: [
         { episode: 7, chapter: 49, value: 'alive' },
         // #1984, the show's alone: held in the ice cells from "Home"
-        // (episode 52) until the hanging, as Alliser Thorne is.
-        { episode: 52, chapter: 344, source: 'episode', value: 'imprisoned' },
+        // (episode 52) until the hanging, as Alliser Thorne is: captured,
+        // held without a sentence, and ordered at 341 (#1973).
+        { episode: 52, chapter: 341, source: 'episode', value: 'captured' },
         { episode: 53, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
@@ -10348,8 +10351,9 @@ export const season1: ThronesSaga = {
       status: [
         { episode: 41, chapter: 22, value: 'alive' },
         // #1984, the show's alone: held in the ice cells from "Home"
-        // (episode 52) until the hanging, as Alliser Thorne is.
-        { episode: 52, chapter: 344, source: 'episode', value: 'imprisoned' },
+        // (episode 52) until the hanging, as Alliser Thorne is: captured,
+        // held without a sentence, and ordered at 341 (#1973).
+        { episode: 52, chapter: 341, source: 'episode', value: 'captured' },
         { episode: 53, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [

@@ -2020,6 +2020,178 @@ export const season1Chronicles = {
         en: 'In his solar, Lord Commander Jon shows [[samwell-tarly|Sam]] a letter to King [[tommen-baratheon|Tommen]]: [[stannis-baratheon|Stannis]] is helping the Watch, but the Night’s Watch is not sworn to his cause. They talk of [[melisandre|Melisandre]]’s plan to burn [[mance-rayder|Mance]] for his king’s blood, which Jon says is no more royal than his own. Jon is sending [[gilly|Gilly]] and the baby far from the Wall. He is sending Sam too, to the Citadel to become a maester and replace Maester [[aemon|Aemon]], by sea from Eastwatch with Gilly, the baby and Aemon. Jon orders Sam never to call himself craven again. The next morning Gilly begs Jon to find a good wet nurse for the other baby.',
       },
     ),
+    // The sixth stage, the Wall (#1973).
+    onScreen(
+      [52, 344],
+      { it: 'Il rito', en: 'The rite' },
+      {
+        it: 'Il corpo di Jon giace su un tavolo nelle sue stanze a Castello Nero, con [[ghost-direwolf|Spettro]] accanto. [[tormund|Tormund]] vorrebbe preparare le pire, ma [[davos-seaworth|Davos]] convince [[melisandre|Melisandre]] a tentare di riportare Jon in vita. Melisandre lava le ferite di Jon, gli brucia i capelli e prega sul corpo, ma non accade nulla. Tormund, Melisandre, [[eddison-tollett|Edd]] e Davos lasciano la stanza uno dopo l’altro. Quando se ne sono andati tutti, Spettro si desta e Jon si sveglia, senza fiato.',
+        en: 'Jon’s body lies on a table in his chambers at Castle Black, with [[ghost-direwolf|Ghost]] beside it. [[tormund|Tormund]] would build pyres, but [[davos-seaworth|Davos]] persuades [[melisandre|Melisandre]] to try to bring Jon back. She washes his wounds, burns his hair and prays over him, but nothing happens. Tormund, Melisandre, [[eddison-tollett|Edd]] and Davos leave the room one by one. Once they are gone, Ghost stirs, and Jon wakes, gasping for air.',
+      },
+    ),
+    onScreen(
+      [53, 344],
+      { it: 'Fine della guardia', en: 'The end of a watch' },
+      {
+        it: 'Jon si sveglia, inorridito dalle proprie ferite. Ricorda di essere stato pugnalato da [[olly|Olly]] e da [[alliser-thorne|Alliser Thorne]], ma dice a [[melisandre|Melisandre]] di non aver visto nulla dopo la morte. [[davos-seaworth|Davos]] lo esorta a continuare a combattere. Nel cortile [[tormund|Tormund]] ed [[eddison-tollett|Edd]] lo abbracciano. Jon fa impiccare Alliser, Olly, [[othell-yarwyck|Othell Yarwyck]] e [[bowen-marsh|Bowen Marsh]] per l’ammutinamento, dopo averne ascoltato le ultime parole; Olly tace. Poi Jon dà il suo mantello a Edd, gli lascia Castello Nero e dichiara che il suo turno di guardia è finito.',
+        en: 'Jon wakes horrified by his wounds. He remembers being stabbed by [[olly|Olly]] and [[alliser-thorne|Alliser Thorne]], but tells [[melisandre|Melisandre]] that after his death he saw nothing. [[davos-seaworth|Davos]] urges him to keep fighting. In the yard [[tormund|Tormund]] and [[eddison-tollett|Edd]] embrace him. Jon hangs Alliser, Olly, [[othell-yarwyck|Othell Yarwyck]] and [[bowen-marsh|Bowen Marsh]] for the mutiny, after hearing each one’s last words; Olly says nothing. Then Jon gives his cloak to Edd, leaves him Castle Black and declares that his watch has ended.',
+      },
+    ),
+    onScreen(
+      [54, 341],
+      { it: 'Sansa a Castello Nero', en: 'Sansa at Castle Black' },
+      {
+        it: 'Jon sta preparando i bagagli per lasciare Castello Nero quando [[eddison-tollett|Edd]] lo rimprovera perché diserta i Guardiani. Suona un corno, e [[sansa-stark|Sansa]] arriva a cavallo con [[brienne-of-tarth|Brienne]] e [[podrick-payne|Podrick]]. Jon e Sansa si abbracciano per la prima volta da quando hanno lasciato Grande Inverno. Sansa vuole riprendere Grande Inverno ai Bolton, ma Jon non vuole più combattere. Poi arriva una lettera di [[ramsay-snow|Ramsay]]: ha con sé [[rickon-stark|Rickon]], e minaccia Jon, Sansa e i bruti se Sansa non verrà restituita a Ramsay. [[tormund|Tormund]] conta duemila combattenti. Sansa insiste, e Jon accetta di combattere Ramsay.',
+        en: 'Jon is packing to leave Castle Black when [[eddison-tollett|Edd]] reproaches him for deserting the Watch. A horn sounds, and [[sansa-stark|Sansa]] rides in with [[brienne-of-tarth|Brienne]] and [[podrick-payne|Podrick]]. Jon and Sansa embrace for the first time since Winterfell. Sansa wants to take Winterfell back from the Boltons, but Jon is done fighting. Then a letter comes from [[ramsay-snow|Ramsay]]: he holds [[rickon-stark|Rickon]], and threatens Jon, Sansa and the wildlings unless Sansa is returned to Ramsay. [[tormund|Tormund]] counts two thousand fighters. Sansa insists, and Jon agrees to fight Ramsay.',
+      },
+    ),
+    onScreen(
+      [55, 307],
+      { it: 'Il consiglio di guerra', en: 'The council of war' },
+      {
+        it: 'A Castello Nero Jon riunisce un consiglio di guerra con [[sansa-stark|Sansa]], [[davos-seaworth|Davos]], [[tormund|Tormund]], [[brienne-of-tarth|Brienne]], [[podrick-payne|Podrick]], [[melisandre|Melisandre]] ed [[eddison-tollett|Edd]]. Poiché i Karstark e gli Umber si sono schierati con [[ramsay-snow|Ramsay]], Jon elenca le casate minori che possono radunare, come i Mormont e i Glover. Sansa dice a Jon che il prozio di lei, [[brynden-tully|Brynden Tully]], ha ripreso Delta delle Acque, senza dire di averlo saputo da [[petyr-baelish|Ditocorto]], e manda Brienne da Brynden. Prima di partire, Sansa dona a Jon un nuovo mantello con il meta-lupo degli Stark.',
+        en: 'At Castle Black, Jon holds a council of war with [[sansa-stark|Sansa]], [[davos-seaworth|Davos]], [[tormund|Tormund]], [[brienne-of-tarth|Brienne]], [[podrick-payne|Podrick]], [[melisandre|Melisandre]] and [[eddison-tollett|Edd]]. With the Karstarks and the Umbers sworn to [[ramsay-snow|Ramsay]], Jon names the smaller houses they can rally, such as the Mormonts and the Glovers. Sansa tells Jon that her great-uncle [[brynden-tully|Brynden Tully]] has retaken Riverrun, without saying that [[petyr-baelish|Littlefinger]] told her, and sends Brienne to Brynden. Before they leave, Sansa gives Jon a new cloak bearing the Stark direwolf.',
+      },
+    ),
+    onScreen(
+      [57, 344],
+      { it: 'Radunare il Nord', en: 'Gathering the North' },
+      {
+        it: 'Con l’aiuto di [[tormund|Tormund]] e di un gigante, Jon convince gli anziani dei bruti, che dopo Aspra Dimora gli devono la vita. Jon, [[sansa-stark|Sansa]] e [[davos-seaworth|Davos]] raggiungono l’Isola dell’Orso, dove la giovane [[lyanna-mormont|Lyanna Mormont]] li tratta con disprezzo finché Davos non la convince; lei concede sessantadue uomini. A Deepwood Motte, [[robett-glover|Robett Glover]] li respinge. Con poche piccole casate al loro fianco, l’esercito di Jon è ancora molto più piccolo di quello di [[ramsay-snow|Ramsay]], ma Jon vuole marciare subito su Grande Inverno. Sansa, che vorrebbe prima radunare altre casate, scrive una lettera.',
+        en: 'With [[tormund|Tormund]]’s help and a giant’s, Jon wins over the wildling elders, who owe him their lives since Hardhome. Jon, [[sansa-stark|Sansa]] and [[davos-seaworth|Davos]] travel to Bear Island, where the young [[lyanna-mormont|Lyanna Mormont]] scorns them until Davos persuades her; she gives sixty-two men. At Deepwood Motte, [[robett-glover|Robett Glover]] turns them away. With only a few small houses won, Jon’s army is still far smaller than [[ramsay-snow|Ramsay]]’s, but Jon will march on Winterfell at once. Sansa, who wants to rally more houses first, writes a letter.',
+      },
+    ),
+    onScreen(
+      [59, 344],
+      { it: 'La battaglia dei bastardi', en: 'The Battle of the Bastards' },
+      {
+        it: 'Prima della battaglia Jon tratta con [[ramsay-snow|Ramsay]], che rifiuta il duello, e chiede a [[melisandre|Melisandre]] di non riportarlo in vita se cadrà. Sul campo Ramsay libera [[rickon-stark|Rickon]] e lo uccide con una freccia mentre corre verso Jon. Jon carica da solo, e l’esercito dei Bolton accerchia quello di Jon. I cavalieri della Valle, portati da [[sansa-stark|Sansa]] e da [[petyr-baelish|Ditocorto]], spezzano le linee dei Bolton. Jon insegue Ramsay dentro Grande Inverno, para le sue frecce con uno scudo e lo picchia, fermandosi solo quando vede Sansa. Gli stendardi degli Stark tornano a sventolare su Grande Inverno.',
+        en: 'Before the battle Jon parleys with [[ramsay-snow|Ramsay]], who refuses single combat, and asks [[melisandre|Melisandre]] not to bring him back if he falls. On the field Ramsay releases [[rickon-stark|Rickon]] and shoots him dead as he runs to Jon. Jon charges alone, and the Bolton host encircles his army. The knights of the Vale, brought by [[sansa-stark|Sansa]] and [[petyr-baelish|Littlefinger]], break the Bolton lines. Jon follows Ramsay into Winterfell, blocks his arrows with a shield and beats him, stopping only when he sees Sansa. The Stark banners fly over Winterfell again.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Re del Nord', en: 'King in the North' },
+      {
+        it: 'A Grande Inverno [[davos-seaworth|Davos]] accusa [[melisandre|Melisandre]] di aver bruciato [[shireen-baratheon|Shireen]], e Jon bandisce la sacerdotessa rossa verso sud, pena l’impiccagione. Jon dice a [[sansa-stark|Sansa]] che devono fidarsi l’uno dell’altra. Nella sala grande i lord litigano finché la giovane [[lyanna-mormont|Lyanna Mormont]] non svergogna le casate che non hanno combattuto per gli Stark. Lord [[wyman-manderly|Wyman Manderly]], [[robett-glover|Robett Glover]] e i cavalieri della Valle si inginocchiano, e i lord acclamano Jon Re del Nord.',
+        en: 'At Winterfell, [[davos-seaworth|Davos]] accuses [[melisandre|Melisandre]] of burning [[shireen-baratheon|Shireen]], and Jon banishes the red priestess south, on pain of hanging. Jon tells [[sansa-stark|Sansa]] that they must trust each other. In the great hall the lords quarrel until the young [[lyanna-mormont|Lyanna Mormont]] shames the houses that would not fight for the Starks. Lord [[wyman-manderly|Wyman Manderly]], [[robett-glover|Robett Glover]] and the knights of the Vale kneel, and the lords hail Jon as King in the North.',
+      },
+    ),
+    inBooks(
+      [51, 275],
+      { it: 'Le richieste di Stannis', en: 'Stannis’s demands' },
+      {
+        it: 'Jon sogna con gli occhi di [[ghost-direwolf|Spettro]], che caccia a sud della Barriera, finché il corvo del vecchio Lord Comandante non lo sveglia. Da Lord Comandante, Jon va alla Torre del Re per trattare con [[stannis-baratheon|Stannis]]. Delle casate del Nord, solo i Karstark si sono schierati con il re. Stannis chiede ai Guardiani oro per pagare [[salladhor-saan|Salladhor Saan]], e i loro castelli abbandonati. Jon rifiuta di cedere i castelli, e propone di presidiarli con gli uomini del re agli ordini degli ufficiali dei Guardiani. Jon intende anche mandare a sud [[gilly|Gilly]] con il bambino, e Stannis approva. Quando Jon esce, [[melisandre|Melisandre]] lo segue e lo mette in guardia dai nemici alle spalle e dai pugnali nel buio.',
+        en: 'Jon dreams through the eyes of [[ghost-direwolf|Ghost]], hunting south of the Wall, until the old Lord Commander’s raven wakes him. As Lord Commander he goes to the King’s Tower to treat with [[stannis-baratheon|Stannis]]. Of the northern houses, only the Karstarks have declared for the king. Stannis asks the Watch for gold to pay [[salladhor-saan|Salladhor Saan]], and for its abandoned castles. Jon refuses the castles, and offers to man them with the king’s men under the Watch’s own officers. Jon also means to send [[gilly|Gilly]] and her baby south, and Stannis approves. As Jon leaves, [[melisandre|Melisandre]] follows him and warns him of foes behind his back and daggers in the dark.',
+      },
+    ),
+    inBooks(
+      [51, 279],
+      { it: 'Il secondo rifiuto', en: 'The second refusal' },
+      {
+        it: 'Jon costringe [[gilly|Gilly]] a lasciare il proprio figlio e a portare a sud, come se fosse suo, il bambino di [[mance-rayder|Mance Rayder]], perché [[melisandre|Melisandre]] brucerebbe il figlio di un re per il potere del sangue reale. Jon annuncia a [[samwell-tarly|Sam]] che lo manderà alla Cittadella con Gilly e maestro [[aemon|Aemon]]. Affida a [[janos-slynt|Janos Slynt]] il comando di Guardia Grigia, per separarlo da [[alliser-thorne|Alliser Thorne]], e Janos maledice Jon. Il mattino dopo Jon offre a Janos un’ultima occasione, e Janos rifiuta di nuovo davanti a tutta la sala. Jon ordina di impiccarlo, poi cambia idea, fa portare un ceppo e decapita Janos con Lungo Artiglio. Dai gradini della Torre del Re, [[stannis-baratheon|Stannis]] rivolge a Jon un cenno di approvazione.',
+        en: 'Jon forces [[gilly|Gilly]] to leave her own son behind and take [[mance-rayder|Mance Rayder]]’s baby south as her own, because [[melisandre|Melisandre]] would burn a king’s son for the power in his blood. Jon tells [[samwell-tarly|Sam]] that he is sending him to the Citadel with Gilly and Maester [[aemon|Aemon]]. He gives [[janos-slynt|Janos Slynt]] command of Greyguard, to part him from [[alliser-thorne|Alliser Thorne]], and Janos curses Jon. The next morning Jon offers Janos one last chance, and Janos refuses again in front of the hall. Jon orders him hanged, then changes his mind, sends for a block and beheads Janos with Longclaw. From the steps of the King’s Tower, [[stannis-baratheon|Stannis]] nods to Jon.',
+      },
+    ),
+    inBooks(
+      [52, 282],
+      { it: 'Frecce per la gabbia', en: 'Arrows for the cage' },
+      {
+        it: 'Nonostante le suppliche di Jon a [[stannis-baratheon|Stannis]], [[melisandre|Melisandre]] brucia [[mance-rayder|Mance Rayder]] in una gabbia di legno della Foresta Stregata. Il coraggio abbandona Mance, che implora pietà e nega di essere un re. Jon ordina ai suoi arcieri di colpire Mance con le frecce, per risparmiargli il resto del fuoco. Melisandre brucia anche il Corno di Joramun e proclama Stannis vero re dei bruti. Stannis leva una spada splendente, e gran parte dei bruti prigionieri attraversa il cancello e si inginocchia davanti al re. [[bowen-marsh|Bowen Marsh]] vorrebbe sigillare i cancelli, e molti confratelli mormorano che Jon si è schierato con Stannis. Jon nota che la spada non emana calore.',
+        en: 'Despite Jon’s pleas to [[stannis-baratheon|Stannis]], [[melisandre|Melisandre]] burns [[mance-rayder|Mance Rayder]] in a cage of wood from the haunted forest. Mance’s courage fails him, and he begs for mercy and denies being a king. Jon orders his archers to shoot Mance, sparing him the rest of the fire. Melisandre burns the Horn of Joramun too, and proclaims Stannis the wildlings’ true king. Stannis raises a shining sword, and most of the captive wildlings pass through the gate and kneel to him. [[bowen-marsh|Bowen Marsh]] would rather seal the gates, and many brothers mutter that Jon has taken Stannis’s side. Jon notes that the sword gives off no heat.',
+      },
+    ),
+    inBooks(
+      [53, 289],
+      { it: 'Consigli per il re', en: 'Counsel for the king' },
+      {
+        it: 'Sui conti delle scorte fatti da [[bowen-marsh|Bowen Marsh]], Jon riduce le razioni, pur sapendo che lo renderà impopolare. [[stannis-baratheon|Stannis]] affida a Jon il [[lord-of-bones|Lord delle Ossa]], che provoca Jon e mostra il rubino che porta al polso. Stannis vuole attaccare Forte Terrore, come lo esorta a fare [[arnolf-karstark|Arnolf Karstark]]. Jon dice al re che il piano fallirà, e gli consiglia invece di conquistarsi i clan delle montagne e di strappare Deepwood Motte agli uomini di ferro. Stannis offre di nuovo Grande Inverno a Jon, e Jon rifiuta ancora: l’erede è [[sansa-stark|Sansa]], e Jon ha i suoi voti. Stannis accetta di lasciare a Jon i bruti per i forti vuoti, e [[melisandre|Melisandre]] dice a Jon che resterà sulla Barriera.',
+        en: 'On [[bowen-marsh|Bowen Marsh]]’s count of the stores, Jon cuts the rations, knowing it will make him unpopular. [[stannis-baratheon|Stannis]] hands Jon the [[lord-of-bones|Lord of Bones]], who taunts Jon and shows off the ruby on his wrist. Stannis means to strike at the Dreadfort, as [[arnolf-karstark|Arnolf Karstark]] urges. Jon tells him that the plan will fail, and advises him instead to win the mountain clans and take Deepwood Motte from the ironborn. Stannis again offers Jon Winterfell, and Jon again refuses: [[sansa-stark|Sansa]] is the heir, and Jon has his vows. Stannis agrees to let Jon keep the wildlings for the empty forts, and [[melisandre|Melisandre]] tells Jon she will stay at the Wall.',
+      },
+    ),
+    inBooks(
+      [53, 293],
+      { it: 'Cibo per Città della Talpa', en: 'Food for Mole’s Town' },
+      {
+        it: 'Dopo la partenza dell’esercito di [[stannis-baratheon|Stannis]], Jon accompagna una fila di carri che porta cibo ai bruti rifugiati a Città della Talpa, contro il parere di [[bowen-marsh|Bowen Marsh]]. I volti intagliati negli alberi lungo la strada gli dicono che i bruti inginocchiati davanti a Stannis seguono ancora gli antichi dei. Per le razioni scarse quasi scoppia una rivolta. Jon offre cibo, riparo e armi a chi aiuterà i Guardiani a difendere la Barriera: la scelta è tra i Guardiani e restare soli contro gli Estranei. Molti accettano, anche donne e bambini, ma i Thenn rifiutano. Jon riporta alla Barriera sessantatré bruti, ricordando che, come diceva [[mance-rayder|Mance]], il popolo libero segue la forza.',
+        en: 'After [[stannis-baratheon|Stannis]]’s host marches away, Jon rides with a line of wagons to bring food to the wildlings sheltering in Mole’s Town, against [[bowen-marsh|Bowen Marsh]]’s wishes. Faces carved in the trees along the road tell him that the wildlings who knelt to Stannis still keep the old gods. A riot nearly breaks out over the small rations. Jon offers food, shelter and weapons to any who will help the Watch hold the Wall: the choice is the Watch, or the Others alone. Many accept, women and children among them, but the Thenns refuse. Jon brings sixty-three wildlings back to the Wall, remembering [[mance-rayder|Mance]]’s words that the free folk follow strength.',
+      },
+    ),
+    inBooks(
+      [54, 300],
+      {
+        it: 'Niente sorelle, solo confratelli',
+        en: 'No sisters, only brothers',
+      },
+      {
+        it: 'Jon manda [[alliser-thorne|Alliser Thorne]] in perlustrazione oltre la Barriera. Alliser è convinto di essere mandato a morire, e avverte Jon che chi viene ucciso dagli Estranei ritorna. Nel cortile Jon si allena con tre uomini insieme, poi con il [[lord-of-bones|Lord delle Ossa]], che ha la meglio. Un corvo porta la notizia che la sorellastra di Jon, [[arya-stark|Arya]], sposerà [[ramsay-snow|Ramsay]]. Jon dice ai suoi uomini che non ha sorelle, solo confratelli. Poi incontra [[melisandre|Melisandre]], che ha visto la sorella di Jon fuggire dalle nozze verso la Barriera su un cavallo morente, e che predice la morte di tre esploratori mandati da Jon. Quando accadrà, dice Melisandre, Jon dovrà prenderle la mano.',
+        en: 'Jon sends [[alliser-thorne|Alliser Thorne]] ranging beyond the Wall. Alliser believes he is being sent to die, and warns Jon that a man the Others kill comes back. In the yard Jon spars with three men at once, then with the [[lord-of-bones|Lord of Bones]], who bests him. A raven brings word that Jon’s half-sister [[arya-stark|Arya]] is to marry [[ramsay-snow|Ramsay]]. Jon tells his men that he has no sisters, only brothers. Then he meets [[melisandre|Melisandre]], who has seen his sister flee the marriage towards the Wall on a dying horse, and foresees that three of his rangers will die. When they do, she tells him, he should take her hand.',
+      },
+    ),
+    inBooks(
+      [55, 303],
+      { it: 'L’uomo con le ossa', en: 'The man in the bones' },
+      {
+        it: '[[melisandre|Melisandre]] vede Jon con le teste di tre esploratori infilzate sulle lance. Lo porta nelle sue stanze e scioglie l’incantesimo: l’uomo che a Castello Nero tutti credono il [[lord-of-bones|Lord delle Ossa]] è [[mance-rayder|Mance Rayder]], risparmiato dalle fiamme, e l’uomo bruciato nella gabbia era il Lord delle Ossa. Melisandre dice che Mance riporterà a Jon la sorella, ma Jon non si fida di Melisandre.',
+        en: '[[melisandre|Melisandre]] sees Jon with the heads of three rangers, impaled on spears. She takes him to her chambers and lifts her glamour: the man Castle Black takes for the [[lord-of-bones|Lord of Bones]] is [[mance-rayder|Mance Rayder]], spared from the fire, and the man burned in the cage was the Lord of Bones. She says Mance will bring Jon his sister, but Jon does not trust Melisandre.',
+      },
+    ),
+    inBooks(
+      [55, 307],
+      { it: 'I voti nel boschetto', en: 'The vows in the grove' },
+      {
+        it: 'Jon guida sei reclute che seguono gli antichi dei al boschetto di alberi-diga oltre la Barriera; due di loro sono bruti. Nel boschetto gli esploratori trovano un piccolo gruppo di bruti con un gigante, e una trattativa nell’Antica Lingua evita lo scontro: il gruppo torna con loro a Castello Nero. Mentre le reclute pronunciano i voti, Jon capisce che i regni degli uomini comprendono anche i bruti. Jon intende presidiare tre castelli vuoti con dei bruti agli ordini degli ufficiali dei Guardiani. Una lettera di [[stannis-baratheon|Stannis]] informa Jon che il re ha preso Deepwood Motte, ha cinquemila uomini e cercherà di salvare [[arya-stark|Arya]] dalle nozze a Grande Inverno.',
+        en: 'Jon leads six recruits who keep the old gods to the weirwood grove beyond the Wall; two of them are wildlings. In the grove the scouts find a small band of wildlings with a giant, and talk in the Old Tongue keeps it from a fight: the band comes back with them to Castle Black. As the recruits swear their vows, Jon understands that the realms of men include the wildlings. Jon means to garrison three empty castles with wildlings under the Watch’s officers. A letter from [[stannis-baratheon|Stannis]] tells Jon that the king has taken Deepwood Motte, has five thousand men, and will try to save [[arya-stark|Arya]] from her wedding at Winterfell.',
+      },
+    ),
+    inBooks(
+      [56, 311],
+      { it: 'I morti nelle celle', en: 'The dead in the cells' },
+      {
+        it: 'Jon manda [[val|Val]] oltre la Barriera a cercare [[tormund|Tormund]] e a offrirgli rifugio a sud. Val racconta a Jon di aver chiamato Mostro il figlio di [[gilly|Gilly]], e gli consiglia di tenere il bambino lontano da [[melisandre|Melisandre]]. A cena, [[bowen-marsh|Bowen Marsh]], [[othell-yarwyck|Othell Yarwyck]] e il septon Cellador protestano contro la nomina di [[leathers|Leathers]] a maestro d’armi, di Satin ad attendente di Jon, e contro le trattative con Tormund. Inorridiscono quando scoprono che Jon tiene due cadaveri nelle celle di ghiaccio, in attesa che si rialzino. Jon li informa che migliaia di bruti si dirigono ad Aspra Dimora e che, se moriranno lì, si rialzeranno per gli Estranei.',
+        en: 'Jon sends [[val|Val]] beyond the Wall to find [[tormund|Tormund]] and offer him shelter south of it. Val tells Jon that she has named [[gilly|Gilly]]’s son Monster, and warns him to keep the boy from [[melisandre|Melisandre]]. Over dinner, [[bowen-marsh|Bowen Marsh]], [[othell-yarwyck|Othell Yarwyck]] and Septon Cellador complain of [[leathers|Leathers]] as master-at-arms, of Satin as Jon’s steward, and of the talks with Tormund. They are horrified that Jon keeps two corpses in the ice cells, waiting for them to rise. Jon tells them that thousands of wildlings are making for Hardhome, and that if they die there, they will rise again for the Others.',
+      },
+    ),
+    inBooks(
+      [57, 316],
+      { it: 'Ospiti a Castello Nero', en: 'Guests at Castle Black' },
+      {
+        it: 'La regina [[selyse-baratheon|Selyse]] arriva a Castello Nero con [[shireen-baratheon|Shireen]], ser [[axell-florent|Axell Florent]] e un banchiere di Braavos, Tycho Nestoris, diretta al Forte della Notte. Jon le consiglia il Forte Orientale, ma la regina insiste. Quando [[wun-weg-wun-dar-wun|Wun Wun]] ride, uno dei cavalieri della regina sguaina la spada, e Jon avverte il cavaliere che il gigante è un ospite. Tycho rivela a Jon che il Trono di Spade ha smesso di pagare la Banca di Ferro, e dopo ore di trattative Jon ottiene in prestito navi e oro per sfamare i Guardiani. Quella notte arriva una ragazza su un cavallo morente. Non è [[arya-stark|Arya]], ma una figlia di [[rickard-karstark|Rickard Karstark]], che chiede a Jon di proteggerla dalla propria famiglia.',
+        en: 'Queen [[selyse-baratheon|Selyse]] comes to Castle Black with [[shireen-baratheon|Shireen]], Ser [[axell-florent|Axell Florent]] and a banker of Braavos, Tycho Nestoris, on her way to the Nightfort. Jon advises Eastwatch instead, but the queen insists. When [[wun-weg-wun-dar-wun|Wun Wun]] laughs, one of the queen’s knights draws his sword, and Jon warns him that the giant is a guest. Tycho tells Jon that the Iron Throne has stopped paying the Iron Bank, and after hours of haggling Jon borrows ships and gold to feed the Watch. That night a girl comes on a dying horse. She is not [[arya-stark|Arya]] but a daughter of [[rickard-karstark|Rickard Karstark]], who asks Jon to protect her from her own family.',
+      },
+    ),
+    inBooks(
+      [57, 321],
+      { it: 'Notizie dal Forte Orientale', en: 'Word from Eastwatch' },
+      {
+        it: 'Jon fa sposare [[alys-karstark|Alys Karstark]] a [[sigorn|Sigorn]], il nuovo Magnar di Thenn, perché con i Thenn di Sigorn lei possa tenere Karhold, e il rito lo celebra [[melisandre|Melisandre]]. Jon ha già chiuso in una cella di ghiaccio il parente Karstark che ha seguito Alys, e spera che il freddo lo convinca a prendere il nero. Manda un corvo per avvertire [[stannis-baratheon|Stannis]] del tradimento di [[arnolf-karstark|Arnolf]]. Durante il banchetto arriva la notizia che [[cotter-pyke|Cotter Pyke]] è salpato dal Forte Orientale verso Aspra Dimora. Ser [[axell-florent|Axell Florent]] torna a chiedere a Jon di [[val|Val]], che Axell vuole sposare. Poi un corno suona due volte, e Jon capisce che Val ha portato [[tormund|Tormund]].',
+        en: 'Jon has [[alys-karstark|Alys Karstark]] wed to [[sigorn|Sigorn]], the new Magnar of Thenn, so that with his Thenns she can hold Karhold, and [[melisandre|Melisandre]] performs the rite. Jon has already locked in an ice cell the Karstark kinsman who followed Alys, and hopes the cold will persuade him to take the black. Jon sends a raven to warn [[stannis-baratheon|Stannis]] of [[arnolf-karstark|Arnolf]]’s treachery. At the feast, word comes that [[cotter-pyke|Cotter Pyke]] has sailed from Eastwatch for Hardhome. Ser [[axell-florent|Axell Florent]] presses Jon again about [[val|Val]], whom Axell means to marry. Then a horn sounds twice, and Jon knows that Val has brought [[tormund|Tormund]].',
+      },
+    ),
+    inBooks(
+      [58, 325],
+      { it: 'I patti', en: 'The terms' },
+      {
+        it: 'Jon tratta con [[tormund|Tormund]]: i quattromila bruti che seguono Tormund potranno passare la Barriera, anche i giganti e i mammut, se lasceranno cento ragazzi in ostaggio e cederanno i loro beni per pagare il cibo. Con [[val|Val]], Jon informa la regina [[selyse-baratheon|Selyse]] dell’accordo. La regina è soddisfatta finché Jon non le dice che i bruti non dovranno inginocchiarsi a [[stannis-baratheon|Stannis]] né abbracciare il dio rosso. Val vede il morbo grigio sul viso di [[shireen-baratheon|Shireen]] e lo chiama morte. In cima alla Barriera, Jon chiede ai capi dei Flint e dei Norrey di perdonare i torti passati. [[bowen-marsh|Bowen Marsh]] chiama l’accordo un tradimento dei voti di Jon, e Jon risponde che anche i bruti sono uomini.',
+        en: 'Jon treats with [[tormund|Tormund]]: the four thousand who follow Tormund may pass the Wall, giants and mammoths too, if they leave a hundred boys as hostages and give up their valuables to pay for food. With [[val|Val]], Jon tells Queen [[selyse-baratheon|Selyse]] of the bargain. The queen is pleased until Jon says that the wildlings need not kneel to [[stannis-baratheon|Stannis]] or take the red god. Val sees the greyscale on [[shireen-baratheon|Shireen]]’s face and calls it death. On top of the Wall, Jon asks the Flint and Norrey chiefs to forgive old crimes. [[bowen-marsh|Bowen Marsh]] calls the bargain a betrayal of Jon’s vows; Jon answers that the wildlings are men too.',
+      },
+    ),
+    inBooks(
+      [58, 330],
+      { it: 'Gli ostaggi', en: 'The hostages' },
+      {
+        it: 'Più di tremila bruti attraversano la Barriera a Castello Nero con [[tormund|Tormund]], cedendo i loro beni e lasciando cento ragazzi in ostaggio. Jon scopre due ragazze tra gli ostaggi e le fa sostituire con due ragazzi. Tormund consegna anche suo figlio, e Jon prende il ragazzo al proprio servizio. Tormund racconta a Jon che il corno bruciato da [[melisandre|Melisandre]] non era il vero Corno di Joramun, e Jon non sa più chi gli abbia mentito. Poi arriva una lettera di [[cotter-pyke|Cotter Pyke]]: bloccato ad Aspra Dimora, Cotter ha perso delle navi, i capitani braavosiani accettano a bordo soltanto donne e bambini, e nei boschi e nell’acqua ci sono cose morte.',
+        en: 'More than three thousand wildlings pass through the Wall at Castle Black with [[tormund|Tormund]], leaving their valuables and a hundred boys as hostages. Jon spots two girls among the hostages and has them replaced by boys. Tormund gives his own son, and Jon takes the boy into his service. Tormund tells Jon that the horn [[melisandre|Melisandre]] burned was not the true Horn of Joramun, and Jon cannot tell who has lied to him. Then a letter comes from [[cotter-pyke|Cotter Pyke]]: stranded at Hardhome, Cotter has lost ships, the Braavosi captains will take only women and children, and there are dead things in the woods and the water.',
+      },
+    ),
+    inBooks(
+      [57, 341],
+      { it: 'Una lettera di Ramsay', en: 'A letter from Ramsay' },
+      {
+        it: 'Jon vuole guidare una spedizione di soccorso ad Aspra Dimora, anche se la regina [[selyse-baratheon|Selyse]] e [[melisandre|Melisandre]] lascerebbero i bruti al loro destino. Mentre la prepara con [[tormund|Tormund]], arriva una lettera di [[ramsay-snow|Ramsay]], che sostiene che [[stannis-baratheon|Stannis]] è morto e che [[mance-rayder|Mance]] è prigioniero, e Ramsay rivuole la propria sposa, insieme alla regina, a Melisandre e ad altri. Jon manda Tormund ad Aspra Dimora e chiede chi cavalcherà con lui fino a Grande Inverno. I bruti rispondono con un boato; [[othell-yarwyck|Othell]] e [[bowen-marsh|Bowen Marsh]] escono dalla sala. Mentre va dalla regina, Jon trova [[wun-weg-wun-dar-wun|Wun Wun]] che sanguina e sbatte contro una torre il corpo di ser [[patrek-of-kings-mountain|Patrek]]. Poi alcuni confratelli pugnalano Jon, tra loro Bowen, e al quarto pugnale Jon perde i sensi.',
+        en: 'Jon means to lead a rescue to Hardhome, though Queen [[selyse-baratheon|Selyse]] and [[melisandre|Melisandre]] would leave the wildlings to their fate. While he plans it with [[tormund|Tormund]], a letter comes from [[ramsay-snow|Ramsay]], claiming that [[stannis-baratheon|Stannis]] is dead and [[mance-rayder|Mance]] taken, and demanding Ramsay’s bride back, with the queen, Melisandre and others. Jon sends Tormund to Hardhome and asks who will ride with him to Winterfell. The wildlings roar their support; [[othell-yarwyck|Othell]] and [[bowen-marsh|Bowen Marsh]] walk out. On his way to the queen, Jon finds [[wun-weg-wun-dar-wun|Wun Wun]] bleeding and smashing the dead Ser [[patrek-of-kings-mountain|Patrek]] against a tower. Then brothers stab Jon, Bowen among them, and at the fourth dagger Jon loses consciousness.',
+      },
+    ),
   ],
   'jeor-mormont': [
     inBooks(
@@ -2763,6 +2935,39 @@ export const season1Chronicles = {
         en: '[[olly|Olly]] tells Lord Commander [[jon-snow|Jon Snow]] that a wildling knows where Jon’s long-missing uncle [[benjen-stark|Benjen]] is, and Jon hurries out with Alliser. Instead Jon finds a group of brothers around a placard reading traitor. Alliser stabs Jon first. The others close in and stab Jon one after another, [[othell-yarwyck|Othell Yarwyck]] and [[bowen-marsh|Bowen Marsh]] among them, and Olly last. Alliser and the mutineers walk away and leave Jon to die in the snow.',
       },
     ),
+    // The sixth stage, the Wall (#1973).
+    onScreen(
+      [51, 344],
+      { it: 'Una scelta per i Guardiani', en: 'A choice for the Watch' },
+      {
+        it: 'Alliser Thorne non nasconde l’ammutinamento. Con [[othell-yarwyck|Othell Yarwyck]] e [[bowen-marsh|Bowen Marsh]] spiega ai confratelli di Castello Nero perché hanno ucciso [[jon-snow|Jon]], che avrebbe messo a rischio i Guardiani per i bruti, e la maggior parte dei confratelli si schiera con Alliser. Poi, attraverso la porta sbarrata, Alliser offre a [[davos-seaworth|Davos]] un cavallo, del cibo e un passaggio sicuro verso sud, anche con [[melisandre|Melisandre]] se vuole, e l’amnistia per i confratelli chiusi dentro, se si arrenderanno entro il tramonto.',
+        en: 'Alliser Thorne makes no secret of the mutiny. With [[othell-yarwyck|Othell Yarwyck]] and [[bowen-marsh|Bowen Marsh]] he explains to the brothers of Castle Black why they killed [[jon-snow|Jon]], who would have risked the Watch for the wildlings, and most of the brothers side with Alliser. Then, through the barred door, Alliser offers [[davos-seaworth|Davos]] a horse, food and safe passage south, with [[melisandre|Melisandre]] if he likes, and amnesty for the brothers inside, if they surrender by sundown.',
+      },
+    ),
+    onScreen(
+      [52, 341],
+      { it: 'Catturato', en: 'Seized' },
+      {
+        it: 'Al calar della notte Alliser ordina di sfondare la porta della stanza dove giace il corpo di [[jon-snow|Jon]]. Prima che i suoi uomini riescano a entrare, [[eddison-tollett|Edd]] torna con [[tormund|Tormund]], i bruti e un gigante. Alliser incita i confratelli a combattere, ma quando il gigante schiaccia un arciere gettano le armi. Alliser tenta di attaccare e viene catturato. Alliser, [[olly|Olly]] e gli altri ammutinati vengono portati nelle celle di ghiaccio.',
+        en: 'At nightfall Alliser orders the door to [[jon-snow|Jon]]’s body battered down. Before his men can break in, [[eddison-tollett|Edd]] returns with [[tormund|Tormund]], the wildlings and a giant. Alliser calls on the brothers to stand and fight, but after the giant smashes an archer they throw down their arms. Alliser tries to attack and is seized. He, [[olly|Olly]] and the other mutineers are led away to the ice cells.',
+      },
+    ),
+    onScreen(
+      [53, 344],
+      { it: 'Nessun rimpianto', en: 'No regrets' },
+      {
+        it: 'Portato al patibolo da [[jon-snow|Jon]], tornato in vita, Alliser dice di aver dovuto scegliere tra tradire il suo Lord Comandante e tradire i Guardiani della notte. Avverte Jon che far entrare i bruti era un pericolo da fermare, e che Jon combatterà per sempre le loro battaglie. Lo rifarebbe, dice, e Jon rispetta la convinzione di Alliser. Jon taglia la corda, e Alliser viene impiccato con [[olly|Olly]], [[othell-yarwyck|Othell Yarwyck]] e [[bowen-marsh|Bowen Marsh]].',
+        en: 'Brought to the gallows by [[jon-snow|Jon]], back from the dead, Alliser says that he had to choose between betraying his Lord Commander and betraying the Night’s Watch. He warns Jon that bringing in the wildlings had to be stopped, and that Jon will be fighting their battles forever. He would do it all again, he says, and Jon respects Alliser’s conviction. Jon cuts the rope, and Alliser is hanged with [[olly|Olly]], [[othell-yarwyck|Othell Yarwyck]] and [[bowen-marsh|Bowen Marsh]].',
+      },
+    ),
+    inBooks(
+      [54, 300],
+      { it: 'In perlustrazione', en: 'Sent ranging' },
+      {
+        it: 'Il Lord Comandante [[jon-snow|Jon Snow]] manda Alliser Thorne in perlustrazione oltre la Barriera con altri due uomini, tra cui il vecchio esploratore Dywen. Alliser è convinto di essere mandato a morire, ma non rifiuterà per dare a Jon il piacere di decapitarlo, come Jon ha decapitato [[janos-slynt|Janos Slynt]]. Prima di partire, Alliser avverte che gli uomini uccisi dagli Estranei ricordano, e che se uno di loro lo uccide lui tornerà. Jon spera che Alliser torni davvero, e vivo, perché è un confratello dei Guardiani.',
+        en: 'Lord Commander [[jon-snow|Jon Snow]] sends Alliser Thorne to range beyond the Wall with two other men, the old ranger Dywen among them. Alliser believes Jon is sending him to his death, but will not refuse and give Jon the pleasure of beheading him, as Jon beheaded [[janos-slynt|Janos Slynt]]. Before leaving, Alliser warns that men the Others kill remember, and that he will come back if one kills him. Jon hopes Alliser does return, alive, as a brother of the Watch.',
+      },
+    ),
   ],
   'yoren': [
     inBooks(
@@ -3309,6 +3514,50 @@ export const season1Chronicles = {
         en: 'Othell helps to organise a mutiny against Lord Commander [[jon-snow|Jon Snow]], who many brothers believe has forsaken the Night’s Watch for the wildlings. [[olly|Olly]] lures Jon into the yard with word of Jon’s uncle, and Jon finds a placard reading traitor. [[alliser-thorne|Alliser Thorne]] stabs Jon first and Othell second, then [[bowen-marsh|Bowen Marsh]] and others, and Olly last. Othell and the other mutineers leave their Lord Commander to bleed out in the snow.',
       },
     ),
+    // The sixth stage, the Wall (#1973).
+    onScreen(
+      [51, 344],
+      { it: 'Le ragioni degli ufficiali', en: 'The officers’ reasons' },
+      {
+        it: 'Othell Yarwyck si unisce ad [[alliser-thorne|Alliser Thorne]] e a [[bowen-marsh|Bowen Marsh]] in una riunione con i confratelli rimasti a Castello Nero, in cui gli ufficiali giustificano l’omicidio di [[jon-snow|Jon]]: Jon avrebbe messo a rischio i Guardiani per i bruti. La maggior parte dei confratelli si schiera con loro. I pochi ancora fedeli a Jon si barricano con il corpo e con [[davos-seaworth|Davos]].',
+        en: 'Othell Yarwyck joins [[alliser-thorne|Alliser Thorne]] and [[bowen-marsh|Bowen Marsh]] in a meeting with the remaining brothers at Castle Black, where the officers justify the murder of [[jon-snow|Jon]]: Jon would have risked the Watch for the wildlings. Most of the brothers side with them. The few still loyal to Jon bar themselves in with the body and with [[davos-seaworth|Davos]].',
+      },
+    ),
+    onScreen(
+      [52, 341],
+      { it: 'Portato nelle celle', en: 'Led to the cells' },
+      {
+        it: 'Al calar della notte Othell Yarwyck è tra gli ammutinati che cercano di fare irruzione nella stanza dove [[davos-seaworth|Davos]] e i confratelli leali vegliano il corpo di [[jon-snow|Jon]]. [[eddison-tollett|Edd]] torna con [[tormund|Tormund]] e i bruti, e i confratelli si arrendono. Edd fa arrestare gli ammutinati, e Othell viene rinchiuso in una cella di ghiaccio con [[alliser-thorne|Alliser Thorne]] e [[olly|Olly]].',
+        en: 'At nightfall Othell Yarwyck is among the mutineers who try to break into the room where [[davos-seaworth|Davos]] and the loyal brothers guard [[jon-snow|Jon]]’s body. [[eddison-tollett|Edd]] returns with [[tormund|Tormund]] and the wildlings, and the brothers surrender. Edd has the mutineers arrested, and Othell is locked in an ice cell with [[alliser-thorne|Alliser Thorne]] and [[olly|Olly]].',
+      },
+    ),
+    onScreen(
+      [53, 344],
+      { it: 'Una lettera alla madre', en: 'A letter to his mother' },
+      {
+        it: 'Othell Yarwyck viene impiccato per l’ammutinamento con [[alliser-thorne|Alliser Thorne]], [[bowen-marsh|Bowen Marsh]] e [[olly|Olly]], per ordine di [[jon-snow|Jon]], tornato dalla morte. Sul patibolo Othell supplica Jon di scrivere alla madre di Othell, a Porto Bianco, che il figlio è morto con onore combattendo i bruti. Poi Jon taglia la corda.',
+        en: 'Othell Yarwyck is hanged for the mutiny with [[alliser-thorne|Alliser Thorne]], [[bowen-marsh|Bowen Marsh]] and [[olly|Olly]], by order of [[jon-snow|Jon]], back from the dead. At the gallows Othell begs Jon to write to his mother in White Harbor that he died with honour, fighting the wildlings. Then Jon cuts the rope.',
+      },
+    ),
+    inBooks(
+      [56, 311],
+      {
+        it: 'Cadaveri nelle celle di ghiaccio',
+        en: 'Corpses in the ice cells',
+      },
+      {
+        it: 'Othell Yarwyck, Primo Costruttore, si unisce a [[bowen-marsh|Bowen Marsh]] e al septon Cellador nelle lamentele con [[jon-snow|Jon]] contro [[leathers|Leathers]] maestro d’armi, contro Satin attendente di Jon e contro le trattative con [[tormund|Tormund]]. Gli ufficiali si indignano quando Jon rivela di tenere due cadaveri nelle celle di ghiaccio per vedere se si rialzano, e Jon ribatte che i Guardiani non sanno quasi nulla dei morti. Jon parla loro dei bruti diretti ad Aspra Dimora, ma gli ufficiali restano indifferenti.',
+        en: 'Othell Yarwyck, First Builder, joins [[bowen-marsh|Bowen Marsh]] and Septon Cellador in complaining to [[jon-snow|Jon]] about [[leathers|Leathers]] as master-at-arms, about Satin as Jon’s steward and about the talks with [[tormund|Tormund]]. The officers react with outrage when Jon reveals that he keeps two corpses in the ice cells to see whether they rise, and Jon argues that the Watch knows next to nothing about the dead. Jon tells them of the wildlings making for Hardhome, but the officers are unmoved.',
+      },
+    ),
+    inBooks(
+      [52, 341],
+      { it: 'Fuori dalla sala', en: 'Out of the hall' },
+      {
+        it: '[[jon-snow|Jon]] parla alla sala di una lettera di [[ramsay-snow|Ramsay]] e chiede chi cavalcherà con lui fino a Grande Inverno per far rispondere Ramsay delle sue parole. Il popolo libero risponde con un boato, ma Othell Yarwyck e [[bowen-marsh|Bowen Marsh]] escono dalla sala con i loro uomini. Jon li lascia andare: ha uomini a sufficienza, e nessuno dei Guardiani della notte dovrà infrangere i propri voti.',
+        en: '[[jon-snow|Jon]] tells the hall of a letter from [[ramsay-snow|Ramsay]] and asks who will ride with him to Winterfell to make Ramsay answer for it. The free folk roar their support, but Othell Yarwyck and [[bowen-marsh|Bowen Marsh]] walk out of the hall with their men. Jon lets them go: he has men enough, and none of the Night’s Watch will need to break their vows.',
+      },
+    ),
   ],
   'bowen-marsh': [
     inBooks(
@@ -3345,6 +3594,55 @@ export const season1Chronicles = {
       {
         it: 'Bowen aiuta a organizzare un ammutinamento contro il Lord Comandante [[jon-snow|Jon Snow]], che secondo molti confratelli ha tradito i Guardiani della notte per i bruti. [[olly|Olly]] attira Jon nel cortile con notizie dello zio di Jon, e gli ammutinati lo chiudono in un angolo. [[alliser-thorne|Alliser Thorne]] pugnala Jon per primo e [[othell-yarwyck|Othell Yarwyck]] per secondo; Bowen è il terzo, con un’aria quasi pentita. Seguono altri confratelli, e Olly per ultimo. Bowen e gli ammutinati lasciano Jon in fin di vita.',
         en: 'Bowen helps to organise a mutiny against Lord Commander [[jon-snow|Jon Snow]], who many brothers believe has forsaken the Night’s Watch for the wildlings. [[olly|Olly]] lures Jon into the yard with word of Jon’s uncle, and the mutineers trap him in a corner. [[alliser-thorne|Alliser Thorne]] stabs Jon first and [[othell-yarwyck|Othell Yarwyck]] second; Bowen is the third, looking somewhat remorseful. More brothers follow, and Olly last. Bowen and the mutineers leave Jon for dead.',
+      },
+    ),
+    // The sixth stage, the Wall (#1973).
+    onScreen(
+      [51, 344],
+      { it: 'Tra gli ammutinati', en: 'Among the mutineers' },
+      {
+        it: 'Dopo l’omicidio di [[jon-snow|Jon]], Bowen Marsh riunisce i confratelli di Castello Nero con [[alliser-thorne|Alliser Thorne]] e [[othell-yarwyck|Othell Yarwyck]], e i tre ufficiali spiegano perché hanno ucciso il loro Lord Comandante. La maggior parte dei confratelli li capisce e si schiera con gli ammutinati. Solo pochi restano fedeli a Jon, barricati in una stanza con [[davos-seaworth|Davos]] e il corpo.',
+        en: 'After the murder of [[jon-snow|Jon]], Bowen Marsh holds a meeting of the brothers of Castle Black with [[alliser-thorne|Alliser Thorne]] and [[othell-yarwyck|Othell Yarwyck]], and the three officers explain why they killed their Lord Commander. Most of the brothers come to understand them and side with the mutineers. Only a handful stay loyal to Jon, barred in a room with [[davos-seaworth|Davos]] and the body.',
+      },
+    ),
+    onScreen(
+      [52, 341],
+      { it: 'Arrestato', en: 'Arrested' },
+      {
+        it: 'Al calar della notte Bowen Marsh è tra gli ammutinati che cercano di fare irruzione nella stanza dove [[davos-seaworth|Davos]] e i confratelli leali vegliano il corpo di [[jon-snow|Jon]]. [[eddison-tollett|Edd]] torna con [[tormund|Tormund]] e i bruti, e i confratelli si arrendono. Edd fa arrestare gli ammutinati, e Bowen viene rinchiuso in una cella di ghiaccio con [[alliser-thorne|Alliser Thorne]] e [[olly|Olly]].',
+        en: 'At nightfall Bowen Marsh is among the mutineers who try to break into the room where [[davos-seaworth|Davos]] and the loyal brothers guard [[jon-snow|Jon]]’s body. [[eddison-tollett|Edd]] returns with [[tormund|Tormund]] and the wildlings, and the brothers surrender. Edd has the mutineers arrested, and Bowen is locked in an ice cell with [[alliser-thorne|Alliser Thorne]] and [[olly|Olly]].',
+      },
+    ),
+    onScreen(
+      [53, 344],
+      { it: 'Ultime parole', en: 'Last words' },
+      {
+        it: 'Bowen Marsh viene portato al patibolo con [[alliser-thorne|Alliser Thorne]], [[othell-yarwyck|Othell Yarwyck]] e [[olly|Olly]] per l’ammutinamento contro [[jon-snow|Jon]]. Quando gli chiedono le ultime parole, Bowen dice a Jon che non dovrebbe essere vivo, che non è giusto. Jon risponde freddamente che non era giusto neanche uccidere lui. Jon taglia la corda, e Bowen viene impiccato con gli altri.',
+        en: 'Bowen Marsh is brought to the gallows with [[alliser-thorne|Alliser Thorne]], [[othell-yarwyck|Othell Yarwyck]] and [[olly|Olly]] for the mutiny against [[jon-snow|Jon]]. Asked for his last words, Bowen tells Jon that he should not be alive, that it is not right. Jon answers coldly that killing him was not right either. Jon cuts the rope, and Bowen is hanged with the others.',
+      },
+    ),
+    inBooks(
+      [56, 311],
+      { it: 'Le lamentele degli ufficiali', en: 'The officers’ complaints' },
+      {
+        it: 'Bowen Marsh, capo degli attendenti, si presenta da [[jon-snow|Jon]] con [[othell-yarwyck|Othell Yarwyck]] e il septon Cellador. Protestano contro la nomina di [[leathers|Leathers]], un bruto, a maestro d’armi di Castello Nero, contro quella della recluta Satin ad attendente di Jon, e contro le trattative con [[tormund|Tormund]] per far passare oltre la Barriera la gente di Tormund. Inorridiscono quando scoprono che Jon tiene due cadaveri nelle celle di ghiaccio, in attesa che si rialzino. Quando Jon spiega che migliaia di bruti ad Aspra Dimora potrebbero morire e rialzarsi come non morti, restano indifferenti.',
+        en: 'Bowen Marsh, head of the stewards, comes to [[jon-snow|Jon]] with [[othell-yarwyck|Othell Yarwyck]] and Septon Cellador. They object to [[leathers|Leathers]], a wildling, as master-at-arms of Castle Black, to the recruit Satin as Jon’s steward, and to the talks with [[tormund|Tormund]] that would let his people through the Wall. They are horrified to learn that Jon keeps two corpses in the ice cells, waiting for them to rise. When Jon tells them that thousands of wildlings at Hardhome may die and rise again as wights, they show no concern.',
+      },
+    ),
+    inBooks(
+      [58, 325],
+      { it: 'Un tradimento dei voti', en: 'A betrayal of vows' },
+      {
+        it: 'Bowen Marsh dice a [[jon-snow|Jon]] che l’accordo con [[tormund|Tormund]], che fa passare migliaia di bruti oltre la Barriera, tradisce i voti del Lord Comandante verso i Guardiani della notte. Jon risponde di aver giurato di difendere i regni degli uomini, e chiede a Bowen se la gente oltre la Barriera non sia fatta di uomini. Jon intende usare tutto ciò che ha per difendere il regno dagli Estranei.',
+        en: 'Bowen Marsh tells [[jon-snow|Jon]] that the bargain with [[tormund|Tormund]], which lets thousands of wildlings through the Wall, betrays the Lord Commander’s vows to the Night’s Watch. Jon answers that he swore to defend the realms of men, and asks Bowen whether the people beyond the Wall are not men. Jon means to use everything he has to defend the realm against the Others.',
+      },
+    ),
+    inBooks(
+      [57, 341],
+      { it: 'Per i Guardiani', en: 'For the Watch' },
+      {
+        it: 'Quando [[jon-snow|Jon]] chiede chi cavalcherà con lui contro [[ramsay-snow|Ramsay]] a Grande Inverno, i bruti rispondono con un boato, ma Bowen Marsh e [[othell-yarwyck|Othell Yarwyck]] escono dalla sala con i loro uomini. Poco dopo, mentre Jon cerca di calmare il gigante [[wun-weg-wun-dar-wun|Wun Wun]] vicino alla Torre di Hardin, un confratello cerca di tagliare la gola a Jon. Bowen e altri confratelli pugnalano Jon, ripetendo che è per i Guardiani, finché Jon non perde i sensi.',
+        en: 'When [[jon-snow|Jon]] asks who will ride with him against [[ramsay-snow|Ramsay]] at Winterfell, the wildlings roar their support, but Bowen Marsh and [[othell-yarwyck|Othell Yarwyck]] leave the hall with their men. Soon after, as Jon tries to calm the giant [[wun-weg-wun-dar-wun|Wun Wun]] near Hardin’s Tower, a brother slashes at Jon’s throat. Bowen and other brothers plant their daggers in Jon, each saying that it is for the Watch, until Jon loses consciousness.',
       },
     ),
   ],
@@ -7917,6 +8215,15 @@ export const season1Chronicles = {
       {
         it: 'Il Lord Comandante [[jon-snow|Jon Snow]] affida a Janos il compito di restaurare e presidiare Guardia Grigia, un castello in rovina sulla Barriera. Janos rifiuta tre volte, e quando Jon lo avverte che sta disobbedendo a un ordine diretto, lo insulta davanti ai confratelli. Jon chiede a [[olly|Olly]] di portargli la spada. [[eddison-tollett|Edd]] e altri confratelli afferrano Janos, che si vanta dei suoi amici potenti a corte, e lo trascinano nel cortile. Lì Janos crolla, piange e implora pietà, dicendo di aver sempre avuto paura. Jon decapita Janos con un solo colpo di Lungo Artiglio.',
         en: 'Lord Commander [[jon-snow|Jon Snow]] gives Janos the task of restoring and manning Greyguard, a ruined castle on the Wall. Janos refuses three times, and when Jon warns that Janos is disobeying a direct order, Janos insults Jon in front of the brothers. Jon calls for [[olly|Olly]] to bring his sword. [[eddison-tollett|Edd]] and other brothers seize Janos, who boasts of his powerful friends at court, and drag him into the yard. There Janos breaks down, cries and begs for mercy, saying he has always been afraid. Jon beheads Janos with a single stroke of Longclaw.',
+      },
+    ),
+    // The sixth stage, the Wall (#1973).
+    inBooks(
+      [51, 279],
+      { it: 'Il rifiuto di lord Janos', en: 'Lord Janos refuses' },
+      {
+        it: 'Il Lord Comandante [[jon-snow|Jon Snow]] affida a Janos Slynt il comando di Guardia Grigia, per separarlo da [[alliser-thorne|Alliser Thorne]]. Janos maledice Jon ed esce infuriato. Il mattino dopo Jon trova Janos a colazione nella sala comune e gli concede un’ultima occasione per partire. Janos rifiuta di nuovo e deride Jon davanti ai confratelli e agli uomini di [[stannis-baratheon|Stannis]]. Jon lo condanna all’impiccagione, poi fa portare un ceppo. Con la testa sul ceppo, Janos implora pietà, e Jon lo decapita con Lungo Artiglio.',
+        en: 'Lord Commander [[jon-snow|Jon Snow]] gives Janos Slynt command of Greyguard, to part him from [[alliser-thorne|Alliser Thorne]]. Janos curses Jon and storms out. The next morning Jon finds Janos breaking his fast in the common room and gives him one last chance to go. Janos refuses again and mocks Jon before the brothers and [[stannis-baratheon|Stannis]]’s men. Jon orders him hanged, then sends for a block instead. With his head on the block, Janos begs for mercy, and Jon beheads him with Longclaw.',
       },
     ),
   ],
@@ -13268,10 +13575,7 @@ export const season1Chronicles = {
     ),
     inBooks(
       [54, 334],
-      {
-        it: 'Irriconoscibile per la sorella',
-        en: 'Unrecognised by his sister',
-      },
+      { it: 'Irriconoscibile per la sorella', en: 'Unrecognised by his sister' },
       {
         it: 'Dei cavalieri raggiungono il campo di [[stannis-baratheon|Stannis]], bloccato dalla neve tra i laghi: l’inviato della Banca di Ferro, due uomini dei Guardiani della notte e sette uomini di ferro riscattati. Sono passati da Grande Inverno, e portano con sé Theon e [[jeyne-poole|Jeyne]]. Il naso di Jeyne è annerito dal gelo. Theon sembra più vecchio di decenni, e la sorella [[asha-greyjoy|Asha]], prigioniera al campo, non lo riconosce finché lui non le dice chi è.',
         en: 'Riders reach the snowbound camp of [[stannis-baratheon|Stannis]] between the lakes: the Iron Bank’s envoy, two men of the Night’s Watch and seven ransomed ironborn. They have come by way of Winterfell, and they bring Theon and [[jeyne-poole|Jeyne]] with them. Jeyne’s nose is black with frostbite. Theon looks decades older than his years, and his sister [[asha-greyjoy|Asha]], a prisoner in the camp, does not recognise him until he tells her who he is.',
@@ -13969,6 +14273,23 @@ export const season1Chronicles = {
       {
         it: 'Gli ammutinati della Fortezza di Craster tengono Spettro in gabbia, e [[rast|Rast]] tormenta il meta-lupo negandogli cibo e acqua. Quando i confratelli attaccano la fortezza, qualcuno apre la gabbia. Rast, l’ultimo ammutinato rimasto vivo, corre nella foresta fino alla gabbia, e Spettro gli salta addosso e lo uccide. Poi Spettro ritrova la strada fino a [[jon-snow|Jon]], felicissimo di rivedere il suo lupo.',
         en: 'The mutineers at Craster’s Keep hold Ghost in a cage, and [[rast|Rast]] taunts the direwolf by holding back food and water. When the brothers of the Watch attack the keep, someone opens the cage. Rast, the last mutineer alive, runs through the forest to the cage, and Ghost leaps out and kills Rast. Then Ghost finds his way back to [[jon-snow|Jon]], who is overjoyed to see his wolf again.',
+      },
+    ),
+    // The sixth stage, the Wall (#1973).
+    onScreen(
+      [51, 344],
+      { it: 'Ululati alla porta', en: 'Howling at the door' },
+      {
+        it: 'Dopo l’uccisione di [[jon-snow|Jon]], Spettro ulula e graffia la porta del suo recinto, e il rumore guida [[davos-seaworth|Davos]] ed [[eddison-tollett|Edd]] fino al corpo. Su consiglio di Davos, Edd libera Spettro perché aiuti a proteggere il corpo. Il meta-lupo ringhia ad [[alliser-thorne|Alliser Thorne]], che vorrebbe liberarlo oltre la Barriera, e annusa con tristezza il corpo di Jon. Quando gli ammutinati offrono le loro condizioni attraverso la porta, Spettro ringhia.',
+        en: 'Ghost howls and scratches at the door of his pen after [[jon-snow|Jon]] is killed, and the noise draws [[davos-seaworth|Davos]] and [[eddison-tollett|Edd]] to the body. On Davos’s advice, Edd frees Ghost to help guard it. The direwolf snarls at [[alliser-thorne|Alliser Thorne]], who would turn Ghost loose beyond the Wall, and sniffs mournfully at Jon’s body. When the mutineers offer terms through the door, Ghost growls.',
+      },
+    ),
+    onScreen(
+      [52, 341],
+      { it: 'Il primo a vedere', en: 'The first to see' },
+      {
+        it: 'Spettro resta accanto ai confratelli leali quando gli ammutinati cercano di fare irruzione, finché non arrivano [[eddison-tollett|Edd]] e i bruti. Mentre [[melisandre|Melisandre]] tenta, a quanto pare senza successo, di riportare in vita [[jon-snow|Jon]], Spettro dorme sotto il tavolo su cui giace il corpo. Quando tutti hanno lasciato la stanza, qualcosa lo desta, e Spettro è il primo a vedere Jon risvegliarsi.',
+        en: 'Ghost stands with the loyal brothers when the mutineers try to break in, until [[eddison-tollett|Edd]] and the wildlings arrive. While [[melisandre|Melisandre]] tries, and seems to fail, to revive [[jon-snow|Jon]], Ghost sleeps beneath the table where the body lies. When everyone has left the room, something rouses him, and Ghost is the first to see Jon wake.',
       },
     ),
   ],
@@ -15266,10 +15587,7 @@ export const season1Chronicles = {
     // The sixth stage, the North (#1974).
     onScreen(
       [57, 291],
-      {
-        it: 'Un’accoglienza gelida a Deepwood Motte',
-        en: 'A cold welcome at Deepwood Motte',
-      },
+      { it: 'Un’accoglienza gelida a Deepwood Motte', en: 'A cold welcome at Deepwood Motte' },
       {
         it: '[[jon-snow|Jon Snow]] e [[sansa-stark|Sansa Stark]] arrivano a Deepwood Motte per conquistare l’appoggio di Casa Glover. Robett li riceve con freddezza. Ricorda loro che, quando gli uomini di ferro hanno preso Deepwood Motte, imprigionato la moglie e i figli di Robett e maltrattato la sua gente, re [[robb-stark|Robb]] non è accorso in aiuto dei Glover. Quando Sansa gli fa notare che i Glover hanno giurato fedeltà a Casa Stark, Robett risponde di averli ricevuti per rispetto verso il loro padre, ma che hanno abusato della sua ospitalità.',
         en: '[[jon-snow|Jon Snow]] and [[sansa-stark|Sansa Stark]] come to Deepwood Motte to win House Glover to their cause. Robett receives them coldly. He reminds them that when the ironborn took Deepwood Motte, imprisoned his wife and children and brutalised his people, King [[robb-stark|Robb]] did not come to his aid. When Sansa points out that the Glovers pledged fealty to House Stark, Robett answers that he has received them out of respect for their father, but that they have outstayed their welcome.',

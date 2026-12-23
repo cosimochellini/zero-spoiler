@@ -151,7 +151,7 @@ const STEPS: (Text & {
     en: 'Acting Lord Commander of the Night’s Watch',
     it: 'Lord Comandante facente funzione dei Guardiani della notte',
     episode: 55,
-    chapter: 344,
+    chapter: 307,
     source: 'episode',
   },
   {
@@ -159,7 +159,7 @@ const STEPS: (Text & {
     en: 'Knight in Jon Snow’s service',
     it: 'Cavaliere al servizio di Jon Snow',
     episode: 55,
-    chapter: 344,
+    chapter: 307,
     source: 'episode',
   },
   {
@@ -229,7 +229,7 @@ const STATUS_STEPS: {
   // he is held in from "Home" (#1984).
   {
     id: 'olly',
-    before: 'imprisoned',
+    before: 'captured',
     value: 'deceased',
     episode: 53,
     chapter: 344,

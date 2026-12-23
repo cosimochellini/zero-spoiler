@@ -1202,8 +1202,8 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
 | Line drawings          | 478, one per record and 6 for the seasons' headings, plus 304 redrawings of 216 records |
-| Chronicle stories      | 2669, for 312 characters                                                                |
-| Dated timelines        | 1657                                                                                    |
+| Chronicle stories      | 2772, for 318 characters                                                                |
+| Dated timelines        | 1664                                                                                    |
 | Affiliation steps      | 407                                                                                     |
 | Status steps           | 647                                                                                     |
 | Later visits to places | 50                                                                                      |

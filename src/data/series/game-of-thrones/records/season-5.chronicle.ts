@@ -544,6 +544,23 @@ export const season5Chronicles = {
         en: 'Olly is sent to Lord Commander [[jon-snow|Jon Snow]]’s room to tell him that a wildling knows where Jon’s long-missing uncle [[benjen-stark|Benjen]] is. Jon hurries out with [[alliser-thorne|Alliser Thorne]] and finds a placard reading traitor. Alliser stabs Jon first, and the other brothers follow, one after another. Olly comes last, in tears. Jon gasps Olly’s name, and Olly delivers the final blow. The brothers leave Jon to die alone in the snow.',
       },
     ),
+    // The sixth stage, the Wall (#1973).
+    onScreen(
+      [52, 341],
+      { it: 'Una spada contro Tormund', en: 'A sword against Tormund' },
+      {
+        it: 'Olly è tra gli ammutinati quando [[alliser-thorne|Alliser Thorne]] spiega ai confratelli perché hanno ucciso [[jon-snow|Jon]], e quando gli uomini di Alliser cercano di fare irruzione dove [[davos-seaworth|Davos]] veglia il corpo di Jon. Quando [[eddison-tollett|Edd]] torna con i bruti e un gigante, i confratelli si arrendono, ma Olly si scaglia con una spada contro [[tormund|Tormund]]. Tormund lo disarma con facilità e lo spinge tra le braccia di chi aspetta. Olly viene portato nelle celle di ghiaccio con Alliser e gli altri ammutinati.',
+        en: 'Olly is among the mutineers when [[alliser-thorne|Alliser Thorne]] tells the brothers why they killed [[jon-snow|Jon]], and when Alliser’s men try to break in on [[davos-seaworth|Davos]] and Jon’s body. When [[eddison-tollett|Edd]] returns with the wildlings and a giant, the brothers surrender, but Olly rushes [[tormund|Tormund]] with a sword. Tormund easily disarms him and pushes him into waiting arms. Olly is led away to the ice cells with Alliser and the other mutineers.',
+      },
+    ),
+    onScreen(
+      [53, 344],
+      { it: 'Silenzio sul patibolo', en: 'Silence on the gallows' },
+      {
+        it: 'Olly viene portato al patibolo con [[alliser-thorne|Alliser Thorne]], [[othell-yarwyck|Othell Yarwyck]] e [[bowen-marsh|Bowen Marsh]], per essere impiccato per l’omicidio di [[jon-snow|Jon]], che è tornato in vita. Quando Jon chiede a ciascuno le ultime parole, Olly tace e fissa Jon con odio. Jon taglia la corda, e Olly viene impiccato con gli altri. Poi Jon guarda il corpo di Olly.',
+        en: 'Olly is brought to the gallows with [[alliser-thorne|Alliser Thorne]], [[othell-yarwyck|Othell Yarwyck]] and [[bowen-marsh|Bowen Marsh]], to be hanged for the murder of [[jon-snow|Jon]], who has come back to life. When Jon asks each of them for last words, Olly says nothing and glares at Jon with hatred. Jon cuts the rope, and Olly is hanged with the others. Afterwards Jon looks at Olly’s body.',
+      },
+    ),
   ],
   'denys-mallister': [
     onScreen(

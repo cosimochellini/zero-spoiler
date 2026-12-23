@@ -20,12 +20,6 @@
   "game-of-thrones": {
     "chronicle": {
       "lady-crane": "#1944",
-      "wun-weg-wun-dar-wun": "#1944",
-      "leathers": "#1944",
-      "alys-karstark": "#1944",
-      "sigorn": "#1944",
-      "patrek-of-kings-mountain": "#1944",
-      "gerrick-kingsblood": "#1944",
       "night-king": "#1944",
       "moro": "#1944",
       "quentyn-martell": "#1944",
@@ -45,15 +39,12 @@
     },
     "deathDrawing": {},
     "leadsNamed": {
-      "season-6:alys-karstark": "#1944",
       "season-6:waif": "#1944",
       "season-6:lady-crane": "#1944",
-      "season-6:night-king": "#1944",
       "season-6:euron-greyjoy": "#1944",
       "season-6:moro": "#1944",
       "season-6:quentyn-martell": "#1944",
-      "season-6:doran-martell": "#1944",
-      "season-6:samwell-tarly": "#1944"
+      "season-6:doran-martell": "#1944"
     },
     "features": {
       "bounty": "ruling:src/lib/progress/series.ts",

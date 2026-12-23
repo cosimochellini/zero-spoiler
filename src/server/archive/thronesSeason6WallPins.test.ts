@@ -70,6 +70,15 @@ const STEPS: {
     episode: 50,
     chapter: 341,
   },
+  // Jon VIII: the title of Queen's Hand, in Cotter Pyke's letters (#1973).
+  {
+    id: 'axell-florent',
+    en: 'Hand of Queen Selyse',
+    it: 'Primo Cavaliere della regina Selyse',
+    episode: 56,
+    chapter: 311,
+    source: 'chapter',
+  },
 ]
 
 /**
@@ -146,14 +155,26 @@ describe('the steps one medium alone tells', () => {
 })
 
 describe.each(HELD)('%s in the ice cells', (id) => {
-  it('is imprisoned from "Home", not one episode before', () => {
+  // Captured, not imprisoned: held without a sentence (#1973).
+  it('is captured from "Home", not one episode before', () => {
     expect(statusAt(id, { mode: 'episode', episode: 51 })).toBe('alive')
-    expect(statusAt(id, { mode: 'episode', episode: 52 })).toBe('imprisoned')
+    expect(statusAt(id, { mode: 'episode', episode: 52 })).toBe('captured')
     expect(statusAt(id, { mode: 'episode', episode: 53 })).toBe('deceased')
   })
 
-  it('is never imprisoned for a reader of the books', () => {
-    expect(statusAt(id, otherCeiling('episode'))).not.toBe('imprisoned')
+  // Pinned by hand: Jon XIII (341), which "Home" lists, orders the step.
+  it('files the capture at chapter 341', () => {
+    const steps = archive.dossierOf(recordIn(archive, id))?.status ?? []
+
+    expect(steps.find(({ value }) => value === 'captured')).toMatchObject({
+      episode: 52,
+      chapter: 341,
+      source: 'episode',
+    })
+  })
+
+  it('is never captured for a reader of the books', () => {
+    expect(statusAt(id, otherCeiling('episode'))).not.toBe('captured')
   })
 })
 

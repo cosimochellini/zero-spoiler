@@ -658,8 +658,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtChapter: 665,
       name: { it: 'Mocia', en: 'Mocha' },
       summary: {
-        it: 'Una bambina grande come una gigante fra quelle tenute nel laboratorio, che chiede ai pirati se guarirà e se potrà rivedere la mamma e il papà.',
-        en: 'A little girl grown as big as a giant, one of the children kept in the laboratory, who asks the pirates whether she will get better and see her mother and father again.',
+        it: 'Una bambina grande come una gigante fra quelle tenute nel laboratorio, che supplica i pirati di portarla via di lì.',
+        en: 'A little girl grown as big as a giant, one of the children kept in the laboratory, who begs the pirates to get her out.',
       },
       visual: { art: 'mocha', tint: 'lavender' },
     },
@@ -670,8 +670,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtChapter: 666,
       name: { it: 'Rock e Scotch', en: 'Rock and Scotch' },
       summary: {
-        it: 'Due sicari giganti e pelosi che nessuno ha mai visto in faccia, noti soltanto per le impronte sulla neve più grandi di un uomo e per le voci profonde.',
-        en: 'Two huge furry assassins whom nobody has ever seen face to face, known only by footprints in the snow bigger than a man and by their low voices.',
+        it: 'Due sicari giganti e pelosi che nessuno ha mai visto in faccia, noti soltanto per le impronte sulla neve più grandi di un uomo.',
+        en: 'Two huge furry assassins whom nobody has ever seen face to face, known only by footprints in the snow bigger than a man.',
       },
       visual: { art: 'rock-and-scotch', tint: 'ice' },
     },
@@ -682,8 +682,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtChapter: 673,
       name: { it: 'Smiley', en: 'Smiley' },
       summary: {
-        it: 'Una massa di melma velenosa più grande di una montagna, liberata dal lato in fiamme dell’isola, che il padrone del laboratorio chiama il suo animale.',
-        en: 'A mass of poisonous slime bigger than a mountain, let loose on the burning half of the island, which the master of the laboratory calls his pet.',
+        it: 'Un’enorme massa di melma velenosa, liberata dal lato in fiamme dell’isola, che il padrone del laboratorio chiama il suo animale.',
+        en: 'A huge mass of poisonous slime, let loose on the burning half of the island, which the master of the laboratory calls his pet.',
       },
       visual: { art: 'smiley', tint: 'magenta' },
     },
@@ -706,8 +706,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtChapter: 704,
       name: { it: 'Spartan', en: 'Spartan' },
       summary: {
-        it: 'Un gladiatore enorme, fra le stelle del colosseo, che nella sala d’attesa non sopporta di vedere un ometto venuto a combattere e glielo fa sapere a pugni.',
-        en: 'A huge gladiator, one of the colosseum’s stars, who cannot stand the sight of a little man come to fight in the waiting room and tells him so with his fists.',
+        it: 'Un enorme gladiatore del colosseo, che nella sala d’attesa prende per un insulto l’arrivo di un ometto venuto a combattere e glielo fa sapere a pugni.',
+        en: 'A huge gladiator of the colosseum, who takes it as an insult that a little man has come to fight and tells him so with his fists in the waiting room.',
       },
       visual: { art: 'spartan', tint: 'orange' },
     },
@@ -742,8 +742,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtChapter: 704,
       name: { it: 'Dagama', en: 'Dagama' },
       summary: {
-        it: 'Un gladiatore del Regno di Prodence, venuto al torneo del colosseo con il suo re, che accusato di comprarsi gli alleati risponde che nella sala tutti stanno tramando qualcosa.',
-        en: 'A gladiator from the Prodence Kingdom, come to the colosseum tournament with his king, who is accused of buying himself allies and answers that everyone in the room is plotting something.',
+        it: 'Un gladiatore del Regno di Prodence, venuto al torneo del colosseo con il suo re, che viene accusato di tramare alleanze e indica gli altri combattenti famigerati presenti nella sala.',
+        en: 'A gladiator from the Prodence Kingdom, come to the colosseum tournament with his king, who is accused of plotting alliances and points to the other notorious fighters in the room.',
       },
       visual: { art: 'dagama', tint: 'yellow' },
     },
@@ -802,8 +802,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtChapter: 705,
       name: { it: 'Gambia', en: 'Gambia' },
       summary: {
-        it: 'Un pirata con qualche dente in meno e una croce tatuata sul petto, che nel colosseo sorprende uno sconosciuto a sussurrare i nomi di combattenti famosi in un lumacofono, e fa una domanda di troppo.',
-        en: 'A gap-toothed pirate with a cross tattooed on his chest, who catches a stranger in the colosseum whispering the names of famous fighters into a transponder snail, and asks one question too many.',
+        it: 'Un pirata con qualche dente in meno e una croce tatuata sul petto, che nel colosseo sorprende uno sconosciuto a riferire i nomi degli altri combattenti in un lumacofono, e fa una domanda di troppo.',
+        en: 'A gap-toothed pirate with a cross tattooed on his chest, who catches a stranger in the colosseum reporting the names of other fighters over a transponder snail, and asks one question too many.',
       },
       visual: { art: 'gambia', tint: 'sand' },
     },
@@ -852,8 +852,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtChapter: 711,
       name: { it: 'Wicca', en: 'Wicca' },
       summary: {
-        it: 'Una donnina alta un palmo, con una coda folta e un grande cappello blu, che ruba una spada in una città portuale, si fa acchiappare dal proprietario e poi gli racconta molto più di quanto volesse.',
-        en: 'A woman no taller than a hand, with a bushy tail and a big blue hat, who steals a sword in a port town, is caught by its owner, and then tells him far more than she meant to.',
+        it: 'Una donnina alta un palmo, con una coda folta e un grande cappello blu, che ruba una spada in una città portuale, si fa acchiappare dal proprietario e poi gli racconta quello che ha scoperto.',
+        en: 'A woman no taller than a hand, with a bushy tail and a big blue hat, who steals a sword in a port town, is caught by its owner, and then tells him what she has found out.',
       },
       visual: { art: 'wicca', tint: 'blue' },
     },
@@ -864,8 +864,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtChapter: 714,
       name: { it: 'Ucy', en: 'Ucy' },
       summary: {
-        it: 'Un toro da combattimento nero che nel colosseo ha ucciso dei condannati a morte, finché un piccolo gladiatore barbuto non gli salta in groppa e gli dà un nome.',
-        en: 'A black fighting bull that has killed condemned prisoners in the colosseum, until a small bearded gladiator jumps on its back and gives it a name.',
+        it: 'Un toro da combattimento dal manto scuro che nel colosseo ha ucciso dei condannati a morte, finché un piccolo gladiatore barbuto non gli salta in groppa e gli dà un nome.',
+        en: 'A dark fighting bull that has killed condemned prisoners in the colosseum, until a small bearded gladiator jumps on its back and gives it a name.',
       },
       visual: { art: 'ucy', tint: 'vermilion' },
     },
@@ -2791,8 +2791,8 @@ export const dressrosa: OnePieceSaga = {
         en: 'Child kept in the Punk Hazard laboratory',
       },
       log: {
-        it: 'È una dei bambini del laboratorio cresciuti fino alla taglia di un gigante, anche se sull’isola era arrivata piccola come tutti gli altri. Chiede a Nami se guarirà e se potrà rivedere la mamma e il papà, e Nami le promette di riportarla a casa. Quando i bambini più grandi cominciano a crollare chiedendo la caramella di ogni giorno, si scopre che non li ha mai trattenuti lì nessuna malattia.',
-        en: 'She is one of the laboratory children who have grown to a giant’s size, though she came to the island as small as all the others. She asks Nami whether she will get better and see her mother and father again, and Nami promises to take her home. When the biggest children start collapsing and asking for their daily candy, it turns out that no illness was ever what kept them there.',
+        it: 'È una dei bambini del laboratorio cresciuti fino alla taglia di un gigante, anche se sull’isola era arrivata piccola come tutti gli altri. Supplica Nami di aiutarla, e Nami decide di salvare i bambini. Quando i più grandi cominciano a crollare chiedendo la caramella di ogni giorno, si scopre che non li ha mai trattenuti lì nessuna malattia.',
+        en: 'She is one of the laboratory children who have grown to a giant’s size, though she came to the island as small as all the others. She begs Nami for help, and Nami decides to save the children. When the biggest children start collapsing and asking for their daily candy, it turns out that no illness was ever what kept them there.',
       },
       status: [{ episode: 591, value: 'alive' }],
       affiliation: [
@@ -2820,8 +2820,8 @@ export const dressrosa: OnePieceSaga = {
         en: 'Assassins in Caesar Clown’s pay',
       },
       log: {
-        it: 'Nessuno li ha mai visti in faccia: di loro si sa soltanto che hanno impronte enormi e voci profonde, che sono giganti pelosi simili a bestie e che uccidono chiunque per il giusto prezzo. Il padrone del laboratorio li manda a caccia dei pirati sulle montagne innevate, e loro annunciano via radio di averne già lasciati tre morti in fondo a un dirupo. Poi puntano i fucili sul capo delle guardie che aspettava di essere liberato da loro, perché anche il suo nome è sulla loro lista.',
-        en: 'Nobody has ever seen their faces: all anyone knows is that their footprints are huge and their voices low, that they are furry, beast-like giants, and that they will kill anyone for the right price. The master of the laboratory sends them after the pirates on the snowy mountains, and they radio in that three are already lying dead at the foot of a cliff. Then they turn their rifles on the guard captain who was waiting for them to set him free, because his name is on their list too.',
+        it: 'Nessuno li ha mai visti in faccia: di loro si sa soltanto che hanno impronte enormi, che sono giganti pelosi simili a bestie e che uccidono chiunque per il giusto prezzo. Il padrone del laboratorio li manda a caccia dei pirati sulle montagne innevate, e loro annunciano via radio di averne già uccisi tre. Poi puntano i fucili sul capo delle guardie, che sperava che qualcuno venisse a liberarlo, perché anche il suo nome è sulla loro lista.',
+        en: 'Nobody has ever seen their faces: all anyone knows is that their footprints are huge, that they are furry, beast-like giants, and that they will kill anyone for the right price. The master of the laboratory sends them after the pirates on the snowy mountains, and they radio in that they have already killed three of them. Then they turn their rifles on the guard captain, who had hoped somebody was coming to free him, because his name is on their list too.',
       },
       status: [{ episode: 592, value: 'alive' }],
       affiliation: [
@@ -2851,8 +2851,8 @@ export const dressrosa: OnePieceSaga = {
       chronicle: dressrosaChronicles.smiley,
       role: { it: 'Animale di Caesar Clown', en: 'Caesar Clown’s pet' },
       log: {
-        it: 'Gli uomini del laboratorio aprono una porta sul lato in fiamme dell’isola, come gli è stato ordinato, e dall’edificio esce qualcosa che uccide quasi tutti e che è più grande di una montagna. Chi riesce a scappare soffoca nel gas che si porta dietro. Il suo padrone lo chiama il suo animale, una creatura rarissima fatta di melma, lo saluta per nome come dopo una lunga separazione e annuncia che da quel momento nessuno potrà più lasciare l’isola.',
-        en: 'The laboratory’s men open a door on the burning half of the island, as they were ordered to, and out of the building comes something that kills almost all of them and is bigger than a mountain. Whoever manages to run chokes on the gas it trails. Its master calls it his pet, a very rare slime-type creature, greets it by name as if after a long separation, and announces that from now on nobody can leave the island.',
+        it: 'Gli uomini del laboratorio aprono una porta sul lato in fiamme dell’isola, come gli è stato ordinato, e dall’edificio esce qualcosa di enorme che uccide quasi tutti. Chi riesce a scappare soffoca nel gas che si porta dietro. Il suo padrone lo chiama il suo animale, una creatura fatta di melma, gli dà il nome di Smiley e annuncia che da quel momento nessuno potrà più lasciare l’isola.',
+        en: 'The laboratory’s men open a door on the burning half of the island, as they were ordered to, and out of the building comes something huge that kills almost all of them. Whoever manages to run chokes on the gas it trails. Its master calls it his pet, a creature made of slime, names it Smiley and announces that from now on nobody can leave the island.',
       },
       status: [
         { episode: 594, value: 'alive' },
@@ -2874,8 +2874,8 @@ export const dressrosa: OnePieceSaga = {
       chronicle: dressrosaChronicles.spartan,
       role: { it: 'Gladiatore del colosseo', en: 'Colosseum gladiator' },
       log: {
-        it: 'È una delle stelle del colosseo delle corride e ne ha vinto il torneo mensile cinquantuno volte. Nella sala d’attesa prende l’arrivo di un nuovo concorrente piccolo e barbuto come uno scherzo fatto all’arena, dove il pubblico vuole vedere soltanto i forti, e lo attacca a pugni. Finisce piantato nel pavimento dopo una sola proiezione, e dal torneo viene cacciato lui.',
-        en: 'He is one of the stars of the Corrida Colosseum and has won its monthly tournament fifty-one times. In the waiting room he takes the arrival of a small, bearded newcomer as a joke played on the arena, where the crowd wants to see only the strong, and goes at him with his fists. He ends up planted in the floor after a single throw, and it is he who is thrown out of the tournament.',
+        it: 'Gladiatore del colosseo delle corride, ne ha vinto il torneo mensile cinquantuno volte. Nella sala d’attesa prende per un insulto l’arrivo di un nuovo concorrente piccolo e barbuto, e lo attacca a pugni. Finisce piantato nel pavimento dopo una sola proiezione, e la colpa della rissa ricade su di lui.',
+        en: 'A gladiator of the Corrida Colosseum, he has won its monthly tournament fifty-one times. In the waiting room he takes the arrival of a small, bearded newcomer as an insult, and goes at him with his fists. He ends up planted in the floor after a single throw, and the blame for the fight falls on him.',
       },
       status: [{ episode: 633, chapter: 704, value: 'alive' }],
       affiliation: [
@@ -2897,8 +2897,8 @@ export const dressrosa: OnePieceSaga = {
         en: 'Announcer of the Corrida Colosseum',
       },
       log: {
-        it: 'Dalla sua postazione presenta al pubblico il premio del torneo e i combattenti, e racconta ogni blocco colpo per colpo. Dovrebbe restare imparziale, ma quando il suo preferito cade si lamenta ad alta voce, e un collega deve ricordargli il suo ruolo. Ama i grandi nomi e i colpi forti, e quando il re combattente ha ripulito il ring con un pugno solo aveva già cominciato ad annunciarne la vittoria.',
-        en: 'From his booth he presents the tournament’s prize and its fighters to the crowd, and calls every block blow by blow. He is supposed to stay impartial, but when his favourite goes down he groans out loud, and a colleague has to remind him of his job. He loves a big name and a hard hit, and when the fighting king cleared the ring with a single punch he had already begun to announce the win.',
+        it: 'Dalla sua postazione presenta al pubblico il premio del torneo e i combattenti, e racconta gli incontri colpo per colpo. Dovrebbe restare imparziale, ma quando tifa per qualcuno che cade non riesce a nasconderlo. Quando il re combattente ripulisce il ring con un pugno solo, sta già per proclamarlo vincitore.',
+        en: 'From his booth he presents the tournament’s prize and its fighters to the crowd, and calls the bouts blow by blow. He is supposed to stay impartial, but when someone he is rooting for goes down he cannot hide it. When the fighting king clears the ring with a single punch, he is about to declare him the winner.',
       },
       status: [{ episode: 638, chapter: 709, value: 'alive' }],
       affiliation: [
@@ -2920,8 +2920,8 @@ export const dressrosa: OnePieceSaga = {
         en: 'Colosseum fighting bull',
       },
       log: {
-        it: 'È un toro da combattimento nero che nel colosseo ha ucciso dei condannati a morte, e l’annunciatore lo chiama il tristo mietitore dell’arena. Nel blocco C un piccolo gladiatore con la barba lo doma, gli sale in groppa e lo chiama Ucy, e insieme travolgono un avversario dopo l’altro fra gli applausi. Poi finiscono contro la gamba di un gigante, e il gigante li schiaccia tutti e due a terra.',
-        en: 'He is a black fighting bull who has killed condemned prisoners in the colosseum, and the announcer calls him the arena’s Grim Reaper. In Block C a small bearded gladiator tames him, climbs on his back and names him Ucy, and together they flatten one opponent after another to cheers. Then they run into a giant’s leg, and the giant smashes them both into the ground.',
+        it: 'È un toro da combattimento dal manto scuro che nel colosseo ha ucciso dei condannati a morte, e l’annunciatore lo chiama il tristo mietitore dell’arena. Nel blocco C un piccolo gladiatore con la barba lo doma, gli sale in groppa e lo chiama Ucy, e insieme travolgono un avversario dopo l’altro fra gli applausi. Poi vanno a sbattere contro un gigante, che li schiaccia tutti e due a terra.',
+        en: 'He is a dark fighting bull who has killed condemned prisoners in the colosseum, and the announcer calls him the arena’s Grim Reaper. In block C a small bearded gladiator tames him, climbs on his back and names him Ucy, and together they flatten one opponent after another to cheers. Then they run into a giant, who smashes them both into the ground.',
       },
       status: [{ episode: 644, value: 'alive' }],
       affiliation: [
@@ -2945,8 +2945,8 @@ export const dressrosa: OnePieceSaga = {
         en: 'Assassin, the elder Funk brother',
       },
       log: {
-        it: 'Lui e il fratello minore Bobby sono i fratelli Funk, assassini venuti da un paese vicino per contendersi il Frutto Foco Foco. Nella sala d’attesa accusa Dagama di allearsi con i più forti del suo blocco e di pagare la gente, e dice che la cosa gli fa schifo. Dagama ribatte che anche i due fratelli sono lì per ordine del proprio paese, e chiede se abbiano comprato il posto nello stesso blocco; è una coincidenza, risponde Kelly.',
-        en: 'He and his younger brother Bobby are the Funk Brothers, assassins from a neighbouring country come to fight for the Flame-Flame Fruit. In the waiting room he accuses Dagama of ganging up with the strongest fighters in his block and paying people off, and says it makes him sick. Dagama answers that the brothers are here on their country’s orders too, and asks whether they bought their places in the same block; it is a coincidence, Kelly says.',
+        it: 'Lui e il fratello minore Bobby sono i fratelli Funk, assassini venuti al colosseo per contendersi il Frutto Foco Foco. Nella sala d’attesa accusa Dagama di accordarsi con i più forti del suo blocco e di ricorrere alle mazzette. Dagama ribatte che anche i due fratelli devono essere lì per ordine del proprio paese, e chiede se abbiano comprato il posto nello stesso blocco; è una coincidenza, risponde Bobby.',
+        en: 'He and his younger brother Bobby are the Funk Brothers, assassins come to the colosseum to fight for the Flame-Flame Fruit. In the waiting room he accuses Dagama of conspiring with the strongest fighters in his block and resorting to bribes. Dagama answers that the brothers must be there on their country’s orders too, and asks whether they bought their places in the same block; it is a coincidence, Bobby says.',
       },
       status: [
         { episode: 633, chapter: 704, value: 'alive' },
@@ -2984,8 +2984,8 @@ export const dressrosa: OnePieceSaga = {
         en: 'Assassin, the younger Funk brother',
       },
       log: {
-        it: 'È il minore dei fratelli Funk, assassini venuti da un paese vicino, e supera di tutta la testa il fratello Kelly. Quando Kelly se la prende con Dagama perché si compra gli alleati, Bobby aggiunge soltanto che un combattimento è una faccenda personale. Alla domanda se i due abbiano pagato qualcuno per finire nello stesso blocco, risponde che è solo una coincidenza.',
-        en: 'He is the younger of the Funk Brothers, assassins from a neighbouring country, and stands head and shoulders above his brother Kelly. When Kelly rounds on Dagama for buying allies, Bobby adds only that a fight is a personal matter. Asked whether the two of them paid somebody off to share a block, he says it is just a coincidence.',
+        it: 'È il minore dei fratelli Funk, due assassini, e supera di tutta la testa il fratello Kelly. Quando Kelly se la prende con Dagama perché si compra gli alleati, Bobby aggiunge soltanto che un combattimento è una faccenda personale. Alla domanda se i due abbiano pagato qualcuno per finire nello stesso blocco, risponde che è solo una coincidenza.',
+        en: 'He is the younger of the Funk Brothers, a pair of assassins, and stands head and shoulders above his brother Kelly. When Kelly rounds on Dagama for buying allies, Bobby adds only that a fight is a personal matter. Asked whether the two of them paid somebody off to share a block, he says it is just a coincidence.',
       },
       // A toy until 677 (chapter 743), but the show only reveals it as he
       // turns back, so no capture is filed.
@@ -3012,8 +3012,8 @@ export const dressrosa: OnePieceSaga = {
         en: 'Gladiator from the Prodence Kingdom',
       },
       log: {
-        it: 'Viene dal Regno di Prodence, ed è al colosseo con il suo re per vincere il Frutto Foco Foco, che darebbe a qualunque paese il coltello dalla parte del manico nella diplomazia. Kelly Funk lo accusa di stringere alleanze nel suo blocco e di corrompere i combattenti, e lui liquida l’accusa. Risponde indicando ogni nome famigerato nella sala e chiedendo se qualcuno creda davvero che loro non stiano tramando niente.',
-        en: 'He comes from the Prodence Kingdom, and is at the colosseum with his king to win the Flame-Flame Fruit, which would give any country the upper hand in diplomacy. Kelly Funk accuses him of forming alliances in his block and bribing fighters, and he brushes it off. He answers by pointing out every notorious name in the room and asking whether anyone really believes they are not plotting something too.',
+        it: 'Viene dal Regno di Prodence, ed è al colosseo con il suo re per vincere il Frutto Foco Foco, che darebbe a qualunque paese il coltello dalla parte del manico nella diplomazia. Kelly Funk lo accusa di stringere alleanze nel suo blocco, e lui risponde facendo i nomi dei combattenti famigerati che si trovano nella sala.',
+        en: 'He comes from the Prodence Kingdom, and is at the colosseum with his king to win the Flame-Flame Fruit, which would give any country the upper hand in diplomacy. Kelly Funk accuses him of forming alliances in his block, and he answers by naming the notorious fighters in the room.',
       },
       status: DROPPED_AT_657,
       affiliation: [
@@ -3038,8 +3038,8 @@ export const dressrosa: OnePieceSaga = {
       chronicle: dressrosaChronicles.suleiman,
       role: { it: 'Criminale di guerra', en: 'War criminal' },
       log: {
-        it: 'È un criminale di guerra di prima classe che ha combattuto nella battaglia navale di Dias, e lo chiamano il tagliatore di teste. Si è iscritto al torneo del colosseo per il Frutto Foco Foco, insieme agli altri nomi famigerati della sala d’attesa. Dagama lo indica per primo quando vuole dimostrare che lì dentro tutti stanno tramando qualcosa.',
-        en: 'He is a class-A war criminal who fought in the Sea Battle of Dias, and he is known as the Beheader. He has entered the colosseum tournament for the Flame-Flame Fruit, along with the other notorious names in the waiting room. Dagama points to him first when he sets out to prove that everyone there is plotting something.',
+        it: 'È un criminale di guerra di prima classe che ha combattuto nella battaglia navale di Dias, e lo chiamano il tagliatore di teste. Si è iscritto al torneo del colosseo per il Frutto Foco Foco, insieme agli altri nomi famigerati della sala d’attesa. Dagama lo indica quando vuole dimostrare che lì dentro tutti stanno tramando qualcosa.',
+        en: 'He is a class-A war criminal who fought in the Sea Battle of Dias, and he is known as the Beheader. He has entered the colosseum tournament for the Flame-Flame Fruit, along with the other notorious names in the waiting room. Dagama points to him when he sets out to prove that everyone there is plotting something.',
       },
       // Never shown in the dungeon or as a toy, so no capture is filed.
       status: [{ episode: 633, chapter: 704, value: 'alive' }],
@@ -3059,6 +3059,7 @@ export const dressrosa: OnePieceSaga = {
       epithet: [
         {
           episode: 633,
+          chapter: 704,
           value: { it: 'Il tagliatore di teste', en: 'the Beheader' },
         },
       ],
@@ -3123,8 +3124,8 @@ export const dressrosa: OnePieceSaga = {
         en: 'Chinjao Family gladiator',
       },
       log: {
-        it: 'Arriva al colosseo con il resto della famiglia Chinjao, un clan del Paese di Kano che il pubblico sembra conoscere per nome. Quando uno sconosciuto con la barba finta stende uno dei beniamini del colosseo e una guardia fa per cacciarlo, Boo e suo fratello dicono che ha cominciato quello grosso. Il fratello si scaglia contro lo sconosciuto solo perché li ha ringraziati, ed è Boo a trattenerlo e a scusarsi: suo fratello, dice, si scalda facilmente.',
-        en: 'He arrives at the colosseum with the rest of the Chinjao Family, a clan from Kano Country the crowd seems to know by name. When a stranger in a fake beard knocks down one of the house favourites and a guard moves to throw him out, Boo and his brother say the big man started it. His brother flies at the stranger for thanking them, and Boo is the one who holds him back and apologises: his brother, he says, is easily excited.',
+        it: 'Arriva al colosseo con il resto della famiglia Chinjao, una banda del Paese di Kano. Quando uno sconosciuto con la barba finta stende un enorme gladiatore e un addetto fa per cacciarlo, Boo e suo fratello dicono che ha cominciato quello grosso. Il fratello si scaglia contro lo sconosciuto solo perché li ha ringraziati, ed è Boo a trattenerlo e a scusarsi: suo fratello, dice, si scalda facilmente.',
+        en: 'He arrives at the colosseum with the rest of the Chinjao Family, a gang from Kano Country. When a stranger in a fake beard knocks down a huge gladiator and a staff member moves to throw him out, Boo and his brother say the big man started it. His brother flies at the stranger for thanking them, and Boo is the one who holds him back and apologises: his brother, he says, is easily excited.',
       },
       status: [
         { episode: 633, value: 'alive' },
@@ -3164,8 +3165,8 @@ export const dressrosa: OnePieceSaga = {
         en: 'Barto Club staff officer',
       },
       log: {
-        it: 'È l’ufficiale di stato maggiore di una ciurma pirata il cui capitano si è appena iscritto al torneo, e ha una taglia di 67 milioni. In un corridoio del colosseo sorprende un uomo che prende appunti e sussurra nomi famosi, compreso il suo, e ipotizza ad alta voce che sia un marine. L’uomo dice a chi è in linea che richiamerà fra dieci minuti, e un attimo dopo Gambia ha smesso di fare domande.',
-        en: 'He is the staff officer of a pirate crew whose captain has just entered the tournament, and he carries a bounty of 67 million. In a corridor of the colosseum he catches a man taking notes and whispering famous names, his own among them, and guesses aloud that he must be a Marine. The man tells his caller he will ring back in ten minutes, and a moment later Gambia has stopped asking.',
+        it: 'È l’ufficiale di stato maggiore del Barto Club e ha una taglia di 67 milioni. Nel colosseo sorprende un uomo che prende appunti e parla degli altri concorrenti in un lumacofono, e gli chiede con chi stia parlando. Un attimo dopo è a terra privo di sensi.',
+        en: 'He is the staff officer of the Barto Club and carries a bounty of 67 million. In the colosseum he catches a man taking notes and talking about the other competitors into a transponder snail, and asks him who he is talking to. A moment later he is lying unconscious.',
       },
       status: [{ episode: 634, chapter: 705, value: 'alive' }],
       affiliation: [
@@ -3237,8 +3238,8 @@ export const dressrosa: OnePieceSaga = {
       chronicle: dressrosaChronicles.wicca,
       role: { it: 'Ricognitrice dei Tontatta', en: 'Tontatta scout' },
       log: {
-        it: 'È una delle creature minuscole che gli isolani chiamano fate, che si prendono quello che vogliono e sostengono che sia stato loro regalato. Fa la ricognitrice, e quando un pirata la acchiappa con la sua spada non riesce più a smettere di parlare: che viene dalla tribù dei Tontatta, che la famiglia Donquijote sta andando ad attaccare la nave della sua ciurma. Con una caviglia storta non può correre, e lo supplica di portarla dal suo comandante al campo di fiori.',
-        en: 'She is one of the tiny people the islanders call fairies, who take what they please and insist it was given to them. She is a scout, and once a pirate has caught her with his sword she cannot stop telling him things: that she comes from the Tontatta tribe, that the Donquixote Family is on its way to attack his crew’s ship. With a twisted ankle she cannot run, so she begs him to carry her to her commander at the flower field.',
+        it: 'È una delle creature minuscole che gli isolani scambiano per fate e a cui lasciano offerte. Fa la ricognitrice, e quando un pirata la acchiappa con la sua spada gli racconta che viene dalla tribù dei Tontatta e che la famiglia Donquijote sta andando ad attaccare la nave della sua ciurma. Con una caviglia slogata non può correre, e gli chiede di portarla al campo di fiori.',
+        en: 'She is one of the tiny people the islanders take for fairies and leave offerings to. She is a scout, and once a pirate has caught her with his sword she tells him that she comes from the Tontatta tribe and that the Donquixote Family is on its way to attack his crew’s ship. With a sprained ankle she cannot run, so she asks him to carry her to the flower field.',
       },
       status: [{ episode: 640, chapter: 711, value: 'alive' }],
       affiliation: [
@@ -3266,8 +3267,8 @@ export const dressrosa: OnePieceSaga = {
       chronicle: dressrosaChronicles['jean-ango'],
       role: { it: 'Cacciatore di taglie', en: 'Bounty hunter' },
       log: {
-        it: 'I grandi pirati del Nuovo Mondo ce l’hanno tutti con lui, dice il cronista, e lui si definisce un cecchino i cui proiettili sono le armi che trova in giro. Quando un gladiatore lo insegue per avergli mandato in prigione il compagno, gli rivolge contro quelle armi e lo deride: un vero amico avrebbe assaltato la prigione, come ha fatto un idiota due anni fa. Poi strappa l’elmo a un combattente travestito e ripete una voce: Cappello di Paglia Rufy sarebbe nel torneo in incognito.',
-        en: 'The big pirates of the New World all bear him a grudge, the announcer says, and he calls himself a sniper whose bullets are whatever weapons he finds lying about. When a gladiator comes after him for sending his partner to prison, he turns those weapons on him and sneers that a real friend would have raided the prison, as some idiot did two years ago. Then he snatches a disguised fighter’s helmet and repeats a rumour: Straw Hat Luffy is secretly in the tournament.',
+        it: 'Molti pirati del Nuovo Mondo ce l’hanno con lui, dice il cronista, e lui si definisce un cecchino i cui proiettili sono le armi che trova in giro. Quando un gladiatore lo insegue per avergli mandato in prigione il compagno, gli rivolge contro quelle armi e lo deride: un vero amico avrebbe assaltato la prigione, come ha fatto un idiota due anni fa. Poi si ritrova in mano l’elmo di un combattente travestito e ripete una voce: Cappello di Paglia Rufy sarebbe nel torneo in incognito.',
+        en: 'Many pirates of the New World bear him a grudge, the announcer says, and he calls himself a sniper whose bullets are whatever weapons he finds lying about. When a gladiator comes after him for sending his partner to prison, he turns those weapons on him and sneers that a real friend would have raided the prison, as some idiot did two years ago. Then he gets hold of a disguised fighter’s helmet and repeats a rumour: Straw Hat Luffy is secretly in the tournament.',
       },
       status: [{ episode: 645, value: 'alive' }],
       affiliation: [
@@ -3291,8 +3292,8 @@ export const dressrosa: OnePieceSaga = {
         en: 'SMILE Factory manager',
       },
       log: {
-        it: 'È la direttrice della fabbrica di Smile, e dice ai piccoli operai che sono sempre stati soltanto schiavi per fabbricare Smile. Quando si ribellano e girano la ruota che apre la porta della fabbrica, piomba su di loro con un aspirapolvere e li risucchia a manciate. Non ha intenzione di lasciarne uscire nemmeno uno.',
-        en: 'She is the manager of the SMILE Factory, and she tells the little workers they were only ever slaves for making SMILEs. When they rise and turn the wheel that opens the factory door, she comes down on them with a vacuum machine and sucks them up by the handful. She means to let not one of them out.',
+        it: 'È la direttrice della fabbrica di Smile, e dice ai piccoli operai che sono nati per essere soltanto schiavi. Quando si ribellano e cercano di aprire la porta della fabbrica, li ferma con un aspirapolvere e ne risucchia diversi. Non ha intenzione di lasciarli andare.',
+        en: 'She is the manager of the SMILE Factory, and she tells the little workers they were born to be nothing but slaves. When they rise and try to open the factory door, she stops them with a vacuum machine and sucks several of them up. She does not intend to let them go.',
       },
       status: [{ episode: 692, value: 'alive' }],
       affiliation: [
@@ -3310,8 +3311,8 @@ export const dressrosa: OnePieceSaga = {
       chronicle: dressrosaChronicles.scarlett,
       role: { it: 'Madre di Rebecca', en: 'Rebecca’s mother' },
       log: {
-        it: 'Vendeva fiori in città insieme alla sua bambina, e quando i fiori erano finiti mangiavano insieme. La notte in cui il palazzo andò a fuoco fuggì con lei, e dopo due giorni senza cibo uscì da sola a comprare qualcosa e non tornò più viva. Un soldatino giocattolo la riportò alla figlia, e le spiegò che la madre era di nobile famiglia: per questo il nuovo re cerca anche lei.',
-        en: 'She sold flowers in town with her little girl, and once the flowers were sold they ate together. The night the palace caught fire she fled with her, and after two days without food she went out alone to buy something and did not come back alive. A toy soldier carried her back to her daughter and told the girl her mother was high-born, which is why the new king is hunting her too.',
+        it: 'Vendeva fiori in città insieme alla sua bambina, e poi mangiavano insieme. La notte in cui il palazzo andò a fuoco fuggì con lei, e più tardi uscì da sola a cercare da mangiare e non tornò più viva. Un soldatino giocattolo la riportò alla figlia, e spiegò alla bambina che la madre era una persona importante: per questo il nuovo re cerca anche lei.',
+        en: 'She sold flowers in town with her little girl, and afterwards they ate together. The night the palace caught fire she fled with her, and later she went out alone to find food and did not come back alive. A toy soldier carried her back to her daughter and told the girl that her mother was somebody important, which is why the new king is after her too.',
       },
       status: [{ episode: 651, value: 'deceased' }],
       affiliation: [
@@ -3349,8 +3350,8 @@ export const dressrosa: OnePieceSaga = {
       chronicle: dressrosaChronicles['trafalgar-lami'],
       role: { it: 'Sorella minore di Law', en: 'Law’s younger sister' },
       log: {
-        it: 'Cresce nella Città Bianca, dove il padre fa il medico e il fratello maggiore Law studia per diventarlo. Implora tutti di portarla alla festa, e lungo la strada le compare sulla pelle la prima macchia bianca: è il veleno del piombo ambrato, che colpisce ogni generazione della città nello stesso momento. È ricoverata in ospedale quando i soldati dei paesi vicini arrivano a finire Flevance, e muore lì dentro quando gli danno fuoco.',
-        en: 'She grows up in the White Town, where her father is a doctor and her big brother Law is studying to become one. She begs them all to take her to the festival, and on the way the first white patch shows on her skin: the amber lead poison, which strikes every generation of the town at once. She is in the hospital when the soldiers of the neighbouring countries come to finish Flevance, and she dies inside when they set it on fire.',
+        it: 'Vive nella Città Bianca, Flevance, dove il padre fa il medico, ed è molto legata al fratello maggiore Law. Adora le feste. Il veleno del piombo ambrato, che colpisce ogni generazione della città nello stesso momento, la costringe a letto in ospedale. Quando i soldati dei paesi vicini arrivano a finire Flevance, danno fuoco all’ospedale, e lei muore lì dentro.',
+        en: 'She lives in the White Town, Flevance, where her father is a doctor, and is close to her big brother Law. She loves festivals. The amber lead poison, which strikes every generation of the town at once, leaves her bedridden in hospital. When the soldiers of the neighbouring countries come to finish Flevance, they set the hospital on fire, and she dies inside.',
       },
       status: [{ episode: 701, value: 'deceased' }],
       affiliation: [
@@ -3369,8 +3370,8 @@ export const dressrosa: OnePieceSaga = {
       chronicle: dressrosaChronicles['donquixote-homing'],
       role: { it: 'Ex Nobile Mondiale', en: 'Former World Noble' },
       log: {
-        it: 'È il padre di Do Flamingo, un Drago Celeste che non si è mai creduto più di un essere umano, e un giorno rinuncia al proprio rango e lascia Mary Geoise con la moglie e i due figli. Nel paese dove si stabiliscono la gente scopre che cosa erano, dà fuoco alla loro casa e li bracca per le strade, e Mary Geoise rifiuta di riprenderli. La moglie muore di malattia; anni dopo Do Flamingo racconta a Rufy e a Law di aver ucciso lui stesso suo padre.',
-        en: 'He is Doflamingo’s father, a Celestial Dragon who never believed himself more than a human being, and one day he gives up his rank and leaves Mary Geoise with his wife and two sons. In the country where they settle, people find out what the family was, burn their house and hunt them through the streets, and Mary Geoise refuses to take them back. His wife dies of illness; years later Doflamingo tells Luffy and Law that he killed his father himself.',
+        it: 'È il padre di Do Flamingo, un Drago Celeste che non si è mai creduto più di un essere umano, e un giorno rinuncia al proprio rango e lascia Mary Geoise con la moglie e i due figli. Nel paese dove si stabiliscono la gente scopre che cosa erano, dà fuoco alla loro casa e dà loro la caccia, e Mary Geoise rifiuta di riprenderli. La moglie muore di malattia; anni dopo Do Flamingo racconta a Rufy e a Law di aver ucciso lui stesso suo padre.',
+        en: 'He is Doflamingo’s father, a Celestial Dragon who never believed himself more than a human being, and one day he gives up his rank and leaves Mary Geoise with his wife and two sons. In the country where they settle, people find out what the family was, burn their house and hunt them, and Mary Geoise refuses to take them back. His wife dies of illness; years later Doflamingo tells Luffy and Law that he killed his father himself.',
       },
       status: [{ episode: 702, chapter: 763, value: 'deceased' }],
       affiliation: [
@@ -3400,8 +3401,8 @@ export const dressrosa: OnePieceSaga = {
         en: 'Pirate captain, former Marine officer',
       },
       log: {
-        it: 'Era un ufficiale della Marina e adesso è un pirata, e in qualche modo gli è capitato fra le mani il Frutto Ope Ope. Ha fissato uno scambio con la Marina per cinque miliardi di berry, e aspetta la consegna con la ciurma in una città fantasma su un’isola vicina al luogo dello scambio. Fra un bicchiere e l’altro qualcuno ricorda che un medico, con quel frutto, diventerebbe famoso in tutto il mondo, ma a lui e ai suoi interessano solo i soldi.',
-        en: 'He was a Marine officer and is now a pirate, and somehow the Op-Op Fruit has come into his hands. He has set up a trade with the Marines for five billion berries, and he waits for the handoff with his crew in a ghost town on an island near the meeting place. Between drinks one of them points out that a doctor who ate it would be famous all over the world, but he and his men care only for the money.',
+        it: 'Era un ufficiale della Marina e adesso è un pirata, e in qualche modo gli è capitato fra le mani il Frutto Ope Ope. Ha fissato uno scambio con la Marina per cinque miliardi di berry, e aspetta la consegna con la ciurma in una città fantasma su un’isola vicina al luogo dello scambio. Fra un bicchiere e l’altro ricorda che un medico, con quel frutto, diventerebbe famoso in tutto il mondo, ma lui ha intenzione di venderlo.',
+        en: 'He was a Marine officer and is now a pirate, and somehow the Op-Op Fruit has come into his hands. He has set up a trade with the Marines for five billion berries, and he waits for the handoff with his crew in a ghost town on an island near the meeting place. Between drinks he recalls that a doctor who ate it would be famous all over the world, but he means to sell it.',
       },
       status: [
         { episode: 704, chapter: 765, value: 'unknown' },
