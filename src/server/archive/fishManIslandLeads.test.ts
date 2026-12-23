@@ -362,6 +362,11 @@ describe('the Fish-Man Island dated steps', () => {
       [556, 636],
       [557, 636],
     ])
+    expect(
+      archive
+        .datedOf(recordIn(archive, 'surume'), 'affiliation')
+        .map(({ value }) => value.en.includes('slave')),
+    ).toStrictEqual([false, false, true])
     expect(gatesOf('surume', 'origin')).toStrictEqual([[557, 636]])
   })
 
