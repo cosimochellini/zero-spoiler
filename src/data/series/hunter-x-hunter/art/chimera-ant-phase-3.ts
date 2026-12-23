@@ -630,6 +630,22 @@ const FLUTTER_WATCHING: Stroke[] = [
   FLUTTER_SHADOW,
 ]
 
+/** Ikalgo's rifle under Flutter's folded wings, his tentacle's tip out. */
+const IKALGO_DISGUISED: Stroke[] = [
+  ...IKALGO_RIFLE,
+  ...moved(
+    [{ d: FLUTTER_FORE_WING }, { d: FLUTTER_HIND_WING }],
+    'translate(60 116) rotate(-37) scale(0.8 1.5) translate(-80 -137)',
+  ),
+  { d: 'M30 140 C18 144 12 158 20 164 C28 168 32 158 26 156', role: 'accent' },
+  ...IKALGO_FLEA,
+  ...IKALGO_GROUND,
+]
+
+/** One Satellite Dragonfly seen from above, its two pairs of wings spread. */
+const DRAGONFLY_OUT =
+  'M0 -9 V24 M0 -13 h0.01 M0 -5 C-9 -12 -24 -13 -25 -9 C-24 -5 -9 -3 0 -3 M0 -5 C9 -12 24 -13 25 -9 C24 -5 9 -3 0 -3 M0 -1 C-9 -1 -23 3 -22 7 C-19 9 -8 5 0 1 M0 -1 C9 -1 23 3 22 7 C19 9 8 5 0 1'
+
 /** The phase's drawings that change with the story. */
 export const chimeraAntPhase3Redrawn: Redrawings = {
   flutter: [
@@ -663,21 +679,25 @@ export const chimeraAntPhase3Redrawn: Redrawings = {
     // Flutter's folded wings over the same rifle, the tip of a tentacle
     // showing from under them in tint: Ikalgo moves inside Flutter's body
     // with Living Dead Dolls from the raid, chapter 263 and episode 111.
+    { episode: 111, chapter: 263, value: IKALGO_DISGUISED },
+    // The same, with two of Flutter's Satellite Dragonflies flying out: from
+    // inside his body Ikalgo searches the basement for Palm through them,
+    // chapter 273 and episode 115.
     {
-      episode: 111,
-      chapter: 263,
+      episode: 115,
+      chapter: 273,
       value: [
-        ...IKALGO_RIFLE,
-        ...moved(
-          [{ d: FLUTTER_FORE_WING }, { d: FLUTTER_HIND_WING }],
-          'translate(60 116) rotate(-37) scale(0.8 1.5) translate(-80 -137)',
-        ),
+        ...IKALGO_DISGUISED,
         {
-          d: 'M30 140 C18 144 12 158 20 164 C28 168 32 158 26 156',
-          role: 'accent',
+          d: DRAGONFLY_OUT,
+          role: 'ambient',
+          transform: 'translate(40 40) rotate(215) scale(1.35)',
         },
-        ...IKALGO_FLEA,
-        ...IKALGO_GROUND,
+        {
+          d: DRAGONFLY_OUT,
+          role: 'ambient',
+          transform: 'translate(136 130) rotate(225)',
+        },
       ],
     },
     // The rifle and its tentacle again: Bloster blows Flutter's body apart

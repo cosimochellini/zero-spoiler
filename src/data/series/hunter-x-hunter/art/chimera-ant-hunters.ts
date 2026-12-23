@@ -173,6 +173,12 @@ const MOREL_PINCE_NEZ: Stroke[] = [
   { d: 'M30 114 Q36 110 42 110 M106 104 Q110 102 114 102', role: 'soft' },
 ]
 
+/** The pipe with the sunglasses beside it, smaller: every stage of his. */
+const MOREL_TABLE: Stroke[] = [
+  ...MOREL_PIPE,
+  ...moved(MOREL_PINCE_NEZ, 'translate(6 34) scale(0.5)'),
+]
+
 /** A small smoke rabbit sitting up, facing right, its feet at 0 0. */
 const SMOKE_RABBIT =
   'M-9 0 Q-13 -10 -4 -13 Q2 -18 6 -14 Q9 -10 4 -8 Q3 -3 6 0 Z M1 -16 L-2 -27 Q0 -29 3 -17 M3 -16 L6 -26 Q8 -26 6 -15'
@@ -325,8 +331,7 @@ export const CHIMERA_ANT_HUNTERS_DRAWINGS = {
   // draws the pipe out of a portal for him, episode 86 / chapter 202. The
   // rabbits his smoke forms are his Nen, a later stage.
   'morel-mackernasey': [
-    ...MOREL_PIPE,
-    ...moved(MOREL_PINCE_NEZ, 'translate(6 34) scale(0.5)'),
+    ...MOREL_TABLE,
     {
       d: 'M130 106 Q122 96 130 86 Q138 76 128 66 Q120 58 126 50',
       role: 'ambient',
@@ -405,6 +410,24 @@ const KNOV_PORTAL_OPEN: Stroke[] = [
   ...KNOV_PORTAL,
 ]
 
+/**
+ * Morel's pipe and sunglasses inside the wall of smoke that rises from the
+ * bowl and closes round them: Smoky Jail. The smoke is ambient, the bowl's
+ * rim still the tint.
+ */
+const MOREL_JAIL: Stroke[] = [
+  ...MOREL_TABLE,
+  { d: 'M130 106 Q122 96 130 86 Q135 79 130 72', role: 'ambient' },
+  {
+    d: 'M11 146 A22.7 22.7 0 0 1 15.2 105.6 A21 21 0 0 1 27.1 70.2 A18 18 0 0 1 45.5 43.8 A14.9 14.9 0 0 1 68 29.8 A13.4 13.4 0 0 1 92 29.8 A14.9 14.9 0 0 1 114.5 43.8 A18 18 0 0 1 132.9 70.2 A21 21 0 0 1 144.8 105.6 A22.7 22.7 0 0 1 149 146',
+    role: 'ambient',
+  },
+  {
+    d: 'M34 70 A13 13 0 0 1 52 52 A17 17 0 0 1 80 45 A16 16 0 0 1 106 52',
+    role: 'ambient',
+  },
+]
+
 /** Their later stages, each with its true chapter pin. */
 export const chimeraAntHuntersRedrawn: Redrawings = {
   'palm-siberia': [
@@ -452,6 +475,24 @@ export const chimeraAntHuntersRedrawn: Redrawings = {
         shadow(80, 186, 50),
       ],
     },
+    // Out of the dress again, the orb on her forehead larger and open lines
+    // spreading round it: Wink Blue, she says she can watch Shaiapouf from
+    // anywhere since she saw him with her own eye, episode 128 / chapter
+    // 301. How her eyes work it is told later, so no eye is drawn. No face.
+    {
+      episode: 128,
+      chapter: 301,
+      value: [
+        ...moved(PALM_BALL, 'translate(80 54) scale(1.5)'),
+        ...PALM_ANT_HAIR,
+        ...PALM_FOREARM,
+        ...moved(PALM_FOREARM, MIRRORED),
+        {
+          d: 'M41.9 45.9 A39 39 0 0 1 74.6 15.4 M85.4 15.4 A39 39 0 0 1 118.1 45.9 M29 55.8 A51 51 0 0 1 60.9 6.7 M99.1 6.7 A51 51 0 0 1 131 55.8',
+          role: 'ambient',
+        },
+      ],
+    },
   ],
   'knov': [
     // The portal, in each medium from its own showing. Episode 86, the
@@ -470,6 +511,10 @@ export const chimeraAntHuntersRedrawn: Redrawings = {
     // plain smoke until then.
     { episode: 86, chapter: 202, source: 'episode', value: MOREL_RABBITS },
     { episode: 86, chapter: 202, source: 'chapter', value: MOREL_RABBITS },
+    // The same pipe, its smoke risen into a wall that closes round it: Smoky
+    // Jail, which stops Shaiapouf as he tries to fly out of the throne room,
+    // episode 113 / chapter 270.
+    { episode: 113, chapter: 270, value: MOREL_JAIL },
   ],
   'knuckle-bine': [
     // The same coat with A.P.R., Hakoware's small winged mascot, hovering
