@@ -1359,7 +1359,7 @@ export const season2Chronicles = {
     ),
     inBooks(
       [57, 341],
-      { it: 'Un re per i bruti', en: 'A king for the wildlings' },
+      { it: 'Fidanzamenti a Castello Nero', en: 'Betrothals at Castle Black' },
       {
         it: 'La regina Selyse e [[melisandre|Melisandre]] esortano [[jon-snow|Jon]] a lasciare al loro destino i bruti di Aspra Dimora. La regina veste [[gerrick-kingsblood|Gerrick Kingsblood]] con abiti appartenuti al marito, re [[stannis-baratheon|Stannis]], e sostiene che Gerrick sia il vero Re dei bruti, discendente in linea diretta da Raymun Barbarossa. Promette in sposa le tre figlie di Gerrick al Primo Cavaliere della regina, ser [[axell-florent|Axell Florent]], e a due degli uomini della regina. Decide anche che [[val|Val]] sposerà ser [[patrek-of-kings-mountain|Patrek]]. Jon le spiega che tra il popolo libero un uomo deve rapire la propria sposa.',
         en: 'Queen Selyse and [[melisandre|Melisandre]] urge [[jon-snow|Jon]] to leave the wildlings at Hardhome to their fate. The queen dresses [[gerrick-kingsblood|Gerrick Kingsblood]] in clothes that belonged to her husband, King [[stannis-baratheon|Stannis]], and holds that Gerrick is the true King of the Wildlings, of the unbroken line of Raymun Redbeard. She betroths Gerrick’s three daughters to her Hand, Ser [[axell-florent|Axell Florent]], and to two of her queen’s men. She also decides that [[val|Val]] shall marry Ser [[patrek-of-kings-mountain|Patrek]]. Jon tells her that among the free folk a man must steal his wife.',

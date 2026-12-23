@@ -737,7 +737,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 57,
     chapter: 341,
-    title: 'A king for the wildlings',
+    title: 'Betrothals at Castle Black',
   },
   {
     id: 'shireen-baratheon',
