@@ -2132,8 +2132,8 @@ export const season1Chronicles = {
       [55, 303],
       { it: 'L’uomo con le ossa', en: 'The man in the bones' },
       {
-        it: '[[melisandre|Melisandre]] vede Jon con le teste di tre esploratori infilzate sulle lance. Lo porta nelle sue stanze e scioglie l’incantesimo: l’uomo che a Castello Nero tutti credono il [[lord-of-bones|Lord delle Ossa]] è [[mance-rayder|Mance Rayder]], risparmiato dalle fiamme, e l’uomo bruciato nella gabbia era il Lord delle Ossa. Melisandre dice che Mance riporterà a Jon la sorella, ma Jon non si fida di lei.',
-        en: '[[melisandre|Melisandre]] sees Jon with the heads of three rangers, impaled on spears. She takes him to her chambers and lifts her glamour: the man Castle Black takes for the [[lord-of-bones|Lord of Bones]] is [[mance-rayder|Mance Rayder]], spared from the fire, and the man burned in the cage was the Lord of Bones. She says Mance will bring Jon his sister, but Jon does not trust her.',
+        it: '[[melisandre|Melisandre]] vede Jon con le teste di tre esploratori infilzate sulle lance. Lo porta nelle sue stanze e scioglie l’incantesimo: l’uomo che a Castello Nero tutti credono il [[lord-of-bones|Lord delle Ossa]] è [[mance-rayder|Mance Rayder]], risparmiato dalle fiamme, e l’uomo bruciato nella gabbia era il Lord delle Ossa. Melisandre dice che Mance riporterà a Jon la sorella, ma Jon non si fida di Melisandre.',
+        en: '[[melisandre|Melisandre]] sees Jon with the heads of three rangers, impaled on spears. She takes him to her chambers and lifts her glamour: the man Castle Black takes for the [[lord-of-bones|Lord of Bones]] is [[mance-rayder|Mance Rayder]], spared from the fire, and the man burned in the cage was the Lord of Bones. She says Mance will bring Jon his sister, but Jon does not trust Melisandre.',
       },
     ),
     inBooks(
