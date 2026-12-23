@@ -529,8 +529,8 @@ export const season5Chronicles = {
       [53, 344],
       { it: 'Silenzio sul patibolo', en: 'Silence on the gallows' },
       {
-        it: 'Olly viene portato al patibolo con [[alliser-thorne|Alliser Thorne]], [[othell-yarwyck|Othell Yarwyck]] e [[bowen-marsh|Bowen Marsh]], per essere impiccato per l’omicidio di [[jon-snow|Jon]], che è tornato in vita. Quando Jon chiede a ciascuno le ultime parole, Olly tace e fissa Jon con odio. Jon taglia la corda, e Olly viene impiccato con gli altri. Poi Jon resta a lungo a guardare il corpo di Olly.',
-        en: 'Olly is brought to the gallows with [[alliser-thorne|Alliser Thorne]], [[othell-yarwyck|Othell Yarwyck]] and [[bowen-marsh|Bowen Marsh]], to be hanged for the murder of [[jon-snow|Jon]], who has come back to life. When Jon asks each of them for last words, Olly says nothing and glares at Jon with hatred. Jon cuts the rope, and Olly is hanged with the others. Afterwards Jon looks for a long time at Olly’s body.',
+        it: 'Olly viene portato al patibolo con [[alliser-thorne|Alliser Thorne]], [[othell-yarwyck|Othell Yarwyck]] e [[bowen-marsh|Bowen Marsh]], per essere impiccato per l’omicidio di [[jon-snow|Jon]], che è tornato in vita. Quando Jon chiede a ciascuno le ultime parole, Olly tace e fissa Jon con odio. Jon taglia la corda, e Olly viene impiccato con gli altri. Poi Jon guarda il corpo di Olly.',
+        en: 'Olly is brought to the gallows with [[alliser-thorne|Alliser Thorne]], [[othell-yarwyck|Othell Yarwyck]] and [[bowen-marsh|Bowen Marsh]], to be hanged for the murder of [[jon-snow|Jon]], who has come back to life. When Jon asks each of them for last words, Olly says nothing and glares at Jon with hatred. Jon cuts the rope, and Olly is hanged with the others. Afterwards Jon looks at Olly’s body.',
       },
     ),
   ],

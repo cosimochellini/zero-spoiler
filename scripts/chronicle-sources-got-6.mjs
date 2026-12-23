@@ -423,7 +423,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
   'jon-snow': {
     '52:344': {
       source: EPISODE_52,
-      note: 'Show: the Castle Black synopsis (GOT602): Tormund’s pyres, Davos persuading Melisandre, the washing, the burnt hair, the incantations, the room emptying, Ghost waking and Jon gasping. No book chapter adapts the resurrection, so 344 orders it, as Jon’s show status of 52 / 344 does.',
+      note: 'Show: the Castle Black synopsis (GOT602): Tormund’s pyres, Davos persuading Melisandre, the washing, the burnt hair, the incantations, the room emptying (Tormund, Melisandre, Edd, then Davos), Ghost waking and Jon gasping. No book chapter adapts the resurrection, so 344 orders it, as Jon’s show status of 52 / 344 does.',
     },
     '53:344': {
       source: EPISODE_53,
@@ -472,6 +472,10 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     '54:300': {
       source: WALL6_300,
       note: 'Books: Jon VI (site 300), cached synopsis: Alliser sent ranging and his warning about men the Others kill; Jon sparring with three men and then with the Lord of Bones, who bests him; the letter of Arya’s marriage to Ramsay; no sisters, only brothers; Melisandre’s vision of his sister on a dying horse and of three rangers dying; take her hand. No season-6 episode lists Jon VI, so the step rule 51 + ⌊10 × (300 − 272) ÷ 73⌋ = 54 orders it.',
+    },
+    '55:303': {
+      source: WALL6_303,
+      note: 'Books: Melisandre I (site 303), cached synopsis: the three rangers’ heads; Jon in Melisandre’s chambers; the glamour lifted (A Wiki of Ice and Fire’s Lord of Bones page, cached, citing Chapter 31: Mance and Rattleshirt glamoured as each other, the Lord of Bones the man burned); Mance to bring back his sister; Jon’s distrust. No season-6 episode lists Melisandre I, so the step rule 51 + ⌊10 × (303 − 272) ÷ 73⌋ = 55 orders it.',
     },
     '55:chapter': {
       source: WALL6_307,
@@ -531,13 +535,17 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
       source: WALL6_275,
       note: 'Books: Jon I (site 275), cached synopsis: Melisandre following Jon out of the meeting with Stannis; her friendship not to be refused, Jon seen in her visions; the warning of foes behind his back and daggers in the dark beneath the Wall; Jon aware of enemies in the Watch; you know nothing. No season-6 episode lists Jon I, so the step rule 51 + ⌊10 × (275 − 272) ÷ 73⌋ = 51 orders it.',
     },
+    '52:282': {
+      source: WALL6_282,
+      note: 'Books: Jon III (site 282), cached synopsis: the burning in the cage of wood from the haunted forest despite Jon’s pleas; the Horn of Joramun burned; Stannis proclaimed the wildlings’ true king, Azor Ahai reborn; the shining sword and the captives kneeling. Told from the witnesses’ side, as Jon’s 282 story is. No season-6 episode lists Jon III, so the step rule 51 + ⌊10 × (282 − 272) ÷ 73⌋ = 52 orders it.',
+    },
     '54:300': {
       source: WALL6_300,
       note: 'Books: Jon VI (site 300), cached synopsis: Jon mistaking Melisandre for Ygritte; matters of the heart; the vision of his sister fleeing the marriage on a dying horse; three rangers to die and come back eyeless; take her hand and she will save his sister. No season-6 episode lists Jon VI, so the step rule 51 + ⌊10 × (300 − 272) ÷ 73⌋ = 54 orders it.',
     },
     '55:303': {
       source: WALL6_303,
-      note: 'Books: Melisandre I (site 303), cached synopsis: the eyeless faces in the fire and the lost girl on the horse; Devan kept back to spare Davos a son; the man in the bones sent for and asked to fetch the girl, guessing west of Long Lake; the three rangers’ heads; the glamour lifted before Jon (A Wiki of Ice and Fire’s Lord of Bones page, cached: Mance and Rattleshirt glamoured as each other, the Lord of Bones the man burned). No season-6 episode lists Melisandre I, so the step rule 51 + ⌊10 × (303 − 272) ÷ 73⌋ = 55 orders it.',
+      note: 'Books: Melisandre I (site 303), cached synopsis: the eyeless faces (with towers by the sea, skulls and winged beasts) in the fire and the lost girl on the horse; Devan kept back to spare Davos a son; the man in the bones sent for and asked to fetch the girl, guessing west of Long Lake; the three rangers’ heads; the glamour lifted before Jon (A Wiki of Ice and Fire’s Lord of Bones page, cached: Mance and Rattleshirt glamoured as each other, the Lord of Bones the man burned). No season-6 episode lists Melisandre I, so the step rule 51 + ⌊10 × (303 − 272) ÷ 73⌋ = 55 orders it.',
     },
     '57:321': {
       source: WALL6_321,
@@ -569,6 +577,10 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
   },
   'val': {
+    '52:282': {
+      source: WALL6_282,
+      note: 'Books: Jon III (site 282), cached synopsis: A Wiki of Ice and Fire’s Val page (cached), citing Chapter 10: the escape attempt and the man-at-arms nearly killed with his own dagger; the circlet of dark bronze at the burning and the prayers she does not join; Jon’s archers (Jon III synopsis). No season-6 episode lists Jon III, so the step rule 51 + ⌊10 × (282 − 272) ÷ 73⌋ = 52 orders it.',
+    },
     '56:311': {
       source: WALL6_311,
       note: 'Books: Jon VIII (site 311), cached synopsis: Val sent to Tormund with peace terms, on a half-blind garron (A Wiki of Ice and Fire’s Val page, cached); Jarl killed by the Wall; the milk name Monster; the warning about Melisandre; her return at the full moon. The pair is Val’s role and status step of 56 / 311 (#1947). No season-6 episode lists Jon VIII, so the step rule 51 + ⌊10 × (311 − 272) ÷ 73⌋ = 56 orders it.',
@@ -583,7 +595,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
   },
   'tormund': {
-    '52:341': {
+    '52:episode': {
       source: EPISODE_52,
       note: 'Show: the Wall synopsis (GOT602) and the Game of Thrones Wiki’s Tormund page: Edd’s return with Tormund, the brother cut down, the giant and the archer, the surrender, Olly disarmed, Jon’s wounds and the pyres, the first to leave the rite. The episode page lists Jon XIII (341) for the giant smashing a man, which orders it. The giant stays unnamed: Wun Wun’s show side is pending (#1947).',
     },
@@ -595,13 +607,13 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
       source: EPISODE_54,
       note: 'Show: the Wall synopsis (GOT604) and the Game of Thrones Wiki’s Tormund page: Sansa’s arrival and Tormund’s stare at Brienne, the supper, Ramsay’s letter and its threat to the wildlings, five thousand against two thousand able fighters. The episode page lists Jon XIII (341) for the letter, which orders it.',
     },
-    '57:episode': {
+    '57:341': {
       source: EPISODE_57,
       note: 'Show: the North synopsis (GOT607) and the Game of Thrones Wiki’s Tormund page: the elders and the original agreement, the Boltons and the Gift, Jon who died for them, cowards, the giant’s pledge, Tormund’s assurance. The episode page lists Jon XIII (341) for Jon asking for volunteers, which orders it.',
     },
     '59:344': {
       source: EPISODE_59,
-      note: 'Show: the North synopsis (GOT609) and the Game of Thrones Wiki’s Tormund page: the warning about the cavalry, the talk with Davos about Mance and Stannis, Jon saved from a Bolton soldier, the shield wall, the Smalljon killed, the chase into Winterfell. No book chapter adapts it, so 344 orders it.',
+      note: 'Show: the North synopsis (GOT609) and the Game of Thrones Wiki’s Tormund page: the warning about the cavalry, the talk with Davos about Mance and Stannis, Jon saved from a Bolton soldier, the shield wall, the Smalljon bitten on the neck and stabbed, the chase into Winterfell. No book chapter adapts it, so 344 orders it.',
     },
     '60:344': {
       source: EPISODE_60,
@@ -609,15 +621,15 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '58:325': {
       source: WALL6_325,
-      note: 'Books: Jon XI (site 325), cached synopsis: the terms: four thousand, giants and mammoths (the mammoths by Eastwatch), a hundred boys, the valuables, the abandoned castles; Selyse, Torghen Flint and Brandon Norrey told. The pair is Tormund’s books role step of 58 / 325 (#1984). No season-6 episode lists Jon XI, so the step rule 51 + ⌊10 × (325 − 272) ÷ 73⌋ = 58 orders it.',
+      note: 'Books: Jon XI (site 325), cached synopsis: the terms: four thousand, giants and mammoths (the mammoths by Eastwatch), a hundred boys, the valuables, the abandoned castles; Tormund’s gold wristbands given first and not kept (A Wiki of Ice and Fire’s Tormund page, cached, citing Chapter 53). The pair is Tormund’s books role step of 58 / 325 (#1984). No season-6 episode lists Jon XI, so the step rule 51 + ⌊10 × (325 − 272) ÷ 73⌋ = 58 orders it.',
     },
     '58:330': {
       source: WALL6_330,
-      note: 'Books: Jon XII (site 330), cached synopsis: the passage of more than three thousand; Tormund’s gold bands given first and kept from no one (A Wiki of Ice and Fire’s Tormund page, cached, whose citation does not say which of Jon XI or Jon XII tells it; 330 is the later of the two); his son as a hostage, in Jon’s service; the false horn; the warg and his boar, Ghost on edge. No season-6 episode lists Jon XII, so the step rule 51 + ⌊10 × (330 − 272) ÷ 73⌋ = 58 orders it.',
+      note: 'Books: Jon XII (site 330), cached synopsis: the passage of more than three thousand, the hostages and the valuables; his son as a hostage, in Jon’s service; the false horn; the warg and his boar, Ghost on edge. No season-6 episode lists Jon XII, so the step rule 51 + ⌊10 × (330 − 272) ÷ 73⌋ = 58 orders it.',
     },
-    '57:chapter': {
+    '52:chapter': {
       source: WALL6_341,
-      note: 'Books: Jon XIII (site 341), cached synopsis: the rescue planned with Jon; Ramsay’s letter; Tormund to lead the ranging to Hardhome; Jon to Winterfell; the roar of support (A Wiki of Ice and Fire’s Tormund page, cached). Home (52), Book of the Stranger (54) and The Broken Man (57) list Jon XIII; The Broken Man is the first of them at which every record the story links is open, so it orders it.',
+      note: 'Books: Jon XIII (site 341), cached synopsis: the rescue planned with Jon; Ramsay’s letter; Tormund to lead the ranging to Hardhome; Jon to Winterfell; the roar of support (A Wiki of Ice and Fire’s Tormund page, cached). Home (52), Book of the Stranger (54) and The Broken Man (57) list Jon XIII; Home is the first of them, and every record the story links is open there, so it orders it.',
     },
   },
   'cotter-pyke': {
@@ -634,6 +646,10 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     '51:344': {
       source: EPISODE_51,
       note: 'Show: the Wall synopsis (GOT601): Thorne, Yarwyck and Marsh holding a meeting and explaining their reasons, most brothers siding with the mutineers, the loyalists in the room with Davos. No book chapter adapts it, so 344 orders it.',
+    },
+    '52:341': {
+      source: EPISODE_52,
+      note: 'Show: the Wall synopsis (GOT602): the attempt to break in on Davos and the loyalists, Edd’s return with Tormund and the wildlings, the surrender, the mutineers arrested and led to the ice cells. The episode page lists Jon XIII (341) for the giant smashing a man at the gate, which orders it, as Bowen’s show captured step of 52 / 341 does.',
     },
     '53:344': {
       source: EPISODE_53,
@@ -657,6 +673,10 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
       source: EPISODE_51,
       note: 'Show: the Wall synopsis (GOT601) and the Game of Thrones Wiki’s Alliser Thorne page: the meeting of Thorne, Yarwyck and Marsh, the reasons (the wildlings), most brothers won over, the loyalists barred in with Davos. No book chapter adapts it, so 344 orders it.',
     },
+    '52:episode': {
+      source: EPISODE_52,
+      note: 'Show: the Wall synopsis (GOT602): the attempt to break in on Davos and the loyalists, Edd’s return with Tormund and the wildlings, the surrender, the mutineers arrested and led to the ice cells. The episode page lists Jon XIII (341) for the giant smashing a man at the gate, which orders it, as Othell’s show captured step of 52 / 341 does.',
+    },
     '53:344': {
       source: EPISODE_53,
       note: 'Show: the Wall synopsis (GOT603): Yarwyck’s plea that his mother in White Harbor be told he died honourably fighting the wildlings, the rope cut. No book chapter adapts it, so 344 orders it, as Othell’s show death of 53 / 344 does.',
@@ -665,9 +685,9 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
       source: WALL6_311,
       note: 'Books: Jon VIII (site 311), cached synopsis: Othell with Bowen and Cellador: the complaints, the corpses in the cells and Jon’s argument that the Watch knows next to nothing of the wights; the indifference to Hardhome. No season-6 episode lists Jon VIII, so the step rule 51 + ⌊10 × (311 − 272) ÷ 73⌋ = 56 orders it.',
     },
-    '57:341': {
+    '52:chapter': {
       source: WALL6_341,
-      note: 'Books: Jon XIII (site 341), cached synopsis: the call for riders after Ramsay’s letter; the roar; Yarwyck and Bowen Marsh leaving with their men; Jon content, no brother made to break his vows. Home (52), Book of the Stranger (54) and The Broken Man (57) list Jon XIII; The Broken Man is the first of them at which every record the story links is open, so it orders it.',
+      note: 'Books: Jon XIII (site 341), cached synopsis: the call for riders after Ramsay’s letter; the roar; Yarwyck and Bowen Marsh leaving with their men; Jon content, no brother made to break his vows. Home (52), Book of the Stranger (54) and The Broken Man (57) list Jon XIII; Home is the first of them, and every record the story links is open there, so it orders it.',
     },
   },
   'alliser-thorne': {
@@ -705,17 +725,17 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
       source: EPISODE_54,
       note: 'Show: the Wall synopsis (GOT604) and the Game of Thrones Wiki’s Eddison Tollett page: Edd’s reproach, the vows for life and Hardhome, a life already given, the horn and Sansa’s arrival, the apology for the food, Ramsay’s letter. The episode page lists Jon XIII (341) for the letter, which orders it.',
     },
-    '55:344': {
+    '55:episode': {
       source: SHOW_EDD,
-      note: 'Show: the Game of Thrones Wiki’s Eddison Tollett page, citing The Door (GOT605): Edd silent at the war council, the farewell hug and Jon’s joke about the Wall, the brother calling him Lord Commander, the gate closed. No book chapter adapts the farewell, so 344 orders it, as Edd’s show role of 55 / 344 does.',
+      note: 'Show: the Game of Thrones Wiki’s Eddison Tollett page, citing The Door (GOT605): Edd silent at the war council, the farewell hug and Jon’s joke about the Wall, the brother calling him Lord Commander, the gate closed. The episode page lists Jon VII (307) for the war council Edd sits at, which orders it, as Edd’s show role of 55 / 307 does.',
     },
     '51:279': {
       source: WALL6_279,
       note: 'Books: Jon II (site 279), cached synopsis: Janos escorted by Kegs and Dolorous Edd; Greyguard refused with a curse; the second refusal; Iron Emmett and Edd told to hang him; the block and the beheading. No season-6 episode lists Jon II, so the step rule 51 + ⌊10 × (279 − 272) ÷ 73⌋ = 51 orders it.',
     },
-    '55:307': {
+    '55:chapter': {
       source: WALL6_307,
-      note: 'Books: Jon VII (site 307), cached synopsis: the nineteen women and girls in Hardin’s Tower and the three brothers in the ice cells; Deep Lake, Sable Hall and Long Barrow to be garrisoned with wildlings; Long Barrow almost wholly women, under Iron Emmett and Dolorous Edd. The posting is Jon’s plan in the chapter; no step files it (owner check, #1947). The Door (55) lists Jon VII and orders it.',
+      note: 'Books: Jon VII (site 307), cached synopsis: the nineteen women and girls lodged in Hardin’s Tower to avoid trouble, one incident already and three men in the ice cells; Deep Lake, Sable Hall and Long Barrow to be garrisoned with wildlings; Long Barrow almost wholly women, under Iron Emmett and Dolorous Edd. The posting is Jon’s plan in the chapter; no step files it (owner check, #1947). The Door (55) lists Jon VII and orders it.',
     },
   },
   'janos-slynt': {
@@ -738,6 +758,10 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     '55:303': {
       source: WALL6_303,
       note: 'Books: Melisandre I (site 303), cached synopsis: the man in the bones revealed as Mance; the ruby and the glamour (A Wiki of Ice and Fire’s Lord of Bones page, cached); the girl on the dying horse and west of Long Lake; the reveal before Jon; Mance to bring back his sister. The pair is Mance’s books role step of 55 / 303 (#1984) and his alive status ordered at 41. No season-6 episode lists Melisandre I, so the step rule 51 + ⌊10 × (303 − 272) ÷ 73⌋ = 55 orders it.',
+    },
+    '55:307': {
+      source: WALL6_307,
+      note: 'Books: Jon VII (site 307), cached synopsis: Mance gone south with six spearwives for the girl Jon believes is Arya, at Melisandre’s request, as Jon recalls; the glamour known to Jon and Melisandre since Melisandre I (303); Jon’s doubt about the girl. The pair is Mance’s books role step of 55 / 307 (#1984). The Door (55) lists Jon VII and orders it.',
     },
   },
   'lord-of-bones': {
@@ -773,7 +797,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
   'leathers': {
     '56:311': {
       source: LEATHERS_AWOIAF,
-      note: 'Books: A Wiki of Ice and Fire’s Leathers page (cached), citing Jon VII (307), Jon VIII (311) and Jon IX (316): Mance’s host, the sixty-three from Mole’s Town, the first with Jax, the vows at the grove, the Old Tongue, the master-at-arms over Bowen’s objection, the translating. The story sits at Leathers’s gate, 56 / 311: his chronicle opens there. No season-6 episode lists Jon VIII, so the step rule 51 + ⌊10 × (311 − 272) ÷ 73⌋ = 56 orders it.',
+      note: 'Books: A Wiki of Ice and Fire’s Leathers page (cached), citing Jon VII (307) and Jon VIII (311): the sixty-three from Mole’s Town, the first with Jax, the vows at the grove, the Old Tongue, the master-at-arms over Bowen’s objection; Jon’s talks with the giant with Leathers’s help (Wun Weg Wun Dar Wun page, citing Chapter 39). Mance’s host (Chapter 53) and the translating (Chapter 44) are left out: the page cites them past 311 The story sits at Leathers’s gate, 56 / 311: his chronicle opens there. No season-6 episode lists Jon VIII, so the step rule 51 + ⌊10 × (311 − 272) ÷ 73⌋ = 56 orders it.',
     },
   },
   'alys-karstark': {
@@ -791,11 +815,11 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
   'patrek-of-kings-mountain': {
     '57:321': {
       source: PATREK_AWOIAF,
-      note: 'Books: A Wiki of Ice and Fire’s Patrek of King’s Mountain page (cached), citing Jon IX (316) and Jon X (321): his lost lands, the escort to Castle Black, the sword drawn on Wun Wun, his anger at the wedding and his own claim to Alys, his hostility to Satin, his liking for Val. The story sits at Patrek’s gate, 57 / 321. No season-6 episode lists Jon X, so the step rule 51 + ⌊10 × (321 − 272) ÷ 73⌋ = 57 orders it.',
+      note: 'Books: A Wiki of Ice and Fire’s Patrek of King’s Mountain page (cached), citing Jon IX (316) and Jon X (321): his lost lands, the escort to Castle Black, the sword drawn on Wun Wun, his anger at the wedding and his own claim to Alys, his hostility to Satin. His liking for Val, which the page cites to Chapters 49 and 53, is left to the 341 story: Val is away from 311 to 325. The story sits at Patrek’s gate, 57 / 321. No season-6 episode lists Jon X, so the step rule 51 + ⌊10 × (321 − 272) ÷ 73⌋ = 57 orders it.',
     },
     '57:341': {
       source: WALL6_341,
-      note: 'Books: Jon XIII (site 341), cached synopsis: Selyse’s plan to marry Patrek to Val; Jon on stealing a wife; Patrek’s death at Hardin’s Tower by Wun Wun, the sword arm and the wall (A Wiki of Ice and Fire’s Patrek of King’s Mountain page, cached). The pair is Patrek’s books death step of 57 / 341 (#1947). Home (52), Book of the Stranger (54) and The Broken Man (57) list Jon XIII; The Broken Man is the first of them at which every record the story links is open, so it orders it.',
+      note: 'Books: Jon XIII (site 341), cached synopsis: Selyse’s plan to marry Patrek to Val; Patrek smitten with her (A Wiki of Ice and Fire’s Patrek of King’s Mountain page, citing Chapters 49 and 53, the later of them before the story); Jon on stealing a wife; Patrek’s death at Hardin’s Tower by Wun Wun, the sword arm and the wall (A Wiki of Ice and Fire’s Patrek of King’s Mountain page, cached). The pair is Patrek’s books death step of 57 / 341 (#1947). Home (52), Book of the Stranger (54) and The Broken Man (57) list Jon XIII; The Broken Man is the first of them at which every record the story links is open, so it orders it.',
     },
   },
   'gerrick-kingsblood': {
@@ -807,11 +831,11 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
   'davos-seaworth': {
     '51:344': {
       source: EPISODE_51,
-      note: 'Show: the Wall synopsis (GOT601): Ghost’s howling, Davos finding the body with Edd, Ghost brought in, the wildlings who owe Jon, Edd sent for help, Melisandre’s vision of Winterfell, Thorne’s offer through the door and the mutton. No book chapter adapts it, so 344 orders it.',
+      note: 'Show: the Wall synopsis (GOT601): Ghost’s howling, Davos finding the body with Edd, Ghost brought in, Melisandre’s vision of Winterfell, then the wildlings who owe Jon and Edd sent for help, Thorne’s offer through the door and the mutton. No book chapter adapts it, so 344 orders it.',
     },
-    '52:344': {
+    '52:341': {
       source: EPISODE_52,
-      note: 'Show: the Wall synopsis (GOT602): the ultimatum refused with Longclaw drawn, the battering, Edd’s return with Tormund, the surrender, Davos with Melisandre and her lost faith, the plea to try, the room left last by Davos. No book chapter adapts the scene, so 344 orders it.',
+      note: 'Show: the Wall synopsis (GOT602): the ultimatum refused with Longclaw drawn, the battering, Edd’s return with Tormund, the surrender, Davos with Melisandre and her lost faith, the plea to try, the room left last by Davos. The episode page lists Jon XIII (341) for the giant smashing a man at the gate, which orders it.',
     },
     '53:344': {
       source: EPISODE_53,
@@ -820,6 +844,10 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     '54:344': {
       source: EPISODE_54,
       note: 'Show: the Wall synopsis (GOT604): Davos asking whether Melisandre stays, her answer about Jon as the Prince That Was Promised, Stannis defeated, silence about Shireen, Brienne’s recognition, her grudge for Renly and her execution of Stannis over the blood magic. No book chapter adapts the scene, so 344 orders it.',
+    },
+    '55:307': {
+      source: EPISODE_55,
+      note: 'Show: the Wall synopsis (GOT605) and the Game of Thrones Wiki’s Davos Seaworth page: Davos at the war council and who attends, the Karstarks and Umbers for Ramsay, the smaller houses, the departure with Jon and Sansa to raise the North. The episode page lists Jon VII (307) for the northern houses, which orders it, as Davos’s show role of 55 / 307 does.',
     },
     '57:344': {
       source: EPISODE_57,
@@ -849,9 +877,9 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
       source: SHOW_GHOST,
       note: 'Show: the Game of Thrones Wiki’s Ghost page, citing The Red Woman (GOT601), and the episode’s Wall synopsis: the howling that draws Davos and Edd, Ghost freed, the snarl at Thorne and his wish to release Ghost beyond the Wall, the mourning, the growl at the terms. No book chapter adapts it, so 344 orders it.',
     },
-    '52:344': {
+    '52:341': {
       source: SHOW_GHOST,
-      note: 'Show: the Game of Thrones Wiki’s Ghost page, citing Home (GOT602), and the episode’s Wall synopsis: Ghost with the loyalists, the wildlings’ arrival, Ghost asleep under the table during the rite, roused, the first to see Jon wake. No book chapter adapts it, so 344 orders it.',
+      note: 'Show: the Game of Thrones Wiki’s Ghost page, citing Home (GOT602), and the episode’s Wall synopsis: Ghost with the loyalists, the wildlings’ arrival, Ghost asleep under the table during the rite, roused, the first to see Jon wake. The episode page lists Jon XIII (341) for the giant smashing a man at the gate, which orders the episode’s Castle Black stories.',
     },
   },
 }

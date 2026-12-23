@@ -139,8 +139,8 @@ export const season6: ThronesSaga = {
         en: 'Master-at-arms of Castle Black',
       },
       log: {
-        it: 'Ha combattuto per Mance Rayder sotto la Barriera, ed è uno dei bruti che Jon Snow porta da Città della Talpa a Castello Nero. Presta giuramento nel boschetto di alberi-diga a nord della Barriera, dove calma in Antica Lingua un gruppo di bruti che ha con sé un gigante. Jon nomina Leathers maestro d’armi di Castello Nero, nonostante le proteste di Bowen Marsh.',
-        en: 'He fought for Mance Rayder beneath the Wall, and is one of the wildlings Jon Snow brings from Mole’s Town to Castle Black. He swears his vows in the weirwood grove north of the Wall, where he calms a band of wildlings with a giant among them in the Old Tongue. Jon makes Leathers master-at-arms of Castle Black, over Bowen Marsh’s objection.',
+        it: 'È uno dei bruti che Jon Snow porta da Città della Talpa a Castello Nero. Presta giuramento nel boschetto di alberi-diga a nord della Barriera, dove calma in Antica Lingua un gruppo di bruti che ha con sé un gigante. Jon nomina Leathers maestro d’armi di Castello Nero, nonostante le proteste di Bowen Marsh.',
+        en: 'He is one of the wildlings Jon Snow brings from Mole’s Town to Castle Black. He swears his vows in the weirwood grove north of the Wall, where he calms a band of wildlings with a giant among them in the Old Tongue. Jon makes Leathers master-at-arms of Castle Black, over Bowen Marsh’s objection.',
       },
       status: [
         { episode: 56, chapter: 311, source: 'chapter', value: 'alive' },

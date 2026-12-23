@@ -884,6 +884,14 @@ export const season2Chronicles = {
       },
     ),
     inBooks(
+      [52, 282],
+      { it: 'Il vero re', en: 'The true king' },
+      {
+        it: 'A Castello Nero Melisandre brucia [[mance-rayder|Mance Rayder]] in una gabbia di legno della Foresta Stregata, nonostante il Lord Comandante [[jon-snow|Jon Snow]] abbia supplicato di risparmiarlo. Brucia anche il Corno di Joramun. Poi proclama [[stannis-baratheon|Stannis]] vero re dei bruti, Azor Ahai rinato. Stannis leva una spada splendente, e gran parte dei bruti prigionieri attraversa il cancello e si inginocchia davanti al re.',
+        en: 'At Castle Black, Melisandre burns [[mance-rayder|Mance Rayder]] in a cage of wood from the haunted forest, despite the pleas of Lord Commander [[jon-snow|Jon Snow]] to spare him. She burns the Horn of Joramun too. Then she proclaims [[stannis-baratheon|Stannis]] the wildlings’ true king, Azor Ahai reborn. Stannis raises a shining sword, and most of the captive wildlings pass through the gate and kneel to him.',
+      },
+    ),
+    inBooks(
       [54, 300],
       {
         it: 'Una sorella su un cavallo morente',
@@ -898,8 +906,8 @@ export const season2Chronicles = {
       [55, 303],
       { it: 'L’incantesimo sciolto', en: 'Lifting the glamour' },
       {
-        it: 'Nelle sue stanze Melisandre cerca [[stannis-baratheon|Stannis]] nel fuoco e vede soltanto volti senza occhi che piangono sangue; la ragazza sul cavallo morente non riesce più a trovarla. Tiene con sé Devan, il figlio di [[davos-seaworth|Davos]], per risparmiare a Davos la perdita di un altro figlio. Manda a chiamare l’uomo che a Castello Nero tutti credono il [[lord-of-bones|Lord delle Ossa]], e gli chiede di andare a prendere la ragazza; l’uomo pensa che sia a ovest del Lago Lungo. Quando gli esploratori tornano come tre teste infilzate sulle lance, Melisandre porta [[jon-snow|Jon]] nelle sue stanze e scioglie l’incantesimo: l’uomo con le ossa è [[mance-rayder|Mance Rayder]], risparmiato dalle fiamme, e al suo posto è bruciato il Lord delle Ossa.',
-        en: 'In her chambers Melisandre searches the fire for [[stannis-baratheon|Stannis]] and sees only eyeless faces weeping blood, and she cannot find the girl on the dying horse again. She keeps [[davos-seaworth|Davos]]’s son Devan by her side, to spare Davos the loss of another son. She sends for the man Castle Black takes for the [[lord-of-bones|Lord of Bones]], and asks him to fetch the girl; he guesses she is west of the Long Lake. When the rangers come back as three heads on spears, she brings [[jon-snow|Jon]] to her chambers and lifts the glamour: the man in the bones is [[mance-rayder|Mance Rayder]], spared from the fire, and the Lord of Bones burned in his place.',
+        it: 'Nelle sue stanze Melisandre cerca [[stannis-baratheon|Stannis]] nel fuoco e vede volti senza occhi che piangono sangue; la ragazza sul cavallo morente non riesce più a trovarla. Tiene con sé Devan, il figlio di [[davos-seaworth|Davos]], per risparmiare a Davos la perdita di un altro figlio. Manda a chiamare l’uomo che a Castello Nero tutti credono il [[lord-of-bones|Lord delle Ossa]], e gli chiede di andare a prendere la ragazza; l’uomo pensa che sia a ovest del Lago Lungo. Quando gli esploratori tornano come tre teste infilzate sulle lance, Melisandre porta [[jon-snow|Jon]] nelle sue stanze e scioglie l’incantesimo: l’uomo con le ossa è [[mance-rayder|Mance Rayder]], risparmiato dalle fiamme, e al suo posto è bruciato il Lord delle Ossa.',
+        en: 'In her chambers Melisandre searches the fire for [[stannis-baratheon|Stannis]] and sees eyeless faces weeping blood, and she cannot find the girl on the dying horse again. She keeps [[davos-seaworth|Davos]]’s son Devan by her side, to spare Davos the loss of another son. She sends for the man Castle Black takes for the [[lord-of-bones|Lord of Bones]], and asks him to fetch the girl; he guesses she is west of the Long Lake. When the rangers come back as three heads on spears, she brings [[jon-snow|Jon]] to her chambers and lifts the glamour: the man in the bones is [[mance-rayder|Mance Rayder]], spared from the fire, and the Lord of Bones burned in his place.',
       },
     ),
     inBooks(
@@ -1121,16 +1129,16 @@ export const season2Chronicles = {
       [51, 344],
       { it: 'Montone per il viaggio', en: 'Mutton for the road' },
       {
-        it: 'Richiamato dagli ululati di [[ghost-direwolf|Spettro]], Davos trova il corpo di [[jon-snow|Jon]] nella neve di Castello Nero e, con [[eddison-tollett|Edd]] e pochi confratelli leali, lo porta al riparo. Davos fa liberare Spettro da Edd e ricorda ai confratelli che i bruti devono la vita a Jon; Edd esce di nascosto a chiamarli. [[melisandre|Melisandre]] dice di aver visto Jon nelle fiamme, a combattere a Grande Inverno. Attraverso la porta sbarrata, [[alliser-thorne|Alliser Thorne]] offre a Davos un cavallo e un passaggio sicuro verso sud se si arrenderanno entro il tramonto, e Davos chiede, beffardo, del montone per il viaggio.',
-        en: 'Drawn by [[ghost-direwolf|Ghost]]’s howling, Davos finds [[jon-snow|Jon]]’s body in the snow at Castle Black, and with [[eddison-tollett|Edd]] and a few loyal brothers carries it inside. Davos has Edd bring Ghost in, and reminds the brothers that the wildlings owe Jon their lives; Edd slips out to fetch them. [[melisandre|Melisandre]] says she saw Jon in the flames, fighting at Winterfell. Through the barred door, [[alliser-thorne|Alliser Thorne]] offers Davos a horse and safe passage south if they surrender by sundown, and Davos mockingly asks for mutton for the road.',
+        it: 'Richiamato dagli ululati di [[ghost-direwolf|Spettro]], Davos trova il corpo di [[jon-snow|Jon]] nella neve di Castello Nero e, con [[eddison-tollett|Edd]] e pochi confratelli leali, lo porta al riparo. Davos fa liberare Spettro da Edd, e [[melisandre|Melisandre]] dice di aver visto Jon nelle fiamme, a combattere a Grande Inverno. Poi Davos ricorda ai confratelli che i bruti devono la vita a Jon, ed Edd esce di nascosto a chiamarli. Attraverso la porta sbarrata, [[alliser-thorne|Alliser Thorne]] offre a Davos un cavallo e un passaggio sicuro verso sud se si arrenderanno entro il tramonto, e Davos chiede, beffardo, del montone per il viaggio.',
+        en: 'Drawn by [[ghost-direwolf|Ghost]]’s howling, Davos finds [[jon-snow|Jon]]’s body in the snow at Castle Black, and with [[eddison-tollett|Edd]] and a few loyal brothers carries it inside. Davos has Edd bring Ghost in, and [[melisandre|Melisandre]] says she saw Jon in the flames, fighting at Winterfell. Davos then reminds the brothers that the wildlings owe Jon their lives, and Edd slips out to fetch them. Through the barred door, [[alliser-thorne|Alliser Thorne]] offers Davos a horse and safe passage south if they surrender by sundown, and Davos mockingly asks for mutton for the road.',
       },
     ),
     onScreen(
-      [52, 344],
+      [52, 341],
       { it: 'Chiederle di provare', en: 'Ask her to try' },
       {
-        it: 'Al calar della notte gli uomini di [[alliser-thorne|Alliser Thorne]] cominciano a sfondare la porta, e Davos li aspetta con la spada di [[jon-snow|Jon]], Lungo Artiglio. Poi [[eddison-tollett|Edd]] torna con [[tormund|Tormund]] e i bruti, e gli ammutinati si arrendono. Davos va da [[melisandre|Melisandre]], che ha perso la fede dopo la caduta di [[stannis-baratheon|Stannis]]. Melisandre ammette di aver visto riportare in vita dei morti, ma dice di non poterlo fare. Davos le chiede solo di provarci, e lei accetta. Quando il rito sembra fallire, Davos è l’ultimo a lasciare il corpo di Jon.',
-        en: 'At nightfall [[alliser-thorne|Alliser Thorne]]’s men begin to batter the door, and Davos stands ready with [[jon-snow|Jon]]’s sword, Longclaw. Then [[eddison-tollett|Edd]] returns with [[tormund|Tormund]] and the wildlings, and the mutineers surrender. Davos goes to [[melisandre|Melisandre]], who has lost her faith since [[stannis-baratheon|Stannis]] fell. She admits that she has seen the dead brought back, but says she cannot do it. Davos asks her simply to try, and she agrees. When her rite seems to fail, Davos is the last to leave Jon’s body.',
+        it: 'Al calar della notte Davos respinge l’ultimo ultimatum di [[alliser-thorne|Alliser Thorne]] sguainando la spada di [[jon-snow|Jon]], Lungo Artiglio, e gli ammutinati cominciano a sfondare la porta. Poi [[eddison-tollett|Edd]] torna con [[tormund|Tormund]] e i bruti, e gli ammutinati si arrendono. Davos va da [[melisandre|Melisandre]], che ha perso la fede dopo la caduta di [[stannis-baratheon|Stannis]]. Melisandre ammette di aver visto riportare in vita dei morti, ma dice di non poterlo fare. Davos le chiede solo di provarci, e lei accetta. Quando il rito sembra fallire, Davos è l’ultimo a lasciare il corpo di Jon.',
+        en: 'At nightfall Davos refuses [[alliser-thorne|Alliser Thorne]]’s last ultimatum, drawing [[jon-snow|Jon]]’s sword Longclaw, and the mutineers begin to batter the door. Then [[eddison-tollett|Edd]] returns with [[tormund|Tormund]] and the wildlings, and the mutineers surrender. Davos goes to [[melisandre|Melisandre]], who has lost her faith since [[stannis-baratheon|Stannis]] fell. She admits that she has seen the dead brought back, but says she cannot do it. Davos asks her simply to try, and she agrees. When her rite seems to fail, Davos is the last to leave Jon’s body.',
       },
     ),
     onScreen(
@@ -1150,11 +1158,19 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
+      [55, 307],
+      { it: 'Al servizio di Jon', en: 'In Jon’s service' },
+      {
+        it: 'A Castello Nero Davos siede al consiglio di guerra che [[jon-snow|Jon]] riunisce con [[sansa-stark|Sansa]], [[tormund|Tormund]], [[brienne-of-tarth|Brienne]], [[podrick-payne|Podrick]], [[melisandre|Melisandre]] ed [[eddison-tollett|Edd]]. Poiché i Karstark e gli Umber si sono schierati con [[ramsay-snow|Ramsay]], Jon elenca le casate minori che possono radunare. Poi Davos lascia Castello Nero con Jon e Sansa per sollevare il Nord.',
+        en: 'At Castle Black, Davos sits at the council of war that [[jon-snow|Jon]] holds with [[sansa-stark|Sansa]], [[tormund|Tormund]], [[brienne-of-tarth|Brienne]], [[podrick-payne|Podrick]], [[melisandre|Melisandre]] and [[eddison-tollett|Edd]]. With the Karstarks and the Umbers sworn to [[ramsay-snow|Ramsay]], Jon names the smaller houses they can rally. Then Davos leaves Castle Black with Jon and Sansa to raise the North.',
+      },
+    ),
+    onScreen(
       [57, 344],
       { it: 'Sessantadue uomini', en: 'Sixty-two men' },
       {
-        it: 'Prima di partire per l’Isola dell’Orso, Davos mostra a [[jon-snow|Jon]] e [[sansa-stark|Sansa]] la lettera con cui [[lyanna-mormont|Lyanna Mormont]] ha respinto [[stannis-baratheon|Stannis]]. Sull’isola la lady di dieci anni congeda gli Stark con freddezza, finché Davos non le parla delle proprie umili origini e degli Estranei, che non risparmieranno nessuno. Lyanna promette sessantadue uomini, tutti quelli che ha. Più tardi, all’accampamento, Davos separa bruti e soldati del Nord venuti alle mani.',
-        en: 'Before they travel to Bear Island, Davos shows [[jon-snow|Jon]] and [[sansa-stark|Sansa]] the letter in which [[lyanna-mormont|Lyanna Mormont]] refused [[stannis-baratheon|Stannis]]. On the island the ten-year-old lady dismisses the Starks, until Davos speaks to her of his own humble past and of the White Walkers, who will spare no one. Lyanna pledges sixty-two men, all she has. Later, in the camp, Davos breaks up a brawl between wildlings and northern soldiers.',
+        it: 'Prima di partire per l’Isola dell’Orso, Davos mostra a [[jon-snow|Jon]] e [[sansa-stark|Sansa]] la lettera con cui [[lyanna-mormont|Lyanna Mormont]] ha respinto [[stannis-baratheon|Stannis]]. Sull’isola la lady di dieci anni congeda gli Stark, finché Davos non le parla del proprio passato e degli Estranei, che non risparmieranno nessuno. Lyanna promette sessantadue uomini, tutti quelli che ha. Più tardi, all’accampamento, Davos separa bruti e soldati del Nord venuti alle mani.',
+        en: 'Before they travel to Bear Island, Davos shows [[jon-snow|Jon]] and [[sansa-stark|Sansa]] the letter in which [[lyanna-mormont|Lyanna Mormont]] refused [[stannis-baratheon|Stannis]]. On the island the ten-year-old lady dismisses the Starks, until Davos speaks to her of his own background and of the White Walkers, who will spare no one. Lyanna pledges sixty-two men, all she has. Later, in the camp, Davos breaks up a brawl between wildlings and northern soldiers.',
       },
     ),
     onScreen(
@@ -1342,7 +1358,7 @@ export const season2Chronicles = {
       [57, 341],
       { it: 'Un re per i bruti', en: 'A king for the wildlings' },
       {
-        it: 'La regina Selyse e [[melisandre|Melisandre]] esortano [[jon-snow|Jon]] a lasciare al loro destino i bruti di Aspra Dimora. La regina veste [[gerrick-kingsblood|Gerrick Kingsblood]] con abiti appartenuti al marito, re [[stannis-baratheon|Stannis]], e sostiene che Gerrick sia il vero Re dei Bruti, discendente in linea diretta da Raymun Barbarossa. Promette in sposa le tre figlie di Gerrick al Primo Cavaliere della regina, ser [[axell-florent|Axell Florent]], e a due degli uomini della regina. Decide anche che [[val|Val]] sposerà ser [[patrek-of-kings-mountain|Patrek]]. Jon le spiega che tra il popolo libero un uomo deve rapire la propria sposa.',
+        it: 'La regina Selyse e [[melisandre|Melisandre]] esortano [[jon-snow|Jon]] a lasciare al loro destino i bruti di Aspra Dimora. La regina veste [[gerrick-kingsblood|Gerrick Kingsblood]] con abiti appartenuti al marito, re [[stannis-baratheon|Stannis]], e sostiene che Gerrick sia il vero Re dei bruti, discendente in linea diretta da Raymun Barbarossa. Promette in sposa le tre figlie di Gerrick al Primo Cavaliere della regina, ser [[axell-florent|Axell Florent]], e a due degli uomini della regina. Decide anche che [[val|Val]] sposerà ser [[patrek-of-kings-mountain|Patrek]]. Jon le spiega che tra il popolo libero un uomo deve rapire la propria sposa.',
         en: 'Queen Selyse and [[melisandre|Melisandre]] urge [[jon-snow|Jon]] to leave the wildlings at Hardhome to their fate. The queen dresses [[gerrick-kingsblood|Gerrick Kingsblood]] in clothes that belonged to her husband, King [[stannis-baratheon|Stannis]], and holds that Gerrick is the true King of the Wildlings, of the unbroken line of Raymun Redbeard. She betroths Gerrick’s three daughters to her Hand, Ser [[axell-florent|Axell Florent]], and to two of her queen’s men. She also decides that [[val|Val]] shall marry Ser [[patrek-of-kings-mountain|Patrek]]. Jon tells her that among the free folk a man must steal his wife.',
       },
     ),
@@ -3635,7 +3651,7 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
-      [55, 344],
+      [55, 307],
       { it: 'Chiudere il cancello', en: 'Close the gate' },
       {
         it: 'Edd siede in silenzio al consiglio di guerra in cui [[jon-snow|Jon]], [[sansa-stark|Sansa]] e [[davos-seaworth|Davos]] preparano la lotta contro [[ramsay-snow|Ramsay]]. Quando partono da Castello Nero, Edd abbraccia Jon e gli augura buona fortuna, e Jon, scherzando, gli chiede di non abbattere la Barriera in sua assenza. Partiti tutti, un confratello chiama Edd Lord Comandante e chiede di chiudere il cancello; dopo un attimo Edd ricorda di essere lui al comando, e dà l’ordine.',
@@ -3654,8 +3670,8 @@ export const season2Chronicles = {
       [55, 307],
       { it: 'Un incarico per Edd', en: 'A posting for Edd' },
       {
-        it: 'Tra i bruti arrivati alla Barriera, diciannove ragazze e donne sono alloggiate nella Torre di Hardin, lontano dagli uomini, dopo un incidente che ha fatto finire tre confratelli nelle celle di ghiaccio. [[jon-snow|Jon]] intende presidiare tre castelli abbandonati con dei bruti, e mandare a Long Barrow una guarnigione fatta quasi solo di donne, con Iron Emmett al comando ed Edd come primo attendente.',
-        en: 'Among the wildlings who have come to the Wall, nineteen girls and women are lodged in Hardin’s Tower, apart from the men, after an incident that put three brothers in the ice cells. [[jon-snow|Jon]] means to garrison three abandoned castles with wildlings, and to send a garrison made up almost entirely of women to Long Barrow, under Iron Emmett as commander and Edd as chief steward.',
+        it: 'Tra i bruti arrivati alla Barriera, diciannove ragazze e donne sono alloggiate nella Torre di Hardin, lontano dagli uomini, per evitare guai; c’è già stato un incidente, e tre uomini sono nelle celle di ghiaccio. [[jon-snow|Jon]] intende presidiare tre castelli abbandonati con dei bruti, e mandare a Long Barrow una guarnigione fatta quasi solo di donne, con Iron Emmett al comando ed Edd come primo attendente.',
+        en: 'Among the wildlings who have come to the Wall, nineteen girls and women are lodged in Hardin’s Tower, apart from the men, to avoid trouble; there has already been one incident, and three men are in the ice cells. [[jon-snow|Jon]] means to garrison three abandoned castles with wildlings, and to send a garrison made up almost entirely of women to Long Barrow, under Iron Emmett as commander and Edd as chief steward.',
       },
     ),
   ],

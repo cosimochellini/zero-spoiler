@@ -2022,8 +2022,8 @@ export const season1Chronicles = {
       [52, 344],
       { it: 'Il rito', en: 'The rite' },
       {
-        it: 'Il corpo di Jon giace su un tavolo nelle sue stanze a Castello Nero, con [[ghost-direwolf|Spettro]] accanto. [[tormund|Tormund]] vorrebbe preparare le pire, ma [[davos-seaworth|Davos]] convince [[melisandre|Melisandre]] a tentare di riportare Jon in vita. Melisandre lava le ferite di Jon, gli brucia i capelli e prega sul corpo, ma non accade nulla. Melisandre, Tormund, [[eddison-tollett|Edd]] e Davos lasciano la stanza uno dopo l’altro. Quando se ne sono andati tutti, Spettro si desta e Jon si sveglia, senza fiato.',
-        en: 'Jon’s body lies on a table in his chambers at Castle Black, with [[ghost-direwolf|Ghost]] beside it. [[tormund|Tormund]] would build pyres, but [[davos-seaworth|Davos]] persuades [[melisandre|Melisandre]] to try to bring Jon back. She washes his wounds, burns his hair and prays over him, but nothing happens. Melisandre, Tormund, [[eddison-tollett|Edd]] and Davos leave the room one by one. Once they are gone, Ghost stirs, and Jon wakes, gasping for air.',
+        it: 'Il corpo di Jon giace su un tavolo nelle sue stanze a Castello Nero, con [[ghost-direwolf|Spettro]] accanto. [[tormund|Tormund]] vorrebbe preparare le pire, ma [[davos-seaworth|Davos]] convince [[melisandre|Melisandre]] a tentare di riportare Jon in vita. Melisandre lava le ferite di Jon, gli brucia i capelli e prega sul corpo, ma non accade nulla. Tormund, Melisandre, [[eddison-tollett|Edd]] e Davos lasciano la stanza uno dopo l’altro. Quando se ne sono andati tutti, Spettro si desta e Jon si sveglia, senza fiato.',
+        en: 'Jon’s body lies on a table in his chambers at Castle Black, with [[ghost-direwolf|Ghost]] beside it. [[tormund|Tormund]] would build pyres, but [[davos-seaworth|Davos]] persuades [[melisandre|Melisandre]] to try to bring Jon back. She washes his wounds, burns his hair and prays over him, but nothing happens. Tormund, Melisandre, [[eddison-tollett|Edd]] and Davos leave the room one by one. Once they are gone, Ghost stirs, and Jon wakes, gasping for air.',
       },
     ),
     onScreen(
@@ -2110,7 +2110,7 @@ export const season1Chronicles = {
       [53, 293],
       { it: 'Cibo per Città della Talpa', en: 'Food for Mole’s Town' },
       {
-        it: 'Dopo la partenza dell’esercito di [[stannis-baratheon|Stannis]], Jon accompagna una fila di carri che porta cibo ai bruti rifugiati a Città della Talpa, contro il parere di [[bowen-marsh|Bowen Marsh]]. I volti intagliati negli alberi lungo la strada gli dicono che i bruti inginocchiati davanti a Stannis seguono ancora gli antichi dei. Per le razioni scarse quasi scoppia una rivolta. Jon offre cibo, riparo e armi a chi aiuterà i Guardiani a difendere la Barriera: la scelta è tra i Guardiani e gli Estranei. Molti accettano, anche donne e bambini, ma i Thenn rifiutano. Jon riporta alla Barriera sessantatré bruti, ricordando che, come diceva [[mance-rayder|Mance]], il popolo libero segue la forza.',
+        it: 'Dopo la partenza dell’esercito di [[stannis-baratheon|Stannis]], Jon accompagna una fila di carri che porta cibo ai bruti rifugiati a Città della Talpa, contro il parere di [[bowen-marsh|Bowen Marsh]]. I volti intagliati negli alberi lungo la strada gli dicono che i bruti inginocchiati davanti a Stannis seguono ancora gli antichi dei. Per le razioni scarse quasi scoppia una rivolta. Jon offre cibo, riparo e armi a chi aiuterà i Guardiani a difendere la Barriera: la scelta è tra i Guardiani e restare soli contro gli Estranei. Molti accettano, anche donne e bambini, ma i Thenn rifiutano. Jon riporta alla Barriera sessantatré bruti, ricordando che, come diceva [[mance-rayder|Mance]], il popolo libero segue la forza.',
         en: 'After [[stannis-baratheon|Stannis]]’s host marches away, Jon rides with a line of wagons to bring food to the wildlings sheltering in Mole’s Town, against [[bowen-marsh|Bowen Marsh]]’s wishes. Faces carved in the trees along the road tell him that the wildlings who knelt to Stannis still keep the old gods. A riot nearly breaks out over the small rations. Jon offers food, shelter and weapons to any who will help the Watch hold the Wall: the choice is the Watch, or the Others alone. Many accept, women and children among them, but the Thenns refuse. Jon brings sixty-three wildlings back to the Wall, remembering [[mance-rayder|Mance]]’s words that the free folk follow strength.',
       },
     ),
@@ -2123,6 +2123,14 @@ export const season1Chronicles = {
       {
         it: 'Jon manda [[alliser-thorne|Alliser Thorne]] in perlustrazione oltre la Barriera. Alliser è convinto di essere mandato a morire, e avverte Jon che chi viene ucciso dagli Estranei ritorna. Nel cortile Jon si allena con tre uomini insieme, poi con il [[lord-of-bones|Lord delle Ossa]], che ha la meglio. Un corvo porta la notizia che la sorellastra di Jon, [[arya-stark|Arya]], sposerà [[ramsay-snow|Ramsay]]. Jon dice ai suoi uomini che non ha sorelle, solo confratelli. Poi incontra [[melisandre|Melisandre]], che ha visto la sorella di Jon fuggire dalle nozze verso la Barriera su un cavallo morente, e che predice la morte di tre esploratori mandati da Jon. Quando accadrà, dice Melisandre, Jon dovrà prenderle la mano.',
         en: 'Jon sends [[alliser-thorne|Alliser Thorne]] ranging beyond the Wall. Alliser believes he is being sent to die, and warns Jon that a man the Others kill comes back. In the yard Jon spars with three men at once, then with the [[lord-of-bones|Lord of Bones]], who bests him. A raven brings word that Jon’s half-sister [[arya-stark|Arya]] is to marry [[ramsay-snow|Ramsay]]. Jon tells his men that he has no sisters, only brothers. Then he meets [[melisandre|Melisandre]], who has seen his sister flee the marriage towards the Wall on a dying horse, and foresees that three of his rangers will die. When they do, she tells him, he should take her hand.',
+      },
+    ),
+    inBooks(
+      [55, 303],
+      { it: 'L’uomo con le ossa', en: 'The man in the bones' },
+      {
+        it: 'Jon riporta le teste di tre esploratori. [[melisandre|Melisandre]] lo porta nelle sue stanze e scioglie l’incantesimo: l’uomo che a Castello Nero tutti credono il [[lord-of-bones|Lord delle Ossa]] è [[mance-rayder|Mance Rayder]], risparmiato dalle fiamme, e l’uomo bruciato nella gabbia era il Lord delle Ossa. Melisandre dice che Mance riporterà a Jon la sorella, ma Jon non si fida di lei.',
+        en: 'Jon brings back the heads of three rangers. [[melisandre|Melisandre]] takes him to her chambers and lifts her glamour: the man Castle Black takes for the [[lord-of-bones|Lord of Bones]] is [[mance-rayder|Mance Rayder]], spared from the fire, and the man burned in the cage was the Lord of Bones. She says Mance will bring Jon his sister, but Jon does not trust her.',
       },
     ),
     inBooks(
@@ -3513,6 +3521,14 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
+      [52, 341],
+      { it: 'Portato nelle celle', en: 'Led to the cells' },
+      {
+        it: 'Al calar della notte Othell Yarwyck è tra gli ammutinati che cercano di fare irruzione nella stanza dove [[davos-seaworth|Davos]] e i confratelli leali vegliano il corpo di [[jon-snow|Jon]]. [[eddison-tollett|Edd]] torna con [[tormund|Tormund]] e i bruti, e i confratelli si arrendono. Edd fa arrestare gli ammutinati, e Othell viene rinchiuso in una cella di ghiaccio con [[alliser-thorne|Alliser Thorne]] e [[olly|Olly]].',
+        en: 'At nightfall Othell Yarwyck is among the mutineers who try to break into the room where [[davos-seaworth|Davos]] and the loyal brothers guard [[jon-snow|Jon]]’s body. [[eddison-tollett|Edd]] returns with [[tormund|Tormund]] and the wildlings, and the brothers surrender. Edd has the mutineers arrested, and Othell is locked in an ice cell with [[alliser-thorne|Alliser Thorne]] and [[olly|Olly]].',
+      },
+    ),
+    onScreen(
       [53, 344],
       { it: 'Una lettera alla madre', en: 'A letter to his mother' },
       {
@@ -3532,7 +3548,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [57, 341],
+      [52, 341],
       { it: 'Fuori dalla sala', en: 'Out of the hall' },
       {
         it: '[[jon-snow|Jon]] parla alla sala di una lettera di [[ramsay-snow|Ramsay]] e chiede chi cavalcherà con lui fino a Grande Inverno per far rispondere Ramsay delle sue parole. Il popolo libero risponde con un boato, ma Othell Yarwyck e [[bowen-marsh|Bowen Marsh]] escono dalla sala con i loro uomini. Jon li lascia andare: ha uomini a sufficienza, e nessuno dei Guardiani della notte dovrà infrangere i propri voti.',
@@ -3584,6 +3600,14 @@ export const season1Chronicles = {
       {
         it: 'Dopo l’omicidio di [[jon-snow|Jon]], Bowen Marsh riunisce i confratelli di Castello Nero con [[alliser-thorne|Alliser Thorne]] e [[othell-yarwyck|Othell Yarwyck]], e i tre ufficiali spiegano perché hanno ucciso il loro Lord Comandante. La maggior parte dei confratelli li capisce e si schiera con gli ammutinati. Solo pochi restano fedeli a Jon, barricati in una stanza con [[davos-seaworth|Davos]] e il corpo.',
         en: 'After the murder of [[jon-snow|Jon]], Bowen Marsh holds a meeting of the brothers of Castle Black with [[alliser-thorne|Alliser Thorne]] and [[othell-yarwyck|Othell Yarwyck]], and the three officers explain why they killed their Lord Commander. Most of the brothers come to understand them and side with the mutineers. Only a handful stay loyal to Jon, barred in a room with [[davos-seaworth|Davos]] and the body.',
+      },
+    ),
+    onScreen(
+      [52, 341],
+      { it: 'Arrestato', en: 'Arrested' },
+      {
+        it: 'Al calar della notte Bowen Marsh è tra gli ammutinati che cercano di fare irruzione nella stanza dove [[davos-seaworth|Davos]] e i confratelli leali vegliano il corpo di [[jon-snow|Jon]]. [[eddison-tollett|Edd]] torna con [[tormund|Tormund]] e i bruti, e i confratelli si arrendono. Edd fa arrestare gli ammutinati, e Bowen viene rinchiuso in una cella di ghiaccio con [[alliser-thorne|Alliser Thorne]] e [[olly|Olly]].',
+        en: 'At nightfall Bowen Marsh is among the mutineers who try to break into the room where [[davos-seaworth|Davos]] and the loyal brothers guard [[jon-snow|Jon]]’s body. [[eddison-tollett|Edd]] returns with [[tormund|Tormund]] and the wildlings, and the brothers surrender. Edd has the mutineers arrested, and Bowen is locked in an ice cell with [[alliser-thorne|Alliser Thorne]] and [[olly|Olly]].',
       },
     ),
     onScreen(
@@ -13951,7 +13975,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [52, 344],
+      [52, 341],
       { it: 'Il primo a vedere', en: 'The first to see' },
       {
         it: 'Spettro resta accanto ai confratelli leali quando gli ammutinati cercano di fare irruzione, finché non arrivano [[eddison-tollett|Edd]] e i bruti. Mentre [[melisandre|Melisandre]] tenta, a quanto pare senza successo, di riportare in vita [[jon-snow|Jon]], Spettro dorme sotto il tavolo su cui giace il corpo. Quando tutti hanno lasciato la stanza, qualcosa lo desta, e Spettro è il primo a vedere Jon risvegliarsi.',

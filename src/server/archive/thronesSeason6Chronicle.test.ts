@@ -791,7 +791,7 @@ const STORIES: Row[] = [
   {
     id: 'tormund',
     medium: 'books',
-    episode: 57,
+    episode: 52,
     chapter: 341,
     title: 'Command for Hardhome',
   },
@@ -840,7 +840,7 @@ const STORIES: Row[] = [
   {
     id: 'othell-yarwyck',
     medium: 'books',
-    episode: 57,
+    episode: 52,
     chapter: 341,
     title: 'Out of the hall',
   },
@@ -978,6 +978,34 @@ const STORIES: Row[] = [
     title: 'King of the Wildlings',
   },
   {
+    id: 'melisandre',
+    medium: 'books',
+    episode: 52,
+    chapter: 282,
+    title: 'The true king',
+  },
+  {
+    id: 'jon-snow',
+    medium: 'books',
+    episode: 55,
+    chapter: 303,
+    title: 'The man in the bones',
+  },
+  {
+    id: 'val',
+    medium: 'books',
+    episode: 52,
+    chapter: 282,
+    title: 'A circlet of bronze',
+  },
+  {
+    id: 'mance-rayder',
+    medium: 'books',
+    episode: 55,
+    chapter: 307,
+    title: 'Gone south',
+  },
+  {
     id: 'jon-snow',
     medium: 'show',
     episode: 52,
@@ -1037,7 +1065,7 @@ const STORIES: Row[] = [
     id: 'davos-seaworth',
     medium: 'show',
     episode: 52,
-    chapter: 344,
+    chapter: 341,
     title: 'Ask her to try',
   },
   {
@@ -1191,7 +1219,7 @@ const STORIES: Row[] = [
     id: 'eddison-tollett',
     medium: 'show',
     episode: 55,
-    chapter: 344,
+    chapter: 307,
     title: 'Close the gate',
   },
   {
@@ -1268,8 +1296,29 @@ const STORIES: Row[] = [
     id: 'ghost-direwolf',
     medium: 'show',
     episode: 52,
-    chapter: 344,
+    chapter: 341,
     title: 'The first to see',
+  },
+  {
+    id: 'davos-seaworth',
+    medium: 'show',
+    episode: 55,
+    chapter: 307,
+    title: 'In Jon’s service',
+  },
+  {
+    id: 'bowen-marsh',
+    medium: 'show',
+    episode: 52,
+    chapter: 341,
+    title: 'Arrested',
+  },
+  {
+    id: 'othell-yarwyck',
+    medium: 'show',
+    episode: 52,
+    chapter: 341,
+    title: 'Led to the cells',
   },
 ]
 

@@ -1133,8 +1133,9 @@ export const season5: ThronesSaga = {
       status: [
         { episode: 43, chapter: 279, source: 'episode', value: 'alive' },
         // #1984: held in the ice cells from "Home" (episode 52) until the
-        // hanging, as Alliser Thorne is. Chapter 344 orders it.
-        { episode: 52, chapter: 344, source: 'episode', value: 'imprisoned' },
+        // hanging, as Alliser Thorne is: captured, held without a sentence,
+        // and ordered at 341 (#1973).
+        { episode: 52, chapter: 341, source: 'episode', value: 'captured' },
         // Stage 6 (#1947): Jon hangs him with Alliser Thorne, Othell
         // Yarwyck and Bowen Marsh in "Oathbreaker" (episode 53) (Game of
         // Thrones Wiki, Olly and "Oathbreaker"). Chapter 344 orders it, as

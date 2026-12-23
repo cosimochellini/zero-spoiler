@@ -1498,7 +1498,7 @@ export const season3Chronicles = {
         en: 'A bride from beyond the Wall',
       },
       {
-        it: 'La regina [[selyse-baratheon|Selyse]] veste [[gerrick-kingsblood|Gerrick Kingsblood]] con gli abiti del marito e sostiene che sia il Re dei Bruti, della stirpe di Raymun Barbarossa. Ser Axell Florent, Primo Cavaliere della regina, presenta Gerrick alla corte come membro di Casa Barbarossa e Re dei Bruti. La regina promette in sposa le tre figlie di Gerrick ad Axell e a due degli uomini della regina, ser Brus Buckler e ser Malegorn di Redpool.',
+        it: 'La regina [[selyse-baratheon|Selyse]] veste [[gerrick-kingsblood|Gerrick Kingsblood]] con gli abiti del marito e sostiene che sia il Re dei bruti, della stirpe di Raymun Barbarossa. Ser Axell Florent, Primo Cavaliere della regina, presenta Gerrick alla corte come membro di Casa Barbarossa e Re dei bruti. La regina promette in sposa le tre figlie di Gerrick ad Axell e a due degli uomini della regina, ser Brus Buckler e ser Malegorn di Redpool.',
         en: 'Queen [[selyse-baratheon|Selyse]] dresses [[gerrick-kingsblood|Gerrick Kingsblood]] in her husband’s clothes and holds that he is King of the Wildlings, of the line of Raymun Redbeard. Ser Axell Florent, the queen’s Hand, presents Gerrick to the court as of House Redbeard, King of the Wildlings. The queen betroths Gerrick’s three daughters to Axell and to two of her queen’s men, Ser Brus Buckler and Ser Malegorn of Redpool.',
       },
     ),
@@ -1661,6 +1661,14 @@ export const season3Chronicles = {
         en: 'Mance Rayder is alive. The man who goes about Castle Black as the [[lord-of-bones|Lord of Bones]], wearing his bones and a ruby on his wrist, is Mance under a glamour cast by [[melisandre|Melisandre]], and the man burned in the cage was the Lord of Bones. Melisandre has asked Mance to fetch the girl she has seen in her fires on a dying horse, and he guesses she is west of the Long Lake. In her chambers Melisandre lifts the glamour before [[jon-snow|Jon]], and tells him that Mance will bring back his sister.',
       },
     ),
+    inBooks(
+      [55, 307],
+      { it: 'Partito verso sud', en: 'Gone south' },
+      {
+        it: 'Mance Rayder ha lasciato Castello Nero con sei mogli di lancia per salvare la ragazza che [[jon-snow|Jon]] crede sua sorella [[arya-stark|Arya]], come gli ha chiesto [[melisandre|Melisandre]]. L’uomo che a Castello Nero tutti credevano il Lord delle Ossa se n’è andato, e solo Jon e Melisandre sanno che era Mance, risparmiato dalle fiamme grazie all’incantesimo di lei. Jon si chiede se la ragazza che Mance cerca sia davvero Arya.',
+        en: 'Mance Rayder has left Castle Black with six spearwives to rescue the girl [[jon-snow|Jon]] believes is his sister [[arya-stark|Arya]], as [[melisandre|Melisandre]] asked. The man Castle Black took for the Lord of Bones is gone, and only Jon and Melisandre know that he was Mance, spared from the fire under her glamour. Jon wonders whether the girl Mance seeks is truly Arya.',
+      },
+    ),
   ],
   'tormund': [
     inBooks(
@@ -1805,8 +1813,8 @@ export const season3Chronicles = {
       [59, 344],
       { it: 'Il re sbagliato', en: 'The wrong king' },
       {
-        it: 'Prima della battaglia, Tormund mette in guardia [[jon-snow|Jon]] dalla cavalleria di [[ramsay-snow|Ramsay]]. Fuori dalla tenda, Tormund e [[davos-seaworth|Davos]] parlano di [[mance-rayder|Mance]] e di [[stannis-baratheon|Stannis]], i re in cui hanno creduto. In battaglia Tormund salva Jon da un soldato dei Bolton e lotta per sfondare il muro di scudi dei Bolton. Quando arrivano i cavalieri della Valle, Tormund uccide [[smalljon-umber|Smalljon Umber]] azzannandogli la gola, poi segue Jon e il gigante dentro Grande Inverno.',
-        en: 'Before the battle, Tormund warns [[jon-snow|Jon]] of [[ramsay-snow|Ramsay]]’s cavalry. Outside the tent he and [[davos-seaworth|Davos]] talk of [[mance-rayder|Mance]] and [[stannis-baratheon|Stannis]], the kings they believed in. In the battle Tormund saves Jon from a Bolton soldier and fights to break the Bolton shield wall. When the knights of the Vale arrive, he kills [[smalljon-umber|Smalljon Umber]], biting out his throat, and then follows Jon and the giant into Winterfell.',
+        it: 'Prima della battaglia, Tormund mette in guardia [[jon-snow|Jon]] dalla cavalleria di [[ramsay-snow|Ramsay]]. Fuori dalla tenda, Tormund e [[davos-seaworth|Davos]] parlano di [[mance-rayder|Mance]] e di [[stannis-baratheon|Stannis]], i re in cui hanno creduto. In battaglia Tormund salva Jon da un soldato dei Bolton e lotta per sfondare il muro di scudi dei Bolton. Quando arrivano i cavalieri della Valle, Tormund uccide [[smalljon-umber|Smalljon Umber]], prima mordendogli il collo e poi pugnalandolo, quindi segue Jon e il gigante dentro Grande Inverno.',
+        en: 'Before the battle, Tormund warns [[jon-snow|Jon]] of [[ramsay-snow|Ramsay]]’s cavalry. Outside the tent he and [[davos-seaworth|Davos]] talk of [[mance-rayder|Mance]] and [[stannis-baratheon|Stannis]], the kings they believed in. In the battle Tormund saves Jon from a Bolton soldier and fights to break the Bolton shield wall. When the knights of the Vale arrive, he kills [[smalljon-umber|Smalljon Umber]], biting his neck and then stabbing him, and then follows Jon and the giant into Winterfell.',
       },
     ),
     onScreen(
@@ -1821,20 +1829,20 @@ export const season3Chronicles = {
       [58, 325],
       { it: 'Patti a Castello Nero', en: 'Terms at Castle Black' },
       {
-        it: 'Tormund raggiunge un accordo con [[jon-snow|Jon]] per il popolo libero che lo segue, circa quattromila persone. Potranno passare la Barriera, anche i giganti e i mammut, anche se i mammut dovranno fare il giro lungo, dal Forte Orientale. In cambio dovranno lasciare a Castello Nero cento ragazzi in ostaggio e cedere i loro beni per pagare il cibo. Il popolo libero presidierà i castelli abbandonati lungo la Barriera. Poi Jon deve convincere dell’accordo la regina e i lord del Nord.',
-        en: 'Tormund comes to terms with [[jon-snow|Jon]] for the free folk who follow him, some four thousand. They may pass the Wall, giants and mammoths too, though the mammoths must go the long way round by Eastwatch. In return they must leave a hundred boys as hostages at Castle Black and give up their valuables to pay for food. The free folk will hold the abandoned castles along the Wall. Jon then has to win the queen and the northern lords to the bargain.',
+        it: 'Tormund raggiunge un accordo con [[jon-snow|Jon]] per il popolo libero che lo segue, circa quattromila persone. Potranno passare la Barriera, anche i giganti e i mammut, anche se i mammut dovranno fare il giro lungo, dal Forte Orientale. In cambio dovranno lasciare a Castello Nero cento ragazzi in ostaggio e cedere i loro beni per pagare il cibo. Il popolo libero presidierà i castelli abbandonati lungo la Barriera. Tormund è il primo a cedere i suoi bracciali d’oro; Jon gli dice che può tenerli, ma Tormund rifiuta: nessuno dirà che ha fatto cedere i beni alla sua gente tenendosi i propri.',
+        en: 'Tormund comes to terms with [[jon-snow|Jon]] for the free folk who follow him, some four thousand. They may pass the Wall, giants and mammoths too, though the mammoths must go the long way round by Eastwatch. In return they must leave a hundred boys as hostages at Castle Black and give up their valuables to pay for food. The free folk will hold the abandoned castles along the Wall. Tormund is the first to give up his gold arm bands; Jon says he may keep them, but Tormund refuses: no one will say he made his people give up their wealth and kept his own.',
       },
     ),
     inBooks(
       [58, 330],
       { it: 'I bracciali d’oro', en: 'The gold arm bands' },
       {
-        it: 'Tormund guida più di tremila bruti del popolo libero attraverso la Barriera a Castello Nero, ed è il primo a cedere i suoi bracciali d’oro. [[jon-snow|Jon]] gli dice che può tenerli, ma Tormund rifiuta: nessuno dirà che ha fatto cedere i beni alla sua gente tenendosi i propri. Tormund consegna anche suo figlio tra i cento ostaggi, e Jon prende il ragazzo al proprio servizio. Tormund racconta a Jon che il corno bruciato da [[melisandre|Melisandre]] non era il vero Corno di Joramun. Nella retroguardia cammina un warg con il suo cinghiale, e [[ghost-direwolf|Spettro]] ringhia alla bestia.',
-        en: 'Tormund leads more than three thousand free folk through the Wall at Castle Black, and is the first to give up his gold arm bands. [[jon-snow|Jon]] says Tormund may keep them, but Tormund refuses: no one will say that he made his people give up their wealth and kept his own. Tormund gives his own son as one of the hundred hostages, and Jon takes the boy into his service. Tormund tells Jon that the horn [[melisandre|Melisandre]] burned was not the true Horn of Joramun. In the rear guard a warg walks with his boar, and [[ghost-direwolf|Ghost]] bristles at it.',
+        it: 'Tormund guida più di tremila bruti del popolo libero attraverso la Barriera a Castello Nero, mentre [[jon-snow|Jon]] sorveglia gli ostaggi e i beni che lasciano. Tormund consegna anche suo figlio tra i cento ostaggi, e Jon prende il ragazzo al proprio servizio. Tormund racconta a Jon che il corno bruciato da [[melisandre|Melisandre]] non era il vero Corno di Joramun. Nella retroguardia cammina un warg con il suo cinghiale, e [[ghost-direwolf|Spettro]] si innervosisce alla vista della bestia.',
+        en: 'Tormund leads more than three thousand free folk through the Wall at Castle Black, with [[jon-snow|Jon]] watching the hostages and the valuables they leave. Tormund gives his own son as one of the hundred hostages, and Jon takes the boy into his service. Tormund tells Jon that the horn [[melisandre|Melisandre]] burned was not the true Horn of Joramun. In the rear guard a warg walks with his boar, and [[ghost-direwolf|Ghost]] bristles at it.',
       },
     ),
     inBooks(
-      [57, 341],
+      [52, 341],
       { it: 'Al comando per Aspra Dimora', en: 'Command for Hardhome' },
       {
         it: 'Tormund prepara con [[jon-snow|Jon]] il soccorso al popolo libero bloccato ad Aspra Dimora; Jon vuole guidarlo di persona. Poi arriva una lettera di [[ramsay-snow|Ramsay]], e Jon cambia i suoi piani. Sentita la lettera, Tormund accetta di guidare lui la spedizione ad Aspra Dimora, mentre Jon andrà a Grande Inverno a far rispondere Ramsay delle sue parole. Quando Jon chiede chi cavalcherà con lui, i bruti nella sala rispondono con un boato.',
@@ -1954,6 +1962,14 @@ export const season3Chronicles = {
       },
     ),
     // The sixth stage, the Wall (#1973).
+    inBooks(
+      [52, 282],
+      { it: 'Un cerchietto di bronzo', en: 'A circlet of bronze' },
+      {
+        it: 'Confinata nelle sue stanze a Castello Nero, Val tenta di fuggire e per poco non uccide un uomo d’arme con il pugnale di lui. Al rogo di [[mance-rayder|Mance Rayder]], che il Lord Comandante [[jon-snow|Jon Snow]] abbrevia con i suoi arcieri, Val porta un semplice cerchietto di bronzo scuro e non si unisce alle preghiere al Signore della Luce.',
+        en: 'Confined to her chambers at Castle Black, Val tries to escape and nearly kills a man-at-arms with his own dagger. At the burning of [[mance-rayder|Mance Rayder]], which Lord Commander [[jon-snow|Jon Snow]] cuts short with his archers, she wears a simple circlet of dark bronze and does not join the prayers to the Lord of Light.',
+      },
+    ),
     inBooks(
       [56, 311],
       { it: 'Mandata da Tormund', en: 'Sent to Tormund' },

@@ -1821,10 +1821,31 @@ export const season3: ThronesSaga = {
     // in speech (see the entries).
     'axell-florent': {
       relationships: season3Relationships['axell-florent'],
-      role: {
-        it: 'Castellano di Roccia del Drago',
-        en: 'Castellan of Dragonstone',
-      },
+      role: [
+        {
+          episode: 28,
+          chapter: 180,
+          source: 'chapter',
+          value: {
+            it: 'Castellano di Roccia del Drago',
+            en: 'Castellan of Dragonstone',
+          },
+        },
+        // Stage 6 (#1973, chronicle verifier): he uses the title of Queen's
+        // Hand in Jon VIII of A Dance with Dragons (chapter 311), where
+        // Cotter Pyke's letters disparage him (A Wiki of Ice and Fire, Axell
+        // Florent, citing Chapter 39). Episode 56 only orders it, by the
+        // Wall's step rule (#1947).
+        {
+          episode: 56,
+          chapter: 311,
+          source: 'chapter',
+          value: {
+            it: 'Primo Cavaliere della regina Selyse',
+            en: 'Hand of Queen Selyse',
+          },
+        },
+      ],
       log: {
         it: 'Zio della regina Selyse, è tra gli uomini della regina, i seguaci del Signore della Luce. Quando Davos Seaworth torna a Roccia del Drago lo arresta per aver tramato contro Melisandre. Vuole diventare Primo Cavaliere del re, e minaccia Davos se non lo aiuta.',
         en: 'Queen Selyse’s uncle, he is one of the queen’s men, the followers of the Lord of Light. When Davos Seaworth comes back to Dragonstone he arrests him for plotting against Melisandre. He wants to be the king’s Hand, and threatens Davos if he does not help him.',

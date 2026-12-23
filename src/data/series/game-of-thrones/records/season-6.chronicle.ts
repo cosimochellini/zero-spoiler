@@ -31,12 +31,14 @@ import { inBooks, onScreen } from './media'
  * and Melisandre I of the Dance, and each sits at the Wall's step rule
  * (#1947): the first season-6 episode whose "In the books" list names the
  * chapter and at which every record the story links is open, so 55 for
- * Jon VII (307) and 57 for Jon XIII (341); otherwise
+ * Jon VII (307), and 52 for Jon XIII (341), or 57 where a story links a
+ * record that opens later (Wun Wun, Patrek, Gerrick); otherwise
  * 51 + ⌊10 × (chapter − 272) ÷ 73⌋, so 57 for Jon IX (316), whose only
  * listing episode, 52, comes before Wun Wun opens. A show story sits at
  * 344 unless its scene is listed: Jon XIII (341) for the giant at the gate
- * in 52, Ramsay's letter in 54 and the wildling volunteers in 57, Jon VII
- * (307) for the war council in 55. A story that links Lyanna Mormont, whose
+ * in 52 (the takeover, the capture of the mutineers and the rite), Ramsay's
+ * letter in 54 and the wildling volunteers in 57; Jon VII (307) for the war
+ * council in 55 and Edd's farewell after it. A story that links Lyanna Mormont, whose
  * record opens at 344, stays at 344. The six new records (Wun Wun,
  * Leathers, Alys Karstark, Sigorn, Patrek and Gerrick) are the books'
  * alone, and each chronicle opens at its own gate.
@@ -151,8 +153,8 @@ export const season6Chronicles = {
       [56, 311],
       { it: 'Maestro d’armi', en: 'Master-at-arms' },
       {
-        it: 'Leathers è un bruto dell’esercito sconfitto di [[mance-rayder|Mance Rayder]], uno dei sessantatré che il Lord Comandante [[jon-snow|Jon Snow]] porta da Città della Talpa a Castello Nero. Con Jax, è il primo di loro a unirsi ai Guardiani della notte, e pronuncia i voti nel boschetto di alberi-diga oltre la Barriera. Lì calma un gruppo di bruti parlando con il loro gigante nell’Antica Lingua. Jon nomina Leathers maestro d’armi di Castello Nero, nonostante le obiezioni del capo degli attendenti, [[bowen-marsh|Bowen Marsh]]. Leathers fa da interprete tra Jon e il gigante.',
-        en: 'Leathers is a wildling of [[mance-rayder|Mance Rayder]]’s broken host, one of the sixty-three that Lord Commander [[jon-snow|Jon Snow]] brings to Castle Black from Mole’s Town. With Jax, Leathers is the first of them to join the Night’s Watch, and swears his vows at the weirwood grove beyond the Wall. There he calms a band of wildlings by talking to their giant in the Old Tongue. Jon makes Leathers master-at-arms of Castle Black, over the objections of the head of the stewards, [[bowen-marsh|Bowen Marsh]]. Leathers translates between Jon and the giant.',
+        it: 'Leathers è un bruto, uno dei sessantatré che il Lord Comandante [[jon-snow|Jon Snow]] porta da Città della Talpa a Castello Nero. Con Jax, è il primo di loro a unirsi ai Guardiani della notte, e pronuncia i voti nel boschetto di alberi-diga oltre la Barriera. Lì calma un gruppo di bruti parlando con il loro gigante nell’Antica Lingua. Jon nomina Leathers maestro d’armi di Castello Nero, nonostante le obiezioni del capo degli attendenti, [[bowen-marsh|Bowen Marsh]]. Jon parla con il gigante appena può, con l’aiuto di Leathers.',
+        en: 'Leathers is a wildling, one of the sixty-three that Lord Commander [[jon-snow|Jon Snow]] brings to Castle Black from Mole’s Town. With Jax, Leathers is the first of them to join the Night’s Watch, and swears his vows at the weirwood grove beyond the Wall. There he calms a band of wildlings by talking to their giant in the Old Tongue. Jon makes Leathers master-at-arms of Castle Black, over the objections of the head of the stewards, [[bowen-marsh|Bowen Marsh]]. Jon speaks with the giant as often as he can, with Leathers’s help.',
       },
     ),
   ],
@@ -181,25 +183,25 @@ export const season6Chronicles = {
       [57, 321],
       { it: 'Un partito migliore', en: 'A better match' },
       {
-        it: 'Ser Patrek della Montagna del Re ha perso le sue terre nel sud da quando [[stannis-baratheon|Stannis]] è salpato per la Barriera. Cavaliere al servizio della regina [[selyse-baratheon|Selyse]], la scorta a Castello Nero, dove ha già sguainato la spada contro il gigante [[wun-weg-wun-dar-wun|Wun Wun]]. Alle nozze di [[alys-karstark|Alys Karstark]] e [[sigorn|Sigorn]], Patrek è furioso: pensa che sarebbe stato per Alys un marito migliore del Magnar. È ostile verso l’attendente Satin, ed è invaghito di [[val|Val]].',
-        en: 'Ser Patrek of King’s Mountain has lost his lands in the south since [[stannis-baratheon|Stannis]] sailed for the Wall. A knight of Queen [[selyse-baratheon|Selyse]]’s, he escorts her to Castle Black, where he has already drawn his sword on the giant [[wun-weg-wun-dar-wun|Wun Wun]]. At the wedding of [[alys-karstark|Alys Karstark]] and [[sigorn|Sigorn]], Patrek is angry, thinking he would have made Alys a better husband than the Magnar. He is hostile towards the steward Satin, and he is taken with [[val|Val]].',
+        it: 'Ser Patrek della Montagna del Re ha perso le sue terre nel sud da quando [[stannis-baratheon|Stannis]] è salpato per la Barriera. Cavaliere al servizio della regina [[selyse-baratheon|Selyse]], la scorta a Castello Nero, dove ha già sguainato la spada contro il gigante [[wun-weg-wun-dar-wun|Wun Wun]]. Alle nozze di [[alys-karstark|Alys Karstark]] e [[sigorn|Sigorn]], Patrek è furioso: pensa che sarebbe stato per Alys un marito migliore del Magnar. È ostile verso l’attendente Satin.',
+        en: 'Ser Patrek of King’s Mountain has lost his lands in the south since [[stannis-baratheon|Stannis]] sailed for the Wall. A knight of Queen [[selyse-baratheon|Selyse]]’s, he escorts her to Castle Black, where he has already drawn his sword on the giant [[wun-weg-wun-dar-wun|Wun Wun]]. At the wedding of [[alys-karstark|Alys Karstark]] and [[sigorn|Sigorn]], Patrek is angry, thinking he would have made Alys a better husband than the Magnar. He is hostile towards the steward Satin.',
       },
     ),
     inBooks(
       [57, 341],
       { it: 'Ai piedi della torre', en: 'At the foot of the tower' },
       {
-        it: 'La regina [[selyse-baratheon|Selyse]] decide che ser Patrek sposerà [[val|Val]]. Il Lord Comandante [[jon-snow|Jon Snow]] spiega che tra il popolo libero un uomo deve rapire la propria sposa e dimostrare la sua forza. Poco dopo Patrek viene ucciso alla Torre di Hardin, dove vive Val, dal gigante [[wun-weg-wun-dar-wun|Wun Wun]] che la sorveglia: il gigante strappa al cavaliere il braccio della spada e ne sbatte il corpo contro la torre.',
-        en: 'Queen [[selyse-baratheon|Selyse]] decides that Ser Patrek shall marry [[val|Val]]. Lord Commander [[jon-snow|Jon Snow]] explains that among the free folk a man must steal his wife and prove his strength. Soon after, Patrek is killed at Hardin’s Tower, where Val is staying, by the giant [[wun-weg-wun-dar-wun|Wun Wun]] who guards it: the giant tears off the knight’s sword arm and smashes his body against the tower.',
+        it: 'La regina [[selyse-baratheon|Selyse]] decide che ser Patrek sposerà [[val|Val]]; Patrek è invaghito di Val dal suo ritorno. Il Lord Comandante [[jon-snow|Jon Snow]] spiega che tra il popolo libero un uomo deve rapire la propria sposa e dimostrare la sua forza. Poco dopo Patrek viene ucciso alla Torre di Hardin, dove vive Val, dal gigante [[wun-weg-wun-dar-wun|Wun Wun]] che la sorveglia: il gigante strappa al cavaliere il braccio della spada e ne sbatte il corpo contro la torre.',
+        en: 'Queen [[selyse-baratheon|Selyse]] decides that Ser Patrek shall marry [[val|Val]]; Patrek has been taken with Val since her return. Lord Commander [[jon-snow|Jon Snow]] explains that among the free folk a man must steal his wife and prove his strength. Soon after, Patrek is killed at Hardin’s Tower, where Val is staying, by the giant [[wun-weg-wun-dar-wun|Wun Wun]] who guards it: the giant tears off the knight’s sword arm and smashes his body against the tower.',
       },
     ),
   ],
   'gerrick-kingsblood': [
     inBooks(
       [57, 341],
-      { it: 'Re dei Bruti', en: 'King of the Wildlings' },
+      { it: 'Re dei bruti', en: 'King of the Wildlings' },
       {
-        it: 'Gerrick ha attraversato la Barriera con il popolo libero di [[tormund|Tormund]], consegnando come ostaggio il figlio dai capelli rossi. Quando presta giuramento porta con sé le tre figlie, e il Lord Comandante [[jon-snow|Jon Snow]] accetta di presentarle alla regina [[selyse-baratheon|Selyse]]. La regina veste Gerrick con abiti del marito, [[stannis-baratheon|Stannis]], e lo acclama Re dei Bruti, discendente in linea maschile ininterrotta da Raymun Barbarossa, e ser [[axell-florent|Axell Florent]] lo presenta con questo titolo. Selyse promette in sposa le figlie di Gerrick ad Axell e a due uomini della regina. Tormund dubita di quella discendenza.',
+        it: 'Gerrick ha attraversato la Barriera con il popolo libero di [[tormund|Tormund]], consegnando come ostaggio il figlio dai capelli rossi. Quando presta giuramento porta con sé le tre figlie, e il Lord Comandante [[jon-snow|Jon Snow]] accetta di presentarle alla regina [[selyse-baratheon|Selyse]]. La regina veste Gerrick con abiti del marito, [[stannis-baratheon|Stannis]], e lo acclama Re dei bruti, discendente in linea maschile ininterrotta da Raymun Barbarossa, e ser [[axell-florent|Axell Florent]] lo presenta con questo titolo. Selyse promette in sposa le figlie di Gerrick ad Axell e a due uomini della regina. Tormund dubita di quella discendenza.',
         en: 'Gerrick has come through the Wall with [[tormund|Tormund]]’s free folk, giving up his red-haired son as one of the hostages. When Gerrick swears his oath, he brings his three daughters, and Lord Commander [[jon-snow|Jon Snow]] agrees to present them to Queen [[selyse-baratheon|Selyse]]. The queen dresses Gerrick in clothes of her husband, [[stannis-baratheon|Stannis]], and hails him King of the Wildlings, of the unbroken male line of Raymun Redbeard, and Ser [[axell-florent|Axell Florent]] presents him so. Selyse betroths Gerrick’s daughters to Axell and two queen’s men. Tormund doubts the claim.',
       },
     ),
