@@ -9520,7 +9520,7 @@ const wall6 = {
   // Eddison Tollett, the show.
   edJon51: {
     character: 'jon-snow',
-    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
       en: 'His friend and Lord Commander, killed by the mutineers. Edd closes Jon’s eyes, curses Alliser and wants revenge.',
       it: 'Il suo amico e Lord Comandante, ucciso dagli ammutinati. Edd gli chiude gli occhi, maledice Alliser e vuole vendetta.',
@@ -9626,7 +9626,7 @@ const wall6 = {
   // Davos Seaworth, the show.
   daJon51: {
     character: 'jon-snow',
-    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
       en: 'The Lord Commander, killed by his own brothers. Davos finds Jon’s body and holds a room with the brothers still loyal to Jon.',
       it: 'Il Lord Comandante, ucciso dai suoi stessi confratelli. Davos trova il corpo di Jon e si barrica in una stanza con i confratelli ancora fedeli a Jon.',
@@ -9730,7 +9730,7 @@ const wall6 = {
   },
   daStannis54: {
     character: 'stannis-baratheon',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'The king, routed outside Winterfell. Brienne says she executed Stannis there.',
       it: 'Il re, sconfitto fuori da Grande Inverno. Brienne dice di averlo giustiziato lì.',
@@ -9819,7 +9819,7 @@ const wall6 = {
   // Melisandre, the show.
   mlJon51: {
     character: 'jon-snow',
-    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
       en: 'The Lord Commander, killed by the mutineers. She says she saw Jon fighting at Winterfell in her flames.',
       it: 'Il Lord Comandante, ucciso dagli ammutinati. Lei dice di aver visto nelle fiamme Jon combattere a Grande Inverno.',
@@ -9851,7 +9851,7 @@ const wall6 = {
   },
   mlStannis53: {
     character: 'stannis-baratheon',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'The king she followed, who she now says was not the prince who was promised.',
       it: 'Il re che ha seguito, che ora lei dice non essere il principe promesso.',
@@ -10399,7 +10399,7 @@ const wall6 = {
   },
   lbMance282: {
     character: 'mance-rayder',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'The King-Beyond-the-Wall, taken during the parley and burned in a cage at Castle Black.',
       it: 'Il Re oltre la Barriera, catturato durante il colloquio e bruciato in una gabbia a Castello Nero.',
@@ -10435,6 +10435,30 @@ const wall6 = {
     summary: {
       en: 'The Lord Commander, who has sent Edd from Castle Black as steward and second in command of a castle he mans with wildlings.',
       it: 'Il Lord Comandante, che ha mandato Edd via da Castello Nero come attendente e secondo in comando di un castello che presidia con i bruti.',
+    },
+  },
+  daStannis51: {
+    character: 'stannis-baratheon',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'The king, whose army the Boltons rout outside Winterfell.',
+      it: 'Il re, il cui esercito viene sbaragliato dai Bolton davanti a Grande Inverno.',
+    },
+  },
+  mlStannis51: {
+    character: 'stannis-baratheon',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'The king, whose camp she flees before his battle.',
+      it: 'Il re, dal cui campo fugge prima della battaglia.',
+    },
+  },
+  mlSelyse51: {
+    character: 'selyse-baratheon',
+    type: { en: 'Late queen', it: 'Regina defunta' },
+    summary: {
+      en: 'The queen, who hangs herself after Shireen’s burning.',
+      it: 'La regina, che si impicca dopo il rogo di Shireen.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -13983,10 +14007,10 @@ export const season2Relationships = {
       source: 'episode',
       value: [
         wall6.mlJon51,
-        wall5.mlStannis50,
+        wall6.mlStannis51,
         wall6.mlDavos51,
         wall5.mlShireen49,
-        wall5.mlSelyse50,
+        wall6.mlSelyse51,
       ],
     },
     {
@@ -13996,9 +14020,9 @@ export const season2Relationships = {
       value: [
         wall6.mlDavos52,
         wall6.mlJon52,
-        wall5.mlStannis50,
+        wall6.mlStannis51,
         wall5.mlShireen49,
-        wall5.mlSelyse50,
+        wall6.mlSelyse51,
       ],
     },
     {
@@ -14010,7 +14034,7 @@ export const season2Relationships = {
         wall6.mlStannis53,
         wall6.mlDavos53,
         wall5.mlShireen49,
-        wall5.mlSelyse50,
+        wall6.mlSelyse51,
       ],
     },
     {
@@ -14448,7 +14472,7 @@ export const season2Relationships = {
         wall6.daAlliser51,
         wall6.daEdd51,
         wall6.daMelisandre51,
-        wall5.daStannis50,
+        wall6.daStannis51,
       ],
     },
     {

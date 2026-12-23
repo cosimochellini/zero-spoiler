@@ -22,6 +22,44 @@ import {
 // one that moves with the pin.
 const PINS: RelationshipPin[] = [
   {
+    owner: 'tormund',
+    person: 'mance-rayder',
+    unit: 'chapter',
+    at: 282,
+    order: 52,
+    words: {
+      en: 'burned in a cage at Castle Black',
+      it: 'bruciato in una gabbia a Castello Nero',
+    },
+  },
+  {
+    owner: 'tormund',
+    person: 'mance-rayder',
+    unit: 'chapter',
+    at: 303,
+    order: 55,
+    words: { en: 'broke the free folk.', it: 'spezzato il popolo libero.' },
+  },
+  {
+    owner: 'tormund',
+    person: 'mance-rayder',
+    unit: 'episode',
+    at: 51,
+    order: 344,
+    words: {
+      en: 'Stannis had Mance burned',
+      it: 'Stannis ha fatto bruciare Mance',
+    },
+  },
+  {
+    owner: 'patrek-of-kings-mountain',
+    person: 'val',
+    unit: 'chapter',
+    at: 325,
+    order: 58,
+    words: { en: 'back at Castle Black', it: 'tornata a Castello Nero' },
+  },
+  {
     owner: 'cotter-pyke',
     person: 'stannis-baratheon',
     unit: 'chapter',
@@ -2126,6 +2164,158 @@ interface Refreshed {
 
 const REFRESHED: Refreshed[] = [
   {
+    owner: 'alliser-thorne',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 51,
+    fresh: { en: 'Late Lord Commander · ', it: 'Defunto Lord comandante · ' },
+    stale: { en: [], it: [] },
+  },
+  {
+    owner: 'davos-seaworth',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 51,
+    fresh: { en: 'Late Lord Commander · ', it: 'Defunto Lord comandante · ' },
+    stale: { en: [], it: [] },
+  },
+  {
+    owner: 'eddison-tollett',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 51,
+    fresh: { en: 'Late Lord Commander · ', it: 'Defunto Lord comandante · ' },
+    stale: { en: [], it: [] },
+  },
+  {
+    owner: 'melisandre',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 51,
+    fresh: { en: 'Late Lord Commander · ', it: 'Defunto Lord comandante · ' },
+    stale: { en: [], it: [] },
+  },
+  {
+    owner: 'olly',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 51,
+    fresh: { en: 'Late Lord Commander · ', it: 'Defunto Lord comandante · ' },
+    stale: { en: [], it: [] },
+  },
+  {
+    owner: 'othell-yarwyck',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 51,
+    fresh: { en: 'Late Lord Commander · ', it: 'Defunto Lord comandante · ' },
+    stale: { en: [], it: [] },
+  },
+  {
+    owner: 'melisandre',
+    person: 'selyse-baratheon',
+    unit: 'episode',
+    at: 53,
+    fresh: { en: 'Late queen · ', it: 'Regina defunta · ' },
+    stale: {
+      en: ['Queen · The queen, who hangs'],
+      it: ['Regina · La regina, che si impicca'],
+    },
+  },
+  {
+    owner: 'tormund',
+    person: 'mance-rayder',
+    unit: 'chapter',
+    at: 282,
+    fresh: { en: 'Late king · ', it: 'Re defunto · ' },
+    stale: {
+      en: ['King · The King-Beyond-the-Wall, taken'],
+      it: ['Re · Il Re oltre la Barriera, catturato'],
+    },
+  },
+  {
+    owner: 'lord-of-bones',
+    person: 'mance-rayder',
+    unit: 'chapter',
+    at: 282,
+    fresh: { en: 'Late king · ', it: 'Re defunto · ' },
+    stale: {
+      en: ['King · The King-Beyond-the-Wall, taken during'],
+      it: ['Re · Il Re oltre la Barriera, catturato durante'],
+    },
+  },
+  {
+    owner: 'davos-seaworth',
+    person: 'stannis-baratheon',
+    unit: 'episode',
+    at: 51,
+    fresh: { en: 'Late king · ', it: 'Re defunto · ' },
+    stale: {
+      en: ['King · The king, whose army'],
+      it: ['Re · Il re, il cui esercito'],
+    },
+  },
+  {
+    owner: 'davos-seaworth',
+    person: 'stannis-baratheon',
+    unit: 'episode',
+    at: 54,
+    fresh: { en: 'Late king · ', it: 'Re defunto · ' },
+    stale: { en: ['King · The king, routed'], it: ['Re · Il re, sconfitto'] },
+  },
+  {
+    owner: 'melisandre',
+    person: 'stannis-baratheon',
+    unit: 'episode',
+    at: 51,
+    fresh: { en: 'Late king · ', it: 'Re defunto · ' },
+    stale: {
+      en: ['King · The king, whose camp'],
+      it: ['Re · Il re, dal cui campo'],
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'stannis-baratheon',
+    unit: 'episode',
+    at: 53,
+    fresh: { en: 'Late king · ', it: 'Re defunto · ' },
+    stale: {
+      en: ['King · The king she followed, who she now'],
+      it: ['Re · Il re che ha seguito, che ora'],
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'selyse-baratheon',
+    unit: 'episode',
+    at: 51,
+    fresh: { en: 'Late queen · ', it: 'Regina defunta · ' },
+    stale: {
+      en: ['Queen · The queen, who hangs'],
+      it: ['Regina · La regina, che si impicca'],
+    },
+  },
+  {
+    owner: 'tormund',
+    person: 'mance-rayder',
+    unit: 'episode',
+    at: 51,
+    fresh: { en: 'Late king · ', it: 'Re defunto · ' },
+    stale: {
+      en: ['King · The King-Beyond-the-Wall. Stannis'],
+      it: ['Re · Il Re oltre la Barriera. Stannis'],
+    },
+  },
+  {
+    owner: 'patrek-of-kings-mountain',
+    person: 'val',
+    unit: 'chapter',
+    at: 325,
+    fresh: { en: 'back at Castle Black', it: 'tornata a Castello Nero' },
+    stale: { en: [], it: [] },
+  },
+  {
     owner: 'cotter-pyke',
     person: 'stannis-baratheon',
     unit: 'chapter',
@@ -3232,6 +3422,18 @@ describe.each(LOCALES)(
       }
     })
 
+    it('keeps Val off Patrek’s page while she is away from Castle Black', () => {
+      for (const count of [321, 322, 323, 324]) {
+        expect(
+          people('patrek-of-kings-mountain', ['chapter', count], locale),
+          String(count),
+        ).not.toContain('val')
+      }
+      expect(
+        people('patrek-of-kings-mountain', ['chapter', 325], locale),
+      ).toContain('val')
+    })
+
     it.each(BOOKS_ONLY)('gives %s no page for a show reader', (owner) => {
       for (const count of [51, 60, 73]) {
         expect(people(owner, ['episode', count], locale)).toStrictEqual([])
@@ -3293,7 +3495,7 @@ describe.each(LOCALES)(
       expect(
         people('patrek-of-kings-mountain', ['chapter', 344], locale),
       ).toStrictEqual(
-        people('patrek-of-kings-mountain', ['chapter', 321], locale),
+        people('patrek-of-kings-mountain', ['chapter', 325], locale),
       )
     })
 

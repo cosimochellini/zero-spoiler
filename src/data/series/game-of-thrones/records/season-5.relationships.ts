@@ -2841,6 +2841,14 @@ const wall6 = {
       it: 'L’amico di Jon, che un tempo ha detto a Olly che Jon torna sempre. Sam è partito per la Cittadella.',
     },
   },
+  olJonLate51: {
+    character: 'jon-snow',
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
+    summary: {
+      en: 'The Lord Commander he serves. Olly brings Jon out with word of Jon’s uncle, and is the last to stab him.',
+      it: 'Il Lord Comandante che serve. Olly attira Jon fuori con una notizia sullo zio di Jon, ed è l’ultimo a pugnalarlo.',
+    },
+  },
 } satisfies Record<string, Relationship>
 
 export const season5Relationships = {
@@ -3832,7 +3840,7 @@ export const season5Relationships = {
       chapter: 344,
       source: 'episode',
       value: [
-        wall.olJon50,
+        wall6.olJonLate51,
         wall.olAlliser50,
         wall.olTormund48,
         wall6.olSam52,

@@ -5438,6 +5438,22 @@ const wall6 = {
       it: 'Il corvo che le ha detto che non poteva portare da Mance il figlio di sua sorella. Ora Jon è Lord Comandante.',
     },
   },
+  toMance51: {
+    character: 'mance-rayder',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'The late King-Beyond-the-Wall. Stannis had Mance burned for refusing to kneel, and an arrow from Jon ended it.',
+      it: 'Il defunto Re oltre la Barriera. Stannis ha fatto bruciare Mance perché rifiutava di inginocchiarsi, e una freccia di Jon ha posto fine a tutto.',
+    },
+  },
+  toMance282: {
+    character: 'mance-rayder',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'The King-Beyond-the-Wall, taken when Stannis’s knights broke the free folk, and burned in a cage at Castle Black.',
+      it: 'Il Re oltre la Barriera, catturato quando i cavalieri di Stannis hanno spezzato il popolo libero, e bruciato in una gabbia a Castello Nero.',
+    },
+  },
 } satisfies Record<string, Relationship>
 
 export const season3Relationships = {
@@ -7260,6 +7276,18 @@ export const season3Relationships = {
         wall4.toYgritte39,
       ],
     },
+    // Stage 6, the Wall (#1964): episode 51 opens with Mance typed as the late king.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall5.toJon50,
+        wall5.toAlliser49,
+        wall6.toMance51,
+        wall4.toYgritte39,
+      ],
+    },
     // Stage 6, the Wall (#1964): the show from "Home" (52) to "The Winds of
     // Winter" (60); the books' Jon XI (325), XII (330) and XIII (341). See
     // `wall6`.
@@ -7272,7 +7300,7 @@ export const season3Relationships = {
         wall6.toAlliser52,
         wall6.toJon52,
         wall6.toOlly52,
-        wall5.toMance41,
+        wall6.toMance51,
       ],
     },
     {
@@ -7284,7 +7312,7 @@ export const season3Relationships = {
         wall6.toAlliser53,
         wall6.toOlly53,
         wall6.toEdd52,
-        wall5.toMance41,
+        wall6.toMance51,
       ],
     },
     {
@@ -7296,7 +7324,7 @@ export const season3Relationships = {
         wall6.toAlliser53,
         wall6.toOlly53,
         wall6.toEdd52,
-        wall5.toMance41,
+        wall6.toMance51,
       ],
     },
     {
@@ -7307,7 +7335,7 @@ export const season3Relationships = {
         wall6.toJon57,
         wall6.toEdd52,
         wall6.toAlliser53,
-        wall5.toMance41,
+        wall6.toMance51,
         wall4.toYgritte39,
       ],
     },
@@ -7319,7 +7347,7 @@ export const season3Relationships = {
         wall6.toSmalljon59,
         wall6.toDavos59,
         wall6.toJon59,
-        wall5.toMance41,
+        wall6.toMance51,
         wall4.toYgritte39,
       ],
     },
@@ -7332,7 +7360,7 @@ export const season3Relationships = {
         wall6.toJon60,
         wall6.toDavos59,
         wall6.toSmalljon59,
-        wall5.toMance41,
+        wall6.toMance51,
       ],
     },
     // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
@@ -7340,6 +7368,30 @@ export const season3Relationships = {
     {
       episode: 51,
       chapter: 272,
+      source: 'chapter',
+      value: [
+        wall4.toJon217,
+        wall6.toMance272,
+        wall6.toStannis272,
+        wall4.toYgritte199,
+      ],
+    },
+    // Jon III (282): Mance burns in a cage, as the reader believes.
+    {
+      episode: 52,
+      chapter: 282,
+      source: 'chapter',
+      value: [
+        wall4.toJon217,
+        wall6.toMance282,
+        wall6.toStannis272,
+        wall4.toYgritte199,
+      ],
+    },
+    // Melisandre I (303): the man in the cage was not Mance.
+    {
+      episode: 55,
+      chapter: 303,
       source: 'chapter',
       value: [
         wall4.toJon217,

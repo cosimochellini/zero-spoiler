@@ -390,14 +390,6 @@ const wall = {
       it: 'Il gigante contro cui ha sguainato la spada all’arrivo della regina a Castello Nero. Jon lo ha avvertito che il gigante è protetto dal diritto dell’ospite.',
     },
   },
-  paVal321: {
-    character: 'val',
-    type: { en: 'Woman he admires', it: 'Donna che ammira' },
-    summary: {
-      en: 'Dalla’s sister, whom he is smitten with.',
-      it: 'La sorella di Dalla, di cui si è invaghito.',
-    },
-  },
   // Gerrick Kingsblood: Jon XIII (341), his gate (A Wiki of Ice and Fire,
   // Chapter 69 and Gerrick Kingsblood).
   geSelyse341: {
@@ -430,6 +422,14 @@ const wall = {
     summary: {
       en: 'The Lord Commander, who agreed to present Gerrick’s three daughters to the queen.',
       it: 'Il Lord Comandante, che ha accettato di presentare alla regina le tre figlie di Gerrick.',
+    },
+  },
+  paVal325: {
+    character: 'val',
+    type: { en: 'Woman he admires', it: 'Donna che ammira' },
+    summary: {
+      en: 'Dalla’s sister, back at Castle Black, whom he is smitten with.',
+      it: 'La sorella di Dalla, tornata a Castello Nero, di cui si è invaghito.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -606,11 +606,18 @@ export const season6Relationships = {
       episode: 57,
       chapter: 321,
       source: 'chapter',
+      value: [wall.paSelyse321, wall.paAlys321, wall.paWunWun321],
+    },
+    // Jon XI (325): Val is back at Castle Black.
+    {
+      episode: 58,
+      chapter: 325,
+      source: 'chapter',
       value: [
         wall.paSelyse321,
         wall.paAlys321,
         wall.paWunWun321,
-        wall.paVal321,
+        wall.paVal325,
       ],
     },
   ],

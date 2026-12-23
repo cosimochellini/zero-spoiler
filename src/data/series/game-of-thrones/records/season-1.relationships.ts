@@ -33725,6 +33725,22 @@ const wall6 = {
       it: 'Il re, partito dalla Barriera per conquistare i clan delle montagne e prendere Deepwood Motte, come gli ha consigliato Jon.',
     },
   },
+  alJonLate51: {
+    character: 'jon-snow',
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
+    summary: {
+      en: 'The Lord Commander he killed. Alliser tells the brothers why the mutineers did it, and most of them side with Alliser.',
+      it: 'Il Lord Comandante che ha ucciso. Alliser spiega ai confratelli perché gli ammutinati lo hanno fatto, e quasi tutti si schierano con Alliser.',
+    },
+  },
+  otJonLate51: {
+    character: 'jon-snow',
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
+    summary: {
+      en: 'The Lord Commander who brought the free folk through the Wall. Othell is among the brothers who stab Jon, for the Watch, and leave him in the snow.',
+      it: 'Il Lord Comandante che ha fatto passare i bruti oltre la Barriera. Othell è tra i confratelli che pugnalano Jon, per i Guardiani, e lo lasciano nella neve.',
+    },
+  },
 } satisfies Record<string, Relationship>
 
 export const season1Relationships = {
@@ -41438,7 +41454,7 @@ export const season1Relationships = {
       chapter: 344,
       source: 'episode',
       value: [
-        wall6.alJon51,
+        wall6.alJonLate51,
         wall6.alDavos51,
         wall5.alOlly50,
         wall5.alTormund49,
@@ -41883,7 +41899,12 @@ export const season1Relationships = {
       episode: 51,
       chapter: 344,
       source: 'episode',
-      value: [wall5.otJon50, wall5.otAlliser50, wall5.otOlly50, wall6.otSam53],
+      value: [
+        wall6.otJonLate51,
+        wall5.otAlliser50,
+        wall5.otOlly50,
+        wall6.otSam53,
+      ],
     },
     // Stage 6, the Wall (#1964): his hanging in "Oathbreaker" (53); the
     // books' Jon VIII (311) and Jon XIII (341). See `wall6`.
