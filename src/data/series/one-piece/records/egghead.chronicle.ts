@@ -110,8 +110,8 @@ const SCIENCE_AND_DEFENCE: Timeline<Story> = [
     value: {
       title: { it: 'Scienza e Difesa', en: 'Science and Defence' },
       body: {
-        it: 'Nella stanza di Mary Geoise dove siedono i Cinque Astri di Saggezza entra Garling, e gli Astri gli dicono di badare alle buone maniere. Ha ricevuto un ordine, spiega: da ora in poi [[york|York]] è ai suoi diretti comandi, e il titolo di Dio Guerriero della Scienza e della Difesa, finora di [[jaygarcia-saturn|Saturn]], passa a lui. Gli Astri dicono che è impossibile. Garling li avverte che il mondo sta entrando in un’epoca di guerre e disordini senza precedenti, e chiede ai suoi compagni Astri di lavorare con lui per migliorarlo.',
-        en: 'In the room at Mary Geoise where the Five Elders sit, Garling walks in, and the Elders tell him to mind his manners. He has received an order, he says: from now on [[york|York]] is under his direct command, and the title of Warrior God of Science and Defence, held until now by [[jaygarcia-saturn|Saturn]], passes to him. The Elders call it impossible. Garling warns them that the world is entering an age of war and turmoil like no other, and asks his fellow Elders to work with him to better it.',
+        it: 'A Mary Geoise Garling si presenta agli Astri di Saggezza e annuncia di essere diventato uno di loro. Ora è il Dio Guerriero della Scienza e della Difesa, e prende il posto che era di [[jaygarcia-saturn|Saturn]]. Saturn ha fallito su Egghead, e per questo [[im|Im]] lo uccide: il suo corpo avvizzisce finché non ne resta che uno scheletro.',
+        en: 'At Mary Geoise, Garling meets the Elders and announces that he has joined them. He is now the Warrior God of Science and Defence, and he takes the place that was [[jaygarcia-saturn|Saturn]]’s. Saturn has failed on Egghead, and for that [[im|Im]] kills him: he withers away until only a skeleton is left.',
       },
     },
   },
@@ -398,10 +398,13 @@ export const eggheadChronicles = {
     {
       episode: 1118,
       value: {
-        title: { it: 'Le diciannove armi', en: 'The nineteen weapons' },
+        title: {
+          it: 'La regina mai tornata',
+          en: 'The queen who never returned',
+        },
         body: {
-          it: 'Davanti al Trono Vuoto, [[nefertari-cobra|Cobra]] interroga i Cinque Astri di Saggezza su una regina della sua famiglia. Ottocento anni fa venti sovrani fondarono il Governo Mondiale e si trasferirono a Mary Geoise, ricorda, ma la regina Lili della famiglia Nefertari tornò ad Alabasta, ed è per questo che intorno al trono ci sono solo diciannove armi. Eppure nessun libro scritto dopo il Secolo Vuoto la nomina: a casa non arrivò mai, e al suo posto regnò il fratello minore. Gli Astri rispondono che la credevano tornata a casa e che non sanno altro. Poi [[im|Im]] compare davanti a loro e pronuncia il suo nome.',
-          en: 'In front of the Empty Throne, [[nefertari-cobra|Cobra]] asks the Five Elders about a queen of his own family. Eight hundred years ago twenty monarchs founded the World Government and moved to Mary Geoise, he recalls, but Queen Lili of the Nefertari family went back to Alabasta, which is why only nineteen weapons surround the throne. Yet no book written after the Void Century mentions her: she never reached home, and her younger brother ruled in her place. The Elders say they thought she had gone home and know nothing more. Then [[im|Im]] appears before them and says her name.',
+          it: 'Davanti al Trono Vuoto, [[nefertari-cobra|Cobra]] chiede ai Cinque Astri di Saggezza della regina Lili, sua antenata. Ottocento anni fa, dice, venti sovrani fondarono il Governo Mondiale, e lei fu l’unica a non diventare un Drago Celeste: ripartì per Alabasta. Nessun documento del regno successivo al Secolo Vuoto la nomina, e Cobra vuole sapere perché. Gli Astri rispondono che non lo sanno. Poi [[im|Im]] compare e si siede sul Trono Vuoto.',
+          en: 'In front of the Empty Throne, [[nefertari-cobra|Cobra]] asks the Five Elders about Queen Lili, his ancestor. Eight hundred years ago, he says, twenty monarchs founded the World Government, and she was the only one who did not become a Celestial Dragon: she set off back to Alabasta. No record of the kingdom from after the Void Century mentions her, and Cobra wants to know why. The Elders say they do not know. Then [[im|Im]] appears and sits on the Empty Throne.',
         },
       },
     },
@@ -409,13 +412,10 @@ export const eggheadChronicles = {
       episode: 1119,
       chapter: 1085,
       value: {
-        title: {
-          it: 'La firma sulla lettera',
-          en: 'The signature on the letter',
-        },
+        title: { it: 'Il nome completo', en: 'The full name' },
         body: {
-          it: '[[im|Im]] dice a [[nefertari-cobra|Cobra]] che D. è il nome di chi un tempo si oppose a loro, e che tutto risale all’errore della regina Lili, ottocento anni fa: senza quello, i Poneglyph non sarebbero sparsi per il mondo. Se fu uno sbaglio o un piano, dice Im, la risposta deve trovarsi nella lettera che lei mandò ad Alabasta. Sapendo che non uscirà vivo da quella stanza, Cobra rivela come è firmata la lettera: Nefertari D. Lili. Morente, ne affida le parole a [[sabo|Sabo]]: i Poneglyph, la bandiera dell’alba e il suo nome completo.',
-          en: '[[im|Im]] tells [[nefertari-cobra|Cobra]] that D. is the name of those who once opposed them, and that it all goes back to Queen Lili’s blunder eight hundred years ago: without it, the Poneglyphs would not be scattered across the world. Whether it was a mistake or a plan, Im says, the answer must be in the letter she sent to Alabasta. Knowing he will not leave the room alive, Cobra says how the letter is signed: Nefertari D. Lili. Dying, he passes its words on to [[sabo|Sabo]]: the Poneglyphs, the flag of the dawn, and her full name.',
+          it: '[[im|Im]] dice a [[nefertari-cobra|Cobra]] che D. è il nome di chi un tempo si oppose a loro, e dà la colpa alla regina Lili: è per ciò che fece ottocento anni fa che i Poneglyph sono sparsi per il mondo. Se fu un errore o un piano, Im non sa dirlo. I Cinque Astri di Saggezza mettono mano alle armi, e Cobra, sapendo che morirà comunque, rivela il nome completo della regina: Nefertari D. Lili. [[sabo|Sabo]], che stava ascoltando, cerca di portarlo via. Prima di morire, Cobra gli chiede di dire a [[monkey-d-luffy|Rufy]] e [[nefertari-vivi|Bibi]] che tutta la famiglia Nefertari porta la D.',
+          en: '[[im|Im]] tells [[nefertari-cobra|Cobra]] that D. is the name of those who once opposed them, and blames Queen Lili: because of what she did eight hundred years ago, the Poneglyphs are scattered across the world. Whether it was a mistake or a plan, Im cannot say. The Five Elders ready their weapons, and Cobra, knowing he will die anyway, reveals her full name: Nefertari D. Lili. [[sabo|Sabo]], who has been listening, tries to get him out. Before he dies, Cobra asks him to tell [[monkey-d-luffy|Luffy]] and [[nefertari-vivi|Vivi]] that the whole Nefertari family bears the D.',
         },
       },
     },
@@ -424,20 +424,20 @@ export const eggheadChronicles = {
     {
       episode: 1120,
       value: {
-        title: { it: 'Il giudice', en: 'The judge' },
+        title: { it: 'L’esecuzione', en: 'The execution' },
         body: {
-          it: 'A Mary Geoise un Drago Celeste è appena stato giustiziato, e il resto del mondo non lo saprà mai. Intorno, gli altri nobili si lamentano perché il cibo sta finendo. Il giudice è stato un tempo un campione su un’isola chiamata God Valley, e oggi è il comandante supremo dei Cavalieri di Dio: San Figarland Garling. Il giustiziato è [[donquixote-mjosgard|Myosgard]], che aveva difeso gli uomini-pesce. Chi difende la feccia, dice Garling, vale meno della feccia che protegge.',
-          en: 'At Mary Geoise a Celestial Dragon has just been executed, and the rest of the world will never hear of it. Around the execution, the other nobles complain that their food is running out. The judge was once a champion on an island called God Valley and is now the Supreme Commander of the Knights of God: Saint Figarland Garling. The man executed is [[donquixote-mjosgard|Mjosgard]], who defended the fish-men. Anyone who defends scum, Garling says, is lower than the scum he protects.',
+          it: 'A Mary Geoise [[donquixote-mjosgard|Myosgard]] è stato giustiziato per aver difeso la famiglia reale del Regno di Ryugu contro un altro Nobile Mondiale. A eseguire la condanna è stato San Figarland Garling, comandante supremo dei Cavalieri di Dio. Intanto i Draghi Celesti si lamentano perché il cibo sta finendo.',
+          en: 'At Mary Geoise, [[donquixote-mjosgard|Mjosgard]] has been executed for standing up for the royal family of the Ryugu Kingdom against another World Noble. The man who carried out the execution is Saint Figarland Garling, Supreme Commander of the Knights of God. Meanwhile the Celestial Dragons are complaining that their food is running out.',
         },
       },
     },
     {
       episode: 1129,
       value: {
-        title: { it: 'Falsa partenza', en: 'A false start' },
+        title: { it: 'Prima della caccia', en: 'Before the hunt' },
         body: {
-          it: 'Nei ricordi di [[bartholomew-kuma|Kuma]], trentotto anni fa nel West Blue, i Draghi Celesti aprono la loro gara di caccia su God Valley, un’isola che non fa parte del Governo Mondiale, e la preda è la sua gente. Quando il re dell’isola protesta che vogliono uccidere il suo popolo per divertimento, Garling lo abbatte prima che la caccia sia cominciata. Il presentatore annuncia una falsa partenza: Garling, un Cavaliere di Dio e tra i favoriti, partirà da meno diecimila punti. Lui risponde che l’handicap renderà la gara più interessante.',
-          en: 'In the memories of [[bartholomew-kuma|Kuma]], thirty-eight years ago in the West Blue, the Celestial Dragons open their hunting competition on God Valley, an island outside the World Government, and its people are the prey. When the island’s king protests that they mean to kill his people for sport, Garling strikes him down before the hunt has started. The announcer calls a false start: Garling, a Knight of God and a favourite to win, will begin on minus ten thousand points. He answers that the handicap will make the competition more interesting.',
+          it: 'Nel racconto del passato di [[bartholomew-kuma|Kuma]], trentotto anni fa, i Draghi Celesti portano i loro schiavi a God Valley per una gara di caccia. L’isola non fa parte del Governo Mondiale, e le prede sono i suoi abitanti. Prima ancora che la gara cominci, Garling, un Cavaliere di Dio, abbatte il re dell’isola.',
+          en: 'In the story of [[bartholomew-kuma|Kuma]]’s past, thirty-eight years ago, the Celestial Dragons bring their slaves to God Valley for a hunting competition. The island does not belong to the World Government, and its people are the prey. Before the competition even begins, Garling, a Knight of God, cuts down the island’s king.',
         },
       },
     },
@@ -519,18 +519,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Resisti e sopravvivi', en: 'Endure and survive' },
         body: {
-          it: 'Su Egghead [[jaygarcia-saturn|Saturn]] chiama [[bartholomew-kuma|Kuma]] l’unico superstite dei Bucanieri, e la storia torna alla nascita di Kuma. Klap si rivolge al medico, che capisce che si tratta del sangue del bambino e promette di non dirlo a nessuno. Anni dopo lo stesso medico piomba in casa: al suo ospedale sono arrivati gli uomini del Governo, Klap deve scappare. Li prendono tutti lo stesso, mentre lui li supplica di lasciare andare moglie e figlio, perché il sangue dei Bucanieri ce l’ha solo lui. Da schiavo, Kuma ritrova il padre ferito e scopre che sua madre è morta. Quando Kuma risponde che anche per lui sarebbe meglio morire, Klap gli dice di resistere: Nika, il Dio del Sole, verrà a portarlo sotto il sole. Nika ride sempre, dice, e ne balla il ritmo. Un Drago Celeste gli spara per il rumore.',
-          en: 'On Egghead, [[jaygarcia-saturn|Saturn]] calls [[bartholomew-kuma|Kuma]] the sole survivor of the Buccaneers, and the story goes back to Kuma’s birth. Clapp turns to the doctor, who guesses it is about the baby’s blood and promises never to tell. Years later the same doctor bursts in: Government men have come to the hospital, and Clapp must run. The family is taken anyway, while Clapp begs them to let his wife and son go, since only he has Buccaneer blood. As a slave, Kuma meets his injured father again and learns that his mother is dead. When Kuma says he would be better off dead too, Clapp tells him to endure: Nika, the Sun God, will come and take him into the sun. Nika is always laughing, he says, and he dances the rhythm. A Celestial Dragon shoots him for the noise.',
-        },
-      },
-    },
-    {
-      episode: 1131,
-      value: {
-        title: { it: 'Dai tempi di tuo padre', en: 'Since your father’s time' },
-        body: {
-          it: 'Nel Regno di Sorbet, ogni domenica [[bartholomew-kuma|Kuma]] cura gli anziani che vengono nella sua chiesa. Uno di loro la frequenta dai tempi di suo padre, e racconta che un giorno l’intera famiglia è sparita e che tutti si sono sentiti sollevati quando Kuma è tornato. I suoi genitori, dice, saranno felici da qualche parte, a vedere il figlio diventato pastore. Anni dopo [[ginny|Ginny]] chiede a Kuma di sposarla, e lui dice di no. Nella testa risente il padre che supplica gli uomini del Governo di lasciare andare moglie e figlio, perché il sangue dei Bucanieri ce l’ha solo lui, e che gli dice che sua madre è morta. Kuma non vuole che Ginny sia infelice.',
-          en: 'In the Sorbet Kingdom, every Sunday [[bartholomew-kuma|Kuma]] treats the old people who come to his church. One of them has been coming since his father’s time, and says the whole family vanished one day and that everyone was relieved when Kuma came back. His parents, the parishioner says, must be happy somewhere to see their son become a pastor. Years later [[ginny|Ginny]] asks Kuma to marry her, and he says no. In his head he hears his father again, begging the Government men to let his wife and child go since only he has Buccaneer blood, and telling him that his mother is dead. Kuma does not want Ginny to be unhappy.',
+          it: 'Su Egghead [[jaygarcia-saturn|Saturn]] rivela che [[bartholomew-kuma|Kuma]] è un Bucaniere, e la storia torna alla sua nascita a Sorbet. Suo padre, Klap, è un Bucaniere, sua madre è un’umana. Il Governo Mondiale li cattura tutti e tre e ne fa degli schiavi. Più tardi Kuma viene a sapere che sua madre è morta. Quando il bambino perde la voglia di vivere, Klap gli dice di resistere: un giorno Nika verrà a liberarlo. Klap balla per tirare su il figlio, e per quel rumore un Nobile Mondiale uccide Klap con un colpo di pistola.',
+          en: 'On Egghead, [[jaygarcia-saturn|Saturn]] reveals that [[bartholomew-kuma|Kuma]] is a Buccaneer, and the story goes back to his birth in Sorbet. His father, Clapp, is a Buccaneer, and his mother is human. The World Government captures all three and makes them slaves. Later Kuma learns that his mother has died. When the boy loses the will to live, Clapp tells him to keep going: one day Nika will come and set him free. Clapp dances to cheer him up, and a World Noble shoots Clapp dead for the noise.',
         },
       },
     },
@@ -541,8 +531,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Soltanto il nord', en: 'Only the north' },
         body: {
-          it: 'Gli anziani che vengono nella chiesa di [[bartholomew-kuma|Kuma]] dicono che il nuovo re, Bekori, non ha cuore: i malati che non possono pagare il tributo celeste finiscono nelle sue prigioni, e un vecchio rinchiuso lì è appena morto di fame. Anni dopo i suoi soldati cominciano a portare via la gente del sud, e Kuma li affronta. A un soldato Bekori spiega la nuova legge: da oggi il Regno di Sorbet è soltanto il nord dell’isola, perché il tributo si calcola sul numero dei cittadini e il sud, pieno di vecchi che pagano poco, trascina giù tutti. Kuma, [[ginny|Ginny]] e i loro amici finiscono in cella. Poi qualcuno assalta il palazzo, Bekori cede e la legge sugli schiavi viene abolita. Ad assaltarlo sono stati [[emporio-ivankov|Ivankov]] e [[monkey-d-dragon|Dragon]].',
-          en: 'The old people who come to [[bartholomew-kuma|Kuma]]’s church say the new king, Bekori, is cold and heartless: the sick who cannot pay the Heavenly Tribute go to his prison, and an old man jailed there has just starved to death. Years later his soldiers start carrying off people from the South, and Kuma fights them. Bekori explains the new law to a soldier: from today only the north of the island is the Sorbet Kingdom, because the tribute is set by the number of citizens and the South, full of old people who pay little, drags everyone down. Kuma, [[ginny|Ginny]] and their friends end up in his cells. Then outsiders storm the palace, Bekori gives in and the slave policy is repealed. The outsiders are [[emporio-ivankov|Ivankov]] and [[monkey-d-dragon|Dragon]].',
+          it: 'Il nuovo re del Regno di Sorbet, Bekori, è un tiranno: chi non può pagare il tributo celeste finisce nella sua prigione. Anni dopo dichiara che il regno è soltanto il nord dell’isola: così il tributo si riduce, e i suoi uomini possono rendere schiava la gente del sud. [[bartholomew-kuma|Kuma]] si ribella e finisce in cella con [[ginny|Ginny]]. Poi i Cacciatori della Libertà, guidati da [[emporio-ivankov|Ivankov]] e [[monkey-d-dragon|Dragon]], si muovono contro Bekori, liberano gli schiavi e mettono fine alla sua legge.',
+          en: 'The new king of the Sorbet Kingdom, Bekori, is a tyrant: those who cannot pay the Heavenly Tribute go to his prison. Years later he declares that only the north of the island is the kingdom, which lowers the tribute and lets his men enslave the people of the South. [[bartholomew-kuma|Kuma]] fights back and ends up in prison with [[ginny|Ginny]]. Then the Freedom Fighters, led by [[emporio-ivankov|Ivankov]] and [[monkey-d-dragon|Dragon]], move against Bekori, free the slaves and put an end to his law.',
         },
       },
     },
@@ -554,8 +544,8 @@ export const eggheadChronicles = {
           en: 'The Solo Revolution',
         },
         body: {
-          it: 'Sedici anni dopo Bekori ci riprova: il sud brucia, e lui spiega che un paese lontano, a est, ha fatto lo stesso e si è guadagnato le lodi dei Draghi Celesti. Quando davanti al castello si radunano i manifestanti, ordina di spararne quattro o cinque. Poi arriva [[bartholomew-kuma|Kuma]]. Bekori gli offre tutta la terra che ha bruciato, poi lo avverte che il Governo Mondiale non tollererà un attacco al re, e Kuma abbatte il castello con un colpo solo. Quella notte resta nella storia come la rivoluzione di un uomo solo. Dall’esilio Bekori sta dietro ai giornali che accusano Kuma di aver bruciato un villaggio e preso il trono con la forza. Poi torna con una flotta della Marina, gridando che il re di questo paese è lui. Kuma affonda tutte le navi.',
-          en: 'Sixteen years later Bekori tries again: the South burns, and he explains that a country far to the east did the same and won the Celestial Dragons’ praise. When protesters gather at the castle gate, he orders four or five of them shot. Then [[bartholomew-kuma|Kuma]] walks in. Bekori offers him all the land he has burned, then warns him that the World Government will not tolerate an attack on a king, and Kuma brings the whole castle down in one blow. The night goes down as the Solo Revolution. From exile Bekori is behind newspaper stories saying Kuma burned a village and took the throne by force. Then he comes back with a Navy fleet, shouting that he is the king of this country. Kuma sinks every ship.',
+          it: 'Anni dopo Bekori ci riprova, stavolta per spazzare via i poveri del sud. [[bartholomew-kuma|Kuma]] va al castello e lo abbatte con un colpo solo: è la rivoluzione di un uomo solo. Bekori, cacciato, sfrutta i suoi legami con il Governo Mondiale per dipingere Kuma come un tiranno che ha preso il trono con la forza. Poi torna con una flotta della Marina, e Kuma affonda tutte le navi.',
+          en: 'Years later Bekori tries again, this time to wipe out the poor of the South. [[bartholomew-kuma|Kuma]] goes to the castle and brings it down in one blow: the Solo Revolution. Bekori, driven out, uses his ties with the World Government to paint Kuma as a tyrant who took the throne by force. Then he comes back with a Navy fleet, and Kuma sinks every ship.',
         },
       },
     },
@@ -564,10 +554,10 @@ export const eggheadChronicles = {
     {
       episode: 1133,
       value: {
-        title: { it: 'Scambiata per Bonney', en: 'Taken for Bonney' },
+        title: { it: 'Chi resta con Bonney', en: 'Who stays with Bonney' },
         body: {
-          it: 'Nella chiesa di [[bartholomew-kuma|Kuma]], [[jewelry-bonney|Bonney]] ha appena scoperto di poter cambiare età e prova a farsi vecchia. Intanto alla porta bussa [[bulldog|Bulldog]], che chiede udienza a re Kuma e dice che sua madre è già dentro: Conney, l’ex regina madre. La vecchina rugosa è proprio quella che Gyogyo ha appena scambiato per Bonney, e Kuma e Gyogyo si scusano; lei risponde che non importa. Bulldog porta la notizia che [[bekori|Bekori]] vuole riprendersi il trono con l’aiuto del Governo Mondiale. Prima di lasciare il paese, Kuma dice a Bonney di fare la brava e di ascoltare Bulldog e Conney.',
-          en: 'In [[bartholomew-kuma|Kuma]]’s church, [[jewelry-bonney|Bonney]] has just found out she can change her age and is trying to make herself old. Meanwhile [[bulldog|Bulldog]] knocks, asks for an audience with King Kuma, and says his mother is already inside: Conney, the former queen dowager. The wrinkled little woman is the one Gyogyo has just taken for Bonney, and Kuma and Gyogyo apologise; she tells them it is fine. Bulldog brings word that [[bekori|Bekori]] means to take back the throne with the World Government behind him. Before he leaves the country, Kuma tells Bonney to be good and to listen to Bulldog and Conney.',
+          it: 'Dopo la rivoluzione di un uomo solo, [[bartholomew-kuma|Kuma]] è il nuovo re di Sorbet, ma continua a vivere nella sua chiesa con [[jewelry-bonney|Bonney]], che ha sviluppato il potere di un frutto del diavolo. Conney arriva alla chiesa con [[bulldog|Bulldog]] per parlare del ritorno di [[bekori|Bekori]], e viene scambiata per Bonney, come se la bambina si fosse trasformata in una vecchia. Bekori vuole riprendersi il trono con l’aiuto della Marina. Kuma sa che fermandolo diventerà un criminale: perciò lascia Bonney a Bulldog e a Conney, due ex regnanti di Sorbet, e va a difendere il paese.',
+          en: 'After the Solo Revolution, [[bartholomew-kuma|Kuma]] is the new king of Sorbet, but he goes on living in his church with [[jewelry-bonney|Bonney]], who has developed a Devil Fruit power. Conney comes to the church with [[bulldog|Bulldog]] to talk about [[bekori|Bekori]]’s return, and she is taken for Bonney, as if the girl had made herself old. Bekori means to take the throne back with the Marines. Kuma knows that stopping him will make him a criminal, so he leaves Bonney with Bulldog and Conney, two former royals of Sorbet, and goes to defend the country.',
         },
       },
     },
@@ -575,10 +565,10 @@ export const eggheadChronicles = {
       episode: 1135,
       chapter: 1101,
       value: {
-        title: { it: 'Il lupo saggio', en: 'A wise wolf' },
+        title: { it: 'Il piano di Conney', en: 'Conney’s plan' },
         body: {
-          it: 'Le lettere di [[bartholomew-kuma|Kuma]] non arrivano, e Conney dice a [[jewelry-bonney|Bonney]] di avere pazienza. Quando Gyogyo le chiede perché i poteri di Bonney debbano restare segreti, risponde che è per prudenza: il lupo saggio nasconde le zanne. Il nono compleanno di Bonney si festeggia con la pizza gigante speciale di nonna Conney. Quando Bonney è guarita e [[alpha|Alpha]] le vieta ancora di uscire, Conney le dice la verità: Alpha e i suoi sono agenti dei servizi segreti del Governo, e Alpha, ubriaca in città, ha detto che la bambina è già guarita. Conney ha già parlato con Gyogyo e gli altri, e manda Bonney al porto. Bonney esce travestita da lei, e quando Alpha arriva a cercarla, Conney le dice di essere Bonney.',
-          en: '[[bartholomew-kuma|Kuma]]’s letters never come, and Conney tells [[jewelry-bonney|Bonney]] to be patient. When Gyogyo asks why Bonney’s powers must be kept secret, she says it is just to be safe: a wise wolf hides its fangs. Bonney’s ninth birthday is celebrated with Grandma Conney’s special giant pizza. When Bonney is cured and [[alpha|Alpha]] still will not let her out, Conney tells her the truth: Alpha and her people are Government intelligence agents, and Alpha, drunk in town, has said that the girl is already cured. Conney has already spoken to Gyogyo and the others, and sends Bonney to the port. Bonney walks out disguised as her, and when Alpha comes looking, Conney tells her that she is Bonney.',
+          it: 'Le lettere di [[bartholomew-kuma|Kuma]] non arrivano mai a [[jewelry-bonney|Bonney]], e Conney dice alla bambina di non mostrare ad [[alpha|Alpha]] il potere del frutto del diavolo. Quando Bonney è guarita e Alpha continua a non lasciarla uscire, Conney scopre che Alpha è un’agente del Governo. Con l’aiuto di alcuni del paese organizza la fuga: Bonney prende l’aspetto di Conney, esce dalla chiesa e si mette in mare per cercare suo padre.',
+          en: '[[bartholomew-kuma|Kuma]]’s letters never reach [[jewelry-bonney|Bonney]], and Conney tells the girl to keep her Devil Fruit power hidden from [[alpha|Alpha]]. When Bonney is cured and Alpha still will not let her out, Conney finds out that Alpha is a Government agent. With the help of some townspeople, she plans the escape: Bonney takes on Conney’s appearance, walks out of the church and sets sail to find her father.',
         },
       },
     },
@@ -587,10 +577,10 @@ export const eggheadChronicles = {
     {
       episode: 1133,
       value: {
-        title: { it: 'Udienza da re Kuma', en: 'An audience with King Kuma' },
+        title: { it: 'Al fianco di re Kuma', en: 'At King Kuma’s side' },
         body: {
-          it: 'Dopo la rivoluzione di un uomo solo, [[bartholomew-kuma|Kuma]] è re soltanto di nome e continua a vivere nella sua vecchia chiesa; a governare il paese dal palazzo è Bulldog, che era re due regni fa. Un giorno bussa alla chiesa e chiede udienza, si presenta a [[jewelry-bonney|Bonney]] come l’aiutante di suo padre e annuncia che sua madre, [[conney|Conney]], è già lì. In giro c’è un giornale secondo cui Kuma ha bruciato un villaggio e preso il trono con la forza. Dietro c’è [[bekori|Bekori]], dice Bulldog: ha il Governo Mondiale dalla sua e si preparano navi da guerra. Kuma risponde che combatterà, e gli chiede di prendere il trono e di proteggere Bonney. Bulldog promette di ricreare per lei le condizioni della chiesa.',
-          en: 'After the Solo Revolution, [[bartholomew-kuma|Kuma]] is king in name only and goes on living in his old church; the country is run from the palace by Bulldog, who was king two reigns ago. One day he knocks at the church and asks for an audience, introduces himself to [[jewelry-bonney|Bonney]] as her father’s aide, and says his mother, [[conney|Conney]], is already there. A newspaper is going round saying Kuma burned a village and took the throne by force. [[bekori|Bekori]] is behind it, Bulldog says: he has the World Government on his side, and warships are being prepared. Kuma answers that he will fight, and asks Bulldog to take the throne and shelter Bonney. Bulldog promises to recreate the church’s conditions for her.',
+          it: '[[bartholomew-kuma|Kuma]] ora è re di Sorbet, e Bulldog, che regnava prima di [[bekori|Bekori]], lo aiuta a svolgere il suo compito. Ma Bekori non si è arreso. Forte dell’appoggio del Governo Mondiale, progetta di tornare con la Marina, mentre Kuma viene dipinto come un tiranno che ha preso il trono con la forza. Kuma va a fermare Bekori e affida [[jewelry-bonney|Bonney]] a Bulldog e a [[conney|Conney]].',
+          en: '[[bartholomew-kuma|Kuma]] is now king of Sorbet, and Bulldog, who reigned before [[bekori|Bekori]], helps him do the job. But Bekori has not given up. With the World Government behind him, he plans to return with the Marines, while Kuma is painted as a tyrant who took the throne by force. Kuma goes to stop Bekori and entrusts [[jewelry-bonney|Bonney]] to Bulldog and [[conney|Conney]].',
         },
       },
     },
@@ -599,10 +589,10 @@ export const eggheadChronicles = {
     {
       episode: 1134,
       value: {
-        title: { it: 'L’infermiera Alpha', en: 'Nurse Alpha' },
+        title: { it: 'L’arrivo di Alpha', en: 'Alpha arrives' },
         body: {
-          it: 'Dopo sei mesi nel laboratorio di [[vegapunk|Vegapunk]], [[bartholomew-kuma|Kuma]] riporta [[jewelry-bonney|Bonney]] alla chiesa di Sorbet, e [[conney|Conney]] dice che tutti saranno felici di badare di nuovo a lei. Allora si fa avanti una donna: per ordine del medico resterà con Bonney finché non sarà guarita del tutto, e ogni giorno le misurerà la febbre e le darà la medicina. È Alpha, un’infermiera. I suoi costruiscono un alloggio davanti alla chiesa, e lei avverte tutti di portare un documento: finché la bambina non è guarita, nessuna persona sospetta può avvicinarla. Prima che Kuma parta, nessuno dei due parla ad alta voce. Il collo di un bambino, pensa lei, non è niente da spezzare. Lo so, pensa lui, non tornerò.',
-          en: 'After six months in [[vegapunk|Vegapunk]]’s laboratory, [[bartholomew-kuma|Kuma]] brings [[jewelry-bonney|Bonney]] back to the church in Sorbet, and [[conney|Conney]] says they will all be happy to look after her again. Then a woman steps forward: by the doctor’s orders she will stay with Bonney until she is fully cured, taking her temperature and giving her medicine every day. She is Alpha, a nurse. Her people build their lodgings in front of the church, and she tells everyone to carry ID, since no suspicious person may come near the girl until she is cured. Before Kuma leaves, neither of them says anything aloud. A child’s neck, she thinks, is nothing to snap. I know, he thinks, I will not come back.',
+          it: 'Dopo sei mesi nel laboratorio di [[vegapunk|Vegapunk]], la cura di [[jewelry-bonney|Bonney]] è conclusa, e su richiesta di [[bartholomew-kuma|Kuma]] la bambina torna alla chiesa di Sorbet per finire di guarire. Lì rimane Alpha a sorvegliarla. Le condizioni sono di San [[jaygarcia-saturn|Saturn]]: il Governo Mondiale tiene la bambina in suo potere, e se Kuma verrà meno ai patti lei diventerà una schiava.',
+          en: 'After six months in [[vegapunk|Vegapunk]]’s laboratory, [[jewelry-bonney|Bonney]]’s treatment is over, and at [[bartholomew-kuma|Kuma]]’s request she goes back to the church in Sorbet to finish recovering. Alpha stays there to watch over her. The terms are Saint [[jaygarcia-saturn|Saturn]]’s: the World Government keeps the girl in its hands, and if Kuma breaks his side of the deal, she will be made a slave.',
         },
       },
     },
@@ -611,8 +601,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'La fuga', en: 'The escape' },
         body: {
-          it: 'Ogni lettera di [[bartholomew-kuma|Kuma]] passa prima da Alpha: il giornale lo fa portare alla cassetta della chiesa, le lettere no, una decina al mese, e lei le liquida con disprezzo. La medicina che dà ogni giorno a [[jewelry-bonney|Bonney]], pensa, è solo una caramella cattiva. Quando Bonney è guarita, Alpha le vieta di uscire prima dei dieci anni. Poi [[conney|Conney]] scopre che Alpha, ubriaca in città, ha detto che la bambina è guarita, e che lei e i suoi sono agenti del Governo. Bonney esce travestita da Conney. Alpha insegue in volo la barca da pesca con le tecniche di combattimento del Governo: la bambina si può ferire, purché non muoia, e chi l’aiuta si può eliminare. Bonney prende l’aspetto di Nika e la abbatte con un pugno gigante.',
-          en: 'Every letter [[bartholomew-kuma|Kuma]] sends reaches Alpha first: she has the newspaper taken to the church mailbox but not the letters, about ten a month, which she sneers at. The medicine she gives [[jewelry-bonney|Bonney]] every day is, she thinks, only a bad-tasting candy. When Bonney is cured, Alpha refuses to let her out before her tenth birthday. Then [[conney|Conney]] learns that Alpha, drunk in town, has said the girl is cured, and that Alpha’s people are Government agents. Bonney walks out disguised as Conney. Alpha flies after the fishing boat with the Six Powers: the girl may be hurt short of death, and whoever helps her may be killed. Bonney takes on the look of Nika and strikes her down with a giant fist.',
+          it: '[[bartholomew-kuma|Kuma]] scrive a [[jewelry-bonney|Bonney]], ma Alpha intercetta le lettere e le distrugge. Quando Bonney è guarita, Alpha si rifiuta ancora di lasciarla andare. Bonney sfugge travestita da [[conney|Conney]] e prende il mare, e Alpha insegue la nave correndo in aria, decisa a riprendersi la bambina e a uccidere chi l’accompagna. Bonney usa il potere del suo frutto del diavolo per ingrandirsi e abbatte Alpha.',
+          en: '[[bartholomew-kuma|Kuma]] writes to [[jewelry-bonney|Bonney]], but Alpha intercepts the letters and destroys them. When Bonney is cured, Alpha still refuses to let her leave. Bonney slips out disguised as [[conney|Conney]] and puts to sea, and Alpha chases the ship through the air, meaning to take the girl back and kill the people with her. Bonney uses her Devil Fruit power to grow and strikes Alpha down.',
         },
       },
     },

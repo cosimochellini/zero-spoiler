@@ -30,6 +30,34 @@ const FACTS = [
     episode: 1142,
     chapter: 1108,
   },
+  {
+    owner: 'nefertari-lili',
+    field: 'chronicle',
+    shows: 'The full name',
+    episode: 1119,
+    chapter: 1085,
+  },
+  {
+    owner: 'im',
+    field: 'chronicle',
+    shows: 'The worst outcome',
+    episode: 1119,
+    chapter: 1085,
+  },
+  {
+    owner: 'conney',
+    field: 'chronicle',
+    shows: 'she is taken for Bonney',
+    episode: 1133,
+    chapter: 1099,
+  },
+  {
+    owner: 'figarland-garling',
+    field: 'chronicle',
+    shows: 'Science and Defence',
+    episode: 1155,
+    chapter: 1125,
+  },
 ] as const
 
 describe('the re-sourced final saga facts', () => {

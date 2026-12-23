@@ -373,8 +373,8 @@ export const egghead: OnePieceSaga = {
       revealedAtChapter: 1086,
       name: { it: 'Figarland Garling', en: 'Figarland Garling' },
       summary: {
-        it: 'Il comandante supremo dei Cavalieri di Dio, capelli tirati in punte rigide e occhiali rotondi rossi, che a Mary Geoise giudica un Drago Celeste e lo manda a morte.',
-        en: 'The Supreme Commander of the Knights of God, his hair set in stiff spikes behind round red glasses, who judges a Celestial Dragon at Mary Geoise and sends him to his death.',
+        it: 'Il comandante supremo dei Cavalieri di Dio, capelli tirati in punte rigide e occhiali rotondi rossi, che a Mary Geoise giustizia un Drago Celeste.',
+        en: 'The Supreme Commander of the Knights of God, his hair set in stiff spikes behind round red glasses, who executes a Celestial Dragon at Mary Geoise.',
       },
       visual: { art: 'figarland-garling', tint: 'red' },
     },
@@ -462,8 +462,8 @@ export const egghead: OnePieceSaga = {
       revealedAtChapter: 1095,
       name: { it: 'Klap', en: 'Clapp' },
       summary: {
-        it: 'Il padre di Kuma, un bucaniere ridotto in schiavitù con la moglie e il figlio, che racconta al bambino di Nika, il Dio del Sole, e balla per farlo ridere.',
-        en: 'Kuma’s father, a Buccaneer taken into slavery with his wife and son, who tells the boy about Nika, the Sun God, and dances to make him laugh.',
+        it: 'Il padre di Kuma, un Bucaniere ridotto in schiavitù con la moglie e il figlio, che dice al bambino che Nika verrà a liberarlo e balla per tirarlo su.',
+        en: 'Kuma’s father, a Buccaneer taken into slavery with his wife and son, who tells the boy that Nika will come to set him free, and dances to cheer him up.',
       },
       visual: { art: 'clapp', tint: 'ocher' },
     },
@@ -474,8 +474,8 @@ export const egghead: OnePieceSaga = {
       revealedAtChapter: 1097,
       name: { it: 'Bekori', en: 'Bekori' },
       summary: {
-        it: 'Il nuovo re del Regno di Sorbet, un uomo corpulento con la corona in testa, che si inchina ai Draghi Celesti e lascia morire di fame i poveri nelle sue prigioni.',
-        en: 'The new king of the Sorbet Kingdom, a stout man in a crown who bows low to the Celestial Dragons and lets the poor starve in his prisons.',
+        it: 'Il nuovo re del Regno di Sorbet, un uomo corpulento con la corona in testa: un tiranno che imprigiona chi non può pagare il tributo celeste.',
+        en: 'The new king of the Sorbet Kingdom, a stout man in a crown and a tyrant who imprisons those who cannot pay the Heavenly Tribute.',
       },
       visual: { art: 'bekori', tint: 'wine' },
     },
@@ -486,8 +486,8 @@ export const egghead: OnePieceSaga = {
       revealedAtChapter: 1099,
       name: { it: 'Conney', en: 'Conney' },
       summary: {
-        it: 'L’ex regina madre del Regno di Sorbet, una vecchina minuta e piena di rughe, così simile a una Bonney invecchiata che nella chiesa di Kuma la scambiano per lei.',
-        en: 'The former queen dowager of the Sorbet Kingdom, a tiny, wrinkled old woman so like an aged Bonney that Kuma’s household takes her for the girl.',
+        it: 'L’ex regina madre del Regno di Sorbet, una vecchina minuta e piena di rughe che si prende cura di Bonney quando Kuma va a combattere.',
+        en: 'The former queen dowager of the Sorbet Kingdom, a tiny, wrinkled old woman who takes care of Bonney when Kuma goes to fight.',
       },
       visual: { art: 'conney', tint: 'yellow' },
     },
@@ -498,8 +498,8 @@ export const egghead: OnePieceSaga = {
       revealedAtChapter: 1099,
       name: { it: 'Bulldog', en: 'Bulldog' },
       summary: {
-        it: 'Un vecchio con un colbacco a paraorecchie, re di Sorbet due regni fa, che ora governa il paese dal palazzo mentre Kuma è re soltanto di nome.',
-        en: 'An old man in a fur hat with ear flaps, king of Sorbet two reigns ago, who now runs the country from the palace while Kuma is king in name only.',
+        it: 'Un vecchio con un colbacco a paraorecchie, re di Sorbet prima di Bekori, che ora aiuta re Kuma a governare il paese.',
+        en: 'An old man in a fur hat with ear flaps, who reigned in Sorbet before Bekori and now helps King Kuma run the country.',
       },
       visual: { art: 'bulldog', tint: 'azure' },
     },
@@ -510,8 +510,8 @@ export const egghead: OnePieceSaga = {
       revealedAtChapter: 1100,
       name: { it: 'Alpha', en: 'Alpha' },
       summary: {
-        it: 'Un’infermiera con gli occhiali che arriva alla chiesa di Sorbet per assistere Bonney fino alla guarigione, e che pensa a quanto sia facile spezzare il collo a un bambino.',
-        en: 'A nurse in glasses who comes to the church in Sorbet to look after Bonney until she is cured, and who thinks of how easily a child’s neck snaps.',
+        it: 'Un’infermiera con gli occhiali che arriva alla chiesa di Sorbet per sorvegliare Bonney dopo la cura.',
+        en: 'A nurse in glasses who comes to the church in Sorbet to watch over Bonney after her treatment.',
       },
       visual: { art: 'alpha', tint: 'teal' },
     },
@@ -1457,8 +1457,8 @@ export const egghead: OnePieceSaga = {
         en: 'Queen of Alabasta, eight hundred years ago',
       },
       log: {
-        it: 'Ottocento anni fa venti sovrani fondarono il Governo Mondiale, trasferirono le loro famiglie a Mary Geoise e diventarono i Draghi Celesti. La regina di Alabasta era una dei venti, e l’unica a non restare: ripartì per il suo paese, ed è per questo che laggiù regna ancora la famiglia Nefertari. Secondo Cobra non arrivò mai, e dopo di lei regnò il fratello minore. Il suo nome non compare in nessuno dei libri successivi al Secolo Vuoto che Cobra è riuscito a leggere.',
-        en: 'Eight hundred years ago twenty monarchs founded the World Government, moved their families to Mary Geoise and became the Celestial Dragons. The queen of Alabasta was one of the twenty, and the only one who did not stay: she set off for her own country, which is why the Nefertari family still reigns there. According to Cobra she never arrived, and her younger brother ruled after her. Her name appears in none of the books from after the Void Century that Cobra has been able to read.',
+        it: 'Ottocento anni fa venti sovrani fondarono il Governo Mondiale, e le loro famiglie diventarono i Draghi Celesti. La regina di Alabasta era una dei venti, e l’unica a non seguire quella strada: ripartì per il suo paese. Secondo Cobra non ci arrivò mai, e nessuno dei documenti successivi al Secolo Vuoto che lui è riuscito a trovare la nomina.',
+        en: 'Eight hundred years ago twenty monarchs founded the World Government, and their families became the Celestial Dragons. The queen of Alabasta was one of the twenty, and the only one who did not become one: she set off back to her own country. According to Cobra she never got there, and none of the records from after the Void Century that he has been able to find mentions her.',
       },
       status: [{ episode: 1118, value: 'missing' }],
       affiliation: [
@@ -1507,8 +1507,8 @@ export const egghead: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'A Mary Geoise viene giustiziato un Drago Celeste, e la notizia non arriverà mai al resto del mondo. Il giudice è San Figarland Garling, un tempo campione su un’isola chiamata God Valley e oggi comandante supremo dei Cavalieri di Dio: capelli tirati in punte rigide, occhiali rotondi rossi. Il giustiziato è Donquijote Myosgard, che aveva difeso gli uomini-pesce. Intorno, gli altri nobili si lamentano perché il cibo sta finendo. Chi difende la feccia, dice Garling, vale meno della feccia che protegge.',
-        en: 'A Celestial Dragon is executed at Mary Geoise, and the news will never reach the rest of the world. The judge is Saint Figarland Garling, once a champion on an island called God Valley and now the Supreme Commander of the Knights of God, his hair set in stiff spikes behind round red glasses. The man executed is Donquixote Mjosgard, who defended the fish-men, while the other nobles complain that their food is running out. Anyone who defends scum, Garling says, is lower than the scum he protects.',
+        it: 'A Mary Geoise Donquijote Myosgard viene giustiziato per aver difeso la famiglia reale del Regno di Ryugu. A eseguire la condanna è San Figarland Garling, comandante supremo dei Cavalieri di Dio: capelli tirati in punte rigide, occhiali rotondi rossi. Intanto i Draghi Celesti si lamentano perché il cibo sta finendo.',
+        en: 'At Mary Geoise, Donquixote Mjosgard is executed for defending the royal family of the Ryugu Kingdom. The man who carries out the execution is Saint Figarland Garling, Supreme Commander of the Knights of God, his hair set in stiff spikes behind round red glasses. Meanwhile the Celestial Dragons complain that their food is running out.',
       },
       status: [{ episode: 1120, value: 'alive' }],
       affiliation: [
@@ -1587,8 +1587,8 @@ export const egghead: OnePieceSaga = {
       chronicle: eggheadChronicles.clapp,
       role: { it: 'Padre di Kuma', en: 'Kuma’s father' },
       log: {
-        it: 'Quando nasce suo figlio, il medico promette di non dire mai a nessuno del sangue del bambino. Anni dopo lo stesso medico corre ad avvisarlo che al suo ospedale sono arrivati gli uomini del Governo. Klap li supplica di prendere solo lui, perché il sangue dei Bucanieri ce l’ha lui e non sua moglie, ma li portano via tutti e tre come schiavi. Quando la moglie muore, dice a Kuma di resistere e sopravvivere finché Nika non verrà a liberarlo.',
-        en: 'When his son is born, the doctor promises never to tell anyone about the baby’s blood. Years later the same doctor runs in to warn him that Government men have come to the hospital. Clapp begs them to take only him, since he alone has Buccaneer blood and his wife does not, but all three are taken as slaves. When his wife dies, he tells Kuma to endure and survive until Nika comes to set him free.',
+        it: 'È un Bucaniere sposato con un’umana, e loro figlio Kuma nasce nel Regno di Sorbet. Il Governo Mondiale li cattura tutti e tre, che diventano schiavi dei Nobili Mondiali. Quando la moglie muore in prigionia, dice a Kuma di resistere e sopravvivere, perché un giorno Nika verrà a liberarlo.',
+        en: 'He is a Buccaneer with a human wife, and their son Kuma is born in the Sorbet Kingdom. The World Government captures all three, and they become slaves of the World Nobles. After his wife dies in captivity, he tells Kuma to endure and survive, because one day Nika will come to set him free.',
       },
       status: [{ episode: 1129, value: 'deceased' }],
       affiliation: [
@@ -1635,8 +1635,8 @@ export const egghead: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'I sudditi del sud dicono che non ha cuore: chi si ammala e non può pagare il tributo celeste finisce in prigione, e un vecchio rinchiuso lì è appena morto di fame. Poi ridisegna il regno. Da oggi il Regno di Sorbet è soltanto il nord dell’isola, perché il tributo si calcola sul numero dei cittadini e il sud, pieno di vecchi che pagano poco, trascina giù tutti. Chi abita al sud è lasciato ai suoi soldati, che possono farne ciò che vogliono. Kuma lo chiama il burattino dei Draghi Celesti.',
-        en: 'His subjects in the South call him cold and heartless: whoever falls ill and cannot pay the Heavenly Tribute goes to prison, and an old man jailed there has just starved to death. Then he redraws the kingdom. From today only the north of the island is the Sorbet Kingdom, since the tribute is set by the number of citizens and the South, full of old people who pay little, drags the rest down. Its people are left to his soldiers to use as they like. Kuma calls him the Celestial Dragons’ puppet.',
+        it: 'È il nuovo re di Sorbet, ed è un tiranno: chi non può pagare il tributo celeste finisce in prigione. Poi ridisegna il regno. Il Regno di Sorbet è ormai soltanto il nord dell’isola, così il tributo si riduce, e i suoi soldati sono liberi di rendere schiava la gente del sud.',
+        en: 'He is the new king of Sorbet, and a tyrant: whoever cannot pay the Heavenly Tribute goes to prison. Then he redraws the kingdom. Only the north of the island is still the Sorbet Kingdom, which lowers the tribute, and his soldiers are free to enslave the people of the South.',
       },
       status: [
         { episode: 1131, value: 'alive' },
@@ -1676,8 +1676,8 @@ export const egghead: OnePieceSaga = {
         en: 'Former queen dowager of Sorbet',
       },
       log: {
-        it: 'È la madre di Bulldog, che era re di Sorbet due regni fa e che ora governa il paese dal palazzo per conto di re Kuma. Arriva con il figlio alla chiesa di Kuma proprio mentre Bonney ha appena scoperto di poter cambiare età, e Gyogyo scambia quella vecchina rugosa per la bambina invecchiata; lei risponde che non importa. Bulldog porta la notizia che Bekori tornerà con le navi da guerra, e prima di partire Kuma dice a Bonney di ascoltare Bulldog e Conney.',
-        en: 'She is the mother of Bulldog, who was king of Sorbet two reigns ago and now runs the country from the palace for King Kuma. She comes with her son to Kuma’s church just as Bonney has found out she can change her age, and Gyogyo takes the wrinkled little woman for the girl grown old; she tells them it is fine. Bulldog brings word that Bekori will come back with warships, and before he leaves Kuma tells Bonney to listen to Bulldog and Conney.',
+        it: 'È la madre di Bulldog e l’ex regina madre di Sorbet. Quando Bekori si muove per riprendersi il trono, re Kuma affida Bonney a lei e a Bulldog e va a difendere il paese.',
+        en: 'She is Bulldog’s mother and the former queen dowager of Sorbet. When Bekori moves to take the throne back, King Kuma leaves Bonney in her care and in Bulldog’s, and goes to defend the country.',
       },
       status: [{ episode: 1133, value: 'alive' }],
       affiliation: [
@@ -1695,8 +1695,8 @@ export const egghead: OnePieceSaga = {
       chronicle: eggheadChronicles.bulldog,
       role: { it: 'Ex re del Regno di Sorbet', en: 'Former king of Sorbet' },
       log: {
-        it: 'A Sorbet ricordano il suo regno, due re fa, come un tempo povero ma ricco di spirito. Dopo che Kuma ha abbattuto il castello di Bekori, il popolo lo vuole re e lui resta nella sua chiesa: il lavoro vero lo fa Bulldog dal palazzo, e con Bonney si presenta come l’aiutante di suo padre. Quando un giornale scrive che Kuma ha bruciato un villaggio e preso il trono con la forza, capisce che dietro c’è Bekori e avverte che si preparano navi da guerra. Kuma gli chiede di prendere il trono e di dare riparo a Bonney.',
-        en: 'In Sorbet his reign, two kings back, is remembered as poor but spiritually rich. After Kuma brings down Bekori’s castle, the people make Kuma king and he stays in his church; the real work is done by Bulldog from the palace, and to Bonney he introduces himself as her father’s aide. When a newspaper says Kuma burned a village and took the throne by force, he sees Bekori behind it and warns that warships are being prepared. Kuma asks him to take the throne and shelter Bonney.',
+        it: 'Ha regnato a Sorbet prima di Bekori. Ora che Kuma ha rovesciato Bekori ed è diventato re, Bulldog lo aiuta a svolgere il suo compito. Quando Bekori si muove per riprendersi il trono, con il Governo Mondiale dalla sua, Kuma affida Bonney a Bulldog e a Conney e va a difendere il paese.',
+        en: 'He reigned in Sorbet before Bekori. Now that Kuma has overthrown Bekori and become king, Bulldog helps him do the job. When Bekori moves to take the throne back with the World Government behind him, Kuma entrusts Bonney to Bulldog and Conney and goes to defend the country.',
       },
       status: [{ episode: 1133, value: 'alive' }],
       affiliation: [
@@ -1742,8 +1742,8 @@ export const egghead: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Arriva alla chiesa di Sorbet il giorno in cui Kuma riporta a casa Bonney dal laboratorio di Vegapunk. Per ordine del medico, dice, resterà con la bambina finché non sarà guarita del tutto: ogni giorno le misurerà la febbre, le darà la medicina e controllerà ogni minimo cambiamento. I suoi si costruiscono un alloggio davanti alla chiesa e chiedono a tutti di portare con sé un documento. Mentre Kuma se ne va, lei pensa che il collo di un bambino non è niente da spezzare, e lui pensa che lo sa, e che non tornerà.',
-        en: 'She arrives at the church in Sorbet on the day Kuma brings Bonney home from Vegapunk’s laboratory. By the doctor’s orders, she says, she will stay with the girl until she is fully cured, taking her temperature, giving her medicine and watching for the slightest change every day. Her people build their lodgings in front of the church and tell everyone to carry ID. As Kuma leaves, she thinks that a child’s neck is nothing to snap, and he thinks that he knows, and will not come back.',
+        it: 'Arriva alla chiesa di Sorbet quando Bonney torna dal laboratorio di Vegapunk, per sorvegliarla finché non sarà guarita. La bambina è l’ostaggio del Governo Mondiale: Kuma ne ha accettato le condizioni, e se verrà meno ai patti lei diventerà una schiava.',
+        en: 'She comes to the church in Sorbet when Bonney returns from Vegapunk’s laboratory, to watch over her for the rest of her recovery. The girl is the World Government’s hostage: Kuma has accepted its terms, and if he breaks the deal she will be made a slave.',
       },
       status: [{ episode: 1134, value: 'alive' }],
       affiliation: [

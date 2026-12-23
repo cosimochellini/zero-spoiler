@@ -636,8 +636,8 @@ const links = {
     character: 'bartholomew-kuma',
     type: { en: 'Son', it: 'Figlio' },
     summary: {
-      en: 'Clapp urges his enslaved son Kuma to survive and tells him about the Sun God Nika.',
-      it: 'Klap esorta suo figlio Kuma, ridotto in schiavitù, a sopravvivere e gli racconta del Dio del Sole Nika.',
+      en: 'Clapp urges his enslaved son Kuma to survive and tells him that Nika will come to set him free.',
+      it: 'Klap esorta suo figlio Kuma, ridotto in schiavitù, a sopravvivere e gli dice che Nika verrà a liberarlo.',
     },
   },
   'bekoriKuma': {
@@ -687,8 +687,8 @@ const links = {
     character: 'bartholomew-kuma',
     type: { en: 'King he assists', it: 'Re che assiste' },
     summary: {
-      en: 'Bulldog governs Sorbet while Kuma holds the title of king and looks after the elderly.',
-      it: 'Bulldog governa Sorbet mentre Kuma porta il titolo di re e si prende cura degli anziani.',
+      en: 'Bulldog, a former king of Sorbet, helps Kuma, the new king, run the country.',
+      it: 'Bulldog, ex re di Sorbet, aiuta il nuovo re Kuma a governare il paese.',
     },
   },
   'conneyKuma': {
@@ -717,8 +717,8 @@ const links = {
       it: 'Bambina affidata alle sue cure',
     },
     summary: {
-      en: 'Kuma entrusts Bonney and Sorbet to Bulldog before leaving.',
-      it: 'Kuma affida Bonney e Sorbet a Bulldog prima di partire.',
+      en: 'Kuma entrusts Bonney to Bulldog before going to fight Bekori.',
+      it: 'Kuma affida Bonney a Bulldog prima di andare a combattere Bekori.',
     },
   },
   'conneyBonneyEscape': {
