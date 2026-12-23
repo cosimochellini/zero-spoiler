@@ -65,7 +65,7 @@ const VISITS: Record<string, Visit[]> = {
   'heavens-arena': [{ episode: 148, chapter: 351, source: 'chapter' }],
   'southernpiece-auction-house': [
     { episode: 59, chapter: 121 },
-    { episode: 60, chapter: 125 },
+    { episode: 60, chapter: 124 },
     { episode: 77, chapter: 187, source: 'chapter' },
   ],
   'lingon-airport': [{ episode: 60, chapter: 124, source: 'chapter' }],
@@ -169,12 +169,11 @@ const MET: Record<string, string> = {
     stick-dinner
   `,
   'ngl': `
-    pekuba balda rammot pike zazan meleoron baro baital chimera-ant-queen
-    morel-mackernasey knov
+    pekuba balda rammot pike zazan meleoron baro baital morel-mackernasey knov
   `,
   'chimera-ant-nest': `
-    shaiapouf menthuthuyoupi meruem colt peggy cheetu bihorn bloster welfin
-    hagya flutter neferpitou dr-lee
+    chimera-ant-queen shaiapouf menthuthuyoupi meruem colt peggy cheetu bihorn
+    bloster welfin hagya flutter neferpitou dr-lee
   `,
   'd2-manufacturing-plant': `
     yunju

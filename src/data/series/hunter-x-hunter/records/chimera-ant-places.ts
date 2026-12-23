@@ -236,8 +236,10 @@ const CHIMERA_ANT_NEW_PLACES: Record<string, PlaceDossier<HunterVocabulary>> = {
     },
     // Shaiapouf meets Neferpitou outside the nest and names Menthuthuyoupi,
     // still in his egg, in chapter 202 / episode 86; the King is born here
-    // and named at the Queen's death in chapter 215 / episode 92.
+    // and named at the Queen's death in chapter 215 / episode 92. The Queen is
+    // first seen in an unnamed cave, in chapter 185 / episode 76.
     filedHere: [
+      'chimera-ant-queen',
       'shaiapouf',
       'menthuthuyoupi',
       'meruem',
@@ -450,7 +452,6 @@ export const CHIMERA_ANT_PLACES: Record<
       'meleoron',
       'baro',
       'baital',
-      'chimera-ant-queen',
       'morel-mackernasey',
       'knov',
     ],
