@@ -402,6 +402,31 @@ export const eastBlueChronicles = {
       },
     },
     {
+      episode: 5,
+      chapter: 9,
+      value: {
+        title: { it: 'Consegnato a Bagy', en: 'Handed over to Buggy' },
+        body: {
+          it: '[[nami|Nami]] dice a Rufy che è una ladra e deruba i pirati. È anche una navigatrice, e Rufy le chiede di entrare nella sua ciurma. Lei odia i pirati e rifiuta. Poi gli dice che andrà con lui se prima lui la accompagna da [[buggy|Bagy]]. È un inganno: lo lega con una corda e lo consegna a Bagy, che lo fa chiudere in una gabbia.',
+          en: '[[nami|Nami]] tells Luffy that she is a thief who steals from pirates. She is a navigator too, and Luffy asks her to join his crew. She hates pirates and refuses. Then she says she will go with him if he first comes with her to see [[buggy|Buggy]]. It is a trick: she ties him up with a rope and hands him over to Buggy, who has him shut in a cage.',
+        },
+      },
+    },
+    {
+      episode: 6,
+      chapter: 12,
+      value: {
+        title: {
+          it: 'La chiave in bocca al cane',
+          en: 'The dog that ate the key',
+        },
+        body: {
+          it: '[[roronoa-zoro|Zoro]], ferito, porta via Rufy dagli uomini di [[buggy|Bagy]] con tutta la gabbia, fino a un negozio di cibo per animali. [[nami|Nami]] arriva con la chiave, ma [[chouchou|Shushu]], il cane di guardia al negozio, la ingoia prima che qualcuno possa usarla. Poi uno degli uomini di Bagy arriva in groppa a un leone e glielo aizza contro. Il leone sfonda la gabbia, e Rufy è libero.',
+          en: '[[roronoa-zoro|Zoro]], wounded, gets Luffy away from [[buggy|Buggy]]’s men, cage and all, as far as a pet-food shop. [[nami|Nami]] comes with the key, but [[chouchou|Chouchou]], the dog guarding the shop, swallows it before anyone can use it. Then one of Buggy’s men rides up on a lion and sets it on Luffy. The lion smashes the cage, and Luffy is free.',
+        },
+      },
+    },
+    {
       episode: 8,
       value: {
         title: {

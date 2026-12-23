@@ -707,9 +707,13 @@ export const CHRONICLE_SOURCES_2 = {
       source: 'https://onepiece.fandom.com/wiki/Episode_461',
       note: 'Self-contained flashback: Ace refuses to join, is carried aboard unconscious, tries to kill Whitebeard a hundred times, then accepts him as captain and adopted father — confirmed as 461, not the candidate’s 464, which is the unrelated Oars Jr. scene.',
     },
-    482: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_482',
-      note: 'Galdino’s wax key and Ace freed (ep 480). Second pass: the claim that he picks up his necklace was unattested and removed.',
+    480: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_480',
+      note: 'Chapter 571 and episode 480 (Ace’s History page, chap=571, ep=480): Sengoku’s punch brings the platform down, Mr. 3 makes a wax key as they fall, Luffy unlocks the cuffs, and Ace’s fire shields Luffy and Mr. 3 from the cannon fire. Moved here from episode 482 by #2168, with his alive step. https://onepiece.fandom.com/wiki/Chapter_571',
+    },
+    481: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_481',
+      note: 'Chapter 572 and episode 481 (Ace’s History page, chap=572, ep=481): the brothers fight the Marines in tandem, Ace meets Aokiji’s ice with fire, and Whitebeard gives his last captain’s order and stays behind. The fight beat was the end of the story filed at episode 482 until #2168. https://onepiece.fandom.com/wiki/Chapter_572',
     },
     483: {
       source: 'https://onepiece.fandom.com/wiki/Episode_483',

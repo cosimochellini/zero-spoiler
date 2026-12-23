@@ -413,6 +413,14 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_1',
       note: 'Threshold entry. Barrel, Koby, Alvida and the Pirate King line are all in episode 1. #2332: where the barrel comes from (a cruise ship’s kitchen in the anime, the shore in chapter 2) and where Alvida lands differ, so the story tells neither.',
     },
+    5: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_5',
+      note: 'Luffy’s History page (chap=9, ep=5): he asks Nami the navigator to join, she refuses because she hates pirates, says she will go with him if he visits Buggy with her, ties him up and offers him to Buggy, who puts him in a cage. Chapter 9 ends on the cage; episode 5 has the betrayal and the cage too. Where she ties him (outside in the chapter, in a house in the anime) and her claim that he is her boss are left out. His captured step opens here (#2168). https://onepiece.fandom.com/wiki/Chapter_9',
+    },
+    6: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_6',
+      note: 'Luffy’s History page (chap=12, ep=6): Zoro drags the cage off to the pet-food shop, Nami brings the key and Chouchou eats it, Mohji comes on Richie and Richie destroys the cage. Chapter 12 and episode 6 hold each beat. Mohji and Richie open at chapter 21, after this chapter, so they stay unnamed. His alive step opens here: he is locked in until the cage breaks (#2168). https://onepiece.fandom.com/wiki/Chapter_12',
+    },
     8: {
       source: 'https://onepiece.fandom.com/wiki/Episode_8',
       note: 'Buggy fires a Buggy Ball, Luffy deflects it with his rubber body; Buggy splits into pieces (Bara Bara Festival) trying to reclaim his treasure from Nami, she ropes his limbs, Luffy finishes him with Gomu Gomu no Bazooka and sends him flying out of Orange Town. All resolved within episode 8, the last of the Orange Town Arc.',
@@ -1830,6 +1838,14 @@ export const CHRONICLE_SOURCES = {
     104: {
       source: 'https://onepiece.fandom.com/wiki/Episode_104',
       note: 'Baroque Works learns Mr. 0 is Crocodile, and the Long Summary confirms the Luffy/Vivi argument and his line about risking their lives together.',
+    },
+    106: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_106',
+      note: 'Chapters 169 and 170 and episode 106: Baroque Works agents surround Vivi (Millions in the chapter, Billions in the episode, so the story says men), Pell saves her, Miss All Sunday beats him and takes her to Crocodile; her attack fails because he turns to sand, and he announces the plan to destroy Arabasta. The hour differs, so it is left out. Miss All Sunday has no other name yet. Her captured step opens here (#2168). https://onepiece.fandom.com/wiki/Chapter_170',
+    },
+    108: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_108',
+      note: 'The key swallowed and the hour to live: chapters 172 and 173, episode 108. Mr. Prince’s call sends Crocodile outside, Vivi gets out of the room, the bridge collapses and Sanji says it keeps enemies out: chapter 174 and episode 108 (Arabasta Arc, Qref c174 ep=108). Her ropes come off on screen only in the anime, and the Bananawani chase is the chapter’s alone, so both are left out. Her alive step opens here, where she leaves the room she is held in (#2168). https://onepiece.fandom.com/wiki/Chapter_174',
     },
     121: {
       source: 'https://onepiece.fandom.com/wiki/Episode_121',
@@ -4537,6 +4553,10 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_104',
       note: 'Chapter 166 and episode 104 (Galdino page, Arabasta Arc): Mr. 3 sneaks into the meeting at Rain Dinners for another chance, gives away that the Straw Hats and Vivi are alive, and Crocodile dries him up and feeds him to the Bananawani. Death is not stated: the dossier’s presumed-dead step at episode 104, chapter 166 already covers it. Rain Dinners is not a record. https://onepiece.fandom.com/wiki/Chapter_166',
     },
+    109: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_109',
+      note: 'Chapter 176 and episode 109: Sanji beats the Bananawani for the key, Mr. 3 comes out of the stomach of one of them, takes the key and throws it away, and Usopp thinks of using his devil fruit power. The cage is open when Crocodile returns: chapter 175 and episode 109. The ball of wax and Sanji forcing him are the chapter’s alone, and the episode’s page does not say that he makes a key, so the story says only that his wax can open the cage. Planned for #2129 and filed by #2168 once the cage captures were in. https://onepiece.fandom.com/wiki/Chapter_176',
+    },
     424: {
       source: 'https://onepiece.fandom.com/wiki/Episode_424',
       note: 'Chapter 527 and episode 424 (Galdino page, Impel Down Arc): Mr. 3 sits in his cell on Level 2, the Wild Beast Hell, as the beasts grow wilder, while Luffy and Buggy fall towards that level. The chapter has him unafraid and the episode has him despairing, so the story says only that he sits and waits. How he got there (chapter 528) and his release by Buggy (episode 425) are left out: the imprisoned step opens at episode 424, chapter 527, and no release step exists before episode 451. https://onepiece.fandom.com/wiki/Chapter_527',
@@ -4547,7 +4567,7 @@ export const CHRONICLE_SOURCES = {
     },
     480: {
       source: 'https://onepiece.fandom.com/wiki/Episode_480',
-      note: 'Chapter 571 and episode 480 (Galdino page, Marineford Arc): Mr. 3 disguised as one of Ace’s executioners, Kizaru breaking the key, Sengoku’s Buddha form, the collapsing scaffold under fire, and the wax key made in mid-air and handed to Luffy. The story stops before the cuffs open, because Ace has no status step for his release (imprisoned runs until his death step at episode 483). His line about avenging Bon Clay and the Candle Wall against Sengoku’s blow are left out, as the episode is not confirmed to hold them. https://onepiece.fandom.com/wiki/Chapter_571',
+      note: 'Chapter 571 and episode 480 (Galdino page, Marineford Arc): Mr. 3 disguised as one of Ace’s executioners, Kizaru breaking the key, Sengoku’s Buddha form, the collapsing scaffold under fire, and the wax key made in mid-air and handed to Luffy. The story stops before the cuffs open: Ace’s own story tells that at the same pair. His line about avenging Bon Clay and the Candle Wall against Sengoku’s blow are left out, as the episode is not confirmed to hold them. https://onepiece.fandom.com/wiki/Chapter_571',
     },
   },
   'bon-clay': {

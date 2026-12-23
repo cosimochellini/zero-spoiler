@@ -346,12 +346,24 @@ export const alabastaChronicles = {
       },
     },
     {
-      episode: 482,
+      episode: 480,
+      chapter: 571,
       value: {
         title: { it: 'Fuori dalle catene', en: 'Out of the shackles' },
         body: {
-          it: 'La guerra esplode intorno al patibolo, ma [[monkey-d-luffy|Rufy]] arriva fino alle catene di Ace con la chiave presa da [[mr-3|Mr. Three]]. Le manette si aprono e i due fratelli sono finalmente liberi. Ace si mette accanto a Rufy e usa il fuoco per aprire loro una strada tra Marines e pirati. Per pochi minuti la missione impossibile è compiuta: devono soltanto lasciare Marineford insieme.',
-          en: 'War erupts around the scaffold, but [[monkey-d-luffy|Luffy]] reaches Ace’s shackles with the key taken from [[mr-3|Mr. 3]]. The cuffs open and the two brothers are finally free. Ace stands beside Luffy and uses fire to open a path through Marines and pirates. For a few minutes the impossible mission is complete: they only need to leave Marineford together.',
+          it: 'Il colpo di [[sengoku|Sengoku]] fa crollare il patibolo, e Ace cade insieme a [[monkey-d-luffy|Rufy]] e [[mr-3|Mr. Three]]. Durante la caduta Rufy gli apre le manette con la chiave di cera che Mr. Three ha appena fatto. Le cannonate della Marina li raggiungono, ma Ace si trasforma in fuoco e protegge gli altri due. È libero.',
+          en: '[[sengoku|Sengoku]]’s blow brings the scaffold down, and Ace falls with [[monkey-d-luffy|Luffy]] and [[mr-3|Mr. 3]]. As they fall, Luffy opens his cuffs with the wax key Mr. 3 has just made. The Marines’ cannon fire reaches them, but Ace turns to flame and shields the other two. He is free.',
+        },
+      },
+    },
+    {
+      episode: 481,
+      chapter: 572,
+      value: {
+        title: { it: 'Fianco a fianco', en: 'Side by side' },
+        body: {
+          it: 'Ace e [[monkey-d-luffy|Rufy]] combattono fianco a fianco per aprirsi una strada tra i marine. Quando [[kuzan|Aokiji]] li attacca con il ghiaccio, Ace lo ferma con il fuoco. Poi [[edward-newgate|Barbabianca]] dà il suo ultimo ordine: i suoi uomini devono tornare vivi nel Nuovo Mondo, senza di lui.',
+          en: 'Ace and [[monkey-d-luffy|Luffy]] fight side by side to open a way through the Marines. When [[kuzan|Aokiji]] attacks them with ice, Ace stops it with fire. Then [[edward-newgate|Whitebeard]] gives his last order: his men must return to the New World alive, without him.',
         },
       },
     },
@@ -688,6 +700,31 @@ export const alabastaChronicles = {
       },
     },
     {
+      episode: 106,
+      chapter: 170,
+      value: {
+        title: { it: 'Portata da Crocodile', en: 'Taken to Crocodile' },
+        body: {
+          it: 'Per le strade di Rainbase gli uomini di Baroque Works circondano Bibi. [[pell|Pell]] arriva a salvarla, ma Miss All Sunday sconfigge anche lui e porta Bibi al casinò di [[crocodile|Crocodile]], dove [[monkey-d-luffy|Rufy]] e gli altri sono chiusi in una gabbia. Bibi si scaglia contro Crocodile, ma il corpo di lui diventa sabbia e il colpo non gli fa niente. Crocodile annuncia che il piano per distruggere il suo regno sta per cominciare.',
+          en: 'In the streets of Rainbase, Baroque Works’ men surround Vivi. [[pell|Pell]] comes to her rescue, but Miss All Sunday beats him too and takes Vivi to [[crocodile|Crocodile]]’s casino, where [[monkey-d-luffy|Luffy]] and the others are shut in a cage. Vivi goes for Crocodile, but his body turns to sand and the blow does nothing to him. Crocodile announces that the plan to destroy her kingdom is about to begin.',
+        },
+      },
+    },
+    {
+      episode: 108,
+      chapter: 174,
+      value: {
+        title: {
+          it: 'Fuori dalla stanza che si allaga',
+          en: 'Out of the flooding room',
+        },
+        body: {
+          it: 'La chiave della gabbia finisce nella fossa sotto la stanza, dove uno dei Bananawani di [[crocodile|Crocodile]], i suoi coccodrilli giganti, la ingoia, ed entro un’ora l’acqua riempirà tutto. Poi la telefonata di qualcuno che si fa chiamare Mr. Prince spinge Crocodile a uscire dal casinò. Bibi riesce a lasciare la stanza per cercare aiuto, ma il ponte del casinò crolla prima che lei possa attraversarlo. Si crede in trappola, finché [[sanji|Sanji]] non le spiega che serve a tenere fuori i nemici.',
+          en: 'The key to the cage drops into the pit below the room, where one of [[crocodile|Crocodile]]’s Bananawani, his giant crocodiles, swallows it, and within an hour water will fill the place. Then a phone call from someone calling himself Mr. Prince makes Crocodile leave the casino. Vivi gets out of the room to look for help, but the casino’s bridge collapses before she can cross it. She thinks she is trapped, until [[sanji|Sanji]] tells her that it keeps their enemies out.',
+        },
+      },
+    },
+    {
       episode: 121,
       value: {
         title: {
@@ -996,6 +1033,17 @@ export const alabastaChronicles = {
         body: {
           it: 'Mr. Three si infila nella riunione degli agenti ufficiali a Rain Dinners subito dopo che il capo, Mr. Zero, ha rivelato di essere [[crocodile|Crocodile]]. È venuto a chiedere un’altra occasione. Chiedendola, si lascia sfuggire che i Cappelli di Paglia e [[nefertari-vivi|Bibi]] sono ancora vivi, mentre il capo li credeva morti. Crocodile non gliela concede. Lo afferra per il collo, gli prosciuga tutta l’acqua dal corpo e lo getta nella fossa dei suoi Bananawani, i coccodrilli giganti tenuti sotto il casinò.',
           en: 'Mr. 3 slips into the officer agents’ meeting at Rain Dinners just after the boss, Mr. 0, has shown them that he is [[crocodile|Crocodile]]. He has come to ask for another chance. In asking, he gives away that the Straw Hats and [[nefertari-vivi|Vivi]] are still alive, though the boss believed them dead. Crocodile does not give him the chance. He grabs Mr. 3 by the neck, drains the water out of his body and drops him into the pit of his Bananawani, the giant crocodiles kept under the casino.',
+        },
+      },
+    },
+    {
+      episode: 109,
+      chapter: 176,
+      value: {
+        title: { it: 'Una via d’uscita di cera', en: 'A way out made of wax' },
+        body: {
+          it: 'Sotto il casinò di [[crocodile|Crocodile]], [[sanji|Sanji]] cerca la chiave della gabbia in cui è chiusa la ciurma, e per averla prende a calci i Bananawani, i coccodrilli giganti. Dallo stomaco di uno di loro salta fuori Mr. Three, vivo. La chiave è lì con lui, ma Mr. Three la getta via. [[usopp|Usop]] ha un’idea: con la sua cera Mr. Three può aprire la gabbia lui stesso. Quando Crocodile ritorna, la gabbia è vuota.',
+          en: 'Under [[crocodile|Crocodile]]’s casino, [[sanji|Sanji]] is after the key to the cage that holds the crew, and he kicks the Bananawani, the giant crocodiles, to get it. Out of the stomach of one of them comes Mr. 3, alive. The key is there with him, but Mr. 3 throws it away. [[usopp|Usopp]] has an idea: with his wax, Mr. 3 can open the cage himself. When Crocodile comes back, the cage is empty.',
         },
       },
     },
