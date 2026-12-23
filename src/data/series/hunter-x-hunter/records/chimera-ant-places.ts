@@ -293,7 +293,7 @@ const CHIMERA_ANT_NEW_PLACES: Record<string, PlaceDossier<HunterVocabulary>> = {
       it: 'Killua porta qui Gon dopo che Netero gli ha detto che due assassini li aspettano in questa città. Un messaggio su una bacheca della città sfida i ragazzi, e lì Pahm si presenta a loro. Gon e Killua si allenano qui e dividono un appartamento con Pahm.',
       en: 'Killua brings Gon here after Netero tells him that two assassins are waiting for them in this city. A message on a board in town challenges the boys, and Palm introduces herself to them there. Gon and Killua train here and share an apartment with Palm.',
     },
-    filedHere: ['palm-siberia', 'knuckle-bine', 'shoot-mcmahon'],
+    filedHere: ['palm-siberia', 'knuckle-bine', 'shoot-mcmahon', 'gyro'],
   },
   'pata-city': {
     form: 'city',
@@ -321,7 +321,7 @@ const CHIMERA_ANT_NEW_PLACES: Record<string, PlaceDossier<HunterVocabulary>> = {
       it: 'Se ne parla insieme a NGL quando il gruppo di Kaito cerca il punto in cui la formica è arrivata a riva. Dopo aver lasciato il nido, il re e le sue guardie reali lo raggiungono.',
       en: 'It comes up beside NGL when Kite’s group works out where the ant came ashore. After leaving the nest, the King and his Royal Guards reach it.',
     },
-    filedHere: [],
+    filedHere: ['ikalgo', 'remora'],
   },
   'royal-palace-of-east-gorteau': {
     form: 'building',
@@ -367,7 +367,7 @@ export const CHIMERA_ANT_PLACES: Record<
       it: 'Una città che non compare nei registri ufficiali.',
       en: 'A city outside official records.',
     },
-    filedHere: [],
+    filedHere: ['pell'],
   },
   'peijin': {
     form: 'city',
@@ -450,6 +450,12 @@ export const CHIMERA_ANT_PLACES: Record<
       'meleoron',
       'baro',
       'baital',
+      'chimera-ant-queen',
+      'kurt',
+      'reina',
+      'haruna',
+      'morel-mackernasey',
+      'knov',
     ],
   },
 }

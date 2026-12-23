@@ -106,8 +106,8 @@ export const PLACE_DOSSIERS: Record<string, PlaceDossier<HunterVocabulary>> = {
         chapter: 185,
         source: 'chapter',
         value: {
-          it: 'Gon, Killua e Biscuit escono da Greed Island con tre carte. Biscuit prende la sua gemma, poi i ragazzi usano una carta per raggiungere Ging.',
-          en: 'Gon, Killua and Biscuit leave Greed Island with three cards. Biscuit takes her gem, then the boys use a card to reach Ging.',
+          it: 'Gon, Killua e Biscuit escono da Greed Island con tre carte. Biscuit prende la sua gemma, poi Gon e Killua ripartono da qui usando una carta.',
+          en: 'Gon, Killua and Biscuit leave Greed Island with three cards. Biscuit takes her gem, then Gon and Killua set off from here with a card.',
         },
       },
     ],

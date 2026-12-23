@@ -258,6 +258,8 @@ export const TRICK_TOWER_PLACES: Record<
       'kyu',
       'ponzu',
       'pokkle',
+      'kenmi',
+      'sommy',
     ],
   },
 }

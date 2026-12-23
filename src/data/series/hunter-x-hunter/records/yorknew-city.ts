@@ -1756,13 +1756,13 @@ export const YORKNEW_CITY_PLACES: Record<
           en: 'Battera buys the first copy of Greed Island in the auction. Gon and Killua offer to play it for him.',
         },
       },
-      // The last copy and the tryouts, ch 124-126 and episode 60.
+      // The last copy sold, ch 124-125 and episode 60.
       {
         episode: 60,
         chapter: 125,
         value: {
-          it: 'Battera compra all’asta l’ultima copia e ora le ha tutte e sette. Poi Tsezgerah esamina chi vuole giocare per lui, e Killua supera la prova.',
-          en: 'Battera buys the last copy in the auction and now has all seven. Tsezguerra then tests those who want to play for him, and Killua passes.',
+          it: 'Battera compra all’asta l’ultima copia e ora le ha tutte e sette.',
+          en: 'Battera buys the last copy in the auction and now has all seven.',
         },
       },
       // Kite and the limb, ch 187. Episode 77 does not name the auction house.
