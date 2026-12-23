@@ -22,6 +22,36 @@ import {
 // one that moves with the pin.
 const PINS: RelationshipPin[] = [
   {
+    owner: 'cotter-pyke',
+    person: 'stannis-baratheon',
+    unit: 'chapter',
+    at: 293,
+    order: 53,
+    words: {
+      en: 'gone south from the Wall',
+      it: 'partito dalla Barriera verso sud',
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'stannis-baratheon',
+    unit: 'chapter',
+    at: 293,
+    order: 53,
+    words: { en: 'She stayed behind', it: 'Lei è rimasta' },
+  },
+  {
+    owner: 'eddison-tollett',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 316,
+    order: 57,
+    words: {
+      en: 'has sent Edd from Castle Black',
+      it: 'ha mandato Edd via da Castello Nero',
+    },
+  },
+  {
     owner: 'alliser-thorne',
     person: 'jon-snow',
     unit: 'chapter',
@@ -104,8 +134,8 @@ const PINS: RelationshipPin[] = [
     owner: 'jon-snow',
     person: 'stannis-baratheon',
     unit: 'chapter',
-    at: 300,
-    order: 54,
+    at: 293,
+    order: 53,
     words: { en: 'as Jon advised', it: 'come gli ha consigliato Jon' },
   },
   {
@@ -170,8 +200,8 @@ const PINS: RelationshipPin[] = [
     at: 272,
     order: 51,
     words: {
-      en: 'now with the king in the North',
-      it: 'ora con il re nel Nord',
+      en: 'gone north with the king',
+      it: 'partita verso nord con il re',
     },
   },
   {
@@ -329,8 +359,8 @@ const PINS: RelationshipPin[] = [
     at: 289,
     order: 53,
     words: {
-      en: 'gone south from the Wall',
-      it: 'partito dalla Barriera verso sud',
+      en: 'plans to march south',
+      it: 'si prepara a marciare verso sud',
     },
   },
   {
@@ -1440,10 +1470,7 @@ const PINS: RelationshipPin[] = [
     unit: 'chapter',
     at: 289,
     order: 53,
-    words: {
-      en: 'stays behind at Castle Black',
-      it: 'Lei resta a Castello Nero',
-    },
+    words: { en: 'She means to stay behind', it: 'Lei intende restare' },
   },
   {
     owner: 'melisandre',
@@ -2084,7 +2111,7 @@ const PINS: RelationshipPin[] = [
 ]
 
 /**
- * Cards rewritten in review rounds 1 to 3: an earlier card carried into a
+ * Cards rewritten in review rounds 1 to 4: an earlier card carried into a
  * later entry where it was no longer true, or a card that stopped being true
  * before the owner's next snapshot. A card stays on the page until that next
  * snapshot, or longer when a later snapshot reuses it, so each row checks the
@@ -2101,6 +2128,83 @@ interface Refreshed {
 }
 
 const REFRESHED: Refreshed[] = [
+  {
+    owner: 'cotter-pyke',
+    person: 'stannis-baratheon',
+    unit: 'chapter',
+    at: 289,
+    fresh: {
+      en: 'plans to march south',
+      it: 'si prepara a marciare verso sud',
+    },
+    stale: { en: ['gone south'], it: ['partito dalla Barriera'] },
+  },
+  {
+    owner: 'melisandre',
+    person: 'stannis-baratheon',
+    unit: 'chapter',
+    at: 289,
+    fresh: { en: 'plans to march south', it: 'si prepara a partire' },
+    stale: {
+      en: ['who marches south', 'She stays behind'],
+      it: ['che parte dalla Barriera', 'Lei resta'],
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'stannis-baratheon',
+    unit: 'chapter',
+    at: 293,
+    fresh: { en: 'She stayed behind', it: 'Lei è rimasta' },
+    stale: {
+      en: ['who marches south', 'plans to march'],
+      it: ['che parte dalla Barriera', 'si prepara'],
+    },
+  },
+  {
+    owner: 'jon-snow',
+    person: 'stannis-baratheon',
+    unit: 'chapter',
+    at: 293,
+    fresh: { en: 'as Jon advised', it: 'come gli ha consigliato Jon' },
+    stale: { en: ['means to march on the Dreadfort'], it: ['Forte Terrore'] },
+  },
+  {
+    owner: 'selyse-baratheon',
+    person: 'melisandre',
+    unit: 'chapter',
+    at: 272,
+    fresh: {
+      en: 'gone north with the king',
+      it: 'partita verso nord con il re',
+    },
+    stale: {
+      en: ['now with the king in the North'],
+      it: ['ora con il re nel Nord'],
+    },
+  },
+  {
+    owner: 'val',
+    person: 'tormund',
+    unit: 'chapter',
+    at: 311,
+    fresh: {
+      en: 'Chief she was sent to find',
+      it: 'Capo che è stata mandata a cercare',
+    },
+    stale: { en: ['Chief she must find'], it: ['Capo che deve cercare'] },
+  },
+  {
+    owner: 'eddison-tollett',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 316,
+    fresh: {
+      en: 'has sent Edd from Castle Black',
+      it: 'ha mandato Edd via da Castello Nero',
+    },
+    stale: { en: ['means to send Edd'], it: ['intende mandare Edd'] },
+  },
   {
     owner: 'val',
     person: 'jon-snow',
@@ -2422,7 +2526,7 @@ const REFRESHED: Refreshed[] = [
     owner: 'cotter-pyke',
     person: 'stannis-baratheon',
     unit: 'chapter',
-    at: 289,
+    at: 293,
     fresh: {
       en: 'gone south from the Wall',
       it: 'partito dalla Barriera verso sud',
@@ -3023,22 +3127,31 @@ function countsFrom(from: number, to: number): number[] {
   return Array.from({ length: to - from + 1 }, (_, index) => from + index)
 }
 
+/** A card as the page shows it at a count: its type, then its summary. */
+function shownOn(
+  pair: [string, string],
+  at: [Unit, number],
+  locale: Locale,
+): string {
+  return `${typeOn(pair, at, locale) ?? ''} · ${cardOn(pair, at, locale) ?? ''}`
+}
+
 /**
  * The counts a row's card stays on the page: from its pin for as long as the
- * page shows the same card, across any later snapshot that reuses it, up to
- * the stage's end.
+ * page shows the same card, type and summary, across any later snapshot that
+ * reuses it, up to the stage's end.
  */
 function inForce(
   { owner, person, unit, at }: Refreshed,
   locale: Locale,
 ): number[] {
   const [, end] = STAGE_SIX_COUNTS[unit]
-  const shown = cardOn([owner, person], [unit, at], locale)
+  const shown = shownOn([owner, person], [unit, at], locale)
   const counts = [at]
   const later = countsFrom(at + 1, end)
 
   for (const count of later) {
-    if (cardOn([owner, person], [unit, count], locale) !== shown) {
+    if (shownOn([owner, person], [unit, count], locale) !== shown) {
       break
     }
     counts.push(count)
@@ -3089,11 +3202,11 @@ describe.each(LOCALES)(
     checkPins(PINS, locale)
 
     it.each(REFRESHED)(
-      'keeps $owner’s card on $person at $unit $at true until the next snapshot',
+      'keeps $owner’s card on $person at $unit $at true while the page shows it',
       (row) => {
         const { owner, person, unit, at, fresh, stale } = row
 
-        expect(cardOn([owner, person], [unit, at], locale)).toContain(
+        expect(shownOn([owner, person], [unit, at], locale)).toContain(
           fresh[locale],
         )
 
@@ -3106,7 +3219,7 @@ describe.each(LOCALES)(
         ]
 
         for (const [where, count] of checks) {
-          const summary = cardOn([owner, person], [where, count], locale) ?? ''
+          const summary = shownOn([owner, person], [where, count], locale)
           const words = stale[locale]
 
           for (const word of words) {

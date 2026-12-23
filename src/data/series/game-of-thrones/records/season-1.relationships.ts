@@ -40294,6 +40294,19 @@ export const season1Relationships = {
         wall6.jbMance282,
       ],
     },
+    // Jon V (293): Stannis has gone from the Wall.
+    {
+      episode: 53,
+      chapter: 293,
+      source: 'chapter',
+      value: [
+        wall6.jbStannis300,
+        wall6.jbLordOfBones289,
+        wall6.jbMelisandre289,
+        wall6.jbBowen289,
+        wall6.jbMance282,
+      ],
+    },
     {
       episode: 54,
       chapter: 300,

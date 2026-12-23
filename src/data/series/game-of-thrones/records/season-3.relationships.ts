@@ -5244,7 +5244,10 @@ const wall6 = {
   },
   vaTormund311: {
     character: 'tormund',
-    type: { en: 'Chief she was sent to find', it: 'Capo che deve cercare' },
+    type: {
+      en: 'Chief she was sent to find',
+      it: 'Capo che è stata mandata a cercare',
+    },
     summary: {
       en: 'The wildling chief she was sent to find beyond the Wall.',
       it: 'Il capo dei bruti che è stata mandata a cercare oltre la Barriera.',

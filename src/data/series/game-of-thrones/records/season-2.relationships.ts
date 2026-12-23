@@ -9966,8 +9966,8 @@ const wall6 = {
     character: 'stannis-baratheon',
     type: { en: 'King', it: 'Re' },
     summary: {
-      en: 'The king, who marches south from the Wall. She stays behind at Castle Black.',
-      it: 'Il re, che parte dalla Barriera verso sud. Lei resta a Castello Nero.',
+      en: 'The king, who plans to march south from the Wall. She means to stay behind at Castle Black.',
+      it: 'Il re, che si prepara a partire dalla Barriera verso sud. Lei intende restare a Castello Nero.',
     },
   },
   mlJon289: {
@@ -10337,8 +10337,8 @@ const wall6 = {
     character: 'melisandre',
     type: { en: 'Priestess', it: 'Sacerdotessa' },
     summary: {
-      en: 'The red priestess who converted her to the Lord of Light, now with the king in the North.',
-      it: 'La sacerdotessa rossa che l’ha convertita al Signore della Luce, ora con il re nel Nord.',
+      en: 'The red priestess who converted her to the Lord of Light, gone north with the king.',
+      it: 'La sacerdotessa rossa che l’ha convertita al Signore della Luce, partita verso nord con il re.',
     },
   },
   seShireen272: {
@@ -10419,6 +10419,22 @@ const wall6 = {
     summary: {
       en: 'The king, who hands him over to Jon.',
       it: 'Il re, che lo affida a Jon.',
+    },
+  },
+  mlStannis293: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, gone south from the Wall. She stayed behind at Castle Black.',
+      it: 'Il re, partito dalla Barriera verso sud. Lei è rimasta a Castello Nero.',
+    },
+  },
+  edJon316: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who has sent Edd from Castle Black as steward and second in command of a castle he mans with wildlings.',
+      it: 'Il Lord Comandante, che ha mandato Edd via da Castello Nero come attendente e secondo in comando di un castello che presidia con i bruti.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -11506,6 +11522,19 @@ export const season2Relationships = {
       source: 'chapter',
       value: [
         wall6.edJon307,
+        wall6.edJanos279,
+        wall3.edGrenn177,
+        wall3.edJeor177,
+        wall6.edSam307,
+      ],
+    },
+    // Jon IX (316): Edd has left Castle Black, and Satin is Jon’s steward.
+    {
+      episode: 57,
+      chapter: 316,
+      source: 'chapter',
+      value: [
+        wall6.edJon316,
         wall6.edJanos279,
         wall3.edGrenn177,
         wall3.edJeor177,
@@ -14070,13 +14099,26 @@ export const season2Relationships = {
         wall5.mlAemon261,
       ],
     },
+    // Jon V (293): Stannis has gone south, and she has stayed at Castle Black.
+    {
+      episode: 53,
+      chapter: 293,
+      source: 'chapter',
+      value: [
+        wall6.mlStannis293,
+        wall6.mlJon289,
+        wall6.mlMance282,
+        wall6.mlDavos282,
+        wall5.mlAemon261,
+      ],
+    },
     {
       episode: 54,
       chapter: 300,
       source: 'chapter',
       value: [
         wall6.mlJon300,
-        wall6.mlStannis289,
+        wall6.mlStannis293,
         wall6.mlMance282,
         wall6.mlDavos282,
         wall5.mlAemon261,

@@ -566,6 +566,14 @@ const wall6 = {
       it: 'Il re a Castello Nero, irritato per quanto i Guardiani della notte hanno impiegato a scegliere.',
     },
   },
+  cpStannis289: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king at Castle Black, who plans to march south to fight the Boltons for the North.',
+      it: 'Il re a Castello Nero, che si prepara a marciare verso sud per strappare il Nord ai Bolton.',
+    },
+  },
 } satisfies Record<string, Relationship>
 
 export const season4Relationships = {
@@ -740,10 +748,22 @@ export const season4Relationships = {
         wall6.cpStannis272,
       ],
     },
-    // Jon IV (289): Stannis marches south from the Wall.
+    // Jon IV (289): Stannis plans his march south from the Wall.
     {
       episode: 53,
       chapter: 289,
+      source: 'chapter',
+      value: [
+        wall6.cpJon272,
+        wall6.cpSam321,
+        wall6.cpJanos321,
+        wall6.cpStannis289,
+      ],
+    },
+    // Jon V (293): Stannis has gone south from the Wall.
+    {
+      episode: 53,
+      chapter: 293,
       source: 'chapter',
       value: [
         wall6.cpJon272,
