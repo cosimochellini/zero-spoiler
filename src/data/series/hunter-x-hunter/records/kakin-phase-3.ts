@@ -161,6 +161,8 @@ const FILINGS: Filing[] = [
         en: 'He notices that there is no creature on Orau’s shoulder.',
       }),
     ],
+    // He sees the small Nen beasts on their shoulders (#2154).
+    later: { nen: [{ ...at(372), value: 'unknown' }] },
   },
   {
     id: 'orau',
@@ -758,6 +760,11 @@ export const KAKIN_PHASE_3: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
     },
     'keeney': {
+      // His En catches someone appearing in Kacho's bed, told at 377, before
+      // he is named; the row opens at his gate (#2154).
+      nen: [
+        { episode: 148, chapter: 381, value: 'unknown', source: 'chapter' },
+      ],
       role: {
         it: 'Hunter e guardia del decimo principe',
         en: 'Hunter and Tenth Prince’s guard',

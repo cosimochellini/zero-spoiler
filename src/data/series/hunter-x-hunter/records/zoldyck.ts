@@ -395,6 +395,9 @@ export const zoldyck: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         en: 'He asks Killua about his friends and tells him that he understood how different they are on the day Killua ran away. He lets him go after making him promise never to betray his friends. When Killua’s mother protests, he answers that the boy will come back.',
       },
       status: [{ episode: 24, chapter: 95, value: 'alive' }],
+      // He flares his aura and throws two orbs of it at Chrollo, chapter 99
+      // and episode 52. His type is told only outside the story (#2154).
+      nen: [{ episode: 52, chapter: 99, value: 'unknown' }],
       affiliation: [
         {
           episode: 24,
