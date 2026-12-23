@@ -243,8 +243,9 @@ export const greedIsland: HunterSaga = {
       },
       visual: { art: 'jeitsari', tint: 'azure' },
     },
-    // Killua asks the intercom "Does Michael live here?" in chapter 148 and
-    // meets him in 603. Episode 66's synopsis shows only "a man" (#1032).
+    // Killua asks the intercom "Does Michael live here?" and meets him, both in
+    // chapter 148; the room is apartment 603. Episode 66's synopsis shows only
+    // "a man" (#1032).
     {
       id: 'michael',
       kind: 'character',
