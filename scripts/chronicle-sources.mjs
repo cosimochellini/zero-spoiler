@@ -2113,7 +2113,7 @@ export const CHRONICLE_SOURCES = {
   'rika': {
     2: {
       source: 'https://onepiece.fandom.com/wiki/Episode_2',
-      note: 'Episode_2 Long Summary: Rika brings Zoro onigiri, Helmeppo stops her, and Zoro later eats the dirtied rice; she tells the wolf story. Rika page History (Qref chap=3 ep=2 and chap=4 p3 ep=2): sugar for salt, the rice stamped on, a Marine throws her out, Luffy catches her, she cheers Luffy and her mother hurries her away. Zoro stopping the wolf: Helmeppo page. The anime knocks the wolf out with a chair where the manga cuts it down (Episode_2 Anime Notes), so the story says he stopped it. The ladder and the message that the rice was good are in Chapter_3 only and are left out, as is the anime-only attack in the bar (#2332). Chapter (#169): the last event is chapter 4, at or below the record’s own chapter 4, so no pin.',
+      note: 'Episode_2 Long Summary: Rika brings Zoro onigiri, Helmeppo stops her, and Zoro later eats the dirtied rice; she tells the wolf story. Rika page History (Qref chap=3 ep=2 and chap=4 p3 ep=2): sugar for salt, the rice stamped on, a Marine throws her out, Luffy catches her, she cheers Luffy and her mother hurries her away. Zoro stopping the wolf: Helmeppo page. The anime knocks the wolf out with a chair where the manga cuts it down (Episode_2 Anime Notes), so the story says he stopped it. The ladder and the message that the rice was good are in Chapter_3 only and are left out, as is the anime-only attack in the bar (#2332). The line with the name is unconfirmed. Chapter (#169): the last event is chapter 4, at or below the record’s own chapter 4, so no pin.',
     },
     3: {
       source: 'https://onepiece.fandom.com/wiki/Episode_3',
@@ -2732,7 +2732,7 @@ export const CHRONICLE_SOURCES = {
     },
     344: {
       source: 'https://onepiece.fandom.com/wiki/Episode_344',
-      note: 'Episode_344 Long Summary and Chapter_450: Buhichuck, the living bear rug and the portrait zombies attack; Luffy beats the rug; Buhichuck claims three of Luffy’s crew are asleep upstairs; Sanji is found missing and the mounted pig is taken as guide (Buhichuck Qref chap 450 ep 344). The laugh at their nerve, the shock, and who notices or decides differ between the two and are left out. The Surprise Zombies affiliation stays dated 344. The line with the name is unconfirmed. Chapter (#169): 450, the last event: Buhichuck claims the trio are sleeping upstairs, Sanji has vanished, and he is taken as guide (Chapter_450 agrees (Buhichuck Qref chap 450 ep 344)).',
+      note: 'Episode_344 Long Summary and Chapter_450: Buhichuck, the living bear rug and the portrait zombies attack; Luffy beats the rug; Buhichuck claims three of Luffy’s crew are asleep upstairs; Sanji is found missing and the mounted pig is taken as guide (Buhichuck Qref chap 450 ep 344). The laugh at their nerve, the shock, and who notices or decides differ between the two and are left out. The Surprise Zombies affiliation stays dated 344. Chapter (#169): 450, the last event: Buhichuck claims the trio are sleeping upstairs, Sanji has vanished, and he is taken as guide (Chapter_450 agrees (Buhichuck Qref chap 450 ep 344)).',
     },
     346: {
       source: 'https://onepiece.fandom.com/wiki/Episode_346',
@@ -2776,7 +2776,7 @@ export const CHRONICLE_SOURCES = {
     },
     369: {
       source: 'https://onepiece.fandom.com/wiki/Episode_369',
-      note: 'Episode_369 Long Summary and Chapter_474: the three run into Moria’s castle to report that the island has left the foggy waters because of Oars, while Moria is meeting Bartholomew Kuma (Gyoro, Nin, and Bao page Qref chap=474 ep=369). Kuma reports that Blackbeard takes the empty Warlord seat; original bounty zero (Marshall D. Teach page, chapter 474 and episode 369). Moria hushing them and the remarks on the pirate and on Kuma are in the chapter only and are left out. The line with the name is unconfirmed. Chapter (#169): the last event is chapter 486, at or below the record’s own chapter 486, so no pin. The two passes said 474 and 486; the later is kept.',
+      note: 'Episode_369 Long Summary and Chapter_474: the three run into Moria’s castle to report that the island has left the foggy waters because of Oars, while Moria is meeting Bartholomew Kuma (Gyoro, Nin, and Bao page Qref chap=474 ep=369). Kuma reports that Blackbeard takes the empty Warlord seat; original bounty zero (Marshall D. Teach page, chapter 474 and episode 369). Moria hushing them and the remarks on the pirate and on Kuma are in the chapter only and are left out. Chapter (#169): the last event is chapter 486, at or below the record’s own chapter 486, so no pin. The two passes said 474 and 486; the later is kept.',
     },
   },
   'jigoro': {
