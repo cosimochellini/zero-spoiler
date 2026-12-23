@@ -2037,8 +2037,8 @@ const links = {
     character: 'monkey-d-garp',
     type: { en: 'Marine colleague', it: 'Collega della Marina' },
     summary: {
-      en: 'Tokikake reminds Garp that his grandson caused the greatest upheaval at Marineford.',
-      it: 'Tokikake ricorda a Garp che suo nipote ha creato più scompiglio di tutti a Marineford.',
+      en: 'Tokikake talks with Garp about two Emperors joining forces against Garp’s grandson.',
+      it: 'Tokikake parla con Garp di due Imperatori che si alleano contro il nipote di Garp.',
     },
   },
   'tokiGion': {

@@ -386,42 +386,53 @@ export const wanoChronicles = {
           en: 'The woman in the dog’s tail',
         },
         body: {
-          it: 'Nella landa desolata di Kuri dei banditi le intimano di lasciare tutto quello che ha, e [[roronoa-zoro|Zoro]] li abbatte: da lei vuole soltanto del sakè. Più tardi, quando lui e [[monkey-d-luffy|Rufy]] sono sfuggiti a [[basil-hawkins|Hawkins]], lei sbuca dalla coda del grosso cane che li trasporta, dove è rimasta nascosta per tutto il tempo, e si presenta: si chiama Tsuru. Conosce la bambina febbricitante che hanno con sé: [[tama|O-Tama]] ha bevuto l’acqua avvelenata del fiume per calmare la fame. Non cercate un medico, dice loro, venite alla mia casa da tè: lì c’è un’erba che funziona bene contro il veleno del fiume. E indica loro la strada per Okobore.',
-          en: 'In the Kuri wasteland robbers order her to leave them everything she has, and [[roronoa-zoro|Zoro]] cuts them down; all he wants from her is sake. Later, once he and [[monkey-d-luffy|Luffy]] have got away from [[basil-hawkins|Hawkins]], she climbs out of the tail of the great dog carrying them, where she has been hiding all along, and introduces herself as Tsuru. She knows the feverish girl they have with them: [[tama|Tama]] has drunk the poisoned river water to ease her hunger. Do not look for a doctor, she tells them, come to my tea house: there is an herb there that works well against the river’s poison. And she shows them the way to Okobore Town.',
+          it: 'Nella landa desolata di Kuri due Pirati delle Cento Bestie la inseguono, e [[roronoa-zoro|Zoro]] li abbatte. Lei vuole ricambiare, ma lui chiede soltanto del sakè. Più tardi, quando Zoro e [[monkey-d-luffy|Rufy]] sono sfuggiti a [[basil-hawkins|Hawkins]], lei sbuca dalla coda del grosso cane che li trasporta, dove è rimasta nascosta per tutto il tempo. Si chiama Tsuru. La bambina che hanno con sé, [[tama|O-Tama]], sta sempre peggio, così O-Tsuru li guida a Okobore, nella sua casa da tè, dove può preparare una medicina per la piccola.',
+          en: 'In the Kuri wasteland two Beasts Pirates are after her, and [[roronoa-zoro|Zoro]] cuts them down. She wants to repay him, but all he asks for is sake. Later, once he and [[monkey-d-luffy|Luffy]] have got away from [[basil-hawkins|Hawkins]], she comes out of the tail of the great dog carrying them, where she has been hiding all along. Her name is Tsuru. The girl they have with them, [[tama|Tama]], is getting worse, so Tsuru leads them to Okobore Town, to her tea house, where she can make medicine for the child.',
         },
       },
     },
     {
       episode: 900,
+      chapter: 914,
       value: {
         title: { it: 'Zuppa di fagioli rossi', en: 'Sweet red-bean soup' },
         body: {
-          it: 'La medicina fa effetto, e O-Tsuru avverte [[tama|O-Tama]] che il veleno non potrà mai uscire del tutto dal suo corpo. Poi le mette davanti una scodella di zuppa dolce di fagioli rossi. La bambina rifiuta, perché non può pagare nemmeno le erbe, finché O-Tsuru non minaccia di rovesciarla in strada e gliela offre come regalo di compleanno. È la prima volta che la assaggia, e dice che è il giorno più bello della sua vita. Poi O-Tsuru racconta a [[monkey-d-luffy|Rufy]] e [[roronoa-zoro|Zoro]] che Okobore vive degli avanzi della città dei funzionari, che fino a qualche anno fa Wano era governata da un clan chiamato Kozuki, e che la grande fattoria ai piedi del monte era nata per sfamare tutta Kuri.',
-          en: 'The medicine works, and Tsuru warns [[tama|Tama]] that the poison can never be taken out of her body completely. Then she sets a bowl of sweet red-bean soup in front of her. The girl refuses, since she cannot even pay for the herbs, until Tsuru threatens to spill it in the street and gives it to her as a birthday present. It is Tama’s first taste of it, and she says it is the greatest day of her life. Afterwards Tsuru tells [[monkey-d-luffy|Luffy]] and [[roronoa-zoro|Zoro]] that Okobore lives on the leftovers of the officials’ town, that until some years ago a clan called Kozuki governed Wano, and that the vast farm below the mountain was made to feed everyone in Kuri.',
+          it: 'La medicina fa effetto, ma O-Tsuru non lascia che [[tama|O-Tama]] torni a bere dal fiume avvelenato. Poi le serve una scodella di zuppa dolce di fagioli rossi. La bambina la rifiuta, perché non può pagarla, finché O-Tsuru non perde la pazienza. O-Tama la mangia e dice che è il giorno più bello della sua vita. Poi O-Tsuru racconta a [[monkey-d-luffy|Rufy]] e [[roronoa-zoro|Zoro]] che Okobore vive di quello che arriva dalla città vicina, dove stanno i funzionari, che un tempo Wano era governata da un clan chiamato Kozuki e che la fattoria con l’acqua pulita e il cibo buono è ormai preclusa agli abitanti.',
+          en: 'The medicine works, but Tsuru will not let [[tama|Tama]] go back to the poisoned river for a drink. Then she serves the girl a bowl of sweet red-bean soup. Tama turns it down, since she cannot pay for it, until Tsuru loses her temper. The girl eats it and calls this the best day of her life. Afterwards Tsuru tells [[monkey-d-luffy|Luffy]] and [[roronoa-zoro|Zoro]] that Okobore lives on what comes from the neighbouring town where the officials live, that a clan called Kozuki once governed Wano, and that the farm with clean water and good food is now closed to the townspeople.',
         },
       },
     },
     {
       episode: 960,
+      chapter: 959,
       value: {
-        title: {
-          it: 'Riprenditi il paese dei Kozuki',
-          en: 'Take back the Kozuki’s country',
-        },
+        title: { it: 'Il cibo rubato', en: 'The stolen food' },
         body: {
-          it: 'Poco prima della Festa del Fuoco, [[holdem|Holdem]] si presenta a Okobore: il monte dei briganti è stato dato alle fiamme, eppure qualcuno continua a rubare il cibo della fattoria. Gli abitanti sospettano dei samurai che preparano l’incursione e decidono di tacere, e O-Tsuru si fa avanti per guidarlo lei stessa fino al cibo, purché nessuno si faccia male. Lo sa già da un po’: vedendo [[kiku|Kikunojo]] ha capito che suo marito, [[kinemon|Kin’emon]], è tornato, e ora vuole allontanare i pirati da lui. I vicini la fermano gridando che il cibo l’hanno mangiato loro. La notte della festa, al porto di Tokage, Kin’emon racconta agli altri che gli abitanti di Okobore sono stati bruciati vivi, e sua moglie con loro.',
-          en: 'Shortly before the Fire Festival, [[holdem|Holdem]] comes to Okobore Town: the thieves’ mountain has been burned, yet someone is still stealing food from the farm. The townspeople suspect the samurai preparing the raid and agree to say nothing, and Tsuru steps forward to guide him to the food herself, as long as nobody is hurt. She has known for a while: when she saw [[kiku|Kikunojo]] she understood that her husband, [[kinemon|Kin’emon]], was back, and now she means to draw the pirates away from him. Her neighbours stop her by shouting that they ate the food themselves. On the night of the festival, at Tokage Port, Kin’emon tells the others that the people of Okobore were burned alive, and his wife with them.',
+          it: 'Poco prima della Festa del Fuoco, [[holdem|Holdem]] affronta gli abitanti di Okobore: ha dato alle fiamme il covo dei briganti, eppure qualcuno continua a rubare il cibo della fattoria. Gli abitanti sospettano che i samurai siano tornati e decidono di tacere. O-Tsuru, però, si offre di guidare Holdem fino al cibo, per aiutare il marito [[kinemon|Kin’emon]] e il piano dei Kozuki. I vicini la fermano dicendo che il cibo l’hanno mangiato loro, e Holdem va su tutte le furie. Poi Okobore viene data alle fiamme e rasa al suolo.',
+          en: 'Shortly before the Fire Festival, [[holdem|Holdem]] confronts the people of Okobore Town: he has burned the thieves’ hideout, yet someone is still stealing food from the farm. The townspeople suspect that the samurai are back and agree to say nothing. Tsuru, though, offers to lead him to the food, meaning to help her husband [[kinemon|Kin’emon]] and the Kozuki plan. Her neighbours stop her by claiming that they ate it themselves, and Holdem is furious. Okobore Town is then burned to the ground.',
+        },
+      },
+    },
+    {
+      episode: 1083,
+      chapter: 1056,
+      source: 'chapter',
+      value: {
+        title: { it: 'Accanto al marito', en: 'By her husband’s side' },
+        body: {
+          it: 'Okobore è andata a fuoco, ma O-Tsuru è salva: [[kinemon|Kin’emon]] racconta a [[nekomamushi|Gatto-vipera]] che lei se l’è cavata con una brutta ustione al viso. Tra le macerie del paese, O-Tsuru parla del ritorno del marito e dice che intende trasferirsi nella Capitale fiorita per restargli accanto.',
+          en: 'Okobore Town has burned down, but Tsuru is safe: [[kinemon|Kin’emon]] tells [[nekomamushi|Nekomamushi]] that she came away with only a serious burn on her face. Among the remains of the town, Tsuru talks about her husband’s return and says that she means to move to the Flower Capital, so that she can stay by his side.',
         },
       },
     },
     {
       episode: 1084,
-      chapter: 1056,
+      source: 'episode',
       value: {
-        title: { it: 'La zuppa migliore', en: 'The best red-bean soup' },
+        title: { it: 'Zuppa e saluti', en: 'Soup and a goodbye' },
         body: {
-          it: 'Okobore, bruciata prima della festa, viene ricostruita, e O-Tsuru chiama gli operai a fare una pausa con la zuppa di fagioli rossi; loro la ringraziano, come sempre, per il ristoro, e dicono che nessuno la fa meglio di lei. [[monkey-d-luffy|Rufy]] passa a salutare prima che la ciurma salpi, e lei gli dice di mangiare anche il mochi. [[tama|O-Tama]] mangia quanto vuole accanto a lui, finché il pensiero dell’addio non le stringe la gola: prima [[portgas-d-ace|Ace]], poi Rufy, tutti quelli che ama se ne vanno. Rufy le dice che non dimenticherà mai il riso che lei gli aveva dato.',
-          en: 'Okobore Town, burned before the festival, is being built again, and Tsuru calls the workers to take a break over red-bean soup; they thank her, as always, for the refreshments, and agree that nobody makes it better. [[monkey-d-luffy|Luffy]] comes by before the Straw Hats sail, and she tells him to eat the rice cake too. [[tama|Tama]] eats as much as she wants beside him, until the thought of saying goodbye gives her a lump in her throat: first [[portgas-d-ace|Ace]], then Luffy, everyone she loves leaves her. Luffy tells her he will never forget the rice she once gave him.',
+          it: 'Okobore è in ricostruzione. Prima che la ciurma di Cappello di paglia lasci Wano, [[monkey-d-luffy|Rufy]] si ferma alla casa da tè di O-Tsuru per una scodella di zuppa dolce di fagioli rossi. È uno dei saluti che gli restano da fare: [[tama|O-Tama]] non parte con lui, e qui, sotto il tetto di O-Tsuru, Rufy la saluta.',
+          en: 'Okobore Town is being built again. Before the Straw Hats leave Wano, [[monkey-d-luffy|Luffy]] stops at Tsuru’s tea house for a bowl of sweet red-bean soup. It is one of the farewells he has to make: [[tama|Tama]] is staying behind, and here, under Tsuru’s roof, he says goodbye to the girl.',
         },
       },
     },
@@ -432,8 +443,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'La crocchia tagliata', en: 'The topknot' },
         body: {
-          it: 'A Bakura è la star di un’esibizione di sumo: chi lo butta giù vince una fortuna in monete d’oro, e nessuno sfidante, nemmeno due alla volta, riesce a smuoverlo. Quando arriva [[kiku|Kiku]] con [[monkey-d-luffy|Rufy]] e [[roronoa-zoro|Zoro]], che cercano una bambina rapita, annuncia alla folla che è venuta per sposarlo e la fa portare sul ring dai suoi uomini. La folla deride una ragazza della città degli avanzi, e lui la zittisce: per la classe dei samurai sono tutti gentaglia, e decidere se risparmiare le loro vite o prenderle spetta a lui. Poi chiede a Kiku di essere sua. L’unica cosa volgare qui è il tuo cuore, risponde lei, e gli taglia la crocchia.',
-          en: 'In Bakura Town he is the star of a sumo exhibition: whoever takes him down wins a fortune in gold coins, and no challengers, not even two at once, can move him. When [[kiku|Kiku]] turns up with [[monkey-d-luffy|Luffy]] and [[roronoa-zoro|Zoro]], who are hunting for a kidnapped girl, he tells the crowd she has come to be his wife and has his men carry her to the ring. The crowd jeers at a girl from the leftovers town, and he silences it: to the samurai class they are all lowly, and whether their lives are spared or taken is his to choose. Then he asks Kiku to be his. The only vulgar thing here is your heart, she answers, and cuts off his topknot.',
+          it: 'A Bakura si combatte a sumo, e lui scaraventa a terra ogni avversario. Arriva [[kiku|Kiku]] insieme a [[monkey-d-luffy|Rufy]] e [[roronoa-zoro|Zoro]], che cercano [[tama|O-Tama]]. Urashima si convince che Kiku sia venuta per sposarlo e se la fa portare da altri lottatori. Gli spettatori la deridono perché è un’umile cameriera di una casa da tè, e lui se la prende con loro, chiamandoli a sua volta gentaglia. Vuole sempre fare di Kiku sua moglie, ma lei sguaina la spada e gli taglia la crocchia.',
+          en: 'There is sumo in Bakura Town, and he is throwing every opponent. [[kiku|Kiku]] arrives with [[monkey-d-luffy|Luffy]] and [[roronoa-zoro|Zoro]], who are looking for [[tama|Tama]]. Urashima takes it that she has come to marry him and has other wrestlers bring her to him. The spectators jeer at a low-class tea house waitress, and he turns on them, calling them lowly himself. He still means to make Kiku his wife, but she draws her sword and cuts off his topknot.',
         },
       },
     },
@@ -443,8 +454,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Fuori dal ring', en: 'Out of the ring' },
         body: {
-          it: 'Senza più la crocchia, sferra contro [[kiku|Kiku]] uno schiaffo mortale, e [[monkey-d-luffy|Rufy]] lo ferma palmo contro palmo. Urashima dice che deve farla a pezzi o perderà la faccia; Rufy è d’accordo, purché prima lo batta in un incontro di sumo. Lo yokozuna tira schiaffi su schiaffi, poi mira a orecchie e occhi con mosse che il pubblico chiama irregolari, e Rufy le schiva tutte. Sono il più grande yokozuna del Paese di Wano, ruggisce Urashima; e io sono l’uomo che diventerà il Re dei pirati, risponde Rufy, con uno schiaffo gigantesco a mano aperta che lo scaraventa fuori dal ring e lontano, sopra la città.',
-          en: 'His topknot gone, he swings a killing slap at [[kiku|Kiku]], and [[monkey-d-luffy|Luffy]] meets it palm to palm. Urashima says he must tear her to pieces or lose face; Luffy agrees, as long as he wins a sumo bout first. The yokozuna slaps and slaps, then goes for the ears and eyes with moves the crowd calls illegal, and Luffy dodges them all. I am the greatest yokozuna in the Land of Wano, Urashima roars; and I am the man who will be King of the Pirates, Luffy answers, with a giant open-handed slap that sends him flying out of the ring and far over the town.',
+          it: 'Furioso per la crocchia tagliata, Urashima si avventa su [[kiku|Kiku]], e [[monkey-d-luffy|Rufy]] si mette in mezzo. I due si spingono fino all’orlo del ring, e la cosa diventa un incontro di sumo. Urashima tempesta Rufy di schiaffi, ma Rufy li schiva, così lo yokozuna passa alle mosse irregolari. Non gli bastano. Rufy si gonfia la mano fino a farla gigantesca e lo colpisce, scaraventandolo fuori dal ring, attraverso vari edifici e dentro la casa di [[holdem|Holdem]].',
+          en: 'Furious at losing his topknot, Urashima goes for [[kiku|Kiku]], and [[monkey-d-luffy|Luffy]] steps in. The two push each other to the edge of the ring, and it turns into a sumo bout. Urashima rains slaps on Luffy, who dodges them, so the yokozuna turns to illegal moves. They do not save him. Luffy blows up his own hand to a giant size and strikes him with it, sending him flying out of the ring, through several buildings and into [[holdem|Holdem]]’s house.',
         },
       },
     },
@@ -777,8 +788,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Cadono insieme', en: 'They fall together' },
         body: {
-          it: 'Inseguendo [[nico-robin|Robin]] per la fortezza di [[kaido|Kaido]], i due agenti mascherati del CP0 incontrano in un sotterraneo [[izo|Izo]], che sanguina da una pugnalata. Gli propongono di fare finta di non essersi visti: i superstiti dei Pirati di Barbabianca possono aspettare, i loro affari sono con i Cappello di Paglia. Izo non li lascia passare. I due lo travolgono con il Soru e lo Shigan, ma lui aveva deciso fin dall’inizio di dare la vita in cambio: mentre Maha gli pianta un dito nel petto, Izo gli spara, e cadono insieme. Il compagno di Maha grida il suo nome, maledice Izo e prosegue da solo.',
-          en: 'Chasing [[nico-robin|Robin]] through [[kaido|Kaido]]’s fortress, the two masked agents of CP0 meet [[izo|Izo]] in a basement, bleeding from a stab wound. They offer to pretend they never saw each other: the remnants of the Whitebeard Pirates can wait, their business is with the Straw Hats. Izo will not let them pass. The two of them beat him down with Soru and Shigan, but he had meant to trade his life from the start: as Maha drives a finger into his chest, Izo shoots him, and they fall together. Maha’s partner shouts his name, curses Izo and goes on alone.',
+          it: 'Mentre inseguono [[nico-robin|Robin]] nella fortezza di [[kaido|Kaido]], i due agenti mascherati del CP0 si imbattono in [[izo|Izo]] in un sotterraneo. Sono disposti a ignorarlo, perché cercano i pirati di Cappello di Paglia, ma Izo non li lascia passare. I due lo sopraffanno, ma lui è deciso a portarne uno con sé: Maha lo colpisce con uno Shigan nello stesso istante in cui Izo spara a Maha, e cadono insieme. Il compagno di Maha prosegue da solo.',
+          en: 'Chasing [[nico-robin|Robin]] through [[kaido|Kaido]]’s fortress, the two masked agents of CP0 run into [[izo|Izo]] in a basement. They are ready to ignore him, since it is the Straw Hats they are after, but Izo will not let them pass. The two of them overpower him, but he means to take one of them down with him: Maha hits him with a Shigan just as Izo’s shot hits Maha, and they fall together. Maha’s partner goes on alone.',
         },
       },
     },
@@ -931,30 +942,32 @@ export const wanoChronicles = {
     {
       episode: 987,
       value: {
-        title: { it: 'Fuori controllo', en: 'Out of control' },
+        title: { it: 'La mazza chiodata', en: 'The spiked club' },
         body: {
-          it: 'Dentro la fortezza i pirati evasi sono circondati, e [[queen|Queen]] dà ai suoi il permesso di uccidere [[monkey-d-luffy|Rufy]], [[roronoa-zoro|Zoro]], [[eustass-kid|Kidd]] e [[killer|Killer]] invece di prenderli vivi. Allora arriva Hatcha, che rotea una mazza chiodata con tanta furia che i Pirati delle Cento Bestie intorno a lui gli urlano di fermarsi prima di colpire anche loro. Gli intrusi non capiscono che cosa sia: un gigante, ma molto più grande di un gigante. Una freccia esplosiva lo respinge, gli uomini di Kidd restano indietro a trattenerlo, e gli altri quattro corrono verso il castello.',
-          en: 'Inside the fortress the escaped pirates are surrounded, and [[queen|Queen]] gives his men leave to kill [[monkey-d-luffy|Luffy]], [[roronoa-zoro|Zoro]], [[eustass-kid|Kid]] and [[killer|Killer]] rather than take them alive. Then Hatcha wades in, swinging a spiked club so wildly that the Beasts Pirates around him scream at him to stop before he hurts them too. The intruders cannot tell what he is: a giant, but far bigger than a giant. An explosive arrow knocks him back, Kid’s men stay behind to hold him off, and the other four run for the castle.',
+          it: 'Dentro la fortezza [[queen|Queen]] scopre che anche [[eustass-kid|Kidd]] è evaso, e dà ai suoi il permesso di uccidere i pirati fuggiti. Nella mischia arriva Hatcha, un gigante, che rotea un’enorme mazza chiodata contro gli intrusi. [[monkey-d-luffy|Rufy]], [[roronoa-zoro|Zoro]] e Kidd non restano a vedersela con lui: proseguono verso il castello.',
+          en: 'Inside the fortress, [[queen|Queen]] learns that [[eustass-kid|Kid]] is loose too, and gives his men leave to kill the escaped pirates. Into the middle of this comes Hatcha, a giant, swinging a huge spiked club at the intruders. [[monkey-d-luffy|Luffy]], [[roronoa-zoro|Zoro]] and Kid do not stay to have it out with him: they push on toward the castle.',
         },
       },
     },
     {
       episode: 1002,
+      chapter: 991,
       value: {
-        title: { it: 'Un giocattolo gigante', en: 'A giant toy' },
+        title: { it: 'All’inseguimento del robot', en: 'Chasing the robot' },
         body: {
-          it: 'Al banchetto, [[scratchmen-apoo|Apoo]] si ferma sopra i giganti ubriachi che l’alleanza ha steso: non è giusto, dice, prenderle da ubriachi, e loro dieci hanno distrutto parecchie città. Poi si rivolge a Hatcha, ormai sobrio, perché mostri che cosa succede quando un antico gigante perde davvero il controllo; qualcuno capisce che Apoo è il loro domatore. Ma Hatcha ha notato il robot gigante di [[franky|Franky]], il Generale Franky, e sembra averlo preso per un giocattolo. A Franky gridano di correre fuori dalla cupola prima che il gigante devasti tutto il piano, e lui scappa, con Hatcha che gli arranca dietro.',
-          en: 'At the banquet, [[scratchmen-apoo|Apoo]] stands over the drunken giants the alliance has knocked down: it is not fair, he says, to be beaten while drunk, and the ten of them have destroyed a lot of towns. Then he turns to Hatcha, sober now, to show what happens when an ancient giant really goes out of control, and someone realises that Apoo is their tamer. But Hatcha has spotted [[franky|Franky]]’s giant robot, General Franky, and seems to take it for a toy. Franky is told to run straight out of the dome before the giant wrecks the whole floor, and he goes, with Hatcha lumbering after him.',
+          it: 'Al banchetto [[scratchmen-apoo|Apoo]] chiama Hatcha perché si occupi dei pirati di Cappello di Paglia e dei loro alleati. Hatcha però ha occhi soltanto per il Generale Franky, il robot gigante di [[franky|Franky]], e gli va dietro. Franky scappa per allontanare il gigante da tutti gli altri presenti sul piano, e Hatcha gli arranca dietro.',
+          en: 'At the banquet, [[scratchmen-apoo|Apoo]] calls on Hatcha to deal with the Straw Hats and their allies. Hatcha, though, has eyes only for General Franky, [[franky|Franky]]’s giant robot, and goes after it. Franky runs for it, drawing the giant away from everyone else on the floor, and Hatcha lumbers along behind him.',
         },
       },
     },
     {
       episode: 1009,
+      chapter: 996,
       value: {
         title: { it: 'Il colpo di Yamato', en: 'Yamato’s blow' },
         body: {
-          it: 'Nella torre dove [[yamato|Yamato]] sta sfondando gli scudi della fanteria corazzata, [[sasaki|Sasaki]] si prepara ad affrontarlo di persona. Non ne ha il tempo: nella sala piombano [[franky|Franky]] e, dietro di lui, Hatcha, ancora all’inseguimento del suo robot. Yamato affronta il gigante e lo abbatte con un colpo solo. Poi scappa con [[shinobu|Shinobu]] e [[momonosuke|Momonosuke]], mentre Sasaki manda una squadra a inseguirli e la sua fanteria si prepara a combattere Franky. Hatcha resta a terra.',
-          en: 'In the tower where [[yamato|Yamato]] is breaking through the shields of the armoured division, [[sasaki|Sasaki]] gets ready to fight him himself. He never gets the chance: [[franky|Franky]] bursts in, and behind him Hatcha, still chasing his robot. Yamato takes on the giant and brings him down with a single blow. Then he escapes with [[shinobu|Shinobu]] and [[momonosuke|Momonosuke]], while Sasaki sends a squad after them and his armoured division turns to fight Franky. Hatcha stays down.',
+          it: 'Nella torre dove [[yamato|Yamato]] sta combattendo contro la fanteria corazzata, [[sasaki|Sasaki]] si prepara ad affrontarlo di persona. Non ne ha il tempo: nella sala piomba [[franky|Franky]], con Hatcha ancora all’inseguimento del suo robot. Yamato affronta il gigante e lo abbatte con un colpo solo. Poi Yamato scappa con [[shinobu|Shinobu]] e [[momonosuke|Momonosuke]], mentre Sasaki manda i suoi a inseguirli e Franky resta a vedersela con la fanteria corazzata.',
+          en: 'In the tower where [[yamato|Yamato]] is battling the armoured division, [[sasaki|Sasaki]] gets ready to fight him himself. He never gets the chance: [[franky|Franky]] bursts in with Hatcha behind him, still chasing his robot. Yamato takes on the giant and brings him down with a single blow. Then Yamato escapes with [[shinobu|Shinobu]] and [[momonosuke|Momonosuke]], while Sasaki sends men after them and Franky is left to face the armoured division.',
         },
       },
     },
@@ -1039,8 +1052,8 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Il vecchio della riva', en: 'The old man by the shore' },
         body: {
-          it: 'A Onigashima [[king|King]] tiene [[roronoa-zoro|Zoro]] alle strette, ed Enma continua a succhiargli le forze. Mentre precipita nel castello, Zoro si chiede come una spada di Wano sia finita nel East Blue, e ricorda il vecchio in riva al mare del suo villaggio, quello che gli insegnò la parola Sunacchi e di cui non seppe mai il nome. Quel vecchio gli regalò due spade senza filo per allenarsi e gli disse che ogni spada ha un carattere da domare, e che la più bella che avesse forgiato, da giovane, l’aveva chiamata come il grande re degli inferi: Enma. Il giorno in cui morì, Zoro scoprì che era il nonno di [[kuina|Kuina]]. Ora, ripensando alle parole di [[tenguyama-hitetsu|Hitetsu]], capisce: Wado Ichimonji ed Enma vengono dalla stessa mano, quella del leggendario forgiatore Shimotsuki Kozaburo.',
-          en: 'On Onigashima [[king|King]] has [[roronoa-zoro|Zoro]] cornered, and Enma keeps draining him. Falling through the castle, Zoro wonders how a sword of Wano ended up in the East Blue, and remembers the old man by the sea in his village, who taught him the word Sunacchi and whose name he never learned. That old man gave him two blunt swords to practise with and told him that every sword has a personality to be tamed, and that the finest he ever made, in his youth, he named after the great king of hell: Enma. On the day he died, Zoro learned he was [[kuina|Kuina]]’s grandfather. Now, remembering [[tenguyama-hitetsu|Hitetsu]]’s words, he understands: Wado Ichimonji and Enma came from the same hand, the legendary swordsmith Shimotsuki Kozaburo.',
+          it: 'A Onigashima [[king|King]] mette in difficoltà [[roronoa-zoro|Zoro]], ed Enma continua a succhiargli le forze. Zoro ricorda che [[tenguyama-hitetsu|Hitetsu]] gli ha detto che la Wado Ichimonji ed Enma sono state forgiate dallo stesso uomo, Shimotsuki Kozaburo. Poi ripensa a un vecchio che nel suo villaggio sedeva in riva al mare e gli insegnò la parola Sunacchi. Quell’uomo gli regalò due spade per allenarsi, gli disse che ogni spada ha un carattere da domare e gli parlò della più bella che avesse forgiato da giovane, chiamata come il grande re degli inferi. Zoro capisce: quella spada è Enma, e il vecchio era Kozaburo in persona.',
+          en: 'On Onigashima [[king|King]] has [[roronoa-zoro|Zoro]] in trouble, and Enma keeps draining him. Zoro remembers [[tenguyama-hitetsu|Hitetsu]] saying that Wado Ichimonji and Enma were forged by the same man, Shimotsuki Kozaburo. Then he thinks of an old man who sat by the sea in his village and taught him the word Sunacchi. That man gave him two swords to practise with, told him that every sword has a personality to be tamed, and spoke of the finest one he had made in his youth, named after the great king of hell. Zoro understands: that sword is Enma, and the old man was Kozaburo himself.',
         },
       },
     },

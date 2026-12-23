@@ -501,8 +501,8 @@ export const wano: OnePieceSaga = {
       revealedAtChapter: 915,
       name: { it: 'Urashima', en: 'Urashima' },
       summary: {
-        it: 'Un lottatore di sumo enorme, a sentir lui lo yokozuna più famoso della capitale, che corteggia la cameriera di una casa da tè vantando il proprio rango.',
-        en: 'An enormous sumo wrestler, by his own account the most famous yokozuna of the capital, who courts a tea house waitress by boasting of his rank.',
+        it: 'Un lottatore di sumo enorme, yokozuna della capitale, che corteggia la cameriera di una casa da tè vantando il proprio rango.',
+        en: 'An enormous sumo wrestler, a yokozuna of the capital, who courts a tea house waitress by boasting of his rank.',
       },
       visual: { art: 'urashima', tint: 'flamingo' },
     },
@@ -711,8 +711,8 @@ export const wano: OnePieceSaga = {
       revealedAtChapter: 981,
       name: { it: 'Hatcha', en: 'Hatcha' },
       summary: {
-        it: 'Un gigante dei Pirati delle Cento Bestie, molto più grande di un gigante qualsiasi, che si getta sugli intrusi di Onigashima roteando una mazza chiodata e travolge insieme a loro anche i suoi compagni.',
-        en: 'A giant of the Beasts Pirates, far larger than any ordinary giant, who charges the intruders on Onigashima swinging a spiked club and bowls over his own crewmates along with them.',
+        it: 'Un gigante enorme dei Pirati delle Cento Bestie, che si getta sugli intrusi di Onigashima roteando una grande mazza chiodata.',
+        en: 'An enormous giant of the Beasts Pirates, who charges the intruders on Onigashima swinging a huge spiked club.',
       },
       visual: { art: 'hatcha', tint: 'yellow' },
     },
@@ -761,8 +761,8 @@ export const wano: OnePieceSaga = {
       revealedAtChapter: 1033,
       name: { it: 'Shimotsuki Kozaburo', en: 'Shimotsuki Kozaburo' },
       summary: {
-        it: 'Il vecchio brontolone che passava le giornate in riva al mare nel villaggio natale di Zoro, e che si rivela il leggendario forgiatore di Wano, l’autore di Enma e della Wado Ichimonji.',
-        en: 'The grumpy old man who spent his days by the sea in Zoro’s home village, and who turns out to be Wano’s legendary swordsmith, the maker of Enma and Wado Ichimonji.',
+        it: 'Il vecchio che passava le giornate in riva al mare nel villaggio natale di Zoro, e che si rivela il leggendario forgiatore di Wano, l’autore di Enma e della Wado Ichimonji.',
+        en: 'The old man who spent his days by the sea in Zoro’s home village, and who turns out to be Wano’s legendary swordsmith, the maker of Enma and Wado Ichimonji.',
       },
       visual: { art: 'shimotsuki-kozaburo', tint: 'teal' },
     },
@@ -1799,8 +1799,8 @@ export const wano: OnePieceSaga = {
         en: 'Owner of the Okobore tea house',
       },
       log: {
-        it: 'Tiene una casa da tè a Okobore e conosce l’erba che funziona contro il veleno del fiume di Kuri. Quando nella landa desolata dei banditi pretendono tutto quello che ha, uno spadaccino a cui interessa soltanto il suo sakè li abbatte, e lei si nasconde nella coda del grosso cane che lo porta via, per poterlo ringraziare. Conosce per nome la bambina di Amigasa e si offre di prendersene cura.',
-        en: 'She keeps a tea house in Okobore Town and knows the herb that works against the poisoned river water of Kuri. When robbers in the wasteland demand everything she has, a swordsman who wants only her sake cuts them down, and she hides in the tail of the great dog that carries him off, so that she can thank him. She knows the girl from Amigasa by name and offers to look after her.',
+        it: 'Tiene una casa da tè a Okobore e sa quale erba usare per chi è stato avvelenato dall’acqua del fiume di Kuri. Quando nella landa desolata due Pirati delle Cento Bestie la inseguono, uno spadaccino che chiede soltanto del sakè li abbatte, e lei si nasconde nella coda del grosso cane che lo porta via. Vedendo quanto sta male la bambina che è con lui, si offre di prepararle una medicina.',
+        en: 'She keeps a tea house in Okobore Town and knows which herb to brew for someone poisoned by the river water of Kuri. When two Beasts Pirates go after her in the wasteland, a swordsman who asks only for sake cuts them down, and she hides in the tail of the great dog that carries him off. Seeing how ill the girl with him is, she offers to make her a medicine.',
       },
       status: [
         { episode: 899, value: 'alive' },
@@ -1834,8 +1834,8 @@ export const wano: OnePieceSaga = {
       chronicle: wanoChronicles.urashima,
       role: { it: 'Yokozuna della capitale', en: 'Yokozuna of the capital' },
       log: {
-        it: 'Si presenta come un famoso yokozuna della capitale e il primo lottatore di sumo di Wano, e non tocca un dango fatto con gli avanzi di cui vive Okobore. Vuole in moglie la cameriera della casa da tè, le promette che non dovrà più lavorare né preoccuparsi della tassa sulla strada, e non prende sul serio nessuno dei suoi rifiuti. Quando uno spadaccino gli dice di togliersi di mezzo se ne va, non prima di averla invitata a vederlo combattere a Bakura.',
-        en: 'He calls himself a famous yokozuna of the capital and the first sumo wrestler in Wano, and will not touch a dango made from the leftovers Okobore Town lives on. He wants the tea house waitress for his wife, promises her that she will never have to work or worry about the street tax again, and takes none of her refusals seriously. When a swordsman tells him to get out of the way he leaves, but not before inviting her to come and watch him fight in Bakura Town.',
+        it: 'Yokozuna della capitale, corteggia Kiku nella casa da tè di Okobore vantando il proprio rango, e non prende sul serio il suo rifiuto. Quando insieme a O-Tsuru arriva uno spadaccino, se ne va, inquieto per quella presenza, non prima di aver parlato a Kiku di un torneo di sumo a Bakura.',
+        en: 'A yokozuna of the capital, he courts Kiku at the Okobore tea house, bragging about his status, and does not take her brush-off seriously. When a swordsman arrives with Tsuru he leaves, uneasy about the man, after telling Kiku about a sumo tournament in Bakura Town.',
       },
       status: [{ episode: 902, value: 'alive' }],
       affiliation: [
@@ -2184,8 +2184,8 @@ export const wano: OnePieceSaga = {
       chronicle: wanoChronicles.maha,
       role: { it: 'Agente del CP0', en: 'CP0 agent' },
       log: {
-        it: 'È uno degli agenti mascherati del CP0 venuti a Wano a trattare con lo shogun, che poi hanno seguito l’assalto a Onigashima da una stanza per gli ospiti; secondo Robin, quelli con la maschera sono l’élite dei servizi segreti del Governo. Quando arriva l’ordine di portare via Nico Robin, la insegue per la fortezza insieme al suo compagno e abbatte chiunque si metta in mezzo. In un sotterraneo Izo, ferito, rifiuta di lasciarli passare, e Maha lo trafigge con uno Shigan nello stesso istante in cui il colpo di pistola di Izo lo manda a terra.',
-        en: 'He is one of the masked CP0 agents who came to Wano to deal with the shogun and then watched the raid on Onigashima from a guest room; by Robin’s account, the masked ones are the elite of the Government’s intelligence. When the order comes to bring in Nico Robin, he chases her through the fortress beside his partner and cuts down anyone in the way. In a basement the wounded Izo refuses to let them pass, and Maha drives a Shigan into him in the same instant that Izo’s shot brings him down.',
+        it: 'È uno degli agenti mascherati del CP0 venuti a Wano a trattare con lo shogun, che poi hanno seguito l’assalto a Onigashima da una stanza per gli ospiti; secondo Robin, quelli con la maschera sono l’élite dei servizi segreti del Governo. Quando arriva l’ordine di portare via Nico Robin, la insegue per la fortezza insieme al suo compagno e abbatte chiunque si metta in mezzo. In un sotterraneo Izo rifiuta di lasciarli passare, e Maha lo colpisce con uno Shigan nello stesso istante in cui un colpo di pistola di Izo manda a terra l’agente.',
+        en: 'He is one of the masked CP0 agents who came to Wano to deal with the shogun and then watched the raid on Onigashima from a guest room; by Robin’s account, the masked ones are the elite of the Government’s intelligence. When the order comes to bring in Nico Robin, he chases her through the fortress beside his partner and cuts down anyone in the way. In a basement Izo refuses to let them pass, and Maha hits him with a Shigan in the same instant that Izo’s shot brings Maha down.',
       },
       status: [{ episode: 1068, value: 'unknown' }],
       affiliation: [
@@ -2355,8 +2355,8 @@ export const wano: OnePieceSaga = {
         en: 'Giant of the Beasts Pirates',
       },
       log: {
-        it: 'Quando Queen dà ai suoi il permesso di uccidere i pirati evasi dentro la fortezza, si butta nella mischia roteando una mazza chiodata, e i Pirati delle Cento Bestie intorno a lui gli urlano di fermarsi prima di colpire anche loro. Nessuno sembra in grado di controllarlo. Gli intrusi lo prendono per un gigante, poi si accorgono che è molto più grande di un gigante, e scelgono di correre verso il castello invece di affrontarlo lì.',
-        en: 'When Queen gives his men leave to kill the escaped pirates inside the fortress, he wades in swinging a spiked club, and the Beasts Pirates around him shout at him to stop before he hurts them too. Nobody seems able to control him. The intruders take him for a giant, then see that he is far bigger than one, and choose to run for the castle rather than fight him there.',
+        it: 'Quando Queen dà ai suoi il permesso di uccidere i pirati evasi dentro la fortezza, si butta nella mischia roteando un’enorme mazza chiodata. Gli intrusi non si fermano a vedersela con lui: proseguono verso il castello.',
+        en: 'When Queen gives his men leave to kill the escaped pirates inside the fortress, he wades in swinging a huge spiked club. The intruders do not stop to fight it out with him: they push on toward the castle.',
       },
       status: [{ episode: 987, value: 'alive' }],
       affiliation: [
@@ -2456,8 +2456,8 @@ export const wano: OnePieceSaga = {
       chronicle: wanoChronicles['shimotsuki-kozaburo'],
       role: { it: 'Forgiatore leggendario', en: 'Legendary swordsmith' },
       log: {
-        it: 'Nel villaggio natale di Zoro era il vecchio seduto in riva al mare, un samurai secondo le chiacchiere del dojo, che al ragazzo diceva di tacere perché altrimenti sarebbe arrivata la Marina. Al piccolo Zoro regalò due spade da allenamento senza filo e gli spiegò che una spada maledetta è soltanto una spada che i deboli temono. Quando morì Zoro seppe soltanto che era il nonno di Kuina; il suo nome, Shimotsuki Kozaburo, lo ricostruisce anni dopo a Onigashima.',
-        en: 'In Zoro’s home village he was the old man who sat by the sea, a samurai according to the dojo gossip, who told the boy to keep quiet or the Marines would come. He gave young Zoro two blunt practice swords, and told him that a cursed sword is only what the weak call a sword they fear. When he died, Zoro learned only that he was Kuina’s grandfather; his name, Shimotsuki Kozaburo, Zoro pieces together years later on Onigashima.',
+        it: 'Nel villaggio natale di Zoro era il vecchio seduto in riva al mare, un samurai secondo le chiacchiere del dojo. Al piccolo Zoro regalò due spade per allenarsi e gli spiegò che una spada maledetta è soltanto una spada che i deboli temono. Il suo nome, Shimotsuki Kozaburo, Zoro lo ricostruisce anni dopo a Onigashima.',
+        en: 'In Zoro’s home village he was the old man who sat by the sea, a samurai according to the dojo gossip. He gave young Zoro two swords to practise with, and told him that a cursed sword is only what the weak call a sword they fear. His name, Shimotsuki Kozaburo, Zoro pieces together years later on Onigashima.',
       },
       status: [{ episode: 1060, value: 'deceased' }],
       affiliation: [

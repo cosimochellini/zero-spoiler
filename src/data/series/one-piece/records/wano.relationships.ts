@@ -1324,8 +1324,8 @@ const links = {
     character: 'franky',
     type: { en: 'Opponent he pursues', it: 'Avversario che insegue' },
     summary: {
-      en: 'Hatcha chases General Franky, treating the robot as a toy.',
-      it: 'Hatcha insegue il Generale Franky, trattando il robot come un giocattolo.',
+      en: 'Hatcha is drawn to General Franky and chases after it.',
+      it: 'Hatcha è attratto dal Generale Franky e lo insegue.',
     },
   },
   hoteiKaido: {
@@ -1399,8 +1399,8 @@ const links = {
     character: 'kuina',
     type: { en: 'Granddaughter', it: 'Nipote' },
     summary: {
-      en: 'Zoro learns after Kozaburo’s death that the old swordsmith was Kuina’s grandfather.',
-      it: 'Dopo la morte di Kozaburo, Zoro scopre che il vecchio fabbro era il nonno di Kuina.',
+      en: 'Kozaburo is Kuina’s grandfather.',
+      it: 'Kozaburo è il nonno di Kuina.',
     },
   },
   mahaIzo: {
