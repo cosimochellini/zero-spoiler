@@ -82,8 +82,8 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
     arc: 'syrup-village-arc',
     landmark: { it: 'La villa sulla collina', en: 'The mansion on the hill' },
     log: {
-      it: 'Tre bambini, il bugiardo che li comanda e una ragazza malata che vive nella villa e vorrebbe vederlo. Il villaggio ha imparato a non credere a una parola di quello che lui grida.',
-      en: 'Three children, the liar who leads them, and a sick girl who lives in the mansion and would like to see him. The village has learned not to believe a word of what he shouts.',
+      it: 'Tre bambini, il bugiardo che li comanda e una ragazza malata che vive nella villa e vorrebbe vederlo. Quando lui grida che arrivano i pirati, il villaggio ci casca.',
+      en: 'Three children, the liar who leads them, and a sick girl who lives in the mansion and would like to see him. When he shouts that pirates are coming, the village falls for it.',
     },
     filedHere: [
       'usopp',
@@ -238,8 +238,8 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
     arc: 'jaya-arc',
     landmark: { it: 'Il porto di Mock Town', en: 'Mock Town harbour' },
     log: {
-      it: 'La ciurma vi arriva con un Log Pose che punta dritto verso il cielo e nessuna idea di come seguirlo. Mock Town è una città di pirati, dove si beve e le risse sono frequenti.',
-      en: 'The crew arrives with a Log Pose pointing straight up at the sky and no idea how to follow it. Mock Town is a pirate town, where people drink and brawls are frequent.',
+      it: 'La ciurma vi arriva con un Log Pose che punta dritto verso il cielo e nessuna idea di come seguirlo. Mock Town è una città di pirati, dove si beve, si ride e ci si picchia.',
+      en: 'The crew arrives with a Log Pose pointing straight up at the sky and no idea how to follow it. Mock Town is a pirate town, where people drink, laugh and fight.',
     },
     filedHere: [
       'bellamy',

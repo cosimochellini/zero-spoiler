@@ -169,7 +169,7 @@ export const devilFruits: OnePieceFruit[] = [
     },
     summary: {
       it: 'Trasforma il corpo in uno sciacallo, conservando la statura di un uomo e aggiungendo le fauci della bestia.',
-      en: 'Turns the body into a jackal, keeping the height and reach of a man and adding the jaws of the animal.',
+      en: 'Turns the body into a jackal, keeping the height of a man and adding the jaws of the animal.',
     },
     visual: { art: 'dog-dog-fruit-model-jackal', tint: 'ocher' },
   },
@@ -292,7 +292,7 @@ export const devilFruits: OnePieceFruit[] = [
     name: { it: 'Frutto Goro Goro', en: 'Rumble-Rumble Fruit' },
     summary: {
       it: 'Trasforma il corpo in fulmine: i colpi lo attraversano, chi lo tocca prende la scossa, e la folgore si può scagliare lontano.',
-      en: 'Turns the body to lightning, so blows pass through it, whoever touches it is shocked, and the lightning can be thrown from far away.',
+      en: 'Turns the body to lightning, so blows pass through it, whoever touches it is shocked, and the lightning can be hurled a long way.',
     },
     visual: { art: 'rumble-rumble-fruit', tint: 'acid' },
   },
@@ -334,8 +334,8 @@ export const devilFruits: OnePieceFruit[] = [
       en: 'Cat-Cat Fruit, Model: Leopard',
     },
     summary: {
-      it: 'Trasforma il corpo in un leopardo che conserva l’altezza di un uomo: la portata di un pugno più gli artigli.',
-      en: 'Turns the body into a leopard that keeps a man’s height: the reach of a fist plus claws.',
+      it: 'Trasforma il corpo in un leopardo che sta in piedi come un uomo, ma molto più alto: la portata di un pugno più gli artigli.',
+      en: 'Turns the body into a leopard that stands like a man but towers over one: the reach of a fist plus claws.',
     },
     visual: { art: 'cat-cat-fruit-model-leopard', tint: 'sand' },
   },
@@ -522,8 +522,8 @@ export const devilFruits: OnePieceFruit[] = [
     kind: 'fruit',
     name: { it: 'Frutto Choki Choki', en: 'Snip-Snip Fruit' },
     summary: {
-      it: 'Trasforma le mani in forbici che tagliano la pietra come carta, e ciò che è stato tagliato si può poi piegare e portare via.',
-      en: 'Turns the hands into scissors that cut stone like paper, and what has been cut can then be folded and carried away.',
+      it: 'Trasforma le mani in forbici che tagliano la pietra come carta, e ciò che è stato tagliato si può poi piegare come un foglio.',
+      en: 'Turns the hands into scissors that cut stone like paper, and what has been cut can then be folded like a sheet.',
     },
     visual: { art: 'snip-snip-fruit', tint: 'wine' },
   },
@@ -555,8 +555,8 @@ export const devilFruits: OnePieceFruit[] = [
     kind: 'fruit',
     name: { it: 'Frutto Woshu Woshu', en: 'Wash-Wash Fruit' },
     summary: {
-      it: 'Lava una persona come un panno: ne esce strizzata e piatta, un lenzuolo steso ad asciugare.',
-      en: 'Washes a person the way laundry is washed: they come out wrung flat, a sheet of cloth hung out to dry.',
+      it: 'Lava una persona come un panno: ne esce piatta, un lenzuolo steso ad asciugare.',
+      en: 'Washes a person the way laundry is washed: they come out flat, a sheet of cloth hung out to dry.',
     },
     visual: { art: 'wash-wash-fruit', tint: 'pink' },
   },
@@ -801,8 +801,8 @@ export const devilFruits: OnePieceFruit[] = [
     kind: 'fruit',
     name: { it: 'Frutto Pamu Pamu', en: 'Pop-Pop Fruit' },
     summary: {
-      it: 'Fa gonfiare fino a scoppiare quello che ha toccato: un cappello, un elmo.',
-      en: 'Makes anything it has touched swell up until it bursts: a hat, a helmet.',
+      it: 'Fa gonfiare fino a scoppiare gli oggetti che ha toccato: un cappello, un elmo.',
+      en: 'Makes objects it has touched swell up until they burst: a hat, a helmet.',
     },
     visual: { art: 'pop-pop-fruit', tint: 'ocher' },
   },
@@ -1000,8 +1000,8 @@ export const devilFruits: OnePieceFruit[] = [
     kind: 'fruit',
     name: { it: 'Frutto Buku Buku', en: 'Book-Book Fruit' },
     summary: {
-      it: 'Chiude una persona dentro un libro, dove resta ferma sulla pagina.',
-      en: 'Shuts a person inside a book, where they stay flat on the page.',
+      it: 'Tiene un libro aperto sopra una persona, che da quel momento vede solo il mondo al suo interno e colpisce minacce che non ci sono.',
+      en: 'Holds a book open over a person, who then sees only the world inside it and strikes at threats that are not there.',
     },
     visual: { art: 'book-book-fruit', tint: 'magenta' },
   },
@@ -1241,8 +1241,8 @@ export const devilFruits: OnePieceFruit[] = [
       en: 'Spider-Spider Fruit, Ancient Model: Rosamygale Grauvogeli',
     },
     summary: {
-      it: 'Un modello ancestrale: il corpo diventa un ragno grande come una stanza.',
-      en: 'An Ancient Model: the body becomes a spider the size of a room.',
+      it: 'Un modello ancestrale: trasforma il corpo in un gigantesco ragno preistorico.',
+      en: 'An Ancient Model: turns the body into a giant prehistoric spider.',
     },
     visual: {
       art: 'spider-spider-fruit-ancient-model-rosamygale-grauvogeli',
