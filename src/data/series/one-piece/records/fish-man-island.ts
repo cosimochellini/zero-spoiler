@@ -1536,12 +1536,10 @@ export const fishManIsland: OnePieceSaga = {
       },
       status: [
         { episode: 571, value: 'alive' },
-        // Episode 824 adapts chapter 856: hunting Sanji through Sweet City at
-        // night, he is shot and collapses in the street, his sword clattering
-        // away (p. 4). In chapter 857 (p. 16) Bege asks Vito "You got rid of
-        // Bobbin?" and Vito says "That's right". The manga never shows him
-        // again, so he is left for dead.
-        { episode: 824, chapter: 856, value: 'presumed-dead' },
+        // At 824 (ch. 856, p. 4) he is shot and collapses in the street. That
+        // Vito got rid of him is said at 827 (ch. 857, p. 16-17), and the manga
+        // never shows him again, so he is left for dead from there.
+        { episode: 827, chapter: 857, value: 'presumed-dead' },
       ],
       affiliation: [
         {

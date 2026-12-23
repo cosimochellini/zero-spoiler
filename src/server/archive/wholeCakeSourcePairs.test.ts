@@ -192,6 +192,13 @@ const FACTS = [
   },
   {
     owner: 'bobbin',
+    field: 'status',
+    shows: 'presumed-dead',
+    episode: 827,
+    chapter: 857,
+  },
+  {
+    owner: 'bobbin',
     field: 'bounty',
     shows: '105500000',
     episode: 823,
