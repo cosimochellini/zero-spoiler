@@ -225,8 +225,14 @@ The group's sweep, from 51 / 272 to 60 / 344 in both locales:
 - Review round 2 (#2372): from 285, when the cave's wards keep Coldhands out,
   the cards between Coldhands and the party are typed in the past (Boy he
   guided, Girl he guided, Former guide; the crow's Bran's former guide at 306),
-  and Summer's and Coldhands' own cards tell the climb in the past. The
-  `REFRESHED` table in the test has 26 rows, each checking type and text.
+  and Summer's card on Coldhands and Coldhands' cards on Bran, Meera and Jojen
+  tell the climb in the past.
+- Review round 3 (#2372): the rest of the book cards in force from 285 to 344
+  tell the climb and the fight in the past too (Coldhands' on Hodor, Summer's
+  and Bran's on each other, Meera's on Hodor). Living owners type the dead Hodor
+  as a former carrier or companion from 55. At the weirwood (60) Benjen is among
+  the dead who cannot pass the Wall, and no card has Meera ask or hear why. The
+  `REFRESHED` table in the test has 36 rows, each checking type and text.
 - No card names a record still pending: Leaf is "a child of the forest", Howland
   Reed "Meera's father", Arthur Dayne and Gerold Hightower "two knights of the
   Kingsguard", and the Tower of Joy "a tower". Lyanna is named in prose only.
@@ -236,9 +242,9 @@ The group's sweep, from 51 / 272 to 60 / 344 in both locales:
 Sources: the Game of Thrones Wiki's "Home", "Oathbreaker", "The Door", "Blood of
 My Blood" and "The Winds of Winter" and its Bran Stark, Hodor, Meera Reed,
 Benjen Stark, Summer, Three-Eyed Raven and Night King pages, at the revisions in
-`sources.json` (Meera Reed was read at a later revision than the pinned one); A
-Wiki of Ice and Fire's Dance chapters 4, 13 and 34 and its Coldhands, Three-eyed
-crow and Leaf pages, from the Firecrawl cache, unpinned (#1009).
+`sources.json`; A Wiki of Ice and Fire's Dance chapters 4, 13 and 34 and its
+Coldhands, Three-eyed crow and Leaf pages, from the Firecrawl cache, unpinned
+(#1009).
 
 No owner is split with another group: the open Wall (#1964) and North (#1965)
 rows list none of the nine, and other owners' cards on them stay with those

@@ -32724,7 +32724,7 @@ const beyond6 = {
   },
   brHodor55: {
     character: 'hodor',
-    type: { en: 'Carrier', it: 'Portatore' },
+    type: { en: 'Former carrier', it: 'Ex portatore' },
     summary: {
       en: 'Hodor, who carried Bran. At Meera’s call Bran slips into Hodor in the cave and into the young Wylis of the vision at once. Hodor holds a door shut against the dead while Meera drags Bran away, and dies holding it. In the vision Wylis falls in a fit, repeating Meera’s words until only “Hodor” is left.',
       it: 'Hodor, che portava Bran. Alla chiamata di Meera, Bran entra insieme in Hodor nella grotta e nel giovane Wylis della visione. Hodor tiene chiusa una porta contro i morti mentre Meera trascina via Bran, e muore tenendola. Nella visione Wylis cade in preda a un attacco e ripete le parole di Meera finché ne resta solo “Hodor”.',
@@ -32774,8 +32774,8 @@ const beyond6 = {
     character: 'benjen-stark',
     type: { en: 'Uncle', it: 'Zio' },
     summary: {
-      en: 'His uncle, who brings Bran and Meera to a weirwood near the Wall. The Wall’s old spells keep the dead from passing it, so Benjen leaves them there and rides away, to go on fighting for the living.',
-      it: 'Suo zio, che porta Bran e Meera a un albero-diga vicino alla Barriera. Gli antichi incantesimi della Barriera non lasciano passare i morti, così Benjen li lascia lì e se ne va a cavallo, per continuare a combattere per i vivi.',
+      en: 'His uncle, who brings Bran and Meera to a weirwood near the Wall. The Wall’s old spells keep the dead from passing it, Benjen among them, so he leaves them there and rides away, to go on fighting for the living.',
+      it: 'Suo zio, che porta Bran e Meera a un albero-diga vicino alla Barriera. Gli antichi incantesimi della Barriera non lasciano passare i morti, e nemmeno Benjen, che li lascia lì e se ne va a cavallo, per continuare a combattere per i vivi.',
     },
   },
   brMeera60: {
@@ -32863,8 +32863,8 @@ const beyond6 = {
     character: 'summer-direwolf',
     type: { en: 'Direwolf', it: 'Meta-lupo' },
     summary: {
-      en: 'His direwolf. Outside the cave Summer tears the arm and throat from a dead man grasping Bran.',
-      it: 'Il suo meta-lupo. Davanti alla grotta Estate strappa il braccio e la gola a un morto aggrappato a Bran.',
+      en: 'His direwolf. Outside the cave Summer tore the arm and throat from a dead man grasping Bran.',
+      it: 'Il suo meta-lupo. Davanti alla grotta Estate ha strappato il braccio e la gola a un morto aggrappato a Bran.',
     },
   },
   brMeera285: {
@@ -33050,8 +33050,8 @@ const beyond6 = {
     character: 'bran-stark',
     type: { en: 'Master', it: 'Padrone' },
     summary: {
-      en: 'The boy he belongs to. When the dead break into the cave, Summer stays behind to fight them while Bran is carried away, and is killed.',
-      it: 'Il ragazzo a cui appartiene. Quando i morti entrano nella grotta, Estate resta indietro a combatterli mentre Bran viene portato via, e viene ucciso.',
+      en: 'The boy he belongs to. When the dead break into the cave, Summer stays behind to fight them and is killed, while Bran is carried away.',
+      it: 'Il ragazzo a cui appartiene. Quando i morti entrano nella grotta, Estate resta indietro a combatterli e viene ucciso, mentre Bran viene portato via.',
     },
   },
   suMeera55: {
@@ -33107,8 +33107,8 @@ const beyond6 = {
     character: 'bran-stark',
     type: { en: 'Master', it: 'Padrone' },
     summary: {
-      en: 'The boy he belongs to. Outside the cave Summer tears the arm and throat from a dead man grasping Bran.',
-      it: 'Il ragazzo a cui appartiene. Davanti alla grotta Estate strappa il braccio e la gola a un morto aggrappato a Bran.',
+      en: 'The boy he belongs to. Outside the cave Summer tore the arm and throat from a dead man grasping Bran.',
+      it: 'Il ragazzo a cui appartiene. Davanti alla grotta Estate ha strappato il braccio e la gola a un morto aggrappato a Bran.',
     },
   },
   suColdhands285: {
@@ -33156,16 +33156,16 @@ const beyond6 = {
     character: 'bran-stark',
     type: { en: 'Nephew', it: 'Nipote' },
     summary: {
-      en: 'His brother’s son, whom Benjen brings with Meera to a weirwood near the Wall. The Wall’s old spells keep the dead from passing it, so Benjen leaves them there and rides away to go on fighting for the living.',
-      it: 'Il figlio di suo fratello, che Benjen porta con Meera a un albero-diga vicino alla Barriera. Gli antichi incantesimi della Barriera non lasciano passare i morti, così Benjen li lascia lì e se ne va: continuerà a combattere per i vivi.',
+      en: 'His brother’s son, whom Benjen brings with Meera to a weirwood near the Wall. The Wall’s old spells keep the dead from passing it, Benjen among them, so he leaves them there and rides away to go on fighting for the living.',
+      it: 'Il figlio di suo fratello, che Benjen porta con Meera a un albero-diga vicino alla Barriera. Gli antichi incantesimi della Barriera non lasciano passare i morti, e nemmeno Benjen, che li lascia lì e se ne va: continuerà a combattere per i vivi.',
     },
   },
   beMeera60: {
     character: 'meera-reed',
     type: { en: 'Bran’s protector', it: 'Protettrice di Bran' },
     summary: {
-      en: 'The Reed girl, who asks why Benjen will go no further. The dead cannot pass the Wall, Benjen answers.',
-      it: 'La ragazza dei Reed, che chiede a Benjen perché non vada oltre. I morti non possono passare la Barriera, risponde Benjen.',
+      en: 'The Reed girl, whom Benjen leaves with Bran at the weirwood. Benjen cannot pass the Wall, and neither can the other dead.',
+      it: 'La ragazza dei Reed, che Benjen lascia con Bran all’albero-diga. Benjen non può passare la Barriera, come gli altri morti.',
     },
   },
   beJon60: {

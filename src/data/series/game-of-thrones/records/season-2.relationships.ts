@@ -9545,7 +9545,7 @@ const beyond6 = {
   },
   meHodor55: {
     character: 'hodor',
-    type: { en: 'Companion', it: 'Compagno di viaggio' },
+    type: { en: 'Former companion', it: 'Ex compagno di viaggio' },
     summary: {
       en: 'The giant who carried Bran. Meera shouts at Hodor to keep the door shut, and the dead kill Hodor holding it while she escapes with Bran.',
       it: 'Il gigante che portava Bran. Meera grida a Hodor di tenere chiusa la porta, e i morti uccidono Hodor mentre la tiene e lei fugge con Bran.',
@@ -9587,8 +9587,8 @@ const beyond6 = {
     character: 'benjen-stark',
     type: { en: 'Rescuer', it: 'Salvatore' },
     summary: {
-      en: 'Bran’s uncle, who leaves them at a weirwood near the Wall. The dead cannot pass the Wall, Benjen tells Meera, and he rides away to keep fighting for the living.',
-      it: 'Lo zio di Bran, che li lascia a un albero-diga vicino alla Barriera. I morti non possono passare la Barriera, spiega Benjen a Meera, e se ne va a cavallo per continuare a combattere per i vivi.',
+      en: 'Bran’s uncle, who leaves them at a weirwood near the Wall. The dead cannot pass the Wall, Benjen says, and he rides away to keep fighting for the living.',
+      it: 'Lo zio di Bran, che li lascia a un albero-diga vicino alla Barriera. I morti non possono passare la Barriera, spiega Benjen, e se ne va a cavallo per continuare a combattere per i vivi.',
     },
   },
   meBran60: {
@@ -9660,8 +9660,8 @@ const beyond6 = {
     character: 'hodor',
     type: { en: 'Companion', it: 'Compagno di viaggio' },
     summary: {
-      en: 'The giant who carries Bran, up the hill to the cave and then inside it.',
-      it: 'Il gigante che porta Bran, su per la collina fino alla grotta e poi al suo interno.',
+      en: 'The giant who carried Bran up the hill to the cave, and carries him inside it still.',
+      it: 'Il gigante che ha portato Bran su per la collina fino alla grotta, e che lì dentro lo porta ancora.',
     },
   },
   meJojen306: {

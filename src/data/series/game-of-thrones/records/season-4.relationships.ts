@@ -597,8 +597,8 @@ const beyond6 = {
     character: 'bran-stark',
     type: { en: 'Boy he guides', it: 'Ragazzo che guida' },
     summary: {
-      en: 'The boy he guides north to the last greenseer, riding an elk among his ravens. Coldhands kills five men in black who were trailing them, and will not show his face.',
-      it: 'Il ragazzo che guida a nord dall’ultimo veggente verde, in sella a un alce tra i suoi corvi. Manifredde uccide cinque uomini in nero che li seguivano, e non mostra mai il viso.',
+      en: 'The boy he guides north to the last greenseer. Coldhands rides an elk among his ravens, kills five men in black who were trailing them, and will not show his face.',
+      it: 'Il ragazzo che guida a nord dall’ultimo veggente verde. Manifredde cavalca un alce tra i suoi corvi, uccide cinque uomini in nero che li seguivano, e non mostra mai il viso.',
     },
   },
   chMeera276: {
@@ -653,8 +653,8 @@ const beyond6 = {
     character: 'hodor',
     type: { en: 'Bran’s carrier', it: 'Chi porta Bran' },
     summary: {
-      en: 'The giant who carries Bran up the hill, until a dead man pulls Hodor down in the snow.',
-      it: 'Il gigante che porta Bran su per la collina, finché un morto non trascina Hodor a terra nella neve.',
+      en: 'The giant who carried Bran up the hill, where a dead man pulled Hodor down in the snow.',
+      it: 'Il gigante che ha portato Bran su per la collina, dove un morto ha trascinato Hodor a terra nella neve.',
     },
   },
 } satisfies Record<string, Relationship>
