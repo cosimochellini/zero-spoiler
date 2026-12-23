@@ -1736,9 +1736,10 @@ describe('the first Chimera Ant redraw stages (#1326)', () => {
 // chapter 202, which episode 86, each record's own, adapts; Flutter's
 // dragonflies, chapter 237, in episode 100, his own. Each of these is
 // filed once per medium, and so is Hagya's Rental Pod, chapter 248, which
-// episode 104 adapts before his record opens at 106 (#2377). Zazan's Queen Shot (96/224) and Pike's Love
-// Shower (chapter 227, his record the manga's) are one stage each. Each
-// mark leaves again with the death that redraws the record.
+// episode 104 adapts before his record opens at 106 (#2377). Zazan's
+// Queen Shot (96/224) and Pike's Love Shower (chapter 227, his record the
+// manga's) are one stage each. Each mark leaves again with the death that
+// redraws the record.
 const RABBIT =
   'M-9 0 Q-13 -10 -4 -13 Q2 -18 6 -14 Q9 -10 4 -8 Q3 -3 6 0 Z M1 -16 L-2 -27 Q0 -29 3 -17 M3 -16 L6 -26 Q8 -26 6 -15'
 const PORTAL = [
