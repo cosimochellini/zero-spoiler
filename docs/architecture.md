@@ -1174,7 +1174,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Affiliation steps         | 851                                                     |
 | Status steps              | 941                                                     |
 | Origins that link a place | 120                                                     |
-| Later visits to places    | 13                                                      |
+| Later visits to places    | 14                                                      |
 
 ### `hunter-x-hunter`
 
