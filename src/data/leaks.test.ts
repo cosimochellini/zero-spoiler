@@ -1206,14 +1206,16 @@ const PARENTAGE_TOLD = { chapter: 550, episode: 459 }
 
 /**
  * The ways a text calls somebody Roger's child, as `asWords` reads them. A
- * link to Roger reads as its id first: "son of gold roger Roger".
+ * link to Roger reads as its id first: "son of the gold roger Pirate King".
  */
 const ROGERS_CHILD = [
   ...['son', 'child', 'heir'].flatMap((child) => [
     `${child} of the Pirate King`,
     `${child} of Roger`,
     `${child} of Gold Roger`,
+    `${child} of Gol D Roger`,
     `${child} of gold roger`,
+    `${child} of the gold roger`,
     `Pirate King s ${child}`,
     `Roger s ${child}`,
     `Roger s unborn ${child}`,
@@ -1221,7 +1223,9 @@ const ROGERS_CHILD = [
   'figlio del Re dei Pirati',
   'figlio di Roger',
   'figlio di Gold Roger',
+  'figlio di Gol D Roger',
   'figlio di gold roger',
+  'figlio del gold roger',
 ]
 
 /** Whether a text calls somebody Roger's child, in either language. */

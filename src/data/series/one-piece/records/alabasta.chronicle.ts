@@ -318,7 +318,7 @@ export const alabastaChronicles = {
           en: 'A new name among the Seven',
         },
         body: {
-          it: '[[hogback|Hogback]] e [[absalom|Absalom]] lasciano Thriller Bark con [[gecko-moria|Moria]] svenuto, e parlano delle ultime notizie. Un pirata chiamato [[marshall-d-teach|Barbanera]] ha sconfitto Ace ed è entrato nella Flotta dei Sette. Un giornale dice che Ace, il comandante della seconda divisione dei pirati di Barbabianca, è ora prigioniero del Governo Mondiale.',
+          it: '[[hogback|Hogback]] e [[absalom|Absalom]] lasciano Thriller Bark con [[gecko-moria|Moria]] svenuto, e parlano delle ultime notizie. Un pirata chiamato [[marshall-d-teach|Barbanera]] ha sconfitto Ace ed è entrato nella Flotta dei Sette. Un giornale dice che Ace, il comandante della seconda divisione dei Pirati di Barbabianca, è ora prigioniero del Governo Mondiale.',
           en: '[[hogback|Hogback]] and [[absalom|Absalom]] leave Thriller Bark with an unconscious [[gecko-moria|Moria]], and talk over the latest news. A pirate called [[marshall-d-teach|Blackbeard]] has defeated Ace and become one of the Seven Warlords. A newspaper says that Ace, the commander of the Whitebeard Pirates’ second division, is now a prisoner of the World Government.',
         },
       },
