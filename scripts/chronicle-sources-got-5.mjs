@@ -2198,4 +2198,32 @@ export const GAME_OF_THRONES_STAGE_5_SOURCES = {
       note: 'The Reaver (Chapter 29): the Shields taken under Victarion’s command but cheered as Euron’s, the four new Lords of the Four Shields taken from his adversaries, the plan to sail through the Free Cities to the dragons, the captains’ objections and his exit, and his offer to Victarion of the Seastone Chair for bringing back Daenerys, whom he means to marry and so take the Iron Throne. “The Door” (55) lists the chapter.',
     },
   },
+  'balon-swann': {
+    '42:243': {
+      source: KL5_243,
+      note: 'Books only: Cersei IV (site 243), synopsis: the council told that Balon goes to Dorne with Gregor Clegane’s head as promised, and Cersei keeping his other task to herself. A Wiki of Ice and Fire’s Balon Swann page, citing Jaime II (242), has Jaime making him Tommen’s guard every morning. Prince Doran opens on screen at 44, so he stays unlinked. Episode 42 orders it.',
+    },
+  },
+  'gregor-clegane': {
+    '42:243': {
+      source: KL5_243,
+      note: 'Books only: Cersei IV (site 243), synopsis: Balon Swann sent to Dorne with Gregor’s head as promised. A Wiki of Ice and Fire’s Gregor Clegane page: the black blood, the rotting side, the screams and Qyburn taking him to the dungeons, citing Cersei II (233), and Cersei reporting his death to the council, citing 243. Episode 42 orders it: the show’s Gregor does not die here.',
+    },
+  },
+  'lollys-stokeworth': {
+    '42:242': {
+      source: KL5_242,
+      note: 'Books only: Jaime II (site 242), synopsis: Pycelle with the news that Bronn has named Lollys’s son Tyrion, and Jaime fearing that Cersei may have Bronn killed. A Wiki of Ice and Fire’s Lollys Stokeworth page: the match Cersei arranged (210), the labour at Stokeworth (233), and the strong, healthy boy, Jaime amused and Cersei displeased (242). Episode 42 orders it.',
+    },
+    '44:262': {
+      source: KL5_262,
+      note: 'Books only: A Wiki of Ice and Fire’s Lollys Stokeworth page, citing Cersei VIII (site 262): Lady Tanda dead of a chill after her broken hip, Lollys Lady of Stokeworth, Bronn calling himself Lord Stokeworth, Cersei uneasy with him so near, and Qyburn on Falyse. The chapter’s synopsis has Qyburn saying it is too late to use Falyse, and lists Lollys and Tanda among the mentioned. Episode 44 orders it.',
+    },
+  },
+  'raynald-westerling': {
+    '58:270': {
+      source: RIVER5_270,
+      note: 'Books only: Jaime VII (site 270), synopsis: Lady Sybell asking after her son, and the Freys telling Jaime that he loosed Grey Wind, was shot full of quarrels and dived into the river. A Wiki of Ice and Fire’s Raynald Westerling page, citing the same chapter: the sword given up, the axe, the chains, the shoulder and the gut, the body never identified and the trail of blood to the river’s steps. Episode 58 orders it.',
+    },
+  },
 }

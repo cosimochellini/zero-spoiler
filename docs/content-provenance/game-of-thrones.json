@@ -77,7 +77,8 @@
       "First-appearance text (#1831): the show half rests on the Game of Thrones Wiki’s episode synopses and character pages, the book half on the Ice and Fire Wiki’s chapter and character pages and A Wiki of Ice and Fire’s cached chapters 1, 2, 4, 5 and 62; the episodes were not viewed and the chapters’ own text was not read.",
       "Stage 5 (#1849), the books’ alone: role \"With the outlaws of the Brotherhood Without Banners\" and affiliation Brotherhood Without Banners at 225 (A Storm of Swords’ epilogue: the outlaws hang Merrett Frey before her and she nods to condemn him; ordered at 30, as her status); role \"Called Lady Stoneheart, leader of the Brotherhood Without Banners\" at 268 (Brienne VIII, Chapter 42: she unhoods and sentences Brienne; Thoros tells Brienne that Lord Beric gave his life for her), ordered at 58, which lists the chapter. Owner check: the 225 step fixes a role that read \"Lady of Winterfell\" for a book reader from her return. The show never brings her back. Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire’s cached chapter synopses and character pages, show facts from the Game of Thrones Wiki. The Italian role texts (“Con i fuorilegge della Fratellanza senza vessilli”, “Chiamata Lady Stoneheart, a capo della Fratellanza senza vessilli”) are mine; “Lady Stoneheart” is kept in English, unchecked against the Mondadori edition.",
       "Drawing (#1857): no stage at 268. Her return as Lady Stoneheart is drawn already, the cord taken up as a noose over the dropped letter, from the epilogue of A Storm of Swords (225, the books’ alone; owner, 2026-11-15). Brienne VIII (268) names her Lady Stoneheart and shows her leading the outlaws, a role step (#1849), and puts nothing new on her object. Owner check: whether 268 should draw her again; if so, it would be a books-only stage at 58 / 268, and it would draw nothing of her face or body.",
-      "Chronicles (#1873): the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Feast for Crows chapters 42 (Brienne VIII); the chapters’ own text was not read."
+      "Chronicles (#1873): the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Feast for Crows chapters 42 (Brienne VIII); the chapters’ own text was not read.",
+      "Chronicles (#2083): the book story rests on A Wiki of Ice and Fire’s chapter synopses and character page; the chapters’ own text was not read."
     ]
   },
   "robb-stark": {
@@ -518,14 +519,16 @@
       "https://it.wikipedia.org/wiki/Casa_Stark#Robb_Stark",
       "https://gameofthrones.fandom.com/wiki/The_Rains_of_Castamere_(episode)",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_14",
-      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_49"
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_49",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_54"
     ],
     "unverified": [
       "Chapter gate 11 (Jon II): AWOIAF lists him as appearing; whether he is named in that chapter is not confirmed. Named but absent in Bran II (site 9); certainly named and present in Bran IV (site 25).",
       "Italian 'Vento Grigio' comes from the books section of Casa Stark; the dub form is not confirmed.",
       "Show gate moved to episode 8, the first synopsis that names the wolf; an earlier spoken name on screen is not viewed",
       "Stage (#1285): killed at the Red Wedding in episode 29 (Fandom DeathEp); the book first tells it in ASOS chapter 54 (site 198), per the audit verifier's reading of AWOIAF's Grey Wind page; the chapter itself is not checked. Episodes not viewed; AWOIAF could not be read in this session (#1285).",
-      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read."
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read.",
+      "Chronicles (#2083): the book story rests on A Wiki of Ice and Fire’s chapter synopses and character page; the chapters’ own text was not read."
     ]
   },
   "lady-direwolf": {
@@ -2237,7 +2240,8 @@
       "Chronicles (#1772): the show stories rest on the Game of Thrones Wiki’s Gregor Clegane and Oberyn Martell pages and the synopses of episodes 37, 38 and 40; the episodes were not viewed. The show story of episode 40 is ordered at Cersei II of A Feast for Crows (site 233), the chapter its episode page lists for Qyburn and the venom (#852). The book stories rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords chapters 53, 62, 70 and 72 (sites 197, 206, 214 and 216); the chapters’ own text was not read.",
       "Death (#1287): show in \"The Bells\" (episode 72, GOT805); books at Cersei IV of A Feast for Crows (AFFC 17, site chapter 243), where Qyburn prepares his skull (coordinator lead; AWOIAF not read: unverified). One status entry, 72/243, spans the two different deaths and is not a true episode-chapter anchor.",
       "First-appearance text (#1831): the show half rests on the Game of Thrones Wiki’s episode synopses and character pages, the book half on the Ice and Fire Wiki’s chapter and character pages and A Wiki of Ice and Fire’s cached chapters 1, 2, 4, 5 and 62; the episodes were not viewed and the chapters’ own text was not read.",
-      "Chronicles (#1972): 3 show stories rest on the Game of Thrones Wiki’s synopses of “Home”, “No One” and “The Winds of Winter” and its Unella page; the episodes were not viewed. A show story’s chapter only orders it (#852)."
+      "Chronicles (#1972): 3 show stories rest on the Game of Thrones Wiki’s synopses of “Home”, “No One” and “The Winds of Winter” and its Unella page; the episodes were not viewed. A show story’s chapter only orders it (#852).",
+      "Chronicles (#2083): the book story rests on A Wiki of Ice and Fire’s chapter synopses and character page; the chapters’ own text was not read."
     ]
   },
   "loras-tyrell": {
@@ -3892,7 +3896,8 @@
       "Show: if the owner counts Fandom's own attribution of the unnamed S1 extra, gate = 7. If the name must be spoken and is not said in Blackwater, next sure point is S3E8 'Second Sons' (28), where Joffrey names 'Ser Meryn and Ser Boros'.",
       "Book: Eddard I (5) is the Appearing-list-only alternative.",
       "Stages (#1470): stripped of the white cloak in A Clash of Kings, Chapter 49 (Tyrion XI, site 123) and restored by Tywin in A Storm of Swords, Chapter 12 (Tyrion II, site 156), both per A Wiki of Ice and Fire (through Firecrawl), both the books' alone; the show never strips him, so episodes 19 and 21 only order them. The books not viewed.",
-      "Role and affiliation steps (#1634), the books' alone: dismissed from the Kingsguard, House Blount, at 123 (A Clash of Kings, Chapter 49, Tyrion XI, where Osmund Kettleblack replaces him, shared cache); back in the Kingsguard at 156 (A Storm of Swords, Chapter 12, Tyrion II, where Varys tells Tyrion he has been restored). Episodes 19 and 21 only order them. Whether he is held at Rosby between the two is not filed."
+      "Role and affiliation steps (#1634), the books' alone: dismissed from the Kingsguard, House Blount, at 123 (A Clash of Kings, Chapter 49, Tyrion XI, where Osmund Kettleblack replaces him, shared cache); back in the Kingsguard at 156 (A Storm of Swords, Chapter 12, Tyrion II, where Varys tells Tyrion he has been restored). Episodes 19 and 21 only order them. Whether he is held at Rosby between the two is not filed.",
+      "Chronicles (#2083): the book stories rest on A Wiki of Ice and Fire’s chapter synopses and character page; the chapters’ own text was not read."
     ]
   },
   "mandon-moore": {
@@ -3904,14 +3909,17 @@
       "https://gameofthrones.fandom.com/wiki/You_Win_or_You_Die",
       "https://gameofthrones.fandom.com/wiki/Blackwater",
       "https://iceandfire.fandom.com/wiki/Mandon_Moore",
-      "https://gameofthrones.fandom.com/wiki/Valar_Morghulis"
+      "https://gameofthrones.fandom.com/wiki/Valar_Morghulis",
+      "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_61",
+      "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_67"
     ],
     "unverified": [
       "Show: Fandom also places him at Cersei's dinner in S2E8 (18), but that account does not say he is named there; took the later 19.",
       "Book: Eddard XIV (50) is the Appearing-list-only alternative.",
       "Death (#1289): drowned in the Blackwater, a books-only stage pinned at site chapter 141 (A Clash of Kings 67), where the verifier's note confirms the drowning; the earlier candidate, A Clash of Kings 61 (site 135), is not used because later is spoiler-safe. Neither chapter read on A Wiki of Ice and Fire. The show kills him in his opening episode, 19. To check: https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_67, https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_61.",
       "Lookup (#1489): Pod pushes him into the river in Tyrion XIV (A Clash of Kings 61, site 135) and Sansa VII (136) has him only believed dead with Tyrion; Pod tells Tyrion he \"Drowned\" in Tyrion XV (A Clash of Kings 67, site 141; A Wiki of Ice and Fire's Mandon Moore page, through Firecrawl), so 141 stands.",
-      "Death stage (#1779, owner ruling, Q27): a show-only stage at his gate, 19 / 141. In \"Blackwater\" (episode 19), the episode that names him, he tries to kill Tyrion and Podrick kills him by driving a lance through the back of his head (Game of Thrones Wiki, Mandon Moore); in the show he carries the royal banner in the battle. The show's stage draws the same fallen banner with its broken pole on the ground, with no river, since the show has him die on the field; the books' stage keeps the banner in the Blackwater, where Pod shoves him and he drowns. Chapter 141, the books' death, orders the show stage. Episode not viewed."
+      "Death stage (#1779, owner ruling, Q27): a show-only stage at his gate, 19 / 141. In \"Blackwater\" (episode 19), the episode that names him, he tries to kill Tyrion and Podrick kills him by driving a lance through the back of his head (Game of Thrones Wiki, Mandon Moore); in the show he carries the royal banner in the battle. The show's stage draws the same fallen banner with its broken pole on the ground, with no river, since the show has him die on the field; the books' stage keeps the banner in the Blackwater, where Pod shoves him and he drowns. Chapter 141, the books' death, orders the show stage. Episode not viewed.",
+      "Chronicles (#2083): the show story rests on the Game of Thrones Wiki’s Mandon Moore page and episode synopsis, the episode not viewed; the book story rests on A Wiki of Ice and Fire’s chapter synopses and character page; the chapters’ own text was not read."
     ]
   },
   "arys-oakheart": {
@@ -4077,7 +4085,8 @@
     "unverified": [
       "Show: the Game of Thrones Wiki has no page for this Alyn (its Alyn page is a House of the Dragon character); he is book-only.",
       "Role step (#1355): A Game of Thrones chapter 45 (site 46) has Fat Tom in command of the Hand’s guard, so the step is no longer “Captain of the Hand’s guard”. The Ice and Fire Wiki’s Alyn page has Eddard send twenty of his men under Alyn in Lord Beric’s company; the step sits at site chapter 44 with the affiliation step, the chapter that sends Beric. The chapter text itself was not read.",
-      "Death (#1288, #1238, #1628): dead by Arya VI, A Storm of Swords 34 (site 178), where Tom of Sevenstreams lists him among the deaths laid at the Hound's feet (A Wiki of Ice and Fire, Alyn, citing chapter 34). Arya III (17, site 161) has Harwin tell how he rallied the men at the Mummer's Ford, alive; the page says it is not clear whether he died there or later. Bran III of A Clash of Kings (site 95) counts him among the dead, an assumption the page discounts. Episode 21 orders it; the book not viewed."
+      "Death (#1288, #1238, #1628): dead by Arya VI, A Storm of Swords 34 (site 178), where Tom of Sevenstreams lists him among the deaths laid at the Hound's feet (A Wiki of Ice and Fire, Alyn, citing chapter 34). Arya III (17, site 161) has Harwin tell how he rallied the men at the Mummer's Ford, alive; the page says it is not clear whether he died there or later. Bran III of A Clash of Kings (site 95) counts him among the dead, an assumption the page discounts. Episode 21 orders it; the book not viewed.",
+      "Chronicles (#2083): the book story rests on A Wiki of Ice and Fire’s chapter synopses and character page; the chapters’ own text was not read."
     ]
   },
   "beric-dondarrion": {
@@ -4146,13 +4155,15 @@
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_40",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_38",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_54",
-      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Epilogue"
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Epilogue",
+      "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_49"
     ],
     "unverified": [
       "Owner: if the inferred extra counts, show gate = 27 with no source.",
       "Stage-2 steps (#1463), books only: Kingsguard at chapter 123 (Tyrion XI), from the Game of Thrones Wiki's Balon Swann page (ACOK 49). Episode 18 only orders them.",
       "Stage 5 (#1843): sent to Dorne at 243, books only (Cersei IV, Chapter 17: the council is told they are sending him to Dorne with Gregor Clegane’s head; Chapter 40 has him on his way to Sunspear). Episode 42 only orders it.",
-      "Stage 6 (#1961), the books' alone: role at 310 (The Watcher, Chapter 38), Prince Doran's guest at Sunspear, ordered at 51; at 344 (A Wiki of Ice and Fire, Balon Swann, citing the epilogue), hunting Gerold Dayne, ordered at 60. His letter of 326 (Cersei I, Chapter 54) tells only what Myrcella claims. Neither the episodes nor the books were viewed: show facts come from the Game of Thrones Wiki's episode and character pages, book facts from A Wiki of Ice and Fire's chapter and character pages."
+      "Stage 6 (#1961), the books' alone: role at 310 (The Watcher, Chapter 38), Prince Doran's guest at Sunspear, ordered at 51; at 344 (A Wiki of Ice and Fire, Balon Swann, citing the epilogue), hunting Gerold Dayne, ordered at 60. His letter of 326 (Cersei I, Chapter 54) tells only what Myrcella claims. Neither the episodes nor the books were viewed: show facts come from the Game of Thrones Wiki's episode and character pages, book facts from A Wiki of Ice and Fire's chapter and character pages.",
+      "Chronicles (#2083): the book stories rest on A Wiki of Ice and Fire’s chapter synopses and character page; the chapters’ own text was not read."
     ]
   },
   "robar-royce": {
@@ -4161,10 +4172,12 @@
       "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_29",
       "https://gameofthrones.fandom.com/wiki/Robar_Royce",
       "https://iceandfire.fandom.com/wiki/Robar_Royce",
-      "https://gameofthrones.fandom.com/wiki/The_Ghost_of_Harrenhal"
+      "https://gameofthrones.fandom.com/wiki/The_Ghost_of_Harrenhal",
+      "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_36"
     ],
     "unverified": [
-      "Death stage and status (#1457): the Ice and Fire Wiki, \"Robar Royce\", has Loras kill him in his rage over Renly's death; that Tyrion VIII of A Clash of Kings (site 110) is the first chapter to tell it is not confirmed (the \"The Ghost of Harrenhal\" adaptation list has Tyrion VIII as the chapter where Cersei and Tyrion learn of Renly's death). Not checked on A Wiki of Ice and Fire; a later chapter is the safe choice if it is wrong."
+      "Death stage and status (#1457): the Ice and Fire Wiki, \"Robar Royce\", has Loras kill him in his rage over Renly's death; that Tyrion VIII of A Clash of Kings (site 110) is the first chapter to tell it is not confirmed (the \"The Ghost of Harrenhal\" adaptation list has Tyrion VIII as the chapter where Cersei and Tyrion learn of Renly's death). Not checked on A Wiki of Ice and Fire; a later chapter is the safe choice if it is wrong.",
+      "Chronicles (#2083): the book story rests on A Wiki of Ice and Fire’s chapter synopses and character page; the chapters’ own text was not read."
     ]
   },
   "yohn-royce": {
@@ -4318,7 +4331,8 @@
       "https://iceandfire.fandom.com/wiki/Stevron_Frey"
     ],
     "unverified": [
-      "Death (#1242): told in Bran V of A Clash of Kings (site chapter 109); the show never tells it, so the stage is the book's alone, ordered by episode 14 (owner)."
+      "Death (#1242): told in Bran V of A Clash of Kings (site chapter 109); the show never tells it, so the stage is the book's alone, ordered by episode 14 (owner).",
+      "Chronicles (#2083): the book story rests on A Wiki of Ice and Fire’s chapter synopses and character page; the chapters’ own text was not read."
     ]
   },
   "edmure-tully": {
@@ -4360,7 +4374,8 @@
       "Stage 5 (#1849), the books’ alone: role “Son of Lord Hoster Tully, Jaime Lannister’s prisoner” at 264 (Jaime VI, Chapter 38: Jaime has him cut loose in the Frey camp and keeps him in his own pavilion), ordered at 58, which lists the chapter. The Italian text is mine.",
       "Stage 5 (#1849): the Italian texts (the role texts at 197 and 270) are mine, unchecked against the dub or the Mondadori edition.",
       "Chronicles (#1873): the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Feast for Crows chapters 38 and 44 (Jaime VI and Jaime VII); the chapters’ own text was not read.",
-      "Stage 6 check (#1990), the show’s alone: role \"Son of Lord Hoster Tully, who has yielded Riverrun to the Lannisters\" at 58 / 270 (\"No One\": Jaime lets him into the castle and he orders the garrison to yield) and \"back in a cell of the Freys\" at 60 / 344 (\"The Winds of Winter\": Lord Walder says so; Game of Thrones Wiki, Edmure Tully). The status stays captured throughout. The episodes were not viewed."
+      "Stage 6 check (#1990), the show’s alone: role \"Son of Lord Hoster Tully, who has yielded Riverrun to the Lannisters\" at 58 / 270 (\"No One\": Jaime lets him into the castle and he orders the garrison to yield) and \"back in a cell of the Freys\" at 60 / 344 (\"The Winds of Winter\": Lord Walder says so; Game of Thrones Wiki, Edmure Tully). The status stays captured throughout. The episodes were not viewed.",
+      "Chronicles (#2083): the book story rests on A Wiki of Ice and Fire’s chapter synopses and character page; the chapters’ own text was not read."
     ]
   },
   "hoster-tully": {
@@ -5141,14 +5156,16 @@
       "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_20",
       "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_49",
       "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_29",
-      "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_59"
+      "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_59",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_4"
     ],
     "unverified": [
       "Book gate 82 (Tyrion II): the Ice and Fire Wiki says Tyrion names him to the City Watch when he sends Janos Slynt to the Wall, which the Game of Thrones Wiki puts in Tyrion II (ACOK 8). Review round 1 confirmed the chapter on A Wiki of Ice and Fire (read through Firecrawl, https://awoiaf.westeros.org/index.php/Jacelyn_Bywater, which cites ACOK Chapter 8), and its Janos Slynt quote names him there; the books themselves were not viewed.",
       "Italian: Jacelyn Bywater, kept as in English; neither Italian Wikipedia nor the Mondadori translation was checked.",
       "Drawing (#1470): his iron hand strapped to his right wrist, from A Wiki of Ice and Fire (read through Firecrawl), which cites A Clash of Kings, Chapter 8 (Tyrion II, site 82) for it. The book not viewed; the plates and the straps are drawn by eye.",
       "Death stage and status (#1470): filed now under the rule that later deaths go in at the chapter that tells them (#1238), at site chapter 148, A Storm of Swords, Chapter 4 (Tyrion I), where Bronn tells Tyrion the gold cloaks killed him (A Wiki of Ice and Fire, through Firecrawl). Episode 20, where Tyrion wakes after the battle, only orders it. The book not viewed.",
-      "Death pin (#1470): A Clash of Kings, Chapter 67 (Tyrion XV, 141) lists him only as mentioned, and its synopsis says nothing of his fate, so 148 stays the safe pin."
+      "Death pin (#1470): A Clash of Kings, Chapter 67 (Tyrion XV, 141) lists him only as mentioned, and its synopsis says nothing of his fate, so 148 stays the safe pin.",
+      "Chronicles (#2083): the book story rests on A Wiki of Ice and Fire’s chapter synopses and character page; the chapters’ own text was not read."
     ]
   },
   "hallyne": {
@@ -5195,7 +5212,8 @@
       "Italian: Lollys Stokeworth (Italian Wikipedia, \"Lollys Stokeworth\"); the Mondadori form was not checked.",
       "Drawing (#1470): her jewels, which Varys says her bedmaid has been stealing, in A Clash of Kings, Chapter 44 (Tyrion X, site 118), per A Wiki of Ice and Fire (through Firecrawl). The book does not describe the pieces: the necklace and its pendant are generic jewels, drawn by eye.",
       "Lookup (#1489): Varys tells Tyrion her bedmaid has been stealing her jewelry, A Clash of Kings 44 (Tyrion X, site 118; A Wiki of Ice and Fire's Lollys Stokeworth page, through Firecrawl). The jewels are in the books; the necklace's design is drawn by eye.",
-      "Stage 5 (#1843): Ser Bronn’s wife at 242 (Jaime II, Chapter 16: her son is born and Bronn names him) and Lady of Stokeworth at 262 (Cersei VIII, Chapter 36), books only, ordered at 42 and 44 (A Wiki of Ice and Fire, Lollys Stokeworth). Owner check: the show first shows and names her in “The House of Black and White” (42), but the record stays the books’ alone, because a show gate at 42 would sit after the book stories of other characters that link her from episode 13 on (the archive holds every entry and link at or after a record’s own episode)."
+      "Stage 5 (#1843): Ser Bronn’s wife at 242 (Jaime II, Chapter 16: her son is born and Bronn names him) and Lady of Stokeworth at 262 (Cersei VIII, Chapter 36), books only, ordered at 42 and 44 (A Wiki of Ice and Fire, Lollys Stokeworth). Owner check: the show first shows and names her in “The House of Black and White” (42), but the record stays the books’ alone, because a show gate at 42 would sit after the book stories of other characters that link her from episode 13 on (the archive holds every entry and link at or after a record’s own episode).",
+      "Chronicles (#2083): the book stories rest on A Wiki of Ice and Fire’s chapter synopses and character page; the chapters’ own text was not read."
     ]
   },
   "osmund-kettleblack": {
@@ -6703,7 +6721,8 @@
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_15",
       "https://awoiaf.westeros.org/index.php/Lord_of_Bones",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_69",
-      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_31"
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_31",
+      "https://awoiaf.westeros.org/index.php/Rattleshirt"
     ],
     "unverified": [
       "Books only since review round 1 (#1516): the show names him only in narration in season 2. The Game of Thrones Wiki's Lord of Bones page and \"The Prince of Winterfell\" have Ygritte bring Jon to him as \"a present\"; the page's one season-2 quote of his (\"He's not yours to kill... crow!\") does not name him, and no page read reports his name said on screen. Owner check: episode 18. Episode 18 only orders the record.",
@@ -6714,7 +6733,8 @@
       "Death stage and `deceased` (#1474), books' record: burned at Castle Black under a glamour as Mance Rayder, which Melisandre I of A Dance with Dragons (site 303) tells; chapter from memory, unconfirmed. Episode 41, where the show burns Mance, orders it. AWOIAF not read: Firecrawl credits exhausted.",
       "Chronicles (#1664): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read.",
       "Stage 4 (#1752): status captured at 213, the books' alone (Cotter Pyke's rangers take him near the Long Barrow; Slynt brings him out as a witness against Jon in Jon IX). Episode 39 only orders it.",
-      "Chronicles (#1973): 1 book story rests on A Wiki of Ice and Fire’s cached synopsis of Melisandre I (Chapter 31, site 303) of A Dance with Dragons, and its cached Lord of Bones page; the chapters’ own text was not read. A book story’s episode only orders it (#852)."
+      "Chronicles (#1973): 1 book story rests on A Wiki of Ice and Fire’s cached synopsis of Melisandre I (Chapter 31, site 303) of A Dance with Dragons, and its cached Lord of Bones page; the chapters’ own text was not read. A book story’s episode only orders it (#852).",
+      "Chronicles (#2083): the book story rests on A Wiki of Ice and Fire’s chapter synopses and character page; the chapters’ own text was not read."
     ]
   },
   "kovarro": {
@@ -7743,7 +7763,8 @@
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_49",
       "https://iceandfire.fandom.com/wiki/House_Westerling",
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_44",
-      "https://awoiaf.westeros.org/index.php/Walder_Rivers"
+      "https://awoiaf.westeros.org/index.php/Walder_Rivers",
+      "https://awoiaf.westeros.org/index.php/Raynald_Westerling"
     ],
     "unverified": [
       "Book gate 158: Catelyn II (A Storm of Swords 14) on A Wiki of Ice and Fire, in the same introduction as his sister. Banner-bearer at 193: Catelyn VI (49) has him bear Robb's banner to the Twins; Catelyn V (45) has him the only Westerling to ride with Robb. His fate at the Twins is told only in A Feast for Crows; #1643 files it. Neither the episodes nor the books were viewed.",
@@ -7751,7 +7772,8 @@
       "Italian: kept as Raynald Westerling; Italian Wikipedia has no entry for him.",
       "Drawing (#1643): no page read gives him an object of his own (the Ice and Fire Wiki: young and lean, a bushy moustache), so the six seashells of House Westerling stand in, on a heater shield. Robb's banner, which he bears to the Twins at 193, is a weapon held beside the object and keeps the drawing. Drawn by eye.",
       "Status and stage (#1643), presumed dead at 270, the books' alone: in Jaime VII of A Feast for Crows (Chapter 44, site 270) Edwyn Frey tells Jaime that he loosed Grey Wind on the Freys at the Twins and was shot full of quarrels before he went into the river, and his body was never found (A Wiki of Ice and Fire, A Feast for Crows-Chapter 44 and Walder Rivers; Ice and Fire Wiki, Raynald Westerling: \"supposedly\" dead). The shield lies flat, nothing of how. Episode 58 only orders it.",
-      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read."
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read.",
+      "Chronicles (#2083): the book story rests on A Wiki of Ice and Fire’s chapter synopses and character page; the chapters’ own text was not read."
     ]
   },
   "willem-lannister": {
@@ -8081,7 +8103,8 @@
       "Chronicles (#1664): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read.",
       "Stage 4 (#1752): status captured at 219, the books' alone. She is taken with Dalla's son after the battle of Jon X (217); Samwell IV (219) is the first chapter that has her held at Castle Black, the safe later pin. Episode 40 only orders it.",
       "Stage 6 (#1947), books only: role \"Dalla's sister, sent by Jon Snow to find Tormund beyond the Wall\" and status alive at 311 (Jon VIII: Jon sends her into the haunted forest on her word to return), and role \"Dalla's sister, back at Castle Black with Tormund's people\" at 325 (Jon X ends with the horn for her return; in Jon XI she goes with Jon to Queen Selyse). Their episodes, 56 and 58, are at the same point of the stage and only order them. Owner check: after her return she lodges in Hardin's Tower, guarded by Wun Wun; no captive status is filed for it.",
-      "Chronicles (#1973): 4 book stories rest on A Wiki of Ice and Fire’s cached synopses of Jon III (Chapter 10, site 282), Jon VIII (Chapter 39, site 311), Jon XI (Chapter 53, site 325) and Jon XIII (Chapter 69, site 341) of A Dance with Dragons, and its cached Val page; the chapters’ own text was not read. A book story’s episode only orders it (#852)."
+      "Chronicles (#1973): 4 book stories rest on A Wiki of Ice and Fire’s cached synopses of Jon III (Chapter 10, site 282), Jon VIII (Chapter 39, site 311), Jon XI (Chapter 53, site 325) and Jon XIII (Chapter 69, site 341) of A Dance with Dragons, and its cached Val page; the chapters’ own text was not read. A book story’s episode only orders it (#852).",
+      "Chronicles (#2083): the book story rests on A Wiki of Ice and Fire’s chapter synopses and character page; the chapters’ own text was not read."
     ]
   },
   "jarl": {
