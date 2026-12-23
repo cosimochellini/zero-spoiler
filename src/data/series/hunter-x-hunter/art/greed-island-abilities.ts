@@ -16,11 +16,13 @@ export const GON_FIST: Stroke[] = [
   },
 ]
 
+/** The outline of the open palm below, without its creases. */
+const PALM_D =
+  'M-25 66L-28 41L-49 10Q-53 -3 -42 0L-25 16L-34 -43Q-31 -53 -23 -47L-12 -9L-14 -64Q-9 -75 -2 -67L2 -12L7 -59Q15 -68 19 -57L16 -9L27 -42Q35 -49 38 -39L32 10Q31 26 21 41L23 66'
+const PALM_OUTLINE: Stroke[] = [{ d: PALM_D }, { d: 'M-22 49Q0 42 21 48' }]
+
 export const OPEN_PALM: Stroke[] = [
-  {
-    d: 'M-25 66L-28 41L-49 10Q-53 -3 -42 0L-25 16L-34 -43Q-31 -53 -23 -47L-12 -9L-14 -64Q-9 -75 -2 -67L2 -12L7 -59Q15 -68 19 -57L16 -9L27 -42Q35 -49 38 -39L32 10Q31 26 21 41L23 66',
-    role: 'accent',
-  },
+  { d: PALM_D, role: 'accent' },
   { d: 'M-25 16Q-8 9 2 32M-14 3Q4 -6 21 2M-22 49Q0 42 21 48' },
   { d: 'M20 17L26 10M17 28L24 20', role: 'ambient' },
 ]
@@ -119,6 +121,22 @@ export const GREED_ISLAND_ABILITY_DRAWINGS = {
     { d: 'M102 126L149 103M45 134L67 144M22 132L37 165' },
     {
       d: 'M22 95L38 103M43 69L55 87M61 28L45 51M110 19L105 41',
+      role: 'ambient',
+    },
+  ],
+  // The two open palms of the strike, side by side, the current running
+  // between them and off the fingers, chapter 178. The palms' creases are
+  // in tint.
+  'lightning-palm': [
+    ...moved(PALM_OUTLINE, 'translate(121 116) rotate(10) scale(.8)'),
+    ...moved(PALM_OUTLINE, 'translate(39 116) rotate(-10) scale(-.8 .8)'),
+    {
+      d: 'M99.1 125.1Q113.4 122 118.1 141.5M109.6 116.4Q125 111.8 137.3 120.5M60.9 125.1Q46.6 122 41.9 141.5M50.4 116.4Q35 111.8 22.7 120.5',
+      role: 'accent',
+    },
+    { d: 'M88 20L74 50L85 48L72 76L83 74L77 94' },
+    {
+      d: 'M22 34L11 48L22 50L9 66M138 34L149 48L138 50L151 66M58 22L50 38L59 40L52 54M108 18L112 34L104 37L108 50M80 128L73 145L85 144L77 163',
       role: 'ambient',
     },
   ],

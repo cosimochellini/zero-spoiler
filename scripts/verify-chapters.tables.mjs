@@ -201,6 +201,7 @@ export const ABILITY_SCENES = {
   'paper': [65, 145],
   'fourteen-devils': [69, 161],
   'magical-esthetician': [72, 171],
+  'lightning-palm': [73, 178],
   // Chimera Ant, chapters 186–222 (#2095).
   'crazy-slots': [76, 193],
   'red-arrow': [79, 190],

@@ -1204,27 +1204,32 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
     ),
-    'bille': introduced(
-      393,
-      {
-        role: { it: 'Addetto a una sala giochi', en: 'Arcade employee' },
-        log: {
-          it: 'Un addetto a una sala giochi degli Heil-Ly che ha già deciso quale potere sviluppare.',
-          en: 'A Heil-Ly arcade employee who has already decided what ability to develop.',
-        },
-        affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
-      },
-      [
+    'bille': {
+      // The Water Divination test tells him he is a Conjurer, chapter 394
+      // (#2154).
+      nen: [{ ...at(394), value: 'conjurer' }],
+      ...introduced(
+        393,
         {
-          character: 'matvere',
-          type: { it: 'Compagno nella famiglia', en: 'Fellow family member' },
-          summary: {
-            it: 'Discute con Matvere e gli altri membri delle capacità da sviluppare.',
-            en: 'He discusses abilities to develop with Matvere and the other members.',
+          role: { it: 'Addetto a una sala giochi', en: 'Arcade employee' },
+          log: {
+            it: 'Un addetto a una sala giochi degli Heil-Ly che ha già deciso quale potere sviluppare.',
+            en: 'A Heil-Ly arcade employee who has already decided what ability to develop.',
           },
+          affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
         },
-      ],
-    ),
+        [
+          {
+            character: 'matvere',
+            type: { it: 'Compagno nella famiglia', en: 'Fellow family member' },
+            summary: {
+              it: 'Discute con Matvere e gli altri membri delle capacità da sviluppare.',
+              en: 'He discusses abilities to develop with Matvere and the other members.',
+            },
+          },
+        ],
+      ),
+    },
     'voconte': {
       nen: [{ ...at(393), value: 'emitter' }],
       ...introduced(
