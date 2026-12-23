@@ -12,10 +12,7 @@ import * as stage3 from './verify-names.thrones-stage3.mjs'
 import * as stage4 from './verify-names.thrones-stage4.mjs'
 import * as stage5 from './verify-names.thrones-stage5.mjs'
 import * as stage6 from './verify-names.thrones-stage6.mjs'
-import {
-  THRONES_ITALIAN_TITLES,
-  THRONES_NAMES_KEPT,
-} from './verify-names.thrones.mjs'
+import * as thrones from './verify-names.thrones.mjs'
 
 /**
  * Records whose Italian page the English page does not link, or links
@@ -218,7 +215,7 @@ export const ITALIAN_TITLES = {
   // Game of Thrones character's page is named in `./verify-names.thrones.mjs`
   // or, from the third stage on, its stage's `./verify-names.thrones-stageN.mjs`.
   'game-of-thrones': {
-    ...THRONES_ITALIAN_TITLES,
+    ...thrones.THRONES_ITALIAN_TITLES,
     ...stage3.THRONES_STAGE_3_TITLES,
     ...stage4.THRONES_STAGE_4_TITLES,
     ...stage5.THRONES_STAGE_5_TITLES,
@@ -233,7 +230,7 @@ export const ITALIAN_TITLES = {
  * @type {Record<string, string>}
  */
 export const NAMES_KEPT = {
-  ...THRONES_NAMES_KEPT,
+  ...thrones.THRONES_NAMES_KEPT,
   ...stage3.THRONES_STAGE_3_KEPT,
   ...stage4.THRONES_STAGE_4_KEPT,
   ...stage5.THRONES_STAGE_5_KEPT,
@@ -243,6 +240,10 @@ export const NAMES_KEPT = {
   // His page is titled Kuzan and gives Aokiji as his nickname; the record
   // keeps the admiral's name, since the real one comes at 276/393 (#2342).
   'kuzan': 'Aokiji',
+  // The Italian wiki titles her page Tsurujo; the record keeps the name of the
+  // show, where at episode 899 she says "My name is Tsuru." under the caption
+  // "OTSURU - A TEAHOUSE OWNER" (PR #131).
+  'tsurujo': 'O-Tsuru',
   // Election names retained after checking Italian Wikipedia; dub not viewed.
   'beans': 'Beans',
   'cutie-beauty': 'Cutie Beauty',

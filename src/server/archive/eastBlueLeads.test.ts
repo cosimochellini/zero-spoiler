@@ -129,3 +129,13 @@ describe('the East Blue dossier facts checked in #2151', () => {
     expect(storyGate('jango', title)).toStrictEqual(gate)
   })
 })
+
+describe('the pin moved by the #2270 re-check', () => {
+  // The boys leave Usopp to face the strangers in chapter 23 (Chapter_23);
+  // without the pin, episode 9 would give 25.
+  it('tells Ninjin, Piiman and Tamanegi’s first story at 9/23', () => {
+    expect(
+      storyGate('ninjin-piiman-and-tamanegi', 'The pirates are coming'),
+    ).toStrictEqual({ revealedAtEpisode: 9, revealedAtChapter: 23 })
+  })
+})

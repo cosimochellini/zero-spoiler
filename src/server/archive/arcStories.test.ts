@@ -175,11 +175,11 @@ describe('an arc page’s stories', () => {
     // and shows him in Roger's past, in silhouette, in chapter 962 (One Piece
     // Wiki, Shiki and Chapter 962), in Wano: a manga reader meets him there.
     expect(shikiIn('impel-down-arc', episode(500))).toContain(
-      'The one who got out',
+      'The first to get out',
     )
     expect(shikiIn('impel-down-arc', chapter(1000))).toStrictEqual([])
     expect(shikiIn('wano', chapter(961))).toStrictEqual([])
-    expect(shikiIn('wano', chapter(962))).toContain('The one who got out')
+    expect(shikiIn('wano', chapter(962))).toContain('The first to get out')
   })
 
   it('names a subject as the reader’s medium does', () => {

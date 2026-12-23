@@ -1196,7 +1196,7 @@ export const skypieaArt = {
     shadow(80, 182, 46),
   ],
   // Holy sitting side on, with no eye, nose or tongue drawn, his hanging ear
-  // as the accent: the huge dog sits panting at Ohm's side as Ohm senses the
+  // as the accent: the huge dog stays at Ohm's side as Ohm senses the
   // raid (164, ch 251). No collar, as the manga draws none. His back is
   // hatched.
   'holy': [
