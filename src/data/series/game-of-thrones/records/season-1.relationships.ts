@@ -33534,8 +33534,8 @@ const wall6 = {
     character: 'stannis-baratheon',
     type: { en: 'King', it: 'Re' },
     summary: {
-      en: 'The king, before whom the free folk kneel as they come through the gate.',
-      it: 'Il re, davanti al quale si inginocchia il popolo libero che attraversa la porta.',
+      en: 'The king, before whom the free folk knelt as they came through the gate.',
+      it: 'Il re, davanti al quale si è inginocchiato il popolo libero che attraversava la porta.',
     },
   },
   boJon311: {
@@ -33630,8 +33630,8 @@ const wall6 = {
     character: 'lord-of-bones',
     type: { en: 'Witness', it: 'Testimone' },
     summary: {
-      en: 'The captive wildling Alliser and Janos once brought out to say that Jon killed Qhorin Halfhand. He is now in Jon’s keeping.',
-      it: 'Il bruto prigioniero che Alliser e Janos hanno portato un tempo a dire che Jon aveva ucciso Qhorin il Monco. Ora è sotto la custodia di Jon.',
+      en: 'The captive wildling Alliser and Janos once brought out to say that Jon killed Qhorin Halfhand.',
+      it: 'Il bruto prigioniero che Alliser e Janos hanno portato un tempo a dire che Jon aveva ucciso Qhorin il Monco.',
     },
   },
   otAlliser311: {

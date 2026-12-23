@@ -5244,10 +5244,10 @@ const wall6 = {
   },
   vaTormund311: {
     character: 'tormund',
-    type: { en: 'Chief she seeks', it: 'Capo che cerca' },
+    type: { en: 'Chief she was sent to find', it: 'Capo che deve cercare' },
     summary: {
-      en: 'The wildling chief she goes to find beyond the Wall.',
-      it: 'Il capo dei bruti che va a cercare oltre la Barriera.',
+      en: 'The wildling chief she was sent to find beyond the Wall.',
+      it: 'Il capo dei bruti che è stata mandata a cercare oltre la Barriera.',
     },
   },
   vaMance311: {
@@ -5295,8 +5295,8 @@ const wall6 = {
     character: 'melisandre',
     type: { en: 'Priestess', it: 'Sacerdotessa' },
     summary: {
-      en: 'The red priestess, who spared him from the fire and hides him under a glamour as the Lord of Bones. She sends him after a girl she saw in her flames.',
-      it: 'La sacerdotessa rossa, che lo ha risparmiato dal fuoco e lo nasconde con un incantesimo sotto le sembianze del Lord delle Ossa. Lo manda a cercare una ragazza vista nelle fiamme.',
+      en: 'The red priestess, who spared him from the fire and gave his face to the Lord of Bones, burned in his place. She wants him to bring Jon the girl she saw in her flames.',
+      it: 'La sacerdotessa rossa, che lo ha risparmiato dal fuoco e ha dato il suo volto al Lord delle Ossa, bruciato al suo posto. Vuole che lui porti a Jon la ragazza vista nelle fiamme.',
     },
   },
   maLordOfBones303: {
@@ -5311,8 +5311,8 @@ const wall6 = {
     character: 'jon-snow',
     type: { en: 'Lord Commander', it: 'Lord Comandante' },
     summary: {
-      en: 'The Lord Commander, who thought Mance burned and had the burning ended with arrows. Melisandre shows Jon who the Lord of Bones in his keeping really is.',
-      it: 'Il Lord Comandante, che credeva Mance bruciato e ha fatto porre fine al rogo con le frecce. Melisandre mostra a Jon chi è davvero il Lord delle Ossa che tiene con sé.',
+      en: 'The Lord Commander, who thought Mance burned and had the burning ended with arrows. Melisandre shows Jon that the man burned was the Lord of Bones.',
+      it: 'Il Lord Comandante, che credeva Mance bruciato e ha fatto porre fine al rogo con le frecce. Melisandre mostra a Jon che l’uomo bruciato era il Lord delle Ossa.',
     },
   },
   maRamsay341: {
@@ -5359,8 +5359,8 @@ const wall6 = {
     character: 'val',
     type: { en: 'Wife’s sister', it: 'Sorella della moglie' },
     summary: {
-      en: 'His wife’s sister, held captive at Castle Black.',
-      it: 'La sorella di sua moglie, prigioniera a Castello Nero.',
+      en: 'His wife’s sister, taken captive with the free folk beneath the Wall.',
+      it: 'La sorella di sua moglie, fatta prigioniera con il popolo libero sotto la Barriera.',
     },
   },
   maVal341: {

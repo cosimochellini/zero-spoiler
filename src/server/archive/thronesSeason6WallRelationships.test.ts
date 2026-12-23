@@ -626,8 +626,8 @@ const PINS: RelationshipPin[] = [
     at: 282,
     order: 52,
     words: {
-      en: 'they come through the gate',
-      it: 'libero che attraversa la porta',
+      en: 'they came through the gate',
+      it: 'libero che attraversava la porta',
     },
   },
   {
@@ -1507,7 +1507,7 @@ const PINS: RelationshipPin[] = [
     order: 55,
     words: {
       en: 'she saw in her flames',
-      it: 'una ragazza vista nelle fiamme',
+      it: 'Jon la ragazza vista nelle fiamme',
     },
   },
   {
@@ -1764,16 +1764,19 @@ const PINS: RelationshipPin[] = [
 ]
 
 /**
- * Cards rewritten in review round 1: an earlier card carried into a later
- * entry, where it was no longer true. Each row checks the new words at the
- * pin and that the stale ones are gone.
+ * Cards rewritten in review rounds 1 and 2: an earlier card carried into a
+ * later entry where it was no longer true, or a card that stopped being true
+ * before the owner's next snapshot. A card stays on the page until that next
+ * snapshot, so each row checks the new words at the pin and the stale ones
+ * at every count from the pin to the count before the next snapshot, and at
+ * every stage-6 count of the other medium.
  */
 interface Refreshed {
   at: number
   fresh: Record<Locale, string>
   owner: string
   person: string
-  stale: Record<Locale, string>
+  stale: Record<Locale, string[]>
   unit: Unit
 }
 
@@ -1785,8 +1788,8 @@ const REFRESHED: Refreshed[] = [
     at: 282,
     fresh: { en: 'Jon has sent Sam south', it: 'Jon lo ha mandato a sud' },
     stale: {
-      en: 'A new brother of the Watch',
-      it: 'Un nuovo confratello dei Guardiani',
+      en: ['A new brother of the Watch'],
+      it: ['Un nuovo confratello dei Guardiani'],
     },
   },
   {
@@ -1798,7 +1801,24 @@ const REFRESHED: Refreshed[] = [
       en: 'pressed to withdraw for Janos',
       it: 'hanno spinto a ritirarsi',
     },
-    stale: { en: 'press to withdraw for Janos', it: 'spingono a ritirarsi' },
+    stale: {
+      en: ['press to withdraw for Janos'],
+      it: ['spingono a ritirarsi'],
+    },
+  },
+  {
+    owner: 'bowen-marsh',
+    person: 'stannis-baratheon',
+    unit: 'chapter',
+    at: 282,
+    fresh: {
+      en: 'knelt as they came through',
+      it: 'si è inginocchiato il popolo libero',
+    },
+    stale: {
+      en: ['kneel as they come through'],
+      it: ['si inginocchia il popolo libero'],
+    },
   },
   {
     owner: 'bowen-marsh',
@@ -1810,8 +1830,8 @@ const REFRESHED: Refreshed[] = [
       it: 'ha lasciato la Barriera verso sud',
     },
     stale: {
-      en: 'kneel as they come through',
-      it: 'si inginocchia il popolo libero',
+      en: ['kneel as they come through'],
+      it: ['si inginocchia il popolo libero'],
     },
   },
   {
@@ -1824,8 +1844,8 @@ const REFRESHED: Refreshed[] = [
       it: 'hanno spinto a sostenere Janos',
     },
     stale: {
-      en: 'press to withdraw and back Janos',
-      it: 'spingono a ritirarsi',
+      en: ['press to withdraw and back Janos'],
+      it: ['spingono a ritirarsi'],
     },
   },
   {
@@ -1833,8 +1853,11 @@ const REFRESHED: Refreshed[] = [
     person: 'lord-of-bones',
     unit: 'chapter',
     at: 300,
-    fresh: { en: 'now in Jon’s keeping', it: 'sotto la custodia di Jon' },
-    stale: { en: 'Janos bring out', it: 'fanno parlare' },
+    fresh: { en: 'once brought out', it: 'hanno portato un tempo' },
+    stale: {
+      en: ['Janos bring out', 'in Jon’s keeping'],
+      it: ['fanno parlare', 'custodia di Jon'],
+    },
   },
   {
     owner: 'othell-yarwyck',
@@ -1845,7 +1868,7 @@ const REFRESHED: Refreshed[] = [
       en: 'at the choosing that Jon won',
       it: 'alla scelta vinta da Jon',
     },
-    stale: { en: 'presses him to withdraw', it: 'lo spinge a ritirarsi' },
+    stale: { en: ['presses him to withdraw'], it: ['lo spinge a ritirarsi'] },
   },
   {
     owner: 'othell-yarwyck',
@@ -1856,7 +1879,7 @@ const REFRESHED: Refreshed[] = [
       en: 'at the choosing that Jon won',
       it: 'alla scelta vinta da Jon',
     },
-    stale: { en: 'presses him to withdraw', it: 'lo spinge a ritirarsi' },
+    stale: { en: ['presses him to withdraw'], it: ['lo spinge a ritirarsi'] },
   },
   {
     owner: 'othell-yarwyck',
@@ -1865,8 +1888,8 @@ const REFRESHED: Refreshed[] = [
     at: 53,
     fresh: { en: 'Jon has sent Sam south', it: 'Jon lo ha mandato a sud' },
     stale: {
-      en: 'Othell is there as a witness',
-      it: 'Othell è presente come testimone',
+      en: ['Othell is there as a witness'],
+      it: ['Othell è presente come testimone'],
     },
   },
   {
@@ -1874,10 +1897,10 @@ const REFRESHED: Refreshed[] = [
     person: 'samwell-tarly',
     unit: 'chapter',
     at: 279,
-    fresh: { en: 'whom Jon sends south', it: 'che Jon manda a sud' },
+    fresh: { en: 'sent south by Jon', it: 'mandato da Jon a sud' },
     stale: {
-      en: 'Craster marries his own daughters',
-      it: 'Craster sposa le proprie figlie',
+      en: ['Craster marries his own daughters', 'keeps the ravens'],
+      it: ['Craster sposa le proprie figlie', 'si occupa dei corvi'],
     },
   },
   {
@@ -1890,8 +1913,8 @@ const REFRESHED: Refreshed[] = [
       it: 'si occupava dei corvi',
     },
     stale: {
-      en: 'Craster marries his own daughters',
-      it: 'Craster sposa le proprie figlie',
+      en: ['Craster marries his own daughters', 'keeps the ravens'],
+      it: ['Craster sposa le proprie figlie', 'si occupa dei corvi'],
     },
   },
   {
@@ -1903,7 +1926,7 @@ const REFRESHED: Refreshed[] = [
       en: 'followed north to save the Wall',
       it: 'a nord per salvare la Barriera',
     },
-    stale: { en: 'wrong about Tommen', it: 'si sbaglia su Tommen' },
+    stale: { en: ['wrong about Tommen'], it: ['si sbaglia su Tommen'] },
   },
   {
     owner: 'melisandre',
@@ -1911,10 +1934,41 @@ const REFRESHED: Refreshed[] = [
     unit: 'chapter',
     at: 275,
     fresh: {
-      en: 'stayed behind when the king sailed north',
-      it: 'è rimasto indietro',
+      en: 'came north with Stannis to save the Wall',
+      it: 'venuto a nord con Stannis per salvare',
     },
-    stale: { en: 'reads him the letter', it: 'gli legge la lettera' },
+    stale: {
+      en: ['reads him the letter', 'stayed behind', 'sailed'],
+      it: ['gli legge la lettera', 'rimasto indietro', 'salpato'],
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'davos-seaworth',
+    unit: 'chapter',
+    at: 282,
+    fresh: {
+      en: 'sailed from the Wall to win White Harbor',
+      it: 'salpato dalla Barriera',
+    },
+    stale: {
+      en: ['reads him the letter', 'stayed behind'],
+      it: ['gli legge la lettera', 'rimasto indietro'],
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'davos-seaworth',
+    unit: 'chapter',
+    at: 289,
+    fresh: {
+      en: 'sailed from the Wall to win White Harbor',
+      it: 'salpato dalla Barriera',
+    },
+    stale: {
+      en: ['reads him the letter', 'stayed behind'],
+      it: ['gli legge la lettera', 'rimasto indietro'],
+    },
   },
   {
     owner: 'melisandre',
@@ -1922,10 +1976,27 @@ const REFRESHED: Refreshed[] = [
     unit: 'chapter',
     at: 300,
     fresh: {
-      en: 'stayed behind when the king sailed north',
-      it: 'è rimasto indietro',
+      en: 'sailed from the Wall to win White Harbor',
+      it: 'salpato dalla Barriera',
     },
-    stale: { en: 'reads him the letter', it: 'gli legge la lettera' },
+    stale: {
+      en: ['reads him the letter', 'stayed behind'],
+      it: ['gli legge la lettera', 'rimasto indietro'],
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'mance-rayder',
+    unit: 'chapter',
+    at: 303,
+    fresh: {
+      en: 'giving his face to the Lord of Bones',
+      it: 'dando il suo volto al Lord delle Ossa',
+    },
+    stale: {
+      en: ['hides under a glamour', 'She sends Mance'],
+      it: ['nasconde con un incantesimo', 'Manda Mance'],
+    },
   },
   {
     owner: 'melisandre',
@@ -1936,7 +2007,43 @@ const REFRESHED: Refreshed[] = [
       en: 'She sent him south with six spearwives',
       it: 'Lo ha mandato a sud con sei mogli di lancia',
     },
-    stale: { en: 'hides under a glamour', it: 'nasconde con un incantesimo' },
+    stale: {
+      en: ['hides under a glamour', 'She sends Mance'],
+      it: ['nasconde con un incantesimo', 'Manda Mance'],
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'davos-seaworth',
+    unit: 'episode',
+    at: 51,
+    fresh: {
+      en: 'Stannis’s former Hand',
+      it: 'L’ex Primo Cavaliere di Stannis',
+    },
+    stale: {
+      en: ['Stannis’s Hand, who'],
+      it: ['Il Primo Cavaliere di Stannis'],
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'davos-seaworth',
+    unit: 'episode',
+    at: 53,
+    fresh: {
+      en: 'at whose plea she brought Jon back',
+      it: 'su richiesta del quale',
+    },
+    stale: { en: ['She has lost her faith'], it: ['ha perso la fede'] },
+  },
+  {
+    owner: 'davos-seaworth',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 54,
+    fresh: { en: 'given up his command', it: 'ha rinunciato al comando' },
+    stale: { en: ['helps Jon to his feet'], it: ['aiuta Jon ad alzarsi'] },
   },
   {
     owner: 'shireen-baratheon',
@@ -1947,7 +2054,7 @@ const REFRESHED: Refreshed[] = [
       en: 'stayed at Castle Black when the king marched south',
       it: 'rimasta a Castello Nero',
     },
-    stale: { en: 'comet in the sky', it: 'cometa nel cielo' },
+    stale: { en: ['comet in the sky'], it: ['cometa nel cielo'] },
   },
   {
     owner: 'tormund',
@@ -1958,7 +2065,10 @@ const REFRESHED: Refreshed[] = [
       en: 'Tormund believes Mance burned',
       it: 'Tormund crede che Mance sia bruciato',
     },
-    stale: { en: 'threatens to have Tormund', it: 'minaccia di far suonare' },
+    stale: {
+      en: ['threatens to have Tormund'],
+      it: ['minaccia di far suonare'],
+    },
   },
   {
     owner: 'tormund',
@@ -1969,7 +2079,10 @@ const REFRESHED: Refreshed[] = [
       en: 'Tormund believes Mance burned',
       it: 'Tormund crede che Mance sia bruciato',
     },
-    stale: { en: 'threatens to have Tormund', it: 'minaccia di far suonare' },
+    stale: {
+      en: ['threatens to have Tormund'],
+      it: ['minaccia di far suonare'],
+    },
   },
   {
     owner: 'tormund',
@@ -1980,7 +2093,10 @@ const REFRESHED: Refreshed[] = [
       en: 'claims to hold Mance in a cage',
       it: 'sostiene di tenere Mance in gabbia',
     },
-    stale: { en: 'threatens to have Tormund', it: 'minaccia di far suonare' },
+    stale: {
+      en: ['threatens to have Tormund'],
+      it: ['minaccia di far suonare'],
+    },
   },
   {
     owner: 'tormund',
@@ -1991,7 +2107,18 @@ const REFRESHED: Refreshed[] = [
       en: 'has since marched south against the Boltons',
       it: 'è partito verso sud contro i Bolton',
     },
-    stale: { en: 'Tormund escapes them', it: 'Tormund riesce a sfuggire' },
+    stale: { en: ['Tormund escapes them'], it: ['Tormund riesce a sfuggire'] },
+  },
+  {
+    owner: 'tormund',
+    person: 'stannis-baratheon',
+    unit: 'chapter',
+    at: 330,
+    fresh: {
+      en: 'has since marched south against the Boltons',
+      it: 'è partito verso sud contro i Bolton',
+    },
+    stale: { en: ['Tormund escapes them'], it: ['Tormund riesce a sfuggire'] },
   },
   {
     owner: 'tormund',
@@ -2002,7 +2129,15 @@ const REFRESHED: Refreshed[] = [
       en: 'claims Stannis died in battle',
       it: 'sostiene che Stannis è morto',
     },
-    stale: { en: 'Tormund escapes them', it: 'Tormund riesce a sfuggire' },
+    stale: { en: ['Tormund escapes them'], it: ['Tormund riesce a sfuggire'] },
+  },
+  {
+    owner: 'val',
+    person: 'tormund',
+    unit: 'chapter',
+    at: 311,
+    fresh: { en: 'she was sent to find', it: 'è stata mandata a cercare' },
+    stale: { en: ['she goes to find'], it: ['che va a cercare'] },
   },
   {
     owner: 'mance-rayder',
@@ -2010,13 +2145,41 @@ const REFRESHED: Refreshed[] = [
     unit: 'chapter',
     at: 303,
     fresh: {
-      en: 'held captive at Castle Black',
-      it: 'prigioniera a Castello Nero',
+      en: 'taken captive with the free folk',
+      it: 'fatta prigioniera con il popolo libero',
     },
     stale: {
-      en: 'will not let her bring the baby',
-      it: 'non le permette di portare il bambino',
+      en: ['held captive at Castle Black', 'will not let her bring the baby'],
+      it: [
+        'prigioniera a Castello Nero',
+        'non le permette di portare il bambino',
+      ],
     },
+  },
+  {
+    owner: 'mance-rayder',
+    person: 'melisandre',
+    unit: 'chapter',
+    at: 303,
+    fresh: {
+      en: 'gave his face to the Lord of Bones',
+      it: 'ha dato il suo volto al Lord delle Ossa',
+    },
+    stale: {
+      en: ['hides him under a glamour', 'She sends him'],
+      it: ['lo nasconde con un incantesimo', 'Lo manda a cercare'],
+    },
+  },
+  {
+    owner: 'mance-rayder',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 303,
+    fresh: {
+      en: 'the man burned was the Lord of Bones',
+      it: 'l’uomo bruciato era il Lord delle Ossa',
+    },
+    stale: { en: ['in his keeping'], it: ['che tiene con sé'] },
   },
   {
     owner: 'mance-rayder',
@@ -2025,8 +2188,11 @@ const REFRESHED: Refreshed[] = [
     at: 341,
     fresh: { en: 'Jon freed her to find Tormund', it: 'Jon l’ha liberata' },
     stale: {
-      en: 'will not let her bring the baby',
-      it: 'non le permette di portare il bambino',
+      en: ['will not let her bring the baby', 'held captive'],
+      it: [
+        'non le permette di portare il bambino',
+        'prigioniera a Castello Nero',
+      ],
     },
   },
   {
@@ -2039,8 +2205,8 @@ const REFRESHED: Refreshed[] = [
       it: 'lo ha mandato a sud con sei mogli di lancia',
     },
     stale: {
-      en: 'hides him under a glamour',
-      it: 'lo nasconde con un incantesimo',
+      en: ['hides him under a glamour'],
+      it: ['lo nasconde con un incantesimo'],
     },
   },
   {
@@ -2052,10 +2218,7 @@ const REFRESHED: Refreshed[] = [
       en: 'claims Mance is caged at Winterfell',
       it: 'sostiene che Mance è in gabbia',
     },
-    stale: {
-      en: 'the Lord of Bones in his keeping',
-      it: 'il Lord delle Ossa che tiene con sé',
-    },
+    stale: { en: ['in his keeping'], it: ['che tiene con sé'] },
   },
   {
     owner: 'cotter-pyke',
@@ -2066,7 +2229,7 @@ const REFRESHED: Refreshed[] = [
       en: 'gone south from the Wall',
       it: 'partito dalla Barriera verso sud',
     },
-    stale: { en: 'The king at Castle Black', it: 'Il re a Castello Nero' },
+    stale: { en: ['The king at Castle Black'], it: ['Il re a Castello Nero'] },
   },
   {
     owner: 'cotter-pyke',
@@ -2077,7 +2240,7 @@ const REFRESHED: Refreshed[] = [
       en: 'gone south from the Wall',
       it: 'partito dalla Barriera verso sud',
     },
-    stale: { en: 'The king at Castle Black', it: 'Il re a Castello Nero' },
+    stale: { en: ['The king at Castle Black'], it: ['Il re a Castello Nero'] },
   },
   {
     owner: 'cotter-pyke',
@@ -2089,8 +2252,8 @@ const REFRESHED: Refreshed[] = [
       it: 'Jon lo ha mandato a sud',
     },
     stale: {
-      en: 'who comes to see him during the choosing',
-      it: 'che va da lui durante la scelta',
+      en: ['who comes to see him during the choosing'],
+      it: ['che va da lui durante la scelta'],
     },
   },
   {
@@ -2102,7 +2265,10 @@ const REFRESHED: Refreshed[] = [
       en: 'Sam has left for the Citadel',
       it: 'Sam è partito per la Cittadella',
     },
-    stale: { en: 'who tells Olly that Jon knows', it: 'che rassicura Olly' },
+    stale: {
+      en: ['who tells Olly that Jon knows'],
+      it: ['che rassicura Olly'],
+    },
   },
   {
     owner: 'olly',
@@ -2113,7 +2279,10 @@ const REFRESHED: Refreshed[] = [
       en: 'Sam has left for the Citadel',
       it: 'Sam è partito per la Cittadella',
     },
-    stale: { en: 'who tells Olly that Jon knows', it: 'che rassicura Olly' },
+    stale: {
+      en: ['who tells Olly that Jon knows'],
+      it: ['che rassicura Olly'],
+    },
   },
   {
     owner: 'gerrick-kingsblood',
@@ -2125,8 +2294,8 @@ const REFRESHED: Refreshed[] = [
       it: 'le tre figlie di Gerrick',
     },
     stale: {
-      en: 'present his three daughters',
-      it: 'presentare le sue tre figlie',
+      en: ['present his three daughters'],
+      it: ['presentare le sue tre figlie'],
     },
   },
   {
@@ -2139,11 +2308,38 @@ const REFRESHED: Refreshed[] = [
       it: 'agli sposi e ai duecento Thenn di Sigorn',
     },
     stale: {
-      en: 'open to them and his two hundred',
-      it: 'a loro e ai suoi duecento',
+      en: ['open to them and his two hundred'],
+      it: ['a loro e ai suoi duecento'],
     },
   },
 ]
+
+/** The stage-6 counts of each unit. */
+const STAGE_SIX_COUNTS: Record<Unit, [number, number]> = {
+  episode: [51, 60],
+  chapter: [272, 344],
+}
+
+/** The counts from `from` to `to`, both included. */
+function countsFrom(from: number, to: number): number[] {
+  return Array.from({ length: to - from + 1 }, (_, index) => from + index)
+}
+
+/**
+ * The counts a row's card stays on the page: from its pin to the count
+ * before the owner's next stage-6 snapshot in the same unit, or to the
+ * stage's end.
+ */
+function inForce({ owner, unit, at }: Refreshed): number[] {
+  const [, end] = STAGE_SIX_COUNTS[unit]
+  const later = stageSixSteps(owner)
+    .filter((label) => label.startsWith(`${unit} `))
+    .map((label) => Number(label.slice(unit.length + 1)))
+    .filter((count) => count > at)
+  const next = later.length > 0 ? Math.min(...later) : end + 1
+
+  return countsFrom(at, next - 1)
+}
 
 /** The group's books-only owners. */
 const BOOKS_ONLY = [
@@ -2187,16 +2383,34 @@ describe.each(LOCALES)(
     checkPins(PINS, locale)
 
     it.each(REFRESHED)(
-      'keeps $owner’s card on $person true at $unit $at',
-      ({ owner, person, unit, at, fresh, stale }) => {
-        const summary = cardOn([owner, person], [unit, at], locale)
+      'keeps $owner’s card on $person at $unit $at true until the next snapshot',
+      (row) => {
+        const { owner, person, unit, at, fresh, stale } = row
 
-        expect(summary).toContain(fresh[locale])
-        expect(summary).not.toContain(stale[locale])
+        expect(cardOn([owner, person], [unit, at], locale)).toContain(
+          fresh[locale],
+        )
+
+        const other: Unit = unit === 'episode' ? 'chapter' : 'episode'
+        const checks: [Unit, number][] = [
+          ...inForce(row).map((count): [Unit, number] => [unit, count]),
+          ...countsFrom(...STAGE_SIX_COUNTS[other]).map(
+            (count): [Unit, number] => [other, count],
+          ),
+        ]
+
+        for (const [where, count] of checks) {
+          const summary = cardOn([owner, person], [where, count], locale) ?? ''
+          const words = stale[locale]
+
+          for (const word of words) {
+            expect(summary, `${where} ${String(count)}`).not.toContain(word)
+          }
+        }
       },
     )
 
-    it('names Jon King in the North on every Wall page at episode 60', () => {
+    it('types Jon King in the North on Melisandre’s, Davos’s and Tormund’s pages at episode 60', () => {
       for (const owner of ['melisandre', 'davos-seaworth', 'tormund']) {
         expect(
           typeOn([owner, 'jon-snow'], ['episode', 60], locale),

@@ -167,7 +167,7 @@ drawn.
 
 ## Relationships (#1964)
 
-23 owners get stage-6 snapshots: 38 show entries and 55 book entries, 271 new
+23 owners get stage-6 snapshots: 38 show entries and 55 book entries, 299 new
 cards. The six records this filing opened get theirs in
 `season-6.relationships.ts`, in a `wall` block; a returning owner's stay in the
 module that filed it, in a `wall6` block. The Wall row of `STAGE_6_GROUPS` lists

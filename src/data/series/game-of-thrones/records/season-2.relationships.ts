@@ -6332,7 +6332,8 @@ const essos4 = {
  * Jon XI (220), Samwell V (222) and Jon XII (223). Ygritte dies at Castle
  * Black in both media (39 / 199), shot by a boy of the castle in the show
  * and by an unknown crossbowman in the books; Jojen dies at the cave in the
- * show alone (40). The books' Davos stays behind when Stannis sails north.
+ * show alone (40). The books' Davos sails north with the king; A Dance with
+ * Dragons has him leave the Wall for White Harbor (Davos I).
  */
 const wall4 = {
   // Gilly, the show
@@ -9989,8 +9990,8 @@ const wall6 = {
     character: 'mance-rayder',
     type: { en: 'Prisoner she spared', it: 'Prigioniero risparmiato' },
     summary: {
-      en: 'The wildling king, whom she spared and hides under a glamour as the Lord of Bones. She sends Mance after the girl she saw in her flames.',
-      it: 'Il re dei bruti, che lei ha risparmiato e nasconde con un incantesimo sotto le sembianze del Lord delle Ossa. Manda Mance a cercare la ragazza vista nelle fiamme.',
+      en: 'The wildling king she spared from the fire, giving his face to the Lord of Bones, who burned in his place. She wants Mance to bring Jon the girl she saw in her flames.',
+      it: 'Il re dei bruti che lei ha risparmiato dal fuoco, dando il suo volto al Lord delle Ossa, bruciato al suo posto. Vuole che Mance porti a Jon la ragazza vista nelle fiamme.',
     },
   },
   mlLordOfBones303: {
@@ -10232,8 +10233,8 @@ const wall6 = {
     character: 'samwell-tarly',
     type: { en: 'Fellow brother', it: 'Confratello' },
     summary: {
-      en: 'The steward who keeps the ravens, whom Jon sends south to the Citadel with Maester Aemon and Gilly.',
-      it: 'L’attendente che si occupa dei corvi, che Jon manda a sud alla Cittadella con maestro Aemon e Gilly.',
+      en: 'The steward who kept the ravens, sent south by Jon to the Citadel with Maester Aemon and Gilly.',
+      it: 'L’attendente che si occupava dei corvi, mandato da Jon a sud alla Cittadella con maestro Aemon e Gilly.',
     },
   },
   edSam307: {
@@ -10256,8 +10257,8 @@ const wall6 = {
     character: 'davos-seaworth',
     type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
     summary: {
-      en: 'The king’s Hand, who read Stannis the Watch’s plea for help and stayed behind when the king sailed north.',
-      it: 'Il Primo Cavaliere del re, che ha letto a Stannis la richiesta d’aiuto dei Guardiani ed è rimasto indietro quando il re è salpato verso nord.',
+      en: 'The king’s Hand, who came north with Stannis to save the Wall.',
+      it: 'Il Primo Cavaliere del re, venuto a nord con Stannis per salvare la Barriera.',
     },
   },
   mlMance321: {
@@ -10274,6 +10275,38 @@ const wall6 = {
     summary: {
       en: 'The red priestess, who stayed at Castle Black when the king marched south.',
       it: 'La sacerdotessa rossa, rimasta a Castello Nero quando il re è partito verso sud.',
+    },
+  },
+  mlDavos282: {
+    character: 'davos-seaworth',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'The king’s Hand, who came north with Stannis and has since sailed from the Wall to win White Harbor for the king.',
+      it: 'Il Primo Cavaliere del re, venuto a nord con Stannis e poi salpato dalla Barriera per conquistare Porto Bianco alla causa del re.',
+    },
+  },
+  mlDavos51: {
+    character: 'davos-seaworth',
+    type: { en: 'Doubter', it: 'Scettico' },
+    summary: {
+      en: 'Stannis’s former Hand, who asks her about Shireen when she comes back to Castle Black alone. Melisandre says nothing.',
+      it: 'L’ex Primo Cavaliere di Stannis, che le chiede di Shireen quando lei torna da sola a Castello Nero. Melisandre non risponde.',
+    },
+  },
+  mlDavos53: {
+    character: 'davos-seaworth',
+    type: { en: 'Doubter', it: 'Scettico' },
+    summary: {
+      en: 'Stannis’s former Hand, at whose plea she brought Jon back.',
+      it: 'L’ex Primo Cavaliere di Stannis, su richiesta del quale lei ha riportato in vita Jon.',
+    },
+  },
+  daJon54: {
+    character: 'jon-snow',
+    type: { en: 'Former Lord Commander', it: 'Ex Lord Comandante' },
+    summary: {
+      en: 'Jon, who has given up his command and left the Night’s Watch.',
+      it: 'Jon, che ha rinunciato al comando e ha lasciato i Guardiani della notte.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -13756,7 +13789,7 @@ export const season2Relationships = {
       value: [
         wall6.mlJon51,
         wall5.mlStannis50,
-        wall5.mlDavos50,
+        wall6.mlDavos51,
         wall5.mlShireen49,
         wall5.mlSelyse50,
       ],
@@ -13780,7 +13813,7 @@ export const season2Relationships = {
       value: [
         wall6.mlJon53,
         wall6.mlStannis53,
-        wall6.mlDavos52,
+        wall6.mlDavos53,
         wall5.mlShireen49,
         wall5.mlSelyse50,
       ],
@@ -13841,7 +13874,7 @@ export const season2Relationships = {
         wall6.mlMance282,
         wall6.mlJon282,
         wall6.mlStannis282,
-        wall6.mlDavos275,
+        wall6.mlDavos282,
         wall5.mlAemon261,
       ],
     },
@@ -13853,7 +13886,7 @@ export const season2Relationships = {
         wall6.mlStannis289,
         wall6.mlJon289,
         wall6.mlMance282,
-        wall6.mlDavos275,
+        wall6.mlDavos282,
         wall5.mlAemon261,
       ],
     },
@@ -13865,7 +13898,7 @@ export const season2Relationships = {
         wall6.mlJon300,
         wall6.mlStannis289,
         wall6.mlMance282,
-        wall6.mlDavos275,
+        wall6.mlDavos282,
         wall5.mlAemon261,
       ],
     },
@@ -14228,7 +14261,7 @@ export const season2Relationships = {
         wall6.daMelisandre54,
         wall6.daBrienne54,
         wall6.daStannis54,
-        wall6.daJon53,
+        wall6.daJon54,
         wall5.daShireen49,
       ],
     },
