@@ -123,6 +123,7 @@ export const fishManIslandChronicles = {
     },
     {
       episode: 876,
+      chapter: 901,
       value: {
         title: { it: 'Nella bocca del gigante', en: 'In the giant’s mouth' },
         body: {

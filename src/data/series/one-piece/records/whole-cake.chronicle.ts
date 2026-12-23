@@ -140,6 +140,7 @@ export const wholeCakeChronicles = {
     },
     {
       episode: 757,
+      chapter: 809,
       value: {
         title: { it: 'Samurai o ninja', en: 'Samurai or ninja' },
         body: {
@@ -150,6 +151,7 @@ export const wholeCakeChronicles = {
     },
     {
       episode: 772,
+      chapter: 819,
       value: {
         title: { it: 'Soltanto un rapporto', en: 'Nothing but a report' },
         body: {
@@ -172,6 +174,7 @@ export const wholeCakeChronicles = {
     },
     {
       episode: 752,
+      chapter: 802,
       value: {
         title: { it: 'Vendetta o eredità', en: 'Revenge or inheritance' },
         body: {
@@ -195,6 +198,7 @@ export const wholeCakeChronicles = {
   'bakkin': [
     {
       episode: 752,
+      chapter: 802,
       value: {
         title: {
           it: 'La donna amata da Barbabianca',
@@ -252,8 +256,8 @@ export const wholeCakeChronicles = {
           en: 'Nothing sweet in his presence',
         },
         body: {
-          it: 'Davanti al sanatorio del duca, Sicilian sta buttando in un burrone i mink che hanno parlato di cose dolci in sua presenza. [[wanda|Wanda]] gli presenta la ciurma di Cappello di paglia, e il leone si inchina subito per ringraziarli di aver salvato il suo paese. Poi li fa entrare da [[inuarashi|Cane-tempesta]]. Alle sei di sera il duca si addormenta, e Sicilian con lui: nella sua parte del paese, spiega Wanda, si vive di giorno.',
-          en: 'Outside the duke’s sanatorium, Shishilian is throwing into a ravine the minks who talked of sweet things in front of him. [[wanda|Wanda]] presents the Straw Hats, and the lion bows at once to thank them for saving his country. Then he shows them in to [[inuarashi|Inuarashi]]. At six in the evening the duke falls asleep, and Shishilian with him: in the duke’s part of the country, Wanda explains, people live by day.',
+          it: 'Davanti al sanatorio del duca, Sicilian sta buttando in un burrone i mink che hanno parlato di cose dolci in sua presenza. [[wanda|Wanda]] gli presenta la ciurma di Cappello di paglia, e il leone si inchina subito per ringraziarli di aver salvato il suo paese. Poi li fa entrare da [[inuarashi|Cane-tempesta]]. Alle sei di sera il duca si addormenta, e Sicilian con lui: nella sua parte del paese si vive di giorno.',
+          en: 'Outside the duke’s sanatorium, Shishilian is throwing into a ravine the minks who talked of sweet things in front of him. [[wanda|Wanda]] presents the Straw Hats, and the lion bows at once to thank them for saving his country. Then he shows them in to [[inuarashi|Inuarashi]]. At six in the evening the duke falls asleep, and Shishilian with him: in the duke’s part of the country, people live by day.',
         },
       },
     },
@@ -263,7 +267,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Il posto tocca a Pedro', en: 'The place goes to Pedro' },
         body: {
-          it: '[[pedro|Pedro]] vuole partire con [[monkey-d-luffy|Rufy]] per riportare indietro [[sanji|Sanji]], e lo dice a [[nekomamushi|Gatto-vipera]]. Allora arriva Sicilian con gli altri Tre Moschettieri di [[inuarashi|Cane-tempesta]]: salvare Sanji, dicono, è loro dovere. Anche [[wanda|Wanda]] e altri mink chiedono di andare. Gatto-vipera lascia il posto a Pedro, l’unico capace di tenere a bada [[pekoms|Pekoms]], e Sicilian deve restare a Zo.',
+          it: '[[pedro|Pedro]] vuole partire con [[monkey-d-luffy|Rufy]] per riportare indietro [[sanji|Sanji]], e lo dice a [[nekomamushi|Gatto-vipera]]. Allora arriva Sicilian con gli altri due dei Tre Moschettieri di [[inuarashi|Cane-tempesta]]: salvare Sanji, dicono, è loro dovere. Anche [[wanda|Wanda]] e altri mink chiedono di andare. Gatto-vipera lascia il posto a Pedro, l’unico capace di tenere a bada [[pekoms|Pekoms]], e Sicilian deve restare a Zo.',
           en: '[[pedro|Pedro]] wants to go with [[monkey-d-luffy|Luffy]] to bring [[sanji|Sanji]] back, and tells [[nekomamushi|Nekomamushi]] so. Then Shishilian arrives with the rest of the Three [[inuarashi|Inuarashi]] Musketeers: rescuing Sanji, they say, is their duty. [[wanda|Wanda]] and other minks ask to go as well. Nekomamushi leaves the place to Pedro, the only one who can keep [[pekoms|Pekoms]] in line, and Shishilian has to stay on Zou.',
         },
       },
@@ -433,8 +437,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Il padre di Laura', en: 'Lola’s father' },
         body: {
-          it: 'Si è sepolto fino al collo nella Foresta della Seduzione perché gli piace starci, e chiede succo di mela a chiunque gli passi davanti di corsa. Sa come funziona Totto Land perché un tempo è stato il marito di Linlin, che lo ha cacciato dopo che avevano avuto due figlie. Non vuole avere parte nella battaglia di nessuno: vuole soltanto rivedere le figlie e fare loro gli auguri.',
-          en: 'He has buried himself up to the neck in the Seducing Woods because he likes it there, and asks everyone who runs past him for apple juice. He knows how Totto Land works because he was once married to Linlin, who cast him off after they had two daughters. He wants no part in anybody’s fight: all he wants is to see his daughters again and tell them congratulations.',
+          it: '[[charlotte-cracker|Cracker]] tira fuori da terra l’uomo sepolto: alla mamma non importa se muore. L’uomo protesta che è il patrigno di Cracker e che vuole solo rivedere le sue figlie, fra cui [[lola|Laura]], e dare loro la sua benedizione. [[nami|Nami]] ricorda l’amica che le ha regalato la vivre card di sua madre, e capisce di chi è padre quell’uomo. I quarantatré mariti della mamma non fanno parte della famiglia, dice Cracker, e cala la spada. [[monkey-d-luffy|Rufy]], che a quell’uomo si è affezionato, blocca il colpo. Nami scappa con lui, mentre gli homie li inseguono. L’uomo le dice che si chiama Pound e le chiede se poco prima ha nominato Laura.',
+          en: '[[charlotte-cracker|Cracker]] hauls the buried man out of the ground: Mama does not mind if he dies. The man protests that he is Cracker’s stepfather and that he only wants to see his daughters, [[lola|Lola]] among them, and give them his blessing. [[nami|Nami]] remembers the friend who gave her a vivre card of her mother’s, and realises whose father this is. Mama’s forty-three husbands are not family, Cracker says, and swings his sword. [[monkey-d-luffy|Luffy]] blocks it, having taken to the man. Nami runs off with him as the homies give chase. His name, he tells her, is Pound, and he asks whether she said Lola’s name earlier.',
         },
       },
     },
@@ -442,7 +446,7 @@ export const wholeCakeChronicles = {
       episode: 798,
       chapter: 837,
       value: {
-        title: { it: 'Tradimento verso Mama', en: 'Treason against Mama' },
+        title: { it: 'Tradimento verso la mamma', en: 'Treason against Mama' },
         body: {
           it: '[[charlotte-brulee|Brulee]] afferra [[nami|Nami]] per la caviglia e comincia a trascinarla dentro uno specchio. Nami chiama Pound, e lui sferra un pugno a Brulee. Lei lo schiva, ma deve lasciare la presa, e gli dice che ormai si è ribellato alla mamma. Nami la colpisce con un fulmine. Pound avverte che Brulee tornerà, perché può uscire da qualunque specchio. Nami si scusa per averlo trascinato in questa storia, ma lui risponde che era già tutto deciso: Big Mom aveva dato il permesso di ucciderlo. Poi le chiede se è davvero amica di [[lola|Laura]]. Lo è.',
           en: '[[charlotte-brulee|Brûlée]] seizes [[nami|Nami]] by the ankle and starts dragging her into a mirror. Nami calls for Pound, and he throws a punch at Brûlée. She dodges it, but she has to let Nami go, and she tells him that he has now rebelled against Mama. Nami strikes her with lightning. Pound warns that Brûlée will be back, since she can come out of any mirror. Nami is sorry for dragging him into this, but he says it was already settled: Big Mom had given leave to kill him. Then he asks whether Nami really is [[lola|Lola]]’s friend. She is.',
@@ -458,8 +462,8 @@ export const wholeCakeChronicles = {
           en: 'Congratulations on your marriage',
         },
         body: {
-          it: 'Al largo di Cacao Island, [[charlotte-oven|Oven]] sta facendo bollire il mare per fermare la nave di [[capone-bege|Bege]], quando Pound arriva di corsa e lo colpisce in testa con una clava. Oven esce dall’acqua per vedersela con il suo ex patrigno, e la nave è salva. Pound vede il nipotino e sua figlia [[charlotte-chiffon|Chiffon]], felice con la sua nuova famiglia. Ventisei anni fa [[charlotte-linlin|Linlin]] partorì due gemelle, [[lola|Laura]] e Chiffon, e lo cacciò prima che potesse tenerle in braccio. A Pound dispiace di non esserci mai stato, e augura a Chiffon un matrimonio felice.',
-          en: 'Off Cacao Island, [[charlotte-oven|Oven]] is boiling the sea to stop [[capone-bege|Bege]]’s ship when Pound rushes in and hits him over the head with a club. Oven pulls himself out of the water to deal with his former stepfather, and that saves the ship. Pound sees his grandson and his daughter [[charlotte-chiffon|Chiffon]], happy with her new family. Twenty-six years ago [[charlotte-linlin|Linlin]] gave birth to twins, [[lola|Lola]] and Chiffon, and cast him out before he could hold them. He is sorry he was never there, and he wishes Chiffon a happy marriage.',
+          it: 'Al largo di Cacao Island, [[charlotte-oven|Oven]] sta facendo bollire il mare per fermare la nave di [[capone-bege|Bege]], quando Pound arriva di corsa e lo colpisce in testa con una clava. Oven esce dall’acqua per vedersela con il suo ex patrigno, e la nave è salva. Pound vede il nipotino e sua figlia [[charlotte-chiffon|Chiffon]], felice con la sua nuova famiglia. Ventisei anni fa [[charlotte-linlin|Linlin]] partorì due gemelle, [[lola|Laura]] e Chiffon, e lo cacciò prima che potesse tenerle in braccio. A Pound dispiace di non esserci mai stato, e augura a Chiffon un matrimonio felice. In quel momento Oven lo colpisce con una lama arroventata.',
+          en: 'Off Cacao Island, [[charlotte-oven|Oven]] is boiling the sea to stop [[capone-bege|Bege]]’s ship when Pound rushes in and hits him over the head with a club. Oven pulls himself out of the water to deal with his former stepfather, and that saves the ship. Pound sees his grandson and his daughter [[charlotte-chiffon|Chiffon]], happy with her new family. Twenty-six years ago [[charlotte-linlin|Linlin]] gave birth to twins, [[lola|Lola]] and Chiffon, and cast him out before he could hold them. He is sorry he was never there, and he wishes Chiffon a happy marriage. At that moment Oven strikes him with a heated blade.',
         },
       },
     },
@@ -547,7 +551,7 @@ export const wholeCakeChronicles = {
         },
         body: {
           it: 'Nella biblioteca dei prigionieri, Opera sorveglia [[monkey-d-luffy|Rufy]] e [[nami|Nami]] mentre Rufy tira i legacci con tanta forza da ferirsi. La mamma ha ordinato a Opera di farsi dire dalla ragazza dove si trova [[lola|Laura]], e lui intima a Nami di parlare. Nami rifiuta di tradire un’amica, e lui annuncia che le tirerà una freccia con la balestra ogni cinque secondi finché non parlerà. Poi entra [[jinbe|Jinbe]]. Opera gli dice che lì non può stare; Jinbe si scusa e lo stende con un pugno solo.',
-          en: 'In the Prisoner Library, Opera watches over [[monkey-d-luffy|Luffy]] and [[nami|Nami]] while Luffy pulls at his bonds so hard that he is tearing himself apart. Mama has ordered Opera to get [[lola|Lola]]’s whereabouts out of the girl, so he tells Nami to talk. She refuses to sell out a friend, and he says he will shoot her with a crossbow every five seconds until she does. Then [[jinbe|Jinbe]] walks in. Opera tells him that he is not allowed there; Jinbe apologises and knocks him down with one punch.',
+          en: 'In the Prisoner Library, Opera watches over [[monkey-d-luffy|Luffy]] and [[nami|Nami]] while Luffy pulls at his bonds so hard that he hurts himself. Mama has ordered Opera to get [[lola|Lola]]’s whereabouts out of the girl, so he tells Nami to talk. She refuses to sell out a friend, and he says he will shoot her with a crossbow every five seconds until she does. Then [[jinbe|Jinbe]] walks in. Opera tells him that he is not allowed there; Jinbe apologises and knocks him down with one punch.',
         },
       },
     },
@@ -585,8 +589,8 @@ export const wholeCakeChronicles = {
           en: 'A call from Germa’s ship',
         },
         body: {
-          it: 'I Vinsmoke sconfiggono l’esercito di Nusstorte nel Regno di Germa. Quando il lumacofono squilla è [[vinsmoke-niji|Niji]] a rispondere, tenendo per il collo Nusstorte sconfitto e parlando con la sua voce: qui Nusstorte, dalla nave del Germa. Racconta a [[charlotte-mont-dor|Mont d’Or]] di aver schiacciato il Germa con diecimila soldati e che il regno è in rovina. Mont d’Or è entusiasta del fratello maggiore, e gli dice che Cappello di Paglia fa rotta verso ovest.',
-          en: 'The Vinsmokes defeat Nusstorte’s army in the Germa Kingdom. When the transponder snail rings, [[vinsmoke-niji|Niji]] answers, holding the beaten Nusstorte by the neck and speaking in his voice: this is Nusstorte, from Germa’s ship. He tells [[charlotte-mont-dor|Mont-d’Or]] they crushed Germa with ten thousand soldiers and that the kingdom is in ruins. Mont-d’Or is delighted with his big brother, and tells him the Straw Hats are heading due west.',
+          it: 'I Vinsmoke sconfiggono l’esercito di Nusstorte nel Regno di Germa. Quando il lumacofono squilla è [[vinsmoke-niji|Niji]] a rispondere, tenendo per il collo Nusstorte sconfitto e parlando con la sua voce. Racconta a [[charlotte-mont-dor|Mont d’Or]] di aver schiacciato il Germa con diecimila soldati. Mont d’Or, che lo scambia per il fratello maggiore, gli dice che Cappello di Paglia fa rotta verso ovest.',
+          en: 'The Vinsmokes defeat Nusstorte’s army in the Germa Kingdom. When the transponder snail rings, [[vinsmoke-niji|Niji]] answers, holding the beaten Nusstorte by the neck and speaking in his voice. He tells [[charlotte-mont-dor|Mont-d’Or]] they crushed Germa with ten thousand soldiers. Mont-d’Or, who takes him for his big brother, tells him the Straw Hats are heading west.',
         },
       },
     },
@@ -684,8 +688,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Una casa nel bastone', en: 'A home inside the staff' },
         body: {
-          it: 'Sulla Thousand Sunny, [[monkey-d-luffy|Rufy]] e [[tony-tony-chopper|Chopper]] insistono con [[sanji|Sanji]] perché tenga in conto la Raid Suit del Germa che gli è stata data. Lui non ne vuole sapere: con la scienza, dice, non vuole avere niente a che fare. [[nami|Nami]] gli risponde mostrandogli il suo Clima-Tact, dove ora vive Zeus.',
-          en: 'Aboard the Thousand Sunny, [[monkey-d-luffy|Luffy]] and [[tony-tony-chopper|Chopper]] are keen on the Germa raid suit that [[sanji|Sanji]] has been given. He wants nothing of it: he says he has no use for science. [[nami|Nami]] answers him by showing off her Clima-Tact, where Zeus now lives.',
+          it: 'Sulla Thousand Sunny, [[monkey-d-luffy|Rufy]] e [[tony-tony-chopper|Chopper]] insistono con [[sanji|Sanji]] perché accetti la Raid Suit del Germa che gli è stata data. Lui non ne vuole sapere: con la scienza, dice, non vuole avere niente a che fare. [[nami|Nami]] gli risponde mostrandogli il suo Clima-Tact, dove ora vive Zeus.',
+          en: 'Aboard the Thousand Sunny, [[monkey-d-luffy|Luffy]] and [[tony-tony-chopper|Chopper]] press [[sanji|Sanji]] to accept the Germa raid suit he has been given. He wants nothing of it: he says he has no use for science. [[nami|Nami]] answers him by showing off her Clima-Tact, where Zeus now lives.',
         },
       },
     },
@@ -696,8 +700,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Il sole di Big Mom', en: 'Big Mom’s sun' },
         body: {
-          it: 'Nella Foresta della Seduzione, l’omone dalla testa enorme che si era nascosto durante lo scontro tra [[monkey-d-luffy|Rufy]] e [[charlotte-cracker|Cracker]] spiega perché nessuno festeggia. Quando uno Sweet Commander è stato battuto in passato, dice, [[charlotte-linlin|Big Mom]] ha risposto con una tempesta che ha travolto subito i nemici, perché ai suoi ordini ci sono la nuvola del tuono [[zeus|Zeus]] e il sole Prometheus. E avverte che ora lei si infurierà.',
-          en: 'In the Seducing Woods, the big-headed man who hid from [[monkey-d-luffy|Luffy]]’s fight with [[charlotte-cracker|Cracker]] explains why nobody is cheering. When a Sweet Commander was beaten before, he says, [[charlotte-linlin|Big Mom]] answered with a storm that wrecked the enemy at once, because she commands the thundercloud [[zeus|Zeus]] and the sun Prometheus. He warns that she will be furious now.',
+          it: 'Nella Foresta della Seduzione, l’omone dalla testa enorme che si era nascosto durante lo scontro tra [[monkey-d-luffy|Rufy]] e [[charlotte-cracker|Cracker]] spiega perché non si unisce alla gioia di [[nami|Nami]]. Quando uno Sweet Commander è stato battuto in passato, dice, [[charlotte-linlin|Big Mom]] ha risposto con una tempesta che ha travolto subito i nemici, perché ai suoi ordini ci sono la nuvola del tuono [[zeus|Zeus]] e il sole Prometheus. E avverte che ora lei si infurierà.',
+          en: 'In the Seducing Woods, the big-headed man who hid from [[monkey-d-luffy|Luffy]]’s fight with [[charlotte-cracker|Cracker]] explains why he does not share [[nami|Nami]]’s joy. When a Sweet Commander was beaten before, he says, [[charlotte-linlin|Big Mom]] answered with a storm that wrecked the enemy at once, because she commands the thundercloud [[zeus|Zeus]] and the sun Prometheus. He warns that she will be furious now.',
         },
       },
     },
@@ -763,8 +767,8 @@ export const wholeCakeChronicles = {
           en: 'The chest on the ledge',
         },
         body: {
-          it: 'Mentre le urla di [[charlotte-linlin|Big Mom]] scuotono il Tea Party, Du Feld si tappa le orecchie con i mochi e punta al Tamatebako, il tesoro dell’Isola degli Uomini-Pesce, per rubarne il contenuto. Prima che riesca ad aprirlo, un altro urlo scaraventa lo scrigno giù dal tetto dello chateau, e lo scrigno finisce su una sporgenza più in basso. [[stussy|Stussy]] chiede a Du Feld che cosa voglia fare, e lui cade proprio accanto allo scrigno. Sta per aprirlo quando lo Shigan volante di lei lo mette fuori combattimento. Lo scrigno andrà al Governo Mondiale, dice Stussy, e ottiene da [[morgans|Morgans]] che la colpa del furto ricada su Du Feld. Il corpo di Du Feld si accascia sullo scrigno e lo spinge oltre il bordo.',
-          en: 'While [[charlotte-linlin|Big Mom]]’s screams shake the Tea Party, Lu Feld plugs his ears with mochi and goes after the Tamatebako, the treasure of Fish-Man Island, to steal what is inside. Before he can open it, another scream blows the chest off the roof of the chateau, and it lands on a ledge below. [[stussy|Stussy]] asks what he means to do, and he falls down beside the chest. He is about to open it when her Flying Finger Pistol knocks him out: the chest goes to the World Government, she says, and she gets [[morgans|Morgans]] to blame the theft on Lu Feld. His body slumps against the chest and pushes it over the edge.',
+          it: 'Mentre le urla di [[charlotte-linlin|Big Mom]] scuotono il Tea Party, Du Feld si tappa le orecchie con i mochi e punta al Tamatebako, il tesoro dell’Isola degli Uomini-Pesce, per rubarne il contenuto. Prima che riesca ad aprirlo, un altro urlo scaraventa lo scrigno giù dal tetto dello chateau, e lo scrigno finisce su una sporgenza più in basso. [[stussy|Stussy]] lo affronta, e lui cade proprio accanto allo scrigno. Sta per aprirlo quando lo Shigan volante di lei lo mette fuori combattimento. Lo scrigno andrà al Governo Mondiale, dice Stussy, e ottiene da [[morgans|Morgans]] che la colpa del furto ricada su Du Feld. Il corpo di Du Feld si accascia sullo scrigno e lo spinge oltre il bordo.',
+          en: 'While [[charlotte-linlin|Big Mom]]’s screams shake the Tea Party, Lu Feld plugs his ears with mochi and goes after the Tamatebako, the treasure of Fish-Man Island, to steal what is inside. Before he can open it, another scream blows the chest off the roof of the chateau, and it lands on a ledge below. [[stussy|Stussy]] confronts him, and he falls down beside the chest. He is about to open it when her Flying Finger Pistol knocks him out: the chest goes to the World Government, she says, and she gets [[morgans|Morgans]] to blame the theft on Lu Feld. His body slumps against the chest and pushes it over the edge.',
         },
       },
     },

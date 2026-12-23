@@ -33,8 +33,8 @@ const links = {
       it: 'Avversario che affonda la sua flotta',
     },
     summary: {
-      en: 'Zunesha smashes Jack’s ships after he attacks its legs.',
-      it: 'Zunesha distrugge le navi di Jack dopo il suo attacco alle zampe.',
+      en: 'Zunesha smashes Jack’s ships after he attacks its leg.',
+      it: 'Zunisha distrugge le navi di Jack dopo il suo attacco a una zampa.',
     },
   },
   'jackInuEnd': {
@@ -854,7 +854,7 @@ const links = {
     type: { en: 'Twin sister', it: 'Sorella gemella' },
     summary: {
       en: 'Chiffon tells Nami that Lola is her twin and that she helped her leave Totto Land.',
-      it: 'Chiffon racconta a Nami che Lola è sua gemella e che l’ha aiutata a lasciare Totto Land.',
+      it: 'Chiffon racconta a Nami che Laura è sua gemella e che l’ha aiutata a lasciare Totto Land.',
     },
   },
   'chiffonLinlin': {
@@ -862,7 +862,7 @@ const links = {
     type: { en: 'Abusive mother', it: 'Madre violenta' },
     summary: {
       en: 'Big Mom mistreats Chiffon because she resembles Lola, who refused an arranged marriage.',
-      it: 'Big Mom maltratta Chiffon perché somiglia a Lola, che ha rifiutato un matrimonio combinato.',
+      it: 'Big Mom maltratta Chiffon perché somiglia a Laura, che ha rifiutato un matrimonio combinato.',
     },
   },
   'chiffonPudding': {
@@ -878,7 +878,7 @@ const links = {
     type: { en: 'Father she reunites with', it: 'Padre che ritrova' },
     summary: {
       en: 'Chiffon and Lola recognise Pound as their father and reunite with him.',
-      it: 'Chiffon e Lola riconoscono Pound come loro padre e si ricongiungono a lui.',
+      it: 'Chiffon e Laura riconoscono Pound come loro padre e si ricongiungono a lui.',
     },
   },
   'smoothieLinlin': {
@@ -1018,7 +1018,7 @@ const links = {
     type: { en: 'Giant she persuades', it: 'Gigante che convince' },
     summary: {
       en: 'Carmel persuades Jarul to spare Linlin and promises to take her away from Elbaph.',
-      it: 'Carmel convince Jarul a risparmiare Linlin e promette di portarla via da Erbaf.',
+      it: 'Carmel convince Jarl a risparmiare Linlin e promette di portarla via da Erbaf.',
     },
   },
   'gerdHajrudin': {
@@ -1072,7 +1072,7 @@ const links = {
     type: { en: 'Lifelong comrade', it: 'Compagno di una vita' },
     summary: {
       en: 'Jarul and Jorul are former co-captains revered by the giants of Elbaph.',
-      it: 'Jarul e Jorul sono ex capitani venerati dai giganti di Erbaf.',
+      it: 'Jarl e Jorl sono ex capitani venerati dai giganti di Erbaf.',
     },
   },
   'jarulJorulDead': {
@@ -1080,7 +1080,7 @@ const links = {
     type: { en: 'Comrade he mourns', it: 'Compagno che piange' },
     summary: {
       en: 'Jarul mourns Jorul after Linlin fatally injures his companion of three hundred years.',
-      it: 'Jarul piange Jorul dopo che Linlin ferisce mortalmente il suo compagno di trecento anni.',
+      it: 'Jarl piange Jorl dopo che Linlin ferisce mortalmente il suo compagno di trecento anni.',
     },
   },
   'jarulLinlin': {
@@ -1088,7 +1088,7 @@ const links = {
     type: { en: 'Child he spares', it: 'Bambina che risparmia' },
     summary: {
       en: 'Jarul wants revenge for Jorul but spares Linlin at Carmel’s request.',
-      it: 'Jarul vuole vendicare Jorul ma risparmia Linlin su richiesta di Carmel.',
+      it: 'Jarl vuole vendicare Jorl ma risparmia Linlin su richiesta di Carmel.',
     },
   },
   'jarulLoki': {
@@ -1099,7 +1099,7 @@ const links = {
     },
     summary: {
       en: 'Jarul says that Loki’s attack drove a sword through his head fourteen years earlier.',
-      it: 'Jarul racconta che l’attacco di Loki gli ha conficcato una spada in testa quattordici anni prima.',
+      it: 'Jarl racconta che l’attacco di Loki gli ha conficcato una spada in testa quattordici anni prima.',
     },
   },
   'jorulJarul': {
@@ -1107,7 +1107,7 @@ const links = {
     type: { en: 'Lifelong comrade', it: 'Compagno di una vita' },
     summary: {
       en: 'Jorul shares the honour of former Giant Warrior captain with Jarul.',
-      it: 'Jorul condivide con Jarul l’onore di essere un ex capitano dei Pirati Guerrieri Giganti.',
+      it: 'Jorl condivide con Jarl l’onore di essere un ex capitano dei Pirati Guerrieri Giganti.',
     },
   },
   'jorulLinlin': {
@@ -1115,7 +1115,7 @@ const links = {
     type: { en: 'Attacker', it: 'Aggressora' },
     summary: {
       en: 'Linlin throws Jorul to the ground during her rampage, fatally injuring him.',
-      it: 'Linlin scaraventa Jorul a terra durante la sua furia, ferendolo mortalmente.',
+      it: 'Linlin scaraventa Jorl a terra durante la sua furia, ferendolo mortalmente.',
     },
   },
   'mjosOtohime': {
@@ -1371,7 +1371,7 @@ const links = {
     type: { en: 'Pirate he captures', it: 'Pirata che cattura' },
     summary: {
       en: 'Ryokugyu captures Weevil after Weevil defends Whitebeard’s home island from the Marines.',
-      it: 'Ryokugyu cattura Weevil dopo che lui difende l’isola natale di Barbabianca dalla Marina.',
+      it: 'Ryokugyu cattura Weeble dopo che lui difende l’isola natale di Barbabianca dalla Marina.',
     },
   },
   'ryoIsshoConflict': {
@@ -1464,8 +1464,8 @@ const links = {
     character: 'jack',
     type: { en: 'Commander who punishes him', it: 'Comandante che lo punisce' },
     summary: {
-      en: 'Jack has Sheepshead beaten after his unsuccessful search for the ninja.',
-      it: 'Jack fa picchiare Sheepshead dopo la ricerca fallita del ninja.',
+      en: 'Jack beats Sheepshead and hangs him upside down after the failed search for the ninja.',
+      it: 'Jack picchia Sheepshead e lo appende a testa in giù dopo la ricerca fallita del ninja.',
     },
   },
   'weevilBakkin': {
@@ -1473,7 +1473,7 @@ const links = {
     type: { en: 'Mother', it: 'Madre' },
     summary: {
       en: 'Weevil follows his mother’s orders to hunt Whitebeard’s former allies for an inheritance.',
-      it: 'Weevil segue gli ordini della madre e dà la caccia agli ex alleati di Barbabianca per l’eredità.',
+      it: 'Weeble segue gli ordini della madre e dà la caccia agli ex alleati di Barbabianca per l’eredità.',
     },
   },
   'weevilNewgate': {
@@ -1481,7 +1481,7 @@ const links = {
     type: { en: 'Claimed father', it: 'Padre dichiarato' },
     summary: {
       en: 'Weevil claims to be Whitebeard’s son; his parentage is disputed.',
-      it: 'Weevil sostiene di essere figlio di Barbabianca, ma la sua discendenza è contestata.',
+      it: 'Weeble sostiene di essere figlio di Barbabianca, ma la sua discendenza è contestata.',
     },
   },
   'weevilRyo': {
@@ -1489,7 +1489,7 @@ const links = {
     type: { en: 'Captor', it: 'Carceriere' },
     summary: {
       en: 'Ryokugyu captures Weevil after he defends Whitebeard’s home village.',
-      it: 'Ryokugyu cattura Weevil dopo che lui difende il villaggio natale di Barbabianca.',
+      it: 'Ryokugyu cattura Weeble dopo che lui difende il villaggio natale di Barbabianca.',
     },
   },
   'bakkinWeevil': {
@@ -1497,7 +1497,7 @@ const links = {
     type: { en: 'Son', it: 'Figlio' },
     summary: {
       en: 'Bakkin directs Weevil to pursue Whitebeard’s alleged fortune.',
-      it: 'Bakkin indirizza Weevil alla ricerca della presunta fortuna di Barbabianca.',
+      it: 'Miss Bakkin indirizza Weeble alla ricerca della presunta fortuna di Barbabianca.',
     },
   },
   'bakkinNewgate': {
@@ -1505,7 +1505,7 @@ const links = {
     type: { en: 'Claimed former lover', it: 'Ex amante dichiarato' },
     summary: {
       en: 'Bakkin claims Whitebeard loved her and that Weevil is his son.',
-      it: 'Bakkin sostiene che Barbabianca l’amasse e che Weevil sia suo figlio.',
+      it: 'Miss Bakkin sostiene che Barbabianca l’amasse e che Weeble sia suo figlio.',
     },
   },
   'bakkinStussy': {
@@ -1521,7 +1521,7 @@ const links = {
     type: { en: 'Pirate she asks for help', it: 'Pirata a cui chiede aiuto' },
     summary: {
       en: 'Bakkin asks Marco to rescue Weevil after Ryokugyu takes him away.',
-      it: 'Bakkin chiede a Marco di salvare Weevil dopo che Ryokugyu lo ha portato via.',
+      it: 'Miss Bakkin chiede a Marco di salvare Weeble dopo che Ryokugyu lo ha portato via.',
     },
   },
   'zuneshaMomo': {
@@ -1529,15 +1529,15 @@ const links = {
     type: { en: 'Voice it obeys', it: 'Voce a cui obbedisce' },
     summary: {
       en: 'Zunesha asks Momonosuke for permission to fight and follows his order to repel Jack.',
-      it: 'Zunesha chiede a Momonosuke il permesso di combattere ed esegue il suo ordine di respingere Jack.',
+      it: 'Zunisha chiede a Momonosuke il permesso di combattere ed esegue il suo ordine di respingere Jack.',
     },
   },
   'zuneshaJack': {
     character: 'jack',
     type: { en: 'Attacker', it: 'Aggressore' },
     summary: {
-      en: 'Jack’s fleet fires on Zunesha’s legs until it destroys the ships with its trunk.',
-      it: 'La flotta di Jack spara alle zampe di Zunesha finché l’elefante distrugge le navi con la proboscide.',
+      en: 'Jack’s fleet fires on one of Zunesha’s legs until it destroys the ships with its trunk.',
+      it: 'La flotta di Jack spara a una zampa di Zunisha finché l’elefante distrugge le navi con la proboscide.',
     },
   },
   'zuneshaChopper': {
@@ -1545,7 +1545,7 @@ const links = {
     type: { en: 'Doctor', it: 'Medico' },
     summary: {
       en: 'Chopper helps treat Zunesha’s injured leg after Jack’s attack.',
-      it: 'Chopper contribuisce a curare la zampa ferita di Zunesha dopo l’attacco di Jack.',
+      it: 'Chopper contribuisce a curare la zampa ferita di Zunisha dopo l’attacco di Jack.',
     },
   },
   'zuneshaLuffy': {
@@ -1556,7 +1556,7 @@ const links = {
     },
     summary: {
       en: 'Zunesha hears the Drums of Liberation from Luffy and announces Joy Boy’s return.',
-      it: 'Zunesha sente i Tamburi della Liberazione provenire da Rufy e annuncia il ritorno di Joy Boy.',
+      it: 'Zunisha sente i Tamburi della Liberazione provenire da Rufy e annuncia il ritorno di Joy Boy.',
     },
   },
   'shishiInu': {
@@ -1564,7 +1564,7 @@ const links = {
     type: { en: 'Duke', it: 'Duca' },
     summary: {
       en: 'Shishilian serves Inuarashi as captain of his musketeers.',
-      it: 'Shishilian serve Cane-tempesta come capitano dei suoi moschettieri.',
+      it: 'Sicilian serve Cane-tempesta come capitano dei suoi moschettieri.',
     },
   },
   'shishiLuffy': {
@@ -1572,7 +1572,7 @@ const links = {
     type: { en: 'Benefactor', it: 'Benefattore' },
     summary: {
       en: 'Shishilian thanks Luffy’s crew for saving Mokomo and welcomes him to the duke’s room.',
-      it: 'Shishilian ringrazia la ciurma di Rufy per aver salvato Mokomo e lo accompagna dal duca.',
+      it: 'Sicilian ringrazia la ciurma di Rufy per aver salvato Mokomo e lo accompagna dal duca.',
     },
   },
   'gottiBege': {
@@ -1596,7 +1596,7 @@ const links = {
     type: { en: 'Wife', it: 'Moglie' },
     summary: {
       en: 'Gotti marries Lola after rescuing her in Dressrosa.',
-      it: 'Gotti sposa Lola dopo averla salvata a Dressrosa.',
+      it: 'Gotti sposa Laura dopo averla salvata a Dressrosa.',
     },
   },
   'randCarrot': {
@@ -1620,7 +1620,7 @@ const links = {
     type: { en: 'Daughter', it: 'Figlia' },
     summary: {
       en: 'Pound tells Nami that Lola is his daughter and asks about her.',
-      it: 'Pound racconta a Nami che Lola è sua figlia e le chiede notizie di lei.',
+      it: 'Pound racconta a Nami che Laura è sua figlia e le chiede notizie di lei.',
     },
   },
   'poundLinlin': {
@@ -1644,7 +1644,7 @@ const links = {
     type: { en: 'Daughter he reunites with', it: 'Figlia che ritrova' },
     summary: {
       en: 'Lola recognises Pound as her father and rejoins him with Chiffon.',
-      it: 'Lola riconosce Pound come suo padre e si ricongiunge a lui insieme a Chiffon.',
+      it: 'Laura riconosce Pound come suo padre e si ricongiunge a lui insieme a Chiffon.',
     },
   },
   'poundChiffonReunion': {
@@ -1703,7 +1703,7 @@ const links = {
     type: { en: 'Victim', it: 'Vittima' },
     summary: {
       en: 'Stussy shoots Lu Feld while trying to seize the Tamatebako for the World Government.',
-      it: 'Stussy spara a Lu Feld mentre cerca di prendere il Tamatebako per il Governo Mondiale.',
+      it: 'Stussy spara a Du Feld mentre cerca di prendere il Tamatebako per il Governo Mondiale.',
     },
   },
   'stussyLucci': {
@@ -1813,7 +1813,7 @@ const links = {
     type: { en: 'Prisoner he threatens', it: 'Prigioniera che minaccia' },
     summary: {
       en: 'Opera threatens to torture Nami to learn where Lola is hiding.',
-      it: 'Opera minaccia di torturare Nami per scoprire dove si nasconde Lola.',
+      it: 'Opera minaccia di torturare Nami per scoprire dove si nasconde Laura.',
     },
   },
   'operaJinbe': {
@@ -1909,7 +1909,10 @@ const links = {
   },
   'amandeMontPursuit': {
     character: 'charlotte-mont-dor',
-    type: { en: 'Coordinator of the pursuit', it: 'Coordina l’inseguimento' },
+    type: {
+      en: 'Coordinator of the pursuit',
+      it: 'Coordinatore dell’inseguimento',
+    },
     summary: {
       en: 'Amande’s tarte ship is among those Mont-d’Or sends to block the Sunny.',
       it: 'La tarte di Amande è tra quelle che Mont d’Or manda a sbarrare la strada alla Sunny.',
@@ -1920,7 +1923,7 @@ const links = {
     type: { en: 'Prisoner', it: 'Prigioniera' },
     summary: {
       en: 'Amande takes Lola’s vivre card from Nami after the army captures her.',
-      it: 'Amande prende a Nami la vivre card di Lola dopo che l’esercito l’ha catturata.',
+      it: 'Amande prende a Nami la vivre card di Laura dopo che l’esercito l’ha catturata.',
     },
   },
   'amandeMont': {
@@ -1962,16 +1965,16 @@ const links = {
     character: 'stussy',
     type: { en: 'Attacker', it: 'Aggressora' },
     summary: {
-      en: 'Stussy shoots Lu Feld as he reaches for the Tamatebako.',
-      it: 'Stussy spara a Lu Feld mentre lui cerca di aprire il Tamatebako.',
+      en: 'Stussy shoots Lu Feld as he is about to open the Tamatebako.',
+      it: 'Stussy spara a Du Feld mentre lui sta per aprire il Tamatebako.',
     },
   },
   'feldLinlin': {
     character: 'charlotte-linlin',
-    type: { en: 'Tea party host', it: 'Ospite del Tea Party' },
+    type: { en: 'Tea party host', it: 'Padrona di casa del Tea Party' },
     summary: {
       en: 'Lu Feld attends Big Mom’s tea party as one of the invited underworld bosses.',
-      it: 'Lu Feld partecipa al Tea Party di Big Mom come uno dei capi della malavita invitati.',
+      it: 'Du Feld partecipa al Tea Party di Big Mom come uno dei capi della malavita invitati.',
     },
   },
   'compoteLinlin': {
@@ -1979,7 +1982,7 @@ const links = {
     type: { en: 'Mother', it: 'Madre' },
     summary: {
       en: 'Compote is introduced at the tea party as Big Mom’s eldest daughter.',
-      it: 'Compote viene presentata al Tea Party come la primogenita di Big Mom.',
+      it: 'Compote viene presentata al Tea Party come la figlia maggiore di Big Mom.',
     },
   },
   'nussNiji': {
@@ -2092,7 +2095,7 @@ const links = {
     },
     summary: {
       en: 'Im transforms Dorry and orders him to kill Jarul.',
-      it: 'Im trasforma Dorry e gli ordina di uccidere Jarul.',
+      it: 'Im trasforma Dorry e gli ordina di uccidere Jarl.',
     },
   },
   'imBrogy': {
@@ -2103,7 +2106,7 @@ const links = {
     },
     summary: {
       en: 'Im wounds Brogy, transforms him and sends him against Jarul.',
-      it: 'Im ferisce Brogy, lo trasforma e lo manda contro Jarul.',
+      it: 'Im ferisce Brogy, lo trasforma e lo manda contro Jarl.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -2644,7 +2647,7 @@ export const wholeCakeRelationships = {
   'stussy': [
     { episode: 830, chapter: 860, value: [links.stussyLinlin] },
     {
-      episode: 842,
+      episode: 841,
       chapter: 871,
       value: [links.stussyLinlin, links.stussyFeld],
     },
@@ -3364,8 +3367,8 @@ export const wholeCakeRelationships = {
       value: [links.amandeLinlinCaptain, links.amandeNami],
     },
     {
-      episode: 850,
-      chapter: 878,
+      episode: 849,
+      chapter: 877,
       value: [
         links.amandeLinlinCaptain,
         links.amandeMontPursuit,
@@ -3393,7 +3396,7 @@ export const wholeCakeRelationships = {
   ],
   'lu-feld': [
     { episode: 830, chapter: 860, value: [links.feldLinlin] },
-    { episode: 842, chapter: 871, value: [links.feldStussy, links.feldLinlin] },
+    { episode: 841, chapter: 871, value: [links.feldStussy, links.feldLinlin] },
   ],
   'charlotte-compote': [
     { episode: 831, chapter: 861, value: [links.compoteLinlin] },
@@ -3407,7 +3410,7 @@ export const wholeCakeRelationships = {
     },
   ],
   'charlotte-nusstorte': [
-    { episode: 855, chapter: 882, source: 'episode', value: [links.nussNiji] },
+    { episode: 855, chapter: 882, value: [links.nussNiji] },
   ],
   'charlotte-flampe': [
     {

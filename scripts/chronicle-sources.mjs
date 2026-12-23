@@ -816,7 +816,7 @@ export const CHRONICLE_SOURCES = {
     819: PRISONER_LIBRARY_SOURCE,
     865: {
       source: 'https://onepiece.fandom.com/wiki/Episode_865',
-      note: 'Episode_863 and Chapter_890: Big Mom on the Sunny looking for the cake, Jinbe knocks her off, Zeus catches her, Brook cuts him, Nami’s thunderclouds make him discharge into Big Mom. Episode_865 and Chapter_890: the captured Zeus is told to serve Nami or die, and Big Mom follows on Prometheus. Zeus page, Qref chap=890 p.3, 10, 13-19 ep=863 ep2=865. His answer is left out: only the episode gives it. Chapter (#169): 890.',
+      note: 'Episode_863 (Big Mom boards the Sunny looking for the cake), Episode_864 and Chapter_890: Jinbe knocks her off, Zeus catches her, Brook cuts him, Nami’s thunderclouds make him discharge into Big Mom. Episode_865 and Chapter_890: the captured Zeus is told to serve Nami or die, and Big Mom follows on Prometheus. Zeus page, Qref chap=890 p.3, 10, 13-19 ep=863 ep2=865. His answer is left out: only the episode gives it. Chapter (#169): 890.',
     },
     993: CAUGHT_BY_HOMIES_SOURCE,
     996: FREE_OF_THE_HOMIES_SOURCE,
@@ -3142,7 +3142,7 @@ export const CHRONICLE_SOURCES = {
     },
     876: {
       source: 'https://onepiece.fandom.com/wiki/Episode_876',
-      note: 'Episode_876 Long Summary and Chapter_901: Wadatsumi swaps the Sunny for the Sun Pirates’ ship and carries it off in his mouth, Oven’s heat makes him spit it out, he apologises to the Straw Hats for Fish-Man Island, thanks Jinbe for taking him in, and the Sun Pirates, Aladine among them, shield Jinbe at the risk of their lives. Wadatsumi page Qref chap=901 ep=876. Whole Cake Island is an arc and stays plain text. Chapter (#169): 901, the last event, the derived chapter.',
+      note: 'Episode_876 Long Summary and Chapter_901: Wadatsumi swaps the Sunny for the Sun Pirates’ ship and carries it off in his mouth, Oven’s heat makes him spit it out, he apologises to the Straw Hats for Fish-Man Island, thanks Jinbe for taking him in, and the Sun Pirates, Aladine among them, shield Jinbe at the risk of their lives. Wadatsumi page Qref chap=901 ep=876. Whole Cake Island is an arc and stays plain text. Chapter (#169): 901, the last event, pinned; the table derives 903.',
     },
   },
   'megalo': {
@@ -3210,25 +3210,25 @@ export const CHRONICLE_SOURCES = {
     },
     823: {
       source: 'https://onepiece.fandom.com/wiki/Episode_823',
-      note: 'Episode_822 and Chapter_854: Bobbin takes meat from Sanji’s basket in the Chateau, Sanji says it was meant for Luffy, kicks him into the wall and leaves. Episode_823 and Chapter_855: Bobbin puts the pirates who come running to sleep and goes after Sanji himself. Chapter (#169): 855.',
+      note: 'Episode_822 and Chapter_854: Bobbin takes meat from Sanji’s basket in the Chateau, kicks him into the wall and leaves; that the meat was for Luffy is on the Bobbin page (Qref chap=854 ep=822). Episode_823 and Chapter_855: Bobbin puts the pirates who come running to sleep and goes after Sanji himself. Chapter (#169): 855.',
     },
     824: {
       source: 'https://onepiece.fandom.com/wiki/Episode_824',
-      note: 'Episode_824 and Chapter_856: Bobbin, after Sanji in Sweet City, is shot by unseen attackers, curses the three of them and collapses. Who shot him is left out: Chapter_856 does not name them. Filed at 827 before (Vito’s answer to Bege, Chapter_857), which the Episode_824 summary does not have. Chapter (#169): 856.',
+      note: 'Episode_824 and Chapter_856: Bobbin, after Sanji in Sweet City, is shot by unseen attackers, curses the three of them and collapses. Who shot him is left out: Chapter_856 does not name them. Filed at 827 before (Vito’s answer to Bege, Chapter_857), which the Episode_827 summary does not have. Chapter (#169): 856.',
     },
   },
   'sheepshead': {
     739: {
       source: 'https://onepiece.fandom.com/wiki/Episode_739',
-      note: 'Threshold entry (naming), confirms the issue’s 739. Chapter_795 and Episode_739 Long Summaries: the two pirates on their mount, the flood, the fruit eaters pulled out, the attack Brook blocks, the hands turned into sheep horns, Sanji’s kick, Ginrummy reporting the defeat and that the samurai is not there. Sheepshead page: addressed as Sheepshead-sama, eager to kill, sword, retreat ordered (chap=795 ep=739). Left out: the girl (episode only) and the question how they got onto the island (chapter only). Ginrummy (unfiled) is the woman riding with him; the island (Zou, filed 751) is not named. Chapter 795, the record’s own, so no pin.',
+      note: 'Threshold entry (naming), confirms the issue’s 739. Chapter_795 and Episode_739 Long Summaries: the two pirates on their mount, the flood, the fruit eaters pulled out, the attack Brook blocks, the hands turned into sheep horns, Sanji’s kick, Ginrummy reporting the defeat and that the samurai is not there. Sheepshead page: addressed as Sheepshead-sama, eager to kill, sword, retreat ordered (chap=795 ep=739). Left out: the girl (episode only) and the question how they got onto the island (chapter only). Ginrummy (unfiled) is the woman riding with him; the island (Zou, filed 752) is not named. Chapter 795, the record’s own, so no pin.',
     },
     757: {
       source: 'https://onepiece.fandom.com/wiki/Episode_757',
-      note: 'Episode_757 Long Summary and Chapter_808: the invaders break the gate, Sheepshead names the Beasts Pirates (Chapter_808 notes) and Jack, one of Kaido’s three Disasters, they look for Raizo and the minks say they do not know him. Sheepshead’s correction of Ginrummy, samurai against ninja, is in the Episode_757 summary and the Sheepshead page (Qref chap=808 page=3-10 ep=757). The role and affiliation steps at 757 (headliner of the Gifters) rest on the Sheepshead page (Qref chap=808 page=5 ep=757, his caption box); the caption is unconfirmed for the anime. Raizo (filed 764) is left as the warrior from Wano and Ginrummy unnamed.',
+      note: 'Episode_757 Long Summary and Chapter_808: the invaders break the gate, Sheepshead names the Beasts Pirates (Chapter_808 notes) and Jack, one of Kaido’s three Disasters, they look for Raizo and the minks say they do not know him. Sheepshead’s correction of Ginrummy, samurai against ninja, is in the Episode_757 summary and the Sheepshead page (Qref chap=808 page=3-10 ep=757). The role and affiliation steps at 757 (headliner of the Gifters) rest on the Sheepshead page (Qref chap=808 page=5 ep=757, his caption box); the caption is unconfirmed for the anime. Raizo (filed 768) is left as the warrior from Wano and Ginrummy unnamed. The scene is chapter 808; pinned at chapter 809, the gate of Jack, whom it links.',
     },
     772: {
       source: 'https://onepiece.fandom.com/wiki/Episode_772',
-      note: 'Episode_772 Long Summary and Chapter_819: Jack’s fleet returns to Zou and Jack decides to kill the elephant instead of fighting the minks. The Sheepshead page (Qref chap=819 page=16-17 ep=772) gives the punishment, hanging upside down, for failing to find Raizo, and the Ginrummy page (Qref chap=819 page=17 ep=772) that she keeps from Jack that they were driven off. Left out: Sheepshead’s apology, which the anime adds.',
+      note: 'Episode_772 Long Summary and Chapter_819: Jack’s fleet returns to Zou and Jack decides to kill the elephant instead of fighting the minks. The Sheepshead page (Qref chap=819 page=16-17 ep=772) gives the punishment, hanging upside down, for failing to find Raizo, and the Ginrummy page (Qref chap=819 page=17 ep=772) that she keeps from Jack that they were driven off. Left out: Sheepshead’s apology, which the anime adds. Chapter (#169): 819; without the pin the story opened at 825. He is filed alive again here and unknown from 774/821, when the fleet is destroyed.',
     },
   },
   'edward-weevil': {
@@ -3238,7 +3238,7 @@ export const CHRONICLE_SOURCES = {
     },
     752: {
       source: 'https://onepiece.fandom.com/wiki/Episode_752',
-      note: 'Episode_752 Long Summary and Chapter_802: Weevil stands over the beaten A O Pirates and calls himself Whitebeard’s only true son, Buckin agrees and sets the hunt for the fortune, he wants revenge on Blackbeard and she answers that money matters more, and after the news of Doflamingo’s defeat by Luffy they decide to go after Luffy to find Marco. The epithet Whitebeard Jr. and the former bounty of 480,000,000 are on the Edward_Weevil page (Qref chap=802 page=8). Chapter (#169): the last event is chapter 802, the record’s own chapter, so no pin.',
+      note: 'Episode_752 Long Summary and Chapter_802: Weevil stands over the beaten A O Pirates and calls himself Whitebeard’s only true son, Buckin agrees and sets the hunt for the fortune, he wants revenge on Blackbeard and she answers that money matters more, and after the news of Doflamingo’s defeat by Luffy they decide to go after Luffy to find Marco. The epithet Whitebeard Jr. and the former bounty of 480,000,000 are on the Edward_Weevil page (Qref chap=802 page=8). Chapter (#169): the last event is chapter 802, the record’s own chapter, pinned, since the table derives 803. The Edward_Weevil page gives ep=751 for the epithet and bounty; kept at 752, his own scene.',
     },
     957: {
       source: 'https://onepiece.fandom.com/wiki/Episode_957',
@@ -3248,7 +3248,7 @@ export const CHRONICLE_SOURCES = {
   'bakkin': {
     752: {
       source: 'https://onepiece.fandom.com/wiki/Episode_752',
-      note: 'Episode_752 Long Summary and Chapter_802: over the beaten A O Pirates Weevil calls himself Whitebeard’s only true son, Buckin agrees, calls herself Whitebeard’s lover, holds up his picture, scolds her son for wanting revenge, and on reading of Doflamingo’s defeat remembers that the Whitebeard Pirates protected Luffy, whom she means to use to find Marco. Episode_752 lists Buckin as a debut; the Miss_Buckin page (Qref chap=802 page=9-11 ep=752) names her there. The record uses Miss Buckin, the name in Chapter_802’s notes; the caption with that name is unconfirmed for the anime. Chapter (#169): the last event is chapter 802, the record’s own chapter, so no pin.',
+      note: 'Episode_752 Long Summary and Chapter_802: over the beaten A O Pirates Weevil calls himself Whitebeard’s only true son, Buckin agrees, calls herself Whitebeard’s lover, holds up his picture, scolds her son for wanting revenge, and on reading of Doflamingo’s defeat remembers that the Whitebeard Pirates protected Luffy, whom she means to use to find Marco. Episode_752 lists Buckin as a debut; the Miss_Buckin page (Qref chap=802 page=9-11 ep=752) names her there. The record uses Miss Buckin, the name in Chapter_802’s notes; the caption with that name is unconfirmed for the anime. Chapter (#169): the last event is chapter 802, the record’s own chapter, pinned, since the table derives 803.',
     },
     890: {
       source: 'https://onepiece.fandom.com/wiki/Episode_890',
@@ -3258,7 +3258,7 @@ export const CHRONICLE_SOURCES = {
   'zunesha': {
     755: {
       source: 'https://onepiece.fandom.com/wiki/Episode_755',
-      note: 'Episode_755 Long Summary and Chapter_806: Zunesha raises its trunk and floods the country, Luffy rides through it with Wanda and Carrot, and Wanda explains that the elephant washes itself and that the minks take drinking water through aqueducts, and fish. Zunesha page Qref chap=806 page=5 ep=755. Both name Zunesha here (Chapter_806 notes reveal the name). Chapter (#169): the last event is chapter 806, the record’s own chapter, so no pin.',
+      note: 'Episode_755 Long Summary and Chapter_806: Zunesha raises its trunk and floods the country, Luffy rides through it with Wanda and Carrot, and Wanda explains that the elephant washes itself and that the minks take drinking water through aqueducts, and fish. Zunesha page Qref chap=806 page=5 ep=755. Both name Zunesha here (Chapter_806 notes reveal the name). Chapter (#169): the last event is chapter 806; the table opens it at 807, the gate of Carrot, whom it links, so no pin.',
     },
     774: JUST_THIS_ONCE_SOURCE,
     776: {
@@ -3269,7 +3269,7 @@ export const CHRONICLE_SOURCES = {
   'shishilian': {
     758: {
       source: 'https://onepiece.fandom.com/wiki/Episode_758',
-      note: 'Episode_758 Long Summary and Chapter_808: Shishilian throws minks into a pit for talking of sweet things, Wanda presents the Straw Hats, he bows and thanks them and shows them in to Inuarashi. Chapter_809 and Episode_758: Wanda explains that Inuarashi rules from six to six, and at that hour he and Shishilian sleep (Shishilian Qref chap=809 ep=758 page=6-7). Name and captaincy: Shishilian page Qref chap=808 page=12-15 ep=758; the epithet Full Power is from his caption box (Qref chap=808 page=14 ep=758), unconfirmed for the anime. Chapter (#169): 809, the last event: he falls asleep.',
+      note: 'Episode_758 Long Summary and Chapter_808: Shishilian throws minks into a pit for talking of sweet things, Wanda presents the Straw Hats, he bows and thanks them and shows them in to Inuarashi. Chapter_809 and Episode_758: Wanda explains that Inuarashi rules from six to six, and at that hour he and Shishilian sleep (Shishilian Qref chap=809 ep=758 page=6-7); the chapter has Shishilian say that the city dwellers live by day, so the story names no speaker. Name and captaincy: Shishilian page Qref chap=808 page=12-15 ep=758; the epithet Full Power is from his caption box (Qref chap=808 page=14 ep=758), unconfirmed for the anime. Chapter (#169): 809, the last event: he falls asleep.',
     },
     776: {
       source: 'https://onepiece.fandom.com/wiki/Episode_776',
@@ -3326,11 +3326,11 @@ export const CHRONICLE_SOURCES = {
   'gotti': {
     783: {
       source: 'https://onepiece.fandom.com/wiki/Episode_783',
-      note: 'Episode_783 Long Summary and Chapter_825: Sanji sends the crewmate (Vito, filed 785) out of his room, Gotti threatens him, the crewmate tries to calm him, and a woman (Chiffon, filed 808) stops him: harm to Sanji would be punished on their captain. Gotti page Qref chap=825 page=5-6 ep=783: his fear of her and the ear. Episode_783 calls him Hitman Gotti of the Fire Tank Pirates. Chapter (#169): the last event is chapter 825, the record’s own chapter, so no pin.',
+      note: 'Episode_783 Long Summary and Chapter_825: Sanji sends the crewmate (Vito, filed 785) out of his room, Gotti threatens him, the crewmate tries to calm him, and a woman (Chiffon, filed 795) stops him: harm to Sanji would be punished on their captain. Gotti page Qref chap=825 page=5-6 ep=783: his fear of her and the ear. Episode_783 calls him Hitman Gotti of the Fire Tank Pirates. Chapter (#169): the last event is chapter 825, the record’s own chapter, so no pin.',
     },
     828: {
       source: 'https://onepiece.fandom.com/wiki/Episode_828',
-      note: 'Episode_828 (Long and Short Summary) and Chapter_858: Bege asks for an answer on the alliance, Luffy tries to punch him for shooting Pekoms, Gotti and the Fire Tank Pirates turn hostile, and Jinbe brings the two sides to agree. Gotti page Qref chap=858 page=19 ep=828. Chapter (#169): 858, the last event: Jinbe settles the quarrel.',
+      note: 'Episode_828 (Long and Short Summary) and Chapter_858: Bege asks for an answer on the alliance, Luffy tries to punch him for shooting Pekoms, Gotti and the Fire Tank Pirates turn hostile, and Jinbe brings the two sides to agree. Gotti page Qref chap=858 page=14-15, 19 ep=827 ep2=828. Chapter (#169): 858, the last event: Jinbe settles the quarrel.',
     },
     831: {
       source: 'https://onepiece.fandom.com/wiki/Episode_831',
@@ -3340,7 +3340,7 @@ export const CHRONICLE_SOURCES = {
   'pound': {
     797: {
       source: 'https://onepiece.fandom.com/wiki/Episode_797',
-      note: 'Episode 797 and chapter 836 (Episode_797, Chapter_836, Pound page Qrefs chap=835 ep=796 and chap=836 ep=797): Cracker pulls the buried man out, Big Mom has approved killing him, he says he is Cracker’s stepfather and asks to see his daughters, Nami recalls Lola’s vivre card, Cracker counts Mama’s forty-three husbands as outsiders, Luffy blocks the sword, and the man gives his name as Pound and recalls Nami saying Lola. Name threshold: Episode_797 and Chapter_836 both name him. The daughters’ second name is left out of the story: Chiffon is filed at 808. Pinned at chapter 836: without the pin the story opened at 837. https://onepiece.fandom.com/wiki/Chapter_836',
+      note: 'Episode 797 and chapter 836 (Episode_797, Chapter_836, Pound page Qrefs chap=835 ep=796 and chap=836 ep=797): Cracker pulls the buried man out, Big Mom has approved killing him, he says he is Cracker’s stepfather and asks to see his daughters, Nami recalls Lola’s vivre card, Cracker counts Mama’s forty-three husbands as outsiders, Luffy blocks the sword, and the man gives his name as Pound and recalls Nami saying Lola. Name threshold: Episode_797 and Chapter_836 both name him. The other daughter, Chiffon, is left out for length. Pinned at chapter 836: without the pin the story opened at 837. https://onepiece.fandom.com/wiki/Chapter_836',
     },
     798: {
       source: 'https://onepiece.fandom.com/wiki/Episode_798',
@@ -3348,7 +3348,7 @@ export const CHRONICLE_SOURCES = {
     },
     861: {
       source: 'https://onepiece.fandom.com/wiki/Episode_861',
-      note: 'Chapter 887 and episode 861 (Chapter_887, Episode_861 with its Anime Notes; Pound page Qref chap=887 page=14-16 ep=861): Oven boils the sea, Pound hits him on the head with a club, Oven takes himself out of the water to face his stepfather and the ship is saved, Pound sees Chiffon and her son, remembers being cast out 26 years ago before he could hold the twins, regrets his absence and congratulates her. Manga: in his mind; anime: aloud, so the story says neither. Left out as anime only: Pound hitting soldiers on the way. Oven’s blow after the congratulations is not told; the dossier files status unknown from 861. The grandson (Pez) is not a record. Pinned at chapter 887: without the pin the story opened at 892. https://onepiece.fandom.com/wiki/Chapter_887',
+      note: 'Chapter 887 and episode 861 (Chapter_887, Episode_861 with its Anime Notes; Pound page Qref chap=887 page=14-16 ep=861): Oven boils the sea, Pound hits him on the head with a club, Oven takes himself out of the water to face his stepfather and the ship is saved, Pound sees Chiffon and her son, remembers being cast out 26 years ago before he could hold the twins, regrets his absence and congratulates her. Manga: in his mind; anime: aloud, so the story says neither. Left out as anime only: Pound hitting soldiers on the way. Oven strikes him as he congratulates her (both pages); status unknown from here. The grandson (Pez) is not a record. Pinned at chapter 887: without the pin the story opened at 892. https://onepiece.fandom.com/wiki/Chapter_887',
     },
   },
   'amande': {
@@ -3396,7 +3396,7 @@ export const CHRONICLE_SOURCES = {
   'charlotte-nusstorte': {
     855: {
       source: 'https://onepiece.fandom.com/wiki/Episode_855',
-      note: 'Threshold entry (naming), episode 855 / chapter 882 p.15–17. Chapter_882 confirms that the Vinsmokes defeated their pursuers, Niji impersonates Nusstorte on the call, and Mont-d’Or reports that the Straw Hats are heading west. The Charlotte_Nusstorte page cites chapter 882 p.15–17 / episode 855 for Niji holding him by the neck after the failed invasion. The tornado and fight lead-in were removed for #516: Episode_855 Anime and Manga Differences labels the additional battles as anime-only, and Charlotte_Nusstorte places the tornado technique inside Non-Canon. Earlier episodes only identify him by speaker labels; the naming threshold stays unchanged. The story ends at the record’s own chapter 882, so no extra pin is needed.',
+      note: 'Threshold entry (naming), episode 855 / chapter 882 p.15–17. Chapter_882 confirms that the Vinsmokes defeated their pursuers, Niji impersonates Nusstorte on the call, and Mont-d’Or reports that the Straw Hats are heading west. The Charlotte_Nusstorte page cites chapter 882 p.15–17 / episode 855 for Niji holding him by the neck after the failed invasion. The tornado and fight lead-in were removed for #516: Episode_855 Anime and Manga Differences labels the additional battles as anime-only, and Charlotte_Nusstorte places the tornado technique inside Non-Canon. Earlier episodes only identify him by speaker labels; the naming threshold stays unchanged. Left out, held by neither page: the words of the call, the kingdom in ruins and Mont-d’Or’s delight (independent verifier, #2273). The story ends at the record’s own chapter 882, so no extra pin is needed.',
     },
     873: {
       source: 'https://onepiece.fandom.com/wiki/Episode_873',
@@ -3438,7 +3438,7 @@ export const CHRONICLE_SOURCES = {
     },
     878: {
       source: 'https://onepiece.fandom.com/wiki/Episode_878',
-      note: 'Chapter 903 and episode 878 (Chapter_903, Episode_878; Zeus page Qref chap=903 page=3 ep=878): Luffy and Chopper press Sanji about the Germa raid suit he has, Sanji rejects science, and Nami shows her Clima-Tact, which now houses Zeus. Left out, on one page only: who gave him the suit, his resentment of Zeus. https://onepiece.fandom.com/wiki/Chapter_903',
+      note: 'Chapter 903 and episode 878 (Chapter_903, Episode_878; Zeus page Qref chap=903 page=3 ep=878): Luffy and Chopper press Sanji to accept the Germa raid suit he has been given, Sanji rejects science, and Nami shows her Clima-Tact, which now houses Zeus. Left out, on one page only: who gave him the suit, his resentment of Zeus. https://onepiece.fandom.com/wiki/Chapter_903',
     },
   },
   'prometheus': {
@@ -3454,7 +3454,7 @@ export const CHRONICLE_SOURCES = {
   'napoleon': {
     820: {
       source: 'https://onepiece.fandom.com/wiki/Episode_820',
-      note: 'Chapter 853 and episode 820 (Chapter_853, Episode_820; Napoleon page Qref chap=853 page=2-3 ep=820): Big Mom, having captured Brook, tells him he could not beat Zeus, Prometheus and Napoleon, homies made with pieces of her soul. The record’s own gate, 816/853, rests on Episode_820’s cast list; no lawful source confirms a line naming Napoleon there. Pinned at chapter 853: without the pin the story opened at 860. https://onepiece.fandom.com/wiki/Chapter_853',
+      note: 'Chapter 853 and episode 820 (Chapter_853, Episode_820; Napoleon page Qref chap=853 page=2-3 ep=820): Big Mom, having captured Brook, tells him he could not beat Zeus, Prometheus and Napoleon, homies made with pieces of her soul. The record’s own gate, 816/853, rests on Episode_816’s cast list; no lawful source confirms a line naming Napoleon there. Pinned at chapter 853: without the pin the story opened at 860. https://onepiece.fandom.com/wiki/Chapter_853',
     },
     818: {
       source: 'https://onepiece.fandom.com/wiki/Episode_818',
@@ -3468,7 +3468,7 @@ export const CHRONICLE_SOURCES = {
     },
     841: {
       source: 'https://onepiece.fandom.com/wiki/Episode_841',
-      note: 'Episode_839 and Chapter_869: Lu Feld plugs his ears with mochi and goes to steal from the Tamatebako, which Big Mom’s scream blows off the roof (that he picks the mochi up is manga only, per Episode_839 Anime Notes). Episode_841 and Chapter_871: the ledge, Stussy’s question, his fall, her Flying Finger Pistol, the World Government’s claim, Morgans told to blame him, the body pushing the chest off. Chapter (#169): 871.',
+      note: 'Episode_839 and Chapter_869: Lu Feld plugs his ears with mochi and goes to steal from the Tamatebako, which Big Mom’s scream blows off the roof (that he picks the mochi up is manga only, per Episode_839 Anime Notes). Episode_841 and Chapter_871: the ledge, Stussy confronting him, his fall, her Flying Finger Pistol, the World Government’s claim, Morgans told to blame him, the body pushing the chest off. Chapter (#169): 871.',
     },
   },
   'jorul': {

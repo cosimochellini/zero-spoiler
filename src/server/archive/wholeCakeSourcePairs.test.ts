@@ -128,18 +128,39 @@ const FACTS = [
     chapter: 867,
   },
   {
-    owner: 'charlotte-opera',
-    field: 'status',
-    shows: '"alive"',
-    episode: 806,
-    chapter: 843,
+    owner: 'sheepshead',
+    field: 'chronicle',
+    shows: 'Samurai or ninja',
+    episode: 757,
+    chapter: 809,
   },
   {
-    owner: 'charlotte-opera',
-    field: 'status',
-    shows: '"unknown"',
-    episode: 844,
-    chapter: 873,
+    owner: 'sheepshead',
+    field: 'chronicle',
+    shows: 'Nothing but a report',
+    episode: 772,
+    chapter: 819,
+  },
+  {
+    owner: 'edward-weevil',
+    field: 'chronicle',
+    shows: 'Revenge or inheritance',
+    episode: 752,
+    chapter: 802,
+  },
+  {
+    owner: 'bakkin',
+    field: 'chronicle',
+    shows: 'The woman Whitebeard loved',
+    episode: 752,
+    chapter: 802,
+  },
+  {
+    owner: 'wadatsumi',
+    field: 'chronicle',
+    shows: 'In the giant’s mouth',
+    episode: 876,
+    chapter: 901,
   },
   {
     owner: 'pound',
@@ -208,8 +229,43 @@ const FACTS = [
     owner: 'amande',
     field: 'relationships',
     shows: 'Coordinator of the pursuit',
-    episode: 850,
-    chapter: 878,
+    episode: 849,
+    chapter: 877,
+  },
+  {
+    owner: 'edward-weevil',
+    field: 'epithet',
+    shows: 'Whitebeard Jr.',
+    episode: 752,
+    chapter: 802,
+  },
+  {
+    owner: 'edward-weevil',
+    field: 'bounty',
+    shows: '480000000',
+    episode: 752,
+    chapter: 802,
+  },
+  {
+    owner: 'shishilian',
+    field: 'epithet',
+    shows: 'Full Power',
+    episode: 758,
+    chapter: 808,
+  },
+  {
+    owner: 'lu-feld',
+    field: 'relationships',
+    shows: 'about to open the Tamatebako',
+    episode: 841,
+    chapter: 871,
+  },
+  {
+    owner: 'stussy',
+    field: 'relationships',
+    shows: '"Victim"',
+    episode: 841,
+    chapter: 871,
   },
   {
     owner: 'amande',
@@ -243,6 +299,40 @@ describe('the re-sourced Whole Cake Island facts', () => {
   )
 })
 
+type Step = [value: string, episode: number, chapter: number]
+
+const STATUSES: [owner: string, steps: Step[]][] = [
+  [
+    'charlotte-opera',
+    [
+      ['alive', 806, 843],
+      ['unknown', 844, 873],
+    ],
+  ],
+  [
+    'sheepshead',
+    [
+      ['unknown', 739, 795],
+      ['alive', 772, 819],
+      ['unknown', 774, 821],
+    ],
+  ],
+]
+
+describe('the re-sourced Whole Cake Island statuses', () => {
+  it.each(STATUSES)('pins every status step $0 holds', (owner, steps) => {
+    const pinned = archive
+      .datedOf(recordIn(archive, owner), 'status')
+      .map(({ gate, value }) => [
+        value,
+        gate.revealedAtEpisode,
+        gate.revealedAtChapter,
+      ])
+
+    expect(pinned).toStrictEqual(steps)
+  })
+})
+
 const FAMILY = new Set([
   'Mother and captain',
   'Brother coordinating the pursuit',
@@ -254,8 +344,8 @@ interface Pair {
 }
 
 function isBeforeTheFamily({
-  revealedAtEpisode,
   revealedAtChapter,
+  revealedAtEpisode,
 }: Pair): boolean {
   return revealedAtEpisode < 859 || revealedAtChapter < 885
 }

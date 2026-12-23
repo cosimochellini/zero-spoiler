@@ -2169,7 +2169,12 @@ export const wholeCake: OnePieceSaga = {
         it: 'Cavalca una bestia simile a un coccodrillo alla testa di una banda di pirati che, su un’isola strana, dà la caccia a un samurai. I suoi uomini lo chiamano Sheepshead-sama, ed è sempre pronto a uccidere chi ha davanti. Quando combatte le sue mani diventano corna ricurve di montone, e sulla schiena porta una spada.',
         en: 'He rides a crocodile-like mount at the head of a band of pirates hunting a samurai across a strange island. His men call him Sheepshead-sama, and he is quick to kill whoever stands in his way. When he fights, his hands turn into a ram’s curled horns, and he carries a sword on his back.',
       },
-      status: [{ episode: 739, value: 'unknown' }],
+      status: [
+        { episode: 739, value: 'unknown' },
+        { episode: 772, chapter: 819, value: 'alive' },
+        // Ch 821 / ep 774: Zunesha throws the fleet he sails with into the sea.
+        { episode: 774, chapter: 821, value: 'unknown' },
+      ],
       affiliation: [
         {
           episode: 739,
@@ -2238,10 +2243,11 @@ export const wholeCake: OnePieceSaga = {
       epithet: [
         {
           episode: 752,
+          chapter: 802,
           value: { it: 'Barbabianca Jr.', en: 'Whitebeard Jr.' },
         },
       ],
-      bounty: [{ episode: 752, value: 480_000_000 }],
+      bounty: [{ episode: 752, chapter: 802, value: 480_000_000 }],
     },
     'bakkin': {
       relationships: wholeCakeRelationships.bakkin,
@@ -2308,7 +2314,11 @@ export const wholeCake: OnePieceSaga = {
       ],
       origin: [{ episode: 758, chapter: 808, place: 'zou', value: ZOU }],
       epithet: [
-        { episode: 758, value: { it: 'A tutta forza', en: 'Full Power' } },
+        {
+          episode: 758,
+          chapter: 808,
+          value: { it: 'A tutta forza', en: 'Full Power' },
+        },
       ],
     },
     'gotti': {
