@@ -334,8 +334,8 @@ export const devilFruits: OnePieceFruit[] = [
       en: 'Cat-Cat Fruit, Model: Leopard',
     },
     summary: {
-      it: 'Trasforma il corpo in un leopardo che sta in piedi come un uomo, ma molto più alto: la portata di un pugno più gli artigli.',
-      en: 'Turns the body into a leopard that stands like a man but towers over one: the reach of a fist plus claws.',
+      it: 'Trasforma il corpo in un leopardo che sta in piedi come un uomo, ma molto più alto, e ai pugni aggiunge gli artigli.',
+      en: 'Turns the body into a leopard that stands like a man but towers over one, and adds claws to its fists.',
     },
     visual: { art: 'cat-cat-fruit-model-leopard', tint: 'sand' },
   },
@@ -1000,8 +1000,8 @@ export const devilFruits: OnePieceFruit[] = [
     kind: 'fruit',
     name: { it: 'Frutto Buku Buku', en: 'Book-Book Fruit' },
     summary: {
-      it: 'Tiene un libro aperto sopra una persona, che da quel momento vede solo il mondo al suo interno e colpisce minacce che non ci sono.',
-      en: 'Holds a book open over a person, who then sees only the world inside it and strikes at threats that are not there.',
+      it: 'Tiene un libro aperto sopra una persona, che da quel momento vede solo il mondo al suo interno.',
+      en: 'Holds a book open over a person, who then sees only the world inside it.',
     },
     visual: { art: 'book-book-fruit', tint: 'magenta' },
   },
