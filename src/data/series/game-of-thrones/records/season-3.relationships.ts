@@ -5164,8 +5164,8 @@ const wall6 = {
     character: 'jon-snow',
     type: { en: 'Ally', it: 'Alleato' },
     summary: {
-      en: 'Jon, beside whom Tormund fights. When the knights of the Vale break Ramsay’s army, they chase Ramsay into Winterfell.',
-      it: 'Jon, accanto al quale Tormund combatte. Quando i cavalieri della Valle spezzano l’esercito di Ramsay, i due inseguono Ramsay fino a Grande Inverno.',
+      en: 'Jon, beside whom Tormund fights. When the knights of the Vale break Ramsay’s army, Jon and Tormund chase Ramsay into Winterfell.',
+      it: 'Jon, accanto al quale Tormund combatte. Quando i cavalieri della Valle spezzano l’esercito di Ramsay, Jon e Tormund inseguono Ramsay fino a Grande Inverno.',
     },
   },
   toYohn60: {
