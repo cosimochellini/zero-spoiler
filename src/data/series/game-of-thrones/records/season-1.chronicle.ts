@@ -7281,6 +7281,39 @@ export const season1Chronicles = {
         en: 'Back at the Gates of the Moon from Lord Lyonel Corbray’s wedding, Petyr dismisses three hedge knights he has hired and tells [[sansa-stark|Sansa]] of [[cersei-lannister|Cersei]]’s downfall, which spoils his hopes of a few quiet years. Then he gives Sansa a marriage contract with Harrold Hardyng: before they are betrothed, she must win Harrold’s approval. Harrold is [[robin-arryn|Robin]]’s heir, and when Robin dies, Petyr says, the knights of the Vale will rally to Harrold, and to Sansa when she shows herself as a Stark at the wedding. His gifts to her, he says, are Harrold, the Eyrie and Winterfell.',
       },
     ),
+    // The sixth stage, the North (#1974).
+    onScreen(
+      [54, 344],
+      { it: 'Un falco per Robin', en: 'A falcon for Robin' },
+      {
+        it: 'Petyr arriva a Runestone con le guardie degli Arryn e un falco, regalo tardivo per il giorno del nome di [[robin-arryn|Robin]]. [[yohn-royce|Yohn Royce]] ricorda a Petyr che aveva promesso di portare alle Dita la cugina di Robin, [[sansa-stark|Sansa]], e invece lei è stata data in sposa a [[ramsay-snow|Ramsay Bolton]]. Petyr sostiene che durante il viaggio sono stati assaliti da uomini dei Bolton, e accusa Royce di aver rivelato il loro percorso. Chiede a Robin di giudicare, e quando Robin propone di gettare Royce dalla Porta della Luna, Petyr consiglia di risparmiarlo. Royce giura fedeltà a Robin, e Petyr e Robin decidono di radunare i cavalieri della Valle per marciare a nord in aiuto di Sansa.',
+        en: 'Petyr arrives at Runestone with Arryn guards and a falcon, a belated name-day gift for [[robin-arryn|Robin]]. [[yohn-royce|Yohn Royce]] reminds him that he promised to take Robin’s cousin [[sansa-stark|Sansa]] to the Fingers, yet she was married to [[ramsay-snow|Ramsay Bolton]]. Petyr claims that Bolton men set upon them on the way, and accuses Royce of revealing their route. He asks Robin to judge, and when Robin wonders whether to throw Royce from the Moon Door, Petyr advises sparing him. Royce swears loyalty to Robin, and Petyr and Robin agree to muster the knights of the Vale to march north and aid Sansa.',
+      },
+    ),
+    onScreen(
+      [55, 344],
+      { it: 'Congedato a Città della Talpa', en: 'Dismissed in Mole’s Town' },
+      {
+        it: 'Petyr manda a [[sansa-stark|Sansa]] un messaggio con il proprio sigillo e la incontra a Città della Talpa, dove lei arriva con [[brienne-of-tarth|Brienne]]. Furiosa, Sansa gli chiede se sapesse di cosa era capace [[ramsay-snow|Ramsay]]. Petyr svia il discorso: i cavalieri della Valle aspettano a Moat Cailin per aiutarla, e sostiene di non aver saputo come Ramsay la trattasse. Quando Sansa descrive la sua prima notte di nozze, Petyr ascolta in silenzio, inorridito, e si scusa. Lei dubita che possa proteggerla, minaccia di farlo uccidere da Brienne e gli ordina di andarsene. Prima di andare, Petyr le dice che il prozio di lei, [[brynden-tully|Brynden Tully]], ha ripreso Delta delle Acque. Quando Sansa risponde di avere già l’esercito del fratello [[jon-snow|Jon]], Petyr precisa che Jon è solo un fratellastro.',
+        en: 'Petyr sends [[sansa-stark|Sansa]] a message bearing his sigil and meets her in Mole’s Town, where she arrives with [[brienne-of-tarth|Brienne]]. Sansa furiously asks whether he knew what [[ramsay-snow|Ramsay]] was capable of. Petyr deflects, saying that the knights of the Vale are waiting at Moat Cailin to aid her, and claims he did not know how Ramsay was treating her. When Sansa describes her wedding night, he looks on in silent horror and apologises. She doubts that he can protect her, threatens to have Brienne kill him, and tells him to leave. Before going, he tells her that her great-uncle [[brynden-tully|Brynden Tully]] has retaken Riverrun. When Sansa says she already has her brother [[jon-snow|Jon]]’s army, Petyr points out that Jon is her half-brother.',
+      },
+    ),
+    onScreen(
+      [59, 344],
+      { it: 'I cavalieri della Valle', en: 'The knights of the Vale' },
+      {
+        it: 'Mentre il muro di scudi di [[ramsay-snow|Ramsay]] si stringe attorno all’esercito di [[jon-snow|Jon]] davanti a Grande Inverno, in lontananza suona un corno. Petyr arriva con [[sansa-stark|Sansa]] e i cavalieri della Valle, sotto stendardi con lo stemma degli Arryn, e insieme abbattono alle spalle i soldati dei Bolton, spezzando l’accerchiamento. Mentre [[smalljon-umber|Smalljon Umber]] è distratto dal loro arrivo, [[tormund|Tormund]] lo uccide, e Ramsay si ritira dentro Grande Inverno.',
+        en: 'As [[ramsay-snow|Ramsay]]’s shield wall closes around [[jon-snow|Jon]]’s army outside Winterfell, a horn sounds in the distance. Petyr arrives with [[sansa-stark|Sansa]] and the knights of the Vale, under banners bearing the Arryn sigil, and they cut down the Bolton soldiers from behind, breaking the encirclement. While [[smalljon-umber|Smalljon Umber]] is distracted by their arrival, [[tormund|Tormund]] kills him, and Ramsay retreats into Winterfell.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Nel parco degli dèi', en: 'In the godswood' },
+      {
+        it: 'Nel parco degli dèi di Grande Inverno Petyr si avvicina a [[sansa-stark|Sansa]], che gli chiede che cosa voglia. Lui ammette di volere il Trono di Spade, con lei al suo fianco, e fa per baciarla, ma Sansa lo ferma e si allontana. Petyr dice di essersi schierato apertamente con Casa Stark; Sansa gli ricorda che in passato si è schierato con altre casate. Poi Petyr le chiede dietro a chi dovrebbe radunarsi il Nord: la figlia legittima di Ned e Catelyn, o un bastardo senza madre nato al sud. Sansa riflette sulle sue parole, ma continua a camminare senza voltarsi a guardarlo.',
+        en: 'In the godswood of Winterfell, Petyr approaches [[sansa-stark|Sansa]], who asks him what he wants. He confesses that he dreams of sitting on the Iron Throne with her beside him, and leans in to kiss her, but she pulls away and leaves. He insists that he now stands openly with House Stark; Sansa answers that he has stood with other houses before. Petyr then asks which of the two the northern lords ought to follow: Ned and Catelyn’s lawful daughter, or a bastard with no mother, born far to the south. Sansa thinks it over, yet goes on without a backward glance.',
+      },
+    ),
   ],
   'varys': [
     inBooks(
@@ -10345,6 +10378,23 @@ export const season1Chronicles = {
         en: 'Still pursuing [[sansa-stark|Sansa]], Podrick and [[brienne-of-tarth|Brienne]] reach an inn near Winterfell. Pod suggests that Sansa may be better off at Winterfell, far from the Lannisters. Brienne believes instead that Sansa will not be safe among the Boltons, who murdered Sansa’s mother and brother. A servant interrupts them, and Brienne, guessing that he is still loyal to the Starks, persuades the old man to get a message through to Sansa.',
       },
     ),
+    // The sixth stage, the North (#1974).
+    onScreen(
+      [51, 323],
+      { it: 'Tenere testa', en: 'Holding his own' },
+      {
+        it: 'Podrick cavalca con [[brienne-of-tarth|Brienne]] nei boschi vicino a Grande Inverno, dove gli uomini di [[ramsay-snow|Ramsay]] hanno raggiunto con i loro cani [[sansa-stark|Sansa]] e [[theon-greyjoy|Theon]]. Nello scontro Podrick mette in pratica le tecniche che Brienne gli ha insegnato e uccide uno dei cacciatori. Un altro uomo lo attacca, e Podrick gli tiene testa per un po’ prima di finire a terra; Theon afferra una spada e uccide l’aggressore. Poi Sansa accetta Brienne al proprio servizio.',
+        en: 'Podrick rides with [[brienne-of-tarth|Brienne]] into the woods near Winterfell, where [[ramsay-snow|Ramsay]]’s men have caught [[sansa-stark|Sansa]] and [[theon-greyjoy|Theon]] with their hounds. In the fight Podrick shows the techniques Brienne has taught him and kills one of the hunters. Another man attacks him, and Podrick holds his own for a while before he is knocked down; Theon grabs a sword and kills the attacker. Sansa then accepts Brienne into her service.',
+      },
+    ),
+    onScreen(
+      [55, 307],
+      { it: 'Con Brienne dal Pesce Nero', en: 'With Brienne to the Blackfish' },
+      {
+        it: 'A Castello Nero Podrick partecipa al consiglio di guerra con [[brienne-of-tarth|Brienne]], [[sansa-stark|Sansa]], [[jon-snow|Jon]], [[davos-seaworth|Davos]], [[melisandre|Melisandre]], [[tormund|Tormund]] ed [[eddison-tollett|Edd]]. Poiché i Karstark e gli Umber si sono schierati con [[ramsay-snow|Ramsay]], servono altri uomini, e Jon elenca le casate minori che possono chiamare a raccolta. Sansa rivela che il prozio [[brynden-tully|Brynden Tully]] ha ripreso Delta delle Acque, e incarica Brienne e Podrick di ottenere l’aiuto di Brynden, mentre gli altri lasciano Castello Nero per radunare il loro esercito.',
+        en: 'At Castle Black, Podrick attends the council of war with [[brienne-of-tarth|Brienne]], [[sansa-stark|Sansa]], [[jon-snow|Jon]], [[davos-seaworth|Davos]], [[melisandre|Melisandre]], [[tormund|Tormund]] and [[eddison-tollett|Edd]]. With the Karstarks and the Umbers sworn to [[ramsay-snow|Ramsay]], they need more men, and Jon names the smaller houses they can summon. Sansa reveals that her great-uncle [[brynden-tully|Brynden Tully]] has retaken Riverrun, and tasks Brienne and Podrick with securing Brynden’s help while the rest leave Castle Black to build their army.',
+      },
+    ),
   ],
   'addam-marbrand': [
     onScreen(
@@ -10884,6 +10934,15 @@ export const season1Chronicles = {
         en: 'With winter coming, the household leaves the Eyrie for the Gates of the Moon, and [[sansa-stark|Sansa]] has to coax a petulant Robin into dressing for the descent. Maester Colemon worries that the boy is given sweetsleep too often, since it is poison over time, but sees no other way to get him down without a fit. After the basket down to Sky, the household rides mules led by [[mya-stone|Mya Stone]], and Sansa carries the shaking Robin across a gorge. At the Gates, [[petyr-baelish|Petyr]] tells Sansa that Robin’s heir is Harrold Hardyng.',
       },
     ),
+    // The sixth stage, the North (#1974).
+    onScreen(
+      [54, 344],
+      { it: 'Tiro con l’arco a Runestone', en: 'Archery at Runestone' },
+      {
+        it: 'A Runestone Robin si esercita con l’arco sotto lo sguardo di [[yohn-royce|Yohn Royce]], ed è maldestro con l’arco quanto con la spada. [[petyr-baelish|Petyr Baelish]] arriva con un falco, regalo tardivo per il giorno del nome di Robin, che ne è felice. Petyr accusa Royce di aver rivelato il percorso del viaggio fatto con la cugina di Robin, [[sansa-stark|Sansa]], e chiede a Robin di giudicare. Robin domanda se debbano gettare Royce dalla Porta della Luna, e i cavalieri presenti, compresi quelli fedeli a Royce, si preparano. Royce giura fedeltà a Robin e, su consiglio di Petyr, viene risparmiato. Robin e Petyr decidono di radunare i cavalieri della Valle per marciare a nord in aiuto di Sansa.',
+        en: 'At Runestone, Robin practises archery under [[yohn-royce|Yohn Royce]], and is as poor with a bow as with a sword. [[petyr-baelish|Petyr Baelish]] arrives with a falcon as a belated name-day gift, to Robin’s delight. Petyr accuses Royce of betraying the route of the journey he made with Robin’s cousin [[sansa-stark|Sansa]], and asks Robin to judge. Robin asks whether they should throw Royce from the Moon Door, and the knights present, Royce’s men among them, ready themselves. Royce swears loyalty to Robin and is spared on Petyr’s advice. Robin and Petyr decide to muster the knights of the Vale to march north and aid Sansa.',
+      },
+    ),
   ],
   'hugh-of-the-vale': [
     inBoth(
@@ -10969,6 +11028,23 @@ export const season1Chronicles = {
       {
         it: 'Yohn Royce è uno dei lord dichiaranti che salgono al Nido dell’Aquila per trattare con [[petyr-baelish|Petyr Baelish]]. [[sansa-stark|Sansa]] teme che la riconosca da Grande Inverno. Quando Petyr si offre di firmare la loro dichiarazione, Yohn risponde che non sono venuti per la firma di Petyr, ma per destituirlo e portare [[robin-arryn|Robin]] a Runestone come pupillo. Quando [[lyn-corbray|Lyn Corbray]] sguaina la spada, Yohn gli ordina di rinfoderarla, ricordandogli che sono ospiti. Petyr chiede un anno per rimettere in ordine la Valle, e tutti i lord accettano tranne Yohn.',
         en: 'Yohn Royce is one of the Lords Declarant who come up to the Eyrie to parley with [[petyr-baelish|Petyr Baelish]]. [[sansa-stark|Sansa]] fears that Yohn will know her from Winterfell. When Petyr offers to sign their declaration, Yohn answers that they have not come for Petyr’s signature, but to remove Petyr and take [[robin-arryn|Robin]] to Runestone as a ward. When [[lyn-corbray|Lyn Corbray]] draws his sword, Yohn tells Lyn to put his steel away, reminding him that they are guests. Petyr asks for a year to set the Vale right, and every lord agrees but Yohn.',
+      },
+    ),
+    // The sixth stage, the North (#1974).
+    onScreen(
+      [54, 344],
+      { it: 'Davanti alla Porta della Luna', en: 'Before the Moon Door' },
+      {
+        it: 'A Runestone Yohn Royce segue gli esercizi di [[robin-arryn|Robin]] con l’arco, guardando il ragazzo mancare il bersaglio una volta dopo l’altra. Quando arriva [[petyr-baelish|Petyr Baelish]], Royce è indignato: Petyr aveva promesso di portare [[sansa-stark|Sansa]] alle Dita, e invece lei è stata data in sposa a [[ramsay-snow|Ramsay Bolton]] a Grande Inverno. Petyr sostiene che uomini dei Bolton li hanno attaccati lungo la strada, come se conoscessero il percorso, e che solo Royce ne era al corrente. Robin si chiede se gettare Royce dalla Porta della Luna. Capendo che Petyr controlla il ragazzo, Royce giura fedeltà e viene risparmiato. Viene nominato comandante degli eserciti della Valle, per marciare a nord e salvare Sansa da Ramsay.',
+        en: 'At Runestone, Yohn Royce oversees [[robin-arryn|Robin]]’s archery, watching the boy miss again and again. When [[petyr-baelish|Petyr Baelish]] arrives, Royce is outraged: Petyr had promised to take [[sansa-stark|Sansa]] to the Fingers, yet she was married to [[ramsay-snow|Ramsay Bolton]] at Winterfell. Petyr claims that Bolton men attacked them on the road, as if they knew the route, and that only Royce had been told it. Robin wonders whether to throw Royce from the Moon Door. Realising that Petyr controls the boy, Royce swears loyalty and is spared. He is named commander of the Vale’s armies, to march north and save Sansa from Ramsay.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'La Valle si inginocchia', en: 'The Vale kneels' },
+      {
+        it: 'Nella sala grande di Grande Inverno lord Royce si oppone all’alleanza dei cavalieri della Valle con degli invasori bruti. [[tormund|Tormund]] risponde che il popolo libero è stato invitato, e Royce ribatte di non essere stato lui a invitarlo. Royce guarda [[lyanna-mormont|Lyanna Mormont]], lord [[wyman-manderly|Wyman Manderly]] e lord [[robett-glover|Robett Glover]] giurare fedeltà a [[jon-snow|Jon Snow]], poi si unisce agli altri lord della Valle nell’acclamare Jon nuovo Re del Nord.',
+        en: 'In the great hall of Winterfell, Lord Royce speaks against the knights of the Vale allying with wildling invaders. [[tormund|Tormund]] answers that the free folk were invited, and Royce retorts that he was not the one who invited them. Royce watches as [[lyanna-mormont|Lyanna Mormont]], Lord [[wyman-manderly|Wyman Manderly]] and Lord [[robett-glover|Robett Glover]] pledge themselves to [[jon-snow|Jon Snow]], then joins the other lords of the Vale in hailing Jon as the new King in the North.',
       },
     ),
   ],
@@ -11901,6 +11977,63 @@ export const season1Chronicles = {
         en: 'Sansa coaxes [[robin-arryn|Robin]] down the mountain to the Gates of the Moon with the household, on mules led by [[mya-stone|Mya Stone]]. Lord Nestor’s daughter gossips on the way, and Sansa stumbles only when she hears that her half-brother [[jon-snow|Jon]] now commands the Night’s Watch. Then Sansa carries the shaking boy across a gorge. At the Gates [[petyr-baelish|Petyr]] gives her a marriage contract with Harrold Hardyng, Robin’s heir: before they are betrothed, Sansa must win Harrold’s approval. When Robin dies, Petyr says, the knights of the Vale will gather for Harrold’s wedding, and when Sansa shows herself as a Stark, they will win Winterfell back for her.',
       },
     ),
+    // The sixth stage, the North (#1974).
+    onScreen(
+      [51, 323],
+      { it: 'Il guado', en: 'The river crossing' },
+      {
+        it: 'Sopravvissuta alla caduta dalle mura di Grande Inverno, Sansa fugge nei boschi con [[theon-greyjoy|Theon]], e degli uomini con i cani sono già sulle loro tracce. Theon la guida attraverso un fiume per cancellare il loro odore e la stringe a sé per scaldarla. Quando i cani si avvicinano, Theon cerca di attirarli altrove e dice a Sansa di proseguire verso nord, fino a Castello Nero e a [[jon-snow|Jon]]. Gli uomini di [[ramsay-snow|Ramsay]] li trovano comunque e si preparano a riportarli indietro. Poi arrivano [[brienne-of-tarth|Brienne]] e [[podrick-payne|Podrick]]: Brienne uccide quasi tutti i cacciatori, Podrick ne uccide uno e Theon uccide l’uomo che ha atterrato Podrick. Sansa accetta Brienne al proprio servizio.',
+        en: 'Having survived the fall from the walls of Winterfell, Sansa runs through the woods with [[theon-greyjoy|Theon]], and men with hounds are already on their trail. Theon leads her across a river to hide their scent and holds her to keep her warm. When the dogs draw near, he tries to lead them away and tells Sansa to keep heading north to Castle Black and [[jon-snow|Jon]]. [[ramsay-snow|Ramsay]]’s men find them all the same and prepare to take them back. Then [[brienne-of-tarth|Brienne]] and [[podrick-payne|Podrick]] arrive: Brienne kills most of the hunters, Podrick kills one, and Theon kills the man who has knocked Podrick down. Sansa accepts Brienne into her service.',
+      },
+    ),
+    onScreen(
+      [52, 323],
+      { it: 'L’addio di Theon', en: 'Theon’s farewell' },
+      {
+        it: 'Nei boschi [[brienne-of-tarth|Brienne]] racconta a Sansa del suo incontro con [[arya-stark|Arya]]. Sansa non vuole parlare di ciò che ha subito da [[ramsay-snow|Ramsay]] a Grande Inverno, ma ammette che avrebbe dovuto accettare prima l’aiuto di Brienne. Tormentato dai sensi di colpa per aver tradito gli Stark, [[theon-greyjoy|Theon]] decide di tornare a casa invece di accompagnare Sansa da [[jon-snow|Jon]] ai Guardiani della notte. Le dice che Brienne e [[podrick-payne|Podrick]] si prenderanno cura di lei meglio di lui, e che l’avrebbe accompagnata fino a Castello Nero, se ce ne fosse stato bisogno. Chiede un cavallo, e Sansa e Theon si abbracciano.',
+        en: 'In the woods, [[brienne-of-tarth|Brienne]] tells Sansa about her encounter with [[arya-stark|Arya]]. Sansa is reluctant to speak of what she suffered under [[ramsay-snow|Ramsay]] at Winterfell, but admits that she ought to have accepted Brienne’s help sooner. Wracked with guilt over his betrayal of the Starks, [[theon-greyjoy|Theon]] decides to go home instead of riding with Sansa to [[jon-snow|Jon]] at the Night’s Watch. He tells her that Brienne and [[podrick-payne|Podrick]] will look after her better, and that he would have ridden with her as far as Castle Black had she needed him. He asks for a horse, and Sansa and Theon embrace.',
+      },
+    ),
+    onScreen(
+      [54, 341],
+      { it: 'Di nuovo con Jon', en: 'Reunited with Jon' },
+      {
+        it: 'Sansa arriva a Castello Nero con [[brienne-of-tarth|Brienne]] e [[podrick-payne|Podrick]], e abbraccia il fratellastro [[jon-snow|Jon]] per la prima volta da quando la loro famiglia ha lasciato Grande Inverno. Quella notte parlano della loro infanzia. Sansa propone di riprendere Grande Inverno ai Bolton, ma Jon dice di averne abbastanza di combattere. Poi arriva una lettera di [[ramsay-snow|Ramsay]]: ha con sé [[rickon-stark|Rickon]] e, se Sansa non gli verrà restituita, massacrerà i bruti, lascerà che i suoi uomini violentino Sansa e darà Jon e Rickon in pasto ai cani. Sansa insiste che il Nord si schiererà con Jon in quanto figlio di Ned Stark, e Jon accetta di combattere.',
+        en: 'Sansa rides into Castle Black with [[brienne-of-tarth|Brienne]] and [[podrick-payne|Podrick]], and embraces her half-brother [[jon-snow|Jon]] for the first time since their family left Winterfell. That night they talk about their childhood. Sansa proposes that they take Winterfell back from the Boltons, but Jon says he is done fighting. Then a letter arrives from [[ramsay-snow|Ramsay]]: he holds [[rickon-stark|Rickon]], and unless Sansa is returned to him, he will massacre the wildlings, give Sansa to his men and have his hounds eat Jon and Rickon. Sansa insists that the North will rally behind Jon as Ned Stark’s son, and Jon agrees to fight.',
+      },
+    ),
+    onScreen(
+      [55, 307],
+      { it: 'L’incontro con Ditocorto', en: 'Meeting Littlefinger' },
+      {
+        it: 'Un messaggio con il sigillo di Casa Baelish invita Sansa a un incontro a Città della Talpa. Con [[brienne-of-tarth|Brienne]] al fianco, Sansa affronta [[petyr-baelish|Ditocorto]] per ciò che [[ramsay-snow|Ramsay]] le ha fatto. Ditocorto le dice che i cavalieri della Valle aspettano a Moat Cailin, ma Sansa rifiuta la sua protezione e gli ordina di andarsene. Prima di andare, Ditocorto le dice che il prozio di lei, [[brynden-tully|Brynden Tully]], ha ripreso Delta delle Acque. Al consiglio di guerra di Castello Nero, con i Karstark e gli Umber schierati con Ramsay, Sansa insiste che il Nord ricorda. Racconta a [[jon-snow|Jon]] di Delta delle Acque, dicendo di averlo saputo da uno dei corvi di Ramsay, e manda Brienne e [[podrick-payne|Podrick]] da Brynden. Prima di partire, dona a Jon un nuovo mantello con lo stemma degli Stark.',
+        en: 'A message bearing the sigil of House Baelish asks Sansa to a meeting in Mole’s Town. With [[brienne-of-tarth|Brienne]] beside her, Sansa confronts [[petyr-baelish|Littlefinger]] over what [[ramsay-snow|Ramsay]] did to her. He tells her that the knights of the Vale wait at Moat Cailin, but she refuses his protection and tells him to leave. Before going, he tells her that her great-uncle [[brynden-tully|Brynden Tully]] has retaken Riverrun. At the council of war at Castle Black, with the Karstarks and Umbers sworn to Ramsay, Sansa insists that the North remembers. She tells [[jon-snow|Jon]] of Riverrun, claiming she learned it from one of Ramsay’s ravens, and sends Brienne and [[podrick-payne|Podrick]] to Brynden. Before leaving, she gives Jon a new cloak bearing the Stark sigil.',
+      },
+    ),
+    onScreen(
+      [57, 344],
+      { it: 'Alleati per Grande Inverno', en: 'Allies for Winterfell' },
+      {
+        it: 'Con l’aiuto di [[tormund|Tormund]], [[jon-snow|Jon]] convince gli anziani dei bruti, poi Sansa, Jon e [[davos-seaworth|Davos]] raggiungono l’Isola dell’Orso. La giovane [[lyanna-mormont|Lyanna Mormont]], di dieci anni, liquida i loro convenevoli e dice che un bastardo e una ragazza sposata due volte con casate nemiche non possono dirsi Stark. Davos la convince a concedere sessantadue uomini. A Deepwood Motte, [[robett-glover|Robett Glover]] riserva a Sansa e Jon un’accoglienza gelida, perché [[robb-stark|Robb]] non è venuto in aiuto di Deepwood Motte contro gli uomini di ferro. Con poche piccole casate al loro fianco, Jon vuole attaccare subito Grande Inverno. Sansa vorrebbe prima radunare altre casate e, quando Jon rifiuta, comincia a scrivere una lettera.',
+        en: 'With [[tormund|Tormund]]’s help, [[jon-snow|Jon]] wins over the wildling elders, then Sansa, Jon and [[davos-seaworth|Davos]] travel to Bear Island. The ten-year-old [[lyanna-mormont|Lyanna Mormont]] brushes off their small talk, and says that a bastard and a girl twice married into enemy houses can hardly be called Starks. Davos persuades Lyanna to give sixty-two men. At Deepwood Motte, [[robett-glover|Robett Glover]] gives Sansa and Jon a frosty reception, because [[robb-stark|Robb]] did not come to the aid of Deepwood Motte against the ironborn. With only a few small houses won, Jon is set on attacking Winterfell at once. Sansa wants to rally more houses first, and when Jon refuses, she begins to write a letter.',
+      },
+    ),
+    onScreen(
+      [59, 344],
+      { it: 'I cani di Ramsay', en: 'Ramsay’s hounds' },
+      {
+        it: 'Al colloquio prima della battaglia, Sansa respinge le condizioni di [[ramsay-snow|Ramsay]] e gli dice che morirà il giorno dopo. Quella notte rimprovera [[jon-snow|Jon]] di attaccare troppo presto e lo avverte dell’astuzia e della crudeltà di Ramsay; quando Jon promette di proteggerla, lei risponde che nessuno può proteggere nessuno. Il giorno dopo, mentre l’esercito dei Bolton accerchia quello di Jon, Sansa arriva con [[petyr-baelish|Ditocorto]] e i cavalieri della Valle, che spezzano l’accerchiamento. Presa Grande Inverno, Sansa va ai canili, dove Ramsay è legato. Gli dice che il suo nome scomparirà, e si allontana mentre i cani affamati lo sbranano.',
+        en: 'At the parley before the battle, Sansa refuses [[ramsay-snow|Ramsay]]’s terms and tells him that he will die the next day. That night she reproaches [[jon-snow|Jon]] for attacking too early and warns Jon how cunning and cruel Ramsay is; when Jon promises to protect her, she answers that no one can keep anyone safe. The next day, as the Bolton host surrounds Jon’s army, Sansa arrives with [[petyr-baelish|Littlefinger]] and the knights of the Vale, who break the encirclement. After Winterfell is taken, Sansa goes to the kennels, where Ramsay is bound. She tells him that his name will disappear, and walks away as his starving hounds tear him apart.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Lady di Grande Inverno', en: 'Lady of Winterfell' },
+      {
+        it: 'A Grande Inverno [[jon-snow|Jon]] offre a Sansa la stanza che era di Ned e Catelyn e la chiama Lady di Grande Inverno. Sansa si scusa per non avergli detto dei cavalieri della Valle, e dice di non fidarsi di [[petyr-baelish|Ditocorto]]. Jon le dice che devono fidarsi l’uno dell’altra. Sansa gli annuncia che è arrivato un corvo bianco: l’inverno è giunto. Nel parco degli dèi Ditocorto le dice di volere il Trono di Spade, con lei al suo fianco, e le chiede chi dovrebbe seguire il Nord, la figlia legittima di Ned o un bastardo nato al sud. Sansa riflette sulle sue parole, ma continua a camminare senza voltarsi.',
+        en: 'At Winterfell, [[jon-snow|Jon]] offers Sansa the chamber that was Ned and Catelyn’s and calls her the Lady of Winterfell. Sansa apologises for not telling him about the knights of the Vale, and says that she does not trust [[petyr-baelish|Littlefinger]]. Jon tells her that they must trust each other. Sansa tells him that a white raven has come: winter has arrived. In the godswood Littlefinger says he wants the Iron Throne with her at his side, and asks whether the northern lords ought to follow Ned’s lawful daughter or a bastard from the south. Sansa thinks it over, yet goes on without a backward glance.',
+      },
+    ),
   ],
   'arya-stark': [
     inBoth(
@@ -12527,6 +12660,47 @@ export const season1Chronicles = {
         en: 'When the Lannisters fall on [[eddard-stark|Eddard Stark]]’s household, her father [[vayon-poole|Vayon Poole]] is killed. Jeyne, who saw the Stark men die, is locked in a tower room with [[sansa-stark|Sansa]] and weeps without stopping. When Sansa tells Queen [[cersei-lannister|Cersei]] so, the council decides what to do with her, and [[petyr-baelish|Littlefinger]] takes her away to a place no one names.',
       },
     ),
+    // The sixth stage, the North (#1974).
+    inBooks(
+      [53, 292],
+      { it: 'La sposa di Ramsay', en: 'Ramsay’s bride' },
+      {
+        it: 'A Moat Cailin, dopo che la guarnigione degli uomini di ferro si è arresa a [[ramsay-snow|Ramsay]], arriva [[roose-bolton|Roose]] con i suoi alleati Frey e con la sposa che ha portato per Ramsay, presentata come Arya Stark. [[theon-greyjoy|Theon]] la riconosce. Non è Arya, ma Jeyne Poole, un tempo amica di Sansa Stark.',
+        en: 'At Moat Cailin, after the ironborn garrison has surrendered to [[ramsay-snow|Ramsay]], [[roose-bolton|Roose]] arrives with his Frey allies and the bride he has brought for Ramsay, presented as Arya Stark. [[theon-greyjoy|Theon]] recognises her. She is not Arya, but Jeyne Poole, once the friend of Sansa Stark.',
+      },
+    ),
+    inBooks(
+      [60, 309],
+      { it: 'Sposata come Arya', en: 'Married as Arya' },
+      {
+        it: 'A Grande Inverno Jeyne si prepara a sposare [[ramsay-snow|Ramsay]] come Arya Stark, soprattutto per paura. [[theon-greyjoy|Theon]] le ricorda di pensare a sé stessa sempre come ad Arya, per non far arrabbiare Ramsay, ed è proprio Theon ad accompagnarla all’altare. Le nozze si celebrano nel parco degli dèi del castello, e segue un banchetto nella sala grande. Poi Ramsay chiama Theon nelle sue stanze, gli fa tagliare con un coltello i vestiti di Jeyne e gli ordina di preparare la ragazza spaventata per la notte di nozze.',
+        en: 'At Winterfell, Jeyne prepares to marry [[ramsay-snow|Ramsay]] as Arya Stark, more out of fear than anything else. [[theon-greyjoy|Theon]] reminds her to think of herself as Arya at all times, so as not to anger Ramsay, and he is the one who gives her away. They are married in the castle’s godswood, and a feast follows in the Great Hall. Afterwards Ramsay calls Theon to his chambers, makes him cut away Jeyne’s clothes with a knife and orders him to prepare the frightened girl for bedding.',
+      },
+    ),
+    inBooks(
+      [56, 313],
+      { it: 'Chiusa nella sua stanza', en: 'Locked in her room' },
+      {
+        it: 'Dalle nozze Jeyne resta chiusa nella sua stanza a Grande Inverno, con le guardie alla porta. [[theon-greyjoy|Theon]] è stato messo a farle da ancella e ha visto i lividi sul suo corpo. Le dice che [[ramsay-snow|Ramsay]] fa del male solo a chi lo fa arrabbiare, e che quindi, se lei farà ciò che Ramsay vuole, non le succederà nulla. Jeyne si limita a piangere e a chiamarlo Theon, e lui la corregge: il suo nome è Reek. Più tardi lady [[barbrey-dustin|Barbrey Dustin]] chiede a Theon di convincere Ramsay a trattare meglio la moglie, perché le lacrime di Arya Stark danneggiano i Bolton.',
+        en: 'Since the wedding, Jeyne has stayed locked in her room at Winterfell, with guards at her door. [[theon-greyjoy|Theon]] has been assigned as her handmaid and has seen the bruises on her body. He tells her that [[ramsay-snow|Ramsay]] only hurts people when they anger him, so if she does as Ramsay says, no harm will come to her. Jeyne only cries and calls him Theon, and he corrects her: his name is Reek. Lady [[barbrey-dustin|Barbrey Dustin]] later asks Theon to persuade Ramsay to treat his wife better, because the tears of Arya Stark harm the Boltons.',
+      },
+    ),
+    inBooks(
+      [51, 323],
+      { it: 'Travestita da Squirrel', en: 'Dressed as Squirrel' },
+      {
+        it: 'Dopo una rissa nella sala grande di Grande Inverno, mentre Abel suona per [[roose-bolton|Roose]], [[theon-greyjoy|Theon]] e le donne di Abel entrano nella stanza di Jeyne nella Grande Fortezza. Jeyne è terrorizzata, convinta che sia una trappola di [[ramsay-snow|Ramsay]], e dice di essere stata addestrata e di non voler fuggire. La vestono con gli abiti di Squirrel, una delle donne, e Theon le dice di seguire Holly da vicino. Alla porta due delle donne uccidono le guardie, ma Jeyne grida, e arrivano altre guardie. Holly viene uccisa dalle frecce. Theon afferra Jeyne e salta con lei dagli spalti.',
+        en: 'After a fight in the Great Hall of Winterfell, while Abel plays for [[roose-bolton|Roose]], [[theon-greyjoy|Theon]] and Abel’s women come to Jeyne’s room in the Great Keep. Jeyne is terrified that it is a trap set by [[ramsay-snow|Ramsay]], and says she has been trained and will not run. They dress her in the clothes of Squirrel, one of the women, and Theon tells her to follow Holly closely. At the gate two women kill the guards, but Jeyne screams, and more guards come. Holly is shot dead. Theon grabs Jeyne and jumps with her from the battlements.',
+      },
+    ),
+    inBooks(
+      [54, 334],
+      { it: 'Morsa dal gelo', en: 'Frostbitten' },
+      {
+        it: 'Jeyne e [[theon-greyjoy|Theon]] raggiungono il campo di [[stannis-baratheon|Stannis]], bloccato dalla neve tra i laghi, portati da Grande Inverno dall’inviato della Banca di Ferro, da due uomini dei Guardiani della notte e da sette uomini di ferro riscattati. Il naso di Jeyne è annerito dal gelo. Nessuno l’ha ancora chiamata per nome, e non è chiaro se i cavalieri sappiano che non è Arya Stark. La sorella di Theon, [[asha-greyjoy|Asha]], prigioniera al campo, non riconosce il fratello finché Theon non le dice chi è.',
+        en: 'Jeyne and [[theon-greyjoy|Theon]] reach the snowbound camp of [[stannis-baratheon|Stannis]] between the lakes, brought from Winterfell by the Iron Bank’s envoy, two men of the Night’s Watch and seven ransomed ironborn. Jeyne’s nose is black with frostbite. No one has called her by name yet, so it is unclear whether the riders know that she is not Arya Stark. Theon’s sister [[asha-greyjoy|Asha]], a prisoner in the camp, fails to recognise him until Theon tells her who he is.',
+      },
+    ),
   ],
   'vayon-poole': [
     inBooks(
@@ -13129,6 +13303,23 @@ export const season1Chronicles = {
         en: 'Rickon shelters with [[bran-stark|Bran]]’s party in an abandoned mill during a storm, while wildlings are outside. Through the direwolves, Bran sees their half-brother [[jon-snow|Jon]] fighting the wildlings, and tells Rickon that Jon got away. Bran means to go beyond the Wall, and Rickon, an heir to Winterfell, must be kept safe. Bran sends him to Last Hearth, the home of House Umber, with [[osha|Osha]] and [[shaggydog|Shaggydog]]. Rickon says a tearful farewell to his brother and leaves in the night.',
       },
     ),
+    // The sixth stage, the North (#1974).
+    onScreen(
+      [53, 284],
+      { it: 'Consegnato a Ramsay', en: 'Delivered to Ramsay' },
+      {
+        it: 'Rickon e [[osha|Osha]] vengono portati incappucciati nella sala di Grande Inverno dagli uomini di [[smalljon-umber|Smalljon Umber]], che li consegna a [[ramsay-snow|Ramsay]] come dono. Nessuno dei due è a proprio agio davanti al nuovo signore di Grande Inverno. Quando Ramsay chiede una prova che il ragazzo sia Rickon Stark, un uomo degli Umber porta la testa mozzata di [[shaggydog|Cagnaccio]], e lo sgomento di Rickon alla vista del suo meta-lupo lo conferma. Ramsay, compiaciuto, dà a Rickon il bentornato a casa.',
+        en: 'Rickon and [[osha|Osha]] are brought hooded into the hall at Winterfell by the men of [[smalljon-umber|Smalljon Umber]], who gives them to [[ramsay-snow|Ramsay]] as a gift. Neither is at ease before the new lord of Winterfell. When Ramsay asks for proof that the boy is Rickon Stark, an Umber retainer brings in the severed head of [[shaggydog|Shaggydog]], and Rickon’s dismay at the sight of his direwolf confirms it. Ramsay gleefully welcomes Rickon home.',
+      },
+    ),
+    onScreen(
+      [59, 344],
+      { it: 'La corsa nel campo', en: 'The run across the field' },
+      {
+        it: 'Il mattino della battaglia [[ramsay-snow|Ramsay]] porta Rickon davanti agli eserciti, alza un coltello e gli taglia le corde. Gli dice che faranno un gioco, con una sola regola: correre dal fratello, [[jon-snow|Jon]]. Rickon corre mentre Ramsay gli scocca dietro delle frecce, e Jon parte a cavallo per salvarlo. Proprio mentre Jon lo raggiunge, Rickon viene colpito alla schiena da una freccia e muore. Dopo la battaglia Jon ordina di seppellire Rickon accanto al padre nelle cripte di Grande Inverno.',
+        en: 'On the morning of the battle, [[ramsay-snow|Ramsay]] brings Rickon out before the armies, raises a knife and cuts his bonds. Ramsay tells Rickon that they are going to play a game, whose only rule is to run to his brother [[jon-snow|Jon]]. Rickon runs as Ramsay shoots arrows after him, and Jon rides out to save him. Just as Jon reaches him, Rickon is struck in the back by an arrow and killed. After the battle, Jon orders Rickon buried next to their father in the crypts of Winterfell.',
+      },
+    ),
   ],
   'theon-greyjoy': [
     inBoth(
@@ -13406,6 +13597,90 @@ export const season1Chronicles = {
       {
         it: 'Durante la battaglia contro [[stannis-baratheon|Stannis]], [[myranda|Myranda]] e Reek fermano [[sansa-stark|Sansa]] sui bastioni di Grande Inverno mentre lei cerca di fuggire. Myranda le punta contro l’arco e le dice che a [[ramsay-snow|Ramsay]] Sansa serve soltanto per avere un erede. Allora Theon spezza finalmente il potere dei Bolton su di lui: fa sbagliare il tiro a Myranda e la getta giù dai bastioni, uccidendola. Con Ramsay di ritorno dalla battaglia e nessuna via di fuga, Theon e Sansa si prendono per mano e saltano dalle mura, sperando di finire nella neve alta.',
         en: 'During the battle against [[stannis-baratheon|Stannis]], [[myranda|Myranda]] and Reek stop [[sansa-stark|Sansa]] on the ramparts of Winterfell as she tries to flee. Myranda aims her bow at Sansa and tells her that [[ramsay-snow|Ramsay]] needs Sansa only for an heir. Then Theon finally breaks the Boltons’ hold on him: he spoils Myranda’s shot and hurls Myranda from the ramparts to her death. With Ramsay returning from the battle and nowhere left to go, Theon and Sansa take each other’s hands and jump from the walls, hoping to land in deep snow.',
+      },
+    ),
+    // The sixth stage, the North (#1974).
+    onScreen(
+      [51, 323],
+      { it: 'Una falsa pista', en: 'A false trail' },
+      {
+        it: 'Theon e [[sansa-stark|Sansa]] sono sopravvissuti alla caduta dalle mura di Grande Inverno. Nei boschi Theon la guida attraverso un fiume per cancellare il loro odore, e la tiene al caldo accanto a un albero caduto. Quando i cani si avvicinano, Theon va ad attirarli altrove e dice a Sansa di proseguire verso nord, fino a [[jon-snow|Jon]] a Castello Nero. Quando gli uomini di [[ramsay-snow|Ramsay]] lo raggiungono, Theon sostiene che Sansa si è ferita nella caduta e che l’ha lasciata a morire, ma i cani la trovano. Il capo dei cacciatori deride Theon per ciò che Ramsay gli farà. Poi [[brienne-of-tarth|Brienne]] e [[podrick-payne|Podrick]] li attaccano, e Theon afferra una spada e uccide l’uomo che ha atterrato Podrick.',
+        en: 'Theon and [[sansa-stark|Sansa]] have survived their fall from the walls of Winterfell. In the woods Theon leads her across a river to hide their scent, and keeps her warm beside a fallen tree. As the hounds draw closer, he goes to lead them away, telling Sansa to keep heading north to [[jon-snow|Jon]] at Castle Black. When [[ramsay-snow|Ramsay]]’s men catch him, Theon claims that Sansa was hurt in the fall and that he left her to die, but the dogs find her. The hunters’ leader mocks Theon over what Ramsay will do to him. Then [[brienne-of-tarth|Brienne]] and [[podrick-payne|Podrick]] attack, and Theon grabs a sword and kills the man who has knocked Podrick down.',
+      },
+    ),
+    onScreen(
+      [52, 323],
+      { it: 'Tornare a casa', en: 'Going home' },
+      {
+        it: 'Nei boschi Theon è tormentato dai sensi di colpa per aver tradito gli Stark. Decide di lasciare [[sansa-stark|Sansa]] e tornare a casa, invece di unirsi ai Guardiani della notte a Castello Nero. Le dice che [[brienne-of-tarth|Brienne]] e [[podrick-payne|Podrick]] si prenderanno cura di lei meglio di quanto possa fare lui e, in lacrime, che l’avrebbe accompagnata fino a Castello Nero, se ce ne fosse stato bisogno. Chiede di prendere uno dei cavalli, e Sansa e Theon si abbracciano prima che lui parta.',
+        en: 'In the woods, Theon is wracked with guilt over his betrayal of the Stark family. He decides to leave [[sansa-stark|Sansa]] and go home, instead of joining the Night’s Watch at Castle Black. He tells her that [[brienne-of-tarth|Brienne]] and [[podrick-payne|Podrick]] will look after her better than he can, and, in tears, that he would have ridden with her as far as Castle Black had she needed him. He asks to take one of the horses, and Sansa and Theon embrace before he rides away.',
+      },
+    ),
+    inBooks(
+      [53, 284],
+      { it: 'Un bagno per Reek', en: 'A bath for Reek' },
+      {
+        it: 'Nelle segrete di Forte Terrore, [[big-walder-frey|Big Walder]] e [[little-walder-frey|Little Walder]] entrano nella cella di Theon, che ormai pensa a sé stesso come Reek. È così distrutto da avere paura perfino dei due Frey di otto anni. Ricorda il tentativo di fuga con una ragazza di nome Kyra, un inganno che [[ramsay-snow|Ramsay]] aveva organizzato per divertirsi, e le dita delle mani e dei piedi che da allora ha perso sotto la lama. I due Frey lo portano davanti a Ramsay, che è con [[arnolf-karstark|Arnolf Karstark]] e Hother Umber. Arnolf riconosce nel prigioniero il pupillo degli Stark. Ramsay promette un bagno a Reek: sta per partire per la guerra, e gli serve l’aiuto di Reek per portare a casa la sua sposa vergine.',
+        en: 'In the dungeons of the Dreadfort, [[big-walder-frey|Big Walder]] and [[little-walder-frey|Little Walder]] come to the cell of Theon, who now thinks of himself as Reek. Even these two Frey boys, eight years old, fill him with fear. He thinks back to the time he fled with a girl named Kyra, a ruse [[ramsay-snow|Ramsay]] arranged for his own amusement, and the fingers and toes he has lost to flaying since. The Freys bring him before Ramsay, who is with [[arnolf-karstark|Arnolf Karstark]] and Hother Umber. Arnolf recognises the prisoner as Stark’s ward. Ramsay promises Reek a bath: he is going to war, and Reek must help him fetch his maiden bride.',
+      },
+    ),
+    inBooks(
+      [53, 292],
+      { it: 'Sotto una bandiera di pace', en: 'Under a peace banner' },
+      {
+        it: 'Theon raggiunge Moat Cailin sotto una bandiera di pace, per portare alla guarnigione affamata degli uomini di ferro le condizioni di [[ramsay-snow|Ramsay]]. Il loro capo sta morendo per una ferita avvelenata, e Theon pone fine alle sue sofferenze prima di dettare le condizioni. Uno degli uomini di ferro cerca di rifiutare e viene ucciso da un compagno. La guarnigione si arrende in cambio di promesse di cibo e di pace, e viene massacrata e impalata lungo la strada. Ramsay ricompensa Theon nominandolo uno dei suoi cani. Poi arriva [[roose-bolton|Roose]] con molti Frey e con la ragazza che Ramsay dovrà sposare come Arya Stark. Theon la riconosce: è l’amica di Sansa, [[jeyne-poole|Jeyne Poole]].',
+        en: 'Theon rides to Moat Cailin under a peace banner, to give the starving ironborn garrison [[ramsay-snow|Ramsay]]’s terms. Their leader is dying of a poisoned wound, and Theon ends his suffering before making his demands. One of the ironborn tries to refuse and is killed by his own comrade. The garrison surrenders on promises of food and peace, and is slaughtered and staked along the road. Ramsay rewards Theon by naming him one of his dogs. Then [[roose-bolton|Roose]] arrives with a large company of Freys and the girl Ramsay is to marry as Arya Stark. Theon recognises her: she is Sansa’s friend [[jeyne-poole|Jeyne Poole]].',
+      },
+    ),
+    inBooks(
+      [55, 304],
+      { it: 'Portato a Barrow Hall', en: 'Taken to Barrow Hall' },
+      {
+        it: 'A Città delle Tombe, [[ramsay-snow|Ramsay]] lancia a Theon una testa mozzata in putrefazione, che Theon non riesce ad afferrare con le mani mutilate. [[big-walder-frey|Big Walder]] gli dice che apparteneva a un vecchio che aveva chiamato Ramsay “lord Snow”. Al banchetto [[roose-bolton|Roose]] rimprovera a Ramsay i suoi divertimenti crudeli, poi rivela che i Karstark hanno teso una trappola a [[stannis-baratheon|Stannis]], e che Ramsay sposerà la sua promessa a Grande Inverno. Roose porta Theon con sé a Barrow Hall. Lungo la strada gli racconta di aver dato a Ramsay il primo Reek come servo, e che Ramsay è nato da uno stupro. A Barrow Hall Roose presenta Theon con il suo vero nome a lady [[barbrey-dustin|Barbrey Dustin]], e Theon insiste che il voltagabbana è morto a Grande Inverno.',
+        en: 'At Barrowton, [[ramsay-snow|Ramsay]] throws Theon a rotting severed head, which Theon cannot catch with his maimed hands. [[big-walder-frey|Big Walder]] tells him that it belonged to an old man who called Ramsay “Lord Snow”. At the feast, [[roose-bolton|Roose]] reproaches Ramsay for his cruel amusements, then reveals that the Karstarks have baited a trap for [[stannis-baratheon|Stannis]], and that Ramsay will wed his bride at Winterfell. Roose takes Theon with him to Barrow Hall. On the way he says that he gave Ramsay the first Reek as a servant, and that Ramsay was born of a rape. At Barrow Hall Roose presents Theon to Lady [[barbrey-dustin|Barbrey Dustin]] by his true name, and Theon insists that the turncloak died at Winterfell.',
+      },
+    ),
+    inBooks(
+      [60, 309],
+      { it: 'All’altare con la sposa', en: 'Giving away the bride' },
+      {
+        it: 'A Grande Inverno, [[jeyne-poole|Jeyne Poole]] si prepara a sposare [[ramsay-snow|Ramsay]] come Arya Stark, e Theon le ricorda di pensare a sé stessa sempre come ad Arya. È Theon ad accompagnarla all’altare, perché è stato il pupillo di Eddard Stark. Nel parco degli dèi gli sembra di sentire sussurrare il proprio nome. Al banchetto nella sala grande lord [[wyman-manderly|Wyman Manderly]] apprezza il cibo, e lady [[barbrey-dustin|Barbrey Dustin]] confida apertamente a Theon di non fidarsi di lord Wyman, dei Bolton e dei maestri. Poi Ramsay chiama Theon nelle sue stanze, gli fa tagliare con un coltello i vestiti di Jeyne e gli ordina di prepararla per la notte di nozze.',
+        en: 'At Winterfell, [[jeyne-poole|Jeyne Poole]] prepares to marry [[ramsay-snow|Ramsay]] as Arya Stark, and Theon reminds her to think of herself as Arya at all times. Theon gives her away, since he was Eddard Stark’s ward. In the godswood he thinks he hears his own name whispered. At the feast in the Great Hall, Lord [[wyman-manderly|Wyman Manderly]] enjoys the meal, and Lady [[barbrey-dustin|Barbrey Dustin]] tells Theon frankly that she mistrusts Lord Wyman, the Boltons and the maesters. Then Ramsay calls Theon to his chambers, makes him cut away Jeyne’s clothes with a knife and orders him to prepare her for bedding.',
+      },
+    ),
+    inBooks(
+      [56, 313],
+      { it: 'Le spade della cripta', en: 'The swords of the crypt' },
+      {
+        it: 'La neve intrappola l’esercito dei Bolton dentro Grande Inverno. Theon, che ora fa da ancella alla moglie di Ramsay, ha visto i lividi sul corpo della ragazza, e le dice di fare ciò che Ramsay vuole. Rowan, una delle donne del bardo Abel, interroga Theon su come ha preso Grande Inverno, e Theon scappa, sospettando un altro gioco di Ramsay. Davanti all’albero del cuore si inginocchia e chiede forza. Poi lady [[barbrey-dustin|Barbrey Dustin]] gli chiede di mostrarle la via per le cripte. Lo avverte che le lacrime della ragazza chiamata Arya danneggeranno i Bolton. Nelle cripte mancano alcune delle spade dei re morti, e Barbrey racconta a Theon di come Brandon Stark preferisse lei alla propria promessa sposa.',
+        en: 'Snow traps the Boltons’ host inside Winterfell. Theon, who now serves as handmaid to Ramsay’s wife, has seen bruises on her body, and tells her to do as Ramsay says. Rowan, one of the bard Abel’s women, questions Theon about how he took Winterfell, and Theon runs from her, suspecting another of Ramsay’s games. At the heart tree he kneels and asks for strength. Then Lady [[barbrey-dustin|Barbrey Dustin]] asks him to show her the way into the crypts. She warns that the tears of the girl they call Arya will hurt the Boltons. In the crypts some of the dead kings’ swords are missing, and Barbrey tells Theon how Brandon Stark preferred her to his betrothed.',
+      },
+    ),
+    inBooks(
+      [51, 318],
+      { it: 'Morti nella neve', en: 'Deaths in the snow' },
+      {
+        it: 'Le tempeste di neve intrappolano l’esercito dentro Grande Inverno, e un uomo dei Ryswell viene trovato morto ai piedi di un muro. Holly, una delle lavandaie di Abel, chiede a Theon delle cripte, e Theon intuisce che le donne di Abel vogliono lasciare il castello. Poi uno scudiero dei Frey viene trovato morto, nudo nella neve. Nella sala grande i Frey accusano lord Wyman Manderly per i loro parenti scomparsi, e Theon vede la paura negli occhi di [[roose-bolton|Roose]]. Dopo che Yellow Dick, uno degli uomini di [[ramsay-snow|Ramsay]], viene trovato assassinato, [[steelshanks-walton|Steelshanks]] porta Theon da Roose, che osserva come Theon sia stato visto dove sono avvenute le morti. Theon viene giudicato troppo debole per essere l’assassino. Poi fuori dalle mura suonano dei corni, e le donne di Abel vengono a prendere Theon.',
+        en: 'Snowstorms trap the host inside Winterfell, and a Ryswell man is found dead at the foot of a wall. Holly, one of Abel’s washerwomen, asks Theon about the crypts, and he guesses that Abel’s women want out of the castle. Then a Frey squire is found dead, naked in the snow. In the hall the Freys blame Lord Wyman Manderly for their missing kin, and Theon sees fear in [[roose-bolton|Roose]]’s eyes. After Yellow Dick, one of [[ramsay-snow|Ramsay]]’s men, is found murdered, [[steelshanks-walton|Steelshanks]] brings Theon before Roose, who notes that Theon has been seen where the deaths occurred. Theon is judged too weak to be the killer. Then horns sound outside the walls, and Abel’s women come for Theon.',
+      },
+    ),
+    inBooks(
+      [51, 323],
+      { it: 'Il salto dagli spalti', en: 'The leap from the battlements' },
+      {
+        it: 'Theon dice ad Abel e alle sue donne che fuggire è una follia, e le supplica di non lasciare che [[ramsay-snow|Ramsay]] lo prenda vivo. Nella sala grande Hosteen Frey annuncia che [[little-walder-frey|Little Walder]] è stato ucciso, e scoppia una rissa sanguinosa con gli uomini dei Manderly. Mentre Abel suona per [[roose-bolton|Roose]], le donne e Theon vanno a prendere la sposa di Ramsay, [[jeyne-poole|Jeyne Poole]], e la travestono come una di loro. Alla porta Holly e Frenya uccidono le guardie, ma Jeyne grida e arrivano altre guardie. Holly viene uccisa dalle frecce. Temendo di essere catturato, Theon afferra Jeyne e salta dagli spalti.',
+        en: 'Theon tells Abel and his women that escaping is madness, and begs them not to let [[ramsay-snow|Ramsay]] take him alive. In the Great Hall, Hosteen Frey announces that [[little-walder-frey|Little Walder]] has been killed, and a bloody fight breaks out with the Manderly men. While Abel plays for [[roose-bolton|Roose]], the women and Theon fetch Ramsay’s bride, [[jeyne-poole|Jeyne Poole]], and dress her as one of them. At the gate Holly and Frenya kill the guards, but Jeyne screams and more guards come. Holly is shot dead. Fearing capture, Theon grabs Jeyne and jumps from the battlements.',
+      },
+    ),
+    inBooks(
+      [54, 334],
+      {
+        it: 'Irriconoscibile per la sorella',
+        en: 'Unrecognised by his sister',
+      },
+      {
+        it: 'Dei cavalieri raggiungono il campo di [[stannis-baratheon|Stannis]], bloccato dalla neve tra i laghi: l’inviato della Banca di Ferro, due uomini dei Guardiani della notte e sette uomini di ferro riscattati. Sono passati da Grande Inverno, e portano con sé Theon e [[jeyne-poole|Jeyne]]. Il naso di Jeyne è annerito dal gelo. Theon sembra più vecchio di decenni, e la sorella [[asha-greyjoy|Asha]], prigioniera al campo, non lo riconosce finché lui non le dice chi è.',
+        en: 'Riders reach the snowbound camp of [[stannis-baratheon|Stannis]] between the lakes: the Iron Bank’s envoy, two men of the Night’s Watch and seven ransomed ironborn. They have come by way of Winterfell, and they bring Theon and [[jeyne-poole|Jeyne]] with them. Jeyne’s nose is black with frostbite. Theon looks decades older than his years, and his sister [[asha-greyjoy|Asha]], a prisoner in the camp, does not recognise him until he tells her who he is.',
       },
     ),
   ],
@@ -13776,6 +14051,23 @@ export const season1Chronicles = {
         en: 'As [[bran-stark|Bran]]’s party crosses the Gift, Bran explains that wildling raids drove the smallfolk away, to Osha’s discomfort. They shelter from a storm in an abandoned mill, and Bran, through the direwolves, helps his half-brother [[jon-snow|Jon]] escape the wildlings outside. Osha says they should head for Castle Black too. But Bran will go beyond the Wall, and asks her to take [[rickon-stark|Rickon]] to Last Hearth, to the Umbers. Osha promises to look after Rickon, orders the Reeds to do the same for Bran, and leaves in the night with Rickon and [[shaggydog|Shaggydog]].',
       },
     ),
+    // The sixth stage, the North (#1974).
+    onScreen(
+      [53, 284],
+      { it: 'Incappucciata a Grande Inverno', en: 'Hooded at Winterfell' },
+      {
+        it: 'Osha e [[rickon-stark|Rickon]] arrivano a Grande Inverno prigionieri degli Umber. [[smalljon-umber|Smalljon Umber]] li fa portare incappucciati davanti a [[ramsay-snow|Ramsay]], come dono per il nuovo signore di Grande Inverno. Senza il cappuccio, Osha e Rickon appaiono a disagio davanti a Ramsay. Per provare chi sia il ragazzo, un uomo degli Umber porta la testa mozzata di [[shaggydog|Cagnaccio]], il meta-lupo di Rickon, e Ramsay dà a Rickon il bentornato a casa.',
+        en: 'Osha and [[rickon-stark|Rickon]] are taken to Winterfell as prisoners of the Umbers. [[smalljon-umber|Smalljon Umber]] has his men bring the two of them, hooded, before [[ramsay-snow|Ramsay]], as his gift to the new lord of Winterfell. Unhooded, Osha and Rickon are clearly uneasy to find themselves before Ramsay. To prove the boy’s identity, an Umber retainer brings in the severed head of [[shaggydog|Shaggydog]], Rickon’s direwolf, and Ramsay welcomes Rickon home.',
+      },
+    ),
+    onScreen(
+      [54, 344],
+      { it: 'Il coltello per le mele', en: 'The apple knife' },
+      {
+        it: 'A Grande Inverno Osha viene portata davanti a [[ramsay-snow|Ramsay]], che dice di dare valore all’altro prigioniero, [[rickon-stark|Rickon]], ma di non sapere quanto valga lei. Osha rinnega gli Stark, sostenendo di averli serviti solo perché costretta. Cerca di sedurre Ramsay, gli sale in grembo e intanto cerca di prendere il coltello con cui lui sbucciava le mele. Ramsay le racconta che [[theon-greyjoy|Theon]] gli ha detto tutto, anche di come lei aveva sedotto Theon per aiutare Rickon e [[bran-stark|Bran]] a fuggire. Osha tenta di pugnalarlo, ma Ramsay le taglia la gola per primo, e torna a sbucciare la sua mela.',
+        en: 'At Winterfell, Osha is brought before [[ramsay-snow|Ramsay]], who says that her fellow captive [[rickon-stark|Rickon]] is valuable to him, but that he is unsure what she is worth. Osha denounces the Starks, claiming she served them only because she was forced to. She tries to seduce Ramsay, climbing onto his lap while reaching for the knife he has been using to peel apples. Ramsay tells her that [[theon-greyjoy|Theon]] told him everything, including how she seduced Theon to help Rickon and [[bran-stark|Bran]] escape. Osha tries to stab him, but Ramsay cuts her throat first, and goes back to peeling his apple.',
+      },
+    ),
   ],
   'mikken': [
     inBoth(
@@ -13966,6 +14258,15 @@ export const season1Chronicles = {
       {
         it: 'Cagnaccio è fuori dal mulino abbandonato dove il gruppo di [[bran-stark|Bran]] si ripara da un temporale. Insieme a [[summer-direwolf|Estate]], nella cui mente è entrato Bran, uccide due bruti che minacciano il fratellastro di Bran, [[jon-snow|Jon]], che riesce a fuggire. Quella notte Bran manda [[rickon-stark|Rickon]] all’Ultimo Focolare con [[osha|Osha]], e Cagnaccio parte con loro.',
         en: 'Shaggydog is outside the abandoned mill where [[bran-stark|Bran]]’s party shelters from a storm. With [[summer-direwolf|Summer]], whose mind Bran has entered, he kills two wildlings threatening Bran’s half-brother [[jon-snow|Jon]], who gets away. That night Bran sends [[rickon-stark|Rickon]] to Last Hearth with [[osha|Osha]], and Shaggydog leaves with them.',
+      },
+    ),
+    // The sixth stage, the North (#1974).
+    onScreen(
+      [53, 284],
+      { it: 'La testa come prova', en: 'The head as proof' },
+      {
+        it: '[[smalljon-umber|Smalljon Umber]] porta a Grande Inverno due prigionieri incappucciati come dono per [[ramsay-snow|Ramsay]]: [[osha|Osha]] e un ragazzo. Quando Ramsay chiede come possa essere sicuro che il ragazzo sia [[rickon-stark|Rickon Stark]], un uomo degli Umber entra con la testa mozzata di Cagnaccio. Alla vista del suo meta-lupo, lo sgomento di Rickon rivela chi è il ragazzo, e Ramsay dà a Rickon il bentornato a casa.',
+        en: '[[smalljon-umber|Smalljon Umber]] brings two hooded captives to Winterfell as a gift for [[ramsay-snow|Ramsay]]: [[osha|Osha]] and a boy. When Ramsay asks how he can be sure that the boy is [[rickon-stark|Rickon Stark]], an Umber retainer carries in Shaggydog’s severed head. At the sight of his direwolf, Rickon’s dismay confirms who the boy is, and Ramsay welcomes Rickon home.',
       },
     ),
   ],
@@ -15031,6 +15332,23 @@ export const season1Chronicles = {
         en: 'When the musicians at [[edmure-tully|Edmure]]’s wedding feast turn out to be crossbowmen, the Smalljon throws a table over the wounded [[robb-stark|Robb]] to shield him from three more bolts. He bludgeons Ser Raymund Frey across the face with a leg of mutton, but as he reaches for his swordbelt a bolt drives him to his knees. Northmen pour in through another door, and for a moment [[catelyn-stark|Catelyn]] takes them for a rescue, until one of them takes off the Smalljon’s head.',
       },
     ),
+    // The sixth stage, the North (#1974).
+    onScreen(
+      [53, 284],
+      { it: 'Un’alleanza senza inchino', en: 'An alliance without a bow' },
+      {
+        it: 'Smalljon, ora a capo di Casa Umber, arriva a Grande Inverno per allearsi con [[ramsay-snow|Ramsay]] contro [[jon-snow|Jon Snow]] e i bruti. I due parlano dei loro padri: Smalljon dice che il [[greatjon-umber|Greatjon]] è morto, e ammette che, se ne avesse avuto l’occasione, avrebbe ucciso il padre con le sue mani. Non crede a Ramsay quando sostiene che [[roose-bolton|Roose]] è stato avvelenato, e si rifiuta di inchinarsi, ricordando il tradimento di Roose ai danni di [[robb-stark|Robb]]. Porta invece a Ramsay un dono: [[osha|Osha]] e [[rickon-stark|Rickon Stark]], con la testa del meta-lupo [[shaggydog|Cagnaccio]] come prova.',
+        en: 'The Smalljon, now head of House Umber, comes to Winterfell to ally with [[ramsay-snow|Ramsay]] against [[jon-snow|Jon Snow]] and the wildlings. The two talk about their fathers: the Smalljon says that the [[greatjon-umber|Greatjon]] is dead, and admits that he would have killed his father himself given the chance. He does not believe Ramsay’s claim that [[roose-bolton|Roose]] was poisoned, and refuses to bow, citing Roose’s betrayal of [[robb-stark|Robb]]. Instead he brings Ramsay a gift: [[osha|Osha]] and [[rickon-stark|Rickon Stark]], with the head of the direwolf [[shaggydog|Shaggydog]] as proof.',
+      },
+    ),
+    onScreen(
+      [59, 344],
+      { it: 'Oltre il cumulo', en: 'Across the mound' },
+      {
+        it: 'Al colloquio prima della battaglia Smalljon è accanto a [[ramsay-snow|Ramsay]] e getta davanti a [[jon-snow|Jon]] e [[sansa-stark|Sansa]] la testa di [[shaggydog|Cagnaccio]], come prova che Ramsay ha in mano il loro fratello [[rickon-stark|Rickon]]. Durante la battaglia guida un gruppo di soldati oltre il cumulo di cadaveri per attaccare alle spalle la fanteria degli Stark. Quando arrivano i cavalieri della Valle, Smalljon si distrae, e [[tormund|Tormund]] lo coglie di sorpresa, prima mordendogli la gola e poi pugnalandolo a morte.',
+        en: 'At the parley before the battle, the Smalljon stands with [[ramsay-snow|Ramsay]] and throws [[shaggydog|Shaggydog]]’s head before [[jon-snow|Jon]] and [[sansa-stark|Sansa]], as proof that Ramsay holds their brother [[rickon-stark|Rickon]]. In the battle he takes a band of soldiers over the pile of the dead and falls on the Stark foot soldiers from the rear. When the knights of the Vale arrive, the Smalljon is distracted, and [[tormund|Tormund]] catches him off guard, biting his throat and then stabbing him to death.',
+      },
+    ),
   ],
   'rickard-karstark': [
     inBooks(
@@ -15288,6 +15606,63 @@ export const season1Chronicles = {
         en: 'With [[stannis-baratheon|Stannis]] marching on Winterfell, Roose maintains that the Bolton army must wait inside the castle, which has supplies enough to last six months under siege. Hunger, Roose says, will break Stannis’s forces and drive their ranks to mutiny. His son [[ramsay-snow|Ramsay]] wants instead to defeat Stannis decisively, and asks his father to lend him just twenty good men.',
       },
     ),
+    // The sixth stage, the North (#1974).
+    onScreen(
+      [51, 344],
+      { it: 'Un avvertimento per Ramsay', en: 'A warning for Ramsay' },
+      {
+        it: 'A Grande Inverno Roose chiede a [[ramsay-snow|Ramsay]] se attaccare l’esercito allo stremo di [[stannis-baratheon|Stannis]] lo faccia sentire un vincitore, ora che hanno perso [[sansa-stark|Sansa]]. Un esercito dei Lannister in marcia verso nord potrebbe travolgere facilmente le forze dei Bolton a Grande Inverno e a Forte Terrore, e Sansa serve per radunare il Nord contro di esso. Ramsay dice di aver mandato i suoi uomini migliori a cercarla. Roose lo avverte, senza dirlo apertamente, che se Sansa non verrà ripresa sarà il figlio che sua moglie [[walda-frey|Walda]] porta in grembo a diventare l’erede al posto di Ramsay.',
+        en: 'At Winterfell Roose asks [[ramsay-snow|Ramsay]] whether attacking the struggling army of [[stannis-baratheon|Stannis]] makes him feel like a winner, now that they have lost [[sansa-stark|Sansa]]. A Lannister host coming north could easily crush the Bolton forces at Winterfell and the Dreadfort, and they need Sansa to rally the North against it. Ramsay says that he has sent his best men after her. Roose subtly warns that if Sansa is not recaptured, the son his wife [[walda-frey|Walda]] is carrying will be heir instead of Ramsay.',
+      },
+    ),
+    onScreen(
+      [52, 344],
+      { it: 'La nascita di un figlio', en: 'The birth of a son' },
+      {
+        it: 'A Grande Inverno, [[ramsay-snow|Ramsay]] propone di assaltare Castello Nero per riprendersi [[sansa-stark|Sansa]]. Roose avverte il figlio che attaccare i Guardiani della notte metterebbe tutto il Nord contro Casa Bolton, e che Ramsay verrà messo da parte se non agirà con più giudizio. Il maestro [[wolkan|Wolkan]] entra ad annunciare che la moglie di Roose, [[walda-frey|Walda]], ha dato alla luce un maschio. Roose rassicura Ramsay: sarà Ramsay a essere sempre ricordato e trattato come il primogenito. Ramsay ringrazia il padre, poi lo pugnala a morte davanti al maestro.',
+        en: 'At Winterfell, [[ramsay-snow|Ramsay]] proposes to storm Castle Black to retrieve [[sansa-stark|Sansa]]. Roose warns him that an attack on the Night’s Watch would set every northern house against the Boltons, and that Ramsay will be discarded if he does not act more sensibly. Maester [[wolkan|Wolkan]] comes in to announce that Roose’s wife [[walda-frey|Walda]] has given birth to a boy. Roose tells Ramsay that Ramsay will always be remembered and treated as his firstborn. Ramsay thanks his father, then stabs him to death in front of the maester.',
+      },
+    ),
+    inBooks(
+      [53, 292],
+      { it: 'Un quinto del Nord', en: 'A fifth of the North' },
+      {
+        it: 'Roose, signore di Forte Terrore e nuovo Protettore del Nord, raggiunge Moat Cailin dopo che la guarnigione degli uomini di ferro si è arresa a [[ramsay-snow|Ramsay]] ed è stata massacrata. Arriva con molti Frey, tra cui Hosteen e Aenys Frey, che [[theon-greyjoy|Theon]] riconosce dai tempi della guerra di Robb Stark. Solo un quinto circa degli uomini del Nord partiti verso sud con Robb è tornato vivo. Roose porta con sé la ragazza che dovrà sposare Ramsay come Arya Stark, e Theon la riconosce: è [[jeyne-poole|Jeyne Poole]].',
+        en: 'Roose, Lord of the Dreadfort and the new Warden of the North, reaches Moat Cailin after its ironborn garrison has surrendered to [[ramsay-snow|Ramsay]] and been slaughtered. He comes with a large company of Freys, among them Hosteen and Aenys Frey, whom [[theon-greyjoy|Theon]] recognises from Robb Stark’s war. Only about a fifth of the northmen who marched south with Robb have come home alive. Roose brings the girl who is to marry Ramsay as Arya Stark, and Theon recognises her as [[jeyne-poole|Jeyne Poole]].',
+      },
+    ),
+    inBooks(
+      [55, 304],
+      { it: 'La moglie del mugnaio', en: 'The miller’s wife' },
+      {
+        it: 'A Città delle Tombe Roose rimprovera a [[ramsay-snow|Ramsay]] i suoi divertimenti crudeli, e rivela che i Karstark hanno teso una trappola a [[stannis-baratheon|Stannis]]. Ramsay si sposerà a Grande Inverno, dove Stannis sarà spinto a porre l’assedio. Roose porta [[theon-greyjoy|Theon]] a Barrow Hall, e lungo la strada gli racconta di aver dato a Ramsay il primo Reek come servo. Aveva preso con la forza la moglie di un mugnaio dopo aver fatto impiccare il marito, e da lei è nato Ramsay. Roose sospetta che Ramsay abbia ucciso Domeric, il figlio legittimo di Roose, e si aspetta che Ramsay uccida anche i figli che gli darà la nuova moglie, [[walda-frey|Walda]]. A Barrow Hall Roose presenta Theon a lady [[barbrey-dustin|Barbrey Dustin]].',
+        en: 'At Barrowton, Roose reproaches [[ramsay-snow|Ramsay]] for his cruel amusements, and reveals that the Karstarks have baited a trap for [[stannis-baratheon|Stannis]]. Ramsay will marry at Winterfell, where Stannis will be drawn to lay siege. Roose takes [[theon-greyjoy|Theon]] to Barrow Hall, and tells him on the way that he gave Ramsay the first Reek as a servant. He took a miller’s wife after hanging the miller, and Ramsay was born of it. Roose suspects that Ramsay killed his trueborn son Domeric, and expects Ramsay to kill any sons his new wife [[walda-frey|Walda]] gives him. At Barrow Hall he presents Theon to Lady [[barbrey-dustin|Barbrey Dustin]].',
+      },
+    ),
+    inBooks(
+      [56, 313],
+      { it: 'Gli dèi del Nord', en: 'The gods of the North' },
+      {
+        it: 'Una tempesta di neve si abbatte su Grande Inverno. Roose dice che gli dèi del Nord non sono favorevoli a [[stannis-baratheon|Stannis]], in balia del tempo mentre loro sono al riparo nel castello, e i suoi uomini esultano. [[theon-greyjoy|Theon]] nota che i Frey non si uniscono a loro. A un banchetto il bardo Abel canta una canzone sconcia con le parole cambiate per prendersi gioco di un uomo del Nord. Theon teme che la canzone venga presa come un’offesa ai Bolton, ma sia Roose sia [[ramsay-snow|Ramsay]] ridono, e tutta la sala si unisce a loro.',
+        en: 'A snowstorm hits Winterfell. Roose says that the northern gods do not favour [[stannis-baratheon|Stannis]], who is at the mercy of the weather while they shelter inside the castle, and his men cheer. [[theon-greyjoy|Theon]] notices that the Freys do not join in. At a feast, the bard Abel sings a bawdy song with its words changed to mock a northman. Theon fears the song will be taken as an insult to the Boltons, but Roose and [[ramsay-snow|Ramsay]] both laugh, and the hall joins in.',
+      },
+    ),
+    inBooks(
+      [51, 318],
+      { it: 'Un’ombra di paura', en: 'A hint of fear' },
+      {
+        it: 'La neve tiene Roose e il suo esercito chiusi dentro Grande Inverno, in attesa di [[stannis-baratheon|Stannis]] senza sapere quanto sia vicino. Il cibo scarseggia, e cominciano a morire degli uomini. Nella sala grande Hosteen e Aenys Frey accusano lord Wyman Manderly della scomparsa dei loro parenti, e un duello viene evitato a stento. Roose non fa nulla, e per la prima volta [[theon-greyjoy|Theon]] vede un’ombra di paura nei suoi occhi. Quando la nuova stalla crolla, Roose fa portare i cavalli sopravvissuti dentro le mura. Dopo che uno degli uomini di [[ramsay-snow|Ramsay]] viene trovato assassinato, Roose interroga Theon, che viene giudicato troppo debole per essere l’assassino.',
+        en: 'Snow keeps Roose and his host shut inside Winterfell, waiting for [[stannis-baratheon|Stannis]] without knowing how close he is. Food is short, and men begin to die. In the Great Hall, Hosteen and Aenys Frey blame Lord Wyman Manderly for the disappearance of their kin, and a duel is barely averted. Roose does nothing, and [[theon-greyjoy|Theon]] sees a hint of fear in his eyes for the first time. When the new stable collapses, Roose has the surviving horses brought inside the walls. After one of [[ramsay-snow|Ramsay]]’s men is found murdered, Roose questions Theon, who is judged too weak to be the killer.',
+      },
+    ),
+    inBooks(
+      [51, 323],
+      { it: 'La rabbia contro Stannis', en: 'Turn your anger on Stannis' },
+      {
+        it: 'Nella sala grande di Grande Inverno Hosteen Frey annuncia che [[little-walder-frey|Little Walder]] è stato ucciso. Quando lord Wyman Manderly insulta il ragazzo morto e Casa Frey, Hosteen sguaina la spada e lo ferisce, e scoppia una rissa sanguinosa tra i Frey e gli uomini di Porto Bianco. Roose e [[ramsay-snow|Ramsay]] la fermano dicendo ai lord che, se vogliono sangue, devono rivolgere la loro rabbia contro [[stannis-baratheon|Stannis]]. Hosteen risponde che, quando la testa di Stannis sarà portata a Roose, verranno a prendersi quella di Wyman. Poi Roose chiede ad Abel una canzone, e i Frey lasciano la sala.',
+        en: 'In the Great Hall of Winterfell, Hosteen Frey announces that [[little-walder-frey|Little Walder]] has been killed. When Lord Wyman Manderly insults the dead boy and House Frey, Hosteen draws his sword and cuts him, and a bloody fight breaks out between the Freys and the White Harbor men. Roose and [[ramsay-snow|Ramsay]] stop it by telling the lords that if they want blood, they should turn their anger on [[stannis-baratheon|Stannis]]. Hosteen answers that once Stannis’s head is brought to Roose, they will come for Wyman’s. Roose then asks Abel for a song, and the Freys leave the hall.',
+      },
+    ),
   ],
   'galbart-glover': [
     onScreen(
@@ -15330,6 +15705,34 @@ export const season1Chronicles = {
       {
         it: 'Robett Glover appartiene a Casa Glover, una casata del Nord. Quando [[robb-stark|Robb Stark]] chiama a raccolta i vessilli del padre, Robett è tra gli uomini del Nord che arrivano a Grande Inverno per marciare con lui. Come altri lord che mettono alla prova il giovane Robb, gli chiede un comando. Robb nega il comando supremo a chiunque lo chieda e piega i lord alla sua volontà, come faceva il padre.',
         en: 'Robett Glover belongs to House Glover, a northern house. When [[robb-stark|Robb Stark]] calls his father’s banners, Robett is among the northmen who come to Winterfell to march with him. Like other lords who test the young Robb, he asks him for a command. Robb refuses supreme command to everyone who asks, and bends the lords to his will as his father did.',
+      },
+    ),
+    // The sixth stage, the North (#1974).
+    onScreen(
+      [57, 291],
+      {
+        it: 'Un’accoglienza gelida a Deepwood Motte',
+        en: 'A cold welcome at Deepwood Motte',
+      },
+      {
+        it: '[[jon-snow|Jon Snow]] e [[sansa-stark|Sansa Stark]] arrivano a Deepwood Motte per conquistare l’appoggio di Casa Glover. Robett li riceve con freddezza. Ricorda loro che, quando gli uomini di ferro hanno preso Deepwood Motte, imprigionato la moglie e i figli di Robett e maltrattato la sua gente, re [[robb-stark|Robb]] non è accorso in aiuto dei Glover. Quando Sansa gli fa notare che i Glover hanno giurato fedeltà a Casa Stark, Robett risponde di averli ricevuti per rispetto verso il loro padre, ma che hanno abusato della sua ospitalità.',
+        en: '[[jon-snow|Jon Snow]] and [[sansa-stark|Sansa Stark]] come to Deepwood Motte to win House Glover to their cause. Robett receives them coldly. He reminds them that when the ironborn took Deepwood Motte, imprisoned his wife and children and brutalised his people, King [[robb-stark|Robb]] did not come to his aid. When Sansa points out that the Glovers pledged fealty to House Stark, Robett answers that he has received them out of respect for their father, but that they have outstayed their welcome.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Chiedere perdono', en: 'Asking forgiveness' },
+      {
+        it: 'Nella sala grande di Grande Inverno la giovane [[lyanna-mormont|Lyanna Mormont]] ricorda a lord Robett il giuramento fatto a Casa Stark, e l’aiuto che lui ha negato agli Stark nel momento del bisogno. Dopo che lord [[wyman-manderly|Wyman Manderly]] si è inginocchiato davanti a [[jon-snow|Jon]], Robett si alza, si rammarica di non aver combattuto al fianco di Jon e gli chiede perdono; Jon risponde che non c’è nulla da perdonare. Robett annuncia ai lord che verranno altre battaglie e che Casa Glover starà al fianco di Casa Stark, come fa da mille anni. Sguaina la spada, si inginocchia e acclama Jon Re del Nord.',
+        en: 'In the great hall of Winterfell, the young [[lyanna-mormont|Lyanna Mormont]] reminds Lord Robett that he swore an oath to House Stark, yet refused to aid it in its hour of need. After Lord [[wyman-manderly|Wyman Manderly]] kneels to [[jon-snow|Jon]], Robett stands, regrets that he did not fight beside Jon and asks his forgiveness; Jon answers that there is nothing to forgive. Robett tells the lords that more fights are coming and that House Glover will stand behind House Stark, as it has for a thousand years. He bares his sword, kneels and hails Jon as King in the North.',
+      },
+    ),
+    inBooks(
+      [60, 301],
+      { it: 'Fuori dalla Tana del Lupo', en: 'Out of the Wolf’s Den' },
+      {
+        it: 'Robett Glover si presenta alla cella di [[davos-seaworth|Davos]] nella Tana del Lupo e gli chiede con cortesia di seguirlo. Lo guida per passaggi segreti fino a una stanza del Castello Nuovo, dove lo aspetta lord [[wyman-manderly|Wyman Manderly]]. Lì Robett racconta a Davos che [[theon-greyjoy|Theon]] è stato catturato a Grande Inverno e viene scuoiato dai Bolton, e descrive come [[ramsay-snow|Ramsay]] dia la caccia alle donne nei boschi con i suoi cani. Secondo Robett la malvagità è nel sangue di Ramsay, nato da uno stupro.',
+        en: 'Robett Glover comes to [[davos-seaworth|Davos]]’s cell in the Wolf’s Den and politely asks him to follow. He leads Davos through secret passages to a room of the New Castle, where Lord [[wyman-manderly|Wyman Manderly]] is waiting. There Robett tells Davos that [[theon-greyjoy|Theon]] was captured at Winterfell and is being flayed by the Boltons, and describes how [[ramsay-snow|Ramsay]] hunts women through the woods with his dogs. Robett says that the evil runs in Ramsay’s blood, since Ramsay was sired by rape.',
       },
     ),
   ],

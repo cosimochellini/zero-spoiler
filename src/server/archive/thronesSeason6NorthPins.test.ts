@@ -204,8 +204,9 @@ const FILED: (Placed & { field: 'affiliation' | 'role' | 'status' })[] = [
   {
     id: 'sansa-stark',
     field: 'status',
+    // Ordered at Theon I (323), like her flight's story (#1974).
     episode: 51,
-    chapter: 344,
+    chapter: 323,
     source: 'episode',
   },
   {

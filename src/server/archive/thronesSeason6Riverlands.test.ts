@@ -38,7 +38,7 @@ const STEPS: (Text & {
     en: 'On his way home to the Iron Islands',
     it: 'In viaggio verso casa, alle Isole di Ferro',
     episode: 52,
-    chapter: 344,
+    chapter: 323,
     source: 'episode',
   },
   {
