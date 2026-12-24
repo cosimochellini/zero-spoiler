@@ -172,7 +172,7 @@ export const styles = stylex.create({
   },
 
   // Two columns that fill in turn, so a long house leaves no hole beside it
-  // and twelve cards fit the screen.
+  // and twelve cards need little or no scroll.
   groups: {
     columnCount: 2,
     columnGap: { [TALL]: space.md, default: space.sm },
