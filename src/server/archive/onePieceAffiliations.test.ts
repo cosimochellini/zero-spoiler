@@ -1,6 +1,5 @@
 import { describe, expect, it } from 'vitest'
 
-import { factionsOf } from '~/data/series/one-piece/dated'
 import type { Entity } from '~/data/types'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { Faction } from '~/lib/view/records'
@@ -624,10 +623,8 @@ function affiliationAt(id: string, at: Bookmark): string | undefined {
 
 /** A record's factions, which the fruit album groups its fruit by. */
 function inFaction(id: string, faction: Faction, at: Bookmark): boolean {
-  return (
-    factionsOf(readerFor(archive, at, 'en'), entityOf(id))?.includes(faction)
-    ?? false
-  )
+  const r = readerFor(archive, at, 'en')
+  return r.archive.factionsOf(r, entityOf(id))?.includes(faction) ?? false
 }
 
 /** Kaido's affiliation line in one language at a bookmark. */

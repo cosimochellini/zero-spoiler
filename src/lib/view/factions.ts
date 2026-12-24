@@ -1,4 +1,14 @@
-import type { Faction } from '~/lib/view/records'
+import type { CoveredRecord, Faction, RecordView } from '~/lib/view/records'
+
+/**
+ * The factions' index (#2005): the open factions in the reader's order, the
+ * covered ones, and how many there are either way.
+ */
+export interface FactionIndexView {
+  covered: CoveredRecord[]
+  filed: number
+  open: RecordView[]
+}
 
 /**
  * Every faction, keyed so a faction added to the union does not compile until

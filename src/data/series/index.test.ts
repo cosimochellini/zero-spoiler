@@ -702,8 +702,9 @@ describe.each(LOADED_SERIES)(
         ({ devilFruit }) => devilFruit !== undefined,
       )
       const nenUsers = dossiers.filter(({ nen }) => nen !== undefined)
-      // A series with groups but no factions feature (Hunter x Hunter, whose
-      // groups are the ranks page's alone, #1441) tags no affiliation.
+      // A series tags its affiliations for its fruit album's groups or for
+      // its faction records (#2005); until then its groups are the ranks
+      // page's alone (Hunter x Hunter, #1441) and it tags none.
       const tagged = dossiers
         .flatMap(({ affiliation }) => affiliation)
         .filter(({ factions }) => (factions?.length ?? 0) > 0)
@@ -716,12 +717,22 @@ describe.each(LOADED_SERIES)(
       expect(slices.ships !== undefined).toBe(kinds.includes('ship'))
       expect(slices.abilities !== undefined).toBe(kinds.includes('ability'))
       expect(slices.filler !== undefined).toBe(features.filler)
-      expect(slices.factions !== undefined).toBe(features.factions)
       expect(slices.power !== undefined).toBe(features.power)
       expect(bounties.length > 0).toBe(features.bounty)
       expect(eaters.length > 0).toBe(features.fruits)
       expect(nenUsers.length > 0).toBe(features.nen)
-      expect(tagged.length > 0).toBe(features.factions)
+      expect(tagged.length > 0).toBe(
+        features.factions || kinds.includes('faction'),
+      )
+    })
+
+    it('declares the factions exactly where it files one, and opens their index no sooner', () => {
+      const { features, kinds } = archive.series
+
+      expect(entities.some(({ kind }) => kind === 'faction')).toBe(
+        kinds.includes('faction'),
+      )
+      expect(features.factionPages && !kinds.includes('faction')).toBe(false)
     })
 
     it('groups its chapters into books without a gap, inside its ceiling', () => {

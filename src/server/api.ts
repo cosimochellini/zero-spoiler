@@ -184,3 +184,7 @@ export const loadArcStories = createServerFn()
 export const loadArcBands = createServerFn()
   .validator(INPUTS.addressed)
   .handler(async ({ data }) => serve(ENDPOINTS.loadArcBands, data))
+
+export const loadFactions = createServerFn()
+  .validator(INPUTS.located)
+  .handler(async ({ data }) => serve(ENDPOINTS.loadFactions, data))

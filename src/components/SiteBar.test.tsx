@@ -53,7 +53,7 @@ function laidOutAt320(this: HTMLElement): DOMRect {
 }
 
 describe('SiteBar', () => {
-  it('carries the wordmark, five page links, the bookmark and the language control, and nothing else', () => {
+  it('carries the wordmark, six page links, the bookmark and the language control, and nothing else', () => {
     renderWithProviders(<SiteBar />)
 
     const banner = screen.getByRole('banner')
@@ -93,7 +93,7 @@ describe('SiteBar', () => {
       within(banner).getByRole('button', { name: 'Set episode' }),
     ).toHaveTextContent('EP ?')
     // No link row filling the middle: the space is the design.
-    expect(within(banner).getAllByRole('link')).toHaveLength(7)
+    expect(within(banner).getAllByRole('link')).toHaveLength(8)
     expect(within(banner).getAllByRole('button')).toHaveLength(1)
   })
 
@@ -314,6 +314,14 @@ describe('SiteBar', () => {
     {
       series: HUNTER_X_HUNTER_SERIES,
       pages: ['Characters', 'Places', 'Arcs', 'Abilities', 'Ranks'],
+    },
+    // The factions' index, once a series opens it (#2005).
+    {
+      series: {
+        ...HUNTER_X_HUNTER_SERIES,
+        features: { ...HUNTER_X_HUNTER_SERIES.features, factionPages: true },
+      },
+      pages: ['Characters', 'Places', 'Arcs', 'Factions', 'Abilities', 'Ranks'],
     },
   ])(
     'links only the pages $series.slug declares',

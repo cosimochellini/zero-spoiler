@@ -21,6 +21,16 @@ export const gameOfThronesEn = {
   // and chapter, so it names no one a reader has not met (#2089).
   'characters.searchPlaceholder': 'Waymar Royce',
   'kind.arc': 'Season',
+  // The factions' index (#2005), in the series' words.
+  'kind.faction': 'House',
+  'factions.title': 'Houses',
+  'factions.pageTitle': 'Houses | {series} | Zero Spoiler',
+  'factions.pageDescription':
+    'The houses of Game of Thrones. Each one is hidden until the episode or chapter that names it.',
+  'factions.count':
+    '{count} houses. Each one opens at the episode or chapter that names it.',
+  'factions.countOne':
+    '1 house. It opens at the episode or chapter that names it.',
   // The arcs' index and an arc's own page (#1997), in the series' words.
   'arcs.title': 'Seasons',
   'arcs.pageTitle': 'Seasons | {series} | Zero Spoiler',

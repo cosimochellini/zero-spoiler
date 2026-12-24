@@ -1,7 +1,4 @@
 import { datedArchive, usersBy } from '~/data/dated'
-import type { Reveal } from '~/data/reveal'
-import type { Entity } from '~/data/types'
-import type { Faction } from '~/lib/view/records'
 
 import { FILED, gateOf } from './chapter-table'
 import { characters, getCharacter } from './characters'
@@ -10,8 +7,7 @@ import { CHARACTER_DOSSIERS } from './sagas'
 
 /**
  * One Piece's dated facts, as one reader may read them (`~/data/dated`), and
- * the two its features add: a character's factions and a fruit's eaters,
- * gated the same way.
+ * the one its features add: a fruit's eaters, gated the same way.
  */
 export const {
   datedOf,
@@ -23,18 +19,6 @@ export const {
   stories,
   timelines,
 } = datedArchive({ characters, entities, filed: FILED, gateOf })
-
-/**
- * The factions a character stands with for this reader: the tags of the
- * latest affiliation entry they have reached, the same entry `latestOf`
- * prints. Its own function because `Fields` reads an affiliation as its prose
- * alone; `undefined` with no entry reached yet.
- */
-export function factionsOf(at: Reveal, owner: Entity): Faction[] | undefined {
-  return CHARACTER_DOSSIERS[owner.id]?.affiliation.findLast((entry) =>
-    at.sees(gateOf(entry, owner)),
-  )?.factions
-}
 
 /**
  * Every character the dossiers say ate this fruit, earliest first, read in

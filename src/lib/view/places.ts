@@ -123,11 +123,15 @@ export interface PlaceChartView {
   /** This place's index in `route`. */
   here: number
   /**
-   * The regions the route's stops open, with their outlines, for a series
-   * whose world takes its regions from the server; absent for One Piece.
+   * The regions the reached stops open, with their outlines, for a series
+   * whose world takes its regions from the server, those the page's frame
+   * shows alone (#2394); absent for One Piece.
    */
   regions?: MapRegionView[]
-  /** Every stop the reader has reached, in their order. */
+  /**
+   * The stops the reader has reached, in their order: every one on a route,
+   * and on a world with none those the page's frame shows (#2394).
+   */
   route: RouteStopView[]
 }
 

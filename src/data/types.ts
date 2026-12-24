@@ -455,8 +455,8 @@ export interface Visit extends Dated<LocalizedText> {
 
 /**
  * A loaded archive: what the server reads of a series. The core every series
- * has, and the features only some have (One Piece's devil fruits, ships,
- * filler guide and factions) as optional slices in `features`. The server
+ * has, and the features only some have (One Piece's devil fruits, ships and
+ * filler guide) as optional slices in `features`. The server
  * reads them through `~/data/features`, which fills a missing one with empty
  * lists and lookups that find nothing, and `~/data/series/index.test.ts`
  * holds each slice to the flag on the series' description. `V` is the

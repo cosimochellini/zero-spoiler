@@ -56,6 +56,22 @@ const SHAPES: MapRegionView[] = [
   },
 ]
 
+/** The same outlines as a page sends them unmoved: every piece a path (#2394). */
+const SENT: MapRegionView[] = [
+  {
+    id: 'yorbia',
+    kind: 'land',
+    shapes: [{ d: 'M0 0L90 0L90 45Z' }],
+    label: { at: { x: 40, y: 20 } },
+  },
+  {
+    id: 'dark-continent',
+    kind: 'land',
+    shapes: [{ d: 'M500 300Q520 280 560 310Z' }],
+    label: { at: { x: 530, y: 300 } },
+  },
+]
+
 function place(id: string, at: number): Entity {
   return {
     id,
@@ -128,7 +144,7 @@ describe('a world map whose regions the server sends', () => {
       const page = placesPage(readerFor(archive, bookmark, 'en'))
       const sent = JSON.stringify(page)
 
-      expect(page.regions).toStrictEqual([{ ...SHAPES[0], name: 'Yorbia' }])
+      expect(page.regions).toStrictEqual([{ ...SENT[0], name: 'Yorbia' }])
       expect(sent).not.toContain(lake.region)
       expect(sent).not.toContain('M500 300')
       expect(sent).not.toContain('Dark Continent')
@@ -142,8 +158,8 @@ describe('a world map whose regions the server sends', () => {
     const page = placesPage(readerFor(archive, bookmark, 'it'))
 
     expect(page.regions).toStrictEqual([
-      { ...SHAPES[0], name: 'Yorbia' },
-      { ...SHAPES[1], name: 'Continente Oscuro' },
+      { ...SENT[0], name: 'Yorbia' },
+      { ...SENT[1], name: 'Continente Oscuro' },
     ])
   })
 
@@ -161,13 +177,13 @@ describe('a world map whose regions the server sends', () => {
       page !== undefined && 'detail' in page ? page.detail.chart : null
 
     expect(chartOf(before)?.regions).toStrictEqual([
-      { ...SHAPES[0], name: 'Yorbia' },
+      { ...SENT[0], name: 'Yorbia' },
     ])
     expect(JSON.stringify(before)).not.toContain('M500 300')
     expect(JSON.stringify(before)).not.toContain('Dark Continent')
     expect(chartOf(after)?.regions).toStrictEqual([
-      { ...SHAPES[0], name: 'Yorbia' },
-      { ...SHAPES[1], name: 'Dark Continent' },
+      { ...SENT[0], name: 'Yorbia' },
+      { ...SENT[1], name: 'Dark Continent' },
     ])
   })
 })
