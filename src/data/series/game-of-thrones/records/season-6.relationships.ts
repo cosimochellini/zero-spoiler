@@ -404,8 +404,8 @@ const wall = {
     character: 'axell-florent',
     type: { en: 'Daughter’s betrothed', it: 'Promesso sposo della figlia' },
     summary: {
-      en: 'The queen’s uncle, betrothed to one of his daughters.',
-      it: 'Lo zio della regina, promesso sposo di una delle sue figlie.',
+      en: 'The queen’s uncle, betrothed to one of Gerrick’s daughters.',
+      it: 'Lo zio della regina, promesso sposo di una delle figlie di Gerrick.',
     },
   },
   geTormund341: {

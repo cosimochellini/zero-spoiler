@@ -32808,7 +32808,7 @@ const wall6 = {
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
       en: 'The lord of Winterfell, who kills Rickon before the battle. Inside the walls Jon beats Ramsay bloody and has the Bolton lord locked up. Sansa leaves Ramsay to his starving hounds.',
-      it: 'Il signore di Grande Inverno, che uccide Rickon prima della battaglia. Dentro le mura Jon riempie Ramsay di pugni e fa rinchiudere il lord Bolton. Sansa lascia Ramsay ai suoi cani affamati.',
+      it: 'Il signore di Grande Inverno, che uccide Rickon prima della battaglia. Dentro le mura Jon riempie Ramsay di pugni e fa rinchiudere il lord Bolton. Sansa lascia Ramsay in pasto ai cani che lui stesso ha affamato.',
     },
   },
   jnRickon59: {
@@ -33017,7 +33017,7 @@ const wall6 = {
     type: { en: 'Prisoner in his charge', it: 'Prigioniero affidato a lui' },
     summary: {
       en: 'The wildling in Jon’s keeping, who bests Jon in a sparring bout in the yard.',
-      it: 'Il bruto affidato a Jon, che lo batte in uno scontro di allenamento nel cortile.',
+      it: 'Il bruto affidato a Jon. Nel cortile, in uno scontro di allenamento, il prigioniero batte Jon.',
     },
   },
   jbArya300: {

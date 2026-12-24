@@ -523,7 +523,7 @@ const PINS: RelationshipPin[] = [
     order: 344,
     words: {
       en: 'Ramsay to his starving hounds',
-      it: 'Ramsay ai suoi cani affamati',
+      it: 'Ramsay in pasto ai cani che lui stesso ha affamato',
     },
   },
   {
@@ -649,10 +649,7 @@ const PINS: RelationshipPin[] = [
     unit: 'chapter',
     at: 300,
     order: 54,
-    words: {
-      en: 'sparring bout in the yard',
-      it: 'scontro di allenamento nel cortile',
-    },
+    words: { en: 'sparring bout in the yard', it: 'il prigioniero batte Jon' },
   },
   {
     owner: 'jon-snow',
@@ -2163,7 +2160,10 @@ const PINS: RelationshipPin[] = [
     unit: 'chapter',
     at: 341,
     order: 57,
-    words: { en: 'to one of his daughters', it: 'di una delle sue figlie' },
+    words: {
+      en: 'to one of Gerrick’s daughters',
+      it: 'di una delle figlie di Gerrick',
+    },
   },
 ]
 

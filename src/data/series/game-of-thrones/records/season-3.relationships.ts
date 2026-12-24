@@ -5076,8 +5076,8 @@ const wall6 = {
     character: 'eddison-tollett',
     type: { en: 'Crow', it: 'Corvo' },
     summary: {
-      en: 'The crow who comes for Tormund’s people when the mutineers kill Jon. They take Castle Black almost without bloodshed.',
-      it: 'Il corvo che viene a chiamare la gente di Tormund quando gli ammutinati uccidono Jon. Prendono Castello Nero quasi senza spargimento di sangue.',
+      en: 'The crow who comes for Tormund’s people when the mutineers kill Jon. Edd and the free folk take Castle Black almost without bloodshed.',
+      it: 'Il corvo che viene a chiamare la gente di Tormund quando gli ammutinati uccidono Jon. Edd e il popolo libero prendono Castello Nero quasi senza spargimento di sangue.',
     },
   },
   toAlliser52: {
