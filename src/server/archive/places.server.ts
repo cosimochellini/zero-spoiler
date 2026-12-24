@@ -8,6 +8,7 @@ import type {
   PortView,
   RecordView,
   ShipView,
+  Slot,
 } from '~/lib/view/records'
 
 import { printedForm, printedRegion, seasOf, wordsOf } from './printed.server'
@@ -206,6 +207,25 @@ export function tileOf(entity: Entity, at: number, r: Reader): RecordView {
 }
 
 /**
+ * The records filed at a place, each with its own fog already decided. An id
+ * the reader's copy does not hold (one only the other medium tells) is left
+ * out and takes no place in the count.
+ */
+function filedTiles(ids: string[], r: Reader): Slot<RecordView>[] {
+  const tiles: Slot<RecordView>[] = []
+  for (const id of ids) {
+    const record = r.archive.getEntity(id)
+    if (record === undefined) {
+      continue
+    }
+    const at = tiles.length
+    tiles.push(r.slot(record, (entry) => tileOf(entry, at, r)))
+  }
+
+  return tiles
+}
+
+/**
  * One port, with its dossier resolved: the arc named outright (an arc opens
  * no later than any place filed under it, which a data test holds), and each
  * record filed here with its own fog already decided.
@@ -228,13 +248,7 @@ export function portOf(entity: Entity, r: Reader): PortView {
           arc: arc === undefined ? null : arc.name[locale],
           landmark: dossier.landmark[locale],
           log: dossier.log[locale],
-          // Resolved before they are counted: an id the reader's copy does not
-          // hold (the other medium's) takes no place in the list.
-          filedHere: dossier.filedHere
-            .flatMap((filed) => r.archive.getEntity(filed) ?? [])
-            .map((record, at) =>
-              r.slot(record, (entry) => tileOf(entry, at, r)),
-            ),
+          filedHere: filedTiles(dossier.filedHere, r),
           ...labelsOf(dossier, r),
         }
       ),
