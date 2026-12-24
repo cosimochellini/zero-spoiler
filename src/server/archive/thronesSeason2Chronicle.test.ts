@@ -4372,6 +4372,49 @@ const STORIES: Row[] = [
     chapter: 142,
     title: 'Proof of loyalty',
   },
+  // Changes of returning characters left untold (#2083).
+  {
+    id: 'robar-royce',
+    medium: 'books',
+    episode: 15,
+    chapter: 110,
+    title: 'Killed in anger',
+  },
+  {
+    id: 'stevron-frey',
+    medium: 'books',
+    episode: 14,
+    chapter: 109,
+    title: 'Three days after Oxcross',
+  },
+  {
+    id: 'mandon-moore',
+    medium: 'show',
+    episode: 19,
+    chapter: 141,
+    title: 'The king’s banner in the battle',
+  },
+  {
+    id: 'mandon-moore',
+    medium: 'books',
+    episode: 19,
+    chapter: 141,
+    title: 'The offered hand',
+  },
+  {
+    id: 'boros-blount',
+    medium: 'books',
+    episode: 19,
+    chapter: 123,
+    title: 'Stripped of the white cloak',
+  },
+  {
+    id: 'balon-swann',
+    medium: 'books',
+    episode: 18,
+    chapter: 123,
+    title: 'A cloak in the royal sept',
+  },
 ]
 
 /**

@@ -951,7 +951,7 @@ export const CHRONICLE_SOURCES = {
     },
     108: {
       source: 'https://onepiece.fandom.com/wiki/Episode_108',
-      note: 'The key slipping to the Bananawani and the flooding VIP room are also this episode, from Crocodile’s side; Sanji’s call as Mr. Prince reaches him here.',
+      note: 'Reworded by #2381. Episode_108 and chapters 173-174, with Arabasta_Arc, which cites chapter 173 / episode 108 for the call and the crew recognising Sanji, and chapter 174 / episode 108 for the trick that sends Crocodile outside and the bridge. The hour is chapter 173; Vivi leaving the room, her fear of being trapped and Sanji’s answer are chapter 174; Episode_108 has all three. Chopper as the decoy is left out: chapter 175 explains it.',
     },
     116: {
       source: 'https://onepiece.fandom.com/wiki/Episode_116',
@@ -1875,7 +1875,7 @@ export const CHRONICLE_SOURCES = {
     },
     108: {
       source: 'https://onepiece.fandom.com/wiki/Episode_108',
-      note: 'Candidate was episode 107, no Qref matched; 107 covers Operation Utopia and Nanohana burning, with no cage or flooding content. The key slipping to the Bananawani and the VIP room flooding are both in 108. Corrected to 108.',
+      note: 'Candidate was episode 107, no Qref matched; 107 covers Operation Utopia and Nanohana burning, with no cage or flooding content. The key slipping to the Bananawani and the VIP room flooding are both in 108. Corrected to 108. Reworded by #2381 to what both media tell: the key shown to Vivi, the choice and the trapdoor are chapter 172 (pages 15-19), the swallowed key, the hour and the call chapter 173, the name Mr. Prince chapter 174. Vivi’s ropes are left out: Episode_108 has her free of them before the key falls, Chapter_172 has her crawling away from the chair she was tied to. Her reach for the key and the slip from his hand are anime-only (in chapter 172 he throws it).',
     },
     111: {
       source: 'https://onepiece.fandom.com/wiki/Episode_111',

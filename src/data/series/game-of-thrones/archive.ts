@@ -68,7 +68,24 @@ const LEADS = [
  * row is kept whatever its key, so the leads test catches a wrong one.
  */
 const LEADS_BY_SEASON: Record<string, string[]> = {
-  'season-1': LEADS,
+  // The first stage's cast row (#2075): the five featured characters, then
+  // whoever else carries a storyline, the twelve with the most stories of
+  // their own in the season, both media counted.
+  'season-1': [
+    ...LEADS,
+    // Winterfell and Robb's war: the lady of the house, her eldest son, and
+    // the boy who sees too much.
+    'catelyn-stark',
+    'robb-stark',
+    'bran-stark',
+    // King's Landing: Eddard's elder daughter, the queen, and the prince
+    // Sansa is promised to.
+    'sansa-stark',
+    'cersei-lannister',
+    'joffrey-baratheon',
+    // Essos: the exiled knight at Daenerys's side.
+    'jorah-mormont',
+  ],
   // The second stage's cast row (#1455): its filing children add each lead
   // as they file it. King's Landing and the Blackwater (#1463): the acting
   // Hand and the queen regent. The Wall and beyond (#1467): Jon Snow. Essos

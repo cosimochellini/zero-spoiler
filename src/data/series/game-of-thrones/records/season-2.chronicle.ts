@@ -1495,7 +1495,7 @@ export const season2Chronicles = {
       [13, 96],
       { it: 'Il cavaliere in blu', en: 'The knight in blue' },
       {
-        it: 'Nella mischia al torneo di re [[renly-baratheon|Renly]] un cavaliere di Tarth in armatura blu resta in sella fino alla fine. Disarmato da ser [[loras-tyrell|Loras Tyrell]], si lancia contro di lui, lo trascina a terra e lo costringe ad arrendersi con un pugnale. È Brienne, figlia di lord Selwyn, che molti chiamano la Bella, ma mai in faccia. Ultima in sella tra centosedici cavalieri, chiede un posto nella guardia arcobaleno di Renly. Renly le allaccia il mantello e lei gli giura la vita. Poi dice a [[catelyn-stark|Catelyn Stark]] che dovrebbe inginocchiarsi e chiamarlo Vostra Grazia.',
+        it: 'Nella mischia al torneo di re [[renly-baratheon|Renly]] un cavaliere di Tarth in armatura blu resta in sella fino alla fine. Disarmato da ser [[loras-tyrell|Loras Tyrell]], si lancia contro di lui, lo trascina a terra e lo costringe ad arrendersi con un pugnale. È Brienne, figlia di lord Selwyn, che molti chiamano la Bella, ma mai in faccia. Ultima in sella tra centosedici cavalieri, chiede un posto nella Guardia Arcobaleno di Renly. Renly le allaccia il mantello e lei gli giura la vita. Poi dice a [[catelyn-stark|Catelyn Stark]] che dovrebbe inginocchiarsi e chiamarlo Vostra Grazia.',
         en: 'In the melee at King [[renly-baratheon|Renly]]’s tourney a knight of Tarth in blue armor stays mounted to the end. Disarmed by Ser [[loras-tyrell|Loras Tyrell]], the knight charges into him, drags him to the ground and makes him yield with a dagger. It is Brienne, Lord Selwyn’s daughter, whom many call the Beauty, though never to her face. Last mounted of a hundred and sixteen knights, she asks for a place in Renly’s Rainbow Guard. Renly fastens the cloak on her and she pledges her life to him. Then she tells [[catelyn-stark|Catelyn Stark]] she should kneel and call him Your Grace.',
       },
     ),
@@ -2600,6 +2600,15 @@ export const season2Chronicles = {
         en: 'During the battle Jacelyn, now Lord Jacelyn as [[tyrion-lannister|Tyrion]] promised, has warned that the defenders may break once [[stannis-baratheon|Stannis]]’s host attacks again. While the wildfire burns on the Blackwater and enemy soldiers stumble ashore among the charred wharves, Tyrion sends him orders to lead another sortie against them.',
       },
     ),
+    // A change of the earlier stages (#2083).
+    inBooks(
+      [20, 148],
+      { it: 'Ucciso dai suoi uomini', en: 'Killed by his own men' },
+      {
+        it: '[[bronn|Bronn]] racconta a [[tyrion-lannister|Tyrion]], che si sta riprendendo dalle ferite, come è morto Jacelyn. Quando re [[joffrey-baratheon|Joffrey]] è tornato nella Fortezza Rossa durante la battaglia, metà delle cappe dorate ha cercato di lasciare le mura. Jacelyn ha provato a radunarle, e c’era quasi riuscito quando una freccia lo ha colpito alla gola. I suoi stessi uomini lo hanno tirato giù da cavallo e ucciso. La Guardia cittadina è ora affidata a [[addam-marbrand|ser Addam Marbrand]], un alfiere di [[tywin-lannister|lord Tywin]].',
+        en: '[[bronn|Bronn]] tells [[tyrion-lannister|Tyrion]], who is recovering from his wounds, how Jacelyn died. When King [[joffrey-baratheon|Joffrey]] went back to the Red Keep during the battle, half of the gold cloaks tried to leave the walls too. Jacelyn tried to rally them, and he had almost succeeded when an arrow struck him in the throat. His own men dragged him from his horse and killed him. The City Watch has now been given to [[addam-marbrand|Ser Addam Marbrand]], one of [[tywin-lannister|Lord Tywin]]’s bannermen.',
+      },
+    ),
   ],
   'hallyne': [
     inBooks(
@@ -2642,6 +2651,32 @@ export const season2Chronicles = {
       {
         it: 'Mentre comincia la battaglia, [[sansa-stark|Sansa]] aiuta lady Tanda e [[shae|Shae]] a portare Lollys nella Fortezza di Maegor, dove quasi tutte le nobildonne della città si riuniscono con [[cersei-lannister|Cersei]] nella sala da ballo della regina. C’è anche [[ilyn-payne|ser Ilyn Payne]], per occuparsi dei traditori e, dice la regina, per difenderle se la città cadrà.',
         en: 'As the battle begins, [[sansa-stark|Sansa]] helps Lady Tanda and [[shae|Shae]] guide Lollys into Maegor’s Holdfast, where almost every highborn woman in the city gathers with [[cersei-lannister|Cersei]] in the Queen’s Ballroom. [[ilyn-payne|Ser Ilyn Payne]] is there too, to deal with traitors and, the queen says, to defend them if the city falls.',
+      },
+    ),
+    // King’s Landing, the fourth stage (#2388).
+    inBooks(
+      [37, 210],
+      { it: 'Un marito per Lollys', en: 'A husband for Lollys' },
+      {
+        it: '[[cersei-lannister|Cersei]] ha combinato le nozze di Lollys, incinta dopo lo stupro subito nella rivolta, con [[bronn|ser Bronn]]. [[tyrion-lannister|Tyrion]] lo scopre quando, dalla sua cella nella torre, manda a chiamare Bronn, perché gli serve un campione. Dice a Bronn che Lollys è tarda di mente e aspetta il figlio di un altro. A Bronn non importa: con questo matrimonio può arrivare ad avere Stokeworth. Tyrion non può offrirgli né una moglie nobile né un castello, e Bronn non si batterà per lui.',
+        en: '[[cersei-lannister|Cersei]] has arranged for Lollys, pregnant since she was raped in the riot, to marry [[bronn|Ser Bronn]]. [[tyrion-lannister|Tyrion]] learns of it when he sends for Bronn from his tower cell, in need of a champion. He tells Bronn that Lollys is dim-witted and carrying another man’s child. Bronn does not mind: the marriage gives him a chance at Stokeworth. Tyrion can offer him neither a highborn wife nor a castle, and Bronn will not fight for him.',
+      },
+    ),
+    // A change of the earlier stages (#2083).
+    inBooks(
+      [42, 242],
+      { it: 'Un bambino di nome Tyrion', en: 'A boy named Tyrion' },
+      {
+        it: 'Lollys è ora la moglie di [[bronn|ser Bronn delle Acque Nere]], in un matrimonio combinato da [[cersei-lannister|Cersei]]. A Stokeworth dà alla luce un maschio forte e sano, concepito quando la folla l’ha violentata durante la rivolta. Bronn lo chiama Tyrion. Il Gran Maestro [[pycelle|Pycelle]] porta la notizia a Cersei, che non la prende affatto bene: suo fratello [[tyrion-lannister|Tyrion]] è ricercato per l’omicidio del padre. [[jaime-lannister|Jaime]] trova divertente quel nome, ma capisce che la sorella potrebbe cercare di far uccidere Bronn per questo.',
+        en: 'Lollys is now the wife of [[bronn|Ser Bronn of the Blackwater]], in a match that [[cersei-lannister|Cersei]] arranged. At Stokeworth she gives birth to a strong, healthy boy, conceived when the mob raped her in the riot. Bronn names him Tyrion. Grand Maester [[pycelle|Pycelle]] brings the news to Cersei, who does not like it at all: her brother [[tyrion-lannister|Tyrion]] is being hunted for the murder of their father. [[jaime-lannister|Jaime]] finds the name amusing, but realises that his sister may try to have Bronn killed for it.',
+      },
+    ),
+    inBooks(
+      [44, 262],
+      { it: 'Lady di Stokeworth', en: 'Lady of Stokeworth' },
+      {
+        it: 'La madre di Lollys, lady Tanda, si era rotta l’anca cadendo da cavallo. Ora un raffreddamento l’ha uccisa, e Lollys diventa lady di Stokeworth. Suo marito [[bronn|Bronn]] si fa chiamare lord Stokeworth. A [[cersei-lannister|Cersei]] non piace che Bronn sia signore di un castello così vicino ad Approdo del Re. Dato che il diritto di Bronn viene solo da Lollys, Cersei si chiede se far tornare la sorella maggiore di Lollys, [[falyse-stokeworth|Falyse]]. [[qyburn|Qyburn]] risponde che Falyse non è più in grado nemmeno di mangiare da sola.',
+        en: 'Lollys’s mother, Lady Tanda, had broken her hip in a fall from her horse. Now a chill has killed her, and Lollys becomes Lady of Stokeworth. Her husband, [[bronn|Bronn]], calls himself Lord Stokeworth. [[cersei-lannister|Cersei]] does not like having Bronn as lord of a castle so close to King’s Landing. Since his claim comes only from Lollys, she wonders whether to bring back Lollys’s elder sister, [[falyse-stokeworth|Falyse]]. [[qyburn|Qyburn]] answers that Falyse can no longer even feed herself.',
       },
     ),
   ],
@@ -4282,6 +4317,15 @@ export const season2Chronicles = {
       {
         it: '[[jon-snow|Jon]] e [[ygritte|Ygritte]] hanno lasciato la banda del Lord delle Ossa per quella di [[tormund|Tormund]]. Mentre i bruti di Tormund finiscono una canzone, arriva il Lord delle Ossa: deve portare Jon da [[mance-rayder|Mance]] al Pugno dei Primi Uomini. Lì, mentre Mance interroga Jon sui confratelli che tenevano il Pugno, il Lord delle Ossa e [[styr|Styr]] continuano a diffidare di Jon. Ygritte lo salva dicendo che sono amanti.',
         en: '[[jon-snow|Jon]] and [[ygritte|Ygritte]] have left the Lord of Bones’s band for [[tormund|Tormund]]’s. As Tormund’s wildlings finish a song, the Lord of Bones arrives: he is to take Jon to [[mance-rayder|Mance]] at the Fist of the First Men. There, while Mance questions Jon about the brothers who held the Fist, the Lord of Bones and [[styr|Styr]] still distrust Jon. Ygritte saves him by saying they are lovers.',
+      },
+    ),
+    // A change of the earlier stages (#2083).
+    inBooks(
+      [39, 213],
+      { it: 'Un testimone contro Jon', en: 'A witness against Jon' },
+      {
+        it: 'Il Lord delle Ossa è ora prigioniero dei Guardiani della notte a Castello Nero. [[janos-slynt|Janos Slynt]] e [[alliser-thorne|ser Alliser Thorne]] fanno portare davanti a loro [[jon-snow|Jon Snow]], lo accusano di essere un voltagabbana e chiamano il Lord delle Ossa a testimoniare che Jon ha ucciso [[qhorin-halfhand|Qhorin il Monco]]. Quando Janos lo deride, il prigioniero risponde che tutti gli uomini temono il Lord delle Ossa, e un cavaliere lo prende a calci finché non tace. Janos fa gettare Jon in una cella di ghiaccio.',
+        en: 'The Lord of Bones is now a captive of the Night’s Watch at Castle Black. [[janos-slynt|Janos Slynt]] and [[alliser-thorne|Ser Alliser Thorne]] have [[jon-snow|Jon Snow]] brought before them, accuse him of being a turncloak, and bring out the Lord of Bones to bear witness that Jon killed [[qhorin-halfhand|Qhorin Halfhand]]. When Janos mocks him, the captive answers that all men fear the Lord of Bones, and a knight kicks him until he is silent. Janos has Jon thrown into an ice cell.',
       },
     ),
     // The sixth stage, the Wall (#1973).

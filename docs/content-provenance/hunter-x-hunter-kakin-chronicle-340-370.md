@@ -35,8 +35,9 @@ its corrections are listed below.
 - A story names only characters filed by its chapter, each with a marker. People
   whose records open later (the fourteenth prince's mother, the Hunter guarding
   her, the servants and guards of chapters 358–369, Theta, Babimyna, Balsamilco)
-  are described, not named. Names the wiki gives that have no record (Nasubi,
-  Don Freecss, Muherr, Usamen) are left out too.
+  are described, not named. Don Freecss, whom the wiki names, has no record and
+  is left out too, and so were three whose records came later: Nasubi (340),
+  Usamen (343) and Muherr (346), all #1141.
 - Major beats only (owner, 2026-11-07). A returning character with only an
   appearance in the window gets no story: Gel, Kanzai, Saccho, Botobai, Pyon,
   Ginta, Cluck, Knov, Morel, Killua, Linne, Linssen. Knov, Morel and Gel are

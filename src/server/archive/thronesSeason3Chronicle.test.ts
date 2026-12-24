@@ -3917,6 +3917,28 @@ const STORIES: Row[] = [
     chapter: 159,
     title: 'Before the king again',
   },
+  // Changes of returning characters left untold (#2083).
+  {
+    id: 'jacelyn-bywater',
+    medium: 'books',
+    episode: 20,
+    chapter: 148,
+    title: 'Killed by his own men',
+  },
+  {
+    id: 'alyn',
+    medium: 'books',
+    episode: 21,
+    chapter: 178,
+    title: 'Named among the dead',
+  },
+  {
+    id: 'boros-blount',
+    medium: 'books',
+    episode: 21,
+    chapter: 156,
+    title: 'Back in the Kingsguard',
+  },
 ]
 
 /**

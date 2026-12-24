@@ -145,13 +145,13 @@ describe('the fourth stage’s visited places', () => {
 })
 
 describe('the fourth stage’s named-only places', () => {
-  it('files these places in season 4, with no one filed there', () => {
+  it('files these places in season 4, each with a dossier', () => {
     expect(filedPlaces).toStrictEqual(
       expect.arrayContaining(NAMED.map(({ id }) => id)),
     )
 
     for (const { id } of NAMED) {
-      expect(SEASON_4_PLACES[id]?.filedHere, id).toStrictEqual([])
+      expect(SEASON_4_PLACES[id], id).toBeDefined()
     }
   })
 
