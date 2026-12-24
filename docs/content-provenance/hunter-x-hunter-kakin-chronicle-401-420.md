@@ -43,9 +43,11 @@ its corrections are listed below.
   soldier signing to Balsamilco (Vict, 404), Benjamin's soldier who sees
   Tubeppa's beast (Rihan, 413), the soldier hiding the first coin (Coventoba,
   417). Names the wiki gives that have no record are left out too: Salkov (filed
-  since at 386, #1144, and linked in Tserriednich's 404 story, #2163), Theta,
-  Vantine, Babimyna, Butch, Steiner, Dogman, Orarge, Sarahell, Moswana, Ridge,
-  Rice, Heisen, Nugui, Sevanti and the king.
+  since at 386, #1144, and linked in Tserriednich's 404 story, #2163, and in his
+  418 story, #2381), Vantine, Butch, Steiner, Dogman, Orarge, Sarahell, Moswana,
+  Heisen and Sevanti. Six more were on this list and have a record too: the king
+  (`nasubi-hui-guo-rou`, 340, #1141), Nugui (349, #1141), Babimyna (371, #1143),
+  Theta (374, #1143), Ridge (383, #1143) and Rice (389, #1144).
 - Major beats only (owner, 2026-11-07). A returning character with only an
   appearance in the window gets no story: Leorio, Gel, Kanzai, Saiyu, Marayam,
   Seiko, Duazul, Satobi, Maor, Gipper, Otocin, Taler, Yokotani, Voconte, Gelato,
