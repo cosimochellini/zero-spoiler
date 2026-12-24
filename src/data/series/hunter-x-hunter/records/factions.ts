@@ -105,8 +105,8 @@ export const CHIMERA_ANT_FACTIONS: HunterEntity[] = [
     revealedAtChapter: 187,
     name: { it: 'Formichimere', en: 'Chimera Ants' },
     summary: {
-      it: 'Insetti così pericolosi da essere tenuti in quarantena. La loro regina si nutre per dare alla luce un re.',
-      en: 'Insects so dangerous that they are kept under quarantine. Their Queen is feeding so she can give birth to a King.',
+      it: 'Insetti così pericolosi da essere tenuti in quarantena. La zampa trovata su una spiaggia è di una delle loro regine, molto più grande di qualsiasi altra conosciuta.',
+      en: 'Insects so dangerous that they are kept under quarantine. The leg found on a beach belongs to one of their queens, far larger than any known before.',
     },
     visual: { art: 'chimera-ants', tint: 'vermilion' },
   },

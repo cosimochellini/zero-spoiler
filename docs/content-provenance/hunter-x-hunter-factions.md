@@ -43,9 +43,10 @@ gate of the ranks page moved.
 - **Nostrade family.** The wiki's group page gives chapter 70 as its debut, in
   the same episode. No line that says the name was found there, so 71 stays.
 - **Heil-Ly and Cha-R families.** At chapter 371 the wiki quotes the answer
-  about the Xi-Yu; that the other two are named aloud in the same scene is read
-  from the three group pages' "Chapter 371 (Mentioned)". The later certain point
-  is 377, where a report says which family runs each tier.
+  about the Xi-Yu. For the other two its notes on the same chapter list the
+  prince behind each family, and the group pages say "Chapter 371 (Mentioned)";
+  which balloon names them was not checked. The later certain point is 377,
+  where a report says which family runs each tier.
 - **Chimera Ants.** In episode 76 Kite calls a stray insect a Chimera Ant. The
   species' name is said there before the group's gate; the ranks page's gate, 77
   / 187, was kept.
