@@ -127,7 +127,7 @@ export const hunterXHunterEn = {
   'faction.notFoundTitle': 'Faction not found',
   'faction.notFoundBody':
     'There is no faction at this address. The factions page lists all of them.',
-  'faction.ranks': 'Who holds its ranks',
+  'ranks.faction': 'Who holds its ranks',
   // The arcs' index and an arc's own page (#1997), in the series' words.
   'arcs.title': 'Arcs',
   'arcs.pageTitle': 'Arcs | {series} | Zero Spoiler',

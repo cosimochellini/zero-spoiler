@@ -8,7 +8,7 @@ import { FactionIndex } from './FactionIndex'
 
 /** The factions' index (#2005) as the server sends it. */
 describe('the factions’ index', () => {
-  it('lists the open factions, none a link yet, and one block of fog', () => {
+  it('lists the open factions, each a link to its page, and one block of fog', () => {
     renderWithProviders(
       <FactionIndex
         index={{
@@ -25,7 +25,10 @@ describe('the factions’ index', () => {
     expect(screen.getAllByRole('listitem')).toHaveLength(1)
     expect(screen.getByRole('listitem')).toHaveTextContent('Faction')
     expect(screen.getByRole('listitem')).toHaveTextContent('Marines')
-    expect(screen.queryByRole('link')).not.toBeInTheDocument()
+    expect(screen.getByRole('link', { name: 'Marines' })).toHaveAttribute(
+      'href',
+      '/one-piece/en/factions/marines',
+    )
     expect(screen.getByText(/2 more entries later in the story/u)).toBeVisible()
   })
 })

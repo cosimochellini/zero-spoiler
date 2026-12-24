@@ -30,7 +30,9 @@ export function FactionBands({ bands, id }: FactionBandsProps): ReactElement {
 
   return (
     <>
-      {bands.ranks === true ? <RanksLink id={id} /> : null}
+      {bands.ranks === true ?
+        <RanksLink id={id} />
+      : null}
       <CharacterBand
         at={1}
         many={t('faction.members')}
@@ -65,7 +67,7 @@ function RanksLink({ id }: RanksLinkProps): ReactElement {
         to="/$series/$locale/ranks"
         {...stylex.props(recordStyles.backLink)}
       >
-        {onePiece?.('faction.ranks') ?? hunter?.('faction.ranks')} →
+        {onePiece?.('ranks.faction') ?? hunter?.('ranks.faction')} →
       </Link>
     </p>
   )

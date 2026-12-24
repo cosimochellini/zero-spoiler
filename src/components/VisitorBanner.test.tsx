@@ -75,6 +75,22 @@ describe('VisitorBanner', () => {
     ).toBeInTheDocument()
   })
 
+  it('says how far a faction’s members are shown (#2005)', () => {
+    renderWithProviders(
+      <VisitorBanner
+        slot={openSlot(record({ name: 'Marines', ...at(3) }))}
+        toDemo="faction"
+      />,
+      { path: '/one-piece/en/factions/marines' },
+    )
+
+    expect(
+      screen.getByText(
+        'You are seeing Marines as first seen (Episode 3). Members are shown up to episode 336 and chapter 441. The rest stays under fog.',
+      ),
+    ).toBeInTheDocument()
+  })
+
   it('says a list opens only the start of the story', () => {
     renderWithProviders(<VisitorBanner />, { path: '/one-piece/en/characters' })
 

@@ -74,6 +74,38 @@ describe('CharacterFacts', () => {
     expect(screen.getByText('Morte presunta')).toBeInTheDocument()
   })
 
+  it('links each faction to its page, under a label that counts them', async () => {
+    const troupe = { id: 'phantom-troupe', name: 'Phantom Troupe' }
+    const { unmount } = await renderUnderSeries(
+      <CharacterFacts facts={facts({ factions: [troupe] })} />,
+      {
+        path: '/hunter-x-hunter/en/characters/captain',
+        series: HUNTER_X_HUNTER_SERIES,
+      },
+    )
+
+    expect(screen.getByRole('term')).toHaveTextContent('Faction')
+    expect(
+      screen.getByRole('link', { name: 'Phantom Troupe' }),
+    ).toHaveAttribute('href', '/hunter-x-hunter/en/factions/phantom-troupe')
+
+    unmount()
+    await renderUnderSeries(
+      <CharacterFacts
+        facts={facts({
+          factions: [troupe, { id: 'zoldyck-family', name: 'Zoldyck family' }],
+        })}
+      />,
+      {
+        path: '/hunter-x-hunter/en/characters/captain',
+        series: HUNTER_X_HUNTER_SERIES,
+      },
+    )
+
+    expect(screen.getByRole('term')).toHaveTextContent('Factions')
+    expect(screen.getAllByRole('link')).toHaveLength(2)
+  })
+
   it('links each seat to its body on the ranks page', async () => {
     await renderUnderSeries(
       <CharacterFacts

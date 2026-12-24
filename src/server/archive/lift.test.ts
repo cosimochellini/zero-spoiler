@@ -4,11 +4,13 @@ import type { Entity } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { EntityKind } from '~/lib/view/records'
+import { FACTION_LOADED } from '~/test/factions'
 import { recordPageOf } from '~/test/gates'
 import { LOADED_SERIES, type LoadedSeries } from '~/test/series'
 
 import { abilityRecord } from './abilities.server'
 import { arcRecord } from './arcs.server'
+import { factionRecord } from './factions.server'
 import { fruitRecord } from './fruitPage.server'
 import { handleOf } from './handle.server'
 import { characterRecord } from './pages.server'
@@ -27,13 +29,12 @@ import {
  * a handle of another kind lifts nothing.
  */
 
-/** The lift each kind's own page asks for: a faction has no page yet (#2005). */
-const PAGE_LIFT: Record<Exclude<EntityKind, 'faction'>, string> & {
-  faction?: never
-} = {
+/** The lift each kind's own page asks for. */
+const PAGE_LIFT: Record<EntityKind, string> = {
   ability: 'liftAbility',
   arc: 'liftArc',
   character: 'liftDossier',
+  faction: 'liftFaction',
   fruit: 'liftFruit',
   place: 'liftPort',
   ship: 'liftShip',
@@ -50,7 +51,7 @@ const DESCRIBE: Record<
   ability: abilityRecord,
   arc: arcRecord,
   character: characterRecord,
-  faction: () => undefined,
+  faction: factionRecord,
   fruit: fruitRecord,
   place: placeRecord,
   ship: shipRecord,
@@ -70,10 +71,10 @@ function openedFor(entity: Entity, r: Reader): unknown {
 }
 
 /** A payload of the list, or the test is wrong. */
-function payloadNamed(payloads: Payload[], name: string | undefined): Payload {
+function payloadNamed(payloads: Payload[], name: string): Payload {
   const found = payloads.find((payload) => payload.name === name)
   if (found === undefined) {
-    throw new Error(`No ${String(name)} to ask`)
+    throw new Error(`No ${name} to ask`)
   }
   return found
 }
@@ -110,7 +111,11 @@ function ceilingOf({ archive }: LoadedSeries): NonNullable<Bookmark> {
   return { mode: 'chapter', chapter: archive.series.chapterCeiling }
 }
 
-describe.each(LOADED_SERIES)('lifting a record in $slug', (series) => {
+// No series files a faction yet, so the fixture's archive stands in (#2005).
+describe.each([
+  ...LOADED_SERIES.map((series) => ({ name: series.slug, series })),
+  { name: 'the factions’ fixture', series: FACTION_LOADED },
+])('lifting a record in $name', ({ series }) => {
   const { archive } = series
   const payloads = payloadsFor(archive)
 

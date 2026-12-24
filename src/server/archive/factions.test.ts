@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest'
 import type { Entity, SeriesArchive } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
+import { HUNTER_X_HUNTER_SERIES } from '~/lib/progress/series'
 import type { Source } from '~/lib/progress/spoiler'
 import type { CoveredRecord } from '~/lib/view/records'
 import {
@@ -15,15 +16,21 @@ import {
 import { leaksOf } from '~/test/fog'
 import { drawnFor, heldTo } from '~/test/visitor'
 
-import { factionIndex, factionMembers } from './factions.server'
+import {
+  factionBands,
+  factionIndex,
+  factionMembers,
+  factionPage,
+} from './factions.server'
 import { entityForHandle, handleOf } from './handle.server'
+import { characterPage, drawingsFor } from './pages.server'
 import { type Payload, payloadsFor } from './payloads.server'
 import { peekRecord } from './peek.server'
 import { pageReader, type Reader, readerFor } from './reader.server'
 
 /**
- * The factions' index and a faction's members (#2005), against pins, on the
- * fixture (`~/test/factions`): no series files a faction yet.
+ * The factions' index, a faction's page and members and a character's links to
+ * their factions (#2005), against pins, on the fixture (`~/test/factions`): no series files a faction yet.
  */
 
 const UNITS: Source[] = ['episode', 'chapter']
@@ -280,11 +287,280 @@ describe('the factions’ index', () => {
   })
 })
 
+/** The fixture with a demo that ends at this episode, and the chapter of it. */
+function withDemo(episode: number): SeriesArchive {
+  return {
+    ...ARCHIVE,
+    series: {
+      ...ARCHIVE.series,
+      demoLastEpisode: episode,
+      demoLastChapter: chapterOf(episode),
+    },
+  }
+}
+
+/** The reader a page of this faction, or its bands, is drawn for. */
+const visitorTo = (archive: SeriesArchive, id?: string): Reader =>
+  pageReader(archive, null, { locale: 'en', ...(id !== undefined && { id }) })
+
+describe('a faction’s page', () => {
+  it.each(UNITS)('opens at the faction’s own gate (%s)', (unit) => {
+    expect(factionPage(FAMILY.id, readerAt(unit, 40))).toStrictEqual({
+      detail: {
+        slot: {
+          open: true,
+          record: {
+            id: FAMILY.id,
+            kind: 'faction',
+            name: 'Zoldyck family',
+            revealedAtChapter: 80,
+            revealedAtEpisode: 40,
+            summary: 'Filed for the tests.',
+            visual: { strokes: ARCHIVE.drawings[FAMILY.id], tint: 'green' },
+          },
+        },
+      },
+      head: {
+        description: 'Filed for the tests.',
+        title: 'Zoldyck family | Factions | Hunter x Hunter | Zero Spoiler',
+      },
+    })
+  })
+
+  it('says under fog only where it opens, and sends no bands', () => {
+    const r = readerAt('episode', 39)
+
+    expect(factionPage(FAMILY.id, r)).toStrictEqual({
+      detail: {
+        slot: {
+          covered: {
+            handle: handleOf(FAMILY.id, r.archive),
+            kind: 'faction',
+            revealedAtChapter: 80,
+            revealedAtEpisode: 40,
+          },
+          open: false,
+        },
+      },
+      head: {
+        description:
+          'A Hunter x Hunter faction first named in episode 40. Set your bookmark to read this page.',
+        title: 'A faction under fog | Hunter x Hunter | Zero Spoiler',
+      },
+    })
+    expect(factionBands(FAMILY.id, r)).toBeUndefined()
+  })
+
+  it.each(['captain', 'test-arc', 'no-such-record'])('is none for %s', (id) => {
+    const r = readerAt('episode', 60)
+
+    expect(factionPage(id, r)).toBeUndefined()
+    expect(factionBands(id, r)).toBeUndefined()
+  })
+
+  it('stands, with no bookmark, at the first appearance, its bands at the demo’s end', () => {
+    // The demo ends at episode 26 and chapter 43: 'joiner' is in from 20, and
+    // no reader of the chapter has seen 'leaver' leave (chapter 50).
+    const page = factionPage(TROUPE.id, visitorTo(ARCHIVE, TROUPE.id))
+    const bands = factionBands(TROUPE.id, visitorTo(ARCHIVE))
+
+    expect(page?.detail.slot.open).toBe(true)
+    expect(bands).toMatchObject({ demo: true, former: [], ranks: true })
+    expect(bands?.current.map(({ id }) => id)).toStrictEqual([
+      'joiner',
+      'leaver',
+      'captain',
+      'deputy',
+      'fallen',
+      'returned',
+      'lost',
+    ])
+  })
+
+  it('stands, past the demo, at the first appearance, bands and all', () => {
+    const archive = withDemo(9)
+    const r = visitorTo(archive, TROUPE.id)
+    const bands = factionBands(TROUPE.id, r)
+
+    expect(factionPage(TROUPE.id, r)?.detail.slot.open).toBe(true)
+    expect(bands?.current.map(({ id }) => id)).toStrictEqual([
+      'leaver',
+      'captain',
+      'deputy',
+    ])
+    expect(bands).not.toHaveProperty('demo')
+    // The ranks page stands at the demo's end, where the body is not open.
+    expect(bands).not.toHaveProperty('ranks')
+  })
+
+  it('has no member, no fog and no way to the ranks for a faction with none', () => {
+    expect(factionBands(FAMILY.id, readerAt('episode', 60))).toStrictEqual({
+      covered: [],
+      current: [],
+      former: [],
+    })
+  })
+
+  it.each(UNITS)(
+    'links the ranks page once it lists the faction (%s)',
+    (unit) => {
+      const body = ARCHIVE.features.power?.bodies[0]
+      const told = body?.seats[0]?.told
+      if (body === undefined || told === undefined) {
+        throw new Error('The fixture files no body')
+      }
+      // The one seat's holder, told at 10, is met at 33.
+      const archive: SeriesArchive = {
+        ...ARCHIVE,
+        features: {
+          ...ARCHIVE.features,
+          power: {
+            bodies: [
+              {
+                ...body,
+                seats: [
+                  {
+                    told,
+                    title: { en: 'Test Head', it: 'Capo di prova' },
+                    holders: [{ chapter: 20, episode: 10, value: 'heir' }],
+                  },
+                ],
+              },
+            ],
+          },
+        },
+      }
+      const ranksAt = (point: number): boolean | undefined =>
+        factionBands(
+          TROUPE.id,
+          readerFor(archive, readerAt(unit, point).bookmark, 'en'),
+        )?.ranks
+
+      expect(ranksAt(32)).toBeUndefined()
+      expect(ranksAt(33)).toBe(true)
+      // The body ends at 60: its section stays on the ranks page.
+      expect(ranksAt(60)).toBe(true)
+    },
+  )
+
+  it('leaves the drawings past the first few to a call that answers them', () => {
+    const r = readerAt('episode', 45)
+    const bands = factionBands(TROUPE.id, r)
+    const left = (list: { visual: { deferred?: true } }[] = []): boolean[] =>
+      list.map(({ visual }) => visual.deferred === true)
+
+    expect(left(bands?.current)).toStrictEqual([
+      ...Array.from({ length: 8 }, () => false),
+      true,
+    ])
+    expect(left(bands?.former)).toStrictEqual([false, false, false, true])
+    for (const { id } of [
+      ...(bands?.current ?? []),
+      ...(bands?.former ?? []),
+    ]) {
+      expect(drawingsFor([id], r)[id], id).toBe(ARCHIVE.drawings[id])
+    }
+  })
+
+  it('carries every drawing with no bookmark', () => {
+    const bands = factionBands(TROUPE.id, visitorTo(withDemo(45)))
+    const shown = [...(bands?.current ?? []), ...(bands?.former ?? [])]
+
+    expect(bands?.current).toHaveLength(9)
+    expect(bands?.former).toHaveLength(4)
+    for (const { id, visual } of shown) {
+      expect(visual, id).toStrictEqual({
+        strokes: ARCHIVE.drawings[id],
+        tint: 'green',
+      })
+    }
+  })
+})
+
+/** A character's factions and seats, as their page's facts say them. */
+function factsAt(
+  id: string,
+  episode: number,
+  archive: SeriesArchive = ARCHIVE,
+): unknown {
+  const facts = characterPage(
+    id,
+    readerFor(archive, { mode: 'episode', episode }, 'en'),
+  )?.detail.facts
+  return { factions: facts?.factions, seats: facts?.seats }
+}
+
+const TROUPE_LINK = { id: 'phantom-troupe', name: 'Phantom Troupe' }
+const HEAD = { id: 'phantom-troupe', title: 'Test Head' }
+
+/** The fixture with 'heir' tagged with both factions from 33 on. */
+const DOUBLE: SeriesArchive = {
+  ...ARCHIVE,
+  dossierOf: (entity) => {
+    const dossier = ARCHIVE.dossierOf(entity)
+    return entity.id !== 'heir' || dossier === undefined ?
+        dossier
+      : {
+          ...dossier,
+          affiliation: [
+            {
+              chapter: 66,
+              episode: 33,
+              factions: ['phantom-troupe', 'zoldyck-family'],
+              value: { en: 'A line.', it: 'Una riga.' },
+            },
+          ],
+        }
+  },
+}
+
+describe('a character’s links to their factions', () => {
+  it.each([
+    { id: 'joiner', at: 19, factions: undefined },
+    { id: 'joiner', at: 20, factions: [TROUPE_LINK] },
+    { id: 'leaver', at: 24, factions: [TROUPE_LINK] },
+    { id: 'leaver', at: 25, factions: undefined },
+    { id: 'fallen', at: 27, factions: [TROUPE_LINK] },
+    { id: 'fallen', at: 28, factions: undefined },
+  ])('are the ones $id is in at episode $at', ({ id, at, factions }) => {
+    expect(factsAt(id, at)).toStrictEqual({ factions, seats: undefined })
+  })
+
+  it('leave a seat to name its body only beside more factions than one', () => {
+    // By seat alone: the faction's row says the name, the seat its title.
+    expect(factsAt('captain', 10)).toStrictEqual({
+      factions: [TROUPE_LINK],
+      seats: [HEAD],
+    })
+    // The Zoldyck family opens at 40.
+    expect(factsAt('heir', 39, DOUBLE)).toStrictEqual({
+      factions: [TROUPE_LINK],
+      seats: [HEAD],
+    })
+    expect(factsAt('heir', 40, DOUBLE)).toStrictEqual({
+      factions: [TROUPE_LINK, { id: 'zoldyck-family', name: 'Zoldyck family' }],
+      seats: [{ ...HEAD, body: 'Phantom Troupe' }],
+    })
+  })
+
+  it('are none in a series that has not opened the pages', () => {
+    const shut = { ...ARCHIVE, series: HUNTER_X_HUNTER_SERIES }
+
+    expect(factsAt('captain', 10, shut)).toStrictEqual({
+      factions: undefined,
+      seats: [{ ...HEAD, body: 'Phantom Troupe' }],
+    })
+  })
+})
+
 /** The payloads that name a faction, a member or a seat of the fixture. */
 const SWEPT = new Set([
+  'liftFaction',
   'liftRecord',
   'loadCharacter',
   'loadDrawings',
+  'loadFaction',
+  'loadFactionBands',
   'loadFactions',
   'loadPower',
 ])
@@ -305,7 +581,7 @@ function leaksAt(
   const sent = payload.run(bookmark, locale, key)
   // A peek is the reader lifting the fog on one record.
   const lifted =
-    payload.name === 'liftRecord' ?
+    payload.name.startsWith('lift') ?
       entityForHandle(key, archive)?.id
     : undefined
   const options = {
