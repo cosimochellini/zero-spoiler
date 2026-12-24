@@ -46,8 +46,6 @@ const SOURCES: Record<string, Unit> = { book: 'chapter', show: 'episode' }
 // the order filed, with the pair each opens at, and the one medium that tells
 // it when only one does. Typed here and not read from the data. A place that
 // is not here lists nobody.
-// Wolkan and Harald Karstark, both met at Winterfell, are missing on purpose:
-// its page is the heaviest place and takes no new tile until #2385.
 const MET: Record<string, string> = {
   'haunted-forest': `
     opens 1/1
@@ -86,6 +84,8 @@ const MET: Record<string, string> = {
     tommen-baratheon 1/6
     robert-baratheon 1/5
     sandor-clegane 4/5
+    wolkan 51/344 show
+    harald-karstark 53/344 show
   `,
   'pentos': `
     opens 1/4
