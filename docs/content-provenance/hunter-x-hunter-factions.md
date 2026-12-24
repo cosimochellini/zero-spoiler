@@ -339,8 +339,10 @@ A text that names a faction without being tagged is listed in `NAMED_ONLY` of
   together; before, he stayed an ant for good.
 - Ging's step at episode 37 now pins its chapter, 66.
 - Melody and Basho at 350, and Eliza from 56 / 112, name the Nostrade family.
-  The synopses of episode 56 and chapter 112 show Eliza at Neon's side; that she
-  is of the family comes from its page, for either medium.
+  The synopsis of episode 56 has Eliza out shopping with Neon; that of chapter
+  112 only gives her name, so for the manga her place at Neon's side comes from
+  her own page. That she is of the family comes from the family's page, for
+  both.
 
 ## Drawings
 
