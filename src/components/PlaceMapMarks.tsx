@@ -10,7 +10,6 @@ import {
 } from '~/components/chartGeometry'
 import { tintOf } from '~/components/drawing'
 import type { MapWorld } from '~/components/mapWorld'
-import type { MapNames } from '~/components/placeMapFit'
 import { OverDots, UnderDots } from '~/components/PlaceMapNames'
 import { styles as chart } from '~/components/SeaChart.styles'
 import { StopNames } from '~/components/SeaChartLabels'
@@ -31,24 +30,13 @@ import type { PlaceChartView } from '~/lib/view/places'
 
 export interface MarksProps {
   crop: Rect
-  /** Where the fog tail starts; on a world with no route, the place itself. */
-  from: Point
   map: PlaceChartView
-  /** The names chosen, on a world with no route. */
-  names: MapNames | null
   tail: Point[]
   world: MapWorld
 }
 
 /** The dots over the drawing, and the names round them. */
-export function Marks({
-  crop,
-  from,
-  map,
-  names,
-  tail,
-  world,
-}: MarksProps): ReactElement {
+export function Marks({ crop, map, tail, world }: MarksProps): ReactElement {
   const { box } = world
   const stops = (
     <Stops
@@ -57,7 +45,8 @@ export function Marks({
       world={world}
     />
   )
-  if (names === null) {
+  // The names the server chose; without them every stop is named.
+  if (map.names === undefined) {
     return (
       <>
         <Names
@@ -74,14 +63,15 @@ export function Marks({
     <>
       <UnderDots
         box={box}
-        names={names}
-        to={from}
+        map={map}
+        names={map.names}
       />
       {stops}
       <OverDots
         box={box}
         crop={crop}
-        names={names}
+        map={map}
+        names={map.names}
       />
     </>
   )

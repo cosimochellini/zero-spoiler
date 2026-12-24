@@ -3,13 +3,8 @@ import { type ReactElement, useId } from 'react'
 
 import { keyOf, type Point } from '~/components/chartGeometry'
 import { drawnRegionsOf, type MapWorld } from '~/components/mapWorld'
-import {
-  fitNames,
-  type FitNamesOptions,
-  type MapNames,
-} from '~/components/placeMapFit'
 import { Marks } from '~/components/PlaceMapMarks'
-import { stretchOf } from '~/components/placeMapStretch'
+import { percent, stretchOf } from '~/components/placeMapStretch'
 import { styles as chart } from '~/components/SeaChart.styles'
 import {
   type IsleMark,
@@ -22,13 +17,6 @@ import { useMapWorld } from '~/components/useMapWorld'
 import type { MapRegionView } from '~/lib/view/map'
 import type { PlaceChartView } from '~/lib/view/places'
 import { color, radius, rule } from '~/styles/tokens.stylex'
-
-const PERCENT = 100
-
-/** A share of a length, as a CSS percentage. */
-function percent(value: number, of: number): string {
-  return `${String((value / of) * PERCENT)}%`
-}
 
 export interface PlaceMapProps {
   label: string
@@ -50,7 +38,7 @@ export interface PlaceMapProps {
  *
  * On a world with a route every reached stop in the stretch is named as on
  * the places page, this one in gold; on a world with none this one is, and
- * the others where they fit beside their dot (`fitNames`, #2402). Past the
+ * the others where they fit beside their dot (`map.names`, #2402). Past the
  * reader's last stop the route goes on dashed into fog, its dots spaced
  * evenly as on the places page, so the stop after the reader's is an
  * anonymous dot with no name. The drawing is one image with
@@ -66,7 +54,6 @@ export function PlaceMap({ label, map }: PlaceMapProps): ReactElement {
     { sent: map.regions },
   )
   const { crop, from, tail } = stretchOf(map, { regions, world })
-  const names = namesFor(map, { crop, regions, world })
 
   return (
     <div
@@ -75,7 +62,7 @@ export function PlaceMap({ label, map }: PlaceMapProps): ReactElement {
       {...stylex.props(
         styles.frame,
         styles.ratio(crop.width / crop.height),
-        names !== null && styles.measured,
+        map.names !== undefined && styles.measured,
       )}
     >
       <div
@@ -98,35 +85,13 @@ export function PlaceMap({ label, map }: PlaceMapProps): ReactElement {
         />
         <Marks
           crop={crop}
-          from={from}
           map={map}
-          names={names}
           tail={tail}
           world={world}
         />
       </div>
     </div>
   )
-}
-
-/** What the names are chosen for: the stretch, its regions, and the world. */
-interface NamesForOptions extends Pick<FitNamesOptions, 'crop' | 'regions'> {
-  world: MapWorld
-}
-
-/**
- * The names a world with no route writes, those that fit; `null` for one
- * with a route, which names every stop.
- */
-function namesFor(
-  map: PlaceChartView,
-  { crop, regions, world }: NamesForOptions,
-): MapNames | null {
-  const own = map.route[map.here]
-
-  return own === undefined || world.route !== undefined ?
-      null
-    : fitNames(map, { crop, own, regions })
 }
 
 interface DrawingProps {

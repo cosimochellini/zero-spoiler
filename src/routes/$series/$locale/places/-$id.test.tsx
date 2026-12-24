@@ -420,6 +420,11 @@ const ESSOS: MapRegionView = {
 const thronesMap: PlaceChartView = {
   fogged: 3,
   here: 0,
+  names: {
+    own: { edge: 'top', lines: ['Winterfell'], width: 70, x: 48, y: 0 },
+    places: [],
+    regions: [{ at: { x: 250, y: 190 }, id: 'the-north' }],
+  },
   regions: [
     { ...NORTH, name: 'The North' },
     { ...ESSOS, name: 'Essos' },
@@ -511,7 +516,26 @@ describe('a Game of Thrones place on the map', () => {
       <MapBand
         detail={detailOf({
           ...winterfell,
-          chart: { ...thronesMap, route: [...thronesMap.route, motte] },
+          chart: {
+            ...thronesMap,
+            names: {
+              own: {
+                at: { x: 300, y: 300 },
+                edge: 'top',
+                lines: ['Winter', 'fell'],
+                width: 70,
+                x: 0,
+                y: 0,
+              },
+              places: [
+                { id: 'deepwood-motte', x: 60, y: 0 },
+                // Not on the map sent: nothing to write.
+                { id: 'the-wall', x: 60, y: 0 },
+              ],
+              regions: [],
+            },
+            route: [...thronesMap.route, motte],
+          },
         })}
       />,
       {
@@ -523,6 +547,24 @@ describe('a Game of Thrones place on the map', () => {
 
     expect([...names].map((name) => name.textContent)).toStrictEqual([
       'Deepwood Motte',
+      'Winter\nfell',
+    ])
+  })
+
+  // A page from a server older than the names it sends (a deploy between).
+  it('names every stop where the server chose no names', async () => {
+    const { here, regions = [], route } = thronesMap
+    const older = { fogged: 3, here, regions, route }
+    const { container } = await renderUnderSeries(
+      <MapBand detail={detailOf({ ...winterfell, chart: older })} />,
+      {
+        path: '/game-of-thrones/en/places/winterfell',
+        series: GAME_OF_THRONES_SERIES,
+      },
+    )
+    const written = container.querySelectorAll('[data-chart-name]')
+
+    expect([...written].map((name) => name.textContent)).toStrictEqual([
       'Winterfell',
     ])
   })

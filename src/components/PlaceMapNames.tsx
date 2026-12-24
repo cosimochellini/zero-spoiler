@@ -2,36 +2,42 @@ import * as stylex from '@stylexjs/stylex'
 import type { ReactElement } from 'react'
 
 import { type Box, placeOf, type Point } from '~/components/chartGeometry'
-import type { Mark } from '~/components/placeMapBoxes'
-import type { MapNames } from '~/components/placeMapFit'
+import { percent } from '~/components/placeMapStretch'
 import { styles as chart } from '~/components/SeaChart.styles'
 import type { MapRect } from '~/lib/view/map'
-import { color } from '~/styles/tokens.stylex'
+import type {
+  PlaceChartView,
+  PlaceNamesView,
+  PlaceNameView,
+  RouteStopView,
+} from '~/lib/view/places'
+import { color, text } from '~/styles/tokens.stylex'
 
 /**
- * The names on a routeless map's stretch, as `fitNames` places them (#2402).
- * The regions' lie under the dots and the places' over them, so each is a
- * layer of its own.
+ * The names on a routeless map's stretch, where the server placed them
+ * (`placeNames.server`, #2402). The regions' lie under the dots and the
+ * places' over them, so each is a layer of its own.
  */
 
 /** Pixels in a rem: the names are placed at a 16 px root. */
 const REM = 16
-const PERCENT = 100
+/** A place's name's size, in pixels at that root (`text.xs`). */
+const LETTERS = 12
+/** The room its padding needs when only the letters shrink. */
+const PAD = 4
+/** The map's whole width, in `cqi`. */
+const WHOLE = 100
 
 /** A length in rem, so a name's room grows with its text. */
 function rem(pixels: number): string {
   return `${String(pixels / REM)}rem`
 }
 
-/** A share of a length, as a CSS percentage. */
-function percent(value: number, of: number): string {
-  return `${String((value / of) * PERCENT)}%`
-}
-
 export interface InWorldProps {
   /** The world's box, which the layers span. */
   box: Box
-  names: MapNames
+  map: PlaceChartView
+  names: PlaceNamesView
 }
 
 /** A box centred on its point, then moved off it. */
@@ -39,54 +45,56 @@ function offBy(x: number, y: number): string {
   return `translate(calc(-50% + ${rem(x)}), calc(-50% + ${rem(y)}))`
 }
 
+/** A box centred on its point. */
+const CENTRED: Point = { x: 0, y: 0 }
+
 /** Where a name's box stands on the world. */
-function placed({ at, x, y }: Mark, box: Box): ReturnType<typeof chart.placed> {
+function placed(
+  at: Point,
+  box: Box,
+  off: Point,
+): ReturnType<typeof chart.placed> {
   const { left, top } = placeOf(at, 'across', box)
 
-  return chart.placed(left, top, offBy(x, y))
+  return chart.placed(left, top, offBy(off.x, off.y))
 }
 
-export interface UnderDotsProps extends InWorldProps {
-  /** The page's own point, which the line runs to. */
-  to: Point
-}
+/** The regions' names, over the line from the page's own name to its dot. */
+export function UnderDots({ box, map, names }: InWorldProps): ReactElement {
+  const words = new Map(map.regions?.map(({ id, name }) => [id, name]))
+  const from = map.route[map.here]?.at
+  const to = names.own.at
 
-/** The regions' names, and the line from the page's own name to its dot. */
-export function UnderDots({
-  box,
-  names: { own, regions },
-  to,
-}: UnderDotsProps): ReactElement {
   return (
     <div
       aria-hidden="true"
       {...stylex.props(chart.layer)}
     >
-      {regions.map((name) => (
-        <span
-          key={name.id}
-          {...stylex.props(
-            chart.pin,
-            chart.regionName,
-            placed(name.mark, box),
-            name.wide ? styles.wide : styles.narrow,
-          )}
-        >
-          {name.lines}
-        </span>
-      ))}
-      {own.led ?
+      {from === undefined || to === undefined ? null : (
         <svg
           viewBox={`0 0 ${String(box.width)} ${String(box.height)}`}
           {...stylex.props(styles.leader, styles.narrow)}
         >
           <path
-            d={`M${String(to.x)} ${String(to.y)}L${String(own.mark.at.x)} ${String(own.mark.at.y)}`}
+            d={`M${String(from.x)} ${String(from.y)}L${String(to.x)} ${String(to.y)}`}
             vectorEffect="non-scaling-stroke"
             {...stylex.props(chart.nameLeader)}
           />
         </svg>
-      : null}
+      )}
+      {names.regions.map(({ at, id, wide }) => (
+        <span
+          key={id}
+          {...stylex.props(
+            chart.pin,
+            chart.regionName,
+            placed(at, box, CENTRED),
+            wide ? styles.wide : styles.narrow,
+          )}
+        >
+          {words.get(id)}
+        </span>
+      ))}
     </div>
   )
 }
@@ -100,51 +108,84 @@ export interface OverDotsProps extends InWorldProps {
 export function OverDots({
   box,
   crop,
-  names: { own, places },
+  map,
+  names,
 }: OverDotsProps): ReactElement {
-  const { at, x, y } = own.mark
-  const { left, top } = placeOf(at, 'across', box)
-  const low = own.edge === 'bottom'
-  const under = box.height - crop.y - crop.height
-  const past = percent(box.width - crop.x - crop.width, box.width)
+  const stops = new Map(map.route.map((stop) => [stop.id, stop]))
+  const named: { name: PlaceNameView; stop: RouteStopView }[] = []
+  for (const name of names.places) {
+    const stop = stops.get(name.id)
+    if (stop !== undefined) {
+      named.push({ name, stop })
+    }
+  }
 
   return (
     <div
       aria-hidden="true"
       {...stylex.props(chart.layer)}
     >
-      {places.map(({ id, lines, mark, wide }) => (
+      {named.map(({ name: { id, wide, x, y }, stop }) => (
         <span
           key={id}
           data-chart-name={id}
           {...stylex.props(
             chart.stopName,
-            placed(mark, box),
+            placed(stop.at, box, { x, y }),
             styles.line,
             wide ? styles.wide : styles.narrow,
           )}
         >
-          {lines}
+          {stop.name}
         </span>
       ))}
-      <span
-        data-chart-name={own.id}
-        {...stylex.props(
-          chart.stopName,
-          chart.stopNameHere,
-          own.led && styles.led,
-          styles.across(left, percent(crop.x, box.width), past),
-          styles.down(
-            top,
-            low ? 'auto' : percent(crop.y, box.height),
-            low ? percent(under, box.height) : 'auto',
-          ),
-          styles.off(offBy(x, y)),
-        )}
-      >
-        {own.lines.join('\n')}
-      </span>
+      <OwnName
+        box={box}
+        crop={crop}
+        map={map}
+        names={names}
+      />
     </div>
+  )
+}
+
+/** The page's own name. */
+function OwnName({
+  box,
+  crop,
+  map,
+  names: { own },
+}: OverDotsProps): null | ReactElement {
+  const stop = map.route[map.here]
+  if (stop === undefined) {
+    return null
+  }
+  const { edge, lines, width, x, y } = own
+  const { left, top } = placeOf(own.at ?? stop.at, 'across', box)
+  const under = box.height - crop.y - crop.height
+  const past = percent(box.width - crop.x - crop.width, box.width)
+
+  return (
+    <span
+      data-chart-name={stop.id}
+      {...stylex.props(
+        chart.stopName,
+        chart.stopNameHere,
+        own.at !== undefined && styles.led,
+        styles.across(left, percent(crop.x, box.width), past),
+        styles.down(
+          top,
+          edge === 'bottom' ? 'auto' : percent(crop.y, box.height),
+          edge === 'bottom' ? percent(under, box.height) : 'auto',
+        ),
+        styles.off(
+          offBy(x, y),
+          `${String((LETTERS * WHOLE) / (width + PAD))}cqi`,
+        ),
+      )}
+    >
+      {lines.join('\n')}
+    </span>
   )
 }
 
@@ -172,8 +213,14 @@ const styles = stylex.create({
     bottom: { [FROM_NARROW]: 'auto', default: bottom },
     top: { [FROM_NARROW]: beside, default: top },
   }),
-  off: (transform: string) => ({
+  // There on one line, its letters smaller where the map is too narrow for
+  // them: a second line would reach its own dot.
+  off: (transform: string, letters: string) => ({
+    fontSize: {
+      [FROM_NARROW]: text.xs,
+      default: `min(${text.xs}, ${letters})`,
+    },
     transform: { [FROM_NARROW]: transform, default: 'none' },
-    whiteSpace: { [FROM_NARROW]: 'pre', default: 'normal' },
+    whiteSpace: { [FROM_NARROW]: 'pre', default: 'nowrap' },
   }),
 })
