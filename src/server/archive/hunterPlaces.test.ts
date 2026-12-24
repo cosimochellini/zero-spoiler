@@ -195,14 +195,52 @@ const MET: Record<string, string> = {
     ginta kanzai pyon gel saiyu mizaistom-nana saccho-kobayakawa pariston-hill
   `,
   'black-whale': `
-    bill sayird vincent yushohi rihan musse furykov maor shikaku yuri tuffdy
-    ladiolus longhi satobi hinrigh morena padaille terebellum yokotani
-    zakuro-custard lynch-fullbokko
+    bill sayird kurton woody vincent balsamilco vict saquelle yushohi
+    coventoba rihan orau tokarine sevanti-hui-guo-rou shimanu vergei mushaho
+    shedule yuhirai giuliano ridge sumidori scairt musse furykov maor
+    tenftory babimyna shikaku kanjidol slakka hashito sakata loberry yuri
+    tuffdy nagmum barrigen belerainte illardia ladiolus longhi satobi
+    cleapatro kaiser wolfe umanma nukuocon keeney madwig himonce sun-bin
+    brocco-li onior luini hinrigh morena ken-i-wang cashew tevelares
+    quorolle padaille daemon gelato perigord bille voconte matvere connelly
+    terebellum chiffon-toto montblanc-toto sodom yokotani ittoku tsudonke
+    mizuri tajao famule bharate rice javietti fukataki taler cavic kako
+    zakuro-custard lynch-fullbokko maizan tassi borksen otocin gipper
+    momolly anzel hyuga worio-bay
   `,
   'all-faiths-church': `
     chrollo pakunoda lisores sarasa sheila renko
   `,
 }
+
+// The chapter each of the 97 first met aboard the Black Whale opens at, all
+// told by the manga alone. Typed here and not read from the data. A verifier
+// checked on #2383 that each is first met aboard.
+const ABOARD = `
+  bill@360 sayird@360 kurton@361 woody@359 vincent@363 balsamilco@363
+  vict@404 saquelle@413 yushohi@381 coventoba@374 rihan@374 orau@372
+  tokarine@359 sevanti-hui-guo-rou@360 shimanu@412 vergei@361 mushaho@370
+  shedule@370 yuhirai@370 giuliano@372 ridge@383 sumidori@386 scairt@389
+  musse@366 furykov@370 maor@370 tenftory@370 babimyna@371 shikaku@382
+  kanjidol@386 slakka@366 hashito@366 sakata@366 loberry@370 yuri@370
+  tuffdy@372 nagmum@372 barrigen@370 belerainte@370 illardia@370
+  ladiolus@370 longhi@370 satobi@370 cleapatro@371 kaiser@400 wolfe@376
+  umanma@389 nukuocon@389 keeney@381 madwig@400 himonce@400 sun-bin@377
+  brocco-li@378 onior@378 luini@378 hinrigh@378 morena@378 ken-i-wang@379
+  cashew@379 tevelares@391 quorolle@391 padaille@391 daemon@393 gelato@393
+  perigord@393 bille@393 voconte@393 matvere@393 connelly@393 terebellum@394
+  chiffon-toto@394 montblanc-toto@394 sodom@394 yokotani@394 ittoku@379
+  tsudonke@380 mizuri@380 tajao@384 famule@389 bharate@389 rice@389
+  javietti@389 fukataki@389 taler@389 cavic@389 kako@411 zakuro-custard@390
+  lynch-fullbokko@390 maizan@393 tassi@394 borksen@394 otocin@394 gipper@394
+  momolly@394 anzel@400 hyuga@400 worio-bay@403
+`
+  .trim()
+  .split(/\s+/u)
+  .map((pin) => {
+    const [id = '', chapter] = pin.split('@', 2)
+    return { chapter: Number(chapter), id }
+  })
 
 describe('the characters met at the Hunter x Hunter places', () => {
   it.each(Object.entries(MET))('lists exactly these on %s', (place, ids) => {
@@ -210,6 +248,20 @@ describe('the characters met at the Hunter x Hunter places', () => {
 
     expect(dossier?.filedHere).toStrictEqual(ids.trim().split(/\s+/u))
   })
+
+  it('pins the chapter of everyone aboard the Black Whale', () => {
+    expect(ABOARD.map(({ id }) => id)).toStrictEqual(
+      MET['black-whale']?.trim().split(/\s+/u),
+    )
+  })
+
+  it.each(ABOARD)(
+    'opens $id aboard the Black Whale at chapter $chapter',
+    ({ chapter, id }) => {
+      expect(metAt('black-whale', 'chapter', chapter - 1)).not.toContain(id)
+      expect(metAt('black-whale', 'chapter', chapter)).toContain(id)
+    },
+  )
 
   it.each([
     // First seen in the tunnel, named at the final exam.
@@ -225,8 +277,6 @@ describe('the characters met at the Hunter x Hunter places', () => {
     { place: 'chimera-ant-nest', id: 'colt', unit: 'episode', at: 92 },
     { place: 'ngl', id: 'morel-mackernasey', unit: 'chapter', at: 199 },
     { place: 'ngl', id: 'morel-mackernasey', unit: 'episode', at: 86 },
-    { place: 'black-whale', id: 'hinrigh', unit: 'chapter', at: 378 },
-    { place: 'black-whale', id: 'morena', unit: 'chapter', at: 378 },
   ] as const)('opens $id on $place at $unit $at', ({ place, id, unit, at }) => {
     expect(metAt(place, unit, at - 1)).not.toContain(id)
     expect(metAt(place, unit, at)).toContain(id)

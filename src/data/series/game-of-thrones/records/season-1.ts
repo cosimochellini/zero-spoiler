@@ -10828,6 +10828,8 @@ export const SEASON_1_PLACES: Record<
       'tommen-baratheon',
       'robert-baratheon',
       'sandor-clegane',
+      'wolkan',
+      'harald-karstark',
     ],
     // Stage 6 (#1985), the show's alone: taken back from the Boltons in
     // "Battle of the Bastards" (episode 59; Game of Thrones Wiki). No chapter
