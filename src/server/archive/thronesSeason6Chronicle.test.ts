@@ -1509,7 +1509,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 56,
     chapter: 285,
-    title: 'Carried up the hill',
+    title: 'Helped up to the cave',
   },
   {
     id: 'jojen-reed',

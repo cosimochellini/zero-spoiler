@@ -944,7 +944,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
   'bran-stark': {
     '51:276': {
       source: BTW6_276,
-      note: 'Books: A Wiki of Ice and Fire’s cached synopsis of Bran I: the party through the haunted forest, Summer and Hodor ridden, Meera’s doubts about the guide, Sam and Gilly saved, the black hands, the five dead men in black. Bran I (276) is listed by no season-6 episode page, so the step rule’s formula, 51 + ⌊10 × 4 ÷ 73⌋, orders it at 51; every record it links is open there.',
+      note: 'Books: A Wiki of Ice and Fire’s cached synopsis of Bran I: the party through the haunted forest, Summer ridden, Meera’s doubts about the guide, Sam and Gilly saved, the black hands, the five dead men in black. Bran I (276) is listed by no season-6 episode page, so the step rule’s formula, 51 + ⌊10 × 4 ÷ 73⌋, orders it at 51; every record it links is open there.',
     },
     '56:285': {
       source: BTW6_285,
@@ -956,7 +956,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '52:episode': {
       source: EPISODE_52,
-      note: 'Show: the Beyond the Wall synopsis (GOT602) and the Game of Thrones Wiki’s Bran and Hodor pages: young Ned and Benjen trained by Rodrik, Ned’s sister, Old Nan, Wylis, the pull out of the vision, the old name tried on Hodor, Meera mourning Jojen. The episode page lists Bran III (306) for the vision, which orders it. Ned’s sister is not named before Lyanna Mormont opens at 57.',
+      note: 'Show: the Beyond the Wall synopsis (GOT602) and the Game of Thrones Wiki’s Bran and Hodor pages: young Ned and Benjen trained by Rodrik, Ned’s sister, Old Nan, Wylis, the pull out of the vision, the old name tried on Hodor. The episode page lists Bran III (306) for the vision, which orders it. Ned’s sister is not named before Lyanna Mormont opens at 57.',
     },
     '53:344': {
       source: EPISODE_53,
@@ -972,13 +972,13 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '60:344': {
       source: EPISODE_60,
-      note: 'Show: the Beyond the Wall synopsis (GOT610) and the Bran page: the weirwood near the Wall, the dead unable to cross, Bran ready because he must be, the tower, Lyanna dying, the plea for her son, Jon’s eyes. The page lists only earlier books’ chapters for the scene, so 344 orders it.',
+      note: 'Show: the Beyond the Wall synopsis (GOT610) and the Bran page: the weirwood near the Wall, the dead unable to cross, Bran ready because he must be, the tower, Lyanna dying, the plea for her son, Jon’s eyes. The page lists only chapters of earlier books for the scene, such as Bran IV of A Storm of Swords (200), and those do not order a stage-6 show story, so 344 orders it.',
     },
   },
   'hodor': {
     '51:276': {
       source: BTW6_276,
-      note: 'Books: the cached synopsis of Bran I: Hodor carrying Bran, Bran slipping into him and his dislike of it, the wildling village found through Summer, the four close to starving, no fire until Coldhands brings the pig near dawn. Bran I (276) is listed by no season-6 episode page, so the step rule’s formula, 51 + ⌊10 × 4 ÷ 73⌋, orders it at 51; every record it links is open there.',
+      note: 'Books: the cached synopsis of Bran I: Hodor carrying Bran, the wildling village found through Summer, the four close to starving, no fire until Coldhands brings the pig near dawn. Bran I (276) is listed by no season-6 episode page, so the step rule’s formula, 51 + ⌊10 × 4 ÷ 73⌋, orders it at 51; every record it links is open there.',
     },
     '56:285': {
       source: BTW6_285,
@@ -990,7 +990,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '52:episode': {
       source: SHOW_HODOR,
-      note: 'Show: the Game of Thrones Wiki’s Hodor page, citing Home (GOT602): Wylis the stablehand who could talk, Ned’s sister helped down from her horse, the sparring suggested and stopped by Old Nan, the old name tried, Hodor carrying Bran out to Meera and back. The episode page lists Bran III (306) for the vision, which orders it.',
+      note: 'Show: the Game of Thrones Wiki’s Hodor page, citing Home (GOT602): Wylis the stablehand who could talk, Ned’s sister helped down from her horse, the sparring suggested and stopped by Old Nan, the old name tried. The outside scene with Meera is left to her own story at 344. The episode page lists Bran III (306) for the vision, which orders it.',
     },
     '55:344': {
       source: EPISODE_55,
@@ -1000,7 +1000,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
   'summer-direwolf': {
     '51:276': {
       source: BTW6_276,
-      note: 'Books: the cached synopsis of Bran I: Bran inside Summer, the village found, the five dead men in black, the pack and its leader with a warg’s eyes, the pack won, the best of the meat. Varamyr, whose wolves these were, is pending and left out. Bran I (276) is listed by no season-6 episode page, so the step rule’s formula, 51 + ⌊10 × 4 ÷ 73⌋, orders it at 51; every record it links is open there.',
+      note: 'Books: the cached synopsis of Bran I: Bran entering Summer to find the village, the five dead men in black, the pack and its leader with a warg’s eyes, the pack won, the best of the meat. Varamyr, whose wolves these were, is pending and left out. Bran I (276) is listed by no season-6 episode page, so the step rule’s formula, 51 + ⌊10 × 4 ÷ 73⌋, orders it at 51; every record it links is open there.',
     },
     '56:285': {
       source: BTW6_285,
@@ -1022,7 +1022,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '60:344': {
       source: SHOW_BENJEN,
-      note: 'Show: the Benjen page, citing The Winds of Winter (GOT610), and the episode synopsis: the weirwood near the Wall, the spells that keep the dead from crossing, fighting for the living, Bran’s thanks, riding off. The page lists only earlier books’ chapters for the scene, so 344 orders it. Who asks why he stops is left out: the episode synopsis says Bran and the Benjen page says Meera.',
+      note: 'Show: the Benjen page, citing The Winds of Winter (GOT610), and the episode synopsis: the weirwood near the Wall, the spells that keep the dead from crossing, fighting for the living, Bran’s thanks, riding off. The page lists only chapters of earlier books for the scene, such as Bran IV of A Storm of Swords (200), and those do not order a stage-6 show story, so 344 orders it. Who asks why he stops is left out: the episode synopsis says Bran and the Benjen page says Meera.',
     },
   },
   'meera-reed': {
@@ -1052,7 +1052,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '60:344': {
       source: SHOW_MEERA,
-      note: 'Show: the Meera page, citing The Winds of Winter (GOT610), and the episode synopsis: the weirwood near the Wall, Benjen’s farewell and the spells of the Wall, Meera’s doubt and Bran’s answer, Meera watching warily as he touches the tree. The page lists only earlier books’ chapters for the scene, so 344 orders it.',
+      note: 'Show: the Meera page, citing The Winds of Winter (GOT610), and the episode synopsis: the weirwood near the Wall, Benjen’s farewell and the spells of the Wall, Meera’s doubt and Bran’s answer, Meera watching warily as he touches the tree. The page lists only chapters of earlier books for the scene, such as Bran IV of A Storm of Swords (200), and those do not order a stage-6 show story, so 344 orders it.',
     },
   },
   'jojen-reed': {
@@ -1072,11 +1072,11 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
   'coldhands': {
     '51:276': {
       source: COLDHANDS_AWOIAF,
-      note: 'Books: A Wiki of Ice and Fire’s cached Coldhands page and the Bran I synopsis, both on Chapter 4: the elk and the ravens, the foes he goes back for, the village, the pig and the fire before dawn, his fear of the flames, the dead men he does not deny, the black hands, the face he will not show. Bran I (276) is listed by no season-6 episode page, so the step rule’s formula, 51 + ⌊10 × 4 ÷ 73⌋, orders it at 51; every record it links is open there.',
+      note: 'Books: A Wiki of Ice and Fire’s cached Coldhands page and the Bran I synopsis, both on Chapter 4: the elk and the ravens, the foes he goes back for, the village, the pig and the fire before dawn, his fear of the flames, the dead men he does not deny, the black hands, the face he will not show, the realisation that he is dead. Bran I (276) is listed by no season-6 episode page, so the step rule’s formula, 51 + ⌊10 × 4 ÷ 73⌋, orders it at 51; every record it links is open there.',
     },
     '56:285': {
       source: COLDHANDS_AWOIAF,
-      note: 'Books: the cached Coldhands page, citing Chapter 13: the elk’s collapse, the blessing in an unknown tongue, the butchering with Meera, the dwindling ravens, the fight below the cave, kept out; the Bran II synopsis for the Others sensed and the wards. Blood of My Blood (56), the first season-6 episode to list Bran II (285), orders it; every record it links is open there. It matches his books role step of 56 / 285.',
+      note: 'Books: the cached Coldhands page, citing Chapter 13: the elk’s collapse, the blessing in an unknown tongue, the butchering with Meera, the dwindling ravens, the fight below the cave, kept out, and the child’s answer that he was killed long ago; the Bran II synopsis for the Others sensed and the wards. Blood of My Blood (56), the first season-6 episode to list Bran II (285), orders it; every record it links is open there. It matches his books role step of 56 / 285.',
     },
   },
   'three-eyed-crow': {

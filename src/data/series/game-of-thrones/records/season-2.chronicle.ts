@@ -3395,7 +3395,7 @@ export const season2Chronicles = {
       [51, 276],
       { it: 'Nessun fiato nel gelo', en: 'No breath in the cold' },
       {
-        it: 'Meera attraversa la Foresta Stregata con [[bran-stark|Bran]], [[hodor|Hodor]], il fratello [[jojen-reed|Jojen]] e [[coldhands|Manifredde]], che li guida verso il corvo con tre occhi. Meera non si fida della loro guida. Fa notare di non aver mai visto il fiato di Manifredde, nemmeno nel gelo, e che Manifredde non mangia, non beve e non dorme. Quando Manifredde spiega perché ha le mani nere, Meera pretende di vedere il viso sotto la sua sciarpa, ma Manifredde rifiuta. Meera chiede poi chi sia il corvo con tre occhi. Un amico, risponde Manifredde, e l’ultimo veggente verde.',
+        it: 'Meera attraversa la Foresta Stregata con [[bran-stark|Bran]], [[hodor|Hodor]], il fratello [[jojen-reed|Jojen]] e [[coldhands|Manifredde]], che li guida verso il corvo con tre occhi. Meera non si fida della loro guida. Fa notare di non aver mai visto il fiato di Manifredde, nemmeno nel gelo, e che Manifredde non mangia, non beve e non dorme. Quando Manifredde spiega perché ha le mani nere, Meera pretende di vedere il viso che Manifredde nasconde sotto la sciarpa, ma lui rifiuta. Meera chiede poi chi sia il corvo con tre occhi. Un amico, risponde Manifredde, e l’ultimo veggente verde.',
         en: 'Meera crosses the haunted forest with [[bran-stark|Bran]], [[hodor|Hodor]], her brother [[jojen-reed|Jojen]] and [[coldhands|Coldhands]], who guides them toward the three-eyed crow. Meera does not trust their guide. She points out that she has never seen Coldhands’ breath, even in the cold, and that he never eats, drinks or sleeps. When Coldhands explains why his hands are black, Meera demands to see the face under his scarf, and Coldhands refuses. Meera then asks who the three-eyed crow is. A friend, Coldhands answers, and the last greenseer.',
       },
     ),
@@ -3559,7 +3559,7 @@ export const season2Chronicles = {
     ),
     inBooks(
       [56, 285],
-      { it: 'Sorretto fino alla grotta', en: 'Carried up the hill' },
+      { it: 'Sorretto fino alla grotta', en: 'Helped up to the cave' },
       {
         it: 'Ormai Jojen è il più debole del gruppo, che ha finito l’ultima carne dell’alce. Nella salita verso la grotta la sorella [[meera-reed|Meera]] deve reggerne gran parte del peso. Quando i non morti sbucano dalla neve vicino all’ingresso, [[bran-stark|Bran]], afferrato dai morti, cerca di avvisare Jojen e Meera più in basso sul pendio. Meera e [[coldhands|Manifredde]] respingono i morti e aiutano a portare dentro Jojen, Bran e [[hodor|Hodor]], dove una dei figli della foresta li conduce in fondo alla collina.',
         en: 'By now Jojen is the weakest of the party, which has eaten the last of the elk. On the climb to the cave his sister [[meera-reed|Meera]] has to bear much of his weight. When wights burst out of the snow near the entrance, [[bran-stark|Bran]], seized by the dead, tries to shout a warning to Jojen and Meera, who are still lower on the slope. Meera and [[coldhands|Coldhands]] fight off the dead and help bring Jojen, Bran and [[hodor|Hodor]] inside, where a child of the forest leads them deep under the hill.',
