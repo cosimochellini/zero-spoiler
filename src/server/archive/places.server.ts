@@ -8,7 +8,6 @@ import type {
   PortView,
   RecordView,
   ShipView,
-  Slot,
 } from '~/lib/view/records'
 
 import { printedForm, printedRegion, seasOf, wordsOf } from './printed.server'
@@ -185,6 +184,28 @@ export function reachedShips(r: Reader): Entity[] {
 }
 
 /**
+ * How many tiles of each of a place page's lists ship their drawings with
+ * them: the first rows, as an arc page's debuts. The rest come by id
+ * (`loadDrawings`).
+ */
+const INLINE_TILES = 8
+
+/**
+ * A record in one of a place page's lists, by its position there: past the
+ * first few its drawing, most of the tile's weight, is left for the page to
+ * ask for (#2385).
+ *
+ * Only with a bookmark. With none the page stands at the place's own first
+ * appearance while `loadDrawings` answers as a list, at the demo's end: past
+ * the demo it would answer nothing, and before it a drawing later than the
+ * page (Eddard Stark's at Winterfell). So that page carries every drawing.
+ */
+export function tileOf(entity: Entity, at: number, r: Reader): RecordView {
+  const tile = recordOf(entity, r)
+  return r.bookmark === null || at < INLINE_TILES ? tile : deferredOf(tile)
+}
+
+/**
  * One port, with its dossier resolved: the arc named outright (an arc opens
  * no later than any place filed under it, which a data test holds), and each
  * record filed here with its own fog already decided.
@@ -207,10 +228,13 @@ export function portOf(entity: Entity, r: Reader): PortView {
           arc: arc === undefined ? null : arc.name[locale],
           landmark: dossier.landmark[locale],
           log: dossier.log[locale],
-          filedHere: dossier.filedHere.flatMap<Slot<RecordView>>((filed) => {
-            const record = r.archive.getEntity(filed)
-            return record === undefined ? [] : [r.slot(record, recordOf)]
-          }),
+          // Resolved before they are counted: an id the reader's copy does not
+          // hold (the other medium's) takes no place in the list.
+          filedHere: dossier.filedHere
+            .flatMap((filed) => r.archive.getEntity(filed) ?? [])
+            .map((record, at) =>
+              r.slot(record, (entry) => tileOf(entry, at, r)),
+            ),
           ...labelsOf(dossier, r),
         }
       ),

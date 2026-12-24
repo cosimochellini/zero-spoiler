@@ -23,9 +23,9 @@ import {
   reachedShips,
   sagaNumberOf,
   shipOf,
+  tileOf,
 } from './places.server'
 import { printedRegion, regionNamesOf } from './printed.server'
-import { recordOf } from './project.server'
 import type { Reader } from './reader.server'
 import { recordPage, type RecordPageOptions } from './recordPage.server'
 
@@ -269,5 +269,5 @@ function nativesFor(entity: Entity, r: Reader): RecordView[] {
     return r.sees(native.gate) ? [native.entity] : []
   })
 
-  return r.order(reached).map((native) => recordOf(native, r))
+  return r.order(reached).map((native, at) => tileOf(native, at, r))
 }
