@@ -9869,8 +9869,8 @@ const wall6 = {
     character: 'brienne-of-tarth',
     type: { en: 'Enemy', it: 'Nemica' },
     summary: {
-      en: 'Sansa’s sworn sword, who served Renly. Brienne warns her that she does not forgive, and says she executed Stannis.',
-      it: 'La spada giurata di Sansa, che ha servito Renly. Brienne la avverte che non perdona, e dice di aver giustiziato Stannis.',
+      en: 'Sansa’s sworn sword, who served Renly. Brienne warns Melisandre that she does not forgive, and says she executed Stannis.',
+      it: 'La spada giurata di Sansa, che ha servito Renly. Brienne avverte Melisandre che non perdona, e dice di aver giustiziato Stannis.',
     },
   },
   mlJon54: {

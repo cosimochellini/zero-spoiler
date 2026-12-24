@@ -177,6 +177,17 @@ const PINS: RelationshipPin[] = [
     words: { en: 'Jon has sent Sam south', it: 'Jon lo ha mandato a sud' },
   },
   {
+    owner: 'othell-yarwyck',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 52,
+    order: 344,
+    words: {
+      en: 'Othell was among the brothers who stabbed Jon',
+      it: 'Othell era tra i confratelli che hanno pugnalato Jon',
+    },
+  },
+  {
     owner: 'janos-slynt',
     person: 'othell-yarwyck',
     unit: 'chapter',
@@ -2347,6 +2358,14 @@ const REFRESHED: Refreshed[] = [
     at: 51,
     fresh: { en: 'Late Lord Commander · ', it: 'Defunto Lord comandante · ' },
     stale: { en: [], it: [] },
+  },
+  {
+    owner: 'othell-yarwyck',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 52,
+    fresh: { en: 'Lord Commander · ', it: 'Lord Comandante · ' },
+    stale: { en: ['Late Lord Commander'], it: ['Defunto Lord comandante'] },
   },
   {
     owner: 'melisandre',

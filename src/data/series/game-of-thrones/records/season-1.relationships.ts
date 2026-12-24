@@ -33733,6 +33733,14 @@ const wall6 = {
       it: 'Il Lord Comandante che ha ucciso. Alliser spiega ai confratelli perché gli ammutinati lo hanno fatto, e quasi tutti si schierano con Alliser.',
     },
   },
+  otJon52: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander he stabbed. Othell was among the brothers who stabbed Jon, for the Watch, and left him in the snow.',
+      it: 'Il Lord Comandante che ha pugnalato. Othell era tra i confratelli che hanno pugnalato Jon, per i Guardiani, e lo hanno lasciato nella neve.',
+    },
+  },
   otJonLate51: {
     character: 'jon-snow',
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
@@ -41942,6 +41950,13 @@ export const season1Relationships = {
         wall5.otOlly50,
         wall6.otSam53,
       ],
+    },
+    // Stage 6, the Wall (#1964): "Home" (52), where Jon lives again.
+    {
+      episode: 52,
+      chapter: 344,
+      source: 'episode',
+      value: [wall6.otJon52, wall5.otAlliser50, wall5.otOlly50, wall6.otSam53],
     },
     // Stage 6, the Wall (#1964): his hanging in "Oathbreaker" (53); the
     // books' Jon VIII (311) and Jon XIII (341). See `wall6`.

@@ -5189,8 +5189,8 @@ const wall6 = {
     character: 'jon-snow',
     type: { en: 'Lord Commander', it: 'Lord Comandante' },
     summary: {
-      en: 'The Lord Commander, whose terms Tormund accepts. His people may pass the Wall for a hundred boys as hostages and all their valuables.',
-      it: 'Il Lord Comandante, di cui Tormund accetta le condizioni. La sua gente potrà passare la Barriera in cambio di cento ragazzi come ostaggi e di tutti gli oggetti di valore.',
+      en: 'The Lord Commander, whose terms Tormund accepts. Tormund’s people may pass the Wall for a hundred boys as hostages and all their valuables.',
+      it: 'Il Lord Comandante, di cui Tormund accetta le condizioni. La gente di Tormund potrà passare la Barriera in cambio di cento ragazzi come ostaggi e di tutti gli oggetti di valore.',
     },
   },
   toVal325: {
