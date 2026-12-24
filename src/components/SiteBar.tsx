@@ -163,11 +163,13 @@ function SeriesNavigation(): ReactElement {
   const links = usePageLinks(NAV, ONE_PIECE_NAV, HUNTER_NAV)
   const boxRef = useRef<HTMLElement>(null)
   useRevealedPage(boxRef, useRouter())
+  const closer = links.length > FEW_PAGES
+
   return (
     <nav
       aria-label={t('nav.label')}
       ref={boxRef}
-      {...stylex.props(styles.pages)}
+      {...stylex.props(styles.pages, closer && styles.closerPages)}
     >
       {links.map(({ label, to }) => (
         <Link
@@ -175,10 +177,7 @@ function SeriesNavigation(): ReactElement {
           activeProps={{ 'aria-current': 'page' }}
           params={params}
           to={to}
-          {...stylex.props(
-            styles.link,
-            links.length > FEW_PAGES && styles.closer,
-          )}
+          {...stylex.props(styles.link, closer && styles.closerLink)}
         >
           {label}
         </Link>
