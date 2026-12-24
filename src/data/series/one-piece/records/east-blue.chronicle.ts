@@ -1753,12 +1753,12 @@ export const eastBlueChronicles = {
       chapter: 174,
       value: {
         title: {
-          it: 'Una telefonata alla volta',
-          en: 'One phone call at a time',
+          it: 'Una chiamata da Mr. Prince',
+          en: 'A call from Mr. Prince',
         },
         body: {
-          it: 'Gran parte della ciurma resta chiusa nella gabbia di [[crocodile|Crocodile]] mentre la sala VIP intorno a loro si allaga lentamente, e [[nefertari-vivi|Bibi]] ha appena visto la chiave sparire in gola a un Bananawani. Poi squilla la lumaca telefonica di Crocodile: un chiamante che si fa chiamare "Mr. Prince" vuole sapere dove tiene nascosto il suo forziere. Chi è ancora libero riconosce subito la voce. È Sanji, che tira l’unica leva rimastagli da qualche altra parte del casinò, comprando ai compagni intrappolati il tempo che non hanno altro modo di ottenere, una telefonata assurda e civettuola alla volta.',
-          en: 'Most of the crew sit locked in [[crocodile|Crocodile]]’s cage while the VIP room around them slowly floods, and [[nefertari-vivi|Vivi]] has just watched the key vanish down a Bananawani’s throat. Then Crocodile’s responder snail rings: a caller styling himself "Mr. Prince" wants to know where the Warlord keeps his hidden vault. Everyone still free recognises the voice at once. It is Sanji, working the only lever he has left from somewhere else in the casino, buying his trapped crewmates time they have no other way of getting, one absurd, flirtatious phone call at a time.',
+          it: 'Quasi tutta la ciurma è chiusa nella gabbia di [[crocodile|Crocodile]], in una stanza che entro un’ora si riempirà d’acqua. Sulla lumaca telefonica di Crocodile arriva la chiamata di qualcuno che si fa chiamare Mr. Prince, e la ciurma riconosce Sanji. Lui fa credere a Crocodile di essere stato catturato davanti al casinò, e Crocodile esce a controllare. Poi il ponte del casinò crolla. [[nefertari-vivi|Bibi]], che è riuscita a lasciare la stanza, si crede in trappola. Sanji le spiega che l’ha fatto crollare lui, per tenere fuori i nemici.',
+          en: 'Most of the crew are locked in [[crocodile|Crocodile]]’s cage, in a room that will fill with water within an hour. A call comes in on Crocodile’s transponder snail from someone calling himself Mr. Prince, and the crew recognise Sanji. He makes Crocodile believe that he has been caught in front of the casino, and Crocodile goes out to check. Then the casino’s bridge collapses. [[nefertari-vivi|Vivi]], who has managed to leave the room, thinks she is trapped. Sanji tells her that he brought it down, to keep their enemies out.',
         },
       },
     },

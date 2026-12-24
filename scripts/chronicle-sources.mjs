@@ -951,7 +951,7 @@ export const CHRONICLE_SOURCES = {
     },
     108: {
       source: 'https://onepiece.fandom.com/wiki/Episode_108',
-      note: 'The key slipping to the Bananawani and the flooding VIP room are also this episode, from Crocodile’s side; Sanji’s call as Mr. Prince reaches him here. The call is chapter 173, the talk as Mr. Prince chapter 174, so it is pinned at 174 (#2381).',
+      note: 'Reworded by #2381. Episode_108 and chapters 173-174, with Arabasta_Arc, which cites chapter 173 / episode 108 for the call and the crew recognising Sanji, and chapter 174 / episode 108 for the trick that sends Crocodile outside and the bridge. The hour is chapter 173; Vivi leaving the room, her fear of being trapped and Sanji’s answer are chapter 174; Episode_108 has all three. Chopper as the decoy is left out: chapter 175 explains it.',
     },
     116: {
       source: 'https://onepiece.fandom.com/wiki/Episode_116',
