@@ -650,6 +650,14 @@ describe('every payload of the fixture', () => {
     expect(new Set(payloads.map(({ name }) => name))).toStrictEqual(SWEPT)
   })
 
+  it('lifts each faction by its handle', () => {
+    const lift = payloads.find(({ name }) => name === 'liftFaction')
+    const lifted = lift?.keys?.().map((key) => lift.run(null, 'en', key))
+
+    expect(lifted).toHaveLength(2)
+    expect(lifted).not.toContain(null)
+  })
+
   it.each(payloads)('$name names nothing not reached', (payload) => {
     expect(leaksAcross(payload)).toStrictEqual([])
   })
