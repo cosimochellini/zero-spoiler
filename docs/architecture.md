@@ -1045,7 +1045,9 @@ frame's width keeps the edge of a dot that stands just outside, at any screen
 width. That page and the places index send each outline as path data, not as
 points: the hydration data writes a point as an object. A region's page keeps
 the points, which the browser moves into its stretch. `placeFrame.test.ts` holds
-the framed map to the whole one: all that shows is sent, and nothing else.
+the framed map to the whole one: all that shows is sent, and nothing the whole
+map lacks. That the rest is left out is checked by size alone, on `winterfell`
+and `pennytree`.
 
 **Region pages.** A world may set two flags (`mapWorld.ts`); only Game of
 Thrones' sets them (owner, #1921). `placeNames: 'region-only'` writes no place's
