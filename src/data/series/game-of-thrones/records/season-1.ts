@@ -3442,10 +3442,12 @@ export const season1: ThronesSaga = {
         // Winterfell; she enters Winterfell after the Boltons' defeat in
         // "Battle of the Bastards" (episode 59) (Game of Thrones Wiki, Sansa
         // Stark and the three episode pages). The books keep her in the Vale;
-        // no chapter tells these, so chapter 344 orders them.
+        // no chapter tells these, so chapter 344 orders them, except the
+        // flight: "The Red Woman" lists Theon I (323) for it, which orders it
+        // like her story there (#1974).
         {
           episode: 51,
-          chapter: 344,
+          chapter: 323,
           source: 'episode',
           value: {
             it: 'Fuggita da Grande Inverno, sotto la protezione di Brienne di Tarth',
@@ -3488,8 +3490,9 @@ export const season1: ThronesSaga = {
         { episode: 47, chapter: 318, source: 'episode', value: 'captured' },
         // Stage 6 (#1985), show only: out of the Boltons' hands once Brienne
         // kills the men sent after her, in "The Red Woman" (episode 51), as
-        // her role there; chapter 344 orders it.
-        { episode: 51, chapter: 344, source: 'episode', value: 'alive' },
+        // her role there; Theon I (323), which the episode lists for the
+        // flight, orders it like her story there (#1974).
+        { episode: 51, chapter: 323, source: 'episode', value: 'alive' },
       ],
       affiliation: [
         {
@@ -4274,12 +4277,13 @@ export const season1: ThronesSaga = {
         // "Home" (episode 52), reaches Pyke and backs his sister for the throne
         // in "Book of the Stranger" (54), and flees with her after the
         // kingsmoot in "The Door" (55) (Game of Thrones Wiki, the three
-        // episodes). No chapter tells the first, so 344 orders it; The
-        // Sacrifice (334) and The Wayward Bride (298), which episodes 54 and 55
-        // list, order the others.
+        // episodes). "Home" lists Theon I (323), where Theon tells Ramsay's
+        // bride she will be taken to Jon, so 323 orders the first like his
+        // story there (#1974); The Sacrifice (334) and The Wayward Bride (298),
+        // which episodes 54 and 55 list, order the others.
         {
           episode: 52,
-          chapter: 344,
+          chapter: 323,
           source: 'episode',
           value: {
             it: 'In viaggio verso casa, alle Isole di Ferro',

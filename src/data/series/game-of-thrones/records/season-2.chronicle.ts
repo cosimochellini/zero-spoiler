@@ -639,6 +639,63 @@ export const season2Chronicles = {
         en: 'As the snow melts, Stannis, still grieving, prepares to march on Winterfell. Nearly half his men have deserted, the sellswords with all their horses. His wife, [[selyse-baratheon|Selyse]], has hanged herself out of grief for their daughter, and [[melisandre|Melisandre]] has fled. With less than half his army, Stannis is met by the Bolton horse before he can lay siege, and his tired men are routed. Wounded, he fights off two soldiers and collapses against a tree. There [[brienne-of-tarth|Brienne]] finds him, tells him who she is and accuses him of killing [[renly-baratheon|Renly]] with a shadow. Stannis tells her to do her duty, and after a moment’s hesitation Brienne swings her sword and kills him.',
       },
     ),
+    // The sixth stage, the North (#1974).
+    inBooks(
+      [51, 275],
+      { it: 'Oro e castelli', en: 'Gold and castles' },
+      {
+        it: 'Dalla Torre del Re di Castello Nero, Stannis ha cercato la fedeltà dei lord del Nord, ma solo Casa Karstark si è schierata con lui, e l’ultimo rifiuto arriva dall’Isola dell’Orso. Chiede a [[jon-snow|Jon]] dell’oro per pagare [[salladhor-saan|Salladhor Saan]]. Jon gli suggerisce di prendere invece Porto Bianco, ma Stannis liquida il signore della città come grasso e inutile. Stannis intende bruciare [[mance-rayder|Mance Rayder]] come disertore, e approva il piano di Jon di mandare [[gilly|Gilly]] a sud. Jon gli rifiuta i castelli dei Guardiani, proponendo invece di presidiarli con gli uomini di Stannis al comando di ufficiali dei Guardiani, e Stannis brontola prima di congedarlo.',
+        en: 'From the King’s Tower at Castle Black, Stannis has sought the allegiance of the northern lords, but only House Karstark has declared for him, and the latest refusal comes from Bear Island. He asks [[jon-snow|Jon]] for gold to pay [[salladhor-saan|Salladhor Saan]]. Jon suggests taking White Harbor instead, but Stannis dismisses its lord as fat and useless. Stannis means to burn [[mance-rayder|Mance Rayder]] as a deserter, and approves Jon’s plan to send [[gilly|Gilly]] south. Jon refuses him the Watch’s castles, offering instead to garrison them with Stannis’s men under the Watch’s officers, and Stannis grumbles before letting him go.',
+      },
+    ),
+    inBooks(
+      [51, 279],
+      { it: 'Un cenno dalla Torre del Re', en: 'A nod from the King’s Tower' },
+      {
+        it: 'A Castello Nero [[jon-snow|Jon]] affida a [[janos-slynt|Janos Slynt]] il comando di un castello abbandonato sulla Barriera, e Janos lo maledice e rifiuta. Il mattino dopo Janos rifiuta di nuovo e deride Jon davanti ai suoi uomini e a quelli di Stannis. Jon lo fa trascinare fuori, e lo decapita con la propria spada. Stannis assiste dai gradini della Torre del Re, incrocia lo sguardo di Jon e gli fa un breve cenno di approvazione.',
+        en: 'At Castle Black, [[jon-snow|Jon]] gives [[janos-slynt|Janos Slynt]] command of an abandoned castle on the Wall, and Janos curses him and refuses. The next morning Janos refuses again and mocks Jon in front of his men and of Stannis’s. Jon has him dragged out, and beheads him himself with his own sword. Stannis watches from the steps of the King’s Tower, meets Jon’s eyes and gives him a brief nod of approval.',
+      },
+    ),
+    inBooks(
+      [52, 282],
+      { it: 'Una spada senza calore', en: 'A sword without heat' },
+      {
+        it: 'A Castello Nero, nonostante [[jon-snow|Jon]] abbia supplicato Stannis di risparmiare [[mance-rayder|Mance Rayder]], [[melisandre|Melisandre]] lo brucia in una gabbia di legno della Foresta Stregata. Proclama Stannis vero re dei bruti, Azor Ahai rinato. Stannis sguaina la spada, che brilla di una luce accecante, e promette cibo, terra e giustizia a chiunque lo serva. Le porte vengono aperte, e quasi tutti i bruti prigionieri passano per inginocchiarsi davanti a Stannis. Più tardi Jon nota che la spada del re emana luce ma non calore.',
+        en: 'At Castle Black, despite [[jon-snow|Jon]]’s pleas to Stannis to spare [[mance-rayder|Mance Rayder]], [[melisandre|Melisandre]] burns him in a cage of wood from the haunted forest. She proclaims Stannis the wildlings’ true king, Azor Ahai reborn. Stannis draws his sword, which shines blindingly bright, and promises food, land and justice to all who serve him. The gates are opened, and most of the captive wildlings come through to kneel before Stannis. Jon later notes that the king’s sword gives off light but no heat.',
+      },
+    ),
+    inBooks(
+      [53, 289],
+      { it: 'Attraverso le montagne', en: 'Through the mountains' },
+      {
+        it: 'Stannis affida [[lord-of-bones|il Lord delle Ossa]] a [[jon-snow|Jon]] e gli dice di voler attaccare [[ramsay-snow|Ramsay]] a Forte Terrore, come lo esorta a fare [[arnolf-karstark|Arnolf Karstark]]. Jon dice che il piano fallirà: gli Umber farebbero a pezzi il suo esercito, Forte Terrore è troppo forte, e i Bolton sarebbero molti più di loro. Stannis offre di nuovo Grande Inverno a Jon e, quando Jon rifiuta, dice che lo darà ad Arnolf. Jon gli ricorda che i Karstark hanno abbandonato [[robb-stark|Robb]], e gli consiglia di conquistare i clan delle montagne e poi prendere Deepwood Motte agli uomini di ferro. Stannis è d’accordo.',
+        en: 'Stannis hands [[lord-of-bones|the Lord of Bones]] to [[jon-snow|Jon]] and tells him that he means to attack [[ramsay-snow|Ramsay]] at the Dreadfort, as [[arnolf-karstark|Arnolf Karstark]] urges. Jon says the plan will fail: the Umbers would cut his host to pieces, the Dreadfort is too strong, and the Boltons would far outnumber him. Stannis offers Winterfell to Jon again, and when Jon refuses, says he will give it to Arnolf. Jon reminds him that the Karstarks abandoned [[robb-stark|Robb]], and advises him to win the mountain clans, then take Deepwood Motte from the ironborn. Stannis agrees.',
+      },
+    ),
+    inBooks(
+      [55, 307],
+      { it: 'Notizie da Deepwood Motte', en: 'News from Deepwood Motte' },
+      {
+        it: '[[jon-snow|Jon]] riceve a Castello Nero una lettera di Stannis. Stannis ha preso Deepwood Motte e lungo la strada ha ottenuto l’appoggio di clan e casate del Nord, tra cui alcuni sopravvissuti della battaglia di Grande Inverno. Il suo esercito conta ora cinquemila uomini e cresce ancora. Ha sentito che [[ramsay-snow|Ramsay]] intende sposare [[arya-stark|Arya]] a Grande Inverno, e promette a Jon di salvarla, se potrà. Stannis intende attaccare Grande Inverno con l’aiuto di [[arnolf-karstark|Arnolf Karstark]] e di Mors Umber.',
+        en: '[[jon-snow|Jon]] receives a letter from Stannis at Castle Black. Stannis has taken Deepwood Motte and won the support of northern clans and houses on the way, among them survivors of the battle at Winterfell. His host now numbers five thousand and is growing. He has heard that [[ramsay-snow|Ramsay]] means to marry [[arya-stark|Arya]] at Winterfell, and promises Jon to save her if he can. Stannis means to attack Winterfell with the help of [[arnolf-karstark|Arnolf Karstark]] and Mors Umber.',
+      },
+    ),
+    inBooks(
+      [57, 314],
+      { it: 'La marcia verso Grande Inverno', en: 'The march to Winterfell' },
+      {
+        it: 'Presa Deepwood Motte, Stannis risparmia gli uomini di ferro che si arrendono e li imprigiona lì. Marcia su Grande Inverno, portando con sé [[asha-greyjoy|Asha Greyjoy]] in catene come segno della propria forza. Quando Asha nomina il fratello del re, [[robert-baratheon|Robert]], Stannis si irrita. Le tempeste di neve rallentano gli uomini del sud, e gli uomini della regina cominciano a parlare di un sacrificio al Signore della Luce, ma Stannis non ascolta né loro né chi gli chiede di accamparsi. Dopo trenta giorni non ha ancora raggiunto Grande Inverno, e l’esercito finisce bloccato in un villaggio di contadini tra i laghi, affamato; Stannis si è fatto scarno.',
+        en: 'Having taken Deepwood Motte, Stannis spares the ironborn who surrender and imprisons them there. He marches on Winterfell, bringing [[asha-greyjoy|Asha Greyjoy]] in chains as a sign of his strength. When Asha speaks of his brother [[robert-baratheon|Robert]], it angers him. Snowstorms slow his southern men, and the queen’s men begin to talk of a sacrifice to the Lord of Light, but Stannis refuses to listen to them or to make camp. After thirty days he has still not reached Winterfell, and his host ends up stranded in a crofters’ village between the lakes, starving, and Stannis has grown gaunt.',
+      },
+    ),
+    inBooks(
+      [54, 334],
+      { it: 'Fuoco contro la neve', en: 'Fire against the snow' },
+      {
+        it: 'La neve tiene bloccato l’esercito di Stannis tra i laghi da diciannove giorni, a tre giorni da Grande Inverno. Gli uomini mangiano i cavalli morenti, e quattro di loro vengono sorpresi a mangiare un morto. Stannis ha passato quattro giorni sul tetto di una torre accanto a un fuoco, da quando il suo scudiero è morto di freddo. Torna con [[arnolf-karstark|Arnolf Karstark]], i cui uomini si sono uniti al campo, e autorizza gli uomini della regina a bruciare i quattro cannibali in sacrificio al Signore della Luce. Assiste fino alla fine. Più tardi arrivano dei cavalieri da Grande Inverno, con [[theon-greyjoy|Theon]] e [[jeyne-poole|Jeyne Poole]].',
+        en: 'Snow has kept Stannis’s host stranded between the lakes for nineteen days, three days from Winterfell. The men eat their dying horses, and four are caught eating a dead man. Stannis has spent four days on a tower roof beside a fire, since his squire died of cold. He returns with [[arnolf-karstark|Arnolf Karstark]], whose men have joined the camp, and authorises the queen’s men to burn the four cannibals in sacrifice to the Lord of Light. He watches until the end. Later riders come from Winterfell, bringing [[theon-greyjoy|Theon]] and [[jeyne-poole|Jeyne Poole]].',
+      },
+    ),
   ],
   'melisandre': [
     inBooks(
@@ -1190,6 +1247,39 @@ export const season2Chronicles = {
       {
         it: 'A Grande Inverno Davos getta davanti a [[melisandre|Melisandre]] il cervo bruciato di [[shireen-baratheon|Shireen]] e pretende la verità. Melisandre ammette di aver convinto [[stannis-baratheon|Stannis]] a bruciare la figlia, e di essersi sbagliata su di lui. Davos, che amava Shireen come una figlia, chiede a [[jon-snow|Jon]] il permesso di giustiziare Melisandre. Jon invece la bandisce verso sud, e Davos giura che la giustizierà lui stesso se tornerà mai nel Nord. Nella sala grande Davos si unisce ai lord che acclamano Jon Re del Nord.',
         en: 'At Winterfell, Davos throws [[shireen-baratheon|Shireen]]’s burned stag before [[melisandre|Melisandre]] and demands the truth. She admits that she persuaded [[stannis-baratheon|Stannis]] to burn his daughter, and that she was wrong about him. Davos, who loved Shireen as his own daughter, asks [[jon-snow|Jon]] for leave to execute Melisandre. Jon banishes her south instead, and Davos swears to execute Melisandre himself if she ever returns to the North. In the great hall Davos joins the lords who hail Jon as King in the North.',
+      },
+    ),
+    // The sixth stage, the North (#1974).
+    inBooks(
+      [52, 281],
+      { it: 'Il signore di Sweetsister', en: 'Lord of Sweetsister' },
+      {
+        it: 'Rimasto a Sweetsister dopo che [[salladhor-saan|Salladhor Saan]] ha abbandonato la causa di [[stannis-baratheon|Stannis]], Davos viene catturato dagli uomini di Godric Borrell, signore dell’isola, mentre cerca un passaggio per Porto Bianco. Davos nasconde la diserzione di Salladhor. Borrell gli dice che [[lysa-arryn|Lysa Arryn]] e [[tywin-lannister|Tywin Lannister]] sono morti, e che lord Wyman Manderly ha giurato fedeltà a re Tommen. Borrell ricorda come suo padre avesse lasciato passare [[eddard-stark|Eddard Stark]] da Sisterton durante la ribellione di Robert. Lascia andare Davos allo stesso modo, e Davos accetta di negare di esserci mai stato, se Stannis perderà.',
+        en: 'Left on Sweetsister after [[salladhor-saan|Salladhor Saan]] abandons [[stannis-baratheon|Stannis]]’s cause, Davos is caught by the men of Godric Borrell, lord of the island, while seeking passage to White Harbor. Davos hides Salladhor’s desertion. Borrell tells him that [[lysa-arryn|Lysa Arryn]] and [[tywin-lannister|Tywin Lannister]] are dead, and that Lord Wyman Manderly has pledged himself to King Tommen. Borrell recalls how his father let [[eddard-stark|Eddard Stark]] pass through Sisterton during Robert’s Rebellion. He lets Davos go in the same way, and Davos agrees to deny ever having been there if Stannis loses.',
+      },
+    ),
+    inBooks(
+      [53, 287],
+      { it: 'La Lionstar', en: 'The Lionstar' },
+      {
+        it: 'Davos arriva a Porto Bianco e trova la città fortificata di recente, con una nave da guerra, la Lionstar, che porta lo stendardo di re Tommen nel porto. In una taverna scopre che i Frey hanno riportato le ossa di [[wendel-manderly|Wendel]], figlio di lord Wyman Manderly, insieme a proposte di matrimonio per le nipoti di Wyman, e che l’altro figlio di Wyman è prigioniero dei Lannister. Un rematore braavosiano racconta di [[daenerys-targaryen|Daenerys]], che cerca un passaggio da Qarth con i suoi draghi. Pur con poche speranze, Davos va al Castello Nuovo e mostra i suoi sigilli di Primo Cavaliere di [[stannis-baratheon|Stannis]].',
+        en: 'Davos arrives at White Harbor and finds the city newly fortified, with a warship, the Lionstar, flying King Tommen’s standard in the harbour. At a tavern he learns that the Freys have brought home the bones of Lord Wyman Manderly’s son [[wendel-manderly|Wendel]], with offers of marriage for Wyman’s granddaughters, and that Wyman’s other son is a captive of the Lannisters. A Braavosi oarsman tells of [[daenerys-targaryen|Daenerys]] seeking passage from Qarth with her dragons. Though he has little hope, Davos goes to the New Castle and shows his seals as [[stannis-baratheon|Stannis]]’s Hand.',
+      },
+    ),
+    inBooks(
+      [57, 291],
+      { it: 'Trascinato nella Tana del Lupo', en: 'Dragged to the Wolf’s Den' },
+      {
+        it: 'Dopo diciotto giorni trattenuto in una stanza confortevole del Castello Nuovo, Davos viene portato davanti a lord Wyman Manderly nella Corte del Tritone, e gli chiede di allearsi con [[stannis-baratheon|Stannis]]. Ci sono degli inviati dei Frey con i resti di [[wendel-manderly|Wendel]], il figlio di Wyman, che sostengono che alle Nozze Rosse [[robb-stark|Robb Stark]] si sia trasformato in lupo. Davos dubita del loro racconto, e uno dei Frey lo sfida. Una giovane nipote di lord Wyman prende le parti di Stannis, ma Wyman chiede la testa di Davos e lo fa trascinare nella Tana del Lupo come traditore.',
+        en: 'After eighteen days held in a comfortable chamber of the New Castle, Davos is brought before Lord Wyman Manderly in the Merman’s Court, and asks him to ally with [[stannis-baratheon|Stannis]]. Frey envoys are there with the remains of Wyman’s son [[wendel-manderly|Wendel]], and claim that [[robb-stark|Robb Stark]] turned into a wolf at the Red Wedding. Davos doubts their tale, and one of the Freys challenges him. A young granddaughter of Lord Wyman speaks out for Stannis, but Wyman calls for Davos’s head and has him dragged off to the Wolf’s Den as a traitor.',
+      },
+    ),
+    inBooks(
+      [60, 301],
+      { it: 'Un contrabbandiere, non un re', en: 'A smuggler, not a king' },
+      {
+        it: 'In attesa della morte nella Tana del Lupo, Davos scrive delle lettere ai figli. Poi [[robett-glover|Robett Glover]] lo guida per passaggi segreti fino a lord [[wyman-manderly|Wyman Manderly]], che rivela che al posto di Davos è stato decapitato un altro uomo. Wyman asseconda i Frey solo per liberare il figlio tenuto in ostaggio, e chiama assassinio la morte di [[wendel-manderly|Wendel]]. Giurerà fedeltà a [[stannis-baratheon|Stannis]] con Porto Bianco e le terre a est del Coltello Bianco, a un solo prezzo: non gli serve un re, ma un contrabbandiere, che riporti a casa [[rickon-stark|Rickon Stark]]. [[wex-pyke|Wex]], lo scudiero muto di [[theon-greyjoy|Theon]], lancia un pugnale sul punto della mappa dove è andato Rickon.',
+        en: 'Awaiting death in the Wolf’s Den, Davos writes letters to his sons. Then [[robett-glover|Robett Glover]] leads him through secret passages to Lord [[wyman-manderly|Wyman Manderly]], who reveals that another man was beheaded in Davos’s place. Wyman plays along with the Freys only to free his son held hostage, and calls [[wendel-manderly|Wendel]]’s death murder. He will pledge White Harbor and the lands east of the White Knife to [[stannis-baratheon|Stannis]], at one price: he needs not a king but a smuggler, to bring home [[rickon-stark|Rickon Stark]]. [[wex-pyke|Wex]], [[theon-greyjoy|Theon]]’s mute squire, throws a dagger at the spot on the map where Rickon went.',
       },
     ),
   ],
@@ -1812,6 +1902,39 @@ export const season2Chronicles = {
       {
         it: 'Avvertita da [[podrick-payne|Podrick]] dell’arrivo di [[stannis-baratheon|Stannis]], Brienne lascia la sua veglia in attesa del segnale di [[sansa-stark|Sansa]]. Dopo che i Bolton hanno sbaragliato l’esercito di Stannis, Brienne trova Stannis ferito, accasciato contro un albero. Gli dice chi è, e che il re che lei serviva, [[renly-baratheon|Renly]], fu ucciso da un’ombra con il volto di Stannis. Stannis, che ha perso tutto, le dice di fare il suo dovere. Dopo un attimo di esitazione, Brienne cala la spada e lo uccide.',
         en: 'Warned by [[podrick-payne|Podrick]] that [[stannis-baratheon|Stannis]] has arrived, Brienne leaves her watch for [[sansa-stark|Sansa]]’s signal. After the Boltons rout Stannis’s army, Brienne finds Stannis wounded, slumped against a tree. She tells him who she is, and that her king, [[renly-baratheon|Renly]], was killed by a shadow with Stannis’s face. Stannis, who has lost everything, tells her to do her duty. After a moment’s hesitation, Brienne swings her sword and kills him.',
+      },
+    ),
+    // The sixth stage, the North (#1974).
+    onScreen(
+      [51, 323],
+      { it: 'Al servizio di Sansa', en: 'Into Sansa’s service' },
+      {
+        it: 'Brienne e [[podrick-payne|Podrick]] raggiungono i boschi vicino a Grande Inverno proprio mentre gli uomini di [[ramsay-snow|Ramsay]], con i loro cani, raggiungono [[sansa-stark|Sansa]] e [[theon-greyjoy|Theon]]. Brienne uccide quasi tutti i cacciatori. Podrick ne uccide uno con le mosse che Brienne gli ha insegnato, e quando un altro uomo lo atterra, è Theon a uccidere l’aggressore. Poi Sansa accetta Brienne al proprio servizio.',
+        en: 'Brienne and [[podrick-payne|Podrick]] reach the woods near Winterfell just as [[ramsay-snow|Ramsay]]’s men and their hounds catch up with [[sansa-stark|Sansa]] and [[theon-greyjoy|Theon]]. Brienne kills most of the hunters. Podrick kills one with the moves she has taught him, and when another man knocks Podrick down, Theon kills that man. Sansa then accepts Brienne into her service.',
+      },
+    ),
+    onScreen(
+      [52, 323],
+      { it: 'Notizie di Arya', en: 'News of Arya' },
+      {
+        it: 'Nei boschi Brienne racconta a [[sansa-stark|Sansa]] di aver incontrato la sorella di lei, [[arya-stark|Arya]]. Sansa non vuole parlare del periodo trascorso con [[ramsay-snow|Ramsay]] a Grande Inverno, ma ammette che avrebbe dovuto accettare prima l’aiuto di Brienne. Poi [[theon-greyjoy|Theon]] decide di tornare a casa invece di proseguire con loro verso Castello Nero. Dice a Sansa che Brienne e [[podrick-payne|Podrick]] si prenderanno cura di lei meglio di lui, chiede uno dei cavalli e abbraccia Sansa prima di partire.',
+        en: 'In the woods, Brienne tells [[sansa-stark|Sansa]] about her encounter with Sansa’s sister [[arya-stark|Arya]]. Sansa is reluctant to talk about her time under [[ramsay-snow|Ramsay]] at Winterfell, but admits that she ought to have accepted Brienne’s help sooner. Then [[theon-greyjoy|Theon]] decides to go home instead of riding on with them to Castle Black. He tells Sansa that Brienne and [[podrick-payne|Podrick]] will look after her better than he could, asks for one of the horses, and embraces Sansa before leaving.',
+      },
+    ),
+    onScreen(
+      [54, 344],
+      { it: 'Nessun perdono', en: 'No forgiveness' },
+      {
+        it: 'Brienne arriva a Castello Nero con [[sansa-stark|Sansa]] e [[podrick-payne|Podrick]], e lì Sansa ritrova il fratellastro [[jon-snow|Jon]]. Più tardi Brienne interrompe una conversazione tra [[davos-seaworth|Davos]] e [[melisandre|Melisandre]], nei quali riconosce i vecchi compagni di [[stannis-baratheon|Stannis]]. Ancora amareggiata per la morte di re [[renly-baratheon|Renly]], Brienne avverte Melisandre che quella morte non è dimenticata né perdonata. Racconta loro anche di aver giustiziato Stannis con le proprie mani, dopo che lui aveva ammesso di aver usato la magia del sangue per uccidere Renly.',
+        en: 'Brienne rides into Castle Black with [[sansa-stark|Sansa]] and [[podrick-payne|Podrick]], and there Sansa is reunited with her half-brother [[jon-snow|Jon]]. Later Brienne interrupts a conversation between [[davos-seaworth|Davos]] and [[melisandre|Melisandre]], recognising them as [[stannis-baratheon|Stannis]]’s former companions. Still bitter over the death of King [[renly-baratheon|Renly]], Brienne warns Melisandre that his death is neither forgotten nor forgiven. She also tells them that she executed Stannis herself, after he admitted using blood magic to kill Renly.',
+      },
+    ),
+    onScreen(
+      [55, 307],
+      { it: 'In missione a Delta delle Acque', en: 'A mission to Riverrun' },
+      {
+        it: 'Brienne accompagna [[sansa-stark|Sansa]] a Città della Talpa, dove Sansa affronta [[petyr-baelish|Ditocorto]] e minaccia di farlo uccidere da Brienne. Tornata a Castello Nero, Brienne partecipa al consiglio di guerra con Sansa, [[podrick-payne|Podrick]], [[jon-snow|Jon]], [[davos-seaworth|Davos]], [[melisandre|Melisandre]], [[tormund|Tormund]] ed [[eddison-tollett|Edd]]. Sansa rivela che il prozio [[brynden-tully|Brynden Tully]] ha ripreso Delta delle Acque, e incarica Brienne e Podrick di ottenere l’aiuto di Brynden, mentre gli altri partono per radunare un esercito.',
+        en: 'Brienne accompanies [[sansa-stark|Sansa]] to Mole’s Town, where Sansa confronts [[petyr-baelish|Littlefinger]] and threatens to have Brienne kill him. Back at Castle Black, Brienne attends the council of war with Sansa, [[podrick-payne|Podrick]], [[jon-snow|Jon]], [[davos-seaworth|Davos]], [[melisandre|Melisandre]], [[tormund|Tormund]] and [[eddison-tollett|Edd]]. Sansa reveals that her great-uncle [[brynden-tully|Brynden Tully]] has retaken Riverrun, and tasks Brienne and Podrick with winning Brynden’s help, while the others leave to build an army.',
       },
     ),
   ],
@@ -2925,6 +3048,31 @@ export const season2Chronicles = {
         en: 'After King Euron’s fleet has taken the Shield Islands, Asha’s uncle [[victarion-greyjoy|Victarion]] remembers the kingsmoot on Old Wyk, where the captains chose her other uncle, [[euron-greyjoy|Euron]], as king. Lord Baelor Blacktyde, who refused to acknowledge Euron after the kingsmoot, was captured with Victarion’s help and paid for it with his life. Asha, however, escaped the Iron Islands with those loyal to her.',
       },
     ),
+    // The sixth stage, the North (#1974).
+    inBooks(
+      [52, 298],
+      { it: 'L’attacco del bosco', en: 'The woods attack' },
+      {
+        it: 'A Deepwood Motte Asha scopre che Moat Cailin è caduta nelle mani di [[ramsay-snow|Ramsay]], la cui lettera è scritta con il sangue degli uomini di ferro e arriva con un pezzo di pelle del fratello di Asha, [[theon-greyjoy|Theon]]. Ha già ricevuto un messaggio di [[stannis-baratheon|Stannis]] che le chiede omaggio. Lo zio Euron l’ha data in sposa in sua assenza, perciò non può tornare a casa. Quando i difensori sorprendono alcuni uomini dei clan che scalano le mura, un sopravvissuto rivela che stanno arrivando tremila uomini. Asha cerca di fuggire verso le navi, ma gli uomini del Nord, coperti di arbusti e rami, raggiungono il suo gruppo nei boschi. Nella battaglia Asha viene separata da Qarl, che combatteva schiena contro schiena con lei, e un’ascia la colpisce alla testa.',
+        en: 'At Deepwood Motte, Asha learns that Moat Cailin has fallen to [[ramsay-snow|Ramsay]], whose letter is written in ironborn blood and comes with a piece of her brother [[theon-greyjoy|Theon]]’s skin. She has already had a message from [[stannis-baratheon|Stannis]] asking for homage. Her uncle Euron has married her off in her absence, so she cannot go home. When the defenders catch some clansmen scaling the walls, a survivor reveals that three thousand men are coming. Asha tries to flee to her ships, but northmen covered in shrubs and branches catch her party in the woods. In the battle she is separated from Qarl, who has been fighting back to back with her, and an axe strikes her head.',
+      },
+    ),
+    inBooks(
+      [57, 314],
+      { it: 'Il trofeo del re', en: 'The king’s prize' },
+      {
+        it: 'Asha ha piegato il ginocchio davanti a [[stannis-baratheon|Stannis]] a Deepwood Motte, e in cambio lui risparmia i suoi uomini di ferro e li imprigiona lì. In catene, Asha viaggia in coda alla colonna dei carri mentre Stannis marcia su Grande Inverno, per essere mostrata come sua prigioniera. Quando cerca di trattare con lui, impara a non parlare del fratello del re, [[robert-baratheon|Robert]]. Le tempeste di neve rallentano la marcia: dopo trenta giorni non hanno ancora raggiunto Grande Inverno. L’esercito si accampa in un villaggio di contadini tra i laghi, bloccato dalla neve e affamato, e Stannis si fa scarno.',
+        en: 'Asha has bent the knee to [[stannis-baratheon|Stannis]] at Deepwood Motte, and in return he spares her ironborn and imprisons them there. Chained, she travels at the back of his baggage train as he marches on Winterfell, to be shown off as his captive. When she tries to treat with him, she learns not to speak of his brother [[robert-baratheon|Robert]]. Snowstorms slow the march: after thirty days they have still not reached Winterfell. The host makes camp at a crofters’ village between the lakes, locked in by snow and starving, and Stannis grows gaunt.',
+      },
+    ),
+    inBooks(
+      [54, 334],
+      { it: 'I quattro cannibali', en: 'The four cannibals' },
+      {
+        it: 'Asha è ancora prigioniera nel campo di [[stannis-baratheon|Stannis]], bloccato dalla neve tra i laghi. Dopo diciannove giorni di neve gli uomini sono affamati, e quattro di loro vengono sorpresi a mangiare un morto. Gli uomini della regina vogliono bruciarli in sacrificio al Signore della Luce, e Stannis lo permette. [[arnolf-karstark|Arnolf Karstark]] si è unito al campo con i suoi uomini. Poi arrivano dei cavalieri da Grande Inverno, con un uomo distrutto e invecchiato che Asha non riconosce, finché lui non le rivela di essere suo fratello [[theon-greyjoy|Theon]].',
+        en: 'Asha is still a prisoner in the snowbound camp of [[stannis-baratheon|Stannis]] between the lakes. After nineteen days of snow the men are starving, and four of them are caught eating a dead man. The queen’s men mean to burn the four as a sacrifice to the Lord of Light, and Stannis allows it. [[arnolf-karstark|Arnolf Karstark]] has joined the camp with his men. Then riders arrive from Winterfell, bringing a broken, aged man whom Asha fails to recognise, until he reveals that he is her brother [[theon-greyjoy|Theon]].',
+      },
+    ),
   ],
   'aeron-greyjoy': [
     inBooks(
@@ -3136,6 +3284,15 @@ export const season2Chronicles = {
       {
         it: 'Con gli uomini del Nord ammassati fuori da Grande Inverno, [[theon-greyjoy|Theon]] raduna i suoi uomini di ferro nel cortile e offre loro una scelta: lasciarlo o morire al suo fianco. Nessuno risponde, finché Wex non passa dalla parte di Theon. [[black-lorren|Black Lorren]] e altri lo seguono, mentre gli altri lasciano il castello. Poco dopo gli uomini di Forte Terrore prendono Grande Inverno e lo danno alle fiamme.',
         en: 'With the northmen massing outside Winterfell, [[theon-greyjoy|Theon]] assembles his ironborn in the yard and offers them a choice: leave him, or die beside him. No one answers until Wex steps over to Theon’s side. [[black-lorren|Black Lorren]] and others follow him, while the rest leave the castle. Soon after, men from the Dreadfort take Winterfell and put it to the torch.',
+      },
+    ),
+    // The sixth stage, the North (#1974).
+    inBooks(
+      [60, 301],
+      { it: 'Il pugnale sulla mappa', en: 'The dagger on the map' },
+      {
+        it: 'A Porto Bianco lord [[wyman-manderly|Wyman Manderly]] fa chiamare Wex, lo scudiero muto di [[theon-greyjoy|Theon]], perché incontri [[davos-seaworth|Davos]]. Wex è sopravvissuto al sacco di Grande Inverno nascondendosi nel parco degli dèi, e mostra loro ciò che ha visto: [[ramsay-snow|Ramsay]] ha ucciso [[rodrik-cassel|Rodrik Cassel]], e sei persone sono sopravvissute, tra cui due figli di Eddard Stark. Quattro sono andate a nord e due da un’altra parte. Quando Wyman gli chiede dove siano andate, Wex lancia un pugnale sul punto della mappa.',
+        en: 'At White Harbor, Lord [[wyman-manderly|Wyman Manderly]] summons Wex, the mute squire of [[theon-greyjoy|Theon]], to meet [[davos-seaworth|Davos]]. Wex survived the sack of Winterfell by hiding in the godswood, and he shows them what he saw: [[ramsay-snow|Ramsay]] murdered [[rodrik-cassel|Rodrik Cassel]], and six people survived, two of them sons of Eddard Stark. Four went north and two another way. When Wyman asks where they went, Wex throws a dagger at the spot on the map.',
       },
     ),
   ],
@@ -3446,6 +3603,95 @@ export const season2Chronicles = {
         en: '[[stannis-baratheon|Stannis]]’s army, worn out and without horses, reaches Winterfell and prepares to lay siege. Before it can, the Bolton horse rides out of the castle and easily routs Stannis’s tired men. After the battle Ramsay finishes off the few Baratheon soldiers still alive and heads back to Winterfell, where [[sansa-stark|Sansa]] and [[theon-greyjoy|Theon]], on the walls, have nowhere left to go.',
       },
     ),
+    // The sixth stage, the North (#1974).
+    onScreen(
+      [51, 318],
+      { it: 'In pasto ai cani', en: 'Food for the hounds' },
+      {
+        it: 'Ramsay è accanto al corpo di [[myranda|Myranda]] con il maestro, e ricorda la prima volta che l’ha incontrata: gli altri avevano paura di lui, maestro compreso, ma lei no. Il maestro chiede se seppellirla o bruciarla, e Ramsay ordina di darla in pasto ai cani. Poi [[roose-bolton|Roose]] chiede a Ramsay se attaccare l’esercito allo stremo di [[stannis-baratheon|Stannis]] lo faccia sentire un vincitore, ora che hanno perso [[sansa-stark|Sansa]]. Un esercito dei Lannister potrebbe travolgerli, e Sansa serve loro per radunare il Nord. Ramsay dice che i suoi uomini migliori le stanno dando la caccia. Roose avverte che, se lei non verrà ritrovata, sarà il figlio che la moglie di Roose porta in grembo a diventare l’erede al posto di Ramsay.',
+        en: 'Ramsay stands over [[myranda|Myranda]]’s body with the maester and recalls the first time he met her: others feared him, the maester included, but she did not. The maester asks whether to bury her or burn her, and Ramsay orders her fed to the hounds. Then [[roose-bolton|Roose]] asks whether attacking [[stannis-baratheon|Stannis]]’s struggling army makes Ramsay feel like a winner, now that they have lost [[sansa-stark|Sansa]]. A Lannister army could overwhelm them, and they need Sansa to rally the North. Ramsay says that his best men are hunting her. Roose warns that if she is not found, the son Roose’s wife is carrying will be heir in Ramsay’s place.',
+      },
+    ),
+    onScreen(
+      [52, 344],
+      { it: 'Il primogenito', en: 'The firstborn' },
+      {
+        it: 'A un consiglio a Grande Inverno, Ramsay propone di assaltare Castello Nero per riprendersi [[sansa-stark|Sansa]] e uccidere [[jon-snow|Jon Snow]]. [[roose-bolton|Roose]] avverte che attaccare i Guardiani della notte metterebbe tutto il Nord contro Casa Bolton, e che metterà da parte Ramsay se il figlio non agirà con più giudizio. Poi il maestro [[wolkan|Wolkan]] annuncia che lady [[walda-frey|Walda]] ha dato alla luce un maschio. Roose assicura al figlio che sarà sempre trattato come il suo primogenito. Ramsay ringrazia il padre e lo pugnala a morte. Da nuovo lord Bolton, Ramsay ordina a Wolkan di annunciare che Roose è stato avvelenato dai nemici, poi dà in pasto ai cani Walda e il neonato.',
+        en: 'At a council at Winterfell, Ramsay suggests storming Castle Black to take back [[sansa-stark|Sansa]] and kill [[jon-snow|Jon Snow]]. [[roose-bolton|Roose]] warns that attacking the Night’s Watch would turn the whole North against House Bolton, and that he will cast Ramsay aside if Ramsay does not act more sensibly. Then Maester [[wolkan|Wolkan]] announces that Lady [[walda-frey|Walda]] has given birth to a boy. Roose assures Ramsay that Ramsay will always be treated as his firstborn. Ramsay thanks his father and stabs him to death. As the new Lord Bolton, Ramsay orders Wolkan to announce that Roose was poisoned by their enemies, then feeds Walda and the baby to his hounds.',
+      },
+    ),
+    onScreen(
+      [53, 284],
+      { it: 'Un dono dall’Ultimo Focolare', en: 'A gift from Last Hearth' },
+      {
+        it: 'A Grande Inverno Ramsay riceve [[smalljon-umber|Smalljon Umber]], venuto ad allearsi con i Bolton contro [[jon-snow|Jon Snow]] e i bruti. Parlano dei loro padri, e Ramsay sostiene che [[roose-bolton|Roose]] è stato avvelenato dai nemici, ma Smalljon non gli crede. Smalljon si rifiuta di inginocchiarsi, perché Roose ha tradito [[robb-stark|Robb Stark]], ma porta a Ramsay un dono: due prigionieri incappucciati, [[osha|Osha]] e il figlio più giovane di Ned Stark, [[rickon-stark|Rickon]]. Quando Ramsay chiede una prova, un uomo degli Umber porta la testa mozzata del meta-lupo [[shaggydog|Cagnaccio]], e Ramsay dà a Rickon il bentornato a casa.',
+        en: 'At Winterfell, Ramsay receives [[smalljon-umber|Smalljon Umber]], who has come to ally with the Boltons against [[jon-snow|Jon Snow]] and the wildlings. They talk about their fathers, and Ramsay claims that [[roose-bolton|Roose]] was poisoned by his enemies, which the Smalljon does not believe. The Smalljon refuses to kneel, since Roose betrayed [[robb-stark|Robb Stark]], but brings Ramsay a gift: two hooded prisoners, [[osha|Osha]] and Ned Stark’s youngest son, [[rickon-stark|Rickon]]. When Ramsay asks for proof, an Umber man brings in the severed head of the direwolf [[shaggydog|Shaggydog]], and Ramsay welcomes Rickon home.',
+      },
+    ),
+    onScreen(
+      [54, 341],
+      { it: 'Mele e una lettera', en: 'Apples and a letter' },
+      {
+        it: 'A Grande Inverno [[osha|Osha]] viene portata davanti a Ramsay, che dice che [[rickon-stark|Rickon]] per lui ha un valore, mentre lei forse no. Osha rinnega gli Stark e cerca di sedurlo, mentre tenta di prendere il coltello con cui lui sbucciava le mele. Ramsay le racconta che [[theon-greyjoy|Theon]] ha confessato tutto, anche di come lei aveva sedotto Theon per liberare Rickon e [[bran-stark|Bran]]. Quando Osha si avventa su di lui, Ramsay le taglia la gola e torna alla sua mela. Poi la lettera di Ramsay raggiunge [[jon-snow|Jon]] a Castello Nero: Ramsay ha con sé Rickon e pretende che [[sansa-stark|Sansa]] gli venga restituita, altrimenti massacrerà i bruti e darà Jon e Rickon in pasto ai cani.',
+        en: 'At Winterfell, [[osha|Osha]] is brought before Ramsay, who says that [[rickon-stark|Rickon]] has value to him but she may not. Osha denounces the Starks and tries to seduce him, reaching for the knife he has been using to peel apples. Ramsay tells her that [[theon-greyjoy|Theon]] confessed everything, including how she seduced Theon to free Rickon and [[bran-stark|Bran]]. When she lunges, he slashes her throat and goes back to his apple. Then Ramsay’s letter reaches [[jon-snow|Jon]] at Castle Black: Ramsay holds Rickon, and demands that [[sansa-stark|Sansa]] be returned to him, or he will slaughter the wildlings and feed Jon and Rickon to his dogs.',
+      },
+    ),
+    onScreen(
+      [59, 344],
+      { it: 'L’ultimo gioco', en: 'The last game' },
+      {
+        it: 'Al colloquio Ramsay offre il perdono a [[jon-snow|Jon]] e ai suoi uomini del Nord se gli consegneranno [[sansa-stark|Sansa]], e rifiuta di risolvere la questione in duello. Il giorno della battaglia taglia le corde di [[rickon-stark|Rickon]], dice al ragazzo di correre dal fratello e uccide Rickon con una freccia poco prima che Jon lo raggiunga. Gli arcieri di Ramsay scagliano una raffica dopo l’altra nella mischia, uccidendo anche i suoi uomini, e il suo muro di scudi accerchia l’esercito di Jon finché non arrivano i cavalieri della Valle. Ramsay si ritira dentro Grande Inverno, ma un gigante sfonda le porte. Jon para le frecce di Ramsay con uno scudo e lo picchia a sangue. Quella notte, ai canili, Sansa si allontana mentre i cani affamati di Ramsay cominciano a sbranarlo.',
+        en: 'At the parley Ramsay offers to pardon [[jon-snow|Jon]] and his northmen if they hand over [[sansa-stark|Sansa]], and refuses to settle the matter in single combat. On the day of the battle he cuts [[rickon-stark|Rickon]]’s bonds, tells the boy to run to his brother, and shoots Rickon dead just before Jon reaches him. Ramsay’s archers fire volley after volley into the melee, killing his own men too, and his shield wall surrounds Jon’s army until the knights of the Vale arrive. Ramsay retreats into Winterfell, but a giant breaks down the gates. Jon blocks Ramsay’s arrows with a shield and beats him bloody. That night, in the kennels, Sansa walks away as Ramsay’s starving hounds begin to tear him apart.',
+      },
+    ),
+    inBooks(
+      [53, 284],
+      { it: 'In partenza per la guerra', en: 'Riding to war' },
+      {
+        it: 'A Forte Terrore Ramsay riceve [[arnolf-karstark|Arnolf Karstark]] e Hother Umber, e manda [[big-walder-frey|Big Walder]] e [[little-walder-frey|Little Walder]] a prendere Reek nelle segrete. Ramsay deride il prigioniero distrutto davanti agli ospiti, e Arnolf riconosce in lui [[theon-greyjoy|Theon]], il pupillo degli Stark. Reek considera Ramsay un padrone misericordioso. Ramsay gli promette un bagno, perché sta per partire per la guerra e gli serve l’aiuto di Reek per portare a casa la sua sposa vergine.',
+        en: 'At the Dreadfort, Ramsay receives [[arnolf-karstark|Arnolf Karstark]] and Hother Umber, and has [[big-walder-frey|Big Walder]] and [[little-walder-frey|Little Walder]] bring Reek up from the dungeons. Ramsay taunts the broken prisoner in front of his guests, and Arnolf recognises him as [[theon-greyjoy|Theon]], Stark’s ward. Reek thinks of Ramsay as a merciful master. Ramsay promises Reek a bath, because he is going to war and Reek must help him fetch his maiden bride.',
+      },
+    ),
+    inBooks(
+      [53, 292],
+      { it: 'La caduta di Moat Cailin', en: 'The fall of Moat Cailin' },
+      {
+        it: 'Ramsay manda [[theon-greyjoy|Theon]] sotto una bandiera di pace dagli uomini di ferro affamati di Moat Cailin, con le condizioni di resa. La guarnigione si arrende in cambio di promesse di cibo e di pace, e Ramsay fa uccidere tutti e impalarli lungo la strada. Soddisfatto del successo di Reek, gli offre una ricompensa a scelta. Reek chiede soltanto vino forte, e Ramsay lo umilia promuovendolo al rango di cane. Poi arriva [[roose-bolton|Roose]] con gli uomini dei Frey e con la ragazza che Ramsay dovrà sposare come Arya Stark, che Theon sa essere [[jeyne-poole|Jeyne Poole]].',
+        en: 'Ramsay sends [[theon-greyjoy|Theon]] under a peace banner to the starving ironborn of Moat Cailin, with terms of surrender. The garrison yields on promises of food and peace, and Ramsay has every man killed and staked along the road. Pleased with Reek’s success, he offers a reward of Reek’s choosing. Reek asks only for strong wine, and Ramsay humiliates him by promoting him to the rank of a dog. Then [[roose-bolton|Roose]] arrives with Frey men and the girl Ramsay is to marry as Arya Stark, whom Theon knows to be [[jeyne-poole|Jeyne Poole]].',
+      },
+    ),
+    inBooks(
+      [55, 304],
+      { it: 'Il rimprovero di un padre', en: 'A father’s reproach' },
+      {
+        it: 'A Città delle Tombe Ramsay torna dalla ricerca di alcuni Frey scomparsi e lancia a [[theon-greyjoy|Theon]] una testa mozzata in putrefazione. Al banchetto [[roose-bolton|Roose]] rimprovera al figlio di attirare l’attenzione con i suoi divertimenti crudeli: gli uomini del Nord disprezzano i loro alleati e accettano Casa Bolton solo a malincuore. Roose zittisce con rabbia Ramsay, che parla apertamente del proprio ruolo nel sacco di Grande Inverno. Poi Roose dice che [[stannis-baratheon|Stannis]] ha lasciato la Barriera, e che Ramsay sposerà la sua promessa a Grande Inverno, non a Città delle Tombe. Roose porta via Theon, e Ramsay ordina a Theon di riferirgli tutto e di non dire nulla di come è stato trattato.',
+        en: 'At Barrowton, Ramsay returns from searching for some missing Freys and throws [[theon-greyjoy|Theon]] a rotting severed head. At the feast [[roose-bolton|Roose]] reproaches Ramsay for drawing attention with his cruel amusements: the northmen despise their allies and accept House Bolton only grudgingly. Roose angrily silences Ramsay for openly discussing his part in the sack of Winterfell. Then Roose says that [[stannis-baratheon|Stannis]] has left the Wall, and that Ramsay will wed his bride at Winterfell, not Barrowton. Roose takes Theon away, and Ramsay tells Theon to report everything and say nothing about his treatment.',
+      },
+    ),
+    inBooks(
+      [60, 309],
+      { it: 'Nozze nel parco degli dèi', en: 'A wedding in the godswood' },
+      {
+        it: 'Con un gelo pungente su Grande Inverno e [[stannis-baratheon|Stannis]] in marcia, Ramsay sposa nel parco degli dèi del castello la ragazza presentata come Arya Stark. È [[jeyne-poole|Jeyne Poole]], ed è [[theon-greyjoy|Theon]] ad accompagnarla all’altare. Un bardo di nome Abel arriva senza essere invitato, con sei donne, per suonare alle nozze. Dopo il banchetto nella sala grande, Ramsay chiama Theon nelle sue stanze nella Grande Fortezza, gli fa tagliare con un coltello i vestiti di Jeyne e gli ordina di prepararla per la notte di nozze.',
+        en: 'With a hard frost on Winterfell and [[stannis-baratheon|Stannis]] on the march, Ramsay marries the girl presented as Arya Stark in the castle’s godswood. She is [[jeyne-poole|Jeyne Poole]], and [[theon-greyjoy|Theon]] gives her away. A bard named Abel arrives uninvited with six women to perform for the wedding. After the feast in the Great Hall, Ramsay calls Theon to his chambers in the Great Keep, makes him cut away Jeyne’s clothes with a knife and orders him to prepare her for bedding.',
+      },
+    ),
+    inBooks(
+      [51, 323],
+      { it: 'Sangue nella sala grande', en: 'Blood in the Great Hall' },
+      {
+        it: 'Nella sala grande di Grande Inverno Hosteen Frey annuncia che [[little-walder-frey|Little Walder]] è stato ucciso, e [[big-walder-frey|Big Walder]] accusa gli uomini dei Manderly. Quando lord Wyman Manderly insulta il ragazzo morto e Casa Frey, Hosteen lo aggredisce, e scoppia una rissa sanguinosa. Tra i morti c’è Luton, uno degli uomini di Ramsay. Ramsay e [[roose-bolton|Roose]] fermano la rissa, dicendo ai lord di rivolgere la loro rabbia contro [[stannis-baratheon|Stannis]]. Quella stessa notte [[theon-greyjoy|Theon]] e le donne di Abel portano la sposa di Ramsay fuori dalla sua stanza, e Theon salta con lei dagli spalti.',
+        en: 'In the Great Hall of Winterfell, Hosteen Frey announces that [[little-walder-frey|Little Walder]] has been killed, and [[big-walder-frey|Big Walder]] blames the Manderly men. When Lord Wyman Manderly insults the dead boy and House Frey, Hosteen attacks him, and a bloody fight breaks out. One of the dead is Luton, one of Ramsay’s men. Ramsay and [[roose-bolton|Roose]] quell the fight, telling the lords to turn their anger on [[stannis-baratheon|Stannis]]. That same night, [[theon-greyjoy|Theon]] and Abel’s women take Ramsay’s bride out of her room, and Theon jumps with her from the battlements.',
+      },
+    ),
+    inBooks(
+      [52, 341],
+      { it: 'Una lettera per Castello Nero', en: 'A letter to Castle Black' },
+      {
+        it: 'Ramsay scrive a [[jon-snow|Jon]] a Castello Nero. Nella lettera sostiene che [[stannis-baratheon|Stannis]] è morto dopo una battaglia di sette giorni, di tenere prigioniero [[mance-rayder|Mance Rayder]] e di aver scuoiato le mogli di lancia venute con Mance. Ramsay rivuole la sua sposa. Pretende anche [[theon-greyjoy|Theon]], [[melisandre|Melisandre]], [[val|Val]], il bambino che Ramsay crede figlio di Mance, e la regina [[selyse-baratheon|Selyse]] con la figlia [[shireen-baratheon|Shireen]]. Per questa lettera Jon decide di andare di persona a Grande Inverno e di far rispondere Ramsay delle sue parole.',
+        en: 'Ramsay writes to [[jon-snow|Jon]] at Castle Black. In his letter he claims that [[stannis-baratheon|Stannis]] is dead after a battle of seven days, that he holds [[mance-rayder|Mance Rayder]] captive, and that he has flayed the spearwives who came with Mance. Ramsay wants his bride back. He also demands [[theon-greyjoy|Theon]], [[melisandre|Melisandre]], [[val|Val]], the baby Ramsay takes for Mance’s son, and Queen [[selyse-baratheon|Selyse]] and her daughter [[shireen-baratheon|Shireen]]. The letter makes Jon decide to ride to Winterfell himself and make Ramsay answer for his words.',
+      },
+    ),
   ],
   'big-walder-frey': [
     inBooks(
@@ -3462,6 +3708,31 @@ export const season2Chronicles = {
       {
         it: 'Un corvo porta la notizia che Robb ha vinto una battaglia a Oxcross, e che [[stevron-frey|ser Stevron Frey]], l’erede dei Gemelli, è morto. Big Walder dice che conta solo [[tywin-lannister|lord Tywin]], e la cosa turba [[bran-stark|Bran]]. Nessuno dei due Walder piange lo zio, che era vecchissimo e sempre stanco. Quando [[little-walder-frey|Little Walder]] chiede chi sia l’erede adesso, Big Walder elenca la linea di successione, a cominciare dal figlio maggiore di Stevron. Il maestro [[luwin|Luwin]] dice ai ragazzi che dovrebbero vergognarsi.',
         en: 'A raven brings word that Robb has won a battle at Oxcross, and that Ser [[stevron-frey|Stevron Frey]], the heir to the Twins, has died. Big Walder says that only Lord [[tywin-lannister|Tywin]] matters, which troubles [[bran-stark|Bran]]. Neither Walder grieves for their uncle, who was very old and always tired. When [[little-walder-frey|Little Walder]] asks who is heir now, Big Walder recites the line of succession, starting with Stevron’s eldest son. Maester [[luwin|Luwin]] tells the boys they should be ashamed.',
+      },
+    ),
+    // The sixth stage, the North (#1974).
+    inBooks(
+      [53, 284],
+      { it: 'A prendere Reek', en: 'Fetching Reek' },
+      {
+        it: 'A Forte Terrore Big Walder e il cugino [[little-walder-frey|Little Walder]] scendono nelle segrete ed entrano nella cella di un prigioniero debole e maleodorante che si fa chiamare Reek. L’uomo distrutto ha paura dei due ragazzi di otto anni. Lo portano da [[ramsay-snow|Ramsay]], che è con [[arnolf-karstark|Arnolf Karstark]] e Hother Umber, e Arnolf riconosce nel prigioniero [[theon-greyjoy|Theon]], il pupillo degli Stark.',
+        en: 'At the Dreadfort, Big Walder and his cousin [[little-walder-frey|Little Walder]] go down to the dungeons and enter the cell of a weak, foul-smelling prisoner who calls himself Reek. The broken man fears even these two boys of eight. They bring him up to [[ramsay-snow|Ramsay]], who is with [[arnolf-karstark|Arnolf Karstark]] and Hother Umber, and Arnolf recognises the prisoner as [[theon-greyjoy|Theon]], Stark’s ward.',
+      },
+    ),
+    inBooks(
+      [55, 304],
+      { it: 'Lord Snow', en: 'Lord Snow' },
+      {
+        it: 'A Città delle Tombe [[ramsay-snow|Ramsay]] e i suoi uomini tornano dalla ricerca di alcuni Frey scomparsi, e Ramsay lancia a [[theon-greyjoy|Theon]] una testa mozzata in putrefazione. A Theon viene ordinato di sistemare i cavalli, e Big Walder lo segue. Theon nota che Big Walder non ha la cattiveria del cugino. Quando Theon chiede di chi fosse la testa, Big Walder risponde che era solo di un vecchio che aveva chiamato Ramsay “lord Snow”.',
+        en: 'At Barrowton, [[ramsay-snow|Ramsay]] and his men return from searching for some missing Freys, and Ramsay throws [[theon-greyjoy|Theon]] a rotting severed head. Theon is ordered to put away the horses, and Big Walder follows him. Theon notes that Big Walder does not share his cousin’s malice. When Theon asks whose head it was, Big Walder answers that it belonged to just an old man who called Ramsay “Lord Snow”.',
+      },
+    ),
+    inBooks(
+      [51, 323],
+      { it: 'L’argento dovuto', en: 'Silver owed' },
+      {
+        it: 'Nella sala grande di Grande Inverno Hosteen Frey annuncia che [[little-walder-frey|Little Walder]], il cugino di Big Walder, è stato ucciso. Big Walder accusa gli uomini dei Manderly, dicendo che il ragazzo era uscito a riscuotere dell’argento che gli era dovuto. La lite diventa una rissa sanguinosa tra i Frey e gli uomini di Porto Bianco, finché [[roose-bolton|Roose]] e [[ramsay-snow|Ramsay]] non dicono ai lord di rivolgere la loro rabbia contro [[stannis-baratheon|Stannis]].',
+        en: 'In the Great Hall of Winterfell, Hosteen Frey announces that [[little-walder-frey|Little Walder]], Big Walder’s cousin, has been killed. Big Walder blames the Manderly men, saying that the boy went out to collect some silver owed to him. The quarrel turns into a bloody fight between the Freys and the White Harbor men, until [[roose-bolton|Roose]] and [[ramsay-snow|Ramsay]] tell the lords to turn their anger on [[stannis-baratheon|Stannis]].',
       },
     ),
   ],
@@ -3482,6 +3753,23 @@ export const season2Chronicles = {
         en: 'When a raven brings news of Robb’s victory at Oxcross and of the death of Ser [[stevron-frey|Stevron Frey]], Little Walder shows no grief for his old uncle. He asks who is heir now, and his cousin [[big-walder-frey|Big Walder]] lists the line of succession at the Twins for him. Little Walder thinks the new heir too old, and asks whether he himself might be lord one day. Maester [[luwin|Luwin]] tells the boys they should be ashamed.',
       },
     ),
+    // The sixth stage, the North (#1974).
+    inBooks(
+      [53, 284],
+      { it: 'Giù nelle segrete', en: 'Into the dungeons' },
+      {
+        it: 'A Forte Terrore Little Walder e il cugino [[big-walder-frey|Big Walder]] scendono nelle segrete, alla cella del prigioniero chiamato Reek. L’uomo distrutto si rannicchia terrorizzato davanti ai due Frey di otto anni. I ragazzi lo portano da [[ramsay-snow|Ramsay]], che lo deride davanti ad [[arnolf-karstark|Arnolf Karstark]] e a Hother Umber, e Arnolf riconosce nel prigioniero [[theon-greyjoy|Theon]], il pupillo degli Stark.',
+        en: 'At the Dreadfort, Little Walder and his cousin [[big-walder-frey|Big Walder]] go down to the dungeons, to the cell of the prisoner called Reek. The broken man cowers in terror before the two eight-year-old Freys. The boys bring him up to [[ramsay-snow|Ramsay]], who taunts him in front of [[arnolf-karstark|Arnolf Karstark]] and Hother Umber, and Arnolf recognises the prisoner as [[theon-greyjoy|Theon]], Stark’s ward.',
+      },
+    ),
+    inBooks(
+      [51, 323],
+      { it: 'Trovato morto', en: 'Found dead' },
+      {
+        it: 'A Grande Inverno, bloccata dalla neve, Little Walder viene ucciso. Nella sala grande lo zio Hosteen Frey annuncia la morte, e [[big-walder-frey|Big Walder]] accusa gli uomini dei Manderly, dicendo che Little Walder era uscito a riscuotere dell’argento che gli era dovuto. Quando lord Wyman Manderly insulta il ragazzo morto e Casa Frey, Hosteen aggredisce lord Wyman, e scoppia una rissa sanguinosa finché [[roose-bolton|Roose]] e [[ramsay-snow|Ramsay]] non la fermano.',
+        en: 'At snowbound Winterfell, Little Walder is killed. In the Great Hall his uncle Hosteen Frey announces the death, and [[big-walder-frey|Big Walder]] blames the Manderly men, saying that Little Walder went out to collect silver owed to him. When Lord Wyman Manderly insults the dead boy and House Frey, Hosteen attacks Lord Wyman, and a bloody fight breaks out until [[roose-bolton|Roose]] and [[ramsay-snow|Ramsay]] stop it.',
+      },
+    ),
   ],
   'wyman-manderly': [
     inBooks(
@@ -3498,6 +3786,47 @@ export const season2Chronicles = {
       {
         it: 'Dopo la festa del raccolto il bastardo di [[roose-bolton|Roose Bolton]] ha preso con la forza in moglie [[donella-hornwood|lady Hornwood]], e Wyman Manderly ne ha occupato il castello per proteggerlo. Ora [[rodrik-cassel|ser Rodrik]] è tornato da est con un prigioniero accusato di averla uccisa. Uomini dei Manderly e dei Bolton si battono per le terre degli Hornwood, e Rodrik non ha la forza di fermarli.',
         en: 'After the harvest feast the bastard of [[roose-bolton|Roose Bolton]] took [[donella-hornwood|Lady Hornwood]] as his wife by force, and Wyman Manderly took her castle to keep it safe. Now Ser [[rodrik-cassel|Rodrik]] has come back from the east with a prisoner held for her murder. Manderly and Bolton men are fighting over the Hornwood, and Rodrik does not have the strength to stop them.',
+      },
+    ),
+    // The sixth stage, the North (#1974).
+    onScreen(
+      [60, 344],
+      { it: 'Il Lupo Bianco', en: 'The White Wolf' },
+      {
+        it: 'Nella sala grande di Grande Inverno la giovane [[lyanna-mormont|Lyanna Mormont]] ricorda a lord Wyman che il figlio di lui è stato assassinato alle Nozze Rosse, eppure lui ha rifiutato la chiamata degli Stark. Wyman si alza e ammette che Lyanna parla con durezza, ma dice il vero. Dopo che suo figlio è morto per il Giovane Lupo, ha ignorato la chiamata di [[jon-snow|Jon]] per non far morire altri Manderly per una causa persa, ma ha sbagliato: Jon ha vendicato le Nozze Rosse. Wyman proclama Jon Lupo Bianco, Re del Nord, sguaina la spada e si inginocchia, e [[robett-glover|Robett Glover]] e gli altri lord lo seguono.',
+        en: 'In the great hall of Winterfell, the young [[lyanna-mormont|Lyanna Mormont]] reminds Lord Wyman that his son was murdered at the Red Wedding, yet he refused the Stark summons. Wyman stands and admits that she speaks harshly but truly. After his son died for the Young Wolf, he ignored [[jon-snow|Jon]]’s call to keep more Manderlys from dying for a lost cause, but he was wrong: Jon has avenged the Red Wedding. Wyman names Jon the White Wolf, the King in the North, bares his sword and kneels, and [[robett-glover|Robett Glover]] and the other lords follow.',
+      },
+    ),
+    inBooks(
+      [60, 291],
+      { it: 'La Corte del Tritone', en: 'The Merman’s Court' },
+      {
+        it: 'Nella Corte del Tritone di Porto Bianco lord Wyman riceve [[davos-seaworth|Davos]], che gli chiede di allearsi con [[stannis-baratheon|Stannis]]. A corte ci sono degli inviati dei Frey, che hanno riportato i resti di [[wendel-manderly|Wendel]], il figlio di Wyman. Sostengono che alle Nozze Rosse [[robb-stark|Robb Stark]] si sia trasformato in lupo e abbia ucciso Wendel. Davos dubita del loro racconto, e uno dei Frey lo sfida, ma Wyman impedisce lo scontro. La giovane nipote di Wyman prende apertamente posizione contro i Frey. Poi lord Wyman chiede la testa di Davos, e lo fa trascinare nella Tana del Lupo come traditore, sotto gli occhi dei Frey.',
+        en: 'In the Merman’s Court at White Harbor, Lord Wyman receives [[davos-seaworth|Davos]], who asks him to ally with [[stannis-baratheon|Stannis]]. Frey envoys are at court, having brought home the remains of Wyman’s son [[wendel-manderly|Wendel]]. They claim that [[robb-stark|Robb Stark]] turned into a wolf at the Red Wedding and killed Wendel. Davos doubts their story, and one of the Freys challenges him, but Wyman prevents the fight. Wyman’s young granddaughter speaks out boldly against the Freys. Then Lord Wyman calls for Davos’s head, and has him dragged to the Wolf’s Den as a traitor, with the Freys looking on.',
+      },
+    ),
+    inBooks(
+      [60, 301],
+      { it: 'Un debito con gli Stark', en: 'A debt to the Starks' },
+      {
+        it: 'In una stanza del Castello Nuovo, raggiunta per passaggi segreti, mentre i Frey banchettano al piano di sopra, lord Wyman si scusa con [[davos-seaworth|Davos]]: al posto di Davos è stato decapitato un criminale, perché Approdo del Re liberi il figlio di Wyman tenuto in ostaggio. Wyman dice che la nipote [[wylla-manderly|Wylla]] è stata coraggiosa a parlare così, e chiama assassinio la morte del figlio [[wendel-manderly|Wendel]]. Insieme a [[robett-glover|Robett Glover]] racconta a Davos della crudeltà di [[ramsay-snow|Ramsay]] e del ruolo di [[roose-bolton|Roose]] nelle Nozze Rosse. Wyman offre a [[stannis-baratheon|Stannis]] la sua flotta, il suo argento e i suoi cavalieri a un solo prezzo: Davos deve riportare a casa [[rickon-stark|Rickon]]. [[wex-pyke|Wex]] mostra loro su una mappa dove è andato Rickon.',
+        en: 'In a room of the New Castle, reached by secret passages, while the Freys feast above, Lord Wyman apologises to [[davos-seaworth|Davos]]: a criminal was beheaded in Davos’s place, so that King’s Landing would release Wyman’s son held hostage. Wyman says that his granddaughter [[wylla-manderly|Wylla]] was brave to speak as she did, and calls his son [[wendel-manderly|Wendel]]’s death murder. With [[robett-glover|Robett Glover]], he tells Davos of [[ramsay-snow|Ramsay]]’s cruelty and of [[roose-bolton|Roose]]’s part in the Red Wedding. Wyman offers his fleet, his silver and his knights to [[stannis-baratheon|Stannis]] at one price: Davos must bring home [[rickon-stark|Rickon]]. [[wex-pyke|Wex]] shows them on a map where Rickon went.',
+      },
+    ),
+    inBooks(
+      [60, 318],
+      { it: 'Accusato dai Frey', en: 'Accused by the Freys' },
+      {
+        it: 'Lord Wyman è tra i lord chiusi con l’esercito di [[roose-bolton|Roose]] dentro Grande Inverno, bloccata dalla neve, dove il cibo scarseggia e continuano a morire degli uomini. Nella sala grande Hosteen e Aenys Frey accusano Wyman della scomparsa dei loro tre parenti, gli inviati venuti a Porto Bianco. Si arriva quasi a un duello, finché lady [[barbrey-dustin|Barbrey Dustin]] e Roger Ryswell non li calmano, mentre Roose non fa nulla.',
+        en: 'Lord Wyman is among the lords shut inside snowbound Winterfell with [[roose-bolton|Roose]]’s host, where food is short and men keep dying. In the Great Hall, Hosteen and Aenys Frey blame Wyman for the disappearance of their three kinsmen, the envoys who came to White Harbor. It almost comes to a duel before Lady [[barbrey-dustin|Barbrey Dustin]] and Roger Ryswell calm them down, while Roose does nothing.',
+      },
+    ),
+    inBooks(
+      [60, 323],
+      { it: 'Sotto il mento', en: 'Under his chins' },
+      {
+        it: 'Nella sala grande di Grande Inverno Hosteen Frey annuncia che [[little-walder-frey|Little Walder]] è stato ucciso, e [[big-walder-frey|Big Walder]] accusa gli uomini dei Manderly. Quando lord Wyman insulta il ragazzo morto e Casa Frey, Hosteen sguaina la spada e lo ferisce sotto il mento, e Wyman crolla. I cavalieri di Wyman accorrono a difenderlo, e nella rissa muoiono sei uomini di Porto Bianco e due Frey. [[roose-bolton|Roose]] e [[ramsay-snow|Ramsay]] dicono ai lord di rivolgere la loro rabbia contro [[stannis-baratheon|Stannis]], e Hosteen giura che, dopo la testa di Stannis, verranno a prendersi quella di Wyman.',
+        en: 'In the Great Hall of Winterfell, Hosteen Frey announces that [[little-walder-frey|Little Walder]] has been killed, and [[big-walder-frey|Big Walder]] blames the Manderly men. When Lord Wyman insults both the dead boy and House Frey, Hosteen draws his sword and slashes him under his chins, and Wyman collapses. His knights leap to defend him, and in the fight six White Harbor men die, along with two Freys. [[roose-bolton|Roose]] and [[ramsay-snow|Ramsay]] tell the lords to turn their anger on [[stannis-baratheon|Stannis]], and Hosteen swears that after Stannis’s head, they will come for Wyman’s.',
       },
     ),
   ],
