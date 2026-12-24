@@ -801,6 +801,7 @@ export const alabastaChronicles = {
     },
     {
       episode: 108,
+      chapter: 174,
       value: {
         title: { it: 'La chiave e l’allagamento', en: 'The key and the flood' },
         body: {

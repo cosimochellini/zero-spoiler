@@ -1750,6 +1750,7 @@ export const eastBlueChronicles = {
     },
     {
       episode: 108,
+      chapter: 174,
       value: {
         title: {
           it: 'Una telefonata alla volta',

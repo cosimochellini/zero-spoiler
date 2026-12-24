@@ -8,6 +8,21 @@ const { archive } = loadedSeries('one-piece')
 // Dated facts of the other sagas whose pair was wrong (#2306), with the first
 // dated entry that shows each one.
 const FACTS = [
+  // The name Mr. Prince closes both stories, chapter 174 (#2381).
+  {
+    owner: 'crocodile',
+    field: 'chronicle',
+    shows: 'The key and the flood',
+    episode: 108,
+    chapter: 174,
+  },
+  {
+    owner: 'sanji',
+    field: 'chronicle',
+    shows: 'One phone call at a time',
+    episode: 108,
+    chapter: 174,
+  },
   {
     owner: 'kalifa',
     field: 'chronicle',
