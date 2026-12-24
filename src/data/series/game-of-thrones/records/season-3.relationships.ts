@@ -5092,8 +5092,8 @@ const wall6 = {
     character: 'jon-snow',
     type: { en: 'Ally', it: 'Alleato' },
     summary: {
-      en: 'The crow who brought the free folk through the Wall, dead on a table. Seeing the wounds, Tormund has his men gather wood for a pyre.',
-      it: 'Il corvo che ha fatto passare il popolo libero oltre la Barriera, morto su un tavolo. Vedendo le ferite, Tormund manda i suoi a raccogliere legna per una pira.',
+      en: 'The crow who brought the free folk through the Wall. Seeing Jon’s body on the table, Tormund had his men gather wood for a pyre.',
+      it: 'Il corvo che ha fatto passare il popolo libero oltre la Barriera. Alla vista del corpo di Jon sul tavolo, Tormund ha mandato i suoi uomini a raccogliere legna per una pira.',
     },
   },
   toOlly52: {

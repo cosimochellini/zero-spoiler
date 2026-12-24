@@ -1404,7 +1404,7 @@ const PINS: RelationshipPin[] = [
     unit: 'episode',
     at: 52,
     order: 344,
-    words: { en: 'to happen, and she leaves', it: 'e lei se ne va' },
+    words: { en: 'prayed over the body', it: 'ha pregato sul corpo' },
   },
   {
     owner: 'melisandre',
@@ -3453,6 +3453,56 @@ const REFRESHED: Refreshed[] = [
       en: ['open to them and his two hundred'],
       it: ['a loro e ai suoi duecento'],
     },
+  },
+  {
+    owner: 'davos-seaworth',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 52,
+    fresh: {
+      en: 'Davos left the room before Jon woke',
+      it: 'Davos ha lasciato la stanza prima che Jon si risvegliasse',
+    },
+    stale: {
+      en: ['The dead Lord Commander'],
+      it: ['Il Lord Comandante morto'],
+    },
+  },
+  {
+    owner: 'melisandre',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 52,
+    fresh: {
+      en: 'she left before Jon woke',
+      it: 'se n’è andata prima che Jon si risvegliasse',
+    },
+    stale: {
+      en: ['The dead Lord Commander'],
+      it: ['Il Lord Comandante morto'],
+    },
+  },
+  {
+    owner: 'tormund',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 52,
+    fresh: {
+      en: 'Seeing Jon’s body on the table',
+      it: 'Alla vista del corpo di Jon sul tavolo',
+    },
+    stale: { en: ['dead on a table'], it: ['morto su un tavolo'] },
+  },
+  {
+    owner: 'olly',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 52,
+    fresh: {
+      en: 'whose body the loyal brothers held',
+      it: 'il cui corpo i confratelli fedeli hanno difeso',
+    },
+    stale: { en: ['laid out dead'], it: ['disteso morto'] },
   },
 ]
 

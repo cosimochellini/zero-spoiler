@@ -9684,8 +9684,8 @@ const wall6 = {
     character: 'jon-snow',
     type: { en: 'Lord Commander', it: 'Lord Comandante' },
     summary: {
-      en: 'The dead Lord Commander, whose body Melisandre tries to bring back. Nothing seems to happen, and Davos leaves the room.',
-      it: 'Il Lord Comandante morto, che Melisandre cerca di riportare in vita. Sembra che non succeda nulla, e Davos lascia la stanza.',
+      en: 'The Lord Commander, whose body Melisandre prayed over. Nothing seemed to happen, and Davos left the room before Jon woke.',
+      it: 'Il Lord Comandante, sul cui corpo Melisandre ha pregato. Sembrava che non succedesse nulla, e Davos ha lasciato la stanza prima che Jon si risvegliasse.',
     },
   },
   daJon53: {
@@ -9837,8 +9837,8 @@ const wall6 = {
     character: 'jon-snow',
     type: { en: 'Lord Commander', it: 'Lord Comandante' },
     summary: {
-      en: 'The dead Lord Commander. She washes his wounds, cuts his hair and prays over the body. Nothing seems to happen, and she leaves.',
-      it: 'Il Lord Comandante morto. Lei gli lava le ferite, gli taglia i capelli e prega sul corpo. Sembra che non succeda nulla, e lei se ne va.',
+      en: 'The Lord Commander. Melisandre washed his wounds, cut his hair and prayed over the body. Nothing seemed to happen, and she left before Jon woke.',
+      it: 'Il Lord Comandante. Melisandre gli ha lavato le ferite, gli ha tagliato i capelli e ha pregato sul corpo. Sembrava che non succedesse nulla, e se n’è andata prima che Jon si risvegliasse.',
     },
   },
   mlJon53: {

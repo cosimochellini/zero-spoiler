@@ -2813,8 +2813,8 @@ const wall6 = {
     character: 'jon-snow',
     type: { en: 'Lord Commander', it: 'Lord Comandante' },
     summary: {
-      en: 'The Lord Commander he stabbed, laid out dead in a room his loyal brothers hold.',
-      it: 'Il Lord Comandante che ha pugnalato, disteso morto in una stanza difesa dai confratelli fedeli.',
+      en: 'The Lord Commander he stabbed, whose body the loyal brothers held behind a barred door.',
+      it: 'Il Lord Comandante che ha pugnalato, il cui corpo i confratelli fedeli hanno difeso dietro una porta sbarrata.',
     },
   },
   olJon53: {
@@ -2845,8 +2845,8 @@ const wall6 = {
     character: 'jon-snow',
     type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
-      en: 'The Lord Commander he serves. Olly brings Jon out with word of Jon’s uncle, and is the last to stab him.',
-      it: 'Il Lord Comandante che serve. Olly attira Jon fuori con una notizia sullo zio di Jon, ed è l’ultimo a pugnalarlo.',
+      en: 'The Lord Commander he served. Olly brings Jon out with word of Jon’s uncle, and is the last to stab him.',
+      it: 'Il Lord Comandante che ha servito. Olly attira Jon fuori con una notizia sullo zio di Jon, ed è l’ultimo a pugnalarlo.',
     },
   },
 } satisfies Record<string, Relationship>
