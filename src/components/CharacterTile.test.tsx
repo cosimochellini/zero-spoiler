@@ -2,10 +2,11 @@ import { screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { describe, expect, it, vi } from 'vitest'
 
+import { HUNTER_X_HUNTER_SERIES, ONE_PIECE_SERIES } from '~/lib/progress/series'
 import { DrawingsContext } from '~/lib/view/drawings'
 import type { Stroke } from '~/lib/view/records'
 import { at, searchable } from '~/test/fixtures'
-import { ep, renderWithProviders } from '~/test/providers'
+import { ep, type RenderOptions, renderWithProviders } from '~/test/providers'
 
 import { CharacterTile } from './CharacterTile'
 
@@ -99,6 +100,62 @@ describe('CharacterTile', () => {
     })
 
     expect(load).toHaveBeenCalledExactlyOnceWith(['test-deferred'], 'en')
+  })
+
+  // `pell` is a character of One Piece and of Hunter x Hunter (#2398). Both
+  // tiles ask at once, so one batch for the two would fail as well.
+  it.each<[string, RenderOptions, RenderOptions]>([
+    [
+      'two series at one bookmark',
+      { bookmark: ep(10), series: ONE_PIECE_SERIES },
+      { bookmark: ep(10), series: HUNTER_X_HUNTER_SERIES },
+    ],
+    [
+      'two series with no bookmark',
+      { series: ONE_PIECE_SERIES },
+      { series: HUNTER_X_HUNTER_SERIES },
+    ],
+    [
+      'an episode and a chapter of one number',
+      { bookmark: ep(10) },
+      { bookmark: { mode: 'chapter', chapter: 10 } },
+    ],
+    [
+      'two languages',
+      { bookmark: ep(10), locale: 'en' },
+      { bookmark: ep(10), locale: 'it' },
+    ],
+  ])('keeps the drawings of one id apart in %s', async (name, ...pages) => {
+    const id = `test-${name.replaceAll(' ', '-')}`
+    const shared = searchable({ id, name: 'Pell', ...at(5) })
+    const visual = {
+      strokes: [],
+      tint: shared.visual.tint,
+      deferred: true as const,
+    }
+    const tiles = pages.map((page, index) => {
+      const strokes = nami.visual.strokes.slice(0, index + 1)
+      const load = vi
+        .fn<(ids: string[]) => Promise<Record<string, Stroke[]>>>()
+        .mockResolvedValue({ [id]: strokes })
+      const { container } = renderWithProviders(
+        <DrawingsContext value={load}>
+          <ul>
+            <CharacterTile record={{ ...shared, visual }} />
+          </ul>
+        </DrawingsContext>,
+        page,
+      )
+      return { container, load, locale: page.locale ?? 'en', strokes }
+    })
+
+    for (const { container, load, locale, strokes } of tiles) {
+      await vi.waitFor(() => {
+        expect(container.querySelectorAll('path')).toHaveLength(strokes.length)
+      })
+
+      expect(load).toHaveBeenCalledExactlyOnceWith([id], locale)
+    }
   })
 
   it('asks again when a failed drawing comes near the screen again', async () => {
