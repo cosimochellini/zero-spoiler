@@ -455,6 +455,17 @@ const PINS: RelationshipPin[] = [
   },
   {
     owner: 'theon-greyjoy',
+    person: 'luwin',
+    unit: 'chapter',
+    at: 272,
+    order: 51,
+    words: {
+      en: 'The maester who told him to yield',
+      it: 'Il maestro che gli ha detto di arrendersi',
+    },
+  },
+  {
+    owner: 'theon-greyjoy',
     person: 'ramsay-snow',
     unit: 'chapter',
     at: 284,
@@ -879,7 +890,7 @@ const PINS: RelationshipPin[] = [
     person: 'robb-stark',
     unit: 'chapter',
     at: 272,
-    order: 51,
+    order: 57,
     words: {
       en: 'Lord Eddard’s heir and the late king',
       it: 'L’erede di lord Eddard e defunto re',
@@ -1053,7 +1064,7 @@ const PINS: RelationshipPin[] = [
     person: 'robb-stark',
     unit: 'chapter',
     at: 272,
-    order: 51,
+    order: 53,
     words: {
       en: 'The late young king he guarded',
       it: 'Il defunto giovane re che proteggeva',
@@ -1068,6 +1079,28 @@ const PINS: RelationshipPin[] = [
     words: {
       en: 'The king’s mother, whose downfall',
       it: 'La madre del re, della cui caduta',
+    },
+  },
+  {
+    owner: 'rickon-stark',
+    person: 'osha',
+    unit: 'chapter',
+    at: 272,
+    order: 51,
+    words: {
+      en: 'who took him and Shaggydog away from Winterfell',
+      it: 'che ha portato via lui e Cagnaccio',
+    },
+  },
+  {
+    owner: 'osha',
+    person: 'rickon-stark',
+    unit: 'chapter',
+    at: 272,
+    order: 51,
+    words: {
+      en: 'whom she took away from Winterfell',
+      it: 'che ha portato via da Grande Inverno',
     },
   },
 ]
@@ -1525,6 +1558,26 @@ const OPENED: Opened[] = [
       it: 'Rodrik non ha la forza di fermarli',
     },
   },
+  {
+    owner: 'rickon-stark',
+    person: 'osha',
+    stale: { en: 'along the kingsroad', it: 'lungo la strada del re' },
+  },
+  {
+    owner: 'osha',
+    person: 'rickon-stark',
+    stale: { en: 'along the kingsroad', it: 'lungo la strada del re' },
+  },
+  {
+    owner: 'rickon-stark',
+    person: 'bran-stark',
+    stale: { en: 'Luwin said the two', it: 'Luwin ha detto' },
+  },
+  {
+    owner: 'theon-greyjoy',
+    person: 'luwin',
+    stale: { en: 'He is cut down', it: 'Viene abbattuto' },
+  },
 ]
 
 /**
@@ -1773,6 +1826,91 @@ const STALE: Stale[] = [
     unit: 'chapter',
     field: 'type',
     stale: { en: 'Queen regent', it: 'Regina reggente' },
+  },
+  {
+    owner: 'wolkan',
+    person: 'walda-frey',
+    unit: 'episode',
+    field: 'type',
+    from: 52,
+    stale: { en: 'Lady Bolton', it: 'Lady Bolton' },
+  },
+  {
+    owner: 'wolkan',
+    person: 'myranda',
+    unit: 'episode',
+    field: 'type',
+    stale: { en: 'Ramsay’s lover', it: 'Amante di Ramsay' },
+  },
+  {
+    owner: 'sansa-stark',
+    person: 'jon-snow',
+    unit: 'episode',
+    field: 'summary',
+    stale: { en: 'their parents’', it: 'dei loro genitori' },
+  },
+  {
+    owner: 'yohn-royce',
+    person: 'jon-snow',
+    unit: 'episode',
+    field: 'summary',
+    stale: { en: 'kneels', it: 'inginocchia' },
+  },
+  {
+    owner: 'arnolf-karstark',
+    person: 'theon-greyjoy',
+    unit: 'chapter',
+    field: 'type',
+    stale: { en: 'Stark’s ward', it: 'Pupillo di Stark' },
+  },
+  {
+    owner: 'arnolf-karstark',
+    person: 'theon-greyjoy',
+    unit: 'chapter',
+    field: 'summary',
+    stale: { en: 'knows for Stark’s ward', it: 'riconosce il pupillo' },
+  },
+  {
+    owner: 'ramsay-snow',
+    person: 'arnolf-karstark',
+    unit: 'chapter',
+    field: 'summary',
+    stale: { en: 'for Stark’s ward', it: 'in Reek il pupillo' },
+  },
+  {
+    owner: 'theon-greyjoy',
+    person: 'arnolf-karstark',
+    unit: 'chapter',
+    field: 'summary',
+    stale: { en: 'for Stark’s ward', it: 'distrutto il pupillo' },
+  },
+  {
+    owner: 'theon-greyjoy',
+    person: 'wex-pyke',
+    unit: 'chapter',
+    field: 'type',
+    stale: { en: 'Squire', it: 'Scudiero' },
+  },
+  {
+    owner: 'theon-greyjoy',
+    person: 'luwin',
+    unit: 'chapter',
+    field: 'type',
+    stale: { en: 'Maester', it: 'Maestro' },
+  },
+  {
+    owner: 'theon-greyjoy',
+    person: 'rodrik-cassel',
+    unit: 'chapter',
+    field: 'type',
+    stale: { en: 'Enemy', it: 'Nemico' },
+  },
+  {
+    owner: 'osha',
+    person: 'luwin',
+    unit: 'chapter',
+    field: 'type',
+    stale: { en: 'Maester', it: 'Maestro' },
   },
 ]
 

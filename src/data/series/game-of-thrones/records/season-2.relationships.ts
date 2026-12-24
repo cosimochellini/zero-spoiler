@@ -9847,8 +9847,8 @@ const north6 = {
     character: 'arnolf-karstark',
     type: { en: 'Guest', it: 'Ospite' },
     summary: {
-      en: 'The castellan of Karhold, a guest at the Dreadfort, who knows Reek for Stark’s ward.',
-      it: 'Il castellano di Karhold, ospite a Forte Terrore, che riconosce in Reek il pupillo di Stark.',
+      en: 'The castellan of Karhold, a guest at the Dreadfort, who knows Reek for Stark’s former ward.',
+      it: 'Il castellano di Karhold, ospite a Forte Terrore, che riconosce in Reek l’ex pupillo di Stark.',
     },
   },
   raBigWalder284: {

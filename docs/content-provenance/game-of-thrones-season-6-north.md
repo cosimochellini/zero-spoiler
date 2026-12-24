@@ -237,11 +237,11 @@ stage.
 
 ## Relationships (#1965)
 
-27 owners get stage-6 snapshots: 47 show entries and 64 book entries, 349 new
+27 owners get stage-6 snapshots: 47 show entries and 67 book entries, 360 new
 cards. Wolkan's, Harald's, Lyanna's, Wylla's, Barbrey's and Arnolf's are in
 `season-6.relationships.ts`; a returning owner's stay in the module that filed
 it, in a `north6` block. The North row of `STAGE_6_GROUPS` lists them;
-`thronesSeason6NorthRelationships.test.ts` checks 111 steps, in both locales, at
+`thronesSeason6NorthRelationships.test.ts` checks 114 steps, in both locales, at
 each pin and one before, at every count from the pin until a snapshot drops the
 card, and keeps each out of the other medium. It also checks every card in force
 on these pages, text and type, at every count its snapshot covers. Its helpers
@@ -260,13 +260,14 @@ II, 55 for Reek III, 56 for The Turncloak), floored at the owner's episode gate
 (Barbrey's 318 sits at 55, Wyman's and Wylla's at 60).
 
 Openings: Ramsay, Jeyne, Wyman, Big Walder, Little Walder, Davos, Stannis, Asha,
-Robett, the Smalljon and Petyr open the books' stage at 272, and Petyr the
-show's at 51, before their first step. Their earlier cards were false from there
-on (Bran holding Winterfell, Theon as its prince, Rodrik still castellan, Arya
-at the needlework lessons, Stannis about to behead Davos, Tommen still to be
-named, Balon and Robb still kings, Cersei still regent, Stannis still a
-claimant), so the opening entry restates what still holds, in the past tense,
-and adds nothing the reader has not read.
+Robett, the Smalljon, Petyr, Rickon, Osha and Theon open the books' stage at
+272, and Petyr the show's at 51, before their first step. Their earlier cards
+were false from there on (Bran holding Winterfell, Theon as its prince, Rodrik
+still castellan, Arya at the needlework lessons, Stannis about to behead Davos,
+Tommen still to be named, Balon and Robb still kings, Cersei still regent,
+Stannis still a claimant, Osha still to take Rickon down the kingsroad, Wex
+still Theon's squire, Luwin and Rodrik alive), so the opening entry restates
+what still holds, in the past tense, and adds nothing the reader has not read.
 
 Left to other groups: Theon's show side from 54 and Asha's show side (#1968,
 #1970), Brienne's and Podrick's show side from 57 (#1970), Jon's (#1964), and

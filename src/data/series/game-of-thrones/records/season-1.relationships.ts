@@ -32732,7 +32732,7 @@ const north6 = {
     type: { en: 'Former protector', it: 'Ex protettore' },
     summary: {
       en: 'Littlefinger, who asks to meet her at Mole’s Town and says he has rallied the knights of the Vale for her. She tells him what Ramsay did to her, refuses his help and tells him never to speak to her again. He tells her that her great-uncle has retaken Riverrun.',
-      it: 'Ditocorto, che le chiede un incontro alla Città della Talpa e dice di aver radunato per lei i cavalieri della Valle. Lei gli racconta che cosa le ha fatto Ramsay, rifiuta il suo aiuto e gli dice di non rivolgerle mai più la parola. Lui le dice che il suo prozio ha ripreso Delta delle Acque.',
+      it: 'Ditocorto, che le chiede un incontro alla Città della Talpa e dice di aver radunato per lei i cavalieri della Valle. Lei gli racconta che cosa le ha fatto Ramsay, rifiuta il suo aiuto e gli dice di non rivolgerle mai più la parola. Lui le dice che il prozio di Sansa ha ripreso Delta delle Acque.',
     },
   },
   saBrynden55: {
@@ -32827,8 +32827,8 @@ const north6 = {
     character: 'jon-snow',
     type: { en: 'King in the North', it: 'Re del Nord' },
     summary: {
-      en: 'Her half-brother, who gives her their parents’ chambers: she is the Lady of Winterfell, he says. The northern lords and the knights of the Vale hail him King in the North; Sansa smiles, until she sees Petyr watching her.',
-      it: 'Il suo fratellastro, che le cede le stanze dei loro genitori: lei è la Signora di Grande Inverno, dice. I lord del Nord e i cavalieri della Valle lo acclamano Re del Nord; Sansa sorride, finché non vede Petyr che la osserva.',
+      en: 'Her half-brother, who gives her the chambers that were Ned and Catelyn’s: she is the Lady of Winterfell, he says. The northern lords and the knights of the Vale hail him King in the North; Sansa smiles, until she sees Petyr watching her.',
+      it: 'Il suo fratellastro, che le cede le stanze che erano di Ned e Catelyn: lei è la Signora di Grande Inverno, dice. I lord del Nord e i cavalieri della Valle lo acclamano Re del Nord; Sansa sorride, finché non vede Petyr che la osserva.',
     },
   },
   saPetyr60: {
@@ -33202,8 +33202,8 @@ const north6 = {
     character: 'jon-snow',
     type: { en: 'King in the North', it: 'Re del Nord' },
     summary: {
-      en: 'The leader of the northern host, to whom Yohn objects to allying the Vale with wildling invaders. He kneels with the others when the lords hail Jon King in the North.',
-      it: 'Il capo dell’esercito del Nord, a cui Yohn contesta l’alleanza della Valle con degli invasori bruti. Si inginocchia con gli altri quando i lord acclamano Jon Re del Nord.',
+      en: 'The leader of the northern host, to whom Yohn objects to allying the Vale with wildling invaders. He joins the others when they hail Jon King in the North.',
+      it: 'Il capo dell’esercito del Nord, a cui Yohn contesta l’alleanza della Valle con degli invasori bruti. Si unisce agli altri quando acclamano Jon Re del Nord.',
     },
   },
   yrTormund60: {
@@ -33434,6 +33434,46 @@ const north6 = {
     },
   },
   // Theon, the books.
+  thLuwin272: {
+    character: 'luwin',
+    type: { en: 'Late maester', it: 'Defunto maestro' },
+    summary: {
+      en: 'The maester who told him to yield, and then to take the black. He was cut down in the sack.',
+      it: 'Il maestro che gli ha detto di arrendersi, e poi di vestire il nero. È stato abbattuto nel saccheggio.',
+    },
+  },
+  thRodrik272: {
+    character: 'rodrik-cassel',
+    type: { en: 'Late castellan', it: 'Defunto castellano' },
+    summary: {
+      en: 'The northern knight he met at the parley, whose terms Theon answered by threatening to hang his daughter. The Dreadfort men brought Theon his corpse.',
+      it: 'Il cavaliere del Nord che ha incontrato al parlamento, alle cui condizioni Theon ha risposto minacciando di impiccare sua figlia. Gli uomini del Dreadfort hanno portato a Theon il suo cadavere.',
+    },
+  },
+  thRamsay272: {
+    character: 'ramsay-snow',
+    type: { en: 'Man he trusted', it: 'Uomo di cui si fidava' },
+    summary: {
+      en: 'The Dreadfort leader who lifted his helm: the man Theon knew as Reek was dead, and he was Ramsay Snow.',
+      it: 'Il capo degli uomini del Dreadfort che si è tolto l’elmo: l’uomo che Theon conosceva come Reek era morto, e lui era Ramsay Snow.',
+    },
+  },
+  thLorren272: {
+    character: 'black-lorren',
+    type: { en: 'Loyal raider', it: 'Predone fedele' },
+    summary: {
+      en: 'The ironman who stayed and told him to put the castle folk to the sword, then brought Rodrik’s daughter to the wall.',
+      it: 'L’uomo di ferro che è rimasto e gli ha detto di passare a fil di spada la gente del castello, poi ha portato la figlia di Rodrik sulle mura.',
+    },
+  },
+  thWex272: {
+    character: 'wex-pyke',
+    type: { en: 'Former squire', it: 'Ex scudiero' },
+    summary: {
+      en: 'His squire then, the first to step over to his side when he offered the men a choice.',
+      it: 'Allora il suo scudiero, il primo a schierarsi dalla sua parte quando ha offerto agli uomini una scelta.',
+    },
+  },
   thRamsay284: {
     character: 'ramsay-snow',
     type: { en: 'Master', it: 'Padrone' },
@@ -33462,8 +33502,8 @@ const north6 = {
     character: 'arnolf-karstark',
     type: { en: 'Ramsay’s guest', it: 'Ospite di Ramsay' },
     summary: {
-      en: 'A guest at Ramsay’s table, who knows the broken man for Stark’s ward.',
-      it: 'Un ospite alla tavola di Ramsay, che riconosce in quell’uomo distrutto il pupillo di Stark.',
+      en: 'A guest at Ramsay’s table, who knows the broken man for Stark’s former ward.',
+      it: 'Un ospite alla tavola di Ramsay, che riconosce in quell’uomo distrutto l’ex pupillo di Stark.',
     },
   },
   thRamsay292: {
@@ -34005,6 +34045,56 @@ const north6 = {
     summary: {
       en: 'The lord of Runestone, who leads the Lords Declarant up to the Eyrie to remove Petyr and foster young Lord Robin at Runestone. Every lord but Yohn gives Petyr a year.',
       it: 'Il lord di Runestone, che guida i lord dichiaranti al Nido dell’Aquila per deporre Petyr e crescere il giovane lord Robin a Runestone. Tutti i lord tranne Yohn concedono un anno a Petyr.',
+    },
+  },
+  // Rickon, the books.
+  riOsha272: {
+    character: 'osha',
+    type: { en: 'Guardian', it: 'Custode' },
+    summary: {
+      en: 'The wildling servant who took him and Shaggydog away from Winterfell, apart from Bran.',
+      it: 'La serva dei bruti che ha portato via lui e Cagnaccio da Grande Inverno, separati da Bran.',
+    },
+  },
+  riShaggydog272: {
+    character: 'shaggydog',
+    type: { en: 'Direwolf', it: 'Metalupo' },
+    summary: {
+      en: 'His direwolf, who went with him and Osha.',
+      it: 'Il suo metalupo, che è andato con lui e con Osha.',
+    },
+  },
+  riBran272: {
+    character: 'bran-stark',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother, who went north without him: Luwin had said the two must be kept apart.',
+      it: 'Suo fratello, che è andato a nord senza di lui: Luwin aveva detto che i due dovevano essere separati.',
+    },
+  },
+  // Osha, the books.
+  osRickon272: {
+    character: 'rickon-stark',
+    type: { en: 'Boy she guards', it: 'Ragazzo che custodisce' },
+    summary: {
+      en: 'The youngest Stark, whom she took away from Winterfell with Shaggydog.',
+      it: 'Il più giovane degli Stark, che ha portato via da Grande Inverno con Cagnaccio.',
+    },
+  },
+  osBran272: {
+    character: 'bran-stark',
+    type: { en: 'Boy she guarded', it: 'Ragazzo che custodiva' },
+    summary: {
+      en: 'The boy lord she brought out of the crypts. He went north without her.',
+      it: 'Il giovane signore che ha portato fuori dalle cripte. Lui è andato a nord senza di lei.',
+    },
+  },
+  osLuwin272: {
+    character: 'luwin',
+    type: { en: 'Late maester', it: 'Defunto maestro' },
+    summary: {
+      en: 'The dying maester, who asked her not to send the boys off together, and then asked her for a boon.',
+      it: 'Il maestro morente, che le ha chiesto di non mandare via i ragazzi insieme, e poi di fargli un favore.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -36693,6 +36783,14 @@ export const season1Relationships = {
         north6.riSmalljon53,
       ],
     },
+    // The books: the stage's opening (272), where Osha's journey with him is
+    // told in the past. See the `north6` block.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [north6.riOsha272, north6.riShaggydog272, north6.riBran272],
+    },
   ],
   'jory-cassel': [
     { episode: 1, chapter: 2, value: [north.joryEddard] },
@@ -38734,9 +38832,22 @@ export const season1Relationships = {
         north6.thPodrick51,
       ],
     },
-    // Stage 6 (#1965), the books: Reek I (284) to Theon I (323), and The
-    // Sacrifice (334), each ordered by the season-6 episode that lists its
-    // chapter, or by the stage's pace (`season-6.relationships.ts`).
+    // Stage 6 (#1965), the books: the stage's opening (272), then Reek I (284)
+    // to Theon I (323), and The Sacrifice (334), each ordered by the season-6
+    // episode that lists its chapter, or by the stage's pace
+    // (`season-6.relationships.ts`).
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        north6.thLuwin272,
+        north6.thRodrik272,
+        north6.thRamsay272,
+        north6.thLorren272,
+        north6.thWex272,
+      ],
+    },
     {
       episode: 53,
       chapter: 284,
@@ -39318,6 +39429,14 @@ export const season1Relationships = {
         north6.osRickon53,
         north6.osSmalljon53,
       ],
+    },
+    // The books: the stage's opening (272), where her journey with Rickon is
+    // told in the past. See the `north6` block.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [north6.osRickon272, north6.osBran272, north6.osLuwin272],
     },
   ],
   // Jeyne Poole is the book's alone. The show sends Mordane to face the

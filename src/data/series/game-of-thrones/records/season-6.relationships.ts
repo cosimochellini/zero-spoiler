@@ -209,7 +209,7 @@ const north = {
   },
   woMyranda51: {
     character: 'myranda',
-    type: { en: 'Ramsay’s lover', it: 'Amante di Ramsay' },
+    type: { en: 'Ramsay’s late lover', it: 'Defunta amante di Ramsay' },
     summary: {
       en: 'Ramsay’s lover, dead from a fall from the walls. Wolkan asks whether to bury her or burn her.',
       it: 'L’amante di Ramsay, morta cadendo dalle mura. Wolkan chiede se seppellirla o bruciarla.',
@@ -233,7 +233,7 @@ const north = {
   },
   woWalda52: {
     character: 'walda-frey',
-    type: { en: 'Lady Bolton', it: 'Lady Bolton' },
+    type: { en: 'Late Lady Bolton', it: 'Defunta Lady Bolton' },
     summary: {
       en: 'Roose’s wife, who gives birth to a son. Ramsay feeds her and the baby to his hounds.',
       it: 'La moglie di Roose, che dà alla luce un figlio. Ramsay dà lei e il bambino in pasto ai suoi cani.',
@@ -477,10 +477,10 @@ const north = {
   },
   akTheon284: {
     character: 'theon-greyjoy',
-    type: { en: 'Stark’s ward', it: 'Pupillo di Stark' },
+    type: { en: 'Stark’s former ward', it: 'Ex pupillo di Stark' },
     summary: {
-      en: 'The broken man Ramsay calls Reek, whom Arnolf knows for Stark’s ward.',
-      it: 'L’uomo distrutto che Ramsay chiama Reek, in cui Arnolf riconosce il pupillo di Stark.',
+      en: 'The broken man Ramsay calls Reek, whom Arnolf knows for Stark’s former ward.',
+      it: 'L’uomo distrutto che Ramsay chiama Reek, in cui Arnolf riconosce l’ex pupillo di Stark.',
     },
   },
   akStannis304: {
@@ -509,7 +509,7 @@ const north = {
   },
   akTheon334: {
     character: 'theon-greyjoy',
-    type: { en: 'Stark’s ward', it: 'Pupillo di Stark' },
+    type: { en: 'Stark’s former ward', it: 'Ex pupillo di Stark' },
     summary: {
       en: 'Theon Greyjoy, brought to Stannis’s camp from Winterfell with a girl.',
       it: 'Theon Greyjoy, portato al campo di Stannis da Grande Inverno insieme a una ragazza.',
