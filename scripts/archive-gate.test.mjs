@@ -150,6 +150,16 @@ describe('the slugs the gate looks for', () => {
     expect(seasons?.phrase).toMatch(/^M\d/u)
   })
 
+  it('looks for a path in the factions’ drawings, whose ids are groups', () => {
+    // The server's dictionaries hold the same ids, in a chunk every page
+    // loads, so an id there says nothing about the drawings (#2020).
+    const factions = slugCanaries(repositoryRoot, 'hunter-x-hunter').find(
+      ({ file }) => file.endsWith('/art/factions.ts'),
+    )
+
+    expect(factions?.phrase).toMatch(/^M\d/u)
+  })
+
   it('covers the slug-keyed modules that live outside the drawings', () => {
     for (const file of [
       'src/data/series/one-piece/fruit-forms.ts',
