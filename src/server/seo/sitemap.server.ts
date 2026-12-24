@@ -118,8 +118,10 @@ function suffixes(archive: ReaderArchive, regions: string[]): Suffix[] {
         ...regions.map((region) => ({ path: `/places/regions/${region}` })),
       ]
     : []),
-    ...(hasPage(series, 'filler') ? [{ path: '/filler' }] : []),
-    ...(hasPage(series, 'ranks') ? [{ path: '/ranks' }] : []),
+    // The pages with no record page under them; no faction has one yet (#2005).
+    ...(['filler', 'ranks', 'factions'] as const).flatMap((page) =>
+      hasPage(series, page) ? { path: `/${page}` } : [],
+    ),
     ...(hasPage(series, 'abilities') ?
       pathsFor('/abilities', abilities, slug)
     : []),

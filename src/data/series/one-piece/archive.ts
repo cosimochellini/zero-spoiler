@@ -74,7 +74,6 @@ export const ONE_PIECE_ARCHIVE: SeriesArchive = {
       fillerArcs: Filler.FILLER_ARCS,
       lastAired: Filler.LAST_AIRED,
     },
-    factions: { factionsOf: DatedArchive.factionsOf },
     power: { bodies: Power.BODIES },
   },
 }

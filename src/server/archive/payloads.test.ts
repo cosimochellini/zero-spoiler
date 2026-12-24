@@ -37,6 +37,7 @@ import {
 import { drawnFor, heldTo, sweptInFull } from '~/test/visitor'
 
 import { readerAt } from './endpoint.server'
+import { factionIndex } from './factions.server'
 import { fruitAlbum } from './fruits.server'
 import { entityForHandle } from './handle.server'
 import { hubPageFor } from './hub.server'
@@ -490,8 +491,8 @@ function earlyLabels(
 
 /**
  * Every ask of a series that labels groups, with the faction groups its
- * fruit album sends (none for a series with no fruits), the bodies its power
- * page names, and who it seats in a body still standing, as `body|holder`.
+ * fruit album sends (none for a series with no fruits) and its open faction
+ * records, the bodies its power page names, and who it seats in a body still standing, as `body|holder`.
  * A body's label comes with the body, at the body's own gate, so the power
  * page may print it from there, and so may a character's seat links, for a
  * body they hold a seat in (`withoutSeats`); every other page, and the rest
@@ -530,7 +531,13 @@ function groupOf(
 ): Grouped {
   const r = readerFor(series.archive, bookmark, locale)
   const { factions } = fruitAlbum(r)
-  const groups = new Set<null | string>(factions.map(({ faction }) => faction))
+  // An open faction record is named from its own gate on (#2005).
+  const groups = new Set<null | string>(
+    factionIndex(r).open.map(({ id }) => id),
+  )
+  for (const { faction } of factions) {
+    groups.add(faction)
+  }
   const named = new Set(groups)
   const seated = new Set<string>()
   const { bodies } = powerPage(r)

@@ -22,6 +22,8 @@ vi.mock(import('~/data/series'), async (original) => {
         // Arc pages declared, so the index and the pages are listed (#1997).
         arcPages: true,
         bounty: false,
+        // Its factions' index too (#2005).
+        factionPages: true,
         factions: false,
         filler: false,
         fruits: false,
@@ -127,6 +129,14 @@ describe('a sitemap with more than one series', () => {
     expect(xml).toContain(
       `${SITE_ORIGIN}/game-of-thrones/en/arcs/season-1</loc>`,
     )
+  })
+
+  it('lists the factions’ index of a series that opens it, and of no other', async () => {
+    const xml = await sitemapXml()
+
+    expect(xml).toContain(`${SITE_ORIGIN}/test-series/en/factions</loc>`)
+    expect(xml).toContain(`${SITE_ORIGIN}/test-series/it/factions</loc>`)
+    expect(xml).not.toContain(`${SITE_ORIGIN}/one-piece/en/factions`)
   })
 
   it('lists the abilities of a series that files the kind', async () => {

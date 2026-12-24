@@ -25,6 +25,7 @@ import { Route as ArcsRoute } from '~/routes/$series/$locale/arcs'
 import { Route as ArcRoute } from '~/routes/$series/$locale/arcs/$id'
 import { Route as CharactersRoute } from '~/routes/$series/$locale/characters'
 import { Route as CharacterRoute } from '~/routes/$series/$locale/characters/$id'
+import { Route as FactionsRoute } from '~/routes/$series/$locale/factions'
 import { Route as FillerRoute } from '~/routes/$series/$locale/filler'
 import { Route as FruitsRoute } from '~/routes/$series/$locale/fruits'
 import { Route as FruitRoute } from '~/routes/$series/$locale/fruits/$id'
@@ -100,6 +101,7 @@ const PAGE_ROUTES: {
   { page: 'abilities', path: 'abilities/$id', route: AbilityRoute },
   { page: 'arcs', path: 'arcs', route: ArcsRoute },
   { page: 'arcs', path: 'arcs/$id', route: ArcRoute },
+  { page: 'factions', path: 'factions', route: FactionsRoute },
 ]
 
 const root = createRootRouteWithContext<{ series: null | Series }>()()
@@ -246,6 +248,22 @@ describe('the pages a series declares', () => {
       'hunter-x-hunter': true,
       'one-piece': true,
     })
+  })
+
+  it('gives the factions’ index to a series that opens it, and to none yet', async () => {
+    const opened: Series = {
+      ...HUNTER_X_HUNTER_SERIES,
+      features: { ...HUNTER_X_HUNTER_SERIES.features, factionPages: true },
+    }
+    vi.mocked(seriesDescription).mockResolvedValue(opened)
+    vi.mocked(seriesCopy).mockResolvedValue(copyOf(opened, 'en'))
+
+    await expect(isNotFound('/hunter-x-hunter/en/factions')).resolves.toBe(
+      false,
+    )
+    expect(
+      SERIES.filter(({ description }) => hasPage(description, 'factions')),
+    ).toStrictEqual([])
   })
 
   it('gives the abilities page to a series that files the kind', () => {

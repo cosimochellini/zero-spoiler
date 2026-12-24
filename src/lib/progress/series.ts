@@ -57,6 +57,13 @@ export interface Series extends BookmarkSeries {
      */
     arcPages: 'show' | boolean
     bounty: boolean
+    /**
+     * Whether it opens the `/factions` index of its groups (#2005). Apart
+     * from filing them: a series lists `faction` in its `kinds` with its
+     * first faction record, and opens the pages when all are ready.
+     */
+    factionPages: boolean
+    /** Whether its fruit album groups the fruits by faction (One Piece's). */
     factions: boolean
     filler: boolean
     fruits: boolean
@@ -143,6 +150,7 @@ export const ONE_PIECE_SERIES: Series = {
   features: {
     arcPages: true,
     bounty: true,
+    factionPages: false,
     factions: true,
     filler: true,
     fruits: true,
@@ -201,6 +209,7 @@ export const HUNTER_X_HUNTER_SERIES: Series = {
   features: {
     arcPages: true,
     bounty: false,
+    factionPages: false,
     factions: false,
     filler: false,
     fruits: false,
@@ -261,6 +270,7 @@ export const GAME_OF_THRONES_SERIES: Series = {
   features: {
     arcPages: 'show',
     bounty: false,
+    factionPages: false,
     factions: false,
     filler: false,
     fruits: false,
@@ -272,7 +282,14 @@ export const GAME_OF_THRONES_SERIES: Series = {
 
 /** A page under `/{series}/{locale}/` that only some series have. */
 export type SeriesPage =
-  'abilities' | 'arcs' | 'characters' | 'filler' | 'fruits' | 'places' | 'ranks'
+  | 'abilities'
+  | 'arcs'
+  | 'characters'
+  | 'factions'
+  | 'filler'
+  | 'fruits'
+  | 'places'
+  | 'ranks'
 
 /** What decides each of those pages: a kind the series files, or a feature. */
 const PAGES: Record<SeriesPage, (series: Series) => boolean> = {
@@ -283,6 +300,8 @@ const PAGES: Record<SeriesPage, (series: Series) => boolean> = {
   characters: (series) => series.kinds.includes('character'),
   places: (series) =>
     series.kinds.includes('place') || series.kinds.includes('ship'),
+  // The factions' index, once the series opens it (#2005).
+  factions: (series) => series.features.factionPages,
   fruits: (series) => series.features.fruits,
   filler: (series) => series.features.filler,
   ranks: (series) => series.features.power,

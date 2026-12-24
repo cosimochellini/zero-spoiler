@@ -11,13 +11,17 @@ import type {
   ArcTileView,
   ArcView,
 } from '~/lib/view/arcs'
-import type { RecordView } from '~/lib/view/records'
 
 import { characterName, CHRONICLE_OPEN, segmentsOf } from './chronicle.server'
 import { debutsIn, firstIn, inSpan } from './debut.server'
 import { handleOf } from './handle.server'
 import type { HeadKeys } from './head.server'
-import { characterOf, deferredOf, recordOf } from './project.server'
+import {
+  characterOf,
+  deferredOf,
+  inlineFirst,
+  recordOf,
+} from './project.server'
 import {
   bookmarkPosition,
   demoPoint,
@@ -362,11 +366,6 @@ export function arcStoriesRest(id: string, r: Reader): ArcStory[] {
     : eventsIn(paged, r)
         .slice(CHRONICLE_OPEN)
         .map((event) => arcStoryOf(event, r))
-}
-
-/** A band's tiles, the drawings past the first few left for the page to ask for. */
-function inlineFirst<T extends RecordView>(open: T[], inline: number): T[] {
-  return open.map((tile, at) => (at < inline ? tile : deferredOf(tile)))
 }
 
 /**

@@ -18,8 +18,8 @@ import type {
 
 /**
  * The features only some series have, as optional slices of their archive
- * (`SeriesArchive.features`): One Piece's devil fruits, ships, filler guide
- * and factions, Hunter x Hunter's Nen abilities, and both series' bodies of
+ * (`SeriesArchive.features`): One Piece's devil fruits, ships and filler
+ * guide, Hunter x Hunter's Nen abilities, and both series' bodies of
  * power. A series' description says which it has
  * (`Series.features`, and the `fruit` and `ship` kinds), and a data test
  * holds the two together.
@@ -162,9 +162,18 @@ export interface FillerFeature {
   lastAired: number
 }
 
-/** The groups a character stands with for one reader, by the latest entry. */
-export interface FactionFeature<V extends Vocabulary = Vocabulary> {
+/**
+ * The groups a character stands with, read off the tags of their affiliation
+ * entries: every series', whether or not the fruit album groups by them.
+ */
+interface GroupTags<V extends Vocabulary> {
+  /**
+   * For one reader: the tags of the latest affiliation entry they have
+   * reached, the same entry `latestOf` prints. `undefined` with none reached.
+   */
   factionsOf: (at: Reveal, owner: Entity) => undefined | V['group'][]
+  /** The gate of each affiliation entry that tags this group, in order. */
+  tagGatesOf: (owner: Entity, group: string) => Gated[]
 }
 
 /**
@@ -233,7 +242,6 @@ export interface PowerFeature<V extends Vocabulary = Vocabulary> {
 /** The feature slices a series has; the rest are left out. */
 export interface Features<V extends Vocabulary = Vocabulary> {
   abilities?: AbilityFeature
-  factions?: FactionFeature<V>
   filler?: FillerFeature
   fruits?: FruitFeature
   power?: PowerFeature<V>
@@ -272,8 +280,8 @@ export type ReaderPlaceDossier<V extends Vocabulary = Vocabulary> = Omit<
  * so no page builds one by hand.
  */
 export type ReaderArchive<V extends Vocabulary = Vocabulary> = AbilityFeature
-  & FactionFeature<V>
   & FillerFeature
+  & GroupTags<V>
   & Omit<FruitFeature, 'fruitRedrawn'>
   & Omit<SeriesArchive<V>, 'features' | 'gateOf' | 'placeDossierOf'>
   & ShipFeature & {
@@ -426,8 +434,8 @@ const NO_FRUITS: FruitFeature = {
 
 /**
  * An archive with every feature slice it lacks filled with nothing: no fruits,
- * no ships, no filler guide (aired to the series' last episode), no factions,
- * no bodies of power, no abilities.
+ * no ships, no filler guide (aired to the series' last episode), no bodies of
+ * power, no abilities. The groups come from the dossiers (`GroupTags`).
  *
  * Every dated entry of a feature comes with its gate, the later of its own
  * and its records' (`Gate`): a fruit's redrawing behind the fruit, a place's
@@ -455,7 +463,15 @@ export function withFeatures<V extends Vocabulary>(
       fillerArcs: [],
       lastAired: core.series.episodeCeiling,
     }),
-    ...(features.factions ?? { factionsOf: none }),
+    factionsOf: (at, owner) =>
+      core
+        .dossierOf(owner)
+        ?.affiliation.findLast((entry) => at.sees(gateOf(entry, owner)))
+        ?.factions,
+    tagGatesOf: (owner, group) =>
+      (core.dossierOf(owner)?.affiliation ?? []).flatMap((entry) =>
+        entry.factions?.includes(group) === true ? gateOf(entry, owner) : [],
+      ),
     bodies: (features.power?.bodies ?? []).map((body) => gatedBody(body, gate)),
     ...(features.abilities ?? {
       abilities: [],

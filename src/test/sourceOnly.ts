@@ -30,15 +30,15 @@ export interface Planted {
   /** The redrawing planted on `host`. */
   strokes: Stroke[]
   /** The planted record of each kind. */
-  twin: Record<Exclude<EntityKind, 'ability'>, Entity>
+  twin: Record<PlantedKind, Entity>
 }
 
 /**
  * The kinds a twin is planted for: One Piece's. Its archive files no Nen
- * ability, so there is none to copy. The ability slice's source filter
+ * ability and no faction yet, so there is none to copy. The ability slice's source filter
  * (`copyIn`, `~/data/source`) is `toldOf`, the one the fruit eaters use.
  */
-type PlantedKind = Exclude<EntityKind, 'ability'>
+type PlantedKind = Exclude<EntityKind, 'ability' | 'faction'>
 
 const PLANTED: PlantedKind[] = ['arc', 'character', 'fruit', 'place', 'ship']
 
