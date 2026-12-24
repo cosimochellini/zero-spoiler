@@ -14,6 +14,7 @@ const BACK = {
   abilities: { to: '/$series/$locale/abilities', label: null },
   arcs: { to: '/$series/$locale/arcs', label: null },
   characters: { to: '/$series/$locale/characters', label: 'character.back' },
+  factions: { to: '/$series/$locale/factions', label: null },
   fruits: { to: '/$series/$locale/fruits', label: null },
   places: { to: '/$series/$locale/places', label: 'place.back' },
 } as const
@@ -21,7 +22,7 @@ const BACK = {
 /**
  * What a back link says. The fruits are One Piece's and the abilities
  * Hunter x Hunter's: only their own pages link back to them, in the
- * series' own words, as every series words its arcs.
+ * series' own words, as every series words its arcs and its factions.
  */
 function useBackLabel(section: keyof typeof BACK): string {
   const t = useT()
@@ -35,6 +36,9 @@ function useBackLabel(section: keyof typeof BACK): string {
   // Every series words its arcs' index (Game of Thrones': its seasons').
   if (section === 'arcs') {
     return own('arc.back')
+  }
+  if (section === 'factions') {
+    return own('faction.back')
   }
 
   return section === 'abilities' ?
@@ -74,7 +78,7 @@ export interface SectionNotFoundProps {
 /**
  * Every record page's not-found page (`/characters/<not-a-character>`,
  * `/places/<not-a-place>` and a region's, `/fruits/…`, `/abilities/…`,
- * `/arcs/…`): says so, and points at the index.
+ * `/arcs/…`, `/factions/…`): says so, and points at the index.
  *
  * The archive shell rather than a page of its own: a not-found page is a
  * heading, a sentence and a way out, which is exactly what the listings open

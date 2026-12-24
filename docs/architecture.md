@@ -56,13 +56,14 @@ gates.
   and a person get the same records (#1430). The places map's orientation is the
   one thing the `User-Agent` decides (below). `pageReader`
   (`src/server/archive/reader.server.ts`) draws a record page at the record's
-  own first appearance (an arc's page too), and a list (characters, places, a
-  region's page, fruits, abilities, ranks, the filler guide, the arcs' and the
-  factions' indexes) at the end of the demo. An arc page's bands and stories
-  stand at the later of the two (`bandOf`, #2043): the demo's end once the demo
-  has reached the arc, else the arc's own first appearance. Each is drawn with
-  `revealAt` (`src/data/reveal.ts`): what a reader at the point's episode and
-  one at its chapter would both see. The reader keeps the null bookmark and the
+  own first appearance (an arc's and a faction's page too), and a list
+  (characters, places, a region's page, fruits, abilities, ranks, the filler
+  guide, the arcs' and the factions' indexes) at the end of the demo. An arc
+  page's bands and stories, and a faction page's members, stand at the later of
+  the two (`bandOf`, #2043): the demo's end once the demo has reached the arc,
+  else the arc's own first appearance. Each is drawn with `revealAt`
+  (`src/data/reveal.ts`): what a reader at the point's episode and one at its
+  chapter would both see. The reader keeps the null bookmark and the
   null-bookmark archive copy, so its handles are the ones “Show anyway”
   resolves. A record of one source only is in no such copy, so its page is drawn
   as a reader of its source sees it at its own threshold in that source (#1431),
@@ -76,7 +77,7 @@ gates.
   thresholds, and opens the bookmark form, in chapters. Lists keep the null
   copy. A bookmark or a trial gets its own reader, unchanged. Each such payload
   says so (`reads: 'page'`, `reads: 'list'` for a list keyed by a word that is
-  no record id, or `reads: 'band'` for an arc page's bands, in
+  no record id, or `reads: 'band'` for an arc's or a faction page's bands, in
   `src/server/archive/payloads.server.ts`, hence its `drawnAt`), and the leak
   sweep reads every key of it with no bookmark, in both locales, held to both of
   its points, or, for a record of one source only, to the one bookmark of its
@@ -92,14 +93,14 @@ gates.
   band's lede names. A covered page sends none. `payloads.test.ts` holds every
   record's at its gate, one point earlier and at the unit's last bookmark, and
   checks its arc; `debut.test.ts` pins a page per series.
-- Every record page (a character, place, ship, fruit, ability or arc) is built
-  by `recordPage` (`src/server/archive/recordPage.server.ts`, #2053): its head,
-  its slot and, only while the reader sees the record, its extras (log, facts,
-  chronicle, chart, drawings, visits, natives, history, saga, debut). A covered
-  page gets the covered defaults written once there (`COVERED`) and shows only
-  its unit and, on a place, its index and total. `recordPage.test.ts` holds
-  every record page of every series, one unit before its record, to exactly
-  that.
+- Every record page (a character, place, ship, fruit, ability, arc or faction)
+  is built by `recordPage` (`src/server/archive/recordPage.server.ts`, #2053):
+  its head, its slot and, only while the reader sees the record, its extras
+  (log, facts, chronicle, chart, drawings, visits, natives, history, saga,
+  debut). A covered page gets the covered defaults written once there
+  (`COVERED`) and shows only its unit and, on a place, its index and total.
+  `recordPage.test.ts` holds every record page of every series, one unit before
+  its record, to exactly that.
 - Drawings, search aliases, relationships, place labels and source credits use
   the same gates as prose. Later information belongs in dated entries.
 - A record's social pictures (`public/og/`, [Social pictures](#social-pictures))
@@ -856,19 +857,33 @@ power has. `src/data/factions.test.ts` holds that the record's name is the
 group's label and that no tag and no body opens before it. No series files one
 yet. Filing and opening are separate: a series lists `faction` in its `kinds`
 with its first record, and `features.factionPages` opens
-`/{series}/{locale}/factions`, its link in the bar and its sitemap entry. The
+`/{series}/{locale}/factions` and `/{series}/{locale}/factions/{id}`, the link
+in the bar, the links from a character's facts and the sitemap entries. The
 index sends the open factions and one fog block, up to the end of the demo with
-no bookmark; its tiles are no links until a faction has a page of its own.
-(`features.factions` is something else, the fruit album's faction view.)
-`factionMembers` (`src/server/archive/factions.server.ts`) is the one reader of
-a faction's members at a bookmark. Current: the latest affiliation entry reached
-tags the group, or the character holds a seat of it by their own page's rule
-(`seatsHeldBy`: a body that has ended seats no one). Former: whoever was and no
-longer is, and the `deceased`; `presumed-dead` moves nobody, and a later status
-other than `deceased` moves the dead back. Covered: a character not reached yet
-whose membership opens with their own record. One who joins, or is revealed,
-later is absent from every list and count until then, since a covered tile's
-threshold would tell who it is about.
+no bookmark. (`features.factions` is something else, the fruit album's faction
+view.) `factionMembers` (`src/server/archive/factions.server.ts`) is the one
+reader of a faction's members at a bookmark. Current: the latest affiliation
+entry reached tags the group, or the character holds a seat of it by their own
+page's rule (`seatsHeldBy`: a body that has ended seats no one). Former: whoever
+was and no longer is, and the `deceased`; `presumed-dead` moves nobody, and a
+later status other than `deceased` moves the dead back. Covered: a character not
+reached yet whose membership opens with their own record. One who joins, or is
+revealed, later is absent from every list and count until then, since a covered
+tile's threshold would tell who it is about. A faction's page is built as an
+arc's: the stage, a generic page under fog whose "Show anyway" lifts the stage
+alone (`liftFaction`), and the members apart (`loadFactionBands`,
+`reads: 'band'`), drawn with no bookmark at the demo's end once the demo has
+reached the faction, else at the faction's own first appearance; the banner says
+how far (`visitor.faction`). It lists the current members, the former ones and
+one fog block, and draws no band for an empty list. It links the faction's
+section of the ranks page when that page lists it for the same reader
+(`powerPage`). The drawings past the first few of each band come through
+`loadDrawings`, except with no bookmark past the demo, where that call would not
+send the page's (#2385). A character's facts link the factions they belong to
+now that the reader has opened (`factionLinks`, the same rule): the affiliation
+line itself when it is a faction's name and nothing more, else a row of their
+own; a seat leaves out its body's name when that body is the one faction linked.
+Factions have no social pictures yet.
 
 Content routes are `/<series>/<locale>/…`; `/<locale>` is the hub and hosts
 legal/privacy pages. Unknown series and locales return 404. A 404 without a
@@ -1132,7 +1147,8 @@ sent. Only `game-of-thrones/archive.ts` imports the geometry
   round-trip checks read the same entry. A new entry goes at the end of the
   table, after the deployed ones, so One Piece's sweep and dump stay byte for
   byte: `loadArcs`, `loadArc` and `liftArc` (#1997), then `loadArcStories`
-  (#1999), `loadArcBands` (#2043) and `loadFactions` (#2005), are the last.
+  (#1999), `loadArcBands` (#2043), and `loadFactions`, `loadFaction`,
+  `loadFactionBands` and `liftFaction` (#2005), are the last.
 - Register new prose outside a series' `records/` in its `EXTRA.prose` entry in
   `scripts/archive-gate.mjs` and in `textsOf` in `src/data/leaks.test.ts`, using
   the page's actual gate.

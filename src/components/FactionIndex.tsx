@@ -12,9 +12,8 @@ export interface FactionIndexProps {
 }
 
 /**
- * The factions' index (#2005): the open factions as record tiles, then one
- * block of fog for every covered one. A tile is no link yet: a faction's own
- * page comes with the rest of #2005.
+ * The factions' index (#2005): the open factions as record tiles, each a link
+ * to its page, then one block of fog for every covered one.
  */
 export function FactionIndex({ index }: FactionIndexProps): ReactElement {
   return (

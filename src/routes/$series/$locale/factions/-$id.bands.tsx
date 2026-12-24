@@ -1,0 +1,74 @@
+/**
+ * What stands under an open faction's stage (#2005). A sibling of the route
+ * module; the leading `-` keeps the file out of the generated route tree.
+ */
+import * as stylex from '@stylexjs/stylex'
+import { Link } from '@tanstack/react-router'
+import type { ReactElement } from 'react'
+
+import { CharacterBand } from '~/components/CountBand'
+import { FogRun } from '~/components/FogRun'
+import { useSeriesT, useT } from '~/i18n/LocaleContext'
+import { useSeriesParams } from '~/lib/progress/BookmarkContext'
+import type { FactionBands as Bands } from '~/lib/view/factions'
+import { powerAnchor } from '~/lib/view/power'
+import { recordStyles } from '~/routes/$series/$locale/-record.styles'
+
+/** The faction, and its members as the server split them at the bookmark. */
+export interface FactionBandsProps {
+  bands: Bands
+  id: string
+}
+
+/**
+ * The way to the faction's seats on the ranks page, its members, those who no
+ * longer are, and one block of fog for the covered ones. A band with no one
+ * in it is not drawn, so a faction with no members has its stage alone.
+ */
+export function FactionBands({ bands, id }: FactionBandsProps): ReactElement {
+  const t = useT()
+
+  return (
+    <>
+      {bands.ranks === true ?
+        <RanksLink id={id} />
+      : null}
+      <CharacterBand
+        at={1}
+        many={t('faction.members')}
+        one={t('faction.member')}
+        records={bands.current}
+      />
+      <CharacterBand
+        at={2}
+        many={t('faction.formerMembers')}
+        one={t('faction.formerMember')}
+        records={bands.former}
+      />
+      <FogRun covered={bands.covered} />
+    </>
+  )
+}
+
+/** The faction whose seats the link shows. */
+type RanksLinkProps = Pick<FactionBandsProps, 'id'>
+
+/** To the faction's section of the ranks page, in a series that has one. */
+function RanksLink({ id }: RanksLinkProps): ReactElement {
+  const params = useSeriesParams()
+  const onePiece = useSeriesT('one-piece')
+  const hunter = useSeriesT('hunter-x-hunter')
+
+  return (
+    <p>
+      <Link
+        hash={powerAnchor(id)}
+        params={params}
+        to="/$series/$locale/ranks"
+        {...stylex.props(recordStyles.backLink)}
+      >
+        {onePiece?.('ranks.faction') ?? hunter?.('ranks.faction')} →
+      </Link>
+    </p>
+  )
+}

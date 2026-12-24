@@ -272,6 +272,23 @@ describe('the state a page is served in', () => {
     ).toContain('answered 500')
   })
 
+  it('takes a faction sent whole as open, with no card (#2005)', () => {
+    const faction = { ...bookmarked, path: '/saga/en/factions/harbour' }
+
+    expect(
+      bookmarkedPageProblem(faction, {
+        status: 200,
+        html: '<script>{id:"harbour",kind:"faction"}</script>',
+      }),
+    ).toBeNull()
+    expect(
+      bookmarkedPageProblem(faction, {
+        status: 200,
+        html: '<script>{open:!1,covered:{handle:"h-1f3a",kind:"faction"}}</script>',
+      }),
+    ).toContain('under fog at episode 40')
+  })
+
   it('takes an arc sent whole in its loader data as open, with no card (#2000)', () => {
     const arc = { ...bookmarked, path: '/saga/en/arcs/harbour' }
     const site =

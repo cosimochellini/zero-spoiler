@@ -74,6 +74,8 @@ interface Step {
 interface Member {
   at: number
   id: string
+  /** The one medium that tells the character, if one alone does. */
+  source?: Source
   status?: [episode: number, status: CharacterStatus][]
   steps: Step[]
 }
@@ -88,6 +90,9 @@ const taggedLater = (at: number, later: number): Step[] => [
 ]
 
 const MEMBERS: Member[] = [
+  // Met in the manga alone, before every faction: only the chapter reader's
+  // copy has them, so the later records' handles differ from copy to copy.
+  { id: 'bystander', at: 3, source: 'chapter', steps: [] },
   // Met before the troupe is named, in it from 20.
   { id: 'joiner', at: 5, steps: taggedLater(5, 20) },
   // Tagged from the troupe's own gate, and gone at 25.
@@ -200,7 +205,10 @@ const CREW: PowerBody = {
 
 const ENTRIES = [
   recordAt('arc', 'test-arc', 1),
-  ...MEMBERS.map(({ at, id }) => recordAt('character', id, at)),
+  ...MEMBERS.map(({ at, id, source }) => ({
+    ...recordAt('character', id, at),
+    ...(source !== undefined && { source }),
+  })),
   TROUPE,
   FAMILY,
 ]

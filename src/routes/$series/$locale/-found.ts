@@ -9,6 +9,7 @@
 import { notFound } from '@tanstack/react-router'
 
 import type { Locale } from '~/i18n/locales'
+import { type Plain, readPlain } from '~/lib/plain'
 import { hasPage, type Series, type SeriesPage } from '~/lib/progress/series'
 
 /**
@@ -28,6 +29,23 @@ export function orNotFound<T>(page: null | T): T {
   }
 
   return page
+}
+
+/** What a page's bands are read into. */
+export interface Banded<B> {
+  bands: B
+}
+
+/**
+ * A record page whose bands are asked apart (#2043), both at once: the page,
+ * or the router's not-found signal, with its bands read beside it.
+ */
+export async function withBands<P extends object, B>(
+  asked: Promise<null | P>,
+  askedBands: Promise<Plain<B>>,
+): Promise<Banded<B> & P> {
+  const [page, bands] = await Promise.all([asked, askedBands])
+  return { ...orNotFound(page), bands: await readPlain(bands) }
 }
 
 /**
