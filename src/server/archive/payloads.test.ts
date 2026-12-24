@@ -42,7 +42,7 @@ import { entityForHandle } from './handle.server'
 import { hubPageFor } from './hub.server'
 import { characterPage } from './pages.server'
 import { ENDPOINTS, type Payload, payloadsFor } from './payloads.server'
-import { placesPage as thronesPlacesPage } from './places.server'
+import { inkedOf, placesPage as thronesPlacesPage } from './places.server'
 import { powerPage } from './power.server'
 import { ownBookmark, pageReader, readerFor } from './reader.server'
 import type { RegionPage } from './regionPage.server'
@@ -1056,7 +1056,9 @@ describe('a Game of Thrones region’s page', { timeout: 30_000 }, () => {
           regions: [region],
         })
 
-        expect(region, at).toStrictEqual(sent.get(word))
+        // The places page sends each outline as a path; this one its points,
+        // which the browser moves into the stretch (#2394).
+        expect(inkedOf(region), at).toStrictEqual(sent.get(word))
         expect(
           drawnRegionsOf(
             THRONES_MAP,

@@ -1028,12 +1028,24 @@ names come from `seasOf`.
 draws no leg, tail or origin. A covered place gets no stop on the map, only the
 count under it, and the roving focus moves between open stops alone
 (`SeaChartStops.tsx`). A place's map frames the place and its region's label
-point, not its neighbours in the story (`placeMapStretch.ts`); a sea place is
-framed alone. With no route there are no stops to count, so the maps number
-places in the series' own words: `useChartWords` on the places page (the stop
-labels, the peek, the map's label and the count under it), `useBandWords` on a
-place's page. Each series' copy words the number as `place.order`: One Piece's
-"Stop N of M", "Place N of M" for Hunter x Hunter and Game of Thrones (#2076).
+point, not its neighbours in the story (`placeFrame`); a sea place is framed
+alone. With no route there are no stops to count, so the maps number places in
+the series' own words: `useChartWords` on the places page (the stop labels, the
+peek, the map's label and the count under it), `useBandWords` on a place's page.
+Each series' copy words the number as `place.order`: One Piece's "Stop N of M",
+"Place N of M" for Hunter x Hunter and Game of Thrones (#2076).
+
+**What a place's map leaves out.** On a server-region world, a place's page
+sends the part of the map its frame shows and no more (`inFrame`,
+`placePage.server.ts`, #2394): the open places in the frame, and the open
+regions whose bounds reach it, whole. The server and the browser read the frame
+from one function (`placeFrame`, `src/lib/view/map.ts`), and the map never zooms
+or pans, so nothing outside it can come into view. A margin of a tenth of the
+frame's width keeps the edge of a dot that stands just outside, at any screen
+width. That page and the places index send each outline as path data, not as
+points: the hydration data writes a point as an object. A region's page keeps
+the points, which the browser moves into its stretch. `placeFrame.test.ts` holds
+the framed map to the whole one: all that shows is sent, and nothing else.
 
 **Region pages.** A world may set two flags (`mapWorld.ts`); only Game of
 Thrones' sets them (owner, #1921). `placeNames: 'region-only'` writes no place's

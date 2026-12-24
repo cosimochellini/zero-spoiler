@@ -111,3 +111,53 @@ export function cropAround(
     height,
   }
 }
+
+/** A place as its frame reads it: its point, and the region it is filed under. */
+export interface FramedPlace {
+  at: MapPoint
+  sea: null | string
+}
+
+/**
+ * The stretch a place's own page frames on a world with no route (Game of
+ * Thrones, #1737): the place, and the point its region is named at when the
+ * region is drawn with a name. The sea has neither, so a place on it is
+ * framed alone. The server reads it to send only what the stretch shows
+ * (`inFrame`, #2394) and the browser to draw it, so the two never part.
+ */
+export function placeFrame(
+  { at, sea }: FramedPlace,
+  regions: MapRegionView[],
+  box?: MapBox,
+): MapRect {
+  // A sent region's id is the region word its places are filed under.
+  const region = regions.find(({ id }) => id === sea)
+  const label = region?.name === undefined ? undefined : region.label
+
+  return cropAround(label === undefined ? [at] : [at, label.at], box)
+}
+
+/** Whether a point lies inside a stretch of the world. */
+export function isIn(at: MapPoint, crop: MapRect): boolean {
+  return (
+    at.x >= crop.x
+    && at.x <= crop.x + crop.width
+    && at.y >= crop.y
+    && at.y <= crop.y + crop.height
+  )
+}
+
+/** Every corner of a region's piece, in the world's box; none for a path. */
+export function cornersOf(shape: RegionShape): MapPoint[] {
+  if ('points' in shape) {
+    return shape.points
+  }
+  if ('d' in shape) {
+    return []
+  }
+
+  return [
+    { x: shape.x, y: shape.y },
+    { x: shape.x + shape.width, y: shape.y + shape.height },
+  ]
+}

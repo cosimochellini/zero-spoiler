@@ -1,7 +1,7 @@
 import type { ReaderArchive } from '~/data/features'
 import type { Entity, LocalizedText, PlaceDossier } from '~/data/types'
 import type { ChartPoint } from '~/lib/view/chart'
-import type { MapRegionView } from '~/lib/view/map'
+import type { MapRegionView, RegionShape } from '~/lib/view/map'
 import type { PlacesView, SagaPick, StopView } from '~/lib/view/places'
 import type {
   PortDossier,
@@ -47,7 +47,9 @@ export function placesPage(r: Reader): PlacesView {
     covered,
     ...(words !== undefined && { words }),
     ...(seas !== undefined && { seas }),
-    ...(regions !== undefined && { regions }),
+    ...(regions !== undefined && {
+      regions: regions.map((region) => inkedOf(region)),
+    }),
   }
 }
 
@@ -80,6 +82,25 @@ export function namedRegionsOf(
     const name = names?.[region.id]
     return name === undefined ? region : { ...region, name }
   })
+}
+
+/**
+ * A region as a page draws it unmoved: each polygon as one path, a third of
+ * the bytes of its points in the hydration data, where each point is an
+ * object of its own (#2394).
+ */
+export function inkedOf(region: MapRegionView): MapRegionView {
+  return { ...region, shapes: region.shapes.map((shape) => pathOf(shape)) }
+}
+
+/** A polygon as its path; other pieces as they are. */
+function pathOf(shape: RegionShape): RegionShape {
+  if (!('points' in shape)) {
+    return shape
+  }
+  const line = shape.points.map(({ x, y }) => [x, y].join(' ')).join('L')
+
+  return { d: `M${line}Z` }
 }
 
 /** The sagas these stops are filed under, in route order, named. */

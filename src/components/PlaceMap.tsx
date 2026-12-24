@@ -9,7 +9,7 @@ import {
 } from '~/components/chartGeometry'
 import { tintOf } from '~/components/drawing'
 import { drawnRegionsOf, type MapWorld } from '~/components/mapWorld'
-import { isIn, stretchOf } from '~/components/placeMapStretch'
+import { stretchOf } from '~/components/placeMapStretch'
 import { styles as chart } from '~/components/SeaChart.styles'
 import {
   type IsleMark,
@@ -26,7 +26,7 @@ import {
 import { RegionNames, Spot } from '~/components/SeaChartPins'
 import { ASSUMED_PHONE, useFrameWidth } from '~/components/useFrameWidth'
 import { useMapWorld } from '~/components/useMapWorld'
-import type { MapRegionView } from '~/lib/view/map'
+import { isIn, type MapRegionView } from '~/lib/view/map'
 import type { PlaceChartView } from '~/lib/view/places'
 import { color, radius, rule } from '~/styles/tokens.stylex'
 
