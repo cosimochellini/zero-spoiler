@@ -243,8 +243,9 @@ export const greedIsland: HunterSaga = {
       },
       visual: { art: 'jeitsari', tint: 'azure' },
     },
-    // Killua asks the intercom "Does Michael live here?" in chapter 148 and
-    // meets him in 603. Episode 66's synopsis shows only "a man" (#1032).
+    // Killua asks the intercom "Does Michael live here?" and meets him, both in
+    // chapter 148; the room is apartment 603. Episode 66's synopsis shows only
+    // "a man" (#1032).
     {
       id: 'michael',
       kind: 'character',
@@ -1130,7 +1131,7 @@ export const GREED_ISLAND_PLACES: Record<
       it: 'Gon e Killua raggiungono la città dopo essere entrati nel gioco. Scoprono che il torneo del mese è una gara di morra cinese.',
       en: 'Gon and Killua reach the town after entering the game. They learn that the month’s tournament is a rock-paper-scissors contest.',
     },
-    filedHere: [],
+    filedHere: ['genthru'],
   },
   'masadora': {
     form: 'city',
@@ -1158,6 +1159,6 @@ export const GREED_ISLAND_PLACES: Record<
       it: 'Gon arriva qui entrando a Greed Island e attende Killua. Una donna gli spiega le regole del gioco prima che esca sull’isola. La mappa indica il luogo come Albero Shiso.',
       en: 'Gon arrives here on entering Greed Island and waits for Killua. A woman explains the game’s rules before he steps out onto the island. The map labels the location Shiso Tree.',
     },
-    filedHere: [],
+    filedHere: ['eta'],
   },
 }

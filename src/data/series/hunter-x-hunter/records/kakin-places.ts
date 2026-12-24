@@ -58,6 +58,31 @@ export const KAKIN_PLACES: Record<string, PlaceDossier<HunterVocabulary>> = {
       it: 'Cakin la presenta in televisione. I civili vincono un posto a bordo con un sorteggio, una possibilità su 1.300.',
       en: 'Kakin presents it on television. Civilians win a seat on board by lottery, at odds of one in 1,300.',
     },
-    filedHere: [],
+    // Of the 97 first met aboard, those with an `ability` on file: all 97 made
+    // the page heavier than any One Piece place's (#2081). No lead of the arc and
+    // no seat holder of the ranks page is first met here.
+    filedHere: [
+      'bill',
+      'sayird',
+      'vincent',
+      'yushohi',
+      'rihan',
+      'musse',
+      'furykov',
+      'maor',
+      'shikaku',
+      'yuri',
+      'tuffdy',
+      'ladiolus',
+      'longhi',
+      'satobi',
+      'hinrigh',
+      'morena',
+      'padaille',
+      'terebellum',
+      'yokotani',
+      'zakuro-custard',
+      'lynch-fullbokko',
+    ],
   },
 }

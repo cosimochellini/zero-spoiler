@@ -243,6 +243,7 @@ export const alabastaChronicles = {
     },
     {
       episode: 1023,
+      chapter: 1007,
       value: {
         title: {
           it: 'La cura per i demoni di ghiaccio',
@@ -310,14 +311,15 @@ export const alabastaChronicles = {
     },
     {
       episode: 378,
+      chapter: 486,
       value: {
         title: {
           it: 'Un nome nuovo tra i Sette',
           en: 'A new name among the Seven',
         },
         body: {
-          it: 'Sulla nave-isola di Thriller Bark, [[hogback|Hogback]] mostra ad [[absalom|Absalom]] un giornale prima di fuggire con [[gecko-moria|Moria]] svenuto: [[marshall-d-teach|Barbanera]] ha sconfitto Ace, l’ha consegnato al Governo Mondiale, e in cambio ha ottenuto il posto lasciato libero nella Flotta dei Sette. È così che la notizia comincia a viaggiare per i mari, ben prima che Rufy la legga di persona: il figlio del Re dei Pirati è stato catturato, e un uomo che nessuno considerava temibile è appena salito di rango sul suo corpo prigioniero.',
-          en: 'On the island-ship Thriller Bark, [[hogback|Hogback]] shows [[absalom|Absalom]] a newspaper before fleeing with an unconscious [[gecko-moria|Moria]]: [[marshall-d-teach|Blackbeard]] has beaten Ace, handed him to the World Government, and earned the empty seat among the Seven Warlords in exchange. This is how the news begins to travel across the seas, long before Luffy reads it himself: the son of the Pirate King has been captured, and a man nobody thought dangerous has just risen in rank on top of his prisoner.',
+          it: '[[hogback|Hogback]] e [[absalom|Absalom]] lasciano Thriller Bark con [[gecko-moria|Moria]] svenuto, e parlano delle ultime notizie. Un pirata chiamato [[marshall-d-teach|Barbanera]] ha sconfitto Ace ed è entrato nella Flotta dei Sette. Un giornale dice che Ace, il comandante della seconda divisione dei Pirati di Barbabianca, è ora prigioniero del Governo Mondiale.',
+          en: '[[hogback|Hogback]] and [[absalom|Absalom]] leave Thriller Bark with an unconscious [[gecko-moria|Moria]], and talk over the latest news. A pirate called [[marshall-d-teach|Blackbeard]] has defeated Ace and become one of the Seven Warlords. A newspaper says that Ace, the commander of the Whitebeard Pirates’ second division, is now a prisoner of the World Government.',
         },
       },
     },
@@ -345,12 +347,24 @@ export const alabastaChronicles = {
       },
     },
     {
-      episode: 482,
+      episode: 480,
+      chapter: 571,
       value: {
         title: { it: 'Fuori dalle catene', en: 'Out of the shackles' },
         body: {
-          it: 'La guerra esplode intorno al patibolo, ma [[monkey-d-luffy|Rufy]] arriva fino alle catene di Ace con la chiave presa da [[mr-3|Mr. Three]]. Le manette si aprono e i due fratelli sono finalmente liberi. Ace si mette accanto a Rufy e usa il fuoco per aprire loro una strada tra Marines e pirati. Per pochi minuti la missione impossibile è compiuta: devono soltanto lasciare Marineford insieme.',
-          en: 'War erupts around the scaffold, but [[monkey-d-luffy|Luffy]] reaches Ace’s shackles with the key taken from [[mr-3|Mr. 3]]. The cuffs open and the two brothers are finally free. Ace stands beside Luffy and uses fire to open a path through Marines and pirates. For a few minutes the impossible mission is complete: they only need to leave Marineford together.',
+          it: 'Il colpo di [[sengoku|Sengoku]] fa crollare il patibolo, e Ace cade insieme a [[monkey-d-luffy|Rufy]] e [[mr-3|Mr. Three]]. Durante la caduta Rufy gli apre le manette con la chiave di cera che Mr. Three ha appena fatto. Le cannonate della Marina li raggiungono, ma Ace si trasforma in fuoco e protegge gli altri due. È libero.',
+          en: '[[sengoku|Sengoku]]’s blow brings the scaffold down, and Ace falls with [[monkey-d-luffy|Luffy]] and [[mr-3|Mr. 3]]. As they fall, Luffy opens his cuffs with the wax key Mr. 3 has just made. The Marines’ cannon fire reaches them, but Ace turns to flame and shields the other two. He is free.',
+        },
+      },
+    },
+    {
+      episode: 481,
+      chapter: 572,
+      value: {
+        title: { it: 'Fianco a fianco', en: 'Side by side' },
+        body: {
+          it: 'Ace e [[monkey-d-luffy|Rufy]] combattono fianco a fianco per aprirsi una strada tra i marine. Quando [[kuzan|Aokiji]] li attacca con il ghiaccio, Ace lo ferma con il fuoco. Poi [[edward-newgate|Barbabianca]] dà il suo ultimo ordine: i suoi uomini devono tornare vivi nel Nuovo Mondo, senza di lui.',
+          en: 'Ace and [[monkey-d-luffy|Luffy]] fight side by side to open a way through the Marines. When [[kuzan|Aokiji]] attacks them with ice, Ace stops it with fire. Then [[edward-newgate|Whitebeard]] gives his last order: his men must return to the New World alive, without him.',
         },
       },
     },
@@ -410,6 +424,7 @@ export const alabastaChronicles = {
     },
     {
       episode: 1015,
+      chapter: 1006,
       value: {
         title: { it: 'Un amico a Onigashima', en: 'A friend on Onigashima' },
         body: {
@@ -682,6 +697,31 @@ export const alabastaChronicles = {
         body: {
           it: "A Baroque Works arriva la notizia che il loro capo, Mr. Zero, è in realtà [[crocodile|Crocodile]], intenzionato a lasciare che Alabasta si sfasci da sola in guerra civile prima di impadronirsene del tutto. [[monkey-d-luffy|Rufy]] raggiunge Bibi ed espone il suo piano per battere Crocodile direttamente; lei lo definisce sconsiderato e insiste che sia solo la sua vita a dover essere rischiata, per risparmiare il suo popolo e i suoi amici. Rufy non accetta l'offerta. Le dice che gli amici devono mettere in gioco la vita insieme, altrimenti la parola non significa niente. Bibi non trova altra risposta che le lacrime.",
           en: 'Word reaches Baroque Works that their leader, Mr. 0, is really [[crocodile|Crocodile]], and that he means to let Alabasta tear itself apart in civil war before seizing it outright. [[monkey-d-luffy|Luffy]] catches up with Vivi and lays out his own plan to beat Crocodile directly; she calls it reckless and insists that only her own life should be risked, to spare her people and her friends alike. Luffy will not accept the offer. He tells her that friends are supposed to put their lives on the line together, or the word means nothing at all. Vivi has no answer for him but tears.',
+        },
+      },
+    },
+    {
+      episode: 106,
+      chapter: 170,
+      value: {
+        title: { it: 'Portata da Crocodile', en: 'Taken to Crocodile' },
+        body: {
+          it: 'Per le strade di Rainbase gli uomini di Baroque Works circondano Bibi. [[pell|Pell]] arriva a salvarla, ma Miss All Sunday sconfigge tutti e due e porta Bibi al casinò di [[crocodile|Crocodile]], dove [[monkey-d-luffy|Rufy]] e gli altri sono chiusi in una gabbia. Bibi si scaglia contro Crocodile, ma il corpo di lui diventa sabbia e il colpo non gli fa niente. Crocodile annuncia che il piano per distruggere Alabasta sta per cominciare.',
+          en: 'In the streets of Rainbase, Baroque Works’ men surround Vivi. [[pell|Pell]] comes to her rescue, but Miss All Sunday beats them both and takes Vivi to [[crocodile|Crocodile]]’s casino, where [[monkey-d-luffy|Luffy]] and the others are shut in a cage. Vivi goes for Crocodile, but his body turns to sand and the blow does nothing to him. Crocodile announces that the plan to destroy her kingdom is about to begin.',
+        },
+      },
+    },
+    {
+      episode: 108,
+      chapter: 174,
+      value: {
+        title: {
+          it: 'Fuori dalla stanza che si allaga',
+          en: 'Out of the flooding room',
+        },
+        body: {
+          it: 'Bibi vede la chiave della gabbia finire nella fossa sotto la stanza, dove uno dei Bananawani di [[crocodile|Crocodile]], i suoi coccodrilli giganti, la ingoia, ed entro un’ora l’acqua riempirà tutto. Poi la telefonata di qualcuno che si fa chiamare Mr. Prince spinge Crocodile a uscire dal casinò. Lei riesce a lasciare la stanza per cercare aiuto, ma il ponte del casinò crolla prima che possa attraversarlo. Si crede in trappola, finché [[sanji|Sanji]] non le spiega che l’ha fatto crollare lui, per tenere fuori i nemici.',
+          en: 'Vivi sees the key to the cage drop into the pit below the room, where one of [[crocodile|Crocodile]]’s Bananawani, his giant crocodiles, swallows it, and within an hour water will fill the place. Then a phone call from someone calling himself Mr. Prince makes Crocodile leave the casino. She gets out of the room to look for help, but the casino’s bridge collapses before she can cross it. She thinks she is trapped, until [[sanji|Sanji]] tells her that he brought it down to keep their enemies out.',
         },
       },
     },
@@ -994,6 +1034,17 @@ export const alabastaChronicles = {
         body: {
           it: 'Mr. Three si infila nella riunione degli agenti ufficiali a Rain Dinners subito dopo che il capo, Mr. Zero, ha rivelato di essere [[crocodile|Crocodile]]. È venuto a chiedere un’altra occasione. Chiedendola, si lascia sfuggire che i Cappelli di Paglia e [[nefertari-vivi|Bibi]] sono ancora vivi, mentre il capo li credeva morti. Crocodile non gliela concede. Lo afferra per il collo, gli prosciuga tutta l’acqua dal corpo e lo getta nella fossa dei suoi Bananawani, i coccodrilli giganti tenuti sotto il casinò.',
           en: 'Mr. 3 slips into the officer agents’ meeting at Rain Dinners just after the boss, Mr. 0, has shown them that he is [[crocodile|Crocodile]]. He has come to ask for another chance. In asking, he gives away that the Straw Hats and [[nefertari-vivi|Vivi]] are still alive, though the boss believed them dead. Crocodile does not give him the chance. He grabs Mr. 3 by the neck, drains the water out of his body and drops him into the pit of his Bananawani, the giant crocodiles kept under the casino.',
+        },
+      },
+    },
+    {
+      episode: 109,
+      chapter: 176,
+      value: {
+        title: { it: 'Una via d’uscita di cera', en: 'A way out made of wax' },
+        body: {
+          it: 'Sotto il casinò di [[crocodile|Crocodile]], [[sanji|Sanji]] cerca la chiave della gabbia in cui è chiusa la ciurma, e per averla prende a calci i Bananawani, i coccodrilli giganti. Dallo stomaco di uno di loro salta fuori Mr. Three, vivo. La chiave è lì con lui, ma Mr. Three la getta via. [[usopp|Usop]] ha un’idea: con la sua cera Mr. Three può aprire la gabbia lui stesso. Quando Crocodile ritorna, la gabbia è vuota.',
+          en: 'Under [[crocodile|Crocodile]]’s casino, [[sanji|Sanji]] is after the key to the cage that holds the crew, and he kicks the Bananawani, the giant crocodiles, to get it. Out of the stomach of one of them comes Mr. 3, alive. The key is there with him, but Mr. 3 throws it away. [[usopp|Usopp]] has an idea: with his wax, Mr. 3 can open the cage himself. When Crocodile comes back, the cage is empty.',
         },
       },
     },
@@ -1374,10 +1425,13 @@ export const alabastaChronicles = {
       episode: 1119,
       chapter: 1085,
       value: {
-        title: { it: 'Il nome nella lettera', en: 'The name in the letter' },
+        title: {
+          it: 'L’ultimo messaggio di Cobra',
+          en: 'Cobra’s last message',
+        },
         body: {
           it: 'Alla Reverie, Cobra ha chiesto di vedere da solo i Cinque Astri di Saggezza, davanti al trono vuoto. Chiede che fine abbia fatto la sua antenata [[nefertari-lili|Nefertari Lili]], l’unica dei sovrani fondatori che rifiutò di diventare un Nobile Mondiale, e che cosa significhi la D. nel suo nome. Compare [[im|Im]] e si siede sul trono. La D., dice Im, è il nome del loro nemico, ed è stata Lili a spargere i Poneglyph per il mondo. Quando gli chiedono il nome completo di lei, Cobra sa che non uscirà vivo da quella stanza e lo pronuncia: Nefertari D. Lili. Im lo trafigge. [[sabo|Sabo]], che ascoltava di nascosto, prova a salvarlo. Cobra gli chiede di lasciarlo lì e di portare un messaggio a [[monkey-d-luffy|Rufy]] e [[nefertari-vivi|Bibi]]: tutta la famiglia Nefertari porta la D. Poi Im lo uccide.',
-          en: 'At the Reverie, Cobra has asked to see the Five Elders alone, before the empty throne. He asks what became of his ancestor [[nefertari-lili|Nefertari Lili]], the one founding monarch who refused to become a World Noble, and what the D. in her name means. [[im|Im]] appears and sits on the throne. The D., Im says, is the name of their enemy, and it was Lili who spread the poneglyphs across the world. Asked for her full name, Cobra knows he will not leave the room alive and gives it: Nefertari D. Lili. Im runs him through. [[sabo|Sabo]], who has been listening, tries to save him. Cobra makes him leave him behind and take a message to [[monkey-d-luffy|Luffy]] and [[nefertari-vivi|Vivi]]: the whole Nefertari family carries the D. Then Im kills him.',
+          en: 'At the Reverie, Cobra has asked to see the Five Elders alone, before the empty throne. He asks what became of his ancestor [[nefertari-lili|Nefertari Lili]], the one founding monarch who refused to become a World Noble, and what the D. in her name means. [[im|Im]] appears and sits on the throne. The D., Im says, is the name of their enemy, and it was Lili who spread the Poneglyphs across the world. Asked for her full name, Cobra knows he will not leave the room alive and gives it: Nefertari D. Lili. Im runs him through. [[sabo|Sabo]], who has been listening, tries to save him. Cobra makes him leave him behind and take a message to [[monkey-d-luffy|Luffy]] and [[nefertari-vivi|Vivi]]: the whole Nefertari family carries the D. Then Im kills him.',
         },
       },
     },

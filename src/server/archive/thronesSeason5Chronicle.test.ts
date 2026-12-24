@@ -3232,6 +3232,42 @@ const STORIES: Row[] = [
     chapter: 327,
     title: 'The search',
   },
+  // Changes of returning characters left untold (#2083).
+  {
+    id: 'balon-swann',
+    medium: 'books',
+    episode: 42,
+    chapter: 243,
+    title: 'An errand to Dorne',
+  },
+  {
+    id: 'lollys-stokeworth',
+    medium: 'books',
+    episode: 42,
+    chapter: 242,
+    title: 'A boy named Tyrion',
+  },
+  {
+    id: 'lollys-stokeworth',
+    medium: 'books',
+    episode: 44,
+    chapter: 262,
+    title: 'Lady of Stokeworth',
+  },
+  {
+    id: 'raynald-westerling',
+    medium: 'books',
+    episode: 58,
+    chapter: 270,
+    title: 'A trail of blood to the river',
+  },
+  {
+    id: 'gregor-clegane',
+    medium: 'books',
+    episode: 42,
+    chapter: 243,
+    title: 'The debt to Dorne',
+  },
 ]
 
 /**

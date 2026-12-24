@@ -8635,7 +8635,15 @@ export const season1: ThronesSaga = {
         it: 'Fa parte della Guardia reale e veste il mantello bianco dei suoi confratelli. Presta servizio nella Fortezza Rossa, accanto al re.',
         en: 'He belongs to the Kingsguard and wears the white cloak of his sworn brothers. He serves in the Red Keep, at the king’s side.',
       },
-      status: [{ episode: 19, chapter: 34, value: 'alive' }],
+      status: [
+        { episode: 19, chapter: 34, value: 'alive' },
+        // Held at Rosby for treason, the books' alone (#2083): Tyrion XI
+        // (chapter 123). His release is not told; Tyrion II (chapter 156) is
+        // the first chapter where he is free. Episodes 19 and 21 only order
+        // them.
+        { episode: 19, chapter: 123, source: 'chapter', value: 'imprisoned' },
+        { episode: 21, chapter: 156, source: 'chapter', value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 19,

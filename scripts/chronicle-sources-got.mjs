@@ -125,7 +125,6 @@ const ACOK_AWOIAF = `${AWOIAF}A_Clash_of_Kings-Chapter_`
 const ASOS_PROLOGUE = `${AWOIAF}A_Storm_of_Swords-Prologue`
 const ASOS_AWOIAF = `${AWOIAF}A_Storm_of_Swords-Chapter_`
 /* eslint-enable @typescript-eslint/no-unused-vars -- back on after the A Storm of Swords pattern */
-/* eslint-disable-next-line @typescript-eslint/no-unused-vars -- cited by the season-4 chronicles of #1746 */
 const ASOS_EPILOGUE = `${AWOIAF}A_Storm_of_Swords-Epilogue`
 // The Essos and Qarth cast of the second stage (#1478): Daenerys I to V of
 // A Clash of Kings, site chapters 86, 101, 114, 122 and 137.
@@ -3662,11 +3661,27 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${BOOKS}Boros_Blount`,
       note: `Book only. The Ice and Fire Wiki’s Boros page: after Barristan’s removal, Sansa says the rest of the order laughs at his shame; the reviewed pins at 19/58. ${PAST_CHAPTER_PAGES}`,
     },
+    '19:123': {
+      source: KL_123,
+      note: 'Books only: Tyrion XI (site 123), synopsis: Boros surrendered Tommen at once, lost his white cloak, lies in Rosby’s dungeon on a count of treason, and Ser Osmund Kettleblack replaces him. A Wiki of Ice and Fire’s Boros Blount page, citing 118 and 123, has Cersei sending him with Tommen in secret; Lord Gyles, who rides with them, opens at 233, so he is left out. Episode 19 orders it.',
+    },
+    '21:156': {
+      source: KL_156,
+      note: 'Books only: Tyrion II (site 156), synopsis: in Varys’s chambers Tyrion learns that Ser Boros has been restored. A Wiki of Ice and Fire’s Boros Blount page, citing the same chapter: Lord Tywin reinstates him, in the place the Hound left. Episode 21 orders it.',
+    },
   },
   'mandon-moore': {
     '19:52': {
       source: `${BOOKS}Mandon_Moore`,
       note: `Book only. The Ice and Fire Wiki’s Mandon page: the Hand’s tourney and standing by the king during the Clegane fight. The reviewed pin at 19/52 has him walking Sansa back from the council chamber in Sansa IV. ${PAST_CHAPTER_PAGES}`,
+    },
+    '19:episode': {
+      source: `${SHOW}Mandon_Moore`,
+      note: 'Show: the Mandon Moore page, season 2 (GOT209), and the Blackwater synopsis: at Joffrey’s side with Boros, left to fight in the king’s name, the royal banner, the stroke that misses by inches and slashes Tyrion’s face, and Podrick’s lance through the back of his head. Chapter 141, his death step, orders it.',
+    },
+    '19:chapter': {
+      source: KL_141,
+      note: 'Books: Tyrion XIV (site 135), synopsis: the sortie, the bridge of wrecked ships with Ser Balon, the offered hand, the slash, and Podrick pushing him into the water; Tyrion XV (site 141): Tyrion swears Pod to silence about Ser Mandon. The Mandon Moore page on A Wiki of Ice and Fire has him sink under his armour and cites 141 for the drowning, the pair of his death step. Episode 19 orders it.',
     },
   },
   'arys-oakheart': {
@@ -3697,6 +3712,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '4:30': {
       source: `${BOOKS}Balon_Swann`,
       note: 'Book only. The Ice and Fire Wiki’s Balon page: Sansa and Jeyne think him a legendary knight to be, he unhorses Alyn of Winterfell and is bested by Gregor. Placed at Sansa II, the tourney’s first day, by the record’s gate; the archery with Anguy is left out.',
+    },
+    '18:123': {
+      source: KL_123,
+      note: 'Books only: Tyrion XI (site 123), synopsis: Balon named in Ser Preston Greenfield’s place, Tyrion approving of him and not of Ser Osmund, the white cloaks given by Joffrey in the royal sept. A Wiki of Ice and Fire’s Balon Swann page, citing the same chapter: Cersei’s choice, the brother with Renly and then Stannis, the father pleading illness; and citing 115 for Greenfield’s death in the riot. Episode 18 orders it.',
     },
   },
   'loras-tyrell': {
@@ -4004,6 +4023,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${BOOKS}Stevron_Frey`,
       note: `In the books: at the Riverrun war council he advises letting the Baratheons and Lannisters weaken each other and ransoming Jaime; the Game of Thrones Wiki adds the truce he proposes. The northern lords crown Robb instead. Relationship pin 9/72 chapter; the chapter is Catelyn XI. ${PAST_CHAPTER_PAGES}`,
     },
+    '14:109': {
+      source: `${ACOK_AWOIAF}35`,
+      note: 'Books only: Bran V (site 109), synopsis: the raven with Robb’s victory at Oxcross, the two Walders not upset at Ser Stevron’s death (“very old” and always tired), their line of heirs, and Maester Luwin telling them they should be ashamed. A Wiki of Ice and Fire’s Stevron Frey page, citing the same chapter: he leads the Frey men himself, the wound is not thought serious, and he is found dead in his tent three days later. Episode 14 orders it.',
+    },
   },
   'edmure-tully': {
     '23:72': {
@@ -4058,9 +4081,13 @@ export const GAME_OF_THRONES_SOURCES = {
       source: RIV_195,
       note: 'Books only: Catelyn VI and VII (sites 193 and 195), cached synopses: Roslin brought out to meet him, the most beautiful of Walder’s get; at the joyless feast he dotes on her while the drums pound and Robb dances; the Greatjon carries the weeping Roslin to the bedding; the slaughter begins after. His capture is told only at 197, his status step, so the story stops before it. Episode 29 adapts the chapters.',
     },
-    '30:197': {
+    '30:episode': {
       source: EPISODE_30,
       note: 'At the Twins, the next morning: Walder and Roose gloat; Walder made Lord of Riverrun and the Freys replacing the Tullys as the Lannisters’ vassals. The Edmure Tully page (GOT310) has him taken prisoner and Walder’s remark that he spent his wedding night in a dungeon. Chapter 197, his capture step, orders it.',
+    },
+    '30:chapter': {
+      source: KL_197,
+      note: 'Books: Tyrion VI (site 197), synopsis: “Roslin caught a fine fat trout”, Tyrion taking the trout for Edmure, Tywin on Lord Frey keeping him hostage so that the Blackfish will not become a threat, and the crown granting Riverrun to Emmon Frey once the Blackfish yields. Emmon opens on screen at 57, so he is one of Lord Walder’s sons. Episode 30 orders it.',
     },
   },
   'hoster-tully': {
@@ -4592,6 +4619,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '4:30': {
       source: `${BOOKS}Robar_Royce`,
       note: 'Robar comes with his father and brother to the Hand’s tourney, beats Ser Lothor Brune and loses to Loras, who so reaches the last four. The Sansa II synopsis (site 30) has the loss to Loras; the brother’s name Andar is on the Yohn Royce page.',
+    },
+    '15:110': {
+      source: ST_110,
+      note: 'Books only: Tyrion VIII (site 110), synopsis: Loras killed three of Renly’s guards in anger, Robar Royce and Emmon Cuy among them, as Varys reports to the council. A Wiki of Ice and Fire’s Robar Royce page, citing Catelyn III and IV (105 and 107): the Rainbow Guard, Robar bursting into the tent, Catelyn convincing him, Robar holding the attackers off. Episode 15 orders it.',
     },
   },
   'yohn-royce': {
@@ -5318,6 +5349,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '6:44': {
       source: `${BOOKS}Alyn`,
       note: `Books only: twenty of Eddard’s men under Alyn go with Beric’s company. Corrected after #1355: filed at Eddard XI (chapter 44), where his role step now sits, and no longer called captain of the Hand’s guard, a post Fat Tom holds. ${PAST_CHAPTER_PAGES}`,
+    },
+    '21:178': {
+      source: `${AWOIAF}Alyn`,
+      note: 'Books only: A Wiki of Ice and Fire’s Alyn page, citing Arya III (site 161) for the ford, the order he restores and the third who break free, as Harwin tells Arya, and Arya VI (site 178) for Tom of Sevenstreams listing him among the dead at the Hound’s trial; the page says it is not clear where he died, so the story does not place it. The Arya VI synopsis has the hollow hill and the trial, and lists Alyn among the mentioned. Thoros and Tom open on screen at 22, after the episode that orders the story, so Tom stays unlinked and Thoros unnamed.',
     },
   },
   'hullen': {
@@ -6209,6 +6244,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: RIV_195,
       note: 'Books only: Catelyn VII (site 195), cached synopsis: seated between Ryman and Roose, the absent Freys, the bedding, “The Rains of Castamere”, the chain mail under Edwyn’s sleeve, the crossbows, Robb struck, Jinglebell seized, a son for a son refused, Robb killed, the halfwit’s throat cut, her laughing and shouting, and steel across her own throat. Episode 29 adapts the chapter, her death step.',
     },
+    '30:225': {
+      source: ASOS_EPILOGUE,
+      note: 'Books only: the epilogue (site 225), synopsis: Merrett Frey with the ransom, his kinsman already hanged, Lem’s noose, his plea that they have no witness, Tom stepping aside from a grey-skinned woman with a scar across her neck, whom Merrett knows to be dead, her nod, and the noose. The character list names her as Catelyn Stark. Her other name is first said at 268, so it is left out. Episode 30 orders it.',
+    },
   },
   'robb-stark': {
     '1:2': {
@@ -6419,13 +6458,17 @@ export const GAME_OF_THRONES_SOURCES = {
       source: RIV_193,
       note: 'Books only: Catelyn VI (site 193), cached synopsis: Grey Wind growls and leaps, Petyr’s horse throws him; at the gatehouse he refuses and howls; Lame Lothar’s offer of the master of hounds; Robb has Raynald stay with him. Lothar opens on screen at 60, so he is a son of Lord Walder. Episode 29 adapts the chapter.',
     },
-    '29:198': {
+    '29:episode': {
       source: `${SHOW}Grey_Wind`,
       note: 'Grey Wind page (GOT309): kept in a kennel at the Twins, restless at the coming betrayal, shot several times by Frey crossbowmen before Arya can release him, dying just after making eye contact with her. Chapter 198, his death step, orders it.',
     },
     '30:198': {
       source: `${SHOW}Grey_Wind`,
       note: 'Grey Wind page (GOT310): the heads cut off, Grey Wind’s sewn onto Robb’s body and paraded round the Twins on a horse as a last mockery; the episode synopsis has the chant and Arya and the Hound watching as they leave. Chapter 198 orders it.',
+    },
+    '29:chapter': {
+      source: `${ASOS_AWOIAF}54`,
+      note: 'Books: Davos V (site 198), synopsis: Salladhor Saan tells Stannis that the Freys sewed Grey Wind’s head on Robb’s shoulders and nailed a crown to it. A Wiki of Ice and Fire’s Grey Wind page, citing Catelyn VII (195): banned from the hall and tethered in the stables. How he was freed and what he did before dying is told in the epilogue (225) and Jaime VII (270), so it is left out. Episode 29 orders it.',
     },
   },
   'greatjon-umber': {
@@ -7543,6 +7586,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_133,
       note: 'Tyrion X (site 118): the lordship promised for securing Tommen; Tyrion XIII (site 133): Lord Jacelyn’s warning that the city’s forces may break, and Tyrion’s order for another sortie against the soldiers among the charred wharves.',
     },
+    '20:148': {
+      source: KL_148,
+      note: 'Books only: Tyrion I (site 148), synopsis: Bronn tells Tyrion that Lord Jacelyn was killed by his own men and Ser Addam Marbrand has the City Watch. A Wiki of Ice and Fire’s Jacelyn Bywater page, citing the same chapter: half the gold cloaks leaving after the king, Jacelyn nearly rallying them, the arrow in the throat, his men dragging him from his horse, and Marbrand as Tywin’s bannerman. Episode 20 orders it.',
+    },
   },
   'hallyne': {
     '15:94': {
@@ -8219,6 +8266,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '23:159': {
       source: WALL_159,
       note: 'Books only: Jon II (site 159), cached synopsis: Jon and Ygritte with Tormund’s band, Rattleshirt arriving as the song ends to bring Jon before Mance at the Fist, his continued distrust with Styr, and Ygritte’s lie that they are lovers. Episode 23 adapts the chapter.',
+    },
+    '39:213': {
+      source: WALL_213,
+      note: 'Books only: Jon IX (site 213), synopsis: Jon before Thorne and Slynt, accused as a turncloak, the captured Rattleshirt used against him, and the ice cell. A Wiki of Ice and Fire’s Rattleshirt page, citing the same chapter: witness to Qhorin’s death, “All men fear the Lord o’ Bones”, and the kick from Ser Glendon Hewett. That page cites 217 for Cotter Pyke taking him, so the story does not say who did. Episode 39 orders it.',
     },
   },
   'missandei': {
@@ -8904,6 +8955,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '21:151': {
       source: WALL_151,
       note: 'Books only: Jon I (site 151), cached synopsis: Mance introduces Dalla’s sister Val and Val’s lover Jarl, then wishes to speak with Jon alone. A Wiki of Ice and Fire’s Val page (cached), citing Chapter 7: Mance calls Jarl her latest pet. Episode 21 orders it.',
+    },
+    '40:219': {
+      source: WALL_219,
+      note: 'Books only: Samwell IV (site 219), synopsis: Dalla dead in childbirth, Val wanting to bring the baby to Mance, and Jon saying that only Maester Aemon may see him. A Wiki of Ice and Fire’s Val page, citing the same chapter: Val delivering the boy, Jon keeping the looters off, and the rangers taking her and the baby prisoner; Jon X (217) has the attack and the birth. Episode 40 orders it.',
     },
   },
   'jarl': {

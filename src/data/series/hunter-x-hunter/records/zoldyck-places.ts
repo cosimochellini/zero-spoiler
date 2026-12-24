@@ -36,6 +36,27 @@ export const ZOLDYCK_PLACES: Record<string, PlaceDossier<HunterVocabulary>> = {
       'zeno',
       'kalluto',
       'gotoh',
+      'silva',
+      'hishita',
+      'alluka-zoldyck',
+      'nanika',
+      'mitsuba',
+      'kasuga',
+      'yasuha',
+      'muna',
+      'tsubone',
+      'amane',
+    ],
+    visits: [
+      // Killua asks for Alluka, ch 321 and episode 138.
+      {
+        episode: 138,
+        chapter: 321,
+        value: {
+          it: 'Killua torna a casa e chiede a suo padre di lasciargli vedere Alluka. Vuole usare il suo potere per salvare Gon.',
+          en: 'Killua comes home and asks his father to let him see Alluka. He wants to use her power to save Gon.',
+        },
+      },
     ],
   },
 }

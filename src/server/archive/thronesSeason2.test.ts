@@ -54,6 +54,14 @@ const CHANGES: {
   { id: 'pycelle', episode: 13, chapter: 99, value: 'imprisoned' },
   // Handed over to the queen in both media (#1617).
   { id: 'pycelle', episode: 14, chapter: 103, value: 'alive' },
+  // Held at Rosby for handing Tommen over (#2083).
+  {
+    id: 'boros-blount',
+    episode: 19,
+    chapter: 123,
+    source: 'chapter',
+    value: 'imprisoned',
+  },
   {
     id: 'ros',
     episode: 18,

@@ -187,10 +187,10 @@ export const wholeCakeChronicles = {
       episode: 957,
       chapter: 956,
       value: {
-        title: { it: 'Non più alleati', en: 'No longer on their side' },
+        title: { it: 'Non più nella Flotta', en: 'No longer a Warlord' },
         body: {
-          it: 'Alla Reverie la maggioranza dei re vota l’abolizione della Flotta dei Sette, e i suoi membri perdono ogni diritto e ogni legame con il Governo Mondiale. La Marina si muove subito: [[buggy|Bagy]], [[dracule-mihawk|Mihawk]] e [[boa-hancock|Hancock]] si ritrovano circondati. Anche Weeble, che non capisce: la Marina, loro alleata, lo ha accerchiato, e adesso che deve fare, mammina? [[bakkin|Miss Bakkin]] invece ha capito benissimo. Pare che quelli non siano più dalla loro parte, dice, ed è imperdonabile. Weeble può pure farli fuori. Davvero? chiede lui. Allora li ammazzerà, nel nome di [[edward-newgate|Barbabianca]].',
-          en: 'At the Reverie a majority of the kings votes to abolish the Seven Warlords, and its members lose every right and every tie to the World Government. The Marines move at once: [[buggy|Buggy]], [[dracule-mihawk|Mihawk]] and [[boa-hancock|Hancock]] find themselves surrounded. So does Weevil, who does not understand: the Marines, their allies, have surrounded him, so what should he do, Mommy? [[bakkin|Miss Buckin]] understands perfectly. It looks like they are not on their side any more, she says, and that is unforgivable. Weevil can go ahead and do them in. Really? he asks. Then he will kill them, in the name of [[edward-newgate|Whitebeard]].',
+          it: 'Alla Reverie la maggioranza dei re vota l’abolizione della Flotta dei Sette. I suoi membri perdono la protezione del Governo Mondiale e tornano a essere pirati da arrestare, e la Marina si muove subito. Weeble si ritrova circondato dai marine, come [[buggy|Bagy]], [[dracule-mihawk|Mihawk]] e [[boa-hancock|Hancock]], e si prepara a combattere.',
+          en: 'At the Reverie a majority of the kings votes to abolish the Seven Warlords of the Sea. Its members lose the protection of the World Government and are pirates to be arrested again, and the Marines move at once. Weevil finds himself surrounded by Marine soldiers, just as [[buggy|Buggy]], [[dracule-mihawk|Mihawk]] and [[boa-hancock|Hancock]] do, and he gets ready to fight.',
         },
       },
     },
@@ -216,8 +216,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Quasi quarant’anni fa', en: 'Nearly forty years ago' },
         body: {
-          it: 'Nel villaggio che [[edward-newgate|Barbabianca]] ha lasciato come suo ultimo ricordo, [[marco|Marco]] racconta a [[nekomamushi|Gatto-vipera]] di [[edward-weevil|Weeble]], il membro della Flotta dei Sette che si dice vero figlio di Barbabianca e attacca chiunque abbia legami con lui. È vero? chiede Gatto-vipera. Tra un uomo e una donna nessuno può dirlo con certezza, risponde Marco, ma sembrano a caccia di un’eredità, e non gli crederebbero se dicesse che non esiste. Prima o poi lui e quel posto finiranno nel loro mirino. La madre di Weeble, Bakkin, era una piratessa: trenta e passa, quasi quarant’anni fa doveva stare sulla stessa nave di Barbabianca. Allora forse anche il figlio è un ricordo da proteggere, dice Gatto-vipera. Non con quei modi, ribatte Marco, e ridono tutti e due.',
-          en: 'In the village [[edward-newgate|Whitebeard]] left behind as his last memento, [[marco|Marco]] tells [[nekomamushi|Nekomamushi]] about [[edward-weevil|Weevil]], the Warlord who calls himself Pops’ own son and is attacking everyone tied to Whitebeard. Is that true? Nekomamushi asks. Between a man and a woman nobody can say for sure, Marco answers, but they seem to be after an inheritance, and they would not believe him if he said there is none. Sooner or later he and this place will be their targets. Weevil’s mother, Buckin, used to be a pirate: thirty-odd, nearly forty years ago she must have been on the same ship as Pops. Then perhaps the son is a memento to protect as well, Nekomamushi says. Not the way he behaves, Marco replies, and the two of them laugh.',
+          it: 'Nel villaggio sull’isola dove è cresciuto [[edward-newgate|Barbabianca]], [[marco|Marco]] parla a [[nekomamushi|Gatto-vipera]] di [[edward-weevil|Weeble]], il membro della Flotta dei Sette che si dice figlio di Barbabianca e se la prende con chi ha avuto legami con il vecchio. Marco non sa se Weeble dica il vero. Sa però che la madre di Weeble, Bakkin, era una piratessa e ha navigato con Barbabianca una quarantina di anni fa. Non c’è nessuna fortuna da trovare, perché Barbabianca mandava la sua parte dei tesori a questo villaggio. Marco si aspetta che prima o poi madre e figlio se la prendano con lui e con l’isola, perciò non se ne andrà.',
+          en: 'In the village on the island where [[edward-newgate|Whitebeard]] grew up, [[marco|Marco]] tells [[nekomamushi|Nekomamushi]] about [[edward-weevil|Weevil]], the Warlord who claims to be Whitebeard’s son and is going after those who had ties to him. Marco does not know whether the claim is true. He does know that Weevil’s mother, Buckin, was a pirate and sailed with Whitebeard some forty years ago. There is no fortune left to find, since Whitebeard sent his share of treasure to this village. Marco expects mother and son to come after him and the island sooner or later, so he will not leave.',
         },
       },
     },
@@ -276,13 +276,10 @@ export const wholeCakeChronicles = {
       episode: 1032,
       chapter: 1012,
       value: {
-        title: {
-          it: 'Notizie dal territorio di Big Mom',
-          en: 'News from Big Mom’s territory',
-        },
+        title: { it: 'La notizia su Pedro', en: 'News of Pedro' },
         body: {
-          it: 'Nel pieno della battaglia di Onigashima, Sicilian e il mink scimmia Bariete si imbattono in [[nekomamushi|Gatto-vipera]]. Hanno bisogno della sua forza, dice Sicilian, e poi gli spiega perché: [[pedro|Pedro]] è morto. È caduto nel territorio di [[charlotte-linlin|Big Mom]], e se [[monkey-d-luffy|Rufy]] e gli altri sono arrivati fin qui è grazie al suo sacrificio. Gatto-vipera accoglie la notizia in silenzio: Pedro ha fatto il suo dovere. Il nemico è su quest’isola? Sì, e vorrebbero anche il suo aiuto, risponde Bariete, e Sicilian aggiunge che [[wanda|Wanda]] e [[carrot|Carrot]] sembrano in difficoltà. Era quello che intendeva fare comunque, dice Gatto-vipera, e parte con un balzo ruggendo.',
-          en: 'In the thick of the fighting on Onigashima, Shishilian and the monkey mink Bariete run into [[nekomamushi|Nekomamushi]]. They need his strength, Shishilian says, and then he tells him why: [[pedro|Pedro]] is dead. He fell in [[charlotte-linlin|Big Mom]]’s territory, and if [[monkey-d-luffy|Luffy]] and the others have made it this far, it is thanks to his sacrifice. Nekomamushi takes the news quietly: Pedro did his duty. Is the enemy on this island? He is, and they would like his help too, Bariete answers, and Shishilian adds that [[wanda|Wanda]] and [[carrot|Carrot]] seem to be struggling. That was his plan anyway, Nekomamushi says, and he bounds away roaring.',
+          it: 'Nel pieno della battaglia di Onigashima, Sicilian e il mink Bariete danno a [[nekomamushi|Gatto-vipera]] una notizia che ancora non aveva: [[pedro|Pedro]] è morto, sacrificandosi. Il responsabile della sua morte, [[charlotte-perospero|Perospero]], è qui sull’isola, e [[wanda|Wanda]] e [[carrot|Carrot]] l’hanno già combattuto. Gatto-vipera parte per vendicare Pedro.',
+          en: 'In the thick of the fighting on Onigashima, Shishilian and the mink Bariete bring [[nekomamushi|Nekomamushi]] news he has not had: [[pedro|Pedro]] is dead, having sacrificed himself. The one responsible for his death, [[charlotte-perospero|Perospero]], is here on the island, and [[wanda|Wanda]] and [[carrot|Carrot]] have already fought him. Nekomamushi sets off to avenge Pedro.',
         },
       },
     },
@@ -804,10 +801,10 @@ export const wholeCakeChronicles = {
     {
       episode: 887,
       value: {
-        title: { it: 'Garp-chan, tuo nipote', en: 'Garp-chan, your grandson' },
+        title: { it: 'Una ramanzina per Garp', en: 'A scolding for Garp' },
         body: {
-          it: 'Al Red Port Gion affronta [[monkey-d-garp|Garp]]: [[kaido|Kaido]] e [[charlotte-linlin|Big Mom]] danno la caccia a suo nipote, [[monkey-d-luffy|Rufy]] Cappello di Paglia, e lui ride? Ha davvero intenzione di lasciare che due Imperatori si alleino? Garp risponde che c’è la Reverie, e che chiunque potrebbe fermarli sta scortando i reali. [[tokikake|Tokikake]] si intromette per dire che Big Mom ha di sicuro messo in conto proprio questo, e chiede che cosa abbia detto il capo, [[sakazuki|Sakazuki]]. Gion riferisce la risposta: il Paese di Wano non aderisce al Governo, quindi è fuori dalla loro giurisdizione. Più tardi, quando Garp ricorda come a Marineford le cose superarono ogni previsione, Gion ammette di non aver mai pensato che Cappello di Paglia sarebbe diventato così grande.',
-          en: 'At the Red Port, Gion rounds on [[monkey-d-garp|Garp]]: [[kaido|Kaido]] and [[charlotte-linlin|Big Mom]] are after his grandson, Straw Hat [[monkey-d-luffy|Luffy]], and he laughs? Is he really going to let two Emperors join up? Garp answers that it is the time of the Reverie, and everyone who could stop them is escorting royalty. [[tokikake|Tokikake]] cuts in to say Big Mom has surely counted on exactly that, and asks what the boss, [[sakazuki|Sakazuki]], has said. Gion passes it on: the Land of Wano is not an affiliated country, so it lies outside their jurisdiction. Later, when Garp recalls how events at Marineford outran everyone’s expectations, Gion admits she never thought Straw Hat would grow so big.',
+          it: 'La Marina ha intercettato una telefonata tra [[kaido|Kaido]] e [[charlotte-linlin|Big Mom]], che vogliono entrambi mettere le mani su [[monkey-d-luffy|Rufy]] Cappello di Paglia. Al Red Port Gion rimprovera [[monkey-d-garp|Garp]]: due Imperatori danno la caccia a suo nipote e potrebbero allearsi, eppure Garp non sembra minimamente preoccupato e ci ride sopra. [[sakazuki|Sakazuki]] non intende far intervenire la Marina, perché Wano non aderisce al Governo Mondiale ed è fuori dalla giurisdizione dei marine.',
+          en: 'The Marines have intercepted a call between [[kaido|Kaido]] and [[charlotte-linlin|Big Mom]], who both mean to get Straw Hat [[monkey-d-luffy|Luffy]]. At the Red Port, Gion scolds [[monkey-d-garp|Garp]]: two Emperors are after his grandson and might join forces, yet Garp does not seem in the least worried and laughs it off. [[sakazuki|Sakazuki]] will not have the Marines step in, since Wano is not part of the World Government and lies outside their jurisdiction.',
         },
       },
     },
@@ -816,10 +813,10 @@ export const wholeCakeChronicles = {
     {
       episode: 887,
       value: {
-        title: { it: 'Chiedo scusa, signorina', en: 'Pardon me, young lady' },
+        title: { it: 'Calma al Red Port', en: 'Calm at the Red Port' },
         body: {
-          it: 'Al Red Port [[gion|Gion]] sta incalzando [[monkey-d-garp|Garp]] sui due Imperatori che danno la caccia a suo nipote quando Tokikake si intromette chiedendo scusa. Si parla di [[charlotte-linlin|Big Mom]], dice: di sicuro ha già messo in conto che la Marina è a corto di uomini, con la Reverie che la tiene occupata a scortare i reali. Poi chiede che cosa abbia detto il capo, [[sakazuki|Sakazuki]], e si sente rispondere che il Paese di Wano non aderisce al Governo, quindi è fuori dalla loro giurisdizione. Garp ride e dice che per ora è meglio non toccarlo. Quando il vecchio ricorda come a Marineford le cose superarono ogni previsione, Tokikake gli ricorda chi ha messo più scompiglio di tutti: suo nipote, [[monkey-d-luffy|Rufy]] Cappello di Paglia.',
-          en: 'At the Red Port, [[gion|Gion]] is pressing [[monkey-d-garp|Garp]] about the two Emperors going after his grandson when Tokikake cuts in with an apology. This is [[charlotte-linlin|Big Mom]] they are talking about, he says: she has surely counted on the Marines being short of men, with the Reverie keeping them busy guarding royalty. Then he asks what the boss, [[sakazuki|Sakazuki]], has said, and hears that the Land of Wano is not an affiliated country, so it lies outside their jurisdiction. Garp laughs and says it is best not to touch it for now. When the old man recalls how events at Marineford outran everyone’s expectations, Tokikake reminds him who stirred things up the most: his own grandson, Straw Hat [[monkey-d-luffy|Luffy]].',
+          it: 'La Marina ha intercettato una telefonata tra [[kaido|Kaido]] e [[charlotte-linlin|Big Mom]], che vogliono entrambi mettere le mani su [[monkey-d-luffy|Rufy]] Cappello di Paglia. Al Red Port Tokikake discute con [[monkey-d-garp|Garp]] e [[gion|Gion]] della possibilità che i due Imperatori si alleino contro il nipote di Garp. L’argomento è teso, ma Tokikake resta per lo più tranquillo. La Marina non interviene, perché Wano è fuori dalla sua giurisdizione.',
+          en: 'The Marines have intercepted a call between [[kaido|Kaido]] and [[charlotte-linlin|Big Mom]], who both mean to get Straw Hat [[monkey-d-luffy|Luffy]]. At the Red Port, Tokikake talks with [[monkey-d-garp|Garp]] and [[gion|Gion]] about whether the two Emperors will join forces against Garp’s grandson. It is a tense subject, but Tokikake stays mostly relaxed. The Marines are not stepping in, since Wano lies outside their jurisdiction.',
         },
       },
     },
@@ -2585,10 +2582,10 @@ export const wholeCakeChronicles = {
       episode: 1119,
       chapter: 1085,
       value: {
-        title: { it: 'Il peggiore degli esiti', en: 'The worst outcome' },
+        title: { it: 'Il nome che Im pretende', en: 'The name Im asks for' },
         body: {
-          it: 'Im dice a [[nefertari-cobra|Cobra]] che D. è il nome di chi si oppone a loro, e che se i Poneglyph sono sparsi per il mondo è opera della regina [[nefertari-lili|Lili]]. I Cinque Astri di Saggezza mettono mano alle armi. Im chiede a Cobra il nome completo della regina, così come lo ha firmato nella sua lettera, e Cobra, sapendo che non uscirà vivo da quella stanza, lo pronuncia: Nefertari D. Lili. All’istante Im lo trafigge. [[sabo|Sabo]], che stava ascoltando, attacca con le sue fiamme, e Im le ferma. Sabo cerca di portare via Cobra, ma Im li colpisce entrambi.',
-          en: 'Im tells [[nefertari-cobra|Cobra]] that D. is the name of those who oppose them, and that the Poneglyphs scattered across the world are the doing of Queen [[nefertari-lili|Lili]]. The Five Elders ready their weapons. Im asks Cobra for her full name, as she signed it in her letter, and Cobra, knowing he will not leave the room alive, gives it: Nefertari D. Lili. At once Im runs him through. [[sabo|Sabo]], who has been listening, attacks with his flames, and Im stops them. Sabo tries to carry Cobra away, but Im strikes them both.',
+          it: 'Im dice a [[nefertari-cobra|Cobra]] che D. è il nome di chi si oppone a loro, e che se i Poneglyph sono sparsi per il mondo è opera della regina [[nefertari-lili|Lili]]. I Cinque Astri di Saggezza mettono mano alle armi. Im chiede a Cobra il nome completo della regina, e Cobra, sapendo che non uscirà vivo da quella stanza, lo pronuncia: Nefertari D. Lili. All’istante Im lo trafigge. [[sabo|Sabo]], che stava ascoltando, attacca con le sue fiamme e cerca di portare via Cobra, ma Im trafigge anche Sabo.',
+          en: 'Im tells [[nefertari-cobra|Cobra]] that D. is the name of those who oppose them, and that the Poneglyphs scattered across the world are the doing of Queen [[nefertari-lili|Lili]]. The Five Elders ready their weapons. Im asks Cobra for her full name, and Cobra, knowing he will not leave the room alive, gives it: Nefertari D. Lili. At once Im runs him through. [[sabo|Sabo]], who has been listening, attacks with his flames and tries to carry Cobra away, but Im runs Sabo through as well.',
         },
       },
     },

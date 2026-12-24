@@ -119,7 +119,7 @@ const retained = {
     type: { en: 'Wife', it: 'Moglie' },
     summary: {
       en: 'Kin’emon learns that his wife Tsuru is still alive after their long separation.',
-      it: 'Kin’emon scopre che sua moglie Tsuru è ancora viva dopo la lunga separazione.',
+      it: 'Kin’emon scopre che sua moglie O-Tsuru è ancora viva dopo la lunga separazione.',
     },
   },
   kinOden: {

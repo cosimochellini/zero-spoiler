@@ -48,20 +48,23 @@ const BON_CLAY_SHOE: Stroke[] = [
   },
 ]
 
-/**
- * The brim of Chopper's top hat and his antlers, in his first drawing and
- * again under the cap of the two years from 517.
- */
-const CHOPPER_BRIM = 'M36 120 Q80 100 124 120 L127 131 Q80 112 33 131 Z'
-
+// Chopper's antlers at Drum (83). The helmets sit at different heights.
+const CHOPPER_ANTLER =
+  'M36 93 C27 90 23 84 23 77 Q24 71 30 63 C34 57 28 53 24 58 L20 63 Q18 57 22 47 C25 39 17 37 14 44 Q11 51 12 59 L8 55 C4 51 0 57 4 62 L13 73 Q14 80 17 86 L10 84 C3 82 2 89 8 92 L25 98 Q30 102 36 103'
 const CHOPPER_ANTLERS: Stroke[] = [
-  {
-    d: 'M37 102 C22 98 12 84 14 58 M22 96 l-14 2 M16 80 l-12 -6 M14 66 l-6 -12 M15 58 l6 -12',
-  },
-  {
-    d: 'M123 102 C138 98 148 84 146 58 M138 96 l14 2 M144 80 l12 -6 M146 66 l6 -12 M145 58 l-6 -12',
-  },
+  { d: CHOPPER_ANTLER },
+  { d: CHOPPER_ANTLER, transform: 'translate(160 0) scale(-1 1)' },
 ]
+const CHOPPER_EARS: Stroke[] = [
+  {
+    d: 'M36 110 Q26 103 11 106 Q16 123 32 121 M124 110 Q134 103 149 106 Q144 123 128 121',
+  },
+  { d: 'M23 113 L30 116 M137 113 L130 116', role: 'soft' },
+]
+const CHOPPER_BRIM =
+  'M36 119 Q80 102 124 119 Q134 123 131 133 Q80 118 29 133 Q26 123 36 119 Z'
+const CHOPPER_CROSS =
+  'M64 74 L70 68 L80 78 L90 68 L96 74 L86 84 L96 94 L90 100 L80 90 L70 100 L64 94 L74 84 Z'
 
 /**
  * Ace's hat, in his first drawing under the flame and again from 483, when
@@ -108,37 +111,49 @@ const ACE_HAT: Stroke[] = [
  * The cap of the two years, from 517: every hat Chopper wears over it or
  * swaps it for comes back to it.
  */
+const CHOPPER_DOME: Stroke = {
+  d: 'M36 119 C32 74 52 48 80 48 C108 48 128 74 124 119',
+}
+const CHOPPER_CAP_DETAILS: Stroke[] = [
+  { d: circle(80, 90, 18) },
+  {
+    d: CHOPPER_CROSS,
+    transform: 'translate(24 31.2) scale(0.7)',
+    role: 'accent',
+  },
+  { d: CHOPPER_BRIM },
+  { d: 'M40 130 Q37 142 44 154 M120 130 Q123 142 116 154' },
+  { d: 'M39 154 l9 -3 l3 9 l-9 3z M121 154 l-9 -3 l-3 9 l9 3z', role: 'soft' },
+  ...CHOPPER_ANTLERS,
+  ...CHOPPER_EARS,
+]
+const CHOPPER_SHADOW = shadow(80, 176, 44)
 const CHOPPER_CAP: Stroke[] = [
-  { d: 'M36 124 C32 76 54 48 80 48 C106 48 128 76 124 124' },
+  CHOPPER_DOME,
   {
     d: (
       [
-        [51, 104],
-        [55, 90],
-        [62, 78],
-        [70, 71],
-        [80, 68],
-        [90, 71],
-        [98, 78],
-        [105, 90],
-        [109, 104],
+        [52, 103],
+        [54, 88],
+        [60, 75],
+        [69, 66],
+        [80, 63],
+        [91, 66],
+        [100, 75],
+        [106, 88],
+        [108, 103],
       ] satisfies [number, number][]
     )
-      .map(([x, y]) => circle(x, y, 1.6))
+      .map(([x, y]) => circle(x, y, 1.8))
       .join(' '),
     role: 'soft',
   },
-  { d: circle(80, 90, 17), role: 'accent' },
-  { d: 'M72 82 l16 16 M88 82 l-16 16', role: 'accent' },
-  { d: CHOPPER_BRIM, role: 'accent' },
-  { d: 'M40 130 C38 140 40 148 44 154 M118 130 C120 140 118 148 114 154' },
-  { d: 'M40 154 l8 -2 l2 8 l-8 2z M110 152 l8 2 l-2 8 l-8 -2z', role: 'soft' },
-  ...CHOPPER_ANTLERS,
+  ...CHOPPER_CAP_DETAILS,
   {
-    d: 'M104 56 l-5 6 M113 64 l-6 7 M119 75 l-6 7 M122 88 l-5 7 M124 101 l-4 6',
+    d: 'M104 56 l-5 6 M113 66 l-6 7 M119 78 l-6 7 M123 91 l-5 7 M124 104 l-4 6',
     role: 'ambient',
   },
-  shadow(80, 176, 44),
+  CHOPPER_SHADOW,
 ]
 
 /** Ace's hat without its flame, the outline in his colour: from 483 on. */
@@ -1037,25 +1052,22 @@ export const alabastaArt = {
     shadow(90, 186, 54),
   ],
 
-  // His fuzzy top hat in 3/4, the cross turned on its side at the front and
-  // the antlers out through the sides of the crown (83). The old brim and the
-  // antlers are shared with the cap of the two years, from 517 in
-  // `alabastaRedrawn`, where every hat he wears after it follows.
+  // His fuzzy top hat at Drum (83), with the medical cross on its side.
   'tony-tony-chopper': [
-    { d: 'M40 116 C36 92 38 66 44 52 Q80 40 116 52 C122 66 124 92 120 116' },
-    { d: 'M44 52 Q80 64 116 52', role: 'soft' },
-    { d: 'M70 74 l20 20 M90 74 l-20 20', role: 'accent' },
+    { d: ellipse(80, 45, 47, 11) },
+    { d: 'M33 45 C32 60 39 78 36 119 M127 45 C128 60 121 78 124 119' },
+    { d: CHOPPER_CROSS, role: 'accent' },
     { d: CHOPPER_BRIM },
+    { d: 'M29 133 C38 155 122 155 131 133' },
+    { d: 'M43 130 Q80 151 117 130', role: 'soft' },
     ...CHOPPER_ANTLERS,
+    ...CHOPPER_EARS,
     {
-      d: 'M108 60 l-5 6 M114 72 l-6 7 M117 86 l-6 7 M118 100 l-5 6',
+      d: 'M120 56 l-7 7 M119 69 l-8 8 M118 83 l-8 8 M118 97 l-7 7 M119 135 l-4 5 M108 137 l-4 6 M97 141 l-4 5',
       role: 'ambient',
     },
-    {
-      d: 'M50 64 l3 2 M48 84 l3 2 M50 104 l3 2 M64 50 l1 3 M96 50 l-1 3',
-      role: 'soft',
-    },
-    shadow(80, 160, 44),
+    { d: 'M46 66 l4 3 M45 74 l3 2 M49 97 l-3 4 M102 44 l4 2', role: 'soft' },
+    shadow(80, 170, 45),
   ],
 
   // His own Jolly Roger on its pole in the snow, the flag turning away at
@@ -1893,7 +1905,7 @@ export const alabastaRedrawn: Redrawings = {
         {
           d: 'M46 128 C52 148 66 154 82 154 C98 154 110 148 116 128 M48.4 138 Q82 150 113.8 138',
         },
-        { d: 'M82 112 V154', role: 'soft' },
+        { d: 'M81 111 V146 M81 150 V154', role: 'soft' },
         {
           d: 'M110 52 l-5 6 M118 64 l-6 7 M124 78 l-6 7 M127 92 l-5 6',
           role: 'ambient',
@@ -1910,7 +1922,7 @@ export const alabastaRedrawn: Redrawings = {
       chapter: 806,
       value: [
         ...CHOPPER_CAP,
-        { d: 'M65.6 50.4 L64.6 42 Q80 37 95.4 42 L94.4 50.4' },
+        { d: 'M65.6 50.4 L64.6 42 Q80 35 95.4 42 L94.4 50.4' },
         {
           d: 'M64.6 42 C59 31 70 24.6 80 24.6 C90 24.6 101 31 95.4 42 M72 39.6 Q70.6 30 80 24.6 M88 39.6 Q89.4 30 80 24.6',
         },
@@ -1937,7 +1949,7 @@ export const alabastaRedrawn: Redrawings = {
       episode: 786,
       chapter: 827,
       value: [
-        ...CHOPPER_CAP.slice(0, 1),
+        CHOPPER_DOME,
         {
           d: 'M40.9 80 Q80 52 119.1 80 M35.6 108 Q49.2 98.2 62.8 94.4 M97.2 94.4 Q99.4 95 101.6 95.8 M121.4 105.9 Q122.9 106.9 124.4 108',
         },
@@ -1953,13 +1965,13 @@ export const alabastaRedrawn: Redrawings = {
           ]),
           role: 'soft',
         },
-        ...CHOPPER_CAP.slice(2, 9),
+        ...CHOPPER_CAP_DETAILS,
         {
           d: 'M104 80 Q110 76.4 116 80 L116.6 91 Q110 94 104.6 91 Z M106.4 92.6 Q103.6 99 100.4 104.4 L104.8 107.2 Q108 101 109.4 93.6 M111.6 93.4 Q114.6 99.6 118.6 103.6 L114.8 106.8 Q111.4 101.6 109.8 93.8',
         },
-        { d: 'M110 78 V92.4', role: 'soft' },
+        { d: 'M108 79 Q112 84 110 92', role: 'soft' },
         { d: 'M103 55 l-5 6 M112 61 l-6 7 M117.6 70 l-5 6', role: 'ambient' },
-        ...CHOPPER_CAP.slice(10),
+        CHOPPER_SHADOW,
       ],
     },
     { episode: 827, chapter: 858, value: CHOPPER_CAP },
@@ -1975,12 +1987,15 @@ export const alabastaRedrawn: Redrawings = {
           d: 'M36 126 C16 126 10 96 28 84 C30 56 54 38 80 38 C106 38 130 56 132 84 C150 96 144 126 124 126',
         },
         { d: 'M30 86 Q42 104 38 124 M130 86 Q118 104 122 124', role: 'soft' },
-        { d: 'M67 72 l26 26 M93 72 l-26 26', role: 'accent' },
+        { d: CHOPPER_CROSS, role: 'accent' },
         { d: CHOPPER_BRIM },
         {
           d: 'M38 132 C36 142 40 150 48 154 M122 132 C124 142 120 150 112 154',
         },
-        { d: 'M54 54 q5 6 3 14 M80 40 q-3 10 0 18', role: 'soft' },
+        {
+          d: 'M49 48 Q59 55 58 68 M80 38 Q74 49 80 58 M28 84 Q31 72 43 69 M132 84 Q129 72 117 69',
+          role: 'soft',
+        },
         {
           d: 'M108 50 l-5 6 M118 60 l-6 7 M124 72 l-6 7 M127 86 l-5 6',
           role: 'ambient',
@@ -1999,8 +2014,10 @@ export const alabastaRedrawn: Redrawings = {
       episode: 959,
       chapter: 959,
       value: [
-        { d: 'M46 112 C44 70 60 52 80 52 C100 52 116 70 114 112' },
-        { d: 'M64 56 Q56 82 59 110 M96 56 Q104 82 101 110', role: 'soft' },
+        {
+          d: 'M46 112 Q45 77 59 62 M66 56 Q71 53 78 52 M82 52 Q89 53 94 56 M101 62 Q115 77 114 112',
+        },
+        { d: 'M62 61 Q56 82 59 110 M98 61 Q104 82 101 110', role: 'soft' },
         {
           d: dots([
             [52, 104],
@@ -2019,13 +2036,13 @@ export const alabastaRedrawn: Redrawings = {
           d: 'M46 112 C34 104 24 108 24 120 C24 130 34 134 42 128 M114 112 C126 104 136 108 136 120 C136 130 126 134 118 128',
         },
         {
-          d: 'M80 112 V40 M80 66 C62 64 52 50 58 34 C60 28 68 28 68 34 M80 66 C98 64 108 50 102 34 C100 28 92 28 92 34',
+          d: 'M77 110 V69 C58 63 50 43 58 31 Q64 23 69 33 C56 30 63 59 77 60 L80 40 L83 60 C97 59 104 30 91 33 Q96 23 102 31 C110 43 102 63 83 69 V110 Z',
           role: 'accent',
         },
-        ...moved(CHOPPER_ANTLERS, 'translate(0 -8)'),
+        ...moved(CHOPPER_ANTLERS, 'translate(20 -8) scale(0.75 1)'),
         { d: 'M104 62 l-4 6 M110 74 l-4 6 M113 88 l-4 6', role: 'ambient' },
         { d: 'M118 128 l-4 6 M122 136 l-4 6', role: 'ambient' },
-        ...CHOPPER_CAP.slice(10),
+        CHOPPER_SHADOW,
       ],
     },
     { episode: 1080, chapter: 1053, value: CHOPPER_CAP },
@@ -2049,9 +2066,12 @@ export const alabastaRedrawn: Redrawings = {
           d: 'M88 88 l5 -2 M90.5 100 l5 -1 M90.5 113 l5 0 M88 126 l5 1',
           role: 'ambient',
         },
-        ...moved(CHOPPER_CAP.slice(4, 5), 'translate(7 5) scale(0.7)'),
-        ...moved(CHOPPER_ANTLERS.slice(0, 1), 'translate(-4 -18)'),
-        ...moved(CHOPPER_ANTLERS.slice(1, 2), 'translate(8 -16)'),
+        { d: 'M42 91 Q62 84 82 91 M39 98 Q62 91 85 98', role: 'accent' },
+        ...moved(CHOPPER_ANTLERS.slice(0, 1), 'translate(1 -18) scale(0.84 1)'),
+        ...moved(
+          CHOPPER_ANTLERS.slice(1, 2),
+          'translate(160 -16) scale(0.74 1) translate(-160 0)',
+        ),
         {
           d: 'M114 48 l-5 6 M124 60 l-6 7 M130 76 l-6 7 M133 94 l-5 6 M131 112 l-5 6',
           role: 'ambient',
@@ -2085,10 +2105,11 @@ export const alabastaRedrawn: Redrawings = {
           role: 'soft',
         },
         { d: 'M22 112 Q80 86 138 112 L142 120 Q80 96 18 120 Z' },
-        { d: 'M34 125 Q80 106 126 125 L127 131 Q80 112 33 131 Z' },
-        ...moved(CHOPPER_ANTLERS, 'translate(0 -10)'),
+        { d: 'M34 116 Q80 103 126 116 L129 136 Q80 121 31 136 Z' },
+        ...moved(CHOPPER_ANTLERS, 'translate(6 -10) scale(0.925 1)'),
+        ...moved(CHOPPER_EARS, 'translate(0 14)'),
         {
-          d: 'M13.2 48.1 L10.5 42.7 Q5.3 38.6 5.5 45.3 L8.2 50.6 M20.8 42.6 L23.5 37.3 Q23.7 30.6 18.5 34.7 L15.8 40.1 M151.8 50.6 L154.5 45.3 Q154.7 38.6 149.5 42.7 L146.8 48.1 M144.2 40.1 L141.5 34.7 Q136.3 30.6 136.5 37.3 L139.2 42.6',
+          d: 'M17 42 L24 44 M11 53 L16 48 M26 52 L32 56 M143 42 L136 44 M149 53 L144 48 M134 52 L128 56',
           role: 'soft',
         },
         {
@@ -2096,7 +2117,7 @@ export const alabastaRedrawn: Redrawings = {
           role: 'ambient',
         },
         { d: 'M120 112 l-3 4 M130 114 l-3 4', role: 'ambient' },
-        ...CHOPPER_CAP.slice(10),
+        CHOPPER_SHADOW,
       ],
     },
   ],

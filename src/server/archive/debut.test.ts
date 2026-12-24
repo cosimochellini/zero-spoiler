@@ -333,7 +333,7 @@ describe('a record the two media first show in different arcs', () => {
       arc: 'hunter-exam-arc',
       also: ['gon-freecss', 'mito-freecss', 'kon'],
       more: 0,
-      places: [],
+      places: ['whale-island'],
       seats: [],
       unit: 'chapter',
     })

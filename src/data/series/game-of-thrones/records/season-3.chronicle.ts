@@ -931,6 +931,18 @@ export const season3Chronicles = {
         en: 'Raynald is the only Westerling to ride with [[robb-stark|Robb]] to the Twins, and he bears the king’s banner beside Robb, [[catelyn-stark|Catelyn]] and [[edmure-tully|Edmure]]. [[ryman-frey|Ser Ryman Frey]], who rides out to meet them, is angry that Raynald’s sister, Queen [[jeyne-westerling|Jeyne]], has not come. At the gatehouse [[grey-wind|Grey Wind]] will go no further and howls. One of Lord Walder’s sons offers to hand the direwolf to the master of hounds, but Robb has Raynald stay outside with Grey Wind instead.',
       },
     ),
+    // A change of the earlier stages (#2083).
+    inBooks(
+      [58, 270],
+      {
+        it: 'Una scia di sangue fino al fiume',
+        en: 'A trail of blood to the river',
+      },
+      {
+        it: 'A Delta delle Acque la madre di Raynald chiede a [[jaime-lannister|Jaime Lannister]] di scoprire che fine ha fatto il figlio, che era andato alle Torri Gemelle con [[robb-stark|Robb]]. Jaime interroga i Frey. Raccontano che alle Nozze Rosse Raynald ha consegnato la spada, poi ha afferrato un’ascia e ha liberato [[grey-wind|Vento Grigio]] dalle catene mentre i balestrieri cercavano di uccidere il meta-lupo. I dardi hanno colpito Raynald alla spalla e al ventre, ma è riuscito lo stesso a gettarsi nel fiume. Nessuno ha riconosciuto il suo corpo tra i cadaveri. Una scia di sangue arrivava ai gradini del fiume.',
+        en: 'At Riverrun, Raynald’s mother asks [[jaime-lannister|Jaime Lannister]] to find out what happened to her son, who went to the Twins with [[robb-stark|Robb]]. Jaime asks the Freys. They tell Jaime that at the Red Wedding Raynald gave up his sword, then seized an axe and cut [[grey-wind|Grey Wind]] loose from his chains while crossbowmen were trying to kill the direwolf. Bolts struck Raynald in the shoulder and the gut, but he still threw himself into the river. Nobody recognised his body among the corpses. A trail of blood led to the river steps.',
+      },
+    ),
   ],
   'willem-lannister': [
     onScreen(
@@ -1962,6 +1974,15 @@ export const season3Chronicles = {
       {
         it: 'Val è nella tenda di [[mance-rayder|Mance Rayder]], con la sorella [[dalla|Dalla]], moglie del re e incinta, quando la banda del [[lord-of-bones|Lord delle Ossa]] vi porta [[jon-snow|Jon Snow]]. Mance presenta a Jon i suoi compagni, Val compresa, e l’amante di lei, il giovane razziatore [[jarl|Jarl]]. Mance chiama Jarl l’ultimo cucciolo di Val. Poi il re resta solo con Jon per chiedergli perché ha lasciato i Guardiani della notte.',
         en: 'Val is in [[mance-rayder|Mance Rayder]]’s tent with her sister [[dalla|Dalla]], the king’s pregnant wife, when the [[lord-of-bones|Lord of Bones]]’s band brings in [[jon-snow|Jon Snow]]. Mance introduces his companions to Jon, Val among them, and her lover, the young raider [[jarl|Jarl]]. Mance calls Jarl her latest pet. Then the king stays alone with Jon, to ask him why he left the Night’s Watch.',
+      },
+    ),
+    // A change of the earlier stages (#2083).
+    inBooks(
+      [40, 219],
+      { it: 'Prigioniera con il neonato', en: 'A prisoner with the baby' },
+      {
+        it: 'Quando i cavalieri di [[stannis-baratheon|Stannis]] attaccano l’accampamento dei bruti, Val è nella tenda di [[mance-rayder|Mance]] e aiuta la sorella [[dalla|Dalla]] a partorire. Dalla muore, ma suo figlio vive. [[jon-snow|Jon]] protegge Val e il neonato dai saccheggiatori finché arrivano i ranger, che li fanno prigionieri. A Castello Nero Val vuole portare il bambino dal padre, anche lui prigioniero. Jon le dice che solo maestro [[aemon|Aemon]] ha il permesso di vedere Mance.',
+        en: 'When [[stannis-baratheon|Stannis]]’s knights attack the wildling camp, Val is in [[mance-rayder|Mance]]’s tent, helping her sister [[dalla|Dalla]] give birth. Dalla dies, but her son lives. [[jon-snow|Jon]] protects Val and the baby from looters until the rangers arrive and take them prisoner. At Castle Black Val wants to bring the boy to his father, who is a prisoner too. Jon tells her that only Maester [[aemon|Aemon]] is allowed to see Mance.',
       },
     ),
     // The sixth stage, the Wall (#1973).

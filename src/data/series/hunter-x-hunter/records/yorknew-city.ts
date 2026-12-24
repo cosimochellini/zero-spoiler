@@ -1678,7 +1678,20 @@ export const YORKNEW_CITY_PLACES: Record<
       it: 'Gon e Killua arrivano in città e, in un internet café, cercano sul sito degli Hunter il gioco della scheda di memoria di Ging: alcune copie saranno all’asta di York Shin City, con un’offerta minima di 8,9 miliardi di Jenny. Per raccogliere i soldi provano a comprare e rivendere su internet.',
       en: 'Gon and Killua arrive in the city and, in an internet café, look up the game on Ging’s memory card on the Hunter website: copies of it will be at the Yorknew auction, with a minimum bid of 8.9 billion Jenny. To raise the money they try buying and reselling online.',
     },
-    filedHere: ['shizuku'],
+    filedHere: [
+      'shizuku',
+      'uvogin',
+      'feitan',
+      'franklin',
+      'nobunaga',
+      'phinks',
+      'shalnark',
+      'pakunoda',
+      'kortopi',
+      'chrollo',
+      'bonolenov',
+      'zepile',
+    ],
   },
   'lingon-airport': {
     form: 'airport',
@@ -1693,6 +1706,18 @@ export const YORKNEW_CITY_PLACES: Record<
       en: 'The Nostrade family’s airship lands here. The bodyguards drive Neon to her hotel in the city.',
     },
     filedHere: ['ivlenkov', 'linssen'],
+    visits: [
+      // Kurapika and Melody leave, ch 124. Episode 60 does not name the airport.
+      {
+        episode: 60,
+        chapter: 124,
+        source: 'chapter',
+        value: {
+          it: 'Kurapika e Melody ripartono in dirigibile. Leorio li saluta.',
+          en: 'Kurapika and Melody leave by airship. Leorio sees them off.',
+        },
+      },
+    ],
   },
   'cemetery-building': {
     form: 'building',
@@ -1720,7 +1745,37 @@ export const YORKNEW_CITY_PLACES: Record<
       it: 'Qui verrà messo all’asta il gioco della scheda di memoria di Ging. Per raccogliere i soldi, Gon usa la sua licenza Hunter.',
       en: 'The game on Ging’s memory card is to be auctioned here. To raise the money, Gon uses his Hunter license.',
     },
-    filedHere: [],
+    filedHere: ['battera', 'tsezguerra', 'puhat', 'biscuit-krueger'],
+    visits: [
+      // The first copy sold, ch 121 and episode 59.
+      {
+        episode: 59,
+        chapter: 121,
+        value: {
+          it: 'Battera compra la prima copia di Greed Island messa all’asta. Gon e Killua si offrono di giocare per lui.',
+          en: 'Battera buys the first copy of Greed Island in the auction. Gon and Killua offer to play it for him.',
+        },
+      },
+      // The last copy sold, ch 124 and episode 60.
+      {
+        episode: 60,
+        chapter: 124,
+        value: {
+          it: 'Battera si aggiudica l’ultima copia di Greed Island. Ha vinto tutte e sette le copie messe all’asta.',
+          en: 'Battera wins the last copy of Greed Island. He has now won all seven sold in the auction.',
+        },
+      },
+      // Kite and the limb, ch 187. Episode 77 does not name the auction house.
+      {
+        episode: 77,
+        chapter: 187,
+        source: 'chapter',
+        value: {
+          it: 'La casa d’aste ha un enorme arto d’insetto. Kaito lo esamina con la sua squadra, Gon e Killua.',
+          en: 'The auction house has a huge insect limb. Kite examines it with his team, Gon and Killua.',
+        },
+      },
+    ],
   },
   'hotel-beitacle': {
     form: 'building',
