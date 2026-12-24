@@ -55,6 +55,14 @@ export function deferredOf<T extends Pick<RecordView, 'visual'>>(view: T): T {
   }
 }
 
+/** A list's tiles, the drawings past the first few left for the page to ask for. */
+export function inlineFirst<T extends Pick<RecordView, 'visual'>>(
+  open: T[],
+  inline: number,
+): T[] {
+  return open.map((tile, at) => (at < inline ? tile : deferredOf(tile)))
+}
+
 /** A record as a small tile draws it: a name, a drawing, two thresholds. */
 export function recordOf(entity: Entity, r: Reader): RecordView {
   return {
