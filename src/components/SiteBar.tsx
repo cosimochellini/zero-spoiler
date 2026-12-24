@@ -127,6 +127,11 @@ const NAV: PageEntry<CommonKey | TranslationKey>[] = [
   },
   { page: 'places', to: '/$series/$locale/places', label: 'nav.places' },
   { page: 'arcs', to: '/$series/$locale/arcs', label: 'arcs.title' },
+  {
+    page: 'factions',
+    to: '/$series/$locale/factions',
+    label: 'factions.title',
+  },
 ]
 
 /** One Piece's own pages in the bar, in its words. */

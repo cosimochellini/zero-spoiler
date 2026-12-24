@@ -17,6 +17,16 @@ export const gameOfThronesIt: SeriesWords<'game-of-thrones'> = {
   'characters.sectionFogged': 'Stagione nella nebbia',
   'characters.searchPlaceholder': 'Waymar Royce',
   'kind.arc': 'Stagione',
+  // The factions' index (#2005), in the series' words.
+  'kind.faction': 'Casata',
+  'factions.title': 'Casate',
+  'factions.pageTitle': 'Casate | {series} | Zero Spoiler',
+  'factions.pageDescription':
+    'Le casate del Trono di Spade. Ognuna è nascosta fino all’episodio o al capitolo che la nomina.',
+  'factions.count':
+    '{count} casate. Ognuna si apre all’episodio o al capitolo che la nomina.',
+  'factions.countOne':
+    '1 casata. Si apre all’episodio o al capitolo che la nomina.',
   // The arcs' index and an arc's own page (#1997), in the series' words.
   'arcs.title': 'Stagioni',
   'arcs.pageTitle': 'Stagioni | {series} | Zero Spoiler',

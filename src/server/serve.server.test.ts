@@ -1,6 +1,7 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 
 import { archiveOf } from '~/data/series'
+import { readAt } from '~/lib/plain'
 import type { Bookmark } from '~/lib/progress/episode'
 import { readBookmark, readTrial } from '~/lib/progress/readBookmark'
 
@@ -92,6 +93,18 @@ describe('serving an entry', () => {
       bookmark: SAVED,
       trial: TRIAL,
     })
+  })
+
+  it.each<[string, Bookmark]>([
+    ['100', SAVED],
+    ['c10', { mode: 'chapter', chapter: 10 }],
+    ['', null],
+  ])('says a plain answer was read at %j', async (at, bookmark) => {
+    vi.mocked(readBookmark).mockReturnValue(bookmark)
+
+    expect(readAt(await serve({ ...seen, plain: true as const }, DATA))).toBe(
+      at,
+    )
   })
 
   it('answers in plain JSON exactly when the entry says so', async () => {

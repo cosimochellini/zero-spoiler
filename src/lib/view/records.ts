@@ -64,7 +64,7 @@ export type TintId =
  * label a record without a lookup table per page.
  */
 export type EntityKind =
-  'ability' | 'arc' | 'character' | 'fruit' | 'place' | 'ship'
+  'ability' | 'arc' | 'character' | 'faction' | 'fruit' | 'place' | 'ship'
 
 /**
  * Where a character stands the last time the story said so.

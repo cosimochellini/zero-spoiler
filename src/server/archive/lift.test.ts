@@ -27,8 +27,10 @@ import {
  * a handle of another kind lifts nothing.
  */
 
-/** The lift each kind's own page asks for. */
-const PAGE_LIFT: Record<EntityKind, string> = {
+/** The lift each kind's own page asks for: a faction has no page yet (#2005). */
+const PAGE_LIFT: Record<Exclude<EntityKind, 'faction'>, string> & {
+  faction?: never
+} = {
   ability: 'liftAbility',
   arc: 'liftArc',
   character: 'liftDossier',
@@ -48,6 +50,7 @@ const DESCRIBE: Record<
   ability: abilityRecord,
   arc: arcRecord,
   character: characterRecord,
+  faction: () => undefined,
   fruit: fruitRecord,
   place: placeRecord,
   ship: shipRecord,
@@ -67,10 +70,10 @@ function openedFor(entity: Entity, r: Reader): unknown {
 }
 
 /** A payload of the list, or the test is wrong. */
-function payloadNamed(payloads: Payload[], name: string): Payload {
+function payloadNamed(payloads: Payload[], name: string | undefined): Payload {
   const found = payloads.find((payload) => payload.name === name)
   if (found === undefined) {
-    throw new Error(`No ${name} to ask`)
+    throw new Error(`No ${String(name)} to ask`)
   }
   return found
 }

@@ -1,5 +1,13 @@
 import type { Entity } from '~/data/types'
 import { sailedBy } from '~/lib/view/chart'
+import {
+  cornersOf,
+  isIn,
+  type MapRect,
+  type MapRegionView,
+  placeFrame,
+  type RegionShape,
+} from '~/lib/view/map'
 import type {
   PlaceChartView,
   PlaceDetail,
@@ -18,6 +26,7 @@ import type {
 import { debutOf } from './debut.server'
 import type { HeadKeys } from './head.server'
 import {
+  inkedOf,
   namedRegionsOf,
   portOf,
   reachedShips,
@@ -205,12 +214,72 @@ function chartOf(
     r,
   )
 
-  return {
+  return inFrame({
     fogged: order.filter((place) => !r.sees(place)).length,
     here,
+    regions,
     route,
-    ...(regions !== undefined && { regions }),
+  })
+}
+
+/**
+ * How far past the frame a place or a region is still sent, as a share of
+ * the frame's width: a dot whose point lies just outside shows its edge
+ * inside. A share, because a dot keeps its size on screen while the map
+ * scales, so it holds from a phone to a wide screen.
+ */
+const FRAME_MARGIN = 0.1
+
+/** A place's map before it is framed: `regions` only from the server's own. */
+interface WholeChart extends Omit<PlaceChartView, 'regions'> {
+  regions: MapRegionView[] | undefined
+}
+
+/**
+ * A routeless map cut down to the stretch the page frames (`placeFrame`),
+ * which never zooms or pans (#2394): the places in it, and the regions whose
+ * bounds reach it, whole, so no outline has a cut edge. The rest of what the
+ * reader has reached would be drawn out of sight. The place itself is in its
+ * own frame, so it is always sent, and so is its region. A world that draws
+ * its own regions sends its whole route, whose legs bend to one another.
+ */
+function inFrame({ fogged, here, regions, route }: WholeChart): PlaceChartView {
+  const own = route[here]
+  if (regions === undefined || own === undefined) {
+    return { fogged, here, route }
   }
+  const crop = placeFrame(own, regions)
+  const margin = crop.width * FRAME_MARGIN
+  const frame: MapRect = {
+    x: crop.x - margin,
+    y: crop.y - margin,
+    width: crop.width + margin + margin,
+    height: crop.height + margin + margin,
+  }
+  const shown = route.filter(({ at }) => isIn(at, frame))
+  const drawn: MapRegionView[] = []
+  for (const region of regions) {
+    if (region.shapes.some((shape) => reaches(shape, frame))) {
+      drawn.push(inkedOf(region))
+    }
+  }
+
+  return { fogged, here: shown.indexOf(own), regions: drawn, route: shown }
+}
+
+/** Whether a piece's bounds reach a stretch; a path has none to read, so it does. */
+function reaches(shape: RegionShape, frame: MapRect): boolean {
+  const corners = cornersOf(shape)
+  const xs = corners.map(({ x }) => x)
+  const ys = corners.map(({ y }) => y)
+
+  return (
+    corners.length === 0
+    || (Math.max(...xs) >= frame.x
+      && Math.min(...xs) <= frame.x + frame.width
+      && Math.max(...ys) >= frame.y
+      && Math.min(...ys) <= frame.y + frame.height)
+  )
 }
 
 /**

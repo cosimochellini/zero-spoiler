@@ -11,13 +11,17 @@ import type {
   ArcTileView,
   ArcView,
 } from '~/lib/view/arcs'
-import type { RecordView } from '~/lib/view/records'
 
 import { characterName, CHRONICLE_OPEN, segmentsOf } from './chronicle.server'
 import { debutsIn, firstIn, inSpan } from './debut.server'
 import { handleOf } from './handle.server'
 import type { HeadKeys } from './head.server'
-import { characterOf, deferredOf, recordOf } from './project.server'
+import {
+  characterOf,
+  deferredOf,
+  inlineFirst,
+  recordOf,
+} from './project.server'
 import {
   bookmarkPosition,
   demoPoint,
@@ -221,11 +225,12 @@ export function arcBands(id: string, r: Reader): ArcBands | undefined {
  *
  * ponytail: every request filters the copy's characters, places and powers
  * afresh. That projection is cheap (under 0.1 ms for Kakin at chapter 400,
- * 148 debuts); rendering the page dominates, about 16 ms of wall time for
- * the same page on `vite preview`, against 13 ms for One Piece's characters
- * list. Debuts are not capped (owner, #1996). A per-copy table of members
- * (as `arcTableOf`) and a lighter tile are the upgrades if a killed-request
- * report (#1887) ever names this page.
+ * 148 debuts); rendering the page dominates, about 0.03 ms a debut tile. Debuts
+ * are not capped (owner, #1996). A lighter tile was measured and declined: its
+ * class names and empty frame cost little CPU and nothing once compressed
+ * (#2393). If a killed-request report (#1887) ever names this page, the upgrade
+ * is the tail of the debuts on demand, its names still linked without
+ * JavaScript.
  */
 function bandsOf(paged: PagedArc, r: Reader): ArcBands {
   const span = paged.stretch[r.unit]
@@ -362,11 +367,6 @@ export function arcStoriesRest(id: string, r: Reader): ArcStory[] {
     : eventsIn(paged, r)
         .slice(CHRONICLE_OPEN)
         .map((event) => arcStoryOf(event, r))
-}
-
-/** A band's tiles, the drawings past the first few left for the page to ask for. */
-function inlineFirst<T extends RecordView>(open: T[], inline: number): T[] {
-  return open.map((tile, at) => (at < inline ? tile : deferredOf(tile)))
 }
 
 /**
