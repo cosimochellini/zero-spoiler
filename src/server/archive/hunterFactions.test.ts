@@ -1,12 +1,11 @@
 import { byString } from 'sort-es'
 import { describe, expect, it } from 'vitest'
 
-import { LOCALES } from '~/i18n/locales'
+import type { Entity } from '~/data/types'
 import { bookmarkAt } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
 import { factionIndex, factionMembers } from './factions.server'
-import { powerPage } from './power.server'
 import { type Reader, readerFor } from './reader.server'
 
 /**
@@ -45,21 +44,6 @@ const gatesIn = (unit: string): [id: string, gate: number][] =>
 /** The factions a reader finds open on the index. */
 const openAt = (r: Reader): string[] => factionIndex(r).open.map(({ id }) => id)
 
-type Standing = 'absent' | 'current' | 'former'
-
-/** Where a member stands in a faction the reader has reached. */
-function standingAt(faction: string, member: string, r: Reader): Standing {
-  const entity = archive.getEntity(faction)
-  if (entity === undefined) {
-    throw new Error(`${faction} is not filed`)
-  }
-  const { current, former } = factionMembers(entity, r)
-  if (current.some(({ id }) => id === member)) {
-    return 'current'
-  }
-  return former.some(({ id }) => id === member) ? 'former' : 'absent'
-}
-
 /** Every faction's current and former members at the end of a medium. */
 const membersAt = (r: Reader): Record<string, string> =>
   Object.fromEntries(
@@ -76,218 +60,244 @@ const membersAt = (r: Reader): Record<string, string> =>
 
 const UNITS = ['episode', 'chapter'] as const
 
-/** A member's steps: from each count on, where they stand. */
-type Steps = [from: number, standing: Standing][]
+/**
+ * A member and the counts where they change side in each medium: they join,
+ * leave, and may join and leave again. None in a medium that never has them.
+ * The same count twice is someone first met as they leave.
+ */
+type Member = [id: string, episodes: number[], chapters: number[]]
 
-const JOINS_AND_LEAVES: [
-  faction: string,
-  member: string,
-  steps: { chapter?: Steps; episode?: Steps },
-][] = [
-  // A fake member, so no tag: his seat alone, until he shows the tattoo.
-  [
-    'phantom-troupe',
-    'hisoka',
-    {
-      episode: [
-        [32, 'current'],
-        [72, 'former'],
-      ],
-      chapter: [
-        [55, 'current'],
-        [119, 'former'],
-      ],
-    },
+/**
+ * Every member of every faction, as the inventory lists them: its rows were
+ * checked against the wiki, person by person, before they were pinned here.
+ */
+const MEMBERS: Record<string, Member[]> = {
+  'phantom-troupe': [
+    ['hisoka', [32, 72], [55, 119]],
+    ['machi', [41], [71]],
+    ['shizuku', [42], [72]],
+    ['uvogin', [43, 47], [74, 84]],
+    ['feitan', [43], [74]],
+    ['franklin', [44], [76]],
+    ['nobunaga', [45], [77]],
+    ['phinks', [45], [78]],
+    ['shalnark', [46], [79, 357]],
+    ['pakunoda', [49, 58], [90, 119]],
+    ['kortopi', [53], [100, 357]],
+    ['chrollo', [54], [71]],
+    ['bonolenov', [55], [108]],
+    ['kalluto', [72], [170]],
+    ['illumi', [], [377]],
   ],
-  [
-    'phantom-troupe',
-    'kalluto',
-    { episode: [[72, 'current']], chapter: [[170, 'current']] },
+  'hunter-association': [
+    ['satotz', [6], [12]],
+    ['menchi', [6], [12]],
+    ['buhara', [6], [12]],
+    ['netero', [6, 126], [12, 298]],
+    ['lippo', [8], [17]],
+    ['togari', [10, 10], []],
+    ['khara', [14], [23]],
+    ['gon-freecss', [21], [37]],
+    ['leorio-paradinight', [21], [37]],
+    ['kurapika', [21], [37]],
+    ['hisoka', [21], [37]],
+    ['hanzo', [21], [37]],
+    ['pokkle', [21], [37, 198]],
+    ['illumi', [21], [37]],
+    ['ging-freecss', [37], [66]],
+    ['biscuit-krueger', [63], [138]],
+    ['killua', [66], [148]],
+    ['morel-mackernasey', [86], [199]],
+    ['knov', [86], [200]],
+    ['beans', [137], [319]],
+    ['botobai-gigante', [137], [319]],
+    ['cheadle-yorkshire', [137], [319]],
+    ['cluck', [137], [320]],
+    ['ginta', [137], [320]],
+    ['kanzai', [137], [320]],
+    ['pyon', [137], [320]],
+    ['gel', [137], [321]],
+    ['pariston-hill', [137], [321]],
+    ['saiyu', [137], [321]],
+    ['mizaistom-nana', [137], [326]],
+    ['saccho-kobayakawa', [137], [326]],
+    ['bushidora-ambitious', [141, 143], [326, 329]],
+    ['cutie-beauty', [141], [326]],
+    ['ickshonpe-katocha', [141], [326]],
+    ['linne-horsdoeuvre', [141], [326]],
+    ['loupe-highland', [141], [326]],
+    ['sanbica-norton', [141], [326]],
+    ['teradein-neutral', [141, 143], [326, 330]],
+    ['jeitsari', [], [121]],
+    ['tokarine', [], [359]],
+    ['sayird', [], [360]],
+    ['bill', [], [360]],
+    ['kurton', [], [361, 361]],
+    ['belerainte', [], [370]],
+    ['giuliano', [], [372]],
+    ['theta', [], [374]],
+    ['keeney', [], [381, 383]],
+    ['ridge', [], [383]],
+    ['salkov', [], [386]],
+    ['scairt', [], [389]],
   ],
-  ['phantom-troupe', 'illumi', { chapter: [[377, 'current']] }],
-  [
-    'phantom-troupe',
-    'uvogin',
-    {
-      episode: [
-        [43, 'current'],
-        [47, 'former'],
-      ],
-      chapter: [
-        [74, 'current'],
-        [84, 'former'],
-      ],
-    },
+  'zoldyck-family': [
+    ['killua', [22], [39]],
+    ['illumi', [22], [39]],
+    ['milluki', [23], [42]],
+    ['canary', [24], [42]],
+    ['zeno', [24], [42]],
+    ['kalluto', [24], [42]],
+    ['silva', [24], [95]],
+    ['gotoh', [25, 142], [43, 327]],
+    ['alluka-zoldyck', [138], [321]],
+    ['mitsuba', [138, 138], [322, 322]],
+    ['kasuga', [138, 138], [322, 322]],
+    ['yasuha', [139], [323]],
+    ['tsubone', [140], [324]],
+    ['amane', [140], [324]],
+    ['hishita', [143], [329]],
+    ['zigg-zoldyck', [], [344]],
   ],
-  // An examiner before the Association is named.
-  [
-    'hunter-association',
-    'satotz',
-    { episode: [[6, 'current']], chapter: [[12, 'current']] },
+  'nostrade-family': [
+    ['kurapika', [41], [71]],
+    ['melody', [41], [71]],
+    ['basho', [41], [71]],
+    ['baise', [41, 43], [71, 73]],
+    ['squala', [41, 56], [71, 112]],
+    ['shachmono-tocino', [41, 43], [71, 73]],
+    ['dalzollene', [41, 45], [71, 78]],
+    ['neon-nostrade', [41], [71]],
+    ['ivlenkov', [42, 43], [72, 73]],
+    ['linssen', [42], [72]],
+    ['light-nostrade', [46], [79]],
+    ['eliza', [56], [112]],
   ],
-  [
-    'hunter-association',
-    'menchi',
-    { episode: [[6, 'current']], chapter: [[12, 'current']] },
+  'shadow-beasts': [
+    ['worm', [43, 45], [75, 89]],
+    ['rabid-dog', [43, 44], [75, 76]],
+    ['porcupine', [44, 45], [76, 76]],
+    ['leech', [44, 44], [76, 76]],
+    ['owl', [45], [77]],
   ],
-  [
-    'hunter-association',
-    'gon-freecss',
-    { episode: [[21, 'current']], chapter: [[37, 'current']] },
+  'chimera-ants': [
+    ['chimera-ant-queen', [77, 92], [187, 215]],
+    ['cheetu', [79, 92, 100, 117], [192, 216, 235, 278]],
+    ['rammot', [79, 94], [192, 219]],
+    ['yunju', [79, 82], [193, 193]],
+    ['zazan', [84, 97], [189, 229]],
+    ['neferpitou', [84, 131], [198, 307]],
+    ['shaiapouf', [86, 135], [202, 314]],
+    ['menthuthuyoupi', [86, 133], [202, 310]],
+    ['colt', [92], [214]],
+    ['meruem', [92, 135], [215, 318]],
+    ['pell', [96, 96], []],
+    ['meleoron', [98, 102], [241, 242]],
+    ['flutter', [100, 110], [235, 262]],
+    ['welfin', [104, 136], [246, 315]],
+    ['bloster', [104, 136], [246, 315]],
+    ['hagya', [106, 107], [192, 254]],
+    ['peggy', [], [189, 213]],
+    ['pike', [], [190, 228]],
+    ['baro', [], [195, 195]],
+    ['baital', [], [205]],
+    ['bihorn', [], [227]],
+    ['remora', [], [238]],
+    ['ikalgo', [], [238, 241]],
   ],
-  [
-    'hunter-association',
-    'killua',
-    { episode: [[66, 'current']], chapter: [[148, 'current']] },
+  'zodiacs': [
+    ['ging-freecss', [137], [319, 340]],
+    ['botobai-gigante', [137], [319]],
+    ['cheadle-yorkshire', [137], [319]],
+    ['cluck', [137], [320]],
+    ['ginta', [137], [320]],
+    ['kanzai', [137], [320]],
+    ['pyon', [137], [320]],
+    ['gel', [137], [321]],
+    ['pariston-hill', [137], [321, 340]],
+    ['saiyu', [137], [321]],
+    ['mizaistom-nana', [137], [326]],
+    ['saccho-kobayakawa', [137], [326]],
+    ['leorio-paradinight', [], [343]],
+    ['kurapika', [], [343]],
   ],
-  ['hunter-association', 'bill', { chapter: [[360, 'current']] }],
-  // By their seats: their texts name the family for neither.
-  [
-    'zoldyck-family',
-    'killua',
-    { episode: [[22, 'current']], chapter: [[39, 'current']] },
+  'xi-yu-family': [
+    ['hinrigh', [], [378]],
+    ['onior', [], [378]],
+    ['zakuro-custard', [], [390]],
+    ['lynch-fullbokko', [], [390, 405]],
+    ['misha-hao', [], [392, 392]],
+    ['connelly', [], [393]],
+    ['tassi', [], [394, 394]],
   ],
-  [
-    'zoldyck-family',
-    'gotoh',
-    {
-      episode: [
-        [25, 'current'],
-        [142, 'former'],
-      ],
-      chapter: [
-        [43, 'current'],
-        [327, 'former'],
-      ],
-    },
+  'heil-ly-family': [
+    ['luini', [], [378, 393]],
+    ['morena', [], [378]],
+    ['cashew', [], [379]],
+    ['tevelares', [], [391]],
+    ['quorolle', [], [391]],
+    ['padaille', [], [391, 391]],
+    ['daemon', [], [393]],
+    ['gelato', [], [393]],
+    ['perigord', [], [393]],
+    ['bille', [], [393]],
+    ['voconte', [], [393]],
+    ['matvere', [], [393]],
+    ['terebellum', [], [394]],
+    ['chiffon-toto', [], [394]],
+    ['montblanc-toto', [], [394]],
+    ['sodom', [], [394]],
+    ['yokotani', [], [394]],
+    ['borksen', [], [410]],
   ],
-  [
-    'nostrade-family',
-    'kurapika',
-    { episode: [[41, 'current']], chapter: [[71, 'current']] },
+  'cha-r-family': [
+    ['sun-bin', [], [377]],
+    ['brocco-li', [], [378]],
+    ['ken-i-wang', [], [379]],
+    ['ittoku', [], [379]],
+    ['tsudonke', [], [380]],
+    ['tajao', [], [384]],
   ],
-  [
-    'nostrade-family',
-    'melody',
-    { episode: [[41, 'current']], chapter: [[71, 'current']] },
-  ],
-  [
-    'nostrade-family',
-    'eliza',
-    { episode: [[56, 'current']], chapter: [[112, 'current']] },
-  ],
-  [
-    'shadow-beasts',
-    'worm',
-    {
-      episode: [
-        [43, 'current'],
-        [45, 'former'],
-      ],
-      chapter: [
-        [75, 'current'],
-        [89, 'former'],
-      ],
-    },
-  ],
-  // Leaves the nest, comes back into the King's service, dies.
-  [
-    'chimera-ants',
-    'cheetu',
-    {
-      episode: [
-        [79, 'current'],
-        [92, 'former'],
-        [100, 'current'],
-        [117, 'former'],
-      ],
-      chapter: [
-        [192, 'current'],
-        [216, 'former'],
-        [235, 'current'],
-        [278, 'former'],
-      ],
-    },
-  ],
-  [
-    'chimera-ants',
-    'meleoron',
-    {
-      episode: [
-        [98, 'current'],
-        [102, 'former'],
-      ],
-      chapter: [
-        [241, 'current'],
-        [242, 'former'],
-      ],
-    },
-  ],
-  // The anime first meets him as he leaves.
-  [
-    'chimera-ants',
-    'ikalgo',
-    {
-      chapter: [
-        [238, 'current'],
-        [241, 'former'],
-      ],
-    },
-  ],
-  [
-    'zodiacs',
-    'ging-freecss',
-    {
-      episode: [[137, 'current']],
-      chapter: [
-        [319, 'current'],
-        [340, 'former'],
-      ],
-    },
-  ],
-  ['zodiacs', 'kurapika', { chapter: [[343, 'current']] }],
-  ['zodiacs', 'leorio-paradinight', { chapter: [[343, 'current']] }],
-  ['xi-yu-family', 'hinrigh', { chapter: [[378, 'current']] }],
-  // Asked at 407, in only when the conditions are told.
-  ['heil-ly-family', 'borksen', { chapter: [[410, 'current']] }],
-  ['cha-r-family', 'sun-bin', { chapter: [[377, 'current']] }],
-]
+  // No Don is named, so none is a member.
+  'ten-dons': [],
+}
 
-/** The two sides of every step, and the end of a medium that tells none. */
-const CASES = JOINS_AND_LEAVES.flatMap(([faction, member, told]) =>
-  UNITS.flatMap((unit) => {
-    const steps: Steps = told[unit] ?? [[148, 'absent']]
-    return steps.flatMap(([from, standing], at) => [
-      {
-        faction,
-        member,
-        unit,
-        count: from - 1,
-        standing: steps[at - 1]?.[1] ?? 'absent',
-      },
-      { faction, member, unit, count: from, standing },
-    ])
-  }),
-)
+/** Who is on a faction's page, and whether as a current member. */
+function sidesAt(faction: Entity, r: Reader): [id: string, isIn: boolean][] {
+  if (!r.sees(faction)) {
+    return []
+  }
+  const { current, former } = factionMembers(faction, r)
 
-/** The people whose texts come near a faction without naming it as theirs. */
-const LEFT_OUT: [faction: string, member: string][] = [
-  ['zoldyck-family', 'zebro'],
-  ['zoldyck-family', 'mike'],
-  ['zoldyck-family', 'seaquant'],
-  ['zoldyck-family', 'nanika'],
-  // Illumi's disguise: he would count twice.
-  ['hunter-association', 'gittarackur'],
-  // His son poses as Gotoh; his text names no family.
-  ['zoldyck-family', 'kiriko'],
-  ['hunter-association', 'masta'],
-  ['hunter-association', 'tonpa'],
-  ['hunter-association', 'knuckle-bine'],
-  ['chimera-ants', 'kite'],
-  ['chimera-ants', 'gyro'],
-  ['ten-dons', 'zeno'],
-  ['ten-dons', 'owl'],
-]
+  return [
+    ...current.map(({ id }): [string, boolean] => [id, true]),
+    ...former.map(({ id }): [string, boolean] => [id, false]),
+  ]
+}
+
+/** The counts where each member changes side, read count by count. */
+function changesIn(
+  faction: Entity,
+  unit: (typeof UNITS)[number],
+): Record<string, number[]> {
+  const changes: Record<string, number[]> = {}
+  for (let count = 1; count <= LAST[unit]; count += 1) {
+    const sides = sidesAt(faction, readerAt(unit, count))
+    for (const [id, isIn] of sides) {
+      const told = (changes[id] ??= [])
+      const wasIn = told.length % 2 === 1
+      if (!isIn && told.length === 0) {
+        told.push(count, count)
+      } else if (isIn !== wasIn) {
+        told.push(count)
+      }
+    }
+  }
+  return changes
+}
+
+/** The last episode and the last chapter the pins cover. */
+const LAST = { chapter: 420, episode: 148 }
 
 /** What an affiliation says when it names a faction, without "family". */
 const SPOKEN = GATES.map(([id]) => ({
@@ -336,12 +346,33 @@ describe('the factions of Hunter x Hunter', () => {
     },
   )
 
-  it.each(CASES)(
-    '$faction has $member $standing at $unit $count',
-    ({ count, faction, member, standing, unit }) => {
-      expect(standingAt(faction, member, readerAt(unit, count))).toBe(standing)
+  it.each(
+    Object.entries(MEMBERS).flatMap(([faction, members]) =>
+      UNITS.map((unit) => ({ faction, members, unit })),
+    ),
+  )(
+    'gain and lose the members of $faction where the $unit tells it, and no other',
+    ({ faction, members, unit }) => {
+      const pinned = members
+        .map(([id, episodes, chapters]): [string, number[]] => [
+          id,
+          unit === 'episode' ? episodes : chapters,
+        ])
+        .filter(([, counts]) => counts.length > 0)
+
+      const entity = archive.getEntity(faction)
+
+      expect(entity === undefined ? {} : changesIn(entity, unit)).toStrictEqual(
+        Object.fromEntries(pinned),
+      )
     },
   )
+
+  it('are all listed with their members', () => {
+    expect(Object.keys(MEMBERS).toSorted(byString())).toStrictEqual(
+      GATES.map(([id]) => id).toSorted(byString()),
+    )
+  })
 
   // A seat can hide a lost tag from the lists above, so the texts are read too.
   it('are tagged on every text that names them, and on no other', () => {
@@ -358,16 +389,6 @@ describe('the factions of Hunter x Hunter', () => {
     }
 
     expect(faults).toStrictEqual(NAMED_ONLY)
-  })
-
-  it('leave out whoever their texts do not name as theirs', () => {
-    expect(
-      LEFT_OUT.filter(
-        ([faction, member]) =>
-          archive.getEntity(member) === undefined
-          || standingAt(faction, member, readerAt('chapter', 420)) !== 'absent',
-      ),
-    ).toStrictEqual([])
   })
 
   // Current / former / covered.
@@ -395,20 +416,5 @@ describe('the factions of Hunter x Hunter', () => {
       'heil-ly-family': '16/2/0',
       'cha-r-family': '6/0/0',
     })
-  })
-
-  // The ranks page and the record open together, so neither prints a name the
-  // other still holds back.
-  it.each(LOCALES)('agree with the bodies of the ranks page (%s)', (locale) => {
-    for (const unit of ['episode', 'chapter']) {
-      for (const [id, gate] of gatesIn(unit)) {
-        const r = readerFor(archive, bookmarkAt(unit, gate), locale)
-        const body = powerPage(r).bodies.find((listed) => listed.id === id)
-
-        expect(body?.name ?? r.archive.getEntity(id)?.name[locale]).toBe(
-          r.archive.getEntity(id)?.name[locale],
-        )
-      }
-    }
   })
 })

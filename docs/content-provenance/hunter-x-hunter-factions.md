@@ -43,8 +43,10 @@ gate of the ranks page moved.
 
 - **Nostrade family.** The wiki's group page gives chapter 70 as its debut, in
   the same episode, but that chapter only shows the people. The first use of the
-  name in reported dialogue is chapter 75, when Dalzollene answers Worm. Neon's
-  own gate, 71, was kept.
+  name in reported dialogue is chapter 75, when Dalzollene answers Worm. The
+  gate stays at Neon's own, 41 / 71 (orchestrator, 2026-12-24): her record
+  already prints "Neon Nostrade" and the family's name there, so a later faction
+  gate would protect nothing and would force her tag away from her record.
 - **Chimera Ants, an accepted exception.** Kite names the species in episode 76.
   The ranks page's gate, 77 / 187, was kept.
 - **The three Kakin families, settled.** The Mafia Community page cites chapter
