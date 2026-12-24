@@ -1,4 +1,4 @@
-import type { PlaceDossier } from '~/data/types'
+import type { Affiliation, PlaceDossier } from '~/data/types'
 
 import { chimeraAntPhase3Chronicles } from './chimera-ant-phase-3.chronicle'
 import { electionChronicles } from './election.chronicle'
@@ -23,9 +23,10 @@ const APPLICANT = {
  * city with them and is shown as the boss they guard (chapter 71, episode
  * 41).
  */
-const NEON_GUARD = {
+const NEON_GUARD: Affiliation<HunterVocabulary> = {
   episode: 41,
   chapter: 71,
+  factions: ['nostrade-family'],
   value: {
     it: 'Famiglia Nostrad, guardia del corpo di Neon',
     en: 'Nostrade family, Neon’s bodyguard',
@@ -690,11 +691,14 @@ export const yorknewCity: HunterSaga = {
       affiliation: [
         {
           episode: 37,
+          chapter: 66,
+          factions: ['hunter-association'],
           value: { it: 'Associazione Hunter', en: 'Hunter Association' },
         },
         {
           episode: 137,
           chapter: 319,
+          factions: ['hunter-association', 'zodiacs'],
           value: {
             it: 'Associazione Hunter, Zodiaco del Cinghiale',
             en: 'Hunter Association, Boar of the Zodiacs',
@@ -704,6 +708,7 @@ export const yorknewCity: HunterSaga = {
           episode: 148,
           chapter: 340,
           source: 'chapter',
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter; lascia lo Zodiaco',
             en: 'Hunter Association; leaves the Zodiacs',
@@ -713,6 +718,7 @@ export const yorknewCity: HunterSaga = {
           episode: 148,
           chapter: 347,
           source: 'chapter',
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter; squadra di spedizione di Beyond Netero',
             en: 'Hunter Association; Beyond Netero’s expedition team',
@@ -860,6 +866,7 @@ export const yorknewCity: HunterSaga = {
         {
           episode: 41,
           chapter: 71,
+          factions: ['nostrade-family'],
           value: {
             it: 'Famiglia Nostrad, capo delle guardie del corpo di Neon',
             en: 'Nostrade family, head of Neon’s bodyguards',
@@ -912,6 +919,7 @@ export const yorknewCity: HunterSaga = {
         {
           episode: 41,
           chapter: 71,
+          factions: ['nostrade-family'],
           value: { it: 'Famiglia Nostrad', en: 'Nostrade family' },
         },
       ],
@@ -934,6 +942,7 @@ export const yorknewCity: HunterSaga = {
         {
           episode: 42,
           chapter: 72,
+          factions: ['nostrade-family'],
           value: {
             it: 'Famiglia Nostrad, guardia del corpo',
             en: 'Nostrade family, bodyguard',
@@ -953,6 +962,7 @@ export const yorknewCity: HunterSaga = {
         {
           episode: 42,
           chapter: 72,
+          factions: ['nostrade-family'],
           value: {
             it: 'Famiglia Nostrad, guardia del corpo',
             en: 'Nostrade family, bodyguard',
@@ -978,7 +988,14 @@ export const yorknewCity: HunterSaga = {
         en: 'The Troupe’s members are all gathering in Yorknew City for the first time in over three years, and she walks there with three others.',
       },
       status: [{ episode: 41, chapter: 71, value: 'alive' }],
-      affiliation: [{ episode: 41, chapter: 71, value: TROUPE }],
+      affiliation: [
+        {
+          episode: 41,
+          chapter: 71,
+          factions: ['phantom-troupe'],
+          value: TROUPE,
+        },
+      ],
     },
     'uvogin': {
       ability: [{ episode: 44, chapter: 76, value: ['big-bang-impact'] }],
@@ -1006,7 +1023,14 @@ export const yorknewCity: HunterSaga = {
         { episode: 47, chapter: 82, value: 'captured', source: 'chapter' },
         { episode: 47, chapter: 84, value: 'deceased' },
       ],
-      affiliation: [{ episode: 43, chapter: 74, value: TROUPE }],
+      affiliation: [
+        {
+          episode: 43,
+          chapter: 74,
+          factions: ['phantom-troupe'],
+          value: TROUPE,
+        },
+      ],
     },
     'feitan': {
       // Pain Packer and its Rising Sun burn Zazan, chapter 229 and episode
@@ -1036,10 +1060,16 @@ export const yorknewCity: HunterSaga = {
       },
       status: [{ episode: 43, chapter: 74, value: 'alive' }],
       affiliation: [
-        { episode: 43, chapter: 74, value: TROUPE },
+        {
+          episode: 43,
+          chapter: 74,
+          factions: ['phantom-troupe'],
+          value: TROUPE,
+        },
         {
           episode: 59,
           chapter: 123,
+          factions: ['phantom-troupe'],
           value: {
             it: 'Brigata Fantasma; giocatore di Greed Island',
             en: 'Phantom Troupe; Greed Island player',
@@ -1049,6 +1079,7 @@ export const yorknewCity: HunterSaga = {
           episode: 66,
           chapter: 149,
           source: 'episode',
+          factions: ['phantom-troupe'],
           value: {
             it: 'Brigata Fantasma; cerca un esorcista di Nen per Chrollo',
             en: 'Phantom Troupe; searching for a Nen Exorcist for Chrollo',
@@ -1075,10 +1106,16 @@ export const yorknewCity: HunterSaga = {
       },
       status: [{ episode: 44, chapter: 76, value: 'alive' }],
       affiliation: [
-        { episode: 44, chapter: 76, value: TROUPE },
+        {
+          episode: 44,
+          chapter: 76,
+          factions: ['phantom-troupe'],
+          value: TROUPE,
+        },
         {
           episode: 66,
           chapter: 149,
+          factions: ['phantom-troupe'],
           value: {
             it: 'Brigata Fantasma; cerca un esorcista di Nen per Chrollo',
             en: 'Phantom Troupe; searching for a Nen Exorcist for Chrollo',
@@ -1110,7 +1147,14 @@ export const yorknewCity: HunterSaga = {
         { episode: 45, chapter: 77, value: 'captured', source: 'chapter' },
         { episode: 45, chapter: 78, value: 'alive' },
       ],
-      affiliation: [{ episode: 45, chapter: 77, value: TROUPE }],
+      affiliation: [
+        {
+          episode: 45,
+          chapter: 77,
+          factions: ['phantom-troupe'],
+          value: TROUPE,
+        },
+      ],
     },
     'phinks': {
       // He tails Gon and Killua unseen, chapter 90 and episode 49; chapter 90
@@ -1137,10 +1181,16 @@ export const yorknewCity: HunterSaga = {
       },
       status: [{ episode: 45, chapter: 78, value: 'alive' }],
       affiliation: [
-        { episode: 45, chapter: 78, value: TROUPE },
+        {
+          episode: 45,
+          chapter: 78,
+          factions: ['phantom-troupe'],
+          value: TROUPE,
+        },
         {
           episode: 59,
           chapter: 123,
+          factions: ['phantom-troupe'],
           value: {
             it: 'Brigata Fantasma; giocatore di Greed Island',
             en: 'Phantom Troupe; Greed Island player',
@@ -1149,6 +1199,7 @@ export const yorknewCity: HunterSaga = {
         {
           episode: 66,
           chapter: 149,
+          factions: ['phantom-troupe'],
           value: {
             it: 'Brigata Fantasma; cerca un esorcista di Nen per Chrollo',
             en: 'Phantom Troupe; searching for a Nen Exorcist for Chrollo',
@@ -1184,10 +1235,16 @@ export const yorknewCity: HunterSaga = {
         { episode: 148, chapter: 357, source: 'chapter', value: 'deceased' },
       ],
       affiliation: [
-        { episode: 46, chapter: 79, value: TROUPE },
+        {
+          episode: 46,
+          chapter: 79,
+          factions: ['phantom-troupe'],
+          value: TROUPE,
+        },
         {
           episode: 62,
           chapter: 134,
+          factions: ['phantom-troupe'],
           value: {
             it: 'Brigata Fantasma; giocatore di Greed Island',
             en: 'Phantom Troupe; Greed Island player',
@@ -1196,6 +1253,7 @@ export const yorknewCity: HunterSaga = {
         {
           episode: 66,
           chapter: 149,
+          factions: ['phantom-troupe'],
           value: {
             it: 'Brigata Fantasma; cerca un esorcista di Nen per Chrollo',
             en: 'Phantom Troupe; searching for a Nen Exorcist for Chrollo',
@@ -1219,6 +1277,7 @@ export const yorknewCity: HunterSaga = {
         {
           episode: 46,
           chapter: 79,
+          factions: ['nostrade-family'],
           value: { it: 'Famiglia Nostrad', en: 'Nostrade family' },
         },
       ],
@@ -1244,7 +1303,14 @@ export const yorknewCity: HunterSaga = {
         { episode: 45, chapter: 78, value: 'presumed-dead', source: 'chapter' },
         { episode: 47, chapter: 84, value: 'captured', source: 'chapter' },
       ],
-      affiliation: [{ episode: 45, chapter: 77, value: SHADOW_BEASTS }],
+      affiliation: [
+        {
+          episode: 45,
+          chapter: 77,
+          factions: ['shadow-beasts'],
+          value: SHADOW_BEASTS,
+        },
+      ],
     },
     'worm': {
       // He drags Uvogin's arm under the ground, chapter 76 and episode 44
@@ -1268,7 +1334,14 @@ export const yorknewCity: HunterSaga = {
         { episode: 45, chapter: 78, value: 'presumed-dead', source: 'chapter' },
         { episode: 49, chapter: 89, value: 'deceased', source: 'chapter' },
       ],
-      affiliation: [{ episode: 43, chapter: 75, value: SHADOW_BEASTS }],
+      affiliation: [
+        {
+          episode: 43,
+          chapter: 75,
+          factions: ['shadow-beasts'],
+          value: SHADOW_BEASTS,
+        },
+      ],
     },
     'rabid-dog': {
       // Shalnark praises the Nen that let his teeth pierce Uvogin's skin,
@@ -1287,7 +1360,14 @@ export const yorknewCity: HunterSaga = {
         // and episode 44.
         { episode: 44, chapter: 76, value: 'deceased' },
       ],
-      affiliation: [{ episode: 43, chapter: 75, value: SHADOW_BEASTS }],
+      affiliation: [
+        {
+          episode: 43,
+          chapter: 75,
+          factions: ['shadow-beasts'],
+          value: SHADOW_BEASTS,
+        },
+      ],
     },
     'porcupine': {
       // Shalnark praises the Nen that let his hairs pierce Uvogin's skin,
@@ -1308,7 +1388,14 @@ export const yorknewCity: HunterSaga = {
         { episode: 44, chapter: 76, value: 'deceased', source: 'chapter' },
         { episode: 45, chapter: 78, value: 'deceased', source: 'episode' },
       ],
-      affiliation: [{ episode: 44, chapter: 76, value: SHADOW_BEASTS }],
+      affiliation: [
+        {
+          episode: 44,
+          chapter: 76,
+          factions: ['shadow-beasts'],
+          value: SHADOW_BEASTS,
+        },
+      ],
     },
     'leech': {
       // He fills Uvogin's wound with his leeches, chapter 76 and episode 44
@@ -1322,7 +1409,14 @@ export const yorknewCity: HunterSaga = {
         en: 'He fills Uvogin’s body with leeches while Uvogin is paralyzed by poison. Uvogin bites into his head.',
       },
       status: [{ episode: 44, chapter: 76, value: 'deceased' }],
-      affiliation: [{ episode: 44, chapter: 76, value: SHADOW_BEASTS }],
+      affiliation: [
+        {
+          episode: 44,
+          chapter: 76,
+          factions: ['shadow-beasts'],
+          value: SHADOW_BEASTS,
+        },
+      ],
     },
     'zepile': {
       // Gon tells him the vase he made is wrapped in his own Nen, though he
@@ -1381,7 +1475,14 @@ export const yorknewCity: HunterSaga = {
         // other members, chapter 119 and episode 58.
         { episode: 58, chapter: 119, value: 'deceased' },
       ],
-      affiliation: [{ episode: 49, chapter: 90, value: TROUPE }],
+      affiliation: [
+        {
+          episode: 49,
+          chapter: 90,
+          factions: ['phantom-troupe'],
+          value: TROUPE,
+        },
+      ],
     },
     'zenji': {
       relationships: yorknewCityRelationships.zenji,
@@ -1420,10 +1521,16 @@ export const yorknewCity: HunterSaga = {
         { episode: 148, chapter: 357, source: 'chapter', value: 'deceased' },
       ],
       affiliation: [
-        { episode: 53, chapter: 100, value: TROUPE },
+        {
+          episode: 53,
+          chapter: 100,
+          factions: ['phantom-troupe'],
+          value: TROUPE,
+        },
         {
           episode: 62,
           chapter: 134,
+          factions: ['phantom-troupe'],
           value: {
             it: 'Brigata Fantasma; giocatore di Greed Island',
             en: 'Phantom Troupe; Greed Island player',
@@ -1433,6 +1540,7 @@ export const yorknewCity: HunterSaga = {
           episode: 66,
           chapter: 149,
           source: 'episode',
+          factions: ['phantom-troupe'],
           value: {
             it: 'Brigata Fantasma; cerca un esorcista di Nen per Chrollo',
             en: 'Phantom Troupe; searching for a Nen Exorcist for Chrollo',
@@ -1476,7 +1584,14 @@ export const yorknewCity: HunterSaga = {
         en: 'When Chrollo splits the Troupe into groups, he is put with Franklin and Hisoka.',
       },
       status: [{ episode: 55, chapter: 108, value: 'alive' }],
-      affiliation: [{ episode: 55, chapter: 108, value: TROUPE }],
+      affiliation: [
+        {
+          episode: 55,
+          chapter: 108,
+          factions: ['phantom-troupe'],
+          value: TROUPE,
+        },
+      ],
     },
     'eliza': {
       chronicle: yorknewCityChronicles.eliza,
@@ -1614,6 +1729,7 @@ export const yorknewCity: HunterSaga = {
         {
           episode: 54,
           chapter: 71,
+          factions: ['phantom-troupe'],
           value: { it: 'Brigata Fantasma, capo', en: 'Phantom Troupe, leader' },
         },
       ],
@@ -1639,10 +1755,16 @@ export const yorknewCity: HunterSaga = {
       },
       status: [{ episode: 42, chapter: 72, value: 'alive' }],
       affiliation: [
-        { episode: 42, chapter: 72, value: TROUPE },
+        {
+          episode: 42,
+          chapter: 72,
+          factions: ['phantom-troupe'],
+          value: TROUPE,
+        },
         {
           episode: 62,
           chapter: 134,
+          factions: ['phantom-troupe'],
           value: {
             it: 'Brigata Fantasma; giocatore di Greed Island',
             en: 'Phantom Troupe; Greed Island player',
@@ -1651,6 +1773,7 @@ export const yorknewCity: HunterSaga = {
         {
           episode: 66,
           chapter: 149,
+          factions: ['phantom-troupe'],
           value: {
             it: 'Brigata Fantasma; cerca un esorcista di Nen per Chrollo',
             en: 'Phantom Troupe; searching for a Nen Exorcist for Chrollo',

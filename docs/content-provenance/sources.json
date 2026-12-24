@@ -26042,6 +26042,16 @@
       "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=425510",
       "contentSha256": "74ffe28406d7a625f6e918a6b3eb021d65706a11c3159f0505877271ec1656bf"
     },
+    "hxh-en-Cha-R_Family-426543.json": {
+      "locale": "en",
+      "title": "Cha-R Family",
+      "revision": 426543,
+      "revisionDate": "2026-11-27T22:09:02Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Cha-R_Family",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=426543",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=426543",
+      "contentSha256": "33392ef316d0d254755cf3a3e7acc9c87bba6462bc614b38499dcab645503b29"
+    },
     "hxh-en-Chapter_1-416129.json": {
       "locale": "en",
       "title": "Chapter 1",
@@ -30302,6 +30312,16 @@
       "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=423048",
       "contentSha256": "e6e1cf7d55137db5b56475e3562858fd557316d589910a38b04b7b9bb1c1b19b"
     },
+    "hxh-en-Chimera_Ants-426500.json": {
+      "locale": "en",
+      "title": "Chimera Ants",
+      "revision": 426500,
+      "revisionDate": "2026-11-27T21:28:57Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Chimera_Ants",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=426500",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=426500",
+      "contentSha256": "44f42bc05491a5a1463a89414df803b518e98e59d350deaf9b01391198720bc8"
+    },
     "hxh-en-Chiona-424932.json": {
       "locale": "en",
       "title": "Chiona",
@@ -32622,6 +32642,16 @@
       "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=423050",
       "contentSha256": "fd2654980b734d78b5c326317368a61e88087515372ce67ca4bf8bce6470aa5e"
     },
+    "hxh-en-Heil-Ly_Family-426546.json": {
+      "locale": "en",
+      "title": "Heil-Ly Family",
+      "revision": 426546,
+      "revisionDate": "2026-11-27T22:10:30Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Heil-Ly_Family",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=426546",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=426546",
+      "contentSha256": "82be197d6cca327e382e04deeacbc8487316b2633aa84832ad1f4421dd21b42e"
+    },
     "hxh-en-Himoncé-424708.json": {
       "locale": "en",
       "title": "Himoncé",
@@ -34432,6 +34462,26 @@
       "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=424273",
       "contentSha256": "cb751209c00d61135598e809b440da032dc2c280f6fae7ebfda9e1e9f9b97968"
     },
+    "hxh-en-Nostrade's_Mansion-357198.json": {
+      "locale": "en",
+      "title": "Nostrade's Mansion",
+      "revision": 357198,
+      "revisionDate": "2023-05-10T20:45:06Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Nostrade's_Mansion",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=357198",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=357198",
+      "contentSha256": "cf9e73b072329f1f32c988745dea5b6cb5138d90e915ef275b5ef6735061f5da"
+    },
+    "hxh-en-Nostrade_Family-426550.json": {
+      "locale": "en",
+      "title": "Nostrade Family",
+      "revision": 426550,
+      "revisionDate": "2026-11-27T22:11:44Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Nostrade_Family",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=426550",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=426550",
+      "contentSha256": "700430c1730dd1a04050140045697d8a0ed712583971cacefa7b84fb166bf2bd"
+    },
     "hxh-en-Nugui-424467.json": {
       "locale": "en",
       "title": "Nugui",
@@ -35281,6 +35331,16 @@
       "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=424045",
       "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=424045",
       "contentSha256": "a988c96eba1699cc32e9ecbe6104fb5b323a2c5dfc708b1856bc1ef9e58bcb13"
+    },
+    "hxh-en-Shadow_Beasts-427360.json": {
+      "locale": "en",
+      "title": "Shadow Beasts",
+      "revision": 427360,
+      "revisionDate": "2026-12-14T16:26:14Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Shadow_Beasts",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=427360",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=427360",
+      "contentSha256": "9fdd9cb2909ce0aef26ad95977577f54b31c7335925e67572f2409226a8aef51"
     },
     "hxh-en-Shaiapouf-424450.json": {
       "locale": "en",
@@ -36271,6 +36331,16 @@
       "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=423901",
       "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=423901",
       "contentSha256": "37d85c2ff17dcb83cc91ff37cc768d0d85f3dfc92c3e7b43d264da628d42e5f1"
+    },
+    "hxh-en-Xi-Yu_Family-426556.json": {
+      "locale": "en",
+      "title": "Xi-Yu Family",
+      "revision": 426556,
+      "revisionDate": "2026-11-27T22:14:14Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Xi-Yu_Family",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=426556",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=426556",
+      "contentSha256": "fb2262385260f9c5cfb04dc4a341d6860a99bcc496598055164d477db5f724ec"
     },
     "hxh-en-Yabibi-423899.json": {
       "locale": "en",

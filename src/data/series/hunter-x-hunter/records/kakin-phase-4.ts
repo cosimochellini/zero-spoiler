@@ -1,4 +1,5 @@
 import type { PlaceDossier } from '~/data/types'
+import type { HunterGroup } from '~/i18n/dictionaries/hunter-x-hunter/groups'
 import type { CharacterStatus } from '~/lib/view/records'
 
 import { at, filedAll, type Filing, link } from './kakin-phase-5'
@@ -20,6 +21,7 @@ const TYSON_EMPLOYER: Link = {
 /** What `introduced` files for one record. */
 interface IntroducedOptions {
   affiliation: Name
+  factions?: HunterGroup[]
   log: Name
   met?: number
   role: Name
@@ -33,6 +35,7 @@ function introduced(
     role,
     log,
     affiliation,
+    factions,
     status = 'alive',
     met = chapter,
   }: IntroducedOptions,
@@ -42,7 +45,13 @@ function introduced(
   return {
     role,
     log,
-    affiliation: [{ ...gate, value: affiliation }],
+    affiliation: [
+      {
+        ...gate,
+        ...(factions !== undefined && { factions }),
+        value: affiliation,
+      },
+    ],
     status: [{ ...gate, value: status }],
     relationships: [{ ...gate, chapter: met, value: links }],
   }
@@ -85,6 +94,7 @@ const FILINGS: Filing[] = [
       it: 'Associazione Hunter; personale del quarto principe',
       en: 'Hunter Association; Fourth Prince’s staff',
     },
+    factions: ['hunter-association'],
     links: [
       link('theta', FELLOW_GUARD, {
         it: 'Le dice che il luminol non ha trovato sangue dove lei ha visto colpire il principe.',
@@ -233,6 +243,7 @@ const FILINGS: Filing[] = [
       it: 'Associazione Hunter; personale del settimo principe',
       en: 'Hunter Association; Seventh Prince’s staff',
     },
+    factions: ['hunter-association'],
     links: [
       link('macne', FELLOW_GUARD, {
         it: 'Dormivano insieme nella sala di riposo quando Shikaku si è sparato.',
@@ -309,6 +320,7 @@ const FILINGS: Filing[] = [
     },
     role: { it: 'Luogotenente degli Xi-Yu', en: 'Xi-Yu lieutenant' },
     affiliation: { it: 'Famiglia Xi-Yu', en: 'Xi-Yu Family' },
+    factions: ['xi-yu-family'],
     links: [
       link(
         'hinrigh',
@@ -834,6 +846,7 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
           en: 'The Cha-R vice boss considers working with the Phantom Troupe.',
         },
         affiliation: { it: 'Famiglia Cha-R', en: 'Cha-R Family' },
+        factions: ['cha-r-family'],
       },
       [
         {
@@ -931,6 +944,7 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
             en: 'A Xi-Yu member sent to find Hisoka. He moves his own blood with Nen.',
           },
           affiliation: { it: 'Famiglia Xi-Yu', en: 'Xi-Yu Family' },
+          factions: ['xi-yu-family'],
         },
         [
           {
@@ -956,6 +970,7 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
             en: 'A Xi-Yu member searching for Hisoka. Her punches make people’s inner voices answer.',
           },
           affiliation: { it: 'Famiglia Xi-Yu', en: 'Xi-Yu Family' },
+          factions: ['xi-yu-family'],
         },
         [
           {
@@ -985,6 +1000,7 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
             en: 'A Heil-Ly civil engineer who tries to attack the rival underboss.',
           },
           affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
+          factions: ['heil-ly-family'],
         },
         [
           {
@@ -1009,6 +1025,7 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
             en: 'A Heil-Ly repairman who takes part in an ambush in the ship’s corridors.',
           },
           affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
+          factions: ['heil-ly-family'],
         },
         [
           {
@@ -1035,6 +1052,7 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
           episode: 148,
           chapter: 391,
           source: 'chapter',
+          factions: ['heil-ly-family'],
           value: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
         },
       ],
@@ -1075,6 +1093,7 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
           episode: 148,
           chapter: 392,
           source: 'chapter',
+          factions: ['xi-yu-family'],
           value: { it: 'Famiglia Xi-Yu', en: 'Xi-Yu Family' },
         },
       ],
@@ -1146,6 +1165,7 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
             en: 'A Heil-Ly member discussing how to continue hunting after losing a fellow member.',
           },
           affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
+          factions: ['heil-ly-family'],
         },
         [
           {
@@ -1168,6 +1188,7 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
           en: 'A Heil-Ly professional gamer who warns the others that the soldiers are on alert.',
         },
         affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
+        factions: ['heil-ly-family'],
       },
       [
         {
@@ -1192,6 +1213,7 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
           en: 'A Heil-Ly member who proposes recreating a lost member’s ability.',
         },
         affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
+        factions: ['heil-ly-family'],
       },
       [
         {
@@ -1217,6 +1239,7 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
             en: 'A Heil-Ly arcade employee who has already decided what ability to develop.',
           },
           affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
+          factions: ['heil-ly-family'],
         },
         [
           {
@@ -1241,6 +1264,7 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
             en: 'A Heil-Ly member who proposes luring victims through a door.',
           },
           affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
+          factions: ['heil-ly-family'],
         },
         [
           {
@@ -1263,6 +1287,7 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
           en: 'A Heil-Ly college student who wants to create a firearm with Nen.',
         },
         affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
+        factions: ['heil-ly-family'],
       },
       [
         {
@@ -1286,6 +1311,7 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
           episode: 148,
           chapter: 394,
           source: 'chapter',
+          factions: ['xi-yu-family'],
           value: { it: 'Famiglia Xi-Yu', en: 'Xi-Yu Family' },
         },
       ],
@@ -1322,6 +1348,7 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
             en: 'A Heil-Ly member who carries bodies to the disposal area.',
           },
           affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
+          factions: ['heil-ly-family'],
         },
         [
           {
@@ -1347,6 +1374,7 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
           en: 'A Heil-Ly seamstress who handles bodies with another member of the family.',
         },
         affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
+        factions: ['heil-ly-family'],
       },
       [
         {
@@ -1374,6 +1402,7 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
           en: 'A Heil-Ly member responsible for disposing of bodies in the hideout.',
         },
         affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
+        factions: ['heil-ly-family'],
       },
       [
         {
@@ -1401,6 +1430,7 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
           en: 'A Heil-Ly member volunteers to capture one of the Fourth Prince’s guards.',
         },
         affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
+        factions: ['heil-ly-family'],
       },
       [
         {
@@ -1456,6 +1486,7 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
           episode: 148,
           chapter: 410,
           source: 'chapter',
+          factions: ['heil-ly-family'],
           value: {
             it: 'Esercito reale di Cakin; costretta a unirsi agli Heil-Ly',
             en: 'Kakin Royal Army; forced into the Heil-Ly Family',
@@ -1725,6 +1756,7 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
             en: 'A Heil-Ly lawyer. The family assigns him to guard a door in the hideout.',
           },
           affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
+          factions: ['heil-ly-family'],
         },
         [
           {

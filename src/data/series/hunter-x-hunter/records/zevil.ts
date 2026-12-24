@@ -362,6 +362,7 @@ export const zevil: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 14,
           chapter: 23,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, addetta alle prove',
             en: 'Hunter Association, exam official',
@@ -495,6 +496,7 @@ export const zevil: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 21,
           chapter: 37,
+          factions: ['hunter-association'],
           value: {
             en: 'Hunter Association, Hunter; Illumi, Killua’s older brother',
             it: 'Associazione Hunter, Hunter; Illumi, fratello maggiore di Killua',
@@ -665,6 +667,7 @@ export const zevil: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 21,
           chapter: 37,
+          factions: ['hunter-association'],
           value: {
             en: 'Hunter Association, Hunter',
             it: 'Associazione Hunter, Hunter',
@@ -673,6 +676,7 @@ export const zevil: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 79,
           chapter: 189,
+          factions: ['hunter-association'],
           value: {
             en: 'Hunter Association, Hunter; leads a party into NGL',
             it: 'Associazione Hunter, Hunter; guida un gruppo in NGL',

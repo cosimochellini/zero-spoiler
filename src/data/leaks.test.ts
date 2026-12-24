@@ -823,11 +823,13 @@ describe.each(LOADED_SERIES)(
 
     // A description holds roles, never a name (#1196): read at the very
     // first chapter and episode, every record is filed after it, so any name
-    // of any record in it fails, not only one filed later.
-    it('describe a group with no record’s name at all', () => {
+    // of any record in it fails, not only one filed later. A faction's name is
+    // a group's, not a holder's: the next test alone holds it, to its gate.
+    it('describe a group with no name but a faction’s', () => {
       const named = scan.texts
         .filter((text) => isAbout(text))
         .flatMap((text) => namedAtTheStart(scan, text))
+        .filter((line) => reader.getEntity(namedIn(line))?.kind !== 'faction')
 
       expect(named).toStrictEqual([])
     })

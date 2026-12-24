@@ -646,12 +646,22 @@ function earlyAgainst(
   const { slug } = series
   const { groups, named } = held
   if (name !== 'loadCharacter') {
+    // A lift is asked for the record under fog, so a faction's own name is
+    // what the reader asked to see.
+    const lifted =
+      name.startsWith('lift') ?
+        entityForHandle(
+          key,
+          readerFor(series.archive, bookmark, locale).archive,
+        )
+      : undefined
+
     return earlyLabels(run(bookmark, locale, key), {
       groups: name === 'loadPower' ? named : groups,
       locale,
       name,
       slug,
-    })
+    }).filter((faction) => faction !== lifted?.id)
   }
 
   const { debutSeats, page, seats } = withoutSeats(asked, key)

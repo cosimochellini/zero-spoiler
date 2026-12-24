@@ -30,8 +30,8 @@ import { pageReader, type Reader, readerFor } from './reader.server'
 
 /**
  * The factions' index, a faction's page and members and a character's links to
- * their factions (#2005), against pins, on the fixture (`~/test/factions`): no
- * series files a faction yet.
+ * their factions (#2005), against pins, on the fixture (`~/test/factions`).
+ * Hunter x Hunter's own are pinned in `./hunterFactions.test`.
  */
 
 const UNITS: Source[] = ['episode', 'chapter']

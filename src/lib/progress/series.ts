@@ -194,9 +194,9 @@ const HUNTER_X_HUNTER_BOOKMARK: BookmarkSeries = {
 }
 
 /**
- * Hunter x Hunter's public description. No bounty, no factions, no devil
- * fruits and no filler guide: those are One Piece's (owner, 2026-10-23). The
- * kinds are the ones it launches with. Its own feature is the Nen type, a
+ * Hunter x Hunter's public description. No bounty, no devil fruits, no fruit
+ * album by faction and no filler guide: those are One Piece's (owner,
+ * 2026-10-23). Its own feature is the Nen type, a
  * dated field of the character (#922). It has the ranks page (#1441), which
  * opened before its first body was filed (owner, 2026-11-21, #1442).
  */
@@ -206,10 +206,11 @@ export const HUNTER_X_HUNTER_SERIES: Series = {
   shortName: 'HxH',
   theme: 'hunter-x-hunter',
   units: ['episode', 'season', 'chapter'],
-  kinds: ['ability', 'arc', 'character', 'place'],
+  kinds: ['ability', 'arc', 'character', 'faction', 'place'],
   features: {
     arcPages: true,
     bounty: false,
+    // Its factions are filed (#2020); the pages open with #2022.
     factionPages: false,
     factions: false,
     filler: false,

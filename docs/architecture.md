@@ -854,36 +854,39 @@ count, as on a character's page, so the fog block counts the bands alone.
 Factions (#2005) are records of kind `faction`, whose id is the group's: the one
 its members' affiliation entries tag (`Affiliation.factions`) and its body of
 power has. `src/data/factions.test.ts` holds that the record's name is the
-group's label and that no tag and no body opens before it. No series files one
-yet. Filing and opening are separate: a series lists `faction` in its `kinds`
-with its first record, and `features.factionPages` opens
-`/{series}/{locale}/factions` and `/{series}/{locale}/factions/{id}`, the link
-in the bar, the links from a character's facts and the sitemap entries. The
-index sends the open factions and one fog block, up to the end of the demo with
-no bookmark. (`features.factions` is something else, the fruit album's faction
-view.) `factionMembers` (`src/server/archive/factions.server.ts`) is the one
-reader of a faction's members at a bookmark. Current: the latest affiliation
-entry reached tags the group, or the character holds a seat of it by their own
-page's rule (`seatsHeldBy`: a body that has ended seats no one). Former: whoever
-was and no longer is, and the `deceased`; `presumed-dead` moves nobody, and a
-later status other than `deceased` moves the dead back. Covered: a character not
-reached yet whose membership opens with their own record. One who joins, or is
-revealed, later is absent from every list and count until then, since a covered
-tile's threshold would tell who it is about. A faction's page is built as an
-arc's: the stage, a generic page under fog whose "Show anyway" lifts the stage
-alone (`liftFaction`), and the members apart (`loadFactionBands`,
-`reads: 'band'`), drawn with no bookmark at the demo's end once the demo has
-reached the faction, else at the faction's own first appearance; the banner says
-how far (`visitor.faction`). It lists the current members, the former ones and
-one fog block, and draws no band for an empty list. It links the faction's
-section of the ranks page when that page lists it for the same reader
-(`powerPage`). The drawings past the first few of each band come through
-`loadDrawings`, except with no bookmark past the demo, where that call would not
-send the page's (#2385). A character's facts link the factions they belong to
-now that the reader has opened (`factionLinks`, the same rule): the affiliation
-line itself when it is a faction's name and nothing more, else a row of their
-own; a seat leaves out its body's name when that body is the one faction linked.
-Factions have no social pictures yet.
+group's label and that no tag and no body opens before it. Hunter x Hunter files
+eleven (#2020, `records/factions.ts`), five of them also bodies of power; its
+pages stay closed until #2022, and its rulings are in
+[the inventory](content-provenance/hunter-x-hunter-factions.md). Filing and
+opening are separate: a series lists `faction` in its `kinds` with its first
+record, and `features.factionPages` opens `/{series}/{locale}/factions` and
+`/{series}/{locale}/factions/{id}`, the link in the bar, the links from a
+character's facts and the sitemap entries. The index sends the open factions and
+one fog block, up to the end of the demo with no bookmark. (`features.factions`
+is something else, the fruit album's faction view.) `factionMembers`
+(`src/server/archive/factions.server.ts`) is the one reader of a faction's
+members at a bookmark. Current: the latest affiliation entry reached tags the
+group, or the character holds a seat of it by their own page's rule
+(`seatsHeldBy`: a body that has ended seats no one). Former: whoever was and no
+longer is, and the `deceased`; `presumed-dead` moves nobody, and a later status
+other than `deceased` moves the dead back. Covered: a character not reached yet
+whose membership opens with their own record. One who joins, or is revealed,
+later is absent from every list and count until then, since a covered tile's
+threshold would tell who it is about. A faction's page is built as an arc's: the
+stage, a generic page under fog whose "Show anyway" lifts the stage alone
+(`liftFaction`), and the members apart (`loadFactionBands`, `reads: 'band'`),
+drawn with no bookmark at the demo's end once the demo has reached the faction,
+else at the faction's own first appearance; the banner says how far
+(`visitor.faction`). It lists the current members, the former ones and one fog
+block, and draws no band for an empty list. It links the faction's section of
+the ranks page when that page lists it for the same reader (`powerPage`). The
+drawings past the first few of each band come through `loadDrawings`, except
+with no bookmark past the demo, where that call would not send the page's
+(#2385). A character's facts link the factions they belong to now that the
+reader has opened (`factionLinks`, the same rule): the affiliation line itself
+when it is a faction's name and nothing more, else a row of their own; a seat
+leaves out its body's name when that body is the one faction linked. Factions
+have no social pictures yet.
 
 Content routes are `/<series>/<locale>/…`; `/<locale>` is the hub and hosts
 legal/privacy pages. Unknown series and locales return 404. A 404 without a
@@ -1234,16 +1237,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                     | Count                                                   |
 | ------------------------- | ------------------------------------------------------- |
-| Records                   | 504                                                     |
+| Records                   | 515                                                     |
 | Characters                | 333                                                     |
 | Nen abilities             | 120                                                     |
+| Factions                  | 11                                                      |
 | Bodies of power           | 5, with 61 seats                                        |
 | Arcs, places              | 7 · 44                                                  |
 | Saga modules              | 7                                                       |
-| Line drawings             | 504, one per record, plus 195 redrawings of 128 records |
+| Line drawings             | 515, one per record, plus 195 redrawings of 128 records |
 | Chronicle stories         | 1076, for 333 characters                                |
 | Dated timelines           | 1724                                                    |
-| Affiliation steps         | 508                                                     |
+| Affiliation steps         | 512                                                     |
 | Status steps              | 440                                                     |
 | Origins that link a place | 11                                                      |
 | Later visits to places    | 10                                                      |
