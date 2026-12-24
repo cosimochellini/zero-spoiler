@@ -1069,6 +1069,21 @@ the framed map to the whole one: all that shows is sent, and nothing the whole
 map lacks. That the rest is left out is checked by size alone, on `winterfell`
 and `pennytree`.
 
+**The names on a place's map.** On a world with a route every reached stop in
+the frame is named, by the places page's own layout (`StopNames`). A routeless
+world names what fits (`fitNames`, `src/components/placeMapFit.ts`, #2402): the
+page's own place always, then the regions, then the other places nearest first,
+each right beside its dot; a place with no room keeps its dot alone. A name is
+written when it stands clear of every other name and dot at every width the map
+is drawn at, worked out from the length of its letters, so nothing is measured
+in the browser and the server's names are the page's with JavaScript off. The
+page's own name with no room beside its dot stands at the nearest clear spot,
+with a line to the dot. A region's name lies under the dots and moves inside its
+region to cover fewer, never the page's own. CSS container queries in `rem` do
+the rest: more names from 27.5rem, and under 17.75rem (a very narrow map, or
+large text) the page's own name alone, along the map's edge.
+`placeNames.test.ts` checks every open place, in both media and languages.
+
 **Region pages.** A world may set two flags (`mapWorld.ts`); only Game of
 Thrones' sets them (owner, #1921). `placeNames: 'region-only'` writes no place's
 name on the world map, no "you are here" and no season: only the regions' names,
