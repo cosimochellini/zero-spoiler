@@ -1108,7 +1108,7 @@ export const waterSevenChronicles = {
           en: 'The name he never says',
         },
         body: {
-          it: 'Con gli studiosi radunati davanti all’albero, gli viene concesso di parlare con i Cinque Astri di Saggezza attraverso una lumaca telefonica. Racconta quello che Ohara ha ricostruito: centinaia di anni fa un grande regno è scomparso proprio quando il Governo Mondiale ha preso il potere, e i Poneglyph sono stati incisi perché la sua storia non venisse cancellata del tutto. Prima che possa dire il nome di quel regno, [[spandine|Spandine]] gli spara per ordine dei Cinque Astri, e parte il Buster Call.',
+          it: 'Con gli studiosi radunati davanti all’albero, gli viene concesso di parlare con i Cinque Astri di Saggezza attraverso un lumacofono. Racconta quello che Ohara ha ricostruito: centinaia di anni fa un grande regno è scomparso proprio quando il Governo Mondiale ha preso il potere, e i Poneglyph sono stati incisi perché la sua storia non venisse cancellata del tutto. Prima che possa dire il nome di quel regno, [[spandine|Spandine]] gli spara per ordine dei Cinque Astri, e parte il Buster Call.',
           en: 'With the scholars rounded up outside the tree, he is allowed to speak to the Five Elders over a transponder snail. He tells them what Ohara has pieced together: hundreds of years ago a great kingdom vanished just as the World Government came to power, and the Poneglyphs were carved so that its history could not be erased completely. Before he can say the kingdom’s name, [[spandine|Spandine]] shoots him on the Elders’ order, and the Buster Call is summoned.',
         },
       },
@@ -1142,7 +1142,7 @@ export const waterSevenChronicles = {
       value: {
         title: { it: 'La lumaca d’oro', en: 'The golden snail' },
         body: {
-          it: 'Davanti agli studiosi catturati lascia che il professor [[clover|Clover]] parli con i Cinque Astri di Saggezza attraverso una lumaca telefonica, poi gli spara per loro ordine prima che possa nominare un regno scomparso. Con una lumaca d’oro chiama il Buster Call, e le navi aprono il fuoco su Ohara. Quando un colpo lo manca di poco abbandona [[nico-olvia|Olvia]] e corre alla sua nave. Ordina agli sfollati di non far salire [[nico-robin|Robin]] a bordo, poi guarda inorridito una nave della Marina affondare la loro con tutti quelli che c’erano sopra.',
+          it: 'Davanti agli studiosi catturati lascia che il professor [[clover|Clover]] parli con i Cinque Astri di Saggezza attraverso un lumacofono, poi gli spara per loro ordine prima che possa nominare un regno scomparso. Con una lumaca d’oro chiama il Buster Call, e le navi aprono il fuoco su Ohara. Quando un colpo lo manca di poco abbandona [[nico-olvia|Olvia]] e corre alla sua nave. Ordina agli sfollati di non far salire [[nico-robin|Robin]] a bordo, poi guarda inorridito una nave della Marina affondare la loro con tutti quelli che c’erano sopra.',
           en: 'In front of the captured scholars he lets Professor [[clover|Clover]] speak to the Five Elders by transponder snail, then shoots him on their order before he can name a vanished kingdom. With a golden snail he summons the Buster Call, and the warships open fire on Ohara. When a shell nearly hits him he abandons [[nico-olvia|Olvia]] and runs for his ship. He orders the evacuees not to let [[nico-robin|Robin]] aboard, then watches in horror as a Marine warship sinks their ship with everyone on it.',
         },
       },

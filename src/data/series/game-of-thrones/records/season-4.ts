@@ -585,9 +585,7 @@ export const season4: ThronesSaga = {
 
 /**
  * The log entry of every season-4 place, by the place's id, in its own words
- * (`../placeWords`), as `SEASON_3_PLACES` has season 3's (#1743). The cast
- * groups filed later have not added their characters to `filedHere` yet:
- * #2082 tracks it.
+ * (`../placeWords`), as `SEASON_3_PLACES` has season 3's (#1743).
  */
 export const SEASON_4_PLACES: Record<
   string,
@@ -604,7 +602,7 @@ export const SEASON_4_PLACES: Record<
       it: 'È la sede dei principi di Dorne, dove vive il principe Doran Martell.',
       en: 'It is the seat of the princes of Dorne, where Prince Doran Martell lives.',
     },
-    filedHere: [],
+    filedHere: ['tyene-sand', 'arianne-martell'],
     // #1838: the first visit, the books' alone, The Captain of the Guards
     // (site chapter 228). The show's Doran stays at the Water Gardens in
     // season 5; episode 42, which adapts the chapter, only orders it.
@@ -641,7 +639,7 @@ export const SEASON_4_PLACES: Record<
       en: 'A timber hall on top of a great grassy barrow',
     },
     log: { it: 'È una città del Nord.', en: 'It is a town in the North.' },
-    filedHere: [],
+    filedHere: ['barbrey-dustin'],
     // Stage 6 (#1985), the books' alone: Reek III of A Dance with Dragons
     // (site chapter 304; A Wiki of Ice and Fire, Chapter 32). No season-6
     // episode lists it; 55, at the same point of the stage, orders it.
@@ -668,6 +666,6 @@ export const SEASON_4_PLACES: Record<
       it: 'Arya Stark ci arriva da sola e trova le botteghe del porto in parte saccheggiate dalla guerra. Cerca una nave per il Nord e trova invece passaggio per Braavos, mostrando al capitano una moneta di ferro.',
       en: 'Arya Stark rides in alone and finds the harbour’s shops partly plundered by the war. She looks for a ship to the North and finds passage to Braavos instead, by showing the captain an iron coin.',
     },
-    filedHere: [],
+    filedHere: ['ternesio-terys'],
   },
 }

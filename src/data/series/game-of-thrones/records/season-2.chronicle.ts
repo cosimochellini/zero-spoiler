@@ -1495,7 +1495,7 @@ export const season2Chronicles = {
       [13, 96],
       { it: 'Il cavaliere in blu', en: 'The knight in blue' },
       {
-        it: 'Nella mischia al torneo di re [[renly-baratheon|Renly]] un cavaliere di Tarth in armatura blu resta in sella fino alla fine. Disarmato da ser [[loras-tyrell|Loras Tyrell]], si lancia contro di lui, lo trascina a terra e lo costringe ad arrendersi con un pugnale. È Brienne, figlia di lord Selwyn, che molti chiamano la Bella, ma mai in faccia. Ultima in sella tra centosedici cavalieri, chiede un posto nella guardia arcobaleno di Renly. Renly le allaccia il mantello e lei gli giura la vita. Poi dice a [[catelyn-stark|Catelyn Stark]] che dovrebbe inginocchiarsi e chiamarlo Vostra Grazia.',
+        it: 'Nella mischia al torneo di re [[renly-baratheon|Renly]] un cavaliere di Tarth in armatura blu resta in sella fino alla fine. Disarmato da ser [[loras-tyrell|Loras Tyrell]], si lancia contro di lui, lo trascina a terra e lo costringe ad arrendersi con un pugnale. È Brienne, figlia di lord Selwyn, che molti chiamano la Bella, ma mai in faccia. Ultima in sella tra centosedici cavalieri, chiede un posto nella Guardia Arcobaleno di Renly. Renly le allaccia il mantello e lei gli giura la vita. Poi dice a [[catelyn-stark|Catelyn Stark]] che dovrebbe inginocchiarsi e chiamarlo Vostra Grazia.',
         en: 'In the melee at King [[renly-baratheon|Renly]]’s tourney a knight of Tarth in blue armor stays mounted to the end. Disarmed by Ser [[loras-tyrell|Loras Tyrell]], the knight charges into him, drags him to the ground and makes him yield with a dagger. It is Brienne, Lord Selwyn’s daughter, whom many call the Beauty, though never to her face. Last mounted of a hundred and sixteen knights, she asks for a place in Renly’s Rainbow Guard. Renly fastens the cloak on her and she pledges her life to him. Then she tells [[catelyn-stark|Catelyn Stark]] she should kneel and call him Your Grace.',
       },
     ),
@@ -2651,6 +2651,15 @@ export const season2Chronicles = {
       {
         it: 'Mentre comincia la battaglia, [[sansa-stark|Sansa]] aiuta lady Tanda e [[shae|Shae]] a portare Lollys nella Fortezza di Maegor, dove quasi tutte le nobildonne della città si riuniscono con [[cersei-lannister|Cersei]] nella sala da ballo della regina. C’è anche [[ilyn-payne|ser Ilyn Payne]], per occuparsi dei traditori e, dice la regina, per difenderle se la città cadrà.',
         en: 'As the battle begins, [[sansa-stark|Sansa]] helps Lady Tanda and [[shae|Shae]] guide Lollys into Maegor’s Holdfast, where almost every highborn woman in the city gathers with [[cersei-lannister|Cersei]] in the Queen’s Ballroom. [[ilyn-payne|Ser Ilyn Payne]] is there too, to deal with traitors and, the queen says, to defend them if the city falls.',
+      },
+    ),
+    // King’s Landing, the fourth stage (#2388).
+    inBooks(
+      [37, 210],
+      { it: 'Un marito per Lollys', en: 'A husband for Lollys' },
+      {
+        it: '[[cersei-lannister|Cersei]] ha combinato le nozze di Lollys, incinta dopo lo stupro subito nella rivolta, con [[bronn|ser Bronn]]. [[tyrion-lannister|Tyrion]] lo scopre quando, dalla sua cella nella torre, manda a chiamare Bronn, perché gli serve un campione. Dice a Bronn che Lollys è tarda di mente e aspetta il figlio di un altro. A Bronn non importa: con questo matrimonio può arrivare ad avere Stokeworth. Tyrion non può offrirgli né una moglie nobile né un castello, e Bronn non si batterà per lui.',
+        en: '[[cersei-lannister|Cersei]] has arranged for Lollys, pregnant since she was raped in the riot, to marry [[bronn|Ser Bronn]]. [[tyrion-lannister|Tyrion]] learns of it when he sends for Bronn from his tower cell, in need of a champion. He tells Bronn that Lollys is dim-witted and carrying another man’s child. Bronn does not mind: the marriage gives him a chance at Stokeworth. Tyrion can offer him neither a highborn wife nor a castle, and Bronn will not fight for him.',
       },
     ),
     // A change of the earlier stages (#2083).

@@ -13214,7 +13214,7 @@ const stormlands2 = {
     type: { en: 'Champion', it: 'Campionessa' },
     summary: {
       en: 'The champion of his tourney. She asks to join his Rainbow Guard, and he grants it.',
-      it: 'La campionessa del suo torneo. Chiede di entrare nella sua guardia arcobaleno, e lui acconsente.',
+      it: 'La campionessa del suo torneo. Chiede di entrare nella sua Guardia Arcobaleno, e lui acconsente.',
     },
   },
   renLorasJests: {
@@ -13254,7 +13254,7 @@ const stormlands2 = {
     type: { en: 'Banner-bearer', it: 'Alfiere' },
     summary: {
       en: 'The Rainbow Guard who carries his banner to the parley and steps between the brothers.',
-      it: 'La guardia arcobaleno che porta il suo stendardo al colloquio e si mette tra i fratelli.',
+      it: 'La Guardia Arcobaleno che porta il suo stendardo al colloquio e si mette tra i fratelli.',
     },
   },
   renLorasVan: {

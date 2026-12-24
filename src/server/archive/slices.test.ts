@@ -145,6 +145,12 @@ function inlineStrokes(payload: unknown): number {
  */
 const INLINE_STROKE_BUDGET = 28_000
 
+/**
+ * The same for one place's page: the largest is Zou, about 27.8 KB of its own
+ * drawings and its tiles'. Fish-Man Island was 35 KB with every tile's (#2385).
+ */
+const PLACE_STROKE_BUDGET = 30_000
+
 /** A record the archive must hold, or a failure naming the one it does not. */
 function onFile(id: string): Entity {
   const entity = getEntity(id)
@@ -503,6 +509,24 @@ describe('the slice of the archive a page is given', () => {
 
     for (const record of inline) {
       expect(record.visual.strokes.length, record.id).toBeGreaterThan(0)
+    }
+  })
+
+  it('keeps every place page’s inline drawings under budget at the latest bookmark', () => {
+    const latest: NonNullable<Bookmark>[] = [
+      ep(ONE_PIECE_BOOKMARK.episodeCeiling),
+      { mode: 'chapter', chapter: ONE_PIECE_BOOKMARK.chapterCeiling },
+    ]
+
+    for (const bookmark of latest) {
+      for (const { id } of OP_ARCHIVE.places) {
+        const bytes = inlineStrokes(placePage(id, bookmark, 'en'))
+
+        expect(bytes, `${id} @ ${bookmark.mode}`).toBeGreaterThan(0)
+        expect(bytes, `${id} @ ${bookmark.mode}`).toBeLessThanOrEqual(
+          PLACE_STROKE_BUDGET,
+        )
+      }
     }
   })
 

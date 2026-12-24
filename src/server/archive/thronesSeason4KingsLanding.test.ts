@@ -90,6 +90,13 @@ const STEPS: {
     chapter: 210,
     source: 'chapter',
   },
+  {
+    id: 'lollys-stokeworth',
+    en: 'Betrothed to Ser Bronn',
+    episode: 37,
+    chapter: 210,
+    source: 'chapter',
+  },
 ]
 
 /** Every status step the group adds to an earlier character. */
@@ -208,6 +215,23 @@ describe('the steps one medium alone tells', () => {
       expect(page).not.toContain(JSON.stringify(en))
     },
   )
+
+  // No reader of the episodes opens this record, so no page shows the order.
+  it('files lollys-stokeworth’s “Betrothed to Ser Bronn” in the books, ordered at episode 37', () => {
+    const filed = archive.sagas.map(
+      (saga) => saga.dossiers['lollys-stokeworth']?.role,
+    )
+
+    expect(filed.flat()).toContainEqual({
+      episode: 37,
+      chapter: 210,
+      source: 'chapter',
+      value: {
+        it: 'Promessa sposa di ser Bronn',
+        en: 'Betrothed to Ser Bronn',
+      },
+    })
+  })
 })
 
 describe.each(
