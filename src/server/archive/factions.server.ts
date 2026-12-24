@@ -14,7 +14,6 @@ import { powerPage, seatsHeldBy } from './power.server'
 import {
   characterOf,
   inlineFirst,
-  inlineOnPage,
   recordOf,
   waypointOf,
 } from './project.server'
@@ -104,9 +103,12 @@ export function factionRecord(
  * (`arcBands`): at the demo's end once the demo has reached the faction, else
  * at the faction's own first appearance.
  *
- * The ranks page is linked when it lists the faction (`powerPage`). With no
- * bookmark that page stands at the demo's end, so a faction past the demo
- * links nothing: its section would not be there.
+ * Two things ask that the bands stand where a list does (`asList`), at the
+ * bookmark or with none at the demo's end. The ranks page is linked when it
+ * lists the faction (`powerPage`): from a faction past the demo, its section
+ * would not be there. And the drawings past the first few are left for
+ * `loadDrawings`, which answers as a list: past the demo it would send none,
+ * or another than the page's (#2385), so those bands carry every one.
  */
 export function factionBands(id: string, r: Reader): FactionBands | undefined {
   const faction = factionOf(id, r)
@@ -115,14 +117,13 @@ export function factionBands(id: string, r: Reader): FactionBands | undefined {
   }
   const { covered, current, former } = factionMembers(faction, r)
   const demo = atDemoEnd(faction, r)
-  const ranks =
-    (demo || r.bookmark !== null)
-    && powerPage(r).bodies.some((body) => body.id === id)
+  const asList = demo || r.bookmark !== null
+  const ranks = asList && powerPage(r).bodies.some((body) => body.id === id)
 
   return {
     covered,
-    current: inlineOnPage(current, INLINE_MEMBERS, r),
-    former: inlineOnPage(former, INLINE_FORMER, r),
+    current: asList ? inlineFirst(current, INLINE_MEMBERS) : current,
+    former: asList ? inlineFirst(former, INLINE_FORMER) : former,
     ...(demo && { demo }),
     ...(ranks && { ranks }),
   }
@@ -137,9 +138,15 @@ export function factionLinks(entity: Entity, r: Reader): RecordLink[] {
     return []
   }
 
-  return groupsNow(entity, r).flatMap((id) => {
+  // Every group their tags or their seats name, each once.
+  const groups = new Set([
+    ...(r.archive.factionsOf(r, entity) ?? []),
+    ...seatsHeldBy(entity, r).map(({ id }) => id),
+  ])
+
+  return [...groups].flatMap((id) => {
     const faction = factionOf(id, r)
-    return faction !== undefined && r.sees(faction) ?
+    return faction !== undefined && r.sees(faction) && belongs(entity, id, r) ?
         [{ id, name: faction.name[r.locale] }]
       : []
   })
@@ -196,7 +203,7 @@ function standingOf(
     return gates.some((gate) => opensWith(gate, entity, r)) ? 'covered' : null
   }
   if (gates.some((gate) => r.sees(gate))) {
-    return groupsNow(entity, r).includes(group) ? 'current' : 'former'
+    return belongs(entity, group, r) ? 'current' : 'former'
   }
 
   return null
@@ -215,19 +222,13 @@ function seatGatesOf(group: string, r: Reader): Map<string, Gated[]> {
   return gates
 }
 
-/**
- * The groups a character the reader has met is in now, by tag and by seat,
- * each once: none for the dead.
- */
-function groupsNow(entity: Entity, r: Reader): string[] {
-  return r.archive.latestOf(r, entity, 'status') === 'deceased' ?
-      []
-    : [
-        ...new Set([
-          ...(r.archive.factionsOf(r, entity) ?? []),
-          ...seatsHeldBy(entity, r).map(({ id }) => id),
-        ]),
-      ]
+/** Whether a character the reader has met is in the group now, and alive. */
+function belongs(entity: Entity, group: string, r: Reader): boolean {
+  return (
+    r.archive.latestOf(r, entity, 'status') !== 'deceased'
+    && (r.archive.factionsOf(r, entity)?.includes(group) === true
+      || seatsHeldBy(entity, r).some(({ id }) => id === group))
+  )
 }
 
 const SOURCES: Source[] = ['episode', 'chapter']

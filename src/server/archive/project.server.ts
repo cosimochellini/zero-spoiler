@@ -63,20 +63,6 @@ export function inlineFirst<T extends Pick<RecordView, 'visual'>>(
   return open.map((tile, at) => (at < inline ? tile : deferredOf(tile)))
 }
 
-/**
- * A record page's list, the drawings past the first few left behind only for
- * a reader with a bookmark (#2385). With none the page may stand at the
- * record's own first appearance, where `loadDrawings`, which answers as a
- * list does at the demo's end, would send another drawing or none.
- */
-export function inlineOnPage<T extends Pick<RecordView, 'visual'>>(
-  open: T[],
-  inline: number,
-  r: Reader,
-): T[] {
-  return r.bookmark === null ? open : inlineFirst(open, inline)
-}
-
 /** A record as a small tile draws it: a name, a drawing, two thresholds. */
 export function recordOf(entity: Entity, r: Reader): RecordView {
   return {

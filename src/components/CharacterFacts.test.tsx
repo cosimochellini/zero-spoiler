@@ -106,6 +106,32 @@ describe('CharacterFacts', () => {
     expect(screen.getAllByRole('link')).toHaveLength(2)
   })
 
+  it('links an affiliation that is a faction’s name, with no second row for it', async () => {
+    await renderUnderSeries(
+      <CharacterFacts
+        facts={facts({
+          affiliation: 'Phantom Troupe',
+          factions: [
+            { id: 'phantom-troupe', name: 'Phantom Troupe' },
+            { id: 'zoldyck-family', name: 'Zoldyck family' },
+          ],
+        })}
+      />,
+      {
+        path: '/hunter-x-hunter/en/characters/captain',
+        series: HUNTER_X_HUNTER_SERIES,
+      },
+    )
+
+    expect(
+      screen.getAllByRole('term').map(({ textContent }) => textContent),
+    ).toStrictEqual(['Affiliation', 'Faction'])
+    expect(
+      screen.getByRole('link', { name: 'Phantom Troupe' }),
+    ).toHaveAttribute('href', '/hunter-x-hunter/en/factions/phantom-troupe')
+    expect(screen.getAllByRole('link')).toHaveLength(2)
+  })
+
   it('links each seat to its body on the ranks page', async () => {
     await renderUnderSeries(
       <CharacterFacts

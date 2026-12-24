@@ -58,11 +58,7 @@ export function CharacterFacts({
   const rows: [string, ReactNode][] = [
     [t('character.status'), statusRow(facts.status, t)],
     [t('character.epithet'), facts.epithet],
-    [t('character.affiliation'), facts.affiliation],
-    [
-      own(facts.factions?.length === 1 ? 'kind.faction' : 'factions.title'),
-      linkRow(facts.factions, FACTION_PAGE),
-    ],
+    ...groupRows(facts, own),
     [t('character.origin'), facts.origin],
     ...(onePiece === undefined ? [] : onePieceRows(facts, locale, onePiece)),
     ...(hunter === undefined ? [] : hunterRows(facts, hunter)),
@@ -113,6 +109,29 @@ export function FactLedger({
       })}
     </dl>
   )
+}
+
+/**
+ * Where the character stands: the affiliation, in the dossier's words, and
+ * the factions they belong to now, as links. An affiliation that is a
+ * faction's name and nothing more is itself the link, so the ledger does not
+ * print one group in two rows (#2005).
+ */
+function groupRows(facts: Facts, t: SeriesTranslate): [string, ReactNode][] {
+  const { affiliation, factions = [] } = facts
+  const told = factions.filter(({ name }) => name === affiliation)
+  const others = factions.filter(({ name }) => name !== affiliation)
+
+  return [
+    [
+      t('character.affiliation'),
+      told.length === 0 ? affiliation : linkRow(told, FACTION_PAGE),
+    ],
+    [
+      t(others.length === 1 ? 'kind.faction' : 'factions.title'),
+      others.length === 0 ? undefined : linkRow(others, FACTION_PAGE),
+    ],
+  ]
 }
 
 /** One Piece's rows: seats of power, a devil fruit, a bounty. */

@@ -443,36 +443,58 @@ describe('a faction’s page', () => {
     },
   )
 
-  it('leaves the drawings past the first few to a call that answers them', () => {
-    const r = readerAt('episode', 45)
-    const bands = factionBands(TROUPE.id, r)
-    const left = (list: { visual: { deferred?: true } }[] = []): boolean[] =>
-      list.map(({ visual }) => visual.deferred === true)
+  // With no bookmark and a demo that ends at 45, `loadDrawings` stands where
+  // the bands do, at the demo's end.
+  it.each([
+    { reader: 'a bookmark', r: readerAt('episode', 45) },
+    { reader: 'no bookmark, in the demo', r: visitorTo(withDemo(45)) },
+  ])(
+    'leaves the drawings past the first few to a call that answers them: $reader',
+    ({ r }) => {
+      const bands = factionBands(TROUPE.id, r)
+      const { current = [], former = [] } = bands ?? {}
+      const left = [current, former].map((list) =>
+        list.map(({ visual }) => visual.deferred === true),
+      )
 
-    expect(left(bands?.current)).toStrictEqual([
-      ...Array.from({ length: 8 }, () => false),
-      true,
-    ])
-    expect(left(bands?.former)).toStrictEqual([false, false, false, true])
-    for (const { id } of [
-      ...(bands?.current ?? []),
-      ...(bands?.former ?? []),
-    ]) {
-      expect(drawingsFor([id], r)[id], id).toBe(ARCHIVE.drawings[id])
+      expect(left).toStrictEqual([
+        [...Array.from({ length: 8 }, () => false), true],
+        [false, false, false, true],
+      ])
+      for (const { id } of [...current, ...former]) {
+        expect(drawingsFor([id], r)[id], id).toBe(ARCHIVE.drawings[id])
+      }
+    },
+  )
+
+  // Past the demo that call would answer nothing (#2385).
+  it('carries every drawing with no bookmark past the demo', () => {
+    const everyone = ARCHIVE.characters.map(({ id }) => id)
+    const archive: SeriesArchive = {
+      ...withDemo(9),
+      characters: ARCHIVE.characters.map((entity) => ({
+        ...entity,
+        revealedAtChapter: 20,
+        revealedAtEpisode: 10,
+      })),
+      dossierOf: () => ({
+        affiliation: [
+          {
+            chapter: 20,
+            episode: 10,
+            factions: [TROUPE.id],
+            value: { en: 'A line.', it: 'Una riga.' },
+          },
+        ],
+        log: { en: 'A log.', it: 'Un diario.' },
+        role: { en: 'Fighter', it: 'Combattente' },
+      }),
     }
-  })
+    const bands = factionBands(TROUPE.id, visitorTo(archive, TROUPE.id))
 
-  it('carries every drawing with no bookmark', () => {
-    const bands = factionBands(TROUPE.id, visitorTo(withDemo(45)))
-    const shown = [...(bands?.current ?? []), ...(bands?.former ?? [])]
-
-    expect(bands?.current).toHaveLength(9)
-    expect(bands?.former).toHaveLength(4)
-    for (const { id, visual } of shown) {
-      expect(visual, id).toStrictEqual({
-        strokes: ARCHIVE.drawings[id],
-        tint: 'green',
-      })
+    expect(bands?.current.map(({ id }) => id)).toStrictEqual(everyone)
+    for (const { id, visual } of bands?.current ?? []) {
+      expect(visual.strokes, id).toBe(ARCHIVE.drawings[id])
     }
   })
 })

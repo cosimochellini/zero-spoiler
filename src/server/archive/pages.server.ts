@@ -202,8 +202,8 @@ export function characterRecord(
 
 /**
  * The groups a character stands in now: the seats they hold and the factions
- * they belong to, each row only if it names something. When the factions row
- * is one group alone, a seat of it leaves the group's name to that row, right
+ * they belong to, each only if there is one to name. When the factions
+ * are one group alone, a seat of it leaves the group's name to that link, right
  * beside it, rather than print the same name twice under two links. With more
  * factions, or none open, the seat says whose it is, as always.
  */
@@ -213,9 +213,8 @@ function groupFactsOf(
 ): Pick<CharacterFacts, 'factions' | 'seats'> {
   const factions = factionLinks(entity, r)
   const alone = factions.length === 1 ? factions[0]?.id : undefined
-  const seats = seatsHeldBy(entity, r).map(
-    (seat): SeatLink =>
-      seat.id === alone ? { id: seat.id, title: seat.title } : seat,
+  const seats = seatsHeldBy(entity, r).map((seat): SeatLink =>
+    seat.id === alone ? { id: seat.id, title: seat.title } : seat,
   )
 
   return {
