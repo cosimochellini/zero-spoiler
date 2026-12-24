@@ -205,7 +205,10 @@ const PINS: RelationshipPin[] = [
     unit: 'episode',
     at: 55,
     order: 344,
-    words: { en: 'as they flee the cave', it: 'durante la fuga dalla grotta' },
+    words: {
+      en: 'during the escape from the cave',
+      it: 'durante la fuga dalla grotta',
+    },
   },
   {
     owner: 'hodor',
@@ -384,7 +387,7 @@ const PINS: RelationshipPin[] = [
     unit: 'episode',
     at: 55,
     order: 344,
-    words: { en: 'out of the cave on a sled', it: 'su una slitta' },
+    words: { en: 'away from the cave on a sled', it: 'su una slitta' },
   },
   {
     owner: 'meera-reed',
@@ -1176,6 +1179,18 @@ const REFRESHED: Refreshed[] = [
     },
     stale: { en: [], it: [] },
     type: { en: 'Late companion', it: 'Defunto compagno' },
+  },
+  {
+    owner: 'hodor',
+    person: 'three-eyed-crow',
+    unit: 'episode',
+    at: 55,
+    fresh: {
+      en: 'killed in the cave by the Night King',
+      it: 'ucciso nella grotta dal Re della Notte',
+    },
+    stale: { en: [], it: [] },
+    type: { en: 'Late greenseer', it: 'Defunto veggente verde' },
   },
 ]
 

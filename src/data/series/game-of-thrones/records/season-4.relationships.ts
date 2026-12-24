@@ -531,7 +531,7 @@ const beyond6 = {
     character: 'bran-stark',
     type: { en: 'Pupil', it: 'Allievo' },
     summary: {
-      en: 'The boy he is training. The Night King’s mark on Bran lets the dead into the cave, and the old man says Bran must become the Three-Eyed Raven before they flee. In a last vision he tells Bran to listen to Meera.',
+      en: 'The boy he is training. The Night King’s mark on Bran lets the dead into the cave, and the old man says Bran must become the Three-Eyed Raven before the party flees. In a last vision he tells Bran to listen to Meera.',
       it: 'Il ragazzo che sta istruendo. Il segno del Re della Notte su Bran lascia entrare i morti nella grotta, e il vecchio dice che prima della fuga Bran deve diventare il Corvo con tre occhi. In un’ultima visione gli dice di ascoltare Meera.',
     },
   },

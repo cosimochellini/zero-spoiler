@@ -32751,7 +32751,7 @@ const beyond6 = {
     type: { en: 'Uncle', it: 'Zio' },
     summary: {
       en: 'His uncle, lost beyond the Wall soon after Jon joined the Watch. As the dead close on Bran and Meera, Benjen rides in with a burning chain and carries them off. A White Walker once stabbed Benjen and left him to turn, but the children of the forest stopped it. The Three-Eyed Raven sent him, Benjen says, and Bran must now be the raven.',
-      it: 'Suo zio, scomparso oltre la Barriera poco dopo che Jon si era unito ai Guardiani della notte. Mentre i morti raggiungono Bran e Meera, Benjen arriva a cavallo con una catena in fiamme e li porta via. Un Estraneo lo aveva trafitto e lasciato a trasformarsi, ma i figli della foresta hanno fermato la trasformazione. A mandarlo è stato il Corvo con tre occhi, dice Benjen, e ora il corvo deve essere Bran.',
+      it: 'Suo zio, scomparso oltre la Barriera poco dopo che Jon si era unito ai Guardiani della notte. Mentre i morti raggiungono Bran e Meera, Benjen arriva a cavallo con una catena in fiamme e li porta via. Un Estraneo aveva trafitto Benjen e lo aveva lasciato a trasformarsi, ma i figli della foresta hanno fermato la trasformazione. A mandarlo è stato il Corvo con tre occhi, dice Benjen, e ora il corvo deve essere Bran.',
     },
   },
   brMeera56: {
@@ -32960,13 +32960,13 @@ const beyond6 = {
     character: 'summer-direwolf',
     type: { en: 'Bran’s direwolf', it: 'Meta-lupo di Bran' },
     summary: {
-      en: 'Bran’s direwolf, killed by the dead as they flee the cave.',
+      en: 'Bran’s direwolf, killed by the dead during the escape from the cave.',
       it: 'Il meta-lupo di Bran, ucciso dai morti durante la fuga dalla grotta.',
     },
   },
   hoCrow55: {
     character: 'three-eyed-crow',
-    type: { en: 'Greenseer', it: 'Veggente verde' },
+    type: { en: 'Late greenseer', it: 'Defunto veggente verde' },
     summary: {
       en: 'The old man in the roots, killed in the cave by the Night King.',
       it: 'Il vecchio tra le radici, ucciso nella grotta dal Re della Notte.',

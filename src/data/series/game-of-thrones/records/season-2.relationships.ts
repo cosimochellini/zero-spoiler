@@ -9539,8 +9539,8 @@ const beyond6 = {
     character: 'bran-stark',
     type: { en: 'Boy she protects', it: 'Ragazzo che protegge' },
     summary: {
-      en: 'The boy she protects. When the dead break into the cave Meera kills a White Walker with a dragonglass spear, begs Bran to slip into Hodor, and pulls Bran out of the cave on a sled.',
-      it: 'Il ragazzo che protegge. Quando i morti entrano nella grotta Meera uccide un Estraneo con una lancia di vetro di drago, supplica Bran di entrare in Hodor e trascina Bran fuori dalla grotta su una slitta.',
+      en: 'The boy she protects. When the dead break into the cave Meera kills a White Walker with a dragonglass spear, begs Bran to slip into Hodor, and drags Bran away from the cave on a sled.',
+      it: 'Il ragazzo che protegge. Quando i morti entrano nella grotta Meera uccide un Estraneo con una lancia di vetro di drago, supplica Bran di entrare in Hodor e trascina via Bran dalla grotta su una slitta.',
     },
   },
   meHodor55: {
