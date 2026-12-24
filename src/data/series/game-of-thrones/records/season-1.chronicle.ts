@@ -14013,7 +14013,7 @@ export const season1Chronicles = {
     ),
     onScreen(
       [55, 344],
-      { it: 'A tenere la porta', en: 'Holding the door' },
+      { it: 'Tenere la porta', en: 'Holding the door' },
       {
         it: 'Quando i morti attaccano la grotta, [[meera-reed|Meera]] cerca invano di convincere Hodor, spaventato, a portare via [[bran-stark|Bran]]. Bran, immerso in una visione, sente Meera ed entra contemporaneamente in Hodor, nella grotta, e nel giovane Wylis, nel passato. Guidato da Bran, Hodor trascina Bran lungo un tunnel su una slitta e apre a fatica la porta in fondo. Meera grida a Hodor di tenere la porta, e Hodor la tiene chiusa contro i non morti che lo dilaniano, finché muore, e intanto Meera fugge con Bran. Nella visione Wylis cade in preda a un attacco e ripete le parole di Meera finché non si confondono in “Hodor”.',
         en: 'When the dead attack the cave, [[meera-reed|Meera]] pleads with the frightened Hodor to carry [[bran-stark|Bran]] out, to no avail. Bran, deep in a vision, hears Meera and slips at once into Hodor in the cave and into the young Wylis of the past. Under Bran’s control Hodor hauls Bran down a tunnel on a sled and forces open the door at its end. Meera shouts at Hodor to hold the door, and Hodor holds it shut while the wights claw at him, until he dies there and Meera gets away with Bran. In the vision Wylis falls in a fit, repeating “hold the door” until the words slur into “Hodor”.',
