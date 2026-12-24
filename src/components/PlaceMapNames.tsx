@@ -28,7 +28,7 @@ function percent(value: number, of: number): string {
   return `${String((value / of) * PERCENT)}%`
 }
 
-interface InWorldProps {
+export interface InWorldProps {
   /** The world's box, which the layers span. */
   box: Box
   names: MapNames
@@ -88,7 +88,7 @@ export function UnderDots({
   )
 }
 
-interface OverDotsProps extends InWorldProps {
+export interface OverDotsProps extends InWorldProps {
   /** The stretch framed: a narrow map sets its own name along its edge. */
   crop: MapRect
 }
