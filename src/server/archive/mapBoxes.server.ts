@@ -118,7 +118,7 @@ function endOf(apart: number, off: number, reach: number): number {
 }
 
 /** What a comparison of two boxes keeps between them. */
-interface ClashOptions {
+export interface ClashOptions {
   frame: Frame
   gap: number
 }
@@ -128,7 +128,7 @@ interface ClashOptions {
  * drawn at from the frame's up: a box beside its dot can meet another as the
  * map grows, not only as it shrinks.
  */
-export function clash(a: Mark, b: Mark, { frame, gap }: ClashOptions): boolean {
+function clash(a: Mark, b: Mark, { frame, gap }: ClashOptions): boolean {
   const across = a.at.x - b.at.x
   const acrossOff = a.x - b.x
   const acrossReach = (a.width + b.width) * HALF + gap

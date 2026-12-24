@@ -112,7 +112,7 @@ export interface RouteStopView {
 }
 
 /** A name written only where the map is wide (`PlaceMapNames`). */
-interface WideName {
+export interface WideName {
   wide?: true
 }
 
