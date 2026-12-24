@@ -246,8 +246,8 @@ const PINS: RelationshipPin[] = [
     at: 51,
     order: 344,
     words: {
-      en: 'who took him and Shaggydog to the Umbers',
-      it: 'che ha portato lui e Cagnaccio dagli Umber',
+      en: 'who set out with him and Shaggydog',
+      it: 'che è partita con lui e Cagnaccio',
     },
   },
   {
@@ -1628,6 +1628,17 @@ interface Stale {
 }
 
 const STALE: Stale[] = [
+  {
+    owner: 'rickon-stark',
+    person: 'osha',
+    unit: 'episode',
+    field: 'summary',
+    from: 51,
+    stale: {
+      en: 'who took him and Shaggydog to the Umbers',
+      it: 'che ha portato lui e Cagnaccio dagli Umber',
+    },
+  },
   {
     owner: 'brienne-of-tarth',
     person: 'theon-greyjoy',

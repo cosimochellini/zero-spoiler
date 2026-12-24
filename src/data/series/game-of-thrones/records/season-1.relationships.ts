@@ -32926,7 +32926,7 @@ const north6 = {
     type: { en: 'Defeated claimant', it: 'Pretendente sconfitto' },
     summary: {
       en: 'The claimant whose army Ramsay rode out and destroyed. Roose fears what a Lannister army could do if it marched north.',
-      it: 'Il pretendente al trono di cui Ramsay è uscito a distruggere l’esercito. Roose teme che cosa potrebbe fare un esercito Lannister se marciasse a nord.',
+      it: 'Il pretendente al trono il cui esercito Ramsay ha attaccato e distrutto. Roose teme che cosa potrebbe fare un esercito Lannister se marciasse a nord.',
     },
   },
   roRamsay52: {
@@ -33031,8 +33031,8 @@ const north6 = {
     character: 'osha',
     type: { en: 'Guardian', it: 'Custode' },
     summary: {
-      en: 'The wildling who took him and Shaggydog to the Umbers at Last Hearth.',
-      it: 'La bruta che ha portato lui e Cagnaccio dagli Umber, a Ultimo Focolare.',
+      en: 'The wildling who set out with him and Shaggydog for the Umbers at Last Hearth.',
+      it: 'La bruta che è partita con lui e Cagnaccio per Ultimo Focolare, verso gli Umber.',
     },
   },
   riBran51: {

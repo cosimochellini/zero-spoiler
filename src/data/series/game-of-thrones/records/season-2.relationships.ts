@@ -6864,7 +6864,7 @@ const wall4 = {
     type: { en: 'Flatterer', it: 'Adulatore' },
     summary: {
       en: 'A brother of the Watch, whose fawning Stannis sees through: he knew Janos in King’s Landing as a taker of bribes.',
-      it: 'Un confratello dei Guardiani della notte, le cui lusinghe non ingannano Stannis: ad Approdo del Re il re lo conosceva come uno che accettava tangenti.',
+      it: 'Un confratello dei Guardiani della notte, le cui lusinghe non ingannano Stannis: ad Approdo del Re Stannis lo conosceva come uno che accettava tangenti.',
     },
   },
   staSam222: {
@@ -10446,7 +10446,7 @@ const north6 = {
     type: { en: 'Flatterer', it: 'Adulatore' },
     summary: {
       en: 'A brother of the Watch, whose fawning Stannis sees through: he knew Janos in King’s Landing as a taker of bribes.',
-      it: 'Un confratello dei Guardiani della notte, le cui lusinghe non ingannano Stannis: ad Approdo del Re il re lo conosceva come uno che accettava tangenti.',
+      it: 'Un confratello dei Guardiani della notte, le cui lusinghe non ingannano Stannis: ad Approdo del Re Stannis lo conosceva come uno che accettava tangenti.',
     },
   },
   stSam272: {
