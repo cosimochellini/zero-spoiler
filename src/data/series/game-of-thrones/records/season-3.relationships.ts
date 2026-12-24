@@ -5454,6 +5454,30 @@ const wall6 = {
       it: 'Il Re oltre la Barriera, catturato quando i cavalieri di Stannis hanno spezzato il popolo libero, e bruciato in una gabbia a Castello Nero.',
     },
   },
+  toJon272: {
+    character: 'jon-snow',
+    type: { en: 'Crow', it: 'Corvo' },
+    summary: {
+      en: 'The crow who came to parley for the Watch. Tormund greeted him almost as a friend, took him to Mance and defended Jon’s right to speak. Jon is now Lord Commander.',
+      it: 'Il corvo venuto a trattare per i Guardiani della notte. Tormund lo ha accolto quasi come un amico, lo ha portato da Mance e ha difeso il diritto di Jon a parlare. Ora Jon è Lord Comandante.',
+    },
+  },
+  maJon272: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The crow once sent to treat with him. Mance showed Jon the Horn of Winter and offered it for passage south of the Wall, and during the parley Stannis’s knights attacked. Jon is now Lord Commander.',
+      it: 'Il corvo un tempo mandato a trattare con lui. Mance ha mostrato a Jon il Corno dell’Inverno e glielo ha offerto in cambio del passaggio a sud della Barriera, e durante il colloquio i cavalieri di Stannis hanno attaccato. Ora Jon è Lord Comandante.',
+    },
+  },
+  maVal272: {
+    character: 'val',
+    type: { en: 'Wife’s sister', it: 'Sorella della moglie' },
+    summary: {
+      en: 'His wife’s sister, held at Castle Black. Jon would not let her bring the baby to Mance.',
+      it: 'La sorella di sua moglie, tenuta a Castello Nero. Jon non le ha permesso di portare il bambino da Mance.',
+    },
+  },
 } satisfies Record<string, Relationship>
 
 export const season3Relationships = {
@@ -7108,6 +7132,19 @@ export const season3Relationships = {
         wall4.maJon217,
       ],
     },
+    // Stage 6, the Wall (#1964): the stage opens (272) with Jon now Lord Commander.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall6.maJon272,
+        wall6.maVal272,
+        wall5.maMelisandre231,
+        wall5.maGilly241,
+        wall4.maDalla219,
+      ],
+    },
     // Stage 6, the Wall (#1964): the books' Melisandre I (303), which tells
     // that he lives, and Jon XIII (341). See `wall6`.
     {
@@ -7370,7 +7407,7 @@ export const season3Relationships = {
       chapter: 272,
       source: 'chapter',
       value: [
-        wall4.toJon217,
+        wall6.toJon272,
         wall6.toMance272,
         wall6.toStannis272,
         wall4.toYgritte199,
@@ -7382,7 +7419,7 @@ export const season3Relationships = {
       chapter: 282,
       source: 'chapter',
       value: [
-        wall4.toJon217,
+        wall6.toJon272,
         wall6.toMance282,
         wall6.toStannis272,
         wall4.toYgritte199,
@@ -7394,7 +7431,7 @@ export const season3Relationships = {
       chapter: 303,
       source: 'chapter',
       value: [
-        wall4.toJon217,
+        wall6.toJon272,
         wall6.toMance272,
         wall6.toStannis272,
         wall4.toYgritte199,

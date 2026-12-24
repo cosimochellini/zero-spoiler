@@ -22,6 +22,14 @@ import {
 // one that moves with the pin.
 const PINS: RelationshipPin[] = [
   {
+    owner: 'mance-rayder',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 272,
+    order: 51,
+    words: { en: 'Jon is now Lord Commander', it: 'Ora Jon è Lord Comandante' },
+  },
+  {
     owner: 'jon-snow',
     person: 'davos-seaworth',
     unit: 'episode',
@@ -983,7 +991,10 @@ const PINS: RelationshipPin[] = [
     unit: 'chapter',
     at: 275,
     order: 51,
-    words: { en: 'hunts south of the Wall', it: 'caccia a sud della Barriera' },
+    words: {
+      en: 'hunted south of the Wall',
+      it: 'cacciava a sud della Barriera',
+    },
   },
   {
     owner: 'ghost-direwolf',
@@ -2174,6 +2185,72 @@ interface Refreshed {
 }
 
 const REFRESHED: Refreshed[] = [
+  {
+    owner: 'tormund',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 272,
+    fresh: { en: 'Jon is now Lord Commander', it: 'Ora Jon è Lord Comandante' },
+    stale: { en: ['who comes to parley'], it: ['che viene a trattare'] },
+  },
+  {
+    owner: 'janos-slynt',
+    person: 'alliser-thorne',
+    unit: 'chapter',
+    at: 272,
+    fresh: {
+      en: 'with whom Janos came to Castle Black',
+      it: 'con cui Janos è arrivato a Castello Nero',
+    },
+    stale: {
+      en: ['Janos comes to Castle Black'],
+      it: ['Janos arriva a Castello Nero'],
+    },
+  },
+  {
+    owner: 'janos-slynt',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 272,
+    fresh: { en: 'Jon won the vote', it: 'Jon ha vinto la votazione' },
+    stale: { en: ['Janos shouts against him'], it: ['Janos protesta'] },
+  },
+  {
+    owner: 'ghost-direwolf',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 275,
+    fresh: {
+      en: 'saw through Ghost’s eyes',
+      it: 'vedeva con gli occhi di Spettro',
+    },
+    stale: {
+      en: ['sees through Ghost’s eyes'],
+      it: ['vede con gli occhi di Spettro'],
+    },
+  },
+  {
+    owner: 'mance-rayder',
+    person: 'jon-snow',
+    unit: 'chapter',
+    at: 272,
+    fresh: { en: 'Lord Commander · ', it: 'Lord Comandante · ' },
+    stale: {
+      en: ['Envoy of the Watch · The crow sent to treat'],
+      it: ['Inviato dei Guardiani della notte · Il corvo mandato'],
+    },
+  },
+  {
+    owner: 'mance-rayder',
+    person: 'val',
+    unit: 'chapter',
+    at: 272,
+    fresh: {
+      en: 'Jon would not let her bring the baby to Mance',
+      it: 'Jon non le ha permesso di portare il bambino da Mance',
+    },
+    stale: { en: ['Jon will not let her'], it: ['Jon non le permette'] },
+  },
   {
     owner: 'selyse-baratheon',
     person: 'patrek-of-kings-mountain',

@@ -33484,8 +33484,8 @@ const wall6 = {
     character: 'jon-snow',
     type: { en: 'Master', it: 'Padrone' },
     summary: {
-      en: 'His master, who in his dreams sees through Ghost’s eyes as the wolf hunts south of the Wall.',
-      it: 'Il suo padrone, che nei sogni vede con gli occhi di Spettro mentre il lupo caccia a sud della Barriera.',
+      en: 'His master, who in his dreams saw through Ghost’s eyes as the wolf hunted south of the Wall.',
+      it: 'Il suo padrone, che nei sogni vedeva con gli occhi di Spettro mentre il lupo cacciava a sud della Barriera.',
     },
   },
   ghJon341: {
@@ -33747,6 +33747,22 @@ const wall6 = {
     summary: {
       en: 'Stannis’s former Hand, who came back to Castle Black on the king’s orders. Jon would not ask the wildlings to fight for Stannis.',
       it: 'L’ex Primo Cavaliere di Stannis, tornato a Castello Nero per ordine del re. Jon non ha voluto chiedere ai bruti di combattere per Stannis.',
+    },
+  },
+  jaAlliser272: {
+    character: 'alliser-thorne',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His new friend, with whom Janos came to Castle Black and put Jon on trial.',
+      it: 'Il nuovo amico con cui Janos è arrivato a Castello Nero e ha messo Jon sotto accusa.',
+    },
+  },
+  jaJon272: {
+    character: 'jon-snow',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The bastard put forward at the choosing. Janos shouted against him, but Jon won the vote and is now Lord Commander.',
+      it: 'Il bastardo proposto alla scelta. Janos ha protestato, ma Jon ha vinto la votazione e ora è Lord Comandante.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -46978,11 +46994,11 @@ export const season1Relationships = {
       chapter: 272,
       source: 'chapter',
       value: [
-        wall4.jaJon223,
+        wall6.jaJon272,
         wall4.jaStannis222,
         wall6.jaOthell272,
         wall4.jaBowen223,
-        wall4.jaAlliser213,
+        wall6.jaAlliser272,
       ],
     },
     // Stage 6, the Wall (#1964): the books' Jon II (279), where Jon beheads
