@@ -1674,6 +1674,18 @@ export const season2: ThronesSaga = {
             en: 'Daughter of Lady Tanda Stokeworth',
           },
         },
+        // Stage 4 (#2388): Cersei has arranged her match with Bronn, in
+        // Tyrion IX of A Storm of Swords (chapter 210; A Wiki of Ice and
+        // Fire, Chapter 66 and Lollys Stokeworth). Episode 37 only orders it.
+        {
+          episode: 37,
+          chapter: 210,
+          source: 'chapter',
+          value: {
+            it: 'Promessa sposa di ser Bronn',
+            en: 'Betrothed to Ser Bronn',
+          },
+        },
         // Stage 5 (#1843): she is Ser Bronn's wife and has borne a son,
         // Jaime II of A Feast for Crows (site chapter 242); she becomes Lady
         // of Stokeworth when her mother dies, Cersei VIII (site chapter
@@ -3951,10 +3963,11 @@ export const season2: ThronesSaga = {
       },
       status: [
         { episode: 18, chapter: 142, source: 'chapter', value: 'alive' },
-        // Stage 4 (#1752): Cotter Pyke's rangers take him near the Long
-        // Barrow, and Janos Slynt brings him out, a captive, to say Jon
-        // killed Qhorin, in Jon IX (chapter 213; A Wiki of Ice and Fire,
-        // Lord of Bones). Episode 39 only orders it.
+        // Stage 4 (#1752): Janos Slynt brings him out, a captive, to say Jon
+        // killed Qhorin, in Jon IX (chapter 213), the first chapter that has
+        // him held. That Cotter Pyke took him near Long Barrow is told later,
+        // in Jon X (chapter 217; A Wiki of Ice and Fire, Lord of Bones).
+        // Episode 39 only orders it.
         { episode: 39, chapter: 213, source: 'chapter', value: 'captured' },
         // Burned at Castle Black under a glamour as Mance Rayder, which
         // Melisandre I of A Dance with Dragons (chapter 303) tells, filed
