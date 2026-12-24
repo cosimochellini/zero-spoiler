@@ -2241,10 +2241,12 @@ export const season2: ThronesSaga = {
         // "The Red Woman" (episode 51); at Castle Black Sansa sends her to
         // Riverrun to ask Brynden Tully for his men, in "The Door" (episode
         // 55) (Game of Thrones Wiki, Brienne of Tarth and both episode
-        // pages). No chapter tells either, so chapter 344 orders them.
+        // pages). Theon I (323), which "The Red Woman" lists for the flight,
+        // orders the first, and Jon VII (307), which "The Door" lists for the
+        // council of war, orders the second, like her stories there (#1974).
         {
           episode: 51,
-          chapter: 344,
+          chapter: 323,
           source: 'episode',
           value: {
             it: 'Spada giurata di Sansa Stark',
@@ -2253,7 +2255,7 @@ export const season2: ThronesSaga = {
         },
         {
           episode: 55,
-          chapter: 344,
+          chapter: 307,
           source: 'episode',
           value: {
             it: 'Spada giurata di Sansa Stark, mandata a Delta delle Acque',

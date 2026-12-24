@@ -310,6 +310,7 @@ export const season6: ThronesSaga = {
     // Myranda's body or burn it (Game of Thrones Wiki, Wolkan and "The Red
     // Woman"). The log holds no more: "Home" (52) is past his gate.
     'wolkan': {
+      chronicle: season6Chronicles.wolkan, // #1974
       relationships: season6Relationships.wolkan, // #1965
       // His service ends with the Boltons, beaten at Winterfell in "Battle of
       // the Bastards" (59) (#1985). He has no scene after "Home" (52) in the
@@ -369,6 +370,7 @@ export const season6: ThronesSaga = {
     // Thrones Wiki, Harald Karstark and "Battle of the Bastards", Deaths).
     // Chapter 344 orders it.
     'harald-karstark': {
+      chronicle: season6Chronicles['harald-karstark'], // #1974
       relationships: season6Relationships['harald-karstark'], // #1965
       role: [
         {
@@ -412,6 +414,7 @@ export const season6: ThronesSaga = {
     // Davos, then pledges her sixty-two fighting men (Game of Thrones Wiki,
     // Lyanna Mormont and "The Broken Man").
     'lyanna-mormont': {
+      chronicle: season6Chronicles['lyanna-mormont'], // #1974
       relationships: season6Relationships['lyanna-mormont'], // #1965
       role: { it: 'Lady dell’Isola dell’Orso', en: 'Lady of Bear Island' },
       log: {
@@ -437,6 +440,7 @@ export const season6: ThronesSaga = {
     // tells Davos how brave she was (A Wiki of Ice and Fire, Chapters 19 and
     // 29 and Wylla Manderly).
     'wylla-manderly': {
+      chronicle: season6Chronicles['wylla-manderly'], // #1974
       relationships: season6Relationships['wylla-manderly'], // #1965
       role: {
         it: 'Nipote di lord Wyman Manderly',
@@ -468,6 +472,7 @@ export const season6: ThronesSaga = {
     // it, so it is left to the North's chronicle (owner check: A Wiki of
     // Ice and Fire's Barbrey page, not cached, cites it to Chapter 32).
     'barbrey-dustin': {
+      chronicle: season6Chronicles['barbrey-dustin'], // #1974
       relationships: season6Relationships['barbrey-dustin'], // #1965
       role: {
         it: 'Lady di Città delle Tombe, vedova di lord Dustin',
@@ -498,6 +503,7 @@ export const season6: ThronesSaga = {
     // 3, 12, 32 and 62 and Arnolf Karstark). The log holds what 284 tells;
     // the rest are role steps, each ordered as its record is.
     'arnolf-karstark': {
+      chronicle: season6Chronicles['arnolf-karstark'], // #1974
       relationships: season6Relationships['arnolf-karstark'], // #1965
       role: [
         {

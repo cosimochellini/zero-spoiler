@@ -26,12 +26,6 @@
   "game-of-thrones": {
     "chronicle": {
       "lady-crane": "#1944",
-      "wolkan": "#1944",
-      "arnolf-karstark": "#1944",
-      "harald-karstark": "#1944",
-      "barbrey-dustin": "#1944",
-      "lyanna-mormont": "#1944",
-      "wylla-manderly": "#1944",
       "night-king": "#1944",
       "moro": "#1944",
       "quentyn-martell": "#1944",
@@ -53,11 +47,7 @@
     "leadsNamed": {
       "season-6:waif": "#1944",
       "season-6:lady-crane": "#1944",
-      "season-6:barbrey-dustin": "#1944",
-      "season-6:bran-stark": "#1944",
-      "season-6:asha-greyjoy": "#1944",
       "season-6:euron-greyjoy": "#1944",
-      "season-6:daenerys-targaryen": "#1944",
       "season-6:moro": "#1944",
       "season-6:quentyn-martell": "#1944",
       "season-6:doran-martell": "#1944"
