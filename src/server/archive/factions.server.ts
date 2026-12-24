@@ -7,6 +7,7 @@ import type {
   FactionPage,
 } from '~/lib/view/factions'
 import type { RecordLink } from '~/lib/view/facts'
+import type { SeatLink } from '~/lib/view/power'
 import type { CharacterView, WaypointView } from '~/lib/view/records'
 
 import type { HeadKeys } from './head.server'
@@ -129,9 +130,14 @@ export function factionBands(id: string, r: Reader): FactionBands | undefined {
 
 /**
  * The factions a character belongs to now, for their own page: only one the
- * reader has opened, in a series that opens the pages.
+ * reader has opened, in a series that opens the pages. `seats` is what they
+ * hold (`seatsHeldBy`), read once for every faction asked.
  */
-export function factionLinks(entity: Entity, r: Reader): RecordLink[] {
+export function factionLinks(
+  entity: Entity,
+  seats: SeatLink[],
+  r: Reader,
+): RecordLink[] {
   if (!r.archive.series.features.factionPages) {
     return []
   }
@@ -140,7 +146,7 @@ export function factionLinks(entity: Entity, r: Reader): RecordLink[] {
     (
       record.kind === 'faction'
       && r.sees(record)
-      && belongs(entity, record.id, r)
+      && belongs({ entity, group: record.id, seats }, r)
     ) ?
       { id: record.id, name: record.name[r.locale] }
     : [],
@@ -198,7 +204,7 @@ function standingOf(
     return gates.some((gate) => opensWith(gate, entity, r)) ? 'covered' : null
   }
   if (gates.some((gate) => r.sees(gate))) {
-    return belongs(entity, group, r) ? 'current' : 'former'
+    return belongs({ entity, group }, r) ? 'current' : 'former'
   }
 
   return null
@@ -217,12 +223,19 @@ function seatGatesOf(group: string, r: Reader): Map<string, Gated[]> {
   return gates
 }
 
+/** A character and a group, with the seats they hold if already read. */
+interface Belonging {
+  entity: Entity
+  group: string
+  seats?: SeatLink[]
+}
+
 /** Whether a character the reader has met is in the group now, and alive. */
-function belongs(entity: Entity, group: string, r: Reader): boolean {
+function belongs({ entity, group, seats }: Belonging, r: Reader): boolean {
   return (
     r.archive.latestOf(r, entity, 'status') !== 'deceased'
     && (r.archive.factionsOf(r, entity)?.includes(group) === true
-      || seatsHeldBy(entity, r).some(({ id }) => id === group))
+      || (seats ?? seatsHeldBy(entity, r)).some(({ id }) => id === group))
   )
 }
 

@@ -32,10 +32,12 @@ export const FACTION_ENDPOINTS = {
     keys: factionIds,
     page: ({ id }, r) => factionBands(id, r) ?? null,
   }),
+  // Every handle, as the other lifts are asked: a reader's copy numbers its
+  // own records, so a faction's handle in the whole archive is another's there.
   liftFaction: archivePage({
     input: 'handled',
     reads: 'cookie',
-    keys: (archive) => factionIds(archive).map((id) => handleOf(id, archive)),
+    keys: (archive) => archive.entities.map(({ id }) => handleOf(id, archive)),
     page: ({ handle }, r) => peekFaction(handle, r) ?? null,
   }),
 }

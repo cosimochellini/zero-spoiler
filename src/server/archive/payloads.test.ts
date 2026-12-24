@@ -94,6 +94,7 @@ function byDesignOf({
     liftShip: lifted,
     liftAbility: lifted,
     liftArc: lifted,
+    liftFaction: lifted,
   }
 }
 

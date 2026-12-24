@@ -60,6 +60,7 @@ type Pins = [from: number, standing: Standing][]
 
 /** Where each character stands in the troupe, from its gate (10) on. */
 const PINS: Record<string, Pins> = {
+  bystander: [[10, 'absent']],
   joiner: [
     [10, 'absent'],
     [20, 'current'],
@@ -151,6 +152,21 @@ function pinned(unit: Source, point: number, wanted: Standing): string[] {
     .map(([id]) => id)
 }
 
+/** This archive with the troupe a faction one medium alone tells. */
+function troupeToldIn(
+  source: Source,
+  archive: SeriesArchive = ARCHIVE,
+): SeriesArchive {
+  const troupe: Entity = { ...TROUPE, source }
+  return {
+    ...archive,
+    entities: archive.entities.map((entity) =>
+      entity.id === troupe.id ? troupe : entity,
+    ),
+    getEntity: (id) => (id === troupe.id ? troupe : archive.getEntity(id)),
+  }
+}
+
 describe('the members of a faction', () => {
   it('pins every character of the fixture', () => {
     expect(ARCHIVE.characters.map(({ id }) => id)).toStrictEqual(
@@ -210,22 +226,15 @@ describe('the members of a faction', () => {
   it.each(UNITS)(
     'cover, on the page of a faction told in one medium, whom its own reader sees covered (%s)',
     (source) => {
-      const troupe: Entity = { ...TROUPE, source }
-      const archive: SeriesArchive = {
-        ...ARCHIVE,
-        entities: ARCHIVE.entities.map((entity) =>
-          entity.id === troupe.id ? troupe : entity,
-        ),
-        getEntity: (id) => (id === troupe.id ? troupe : ARCHIVE.getEntity(id)),
-      }
-      const page = { id: troupe.id, locale: 'en' } as const
+      const archive = troupeToldIn(source)
+      const page = { id: TROUPE.id, locale: 'en' } as const
       const { bookmark } = readerAt(source, 10)
 
       for (const r of [
         pageReader(archive, bookmark, page),
         pageReader(archive, null, page),
       ]) {
-        const { covered, current } = factionMembers(troupe, r)
+        const { covered, current } = factionMembers({ ...TROUPE, source }, r)
 
         expect(liftedIds(covered, r)).toStrictEqual(
           pinned(source, 10, 'covered'),
@@ -446,33 +455,73 @@ describe('a faction’s page', () => {
 
   // Past the demo that call would answer nothing (#2385).
   it('carries every drawing with no bookmark past the demo', () => {
-    const everyone = ARCHIVE.characters.map(({ id }) => id)
-    const archive: SeriesArchive = {
-      ...withDemo(9),
-      characters: ARCHIVE.characters.map((entity) => ({
-        ...entity,
-        revealedAtChapter: 20,
-        revealedAtEpisode: 10,
-      })),
-      dossierOf: () => ({
-        affiliation: [
-          {
-            chapter: 20,
-            episode: 10,
-            factions: [TROUPE.id],
-            value: { en: 'A line.', it: 'Una riga.' },
-          },
-        ],
-        log: { en: 'A log.', it: 'Un diario.' },
-        role: { en: 'Fighter', it: 'Combattente' },
-      }),
-    }
+    const archive = crowded(withDemo(9))
     const bands = factionBands(TROUPE.id, visitorTo(archive, TROUPE.id))
 
-    expect(bands?.current.map(({ id }) => id)).toStrictEqual(everyone)
+    expect(bands?.current.map(({ id }) => id)).toStrictEqual(
+      charactersIn('episode'),
+    )
     expect(leftOf(bands?.current).left).toStrictEqual([])
   })
+
+  it('is drawn, for a faction the manga alone tells, at its own chapter with no bookmark', () => {
+    // The demo ends past the faction's chapter, and the troupe has a body.
+    const archive = crowded(troupeToldIn('chapter', withDemo(45)))
+    const asked = (name: string, bookmark: Bookmark): unknown =>
+      payloadsFor(archive)
+        .find((payload) => payload.name === name)
+        ?.run(bookmark, 'en', TROUPE.id)
+
+    expect(asked('loadFaction', null)).toMatchObject({
+      detail: { slot: { open: true }, unit: 'chapter' },
+    })
+    // Neither `demo` nor `ranks`, and no drawing left behind.
+    expect(asked('loadFactionBands', null)).toStrictEqual({
+      covered: [],
+      current: charactersIn('chapter').map((id): unknown =>
+        expect.objectContaining({
+          id,
+          visual: { strokes: ARCHIVE.drawings[id], tint: 'green' },
+        }),
+      ),
+      former: [],
+    })
+
+    const viewer: Bookmark = { mode: 'episode', episode: 60 }
+    expect(asked('loadFaction', viewer)).toBeNull()
+    expect(asked('loadFactionBands', viewer)).toBeNull()
+  })
 })
+
+/** Every character this medium's reader has. */
+const charactersIn = (source: Source): string[] =>
+  ARCHIVE.characters
+    .filter((entity) => (entity.source ?? source) === source)
+    .map(({ id }) => id)
+
+/** An archive whose characters are all met at 10, all in the troupe. */
+function crowded(archive: SeriesArchive): SeriesArchive {
+  return {
+    ...archive,
+    characters: archive.characters.map((entity) => ({
+      ...entity,
+      revealedAtChapter: 20,
+      revealedAtEpisode: 10,
+    })),
+    dossierOf: () => ({
+      affiliation: [
+        {
+          chapter: 20,
+          episode: 10,
+          factions: [TROUPE.id],
+          value: { en: 'A line.', it: 'Una riga.' },
+        },
+      ],
+      log: { en: 'A log.', it: 'Un diario.' },
+      role: { en: 'Fighter', it: 'Combattente' },
+    }),
+  }
+}
 
 /** The fixture with one seat in all: its holder, told at 10, is met at 33. */
 function heirsSeat(): SeriesArchive {
@@ -650,12 +699,19 @@ describe('every payload of the fixture', () => {
     expect(new Set(payloads.map(({ name }) => name))).toStrictEqual(SWEPT)
   })
 
-  it('lifts each faction by its handle', () => {
+  // Each copy numbers its own records, and 'bystander' is in one alone.
+  it.each([
+    { copy: 'no bookmark', bookmark: null },
+    { copy: 'an episode', bookmark: { mode: 'episode', episode: 9 } },
+    { copy: 'a chapter', bookmark: { mode: 'chapter', chapter: 19 } },
+  ] as const)('lifts every faction in the copy of $copy', ({ bookmark }) => {
     const lift = payloads.find(({ name }) => name === 'liftFaction')
-    const lifted = lift?.keys?.().map((key) => lift.run(null, 'en', key))
+    const lifted = lift?.keys?.().map((key) => lift.run(bookmark, 'en', key))
 
-    expect(lifted).toHaveLength(2)
-    expect(lifted).not.toContain(null)
+    expect(lifted?.filter((record) => record !== null)).toMatchObject([
+      { id: TROUPE.id },
+      { id: FAMILY.id },
+    ])
   })
 
   it.each(payloads)('$name names nothing not reached', (payload) => {

@@ -211,9 +211,10 @@ function groupFactsOf(
   entity: Entity,
   r: Reader,
 ): Pick<CharacterFacts, 'factions' | 'seats'> {
-  const factions = factionLinks(entity, r)
+  const held = seatsHeldBy(entity, r)
+  const factions = factionLinks(entity, held, r)
   const alone = factions.length === 1 ? factions[0]?.id : undefined
-  const seats = seatsHeldBy(entity, r).map((seat): SeatLink =>
+  const seats = held.map((seat): SeatLink =>
     seat.id === alone ? { id: seat.id, title: seat.title } : seat,
   )
 
