@@ -187,14 +187,18 @@ describe('the arc pages a series declares (#1997)', () => {
 describe('the factions’ index a series opens (#2005)', () => {
   const path = '/hunter-x-hunter/en/factions'
 
-  it('carries the bookmark once the series opens it, and not before', () => {
-    const opened: Series = {
-      ...HUNTER_X_HUNTER_SERIES,
-      features: { ...HUNTER_X_HUNTER_SERIES.features, factionPages: true },
-    }
+  const opened: Series = {
+    ...HUNTER_X_HUNTER_SERIES,
+    features: { ...HUNTER_X_HUNTER_SERIES.features, factionPages: true },
+  }
 
+  it('carries the bookmark once the series opens it, and not before', () => {
     expect(linkedSeries(path, () => opened)).toBe(opened)
     expect(linkedSeries(path, () => HUNTER_X_HUNTER_SERIES)).toBeNull()
+  })
+
+  it('carries none under it: no faction has a page yet', () => {
+    expect(linkedSeries(`${path}/phantom-troupe`, () => opened)).toBeNull()
   })
 })
 

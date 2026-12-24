@@ -335,8 +335,8 @@ function isSeriesPage(page: string): page is SeriesPage {
 }
 
 /**
- * Only an archive index, a record, a region's page, the filler guide or the
- * ranks page carries a bookmark.
+ * Only an archive index, a record, a region's page, the filler guide, the
+ * ranks page or the factions' index carries a bookmark.
  */
 function isContentPage(page: string | undefined, rest: string[]): boolean {
   if (page === undefined) {
@@ -345,7 +345,8 @@ function isContentPage(page: string | undefined, rest: string[]): boolean {
   if (!isSeriesPage(page)) {
     return false
   }
-  if (page === 'filler' || page === 'ranks') {
+  // No faction has a page of its own yet (#2005).
+  if (page === 'filler' || page === 'ranks' || page === 'factions') {
     return rest.length === 0
   }
   return isRegionPage(page, rest) || (rest.length <= 1 && rest[0] !== '')

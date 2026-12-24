@@ -135,6 +135,8 @@ const MEMBERS: Member[] = [
   { id: 'recruit', at: 35, steps: taggedAt(35) },
   // A member when met in the anime; in the manga, four chapters later.
   { id: 'split', at: 36, steps: [{ at: 36, chapter: 76, tagged: true }] },
+  // The other way round: in the anime, a member five episodes after.
+  { id: 'twist', at: 36, steps: [{ at: 41, chapter: 72, tagged: true }] },
   // Met at 37 in both media, a member in the manga alone.
   { id: 'exile', at: 37, steps: [{ at: 37, tagged: true, source: 'chapter' }] },
 ]

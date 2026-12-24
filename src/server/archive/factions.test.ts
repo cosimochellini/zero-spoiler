@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
-import type { Entity } from '~/data/types'
+import type { Entity, SeriesArchive } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { Source } from '~/lib/progress/spoiler'
@@ -103,6 +103,10 @@ const PINS: Record<string, Pins> = {
     [10, 'covered'],
     [36, 'current'],
   ],
+  twist: [
+    [10, 'absent'],
+    [41, 'current'],
+  ],
   exile: [[10, 'absent']],
 }
 
@@ -115,6 +119,10 @@ const MANGA_PINS: Record<string, Pins> = {
   split: [
     [10, 'absent'],
     [38, 'current'],
+  ],
+  twist: [
+    [10, 'covered'],
+    [36, 'current'],
   ],
   exile: [
     [10, 'covered'],
@@ -190,6 +198,36 @@ describe('the members of a faction', () => {
       'recruit',
     ])
   })
+
+  it.each(UNITS)(
+    'cover, on the page of a faction told in one medium, whom its own reader sees covered (%s)',
+    (source) => {
+      const troupe: Entity = { ...TROUPE, source }
+      const archive: SeriesArchive = {
+        ...ARCHIVE,
+        entities: ARCHIVE.entities.map((entity) =>
+          entity.id === troupe.id ? troupe : entity,
+        ),
+        getEntity: (id) => (id === troupe.id ? troupe : ARCHIVE.getEntity(id)),
+      }
+      const page = { id: troupe.id, locale: 'en' } as const
+      const { bookmark } = readerAt(source, 10)
+
+      for (const r of [
+        pageReader(archive, bookmark, page),
+        pageReader(archive, null, page),
+      ]) {
+        const { covered, current } = factionMembers(troupe, r)
+
+        expect(liftedIds(covered, r)).toStrictEqual(
+          pinned(source, 10, 'covered'),
+        )
+        expect(current.map(({ id }) => id)).toStrictEqual(
+          pinned(source, 10, 'current'),
+        )
+      }
+    },
+  )
 
   it('are none for a faction nobody is tagged with', () => {
     expect(factionMembers(FAMILY, readerAt('episode', 60))).toStrictEqual({

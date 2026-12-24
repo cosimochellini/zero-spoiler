@@ -1,5 +1,5 @@
 import type { Entity } from '~/data/types'
-import { type Gated, thresholdIn } from '~/lib/progress/spoiler'
+import { type Gated, type Source, thresholdIn } from '~/lib/progress/spoiler'
 import type { FactionIndexView } from '~/lib/view/factions'
 import type { CharacterView, CoveredRecord } from '~/lib/view/records'
 
@@ -39,7 +39,8 @@ export interface FactionMembers {
  * seats have named by the bookmark.
  *
  * - Current: the latest affiliation entry reached tags the faction, or they
- *   hold a seat of it, by the ranks page's own rule (`seatsHeldBy`).
+ *   hold a seat of it, by their own page's rule (`seatsHeldBy`: a body that
+ *   has ended seats no one).
  * - Former: neither any more, or dead. `presumed-dead` moves nobody, and a
  *   later status that is not `deceased` moves them back.
  * - Covered: a character not reached yet, only where the membership opens
@@ -112,14 +113,17 @@ function belongs(entity: Entity, group: string, r: Reader): boolean {
   )
 }
 
+const SOURCES: Source[] = ['episode', 'chapter']
+
 /**
  * Whether a membership is already told when the character's record opens, in
- * the reader's unit. With no bookmark, in both: the visitor may go on in
- * either.
+ * the source the reader follows: their bookmark's, or, on the page of a
+ * faction one source alone tells, that one (`pageReader`). A visitor with
+ * neither may go on in either, so in both.
  */
 function opensWith(gate: Gated, entity: Entity, r: Reader): boolean {
-  const units =
-    r.bookmark === null ? (['episode', 'chapter'] as const) : [r.unit]
+  const own = SOURCES.find((source) => r.has({ ...gate, source }))
+  const units = own === undefined ? SOURCES : [own]
 
   return (
     r.has(gate)

@@ -57,12 +57,12 @@ gates.
   one thing the `User-Agent` decides (below). `pageReader`
   (`src/server/archive/reader.server.ts`) draws a record page at the record's
   own first appearance (an arc's page too), and a list (characters, places, a
-  region's page, fruits, abilities, ranks, the filler guide, the arcs' index) at
-  the end of the demo. An arc page's bands and stories stand at the later of the
-  two (`bandOf`, #2043): the demo's end once the demo has reached the arc, else
-  the arc's own first appearance. Each is drawn with `revealAt`
-  (`src/data/reveal.ts`): what a reader at the point's episode and one at its
-  chapter would both see. The reader keeps the null bookmark and the
+  region's page, fruits, abilities, ranks, the filler guide, the arcs' and the
+  factions' indexes) at the end of the demo. An arc page's bands and stories
+  stand at the later of the two (`bandOf`, #2043): the demo's end once the demo
+  has reached the arc, else the arc's own first appearance. Each is drawn with
+  `revealAt` (`src/data/reveal.ts`): what a reader at the point's episode and
+  one at its chapter would both see. The reader keeps the null bookmark and the
   null-bookmark archive copy, so its handles are the ones “Show anyway”
   resolves. A record of one source only is in no such copy, so its page is drawn
   as a reader of its source sees it at its own threshold in that source (#1431),
@@ -857,17 +857,18 @@ group's label and that no tag and no body opens before it. No series files one
 yet. Filing and opening are separate: a series lists `faction` in its `kinds`
 with its first record, and `features.factionPages` opens
 `/{series}/{locale}/factions`, its link in the bar and its sitemap entry. The
-index sends the open factions and one fog block; its tiles are no links until a
-faction has a page of its own. (`features.factions` is something else, the fruit
-album's faction view.) `factionMembers`
-(`src/server/archive/factions.server.ts`) is the one reader of a faction's
-members at a bookmark. Current: the latest affiliation entry reached tags the
-group, or the character holds a seat of it by the ranks page's rule
-(`seatsHeldBy`). Former: whoever was and no longer is, and the `deceased`;
-`presumed-dead` moves nobody, and a later status moves them back. Covered: a
-character not reached yet whose membership opens with their own record. One who
-joins, or is revealed, later is absent from every list and count until then,
-since a covered tile's threshold would tell who it is about.
+index sends the open factions and one fog block, up to the end of the demo with
+no bookmark; its tiles are no links until a faction has a page of its own.
+(`features.factions` is something else, the fruit album's faction view.)
+`factionMembers` (`src/server/archive/factions.server.ts`) is the one reader of
+a faction's members at a bookmark. Current: the latest affiliation entry reached
+tags the group, or the character holds a seat of it by their own page's rule
+(`seatsHeldBy`: a body that has ended seats no one). Former: whoever was and no
+longer is, and the `deceased`; `presumed-dead` moves nobody, and a later status
+other than `deceased` moves the dead back. Covered: a character not reached yet
+whose membership opens with their own record. One who joins, or is revealed,
+later is absent from every list and count until then, since a covered tile's
+threshold would tell who it is about.
 
 Content routes are `/<series>/<locale>/…`; `/<locale>` is the hub and hosts
 legal/privacy pages. Unknown series and locales return 404. A 404 without a
