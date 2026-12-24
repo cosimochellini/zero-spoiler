@@ -229,15 +229,19 @@ The group's sweep, from 51 / 272 to 60 / 344 in both locales:
   tell the climb in the past.
 - Review round 3 (#2372): the rest of the book cards in force from 285 to 344
   tell the climb and the fight in the past too (Coldhands' on Hodor, Summer's
-  and Bran's on each other, Meera's on Hodor). Living owners type the dead Hodor
-  as a former carrier or companion from 55. At the weirwood (60) Benjen is among
-  the dead who cannot pass the Wall, and no card has Meera ask or hear why.
+  and Bran's on each other, Meera's on Hodor). Bran's and Meera's cards type the
+  dead Hodor as a former carrier or companion from 55; the Night King's card
+  keeps Bran's carrier (owner). At the weirwood (60) Benjen is among the dead
+  who cannot pass the Wall, and no card has Meera ask or hear why.
 - Review round 4 (#2372): the weirwood cards name Bran and Meera as the ones
   Benjen leaves; Meera has no strength left when Benjen comes (56); Benjen's
   card on the crow is in the past from 56; and the stage-4 cards on the dead
   Jojen that this filing's snapshots keep in force at 52 and 53 (Bran's, Hodor's
-  and the crow's) are typed in the past. The `REFRESHED` table in the test has
-  43 rows, each checking type and text.
+  and the crow's) are typed in the past.
+- Review rounds 5 and 6 (#2372): the crow is typed as a late greenseer on
+  Hodor's page and a late teacher on Bran's from 55; Coldhands cannot go into
+  the cave with Bran; the escape cards name who flees and who carries Bran. The
+  `REFRESHED` table in the test has 43 rows, each checking type and text.
 - No card names a record still pending: Leaf is "a child of the forest", Howland
   Reed "Meera's father", Arthur Dayne and Gerold Hightower "two knights of the
   Kingsguard", and the Tower of Joy "a tower". Lyanna is named in prose only.
