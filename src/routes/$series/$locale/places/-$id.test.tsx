@@ -532,7 +532,7 @@ describe('a Game of Thrones place on the map', () => {
                 // Not on the map sent: nothing to write.
                 { id: 'the-wall', x: 60, y: 0 },
               ],
-              regions: [],
+              regions: [{ at: { x: 200, y: 200 }, id: 'the-north' }],
             },
             route: [...thronesMap.route, motte],
           },
@@ -549,6 +549,9 @@ describe('a Game of Thrones place on the map', () => {
       'Deepwood Motte',
       'Winter\nfell',
     ])
+    // The line to its dot is drawn first, so a region's name lies over it.
+    const region = screen.getByText('The North')
+    expect(region.previousElementSibling?.tagName).toBe('svg')
   })
 
   // A page from a server older than the names it sends (a deploy between).
