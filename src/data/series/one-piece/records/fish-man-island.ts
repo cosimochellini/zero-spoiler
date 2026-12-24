@@ -1452,7 +1452,7 @@ export const fishManIsland: OnePieceSaga = {
         en: 'Combatant of the Big Mom Pirates',
       },
       log: {
-        it: 'Arriva alla fabbrica di dolci con Tamago per ritirare i dolci che l’isola paga ogni mese a Big Mom in cambio del permesso di usare il suo nome. Quando il Ministro della Sinistra chiede pietà perché la fabbrica è stata danneggiata, risponde che non è affar loro e ringhia che, se Big Mom si arrabbia, li distruggerà tutti. La folla lo trova carino mentre lo dice. Quando Big Mom chiama con la lumaca telefonica, non risponde: non vuole farsi sgridare.',
+        it: 'Arriva alla fabbrica di dolci con Tamago per ritirare i dolci che l’isola paga ogni mese a Big Mom in cambio del permesso di usare il suo nome. Quando il Ministro della Sinistra chiede pietà perché la fabbrica è stata danneggiata, risponde che non è affar loro e ringhia che, se Big Mom si arrabbia, li distruggerà tutti. La folla lo trova carino mentre lo dice. Quando Big Mom chiama con il lumacofono, non risponde: non vuole farsi sgridare.',
         en: 'He comes to the candy factory with Tamago to collect the sweets the island pays Big Mom every month in exchange for the use of her name. When the Minister of the Left begs for mercy because the factory has been damaged, he answers that it is none of their concern and growls that if Big Mom gets angry she will destroy them all. The crowd finds him cute while he does it. When Big Mom calls on the transponder snail, he will not pick up, because he does not want to be yelled at.',
       },
       status: [

@@ -1743,21 +1743,22 @@ export const eastBlueChronicles = {
           en: 'Mr. Prince fools the boss',
         },
         body: {
-          it: 'Quando Sanji capisce di chi è la lumaca telefonica che ha in mano, finge di essere [[mr-3|Mr. Three]] e dice al misterioso Mr. Zero che Bibi e la sua scorta di pirati sono già morti. Due messaggeri del capo in persona, una lontra e un avvoltoio che lavorano insieme, piombano per consegnare a Mr. Three un Eternal Pose e attaccano subito Sanji; lui li uccide entrambi senza perdere il filo della telefonata. Per spiegare il rumore, dichiara che uno dei Cappelli di Paglia è sopravvissuto. Mr. Zero crede a ogni parola, e Sanji chiude la chiamata con in mano proprio l’Eternal Pose che servirà ad Alabasta.',
+          it: 'Quando Sanji capisce di chi è il lumacofono che ha in mano, finge di essere [[mr-3|Mr. Three]] e dice al misterioso Mr. Zero che Bibi e la sua scorta di pirati sono già morti. Due messaggeri del capo in persona, una lontra e un avvoltoio che lavorano insieme, piombano per consegnare a Mr. Three un Eternal Pose e attaccano subito Sanji; lui li uccide entrambi senza perdere il filo della telefonata. Per spiegare il rumore, dichiara che uno dei Cappelli di Paglia è sopravvissuto. Mr. Zero crede a ogni parola, e Sanji chiude la chiamata con in mano proprio l’Eternal Pose che servirà ad Alabasta.',
           en: 'Once Sanji realises whose responder snail he is holding, he pretends to be [[mr-3|Mr. 3]] and tells the mysterious Mr. 0 that Vivi and her pirate escort are already dead. Two of the boss’s own messengers, an otter and a vulture working as one, swoop in to deliver an Eternal Pose meant for Mr. 3 and attack Sanji outright; he kills them both without missing a beat of the call. To explain the noise, he claims one Straw Hat somehow survived. Mr. 0 believes every word of it, and Sanji hangs up holding the very pose Alabasta will need.',
         },
       },
     },
     {
       episode: 108,
+      chapter: 174,
       value: {
         title: {
-          it: 'Una telefonata alla volta',
-          en: 'One phone call at a time',
+          it: 'Una chiamata da Mr. Prince',
+          en: 'A call from Mr. Prince',
         },
         body: {
-          it: 'Gran parte della ciurma resta chiusa nella gabbia di [[crocodile|Crocodile]] mentre la sala VIP intorno a loro si allaga lentamente, e [[nefertari-vivi|Bibi]] ha appena visto la chiave sparire in gola a un Bananawani. Poi squilla la lumaca telefonica di Crocodile: un chiamante che si fa chiamare "Mr. Prince" vuole sapere dove tiene nascosto il suo forziere. Chi è ancora libero riconosce subito la voce. È Sanji, che tira l’unica leva rimastagli da qualche altra parte del casinò, comprando ai compagni intrappolati il tempo che non hanno altro modo di ottenere, una telefonata assurda e civettuola alla volta.',
-          en: 'Most of the crew sit locked in [[crocodile|Crocodile]]’s cage while the VIP room around them slowly floods, and [[nefertari-vivi|Vivi]] has just watched the key vanish down a Bananawani’s throat. Then Crocodile’s responder snail rings: a caller styling himself "Mr. Prince" wants to know where the Warlord keeps his hidden vault. Everyone still free recognises the voice at once. It is Sanji, working the only lever he has left from somewhere else in the casino, buying his trapped crewmates time they have no other way of getting, one absurd, flirtatious phone call at a time.',
+          it: 'Quasi tutta la ciurma è chiusa nella gabbia di [[crocodile|Crocodile]], in una stanza che entro un’ora si riempirà d’acqua. Sul lumacofono di Crocodile arriva la chiamata di qualcuno che si fa chiamare Mr. Prince, e la ciurma riconosce Sanji. Lui fa credere a Crocodile di essere stato catturato davanti al casinò, e Crocodile esce a controllare. Poi il ponte del casinò crolla. [[nefertari-vivi|Bibi]], che è riuscita a lasciare la stanza, si crede in trappola. Sanji le spiega che l’ha fatto crollare lui, per tenere fuori i nemici.',
+          en: 'Most of the crew are locked in [[crocodile|Crocodile]]’s cage, in a room that will fill with water within an hour. A call comes in on Crocodile’s transponder snail from someone calling himself Mr. Prince, and the crew recognise Sanji. He makes Crocodile believe that he has been caught in front of the casino, and Crocodile goes out to check. Then the casino’s bridge collapses. [[nefertari-vivi|Vivi]], who has managed to leave the room, thinks she is trapped. Sanji tells her that he brought it down, to keep their enemies out.',
         },
       },
     },
@@ -2734,7 +2735,7 @@ export const eastBlueChronicles = {
           en: 'Even a revolutionary is human',
         },
         body: {
-          it: 'Al quartier generale, Dragon chiama [[emporio-ivankov|Ivankov]] con la lumaca telefonica, il giornale ancora aperto sul tavolo: la notizia che ha un figlio è ormai di dominio pubblico. Non sembra scosso; dice solo che forse, per una volta, farà bene ai suoi uomini sapere che anche lui è umano. Poi passa agli affari: con [[edward-newgate|Barbabianca]] morto a Marineford il mondo intero traballa, e serve riunire tutti i suoi capi prima che qualcuno ne approfitti. Ivankov gli chiede se ha letto cosa ha combinato [[monkey-d-luffy|Rufy]] a Marineford; anche lui è rimasto sorpreso.',
+          it: 'Al quartier generale, Dragon chiama [[emporio-ivankov|Ivankov]] con il lumacofono, il giornale ancora aperto sul tavolo: la notizia che ha un figlio è ormai di dominio pubblico. Non sembra scosso; dice solo che forse, per una volta, farà bene ai suoi uomini sapere che anche lui è umano. Poi passa agli affari: con [[edward-newgate|Barbabianca]] morto a Marineford il mondo intero traballa, e serve riunire tutti i suoi capi prima che qualcuno ne approfitti. Ivankov gli chiede se ha letto cosa ha combinato [[monkey-d-luffy|Rufy]] a Marineford; anche lui è rimasto sorpreso.',
           en: 'At his headquarters, Dragon calls [[emporio-ivankov|Ivankov]] on the responder snail, the newspaper still open on the table: word that he has a son is public now. He doesn’t seem shaken; he only says that, for once, it might do his men good to see he is human too. Then he moves to business: with [[edward-newgate|Whitebeard]] dead at Marineford the whole world is reeling, and he needs all his leaders gathered before someone takes advantage. Ivankov asks if he read what [[monkey-d-luffy|Luffy]] pulled off at Marineford; he admits he was surprised himself.',
         },
       },
