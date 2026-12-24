@@ -1,4 +1,6 @@
 import type { BookSection, Entity } from '~/data/types'
+import type { CharacterFacts } from '~/lib/view/facts'
+import type { SeatLink } from '~/lib/view/power'
 import type {
   CharacterDetail,
   CharacterView,
@@ -13,6 +15,7 @@ import type { RelationshipView } from '~/lib/view/relationships'
 
 import { chronicleOf } from './chronicle.server'
 import { debutOf } from './debut.server'
+import { factionLinks } from './factions.server'
 import type { HeadKeys } from './head.server'
 import { seatsHeldBy } from './power.server'
 import {
@@ -187,15 +190,37 @@ export function characterRecord(
     slot: pageRecordOf,
     open: () => {
       const dossier = r.archive.dossierOf(entity)
-      const seats = seatsHeldBy(entity, r)
-
       return {
         log: dossier === undefined ? null : dossier.log[locale],
-        facts: { ...factsOf(entity, r), ...(seats.length > 0 && { seats }) },
+        facts: { ...factsOf(entity, r), ...groupFactsOf(entity, r) },
         chronicle: chronicleOf(entity, r),
         ...debutOf(entity, r),
       }
     },
+  }
+}
+
+/**
+ * The groups a character stands in now: the seats they hold and the factions
+ * they belong to, each row only if it names something. When the factions row
+ * is one group alone, a seat of it leaves the group's name to that row, right
+ * beside it, rather than print the same name twice under two links. With more
+ * factions, or none open, the seat says whose it is, as always.
+ */
+function groupFactsOf(
+  entity: Entity,
+  r: Reader,
+): Pick<CharacterFacts, 'factions' | 'seats'> {
+  const factions = factionLinks(entity, r)
+  const alone = factions.length === 1 ? factions[0]?.id : undefined
+  const seats = seatsHeldBy(entity, r).map(
+    (seat): SeatLink =>
+      seat.id === alone ? { id: seat.id, title: seat.title } : seat,
+  )
+
+  return {
+    ...(factions.length > 0 && { factions }),
+    ...(seats.length > 0 && { seats }),
   }
 }
 

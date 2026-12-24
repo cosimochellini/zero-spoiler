@@ -15,7 +15,7 @@ import {
   type Swept,
   wordsPage,
 } from './endpoint.server'
-import { factionIndex } from './factions.server'
+import { factionBands, factionIndex, factionPage } from './factions.server'
 import { fillerPage, peekFiller } from './filler.server'
 import { fruitPage } from './fruitPage.server'
 import {
@@ -54,6 +54,8 @@ const fruitIds = (archive: SeriesArchive): string[] =>
   withFeatures(archive).fruits.map(({ id }) => id)
 const abilityIds = (archive: SeriesArchive): string[] =>
   withFeatures(archive).abilities.map(({ id }) => id)
+const factionIds = (archive: SeriesArchive): string[] =>
+  archive.entities.flatMap(({ id, kind }) => (kind === 'faction' ? [id] : []))
 const handles = (archive: SeriesArchive): string[] =>
   archive.entities.map(({ id }) => handleOf(id, archive))
 /**
@@ -315,11 +317,31 @@ export const ENDPOINTS = {
     keys: (archive) => archive.arcs.map(({ id }) => id),
     page: ({ id }, r) => arcs.arcBands(id, r) ?? null,
   }),
-  // The factions' index (#2005).
+  // The factions' index and a faction's own page (#2005), drawn as the arcs'
+  // are, its bands apart at their own point.
   loadFactions: archivePage({
     input: 'located',
     reads: 'page',
     page: (_, r) => factionIndex(r),
+  }),
+  loadFaction: archivePage({
+    input: 'addressed',
+    reads: 'page',
+    keys: factionIds,
+    page: ({ id }, r) => factionPage(id, r) ?? null,
+  }),
+  loadFactionBands: archivePage({
+    input: 'addressed',
+    reads: 'band',
+    plain: true,
+    keys: factionIds,
+    page: ({ id }, r) => factionBands(id, r) ?? null,
+  }),
+  liftFaction: archivePage({
+    input: 'handled',
+    reads: 'cookie',
+    keys: (archive) => factionIds(archive).map((id) => handleOf(id, archive)),
+    page: ({ handle }, r) => peek.peekFaction(handle, r) ?? null,
   }),
 }
 

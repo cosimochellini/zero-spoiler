@@ -17,7 +17,8 @@ export const gameOfThronesIt: SeriesWords<'game-of-thrones'> = {
   'characters.sectionFogged': 'Stagione nella nebbia',
   'characters.searchPlaceholder': 'Waymar Royce',
   'kind.arc': 'Stagione',
-  // The factions' index (#2005), in the series' words.
+  // The factions' index and a faction's own page (#2005), in the series'
+  // words.
   'kind.faction': 'Casata',
   'factions.title': 'Casate',
   'factions.pageTitle': 'Casate | {series} | Zero Spoiler',
@@ -27,6 +28,21 @@ export const gameOfThronesIt: SeriesWords<'game-of-thrones'> = {
     '{count} casate. Ognuna si apre all’episodio o al capitolo che la nomina.',
   'factions.countOne':
     '1 casata. Si apre all’episodio o al capitolo che la nomina.',
+  'faction.foggedName': 'Una casata nella nebbia',
+  'faction.foggedTitle': 'Una casata nella nebbia | {series} | Zero Spoiler',
+  'faction.foggedDescription.episode':
+    'Una casata di {series} nominata per la prima volta nell’episodio {threshold}. Imposta il segnalibro per leggere la pagina.',
+  'faction.foggedDescription.season':
+    'Una casata di {series} nominata per la prima volta in {threshold}. Imposta il segnalibro per leggere la pagina.',
+  'faction.foggedDescription.chapter':
+    'Una casata di {series} nominata per la prima volta nel capitolo {threshold}. Imposta il segnalibro per leggere la pagina.',
+  'faction.foggedDescription.book':
+    'Una casata di {series} nominata per la prima volta nel libro {book}, capitolo {chapter}. Imposta il segnalibro per leggere la pagina.',
+  'faction.back': 'Tutte le casate',
+  'faction.pageTitle': '{name} | Casate | {series} | Zero Spoiler',
+  'faction.notFoundTitle': 'Casata non trovata',
+  'faction.notFoundBody':
+    'A questo indirizzo non c’è nessuna casata. Le trovi tutte nella pagina Casate.',
   // The arcs' index and an arc's own page (#1997), in the series' words.
   'arcs.title': 'Stagioni',
   'arcs.pageTitle': 'Stagioni | {series} | Zero Spoiler',

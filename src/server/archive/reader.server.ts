@@ -375,6 +375,20 @@ export function reachedByDemo(gated: Gated, series: BookmarkSeries): boolean {
 }
 
 /**
+ * Whether a record's own lists are drawn at the demo's end with no bookmark
+ * (`bandOf`): the demo has reached the record, and the reader stands there.
+ * It asks the reader itself, so one at the record's own point never claims it.
+ */
+export function atDemoEnd(gated: Gated, r: Reader): boolean {
+  const { series } = r.archive
+  return (
+    r.bookmark === null
+    && reachedByDemo(gated, series)
+    && r.sees(demoPoint(series))
+  )
+}
+
+/**
  * The record a record's own lists (an arc page's bands, #2043) are drawn at
  * for a reader with no bookmark: none, so the end of the demo, once the demo
  * has reached the record; else the record itself, at its first appearance.

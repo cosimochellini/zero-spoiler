@@ -1,4 +1,13 @@
-import type { CoveredRecord, Faction, RecordView } from '~/lib/view/records'
+import type {
+  CharacterView,
+  CoveredRecord,
+  DocumentHead,
+  Faction,
+  PageUnit,
+  RecordView,
+  Slot,
+  WaypointView,
+} from '~/lib/view/records'
 
 /**
  * The factions' index (#2005): the open factions in the reader's order, the
@@ -8,6 +17,30 @@ export interface FactionIndexView {
   covered: CoveredRecord[]
   filed: number
   open: RecordView[]
+}
+
+/** A faction's members at one bookmark, each list in the reader's order. */
+export interface FactionMembers {
+  covered: CoveredRecord[]
+  current: CharacterView[]
+  former: CharacterView[]
+}
+
+/** What stands under an open faction's stage: its members and its ranks. */
+export interface FactionBands extends FactionMembers {
+  /**
+   * Drawn with no bookmark at the end of the demo, past the point the header
+   * stands at, as an arc page's bands are (#2043).
+   */
+  demo?: true
+  /** The reader's ranks page lists the faction, with a seat not under fog. */
+  ranks?: true
+}
+
+/** What a faction's page is sent: its head, and the record or its handle. */
+export interface FactionPage {
+  detail: PageUnit & { slot: Slot<WaypointView> }
+  head: DocumentHead
 }
 
 /**

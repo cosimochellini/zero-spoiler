@@ -23,10 +23,10 @@ export interface VisitorBannerProps {
     Pick<RecordView, 'name' | 'revealedAtChapter' | 'revealedAtEpisode'>
   >
   /**
-   * An arc page whose bands open up to the end of the demo (#2043): the
-   * banner says how far, past the arc's own first appearance.
+   * An arc's or a faction's page whose bands open up to the end of the demo
+   * (#2043): the banner says how far, past the record's own first appearance.
    */
-  toDemo?: boolean
+  toDemo?: 'arc' | 'faction' | undefined
 }
 
 /**
@@ -48,7 +48,7 @@ export function VisitorBanner({
   toDemo,
 }: VisitorBannerProps): null | ReactElement {
   const t = useT()
-  const recordWords = useRecordWords(toDemo === true)
+  const recordWords = useRecordWords(toDemo)
   const { bookmark } = useBookmark()
 
   if (bookmark !== null || slot?.open === false) {
@@ -75,25 +75,25 @@ type RecordWords = (
 
 /**
  * The banner's sentence over a record page: the record at its first
- * appearance, and on an arc page whose bands open to the demo's end, how far
- * they open (#2043). Both units: an entry opens there only once both have
+ * appearance, and on a page whose bands open to the demo's end, how far they
+ * open (#2043). Both units: an entry opens there only once both have
  * reached it.
  */
-function useRecordWords(toDemo: boolean): RecordWords {
+function useRecordWords(toDemo: VisitorBannerProps['toDemo']): RecordWords {
   const t = useT()
   const threshold = useThreshold()
   const { demoLastChapter, demoLastEpisode } = useBookmarkSeries()
 
   return (record) => {
     const at = threshold('chart.opensAt', record)
-    return toDemo ?
-        t('visitor.arc', {
+    return toDemo === undefined ?
+        t('visitor.record', { at, name: record.name })
+      : t(`visitor.${toDemo}`, {
           at,
           chapter: demoLastChapter,
           episode: demoLastEpisode,
           name: record.name,
         })
-      : t('visitor.record', { at, name: record.name })
   }
 }
 

@@ -47,6 +47,7 @@ export function CharacterFacts({
 }: CharacterFactsProps): null | ReactElement {
   const { locale } = useLocale()
   const t = useT()
+  const own = useSeriesT()
   // The devil fruit and the bounty are One Piece's facts, in its words: on
   // another series' page there is no such row.
   const onePiece = useSeriesT('one-piece')
@@ -58,6 +59,10 @@ export function CharacterFacts({
     [t('character.status'), statusRow(facts.status, t)],
     [t('character.epithet'), facts.epithet],
     [t('character.affiliation'), facts.affiliation],
+    [
+      own(facts.factions?.length === 1 ? 'kind.faction' : 'factions.title'),
+      linkRow(facts.factions, FACTION_PAGE),
+    ],
     [t('character.origin'), facts.origin],
     ...(onePiece === undefined ? [] : onePieceRows(facts, locale, onePiece)),
     ...(hunter === undefined ? [] : hunterRows(facts, hunter)),
@@ -162,20 +167,22 @@ function statusRow(
 export type RecordPage =
   | '/$series/$locale/abilities/$id'
   | '/$series/$locale/characters/$id'
+  | '/$series/$locale/factions/$id'
   | '/$series/$locale/fruits/$id'
   | '/$series/$locale/places/$id'
 
+const FACTION_PAGE: RecordPage = '/$series/$locale/factions/$id'
 const FRUIT_PAGE: RecordPage = '/$series/$locale/fruits/$id'
 const ABILITY_PAGE: RecordPage = '/$series/$locale/abilities/$id'
 
 /**
- * The devil fruit row or the abilities row, or nothing when the reader has
- * not been told of one.
+ * The devil fruit row, the abilities row or the factions row, or nothing when
+ * the reader has not been told of one.
  *
  * Each is a link because the record has a page of its own, and the link is
- * always safe to print: the row is only built from a timeline entry the
- * reader has reached, and the record opens no later than the entry that
- * names it, which a data test holds.
+ * always safe to print: the row is only built from what the reader has
+ * reached, and the record opens no later than the entry that names it, which
+ * a data test holds.
  */
 function linkRow(links: RecordLink[] | undefined, to: RecordPage): ReactNode {
   return links === undefined ? undefined : (

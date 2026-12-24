@@ -63,7 +63,7 @@ describe('VisitorBanner', () => {
     renderWithProviders(
       <VisitorBanner
         slot={openSlot(record({ name: 'Enies Lobby', ...at(264) }))}
-        toDemo
+        toDemo="arc"
       />,
       { path: '/one-piece/en/arcs/enies-lobby-arc' },
     )

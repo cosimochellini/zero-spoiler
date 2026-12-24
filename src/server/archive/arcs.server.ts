@@ -23,9 +23,8 @@ import {
   recordOf,
 } from './project.server'
 import {
+  atDemoEnd,
   bookmarkPosition,
-  demoPoint,
-  reachedByDemo,
   type Reader,
 } from './reader.server'
 import { recordPage, type RecordPageOptions } from './recordPage.server'
@@ -197,21 +196,18 @@ export function arcRecord(
  * arc, so a visitor meets what first appears in it up to there, and the
  * bands say so (`demo`) for the banner; past the demo, at the arc's own first
  * appearance, as the header (owner, 2026-12-13, #2043). Either way the reader
- * sees the arc. `demo` asks the reader itself whether it stands at the demo's
- * end, so a reader drawn at the arc's own point never claims it.
+ * sees the arc.
  */
 export function arcBands(id: string, r: Reader): ArcBands | undefined {
   const paged = arcTableOf(r.archive).byId.get(id)
   if (paged === undefined || !r.sees(paged.arc)) {
     return undefined
   }
-  const { series } = r.archive
-  const demo =
-    r.bookmark === null
-    && reachedByDemo(paged.arc, series)
-    && r.sees(demoPoint(series))
 
-  return { ...bandsOf(paged, r), ...(demo && { demo }) }
+  return {
+    ...bandsOf(paged, r),
+    ...(atDemoEnd(paged.arc, r) && { demo: true as const }),
+  }
 }
 
 /**

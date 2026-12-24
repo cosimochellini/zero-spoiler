@@ -68,7 +68,7 @@ function ArcPage(): ReactElement {
 
         <VisitorBanner
           slot={detail.slot}
-          toDemo={bands?.demo === true}
+          toDemo={bands?.demo === true ? 'arc' : undefined}
         />
 
         <div>

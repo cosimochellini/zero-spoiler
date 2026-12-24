@@ -58,7 +58,8 @@ export interface Series extends BookmarkSeries {
     arcPages: 'show' | boolean
     bounty: boolean
     /**
-     * Whether it opens the `/factions` index of its groups (#2005). Apart
+     * Whether it opens the pages of its groups (#2005): the `/factions`
+     * index and `/factions/{id}`, and a character's links to them. Apart
      * from filing them: a series lists `faction` in its `kinds` with its
      * first faction record, and opens the pages when all are ready.
      */
@@ -300,7 +301,7 @@ const PAGES: Record<SeriesPage, (series: Series) => boolean> = {
   characters: (series) => series.kinds.includes('character'),
   places: (series) =>
     series.kinds.includes('place') || series.kinds.includes('ship'),
-  // The factions' index, once the series opens it (#2005).
+  // A faction's page and their index, once the series opens them (#2005).
   factions: (series) => series.features.factionPages,
   fruits: (series) => series.features.fruits,
   filler: (series) => series.features.filler,
@@ -335,8 +336,8 @@ function isSeriesPage(page: string): page is SeriesPage {
 }
 
 /**
- * Only an archive index, a record, a region's page, the filler guide, the
- * ranks page or the factions' index carries a bookmark.
+ * Only an archive index, a record, a region's page, the filler guide or
+ * the ranks page carries a bookmark.
  */
 function isContentPage(page: string | undefined, rest: string[]): boolean {
   if (page === undefined) {
@@ -345,8 +346,7 @@ function isContentPage(page: string | undefined, rest: string[]): boolean {
   if (!isSeriesPage(page)) {
     return false
   }
-  // No faction has a page of its own yet (#2005).
-  if (page === 'filler' || page === 'ranks' || page === 'factions') {
+  if (page === 'filler' || page === 'ranks') {
     return rest.length === 0
   }
   return isRegionPage(page, rest) || (rest.length <= 1 && rest[0] !== '')

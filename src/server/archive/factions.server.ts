@@ -1,21 +1,49 @@
 import type { Entity } from '~/data/types'
 import { type Gated, type Source, thresholdIn } from '~/lib/progress/spoiler'
-import type { FactionIndexView } from '~/lib/view/factions'
-import type { CharacterView, CoveredRecord } from '~/lib/view/records'
+import type { RecordLink } from '~/lib/view/facts'
+import type {
+  FactionBands,
+  FactionIndexView,
+  FactionMembers,
+  FactionPage,
+} from '~/lib/view/factions'
+import type { WaypointView } from '~/lib/view/records'
 
-import { seatsHeldBy } from './power.server'
-import { characterOf, inlineFirst, recordOf } from './project.server'
-import { coveredOf, type Reader } from './reader.server'
+import type { HeadKeys } from './head.server'
+import { powerPage, seatsHeldBy } from './power.server'
+import {
+  characterOf,
+  inlineFirst,
+  inlineOnPage,
+  recordOf,
+  waypointOf,
+} from './project.server'
+import { atDemoEnd, coveredOf, type Reader } from './reader.server'
+import { recordPage, type RecordPageOptions } from './recordPage.server'
 
 /**
- * What the factions' index and a faction's members may say at one bookmark
- * (#2005). A faction is a record whose id is one of the series' groups: the
+ * What the factions' index, a faction's own page and a character's links to
+ * their factions may say at one bookmark (#2005). A faction is a record whose id is one of the series' groups: the
  * id its members' affiliation entries tag, and its body of power's if it has
  * one (`~/data/factions.test` holds the three together).
  */
 
 /** How many open tiles ship their drawings: a phone's first screen and more. */
 const INLINE_FACTIONS = 6
+
+/**
+ * How many tiles of each band of a faction's page ship their drawings, as an
+ * arc page's: the first rows of the members, a few of the former ones.
+ */
+const INLINE_MEMBERS = 8
+const INLINE_FORMER = 3
+
+/** What a faction's page calls itself, open and under fog. */
+const FACTION_HEAD: HeadKeys = {
+  foggedDescription: 'faction.foggedDescription',
+  foggedTitle: 'faction.foggedTitle',
+  pageTitle: 'faction.pageTitle',
+}
 
 /** The factions' index: the open ones in the reader's order, and the fog. */
 export function factionIndex(r: Reader): FactionIndexView {
@@ -27,11 +55,94 @@ export function factionIndex(r: Reader): FactionIndexView {
   return { covered, filed: total, open: inlineFirst(open, INLINE_FACTIONS) }
 }
 
-/** A faction's members at one bookmark, each list in the reader's order. */
-export interface FactionMembers {
-  covered: CoveredRecord[]
-  current: CharacterView[]
-  former: CharacterView[]
+/** The faction an id files, or `undefined` for a record of another kind. */
+function factionOf(id: string, r: Reader): Entity | undefined {
+  const entity = r.archive.getEntity(id)
+  return entity?.kind === 'faction' ? entity : undefined
+}
+
+/**
+ * A faction's page, or `undefined` for an id that is no faction: the route
+ * turns that into its 404. The head keeps the site's card, as an arc's does:
+ * factions have no social pictures yet. Its bands come apart
+ * (`factionBands`), as an arc page's do.
+ */
+export function factionPage(id: string, r: Reader): FactionPage | undefined {
+  const page = factionRecord(id, r)
+  if (page === undefined) {
+    return undefined
+  }
+  const { head, detail } = recordPage(page, r)
+
+  return { head: { description: head.description, title: head.title }, detail }
+}
+
+/**
+ * A faction's page as its loader describes it, which its lift draws too
+ * (`./peek.server`), or `undefined` for an id that is no faction.
+ */
+export function factionRecord(
+  id: string,
+  r: Reader,
+): RecordPageOptions<'faction', WaypointView, object> | undefined {
+  const entity = factionOf(id, r)
+  return entity === undefined ? undefined : (
+      {
+        kind: 'faction',
+        entity,
+        head: FACTION_HEAD,
+        slot: waypointOf,
+        open: () => ({}),
+      }
+    )
+}
+
+/**
+ * An open faction's bands, or `undefined` for an id that is no faction or one
+ * the reader has not reached: a covered page has none, and "Show anyway"
+ * lifts the header alone. With no bookmark they stand where an arc page's do
+ * (`arcBands`): at the demo's end once the demo has reached the faction, else
+ * at the faction's own first appearance.
+ *
+ * The ranks page is linked when it lists the faction (`powerPage`). With no
+ * bookmark that page stands at the demo's end, so a faction past the demo
+ * links nothing: its section would not be there.
+ */
+export function factionBands(id: string, r: Reader): FactionBands | undefined {
+  const faction = factionOf(id, r)
+  if (faction === undefined || !r.sees(faction)) {
+    return undefined
+  }
+  const { covered, current, former } = factionMembers(faction, r)
+  const demo = atDemoEnd(faction, r)
+  const ranks =
+    (demo || r.bookmark !== null)
+    && powerPage(r).bodies.some((body) => body.id === id)
+
+  return {
+    covered,
+    current: inlineOnPage(current, INLINE_MEMBERS, r),
+    former: inlineOnPage(former, INLINE_FORMER, r),
+    ...(demo && { demo }),
+    ...(ranks && { ranks }),
+  }
+}
+
+/**
+ * The factions a character belongs to now, for their own page: only one the
+ * reader has opened, in a series that opens the pages.
+ */
+export function factionLinks(entity: Entity, r: Reader): RecordLink[] {
+  if (!r.archive.series.features.factionPages) {
+    return []
+  }
+
+  return groupsNow(entity, r).flatMap((id) => {
+    const faction = factionOf(id, r)
+    return faction !== undefined && r.sees(faction) ?
+        [{ id, name: faction.name[r.locale] }]
+      : []
+  })
 }
 
 /**
@@ -85,7 +196,7 @@ function standingOf(
     return gates.some((gate) => opensWith(gate, entity, r)) ? 'covered' : null
   }
   if (gates.some((gate) => r.sees(gate))) {
-    return belongs(entity, group, r) ? 'current' : 'former'
+    return groupsNow(entity, r).includes(group) ? 'current' : 'former'
   }
 
   return null
@@ -104,13 +215,19 @@ function seatGatesOf(group: string, r: Reader): Map<string, Gated[]> {
   return gates
 }
 
-/** Whether a character the reader has met is in the group now, and alive. */
-function belongs(entity: Entity, group: string, r: Reader): boolean {
-  return (
-    r.archive.latestOf(r, entity, 'status') !== 'deceased'
-    && (r.archive.factionsOf(r, entity)?.includes(group) === true
-      || seatsHeldBy(entity, r).some(({ id }) => id === group))
-  )
+/**
+ * The groups a character the reader has met is in now, by tag and by seat,
+ * each once: none for the dead.
+ */
+function groupsNow(entity: Entity, r: Reader): string[] {
+  return r.archive.latestOf(r, entity, 'status') === 'deceased' ?
+      []
+    : [
+        ...new Set([
+          ...(r.archive.factionsOf(r, entity) ?? []),
+          ...seatsHeldBy(entity, r).map(({ id }) => id),
+        ]),
+      ]
 }
 
 const SOURCES: Source[] = ['episode', 'chapter']

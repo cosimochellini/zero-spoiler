@@ -24,6 +24,7 @@ import { pageUnit, type Reader } from './reader.server'
 export interface Extras {
   ability: Debuted
   arc: object
+  faction: object
   character: Debuted & Pick<CharacterDetail, 'chronicle' | 'facts' | 'log'>
   fruit: Debuted
     & Pick<FruitDetail, 'drawings' | 'history' | 'log' | 'saga' | 'sagaRail'>
@@ -40,6 +41,7 @@ export interface Extras {
 export const COVERED: { [K in keyof Extras]: () => Extras[K] } = {
   ability: () => ({}),
   arc: () => ({}),
+  faction: () => ({}),
   character: () => ({
     log: null,
     facts: { mode: 'facts' },

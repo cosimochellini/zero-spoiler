@@ -104,7 +104,8 @@ function listedRegionsOf(archive: SeriesArchive): string[] {
 
 /** Only the pages the series declares get addresses. */
 function suffixes(archive: ReaderArchive, regions: string[]): Suffix[] {
-  const { abilities, characters, fruits, places, ships, series } = archive
+  const { abilities, characters, entities, fruits, places, ships, series } =
+    archive
   const { slug } = series
   return [
     { path: '' },
@@ -118,8 +119,8 @@ function suffixes(archive: ReaderArchive, regions: string[]): Suffix[] {
         ...regions.map((region) => ({ path: `/places/regions/${region}` })),
       ]
     : []),
-    // The pages with no record page under them; no faction has one yet (#2005).
-    ...(['filler', 'ranks', 'factions'] as const).flatMap((page) =>
+    // The pages with no record page under them.
+    ...(['filler', 'ranks'] as const).flatMap((page) =>
       hasPage(series, page) ? { path: `/${page}` } : [],
     ),
     ...(hasPage(series, 'abilities') ?
@@ -133,6 +134,15 @@ function suffixes(archive: ReaderArchive, regions: string[]): Suffix[] {
         ...arcTableOf(archive).arcs.map(({ arc }) => ({
           path: `/arcs/${arc.id}`,
         })),
+      ]
+    : []),
+    // The factions (#2005), with no picture yet either.
+    ...(hasPage(series, 'factions') ?
+      [
+        { path: '/factions' },
+        ...entities
+          .filter(({ kind }) => kind === 'faction')
+          .map(({ id }) => ({ path: `/factions/${id}` })),
       ]
     : []),
   ]
