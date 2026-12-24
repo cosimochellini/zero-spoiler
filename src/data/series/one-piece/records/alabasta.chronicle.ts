@@ -805,7 +805,7 @@ export const alabastaChronicles = {
       value: {
         title: { it: 'La chiave e l’allagamento', en: 'The key and the flood' },
         body: {
-          it: 'Con quasi tutta la ciurma chiusa in una gabbia nel suo casinò, Crocodile mostra a [[nefertari-vivi|Bibi]] la chiave e la mette davanti a una scelta: fermare la guerra o salvare i suoi amici. Poi la chiave cade attraverso una botola in una fossa di Bananawani, i suoi coccodrilli giganti, e uno di loro la ingoia. Crocodile annuncia che entro un’ora l’acqua riempirà la stanza. Mentre sta per andarsene, riceve una chiamata sulla lumaca telefonica: dall’altra parte c’è qualcuno che si fa chiamare Mr. Prince.',
+          it: 'Con quasi tutta la ciurma chiusa in una gabbia nel suo casinò, Crocodile mostra a [[nefertari-vivi|Bibi]] la chiave e la mette davanti a una scelta: fermare la guerra o salvare i suoi amici. Poi la chiave cade attraverso una botola in una fossa di Bananawani, i suoi coccodrilli giganti, e uno di loro la ingoia. Crocodile annuncia che entro un’ora l’acqua riempirà la stanza. Mentre sta per andarsene, riceve una chiamata sul lumacofono: dall’altra parte c’è qualcuno che si fa chiamare Mr. Prince.',
           en: 'With most of the crew locked in a cage in his casino, Crocodile shows [[nefertari-vivi|Vivi]] the key and puts a choice to her: stop the war or save her friends. Then the key falls through a trapdoor into a pit of Bananawani, his giant crocodiles, and one of them swallows it. Crocodile says that water will fill the room within an hour. As he is about to leave, he gets a call on his transponder snail from someone calling himself Mr. Prince.',
         },
       },
