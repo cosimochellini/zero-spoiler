@@ -49,6 +49,8 @@ export const TITLES = {
     'phinks': 'Phinks Magcub',
     'bonolenov': 'Bonolenov Ndongo',
     'chrollo': 'Chrollo Lucilfer',
+    'zoldyck-family': 'Zoldyck Family',
+    'nostrade-family': 'Nostrade Family',
     // Kakin phase 5 (#1138): filed under the name said in chapters 401–420.
     'balsamilco': 'Balsamilco Might',
     'hinrigh': 'Hinrigh Biganduffno',
@@ -329,6 +331,12 @@ export const EPISODE_KEPT = {
   // Pouf names him in episode 86 (chapter 202), before he hatches; the wiki
   // dates his first sight, episode 88 (#1021).
   'menthuthuyoupi': 86,
+  // Kurapika names the Troupe to the captain in episode 1 (chapter 2); the
+  // wiki dates its members' first sight, episode 41 (#2020).
+  'phantom-troupe': 1,
+  // The tour to Kukuroo Mountain names the family in episode 22 (chapter
+  // 39); the wiki dates their silhouettes, episode 24 (#2020).
+  'zoldyck-family': 22,
   // Game of Thrones (#1668). A place page's first episode is the citation on
   // its opening name (`firstEpisodeOf`), which often dates a later sight;
   // each of these opens at its first scene or naming, as its record's

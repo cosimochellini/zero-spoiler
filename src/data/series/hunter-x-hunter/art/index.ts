@@ -49,6 +49,7 @@ import {
 } from './chimera-ant-squads'
 import { ELECTION_DRAWINGS, electionRedrawn } from './election'
 import { ELECTION_ABILITY_DRAWINGS } from './election-abilities'
+import { FACTION_DRAWINGS } from './factions'
 import { FINAL_PHASE_DRAWINGS, finalPhaseRedrawn } from './final-phase'
 import { GREED_ISLAND_DRAWINGS, greedIslandRedrawn } from './greed-island'
 import {
@@ -402,6 +403,7 @@ export const DRAWINGS = {
   ...CHIMERA_ANT_RETURNING_DRAWINGS,
   ...TRICK_TOWER_DRAWINGS,
   ...zevilArt,
+  ...FACTION_DRAWINGS,
   ...FINAL_PHASE_DRAWINGS,
   ...ELECTION_DRAWINGS,
   ...ELECTION_ABILITY_DRAWINGS,

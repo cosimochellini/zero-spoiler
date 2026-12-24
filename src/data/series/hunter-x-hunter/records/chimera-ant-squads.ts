@@ -89,11 +89,17 @@ export const CHIMERA_ANT_SQUADS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         { episode: 97, chapter: 229, value: 'deceased' },
       ],
       affiliation: [
-        { episode: 84, chapter: 189, value: CHIMERA_ANTS },
+        {
+          episode: 84,
+          chapter: 189,
+          factions: ['chimera-ants'],
+          value: CHIMERA_ANTS,
+        },
         // The Squadron Leaders set off on their own, chapter 216.
         {
           episode: 92,
           chapter: 216,
+          factions: ['chimera-ants'],
           value: {
             it: 'Formichimere, lontano dal nido',
             en: 'Chimera Ants, away from the nest',
@@ -156,6 +162,7 @@ export const CHIMERA_ANT_SQUADS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
           episode: 80,
           chapter: 190,
           source: 'chapter',
+          factions: ['chimera-ants'],
           value: {
             it: 'Formichimere, divisione di Zazan',
             en: 'Chimera Ants, Zazan’s squad',
@@ -252,13 +259,19 @@ export const CHIMERA_ANT_SQUADS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       // him, and a timeline takes one entry per episode, so the two later
       // steps stay the manga's.
       affiliation: [
-        { episode: 106, chapter: 192, value: CHIMERA_ANTS },
+        {
+          episode: 106,
+          chapter: 192,
+          factions: ['chimera-ants'],
+          value: CHIMERA_ANTS,
+        },
         // With the Queen unable to lay eggs, he proposes that each of them
         // try to become a king, chapter 214; he sets off, chapter 216.
         {
           episode: 106,
           chapter: 214,
           source: 'chapter',
+          factions: ['chimera-ants'],
           value: {
             it: 'Formichimere, perché ognuno diventi re',
             en: 'Chimera Ants, for each to become a king',
@@ -279,6 +292,7 @@ export const CHIMERA_ANT_SQUADS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
           episode: 106,
           chapter: 234,
           source: 'chapter',
+          factions: ['chimera-ants'],
           value: {
             it: 'Formichimere, al servizio del re',
             en: 'Chimera Ants, in the King’s service',
@@ -421,7 +435,14 @@ export const CHIMERA_ANT_SQUADS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         // Killua tears his head off when he comes back for revenge.
         { episode: 94, chapter: 219, value: 'deceased' },
       ],
-      affiliation: [{ episode: 79, chapter: 192, value: CHIMERA_ANTS }],
+      affiliation: [
+        {
+          episode: 79,
+          chapter: 192,
+          factions: ['chimera-ants'],
+          value: CHIMERA_ANTS,
+        },
+      ],
     },
     yunju: {
       chronicle: chimeraAntPhase1Chronicles.yunju,
@@ -452,7 +473,14 @@ export const CHIMERA_ANT_SQUADS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         // chapter 193, his gate, shows the body.
         { episode: 82, chapter: 193, value: 'deceased' },
       ],
-      affiliation: [{ episode: 79, chapter: 193, value: CHIMERA_ANTS }],
+      affiliation: [
+        {
+          episode: 79,
+          chapter: 193,
+          factions: ['chimera-ants'],
+          value: CHIMERA_ANTS,
+        },
+      ],
     },
     baro: {
       chronicle: chimeraAntPhase1Chronicles.baro,
@@ -490,6 +518,7 @@ export const CHIMERA_ANT_SQUADS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
           episode: 83,
           chapter: 195,
           source: 'chapter',
+          factions: ['chimera-ants'],
           value: {
             it: 'Formichimere, divisione di Hagya',
             en: 'Chimera Ants, Hagya’s squad',
@@ -529,7 +558,13 @@ export const CHIMERA_ANT_SQUADS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         { episode: 88, chapter: 205, source: 'chapter', value: 'missing' },
       ],
       affiliation: [
-        { episode: 88, chapter: 205, source: 'chapter', value: CHIMERA_ANTS },
+        {
+          episode: 88,
+          chapter: 205,
+          source: 'chapter',
+          factions: ['chimera-ants'],
+          value: CHIMERA_ANTS,
+        },
       ],
     },
   },

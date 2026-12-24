@@ -10,8 +10,8 @@ import { type LoadedSeries, loadedSeries } from './series'
 
 /**
  * A small archive of its own with two factions (#2005), under Hunter x
- * Hunter's name so that its groups' labels print: no series files a faction
- * yet. Every fact is told at episode `e` and chapter `2e`, so one number
+ * Hunter's name so that its groups' labels print: the real factions show no
+ * reader every rule. Every fact is told at episode `e` and chapter `2e`, so one number
  * names the point in both media (`chapterOf`).
  *
  * The Phantom Troupe opens at 10 with a crew of two seats, disbanded at 60;
