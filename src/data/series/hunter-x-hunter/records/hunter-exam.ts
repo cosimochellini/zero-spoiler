@@ -1,4 +1,4 @@
-import type { Relationship, Timeline } from '~/data/types'
+import type { Affiliation, Relationship, Timeline } from '~/data/types'
 import type { NenType } from '~/lib/view/facts'
 
 import { chimeraAntPhase1Chronicles } from './chimera-ant-phase-1.chronicle'
@@ -11,7 +11,7 @@ import { greedIslandReturningChronicles } from './greed-island-returning.chronic
 import { hunterExamChronicles } from './hunter-exam.chronicle'
 import { hunterExamRelationships } from './hunter-exam.relationships'
 import { kakinChronicles } from './kakin.chronicle'
-import { type HunterSaga, passedExam } from './saga'
+import { type HunterSaga, type HunterVocabulary, passedExam } from './saga'
 import { trickTower } from './trick-tower'
 import { zevil } from './zevil'
 
@@ -170,6 +170,37 @@ const NETERO_KILLUA: Relationship = {
     en: 'Netero asks Killua how strong the enemy is, then tells him that he and Gon must beat two opponents before they may join him.',
   },
 }
+
+/** Gon's and Killua's steps from the alliance to the dodgeball match. */
+const GREED_ISLAND_ALLIES: Affiliation<HunterVocabulary>[] = [
+  {
+    episode: 67,
+    chapter: 154,
+    factions: ['hunter-association'],
+    value: {
+      it: 'Associazione Hunter, Hunter; in un’alleanza di giocatori per impedire a Boomer di completare Greed Island',
+      en: 'Hunter Association, Hunter; in a player alliance to stop the Bomber from clearing Greed Island',
+    },
+  },
+  {
+    episode: 68,
+    chapter: 158,
+    factions: ['hunter-association'],
+    value: {
+      it: 'Associazione Hunter, Hunter; cerca nuovi compagni per la sfida sportiva di Greed Island e accetta l’aiuto di Hisoka',
+      en: 'Hunter Association, Hunter; recruiting for Greed Island’s sports challenge and accepting Hisoka’s help',
+    },
+  },
+  {
+    episode: 69,
+    chapter: 161,
+    factions: ['hunter-association'],
+    value: {
+      it: 'Associazione Hunter, Hunter; affronta la squadra di Razer in una partita di palla avvelenata',
+      en: 'Hunter Association, Hunter; facing Razor’s team in a dodgeball match',
+    },
+  },
+]
 
 const earlyExam: HunterSaga = {
   name: { it: 'Esame Hunter', en: 'Hunter Exam' },
@@ -714,33 +745,7 @@ const earlyExam: HunterSaga = {
             en: 'Hunter Association, Hunter; collecting Greed Island cards with Killua and Biscuit',
           },
         },
-        {
-          episode: 67,
-          chapter: 154,
-          factions: ['hunter-association'],
-          value: {
-            it: 'Associazione Hunter, Hunter; in un’alleanza di giocatori per impedire a Boomer di completare Greed Island',
-            en: 'Hunter Association, Hunter; in a player alliance to stop the Bomber from clearing Greed Island',
-          },
-        },
-        {
-          episode: 68,
-          chapter: 158,
-          factions: ['hunter-association'],
-          value: {
-            it: 'Associazione Hunter, Hunter; cerca nuovi compagni per la sfida sportiva di Greed Island e accetta l’aiuto di Hisoka',
-            en: 'Hunter Association, Hunter; recruiting for Greed Island’s sports challenge and accepting Hisoka’s help',
-          },
-        },
-        {
-          episode: 69,
-          chapter: 161,
-          factions: ['hunter-association'],
-          value: {
-            it: 'Associazione Hunter, Hunter; affronta la squadra di Razer in una partita di palla avvelenata',
-            en: 'Hunter Association, Hunter; facing Razor’s team in a dodgeball match',
-          },
-        },
+        ...GREED_ISLAND_ALLIES,
         {
           episode: 74,
           chapter: 181,
@@ -1792,33 +1797,7 @@ const earlyExam: HunterSaga = {
             en: 'Hunter Association, Hunter; collecting Greed Island cards with Gon and Biscuit',
           },
         },
-        {
-          episode: 67,
-          chapter: 154,
-          factions: ['hunter-association'],
-          value: {
-            it: 'Associazione Hunter, Hunter; in un’alleanza di giocatori per impedire a Boomer di completare Greed Island',
-            en: 'Hunter Association, Hunter; in a player alliance to stop the Bomber from clearing Greed Island',
-          },
-        },
-        {
-          episode: 68,
-          chapter: 158,
-          factions: ['hunter-association'],
-          value: {
-            it: 'Associazione Hunter, Hunter; cerca nuovi compagni per la sfida sportiva di Greed Island e accetta l’aiuto di Hisoka',
-            en: 'Hunter Association, Hunter; recruiting for Greed Island’s sports challenge and accepting Hisoka’s help',
-          },
-        },
-        {
-          episode: 69,
-          chapter: 161,
-          factions: ['hunter-association'],
-          value: {
-            it: 'Associazione Hunter, Hunter; affronta la squadra di Razer in una partita di palla avvelenata',
-            en: 'Hunter Association, Hunter; facing Razor’s team in a dodgeball match',
-          },
-        },
+        ...GREED_ISLAND_ALLIES,
         {
           episode: 75,
           chapter: 184,
