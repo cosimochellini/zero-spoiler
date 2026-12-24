@@ -90,6 +90,13 @@ const STEPS: {
     chapter: 210,
     source: 'chapter',
   },
+  {
+    id: 'lollys-stokeworth',
+    en: 'Betrothed to Ser Bronn',
+    episode: 37,
+    chapter: 210,
+    source: 'chapter',
+  },
 ]
 
 /** Every status step the group adds to an earlier character. */

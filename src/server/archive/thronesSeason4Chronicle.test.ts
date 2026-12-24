@@ -442,6 +442,13 @@ const STORIES: Row[] = [
     title: 'A lord’s match',
   },
   {
+    id: 'lollys-stokeworth',
+    medium: 'books',
+    episode: 37,
+    chapter: 210,
+    title: 'A husband for Lollys',
+  },
+  {
     id: 'loras-tyrell',
     medium: 'books',
     episode: 35,

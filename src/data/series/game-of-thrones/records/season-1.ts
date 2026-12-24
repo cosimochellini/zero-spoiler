@@ -9226,7 +9226,28 @@ export const season1: ThronesSaga = {
     'robar-royce': {
       relationships: season1Relationships['robar-royce'],
       chronicle: season1Chronicles['robar-royce'],
-      role: { it: 'Cavaliere', en: 'Knight' },
+      role: [
+        {
+          episode: 4,
+          chapter: 30,
+          source: 'chapter',
+          value: { it: 'Cavaliere', en: 'Knight' },
+        },
+        // Books only (#2388): Catelyn III of A Clash of Kings (chapter 105),
+        // where he is one of Renly's Rainbow Guard and escorts Catelyn to the
+        // sept (A Wiki of Ice and Fire, Chapter 31 and Robar Royce). He is
+        // at the feast of Catelyn II (96), but its synopsis does not say he
+        // belongs to the guard. Episode 14 only orders it.
+        {
+          episode: 14,
+          chapter: 105,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere della Guardia Arcobaleno di Renly',
+            en: 'Knight of Renly’s Rainbow Guard',
+          },
+        },
+      ],
       log: {
         it: 'È uno dei figli del lord di Runestone, nella Valle di Arryn. Giostra nel torneo del Primo Cavaliere ad Approdo del Re.',
         en: 'He is one of the sons of the lord of Runestone, in the Vale of Arryn. He rides in the Hand’s tourney in King’s Landing.',

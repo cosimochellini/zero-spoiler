@@ -7614,6 +7614,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_131,
       note: 'Sansa V (site 131): Sansa helping Tanda and Shae guide Lollys inside, the Queen’s Ballroom with almost every highborn woman in the city, and Ser Ilyn there for treasonous guards and their defence. Shae’s role step as Lollys’s maid is at this chapter.',
     },
+    '37:210': {
+      source: KL_210,
+      note: 'Books only: Tyrion IX (site 210), synopsis: the tower cell, Bronn sent for, soon to marry Lollys, and refusing to stand against the Mountain. A Wiki of Ice and Fire’s Lollys Stokeworth page, citing the same chapter: Cersei arranged the match, Lollys lackwitted and pregnant with another man’s child, Bronn willing for the chance of acquiring Stokeworth, Tyrion unable to match a highborn wife and a castle; its quotes from the chapter give the talk of the child and tie it to the rape. Episode 37 orders it.',
+    },
   },
   'osmund-kettleblack': {
     '18:123': {

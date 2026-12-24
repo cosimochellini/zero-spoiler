@@ -150,9 +150,9 @@ Steps in the module that first filed each, as episode / site chapter.
 - Val (`season-3.ts`), books only: `captured` at 219 (taken with Dalla's son
   after the battle of Jon X; Samwell IV is the first chapter that has her held,
   the safe later pin).
-- Lord of Bones (`season-2.ts`), books only: `captured` at 213 (Cotter Pyke's
-  rangers took him near the Long Barrow; Jon IX has him a captive witness
-  against Jon).
+- Lord of Bones (`season-2.ts`), books only: `captured` at 213 (Jon IX has him a
+  captive witness against Jon; that Cotter Pyke took him near the Long Barrow is
+  told in Jon X, 217).
 - Jon Snow (`season-1.ts`): `imprisoned` at 213 and `alive` at 217, the books'
   alone (Slynt throws him into an ice cell in Jon IX and sends him to treat with
   Mance in Jon X; the show's hearing in "Two Swords" lets him go); role Lord

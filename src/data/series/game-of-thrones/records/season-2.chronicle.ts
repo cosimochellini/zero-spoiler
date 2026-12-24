@@ -2653,6 +2653,15 @@ export const season2Chronicles = {
         en: 'As the battle begins, [[sansa-stark|Sansa]] helps Lady Tanda and [[shae|Shae]] guide Lollys into Maegor’s Holdfast, where almost every highborn woman in the city gathers with [[cersei-lannister|Cersei]] in the Queen’s Ballroom. [[ilyn-payne|Ser Ilyn Payne]] is there too, to deal with traitors and, the queen says, to defend them if the city falls.',
       },
     ),
+    // King’s Landing, the fourth stage (#2388).
+    inBooks(
+      [37, 210],
+      { it: 'Un marito per Lollys', en: 'A husband for Lollys' },
+      {
+        it: '[[cersei-lannister|Cersei]] ha combinato le nozze di Lollys, incinta dopo lo stupro subito nella rivolta, con [[bronn|ser Bronn]]. [[tyrion-lannister|Tyrion]] lo scopre quando manda a chiamare Bronn dalla sua cella nella torre, perché gli serve un campione. Gli dice che Lollys è tarda di mente e aspetta il figlio di un altro. A Bronn non importa: con questo matrimonio può arrivare ad avere Stokeworth. Tyrion non può offrirgli né una moglie nobile né un castello, e Bronn non si batterà per lui.',
+        en: '[[cersei-lannister|Cersei]] has arranged for Lollys, pregnant since she was raped in the riot, to marry [[bronn|Ser Bronn]]. [[tyrion-lannister|Tyrion]] learns of it when he sends for Bronn from his tower cell, in need of a champion. He tells Bronn that Lollys is dim-witted and carrying another man’s child. Bronn does not mind: the marriage gives him a chance at Stokeworth. Tyrion can offer him neither a highborn wife nor a castle, and Bronn will not fight for him.',
+      },
+    ),
     // A change of the earlier stages (#2083).
     inBooks(
       [42, 242],
