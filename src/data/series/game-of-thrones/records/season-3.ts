@@ -3271,11 +3271,7 @@ export const season3: ThronesSaga = {
 /**
  * The log entry of every season-3 place, by the place's id, in its own words
  * (`../placeWords`), as `SEASON_2_PLACES` has season 2's (#1630).
- * `filedHere` names the characters first met there; where the two media
- * meet one at different places, the show's place has them, and the book's
- * when the show's is not filed (a road or a camp). Of the cast filed from
- * season 3 on, one the two media meet at different places is filed only
- * where no reader who can open the place is told wrong (#2082).
+ * `filedHere` names the characters first met there, by the same rule.
  */
 export const SEASON_3_PLACES: Record<
   string,
@@ -3318,7 +3314,6 @@ export const SEASON_3_PLACES: Record<
       en: 'It is one of the slaver cities of Slaver’s Bay.',
     },
     filedHere: [
-      'grey-worm',
       'grazdan-mo-eraz',
       'mero',
       'daario-naharis',
@@ -3376,13 +3371,7 @@ export const SEASON_3_PLACES: Record<
       it: 'Jaime Lannister, Brienne di Tarth e Cleos Frey si fermano qui lungo la strada per il sud, poi riprendono il viaggio.',
       en: 'Jaime Lannister, Brienne of Tarth and Cleos Frey stop here on the road south, then go on their way.',
     },
-    filedHere: [
-      'anguy',
-      'tom-of-sevenstreams',
-      'lem',
-      'jack-be-lucky',
-      'greenbeard',
-    ],
+    filedHere: ['tom-of-sevenstreams', 'lem', 'jack-be-lucky', 'greenbeard'],
   },
   'milkwater': {
     form: 'river',
@@ -3411,7 +3400,6 @@ export const SEASON_3_PLACES: Record<
     filedHere: [
       'mance-rayder',
       'tormund',
-      'orell',
       'styr',
       'dalla',
       'val',

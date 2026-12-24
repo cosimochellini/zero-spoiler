@@ -51,6 +51,10 @@ const MET: Record<string, string> = {
     opens 1/1
     wun-weg-wun-dar-wun 56/311 book
     leathers 56/311 book
+    will 1/1
+    gared 1/1
+    waymar-royce 1/1
+    jafer-flowers 8/53
   `,
   'winterfell': `
     opens 1/2
@@ -86,6 +90,19 @@ const MET: Record<string, string> = {
     sandor-clegane 4/5
     wolkan 51/344 show
     harald-karstark 53/344 show
+    hullen 1/2 book
+    harwin 1/2 book
+    jeyne-poole 1/8 book
+    hallis-mollen 2/15 book
+    mikken 2/54
+    greatjon-umber 8/54
+    maege-mormont 8/54
+    donella-hornwood 13/90 book
+    big-walder-frey 13/90 book
+    little-walder-frey 13/90 book
+    wyman-manderly 60/90
+    farlen 16/124 book
+    black-lorren 17/124 book
   `,
   'pentos': `
     opens 1/4
@@ -94,6 +111,9 @@ const MET: Record<string, string> = {
     drogo 1/4
     jorah-mormont 1/4
     illyrio-mopatis 1/4
+    cohollo 4/37 book
+    haggo 8/62 book
+    qotho 6/12
   `,
   'bear-island': `
     opens 1/13
@@ -108,6 +128,21 @@ const MET: Record<string, string> = {
     oswell-kettleblack 35/212 book
     lothor-brune 41/236 book
     high-sparrow 43/262
+    lancel-lannister 3/31
+    hugh-of-the-vale 4/30
+    balon-swann 4/30 book
+    robar-royce 4/30 book
+    beric-dondarrion 6/28
+    mhaegen 5/36 show
+    arys-oakheart 8/58 book
+    hot-pie 10/75
+    lommy 31/75
+    jaqen-hghar 12/79
+    rorge 12/79 book
+    biter 12/79 book
+    daisy 11/77 show
+    alayaya 18/128 book
+    anguy 22/157 book
   `,
   'winter-town': `
     opens 1/38
@@ -117,6 +152,14 @@ const MET: Record<string, string> = {
     opens 2/16
     ilyn-payne 2/16
     bronn 4/32
+    mycah 2/16
+    marillion 4/29
+    willis-wode 4/29
+    masha-heddle 4/29
+  `,
+  'darry': `
+    opens 2/17 book
+    vayon-poole 8/17
   `,
   'castle-black': `
     opens 2/20
@@ -131,19 +174,32 @@ const MET: Record<string, string> = {
     sigorn 57/321 book
     patrek-of-kings-mountain 57/321 book
     gerrick-kingsblood 57/341 book
+    grenn 3/20
+    pypar 3/20
+    donal-noye 3/20 book
+    rast 3/27
+    jaremy-rykker 7/22
+    bowen-marsh 41/22
+    dareon 7/20
+    halder 7/20
+    todder 30/20
+    chett 5/42 book
+    othell-yarwyck 7/49
+    othor 8/53
+    thoren-smallwood 11/80 book
   `,
   'dothraki-sea': `
     opens 2/24
-    irri 2/12
-    doreah 2/12
     rakharo 3/24
     moro 51/344 show
+    jhogo 3/24 book
+    quaro 8/62 book
+    drogon 40/86
+    rhaegal 41/86
+    viserion 41/86
   `,
   'qarth': `
     opens 2/24
-    xaro-xhoan-daxos 15/114
-    pyat-pree 14/114 book
-    malakho 15/101 show
     strong-belwas 20/137 book
     arstan-whitebeard 20/137 book
   `,
@@ -155,8 +211,6 @@ const MET: Record<string, string> = {
   `,
   'red-keep': `
     opens 3/21
-    renly-baratheon 3/16
-    barristan-selmy 3/16
     syrio-forel 3/23
     petyr-baelish 3/19
     varys 3/19
@@ -174,6 +228,13 @@ const MET: Record<string, string> = {
     falyse-stokeworth 43/250 book
     blue-bard 46/265 book
     robert-strong 50/337 book
+    dontos-hollard 11/58
+    jacelyn-bywater 12/82 book
+    lollys-stokeworth 13/118 book
+    osmund-kettleblack 18/123 book
+    garlan-tyrell 20/139 book
+    mace-tyrell 32/139
+    mandon-moore 19/52
   `,
   'the-citadel': `
     opens 3/22
@@ -182,9 +243,7 @@ const MET: Record<string, string> = {
   'pyke': `
     opens 4/25
     balon-greyjoy 12/85
-    asha-greyjoy 12/98
     victarion-greyjoy 13/98 book
-    wex-pyke 13/98 book
   `,
   'street-of-steel': `
     opens 4/28
@@ -200,10 +259,18 @@ const MET: Record<string, string> = {
     qyburn 21/175
     steelshanks-walton 27/181 book
   `,
+  'mountains-of-the-moon': `
+    opens 4/29 book
+    shagga 8/43
+  `,
   'the-eyrie': `
     opens 5/35
     lysa-arryn 5/35
     robin-arryn 5/35
+    vardis-egen 6/35
+    mord 6/39
+    lyn-corbray 6/39 book
+    anya-waynwood 38/39
   `,
   'gates-of-the-moon': `
     opens 5/35 book
@@ -217,6 +284,8 @@ const MET: Record<string, string> = {
   'wolfswood': `
     opens 6/38
     osha 6/38
+    stiv 6/38
+    wallen 6/38
   `,
   'volantis': `
     opens 7/4
@@ -229,7 +298,6 @@ const MET: Record<string, string> = {
     melisandre 11/74
     davos-seaworth 11/74
     cressen 11/74
-    matthos-seaworth 11/132
     salladhor-saan 12/84
     selyse-baratheon 25/74
     shireen-baratheon 25/74
@@ -241,21 +309,37 @@ const MET: Record<string, string> = {
     tywin-lannister 7/57
     shae 9/63
     harys-swyft 42/243 book
+    kevan-lannister 8/57
+    timett 8/57
+    chella 8/57
+    addam-marbrand 10/63
   `,
   'lhazar': `
     opens 8/62
     mirri-maz-duur 8/62
+    eroeh 10/69 book
   `,
   'the-twins': `
     opens 9/60
     walder-frey 9/60
     ryman-frey 29/193 book
     aegon-frey 29/195 book
+    stevron-frey 9/60
+  `,
+  'whispering-wood': `
+    opens 9/64 book
+    dacey-mormont 9/64 book
+    smalljon-umber 53/64
   `,
   'great-sept-of-baelor': `
     opens 9/66
     balman-byrch 43/250 book
     unella 51/326
+  `,
+  'gods-eye': `
+    opens 10/67
+    polliver 14/100
+    amory-lorch 16/88
   `,
   'oldtown': `
     opens 11/74
@@ -265,32 +349,36 @@ const MET: Record<string, string> = {
   'red-waste': `
     opens 11/86
     kovarro 11/86 show
+    malakho 15/101 show
   `,
   'vaes-tolorro': `
     opens 11/86 book
     quaithe 15/86 book
+    xaro-xhoan-daxos 15/114
+    pyat-pree 14/114 book
   `,
   'whitetree': `
     opens 11/87 book
     jarman-buckwell 11/87 book
     mallador-locke 11/87 book
+    eddison-tollett 20/87
   `,
   'crasters-keep': `
     opens 11/97
     craster 11/97
     gilly 15/97
-    eddison-tollett 20/87
     karl-tanner 34/276 show
   `,
   'lordsport': `
     opens 12/85
-    aeron-greyjoy 55/85
-    dagmer 15/111
+    asha-greyjoy 12/98
+    wex-pyke 13/98 book
   `,
   'bitterbridge': `
     opens 13/96 book
     brienne-of-tarth 13/96
     margaery-tyrell 13/96
+    randyll-tarly 56/96
   `,
   'oxcross': `
     opens 14/106
@@ -303,7 +391,6 @@ const MET: Record<string, string> = {
   'fist-of-the-first-men': `
     opens 15/108
     qhorin-halfhand 15/117
-    stonesnake 15/125 book
     dirk 21/144 book
     ollo-lophand 21/144 book
   `,
@@ -317,6 +404,7 @@ const MET: Record<string, string> = {
     ebben 17/127 book
     dalbridge 17/127 book
     lord-of-bones 18/142 book
+    stonesnake 15/125 book
   `,
   'storms-end': `
     opens 18/105
@@ -327,7 +415,6 @@ const MET: Record<string, string> = {
     opens 21/144 book
     mance-rayder 21/151
     tormund 23/151
-    orell 22/151
     styr 21/151 book
     dalla 21/151 book
     val 21/151 book
@@ -342,7 +429,6 @@ const MET: Record<string, string> = {
   `,
   'inn-of-the-kneeling-man': `
     opens 22/155 book
-    anguy 22/157 book
     tom-of-sevenstreams 22/157 book
     lem 22/157 book
     jack-be-lucky 22/161 book
@@ -365,6 +451,9 @@ const MET: Record<string, string> = {
     daven-lannister 57/259 book
     lothar-frey 60/179
     walder-rivers 60/179
+    edmure-tully 23/72
+    hoster-tully 23/72
+    cleos-frey 11/81 book
   `,
   'high-heart': `
     opens 23/166 book
@@ -380,7 +469,6 @@ const MET: Record<string, string> = {
   `,
   'yunkai': `
     opens 27/152
-    grey-worm 25/186
     grazdan-mo-eraz 27/186
     mero 28/186
     daario-naharis 28/186
@@ -398,6 +486,14 @@ const MET: Record<string, string> = {
     opens 31/197
     tyene-sand 42/228 book
     arianne-martell 42/228 book
+  `,
+  'bloody-gate': `
+    opens 35/35
+    donnel-waynwood 35/35 book
+  `,
+  'moat-cailin': `
+    opens 38/56
+    wendel-manderly 29/56 book
   `,
   'barrowton': `
     opens 40/199
