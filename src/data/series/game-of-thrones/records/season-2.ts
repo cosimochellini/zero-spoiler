@@ -4253,9 +4253,7 @@ export const season2: ThronesSaga = {
 /**
  * The log entry of every season-2 place, by the place's id, in its own words
  * (`../placeWords`), as `SEASON_1_PLACES` has season 1's (#1469).
- * `filedHere` names the characters first met there; where the two media
- * meet one at different places, the show's place has them, and the book's
- * when the show's is not filed (an unnamed camp).
+ * `filedHere` names the characters first met there, by the same rule.
  */
 export const SEASON_2_PLACES: Record<
   string,
@@ -4272,7 +4270,7 @@ export const SEASON_2_PLACES: Record<
       it: 'Craster vive qui oltre la Barriera con le sue molte mogli, che sono anche sue figlie. I Guardiani della Notte vi fanno sosta durante la spedizione, e lui racconta che i bruti si stanno radunando.',
       en: 'Craster lives here beyond the Wall with his many wives, who are also his daughters. The Night’s Watch stops here on its ranging, and he tells them the wildlings are gathering.',
     },
-    filedHere: ['craster', 'gilly', 'eddison-tollett', 'karl-tanner'],
+    filedHere: ['craster', 'gilly', 'karl-tanner'],
     // Taken by the mutineers (#1630): "And Now His Watch Is Ended" and
     // Samwell II (site chapter 177).
     visits: [
@@ -4310,7 +4308,7 @@ export const SEASON_2_PLACES: Record<
       it: 'Daenerys guida ciò che resta del suo khalasar in questo deserto, dove l’acqua scarseggia. Manda dei cavalieri in direzioni diverse a cercare una via per attraversarlo.',
       en: 'Daenerys leads what is left of her khalasar into this desert, where water is scarce. She sends riders out in different directions to find a way across.',
     },
-    filedHere: ['kovarro'],
+    filedHere: ['kovarro', 'malakho'],
   },
   'whitetree': {
     form: 'town',
@@ -4323,7 +4321,7 @@ export const SEASON_2_PLACES: Record<
       it: 'I Guardiani della Notte trovano il villaggio vuoto durante la spedizione oltre la Barriera. La gente se n’è andata, e nulla fa pensare a un attacco.',
       en: 'The Night’s Watch finds the village empty on its ranging beyond the Wall. Its people have gone, and nothing shows that they were attacked.',
     },
-    filedHere: ['jarman-buckwell', 'mallador-locke'],
+    filedHere: ['jarman-buckwell', 'mallador-locke', 'eddison-tollett'],
   },
   'vaes-tolorro': {
     form: 'ruin',
@@ -4336,7 +4334,7 @@ export const SEASON_2_PLACES: Record<
       it: 'La gente di Daenerys trova questa città abbandonata nel deserto, con un pozzo d’acqua pulita e alberi da frutto tra le rovine. La chiamano la Città delle Ossa, e lei vi si ferma mentre i suoi cavalieri esplorano le terre intorno.',
       en: 'Daenerys’s people find this empty city in the desert, with a well of clean water and fruit trees among the ruins. They call it the City of Bones, and she rests there while her riders search the land around it.',
     },
-    filedHere: ['quaithe'],
+    filedHere: ['quaithe', 'xaro-xhoan-daxos', 'pyat-pree'],
   },
   'lordsport': {
     form: 'town',
@@ -4349,7 +4347,7 @@ export const SEASON_2_PLACES: Record<
       it: 'Theon Greyjoy sbarca qui dopo anni lontano dalle isole, aspettandosi un’accoglienza che non riceve. Dal porto prosegue verso il castello di suo padre.',
       en: 'Theon Greyjoy lands here after years away from the islands, expecting a welcome he does not get. From the harbour he rides on to his father’s castle.',
     },
-    filedHere: ['aeron-greyjoy', 'dagmer'],
+    filedHere: [],
   },
   'stony-shore': {
     form: 'coast',
@@ -4375,7 +4373,7 @@ export const SEASON_2_PLACES: Record<
       it: 'Il grande esercito di Renly Baratheon è accampato qui, e lui tiene un torneo nei campi. Catelyn Stark viene a cercare un’alleanza con lui per suo figlio.',
       en: 'Renly Baratheon’s great host camps here, and he holds a tourney in its fields. Catelyn Stark comes to seek an alliance with him for her son.',
     },
-    filedHere: ['brienne-of-tarth', 'margaery-tyrell'],
+    filedHere: ['brienne-of-tarth', 'margaery-tyrell', 'randyll-tarly'],
   },
   'storms-end': {
     form: 'castle',
@@ -4440,7 +4438,7 @@ export const SEASON_2_PLACES: Record<
       it: 'I Guardiani della Notte si accampano su questa collina durante la spedizione oltre la Barriera, in attesa di altri ranger.',
       en: 'The Night’s Watch makes camp on this hill on its ranging beyond the Wall, to wait for more rangers.',
     },
-    filedHere: ['qhorin-halfhand', 'stonesnake', 'dirk', 'ollo-lophand'],
+    filedHere: ['qhorin-halfhand', 'dirk', 'ollo-lophand'],
     // Overrun (#1630): "Valar Dohaeris" opens on the hill after the attack;
     // Samwell I (site chapter 162) has Sam remember the fight and the
     // flight south. The drawing's stage is pinned at Jon II (159), where Jon
@@ -4467,7 +4465,7 @@ export const SEASON_2_PLACES: Record<
       it: 'Un piccolo gruppo dei Guardiani della Notte incontra delle vedette dei bruti nel passo. Jon Snow prende viva l’ultima di loro, una giovane donna di nome Ygritte.',
       en: 'A small party of the Night’s Watch meets wildling scouts in the pass. Jon Snow takes the last of them alive, a young woman named Ygritte.',
     },
-    filedHere: ['ygritte', 'ebben', 'dalbridge', 'lord-of-bones'],
+    filedHere: ['ygritte', 'ebben', 'dalbridge', 'lord-of-bones', 'stonesnake'],
   },
   'blackwater-bay': {
     form: 'bay',
