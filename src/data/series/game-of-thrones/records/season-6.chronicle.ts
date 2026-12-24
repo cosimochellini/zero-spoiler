@@ -42,6 +42,17 @@ import { inBooks, onScreen } from './media'
  * record opens at 344, stays at 344. The six new records (Wun Wun,
  * Leathers, Alys Karstark, Sigorn, Patrek and Gerrick) are the books'
  * alone, and each chronicle opens at its own gate.
+ *
+ * Beyond the Wall (#1975) holds the one new record of that group, the Night
+ * King, the show's alone; his story of "The Door" (55) sits at 344, as no
+ * book chapter adapts it. The group's returning cast keeps its stories in
+ * the modules that filed it, on the same two rules: Bran I (276), which no
+ * season-6 page lists, at 51 by the formula; Bran II (285) at 56, "Blood of
+ * My Blood"; Bran III (306) at 52, "Home". A show story sits at the chapter
+ * its scene is listed for: Bran III for the visions of Winterfell in 52,
+ * and 344 for the rest. The rescue in 56 is listed for Bran II (285), but its
+ * stories link the three-eyed crow, whose book record opens at 306, so they
+ * stay at 344 with the show's steps of 56.
  */
 export const season6Chronicles = {
   // King’s Landing (#1972).
@@ -203,6 +214,17 @@ export const season6Chronicles = {
       {
         it: 'Gerrick ha attraversato la Barriera con il popolo libero di [[tormund|Tormund]], consegnando come ostaggio il figlio dai capelli rossi. Quando presta giuramento porta con sé le tre figlie, e il Lord Comandante [[jon-snow|Jon Snow]] accetta di presentarle alla regina [[selyse-baratheon|Selyse]]. La regina veste Gerrick con abiti del marito, [[stannis-baratheon|Stannis]], e lo acclama Re dei bruti, discendente in linea maschile ininterrotta da Raymun Barbarossa, e ser [[axell-florent|Axell Florent]] lo presenta con questo titolo. Selyse promette in sposa le figlie di Gerrick ad Axell e a due uomini della regina. Tormund dubita di quella discendenza.',
         en: 'Gerrick has come through the Wall with [[tormund|Tormund]]’s free folk, giving up his red-haired son as one of the hostages. When Gerrick swears his oath, he brings his three daughters, and Lord Commander [[jon-snow|Jon Snow]] agrees to present them to Queen [[selyse-baratheon|Selyse]]. The queen dresses Gerrick in clothes of her husband, [[stannis-baratheon|Stannis]], and hails him King of the Wildlings, of the unbroken male line of Raymun Redbeard, and Ser [[axell-florent|Axell Florent]] presents him so. Selyse betroths Gerrick’s daughters to Axell and two queen’s men. Tormund doubts the claim.',
+      },
+    ),
+  ],
+  // Beyond the Wall (#1975).
+  'night-king': [
+    onScreen(
+      [55, 344],
+      { it: 'L’esercito alla grotta', en: 'The army at the cave' },
+      {
+        it: 'Quando [[bran-stark|Bran]] entra da solo in una visione, cammina tra l’esercito dei morti fino al punto in cui il Re della Notte sta con altri tre Estranei. Il Re della Notte vede Bran e lo afferra per il braccio, lasciandogli un segno. Grazie a quel segno il Re della Notte trova la grotta del [[three-eyed-crow|Corvo con tre occhi]], e la magia della grotta non può più tenerlo fuori. Arriva con tre Estranei e i morti. I non morti travolgono i Figli della Foresta, e il Re della Notte entra nella grotta e uccide il Corvo con la sua lama, mentre [[meera-reed|Meera]] e [[hodor|Hodor]] portano via Bran.',
+        en: 'When [[bran-stark|Bran]] enters a vision alone, he walks among the army of the dead to where the Night King stands with three other White Walkers. The Night King sees Bran and grabs him by the arm, leaving a mark. Through it the Night King finds the cave of the [[three-eyed-crow|Three-Eyed Raven]], and the cave’s magic no longer keeps him out. He comes with three White Walkers and the dead. The wights overrun the Children of the Forest, and the Night King enters the cave and kills the Raven with his blade, while [[meera-reed|Meera]] and [[hodor|Hodor]] get Bran away.',
       },
     ),
   ],

@@ -240,6 +240,23 @@ export const season4Chronicles = {
         en: 'Coldhands is dressed all in black like a sworn brother, but his skin and the cold of his body remind [[samwell-tarly|Sam]] of a wight. Yet Coldhands speaks, his eyes do not burn blue, and he and his ravens saved Sam and [[gilly|Gilly]] from the wights. Coldhands leads them to the Black Gate beneath the Nightfort, but the old spells of the Wall will not let him pass. He charges Sam and Gilly with bringing [[bran-stark|Bran]] to the gate, and [[jojen-reed|Jojen]] tells Sam that Bran is the one Coldhands seeks.',
       },
     ),
+    // The sixth stage, beyond the Wall (#1975).
+    inBooks(
+      [51, 276],
+      { it: 'Nemici senza nome', en: 'Foes he will not name' },
+      {
+        it: 'Manifredde cavalca un grande alce attraverso la Foresta Stregata, circondato dai suoi corvi, e guida [[bran-stark|Bran]], [[hodor|Hodor]], [[meera-reed|Meera]] e [[jojen-reed|Jojen]] verso il corvo con tre occhi. Torna indietro da solo per occuparsi di nemici che non vuole nominare, e manda gli altri avanti fino a un villaggio abbandonato. Più tardi Manifredde ritorna con un maiale e permette di accendere un fuoco prima dell’alba, pur tenendosi lontano dalle fiamme. Non nega che i nemici siano morti per mano sua. Spiega che le sue mani sono nere perché il sangue di un morto vi si raccoglie, ma rifiuta di mostrare il viso a Meera.',
+        en: 'Coldhands rides a great elk through the haunted forest, his ravens around him, guiding [[bran-stark|Bran]], [[hodor|Hodor]], [[meera-reed|Meera]] and [[jojen-reed|Jojen]] toward the three-eyed crow. He turns back alone to deal with foes he will not name, and sends the others on to an abandoned village. Later Coldhands returns with a pig and allows a fire before dawn, though he keeps away from the flames. He does not deny that the foes are dead by his hand. He explains that his hands are black because a dead man’s blood gathers there, but he refuses to show Meera his face.',
+      },
+    ),
+    inBooks(
+      [56, 285],
+      { it: 'Fuori dalla grotta', en: 'Outside the cave' },
+      {
+        it: 'Quando il suo alce crolla, Manifredde sussurra una benedizione in una lingua sconosciuta, gli taglia la gola e lo macella con [[meera-reed|Meera]]. Il suo stormo di corvi si assottiglia mentre guida [[bran-stark|Bran]], [[hodor|Hodor]], Meera e [[jojen-reed|Jojen]] su per una collina verso una grotta, dove lui e i corvi sentono vicini gli Estranei. Quando i non morti sbucano dalla neve, Manifredde li respinge mentre gli altri salgono verso l’ingresso. Una dei figli della foresta conduce gli altri all’interno, ma gli incantesimi della grotta tengono fuori i morti, e Manifredde non può seguirli.',
+        en: 'When his elk collapses, Coldhands whispers a blessing in a tongue the others do not know, cuts the beast’s throat and butchers it with [[meera-reed|Meera]]. His flock of ravens dwindles as he leads [[bran-stark|Bran]], [[hodor|Hodor]], Meera and [[jojen-reed|Jojen]] up a hill toward a cave, where he and his ravens sense the Others close by. When the wights burst out of the snow, Coldhands fights them off as the others climb to the entrance. A child of the forest leads them inside, but the cave’s wards keep out the dead, and Coldhands cannot follow.',
+      },
+    ),
   ],
   'cotter-pyke': [
     inBooks(
@@ -278,6 +295,39 @@ export const season4Chronicles = {
       {
         it: 'Il Corvo con tre occhi è apparso a [[bran-stark|Bran]] nelle visioni. Quando Bran, [[meera-reed|Meera]] e [[hodor|Hodor]] raggiungono la grotta sotto il grande albero del cuore, una bambina dei Figli della Foresta li conduce da lui: un vecchio seduto tra le radici dell’albero-diga, che gli sono cresciute intorno e attraverso il corpo. Dice di averli osservati per tutta la vita. Dice a Meera che [[jojen-reed|Jojen]] sapeva che sarebbe morto per portare lì Bran, e dice a Bran che Bran non camminerà mai più, ma volerà.',
         en: 'The Three-Eyed Raven has appeared to [[bran-stark|Bran]] in visions. When Bran, [[meera-reed|Meera]] and [[hodor|Hodor]] reach the cave beneath the great heart tree, a girl of the Children of the Forest leads them to him: an old man seated among the weirwood roots, which have grown around and through his body. He says he has watched them all their lives. He tells Meera that [[jojen-reed|Jojen]] knew he would die to bring Bran there, and tells Bran that Bran will never walk again, but will fly.',
+      },
+    ),
+    // The sixth stage, beyond the Wall (#1975).
+    inBooks(
+      [52, 306],
+      { it: 'Il maestro tra le radici', en: 'The teacher in the roots' },
+      {
+        it: 'Il corvo con tre occhi siede sul suo trono di radici nella grotta dei figli della foresta e diventa il maestro di [[bran-stark|Bran]]. Gli insegna a entrare nella mente dei corvi e a guardare nel passato attraverso gli alberi-diga. Racconta di essere stato un tempo un lord di nome Brynden. Ammette di avere anche lui i suoi fantasmi: due fratelli, uno amato e uno odiato, e una donna che desiderava. Eppure avverte Bran che il passato non si può cambiare. Quando è stanco, il corvo manda Bran a dormire.',
+        en: 'The three-eyed crow sits on his throne of roots in the cave of the children of the forest and becomes [[bran-stark|Bran]]’s teacher. He shows Bran how to slip into ravens and how to look into the past through the weirwoods. He says he was once a lord named Brynden. He has ghosts of his own, he admits: two brothers, one loved and one hated, and a woman he wanted. Yet he warns Bran that the past cannot be changed. When the crow grows tired, he sends Bran away to sleep.',
+      },
+    ),
+    onScreen(
+      [52, 306],
+      { it: 'Troppo a lungo nel passato', en: 'Too long in the past' },
+      {
+        it: 'Il Corvo con tre occhi continua ad addestrare [[bran-stark|Bran]] presso l’albero. Insieme guardano Grande Inverno com’era quando il padre di Bran, [[eddard-stark|Ned]], era un ragazzo e si allenava nel cortile con il fratello [[benjen-stark|Benjen]]. Bran vede lì un giovane [[hodor|Hodor]] e vorrebbe restare, ma il Corvo trascina Bran fuori dalla visione. Restare troppo a lungo nel passato è pericoloso, avverte il Corvo: Bran potrebbe amarlo tanto da non voler più tornare.',
+        en: 'The Three-Eyed Raven goes on training [[bran-stark|Bran]] at the tree. Together they watch Winterfell as it was when Bran’s father, [[eddard-stark|Ned]], was a boy, training in the yard with his brother [[benjen-stark|Benjen]]. Bran sees a young [[hodor|Hodor]] there and longs to stay, but the Raven pulls Bran out of the vision. Staying too long in the past is dangerous, the Raven warns: Bran could come to love it so much that he would not want to come back.',
+      },
+    ),
+    onScreen(
+      [53, 344],
+      { it: 'Mille anni di attesa', en: 'A thousand years of waiting' },
+      {
+        it: 'Il Corvo con tre occhi porta [[bran-stark|Bran]] nel passato, davanti a una torre di Dorne dove il giovane [[eddard-stark|Ned]] combatte contro due cavalieri della Guardia reale. Il Corvo indica tra gli uomini di Ned il padre di [[meera-reed|Meera]], e dice a Bran che uno dei due cavalieri è uno spadaccino migliore di Ned. Quando Bran chiama il padre e Ned sembra sentirlo, il Corvo riporta Bran nella grotta. Bran è arrabbiato, ma il Corvo gli ricorda che il passato non si può cambiare. Il Corvo ha aspettato Bran per mille anni, e Bran deve imparare tutto prima di lasciare la grotta.',
+        en: 'The Three-Eyed Raven takes [[bran-stark|Bran]] into the past, to a tower in Dorne where young [[eddard-stark|Ned]] fights two knights of the Kingsguard. The Raven points out [[meera-reed|Meera]]’s father among Ned’s men, and tells Bran that one of the knights is a better swordsman than Ned. When Bran calls out to his father and Ned seems to hear, the Raven pulls Bran back to the cave. Bran is angry, but the Raven reminds him that the past cannot be changed. The Raven has waited a thousand years for Bran, and Bran must learn everything before leaving the cave.',
+      },
+    ),
+    onScreen(
+      [55, 344],
+      { it: 'Non ancora pronto', en: 'Not ready' },
+      {
+        it: 'Il Corvo con tre occhi mostra a [[bran-stark|Bran]] i Figli della Foresta che creano il primo Estraneo. Quando più tardi Bran entra da solo in una visione e il [[night-king|Re della Notte]] lo tocca, il Corvo spiega che quel segno permette al Re della Notte di trovare Bran e di superare le difese della grotta. Devono andarsene, e Bran deve diventare il Corvo con tre occhi. Bran chiede se è pronto, e il Corvo risponde di no, poi porta Bran in un’ultima visione: il giovane [[eddard-stark|Ned]] che lascia Grande Inverno. Mentre i morti invadono la grotta, il Corvo dice a Bran di ascoltare [[meera-reed|Meera]]. Il Re della Notte entra nella grotta e uccide il Corvo, la cui figura nella visione si dissolve in cenere.',
+        en: 'The Three-Eyed Raven shows [[bran-stark|Bran]] the Children of the Forest making the first White Walker. When Bran later enters a vision alone and the [[night-king|Night King]] touches him, the Raven explains that the mark lets the Night King find Bran and pass the cave’s defences. They must leave, and Bran must become the Three-Eyed Raven. Bran asks if he is ready, and the Raven says no, then takes Bran into one more vision, of young [[eddard-stark|Ned]] leaving Winterfell. While the dead overrun the cave, the Raven tells Bran to listen to [[meera-reed|Meera]]. The Night King enters the cave and kills the Raven, whose figure in the vision blows away as ash.',
       },
     ),
   ],

@@ -339,7 +339,12 @@
       "https://gameofthrones.fandom.com/wiki/The_Door",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_34",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_4",
-      "https://awoiaf.westeros.org/index.php/Cave_of_the_three-eyed_crow"
+      "https://awoiaf.westeros.org/index.php/Cave_of_the_three-eyed_crow",
+      "https://awoiaf.westeros.org/index.php/Leaf",
+      "https://awoiaf.westeros.org/index.php/Three-eyed_crow",
+      "https://gameofthrones.fandom.com/wiki/Oathbreaker",
+      "https://gameofthrones.fandom.com/wiki/The_Winds_of_Winter",
+      "https://gameofthrones.fandom.com/wiki/Hodor"
     ],
     "unverified": [
       "Stages (#1285): the broken tower is his first drawing in both media (owner, 2026-11-15, overturning #854); the Three-Eyed Raven from episode 56 (Fandom infobox ref GOT606), the show's alone, ordered by chapter 344. Episodes not viewed; AWOIAF could not be read in this session (#1285).",
@@ -352,7 +357,8 @@
       "Chronicles (#1776): the show stories (32 / 276, 34 / 276, 35 / 276, 40 / 285) rest on the Game of Thrones Wiki’s season-4 episode synopses; the episodes were not viewed; the book stories (30 / 200) rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords and its cached character pages, or the Ice and Fire Wiki’s; the chapters’ own text was not read.",
       "First-appearance text (#1831): the show half rests on the Game of Thrones Wiki’s episode synopses and character pages, the book half on the Ice and Fire Wiki’s chapter and character pages and A Wiki of Ice and Fire’s cached chapters 1, 2, 4, 5 and 62; the episodes were not viewed and the chapters’ own text was not read.",
       "Stage 6 (#1951): role \"Pupil of the greenseer in the cave beyond the Wall\" at 52 / 306, both media: in \"Home\" the old man shows him young Ned at Winterfell; in Bran III (Chapter 34) he sees his father through the heart tree; \"Home\" lists Bran III. Show-only roles, ordered at 344: \"Fleeing the cave with Meera Reed, beyond the Wall\" at 55 (\"The Door\") and \"The new Three-Eyed Raven, beyond the Wall\" at 56 (\"Blood of My Blood\", Benjen tells him he must now be the raven). Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter synopses and pages, show facts from the Game of Thrones Wiki (#1951).",
-      "Stage 6 (#1986): the role at 40 / 285 now reads \"In the cave of the children of the forest, beyond the Wall\". The show's cave lies under one great heart tree; the books' is a cleft between weirwoods with a grove above it (A Wiki of Ice and Fire, Cave of the three-eyed crow, cited to Chapter 13), so the shared text names neither. His show steps at 34 and 35 stay ordered by Bran I (276), which both episode pages list; no chapter has him held at Craster's Keep. Neither the episodes nor the books were viewed (#1986)."
+      "Stage 6 (#1986): the role at 40 / 285 now reads \"In the cave of the children of the forest, beyond the Wall\". The show's cave lies under one great heart tree; the books' is a cleft between weirwoods with a grove above it (A Wiki of Ice and Fire, Cave of the three-eyed crow, cited to Chapter 13), so the shared text names neither. His show steps at 34 and 35 stay ordered by Bran I (276), which both episode pages list; no chapter has him held at Craster's Keep. Neither the episodes nor the books were viewed (#1986).",
+      "Chronicles (#1975): 3 book stories rest on A Wiki of Ice and Fire’s cached synopses of Bran I, II and III of A Dance with Dragons (276, 285, 306) and its cached cave, Leaf and Three-eyed crow pages, ordered at 51, 56 and 52 by the step rule; 5 show stories rest on the Game of Thrones Wiki’s synopses of “Home”, “Oathbreaker”, “The Door”, “Blood of My Blood” and “The Winds of Winter” and its Bran and Hodor pages. Neither the chapters nor the episodes were read or viewed. A show story’s chapter only orders it (#852)."
     ]
   },
   "rickon-stark": {
@@ -504,7 +510,8 @@
       "Role kept as 'Ranger'; both media call him First Ranger, but it is not checked that the title is given at the gate in each.",
       "Stages (#1285): missing from episode 7, where his horse comes back without him (Fandom ref GOT107; the audit's episode 5 is wrong), and in the books from Bran IV (site 25), where Yoren tells Robb and Bran at supper that he has gone missing north of the Wall (Ice and Fire Wiki, Bran IV - A Game of Thrones; moved from Jon V, site 42, in #1361); back in episode 56 (Fandom ref GOT606) and dead in episode 66 (Fandom ref GOT706), both the show's alone, ordered by chapter 344. Episodes not viewed; AWOIAF could not be read in this session (#1285).",
       "Stage 6 (#1951): show-only role \"Former ranger, saved by the children of the forest beyond the Wall\" at 56 (\"Blood of My Blood\": a White Walker stabbed him and the children kept him from turning). Chapter 344 only orders it. Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter synopses and pages, show facts from the Game of Thrones Wiki (#1951).",
-      "Stage 6 (#1986), pins checked, none moved: no Bran chapter of A Dance with Dragons brings him back (Chapters 4, 13 and 34), so his return at 56 and his death at 66, past the stage, stay ordered at 344. Owner check: alive at 56 holds although in \"The Winds of Winter\" (60) he counts himself among the dead the Wall keeps out. Neither the episodes nor the books were viewed (#1986)."
+      "Stage 6 (#1986), pins checked, none moved: no Bran chapter of A Dance with Dragons brings him back (Chapters 4, 13 and 34), so his return at 56 and his death at 66, past the stage, stay ordered at 344. Owner check: alive at 56 holds although in \"The Winds of Winter\" (60) he counts himself among the dead the Wall keeps out. Neither the episodes nor the books were viewed (#1986).",
+      "Chronicles (#1975): 2 show stories rest on the Game of Thrones Wiki’s Benjen page and its synopses of “Blood of My Blood” and “The Winds of Winter”; the episodes were not viewed. The 56 story links the Three-Eyed Raven, whose record opens at 306 in the books, so it stays at 344, with his 56 steps, though the episode page lists Bran II (285) for the rescue."
     ]
   },
   "grey-wind": {
@@ -581,14 +588,16 @@
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_9",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_4",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_13",
-      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_34"
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_34",
+      "https://awoiaf.westeros.org/index.php/Cave_of_the_three-eyed_crow"
     ],
     "unverified": [
       "Show gate moved to episode 4, the first synopsis that names the wolf; an earlier spoken name on screen is not viewed",
       "Stage (#1285): dies in episode 55 (Fandom DeathEp), the show's alone, ordered by chapter 344. Episodes not viewed; AWOIAF could not be read in this session (#1285).",
       "Chronicle (#1487): no season-2 episode adapts Bran III (site 95), so its book story is ordered at episode 13.",
       "Chronicles (#1666): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses; the chapters’ own text was not read.",
-      "Stage 6 (#1986), pins checked, none moved: he fights the dead at the cave in Bran II (285) and is alive in Bran III (306), so his show death at 55 stays ordered at 344. Owner check: in \"Oathkeeper\" (34) he is caught in a trap at Craster's Keep, but no page read says when he gets free, so no captured step is filed. Neither the episodes nor the books were viewed (#1986)."
+      "Stage 6 (#1986), pins checked, none moved: he fights the dead at the cave in Bran II (285) and is alive in Bran III (306), so his show death at 55 stays ordered at 344. Owner check: in \"Oathkeeper\" (34) he is caught in a trap at Craster's Keep, but no page read says when he gets free, so no captured step is filed. Neither the episodes nor the books were viewed (#1986).",
+      "Chronicles (#1975): 3 book stories rest on A Wiki of Ice and Fire’s cached synopses of Bran I and II (276, 285) and its cached cave page (306); 1 show story on the Game of Thrones Wiki’s Summer page and its synopsis of “The Door”. Neither medium was read or viewed."
     ]
   },
   "shaggydog": {
@@ -802,7 +811,8 @@
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_13",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_34",
       "https://gameofthrones.fandom.com/wiki/The_Children",
-      "https://gameofthrones.fandom.com/wiki/Dark_Wings,_Dark_Words"
+      "https://gameofthrones.fandom.com/wiki/Dark_Wings,_Dark_Words",
+      "https://awoiaf.westeros.org/index.php/Cave_of_the_three-eyed_crow"
     ],
     "unverified": [
       "Book: Bran III (chapter 18) lists him as “appearing in dream”; treated as not an appearance, so the gate is chapter 25.",
@@ -813,7 +823,8 @@
       "Stage 4 (#1752): status captured at 34 and alive at 35, the show's alone, as Bran's; chapter 276 only orders them. Neither the episodes nor the books were viewed.",
       "Chronicles (#1776): the show stories (35 / 276) rest on the Game of Thrones Wiki’s season-4 episode synopses; the episodes were not viewed.",
       "First-appearance text (#1831): the show half rests on the Game of Thrones Wiki’s episode synopses and character pages, the book half on the Ice and Fire Wiki’s chapter and character pages and A Wiki of Ice and Fire’s cached chapters 1, 2, 4, 5 and 62; the episodes were not viewed and the chapters’ own text was not read.",
-      "Stage 6 (#1986), both media: role \"On the run with Bran and Rickon Stark\" at 16 / 124, Osha's own pair (\"The Old Gods and the New\"; Theon IV of A Clash of Kings, Chapter 50), \"On the road north with Bran Stark\" at 22 / 143, Bran's own pair (\"Dark Wings, Dark Words\"; Bran VII of A Clash of Kings, Chapter 69), \"Beyond the Wall with Bran Stark\" at 30 / 200, Bran's own pair (\"Mhysa\"; Bran IV of A Storm of Swords, Chapter 56), and \"With Bran Stark in the cave of the children of the forest, beyond the Wall\" at 40 / 285 (\"The Children\"; Bran II of A Dance with Dragons, Chapter 13). \"Servant at Winterfell\" used to stay on his card to the end of both media. The books leave him alive in the cave at Bran III (306). Neither the episodes nor the books were viewed (#1986)."
+      "Stage 6 (#1986), both media: role \"On the run with Bran and Rickon Stark\" at 16 / 124, Osha's own pair (\"The Old Gods and the New\"; Theon IV of A Clash of Kings, Chapter 50), \"On the road north with Bran Stark\" at 22 / 143, Bran's own pair (\"Dark Wings, Dark Words\"; Bran VII of A Clash of Kings, Chapter 69), \"Beyond the Wall with Bran Stark\" at 30 / 200, Bran's own pair (\"Mhysa\"; Bran IV of A Storm of Swords, Chapter 56), and \"With Bran Stark in the cave of the children of the forest, beyond the Wall\" at 40 / 285 (\"The Children\"; Bran II of A Dance with Dragons, Chapter 13). \"Servant at Winterfell\" used to stay on his card to the end of both media. The books leave him alive in the cave at Bran III (306). Neither the episodes nor the books were viewed (#1986).",
+      "Chronicles (#1975): 3 book stories rest on A Wiki of Ice and Fire’s cached synopses of Bran I, II and III (276, 285, 306) and its cached cave page; 2 show stories on the Game of Thrones Wiki’s Hodor page and its synopsis of “The Door”. Neither medium was read or viewed. A show story’s chapter only orders it (#852)."
     ]
   },
   "osha": {
@@ -6368,7 +6379,11 @@
       "https://gameofthrones.fandom.com/wiki/The_Children",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_4",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_13",
-      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_34"
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_34",
+      "https://awoiaf.westeros.org/index.php/Coldhands",
+      "https://gameofthrones.fandom.com/wiki/The_Door",
+      "https://gameofthrones.fandom.com/wiki/Blood_of_My_Blood",
+      "https://gameofthrones.fandom.com/wiki/The_Winds_of_Winter"
     ],
     "unverified": [
       "Book gate 95 (Bran III): she and Jojen are greeted at the harvest feast in their father's name. Neither the episodes nor the books were viewed; book chapters are from A Wiki of Ice and Fire's chapter summaries and character lists, read through Firecrawl, which do not say whether a name is said in speech or narration.",
@@ -6380,7 +6395,8 @@
       "Stage 4 (#1752): status captured at 34 and alive at 35, the show's alone, as Bran's; chapter 276 only orders them. Neither the episodes nor the books were viewed.",
       "Chronicles (#1776): the show stories (40 / 344) rest on the Game of Thrones Wiki’s season-4 episode synopses; the episodes were not viewed.",
       "Stage 6 (#1986), pins checked, none moved. She defends Hodor and her brother at the cave in Bran II (285) and is there in Bran III (306); no chapter has her end her brother's life, so her show story at 40 stays ordered at 344. Neither the episodes nor the books were viewed (#1986).",
-      "#2391: filed at no place: the books meet her at the harvest feast in Winterfell (chapter 95), the show in the woods of the North (episode 22)."
+      "#2391: filed at no place: the books meet her at the harvest feast in Winterfell (chapter 95), the show in the woods of the North (episode 22).",
+      "Chronicles (#1975): 3 book stories rest on A Wiki of Ice and Fire’s cached synopses of Bran I and III (276, 306), its cached Coldhands page (285) and the Ice and Fire Wiki’s Meera page; 4 show stories on the Game of Thrones Wiki’s Meera page and its season-6 synopses. Her 52 show story sits at 344: the episode page lists Bran III for Bran’s vision, which she is not in (owner check)."
     ]
   },
   "jojen-reed": {
@@ -6407,7 +6423,8 @@
       "https://gameofthrones.fandom.com/wiki/The_Children",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_4",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_13",
-      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_34"
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_34",
+      "https://awoiaf.westeros.org/index.php/Cave_of_the_three-eyed_crow"
     ],
     "unverified": [
       "Book gate 95 (Bran III): he and Meera are greeted at the harvest feast in their father's name. Neither the episodes nor the books were viewed; book chapters are from A Wiki of Ice and Fire's chapter summaries and character lists, read through Firecrawl, which do not say whether a name is said in speech or narration.",
@@ -6421,7 +6438,8 @@
       "Stage 4 (#1752): status captured at 34 and alive at 35, the show's alone, as Bran's; chapter 276 only orders them. His show death at 40 was already filed. Neither the episodes nor the books were viewed.",
       "Chronicles (#1776): the show stories (40 / 344) rest on the Game of Thrones Wiki’s season-4 episode synopses; the episodes were not viewed.",
       "Stage 6 (#1986), pins checked, none moved. He reaches the cave in Bran II (285) and is alive, weak and brooding, in Bran III (306; A Wiki of Ice and Fire, Jojen Reed, cited to Chapters 13 and 34), so his show death at 40 stays ordered at 344. Neither the episodes nor the books were viewed (#1986).",
-      "#2391: filed at no place: the books meet him at the harvest feast in Winterfell (chapter 95), the show in the woods of the North (episode 22)."
+      "#2391: filed at no place: the books meet him at the harvest feast in Winterfell (chapter 95), the show in the woods of the North (episode 22).",
+      "Chronicles (#1975): 3 book stories rest on A Wiki of Ice and Fire’s cached synopses of Bran I and II (276, 285), its cached cave page (306) and the Ice and Fire Wiki’s Meera page. The chapters were not read. The show has no Jojen after episode 40."
     ]
   },
   "ramsay-snow": {
@@ -9086,7 +9104,8 @@
       "Drawing (#1760): the great elk he rides, side on, with its antlers as the accent. At his gate Gilly says he brought her and Sam there on his elk (A Wiki of Ice and Fire, Coldhands, quote cited to Chapter 56); the Appearance section has him ride a great elk (Chapter 46). Only the animal is drawn: his black hands and his face, which A Dance with Dragons ties to his being dead, stay out. The elk's shape and antlers are drawn by eye. Books not viewed.",
       "Chronicles (#1776): the book stories (30 / 200) rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords and its cached character pages, or the Ice and Fire Wiki’s; the chapters’ own text was not read.",
       "Stage 6 (#1951): books-only role \"Guide to Bran Stark and his companions beyond the Wall\" at 276 (Bran I of A Dance with Dragons, Chapter 4); \"Oathkeeper\" (34), the first episode to list Bran I, only orders it. Books-only role \"Rider in black, left outside the cave beyond the Wall\" at 285 (Bran II, Chapter 13: the cave's wards keep him out when the others go in); \"Blood of My Blood\" (56), which lists Bran II, only orders it. Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter synopses and pages, show facts from the Game of Thrones Wiki (#1951).",
-      "#2082: filed at no place: he is first met beyond the Wall (chapter 190), in a place no page read names, and he cannot enter the Nightfort."
+      "#2082: filed at no place: he is first met beyond the Wall (chapter 190), in a place no page read names, and he cannot enter the Nightfort.",
+      "Chronicles (#1975): 2 book stories rest on A Wiki of Ice and Fire’s cached Coldhands page and its synopses of Bran I and II (276, 285), ordered at 51 and 56 by the step rule. The chapters were not read."
     ]
   },
   "cotter-pyke": {
@@ -9125,7 +9144,9 @@
       "https://awoiaf.westeros.org/index.php/Brynden_Rivers",
       "https://awoiaf.westeros.org/index.php/Cave_of_the_three-eyed_crow",
       "https://iceandfire.fandom.com/wiki/Three-Eyed_Crow",
-      "https://gameofthrones.fandom.com/wiki/Brynden_Rivers"
+      "https://gameofthrones.fandom.com/wiki/Brynden_Rivers",
+      "https://gameofthrones.fandom.com/wiki/Bran_Stark",
+      "https://gameofthrones.fandom.com/wiki/Oathbreaker"
     ],
     "unverified": [
       "Show gate 40 (\"The Children\"): the synopsis has Bran ask the old man in the roots whether he is the Three-Eyed Raven of his visions, and he says he is; reported, not quoted (owner check). The name is said earlier as the figure Bran and Jojen seek, but he is first seen in the flesh here; the dream figure of earlier seasons was left out by stages 1 to 3.",
@@ -9139,7 +9160,8 @@
       "Stage 6 (#1986), books only: role \"Greenseer in the cave beyond the Wall, once a lord named Brynden\" at 306, Bran III: he tells Bran the name his mother gave him (A Wiki of Ice and Fire, Brynden Rivers, quote cited to Chapter 34) and that he was once a lord (Chapter 34, synopsis). \"Home\" (52), which lists Bran III, only orders it. Neither the episodes nor the books were viewed (#1986).",
       "Drawing (#1952): the show-only death at 55 / 344 is a stage. The pale root is cut short under the roof and its length lies on the floor under the empty seat; the rest of the throne is unchanged. The Game of Thrones Wiki's Brynden Rivers page has the Night King kill him in his chamber in \"The Door\" (55). The cut and where the root lies are a composition, by eye; how he dies is not drawn. The books leave him alive, so chapter 344 only orders the stage. The episode was not viewed.",
       "Tint (#1981, owner decision Q1): ivory to lavender; ivory, the ink itself, did not show on the pale root. Stage at 55 / 344 redrawn (#1981, P6), the show's alone: the throne's roots broken off at seat height, their stumps hatched, the ends hanging from the roof, and the cut pale root lying in a long curve across the floor in front of the seat, the accent. Game of Thrones Wiki, The Door (55). Grade B. Neither the episodes nor the books were viewed; every shape is drawn by eye.",
-      "#2082: filed at no place: the cave beyond the Wall has no record."
+      "#2082: filed at no place: the cave beyond the Wall has no record.",
+      "Chronicles (#1975): 1 book story rests on A Wiki of Ice and Fire’s cached synopsis of Bran III (306) and its Three-eyed crow page, ordered at 52; 3 show stories on the Game of Thrones Wiki’s Bran page and its synopses of “Home”, “Oathbreaker” and “The Door”. Neither medium was read or viewed. A show story’s chapter only orders it (#852)."
     ]
   },
   "mag-the-mighty": {
@@ -10659,7 +10681,8 @@
       "Italian: \"Re della Notte\", Italian Wikipedia's page of that name.",
       "Drawing (#1952): his crystal falx stood on its point in the snow, the blade curving forward, its edge the accent. The Game of Thrones Wiki's Night King page says the falx he has in season 6 curves forward, unlike his lieutenants' straight blades, and that he kills the three-eyed crow with it in the cave in \"The Door\" (55), his gate. The hilt, the guard, the facets, the frost and the pose are by eye. Tint: azure, not the ice filed with the record, because an ice accent does not stand out against the ink (owner check). No crown of horns is drawn: no page read calls his head a crown. The episode was not viewed.",
       "Log (#1951 review round 1): it says the children turn a captive man into the first White Walker, not that the man is the Night King; the Game of Thrones Wiki says the episode leaves that unclear and only the \"Inside the Episode\" featurette states it.",
-      "#2082: filed at no place: he is first glimpsed in Bran's vision (episode 32), then seen in the Land of Always Winter (episode 34), which has no record."
+      "#2082: filed at no place: he is first glimpsed in Bran's vision (episode 32), then seen in the Land of Always Winter (episode 34), which has no record.",
+      "Chronicles (#1975): 1 show story rests on the Game of Thrones Wiki’s Night King page and its synopsis of “The Door”; the episode was not viewed. No book chapter adapts it, so 344 orders it."
     ]
   },
   "leaf": {

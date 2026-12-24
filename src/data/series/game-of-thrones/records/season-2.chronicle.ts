@@ -3233,6 +3233,63 @@ export const season2Chronicles = {
         en: 'Meera begs [[jojen-reed|Jojen]], sick and failing, to keep going, as [[bran-stark|Bran]] finds the heart tree of his visions. The dead burst from the snow, and Meera fights them while [[hodor|Hodor]] is too frightened to fight. Jojen is stabbed again and again. A girl at the cave mouth tells Meera to leave Jojen if she wants to live. Weeping, Meera cuts her brother’s throat. In the cave Meera reproaches the [[three-eyed-crow|Three-Eyed Raven]] for her brother’s death, and the old man answers that Jojen knew he would die and came anyway.',
       },
     ),
+    // The sixth stage, beyond the Wall (#1975).
+    inBooks(
+      [51, 276],
+      { it: 'Nessun fiato nel gelo', en: 'No breath in the cold' },
+      {
+        it: 'Meera attraversa la Foresta Stregata con [[bran-stark|Bran]], [[hodor|Hodor]], il fratello [[jojen-reed|Jojen]] e [[coldhands|Manifredde]], che li guida verso il corvo con tre occhi. Meera non si fida della loro guida. Fa notare di non aver mai visto il fiato di Manifredde, nemmeno nel gelo, e che Manifredde non mangia, non beve e non dorme. Quando Manifredde spiega perché ha le mani nere, Meera pretende di vedere il viso sotto la sua sciarpa, ma Manifredde rifiuta. Meera chiede poi chi sia il corvo con tre occhi. Un amico, risponde Manifredde, e l’ultimo veggente verde.',
+        en: 'Meera crosses the haunted forest with [[bran-stark|Bran]], [[hodor|Hodor]], her brother [[jojen-reed|Jojen]] and [[coldhands|Coldhands]], who guides them toward the three-eyed crow. Meera does not trust their guide. She points out that she has never seen Coldhands’ breath, even in the cold, and that he never eats, drinks or sleeps. When Coldhands explains why his hands are black, Meera demands to see the face under his scarf, and Coldhands refuses. Meera then asks who the three-eyed crow is. A friend, Coldhands answers, and the last greenseer.',
+      },
+    ),
+    inBooks(
+      [56, 285],
+      { it: 'Su per la collina', en: 'Up the hill' },
+      {
+        it: 'Quando l’alce muore, Meera aiuta [[coldhands|Manifredde]] a macellarlo, ma la carne finisce e il gruppo si indebolisce per la fame e il freddo. Nella salita verso la grotta Meera deve sorreggere il fratello [[jojen-reed|Jojen]]. Vicino all’ingresso dei morti sbucano dalla neve e si gettano su [[hodor|Hodor]] e [[bran-stark|Bran]]. Meera combatte i non morti al fianco di Manifredde e aiuta gli altri a raggiungere la grotta, e i morti vengono dati alle fiamme. Una dei figli della foresta conduce Meera e i suoi compagni all’interno, dove Manifredde non può seguirli.',
+        en: 'When the elk dies, Meera helps [[coldhands|Coldhands]] butcher it, but the meat runs out, and the party grows weak with hunger and cold. On the climb to the cave Meera has to hold up her brother [[jojen-reed|Jojen]]. Near the entrance dead men burst out of the snow and fall on [[hodor|Hodor]] and [[bran-stark|Bran]]. Meera fights the wights alongside Coldhands and helps get the others to the cave, and the dead are set on fire. A child of the forest leads Meera and her companions inside, where Coldhands cannot follow.',
+      },
+    ),
+    inBooks(
+      [52, 306],
+      { it: 'Nomi per i figli della foresta', en: 'Names for the children' },
+      {
+        it: 'Nella grotta i figli della foresta hanno nomi che nessun essere umano saprebbe pronunciare, così [[bran-stark|Bran]] e Meera danno ad alcuni di loro dei nomi nuovi. Meera fa del suo meglio per tenere alto il morale di Bran e del fratello [[jojen-reed|Jojen]], che si fa triste e serio ed è ancora scosso da tremori. Una dei figli della foresta avverte i visitatori di non spingersi troppo in là nella grotta: nemmeno i figli della foresta, che ci vivono da tempo immemorabile, ne hanno esplorato ogni passaggio. Intanto Bran si addestra con il [[three-eyed-crow|corvo con tre occhi]].',
+        en: 'In the cave the children of the forest have names no human could pronounce, so [[bran-stark|Bran]] and Meera give some of them names of their own. Meera tries to keep Bran and her brother [[jojen-reed|Jojen]] cheerful, though Jojen turns gloomy and grave and is still shaken by fits. One of the children warns the visitors not to wander too far into the cave: even the children, who have lived there for ages, have not explored every passage. Meanwhile Bran trains with the [[three-eyed-crow|three-eyed crow]].',
+      },
+    ),
+    onScreen(
+      [52, 344],
+      { it: 'All’ingresso della grotta', en: 'At the mouth of the cave' },
+      {
+        it: 'Meera siede fuori dalla grotta, ancora in lutto per il fratello [[jojen-reed|Jojen]]. Quando [[hodor|Hodor]] le porta [[bran-stark|Bran]], Meera dice di non sopportare di restare con le mani in mano mentre la guerra si avvicina. Bran le ricorda che fuori non c’è più alcun posto sicuro, ma Meera lo tiene a distanza, e Hodor riporta Bran dentro. Poi una dei Figli della Foresta dice a Meera che Bran avrà bisogno di lei quando lascerà l’albero, e che deve proteggerlo.',
+        en: 'Meera sits outside the cave, still grieving for her brother [[jojen-reed|Jojen]]. When [[hodor|Hodor]] carries [[bran-stark|Bran]] out to her, Meera says she cannot bear doing nothing while the war draws near. Bran replies that nowhere outside is safe any more, but Meera keeps him at a distance, and Hodor takes Bran back in. Then one of the Children of the Forest tells Meera that Bran will need her when he leaves the tree, and that she must protect him.',
+      },
+    ),
+    onScreen(
+      [55, 344],
+      { it: 'La fuga dalla grotta', en: 'The flight from the cave' },
+      {
+        it: 'Svegliata dall’urlo di [[bran-stark|Bran]], Meera apprende dal [[three-eyed-crow|Corvo con tre occhi]] che il [[night-king|Re della Notte]] ha marchiato Bran e ora può raggiungere la grotta. All’ingresso vede arrivare l’esercito dei morti. Mentre Bran è perso in una visione, i morti fanno irruzione, e Meera uccide un Estraneo con una lancia di vetro di drago e combatte al fianco dei Figli della Foresta. Grida a Bran di entrare nella mente di [[hodor|Hodor]], e Hodor trascina Bran lungo un tunnel su una slitta. Alla porta in fondo Meera prende la slitta e grida a Hodor di tenere la porta. Hodor la tiene chiusa contro i morti, mentre Meera fugge nella neve con Bran.',
+        en: 'Woken by [[bran-stark|Bran]]’s scream, Meera learns from the [[three-eyed-crow|Three-Eyed Raven]] that the [[night-king|Night King]] has marked Bran and can now reach the cave. At the entrance she sees the army of the dead coming. While Bran is lost in a vision, the dead break in, and Meera kills a White Walker with a dragonglass spear and fights beside the Children of the Forest. She shouts at Bran to enter [[hodor|Hodor]], and Hodor drags Bran down a tunnel on a sled. At the far door Meera takes the sled and shouts at Hodor to hold the door. Hodor holds it against the dead while Meera escapes into the snow with Bran.',
+      },
+    ),
+    onScreen(
+      [56, 344],
+      { it: 'Troppo stanca per combattere', en: 'Too tired to fight' },
+      {
+        it: 'Meera trascina nella neve la slitta con [[bran-stark|Bran]], sempre più sfinita, mentre lui è preda delle visioni. Quando i morti li raggiungono, Bran si risveglia, e Meera, troppo esausta per combattere, gli chiede scusa. Un cavaliere incappucciato con una catena infuocata uccide i non morti e porta via i due sul suo cavallo. All’accampamento Meera chiede al cavaliere perché li abbia aiutati. Lui risponde che lo ha mandato il [[three-eyed-crow|Corvo con tre occhi]], poi mostra il viso: è [[benjen-stark|Benjen]], lo zio di Bran, salvato dai Figli della Foresta dopo che un Estraneo lo aveva trafitto.',
+        en: 'Meera drags the sled with [[bran-stark|Bran]] through the snow, wearier with every step, while he is caught in visions. When the dead catch up, Bran wakes, and Meera, too spent to fight, tells Bran she is sorry. A hooded rider with a flaming chain kills the wights and takes the two of them away on his horse. At their camp Meera asks the rider why he helped them. He says the [[three-eyed-crow|Three-Eyed Raven]] sent him, then shows his face: he is Bran’s uncle [[benjen-stark|Benjen]], saved by the Children of the Forest after a White Walker stabbed him.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'In vista della Barriera', en: 'In sight of the Wall' },
+      {
+        it: '[[benjen-stark|Benjen]] porta Meera e [[bran-stark|Bran]] presso un albero-diga in vista della Barriera, e non va oltre. Spiega che gli antichi incantesimi della Barriera impediscono ai morti di passare, e che lui è uno di loro. Poi riparte per continuare a combattere per i vivi. Meera chiede a Bran se sia pronto, e Bran risponde che deve esserlo, ora che è il Corvo con tre occhi. Meera osserva, guardinga, mentre Bran posa la mano sull’albero e scivola in un’altra visione.',
+        en: '[[benjen-stark|Benjen]] brings Meera and [[bran-stark|Bran]] to a weirwood within sight of the Wall, and goes no farther. The old spells of the Wall keep the dead from passing, Benjen explains, and he is one of the dead. He rides off to keep fighting for the living. Meera asks Bran whether he is ready, and Bran answers that he must be, now that he is the Three-Eyed Raven. Meera watches warily as Bran lays his hand on the tree and slips into another vision.',
+      },
+    ),
   ],
   'jojen-reed': [
     inBooks(
@@ -3332,6 +3389,31 @@ export const season2Chronicles = {
       {
         it: 'Malato e sfinito, Jojen crolla nella neve proprio mentre [[bran-stark|Bran]] scorge l’albero del cuore che ha visto nelle visioni. I morti escono dal ghiaccio e afferrano Jojen per le caviglie. Un non morto trafigge Jojen più volte prima che [[meera-reed|Meera]] riesca a respingerlo. Una bambina all’ingresso della grotta dice a Meera che Jojen è perduto, e Jojen implora la sorella di salvarsi. Meera taglia la gola a Jojen, e la bambina brucia il corpo del ragazzo. Nella grotta il [[three-eyed-crow|Corvo con tre occhi]] dice a Meera che Jojen ha sempre saputo che sarebbe morto per portare lì Bran.',
         en: 'Sick and exhausted, Jojen collapses in the snow just as [[bran-stark|Bran]] sees the heart tree of his visions. The dead rise from the ice and grab Jojen’s ankles. A wight stabs Jojen again and again before [[meera-reed|Meera]] can drive it off. A girl at the cave mouth tells Meera that Jojen is lost, and Jojen urges his sister to save herself. Meera cuts Jojen’s throat, and the girl burns the body. In the cave the [[three-eyed-crow|Three-Eyed Raven]] tells Meera that Jojen always knew he would die bringing Bran there.',
+      },
+    ),
+    // The sixth stage, beyond the Wall (#1975).
+    inBooks(
+      [51, 276],
+      { it: 'Il rifiuto del cibo', en: 'Refusing to eat' },
+      {
+        it: 'Jojen è sempre più debole e malato mentre [[coldhands|Manifredde]] guida il gruppo attraverso la Foresta Stregata. Nel villaggio abbandonato dove si riparano rifiuta di mangiare, e dice alla sorella [[meera-reed|Meera]] che non morirà quel giorno. Quando [[bran-stark|Bran]] chiede chi fossero i nemici di cui Manifredde si è occupato, solo Jojen presta attenzione, anche se Bran sa già che erano confratelli dei Guardiani della notte. Meera chiede a Jojen se abbia visto in sogno il corvo con tre occhi, e Jojen risponde che sono arrivati troppo lontano per tornare indietro.',
+        en: 'Jojen grows weaker and sicker as [[coldhands|Coldhands]] leads the party through the haunted forest. At the abandoned village where they shelter he refuses to eat, and tells his sister [[meera-reed|Meera]] that he will not die that day. When [[bran-stark|Bran]] asks who the foes Coldhands has dealt with were, only Jojen pays attention, though Bran already knows they were brothers of the Night’s Watch. Meera asks Jojen whether he has dreamed of the three-eyed crow, and Jojen answers that they have come too far to go back.',
+      },
+    ),
+    inBooks(
+      [56, 285],
+      { it: 'Sorretto fino alla grotta', en: 'Carried up the hill' },
+      {
+        it: 'Ormai Jojen è il più debole del gruppo, che ha finito l’ultima carne dell’alce. Nella salita verso la grotta la sorella [[meera-reed|Meera]] deve reggerne gran parte del peso. Quando i non morti sbucano dalla neve vicino all’ingresso, [[bran-stark|Bran]], afferrato dai morti, cerca di avvisare Jojen e Meera più in basso sul pendio. Meera e [[coldhands|Manifredde]] respingono i morti e aiutano a portare dentro Jojen, Bran e [[hodor|Hodor]], dove una dei figli della foresta li conduce in fondo alla collina.',
+        en: 'By now Jojen is the weakest of the party, which has eaten the last of the elk. On the climb to the cave his sister [[meera-reed|Meera]] has to bear much of his weight. When wights burst out of the snow near the entrance, [[bran-stark|Bran]], seized by the dead, tries to shout a warning to Jojen and Meera, who are still lower on the slope. Meera and [[coldhands|Coldhands]] fight off the dead and help bring Jojen, Bran and [[hodor|Hodor]] inside, where a child of the forest leads them deep under the hill.',
+      },
+    ),
+    inBooks(
+      [52, 306],
+      { it: 'Lo sguardo verso la foresta', en: 'Looking out at the forest' },
+      {
+        it: 'Nella grotta Jojen si fa triste e serio, ed è ancora scosso da tremori. Mentre [[bran-stark|Bran]] impara dal [[three-eyed-crow|corvo con tre occhi]], anche Jojen esplora i passaggi, ma è sempre più cupo e spesso si ferma all’ingresso della grotta a guardare verso la Foresta Stregata. La sorella [[meera-reed|Meera]] fa del suo meglio per tenere alto il morale di Jojen e di Bran.',
+        en: 'In the cave Jojen turns gloomy and grave, and the fits of shaking have not left him. While [[bran-stark|Bran]] learns from the [[three-eyed-crow|three-eyed crow]], Jojen explores the passages too, but he grows ever more sullen and often stands at the cave’s mouth, looking out toward the haunted forest. His sister [[meera-reed|Meera]] tries to cheer both Jojen and Bran.',
       },
     ),
   ],
