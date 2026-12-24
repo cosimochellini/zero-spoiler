@@ -81,6 +81,6 @@ export function bookmarkedPageProblem(page, response) {
     response.html.includes(`/og/${slug}/${locale}/${id}.png`)
     || (NO_CARD.has(kind) && sent.some((sentId) => sentId === id))
   return open ? null : (
-      `is under fog at episode ${ep}: raise the bookmark or pick another record in SAMPLES`
+      `is under fog at episode ${ep}: raise the bookmark or pick another record in scripts/design-gate.samples.mjs`
     )
 }

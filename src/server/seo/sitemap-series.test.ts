@@ -151,10 +151,11 @@ describe('a sitemap with more than one series', () => {
       `<loc>${SITE_ORIGIN}/test-series/it/factions/test-faction</loc>\n    <xhtml:link`,
     )
     expect(xml).not.toContain('/og/test-series/en/test-faction')
-    expect(xml.match(/<loc>[^<]*\/en\/factions\/[^<]*<\/loc>/gu)).toHaveLength(
-      1,
-    )
+    expect(
+      xml.match(/<loc>[^<]*\/test-series\/en\/factions\/[^<]*<\/loc>/gu),
+    ).toHaveLength(1)
     expect(xml).not.toContain(`${SITE_ORIGIN}/one-piece/en/factions`)
+    expect(xml).not.toContain(`${SITE_ORIGIN}/game-of-thrones/en/factions`)
   })
 
   it('lists the abilities of a series that files the kind', async () => {

@@ -11,7 +11,6 @@ import { type Reader, readerFor } from './reader.server'
 /**
  * Hunter x Hunter's factions and who is in each (#2020), against pins taken
  * from the inventory, `docs/content-provenance/hunter-x-hunter-factions.md`.
- * The pages are not open yet (#2022), so the readers behind them are asked.
  */
 
 const { archive } = loadedSeries('hunter-x-hunter')

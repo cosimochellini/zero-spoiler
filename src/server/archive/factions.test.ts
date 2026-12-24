@@ -3,7 +3,6 @@ import { describe, expect, it } from 'vitest'
 import type { Entity, SeriesArchive } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
-import { HUNTER_X_HUNTER_SERIES } from '~/lib/progress/series'
 import type { Source } from '~/lib/progress/spoiler'
 import type { CharacterView, CoveredRecord } from '~/lib/view/records'
 import {
@@ -632,7 +631,14 @@ describe('a character’s links to their factions', () => {
   })
 
   it('are none in a series that has not opened the pages', () => {
-    const shut = { ...ARCHIVE, series: HUNTER_X_HUNTER_SERIES }
+    const { features } = ARCHIVE.series
+    const shut = {
+      ...ARCHIVE,
+      series: {
+        ...ARCHIVE.series,
+        features: { ...features, factionPages: false },
+      },
+    }
 
     expect(factsAt('captain', 10, shut)).toStrictEqual({
       factions: undefined,

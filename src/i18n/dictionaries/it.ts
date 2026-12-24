@@ -87,11 +87,11 @@ export const itDictionary: Dictionary = {
   'trial.leave': 'Esci dalla prova',
 
   'visitor.record':
-    'Vedi {name} com’era alla prima apparizione ({at}). Il resto rimane nella nebbia.',
+    'Vedi {name} alla prima apparizione ({at}). Il resto rimane nella nebbia.',
   'visitor.arc':
     'Vedi {name} com’era alla prima apparizione ({at}). Quello che vi compare per la prima volta è visibile fino all’episodio {episode} e al capitolo {chapter}. Il resto rimane nella nebbia.',
   'visitor.faction':
-    'Vedi {name} com’era alla prima apparizione ({at}). I membri sono visibili fino all’episodio {episode} e al capitolo {chapter}. Il resto rimane nella nebbia.',
+    'Vedi {name} alla prima apparizione ({at}). I membri sono visibili fino all’episodio {episode} e al capitolo {chapter}. Il resto rimane nella nebbia.',
   'visitor.list':
     'Senza segnalibro è visibile solo l’inizio della storia. Il resto rimane nella nebbia.',
   'visitor.listEmpty':

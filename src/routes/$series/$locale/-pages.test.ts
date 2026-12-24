@@ -252,13 +252,11 @@ describe('the pages a series declares', () => {
     })
   })
 
-  it('gives the faction pages to a series that opens them, and to none yet', async () => {
-    const opened: Series = {
-      ...HUNTER_X_HUNTER_SERIES,
-      features: { ...HUNTER_X_HUNTER_SERIES.features, factionPages: true },
-    }
-    vi.mocked(seriesDescription).mockResolvedValue(opened)
-    vi.mocked(seriesCopy).mockResolvedValue(copyOf(opened, 'en'))
+  it('gives the faction pages to Hunter x Hunter alone (#2022)', async () => {
+    vi.mocked(seriesDescription).mockResolvedValue(HUNTER_X_HUNTER_SERIES)
+    vi.mocked(seriesCopy).mockResolvedValue(
+      copyOf(HUNTER_X_HUNTER_SERIES, 'en'),
+    )
 
     await expect(isNotFound('/hunter-x-hunter/en/factions')).resolves.toBe(
       false,
@@ -267,8 +265,10 @@ describe('the pages a series declares', () => {
       isNotFound('/hunter-x-hunter/en/factions/any-id'),
     ).resolves.toBe(false)
     expect(
-      SERIES.filter(({ description }) => hasPage(description, 'factions')),
-    ).toStrictEqual([])
+      SERIES.map(({ description }) => description)
+        .filter((description) => hasPage(description, 'factions'))
+        .map(({ slug }) => slug),
+    ).toStrictEqual(['hunter-x-hunter'])
   })
 
   it('gives the abilities page to a series that files the kind', () => {

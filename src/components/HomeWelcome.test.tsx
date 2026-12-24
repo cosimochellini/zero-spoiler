@@ -23,7 +23,7 @@ describe('HomeWelcome', () => {
     },
     {
       series: HUNTER_X_HUNTER_SERIES,
-      pages: ['characters', 'places', 'arcs', 'abilities', 'ranks'],
+      pages: ['characters', 'places', 'arcs', 'factions', 'abilities', 'ranks'],
     },
   ])(
     'points only to the pages $series.slug declares',

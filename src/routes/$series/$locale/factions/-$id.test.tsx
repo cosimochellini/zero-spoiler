@@ -12,7 +12,7 @@ import { ep, renderUnderSeries } from '~/test/providers'
 import { FactionBands } from './-$id.bands'
 import { FactionStage } from './-$id.stage'
 
-/** A faction's page (#2005) drawn from the fixture: no series files one yet. */
+/** A faction's page (#2005) drawn from the fixture, which shows every band. */
 
 /** What a page is drawn from. */
 interface PageAsk {

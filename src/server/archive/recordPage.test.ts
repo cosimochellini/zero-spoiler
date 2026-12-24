@@ -132,7 +132,7 @@ describe('a record page before its record', () => {
   it.each(
     [
       ...LOADED_SERIES,
-      // No series files a faction yet (#2005).
+      // Its factions show every rule of who is a member (#2005).
       { archive: FACTION_ARCHIVE, slug: 'the factions’ fixture' },
     ].flatMap(({ archive, slug }) =>
       UNITS.map((unit) => ({ archive, slug, unit })),
