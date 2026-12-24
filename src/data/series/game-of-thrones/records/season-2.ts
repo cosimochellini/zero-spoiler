@@ -3965,9 +3965,9 @@ export const season2: ThronesSaga = {
         { episode: 18, chapter: 142, source: 'chapter', value: 'alive' },
         // Stage 4 (#1752): Janos Slynt brings him out, a captive, to say Jon
         // killed Qhorin, in Jon IX (chapter 213), the first chapter that has
-        // him held. That Cotter Pyke took him near the Long Barrow is told
-        // later, in Jon X (chapter 217; A Wiki of Ice and Fire, Lord of
-        // Bones). Episode 39 only orders it.
+        // him held. That Cotter Pyke took him near Long Barrow is told later,
+        // in Jon X (chapter 217; A Wiki of Ice and Fire, Lord of Bones).
+        // Episode 39 only orders it.
         { episode: 39, chapter: 213, source: 'chapter', value: 'captured' },
         // Burned at Castle Black under a glamour as Mance Rayder, which
         // Melisandre I of A Dance with Dragons (chapter 303) tells, filed

@@ -9237,7 +9237,9 @@ export const season1: ThronesSaga = {
         // where he is one of Renly's Rainbow Guard and escorts Catelyn to the
         // sept (A Wiki of Ice and Fire, Chapter 31 and Robar Royce). He is
         // at the feast of Catelyn II (96), but its synopsis does not say he
-        // belongs to the guard. Episode 14 only orders it.
+        // belongs to the guard. Episode 14 only orders it. No "former guard"
+        // step at Renly's death (107), unlike Loras and Brienne: Robar dies
+        // the same night, told in Tyrion VIII (110).
         {
           episode: 14,
           chapter: 105,
