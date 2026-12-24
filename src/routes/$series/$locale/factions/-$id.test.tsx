@@ -61,6 +61,9 @@ async function draw(
   )
 }
 
+/** The one block that stands for the covered members. */
+const FOG = { en: /later in the story/u, it: /più avanti/u }
+
 const headings = (): (null | string)[] =>
   screen.getAllByRole('heading').map(({ textContent }) => textContent)
 
@@ -83,6 +86,7 @@ describe('a faction’s page', () => {
       await draw(TROUPE.id, 27, locale)
 
       expect(headings()).toStrictEqual([TROUPE.name[locale], ...bands])
+      expect(screen.getByText(FOG[locale])).toBeVisible()
       expect(screen.getByRole('link', { name: ranks })).toHaveAttribute(
         'href',
         `/hunter-x-hunter/${locale}/ranks#ranks-phantom-troupe`,
@@ -108,8 +112,8 @@ describe('a faction’s page', () => {
     async (locale) => {
       const { container } = await draw(FAMILY.id, 39, locale)
 
-      expect(container.getHTML()).not.toContain(FAMILY.name[locale])
-      expect(container.getHTML()).not.toContain(FAMILY.id)
+      expect(container.outerHTML).not.toContain(FAMILY.name[locale])
+      expect(container.outerHTML).not.toContain(FAMILY.id)
       expect(screen.getByRole('button')).toBeVisible()
     },
   )
