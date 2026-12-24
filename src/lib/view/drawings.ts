@@ -13,11 +13,15 @@ import { serialiseBookmark } from '~/lib/progress/episode'
 
 import type { Drawing, Stroke } from './records'
 
-/** Fetches the strokes of `ids` in `locale`, keyed by id. */
-export type Load = (
-  ids: string[],
-  locale: Locale,
-) => Promise<Record<string, Stroke[]>>
+/** Strokes by id, and the bookmark the server read them at. */
+export interface Loaded {
+  /** Serialised, empty for no bookmark; `null` when the server did not say. */
+  at: null | string
+  strokes: Record<string, Stroke[]>
+}
+
+/** Fetches the strokes of `ids` in `locale`. */
+export type Load = (ids: string[], locale: Locale) => Promise<Loaded>
 
 /**
  * How a page asks for the strokes a list left behind (`Drawing.deferred`).
@@ -28,6 +32,8 @@ export const DrawingsContext = createContext<Load | null>(null)
 
 /** One drawing to ask for: which, in what series and locale, at what bookmark. */
 interface Ask {
+  /** The page's bookmark, serialised; empty with none. */
+  at: string
   id: string
   load: Load
   locale: Locale
@@ -72,7 +78,17 @@ function store(
   }
 }
 
-/** One batch of one scope. A failed one is asked again when next near. */
+/** Lets a drawing on its way be asked for again. */
+function forget(scope: string, id: string): void {
+  asked.get(scope)?.delete(id)
+}
+
+/**
+ * One batch of one scope. A failed one is asked again when next near, and so
+ * is one read at another bookmark than the page's: the cookie moves before the
+ * page does (`BookmarkProvider`), and strokes filed under the bookmark the
+ * reader is leaving could be later than it allows (#2401).
+ */
 async function send(batch: Ask[]): Promise<void> {
   const [first] = batch
   if (first === undefined) {
@@ -80,16 +96,19 @@ async function send(batch: Ask[]): Promise<void> {
   }
 
   const ids = batch.map((one) => one.id)
-  let got: Record<string, Stroke[]>
+  let got: Loaded | null
   try {
     got = await first.load(ids, first.locale)
   } catch {
-    for (const id of ids) {
-      asked.get(first.scope)?.delete(id)
-    }
+    got = null
+  }
+  if (got?.at === first.at) {
+    store(first.scope, ids, got.strokes)
     return
   }
-  store(first.scope, ids, got)
+  for (const id of ids) {
+    forget(first.scope, id)
+  }
 }
 
 /** Sends every drawing asked for since the last task, a batch at a time. */
@@ -131,8 +150,9 @@ export interface DrawingResult {
 export function useDrawing(id: string, visual: Drawing): DrawingResult {
   const load = use(DrawingsContext)
   const { locale } = useLocale()
-  const { bookmark, series } = useBookmark()
-  const scope = `${series?.slug ?? ''} ${locale} ${bookmark === null ? '' : serialiseBookmark(bookmark)}`
+  const { bookmark, pending, series } = useBookmark()
+  const at = bookmark === null ? '' : serialiseBookmark(bookmark)
+  const scope = `${series?.slug ?? ''} ${locale} ${at}`
   const deferred = visual.deferred === true
 
   const here = useSyncExternalStore(
@@ -142,15 +162,21 @@ export function useDrawing(id: string, visual: Drawing): DrawingResult {
   )
 
   // Watched until the strokes are here, not only until the first ask: a
-  // batch that failed is asked again the next time the box comes near.
+  // batch that failed is asked again the next time the box comes near. Nothing
+  // is asked for while the bookmark moves, and what is on its way may be read
+  // at the new one, so the drawing is asked for afresh once the move is done.
   const waiting = deferred && here === undefined
   const ref = useCallback<RefCallback<Element>>(
     (box) => {
       if (!waiting || load === null || box === null) {
         return
       }
+      if (pending) {
+        forget(scope, id)
+        return
+      }
 
-      const next = { id, load, locale, scope }
+      const next = { at, id, load, locale, scope }
       if (typeof IntersectionObserver === 'undefined') {
         enqueue(next)
         return
@@ -169,7 +195,7 @@ export function useDrawing(id: string, visual: Drawing): DrawingResult {
         observer.disconnect()
       }
     },
-    [id, load, locale, scope, waiting],
+    [at, id, load, locale, pending, scope, waiting],
   )
 
   return { ref, strokes: here ?? [] }
