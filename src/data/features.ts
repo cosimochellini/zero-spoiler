@@ -166,7 +166,7 @@ export interface FillerFeature {
  * The groups a character stands with, read off the tags of their affiliation
  * entries: every series', whether or not the fruit album groups by them.
  */
-interface GroupTags<V extends Vocabulary> {
+export interface GroupTags<V extends Vocabulary> {
   /**
    * For one reader: the tags of the latest affiliation entry they have
    * reached, the same entry `latestOf` prints. `undefined` with none reached.

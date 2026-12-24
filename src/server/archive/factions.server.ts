@@ -57,17 +57,37 @@ export function factionMembers(faction: Entity, r: Reader): FactionMembers {
       ...r.archive.tagGatesOf(entity, id),
       ...(seated.get(entity.id) ?? []),
     ]
-    if (!r.sees(entity)) {
-      if (gates.some((gate) => opensWith(gate, entity, r))) {
-        members.covered.push(coveredOf(entity, r.archive))
-      }
-    } else if (gates.some((gate) => r.sees(gate))) {
-      const list = belongs(entity, id, r) ? members.current : members.former
-      list.push(characterOf(entity, r))
+    const standing = standingOf({ entity, gates, group: id }, r)
+    if (standing === 'covered') {
+      members.covered.push(coveredOf(entity, r.archive))
+    } else if (standing !== null) {
+      members[standing].push(characterOf(entity, r))
     }
   }
 
   return members
+}
+
+/** A character, a group, and the gate of each membership that joins them. */
+interface Membership {
+  entity: Entity
+  gates: Gated[]
+  group: string
+}
+
+/** The list a character goes in, if any (`factionMembers`). */
+function standingOf(
+  { entity, gates, group }: Membership,
+  r: Reader,
+): keyof FactionMembers | null {
+  if (!r.sees(entity)) {
+    return gates.some((gate) => opensWith(gate, entity, r)) ? 'covered' : null
+  }
+  if (gates.some((gate) => r.sees(gate))) {
+    return belongs(entity, group, r) ? 'current' : 'former'
+  }
+
+  return null
 }
 
 /** The gate of every holding of a group's seats, by its holder's id. */
