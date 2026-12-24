@@ -4360,7 +4360,7 @@ export const SEASON_2_PLACES: Record<
       it: 'Theon Greyjoy sbarca qui dopo anni lontano dalle isole, aspettandosi un’accoglienza che non riceve. Dal porto prosegue verso il castello di suo padre.',
       en: 'Theon Greyjoy lands here after years away from the islands, expecting a welcome he does not get. From the harbour he rides on to his father’s castle.',
     },
-    filedHere: [],
+    filedHere: ['asha-greyjoy', 'wex-pyke'],
   },
   'stony-shore': {
     form: 'coast',

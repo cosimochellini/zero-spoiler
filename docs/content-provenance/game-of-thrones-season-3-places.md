@@ -34,9 +34,10 @@ restated for the stage:
   dated `visits` entry with both pins; a destroyed, badly damaged or taken place
   also gets a drawing stage. A place filed earlier and only visited again gets
   nothing, as in stage 2.
-- **Filed here.** Each character is filed at one place: the show's when it is
-  filed, the book's when the show's is a road or a camp. Characters a cast group
-  has not filed yet are added by that group.
+- **Filed here.** Each character is filed at one place; one the two media meet
+  at different places is filed only where no reader who can open the place is
+  told wrong (#2082, #2391). Characters a cast group has not filed yet are added
+  by that group.
 - **Not viewed.** Neither the episodes nor the books were viewed. Show gates
   follow the Game of Thrones Wiki's synopses, Appearances pages and place pages;
   book gates follow A Wiki of Ice and Fire's chapter pages (the Place row of the
@@ -110,9 +111,9 @@ houses roofless).
   Daenerys IV (186) brings the army and takes the city, the visit and the stage
   at 29 / 186. The log holds at 152: one of the slaver cities. Episode 25's
   synopsis has the army head north to Yunkai in narration only, so the show gate
-  stays 27. Filed here: Grey Worm, Grazdan mo Eraz, Mero, Daario Naharis,
-  Prendahl na Ghezn. Owner check: the issue counts a taken place as a drawing
-  stage; the city is not damaged, so the stage only opens the gate.
+  stays 27. Filed here: Grazdan mo Eraz, Mero, Daario Naharis, Prendahl na
+  Ghezn. Owner check: the issue counts a taken place as a drawing stage; the
+  city is not damaged, so the stage only opens the gate.
 - `nightfort`: show 29, Sam names it to Gilly in "The Rains of Castamere"
   (quoted on the episode page), and "Mhysa" (30) sets the first scene there; the
   gate is the naming (filing-records §2, review round 1). Owner check: stage 2
@@ -129,8 +130,7 @@ houses roofless).
   Mance's host is coming down it (review round 2); Jon I (151), "along the
   Milkwater", is a dated step. The show sets Mance's camp in the Frostfangs,
   folded into the Skirling Pass in stage 2. Italian "Fiumelatte". Filed here:
-  Mance Rayder, Tormund, Orell, Styr, Dalla, Val and Jarl (#1638), met in
-  Mance's camp.
+  Mance Rayder, Tormund, Styr, Dalla, Val and Jarl (#1638), met in Mance's camp.
 - `maidenpool`: book 155, Jaime II, where the cook warns against following the
   Trident to Maidenpool (review round 3). Jaime III (165), the town deserted and
   sacked, is a dated visit and a books-only drawing stage. The show named it in

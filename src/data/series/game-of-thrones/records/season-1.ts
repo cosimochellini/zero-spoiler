@@ -10790,8 +10790,9 @@ export const season1: ThronesSaga = {
  * The log entry of every season-1 place, by the place's id, in its own words
  * (`../placeWords`). `filedHere` names the characters first met there; one
  * the two media meet at different places is filed only where no reader who
- * can open the place is told wrong (#2082, #2391). Yoren, met on the
- * Kingsroad, has none: roads are not filed.
+ * can open the place is told wrong (#2082, #2391). Yoren has none: the books
+ * meet him on the road north of Winterfell, and roads are not filed; the show
+ * first lists him at Castle Black.
  */
 export const SEASON_1_PLACES: Record<
   string,
@@ -10814,6 +10815,7 @@ export const SEASON_1_PLACES: Record<
       'will',
       'gared',
       'waymar-royce',
+      'jafer-flowers',
     ],
   },
   'winterfell': {
@@ -10930,8 +10932,6 @@ export const SEASON_1_PLACES: Record<
       'oswell-kettleblack',
       'lothor-brune',
       'high-sparrow',
-      'petyr-baelish',
-      'varys',
       'lancel-lannister',
       'hugh-of-the-vale',
       'balon-swann',
@@ -10939,7 +10939,6 @@ export const SEASON_1_PLACES: Record<
       'beric-dondarrion',
       'mhaegen',
       'arys-oakheart',
-      'mandon-moore',
       'hot-pie',
       'lommy',
       'jaqen-hghar',
@@ -11059,7 +11058,6 @@ export const SEASON_1_PLACES: Record<
       'chett',
       'othell-yarwyck',
       'othor',
-      'jafer-flowers',
       'thoren-smallwood',
     ],
     // The stage's attack (#1743): "The Watchers on the Wall" (episode 39)
@@ -11110,6 +11108,8 @@ export const SEASON_1_PLACES: Record<
     },
     filedHere: [
       'syrio-forel',
+      'petyr-baelish',
+      'varys',
       'pycelle',
       'janos-slynt',
       'olenna-tyrell',
@@ -11130,6 +11130,7 @@ export const SEASON_1_PLACES: Record<
       'osmund-kettleblack',
       'garlan-tyrell',
       'mace-tyrell',
+      'mandon-moore',
     ],
   },
   'vaes-dothrak': {
@@ -11446,12 +11447,7 @@ export const SEASON_1_PLACES: Record<
     },
     // Season 2 visits it (#1469): "The Night Lands" and Theon I (site
     // chapter 85), Theon comes home.
-    filedHere: [
-      'balon-greyjoy',
-      'asha-greyjoy',
-      'victarion-greyjoy',
-      'wex-pyke',
-    ],
+    filedHere: ['balon-greyjoy', 'victarion-greyjoy'],
     visits: [
       {
         episode: 12,
@@ -11665,17 +11661,16 @@ export const SEASON_1_PLACES: Record<
       en: 'It is a great lake in the Riverlands.',
     },
     filedHere: ['polliver', 'amory-lorch'],
-    // A Clash of Kings visits it (#1469): Arya IV (site chapter 88), Yoren's
-    // band in an abandoned town on its southern shore. The show's holdfast
-    // in episode 13 is not tied to the lake; episode 13 orders the visit.
+    // Both media visit it (#1469, #2391): Yoren's band in a holdfast by the
+    // lake, episode 13 (the Game of Thrones Wiki's Gods Eye page) and Arya IV
+    // (site chapter 88).
     visits: [
       {
         episode: 13,
         chapter: 88,
-        source: 'chapter',
         value: {
-          it: 'Il gruppo di reclute per i Guardiani della Notte guidato da Yoren si ripara in un villaggio abbandonato sulla riva meridionale del lago. Lì vengono attaccati da soldati Lannister.',
-          en: 'Yoren’s band of recruits for the Night’s Watch shelters in an empty town on the lake’s southern shore. Lannister soldiers attack them there.',
+          it: 'Il gruppo di reclute per i Guardiani della Notte guidato da Yoren si ripara in un fortino vicino al lago. Lì vengono attaccati da soldati Lannister.',
+          en: 'Yoren’s band of recruits for the Night’s Watch shelters in a holdfast by the lake. Lannister soldiers attack them there.',
         },
       },
     ],

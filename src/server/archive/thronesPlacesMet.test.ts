@@ -54,6 +54,7 @@ const MET: Record<string, string> = {
     will 1/1
     gared 1/1
     waymar-royce 1/1
+    jafer-flowers 8/53
   `,
   'winterfell': `
     opens 1/2
@@ -127,8 +128,6 @@ const MET: Record<string, string> = {
     oswell-kettleblack 35/212 book
     lothor-brune 41/236 book
     high-sparrow 43/262
-    petyr-baelish 3/19
-    varys 3/19
     lancel-lannister 3/31
     hugh-of-the-vale 4/30
     balon-swann 4/30 book
@@ -136,7 +135,6 @@ const MET: Record<string, string> = {
     beric-dondarrion 6/28
     mhaegen 5/36 show
     arys-oakheart 8/58 book
-    mandon-moore 19/52
     hot-pie 10/75
     lommy 31/75
     jaqen-hghar 12/79
@@ -188,7 +186,6 @@ const MET: Record<string, string> = {
     chett 5/42 book
     othell-yarwyck 7/49
     othor 8/53
-    jafer-flowers 8/53
     thoren-smallwood 11/80 book
   `,
   'dothraki-sea': `
@@ -215,6 +212,8 @@ const MET: Record<string, string> = {
   'red-keep': `
     opens 3/21
     syrio-forel 3/23
+    petyr-baelish 3/19
+    varys 3/19
     pycelle 3/21
     janos-slynt 4/28
     olenna-tyrell 22/150
@@ -235,6 +234,7 @@ const MET: Record<string, string> = {
     osmund-kettleblack 18/123 book
     garlan-tyrell 20/139 book
     mace-tyrell 32/139
+    mandon-moore 19/52
   `,
   'the-citadel': `
     opens 3/22
@@ -243,9 +243,7 @@ const MET: Record<string, string> = {
   'pyke': `
     opens 4/25
     balon-greyjoy 12/85
-    asha-greyjoy 12/98
     victarion-greyjoy 13/98 book
-    wex-pyke 13/98 book
   `,
   'street-of-steel': `
     opens 4/28
@@ -370,6 +368,11 @@ const MET: Record<string, string> = {
     craster 11/97
     gilly 15/97
     karl-tanner 34/276 show
+  `,
+  'lordsport': `
+    opens 12/85
+    asha-greyjoy 12/98
+    wex-pyke 13/98 book
   `,
   'bitterbridge': `
     opens 13/96 book
