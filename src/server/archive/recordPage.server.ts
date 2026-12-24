@@ -24,8 +24,8 @@ import { pageUnit, type Reader } from './reader.server'
 export interface Extras {
   ability: Debuted
   arc: object
-  faction: object
   character: Debuted & Pick<CharacterDetail, 'chronicle' | 'facts' | 'log'>
+  faction: object
   fruit: Debuted
     & Pick<FruitDetail, 'drawings' | 'history' | 'log' | 'saga' | 'sagaRail'>
   place: Debuted

@@ -1,13 +1,13 @@
 import type { Entity } from '~/data/types'
 import { type Gated, type Source, thresholdIn } from '~/lib/progress/spoiler'
-import type { RecordLink } from '~/lib/view/facts'
 import type {
   FactionBands,
   FactionIndexView,
   FactionMembers,
   FactionPage,
 } from '~/lib/view/factions'
-import type { WaypointView } from '~/lib/view/records'
+import type { RecordLink } from '~/lib/view/facts'
+import type { CharacterView, WaypointView } from '~/lib/view/records'
 
 import type { HeadKeys } from './head.server'
 import { powerPage, seatsHeldBy } from './power.server'
@@ -22,9 +22,10 @@ import { recordPage, type RecordPageOptions } from './recordPage.server'
 
 /**
  * What the factions' index, a faction's own page and a character's links to
- * their factions may say at one bookmark (#2005). A faction is a record whose id is one of the series' groups: the
- * id its members' affiliation entries tag, and its body of power's if it has
- * one (`~/data/factions.test` holds the three together).
+ * their factions may say at one bookmark (#2005). A faction is a record whose
+ * id is one of the series' groups: the id its members' affiliation entries
+ * tag, and its body of power's if it has one (`~/data/factions.test` holds the
+ * three together).
  */
 
 /** How many open tiles ship their drawings: a phone's first screen and more. */
@@ -120,10 +121,13 @@ export function factionBands(id: string, r: Reader): FactionBands | undefined {
   const asList = demo || r.bookmark !== null
   const ranks = asList && powerPage(r).bodies.some((body) => body.id === id)
 
+  const drawn = (list: CharacterView[], first: number): CharacterView[] =>
+    asList ? inlineFirst(list, first) : list
+
   return {
     covered,
-    current: asList ? inlineFirst(current, INLINE_MEMBERS) : current,
-    former: asList ? inlineFirst(former, INLINE_FORMER) : former,
+    current: drawn(current, INLINE_MEMBERS),
+    former: drawn(former, INLINE_FORMER),
     ...(demo && { demo }),
     ...(ranks && { ranks }),
   }
@@ -138,18 +142,15 @@ export function factionLinks(entity: Entity, r: Reader): RecordLink[] {
     return []
   }
 
-  // Every group their tags or their seats name, each once.
-  const groups = new Set([
-    ...(r.archive.factionsOf(r, entity) ?? []),
-    ...seatsHeldBy(entity, r).map(({ id }) => id),
-  ])
-
-  return [...groups].flatMap((id) => {
-    const faction = factionOf(id, r)
-    return faction !== undefined && r.sees(faction) && belongs(entity, id, r) ?
-        [{ id, name: faction.name[r.locale] }]
-      : []
-  })
+  return r.archive.entities.flatMap((record) =>
+    (
+      record.kind === 'faction'
+      && r.sees(record)
+      && belongs(entity, record.id, r)
+    ) ?
+      { id: record.id, name: record.name[r.locale] }
+    : [],
+  )
 }
 
 /**

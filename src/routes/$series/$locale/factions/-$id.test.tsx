@@ -108,8 +108,8 @@ describe('a faction’s page', () => {
     async (locale) => {
       const { container } = await draw(FAMILY.id, 39, locale)
 
-      expect(container.innerHTML).not.toContain(FAMILY.name[locale])
-      expect(container.innerHTML).not.toContain(FAMILY.id)
+      expect(container.getHTML()).not.toContain(FAMILY.name[locale])
+      expect(container.getHTML()).not.toContain(FAMILY.id)
       expect(screen.getByRole('button')).toBeVisible()
     },
   )

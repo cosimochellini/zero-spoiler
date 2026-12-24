@@ -22,11 +22,7 @@ import {
   inlineFirst,
   recordOf,
 } from './project.server'
-import {
-  atDemoEnd,
-  bookmarkPosition,
-  type Reader,
-} from './reader.server'
+import { atDemoEnd, bookmarkPosition, type Reader } from './reader.server'
 import { recordPage, type RecordPageOptions } from './recordPage.server'
 
 /**

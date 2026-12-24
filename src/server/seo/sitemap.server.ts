@@ -140,9 +140,9 @@ function suffixes(archive: ReaderArchive, regions: string[]): Suffix[] {
     ...(hasPage(series, 'factions') ?
       [
         { path: '/factions' },
-        ...entities
-          .filter(({ kind }) => kind === 'faction')
-          .map(({ id }) => ({ path: `/factions/${id}` })),
+        ...entities.flatMap(({ id, kind }) =>
+          kind === 'faction' ? { path: `/factions/${id}` } : [],
+        ),
       ]
     : []),
   ]

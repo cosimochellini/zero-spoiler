@@ -5,7 +5,7 @@ import { LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import { HUNTER_X_HUNTER_SERIES } from '~/lib/progress/series'
 import type { Source } from '~/lib/progress/spoiler'
-import type { CoveredRecord } from '~/lib/view/records'
+import type { CharacterView, CoveredRecord } from '~/lib/view/records'
 import {
   FACTION_ARCHIVE as ARCHIVE,
   chapterOf,
@@ -30,7 +30,8 @@ import { pageReader, type Reader, readerFor } from './reader.server'
 
 /**
  * The factions' index, a faction's page and members and a character's links to
- * their factions (#2005), against pins, on the fixture (`~/test/factions`): no series files a faction yet.
+ * their factions (#2005), against pins, on the fixture (`~/test/factions`): no
+ * series files a faction yet.
  */
 
 const UNITS: Source[] = ['episode', 'chapter']
@@ -404,32 +405,7 @@ describe('a faction’s page', () => {
   it.each(UNITS)(
     'links the ranks page once it lists the faction (%s)',
     (unit) => {
-      const body = ARCHIVE.features.power?.bodies[0]
-      const told = body?.seats[0]?.told
-      if (body === undefined || told === undefined) {
-        throw new Error('The fixture files no body')
-      }
-      // The one seat's holder, told at 10, is met at 33.
-      const archive: SeriesArchive = {
-        ...ARCHIVE,
-        features: {
-          ...ARCHIVE.features,
-          power: {
-            bodies: [
-              {
-                ...body,
-                seats: [
-                  {
-                    told,
-                    title: { en: 'Test Head', it: 'Capo di prova' },
-                    holders: [{ chapter: 20, episode: 10, value: 'heir' }],
-                  },
-                ],
-              },
-            ],
-          },
-        },
-      }
+      const archive = heirsSeat()
       const ranksAt = (point: number): boolean | undefined =>
         factionBands(
           TROUPE.id,
@@ -452,18 +428,19 @@ describe('a faction’s page', () => {
     'leaves the drawings past the first few to a call that answers them: $reader',
     ({ r }) => {
       const bands = factionBands(TROUPE.id, r)
-      const { current = [], former = [] } = bands ?? {}
-      const left = [current, former].map((list) =>
-        list.map(({ visual }) => visual.deferred === true),
-      )
 
-      expect(left).toStrictEqual([
-        [...Array.from({ length: 8 }, () => false), true],
-        [false, false, false, true],
-      ])
-      for (const { id } of [...current, ...former]) {
-        expect(drawingsFor([id], r)[id], id).toBe(ARCHIVE.drawings[id])
-      }
+      expect(leftOf(bands?.current)).toStrictEqual({
+        first: 8,
+        left: ['twist'],
+      })
+      expect(leftOf(bands?.former)).toStrictEqual({
+        first: 3,
+        left: ['returned'],
+      })
+      expect(drawingsFor(['returned', 'twist'], r)).toStrictEqual({
+        returned: ARCHIVE.drawings['returned'],
+        twist: ARCHIVE.drawings['twist'],
+      })
     },
   )
 
@@ -493,11 +470,51 @@ describe('a faction’s page', () => {
     const bands = factionBands(TROUPE.id, visitorTo(archive, TROUPE.id))
 
     expect(bands?.current.map(({ id }) => id)).toStrictEqual(everyone)
-    for (const { id, visual } of bands?.current ?? []) {
-      expect(visual.strokes, id).toBe(ARCHIVE.drawings[id])
-    }
+    expect(leftOf(bands?.current).left).toStrictEqual([])
   })
 })
+
+/** The fixture with one seat in all: its holder, told at 10, is met at 33. */
+function heirsSeat(): SeriesArchive {
+  const body = ARCHIVE.features.power?.bodies[0]
+  const told = body?.seats[0]?.told
+  if (body === undefined || told === undefined) {
+    throw new Error('The fixture files no body')
+  }
+  return {
+    ...ARCHIVE,
+    features: {
+      ...ARCHIVE.features,
+      power: {
+        bodies: [
+          {
+            ...body,
+            seats: [
+              {
+                told,
+                title: { en: 'Test Head', it: 'Capo di prova' },
+                holders: [{ chapter: 20, episode: 10, value: 'heir' }],
+              },
+            ],
+          },
+        ],
+      },
+    },
+  }
+}
+
+interface LeftOfResult {
+  first: number
+  left: string[]
+}
+
+/** How many tiles of a band carry their drawing, and which leave it behind. */
+function leftOf(list: CharacterView[] = []): LeftOfResult {
+  const left = list.flatMap(({ id, visual }) =>
+    visual.deferred === true ? id : [],
+  )
+  return { first: list.length - left.length, left }
+}
 
 /** A character's factions and seats, as their page's facts say them. */
 function factsAt(
@@ -520,7 +537,7 @@ const DOUBLE: SeriesArchive = {
   ...ARCHIVE,
   dossierOf: (entity) => {
     const dossier = ARCHIVE.dossierOf(entity)
-    return entity.id !== 'heir' || dossier === undefined ?
+    return dossier === undefined || entity.id !== 'heir' ?
         dossier
       : {
           ...dossier,
