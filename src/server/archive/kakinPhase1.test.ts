@@ -68,6 +68,7 @@ const PINS: [string, Field, number][] = [
   ['kurapika', 'epithet', 346],
   ['kurapika', 'role', 350],
   ['hisoka', 'role', 351],
+  ['hisoka', 'epithet', 351],
   ['hisoka', 'affiliation', 351],
   ['hisoka', 'affiliation', 357],
   ['ging-freecss', 'role', 340],

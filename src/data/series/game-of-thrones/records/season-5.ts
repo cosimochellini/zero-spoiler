@@ -2650,9 +2650,7 @@ export const season5: ThronesSaga = {
 
 /**
  * The log entry of every season-5 place, by the place's id, in its own words
- * (`../placeWords`), as `SEASON_4_PLACES` has season 4's (#1838). The cast
- * groups filed later have not all added their characters to `filedHere`
- * yet: #2082 tracks it.
+ * (`../placeWords`), as `SEASON_4_PLACES` has season 4's (#1838).
  */
 export const SEASON_5_PLACES: Record<
   string,
@@ -2683,7 +2681,7 @@ export const SEASON_5_PLACES: Record<
       it: 'Una delle persone più vicine a Oberyn Martell viene qui dal principe di Dorne a chiedere vendetta, e il principe la nega.',
       en: 'One of those closest to Oberyn Martell comes here to the prince of Dorne to demand vengeance, and the prince refuses.',
     },
-    filedHere: ['doran-martell', 'areo-hotah'],
+    filedHere: ['doran-martell', 'areo-hotah', 'trystane-martell'],
   },
   'hardhome': {
     form: 'town',
@@ -2756,7 +2754,7 @@ export const SEASON_5_PLACES: Record<
       it: 'Aeron Greyjoy chiama tutti i capitani delle Isole di Ferro su quest’isola, alla collina dove gli uomini di ferro sceglievano i loro re.',
       en: 'Aeron Greyjoy calls every captain of the Iron Islands to this island, to the hill where the ironborn once chose their kings.',
     },
-    filedHere: [],
+    filedHere: ['euron-greyjoy'],
     // The Drowned Man (site chapter 245): the kingsmoot on Nagga's Hill.
     // The books' alone (the record's `source`); episode 42 only orders it.
     visits: [
@@ -2931,7 +2929,7 @@ export const SEASON_5_PLACES: Record<
       it: 'È un grande fiume di Essos.',
       en: 'It is a great river of Essos.',
     },
-    filedHere: [],
+    filedHere: ['lemore'],
   },
   // #1838 end.
 }

@@ -2730,7 +2730,7 @@ const stormlands = {
     type: { en: 'King', it: 'Re' },
     summary: {
       en: 'The king who names her champion of his tourney. She asks to join his Rainbow Guard, and pledges her life to him.',
-      it: 'Il re che la proclama campionessa del suo torneo. Lei chiede di entrare nella sua guardia arcobaleno, e gli giura la sua vita.',
+      it: 'Il re che la proclama campionessa del suo torneo. Lei chiede di entrare nella sua Guardia Arcobaleno, e gli giura la sua vita.',
     },
   },
   briCatelynKneel: {

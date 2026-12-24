@@ -24,8 +24,9 @@ season 1 ones (`game-of-thrones-season-1-places.md`), restated for the stage:
   stage visits keeps its record; the visit is a dated `visits` entry on its
   dossier, and the characters first met there join its `filedHere`.
 - **Filed here.** Each character is filed at one place. When the two media first
-  show a character in different places, the show's place is used; when the
-  show's place is not filed (an unnamed camp), the book's is.
+  show a character in different places, it is filed only where no reader who can
+  open the place is told wrong (#2391). The "Filed here" lines below are the
+  stage's own cast; the full lists are in `thronesPlacesMet.test.ts`.
 - **Not viewed.** Neither the episodes nor the books were viewed. Show gates
   follow the Game of Thrones Wiki's synopses and place pages; book gates follow
   its episodes' "In the books" chapter lists, the Ice and Fire Wiki and A Wiki
@@ -60,7 +61,7 @@ Fifteen places, under the issue's split point of about 25.
 | ------------- | ------- | ------- | ---------------------------------- |
 | `dragonstone` | 11      | 74      | Stannis's court                    |
 | `pyke`        | 12      | 85      | Theon comes home                   |
-| `gods-eye`    | 13      | 88      | book only: Yoren's band ambushed   |
+| `gods-eye`    | 13      | 88      | Yoren's band ambushed              |
 | `harrenhal`   | 14      | 100     | the captives brought to the castle |
 | `qarth`       | 14      | 101     | Daenerys let into the city         |
 
@@ -82,8 +83,7 @@ Fifteen places, under the issue's split point of about 25.
   said in episode 11 is not checked (owner check).
 - Italian "Fortezza di Craster" from Italian Wikipedia's season 3 and 4 episode
   lists ("la fortezza di Craster"); the dub form is unconfirmed.
-- Filed here: Craster, Gilly and Eddison Tollett (the show first has Edd at the
-  keep in episode 11; the book meets him at Whitetree).
+- Filed here: Craster and Gilly.
 
 #### `red-waste`
 
@@ -93,7 +93,7 @@ Fifteen places, under the issue's split point of about 25.
   of Ice and Fire says its chapter 72 (site 73) already names the waste. The
   gate stays 86, the first scene set there.
 - Italian "Desolazione Rossa", Italian Wikipedia's places page.
-- Filed here: Kovarro (show only), sent out from the waste in episode 11.
+- Filed here: Kovarro and Malakho (show only), in the waste in episode 11.
 
 #### `whitetree`
 
@@ -103,7 +103,8 @@ Fifteen places, under the issue's split point of about 25.
 - Italian "Whitetree": the Italian Game of Thrones Wiki keeps the English name
   (its Albero-Diga, Bedwyck and Craster pages, #1618). Italian Wikipedia does
   not name it.
-- Filed here: Jarman Buckwell and Mallador Locke, both books only.
+- Filed here: Jarman Buckwell and Mallador Locke, both books only, and Eddison
+  Tollett (Jon II, 87).
 
 #### `vaes-tolorro`
 
@@ -111,15 +112,15 @@ Fifteen places, under the issue's split point of about 25.
   ruined city. Episode 11 orders it.
 - Italian "Vaes Tolorro", as Italian Wikipedia's Jorah Mormont page writes it.
 - Filed here: Quaithe, who introduces herself to Daenerys here (Daenerys I, 86;
-  owner, 2026-11-22, filed by #1477).
+  owner, 2026-11-22, filed by #1477), and Xaro Xhoan Daxos and Pyat Pree, who
+  come with her.
 
 #### `lordsport`
 
 - Show 12, "The Night Lands": Theon disembarks at Lordsport (synopsis; the line
   that names the town is not quoted, owner check). Book 85, Theon I.
 - Italian "Lordsport", the Italian Game of Thrones Wiki's page.
-- Filed here: Aeron Greyjoy (books: the priest on the strand at Lordsport) and
-  Dagmer (show: he introduces himself to Theon at Lordsport in episode 15).
+- Filed here: Asha Greyjoy, met here in both media, and Wex Pyke (books only).
 
 #### `stony-shore`
 
@@ -186,8 +187,7 @@ Fifteen places, under the issue's split point of about 25.
   GOT205). Book 108, Jon IV. Whether episode 15 says the name is not quoted
   (owner check).
 - Italian "Pugno dei Primi Uomini", Italian Wikipedia's places page.
-- Filed here: Qhorin Halfhand and Stonesnake. Qhorin arrives at the Fist in both
-  media; the show has Qhorin pick Stonesnake there in episode 15.
+- Filed here: Qhorin Halfhand, who arrives at the Fist in both media.
 - The Fist's attack falls in the third season and book, past the stage.
 
 #### `skirling-pass`
@@ -198,7 +198,7 @@ Fifteen places, under the issue's split point of about 25.
 - The Frostfangs, the range the pass crosses, are folded into it: the scenes are
   in the pass.
 - Italian "Passo Skirling", Italian Wikipedia's Lo scontro dei re page.
-- Filed here: Ygritte, Ebben, Dalbridge and the Lord of Bones.
+- Filed here: Ygritte, Ebben, Dalbridge, the Lord of Bones and Stonesnake.
 
 #### `blackwater-bay`
 
@@ -229,20 +229,17 @@ Fifteen places, under the issue's split point of about 25.
 
 - `dragonstone` 11 / 74: "The North Remembers" and the prologue, Stannis's
   court; his old maester dies trying to poison the red priestess. Filed here:
-  Stannis, Melisandre, Davos, Cressen, Matthos, Salladhor Saan, Selyse and
-  Shireen.
+  Stannis, Melisandre, Davos, Cressen, Salladhor Saan, Selyse and Shireen.
 - `pyke` 12 / 85: Theon comes home to his father, who receives him coldly ("The
-  Night Lands"; Theon I). Filed here: Balon, Asha, Victarion and Wex.
-- `gods-eye` 13 / 88, books only: Yoren's band shelters in an abandoned town on
-  the lake's southern shore and is attacked there (A Wiki of Ice and Fire, Gods
-  Eye, citing Arya IV). The show's holdfast in episode 13 is not tied to the
-  lake; episode 13 orders the visit.
+  Night Lands"; Theon I). Filed here: Balon and Victarion.
+- `gods-eye` 13 / 88: Yoren's band shelters in a holdfast by the lake and is
+  attacked there (Game of Thrones Wiki, Gods Eye; A Wiki of Ice and Fire, Gods
+  Eye, citing Arya IV). Filed here: Amory Lorch and Polliver.
 - `harrenhal` 14 / 100: Arya, Gendry and Hot Pie are brought to the castle with
   the other captives ("Garden of Bones"; Arya VI). Filed here: the Tickler,
   Chiswyck, Weese and Vargo Hoat.
 - `qarth` 14 / 101: Daenerys is let into the city ("Garden of Bones"; Daenerys
-  II). Filed here: Xaro Xhoan Daxos, Pyat Pree, Malakho, Strong Belwas and
-  Arstan Whitebeard.
+  II). Filed here: Strong Belwas and Arstan Whitebeard.
 
 ### Omitted
 

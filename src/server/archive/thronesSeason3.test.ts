@@ -266,6 +266,15 @@ const CHANGES: {
   source?: 'chapter' | 'episode'
   value: CharacterStatus
 }[] = [
+  // Free again and back in the Kingsguard (#2083); the show never holds him.
+  {
+    id: 'boros-blount',
+    episode: 21,
+    chapter: 156,
+    source: 'chapter',
+    value: 'alive',
+    alsoInTheOther: true,
+  },
   // Alayaya's release, which her chronicle tells at Tyrion I (#1660).
   {
     id: 'alayaya',

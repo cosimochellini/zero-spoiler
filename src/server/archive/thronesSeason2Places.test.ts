@@ -71,17 +71,12 @@ const NAMED: { chapter: number; episode: number; id: string }[] = [
 
 /**
  * Each visit the stage pays to a place season 1 filed as named only, at the
- * episode and chapter that show it; `source` for one medium.
+ * episode and chapter that show it.
  */
-const VISITS: {
-  chapter: number
-  episode: number
-  id: string
-  source?: 'chapter' | 'episode'
-}[] = [
+const VISITS: { chapter: number; episode: number; id: string }[] = [
   { id: 'dragonstone', episode: 11, chapter: 74 },
   { id: 'pyke', episode: 12, chapter: 85 },
-  { id: 'gods-eye', episode: 13, chapter: 88, source: 'chapter' },
+  { id: 'gods-eye', episode: 13, chapter: 88 },
   { id: 'harrenhal', episode: 14, chapter: 100 },
   { id: 'qarth', episode: 14, chapter: 101 },
 ]
@@ -167,7 +162,7 @@ describe('the second stage’s visited places', () => {
 })
 
 describe('the second stage’s named-only places', () => {
-  it('files these places in season 2, with no one filed there', () => {
+  it('files these places in season 2, each with a dossier', () => {
     const places = season2.entries
       .filter(({ kind }) => kind === 'place')
       .map(({ id }) => id)
@@ -177,7 +172,7 @@ describe('the second stage’s named-only places', () => {
     )
 
     for (const { id } of NAMED) {
-      expect(SEASON_2_PLACES[id]?.filedHere, id).toStrictEqual([])
+      expect(SEASON_2_PLACES[id], id).toBeDefined()
     }
   })
 
@@ -265,20 +260,6 @@ describe('the place stages one medium alone tells', () => {
           readerFor(archive, { mode: 'episode', episode: 73 }, 'en'),
         ).strokes,
       ).toStrictEqual(DRAWINGS[id])
-    },
-  )
-})
-
-describe('the visits one medium alone tells', () => {
-  it.each(VISITS.filter(({ source }) => source !== undefined))(
-    'never shows the visit to $id to a reader of the other medium',
-    ({ episode, id, source = 'episode' }) => {
-      const other: Bookmark =
-        source === 'episode' ?
-          { mode: 'chapter', chapter: 143 }
-        : { mode: 'episode', episode: 20 }
-
-      expect(visitsAt(id, other)).not.toContain(episode)
     },
   )
 })

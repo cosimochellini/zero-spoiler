@@ -2050,8 +2050,7 @@ export const SEASON_6_PLACES: Record<
   string,
   PlaceDossier<ThronesVocabulary>
 > = {
-  // #1941: the sixth stage's places. The cast groups filed later have not
-  // added their characters to `filedHere` yet: #2082 tracks it.
+  // #1941: the sixth stage's places.
   'ghoyan-drohe': {
     form: 'ruin',
     region: 'essos',
@@ -2063,7 +2062,7 @@ export const SEASON_6_PLACES: Record<
       it: 'Tyrion Lannister ci viene portato da Pentos, e sale su una barca che lo aspetta sul fiume.',
       en: 'Tyrion Lannister is brought here from Pentos, and boards a boat that is waiting for him on the river.',
     },
-    filedHere: [],
+    filedHere: ['griff', 'haldon', 'duck', 'young-griff'],
   },
   'sisterton': {
     form: 'town',
@@ -2115,7 +2114,7 @@ export const SEASON_6_PLACES: Record<
       it: 'La Compagnia Dorata è accampata fuori città, e i passeggeri della barca da cui è caduto Tyrion Lannister la raggiungono qui.',
       en: 'The Golden Company is camped outside the town, and the passengers of the boat Tyrion Lannister fell from join it here.',
     },
-    filedHere: [],
+    filedHere: ['harry-strickland'],
   },
   'raventree-hall': {
     form: 'castle',

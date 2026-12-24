@@ -1735,9 +1735,11 @@ describe('the first Chimera Ant redraw stages (#1326)', () => {
 // four strokes of Knov's portal (edge, inner ring, hatching, symbols),
 // chapter 202, which episode 86, each record's own, adapts; Flutter's
 // dragonflies, chapter 237, in episode 100, his own. Each of these is
-// filed once per medium. Zazan's Queen Shot (96/224) and Pike's Love
-// Shower (chapter 227, his record the manga's) are one stage each. Each
-// mark leaves again with the death that redraws the record.
+// filed once per medium, and so is Hagya's Rental Pod, chapter 248, which
+// episode 104 adapts before his record opens at 106 (#2377). Zazan's
+// Queen Shot (96/224) and Pike's Love Shower (chapter 227, his record the
+// manga's) are one stage each. Each mark leaves again with the death that
+// redraws the record.
 const RABBIT =
   'M-9 0 Q-13 -10 -4 -13 Q2 -18 6 -14 Q9 -10 4 -8 Q3 -3 6 0 Z M1 -16 L-2 -27 Q0 -29 3 -17 M3 -16 L6 -26 Q8 -26 6 -15'
 const PORTAL = [
@@ -1754,6 +1756,11 @@ const LOVE_SHOWER = [
   'M80 88 C56 100 34 130 26 170 M80 88 C104 100 126 130 134 170',
   'M80 88 C72 120 68 146 66 172 M80 88 V174 M80 88 C88 120 92 146 94 172',
   'M52 112 Q80 122 108 112 M36 142 Q80 156 124 142',
+]
+const RENTAL_POD = [
+  'M8 0 H52 Q60 0 60 8 V88 Q60 96 52 96 H8 Q0 96 0 88 V8 Q0 0 8 0 Z',
+  'M14 -3 C13 -16 18 -28 14 -43 L19.3 -38 L24.6 -44 L30 -39 L35.3 -45 L40.6 -40 L46 -45 C50 -30 45 -16 46 -3 Z',
+  'M12 10 H48 Q51 10 51 13 V55 Q51 58 48 58 H12 Q9 58 9 55 V13 Q9 10 12 10 Z',
 ]
 const ch = (count: number): Bookmark => at('chapter', count)
 const ep = (count: number): Bookmark => at('episode', count)
@@ -1792,6 +1799,14 @@ const NEN_SHOWN = [
     stages: ['96/224', '97/229'],
   },
   {
+    id: 'hagya',
+    paths: RENTAL_POD,
+    before: [ch(192), ch(247)],
+    shown: [ch(248), ch(253), ep(106)],
+    after: [ch(254), ep(107)],
+    stages: ['106/248 episode', '106/248 chapter', '107/254'],
+  },
+  {
     id: 'pike',
     paths: LOVE_SHOWER,
     before: [ch(190), ch(226)],
@@ -1801,7 +1816,7 @@ const NEN_SHOWN = [
   },
 ] as const
 
-describe('Nen drawn from the pair that shows it (#2148, #2152, #2157)', () => {
+describe('Nen drawn from the pair that shows it (#2148, #2152, #2157, #2377)', () => {
   it.each(NEN_SHOWN)('files $id’s stages', ({ id, stages }) => {
     expect(
       REDRAWINGS[id]?.map(({ chapter, episode, source }) =>
