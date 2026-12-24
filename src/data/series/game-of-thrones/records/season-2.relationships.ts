@@ -9572,7 +9572,7 @@ const beyond6 = {
     type: { en: 'Rescuer', it: 'Salvatore' },
     summary: {
       en: 'Bran’s uncle. As the dead close in, Benjen rides up with a burning chain and carries Meera and Bran off. A White Walker stabbed Benjen, he tells them, and the children of the forest kept him from turning.',
-      it: 'Lo zio di Bran. Mentre i morti li raggiungono, Benjen arriva a cavallo con una catena in fiamme e porta via Meera e Bran. Racconta che un Estraneo lo ha trafitto e che i figli della foresta gli hanno impedito di trasformarsi.',
+      it: 'Lo zio di Bran. Mentre i morti li raggiungono, Benjen arriva a cavallo con una catena in fiamme e porta via Meera e Bran. Benjen racconta di essere stato trafitto da un Estraneo e che i figli della foresta gli hanno impedito di trasformarsi.',
     },
   },
   meBran56: {

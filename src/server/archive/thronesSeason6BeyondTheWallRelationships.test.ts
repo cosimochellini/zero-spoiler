@@ -243,7 +243,10 @@ const PINS: RelationshipPin[] = [
     unit: 'chapter',
     at: 285,
     order: 56,
-    words: { en: 'cannot follow them in', it: 'non può seguirli' },
+    words: {
+      en: 'cannot go into the cave with Bran',
+      it: 'non può entrare nella grotta con Bran',
+    },
   },
   {
     owner: 'hodor',
@@ -948,7 +951,10 @@ const REFRESHED: Refreshed[] = [
     person: 'coldhands',
     unit: 'chapter',
     at: 285,
-    fresh: { en: 'cannot follow them in', it: 'davanti alla grotta' },
+    fresh: {
+      en: 'cannot go into the cave with Bran',
+      it: 'davanti alla grotta',
+    },
     stale: { en: ['leads them north'], it: ['li guida a nord'] },
     type: { en: 'Former guide', it: 'Ex guida' },
   },
@@ -1191,6 +1197,15 @@ const REFRESHED: Refreshed[] = [
     },
     stale: { en: [], it: [] },
     type: { en: 'Late greenseer', it: 'Defunto veggente verde' },
+  },
+  {
+    owner: 'bran-stark',
+    person: 'three-eyed-crow',
+    unit: 'episode',
+    at: 55,
+    fresh: { en: 'the Night King reaches the old man', it: 'Re della Notte' },
+    stale: { en: [], it: [] },
+    type: { en: 'Late teacher', it: 'Defunto maestro' },
   },
 ]
 

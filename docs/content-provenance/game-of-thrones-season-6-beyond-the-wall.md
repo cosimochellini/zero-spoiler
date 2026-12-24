@@ -237,7 +237,7 @@ The group's sweep, from 51 / 272 to 60 / 344 in both locales:
   card on the crow is in the past from 56; and the stage-4 cards on the dead
   Jojen that this filing's snapshots keep in force at 52 and 53 (Bran's, Hodor's
   and the crow's) are typed in the past. The `REFRESHED` table in the test has
-  42 rows, each checking type and text.
+  43 rows, each checking type and text.
 - No card names a record still pending: Leaf is "a child of the forest", Howland
   Reed "Meera's father", Arthur Dayne and Gerold Hightower "two knights of the
   Kingsguard", and the Tower of Joy "a tower". Lyanna is named in prose only.

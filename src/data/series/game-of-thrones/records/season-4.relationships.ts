@@ -597,8 +597,8 @@ const beyond6 = {
     character: 'bran-stark',
     type: { en: 'Boy he guides', it: 'Ragazzo che guida' },
     summary: {
-      en: 'The boy he guides north to the last greenseer. Coldhands rides an elk among his ravens, kills five men in black who were trailing them, and will not show his face.',
-      it: 'Il ragazzo che guida a nord dall’ultimo veggente verde. Manifredde cavalca un alce tra i suoi corvi, uccide cinque uomini in nero che li seguivano, e non mostra mai il viso.',
+      en: 'The boy he guides north to the last greenseer. Coldhands rides an elk among his ravens, kills five men in black who were trailing the party, and will not show his face.',
+      it: 'Il ragazzo che guida a nord dall’ultimo veggente verde. Manifredde cavalca un alce tra i suoi corvi, uccide cinque uomini in nero che seguivano il gruppo, e non mostra mai il viso.',
     },
   },
   chMeera276: {

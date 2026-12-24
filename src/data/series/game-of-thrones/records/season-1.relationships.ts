@@ -32716,7 +32716,7 @@ const beyond6 = {
   },
   brCrow55: {
     character: 'three-eyed-crow',
-    type: { en: 'Teacher', it: 'Maestro' },
+    type: { en: 'Late teacher', it: 'Defunto maestro' },
     summary: {
       en: 'The old man in the roots, who shares one last vision with Bran while the dead storm the cave. The old man tells Bran to listen to Meera. Then the Night King reaches the old man and kills him.',
       it: 'Il vecchio tra le radici, che condivide un’ultima visione con Bran mentre i morti invadono la grotta. Il vecchio dice a Bran di ascoltare Meera. Poi il Re della Notte raggiunge il vecchio e lo uccide.',
@@ -33009,8 +33009,8 @@ const beyond6 = {
     character: 'coldhands',
     type: { en: 'Former guide', it: 'Ex guida' },
     summary: {
-      en: 'The rider in black, who fights the dead outside the cave and cannot follow them in.',
-      it: 'Il cavaliere in nero, che combatte i morti davanti alla grotta e non può seguirli all’interno.',
+      en: 'The rider in black, who fights the dead outside the cave and cannot go into the cave with Bran.',
+      it: 'Il cavaliere in nero, che combatte i morti davanti alla grotta e non può entrare nella grotta con Bran.',
     },
   },
   hoMeera285: {
@@ -33059,7 +33059,7 @@ const beyond6 = {
     type: { en: 'Bran’s protector', it: 'Protettrice di Bran' },
     summary: {
       en: 'The Reed girl, whom Summer guards as she gets Bran out of the cave.',
-      it: 'La ragazza dei Reed, che Estate difende mentre porta Bran fuori dalla grotta.',
+      it: 'La ragazza dei Reed, che Estate difende mentre lei porta Bran fuori dalla grotta.',
     },
   },
   suHodor55: {
@@ -33124,8 +33124,8 @@ const beyond6 = {
     character: 'bran-stark',
     type: { en: 'Nephew', it: 'Nipote' },
     summary: {
-      en: 'His brother’s son, fleeing the dead with Meera. Benjen saves them with a burning chain. Bran, he says, must now be the Three-Eyed Raven.',
-      it: 'Il figlio di suo fratello, in fuga dai morti con Meera. Benjen li salva con una catena in fiamme. Ora, dice, il Corvo con tre occhi deve essere Bran.',
+      en: 'His brother’s son, fleeing the dead with Meera. Benjen saves the two of them with a burning chain. Bran, he says, must now be the Three-Eyed Raven.',
+      it: 'Il figlio di suo fratello, in fuga dai morti con Meera. Benjen li salva tutti e due con una catena in fiamme. Ora, dice, il Corvo con tre occhi deve essere Bran.',
     },
   },
   beMeera56: {
