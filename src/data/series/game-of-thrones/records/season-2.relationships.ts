@@ -9846,7 +9846,7 @@ const wall6 = {
     type: { en: 'Lord Commander', it: 'Lord Comandante' },
     summary: {
       en: 'The Lord Commander, alive again after her rite. Jon says he saw nothing after death. She tells him the Lord of Light brought him back for a reason.',
-      it: 'Il Lord Comandante, di nuovo vivo dopo il suo rito. Jon dice di non aver visto nulla dopo la morte. Lei gli dice che il Signore della Luce lo ha riportato indietro per un motivo.',
+      it: 'Il Lord Comandante, di nuovo vivo dopo il rito di lei. Jon dice di non aver visto nulla dopo la morte. Lei gli dice che il Signore della Luce lo ha riportato indietro per un motivo.',
     },
   },
   mlStannis53: {
@@ -10022,7 +10022,7 @@ const wall6 = {
     character: 'davos-seaworth',
     type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
     summary: {
-      en: 'The king’s Hand, the most loyal of Stannis’s men. She keeps his son Devan at the Wall, out of the king’s war.',
+      en: 'The king’s Hand, the most loyal of Stannis’s men. She keeps Davos’s son Devan at the Wall, out of the king’s war.',
       it: 'Il Primo Cavaliere del re, il più leale tra gli uomini di Stannis. Lei tiene alla Barriera il figlio di Davos, Devan, lontano dalla guerra del re.',
     },
   },
@@ -10127,8 +10127,8 @@ const wall6 = {
     character: 'gerrick-kingsblood',
     type: { en: 'King of the Wildlings', it: 'Re dei bruti' },
     summary: {
-      en: 'A wildling of Raymun Redbeard’s line, whom she hails as King of the Wildlings and dresses in Stannis’s clothes. She betroths his three daughters to her knights.',
-      it: 'Un bruto della stirpe di Raymun Barbarossa, che lei proclama Re dei bruti e veste con gli abiti di Stannis. Promette in sposa le sue tre figlie ai propri cavalieri.',
+      en: 'A wildling of Raymun Redbeard’s line, whom she hails as King of the Wildlings and dresses in Stannis’s clothes. She betroths Gerrick’s three daughters to her knights.',
+      it: 'Un bruto della stirpe di Raymun Barbarossa, che lei proclama Re dei bruti e veste con gli abiti di Stannis. Promette in sposa le tre figlie di Gerrick ai propri cavalieri.',
     },
   },
   sePatrek341: {

@@ -309,7 +309,7 @@ const wall = {
     character: 'jon-snow',
     type: { en: 'Protector', it: 'Protettore' },
     summary: {
-      en: 'The Lord Commander, to whom she fled from a forced marriage. She warns Jon that the Karstarks mean to betray Stannis, and he weds her to Sigorn.',
+      en: 'The Lord Commander, to whom she fled from a forced marriage. She warns Jon that the Karstarks mean to betray Stannis, and Jon weds her to Sigorn.',
       it: 'Il Lord Comandante, presso cui si è rifugiata per sottrarsi a nozze forzate. Lo avverte che i Karstark vogliono tradire Stannis, e Jon le dà in sposo Sigorn.',
     },
   },
@@ -396,8 +396,8 @@ const wall = {
     character: 'selyse-baratheon',
     type: { en: 'Queen', it: 'Regina' },
     summary: {
-      en: 'The queen, who hails him King of the Wildlings and dresses him in Stannis’s clothes. She betroths his three daughters to her knights.',
-      it: 'La regina, che lo proclama Re dei bruti e lo veste con gli abiti di Stannis. Promette in sposa le sue tre figlie ai propri cavalieri.',
+      en: 'The queen, who hails him King of the Wildlings and dresses him in Stannis’s clothes. She betroths Gerrick’s three daughters to her knights.',
+      it: 'La regina, che lo proclama Re dei bruti e lo veste con gli abiti di Stannis. Promette in sposa le tre figlie di Gerrick ai propri cavalieri.',
     },
   },
   geAxell341: {

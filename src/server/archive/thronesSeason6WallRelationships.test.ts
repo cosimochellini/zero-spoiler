@@ -513,7 +513,10 @@ const PINS: RelationshipPin[] = [
     unit: 'episode',
     at: 57,
     order: 344,
-    words: { en: 'the ironborn took his home', it: 'gli hanno preso la casa' },
+    words: {
+      en: 'the ironborn took Deepwood Motte',
+      it: 'gli uomini di ferro hanno preso Deepwood Motte',
+    },
   },
   {
     owner: 'jon-snow',
@@ -1651,7 +1654,7 @@ const PINS: RelationshipPin[] = [
     order: 57,
     words: {
       en: 'three daughters to her knights',
-      it: 'tre figlie ai propri cavalieri',
+      it: 'figlie di Gerrick ai propri cavalieri',
     },
   },
   {
@@ -2097,7 +2100,7 @@ const PINS: RelationshipPin[] = [
     unit: 'chapter',
     at: 321,
     order: 57,
-    words: { en: 'he weds her to Sigorn', it: 'le dà in sposo Sigorn' },
+    words: { en: 'Jon weds her to Sigorn', it: 'le dà in sposo Sigorn' },
   },
   {
     owner: 'sigorn',
@@ -2151,7 +2154,7 @@ const PINS: RelationshipPin[] = [
     order: 57,
     words: {
       en: 'three daughters to her knights',
-      it: 'tre figlie ai propri cavalieri',
+      it: 'figlie di Gerrick ai propri cavalieri',
     },
   },
   {

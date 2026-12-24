@@ -32775,8 +32775,8 @@ const wall6 = {
     character: 'robett-glover',
     type: { en: 'Northern lord', it: 'Lord del Nord' },
     summary: {
-      en: 'The lord of Deepwood Motte, who will not fight for the Starks: Robb did not come when the ironborn took his home.',
-      it: 'Il lord di Deepwood Motte, che non vuole combattere per gli Stark: Robb non è venuto quando gli uomini di ferro gli hanno preso la casa.',
+      en: 'The lord of Deepwood Motte, who will not fight for the Starks: Robb did not come when the ironborn took Deepwood Motte.',
+      it: 'Il lord di Deepwood Motte, che non vuole combattere per gli Stark: Robb non è venuto quando gli uomini di ferro hanno preso Deepwood Motte.',
     },
   },
   jnTormund57: {
@@ -32863,8 +32863,8 @@ const wall6 = {
     character: 'sansa-stark',
     type: { en: 'Lady of Winterfell', it: 'Lady di Grande Inverno' },
     summary: {
-      en: 'His sister, the Lady of Winterfell. Jon gives her their parents’ chambers, and they agree that they must trust each other.',
-      it: 'Sua sorella, lady di Grande Inverno. Jon le cede le stanze dei loro genitori, e i due convengono di doversi fidare l’uno dell’altra.',
+      en: 'His sister, the Lady of Winterfell. Jon has the lord’s chamber prepared for her, and the two agree that they must trust each other.',
+      it: 'Sua sorella, lady di Grande Inverno. Jon le fa preparare la camera del lord, e i due convengono di doversi fidare l’uno dell’altra.',
     },
   },
   jnLyanna60: {
@@ -33208,8 +33208,8 @@ const wall6 = {
     character: 'tormund',
     type: { en: 'Ally', it: 'Alleato' },
     summary: {
-      en: 'The wildling chief, who accepts Jon’s terms. His people may pass the Wall for a hundred boys as hostages and all their valuables.',
-      it: 'Il capo dei bruti, che accetta le condizioni di Jon. La sua gente potrà passare la Barriera in cambio di cento ragazzi come ostaggi e di tutti gli oggetti di valore.',
+      en: 'The wildling chief, who accepts Jon’s terms. Tormund’s people may pass the Wall for a hundred boys as hostages and all their valuables.',
+      it: 'Il capo dei bruti, che accetta le condizioni di Jon. La gente di Tormund potrà passare la Barriera in cambio di cento ragazzi come ostaggi e di tutti gli oggetti di valore.',
     },
   },
   jbSelyse325: {
@@ -33273,7 +33273,7 @@ const wall6 = {
     type: { en: 'Ally', it: 'Alleato' },
     summary: {
       en: 'The wildling chief, whom Jon means to put in command of the march to Hardhome while Jon rides for Winterfell. The free folk in the hall roar to ride with Jon.',
-      it: 'Il capo dei bruti, a cui Jon vuole affidare la spedizione ad Aspra Dimora mentre lui va a Grande Inverno. I bruti nella sala gridano che cavalcheranno con Jon.',
+      it: 'Il capo dei bruti, a cui Jon vuole affidare la spedizione ad Aspra Dimora mentre Jon va a Grande Inverno. I bruti nella sala gridano che cavalcheranno con Jon.',
     },
   },
   jbBowen341: {
