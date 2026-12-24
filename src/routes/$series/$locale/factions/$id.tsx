@@ -4,14 +4,13 @@ import type { ReactElement } from 'react'
 
 import { VisitorBanner } from '~/components/VisitorBanner'
 import { useSeriesT } from '~/i18n/LocaleContext'
-import { readPlain } from '~/lib/plain'
 import { PageUnitContext } from '~/lib/progress/BookmarkContext'
 import { recordHead } from '~/routes/$locale/-head'
 import { RecordBackLink, SectionNotFound } from '~/routes/$series/$locale/-back'
 import {
-  orNotFound,
   recordArgs,
   requirePage,
+  withBands,
 } from '~/routes/$series/$locale/-found'
 import { recordStyles } from '~/routes/$series/$locale/-record.styles'
 import { loadFaction, loadFactionBands } from '~/server/api'
@@ -27,11 +26,7 @@ export const Route = createFileRoute('/$series/$locale/factions/$id')({
   // apart, drawn at their own point with no bookmark (#2043).
   loader: async (match) => {
     const args = recordArgs(match)
-    const [page, bands] = await Promise.all([
-      loadFaction(args),
-      loadFactionBands(args),
-    ])
-    return { ...orNotFound(page), bands: await readPlain(bands) }
+    return withBands(loadFaction(args), loadFactionBands(args))
   },
   head: (match) => recordHead(match, 'factions') ?? {},
   component: FactionPage,

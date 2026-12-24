@@ -18,7 +18,7 @@ import {
   waypointOf,
 } from './project.server'
 import { atDemoEnd, coveredOf, type Reader } from './reader.server'
-import { recordPage, type RecordPageOptions } from './recordPage.server'
+import { cardlessPage, type RecordPageOptions } from './recordPage.server'
 
 /**
  * What the factions' index, a faction's own page and a character's links to
@@ -68,13 +68,7 @@ function factionOf(id: string, r: Reader): Entity | undefined {
  * (`factionBands`), as an arc page's do.
  */
 export function factionPage(id: string, r: Reader): FactionPage | undefined {
-  const page = factionRecord(id, r)
-  if (page === undefined) {
-    return undefined
-  }
-  const { head, detail } = recordPage(page, r)
-
-  return { head: { description: head.description, title: head.title }, detail }
+  return cardlessPage(factionRecord(id, r), r)
 }
 
 /**

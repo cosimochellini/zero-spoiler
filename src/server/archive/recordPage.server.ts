@@ -92,6 +92,23 @@ export function recordPage<
 }
 
 /**
+ * The page of a kind with no social pictures yet, an arc (#2038) or a faction
+ * (#2005): its head keeps the site's card. `undefined`, for an id that files
+ * no such page, stays so: the route turns it into its 404.
+ */
+export function cardlessPage<K extends keyof Extras, V>(
+  page: RecordPageOptions<K, V, object> | undefined,
+  r: Reader,
+): RecordPageResult<K, V, object> | undefined {
+  if (page === undefined) {
+    return undefined
+  }
+  const { head, detail } = recordPage(page, r)
+
+  return { head: { description: head.description, title: head.title }, detail }
+}
+
+/**
  * A record page's slot opened for its one record, as "Show anyway" lifts it:
  * the record as the page draws it, built from the page's own description,
  * and nothing else of the page. The reader lifting it has chosen to see it,

@@ -358,7 +358,7 @@ export function pointOf(
 }
 
 /** The end of a series' demo: its last episode and its last chapter. */
-export function demoPoint(series: BookmarkSeries): Gated {
+function demoPoint(series: BookmarkSeries): Gated {
   return {
     revealedAtEpisode: series.demoLastEpisode,
     revealedAtChapter: series.demoLastChapter,

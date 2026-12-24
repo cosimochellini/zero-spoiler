@@ -23,7 +23,7 @@ import {
   recordOf,
 } from './project.server'
 import { atDemoEnd, bookmarkPosition, type Reader } from './reader.server'
-import { recordPage, type RecordPageOptions } from './recordPage.server'
+import { cardlessPage, type RecordPageOptions } from './recordPage.server'
 
 /**
  * What the arcs' index and an arc's own page are allowed to know (#1997).
@@ -153,13 +153,7 @@ function titleOf(paged: PagedArc, r: Reader): null | string {
  * bookmark they are drawn at another point than the header (#2043).
  */
 export function arcPage(id: string, r: Reader): ArcPage | undefined {
-  const page = arcRecord(id, r)
-  if (page === undefined) {
-    return undefined
-  }
-  const { head, detail } = recordPage(page, r)
-
-  return { head: { description: head.description, title: head.title }, detail }
+  return cardlessPage(arcRecord(id, r), r)
 }
 
 /**
