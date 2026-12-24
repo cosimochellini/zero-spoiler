@@ -1,6 +1,4 @@
 import {
-  clash,
-  type Frame,
   frameAt,
   holds,
   type Mark,
@@ -11,6 +9,7 @@ import { type OwnName, ownNameOf } from '~/components/placeMapOwnName'
 import {
   besideOf,
   clearOf,
+  coveredBy,
   DOT,
   DOT_GAP,
   dotAt,
@@ -97,13 +96,6 @@ function isInside({ x, y }: MapPoint, corners: MapPoint[]): boolean {
   }
 
   return within
-}
-
-/** How many of these dots a box covers. */
-function coveredBy(mark: Mark, dots: Mark[], frame: Frame): number {
-  const near = { ...frame, gap: DOT_GAP }
-
-  return dots.filter((dot) => clash(mark, dot, near)).length
 }
 
 /** What a spot costs: how far it is, and what it covers. */

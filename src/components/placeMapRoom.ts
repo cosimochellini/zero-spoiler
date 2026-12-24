@@ -68,3 +68,10 @@ export function clearOf(
 ): boolean {
   return others.every((other) => !clash(mark, other, options))
 }
+
+/** How many of these dots a box covers. */
+export function coveredBy(mark: Mark, dots: Mark[], frame: Frame): number {
+  const near = { ...frame, gap: DOT_GAP }
+
+  return dots.filter((dot) => clash(mark, dot, near)).length
+}

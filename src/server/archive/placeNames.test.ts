@@ -206,6 +206,35 @@ describe(
       },
     )
 
+    // A phone 320 px wide with its text doubled: the page's own name alone.
+    it.each(ASKS)(
+      'leave the page’s own dot clear on the narrowest map, at $bookmark.mode $at in $locale',
+      ({ bookmark, locale }) => {
+        const { open } = placesPage(readerFor(archive, bookmark, locale))
+        const width = 128
+        const line = 15.6
+
+        for (const { id, name } of open) {
+          const { chart, crop, names } = drawnAt(id, bookmark, locale)
+          const at = chart.route[chart.here]?.at ?? { x: 0, y: 0 }
+          const dot = boxOf(dotOf(at, OWN_DOT), crop, width)
+          const text = sizeOf([name]).width
+          const band = Math.ceil(text / width) * line
+          const height = (width * crop.height) / crop.width
+          const top = names.own.edge === 'top' ? 0 : height - band
+          const own = {
+            bottom: top + band,
+            left: (width - text) / 2,
+            right: (width + text) / 2,
+            top,
+            what: id,
+          }
+
+          expect(overlap({ ...dot, what: 'its dot' }, own), id).toBe(false)
+        }
+      },
+    )
+
     it('name the nearest places, and more on a wider map', () => {
       const { names } = drawnAt(
         'winterfell',

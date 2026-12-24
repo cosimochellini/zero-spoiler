@@ -2,7 +2,7 @@ import * as stylex from '@stylexjs/stylex'
 import type { ReactElement } from 'react'
 
 import { type Box, placeOf, type Point } from '~/components/chartGeometry'
-import { HALF, type Mark } from '~/components/placeMapBoxes'
+import type { Mark } from '~/components/placeMapBoxes'
 import type { MapNames } from '~/components/placeMapFit'
 import { styles as chart } from '~/components/SeaChart.styles'
 import type { MapRect } from '~/lib/view/map'
@@ -32,8 +32,6 @@ export interface InWorldProps {
   /** The world's box, which the layers span. */
   box: Box
   names: MapNames
-  /** The page's own point. */
-  to: Point
 }
 
 /** A box centred on its point, then moved off it. */
@@ -48,12 +46,17 @@ function placed({ at, x, y }: Mark, box: Box): ReturnType<typeof chart.placed> {
   return chart.placed(left, top, offBy(x, y))
 }
 
+export interface UnderDotsProps extends InWorldProps {
+  /** The page's own point, which the line runs to. */
+  to: Point
+}
+
 /** The regions' names, and the line from the page's own name to its dot. */
 export function UnderDots({
   box,
   names: { own, regions },
   to,
-}: InWorldProps): ReactElement {
+}: UnderDotsProps): ReactElement {
   return (
     <div
       aria-hidden="true"
@@ -98,11 +101,10 @@ export function OverDots({
   box,
   crop,
   names: { own, places },
-  to,
 }: OverDotsProps): ReactElement {
   const { at, x, y } = own.mark
   const { left, top } = placeOf(at, 'across', box)
-  const low = to.y < crop.y + crop.height * HALF
+  const low = own.edge === 'bottom'
   const under = box.height - crop.y - crop.height
   const past = percent(box.width - crop.x - crop.width, box.width)
 

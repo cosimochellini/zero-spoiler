@@ -82,7 +82,6 @@ export function Marks({
         box={box}
         crop={crop}
         names={names}
-        to={from}
       />
     </>
   )

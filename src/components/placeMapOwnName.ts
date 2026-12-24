@@ -1,6 +1,8 @@
 import {
   clash,
+  frameAt,
   gapTo,
+  HALF,
   holds,
   type Mark,
   sizeOf,
@@ -9,6 +11,7 @@ import {
 import {
   besideOf,
   clearOf,
+  coveredBy,
   DOT_GAP,
   dotAt,
   OWN_DOT,
@@ -28,8 +31,16 @@ const STEP = 6
 /** The most lines it is set on. */
 const LINES = 3
 
+/**
+ * The narrowest map a screen draws with its text doubled, as a width at a
+ * 16 px root: 256 px, halved.
+ */
+const LEAST = 128
+
 /** The page's own name, always written. */
 export interface OwnName {
+  /** The map's edge it is set along where the map is too narrow for more. */
+  edge: 'bottom' | 'top'
   id: string
   /** Whether it stands off its dot, with a line to it. */
   led: boolean
@@ -71,6 +82,32 @@ function splitsOf(words: string[], count: number): string[][] {
   return splits
 }
 
+/**
+ * The edge of a narrow map where the name covers fewer dots; the one further
+ * from its own dot where either comes near it.
+ */
+function edgeOf(name: string, { dots, frame, own }: Room): OwnName['edge'] {
+  const { crop } = frame
+  const least = frameAt(crop, LEAST)
+  const { width } = sizeOf([name])
+  const lines = Math.ceil(width / LEAST)
+  const size = {
+    height: sizeOf(Array.from({ length: lines }, () => name)).height,
+    width: Math.min(width, LEAST),
+  }
+  const x = crop.x + crop.width * HALF
+  const down = size.height * HALF
+  const top = { ...size, at: { x, y: crop.y }, x: 0, y: down }
+  const bottom = { ...top, at: { x, y: crop.y + crop.height }, y: -down }
+  const isNear = [top, bottom].some((mark) => coveredBy(mark, [own], least) > 0)
+  const isTop =
+    isNear ?
+      own.at.y > crop.y + crop.height * HALF
+    : coveredBy(top, dots, least) < coveredBy(bottom, dots, least)
+
+  return isTop ? 'top' : 'bottom'
+}
+
 /** A spot off its dot the page's own name may stand at, and its cost. */
 interface OwnSpot {
   cost: number
@@ -88,19 +125,20 @@ export function ownNameOf(
   room: Room,
 ): OwnName {
   const { dots, frame } = room
+  const edge = edgeOf(name, room)
   const near = { ...frame, gap: DOT_GAP }
   const beside = besideOf(at, [name], BESIDE_OWN).find(
     (mark) => holds(frame, mark) && clearOf(mark, dots, near),
   )
   if (beside !== undefined) {
-    return { id, led: false, lines: [name], mark: beside }
+    return { edge, id, led: false, lines: [name], mark: beside }
   }
   const spots = spotsOff(at, name, room).toSorted((a, b) => a.cost - b.cost)
   const best = spots.find(({ mark }) => clearOf(mark, dots, near)) ?? spots[0]
 
   return best === undefined ?
-      { id, led: false, lines: [name], mark: dotAt(at, OWN_DOT) }
-    : { id, led: true, lines: best.lines, mark: best.mark }
+      { edge, id, led: false, lines: [name], mark: dotAt(at, OWN_DOT) }
+    : { edge, id, led: true, lines: best.lines, mark: best.mark }
 }
 
 /** Every spot off its dot the name can stand at, on one line or more. */
