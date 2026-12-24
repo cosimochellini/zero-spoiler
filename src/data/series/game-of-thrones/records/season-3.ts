@@ -3273,8 +3273,9 @@ export const season3: ThronesSaga = {
  * (`../placeWords`), as `SEASON_2_PLACES` has season 2's (#1630).
  * `filedHere` names the characters first met there; where the two media
  * meet one at different places, the show's place has them, and the book's
- * when the show's is not filed (a road or a camp). The cast groups filed
- * later have not all added their characters here yet: #2082 tracks it.
+ * when the show's is not filed (a road or a camp). Of the cast filed from
+ * season 3 on, one the two media meet at different places is filed only
+ * where no reader who can open the place is told wrong (#2082).
  */
 export const SEASON_3_PLACES: Record<
   string,
@@ -3375,7 +3376,13 @@ export const SEASON_3_PLACES: Record<
       it: 'Jaime Lannister, Brienne di Tarth e Cleos Frey si fermano qui lungo la strada per il sud, poi riprendono il viaggio.',
       en: 'Jaime Lannister, Brienne of Tarth and Cleos Frey stop here on the road south, then go on their way.',
     },
-    filedHere: [],
+    filedHere: [
+      'anguy',
+      'tom-of-sevenstreams',
+      'lem',
+      'jack-be-lucky',
+      'greenbeard',
+    ],
   },
   'milkwater': {
     form: 'river',
@@ -3409,6 +3416,8 @@ export const SEASON_3_PLACES: Record<
       'dalla',
       'val',
       'jarl',
+      'small-paul',
+      'mag-the-mighty',
     ],
   },
   'maidenpool': {
@@ -3422,7 +3431,7 @@ export const SEASON_3_PLACES: Record<
       it: 'Si trova seguendo il Tridente verso valle, sulla via da Delta delle Acque ad Approdo del Re.',
       en: 'It lies down the Trident, on the way from Riverrun to King’s Landing.',
     },
-    filedHere: [],
+    filedHere: ['hyle-hunt', 'nimble-dick'],
     // Jaime III (site chapter 165); episode 23 orders it.
     visits: [
       {
@@ -3446,7 +3455,7 @@ export const SEASON_3_PLACES: Record<
       it: 'Era una collina sacra ai figli della foresta. I fuorilegge che tengono con sé Arya Stark vi si fermano, e una vecchia che dorme tra i ceppi racconta loro i suoi sogni.',
       en: 'The hill was sacred to the children of the forest. The outlaws who have Arya Stark with them stop there, and an old woman who sleeps among the stumps tells them her dreams.',
     },
-    filedHere: [],
+    filedHere: ['ghost-of-high-heart'],
   },
   'acorn-hall': {
     form: 'castle',
@@ -3472,7 +3481,7 @@ export const SEASON_3_PLACES: Record<
       it: 'È una città delle Terre dei Fiumi.',
       en: 'It is a town in the Riverlands.',
     },
-    filedHere: [],
+    filedHere: ['mad-huntsman'],
     // Arya V (site chapter 173); episode 24 orders it.
     visits: [
       {
@@ -3496,7 +3505,7 @@ export const SEASON_3_PLACES: Record<
       it: 'Arya Stark viene portata qui bendata. Nella grotta sotto la collina Beric Dondarrion e Thoros di Myr giudicano il Mastino, e Beric lo affronta in un processo per combattimento.',
       en: 'Arya Stark is brought here blindfolded. In the cave under the hill, Beric Dondarrion and Thoros of Myr judge the Hound, and Beric fights him in a trial by combat.',
     },
-    filedHere: [],
+    filedHere: ['edric-dayne'],
   },
   'queenscrown': {
     form: 'ruin',
@@ -3545,7 +3554,13 @@ export const SEASON_3_PLACES: Record<
       en: 'The walls and towers of a far city',
     },
     log: { it: 'È una città di Essos.', en: 'It is a city in Essos.' },
-    filedHere: [],
+    filedHere: [
+      'oznak-zo-pahl',
+      'hizdahr-zo-loraq',
+      'yezzan-zo-qaggaz',
+      'skahaz-mo-kandaq',
+      'ben-plumm',
+    ],
     // The stage's visit and taking (#1743): "Breaker of Chains" (episode
     // 33) and Daenerys V (site chapter 201) bring the army to the walls,
     // where the city's champion is killed (by Daario in the show, by

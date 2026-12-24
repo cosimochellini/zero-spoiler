@@ -4272,7 +4272,7 @@ export const SEASON_2_PLACES: Record<
       it: 'Craster vive qui oltre la Barriera con le sue molte mogli, che sono anche sue figlie. I Guardiani della Notte vi fanno sosta durante la spedizione, e lui racconta che i bruti si stanno radunando.',
       en: 'Craster lives here beyond the Wall with his many wives, who are also his daughters. The Night’s Watch stops here on its ranging, and he tells them the wildlings are gathering.',
     },
-    filedHere: ['craster', 'gilly', 'eddison-tollett'],
+    filedHere: ['craster', 'gilly', 'eddison-tollett', 'karl-tanner'],
     // Taken by the mutineers (#1630): "And Now His Watch Is Ended" and
     // Samwell II (site chapter 177).
     visits: [
@@ -4388,7 +4388,7 @@ export const SEASON_2_PLACES: Record<
       it: 'È la sede di Casa Baratheon. Durante la ribellione di Robert, Stannis Baratheon lo tenne per un lungo assedio, finché un contrabbandiere non portò dentro cipolle e pesce salato.',
       en: 'It is the seat of House Baratheon. In Robert’s Rebellion, Stannis Baratheon held it through a long siege, until a smuggler brought in onions and salt fish.',
     },
-    filedHere: ['cortnay-penrose'],
+    filedHere: ['cortnay-penrose', 'alester-florent'],
   },
   'oxcross': {
     form: 'town',
@@ -4440,7 +4440,7 @@ export const SEASON_2_PLACES: Record<
       it: 'I Guardiani della Notte si accampano su questa collina durante la spedizione oltre la Barriera, in attesa di altri ranger.',
       en: 'The Night’s Watch makes camp on this hill on its ranging beyond the Wall, to wait for more rangers.',
     },
-    filedHere: ['qhorin-halfhand', 'stonesnake'],
+    filedHere: ['qhorin-halfhand', 'stonesnake', 'dirk', 'ollo-lophand'],
     // Overrun (#1630): "Valar Dohaeris" opens on the hill after the attack;
     // Samwell I (site chapter 162) has Sam remember the fight and the
     // flight south. The drawing's stage is pinned at Jon II (159), where Jon
@@ -4529,7 +4529,7 @@ export const SEASON_2_PLACES: Record<
       it: 'È il castello di Casa Bolton.',
       en: 'It is the castle of House Bolton.',
     },
-    filedHere: [],
+    filedHere: ['arnolf-karstark'],
     // Visited (#1630): "Mhysa" names the castle Theon is held in, where his
     // captor names him Reek; the books tell the same in Reek I (A Dance with
     // Dragons, site chapter 284), their first scene at the castle (checked,
@@ -4675,7 +4675,7 @@ export const SEASON_2_PLACES: Record<
       it: 'È una città dell’Altopiano.',
       en: 'It is a city in the Reach.',
     },
-    filedHere: [],
+    filedHere: ['pate', 'alleras'],
     // #1838: the first visit, the books' alone, the prologue of A Feast for
     // Crows (site chapter 226); episode 41, which orders Pate, only orders
     // it. #1991: the show's own, "The Winds of Winter" (episode 60; Game of

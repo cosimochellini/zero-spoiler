@@ -10784,7 +10784,7 @@ export const SEASON_1_PLACES: Record<
       it: 'Tre ranger dei Guardiani della Notte seguono le tracce di un gruppo di bruti tra gli alberi. I bruti che trovano giacciono morti nella neve, e quando i ranger tornano a guardare i corpi sono spariti.',
       en: 'Three rangers of the Night’s Watch track a band of wildlings through the trees. The wildlings they find lie dead in the snow, and when the rangers come back to look, the bodies are gone.',
     },
-    filedHere: [],
+    filedHere: ['wun-weg-wun-dar-wun', 'leathers'],
   },
   'winterfell': {
     form: 'castle',
@@ -10874,7 +10874,15 @@ export const SEASON_1_PLACES: Record<
       it: 'Le campane della città suonano per la morte del Primo Cavaliere del Re. Qui risiede la corte, e da qui si governa il regno.',
       en: 'The bells of the city ring for the death of the Hand of the King. The king’s court sits here, and the realm is governed from here.',
     },
-    filedHere: ['gregor-clegane', 'loras-tyrell'],
+    filedHere: [
+      'gregor-clegane',
+      'loras-tyrell',
+      'oberyn-martell',
+      'ellaria-sand',
+      'oswell-kettleblack',
+      'lothor-brune',
+      'high-sparrow',
+    ],
   },
   'the-wall': {
     form: 'fortress',
@@ -10954,7 +10962,19 @@ export const SEASON_1_PLACES: Record<
       it: 'Da qui si comandano i Guardiani della Notte, e qui arrivano da tutto il regno le reclute da addestrare. Molti sono ladri e condannati che hanno scelto il nero invece della pena.',
       en: 'The Night’s Watch is commanded from here, and recruits from all over the realm are brought here to be trained. Many of them are thieves and convicts who chose the black over their punishment.',
     },
-    filedHere: ['jeor-mormont', 'aemon', 'samwell-tarly', 'alliser-thorne'],
+    filedHere: [
+      'jeor-mormont',
+      'aemon',
+      'samwell-tarly',
+      'alliser-thorne',
+      'cotter-pyke',
+      'denys-mallister',
+      'olly',
+      'alys-karstark',
+      'sigorn',
+      'patrek-of-kings-mountain',
+      'gerrick-kingsblood',
+    ],
     // The stage's attack (#1743): "The Watchers on the Wall" (episode 39)
     // and Jon VII (site chapter 199), the raiders who climbed the Wall
     // attack from the south. The books' burned stair is the drawing stage.
@@ -10980,7 +11000,7 @@ export const SEASON_1_PLACES: Record<
       it: 'Il khalasar attraversa queste pianure diretto a est e la notte si accampa nelle tende. L’erba cresce tanto alta da nascondere un uomo a cavallo.',
       en: 'The khalasar crosses these plains on its way east and camps in tents at night. The grass grows tall enough to hide a rider.',
     },
-    filedHere: ['irri', 'doreah', 'rakharo'],
+    filedHere: ['irri', 'doreah', 'rakharo', 'moro'],
   },
   'red-keep': {
     form: 'castle',
@@ -11001,6 +11021,18 @@ export const SEASON_1_PLACES: Record<
       'varys',
       'pycelle',
       'janos-slynt',
+      'olenna-tyrell',
+      'megga-tyrell',
+      'alla-tyrell',
+      'elinor-tyrell',
+      'taena-merryweather',
+      'gyles-rosby',
+      'aurane-waters',
+      'osney-kettleblack',
+      'orton-merryweather',
+      'falyse-stokeworth',
+      'blue-bard',
+      'robert-strong',
     ],
   },
   'vaes-dothrak': {
@@ -11066,7 +11098,7 @@ export const SEASON_1_PLACES: Record<
       it: 'L’esercito di lord Tywin pianta le tende nelle terre dei fiumi, con la sua al centro dell’accampamento. Mercenari e gente al seguito dell’esercito vanno dietro alle truppe.',
       en: 'Lord Tywin’s army pitches its tents in the riverlands, with his own at the heart of the camp. Sellswords and camp followers trail behind the host.',
     },
-    filedHere: ['tywin-lannister', 'shae'],
+    filedHere: ['tywin-lannister', 'shae', 'harys-swyft'],
   },
   'lhazar': {
     form: 'town',
@@ -11092,7 +11124,7 @@ export const SEASON_1_PLACES: Record<
       it: 'Il ponte è l’unico passaggio sul fiume per molte leghe, e il suo signore fa pagare chiunque lo voglia usare. Un esercito diretto a sud deve trattare con lui per passare.',
       en: 'The bridge is the only crossing of the river for many leagues, and its lord makes everyone pay to use it. An army marching south must bargain with him to get across.',
     },
-    filedHere: ['walder-frey'],
+    filedHere: ['walder-frey', 'ryman-frey', 'aegon-frey'],
   },
   'great-sept-of-baelor': {
     form: 'sept',
@@ -11105,7 +11137,7 @@ export const SEASON_1_PLACES: Record<
       it: 'La folla riempie la piazza davanti al tempio quando un prigioniero viene portato a confessare sulla scalinata. Nella piazza si trova la statua di re Baelor.',
       en: 'A crowd fills the plaza before the sept when a prisoner is brought out to confess on its steps. A statue of King Baelor stands in the plaza.',
     },
-    filedHere: [],
+    filedHere: ['balman-byrch', 'unella'],
     // Stage 6 (#1983). Cersei's walk of atonement starts here: "Mother's
     // Mercy" (episode 50) and Cersei II of A Dance with Dragons (site
     // chapter 337, Chapter 65), the pair of her release step. The sept
@@ -11143,7 +11175,18 @@ export const SEASON_1_PLACES: Record<
       it: 'Quando i fiumi sono in piena, il castello si trova su un’isola. Le barche entrano da una porta d’acqua sotto le mura.',
       en: 'When the rivers run high, the castle stands on an island. Boats come in through a water gate under the walls.',
     },
-    filedHere: [],
+    filedHere: [
+      'jeyne-westerling',
+      'rolph-spicer',
+      'raynald-westerling',
+      'willem-lannister',
+      'martyn-lannister',
+      'genna-lannister',
+      'emmon-frey',
+      'daven-lannister',
+      'lothar-frey',
+      'walder-rivers',
+    ],
     // Stage 6's check (#1990), each told by both media. The siege: "The
     // Broken Man" (57) and Jaime V of A Feast for Crows (site chapter 259; A
     // Wiki of Ice and Fire, Chapter 33). The surrender: "No One" (58) and
@@ -11247,7 +11290,7 @@ export const SEASON_1_PLACES: Record<
       it: 'È la terra della Casa Mormont, nel mare a ovest del Nord. Il suo lord risponde agli Stark di Grande Inverno.',
       en: 'It is the land of House Mormont, in the sea west of the North. Its lord answers to the Starks of Winterfell.',
     },
-    filedHere: [],
+    filedHere: ['lyanna-mormont'],
     // Stage 6 (#1985), the show's alone: "The Broken Man" (episode 57; Game of
     // Thrones Wiki). No chapter goes there, so chapter 344 orders it.
     visits: [
@@ -11316,7 +11359,7 @@ export const SEASON_1_PLACES: Record<
       it: 'È la città portuale del Nord, alla foce di un fiume. Chi dal Nord vuole andare a sud per mare cerca una nave qui.',
       en: 'It is the North’s port city, at the mouth of a river. Anyone in the North who wants to go south by sea looks for a ship here.',
     },
-    filedHere: [],
+    filedHere: ['wylla-manderly'],
     // Stage 6 (#1985), the books' alone: Davos II of A Dance with Dragons
     // (site chapter 287; A Wiki of Ice and Fire, Chapter 15). No season-6
     // episode lists it; 53, at the same point of the stage, orders it.
@@ -11384,7 +11427,14 @@ export const SEASON_1_PLACES: Record<
     },
     // Season 2 visits it (#1469): "Garden of Bones" and Arya VI (site
     // chapter 100), the captives brought to the castle.
-    filedHere: ['tickler', 'chiswyck', 'weese', 'vargo-hoat'],
+    filedHere: [
+      'tickler',
+      'chiswyck',
+      'weese',
+      'vargo-hoat',
+      'qyburn',
+      'steelshanks-walton',
+    ],
     visits: [
       {
         episode: 14,
@@ -11560,7 +11610,7 @@ export const SEASON_1_PLACES: Record<
       it: 'È una delle Città Libere, oltre il Mare Stretto.',
       en: 'It is one of the Free Cities, across the Narrow Sea.',
     },
-    filedHere: [],
+    filedHere: ['xhondo', 'brusco', 'lady-crane'],
     // The show's first visit (#1743): "The Laws of Gods and Men" (episode
     // 36). The books' Stannis never goes; their first visit is Arya's, at
     // 232 (#1838). Chapter 210, the trial the episode also tells, only
@@ -11631,7 +11681,7 @@ export const SEASON_1_PLACES: Record<
       it: 'È una delle Città Libere, oltre il Mare Stretto.',
       en: 'It is one of the Free Cities, across the Narrow Sea.',
     },
-    filedHere: [],
+    filedHere: ['quentyn-martell', 'widow-of-the-waterfront'],
     // #1838: the show's first visit, "High Sparrow" (episode 43), ordered at
     // Tyrion VI of A Dance with Dragons (site chapter 294). The episode lists
     // Tyrion VI and VII (299), and 299 is the books' own visit. #1989, the
@@ -11752,7 +11802,7 @@ export const SEASON_1_PLACES: Record<
       it: 'È la sede dei maestri, che servono i castelli del regno. Ne arrivano lettere e studi, come quelli sull’inverno che si avvicina.',
       en: 'It is the seat of the maesters, who serve the castles of the realm. Letters and findings come from it, such as those on the coming winter.',
     },
-    filedHere: [],
+    filedHere: ['marwyn'],
     // #1838: the first visit, the books' alone, Samwell V (site chapter
     // 271); episode 50, which orders Alleras and Marwyn, only orders it.
     // #1991: the show's own, "The Winds of Winter" (episode 60; Game of
@@ -11827,6 +11877,8 @@ export const SEASON_1_PLACES: Record<
       'salladhor-saan',
       'selyse-baratheon',
       'shireen-baratheon',
+      'axell-florent',
+      'edric-storm',
     ],
     visits: [
       {

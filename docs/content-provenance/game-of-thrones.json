@@ -2579,11 +2579,14 @@
       "https://gameofthrones.fandom.com/wiki/Winter_Is_Coming",
       "https://gameofthrones.fandom.com/wiki/Haunted_Forest",
       "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Foresta_Stregata",
-      "https://it.wikipedia.org/wiki/Episodi_de_Il_Trono_di_Spade_(prima_stagione)"
+      "https://it.wikipedia.org/wiki/Episodi_de_Il_Trono_di_Spade_(prima_stagione)",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_35",
+      "https://awoiaf.westeros.org/index.php/Leathers"
     ],
     "unverified": [
       "The weirwood grove where Jon swears his vows (show ep 7, Jon VI site 49) is folded into this record; AWOIAF files it as its own place, \"weirwood grove\".",
-      "Italian \"ranger\" for the Watch's rangers is assumed from the dub, not confirmed."
+      "Italian \"ranger\" for the Watch's rangers is assumed from the dub, not confirmed.",
+      "#2082: Leathers and Wun Weg Wun Dar Wun are first shown in the weirwood grove of this forest (chapter 307)."
     ]
   },
   "winterfell": {
@@ -2620,7 +2623,8 @@
       "First-appearance text (#1831): the show half rests on the Game of Thrones Wiki’s episode synopses and character pages, the book half on the Ice and Fire Wiki’s chapter and character pages and A Wiki of Ice and Fire’s cached chapters 1, 2, 4, 5 and 62; the episodes were not viewed and the chapters’ own text was not read.",
       "First drawing (#1893): the direwolf banner on the keep at episode 1 is drawn from the wikis' sigil lines (Jon in \"Winter Is Coming\", Bran I) and the Game of Thrones Wiki's Winterfell tapestry images (\"Winterfell\", \"House Stark\"), not from viewing the episode. Bran I names no godswood or heart tree (Ice and Fire Wiki), so the heart tree moved to the rebuilt stage (ep 43, ch 309).",
       "Visit (#1985), show only: taken back from the Boltons at 59, ordered by 344. Episode not viewed.",
-      "Stage (#1981, M4; owner decision Q13) at 59 / 344, the show's alone: the rebuilt castle with the Stark banner hung down the keep again (the first drawing's banner, a shared WINTERFELL_BANNER const), the accent on its direwolf, the heart tree plain. Game of Thrones Wiki, Battle of the Bastards (59): the Bolton banners are torn down and the Stark banners raised in their place. The books' Winterfell is still the Boltons' at 344, so chapter 344 only orders it. Owner check: the show-only stage at 70 / 344 draws the breached castle with no banner, past the stage, and is left as it was. Grade B. Neither the episodes nor the books were viewed; every shape is drawn by eye."
+      "Stage (#1981, M4; owner decision Q13) at 59 / 344, the show's alone: the rebuilt castle with the Stark banner hung down the keep again (the first drawing's banner, a shared WINTERFELL_BANNER const), the accent on its direwolf, the heart tree plain. Game of Thrones Wiki, Battle of the Bastards (59): the Bolton banners are torn down and the Stark banners raised in their place. The books' Winterfell is still the Boltons' at 344, so chapter 344 only orders it. Owner check: the show-only stage at 70 / 344 draws the breached castle with no banner, past the stage, and is left as it was. Grade B. Neither the episodes nor the books were viewed; every shape is drawn by eye.",
+      "#2082: Wolkan (episode 51) and Harald Karstark (episode 52) are first met here in the show but are not filed here: this is already the heaviest place page (276.8 KB of HTML at episode 73), so it takes no new tile until #2385 makes the tiles lighter."
     ]
   },
   "pentos": {
@@ -2642,12 +2646,15 @@
       "https://gameofthrones.fandom.com/wiki/King%27s_Landing",
       "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Approdo_del_Re",
       "https://it.wikipedia.org/wiki/Episodi_de_Il_Trono_di_Spade_(prima_stagione)",
-      "https://gameofthrones.fandom.com/wiki/The_Bells"
+      "https://gameofthrones.fandom.com/wiki/The_Bells",
+      "https://awoiaf.westeros.org/index.php/Oswell_Kettleblack",
+      "https://awoiaf.westeros.org/index.php/Lothor_Brune"
     ],
     "unverified": [
       "Book gate: Catelyn IV opens aboard the Storm Dancer in Blackwater Bay and lands at King's Landing in the same chapter.",
       "Gregor and Loras (the Hand's tourney, ep 4-5 / site 30) are filed at the city rather than at a sub-place; Gendry (the forge, ep 4 / site 28) is filed at the Street of Steel (#1252).",
-      "Stage (#1236): burned by the dragon in episode 72 (Fandom ref GOT805), the show's alone, ordered by chapter 344. Episode not viewed."
+      "Stage (#1236): burned by the dragon in episode 72 (Fandom ref GOT805), the show's alone, ordered by chapter 344. Episode not viewed.",
+      "#2082: filed at the city: the High Sparrow (the show meets him feeding the poor in the streets, episode 43, the books at the Great Sept, chapter 254); Oberyn Martell and Ellaria Sand (a brothel in the show, the road outside the walls in the books); Oswell Kettleblack (the riverbank below the Red Keep, chapter 205); Lothor Brune (the Hand’s tourney, chapter 30)."
     ]
   },
   "the-wall": {
@@ -2727,13 +2734,19 @@
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_55",
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_5",
       "https://gameofthrones.fandom.com/wiki/The_Watchers_on_the_Wall",
-      "https://awoiaf.westeros.org/index.php/Castle_Black"
+      "https://awoiaf.westeros.org/index.php/Castle_Black",
+      "https://gameofthrones.fandom.com/wiki/Olly",
+      "https://awoiaf.westeros.org/index.php/Cotter_Pyke",
+      "https://awoiaf.westeros.org/index.php/Sigorn",
+      "https://awoiaf.westeros.org/index.php/Alys_Karstark",
+      "https://awoiaf.westeros.org/index.php/Patrek_of_King%27s_Mountain"
     ],
     "unverified": [
       "Show gate: the arrival at the end of episode 2 is taken to be at Castle Black (Fandom first names it there); the first scene the synopsis sets \"At Castle Black\" is episode 3.",
       "Stages (#1236): the stair's lower third breaks off and the common hall burns in Jon VII of ASOS (site 199); a new stair is being built in Samwell I of AFFC (site 231; #1836: A Wiki of Ice and Fire's Castle Black page, read through Firecrawl and not cached, cites Chapter 5; the cached chapter synopsis does not mention the stair). The book's alone (the show damages neither); episodes 39 and 41 order them.",
       "Visit 39 / 199 (#1743): the raiders who climbed the Wall attack from the south, in \"The Watchers on the Wall\" and Jon VII (the Thenns' attack). Neither the episodes nor the books were viewed.",
-      "Stages (#1236): the stair's lower third breaks off and the common hall burns in Jon VII of ASOS (site 199); a new stair is being built in Samwell I of AFFC (site 231). The book's alone (the show damages neither); episodes 39 and 41 order them."
+      "Stages (#1236): the stair's lower third breaks off and the common hall burns in Jon VII of ASOS (site 199); a new stair is being built in Samwell I of AFFC (site 231). The book's alone (the show damages neither); episodes 39 and 41 order them.",
+      "#2082: Olly’s first episode (33) starts in his village, which has no record, and brings him here. Leathers and Wun Weg Wun Dar Wun are filed at the haunted forest, where the chapter that first shows them (307) has its scene."
     ]
   },
   "dothraki-sea": {
@@ -2757,12 +2770,21 @@
       "https://gameofthrones.fandom.com/wiki/Lord_Snow",
       "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#La_Fortezza_Rossa",
       "https://it.wikipedia.org/wiki/Episodi_de_Il_Trono_di_Spade_(prima_stagione)",
-      "https://gameofthrones.fandom.com/wiki/The_Bells"
+      "https://gameofthrones.fandom.com/wiki/The_Bells",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_6",
+      "https://awoiaf.westeros.org/index.php/Gyles_Rosby",
+      "https://awoiaf.westeros.org/index.php/Aurane_Waters",
+      "https://awoiaf.westeros.org/index.php/Osney_Kettleblack",
+      "https://awoiaf.westeros.org/index.php/Orton_Merryweather",
+      "https://awoiaf.westeros.org/index.php/Taena_Merryweather",
+      "https://awoiaf.westeros.org/index.php/Falyse_Stokeworth",
+      "https://awoiaf.westeros.org/index.php/Blue_Bard"
     ],
     "unverified": [
       "Show gate: the episode 1 scene at Jon Arryn's body may already be inside the Red Keep; not confirmed, so the gate is episode 3.",
       "Renly and Barristan open in the books at the inn (Sansa I, site 16); Petyr and Varys at Littlefinger's place in the city (Catelyn IV, site 19). All four are filed here after the show (ep 3, Red Keep).",
-      "Stage (#1236): ruined in episode 72 (Fandom ref GOT805), the show's alone, ordered by chapter 344. The book's burning of the Tower of the Hand (AFFC) touches no part of the drawing, so it draws no stage (owner). Episode not viewed."
+      "Stage (#1236): ruined in episode 72 (Fandom ref GOT805), the show's alone, ordered by chapter 344. The book's burning of the Tower of the Hand (AFFC) touches no part of the drawing, so it draws no stage (owner). Episode not viewed.",
+      "#2082: the books meet Olenna Tyrell and Margaery’s cousins at supper in the Maidenvault, inside the castle (chapter 150); the show meets Olenna in its gardens (episode 22)."
     ]
   },
   "vaes-dothrak": {
@@ -2822,14 +2844,16 @@
       "https://gameofthrones.fandom.com/wiki/You_Win_or_You_Die",
       "https://gameofthrones.fandom.com/wiki/Baelor",
       "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_61",
-      "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_62"
+      "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_62",
+      "https://awoiaf.westeros.org/index.php/Harys_Swyft"
     ],
     "unverified": [
       "Owner exception to the no-battlefields rule (#853): the camp is filed so Shae has a place; the battle itself is not.",
       "The show’s camp in episode 7 and the books’ camp in Tyrion VIII are taken as one record; the books’ army first camps around the inn in Tyrion VII (site 57), not counted as the camp’s gate.",
       "Region the-riverlands: neither medium names where the episode 7 camp stands.",
       "Italian \"Accampamento Lannister\" is not a dub name; the camp has no proper name in either medium.",
-      "Tywin opens in the books at the inn (Tyrion VII, site 57); filed here after the show (owner: the show’s place wins)."
+      "Tywin opens in the books at the inn (Tyrion VII, site 57); filed here after the show (owner: the show’s place wins).",
+      "#2082: Harys Swyft is first seen in Lord Tywin’s camp in A Game of Thrones, long before his record opens."
     ]
   },
   "lhazar": {
@@ -2866,13 +2890,15 @@
       "https://gameofthrones.fandom.com/wiki/The_Winds_of_Winter",
       "https://gameofthrones.fandom.com/wiki/Destruction_of_the_Great_Sept_of_Baelor",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_65",
-      "https://gameofthrones.fandom.com/wiki/Mother's_Mercy"
+      "https://gameofthrones.fandom.com/wiki/Mother's_Mercy",
+      "https://awoiaf.westeros.org/index.php/Balman_Byrch"
     ],
     "unverified": [
       "Italian: it.wikipedia's places page heads it \"Il Grande Tempio di Baelor\"; the season 1 page says \"Tempio di Baelor\". \"Alto Septon\" assumed.",
       "Uses the proposed new form \"sept\".",
       "Stage (#1236): destroyed by wildfire in episode 60 (Fandom ref GOT610), the show's alone, ordered by chapter 344. Episode not viewed.",
-      "Visits (#1983): Cersei's walk of atonement sets out from the sept, episode 50 and Cersei II (337, Chapter 65); the sept's destruction, episode 60, the show's alone, ordered by 344. Neither viewed."
+      "Visits (#1983): Cersei's walk of atonement sets out from the sept, episode 50 and Cersei II (337, Chapter 65); the sept's destruction, episode 60, the show's alone, ordered by 344. Neither viewed.",
+      "#2082: Balman Byrch is first seen at Lord Tywin’s funeral here (chapter 233)."
     ]
   },
   "riverrun": {
@@ -2885,13 +2911,18 @@
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_44",
       "https://gameofthrones.fandom.com/wiki/The_Broken_Man",
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_33",
-      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_38"
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_38",
+      "https://awoiaf.westeros.org/index.php/Emmon_Frey",
+      "https://awoiaf.westeros.org/index.php/Willem_Lannister",
+      "https://awoiaf.westeros.org/index.php/Lothar_Frey",
+      "https://awoiaf.westeros.org/index.php/Walder_Rivers"
     ],
     "unverified": [
       "Season 1 never sets a scene inside Riverrun: the siege and Whispering Wood are battlefields.",
       "The water gate is a book detail; whether the show shows it is unchecked.",
       "Stage (#1874, owner decision Q7) at 58 / 270, both media: the castle yielded, its banner struck and the staff bare, the slack halyard in the accent. Show: Edmure orders the garrison to yield in “No One” (58), and the Lannister and Frey banners are draped on the walls (Game of Thrones Wiki, No One). Books: Jaime VII of A Feast for Crows (Chapter 44, site 270) tells Riverrun turned over to the Lannisters, Emmon Frey “now Lord of Riverrun in fact as well as name” (A Wiki of Ice and Fire, cached synopsis); Feast 38 (264, Jaime VI) ends before the surrender. The owner’s pin check: the books have Edmure haul down the Stark direwolf as the token of surrender and name no banner raised, so the stage draws what both media share and no lion. Neither the episode nor the chapter was viewed.",
-      "Visits (#1990), both media: 57 / 259, the siege Jaime arrives to end (\"The Broken Man\"; Jaime V of A Feast for Crows, A Wiki of Ice and Fire, Chapter 33); 58 / 270, the castle yielded on Edmure’s order (\"No One\"; Jaime VII, Chapter 44), the pins of the drawing stage. The second leaves out Brynden, whose end differs by medium. Neither the episodes nor the books were viewed."
+      "Visits (#1990), both media: 57 / 259, the siege Jaime arrives to end (\"The Broken Man\"; Jaime V of A Feast for Crows, A Wiki of Ice and Fire, Chapter 33); 58 / 270, the castle yielded on Edmure’s order (\"No One\"; Jaime VII, Chapter 44), the pins of the drawing stage. The second leaves out Brynden, whose end differs by medium. Neither the episodes nor the books were viewed.",
+      "#2082: the siege camps outside the walls count as Riverrun (Genna Lannister, Emmon Frey, Daven Lannister, chapter 259). Emmon is only named in a list of Freys at the Hand’s tourney (chapter 30), so he is not filed at King’s Landing. The show has Willem Lannister alive in the cells (episode 23), the books his body in the hall (chapter 164)."
     ]
   },
   "moles-town": {
@@ -3330,11 +3361,14 @@
       "https://gameofthrones.fandom.com/wiki/You_Win_or_You_Die",
       "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_3",
       "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Roccia_del_Drago",
-      "https://gameofthrones.fandom.com/wiki/The_North_Remembers"
+      "https://gameofthrones.fandom.com/wiki/The_North_Remembers",
+      "https://awoiaf.westeros.org/index.php/Axell_Florent",
+      "https://awoiaf.westeros.org/index.php/Edric_Storm"
     ],
     "unverified": [
       "Show gate: Ned's order to Tomard in episode 7 (Fandom ref GOT107); not viewed.",
-      "Visit 11 / 74 (#1469): Stannis's court in \"The North Remembers\" and the prologue of A Clash of Kings; not viewed."
+      "Visit 11 / 74 (#1469): Stannis's court in \"The North Remembers\" and the prologue of A Clash of Kings; not viewed.",
+      "#2082: Edric Storm is brought up at Storm’s End, but the story first shows him here (chapter 154)."
     ]
   },
   "the-arbor": {
@@ -7205,12 +7239,14 @@
       "https://iceandfire.fandom.com/wiki/Storm's_End",
       "https://awoiaf.westeros.org/index.php/Storm's_End",
       "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Capo_Tempesta",
-      "https://gameofthrones.fandom.com/wiki/The_Prince_of_Winterfell"
+      "https://gameofthrones.fandom.com/wiki/The_Prince_of_Winterfell",
+      "https://awoiaf.westeros.org/index.php/Alester_Florent"
     ],
     "unverified": [
       "Book gate 105 (Catelyn III), Renly's camp below the castle Stannis besieges; Davos II (116) at its walls (A Wiki of Ice and Fire, through Firecrawl). Neither the episodes nor the books were viewed.",
       "Show gate 18: the Storm's End page cites \"The Prince of Winterfell\" (GOT208) for the castle's name, and the episode's notes say Stannis relates the siege of Storm's End; the show sets no scene there in season 2 (its episode 13 notes: Storm's End \"wasn't introduced\"), so the record opens at the naming (#1252). The line itself is not quoted.",
-      "Log: the old siege and the onion smuggler, which Davos I (84) and the prologue already tell in the books."
+      "Log: the old siege and the onion smuggler, which Davos I (84) and the prologue already tell in the books.",
+      "#2082: Alester Florent is first seen in Stannis’s camp under its walls (A Clash of Kings, Davos II, chapter 116)."
     ]
   },
   "oxcross": {
@@ -7475,14 +7511,16 @@
       "https://iceandfire.fandom.com/wiki/Oldtown",
       "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Vecchia_Citt%C3%A0",
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Prologue",
-      "https://gameofthrones.fandom.com/wiki/The_Winds_of_Winter"
+      "https://gameofthrones.fandom.com/wiki/The_Winds_of_Winter",
+      "https://awoiaf.westeros.org/index.php/Alleras"
     ],
     "unverified": [
       "Show gate 11: \"The North Remembers\"'s Appearances page lists Oldtown among the places mentioned; the line is not quoted. Neither the episodes nor the books were viewed.",
       "Book gate 74 (the prologue): the Ice and Fire Wiki's chapter page lists Oldtown among the places mentioned.",
       "Italian: \"Vecchia Città\", Italian Wikipedia's places page.",
       "Visit 41 / 226 (#1838), the books' alone: the prologue, Pate at the Quill and Tankard and the alchemist in the alley. Episode 41 only orders it. The inn folds into the city.",
-      "Visit 60 / 344 (#1991), the show's alone: \"The Winds of Winter\", Sam and Gilly arrive as the white ravens fly. Chapter 344 only orders it, as it does Gilly's role of the scene. Neither the episodes nor the books were viewed (#1991)."
+      "Visit 60 / 344 (#1991), the show's alone: \"The Winds of Winter\", Sam and Gilly arrive as the white ravens fly. Chapter 344 only orders it, as it does Gilly's role of the scene. Neither the episodes nor the books were viewed (#1991).",
+      "#2082: Pate and Alleras are first seen at the Quill and Tankard, an inn of the city (chapter 226)."
     ]
   },
   "missandei": {
@@ -7877,7 +7915,8 @@
       "Italian: Roslin Frey (Italian Wikipedia, Personaggi).",
       "Drawing (#1643): her bridal veil hung from a thin circlet and lifted back, the veil she wears down the aisle in \"The Rains of Castamere\" (episode 29), which her father pulls back to show her to Edmure (Game of Thrones Wiki, Roslin Tully, gallery captions). The circlet, the folds and the lace of the hem are drawn by eye. Episode not viewed.",
       "Stages (#1643), none: she lives in both media. Her tears at the wedding, which Catelyn understands only as the killing starts (Catelyn VII, 195), are the books' and change no object.",
-      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read."
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read.",
+      "#2082: not filed at the Twins: her record opens when she is only spoken of (episode 26, chapter 179), and she is first seen there later (episode 29, chapter 193)."
     ]
   },
   "ryman-frey": {
@@ -8196,7 +8235,8 @@
       "Italian: \"Karl Piededuro\" (Italian Wikipedia, Guardiani della notte).",
       "Drawing (#1646): a pair of boots, the right one turned in on a club foot, its heel built up. Samwell II (177) has him a large man with a clubfoot (A Wiki of Ice and Fire, Clubfoot Karl); no page gives him an object of his own. The boots are drawn by eye; owner check.",
       "Stages (#1646), none: as for Dirk, A Wiki of Ice and Fire says it is unknown whether he is among the five bodies Summer finds in Bran I of A Dance with Dragons (276).",
-      "Chronicles (#1664): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read."
+      "Chronicles (#1664): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read.",
+      "#2082: filed at no place. The prologue (chapter 144, the Fist) only mentions him; he is first seen at Craster’s Keep (chapter 177), where a tile would open 33 chapters early, at his own gate."
     ]
   },
   "anguy": {
@@ -8540,7 +8580,8 @@
       "Chronicles (#1666): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The gelding is told at episode 27 on the Myranda and Theon Greyjoy pages (GOT307).",
       "Role step and affiliation, show only (#1753): \"Ramsay Snow's lover\" at 36 and House Bolton at 32. \"The Lion and the Rose\" (episode 32), she hunts a servant girl with Ramsay, jealous of her; \"The Laws of Gods and Men\" (36), she shares his bed, so the lover step takes that later, sure pin (#1788 review) (Game of Thrones Wiki, Myranda, which files her with House Bolton). Reek I of A Dance with Dragons (chapter 284) only orders both, as it orders her gate. Episodes not viewed.",
       "Chronicles (#1777): the show stories of episodes 32 and 36 rest on the Game of Thrones Wiki’s Myranda and Theon Greyjoy pages and the synopses of “The Lion and the Rose” and “The Laws of Gods and Men”; the episodes were not viewed. The hunted girl stays unnamed (#1788).",
-      "Chronicles (#1870): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses and “In the books” lists; the episodes were not viewed; the A Dance with Dragons chapters that order them (309, 323) only order them (#852)."
+      "Chronicles (#1870): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses and “In the books” lists; the episodes were not viewed; the A Dance with Dragons chapters that order them (309, 323) only order them (#852).",
+      "#2082: not filed at the Dreadfort: her tile would open at episode 27 and say where Theon is held, which the show tells at episode 30."
     ]
   },
   "astapor": {
@@ -8598,7 +8639,8 @@
     ],
     "unverified": [
       "Books only: Jaime II (155), the chapter page's Place row; Arya II (157) is set there too. The show's outlaws take Arya and the Hound to the Inn at the Crossroads (\"Walk of Punishment\"). Episode 22 only orders it. Neither the episodes nor the books were viewed.",
-      "Italian \"Locanda dell'Uomo in Ginocchio\", the Italian Game of Thrones Wiki's page; the Mondadori form is unconfirmed."
+      "Italian \"Locanda dell'Uomo in Ginocchio\", the Italian Game of Thrones Wiki's page; the Mondadori form is unconfirmed.",
+      "#2082: the chapter that first shows Tom, Lem, Anguy, Greenbeard and Jack-Be-Lucky (157) is set in a garden by the Trident and at this inn, and lists all five."
     ]
   },
   "milkwater": {
@@ -8612,7 +8654,8 @@
     "unverified": [
       "Books only: the prologue (144), where Chett hunts a bear near the Milkwater and Mance's host is coming down it (review round 2). Jon I (151), set along the river, is a dated step ordered at episode 22. The show sets Mance's camp in the Frostfangs and never names the river. Neither the episodes nor the books were viewed.",
       "Italian \"Fiumelatte\", the Italian Game of Thrones Wiki's page and Italian Wikipedia's Pugno dei Primi Uomini section.",
-      "nameSaidAt 15: A Clash of Kings names the river at the Fist (Jon IV, site 108); Thoren Smallwood's books-only relationships that say it order at episode 15. Their Italian texts now say \"Fiumelatte\"."
+      "nameSaidAt 15: A Clash of Kings names the river at the Fist (Jon IV, site 108); Thoren Smallwood's books-only relationships that say it order at episode 15. Their Italian texts now say \"Fiumelatte\".",
+      "#2082: Small Paul is filed here: the prologue of A Storm of Swords opens on his hunt near the Milkwater. Mag the Mighty is filed here too: the books meet him on the march along its west bank (chapter 159). The show meets him at Castle Black (episode 39), but this place never opens to its reader."
     ]
   },
   "maidenpool": {
@@ -8661,13 +8704,15 @@
   "hollow-hill": {
     "sources": [
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_34",
-      "https://gameofthrones.fandom.com/wiki/And_Now_His_Watch_Is_Ended"
+      "https://gameofthrones.fandom.com/wiki/And_Now_His_Watch_Is_Ended",
+      "https://awoiaf.westeros.org/index.php/Edric_Dayne"
     ],
     "unverified": [
       "Books only: Arya VI (178), the brotherhood's base. The show's brotherhood holds the trial in a cave it never names; episode 24 only orders it. Neither the episodes nor the books were viewed.",
       "Italian \"la collina cava\": assumed, no Italian page names it; the Mondadori form is unconfirmed.",
       "The Game of Thrones Wiki's synopses of episodes 24-26 call the show's cave \"the hollow hill\" in narration; no quote names it on screen, so the record stays the books' (owner check).",
-      "Drawing (#1667): redrawn as a long, low hill with bare trees along its crest and the cave mouth with its fire at one end, because the earlier hill read as an animal's head at 56 px. The trees and the roots are drawn by eye."
+      "Drawing (#1667): redrawn as a long, low hill with bare trees along its crest and the cave mouth with its fire at one end, because the earlier hill read as an animal's head at 56 px. The trees and the roots are drawn by eye.",
+      "#2082: Edric Dayne is first seen here as Lord Beric’s squire (chapter 178), before his record opens."
     ]
   },
   "queenscrown": {
@@ -8721,7 +8766,10 @@
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_70",
-      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_43"
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_43",
+      "https://awoiaf.westeros.org/index.php/Yezzan_zo_Qaggaz",
+      "https://awoiaf.westeros.org/index.php/Ben_Plumm",
+      "https://awoiaf.westeros.org/index.php/Skahaz_mo_Kandaq"
     ],
     "unverified": [
       "Show gate 28: Mero hands out coins from Volantis, Meereen and Braavos in \"Second Sons\" (synopsis; the line is not quoted), and the episode's Appearances page lists Meereen. Episode 23's \"Meereenese Knot\" names the city only in an adjective (owner check). Neither the episodes nor the books were viewed.",
@@ -8729,7 +8777,8 @@
       "Drawing (review round 3): the walls and towers of a far city; no medium shows Meereen in the stage, so its pyramids and harpy wait for the drawing audit (#1667).",
       "Drawing and stages (#1667, owner ruling): the Great Pyramid with the bronze harpy on top, over the city wall, under the rule that a named city may open on a later season's look (as Braavos). Taken at 34/215: \"Oathkeeper\" (Game of Thrones Wiki: \"With the city hers\") and Daenerys VI (cached synopsis: her troops conquer the city after the men in the sewers open the gates); the Targaryen banner flies from the pyramid (the wiki's gallery caption). Bombarded at 58/344, the show alone: \"No One\" (Meereen page: the fleet's trebuchets cause extensive damage); the harpy is gone, pulled down in \"The Wars to Come\" (episode 41, Meereen page gallery). The pyramid's tiers, the harpy's pose and the banner are drawn by eye; the episodes were not viewed.",
       "Visits (#1743): 33 / 201, the army at the walls and the city's champion killed (\"Breaker of Chains\": Daario kills him; Daenerys V: Belwas kills Oznak); 34 / 215, the city taken through the sewers (\"Oathkeeper\"; Daenerys VI tells it done), as the drawing stage. Neither the episodes nor the books were viewed.",
-      "Visits (#1988): 57 / 342, the books' alone: in The Queen's Hand (A Wiki of Ice and Fire, Chapter 70) the besiegers' trebuchets begin to fling corpses into the city; 57 only orders it, since 58, which lists the chapter, is the show's visit. 58 / 344, the show's alone: the masters' fleet bombards the city in \"No One\" (the episode and Meereen pages), the pair of the drawing stage, which stays show only: the books tell no such damage. Neither the episodes nor the books were viewed."
+      "Visits (#1988): 57 / 342, the books' alone: in The Queen's Hand (A Wiki of Ice and Fire, Chapter 70) the besiegers' trebuchets begin to fling corpses into the city; 57 only orders it, since 58, which lists the chapter, is the show's visit. 58 / 344, the show's alone: the masters' fleet bombards the city in \"No One\" (the episode and Meereen pages), the pair of the drawing stage, which stays show only: the books tell no such damage. Neither the episodes nor the books were viewed.",
+      "#2082: Yezzan zo Qaggaz is met at the slave market outside the walls (chapter 319), Ben Plumm in the siege of the city (chapter 201)."
     ]
   },
   "karhold": {
@@ -8916,7 +8965,8 @@
       "Italian: \"Manifredde\", the form the Italian Game of Thrones Wiki uses (Ollo Lophand); the Mondadori translation was not checked.",
       "Drawing (#1760): the great elk he rides, side on, with its antlers as the accent. At his gate Gilly says he brought her and Sam there on his elk (A Wiki of Ice and Fire, Coldhands, quote cited to Chapter 56); the Appearance section has him ride a great elk (Chapter 46). Only the animal is drawn: his black hands and his face, which A Dance with Dragons ties to his being dead, stay out. The elk's shape and antlers are drawn by eye. Books not viewed.",
       "Chronicles (#1776): the book stories (30 / 200) rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords and its cached character pages, or the Ice and Fire Wiki’s; the chapters’ own text was not read.",
-      "Stage 6 (#1951): books-only role \"Guide to Bran Stark and his companions beyond the Wall\" at 276 (Bran I of A Dance with Dragons, Chapter 4); \"Oathkeeper\" (34), the first episode to list Bran I, only orders it. Books-only role \"Rider in black, left outside the cave beyond the Wall\" at 285 (Bran II, Chapter 13: the cave's wards keep him out when the others go in); \"Blood of My Blood\" (56), which lists Bran II, only orders it. Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter synopses and pages, show facts from the Game of Thrones Wiki (#1951)."
+      "Stage 6 (#1951): books-only role \"Guide to Bran Stark and his companions beyond the Wall\" at 276 (Bran I of A Dance with Dragons, Chapter 4); \"Oathkeeper\" (34), the first episode to list Bran I, only orders it. Books-only role \"Rider in black, left outside the cave beyond the Wall\" at 285 (Bran II, Chapter 13: the cave's wards keep him out when the others go in); \"Blood of My Blood\" (56), which lists Bran II, only orders it. Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter synopses and pages, show facts from the Game of Thrones Wiki (#1951).",
+      "#2082: filed at no place: he is first met beyond the Wall (chapter 190), in a place no page read names, and he cannot enter the Nightfort."
     ]
   },
   "cotter-pyke": {
@@ -8968,7 +9018,8 @@
       "Stage 6 (#1951): show-only status deceased at 55 (\"The Door\": the Night King kills him in the cave while Bran shares a vision with him). The books leave him alive; chapter 344 only orders it. Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter synopses and pages, show facts from the Game of Thrones Wiki (#1951).",
       "Stage 6 (#1986), books only: role \"Greenseer in the cave beyond the Wall, once a lord named Brynden\" at 306, Bran III: he tells Bran the name his mother gave him (A Wiki of Ice and Fire, Brynden Rivers, quote cited to Chapter 34) and that he was once a lord (Chapter 34, synopsis). \"Home\" (52), which lists Bran III, only orders it. Neither the episodes nor the books were viewed (#1986).",
       "Drawing (#1952): the show-only death at 55 / 344 is a stage. The pale root is cut short under the roof and its length lies on the floor under the empty seat; the rest of the throne is unchanged. The Game of Thrones Wiki's Brynden Rivers page has the Night King kill him in his chamber in \"The Door\" (55). The cut and where the root lies are a composition, by eye; how he dies is not drawn. The books leave him alive, so chapter 344 only orders the stage. The episode was not viewed.",
-      "Tint (#1981, owner decision Q1): ivory to lavender; ivory, the ink itself, did not show on the pale root. Stage at 55 / 344 redrawn (#1981, P6), the show's alone: the throne's roots broken off at seat height, their stumps hatched, the ends hanging from the roof, and the cut pale root lying in a long curve across the floor in front of the seat, the accent. Game of Thrones Wiki, The Door (55). Grade B. Neither the episodes nor the books were viewed; every shape is drawn by eye."
+      "Tint (#1981, owner decision Q1): ivory to lavender; ivory, the ink itself, did not show on the pale root. Stage at 55 / 344 redrawn (#1981, P6), the show's alone: the throne's roots broken off at seat height, their stumps hatched, the ends hanging from the roof, and the cut pale root lying in a long curve across the floor in front of the seat, the accent. Game of Thrones Wiki, The Door (55). Grade B. Neither the episodes nor the books were viewed; every shape is drawn by eye.",
+      "#2082: filed at no place: the cave beyond the Wall has no record."
     ]
   },
   "mag-the-mighty": {
@@ -9050,14 +9101,16 @@
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_74",
       "https://iceandfire.fandom.com/wiki/Saltpans",
       "https://gameofthrones.fandom.com/wiki/Saltpans",
-      "https://gameofthrones.fandom.com/wiki/The_Children"
+      "https://gameofthrones.fandom.com/wiki/The_Children",
+      "https://awoiaf.westeros.org/index.php/Ternesio_Terys"
     ],
     "unverified": [
       "Books only (#1743): Arya XIII (218), Sandor says they will make for the Saltpans to find a ship, and Arya rides on there alone and finds passage on the Titan's Daughter. The Game of Thrones Wiki gives the show's harbour in \"The Children\" this name only as a book conjecture, so the record is the books' and episode 40 only orders it. Neither the episodes nor the books were viewed.",
       "Log: the harbour's shops partly plundered when Arya arrives (the Game of Thrones Wiki's In the books note, the Ice and Fire Wiki's Saltpans page). The sack by Rorge's band is A Feast for Crows', past the stage.",
       "Italian \"Saltpans\" assumed: no Italian page names it; the Mondadori form is unchecked.",
       "Drawing: the small castle over the harbour from the Game of Thrones Wiki's In the books note; the ship at the quay is the galley Arya boards. Drawn by eye.",
-      "No step in the fifth stage (#1838, review round 1): the raid on the town is reported from Cersei III (238) on, and Brienne VII (263) is set at the inn at the crossroads; no chapter of the stage sets a scene in the town, so it takes no visit and no drawing stage."
+      "No step in the fifth stage (#1838, review round 1): the raid on the town is reported from Cersei III (238) on, and Brienne VII (263) is set at the inn at the crossroads; no chapter of the stage sets a scene in the town, so it takes no visit and no drawing stage.",
+      "#2082: Ternesio Terys is met here (chapter 218), before his record opens."
     ]
   },
   "high-sparrow": {
@@ -9352,7 +9405,8 @@
       "Drawing (#1851): a spear stuck slanting in the ground, its point buried and the head, the socket and the shaft above it. Both media tell at her gates that Oberyn tossed his spear at her feet and she chose it over her mother’s tears: “Sons of the Harpy” (44) (Game of Thrones Wiki, Obara Sand) and The Captain of Guards (Chapter 2, site 228) (A Wiki of Ice and Fire, Obara Sand, citing Chapter 2, which also gives her a spear, a whip and a round shield of steel and copper; the whip and the shield are the books’ alone and not drawn). Owner checks: the spear standing in the ground is a composition, not a scene a page tells; the leaf blade’s shape is drawn by eye. Tint: the record is vermilion, which game-of-thrones.md keeps for a record whose accent is red in the show; the spear’s blade is not, so the tint is for the owner to confirm. Her imprisonment (46 / 228) is a state of the body and no stage. Neither the episodes nor the books were viewed; no frame or page was checked, and every shape is drawn by eye.",
       "Chronicles (#1867): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses and “In the books” lists; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses of A Feast for Crows (The Captain of Guards, The Soiled Knight, The Queenmaker and The Princess in the Tower); the chapters’ own text was not read. Show stories past site 271 (The Watcher of A Dance with Dragons, 310, and Myrcella’s death step, 344) only order the stories (#852).",
       "Tint (#1874, owner decision Q8): moved from vermilion to orange, off the red family that game-of-thrones.md keeps for a record whose accent is red in the show; the spear’s head is not red. Orange is the tint of Oberyn, whose spear she took.",
-      "Stage 6 (#1961): role, the show's alone, Trystane's killer at 51 (ordered at 310, the chapter \"The Red Woman\" lists), in control of Dorne with Ellaria at 53 (affiliation \"Dorne\" with it, as Ellaria's) and allied with House Tyrell and Daenerys at 60 (both ordered at 344); the books' alone, charged with leading Ser Balon to High Hermitage at 310 (The Watcher, Chapter 38), ordered at 51. Neither the episodes nor the books were viewed: show facts come from the Game of Thrones Wiki's episode and character pages, book facts from A Wiki of Ice and Fire's chapter and character pages."
+      "Stage 6 (#1961): role, the show's alone, Trystane's killer at 51 (ordered at 310, the chapter \"The Red Woman\" lists), in control of Dorne with Ellaria at 53 (affiliation \"Dorne\" with it, as Ellaria's) and allied with House Tyrell and Daenerys at 60 (both ordered at 344); the books' alone, charged with leading Ser Balon to High Hermitage at 310 (The Watcher, Chapter 38), ordered at 51. Neither the episodes nor the books were viewed: show facts come from the Game of Thrones Wiki's episode and character pages, book facts from A Wiki of Ice and Fire's chapter and character pages.",
+      "#2082: filed at no place: the books meet her at the Water Gardens (chapter 228), the show outside Sunspear (episode 44), so either place would be wrong for one reader."
     ]
   },
   "nymeria-sand": {
@@ -9373,7 +9427,8 @@
       "Italian: Italian Wikipedia, Casa Martell#Nymeria Sand; the section has no “Nym” form, so “lady Nym” is a rendering, the Mondadori form not checked.",
       "Drawing (#1851), the books’ alone as the record is (redrawn in review round 1): her silk cape hung by its clasp from a peg, falling in folds to a hem worked as a band, with the hilt of a dagger showing from a fold where the blade is hidden. A Wiki of Ice and Fire’s Nymeria Sand page cites The Captain of Guards (Chapter 2, site 228) for her silk cape of cream and copper and for her skill with hidden blades (the dozen daggers she hides is A Dance with Dragons’, not drawn). Owner checks: the peg, the clasp, the collar and the dagger in the fold are a composition, not a scene; the hem band stands for the copper; the cape’s cut and the hilt are drawn by eye. Her imprisonment from 228 is a state of the body and no stage. Neither the episodes nor the books were viewed; no frame or page was checked, and every shape is drawn by eye.",
       "Chronicles (#1867): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses and “In the books” lists; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses of A Feast for Crows (The Captain of Guards, The Soiled Knight, The Queenmaker and The Princess in the Tower); the chapters’ own text was not read. Show stories past site 271 (The Watcher of A Dance with Dragons, 310, and Myrcella’s death step, 344) only order the stories (#852).",
-      "Stage 6 (#1961): role at 310 (The Watcher, Chapter 38), chosen for Dorne's seat on the small council, ordered at 51. She has not arrived by the epilogue (344). Owner check: the show's Nymeria is named aloud on no season-6 page read, so her show side stays closed. Neither the episodes nor the books were viewed: show facts come from the Game of Thrones Wiki's episode and character pages, book facts from A Wiki of Ice and Fire's chapter and character pages."
+      "Stage 6 (#1961): role at 310 (The Watcher, Chapter 38), chosen for Dorne's seat on the small council, ordered at 51. She has not arrived by the epilogue (344). Owner check: the show's Nymeria is named aloud on no season-6 page read, so her show side stays closed. Neither the episodes nor the books were viewed: show facts come from the Game of Thrones Wiki's episode and character pages, book facts from A Wiki of Ice and Fire's chapter and character pages.",
+      "#2082: filed at no place: she is met on the road to Sunspear (chapter 228), which has no record; the chapter page only reports that she is later locked up there."
     ]
   },
   "tyene-sand": {
@@ -9509,7 +9564,8 @@
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51",
       "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco",
       "https://gameofthrones.fandom.com/wiki/Home",
-      "https://awoiaf.westeros.org/index.php/Walda_Frey_(daughter_of_Merrett)"
+      "https://awoiaf.westeros.org/index.php/Walda_Frey_(daughter_of_Merrett)",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_32"
     ],
     "unverified": [
       "Show gate 45 (#1846): \"Kill the Boy\", Roose at dinner, \"Walda and I have some good news as well\" (the episode page’s quotes). She is on screen from \"The Lion and the Rose\" (32) and greets Sansa in \"High Sparrow\" (43), named there in the synopses only. Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire’s cached chapter synopses and character pages and the Ice and Fire Wiki, show facts from the Game of Thrones Wiki.",
@@ -9520,7 +9576,8 @@
       "Drawing stage (#1950), show only: the balance knocked over on the ground, its beam tilted up with one pan hanging and the silver spilled from the other, at 52 (\"Home\": Ramsay has her and her newborn son killed, Game of Thrones Wiki, Walda Bolton), with her deceased status; chapter 344 only orders it, and a book reader keeps the standing balance. How she dies is not drawn. Owner check: the fallen balance is a composition, drawn by eye.",
       "Chronicles (#1870): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses and “In the books” lists; the episodes were not viewed; the A Dance with Dragons chapters that order them (309) only order them (#852).",
       "Stage 6 (#1949), show only: status deceased at 52 (\"Home\": once Ramsay has killed Roose, he sends for her and her newborn son and has his dogs kill them). The books leave her alive; chapter 344 orders it. This files the death the note above left past the stage. Her books-side pregnancy (323) is the check child's (#1985).",
-      "Stage 6 (#1985): her role becomes a timeline. Books only, \"Roose Bolton’s wife, expecting a child\" at 323 (Theon I: A Wiki of Ice and Fire, Walda Frey (daughter of Merrett), citing Chapter 51), ordered at 51. Show only, \"Roose Bolton’s wife, killed with her newborn son\" at 52, with her status. Her show pregnancy (45) is told by her chronicle alone: a record opens on one role for both media. Neither the episodes nor the chapters were read or viewed."
+      "Stage 6 (#1985): her role becomes a timeline. Books only, \"Roose Bolton’s wife, expecting a child\" at 323 (Theon I: A Wiki of Ice and Fire, Walda Frey (daughter of Merrett), citing Chapter 51), ordered at 51. Show only, \"Roose Bolton’s wife, killed with her newborn son\" at 52, with her status. Her show pregnancy (45) is told by her chronicle alone: a record opens on one role for both media. Neither the episodes nor the chapters were read or viewed.",
+      "#2082: filed at no place: the show first has her at the Dreadfort (episode 32) and names her at Winterfell (episode 45); at her book gate (chapter 304, Barrowton) she is only spoken of. No one place is right for both."
     ]
   },
   "lothor-brune": {
@@ -9937,7 +9994,8 @@
     "unverified": [
       "Book gate 227 (The Prophet, #1838): Aeron's sermon calls every captain to Nagga's Hill on Old Wyk (A Wiki of Ice and Fire, Chapter 1, synopsis: a paraphrase of the call, owner check). The kingsmoot visit is The Drowned Man (245). Neither the episodes nor the books were viewed.",
       "Books only in the stage: the show holds its kingsmoot in \"The Door\" (55), and the Game of Thrones Wiki says no mention is made of where (Kingsmoot page), so the record stays the books’ alone (#1990). Episode 41 orders the record, 42 the visit.",
-      "Italian \"Vecchia Wyk\" (the Italian Game of Thrones Wiki and Italian Wikipedia's Iron Islands section) and \"Acclamazione di Re\" (the Italian Game of Thrones Wiki); the Mondadori forms are unchecked. Drawing: the sea dragon's ribs on the hill, from the Italian wiki's Collina di Nagga page; grade B."
+      "Italian \"Vecchia Wyk\" (the Italian Game of Thrones Wiki and Italian Wikipedia's Iron Islands section) and \"Acclamazione di Re\" (the Italian Game of Thrones Wiki); the Mondadori forms are unchecked. Drawing: the sea dragon's ribs on the hill, from the Italian wiki's Collina di Nagga page; grade B.",
+      "#2082: Euron Greyjoy is filed here for the books (chapter 244). The show meets him at Pyke (episode 52), but this place never opens to its reader."
     ]
   },
   "ten-towers": {
@@ -10065,12 +10123,14 @@
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_5",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_8",
       "https://gameofthrones.fandom.com/wiki/Ghoyan_Drohe",
-      "https://gameofthrones.fandom.com/it/wiki/Ghoyan_Drohe"
+      "https://gameofthrones.fandom.com/it/wiki/Ghoyan_Drohe",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_14"
     ],
     "unverified": [
       "Book gate 280 (Tyrion III, #1941): the Place row and the synopsis have Haldon and Duck ride with Tyrion to the Little Rhoyne at Ghoyan Drohe (A Wiki of Ice and Fire, Chapter 8: Tyrion’s narration, owner check). Lower point: Tyrion II (277), whose Place row names the road toward it and whose Mentions list it; the gate takes the scene. Neither the episodes nor the books were viewed.",
       "Books only: no season-6 episode names it (the season 6 Appearances pages and episode pages list it nowhere); episode 52, which adapts Tyrion II, only orders it.",
-      "Italian \"Ghoyan Drohe\": the Italian Game of Thrones Wiki keeps the English name; the Mondadori form is unchecked. Drawing by eye; grade B."
+      "Italian \"Ghoyan Drohe\": the Italian Game of Thrones Wiki keeps the English name; the Mondadori form is unchecked. Drawing by eye; grade B.",
+      "#2082: Tyrion meets Haldon and Duck on the ride to the boat, and Griff and Young Griff aboard it here, all in the same chapter (280). Lemore is only mentioned there; she is met on the Rhoyne (chapter 286) and filed at the river."
     ]
   },
   "sisterton": {
@@ -10116,12 +10176,14 @@
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_18",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_24",
       "https://gameofthrones.fandom.com/wiki/Volon_Therys",
-      "https://gameofthrones.fandom.com/it/wiki/Volon_Therys"
+      "https://gameofthrones.fandom.com/it/wiki/Volon_Therys",
+      "https://awoiaf.westeros.org/index.php/Harry_Strickland"
     ],
     "unverified": [
       "Book gate 296 (The Lost Lord, #1941): Place row and synopsis, the party reaches the Golden Company’s camp at Volon Therys (A Wiki of Ice and Fire, Chapter 24: the narration, owner check). Lower point: Tyrion V (290), Mentions only. Neither the episodes nor the books were viewed.",
       "Books only: no season-6 episode names it (the season 6 Appearances pages and episode pages list it nowhere); episode 54, the stage’s episode at the same point, only orders it.",
-      "Italian \"Volon Therys\": the Italian Game of Thrones Wiki; \"Compagnia Dorata\" in the log is chosen. The Mondadori forms are unchecked. Drawing by eye; grade B."
+      "Italian \"Volon Therys\": the Italian Game of Thrones Wiki; \"Compagnia Dorata\" in the log is chosen. The Mondadori forms are unchecked. Drawing by eye; grade B.",
+      "#2082: Harry Strickland is met in the company’s camp three miles south of the town (chapter 296)."
     ]
   },
   "raventree-hall": {
@@ -10476,7 +10538,8 @@
       "Show only: the books have no such character (their Night's King is a legend, never on the page). Chapter 344 only orders the record.",
       "Italian: \"Re della Notte\", Italian Wikipedia's page of that name.",
       "Drawing (#1952): his crystal falx stood on its point in the snow, the blade curving forward, its edge the accent. The Game of Thrones Wiki's Night King page says the falx he has in season 6 curves forward, unlike his lieutenants' straight blades, and that he kills the three-eyed crow with it in the cave in \"The Door\" (55), his gate. The hilt, the guard, the facets, the frost and the pose are by eye. Tint: azure, not the ice filed with the record, because an ice accent does not stand out against the ink (owner check). No crown of horns is drawn: no page read calls his head a crown. The episode was not viewed.",
-      "Log (#1951 review round 1): it says the children turn a captive man into the first White Walker, not that the man is the Night King; the Game of Thrones Wiki says the episode leaves that unclear and only the \"Inside the Episode\" featurette states it."
+      "Log (#1951 review round 1): it says the children turn a captive man into the first White Walker, not that the man is the Night King; the Game of Thrones Wiki says the episode leaves that unclear and only the \"Inside the Episode\" featurette states it.",
+      "#2082: filed at no place: he is first glimpsed in Bran's vision (episode 32), then seen in the Land of Always Winter (episode 34), which has no record."
     ]
   },
   "leaf": {
@@ -10566,7 +10629,8 @@
       "Book gate 297 (#1955): a sellsword in Volantis names him in The Merchant's Man (Chapter 6, site 278): \"You'll ride to battle with the Tattered Prince\" (A Wiki of Ice and Fire, Tattered Prince, quotes). He is first seen in The Windblown (Chapter 25), so the record opens at the later of the two. The chapters' text was not read.",
       "Books only: the show has no Tattered Prince. Episode 54, at the same point of the stage, only orders him.",
       "Italian: \"Principe Straccione\", Italian Wikipedia's Secondi Figli page; the Mondadori form is not checked.",
-      "Drawing (#1956): his ragged cloak hung on a stand, its hem torn into strips of uneven length (art/essos.ts). A Wiki of Ice and Fire, Tattered Prince (cached), citing Chapter 25 (The Windblown, site 297, his gate): a ragged cloak of faded strips of many colours, torn from the surcoats of men he has slain. Lavender, his tint as filed, is close to the purple among the colours the page lists. No stage: his only step in the stage is his gate. Owner checks: the stand, the clasp and the cut of the strips are by eye. Neither the episodes nor the books were viewed; no frame or page was checked, and every shape is drawn by eye."
+      "Drawing (#1956): his ragged cloak hung on a stand, its hem torn into strips of uneven length (art/essos.ts). A Wiki of Ice and Fire, Tattered Prince (cached), citing Chapter 25 (The Windblown, site 297, his gate): a ragged cloak of faded strips of many colours, torn from the surcoats of men he has slain. Lavender, his tint as filed, is close to the purple among the colours the page lists. No stage: his only step in the stage is his gate. Owner checks: the stand, the clasp and the cut of the strips are by eye. Neither the episodes nor the books were viewed; no frame or page was checked, and every shape is drawn by eye.",
+      "#2082: filed at no place: he is met with his company on the march (chapter 297), and no page read names the place."
     ]
   },
   "skahaz-mo-kandaq": {
@@ -10713,7 +10777,8 @@
       "Steps, books only: swept overboard, status missing, at 56 / 312 (Tyrion IX, Chapter 40), an episode at the same point of the stage; aboard the Iron Fleet, status alive, at 57 / 328 (The Iron Suitor, Chapter 56, which \"The Broken Man\" lists). Victarion's name is left out of the text: he is the Iron Islands group's to file (#1959). Victarion I (335) changes no field.",
       "\"The Door\" (55) lists Chapter 33 in its \"In the books\" section and only orders the record.",
       "Italian: Italian Wikipedia's characters page, section \"Moqorro\".",
-      "Drawing (#1958): his scarlet robe hung from a hook, cut wide, with flames embroidered round its hem and cuffs, the accent on the flames, and his iron staff stood beside it, topped with a dragon's head with no eye (art/road.ts). A Wiki of Ice and Fire, Moqorro (cached), citing Tyrion VIII (Chapter 33, site 305, his gate): scarlet robes with orange satin flames at the sleeves, collar and hems, and an iron staff as tall as he is with a dragon's head. Tint: changed from red to orange (#1958), the satin flames: red needs a red mark at every stage, and his robe at 335 has none. The green flame the staff spits when brought down is not drawn: the staff stands. Stage at 59 / 335, the books' alone (the record is the books'): the same robe without its flames, hatched for the black, with a gold band at the breast and one at the hem, the accent on the gold, the staff beside it as before. His red garb was ruined in the sea, and Victarion has Tom Tidewood make him new robes from the black and gold of the Greyjoy sails (A Wiki of Ice and Fire, Moqorro, cached, citing Chapter 63, Victarion I, at the end of the paragraph, so the page dates the new robes no later than 335; the exact chapter is an owner check). Episode 59 only orders it. Owner checks: the tint change; where the gold lies on the black is by eye; the hook, the cut, the flames and the head's shape are by eye. Not drawn: swept overboard at 312 and aboard the Iron Fleet at 328 (missing, then alive); the robe he lost is redrawn only at 335, where the page says what replaces it. Neither the episodes nor the books were viewed; no frame or page was checked, and every shape is drawn by eye."
+      "Drawing (#1958): his scarlet robe hung from a hook, cut wide, with flames embroidered round its hem and cuffs, the accent on the flames, and his iron staff stood beside it, topped with a dragon's head with no eye (art/road.ts). A Wiki of Ice and Fire, Moqorro (cached), citing Tyrion VIII (Chapter 33, site 305, his gate): scarlet robes with orange satin flames at the sleeves, collar and hems, and an iron staff as tall as he is with a dragon's head. Tint: changed from red to orange (#1958), the satin flames: red needs a red mark at every stage, and his robe at 335 has none. The green flame the staff spits when brought down is not drawn: the staff stands. Stage at 59 / 335, the books' alone (the record is the books'): the same robe without its flames, hatched for the black, with a gold band at the breast and one at the hem, the accent on the gold, the staff beside it as before. His red garb was ruined in the sea, and Victarion has Tom Tidewood make him new robes from the black and gold of the Greyjoy sails (A Wiki of Ice and Fire, Moqorro, cached, citing Chapter 63, Victarion I, at the end of the paragraph, so the page dates the new robes no later than 335; the exact chapter is an owner check). Episode 59 only orders it. Owner checks: the tint change; where the gold lies on the black is by eye; the hook, the cut, the flames and the head's shape are by eye. Not drawn: swept overboard at 312 and aboard the Iron Fleet at 328 (missing, then alive); the robe he lost is redrawn only at 335, where the page says what replaces it. Neither the episodes nor the books were viewed; no frame or page was checked, and every shape is drawn by eye.",
+      "#2082: filed at no place: he is met aboard a ship at sea (chapter 305)."
     ]
   },
   "yezzan-zo-qaggaz": {
