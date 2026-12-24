@@ -3,14 +3,18 @@ import userEvent from '@testing-library/user-event'
 import { describe, expect, it, vi } from 'vitest'
 
 import { HUNTER_X_HUNTER_SERIES, ONE_PIECE_SERIES } from '~/lib/progress/series'
-import { DrawingsContext } from '~/lib/view/drawings'
-import type { Stroke } from '~/lib/view/records'
+import { DrawingsContext, type Load } from '~/lib/view/drawings'
 import { at, searchable } from '~/test/fixtures'
 import { ep, type RenderOptions, renderWithProviders } from '~/test/providers'
 
 import { CharacterTile } from './CharacterTile'
 
 const nami = searchable({ id: 'test-navigator', name: 'Nami', ...at(5) })
+
+/** A page, and the bookmark the server says it read a drawing at. */
+interface Page extends RenderOptions {
+  read: string
+}
 
 describe('CharacterTile', () => {
   it('links an open character with their drawing and name', () => {
@@ -74,8 +78,11 @@ describe('CharacterTile', () => {
 
   it('asks for a deferred drawing by id and draws what comes back', async () => {
     const load = vi
-      .fn<(ids: string[]) => Promise<Record<string, Stroke[]>>>()
-      .mockResolvedValue({ 'test-deferred': nami.visual.strokes })
+      .fn<Load>()
+      .mockResolvedValue({
+        at: '10',
+        strokes: { 'test-deferred': nami.visual.strokes },
+      })
     const later = searchable({ id: 'test-deferred', name: 'Later', ...at(5) })
     const { container } = renderWithProviders(
       <DrawingsContext value={load}>
@@ -104,26 +111,26 @@ describe('CharacterTile', () => {
 
   // `pell` is a character of One Piece and of Hunter x Hunter (#2398). Both
   // tiles ask at once, so one batch for the two would fail as well.
-  it.each<[string, RenderOptions, RenderOptions]>([
+  it.each<[string, Page, Page]>([
     [
       'two series at one bookmark',
-      { bookmark: ep(10), series: ONE_PIECE_SERIES },
-      { bookmark: ep(10), series: HUNTER_X_HUNTER_SERIES },
+      { bookmark: ep(10), read: '10', series: ONE_PIECE_SERIES },
+      { bookmark: ep(10), read: '10', series: HUNTER_X_HUNTER_SERIES },
     ],
     [
       'two series with no bookmark',
-      { series: ONE_PIECE_SERIES },
-      { series: HUNTER_X_HUNTER_SERIES },
+      { read: '', series: ONE_PIECE_SERIES },
+      { read: '', series: HUNTER_X_HUNTER_SERIES },
     ],
     [
       'an episode and a chapter of one number',
-      { bookmark: ep(10) },
-      { bookmark: { mode: 'chapter', chapter: 10 } },
+      { bookmark: ep(10), read: '10' },
+      { bookmark: { mode: 'chapter', chapter: 10 }, read: 'c10' },
     ],
     [
       'two languages',
-      { bookmark: ep(10), locale: 'en' },
-      { bookmark: ep(10), locale: 'it' },
+      { bookmark: ep(10), locale: 'en', read: '10' },
+      { bookmark: ep(10), locale: 'it', read: '10' },
     ],
   ])('keeps the drawings of one id apart in %s', async (name, ...pages) => {
     const id = `test-${name.replaceAll(' ', '-')}`
@@ -133,11 +140,11 @@ describe('CharacterTile', () => {
       tint: shared.visual.tint,
       deferred: true as const,
     }
-    const tiles = pages.map((page, index) => {
+    const tiles = pages.map(({ read, ...page }, index) => {
       const strokes = nami.visual.strokes.slice(0, index + 1)
       const load = vi
-        .fn<(ids: string[]) => Promise<Record<string, Stroke[]>>>()
-        .mockResolvedValue({ [id]: strokes })
+        .fn<Load>()
+        .mockResolvedValue({ at: read, strokes: { [id]: strokes } })
       const { container } = renderWithProviders(
         <DrawingsContext value={load}>
           <ul>
@@ -182,9 +189,12 @@ describe('CharacterTile', () => {
       }
     }
     const load = vi
-      .fn<(ids: string[]) => Promise<Record<string, Stroke[]>>>()
+      .fn<Load>()
       .mockRejectedValueOnce(new Error('offline'))
-      .mockResolvedValue({ 'test-retried': nami.visual.strokes })
+      .mockResolvedValue({
+        at: '10',
+        strokes: { 'test-retried': nami.visual.strokes },
+      })
     const later = searchable({ id: 'test-retried', name: 'Later', ...at(5) })
     const { container } = renderWithProviders(
       <DrawingsContext value={load}>

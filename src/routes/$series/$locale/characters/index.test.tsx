@@ -54,7 +54,7 @@ function delayedShelves(): DelayedShelvesResult {
   const line = new EventTarget()
   const promise = new Promise<Plain<ShelfView[]>>((resolve) => {
     line.addEventListener('deliver', () => {
-      resolve(plain(shelves))
+      resolve(plain(shelves, ''))
     })
   })
 
