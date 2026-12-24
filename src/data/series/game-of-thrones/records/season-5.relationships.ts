@@ -2830,8 +2830,8 @@ const braavos6 = {
     character: 'arya-stark',
     type: { en: 'Pupil', it: 'Allieva' },
     summary: {
-      en: 'The novice. Each night the waif brought Arya the milk that kept her blind, trained her with a staff and in the lying game, and dressed her to beg in the streets, until Arya could see again.',
-      it: 'La novizia. Ogni sera l’Orfana portava ad Arya il latte che la teneva cieca, la addestrava con il bastone e nel gioco delle bugie, e la vestiva per mendicare per le strade, finché Arya non è tornata a vedere.',
+      en: 'The novice. Each night the waif brought Arya the milk that kept Arya blind. The waif trained Arya with a staff and in the lying game, and dressed Arya to beg in the streets, until Arya could see again.',
+      it: 'La novizia. Ogni sera l’Orfana portava ad Arya il latte che teneva Arya cieca. L’Orfana addestrava Arya con il bastone e nel gioco delle bugie, e vestiva Arya per mendicare per le strade, finché Arya non è tornata a vedere.',
     },
   },
   waifArya336: {

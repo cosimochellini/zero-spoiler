@@ -30652,7 +30652,7 @@ const braavos6 = {
     character: 'robett-glover',
     type: { en: 'Prisoner he freed', it: 'Prigioniero che lui ha liberato' },
     summary: {
-      en: 'The northern lord in the cells beneath the Widow’s Tower. Jaqen brought Robett the kettles and freed him.',
+      en: 'The northern lord in the cells beneath one of the towers. Jaqen brought Robett the kettles and freed him.',
       it: 'Il lord del Nord che stava nelle celle sotto una delle torri. Jaqen gli ha portato i paioli e lo ha liberato.',
     },
   },
@@ -30711,7 +30711,7 @@ const braavos6 = {
     type: { en: 'Teacher in the temple', it: 'Maestro del tempio' },
     summary: {
       en: 'In the temple Arya learns to fight blind. Jaqen offers her water from the temple’s well, which others have died drinking. Arya drinks it, sees again, and tells Jaqen she is no one.',
-      it: 'Nel tempio Arya impara a combattere da cieca. Jaqen le offre l’acqua della fonte del tempio, che ha ucciso altri prima di lei. Arya la beve, torna a vedere e dice a Jaqen di essere nessuno.',
+      it: 'Nel tempio Arya impara a combattere da cieca. Jaqen le offre l’acqua della fonte del tempio, un’acqua che ha ucciso altri prima di lei. Arya la beve, torna a vedere e dice a Jaqen di essere nessuno.',
     },
   },
   arySandor53: {
@@ -30784,8 +30784,8 @@ const braavos6 = {
     character: 'waif',
     type: { en: 'Teacher', it: 'Maestra' },
     summary: {
-      en: 'Each night the waif brought Arya the milk that kept her blind, and trained her to fight with a staff and to hear a lie in a voice. The waif dressed Arya as a blind beggar for the streets, until Arya could see again.',
-      it: 'Ogni sera l’Orfana portava ad Arya il latte che la teneva cieca, e la addestrava a combattere con un bastone e a sentire una bugia nella voce. L’Orfana travestiva Arya da mendicante cieca per le strade, finché Arya non è tornata a vedere.',
+      en: 'Each night the waif brought Arya the milk that kept Arya blind, and trained Arya to fight with a staff and to hear a lie in a voice. The waif dressed Arya as a blind beggar for the streets, until Arya could see again.',
+      it: 'Ogni sera l’Orfana portava ad Arya il latte che teneva Arya cieca, e addestrava Arya a combattere con un bastone e a sentire una bugia nella voce. L’Orfana travestiva Arya da mendicante cieca per le strade, finché Arya non è tornata a vedere.',
     },
   },
   aryBrusco317: {
@@ -30858,7 +30858,7 @@ const braavos6 = {
     type: { en: 'Pupil', it: 'Allieva' },
     summary: {
       en: 'She learns to fight blind in the temple. He gives her water from the temple’s well, which others have died drinking. Arya drinks it, sees again, and says she is no one.',
-      it: 'Impara a combattere da cieca nel tempio. Jaqen le dà l’acqua della fonte del tempio, che ha ucciso altri prima di lei. Arya la beve, torna a vedere e dice di essere nessuno.',
+      it: 'Impara a combattere da cieca nel tempio. Jaqen le dà l’acqua della fonte del tempio, un’acqua che ha ucciso altri prima di lei. Arya la beve, torna a vedere e dice di essere nessuno.',
     },
   },
   jaqArya55: {

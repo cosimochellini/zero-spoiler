@@ -188,8 +188,8 @@ const PINS: RelationshipPin[] = [
     at: 317,
     order: 53,
     words: {
-      en: 'the milk that kept her blind',
-      it: 'il latte che la teneva cieca',
+      en: 'the milk that kept Arya blind',
+      it: 'il latte che teneva Arya cieca',
     },
   },
   {
@@ -616,7 +616,7 @@ const STALE: Stale[] = [
     unit: 'chapter',
     field: 'summary',
     from: 336,
-    stale: { en: 'kept her blind', it: 'la teneva cieca' },
+    stale: { en: 'kept Arya blind', it: 'teneva Arya cieca' },
   },
   {
     owner: 'waif',
