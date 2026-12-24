@@ -365,6 +365,23 @@ describe('the stormlands steps one medium alone tells', () => {
       expect(page).not.toContain(JSON.stringify(en))
     },
   )
+
+  // No reader of the episodes opens this record, so no page shows the order.
+  it('files robar-royce’s “Knight of Renly’s Rainbow Guard” in the books, ordered at episode 14', () => {
+    const filed = archive.sagas.map(
+      (saga) => saga.dossiers['robar-royce']?.role,
+    )
+
+    expect(filed.flat()).toContainEqual({
+      episode: 14,
+      chapter: 105,
+      source: 'chapter',
+      value: {
+        it: 'Cavaliere della Guardia Arcobaleno di Renly',
+        en: 'Knight of Renly’s Rainbow Guard',
+      },
+    })
+  })
 })
 
 describe('the table of stages', () => {
