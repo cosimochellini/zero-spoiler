@@ -104,6 +104,7 @@ export function OverDots({
   const { left, top } = placeOf(at, 'across', box)
   const low = to.y < crop.y + crop.height * HALF
   const under = box.height - crop.y - crop.height
+  const past = percent(box.width - crop.x - crop.width, box.width)
 
   return (
     <div
@@ -130,14 +131,13 @@ export function OverDots({
           chart.stopName,
           chart.stopNameHere,
           own.led && styles.led,
-          styles.edge(
-            percent(crop.x, box.width),
-            percent(box.width - crop.x - crop.width, box.width),
+          styles.across(left, percent(crop.x, box.width), past),
+          styles.down(
+            top,
+            low ? 'auto' : percent(crop.y, box.height),
+            low ? percent(under, box.height) : 'auto',
           ),
-          low ?
-            styles.bottom(percent(under, box.height))
-          : styles.top(percent(crop.y, box.height)),
-          styles.own(left, top, offBy(x, y)),
+          styles.off(offBy(x, y)),
         )}
       >
         {own.lines.join('\n')}
@@ -158,22 +158,20 @@ const styles = stylex.create({
   leader: { inset: 0, position: 'absolute', height: '100%', width: '100%' },
   // The line ends behind the name, so its ground hides it.
   led: { backgroundColor: color.paper },
-  // On a narrower map, large text's included, the page's own name is alone:
-  // a whole line along the map's edge.
-  edge: (left: string, right: string) => ({
+  // Beside its dot; on a narrower map, large text's included, the page's own
+  // name is alone: whole along the map's edge, between its sides.
+  across: (beside: string, left: string, right: string) => ({
     marginInline: { [FROM_NARROW]: 0, default: 'auto' },
-    left,
-    right,
+    left: { [FROM_NARROW]: beside, default: left },
+    right: { [FROM_NARROW]: 'auto', default: right },
     width: { [FROM_NARROW]: 'max-content', default: 'fit-content' },
   }),
-  top: (top: string) => ({ top }),
-  bottom: (bottom: string) => ({ bottom }),
-  own: (left: string, top: string, transform: string) => ({
-    transform: { [FROM_NARROW]: transform },
-    whiteSpace: { [FROM_NARROW]: 'pre' },
-    bottom: { [FROM_NARROW]: 'auto' },
-    left: { [FROM_NARROW]: left },
-    right: { [FROM_NARROW]: 'auto' },
-    top: { [FROM_NARROW]: top },
+  down: (beside: string, top: string, bottom: string) => ({
+    bottom: { [FROM_NARROW]: 'auto', default: bottom },
+    top: { [FROM_NARROW]: beside, default: top },
+  }),
+  off: (transform: string) => ({
+    transform: { [FROM_NARROW]: transform, default: 'none' },
+    whiteSpace: { [FROM_NARROW]: 'pre', default: 'normal' },
   }),
 })
