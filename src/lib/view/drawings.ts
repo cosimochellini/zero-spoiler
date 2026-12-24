@@ -26,7 +26,7 @@ export type Load = (
  */
 export const DrawingsContext = createContext<Load | null>(null)
 
-/** One drawing to ask for: which, in what locale, at what bookmark. */
+/** One drawing to ask for: which, in what series and locale, at what bookmark. */
 interface Ask {
   id: string
   load: Load
@@ -40,9 +40,10 @@ const AHEAD = '100% 0px'
 // The most ids one request carries; the server refuses more.
 const BATCH = 64
 
-// The strokes already here, and the ids already asked for, per bookmark and
-// locale: a drawing follows the bookmark (a redrawing), so a moved bookmark
-// starts afresh. Kept for the tab's life, so Back draws at once.
+// The strokes already here, and the ids already asked for, per series, locale
+// and bookmark: two series can file the same id (#2398), and a drawing follows
+// the bookmark (a redrawing), so a moved bookmark starts afresh. Kept for the
+// tab's life, so Back draws at once.
 const fetched = new Map<string, Map<string, Stroke[]>>()
 const asked = new Map<string, Set<string>>()
 const queued = new Map<string, Ask[]>()
@@ -130,8 +131,8 @@ export interface DrawingResult {
 export function useDrawing(id: string, visual: Drawing): DrawingResult {
   const load = use(DrawingsContext)
   const { locale } = useLocale()
-  const { bookmark } = useBookmark()
-  const scope = `${locale} ${bookmark === null ? '' : serialiseBookmark(bookmark)}`
+  const { bookmark, series } = useBookmark()
+  const scope = `${series?.slug ?? ''} ${locale} ${bookmark === null ? '' : serialiseBookmark(bookmark)}`
   const deferred = visual.deferred === true
 
   const here = useSyncExternalStore(
