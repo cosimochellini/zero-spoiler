@@ -25397,7 +25397,7 @@ const wall4 = {
   },
   brJojen40: {
     character: 'jojen-reed',
-    type: { en: 'Greenseer', it: 'Veggente verde' },
+    type: { en: 'Late greenseer', it: 'Defunto veggente verde' },
     summary: {
       en: 'The Reed boy who led him north. At the great heart tree the dead drag Jojen down and stab him, and Meera cuts his throat to spare him before a child of the forest burns his body.',
       it: 'Il ragazzo dei Reed che lo ha guidato a nord. Presso il grande albero del cuore i morti trascinano a terra Jojen e lo trafiggono, e Meera gli taglia la gola per pietà prima che una figlia della foresta ne bruci il corpo.',
@@ -25487,7 +25487,7 @@ const wall4 = {
   },
   hoJojen40: {
     character: 'jojen-reed',
-    type: { en: 'Companion', it: 'Compagno' },
+    type: { en: 'Late companion', it: 'Defunto compagno' },
     summary: {
       en: 'The Reed boy who joined them on the road north. The dead stab him at the heart tree, and Meera ends his life.',
       it: 'Il ragazzo dei Reed che si è unito a loro lungo la strada verso nord. Presso l’albero del cuore i morti lo trafiggono, e Meera pone fine alla sua vita.',
@@ -32758,8 +32758,8 @@ const beyond6 = {
     character: 'meera-reed',
     type: { en: 'Protector', it: 'Protettrice' },
     summary: {
-      en: 'The Reed girl, who drags Bran through the snow until she can go no further. Meera is ready to face the dead alone when Benjen comes.',
-      it: 'La ragazza dei Reed, che trascina Bran nella neve finché non ce la fa più. Meera è pronta ad affrontare i morti da sola quando arriva Benjen.',
+      en: 'The Reed girl, who drags Bran through the snow until she can go no further. Meera has no strength left and says she is sorry as the dead come, and then Benjen arrives.',
+      it: 'La ragazza dei Reed, che trascina Bran nella neve finché non ce la fa più. Meera non ha più forze e chiede scusa mentre arrivano i morti, poi arriva Benjen.',
     },
   },
   brCrow56: {
@@ -32774,8 +32774,8 @@ const beyond6 = {
     character: 'benjen-stark',
     type: { en: 'Uncle', it: 'Zio' },
     summary: {
-      en: 'His uncle, who brings Bran and Meera to a weirwood near the Wall. The Wall’s old spells keep the dead from passing it, Benjen among them, so he leaves them there and rides away, to go on fighting for the living.',
-      it: 'Suo zio, che porta Bran e Meera a un albero-diga vicino alla Barriera. Gli antichi incantesimi della Barriera non lasciano passare i morti, e nemmeno Benjen, che li lascia lì e se ne va a cavallo, per continuare a combattere per i vivi.',
+      en: 'His uncle, who brings Bran and Meera to a weirwood near the Wall. The Wall’s old spells keep the dead from passing it, Benjen among them, so he leaves Bran and Meera there and rides away, to go on fighting for the living.',
+      it: 'Suo zio, che porta Bran e Meera a un albero-diga vicino alla Barriera. Gli antichi incantesimi della Barriera non lasciano passare i morti, e nemmeno Benjen, che lascia lì Bran e Meera e se ne va a cavallo, per continuare a combattere per i vivi.',
     },
   },
   brMeera60: {
@@ -33138,10 +33138,10 @@ const beyond6 = {
   },
   beCrow56: {
     character: 'three-eyed-crow',
-    type: { en: 'Greenseer', it: 'Veggente verde' },
+    type: { en: 'Late greenseer', it: 'Defunto veggente verde' },
     summary: {
-      en: 'The old man in the roots of the cave, who sent Benjen to find Bran.',
-      it: 'Il vecchio tra le radici della grotta, che ha mandato Benjen a cercare Bran.',
+      en: 'The old man in the roots, who sent Benjen to find Bran before being killed in the cave.',
+      it: 'Il vecchio tra le radici, che prima di essere ucciso nella grotta ha mandato Benjen a cercare Bran.',
     },
   },
   beJon56: {
@@ -33156,8 +33156,8 @@ const beyond6 = {
     character: 'bran-stark',
     type: { en: 'Nephew', it: 'Nipote' },
     summary: {
-      en: 'His brother’s son, whom Benjen brings with Meera to a weirwood near the Wall. The Wall’s old spells keep the dead from passing it, Benjen among them, so he leaves them there and rides away to go on fighting for the living.',
-      it: 'Il figlio di suo fratello, che Benjen porta con Meera a un albero-diga vicino alla Barriera. Gli antichi incantesimi della Barriera non lasciano passare i morti, e nemmeno Benjen, che li lascia lì e se ne va: continuerà a combattere per i vivi.',
+      en: 'His brother’s son, whom Benjen brings with Meera to a weirwood near the Wall. The Wall’s old spells keep the dead from passing it, Benjen among them, so he leaves Bran and Meera there and rides away to go on fighting for the living.',
+      it: 'Il figlio di suo fratello, che Benjen porta con Meera a un albero-diga vicino alla Barriera. Gli antichi incantesimi della Barriera non lasciano passare i morti, e nemmeno Benjen, che lascia lì Bran e Meera e se ne va: continuerà a combattere per i vivi.',
     },
   },
   beMeera60: {

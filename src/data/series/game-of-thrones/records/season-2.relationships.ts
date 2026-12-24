@@ -9587,8 +9587,8 @@ const beyond6 = {
     character: 'benjen-stark',
     type: { en: 'Rescuer', it: 'Salvatore' },
     summary: {
-      en: 'Bran’s uncle, who leaves them at a weirwood near the Wall. The dead cannot pass the Wall, Benjen says, and he rides away to keep fighting for the living.',
-      it: 'Lo zio di Bran, che li lascia a un albero-diga vicino alla Barriera. I morti non possono passare la Barriera, spiega Benjen, e se ne va a cavallo per continuare a combattere per i vivi.',
+      en: 'Bran’s uncle, who leaves Bran and Meera at a weirwood near the Wall. The dead cannot pass the Wall, Benjen says, and he rides away to keep fighting for the living.',
+      it: 'Lo zio di Bran, che lascia Bran e Meera a un albero-diga vicino alla Barriera. I morti non possono passare la Barriera, spiega Benjen, e se ne va a cavallo per continuare a combattere per i vivi.',
     },
   },
   meBran60: {

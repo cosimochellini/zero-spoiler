@@ -417,8 +417,8 @@ const PINS: RelationshipPin[] = [
     at: 60,
     order: 344,
     words: {
-      en: 'leaves them at a weirwood near the Wall',
-      it: 'li lascia a un albero-diga',
+      en: 'leaves Bran and Meera at a weirwood near the Wall',
+      it: 'lascia Bran e Meera a un albero-diga',
     },
   },
   {
@@ -815,7 +815,7 @@ const REFRESHED: Refreshed[] = [
       it: 'sapeva che sarebbe morto lungo la strada',
     },
     stale: { en: ['He says Jojen knew'], it: ['Dice che Jojen sapeva'] },
-    type: { en: 'Bran’s companion', it: 'Compagno di Bran' },
+    type: { en: 'Bran’s late companion', it: 'Defunto compagno di Bran' },
   },
   {
     owner: 'three-eyed-crow',
@@ -988,12 +988,12 @@ const REFRESHED: Refreshed[] = [
     unit: 'episode',
     at: 60,
     fresh: {
-      en: 'Benjen among them, so he leaves them there and rides away',
-      it: 'e nemmeno Benjen, che li lascia lì e se ne va a cavallo',
+      en: 'so he leaves Bran and Meera there and rides away',
+      it: 'che lascia lì Bran e Meera e se ne va a cavallo',
     },
     stale: {
-      en: ['rides away there', 'so Benjen leaves'],
-      it: ['se ne va a cavallo:', 'così Benjen'],
+      en: ['rides away there', 'so Benjen leaves', 'leaves them there'],
+      it: ['se ne va a cavallo:', 'così Benjen', 'li lascia lì'],
     },
     type: { en: 'Uncle', it: 'Zio' },
   },
@@ -1096,10 +1096,13 @@ const REFRESHED: Refreshed[] = [
     unit: 'episode',
     at: 60,
     fresh: {
-      en: 'Benjen among them, so he leaves them',
-      it: 'e nemmeno Benjen, che li lascia',
+      en: 'so he leaves Bran and Meera there',
+      it: 'che lascia lì Bran e Meera',
     },
-    stale: { en: ['so Benjen leaves'], it: ['così Benjen'] },
+    stale: {
+      en: ['so Benjen leaves', 'leaves them there'],
+      it: ['così Benjen', 'li lascia lì'],
+    },
     type: { en: 'Nephew', it: 'Nipote' },
   },
   {
@@ -1113,6 +1116,66 @@ const REFRESHED: Refreshed[] = [
     },
     stale: { en: ['riding an elk'], it: ['in sella a un alce'] },
     type: { en: 'Boy he guides', it: 'Ragazzo che guida' },
+  },
+  {
+    owner: 'bran-stark',
+    person: 'meera-reed',
+    unit: 'episode',
+    at: 56,
+    fresh: {
+      en: 'says she is sorry as the dead come',
+      it: 'chiede scusa mentre arrivano i morti',
+    },
+    stale: { en: ['ready to face the dead'], it: ['pronta ad affrontare'] },
+    type: { en: 'Protector', it: 'Protettrice' },
+  },
+  {
+    owner: 'benjen-stark',
+    person: 'three-eyed-crow',
+    unit: 'episode',
+    at: 56,
+    fresh: {
+      en: 'before being killed in the cave',
+      it: 'prima di essere ucciso nella grotta',
+    },
+    stale: { en: ['roots of the cave'], it: ['radici della grotta'] },
+    type: { en: 'Late greenseer', it: 'Defunto veggente verde' },
+  },
+  {
+    owner: 'meera-reed',
+    person: 'benjen-stark',
+    unit: 'episode',
+    at: 60,
+    fresh: {
+      en: 'leaves Bran and Meera at a weirwood',
+      it: 'lascia Bran e Meera a un albero-diga',
+    },
+    stale: { en: ['leaves them at'], it: ['li lascia a'] },
+    type: { en: 'Rescuer', it: 'Salvatore' },
+  },
+  {
+    owner: 'bran-stark',
+    person: 'jojen-reed',
+    unit: 'episode',
+    at: 52,
+    fresh: {
+      en: 'the dead drag Jojen down',
+      it: 'i morti trascinano a terra Jojen',
+    },
+    stale: { en: [], it: [] },
+    type: { en: 'Late greenseer', it: 'Defunto veggente verde' },
+  },
+  {
+    owner: 'hodor',
+    person: 'jojen-reed',
+    unit: 'episode',
+    at: 52,
+    fresh: {
+      en: 'The dead stab him at the heart tree',
+      it: 'i morti lo trafiggono',
+    },
+    stale: { en: [], it: [] },
+    type: { en: 'Late companion', it: 'Defunto compagno' },
   },
 ]
 

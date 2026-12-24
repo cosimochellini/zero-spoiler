@@ -5373,6 +5373,7 @@
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_13",
           "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_34",
           "https://awoiaf.westeros.org/index.php/Three-eyed_crow"
         ]

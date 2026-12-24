@@ -274,7 +274,7 @@ const wall = {
   },
   tcJojen40: {
     character: 'jojen-reed',
-    type: { en: 'Bran’s companion', it: 'Compagno di Bran' },
+    type: { en: 'Bran’s late companion', it: 'Defunto compagno di Bran' },
     summary: {
       en: 'Bran’s companion, who died at the heart tree. The old man says Jojen knew the road to the cave would end in Jojen’s death, and came anyway.',
       it: 'Il compagno di Bran, morto presso l’albero del cuore. Il vecchio dice che Jojen sapeva che sarebbe morto lungo la strada verso la grotta, e che è venuto lo stesso.',
