@@ -855,8 +855,8 @@ Factions (#2005) are records of kind `faction`, whose id is the group's: the one
 its members' affiliation entries tag (`Affiliation.factions`) and its body of
 power has. `src/data/factions.test.ts` holds that the record's name is the
 group's label and that no tag and no body opens before it. Hunter x Hunter files
-eleven (#2020, `records/factions.ts`), five of them also bodies of power; its
-pages stay closed until #2022, and its rulings are in
+eleven (#2020, `records/factions.ts`), five of them also bodies of power, and
+alone opens the pages (#2022); its rulings are in
 [the inventory](content-provenance/hunter-x-hunter-factions.md). Filing and
 opening are separate: a series lists `faction` in its `kinds` with its first
 record, and `features.factionPages` opens `/{series}/{locale}/factions` and
@@ -994,8 +994,9 @@ fruit album group an open eater stands in, or, once a body of power is met and
 one of its seats is held or vacant, as that body's name on the ranks page and on
 the seat links of a character who holds one of its seats (`seatsHeldBy`). Hunter
 x Hunter's group names live in `src/i18n/dictionaries/hunter-x-hunter/groups.ts`
-and reach a page only the second way. Both tables are a series' `groups` in the
-registry (`src/data/series/index.ts`), read through `groupLabel`
+and reach a page the second way, or as the name of an open faction record, on
+the faction pages and in a character's links to them. Both tables are a series'
+`groups` in the registry (`src/data/series/index.ts`), read through `groupLabel`
 (`src/server/archive/printed.server.ts`). One Piece's seas' names live in
 `src/i18n/dictionaries/one-piece/seas.ts` and reach the places page only for the
 regions its open stops open on the map ([Places map](#places-map)), and a
@@ -1178,10 +1179,12 @@ sent. Only `game-of-thrones/archive.ts` imports the geometry
   gate and its seat's `told`, and each version of a body's `description` (one to
   three, a turning point each, shown under the body's name) as kind `about` at
   the later of the body's gate and its own; the page sends the latest one the
-  bookmark reaches, in its medium, and no version names a record at all. A
-  character's page lists the seats they hold now (`seatsHeldBy` in
-  `src/server/archive/power.server.ts`), read through the same `holderOf` as the
-  ranks page, less a body that has ended; each links to its body's section
+  bookmark reaches, in its medium. A version may name its own group, and another
+  faction only where `leaks.test.ts` lists the pair with its reason (the Zodiacs
+  in the Hunter Association's, the Phantom Troupe in the Ten Dons'); it names no
+  other record. A character's page lists the seats they hold now (`seatsHeldBy`
+  in `src/server/archive/power.server.ts`), read through the same `holderOf` as
+  the ranks page, less a body that has ended; each links to its body's section
   (`powerAnchor`, `#ranks-{body}`). The page lists a body only once a seat of it
   is held or vacant at the bookmark; a body met with every seat under fog sends
   nothing, and `fogged: true` alone puts one line at the end of the page, with

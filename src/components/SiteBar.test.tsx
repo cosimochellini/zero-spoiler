@@ -313,14 +313,6 @@ describe('SiteBar', () => {
     },
     {
       series: HUNTER_X_HUNTER_SERIES,
-      pages: ['Characters', 'Places', 'Arcs', 'Abilities', 'Ranks'],
-    },
-    // The factions' index, once a series opens it (#2005).
-    {
-      series: {
-        ...HUNTER_X_HUNTER_SERIES,
-        features: { ...HUNTER_X_HUNTER_SERIES.features, factionPages: true },
-      },
       pages: ['Characters', 'Places', 'Arcs', 'Factions', 'Abilities', 'Ranks'],
     },
   ])(

@@ -19,10 +19,13 @@ import {
 const WIDE = '@media (min-width: 40rem)'
 // A series bar needs more room for one row: the wordmark, the short name,
 // its pages, the bookmark and the language fit from `BAR.seriesWide` with the
-// most pages (four, One Piece's and Hunter x Hunter's, in Italian). Below it
+// most pages (six, Hunter x Hunter's, in Italian), which stand closer up to
+// `UNCROWDED` (`styles.closer`). Below it
 // the name and the pages fold under, as on a phone, where the name keeps its
 // width and the pages scroll sideways.
 const ROOMY = BAR.seriesWide
+// From here six pages have the room to stand as far apart as five.
+const UNCROWDED = '@media (min-width: 64rem)'
 // Where the wordmark takes a row of its own above the controls: on a series
 // page, beside the bookmark and the language; then, narrower still, where the
 // two controls each take a row (`BAR`, src/styles/tokens.stylex.ts). The
@@ -255,4 +258,7 @@ export const styles = stylex.create({
     whiteSpace: 'nowrap',
     minHeight: TAP.target,
   },
+  // A sixth page would push the series' name into its ellipsis between
+  // `ROOMY` and `UNCROWDED`, so the links keep half their padding there.
+  closer: { paddingInline: { [UNCROWDED]: space.xs, default: space.xs2 } },
 })

@@ -20,10 +20,11 @@ export type HunterGroup =
 /**
  * The name of every Hunter x Hunter group, its faction record's own, in
  * both locales. Server-only, and not part of the series' copy, which every
- * page ships: some name a group the reader meets late ("Chimera Ants"), so
- * the ranks page sends a body's name only once the body is met and a seat of
- * it is held or vacant (`powerPage`), and a character's page only with a seat
- * they hold. The Italian follows the 2011 dub, as the records' own prose
+ * page ships: some name a group the reader meets late ("Chimera Ants"). The
+ * faction pages and a character's links to them print the record's name, once
+ * its gate is reached. The ranks page sends a body's name only once the body
+ * is met and a seat of it is held or vacant (`powerPage`), and a character's
+ * page only with a seat they hold. The Italian follows the 2011 dub, as the records' own prose
  * does (#452).
  */
 export const HUNTER_X_HUNTER_GROUPS: Record<

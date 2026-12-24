@@ -111,7 +111,7 @@ function ceilingOf({ archive }: LoadedSeries): NonNullable<Bookmark> {
   return { mode: 'chapter', chapter: archive.series.chapterCeiling }
 }
 
-// No series files a faction yet, so the fixture's archive stands in (#2005).
+// The fixture's factions beside the series' own (#2005).
 describe.each([
   ...LOADED_SERIES.map((series) => ({ name: series.slug, series })),
   { name: 'the factions’ fixture', series: FACTION_LOADED },

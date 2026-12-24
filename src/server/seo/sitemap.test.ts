@@ -325,6 +325,37 @@ describe('the sitemap', () => {
     }
   })
 
+  it('lists Hunter x Hunter’s eleven factions with no picture, the manga’s three too (#2022)', () => {
+    const entries = document.split('<url>')
+    for (const locale of ['en', 'it']) {
+      const root = `${SITE_ORIGIN}/hunter-x-hunter/${locale}/factions`
+      const pages = [
+        'phantom-troupe',
+        'hunter-association',
+        'zoldyck-family',
+        'nostrade-family',
+        'ten-dons',
+        'shadow-beasts',
+        'chimera-ants',
+        'zodiacs',
+        'xi-yu-family',
+        'heil-ly-family',
+        'cha-r-family',
+      ].map((id) => `${root}/${id}`)
+
+      expect(locations()).toContain(root)
+      expect(
+        locations().filter((url) => url.startsWith(`${root}/`)),
+      ).toStrictEqual(pages)
+      for (const page of pages) {
+        const entry = entries.find((at) => at.includes(`<loc>${page}</loc>`))
+
+        expect(entry, page).toContain('hreflang="x-default"')
+        expect(entry, page).not.toContain('<image:')
+      }
+    }
+  })
+
   it('carries both ships’ pages, in both languages', () => {
     for (const locale of ['en', 'it']) {
       expect(locations()).toContain(

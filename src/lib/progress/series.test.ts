@@ -185,9 +185,9 @@ describe('the arc pages a series declares (#1997)', () => {
 })
 
 describe('the faction pages a series opens (#2005)', () => {
-  const opened: Series = {
+  const shut: Series = {
     ...HUNTER_X_HUNTER_SERIES,
-    features: { ...HUNTER_X_HUNTER_SERIES.features, factionPages: true },
+    features: { ...HUNTER_X_HUNTER_SERIES.features, factionPages: false },
   }
 
   it.each([
@@ -196,13 +196,10 @@ describe('the faction pages a series opens (#2005)', () => {
   ])(
     'carry the bookmark once the series opens them, and not before: %s',
     (path) => {
-      expect(linkedSeries(path, () => opened)).toBe(opened)
-      expect(linkedSeries(path, () => HUNTER_X_HUNTER_SERIES)).toBeNull()
+      expect(linkedSeries(path, filed)).toBe(HUNTER_X_HUNTER_SERIES)
+      expect(linkedSeries(path, () => shut)).toBeNull()
       expect(
-        linkedSeries(
-          '/hunter-x-hunter/en/factions/ten-dons/extra',
-          () => opened,
-        ),
+        linkedSeries('/hunter-x-hunter/en/factions/ten-dons/extra', filed),
       ).toBeNull()
     },
   )

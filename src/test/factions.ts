@@ -216,7 +216,6 @@ const ENTRIES = [
 const FACTION_SERIES: Series = {
   ...HUNTER_X_HUNTER_SERIES,
   kinds: ['arc', 'character', 'faction'],
-  features: { ...HUNTER_X_HUNTER_SERIES.features, factionPages: true },
 }
 
 /** Both sides of every point the fixture tells, in both media. */

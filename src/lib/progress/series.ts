@@ -210,8 +210,7 @@ export const HUNTER_X_HUNTER_SERIES: Series = {
   features: {
     arcPages: true,
     bounty: false,
-    // Its factions are filed (#2020); the pages open with #2022.
-    factionPages: false,
+    factionPages: true,
     factions: false,
     filler: false,
     fruits: false,

@@ -150,6 +150,9 @@ const HUNTER_NAV: PageEntry<TranslationKey<'hunter-x-hunter'>>[] = [
   { page: 'ranks', to: '/$series/$locale/ranks', label: 'nav.ranks' },
 ]
 
+/** With more pages than these, the bar sets them closer together. */
+const FEW_PAGES = 5
+
 /**
  * Content navigation belongs to the series selected by the route, and lists
  * the pages it declares.
@@ -172,7 +175,10 @@ function SeriesNavigation(): ReactElement {
           activeProps={{ 'aria-current': 'page' }}
           params={params}
           to={to}
-          {...stylex.props(styles.link)}
+          {...stylex.props(
+            styles.link,
+            links.length > FEW_PAGES && styles.closer,
+          )}
         >
           {label}
         </Link>
