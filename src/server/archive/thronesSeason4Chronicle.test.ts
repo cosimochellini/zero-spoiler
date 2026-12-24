@@ -2065,6 +2065,42 @@ const STORIES: Row[] = [
     chapter: 292,
     title: 'A night at the Dreadfort',
   },
+  // Changes of returning characters left untold (#2083).
+  {
+    id: 'val',
+    medium: 'books',
+    episode: 40,
+    chapter: 219,
+    title: 'A prisoner with the baby',
+  },
+  {
+    id: 'lord-of-bones',
+    medium: 'books',
+    episode: 39,
+    chapter: 213,
+    title: 'A witness against Jon',
+  },
+  {
+    id: 'catelyn-stark',
+    medium: 'books',
+    episode: 30,
+    chapter: 225,
+    title: 'A nod among the outlaws',
+  },
+  {
+    id: 'edmure-tully',
+    medium: 'books',
+    episode: 30,
+    chapter: 197,
+    title: 'A fine fat trout',
+  },
+  {
+    id: 'grey-wind',
+    medium: 'books',
+    episode: 29,
+    chapter: 198,
+    title: 'A crown on the wolf’s head',
+  },
 ]
 
 /**

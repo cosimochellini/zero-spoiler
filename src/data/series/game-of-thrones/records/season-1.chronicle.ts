@@ -8582,6 +8582,23 @@ export const season1Chronicles = {
         en: '[[robert-baratheon|King Robert]] has died of a wound from a boar hunt, and Boros now guards the young King [[joffrey-baratheon|Joffrey]]. At court, [[barristan-selmy|Barristan Selmy]], the Lord Commander of the Kingsguard, is dismissed before everyone, although the order’s vows are for life, and [[jaime-lannister|Jaime Lannister]] is named Lord Commander in his place. According to [[sansa-stark|Sansa Stark]], Boros and his sworn brothers laugh at Barristan’s shame.',
       },
     ),
+    // A change of the earlier stages (#2083).
+    inBooks(
+      [19, 123],
+      { it: 'Senza più il mantello bianco', en: 'Stripped of the white cloak' },
+      {
+        it: '[[cersei-lannister|Cersei]] incarica Boros di portare in segreto il principe [[tommen-baratheon|Tommen]] fuori dalla capitale, per nasconderlo a Rosby. Lungo la strada le cappe dorate mandate da [[tyrion-lannister|Tyrion]] li raggiungono, e Boros consegna il principe senza combattere. I cavalieri della Guardia reale dovrebbero dare la vita per la famiglia reale. Boros viene privato del mantello bianco e rinchiuso per tradimento nelle segrete di Rosby. [[osmund-kettleblack|Ser Osmund Kettleblack]] prende il suo posto nella Guardia reale.',
+        en: '[[cersei-lannister|Cersei]] has Boros take Prince [[tommen-baratheon|Tommen]] out of the capital in secret, to hide him at Rosby. On the road the gold cloaks sent by [[tyrion-lannister|Tyrion]] overtake them, and Boros hands the prince over without a fight. The knights of the Kingsguard are supposed to give their lives for the royal family. Boros is stripped of his white cloak and locked in the dungeon at Rosby for treason. [[osmund-kettleblack|Ser Osmund Kettleblack]] takes his place in the Kingsguard.',
+      },
+    ),
+    inBooks(
+      [21, 156],
+      { it: 'Di nuovo nella Guardia reale', en: 'Back in the Kingsguard' },
+      {
+        it: 'Dopo la battaglia delle Acque Nere [[tyrion-lannister|Tyrion]] va da [[varys|Varys]] e scopre che Boros è di nuovo nella Guardia reale. [[tywin-lannister|Lord Tywin]], ora Primo Cavaliere, gli ha restituito il mantello bianco che aveva perso per aver consegnato [[tommen-baratheon|Tommen]]. Boros occupa il posto lasciato vuoto da [[sandor-clegane|Sandor Clegane]], che ha disertato durante la battaglia.',
+        en: 'After the Battle of the Blackwater [[tyrion-lannister|Tyrion]] goes to see [[varys|Varys]] and learns that Boros is back in the Kingsguard. [[tywin-lannister|Lord Tywin]], now Hand of the King, has given him back the white cloak he lost for surrendering [[tommen-baratheon|Tommen]]. Boros fills the place left empty by [[sandor-clegane|Sandor Clegane]], who deserted during the battle.',
+      },
+    ),
   ],
   // Book only in stage 1: the show names him at episode 19.
   'mandon-moore': [
@@ -8591,6 +8608,26 @@ export const season1Chronicles = {
       {
         it: 'Ser Mandon Moore indossa il mantello bianco della Guardia reale. Ha partecipato con i suoi confratelli giurati al torneo per il nuovo Primo Cavaliere ed è rimasto al fianco di [[robert-baratheon|re Robert]] quando [[gregor-clegane|Gregor]] e [[sandor-clegane|Sandor Clegane]] si sono affrontati nella lizza. Dopo l’arresto di [[eddard-stark|Eddard Stark]] sorveglia le porte della sala del concilio mentre [[sansa-stark|Sansa]] parla con la regina e con il concilio, e poi la riaccompagna.',
         en: 'Ser Mandon Moore wears the white cloak of the Kingsguard. He rode with his sworn brothers in the tourney for the new Hand, and stood by [[robert-baratheon|King Robert]] when [[gregor-clegane|Gregor]] and [[sandor-clegane|Sandor Clegane]] fought in the lists. After [[eddard-stark|Eddard Stark]]’s arrest, he guards the doors of the council chamber while [[sansa-stark|Sansa]] speaks with the queen and the council, and then walks her back.',
+      },
+    ),
+    // A change of the earlier stages (#2083).
+    onScreen(
+      [19, 141],
+      {
+        it: 'Lo stendardo del re in battaglia',
+        en: 'The king’s banner in the battle',
+      },
+      {
+        it: 'Durante la battaglia delle Acque Nere ser Mandon è accanto a [[joffrey-baratheon|Joffrey]] sulle mura. Quando il re torna nella Fortezza Rossa, ordina a Mandon e a [[boros-blount|ser Boros Blount]] di restare e combattere in suo nome. [[tyrion-lannister|Tyrion]] guida una sortita e affida a Mandon lo stendardo reale. Nello scontro Mandon si rivolta contro Tyrion e cerca di ucciderlo. Il colpo mortale manca il bersaglio di pochi centimetri, e la spada squarcia il volto a Tyrion. Prima che Mandon possa colpire ancora, [[podrick-payne|Podrick Payne]], lo scudiero di Tyrion, trapassa la nuca a Mandon con una lancia.',
+        en: 'During the Battle of the Blackwater Ser Mandon stands beside [[joffrey-baratheon|Joffrey]] on the walls. When the king goes back to the Red Keep, he orders Mandon and [[boros-blount|Ser Boros Blount]] to stay and fight in his name. [[tyrion-lannister|Tyrion]] leads a sortie and has Mandon carry the royal banner. In the fighting Mandon turns on Tyrion and tries to kill him. The killing stroke misses by inches, and the sword slashes Tyrion across the face. Before Mandon can strike again, [[podrick-payne|Podrick Payne]], Tyrion’s squire, drives a spear through the back of Mandon’s head.',
+      },
+    ),
+    inBooks(
+      [19, 141],
+      { it: 'La mano tesa', en: 'The offered hand' },
+      {
+        it: 'Nella battaglia sulle Acque Nere ser Mandon cavalca accanto a [[tyrion-lannister|Tyrion]] nella sortita contro gli uomini di [[stannis-baratheon|Stannis]]. Con [[balon-swann|ser Balon Swann]] affrontano i nemici che attraversano il fiume su un ponte di navi distrutte. Quando la nave su cui si trova Tyrion comincia ad affondare, Mandon gli tende una mano, poi gli squarcia il volto con la spada. Sta per trafiggergli la gola quando [[podrick-payne|Podrick Payne]] lo spinge nel fiume, e Mandon affonda con la sua armatura. Al risveglio Tyrion, ferito, fa giurare a Podrick di non parlare di ciò che è successo con Mandon.',
+        en: 'In the battle on the Blackwater Ser Mandon rides beside [[tyrion-lannister|Tyrion]] in the sortie against [[stannis-baratheon|Stannis]]’s men. With [[balon-swann|Ser Balon Swann]] they fight the enemy crossing the river on a bridge of wrecked ships. When Tyrion’s ship starts to sink, Mandon reaches out a hand to him, then slashes his face with his sword. He is about to stab Tyrion in the throat when [[podrick-payne|Podrick Payne]] pushes him into the river, and Mandon sinks in his armour. When the wounded Tyrion wakes, he swears Podrick to silence about what happened with Mandon.',
       },
     ),
   ],
@@ -8667,6 +8704,23 @@ export const season1Chronicles = {
       {
         it: 'Ser Balon Swann è un cavaliere di Casa Swann, delle Terre della Tempesta. Partecipa alla giostra del torneo indetto ad Approdo del Re per il nuovo Primo Cavaliere, e [[sansa-stark|Sansa Stark]] e la sua amica [[jeyne-poole|Jeyne Poole]] pensano che un giorno diventerà un cavaliere leggendario. Disarciona [[alyn|Alyn]], uno degli uomini degli Stark, e viene poi disarcionato a sua volta da [[gregor-clegane|Gregor Clegane]].',
         en: 'Ser Balon Swann is a knight of House Swann, from the stormlands. He rides in the joust at the tourney held in King’s Landing for the new Hand, and [[sansa-stark|Sansa Stark]] and her friend [[jeyne-poole|Jeyne Poole]] think he will one day be a legendary knight. He unhorses [[alyn|Alyn]], one of the Stark men, and is then unhorsed himself by [[gregor-clegane|Gregor Clegane]].',
+      },
+    ),
+    // A change of the earlier stages (#2083).
+    inBooks(
+      [18, 123],
+      { it: 'Un mantello nel tempio reale', en: 'A cloak in the royal sept' },
+      {
+        it: 'Ser Preston Greenfield della Guardia reale è stato ucciso nella rivolta, e [[cersei-lannister|Cersei]] sceglie Balon per sostituirlo. [[tyrion-lannister|Tyrion]] approva la scelta, ma non quella dell’altro nuovo cavaliere, [[osmund-kettleblack|ser Osmund Kettleblack]]. Re [[joffrey-baratheon|Joffrey]] consegna a entrambi il mantello bianco nel tempio reale. La guerra ha diviso la famiglia di Balon: il fratello maggiore ha seguito [[renly-baratheon|Renly]] e poi è passato con [[stannis-baratheon|Stannis]], mentre il padre resta a casa e si dice malato.',
+        en: 'Ser Preston Greenfield of the Kingsguard has been killed in the riot, and [[cersei-lannister|Cersei]] chooses Balon to replace him. [[tyrion-lannister|Tyrion]] approves of the choice, though not of the other new knight, [[osmund-kettleblack|Ser Osmund Kettleblack]]. King [[joffrey-baratheon|Joffrey]] gives them both their white cloaks in the royal sept. Balon’s family is divided by the war: his elder brother followed [[renly-baratheon|Renly]] and then went over to [[stannis-baratheon|Stannis]], while their father stays at home and says he is ill.',
+      },
+    ),
+    inBooks(
+      [42, 243],
+      { it: 'Una missione a Dorne', en: 'An errand to Dorne' },
+      {
+        it: 'Ogni mattina Balon sorveglia il giovane re [[tommen-baratheon|Tommen]], per ordine di [[jaime-lannister|Jaime Lannister]], Lord Comandante della Guardia reale. Ora [[cersei-lannister|Cersei]] affida a Balon un altro incarico. Annuncia al concilio ristretto che Balon andrà a Dorne con la testa di [[gregor-clegane|Gregor Clegane]], come la Corona ha promesso al principe Doran Martell. Non dice al concilio che Balon avrà anche un secondo compito.',
+        en: 'Balon has been guarding the young King [[tommen-baratheon|Tommen]] every morning, by order of [[jaime-lannister|Jaime Lannister]], the Lord Commander of the Kingsguard. Now [[cersei-lannister|Cersei]] gives Balon another duty. She tells the small council that Balon will travel to Dorne with the head of [[gregor-clegane|Gregor Clegane]], as the crown has promised Prince Doran Martell. She does not tell the council that Balon will have a second task as well.',
       },
     ),
   ],
@@ -9114,6 +9168,15 @@ export const season1Chronicles = {
         en: 'Gregor’s screams carry through the Red Keep from Grand Maester [[pycelle|Pycelle]]’s solar. Gregor was wounded by a poisoned spear in the fight, and [[tywin-lannister|Tywin]] has ordered Pycelle to heal him, so that the king’s headsman can execute him rather than let the poison kill him. Tywin hopes this will placate Dorne and House Martell, who are likely to be outraged by Prince Oberyn’s death. [[jaime-lannister|Jaime]] hears the screams from the yard outside.',
       },
     ),
+    // A change of the earlier stages (#2083).
+    inBooks(
+      [42, 243],
+      { it: 'Il debito con Dorne', en: 'The debt to Dorne' },
+      {
+        it: 'Il veleno sulla lancia di [[oberyn-martell|Oberyn]] uccide Gregor lentamente. Il sangue gli diventa nero, il veleno gli scava un buco nel fianco e le sue urla svegliano la gente della Fortezza Rossa di notte. [[cersei-lannister|Cersei]] lascia che [[qyburn|Qyburn]] porti il cavaliere morente nelle segrete per studiare il veleno. In seguito comunica al concilio ristretto che Gregor è morto. La sua testa era stata promessa a Dorne per la morte di Elia Martell e dei suoi figli, e Cersei manda [[balon-swann|ser Balon Swann]] a consegnarla al principe Doran Martell.',
+        en: 'The venom on [[oberyn-martell|Oberyn]]’s spear kills Gregor slowly. His blood turns black, the venom eats a hole in his side, and his screams wake people in the Red Keep at night. [[cersei-lannister|Cersei]] lets [[qyburn|Qyburn]] take the dying knight down to the dungeons to study the poison. Later she tells the small council that Gregor is dead. His head was promised to Dorne for the deaths of Elia Martell and her children, and Cersei is sending [[balon-swann|Ser Balon Swann]] to deliver it to Prince Doran Martell.',
+      },
+    ),
     // The sixth stage, King’s Landing (#1972).
     onScreen(
       [52, 344],
@@ -9403,6 +9466,15 @@ export const season1Chronicles = {
         en: 'After Robb’s victories break the siege of Riverrun, Stevron sits in the war council of the northern and river lords. His advice is cautious: let the Baratheons and the Lannisters wear each other down, offer [[tywin-lannister|Lord Tywin]] a truce, and ransom the captive [[jaime-lannister|Jaime Lannister]] back to him. The northern lords will not hear of it, and instead they name [[robb-stark|Robb Stark]] King in the North.',
       },
     ),
+    // A change of the earlier stages (#2083).
+    inBooks(
+      [14, 109],
+      { it: 'Tre giorni dopo Oxcross', en: 'Three days after Oxcross' },
+      {
+        it: 'Stevron segue [[robb-stark|Robb]] nelle Terre dell’Ovest e guida di persona gli uomini dei Frey in battaglia. A Oxcross, dove Robb annienta un esercito dei Lannister, Stevron riceve una ferita che nessuno ritiene grave. Tre giorni dopo lo trovano morto nella sua tenda. Una lettera porta la notizia a Grande Inverno, dove due ragazzi della sua famiglia, [[big-walder-frey|Big Walder]] e [[little-walder-frey|Little Walder]], vivono come pupilli. Nessuno dei due è addolorato: Stevron era molto vecchio, dicono, e sempre stanco. Parlano di chi sia ora l’erede delle Torri Gemelle, e [[luwin|maestro Luwin]] dice loro che dovrebbero vergognarsi.',
+        en: 'Stevron goes with [[robb-stark|Robb]] into the westerlands and leads the Frey men into battle himself. At Oxcross, where Robb shatters a Lannister army, Stevron takes a wound that no one thinks serious. Three days later he is found dead in his tent. A letter brings the news to Winterfell, where two boys of his family, [[big-walder-frey|Big Walder]] and [[little-walder-frey|Little Walder]], are wards. Neither is upset: Stevron was very old, they say, and always tired. They talk about who is heir to the Twins now, and [[luwin|Maester Luwin]] tells them they should be ashamed.',
+      },
+    ),
   ],
   'edmure-tully': [
     inBooks(
@@ -9518,6 +9590,15 @@ export const season1Chronicles = {
       {
         it: 'Edmure sopravvive al massacro delle Torri Gemelle, ma viene fatto prigioniero e tenuto come ostaggio da lord [[walder-frey|Walder Frey]]. Il mattino dopo lord Walder e [[roose-bolton|Roose Bolton]] si godono la vittoria nella sala grande. Lord Walder avrà Delta delle Acque, e i Frey prenderanno il posto dei Tully come vassalli dei Lannister nelle terre dei fiumi. A Roose fa notare che Edmure ha passato la prima notte di nozze in una segreta.',
         en: 'Edmure lives through the slaughter at the Twins, but he is taken prisoner and kept as a hostage by Lord [[walder-frey|Walder Frey]]. The next morning Lord Walder and [[roose-bolton|Roose Bolton]] gloat over their victory in the great hall. Lord Walder will have Riverrun, and the Freys will replace the Tullys as the Lannisters’ vassals in the riverlands. He remarks to Roose that Edmure spent his wedding night in a dungeon.',
+      },
+    ),
+    // A change of the earlier stages (#2083).
+    inBooks(
+      [30, 197],
+      { it: 'Una bella trota grassa', en: 'A fine fat trout' },
+      {
+        it: 'Ad Approdo del Re arriva a [[tywin-lannister|lord Tywin]] una lettera dalle Torri Gemelle: [[roslin-frey|Roslin]] ha pescato una bella trota grassa. [[tyrion-lannister|Tyrion]] capisce che la trota è Edmure, la cui casata ne porta una nello stemma. Tywin dice che lord [[walder-frey|Walder Frey]] tiene Edmure in ostaggio e che, finché sarà così, lo zio di Edmure, [[brynden-tully|Brynden]], non oserà diventare una minaccia. Il castello di Edmure non è più suo: quando Brynden cederà Delta delle Acque, la Corona lo darà a uno dei figli di lord Walder.',
+        en: 'A letter from the Twins reaches [[tywin-lannister|Lord Tywin]] in King’s Landing: [[roslin-frey|Roslin]] has caught a fine fat trout. [[tyrion-lannister|Tyrion]] understands that the trout is Edmure, whose house bears one on its arms. Tywin says that Lord [[walder-frey|Walder Frey]] is keeping Edmure as a hostage, and that as long as he does, Edmure’s uncle [[brynden-tully|Brynden]] will not dare to become a threat. Edmure’s castle is no longer his: when Brynden yields Riverrun, the crown will grant it to one of Lord Walder’s sons.',
       },
     ),
     // The Riverlands and the Iron Islands, the fifth stage (#1873), books only.
@@ -10840,6 +10921,15 @@ export const season1Chronicles = {
       {
         it: 'Robar è uno dei figli di Yohn Royce, il lord di Runestone, nella Valle di Arryn. Arriva ad Approdo del Re con il padre e con il fratello Andar per il torneo del Primo Cavaliere. Nelle giostre sconfigge ser Lothor Brune, ma poi perde contro ser Loras Tyrell, il Cavaliere di Fiori, che grazie a quella vittoria è tra gli ultimi quattro rimasti in gara. [[sansa-stark|Sansa Stark]] assiste alle giostre dalle tribune.',
         en: 'Robar is one of the sons of Yohn Royce, the lord of Runestone, in the Vale of Arryn. He comes to King’s Landing with his father and his brother Andar for the Hand’s tourney. In the jousts he beats Ser Lothor Brune, but then loses to Ser Loras Tyrell, the Knight of Flowers, whose win puts him among the last four riders left. [[sansa-stark|Sansa Stark]] watches the jousts from the stands.',
+      },
+    ),
+    // A change of the earlier stages (#2083).
+    inBooks(
+      [15, 110],
+      { it: 'Ucciso per rabbia', en: 'Killed in anger' },
+      {
+        it: 'Robar fa ora parte della Guardia Arcobaleno di [[renly-baratheon|Renly]]. Quando Renly viene assassinato nella sua tenda davanti a Capo Tempesta, Robar irrompe e lo trova morto tra le braccia di [[brienne-of-tarth|Brienne]]. Gli altri aggrediscono Brienne, ma [[catelyn-stark|Catelyn]], che ha visto l’omicidio, convince Robar che Brienne è innocente. Robar dice a Catelyn di portarla via, e trattiene gli assalitori mentre le due donne fuggono. Ad Approdo del Re [[varys|Varys]] riferisce al concilio che [[loras-tyrell|ser Loras Tyrell]], per rabbia, ha ucciso tre delle guardie di Renly. Robar è uno di loro.',
+        en: 'Robar now serves in [[renly-baratheon|Renly]]’s Rainbow Guard. When Renly is murdered in his tent outside Storm’s End, Robar bursts in and finds him dead in the arms of [[brienne-of-tarth|Brienne]]. The others attack Brienne, but [[catelyn-stark|Catelyn]], who saw the murder, convinces Robar that Brienne is innocent. Robar tells Catelyn to take Brienne away, and holds the attackers off while the two women escape. In King’s Landing, [[varys|Varys]] reports to the council that [[loras-tyrell|Ser Loras Tyrell]] has killed three of Renly’s guards in anger. Robar is one of them.',
       },
     ),
   ],
@@ -12548,6 +12638,15 @@ export const season1Chronicles = {
       {
         it: '[[jory-cassel|Jory Cassel]] è morto, e Alyn resta tra le guardie di [[eddard-stark|Eddard Stark]] ad Approdo del Re. Quando dei contadini accusano ser Gregor Clegane di aver devastato i loro villaggi, Eddard manda lord [[beric-dondarrion|Beric Dondarrion]] a capo di una compagnia per fare giustizia in nome del re. In quella compagnia Eddard manda anche venti dei suoi uomini, al comando di Alyn.',
         en: '[[jory-cassel|Jory Cassel]] is dead, and Alyn is still one of [[eddard-stark|Eddard Stark]]’s guards in King’s Landing. When peasants accuse Ser Gregor Clegane of ravaging their villages, Eddard sends Lord [[beric-dondarrion|Beric Dondarrion]] at the head of a company to deliver the king’s justice. With that company Eddard also sends twenty of his own men, under Alyn’s command.',
+      },
+    ),
+    // A change of the earlier stages (#2083).
+    inBooks(
+      [21, 178],
+      { it: 'Nominato tra i morti', en: 'Named among the dead' },
+      {
+        it: 'Alyn finisce con lord [[beric-dondarrion|Beric]] nella trappola che [[gregor-clegane|Gregor Clegane]] ha teso a Mummer’s Ford. Quando lo scontro sembra perduto, rimette ordine tra le file, e un terzo degli uomini riesce a fuggire, tra cui Beric e [[harwin|Harwin]]. È Harwin a raccontarlo ad [[arya-stark|Arya]], quando la ritrova nelle Terre dei Fiumi. Più tardi, nella collina cava, i fuorilegge di Beric processano [[sandor-clegane|Sandor Clegane]] per i crimini degli uomini dei Lannister. Uno dei fuorilegge, Tom di Settecorrenti, recita i nomi dei morti, e tra questi c’è quello di Alyn.',
+        en: 'Alyn rides with Lord [[beric-dondarrion|Beric]] into the trap that [[gregor-clegane|Gregor Clegane]] has set at the Mummer’s Ford. When the fight seems lost, he restores order in the ranks, and a third of the men break free, Beric and [[harwin|Harwin]] among them. Harwin tells this to [[arya-stark|Arya]] when he meets her again in the riverlands. Later, in the hollow hill, Beric’s outlaws put [[sandor-clegane|Sandor Clegane]] on trial for the crimes of the Lannister men. One of the outlaws, Tom of Sevenstreams, recites the names of the dead, and Alyn’s is among them.',
       },
     ),
   ],
@@ -14380,6 +14479,15 @@ export const season1Chronicles = {
         en: 'At the wedding feast Catelyn sits between [[ryman-frey|Ryman Frey]] and [[roose-bolton|Roose Bolton]]. She grows wary when she learns that several Freys are not there. After the bedding, the musicians strike up “The Rains of Castamere”. Catelyn grabs Edwyn Frey by the arm and feels mail beneath his sleeve, and the musicians start shooting. [[robb-stark|Robb]] falls, struck by bolts. Catelyn seizes [[aegon-frey|Jinglebell]], puts a dagger to his throat and offers a son for a son, but Lord [[walder-frey|Walder]] refuses. When Robb is killed, she cuts the poor halfwit’s throat, laughing and shouting, until someone draws steel across her own.',
       },
     ),
+    // A change of the earlier stages (#2083).
+    inBooks(
+      [30, 225],
+      { it: 'Un cenno tra i fuorilegge', en: 'A nod among the outlaws' },
+      {
+        it: 'Merrett Frey porta ai fuorilegge della Fratellanza senza vessilli il riscatto per un giovane parente, ma lo trova già impiccato. [[lem|Lem]] gli mette un cappio al collo. Merrett giura di non aver avuto parte nelle Nozze Rosse e dice che non hanno testimoni. Allora [[tom-of-sevenstreams|Tom di Settecorrenti]] si fa da parte, e Merrett vede una donna dalla pelle grigia, con una terribile cicatrice sul collo. È Catelyn: Merrett ha visto i propri fratelli tagliarle la gola e gettare il suo corpo nel fiume. Catelyn non può parlare. Quando Lem le chiede se Merrett ha partecipato, annuisce, e i fuorilegge lo impiccano.',
+        en: 'Merrett Frey brings the outlaws of the Brotherhood Without Banners a ransom for a young kinsman, but finds him already hanged. [[lem|Lem]] puts a noose around Merrett’s neck. Merrett pleads that he had no part in the Red Wedding and that they have no witness. Then [[tom-of-sevenstreams|Tom of Sevenstreams]] steps aside, and Merrett sees a woman with grey skin and a terrible scar across her neck. It is Catelyn: Merrett saw his brothers cut her throat and throw her body into the river. She cannot speak. When Lem asks her whether Merrett took part, she nods, and the outlaws hang him.',
+      },
+    ),
     // The Riverlands and the Iron Islands, the fifth stage (#1873), books only.
     inBooks(
       [58, 268],
@@ -14833,6 +14941,18 @@ export const season1Chronicles = {
       {
         it: 'Vento Grigio segue l’esercito di [[robb-stark|Robb]] alle Torri Gemelle, per le nozze di [[edmure-tully|Edmure]] e [[roslin-frey|Roslin Frey]], ma lì viene chiuso in un canile. Diventa irrequieto, come se sentisse il tradimento che si prepara. Quando i Frey e i Bolton si rivoltano contro gli Stark, i balestrieri dei Frey colpiscono più volte Vento Grigio, prima che [[arya-stark|Arya]], arrivata al castello, possa liberarlo. Il meta-lupo muore per le ferite subito dopo averla guardata negli occhi.',
         en: 'Grey Wind follows [[robb-stark|Robb]]’s host to the Twins for the wedding of [[edmure-tully|Edmure]] and [[roslin-frey|Roslin Frey]], but there he is shut in a kennel. He grows restless, as if he senses the betrayal to come. When the Freys and the Boltons turn on the Starks, Frey crossbowmen shoot Grey Wind several times, before [[arya-stark|Arya]], who has reached the castle, can free him. The direwolf dies of his wounds just after his eyes meet hers.',
+      },
+    ),
+    // A change of the earlier stages (#2083).
+    inBooks(
+      [29, 198],
+      {
+        it: 'Una corona sulla testa del lupo',
+        en: 'A crown on the wolf’s head',
+      },
+      {
+        it: 'Lord [[walder-frey|Walder Frey]] non vuole Vento Grigio nella sua sala, perciò durante il banchetto di nozze alle Torri Gemelle il meta-lupo resta legato nelle stalle. I Frey lo uccidono durante il massacro in cui muoiono [[robb-stark|Robb]] e i suoi uomini. A Roccia del Drago il pirata [[salladhor-saan|Salladhor Saan]] racconta a [[stannis-baratheon|Stannis]] che cosa hanno fatto dopo: hanno cucito la testa di Vento Grigio sulle spalle di Robb e vi hanno inchiodato sopra una corona.',
+        en: 'Lord [[walder-frey|Walder Frey]] will not have Grey Wind in his hall, so the direwolf is tied up in the stables during the wedding feast at the Twins. The Freys kill him during the slaughter in which [[robb-stark|Robb]] and his men die. On Dragonstone the pirate [[salladhor-saan|Salladhor Saan]] tells [[stannis-baratheon|Stannis]] what they did next: they sewed Grey Wind’s head onto Robb’s shoulders and nailed a crown to it.',
       },
     ),
     onScreen(
