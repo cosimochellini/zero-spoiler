@@ -35,7 +35,7 @@ export const HUNTER_EXAM_FACTIONS: HunterEntity[] = [
       it: 'L’organizzazione degli Hunter, che tiene l’esame per diventarlo. Il suo presidente, Netero, arriva in dirigibile durante la seconda prova.',
       en: 'The organisation of the Hunters, which holds the exam to become one. Its chairman, Netero, arrives by airship during the Second Phase.',
     },
-    visual: { art: 'hunter-association', tint: 'azure' },
+    visual: { art: 'hunter-association', tint: 'red' },
   },
   {
     // The tour guide names the family on the way to its mountain.

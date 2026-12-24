@@ -39,23 +39,23 @@ export const FACTION_DRAWINGS = {
   // stops above the Second Phase, episode 6 / chapter 12. Seen on the wiki file
   // page "Hunter Association logo"; no frame of the airship was seen.
   'hunter-association': [
-    { d: 'M80 50 L96.5 103.6 L80 146.2 L63.5 103.6 Z', role: 'accent' },
-    { d: 'M68 38 L32 154 M92 38 L128 154' },
-    { d: 'M63.5 103.6 L48 154 M96.5 103.6 L112 154' },
+    { d: 'M80 50 L97 105.1 L80 148.8 L63 105.1 Z', role: 'accent' },
+    { d: 'M60 38 L24 154 M100 38 L136 154' },
+    { d: 'M63 105.1 L48 154 M97 105.1 L112 154' },
     {
-      d: 'M32 38 L52 89.6 M38 38 L54.7 81 M128 38 L108 89.6 M122 38 L105.3 81',
+      d: 'M33 38 L48 76.7 M37 38 L49.8 71 M127 38 L112 76.7 M123 38 L110.2 71',
     },
-    { d: 'M60.8 112.3 L77 154 M99.2 112.3 L83 154' },
-    { d: 'M59 32 H101 V38 H59 Z' },
-    { d: 'M25 32 H45 V38 H25 Z M135 32 H115 V38 H135 Z' },
+    { d: 'M61.3 110.8 L78 154 M98.7 110.8 L82 154' },
+    { d: 'M52 31 H108 V38 H52 Z' },
+    { d: 'M27 33 H43 V38 H27 Z M133 33 H117 V38 H133 Z' },
     {
-      d: 'M23 154 H57 V160 H23 Z M137 154 H103 V160 H137 Z M70 154 H90 V160 H70 Z',
+      d: 'M16 154 H56 V161 H16 Z M144 154 H104 V161 H144 Z M71 154 H89 V159 H71 Z',
     },
     {
-      d: 'M101 70 L95 78 M105 83 L100 91 M112 106 L104 117 M117 121 L108 133 M121 135 L112 147',
+      d: 'M99 56 L91 67 M103 66 L99 72 M116 113 L105 128 M121 122 L108 140 M126 132 L113 150',
       role: 'ambient',
     },
-    { d: 'M80 60 L91 100 M80 76 L86 98', role: 'soft' },
+    { d: 'M80 62 L91 101 M80 78 L86 99', role: 'soft' },
   ],
   // The Testing Gate: stone doors nested one inside another in a tall frame,
   // the two dragons rising on its top corners in tint and the family's
@@ -320,13 +320,11 @@ export const FACTION_DRAWINGS = {
     {
       d: 'M14.3 100 H100.6 M15.5 108 H103.1 M117.6 100 H126.3 M120.3 108 H132.4',
     },
-    {
-      d: 'M42 108 L24 128.9 M52 108 L34 141.3 M59 108 L52 153.8 M69 108 L64 158',
-    },
-    { d: 'M76 108 L78 160 M84 108 L89 159.4' },
+    { d: 'M66 108 L66 158.5 M81 108 L81 160' },
+    { d: 'M48 108 L30 137.1 M56 108 L38 144.9' },
     { d: 'M93 133 a8 8 0 1 0 16 0 a8 8 0 1 0 -16 0' },
     {
-      d: 'M92 48 L98 42 M97 63 L103 57 M102 78 L108 72 M107 94 L114 87 M112 110 L119 103 M117 126 L125 118 M121 140 L128 132',
+      d: 'M92 48 L98 42 M97 63 L103 57 M72 126 L79 119 M72 140 L79 133 M72 154 L79 147 M102 78 L108 72 M107 94 L114 87 M112 110 L119 103 M117 126 L125 118 M121 140 L128 132',
       role: 'ambient',
     },
   ],
