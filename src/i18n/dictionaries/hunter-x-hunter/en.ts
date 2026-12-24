@@ -101,6 +101,16 @@ export const hunterXHunterEn = {
   // and chapter, so it names no one a reader has not met (#2089).
   'characters.searchPlaceholder': 'Gon',
   'kind.arc': 'Arc',
+  // The factions' index (#2005), in the series' words.
+  'kind.faction': 'Faction',
+  'factions.title': 'Factions',
+  'factions.pageTitle': 'Factions | {series} | Zero Spoiler',
+  'factions.pageDescription':
+    'The families, gangs and associations of Hunter x Hunter. Each one is hidden until the episode or chapter that names it.',
+  'factions.count':
+    '{count} factions. Each one opens at the episode or chapter that names it.',
+  'factions.countOne':
+    '1 faction. It opens at the episode or chapter that names it.',
   // The arcs' index and an arc's own page (#1997), in the series' words.
   'arcs.title': 'Arcs',
   'arcs.pageTitle': 'Arcs | {series} | Zero Spoiler',

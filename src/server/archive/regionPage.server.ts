@@ -1,9 +1,9 @@
 import {
+  cornersOf,
   cropAround,
   type MapPoint,
   type MapRect,
   type MapRegionView,
-  type RegionShape,
 } from '~/lib/view/map'
 import type { RegionView, StopView } from '~/lib/view/places'
 import type { DocumentHead, PlaceWordsView } from '~/lib/view/records'
@@ -92,25 +92,9 @@ function reachedRegionOf(id: string, r: Reader): null | Reached {
     : { open, region: { ...region, name: region.name }, words }
 }
 
-/** Every corner of a region's piece, in the world's box. */
-function cornersOf(shape: RegionShape): MapPoint[] {
-  if ('points' in shape) {
-    return shape.points
-  }
-  if ('d' in shape) {
-    // A path is drawn whole; its label point stands in for it.
-    return []
-  }
-
-  return [
-    { x: shape.x, y: shape.y },
-    { x: shape.x + shape.width, y: shape.y + shape.height },
-  ]
-}
-
 /**
- * The stretch the region's map frames: its outline, its label and its
- * places, with a margin, in the proportions a place's map frames
+ * The stretch the region's map frames: its outline (a path is drawn whole,
+ * its label point standing in for it), its label and its places, with a margin, in the proportions a place's map frames
  * (`cropAround`), and kept inside the world.
  */
 function cropOf(region: MapRegionView, open: StopView[]): MapRect {

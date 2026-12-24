@@ -99,6 +99,16 @@ export const hunterXHunterIt: SeriesWords<'hunter-x-hunter'> = {
   'characters.sectionFogged': 'Saga nella nebbia',
   'characters.searchPlaceholder': 'Gon',
   'kind.arc': 'Saga',
+  // The factions' index (#2005), in the series' words.
+  'kind.faction': 'Fazione',
+  'factions.title': 'Fazioni',
+  'factions.pageTitle': 'Fazioni | {series} | Zero Spoiler',
+  'factions.pageDescription':
+    'Le famiglie, le bande e le associazioni di Hunter x Hunter. Ognuna è nascosta fino all’episodio o al capitolo che la nomina.',
+  'factions.count':
+    '{count} fazioni. Ognuna si apre all’episodio o al capitolo che la nomina.',
+  'factions.countOne':
+    '1 fazione. Si apre all’episodio o al capitolo che la nomina.',
   // The arcs' index and an arc's own page (#1997), in the series' words.
   'arcs.title': 'Saghe',
   'arcs.pageTitle': 'Saghe | {series} | Zero Spoiler',

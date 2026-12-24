@@ -15,9 +15,24 @@ export interface Plain<T> extends Response {
   plainOf?: T
 }
 
-/** The payload, as the server function's answer. */
-export function plain<T>(value: T): Plain<T> {
-  return Response.json(value)
+// The bookmark a plain answer was read at. A header, not a field of the body:
+// a tab still open on an older client reads the body as before.
+const READ_AT = 'x-bookmark'
+
+/**
+ * The payload, as the server function's answer, with the serialised bookmark
+ * it was read at: empty with none.
+ */
+export function plain<T>(value: T, at: string): Plain<T> {
+  return Response.json(value, { headers: { [READ_AT]: at } })
+}
+
+/**
+ * The serialised bookmark an answer was read at, empty for none; `null` when
+ * the answer does not say, as an older server's does not.
+ */
+export function readAt(response: Response): null | string {
+  return response.headers.get(READ_AT)
 }
 
 /**
