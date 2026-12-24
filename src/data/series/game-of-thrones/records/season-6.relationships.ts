@@ -204,7 +204,7 @@ const north = {
     type: { en: 'Lord’s son', it: 'Figlio del lord' },
     summary: {
       en: 'Roose’s son, who mourns Myranda: she was the one who did not fear him. Ramsay has her body fed to the hounds.',
-      it: 'Il figlio di Roose, che piange Myranda: lei era l’unica a non avere paura di lui. Ramsay fa dare il suo corpo in pasto ai cani.',
+      it: 'Il figlio di Roose, che piange Myranda: lei era l’unica a non avere paura di lui. Ramsay fa dare il corpo di lei in pasto ai cani.',
     },
   },
   woMyranda51: {
@@ -220,7 +220,7 @@ const north = {
     type: { en: 'Former liege', it: 'Ex signore' },
     summary: {
       en: 'Lord Bolton, to whom he brings word that Walda has a son. Ramsay stabs Roose before his eyes.',
-      it: 'Lord Bolton, a cui porta la notizia che Walda ha avuto un figlio. Ramsay pugnala Roose sotto i suoi occhi.',
+      it: 'Lord Bolton, a cui Wolkan porta la notizia che Walda ha avuto un figlio. Ramsay pugnala Roose sotto gli occhi di Wolkan.',
     },
   },
   woRamsay52: {
@@ -236,7 +236,7 @@ const north = {
     type: { en: 'Late Lady Bolton', it: 'Defunta Lady Bolton' },
     summary: {
       en: 'Roose’s wife, who gives birth to a son. Ramsay feeds her and the baby to his hounds.',
-      it: 'La moglie di Roose, che dà alla luce un figlio. Ramsay dà lei e il bambino in pasto ai suoi cani.',
+      it: 'La moglie di Roose, che dà alla luce un figlio. Ramsay dà lei e il bambino in pasto ai propri cani.',
     },
   },
   woRamsay59: {
@@ -244,7 +244,7 @@ const north = {
     type: { en: 'Former liege', it: 'Ex signore' },
     summary: {
       en: 'Roose’s son and killer, the lord he served. Jon Snow beats Ramsay at Winterfell, and Ramsay is fed to his own hounds.',
-      it: 'Il figlio e assassino di Roose, il lord che ha servito. Jon Snow sconfigge Ramsay a Grande Inverno, e Ramsay viene dato in pasto ai suoi stessi cani.',
+      it: 'Il figlio e assassino di Roose, il lord che Wolkan ha servito. Jon Snow sconfigge Ramsay a Grande Inverno, e Ramsay viene dato in pasto ai suoi stessi cani.',
     },
   },
   // Harald, the show.
@@ -253,7 +253,7 @@ const north = {
     type: { en: 'Liege', it: 'Signore' },
     summary: {
       en: 'Lord Bolton, to whom he has sworn House Karstark. Harald was there when Ramsay stabbed Roose.',
-      it: 'Lord Bolton, a cui ha giurato fedeltà per Casa Karstark. Harald era presente quando Ramsay ha pugnalato Roose.',
+      it: 'Lord Bolton, a cui Harald ha giurato fedeltà per Casa Karstark. Harald era presente quando Ramsay ha pugnalato Roose.',
     },
   },
   haSmalljon53: {
@@ -285,7 +285,7 @@ const north = {
     type: { en: 'Former liege', it: 'Ex signore' },
     summary: {
       en: 'Lord Bolton, whom Ramsay killed in front of him.',
-      it: 'Lord Bolton, che Ramsay ha ucciso davanti a lui.',
+      it: 'Lord Bolton, che Ramsay ha ucciso davanti a Harald.',
     },
   },
   haRamsay59: {
@@ -309,7 +309,7 @@ const north = {
     type: { en: 'Northern lord', it: 'Lord del Nord' },
     summary: {
       en: 'Lord Umber, beside him at the parley before the battle.',
-      it: 'Lord Umber, al suo fianco durante la trattativa prima della battaglia.',
+      it: 'Lord Umber, al fianco di Harald durante la trattativa prima della battaglia.',
     },
   },
   // Lyanna, the show.
@@ -358,7 +358,7 @@ const north = {
     type: { en: 'King in the North', it: 'Re del Nord' },
     summary: {
       en: 'Eddard Stark’s blood, bastard or not. Before the lords she names him her king.',
-      it: 'Sangue di Eddard Stark, bastardo o no. Davanti ai lord lo riconosce come suo re.',
+      it: 'Sangue di Eddard Stark, bastardo o no. Davanti ai lord Lyanna lo riconosce come suo re.',
     },
   },
   lyWyman60: {
@@ -374,7 +374,7 @@ const north = {
     type: { en: 'Northern lord', it: 'Lord del Nord' },
     summary: {
       en: 'Lord Glover, whom she reminds of the oath he swore to House Stark.',
-      it: 'Lord Glover, a cui ricorda il giuramento fatto a Casa Stark.',
+      it: 'Lord Glover, a cui Lyanna ricorda il giuramento fatto a Casa Stark.',
     },
   },
   // Barbrey, the books.
@@ -407,7 +407,7 @@ const north = {
     type: { en: 'Turncloak', it: 'Voltagabbana' },
     summary: {
       en: 'Theon, to whom she speaks frankly at the wedding feast of her distrust of Lord Manderly, the Boltons and the maesters.',
-      it: 'Theon, a cui al banchetto di nozze parla apertamente della sua diffidenza verso lord Manderly, i Bolton e i maestri.',
+      it: 'Theon, a cui al banchetto di nozze Barbrey parla apertamente della propria diffidenza verso lord Manderly, i Bolton e i maestri.',
     },
   },
   bdWyman309: {
@@ -415,7 +415,7 @@ const north = {
     type: { en: 'Northern lord', it: 'Lord del Nord' },
     summary: {
       en: 'Lord Manderly, at the wedding feast, whom she does not trust.',
-      it: 'Lord Manderly, al banchetto di nozze, di cui non si fida.',
+      it: 'Lord Manderly, al banchetto di nozze, di cui Barbrey non si fida.',
     },
   },
   bdJeyne309: {
@@ -431,7 +431,7 @@ const north = {
     type: { en: 'Turncloak', it: 'Voltagabbana' },
     summary: {
       en: 'Theon, who shows her into the crypts. She asks him to make Ramsay treat his bride better, and tells him that Brandon Stark loved her though he was betrothed to Catelyn Tully.',
-      it: 'Theon, che la accompagna nelle cripte. Lei gli chiede di convincere Ramsay a trattare meglio la sua sposa, e gli racconta che Brandon Stark la amava pur essendo promesso a Catelyn Tully.',
+      it: 'Theon, che la accompagna nelle cripte. Lei gli chiede di convincere Ramsay a trattare meglio la sposa, e gli racconta che Brandon Stark la amava pur essendo promesso a Catelyn Tully.',
     },
   },
   bdEddard313: {
@@ -488,7 +488,7 @@ const north = {
     type: { en: 'King he baits', it: 'Re che inganna' },
     summary: {
       en: 'The king he has baited toward a trap at the Dreadfort. He means to turn on Stannis at Winterfell, as Roose tells Ramsay.',
-      it: 'Il re che ha attirato verso una trappola a Forte Terrore. Intende tradire Stannis a Grande Inverno, come Roose dice a Ramsay.',
+      it: 'Il re che Arnolf ha attirato verso una trappola a Forte Terrore. Arnolf intende tradire Stannis a Grande Inverno, come Roose dice a Ramsay.',
     },
   },
   akRoose304: {
@@ -496,7 +496,7 @@ const north = {
     type: { en: 'Secret ally', it: 'Alleato segreto' },
     summary: {
       en: 'Lord Bolton, with whom he is secretly allied.',
-      it: 'Lord Bolton, con cui è segretamente alleato.',
+      it: 'Lord Bolton, con cui Arnolf è segretamente alleato.',
     },
   },
   akStannis334: {
@@ -504,7 +504,7 @@ const north = {
     type: { en: 'King he baits', it: 'Re che inganna' },
     summary: {
       en: 'The snowbound king, whose camp he joins with his men. Rumour has it Arnolf may hold Winterfell for Stannis.',
-      it: 'Il re bloccato dalla neve, al cui campo si unisce con i suoi uomini. Si dice che Arnolf potrebbe tenere Grande Inverno per Stannis.',
+      it: 'Il re bloccato dalla neve, al cui campo Arnolf si unisce con i suoi uomini. Si dice che Arnolf potrebbe tenere Grande Inverno per Stannis.',
     },
   },
   akTheon334: {
@@ -521,7 +521,7 @@ const north = {
     type: { en: 'Grandfather', it: 'Nonno' },
     summary: {
       en: 'Her grandfather. Before his court she speaks up for Ser Davos, refuses the Frey match and reminds the hall of the Manderlys’ oaths to the Starks, until her mother pulls her out. Wyman later tells Davos how brave she was.',
-      it: 'Suo nonno. Davanti alla sua corte prende le parti di ser Davos, rifiuta il matrimonio con un Frey e ricorda alla sala i giuramenti dei Manderly agli Stark, finché sua madre non la porta fuori. In seguito Wyman dice a Davos quanto lei sia stata coraggiosa.',
+      it: 'Suo nonno. Davanti alla corte del nonno Wylla prende le parti di ser Davos, rifiuta il matrimonio con un Frey e ricorda alla sala i giuramenti dei Manderly agli Stark, finché la madre non la porta fuori. In seguito Wyman dice a Davos quanto lei sia stata coraggiosa.',
     },
   },
   wyDavos301: {

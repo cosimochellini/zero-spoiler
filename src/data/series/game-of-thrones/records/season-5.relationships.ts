@@ -2808,7 +2808,7 @@ const north6 = {
     type: { en: 'Stepson', it: 'Figliastro' },
     summary: {
       en: 'Roose’s son, who feeds her and her newborn son to his hounds.',
-      it: 'Il figlio di Roose, che dà lei e il suo figlio appena nato in pasto ai suoi cani.',
+      it: 'Il figlio di Roose, che dà lei e il figlio appena nato in pasto ai propri cani.',
     },
   },
   waWolkan52: {
@@ -2825,7 +2825,7 @@ const north6 = {
     type: { en: 'Husband', it: 'Marito' },
     summary: {
       en: 'Her husband, who tells Theon he has grown fond of her, and that Ramsay will kill any sons she gives him.',
-      it: 'Suo marito, che dice a Theon di essersi affezionato a lei, e che Ramsay ucciderà qualunque figlio lei gli dia.',
+      it: 'Suo marito, che dice a Theon di essersi affezionato a lei, e che Ramsay ucciderà qualunque figlio di Roose lei metta al mondo.',
     },
   },
   waRamsay304: {

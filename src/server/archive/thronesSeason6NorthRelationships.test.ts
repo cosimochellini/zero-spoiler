@@ -164,7 +164,7 @@ const PINS: RelationshipPin[] = [
     unit: 'episode',
     at: 52,
     order: 344,
-    words: { en: 'Ramsay stabs him', it: 'Ramsay lo pugnala' },
+    words: { en: 'Ramsay stabs him', it: 'Ramsay pugnala Roose' },
   },
   {
     owner: 'walda-frey',
@@ -191,7 +191,7 @@ const PINS: RelationshipPin[] = [
     unit: 'episode',
     at: 52,
     order: 344,
-    words: { en: 'before his eyes', it: 'sotto i suoi occhi' },
+    words: { en: 'before his eyes', it: 'sotto gli occhi di Wolkan' },
   },
   {
     owner: 'wolkan',
@@ -241,6 +241,17 @@ const PINS: RelationshipPin[] = [
   },
   {
     owner: 'rickon-stark',
+    person: 'osha',
+    unit: 'episode',
+    at: 51,
+    order: 344,
+    words: {
+      en: 'who took him and Shaggydog to the Umbers',
+      it: 'che ha portato lui e Cagnaccio dagli Umber',
+    },
+  },
+  {
+    owner: 'rickon-stark',
     person: 'ramsay-snow',
     unit: 'episode',
     at: 53,
@@ -271,13 +282,24 @@ const PINS: RelationshipPin[] = [
   },
   {
     owner: 'osha',
+    person: 'jojen-reed',
+    unit: 'episode',
+    at: 51,
+    order: 344,
+    words: {
+      en: 'who meant to take Bran beyond the Wall',
+      it: 'che voleva portare Bran oltre la Barriera',
+    },
+  },
+  {
+    owner: 'osha',
     person: 'rickon-stark',
     unit: 'episode',
     at: 53,
     order: 284,
     words: {
       en: 'delivered with her to Ramsay',
-      it: 'consegnato con lei a Ramsay',
+      it: 'consegnato con Osha a Ramsay',
     },
   },
   {
@@ -397,7 +419,7 @@ const PINS: RelationshipPin[] = [
     unit: 'episode',
     at: 60,
     order: 344,
-    words: { en: 'She stops his kiss', it: 'Lei ferma il suo bacio' },
+    words: { en: 'She stops his kiss', it: 'Lei ferma il bacio di Petyr' },
   },
   {
     owner: 'robin-arryn',
@@ -413,7 +435,10 @@ const PINS: RelationshipPin[] = [
     unit: 'episode',
     at: 51,
     order: 323,
-    words: { en: 'Sansa accepts it', it: 'Sansa li accetta' },
+    words: {
+      en: 'Sansa accepts it',
+      it: 'che Brienne salva dai cacciatori dei Bolton',
+    },
   },
   {
     owner: 'brienne-of-tarth',
@@ -494,7 +519,7 @@ const PINS: RelationshipPin[] = [
     unit: 'chapter',
     at: 309,
     order: 60,
-    words: { en: 'gives away to Ramsay', it: 'consegna a Ramsay' },
+    words: { en: 'gives away to Ramsay', it: 'che Theon consegna a Ramsay' },
   },
   {
     owner: 'theon-greyjoy',
@@ -618,7 +643,7 @@ const PINS: RelationshipPin[] = [
     order: 56,
     words: {
       en: 'the old gods do not favour him',
-      it: 'gli antichi dei non sono dalla sua parte',
+      it: 'gli antichi dei non sono dalla parte di Stannis',
     },
   },
   {
@@ -657,7 +682,10 @@ const PINS: RelationshipPin[] = [
     unit: 'chapter',
     at: 292,
     order: 53,
-    words: { en: 'brought north to marry', it: 'portata al nord a sposare' },
+    words: {
+      en: 'brought north to marry',
+      it: 'che Jeyne è stata portata al nord a sposare',
+    },
   },
   {
     owner: 'jeyne-poole',
@@ -689,7 +717,7 @@ const PINS: RelationshipPin[] = [
     order: 54,
     words: {
       en: 'brought to Stannis’s camp',
-      it: 'portata al campo di Stannis',
+      it: 'con cui Jeyne viene portata',
     },
   },
   {
@@ -727,7 +755,7 @@ const PINS: RelationshipPin[] = [
     order: 60,
     words: {
       en: 'speaks frankly at the wedding feast',
-      it: 'parla apertamente della sua diffidenza',
+      it: 'Barbrey parla apertamente della propria diffidenza',
     },
   },
   {
@@ -762,7 +790,7 @@ const PINS: RelationshipPin[] = [
     order: 55,
     words: {
       en: 'a trap at the Dreadfort',
-      it: 'una trappola a Forte Terrore',
+      it: 'Arnolf intende tradire Stannis',
     },
   },
   {
@@ -822,7 +850,7 @@ const PINS: RelationshipPin[] = [
     order: 51,
     words: {
       en: 'with whom he jousted at the quintains',
-      it: 'con cui si esercitava alla giostra',
+      it: 'con cui Little Walder si esercitava',
     },
   },
   {
@@ -920,7 +948,7 @@ const PINS: RelationshipPin[] = [
     order: 52,
     words: {
       en: 'he seeks Lord Manderly’s support',
-      it: 'cerca l’appoggio di lord Manderly',
+      it: 'per il quale Davos cerca',
     },
   },
   {
@@ -937,7 +965,7 @@ const PINS: RelationshipPin[] = [
     unit: 'chapter',
     at: 291,
     order: 57,
-    words: { en: 'hears him out', it: 'lo ascolta' },
+    words: { en: 'hears him out', it: 'che ascolta Davos' },
   },
   {
     owner: 'davos-seaworth',
@@ -1067,7 +1095,7 @@ const PINS: RelationshipPin[] = [
     order: 53,
     words: {
       en: 'The late young king he guarded',
-      it: 'Il defunto giovane re che proteggeva',
+      it: 'Il defunto giovane re che Smalljon proteggeva',
     },
   },
   {
@@ -1100,7 +1128,7 @@ const PINS: RelationshipPin[] = [
     order: 51,
     words: {
       en: 'whom she took away from Winterfell',
-      it: 'che ha portato via da Grande Inverno',
+      it: 'che Osha ha portato via da Grande Inverno',
     },
   },
 ]
@@ -1213,7 +1241,7 @@ const REFRESHED: Refreshed[] = [
     unit: 'chapter',
     from: 298,
     to: 333,
-    fresh: { en: 'A strip of his skin', it: 'Un lembo della sua pelle' },
+    fresh: { en: 'A strip of his skin', it: 'Un lembo della pelle di Theon' },
     stale: { en: 'Ramsay’s prisoner', it: 'prigioniero di Ramsay' },
   },
   {
@@ -1236,7 +1264,7 @@ const REFRESHED: Refreshed[] = [
     to: 281,
     fresh: {
       en: 'at his side at Castle Black',
-      it: 'al suo fianco a Castello Nero',
+      it: 'al fianco di Stannis a Castello Nero',
     },
     stale: { en: 'asks again for Edric', it: 'chiede di nuovo Edric' },
   },
@@ -1441,7 +1469,10 @@ const REFRESHED: Refreshed[] = [
     unit: 'chapter',
     from: 275,
     to: 288,
-    fresh: { en: 'whom he and Jon discuss', it: 'di cui lui e Jon discutono' },
+    fresh: {
+      en: 'whom he and Jon discuss',
+      it: 'di cui Stannis e Jon discutono',
+    },
     stale: {
       en: 'whom Stannis meant to wed to Jon',
       it: 'che Stannis voleva dare in sposa a Jon',
@@ -1467,7 +1498,7 @@ const REFRESHED: Refreshed[] = [
     to: 344,
     fresh: {
       en: 'from whom she has fled with Theon',
-      it: 'da cui è fuggita con Theon',
+      it: 'da cui Jeyne è fuggita con Theon',
     },
     stale: { en: 'will not run', it: 'non scapperà' },
   },
@@ -1911,6 +1942,44 @@ const STALE: Stale[] = [
     unit: 'chapter',
     field: 'type',
     stale: { en: 'Maester', it: 'Maestro' },
+  },
+  {
+    owner: 'osha',
+    person: 'jojen-reed',
+    unit: 'episode',
+    field: 'summary',
+    stale: { en: 'who means to take Bran', it: 'che vuole portare Bran' },
+  },
+  {
+    owner: 'osha',
+    person: 'bran-stark',
+    unit: 'episode',
+    field: 'summary',
+    stale: { en: 'who goes on beyond', it: 'che prosegue oltre' },
+  },
+  {
+    owner: 'rickon-stark',
+    person: 'osha',
+    unit: 'episode',
+    field: 'summary',
+    stale: {
+      en: 'who takes him and Shaggydog',
+      it: 'che porta lui e Cagnaccio',
+    },
+  },
+  {
+    owner: 'theon-greyjoy',
+    person: 'ramsay-snow',
+    unit: 'chapter',
+    field: 'summary',
+    stale: { en: 'was dead, and he was', it: 'era morto, e lui era' },
+  },
+  {
+    owner: 'yohn-royce',
+    person: 'jon-snow',
+    unit: 'episode',
+    field: 'summary',
+    stale: { en: 'to whom Yohn objects', it: 'a cui Yohn contesta' },
   },
 ]
 
