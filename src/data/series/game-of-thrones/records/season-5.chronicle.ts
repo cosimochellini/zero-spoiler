@@ -450,6 +450,31 @@ export const season5Chronicles = {
         en: 'Walda, the wife of [[roose-bolton|Roose Bolton]], dines at Winterfell with Roose, his son [[ramsay-snow|Ramsay]] and Ramsay’s bride-to-be, [[sansa-stark|Sansa]]. Ramsay toasts the wedding, then makes [[theon-greyjoy|Reek]] apologise to Sansa for what Sansa believes is the murder of her brothers. Seeing Ramsay grow complacent, Roose has Walda share their news: she is pregnant with a boy. Ramsay is clearly distressed, which delights Sansa. After dinner Ramsay tells his father that he fears the child will threaten his claim on the North.',
       },
     ),
+    // The sixth stage, the North (#1974).
+    onScreen(
+      [52, 344],
+      { it: 'Un figlio appena nato', en: 'A newborn son' },
+      {
+        it: 'A Grande Inverno Walda dà alla luce un maschio, e il maestro [[wolkan|Wolkan]] porta la notizia al marito di lei, [[roose-bolton|Roose]]. Temendo che il bambino gli tolga l’eredità, [[ramsay-snow|Ramsay]] uccide il padre a pugnalate. Poi ordina a Wolkan di portargli Walda e il figlio. Wolkan risponde che lady Walda sta riposando, ma lo sguardo di Ramsay lo spaventa e il maestro obbedisce. Da nuovo lord Bolton, Ramsay dà in pasto ai suoi cani Walda e il neonato.',
+        en: 'At Winterfell, Walda gives birth to a boy, and Maester [[wolkan|Wolkan]] brings the news to her husband, [[roose-bolton|Roose]]. Fearing that the baby will take his inheritance, [[ramsay-snow|Ramsay]] stabs his father to death. Ramsay then has Wolkan bring Walda and her son to him. Wolkan says that she is resting, but Ramsay’s glare frightens the maester into obeying. As the new Lord Bolton, Ramsay feeds Walda and her newborn son to his hounds.',
+      },
+    ),
+    inBooks(
+      [55, 304],
+      { it: 'Una moglie feconda', en: 'A fertile wife' },
+      {
+        it: 'Walda è venuta a nord con il marito [[roose-bolton|Roose]], e ha conosciuto il figliastro [[ramsay-snow|Ramsay]] e [[theon-greyjoy|Theon]] dopo la caduta di Moat Cailin. Durante la cavalcata verso Barrow Hall, Roose confida a Theon di essersi stranamente affezionato alla sua giovane moglie grassoccia, e che lei potrebbe dargli molti figli. Roose si aspetta che Ramsay li uccida tutti, e pensa che sia meglio così, perché non vivrà abbastanza da vederli crescere e i lord bambini sono la rovina di ogni casata. Walda, aggiunge, soffrirà nel vederli morire.',
+        en: 'Walda has travelled north with her husband [[roose-bolton|Roose]], and has met her stepson [[ramsay-snow|Ramsay]] and [[theon-greyjoy|Theon]] after the fall of Moat Cailin. On the ride to Barrow Hall, Roose tells Theon that he has grown oddly fond of his plump young wife, and that she may give him many sons. He expects Ramsay to kill them all, and thinks that is for the best, since he will not live to see new sons grown and boy lords are the bane of any house. Walda, he adds, will grieve to see them die.',
+      },
+    ),
+    inBooks(
+      [51, 323],
+      { it: 'Il lutto per il fratello', en: 'Mourning her brother' },
+      {
+        it: 'Durante la permanenza dei Bolton a Grande Inverno, bloccata dalla neve, Walda è incinta, come nota [[theon-greyjoy|Theon]]. Il fratello minore di Walda, [[little-walder-frey|Little Walder]], cresciuto a Grande Inverno come pupillo, viene trovato assassinato. Lo zio Hosteen Frey annuncia la morte nella sala grande, e scoppia una rissa sanguinosa con gli uomini dei Manderly, finché [[roose-bolton|Roose]] e [[ramsay-snow|Ramsay]] non la fermano. Walda piange il fratello. La morte del ragazzo scioglie anche il fidanzamento che lo legava a una nipote di lord Wyman Manderly.',
+        en: 'Walda is with child during the Boltons’ stay at snowbound Winterfell, as [[theon-greyjoy|Theon]] notices. Her younger brother [[little-walder-frey|Little Walder]], who was fostered at Winterfell, is found murdered. Their uncle Hosteen Frey announces the death in the Great Hall, and a bloody fight breaks out with the Manderly men, until [[roose-bolton|Roose]] and [[ramsay-snow|Ramsay]] stop it. Walda grieves for her brother. His death also ends the betrothal that bound him to a granddaughter of Lord Wyman Manderly.',
+      },
+    ),
   ],
   'lothor-brune': [
     inBooks(
