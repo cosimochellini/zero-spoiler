@@ -1522,7 +1522,7 @@ const earlyExam: HunterSaga = {
       },
       status: [{ episode: 3, chapter: 6, value: 'alive' }],
       affiliation: [
-        // The Association is named only when its airship lands, chapter 12
+        // The Association is named only when its airship arrives, chapter 12
         // and episode 6.
         {
           episode: 3,
@@ -1914,7 +1914,7 @@ const earlyExam: HunterSaga = {
       },
       status: [{ episode: 6, chapter: 10, value: 'alive' }],
       affiliation: [
-        // The Association is named only when its airship lands, chapter 12
+        // The Association is named only when its airship arrives, chapter 12
         // and episode 6.
         {
           episode: 6,
@@ -1946,7 +1946,7 @@ const earlyExam: HunterSaga = {
       },
       status: [{ episode: 6, chapter: 10, value: 'alive' }],
       affiliation: [
-        // The Association is named only when its airship lands, chapter 12
+        // The Association is named only when its airship arrives, chapter 12
         // and episode 6.
         {
           episode: 6,

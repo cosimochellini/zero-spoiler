@@ -169,13 +169,12 @@ const JOINS_AND_LEAVES: [
   [
     'nostrade-family',
     'melody',
-    {
-      episode: [[41, 'current']],
-      chapter: [
-        [71, 'current'],
-        [350, 'former'],
-      ],
-    },
+    { episode: [[41, 'current']], chapter: [[71, 'current']] },
+  ],
+  [
+    'nostrade-family',
+    'eliza',
+    { episode: [[56, 'current']], chapter: [[112, 'current']] },
   ],
   [
     'shadow-beasts',
@@ -277,10 +276,13 @@ const LEFT_OUT: [faction: string, member: string][] = [
   ['zoldyck-family', 'mike'],
   ['zoldyck-family', 'seaquant'],
   ['zoldyck-family', 'nanika'],
+  // Illumi's disguise: he would count twice.
+  ['hunter-association', 'gittarackur'],
+  // His son poses as Gotoh; his text names no family.
+  ['zoldyck-family', 'kiriko'],
   ['hunter-association', 'masta'],
   ['hunter-association', 'tonpa'],
   ['hunter-association', 'knuckle-bine'],
-  ['nostrade-family', 'eliza'],
   ['chimera-ants', 'kite'],
   ['chimera-ants', 'gyro'],
   ['ten-dons', 'zeno'],
@@ -302,13 +304,13 @@ const NAMED_ONLY = [
   'netero: Hunter Association; leads the team sent to exterminate the Chimera Ants',
   'netero: Hunter Association; leads the team sent to exterminate the Chimera Ants; has gone to see an old acquaintance',
   'netero: Hunter Association; leads the team sent to exterminate the Chimera Ants; will face the King himself',
+  'gittarackur: Hunter Association, Hunter; Illumi, Killua’s older brother',
   'zebro: Zoldyck estate, gatekeeper',
   'mike: Zoldyck estate, guard dog',
   'seaquant: Zoldyck estate, groundskeeper',
   'zeno: Zoldyck family; hired by the Ten Dons',
   'silva: Zoldyck family; hired by the Ten Dons',
   'ging-freecss: Hunter Association; leaves the Zodiacs',
-  'eliza: Neon Nostrade’s attendant',
   'gyro: Chimera Ant who left the Queen',
   'ikalgo: Has left the Chimera Ants to save Killua',
   'ikalgo: Has left the Chimera Ants; follows Killua to the Hunters',
@@ -372,9 +374,9 @@ describe('the factions of Hunter x Hunter', () => {
   it('count their members at the end of each medium', () => {
     expect(membersAt(readerAt('episode', 148))).toStrictEqual({
       'phantom-troupe': '11/3/0',
-      'hunter-association': '35/4/0',
+      'hunter-association': '34/4/0',
       'zoldyck-family': '12/3/0',
-      'nostrade-family': '6/5/0',
+      'nostrade-family': '7/5/0',
       'ten-dons': '0/0/0',
       'shadow-beasts': '1/4/0',
       'chimera-ants': '1/15/0',
@@ -382,9 +384,9 @@ describe('the factions of Hunter x Hunter', () => {
     })
     expect(membersAt(readerAt('chapter', 420))).toStrictEqual({
       'phantom-troupe': '10/5/0',
-      'hunter-association': '44/6/0',
+      'hunter-association': '43/6/0',
       'zoldyck-family': '13/3/0',
-      'nostrade-family': '4/7/0',
+      'nostrade-family': '7/5/0',
       'ten-dons': '0/0/0',
       'shadow-beasts': '1/4/0',
       'chimera-ants': '4/18/0',

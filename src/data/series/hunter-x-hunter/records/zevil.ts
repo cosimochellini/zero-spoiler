@@ -496,7 +496,6 @@ export const zevil: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 21,
           chapter: 37,
-          factions: ['hunter-association'],
           value: {
             en: 'Hunter Association, Hunter; Illumi, Killua’s older brother',
             it: 'Associazione Hunter, Hunter; Illumi, fratello maggiore di Killua',

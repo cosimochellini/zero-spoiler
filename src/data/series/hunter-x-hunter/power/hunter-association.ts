@@ -3,7 +3,7 @@ import type { HunterVocabulary } from '~/data/series/hunter-x-hunter/records/sag
 import type { LocalizedText } from '~/data/types'
 
 /**
- * The Association's airship lands at the Second Phase and Menchi calls the
+ * The Association's airship stops above the Second Phase and Menchi calls the
  * old man who jumps from it Chairman Netero: chapter 12, episode 6. The
  * chairman's seat is told with the name.
  */

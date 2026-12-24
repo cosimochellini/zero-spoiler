@@ -19,13 +19,13 @@ export const HUNTER_EXAM_FACTIONS: HunterEntity[] = [
     revealedAtChapter: 2,
     name: { it: 'Brigata Fantasma', en: 'Phantom Troupe' },
     summary: {
-      it: 'I ladri che hanno ucciso il clan di Kurapika. Lui vuole diventare Hunter per catturarli.',
-      en: 'The thieves who killed Kurapika’s clan. He wants to become a Hunter so he can capture them.',
+      it: 'Il gruppo che ha ucciso il clan di Kurapika. Lui vuole diventare Hunter per catturarne i membri.',
+      en: 'The group that killed Kurapika’s clan. He wants to become a Hunter so he can capture them.',
     },
     visual: { art: 'phantom-troupe', tint: 'violet' },
   },
   {
-    // The airship lands at the Second Phase with the chairman aboard.
+    // The Association's airship stops above the Second Phase; Netero jumps.
     id: 'hunter-association',
     kind: 'faction',
     revealedAtEpisode: 6,
@@ -45,8 +45,8 @@ export const HUNTER_EXAM_FACTIONS: HunterEntity[] = [
     revealedAtChapter: 39,
     name: { it: 'Famiglia Zoldick', en: 'Zoldyck family' },
     summary: {
-      it: 'La famiglia di assassini di Killua. Possiede la montagna su cui abita, e nessun estraneo ha mai visto la sua casa.',
-      en: 'Killua’s family of assassins. They own the mountain they live on, and no outsider has ever seen their house.',
+      it: 'La famiglia di assassini di Killua. Abita sul Monte Kucruu, dietro un grande cancello, e la bestia che fa la guardia uccide gli intrusi.',
+      en: 'Killua’s family of assassins. They live on Kukuroo Mountain, behind a great gate, and the beast on guard there kills intruders.',
     },
     visual: { art: 'zoldyck-family', tint: 'lavender' },
   },

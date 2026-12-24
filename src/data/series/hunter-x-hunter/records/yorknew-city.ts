@@ -750,7 +750,11 @@ export const yorknewCity: HunterSaga = {
           episode: 148,
           chapter: 350,
           source: 'chapter',
-          value: { it: 'Scorta di Kachow', en: 'Kacho’s bodyguards' },
+          factions: ['nostrade-family'],
+          value: {
+            it: 'Famiglia Nostrad; scorta di Kachow',
+            en: 'Nostrade family; Kacho’s bodyguards',
+          },
         },
       ],
       // Her flute calms Kurapika and the other bodyguards before Uvogin is
@@ -778,7 +782,11 @@ export const yorknewCity: HunterSaga = {
           episode: 148,
           chapter: 350,
           source: 'chapter',
-          value: { it: 'Scorta di Loozlus', en: 'Luzurus’s bodyguards' },
+          factions: ['nostrade-family'],
+          value: {
+            it: 'Famiglia Nostrad; scorta di Loozlus',
+            en: 'Nostrade family; Luzurus’s bodyguards',
+          },
         },
       ],
     },
@@ -1605,9 +1613,10 @@ export const yorknewCity: HunterSaga = {
         {
           episode: 56,
           chapter: 112,
+          factions: ['nostrade-family'],
           value: {
-            it: 'Assistente di Neon Nostrad',
-            en: 'Neon Nostrade’s attendant',
+            it: 'Famiglia Nostrad, assistente di Neon',
+            en: 'Nostrade family, Neon’s attendant',
           },
         },
       ],
