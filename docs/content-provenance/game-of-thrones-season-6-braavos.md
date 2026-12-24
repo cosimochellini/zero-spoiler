@@ -155,3 +155,47 @@ group's drawing work; `game-of-thrones.json` holds the sources and grades.
   and a knife beside it, the serving girl at the Twins, with no face drawn.
   These replace "the books' acolyte (336)" and "her disguise at the Twins (60)"
   in the steps checked with no stage above.
+
+## Relationships (#1967)
+
+Five owners get stage-6 snapshots: 16 show entries and 10 book entries, 47 new
+cards. Lady Crane, the one record this group's filing opened, gets hers in
+`season-6.relationships.ts`, in a `braavos` block; the returning owners' stay in
+the module that filed each, in a `braavos6` block: Arya and Jaqen (season 1),
+the waif and Brusco (season 5). The group's row of `STAGE_6_GROUPS` lists the
+five; `thronesSeason6BraavosRelationships.test.ts` checks 39 steps in both
+locales, at each pin and one before, keeps each out of the other medium, holds
+every card's text and type at every count its snapshot is in force, and keeps 27
+stale phrases and types off the page.
+
+| Owner      | Show                             | Books                   |
+| ---------- | -------------------------------- | ----------------------- |
+| Arya       | 51, 52, 53, 55, 56, 58, 60       | 272 (opening), 317, 336 |
+| Jaqen      | 51 (opening), 52, 53, 55, 56, 58 | 272 (opening)           |
+| Brusco     | 51 (opening)                     | 272 (opening), 317, 336 |
+| Waif       | none (the books' only)           | 272 (opening), 317, 336 |
+| Lady Crane | 56, 58                           | none (show)             |
+
+Ordering: a show entry carries 317, The Blind Girl, for episodes 51 to 53, which
+list it, and 344 from 55 on (Brusco's opening at 51 too: his scene is no Dance
+chapter's). A book entry carries the episode its chapter's step pairs with: 51
+for the openings at the prologue (272), 53 for The Blind Girl (317), 49 for The
+Ugly Little Girl (336).
+
+- **Openings.** Arya's, the waif's, Brusco's and Jaqen's book pages and Jaqen's
+  and Brusco's show pages showed stage-5 cards that told ended scenes in the
+  present tense, from 51 / 272. Each gets an opening that restates them in the
+  past tense and adds nothing new. Jaqen's book page also types the dead Rorge
+  and Biter "Late companion" (dead at 263 and 268).
+- **Arya's sight and trade (#2057).** From 53 no show card has her blind; from
+  317 no book card has her selling clams or lodging with Brusco's daughters. Her
+  book cards at 336 have her go back to Brusco as Cat of the Canals to watch her
+  target, then to the temple.
+- **The show's waif** is not a record: no line of dialogue says the name. The
+  show cards call her a girl of the temple, as stage 5 did, and her death at 58
+  is told on Jaqen's and Arya's cards without a card of her own.
+- **Lady Crane** has no card at her gate (55), where Arya only watches her; her
+  page opens at 56 and keeps the card she dies with at 58.
+- **Not reached:** Izembaro, Bianca and the kindly man are not records, so they
+  are named in no card ("another actress", "the old priest"). Walder Frey's own
+  page is the Riverlands group's (#1970); Arya's card on him at 60 is hers.

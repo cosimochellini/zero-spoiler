@@ -273,6 +273,7 @@ export const season6: ThronesSaga = {
     // drinks rum (Game of Thrones Wiki, Lady Crane and "The Door"). No Dance
     // chapter tells these scenes, so chapter 344 orders every entry.
     'lady-crane': {
+      relationships: season6Relationships['lady-crane'], // #1967
       role: {
         it: 'Attrice di una compagnia teatrale di Braavos',
         en: 'Actress in a company of players in Braavos',
