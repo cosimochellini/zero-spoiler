@@ -585,7 +585,7 @@ const STORIES = [
   { owner: 'im', en: 'The Empty Throne', episode: 889, chapter: 908 },
   { owner: 'im', en: 'Lulusia', episode: 1089, chapter: 1060 },
   { owner: 'im', en: 'Overheard', episode: 1118, chapter: 1084 },
-  { owner: 'im', en: 'The worst outcome', episode: 1119, chapter: 1085 },
+  { owner: 'im', en: 'The name Im asks for', episode: 1119, chapter: 1085 },
   { owner: 'im', en: 'Joy Boy’s Haki', episode: 1153, chapter: 1122 },
   { owner: 'im', en: 'Stripped of immortality', episode: 1155, chapter: 1125 },
   // Randolph (#2255), at the Qrefs of his page: chap=832 ep=792, chap=836
@@ -801,19 +801,20 @@ describe('Napoleon’s stories', () => {
     )
 
   it('tells the sword at episode 818 and never to a chapter reader', () => {
-    expect(titles({ mode: 'episode', episode: 817 })).toStrictEqual([
-      'Yes, Mama',
-    ])
+    expect(titles({ mode: 'episode', episode: 817 })).toStrictEqual([])
     expect(titles({ mode: 'episode', episode: 818 })).toStrictEqual([
       'The sword in the hat',
-      'Yes, Mama',
     ])
-    expect(titles({ mode: 'chapter', chapter: 854 })).toStrictEqual([])
-    expect(titles({ mode: 'chapter', chapter: 855 })).toStrictEqual([
-      'Yes, Mama',
+    expect(titles({ mode: 'episode', episode: 820 })).toStrictEqual([
+      'Pieces of her soul',
+      'The sword in the hat',
+    ])
+    expect(titles({ mode: 'chapter', chapter: 852 })).toStrictEqual([])
+    expect(titles({ mode: 'chapter', chapter: 853 })).toStrictEqual([
+      'Pieces of her soul',
     ])
     expect(titles({ mode: 'chapter', chapter: 1100 })).toStrictEqual([
-      'Yes, Mama',
+      'Pieces of her soul',
     ])
   })
 })

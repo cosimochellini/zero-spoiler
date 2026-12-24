@@ -1214,55 +1214,109 @@ describe('the season’s leads', () => {
   // The Essos (#1360), Night’s Watch (#1363), King’s Landing, riverlands
   // and Vale (#1362) and Winterfell and northern (#1361) casts have
   // chronicles.
-  it.each<[Unit, string[]]>([
+  // The book opens the leads over chapters 2 to 5, so its first rows are short
+  // and name nobody still closed.
+  it.each<[Unit, number, string[]]>([
     [
       'episode',
+      1,
+      [
+        'eddard-stark',
+        'sansa-stark',
+        'cersei-lannister',
+        'jon-snow',
+        'catelyn-stark',
+        'joffrey-baratheon',
+      ],
+    ],
+    [
+      'episode',
+      10,
       [
         'eddard-stark',
         'tyrion-lannister',
+        'joffrey-baratheon',
+        'jon-snow',
+        'robb-stark',
+        'catelyn-stark',
+      ],
+    ],
+    ['chapter', 2, ['eddard-stark', 'jon-snow', 'robb-stark', 'bran-stark']],
+    [
+      'chapter',
+      3,
+      ['eddard-stark', 'bran-stark', 'jon-snow', 'robb-stark', 'catelyn-stark'],
+    ],
+    [
+      'chapter',
+      4,
+      [
+        'eddard-stark',
+        'bran-stark',
         'jon-snow',
         'daenerys-targaryen',
-        'arya-stark',
+        'robb-stark',
+        'jorah-mormont',
       ],
     ],
     [
       'chapter',
+      10,
       [
         'eddard-stark',
+        'bran-stark',
+        'joffrey-baratheon',
         'jon-snow',
-        'tyrion-lannister',
-        'arya-stark',
-        'daenerys-targaryen',
+        'cersei-lannister',
+        'sansa-stark',
       ],
     ],
   ])(
-    'heads the home page by %s with the leads its stories name',
-    (unit, cast) => {
-      const page = homePage(reader(unit, 10))
+    'heads the home page at %s %i with the leads its stories name most',
+    (unit, count, cast) => {
+      const page = homePage(reader(unit, count))
 
       expect(page.cast.map(({ id }) => id)).toStrictEqual(cast)
-      expect(archive.leads['season-1']).toStrictEqual([
-        'eddard-stark',
-        'jon-snow',
-        'daenerys-targaryen',
-        'tyrion-lannister',
-        'arya-stark',
-      ])
     },
   )
+
+  it('lists the five featured characters and the seven who carry a storyline with them', () => {
+    expect(archive.leads['season-1']).toStrictEqual([
+      'eddard-stark',
+      'jon-snow',
+      'daenerys-targaryen',
+      'tyrion-lannister',
+      'arya-stark',
+      'catelyn-stark',
+      'robb-stark',
+      'bran-stark',
+      'sansa-stark',
+      'cersei-lannister',
+      'joffrey-baratheon',
+      'jorah-mormont',
+    ])
+    expect(archive.featuredCharacters).toHaveLength(5)
+  })
 })
 
-/** The five leads, in the order the demo's cast shows them. */
+/** The twelve leads, in the order the demo's cast shows them. */
 const CAST = [
   'eddard-stark',
   'jon-snow',
+  'robb-stark',
+  'bran-stark',
+  'catelyn-stark',
   'daenerys-targaryen',
+  'jorah-mormont',
   'tyrion-lannister',
   'arya-stark',
+  'sansa-stark',
+  'cersei-lannister',
+  'joffrey-baratheon',
 ]
 
 describe('the first season’s demo', () => {
-  it('gives a new visitor the season, its five leads and its places, and covers the rest', () => {
+  it('gives a new visitor the season, its twelve leads and its places, and covers the rest', () => {
     const visitor = readerFor(archive, null, 'en')
     const demo = onboardingPage(null, visitor)
 

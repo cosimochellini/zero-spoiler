@@ -18,7 +18,8 @@ under its key in `game-of-thrones.json`.
   absolute: the prologue is chapter 1, so the wiki's "Chapter N" is site chapter
   N + 1. A show episode past 10 is a later season's first visit.
 - **Filed here.** Each character is filed at one place. When the two media first
-  show a character in different places, the show's place is used.
+  show a character in different places, it is filed only where no reader who can
+  open the place is told wrong (#2391).
 - **The Wall and Castle Black** are two records: the Wall opens at the first
   sight of it, and Castle Black at the first scene in the castle.
 - **Regions** are the nine realms, beyond the Wall and Essos; the Wall is in the
@@ -138,8 +139,6 @@ under its key in `game-of-thrones.json`.
 
 ### `dothraki-sea`
 
-- Irri and Doreah open in the books at the wedding outside Pentos (Daenerys II,
-  site 12); filed here after the show (ep 2, in the tent).
 - Drogo's pyre (show ep 10, Daenerys X site 73) is also set on the Dothraki Sea.
 - Uses the proposed new form "plain".
 
@@ -147,9 +146,6 @@ under its key in `game-of-thrones.json`.
 
 - Show gate: the episode 1 scene at Jon Arryn's body may already be inside the
   Red Keep; not confirmed, so the gate is episode 3.
-- Renly and Barristan open in the books at the inn (Sansa I, site 16); Petyr and
-  Varys at Littlefinger's place in the city (Catelyn IV, site 19). All four are
-  filed here after the show (ep 3, Red Keep).
 
 ### `vaes-dothrak`
 
@@ -195,8 +191,8 @@ under its key in `game-of-thrones.json`.
 - Region the-riverlands: neither medium names where the episode 7 camp stands.
 - Italian "Accampamento Lannister" is not a dub name; the camp has no proper
   name in either medium.
-- Tywin opens in the books at the inn (Tyrion VII, site 57); filed here after
-  the show (owner: the show’s place wins).
+- The camp around the inn (site 57) counts for who is met there, Tywin among
+  them (#2391).
 
 ### `lhazar`
 

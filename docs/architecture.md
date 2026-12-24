@@ -881,6 +881,10 @@ its bit parts may go untold (owner, 2026-12-16, #2073). The `chronicle` rule of
 `src/data/coverage.test.ts` holds both, and a gap is waived by character in
 `docs/content-provenance/coverage.json` with the issue that fills it.
 
+Game of Thrones' chronicles end with the books. Its status and role steps of
+seasons 7 and 8 (episodes 61–73) stay, and need no story: a show reader there
+may see a change no chronicle tells (owner, 2026-12-16, #2075).
+
 ### Bookmark sync
 
 A reader can keep one bookmark per series on several devices (#1560). "More
@@ -1168,13 +1172,13 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Bodies of power           | 15, with 119 seats                                      |
 | Arcs, places, ships       | 34 · 43 · 2                                             |
 | Saga modules              | 12, plus one for the devil fruits                       |
-| Line drawings             | 746, one per record, plus 438 redrawings of 241 records |
-| Chronicle stories         | 1918, for 353 characters                                |
-| Dated timelines           | 2922                                                    |
-| Affiliation steps         | 850                                                     |
-| Status steps              | 933                                                     |
+| Line drawings             | 746, one per record, plus 439 redrawings of 242 records |
+| Chronicle stories         | 1923, for 353 characters                                |
+| Dated timelines           | 2923                                                    |
+| Affiliation steps         | 851                                                     |
+| Status steps              | 941                                                     |
 | Origins that link a place | 120                                                     |
-| Later visits to places    | 13                                                      |
+| Later visits to places    | 14                                                      |
 
 ### `hunter-x-hunter`
 
@@ -1186,12 +1190,13 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Bodies of power           | 5, with 61 seats                                        |
 | Arcs, places              | 7 · 44                                                  |
 | Saga modules              | 7                                                       |
-| Line drawings             | 504, one per record, plus 193 redrawings of 128 records |
+| Line drawings             | 504, one per record, plus 195 redrawings of 128 records |
 | Chronicle stories         | 1076, for 333 characters                                |
-| Dated timelines           | 1723                                                    |
+| Dated timelines           | 1724                                                    |
 | Affiliation steps         | 508                                                     |
 | Status steps              | 440                                                     |
 | Origins that link a place | 11                                                      |
+| Later visits to places    | 10                                                      |
 
 ### `game-of-thrones`
 
@@ -1202,10 +1207,10 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
 | Line drawings          | 478, one per record and 6 for the seasons' headings, plus 304 redrawings of 216 records |
-| Chronicle stories      | 2772, for 318 characters                                                                |
-| Dated timelines        | 1664                                                                                    |
+| Chronicle stories      | 2792, for 318 characters                                                                |
+| Dated timelines        | 1665                                                                                    |
 | Affiliation steps      | 407                                                                                     |
-| Status steps           | 647                                                                                     |
+| Status steps           | 649                                                                                     |
 | Later visits to places | 50                                                                                      |
 
 <!-- End of the generated counts. -->

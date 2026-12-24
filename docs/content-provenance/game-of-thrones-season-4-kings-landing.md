@@ -31,7 +31,7 @@ Podrick, Varys, Shae and Olyvar; A Wiki of Ice and Fire's synopses and Appearing
 lists of the chapters above; and the Ice and Fire Wiki's pages for Tommen,
 Margaery, Tyrion, Bronn, Varys, Shae, Lollys Stokeworth and Taena Merryweather.
 
-Counts: 1 filed, 0 pending, 1 owner check left unfiled, the rest omitted; 4
+Counts: 1 filed, 0 pending, 1 owner check left unfiled, the rest omitted; 5
 earlier records stepped.
 
 ## Filed
@@ -80,6 +80,8 @@ Steps in the module that first filed each, as episode / site chapter.
   Stokeworth and he will not stand for Tyrion against the Mountain). Lollys's
   record is the books' alone, so the show's text says "a noblewoman" and the
   books' names her.
+- Lollys Stokeworth (`season-2.ts`), books only: role betrothed to Ser Bronn, 37
+  / 210 (Tyrion IX; added in #2388). Episode 37 only orders it.
 
 Already filed, so not stepped again: Joffrey's death at 32 / 204, Tywin's at 40
 / 221 and Shae's at 40 / 221 (season-1 records); Dontos Hollard's at 33 / 205,

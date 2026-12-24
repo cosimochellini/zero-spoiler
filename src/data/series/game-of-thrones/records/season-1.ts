@@ -8639,7 +8639,15 @@ export const season1: ThronesSaga = {
         it: 'Fa parte della Guardia reale e veste il mantello bianco dei suoi confratelli. Presta servizio nella Fortezza Rossa, accanto al re.',
         en: 'He belongs to the Kingsguard and wears the white cloak of his sworn brothers. He serves in the Red Keep, at the king’s side.',
       },
-      status: [{ episode: 19, chapter: 34, value: 'alive' }],
+      status: [
+        { episode: 19, chapter: 34, value: 'alive' },
+        // Held at Rosby for treason, the books' alone (#2083): Tyrion XI
+        // (chapter 123). His release is not told; Tyrion II (chapter 156) is
+        // the first chapter where he is free. Episodes 19 and 21 only order
+        // them.
+        { episode: 19, chapter: 123, source: 'chapter', value: 'imprisoned' },
+        { episode: 21, chapter: 156, source: 'chapter', value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 19,
@@ -9222,7 +9230,30 @@ export const season1: ThronesSaga = {
     'robar-royce': {
       relationships: season1Relationships['robar-royce'],
       chronicle: season1Chronicles['robar-royce'],
-      role: { it: 'Cavaliere', en: 'Knight' },
+      role: [
+        {
+          episode: 4,
+          chapter: 30,
+          source: 'chapter',
+          value: { it: 'Cavaliere', en: 'Knight' },
+        },
+        // Books only (#2388): Catelyn III of A Clash of Kings (chapter 105),
+        // where he is one of Renly's Rainbow Guard and escorts Catelyn to the
+        // sept (A Wiki of Ice and Fire, Chapter 31 and Robar Royce). He is
+        // at the feast of Catelyn II (96), but its synopsis does not say he
+        // belongs to the guard. Episode 14 only orders it. No "former guard"
+        // step at Renly's death (107), unlike Loras and Brienne: Robar dies
+        // the same night, told in Tyrion VIII (110).
+        {
+          episode: 14,
+          chapter: 105,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere della Guardia Arcobaleno di Renly',
+            en: 'Knight of Renly’s Rainbow Guard',
+          },
+        },
+      ],
       log: {
         it: 'È uno dei figli del lord di Runestone, nella Valle di Arryn. Giostra nel torneo del Primo Cavaliere ad Approdo del Re.',
         en: 'He is one of the sons of the lord of Runestone, in the Vale of Arryn. He rides in the Hand’s tourney in King’s Landing.',
@@ -10761,9 +10792,11 @@ export const season1: ThronesSaga = {
 
 /**
  * The log entry of every season-1 place, by the place's id, in its own words
- * (`../placeWords`). `filedHere` names the characters first met there; where
- * the two media meet one at different places, the show's place has them
- * (owner, #853). Yoren, met on the Kingsroad, has none: roads are not filed.
+ * (`../placeWords`). `filedHere` names the characters first met there; one
+ * the two media meet at different places is filed only where no reader who
+ * can open the place is told wrong (#2082, #2391). Yoren has none: the books
+ * meet him on the road north of Winterfell, and roads are not filed; the show
+ * first lists him at Castle Black.
  */
 export const SEASON_1_PLACES: Record<
   string,
@@ -10780,7 +10813,14 @@ export const SEASON_1_PLACES: Record<
       it: 'Tre ranger dei Guardiani della Notte seguono le tracce di un gruppo di bruti tra gli alberi. I bruti che trovano giacciono morti nella neve, e quando i ranger tornano a guardare i corpi sono spariti.',
       en: 'Three rangers of the Night’s Watch track a band of wildlings through the trees. The wildlings they find lie dead in the snow, and when the rangers come back to look, the bodies are gone.',
     },
-    filedHere: [],
+    filedHere: [
+      'wun-weg-wun-dar-wun',
+      'leathers',
+      'will',
+      'gared',
+      'waymar-royce',
+      'jafer-flowers',
+    ],
   },
   'winterfell': {
     form: 'castle',
@@ -10824,6 +10864,21 @@ export const SEASON_1_PLACES: Record<
       'tommen-baratheon',
       'robert-baratheon',
       'sandor-clegane',
+      'wolkan',
+      'harald-karstark',
+      'hullen',
+      'harwin',
+      'jeyne-poole',
+      'hallis-mollen',
+      'mikken',
+      'greatjon-umber',
+      'maege-mormont',
+      'donella-hornwood',
+      'big-walder-frey',
+      'little-walder-frey',
+      'wyman-manderly',
+      'farlen',
+      'black-lorren',
     ],
     // Stage 6 (#1985), the show's alone: taken back from the Boltons in
     // "Battle of the Bastards" (episode 59; Game of Thrones Wiki). No chapter
@@ -10857,6 +10912,9 @@ export const SEASON_1_PLACES: Record<
       'drogo',
       'jorah-mormont',
       'illyrio-mopatis',
+      'cohollo',
+      'haggo',
+      'qotho',
     ],
   },
   'kings-landing': {
@@ -10870,7 +10928,30 @@ export const SEASON_1_PLACES: Record<
       it: 'Le campane della città suonano per la morte del Primo Cavaliere del Re. Qui risiede la corte, e da qui si governa il regno.',
       en: 'The bells of the city ring for the death of the Hand of the King. The king’s court sits here, and the realm is governed from here.',
     },
-    filedHere: ['gregor-clegane', 'loras-tyrell'],
+    filedHere: [
+      'gregor-clegane',
+      'loras-tyrell',
+      'oberyn-martell',
+      'ellaria-sand',
+      'oswell-kettleblack',
+      'lothor-brune',
+      'high-sparrow',
+      'lancel-lannister',
+      'hugh-of-the-vale',
+      'balon-swann',
+      'robar-royce',
+      'beric-dondarrion',
+      'mhaegen',
+      'arys-oakheart',
+      'hot-pie',
+      'lommy',
+      'jaqen-hghar',
+      'rorge',
+      'biter',
+      'daisy',
+      'alayaya',
+      'anguy',
+    ],
   },
   'the-wall': {
     form: 'fortress',
@@ -10924,7 +11005,14 @@ export const SEASON_1_PLACES: Record<
       it: 'Il corteo del re si ferma qui nel viaggio verso sud. Sulla riva del fiume, una lite tra il principe Joffrey e Arya Stark finisce con il metalupo di lei che gli morde il braccio.',
       en: 'The king’s party stops here on its way south. On the riverbank nearby, a quarrel between Prince Joffrey and Arya Stark ends with her direwolf biting his arm.',
     },
-    filedHere: ['ilyn-payne', 'bronn'],
+    filedHere: [
+      'ilyn-payne',
+      'bronn',
+      'mycah',
+      'marillion',
+      'willis-wode',
+      'masha-heddle',
+    ],
   },
   'darry': {
     form: 'castle',
@@ -10937,7 +11025,7 @@ export const SEASON_1_PLACES: Record<
       it: 'Il corteo del re si ferma qui mentre si cerca Arya Stark. Nella sala delle udienze il re ascolta la lite tra suo figlio e la ragazza, e pronuncia il suo giudizio.',
       en: 'The king’s party stays here while the search for Arya Stark goes on. In the audience chamber the king hears the quarrel between his son and her, and gives his judgment.',
     },
-    filedHere: [],
+    filedHere: ['vayon-poole'],
   },
   'castle-black': {
     form: 'castle',
@@ -10950,7 +11038,32 @@ export const SEASON_1_PLACES: Record<
       it: 'Da qui si comandano i Guardiani della Notte, e qui arrivano da tutto il regno le reclute da addestrare. Molti sono ladri e condannati che hanno scelto il nero invece della pena.',
       en: 'The Night’s Watch is commanded from here, and recruits from all over the realm are brought here to be trained. Many of them are thieves and convicts who chose the black over their punishment.',
     },
-    filedHere: ['jeor-mormont', 'aemon', 'samwell-tarly', 'alliser-thorne'],
+    filedHere: [
+      'jeor-mormont',
+      'aemon',
+      'samwell-tarly',
+      'alliser-thorne',
+      'cotter-pyke',
+      'denys-mallister',
+      'olly',
+      'alys-karstark',
+      'sigorn',
+      'patrek-of-kings-mountain',
+      'gerrick-kingsblood',
+      'grenn',
+      'pypar',
+      'donal-noye',
+      'rast',
+      'jaremy-rykker',
+      'bowen-marsh',
+      'dareon',
+      'halder',
+      'todder',
+      'chett',
+      'othell-yarwyck',
+      'othor',
+      'thoren-smallwood',
+    ],
     // The stage's attack (#1743): "The Watchers on the Wall" (episode 39)
     // and Jon VII (site chapter 199), the raiders who climbed the Wall
     // attack from the south. The books' burned stair is the drawing stage.
@@ -10976,7 +11089,15 @@ export const SEASON_1_PLACES: Record<
       it: 'Il khalasar attraversa queste pianure diretto a est e la notte si accampa nelle tende. L’erba cresce tanto alta da nascondere un uomo a cavallo.',
       en: 'The khalasar crosses these plains on its way east and camps in tents at night. The grass grows tall enough to hide a rider.',
     },
-    filedHere: ['irri', 'doreah', 'rakharo'],
+    filedHere: [
+      'rakharo',
+      'moro',
+      'jhogo',
+      'quaro',
+      'drogon',
+      'rhaegal',
+      'viserion',
+    ],
   },
   'red-keep': {
     form: 'castle',
@@ -10990,13 +11111,30 @@ export const SEASON_1_PLACES: Record<
       en: 'The new Hand of the King is called to the small council as soon as he arrives. There he learns how deep in debt the crown is.',
     },
     filedHere: [
-      'renly-baratheon',
-      'barristan-selmy',
       'syrio-forel',
       'petyr-baelish',
       'varys',
       'pycelle',
       'janos-slynt',
+      'olenna-tyrell',
+      'megga-tyrell',
+      'alla-tyrell',
+      'elinor-tyrell',
+      'taena-merryweather',
+      'gyles-rosby',
+      'aurane-waters',
+      'osney-kettleblack',
+      'orton-merryweather',
+      'falyse-stokeworth',
+      'blue-bard',
+      'robert-strong',
+      'dontos-hollard',
+      'jacelyn-bywater',
+      'lollys-stokeworth',
+      'osmund-kettleblack',
+      'garlan-tyrell',
+      'mace-tyrell',
+      'mandon-moore',
     ],
   },
   'vaes-dothrak': {
@@ -11023,7 +11161,14 @@ export const SEASON_1_PLACES: Record<
       it: 'Nessun esercito l’ha mai presa. Da qui la signora del castello governa la Valle in nome del figlio ancora bambino.',
       en: 'No army has ever taken it. The lady of the castle rules the Vale from here in the name of her young son.',
     },
-    filedHere: ['lysa-arryn', 'robin-arryn'],
+    filedHere: [
+      'lysa-arryn',
+      'robin-arryn',
+      'vardis-egen',
+      'mord',
+      'lyn-corbray',
+      'anya-waynwood',
+    ],
   },
   'wolfswood': {
     form: 'forest',
@@ -11036,7 +11181,7 @@ export const SEASON_1_PLACES: Record<
       it: 'Bran Stark viene a cavalcare qui per la prima volta dopo la caduta, su una sella fatta apposta per lui. Tra gli alberi lo fermano dei fuorilegge che cercano di prendergli il cavallo.',
       en: 'Bran Stark rides out here for the first time since his fall, in a saddle made for him. Outlaws hiding among the trees stop him and try to take his horse.',
     },
-    filedHere: ['osha'],
+    filedHere: ['osha', 'stiv', 'wallen'],
   },
   'kingswood': {
     form: 'forest',
@@ -11062,7 +11207,15 @@ export const SEASON_1_PLACES: Record<
       it: 'L’esercito di lord Tywin pianta le tende nelle terre dei fiumi, con la sua al centro dell’accampamento. Mercenari e gente al seguito dell’esercito vanno dietro alle truppe.',
       en: 'Lord Tywin’s army pitches its tents in the riverlands, with his own at the heart of the camp. Sellswords and camp followers trail behind the host.',
     },
-    filedHere: ['tywin-lannister', 'shae'],
+    filedHere: [
+      'tywin-lannister',
+      'shae',
+      'harys-swyft',
+      'kevan-lannister',
+      'timett',
+      'chella',
+      'addam-marbrand',
+    ],
   },
   'lhazar': {
     form: 'town',
@@ -11075,7 +11228,7 @@ export const SEASON_1_PLACES: Record<
       it: 'Il khalasar saccheggia un villaggio della zona per prendere schiavi da vendere. Daenerys ordina ai guerrieri di smettere di violentare le prigioniere e le prende sotto la sua protezione.',
       en: 'The khalasar raids a village here for slaves to sell. Daenerys orders the warriors to stop raping the captive women and claims the women as her own.',
     },
-    filedHere: ['mirri-maz-duur'],
+    filedHere: ['mirri-maz-duur', 'eroeh'],
   },
   'the-twins': {
     form: 'castle',
@@ -11088,7 +11241,7 @@ export const SEASON_1_PLACES: Record<
       it: 'Il ponte è l’unico passaggio sul fiume per molte leghe, e il suo signore fa pagare chiunque lo voglia usare. Un esercito diretto a sud deve trattare con lui per passare.',
       en: 'The bridge is the only crossing of the river for many leagues, and its lord makes everyone pay to use it. An army marching south must bargain with him to get across.',
     },
-    filedHere: ['walder-frey'],
+    filedHere: ['walder-frey', 'ryman-frey', 'aegon-frey', 'stevron-frey'],
   },
   'great-sept-of-baelor': {
     form: 'sept',
@@ -11101,7 +11254,7 @@ export const SEASON_1_PLACES: Record<
       it: 'La folla riempie la piazza davanti al tempio quando un prigioniero viene portato a confessare sulla scalinata. Nella piazza si trova la statua di re Baelor.',
       en: 'A crowd fills the plaza before the sept when a prisoner is brought out to confess on its steps. A statue of King Baelor stands in the plaza.',
     },
-    filedHere: [],
+    filedHere: ['balman-byrch', 'unella'],
     // Stage 6 (#1983). Cersei's walk of atonement starts here: "Mother's
     // Mercy" (episode 50) and Cersei II of A Dance with Dragons (site
     // chapter 337, Chapter 65), the pair of her release step. The sept
@@ -11139,7 +11292,21 @@ export const SEASON_1_PLACES: Record<
       it: 'Quando i fiumi sono in piena, il castello si trova su un’isola. Le barche entrano da una porta d’acqua sotto le mura.',
       en: 'When the rivers run high, the castle stands on an island. Boats come in through a water gate under the walls.',
     },
-    filedHere: [],
+    filedHere: [
+      'jeyne-westerling',
+      'rolph-spicer',
+      'raynald-westerling',
+      'willem-lannister',
+      'martyn-lannister',
+      'genna-lannister',
+      'emmon-frey',
+      'daven-lannister',
+      'lothar-frey',
+      'walder-rivers',
+      'edmure-tully',
+      'hoster-tully',
+      'cleos-frey',
+    ],
     // Stage 6's check (#1990), each told by both media. The siege: "The
     // Broken Man" (57) and Jaime V of A Feast for Crows (site chapter 259; A
     // Wiki of Ice and Fire, Chapter 33). The surrender: "No One" (58) and
@@ -11201,7 +11368,7 @@ export const SEASON_1_PLACES: Record<
       it: 'La strada per la Valle ci passa sotto, in una gola così stretta che pochi uomini bastano a difenderla.',
       en: 'The road into the Vale passes beneath it, through a pass so narrow that a few men can hold it.',
     },
-    filedHere: [],
+    filedHere: ['donnel-waynwood'],
   },
   'moat-cailin': {
     form: 'fortress',
@@ -11214,7 +11381,7 @@ export const SEASON_1_PLACES: Record<
       it: 'Delle antiche fortificazioni restano in piedi solo poche torri, ma chi le tiene controlla la strada rialzata attraverso le paludi. Un esercito che sale da sud non può passare finché sono tenute contro di lui.',
       en: 'Only a few towers of the old fortress still stand, but whoever holds them commands the causeway through the swamps. An army coming up from the south cannot pass while they are held against it.',
     },
-    filedHere: [],
+    filedHere: ['wendel-manderly'],
     // Stage 6 (#1985), the books' first sight of it taken: Reek II of A Dance
     // with Dragons (site chapter 292; A Wiki of Ice and Fire, Chapter 20).
     // The show tells the same surrender in "The Mountain and the Viper"
@@ -11243,7 +11410,7 @@ export const SEASON_1_PLACES: Record<
       it: 'È la terra della Casa Mormont, nel mare a ovest del Nord. Il suo lord risponde agli Stark di Grande Inverno.',
       en: 'It is the land of House Mormont, in the sea west of the North. Its lord answers to the Starks of Winterfell.',
     },
-    filedHere: [],
+    filedHere: ['lyanna-mormont'],
     // Stage 6 (#1985), the show's alone: "The Broken Man" (episode 57; Game of
     // Thrones Wiki). No chapter goes there, so chapter 344 orders it.
     visits: [
@@ -11284,12 +11451,7 @@ export const SEASON_1_PLACES: Record<
     },
     // Season 2 visits it (#1469): "The Night Lands" and Theon I (site
     // chapter 85), Theon comes home.
-    filedHere: [
-      'balon-greyjoy',
-      'asha-greyjoy',
-      'victarion-greyjoy',
-      'wex-pyke',
-    ],
+    filedHere: ['balon-greyjoy', 'victarion-greyjoy'],
     visits: [
       {
         episode: 12,
@@ -11312,7 +11474,7 @@ export const SEASON_1_PLACES: Record<
       it: 'È la città portuale del Nord, alla foce di un fiume. Chi dal Nord vuole andare a sud per mare cerca una nave qui.',
       en: 'It is the North’s port city, at the mouth of a river. Anyone in the North who wants to go south by sea looks for a ship here.',
     },
-    filedHere: [],
+    filedHere: ['wylla-manderly'],
     // Stage 6 (#1985), the books' alone: Davos II of A Dance with Dragons
     // (site chapter 287; A Wiki of Ice and Fire, Chapter 15). No season-6
     // episode lists it; 53, at the same point of the stage, orders it.
@@ -11380,7 +11542,14 @@ export const SEASON_1_PLACES: Record<
     },
     // Season 2 visits it (#1469): "Garden of Bones" and Arya VI (site
     // chapter 100), the captives brought to the castle.
-    filedHere: ['tickler', 'chiswyck', 'weese', 'vargo-hoat'],
+    filedHere: [
+      'tickler',
+      'chiswyck',
+      'weese',
+      'vargo-hoat',
+      'qyburn',
+      'steelshanks-walton',
+    ],
     visits: [
       {
         episode: 14,
@@ -11495,18 +11664,17 @@ export const SEASON_1_PLACES: Record<
       it: 'È un grande lago nelle Terre dei Fiumi.',
       en: 'It is a great lake in the Riverlands.',
     },
-    filedHere: [],
-    // A Clash of Kings visits it (#1469): Arya IV (site chapter 88), Yoren's
-    // band in an abandoned town on its southern shore. The show's holdfast
-    // in episode 13 is not tied to the lake; episode 13 orders the visit.
+    filedHere: ['polliver', 'amory-lorch'],
+    // Both media visit it (#1469, #2391): Yoren's band in a holdfast by the
+    // lake, episode 13 (the Game of Thrones Wiki's Gods Eye page) and Arya IV
+    // (site chapter 88).
     visits: [
       {
         episode: 13,
         chapter: 88,
-        source: 'chapter',
         value: {
-          it: 'Il gruppo di reclute per i Guardiani della Notte guidato da Yoren si ripara in un villaggio abbandonato sulla riva meridionale del lago. Lì vengono attaccati da soldati Lannister.',
-          en: 'Yoren’s band of recruits for the Night’s Watch shelters in an empty town on the lake’s southern shore. Lannister soldiers attack them there.',
+          it: 'Il gruppo di reclute per i Guardiani della Notte guidato da Yoren si ripara in un fortino vicino al lago. Lì vengono attaccati da soldati Lannister.',
+          en: 'Yoren’s band of recruits for the Night’s Watch shelters in a holdfast by the lake. Lannister soldiers attack them there.',
         },
       },
     ],
@@ -11556,7 +11724,7 @@ export const SEASON_1_PLACES: Record<
       it: 'È una delle Città Libere, oltre il Mare Stretto.',
       en: 'It is one of the Free Cities, across the Narrow Sea.',
     },
-    filedHere: [],
+    filedHere: ['xhondo', 'brusco', 'lady-crane'],
     // The show's first visit (#1743): "The Laws of Gods and Men" (episode
     // 36). The books' Stannis never goes; their first visit is Arya's, at
     // 232 (#1838). Chapter 210, the trial the episode also tells, only
@@ -11627,7 +11795,7 @@ export const SEASON_1_PLACES: Record<
       it: 'È una delle Città Libere, oltre il Mare Stretto.',
       en: 'It is one of the Free Cities, across the Narrow Sea.',
     },
-    filedHere: [],
+    filedHere: ['quentyn-martell', 'widow-of-the-waterfront'],
     // #1838: the show's first visit, "High Sparrow" (episode 43), ordered at
     // Tyrion VI of A Dance with Dragons (site chapter 294). The episode lists
     // Tyrion VI and VII (299), and 299 is the books' own visit. #1989, the
@@ -11693,13 +11861,7 @@ export const SEASON_1_PLACES: Record<
     },
     // Season 2 visits it (#1469): "Garden of Bones" and Daenerys II (site
     // chapter 101), Daenerys let into the city.
-    filedHere: [
-      'xaro-xhoan-daxos',
-      'pyat-pree',
-      'malakho',
-      'strong-belwas',
-      'arstan-whitebeard',
-    ],
+    filedHere: ['strong-belwas', 'arstan-whitebeard'],
     visits: [
       {
         episode: 14,
@@ -11748,7 +11910,7 @@ export const SEASON_1_PLACES: Record<
       it: 'È la sede dei maestri, che servono i castelli del regno. Ne arrivano lettere e studi, come quelli sull’inverno che si avvicina.',
       en: 'It is the seat of the maesters, who serve the castles of the realm. Letters and findings come from it, such as those on the coming winter.',
     },
-    filedHere: [],
+    filedHere: ['marwyn'],
     // #1838: the first visit, the books' alone, Samwell V (site chapter
     // 271); episode 50, which orders Alleras and Marwyn, only orders it.
     // #1991: the show's own, "The Winds of Winter" (episode 60; Game of
@@ -11819,10 +11981,11 @@ export const SEASON_1_PLACES: Record<
       'melisandre',
       'davos-seaworth',
       'cressen',
-      'matthos-seaworth',
       'salladhor-saan',
       'selyse-baratheon',
       'shireen-baratheon',
+      'axell-florent',
+      'edric-storm',
     ],
     visits: [
       {
@@ -11885,7 +12048,7 @@ export const SEASON_1_PLACES: Record<
       it: 'Sono monti alti e selvaggi tra le Terre dei Fiumi e la Valle. La strada che li attraversa passa per passi alti e gole profonde.',
       en: 'They are high, wild mountains between the Riverlands and the Vale. The road across them goes through high passes and deep chasms.',
     },
-    filedHere: [],
+    filedHere: ['shagga'],
   },
   'green-fork': {
     form: 'river',
@@ -11947,6 +12110,6 @@ export const SEASON_1_PLACES: Record<
       it: 'È un bosco in una valle stretta delle Terre dei Fiumi. Tra i suoi alberi si può nascondere un esercito.',
       en: 'It is a wood in a narrow valley of the Riverlands. An army can hide among its trees.',
     },
-    filedHere: [],
+    filedHere: ['dacey-mormont', 'smalljon-umber'],
   },
 }

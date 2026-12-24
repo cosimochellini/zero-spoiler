@@ -1197,6 +1197,15 @@ const earlyExam: HunterSaga = {
           value: { it: 'Hunter, Maestro di piano', en: 'Hunter, Floor Master' },
         },
       ],
+      // His introduction before the match with Chrollo, chapter 351 (#2381).
+      epithet: [
+        {
+          episode: 148,
+          chapter: 351,
+          source: 'chapter',
+          value: { it: 'Il Tristo Mietitore', en: 'Grim Reaper' },
+        },
+      ],
       log: {
         it: 'Tonpa lo indica a Gon come un aspirante da evitare: l’anno prima è stato squalificato per aver attaccato un esaminatore. Si presenta di nuovo all’esame e punisce un uomo che gli va addosso senza chiedere scusa.',
         en: 'Tonpa points him out to Gon as an applicant to avoid: the previous year he was disqualified for attacking an examiner. He returns to the exam and punishes a man who bumps into him without apologizing.',

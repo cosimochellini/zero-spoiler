@@ -184,7 +184,7 @@ describe('the third stage’s visited places', () => {
 })
 
 describe('the third stage’s named-only places', () => {
-  it('files these places in season 3, with no one filed there', () => {
+  it('files these places in season 3, each with a dossier', () => {
     const places = season3.entries
       .filter(({ kind }) => kind === 'place')
       .map(({ id }) => id)
@@ -194,7 +194,7 @@ describe('the third stage’s named-only places', () => {
     )
 
     for (const { id } of NAMED) {
-      expect(SEASON_3_PLACES[id]?.filedHere, id).toStrictEqual([])
+      expect(SEASON_3_PLACES[id], id).toBeDefined()
     }
   })
 

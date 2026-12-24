@@ -4,7 +4,7 @@ import {
   type Redrawings,
   type Stroke,
 } from '~/data/art/stroke'
-import { ellipse, shadow } from '~/lib/svg/primitives'
+import { dots, ellipse, shadow } from '~/lib/svg/primitives'
 
 /**
  * Yunju's near foreleg standing, side on and facing left: the knee, the
@@ -89,6 +89,46 @@ const HAGYA_FOOT: Stroke[] = [
     role: 'ambient',
   },
   { d: 'M96 138 l6 -4 M100 146 l6 -4', role: 'ambient' },
+]
+
+/**
+ * Rental Pod in 3/4 view: a small slab like a music player, its far edge
+ * hatched, the receipt it prints, its end torn, in tint, and the display
+ * listing the names he may borrow from; the dot beside each, for the uses
+ * the device records, is the drawing's own reading. No button or wheel: no
+ * source read for it describes one.
+ */
+const RENTAL_POD: Stroke[] = [
+  ...moved(
+    [
+      { d: 'M8 0 H52 Q60 0 60 8 V88 Q60 96 52 96 H8 Q0 96 0 88 V8 Q0 0 8 0 Z' },
+      {
+        d: 'M4 1 L8 -4 Q9 -5 11 -5 H14 M46 -5 H59 Q67 -5 67 3 V83 Q67 87 64 90 L58 94 M58 2 L65 -3',
+      },
+      {
+        d: 'M14 -3 C13 -16 18 -28 14 -43 L19.3 -38 L24.6 -44 L30 -39 L35.3 -45 L40.6 -40 L46 -45 C50 -30 45 -16 46 -3 Z',
+        role: 'accent',
+      },
+      { d: 'M21 -30 H40 M21 -21 H35 M21 -12 H39', role: 'soft' },
+      {
+        d: 'M12 10 H48 Q51 10 51 13 V55 Q51 58 48 58 H12 Q9 58 9 55 V13 Q9 10 12 10 Z',
+      },
+      { d: 'M16 22 H34 M16 34 H38 M16 46 H31', role: 'soft' },
+      {
+        d: dots([
+          [44, 22],
+          [44, 34],
+          [44, 46],
+        ]),
+      },
+      {
+        d: 'M61 24 l5 -5 M61 40 l5 -5 M61 56 l5 -5 M61 72 l5 -5',
+        role: 'ambient',
+      },
+    ],
+    'translate(40 66) rotate(-10) scale(1.15)',
+  ),
+  shadow(84, 184, 48),
 ]
 
 /**
@@ -230,6 +270,13 @@ export const CHIMERA_ANT_SQUADS_DRAWINGS = {
 /** Their later stages, each with its true chapter pin. */
 export const chimeraAntSquadsRedrawn: Redrawings = {
   hagya: [
+    // Rental Pod, the device he borrows other people's Nen through, in each
+    // medium from its own showing: chapter 248, which episode 104 adapts,
+    // before the anime opens his record at 106. So an episode reader has it
+    // from the start, and a chapter reader keeps the foot until 248. None of
+    // the abilities he borrows is drawn.
+    { episode: 106, chapter: 248, source: 'episode', value: RENTAL_POD },
+    { episode: 106, chapter: 248, source: 'chapter', value: RENTAL_POD },
     // The same foot in its sandal laid on its side on the stone floor:
     // Morel's smoke fills Leol's lungs and he sinks and drowns, episode 107
     // / chapter 254. The wave he rides is his borrowed Nen, so it is not

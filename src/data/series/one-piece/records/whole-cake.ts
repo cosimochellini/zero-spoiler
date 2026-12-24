@@ -614,8 +614,8 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 802,
       name: { it: 'Edward Weeble', en: 'Edward Weevil' },
       summary: {
-        it: 'Un membro della Flotta dei Sette che si dice figlio di Barbabianca, forte come il vecchio da giovane, che si lascia dietro intere città spazzate via.',
-        en: 'A Warlord who says he is Whitebeard’s own son, as strong as the old man was when young, and who leaves whole towns blown away behind him.',
+        it: 'Un membro della Flotta dei Sette che si dice figlio di Barbabianca, un pirata che ricorda il vecchio da giovane e che trasforma un litigio da nulla in una strage.',
+        en: 'A Warlord who says he is Whitebeard’s own son, a pirate who recalls the old man in his youth, and whose petty quarrels turn into rampages.',
       },
       visual: { art: 'edward-weevil', tint: 'sand' },
     },
@@ -661,8 +661,8 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 806,
       name: { it: 'Zunisha', en: 'Zunesha' },
       summary: {
-        it: 'L’elefante millenario che porta Zo sulla schiena e due volte al giorno si fa la doccia con l’acqua di mare, facendo piovere pesci sulla città.',
-        en: 'The thousand-year-old elephant that carries Zou on its back and twice a day sprays seawater over itself, raining fish on the city.',
+        it: 'L’elefante millenario che porta Zo sulla schiena e due volte al giorno si fa la doccia, facendo piovere acqua e pesci sulla città.',
+        en: 'The thousand-year-old elephant that carries Zou on its back and twice a day showers itself, raining water and fish on the city.',
       },
       visual: { art: 'zunesha', tint: 'azure' },
     },
@@ -759,8 +759,8 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 843,
       name: { it: 'Zeus', en: 'Zeus' },
       summary: {
-        it: 'Una nuvola temporalesca viva, con un volto, che sta sulla mano sinistra di Big Mom e trasforma la sua rabbia in una tempesta sul mare.',
-        en: 'A living thundercloud with a face, who rides on Big Mom’s left hand and turns her anger into a storm over the sea.',
+        it: 'Una nuvola temporalesca viva, con un volto, che serve Big Mom e trasforma la sua rabbia in una tempesta sul mare.',
+        en: 'A living thundercloud with a face, who serves Big Mom and turns her anger into a storm over the sea.',
       },
       visual: { art: 'zeus', tint: 'azure' },
     },
@@ -771,8 +771,8 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 843,
       name: { it: 'Prometheus', en: 'Prometheus' },
       summary: {
-        it: 'Un sole vivo, con un volto, che sta sulla mano destra di Big Mom e dà calore alle tempeste che lei scatena quando si infuria.',
-        en: 'A living sun with a face, who rides on Big Mom’s right hand and lends his heat to the storms she calls up when she is angry.',
+        it: 'Un sole vivo, con un volto, che serve Big Mom e la aiuta a scatenare tempeste quando lei si infuria.',
+        en: 'A living sun with a face, who serves Big Mom and helps her call up storms when she is angry.',
       },
       visual: { art: 'prometheus', tint: 'vermilion' },
     },
@@ -783,8 +783,8 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 845,
       name: { it: 'Amande', en: 'Amande' },
       summary: {
-        it: 'Una donna altissima e pallida sotto un enorme cappello a tesa larga, uno dei nomi famosi che i principi del Germa riconoscono nell’esercito uscito dal castello per vendicare un comandante caduto.',
-        en: 'A very tall, pale woman under an enormous wide-brimmed hat, one of the famous names Germa’s princes pick out in the army marching from the chateau to avenge a fallen commander.',
+        it: 'Una donna altissima e pallida sotto un enorme cappello a tesa larga, uno dei nomi famosi che i principi del Germa riconoscono nell’esercito in marcia per vendicare un comandante caduto.',
+        en: 'A very tall, pale woman under an enormous wide-brimmed hat, one of the famous names Germa’s princes pick out in the army marching to avenge a fallen commander.',
       },
       visual: { art: 'amande', tint: 'azure' },
     },
@@ -795,8 +795,8 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 853,
       name: { it: 'Napoleon', en: 'Napoleon' },
       summary: {
-        it: 'Il bicorno rosa che Big Mom porta in testa, un cappello con occhi e bocca che risponde “Sì, mamma” ogni volta che lei lo chiama per nome.',
-        en: 'The pink bicorne Big Mom wears on her head, a hat with eyes and a mouth that answers “Yes, Mama” whenever she calls it by name.',
+        it: 'Il bicorno rosa che Big Mom porta in testa, un cappello vivo con occhi e bocca.',
+        en: 'The pink bicorne Big Mom wears on her head, a living hat with eyes and a mouth.',
       },
       visual: { art: 'napoleon', tint: 'flamingo' },
     },
@@ -807,8 +807,8 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 860,
       name: { it: 'Du Feld', en: 'Lu Feld' },
       summary: {
-        it: 'Il re degli strozzini della malavita, detto il Dio dell’abbondanza, che arriva al Tea Party di Big Mom in abito viola e pelliccia e scambia insulti già davanti al cancello.',
-        en: 'The Loan Shark King of the underworld, called the God of Fortune, who arrives at Big Mom’s Tea Party in a purple suit and a fur coat and trades insults at the gate.',
+        it: 'Il re degli strozzini della malavita, detto il Dio dell’abbondanza, che arriva al Tea Party di Big Mom in abito viola e pelliccia e comincia subito a scambiare insulti.',
+        en: 'The Loan Shark King of the underworld, called the God of Fortune, who arrives at Big Mom’s Tea Party in a purple suit and a fur coat and starts trading insults at once.',
       },
       visual: { art: 'lu-feld', tint: 'violet' },
     },
@@ -896,8 +896,8 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 907,
       name: { it: 'Tokikake', en: 'Tokikake' },
       summary: {
-        it: 'Un viceammiraglio della Marina con il cappello di feltro e il cappotto a quadri, che al Red Port si intromette scusandosi e scommette che Big Mom abbia già messo in conto una Marina sguarnita.',
-        en: 'A Marine vice admiral in a fedora and a checked coat, who at the Red Port cuts in with an apology and wagers that Big Mom has already counted on the Marines being short of men.',
+        it: 'Un viceammiraglio della Marina con il cappello di feltro e il cappotto a quadri, che al Red Port parla con Garp di due Imperatori che si alleano contro il nipote dello stesso Garp.',
+        en: 'A Marine vice admiral in a fedora and a checked coat, who at the Red Port talks with Garp about two Emperors joining forces against Garp’s grandson.',
       },
       visual: { art: 'tokikake', tint: 'ocher' },
     },
@@ -1364,7 +1364,7 @@ export const wholeCake: OnePieceSaga = {
       epithet: [{ episode: 786, value: { it: 'Big Mom', en: 'Big Mom' } }],
       devilFruit: [{ episode: 796, value: ['soul-soul-fruit'] }],
       bounty: [
-        { episode: 838, value: 500_000_000 },
+        { episode: 838, chapter: 868, value: 500_000_000 },
         { episode: 958, value: 4_388_000_000 },
       ],
     },
@@ -1721,8 +1721,8 @@ export const wholeCake: OnePieceSaga = {
       relationships: wholeCakeRelationships['charlotte-chiffon'],
       role: { it: 'Moglie di Capone Bege', en: 'Capone Bege’s wife' },
       log: {
-        it: 'È la ventiduesima figlia della famiglia Charlotte e la moglie di Capone Bege, e ha un figlio piccolo che ride quando il padre gli fa le smorfie. Quando uno degli uomini del marito punta un’arma contro Sanji, lei lo trascina fuori per un orecchio: se lo sposo si fa male, Big Mom farà saltare la testa di Bege.',
-        en: 'She is the 22nd daughter of the Charlotte family and Capone Bege’s wife, with a small son who laughs when his father pulls faces at him. When one of her husband’s men aims a gun at Sanji, she drags him out by the ear: if the groom is harmed, Big Mom will have Bege’s head.',
+        it: 'È la ventiduesima figlia della famiglia Charlotte e la moglie di Capone Bege, e ha un figlio piccolo che ride quando il padre gli fa le smorfie. Quando uno degli uomini del marito punta un’arma contro Sanji, lei lo trascina fuori per un orecchio: chi fa del male allo sposo la paga cara.',
+        en: 'She is the 22nd daughter of the Charlotte family and Capone Bege’s wife, with a small son who laughs when his father pulls faces at him. When one of her husband’s men aims a gun at Sanji, she drags him out by the ear: harming the groom has a price.',
       },
       // Named and captioned at 795 (chapter 834); the likeness to Lola and
       // Pound's wish to see her are 797.
@@ -2169,7 +2169,12 @@ export const wholeCake: OnePieceSaga = {
         it: 'Cavalca una bestia simile a un coccodrillo alla testa di una banda di pirati che, su un’isola strana, dà la caccia a un samurai. I suoi uomini lo chiamano Sheepshead-sama, ed è sempre pronto a uccidere chi ha davanti. Quando combatte le sue mani diventano corna ricurve di montone, e sulla schiena porta una spada.',
         en: 'He rides a crocodile-like mount at the head of a band of pirates hunting a samurai across a strange island. His men call him Sheepshead-sama, and he is quick to kill whoever stands in his way. When he fights, his hands turn into a ram’s curled horns, and he carries a sword on his back.',
       },
-      status: [{ episode: 739, value: 'unknown' }],
+      status: [
+        { episode: 739, value: 'unknown' },
+        { episode: 772, chapter: 819, value: 'alive' },
+        // Ch 821 / ep 774: Zunesha throws the fleet he sails with into the sea.
+        { episode: 774, chapter: 821, value: 'unknown' },
+      ],
       affiliation: [
         {
           episode: 739,
@@ -2211,8 +2216,8 @@ export const wholeCake: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Nei rapporti della Marina ha già annientato sedici ciurme di vecchi alleati di Barbabianca, e ogni volta una lite finisce con l’intera città spazzata via e centinaia di vittime. È un membro della Flotta dei Sette, e la Marina si chiede quanto a lungo potrà chiudere un occhio. Dice di essere il vero figlio di Barbabianca, un titolo a cui molti non credono; sulla sua forza invece nessuno ha dubbi, e un ammiraglio lo paragona a Barbabianca da giovane.',
-        en: 'By the Marines’ reports he has already wiped out sixteen crews of Whitebeard’s old allies, and each time a quarrel ends with the whole town blown away and hundreds of casualties. He is one of the Seven Warlords, and the Marines wonder how long they can look away. He says he is Whitebeard’s own son, a title many people doubt; nobody doubts his strength, and an admiral compares him to the young Whitebeard.',
+        it: 'Nei rapporti della Marina ha già annientato sedici ciurme di vecchi alleati di Barbabianca, ogni volta per un litigio da nulla degenerato in strage, e nell’ultima i morti sono stati seicento. È un membro della Flotta dei Sette, e nella Marina c’è chi si chiede se si possa ancora chiudere un occhio. Dice di essere il vero figlio di Barbabianca, un titolo a cui molti non credono; sulla sua forza invece nessuno ha dubbi, e un ammiraglio lo paragona a Barbabianca da giovane.',
+        en: 'By the Marines’ reports he has already wiped out sixteen crews of Whitebeard’s old allies, each time over a petty quarrel that turned into a rampage, and the latest left six hundred dead. He is one of the Seven Warlords, and a Marine wonders whether they can still look away. He says he is Whitebeard’s own son, a title many people doubt; nobody doubts his strength, and an admiral compares him to the young Whitebeard.',
       },
       status: [
         { episode: 751, value: 'alive' },
@@ -2238,18 +2243,19 @@ export const wholeCake: OnePieceSaga = {
       epithet: [
         {
           episode: 752,
+          chapter: 802,
           value: { it: 'Barbabianca Jr.', en: 'Whitebeard Jr.' },
         },
       ],
-      bounty: [{ episode: 752, value: 480_000_000 }],
+      bounty: [{ episode: 752, chapter: 802, value: 480_000_000 }],
     },
     'bakkin': {
       relationships: wholeCakeRelationships.bakkin,
       chronicle: wholeCakeChronicles.bakkin,
       role: { it: 'Madre di Edward Weeble', en: 'Mother of Edward Weevil' },
       log: {
-        it: 'È una vecchietta minuscola con gli occhiali da sole e il cappello verde, e dice al figlio, un membro della Flotta dei Sette, che lui è l’unico vero figlio di Barbabianca e lei la donna che Barbabianca amava. Per provarlo gli mostra una foto del vecchio, lo sgrida e lo perdona nello stesso momento. La vendetta per lei è tempo perso, perché non rende nemmeno un berry, mentre la fortuna di un Imperatore morto aspetta il suo legittimo erede.',
-        en: 'She is a tiny old woman in sunglasses and a green hat, and she tells her son, a Warlord, that he is the one true son of Whitebeard and she the woman Whitebeard loved. She holds up a picture of the old man to prove it, and scolds her boy and forgives him in the same breath. Revenge, to her, is a waste of time, since it earns not a single berry, while a dead Emperor’s fortune is waiting for its rightful heir.',
+        it: 'È una vecchietta minuscola con gli occhiali da sole e il cappello verde, e dice al figlio, un membro della Flotta dei Sette, che lui è l’unico vero figlio di Barbabianca e lei la donna che Barbabianca amava. Per provarlo gli mostra una foto del vecchio. La vendetta per lei è tempo perso, perché non rende nemmeno un berry, mentre la fortuna di un Imperatore morto aspetta il suo legittimo erede.',
+        en: 'She is a tiny old woman in sunglasses and a green hat, and she tells her son, a Warlord, that he is the one true son of Whitebeard and she the woman Whitebeard loved. She holds up a picture of the old man to prove it. Revenge, to her, is a waste of time, since it earns not a single berry, while a dead Emperor’s fortune is waiting for its rightful heir.',
       },
       status: [{ episode: 752, chapter: 802, value: 'alive' }],
       affiliation: [
@@ -2278,8 +2284,8 @@ export const wholeCake: OnePieceSaga = {
         en: 'The elephant that carries Zou',
       },
       log: {
-        it: 'L’intero paese dei mink viaggia sulla sua schiena, foresta e città comprese, e cammina sul mare da mille anni. Due volte al giorno si spruzza addosso acqua di mare, e l’ondata che si abbatte sul paese viene filtrata nel cuore della città e passa negli acquedotti come acqua da bere per tutta la nazione. I pesci che cadono con l’acqua sfamano i mink, e la loro foresta e la loro città sono fatte per reggere il diluvio.',
-        en: 'The whole country of the minks rides on its back, forest and city alike, and it has been walking the sea for a thousand years. Twice a day it sprays seawater over itself, and the flood that crashes down is filtered at the heart of the city into aqueducts that carry drinking water to the whole nation. The fish that fall with the water keep the minks fed, and their forest and town are built to take the downpour.',
+        it: 'L’elefante cammina sul mare da mille anni e porta sulla schiena l’intero paese dei mink, foresta e città comprese. Due volte al giorno si spruzza l’acqua addosso, e l’ondata che si abbatte sul paese finisce negli acquedotti e diventa acqua da bere. I pesci che cadono con l’acqua sfamano i mink.',
+        en: 'The elephant has been walking the sea for a thousand years, with the whole country of the minks on its back, forest and city alike. Twice a day it sprays water over itself, and the flood that crashes down runs into aqueducts and becomes drinking water. The fish that fall with it keep the minks fed.',
       },
       status: [{ episode: 755, chapter: 806, value: 'alive' }],
       affiliation: [{ episode: 755, chapter: 806, value: ZOU }],
@@ -2292,8 +2298,8 @@ export const wholeCake: OnePieceSaga = {
         en: 'Captain of the Musketeers',
       },
       log: {
-        it: 'È il capitano dei Moschettieri del duca e fa ogni cosa a tutta forza. Non sopporta niente di dolce, parole comprese: butta in un burrone senza fondo i mink che ne parlano davanti a lui. Quando Wanda gli presenta i pirati che hanno salvato il suo paese, si inchina subito e li ringrazia. Poi li fa entrare dal duca.',
-        en: 'He is captain of the duke’s Musketeers and does everything at full power. He cannot stand anything sweet, words included: he throws the minks who talk of it in front of him into a bottomless ravine. When Wanda presents the pirates who saved his country, he bows at once and thanks them. Then he shows them in to the duke.',
+        it: 'È il capitano dei Moschettieri del duca e fa ogni cosa a tutta forza. Non sopporta niente di dolce, parole comprese: butta in un burrone i mink che ne parlano davanti a lui. Quando Wanda gli presenta i pirati che hanno salvato il suo paese, si inchina subito e li ringrazia. Poi li fa entrare dal duca.',
+        en: 'He is captain of the duke’s Musketeers and does everything at full power. He cannot stand anything sweet, words included: he throws the minks who talk of it in front of him into a ravine. When Wanda presents the pirates who saved his country, he bows at once and thanks them. Then he shows them in to the duke.',
       },
       status: [{ episode: 758, chapter: 808, value: 'alive' }],
       affiliation: [
@@ -2308,7 +2314,11 @@ export const wholeCake: OnePieceSaga = {
       ],
       origin: [{ episode: 758, chapter: 808, place: 'zou', value: ZOU }],
       epithet: [
-        { episode: 758, value: { it: 'A tutta forza', en: 'Full Power' } },
+        {
+          episode: 758,
+          chapter: 808,
+          value: { it: 'A tutta forza', en: 'Full Power' },
+        },
       ],
     },
     'gotti': {
@@ -2319,8 +2329,8 @@ export const wholeCake: OnePieceSaga = {
         en: 'Fire Tank Pirates hit man',
       },
       log: {
-        it: 'Naviga con i Pirati Fire Tank ed è un omone con l’avambraccio destro sostituito da una mitragliatrice a tre canne, che spara tirando una catena. Chi insulta un compagno deve vedersela con lui, e lui lo dice in poche parole: quello che si dice di lui non gli importa, ma a chi offende un amico non la perdona. Una sola donna a bordo lo ferma con un grido, e lui le chiede scusa con l’orecchio stretto fra le sue dita.',
-        en: 'He sails with the Fire Tank Pirates, a very big man whose right forearm has been replaced by a three-barrelled gun fired with a pull chain. Anyone who insults a crewmate has him to deal with, and he says so in few words: what is said about him does not matter, but he will not forgive an insult to a friend. One woman on board can stop him with a shout, and he begs her pardon with his ear pinched in her fingers.',
+        it: 'Naviga con i Pirati Fire Tank ed è un omone con l’avambraccio destro sostituito da una mitragliatrice a tre canne, che spara tirando una catena. Chi manca di rispetto a un compagno deve vedersela con lui. Una sola donna a bordo riesce a bloccarlo e a trascinarlo via per un orecchio.',
+        en: 'He sails with the Fire Tank Pirates, a very big man whose right forearm has been replaced by a three-barrelled gun fired with a pull chain. Anyone who is rude to a crewmate has him to deal with. One woman on board can stop him and drag him off by the ear.',
       },
       status: [{ episode: 783, value: 'alive' }],
       affiliation: [
@@ -2338,8 +2348,8 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles.pound,
       role: { it: 'Ex marito di Big Mom', en: 'Big Mom’s ex-husband' },
       log: {
-        it: 'Si è sepolto fino al collo nella Foresta della Seduzione perché gli piace starci, e chiede succo di mela a chiunque gli passi davanti di corsa. Sa come funziona Totto Land perché un tempo è stato il marito di Linlin, che lo ha cacciato appena sono nate le loro due figlie. Non vuole avere parte nella battaglia di nessuno: vuole soltanto rivedere le figlie e fare loro gli auguri.',
-        en: 'He has buried himself up to the neck in the Seducing Woods because he likes it there, and asks everyone who runs past him for apple juice. He knows how Totto Land works because he was once married to Linlin, who threw him out as soon as their two daughters were born. He wants no part in anybody’s fight: all he wants is to see his daughters again and tell them congratulations.',
+        it: 'Si è sepolto fino al collo nella Foresta della Seduzione perché gli piace starci, e chiede succo di mela a chiunque gli passi davanti di corsa. Sa come funziona Totto Land perché un tempo è stato il marito di Linlin, che lo ha cacciato dopo che avevano avuto due figlie. Non vuole avere parte nella battaglia di nessuno: vuole soltanto rivedere le figlie e fare loro gli auguri.',
+        en: 'He has buried himself up to the neck in the Seducing Woods because he likes it there, and asks everyone who runs past him for apple juice. He knows how Totto Land works because he was once married to Linlin, who cast him off after they had two daughters. He wants no part in anybody’s fight: all he wants is to see his daughters again and tell them congratulations.',
       },
       status: [
         { episode: 797, chapter: 836, value: 'alive' },
@@ -2357,6 +2367,7 @@ export const wholeCake: OnePieceSaga = {
         },
         {
           episode: 857,
+          chapter: 884,
           value: {
             it: 'Venticinquesimo ex marito di Big Mom; padre di Laura e Chiffon',
             en: 'Big Mom’s twenty-fifth ex-husband; father of Lola and Chiffon',
@@ -2372,8 +2383,8 @@ export const wholeCake: OnePieceSaga = {
         en: 'Big Mom Pirates swordswoman',
       },
       log: {
-        it: 'Marcia nell’esercito che Big Mom fa uscire dal castello dopo la caduta di un comandante, una donna altissima e magrissima con il volto che sparisce sotto una tesa enorme e una lunga spada in mano. I principi del Germa la riconoscono subito: è la Donna Demoniaca, uno dei nomi famosi di quella colonna. Si chiedono quanto facciano tutte quelle taglie messe insieme.',
-        en: 'She marches in the army Big Mom sends out of the chateau after a commander has fallen, a very tall, very thin woman whose face vanishes under an enormous brim, a long sword in her hand. Germa’s princes know her at once: she is the Demon Lady, one of the famous names in that column. They wonder what all those bounties add up to.',
+        it: 'Marcia nell’esercito che Big Mom manda in campo dopo la caduta di un comandante, una donna altissima e magrissima con il volto che sparisce sotto una tesa enorme e una lunga spada in mano. I principi del Germa la riconoscono subito: è la Donna Demoniaca, uno dei nomi famosi di quella colonna, tutti con una taglia alta.',
+        en: 'She marches in the army Big Mom sends out after a commander has fallen, a very tall, very thin woman whose face vanishes under an enormous brim, a long sword in her hand. Germa’s princes know her at once: she is the Demon Lady, one of the famous names in that column, each with a high bounty.',
       },
       status: [{ episode: 809, value: 'alive' }],
       affiliation: [
@@ -2383,6 +2394,7 @@ export const wholeCake: OnePieceSaga = {
         },
         {
           episode: 849,
+          chapter: 877,
           value: {
             it: 'Pirati di Big Mom, ministra di Nuts Island',
             en: 'Big Mom Pirates, minister of Nuts Island',
@@ -2390,6 +2402,7 @@ export const wholeCake: OnePieceSaga = {
         },
         {
           episode: 859,
+          chapter: 885,
           value: {
             it: 'Pirati di Big Mom, ministra di Nuts Island; figlia di Big Mom',
             en: 'Big Mom Pirates, minister of Nuts Island; Big Mom’s daughter',
@@ -2411,10 +2424,14 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles['charlotte-opera'],
       role: { it: 'Ministro della panna montata', en: 'Minister of cream' },
       log: {
-        it: 'È il ministro della panna montata di Totto Land, un uomo enorme su due gambe cortissime, con la barba e le braccia coperte di panna, e chiude ogni frase con un «fa». Quando uno Sweet Commander piomba sconfitto contro il castello, è lui a chiedersi da dove sia volato e a capire che Cappello di Paglia dev’essere lì vicino. Fa suonare subito l’allarme, e la capitale gli si svuota intorno.',
-        en: 'He is the minister of cream of Totto Land, a huge man on two tiny legs, beard and arms covered in cream, and he ends every sentence with a “fa”. When a Sweet Commander crashes beaten into the castle, he is the one who asks where he flew in from and works out that Straw Hat must be close by. He has the alarm sounded at once, and the capital empties around him.',
+        it: 'È il ministro della panna montata di Totto Land, un uomo enorme su due gambe cortissime, con la barba e le braccia coperte di panna, e chiude ogni frase con un «fa». Quando uno Sweet Commander piomba sconfitto contro il castello, capisce con un fratello e una sorella che dev’essere stato Cappello di Paglia e mette Sweet City in stato d’allarme.',
+        en: 'He is the minister of cream of Totto Land, a huge man on two tiny legs, beard and arms covered in cream, and he ends every sentence with a “fa”. When a Sweet Commander crashes beaten into the castle, he and two of his siblings work out that Straw Hat must be behind it and put Sweet City on alert.',
       },
-      status: [{ episode: 806, value: 'unknown' }],
+      status: [
+        { episode: 806, chapter: 843, value: 'alive' },
+        // Ch 873 / ep 844: Big Mom pulls out his lifespan; fate unknown.
+        { episode: 844, chapter: 873, value: 'unknown' },
+      ],
       affiliation: [
         {
           episode: 806,
@@ -2431,8 +2448,8 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles['charlotte-compote'],
       role: { it: 'Ministra della frutta', en: 'Minister of fruit' },
       log: {
-        it: 'È la figlia maggiore di Big Mom e la ministra della frutta di Totto Land, e al tea party per le nozze di una sorella siede con il resto della famiglia. Dall’alto del muro, uno degli uomini di Bege la nomina subito dopo il primogenito, tra i fratelli e le sorelle che definisce mostri a non finire. Rassicuranti finché stanno dalla tua parte, dice, da far gelare il sangue se diventano nemici.',
-        en: 'She is Big Mom’s eldest daughter and the minister of fruit of Totto Land, and at the tea party for a sister’s wedding she sits with the rest of the family. From the top of the wall one of Bege’s men names her right after the eldest son, among the brothers and sisters he calls more monsters than he can count. Reassuring while they are on your side, he says, and chilling once they are enemies.',
+        it: 'È la figlia maggiore di Big Mom e la ministra della frutta di Totto Land, e al tea party per le nozze di una sorella siede con il resto della famiglia. Dall’alto del muro, uno degli uomini di Bege la nomina tra gli invitati e avverte che gente così non è certo da avere come nemica.',
+        en: 'She is Big Mom’s eldest daughter and the minister of fruit of Totto Land, and at the tea party for a sister’s wedding she sits with the rest of the family. From the top of the wall one of Bege’s men names her among the guests and warns that people like these are not enemies anyone would want.',
       },
       status: [{ episode: 831, chapter: 861, value: 'unknown' }],
       affiliation: [
@@ -2445,7 +2462,7 @@ export const wholeCake: OnePieceSaga = {
           },
         },
       ],
-      origin: [{ episode: 831, value: TOTTO_LAND }],
+      origin: [{ episode: 831, chapter: 861, value: TOTTO_LAND }],
     },
     'charlotte-nusstorte': {
       relationships: wholeCakeRelationships['charlotte-nusstorte'],
@@ -2561,8 +2578,8 @@ export const wholeCake: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'È una nuvola temporalesca viva che fluttua accanto a Big Mom, una delle cose a cui lei ha dato voce e volto, e quando lei si infuria la tempesta è lui. Quando uno dei suoi Sweet Commander fu sconfitto, si racconta, lei scatenò un cielo che affondò in pochi istanti le navi nemiche, con lui sulla mano sinistra e Prometheus, un sole vivo, sulla destra. Durante i suoi capricci sa che è inutile provare a calmarla: non sente nessuno.',
-        en: 'He is a living thundercloud who floats at Big Mom’s side, one of the things she has given a voice and a face to, and when she is angry he is the storm. When a Sweet Commander of hers was beaten, the story goes, she called up a sky that sank the enemy’s ships in moments, with him on her left hand and Prometheus, a living sun, on her right. During her tantrums he knows better than to try to talk her down: she cannot hear anyone.',
+        it: 'È una nuvola temporalesca viva che fluttua accanto a Big Mom, una delle cose a cui lei ha dato voce e volto, e quando lei si infuria la tempesta è lui. Quando uno dei suoi Sweet Commander fu sconfitto, si racconta, la tempesta di Big Mom travolse subito i nemici, e a scatenarla c’erano lui e Prometheus, un sole vivo.',
+        en: 'He is a living thundercloud who floats at Big Mom’s side, one of the things she has given a voice and a face to, and when she is angry he is the storm. When a Sweet Commander of hers was beaten, the story goes, her storm wrecked the enemy at once, with him and Prometheus, a living sun, behind it.',
       },
       status: [{ episode: 806, value: 'alive' }],
       affiliation: [
@@ -2611,8 +2628,8 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles.prometheus,
       role: { it: 'Homie sole di Big Mom', en: 'Big Mom’s sun homie' },
       log: {
-        it: 'È un sole vivo, una palla di fuoco con un volto, una delle cose a cui Big Mom ha dato voce, e non risponde a nessun altro. Quando uno dei suoi Sweet Commander fu sconfitto, si racconta, la sua tempesta affondò in pochi istanti le navi nemiche, con la nuvola del tuono Zeus sulla mano sinistra e lui sulla destra. Quando lei travolge la città in preda alla furia, lui la supplica di fermarsi.',
-        en: 'He is a living sun, a ball of fire with a face, one of the things Big Mom has given a voice to, and he answers to nobody else. When a Sweet Commander of hers was beaten, the story goes, her storm sank the enemy’s ships in moments, with Zeus the thundercloud on her left hand and him on her right. During her rampage through the city he begs her to stop.',
+        it: 'È un sole vivo, una palla di fuoco con un volto, una delle cose a cui Big Mom ha dato voce. Quando uno dei suoi Sweet Commander fu sconfitto, si racconta, la tempesta di Big Mom travolse subito i nemici, e a scatenarla c’erano la nuvola del tuono Zeus e lui. Quando lei travolge la città in preda alla furia, lui cerca di fermarla.',
+        en: 'He is a living sun, a ball of fire with a face, one of the things Big Mom has given a voice to. When a Sweet Commander of hers was beaten, the story goes, her storm wrecked the enemy at once, with Zeus the thundercloud and him behind it. During her rampage through the city he tries to stop her.',
       },
       status: [
         { episode: 806, value: 'alive' },
@@ -2634,8 +2651,8 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles.napoleon,
       role: { it: 'Homie bicorno di Big Mom', en: 'Big Mom’s bicorne homie' },
       log: {
-        it: 'È il bicorno rosa che Big Mom porta in testa, un cappello con occhi e bocca, e parla come tutti gli altri suoi homie. Quando lei travolge la città in preda alla furia, cerca di convincerla a non distruggere tutto. Quando nella Stanza del Tesoro lei affronta un intruso, lo chiama per nome insieme alla sua nuvola e al suo sole, e lui risponde subito: “Sì, mamma.”',
-        en: 'He is the pink bicorne Big Mom wears on her head, a hat with eyes and a mouth, and he talks like the rest of her homies. During her rampage through the city he tries to talk her out of destroying the place. When she faces an intruder in the Room of Treasure she calls him by name alongside her thundercloud and her sun, and he answers at once: “Yes, Mama.”',
+        it: 'È il bicorno rosa che Big Mom porta in testa, un cappello con occhi e bocca, ed è una delle cose vive che la servono. È sulla sua testa quando lei entra nella Stanza del Tesoro per affrontare un intruso.',
+        en: 'He is the pink bicorne Big Mom wears on her head, a hat with eyes and a mouth, and one of the living things that serve her. He is on her head when she comes into the Room of Treasure to face an intruder.',
       },
       status: [
         { episode: 816, chapter: 853, value: 'alive' },
@@ -2661,8 +2678,8 @@ export const wholeCake: OnePieceSaga = {
         en: 'Loan Shark King of the underworld',
       },
       log: {
-        it: 'È uno dei pezzi grossi della malavita, il re degli strozzini, e lo chiamano il Dio dell’abbondanza. Arriva al Tea Party di Big Mom con gli ultimi invitati, chiede ad alta voce perché mai sia stato invitato anche un becchino e si unisce al coro che loda la scala mobile di caramelle che li porta su. Chiude le frasi con un piccolo «nen», e varcato il cancello osserva che quel posto ha sempre un aspetto delizioso.',
-        en: 'He is one of the bosses of the underworld, the Loan Shark King, and they call him the God of Fortune. He comes to Big Mom’s Tea Party with the last of the guests, asks out loud why an undertaker was invited at all, and joins the chorus praising the candy escalator that carries them up. He ends his sentences with a little “nen”, and once through the gate he remarks that the place always looks good enough to eat.',
+        it: 'È uno dei pezzi grossi della malavita, il re degli strozzini, e lo chiamano il Dio dell’abbondanza. Arriva al Tea Party di Big Mom con un gruppo di ospiti della malavita, scambia insulti con un becchino all’ingresso e sale alla festa su una scala mobile di caramelle.',
+        en: 'He is one of the bosses of the underworld, the Loan Shark King, and they call him the God of Fortune. He comes to Big Mom’s Tea Party with a group of underworld guests, trades insults with an undertaker on the way in, and rides up to the party on a candy escalator.',
       },
       status: [{ episode: 830, chapter: 860, value: 'alive' }],
       affiliation: [
@@ -2678,6 +2695,7 @@ export const wholeCake: OnePieceSaga = {
       epithet: [
         {
           episode: 830,
+          chapter: 860,
           value: { it: 'Dio dell’abbondanza', en: 'God of Fortune' },
         },
       ],
@@ -2687,8 +2705,8 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles.jorul,
       role: { it: 'Eroe dei giganti', en: 'Hero of the giants' },
       log: {
-        it: 'Nel ricordo è uno dei due ex capitani dei Pirati Guerrieri Giganti, un eroe a cui ogni gigante guarda con rispetto, con una barba che cade fino a terra come l’acqua. Loda i giovani che non smettono di allenarsi da guerrieri e va alla Casa delle Pecore con il vecchio compagno a prendere i bambini per la semla prima del digiuno. Al banchetto è lui a guidare il villaggio nel ringraziare il sole per i suoi bambini.',
-        en: 'In the memory he is one of the two former captains of the Giant Warrior Pirates, a hero every giant looks up to, with a beard that falls to the ground like water. He praises the young ones who keep training as warriors, and comes to the Sheep’s House with his old comrade to fetch the children for semla before the fast. At the feast it is he who leads the village in thanking the sun for its children.',
+        it: 'Nel ricordo è uno dei due ex capitani dei Pirati Guerrieri Giganti, un eroe a cui ogni gigante guarda con rispetto, con una barba che cade fino a terra come l’acqua. Arriva al villaggio con il vecchio compagno per dividere la semla con i bambini della Casa delle Pecore prima del digiuno.',
+        en: 'In the memory he is one of the two former captains of the Giant Warrior Pirates, a hero every giant looks up to, with a beard that falls to the ground like water. He comes into the village with his old comrade to share semla with the children of the Sheep’s House before the fast.',
       },
       status: [
         { episode: 836, chapter: 866, value: 'unknown' },
@@ -2717,6 +2735,7 @@ export const wholeCake: OnePieceSaga = {
       epithet: [
         {
           episode: 836,
+          chapter: 866,
           value: { it: 'Barba di Cascata', en: 'Waterfall Beard' },
         },
       ],
@@ -2726,8 +2745,8 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles.gion,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
-        it: 'È un viceammiraglio del quartier generale della Marina, conosciuta come Momousagi, e porta il cappotto sulle spalle come un mantello. Al Red Port, mentre la Reverie tiene la Marina occupata a scortare i reali, chiama Garp «Garp-chan» e lo rimprovera perché ride mentre due Imperatori danno la caccia a suo nipote. Riferisce la risposta di Sakazuki, che Wano è fuori dalla loro giurisdizione, e ammette di non aver mai pensato che Cappello di Paglia sarebbe diventato così grande.',
-        en: 'She is a vice admiral of Marine Headquarters, known as Momousagi, and wears her coat over her shoulders like a cape. At the Red Port, while the Reverie keeps the Marines busy guarding royalty, she calls Garp “Garp-chan” and tells him off for laughing while two Emperors go after his grandson. She passes on Sakazuki’s answer, that Wano lies outside their jurisdiction, and admits she never thought Straw Hat would grow so big.',
+        it: 'È un viceammiraglio del quartier generale della Marina, conosciuta come Momousagi, e porta il cappotto sulle spalle come un mantello. Al Red Port rimprovera Garp perché non si preoccupa mentre due Imperatori danno la caccia a suo nipote. La Marina non interverrà, perché Wano è fuori dalla sua giurisdizione.',
+        en: 'She is a vice admiral of Marine Headquarters, known as Momousagi, and wears her coat over her shoulders like a cape. At the Red Port she tells Garp off for not worrying while two Emperors go after his grandson. The Marines will not step in, since Wano lies outside their jurisdiction.',
       },
       status: [{ episode: 887, value: 'alive' }],
       affiliation: [
@@ -2743,8 +2762,8 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles.tokikake,
       role: { it: 'Viceammiraglio della Marina', en: 'Marine vice admiral' },
       log: {
-        it: 'È un viceammiraglio del quartier generale della Marina, conosciuto come Chaton, con un cappello di feltro e un cappotto a quadri. Al Red Port si intromette nella discussione di Gion chiedendo scusa, e dice che Big Mom ha di sicuro messo in conto una Marina a corto di uomini per via della Reverie. Chiama Sakazuki «il capo» e ricorda a Garp chi ha messo più scompiglio a Marineford: suo nipote.',
-        en: 'He is a vice admiral of Marine Headquarters, known as Chaton, in a fedora and a coat with a checked pattern. At the Red Port he cuts into Gion’s argument with an apology and says Big Mom has surely counted on the Reverie leaving the Marines short of men. He calls Sakazuki “the boss”, and reminds Garp who stirred up Marineford the most: his own grandson.',
+        it: 'È un viceammiraglio del quartier generale della Marina, conosciuto come Chaton, con un cappello di feltro e un cappotto a quadri. Al Red Port discute con Garp e Gion della possibilità che due Imperatori si alleino per uccidere il nipote di Garp, e resta per lo più tranquillo.',
+        en: 'He is a vice admiral of Marine Headquarters, known as Chaton, in a fedora and a coat with a checked pattern. At the Red Port he discusses with Garp and Gion whether two Emperors will join forces to kill Garp’s grandson, and he stays mostly relaxed about it.',
       },
       status: [{ episode: 887, value: 'alive' }],
       affiliation: [

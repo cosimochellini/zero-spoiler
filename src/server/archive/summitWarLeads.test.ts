@@ -272,7 +272,7 @@ const STORIES = [
     episode: 1079,
     chapter: 1052,
   },
-  { owner: 'x-drake', en: 'The Prince says no', episode: 1090, chapter: 1061 },
+  { owner: 'x-drake', en: 'Grus says no', episode: 1090, chapter: 1061 },
   { owner: 'x-drake', en: 'Leave me alone', episode: 1150, chapter: 1117 },
   { owner: 'urouge', en: 'Eleven rookies', episode: 392, chapter: 498 },
   {

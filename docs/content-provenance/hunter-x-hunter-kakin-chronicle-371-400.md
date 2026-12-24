@@ -41,11 +41,15 @@ its corrections are listed below.
   the Xi-Yu underboss (404), the Heil-Ly boss (405), the Xi-Yu boss (410), the
   Hunter guarding Woble (412), the maid of chapter 371 (412), Zhang Lei's two
   guards (402), Benjamin's soldiers and guard captain (402–417) and the Supreme
-  Magistrate (404). Names the wiki gives that have no record are left out too:
-  Tserriednich's bodyguard and her colleague, the Heil-Ly hitman of chapters
-  378–393, Momoze's killer, the king and his butler, the Cha-R boss, consigliere
-  and men, Camilla's curse leader, Tyson's flirtatious guard, the old man of
-  Room 3101 and the Heil-Ly members named only in passing.
+  Magistrate (404). Names the wiki gives that had no record are left out too.
+  These have one now: the king (`nasubi-hui-guo-rou`, 340) and his butler Nugui
+  (349), both #1141; Momoze's killer Tuffdy (372), Tserriednich's bodyguard
+  Theta (374), the Heil-Ly hitman Luini of chapters 378–393 (378), and the Cha-R
+  boss Brocco Li (378), consigliere Ittoku (379) and men Sun-Bin (377) and
+  Tsudonke (380), all #1143; and Theta's colleague Salkov (386, #1144). These
+  still have none: Camilla's curse leader (Sarahell) and the old man of Room
+  3101 (Gateaume). Tyson's flirtatious guard and the Heil-Ly members named only
+  in passing are not identified here.
 - Major beats only (owner, 2026-11-07). A returning character with only an
   appearance in the window gets no story: Luzurus, Marayam, Woble, Duazul, Unma,
   Tang Zhao Li, Vincent, Kalluto, Killua, Botobai and Ginta. Kalluto, Botobai

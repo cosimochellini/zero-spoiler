@@ -53,7 +53,28 @@ export const PLACE_DOSSIERS: Record<string, PlaceDossier<HunterVocabulary>> = {
       it: 'Un’isola tranquilla di barche da pesca, con un porto, un paese e alle spalle la foresta dove Gon pesca e gioca. Il giorno in cui parte per l’esame, tutto il paese scende al porto a salutarlo.',
       en: 'A quiet island of fishing boats, with a harbour, a town and the forest behind it where Gon fishes and plays. On the day he leaves for the exam, the whole town comes down to the harbour to see him off.',
     },
-    filedHere: ['gon-freecss', 'mito-freecss'],
+    filedHere: ['gon-freecss', 'mito-freecss', 'noko', 'kon', 'kite'],
+    visits: [
+      // Gon home with Killua, ch 64 and episode 37.
+      {
+        episode: 37,
+        chapter: 64,
+        value: {
+          it: 'Gon torna a casa con Killua. Nella foresta gli propone di viaggiare insieme mentre cerca suo padre.',
+          en: 'Gon comes home with Killua. In the forest he suggests they travel together while he looks for his father.',
+        },
+      },
+      // Gon back with Mito, ch 345; no episode adapts it.
+      {
+        episode: 148,
+        chapter: 345,
+        source: 'chapter',
+        value: {
+          it: 'Gon torna da Myto senza poter più usare il Nen. A cena lei gli chiede se gli dispiace non essere partito con Ging.',
+          en: 'Gon goes back to Mito, no longer able to use Nen. At dinner she asks if he is sorry he could not go with Ging.',
+        },
+      },
+    ],
   },
   'dolle-harbor': {
     form: 'port',
@@ -69,6 +90,27 @@ export const PLACE_DOSSIERS: Record<string, PlaceDossier<HunterVocabulary>> = {
     },
     // The Kiriko live in a house under the tree outside the town (ch 4).
     filedHere: ['kiriko'],
+    visits: [
+      // Elena sends Killua here, ch 146 and episode 65.
+      {
+        episode: 65,
+        chapter: 146,
+        value: {
+          it: 'Killua esce da Greed Island e arriva qui per andare all’esame da Hunter.',
+          en: 'Killua leaves Greed Island and arrives here on his way to the Hunter Exam.',
+        },
+      },
+      // Out of the game, ch 185. Episode 75 does not name the harbour.
+      {
+        episode: 75,
+        chapter: 185,
+        source: 'chapter',
+        value: {
+          it: 'Gon, Killua e Biscuit escono da Greed Island con tre carte. Biscuit prende la sua gemma, poi Gon e Killua ripartono da qui usando una carta.',
+          en: 'Gon, Killua and Biscuit leave Greed Island with three cards. Biscuit takes her gem, then Gon and Killua set off from here with a card.',
+        },
+      },
+    ],
   },
   'zaban-city': {
     form: 'city',
@@ -82,7 +124,23 @@ export const PLACE_DOSSIERS: Record<string, PlaceDossier<HunterVocabulary>> = {
       it: 'Gon, Kurapika e Leorio arrivano a Zapan con il loro navigatore. Lui si ferma davanti a un grattacielo, poi indica invece il piccolo ristorante lì accanto. Dentro fa un’ordinazione convenuta, e vengono mandati in una saletta sul retro. La saletta è un ascensore: il navigatore augura loro buona fortuna, dice di cercarlo di nuovo l’anno prossimo e se ne va, e la stanza scende di cento piani sotto terra. Durante la discesa Leorio e Kurapika capiscono che il navigatore si aspetta che falliscano, perché è raro che un esordiente passi al primo tentativo, e poi discutono tra loro sullo scopo di un Hunter. Le porte si aprono su un lungo tunnel affollato di aspiranti. Nel tunnel un piccolo funzionario consegna le targhette numerate, quella di Gon è la 405, e un veterano, Tonpa, li saluta.',
       en: 'Gon, Kurapika and Leorio reach Zaban City with their navigator. He stops in front of a high-rise, then points to the small restaurant beside it instead. Inside, he places an agreed order, and they are sent to a back room. The room is an elevator: the navigator wishes them luck, tells them to look him up again next year and leaves, and the room descends a hundred floors underground. On the way down, Leorio and Kurapika realize that the navigator expects them to fail, since rookies rarely pass on their first attempt, and then argue with each other over what a Hunter is for. The doors open on a long tunnel crowded with applicants. In the tunnel a small official hands out numbered badges, Gon’s is 405, and a veteran, Tonpa, greets them.',
     },
-    filedHere: ['tonpa', 'hisoka', 'hanzo', 'nicholas', 'satotz', 'killua'],
+    filedHere: [
+      'tonpa',
+      'hisoka',
+      'hanzo',
+      'nicholas',
+      'satotz',
+      'killua',
+      'bourbon',
+      'todo',
+      'geretta',
+      'cherry',
+      'amori',
+      'umori',
+      'imori',
+      'gittarackur',
+      'beans',
+    ],
   },
   'milsy-wetlands': {
     form: 'wetland',

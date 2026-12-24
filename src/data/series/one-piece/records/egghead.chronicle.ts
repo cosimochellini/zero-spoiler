@@ -110,8 +110,8 @@ const SCIENCE_AND_DEFENCE: Timeline<Story> = [
     value: {
       title: { it: 'Scienza e Difesa', en: 'Science and Defence' },
       body: {
-        it: 'Nella stanza di Mary Geoise dove siedono i Cinque Astri di Saggezza entra Garling, e gli Astri gli dicono di badare alle buone maniere. Ha ricevuto un ordine, spiega: da ora in poi [[york|York]] è ai suoi diretti comandi, e il titolo di Dio Guerriero della Scienza e della Difesa, finora di [[jaygarcia-saturn|Saturn]], passa a lui. Gli Astri dicono che è impossibile. Garling li avverte che il mondo sta entrando in un’epoca di guerre e disordini senza precedenti, e chiede ai suoi compagni Astri di lavorare con lui per migliorarlo.',
-        en: 'In the room at Mary Geoise where the Five Elders sit, Garling walks in, and the Elders tell him to mind his manners. He has received an order, he says: from now on [[york|York]] is under his direct command, and the title of Warrior God of Science and Defence, held until now by [[jaygarcia-saturn|Saturn]], passes to him. The Elders call it impossible. Garling warns them that the world is entering an age of war and turmoil like no other, and asks his fellow Elders to work with him to better it.',
+        it: 'A Mary Geoise Garling si presenta agli Astri di Saggezza e annuncia di essere diventato uno di loro. I quattro restano sconvolti. Ora Garling è il Dio Guerriero della Scienza e della Difesa, e prende il posto che era di [[jaygarcia-saturn|Saturn]]. Saturn ha fallito su Egghead, e per questo [[im|Im]] lo uccide: il suo corpo avvizzisce finché non ne resta che uno scheletro.',
+        en: 'At Mary Geoise, Garling meets the Elders and announces that he has joined them. The four are shocked. Garling is now the Warrior God of Science and Defence, and he takes the place that was [[jaygarcia-saturn|Saturn]]’s. Saturn has failed on Egghead, and for that [[im|Im]] kills him: he withers away until only a skeleton is left.',
       },
     },
   },
@@ -152,10 +152,10 @@ const THE_PRINCE_SAYS_NO: Timeline<Story> = [
   {
     episode: 1090,
     value: {
-      title: { it: 'Il Principe dice di no', en: 'The Prince says no' },
+      title: { it: 'Grus dice di no', en: 'Grus says no' },
       body: {
-        it: 'Alla base G-14 della Marina, [[helmeppo|Hermeppo]] e Hibari supplicano Grus, che chiamano “Principe”, di andare con loro a salvare [[koby|Kobi]]. Lui rifiuta. L’isola dei pirati è il territorio di [[marshall-d-teach|Barbanera]], ricorda loro: basta stuzzicarla un poco e ne escono pirati assassini come api, ed è per questo che la chiamano “Alveare”. Quando Hermeppo propone di prendere i serafini di Egghead, Grus gli chiede se sono impazziti. Non riescono a contattare nemmeno Drake, e non c’è niente che possano fare.',
-        en: 'At the G-14 naval branch, [[helmeppo|Helmeppo]] and Hibari beg Grus, whom they call the Prince, to come with them and rescue [[koby|Koby]]. He refuses. The Pirate Island is [[marshall-d-teach|Blackbeard]]’s home turf, he reminds them: poke it even a little and murderous pirates swarm out like bees, which is why it is known as the Beehive. When Helmeppo proposes taking the Seraphim from Egghead, Grus asks whether they are out of their minds. They cannot contact Drake either, and there is nothing they can do.',
+        it: 'Alla base G-14 della Marina, [[helmeppo|Hermeppo]] e Hibari supplicano Grus di aiutarli a salvare [[koby|Kobi]]. Lui rifiuta, perché l’isola dei pirati è il territorio di [[marshall-d-teach|Barbanera]]. Quando Hermeppo propone di prendere dei serafini a Egghead, che è lì vicino, Grus boccia anche questa idea. Non si riesce a contattare nemmeno Drake, e per ora nessuno è in condizione di muoversi.',
+        en: 'At the G-14 naval branch, [[helmeppo|Helmeppo]] and Hibari beg Grus to help them rescue [[koby|Koby]]. He refuses, since the Pirate Island is [[marshall-d-teach|Blackbeard]]’s home ground. When Helmeppo suggests getting some Seraphim from Egghead, which is close by, Grus turns that down as well. Drake cannot be reached either, and for now nobody is in a position to act.',
       },
     },
   },
@@ -262,8 +262,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Fiori dai fucili', en: 'Flowers from the guns' },
         body: {
-          it: 'A Hachinosu i pirati mettono [[koby|Kobi]] con le spalle al muro e fanno fuoco, e dalle bocche dei loro fucili sbocciano fiori. È stata Hibari, con i proiettili fiore che fanno sbocciare fiori dalla polvere da sparo, e ora dice a Kobi di scappare finché i pirati non possono usare le armi. Dopo che [[monkey-d-garp|Garp]] ha raso al suolo la città, gli spiega che non riescono a togliere i ceppi a Kobi. Non fa in tempo a finire di chiedere aiuto: resta congelata sul posto. È arrivato [[kuzan|Kuzan]], e vuole sapere che cosa credono di fare.',
-          en: 'On Hachinosu the pirates corner [[koby|Koby]] and open fire, and flowers bloom from the muzzles of their guns. Hibari has shot Flower Bullets, flowers that bloom out of gunpowder, and she tells Koby to get away while the pirates cannot use their weapons. After [[monkey-d-garp|Garp]] flattens the town, she tells him they cannot get Koby’s shackle off. Before she can finish asking for help, she is frozen solid: [[kuzan|Kuzan]] has arrived, and he wants to know what they think they are doing.',
+          it: 'A Hachinosu i pirati mettono [[koby|Kobi]] con le spalle al muro e fanno fuoco, ma dai loro fucili escono fiori invece di proiettili. Hibari ha sparato i proiettili fiore, che fanno sbocciare fiori dalla polvere da sparo, e le armi diventano inutili. Dopo che [[monkey-d-garp|Garp]] ha devastato la città, mentre lei e Kobi si allontanano insieme, Hibari resta congelata all’improvviso: è arrivato [[kuzan|Kuzan]].',
+          en: 'On Hachinosu the pirates corner [[koby|Koby]] and open fire, but flowers come out of their guns instead of bullets. Hibari has shot Flower Bullets, which turn gunpowder into blooms, and the guns are useless. After [[monkey-d-garp|Garp]] has devastated the town, Hibari and Koby are heading off together when she is suddenly frozen solid: [[kuzan|Kuzan]] has arrived.',
         },
       },
     },
@@ -273,8 +273,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Il disgelo', en: 'Thawed out' },
         body: {
-          it: 'Sulla nave al largo, [[tashigi|Tashigi]] si prende cura di Hibari mentre i marine lasciano che i soldati congelati si sciolgano piano. [[kujaku|Kujaku]] riferisce a [[monkey-d-garp|Garp]] che i prigionieri, i soldati e i feriti hanno raggiunto tutti il mare. Quando Hibari si sveglia, la prima cosa che chiede è dove sia [[koby|Kobi]], e si scusa per essere stata d’intralcio. Kujaku le dice che tornerà presto e che è contenta di vederla stare bene. Poi [[avalo-pizarro|Pizarro]] fa muovere l’isola intera.',
-          en: 'On the ship off the coast, [[tashigi|Tashigi]] tends to Hibari while the Marines let the frozen soldiers thaw slowly. [[kujaku|Kujaku]] reports to [[monkey-d-garp|Garp]] that the prisoners, the soldiers and the wounded have all reached the sea. When Hibari wakes, her first question is where [[koby|Koby]] is, and she apologises for holding everyone back. Kujaku tells her he will be back soon and that she is glad Hibari is all right. Then [[avalo-pizarro|Pizarro]] makes the island itself move.',
+          it: 'Sulla nave di [[monkey-d-garp|Garp]], tornata al largo, Hibari è stata scongelata e [[tashigi|Tashigi]] veglia su di lei. Hibari chiede di [[koby|Kobi]] e si scusa per essere stata d’intralcio. [[kujaku|Kujaku]] la rassicura, dicendole che Kobi e gli altri torneranno, ed è sollevata nel vedere che sta bene.',
+          en: 'Aboard [[monkey-d-garp|Garp]]’s ship, now back at sea, Hibari has been thawed out and [[tashigi|Tashigi]] is watching over her. Hibari asks about [[koby|Koby]] and apologises for being a nuisance. [[kujaku|Kujaku]] reassures her that Koby and the others will come back, and is relieved that Hibari is all right.',
         },
       },
     },
@@ -284,8 +284,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Di nuovo a bordo', en: 'Back on deck' },
         body: {
-          it: 'Una mano strappata all’isola si alza sopra la nave, grande abbastanza da schiacciarla. [[koby|Kobi]] le va incontro da solo, e Hibari gli grida che lassù è troppo pericoloso. Il suo pugno manda in pezzi la mano, e [[prince-grus|Grus]] raccoglie le rocce che cadono in una rete di argilla. Quando Kobi torna sul ponte con [[helmeppo|Hermeppo]], Hibari lo accoglie e gli dice che è felice di vederlo sano e salvo. Poi chiama [[monkey-d-garp|Garp]]: il salvataggio è concluso, e devono lasciare Hachinosu senza di lui.',
-          en: 'A hand torn from the island rises over the ship, big enough to crush it. [[koby|Koby]] goes up to meet it alone, and Hibari shouts that it is too dangerous up there. His punch shatters the hand, and [[prince-grus|Grus]] catches the falling rock in a web of clay. When Koby is back on deck with [[helmeppo|Helmeppo]], Hibari is there to meet him and tells him she is so glad he is safe. Then [[monkey-d-garp|Garp]] calls: the rescue is complete, and they are to leave Hachinosu without him.',
+          it: '[[koby|Kobi]] distrugge la mano gigante che minaccia la nave della Marina, e [[prince-grus|Grus]] protegge la nave dai detriti. Quando [[helmeppo|Hermeppo]] riporta Kobi a bordo, Hibari lo abbraccia mentre gli altri marine esultano. Poi [[monkey-d-garp|Garp]] chiama la nave e ordina ai marine di partire senza di lui, lasciandoli sconvolti.',
+          en: '[[koby|Koby]] destroys the giant hand that threatens the Marines’ ship, and [[prince-grus|Grus]] keeps the debris off it. When [[helmeppo|Helmeppo]] has brought Koby back aboard, Hibari hugs him while the other Marines cheer. Then [[monkey-d-garp|Garp]] calls the ship and orders them to get away without him, to their shock.',
         },
       },
     },
@@ -294,12 +294,12 @@ export const eggheadChronicles = {
     ...THE_PRINCE_SAYS_NO,
     {
       episode: 1114,
-      chapter: 1081,
+      chapter: 1080,
       value: {
-        title: { it: 'Pupazzi di fango', en: 'Mud puppets' },
+        title: { it: 'Soldati d’argilla', en: 'Soldiers of clay' },
         body: {
-          it: 'A Hachinosu soldati d’argilla marciano per la città, e i pirati che gli tagliano la testa non riescono a fermarli. Sono i pupazzi di fango di Grus, che ha mangiato il Frutto Gunyo Gunyo. Al lumacofono dice a [[tashigi|Tashigi]] che il compito è concluso e che [[koby|Kobi]] sta bene, e i suoi pupazzi tengono i pirati lontani dalla piazza. Dopo che [[monkey-d-garp|Garp]] ha raso al suolo la città con un colpo solo, Grus protesta perché Garp ha chiamato Kobi il futuro della Marina, e giura che gli metterà i bastoni tra le ruote. [[kujaku|Kujaku]] gli dice che certe cose si fanno di nascosto.',
-          en: 'On Hachinosu, soldiers made of clay march through the town, and the pirates who cut off their heads cannot stop them. They are the mud puppets of Grus, who has eaten the Glorp-Glorp Fruit. Over the Den Den Mushi he tells [[tashigi|Tashigi]] that the task is complete and that [[koby|Koby]] is safe, and his puppets keep the pirates away from the open square. After [[monkey-d-garp|Garp]] flattens the town with a single blow, Grus complains that Garp called Koby the future of the Navy and swears to drag him down. [[kujaku|Kujaku]] tells him to do that sort of thing in secret.',
+          it: 'A Hachinosu i pirati che danno la caccia a [[koby|Kobi]] si trovano davanti soldati fatti d’argilla, che i loro attacchi non riescono a ferire. Sono opera di Grus, che ha mangiato il Frutto Gunyo Gunyo. Poi [[kujaku|Kujaku]] sposta gli edifici per rinchiudere i pirati, e [[monkey-d-garp|Garp]] arriva su una nave della Marina in volo e devasta la città con un colpo solo.',
+          en: 'On Hachinosu, the pirates hunting [[koby|Koby]] run into soldiers made of clay, which their attacks cannot hurt. They are the work of Grus, who has eaten the Glorp-Glorp Fruit. [[kujaku|Kujaku]] then moves the buildings to pen the pirates in, and [[monkey-d-garp|Garp]] arrives on a flying Marine ship and devastates the town with a single blow.',
         },
       },
     },
@@ -307,10 +307,10 @@ export const eggheadChronicles = {
       episode: 1122,
       chapter: 1088,
       value: {
-        title: { it: 'Una rete di argilla', en: 'A web of clay' },
+        title: { it: 'Pioggia di detriti', en: 'Rubble from above' },
         body: {
-          it: '[[avalo-pizarro|Pizarro]] solleva sopra la nave una mano fatta con l’isola. [[monkey-d-garp|Garp]] dà gli ordini: [[koby|Kobi]] deve distruggere la mano, il contrammiraglio Grus deve proteggere la nave dai detriti e [[helmeppo|Hermeppo]] non deve lasciare che nessuno si metta in mezzo. Grus chiede a Kobi se ha una bomba, e lui non ne ha. Quando il pugno di Kobi manda in pezzi la mano, Grus stende una rete di argilla sopra la nave e ferma le rocce che cadono. Poi Garp chiama per dire di lasciare Hachinosu senza di lui.',
-          en: '[[avalo-pizarro|Pizarro]] raises a hand made of the island over the ship. [[monkey-d-garp|Garp]] gives the orders: [[koby|Koby]] is to destroy the hand, Rear Admiral Grus is to protect the ship from the debris, and [[helmeppo|Helmeppo]] is to keep anyone from getting in their way. Grus asks Koby whether he has a bomb on him, and he has none. When Koby’s punch shatters the hand, Grus throws a web of clay over the ship and catches the falling rock. Then Garp calls to tell them to leave Hachinosu without him.',
+          it: '[[avalo-pizarro|Pizarro]] solleva una mano gigante fatta con l’isola per schiacciare la nave della Marina, e [[monkey-d-garp|Garp]] dà a [[koby|Kobi]], Grus e [[helmeppo|Hermeppo]] un piano per fermarla. Il pugno di Kobi distrugge la mano, e Grus pensa ai detriti prima che colpiscano la nave. I marine festeggiano il salvataggio, ma Garp ordina loro di lasciare Hachinosu senza di lui.',
+          en: '[[avalo-pizarro|Pizarro]] raises a giant hand made of the island to crush the Marines’ ship, and [[monkey-d-garp|Garp]] gives [[koby|Koby]], Grus and [[helmeppo|Helmeppo]] a plan to stop it. Koby’s punch destroys the hand, and Grus deals with the falling rubble before it can reach the ship. The Marines celebrate the rescue, but Garp tells them to leave Hachinosu without him.',
         },
       },
     },
@@ -319,10 +319,10 @@ export const eggheadChronicles = {
     {
       episode: 1090,
       value: {
-        title: { it: 'Quel moccioso', en: 'That annoying brat' },
+        title: { it: 'Le suppliche di Hermeppo', en: 'Helmeppo’s pleading' },
         body: {
-          it: 'Alla base G-14 della Marina, [[tashigi|Tashigi]] sta dando la medicina ai bambini salvati a Punk Hazard quando Doll la chiama. Vuole che Tashigi faccia qualcosa con quel moccioso fastidioso di [[helmeppo|Hermeppo]]. Tashigi risponde che non può farci niente: non si sa che fine abbia fatto il suo migliore amico, e il capitano [[koby|Kobi]] è un collega più giovane a cui tiene anche lei. Lì vicino, Hermeppo e [[hibari|Hibari]] si inchinano davanti a [[prince-grus|Grus]] e lo supplicano di andare sull’isola dei pirati.',
-          en: 'At the G-14 naval branch, [[tashigi|Tashigi]] is handing out medicine to the children rescued from Punk Hazard when Doll calls her over. She wants Tashigi to do something about that annoying brat, [[helmeppo|Helmeppo]]. Tashigi answers that there is nothing she can do: the fate of his best friend is unknown, and Captain [[koby|Koby]] is a dear junior colleague to her too. Nearby, Helmeppo and [[hibari|Hibari]] are bowing before [[prince-grus|Grus]], begging him to go to the Pirate Island.',
+          it: 'Alla base G-14 della Marina, [[tashigi|Tashigi]] sta dando la medicina ai bambini salvati a Punk Hazard quando Doll la chiama per [[helmeppo|Hermeppo]], che continua a supplicare perché qualcuno salvi [[koby|Kobi]]: Doll vuole che ci pensi Tashigi. Intanto Hermeppo e [[hibari|Hibari]] chiedono a [[prince-grus|Grus]] di aiutarli a riportare indietro Kobi.',
+          en: 'At the G-14 naval branch, [[tashigi|Tashigi]] is giving the children rescued from Punk Hazard their medicine when Doll calls on her about [[helmeppo|Helmeppo]] and his pleas for [[koby|Koby]] to be rescued, which she wants Tashigi to deal with. Helmeppo and [[hibari|Hibari]] are asking [[prince-grus|Grus]] to help them bring Koby back.',
         },
       },
     },
@@ -332,8 +332,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Sono già qui', en: 'I am already here' },
         body: {
-          it: '[[monkey-d-garp|Garp]] chiama la base G-14, e Doll gli dice che così la mette in difficoltà: stanno per partire per Egghead, e lui non deve portarle via nemmeno un soldato. Per attaccare l’isola di un Imperatore ci vuole il permesso dei piani alti, gli ricorda, e lui chiede perché mai dovrebbe servirgli. Dopo decenni in Marina, dice lei, dovrebbe saperlo. Garp le dice di non preoccuparsi, perché è già lì. Poco dopo chiama fuori [[helmeppo|Hermeppo]] e gli dice di salire a bordo: vanno a Hachinosu a salvare [[koby|Kobi]].',
-          en: '[[monkey-d-garp|Garp]] calls the G-14 base, and Doll tells him to give her a break: they are about to leave for Egghead, and he is not to take any of her troops. Attacking an island held by an Emperor of the Sea needs permission from the brass, she reminds him, and he asks why he would need it. After decades in the Navy, she says, he ought to know. Garp tells her not to worry, because he is already there. Minutes later he calls [[helmeppo|Helmeppo]] out and tells him to get on board: they are going to Hachinosu to rescue [[koby|Koby]].',
+          it: '[[monkey-d-garp|Garp]] chiama la base G-14, e Doll gli risponde che non può cedergli nessuno dei suoi uomini, tanto più che lui vuole affrontare [[marshall-d-teach|Barbanera]]. Gli chiede se ha avuto il permesso dei piani alti: non l’ha avuto, e lei resta sgomenta. Poi Garp le annuncia di essere già alla base e dice a [[helmeppo|Hermeppo]] di salire a bordo, perché vanno a Hachinosu a salvare [[koby|Kobi]].',
+          en: '[[monkey-d-garp|Garp]] calls the G-14 base, and Doll tells him she cannot spare any of her men, least of all when he means to take on [[marshall-d-teach|Blackbeard]]. She asks whether the brass has cleared his mission. It has not, to her dismay. Then Garp announces that he is already at the base and calls [[helmeppo|Helmeppo]] to come aboard: they are going to Hachinosu to rescue [[koby|Koby]].',
         },
       },
     },
@@ -343,8 +343,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Un gigante per capo', en: 'A giant for a boss' },
         body: {
-          it: 'I giganti sono sbarcati su Egghead, e i viceammiragli ricevono l’ordine di lasciare le loro posizioni e dare la caccia a [[jewelry-bonney|Bonney]]. [[bluegrass|Bluegrass]] attaccherà dal mare e dice a Doll di salire. La forza dei giganti cambia molto dall’uno all’altro, dice Bluegrass, e le chiede se ne ha mai affrontato uno. Più di vent’anni fa, risponde Doll, aveva un gigante come superiore. Bluegrass le chiede se parla di [[jaguar-d-saul|Sauro]]. Sì, è la risposta: era forte.',
-          en: 'The giants have landed on Egghead, and the vice admirals are ordered to leave their positions and go after [[jewelry-bonney|Bonney]]. [[bluegrass|Bluegrass]] will attack from the sea and tells Doll to hop on. The strength of giants varies a great deal, Bluegrass says, and asks whether Doll has ever fought one. More than twenty years ago, Doll answers, she had a giant for a boss. Bluegrass asks whether she means [[jaguar-d-saul|Saul]]. Yes, comes the answer: he was strong.',
+          it: 'I viceammiragli danno la caccia a [[jewelry-bonney|Bonney]], ma i giganti intervengono a difenderla. [[bluegrass|Bluegrass]], che comanda le bestie marine meccaniche, dice a Doll di salire su una di loro per attaccare dal mare, e le chiede se ha mai combattuto un gigante. Doll risponde che più di vent’anni fa aveva per superiore proprio un gigante: [[jaguar-d-saul|Sauro]].',
+          en: 'The vice admirals go after [[jewelry-bonney|Bonney]], but giants step in to protect her. [[bluegrass|Bluegrass]], who is controlling the Sea Beast Weapons, tells Doll to climb onto one so they can attack from the sea, and asks whether she has ever fought a giant. Doll answers that more than twenty years ago she had a giant for a commanding officer: [[jaguar-d-saul|Saul]].',
         },
       },
     },
@@ -354,8 +354,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Di nuovo bambina', en: 'A child again' },
         body: {
-          it: 'I giganti contrattaccano il blocco navale, e Doll guida i marine contro di loro: con una raffica di pugni, il Rock ’n’ Roll Blaster, mette al tappeto uno dei giganti. Poi [[jewelry-bonney|Bonney]] prende lei e [[bluegrass|Bluegrass]], e le due si ritrovano bambine. Doll grida tutta la sua rabbia contro Bonney, mentre Bonney avverte i marine che, se non riescono a prenderla, saranno loro a finire nei guai.',
-          en: 'The giants counterattack the blockade, and Doll leads the Marines against them: with a barrage of punches, Rock ’n’ Roll Blaster, she knocks one of the giants down. Then [[jewelry-bonney|Bonney]] catches her and [[bluegrass|Bluegrass]], and the two are left as small children. Doll shouts her anger at Bonney, while Bonney warns the Marines that they will be in trouble if they fail to catch her.',
+          it: 'Mentre i giganti cominciano ad aprirsi un varco tra le navi della Marina, i viceammiragli Doll e [[bluegrass|Bluegrass]] li affrontano. Con il Rock ’n’ Roll Blaster, Doll sconfigge uno dei giganti. Poi [[jewelry-bonney|Bonney]] batte entrambe le donne e le trasforma in due bambine.',
+          en: 'As the giants start to fight their way out through the Marine blockade, Vice Admirals Doll and [[bluegrass|Bluegrass]] move against them. Doll beats one of the giants with Rock ’n’ Roll Blaster. Then [[jewelry-bonney|Bonney]] defeats both vice admirals and turns them into small children.',
         },
       },
     },
@@ -364,10 +364,10 @@ export const eggheadChronicles = {
     {
       episode: 1113,
       value: {
-        title: { it: 'Da bravi', en: 'Be good' },
+        title: { it: 'Palazzi in movimento', en: 'Moving buildings' },
         body: {
-          it: 'Mentre [[koby|Kobi]] corre per Hachinosu, i pirati si accorgono che gli edifici si stanno muovendo. Una donna li frusta per farli avanzare, dicendo loro di fare i bravi e di rimettersi dritti. È Kujaku, contrammiraglio dello SWORD e nipote di [[tsuru|Tsuru]], che ha mangiato il Frutto Muchi Muchi. Quando un pirata la fissa, gli chiede se per un pirata un marine sia una cosa tanto rara da vedere. Poi gli dice che è carino, di avvicinarsi, e che lo addestrerà lei.',
-          en: 'While [[koby|Koby]] runs through Hachinosu, pirates notice that the buildings are moving. A woman is whipping them forward, telling them to be good and to straighten up. She is Kujaku, a SWORD rear admiral and the granddaughter of [[tsuru|Tsuru]], who has eaten the Whip-Whip Fruit. When one pirate stares at her, she asks whether a Marine is such a rare sight for a pirate. Then she calls him cute, tells him to come closer, and says she is going to discipline him.',
+          it: 'Mentre [[koby|Kobi]] scappa dai pirati che gli danno la caccia a Hachinosu, la Marina passa all’attacco. Compaiono soldati d’argilla, e poi alcuni edifici cominciano a muoversi. A spostarli è Kujaku, che fa parte dello SWORD: con la sua frusta riesce a muovere palazzi interi.',
+          en: 'While [[koby|Koby]] runs from the pirates hunting him on Hachinosu, the Marines attack. Soldiers of clay appear, and then some of the buildings start to move. The one moving them is Kujaku, a member of SWORD, who can shift whole buildings with her whip.',
         },
       },
     },
@@ -375,10 +375,10 @@ export const eggheadChronicles = {
       episode: 1114,
       chapter: 1081,
       value: {
-        title: { it: 'La piazza chiusa', en: 'The closed square' },
+        title: { it: 'Un cerchio di palazzi', en: 'A ring of buildings' },
         body: {
-          it: 'I pirati respinti dai soldati d’argilla si accorgono che la piazza ha cambiato forma: Kujaku ha spostato gli edifici tutto intorno, e non c’è più via d’uscita. Una nave da guerra della Marina vola sopra la città, e [[monkey-d-garp|Garp]] si lancia sui pirati intrappolati, radendo al suolo la città con un colpo solo. Dopo, Kujaku gli dice che è un bambino cattivo, perché ha esagerato. Quando [[prince-grus|Grus]] giura di mettere i bastoni tra le ruote a [[koby|Kobi]], lei lo chiama bamboccio viziato e gli dice che certe cose si fanno di nascosto. Poco dopo [[kuzan|Kuzan]] congela [[hibari|Hibari]].',
-          en: 'The pirates driven back by the clay soldiers realise that the open square has changed shape: Kujaku has moved the buildings around it, and there is no way out. A Marine warship flies over the town, and [[monkey-d-garp|Garp]] leaps from it onto the trapped pirates, flattening the town with one blow. Afterwards Kujaku calls Garp a bad boy for overdoing it. When [[prince-grus|Grus]] swears to drag [[koby|Koby]] down, she calls him a spoilt child and tells him that such things are done in secret. Minutes later [[kuzan|Kuzan]] freezes [[hibari|Hibari]].',
+          it: 'Kujaku sposta gli edifici di Hachinosu fino a chiudere i pirati in un cerchio, senza via d’uscita. Una nave della Marina arriva in volo sulla città, e [[monkey-d-garp|Garp]] devasta tutto con un colpo solo. Più tardi compare [[kuzan|Kuzan]], che congela [[hibari|Hibari]].',
+          en: 'Kujaku moves the buildings of Hachinosu into a ring around the pirates, leaving them nowhere to go. A Marine ship comes flying over the town, and [[monkey-d-garp|Garp]] devastates the place with a single blow. Later [[kuzan|Kuzan]] appears and freezes [[hibari|Hibari]] solid.',
         },
       },
     },
@@ -386,10 +386,10 @@ export const eggheadChronicles = {
       episode: 1121,
       chapter: 1087,
       value: {
-        title: { it: 'Tornerà presto', en: 'He will be back soon' },
+        title: { it: 'In attesa degli altri', en: 'Waiting for the others' },
         body: {
-          it: 'Al lumacofono, Kujaku riferisce a [[monkey-d-garp|Garp]] che i prigionieri, tutti i soldati e i feriti hanno lasciato l’isola. La nave è pronta a salpare, e Garp ordina la ritirata. Sul ponte [[hibari|Hibari]], ormai scongelata, si sveglia, chiede dove sia [[koby|Kobi]] e si scusa per essere stata d’intralcio. Kujaku le dice che Kobi tornerà presto e che è contenta di vederla stare bene. Un attimo dopo l’isola intera comincia a muoversi.',
-          en: 'Over the Den Den Mushi, Kujaku reports to [[monkey-d-garp|Garp]] that the prisoners, all the soldiers and the wounded have left the island. The ship is ready to sail, and Garp orders the retreat. On deck, [[hibari|Hibari]] wakes up once she has thawed, asks where [[koby|Koby]] is and apologises for holding everyone back. Kujaku tells her that Koby will be back soon, and that she is glad Hibari is all right. A moment later the island itself begins to move.',
+          it: 'Dalla nave di [[monkey-d-garp|Garp]], tornata al largo, Kujaku lo chiama per sapere come va. I civili che erano prigionieri e i marine feriti sono partiti tutti, gli riferisce, quindi possono andarsene quando vogliono. [[hibari|Hibari]], scongelata, chiede di [[koby|Kobi]] e si scusa per essere stata d’intralcio, e Kujaku la rassicura: Kobi e gli altri torneranno.',
+          en: 'From [[monkey-d-garp|Garp]]’s ship, now back at sea, Kujaku calls him for news. The captured civilians and the injured Marines have all set out, she reports, so they can leave whenever they like. [[hibari|Hibari]], thawed out, asks about [[koby|Koby]] and apologises for being a nuisance, and Kujaku reassures her that Koby and the others will come back.',
         },
       },
     },
@@ -398,10 +398,13 @@ export const eggheadChronicles = {
     {
       episode: 1118,
       value: {
-        title: { it: 'Le diciannove armi', en: 'The nineteen weapons' },
+        title: {
+          it: 'La regina mai tornata',
+          en: 'The queen who never returned',
+        },
         body: {
-          it: 'Davanti al Trono Vuoto, [[nefertari-cobra|Cobra]] interroga i Cinque Astri di Saggezza su una regina della sua famiglia. Ottocento anni fa venti sovrani fondarono il Governo Mondiale e si trasferirono a Mary Geoise, ricorda, ma la regina Lili della famiglia Nefertari tornò ad Alabasta, ed è per questo che intorno al trono ci sono solo diciannove armi. Eppure nessun libro scritto dopo il Secolo Vuoto la nomina: a casa non arrivò mai, e al suo posto regnò il fratello minore. Gli Astri rispondono che la credevano tornata a casa e che non sanno altro. Poi [[im|Im]] compare davanti a loro e pronuncia il suo nome.',
-          en: 'In front of the Empty Throne, [[nefertari-cobra|Cobra]] asks the Five Elders about a queen of his own family. Eight hundred years ago twenty monarchs founded the World Government and moved to Mary Geoise, he recalls, but Queen Lili of the Nefertari family went back to Alabasta, which is why only nineteen weapons surround the throne. Yet no book written after the Void Century mentions her: she never reached home, and her younger brother ruled in her place. The Elders say they thought she had gone home and know nothing more. Then [[im|Im]] appears before them and says her name.',
+          it: 'Davanti al Trono Vuoto, [[nefertari-cobra|Cobra]] interroga i Cinque Astri di Saggezza sulla regina Lili, sua antenata. Ottocento anni fa, dice, venti sovrani fondarono il Governo Mondiale, e lei fu l’unica a non diventare un Drago Celeste: ripartì per Alabasta, ma scomparve prima di arrivarci. Nei documenti del regno successivi al Secolo Vuoto il suo nome non compare, e Cobra vuole sapere perché. Gli Astri rispondono che non lo sanno. Poi [[im|Im]] compare e si siede sul Trono Vuoto.',
+          en: 'In front of the Empty Throne, [[nefertari-cobra|Cobra]] asks the Five Elders about Queen Lili, his ancestor. Eight hundred years ago, he says, twenty monarchs founded the World Government, and she was the only one who did not become a Celestial Dragon: she set off back to Alabasta but disappeared before she got there. No record of the kingdom from after the Void Century mentions her, and Cobra wants to know why. The Elders say they do not know. Then [[im|Im]] appears and sits on the Empty Throne.',
         },
       },
     },
@@ -409,13 +412,10 @@ export const eggheadChronicles = {
       episode: 1119,
       chapter: 1085,
       value: {
-        title: {
-          it: 'La firma sulla lettera',
-          en: 'The signature on the letter',
-        },
+        title: { it: 'Il nome completo', en: 'The full name' },
         body: {
-          it: '[[im|Im]] dice a [[nefertari-cobra|Cobra]] che D. è il nome di chi un tempo si oppose a loro, e che tutto risale all’errore della regina Lili, ottocento anni fa: senza quello, i Poneglyph non sarebbero sparsi per il mondo. Se fu uno sbaglio o un piano, dice Im, la risposta deve trovarsi nella lettera che lei mandò ad Alabasta. Sapendo che non uscirà vivo da quella stanza, Cobra rivela come è firmata la lettera: Nefertari D. Lili. Morente, ne affida le parole a [[sabo|Sabo]]: i Poneglyph, la bandiera dell’alba e il suo nome completo.',
-          en: '[[im|Im]] tells [[nefertari-cobra|Cobra]] that D. is the name of those who once opposed them, and that it all goes back to Queen Lili’s blunder eight hundred years ago: without it, the Poneglyphs would not be scattered across the world. Whether it was a mistake or a plan, Im says, the answer must be in the letter she sent to Alabasta. Knowing he will not leave the room alive, Cobra says how the letter is signed: Nefertari D. Lili. Dying, he passes its words on to [[sabo|Sabo]]: the Poneglyphs, the flag of the dawn, and her full name.',
+          it: '[[im|Im]] dice a [[nefertari-cobra|Cobra]] che D. è il nome di chi un tempo si oppose a loro, e dà la colpa alla regina Lili: è per ciò che fece ottocento anni fa che i Poneglyph sono sparsi per il mondo. Se fu un errore o un piano, Im non sa dirlo. I Cinque Astri di Saggezza mettono mano alle armi, e Cobra, sapendo che morirà comunque, rivela il nome completo della regina: Nefertari D. Lili. [[sabo|Sabo]], che stava ascoltando, cerca di portarlo via. Prima di morire, Cobra gli chiede di dire a [[monkey-d-luffy|Rufy]] e [[nefertari-vivi|Bibi]] che tutta la famiglia Nefertari porta la D.',
+          en: '[[im|Im]] tells [[nefertari-cobra|Cobra]] that D. is the name of those who once opposed them, and blames Queen Lili: because of what she did eight hundred years ago, the Poneglyphs are scattered across the world. Whether it was a mistake or a plan, Im cannot say. The Five Elders ready their weapons, and Cobra, knowing he will die anyway, reveals her full name: Nefertari D. Lili. [[sabo|Sabo]], who has been listening, tries to get him out. Before he dies, Cobra asks him to tell [[monkey-d-luffy|Luffy]] and [[nefertari-vivi|Vivi]] that the whole Nefertari family bears the D.',
         },
       },
     },
@@ -424,20 +424,20 @@ export const eggheadChronicles = {
     {
       episode: 1120,
       value: {
-        title: { it: 'Il giudice', en: 'The judge' },
+        title: { it: 'L’esecuzione', en: 'The execution' },
         body: {
-          it: 'A Mary Geoise un Drago Celeste è appena stato giustiziato, e il resto del mondo non lo saprà mai. Intorno, gli altri nobili si lamentano perché il cibo sta finendo. Il giudice è stato un tempo un campione su un’isola chiamata God Valley, e oggi è il comandante supremo dei Cavalieri di Dio: San Figarland Garling. Il giustiziato è [[donquixote-mjosgard|Myosgard]], che aveva difeso gli uomini-pesce. Chi difende la feccia, dice Garling, vale meno della feccia che protegge.',
-          en: 'At Mary Geoise a Celestial Dragon has just been executed, and the rest of the world will never hear of it. Around the execution, the other nobles complain that their food is running out. The judge was once a champion on an island called God Valley and is now the Supreme Commander of the Knights of God: Saint Figarland Garling. The man executed is [[donquixote-mjosgard|Mjosgard]], who defended the fish-men. Anyone who defends scum, Garling says, is lower than the scum he protects.',
+          it: 'A Mary Geoise [[donquixote-mjosgard|Myosgard]] è stato giustiziato per aver difeso la famiglia reale del Regno di Ryugu contro un altro Nobile Mondiale. A eseguire la condanna è stato San Figarland Garling, comandante supremo dei Cavalieri di Dio. Intanto i Draghi Celesti si lamentano perché il cibo sta finendo.',
+          en: 'At Mary Geoise, [[donquixote-mjosgard|Mjosgard]] has been executed for standing up for the royal family of the Ryugu Kingdom against another World Noble. The man who carried out the execution is Saint Figarland Garling, Supreme Commander of the Knights of God. Meanwhile the Celestial Dragons are complaining that their food is running out.',
         },
       },
     },
     {
       episode: 1129,
       value: {
-        title: { it: 'Falsa partenza', en: 'A false start' },
+        title: { it: 'Prima della caccia', en: 'Before the hunt' },
         body: {
-          it: 'Nei ricordi di [[bartholomew-kuma|Kuma]], trentotto anni fa nel West Blue, i Draghi Celesti aprono la loro gara di caccia su God Valley, un’isola che non fa parte del Governo Mondiale, e la preda è la sua gente. Quando il re dell’isola protesta che vogliono uccidere il suo popolo per divertimento, Garling lo abbatte prima che la caccia sia cominciata. Il presentatore annuncia una falsa partenza: Garling, un Cavaliere di Dio e tra i favoriti, partirà da meno diecimila punti. Lui risponde che l’handicap renderà la gara più interessante.',
-          en: 'In the memories of [[bartholomew-kuma|Kuma]], thirty-eight years ago in the West Blue, the Celestial Dragons open their hunting competition on God Valley, an island outside the World Government, and its people are the prey. When the island’s king protests that they mean to kill his people for sport, Garling strikes him down before the hunt has started. The announcer calls a false start: Garling, a Knight of God and a favourite to win, will begin on minus ten thousand points. He answers that the handicap will make the competition more interesting.',
+          it: 'Nel racconto del passato di [[bartholomew-kuma|Kuma]], trentotto anni fa, i Draghi Celesti portano i loro schiavi a God Valley per una gara di caccia. L’isola non fa parte del Governo Mondiale, e le prede sono i suoi abitanti. Prima ancora che la gara cominci, Garling, un Cavaliere di Dio, abbatte il re dell’isola.',
+          en: 'In the story of [[bartholomew-kuma|Kuma]]’s past, thirty-eight years ago, the Celestial Dragons bring their slaves to God Valley for a hunting competition. The island does not belong to the World Government, and its people are the prey. Before the competition even begins, Garling, a Knight of God, cuts down the island’s king.',
         },
       },
     },
@@ -447,13 +447,10 @@ export const eggheadChronicles = {
     {
       episode: 1128,
       value: {
-        title: {
-          it: 'Il Pacifista che cavalca',
-          en: 'The Pacifista she rides',
-        },
+        title: { it: 'Il Pacifista di Bluegrass', en: 'Bluegrass’s Pacifista' },
         body: {
-          it: 'Nella Fabiriophase un viceammiraglio trova [[jewelry-bonney|Bonney]], che gli stende gli uomini con il suo N.D.E., e la ragazza scappa dritta davanti a Bluegrass. La vecchia è in groppa a un Pacifista, e anche se le macchine si sono appena rivoltate contro la Marina, questa le obbedisce ancora: con un esemplare solo, dice, la gerarchia di comando non conta, perché lei ha mangiato il Frutto Nori Nori e comanda qualunque cosa cavalchi. Chiede se uccidere Bonney basterà a sciogliere la maledizione sui suoi uomini, e le ordina di restituire loro la loro età. [[sanji|Sanji]] toglie Bonney di mezzo, e i due salgono sul carro armato dove li aspetta [[vegapunk|Vegapunk]].',
-          en: 'In the Fabiriophase, a vice admiral finds [[jewelry-bonney|Bonney]], who drops his men with her N.D.E., and the girl runs straight into Bluegrass. The old woman is sitting on a Pacifista, and although the machines have just turned on the Marines, this one still obeys her: with only one of them, she says, the authority hierarchy does not matter, because she is a Driving Human who ate the Ride-Ride Fruit and controls anything she rides. She asks whether killing Bonney would lift the curse on her men, and orders her to give them back their ages. [[sanji|Sanji]] pulls Bonney out of the way, and the two climb into the tank where [[vegapunk|Vegapunk]] is waiting.',
+          it: 'Nella Fabiriophase un viceammiraglio trova [[jewelry-bonney|Bonney]] nascosta, e Bluegrass le dà addosso con un Pacifista. Le macchine hanno appena cominciato ad attaccare la Marina, ma questa obbedisce ancora a Bluegrass, che la comanda con il suo Frutto del Diavolo e le ordina di sparare sulla ragazza. [[sanji|Sanji]] toglie Bonney dalla linea di tiro e la riporta al carro armato dove li aspetta [[vegapunk|Vegapunk]].',
+          en: 'In the Fabiriophase, a vice admiral finds [[jewelry-bonney|Bonney]] hiding, and Bluegrass goes after her with a Pacifista. The machines have just begun attacking the Marines, but this one still obeys Bluegrass, who controls it with her Devil Fruit and sets it to fire on the girl. [[sanji|Sanji]] pulls Bonney out of the way and takes her back to the tank where [[vegapunk|Vegapunk]] is waiting.',
         },
       },
     },
@@ -463,8 +460,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Per mare', en: 'By sea' },
         body: {
-          it: 'Protetti dai loro scudi a bolla, i Pacifista sparano sulla flotta, e Bluegrass si lamenta che contro di loro non c’è gusto: a vincere ci si rimette, a perdere è un’ingiustizia. Quando i viceammiragli ricevono l’ordine di lasciare i loro posti e uccidere [[jewelry-bonney|Bonney]], lei sceglie il mare. Prende il comando di una delle bestie marine meccaniche del laboratorio e fa salire con sé [[doll|Doll]], diretta verso la nave dei giganti sulla costa nord-orientale. Durante la traversata le chiede se ha mai combattuto un gigante. Doll risponde che più di vent’anni fa aveva un gigante come superiore, e Bluegrass se lo ricorda: [[jaguar-d-saul|Sauro]], uno forte.',
-          en: 'Behind their bubble shields the Pacifistas are firing on the fleet, and Bluegrass complains that there is no joy in fighting them: beating them is a loss, being beaten is an injustice. When the vice admirals are ordered to leave their posts and kill [[jewelry-bonney|Bonney]], she chooses the sea. She takes control of one of the Sea Beast Weapons and has [[doll|Doll]] climb on with her, heading for the giants’ ship on the northeast coast. On the way she asks whether Doll has ever fought a giant. More than twenty years ago, Doll answers, her superior was one, and Bluegrass remembers him: [[jaguar-d-saul|Saul]], who was strong.',
+          it: 'I Pacifista si sono rivoltati contro la flotta, e a Bluegrass non va giù di doverli combattere: sono forza militare della Marina. Mentre gli altri viceammiragli discutono su chi debba occuparsi di [[jewelry-bonney|Bonney]], lei prende il comando di una delle bestie marine meccaniche e ci sale con [[doll|Doll]], per affrontare i giganti dal mare. Durante la traversata le chiede se ha mai combattuto un gigante. Doll risponde che più di vent’anni fa ha prestato servizio agli ordini di uno, [[jaguar-d-saul|Sauro]], e Bluegrass osserva che a quei tempi era davvero forte.',
+          en: 'The Pacifistas have turned on the fleet, and Bluegrass does not like having to fight them: they are part of the Marines’ own military power. While the other vice admirals discuss who should deal with [[jewelry-bonney|Bonney]], she takes control of one of the Sea Beast Weapons and rides it with [[doll|Doll]] to take on the giants from the sea. On the way she asks whether Doll has ever fought a giant. More than twenty years ago, Doll answers, she served under one, [[jaguar-d-saul|Saul]], and Bluegrass remarks on how strong he was in those days.',
         },
       },
     },
@@ -474,8 +471,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Un buco nello scafo', en: 'A hole in the hull' },
         body: {
-          it: 'La nave dei giganti sta virando per lasciare la costa nord-orientale quando Bluegrass le arriva addosso con la sua bestia marina meccanica e spara, aprendole un buco nello scafo. Un marine grida il suo nome. Ma la nave imbarca i suoi, e [[jewelry-bonney|Bonney]] trasforma lei e [[doll|Doll]] in due bambine. Ridotta così, Bluegrass non può che ammirare un potere del genere. Bonney avverte i marine che, se non riescono a prenderla, saranno loro a passare dei guai, e le navi aprono il fuoco mentre i giganti prendono il largo.',
-          en: 'The giants’ ship is turning to leave the northeast coast when Bluegrass comes at it on her Sea Beast Weapon and fires, tearing a hole in its hull. A Marine shouts her name. But the ship takes its people aboard, and [[jewelry-bonney|Bonney]] turns Bluegrass and [[doll|Doll]] into two small children. Shrunk like that, Bluegrass can only marvel at the power. Bonney warns the Marines that they will be in trouble if they fail to catch her, and the ships open fire as the giants put out to sea.',
+          it: 'La nave dei giganti cerca di lasciare Egghead, travolgendo le navi della Marina che le sbarrano la strada. Bluegrass la affronta in groppa alla sua bestia marina meccanica e le apre un buco nello scafo. Mentre [[monkey-d-luffy|Rufy]], [[dorry|Dori]] e [[brogy|Brogi]] vanno verso la nave, [[jewelry-bonney|Bonney]] trasforma Bluegrass e [[doll|Doll]] in due bambine.',
+          en: 'The giants’ ship is trying to leave Egghead, ploughing through the Marine ships in its way. Bluegrass comes at it on her Sea Beast Weapon and tears a hole in its hull. As [[monkey-d-luffy|Luffy]], [[dorry|Dorry]] and [[brogy|Brogy]] make for the ship, [[jewelry-bonney|Bonney]] turns Bluegrass and [[doll|Doll]] into two small children.',
         },
       },
     },
@@ -486,8 +483,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Il martello della lontra', en: 'Otter Hammer' },
         body: {
-          it: 'Il radar di [[sanji|Sanji]] lo porta da [[jewelry-bonney|Bonney]], ma Pomsky arriva prima: finalmente l’ha trovata, grida, e vuole che paghi per quello che ha fatto ai suoi uomini. Bonney lancia il suo N.D.E., e i soldati intorno a lui crollano, gemendo di aver visto l’aldilà. Pomsky resta lì a chiedere che cosa sia successo. Mentre [[bluegrass|Bluegrass]] mette la ragazza alle strette in groppa a un Pacifista, arriva Sanji, e Pomsky, per metà lontra, cala su tutti e due il suo Otter Hammer. Lo schivano e corrono verso il carro armato dove li aspetta [[vegapunk|Vegapunk]].',
-          en: '[[sanji|Sanji]]’s radar leads him to [[jewelry-bonney|Bonney]], but Pomsky gets there first: at last he has found her, he shouts, and he wants her to pay for what she did to his men. Bonney fires her N.D.E., and the soldiers around him drop, groaning that they have seen the other side. Pomsky is left asking them what is wrong. While [[bluegrass|Bluegrass]] corners the girl from the back of a Pacifista, Sanji arrives, and Pomsky, half otter now, brings his Otter Hammer down on the two of them. They dodge it and run for the tank where [[vegapunk|Vegapunk]] is waiting.',
+          it: '[[sanji|Sanji]] va a cercare [[jewelry-bonney|Bonney]], ma Pomsky la trova per primo. La ragazza usa il suo N.D.E., e i soldati intorno a lui crollano. Mentre [[bluegrass|Bluegrass]] le scaglia contro un Pacifista, Sanji la toglie di mezzo. Allora Pomsky, per metà lontra, cala su tutti e due il suo Otter Hammer, ma Sanji e Bonney riescono a tornare al carro armato dove li aspetta [[vegapunk|Vegapunk]].',
+          en: '[[sanji|Sanji]] goes looking for [[jewelry-bonney|Bonney]], but Pomsky finds her first. She uses her N.D.E., and the soldiers around him drop. While [[bluegrass|Bluegrass]] turns a Pacifista on the girl, Sanji gets her out of the way. Then Pomsky, half sea otter now, brings his Otter Hammer down on the two of them, but Sanji and Bonney get back to the tank where [[vegapunk|Vegapunk]] is waiting.',
         },
       },
     },
@@ -496,8 +493,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Dentro l’isola', en: 'Onto the island' },
         body: {
-          it: 'I Pacifista sparano sulla flotta, e i viceammiragli ricevono l’ordine di lasciare i loro posti e uccidere [[jewelry-bonney|Bonney]], che ha il comando delle macchine. [[tosa|Tosa]] annuncia di averla nel mirino e le va dietro. Poi la sua linea tace. Pomsky si chiede se sia stato battuto dalla reazione della preda o se abbia incontrato uno dei giganti sbarcati dall’altra parte dell’isola, e decide di andare a vedere: lui attraverserà l’isola, mentre [[bluegrass|Bluegrass]] prende la via del mare.',
-          en: 'The Pacifistas are firing on the fleet, and the vice admirals are ordered to leave their posts and kill [[jewelry-bonney|Bonney]], who has command of the machines. [[tosa|Tosa]] reports that he has her in sight and goes after her. Then his line goes dead. Pomsky wonders whether his prey struck back and beat him, or whether he ran into one of the giants who have landed on the far side of the island, and decides to find out: he will go through the island, while [[bluegrass|Bluegrass]] takes the sea.',
+          it: 'I Pacifista si sono rivoltati contro la flotta, e i viceammiragli ricevono l’ordine di uccidere [[jewelry-bonney|Bonney]], che ha il comando delle macchine. [[tosa|Tosa]] comunica che le sta dando la caccia, poi il contatto con lui si interrompe. Pomsky decide di scendere a terra e di occuparsi lui della ragazza.',
+          en: 'The Pacifistas have turned on the fleet, and the vice admirals are ordered to kill [[jewelry-bonney|Bonney]], who has command of the machines. [[tosa|Tosa]] reports that he is going after her, and then contact with him is lost. Pomsky decides to go ashore and deal with the girl himself.',
         },
       },
     },
@@ -505,10 +502,10 @@ export const eggheadChronicles = {
       episode: 1146,
       chapter: 1112,
       value: {
-        title: { it: 'Non chiamarlo arma', en: 'Not a weapon' },
+        title: { it: 'Battuto dalla preda', en: 'Beaten by his quarry' },
         body: {
-          it: 'Con [[guillotine|Guillotine]] e [[red-king|Red King]] aspetta davanti alla nave dei giganti per impedire a [[jewelry-bonney|Bonney]] di salire a bordo. [[franky|Franky]] mette a terra Red King, e Pomsky punta sulla ragazza: quelle armi, grida, non se le terrà. Bonney affida [[bartholomew-kuma|Kuma]] a un gigante e dice a Pomsky di non chiamare arma suo padre. Poi lo trasforma in un bambino piccolo e lo spedisce via con un calcio, gridando che suo padre è un eroe e ordinandogli di rimangiarsi quello che ha detto. Guillotine le chiede di smettere: la scena è troppo penosa.',
-          en: 'With [[guillotine|Guillotine]] and [[red-king|Red King]] he waits in front of the giants’ ship to stop [[jewelry-bonney|Bonney]] from boarding it. [[franky|Franky]] knocks Red King down, and Pomsky goes for the girl: she will not keep those weapons, he shouts. Bonney leaves [[bartholomew-kuma|Kuma]] to a giant and tells Pomsky not to call her father a weapon. Then she turns him into a small child and kicks him away, shouting that her father is a hero and telling him to take it back. Guillotine begs her to stop: the scene is too pathetic.',
+          it: '[[guillotine|Guillotine]], [[red-king|Red King]] e Pomsky intercettano [[jewelry-bonney|Bonney]] e i suoi prima che salgano sulla nave dei giganti. Pomsky punta sulla ragazza, ma questa volta la preda si rivela troppo forte per lui: Bonney lo sconfigge, mentre [[franky|Franky]] sconfigge Red King.',
+          en: '[[guillotine|Guillotine]], [[red-king|Red King]] and Pomsky cut off [[jewelry-bonney|Bonney]] and her group before they can board the giants’ ship. Pomsky goes after the girl, but this time his quarry proves too much for him: Bonney defeats him, while [[franky|Franky]] defeats Red King.',
         },
       },
     },
@@ -519,18 +516,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Resisti e sopravvivi', en: 'Endure and survive' },
         body: {
-          it: 'Su Egghead [[jaygarcia-saturn|Saturn]] chiama [[bartholomew-kuma|Kuma]] l’unico superstite dei Bucanieri, e la storia torna alla nascita di Kuma. Klap si rivolge al medico, che capisce che si tratta del sangue del bambino e promette di non dirlo a nessuno. Anni dopo lo stesso medico piomba in casa: al suo ospedale sono arrivati gli uomini del Governo, Klap deve scappare. Li prendono tutti lo stesso, mentre lui li supplica di lasciare andare moglie e figlio, perché il sangue dei Bucanieri ce l’ha solo lui. Da schiavo, Kuma ritrova il padre ferito e scopre che sua madre è morta. Quando Kuma risponde che anche per lui sarebbe meglio morire, Klap gli dice di resistere: Nika, il Dio del Sole, verrà a portarlo sotto il sole. Nika ride sempre, dice, e ne balla il ritmo. Un Drago Celeste gli spara per il rumore.',
-          en: 'On Egghead, [[jaygarcia-saturn|Saturn]] calls [[bartholomew-kuma|Kuma]] the sole survivor of the Buccaneers, and the story goes back to Kuma’s birth. Clapp turns to the doctor, who guesses it is about the baby’s blood and promises never to tell. Years later the same doctor bursts in: Government men have come to the hospital, and Clapp must run. The family is taken anyway, while Clapp begs them to let his wife and son go, since only he has Buccaneer blood. As a slave, Kuma meets his injured father again and learns that his mother is dead. When Kuma says he would be better off dead too, Clapp tells him to endure: Nika, the Sun God, will come and take him into the sun. Nika is always laughing, he says, and he dances the rhythm. A Celestial Dragon shoots him for the noise.',
-        },
-      },
-    },
-    {
-      episode: 1131,
-      value: {
-        title: { it: 'Dai tempi di tuo padre', en: 'Since your father’s time' },
-        body: {
-          it: 'Nel Regno di Sorbet, ogni domenica [[bartholomew-kuma|Kuma]] cura gli anziani che vengono nella sua chiesa. Uno di loro la frequenta dai tempi di suo padre, e racconta che un giorno l’intera famiglia è sparita e che tutti si sono sentiti sollevati quando Kuma è tornato. I suoi genitori, dice, saranno felici da qualche parte, a vedere il figlio diventato pastore. Anni dopo [[ginny|Ginny]] chiede a Kuma di sposarla, e lui dice di no. Nella testa risente il padre che supplica gli uomini del Governo di lasciare andare moglie e figlio, perché il sangue dei Bucanieri ce l’ha solo lui, e che gli dice che sua madre è morta. Kuma non vuole che Ginny sia infelice.',
-          en: 'In the Sorbet Kingdom, every Sunday [[bartholomew-kuma|Kuma]] treats the old people who come to his church. One of them has been coming since his father’s time, and says the whole family vanished one day and that everyone was relieved when Kuma came back. His parents, the parishioner says, must be happy somewhere to see their son become a pastor. Years later [[ginny|Ginny]] asks Kuma to marry her, and he says no. In his head he hears his father again, begging the Government men to let his wife and child go since only he has Buccaneer blood, and telling him that his mother is dead. Kuma does not want Ginny to be unhappy.',
+          it: 'Su Egghead [[jaygarcia-saturn|Saturn]] rivela che [[bartholomew-kuma|Kuma]] è un Bucaniere, e la storia torna alla sua nascita a Sorbet. Suo padre, Klap, è un Bucaniere, sua madre è un’umana. Il Governo Mondiale li cattura tutti e tre e ne fa degli schiavi. Più tardi Kuma viene a sapere che sua madre è morta. Quando il bambino perde la voglia di vivere, Klap gli dice di resistere: un giorno Nika verrà a liberarlo. Klap balla per tirare su il figlio, e per quel rumore un Nobile Mondiale gli spara e lo uccide.',
+          en: 'On Egghead, [[jaygarcia-saturn|Saturn]] reveals that [[bartholomew-kuma|Kuma]] is a Buccaneer, and the story goes back to his birth in Sorbet. His father, Clapp, is a Buccaneer, and his mother is human. The World Government captures all three and makes them slaves. Later Kuma learns that his mother has died. When the boy loses the will to live, Clapp tells him to keep going: one day Nika will come and set him free. Clapp dances to cheer him up, and a World Noble shoots Clapp dead for the noise.',
         },
       },
     },
@@ -541,8 +528,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Soltanto il nord', en: 'Only the north' },
         body: {
-          it: 'Gli anziani che vengono nella chiesa di [[bartholomew-kuma|Kuma]] dicono che il nuovo re, Bekori, non ha cuore: i malati che non possono pagare il tributo celeste finiscono nelle sue prigioni, e un vecchio rinchiuso lì è appena morto di fame. Anni dopo i suoi soldati cominciano a portare via la gente del sud, e Kuma li affronta. A un soldato Bekori spiega la nuova legge: da oggi il Regno di Sorbet è soltanto il nord dell’isola, perché il tributo si calcola sul numero dei cittadini e il sud, pieno di vecchi che pagano poco, trascina giù tutti. Kuma, [[ginny|Ginny]] e i loro amici finiscono in cella. Poi qualcuno assalta il palazzo, Bekori cede e la legge sugli schiavi viene abolita. Ad assaltarlo sono stati [[emporio-ivankov|Ivankov]] e [[monkey-d-dragon|Dragon]].',
-          en: 'The old people who come to [[bartholomew-kuma|Kuma]]’s church say the new king, Bekori, is cold and heartless: the sick who cannot pay the Heavenly Tribute go to his prison, and an old man jailed there has just starved to death. Years later his soldiers start carrying off people from the South, and Kuma fights them. Bekori explains the new law to a soldier: from today only the north of the island is the Sorbet Kingdom, because the tribute is set by the number of citizens and the South, full of old people who pay little, drags everyone down. Kuma, [[ginny|Ginny]] and their friends end up in his cells. Then outsiders storm the palace, Bekori gives in and the slave policy is repealed. The outsiders are [[emporio-ivankov|Ivankov]] and [[monkey-d-dragon|Dragon]].',
+          it: 'Il nuovo re del Regno di Sorbet, Bekori, è un tiranno: chi non può pagare il tributo celeste finisce nella sua prigione. Anni dopo dichiara che il regno è soltanto il nord dell’isola: così il tributo si riduce, e i suoi uomini possono rendere schiava la gente del sud. [[bartholomew-kuma|Kuma]] si ribella e finisce in cella con [[ginny|Ginny]]. Poi i Cacciatori della Libertà, guidati da [[emporio-ivankov|Ivankov]] e [[monkey-d-dragon|Dragon]], si muovono contro Bekori, liberano gli schiavi e mettono fine alla sua legge.',
+          en: 'The new king of the Sorbet Kingdom, Bekori, is a tyrant: those who cannot pay the Heavenly Tribute go to his prison. Years later he declares that only the north of the island is the kingdom, which lowers the tribute and lets his men enslave the people of the South. [[bartholomew-kuma|Kuma]] fights back and ends up in prison with [[ginny|Ginny]]. Then the Freedom Fighters, led by [[emporio-ivankov|Ivankov]] and [[monkey-d-dragon|Dragon]], move against Bekori, free the slaves and put an end to his law.',
         },
       },
     },
@@ -554,8 +541,8 @@ export const eggheadChronicles = {
           en: 'The Solo Revolution',
         },
         body: {
-          it: 'Sedici anni dopo Bekori ci riprova: il sud brucia, e lui spiega che un paese lontano, a est, ha fatto lo stesso e si è guadagnato le lodi dei Draghi Celesti. Quando davanti al castello si radunano i manifestanti, ordina di spararne quattro o cinque. Poi arriva [[bartholomew-kuma|Kuma]]. Bekori gli offre tutta la terra che ha bruciato, poi lo avverte che il Governo Mondiale non tollererà un attacco al re, e Kuma abbatte il castello con un colpo solo. Quella notte resta nella storia come la rivoluzione di un uomo solo. Dall’esilio Bekori sta dietro ai giornali che accusano Kuma di aver bruciato un villaggio e preso il trono con la forza. Poi torna con una flotta della Marina, gridando che il re di questo paese è lui. Kuma affonda tutte le navi.',
-          en: 'Sixteen years later Bekori tries again: the South burns, and he explains that a country far to the east did the same and won the Celestial Dragons’ praise. When protesters gather at the castle gate, he orders four or five of them shot. Then [[bartholomew-kuma|Kuma]] walks in. Bekori offers him all the land he has burned, then warns him that the World Government will not tolerate an attack on a king, and Kuma brings the whole castle down in one blow. The night goes down as the Solo Revolution. From exile Bekori is behind newspaper stories saying Kuma burned a village and took the throne by force. Then he comes back with a Navy fleet, shouting that he is the king of this country. Kuma sinks every ship.',
+          it: 'Anni dopo Bekori ci riprova, stavolta per spazzare via i poveri del sud. [[bartholomew-kuma|Kuma]] va al castello e lo abbatte con un colpo solo: è la rivoluzione di un uomo solo. Bekori, cacciato, sfrutta i suoi legami con il Governo Mondiale per dipingere Kuma come un tiranno che ha preso il trono con la forza. Poi torna con una flotta della Marina, e Kuma affonda tutte le navi.',
+          en: 'Years later Bekori tries again, this time to wipe out the poor of the South. [[bartholomew-kuma|Kuma]] goes to the castle and brings it down in one blow: the Solo Revolution. Bekori, driven out, uses his ties with the World Government to paint Kuma as a tyrant who took the throne by force. Then he comes back with a Navy fleet, and Kuma sinks every ship.',
         },
       },
     },
@@ -564,10 +551,10 @@ export const eggheadChronicles = {
     {
       episode: 1133,
       value: {
-        title: { it: 'Scambiata per Bonney', en: 'Taken for Bonney' },
+        title: { it: 'Chi resta con Bonney', en: 'Who stays with Bonney' },
         body: {
-          it: 'Nella chiesa di [[bartholomew-kuma|Kuma]], [[jewelry-bonney|Bonney]] ha appena scoperto di poter cambiare età e prova a farsi vecchia. Intanto alla porta bussa [[bulldog|Bulldog]], che chiede udienza a re Kuma e dice che sua madre è già dentro: Conney, l’ex regina madre. La vecchina rugosa è proprio quella che Gyogyo ha appena scambiato per Bonney, e Kuma e Gyogyo si scusano; lei risponde che non importa. Bulldog porta la notizia che [[bekori|Bekori]] vuole riprendersi il trono con l’aiuto del Governo Mondiale. Prima di lasciare il paese, Kuma dice a Bonney di fare la brava e di ascoltare Bulldog e Conney.',
-          en: 'In [[bartholomew-kuma|Kuma]]’s church, [[jewelry-bonney|Bonney]] has just found out she can change her age and is trying to make herself old. Meanwhile [[bulldog|Bulldog]] knocks, asks for an audience with King Kuma, and says his mother is already inside: Conney, the former queen dowager. The wrinkled little woman is the one Gyogyo has just taken for Bonney, and Kuma and Gyogyo apologise; she tells them it is fine. Bulldog brings word that [[bekori|Bekori]] means to take back the throne with the World Government behind him. Before he leaves the country, Kuma tells Bonney to be good and to listen to Bulldog and Conney.',
+          it: 'Dopo la rivoluzione di un uomo solo, [[bartholomew-kuma|Kuma]] è il nuovo re di Sorbet, ma continua a vivere nella sua chiesa con [[jewelry-bonney|Bonney]], che ha sviluppato il potere di un frutto del diavolo. Conney arriva alla chiesa con [[bulldog|Bulldog]] per parlare del ritorno di [[bekori|Bekori]], e viene scambiata per Bonney, come se la bambina si fosse trasformata in una vecchia. Bekori vuole riprendersi il trono con l’aiuto della Marina. Kuma sa che fermandolo diventerà un criminale: perciò lascia Bonney a Bulldog e a Conney, due ex regnanti di Sorbet, e va a difendere il paese.',
+          en: 'After the Solo Revolution, [[bartholomew-kuma|Kuma]] is the new king of Sorbet, but he goes on living in his church with [[jewelry-bonney|Bonney]], who has developed a Devil Fruit power. Conney comes to the church with [[bulldog|Bulldog]] to talk about [[bekori|Bekori]]’s return, and she is taken for Bonney, as if the girl had made herself old. Bekori means to take the throne back with the Marines. Kuma knows that stopping him will make him a criminal, so he leaves Bonney with Bulldog and Conney, two former royals of Sorbet, and goes to defend the country.',
         },
       },
     },
@@ -575,10 +562,10 @@ export const eggheadChronicles = {
       episode: 1135,
       chapter: 1101,
       value: {
-        title: { it: 'Il lupo saggio', en: 'A wise wolf' },
+        title: { it: 'Il piano di Conney', en: 'Conney’s plan' },
         body: {
-          it: 'Le lettere di [[bartholomew-kuma|Kuma]] non arrivano, e Conney dice a [[jewelry-bonney|Bonney]] di avere pazienza. Quando Gyogyo le chiede perché i poteri di Bonney debbano restare segreti, risponde che è per prudenza: il lupo saggio nasconde le zanne. Il nono compleanno di Bonney si festeggia con la pizza gigante speciale di nonna Conney. Quando Bonney è guarita e [[alpha|Alpha]] le vieta ancora di uscire, Conney le dice la verità: Alpha e i suoi sono agenti dei servizi segreti del Governo, e Alpha, ubriaca in città, ha detto che la bambina è già guarita. Conney ha già parlato con Gyogyo e gli altri, e manda Bonney al porto. Bonney esce travestita da lei, e quando Alpha arriva a cercarla, Conney le dice di essere Bonney.',
-          en: '[[bartholomew-kuma|Kuma]]’s letters never come, and Conney tells [[jewelry-bonney|Bonney]] to be patient. When Gyogyo asks why Bonney’s powers must be kept secret, she says it is just to be safe: a wise wolf hides its fangs. Bonney’s ninth birthday is celebrated with Grandma Conney’s special giant pizza. When Bonney is cured and [[alpha|Alpha]] still will not let her out, Conney tells her the truth: Alpha and her people are Government intelligence agents, and Alpha, drunk in town, has said that the girl is already cured. Conney has already spoken to Gyogyo and the others, and sends Bonney to the port. Bonney walks out disguised as her, and when Alpha comes looking, Conney tells her that she is Bonney.',
+          it: 'Le lettere di [[bartholomew-kuma|Kuma]] non arrivano mai a [[jewelry-bonney|Bonney]], e Conney dice alla bambina di non mostrare ad [[alpha|Alpha]] il potere del frutto del diavolo. Quando Bonney è guarita e Alpha continua a non lasciarla uscire, Conney scopre che Alpha è un’agente del Governo. Con l’aiuto di alcuni del paese organizza la fuga: Bonney prende l’aspetto di Conney, esce dalla chiesa e si mette in mare per cercare suo padre.',
+          en: '[[bartholomew-kuma|Kuma]]’s letters never reach [[jewelry-bonney|Bonney]], and Conney tells the girl to keep her Devil Fruit power hidden from [[alpha|Alpha]]. When Bonney is cured and Alpha still will not let her out, Conney finds out that Alpha is a Government agent. With the help of some townspeople, she plans the escape: Bonney takes on Conney’s appearance, walks out of the church and sets sail to find her father.',
         },
       },
     },
@@ -587,10 +574,10 @@ export const eggheadChronicles = {
     {
       episode: 1133,
       value: {
-        title: { it: 'Udienza da re Kuma', en: 'An audience with King Kuma' },
+        title: { it: 'Al fianco di re Kuma', en: 'At King Kuma’s side' },
         body: {
-          it: 'Dopo la rivoluzione di un uomo solo, [[bartholomew-kuma|Kuma]] è re soltanto di nome e continua a vivere nella sua vecchia chiesa; a governare il paese dal palazzo è Bulldog, che era re due regni fa. Un giorno bussa alla chiesa e chiede udienza, si presenta a [[jewelry-bonney|Bonney]] come l’aiutante di suo padre e annuncia che sua madre, [[conney|Conney]], è già lì. In giro c’è un giornale secondo cui Kuma ha bruciato un villaggio e preso il trono con la forza. Dietro c’è [[bekori|Bekori]], dice Bulldog: ha il Governo Mondiale dalla sua e si preparano navi da guerra. Kuma risponde che combatterà, e gli chiede di prendere il trono e di proteggere Bonney. Bulldog promette di ricreare per lei le condizioni della chiesa.',
-          en: 'After the Solo Revolution, [[bartholomew-kuma|Kuma]] is king in name only and goes on living in his old church; the country is run from the palace by Bulldog, who was king two reigns ago. One day he knocks at the church and asks for an audience, introduces himself to [[jewelry-bonney|Bonney]] as her father’s aide, and says his mother, [[conney|Conney]], is already there. A newspaper is going round saying Kuma burned a village and took the throne by force. [[bekori|Bekori]] is behind it, Bulldog says: he has the World Government on his side, and warships are being prepared. Kuma answers that he will fight, and asks Bulldog to take the throne and shelter Bonney. Bulldog promises to recreate the church’s conditions for her.',
+          it: '[[bartholomew-kuma|Kuma]] ora è re di Sorbet, e Bulldog, che regnava prima di [[bekori|Bekori]], lo aiuta a svolgere il suo compito. Ma Bekori non si è arreso. Forte dell’appoggio del Governo Mondiale, progetta di tornare con la Marina, mentre Kuma viene dipinto come un tiranno che ha preso il trono con la forza. Kuma va a fermare Bekori e affida [[jewelry-bonney|Bonney]] a Bulldog e a [[conney|Conney]].',
+          en: '[[bartholomew-kuma|Kuma]] is now king of Sorbet, and Bulldog, who reigned before [[bekori|Bekori]], helps him do the job. But Bekori has not given up. With the World Government behind him, he plans to return with the Marines, while Kuma is painted as a tyrant who took the throne by force. Kuma goes to stop Bekori and entrusts [[jewelry-bonney|Bonney]] to Bulldog and [[conney|Conney]].',
         },
       },
     },
@@ -599,20 +586,21 @@ export const eggheadChronicles = {
     {
       episode: 1134,
       value: {
-        title: { it: 'L’infermiera Alpha', en: 'Nurse Alpha' },
+        title: { it: 'L’arrivo di Alpha', en: 'Alpha arrives' },
         body: {
-          it: 'Dopo sei mesi nel laboratorio di [[vegapunk|Vegapunk]], [[bartholomew-kuma|Kuma]] riporta [[jewelry-bonney|Bonney]] alla chiesa di Sorbet, e [[conney|Conney]] dice che tutti saranno felici di badare di nuovo a lei. Allora si fa avanti una donna: per ordine del medico resterà con Bonney finché non sarà guarita del tutto, e ogni giorno le misurerà la febbre e le darà la medicina. È Alpha, un’infermiera. I suoi costruiscono un alloggio davanti alla chiesa, e lei avverte tutti di portare un documento: finché la bambina non è guarita, nessuna persona sospetta può avvicinarla. Prima che Kuma parta, nessuno dei due parla ad alta voce. Il collo di un bambino, pensa lei, non è niente da spezzare. Lo so, pensa lui, non tornerò.',
-          en: 'After six months in [[vegapunk|Vegapunk]]’s laboratory, [[bartholomew-kuma|Kuma]] brings [[jewelry-bonney|Bonney]] back to the church in Sorbet, and [[conney|Conney]] says they will all be happy to look after her again. Then a woman steps forward: by the doctor’s orders she will stay with Bonney until she is fully cured, taking her temperature and giving her medicine every day. She is Alpha, a nurse. Her people build their lodgings in front of the church, and she tells everyone to carry ID, since no suspicious person may come near the girl until she is cured. Before Kuma leaves, neither of them says anything aloud. A child’s neck, she thinks, is nothing to snap. I know, he thinks, I will not come back.',
+          it: 'Dopo sei mesi nel laboratorio di [[vegapunk|Vegapunk]], la cura di [[jewelry-bonney|Bonney]] è conclusa, e su richiesta di [[bartholomew-kuma|Kuma]] la bambina torna alla chiesa di Sorbet per finire di guarire. Lì rimane un’infermiera, Alpha, a sorvegliarla. Le condizioni sono di San [[jaygarcia-saturn|Saturn]]: il Governo Mondiale tiene la bambina in suo potere, e se Kuma verrà meno ai patti lei diventerà una schiava.',
+          en: 'After six months in [[vegapunk|Vegapunk]]’s laboratory, [[jewelry-bonney|Bonney]]’s treatment is over, and at [[bartholomew-kuma|Kuma]]’s request she goes back to the church in Sorbet to finish recovering. A nurse, Alpha, stays there to watch over her. The terms are Saint [[jaygarcia-saturn|Saturn]]’s: the World Government keeps the girl in its hands, and if Kuma breaks his side of the deal, she will be made a slave.',
         },
       },
     },
     {
       episode: 1135,
+      chapter: 1101,
       value: {
         title: { it: 'La fuga', en: 'The escape' },
         body: {
-          it: 'Ogni lettera di [[bartholomew-kuma|Kuma]] passa prima da Alpha: il giornale lo fa portare alla cassetta della chiesa, le lettere no, una decina al mese, e lei le liquida con disprezzo. La medicina che dà ogni giorno a [[jewelry-bonney|Bonney]], pensa, è solo una caramella cattiva. Quando Bonney è guarita, Alpha le vieta di uscire prima dei dieci anni. Poi [[conney|Conney]] scopre che Alpha, ubriaca in città, ha detto che la bambina è guarita, e che lei e i suoi sono agenti del Governo. Bonney esce travestita da Conney. Alpha insegue in volo la barca da pesca con le tecniche di combattimento del Governo: la bambina si può ferire, purché non muoia, e chi l’aiuta si può eliminare. Bonney prende l’aspetto di Nika e la abbatte con un pugno gigante.',
-          en: 'Every letter [[bartholomew-kuma|Kuma]] sends reaches Alpha first: she has the newspaper taken to the church mailbox but not the letters, about ten a month, which she sneers at. The medicine she gives [[jewelry-bonney|Bonney]] every day is, she thinks, only a bad-tasting candy. When Bonney is cured, Alpha refuses to let her out before her tenth birthday. Then [[conney|Conney]] learns that Alpha, drunk in town, has said the girl is cured, and that Alpha’s people are Government agents. Bonney walks out disguised as Conney. Alpha flies after the fishing boat with the Six Powers: the girl may be hurt short of death, and whoever helps her may be killed. Bonney takes on the look of Nika and strikes her down with a giant fist.',
+          it: '[[bartholomew-kuma|Kuma]] scrive a [[jewelry-bonney|Bonney]], ma Alpha intercetta le lettere e le distrugge. Quando Bonney è guarita, Alpha si rifiuta ancora di lasciarla andare, e [[conney|Conney]] scopre che Alpha è un’agente del Governo. Bonney esce di nascosto travestita da Conney e prende il mare, e Alpha insegue la nave correndo in aria, decisa a riprendersi la bambina e a uccidere chi l’accompagna. Bonney usa il potere del suo frutto del diavolo per ingrandirsi e abbatte Alpha.',
+          en: '[[bartholomew-kuma|Kuma]] writes to [[jewelry-bonney|Bonney]], but Alpha intercepts the letters and destroys them. When Bonney is cured, Alpha still refuses to let her leave, and [[conney|Conney]] finds out that Alpha is a Government agent. Bonney slips out disguised as Conney and puts to sea, and Alpha chases the ship through the air, meaning to take the girl back and kill the people with her. Bonney uses her Devil Fruit power to grow and strikes Alpha down.',
         },
       },
     },
@@ -623,8 +611,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Avanti le navi da guerra', en: 'Warships forward' },
         body: {
-          it: 'I Pacifista si sono rivoltati contro la flotta della Marina, e i rapporti sui danni non smettono di arrivare: una trentina di navi piccole e medie sono già affondate, e il numero cresce. Dall’altoparlante Red King chiede il conto, poi dà l’ordine: le navi piccole e medie si ritirano, avanzano solo quelle da guerra, perché così non si va da nessuna parte. I suoi uomini rispondono, sissignore, viceammiraglio Red King, e le navi da guerra aprono il fuoco sui Pacifista. Qualcuno chiede perché debbano attaccare le loro stesse armi.',
-          en: 'The Pacifistas have turned on the Marine fleet, and the damage reports keep coming in: some thirty small and medium ships have already sunk, and the number is rising. Over the speakers Red King asks for the count, then gives the order: the small and medium vessels fall back, only the warships move forward, because this is getting them nowhere. His men answer, yes, Vice Admiral Red King, and the warships open fire on the Pacifistas. Someone asks why they have to attack their own weapons.',
+          it: 'I Pacifista si sono rivoltati contro la flotta della Marina e stanno facendo a pezzi le navi piccole e medie. Red King, uno dei viceammiragli che guidano l’attacco a Egghead, ordina alle navi da guerra di concentrare il fuoco sui Pacifista, anche se quelle macchine sono armi della Marina stessa.',
+          en: 'The Pacifistas have turned on the Marine fleet and are wrecking its small and medium ships. Red King, one of the vice admirals leading the attack on Egghead, orders the warships to turn their fire on the Pacifistas, although those machines are the Marines’ own weapons.',
         },
       },
     },
@@ -632,13 +620,10 @@ export const eggheadChronicles = {
       episode: 1146,
       chapter: 1112,
       value: {
-        title: {
-          it: 'Il destro di Franky',
-          en: 'Steam against a Strong Right',
-        },
+        title: { it: 'Sulla strada di Franky', en: 'In Franky’s way' },
         body: {
-          it: 'La nave dei giganti aspetta sulla costa nord-orientale, e Red King le sta davanti con [[guillotine|Guillotine]] e [[pomsky|Pomsky]] per impedire a [[jewelry-bonney|Bonney]] di salire a bordo. Quando arrivano i giganti che portano lei, [[franky|Franky]] e [[bartholomew-kuma|Kuma]], Franky dice ai viceammiragli di togliersi di mezzo, e Red King risponde che non li lascerà passare. I due colpiscono nello stesso momento: lo Steam Knuckle di Red King contro lo Strong Right di Franky. Red King non fa in tempo a finire il nome della sua tecnica che il pugno di Franky lo manda a terra.',
-          en: 'The giants’ ship is waiting on the northeast coast, and Red King stands in front of it with [[guillotine|Guillotine]] and [[pomsky|Pomsky]] to keep [[jewelry-bonney|Bonney]] from boarding. When the giants carrying her, [[franky|Franky]] and [[bartholomew-kuma|Kuma]] arrive, Franky tells the vice admirals to get out of the way, and Red King answers that he will not let them pass. The two punch at the same moment: Red King’s Steam Knuckle against Franky’s Strong Right. Red King has not finished calling the name of his technique when Franky’s fist knocks him down.',
+          it: 'Mentre il gruppo di [[jewelry-bonney|Bonney]] va verso la nave dei giganti, Red King lo intercetta con [[guillotine|Guillotine]] e [[pomsky|Pomsky]] per impedire alla ragazza di fuggire. I viceammiragli attaccano Bonney, [[franky|Franky]] e [[bartholomew-kuma|Kuma]], ma Franky sconfigge Red King, e Bonney sconfigge Pomsky.',
+          en: 'As [[jewelry-bonney|Bonney]]’s group makes for the giants’ ship, Red King cuts it off with [[guillotine|Guillotine]] and [[pomsky|Pomsky]] to stop the girl from escaping. The vice admirals attack Bonney, [[franky|Franky]] and [[bartholomew-kuma|Kuma]], but Franky defeats Red King, and Bonney defeats Pomsky.',
         },
       },
     },
@@ -649,8 +634,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Annullare il Buster Call', en: 'Calling it off' },
         body: {
-          it: 'Protetti dai loro scudi a bolla, i Pacifista continuano ad affondare la flotta, i giganti sono sbarcati dall’altra parte dell’isola e gli imprevisti si susseguono. Hound chiede se il Buster Call si possa annullare, anche se sarebbe la prima volta. [[guillotine|Guillotine]] non ne vuole sapere: è stato [[vegapunk|Vegapunk]] a dare a un pirata il potere sui Pacifista, il che fa di lui un traditore del Governo e un criminale, e annullare non è possibile. Per rimettere in piedi la battaglia bisogna riprendersi le macchine, e a ogni viceammiraglio arriva l’ordine: lasciare il proprio posto e uccidere [[jewelry-bonney|Bonney]].',
-          en: 'Behind their bubble shields the Pacifistas keep sinking the fleet, the giants have landed on the far side of the island, and one unexpected event follows another. Hound asks whether the Buster Call could be called off, although that would be unprecedented. [[guillotine|Guillotine]] will not have it: it was [[vegapunk|Vegapunk]] who gave a pirate power over the Pacifistas, which makes him a complete traitor to the Government and a major offender, and calling it off is not an option. To turn things around they have to take the machines back, and the order goes out to every vice admiral: leave your post and kill [[jewelry-bonney|Bonney]].',
+          it: 'Con i Pacifista rivoltati contro la flotta, Hound chiede se non si possa ancora annullare il Buster Call. [[guillotine|Guillotine]] non ne vuole sapere: è stato lo stesso [[vegapunk|Vegapunk]] a lasciare che una pirata prendesse il controllo di quelle macchine. Poco dopo ai viceammiragli viene ordinato di puntare su [[jewelry-bonney|Bonney]], per riportare i Pacifista agli ordini della Marina.',
+          en: 'With the Pacifistas turned against the fleet, Hound asks whether the Buster Call could still be called off. [[guillotine|Guillotine]] will not hear of it: [[vegapunk|Vegapunk]] himself let a pirate take control of those machines. Soon the vice admirals are ordered to go after [[jewelry-bonney|Bonney]], so that the Pacifistas answer to the Marines again.',
         },
       },
     },
@@ -658,10 +643,13 @@ export const eggheadChronicles = {
       episode: 1152,
       chapter: 1120,
       value: {
-        title: { it: 'Nessuna informazione', en: 'No information' },
+        title: {
+          it: 'Il gigante di ferro si schiera',
+          en: 'The giant takes a side',
+        },
         body: {
-          it: 'La nave dei giganti si sta allontanando dalla costa nord-orientale quando sopra Egghead si alzano quattro sagome enormi: un cinghiale, un serpente, un uccello e un robot. Un marine si volta verso Hound e gli chiede che cosa stia succedendo. Hound non ha una risposta: non lo sa, dice, e non ha nessuna informazione. Il robot è [[emet|Emet]], il gigante di ferro, e parla. Si mette tra [[monkey-d-luffy|Rufy]] e gli Astri di Saggezza che lo inseguono, e dice di essere felice di poter combattere di nuovo per lui.',
-          en: 'The giants’ ship is pulling away from the northeast coast when four enormous shapes rise over Egghead: a boar, a snake, a bird and a robot. A Marine turns to Hound and asks what is going on. Hound has no answer: he does not know, he says, and he has no information. The robot is [[emet|Emet]], the iron giant, and it speaks. It steps between [[monkey-d-luffy|Luffy]] and the Elders who are chasing him, and says it is happy to fight for him again.',
+          it: 'Hound è tra i marine che cercano di impedire ai giganti di lasciare Egghead, e ha ordinato di prendere di mira la loro nave. Poi vedono il gigante di ferro, [[emet|Emet]], difendere [[monkey-d-luffy|Rufy]] da due dei Cinque Astri di Saggezza, [[topman-warcury|Warcury]] e [[shepherd-ju-peter|Ju Peter]].',
+          en: 'Hound is among the Marines trying to keep the giants from leaving Egghead, and has ordered them to take aim at their ship. Then they see the iron giant, [[emet|Emet]], defend [[monkey-d-luffy|Luffy]] against two of the Five Elders, [[topman-warcury|Warcury]] and [[shepherd-ju-peter|Ju Peter]].',
         },
       },
     },
@@ -669,10 +657,13 @@ export const eggheadChronicles = {
       episode: 1155,
       chapter: 1125,
       value: {
-        title: { it: 'Duecento anni fermo', en: 'Two hundred years still' },
+        title: {
+          it: 'Risparmiato duecento anni fa',
+          en: 'Spared two hundred years ago',
+        },
         body: {
-          it: 'I pirati sono scappati, e i nove viceammiragli si scusano con [[jaygarcia-saturn|Saturn]]: hanno guidato il Buster Call e hanno comunque lasciato fuggire la ciurma di Cappello di Paglia e [[jewelry-bonney|Bonney]]. Saturn non permette loro di inseguirli fino a Erbaf. Il vero errore, dice, è stata la trasmissione di [[vegapunk|Vegapunk]], ed è un’ironia che a salvare i pirati sia stato il gigante di ferro, [[emet|Emet]]: duecento anni fa l’ordine era di smantellarlo, ma lui disse di studiarlo, e da allora non si era più mosso, fino a muoversi per proteggere [[monkey-d-luffy|Rufy]]. Poco dopo il corpo di Saturn avvizzisce davanti ai viceammiragli, e di lui restano solo le ossa.',
-          en: 'The pirates have got away, and the nine vice admirals apologise to [[jaygarcia-saturn|Saturn]]: they led the Buster Call and still let the Straw Hats and [[jewelry-bonney|Bonney]] escape. Saturn will not let them follow to Elbaph. The real blunder, he says, was [[vegapunk|Vegapunk]]’s broadcast, and it is ironic that the iron giant, [[emet|Emet]], helped the pirates escape: two hundred years ago the order was to scrap it, but he told them to study it instead, and it never moved again until it moved to protect [[monkey-d-luffy|Luffy]]. Soon after, Saturn’s body withers in front of the vice admirals, and nothing is left of him but bones.',
+          it: 'I pirati sono scappati, e [[jaygarcia-saturn|Saturn]] non permette a Hound e agli altri viceammiragli di inseguirli fino a Erbaf. Ripensa al gigante di ferro, [[emet|Emet]], che ha aiutato la loro fuga: duecento anni fa era stato proprio Saturn a risparmiarlo. Poco dopo il suo corpo avvizzisce davanti ai viceammiragli, e di Saturn restano solo le ossa.',
+          en: 'The pirates have got away, and [[jaygarcia-saturn|Saturn]] will not let Hound and the other vice admirals follow them to Elbaph. He dwells on the iron giant, [[emet|Emet]], which helped them escape: two hundred years ago it was Saturn himself who had it spared. Soon his body withers in front of the vice admirals, and nothing is left of him but bones.',
         },
       },
     },
@@ -681,10 +672,10 @@ export const eggheadChronicles = {
     {
       episode: 1142,
       value: {
-        title: { it: 'Un traditore', en: 'A complete traitor' },
+        title: { it: 'Il comando a una pirata', en: 'A pirate in command' },
         body: {
-          it: 'Protetti dai loro scudi a bolla, i Pacifista affondano una nave della Marina dopo l’altra, e [[hound|Hound]] si chiede se il Buster Call si possa annullare. Guillotine non vuole sentirne parlare. È stato [[vegapunk|Vegapunk]], dice, a dare a un pirata il potere sui Pacifista, e questo fa di lui un traditore del Governo e un criminale: annullare l’operazione non è possibile. Per rimettere in piedi la battaglia bisogna prima riportare i Pacifista sotto il loro comando. L’ordine che segue chiede a ogni viceammiraglio di lasciare il proprio posto e uccidere la pirata che ha quel potere, [[jewelry-bonney|Bonney]].',
-          en: 'Behind their bubble shields the Pacifistas are sinking one Marine ship after another, and [[hound|Hound]] wonders whether the Buster Call could be called off. Guillotine will not hear of it. It was [[vegapunk|Vegapunk]], he says, who gave a pirate power over the Pacifistas, which makes him a complete traitor to the Government and a major offender, and calling the operation off is not an option. To turn the battle around they must first bring the Pacifistas back under their own command. The order that follows tells every vice admiral to leave his post and kill the pirate who holds that power, [[jewelry-bonney|Bonney]].',
+          it: '[[hound|Hound]] chiede se il Buster Call si possa ancora annullare, ora che i Pacifista si sono rivoltati contro la flotta. Guillotine risponde di no: è stato lo stesso [[vegapunk|Vegapunk]] a lasciare che una pirata prendesse il controllo delle macchine. Ai viceammiragli viene quindi ordinato di dare la caccia a quella pirata, [[jewelry-bonney|Bonney]], per riprendersele.',
+          en: '[[hound|Hound]] asks whether the Buster Call can still be called off, now that the Pacifistas have turned on the fleet. Guillotine says it cannot: [[vegapunk|Vegapunk]] himself let a pirate take control of the machines. So the vice admirals are ordered after that pirate, [[jewelry-bonney|Bonney]], to win them back.',
         },
       },
     },
@@ -692,10 +683,10 @@ export const eggheadChronicles = {
       episode: 1146,
       chapter: 1112,
       value: {
-        title: { it: 'Una scena penosa', en: 'Too pathetic to watch' },
+        title: { it: 'Strada sbarrata', en: 'The way is blocked' },
         body: {
-          it: 'I giganti portano [[franky|Franky]], [[jewelry-bonney|Bonney]] e [[bartholomew-kuma|Kuma]] verso la loro nave sulla costa nord-orientale, e davanti alla nave c’è Guillotine con [[red-king|Red King]] e [[pomsky|Pomsky]]: Bonney non deve salire a bordo. Franky mette a terra Red King. Pomsky dice a Bonney che quelle armi non se le terrà, e lei gli risponde di non chiamare arma suo padre. Trasforma Pomsky in un bambino piccolo e lo spedisce via con un calcio, gridando che suo padre è un eroe. Guillotine non riesce a guardare: la scena è troppo penosa, grida, e le chiede di smettere.',
-          en: 'The giants are carrying [[franky|Franky]], [[jewelry-bonney|Bonney]] and [[bartholomew-kuma|Kuma]] to their ship on the northeast coast, and Guillotine stands in front of it with [[red-king|Red King]] and [[pomsky|Pomsky]]: Bonney is not to board. Franky knocks Red King down. Pomsky tells Bonney she will not keep those weapons, and she tells him not to call her father a weapon. She turns Pomsky into a small child and kicks him away, shouting that her father is a hero. Guillotine cannot bear to watch: the scene is too pathetic, he cries, and he asks her to stop.',
+          it: '[[franky|Franky]], [[jewelry-bonney|Bonney]] e [[bartholomew-kuma|Kuma]] stanno andando verso la nave dei giganti quando Guillotine sbarra loro la strada con [[red-king|Red King]] e [[pomsky|Pomsky]]. I viceammiragli attaccano il gruppo per impedirgli di lasciare Egghead, ma Franky sconfigge Red King, e Bonney sconfigge Pomsky.',
+          en: '[[franky|Franky]], [[jewelry-bonney|Bonney]] and [[bartholomew-kuma|Kuma]] are making for the giants’ ship when Guillotine blocks their way with [[red-king|Red King]] and [[pomsky|Pomsky]]. The vice admirals attack the group to stop it from leaving Egghead, but Franky defeats Red King, and Bonney defeats Pomsky.',
         },
       },
     },
@@ -706,8 +697,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Il morso di Tosa', en: 'Tosa Bite' },
         body: {
-          it: 'I viceammiragli ricevono l’ordine di uccidere [[jewelry-bonney|Bonney]], e Tosa è il primo a rispondere: qui Tosa, bersaglio individuato, si avvicina ed esegue. Lei fugge verso la costa nord-orientale con [[franky|Franky]] e [[atlas|Atlas]], e anche quando Franky spinge al massimo le sue scarpe a razzo, Tosa li raggiunge. Le sue unghie, dice, sono dieci Shigan che tranciano anche una corazza. Si lancia su di loro con il suo Tosa Bite, e un colpo di [[brogy|Brogi]], appena arrivato con [[dorry|Dori]], lo pianta nel terreno. Sulle navi, gli altri si accorgono che la linea di Tosa è muta.',
-          en: 'The vice admirals are ordered to kill [[jewelry-bonney|Bonney]], and Tosa is the first to answer: this is Tosa, target confirmed, he will close in and carry out the order. She is fleeing towards the northeast coast with [[franky|Franky]] and [[atlas|Atlas]], and even when Franky pushes his rocket shoes to full power, Tosa catches up. His claws, he says, are ten Finger Pistols that will shred armour. He springs at them with his Tosa Bite, and a blow from [[brogy|Brogy]], just arrived with [[dorry|Dorry]], drives him into the ground. On the ships, the others notice that Tosa’s line has gone dead.',
+          it: 'I viceammiragli ricevono l’ordine di uccidere [[jewelry-bonney|Bonney]], e Tosa si mette sulle sue tracce. La raggiunge mentre fugge con [[franky|Franky]], e la attacca con il suo Tosa Bite. Prima che possa finirla, compaiono i giganti [[dorry|Dori]] e [[brogy|Brogi]], e lui finisce schiacciato a terra.',
+          en: 'The vice admirals are ordered to kill [[jewelry-bonney|Bonney]], and Tosa sets off after her. He catches up with her as she flees with [[franky|Franky]], and attacks with his Tosa Bite. Before he can finish her, the giants [[dorry|Dorry]] and [[brogy|Brogy]] appear, and he is smashed into the ground.',
         },
       },
     },
@@ -717,8 +708,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Di nuovo tra i nove', en: 'Back among the nine' },
         body: {
-          it: 'I pirati sono scappati, e Tosa è di nuovo in piedi tra i viceammiragli che si presentano a [[jaygarcia-saturn|Saturn]]. Si scusano insieme: in nove hanno guidato il Buster Call e hanno comunque lasciato fuggire la ciurma di Cappello di Paglia e [[jewelry-bonney|Bonney]], e ora vogliono inseguirli fino a Erbaf. Saturn dice di no: il vero errore è stata la trasmissione di [[vegapunk|Vegapunk]]. Quando il viceammiraglio Doberman gli chiede se Vegapunk abbia detto la verità, Saturn lo ferisce. Poi il corpo di Saturn comincia ad avvizzire, e prima che qualcuno possa aiutarlo scoppia, lasciando soltanto le ossa.',
-          en: 'The pirates have escaped, and Tosa is back on his feet among the vice admirals who come before [[jaygarcia-saturn|Saturn]]. They apologise together: the nine of them led the Buster Call and still let the Straw Hats and [[jewelry-bonney|Bonney]] get away, and now they want to follow them to Elbaph. Saturn says no: the real blunder was [[vegapunk|Vegapunk]]’s broadcast. When Vice Admiral Doberman asks him whether Vegapunk told the truth, Saturn wounds him. Then Saturn’s own body begins to wither, and before anyone can help him it bursts, leaving only bones.',
+          it: 'I pirati sono scappati da Egghead, e Tosa, che i giganti avevano messo fuori combattimento, è di nuovo tra i viceammiragli che si ritrovano con [[jaygarcia-saturn|Saturn]]. Saturn non permette ai marine di inseguire i pirati fino a Erbaf. Poco dopo il suo corpo avvizzisce, e di lui resta solo uno scheletro.',
+          en: 'The pirates have got away from Egghead, and Tosa, whom the giants had put out of the fight, is back among the vice admirals who gather with [[jaygarcia-saturn|Saturn]]. Saturn will not let the Marines follow the pirates to Elbaph. Soon his body withers, and nothing is left of him but a skeleton.',
         },
       },
     },
@@ -729,8 +720,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'La linea di Tosa', en: 'Tosa’s line' },
         body: {
-          it: 'I Pacifista si sono rivoltati contro la flotta, e Urban riferisce che dall’altra parte dell’isola sono sbarcati anche i giganti: un imprevisto dopo l’altro. I viceammiragli vengono mandati a uccidere [[jewelry-bonney|Bonney]], e [[tosa|Tosa]] annuncia di averla nel mirino. Poi più niente. È Urban il primo a dirlo: la linea di Tosa è muta. [[pomsky|Pomsky]] si chiede se sia stato battuto o se abbia incontrato un gigante, e si avvia verso l’interno dell’isola, mentre [[bluegrass|Bluegrass]] sceglie il mare.',
-          en: 'The Pacifistas have turned on the fleet, and Urban reports that giants have landed on the far side of the island too: one unexpected event after another. The vice admirals are sent to kill [[jewelry-bonney|Bonney]], and [[tosa|Tosa]] reports that he has her in sight. Then nothing. Urban is the first to say it: Tosa’s line has gone dead. [[pomsky|Pomsky]] wonders whether he was beaten or ran into a giant and sets off into the island, while [[bluegrass|Bluegrass]] chooses the sea.',
+          it: 'I Pacifista si sono rivoltati contro la flotta, e i viceammiragli vengono mandati a uccidere [[jewelry-bonney|Bonney]] per riprendersi le macchine. [[tosa|Tosa]] comunica che le sta dando la caccia. Poi Urban si accorge che il contatto con lui è saltato: Tosa si è imbattuto in [[dorry|Dori]] e [[brogy|Brogi]], ed è finito schiacciato a terra.',
+          en: 'The Pacifistas have turned on the fleet, and the vice admirals are sent to kill [[jewelry-bonney|Bonney]] and win the machines back. [[tosa|Tosa]] reports that he is going after her. Then Urban notices that contact with him has been lost: Tosa has run into [[dorry|Dorry]] and [[brogy|Brogy]], and has been smashed into the ground.',
         },
       },
     },
@@ -741,8 +732,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Il primo pirata', en: 'The first pirate' },
         body: {
-          it: 'Nel messaggio che ha registrato, [[vegapunk|Vegapunk]] racconta al mondo del Secolo Vuoto, il secolo cancellato dalla storia, e ne nomina il protagonista. Era un uomo nato novecento anni fa in un regno incredibilmente avanzato, che combatteva con un corpo elastico come Nika, il Dio del Sole, ed è stato il primo uomo al mondo a essere chiamato pirata. Il suo nome era Joy Boy. Combatté contro l’Alleanza di venti regni da cui sarebbe nato l’attuale Governo Mondiale, e la sua parte era così forte da costringerli a unire le forze.',
-          en: 'In the broadcast he recorded, [[vegapunk|Vegapunk]] tells the world about the Void Century, the hundred years erased from history, and names its main character. He was a man born nine hundred years ago in an impossibly advanced kingdom, who fought with an elastic body like Nika, the Sun God, and he was the first man in the world to be called a pirate. His name was Joy Boy. He fought the Alliance of twenty kingdoms that came before today’s World Government, and his side was so strong that it forced them to join forces.',
+          it: 'Nel messaggio che ha registrato, [[vegapunk|Vegapunk]] confessa di aver studiato il Secolo Vuoto decifrando i Poneglyph, e fa il nome di un uomo di quell’epoca: Joy Boy, il primo pirata della storia. Joy Boy combatteva contro i venti regni da cui sarebbe nato l’attuale Governo Mondiale, e li costrinse a unirsi in un’unica alleanza.',
+          en: 'In the broadcast he recorded, [[vegapunk|Vegapunk]] confesses to having studied the Void Century by deciphering the Poneglyphs, and he names a man who lived in it: Joy Boy, the first pirate in history. Joy Boy fought the twenty kingdoms that would become today’s World Government, and he forced them to join in a single alliance.',
         },
       },
     },
@@ -752,8 +743,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'La sconfitta', en: 'The defeat' },
         body: {
-          it: 'Il messaggio di [[vegapunk|Vegapunk]] continua: il Secolo Vuoto finì con la sconfitta di Joy Boy, e lasciò dietro di sé i danni di una guerra che non si possono più riparare. Poi Vegapunk passa alle tre armi ancestrali che esistevano in passato, e dice che Joy Boy cercò di tramandarle alle generazioni future. Perché l’avrebbe fatto, e voleva forse che il mondo sprofondasse ancora di più? Vegapunk non dice chi fosse il buono e chi il cattivo: verrà un momento, dice, in cui tutte le risposte saranno chiare, ed è proprio allora che il mondo potrebbe sprofondare.',
-          en: '[[vegapunk|Vegapunk]]’s broadcast goes on: the Void Century came to an end with Joy Boy’s defeat, and left behind the ravages of a war that can never be repaired. Then Vegapunk turns to the three ancient weapons that existed in the past, and says that Joy Boy sought to pass them on to future generations. Why would he do that, and did he want the world to sink further? Vegapunk does not say who was good and who was evil: a time will come, he says, when all the answers are clear, and that is exactly when the world could sink.',
+          it: 'Il messaggio di [[vegapunk|Vegapunk]] continua: il Secolo Vuoto finì con la sconfitta di Joy Boy, e il mondo non si è mai ripreso da quella guerra. Le armi ancestrali che fecero sprofondare le terre esistono ancora, e Joy Boy voleva tramandarle alle generazioni future. Per questo Vegapunk non riesce a schierarsi con nessuna delle due parti.',
+          en: '[[vegapunk|Vegapunk]]’s broadcast goes on: the Void Century came to an end with Joy Boy’s defeat, and the world never recovered from that war. He says that the ancient weapons which sank the land still exist, and that Joy Boy meant them for the generations after him. For that reason Vegapunk cannot side with either of those who fought.',
         },
       },
     },
@@ -763,8 +754,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Quando sarà il momento', en: 'When the time is right' },
         body: {
-          it: '[[emet|Emet]] ricorda un giorno lontano, quando Joy Boy gli parla. Ha legato in un nodo il suo Haki più potente e l’ha chiuso dentro il robot: Emet vivrà ancora a lungo dopo di lui, e verrà il giorno in cui lui non potrà più aiutarlo. Quando la sua vita sarà in pericolo, o quella di qualcuno che vuole proteggere, sarà il momento giusto: dovrà sciogliere il nodo, e lui lo aiuterà dal passato, come fa sempre. Emet dice di essere felice: sarà come se lui ci fosse ancora, anche dopo la sua morte. Secoli dopo, su Egghead, Emet scioglie il nodo per salvare [[monkey-d-luffy|Rufy]].',
-          en: '[[emet|Emet]] remembers a day long ago when Joy Boy talks to it. He has tied a knot of his greatest Haki and sealed it inside the robot: Emet will go on living long after he is gone, and one day he will no longer be able to help it. When its life is in danger, or the life of someone it wants to protect, that is the right time: it must untie the knot, and he will reach out from the past to help, as he always does. Emet says it is happy: it will be as if he were still there after his death. Centuries later, on Egghead, Emet unties the knot to save [[monkey-d-luffy|Luffy]].',
+          it: '[[emet|Emet]] ripensa a Joy Boy. Tanto tempo fa, Joy Boy ha conservato il proprio Haki dentro il robot e gli ha detto di usarlo solo al momento giusto. Secoli dopo, su Egghead, Emet libera quell’Haki per salvare [[monkey-d-luffy|Rufy]] e i suoi alleati, e l’ondata rispedisce a Mary Geoise gli Astri di Saggezza che combattono ancora sull’isola, tranne [[jaygarcia-saturn|Saturn]]. Poi il robot si spegne.',
+          en: '[[emet|Emet]] remembers Joy Boy. Long ago, Joy Boy stored his Haki inside the robot and told it to use it only when the time was right. Centuries later, on Egghead, Emet releases that Haki to save [[monkey-d-luffy|Luffy]] and his allies, and the burst drives the Elders still fighting on the island, all but [[jaygarcia-saturn|Saturn]], back to Mary Geoise. Then the robot powers down.',
         },
       },
     },
@@ -775,31 +766,30 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Fuori dal mare', en: 'Out of the sea' },
         body: {
-          it: 'Scaraventato in mare da [[topman-warcury|Warcury]], il Gigante di Ferro affonda fino al fondale davanti a Egghead, chiedendosi ancora dove sia finito [[joy-boy|Joy Boy]]. Poi nota un bagliore sopra l’acqua, dove [[monkey-d-luffy|Rufy]] ha ripreso la forma del Gear 5, e chiama Joy Boy. Ricorda una voce di tanto tempo fa: ascolta, Emet, solo quando sarà il momento. In superficie Warcury, nella sua forma di cinghiale, carica la nave dei giganti per schiacciarla. Il robot esce dal mare e lo allontana dalla nave con un pugno.',
-          en: 'Knocked into the sea by [[topman-warcury|Warcury]], the Iron Giant sinks to the seabed off Egghead, still asking where [[joy-boy|Joy Boy]] has gone. Then it notices a glow above the water, where [[monkey-d-luffy|Luffy]] is back in his Gear 5 form, and it calls out for Joy Boy. It remembers a voice from long ago: listen, Emet, only when the time is right. On the surface Warcury, in his boar form, is charging the giants’ ship to crush it. The robot bursts out of the sea and punches him away from the ship.',
+          it: 'Scaraventato in mare da [[topman-warcury|Warcury]], il Gigante di Ferro affonda fino al fondale davanti a Egghead, e continua a cercare [[joy-boy|Joy Boy]]. Sopra l’acqua [[monkey-d-luffy|Rufy]] torna nel Gear 5, e il robot se ne accorge. Intanto Warcury si lancia contro la nave dei giganti per distruggerla. Prima che la raggiunga, Emet esce dal mare e lo colpisce.',
+          en: 'Knocked into the sea by [[topman-warcury|Warcury]], the Iron Giant sinks to the seabed off Egghead, still looking for [[joy-boy|Joy Boy]]. Above the water, [[monkey-d-luffy|Luffy]] goes into Gear 5 again, and the robot notices. Meanwhile Warcury charges at the giants’ ship to destroy it. Before he can reach it, Emet bursts out of the sea and strikes him.',
         },
       },
     },
     {
       episode: 1152,
+      chapter: 1120,
       value: {
-        title: {
-          it: 'Il tuo nemico è il mio nemico',
-          en: 'Your enemy is my enemy',
-        },
+        title: { it: 'Al fianco di Rufy', en: 'At Luffy’s side' },
         body: {
-          it: 'Uscito dal mare, il robot parla a [[monkey-d-luffy|Rufy]]. Lo chiama [[joy-boy|Joy Boy]], dice di essere felice di rivederlo e di poter combattere ancora per lui, e che i nemici di Rufy sono anche i suoi. Rufy lo sente; chi gli sta intorno non sente niente. Il robot prende la mira e prova a sparare, ma l’arma, vecchia di novecento anni, non funziona, e [[shepherd-ju-peter|Ju Peter]] gli stacca un braccio a morsi. Più tardi, arrugginito e malconcio, chiede a Joy Boy se questo sia il momento giusto, e gli dice che lo userà.',
-          en: 'Out of the sea, the robot speaks to [[monkey-d-luffy|Luffy]]. It calls him [[joy-boy|Joy Boy]], says it is happy to see him again and to fight for him again, and that his enemy is its enemy. Luffy can hear it; the people around him hear nothing. The robot takes aim and tries to fire, but the nine-hundred-year-old weapon does not work, and [[shepherd-ju-peter|Ju Peter]] bites off one of its arms. Later, rusted and battered, it asks Joy Boy whether this is the right time, and tells him it will use it.',
+          it: 'Riemerso dal mare, il Gigante di Ferro, Emet, parla a [[monkey-d-luffy|Rufy]], che scambia per [[joy-boy|Joy Boy]], e si schiera con lui contro i Cinque Astri di Saggezza. Il messaggio di [[vegapunk|Vegapunk]] continua a essere trasmesso dall’interno del robot, così gli Astri lo attaccano, e [[shepherd-ju-peter|Ju Peter]] gli stacca un braccio a morsi.',
+          en: 'Back out of the sea, the Iron Giant, Emet, speaks to [[monkey-d-luffy|Luffy]], whom it mistakes for [[joy-boy|Joy Boy]], and sides with him against the Five Elders. [[vegapunk|Vegapunk]]’s broadcast is still going out from inside the robot, so the Elders turn on it, and [[shepherd-ju-peter|Ju Peter]] bites off one of its arms.',
         },
       },
     },
     {
       episode: 1153,
+      chapter: 1122,
       value: {
-        title: { it: 'Il nodo', en: 'The knot' },
+        title: { it: 'L’Haki custodito', en: 'The stored Haki' },
         body: {
-          it: '[[topman-warcury|Warcury]] abbatte il robot e il messaggio di [[vegapunk|Vegapunk]] si interrompe. Il robot si rialza e chiede scusa a [[joy-boy|Joy Boy]]: sa che non può essere vivo, ma [[monkey-d-luffy|Rufy]] gli somiglia moltissimo, e non è riuscito a farlo diventare re. Chiede a Rufy come si chiama; lui glielo dice, e aggiunge che sarà lui a diventare il Re dei Pirati. Emet lo ringrazia per avergli fatto sentire di nuovo quel ritmo e gli promette che non lo lascerà morire. Poi libera un’ondata di Haki così forte che gli Astri di Saggezza che combattono sull’isola, tranne [[jaygarcia-saturn|Saturn]], spariscono. Tanto tempo prima, ricorda, Joy Boy aveva legato in un nodo il suo Haki più potente e glielo aveva chiuso dentro, da sciogliere al momento giusto. Poi Emet si spegne.',
-          en: '[[topman-warcury|Warcury]] knocks the robot down and [[vegapunk|Vegapunk]]’s broadcast goes dead. It gets up again and apologises to [[joy-boy|Joy Boy]]: it knows he cannot be alive, but [[monkey-d-luffy|Luffy]] looks just like him, and it could not make him king. It asks Luffy his name; he gives it, and adds that he is the one who will be King of the Pirates. Emet thanks him for letting it hear that rhythm again and promises it will not let him die. Then it lets out a burst of Haki so strong that the Elders fighting on the island, all but [[jaygarcia-saturn|Saturn]], vanish. Long ago, it remembers, Joy Boy tied a knot of his greatest Haki and sealed it inside it, to be untied when the time was right. Then Emet powers down.',
+          it: '[[topman-warcury|Warcury]] abbatte il robot, e la trasmissione di [[vegapunk|Vegapunk]] si interrompe per sempre. Emet si scusa con [[monkey-d-luffy|Rufy]] per averlo scambiato per [[joy-boy|Joy Boy]], gli chiede come si chiama e, per salvarlo, scioglie il nodo in cui Joy Boy aveva conservato il proprio Haki dentro il robot. L’ondata fa svenire i Marine, e gli Astri di Saggezza che combattono sull’isola, tranne [[jaygarcia-saturn|Saturn]], vengono rispediti a Mary Geoise. Emet ricorda che Joy Boy gli aveva detto di usare quella forza solo al momento giusto. Poi si spegne.',
+          en: '[[topman-warcury|Warcury]] knocks the robot down, and [[vegapunk|Vegapunk]]’s broadcast ends for good. Emet apologises to [[monkey-d-luffy|Luffy]] for mistaking him for [[joy-boy|Joy Boy]], asks him his name and, to save him, unties the knot in which Joy Boy once stored his Haki inside the robot. The burst knocks out the Marines, and the Elders still fighting on the island, all but [[jaygarcia-saturn|Saturn]], are sent back to Mary Geoise. Emet remembers Joy Boy telling it to use that power only when the time was right. Then it powers down.',
         },
       },
     },

@@ -275,6 +275,13 @@ describe('a ship’s own page', () => {
   })
 })
 
+/** The chapters of the visits Mary Geoise's page sends at a bookmark. */
+function maryGeoiseVisitsAt(bookmark: Bookmark): number[] {
+  return pageOf('mary-geoise', bookmark).detail.visits.map(
+    (visit) => visit.revealedAtChapter,
+  )
+}
+
 /** The episodes of the visits Water Seven's page sends at a bookmark. */
 function waterSevenVisitsAt(bookmark: Bookmark): number[] {
   return pageOf('water-seven', bookmark).detail.visits.map(
@@ -291,6 +298,14 @@ describe('a place’s later visits', () => {
     expect(waterSevenVisitsAt(ch(431))).toStrictEqual([313])
   })
 
+  it('opens a visit the anime has not reached for a manga reader alone', () => {
+    // Im leaves for Elbaph in chapter 1179, pages 2-7, which no episode adapts.
+    expect(maryGeoiseVisitsAt(ch(1178))).not.toContain(1179)
+    expect(maryGeoiseVisitsAt(ch(1179))).toContain(1179)
+    expect(maryGeoiseVisitsAt(ep(1180))).toStrictEqual([1060, 1089, 1092, 1109])
+    expect(maryGeoiseVisitsAt(ep(1300))).not.toContain(1179)
+  })
+
   it.each(BOOKMARKS.map((bookmark) => [JSON.stringify(bookmark), bookmark]))(
     'sends none under fog and none past the bookmark, at %s',
     (_, bookmark: Bookmark) => {
@@ -299,7 +314,8 @@ describe('a place’s later visits', () => {
       for (const place of places) {
         const { detail } = pageOf(place.id, bookmark)
         // Worked out from the filed pairs, not from the server's gate: the
-        // place open, and the visit's own episode or chapter reached.
+        // place open, and the visit's own episode or chapter reached, in the
+        // one source that tells it if it has one.
         const expected =
           detail.slot.open ?
             (placeDossierOf(place)?.visits ?? [])
@@ -307,6 +323,7 @@ describe('a place’s later visits', () => {
                 sees({
                   revealedAtEpisode: visit.episode,
                   revealedAtChapter: visit.chapter,
+                  ...(visit.source !== undefined && { source: visit.source }),
                 }),
               )
               .map((visit) => visit.episode)

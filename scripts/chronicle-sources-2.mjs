@@ -697,7 +697,7 @@ export const CHRONICLE_SOURCES_2 = {
     },
     378: {
       source: 'https://onepiece.fandom.com/wiki/Episode_378',
-      note: 'Issue candidate for the world learning that his public execution is scheduled, but the episode 378 summary and character list (Ace, Iceberg, Peepley Lulu, marked as newspaper) only show Hogback handing Absalom a newspaper revealing Blackbeard’s capture of Ace and his new Warlord seat; the execution itself is not announced on screen until 395, already the subject of the existing 416 entry. Filed here as the capture becoming public, distinct from that later reveal.',
+      note: 'Episode 378: Hogback and Absalom leave Thriller Bark with the unconscious Moria and reveal that Blackbeard became a Warlord by defeating Ace; the newspaper shows Ace. Chapter 486: Kuma’s news of the new Warlord, and the article on Whitebeard’s second division commander, held by the World Government. The prison is not named: the archive files that arc at 422. Rewritten and pinned to chapter 486, the pair of his imprisoned step, by #2378: the story had told a fact both media reveal at 459 / 550. https://onepiece.fandom.com/wiki/Chapter_486',
     },
     416: {
       source: 'https://onepiece.fandom.com/wiki/Episode_416',
@@ -707,9 +707,13 @@ export const CHRONICLE_SOURCES_2 = {
       source: 'https://onepiece.fandom.com/wiki/Episode_461',
       note: 'Self-contained flashback: Ace refuses to join, is carried aboard unconscious, tries to kill Whitebeard a hundred times, then accepts him as captain and adopted father — confirmed as 461, not the candidate’s 464, which is the unrelated Oars Jr. scene.',
     },
-    482: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_482',
-      note: 'Galdino’s wax key and Ace freed (ep 480). Second pass: the claim that he picks up his necklace was unattested and removed.',
+    480: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_480',
+      note: 'Chapter 571 and episode 480 (Ace’s History page, chap=571, ep=480): Sengoku’s punch brings the platform down, Mr. 3 makes a wax key as they fall, Luffy unlocks the cuffs, and Ace’s fire shields Luffy and Mr. 3 from the cannon fire. Moved here from episode 482 by #2168, with his alive step. https://onepiece.fandom.com/wiki/Chapter_571',
+    },
+    481: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_481',
+      note: 'Chapter 572 and episode 481 (Ace’s History page, chap=572, ep=481): the brothers fight the Marines in tandem, Ace meets Aokiji’s ice with fire, and Whitebeard gives his last captain’s order and stays behind. The fight beat was the end of the story filed at episode 482 until #2168. https://onepiece.fandom.com/wiki/Chapter_572',
     },
     483: {
       source: 'https://onepiece.fandom.com/wiki/Episode_483',

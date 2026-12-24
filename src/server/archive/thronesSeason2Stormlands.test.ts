@@ -168,8 +168,8 @@ const STAGES: {
 
 /**
  * Every role step after a gate, by its English text, on the group's records
- * and on Loras Tyrell, whom season 1 filed; `source` for a step one medium
- * alone tells.
+ * and on Loras Tyrell and Robar Royce, whom season 1 filed; `source` for a
+ * step one medium alone tells.
  */
 const STEPS: {
   chapter: number
@@ -222,6 +222,13 @@ const STEPS: {
     en: 'Knight of the Kingsguard',
     episode: 20,
     chapter: 139,
+    source: 'chapter',
+  },
+  {
+    id: 'robar-royce',
+    en: 'Knight of Renly’s Rainbow Guard',
+    episode: 14,
+    chapter: 105,
     source: 'chapter',
   },
 ]
@@ -358,6 +365,23 @@ describe('the stormlands steps one medium alone tells', () => {
       expect(page).not.toContain(JSON.stringify(en))
     },
   )
+
+  // No reader of the episodes opens this record, so no page shows the order.
+  it('files robar-royce’s “Knight of Renly’s Rainbow Guard” in the books, ordered at episode 14', () => {
+    const filed = archive.sagas.map(
+      (saga) => saga.dossiers['robar-royce']?.role,
+    )
+
+    expect(filed.flat()).toContainEqual({
+      episode: 14,
+      chapter: 105,
+      source: 'chapter',
+      value: {
+        it: 'Cavaliere della Guardia Arcobaleno di Renly',
+        en: 'Knight of Renly’s Rainbow Guard',
+      },
+    })
+  })
 })
 
 describe('the table of stages', () => {

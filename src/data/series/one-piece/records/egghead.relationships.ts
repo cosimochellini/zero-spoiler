@@ -84,8 +84,8 @@ const links = {
       it: 'Collega che vuole salvare',
     },
     summary: {
-      en: 'Hibari asks Grus to help rescue Koby, who has always been kind to her.',
-      it: 'Hibari chiede a Grus di aiutarla a salvare Kobi, che è sempre stato gentile con lei.',
+      en: 'Hibari asks Grus to help rescue Koby.',
+      it: 'Hibari chiede a Grus di aiutarla a salvare Kobi.',
     },
   },
   'hibariHelmeppo': {
@@ -101,7 +101,7 @@ const links = {
     type: { en: 'Enemy who freezes her', it: 'Nemico che la congela' },
     summary: {
       en: 'Kuzan freezes Hibari while she is helping Koby escape from Hachinosu.',
-      it: 'Kuzan congela Hibari mentre aiuta Kobi a fuggire da Hachinosu.',
+      it: 'Kuzan congela Hibari mentre lei aiuta Kobi a fuggire da Hachinosu.',
     },
   },
   'hibariKobySafe': {
@@ -183,8 +183,8 @@ const links = {
     character: 'bluegrass',
     type: { en: 'Partner in battle', it: 'Compagna di battaglia' },
     summary: {
-      en: 'Doll travels with Bluegrass on a Sea Beast Weapon to confront the escaping giants.',
-      it: 'Doll viaggia con Bluegrass su una bestia marina meccanica per affrontare i giganti in fuga.',
+      en: 'Doll joins Bluegrass on a Sea Beast Weapon to attack from the sea.',
+      it: 'Doll sale con Bluegrass su una bestia marina meccanica per attaccare dal mare.',
     },
   },
   'dollBonney': {
@@ -636,8 +636,8 @@ const links = {
     character: 'bartholomew-kuma',
     type: { en: 'Son', it: 'Figlio' },
     summary: {
-      en: 'Clapp urges his enslaved son Kuma to survive and tells him about the Sun God Nika.',
-      it: 'Klap esorta suo figlio Kuma, ridotto in schiavitù, a sopravvivere e gli racconta del Dio del Sole Nika.',
+      en: 'Clapp urges his enslaved son Kuma to survive and tells him that Nika will come to set him free.',
+      it: 'Klap esorta suo figlio Kuma, ridotto in schiavitù, a sopravvivere e gli dice che Nika verrà a liberarlo.',
     },
   },
   'bekoriKuma': {
@@ -687,8 +687,8 @@ const links = {
     character: 'bartholomew-kuma',
     type: { en: 'King he assists', it: 'Re che assiste' },
     summary: {
-      en: 'Bulldog governs Sorbet while Kuma holds the title of king and looks after the elderly.',
-      it: 'Bulldog governa Sorbet mentre Kuma porta il titolo di re e si prende cura degli anziani.',
+      en: 'Bulldog, a former king of Sorbet, helps Kuma, the new king, run the country.',
+      it: 'Bulldog, ex re di Sorbet, aiuta il nuovo re Kuma a governare il paese.',
     },
   },
   'conneyKuma': {
@@ -717,16 +717,16 @@ const links = {
       it: 'Bambina affidata alle sue cure',
     },
     summary: {
-      en: 'Kuma entrusts Bonney and Sorbet to Bulldog before leaving.',
-      it: 'Kuma affida Bonney e Sorbet a Bulldog prima di partire.',
+      en: 'Kuma entrusts Bonney to Bulldog before going to fight Bekori.',
+      it: 'Kuma affida Bonney a Bulldog prima di andare a combattere Bekori.',
     },
   },
   'conneyBonneyEscape': {
     character: 'jewelry-bonney',
     type: { en: 'Child she helps escape', it: 'Bambina che aiuta a fuggire' },
     summary: {
-      en: 'Conney lends Bonney her clothes and helps arrange her escape from Alpha.',
-      it: 'Conney presta i propri vestiti a Bonney e contribuisce a organizzare la sua fuga da Alpha.',
+      en: 'Conney helps arrange Bonney’s escape from Alpha, with the girl disguised as her.',
+      it: 'Conney contribuisce a organizzare la fuga di Bonney da Alpha: la bambina esce travestita da Conney.',
     },
   },
   'conneyAlpha': {
@@ -1080,15 +1080,15 @@ const links = {
     type: { en: 'Target', it: 'Bersaglio' },
     summary: {
       en: 'Bluegrass corners Bonney while riding a Pacifista, but Sanji takes Bonney away.',
-      it: 'Bluegrass mette alle strette Bonney in groppa a un Pacifista, ma Sanji porta via la ragazza.',
+      it: 'In groppa a un Pacifista, Bluegrass mette alle strette Bonney, ma Sanji porta via la ragazza.',
     },
   },
   'bluegrassDoll': {
     character: 'doll',
     type: { en: 'Partner in battle', it: 'Compagna di battaglia' },
     summary: {
-      en: 'Bluegrass carries Doll on a Sea Beast Weapon towards the giants’ ship.',
-      it: 'Bluegrass trasporta Doll su una bestia marina meccanica verso la nave dei giganti.',
+      en: 'Bluegrass carries Doll on a Sea Beast Weapon to take on the giants.',
+      it: 'Bluegrass trasporta Doll su una bestia marina meccanica per affrontare i giganti.',
     },
   },
   'bluegrassBonneyChild': {
@@ -1114,8 +1114,8 @@ const links = {
     character: 'jewelry-bonney',
     type: { en: 'Opponent who defeats him', it: 'Avversaria che lo sconfigge' },
     summary: {
-      en: 'Bonney turns Pomsky into a child and kicks him away after he calls her father a weapon.',
-      it: 'Bonney trasforma Pomsky in un bambino e lo allontana con un calcio dopo che ha chiamato suo padre un’arma.',
+      en: 'Bonney turns Pomsky into a child and kicks him away when he goes after her.',
+      it: 'Bonney trasforma Pomsky in un bambino e lo spedisce via con un calcio quando lui la attacca.',
     },
   },
   'redKingBonney': {
@@ -1136,10 +1136,10 @@ const links = {
   },
   'guillotineVp': {
     character: 'vegapunk',
-    type: { en: 'Scientist he condemns', it: 'Scienziato che condanna' },
+    type: { en: 'Scientist he blames', it: 'Scienziato che incolpa' },
     summary: {
-      en: 'Guillotine calls Vegapunk a traitor for giving a pirate command over the Pacifista.',
-      it: 'Guillotine definisce Vegapunk un traditore per aver dato a una pirata il comando dei Pacifista.',
+      en: 'Guillotine says it was Vegapunk who let a pirate take control of the Pacifistas.',
+      it: 'Guillotine dice che è stato Vegapunk a lasciare a una pirata il controllo dei Pacifista.',
     },
   },
   'guillotineBonney': {
@@ -1181,8 +1181,8 @@ const links = {
       it: 'Collega con cui perde i contatti',
     },
     summary: {
-      en: 'Urban reports that Tosa’s line has gone silent during the pursuit of Bonney.',
-      it: 'Urban riferisce che la linea di Tosa è muta durante l’inseguimento di Bonney.',
+      en: 'Urban notices that contact with Tosa has been lost during the pursuit of Bonney.',
+      it: 'Urban si accorge che il contatto con Tosa è saltato durante l’inseguimento di Bonney.',
     },
   },
   'joyEmet': {
@@ -1200,16 +1200,16 @@ const links = {
       it: 'Amico che protegge attraverso il tempo',
     },
     summary: {
-      en: 'Joy Boy leaves his strongest Haki tied in a knot inside Emet for a future moment of danger.',
-      it: 'Joy Boy lascia il suo Haki più potente legato in un nodo dentro Emet per un futuro momento di pericolo.',
+      en: 'Joy Boy stored his Haki inside Emet, to be used only when the time was right.',
+      it: 'Joy Boy ha conservato il proprio Haki dentro Emet, da usare solo al momento giusto.',
     },
   },
   'emetJoy': {
     character: 'joy-boy',
     type: { en: 'Friend he remembers', it: 'Amico che ricorda' },
     summary: {
-      en: 'Emet recalls Joy Boy’s voice telling him to wait for the right moment.',
-      it: 'Emet ricorda la voce di Joy Boy che gli dice di aspettare il momento giusto.',
+      en: 'Emet still reaches for Joy Boy, centuries after his time.',
+      it: 'Secoli dopo, Emet cerca ancora Joy Boy.',
     },
   },
   'emetLuffy': {
@@ -1227,8 +1227,8 @@ const links = {
       it: 'Amico di cui libera l’Haki',
     },
     summary: {
-      en: 'Emet unties the knot of Haki Joy Boy left inside him to protect Luffy and the escaping ships.',
-      it: 'Emet scioglie il nodo di Haki lasciato dentro di lui da Joy Boy per proteggere Rufy e le navi in fuga.',
+      en: 'Emet releases the Haki Joy Boy stored inside it to save Luffy and his allies.',
+      it: 'Per salvare Rufy e i suoi alleati, Emet libera l’Haki che Joy Boy aveva conservato dentro di lui.',
     },
   },
   'emetWarcury': {
@@ -1244,7 +1244,7 @@ const links = {
     type: { en: 'Former companion', it: 'Antico compagno' },
     summary: {
       en: 'Zunesha was Joy Boy’s companion and recognises his return in the drums of liberation.',
-      it: 'Zunesha era un compagno di Joy Boy e riconosce il suo ritorno nei tamburi della liberazione.',
+      it: 'Zunisha era un compagno di Joy Boy e riconosce il suo ritorno nei tamburi della liberazione.',
     },
   },
   'lilithKuma': {

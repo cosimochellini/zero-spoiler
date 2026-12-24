@@ -37,6 +37,50 @@ describe('the Rain Dinners cage', () => {
   })
 })
 
+describe('Buggy’s cage at Orange Town', () => {
+  // Nami hands Luffy over at the end of chapter 9, episode 5. Zoro carries him
+  // off still locked in; Mohji's lion breaks the cage in 12 / 6 (#2168).
+  it('holds Luffy from 5/9 to 6/12', () => {
+    const steps = statusOf('monkey-d-luffy').filter(
+      ([, episode]) => Number(episode) < 100,
+    )
+
+    expect(steps).toStrictEqual([
+      ['alive', 1, 1, 'both'],
+      ['captured', 5, 9, 'both'],
+      ['alive', 6, 12, 'both'],
+    ])
+  })
+})
+
+describe('Vivi at the casino', () => {
+  // Miss All Sunday takes her to Crocodile in chapter 170, episode 106. She
+  // gets out of the room in 174 / 108 (#2168).
+  it('is held from 106/170 to 108/174', () => {
+    const steps = statusOf('nefertari-vivi').filter(
+      ([, episode]) => Number(episode) > 76 && Number(episode) < 1000,
+    )
+
+    expect(steps).toStrictEqual([
+      ['captured', 106, 170, 'both'],
+      ['alive', 108, 174, 'both'],
+    ])
+  })
+})
+
+describe('Ace’s release at Marineford', () => {
+  // Luffy unlocks his cuffs with Mr. 3's wax key as the scaffold falls:
+  // chapter 571, episode 480. He dies in 574 / 483 (#2168).
+  it('frees him at 480/571, before his death', () => {
+    expect(statusOf('portgas-d-ace')).toStrictEqual([
+      ['alive', 95, 159, 'both'],
+      ['imprisoned', 378, 486, 'both'],
+      ['alive', 480, 571, 'both'],
+      ['deceased', 483, 574, 'both'],
+    ])
+  })
+})
+
 describe('Luffy in the Udon mine', () => {
   // Kaido has him locked up in a cell in chapter 924, episode 916. Episode
   // 918 already shows him at hard labour; chapter 926 shows it from page 10.
@@ -318,6 +362,18 @@ describe('Zoro at Shells Town', () => {
 
 describe('the stories that tell a capture', () => {
   it.each([
+    { owner: 'monkey-d-luffy', en: 'Handed over to Buggy', at: [5, 9] },
+    { owner: 'monkey-d-luffy', en: 'The dog that ate the key', at: [6, 12] },
+    { owner: 'nefertari-vivi', en: 'Taken to Crocodile', at: [106, 170] },
+    { owner: 'nefertari-vivi', en: 'Out of the flooding room', at: [108, 174] },
+    { owner: 'mr-3', en: 'A way out made of wax', at: [109, 176] },
+    {
+      owner: 'portgas-d-ace',
+      en: 'A new name among the Seven',
+      at: [378, 486],
+    },
+    { owner: 'portgas-d-ace', en: 'Out of the shackles', at: [480, 571] },
+    { owner: 'portgas-d-ace', en: 'Side by side', at: [481, 572] },
     { owner: 'monkey-d-luffy', en: 'The VIP room is a trap', at: [106, 169] },
     { owner: 'monkey-d-luffy', en: 'The first punch at Kaido', at: [916, 924] },
     {

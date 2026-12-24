@@ -399,16 +399,19 @@ export const CHIMERA_ANT_ABILITY_DRAWINGS = {
       role: 'ambient',
     },
   ],
+  // The I.O.U. Dispenser (chapter 248, episode 104): its display lists the
+  // names on file and the uses left, and a receipt prints out of the top.
   'rental-pod': [
     {
-      d: 'M28 81L110 59L135 157L52 179ZM110 59L121 64L144 153L135 157M36 89L104 71L114 108L46 126Z',
+      d: 'M28 81L110 59L135 157L52 179ZM110 59L121 64L144 153L135 157M38.4 87.6L104 70L120.9 137.6L55.3 155.2Z',
     },
     {
       d: 'M40 77L33 24L45 30L63 16L74 22L94 12L103 60ZM46 41L84 31M52 55L90 45',
       role: 'accent',
     },
-    { d: circle(83, 144, 12) },
-    { d: 'M57 101L92 91M61 110L83 103M104 134L116 131' },
+    {
+      d: 'M50.5 101.1L85 91.9M94.8 89.2L101.4 87.5M54.9 118.7L89.4 109.5M99.2 106.9L105.8 105.1M59.3 136.4L93.8 127.1M103.6 124.5L110.2 122.7',
+    },
     { d: 'M14 50L21 74M115 24L119 47M26 121L38 169', role: 'ambient' },
   ],
   'scream': [

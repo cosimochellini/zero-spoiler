@@ -1674,6 +1674,18 @@ export const season2: ThronesSaga = {
             en: 'Daughter of Lady Tanda Stokeworth',
           },
         },
+        // Stage 4 (#2388): Cersei has arranged her match with Bronn, in
+        // Tyrion IX of A Storm of Swords (chapter 210; A Wiki of Ice and
+        // Fire, Chapter 66 and Lollys Stokeworth). Episode 37 only orders it.
+        {
+          episode: 37,
+          chapter: 210,
+          source: 'chapter',
+          value: {
+            it: 'Promessa sposa di ser Bronn',
+            en: 'Betrothed to Ser Bronn',
+          },
+        },
         // Stage 5 (#1843): she is Ser Bronn's wife and has borne a son,
         // Jaime II of A Feast for Crows (site chapter 242); she becomes Lady
         // of Stokeworth when her mother dies, Cersei VIII (site chapter
@@ -3953,10 +3965,11 @@ export const season2: ThronesSaga = {
       },
       status: [
         { episode: 18, chapter: 142, source: 'chapter', value: 'alive' },
-        // Stage 4 (#1752): Cotter Pyke's rangers take him near the Long
-        // Barrow, and Janos Slynt brings him out, a captive, to say Jon
-        // killed Qhorin, in Jon IX (chapter 213; A Wiki of Ice and Fire,
-        // Lord of Bones). Episode 39 only orders it.
+        // Stage 4 (#1752): Janos Slynt brings him out, a captive, to say Jon
+        // killed Qhorin, in Jon IX (chapter 213), the first chapter that has
+        // him held. That Cotter Pyke took him near Long Barrow is told later,
+        // in Jon X (chapter 217; A Wiki of Ice and Fire, Lord of Bones).
+        // Episode 39 only orders it.
         { episode: 39, chapter: 213, source: 'chapter', value: 'captured' },
         // Burned at Castle Black under a glamour as Mance Rayder, which
         // Melisandre I of A Dance with Dragons (chapter 303) tells, filed
@@ -4255,9 +4268,7 @@ export const season2: ThronesSaga = {
 /**
  * The log entry of every season-2 place, by the place's id, in its own words
  * (`../placeWords`), as `SEASON_1_PLACES` has season 1's (#1469).
- * `filedHere` names the characters first met there; where the two media
- * meet one at different places, the show's place has them, and the book's
- * when the show's is not filed (an unnamed camp).
+ * `filedHere` names the characters first met there, by the same rule.
  */
 export const SEASON_2_PLACES: Record<
   string,
@@ -4274,7 +4285,7 @@ export const SEASON_2_PLACES: Record<
       it: 'Craster vive qui oltre la Barriera con le sue molte mogli, che sono anche sue figlie. I Guardiani della Notte vi fanno sosta durante la spedizione, e lui racconta che i bruti si stanno radunando.',
       en: 'Craster lives here beyond the Wall with his many wives, who are also his daughters. The Night’s Watch stops here on its ranging, and he tells them the wildlings are gathering.',
     },
-    filedHere: ['craster', 'gilly', 'eddison-tollett'],
+    filedHere: ['craster', 'gilly', 'karl-tanner'],
     // Taken by the mutineers (#1630): "And Now His Watch Is Ended" and
     // Samwell II (site chapter 177).
     visits: [
@@ -4312,7 +4323,7 @@ export const SEASON_2_PLACES: Record<
       it: 'Daenerys guida ciò che resta del suo khalasar in questo deserto, dove l’acqua scarseggia. Manda dei cavalieri in direzioni diverse a cercare una via per attraversarlo.',
       en: 'Daenerys leads what is left of her khalasar into this desert, where water is scarce. She sends riders out in different directions to find a way across.',
     },
-    filedHere: ['kovarro'],
+    filedHere: ['kovarro', 'malakho'],
   },
   'whitetree': {
     form: 'town',
@@ -4325,7 +4336,7 @@ export const SEASON_2_PLACES: Record<
       it: 'I Guardiani della Notte trovano il villaggio vuoto durante la spedizione oltre la Barriera. La gente se n’è andata, e nulla fa pensare a un attacco.',
       en: 'The Night’s Watch finds the village empty on its ranging beyond the Wall. Its people have gone, and nothing shows that they were attacked.',
     },
-    filedHere: ['jarman-buckwell', 'mallador-locke'],
+    filedHere: ['jarman-buckwell', 'mallador-locke', 'eddison-tollett'],
   },
   'vaes-tolorro': {
     form: 'ruin',
@@ -4338,7 +4349,7 @@ export const SEASON_2_PLACES: Record<
       it: 'La gente di Daenerys trova questa città abbandonata nel deserto, con un pozzo d’acqua pulita e alberi da frutto tra le rovine. La chiamano la Città delle Ossa, e lei vi si ferma mentre i suoi cavalieri esplorano le terre intorno.',
       en: 'Daenerys’s people find this empty city in the desert, with a well of clean water and fruit trees among the ruins. They call it the City of Bones, and she rests there while her riders search the land around it.',
     },
-    filedHere: ['quaithe'],
+    filedHere: ['quaithe', 'xaro-xhoan-daxos', 'pyat-pree'],
   },
   'lordsport': {
     form: 'town',
@@ -4351,7 +4362,7 @@ export const SEASON_2_PLACES: Record<
       it: 'Theon Greyjoy sbarca qui dopo anni lontano dalle isole, aspettandosi un’accoglienza che non riceve. Dal porto prosegue verso il castello di suo padre.',
       en: 'Theon Greyjoy lands here after years away from the islands, expecting a welcome he does not get. From the harbour he rides on to his father’s castle.',
     },
-    filedHere: ['aeron-greyjoy', 'dagmer'],
+    filedHere: ['asha-greyjoy', 'wex-pyke'],
   },
   'stony-shore': {
     form: 'coast',
@@ -4377,7 +4388,7 @@ export const SEASON_2_PLACES: Record<
       it: 'Il grande esercito di Renly Baratheon è accampato qui, e lui tiene un torneo nei campi. Catelyn Stark viene a cercare un’alleanza con lui per suo figlio.',
       en: 'Renly Baratheon’s great host camps here, and he holds a tourney in its fields. Catelyn Stark comes to seek an alliance with him for her son.',
     },
-    filedHere: ['brienne-of-tarth', 'margaery-tyrell'],
+    filedHere: ['brienne-of-tarth', 'margaery-tyrell', 'randyll-tarly'],
   },
   'storms-end': {
     form: 'castle',
@@ -4390,7 +4401,7 @@ export const SEASON_2_PLACES: Record<
       it: 'È la sede di Casa Baratheon. Durante la ribellione di Robert, Stannis Baratheon lo tenne per un lungo assedio, finché un contrabbandiere non portò dentro cipolle e pesce salato.',
       en: 'It is the seat of House Baratheon. In Robert’s Rebellion, Stannis Baratheon held it through a long siege, until a smuggler brought in onions and salt fish.',
     },
-    filedHere: ['cortnay-penrose'],
+    filedHere: ['cortnay-penrose', 'alester-florent'],
   },
   'oxcross': {
     form: 'town',
@@ -4442,7 +4453,7 @@ export const SEASON_2_PLACES: Record<
       it: 'I Guardiani della Notte si accampano su questa collina durante la spedizione oltre la Barriera, in attesa di altri ranger.',
       en: 'The Night’s Watch makes camp on this hill on its ranging beyond the Wall, to wait for more rangers.',
     },
-    filedHere: ['qhorin-halfhand', 'stonesnake'],
+    filedHere: ['qhorin-halfhand', 'dirk', 'ollo-lophand'],
     // Overrun (#1630): "Valar Dohaeris" opens on the hill after the attack;
     // Samwell I (site chapter 162) has Sam remember the fight and the
     // flight south. The drawing's stage is pinned at Jon II (159), where Jon
@@ -4469,7 +4480,7 @@ export const SEASON_2_PLACES: Record<
       it: 'Un piccolo gruppo dei Guardiani della Notte incontra delle vedette dei bruti nel passo. Jon Snow prende viva l’ultima di loro, una giovane donna di nome Ygritte.',
       en: 'A small party of the Night’s Watch meets wildling scouts in the pass. Jon Snow takes the last of them alive, a young woman named Ygritte.',
     },
-    filedHere: ['ygritte', 'ebben', 'dalbridge', 'lord-of-bones'],
+    filedHere: ['ygritte', 'ebben', 'dalbridge', 'lord-of-bones', 'stonesnake'],
   },
   'blackwater-bay': {
     form: 'bay',
@@ -4531,7 +4542,7 @@ export const SEASON_2_PLACES: Record<
       it: 'È il castello di Casa Bolton.',
       en: 'It is the castle of House Bolton.',
     },
-    filedHere: [],
+    filedHere: ['arnolf-karstark'],
     // Visited (#1630): "Mhysa" names the castle Theon is held in, where his
     // captor names him Reek; the books tell the same in Reek I (A Dance with
     // Dragons, site chapter 284), their first scene at the castle (checked,
@@ -4677,7 +4688,7 @@ export const SEASON_2_PLACES: Record<
       it: 'È una città dell’Altopiano.',
       en: 'It is a city in the Reach.',
     },
-    filedHere: [],
+    filedHere: ['pate', 'alleras'],
     // #1838: the first visit, the books' alone, the prologue of A Feast for
     // Crows (site chapter 226); episode 41, which orders Pate, only orders
     // it. #1991: the show's own, "The Winds of Winter" (episode 60; Game of

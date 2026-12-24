@@ -402,6 +402,31 @@ export const eastBlueChronicles = {
       },
     },
     {
+      episode: 5,
+      chapter: 9,
+      value: {
+        title: { it: 'Consegnato a Bagy', en: 'Handed over to Buggy' },
+        body: {
+          it: '[[nami|Nami]] dice a Rufy che è una ladra e deruba i pirati. È anche una navigatrice, e Rufy le chiede di entrare nella sua ciurma. Lei odia i pirati e rifiuta. Poi gli dice che andrà con lui se prima lui la accompagna da [[buggy|Bagy]]. È un inganno: lo lega con una corda e lo consegna a Bagy, che lo fa chiudere in una gabbia.',
+          en: '[[nami|Nami]] tells Luffy that she is a thief who steals from pirates. She is a navigator too, and Luffy asks her to join his crew. She hates pirates and refuses. Then she says she will go with him if he first comes with her to see [[buggy|Buggy]]. It is a trick: she ties him up with a rope and hands him over to Buggy, who has him shut in a cage.',
+        },
+      },
+    },
+    {
+      episode: 6,
+      chapter: 12,
+      value: {
+        title: {
+          it: 'La chiave in bocca al cane',
+          en: 'The dog that ate the key',
+        },
+        body: {
+          it: '[[roronoa-zoro|Zoro]], ferito, porta via Rufy dagli uomini di [[buggy|Bagy]] con tutta la gabbia, fino a un negozio di cibo per animali. [[nami|Nami]] arriva con la chiave, ma [[chouchou|Shushu]], il cane di guardia al negozio, la ingoia prima che qualcuno possa usarla. Poi uno degli uomini di Bagy arriva in groppa a un leone e lo aizza contro Rufy. Il leone sfonda la gabbia, e Rufy è libero.',
+          en: '[[roronoa-zoro|Zoro]], wounded, gets Luffy away from [[buggy|Buggy]]’s men, cage and all, as far as a pet-food shop. [[nami|Nami]] comes with the key, but [[chouchou|Chouchou]], the dog guarding the shop, swallows it before anyone can use it. Then one of Buggy’s men rides up on a lion and sets it on Luffy. The lion smashes the cage, and Luffy is free.',
+        },
+      },
+    },
+    {
       episode: 8,
       value: {
         title: {
@@ -1718,21 +1743,22 @@ export const eastBlueChronicles = {
           en: 'Mr. Prince fools the boss',
         },
         body: {
-          it: 'Quando Sanji capisce di chi è la lumaca telefonica che ha in mano, finge di essere [[mr-3|Mr. Three]] e dice al misterioso Mr. Zero che Bibi e la sua scorta di pirati sono già morti. Due messaggeri del capo in persona, una lontra e un avvoltoio che lavorano insieme, piombano per consegnare a Mr. Three un Eternal Pose e attaccano subito Sanji; lui li uccide entrambi senza perdere il filo della telefonata. Per spiegare il rumore, dichiara che uno dei Cappelli di Paglia è sopravvissuto. Mr. Zero crede a ogni parola, e Sanji chiude la chiamata con in mano proprio l’Eternal Pose che servirà ad Alabasta.',
+          it: 'Quando Sanji capisce di chi è il lumacofono che ha in mano, finge di essere [[mr-3|Mr. Three]] e dice al misterioso Mr. Zero che Bibi e la sua scorta di pirati sono già morti. Due messaggeri del capo in persona, una lontra e un avvoltoio che lavorano insieme, piombano per consegnare a Mr. Three un Eternal Pose e attaccano subito Sanji; lui li uccide entrambi senza perdere il filo della telefonata. Per spiegare il rumore, dichiara che uno dei Cappelli di Paglia è sopravvissuto. Mr. Zero crede a ogni parola, e Sanji chiude la chiamata con in mano proprio l’Eternal Pose che servirà ad Alabasta.',
           en: 'Once Sanji realises whose responder snail he is holding, he pretends to be [[mr-3|Mr. 3]] and tells the mysterious Mr. 0 that Vivi and her pirate escort are already dead. Two of the boss’s own messengers, an otter and a vulture working as one, swoop in to deliver an Eternal Pose meant for Mr. 3 and attack Sanji outright; he kills them both without missing a beat of the call. To explain the noise, he claims one Straw Hat somehow survived. Mr. 0 believes every word of it, and Sanji hangs up holding the very pose Alabasta will need.',
         },
       },
     },
     {
       episode: 108,
+      chapter: 174,
       value: {
         title: {
-          it: 'Una telefonata alla volta',
-          en: 'One phone call at a time',
+          it: 'Una chiamata da Mr. Prince',
+          en: 'A call from Mr. Prince',
         },
         body: {
-          it: 'Gran parte della ciurma resta chiusa nella gabbia di [[crocodile|Crocodile]] mentre la sala VIP intorno a loro si allaga lentamente, e [[nefertari-vivi|Bibi]] ha appena visto la chiave sparire in gola a un Bananawani. Poi squilla la lumaca telefonica di Crocodile: un chiamante che si fa chiamare "Mr. Prince" vuole sapere dove tiene nascosto il suo forziere. Chi è ancora libero riconosce subito la voce. È Sanji, che tira l’unica leva rimastagli da qualche altra parte del casinò, comprando ai compagni intrappolati il tempo che non hanno altro modo di ottenere, una telefonata assurda e civettuola alla volta.',
-          en: 'Most of the crew sit locked in [[crocodile|Crocodile]]’s cage while the VIP room around them slowly floods, and [[nefertari-vivi|Vivi]] has just watched the key vanish down a Bananawani’s throat. Then Crocodile’s responder snail rings: a caller styling himself "Mr. Prince" wants to know where the Warlord keeps his hidden vault. Everyone still free recognises the voice at once. It is Sanji, working the only lever he has left from somewhere else in the casino, buying his trapped crewmates time they have no other way of getting, one absurd, flirtatious phone call at a time.',
+          it: 'Quasi tutta la ciurma è chiusa nella gabbia di [[crocodile|Crocodile]], in una stanza che entro un’ora si riempirà d’acqua. Sul lumacofono di Crocodile arriva la chiamata di qualcuno che si fa chiamare Mr. Prince, e la ciurma riconosce Sanji. Lui fa credere a Crocodile di essere stato catturato davanti al casinò, e Crocodile esce a controllare. Poi il ponte del casinò crolla. [[nefertari-vivi|Bibi]], che è riuscita a lasciare la stanza, si crede in trappola. Sanji le spiega che l’ha fatto crollare lui, per tenere fuori i nemici.',
+          en: 'Most of the crew are locked in [[crocodile|Crocodile]]’s cage, in a room that will fill with water within an hour. A call comes in on Crocodile’s transponder snail from someone calling himself Mr. Prince, and the crew recognise Sanji. He makes Crocodile believe that he has been caught in front of the casino, and Crocodile goes out to check. Then the casino’s bridge collapses. [[nefertari-vivi|Vivi]], who has managed to leave the room, thinks she is trapped. Sanji tells her that he brought it down, to keep their enemies out.',
         },
       },
     },
@@ -1975,6 +2001,7 @@ export const eastBlueChronicles = {
     },
     {
       episode: 1020,
+      chapter: 1006,
       value: {
         title: { it: 'La tela di Black Maria', en: 'Black Maria’s web' },
         body: {
@@ -2331,8 +2358,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Servi me, o muori', en: 'Serve me, or die' },
         body: {
-          it: 'A bordo della Sunny in fuga, il fulmine di [[zeus|Zeus]] continua a colpire mentre [[charlotte-linlin|Big Mom]] insegue la nave a cavallo della nuvola. [[brook|Brook]] lo taglia in due con un fendente, e Nami approfitta del colpo per scaricargli addosso tutta l’elettricità con il bastone del tempo, riducendolo a una nuvola tremante grande quanto una mano. Lo tiene stretto e gli dà un’unica scelta: servirla o morire, e gli dice di pensarci bene. Zeus, che per una vita intera ha obbedito solo a Big Mom, non le risponde, e Big Mom manda [[prometheus|Prometheus]] all’inseguimento della nave.',
-          en: 'Aboard the fleeing Sunny, [[zeus|Zeus]]’s lightning keeps striking as [[charlotte-linlin|Big Mom]] chases the ship riding her storm cloud. [[brook|Brook]] cuts him clean in half, and Nami uses the opening to drain every spark of electricity out of him with her weather staff, shrinking him to a trembling cloud small enough to fit in one hand. She holds him tight and gives him one choice: serve her or die, and tells him to think it over carefully. Zeus, who has obeyed only Big Mom his whole life, gives her no answer, and Big Mom sends [[prometheus|Prometheus]] after the ship.',
+          it: '[[charlotte-linlin|Big Mom]] sta facendo a pezzi la Sunny in cerca della torta quando [[jinbe|Jinbe]] la scaraventa giù dalla nave, e [[zeus|Zeus]] la salva. [[brook|Brook]] taglia Zeus in due, e Nami lancia le sue nubi temporalesche tra le due metà: Zeus scarica tutti i suoi fulmini in una volta, addosso a Big Mom. Catturato Zeus, Nami gli dà un’unica scelta: servirla o morire. Ma Big Mom è ancora in aria, e in groppa a [[prometheus|Prometheus]] continua a inseguire la Sunny.',
+          en: '[[charlotte-linlin|Big Mom]] is hacking at the Sunny in search of the cake when [[jinbe|Jinbe]] knocks her off the ship, and [[zeus|Zeus]] catches her. [[brook|Brook]] cuts Zeus in two, and Nami sends her thunderclouds between the halves: Zeus lets loose all his lightning at once, straight into Big Mom. With Zeus captured, Nami gives him a choice: serve her or die. But Big Mom is still in the air, and on [[prometheus|Prometheus]]’s back she keeps chasing the Sunny.',
         },
       },
     },
@@ -2708,7 +2735,7 @@ export const eastBlueChronicles = {
           en: 'Even a revolutionary is human',
         },
         body: {
-          it: 'Al quartier generale, Dragon chiama [[emporio-ivankov|Ivankov]] con la lumaca telefonica, il giornale ancora aperto sul tavolo: la notizia che ha un figlio è ormai di dominio pubblico. Non sembra scosso; dice solo che forse, per una volta, farà bene ai suoi uomini sapere che anche lui è umano. Poi passa agli affari: con [[edward-newgate|Barbabianca]] morto a Marineford il mondo intero traballa, e serve riunire tutti i suoi capi prima che qualcuno ne approfitti. Ivankov gli chiede se ha letto cosa ha combinato [[monkey-d-luffy|Rufy]] a Marineford; anche lui è rimasto sorpreso.',
+          it: 'Al quartier generale, Dragon chiama [[emporio-ivankov|Ivankov]] con il lumacofono, il giornale ancora aperto sul tavolo: la notizia che ha un figlio è ormai di dominio pubblico. Non sembra scosso; dice solo che forse, per una volta, farà bene ai suoi uomini sapere che anche lui è umano. Poi passa agli affari: con [[edward-newgate|Barbabianca]] morto a Marineford il mondo intero traballa, e serve riunire tutti i suoi capi prima che qualcuno ne approfitti. Ivankov gli chiede se ha letto cosa ha combinato [[monkey-d-luffy|Rufy]] a Marineford; anche lui è rimasto sorpreso.',
           en: 'At his headquarters, Dragon calls [[emporio-ivankov|Ivankov]] on the responder snail, the newspaper still open on the table: word that he has a son is public now. He doesn’t seem shaken; he only says that, for once, it might do his men good to see he is human too. Then he moves to business: with [[edward-newgate|Whitebeard]] dead at Marineford the whole world is reeling, and he needs all his leaders gathered before someone takes advantage. Ivankov asks if he read what [[monkey-d-luffy|Luffy]] pulled off at Marineford; he admits he was surprised himself.',
         },
       },

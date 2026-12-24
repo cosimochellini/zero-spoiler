@@ -698,8 +698,8 @@ const links = {
     character: 'sanji',
     type: { en: 'Target who strikes him', it: 'Bersaglio che lo colpisce' },
     summary: {
-      en: 'Sanji kicks Bobbin when he tries to take the food Sanji prepared for Luffy.',
-      it: 'Sanji colpisce Bobbin con un calcio quando lui cerca di prendere il cibo preparato per Rufy.',
+      en: 'Sanji kicks Bobbin when he tries to take food that Sanji now means for Luffy.',
+      it: 'Sanji colpisce Bobbin con un calcio quando lui cerca di prendere del cibo che Sanji ora destina a Rufy.',
     },
   },
 } satisfies Record<string, Relationship>

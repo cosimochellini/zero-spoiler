@@ -186,8 +186,8 @@ summaries of the prologue, Davos I–III, Catelyn II–V and Sansa VIII, read
 through the Firecrawl tool (the bullet "Not viewed" above predates it). Bit
 parts are omitted as in season 1.
 
-Counts: 12 filed, 0 pending, 42 omitted; 1 stage-1 record stepped (Loras
-Tyrell).
+Counts: 12 filed, 0 pending, 42 omitted; 2 stage-1 records stepped (Loras
+Tyrell; Robar Royce, added in #2388).
 
 ### Filed
 
@@ -249,12 +249,15 @@ order them.
   Catelyn II); former guard of King Renly, 15 / 107 ("The Ghost of Harrenhal";
   Catelyn IV, Renly's death); knight of the Kingsguard, books only, 139 (Sansa
   VIII). The show's "Valar Morghulis" has him at court but in no guard.
+- Robar Royce: role knight of Renly's Rainbow Guard, books only, 105 (Catelyn
+  III; added in #2388). Episode 14 only orders it.
 
 Not stepped: Renly (claimant since season 1; his death is already filed at 15 /
-107), Catelyn (her embassy changes no field), Robar Royce (the show's Ser Robar
-of "The Ghost of Harrenhal" is named only in the credits, so the record stays
-the books'), Petyr Baelish (his visit to Renly's camp is stepped by #1463),
-Hallis Mollen and Wendel Manderly (in Catelyn's party; no field changes).
+107), Catelyn (her embassy changes no field), Petyr Baelish (his visit to
+Renly's camp is stepped by #1463), Hallis Mollen and Wendel Manderly (in
+Catelyn's party; no field changes). The show's Ser Robar of "The Ghost of
+Harrenhal" is named only in the credits, so Robar Royce's record stays the
+books'.
 
 ### Relationships (#1480)
 

@@ -206,32 +206,32 @@ const LUFFY_HAT_ALONE: Stroke[] = [...LUFFY_BRIM, ...LUFFY_CROWN, LUFFY_BAND]
 const LUFFY_HAT: Stroke[] = [...LUFFY_HAT_ALONE, shadow(80, 172, 56)]
 
 /** The drawings of the records filed in the east blue stretch of the route. */
-/**
- * Buggy's cannon front on, the cheeks of its carriage and a wheel each side,
- * the barrel's far flank, and the shadow under all of it, with the far side
- * of the cannonball set down at its mouth. The same under the crown from 1080.
- */
+// Buggy's cannon at Orange Town (ch. 10, ep. 5). The stepped muzzle
+// sits between the two wheels, behind the Buggy Ball.
 const BUGGY_CANNON: Stroke[] = [
-  { d: 'M130 62 A50 50 0 0 1 106.9 104.2 M47.2 99.7 A50 50 0 1 1 130 62' },
+  { d: 'M49 105 A53 53 0 1 1 111 105' },
+  { d: 'M36 49 A46 46 0 0 1 75 16 M94 18 A46 46 0 0 1 121 41', role: 'soft' },
+  { d: 'M42 99 L35 157 H45.5 M118 99 L125 157 H114.5' },
+  { d: `${ellipse(16, 136, 9, 29)} ${ellipse(144, 136, 9, 29)}` },
   {
-    d: 'M38.7 50.1 A43 43 0 0 1 54.7 27.2 M96.1 22.1 A43 43 0 0 1 112.9 34.4',
+    d: 'M16 107 H24 C37 107 37 165 24 165 H16 M144 107 H136 C123 107 123 165 136 165 H144',
+  },
+  {
+    d: `${ellipse(16, 136, 3, 7)} ${ellipse(144, 136, 3, 7)} M34 136 H38 M126 136 H122`,
     role: 'soft',
   },
-  { d: 'M66 12.4 A48 48 0 0 1 120.2 91.3' },
+  { d: 'M43 62 A37 37 0 0 1 117 62' },
+  { d: 'M48 54 A33 33 0 0 1 106 42', role: 'soft' },
   {
-    d: 'M124.5 37 l11.7 11.7 M129.2 48 l7.3 7.3 M131.1 59 l4.4 4.4',
+    d: 'M58 38 L70 50 M69 31 L88 50 M82 29 L109 56 M100 36 L116 52',
     role: 'ambient',
   },
-  { d: 'M43.3 96 L34 150 M116.7 96 L126 150' },
+  { d: 'M44 130 Q45 123 49 117', role: 'soft' },
   {
-    d: 'M27 128 A5 21 0 1 1 17 128 A5 21 0 1 1 27 128 M143 128 A5 21 0 1 1 133 128 A5 21 0 1 1 143 128',
-  },
-  { d: 'M27 128 L37.5 128 M121.5 128 L133 128', role: 'soft' },
-  shadow(80, 160, 66),
-  {
-    d: 'M108.4 120.8 l-6.4 -6.4 M106.1 130.2 l-6.4 -6.4 M101.3 138.5 l-6.4 -6.4 M94.2 144.9 l-6.4 -6.4 M85.5 149.1 l-6.4 -6.4',
+    d: 'M119 143 l-4 -4 M116 151 l-4 -4 M100 167 l-4 -4 M90 172 l-4 -4',
     role: 'ambient',
   },
+  shadow(80, 185, 68),
 ]
 
 /** Jango's heart-shaped lens, drawn once and set down twice. */
@@ -1107,19 +1107,16 @@ export const eastBlueArt = {
     },
     ...moved(PUB_FLAG, 'translate(47 17)'),
   ],
-  // His huge cannon front on, the bore dark and hatched, with a Buggy Ball
-  // set down at its mouth carrying the crew's Jolly Roger, its red nose the
-  // only mark in his colour. The balls carry it from chapter 10 and episode 5.
-  // Crowned from 1080, in `eastBlueRedrawn`.
+  // The Buggy Ball carries his crew's Jolly Roger (ch. 10, ep. 5).
   'buggy': [
     ...BUGGY_CANNON,
-    { d: 'M116 62 A36 36 0 0 1 98.5 92.9 M57.1 89.8 A36 36 0 1 1 116 62' },
+    { d: 'M43 62 A37 37 0 0 0 63 94.9 M117 62 A37 37 0 0 1 97 94.9' },
     {
-      d: 'M91.3 28.3 L113.9 50.9 M75.7 26.7 L115.3 66.3 M64.9 29.9 L112.2 77.2 M56.4 35.4 L106.5 85.4 M50.1 43.1 L99 92 M45.7 52.7 L77.3 84.3 M44.6 65.6 L64.9 85.9',
+      d: 'M70 50 L105 85 M88 50 L113 75 M109 56 L116 63 M51 46 L94 89 M44 54 L80 90 M44 69 L66 91',
       role: 'ambient',
     },
-    { d: circle(76, 118, 34) },
-    ...moved(BUGGY_JOLLY_ROGER, 'translate(75 116) scale(0.9)'),
+    { d: circle(80, 133, 42) },
+    ...moved(BUGGY_JOLLY_ROGER, 'translate(80 133) scale(1.15)'),
   ],
 
   // The sea chart she ran off with, half unrolled towards the reader, its
@@ -2328,7 +2325,7 @@ export const eastBlueArt = {
 } satisfies Drawings
 
 /** Buggy's crown, drawn upright and tipped onto the cannonball as one piece. */
-const CROWN_TILT = 'rotate(-13 70 91.5)'
+const CROWN_TILT = 'translate(6 5) rotate(-7 70 91.5)'
 
 /** Koby's bandanna, drawn at ground size and lifted, larger, over the bucket. */
 const BANDANNA_LIFT = 'translate(-1 -120) scale(1.35)'
@@ -2982,9 +2979,7 @@ export const eastBlueRedrawn: Redrawings = {
       ],
     },
   ],
-  // The cannonball at the mouth of his cannon with a crown set on it askew:
-  // the ball's top runs under the band, the five points end in knobs, the
-  // band's far side is hatched, and the bore shows dark behind the points.
+  // The crown tips over the ball, hiding part of the bore.
   // The world names him one of the new Four Emperors in 1080 (ch. 1053).
   'buggy': [
     {
@@ -2992,13 +2987,12 @@ export const eastBlueRedrawn: Redrawings = {
       chapter: 1053,
       value: [
         ...BUGGY_CANNON,
-        { d: 'M116 62 A36 36 0 0 1 98.5 92.9 M47 76.4 A36 36 0 1 1 116 62' },
+        { d: 'M43 62 A37 37 0 0 0 52.2 86.4 M117 62 A37 37 0 0 1 97 94.9' },
         {
-          d: 'M91.3 28.3 L113.9 50.9 M75.7 26.7 L115.3 66.3 M64.9 29.9 L112.2 77.2 M56.4 35.4 L72.1 51.1 M76.8 55.8 L85.3 64.3 M87.5 66.5 L106.5 85.4 M50.1 43.1 L57.8 50.8 M62.2 55.2 L73.2 66.2 M88.9 81.9 L99 92 M45.7 52.7 L49.3 56.3 M53.7 60.7 L61.4 68.4 M44.6 65.6 L51.2 72.2',
+          d: 'M109 56 L116 63 M102 64 L113 75 M98 78 L105 85',
           role: 'ambient',
         },
-        { d: 'M50 96 A34 34 0 1 0 90 87', role: 'accent' },
-        { d: 'M50 118 A26 26 0 0 1 54.7 103.1', role: 'soft' },
+        { d: 'M55.7 99 A42 42 0 1 0 96.3 94.3', role: 'accent' },
         {
           d: 'M49.5 91.5 Q70 97 90.5 91.5 V81.5 Q70 87 49.5 81.5 Z',
           transform: CROWN_TILT,
