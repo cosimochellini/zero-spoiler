@@ -334,6 +334,9 @@ export const EPISODE_KEPT = {
   // Kurapika names the Troupe to the captain in episode 1 (chapter 2); the
   // wiki dates its members' first sight, episode 41 (#2020).
   'phantom-troupe': 1,
+  // The tour to Kukuroo Mountain names the family in episode 22 (chapter
+  // 39); the wiki dates their silhouettes, episode 24 (#2020).
+  'zoldyck-family': 22,
   // Game of Thrones (#1668). A place page's first episode is the citation on
   // its opening name (`firstEpisodeOf`), which often dates a later sight;
   // each of these opens at its first scene or naming, as its record's

@@ -287,6 +287,34 @@ const LEFT_OUT: [faction: string, member: string][] = [
   ['ten-dons', 'owl'],
 ]
 
+/** What an affiliation says when it names a faction, without "family". */
+const SPOKEN = GATES.map(([id]) => ({
+  id,
+  word: (archive.getEntity(id)?.name.en ?? '').replace(/s$| family$/iu, ''),
+}))
+
+/** Entries that name a faction and tag it not: no member, or one no more. */
+const NAMED_ONLY = [
+  'gon-freecss: Hunter Association, Hunter; must beat two opponents Netero has sent before joining the fight against the Chimera Ants',
+  'hisoka: Hunter Association, Hunter; fake member of the Phantom Troupe',
+  'hisoka: Hunter Association, Hunter; hunting the Phantom Troupe',
+  'killua: Hunter Association, Hunter; must beat, with Gon, two opponents Netero has sent before joining the fight against the Chimera Ants',
+  'netero: Hunter Association; leads the team sent to exterminate the Chimera Ants',
+  'netero: Hunter Association; leads the team sent to exterminate the Chimera Ants; has gone to see an old acquaintance',
+  'netero: Hunter Association; leads the team sent to exterminate the Chimera Ants; will face the King himself',
+  'zebro: Zoldyck estate, gatekeeper',
+  'mike: Zoldyck estate, guard dog',
+  'seaquant: Zoldyck estate, groundskeeper',
+  'zeno: Zoldyck family; hired by the Ten Dons',
+  'silva: Zoldyck family; hired by the Ten Dons',
+  'ging-freecss: Hunter Association; leaves the Zodiacs',
+  'eliza: Neon Nostrade’s attendant',
+  'gyro: Chimera Ant who left the Queen',
+  'ikalgo: Has left the Chimera Ants to save Killua',
+  'ikalgo: Has left the Chimera Ants; follows Killua to the Hunters',
+  'muna: Visitor to the Zoldyck estate',
+]
+
 describe('the factions of Hunter x Hunter', () => {
   it.each(['episode', 'chapter'])(
     'open where each is named, and not one %s before',
@@ -312,6 +340,23 @@ describe('the factions of Hunter x Hunter', () => {
       expect(standingAt(faction, member, readerAt(unit, count))).toBe(standing)
     },
   )
+
+  // A seat can hide a lost tag from the lists above, so the texts are read too.
+  it('are tagged on every text that names them, and on no other', () => {
+    const faults: string[] = []
+    for (const character of archive.characters) {
+      const texts = archive.dossierOf(character)?.affiliation ?? []
+      for (const { factions = [], value } of texts) {
+        const named = SPOKEN.filter(({ word }) => value.en.includes(word))
+        const ids = named.map(({ id }) => id).toSorted(byString())
+        if (ids.join(' ') !== factions.toSorted(byString()).join(' ')) {
+          faults.push(`${character.id}: ${value.en}`)
+        }
+      }
+    }
+
+    expect(faults).toStrictEqual(NAMED_ONLY)
+  })
 
   it('leave out whoever their texts do not name as theirs', () => {
     expect(

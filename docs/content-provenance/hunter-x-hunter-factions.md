@@ -328,6 +328,9 @@ holder.
 | Beyond's expedition, the princes' other guards            | Their text names the expedition or the prince                                       |
 | Zenji                                                     | "Mafia", no family                                                                  |
 
+A text that names a faction without being tagged is listed in `NAMED_ONLY` of
+`src/server/archive/hunterFactions.test.ts`; any other fails.
+
 ## Texts changed
 
 - Satotz, Menchi and Buhara: a first step without the Association's name, then
