@@ -101,7 +101,7 @@ export type CharacterStatus =
  * `independent`, even though the reader knows his crew.
  */
 export type Faction =
-  | 'alabasta'
+  | 'alabasta-kingdom'
   | 'baroque-works'
   | 'beasts-pirates'
   | 'big-mom-pirates'
@@ -122,7 +122,7 @@ export type Faction =
   | 'kurozumi-family'
   | 'marines'
   | 'nine-red-scabbards'
-  | 'punk-hazard'
+  | 'punk-hazard-laboratory'
   | 'red-hair-pirates'
   | 'revolutionary-army'
   | 'straw-hat-grand-fleet'

@@ -1041,8 +1041,18 @@ export const wano: OnePieceSaga = {
         {
           episode: 921,
           chapter: 927,
-          factions: ['kurozumi-family'],
+          factions: ['independent'],
           value: { it: 'Shogun del Paese di Wano', en: 'Shogun of Wano' },
+        },
+        // Shinobu names the family that rules with him.
+        {
+          episode: 931,
+          chapter: 935,
+          factions: ['kurozumi-family'],
+          value: {
+            it: 'Shogun del Paese di Wano; famiglia Kurozumi',
+            en: 'Shogun of Wano; Kurozumi family',
+          },
         },
         {
           episode: 1078,

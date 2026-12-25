@@ -147,10 +147,11 @@ export const ONE_PIECE_SERIES: Series = {
   shortName: 'OP',
   theme: 'one-piece',
   units: ['episode', 'season', 'chapter'],
-  kinds: ['arc', 'character', 'fruit', 'place', 'ship'],
+  kinds: ['arc', 'character', 'faction', 'fruit', 'place', 'ship'],
   features: {
     arcPages: true,
     bounty: true,
+    // Filed (#2006); their pages open in #2008.
     factionPages: false,
     factions: true,
     filler: true,

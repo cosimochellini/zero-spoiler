@@ -50,7 +50,7 @@ export interface FactionPage {
  */
 export const FACTIONS = new Set<string>(
   Object.keys({
-    'alabasta': true,
+    'alabasta-kingdom': true,
     'baroque-works': true,
     'beasts-pirates': true,
     'big-mom-pirates': true,
@@ -71,7 +71,7 @@ export const FACTIONS = new Set<string>(
     'kurozumi-family': true,
     'marines': true,
     'nine-red-scabbards': true,
-    'punk-hazard': true,
+    'punk-hazard-laboratory': true,
     'red-hair-pirates': true,
     'revolutionary-army': true,
     'straw-hat-grand-fleet': true,
