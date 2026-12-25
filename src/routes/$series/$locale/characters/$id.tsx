@@ -5,7 +5,6 @@ import { lazy, type ReactElement, Suspense, use, useCallback } from 'react'
 
 import { VisitorBanner } from '~/components/VisitorBanner'
 import { useT } from '~/i18n/LocaleContext'
-import { readPlain } from '~/lib/plain'
 import {
   PageUnitContext,
   useSeriesParams,
@@ -74,7 +73,7 @@ function CharacterPage(): ReactElement {
   const { locale, series } = useSeriesParams()
   const askRest = useServerFn(loadChronicleRest)
   const loadRest = useCallback(
-    async () => readPlain(await askRest({ data: { id, locale, series } })),
+    async () => askRest({ data: { id, locale, series } }),
     [askRest, id, locale, series],
   )
 

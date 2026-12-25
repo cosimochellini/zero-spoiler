@@ -513,6 +513,7 @@ const ROLES: { changes: Change[]; id: string }[] = [
         from: role('Segretaria di Iceburg', 'Iceburg’s secretary'),
         to: CP9_AGENT,
       },
+      { episode: 1117, chapter: 1083, from: CP9_AGENT, to: CP0_AGENT },
     ],
   },
   {
@@ -524,6 +525,7 @@ const ROLES: { changes: Change[]; id: string }[] = [
         from: role('Barista', 'Barkeeper'),
         to: CP9_AGENT,
       },
+      { episode: 1117, chapter: 1083, from: CP9_AGENT, to: CP0_AGENT },
     ],
   },
   {

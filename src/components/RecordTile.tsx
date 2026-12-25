@@ -31,7 +31,7 @@ export interface RecordTileProps {
 /**
  * One record of any kind, small: its kind and episode on a line, then a
  * plate and a name. A character's or a place's name links to its page, and
- * a ship's to her entry on the places page; an arc or a faction is a name.
+ * a ship's to her entry on the places page; an arc is a name.
  * Under fog the plate and the name go together behind a placeholder, so
  * neither the drawing nor the slug is in the served HTML, and the episode
  * stays.
@@ -123,21 +123,22 @@ function Plate({ record }: RecordProps): ReactElement {
   )
 }
 
-/** The page each kind of record leads to; an arc and a faction have none. */
+/** The page each kind of record leads to; an arc's tile leads to none. */
 const RECORD_PAGE = {
   ability: '/$series/$locale/abilities/$id',
   character: '/$series/$locale/characters/$id',
+  faction: '/$series/$locale/factions/$id',
   fruit: '/$series/$locale/fruits/$id',
   place: '/$series/$locale/places/$id',
   ship: '/$series/$locale/places/$id',
-} as const satisfies Record<Exclude<EntityKind, 'arc' | 'faction'>, string>
+} as const satisfies Record<Exclude<EntityKind, 'arc'>, string>
 
 /**
  * The plate and the name, and where they lead. A character, a place, a ship,
- * a devil fruit and a Nen ability each have a page to point at, and the whole
- * card is the link, so its target is the plate's height rather than a line of
- * text (#1379); an arc's card is no link, nor a faction's, which has no page
- * yet (#2005). A ship's page is served from a place's address.
+ * a devil fruit, a Nen ability and a faction each have a page to point at, and
+ * the whole card is the link, so its target is the plate's height rather than
+ * a line of text (#1379); an arc's card is no link. A ship's page is served
+ * from a place's address.
  *
  * An arc page's powers band hands it devil fruits and Nen abilities
  * (#1998); a port's `filedHere` takes any record id the data writes.
@@ -153,7 +154,7 @@ function Card({ record }: RecordProps): ReactElement {
     </>
   )
 
-  if (record.kind === 'arc' || record.kind === 'faction') {
+  if (record.kind === 'arc') {
     return <span {...stylex.props(styles.card)}>{body}</span>
   }
 

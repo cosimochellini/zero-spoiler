@@ -4,6 +4,8 @@ import { Fragment, type ReactElement, useState } from 'react'
 
 import { Button } from '~/components/ui/Button'
 import { useT } from '~/i18n/LocaleContext'
+import { readForPage, usePageAt } from '~/lib/pageAnswer'
+import type { Plain } from '~/lib/plain'
 import { useSeriesParams, useThreshold } from '~/lib/progress/BookmarkContext'
 import type {
   ChronicleEntry,
@@ -35,14 +37,18 @@ export interface Chronicle {
   rest: number
 }
 
+/** Asks the server for the rest of the stories. */
+export type LoadRest = () => Promise<Plain<LedgerEntry[]>>
+
 /** The chronicle as it stands at the reader's bookmark. */
 export interface CharacterChronicleProps {
   chronicle: Chronicle
   /**
    * Asks the server for the reached stories the page left out. A prop, not an
-   * import: a component may not call a server function.
+   * import: a component may not call a server function. The answer comes back
+   * unread, so it is held to the page's bookmark here, whoever asks.
    */
-  loadRest?: (() => Promise<LedgerEntry[]>) | undefined
+  loadRest?: LoadRest | undefined
 }
 
 /**
@@ -60,7 +66,7 @@ export function CharacterChronicle({
   chronicle,
   loadRest,
 }: CharacterChronicleProps): null | ReactElement {
-  const { rest, failed, loading, more } = useRest(chronicle, loadRest)
+  const { rest, state, more } = useRest(chronicle, loadRest)
 
   if (chronicle.entries.length === 0) {
     return null
@@ -83,9 +89,8 @@ export function CharacterChronicle({
       </ol>
       {more !== undefined && (
         <ShowMore
-          failed={failed}
-          loading={loading}
           onClick={more}
+          state={state}
         />
       )}
     </>
@@ -94,67 +99,75 @@ export function CharacterChronicle({
 
 /** The rest of the stories, the button's state, and what a press asks for. */
 interface UseRestResult {
-  failed: boolean
-  loading: boolean
   more: (() => void) | undefined
   rest: LedgerEntry[]
+  state: Pressed['state']
 }
 
+/** What came of a press, and the chronicle it was made on. */
+interface Pressed {
+  entries: LedgerEntry[]
+  of: Chronicle
+  state: 'failed' | 'idle' | 'loading'
+}
+
+const UNPRESSED: Omit<Pressed, 'of'> = { entries: [], state: 'idle' }
+
 /**
- * The rest of the stories the reader asked for, and the button's state. They belong
+ * The rest of the stories the reader asked for, and the button's state. Both belong
  * to the chronicle they were asked for: a moved bookmark brings a new one, and
- * these are dropped with it. `more` is `undefined` when there is nothing to ask.
+ * these are dropped with it. An answer read at another bookmark than the page's
+ * is a failed call. `more` is `undefined` when there is nothing to ask.
  */
-function useRest(
-  chronicle: Chronicle,
-  loadRest: CharacterChronicleProps['loadRest'],
-): UseRestResult {
-  const [loaded, setLoaded] = useState<null | {
-    entries: LedgerEntry[]
-    of: Chronicle
-  }>(null)
-  const [state, setState] = useState<'failed' | 'idle' | 'loading'>('idle')
-  const rest = loaded?.of === chronicle ? loaded.entries : []
+function useRest(chronicle: Chronicle, loadRest?: LoadRest): UseRestResult {
+  const at = usePageAt()
+  const [pressed, setPressed] = useState<null | Pressed>(null)
+  const { entries: rest, state } =
+    pressed?.of === chronicle ? pressed : UNPRESSED
   const waiting = chronicle.rest > 0 && rest.length === 0
 
-  const ask = async (load: () => Promise<LedgerEntry[]>): Promise<void> => {
-    setState('loading')
+  const ask = async (load: LoadRest): Promise<void> => {
+    const press: Pressed = { entries: [], of: chronicle, state: 'loading' }
+    // A late answer never takes the place of a newer press.
+    const land = (next: Pressed): void => {
+      setPressed((was) => (was === press ? next : was))
+    }
+    setPressed(press)
     try {
-      setLoaded({ of: chronicle, entries: await load() })
-      setState('idle')
+      const entries = await readForPage(await load(), at)
+      land({ ...press, entries, state: 'idle' })
     } catch {
-      setState('failed')
+      land({ ...press, state: 'failed' })
     }
   }
 
   return {
     rest,
-    failed: state === 'failed',
-    loading: state === 'loading',
+    state,
     more:
       waiting && loadRest !== undefined ? () => void ask(loadRest) : undefined,
   }
 }
 
 /** The button's state, and what a press calls. */
-interface ShowMoreProps extends Pick<UseRestResult, 'failed' | 'loading'> {
+interface ShowMoreProps extends Pick<UseRestResult, 'state'> {
   onClick: () => void
 }
 
 /** The button under the ledger, and what went wrong if it did. */
-function ShowMore({ failed, loading, onClick }: ShowMoreProps): ReactElement {
+function ShowMore({ onClick, state }: ShowMoreProps): ReactElement {
   const t = useT()
 
   return (
     <div {...stylex.props(styles.more)}>
       <Button
-        aria-busy={loading}
-        disabled={loading}
+        aria-busy={state === 'loading'}
+        disabled={state === 'loading'}
         onClick={onClick}
       >
         {t('character.chronicleMore')}
       </Button>
-      {failed && (
+      {state === 'failed' && (
         <p
           role="alert"
           {...stylex.props(styles.body)}

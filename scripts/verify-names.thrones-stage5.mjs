@@ -50,35 +50,36 @@ export const THRONES_STAGE_5_TITLES = {
  */
 export const THRONES_STAGE_5_KEPT = {
   // #1842, the fifth stage's King's Landing cast. No Italian Wikipedia
-  // section: the names stay as they are until the Mondadori forms are
-  // checked; "Bardo Blu" is a rendering of the epithet, not checked.
+  // section: the names are kept by owner ruling (#2111, 2026-12-16); "Bardo
+  // Blu" is a rendering of the epithet.
   'aurane-waters': 'Aurane Waters',
   'gyles-rosby': 'Gyles Rosby',
   'balman-byrch': 'Balman Byrch',
   'blue-bard': 'Bardo Blu',
   // #1844, the fifth stage's Braavos cast. No Italian Wikipedia section:
   // "Orfana" is the show's Italian name in Italian Wikipedia's cast table
-  // (the record is the books', whose Mondadori form is not checked); the
-  // other two names stay as they are.
+  // (the record is the books'); the other two names stay as they are. All
+  // three are kept by owner ruling (#2111, 2026-12-16).
   'waif': 'Orfana',
   'ternesio-terys': 'Ternesio Terys',
   'brusco': 'Brusco',
   // #1846, the fifth stage's Winterfell cast. No Italian Wikipedia section:
-  // the name is as the Dontos Hollard section writes it; the Mondadori form
-  // is not checked.
+  // the name is as the Dontos Hollard section writes it, kept by owner ruling
+  // (#2111, 2026-12-16).
   'lothor-brune': 'Lothor Brune',
   // #1845, the fifth stage's Wall cast. No Italian Wikipedia section:
   // Denys Mallister's name is the one its cast list gives for the show; the
-  // books' three names stay as they are until the Mondadori forms are
-  // checked.
+  // books' three names stay as they are. All four are kept by owner ruling
+  // (#2111, 2026-12-16).
   'denys-mallister': 'Denys Mallister',
   'xhondo': 'Xhondo',
   'marwyn': 'Marwyn',
   'alleras': 'Alleras',
   // #1849, the fifth stage's Riverlands and Iron Islands cast. No Italian
   // Wikipedia section: Hyle Hunt's name is as the Brienne di Tarth section
-  // writes it; Nimble Dick's stays as it is. Neither Mondadori form is
-  // checked.
+  // writes it, kept by owner ruling (#2111, 2026-12-16); Dick lo Svelto is
+  // the alias on the Italian Game of Thrones Wiki's Dick Crabb page (owner,
+  // 2026-12-25), not checked against a printed Mondadori edition.
   'hyle-hunt': 'Hyle Hunt',
-  'nimble-dick': 'Nimble Dick',
+  'nimble-dick': 'Dick lo Svelto',
 }

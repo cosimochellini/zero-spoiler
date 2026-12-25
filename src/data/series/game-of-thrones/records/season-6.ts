@@ -444,7 +444,7 @@ export const season6: ThronesSaga = {
         en: 'Granddaughter of Lord Wyman Manderly',
       },
       log: {
-        it: 'È promessa sposa a Little Walder Frey, secondo i patti che hanno riportato Porto Bianco nella pace del re. Quando Davos Seaworth chiede a lord Wyman Manderly di schierarsi con Stannis Baratheon, Wylla prende la parola davanti a tutta la corte per Stannis. Dice che non sposerà Little Walder e ricorda i giuramenti dei Manderly agli Stark, finché sua madre non la porta via dalla sala. Più tardi lord Wyman dice a Davos che Wylla è stata coraggiosa.',
+        it: 'È promessa sposa a Piccolo Walder Frey, secondo i patti che hanno riportato Porto Bianco nella pace del re. Quando Davos Seaworth chiede a lord Wyman Manderly di schierarsi con Stannis Baratheon, Wylla prende la parola davanti a tutta la corte per Stannis. Dice che non sposerà Piccolo Walder e ricorda i giuramenti dei Manderly agli Stark, finché sua madre non la porta via dalla sala. Più tardi lord Wyman dice a Davos che Wylla è stata coraggiosa.',
         en: 'She is betrothed to Little Walder Frey under the terms that brought White Harbor back into the king’s peace. When Davos Seaworth asks Lord Wyman Manderly to side with Stannis Baratheon, Wylla speaks up for Stannis before the whole court. She says she will not marry Little Walder and recalls the Manderlys’ oaths to the Starks, until her mother takes her from the hall. Later Lord Wyman tells Davos that Wylla was brave.',
       },
       status: [
@@ -1370,8 +1370,9 @@ export const season6: ThronesSaga = {
     // "Gerrick of House Redbeard, King of the Wildlings." (A Wiki of Ice and
     // Fire, Gerrick Kingsblood, quotes, citing Chapter 69). He crosses the
     // Wall in Jon XII (330), with no quoted naming read (owner check). The
-    // show has no Gerrick. Italian: the name is kept; the Mondadori form is
-    // not checked.
+    // show has no Gerrick. Italian: the form of the Italian Game of Thrones
+    // Wiki's Casa Barbarossa page (#2111), not checked against a printed
+    // Mondadori edition.
     // Tint: green, the green velvets Selyse dresses him in, which his
     // drawing shows (#1948); no red mark is drawn, so red stays off him
     // (`game-of-thrones.md`, Palette).
@@ -1381,7 +1382,7 @@ export const season6: ThronesSaga = {
       source: 'chapter',
       revealedAtEpisode: 57,
       revealedAtChapter: 341,
-      name: { it: 'Gerrick Kingsblood', en: 'Gerrick Kingsblood' },
+      name: { it: 'Gerrick Sanguereale', en: 'Gerrick Kingsblood' },
       summary: {
         it: 'Un bruto che si dice discendente di Raymun Barbarossa, re oltre la Barriera.',
         en: 'A wildling who claims descent from Raymun Redbeard, a King-Beyond-the-Wall.',

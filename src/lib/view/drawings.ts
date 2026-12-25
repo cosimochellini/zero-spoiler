@@ -8,20 +8,17 @@ import {
 
 import { useLocale } from '~/i18n/LocaleContext'
 import type { Locale } from '~/i18n/locales'
+import { readForPage, usePageAt } from '~/lib/pageAnswer'
+import type { Plain } from '~/lib/plain'
 import { useBookmark } from '~/lib/progress/BookmarkContext'
-import { serialiseBookmark } from '~/lib/progress/episode'
 
 import type { Drawing, Stroke } from './records'
 
-/** Strokes by id, and the bookmark the server read them at. */
-export interface Loaded {
-  /** Serialised, empty for no bookmark; `null` when the server did not say. */
-  at: null | string
-  strokes: Record<string, Stroke[]>
-}
-
-/** Fetches the strokes of `ids` in `locale`. */
-export type Load = (ids: string[], locale: Locale) => Promise<Loaded>
+/** Fetches the strokes of `ids` in `locale`, by id. */
+export type Load = (
+  ids: string[],
+  locale: Locale,
+) => Promise<Plain<Record<string, Stroke[]>>>
 
 /**
  * How a page asks for the strokes a list left behind (`Drawing.deferred`).
@@ -93,9 +90,7 @@ function forget(scope: string, id: string): void {
 
 /**
  * One batch of one scope. A failed one is asked again when next near, and so
- * is one read at another bookmark than the page's: the cookie moves before the
- * page does (`BookmarkProvider`), and strokes filed under the bookmark the
- * reader is leaving could be later than it allows (#2401).
+ * is one read at another bookmark than the page's (`readForPage`, #2401).
  */
 async function send(batch: Ask[]): Promise<void> {
   const [first] = batch
@@ -104,19 +99,16 @@ async function send(batch: Ask[]): Promise<void> {
   }
 
   const ids = batch.map((one) => one.id)
-  let got: Loaded | null
+  let got: Record<string, Stroke[]>
   try {
-    got = await first.load(ids, first.locale)
+    got = await readForPage(await first.load(ids, first.locale), first.at)
   } catch {
-    got = null
-  }
-  if (got?.at === first.at) {
-    store(first.scope, ids, got.strokes)
+    for (const id of ids) {
+      forget(first.scope, id)
+    }
     return
   }
-  for (const id of ids) {
-    forget(first.scope, id)
-  }
+  store(first.scope, ids, got)
 }
 
 /** Marks a drawing as asked for; false when it already was. */
@@ -210,8 +202,8 @@ export interface DrawingResult {
 export function useDrawing(id: string, visual: Drawing): DrawingResult {
   const load = use(DrawingsContext)
   const { locale } = useLocale()
-  const { bookmark, pending, series } = useBookmark()
-  const at = bookmark === null ? '' : serialiseBookmark(bookmark)
+  const { pending, series } = useBookmark()
+  const at = usePageAt()
   const scope = `${series?.slug ?? ''} ${locale} ${at}`
   const deferred = visual.deferred === true
 

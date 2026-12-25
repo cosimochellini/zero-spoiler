@@ -28,6 +28,9 @@ const ELDERS = [
   'shepherd-ju-peter',
 ]
 
+/** Every CP9 seat after Kaku’s, once its holder is in CP0. */
+const ALL_VACANT = Array.from({ length: 6 }, () => 'vacant')
+
 describe('the World Government on the power page', () => {
   it.each([chapter(233), episode(151), chapter(396), episode(276)])(
     'has no Elders at %j',
@@ -153,12 +156,18 @@ describe('the World Government on the power page', () => {
   })
 
   it.each([
-    [chapter(1082), ['vacant', 'jabra', 'kumadori', 'fukurou']],
-    [episode(1116), ['vacant', 'jabra', 'kumadori', 'fukurou']],
-    [chapter(1083), ['vacant', 'vacant', 'vacant', 'vacant']],
-    [episode(1117), ['vacant', 'vacant', 'vacant', 'vacant']],
-  ])('empties the Enies Lobby three’s seats at %j', (at, last) => {
-    expect(seatsOf(ONE_PIECE_LOADED, 'cp9', at)?.slice(5)).toStrictEqual(last)
+    [
+      chapter(1082),
+      ['kalifa', 'blueno', 'vacant', 'jabra', 'kumadori', 'fukurou'],
+    ],
+    [
+      episode(1116),
+      ['kalifa', 'blueno', 'vacant', 'jabra', 'kumadori', 'fukurou'],
+    ],
+    [chapter(1083), ALL_VACANT],
+    [episode(1117), ALL_VACANT],
+  ])('empties the last five agents’ seats at %j', (at, last) => {
+    expect(seatsOf(ONE_PIECE_LOADED, 'cp9', at)?.slice(3)).toStrictEqual(last)
   })
 
   it.each([
