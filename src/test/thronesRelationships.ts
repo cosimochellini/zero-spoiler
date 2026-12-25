@@ -1,18 +1,22 @@
 import { describe, expect, it } from 'vitest'
 
 import { toldIn } from '~/data/reveal'
+import type { Relationship } from '~/data/types'
 import type { Locale } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { RelationshipView } from '~/lib/view/relationships'
 import { relationshipsPage } from '~/server/archive/pages.server'
 import { readerFor } from '~/server/archive/reader.server'
 import { withoutDrawings } from '~/test/archive'
+import { type CardRange, cardRanges } from '~/test/cardRanges'
 import { bookmarkAt, type Unit } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
 /**
  * The kit of the Game of Thrones stage-6 relationship tests (#1943): one row
  * per step, written from the scene, and the cards a reader sees at a count.
+ * Every stage's tests can also hold a card to its words for as long as it
+ * stays on the page (`HeldRow`, `checkHeld`).
  * The expected steps come from the rows alone; the kit reads the archive
  * only for the dial's ceilings and, in `stageSixSteps`, for the entries a
  * table must list.
@@ -156,6 +160,117 @@ export function checkPins(pins: RelationshipPin[], locale: Locale): void {
           cardOn([owner, person], [other, lastCountOf(other)], locale) ?? '',
           `${other} end`,
         ).not.toContain(words[locale])
+      },
+    )
+  })
+}
+
+/**
+ * What an owner's card on a person says, and no longer says, from a count on.
+ * Every count and word is written from the scene; `npm run archive:cards`
+ * shows how long the page keeps a card, never what it should say.
+ */
+export interface HeldRow {
+  /** The first count the row speaks of, in `unit`. */
+  at: number
+  /** Parts of a summary that are off the card, up to `through` or the medium's end. */
+  gone?: Partial<Record<Locale, string[]>>
+  /** A whole type that is off the card, over the same counts as `gone`. */
+  goneType?: Partial<Record<Locale, string>>
+  owner: string
+  person: string
+  /** The last count the row speaks of, when the row says one. */
+  through?: number
+  /** The card's whole type, up to `through` or for as long as the card at `at` stays. */
+  type?: Record<Locale, string>
+  unit: Unit
+  /** A part of the card's summary, over the same counts as `type`. */
+  words?: Record<Locale, string>
+}
+
+/** What a row wants on one card and does not find there. */
+function missingOn(card: Relationship, row: HeldRow, locale: Locale): string[] {
+  const type = card.type[locale]
+  const words = row.words?.[locale] ?? ''
+
+  return [
+    ...(type === (row.type?.[locale] ?? type) ? [] : [`is typed "${type}"`]),
+    ...(card.summary[locale].includes(words) ?
+      []
+    : [`does not say "${words}"`]),
+  ]
+}
+
+/** What a row wants off one card and still finds there. */
+function staleOn(card: Relationship, row: HeldRow, locale: Locale): string[] {
+  const type = card.type[locale]
+
+  return [
+    ...(type === row.goneType?.[locale] ? [`is still typed "${type}"`] : []),
+    ...(row.gone?.[locale] ?? [])
+      .filter((words) => card.summary[locale].includes(words))
+      .map((words) => `still says "${words}"`),
+  ]
+}
+
+/** Where an owner's cards break a row, over the row's whole range. */
+export function heldFaults(
+  ranges: CardRange[],
+  row: HeldRow,
+  locale: Locale,
+): string[] {
+  const { at, person, through, unit } = row
+  const cards = ranges.filter(({ card }) => card.character === person)
+  if (cards.length === 0) {
+    return [`no ${unit} shows a card on ${person}`]
+  }
+  const upTo = (last: number): CardRange[] =>
+    cards.filter((range) => range.through >= at && range.from <= last)
+  const said = (
+    { card, ...range }: CardRange,
+    faultsOn: typeof missingOn,
+  ): string[] =>
+    faultsOn(card, row, locale).map(
+      (fault) =>
+        `${unit} ${String(range.from)}-${String(range.through)} ${fault}`,
+    )
+  const stale = upTo(through ?? Infinity).flatMap((range) =>
+    said(range, staleOn),
+  )
+  if (row.type === undefined && row.words === undefined) {
+    return stale
+  }
+
+  const last = through ?? upTo(at)[0]?.through ?? at
+  const held = upTo(last)
+  const bare = Array.from(
+    { length: last - at + 1 },
+    (_, index) => at + index,
+  ).filter((count) =>
+    held.every((range) => count < range.from || count > range.through),
+  )
+
+  return [
+    ...stale,
+    ...bare.map((count) => `${unit} ${String(count)} has no card`),
+    ...held.flatMap((range) => said(range, missingOn)),
+  ]
+}
+
+const rangesOf = new Map<string, CardRange[]>()
+
+/** Checks every row over its whole range, in one locale. */
+export function checkHeld(rows: HeldRow[], locale: Locale): void {
+  describe('the held cards', () => {
+    it.each(rows)(
+      'holds $owner’s card on $person to its row from $unit $at',
+      (row) => {
+        const key = `${row.owner} ${row.unit}`
+        const ranges =
+          rangesOf.get(key) ?? cardRanges(archive, row.owner, row.unit)
+        rangesOf.set(key, ranges)
+
+        expect(heldFaults(ranges, row, locale)).toStrictEqual([])
       },
     )
   })
