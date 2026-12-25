@@ -2937,7 +2937,7 @@ const dorne6 = {
     type: { en: 'Kingsguard guest', it: 'Ospite della Guardia reale' },
     summary: {
       en: 'The Kingsguard knight who brings the Mountain’s skull and asks Doran to take Dorne’s seat on the small council. Doran has word that the queen means to have his own son killed on the road, and Balon’s dislike of a sea voyage confirms it.',
-      it: 'Il cavaliere della Guardia reale che porta il teschio della Montagna e chiede a Doran di prendere il seggio di Dorne nel concilio ristretto. Doran ha saputo che la regina vuole far uccidere suo figlio lungo la strada, e la riluttanza di Balon a viaggiare per mare glielo conferma.',
+      it: 'Il cavaliere della Guardia reale che porta il teschio della Montagna e chiede a Doran di prendere il seggio di Dorne nel concilio ristretto. Doran ha saputo che la regina vuole far uccidere il figlio del principe lungo la strada, e la riluttanza di Balon a viaggiare per mare glielo conferma.',
     },
   },
   dorObara310: {
