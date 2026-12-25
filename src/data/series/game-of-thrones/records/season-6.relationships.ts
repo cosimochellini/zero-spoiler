@@ -193,6 +193,29 @@ const kingsLanding = {
   },
 } satisfies Record<string, Relationship>
 
+const braavos = {
+  // Lady Crane, the show: "Blood of My Blood" (56) and "No One" (58), where
+  // she is killed; she has no card at her gate, "The Door" (55), where Arya
+  // only watches her (Game of Thrones Wiki, Lady Crane and the episode
+  // pages).
+  lcArya56: {
+    character: 'arya-stark',
+    type: { en: 'Girl who saved her', it: 'Ragazza che l’ha salvata' },
+    summary: {
+      en: 'A girl Lady Crane saw in the audience, who came backstage and talked with her about the play. As Lady Crane was about to drink her rum, the girl knocked it from Lady Crane’s hand and warned her about another actress.',
+      it: 'Una ragazza che Lady Crane ha visto tra il pubblico, venuta dietro le quinte a parlare con lei dello spettacolo. Mentre Lady Crane stava per bere il rum, la ragazza le ha fatto cadere il bicchiere di mano e l’ha messa in guardia da un’altra attrice.',
+    },
+  },
+  lcArya58: {
+    character: 'arya-stark',
+    type: { en: 'Girl she sheltered', it: 'Ragazza che lei ha accolto' },
+    summary: {
+      en: 'The girl who saved her, found wounded after a show. Lady Crane tended the girl’s wounds, gave the girl milk of the poppy and asked her to join the company bound for Pentos.',
+      it: 'La ragazza che l’ha salvata, trovata ferita dopo uno spettacolo. Lady Crane ha medicato le ferite della ragazza, le ha dato del latte di papavero e le ha chiesto di unirsi alla compagnia diretta a Pentos.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 /**
  * The Wall (#1964): the six book-only records the Wall's filing opened in
  * Jon's Dance chapters (#1947). Each entry is ordered by the season-6
@@ -570,6 +593,12 @@ export const season6Relationships = {
         kingsLanding.rsQyburn337,
       ],
     },
+  ],
+  // Braavos (#1967). Show only: "Blood of My Blood" (56) and "No One"
+  // (58), where she is killed; she keeps the cards she dies with.
+  'lady-crane': [
+    { episode: 56, chapter: 344, source: 'episode', value: [braavos.lcArya56] },
+    { episode: 58, chapter: 344, source: 'episode', value: [braavos.lcArya58] },
   ],
   // The Wall (#1964), books only: Jon VIII (311), his gate, Jon IX (316)
   // and Jon XIII (341).

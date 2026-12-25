@@ -1902,7 +1902,7 @@ export const dressrosa: OnePieceSaga = {
           episode: 745,
           chapter: 800,
           value: {
-            it: 'Capitano dei Nuovi Pirati Guerrieri Giganti',
+            it: 'Capitano dei Nuovi Pirati Giganti Guerrieri',
             en: 'Captain of the New Giant Warrior Pirates',
           },
         },
@@ -1929,7 +1929,7 @@ export const dressrosa: OnePieceSaga = {
           episode: 745,
           chapter: 800,
           value: {
-            it: 'Nuovi Pirati Guerrieri Giganti, capitano; Grande Flotta di Cappello di Paglia',
+            it: 'Nuovi Pirati Giganti Guerrieri, capitano; Grande Flotta di Cappello di Paglia',
             en: 'New Giant Warrior Pirates, captain; Straw Hat Grand Fleet',
           },
         },
@@ -1937,7 +1937,7 @@ export const dressrosa: OnePieceSaga = {
         {
           episode: 1160,
           value: {
-            it: 'Nuovi Pirati Guerrieri Giganti, capitano; Grande Flotta di Cappello di Paglia; figlio del re di Erbaf',
+            it: 'Nuovi Pirati Giganti Guerrieri, capitano; Grande Flotta di Cappello di Paglia; figlio del re di Erbaf',
             en: 'New Giant Warrior Pirates, captain; Straw Hat Grand Fleet; son of the King of Elbaph',
           },
         },
