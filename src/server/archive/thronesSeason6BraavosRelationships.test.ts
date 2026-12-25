@@ -254,8 +254,8 @@ const PINS: RelationshipPin[] = [
     at: 52,
     order: 317,
     words: {
-      en: 'now begging blind in the streets',
-      it: 'ora, cieca, chiede l’elemosina',
+      en: 'found begging blind in the streets',
+      it: 'trovata cieca a chiedere l’elemosina',
     },
   },
   {

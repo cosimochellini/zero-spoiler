@@ -30833,8 +30833,8 @@ const braavos6 = {
     character: 'arya-stark',
     type: { en: 'Pupil', it: 'Allieva' },
     summary: {
-      en: 'The girl he took in, now begging blind in the streets. He offers her a roof, food and her sight if she says her name. Each time Arya says she has no name, so Jaqen takes her back into the temple.',
-      it: 'La ragazza che lui ha accolto, che ora, cieca, chiede l’elemosina per le strade. Jaqen le offre un tetto, cibo e la vista se dirà come si chiama. Ogni volta Arya risponde di non avere nome, così Jaqen la riporta al tempio.',
+      en: 'The girl he took in, found begging blind in the streets. He offers her a roof, food and her sight if she says her name. Each time Arya says she has no name, so Jaqen takes her back into the temple.',
+      it: 'La ragazza che lui ha accolto, trovata cieca a chiedere l’elemosina per le strade. Jaqen le offre un tetto, cibo e la vista se dirà come si chiama. Ogni volta Arya risponde di non avere nome, così Jaqen la riporta al tempio.',
     },
   },
   jaqGendry51: {

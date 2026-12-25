@@ -189,8 +189,8 @@ Ugly Little Girl (336).
   and Biter "Late companion" (dead at 263 and 268).
 - **Arya's sight and trade (#2057).** From 53 no show card has her blind; from
   317 no book card has her selling clams or lodging with Brusco's daughters. Her
-  book cards at 336 have her go back to Brusco as Cat of the Canals to watch her
-  target, then to the temple.
+  and Brusco's cards at 336 have her go back as Cat of the Canals to watch her
+  target; Brusco's also has her return to the temple.
 - **The show's waif** is not a record: no line of dialogue says the name. The
   show cards call her a girl of the temple, as stage 5 did, and her death at 58
   is told on Jaqen's and Arya's cards without a card of her own.
