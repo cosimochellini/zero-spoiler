@@ -20,7 +20,7 @@ import {
   recordOf,
   waypointOf,
 } from './project.server'
-import { atDemoEnd, coveredOf, type Reader } from './reader.server'
+import { atDemoEnd, coveredOf, drawnAsList, type Reader } from './reader.server'
 import { cardlessPage, type RecordPageOptions } from './recordPage.server'
 
 /**
@@ -101,12 +101,9 @@ export function factionRecord(
  * (`arcBands`): at the demo's end once the demo has reached the faction, else
  * at the faction's own first appearance.
  *
- * Two things ask that the bands stand where a list does (`asList`), at the
- * bookmark or with none at the demo's end. The ranks page is linked when it
- * lists the faction (`powerPage`): from a faction past the demo, its section
- * would not be there. And the drawings past the first few are left for
- * `loadDrawings`, which answers as a list: past the demo it would send none,
- * or another than the page's (#2385), so those bands carry every one.
+ * Only bands that stand where a list does (`drawnAsList`) leave drawings
+ * behind, and link the ranks page when it lists the faction (`powerPage`):
+ * from a faction past the demo, its section would not be there.
  */
 export function factionBands(id: string, r: Reader): FactionBands | undefined {
   const faction = factionOf(id, r)
@@ -115,7 +112,7 @@ export function factionBands(id: string, r: Reader): FactionBands | undefined {
   }
   const { covered, current, former } = factionMembers(faction, r)
   const demo = atDemoEnd(faction, r)
-  const asList = demo || r.bookmark !== null
+  const asList = drawnAsList(faction, r)
   const ranks = asList && powerPage(r).bodies.some((body) => body.id === id)
 
   const drawn = (list: CharacterView[], first: number): CharacterView[] =>
