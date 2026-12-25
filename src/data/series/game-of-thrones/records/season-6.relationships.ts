@@ -242,13 +242,13 @@ const road = {
     character: 'tyrion-lannister',
     type: { en: 'Passenger he distrusts', it: 'Passeggero di cui diffida' },
     summary: {
-      en: 'The dwarf on Griff’s boat. In the fog Tyrion lets slip what he has guessed of the boy and says that he is a Lannister. Then stone men attack the boat, and one drags Tyrion into the river.',
+      en: 'The dwarf on Griff’s boat. In the fog Tyrion lets slip what he has guessed of the boy and says that he himself is a Lannister. Then stone men attack the boat, and one drags Tyrion into the river.',
       it: 'Il nano sulla barca di Griff. Nella nebbia Tyrion lascia capire ciò che ha intuito sul ragazzo e dice di essere un Lannister. Poi degli uomini di pietra assaltano la barca, e uno di loro trascina Tyrion nel fiume.',
     },
   },
   grTyrion294: {
     character: 'tyrion-lannister',
-    type: { en: 'Passenger he distrusts', it: 'Passeggero di cui diffida' },
+    type: { en: 'Passenger he lost', it: 'Passeggero perduto' },
     summary: {
       en: 'The dwarf whom Jon Connington pulled out of the river after the stone men’s attack. Jon sent Haldon into Selhorys for news, Haldon took Tyrion along, and there a stranger seized Tyrion.',
       it: 'Il nano che Jon Connington ha ripescato dal fiume dopo l’assalto degli uomini di pietra. Jon ha mandato Haldon a Selhorys a cercare notizie, Haldon ha portato con sé Tyrion, e lì uno sconosciuto ha catturato Tyrion.',
@@ -337,7 +337,7 @@ const road = {
   // Chapters 8, 22, 24 and 61, and Haldon).
   haTyrion280: {
     character: 'tyrion-lannister',
-    type: { en: 'Dwarf he escorts', it: 'Nano che scorta' },
+    type: { en: 'Dwarf he escorts', it: 'Nano sotto scorta' },
     summary: {
       en: 'The dwarf Haldon and Duck took from Illyrio’s litter to Griff’s boat. On the way Haldon and Tyrion tested each other’s learning from books.',
       it: 'Il nano che Haldon e Duck hanno portato dalla lettiga di Illyrio alla barca di Griff. Lungo la strada Haldon e Tyrion hanno messo alla prova a vicenda ciò che avevano imparato dai libri.',
@@ -369,7 +369,7 @@ const road = {
   },
   haTyrion294: {
     character: 'tyrion-lannister',
-    type: { en: 'Dwarf he lost', it: 'Nano che ha perso' },
+    type: { en: 'Dwarf he lost', it: 'Nano perduto' },
     summary: {
       en: 'The dwarf whose toes and fingers Haldon pricked for greyscale after the stone men’s attack. Haldon took Tyrion into Selhorys for news and let him go off to a brothel, where a stranger seized Tyrion.',
       it: 'Il nano a cui Haldon ha punto le dita delle mani e dei piedi per cercare il morbo grigio dopo l’assalto degli uomini di pietra. Haldon ha portato Tyrion a Selhorys per avere notizie e lo ha lasciato andare in un bordello, dove uno sconosciuto ha catturato Tyrion.',
@@ -447,7 +447,7 @@ const road = {
   },
   duTyrion280: {
     character: 'tyrion-lannister',
-    type: { en: 'Dwarf he escorted', it: 'Nano che ha scortato' },
+    type: { en: 'Dwarf he escorted', it: 'Nano da lui scortato' },
     summary: {
       en: 'The dwarf whom Duck and Haldon took from Illyrio’s litter to Griff’s boat, teasing him on the way with tales of river pirates.',
       it: 'Il nano che Duck e Haldon hanno portato dalla lettiga di Illyrio alla barca di Griff, prendendolo in giro lungo la strada con storie di pirati di fiume.',
@@ -482,7 +482,7 @@ const road = {
   },
   duYoungGriff333: {
     character: 'young-griff',
-    type: { en: 'Prince he guards', it: 'Principe che protegge' },
+    type: { en: 'Prince he guards', it: 'Principe da proteggere' },
     summary: {
       en: 'The young man presented as Prince Aegon, who has named Duck the first knight of his Kingsguard and reaches Griffin’s Roost with him. The prince wants knights who will die for him, not men of renown.',
       it: 'Il giovane presentato come il principe Aegon, che ha fatto Duck primo cavaliere della sua Guardia reale e arriva con lui al Posatoio del Grifone. Il principe vuole cavalieri pronti a morire per lui, non uomini famosi.',
@@ -501,7 +501,7 @@ const road = {
   // says who she was before.
   leTyrion294: {
     character: 'tyrion-lannister',
-    type: { en: 'Dwarf she revived', it: 'Nano che ha rianimato' },
+    type: { en: 'Dwarf she revived', it: 'Nano da lei rianimato' },
     summary: {
       en: 'The dwarf pulled from the river after the stone men’s attack. Lemore forced the water from his lungs and helped Haldon wash him with vinegar against greyscale.',
       it: 'Il nano ripescato dal fiume dopo l’assalto degli uomini di pietra. Lemore gli ha fatto uscire l’acqua dai polmoni e ha aiutato Haldon a lavarlo con l’aceto contro il morbo grigio.',
@@ -611,8 +611,8 @@ const road = {
   wiJorah299: {
     character: 'jorah-mormont',
     type: {
-      en: 'Knight seeking passage',
-      it: 'Cavaliere in cerca di un passaggio',
+      en: 'Knight who asked for passage',
+      it: 'Cavaliere che le ha chiesto un passaggio',
     },
     summary: {
       en: 'An exiled knight who brought her a pair of cheap gloves and asked for passage to Meereen, to serve Daenerys. The widow did not trust his reasons.',
@@ -621,7 +621,7 @@ const road = {
   },
   wiTyrion299: {
     character: 'tyrion-lannister',
-    type: { en: 'Jorah’s captive', it: 'Prigioniero di Jorah' },
+    type: { en: 'Dwarf Jorah brought', it: 'Nano portato da Jorah' },
     summary: {
       en: 'The chained dwarf Jorah brought with him. After Tyrion spoke honestly the widow began to relent, and since Volantis was no place for dwarfs she sent the two men to a cog bound for Qarth.',
       it: 'Il nano in catene che Jorah ha portato con sé. Dopo che Tyrion ha parlato con sincerità la vedova ha cominciato a cedere, e poiché Volantis non era un posto per i nani ha mandato i due uomini su una cocca diretta a Qarth.',
@@ -657,7 +657,7 @@ const road = {
   },
   moDaenerys305: {
     character: 'daenerys-targaryen',
-    type: { en: 'Queen he is sent to', it: 'Regina da cui è mandato' },
+    type: { en: 'Queen he is sent to', it: 'Regina a cui è mandato' },
     summary: {
       en: 'The dragon queen whom the red temple of Volantis has sent Moqorro to help.',
       it: 'La regina dei draghi che il tempio rosso di Volantis ha mandato Moqorro ad aiutare.',
@@ -684,7 +684,7 @@ const road = {
     type: { en: 'Lord Captain', it: 'Lord Capitano' },
     summary: {
       en: 'The ironborn captain of the Iron Fleet, sailing for Meereen, to whom one of the fleet’s ships brought Moqorro from the sea. Moqorro healed Victarion’s festering hand with fire, and Victarion had the fleet’s maester killed.',
-      it: 'Il capitano della Flotta di Ferro, diretto a Meereen, da cui una delle navi della flotta ha portato Moqorro dopo averlo ripescato in mare. Moqorro ha guarito col fuoco la mano infetta di Victarion, e Victarion ha fatto uccidere il maestro della flotta.',
+      it: 'Il capitano della Flotta di Ferro, diretto a Meereen, al quale una delle navi della flotta ha portato Moqorro dopo averlo ripescato in mare. Moqorro ha guarito col fuoco la mano infetta di Victarion, e Victarion ha fatto uccidere il maestro della flotta.',
     },
   },
   moVictarion335: {
@@ -742,7 +742,7 @@ const road = {
   // (A Wiki of Ice and Fire, Chapters 57 and 66, and Ben Plumm).
   bpTyrion329: {
     character: 'tyrion-lannister',
-    type: { en: 'Runaway he took in', it: 'Fuggiasco che ha accolto' },
+    type: { en: 'Runaway he took in', it: 'Fuggiasco da lui accolto' },
     summary: {
       en: 'The dwarf Plumm tried to buy at the slave market. Fleeing his master, Tyrion comes to the company’s tents, speaks of Plumm’s Targaryen blood, and talks Plumm out of taking Tyrion’s head to Cersei for a lordship.',
       it: 'Il nano che Plumm ha cercato di comprare al mercato degli schiavi. In fuga dal suo padrone, Tyrion arriva alle tende della compagnia, parla a Plumm del sangue Targaryen di Plumm, e lo convince a non portare la testa di Tyrion a Cersei in cambio di un titolo di lord.',
@@ -750,7 +750,7 @@ const road = {
   },
   bpJorah329: {
     character: 'jorah-mormont',
-    type: { en: 'Runaway he took in', it: 'Fuggiasco che ha accolto' },
+    type: { en: 'Runaway he took in', it: 'Fuggiasco da lui accolto' },
     summary: {
       en: 'The exiled knight Plumm knows from Daenerys’s service, who comes to the tents with Tyrion.',
       it: 'Il cavaliere in esilio che Plumm conosce dai tempi al servizio di Daenerys, arrivato alle tende con Tyrion.',
@@ -758,7 +758,7 @@ const road = {
   },
   bpDaenerys329: {
     character: 'daenerys-targaryen',
-    type: { en: 'Queen he left', it: 'Regina che ha lasciato' },
+    type: { en: 'Queen he left', it: 'Regina da lui lasciata' },
     summary: {
       en: 'The queen Plumm served in Meereen, before he took the Second Sons over to Yunkai.',
       it: 'La regina che Plumm ha servito a Meereen, prima di passare a Yunkai con i Secondi Figli.',
@@ -768,7 +768,7 @@ const road = {
     character: 'tyrion-lannister',
     type: { en: 'Recruit', it: 'Recluta' },
     summary: {
-      en: 'The dwarf who has joined the Second Sons. Tyrion signed the company’s register in blood and wrote Plumm a promise of a hundred thousand dragons, land, a castle and a lordship.',
+      en: 'The dwarf who has joined the Second Sons. Tyrion signed the company’s register in blood and wrote Plumm a promise of a hundred thousand gold dragons, land, a castle and a lordship.',
       it: 'Il nano che si è unito ai Secondi Figli. Tyrion ha firmato il registro della compagnia col sangue e ha promesso per iscritto a Plumm centomila dragoni d’oro, delle terre, un castello e un titolo di lord.',
     },
   },
@@ -792,7 +792,7 @@ const road = {
   },
   hsYoungGriff333: {
     character: 'young-griff',
-    type: { en: 'Prince he serves', it: 'Principe che serve' },
+    type: { en: 'Prince he serves', it: 'Principe al cui servizio è' },
     summary: {
       en: 'The young man presented to the Golden Company as Prince Aegon. His plan to sail for Westeros at once won over every officer but Harry, who had no choice but to go along.',
       it: 'Il giovane presentato alla Compagnia Dorata come il principe Aegon. Il suo piano di salpare subito per Westeros ha convinto tutti gli ufficiali tranne Harry, che ha dovuto adeguarsi.',

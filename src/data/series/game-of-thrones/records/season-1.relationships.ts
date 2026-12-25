@@ -26631,10 +26631,7 @@ const road6 = {
   },
   tyDaenerys277: {
     character: 'daenerys-targaryen',
-    type: {
-      en: 'Queen he sets out to join',
-      it: 'Regina che va a raggiungere',
-    },
+    type: { en: 'Queen he sets out to join', it: 'Regina da raggiungere' },
     summary: {
       en: 'Viserys’s sister, who hatched dragons and took Meereen. Illyrio sends Tyrion east to join her, and tells him how meek and fearful she was in Illyrio’s house before her wedding.',
       it: 'La sorella di Viserys, che ha fatto nascere dei draghi e ha preso Meereen. Illyrio manda Tyrion a est a raggiungerla, e gli racconta quanto lei fosse docile e timorosa in casa di Illyrio prima delle nozze.',
@@ -26670,7 +26667,7 @@ const road6 = {
     type: { en: 'Knight', it: 'Cavaliere' },
     summary: {
       en: 'A brawny knight of Griff’s party, who rode with Haldon to fetch Tyrion and told him how Griff had knighted Duck.',
-      it: 'Un cavaliere corpulento del gruppo di Griff, che è andato con Haldon a prendere Tyrion e gli ha raccontato come Griff abbia nominato cavaliere Duck.',
+      it: 'Un cavaliere corpulento del gruppo di Griff, che è andato con Haldon a prendere Tyrion e gli ha raccontato come Griff lo aveva nominato cavaliere.',
     },
   },
   tyIllyrio280: {
@@ -26685,7 +26682,7 @@ const road6 = {
     character: 'daenerys-targaryen',
     type: {
       en: 'Queen he swore to serve',
-      it: 'Regina che ha giurato di servire',
+      it: 'Regina a cui ha giurato fedeltà',
     },
     summary: {
       en: 'Viserys’s sister, who hatched dragons and took Meereen. On Griff’s boat Tyrion promised to serve her faithfully, though he asked what would happen if the talk of dragons proved to be a sailor’s tale.',
@@ -26697,7 +26694,7 @@ const road6 = {
     character: 'griff',
     type: { en: 'Exiled lord', it: 'Lord in esilio' },
     summary: {
-      en: 'The man leading the boat down the Rhoyne. Tyrion has worked out that Griff is Jon Connington, once Hand to the Mad King, and takes the boy Griff calls his son for Prince Aegon, Rhaegar’s son. In the fog Tyrion lets slip what he knows of the boy and says that he is a Lannister, before stone men attack the boat and one drags Tyrion into the river.',
+      en: 'The man leading the boat down the Rhoyne. Tyrion has worked out that Griff is Jon Connington, once Hand to the Mad King, and takes the boy Griff calls his son for Prince Aegon, Rhaegar’s son. In the fog Tyrion lets slip what he knows of the boy and says that he himself is a Lannister, before stone men attack the boat and one drags Tyrion into the river.',
       it: 'L’uomo che guida la barca lungo il Rhoyne. Tyrion ha capito che Griff è Jon Connington, un tempo Primo Cavaliere del Re Folle, e che il ragazzo che Griff chiama figlio sarebbe il principe Aegon, figlio di Rhaegar. Nella nebbia Tyrion lascia capire ciò che sa del ragazzo e dice di essere un Lannister, poco prima che degli uomini di pietra assaltino la barca e uno di loro trascini Tyrion nel fiume.',
     },
   },
@@ -26706,8 +26703,8 @@ const road6 = {
     character: 'griff',
     type: { en: 'Exiled lord', it: 'Lord in esilio' },
     summary: {
-      en: 'Jon Connington, who goes by Griff and pulled Tyrion out of the river when the stone men attacked. While the boat waits at Selhorys, Griff sends Haldon into the town for news.',
-      it: 'Jon Connington, che si fa chiamare Griff e ha ripescato Tyrion dal fiume durante l’assalto degli uomini di pietra. Mentre la barca è ferma a Selhorys, Griff manda Haldon in città a cercare notizie.',
+      en: 'Jon Connington, who went by Griff on the boat and pulled Tyrion out of the river when the stone men attacked. While the boat waited at Selhorys, Griff sent Haldon into the town for news.',
+      it: 'Jon Connington, che sulla barca si faceva chiamare Griff e ha ripescato Tyrion dal fiume durante l’assalto degli uomini di pietra. Mentre la barca era ferma a Selhorys, Griff ha mandato Haldon in città a cercare notizie.',
     },
   },
   tyHaldon294: {
@@ -26731,8 +26728,8 @@ const road6 = {
     character: 'jorah-mormont',
     type: { en: 'Captor', it: 'Carceriere' },
     summary: {
-      en: 'The man who seized Tyrion in Selhorys, whom Tyrion names in Volantis as Ser Jorah Mormont, once Varys’s informer. Jorah chains Tyrion like a slave and means to take him to Daenerys.',
-      it: 'L’uomo che ha catturato Tyrion a Selhorys, e che a Volantis Tyrion riconosce come ser Jorah Mormont, un tempo informatore di Varys. Jorah incatena Tyrion come uno schiavo e intende portarlo da Daenerys.',
+      en: 'The man who seized Tyrion in Selhorys, whom Tyrion names in Volantis as Ser Jorah Mormont, once Varys’s informer. There Jorah put Tyrion in chains, to pass him off as a slave, and means to take him to Daenerys.',
+      it: 'L’uomo che ha catturato Tyrion a Selhorys, e che a Volantis Tyrion riconosce come ser Jorah Mormont, un tempo informatore di Varys. Lì Jorah ha messo in catene Tyrion, per farlo passare per uno schiavo, e intende portarlo da Daenerys.',
     },
   },
   tyWidow299: {
@@ -26759,8 +26756,8 @@ const road6 = {
     character: 'moqorro',
     type: { en: 'Red priest', it: 'Sacerdote rosso' },
     summary: {
-      en: 'A red priest sent by the temple of Volantis to Daenerys, who leads the evening prayers on the cog. Moqorro tells Tyrion he has seen dragons in the flames, with Tyrion in their midst.',
-      it: 'Un sacerdote rosso mandato dal tempio di Volantis da Daenerys, che guida le preghiere della sera sulla cocca. Moqorro dice a Tyrion di aver visto nelle fiamme dei draghi, con Tyrion in mezzo a loro.',
+      en: 'A red priest whom the temple of Volantis has sent to Daenerys. On the cog he leads the evening prayers. Moqorro tells Tyrion he has seen dragons in the flames, with Tyrion in their midst.',
+      it: 'Un sacerdote rosso che il tempio di Volantis ha mandato a Daenerys. Sulla cocca guida le preghiere della sera. Moqorro dice a Tyrion di aver visto nelle fiamme dei draghi, con Tyrion in mezzo a loro.',
     },
   },
   // Tyrion IX (312): the storm.
@@ -26769,7 +26766,7 @@ const road6 = {
     type: { en: 'Fellow passenger', it: 'Compagno di viaggio' },
     summary: {
       en: 'The red priest sent to Daenerys, who saw dragons in the flames with Tyrion in their midst. Moqorro foresaw the storm that would keep the cog from Qarth, and when it struck he was swept overboard.',
-      it: 'Il sacerdote rosso mandato da Daenerys, che ha visto nelle fiamme dei draghi con Tyrion in mezzo a loro. Moqorro aveva previsto la tempesta che avrebbe impedito alla cocca di arrivare a Qarth, e quando è arrivata il sacerdote è finito in mare.',
+      it: 'Il sacerdote rosso mandato a Daenerys, che ha visto nelle fiamme dei draghi con Tyrion in mezzo a loro. Moqorro aveva previsto la tempesta che avrebbe impedito alla cocca di arrivare a Qarth, e quando è arrivata il sacerdote è finito in mare.',
     },
   },
   tyJorah312: {
@@ -26829,7 +26826,7 @@ const road6 = {
     character: 'daenerys-targaryen',
     type: {
       en: 'Queen he swore to serve',
-      it: 'Regina che ha giurato di servire',
+      it: 'Regina a cui ha giurato fedeltà',
     },
     summary: {
       en: 'Viserys’s sister, whom Tyrion promised Griff to serve. At the well the slaves argue whether she flew off on her dragon or died; Tyrion holds that she lives, since no body was found.',
@@ -26841,7 +26838,7 @@ const road6 = {
     character: 'ben-plumm',
     type: { en: 'Commander', it: 'Comandante' },
     summary: {
-      en: 'Brown Ben, commander of the Second Sons, who took Tyrion into the company. Tyrion signed its register in blood and wrote Plumm a promise of a hundred thousand dragons, land, a castle and a lordship.',
+      en: 'Brown Ben, commander of the Second Sons, who took Tyrion into the company. Tyrion signed its register in blood and wrote Plumm a promise of a hundred thousand gold dragons, land, a castle and a lordship.',
       it: 'Ben il Marrone, comandante dei Secondi Figli, che ha preso Tyrion nella compagnia. Tyrion ne ha firmato il registro col sangue e ha promesso per iscritto a Plumm centomila dragoni d’oro, delle terre, un castello e un titolo di lord.',
     },
   },
@@ -26865,7 +26862,7 @@ const road6 = {
     character: 'daenerys-targaryen',
     type: {
       en: 'Queen he swore to serve',
-      it: 'Regina che ha giurato di servire',
+      it: 'Regina a cui ha giurato fedeltà',
     },
     summary: {
       en: 'Viserys’s sister, whom Tyrion promised Griff to serve. With the Second Sons in Yunkai’s pay against her, Tyrion means to see that the company changes sides again.',
@@ -26878,8 +26875,8 @@ const road6 = {
     character: 'tyrion-lannister',
     type: { en: 'Captive', it: 'Prigioniero' },
     summary: {
-      en: 'The dwarf Jorah seized in a Selhorys brothel and means to take to Daenerys. In Volantis Tyrion names Jorah and says that both of them serve Varys, but Jorah chains Tyrion like a slave.',
-      it: 'Il nano che Jorah ha catturato in un bordello di Selhorys e intende portare da Daenerys. A Volantis Tyrion chiama Jorah per nome e dice che entrambi servono Varys, ma Jorah incatena Tyrion come uno schiavo.',
+      en: 'The dwarf Jorah seized in a Selhorys brothel and means to take to Daenerys. In Volantis Tyrion names Jorah and says that both of them serve Varys, but Jorah put Tyrion in chains, to pass him off as a slave.',
+      it: 'Il nano che Jorah ha catturato in un bordello di Selhorys e intende portare da Daenerys. A Volantis Tyrion chiama Jorah per nome e dice che entrambi servono Varys, ma Jorah ha messo in catene Tyrion, per farlo passare per uno schiavo.',
     },
   },
   joWidow299: {
@@ -26915,7 +26912,7 @@ const road6 = {
     type: { en: 'Fellow passenger', it: 'Compagno di viaggio' },
     summary: {
       en: 'A red priest sent by the temple of Volantis to Daenerys, who sailed on the same cog until the storm swept him overboard.',
-      it: 'Un sacerdote rosso mandato dal tempio di Volantis da Daenerys, che ha viaggiato sulla stessa cocca finché la tempesta non lo ha trascinato in mare.',
+      it: 'Un sacerdote rosso mandato a Daenerys dal tempio di Volantis. Ha viaggiato sulla stessa cocca finché la tempesta non lo ha trascinato in mare.',
     },
   },
   // Tyrion X (319).
@@ -26951,8 +26948,8 @@ const road6 = {
       it: 'Comandante che lo ha accolto',
     },
     summary: {
-      en: 'Brown Ben, commander of the Second Sons, who knows Jorah on sight when Tyrion leads them to the company’s tents, and is talked into taking them in.',
-      it: 'Ben il Marrone, comandante dei Secondi Figli, che riconosce Jorah a prima vista quando Tyrion li porta alle tende della compagnia, e che Tyrion convince ad accoglierli.',
+      en: 'Brown Ben, commander of the Second Sons, who knows Jorah on sight when Tyrion leads Jorah to the company’s tents, and is talked into taking both men in.',
+      it: 'Ben il Marrone, comandante dei Secondi Figli, che riconosce Jorah a prima vista quando Tyrion lo porta alle tende della compagnia, e che Tyrion convince ad accoglierli entrambi.',
     },
   },
   joTyrion329: {
@@ -26999,7 +26996,10 @@ const road6 = {
   },
   ilVarys273: {
     character: 'varys',
-    type: { en: 'Old friend', it: 'Vecchio amico' },
+    type: {
+      en: 'Man who arranged Tyrion’s passage',
+      it: 'Uomo che ha organizzato il viaggio di Tyrion',
+    },
     summary: {
       en: 'The eunuch who got Tyrion out of King’s Landing and sent him to Illyrio’s house in Pentos.',
       it: 'L’eunuco che ha portato Tyrion fuori da Approdo del Re e lo ha mandato a casa di Illyrio, a Pentos.',
@@ -27034,12 +27034,12 @@ const road6 = {
     type: { en: 'Former guest', it: 'Ex ospite' },
     summary: {
       en: 'The dwarf Illyrio hid in his house and carried toward the Rhoyne, then handed to Haldon and Duck under the name Yollo, to go on with Griff to Daenerys.',
-      it: 'Il nano che Illyrio ha nascosto in casa propria e portato verso il Rhoyne, per poi affidarlo a Haldon e Duck con il nome di Yollo, perché proseguisse con Griff fino da Daenerys.',
+      it: 'Il nano che Illyrio ha nascosto in casa propria e portato verso il Rhoyne, per poi affidarlo a Haldon e Duck con il nome di Yollo, perché proseguisse con Griff per raggiungere Daenerys.',
     },
   },
   ilHaldon280: {
     character: 'haldon',
-    type: { en: 'Tyrion’s escort', it: 'Scorta di Tyrion' },
+    type: { en: 'Once Tyrion’s escort', it: 'Un tempo scorta di Tyrion' },
     summary: {
       en: 'The halfmaester of Griff’s party, who met Illyrio’s litter with Duck, took on Illyrio’s supplies and led Tyrion away to the river.',
       it: 'Il mezzo maestro del gruppo di Griff, che con Duck è andato incontro alla lettiga di Illyrio, ha caricato le provviste del magistro e ha portato Tyrion verso il fiume.',
@@ -27047,7 +27047,7 @@ const road6 = {
   },
   ilDuck280: {
     character: 'duck',
-    type: { en: 'Tyrion’s escort', it: 'Scorta di Tyrion' },
+    type: { en: 'Once Tyrion’s escort', it: 'Un tempo scorta di Tyrion' },
     summary: {
       en: 'A brawny knight who came with Haldon to collect Tyrion and Illyrio’s supplies for Griff.',
       it: 'Un cavaliere corpulento venuto con Haldon a prendere Tyrion e le provviste di Illyrio per Griff.',

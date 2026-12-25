@@ -121,8 +121,8 @@ const PINS: RelationshipPin[] = [
     at: 294,
     order: 54,
     words: {
-      en: 'sends Haldon into the town for news',
-      it: 'manda Haldon in città a cercare notizie',
+      en: 'sent Haldon into the town for news',
+      it: 'ha mandato Haldon in città a cercare notizie',
     },
   },
   {
@@ -165,8 +165,8 @@ const PINS: RelationshipPin[] = [
     at: 305,
     order: 55,
     words: {
-      en: 'leads the evening prayers on the cog',
-      it: 'guida le preghiere della sera sulla cocca',
+      en: 'On the cog he leads the evening prayers',
+      it: 'Sulla cocca guida le preghiere della sera',
     },
   },
   {
@@ -896,7 +896,10 @@ const PINS: RelationshipPin[] = [
     unit: 'chapter',
     at: 338,
     order: 60,
-    words: { en: 'a hundred thousand dragons', it: 'centomila dragoni d’oro' },
+    words: {
+      en: 'a hundred thousand gold dragons',
+      it: 'centomila dragoni d’oro',
+    },
   },
   {
     owner: 'ben-plumm',
@@ -1021,10 +1024,7 @@ const HELD: HeldRow[] = [
     person: 'daenerys-targaryen',
     unit: 'chapter',
     at: 277,
-    type: {
-      en: 'Queen he sets out to join',
-      it: 'Regina che va a raggiungere',
-    },
+    type: { en: 'Queen he sets out to join', it: 'Regina da raggiungere' },
     words: { en: 'meek and fearful', it: 'docile e timorosa' },
   },
   {
@@ -1065,7 +1065,7 @@ const HELD: HeldRow[] = [
     type: { en: 'Knight', it: 'Cavaliere' },
     words: {
       en: 'how Griff had knighted Duck',
-      it: 'come Griff abbia nominato cavaliere Duck',
+      it: 'come Griff lo aveva nominato cavaliere',
     },
   },
   {
@@ -1083,7 +1083,7 @@ const HELD: HeldRow[] = [
     at: 280,
     type: {
       en: 'Queen he swore to serve',
-      it: 'Regina che ha giurato di servire',
+      it: 'Regina a cui ha giurato fedeltà',
     },
     words: { en: 'a sailor’s tale', it: 'una storia da marinai' },
   },
@@ -1250,7 +1250,7 @@ const HELD: HeldRow[] = [
     at: 329,
     type: {
       en: 'Queen he swore to serve',
-      it: 'Regina che ha giurato di servire',
+      it: 'Regina a cui ha giurato fedeltà',
     },
     words: {
       en: 'since no body was found',
@@ -1302,7 +1302,7 @@ const HELD: HeldRow[] = [
     at: 338,
     type: {
       en: 'Queen he swore to serve',
-      it: 'Regina che ha giurato di servire',
+      it: 'Regina a cui ha giurato fedeltà',
     },
     words: { en: 'changes sides again', it: 'cambi di nuovo bandiera' },
   },
@@ -1368,8 +1368,8 @@ const HELD: HeldRow[] = [
     at: 299,
     type: { en: 'Captive', it: 'Prigioniero' },
     words: {
-      en: 'chains Tyrion like a slave',
-      it: 'incatena Tyrion come uno schiavo',
+      en: 'put Tyrion in chains, to pass him off as a slave',
+      it: 'ha messo in catene Tyrion, per farlo passare per uno schiavo',
     },
   },
   {
@@ -1410,7 +1410,7 @@ const HELD: HeldRow[] = [
     type: { en: 'Fellow passenger', it: 'Compagno di viaggio' },
     words: {
       en: 'sailed on the same cog',
-      it: 'ha viaggiato sulla stessa cocca',
+      it: 'Ha viaggiato sulla stessa cocca',
     },
   },
   {
@@ -1511,7 +1511,10 @@ const HELD: HeldRow[] = [
     person: 'varys',
     unit: 'chapter',
     at: 273,
-    type: { en: 'Old friend', it: 'Vecchio amico' },
+    type: {
+      en: 'Man who arranged Tyrion’s passage',
+      it: 'Uomo che ha organizzato il viaggio di Tyrion',
+    },
     words: {
       en: 'sent him to Illyrio’s house',
       it: 'lo ha mandato a casa di Illyrio',
@@ -1585,7 +1588,7 @@ const HELD: HeldRow[] = [
     type: { en: 'Former guest', it: 'Ex ospite' },
     words: {
       en: 'to go on with Griff to Daenerys',
-      it: 'perché proseguisse con Griff fino da Daenerys',
+      it: 'perché proseguisse con Griff per raggiungere Daenerys',
     },
   },
   {
@@ -1593,7 +1596,7 @@ const HELD: HeldRow[] = [
     person: 'haldon',
     unit: 'chapter',
     at: 280,
-    type: { en: 'Tyrion’s escort', it: 'Scorta di Tyrion' },
+    type: { en: 'Once Tyrion’s escort', it: 'Un tempo scorta di Tyrion' },
     words: {
       en: 'took on Illyrio’s supplies',
       it: 'ha caricato le provviste del magistro',
@@ -1604,7 +1607,7 @@ const HELD: HeldRow[] = [
     person: 'duck',
     unit: 'chapter',
     at: 280,
-    type: { en: 'Tyrion’s escort', it: 'Scorta di Tyrion' },
+    type: { en: 'Once Tyrion’s escort', it: 'Un tempo scorta di Tyrion' },
     words: {
       en: 'to collect Tyrion and Illyrio’s supplies',
       it: 'a prendere Tyrion e le provviste di Illyrio',
@@ -1666,7 +1669,7 @@ const HELD: HeldRow[] = [
     at: 290,
     type: { en: 'Passenger he distrusts', it: 'Passeggero di cui diffida' },
     words: {
-      en: 'says that he is a Lannister',
+      en: 'says that he himself is a Lannister',
       it: 'dice di essere un Lannister',
     },
   },
@@ -1675,7 +1678,7 @@ const HELD: HeldRow[] = [
     person: 'tyrion-lannister',
     unit: 'chapter',
     at: 294,
-    type: { en: 'Passenger he distrusts', it: 'Passeggero di cui diffida' },
+    type: { en: 'Passenger he lost', it: 'Passeggero perduto' },
     words: { en: 'pulled out of the river', it: 'ha ripescato dal fiume' },
   },
   {
@@ -1779,7 +1782,7 @@ const HELD: HeldRow[] = [
     person: 'tyrion-lannister',
     unit: 'chapter',
     at: 280,
-    type: { en: 'Dwarf he escorts', it: 'Nano che scorta' },
+    type: { en: 'Dwarf he escorts', it: 'Nano sotto scorta' },
     words: {
       en: 'from Illyrio’s litter to Griff’s boat',
       it: 'dalla lettiga di Illyrio alla barca di Griff',
@@ -1820,7 +1823,7 @@ const HELD: HeldRow[] = [
     person: 'tyrion-lannister',
     unit: 'chapter',
     at: 294,
-    type: { en: 'Dwarf he lost', it: 'Nano che ha perso' },
+    type: { en: 'Dwarf he lost', it: 'Nano perduto' },
     words: {
       en: 'let him go off to a brothel',
       it: 'lo ha lasciato andare in un bordello',
@@ -1913,7 +1916,7 @@ const HELD: HeldRow[] = [
     person: 'tyrion-lannister',
     unit: 'chapter',
     at: 280,
-    type: { en: 'Dwarf he escorted', it: 'Nano che ha scortato' },
+    type: { en: 'Dwarf he escorted', it: 'Nano da lui scortato' },
     words: { en: 'tales of river pirates', it: 'storie di pirati di fiume' },
   },
   {
@@ -1951,7 +1954,7 @@ const HELD: HeldRow[] = [
     person: 'young-griff',
     unit: 'chapter',
     at: 333,
-    type: { en: 'Prince he guards', it: 'Principe che protegge' },
+    type: { en: 'Prince he guards', it: 'Principe da proteggere' },
     words: { en: 'not men of renown', it: 'non uomini famosi' },
   },
   {
@@ -1967,7 +1970,7 @@ const HELD: HeldRow[] = [
     person: 'tyrion-lannister',
     unit: 'chapter',
     at: 294,
-    type: { en: 'Dwarf she revived', it: 'Nano che ha rianimato' },
+    type: { en: 'Dwarf she revived', it: 'Nano da lei rianimato' },
     words: { en: 'against greyscale', it: 'contro il morbo grigio' },
   },
   {
@@ -2096,8 +2099,8 @@ const HELD: HeldRow[] = [
     unit: 'chapter',
     at: 299,
     type: {
-      en: 'Knight seeking passage',
-      it: 'Cavaliere in cerca di un passaggio',
+      en: 'Knight who asked for passage',
+      it: 'Cavaliere che le ha chiesto un passaggio',
     },
     words: {
       en: 'did not trust his reasons',
@@ -2109,7 +2112,7 @@ const HELD: HeldRow[] = [
     person: 'tyrion-lannister',
     unit: 'chapter',
     at: 299,
-    type: { en: 'Jorah’s captive', it: 'Prigioniero di Jorah' },
+    type: { en: 'Dwarf Jorah brought', it: 'Nano portato da Jorah' },
     words: {
       en: 'After Tyrion spoke honestly',
       it: 'Dopo che Tyrion ha parlato con sincerità',
@@ -2144,7 +2147,7 @@ const HELD: HeldRow[] = [
     person: 'daenerys-targaryen',
     unit: 'chapter',
     at: 305,
-    type: { en: 'Queen he is sent to', it: 'Regina da cui è mandato' },
+    type: { en: 'Queen he is sent to', it: 'Regina a cui è mandato' },
     words: {
       en: 'has sent Moqorro to help',
       it: 'ha mandato Moqorro ad aiutare',
@@ -2254,7 +2257,7 @@ const HELD: HeldRow[] = [
     person: 'tyrion-lannister',
     unit: 'chapter',
     at: 329,
-    type: { en: 'Runaway he took in', it: 'Fuggiasco che ha accolto' },
+    type: { en: 'Runaway he took in', it: 'Fuggiasco da lui accolto' },
     words: { en: 'for a lordship', it: 'in cambio di un titolo di lord' },
   },
   {
@@ -2262,7 +2265,7 @@ const HELD: HeldRow[] = [
     person: 'jorah-mormont',
     unit: 'chapter',
     at: 329,
-    type: { en: 'Runaway he took in', it: 'Fuggiasco che ha accolto' },
+    type: { en: 'Runaway he took in', it: 'Fuggiasco da lui accolto' },
     words: {
       en: 'from Daenerys’s service',
       it: 'dai tempi al servizio di Daenerys',
@@ -2273,7 +2276,7 @@ const HELD: HeldRow[] = [
     person: 'daenerys-targaryen',
     unit: 'chapter',
     at: 329,
-    type: { en: 'Queen he left', it: 'Regina che ha lasciato' },
+    type: { en: 'Queen he left', it: 'Regina da lui lasciata' },
     words: {
       en: 'The queen Plumm served in Meereen',
       it: 'La regina che Plumm ha servito a Meereen',
@@ -2317,7 +2320,7 @@ const HELD: HeldRow[] = [
     person: 'young-griff',
     unit: 'chapter',
     at: 333,
-    type: { en: 'Prince he serves', it: 'Principe che serve' },
+    type: { en: 'Prince he serves', it: 'Principe al cui servizio è' },
     words: { en: 'had no choice but to go along', it: 'ha dovuto adeguarsi' },
   },
 ]
