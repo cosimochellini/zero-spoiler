@@ -424,16 +424,25 @@ export const dressrosa: OnePieceSaga = {
       visual: { art: 'hack', tint: 'cyan' },
     },
     {
-      id: 'viola',
+      id: 'violet',
       kind: 'character',
       revealedAtEpisode: 640,
       revealedAtChapter: 712,
-      name: { it: 'Viola', en: 'Viola' },
+      // She goes by Violet in the crew; the title stays the name she is met under
+      // (owner, #2342, on Aokiji), and so does the id, which is in the URL.
+      name: { it: 'Violet', en: 'Violet' },
+      // Her real name: Monet calls her "Princess Viola" in the flashback of
+      // ch. 728 (ep. 660).
+      shortNames: {
+        add: [
+          { episode: 660, chapter: 728, name: { it: 'Viola', en: 'Viola' } },
+        ],
+      },
       summary: {
         it: 'Una ballerina con il ventaglio che lavora per il re di Dressrosa e con gli occhi vede attraverso qualunque cosa.',
         en: 'A fan dancer in the service of the king of Dressrosa whose eyes see through anything.',
       },
-      visual: { art: 'viola', tint: 'violet' },
+      visual: { art: 'violet', tint: 'violet' },
     },
     {
       id: 'sugar',
@@ -2038,9 +2047,9 @@ export const dressrosa: OnePieceSaga = {
         },
       ],
     },
-    'viola': {
-      relationships: dressrosaRelationships.viola,
-      chronicle: dressrosaChronicles.viola,
+    'violet': {
+      relationships: dressrosaRelationships.violet,
+      chronicle: dressrosaChronicles.violet,
       role: [
         {
           episode: 640,
@@ -2111,7 +2120,9 @@ export const dressrosa: OnePieceSaga = {
       origin: [
         { episode: 660, chapter: 728, place: 'dressrosa', value: DRESSROSA },
       ],
-      epithet: [{ episode: 640, value: { it: 'Violet', en: 'Violet' } }],
+      epithet: [
+        { episode: 660, chapter: 728, value: { it: 'Viola', en: 'Viola' } },
+      ],
       devilFruit: [{ episode: 640, value: ['glare-glare-fruit'] }],
     },
     'sugar': {

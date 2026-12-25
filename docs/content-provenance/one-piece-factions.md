@@ -517,7 +517,7 @@ of the anime 9 current and 5 former; of the manga (chapter 1172) 9 and 5.
 | Diamante              |            632 |               — |            702 |               — |
 | Señor Pink            |            635 |               — |            711 |               — |
 | Machvise              |            635 |               — |            711 |               — |
-| Viola                 |            640 |             660 |            712 |             728 |
+| Violet                |            640 |             660 |            712 |             728 |
 | Jora                  |            644 |               — |            714 |               — |
 | Pica                  |            652 |               — |            722 |               — |
 | Gladius               |            653 |               — |            723 |               — |
