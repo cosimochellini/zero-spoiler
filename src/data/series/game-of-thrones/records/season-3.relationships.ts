@@ -5116,6 +5116,30 @@ const meereen6 = {
       it: 'La regina che ama, che guida i dothraki verso Meereen. Daario le ha detto che servirebbero mille navi per portare il suo esercito oltre il mare, e che lei è più una conquistatrice che una regnante.',
     },
   },
+  daaDaenerys58: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen and lover', it: 'Regina e amante' },
+    summary: {
+      en: 'The queen he loves, who came back to Meereen on Drogon. Daario told her it would take a thousand ships to carry her army across the sea, and that she is a conqueror more than a ruler.',
+      it: 'La regina che ama, tornata a Meereen su Drogon. Daario le ha detto che servirebbero mille navi per portare il suo esercito oltre il mare, e che lei è più una conquistatrice che una regnante.',
+    },
+  },
+  daaDaenerys59: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen and lover', it: 'Regina e amante' },
+    summary: {
+      en: 'The queen he loves, back in Meereen. Daario, who led the Dothraki back to Meereen, leads them against the Sons of the Harpy at the queen’s command.',
+      it: 'La regina che ama, tornata a Meereen. Daario, che ha guidato i dothraki fino a Meereen, li guida contro i Figli dell’Arpia per ordine della regina.',
+    },
+  },
+  daaTyrion58: {
+    character: 'tyrion-lannister',
+    type: { en: 'Queen’s adviser', it: 'Consigliere della regina' },
+    summary: {
+      en: 'Tyrion Lannister, the queen’s adviser. Daario would not take Tyrion along, and trusted Tyrion and Grey Worm to hold Meereen while she was gone.',
+      it: 'Tyrion Lannister, il consigliere della regina. Daario non ha voluto portare Tyrion con sé, e ha confidato che Tyrion e Verme Grigio tenessero Meereen mentre lei era lontana.',
+    },
+  },
   daaDaenerys60: {
     character: 'daenerys-targaryen',
     type: { en: 'Queen and former lover', it: 'Regina ed ex amante' },
@@ -5144,8 +5168,8 @@ const meereen6 = {
     character: 'tyrion-lannister',
     type: { en: 'Ally', it: 'Alleato' },
     summary: {
-      en: 'Tyrion Lannister, the queen’s adviser, who holds Meereen with Grey Worm and Missandei while she is gone. Tyrion went down alone to the chained dragons and freed them.',
-      it: 'Tyrion Lannister, il consigliere della regina, che tiene Meereen con Verme Grigio e Missandei mentre lei è lontana. Tyrion è sceso da solo dai draghi incatenati e li ha liberati.',
+      en: 'Tyrion Lannister, the queen’s adviser, who holds Meereen with Grey Worm and Missandei while she is gone. Tyrion walked up to the chained dragons alone and freed them.',
+      it: 'Tyrion Lannister, il consigliere della regina, che tiene Meereen con Verme Grigio e Missandei mentre lei è lontana. Tyrion si è avvicinato da solo ai draghi incatenati e li ha liberati.',
     },
   },
   greMissandei52: {
@@ -5264,8 +5288,8 @@ const meereen6 = {
     character: 'tyrion-lannister',
     type: { en: 'Ally', it: 'Alleato' },
     summary: {
-      en: 'Tyrion Lannister, the queen’s adviser, who holds Meereen with Missandei and Grey Worm while she is gone. Tyrion went down alone to the chained dragons and freed them.',
-      it: 'Tyrion Lannister, il consigliere della regina, che tiene Meereen con Missandei e Verme Grigio mentre lei è lontana. Tyrion è sceso da solo dai draghi incatenati e li ha liberati.',
+      en: 'Tyrion Lannister, the queen’s adviser, who holds Meereen with Missandei and Grey Worm while she is gone. Tyrion walked up to the chained dragons alone and freed them.',
+      it: 'Tyrion Lannister, il consigliere della regina, che tiene Meereen con Missandei e Verme Grigio mentre lei è lontana. Tyrion si è avvicinato da solo ai draghi incatenati e li ha liberati.',
     },
   },
   misGreyWorm52: {
@@ -5435,6 +5459,14 @@ const meereen6 = {
     summary: {
       en: 'One of three Dornishmen who left the Windblown and came over to Daario, who brought them to the queen. Quentyn is a prince of Dorne.',
       it: 'Uno dei tre dorniani che hanno lasciato la Compagnia del Vento e sono passati con Daario, che li ha portati dalla regina. Quentyn è un principe di Dorne.',
+    },
+  },
+  daaBQuentyn342: {
+    character: 'quentyn-martell',
+    type: { en: 'Late prince', it: 'Principe defunto' },
+    summary: {
+      en: 'One of three Dornishmen who left the Windblown and came over to Daario, who brought them to the queen. Quentyn was a prince of Dorne; Rhaegal burned him, and he died three days later.',
+      it: 'Uno dei tre dorniani che hanno lasciato la Compagnia del Vento e sono passati con Daario, che li ha portati dalla regina. Quentyn era un principe di Dorne; Rhaegal lo ha bruciato, ed è morto tre giorni dopo.',
     },
   },
   daaBHizdahr315: {
@@ -6293,6 +6325,26 @@ export const season3Relationships = {
       ],
     },
     {
+      episode: 58,
+      chapter: 342,
+      source: 'episode',
+      value: [
+        meereen6.daaDaenerys58,
+        meereen6.daaTyrion58,
+        meereen6.daaJorah55,
+      ],
+    },
+    {
+      episode: 59,
+      chapter: 342,
+      source: 'episode',
+      value: [
+        meereen6.daaDaenerys59,
+        meereen6.daaTyrion58,
+        meereen6.daaJorah55,
+      ],
+    },
+    {
       episode: 60,
       chapter: 344,
       source: 'episode',
@@ -6348,6 +6400,18 @@ export const season3Relationships = {
       value: [
         meereen6.daaBDaenerys322,
         meereen6.daaBQuentyn315,
+        meereen6.daaBHizdahr315,
+        essos4.daaJorah215,
+        essos4.daaGreyWorm201,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 342,
+      source: 'chapter',
+      value: [
+        meereen6.daaBDaenerys322,
+        meereen6.daaBQuentyn342,
         meereen6.daaBHizdahr315,
         essos4.daaJorah215,
         essos4.daaGreyWorm201,

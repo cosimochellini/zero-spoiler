@@ -1461,7 +1461,7 @@ const PINS: RelationshipPin[] = [
     at: 52,
     order: 277,
     words: {
-      en: 'chained dragons and freed them',
+      en: 'chained dragons alone and freed them',
       it: 'incatenati e li ha liberati',
     },
   },
@@ -1597,7 +1597,7 @@ const PINS: RelationshipPin[] = [
     at: 52,
     order: 277,
     words: {
-      en: 'chained dragons and freed them',
+      en: 'chained dragons alone and freed them',
       it: 'incatenati e li ha liberati',
     },
   },
@@ -1919,8 +1919,8 @@ const PINS: RelationshipPin[] = [
     at: 51,
     order: 344,
     words: {
-      en: 'the widows of Vaes Dothrak',
-      it: 'dalle vedove di Vaes Dothrak',
+      en: 'must live among the widows of Vaes Dothrak',
+      it: 'dovrà vivere tra le vedove di Vaes Dothrak',
     },
   },
   {
@@ -2071,8 +2071,8 @@ const PINS: RelationshipPin[] = [
     at: 322,
     order: 54,
     words: {
-      en: 'the Tattered Prince’s captured men',
-      it: 'uomini catturati del Principe Straccione',
+      en: 'freed one of the captives from the Windblown',
+      it: 'liberato uno dei prigionieri della Compagnia del Vento',
     },
   },
   {
@@ -2236,6 +2236,102 @@ const PINS: RelationshipPin[] = [
     order: 51,
     words: { en: 'went on to take Meereen', it: 'poi ha preso Meereen' },
   },
+  {
+    owner: 'daario-naharis',
+    person: 'daenerys-targaryen',
+    unit: 'episode',
+    at: 58,
+    order: 342,
+    words: {
+      en: 'came back to Meereen on Drogon',
+      it: 'tornata a Meereen su Drogon',
+    },
+  },
+  {
+    owner: 'daario-naharis',
+    person: 'tyrion-lannister',
+    unit: 'episode',
+    at: 58,
+    order: 342,
+    words: {
+      en: 'trusted Tyrion and Grey Worm',
+      it: 'ha confidato che Tyrion e Verme Grigio',
+    },
+  },
+  {
+    owner: 'daario-naharis',
+    person: 'daenerys-targaryen',
+    unit: 'episode',
+    at: 59,
+    order: 342,
+    words: {
+      en: 'led the Dothraki back to Meereen',
+      it: 'ha guidato i dothraki fino a Meereen',
+    },
+  },
+  {
+    owner: 'daario-naharis',
+    person: 'quentyn-martell',
+    unit: 'chapter',
+    at: 342,
+    order: 58,
+    words: { en: 'he died three days later', it: 'è morto tre giorni dopo' },
+  },
+  {
+    owner: 'rhaegal',
+    person: 'drogon',
+    unit: 'episode',
+    at: 58,
+    order: 342,
+    words: {
+      en: 'back in Meereen with the queen',
+      it: 'tornato a Meereen con la regina',
+    },
+  },
+  {
+    owner: 'viserion',
+    person: 'drogon',
+    unit: 'episode',
+    at: 58,
+    order: 342,
+    words: {
+      en: 'back in Meereen with the queen',
+      it: 'tornato a Meereen con la regina',
+    },
+  },
+  {
+    owner: 'daenerys-targaryen',
+    person: 'daario-naharis',
+    unit: 'episode',
+    at: 58,
+    order: 342,
+    words: {
+      en: 'on the way back to Meereen',
+      it: 'sulla via del ritorno a Meereen',
+    },
+  },
+  {
+    owner: 'rhaegal',
+    person: 'quentyn-martell',
+    unit: 'chapter',
+    at: 342,
+    order: 58,
+    words: {
+      en: 'Quentyn died three days later',
+      it: 'Quentyn è morto tre giorni dopo',
+    },
+  },
+  {
+    owner: 'viserion',
+    person: 'quentyn-martell',
+    unit: 'chapter',
+    at: 342,
+    order: 58,
+    words: {
+      en: 'Quentyn died three days later',
+      it: 'Quentyn è morto tre giorni dopo',
+    },
+  },
 ]
 
 /**
@@ -2397,7 +2493,14 @@ const REFRESHED: HeldRow[] = [
     gone: { en: ['In the market'], it: ['Al mercato'] },
     type: { en: 'Mother of dragons', it: 'Madre dei draghi' },
   },
-  ...['barristan-selmy', 'missandei', 'tattered-prince'].map((owner) => ({
+  ...[
+    'barristan-selmy',
+    'daario-naharis',
+    'missandei',
+    'rhaegal',
+    'tattered-prince',
+    'viserion',
+  ].map((owner) => ({
     owner,
     person: 'quentyn-martell',
     unit: 'chapter' as const,

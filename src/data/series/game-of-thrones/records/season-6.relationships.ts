@@ -202,8 +202,8 @@ const meereen = {
     character: 'daenerys-targaryen',
     type: { en: 'Captive', it: 'Prigioniera' },
     summary: {
-      en: 'Drogo’s widow, whom Moro’s riders found in the Dothraki Sea and brought to him. When she told Moro who she was, he unbound her hands, promised that no one would harm her, and took her to the widows of Vaes Dothrak.',
-      it: 'La vedova di Drogo, che i cavalieri di Moro hanno trovato nel Mare Dothraki e gli hanno portato. Quando lei ha detto a Moro chi era, lui le ha slegato le mani, le ha promesso che nessuno le avrebbe fatto del male e l’ha portata dalle vedove di Vaes Dothrak.',
+      en: 'Drogo’s widow, whom Moro’s riders found in the Dothraki Sea and brought to him. When she told Moro who she was, he unbound her hands and promised that no one would harm her. She is told she must live among the widows of Vaes Dothrak.',
+      it: 'La vedova di Drogo, che i cavalieri di Moro hanno trovato nel Mare Dothraki e gli hanno portato. Quando lei ha detto a Moro chi era, lui le ha slegato le mani e le ha promesso che nessuno le avrebbe fatto del male. Le viene detto che dovrà vivere tra le vedove di Vaes Dothrak.',
     },
   },
   moDaenerys54: {
@@ -343,8 +343,8 @@ const meereen = {
     character: 'daenerys-targaryen',
     type: { en: 'Enemy', it: 'Nemica' },
     summary: {
-      en: 'The dragon queen, whom he sat with among the sellsword captains at the peace feast. To win him over, she freed one of the Tattered Prince’s captured men.',
-      it: 'La regina dei draghi, con cui lui era tra i capitani mercenari al banchetto per la pace. Per conquistarlo, lei ha liberato uno degli uomini catturati del Principe Straccione.',
+      en: 'The dragon queen, whom he sat with among the sellsword captains at the peace feast. To win him over, she freed one of the captives from the Windblown.',
+      it: 'La regina dei draghi, con cui lui era tra i capitani mercenari al banchetto per la pace. Per conquistarlo, lei ha liberato uno dei prigionieri della Compagnia del Vento.',
     },
   },
   tpQuentyn322: {
@@ -368,7 +368,7 @@ const meereen = {
     type: { en: 'Late prince', it: 'Principe defunto' },
     summary: {
       en: 'The Dornish prince who betrayed the Windblown, then promised Pentos for their help in reaching the queen’s dragons. Rhaegal burned Quentyn, and he died three days later.',
-      it: 'Il principe dorniano che ha tradito la Compagnia del Vento, e poi ha promesso Pentos in cambio del loro aiuto per arrivare ai draghi della regina. Rhaegal ha bruciato Quentyn, che è morto tre giorni dopo.',
+      it: 'Il principe dorniano che ha tradito la Compagnia del Vento, e poi ha promesso Pentos alla compagnia in cambio di aiuto per arrivare ai draghi della regina. Rhaegal ha bruciato Quentyn, che è morto tre giorni dopo.',
     },
   },
   tpBarristan342: {

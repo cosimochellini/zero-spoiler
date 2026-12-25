@@ -32737,9 +32737,18 @@ const meereen6 = {
     type: { en: 'Lover', it: 'Amante' },
     summary: {
       en: 'The commander of the Second Sons, riding back toward Meereen with her khalasar. Daario tells her it would take a thousand ships to carry her new army across the sea, and that she is a conqueror more than a ruler.',
-      it: 'Il comandante dei Secondi Figli, che torna verso Meereen con il suo khalasar. Daario le dice che per portare il nuovo esercito oltre il mare servirebbero mille navi, e che lei è più una conquistatrice che una sovrana.',
+      it: 'Il comandante dei Secondi Figli, che torna verso Meereen con il khalasar di Daenerys. Daario le dice che per portare il nuovo esercito oltre il mare servirebbero mille navi, e che lei è più una conquistatrice che una sovrana.',
     },
   },
+  daeDaario58: {
+    character: 'daario-naharis',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The commander of the Second Sons, who rode with her khalasar on the way back to Meereen. Daario told her it would take a thousand ships to carry her new army across the sea, and that she is a conqueror more than a ruler.',
+      it: 'Il comandante dei Secondi Figli, che ha cavalcato con il khalasar di Daenerys sulla via del ritorno a Meereen. Daario le ha detto che per portare il nuovo esercito oltre il mare sarebbero servite mille navi, e che lei è più una conquistatrice che una sovrana.',
+    },
+  },
+
   daeTyrion58: {
     character: 'tyrion-lannister',
     type: { en: 'Adviser', it: 'Consigliere' },
@@ -33059,8 +33068,8 @@ const meereen6 = {
     character: 'tattered-prince',
     type: { en: 'Sellsword captain', it: 'Capitano mercenario' },
     summary: {
-      en: 'The captain of the Windblown, one of the sellsword captains at the peace feast. She hoped to win him over by freeing one of his captured men.',
-      it: 'Il capitano della Compagnia del Vento, uno dei capitani mercenari al banchetto della pace. Lei sperava di conquistarlo liberando uno degli uomini catturati del capitano.',
+      en: 'The captain of the Windblown, one of the sellsword captains at the peace feast. She hoped to win him over by freeing one of the captives from the Windblown.',
+      it: 'Il capitano della Compagnia del Vento, uno dei capitani mercenari al banchetto della pace. Lei sperava di conquistarlo liberando uno dei prigionieri della Compagnia del Vento.',
     },
   },
   daeRhaegal322: {
@@ -33224,16 +33233,16 @@ const meereen6 = {
     character: 'rhaegal',
     type: { en: 'Queen’s dragon', it: 'Drago della regina' },
     summary: {
-      en: 'The green dragon, whom Tyrion found chained under the pyramid, refusing to eat while the queen was gone. Tyrion went down to the dragons alone, told them of the dragon he wanted as a boy, and freed both from their collars.',
-      it: 'Il drago verde, che Tyrion ha trovato incatenato sotto la piramide, senza mangiare da quando la regina se n’era andata. Tyrion è sceso da solo dai draghi, ha raccontato loro del drago che voleva da bambino e li ha liberati entrambi dai collari.',
+      en: 'The green dragon, whom Tyrion found chained under the pyramid, refusing to eat while the queen was gone. Tyrion walked up to the chained dragons alone, told them of the dragon he wanted as a boy, and freed both from their collars.',
+      it: 'Il drago verde, che Tyrion ha trovato incatenato sotto la piramide, senza mangiare da quando la regina se n’era andata. Tyrion si è avvicinato da solo ai draghi incatenati, ha raccontato loro del drago che voleva da bambino e li ha liberati entrambi dai collari.',
     },
   },
   tyViserion52: {
     character: 'viserion',
     type: { en: 'Queen’s dragon', it: 'Drago della regina' },
     summary: {
-      en: 'The cream dragon, whom Tyrion found chained under the pyramid, refusing to eat while the queen was gone. Tyrion went down to the dragons alone, told them of the dragon he wanted as a boy, and freed both from their collars.',
-      it: 'Il drago color crema, che Tyrion ha trovato incatenato sotto la piramide, senza mangiare da quando la regina se n’era andata. Tyrion è sceso da solo dai draghi, ha raccontato loro del drago che voleva da bambino e li ha liberati entrambi dai collari.',
+      en: 'The cream dragon, whom Tyrion found chained under the pyramid, refusing to eat while the queen was gone. Tyrion walked up to the chained dragons alone, told them of the dragon he wanted as a boy, and freed both from their collars.',
+      it: 'Il drago color crema, che Tyrion ha trovato incatenato sotto la piramide, senza mangiare da quando la regina se n’era andata. Tyrion si è avvicinato da solo ai draghi incatenati, ha raccontato loro del drago che voleva da bambino e li ha liberati entrambi dai collari.',
     },
   },
   tyVarys53: {
@@ -33495,8 +33504,8 @@ const meereen6 = {
     character: 'daenerys-targaryen',
     type: { en: 'Queen', it: 'Regina' },
     summary: {
-      en: 'The queen he serves. At the peace feast she asks Barristan how to win over the sellsword companies, and has Barristan free one of the Windblown’s captured men as a message to their captain.',
-      it: 'La regina che serve. Al banchetto della pace lei chiede a Barristan come conquistare le compagnie di mercenari, e gli ordina di liberare uno degli uomini catturati della Compagnia del Vento come messaggio per il loro capitano.',
+      en: 'The queen he serves. At the peace feast she asks Barristan how to win over the sellsword companies, and has Barristan free one of the captives from the Windblown as a message to their captain.',
+      it: 'La regina che serve. Al banchetto della pace lei chiede a Barristan come conquistare le compagnie di mercenari, e gli ordina di liberare uno dei prigionieri della Compagnia del Vento come messaggio per il loro capitano.',
     },
   },
   baQuentyn322: {
@@ -34309,7 +34318,7 @@ export const season1Relationships = {
       value: [
         meereen6.daeTyrion58,
         meereen6.daeMissandei58,
-        meereen6.daeDaario56,
+        meereen6.daeDaario58,
         meereen6.daeDrogon56,
         meereen6.daeJorah55,
       ],

@@ -9588,8 +9588,8 @@ const meereen6 = {
     character: 'tyrion-lannister',
     type: { en: 'Liberator', it: 'Liberatore' },
     summary: {
-      en: 'The dwarf who came down alone to Rhaegal and Viserion while the queen was gone, and took off their collars.',
-      it: 'Il nano che è sceso da solo da Rhaegal e Viserion mentre la regina era lontana, e ha tolto loro i collari.',
+      en: 'The dwarf who walked up to the chained dragons alone while the queen was gone, and took off their collars.',
+      it: 'Il nano che si è avvicinato da solo ai draghi incatenati mentre la regina era lontana, e ha tolto loro i collari.',
     },
   },
   rhgViserion52: {
@@ -9614,6 +9614,14 @@ const meereen6 = {
     summary: {
       en: 'The mother of dragons, who came back to Meereen on Drogon. Rhaegal and Viserion flew out from the pyramid to join them against the masters’ fleet.',
       it: 'La madre dei draghi, tornata a Meereen su Drogon. Rhaegal e Viserion sono usciti in volo dalla piramide per unirsi a loro contro la flotta dei padroni.',
+    },
+  },
+  bothDrogon58: {
+    character: 'drogon',
+    type: { en: 'Brood brother', it: 'Fratello di covata' },
+    summary: {
+      en: 'The black dragon, the largest of the three, who is back in Meereen with the queen on his back.',
+      it: 'Il drago nero, il più grande dei tre, tornato a Meereen con la regina in groppa.',
     },
   },
   bothDrogon59: {
@@ -9761,6 +9769,15 @@ const meereen6 = {
       it: 'Il principe dorniano entrato di notte nella fossa per domare i draghi. Quando Quentyn ha colpito Viserion con una frusta, Rhaegal ha dato fuoco a Quentyn.',
     },
   },
+  bothBQuentyn342: {
+    character: 'quentyn-martell',
+    type: { en: 'Late prince', it: 'Principe defunto' },
+    summary: {
+      en: 'The Dornish prince who came into the pit by night to tame the dragons. When Quentyn struck Viserion with a whip, Rhaegal burned him, and Quentyn died three days later.',
+      it: 'Il principe dorniano entrato di notte nella fossa per domare i draghi. Quando Quentyn ha colpito Viserion con una frusta, Rhaegal lo ha bruciato, e Quentyn è morto tre giorni dopo.',
+    },
+  },
+
   rhgBViserion340: {
     character: 'viserion',
     type: { en: 'Brood brother', it: 'Fratello di covata' },
@@ -10702,6 +10719,17 @@ export const season2Relationships = {
       ],
     },
     {
+      episode: 58,
+      chapter: 342,
+      source: 'episode',
+      value: [
+        meereen6.bothDaenerys52,
+        meereen6.bothDrogon58,
+        meereen6.bothTyrion52,
+        meereen6.rhgViserion52,
+      ],
+    },
+    {
       episode: 59,
       chapter: 342,
       source: 'episode',
@@ -10751,6 +10779,17 @@ export const season2Relationships = {
       value: [
         meereen6.bothBDaenerys340,
         meereen6.rhgBQuentyn340,
+        meereen6.rhgBViserion340,
+        meereen6.bothBDrogon324,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 342,
+      source: 'chapter',
+      value: [
+        meereen6.bothBDaenerys340,
+        meereen6.bothBQuentyn342,
         meereen6.rhgBViserion340,
         meereen6.bothBDrogon324,
       ],
@@ -10814,6 +10853,17 @@ export const season2Relationships = {
       ],
     },
     {
+      episode: 58,
+      chapter: 342,
+      source: 'episode',
+      value: [
+        meereen6.bothDaenerys52,
+        meereen6.bothDrogon58,
+        meereen6.bothTyrion52,
+        meereen6.visRhaegal52,
+      ],
+    },
+    {
       episode: 59,
       chapter: 342,
       source: 'episode',
@@ -10865,6 +10915,18 @@ export const season2Relationships = {
       value: [
         meereen6.bothBDaenerys340,
         meereen6.visBQuentyn340,
+        meereen6.visBRhaegal340,
+        meereen6.bothBDrogon324,
+        essos.visViserys,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 342,
+      source: 'chapter',
+      value: [
+        meereen6.bothBDaenerys340,
+        meereen6.bothBQuentyn342,
         meereen6.visBRhaegal340,
         meereen6.bothBDrogon324,
         essos.visViserys,
