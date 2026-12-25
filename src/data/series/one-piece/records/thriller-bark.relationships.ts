@@ -18,7 +18,7 @@ const links = {
     },
     summary: {
       en: 'Brook keeps his promise to return to Laboon, the whale his old crew left at Twin Cape.',
-      it: 'Brook mantiene la promessa di tornare da Lovoon, la balena che la sua vecchia ciurma ha lasciato ai Promontori Gemelli.',
+      it: 'Brook mantiene la promessa di tornare da Lovon, la balena che la sua vecchia ciurma ha lasciato ai Promontori Gemelli.',
     },
   },
   brookLaboonAlive: {
@@ -26,7 +26,7 @@ const links = {
     type: { en: 'Friend waiting for him', it: 'Amico che lo aspetta' },
     summary: {
       en: 'Luffy tells Brook that Laboon is alive and still waiting at Twin Cape. Brook wants to return to him.',
-      it: 'Rufy racconta a Brook che Lovoon è vivo e lo aspetta ancora ai Promontori Gemelli. Brook vuole tornare da lui.',
+      it: 'Rufy racconta a Brook che Lovon è vivo e lo aspetta ancora ai Promontori Gemelli. Brook vuole tornare da lui.',
     },
   },
   brookYorki: {
@@ -75,7 +75,7 @@ const links = {
     type: { en: 'Captain', it: 'Capitano' },
     summary: {
       en: 'Brook joins Luffy’s crew as its musician and continues his journey toward Laboon with them.',
-      it: 'Brook si unisce alla ciurma di Rufy come musicista e riprende con loro il viaggio verso Lovoon.',
+      it: 'Brook si unisce alla ciurma di Rufy come musicista e riprende con loro il viaggio verso Lovon.',
     },
   },
   peronaKumashi: {
@@ -429,7 +429,7 @@ const links = {
     },
     summary: {
       en: 'Yorki’s crew leaves Laboon with Crocus at Twin Cape and promises to return.',
-      it: 'La ciurma di Yooki lascia Lovoon con Crocus ai Promontori Gemelli e promette di tornare.',
+      it: 'La ciurma di Yooki lascia Lovon con Crocus ai Promontori Gemelli e promette di tornare.',
     },
   },
   hildonChopper: {
@@ -924,11 +924,10 @@ export const thrillerBarkRelationships = {
         links.brookRyumaDefeated,
       ],
     },
-    // Anime farewell stage; the manga opens Yorki and Brook’s captaincy together at chapter 489.
+    // Yorki’s illness and the farewell, all in chapter 487.
     {
       episode: 380,
-      chapter: 489,
-      source: 'episode',
+      chapter: 487,
       value: [
         links.brookLaboonAlive,
         links.brookYorki,
@@ -1397,10 +1396,9 @@ export const thrillerBarkRelationships = {
     { episode: 370, chapter: 476, value: [links.oarsMoria, links.oarsLuffy] },
   ],
   'yorki': [
-    // The chapter-489 owner endpoint delays the chapter-487 flashback.
     {
       episode: 380,
-      chapter: 489,
+      chapter: 487,
       value: [links.yorkiBrook, links.yorkiLaboon],
     },
   ],

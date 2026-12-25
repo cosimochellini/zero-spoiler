@@ -169,7 +169,8 @@ export const thrillerBark: OnePieceSaga = {
       id: 'yorki',
       kind: 'character',
       revealedAtEpisode: 380,
-      revealedAtChapter: 489,
+      // He gives his name on page 9; his illness and the parting follow (#2013).
+      revealedAtChapter: 487,
       name: { it: 'Yooki', en: 'Yorki' },
       summary: {
         it: 'Il capitano che cinquant’anni fa portò nella Rotta Maggiore una ciurma di musicisti.',
@@ -355,11 +356,8 @@ export const thrillerBark: OnePieceSaga = {
         {
           episode: 379,
           chapter: 487,
-          factions: ['independent'],
-          value: {
-            it: 'Pirati di Rumbar, un tempo',
-            en: 'Rumbar Pirates, once',
-          },
+          factions: ['rumbar-pirates'],
+          value: { it: 'Pirati Rumbar, un tempo', en: 'Rumbar Pirates, once' },
         },
         // Luffy takes him on in chapter 489, episode 381.
         {
@@ -435,7 +433,7 @@ export const thrillerBark: OnePieceSaga = {
           episode: 370,
           chapter: 476,
           value: {
-            it: 'Capitano dei Pirati di Rolling',
+            it: 'Capitano dei Pirati Rolling',
             en: 'Captain of the Rolling Pirates',
           },
         },
@@ -454,9 +452,20 @@ export const thrillerBark: OnePieceSaga = {
         {
           episode: 370,
           chapter: 476,
+          factions: ['rolling-pirates'],
           value: {
-            it: 'Pirati di Rolling, capitano',
+            it: 'Pirati Rolling, capitano',
             en: 'Rolling Pirates, captain',
+          },
+        },
+        // She recognises Spoil, the association’s chairman (#2013).
+        {
+          episode: 375,
+          chapter: 483,
+          factions: ['rolling-pirates', 'thriller-bark-victims-association'],
+          value: {
+            it: 'Pirati Rolling, capitano; Associazione vittime del furto d’ombra',
+            en: 'Rolling Pirates, captain; Thriller Bark Victims’ Association',
           },
         },
         // Revealed as Big Mom's daughter in chapter 835, page 19, which
@@ -464,9 +473,10 @@ export const thrillerBark: OnePieceSaga = {
         {
           episode: 797,
           chapter: 835,
+          factions: ['rolling-pirates', 'thriller-bark-victims-association'],
           value: {
-            it: 'Pirati di Rolling, figlia di Big Mom',
-            en: 'Rolling Pirates, daughter of Big Mom',
+            it: 'Pirati Rolling, figlia di Big Mom; Associazione vittime del furto d’ombra',
+            en: 'Rolling Pirates, daughter of Big Mom; Thriller Bark Victims’ Association',
           },
         },
       ],
@@ -516,14 +526,15 @@ export const thrillerBark: OnePieceSaga = {
           },
         },
         // Doflamingo tells him the government has dropped him from the
-        // Warlords, too weak to keep the title: 490 (chapter 581 p.17).
+        // Warlords, too weak to keep the title: 490 (chapter 581 p.17). No
+        // page has his crew end: chapter 925 still names it with him (#2013).
         {
           episode: 490,
           chapter: 581,
-          factions: ['independent'],
+          factions: ['thriller-bark-pirates'],
           value: {
-            it: 'Ex membro della Flotta dei Sette',
-            en: 'Former Warlord',
+            it: 'Pirati di Thriller Bark, capitano; ex membro della Flotta dei Sette',
+            en: 'Thriller Bark Pirates, captain; former Warlord',
           },
         },
       ],
@@ -597,6 +608,7 @@ export const thrillerBark: OnePieceSaga = {
           // episode 349 adapts.
           episode: 349,
           chapter: 455,
+          factions: ['thriller-bark-pirates'],
           value: {
             it: 'Pirati di Thriller Bark, chirurgo',
             en: 'Thriller Bark Pirates, surgeon',
@@ -626,6 +638,16 @@ export const thrillerBark: OnePieceSaga = {
             en: 'Thriller Bark, zombie maid; once a stage actress',
           },
         },
+        // Moria’s Shadow’s Asgard takes back every shadow (#2013).
+        {
+          episode: 373,
+          chapter: 481,
+          factions: ['thriller-bark-pirates'],
+          value: {
+            it: 'Un tempo cameriera zombie dei Pirati di Thriller Bark; in vita attrice di teatro',
+            en: 'Once a zombie maid of the Thriller Bark Pirates; in life a stage actress',
+          },
+        },
       ],
     },
     'ryuma': {
@@ -643,6 +665,16 @@ export const thrillerBark: OnePieceSaga = {
           value: {
             it: 'Thriller Bark, generale zombie; un tempo samurai di Wano',
             en: 'Thriller Bark, zombie general; once a samurai of Wano',
+          },
+        },
+        // He loses to Zoro, and Brook’s shadow leaves him (#2013).
+        {
+          episode: 362,
+          chapter: 467,
+          factions: ['thriller-bark-pirates'],
+          value: {
+            it: 'Un tempo generale zombie dei Pirati di Thriller Bark; in vita samurai di Wano',
+            en: 'Once a zombie general of the Thriller Bark Pirates; in life a samurai of Wano',
           },
         },
       ],
@@ -676,6 +708,16 @@ export const thrillerBark: OnePieceSaga = {
             en: 'Thriller Bark, special zombie',
           },
         },
+        // Moria’s Shadow’s Asgard pulls Luffy’s shadow out of him (#2013).
+        {
+          episode: 373,
+          chapter: 481,
+          factions: ['thriller-bark-pirates'],
+          value: {
+            it: 'Un tempo zombie speciale dei Pirati di Thriller Bark',
+            en: 'Once a special zombie of the Thriller Bark Pirates',
+          },
+        },
       ],
       epithet: [
         {
@@ -689,26 +731,59 @@ export const thrillerBark: OnePieceSaga = {
     },
     'yorki': {
       relationships: thrillerBarkRelationships.yorki,
-      role: {
-        it: 'Capitano dei Pirati di Rumbar',
-        en: 'Rumbar Pirates captain',
-      },
-      log: {
-        it: 'Guidava i Pirati di Rumbar con l’allegria di chi è salpato per far ballare la gente, e la sua ciurma suonava anche mentre combatteva. Poi si ammalò, e per non contagiare gli altri ordinò a chi era sano di proseguire su un’altra nave. Prima di separarsi chiese a Brook di suonare la sua canzone preferita.',
-        en: 'He led the Rumbar Pirates with the cheer of a man who set out to make people dance, and his crew played while it fought. Then he fell ill, and so as not to infect the others he ordered those still healthy to go on aboard another ship. Before they parted he asked Brook to play his favourite song.',
-      },
-      status: [{ episode: 380, value: 'unknown' }],
-      affiliation: [
+      role: [
         {
           episode: 380,
+          chapter: 487,
           value: {
-            it: 'Pirati di Rumbar, capitano',
-            en: 'Rumbar Pirates, captain',
+            it: 'Capitano dei Pirati Rumbar',
+            en: 'Rumbar Pirates captain',
+          },
+        },
+        // The crew is buried; Brook says that he was its captain later on.
+        {
+          episode: 381,
+          chapter: 489,
+          value: {
+            it: 'Ex capitano dei Pirati Rumbar',
+            en: 'Former captain of the Rumbar Pirates',
           },
         },
       ],
-      origin: [{ episode: 380, value: { it: 'West Blue', en: 'West Blue' } }],
-      epithet: [{ episode: 380, value: { it: 'Calico', en: 'Calico' } }],
+      log: {
+        it: 'Guidava i Pirati Rumbar con l’allegria di chi è salpato per far ballare la gente, e la sua ciurma suonava anche mentre combatteva. Poi si ammalò, e per non contagiare gli altri ordinò a chi era sano di proseguire su un’altra nave. Prima di separarsi chiese a Brook di suonare la sua canzone preferita.',
+        en: 'He led the Rumbar Pirates with the cheer of a man who set out to make people dance, and his crew played while it fought. Then he fell ill, and so as not to infect the others he ordered those still healthy to go on aboard another ship. Before they parted he asked Brook to play his favourite song.',
+      },
+      status: [{ episode: 380, chapter: 487, value: 'unknown' }],
+      affiliation: [
+        {
+          episode: 380,
+          chapter: 487,
+          factions: ['rumbar-pirates'],
+          value: {
+            it: 'Pirati Rumbar, capitano',
+            en: 'Rumbar Pirates, captain',
+          },
+        },
+        {
+          episode: 381,
+          chapter: 489,
+          value: {
+            it: 'Ex capitano dei Pirati Rumbar',
+            en: 'Former captain of the Rumbar Pirates',
+          },
+        },
+      ],
+      origin: [
+        {
+          episode: 380,
+          chapter: 487,
+          value: { it: 'West Blue', en: 'West Blue' },
+        },
+      ],
+      epithet: [
+        { episode: 380, chapter: 487, value: { it: 'Calico', en: 'Calico' } },
+      ],
     },
     'hildon': {
       relationships: thrillerBarkRelationships.hildon,
@@ -733,6 +808,16 @@ export const thrillerBark: OnePieceSaga = {
             en: 'Thriller Bark, Gecko Moria’s messenger',
           },
         },
+        // Moria’s Shadow’s Asgard takes back every shadow (#2013).
+        {
+          episode: 373,
+          chapter: 481,
+          factions: ['thriller-bark-pirates'],
+          value: {
+            it: 'Un tempo messaggero di Gekko Moria nei Pirati di Thriller Bark',
+            en: 'Once Gecko Moria’s messenger in the Thriller Bark Pirates',
+          },
+        },
       ],
     },
     'cerberus-thriller-bark': {
@@ -755,6 +840,16 @@ export const thrillerBark: OnePieceSaga = {
           value: {
             it: 'Thriller Bark, guardiano dell’ingresso',
             en: 'Thriller Bark, guard of the entrance',
+          },
+        },
+        // Moria’s Shadow’s Asgard takes back every shadow (#2013).
+        {
+          episode: 373,
+          chapter: 481,
+          factions: ['thriller-bark-pirates'],
+          value: {
+            it: 'Un tempo guardiano dell’ingresso per i Pirati di Thriller Bark',
+            en: 'Once guard of the entrance for the Thriller Bark Pirates',
           },
         },
       ],
@@ -786,6 +881,16 @@ export const thrillerBark: OnePieceSaga = {
             en: 'Surprise Zombies, leader in the dining room',
           },
         },
+        // Moria’s Shadow’s Asgard takes back every shadow (#2013).
+        {
+          episode: 373,
+          chapter: 481,
+          factions: ['thriller-bark-pirates'],
+          value: {
+            it: 'Un tempo capo degli zombie della sala da pranzo dei Pirati di Thriller Bark',
+            en: 'Once leader of the dining-room zombies of the Thriller Bark Pirates',
+          },
+        },
       ],
     },
     'kumashi': {
@@ -810,6 +915,16 @@ export const thrillerBark: OnePieceSaga = {
             en: 'Thriller Bark, Perona’s servant',
           },
         },
+        // Sogeking’s salt drives the borrowed shadow out of him (#2013).
+        {
+          episode: 360,
+          chapter: 465,
+          factions: ['thriller-bark-pirates'],
+          value: {
+            it: 'Un tempo servitore di Perona nei Pirati di Thriller Bark',
+            en: 'Once Perona’s servant in the Thriller Bark Pirates',
+          },
+        },
       ],
     },
     'john': {
@@ -828,6 +943,16 @@ export const thrillerBark: OnePieceSaga = {
           value: {
             it: 'Thriller Bark, generale zombie; un tempo pirata famigerato',
             en: 'Thriller Bark, zombie general; once a notorious pirate',
+          },
+        },
+        // Moria’s Shadow’s Asgard takes back every shadow (#2013).
+        {
+          episode: 373,
+          chapter: 481,
+          factions: ['thriller-bark-pirates'],
+          value: {
+            it: 'Un tempo generale zombie dei Pirati di Thriller Bark; in vita pirata famigerato',
+            en: 'Once a zombie general of the Thriller Bark Pirates; in life a notorious pirate',
           },
         },
       ],
@@ -851,6 +976,7 @@ export const thrillerBark: OnePieceSaga = {
         {
           episode: 375,
           chapter: 483,
+          factions: ['thriller-bark-victims-association'],
           value: {
             it: 'Associazione vittime del furto d’ombra, presidente',
             en: 'Thriller Bark Victims’ Association, chairman',
@@ -875,6 +1001,17 @@ export const thrillerBark: OnePieceSaga = {
             en: 'Thriller Bark, Moria’s servants',
           },
         },
+        // Moria takes back their shadows at 373 (chapter 481); their record opens
+        // at chapter 486, where the entry above resolves too, so it has no chapter.
+        {
+          episode: 373,
+          chapter: 486,
+          factions: ['thriller-bark-pirates'],
+          value: {
+            it: 'Un tempo servitori di Moria nei Pirati di Thriller Bark',
+            en: 'Once Moria’s servants in the Thriller Bark Pirates',
+          },
+        },
       ],
     },
     'jigoro': {
@@ -896,10 +1033,22 @@ export const thrillerBark: OnePieceSaga = {
           },
         },
         {
+          // Hogback's two guards face Chopper and Robin: chapter 461, page 6.
           episode: 356,
+          chapter: 461,
           value: {
             it: 'Thriller Bark, generale zombie; guardia del corpo di Hogback',
             en: 'Thriller Bark, zombie general; Hogback’s bodyguard',
+          },
+        },
+        // Moria’s Shadow’s Asgard pulls Zoro’s shadow out of him (#2013).
+        {
+          episode: 373,
+          chapter: 481,
+          factions: ['thriller-bark-pirates'],
+          value: {
+            it: 'Un tempo generale zombie dei Pirati di Thriller Bark',
+            en: 'Once a zombie general of the Thriller Bark Pirates',
           },
         },
       ],
@@ -916,10 +1065,12 @@ export const thrillerBark: OnePieceSaga = {
       affiliation: [
         {
           episode: 349,
+          // His shadow has just left him (chapter 455).
           chapter: 456,
+          factions: ['thriller-bark-pirates'],
           value: {
-            it: 'Thriller Bark, capitano dei topi-ragno',
-            en: 'Thriller Bark, captain of the spider mice',
+            it: 'Un tempo capitano dei topi-ragno dei Pirati di Thriller Bark',
+            en: 'Once captain of the spider mice of the Thriller Bark Pirates',
           },
         },
       ],
@@ -927,12 +1078,9 @@ export const thrillerBark: OnePieceSaga = {
     'risky-brothers': {
       relationships: thrillerBarkRelationships['risky-brothers'],
       chronicle: thrillerBarkChronicles['risky-brothers'],
-      role: {
-        it: 'Membri dei Pirati di Rolling',
-        en: 'Rolling Pirates crewmen',
-      },
+      role: { it: 'Membri dei Pirati Rolling', en: 'Rolling Pirates crewmen' },
       log: {
-        it: 'Sono salpati con i Pirati di Rolling agli ordini di Laura, e si nascondono nella foresta di Thriller Bark senza ombra, insieme alle altre vittime dell’isola. Hanno imparato che un’ombra rubata si può catturare e infilare in un corpo vivo, e ne hanno messe da parte parecchie. Da soli non possono battere Moria, così aspettano qualcuno abbastanza forte a cui prestarle.',
+        it: 'Sono salpati con i Pirati Rolling agli ordini di Laura, e si nascondono nella foresta di Thriller Bark senza ombra, insieme alle altre vittime dell’isola. Hanno imparato che un’ombra rubata si può catturare e infilare in un corpo vivo, e ne hanno messe da parte parecchie. Da soli non possono battere Moria, così aspettano qualcuno abbastanza forte a cui prestarle.',
         en: 'They sailed with the Rolling Pirates under Lola, and they hide without shadows in the forest of Thriller Bark, with the island’s other victims. They have learned that a stolen shadow can be caught and pushed into a living body, and they have put a good many aside. They cannot beat Moria on their own, so they wait for someone strong enough to lend them to.',
       },
       status: [{ episode: 370, chapter: 476, value: 'alive' }],
@@ -940,14 +1088,16 @@ export const thrillerBark: OnePieceSaga = {
         {
           episode: 370,
           chapter: 476,
-          value: { it: 'Pirati di Rolling', en: 'Rolling Pirates' },
+          factions: ['rolling-pirates'],
+          value: { it: 'Pirati Rolling', en: 'Rolling Pirates' },
         },
         // Spoil, its president, names the association.
         {
           episode: 375,
           chapter: 483,
+          factions: ['rolling-pirates', 'thriller-bark-victims-association'],
           value: {
-            it: 'Pirati di Rolling; Associazione vittime del furto d’ombra',
+            it: 'Pirati Rolling; Associazione vittime del furto d’ombra',
             en: 'Rolling Pirates; Thriller Bark Victims’ Association',
           },
         },

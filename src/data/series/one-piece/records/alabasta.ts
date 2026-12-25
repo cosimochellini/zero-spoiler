@@ -868,6 +868,25 @@ export const alabasta: OnePieceSaga = {
             en: 'None: waits at Reverse Mountain for a crew',
           },
         },
+        // Brook's memory: "they are his crew mates" (chapter 487, #2013).
+        {
+          episode: 379,
+          chapter: 487,
+          factions: ['rumbar-pirates'],
+          value: {
+            it: 'Aspetta ai Promontori Gemelli la sua ciurma di cinquant’anni fa, i Pirati Rumbar',
+            en: 'Waits at Twin Cape for his crew of fifty years ago, the Rumbar Pirates',
+          },
+        },
+        // The crew is buried, and Brook has joined another.
+        {
+          episode: 381,
+          chapter: 489,
+          value: {
+            it: 'Nessuna: sta ai Promontori Gemelli; un tempo con i Pirati Rumbar',
+            en: 'None: at Twin Cape; once with the Rumbar Pirates',
+          },
+        },
       ],
       origin: [{ episode: 62, value: { it: 'West Blue', en: 'West Blue' } }],
     },

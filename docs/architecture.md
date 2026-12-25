@@ -867,9 +867,11 @@ every group but `independent`: the first 31 (#2006), with
 [an inventory](content-provenance/one-piece-factions.md) of their own, and each
 saga's in `<saga>.factions.ts`, as
 [the East Blue's](content-provenance/one-piece-factions-east-blue.md) (#2009),
-[the Alabasta saga's](content-provenance/one-piece-factions-alabasta.md) (#2010)
-and [the Skypiea saga's](content-provenance/one-piece-factions-skypiea.md)
-(#2011). It opens no page until #2008. Filing and opening are separate: a series
+[the Alabasta saga's](content-provenance/one-piece-factions-alabasta.md)
+(#2010), [the Skypiea saga's](content-provenance/one-piece-factions-skypiea.md)
+(#2011) and
+[the Thriller Bark saga's](content-provenance/one-piece-factions-thriller-bark.md)
+(#2013). It opens no page until #2008. Filing and opening are separate: a series
 lists `faction` in its `kinds` with its first record, and
 `features.factionPages` opens `/{series}/{locale}/factions` and
 `/{series}/{locale}/factions/{id}`, the link in the bar, the links from a
@@ -1260,17 +1262,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                     | Count                                                   |
 | ------------------------- | ------------------------------------------------------- |
-| Records                   | 799                                                     |
+| Records                   | 802                                                     |
 | Characters                | 539                                                     |
 | Devil fruits              | 128                                                     |
-| Factions                  | 53                                                      |
+| Factions                  | 56                                                      |
 | Bodies of power           | 15, with 119 seats                                      |
 | Arcs, places, ships       | 34 · 43 · 2                                             |
 | Saga modules              | 12, plus one for the devil fruits                       |
-| Line drawings             | 799, one per record, plus 451 redrawings of 253 records |
+| Line drawings             | 802, one per record, plus 451 redrawings of 253 records |
 | Chronicle stories         | 1924, for 353 characters                                |
-| Dated timelines           | 2952                                                    |
-| Affiliation steps         | 916                                                     |
+| Dated timelines           | 2953                                                    |
+| Affiliation steps         | 930                                                     |
 | Status steps              | 942                                                     |
 | Origins that link a place | 120                                                     |
 | Later visits to places    | 14                                                      |

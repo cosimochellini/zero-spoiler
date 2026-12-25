@@ -8342,6 +8342,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2133001",
       "contentSha256": "9f429aae21a2eec27aba674bc5e2a0032e6b8bfa0f1cd0286782f93c47989089"
     },
+    "en-Charlotte_Lola-2142439.json": {
+      "locale": "en",
+      "title": "Charlotte Lola",
+      "revision": 2142439,
+      "revisionDate": "2026-12-24T15:41:16Z",
+      "url": "https://onepiece.fandom.com/wiki/Charlotte_Lola",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2142439",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2142439",
+      "contentSha256": "648a5503978bcb98e29c5a1c8081b9e7d60ceeff4356dde48924c78835c6ce33"
+    },
     "en-Charlotte_Lola.json": {
       "locale": "en",
       "title": "Charlotte Lola",
@@ -11601,6 +11611,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2104139",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2104139",
       "contentSha256": "0dcb6daf6c694434f19ec9ab499f7eaf572d95cbcb74b182e4f4b74525f98633"
+    },
+    "en-Episode_379.json": {
+      "locale": "en",
+      "title": "Episode 379",
+      "revision": 1963192,
+      "revisionDate": "2023-10-03T17:47:52Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_379",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1963192",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1963192",
+      "contentSha256": "7ac5a610ab7bbb3602d64330ad59b5652029eba231b20effecdd5c2c487a2187"
     },
     "en-Episode_38.json": {
       "locale": "en",
@@ -16452,6 +16472,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2124733",
       "contentSha256": "0e602194543b9267f6a2c59cfaba1f66a6b802d9ca8d109e525e22db57480ad2"
     },
+    "en-Gecko_Pirates.json": {
+      "locale": "en",
+      "title": "Gecko Pirates",
+      "revision": 2132991,
+      "revisionDate": "2026-09-20T08:29:27Z",
+      "url": "https://onepiece.fandom.com/wiki/Gecko_Pirates",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2132991",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2132991",
+      "contentSha256": "fa9fea62141cfccac3dbb39f857659faa7df6ae1fc18c5ba7ac115ac9500f90a"
+    },
     "en-Gem-814.json": {
       "locale": "en",
       "title": "Gem",
@@ -18352,6 +18382,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2136196",
       "contentSha256": "6ab7638c8f374c2a83bda721c85e01b05ead7aab59c287adbde7c0bdd48b32b8"
     },
+    "en-Rolling_Pirates.json": {
+      "locale": "en",
+      "title": "Rolling Pirates",
+      "revision": 2135618,
+      "revisionDate": "2026-10-14T18:44:53Z",
+      "url": "https://onepiece.fandom.com/wiki/Rolling_Pirates",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2135618",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2135618",
+      "contentSha256": "d1593cc5b1d7d0be6338725dffc794e43decc56c44ea59e0d2af9f4eff1169da"
+    },
     "en-Roronoa_Zoro.json": {
       "locale": "en",
       "title": "Roronoa Zoro",
@@ -18411,6 +18451,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&redirects=1&format=json&formatversion=2&titles=Saint%20Shalria",
       "contentSha256": "1e208fb8350f145bacf5029e973869139600329c2a6522f83a19b721f1b642a7",
       "locale": "en"
+    },
+    "en-Rumbar_Pirates.json": {
+      "locale": "en",
+      "title": "Rumbar Pirates",
+      "revision": 2122201,
+      "revisionDate": "2026-06-19T20:02:29Z",
+      "url": "https://onepiece.fandom.com/wiki/Rumbar_Pirates",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2122201",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2122201",
+      "contentSha256": "3370617405445ff7a9697d76e56f6201c278d9760f2e0ec084d32fd969402d5a"
     },
     "en-Ryuboshi.json": {
       "locale": "en",
@@ -18691,6 +18741,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2134831",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2134831",
       "contentSha256": "7907a3e374294b24f298dee1b2412bda8e369168dc19573f66ebecab41a3eaac"
+    },
+    "en-Shimotsuki_Family.json": {
+      "locale": "en",
+      "title": "Shimotsuki Family",
+      "revision": 2133047,
+      "revisionDate": "2026-09-20T13:53:45Z",
+      "url": "https://onepiece.fandom.com/wiki/Shimotsuki_Family",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2133047",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2133047",
+      "contentSha256": "71dc0b03a0e193b3b232e8abb0d9762b8f9568e1690c4ce472f65b47c98de779"
     },
     "en-Shimotsuki_Kouzaburou.json": {
       "locale": "en",
@@ -19061,6 +19121,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2097466",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2097466",
       "contentSha256": "defdcbacdf861fb80fffe166846c53f13bbcfcdb1a58dad6227431d989270655"
+    },
+    "en-Thriller_Bark_Victim's_Association.json": {
+      "locale": "en",
+      "title": "Thriller Bark Victim's Association",
+      "revision": 2129870,
+      "revisionDate": "2026-08-21T01:05:10Z",
+      "url": "https://onepiece.fandom.com/wiki/Thriller_Bark_Victim's_Association",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2129870",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2129870",
+      "contentSha256": "44f7a80f96bcbba78a675e745ee690f224774f6ae29dc721be5fa7a0d0f15a20"
     },
     "en-Tokikake-821.json": {
       "locale": "en",
@@ -48802,6 +48872,26 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2129380",
       "contentSha256": "4eae0d09a92179c5e9f701a1911d781e45a432d4c87c92386c2e808b8022901c"
     },
+    "it-Associazione_vittime_del_furto_d'ombra.json": {
+      "locale": "it",
+      "title": "Associazione vittime del furto d'ombra",
+      "revision": 338831,
+      "revisionDate": "2023-02-15T13:12:08Z",
+      "url": "https://onepiece.fandom.com/it/wiki/Associazione_vittime_del_furto_d'ombra",
+      "revisionUrl": "https://onepiece.fandom.com/it/index.php?oldid=338831",
+      "apiUrl": "https://onepiece.fandom.com/it/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=338831",
+      "contentSha256": "ff9507b67d21b64a020a939dbf810eb2515535b65deafd18faf2e50079d5fcbd"
+    },
+    "it-Capitolo_483.json": {
+      "locale": "it",
+      "title": "Capitolo 483",
+      "revision": 327629,
+      "revisionDate": "2022-03-29T08:54:52Z",
+      "url": "https://onepiece.fandom.com/it/wiki/Capitolo_483",
+      "revisionUrl": "https://onepiece.fandom.com/it/index.php?oldid=327629",
+      "apiUrl": "https://onepiece.fandom.com/it/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=327629",
+      "contentSha256": "35206cdbb4c74e52d3e513aff3e79a9b5eed5b59c320d60edf674550bdad4cca"
+    },
     "it-Episodio_1.json": {
       "locale": "it",
       "title": "Episodio 1",
@@ -48871,6 +48961,16 @@
       "revisionUrl": "https://onepiece.fandom.com/it/index.php?oldid=326675",
       "apiUrl": "https://onepiece.fandom.com/it/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=326675",
       "contentSha256": "9fe9276c78979188d9dafa2f92f77b7a57465c3b17c36a11c843753aa5c91ecd"
+    },
+    "it-Episodio_379.json": {
+      "locale": "it",
+      "title": "Episodio 379",
+      "revision": 251171,
+      "revisionDate": "2018-02-25T17:28:09Z",
+      "url": "https://onepiece.fandom.com/it/wiki/Episodio_379",
+      "revisionUrl": "https://onepiece.fandom.com/it/index.php?oldid=251171",
+      "apiUrl": "https://onepiece.fandom.com/it/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=251171",
+      "contentSha256": "c0921ed0b364359f8c097158690e8bab4d5d0245aa29c82d4c5a6ee478450885"
     },
     "it-Episodio_54.json": {
       "locale": "it",
@@ -48951,6 +49051,26 @@
       "revisionUrl": "https://onepiece.fandom.com/it/index.php?oldid=372825",
       "apiUrl": "https://onepiece.fandom.com/it/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=372825",
       "contentSha256": "d1815dde96581ff28d252fe2b0b11de6fe607e26d3e17a00b231187c14b97f57"
+    },
+    "it-Pirati_Rolling.json": {
+      "locale": "it",
+      "title": "Pirati Rolling",
+      "revision": 343479,
+      "revisionDate": "2023-05-16T14:15:46Z",
+      "url": "https://onepiece.fandom.com/it/wiki/Pirati_Rolling",
+      "revisionUrl": "https://onepiece.fandom.com/it/index.php?oldid=343479",
+      "apiUrl": "https://onepiece.fandom.com/it/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=343479",
+      "contentSha256": "2e3af28e1756bc9865ce208e431594b0fbd630fba0b72270da596555d3c37044"
+    },
+    "it-Pirati_Rumbar.json": {
+      "locale": "it",
+      "title": "Pirati Rumbar",
+      "revision": 303745,
+      "revisionDate": "2020-11-25T14:53:55Z",
+      "url": "https://onepiece.fandom.com/it/wiki/Pirati_Rumbar",
+      "revisionUrl": "https://onepiece.fandom.com/it/index.php?oldid=303745",
+      "apiUrl": "https://onepiece.fandom.com/it/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=303745",
+      "contentSha256": "e5b07d2f568cc6d3fe8ee8e5fbeb887eb6363d889fd484a9340480e420a52858"
     },
     "it-Tama.json": {
       "locale": "it",

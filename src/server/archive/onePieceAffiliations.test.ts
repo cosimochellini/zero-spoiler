@@ -135,8 +135,8 @@ const MOVED: Moved[] = [
     'lola',
     797,
     835,
-    'Rolling Pirates, captain',
-    'Rolling Pirates, daughter of Big Mom',
+    'Rolling Pirates, captain; Thriller Bark Victims’ Association',
+    'Rolling Pirates, daughter of Big Mom; Thriller Bark Victims’ Association',
   ],
   [
     'shiryu',

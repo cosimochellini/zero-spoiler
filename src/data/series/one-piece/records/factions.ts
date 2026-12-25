@@ -2,6 +2,7 @@ import { ALABASTA_CREWS } from './alabasta.factions'
 import { EAST_BLUE_GROUPS } from './east-blue.factions'
 import type { OnePieceEntity } from './saga'
 import { SKYPIEA_GROUPS } from './skypiea.factions'
+import { THRILLER_BARK_GROUPS } from './thriller-bark.factions'
 
 /**
  * One Piece's factions (#2006): one record per group of
@@ -243,6 +244,7 @@ export const THRILLER_BARK_FACTIONS: OnePieceEntity[] = [
     },
     visual: { art: 'thriller-bark-pirates', tint: 'lavender' },
   },
+  ...THRILLER_BARK_GROUPS,
 ]
 
 /** Named between Sabaody and Amazon Lily. */

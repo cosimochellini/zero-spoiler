@@ -25,6 +25,7 @@ import {
 import { bookmarkAt } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 import { SKYPIEA_FACTIONS } from '~/test/skypieaFactions'
+import { THRILLER_BARK_FACTIONS } from '~/test/thrillerBarkFactions'
 
 import { factionIndex } from './factions.server'
 
@@ -78,6 +79,7 @@ const SAGAS: SagaFactionPins[] = [
   EAST_BLUE_FACTIONS,
   ALABASTA_FACTIONS,
   SKYPIEA_FACTIONS,
+  THRILLER_BARK_FACTIONS,
 ]
 
 const GATES = [...FIRST_GATES, ...SAGAS.flatMap(({ gates }) => gates)]
@@ -248,7 +250,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
   'thriller-bark-pirates': [
     ['perona', [349], [455]],
     ['absalom', [349, 917], [455, 925]],
-    ['gecko-moria', [349, 490], [455, 581]],
+    ['gecko-moria', [349], [455]],
   ],
   'supernovae': [
     ['monkey-d-luffy', [392], [498]],

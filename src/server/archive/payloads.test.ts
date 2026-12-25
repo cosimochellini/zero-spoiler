@@ -773,10 +773,11 @@ describe('a faction label', () => {
     )
     // Three reasons. The sweep's bookmarks fall outside the short stretch an
     // open eater stands in Baroque Works, the Bliking Pirates, Galley-La, the
-    // laboratory or God's Army, in both units: their eaters' next entries tag
+    // laboratory, God's Army or the Rumbar Pirates, in both units: their eaters' next entries tag
     // them otherwise. No open eater ever stands in the East Blue's crews, the
     // rebel army, the giants' crew, the Nefertari family, the duck squad, the
     // salvagers' of Jaya and their alliance, the White Berets, the Shandia,
+    // the Rolling Pirates, the Victims' Association of Thriller Bark,
     // the Roger Pirates, the Five Elders or the Red Hair Pirates, so the fruit
     // album never groups them. The Supernovas are a body no affiliation tags,
     // being one is no allegiance. A faction added to this list needs a reason.
@@ -798,11 +799,14 @@ describe('a faction label', () => {
         'punk-hazard-laboratory',
         'red-hair-pirates',
         'roger-pirates',
+        'rolling-pirates',
+        'rumbar-pirates',
         'saruyama-alliance',
         'shandia',
         'shoujou-pirates',
         'super-spot-billed-duck-squad',
         'supernovae',
+        'thriller-bark-victims-association',
         'usopp-pirates',
         'white-berets',
       ]),
