@@ -8,6 +8,10 @@ import {
 } from './east-blue.factions'
 import { skypieaFactionArt } from './skypiea.factions'
 import { thrillerBarkFactionArt } from './thriller-bark.factions'
+import {
+  waterSevenFactionArt,
+  waterSevenFactionRedrawn,
+} from './water-seven.factions'
 
 /** The factions' drawings, one object or emblem each, with no lettering. */
 export const factionArt = {
@@ -1002,6 +1006,7 @@ export const factionArt = {
   ...eastBlueFactionArt,
   ...alabastaFactionArt,
   ...skypieaFactionArt,
+  ...waterSevenFactionArt,
   ...thrillerBarkFactionArt,
 } satisfies Drawings
 
@@ -1339,4 +1344,5 @@ export const factionRedrawn: Redrawings = {
     },
   ],
   ...eastBlueFactionRedrawn,
+  ...waterSevenFactionRedrawn,
 }

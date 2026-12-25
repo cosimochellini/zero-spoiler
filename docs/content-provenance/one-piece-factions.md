@@ -4,7 +4,8 @@ The first 31 records of `src/data/series/one-piece/records/factions.ts`; each
 saga adds its own (#2009 to #2019),
 [the East Blue saga](one-piece-factions-east-blue.md),
 [the Alabasta saga](one-piece-factions-alabasta.md),
-[the Skypiea saga](one-piece-factions-skypiea.md) and
+[the Skypiea saga](one-piece-factions-skypiea.md),
+[the Water Seven saga](one-piece-factions-water-seven.md) and
 [the Thriller Bark saga](one-piece-factions-thriller-bark.md) among them. They
 were every group of `src/i18n/dictionaries/one-piece/factions.ts` but
 `independent`. Read through the English One Piece MediaWiki API at the revisions
@@ -179,8 +180,9 @@ both media 5 current and 0 former.
 
 ### Marines
 
-With the members of [the East Blue saga](one-piece-factions-east-blue.md), at
-the end of both media 25 current and 5 former.
+With the members of [the East Blue saga](one-piece-factions-east-blue.md) and T
+Bone, of [the Water Seven saga](one-piece-factions-water-seven.md), at the end
+of both media 25 current and 6 former.
 
 | Member               | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | -------------------- | -------------: | --------------: | -------------: | --------------: |
@@ -255,8 +257,9 @@ and 11.
 
 ### World Government
 
-At the end of the anime 7 current and 1 former; of the manga (chapter 1172) 7
-and 1.
+With the members of [the Water Seven saga](one-piece-factions-water-seven.md),
+at the end of the anime 11 current and 2 former; of the manga (chapter 1172) 11
+and 2.
 
 | Member   | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | -------- | -------------: | --------------: | -------------: | --------------: |
@@ -298,8 +301,9 @@ end of both media 7 current and 2 former.
 
 ### Whitebeard Pirates
 
-At the end of the anime 3 current and 3 former; of the manga (chapter 1172) 4
-and 3.
+With Thatch, of [the Water Seven saga](one-piece-factions-water-seven.md), at
+the end of the anime 3 current and 4 former; of the manga (chapter 1172) 4
+and 4.
 
 | Member         | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | -------------- | -------------: | --------------: | -------------: | --------------: |
@@ -332,8 +336,9 @@ and 0.
 
 ### Galley-La Company
 
-At the end of the anime 4 current and 3 former; of the manga (chapter 1172) 4
-and 3.
+With Zambai, of [the Water Seven saga](one-piece-factions-water-seven.md), for
+chapter readers alone, at the end of the anime 4 current and 3 former; of the
+manga (chapter 1172) 5 and 3.
 
 | Member       | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | ------------ | -------------: | --------------: | -------------: | --------------: |
@@ -347,8 +352,9 @@ and 3.
 
 ### Cipher Pol 9
 
-At the end of the anime 1 current and 9 former; of the manga (chapter 1172) 1
-and 9.
+With Hattori, of [the Water Seven saga](one-piece-factions-water-seven.md), at
+the end of the anime 1 current and 10 former; of the manga (chapter 1172) 1
+and 10.
 
 | Member    | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | --------- | -------------: | --------------: | -------------: | --------------: |
@@ -514,8 +520,9 @@ of the anime 9 current and 5 former; of the manga (chapter 1172) 9 and 5.
 
 ### Cipher Pol 0
 
-At the end of the anime 7 current and 0 former; of the manga (chapter 1172) 7
-and 0.
+With Spandam and Hattori, of
+[the Water Seven saga](one-piece-factions-water-seven.md), at the end of the
+anime 9 current and 0 former; of the manga (chapter 1172) 9 and 0.
 
 | Member   | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | -------- | -------------: | --------------: | -------------: | --------------: |
@@ -641,12 +648,12 @@ faction's list is short, except where its saga's issue has landed:
 
 | Faction                            | Named in the text, not tagged                                                                                       |
 | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
-| Marines                            | Gion, Guillotine, Hound, Pomsky, Red King, Sentomaru, T Bone, Tokikake, Tosa, Urban                                 |
+| Marines                            | Gion, Guillotine, Hound, Pomsky, Red King, Sentomaru, Tokikake, Tosa, Urban                                         |
 | Straw Hat Pirates                  | Surume, Zeus                                                                                                        |
-| World Government                   | Alpha, Baskerville, Corgi, Nefertari Lili, Oimo and Kashi                                                           |
+| World Government                   | Alpha, Nefertari Lili                                                                                               |
 | Kingdom of Alabasta                | Nefertari Lili                                                                                                      |
-| Whitebeard Pirates                 | Kozuki Oden, Thatch, Vista (anime side)                                                                             |
-| Cipher Pol 0                       | Guernica, Hattori, Maha, Spandam, Stussy                                                                            |
+| Whitebeard Pirates                 | Kozuki Oden, Vista (anime side)                                                                                     |
+| Cipher Pol 0                       | Guernica, Maha, Stussy                                                                                              |
 | Revolutionary Army                 | Ginny, Hack                                                                                                         |
 | Kuja Pirates                       | Bacura, Salome                                                                                                      |
 | Big Mom Pirates                    | Bobbin, Charlotte Flampe, Charlotte Nusstorte, Napoleon, Prometheus, Randolph, Zeus                                 |
