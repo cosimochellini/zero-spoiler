@@ -1,6 +1,6 @@
 import { fishManIslandChronicles } from './fish-man-island.chronicle'
 import { fishManIslandRelationships } from './fish-man-island.relationships'
-import type { OnePieceSaga } from './saga'
+import type { OnePieceAffiliation, OnePieceSaga } from './saga'
 
 /**
  * The Fish-Man Island saga, episodes 517 to 574: two years later, ten
@@ -52,6 +52,22 @@ const JAILED_OFFICER_ROLE = {
   it: 'Ufficiale della Nuova Banda degli Uomini-Pesce, in prigione',
   en: 'Officer of the New Fish-Man Pirates, imprisoned',
 }
+
+/** What the four officers share, from the captions of 539 to the cell. */
+const OFFICER_STEPS: OnePieceAffiliation[] = [
+  {
+    episode: 539,
+    chapter: 620,
+    factions: ['new-fish-man-pirates'],
+    value: NEW_FISH_MAN_OFFICER,
+  },
+  {
+    episode: 569,
+    chapter: 649,
+    factions: ['new-fish-man-pirates'],
+    value: JAILED_OFFICER,
+  },
+]
 
 export const fishManIsland: OnePieceSaga = {
   name: {
@@ -1280,20 +1296,7 @@ export const fishManIsland: OnePieceSaga = {
         // with Hody and the other leaders after the battle.
         { episode: 569, chapter: 649, value: 'imprisoned' },
       ],
-      affiliation: [
-        {
-          episode: 539,
-          chapter: 620,
-          factions: ['new-fish-man-pirates'],
-          value: NEW_FISH_MAN_OFFICER,
-        },
-        {
-          episode: 569,
-          chapter: 649,
-          factions: ['new-fish-man-pirates'],
-          value: JAILED_OFFICER,
-        },
-      ],
+      affiliation: OFFICER_STEPS,
       // Jinbe's flashback shows the officers growing up in the Fish-Man
       // District in ch 622, ep 541.
       origin: [
@@ -1321,20 +1324,7 @@ export const fishManIsland: OnePieceSaga = {
         // with Hody and the other leaders after the battle.
         { episode: 569, chapter: 649, value: 'imprisoned' },
       ],
-      affiliation: [
-        {
-          episode: 539,
-          chapter: 620,
-          factions: ['new-fish-man-pirates'],
-          value: NEW_FISH_MAN_OFFICER,
-        },
-        {
-          episode: 569,
-          chapter: 649,
-          factions: ['new-fish-man-pirates'],
-          value: JAILED_OFFICER,
-        },
-      ],
+      affiliation: OFFICER_STEPS,
       // Jinbe's flashback shows the officers growing up in the Fish-Man
       // District in ch 622, ep 541.
       origin: [
@@ -1377,18 +1367,7 @@ export const fishManIsland: OnePieceSaga = {
           factions: ['new-fish-man-pirates'],
           value: NEW_FISH_MAN_PIRATES,
         },
-        {
-          episode: 539,
-          chapter: 620,
-          factions: ['new-fish-man-pirates'],
-          value: NEW_FISH_MAN_OFFICER,
-        },
-        {
-          episode: 569,
-          chapter: 649,
-          factions: ['new-fish-man-pirates'],
-          value: JAILED_OFFICER,
-        },
+        ...OFFICER_STEPS,
       ],
       // Jinbe's flashback shows the officers growing up in the Fish-Man
       // District in ch 622, ep 541.
@@ -1432,18 +1411,7 @@ export const fishManIsland: OnePieceSaga = {
           factions: ['new-fish-man-pirates'],
           value: NEW_FISH_MAN_PIRATES,
         },
-        {
-          episode: 539,
-          chapter: 620,
-          factions: ['new-fish-man-pirates'],
-          value: NEW_FISH_MAN_OFFICER,
-        },
-        {
-          episode: 569,
-          chapter: 649,
-          factions: ['new-fish-man-pirates'],
-          value: JAILED_OFFICER,
-        },
+        ...OFFICER_STEPS,
       ],
       // Jinbe's flashback shows the officers growing up in the Fish-Man
       // District in ch 622, ep 541.
