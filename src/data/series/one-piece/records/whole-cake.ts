@@ -374,7 +374,7 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 834,
       name: { it: 'Charlotte Chiffon', en: 'Charlotte Chiffon' },
       summary: {
-        it: 'Una figlia di Big Mom sposata al capo dei Fire Tank, con un figlio piccolo e un carattere che fa paura anche agli uomini del marito.',
+        it: 'Una figlia di Big Mom sposata al capo dei Firetank, con un figlio piccolo e un carattere che fa paura anche agli uomini del marito.',
         en: 'A daughter of Big Mom married to the captain of the Fire Tank Pirates, with a small son and a temper even her husband’s men are afraid of.',
       },
       visual: { art: 'charlotte-chiffon', tint: 'pink' },
@@ -685,7 +685,7 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 825,
       name: { it: 'Gotti', en: 'Gotti' },
       summary: {
-        it: 'Un enorme pirata dei Fire Tank con una mitragliatrice a tre canne al posto del braccio destro, che si scaglia contro chi insulta un compagno e trema davanti a una donna sola.',
+        it: 'Un enorme pirata dei Firetank con una mitragliatrice a tre canne al posto del braccio destro, che si scaglia contro chi insulta un compagno e trema davanti a una donna sola.',
         en: 'A huge Fire Tank Pirate with a three-barrelled gun for a right arm, who flies at anyone who insults a crewmate and trembles before one woman alone.',
       },
       visual: { art: 'gotti', tint: 'green' },
@@ -1247,7 +1247,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'vito': {
       relationships: wholeCakeRelationships.vito,
-      role: { it: 'Pirata dei Fire Tank', en: 'Fire Tank Pirates crewman' },
+      role: { it: 'Pirata dei Firetank', en: 'Fire Tank Pirates crewman' },
       log: {
         it: 'Fa parte della ciurma di Capone Bege e accende il sigaro al capo senza che glielo chieda. Ha una lingua lunghissima che gli pende dalla bocca e mette a disagio chi gli parla. Sulla nave segue Sanji ovunque per parlargli di un fumetto del giornale in cui il Germa 66 combatte l’eroe, e lui tifa per i cattivi. Quando Sanji gli dice che con loro non ha niente a che fare e lo caccia, Gotti punta l’arma su Sanji e Vito cerca di calmarlo.',
         en: 'He belongs to Capone Bege’s crew and lights the boss’s cigar without being asked. He has a very long tongue that hangs out of his mouth and puts people off. On the ship he follows Sanji everywhere to talk about a comic strip in the paper where the Germa 66 fight the hero, and he is on the villains’ side. When Sanji says he has nothing to do with them and throws him out, Gotti aims his gun at Sanji, and Vito tries to calm him down.',
@@ -1256,7 +1256,7 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 785,
-          value: { it: 'Pirati Fire Tank', en: 'Fire Tank Pirates' },
+          value: { it: 'Pirati Firetank', en: 'Fire Tank Pirates' },
         },
       ],
     },
@@ -1733,7 +1733,7 @@ export const wholeCake: OnePieceSaga = {
           episode: 795,
           chapter: 834,
           value: {
-            it: 'Pirati Fire Tank, moglie di Bege; figlia di Big Mom',
+            it: 'Pirati Firetank, moglie di Bege; figlia di Big Mom',
             en: 'Fire Tank Pirates, Bege’s wife; Big Mom’s daughter',
           },
         },
@@ -2326,18 +2326,18 @@ export const wholeCake: OnePieceSaga = {
       relationships: wholeCakeRelationships.gotti,
       chronicle: wholeCakeChronicles.gotti,
       role: {
-        it: 'Sicario dei Pirati Fire Tank',
+        it: 'Sicario dei Pirati Firetank',
         en: 'Fire Tank Pirates hit man',
       },
       log: {
-        it: 'Naviga con i Pirati Fire Tank ed è un omone con l’avambraccio destro sostituito da una mitragliatrice a tre canne, che spara tirando una catena. Chi manca di rispetto a un compagno deve vedersela con lui. Una sola donna a bordo riesce a bloccarlo e a trascinarlo via per un orecchio.',
+        it: 'Naviga con i Pirati Firetank ed è un omone con l’avambraccio destro sostituito da una mitragliatrice a tre canne, che spara tirando una catena. Chi manca di rispetto a un compagno deve vedersela con lui. Una sola donna a bordo riesce a bloccarlo e a trascinarlo via per un orecchio.',
         en: 'He sails with the Fire Tank Pirates, a very big man whose right forearm has been replaced by a three-barrelled gun fired with a pull chain. Anyone who is rude to a crewmate has him to deal with. One woman on board can stop him and drag him off by the ear.',
       },
       status: [{ episode: 783, value: 'alive' }],
       affiliation: [
         {
           episode: 783,
-          value: { it: 'Pirati Fire Tank', en: 'Fire Tank Pirates' },
+          value: { it: 'Pirati Firetank', en: 'Fire Tank Pirates' },
         },
       ],
       epithet: [

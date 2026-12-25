@@ -1567,7 +1567,7 @@ export const summitWarChronicles = {
       value: {
         title: { it: 'Nella baia ghiacciata', en: 'Into the frozen bay' },
         body: {
-          it: 'La nave di Squardo è una delle quarantatré che rispondono alla chiamata di [[edward-newgate|Barbabianca]] e arrivano a Marineford per salvare [[portgas-d-ace|Ace]]. I loro capitani sono fra i più temuti del Nuovo Mondo, e Squardo, il Ragno di Mare, è uno di loro. Quando [[kuzan|Aokiji]] congela la baia e la battaglia scoppia sul ghiaccio, Squardo manda all’attacco i suoi uomini.',
+          it: 'La nave di Squardo è una delle quarantatré che rispondono alla chiamata di [[edward-newgate|Barbabianca]] e arrivano a Marineford per salvare [[portgas-d-ace|Ace]]. I loro capitani sono fra i più temuti del Nuovo Mondo, e Squardo, l’Aracnovortice, è uno di loro. Quando [[kuzan|Aokiji]] congela la baia e la battaglia scoppia sul ghiaccio, Squardo manda all’attacco i suoi uomini.',
           en: 'Squard’s ship is one of the forty-three that answer [[edward-newgate|Whitebeard]]’s call and sail to Marineford to save [[portgas-d-ace|Ace]]. Their captains are among the most feared in the New World, and Squard, the Maelstrom Spider, is one of them. When [[kuzan|Aokiji]] freezes the bay and the battle breaks out on the ice, Squard sends his men to charge.',
         },
       },
@@ -1600,7 +1600,7 @@ export const summitWarChronicles = {
       value: {
         title: { it: 'Per rimediare', en: 'To make amends' },
         body: {
-          it: '[[marco|Marco]] ha detto a Squardo che piangere non rimedia a niente. Adesso Squardo lancia una nave a pale nella piazza di Marineford con la sua ciurma, i Pirati del Ragno di Mare, pronto a trattenere la Marina mentre gli altri fuggono: non ha altro modo per perdonarsi. [[edward-newgate|Barbabianca]] ferma la nave con una mano. Non lascerà che un suo figlio butti via la vita. Poi ordina a tutta la ciurma di ritirarsi.',
+          it: '[[marco|Marco]] ha detto a Squardo che piangere non rimedia a niente. Adesso Squardo lancia una nave a pale nella piazza di Marineford con la sua ciurma, i Pirati dell’Aracnovortice, pronto a trattenere la Marina mentre gli altri fuggono: non ha altro modo per perdonarsi. [[edward-newgate|Barbabianca]] ferma la nave con una mano. Non lascerà che un suo figlio butti via la vita. Poi ordina a tutta la ciurma di ritirarsi.',
           en: '[[marco|Marco]] has told Squard that crying will not set anything right. Now Squard drives a paddle ship into the Marineford plaza with his crew, the Maelstrom Spider Pirates, ready to hold the Marines off while the others escape: he cannot forgive himself any other way. [[edward-newgate|Whitebeard]] stops the ship with one hand. He will not let a son of his throw his life away. Then he orders the whole crew to retreat.',
         },
       },

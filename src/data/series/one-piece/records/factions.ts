@@ -3,6 +3,7 @@ import { EAST_BLUE_GROUPS } from './east-blue.factions'
 import { FISH_MAN_ISLAND_GROUPS } from './fish-man-island.factions'
 import type { OnePieceEntity } from './saga'
 import { SKYPIEA_GROUPS } from './skypiea.factions'
+import { SUMMIT_WAR_GROUPS } from './summit-war.factions'
 import { THRILLER_BARK_GROUPS } from './thriller-bark.factions'
 import { WATER_SEVEN_GROUPS } from './water-seven.factions'
 
@@ -279,6 +280,7 @@ export const SUMMIT_WAR_FACTIONS: OnePieceEntity[] = [
     visual: { art: 'kuja-pirates', tint: 'pink' },
   },
   ...EAST_BLUE_GROUPS.summitWar,
+  ...SUMMIT_WAR_GROUPS,
 ]
 
 /** Named on Fish-Man Island. */

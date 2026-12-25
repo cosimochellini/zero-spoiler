@@ -163,7 +163,7 @@ const MOVED: Moved[] = [
     'wadatsumi',
     790,
     830,
-    'Flying Pirates, Vander Decken’s underling',
+    'Flying Pirates, Vander Decken’s underling; banished from Fish-Man Island',
     'Sun Pirates',
   ],
   [
@@ -173,7 +173,13 @@ const MOVED: Moved[] = [
     'Sun Pirates, doctor',
     'Sun Pirates, vice captain, under Big Mom',
   ],
-  ['x-drake', 957, 956, 'Beasts Pirates, Tobiroppo', 'Marines, SWORD captain'],
+  [
+    'x-drake',
+    957,
+    956,
+    'Beasts Pirates, Tobiroppo; Drake Pirates, captain',
+    'Marines, SWORD captain',
+  ],
   ['t-bone', 1116, 1082, 'Marines, captain', 'Marines, vice admiral'],
   ['jabra', 1117, 1083, 'Cipher Pol 9', 'Cipher Pol 0'],
   ['kumadori', 1117, 1083, 'Cipher Pol 9', 'Cipher Pol 0'],

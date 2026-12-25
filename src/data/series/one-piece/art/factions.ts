@@ -8,6 +8,7 @@ import {
 } from './east-blue.factions'
 import { fishManIslandFactionArt } from './fish-man-island.factions'
 import { skypieaFactionArt } from './skypiea.factions'
+import { summitWarFactionArt } from './summit-war.factions'
 import { thrillerBarkFactionArt } from './thriller-bark.factions'
 import {
   waterSevenFactionArt,
@@ -1007,6 +1008,7 @@ export const factionArt = {
   ...eastBlueFactionArt,
   ...alabastaFactionArt,
   ...skypieaFactionArt,
+  ...summitWarFactionArt,
   ...waterSevenFactionArt,
   ...thrillerBarkFactionArt,
   ...fishManIslandFactionArt,

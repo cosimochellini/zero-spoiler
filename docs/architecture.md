@@ -873,7 +873,9 @@ saga's in `<saga>.factions.ts`, as
 [the Water Seven saga's](content-provenance/one-piece-factions-water-seven.md)
 (#2012),
 [the Thriller Bark saga's](content-provenance/one-piece-factions-thriller-bark.md)
-(#2013) and
+(#2013),
+[the Summit War saga's](content-provenance/one-piece-factions-summit-war.md)
+(#2014) and
 [the Fish-Man Island saga's](content-provenance/one-piece-factions-fish-man-island.md)
 (#2015). It opens no page until #2008. Filing and opening are separate: a series
 lists `faction` in its `kinds` with its first record, and
@@ -1266,17 +1268,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                     | Count                                                   |
 | ------------------------- | ------------------------------------------------------- |
-| Records                   | 811                                                     |
+| Records                   | 826                                                     |
 | Characters                | 539                                                     |
 | Devil fruits              | 128                                                     |
-| Factions                  | 65                                                      |
+| Factions                  | 80                                                      |
 | Bodies of power           | 15, with 119 seats                                      |
 | Arcs, places, ships       | 34 · 43 · 2                                             |
 | Saga modules              | 12, plus one for the devil fruits                       |
-| Line drawings             | 811, one per record, plus 452 redrawings of 254 records |
+| Line drawings             | 826, one per record, plus 452 redrawings of 254 records |
 | Chronicle stories         | 1924, for 353 characters                                |
-| Dated timelines           | 2964                                                    |
-| Affiliation steps         | 963                                                     |
+| Dated timelines           | 2971                                                    |
+| Affiliation steps         | 975                                                     |
 | Status steps              | 942                                                     |
 | Origins that link a place | 120                                                     |
 | Later visits to places    | 14                                                      |
@@ -1310,7 +1312,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Saga modules           | 6                                                                                       |
 | Line drawings          | 478, one per record and 6 for the seasons' headings, plus 304 redrawings of 216 records |
 | Chronicle stories      | 2828, for 319 characters                                                                |
-| Dated timelines        | 1674                                                                                    |
+| Dated timelines        | 1680                                                                                    |
 | Affiliation steps      | 407                                                                                     |
 | Status steps           | 649                                                                                     |
 | Later visits to places | 50                                                                                      |

@@ -46,17 +46,23 @@ const readers = {
 /** A count where a line changes, what it says there and its groups. */
 type Told = [count: number, line: LocalizedText, groups: string[]]
 
-/** A dated field at one count, none while the record is closed. */
+/** A field at one count, none while the record is closed. */
 function lineAt(
   reader: Reader,
   id: string,
   field: 'affiliation' | 'role',
 ): [LocalizedText, string[]] | undefined {
   const record = recordIn(archive, id)
+  if (!reader.sees(record)) {
+    return
+  }
+  // A single role carries no date: it opens with the record.
   const line =
-    reader.sees(record) ? archive.latestOf(reader, record, field) : undefined
+    field === 'role' ?
+      archive.roleOf(reader, record)
+    : archive.latestOf(reader, record, field)
 
-  if (line === undefined || typeof line === 'string') {
+  if (line === undefined) {
     return
   }
   const groups =
@@ -64,7 +70,7 @@ function lineAt(
   return [line, groups ?? []]
 }
 
-/** Every change of a dated field, read count by count. */
+/** Every change of a field, read count by count. */
 function told(
   id: string,
   field: 'affiliation' | 'role',
@@ -426,7 +432,7 @@ const AFFILIATIONS: Record<string, Step[]> = {
     ],
   ],
   'jinbe': [
-    [430, 528, ['Flotta dei Sette', 'Seven Warlords of the Sea']],
+    [430, 528, ['Flotta dei Sette', 'Seven Warlords of the Sea'], 'warlords'],
     [466, 557, ['Ex membro della Flotta dei Sette', 'Former Warlord']],
     [
       540,
@@ -454,7 +460,12 @@ const AFFILIATIONS: Record<string, Step[]> = {
         'Former captain of the Sun Pirates; former Warlord',
       ],
     ],
-    [980, 976, ['Pirati di Cappello di Paglia', 'Straw Hat Pirates']],
+    [
+      980,
+      976,
+      ['Pirati di Cappello di Paglia', 'Straw Hat Pirates'],
+      'straw-hat-pirates',
+    ],
   ],
   'arlong': [
     [
@@ -537,6 +548,16 @@ const OFFICER_IN_PRISON: Line = [
 ]
 
 const ROLES: Record<string, Step[]> = {
+  'hammond': [
+    [
+      527,
+      610,
+      [
+        'Combattente della Nuova Banda degli Uomini-Pesce',
+        'Combatant of the New Fish-Man Pirates',
+      ],
+    ],
+  ],
   'vander-decken-ix': [
     [
       529,
@@ -778,15 +799,6 @@ describe('the affiliations and roles of the Fish-Man Island saga’s characters'
     expect(text?.en).toContain(says[1])
     expect(text?.it).not.toContain(never[0])
     expect(text?.en).not.toContain(never[1])
-  })
-
-  it('tell the undated role of Hammond', () => {
-    expect(archive.dossierOf(recordIn(archive, 'hammond'))?.role).toStrictEqual(
-      {
-        it: 'Combattente della Nuova Banda degli Uomini-Pesce',
-        en: 'Combatant of the New Fish-Man Pirates',
-      },
-    )
   })
 
   it('name the crew of Hody Jones one way in Italian', () => {

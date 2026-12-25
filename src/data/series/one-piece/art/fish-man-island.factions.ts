@@ -34,7 +34,7 @@ export const fishManIslandFactionArt = {
   // The sea monster Hammond rides when he stops the crew. Chapter 607 has the
   // giraffe; the page of episode 527 has only “one of the sea-beasts”. Its
   // patches are in the crew’s colour. How it is built below the neck is not
-  // told, so it rises out of the frame.
+  // told, so it rises out of the frame. The dash on the muzzle is a nostril.
   'new-fish-man-pirates': [
     { d: 'M58 200 C58 160 62 120 72 82 M116 200 C112 160 108 124 110 88' },
     {
@@ -47,7 +47,7 @@ export const fishManIslandFactionArt = {
     },
     { d: 'M24 74 l5 2', role: 'soft' },
     {
-      d: 'M74 98 L88 94 L92 108 L78 114 Z M98 90 L106 92 L106 106 L99 104 Z M70 124 L82 122 L86 138 L68 142 Z M94 116 L107 114 L109 132 L96 134 Z M66 154 L82 150 L84 168 L64 172 Z M92 146 L110 144 L112 162 L95 166 Z M64 184 L80 180 L82 200 M92 178 L112 176 M92 178 L94 200 M84 56 L96 58 L94 70 L82 68 Z',
+      d: 'M74 98 L88 94 L92 108 L78 114 Z M98 90 L106 92 L106 106 L99 104 Z M70 124 L82 122 L86 138 L68 142 Z M94 116 L107 114 L109 132 L96 134 Z M66 154 L82 150 L84 168 L64 172 Z M92 146 L110 144 L112 162 L95 166 Z M64 184 L80 180 L82 200 M92 178 L112 176 M92 178 L94 200',
       role: 'accent',
     },
     {

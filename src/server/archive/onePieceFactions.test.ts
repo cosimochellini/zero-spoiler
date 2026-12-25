@@ -26,6 +26,7 @@ import { FISH_MAN_ISLAND_FACTIONS } from '~/test/fishManIslandFactions'
 import { bookmarkAt } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 import { SKYPIEA_FACTIONS } from '~/test/skypieaFactions'
+import { SUMMIT_WAR_FACTIONS } from '~/test/summitWarFactions'
 import { THRILLER_BARK_FACTIONS } from '~/test/thrillerBarkFactions'
 import { WATER_SEVEN_FACTIONS } from '~/test/waterSevenFactions'
 
@@ -83,6 +84,7 @@ const SAGAS: SagaFactionPins[] = [
   SKYPIEA_FACTIONS,
   WATER_SEVEN_FACTIONS,
   THRILLER_BARK_FACTIONS,
+  SUMMIT_WAR_FACTIONS,
   FISH_MAN_ISLAND_FACTIONS,
 ]
 
@@ -152,7 +154,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
   ],
   'world-government': [
     ['magellan', [425], [530]],
-    ['kong', [889], [908]],
+    ['kong', [511], [594]],
     ['im', [889], [908]],
     ['s-shark', [1095], [1065]],
     ['vegapunk', [1096, 1142], [1066, 1108]],
@@ -181,7 +183,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['marco', [316, 890], [434, 909]],
     ['jozu', [463], [556]],
     ['atmos', [465], [556]],
-    ['vista', [], [561]],
+    ['vista', [462], [561]],
     ['blenheim', [482], [573]],
   ],
   'blackbeard-pirates': [
@@ -277,7 +279,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
   'big-mom-pirates': [
     ['pekoms', [571], [653]],
     ['baron-tamago', [571], [653]],
-    ['capone-bege', [762, 843], [812, 872]],
+    ['capone-bege', [756, 843], [807, 872]],
     ['charlotte-pudding', [786], [831]],
     ['charlotte-linlin', [786], [831]],
     ['charlotte-brulee', [792], [834]],
@@ -485,6 +487,13 @@ describe('the factions of One Piece', () => {
       off: 'marines',
       gates: [bookmarkAt('episode', 957), bookmarkAt('chapter', 956)],
       last: [bookmarkAt('episode', 1112), bookmarkAt('chapter', 1079)],
+    },
+    {
+      id: 'boa-sandersonia',
+      on: 'kuja-pirates',
+      off: 'kuja-tribe',
+      gates: [bookmarkAt('episode', 410), bookmarkAt('chapter', 516)],
+      last: [bookmarkAt('episode', 411), bookmarkAt('chapter', 520)],
     },
   ])('cover $id on $on, never on $off', ({ gates, id, last, off, on }) => {
     for (const bookmark of [null, ...gates, ...last]) {
