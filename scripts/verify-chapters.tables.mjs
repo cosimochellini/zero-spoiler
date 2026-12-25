@@ -46,6 +46,9 @@ export const TITLES = {
     'black-drum-kingdom': 'Evil Black Drum Kingdom',
     'nefertari-family': 'Nefertari Family',
     'super-spot-billed-duck-squad': 'Super Spot-Billed Duck Troops',
+    // The Water Seven saga's (#2012). The scholars have no page of their own:
+    // their professor's dates them.
+    'scholars-of-ohara': 'Clou D. Clover',
   },
   'hunter-x-hunter': {
     'beans': 'Mamen Beans',
