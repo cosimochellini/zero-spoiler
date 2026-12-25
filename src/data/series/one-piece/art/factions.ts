@@ -7,6 +7,7 @@ import {
   eastBlueFactionRedrawn,
 } from './east-blue.factions'
 import { skypieaFactionArt } from './skypiea.factions'
+import { thrillerBarkFactionArt } from './thriller-bark.factions'
 import {
   waterSevenFactionArt,
   waterSevenFactionRedrawn,
@@ -1006,6 +1007,7 @@ export const factionArt = {
   ...alabastaFactionArt,
   ...skypieaFactionArt,
   ...waterSevenFactionArt,
+  ...thrillerBarkFactionArt,
 } satisfies Drawings
 
 /** The back of a uniform shirt with the gull, the word on it left out. */

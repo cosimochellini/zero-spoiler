@@ -306,7 +306,7 @@ const MOVES = [
     chapter: 581,
     episode: 490,
     before: 'Thriller Bark Pirates, captain; Seven Warlords of the Sea',
-    after: 'Former Warlord',
+    after: 'Thriller Bark Pirates, captain; former Warlord',
   },
   {
     id: 'trafalgar-law',
