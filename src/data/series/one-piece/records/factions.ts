@@ -1,3 +1,4 @@
+import { ALABASTA_CREWS } from './alabasta.factions'
 import { EAST_BLUE_GROUPS } from './east-blue.factions'
 import type { OnePieceEntity } from './saga'
 import { SKYPIEA_GROUPS } from './skypiea.factions'
@@ -138,6 +139,7 @@ export const ALABASTA_FACTIONS: OnePieceEntity[] = [
     },
     visual: { art: 'whitebeard-pirates', tint: 'ivory' },
   },
+  ...ALABASTA_CREWS,
 ]
 
 /** Named in Jaya and on Skypiea. */

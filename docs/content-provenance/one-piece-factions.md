@@ -3,6 +3,7 @@
 The first 31 records of `src/data/series/one-piece/records/factions.ts`; each
 saga adds its own (#2009 to #2019),
 [the East Blue saga](one-piece-factions-east-blue.md),
+[the Alabasta saga](one-piece-factions-alabasta.md),
 [the Skypiea saga](one-piece-factions-skypiea.md) and
 [the Water Seven saga](one-piece-factions-water-seven.md) among them. They were
 every group of `src/i18n/dictionaries/one-piece/factions.ts` but `independent`.
@@ -226,13 +227,13 @@ and 0.
 ### Buggy Pirates
 
 With the members of [the East Blue saga](one-piece-factions-east-blue.md), at
-the end of both media 6 current and 0 former.
+the end of both media 5 current and 1 former.
 
 | Member | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | ------ | -------------: | --------------: | -------------: | --------------: |
 | Buggy  |              5 |               — |              9 |               — |
 | Alvida |             47 |               — |             98 |               — |
-| Mr. 3  |            512 |               — |            593 |               — |
+| Mr. 3  |            512 |            1086 |            593 |            1058 |
 
 ### Seven Warlords of the Sea
 
@@ -272,25 +273,25 @@ and 2.
 
 ### Baroque Works
 
-At the end of the anime 5 current and 4 former; of the manga (chapter 1172) 5
-and 4.
+With the members of [the Alabasta saga](one-piece-factions-alabasta.md), at the
+end of both media 0 current and 19 former.
 
 | Member               | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | -------------------- | -------------: | --------------: | -------------: | --------------: |
-| Mr. 5                |             66 |               — |            114 |               — |
-| Miss Valentine       |             66 |               — |            114 |               — |
-| Mr. 3                |             70 |             424 |            120 |             527 |
-| Bon Clay             |             78 |             431 |            133 |             530 |
+| Mr. 5                |             66 |             127 |            114 |             211 |
+| Miss Valentine       |             66 |             127 |            114 |             211 |
+| Mr. 3                |             70 |             127 |            120 |             211 |
+| Bon Clay             |             78 |             127 |            133 |             211 |
 | Crocodile            |             92 |             127 |            155 |             211 |
-| Mr. 1                |            103 |             434 |            170 |             533 |
-| Miss Doublefinger    |            103 |               — |            170 |               — |
-| Miss Merry Christmas |            103 |               — |            170 |               — |
-| Lassoo               |            113 |               — |            184 |               — |
+| Mr. 1                |            103 |             127 |            170 |             211 |
+| Miss Doublefinger    |            103 |             127 |            170 |             211 |
+| Miss Merry Christmas |            103 |             127 |            170 |             211 |
+| Lassoo               |            113 |             127 |            184 |             211 |
 
 ### Kingdom of Alabasta
 
-At the end of the anime 2 current and 0 former; of the manga (chapter 1172) 2
-and 0.
+With the members of [the Alabasta saga](one-piece-factions-alabasta.md), at the
+end of both media 7 current and 2 former.
 
 | Member | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | ------ | -------------: | --------------: | -------------: | --------------: |
@@ -615,8 +616,9 @@ and 2.
 
 ### Cross Guild
 
-With the members of [the East Blue saga](one-piece-factions-east-blue.md), at
-the end of both media 8 current and 0 former.
+With the members of [the East Blue saga](one-piece-factions-east-blue.md) and
+Mr. 3, of [the Alabasta saga](one-piece-factions-alabasta.md), at the end of
+both media 9 current and 0 former.
 
 | Member         | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | -------------- | -------------: | --------------: | -------------: | --------------: |
@@ -647,8 +649,7 @@ faction's list is short, except where its saga's issue has landed:
 | Marines                            | Gion, Guillotine, Hound, Pomsky, Red King, Sentomaru, Tokikake, Tosa, Urban                                         |
 | Straw Hat Pirates                  | Surume, Zeus                                                                                                        |
 | World Government                   | Alpha, Nefertari Lili                                                                                               |
-| Baroque Works                      | Igaram, Miss Father’s Day, Miss Friday, Miss Goldenweek, Miss Monday, Mr. 11, Mr. 13, Mr. 4, Mr. 7, Mr. 9           |
-| Kingdom of Alabasta                | Igaram, Karoo, Kohza, Matsuge, Nefertari Cobra, Nefertari Lili, Nefertari Vivi, Terracotta, Tsumegeri Guards        |
+| Kingdom of Alabasta                | Nefertari Lili                                                                                                      |
 | Whitebeard Pirates                 | Kozuki Oden, Vista (anime side)                                                                                     |
 | Cipher Pol 0                       | Guernica, Maha, Stussy                                                                                              |
 | Revolutionary Army                 | Ginny, Hack                                                                                                         |
@@ -690,8 +691,8 @@ To settle before the pages open (#2008):
 
 - **Thriller Bark Pirates**: Moria turns former at 490 / 581, when his text
   becomes "Former Warlord", while Perona stays.
-- **Donquixote Pirates** and **Baroque Works**: the officers with no later text
-  stay current after the crew's fall (746 / 801) and the company's (127 / 211).
+- **Donquixote Pirates**: the officers with no later text stay current after the
+  crew's fall (746 / 801).
 - **Beasts Pirates** and **Big Mom Pirates**: Kaido and Linlin stay current
   after "fell at Wano" (1080 / 1053).
 - **Ninja-Pirate-Mink-Samurai Alliance**: its members stay current after the
@@ -700,7 +701,7 @@ To settle before the pages open (#2008):
 - **Kurozumi family**: Kanjuro, who is one of them (977 / 974), is not listed.
 - **Kozuki family**: only Momonosuke and Toki. Oden and Hiyori are not listed.
 - **World Government**: neither the Five Elders nor Cipher Pol is listed.
-- **Baroque Works**: Robin's past in it is not listed.
+- **Baroque Works**: Robin's and Vivi's past in it is not listed.
 - **Cipher Pol 9**: from 1117 / 1083 its one current member is Funkfreed,
   Spandam's sword. The wiki's infobox puts him in CP0 with no scene, and dates
   nothing of his after the time skip, so he has no later text.

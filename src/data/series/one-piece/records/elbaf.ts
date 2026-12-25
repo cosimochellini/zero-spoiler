@@ -19,7 +19,7 @@ const KNIGHT_ROLE = { it: 'Cavaliere di Dio', en: 'Knight of God' }
 
 function NEW_GIANTS(it: string, en: string): LocalizedText {
   return {
-    it: `Nuovi Pirati Guerrieri Giganti, ${it}`,
+    it: `Nuovi Pirati Giganti Guerrieri, ${it}`,
     en: `New Giant Warrior Pirates, ${en}`,
   }
 }
@@ -43,7 +43,7 @@ export const elbaf: OnePieceSaga = {
       nameSaidAt: 71,
       name: { it: 'Erbaf', en: 'Elbaph' },
       summary: {
-        it: 'La ciurma riprende il mare insieme ai giganti dei Pirati Guerrieri Giganti, diretta verso Erbaf, la patria dei guerrieri di cui parlavano Dori e Brogi.',
+        it: 'La ciurma riprende il mare insieme ai giganti dei Pirati Giganti Guerrieri, diretta verso Erbaf, la patria dei guerrieri di cui parlavano Dori e Brogi.',
         en: 'The crew sails on with the giants of the Giant Warrior Pirates, bound for Elbaph, the warriors’ homeland Dorry and Brogy spoke of long ago.',
       },
       visual: { art: 'elbaf', tint: 'green' },
@@ -121,7 +121,7 @@ export const elbaf: OnePieceSaga = {
       revealedAtChapter: 1131,
       name: { it: 'Goldberg', en: 'Goldberg' },
       summary: {
-        it: 'Il cuoco dei Nuovi Pirati Guerrieri Giganti, un gigante che attraversa il ponte di corda insieme a Gerd con l’ordine di arrestare gli intrusi.',
+        it: 'Il cuoco dei Nuovi Pirati Giganti Guerrieri, un gigante che attraversa il ponte di corda insieme a Gerd con l’ordine di arrestare gli intrusi.',
         en: 'The cook of the New Giant Warrior Pirates, a giant crossing the rope bridge with Gerd under orders to arrest any intruder.',
       },
       visual: { art: 'goldberg', tint: 'ocher' },
@@ -169,7 +169,7 @@ export const elbaf: OnePieceSaga = {
       revealedAtChapter: 1135,
       name: { it: 'Stansen', en: 'Stansen' },
       summary: {
-        it: 'Un gigante della ciurma di Hajrudin, i Nuovi Pirati Guerrieri Giganti, che Rufy ricorda in catene alla Casa d’Aste di Sabaody, oggi libero.',
+        it: 'Un gigante della ciurma di Hajrudin, i Nuovi Pirati Giganti Guerrieri, che Rufy ricorda in catene alla Casa d’Aste di Sabaody, oggi libero.',
         en: 'A giant of Hajrudin’s crew, the New Giant Warrior Pirates, whom Luffy remembers in chains at the Sabaody Human Auctioning House, free now.',
       },
       visual: { art: 'stansen', tint: 'sand' },
@@ -314,7 +314,7 @@ export const elbaf: OnePieceSaga = {
       revealedAtChapter: 1142,
       name: { it: 'Kiba', en: 'Kiba' },
       summary: {
-        it: 'Il preside della Scuola Walrus, un vecchio gigante che un tempo navigava con i Pirati Guerrieri Giganti e oggi veglia sui bambini del villaggio.',
+        it: 'Il preside della Scuola Walrus, un vecchio gigante che un tempo navigava con i Pirati Giganti Guerrieri e oggi veglia sui bambini del villaggio.',
         en: 'The principal of the Walrus School, an old giant who once sailed with the Giant Warrior Pirates and now watches over the village children.',
       },
       visual: { art: 'kiba', tint: 'sand' },
@@ -371,7 +371,7 @@ export const elbaf: OnePieceSaga = {
     'road': {
       relationships: elbafRelationships.road,
       role: {
-        it: 'Navigatore dei Nuovi Pirati Guerrieri Giganti',
+        it: 'Navigatore dei Nuovi Pirati Giganti Guerrieri',
         en: 'New Giant Warrior Pirates navigator',
       },
       log: {
@@ -418,7 +418,7 @@ export const elbaf: OnePieceSaga = {
     'goldberg': {
       relationships: elbafRelationships.goldberg,
       role: {
-        it: 'Cuoco dei Nuovi Pirati Guerrieri Giganti',
+        it: 'Cuoco dei Nuovi Pirati Giganti Guerrieri',
         en: 'New Giant Warrior Pirates cook',
       },
       log: {
@@ -476,7 +476,7 @@ export const elbaf: OnePieceSaga = {
     'stansen': {
       relationships: elbafRelationships.stansen,
       role: {
-        it: 'Membro dei Nuovi Pirati Guerrieri Giganti',
+        it: 'Membro dei Nuovi Pirati Giganti Guerrieri',
         en: 'New Giant Warrior Pirates member',
       },
       log: {
@@ -488,7 +488,7 @@ export const elbaf: OnePieceSaga = {
         {
           episode: 1165,
           value: {
-            it: 'Nuovi Pirati Guerrieri Giganti',
+            it: 'Nuovi Pirati Giganti Guerrieri',
             en: 'New Giant Warrior Pirates',
           },
         },
@@ -705,7 +705,7 @@ export const elbaf: OnePieceSaga = {
         en: 'Walrus School principal',
       },
       log: {
-        it: 'È il preside della Scuola Walrus, un vecchio gigante che un tempo navigava con i Pirati Guerrieri Giganti e che ora bada ai bambini. I bambini hanno sentito dire che un tempo era un guerriero, ed è vero. Quando un serpente gigante devasta la scuola lo carica col martello e fa suonare il corno in tutto il paese.',
+        it: 'È il preside della Scuola Walrus, un vecchio gigante che un tempo navigava con i Pirati Giganti Guerrieri e che ora bada ai bambini. I bambini hanno sentito dire che un tempo era un guerriero, ed è vero. Quando un serpente gigante devasta la scuola lo carica col martello e fa suonare il corno in tutto il paese.',
         en: 'He is the principal of the Walrus School, an old giant who once sailed with the Giant Warrior Pirates and now looks after the children. The children have heard that he was once a warrior, and it is true. When a giant serpent tears into the school he charges it with his hammer and has the horn sounded across the country.',
       },
       status: [{ episode: 1172, chapter: 1142, value: 'alive' }],

@@ -24,6 +24,8 @@ no picture of the wiki: a synopsis seldom gives the exact words.
 - Chopper, whom the Foxy Pirates win for a round, is not tagged.
 - Hattori is in Cipher Pol 9 and Cipher Pol 0, not in Galley-La: he only sits on
   Lucci's shoulder there.
+- Oimo and Kashi are in the Giant Warrior Pirates, a record of
+  [the Alabasta saga](one-piece-factions-alabasta.md), from 271 / 385.
 - Between two gates in doubt, the later one.
 
 ## Gates
@@ -117,6 +119,12 @@ inventory. The factions filed before list only whom this issue adds.
 | Oimo and Kashi |            265 |             271 |            385 |             385 |
 | Baskerville    |            267 |               — |            380 |               — |
 
+### Giant Warrior Pirates
+
+| Member         | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
+| -------------- | -------------: | --------------: | -------------: | --------------: |
+| Oimo and Kashi |            271 |               — |            385 |               — |
+
 ### Marines
 
 | Member | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
@@ -179,15 +187,18 @@ inventory. The factions filed before list only whom this issue adds.
   [Hattori](https://onepiece.fandom.com/index.php?oldid=2093495)). The synopsis
   of the episode names Spandam and not Hattori, whose page cites both.
 - **Oimo and Kashi** leave the World Government at 271 / 384, where they learn
-  that it lied to them. Their record opens at chapter 385, so a chapter reader
-  meets them as former guards.
+  that it lied to them, and are Dorry and Brogy's men again. Their record opens
+  at chapter 385, so a chapter reader meets them as former guards.
 - **Thatch** opens as former: he is dead when he is named.
 
 ### Under fog in one faction alone
 
-No record of this saga is covered in two factions. Hattori, Spandam, Iceburg,
-Franky, Kokoro, Yokozuna and Robin join a second one after their own records
-open, and are not covered there.
+Oimo and Kashi are in the World Government in the anime, and for chapter readers
+in the World Government and the Giant Warrior Pirates at once: they are covered
+on the giants' page in chapters, on the Government's in episodes. No other
+record of this saga opens in two factions. Hattori, Spandam, Iceburg, Franky,
+Kokoro, Yokozuna and Robin join a second one after their own records open, and
+are not covered there.
 
 ## Left out
 
@@ -209,8 +220,6 @@ open, and are not covered there.
 
 - **Saul**, a former vice admiral when it is told.
 - **Spandine**, chief of Cipher Pol 9 twenty years before.
-- **Oimo and Kashi** in the Giant Warrior Pirates from 271 / 385: once that crew
-  has its record (#2010).
 
 ## Texts changed
 

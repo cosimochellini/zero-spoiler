@@ -1,3 +1,5 @@
+import type { Faction } from '~/lib/view/faction'
+
 import { alabastaChronicles } from './alabasta.chronicle'
 import { alabastaRelationships } from './alabasta.relationships'
 import type { OnePieceSaga } from './saga'
@@ -59,10 +61,43 @@ const IMPEL_DOWN = {
   en: 'Prisoner of Impel Down',
 }
 
-// From the breakout through the Gates of Justice (451, chapter 548).
 const FORMER_BW_OFFICER = {
   it: 'Ex agente ufficiale di Baroque Works',
   en: 'Former Baroque Works officer agent',
+}
+
+// Crocodile is beaten in chapter 210, episode 126, and Tashigi arrests him in
+// chapter 211, episode 127: the company ends there, for the agents who are
+// caught and for those who are not (#2010).
+const COMPANY_FALLS = { episode: 127, chapter: 211 }
+
+const INDEPENDENT: Faction[] = ['independent']
+
+/** The last step of a fruit eater, whose entries always carry a tag. */
+const OFFICER_LEAVES = {
+  ...COMPANY_FALLS,
+  factions: INDEPENDENT,
+  value: FORMER_BW_OFFICER,
+}
+
+const FORMER_BW_FRONTIER = {
+  it: 'Ex agente di frontiera di Baroque Works',
+  en: 'Former Baroque Works frontier agent',
+}
+
+const FORMER_UNLUCKIES = {
+  it: 'Ex messaggero di Baroque Works',
+  en: 'Former Baroque Works messenger',
+}
+
+const MISS_FRIDAY_FORMER = {
+  it: 'Ex messaggera di Baroque Works',
+  en: 'Former Baroque Works messenger',
+}
+
+const GIANT_CAPTAIN = {
+  it: 'Pirati Giganti Guerrieri, co-capitano',
+  en: 'Giant Warrior Pirates, co-captain',
 }
 
 const ALABASTA = { it: 'Alabasta', en: 'Alabasta' }
@@ -875,6 +910,7 @@ export const alabasta: OnePieceSaga = {
           value: { it: 'Cacciatore di balene', en: 'Whale hunter' },
         },
         { episode: 64, chapter: 107, value: BW_AGENT_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_BW_FRONTIER },
       ],
       log: {
         it: 'Porta una corona. Con la sua socia entra nello stomaco di una balena gigante per ucciderla, perché la sua carne servirebbe alla loro città, e dall’interno prova ad aprirle un buco a colpi di bazooka. Messi fuori combattimento e buttati in mare, i due chiedono un passaggio fino a casa, e sul loro lavoro dicono solo che è segreto.',
@@ -882,8 +918,9 @@ export const alabasta: OnePieceSaga = {
       },
       status: [{ episode: 63, value: 'alive' }],
       affiliation: [
-        { episode: 64, chapter: 107, value: BW },
-        { episode: 91, value: BW_FRONTIER },
+        { episode: 64, chapter: 107, factions: ['baroque-works'], value: BW },
+        { episode: 91, factions: ['baroque-works'], value: BW_FRONTIER },
+        { ...COMPANY_FALLS, value: FORMER_BW_FRONTIER },
       ],
     },
     'igaram': {
@@ -922,10 +959,13 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         {
           episode: 64,
+          factions: ['baroque-works'],
           value: { it: 'Baroque Works, Mr. Eight', en: 'Baroque Works, Mr. 8' },
         },
         {
           episode: 67,
+          chapter: 114,
+          factions: ['alabasta-kingdom'],
           value: {
             it: 'Regno di Alabasta, capitano della guardia reale',
             en: 'Kingdom of Alabasta, captain of the royal guard',
@@ -937,15 +977,19 @@ export const alabasta: OnePieceSaga = {
     },
     'miss-monday': {
       relationships: alabastaRelationships['miss-monday'],
-      role: BW_AGENT_ROLE,
+      role: [
+        { episode: 64, chapter: 114, value: BW_AGENT_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_BW_FRONTIER },
+      ],
       log: {
         it: 'Al banchetto, vestita da suora, sfida Nami a chi beve di più. Quando i pirati si addormentano si toglie il velo, e si vede che è una donna alta e muscolosa.',
         en: 'At the banquet, in a nun’s habit, she takes on Nami in a drinking contest. When the pirates fall asleep the veil comes off, and she turns out to be a tall, muscular woman.',
       },
       status: [{ episode: 64, value: 'alive' }],
       affiliation: [
-        { episode: 64, value: BW },
-        { episode: 91, value: BW_FRONTIER },
+        { episode: 64, factions: ['baroque-works'], value: BW },
+        { episode: 91, factions: ['baroque-works'], value: BW_FRONTIER },
+        { ...COMPANY_FALLS, value: FORMER_BW_FRONTIER },
       ],
     },
     'karoo': {
@@ -974,8 +1018,9 @@ export const alabasta: OnePieceSaga = {
         {
           episode: 113,
           chapter: 183,
+          factions: ['super-spot-billed-duck-squad', 'alabasta-kingdom'],
           value: {
-            it: 'Cavalcatura di Bibi; Squadra delle Super Anatre di Alabasta, capitano',
+            it: 'Cavalcatura di Bibi; Squadra di anatre combattenti di Alabasta, capitano',
             en: 'Vivi’s mount; Alabasta’s Super Spot-Billed Duck Squad, captain',
           },
         },
@@ -984,7 +1029,10 @@ export const alabasta: OnePieceSaga = {
     },
     'mr-5': {
       relationships: alabastaRelationships['mr-5'],
-      role: BW_AGENT_ROLE,
+      role: [
+        { episode: 66, chapter: 114, value: BW_AGENT_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_BW_OFFICER },
+      ],
       log: {
         it: 'Il suo corpo è esplosivo: gli basta una briciola tolta dal naso e lanciata come una pallottola, o un braccio che colpisce. Lavora in coppia con una collega che ride di continuo. Ha ricevuto l’ordine di eliminare chi ha scoperto il segreto del capo.',
         en: 'His body is an explosive: a crumb picked from his nose and flicked like a bullet will do, or an arm that lands a blow. He works in a pair with a colleague who laughs all the time. His orders are to kill the people who have learned the boss’s secret.',
@@ -993,12 +1041,16 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         { episode: 66, factions: ['baroque-works'], value: BW },
         { episode: 91, factions: ['baroque-works'], value: BW_OFFICER },
+        OFFICER_LEAVES,
       ],
       devilFruit: [{ episode: 66, value: ['bomb-bomb-fruit'] }],
     },
     'miss-valentine': {
       relationships: alabastaRelationships['miss-valentine'],
-      role: BW_AGENT_ROLE,
+      role: [
+        { episode: 66, chapter: 114, value: BW_AGENT_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_BW_OFFICER },
+      ],
       log: {
         it: 'Ride di continuo, anche mentre lavora, e scende dal cielo appesa a un ombrello. Può rendersi leggerissima o pesante diecimila chili, e si lascia cadere addosso a chi sta sotto. Lavora con un collega dal corpo esplosivo.',
         en: 'She laughs all the time, even at work, and comes down out of the sky under an umbrella. She can make herself almost weightless or ten thousand kilos heavy, and drops on whoever is underneath. She works with a colleague whose body is an explosive.',
@@ -1007,6 +1059,7 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         { episode: 66, factions: ['baroque-works'], value: BW },
         { episode: 91, factions: ['baroque-works'], value: BW_OFFICER },
+        OFFICER_LEAVES,
       ],
       devilFruit: [{ episode: 66, value: ['kilo-kilo-fruit'] }],
     },
@@ -1036,12 +1089,26 @@ export const alabasta: OnePieceSaga = {
         // Ch 1074 / ep 1106: seen aboard Morgans’s airship.
         { episode: 1106, chapter: 1074, value: 'alive' },
       ],
+      // Her past in Baroque Works is not tagged: a timeline takes one entry per
+      // episode, and her record opens on both (#2010).
       affiliation: [
         {
           episode: 67,
+          chapter: 114,
+          factions: ['alabasta-kingdom'],
           value: {
             it: 'Regno di Alabasta, principessa',
             en: 'Kingdom of Alabasta, princess',
+          },
+        },
+        // Doflamingo names her family to Law: ch 722 / ep 653.
+        {
+          episode: 653,
+          chapter: 722,
+          factions: ['alabasta-kingdom', 'nefertari-family'],
+          value: {
+            it: 'Regno di Alabasta, principessa; famiglia Nefertari',
+            en: 'Kingdom of Alabasta, princess; Nefertari family',
           },
         },
       ],
@@ -1061,6 +1128,7 @@ export const alabasta: OnePieceSaga = {
       relationships: alabastaRelationships['mr-3'],
       role: [
         { episode: 70, chapter: 120, value: BW_AGENT_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_BW_OFFICER },
         // One of Buggy’s escapees in chapter 593 (p. 19), told in episode 512.
         {
           episode: 512,
@@ -1070,6 +1138,7 @@ export const alabasta: OnePieceSaga = {
             en: 'Member of Buggy’s crew',
           },
         },
+        { episode: 1086, chapter: 1058, value: CROSS_GUILD_ROLE },
       ],
       log: {
         it: 'È in vacanza su un’isola con la sua socia e beve tè. Quando viene a sapere che Mr. Five è stato sconfitto non si stupisce: per lui è uno sciocco che si è fidato troppo dei poteri del suo frutto. Decide di dare una lezione a chi lo ha battuto.',
@@ -1093,6 +1162,7 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         { episode: 70, factions: ['baroque-works'], value: BW },
         { episode: 91, factions: ['baroque-works'], value: BW_OFFICER },
+        OFFICER_LEAVES,
         {
           episode: 424,
           chapter: 527,
@@ -1112,20 +1182,32 @@ export const alabasta: OnePieceSaga = {
           factions: ['buggy-pirates'],
           value: { it: 'Ciurma di Bagy', en: 'Buggy’s crew' },
         },
+        // Ch 1058 p. 8 / ep 1086: he works for Crocodile again, and says he
+        // never joined Buggy's crew.
+        {
+          episode: 1086,
+          chapter: 1058,
+          factions: ['cross-guild'],
+          value: { it: 'Cross Guild', en: 'Cross Guild' },
+        },
       ],
       devilFruit: [{ episode: 73, chapter: 120, value: ['wax-wax-fruit'] }],
     },
     'miss-goldenweek': {
       relationships: alabastaRelationships['miss-goldenweek'],
-      role: BW_AGENT_ROLE,
+      role: [
+        { episode: 70, chapter: 120, value: BW_AGENT_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_BW_OFFICER },
+      ],
       log: {
         it: 'È in vacanza su un’isola con il suo socio, che beve tè. I nuovi ordini del capo sono arrivati da giorni, ma lei non glielo ha detto. Quando lui lo scopre, partono insieme per dare una lezione a chi ha sconfitto Mr. Five.',
         en: 'She is on holiday on an island with her partner, who is drinking tea. The boss’s next orders came days ago, but she has not told him. When he finds out, they set off together to teach whoever beat Mr. 5 a lesson.',
       },
       status: [{ episode: 70, value: 'alive' }],
       affiliation: [
-        { episode: 70, value: BW },
-        { episode: 91, value: BW_OFFICER },
+        { episode: 70, factions: ['baroque-works'], value: BW },
+        { episode: 91, factions: ['baroque-works'], value: BW_OFFICER },
+        { ...COMPANY_FALLS, value: FORMER_BW_OFFICER },
       ],
     },
     'dorry': {
@@ -1148,10 +1230,8 @@ export const alabasta: OnePieceSaga = {
         {
           episode: 71,
           chapter: 118,
-          value: {
-            it: 'Pirati Guerrieri Giganti, co-capitano',
-            en: 'Giant Warrior Pirates, co-captain',
-          },
+          factions: ['giant-warrior-pirates'],
+          value: GIANT_CAPTAIN,
         },
       ],
       // Episode 71 adapts chapter 116, where he calls himself the mightiest
@@ -1192,10 +1272,8 @@ export const alabasta: OnePieceSaga = {
         {
           episode: 71,
           chapter: 118,
-          value: {
-            it: 'Pirati Guerrieri Giganti, co-capitano',
-            en: 'Giant Warrior Pirates, co-captain',
-          },
+          factions: ['giant-warrior-pirates'],
+          value: GIANT_CAPTAIN,
         },
       ],
       // Episode 71 adapts chapter 116, where he calls himself the mightiest
@@ -1240,11 +1318,10 @@ export const alabasta: OnePieceSaga = {
           chapter: 151,
           value: { it: 'Ex re di Drum', en: 'Former king of Drum' },
         },
-        // King of another country at the Reverie, chapter 906 (p. 11–14),
-        // episode 885, the first pair that tells it and keeps the table.
+        // Preparing for the Reverie as its king: ch 823 p. 8 / ep 778.
         {
-          episode: 885,
-          chapter: 906,
+          episode: 778,
+          chapter: 823,
           value: {
             it: 'Re del Regno di Black Drum',
             en: 'King of the Black Drum Kingdom',
@@ -1262,14 +1339,21 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         {
           episode: 79,
-          factions: ['independent'],
-          value: { it: 'Capitano del Bliking', en: 'Captain of the Bliking' },
+          chapter: 133,
+          factions: ['bliking-pirates'],
+          value: {
+            it: 'Pirati Bliking, capitano',
+            en: 'Bliking Pirates, captain',
+          },
         },
         {
           episode: 80,
           chapter: 133,
-          factions: ['independent'],
-          value: { it: 'Re di Drum, in esilio', en: 'King of Drum, in exile' },
+          factions: ['bliking-pirates', 'drum-kingdom'],
+          value: {
+            it: 'Re di Drum, in esilio; Pirati Bliking, capitano',
+            en: 'King of Drum, in exile; Bliking Pirates, captain',
+          },
         },
         // Ch 151 / ep 89: Luffy sends him flying out of the kingdom.
         {
@@ -1278,9 +1362,11 @@ export const alabasta: OnePieceSaga = {
           factions: ['independent'],
           value: { it: 'Deposto', en: 'Deposed' },
         },
+        // Preparing for the Reverie as its king: ch 823 p. 8 / ep 778.
         {
-          episode: 878,
-          factions: ['independent'],
+          episode: 778,
+          chapter: 823,
+          factions: ['black-drum-kingdom'],
           value: {
             it: 'Re del Regno di Black Drum',
             en: 'King of the Black Drum Kingdom',
@@ -1303,7 +1389,10 @@ export const alabasta: OnePieceSaga = {
     'bon-clay': {
       chronicle: alabastaChronicles['bon-clay'],
       relationships: alabastaRelationships['bon-clay'],
-      role: BW_AGENT_ROLE,
+      role: [
+        { episode: 78, chapter: 133, value: BW_AGENT_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_BW_OFFICER },
+      ],
       log: {
         it: 'Veste da ballerino, con un cappotto a tema cigno. Viene mandato a Little Garden a occuparsi di Mr. Three.',
         en: 'He dresses as a ballet dancer, in a coat with a swan theme. He is sent to Little Garden to deal with Mr. 3.',
@@ -1321,6 +1410,7 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         { episode: 78, factions: ['baroque-works'], value: BW },
         { episode: 91, factions: ['baroque-works'], value: BW_OFFICER },
+        OFFICER_LEAVES,
         // Still a prisoner at 451: he stays behind at the Gates of Justice.
         {
           episode: 431,
@@ -1359,17 +1449,17 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         {
           episode: 80,
-          factions: ['independent'],
+          factions: ['drum-kingdom'],
           value: {
-            it: 'Capitano della guardia dell’isola di Drum',
-            en: 'Captain of Drum Island’s guard',
+            it: 'Regno di Drum, capitano della guardia dell’isola',
+            en: 'Drum Kingdom, captain of the island’s guard',
           },
         },
         {
           episode: 324,
           chapter: 440,
-          factions: ['independent'],
-          value: { it: 'Isola di Drum, re', en: 'Drum Island, king' },
+          factions: ['drum-kingdom'],
+          value: { it: 'Re dell’isola di Drum', en: 'King of Drum Island' },
         },
       ],
       origin: [
@@ -1393,8 +1483,8 @@ export const alabasta: OnePieceSaga = {
         { episode: 95, chapter: 159, value: 'deceased' },
       ],
       affiliation: [
-        { episode: 79, chapter: 130, value: BW },
-        { episode: 91, value: BW_FRONTIER },
+        { episode: 79, chapter: 130, factions: ['baroque-works'], value: BW },
+        { episode: 91, factions: ['baroque-works'], value: BW_FRONTIER },
       ],
     },
     'kureha': {
@@ -1552,9 +1642,20 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         {
           episode: 87,
+          factions: ['bliking-pirates', 'drum-kingdom'],
           value: {
-            it: 'Seguito di Wapol; ex capo di stato maggiore del Regno di Drum',
-            en: 'Wapol’s retinue; former chief of staff of the Drum Kingdom',
+            it: 'Pirati Bliking; Regno di Drum, capo di stato maggiore di Wapol',
+            en: 'Bliking Pirates; Drum Kingdom, Wapol’s chief of staff',
+          },
+        },
+        // Wapol is thrown out of the kingdom, and his rule and his crew end
+        // there: ch 151 / ep 89.
+        {
+          episode: 89,
+          chapter: 151,
+          value: {
+            it: 'Ex capo di stato maggiore del Regno di Drum',
+            en: 'Former chief of staff of the Drum Kingdom',
           },
         },
       ],
@@ -1578,9 +1679,20 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         {
           episode: 87,
+          factions: ['bliking-pirates', 'drum-kingdom'],
           value: {
-            it: 'Seguito di Wapol; ex magistrato del Regno di Drum',
-            en: 'Wapol’s retinue; former magistrate of the Drum Kingdom',
+            it: 'Pirati Bliking; Regno di Drum, magistrato di Wapol',
+            en: 'Bliking Pirates; Drum Kingdom, Wapol’s magistrate',
+          },
+        },
+        // Wapol is thrown out of the kingdom, and his rule and his crew end
+        // there: ch 151 / ep 89.
+        {
+          episode: 89,
+          chapter: 151,
+          value: {
+            it: 'Ex magistrato del Regno di Drum',
+            en: 'Former magistrate of the Drum Kingdom',
           },
         },
       ],
@@ -1595,23 +1707,42 @@ export const alabasta: OnePieceSaga = {
     },
     'mr-13': {
       relationships: alabastaRelationships['mr-13'],
-      role: UNLUCKIES_ROLE,
+      role: [
+        { episode: 91, chapter: 155, value: UNLUCKIES_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_UNLUCKIES },
+      ],
       log: {
         it: 'Lui e la sua compagna sono gli Unluckies, la coppia che porta gli ordini di Mr. Zero e si occupa degli agenti che falliscono. Accende le bombe che sganciano sui traditori con due conchiglie artigliate, e con le stesse conchiglie combatte. A Whisky Peak ha sentito pronunciare il nome del capo e ha disegnato i volti dei pirati che lo avevano sentito.',
         en: 'He and his partner are the Unluckies, the pair who carry Mr. 0’s orders and deal with the agents who fail. He lights the bombs they drop on traitors with a pair of clawed clam shells, and fights with the same shells. At Whisky Peak he overheard the boss’s name said aloud, and sketched the faces of the pirates who heard it.',
       },
       status: [{ episode: 91, value: 'alive' }],
-      affiliation: [{ episode: 91, value: UNLUCKIES }],
+      affiliation: [
+        { episode: 91, factions: ['baroque-works'], value: UNLUCKIES },
+        { ...COMPANY_FALLS, value: FORMER_UNLUCKIES },
+      ],
     },
     'miss-friday': {
       relationships: alabastaRelationships['miss-friday'],
-      role: UNLUCKIES_ROLE,
+      role: [
+        {
+          episode: 91,
+          chapter: 155,
+          value: {
+            it: 'Messaggera di Baroque Works',
+            en: 'Baroque Works messenger',
+          },
+        },
+        { ...COMPANY_FALLS, value: MISS_FRIDAY_FORMER },
+      ],
       log: {
         it: 'È l’avvoltoio degli Unluckies e porta in volo il suo compagno lontra ovunque Mr. Zero li mandi. Dall’alto sganciano pacchi bomba sugli agenti che falliscono o scappano, e da vicino apre il fuoco con le mitragliatrici legate sulla schiena. Capisce ogni parola che si dice vicino a lei, e la riferisce.',
         en: 'She is the vulture of the Unluckies, and flies her otter partner wherever Mr. 0 sends them. From the air they drop parcel bombs on the agents who fail or run, and at close range she opens fire with the machine guns strapped to her back. She understands every word said near her, and passes it on.',
       },
       status: [{ episode: 91, value: 'alive' }],
-      affiliation: [{ episode: 91, value: UNLUCKIES }],
+      affiliation: [
+        { episode: 91, factions: ['baroque-works'], value: UNLUCKIES },
+        { ...COMPANY_FALLS, value: MISS_FRIDAY_FORMER },
+      ],
     },
     'crocodile': {
       relationships: alabastaRelationships.crocodile,
@@ -1719,7 +1850,18 @@ export const alabasta: OnePieceSaga = {
         {
           episode: 93,
           chapter: 160,
+          factions: ['alabasta-kingdom'],
           value: { it: 'Re di Alabasta', en: 'King of Alabasta' },
+        },
+        // Doflamingo names his family to Law: ch 722 / ep 653.
+        {
+          episode: 653,
+          chapter: 722,
+          factions: ['alabasta-kingdom', 'nefertari-family'],
+          value: {
+            it: 'Re di Alabasta; famiglia Nefertari',
+            en: 'King of Alabasta; Nefertari family',
+          },
         },
       ],
       origin: [
@@ -1765,6 +1907,7 @@ export const alabasta: OnePieceSaga = {
         {
           episode: 100,
           chapter: 164,
+          factions: ['alabasta-rebel-army'],
           value: {
             it: 'Esercito ribelle di Alabasta, capo',
             en: 'Rebel army of Alabasta, leader',
@@ -1917,10 +2060,13 @@ export const alabasta: OnePieceSaga = {
             en: 'Nami’s and Vivi’s mount',
           },
         },
+        // The soldiers say Vivi made him one of the squad: ch 217 p. 11 / ep 130.
         {
           episode: 130,
+          chapter: 217,
+          factions: ['super-spot-billed-duck-squad', 'alabasta-kingdom'],
           value: {
-            it: 'Squadra delle Super Anatre di Alabasta',
+            it: 'Squadra di anatre combattenti di Alabasta',
             en: 'Alabasta’s Super Spot-Billed Duck Squad',
           },
         },
@@ -1938,6 +2084,7 @@ export const alabasta: OnePieceSaga = {
       relationships: alabastaRelationships['mr-1'],
       role: [
         { episode: 103, chapter: 170, value: BW_OFFICER_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_BW_OFFICER },
         { episode: 1086, chapter: 1058, value: CROSS_GUILD_ROLE },
       ],
       log: {
@@ -1955,6 +2102,7 @@ export const alabasta: OnePieceSaga = {
       ],
       affiliation: [
         { episode: 103, factions: ['baroque-works'], value: BW_OFFICER },
+        OFFICER_LEAVES,
         // Episode 434 adapts chapter 533, where he is first seen in Impel
         // Down, hauling lumber on Level 4.
         {
@@ -1982,7 +2130,10 @@ export const alabasta: OnePieceSaga = {
     },
     'miss-doublefinger': {
       relationships: alabastaRelationships['miss-doublefinger'],
-      role: BW_OFFICER_ROLE,
+      role: [
+        { episode: 103, chapter: 170, value: BW_OFFICER_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_BW_OFFICER },
+      ],
       log: {
         it: 'Allo Spiders Cafe si fa chiamare Paula, porta occhiali colorati e una bandana a rombi, e offre il tè agli agenti. Quando Mr. One e il ballerino si azzuffano, è lei a fermarli. Lavora accanto a lui, ed è lei a riferire l’ordine di partire per incontrare il capo.',
         en: 'At the Spiders Cafe she goes by Paula, wears tinted glasses and a diamond-patterned bandanna, and offers tea to the agents. When Mr. 1 and the dancer come to blows, she is the one who stops them. She works beside him, and she passes on the order to leave and meet the boss.',
@@ -1995,6 +2146,7 @@ export const alabasta: OnePieceSaga = {
       ],
       affiliation: [
         { episode: 103, factions: ['baroque-works'], value: BW_OFFICER },
+        OFFICER_LEAVES,
       ],
       devilFruit: [
         { episode: 117, chapter: 190, value: ['spike-spike-fruit'] },
@@ -2002,7 +2154,10 @@ export const alabasta: OnePieceSaga = {
     },
     'mr-4': {
       relationships: alabastaRelationships['mr-4'],
-      role: BW_OFFICER_ROLE,
+      role: [
+        { episode: 103, chapter: 170, value: BW_OFFICER_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_BW_OFFICER },
+      ],
       log: {
         it: 'È lentissimo: gli serve molto tempo anche solo per dire poche parole. Porta con sé una mazza da baseball e un fucile a forma di cane. La collega con cui lavora parla per tutti e due, e dà a lui la colpa dei suoi dolori.',
         en: 'He is extremely slow: it takes him a long time to get out even a few words. He carries a baseball bat and a dog-shaped gun. The colleague he works with does the talking for both of them, and blames him for her aches.',
@@ -2013,11 +2168,17 @@ export const alabasta: OnePieceSaga = {
         // the beaten officer agents along with Crocodile.
         { episode: 127, chapter: 211, value: 'imprisoned' },
       ],
-      affiliation: [{ episode: 103, value: BW_OFFICER }],
+      affiliation: [
+        { episode: 103, factions: ['baroque-works'], value: BW_OFFICER },
+        { ...COMPANY_FALLS, value: FORMER_BW_OFFICER },
+      ],
     },
     'miss-merry-christmas': {
       relationships: alabastaRelationships['miss-merry-christmas'],
-      role: BW_OFFICER_ROLE,
+      role: [
+        { episode: 103, chapter: 170, value: BW_OFFICER_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_BW_OFFICER },
+      ],
       log: {
         it: 'È una donna bassa e robusta che entra allo Spiders Cafe lamentandosi della schiena e dei fianchi e dandone la colpa al suo compagno. Parla in fretta. Lavora con un agente lentissimo e parla al posto suo.',
         en: 'She is a short, stout woman who walks into the Spiders Cafe complaining about her back and hips and blaming her partner for it. She talks fast. She works with an extremely slow agent and speaks for him.',
@@ -2034,6 +2195,7 @@ export const alabasta: OnePieceSaga = {
       ],
       affiliation: [
         { episode: 103, factions: ['baroque-works'], value: BW_OFFICER },
+        OFFICER_LEAVES,
       ],
       devilFruit: [{ episode: 113, chapter: 184, value: ['mole-mole-fruit'] }],
     },
@@ -2092,6 +2254,14 @@ export const alabasta: OnePieceSaga = {
             en: 'Baroque Works, Mr. 4’s weapon',
           },
         },
+        {
+          ...COMPANY_FALLS,
+          factions: ['independent'],
+          value: {
+            it: 'Arma di Mr. Four, un tempo di Baroque Works',
+            en: 'Mr. 4’s weapon, formerly of Baroque Works',
+          },
+        },
       ],
       devilFruit: [{ episode: 113, value: ['dog-dog-fruit-model-dachshund'] }],
     },
@@ -2107,6 +2277,7 @@ export const alabasta: OnePieceSaga = {
         {
           episode: 120,
           chapter: 196,
+          factions: ['alabasta-kingdom'],
           value: {
             it: 'Regno di Alabasta, guardia reale',
             en: 'Kingdom of Alabasta, royal guard',
@@ -2117,23 +2288,45 @@ export const alabasta: OnePieceSaga = {
     },
     'mr-7': {
       relationships: alabastaRelationships['mr-7'],
-      role: BW_FRONTIER_ROLE,
+      role: [
+        { episode: 125, chapter: 206, value: BW_FRONTIER_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_BW_FRONTIER },
+      ],
       log: {
         it: 'Lui e la sua compagna sono i cecchini che Crocodile ha piazzato nella torre dell’orologio, accanto a un cannone che deve sparare sulla piazza all’ora stabilita. Si veste di sette, ride mentre aspetta di accendere la miccia e spara a chiunque provi ad avvicinarsi alla torre.',
         en: 'He and his partner are the snipers Crocodile has placed in the clock tower, beside a cannon set to fire on the square at a set time. He dresses in sevens, laughs as he waits to light the fuse and shoots at anyone who comes near the tower.',
       },
       status: [{ episode: 125, chapter: 206, value: 'alive' }],
-      affiliation: [{ episode: 125, chapter: 206, value: BW_FRONTIER }],
+      affiliation: [
+        {
+          episode: 125,
+          chapter: 206,
+          factions: ['baroque-works'],
+          value: BW_FRONTIER,
+        },
+        { ...COMPANY_FALLS, value: FORMER_BW_FRONTIER },
+      ],
     },
     'miss-fathers-day': {
       relationships: alabastaRelationships['miss-fathers-day'],
-      role: BW_FRONTIER_ROLE,
+      role: [
+        { episode: 125, chapter: 206, value: BW_FRONTIER_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_BW_FRONTIER },
+      ],
       log: {
         it: 'Veste da rana, ride come una rana e porta una pistola intonata al costume. Dalla torre dell’orologio ha abbattuto in volo una guardia reale. Lei e il suo compagno contano su quest’ultima missione per ottenere una promozione.',
         en: 'She wears a frog costume, laughs like a frog and carries a gun to match. From the clock tower she shot a royal guard out of the sky. She and her partner are counting on this last mission to earn them a promotion.',
       },
       status: [{ episode: 125, chapter: 206, value: 'alive' }],
-      affiliation: [{ episode: 125, chapter: 206, value: BW_FRONTIER }],
+      affiliation: [
+        {
+          episode: 125,
+          chapter: 206,
+          factions: ['baroque-works'],
+          value: BW_FRONTIER,
+        },
+        { ...COMPANY_FALLS, value: FORMER_BW_FRONTIER },
+      ],
     },
     'hina': {
       relationships: alabastaRelationships.hina,
@@ -2179,6 +2372,7 @@ export const alabasta: OnePieceSaga = {
         {
           episode: 128,
           chapter: 213,
+          factions: ['alabasta-kingdom'],
           value: {
             it: 'Regno di Alabasta, capocuoca del palazzo',
             en: 'Kingdom of Alabasta, palace head chef',

@@ -412,6 +412,16 @@
       "contentSha256": "71c20b6485e90f34681ac087ec3df8a365c0812f4f8d263b646ed38a07ab9dc5",
       "locale": "en"
     },
+    "en-Bliking_Pirates.json": {
+      "locale": "en",
+      "title": "Bliking Pirates",
+      "revision": 2112480,
+      "revisionDate": "2026-04-16T09:50:15Z",
+      "url": "https://onepiece.fandom.com/wiki/Bliking_Pirates",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2112480",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2112480",
+      "contentSha256": "1f75087afa4c70398b67e1d3ebf44eb3050787abed66ffda507cf1e7956185e7"
+    },
     "en-Bluegrass-2132152.json": {
       "locale": "en",
       "title": "Bluegrass",
@@ -2312,6 +2322,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2034036",
       "contentSha256": "25d41085f88f9a82456a7a84c68dd64b4e7764fe5d244bc3ec888c9e4eaf55ce"
     },
+    "en-Chapter_118.json": {
+      "locale": "en",
+      "title": "Chapter 118",
+      "revision": 2066908,
+      "revisionDate": "2025-06-05T06:33:02Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_118",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2066908",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2066908",
+      "contentSha256": "78a1ce999e5fde31c73a1befcd68f1a44aaeed6f9fbb59cfdaf3983661ca6366"
+    },
     "en-Chapter_119.json": {
       "locale": "en",
       "title": "Chapter 119",
@@ -2421,6 +2441,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2067059",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2067059",
       "contentSha256": "cc668ac2826fd5beb3a732dc2f91f5216289dfb8780318ffdfaaa7f4a4ee49ec"
+    },
+    "en-Chapter_133.json": {
+      "locale": "en",
+      "title": "Chapter 133",
+      "revision": 2108474,
+      "revisionDate": "2026-03-22T13:02:44Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_133",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2108474",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2108474",
+      "contentSha256": "8bded65f0aecc12232c1cb786e099c59f700464abd55f8b1fb7c7209e1269f0f"
     },
     "en-Chapter_135-814.json": {
       "locale": "en",
@@ -2622,6 +2652,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1973085",
       "contentSha256": "45b187bc4d19808c06fea8d5008a97b06db3bc9d6b316691afa664e4ee309307"
     },
+    "en-Chapter_163.json": {
+      "locale": "en",
+      "title": "Chapter 163",
+      "revision": 2020740,
+      "revisionDate": "2024-08-23T18:05:36Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_163",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2020740",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2020740",
+      "contentSha256": "8b53f4b0eb7681208a6fa015bedaa919af5f84906e6bf5678d63b8bf37229de3"
+    },
     "en-Chapter_164-814.json": {
       "locale": "en",
       "title": "Chapter 164",
@@ -2761,6 +2801,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2119149",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2119149",
       "contentSha256": "528c4a72f5d7241028031d9099af4051924c9ce35814fc466112d88315327f71"
+    },
+    "en-Chapter_181.json": {
+      "locale": "en",
+      "title": "Chapter 181",
+      "revision": 2119150,
+      "revisionDate": "2026-05-30T19:00:59Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_181",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2119150",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2119150",
+      "contentSha256": "ae0469ead7161d4303163450e2c7cbe57ea7363c12f99afc4c91b19f9e6f6b33"
     },
     "en-Chapter_183-814.json": {
       "locale": "en",
@@ -9961,6 +10011,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2111161",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2111161",
       "contentSha256": "49e2c04480d8d28fa646bb3f705c8f1cc98b614da62496004389f6558d823225"
+    },
+    "en-Episode_112.json": {
+      "locale": "en",
+      "title": "Episode 112",
+      "revision": 2049447,
+      "revisionDate": "2025-02-09T04:33:49Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_112",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2049447",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2049447",
+      "contentSha256": "ae99b065e291dccd63302400c774a1b6c9bd5caa1f34f85b6f97ce9947da0bb0"
     },
     "en-Episode_1120-814.json": {
       "locale": "en",
@@ -18062,6 +18122,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2124112",
       "contentSha256": "8384e806989ef9d89388aeb9638bb326005f4f837cc6a3bc9e42019a0daca6af"
     },
+    "en-Operation_Utopia.json": {
+      "locale": "en",
+      "title": "Operation Utopia",
+      "revision": 2130878,
+      "revisionDate": "2026-08-28T16:32:20Z",
+      "url": "https://onepiece.fandom.com/wiki/Operation_Utopia",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2130878",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2130878",
+      "contentSha256": "6f68d5959651ead9b859c5f1b4378c2f565b7915f08f5000105af073ac31d368"
+    },
     "en-Otohime.json": {
       "locale": "en",
       "title": "Otohime",
@@ -18522,6 +18592,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2132139",
       "contentSha256": "3efd82b5ea4e102a0ff67795d5cb6eb67a37091727d003dfe9112e3441b6c2a2"
     },
+    "en-Sakura_Kingdom.json": {
+      "locale": "en",
+      "title": "Sakura Kingdom",
+      "revision": 2085835,
+      "revisionDate": "2025-10-30T04:39:58Z",
+      "url": "https://onepiece.fandom.com/wiki/Sakura_Kingdom",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2085835",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2085835",
+      "contentSha256": "d9b7949845107fd05aad2ec324a134564c9b0f7d44f6d26675fd250be4622dbd"
+    },
     "en-Saldeath.r2135619.json": {
       "title": "Saldeath",
       "revision": 2135619,
@@ -18541,6 +18621,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&redirects=1&format=json&formatversion=2&titles=Salome",
       "contentSha256": "c8c63c4b76462d88058225d4c61246af3db584bcbce73551562a8401194c0899",
       "locale": "en"
+    },
+    "en-Sand-Sand_Clan.json": {
+      "locale": "en",
+      "title": "Sand-Sand Clan",
+      "revision": 2127763,
+      "revisionDate": "2026-07-30T06:30:07Z",
+      "url": "https://onepiece.fandom.com/wiki/Sand-Sand_Clan",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2127763",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2127763",
+      "contentSha256": "dc5b5a0da403cb73216d4bd924fb47fa1891ac90180a71bdb9230c93ea438673"
     },
     "en-Sanji/History/During_and_After_the_Timeskip.json": {
       "locale": "en",
@@ -18831,6 +18921,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2088309",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2088309",
       "contentSha256": "23306f65c646dedb636ea36b445704a85cd924ef71251333c2cdfe65587207a5"
+    },
+    "en-Spade_Pirates.json": {
+      "locale": "en",
+      "title": "Spade Pirates",
+      "revision": 2136146,
+      "revisionDate": "2026-10-20T22:32:24Z",
+      "url": "https://onepiece.fandom.com/wiki/Spade_Pirates",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2136146",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2136146",
+      "contentSha256": "46bc83e583a8259e2f28c28027bc64b8386e61866ab07e15e12321bcd240bd95"
     },
     "en-Speed.json": {
       "locale": "en",

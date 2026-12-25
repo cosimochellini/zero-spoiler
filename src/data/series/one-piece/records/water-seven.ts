@@ -2052,8 +2052,9 @@ export const waterSeven: OnePieceSaga = {
         {
           episode: 271,
           chapter: 385,
+          factions: ['giant-warrior-pirates'],
           value: {
-            it: 'Pirati dei Giganti Guerrieri, liberati',
+            it: 'Pirati Giganti Guerrieri, liberati',
             en: 'Giant Warrior Pirates, freed',
           },
         },

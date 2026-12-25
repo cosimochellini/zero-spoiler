@@ -49,6 +49,7 @@ export const WATER_SEVEN_FACTIONS: SagaFactionPins = {
       ['oimo-and-kashi', [265, 271], [385, 385]],
       ['baskerville', [267], [380]],
     ],
+    'giant-warrior-pirates': [['oimo-and-kashi', [271], [385]]],
     'marines': [['t-bone', [261, 1116], [371, 1082]]],
     'whitebeard-pirates': [['thatch', [325, 325], [440, 440]]],
     'cp9': [['hattori', [244, 746], [345, 801]]],

@@ -61,7 +61,13 @@ const MOVED: Moved[] = [
     'Marines, sergeant major under Smoker',
     'Marines, ensign',
   ],
-  ['wapol', 89, 151, 'King of Drum, in exile', 'Deposed'],
+  [
+    'wapol',
+    89,
+    151,
+    'King of Drum, in exile; Bliking Pirates, captain',
+    'Deposed',
+  ],
   // #2151: Krieg tells Zeff's past at ch 48 / ep 23. Jango enlists in the
   // cover of ch 172 and is first seen a Marine in ep 128, one entry each.
   [
