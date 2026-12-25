@@ -33623,7 +33623,7 @@ const north6 = {
     type: { en: 'Ramsay’s squire', it: 'Scudiero di Ramsay' },
     summary: {
       en: 'The Frey boy who follows him to the stables. Big Walder tells him the head was an old man’s, one who called Ramsay Lord Snow.',
-      it: 'Il ragazzo Frey che lo segue alle stalle. Big Walder gli dice che la testa era di un vecchio, uno che chiamava Ramsay lord Snow.',
+      it: 'Il ragazzo Frey che lo segue alle stalle. Grande Walder gli dice che la testa era di un vecchio, uno che chiamava Ramsay lord Snow.',
     },
   },
   thJeyne309: {
@@ -33719,7 +33719,7 @@ const north6 = {
     type: { en: 'Northern lord', it: 'Lord del Nord' },
     summary: {
       en: 'Lord Manderly, cut under his chins by Hosteen Frey after Little Walder is found dead.',
-      it: 'Lord Manderly, ferito sotto il mento da Hosteen Frey dopo che Little Walder è stato trovato morto.',
+      it: 'Lord Manderly, ferito sotto il mento da Hosteen Frey dopo che Piccolo Walder è stato trovato morto.',
     },
   },
   thLittleWalder323: {
@@ -33872,7 +33872,7 @@ const north6 = {
     type: { en: 'Son', it: 'Figlio' },
     summary: {
       en: 'His son, beside whom he ends the fight in the hall over Little Walder’s death: if the men want blood, let them turn it on Stannis.',
-      it: 'Suo figlio, insieme al quale Roose mette fine alla rissa nella sala per la morte di Little Walder: se gli uomini vogliono sangue, lo rivolgano contro Stannis.',
+      it: 'Suo figlio, insieme al quale Roose mette fine alla rissa nella sala per la morte di Piccolo Walder: se gli uomini vogliono sangue, lo rivolgano contro Stannis.',
     },
   },
   roWyman323: {
@@ -33896,7 +33896,7 @@ const north6 = {
     type: { en: 'Wife', it: 'Moglie' },
     summary: {
       en: 'His wife, who grieves for her younger brother Little Walder.',
-      it: 'Sua moglie, che piange il fratello minore Little Walder.',
+      it: 'Sua moglie, che piange il fratello minore Piccolo Walder.',
     },
   },
   // Jeyne, the books.

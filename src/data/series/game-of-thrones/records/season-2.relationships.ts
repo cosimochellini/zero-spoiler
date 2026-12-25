@@ -9864,7 +9864,7 @@ const north6 = {
     type: { en: 'Squire', it: 'Scudiero' },
     summary: {
       en: 'The other Frey boy in his service, Big Walder’s cousin.',
-      it: 'L’altro ragazzo Frey al suo servizio, cugino di Big Walder.',
+      it: 'L’altro ragazzo Frey al suo servizio, cugino di Grande Walder.',
     },
   },
   raTheon292: {
@@ -9952,7 +9952,7 @@ const north6 = {
     type: { en: 'Father', it: 'Padre' },
     summary: {
       en: 'His father, with whom he ends the fight in the hall over Little Walder’s death.',
-      it: 'Suo padre, con cui Ramsay mette fine alla rissa nella sala per la morte di Little Walder.',
+      it: 'Suo padre, con cui Ramsay mette fine alla rissa nella sala per la morte di Piccolo Walder.',
     },
   },
   raLittleWalder323: {
@@ -9993,7 +9993,7 @@ const north6 = {
     type: { en: 'Former playmate', it: 'Ex compagno di giochi' },
     summary: {
       en: 'The youngest Stark, who took to the wards at Winterfell after Shaggydog bit Little Walder.',
-      it: 'Il più giovane degli Stark, che a Grande Inverno si era affezionato ai pupilli dopo che Cagnaccio aveva morso Little Walder.',
+      it: 'Il più giovane degli Stark, che a Grande Inverno si era affezionato ai pupilli dopo che Cagnaccio aveva morso Piccolo Walder.',
     },
   },
   bwWalder272: {
@@ -10001,7 +10001,7 @@ const north6 = {
     type: { en: 'Grandfather', it: 'Nonno' },
     summary: {
       en: 'Lord Walder Frey of the Twins, whose name he shares with a crowd of cousins.',
-      it: 'Lord Walder Frey dei Gemelli, di cui Big Walder porta il nome insieme a una folla di cugini.',
+      it: 'Lord Walder Frey dei Gemelli, di cui Grande Walder porta il nome insieme a una folla di cugini.',
     },
   },
   bwTheon284: {
@@ -10025,7 +10025,7 @@ const north6 = {
     type: { en: 'Ramsay’s servant', it: 'Servo di Ramsay' },
     summary: {
       en: 'Reek, whom he follows to the stables. Big Walder tells him the severed head was an old man’s, one who called Ramsay Lord Snow.',
-      it: 'Reek, che Big Walder segue alle stalle. Big Walder gli dice che la testa mozzata era di un vecchio, uno che chiamava Ramsay lord Snow.',
+      it: 'Reek, che Grande Walder segue alle stalle. Grande Walder gli dice che la testa mozzata era di un vecchio, uno che chiamava Ramsay lord Snow.',
     },
   },
   bwLittleWalder323: {
@@ -10033,7 +10033,7 @@ const north6 = {
     type: { en: 'Cousin', it: 'Cugino' },
     summary: {
       en: 'His cousin, found dead in the snow. Big Walder says Little Walder had gone out to collect silver he was owed.',
-      it: 'Suo cugino, trovato morto nella neve. Big Walder dice che Little Walder era uscito a riscuotere dell’argento che gli spettava.',
+      it: 'Suo cugino, trovato morto nella neve. Grande Walder dice che Piccolo Walder era uscito a riscuotere dell’argento che gli spettava.',
     },
   },
   bwWyman323: {
@@ -10041,7 +10041,7 @@ const north6 = {
     type: { en: 'Accused', it: 'Accusato' },
     summary: {
       en: 'Lord Manderly, whose men Big Walder blames for his cousin’s death.',
-      it: 'Lord Manderly, i cui uomini Big Walder accusa della morte di Little Walder.',
+      it: 'Lord Manderly, i cui uomini Grande Walder accusa della morte di Piccolo Walder.',
     },
   },
   bwRamsay323: {
@@ -10049,7 +10049,7 @@ const north6 = {
     type: { en: 'Lord he serves', it: 'Signore che serve' },
     summary: {
       en: 'Lord Ramsay, whom he serves as a squire. His cousin Little Walder served with him until he was found dead.',
-      it: 'Lord Ramsay, che Big Walder serve come scudiero. Suo cugino Little Walder lo serviva con lui finché non è stato trovato morto.',
+      it: 'Lord Ramsay, che Grande Walder serve come scudiero. Suo cugino Piccolo Walder lo serviva con lui finché non è stato trovato morto.',
     },
   },
   // Little Walder, the books.
@@ -10058,7 +10058,7 @@ const north6 = {
     type: { en: 'Cousin', it: 'Cugino' },
     summary: {
       en: 'His cousin, fifty-two days older and half a foot shorter, with whom he jousted at the quintains at Winterfell.',
-      it: 'Suo cugino, più vecchio di cinquantadue giorni e più basso di mezzo piede, con cui Little Walder si esercitava alla giostra contro i bersagli a Grande Inverno.',
+      it: 'Suo cugino, più vecchio di cinquantadue giorni e più basso di mezzo piede, con cui Piccolo Walder si esercitava alla giostra contro i bersagli a Grande Inverno.',
     },
   },
   lwBran272: {
@@ -10074,7 +10074,7 @@ const north6 = {
     type: { en: 'Servant he mocked', it: 'Servo che derideva' },
     summary: {
       en: 'Bran’s carrier, whom he mocked at Winterfell as an ugly horse.',
-      it: 'Il servo che portava Bran, e che Little Walder a Grande Inverno derideva come un brutto cavallo.',
+      it: 'Il servo che portava Bran, e che Piccolo Walder a Grande Inverno derideva come un brutto cavallo.',
     },
   },
   lwShaggydog272: {
@@ -10082,7 +10082,7 @@ const north6 = {
     type: { en: 'Wolf that bit him', it: 'Lupo che l’ha morso' },
     summary: {
       en: 'Rickon’s black direwolf, which bit him after he hit Rickon with a stick.',
-      it: 'Il metalupo nero di Rickon, che ha morso Little Walder dopo che lui aveva colpito Rickon con un bastone.',
+      it: 'Il metalupo nero di Rickon, che ha morso Piccolo Walder dopo che lui aveva colpito Rickon con un bastone.',
     },
   },
   lwTheon284: {
@@ -10090,7 +10090,7 @@ const north6 = {
     type: { en: 'Ramsay’s servant', it: 'Servo di Ramsay' },
     summary: {
       en: 'Reek, the cowering prisoner he and Big Walder bring before Ramsay.',
-      it: 'Reek, il prigioniero tremante che lui e Big Walder portano davanti a Ramsay.',
+      it: 'Reek, il prigioniero tremante che lui e Grande Walder portano davanti a Ramsay.',
     },
   },
   lwRamsay284: {
@@ -10098,7 +10098,7 @@ const north6 = {
     type: { en: 'Lord he serves', it: 'Signore che serve' },
     summary: {
       en: 'Lord Ramsay, whom he and Big Walder serve as squires.',
-      it: 'Lord Ramsay, che lui e Big Walder servono come scudieri.',
+      it: 'Lord Ramsay, che lui e Grande Walder servono come scudieri.',
     },
   },
   // Wyman, the books.

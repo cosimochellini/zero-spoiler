@@ -850,7 +850,7 @@ const PINS: RelationshipPin[] = [
     order: 51,
     words: {
       en: 'with whom he jousted at the quintains',
-      it: 'con cui Little Walder si esercitava',
+      it: 'con cui Piccolo Walder si esercitava',
     },
   },
   {
@@ -1178,7 +1178,7 @@ const REFRESHED: Refreshed[] = [
     unit: 'chapter',
     from: 284,
     to: 344,
-    fresh: { en: 'he and Big Walder serve', it: 'lui e Big Walder servono' },
+    fresh: { en: 'he and Big Walder serve', it: 'lui e Grande Walder servono' },
     stale: {
       en: 'in whose service the two Frey boys are',
       it: 'al cui servizio sono i due ragazzi Frey',
