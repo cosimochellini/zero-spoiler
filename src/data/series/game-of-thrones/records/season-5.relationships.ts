@@ -2787,6 +2787,94 @@ const kingsLanding6 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 6 (#1964), the Wall: Olly in the show, held in the ice cells in
+ * "Home" (52) and hanged in "Oathbreaker" (53). Both are ordered past the
+ * books at 344.
+ */
+const wall6 = {
+  dnJonLate51: {
+    character: 'jon-snow',
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
+    summary: {
+      en: 'The steward chosen Lord Commander on Aemon’s vote. At Castle Black Jon’s own brothers stabbed him and left him in the snow.',
+      it: 'L’attendente eletto Lord Comandante con il voto di Aemon. A Castello Nero i confratelli hanno pugnalato Jon e lo hanno lasciato nella neve.',
+    },
+  },
+  dnJon52: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The steward chosen Lord Commander on Aemon’s vote. His own brothers stabbed Jon and left him in the snow, but he woke again.',
+      it: 'L’attendente eletto Lord Comandante con il voto di Aemon. I confratelli hanno pugnalato Jon e lo hanno lasciato nella neve, ma Jon si è risvegliato.',
+    },
+  },
+  dnJon53: {
+    character: 'jon-snow',
+    type: { en: 'Former Lord Commander', it: 'Ex Lord Comandante' },
+    summary: {
+      en: 'The steward chosen Lord Commander on Aemon’s vote. His own brothers stabbed Jon. Brought back, Jon gave up the command.',
+      it: 'L’attendente eletto Lord Comandante con il voto di Aemon. I confratelli hanno pugnalato Jon. Tornato in vita, Jon ha lasciato il comando.',
+    },
+  },
+  olTormund52: {
+    character: 'tormund',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The wildling who led the raid that killed Olly’s parents. When the wildlings take Castle Black, Olly rushes Tormund with a sword and is disarmed.',
+      it: 'Il bruto che ha guidato l’incursione in cui sono morti i genitori di Olly. Quando i bruti prendono Castello Nero, Olly si scaglia contro Tormund con una spada e viene disarmato.',
+    },
+  },
+  olAlliser52: {
+    character: 'alliser-thorne',
+    type: { en: 'Fellow mutineer', it: 'Compagno di ammutinamento' },
+    summary: {
+      en: 'The First Ranger who led the mutiny, taken to the ice cells with Olly.',
+      it: 'Il Primo Ranger che ha guidato l’ammutinamento, portato nelle celle di ghiaccio con Olly.',
+    },
+  },
+  olJon52: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander he stabbed, whose body the loyal brothers held behind a barred door.',
+      it: 'Il Lord Comandante che ha pugnalato, il cui corpo i confratelli fedeli hanno difeso dietro una porta sbarrata.',
+    },
+  },
+  olJon53: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander he stabbed, alive again. On the gallows Olly says nothing and glares at Jon, who cuts the rope himself.',
+      it: 'Il Lord Comandante che ha pugnalato, di nuovo vivo. Sul patibolo Olly non dice nulla e fissa Jon con odio, e Jon taglia la corda di persona.',
+    },
+  },
+  olAlliser53: {
+    character: 'alliser-thorne',
+    type: { en: 'Fellow mutineer', it: 'Compagno di ammutinamento' },
+    summary: {
+      en: 'The First Ranger who led the mutiny, hanged beside Olly.',
+      it: 'Il Primo Ranger che ha guidato l’ammutinamento, impiccato accanto a Olly.',
+    },
+  },
+  olSam52: {
+    character: 'samwell-tarly',
+    type: { en: 'Jon’s friend', it: 'Amico di Jon' },
+    summary: {
+      en: 'Jon’s friend, who once told Olly that Jon always comes back. Sam has left for the Citadel.',
+      it: 'L’amico di Jon, che un tempo ha detto a Olly che Jon torna sempre. Sam è partito per la Cittadella.',
+    },
+  },
+  olJonLate51: {
+    character: 'jon-snow',
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
+    summary: {
+      en: 'The Lord Commander he served. Olly brings Jon out with word of Jon’s uncle, and is the last to stab him.',
+      it: 'Il Lord Comandante che ha servito. Olly attira Jon fuori con una notizia sullo zio di Jon, ed è l’ultimo a pugnalarlo.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season5Relationships = {
   // King's Landing (#1858). The show: "High Sparrow" (43), his gate, to
   // "Mother's Mercy" (50). The books: Cersei VIII (262), his gate, and
@@ -3770,6 +3858,45 @@ export const season5Relationships = {
         wall.olJanos43,
       ],
     },
+    // Stage 6, the Wall (#1964): "The Red Woman" (51), with Sam gone south.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.olJonLate51,
+        wall.olAlliser50,
+        wall.olTormund48,
+        wall6.olSam52,
+        wall.olJanos43,
+      ],
+    },
+    // Stage 6, the Wall (#1964): "Home" (52) and his hanging in
+    // "Oathbreaker" (53). See `wall6`.
+    {
+      episode: 52,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.olTormund52,
+        wall6.olAlliser52,
+        wall6.olJon52,
+        wall6.olSam52,
+        wall.olJanos43,
+      ],
+    },
+    {
+      episode: 53,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.olJon53,
+        wall6.olAlliser53,
+        wall6.olTormund52,
+        wall6.olSam52,
+        wall.olJanos43,
+      ],
+    },
   ],
   // Show only: the choosing in "The House of Black and White" (42), his gate.
   'denys-mallister': [
@@ -3792,6 +3919,27 @@ export const season5Relationships = {
       chapter: 341,
       source: 'episode',
       value: [wall.dnJon50, wall.dnAlliser42, wall.dnAemon47],
+    },
+    // Stage 6, the Wall (#1964): Jon's death (51), his waking (52) and his
+    // leaving the Watch (53) reach the card from afar. Denys is in none of
+    // them.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [wall6.dnJonLate51, wall.dnAlliser42, wall.dnAemon47],
+    },
+    {
+      episode: 52,
+      chapter: 344,
+      source: 'episode',
+      value: [wall6.dnJon52, wall.dnAlliser42, wall.dnAemon47],
+    },
+    {
+      episode: 53,
+      chapter: 344,
+      source: 'episode',
+      value: [wall6.dnJon53, wall.dnAlliser42, wall.dnAemon47],
     },
   ],
   // Books only: Samwell III (252), his gate, and Samwell IV (261). Their
