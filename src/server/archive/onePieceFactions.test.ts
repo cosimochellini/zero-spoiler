@@ -8,6 +8,7 @@ import {
 import {
   changesIn,
   countsAt,
+  coveredOn,
   FACTION_UNITS,
   type FactionGate,
   type FactionMember,
@@ -16,10 +17,10 @@ import {
   pinnedIn,
   readerOf,
 } from '~/test/factionMembers'
+import { bookmarkAt } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
-import { factionBands, factionIndex } from './factions.server'
-import { entityForHandle } from './handle.server'
+import { factionIndex } from './factions.server'
 
 /**
  * One Piece's factions and who is in each (#2006), against pins taken from
@@ -411,20 +412,6 @@ const DRAWN_AT = Object.fromEntries(
   ]),
 )
 
-/** Rosinante on the Marines' page and on the Donquixote Pirates', if there. */
-function rosinanteAt(unit: string, count: number): (string | undefined)[][] {
-  const reader = readerOf(archive, unit, count)
-  return ['marines', 'donquixote-pirates'].map((faction) => {
-    const { covered = [], former = [] } = factionBands(faction, reader) ?? {}
-    return [
-      ...covered.map(({ handle }) => entityForHandle(handle, reader.archive)),
-      ...former,
-    ]
-      .map((member) => member?.id)
-      .filter((id) => id === 'donquixote-rosinante')
-  })
-}
-
 describe('the factions of One Piece', () => {
   it('are drawn again where their emblem is first shown', () => {
     expect(DRAWN_AT).toStrictEqual(REDRAWN)
@@ -481,20 +468,28 @@ describe('the factions of One Piece', () => {
     },
   )
 
-  // His record opens in both, so neither page says a thing before it does.
+  // Each opens in two factions at once: the one that opens last covers them.
   it.each([
-    { unit: 'episode', at: 704 },
-    { unit: 'chapter', at: 768 },
-  ])(
-    'say nothing of Rosinante, in two of them, before $unit $at',
-    ({ unit, at }) => {
-      expect(rosinanteAt(unit, at - 1)).toStrictEqual([[], []])
-      expect(rosinanteAt(unit, at)).toStrictEqual([
-        ['donquixote-rosinante'],
-        ['donquixote-rosinante'],
-      ])
+    {
+      id: 'donquixote-rosinante',
+      on: 'donquixote-pirates',
+      off: 'marines',
+      gates: [bookmarkAt('episode', 618), bookmarkAt('chapter', 692)],
+      last: [bookmarkAt('episode', 703), bookmarkAt('chapter', 767)],
     },
-  )
+    {
+      id: 'crocodile',
+      on: 'baroque-works',
+      off: 'warlords',
+      gates: [bookmarkAt('episode', 64), bookmarkAt('chapter', 107)],
+      last: [bookmarkAt('episode', 91), bookmarkAt('chapter', 154)],
+    },
+  ])('cover $id on $on, never on $off', ({ gates, id, last, off, on }) => {
+    for (const bookmark of [null, ...gates, ...last]) {
+      expect(coveredOn(archive, on, bookmark)).toContain(id)
+      expect(coveredOn(archive, off, bookmark)).not.toContain(id)
+    }
+  })
 
   it('are all listed with their members', () => {
     expect(Object.keys(MEMBERS).toSorted(byString())).toStrictEqual(

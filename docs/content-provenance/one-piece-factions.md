@@ -657,6 +657,25 @@ faction's list is short:
 | Cross Guild                        | Richie                                                                                                                                                             |
 | Knights of God                     | Figarland Garling, Figarland Shamrock                                                                                                                              |
 
+### Under fog in one faction alone
+
+Six people's records open in two factions at once. Each is covered on the page
+of the faction that opens last, and never counted on the other:
+
+| Character            | Opens     | Covered on            | Shown under fog       | Never counted on |
+| -------------------- | --------- | --------------------- | --------------------- | ---------------- |
+| Crocodile            | 92 / 155  | Baroque Works         | 64–91 / 107–154       | Warlords         |
+| Donquixote Rosinante | 704 / 768 | Donquixote Pirates    | 618–703 / 692–767     | Marines          |
+| Charlotte Linlin     | 786 / 831 | Big Mom Pirates       | 571–785 / 653–830     | Emperors         |
+| Gecko Moria          | 349 / 455 | Thriller Bark Pirates | never, same threshold | Warlords         |
+| Boa Hancock          | 410 / 516 | Kuja Pirates          | never, same threshold | Warlords         |
+| Kaido                | 739 / 795 | Beasts Pirates        | never, same threshold | Emperors         |
+
+A tile prints a threshold and no name, so it says only that some member's record
+opens there. Crocodile's does not say that he is the head, or a Warlord: the
+ranks page prints a seat of an unmet holder with no threshold and no handle, and
+the Warlords' page does not count him. None of the three gives anyone away.
+
 ### Lists that mislead as they stand
 
 To settle before the pages open (#2008):

@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest'
 import {
   changesIn,
   countsAt,
+  coveredOn,
   FACTION_UNITS,
   type FactionGate,
   type FactionMember,
@@ -12,6 +13,7 @@ import {
   pinnedIn,
   readerOf,
 } from '~/test/factionMembers'
+import { bookmarkAt } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
 import type { Reader } from './reader.server'
@@ -300,6 +302,18 @@ describe('the factions of Hunter x Hunter', () => {
           {}
         : changesIn(archive, entity, [unit, LAST[unit]]),
       ).toStrictEqual(pinnedIn(members, unit))
+    },
+  )
+
+  // The Zodiacs open after the Association, and the eleven with them.
+  it.each([null, bookmarkAt('episode', 136), bookmarkAt('chapter', 318)])(
+    'cover eleven Zodiacs on their own page and not on the Association’s (%j)',
+    (bookmark) => {
+      const zodiacs = coveredOn(archive, 'zodiacs', bookmark)
+      const hunters = coveredOn(archive, 'hunter-association', bookmark)
+
+      expect(zodiacs).toHaveLength(11)
+      expect(hunters.filter((id) => zodiacs.includes(id))).toStrictEqual([])
     },
   )
 

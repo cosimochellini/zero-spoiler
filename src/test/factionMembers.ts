@@ -1,6 +1,16 @@
 import type { Entity, SeriesArchive } from '~/data/types'
-import { factionIndex, factionMembers } from '~/server/archive/factions.server'
-import { type Reader, readerFor } from '~/server/archive/reader.server'
+import type { Bookmark } from '~/lib/progress/episode'
+import {
+  factionBands,
+  factionIndex,
+  factionMembers,
+} from '~/server/archive/factions.server'
+import { entityForHandle } from '~/server/archive/handle.server'
+import {
+  pageReader,
+  type Reader,
+  readerFor,
+} from '~/server/archive/reader.server'
 
 import { bookmarkAt } from './gates'
 
@@ -46,6 +56,19 @@ export function gatesIn(
 /** The factions a reader finds open on the index. */
 export function openAt(reader: Reader): string[] {
   return factionIndex(reader).open.map(({ id }) => id)
+}
+
+/** Who a faction's page covers for this bookmark, `null` with none. */
+export function coveredOn(
+  archive: SeriesArchive,
+  id: string,
+  bookmark: Bookmark,
+): (string | undefined)[] {
+  const reader = pageReader(archive, bookmark, { id, locale: 'en' })
+  const { covered = [] } = factionBands(id, reader) ?? {}
+  return covered.map(
+    ({ handle }) => entityForHandle(handle, reader.archive)?.id,
+  )
 }
 
 /** Every open faction's current / former / covered members. */

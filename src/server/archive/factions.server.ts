@@ -1,3 +1,5 @@
+import { byNumber, byValue } from 'sort-es'
+
 import type { Entity } from '~/data/types'
 import { type Gated, type Source, thresholdIn } from '~/lib/progress/spoiler'
 import type {
@@ -165,20 +167,16 @@ export function factionLinks(
  * - Covered: a character not reached yet, only where the membership opens
  *   with the character's own record. One who joins, or is revealed, later is
  *   in no list and no count until then: a tile's threshold would tell which
- *   character it is about once that record opens. Nor is one whose record
- *   opens in several factions at once: the same handle and threshold on two
- *   pages would tell that somebody is in both.
+ *   character it is about once that record opens. One whose record opens in
+ *   several factions at once is covered in one alone (`homeOf`): the same
+ *   handle and threshold on two pages would tell that somebody is in both.
  */
 export function factionMembers(faction: Entity, r: Reader): FactionMembers {
   const gatesIn = membershipGates(r)
-  const others = r.archive.entities.filter(
-    ({ id, kind }) => kind === 'faction' && id !== faction.id,
-  )
   const members: FactionMembers = { covered: [], current: [], former: [] }
 
   for (const entity of r.order(r.archive.characters)) {
-    const asked = { entity, gatesIn, group: faction.id, others }
-    const standing = standingOf(asked, r)
+    const standing = standingOf({ entity, gatesIn, group: faction.id }, r)
     if (standing === 'covered') {
       members.covered.push(coveredOf(entity, r.archive))
     } else if (standing !== null) {
@@ -192,30 +190,68 @@ export function factionMembers(faction: Entity, r: Reader): FactionMembers {
 /** The gate of each membership that joins a character to a group. */
 type GatesIn = (entity: Entity, group: string) => Gated[]
 
-/** A character and a group, with the gates and the series' other factions. */
+/** A character and a group, with the gates that may join them. */
 interface Membership {
   entity: Entity
   gatesIn: GatesIn
   group: string
-  others: Entity[]
 }
 
 /** The list a character goes in, if any (`factionMembers`). */
 function standingOf(
-  { entity, gatesIn, group, others }: Membership,
+  { entity, gatesIn, group }: Membership,
   r: Reader,
 ): keyof FactionMembers | null {
   if (!r.sees(entity)) {
-    const opensIn = (id: string): boolean =>
-      gatesIn(entity, id).some((gate) => opensWith(gate, entity, r))
-    const once = opensIn(group) && others.every(({ id }) => !opensIn(id))
-    return once ? 'covered' : null
+    const covered =
+      gatesIn(entity, group).some((gate) => opensWith(gate, entity, r))
+      && homeOf({ entity, gatesIn }, r) === group
+    return covered ? 'covered' : null
   }
   if (gatesIn(entity, group).some((gate) => r.sees(gate))) {
     return belongs({ entity, group }, r) ? 'current' : 'former'
   }
 
   return null
+}
+
+/**
+ * The one faction that covers a character: of those their record opens in,
+ * the one that opens last, and on a tie the first in the order of their tags.
+ * It is read off the archive in the reader's unit, never off the bookmark, so
+ * it does not move as another faction opens: until the last one does, the
+ * character is covered nowhere. With no bookmark the unit is the episode,
+ * which orders a shared page's lists too, or the one source of a faction one
+ * medium alone tells (`pageReader`).
+ */
+function homeOf(
+  { entity, gatesIn }: Pick<Membership, 'entity' | 'gatesIn'>,
+  r: Reader,
+): string | undefined {
+  const { unit } = r
+  const opensAt = thresholdIn(entity, unit)
+  const tags = r.archive.dossierOf(entity)?.affiliation ?? []
+  const groups = new Set(tags.flatMap(({ factions = [] }) => factions))
+  for (const { id } of r.archive.bodies) {
+    groups.add(id)
+  }
+
+  const opened: Entity[] = []
+  for (const id of groups) {
+    const faction = factionOf(id, r)
+    const isTold = gatesIn(entity, id).some(
+      ({ source = unit, ...gate }) =>
+        source === unit && thresholdIn(gate, unit) <= opensAt,
+    )
+    if (faction !== undefined && isTold) {
+      opened.push(faction)
+    }
+  }
+
+  // The sort is stable, so a tie stays in the order of the tags.
+  return opened.toSorted(
+    byValue((faction) => thresholdIn(faction, unit), byNumber({ desc: true })),
+  )[0]?.id
 }
 
 /** Tags and seats, a group's seats read once for every character asked. */
