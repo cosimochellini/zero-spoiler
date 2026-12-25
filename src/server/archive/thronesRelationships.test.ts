@@ -942,7 +942,13 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'three-eyed-crow',
     ],
   },
-  { group: 'Braavos', issue: '#1967', owners: [] },
+  {
+    group: 'Braavos',
+    issue: '#1967',
+    // Arya's show page at the Twins (60) is hers alone: Walder Frey's own
+    // page is the Riverlands group's (#1970).
+    owners: ['arya-stark', 'brusco', 'jaqen-hghar', 'lady-crane', 'waif'],
+  },
   { group: 'Meereen and the Dothraki', issue: '#1968', owners: [] },
   { group: 'Tyrion’s road and the Golden Company', issue: '#1969', owners: [] },
   { group: 'The Riverlands and the Iron Islands', issue: '#1970', owners: [] },
