@@ -40,9 +40,9 @@ export const TITLES = {
     'supernovae': 'Super Rookie',
     // The East Blue saga's (#2009): the wiki's apostrophe is straight.
     'buggys-delivery': "Buggy's Delivery",
-    // The Alabasta saga's (#2010). The rebels have no page of their own: the
-    // rebellion's tells of them.
-    'alabasta-rebel-army': 'Operation Utopia',
+    // The Alabasta saga's (#2010). The rebels have no page of their own:
+    // their leader's dates them.
+    'alabasta-rebel-army': 'Koza',
     'black-drum-kingdom': 'Evil Black Drum Kingdom',
     'nefertari-family': 'Nefertari Family',
     'super-spot-billed-duck-squad': 'Super Spot-Billed Duck Troops',
@@ -353,6 +353,10 @@ export const CHAPTER_LATE = {
   // An officer says in chapter 98 that the scaffold is the World Government's;
   // the wiki dates a later sight, chapter 142.
   'world-government': 98,
+  // #2010: Mr. 3 names the crew in chapter 118 and Dalton tells of the kingdom
+  // in chapter 133; the wiki dates later sights, chapters 129 and 142.
+  'giant-warrior-pirates': 118,
+  'drum-kingdom': 133,
 }
 
 /**

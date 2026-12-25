@@ -1,3 +1,5 @@
+import type { Faction } from '~/lib/view/faction'
+
 import { alabastaChronicles } from './alabasta.chronicle'
 import { alabastaRelationships } from './alabasta.relationships'
 import type { OnePieceSaga } from './saga'
@@ -68,6 +70,15 @@ const FORMER_BW_OFFICER = {
 // chapter 211, episode 127: the company ends there, for the agents who are
 // caught and for those who are not (#2010).
 const COMPANY_FALLS = { episode: 127, chapter: 211 }
+
+const INDEPENDENT: Faction[] = ['independent']
+
+/** The last step of a fruit eater, whose entries always carry a tag. */
+const OFFICER_LEAVES = {
+  ...COMPANY_FALLS,
+  factions: INDEPENDENT,
+  value: FORMER_BW_OFFICER,
+}
 
 const FORMER_BW_FRONTIER = {
   it: 'Ex agente di frontiera di Baroque Works',
@@ -1030,11 +1041,7 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         { episode: 66, factions: ['baroque-works'], value: BW },
         { episode: 91, factions: ['baroque-works'], value: BW_OFFICER },
-        {
-          ...COMPANY_FALLS,
-          factions: ['independent'],
-          value: FORMER_BW_OFFICER,
-        },
+        OFFICER_LEAVES,
       ],
       devilFruit: [{ episode: 66, value: ['bomb-bomb-fruit'] }],
     },
@@ -1052,11 +1059,7 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         { episode: 66, factions: ['baroque-works'], value: BW },
         { episode: 91, factions: ['baroque-works'], value: BW_OFFICER },
-        {
-          ...COMPANY_FALLS,
-          factions: ['independent'],
-          value: FORMER_BW_OFFICER,
-        },
+        OFFICER_LEAVES,
       ],
       devilFruit: [{ episode: 66, value: ['kilo-kilo-fruit'] }],
     },
@@ -1159,11 +1162,7 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         { episode: 70, factions: ['baroque-works'], value: BW },
         { episode: 91, factions: ['baroque-works'], value: BW_OFFICER },
-        {
-          ...COMPANY_FALLS,
-          factions: ['independent'],
-          value: FORMER_BW_OFFICER,
-        },
+        OFFICER_LEAVES,
         {
           episode: 424,
           chapter: 527,
@@ -1411,11 +1410,7 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         { episode: 78, factions: ['baroque-works'], value: BW },
         { episode: 91, factions: ['baroque-works'], value: BW_OFFICER },
-        {
-          ...COMPANY_FALLS,
-          factions: ['independent'],
-          value: FORMER_BW_OFFICER,
-        },
+        OFFICER_LEAVES,
         // Still a prisoner at 451: he stays behind at the Gates of Justice.
         {
           episode: 431,
@@ -2107,11 +2102,7 @@ export const alabasta: OnePieceSaga = {
       ],
       affiliation: [
         { episode: 103, factions: ['baroque-works'], value: BW_OFFICER },
-        {
-          ...COMPANY_FALLS,
-          factions: ['independent'],
-          value: FORMER_BW_OFFICER,
-        },
+        OFFICER_LEAVES,
         // Episode 434 adapts chapter 533, where he is first seen in Impel
         // Down, hauling lumber on Level 4.
         {
@@ -2155,11 +2146,7 @@ export const alabasta: OnePieceSaga = {
       ],
       affiliation: [
         { episode: 103, factions: ['baroque-works'], value: BW_OFFICER },
-        {
-          ...COMPANY_FALLS,
-          factions: ['independent'],
-          value: FORMER_BW_OFFICER,
-        },
+        OFFICER_LEAVES,
       ],
       devilFruit: [
         { episode: 117, chapter: 190, value: ['spike-spike-fruit'] },
@@ -2208,11 +2195,7 @@ export const alabasta: OnePieceSaga = {
       ],
       affiliation: [
         { episode: 103, factions: ['baroque-works'], value: BW_OFFICER },
-        {
-          ...COMPANY_FALLS,
-          factions: ['independent'],
-          value: FORMER_BW_OFFICER,
-        },
+        OFFICER_LEAVES,
       ],
       devilFruit: [{ episode: 113, chapter: 184, value: ['mole-mole-fruit'] }],
     },
