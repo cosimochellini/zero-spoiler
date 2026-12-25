@@ -4,6 +4,7 @@ import {
   chapterAtEpisode,
   episodeAtChapter,
 } from '~/data/series/one-piece/chapter-table'
+import type { LocalizedText } from '~/data/types'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { Gated } from '~/lib/progress/spoiler'
 import { recordIn } from '~/test/gates'
@@ -145,8 +146,12 @@ describe('the pin moved by the #2270 re-check', () => {
   })
 })
 
-/** The bodies of the stories under one title that a reader has reached. */
-function told(owner: string, title: string, bookmark: Bookmark): string[] {
+/** The stories under one English title that a reader has reached. */
+function told(
+  owner: string,
+  title: string,
+  bookmark: Bookmark,
+): LocalizedText[] {
   return archive
     .reachedOf(
       readerFor(archive, bookmark, 'en'),
@@ -154,11 +159,20 @@ function told(owner: string, title: string, bookmark: Bookmark): string[] {
       'chronicle',
     )
     .filter(({ value }) => value.title.en === title)
-    .map(({ value }) => value.body.en)
+    .map(({ value }) => value.body)
 }
 
-const rock = (bookmark: Bookmark): string[] =>
-  told('sanji', 'The rock, and Zeff’s leg', bookmark)
+/** What each reached story of the rock tells, English then Italian. */
+const rock = (bookmark: Bookmark): string[][] =>
+  told('sanji', 'The rock, and Zeff’s leg', bookmark).map(
+    ({ en, it: italian }) =>
+      [
+        en.includes('cut it off with a chain') ? 'chain' : '',
+        en.includes('his own leg and eating it') ? 'eaten' : '',
+        italian.includes('tranciarsela con una catena') ? 'chain' : '',
+        italian.includes('tagliandosi una gamba e mangiandola') ? 'eaten' : '',
+      ].filter((way) => way !== ''),
+  )
 
 describe('the stories #2009 pins or tells once a medium', () => {
   it.each([
@@ -177,13 +191,10 @@ describe('the stories #2009 pins or tells once a medium', () => {
   })
 
   it('tells how Zeff loses his leg as each medium does', () => {
-    const chain = [expect.stringContaining('cut it off with a chain')]
-    const eaten = [expect.stringContaining('his own leg and eating it')]
-
     expect(rock(at('episode', 25))).toStrictEqual([])
-    expect(rock(at('episode', 26))).toStrictEqual(chain)
+    expect(rock(at('episode', 26))).toStrictEqual([['chain', 'chain']])
     expect(rock(at('chapter', 57))).toStrictEqual([])
-    expect(rock(at('chapter', 58))).toStrictEqual(eaten)
+    expect(rock(at('chapter', 58))).toStrictEqual([['eaten', 'eaten']])
     expect(rock(null)).toStrictEqual([])
   })
 })

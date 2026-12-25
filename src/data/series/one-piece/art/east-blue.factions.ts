@@ -79,7 +79,7 @@ export const eastBlueFactionArt = {
       role: 'accent',
     },
     {
-      d: 'M42 62 C41 70 42 74 45 78 M88 62 C89 70 88 74 85 78 M60 92 H70 L65 98 Z M65 98 V103',
+      d: 'M42 62 C41 70 42 74 45 78 M88 62 C89 70 88 74 85 78 M60 92 H70 L65 98 Z',
       role: 'soft',
     },
     { d: 'M50 93 L14 87 M50 98 L16 101 M80 93 L104 89 M80 98 L103 101' },
@@ -225,7 +225,7 @@ export const eastBlueFactionArt = {
   ],
   // The private line: a small Den Den Mushi, its receiver in the cradle.
   // Koby talks to X Drake on one in chapter 956 and episode 957. The unit has
-  // no emblem on the wiki.
+  // no emblem on the wiki. Plain stalks, no eyes and no mouth.
   'sword': [
     {
       d: 'M42 62 V50 C42 32 60 25 83 25 C106 25 124 32 124 50 V62 H102 V54 C102 46 96 42 83 42 C70 42 64 46 64 54 V62 Z M42 54 H64 M102 54 H124',
@@ -250,10 +250,6 @@ export const eastBlueFactionArt = {
     { d: 'M28 113 L19 93 M37 112 L38 91' },
     {
       d: 'M11 87 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0 M33 85 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0',
-    },
-    {
-      d: 'M12 88 L22 86 M34 86 L44 84 M15 149 C20 152 25 152 30 149',
-      role: 'soft',
     },
     {
       d: 'M108 108 L122 94 M110 118 L125 103 M106 134 L125 115 M40 158 H128',
