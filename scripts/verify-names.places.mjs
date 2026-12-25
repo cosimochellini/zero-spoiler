@@ -264,7 +264,9 @@ export const PLACE_NAMES_KEPT = {
   // the Italian Game of Thrones Wiki's page (Castel Stokeworth its
   // Stokeworth page's "detto anche", Shandystone its Arianne Martell page),
   // the Greenblood Italian Wikipedia's Personaggi page (its Dalt entry).
-  // The dub's and Mondadori's forms are unchecked.
+  // All are kept by owner ruling (#2111: 2026-12-16, and 2026-12-25 for Castel
+  // Stokeworth, Hammerhorn, Sussurri and Isola Silenziosa), not checked
+  // against a printed Mondadori edition.
   'house-of-black-and-white': 'Casa del Bianco e del Nero',
   'water-gardens': 'Giardini dell’Acqua',
   'castle-stokeworth': 'Castel Stokeworth',
@@ -285,7 +287,9 @@ export const PLACE_NAMES_KEPT = {
   // #1941: the sixth stage's places with no section of their own, each the
   // Italian Game of Thrones Wiki's page (Sisterton its Scudo di Sisterton
   // page, Selhorys its Qavo Nogarys page, the Isle of Cedars its Ghozai
-  // page). The Mondadori forms are unchecked.
+  // page). All are kept by owner ruling (#2111: 2026-12-16, and 2026-12-25 for
+  // Raventree Hall and Posatoio del Grifone), not checked against a printed
+  // Mondadori edition.
   'ghoyan-drohe': 'Ghoyan Drohe',
   'sisterton': 'Sisterton',
   'selhorys': 'Selhorys',
