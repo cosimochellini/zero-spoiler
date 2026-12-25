@@ -5065,6 +5065,421 @@ const kingsLanding6 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 6 (#1964), the Wall: Tormund in both media, and the books' Val and
+ * Mance at Castle Black. Ordering numbers as in `wall6` of
+ * season-1.relationships.ts.
+ */
+const wall6 = {
+  // Tormund, the show.
+  toEdd52: {
+    character: 'eddison-tollett',
+    type: { en: 'Crow', it: 'Corvo' },
+    summary: {
+      en: 'The crow who comes for Tormund’s people when the mutineers kill Jon. Edd and the free folk take Castle Black almost without bloodshed.',
+      it: 'Il corvo che viene a chiamare la gente di Tormund quando gli ammutinati uccidono Jon. Edd e il popolo libero prendono Castello Nero quasi senza spargimento di sangue.',
+    },
+  },
+  toAlliser52: {
+    character: 'alliser-thorne',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The knight he once wounded, who led the mutiny. Tormund’s wildlings take him and send him to the ice cells.',
+      it: 'Il cavaliere che un tempo ha ferito, a capo dell’ammutinamento. I bruti di Tormund lo catturano e lo mandano nelle celle di ghiaccio.',
+    },
+  },
+  toJon52: {
+    character: 'jon-snow',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The crow who brought the free folk through the Wall. Seeing Jon’s body on the table, Tormund had his men gather wood for a pyre.',
+      it: 'Il corvo che ha fatto passare il popolo libero oltre la Barriera. Alla vista del corpo di Jon sul tavolo, Tormund ha mandato i suoi uomini a raccogliere legna per una pira.',
+    },
+  },
+  toOlly52: {
+    character: 'olly',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The boy who rushes Tormund with a sword. Tormund disarms him with ease.',
+      it: 'Il ragazzo che si scaglia contro Tormund con una spada. Tormund lo disarma senza fatica.',
+    },
+  },
+  toJon53: {
+    character: 'jon-snow',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The crow, alive again. Tormund jokes with Jon in the yard and hugs him hard.',
+      it: 'Il corvo, di nuovo vivo. Tormund scherza con Jon nel cortile e lo stringe in un forte abbraccio.',
+    },
+  },
+  toAlliser53: {
+    character: 'alliser-thorne',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The knight he once wounded, hanged by Jon for the mutiny.',
+      it: 'Il cavaliere che un tempo ha ferito, impiccato da Jon per l’ammutinamento.',
+    },
+  },
+  toOlly53: {
+    character: 'olly',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The boy who rushed Tormund with a sword, hanged by Jon with the mutineers.',
+      it: 'Il ragazzo che si è scagliato contro Tormund con una spada, impiccato da Jon con gli ammutinati.',
+    },
+  },
+  toJon54: {
+    character: 'jon-snow',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Jon, who means to fight Ramsay. Tormund can give him some two thousand fighters, far fewer than Ramsay has.',
+      it: 'Jon, che vuole combattere Ramsay. Tormund può dargli circa duemila combattenti, molti meno di quelli di Ramsay.',
+    },
+  },
+  toJon57: {
+    character: 'jon-snow',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Jon, whom Tormund helps win over the free folk’s elders. When the free folk say they will do a thing, Tormund tells him, they do it.',
+      it: 'Jon, che Tormund aiuta a convincere gli anziani del popolo libero. Quando il popolo libero dice che farà una cosa, gli spiega Tormund, la fa.',
+    },
+  },
+  toSmalljon59: {
+    character: 'smalljon-umber',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The lord of Last Hearth, fighting for Ramsay. Tormund tears out his throat with his teeth and stabs him to death.',
+      it: 'Il lord di Ultimo Focolare, che combatte per Ramsay. Tormund gli strappa la gola a morsi e lo finisce a pugnalate.',
+    },
+  },
+  toDavos59: {
+    character: 'davos-seaworth',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Stannis’s former Hand. The night before the battle, he and Tormund agree they may each have served the wrong king.',
+      it: 'L’ex Primo Cavaliere di Stannis. La notte prima della battaglia, lui e Tormund ammettono di aver forse servito il re sbagliato.',
+    },
+  },
+  toJon59: {
+    character: 'jon-snow',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Jon, beside whom Tormund fights. When the knights of the Vale break Ramsay’s army, Jon and Tormund chase Ramsay into Winterfell.',
+      it: 'Jon, accanto al quale Tormund combatte. Quando i cavalieri della Valle spezzano l’esercito di Ramsay, Jon e Tormund inseguono Ramsay fino a Grande Inverno.',
+    },
+  },
+  toYohn60: {
+    character: 'yohn-royce',
+    type: { en: 'Lord of the Vale', it: 'Lord della Valle' },
+    summary: {
+      en: 'A lord of the Vale, who calls the free folk invaders. Tormund answers that they were invited.',
+      it: 'Un lord della Valle, che chiama invasori i bruti. Tormund risponde che sono stati invitati.',
+    },
+  },
+  toJon60: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'Jon, hailed King in the North in Winterfell’s hall.',
+      it: 'Jon, acclamato Re del Nord nella sala di Grande Inverno.',
+    },
+  },
+  // Tormund, the books.
+  toJon325: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, whose terms Tormund accepts. Tormund’s people may pass the Wall for a hundred boys as hostages and all their valuables.',
+      it: 'Il Lord Comandante, di cui Tormund accetta le condizioni. La gente di Tormund potrà passare la Barriera in cambio di cento ragazzi come ostaggi e di tutti gli oggetti di valore.',
+    },
+  },
+  toVal325: {
+    character: 'val',
+    type: { en: 'Envoy', it: 'Messaggera' },
+    summary: {
+      en: 'Dalla’s sister, who found him in the haunted forest and brought him Jon’s offer.',
+      it: 'La sorella di Dalla, che lo ha trovato nella Foresta Stregata e gli ha portato l’offerta di Jon.',
+    },
+  },
+  toJon330: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander. Tormund leads three thousand of his people through the gate and gives his own son as a hostage, whom Jon takes as a squire. Tormund says the horn Melisandre burned was not the Horn of Joramun.',
+      it: 'Il Lord Comandante. Tormund guida tremila dei suoi attraverso la porta e consegna come ostaggio il proprio figlio, che Jon prende come scudiero. Tormund dice che il corno bruciato da Melisandre non era il Corno di Joramun.',
+    },
+  },
+  toJon341: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who plans the rescue at Hardhome with Tormund. After Ramsay’s letter Jon means to ride to Winterfell, and to put Tormund in command at Hardhome.',
+      it: 'Il Lord Comandante, che prepara con Tormund i soccorsi ad Aspra Dimora. Dopo la lettera di Ramsay, Jon vuole andare a Grande Inverno e affidare a Tormund il comando ad Aspra Dimora.',
+    },
+  },
+  toGerrick341: {
+    character: 'gerrick-kingsblood',
+    type: { en: 'Wildling', it: 'Bruto' },
+    summary: {
+      en: 'A wildling whom the queen hails as King of the Wildlings, of Raymun Redbeard’s line. Tormund says Gerrick comes from Raymun’s younger brother.',
+      it: 'Un bruto che la regina proclama Re dei bruti, della stirpe di Raymun Barbarossa. Tormund dice che Gerrick discende dal fratello minore di Raymun.',
+    },
+  },
+  // Val, the books.
+  vaJon311: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who sends her into the haunted forest to find Tormund and offer his people shelter. Jon tells her the Wall killed Jarl, not Jon. She promises to be back by the full moon.',
+      it: 'Il Lord Comandante, che la manda nella Foresta Stregata a cercare Tormund e a offrire riparo alla sua gente. Jon le dice che a uccidere Jarl è stata la Barriera, non lui. Lei promette di tornare entro la luna piena.',
+    },
+  },
+  vaGilly311: {
+    character: 'gilly',
+    type: { en: 'Craster’s daughter', it: 'Figlia di Craster' },
+    summary: {
+      en: 'Craster’s daughter, who left her own son at Castle Black. Val calls the boy Monster, and warns Jon to keep him away from Melisandre.',
+      it: 'La figlia di Craster, che ha lasciato il proprio figlio a Castello Nero. Val chiama il bambino Mostro, e avverte Jon di tenerlo lontano da Melisandre.',
+    },
+  },
+  vaTormund311: {
+    character: 'tormund',
+    type: {
+      en: 'Chief she was sent to find',
+      it: 'Capo che è stata mandata a cercare',
+    },
+    summary: {
+      en: 'The wildling chief she was sent to find beyond the Wall.',
+      it: 'Il capo dei bruti che è stata mandata a cercare oltre la Barriera.',
+    },
+  },
+  vaMance311: {
+    character: 'mance-rayder',
+    type: { en: 'Sister’s husband', it: 'Marito della sorella' },
+    summary: {
+      en: 'Her sister’s husband. Melisandre spared him from the fire and sent him south in disguise.',
+      it: 'Il marito di sua sorella. Melisandre lo ha risparmiato dal fuoco e lo ha mandato a sud sotto mentite spoglie.',
+    },
+  },
+  vaJon325: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, with whom she goes to tell the queen of his bargain with Tormund.',
+      it: 'Il Lord Comandante, con cui va a riferire alla regina l’accordo con Tormund.',
+    },
+  },
+  vaSelyse325: {
+    character: 'selyse-baratheon',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The southern queen, who expects the free folk to kneel. Val tells her that they do not.',
+      it: 'La regina del sud, che si aspetta che il popolo libero si inginocchi. Val le dice che non lo fa.',
+    },
+  },
+  vaShireen325: {
+    character: 'shireen-baratheon',
+    type: { en: 'Princess', it: 'Principessa' },
+    summary: {
+      en: 'The queen’s daughter, whose greyscale Val calls death. Val wants the baby kept away from Shireen.',
+      it: 'La figlia della regina, il cui morbo grigio Val chiama morte. Val vuole che il bambino sia tenuto lontano da Shireen.',
+    },
+  },
+  vaTormund325: {
+    character: 'tormund',
+    type: { en: 'Wildling chief', it: 'Capo dei bruti' },
+    summary: {
+      en: 'The wildling chief she brought back to the Wall with his people.',
+      it: 'Il capo dei bruti che ha riportato alla Barriera con la sua gente.',
+    },
+  },
+  // Mance Rayder, the books.
+  maMelisandre303: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who spared him from the fire and gave his face to the Lord of Bones, burned in his place. She wants him to bring Jon the girl she saw in her flames.',
+      it: 'La sacerdotessa rossa, che lo ha risparmiato dal fuoco e ha dato il suo volto al Lord delle Ossa, bruciato al suo posto. Vuole che lui porti a Jon la ragazza vista nelle fiamme.',
+    },
+  },
+  maLordOfBones303: {
+    character: 'lord-of-bones',
+    type: { en: 'Raider', it: 'Razziatore' },
+    summary: {
+      en: 'The raider burned in the cage in his place, wearing his face.',
+      it: 'Il razziatore bruciato nella gabbia al suo posto, con il suo volto.',
+    },
+  },
+  maJon303: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who thought Mance burned and had the burning ended with arrows. Melisandre shows Jon that the man burned was the Lord of Bones.',
+      it: 'Il Lord Comandante, che credeva Mance bruciato e ha fatto porre fine al rogo con le frecce. Melisandre mostra a Jon che l’uomo bruciato era il Lord delle Ossa.',
+    },
+  },
+  maRamsay341: {
+    character: 'ramsay-snow',
+    type: { en: 'Letter writer', it: 'Autore della lettera' },
+    summary: {
+      en: 'Ramsay Bolton, whose letter to Jon claims that he holds Mance in a cage and has flayed his spearwives.',
+      it: 'Ramsay Bolton, la cui lettera a Jon sostiene di tenere Mance in gabbia e di aver scuoiato le sue mogli di lancia.',
+    },
+  },
+  toMance325: {
+    character: 'mance-rayder',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The King-Beyond-the-Wall, taken when Stannis’s knights broke the free folk. Tormund believes Mance burned at Castle Black.',
+      it: 'Il Re oltre la Barriera, catturato quando i cavalieri di Stannis hanno spezzato il popolo libero. Tormund crede che Mance sia bruciato a Castello Nero.',
+    },
+  },
+  toMance341: {
+    character: 'mance-rayder',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The King-Beyond-the-Wall, taken when Stannis’s knights broke the free folk. Ramsay Bolton’s letter to Jon claims to hold Mance in a cage.',
+      it: 'Il Re oltre la Barriera, catturato quando i cavalieri di Stannis hanno spezzato il popolo libero. La lettera di Ramsay Bolton a Jon sostiene di tenere Mance in gabbia.',
+    },
+  },
+  toStannis325: {
+    character: 'stannis-baratheon',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The king whose knights broke Tormund’s spearmen beneath the Wall. Stannis has since marched south against the Boltons.',
+      it: 'Il re i cui cavalieri hanno spezzato i lancieri di Tormund sotto la Barriera. Da allora Stannis è partito verso sud contro i Bolton.',
+    },
+  },
+  toStannis341: {
+    character: 'stannis-baratheon',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The king whose knights broke Tormund’s spearmen beneath the Wall. Ramsay Bolton’s letter to Jon claims Stannis died in battle.',
+      it: 'Il re i cui cavalieri hanno spezzato i lancieri di Tormund sotto la Barriera. La lettera di Ramsay Bolton a Jon sostiene che Stannis è morto in battaglia.',
+    },
+  },
+  maVal303: {
+    character: 'val',
+    type: { en: 'Wife’s sister', it: 'Sorella della moglie' },
+    summary: {
+      en: 'His wife’s sister, taken captive with the free folk beneath the Wall.',
+      it: 'La sorella di sua moglie, fatta prigioniera con il popolo libero sotto la Barriera.',
+    },
+  },
+  maVal341: {
+    character: 'val',
+    type: { en: 'Wife’s sister', it: 'Sorella della moglie' },
+    summary: {
+      en: 'His wife’s sister. Jon freed her to find Tormund, and she came back with the free folk.',
+      it: 'La sorella di sua moglie. Jon l’ha liberata perché cercasse Tormund, e lei è tornata con il popolo libero.',
+    },
+  },
+  maMelisandre341: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who spared him from the fire and sent him south with six spearwives to find a girl she saw in her flames.',
+      it: 'La sacerdotessa rossa, che lo ha risparmiato dal fuoco e lo ha mandato a sud con sei mogli di lancia a cercare una ragazza vista nelle fiamme.',
+    },
+  },
+  maJon341: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who sent him south on Melisandre’s word. Ramsay Bolton’s letter to Jon claims Mance is caged at Winterfell.',
+      it: 'Il Lord Comandante, che lo ha mandato a sud sulla parola di Melisandre. La lettera di Ramsay Bolton a Jon sostiene che Mance è in gabbia a Grande Inverno.',
+    },
+  },
+  toMance272: {
+    character: 'mance-rayder',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The King-Beyond-the-Wall, taken when Stannis’s knights broke the free folk.',
+      it: 'Il Re oltre la Barriera, catturato quando i cavalieri di Stannis hanno spezzato il popolo libero.',
+    },
+  },
+  toStannis272: {
+    character: 'stannis-baratheon',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The king whose knights broke Tormund’s spearmen beneath the Wall.',
+      it: 'Il re i cui cavalieri hanno spezzato i lancieri di Tormund sotto la Barriera.',
+    },
+  },
+  vaMance272: {
+    character: 'mance-rayder',
+    type: { en: 'Sister’s husband', it: 'Marito della sorella' },
+    summary: {
+      en: 'Her sister’s husband, a captive at Castle Black.',
+      it: 'Il marito di sua sorella, tenuto prigioniero a Castello Nero.',
+    },
+  },
+  vaMance282: {
+    character: 'mance-rayder',
+    type: { en: 'Sister’s husband', it: 'Marito della sorella' },
+    summary: {
+      en: 'Her sister’s husband, burned in a cage before the free folk.',
+      it: 'Il marito di sua sorella, bruciato in una gabbia davanti al popolo libero.',
+    },
+  },
+  vaMance303: {
+    character: 'mance-rayder',
+    type: { en: 'Sister’s husband', it: 'Marito della sorella' },
+    summary: {
+      en: 'Her sister’s husband. Melisandre spared him from the fire, and another man burned in his place.',
+      it: 'Il marito di sua sorella. Melisandre lo ha risparmiato dal fuoco, e al suo posto è bruciato un altro uomo.',
+    },
+  },
+  vaJon272: {
+    character: 'jon-snow',
+    type: { en: 'Crow', it: 'Corvo' },
+    summary: {
+      en: 'The crow who told her she might not bring her sister’s son to Mance. Jon is now Lord Commander.',
+      it: 'Il corvo che le ha detto che non poteva portare da Mance il figlio di sua sorella. Ora Jon è Lord Comandante.',
+    },
+  },
+  toMance51: {
+    character: 'mance-rayder',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'The late King-Beyond-the-Wall. Stannis had Mance burned for refusing to kneel, and an arrow from Jon ended it.',
+      it: 'Il defunto Re oltre la Barriera. Stannis ha fatto bruciare Mance perché rifiutava di inginocchiarsi, e una freccia di Jon ha posto fine a tutto.',
+    },
+  },
+  toMance282: {
+    character: 'mance-rayder',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'The King-Beyond-the-Wall, taken when Stannis’s knights broke the free folk, and burned in a cage at Castle Black.',
+      it: 'Il Re oltre la Barriera, catturato quando i cavalieri di Stannis hanno spezzato il popolo libero, e bruciato in una gabbia a Castello Nero.',
+    },
+  },
+  toJon272: {
+    character: 'jon-snow',
+    type: { en: 'Crow', it: 'Corvo' },
+    summary: {
+      en: 'The crow who came to parley for the Watch. Tormund greeted him almost as a friend, took him to Mance and defended Jon’s right to speak. Jon is now Lord Commander.',
+      it: 'Il corvo venuto a trattare per i Guardiani della notte. Tormund lo ha accolto quasi come un amico, lo ha portato da Mance e ha difeso il diritto di Jon a parlare. Ora Jon è Lord Comandante.',
+    },
+  },
+  maJon272: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The crow once sent to treat with him. Mance showed Jon the Horn of Winter and offered it for passage south of the Wall, and during the parley Stannis’s knights attacked. Jon is now Lord Commander.',
+      it: 'Il corvo un tempo mandato a trattare con lui. Mance ha mostrato a Jon il Corno dell’Inverno e glielo ha offerto in cambio del passaggio a sud della Barriera, e durante il colloquio i cavalieri di Stannis hanno attaccato. Ora Jon è Lord Comandante.',
+    },
+  },
+  maVal272: {
+    character: 'val',
+    type: { en: 'Wife’s sister', it: 'Sorella della moglie' },
+    summary: {
+      en: 'His wife’s sister, held at Castle Black. Jon would not let her bring the baby to Mance.',
+      it: 'La sorella di sua moglie, tenuta a Castello Nero. Jon non le ha permesso di portare il bambino da Mance.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season3Relationships = {
   // Essos (#1650). The show: "Walk of Punishment" (episode 23), "Kissed by
   // Fire" (25) and "Second Sons" (28). The books: Daenerys III (chapter
@@ -6717,6 +7132,45 @@ export const season3Relationships = {
         wall4.maJon217,
       ],
     },
+    // Stage 6, the Wall (#1964): the stage opens (272) with Jon now Lord Commander.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall6.maJon272,
+        wall6.maVal272,
+        wall5.maMelisandre231,
+        wall5.maGilly241,
+        wall4.maDalla219,
+      ],
+    },
+    // Stage 6, the Wall (#1964): the books' Melisandre I (303), which tells
+    // that he lives, and Jon XIII (341). See `wall6`.
+    {
+      episode: 55,
+      chapter: 303,
+      source: 'chapter',
+      value: [
+        wall6.maMelisandre303,
+        wall6.maLordOfBones303,
+        wall6.maJon303,
+        wall6.maVal303,
+        wall4.maDalla219,
+      ],
+    },
+    {
+      episode: 57,
+      chapter: 341,
+      source: 'chapter',
+      value: [
+        wall6.maRamsay341,
+        wall6.maMelisandre341,
+        wall6.maJon341,
+        wall6.maLordOfBones303,
+        wall6.maVal341,
+      ],
+    },
   ],
   // The show: "Walk of Punishment" (23), where it names him, "The Climb"
   // (26) and "The Rains of Castamere" (29). The books: Jon I (151) and II
@@ -6857,6 +7311,166 @@ export const season3Relationships = {
         wall5.toAlliser49,
         wall5.toMance41,
         wall4.toYgritte39,
+      ],
+    },
+    // Stage 6, the Wall (#1964): episode 51 opens with Mance typed as the late king.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall5.toJon50,
+        wall5.toAlliser49,
+        wall6.toMance51,
+        wall4.toYgritte39,
+      ],
+    },
+    // Stage 6, the Wall (#1964): the show from "Home" (52) to "The Winds of
+    // Winter" (60); the books' Jon XI (325), XII (330) and XIII (341). See
+    // `wall6`.
+    {
+      episode: 52,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.toEdd52,
+        wall6.toAlliser52,
+        wall6.toJon52,
+        wall6.toOlly52,
+        wall6.toMance51,
+      ],
+    },
+    {
+      episode: 53,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.toJon53,
+        wall6.toAlliser53,
+        wall6.toOlly53,
+        wall6.toEdd52,
+        wall6.toMance51,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        wall6.toJon54,
+        wall6.toAlliser53,
+        wall6.toOlly53,
+        wall6.toEdd52,
+        wall6.toMance51,
+      ],
+    },
+    {
+      episode: 57,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.toJon57,
+        wall6.toEdd52,
+        wall6.toAlliser53,
+        wall6.toMance51,
+        wall4.toYgritte39,
+      ],
+    },
+    {
+      episode: 59,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.toSmalljon59,
+        wall6.toDavos59,
+        wall6.toJon59,
+        wall6.toMance51,
+        wall4.toYgritte39,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.toYohn60,
+        wall6.toJon60,
+        wall6.toDavos59,
+        wall6.toSmalljon59,
+        wall6.toMance51,
+      ],
+    },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall6.toJon272,
+        wall6.toMance272,
+        wall6.toStannis272,
+        wall4.toYgritte199,
+      ],
+    },
+    // Jon III (282): Mance burns in a cage, as the reader believes.
+    {
+      episode: 52,
+      chapter: 282,
+      source: 'chapter',
+      value: [
+        wall6.toJon272,
+        wall6.toMance282,
+        wall6.toStannis272,
+        wall4.toYgritte199,
+      ],
+    },
+    // Melisandre I (303): the man in the cage was not Mance.
+    {
+      episode: 55,
+      chapter: 303,
+      source: 'chapter',
+      value: [
+        wall6.toJon272,
+        wall6.toMance272,
+        wall6.toStannis272,
+        wall4.toYgritte199,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 325,
+      source: 'chapter',
+      value: [
+        wall6.toJon325,
+        wall6.toVal325,
+        wall6.toMance325,
+        wall6.toStannis325,
+        wall4.toYgritte199,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 330,
+      source: 'chapter',
+      value: [
+        wall6.toJon330,
+        wall6.toVal325,
+        wall6.toMance325,
+        wall6.toStannis325,
+        wall4.toYgritte199,
+      ],
+    },
+    {
+      episode: 57,
+      chapter: 341,
+      source: 'chapter',
+      value: [
+        wall6.toJon341,
+        wall6.toGerrick341,
+        wall6.toVal325,
+        wall6.toMance341,
+        wall6.toStannis341,
       ],
     },
   ],
@@ -7013,6 +7627,72 @@ export const season3Relationships = {
         wall4.vaJon219,
         wall4.vaGilly219,
         wall.valJarlDead,
+      ],
+    },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall4.vaDalla219,
+        wall6.vaMance272,
+        wall6.vaJon272,
+        wall4.vaGilly219,
+        wall.valJarlDead,
+      ],
+    },
+    // Jon III (282): Mance burns, as the reader believes until Melisandre I.
+    {
+      episode: 52,
+      chapter: 282,
+      source: 'chapter',
+      value: [
+        wall4.vaDalla219,
+        wall6.vaMance282,
+        wall6.vaJon272,
+        wall4.vaGilly219,
+        wall.valJarlDead,
+      ],
+    },
+    // Melisandre I (303): Mance lives.
+    {
+      episode: 55,
+      chapter: 303,
+      source: 'chapter',
+      value: [
+        wall4.vaDalla219,
+        wall6.vaMance303,
+        wall6.vaJon272,
+        wall4.vaGilly219,
+        wall.valJarlDead,
+      ],
+    },
+    // Stage 6, the Wall (#1964): the books' Jon VIII (311), where Jon sends
+    // her to find Tormund, and Jon XI (325). See `wall6`.
+    {
+      episode: 56,
+      chapter: 311,
+      source: 'chapter',
+      value: [
+        wall6.vaJon311,
+        wall6.vaGilly311,
+        wall6.vaTormund311,
+        wall6.vaMance311,
+        wall4.vaDalla219,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 325,
+      source: 'chapter',
+      value: [
+        wall6.vaJon325,
+        wall6.vaSelyse325,
+        wall6.vaShireen325,
+        wall6.vaTormund325,
+        wall6.vaMance311,
       ],
     },
   ],
