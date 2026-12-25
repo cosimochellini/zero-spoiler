@@ -271,6 +271,15 @@ describe('the affiliations and roles of the Skypiea saga’s characters', () => 
     },
   )
 
+  it.each([
+    ['satori', 256],
+    ['shura', 260],
+  ])('have %s among the priests from chapter %i, his first', (id, gate) => {
+    expect(latest(id, 'affiliation', ['chapter', gate])).toStrictEqual(
+      line(PRIESTS),
+    )
+  })
+
   // Two cover stories the anime does not adapt.
   it('keep the anime where its own episodes leave them', () => {
     expect(latest('bellamy', 'affiliation', ['episode', 1180])).toStrictEqual(
