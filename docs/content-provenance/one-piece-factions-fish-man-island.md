@@ -259,13 +259,15 @@ picture yet: that is due before the pages open (#2008).
 - **New Fish-Man Pirates**, a B: the animal is clear, the crew less. Their flag
   has no date either. The episode's text has only "one of the sea-beasts"; the
   chapter's has the giraffe. Its patches, mane and pose are a choice.
-- **Ryugu Kingdom.** The shape of the carriage, the crest and the number of oars
-  are a choice.
-- **Flying Pirates.** The ship has no bubble round it: only the deck where
-  Decken sits is coated. The ship is already his own drawing, so this is the
-  emblem on its top sail and figurehead. The date is the ship's first.
-- **Sun Pirates.** The number and length of the rays are a choice. Nothing shows
-  the brand the mark covers.
+- **Ryugu Kingdom**, a B: at tile size the fish reads as an animal that carries
+  a small house. The shape of the carriage, the crest and the number of oars are
+  a choice.
+- **Flying Pirates**, a B until it is compared with the picture. The ship has no
+  bubble round it: only the deck where Decken sits is coated. The ship is
+  already his own drawing, so this is the emblem on its top sail and figurehead.
+  The date is the ship's first.
+- **Sun Pirates**, a B: a plain flag. The number and length of the rays are a
+  choice. Nothing shows the brand the mark covers.
 
 ## Unverified
 
