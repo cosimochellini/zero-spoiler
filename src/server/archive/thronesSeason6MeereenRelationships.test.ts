@@ -1,15 +1,15 @@
 import { describe, expect, it } from 'vitest'
 
-import { type Locale, LOCALES } from '~/i18n/locales'
+import { LOCALES } from '~/i18n/locales'
 import type { Unit } from '~/test/gates'
 import {
-  cardOn,
+  checkHeld,
   checkPins,
+  type HeldRow,
   people,
   pinnedSteps,
   type RelationshipPin,
   stageSixSteps,
-  typeOn,
 } from '~/test/thronesRelationships'
 
 // The sixth stage in Meereen and the Dothraki Sea (#1968): one step per row,
@@ -2257,35 +2257,24 @@ const DROPPED: { at: number; owner: string; person: string; unit: Unit }[] = [
 
 /**
  * Cards that replace an earlier stage's card on the same person that no
- * longer held. Each row checks the new words and the card's type at the pin,
- * then the type and the absence of the stale words at every count the page
- * keeps showing the same card, across any later snapshot that reuses it, up
- * to the stage's end.
+ * longer held. `checkHeld` checks the new words and the type for as long as
+ * the card at the pin stays, across any later snapshot that reuses it, and
+ * the stale words off every card on the person to the medium's end.
  */
-interface Refreshed {
-  at: number
-  fresh: Record<Locale, string>
-  owner: string
-  person: string
-  stale: Record<Locale, string[]>
-  type: Record<Locale, string>
-  unit: Unit
-}
-
 const KHALEESI = { en: 'Khaleesi', it: 'Khaleesi' }
 const STAYS = {
   en: ['stays to rule as queen'],
   it: ['resta a governare come regina'],
 }
 
-const REFRESHED: Refreshed[] = [
+const REFRESHED: HeldRow[] = [
   {
     owner: 'jhogo',
     person: 'daenerys-targaryen',
     unit: 'chapter',
     at: 322,
-    fresh: { en: 'one of the hostages', it: 'uno degli ostaggi' },
-    stale: STAYS,
+    words: { en: 'one of the hostages', it: 'uno degli ostaggi' },
+    gone: STAYS,
     type: KHALEESI,
   },
   ...['irri', 'jhiqui', 'aggo', 'rakharo'].map((owner) => ({
@@ -2293,11 +2282,11 @@ const REFRESHED: Refreshed[] = [
     person: 'daenerys-targaryen',
     unit: 'chapter' as const,
     at: 324,
-    fresh: {
+    words: {
       en: 'until Drogon carried the queen out of the city',
       it: 'finché Drogon non ha portato via la regina dalla città',
     },
-    stale: STAYS,
+    gone: STAYS,
     type: KHALEESI,
   })),
   {
@@ -2305,11 +2294,11 @@ const REFRESHED: Refreshed[] = [
     person: 'rhaegal',
     unit: 'episode',
     at: 51,
-    fresh: {
+    words: {
       en: 'whom Daenerys left behind under the pyramid',
       it: 'che Daenerys ha lasciato sotto la piramide',
     },
-    stale: { en: ['keeps Rhaegal chained'], it: ['tiene Rhaegal incatenato'] },
+    gone: { en: ['keeps Rhaegal chained'], it: ['tiene Rhaegal incatenato'] },
     type: { en: 'Brood brother', it: 'Fratello di covata' },
   },
   {
@@ -2317,11 +2306,11 @@ const REFRESHED: Refreshed[] = [
     person: 'viserion',
     unit: 'episode',
     at: 52,
-    fresh: {
+    words: {
       en: 'whom Tyrion freed from his collar too',
       it: 'che Tyrion ha liberato anche lui dal collare',
     },
-    stale: {
+    gone: {
       en: ['chained beside Rhaegal'],
       it: ['incatenato accanto a Rhaegal'],
     },
@@ -2332,11 +2321,11 @@ const REFRESHED: Refreshed[] = [
     person: 'rhaegal',
     unit: 'episode',
     at: 52,
-    fresh: {
+    words: {
       en: 'whom Tyrion freed from his collar too',
       it: 'che Tyrion ha liberato anche lui dal collare',
     },
-    stale: {
+    gone: {
       en: ['chained beside Viserion'],
       it: ['incatenato accanto a Viserion'],
     },
@@ -2347,11 +2336,11 @@ const REFRESHED: Refreshed[] = [
     person: 'daenerys-targaryen',
     unit: 'episode',
     at: 54,
-    fresh: {
+    words: {
       en: 'took Yunkai and Meereen from the masters',
       it: 'ha tolto Yunkai e Meereen ai padroni',
     },
-    stale: { en: ['camped outside Yunkai'], it: ['accampata fuori Yunkai'] },
+    gone: { en: ['camped outside Yunkai'], it: ['accampata fuori Yunkai'] },
     type: { en: 'Invader', it: 'Invasora' },
   },
   {
@@ -2359,8 +2348,8 @@ const REFRESHED: Refreshed[] = [
     person: 'grey-worm',
     unit: 'episode',
     at: 51,
-    fresh: { en: 'whom Jorah taught', it: 'allievo di Jorah' },
-    stale: { en: ['still recovering'], it: ['ancora convalescente'] },
+    words: { en: 'whom Jorah taught', it: 'allievo di Jorah' },
+    gone: { en: ['still recovering'], it: ['ancora convalescente'] },
     type: { en: 'Pupil', it: 'Allievo' },
   },
   {
@@ -2368,11 +2357,11 @@ const REFRESHED: Refreshed[] = [
     person: 'daenerys-targaryen',
     unit: 'chapter',
     at: 328,
-    fresh: {
+    words: {
       en: 'means to marry Daenerys himself',
       it: 'vuole sposare lui Daenerys',
     },
-    stale: {
+    gone: {
       en: ['agrees to sail and bring'],
       it: ['accetta di salpare per riportare'],
     },
@@ -2383,8 +2372,8 @@ const REFRESHED: Refreshed[] = [
     person: 'daenerys-targaryen',
     unit: 'chapter',
     at: 272,
-    fresh: { en: 'went on to take Meereen', it: 'poi ha preso Meereen' },
-    stale: { en: ['camped outside Yunkai'], it: ['accampata fuori Yunkai'] },
+    words: { en: 'went on to take Meereen', it: 'poi ha preso Meereen' },
+    gone: { en: ['camped outside Yunkai'], it: ['accampata fuori Yunkai'] },
     type: { en: 'Invader', it: 'Invasora' },
   },
   {
@@ -2392,8 +2381,8 @@ const REFRESHED: Refreshed[] = [
     person: 'daenerys-targaryen',
     unit: 'chapter',
     at: 288,
-    fresh: { en: 'offering thirteen galleys', it: 'offrendole tredici galee' },
-    stale: { en: ['The queen he hosts'], it: ['La regina che ospita'] },
+    words: { en: 'offering thirteen galleys', it: 'offrendole tredici galee' },
+    gone: { en: ['The queen he hosts'], it: ['La regina che ospita'] },
     type: { en: 'Queen', it: 'Regina' },
   },
   {
@@ -2401,48 +2390,28 @@ const REFRESHED: Refreshed[] = [
     person: 'daenerys-targaryen',
     unit: 'chapter',
     at: 283,
-    fresh: {
+    words: {
       en: 'to trust none of them',
       it: 'non fidarsi di nessuno di loro',
     },
-    stale: { en: ['In the market'], it: ['Al mercato'] },
+    gone: { en: ['In the market'], it: ['Al mercato'] },
     type: { en: 'Mother of dragons', it: 'Madre dei draghi' },
   },
+  ...['barristan-selmy', 'missandei', 'tattered-prince'].map((owner) => ({
+    owner,
+    person: 'quentyn-martell',
+    unit: 'chapter' as const,
+    at: 342,
+    type: { en: 'Late prince', it: 'Principe defunto' },
+  })),
+  {
+    owner: 'daenerys-targaryen',
+    person: 'moro',
+    unit: 'episode',
+    at: 54,
+    type: { en: 'Late khal', it: 'Khal defunto' },
+  },
 ]
-
-/** Stage 6's counts in each unit. */
-const STAGE_SIX_COUNTS: Record<Unit, [number, number]> = {
-  episode: [51, 60],
-  chapter: [272, 344],
-}
-
-/** The counts from `from` to `to`, both included. */
-function countsFrom(from: number, to: number): number[] {
-  return Array.from({ length: to - from + 1 }, (_, index) => from + index)
-}
-
-/**
- * The counts a row's card stays on the page: from its pin for as long as the
- * page shows the same card, up to the stage's end.
- */
-function inForce(
-  { owner, person, unit, at }: Refreshed,
-  locale: Locale,
-): number[] {
-  const [, end] = STAGE_SIX_COUNTS[unit]
-  const shown = cardOn([owner, person], [unit, at], locale)
-  const counts = [at]
-  const later = countsFrom(at + 1, end)
-
-  for (const count of later) {
-    if (cardOn([owner, person], [unit, count], locale) !== shown) {
-      break
-    }
-    counts.push(count)
-  }
-
-  return counts
-}
 
 /** The steps an owner's rows list, pinned or dropped. */
 function listedSteps(owner: string): string[] {
@@ -2511,31 +2480,7 @@ describe.each(LOCALES)(
       },
     )
 
-    it.each(REFRESHED)(
-      'keeps $owner’s card on $person at $unit $at true while the page shows it',
-      (row) => {
-        const { owner, person, unit, at, fresh, stale, type } = row
-
-        expect(cardOn([owner, person], [unit, at], locale)).toContain(
-          fresh[locale],
-        )
-
-        for (const count of inForce(row, locale)) {
-          const summary = cardOn([owner, person], [unit, count], locale) ?? ''
-
-          expect(
-            typeOn([owner, person], [unit, count], locale),
-            `${unit} ${String(count)}`,
-          ).toBe(type[locale])
-
-          const words = stale[locale]
-
-          for (const word of words) {
-            expect(summary, `${unit} ${String(count)}`).not.toContain(word)
-          }
-        }
-      },
-    )
+    checkHeld(REFRESHED, locale)
 
     it.each(DEAD)(
       'keeps the cards %s dies with in the %s',
@@ -2554,20 +2499,6 @@ describe.each(LOCALES)(
       for (const count of counts) {
         expect(people(owner, [unit, count], locale)).toStrictEqual([])
       }
-    })
-
-    it('types Quentyn as the late prince once he has died', () => {
-      for (const owner of ['barristan-selmy', 'missandei', 'tattered-prince']) {
-        expect(
-          typeOn([owner, 'quentyn-martell'], ['chapter', 342], locale),
-        ).toBe(locale === 'it' ? 'Principe defunto' : 'Late prince')
-      }
-    })
-
-    it('types Moro as the late khal from the night he burns', () => {
-      expect(
-        typeOn(['daenerys-targaryen', 'moro'], ['episode', 54], locale),
-      ).toBe(locale === 'it' ? 'Khal defunto' : 'Late khal')
     })
 
     it('opens Hizdahr’s book page at Daenerys I', () => {
