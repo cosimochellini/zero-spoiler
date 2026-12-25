@@ -240,7 +240,8 @@ stage.
 27 owners get stage-6 snapshots: 49 show entries and 67 book entries, 368 new
 cards. Wolkan's, Harald's, Lyanna's, Wylla's, Barbrey's and Arnolf's are in
 `season-6.relationships.ts`; a returning owner's stay in the module that filed
-it, in a `north6` block. The North row of `STAGE_6_GROUPS` lists them;
+it, in a `north6` block. The North row of `STAGE_6_GROUPS` lists 26 of them;
+Davos is in the Wall's row (#1964), and his book steps are filed here;
 `thronesSeason6NorthRelationships.test.ts` checks 116 steps, in both locales, at
 each pin and one before, at every count from the pin until a snapshot drops the
 card, and keeps each out of the other medium. It also checks every card in force
@@ -288,9 +289,9 @@ Owner checks:
 - **Wolkan at 59**: he has no scene after "Home" (52). His 59 entry only says
   that Ramsay, the lord he served, is beaten and fed to his hounds, so his page
   does not show Ramsay as lord of Winterfell to the stage's edge.
-- **Davos and Stannis** step here in the books' North chapters only. If the
-  Wall's row (#1964) lists them too, they stay in that row alone, as the first
-  group's.
+- **Davos and Stannis** step here in the books' North chapters only. Davos is
+  listed in the Wall's row (#1964), which has his show steps; Stannis stays in
+  this row.
 - **The Wayward Bride (298) and A Ghost in Winterfell (318)** are ordered by the
   episodes whose lists name them (52 and 51), not by the stage's pace this
   filing gives them.
