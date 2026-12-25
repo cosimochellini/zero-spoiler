@@ -292,9 +292,9 @@ export const pathFrom = (source) =>
 
 /**
  * One canary per drawing module of a series: the first id long enough to be
- * unmistakable, else its first long stroke path. `factions.ts` always takes
- * the path: its ids are its groups', which the server's own dictionaries hold
- * too (#2020). A series with no `art/` folder is one unreadable canary.
+ * unmistakable, else its first long stroke path. `factions.ts` and each
+ * `<saga>.factions.ts` always take the path: their ids are their groups',
+ * which the server's own dictionaries hold too (#2020). A series with no `art/` folder is one unreadable canary.
  * @param {string} repositoryRoot The repository root.
  * @param {string} folder The series' folder under `src/data/series/`.
  * @returns {{file: string, phrase: null | string}[]} What to look for.
@@ -308,7 +308,7 @@ export function slugCanaries(repositoryRoot, folder) {
 
   return [...drawings, ...(EXTRA[folder]?.slugs ?? [])].flatMap((file) => {
     const source = readFileSync(path.join(repositoryRoot, file), 'utf8')
-    const slugs = path.basename(file) === 'factions.ts' ? [] : slugsFrom(source)
+    const slugs = file.endsWith('factions.ts') ? [] : slugsFrom(source)
     const phrase = slugs[0] ?? pathFrom(source)
 
     // `index.ts`: the table itself, keyed by nothing and drawing nothing.

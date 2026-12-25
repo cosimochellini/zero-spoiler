@@ -556,6 +556,7 @@ export const season6: ThronesSaga = {
     // wiki says the episode leaves it unclear, and only the "Inside the
     // Episode" featurette states it.
     'night-king': {
+      relationships: season6Relationships['night-king'], // #1966
       chronicle: season6Chronicles['night-king'], // #1975
       role: {
         it: 'Capo degli Estranei e dell’esercito dei morti',

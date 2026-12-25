@@ -9509,6 +9509,260 @@ const kingsLanding6 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 6, beyond the Wall (#1966): the stage-6 snapshots of Meera and
+ * Jojen, ordered as `season-1.relationships.ts`'s `beyond6` block explains.
+ * Jojen's show page keeps the cards he died with in "The Children" (40).
+ * Facts from the Game of Thrones Wiki's "Home", "The Door", "Blood of My
+ * Blood" and "The Winds of Winter" and its Meera Reed page, and A Wiki of Ice
+ * and Fire's Dance chapters 4, 13 and 34.
+ */
+const beyond6 = {
+  // Meera, the show.
+  meBran52: {
+    character: 'bran-stark',
+    type: { en: 'Boy she protects', it: 'Ragazzo che protegge' },
+    summary: {
+      en: 'The boy she brought to the cave. Outside it Meera tells Bran she cannot stand waiting there while the war comes, and Bran answers that nowhere outside is safe. A child of the forest tells Meera that Bran will need her.',
+      it: 'Il ragazzo che ha portato fino alla grotta. Lì fuori Meera dice a Bran di non sopportare l’attesa mentre arriva la guerra, e Bran risponde che fuori non c’è più un posto sicuro. Una figlia della foresta dice a Meera che Bran avrà bisogno di lei.',
+    },
+  },
+  meHodor52: {
+    character: 'hodor',
+    type: { en: 'Companion', it: 'Compagno di viaggio' },
+    summary: {
+      en: 'The giant who carries Bran, and brings Bran out to her at the mouth of the cave.',
+      it: 'Il gigante che porta Bran, e che lo accompagna da lei all’ingresso della grotta.',
+    },
+  },
+  meBran55: {
+    character: 'bran-stark',
+    type: { en: 'Boy she protects', it: 'Ragazzo che protegge' },
+    summary: {
+      en: 'The boy she protects. When the dead break into the cave Meera kills a White Walker with a dragonglass spear, begs Bran to slip into Hodor, and drags Bran away from the cave on a sled.',
+      it: 'Il ragazzo che protegge. Quando i morti entrano nella grotta Meera uccide un Estraneo con una lancia di vetro di drago, supplica Bran di entrare in Hodor e trascina via Bran dalla grotta su una slitta.',
+    },
+  },
+  meHodor55: {
+    character: 'hodor',
+    type: { en: 'Former companion', it: 'Ex compagno di viaggio' },
+    summary: {
+      en: 'The giant who carried Bran. Meera shouts at Hodor to keep the door shut, and the dead kill Hodor holding it while she escapes with Bran.',
+      it: 'Il gigante che portava Bran. Meera grida a Hodor di tenere chiusa la porta, e i morti uccidono Hodor mentre la tiene e lei fugge con Bran.',
+    },
+  },
+  meSummer55: {
+    character: 'summer-direwolf',
+    type: { en: 'Bran’s direwolf', it: 'Meta-lupo di Bran' },
+    summary: {
+      en: 'Bran’s direwolf, killed by the dead in the cave.',
+      it: 'Il meta-lupo di Bran, ucciso dai morti nella grotta.',
+    },
+  },
+  meNightKing55: {
+    character: 'night-king',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The leader of the White Walkers, who marks Bran in a vision and leads the dead into the cave.',
+      it: 'Il capo degli Estranei, che marchia Bran in una visione e guida i morti dentro la grotta.',
+    },
+  },
+  meBenjen56: {
+    character: 'benjen-stark',
+    type: { en: 'Rescuer', it: 'Salvatore' },
+    summary: {
+      en: 'Bran’s uncle. As the dead close in, Benjen rides up with a burning chain and carries Meera and Bran off. A White Walker stabbed Benjen, he tells them, and the children of the forest kept him from turning.',
+      it: 'Lo zio di Bran. Mentre i morti li raggiungono, Benjen arriva a cavallo con una catena in fiamme e porta via Meera e Bran. Benjen racconta di essere stato trafitto da un Estraneo e che i figli della foresta gli hanno impedito di trasformarsi.',
+    },
+  },
+  meBran56: {
+    character: 'bran-stark',
+    type: { en: 'Boy she protects', it: 'Ragazzo che protegge' },
+    summary: {
+      en: 'The boy she protects. Meera drags Bran through the snow until she cannot go on, and says she is sorry as the dead come.',
+      it: 'Il ragazzo che protegge. Meera trascina Bran nella neve finché non ce la fa più, e gli chiede scusa mentre arrivano i morti.',
+    },
+  },
+  meBenjen60: {
+    character: 'benjen-stark',
+    type: { en: 'Rescuer', it: 'Salvatore' },
+    summary: {
+      en: 'Bran’s uncle, who leaves Bran and Meera at a weirwood near the Wall. The dead cannot pass the Wall, Benjen says, and he rides away to keep fighting for the living.',
+      it: 'Lo zio di Bran, che lascia Bran e Meera a un albero-diga vicino alla Barriera. I morti non possono passare la Barriera, spiega Benjen, e se ne va a cavallo per continuare a combattere per i vivi.',
+    },
+  },
+  meBran60: {
+    character: 'bran-stark',
+    type: { en: 'Boy she protects', it: 'Ragazzo che protegge' },
+    summary: {
+      en: 'The boy she protects. At the weirwood near the Wall Meera asks whether Bran is ready. Bran answers that the Three-Eyed Raven has to be, and touches the tree.',
+      it: 'Il ragazzo che protegge. All’albero-diga vicino alla Barriera Meera chiede a Bran se è pronto. Bran risponde che il Corvo con tre occhi deve esserlo, e tocca l’albero.',
+    },
+  },
+  // Meera, the books.
+  meBran276: {
+    character: 'bran-stark',
+    type: { en: 'Boy lord', it: 'Giovane lord' },
+    summary: {
+      en: 'The boy lord she goes north with, led by Coldhands. Bran says they must trust Coldhands, who saved Sam and Gilly from the dead.',
+      it: 'Il giovane lord con cui va a nord, guidati da Manifredde. Bran dice che devono fidarsi di Manifredde, che ha salvato Sam e Gilly dai morti.',
+    },
+  },
+  meColdhands276: {
+    character: 'coldhands',
+    type: { en: 'Guide', it: 'Guida' },
+    summary: {
+      en: 'The rider in black leading them north. Meera notes that Coldhands never eats, sleeps or breathes mist, and asks to see his face. He refuses.',
+      it: 'Il cavaliere in nero che li guida a nord. Meera nota che Manifredde non mangia, non dorme e non ha fiato che fumi, e chiede di vederne il viso. Lui rifiuta.',
+    },
+  },
+  meJojen276: {
+    character: 'jojen-reed',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, growing weak. Jojen will not eat, and tells her this is not the day he dies.',
+      it: 'Suo fratello, sempre più debole. Jojen non vuole mangiare e le dice che non è questo il giorno in cui morirà.',
+    },
+  },
+  meHodor276: {
+    character: 'hodor',
+    type: { en: 'Companion', it: 'Compagno di viaggio' },
+    summary: {
+      en: 'The giant who carries Bran north.',
+      it: 'Il gigante che porta Bran a nord.',
+    },
+  },
+  meJojen285: {
+    character: 'jojen-reed',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, too weak to climb alone. Meera helps him up the hill to the cave as the dead attack.',
+      it: 'Suo fratello, troppo debole per salire da solo. Meera lo aiuta a risalire la collina fino alla grotta mentre i morti attaccano.',
+    },
+  },
+  meBran285: {
+    character: 'bran-stark',
+    type: { en: 'Boy lord', it: 'Giovane lord' },
+    summary: {
+      en: 'The boy lord. As the dead burst from the snow, Bran waves Meera on to the cave.',
+      it: 'Il giovane lord. Quando i morti sbucano dalla neve, Bran fa cenno a Meera di correre alla grotta.',
+    },
+  },
+  meColdhands285: {
+    character: 'coldhands',
+    type: { en: 'Former guide', it: 'Ex guida' },
+    summary: {
+      en: 'The rider in black, who leads them to the cave and fights the dead outside it. The cave’s wards keep Coldhands out.',
+      it: 'Il cavaliere in nero, che li porta alla grotta e combatte i morti davanti all’ingresso. Le protezioni della grotta tengono fuori Manifredde.',
+    },
+  },
+  meHodor285: {
+    character: 'hodor',
+    type: { en: 'Companion', it: 'Compagno di viaggio' },
+    summary: {
+      en: 'The giant who carried Bran up the hill to the cave, and carries him inside it still.',
+      it: 'Il gigante che ha portato Bran su per la collina fino alla grotta, e che lì dentro lo porta ancora.',
+    },
+  },
+  meJojen306: {
+    character: 'jojen-reed',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, sad and solemn in the cave and still shaking with fits. Meera tries to keep up his spirits.',
+      it: 'Suo fratello, triste e cupo nella grotta, ancora scosso da tremiti. Meera cerca di tenergli alto il morale.',
+    },
+  },
+  meBran306: {
+    character: 'bran-stark',
+    type: { en: 'Boy lord', it: 'Giovane lord' },
+    summary: {
+      en: 'The boy lord, now learning from the last greenseer. Meera tries to keep up Bran’s spirits too.',
+      it: 'Il giovane lord, ora allievo dell’ultimo veggente verde. Meera cerca di tenere alto anche il morale di Bran.',
+    },
+  },
+  meCrow306: {
+    character: 'three-eyed-crow',
+    type: { en: 'Greenseer', it: 'Veggente verde' },
+    summary: {
+      en: 'The old man on the throne of roots, who teaches Bran.',
+      it: 'Il vecchio sul trono di radici, che fa da maestro a Bran.',
+    },
+  },
+  // Jojen, the books.
+  joBran276: {
+    character: 'bran-stark',
+    type: { en: 'Pupil', it: 'Allievo' },
+    summary: {
+      en: 'The boy he is taking north. Through Summer, Bran finds five dead men in black, and Jojen already knows they were brothers of the Night’s Watch.',
+      it: 'Il ragazzo che sta portando a nord. Attraverso Estate, Bran trova cinque uomini in nero morti, e Jojen sa già che erano confratelli dei Guardiani della notte.',
+    },
+  },
+  joMeera276: {
+    character: 'meera-reed',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister. Jojen will not eat, and tells Meera that this is not the day he dies.',
+      it: 'Sua sorella. Jojen non vuole mangiare e dice a Meera che non è questo il giorno in cui morirà.',
+    },
+  },
+  joColdhands276: {
+    character: 'coldhands',
+    type: { en: 'Guide', it: 'Guida' },
+    summary: {
+      en: 'The rider in black leading them north, who kills the men trailing them.',
+      it: 'Il cavaliere in nero che li guida a nord, e che uccide gli uomini che li seguono.',
+    },
+  },
+  joMeera285: {
+    character: 'meera-reed',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, who helps him up the hill to the cave when he is too weak to climb.',
+      it: 'Sua sorella, che lo aiuta a risalire la collina fino alla grotta quando lui è troppo debole per farcela.',
+    },
+  },
+  joBran285: {
+    character: 'bran-stark',
+    type: { en: 'Pupil', it: 'Allievo' },
+    summary: {
+      en: 'The boy he brought north, now at the cave of the last greenseer.',
+      it: 'Il ragazzo che ha portato a nord, ora alla grotta dell’ultimo veggente verde.',
+    },
+  },
+  joColdhands285: {
+    character: 'coldhands',
+    type: { en: 'Former guide', it: 'Ex guida' },
+    summary: {
+      en: 'The rider in black, who brings them to the cave and cannot enter it.',
+      it: 'Il cavaliere in nero, che li porta alla grotta e non può entrarvi.',
+    },
+  },
+  joBran306: {
+    character: 'bran-stark',
+    type: { en: 'Pupil', it: 'Allievo' },
+    summary: {
+      en: 'The boy he brought north, now learning from the last greenseer. Jojen grows sad and solemn in the cave.',
+      it: 'Il ragazzo che ha portato a nord, ora allievo dell’ultimo veggente verde. Nella grotta Jojen si fa triste e cupo.',
+    },
+  },
+  joMeera306: {
+    character: 'meera-reed',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, who tries to keep up his spirits in the cave.',
+      it: 'Sua sorella, che nella grotta cerca di tenergli alto il morale.',
+    },
+  },
+  joCrow306: {
+    character: 'three-eyed-crow',
+    type: { en: 'Greenseer', it: 'Veggente verde' },
+    summary: {
+      en: 'The old man on the throne of roots, to whom Jojen brought Bran.',
+      it: 'Il vecchio sul trono di radici, da cui Jojen ha portato Bran.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season2Relationships = {
   // Daisy, show only: shown round at her gate, in Pycelle’s bed at 13 and
   // sent to the king at 14. Her chapters only order her.
@@ -11581,6 +11835,87 @@ export const season2Relationships = {
         winterfell.meeHodor143,
       ],
     },
+    // Stage 6 (#1966). The show: "Home" (52), "The Door" (55), "Blood of My
+    // Blood" (56) and "The Winds of Winter" (60). The books: Bran I to III (276,
+    // 285, 306).
+    {
+      episode: 52,
+      chapter: 306,
+      source: 'episode',
+      value: [
+        beyond6.meBran52,
+        beyond6.meHodor52,
+        wall4.meJojen40,
+        wall4.meCrow40,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond6.meBran55,
+        beyond6.meHodor55,
+        beyond6.meSummer55,
+        beyond6.meNightKing55,
+        wall4.meJojen40,
+      ],
+    },
+    {
+      episode: 56,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond6.meBenjen56,
+        beyond6.meBran56,
+        beyond6.meHodor55,
+        wall4.meJojen40,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond6.meBenjen60,
+        beyond6.meBran60,
+        beyond6.meHodor55,
+        wall4.meJojen40,
+      ],
+    },
+    {
+      episode: 34,
+      chapter: 276,
+      source: 'chapter',
+      value: [
+        beyond6.meBran276,
+        beyond6.meColdhands276,
+        beyond6.meJojen276,
+        beyond6.meHodor276,
+      ],
+    },
+    {
+      episode: 56,
+      chapter: 285,
+      source: 'chapter',
+      value: [
+        beyond6.meJojen285,
+        beyond6.meBran285,
+        beyond6.meColdhands285,
+        beyond6.meHodor285,
+      ],
+    },
+    {
+      episode: 52,
+      chapter: 306,
+      source: 'chapter',
+      value: [
+        beyond6.meJojen306,
+        beyond6.meBran306,
+        beyond6.meCrow306,
+        beyond6.meHodor285,
+      ],
+    },
   ],
   'jojen-reed': [
     {
@@ -11687,6 +12022,26 @@ export const season2Relationships = {
         wall4.joColdhands200,
         bran3.joMeera153,
       ],
+    },
+    // Stage 6 (#1966), the books' alone: Bran I to III (276, 285, 306). His show
+    // page keeps the cards he died with in "The Children" (40).
+    {
+      episode: 34,
+      chapter: 276,
+      source: 'chapter',
+      value: [beyond6.joBran276, beyond6.joMeera276, beyond6.joColdhands276],
+    },
+    {
+      episode: 56,
+      chapter: 285,
+      source: 'chapter',
+      value: [beyond6.joMeera285, beyond6.joBran285, beyond6.joColdhands285],
+    },
+    {
+      episode: 52,
+      chapter: 306,
+      source: 'chapter',
+      value: [beyond6.joBran306, beyond6.joMeera306, beyond6.joCrow306],
     },
   ],
   'ramsay-snow': [

@@ -12,7 +12,8 @@ import type {
   Visual,
   Vocabulary,
 } from '~/data/types'
-import type { Faction, PlaceForm, Sea } from '~/lib/view/records'
+import type { Faction } from '~/lib/view/faction'
+import type { PlaceForm, Sea } from '~/lib/view/records'
 
 /**
  * One Piece's words: its place forms, its seas and its factions, the closed

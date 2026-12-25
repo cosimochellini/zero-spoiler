@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 
 import type { Entity } from '~/data/types'
 import type { Bookmark } from '~/lib/progress/episode'
-import type { Faction } from '~/lib/view/records'
+import type { Faction } from '~/lib/view/faction'
 import { loadedSeries } from '~/test/series'
 
 import { readerFor } from './reader.server'
@@ -454,7 +454,7 @@ const MOVED: Moved[] = [
     'Straw Hat Pirates',
   ],
   ['sanji', 30, 68, 'Baratie, sous-chef', 'Straw Hat Pirates'],
-  ['nami', 44, 95, 'Thief on her own account', 'Straw Hat Pirates'],
+  ['nami', 44, 95, 'On her own, against Arlong', 'Straw Hat Pirates'],
   [
     'tony-tony-chopper',
     90,
