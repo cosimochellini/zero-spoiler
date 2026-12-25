@@ -310,14 +310,16 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
   ],
 ]
 
+interface ToldLine {
+  gate: number
+  text: LocalizedText
+}
+
 /** The last bookmark of each medium. */
 const END = { episode: 1180, chapter: 1172 }
 
 /** The stages one medium tells, the last of those that share a gate. */
-function told(
-  stages: Stage[],
-  unit: FactionUnit,
-): { gate: number; text: LocalizedText }[] {
+function told(stages: Stage[], unit: FactionUnit): ToldLine[] {
   const lines = new Map<number, LocalizedText>()
 
   for (const [episode, chapter, italian, english] of stages) {
