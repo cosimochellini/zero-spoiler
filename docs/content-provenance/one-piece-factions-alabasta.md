@@ -8,9 +8,9 @@ through the One Piece MediaWiki API at the revisions linked below, on
 
 ## Decisions (orchestrator, 2026-12-25)
 
-- Every membership of Baroque Works ends at 127 / 211, where Crocodile is beaten
-  and arrested. The wiki says that the company is disbanded there, most of its
-  members arrested
+- Every membership of Baroque Works ends at 127 / 211, where Crocodile is
+  arrested, beaten the chapter before (126 / 210). The wiki says that the
+  company is disbanded there, most of its members arrested
   ([Baroque Works](https://onepiece.fandom.com/index.php?oldid=2136279),
   [Chapter 211](https://onepiece.fandom.com/index.php?oldid=2119154),
   [Episode 127](https://onepiece.fandom.com/index.php?oldid=2119162)).
@@ -40,10 +40,13 @@ through the One Piece MediaWiki API at the revisions linked below, on
 | Rebel Army of Alabasta       |     100 |     164 | Vivi says that Kohza leads the rebels.                                        | [Episode 100](https://onepiece.fandom.com/index.php?oldid=2109384), [Koza](https://onepiece.fandom.com/index.php?oldid=2130248), [Operation Utopia](https://onepiece.fandom.com/index.php?oldid=2130878)                     |
 | Super Spot-Billed Duck Squad |     113 |     183 | Karoo and the squad come to Vivi’s help.                                      | [Super Spot-Billed Duck Troops](https://onepiece.fandom.com/index.php?oldid=2127708), [Episode 112](https://onepiece.fandom.com/index.php?oldid=2049447), [Chapter 181](https://onepiece.fandom.com/index.php?oldid=2119150) |
 | Nefertari family             |     653 |     722 | Doflamingo tells Law of the twenty families, and of the one that stayed home. | [Chapter 722](https://onepiece.fandom.com/index.php?oldid=2036515), [Episode 653](https://onepiece.fandom.com/index.php?oldid=2018670)                                                                                       |
-| Black Drum Kingdom           |     778 |     823 | Wapol, its king, gets ready for the Reverie.                                  | [Chapter 823](https://onepiece.fandom.com/index.php?oldid=2028736), [Episode 778](https://onepiece.fandom.com/index.php?oldid=2142144)                                                                                       |
+| Black Drum Kingdom           |     778 |     823 | Wapol, its king, gets ready for the Reverie.                                  | [Chapter 823](https://onepiece.fandom.com/index.php?oldid=2028736), [Episode 778](https://onepiece.fandom.com/index.php?oldid=2064963)                                                                                       |
 
 - **Giant Warrior Pirates.** The wiki cites episode 71 for the name; the
-  synopsis of that episode does not print it.
+  synopsis of that episode does not print it, and the wiki's own first sight, 78
+  / 129, is later. The crew broke up when the duel began and is together again
+  at 1109 / 1076, but Dorry and Brogy are its captains throughout, so neither
+  leaves.
 - **Bliking Pirates.** The wiki gives 79 / 131, page 11. No filed member is met
   before Wapol's own record.
 - **Drum Kingdom.** Wapol asks the way to it at 79 / 131; the record says so
@@ -169,7 +172,7 @@ Added to [the first inventory's list](one-piece-factions.md):
 | Chess and Kuromarimo, episodes | 87       | Drum Kingdom        | 80–86                 |
 | Chess and Kuromarimo, chapters | 147      | Bliking Pirates     | 133–146               |
 
-Karoo's record opens at 65 / 110 with no tag, so he is under fog on neither
+Karoo's record opens at 65 / 114 with no tag, so he is under fog on neither
 page.
 
 Igaram's record opens as Mr. 8 at episode 64 and shows the royal guard at 67. A
@@ -178,23 +181,12 @@ kingdom's page. Crocodile stays covered on Baroque Works.
 
 ## Left out
 
-- **Someone already gone from a group when the story tells of it.** A timeline
-  holds one entry per episode, so nobody can open as a former member and
-  something else at once. Vivi's and Robin's past in Baroque Works is therefore
-  not tagged. Two groups that would have no other member are not filed: the
-  **Sand-Sand Clan** of Kohza and Vivi's childhood (100 / 164,
-  [Sand-Sand Clan](https://onepiece.fandom.com/index.php?oldid=2127763),
-  [Chapter 163](https://onepiece.fandom.com/index.php?oldid=2020740)) and Ace's
-  first crew, the **Spade Pirates** (told at 460 / 551, seen at 461 / 552,
-  [Spade Pirates](https://onepiece.fandom.com/index.php?oldid=2136146),
-  [Chapter 551](https://onepiece.fandom.com/index.php?oldid=2132835),
-  [Episode 460](https://onepiece.fandom.com/index.php?oldid=2106662)).
 - **Rumbar Pirates.** Filed with Thriller Bark (#2013). Laboon, whom the wiki
   calls a former member
   ([Laboon](https://onepiece.fandom.com/index.php?oldid=2135194)), has no tag
   until then.
-- **Roger Pirates and Buggy's Delivery.** Records of #2009. Crocus's past in the
-  first (400 / 506) and Mr. 3's step in the second wait for them.
+- **Buggy's Delivery.** Mr. 3 says in chapter 1058 that he never officially
+  joined Buggy, so he has no tag for it.
 - **The Unluckies.** Mr. 13 and Miss Friday, a pair inside Baroque Works.
 - **Black Cage Corps.** Hina's unit of the Marines
   ([Black Cage Corps](https://onepiece.fandom.com/index.php?oldid=2120272)).
@@ -204,19 +196,43 @@ kingdom's page. Crocodile stays covered on Baroque Works.
 - **Isshi-20 and Isshi-100.** Kureha leads them only on the cover of
   chapter 637.
 - **No group**: Toto, a citizen who refuses the rebels; Hasami; Hiluluk, an
-  outlaw doctor; Kureha.
+  outlaw doctor; Kureha, whom the wiki lists under the Sakura Kingdom without a
+  date.
+- **Chess and Kuromarimo at Black Drum.** Only in the film Stampede.
 - **Karoo and Matsuge before the squad.** Karoo's mount duty at 65 would give
   Miss Wednesday away.
+
+### Before the pages open (#2008)
+
+A timeline holds one entry per episode, so a living person who has already left
+a group when the story tells of it cannot open as its former member. No tag was
+filed for:
+
+- **Baroque Works**: Vivi (Miss Wednesday, unmasked at 65 / 110; her record
+  opens at 67 / 114) and Robin (Miss All Sunday; her record opens at 130 / 218).
+- **Roger Pirates**: Crocus, once their ship's doctor (400 / 506).
+- **Sand-Sand Clan**, no record: Kohza, its leader, and Vivi, his second, as
+  children, told at 100 / 164
+  ([Sand-Sand Clan](https://onepiece.fandom.com/index.php?oldid=2127763),
+  [Chapter 163](https://onepiece.fandom.com/index.php?oldid=2020740)). It-wiki
+  calls it "Gruppo Suna-Suna".
+- **Spade Pirates**, no record: Ace, its captain before he joined Whitebeard.
+  Told at 460 / 551, the ship and the flag seen at 461 / 552
+  ([Spade Pirates](https://onepiece.fandom.com/index.php?oldid=2136146),
+  [Chapter 551](https://onepiece.fandom.com/index.php?oldid=2132835),
+  [Episode 460](https://onepiece.fandom.com/index.php?oldid=2106662)). It-wiki
+  calls them "Pirati di picche".
 
 ## Texts changed
 
 - The agents of Baroque Works have a step at 127 / 211: "Former Baroque Works
   agent", or frontier agent or messenger. Bon Clay, Mr. 1 and Mr. 3 had it at
-  431 / 530, 434 / 533 and 424 / 527.
+  431 / 530, 434 / 533 and 424 / 527. Their roles change with it.
 - Wapol: "Bliking Pirates, captain" at 79 / 133, and "King of Drum, in exile;
   Bliking Pirates, captain" at 80 / 133. "King of the Black Drum Kingdom" opens
-  at 778 / 823; it was at episode 878.
-- Dalton: "Drum Kingdom, captain of the island's guard", then "King of Drum".
+  at 778 / 823; it was at episode 878, and his role at 885 / 906.
+- Dalton: "Drum Kingdom, captain of the island's guard", then "King of Drum
+  Island".
 - Chess and Kuromarimo: the crew and their office in the kingdom, and a step at
   89 / 151 that calls them former.
 - Vivi and Cobra: the Nefertari family from 653 / 722.
@@ -235,22 +251,23 @@ One object each, in `src/data/series/one-piece/art/alabasta.factions.ts`, from
 the wiki's text and from descriptions of its pictures; no frame or page was
 copied. "Seen" is episode / chapter.
 
-| Faction                      | Object                                |      Seen | Wiki file or section                                   | Grade |
-| ---------------------------- | ------------------------------------- | --------: | ------------------------------------------------------ | ----- |
-| Giant Warrior Pirates        | Horned helmet over a sword and an axe |  71 / 118 | Dorry vs. Brogy.png                                    | A     |
-| Bliking Pirates              | Their round ship, hippo at the bow    |  79 / 131 | Bliking, text                                          | B     |
-| Drum Kingdom                 | Its castle under snow                 |  80 / 133 | Drum Castle.png                                        | A     |
-| Rebel Army of Alabasta       | Head cloth, sabre and spear           | 100 / 164 | Koza’s Rebellion and Arabasta’s Royal Guards Clash.png | B     |
-| Super Spot-Billed Duck Squad | A duck in cap and goggles, saluting   | 112 / 181 | Super Spot-Billed Duck Troops Infobox.png              | A     |
-| Nefertari family             | The king’s chair                      |  91 / 142 | Nefertari Family Infobox.png                           | B     |
-| Black Drum Kingdom           | Its castle, with pointed towers       | 778 / 823 | Black Drum Kingdom.png                                 | B     |
+| Faction                      | Object                                       |      Seen | Wiki file or section                                   | Grade |
+| ---------------------------- | -------------------------------------------- | --------: | ------------------------------------------------------ | ----- |
+| Giant Warrior Pirates        | Horned helmet over a sword and an axe        |  71 / 118 | Dorry vs. Brogy.png                                    | A     |
+| Bliking Pirates              | Their round ship, hippo at the bow           |  79 / 131 | Bliking_Infobox.png                                    | B     |
+| Drum Kingdom                 | Its castle under snow                        |  80 / 133 | Drum Castle.png                                        | A     |
+| Rebel Army of Alabasta       | Head cloth, sabre and spear                  | 100 / 164 | Koza’s Rebellion and Arabasta’s Royal Guards Clash.png | B     |
+| Super Spot-Billed Duck Squad | A duck in cap and goggles, saluting          | 112 / 181 | Super Spot-Billed Duck Troops Infobox.png              | A     |
+| Nefertari family             | The king’s coat and sash, a princess’s dress | 129 / 216 | Nefertari Cobra and Nefertari Vivi, Appearance         | B     |
+| Black Drum Kingdom           | Its castle, with pointed towers              | 778 / 823 | Black Drum Kingdom.png                                 | B     |
 
 - The giants' flag, a skull with a horned helmet over two crossed sabres, is not
   drawn: the wiki does not say where it is first seen. Nor is the Bliking
   Pirates'.
 - Drum's castle has no flag. The one with cherry petals belongs to a story told
   at 89 / 151.
-- The rebels have no emblem on the wiki. The Nefertari have no crest.
+- The rebels have no emblem on the wiki. The Nefertari have no crest, and the
+  king's high-backed chair is seen only in episode 777.
 - The duck is not Karoo: he wears no goggles.
 
 ## Unverified
@@ -258,5 +275,3 @@ copied. "Seen" is episode / chapter.
 - The balloons, captions and spoken lines behind every gate.
 - That episode 71 says the name of the giants' crew.
 - Where the giants' and the Bliking Pirates' flags are first seen.
-- Chess's and Kuromarimo's later service at Black Drum, which the wiki does not
-  date.

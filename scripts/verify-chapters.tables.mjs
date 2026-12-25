@@ -368,6 +368,10 @@ export const EPISODE_KEPT = {
   // and 91.
   'alabasta-kingdom': 65,
   'world-government': 52,
+  // #2010: Mr. 3 names the crew in episode 71 (chapter 118) and Dalton tells of
+  // the kingdom in episode 80 (chapter 133); the wiki dates later sights.
+  'giant-warrior-pirates': 71,
+  'drum-kingdom': 80,
   // Momonga's men recall the stories about the crew in episode 410 (chapter
   // 516); the wiki dates the first sight of it, episode 415.
   'kuja-pirates': 410,
