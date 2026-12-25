@@ -193,6 +193,613 @@ const kingsLanding = {
   },
 } satisfies Record<string, Relationship>
 
+const road = {
+  // Griff, books only: Tyrion III (280), his gate, Tyrion V (290), Tyrion
+  // VI (294), The Lost Lord (296) and The Griffin Reborn (333) (A Wiki of
+  // Ice and Fire, Chapters 8, 18, 22, 24 and 61). No card before 290 says
+  // who he is.
+  grTyrion280: {
+    character: 'tyrion-lannister',
+    type: { en: 'Passenger he distrusts', it: 'Passeggero di cui diffida' },
+    summary: {
+      en: 'The dwarf Haldon and Duck brought to Griff’s boat, whose crimes Illyrio’s letter tells. Tyrion swore to serve Daenerys, but Griff told him to guard his tongue or lose it.',
+      it: 'Il nano che Haldon e Duck hanno portato sulla barca di Griff, e i cui delitti sono raccontati nella lettera di Illyrio. Tyrion ha giurato di servire Daenerys, ma Griff gli ha detto di tenere a freno la lingua, se non vuole perderla.',
+    },
+  },
+  grHaldon280: {
+    character: 'haldon',
+    type: { en: 'Halfmaester', it: 'Mezzo maestro' },
+    summary: {
+      en: 'The halfmaester of Griff’s party, who brought Tyrion from Illyrio’s litter to the boat with Duck.',
+      it: 'Il mezzo maestro del gruppo di Griff, che con Duck ha portato Tyrion dalla lettiga di Illyrio fino alla barca.',
+    },
+  },
+  grDuck280: {
+    character: 'duck',
+    type: { en: 'Knight he made', it: 'Cavaliere da lui nominato' },
+    summary: {
+      en: 'A smith’s son from the Reach, whom Griff took on to teach a boy to fight and knighted a year later.',
+      it: 'Il figlio di un fabbro dell’Altopiano, che Griff ha preso con sé per insegnare a un ragazzo a combattere e ha nominato cavaliere un anno dopo.',
+    },
+  },
+  grIllyrio280: {
+    character: 'illyrio-mopatis',
+    type: { en: 'Ally in Pentos', it: 'Alleato a Pentos' },
+    summary: {
+      en: 'The magister of Pentos, who sent the dwarf to Griff with a letter telling what Tyrion has done.',
+      it: 'Il magistro di Pentos, che ha mandato il nano da Griff con una lettera in cui racconta che cosa ha fatto Tyrion.',
+    },
+  },
+  grDaenerys280: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen they go to meet', it: 'Regina che vanno a incontrare' },
+    summary: {
+      en: 'The queen across the sea, whom Griff’s party is going down the Rhoyne to meet.',
+      it: 'La regina d’oltremare, che il gruppo di Griff va a incontrare scendendo lungo il Rhoyne.',
+    },
+  },
+  grTyrion290: {
+    character: 'tyrion-lannister',
+    type: { en: 'Passenger he distrusts', it: 'Passeggero di cui diffida' },
+    summary: {
+      en: 'The dwarf on Griff’s boat. In the fog Tyrion lets slip what he has guessed of the boy and says that he himself is a Lannister. Then stone men attack the boat, and one drags Tyrion into the river.',
+      it: 'Il nano sulla barca di Griff. Nella nebbia Tyrion lascia capire ciò che ha intuito sul ragazzo e dice di essere un Lannister. Poi degli uomini di pietra assaltano la barca, e uno di loro trascina Tyrion nel fiume.',
+    },
+  },
+  grTyrion294: {
+    character: 'tyrion-lannister',
+    type: { en: 'Passenger he lost', it: 'Passeggero perduto' },
+    summary: {
+      en: 'The dwarf whom Jon Connington pulled out of the river after the stone men’s attack. Jon sent Haldon into Selhorys for news, Haldon took Tyrion along, and there a stranger seized Tyrion.',
+      it: 'Il nano che Jon Connington ha ripescato dal fiume dopo l’assalto degli uomini di pietra. Jon ha mandato Haldon a Selhorys a cercare notizie, Haldon ha portato con sé Tyrion, e lì uno sconosciuto ha catturato Tyrion.',
+    },
+  },
+  grLemore294: {
+    character: 'lemore',
+    type: { en: 'Septa', it: 'Septa' },
+    summary: {
+      en: 'The septa of his party, who teaches the boy the Faith. At Selhorys she put off her robes and dressed as a merchant’s daughter.',
+      it: 'La septa del suo gruppo, che insegna al ragazzo la Fede. A Selhorys si è tolta le vesti da septa e si è vestita da figlia di un mercante.',
+    },
+  },
+  grYoungGriff296: {
+    character: 'young-griff',
+    type: { en: 'Ward', it: 'Pupillo' },
+    summary: {
+      en: 'The boy Jon Connington passed off as his son. In the Golden Company’s camp Jon presents him to the officers as Prince Aegon, Rhaegar’s son, and the boy talks them into sailing for Westeros at once.',
+      it: 'Il ragazzo che Jon Connington ha fatto passare per suo figlio. Al campo della Compagnia Dorata Jon lo presenta agli ufficiali come il principe Aegon, figlio di Rhaegar, e il ragazzo li convince a salpare subito per Westeros.',
+    },
+  },
+  grLemore296: {
+    character: 'lemore',
+    type: { en: 'Septa', it: 'Septa' },
+    summary: {
+      en: 'The septa of his party, whom Jon calls Lady. Lemore was against showing the boy to the Golden Company, but Jon did it all the same.',
+      it: 'La septa del suo gruppo, che Jon chiama Lady. Lemore era contraria a mostrare il ragazzo alla Compagnia Dorata, ma Jon lo ha fatto lo stesso.',
+    },
+  },
+  grDaenerys296: {
+    character: 'daenerys-targaryen',
+    type: {
+      en: 'Queen they meant to join',
+      it: 'Regina che volevano raggiungere',
+    },
+    summary: {
+      en: 'Rhaegar’s sister, whom the party set out to join. Since she has stayed in Meereen, the Golden Company is to sail west without her, trusting that she will follow.',
+      it: 'La sorella di Rhaegar, che il gruppo era partito per raggiungere. Poiché lei è rimasta a Meereen, la Compagnia Dorata salperà verso ovest senza di lei, confidando che la regina la seguirà.',
+    },
+  },
+  grYoungGriff333: {
+    character: 'young-griff',
+    type: { en: 'Ward', it: 'Pupillo' },
+    summary: {
+      en: 'The young man Jon presents as Prince Aegon. He reaches Griffin’s Roost four days after its taking, with Duck as the first knight of his Kingsguard, and means to lead the attack on Storm’s End himself.',
+      it: 'Il giovane che Jon presenta come il principe Aegon. Arriva al Posatoio del Grifone quattro giorni dopo la presa del castello, con Duck come primo cavaliere della sua Guardia reale, e intende guidare di persona l’attacco a Capo Tempesta.',
+    },
+  },
+  grDuck333: {
+    character: 'duck',
+    type: { en: 'Kingsguard knight', it: 'Cavaliere della Guardia reale' },
+    summary: {
+      en: 'The knight Jon made, whom the prince has named the first of his Kingsguard. Jon thinks Duck solid and true, but argued for knights of greater renown.',
+      it: 'Il cavaliere nominato da Jon, che il principe ha fatto primo cavaliere della sua Guardia reale. Jon ritiene Duck solido e leale, ma voleva cavalieri di maggior fama.',
+    },
+  },
+  grHaldon333: {
+    character: 'haldon',
+    type: { en: 'Acting maester', it: 'Facente funzione di maestro' },
+    summary: {
+      en: 'The halfmaester, who does the dead maester’s work at Griffin’s Roost and reads its letters for Jon. Haldon urges Jon to offer his own hand and the prince’s in marriage to win lords, but Jon refuses.',
+      it: 'Il mezzo maestro, che al Posatoio del Grifone fa le veci del maestro morto e legge le lettere del castello per Jon. Haldon esorta Jon a offrire la propria mano e quella del principe in matrimonio per conquistare dei lord, ma Jon rifiuta.',
+    },
+  },
+  grHarry333: {
+    character: 'harry-strickland',
+    type: { en: 'Captain-general', it: 'Capitano generale' },
+    summary: {
+      en: 'The captain-general of the Golden Company, whom Jon thinks a coward. Harry would wait at Griffin’s Roost for the scattered company to gather, but Jon and the prince choose to march on Storm’s End.',
+      it: 'Il capitano generale della Compagnia Dorata, che Jon considera un codardo. Harry vorrebbe aspettare al Posatoio del Grifone che la compagnia dispersa si riunisca, ma Jon e il principe scelgono di marciare su Capo Tempesta.',
+    },
+  },
+  grDaenerys333: {
+    character: 'daenerys-targaryen',
+    type: {
+      en: 'Queen the prince may wed',
+      it: 'Regina che il principe potrebbe sposare',
+    },
+    summary: {
+      en: 'Rhaegar’s sister, still in the east. Jon will not promise the prince to any lord’s daughter, so that the prince stays free to wed Daenerys if she comes home.',
+      it: 'La sorella di Rhaegar, ancora a oriente. Jon non vuole promettere il principe alla figlia di nessun lord, perché il principe resti libero di sposare Daenerys se lei tornerà.',
+    },
+  },
+  // Haldon, books only: Tyrion III (280), his gate, Tyrion VI (294), The
+  // Lost Lord (296) and The Griffin Reborn (333) (A Wiki of Ice and Fire,
+  // Chapters 8, 22, 24 and 61, and Haldon).
+  haTyrion280: {
+    character: 'tyrion-lannister',
+    type: { en: 'Dwarf he escorts', it: 'Nano sotto scorta' },
+    summary: {
+      en: 'The dwarf Haldon and Duck took from Illyrio’s litter to Griff’s boat. On the way Haldon and Tyrion tested each other’s learning from books.',
+      it: 'Il nano che Haldon e Duck hanno portato dalla lettiga di Illyrio alla barca di Griff. Lungo la strada Haldon e Tyrion hanno messo alla prova a vicenda ciò che avevano imparato dai libri.',
+    },
+  },
+  haDuck280: {
+    character: 'duck',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The knight of Griff’s party, who rode with Haldon to fetch the dwarf from Illyrio’s litter.',
+      it: 'Il cavaliere del gruppo di Griff, che è andato con Haldon a prendere il nano dalla lettiga di Illyrio.',
+    },
+  },
+  haGriff280: {
+    character: 'griff',
+    type: { en: 'Leader', it: 'Capo' },
+    summary: {
+      en: 'The leader of Haldon’s party, who waited for Haldon and Duck on a boat at Ghoyan Drohe.',
+      it: 'Il capo del gruppo di Haldon, che ha aspettato Haldon e Duck su una barca a Ghoyan Drohe.',
+    },
+  },
+  haIllyrio280: {
+    character: 'illyrio-mopatis',
+    type: { en: 'Magister of Pentos', it: 'Magistro di Pentos' },
+    summary: {
+      en: 'The magister whose litter Haldon and Duck met on the road, to take on his supplies and the dwarf.',
+      it: 'Il magistro alla cui lettiga Haldon e Duck sono andati incontro lungo la strada, per caricare le sue provviste e prendere il nano.',
+    },
+  },
+  haTyrion294: {
+    character: 'tyrion-lannister',
+    type: { en: 'Dwarf he lost', it: 'Nano perduto' },
+    summary: {
+      en: 'The dwarf whose toes and fingers Haldon pricked for greyscale after the stone men’s attack. Haldon took Tyrion into Selhorys for news and let him go off to a brothel, where a stranger seized Tyrion.',
+      it: 'Il nano a cui Haldon ha punto le dita delle mani e dei piedi per cercare il morbo grigio dopo l’assalto degli uomini di pietra. Haldon ha portato Tyrion a Selhorys per avere notizie e lo ha lasciato andare in un bordello, dove uno sconosciuto ha catturato Tyrion.',
+    },
+  },
+  haGriff294: {
+    character: 'griff',
+    type: { en: 'Leader', it: 'Capo' },
+    summary: {
+      en: 'Jon Connington, who goes by Griff and leads Haldon’s party. While the boat waits at Selhorys, Jon sends Haldon into the town for news.',
+      it: 'Jon Connington, che si fa chiamare Griff e guida il gruppo di Haldon. Mentre la barca è ferma a Selhorys, Jon manda Haldon in città a cercare notizie.',
+    },
+  },
+  haLemore294: {
+    character: 'lemore',
+    type: { en: 'Septa', it: 'Septa' },
+    summary: {
+      en: 'The septa of Griff’s party, who helped Haldon wash Tyrion with vinegar after the stone men’s attack.',
+      it: 'La septa del gruppo di Griff, che ha aiutato Haldon a lavare Tyrion con l’aceto dopo l’assalto degli uomini di pietra.',
+    },
+  },
+  haYoungGriff296: {
+    character: 'young-griff',
+    type: { en: 'Pupil', it: 'Allievo' },
+    summary: {
+      en: 'The boy Haldon taught on the river, whom Griff presents to the Golden Company’s officers as Prince Aegon. Haldon came with them to the company’s camp.',
+      it: 'Il ragazzo a cui Haldon faceva lezione sul fiume, e che Griff presenta agli ufficiali della Compagnia Dorata come il principe Aegon. Haldon li ha accompagnati al campo della compagnia.',
+    },
+  },
+  haGriff296: {
+    character: 'griff',
+    type: { en: 'Leader', it: 'Capo' },
+    summary: {
+      en: 'Jon Connington, who went by Griff on the river and brings Haldon and the prince to the Golden Company’s camp.',
+      it: 'Jon Connington, che sul fiume si faceva chiamare Griff e porta Haldon e il principe al campo della Compagnia Dorata.',
+    },
+  },
+  haGriff333: {
+    character: 'griff',
+    type: { en: 'Lord', it: 'Lord' },
+    summary: {
+      en: 'Jon Connington, master of Griffin’s Roost again, for whom Haldon reads the castle’s letters. Haldon urges Jon to offer his own hand and the prince’s in marriage to win lords, but Jon refuses.',
+      it: 'Jon Connington, di nuovo padrone del Posatoio del Grifone, per cui Haldon legge le lettere del castello. Haldon esorta Jon a offrire la propria mano e quella del principe in matrimonio per conquistare dei lord, ma Jon rifiuta.',
+    },
+  },
+  haYoungGriff333: {
+    character: 'young-griff',
+    type: { en: 'Pupil', it: 'Allievo' },
+    summary: {
+      en: 'The young man presented as Prince Aegon, who reaches Griffin’s Roost four days after its taking.',
+      it: 'Il giovane presentato come il principe Aegon, che arriva al Posatoio del Grifone quattro giorni dopo la presa del castello.',
+    },
+  },
+  haDuck333: {
+    character: 'duck',
+    type: { en: 'Kingsguard knight', it: 'Cavaliere della Guardia reale' },
+    summary: {
+      en: 'The knight who rode with Haldon in Griff’s party, whom the prince has named the first of his Kingsguard.',
+      it: 'Il cavaliere che viaggiava con Haldon nel gruppo di Griff, e che il principe ha fatto primo cavaliere della sua Guardia reale.',
+    },
+  },
+  // Duck, books only: Tyrion III (280), his gate, The Lost Lord (296) and
+  // The Griffin Reborn (333) (A Wiki of Ice and Fire, Chapters 8, 24 and 61,
+  // and Rolly Duckfield).
+  duGriff280: {
+    character: 'griff',
+    type: {
+      en: 'Man who knighted him',
+      it: 'Uomo che lo ha nominato cavaliere',
+    },
+    summary: {
+      en: 'The leader of Duck’s party, who took Duck on to teach a boy to fight and knighted Duck a year later. On the road to the river Duck told Tyrion the story.',
+      it: 'Il capo del gruppo di Duck, che ha preso Duck con sé per insegnare a un ragazzo a combattere e un anno dopo ha nominato cavaliere Duck. Sulla strada per il fiume Duck ha raccontato la storia a Tyrion.',
+    },
+  },
+  duTyrion280: {
+    character: 'tyrion-lannister',
+    type: { en: 'Dwarf he escorted', it: 'Nano da lui scortato' },
+    summary: {
+      en: 'The dwarf whom Duck and Haldon took from Illyrio’s litter to Griff’s boat, teasing him on the way with tales of river pirates.',
+      it: 'Il nano che Duck e Haldon hanno portato dalla lettiga di Illyrio alla barca di Griff, prendendolo in giro lungo la strada con storie di pirati di fiume.',
+    },
+  },
+  duHaldon280: {
+    character: 'haldon',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The halfmaester of Griff’s party, who rode with Duck to fetch the dwarf from Illyrio’s litter.',
+      it: 'Il mezzo maestro del gruppo di Griff, che è andato con Duck a prendere il nano dalla lettiga di Illyrio.',
+    },
+  },
+  duGriff296: {
+    character: 'griff',
+    type: {
+      en: 'Man who knighted him',
+      it: 'Uomo che lo ha nominato cavaliere',
+    },
+    summary: {
+      en: 'Jon Connington, who went by Griff on the river and knighted Duck years ago, after taking him on to teach a boy to fight.',
+      it: 'Jon Connington, che sul fiume si faceva chiamare Griff e anni fa ha nominato cavaliere Duck, dopo averlo preso con sé per insegnare a un ragazzo a combattere.',
+    },
+  },
+  duYoungGriff296: {
+    character: 'young-griff',
+    type: { en: 'Pupil', it: 'Allievo' },
+    summary: {
+      en: 'The boy Duck trains with the sword, whom Griff presents to the Golden Company as Prince Aegon.',
+      it: 'Il ragazzo che Duck addestra con la spada, e che Griff presenta alla Compagnia Dorata come il principe Aegon.',
+    },
+  },
+  duYoungGriff333: {
+    character: 'young-griff',
+    type: { en: 'Prince he guards', it: 'Principe da proteggere' },
+    summary: {
+      en: 'The young man presented as Prince Aegon, who has named Duck the first knight of his Kingsguard and reaches Griffin’s Roost with him. The prince wants knights who will die for him, not men of renown.',
+      it: 'Il giovane presentato come il principe Aegon, che ha fatto Duck primo cavaliere della sua Guardia reale e arriva con lui al Posatoio del Grifone. Il principe vuole cavalieri pronti a morire per lui, non uomini famosi.',
+    },
+  },
+  duGriff333: {
+    character: 'griff',
+    type: { en: 'Lord', it: 'Lord' },
+    summary: {
+      en: 'Jon Connington, master of Griffin’s Roost again, who knighted Duck years ago. Jon thinks Duck solid and true, but not the knight he wanted in the Kingsguard.',
+      it: 'Jon Connington, di nuovo padrone del Posatoio del Grifone, che anni fa ha nominato cavaliere Duck. Jon ritiene Duck solido e leale, ma non il cavaliere che voleva nella Guardia reale.',
+    },
+  },
+  // Lemore, books only: Tyrion VI (294), her gate, and The Lost Lord (296)
+  // (A Wiki of Ice and Fire, Chapters 22 and 24, and Lemore). Nothing here
+  // says who she was before.
+  leTyrion294: {
+    character: 'tyrion-lannister',
+    type: { en: 'Dwarf she revived', it: 'Nano da lei rianimato' },
+    summary: {
+      en: 'The dwarf pulled from the river after the stone men’s attack. Lemore forced the water from his lungs and helped Haldon wash him with vinegar against greyscale.',
+      it: 'Il nano ripescato dal fiume dopo l’assalto degli uomini di pietra. Lemore gli ha fatto uscire l’acqua dai polmoni e ha aiutato Haldon a lavarlo con l’aceto contro il morbo grigio.',
+    },
+  },
+  leGriff294: {
+    character: 'griff',
+    type: { en: 'Leader', it: 'Capo' },
+    summary: {
+      en: 'Jon Connington, who goes by Griff and leads the boat’s party down the Rhoyne.',
+      it: 'Jon Connington, che si fa chiamare Griff e guida il gruppo della barca lungo il Rhoyne.',
+    },
+  },
+  leHaldon294: {
+    character: 'haldon',
+    type: { en: 'Halfmaester', it: 'Mezzo maestro' },
+    summary: {
+      en: 'The halfmaester of Griff’s party, with whom Lemore washed the dwarf with vinegar against greyscale.',
+      it: 'Il mezzo maestro del gruppo di Griff, con cui Lemore ha lavato il nano con l’aceto contro il morbo grigio.',
+    },
+  },
+  leYoungGriff296: {
+    character: 'young-griff',
+    type: { en: 'Pupil in the Faith', it: 'Allievo nella Fede' },
+    summary: {
+      en: 'The boy Lemore taught the Faith of the Seven on the river. Against Lemore’s wishes, Griff presented the boy to the Golden Company as Prince Aegon.',
+      it: 'Il ragazzo a cui Lemore ha insegnato la Fede dei Sette sul fiume. Contro il volere di Lemore, Griff ha presentato il ragazzo alla Compagnia Dorata come il principe Aegon.',
+    },
+  },
+  leGriff296: {
+    character: 'griff',
+    type: { en: 'Leader', it: 'Capo' },
+    summary: {
+      en: 'Jon Connington, who went by Griff on the river and calls her Lady. Lemore was against his showing the boy to the Golden Company.',
+      it: 'Jon Connington, che sul fiume si faceva chiamare Griff e la chiama Lady. Lemore era contraria a che Jon mostrasse il ragazzo alla Compagnia Dorata.',
+    },
+  },
+  // Young Griff, books only: The Lost Lord (296), his gate, and The Griffin
+  // Reborn (333) (A Wiki of Ice and Fire, Chapters 22, 24 and 61). The cards
+  // say "presented as": no chapter proves who he is.
+  ygGriff296: {
+    character: 'griff',
+    type: { en: 'Guardian', it: 'Tutore' },
+    summary: {
+      en: 'Jon Connington, who went by Griff and raised him as his son. In the Golden Company’s camp Jon presents him to the officers as Prince Aegon, Rhaegar’s son.',
+      it: 'Jon Connington, che si faceva chiamare Griff e lo ha cresciuto come suo figlio. Al campo della Compagnia Dorata Jon lo presenta agli ufficiali come il principe Aegon, figlio di Rhaegar.',
+    },
+  },
+  ygTyrion296: {
+    character: 'tyrion-lannister',
+    type: { en: 'Dwarf who advised him', it: 'Nano che lo ha consigliato' },
+    summary: {
+      en: 'The dwarf who beat him at cyvasse and urged him to sail for Westeros instead of going to Daenerys, before Tyrion vanished at Selhorys. In the camp the prince made that plan his own, and the officers agreed.',
+      it: 'Il nano che lo ha battuto a cyvasse e lo ha esortato a salpare per Westeros invece di andare da Daenerys, prima di sparire a Selhorys. Al campo il principe ha fatto suo quel piano, e gli ufficiali hanno accettato.',
+    },
+  },
+  ygHaldon296: {
+    character: 'haldon',
+    type: { en: 'Tutor', it: 'Precettore' },
+    summary: {
+      en: 'The halfmaester who taught him on the river and came with him to the Golden Company’s camp.',
+      it: 'Il mezzo maestro che gli faceva lezione sul fiume ed è venuto con lui al campo della Compagnia Dorata.',
+    },
+  },
+  ygLemore296: {
+    character: 'lemore',
+    type: { en: 'Septa', it: 'Septa' },
+    summary: {
+      en: 'The septa who taught him the Faith on the river, and who was against Griff’s presenting him to the Golden Company.',
+      it: 'La septa che gli ha insegnato la Fede sul fiume, e che era contraria a che Griff lo presentasse alla Compagnia Dorata.',
+    },
+  },
+  ygDaenerys296: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Aunt, by his account', it: 'Zia, a suo dire' },
+    summary: {
+      en: 'Rhaegar’s sister, whom the party set out to join. The prince chose to sail for Westeros without her, trusting that she will come to him there.',
+      it: 'La sorella di Rhaegar, che il gruppo era partito per raggiungere. Il principe ha scelto di salpare per Westeros senza di lei, confidando che la regina lo raggiungerà là.',
+    },
+  },
+  ygDuck333: {
+    character: 'duck',
+    type: { en: 'Kingsguard knight', it: 'Cavaliere della Guardia reale' },
+    summary: {
+      en: 'The knight who trained him with the sword, whom the prince named the first of his Kingsguard and brought to Griffin’s Roost. The prince wants knights who will die for him, not men of renown.',
+      it: 'Il cavaliere che lo ha addestrato con la spada, e che il principe ha fatto primo cavaliere della sua Guardia reale e ha portato con sé al Posatoio del Grifone. Il principe vuole cavalieri pronti a morire per lui, non uomini famosi.',
+    },
+  },
+  ygGriff333: {
+    character: 'griff',
+    type: { en: 'Guardian', it: 'Tutore' },
+    summary: {
+      en: 'Jon Connington, master of Griffin’s Roost again, whose men mean to take Storm’s End in ten days. The prince will lead the attack himself.',
+      it: 'Jon Connington, di nuovo padrone del Posatoio del Grifone, i cui uomini intendono prendere Capo Tempesta entro dieci giorni. Il principe guiderà l’attacco di persona.',
+    },
+  },
+  ygHarry333: {
+    character: 'harry-strickland',
+    type: { en: 'Captain-general', it: 'Capitano generale' },
+    summary: {
+      en: 'The captain-general of the Golden Company, the one officer who did not welcome the prince’s plan to sail west. At Griffin’s Roost Harry would wait for the company to gather, but the prince and Jon choose to march on Storm’s End.',
+      it: 'Il capitano generale della Compagnia Dorata, l’unico ufficiale che non ha accolto bene il piano del principe di salpare verso ovest. Al Posatoio del Grifone Harry vorrebbe aspettare che la compagnia si riunisca, ma il principe e Jon scelgono di marciare su Capo Tempesta.',
+    },
+  },
+  // The widow of the waterfront, books only: Tyrion VII (299), her one
+  // scene (A Wiki of Ice and Fire, Chapter 27 and Widow of the waterfront).
+  wiJorah299: {
+    character: 'jorah-mormont',
+    type: {
+      en: 'Knight who asked for passage',
+      it: 'Cavaliere che le ha chiesto un passaggio',
+    },
+    summary: {
+      en: 'An exiled knight who brought her a pair of cheap gloves and asked for passage to Meereen, to serve Daenerys. The widow did not trust his reasons.',
+      it: 'Un cavaliere in esilio che le ha portato un paio di guanti da poco e le ha chiesto un passaggio fino a Meereen, per servire Daenerys. La vedova non si fidava delle ragioni di Jorah.',
+    },
+  },
+  wiTyrion299: {
+    character: 'tyrion-lannister',
+    type: { en: 'Dwarf Jorah brought', it: 'Nano portato da Jorah' },
+    summary: {
+      en: 'The chained dwarf Jorah brought with him. After Tyrion spoke honestly the widow began to relent, and since Volantis was no place for dwarfs she sent the two men to a cog bound for Qarth.',
+      it: 'Il nano in catene che Jorah ha portato con sé. Dopo che Tyrion ha parlato con sincerità la vedova ha cominciato a cedere, e poiché Volantis non era un posto per i nani ha mandato i due uomini su una cocca diretta a Qarth.',
+    },
+  },
+  wiDaenerys299: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen she favours', it: 'Regina che sostiene' },
+    summary: {
+      en: 'The queen who frees slaves. Through Jorah and Tyrion the widow sent word to Daenerys that the slaves of Volantis are waiting for her.',
+      it: 'La regina che libera gli schiavi. Tramite Jorah e Tyrion la vedova ha fatto sapere a Daenerys che gli schiavi di Volantis la aspettano.',
+    },
+  },
+  // Moqorro, books only: Tyrion VIII (305), his gate, Tyrion IX (312), The
+  // Iron Suitor (328) and Victarion (335) (A Wiki of Ice and Fire,
+  // Chapters 33, 40, 56 and 63, and Moqorro). His cards on Victarion match
+  // Victarion's own on him (#1968).
+  moTyrion305: {
+    character: 'tyrion-lannister',
+    type: { en: 'Passenger', it: 'Passeggero' },
+    summary: {
+      en: 'A dwarf on the cog, held captive by an exiled knight. Moqorro tells Tyrion he has seen dragons in the flames, with Tyrion in their midst.',
+      it: 'Un nano sulla cocca, prigioniero di un cavaliere in esilio. Moqorro dice a Tyrion di aver visto nelle fiamme dei draghi, con Tyrion in mezzo a loro.',
+    },
+  },
+  moJorah305: {
+    character: 'jorah-mormont',
+    type: { en: 'Passenger', it: 'Passeggero' },
+    summary: {
+      en: 'The exiled knight taking Tyrion to Daenerys on the same cog.',
+      it: 'Il cavaliere in esilio che porta Tyrion da Daenerys sulla stessa cocca.',
+    },
+  },
+  moDaenerys305: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he is sent to', it: 'Regina a cui è mandato' },
+    summary: {
+      en: 'The dragon queen whom the red temple of Volantis has sent Moqorro to help.',
+      it: 'La regina dei draghi che il tempio rosso di Volantis ha mandato Moqorro ad aiutare.',
+    },
+  },
+  moTyrion312: {
+    character: 'tyrion-lannister',
+    type: { en: 'Fellow passenger', it: 'Compagno di viaggio' },
+    summary: {
+      en: 'The dwarf to whom Moqorro foretold dragons. He sailed with Moqorro until the storm the priest had foreseen swept Moqorro overboard.',
+      it: 'Il nano a cui Moqorro ha predetto dei draghi. Ha viaggiato con Moqorro finché la tempesta prevista dal sacerdote non ha trascinato Moqorro in mare.',
+    },
+  },
+  moJorah312: {
+    character: 'jorah-mormont',
+    type: { en: 'Fellow passenger', it: 'Compagno di viaggio' },
+    summary: {
+      en: 'The exiled knight who sailed with Moqorro on the cog until the storm swept the priest overboard.',
+      it: 'Il cavaliere in esilio che ha viaggiato con Moqorro sulla cocca finché la tempesta non ha trascinato in mare il sacerdote.',
+    },
+  },
+  moVictarion328: {
+    character: 'victarion-greyjoy',
+    type: { en: 'Lord Captain', it: 'Lord Capitano' },
+    summary: {
+      en: 'The ironborn captain of the Iron Fleet, sailing for Meereen, to whom one of the fleet’s ships brought Moqorro from the sea. Moqorro healed Victarion’s festering hand with fire, and Victarion had the fleet’s maester killed.',
+      it: 'Il capitano della Flotta di Ferro, diretto a Meereen, al quale una delle navi della flotta ha portato Moqorro dopo averlo ripescato in mare. Moqorro ha guarito col fuoco la mano infetta di Victarion, e Victarion ha fatto uccidere il maestro della flotta.',
+    },
+  },
+  moVictarion335: {
+    character: 'victarion-greyjoy',
+    type: { en: 'Lord Captain', it: 'Lord Capitano' },
+    summary: {
+      en: 'The captain of the Iron Fleet, whose hand Moqorro healed with fire and who keeps the priest aboard though the crew fear him. Moqorro reads the glyphs on Victarion’s dragon horn and tells Victarion he must claim it with blood.',
+      it: 'Il capitano della Flotta di Ferro, a cui Moqorro ha guarito la mano col fuoco e che tiene il sacerdote a bordo anche se l’equipaggio ne ha paura. Moqorro legge i glifi sul corno di drago di Victarion e gli dice che deve reclamarlo col sangue.',
+    },
+  },
+  // Yezzan zo Qaggaz, books only: Tyrion X (319), his gate, and Tyrion XI
+  // (329), where he lies dying (A Wiki of Ice and Fire, Chapters 47 and 57,
+  // and Yezzan zo Qaggaz). He dies at 332 and keeps the cards of 329.
+  yeTyrion319: {
+    character: 'tyrion-lannister',
+    type: { en: 'Slave', it: 'Schiavo' },
+    summary: {
+      en: 'A dwarf Yezzan buys at the slave market outside Meereen, with a dwarf girl. The two joust for Yezzan’s guests, and Tyrion wins his master gold at cyvasse.',
+      it: 'Un nano che Yezzan compra al mercato degli schiavi davanti a Meereen, insieme a una nana. I due giostrano per gli ospiti di Yezzan, e Tyrion fa vincere dell’oro al padrone a cyvasse.',
+    },
+  },
+  yeJorah319: {
+    character: 'jorah-mormont',
+    type: { en: 'Slave', it: 'Schiavo' },
+    summary: {
+      en: 'A knight Yezzan buys after the dwarfs, beaten half to death for fighting the slavers.',
+      it: 'Un cavaliere che Yezzan compra dopo i nani, picchiato quasi a morte per essersi battuto con gli schiavisti.',
+    },
+  },
+  yeTyrion329: {
+    character: 'tyrion-lannister',
+    type: { en: 'Runaway slave', it: 'Schiavo fuggito' },
+    summary: {
+      en: 'The dwarf Yezzan bought, who slipped out of the camp while Yezzan lay dying of the bloody flux and took Jorah and the dwarf girl to the Second Sons.',
+      it: 'Il nano comprato da Yezzan, che è sgattaiolato fuori dal campo mentre Yezzan era in punto di morte per la dissenteria e ha portato Jorah e la nana dai Secondi Figli.',
+    },
+  },
+  yeJorah329: {
+    character: 'jorah-mormont',
+    type: { en: 'Runaway slave', it: 'Schiavo fuggito' },
+    summary: {
+      en: 'The knight Yezzan bought, sent out for water with the dwarfs while Yezzan lay dying, who fled with them to the Second Sons.',
+      it: 'Il cavaliere comprato da Yezzan, mandato a prendere l’acqua con i nani mentre Yezzan era in punto di morte, e fuggito con loro dai Secondi Figli.',
+    },
+  },
+  yeBenPlumm329: {
+    character: 'ben-plumm',
+    type: { en: 'Rival bidder', it: 'Rivale all’asta' },
+    summary: {
+      en: 'The commander of the Second Sons, whom Yezzan outbid for the dwarfs at the slave market and who lost a small fortune to Yezzan at cyvasse. Plumm takes in Yezzan’s runaway slaves.',
+      it: 'Il comandante dei Secondi Figli, a cui Yezzan ha soffiato i nani al mercato degli schiavi e che ha perso una piccola fortuna con Yezzan a cyvasse. Plumm accoglie gli schiavi fuggiti a Yezzan.',
+    },
+  },
+  // Ben Plumm, books only: Tyrion XI (329), his gate, and Tyrion XII (338)
+  // (A Wiki of Ice and Fire, Chapters 57 and 66, and Ben Plumm).
+  bpTyrion329: {
+    character: 'tyrion-lannister',
+    type: { en: 'Runaway he took in', it: 'Fuggiasco da lui accolto' },
+    summary: {
+      en: 'The dwarf Plumm tried to buy at the slave market. Fleeing his master, Tyrion comes to the company’s tents, speaks of Plumm’s Targaryen blood, and talks Plumm out of taking Tyrion’s head to Cersei for a lordship.',
+      it: 'Il nano che Plumm ha cercato di comprare al mercato degli schiavi. In fuga dal suo padrone, Tyrion arriva alle tende della compagnia, parla a Plumm del sangue Targaryen di Plumm, e lo convince a non portare la testa di Tyrion a Cersei in cambio di un titolo di lord.',
+    },
+  },
+  bpJorah329: {
+    character: 'jorah-mormont',
+    type: { en: 'Runaway he took in', it: 'Fuggiasco da lui accolto' },
+    summary: {
+      en: 'The exiled knight Plumm knows from Daenerys’s service, who comes to the tents with Tyrion.',
+      it: 'Il cavaliere in esilio che Plumm conosce dai tempi al servizio di Daenerys, arrivato alle tende con Tyrion.',
+    },
+  },
+  bpDaenerys329: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he left', it: 'Regina da lui lasciata' },
+    summary: {
+      en: 'The queen Plumm served in Meereen, before he took the Second Sons over to Yunkai.',
+      it: 'La regina che Plumm ha servito a Meereen, prima di passare a Yunkai con i Secondi Figli.',
+    },
+  },
+  bpTyrion338: {
+    character: 'tyrion-lannister',
+    type: { en: 'Recruit', it: 'Recluta' },
+    summary: {
+      en: 'The dwarf who has joined the Second Sons. Tyrion signed the company’s register in blood and wrote Plumm a promise of a hundred thousand gold dragons, land, a castle and a lordship.',
+      it: 'Il nano che si è unito ai Secondi Figli. Tyrion ha firmato il registro della compagnia col sangue e ha promesso per iscritto a Plumm centomila dragoni d’oro, delle terre, un castello e un titolo di lord.',
+    },
+  },
+  bpJorah338: {
+    character: 'jorah-mormont',
+    type: { en: 'Recruit', it: 'Recluta' },
+    summary: {
+      en: 'The exiled knight who joined the Second Sons with Tyrion and found himself a mismatch of armour in the company’s stores.',
+      it: 'Il cavaliere in esilio che si è unito ai Secondi Figli con Tyrion e si è procurato un’armatura spaiata tra le scorte della compagnia.',
+    },
+  },
+  // Harry Strickland, books only: The Griffin Reborn (333), his gate (A
+  // Wiki of Ice and Fire, Chapters 24 and 61, and Harry Strickland).
+  hsGriff333: {
+    character: 'griff',
+    type: { en: 'Lord Connington', it: 'Lord Connington' },
+    summary: {
+      en: 'Jon Connington, who once rode with the Golden Company and has retaken Griffin’s Roost with it. Harry would wait there for the scattered company to gather, but Jon and the prince choose to march on Storm’s End.',
+      it: 'Jon Connington, che un tempo militava nella Compagnia Dorata e con la compagnia ha ripreso il Posatoio del Grifone. Harry vorrebbe aspettare lì che la compagnia dispersa si riunisca, ma Jon e il principe scelgono di marciare su Capo Tempesta.',
+    },
+  },
+  hsYoungGriff333: {
+    character: 'young-griff',
+    type: { en: 'Prince he serves', it: 'Principe al cui servizio è' },
+    summary: {
+      en: 'The young man presented to the Golden Company as Prince Aegon. His plan to sail for Westeros at once won over every officer but Harry, who had no choice but to go along.',
+      it: 'Il giovane presentato alla Compagnia Dorata come il principe Aegon. Il suo piano di salpare subito per Westeros ha convinto tutti gli ufficiali tranne Harry, che ha dovuto adeguarsi.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 const braavos = {
   // Lady Crane, the show: "Blood of My Blood" (56) and "No One" (58), where
   // she is killed; she has no card at her gate, "The Door" (55), where Arya
@@ -933,6 +1540,265 @@ export const season6Relationships = {
         kingsLanding.rsMace344,
         kingsLanding.rsQyburn337,
       ],
+    },
+  ],
+  // Tyrion's road and the Golden Company (#1969), books only. A book entry
+  // is ordered by the episode at the same point of the stage, 51 + 10 ×
+  // (chapter − 272) ÷ 73, rounded down, as the group's filing orders its
+  // steps (#1957), and 55 for Tyrion VII and VIII, which "The Door" lists.
+  'griff': [
+    {
+      episode: 52,
+      chapter: 280,
+      source: 'chapter',
+      value: [
+        road.grTyrion280,
+        road.grHaldon280,
+        road.grDuck280,
+        road.grIllyrio280,
+        road.grDaenerys280,
+      ],
+    },
+    {
+      episode: 53,
+      chapter: 290,
+      source: 'chapter',
+      value: [
+        road.grTyrion290,
+        road.grHaldon280,
+        road.grDuck280,
+        road.grIllyrio280,
+        road.grDaenerys280,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 294,
+      source: 'chapter',
+      value: [
+        road.grTyrion294,
+        road.grLemore294,
+        road.grHaldon280,
+        road.grDuck280,
+        road.grDaenerys280,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 296,
+      source: 'chapter',
+      value: [
+        road.grYoungGriff296,
+        road.grLemore296,
+        road.grDaenerys296,
+        road.grHaldon280,
+        road.grDuck280,
+      ],
+    },
+    {
+      episode: 59,
+      chapter: 333,
+      source: 'chapter',
+      value: [
+        road.grYoungGriff333,
+        road.grDuck333,
+        road.grHaldon333,
+        road.grHarry333,
+        road.grDaenerys333,
+      ],
+    },
+  ],
+  'haldon': [
+    {
+      episode: 52,
+      chapter: 280,
+      source: 'chapter',
+      value: [
+        road.haTyrion280,
+        road.haDuck280,
+        road.haGriff280,
+        road.haIllyrio280,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 294,
+      source: 'chapter',
+      value: [
+        road.haTyrion294,
+        road.haLemore294,
+        road.haGriff294,
+        road.haDuck280,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 296,
+      source: 'chapter',
+      value: [
+        road.haYoungGriff296,
+        road.haGriff296,
+        road.haLemore294,
+        road.haTyrion294,
+        road.haDuck280,
+      ],
+    },
+    {
+      episode: 59,
+      chapter: 333,
+      source: 'chapter',
+      value: [road.haGriff333, road.haYoungGriff333, road.haDuck333],
+    },
+  ],
+  'duck': [
+    {
+      episode: 52,
+      chapter: 280,
+      source: 'chapter',
+      value: [road.duGriff280, road.duTyrion280, road.duHaldon280],
+    },
+    {
+      episode: 54,
+      chapter: 296,
+      source: 'chapter',
+      value: [
+        road.duYoungGriff296,
+        road.duGriff296,
+        road.duHaldon280,
+        road.duTyrion280,
+      ],
+    },
+    {
+      episode: 59,
+      chapter: 333,
+      source: 'chapter',
+      value: [road.duYoungGriff333, road.duGriff333, road.duHaldon280],
+    },
+  ],
+  'lemore': [
+    {
+      episode: 54,
+      chapter: 294,
+      source: 'chapter',
+      value: [road.leTyrion294, road.leGriff294, road.leHaldon294],
+    },
+    {
+      episode: 54,
+      chapter: 296,
+      source: 'chapter',
+      value: [
+        road.leYoungGriff296,
+        road.leGriff296,
+        road.leTyrion294,
+        road.leHaldon294,
+      ],
+    },
+  ],
+  'young-griff': [
+    {
+      episode: 54,
+      chapter: 296,
+      source: 'chapter',
+      value: [
+        road.ygGriff296,
+        road.ygTyrion296,
+        road.ygHaldon296,
+        road.ygLemore296,
+        road.ygDaenerys296,
+      ],
+    },
+    {
+      episode: 59,
+      chapter: 333,
+      source: 'chapter',
+      value: [
+        road.ygDuck333,
+        road.ygGriff333,
+        road.ygHarry333,
+        road.ygHaldon296,
+      ],
+    },
+  ],
+  'widow-of-the-waterfront': [
+    {
+      episode: 55,
+      chapter: 299,
+      source: 'chapter',
+      value: [road.wiJorah299, road.wiTyrion299, road.wiDaenerys299],
+    },
+  ],
+  // Moqorro keeps his cards while he is lost at sea (312 to 327).
+  'moqorro': [
+    {
+      episode: 55,
+      chapter: 305,
+      source: 'chapter',
+      value: [road.moTyrion305, road.moJorah305, road.moDaenerys305],
+    },
+    {
+      episode: 56,
+      chapter: 312,
+      source: 'chapter',
+      value: [road.moTyrion312, road.moJorah312, road.moDaenerys305],
+    },
+    {
+      episode: 57,
+      chapter: 328,
+      source: 'chapter',
+      value: [
+        road.moVictarion328,
+        road.moDaenerys305,
+        road.moTyrion312,
+        road.moJorah312,
+      ],
+    },
+    {
+      episode: 59,
+      chapter: 335,
+      source: 'chapter',
+      value: [
+        road.moVictarion335,
+        road.moDaenerys305,
+        road.moTyrion312,
+        road.moJorah312,
+      ],
+    },
+  ],
+  // Yezzan dies at 332 and keeps the cards of 329.
+  'yezzan-zo-qaggaz': [
+    {
+      episode: 57,
+      chapter: 319,
+      source: 'chapter',
+      value: [road.yeTyrion319, road.yeJorah319],
+    },
+    {
+      episode: 58,
+      chapter: 329,
+      source: 'chapter',
+      value: [road.yeTyrion329, road.yeJorah329, road.yeBenPlumm329],
+    },
+  ],
+  'ben-plumm': [
+    {
+      episode: 58,
+      chapter: 329,
+      source: 'chapter',
+      value: [road.bpTyrion329, road.bpJorah329, road.bpDaenerys329],
+    },
+    {
+      episode: 60,
+      chapter: 338,
+      source: 'chapter',
+      value: [road.bpTyrion338, road.bpJorah338, road.bpDaenerys329],
+    },
+  ],
+  'harry-strickland': [
+    {
+      episode: 59,
+      chapter: 333,
+      source: 'chapter',
+      value: [road.hsGriff333, road.hsYoungGriff333],
     },
   ],
   'wolkan': [

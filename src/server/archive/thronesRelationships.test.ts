@@ -987,7 +987,28 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     owners: ['arya-stark', 'brusco', 'jaqen-hghar', 'lady-crane', 'waif'],
   },
   { group: 'Meereen and the Dothraki', issue: '#1968', owners: [] },
-  { group: 'Tyrion’s road and the Golden Company', issue: '#1969', owners: [] },
+  {
+    group: 'Tyrion’s road and the Golden Company',
+    issue: '#1969',
+    // Tyrion's and Jorah's show sides are the Meereen group's (#1968), whose
+    // row lists them too: whichever of the two branches merges second drops
+    // them from its row.
+    owners: [
+      'ben-plumm',
+      'duck',
+      'griff',
+      'haldon',
+      'harry-strickland',
+      'illyrio-mopatis',
+      'jorah-mormont',
+      'lemore',
+      'moqorro',
+      'tyrion-lannister',
+      'widow-of-the-waterfront',
+      'yezzan-zo-qaggaz',
+      'young-griff',
+    ],
+  },
   { group: 'The Riverlands and the Iron Islands', issue: '#1970', owners: [] },
   { group: 'Dorne and the Reach', issue: '#1971', owners: [] },
 ]
@@ -1241,9 +1262,13 @@ describe.each(LOCALES)(
       expect(
         people('jorah-mormont', ch(archive.series.chapterCeiling)),
       ).not.toContain('varys')
+      // The books link the two from Tyrion I (273), where Varys sends Tyrion
+      // to Illyrio's house (#1969).
+      expect(people('illyrio-mopatis', ch(272))).not.toContain('varys')
+      expect(people('illyrio-mopatis', ch(273))).toContain('varys')
       expect(
         people('illyrio-mopatis', ch(archive.series.chapterCeiling)),
-      ).not.toContain('varys')
+      ).toContain('varys')
     })
 
     it('hands the whip on Viserys to Rakharo in the show and Jhogo in the books', () => {
@@ -16142,11 +16167,17 @@ describe.each(LOCALES)(
 
     // A Feast for Crows tells no scene of the three, and their book pins of
     // the road are A Dance with Dragons' (272 on): a book reader keeps stage
-    // 4's pages through the stage and past it.
+    // 4's pages through the stage, and until the first chapter that names the
+    // owner on the road in stage 6 (#1969): Tyrion's prologue (272) and
+    // Tyrion VII (299) for Jorah.
     it.each(roadOwners)('keeps %s’s book page as stage 4 left it', (owner) => {
       const stage4 = projected(owner, ch(225), locale)
-
-      for (const at of [
+      const opens: Record<string, number> = {
+        'tyrion-lannister': 272,
+        'jorah-mormont': 299,
+      }
+      const roadOpens = opens[owner] ?? Infinity
+      const counts = [
         226,
         229,
         243,
@@ -16166,7 +16197,9 @@ describe.each(LOCALES)(
         owner === 'varys' ?
           archive.series.chapterCeiling - 1
         : archive.series.chapterCeiling,
-      ]) {
+      ].filter((count) => count < roadOpens)
+
+      for (const at of counts) {
         expect(projected(owner, ch(at), locale)).toStrictEqual(stage4)
       }
       const cards = projected(owner, ch(271), locale)
