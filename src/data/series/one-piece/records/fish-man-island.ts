@@ -22,8 +22,9 @@ const RYUGU_PRINCESS = {
   en: 'Ryugu Kingdom, princess',
 }
 
+/** The Italian name is the wiki's `nomeita` (#452), revision 322220. */
 const NEW_FISH_MAN_PIRATES = {
-  it: 'Nuovi Pirati Uomini-Pesce',
+  it: 'Nuova Banda degli Uomini-Pesce',
   en: 'New Fish-Man Pirates',
 }
 
@@ -32,8 +33,24 @@ const NEW_FISH_MAN_PIRATES = {
  * the manga's captions of chapter 611.
  */
 const NEW_FISH_MAN_OFFICER = {
-  it: 'Nuovi Pirati Uomini-Pesce, ufficiale',
+  it: 'Nuova Banda degli Uomini-Pesce, ufficiale',
   en: 'New Fish-Man Pirates, officer',
+}
+
+const OFFICER_ROLE = {
+  it: 'Ufficiale della Nuova Banda degli Uomini-Pesce',
+  en: 'Officer of the New Fish-Man Pirates',
+}
+
+/** In a cell of the palace with Hody, from chapter 649 and episode 569. */
+const JAILED_OFFICER = {
+  it: 'Nuova Banda degli Uomini-Pesce, ufficiale; in prigione nel Palazzo di Ryugu',
+  en: 'New Fish-Man Pirates, officer; imprisoned in the Ryugu Palace',
+}
+
+const JAILED_OFFICER_ROLE = {
+  it: 'Ufficiale della Nuova Banda degli Uomini-Pesce, in prigione',
+  en: 'Officer of the New Fish-Man Pirates, imprisoned',
 }
 
 export const fishManIsland: OnePieceSaga = {
@@ -210,7 +227,7 @@ export const fishManIsland: OnePieceSaga = {
       // Davy Jones is another man.
       shortNames: { drop: ['Jones'] },
       summary: {
-        it: 'Un uomo-pesce squalo con un berretto rosa e una grande sciarpa bianca, capitano dei Nuovi Pirati Uomini-Pesce, che vuole strappare l’Isola degli Uomini-Pesce a Nettuno e dimostrare agli umani che gli uomini-pesce sono la razza superiore.',
+        it: 'Un uomo-pesce squalo con un berretto rosa e una grande sciarpa bianca, capitano della Nuova Banda degli Uomini-Pesce, che vuole strappare l’Isola degli Uomini-Pesce a Nettuno e dimostrare agli umani che gli uomini-pesce sono la razza superiore.',
         en: 'A shark fish-man in a pink cap and a big white scarf, captain of the New Fish-Man Pirates, who means to take Fish-Man Island from Neptune and show the humans that fish-men are the supreme race.',
       },
       visual: { art: 'hody-jones', tint: 'teal' },
@@ -306,7 +323,7 @@ export const fishManIsland: OnePieceSaga = {
       revealedAtChapter: 610,
       name: { it: 'Hyozo', en: 'Hyouzou' },
       summary: {
-        it: 'Un tritone polpo con una katana senza guardia e una zucca al fianco, l’assassino dei Nuovi Pirati Uomini-Pesce, che con Hammond sbarra la strada ai Cappello di Paglia all’ingresso dell’isola.',
+        it: 'Un tritone polpo con una katana senza guardia e una zucca al fianco, l’assassino della Nuova Banda degli Uomini-Pesce, che con Hammond sbarra la strada ai Cappello di Paglia all’ingresso dell’isola.',
         en: 'An octopus merman with a guardless katana and a gourd at his side, the New Fish-Man Pirates’ assassin, who waits with Hammond to stop the Straw Hats at the island’s entrance.',
       },
       visual: { art: 'hyouzou', tint: 'violet' },
@@ -319,7 +336,7 @@ export const fishManIsland: OnePieceSaga = {
       revealedAtChapter: 620,
       name: { it: 'Zeo', en: 'Zeo' },
       summary: {
-        it: 'Un ufficiale dei Nuovi Pirati Uomini-Pesce che costringe la gente dell’isola a scegliere tra calpestare il ritratto della regina e andarsene, e le dice che umani e uomini-pesce non potranno mai andare d’accordo.',
+        it: 'Un ufficiale della Nuova Banda degli Uomini-Pesce che costringe la gente dell’isola a scegliere tra calpestare il ritratto della regina e andarsene, e le dice che umani e uomini-pesce non potranno mai andare d’accordo.',
         en: 'An officer of the New Fish-Man Pirates who makes the people of the island choose between treading on the queen’s portrait and leaving, and tells them that humans and fish-men can never get along.',
       },
       visual: { art: 'zeo', tint: 'green' },
@@ -332,7 +349,7 @@ export const fishManIsland: OnePieceSaga = {
       revealedAtChapter: 620,
       name: { it: 'Daruma', en: 'Daruma' },
       summary: {
-        it: 'Di gran lunga il più piccolo degli ufficiali dei Nuovi Pirati Uomini-Pesce, un uomo-pesce dai denti aguzzi che si offre di strappare a morsi la carne agli umani in fuga e chiama nemico chiunque non calpesti il ritratto della regina.',
+        it: 'Di gran lunga il più piccolo degli ufficiali della Nuova Banda degli Uomini-Pesce, un uomo-pesce dai denti aguzzi che si offre di strappare a morsi la carne agli umani in fuga e chiama nemico chiunque non calpesti il ritratto della regina.',
         en: 'By far the smallest of the New Fish-Man Pirates officers, a sharp-toothed fish-man who offers to bite the flesh off escaping humans and calls anyone who will not tread on the queen’s portrait an enemy.',
       },
       visual: { art: 'daruma', tint: 'red' },
@@ -346,7 +363,7 @@ export const fishManIsland: OnePieceSaga = {
       // An ordinary word.
       shortNames: { drop: ['Much'] },
       summary: {
-        it: 'Un uomo-pesce calamaro dei Nuovi Pirati Uomini-Pesce che sovrasta il resto della ciurma, con otto braccia e una lancia in ogni mano, ognuna con la punta a forma di calamaro essiccato.',
+        it: 'Un uomo-pesce calamaro della Nuova Banda degli Uomini-Pesce che sovrasta il resto della ciurma, con otto braccia e una lancia in ogni mano, ognuna con la punta a forma di calamaro essiccato.',
         en: 'A squid fish-man of the New Fish-Man Pirates who towers over the rest of the crew, with eight arms and a spear in each hand, each spearhead shaped like a dried squid.',
       },
       visual: { art: 'ikaros-much', tint: 'ivory' },
@@ -359,7 +376,7 @@ export const fishManIsland: OnePieceSaga = {
       revealedAtChapter: 620,
       name: { it: 'Sbam', en: 'Dosun' },
       summary: {
-        it: 'Un uomo-pesce squalo martello dei Nuovi Pirati Uomini-Pesce, che porta un enorme martello dal manico lungo e nodoso e chiude spesso le frasi con “dosun”.',
+        it: 'Un uomo-pesce squalo martello della Nuova Banda degli Uomini-Pesce, che porta un enorme martello dal manico lungo e nodoso e chiude spesso le frasi con “dosun”.',
         en: 'A hammerhead shark fish-man of the New Fish-Man Pirates, who carries a huge hammer on a long, gnarled handle and often ends his sentences with “dosun”.',
       },
       visual: { art: 'dosun', tint: 'sand' },
@@ -530,30 +547,35 @@ export const fishManIsland: OnePieceSaga = {
         { episode: 949, chapter: 949, value: 'alive' },
       ],
       affiliation: [
-        { episode: 519, factions: ['independent'], value: CARIBOU_CAPTAIN },
+        {
+          episode: 519,
+          chapter: 602,
+          factions: ['caribou-pirates'],
+          value: CARIBOU_CAPTAIN,
+        },
         {
           episode: 919,
           chapter: 926,
-          factions: ['independent'],
+          factions: ['caribou-pirates'],
           value: {
-            it: 'Prigioniero nella miniera di Udon',
-            en: 'Prisoner in the Udon mine',
+            it: 'Pirati di Caribou, capitano; prigioniero nella miniera di Udon',
+            en: 'Caribou Pirates, captain; prisoner in the Udon mine',
           },
         },
         // The mine falls to Luffy's alliance, as his status.
         {
           episode: 949,
           chapter: 949,
-          factions: ['independent'],
+          factions: ['caribou-pirates'],
           value: CARIBOU_CAPTAIN,
         },
         // Chapter 1122 (pages 4-5), which episode 1153 adapts: on Devon and
         // Van Augur's ship, while she calls Blackbeard. The manga leaves the
-        // two undecided at 1108. He is not one of the crew: still independent.
+        // two undecided at 1108. No page makes him one of Blackbeard's crew.
         {
           episode: 1153,
           chapter: 1122,
-          factions: ['independent'],
+          factions: ['caribou-pirates'],
           value: {
             it: 'Pirati di Caribou, capitano, preso a bordo dai Pirati di Barbanera',
             en: 'Caribou Pirates, captain, taken aboard by the Blackbeard Pirates',
@@ -582,6 +604,8 @@ export const fishManIsland: OnePieceSaga = {
       affiliation: [
         {
           episode: 519,
+          chapter: 602,
+          factions: ['caribou-pirates'],
           value: {
             it: 'Pirati di Caribou, capitano insieme al fratello',
             en: 'Caribou Pirates, captain alongside his brother',
@@ -634,11 +658,11 @@ export const fishManIsland: OnePieceSaga = {
     'hammond': {
       relationships: fishManIslandRelationships.hammond,
       role: {
-        it: 'Combattente dei Nuovi Pirati Uomini-Pesce',
+        it: 'Combattente della Nuova Banda degli Uomini-Pesce',
         en: 'Combatant of the New Fish-Man Pirates',
       },
       log: {
-        it: 'Esce in groppa a un mostro marino con due compagni incontro ai pirati che scendono dalla superficie. Porta sul collo il simbolo dei Pirati di Arlong, e mette sul piatto la battaglia di Rufy contro di loro, l’aiuto dato a Hatchan e il Nobile che ha preso a pugni. L’offerta è unirsi ai Nuovi Pirati Uomini-Pesce o morire, e Rufy dice di no.',
+        it: 'Esce in groppa a un mostro marino con due compagni incontro ai pirati che scendono dalla superficie. Porta sul collo il simbolo dei Pirati di Arlong, e mette sul piatto la battaglia di Rufy contro di loro, l’aiuto dato a Hatchan e il Nobile che ha preso a pugni. L’offerta è unirsi alla Nuova Banda degli Uomini-Pesce o morire, e Rufy dice di no.',
         en: 'He rides out on a sea beast with two companions to meet the pirates coming down from the surface. He wears the Arlong Pirates’ mark on his neck, and weighs Luffy’s fight with them against the help he gave Hatchan and the Noble he punched. The offer is to join the New Fish-Man Pirates or die, and Luffy says no.',
       },
       status: [{ episode: 527, chapter: 610, value: 'alive' }],
@@ -646,10 +670,8 @@ export const fishManIsland: OnePieceSaga = {
         {
           episode: 527,
           chapter: 610,
-          value: {
-            it: 'Nuovi Pirati Uomini-Pesce',
-            en: 'New Fish-Man Pirates',
-          },
+          factions: ['new-fish-man-pirates'],
+          value: NEW_FISH_MAN_PIRATES,
         },
       ],
       // A guard names him "Hammond, from the Fish-Man District" in chapter 609,
@@ -711,6 +733,7 @@ export const fishManIsland: OnePieceSaga = {
       affiliation: [
         {
           episode: 525,
+          chapter: 606,
           value: {
             it: 'Bestia al servizio di un capitano',
             en: 'Beast in a captain’s service',
@@ -718,9 +741,20 @@ export const fishManIsland: OnePieceSaga = {
         },
         {
           episode: 526,
+          chapter: 615,
           value: {
             it: 'Olandese Volante, bestia di Van Der Decken',
             en: 'Flying Dutchman, Vander Decken’s beast',
+          },
+        },
+        // The crew's name, as its captain's.
+        {
+          episode: 532,
+          chapter: 615,
+          factions: ['flying-pirates'],
+          value: {
+            it: 'Pirati Volanti, bestia di Van Der Decken',
+            en: 'Flying Pirates, Vander Decken’s beast',
           },
         },
       ],
@@ -743,6 +777,7 @@ export const fishManIsland: OnePieceSaga = {
         { episode: 569, chapter: 649, value: 'imprisoned' },
       ],
       affiliation: [
+        // His ship: nobody has named the crew yet.
         {
           episode: 529,
           chapter: 615,
@@ -750,6 +785,17 @@ export const fishManIsland: OnePieceSaga = {
           value: {
             it: 'Olandese Volante, capitano',
             en: 'Flying Dutchman, captain',
+          },
+        },
+        // Chapter 613 has the name; episode 532 adapts the scene, but its page
+        // does not use it. Held to the records of chapter 615.
+        {
+          episode: 532,
+          chapter: 615,
+          factions: ['flying-pirates'],
+          value: {
+            it: 'Pirati Volanti, capitano',
+            en: 'Flying Pirates, captain',
           },
         },
       ],
@@ -833,14 +879,26 @@ export const fishManIsland: OnePieceSaga = {
       affiliation: [
         {
           episode: 526,
+          chapter: 615,
           value: {
             it: 'Olandese Volante, sottoposto di Van Der Decken',
             en: 'Flying Dutchman, Vander Decken’s underling',
           },
         },
+        // The crew's name, as its captain's.
+        {
+          episode: 532,
+          chapter: 615,
+          factions: ['flying-pirates'],
+          value: {
+            it: 'Pirati Volanti, sottoposto di Van Der Decken',
+            en: 'Flying Pirates, Vander Decken’s underling',
+          },
+        },
         {
           episode: 790,
           chapter: 830,
+          factions: ['sun-pirates'],
           value: { it: 'Pirati del Sole', en: 'Sun Pirates' },
         },
       ],
@@ -851,10 +909,25 @@ export const fishManIsland: OnePieceSaga = {
     'hody-jones': {
       relationships: fishManIslandRelationships['hody-jones'],
       chronicle: fishManIslandChronicles['hody-jones'],
-      role: {
-        it: 'Capitano dei Nuovi Pirati Uomini-Pesce',
-        en: 'Captain of the New Fish-Man Pirates',
-      },
+      role: [
+        {
+          episode: 530,
+          chapter: 611,
+          value: {
+            it: 'Capitano della Nuova Banda degli Uomini-Pesce',
+            en: 'Captain of the New Fish-Man Pirates',
+          },
+        },
+        // In a cell of the palace, as his status.
+        {
+          episode: 569,
+          chapter: 649,
+          value: {
+            it: 'Capitano della Nuova Banda degli Uomini-Pesce, in prigione',
+            en: 'Captain of the New Fish-Man Pirates, imprisoned',
+          },
+        },
+      ],
       log: {
         it: 'Dà ordini dalla Noah, l’enorme nave nel Quartiere degli Uomini-Pesce. Quando una ciurma di pirati umani costretta ad arruolarsi con lui scappa, la insegue di persona. Manda giù diverse pastiglie di steroidi energetici in un colpo, si presenta con le manette ai polsi e distrugge la loro nave senza usare le mani. Li lascia vivi apposta, perché raccontino in superficie che cosa è successo e chi è stato. Poi annuncia che la ciurma strapperà l’Isola degli Uomini-Pesce a Nettuno e trascinerà gli umani in fondo al mare.',
         en: 'He gives his orders from Noah, the enormous ship in the Fish-Man District. When a crew of human pirates forced to join his crew slips away, he goes after them himself. He swallows several energy steroids at once, comes at them with handcuffs on his wrists, and wrecks their ship without using his hands. He leaves them alive on purpose, so they can tell the people on the surface what happened to them and who did it. Then he says the crew will take Fish-Man Island from Neptune and drag the humans down to the bottom of the sea.',
@@ -869,15 +942,22 @@ export const fishManIsland: OnePieceSaga = {
         {
           episode: 530,
           chapter: 611,
+          factions: ['new-fish-man-pirates'],
           value: {
-            it: 'Nuovi Pirati Uomini-Pesce, capitano',
+            it: 'Nuova Banda degli Uomini-Pesce, capitano',
             en: 'New Fish-Man Pirates, captain',
           },
         },
+        // No page tells a scene where the crew breaks up: in chapter 650 its
+        // jailed leaders still talk of their revenge.
         {
           episode: 569,
           chapter: 649,
-          value: { it: 'Imprigionato', en: 'Imprisoned' },
+          factions: ['new-fish-man-pirates'],
+          value: {
+            it: 'Nuova Banda degli Uomini-Pesce, capitano; in prigione nel Palazzo di Ryugu',
+            en: 'New Fish-Man Pirates, captain; imprisoned in the Ryugu Palace',
+          },
         },
       ],
       origin: [
@@ -913,6 +993,7 @@ export const fishManIsland: OnePieceSaga = {
         {
           episode: 530,
           chapter: 611,
+          factions: ['ryugu-kingdom'],
           value: { it: 'Regno di Ryugu, re', en: 'Ryugu Kingdom, king' },
         },
       ],
@@ -945,6 +1026,8 @@ export const fishManIsland: OnePieceSaga = {
       affiliation: [
         {
           episode: 529,
+          chapter: 616,
+          factions: ['ryugu-kingdom'],
           value: {
             it: 'Regno di Ryugu, principe ereditario',
             en: 'Ryugu Kingdom, crown prince',
@@ -952,6 +1035,8 @@ export const fishManIsland: OnePieceSaga = {
         },
         {
           episode: 530,
+          chapter: 620,
+          factions: ['ryugu-kingdom'],
           value: {
             it: 'Regno di Ryugu, principe ereditario; Armata di Nettuno',
             en: 'Ryugu Kingdom, crown prince; Neptune Army',
@@ -978,6 +1063,8 @@ export const fishManIsland: OnePieceSaga = {
       affiliation: [
         {
           episode: 529,
+          chapter: 616,
+          factions: ['ryugu-kingdom'],
           value: {
             it: 'Regno di Ryugu, principe',
             en: 'Ryugu Kingdom, prince',
@@ -1004,6 +1091,8 @@ export const fishManIsland: OnePieceSaga = {
       affiliation: [
         {
           episode: 529,
+          chapter: 616,
+          factions: ['ryugu-kingdom'],
           value: {
             it: 'Regno di Ryugu, principe',
             en: 'Ryugu Kingdom, prince',
@@ -1040,9 +1129,16 @@ export const fishManIsland: OnePieceSaga = {
         { episode: 553, chapter: 633, value: 'alive' },
       ],
       affiliation: [
-        { episode: 531, chapter: 618, value: RYUGU_PRINCESS },
+        {
+          episode: 531,
+          chapter: 618,
+          factions: ['ryugu-kingdom'],
+          value: RYUGU_PRINCESS,
+        },
         {
           episode: 878,
+          chapter: 903,
+          factions: ['ryugu-kingdom'],
           value: {
             it: 'Regno di Ryugu, principessa, al Consiglio dei Re',
             en: 'Ryugu Kingdom, princess, at the Reverie',
@@ -1050,7 +1146,12 @@ export const fishManIsland: OnePieceSaga = {
         },
         // Chapter 956 (pages 2-4), which episode 957 adapts: home at Ryugu
         // Palace, escorted by Garp.
-        { episode: 957, chapter: 956, value: RYUGU_PRINCESS },
+        {
+          episode: 957,
+          chapter: 956,
+          factions: ['ryugu-kingdom'],
+          value: RYUGU_PRINCESS,
+        },
       ],
       origin: [
         {
@@ -1069,12 +1170,26 @@ export const fishManIsland: OnePieceSaga = {
     },
     'hyouzou': {
       relationships: fishManIslandRelationships.hyouzou,
-      role: {
-        it: 'Assassino dei Nuovi Pirati Uomini-Pesce',
-        en: 'Assassin of the New Fish-Man Pirates',
-      },
+      role: [
+        {
+          episode: 529,
+          chapter: 610,
+          value: {
+            it: 'Assassino della Nuova Banda degli Uomini-Pesce',
+            en: 'Assassin of the New Fish-Man Pirates',
+          },
+        },
+        {
+          episode: 569,
+          chapter: 649,
+          value: {
+            it: 'Assassino della Nuova Banda degli Uomini-Pesce, in prigione',
+            en: 'Assassin of the New Fish-Man Pirates, imprisoned',
+          },
+        },
+      ],
       log: {
-        it: 'È l’assassino dei Nuovi Pirati Uomini-Pesce. Al posto delle gambe ha tentacoli di polpo, e porta una katana senza guardia in un fodero a macchie lunghe e una zucca. È con Hammond tra i mostri marini che sbarrano l’ingresso dell’Isola degli Uomini-Pesce mentre ai Cappello di Paglia viene detto di unirsi alla ciurma o di colare a picco. I Cappello di Paglia sfuggono lanciando la nave dentro l’isola.',
+        it: 'È l’assassino della Nuova Banda degli Uomini-Pesce. Al posto delle gambe ha tentacoli di polpo, e porta una katana senza guardia in un fodero a macchie lunghe e una zucca. È con Hammond tra i mostri marini che sbarrano l’ingresso dell’Isola degli Uomini-Pesce mentre ai Cappello di Paglia viene detto di unirsi alla ciurma o di colare a picco. I Cappello di Paglia sfuggono lanciando la nave dentro l’isola.',
         en: 'He is the New Fish-Man Pirates’ assassin. He has octopus tentacles in place of legs, and carries a guardless katana in a sheath with long spots and a gourd. He is with Hammond among the sea monsters that block the entrance to Fish-Man Island while the Straw Hats are told to join the crew or be sunk. The Straw Hats get away by charging their ship into the island.',
       },
       status: [
@@ -1084,13 +1199,23 @@ export const fishManIsland: OnePieceSaga = {
         { episode: 569, chapter: 649, value: 'imprisoned' },
       ],
       affiliation: [
+        // The crew's assassin: chapter 610, page 5, and episode 529.
         {
-          // The crew's assassin: chapter 610, page 5, and episode 529.
           episode: 529,
           chapter: 610,
+          factions: ['new-fish-man-pirates'],
           value: {
-            it: 'Nuovi Pirati Uomini-Pesce, assassino',
+            it: 'Nuova Banda degli Uomini-Pesce, assassino',
             en: 'New Fish-Man Pirates, assassin',
+          },
+        },
+        {
+          episode: 569,
+          chapter: 649,
+          factions: ['new-fish-man-pirates'],
+          value: {
+            it: 'Nuova Banda degli Uomini-Pesce, assassino; in prigione nel Palazzo di Ryugu',
+            en: 'New Fish-Man Pirates, assassin; imprisoned in the Ryugu Palace',
           },
         },
       ],
@@ -1098,10 +1223,10 @@ export const fishManIsland: OnePieceSaga = {
     },
     'zeo': {
       relationships: fishManIslandRelationships.zeo,
-      role: {
-        it: 'Ufficiale dei Nuovi Pirati Uomini-Pesce',
-        en: 'Officer of the New Fish-Man Pirates',
-      },
+      role: [
+        { episode: 539, chapter: 620, value: OFFICER_ROLE },
+        { episode: 569, chapter: 649, value: JAILED_OFFICER_ROLE },
+      ],
       log: {
         it: 'È uno degli ufficiali intorno al capitano, un uomo-pesce alto coperto di strisce ondulate. Quando una ciurma umana è in fuga, commenta che gli umani scappano sempre. Quando la ciurma prende l’isola, occupa un centro commerciale e ordina alla gente di calpestare il ritratto della regina o di andarsene. Gli rispondono che in nessun altro punto del fondale arriva la luce e che non potrebbero vivere tra gli umani. Lui ribatte che umani e uomini-pesce non andranno mai d’accordo e che devono sottomettersi a re Hody.',
         en: 'He is one of the officers around the captain, a tall fish-man covered in wavy stripes. When a crew of humans flees, he remarks that humans always escape. When the crew takes the island, he holds a shopping mall and tells the people there to tread on the queen’s portrait or leave. They answer that nowhere else on the seafloor has light, and that they cannot live among humans. He replies that humans and fish-men can never get along, and that they must submit to King Hody.',
@@ -1112,7 +1237,20 @@ export const fishManIsland: OnePieceSaga = {
         // with Hody and the other leaders after the battle.
         { episode: 569, chapter: 649, value: 'imprisoned' },
       ],
-      affiliation: [{ episode: 539, value: NEW_FISH_MAN_OFFICER }],
+      affiliation: [
+        {
+          episode: 539,
+          chapter: 620,
+          factions: ['new-fish-man-pirates'],
+          value: NEW_FISH_MAN_OFFICER,
+        },
+        {
+          episode: 569,
+          chapter: 649,
+          factions: ['new-fish-man-pirates'],
+          value: JAILED_OFFICER,
+        },
+      ],
       // Jinbe's flashback shows the officers growing up in the Fish-Man
       // District in ch 622, ep 541.
       origin: [
@@ -1126,10 +1264,10 @@ export const fishManIsland: OnePieceSaga = {
     },
     'daruma': {
       relationships: fishManIslandRelationships.daruma,
-      role: {
-        it: 'Ufficiale dei Nuovi Pirati Uomini-Pesce',
-        en: 'Officer of the New Fish-Man Pirates',
-      },
+      role: [
+        { episode: 539, chapter: 620, value: OFFICER_ROLE },
+        { episode: 569, chapter: 649, value: JAILED_OFFICER_ROLE },
+      ],
       log: {
         it: 'Porta un elmo con due grandi falde e una cresta, ed è molto più piccolo degli altri ufficiali. Quando una ciurma umana è in fuga, chiede se deve strappare loro la carne a morsi. Quando la ciurma prende l’isola, occupa la città intorno alla fabbrica di dolci e avverte la gente che chi non calpesta il ritratto della regina è un nemico della ciurma.',
         en: 'He wears a helmet with two great flaps and a crest, and is far smaller than the other officers. When a crew of humans flees, he asks whether he should bite the flesh off them. When the crew takes the island, he holds the town around the candy factory and tells the people there that whoever will not tread on the queen’s portrait is the crew’s enemy.',
@@ -1140,7 +1278,20 @@ export const fishManIsland: OnePieceSaga = {
         // with Hody and the other leaders after the battle.
         { episode: 569, chapter: 649, value: 'imprisoned' },
       ],
-      affiliation: [{ episode: 539, value: NEW_FISH_MAN_OFFICER }],
+      affiliation: [
+        {
+          episode: 539,
+          chapter: 620,
+          factions: ['new-fish-man-pirates'],
+          value: NEW_FISH_MAN_OFFICER,
+        },
+        {
+          episode: 569,
+          chapter: 649,
+          factions: ['new-fish-man-pirates'],
+          value: JAILED_OFFICER,
+        },
+      ],
       // Jinbe's flashback shows the officers growing up in the Fish-Man
       // District in ch 622, ep 541.
       origin: [
@@ -1154,12 +1305,20 @@ export const fishManIsland: OnePieceSaga = {
     },
     'ikaros-much': {
       relationships: fishManIslandRelationships['ikaros-much'],
-      role: {
-        it: 'Membro dei Nuovi Pirati Uomini-Pesce',
-        en: 'Member of the New Fish-Man Pirates',
-      },
+      role: [
+        {
+          episode: 530,
+          chapter: 620,
+          value: {
+            it: 'Membro della Nuova Banda degli Uomini-Pesce',
+            en: 'Member of the New Fish-Man Pirates',
+          },
+        },
+        { episode: 539, chapter: 620, value: OFFICER_ROLE },
+        { episode: 569, chapter: 649, value: JAILED_OFFICER_ROLE },
+      ],
       log: {
-        it: 'È il più alto dei pirati intorno a Hody Jones, con un elmo rotondo e gli occhialoni, una lunga barba e una lancia in ognuna delle otto mani. Quando una ciurma di pirati umani che aveva giurato fedeltà ai Nuovi Pirati Uomini-Pesce scappa, si offre di inseguirla lui. Hody gli dice di no e ci va da solo. Ikaros chiama gli steroidi energetici, le pillole che raddoppiano la forza di un uomo-pesce, un vero tesoro.',
+        it: 'È il più alto dei pirati intorno a Hody Jones, con un elmo rotondo e gli occhialoni, una lunga barba e una lancia in ognuna delle otto mani. Quando una ciurma di pirati umani che aveva giurato fedeltà alla Nuova Banda degli Uomini-Pesce scappa, si offre di inseguirla lui. Hody gli dice di no e ci va da solo. Ikaros chiama gli steroidi energetici, le pillole che raddoppiano la forza di un uomo-pesce, un vero tesoro.',
         en: 'He is the tallest of the pirates around Hody Jones, with a round helmet and goggles, a long beard and a spear in each of his eight hands. When a crew of human pirates who had sworn loyalty to the New Fish-Man Pirates slips away, he offers to go after them himself. Hody tells him no and goes alone. Ikaros calls the Energy Steroids, the pills that double a fish-man’s strength, a real treasure.',
       },
       status: [
@@ -1169,8 +1328,24 @@ export const fishManIsland: OnePieceSaga = {
         { episode: 569, chapter: 649, value: 'imprisoned' },
       ],
       affiliation: [
-        { episode: 530, value: NEW_FISH_MAN_PIRATES },
-        { episode: 539, value: NEW_FISH_MAN_OFFICER },
+        {
+          episode: 530,
+          chapter: 620,
+          factions: ['new-fish-man-pirates'],
+          value: NEW_FISH_MAN_PIRATES,
+        },
+        {
+          episode: 539,
+          chapter: 620,
+          factions: ['new-fish-man-pirates'],
+          value: NEW_FISH_MAN_OFFICER,
+        },
+        {
+          episode: 569,
+          chapter: 649,
+          factions: ['new-fish-man-pirates'],
+          value: JAILED_OFFICER,
+        },
       ],
       // Jinbe's flashback shows the officers growing up in the Fish-Man
       // District in ch 622, ep 541.
@@ -1185,10 +1360,18 @@ export const fishManIsland: OnePieceSaga = {
     },
     'dosun': {
       relationships: fishManIslandRelationships.dosun,
-      role: {
-        it: 'Membro dei Nuovi Pirati Uomini-Pesce',
-        en: 'Member of the New Fish-Man Pirates',
-      },
+      role: [
+        {
+          episode: 538,
+          chapter: 620,
+          value: {
+            it: 'Membro della Nuova Banda degli Uomini-Pesce',
+            en: 'Member of the New Fish-Man Pirates',
+          },
+        },
+        { episode: 539, chapter: 620, value: OFFICER_ROLE },
+        { episode: 569, chapter: 649, value: JAILED_OFFICER_ROLE },
+      ],
       log: {
         it: 'Ha la testa a martello e un martello che tiene appoggiato sulla spalla: una testa enorme e scura con le estremità piegate verso il basso, su un manico lungo e nodoso. È uno dei pirati intorno a Hody Jones. Quando i pirati umani che hanno giurato fedeltà alla ciurma scappano di nuovo, dice che non imparano mai, e chiude spesso le frasi con “dosun”.',
         en: 'He has a hammerhead and a hammer he rests on his shoulder: a massive dark head with the ends curving down, on a long, gnarled handle. He is one of the pirates around Hody Jones. When the human pirates who swore loyalty to the crew run off again, he says they never learn, and he often ends his sentences with “dosun”.',
@@ -1200,8 +1383,24 @@ export const fishManIsland: OnePieceSaga = {
         { episode: 569, chapter: 649, value: 'imprisoned' },
       ],
       affiliation: [
-        { episode: 538, value: NEW_FISH_MAN_PIRATES },
-        { episode: 539, value: NEW_FISH_MAN_OFFICER },
+        {
+          episode: 538,
+          chapter: 620,
+          factions: ['new-fish-man-pirates'],
+          value: NEW_FISH_MAN_PIRATES,
+        },
+        {
+          episode: 539,
+          chapter: 620,
+          factions: ['new-fish-man-pirates'],
+          value: NEW_FISH_MAN_OFFICER,
+        },
+        {
+          episode: 569,
+          chapter: 649,
+          factions: ['new-fish-man-pirates'],
+          value: JAILED_OFFICER,
+        },
       ],
       // Jinbe's flashback shows the officers growing up in the Fish-Man
       // District in ch 622, ep 541.
@@ -1230,10 +1429,13 @@ export const fishManIsland: OnePieceSaga = {
         {
           episode: 530,
           chapter: 611,
+          factions: ['ryugu-kingdom'],
           value: { it: 'Regno di Ryugu', en: 'Ryugu Kingdom' },
         },
         {
           episode: 531,
+          chapter: 620,
+          factions: ['ryugu-kingdom'],
           value: {
             it: 'Regno di Ryugu, animale della principessa',
             en: 'Ryugu Kingdom, the princess’s pet',
@@ -1242,6 +1444,7 @@ export const fishManIsland: OnePieceSaga = {
         {
           episode: 553,
           chapter: 633,
+          factions: ['ryugu-kingdom'],
           value: {
             it: 'Regno di Ryugu, animale della principessa; un tempo dell’Armata di Nettuno',
             en: 'Ryugu Kingdom, the princess’s pet; formerly the Neptune Army’s',
@@ -1296,6 +1499,7 @@ export const fishManIsland: OnePieceSaga = {
         {
           episode: 532,
           chapter: 613,
+          factions: ['ryugu-kingdom'],
           value: {
             it: 'Regno di Ryugu, ministro',
             en: 'Ryugu Kingdom, minister',
@@ -1303,6 +1507,8 @@ export const fishManIsland: OnePieceSaga = {
         },
         {
           episode: 539,
+          chapter: 620,
+          factions: ['ryugu-kingdom'],
           value: {
             it: 'Regno di Ryugu, ministro; Armata di Nettuno',
             en: 'Ryugu Kingdom, minister; Neptune Army',
@@ -1325,6 +1531,8 @@ export const fishManIsland: OnePieceSaga = {
       affiliation: [
         {
           episode: 540,
+          chapter: 626,
+          factions: ['ryugu-kingdom'],
           value: { it: 'Regno di Ryugu, regina', en: 'Ryugu Kingdom, queen' },
         },
       ],
@@ -1357,6 +1565,7 @@ export const fishManIsland: OnePieceSaga = {
         {
           episode: 540,
           chapter: 620,
+          factions: ['sun-pirates'],
           value: {
             it: 'Pirati del Sole, capitano',
             en: 'Sun Pirates, captain',
@@ -1402,15 +1611,28 @@ export const fishManIsland: OnePieceSaga = {
       affiliation: [
         {
           episode: 543,
+          chapter: 628,
+          factions: ['sun-pirates'],
           value: { it: 'Pirati del Sole, medico', en: 'Sun Pirates, doctor' },
         },
         // Vice captain in ch 830 p. 4 / ep 790, as his role.
         {
           episode: 790,
           chapter: 830,
+          factions: ['sun-pirates'],
           value: {
             it: 'Pirati del Sole, vicecapitano, sotto Big Mom',
             en: 'Sun Pirates, vice captain, under Big Mom',
+          },
+        },
+        // The crew deserts Big Mom in chapter 860, which episode 829 adapts.
+        {
+          episode: 829,
+          chapter: 860,
+          factions: ['sun-pirates'],
+          value: {
+            it: 'Pirati del Sole, vicecapitano',
+            en: 'Sun Pirates, vice captain',
           },
         },
       ],
@@ -1438,6 +1660,7 @@ export const fishManIsland: OnePieceSaga = {
         {
           episode: 544,
           chapter: 626,
+          factions: ['ryugu-kingdom'],
           value: {
             it: 'Regno di Ryugu, ministro',
             en: 'Ryugu Kingdom, minister',
@@ -1544,6 +1767,8 @@ export const fishManIsland: OnePieceSaga = {
       affiliation: [
         {
           episode: 571,
+          chapter: 653,
+          factions: ['big-mom-pirates'],
           value: {
             it: 'Pirati di Big Mom, combattente',
             en: 'Big Mom Pirates, combatant',

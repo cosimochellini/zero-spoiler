@@ -6,6 +6,7 @@ import {
   eastBlueFactionArt,
   eastBlueFactionRedrawn,
 } from './east-blue.factions'
+import { fishManIslandFactionArt } from './fish-man-island.factions'
 import { skypieaFactionArt } from './skypiea.factions'
 import { thrillerBarkFactionArt } from './thriller-bark.factions'
 import {
@@ -1008,6 +1009,7 @@ export const factionArt = {
   ...skypieaFactionArt,
   ...waterSevenFactionArt,
   ...thrillerBarkFactionArt,
+  ...fishManIslandFactionArt,
 } satisfies Drawings
 
 /** The back of a uniform shirt with the gull, the word on it left out. */

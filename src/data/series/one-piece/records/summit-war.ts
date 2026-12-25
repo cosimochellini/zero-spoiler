@@ -1298,6 +1298,25 @@ export const summitWar: OnePieceSaga = {
             en: 'Fish-man, former Warlord',
           },
         },
+        // He leads the crew after Fisher Tiger: chapter 624, episode 544.
+        {
+          episode: 544,
+          chapter: 624,
+          value: {
+            it: 'Capitano dei Pirati del Sole',
+            en: 'Captain of the Sun Pirates',
+          },
+        },
+        // The pages first call him their former captain in chapter 899, which
+        // episode 874 adapts. Nothing here may say where he goes.
+        {
+          episode: 874,
+          chapter: 899,
+          value: {
+            it: 'Ex capitano dei Pirati del Sole',
+            en: 'Former captain of the Sun Pirates',
+          },
+        },
         // He joins the crew as its helmsman in chapter 976, episode 980.
         {
           episode: 980,
@@ -1328,6 +1347,34 @@ export const summitWar: OnePieceSaga = {
           value: {
             it: 'Ex membro della Flotta dei Sette',
             en: 'Former Warlord',
+          },
+        },
+        // He tells that he was one of Fisher Tiger's crew.
+        {
+          episode: 540,
+          chapter: 620,
+          factions: ['sun-pirates'],
+          value: {
+            it: 'Pirati del Sole; ex membro della Flotta dei Sette',
+            en: 'Sun Pirates; former Warlord',
+          },
+        },
+        // The next two as his role.
+        {
+          episode: 544,
+          chapter: 624,
+          factions: ['sun-pirates'],
+          value: {
+            it: 'Pirati del Sole, capitano; ex membro della Flotta dei Sette',
+            en: 'Sun Pirates, captain; former Warlord',
+          },
+        },
+        {
+          episode: 874,
+          chapter: 899,
+          value: {
+            it: 'Ex capitano dei Pirati del Sole; ex membro della Flotta dei Sette',
+            en: 'Former captain of the Sun Pirates; former Warlord',
           },
         },
         { episode: 980, chapter: 976, value: STRAW_HATS },

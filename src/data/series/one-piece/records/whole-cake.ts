@@ -192,8 +192,8 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 830,
       name: { it: 'Praline', en: 'Praline' },
       summary: {
-        it: 'Una sirena squalo martello, ventinovesima figlia di Big Mom e moglie di Aladin, che tra lui e la madre sceglierebbe lui.',
-        en: 'A hammerhead shark mermaid, Big Mom’s 29th daughter and Aladine’s wife, who would choose him over her mother.',
+        it: 'Una sirena squalo martello, ventunesima figlia di Big Mom e moglie di Aladin, che tra lui e la madre sceglierebbe lui.',
+        en: 'A hammerhead shark mermaid, Big Mom’s 21st daughter and Aladine’s wife, who would choose him over her mother.',
       },
       visual: { art: 'praline', tint: 'cyan' },
     },
@@ -1264,14 +1264,15 @@ export const wholeCake: OnePieceSaga = {
       relationships: wholeCakeRelationships.praline,
       role: BIG_MOM_DAUGHTER,
       log: {
-        it: 'È la ventinovesima figlia di Big Mom, una sirena squalo martello sposata con Aladin dei Pirati del Sole. Sorprende i pirati a parlare di lei e chiede se lo stanno facendo alle sue spalle. Se la madre si arrabbia, dice ad Aladin, lei sceglierà lui e partirà con lui. Ma avverte che chi ha voluto lasciare la ciurma della madre è morto, tutti quanti.',
-        en: 'She is Big Mom’s 29th daughter, a hammerhead shark mermaid married to Aladine of the Sun Pirates. She catches the pirates talking about her and asks whether they are doing it behind her back. If her mother gets angry, she tells Aladine, she will choose him and leave with him. But she warns that everyone who wished to leave her mother’s crew is dead.',
+        it: 'È la ventunesima figlia di Big Mom, una sirena squalo martello sposata con Aladin dei Pirati del Sole. Sorprende i pirati a parlare di lei e chiede se lo stanno facendo alle sue spalle. Se la madre si arrabbia, dice ad Aladin, lei sceglierà lui e partirà con lui. Ma avverte che chi ha voluto lasciare la ciurma della madre è morto, tutti quanti.',
+        en: 'She is Big Mom’s 21st daughter, a hammerhead shark mermaid married to Aladine of the Sun Pirates. She catches the pirates talking about her and asks whether they are doing it behind her back. If her mother gets angry, she tells Aladine, she will choose him and leave with him. But she warns that everyone who wished to leave her mother’s crew is dead.',
       },
       status: [{ episode: 790, chapter: 830, value: 'alive' }],
       affiliation: [
         {
           episode: 790,
           chapter: 830,
+          factions: ['sun-pirates'],
           value: {
             it: 'Pirati del Sole, moglie di Aladin; figlia di Big Mom',
             en: 'Sun Pirates, Aladine’s wife; Big Mom’s daughter',

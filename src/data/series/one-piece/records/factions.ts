@@ -1,5 +1,6 @@
 import { ALABASTA_CREWS } from './alabasta.factions'
 import { EAST_BLUE_GROUPS } from './east-blue.factions'
+import { FISH_MAN_ISLAND_GROUPS } from './fish-man-island.factions'
 import type { OnePieceEntity } from './saga'
 import { SKYPIEA_GROUPS } from './skypiea.factions'
 import { THRILLER_BARK_GROUPS } from './thriller-bark.factions'
@@ -295,6 +296,7 @@ export const FISH_MAN_ISLAND_FACTIONS: OnePieceEntity[] = [
     },
     visual: { art: 'big-mom-pirates', tint: 'flamingo' },
   },
+  ...FISH_MAN_ISLAND_GROUPS,
 ]
 
 /** Named from Punk Hazard to Dressrosa. */
