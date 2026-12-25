@@ -1,4 +1,4 @@
-import type { CharacterDossier } from '~/data/types'
+import type { CharacterDossier, LocalizedText } from '~/data/types'
 
 import { dressrosaChronicles } from './dressrosa.chronicle'
 import { dressrosaRelationships } from './dressrosa.relationships'
@@ -10,9 +10,15 @@ import type { OnePieceSaga } from './saga'
  */
 
 const GRAND_FLEET = {
-  it: 'Grande Flotta di Cappello di Paglia',
+  it: 'Megaflotta di Cappello di Paglia',
   en: 'Straw Hat Grand Fleet',
 }
+
+/** A crew that swears loyalty to Luffy keeps its own name beside the fleet's. */
+const inFleet = (crew: LocalizedText): LocalizedText => ({
+  it: `${crew.it}; ${GRAND_FLEET.it}`,
+  en: `${crew.en}; ${GRAND_FLEET.en}`,
+})
 
 const DIAMANTE_ARMY = {
   it: 'Pirati di Donquijote, ufficiale dell’Armata Diamante',
@@ -309,8 +315,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtChapter: 708,
       name: { it: 'Sai', en: 'Sai' },
       summary: {
-        it: 'Un giovane della famiglia Chinjao, una banda del Regno di Kano, che al colosseo prende le difese di Lucy davanti allo staff e poi si infuria quando Lucy lo ringrazia.',
-        en: 'A young man of the Chinjao family, a gang from the Kano Kingdom, who stands up for Lucy against the colosseum staff, then flies into a rage when Lucy thanks him.',
+        it: 'Un giovane della famiglia Chinjao, una banda del Paese dei Fiori, che al colosseo prende le difese di Lucy davanti allo staff e poi si infuria quando Lucy lo ringrazia.',
+        en: 'A young man of the Chinjao family, a gang from Kano Country, who stands up for Lucy against the colosseum staff, then flies into a rage when Lucy thanks him.',
       },
       visual: { art: 'sai', tint: 'blue' },
     },
@@ -321,8 +327,8 @@ export const dressrosa: OnePieceSaga = {
       revealedAtChapter: 708,
       name: { it: 'Don Chinjao', en: 'Don Chinjao' },
       summary: {
-        it: 'Un vecchio calvo con la testa ammaccata, a capo della famiglia Chinjao, una banda del Regno di Kano, che si iscrive al torneo del colosseo.',
-        en: 'An old man with a dented bald head who leads the Chinjao family, a gang from the Kano Kingdom, and enters the colosseum tournament.',
+        it: 'Un vecchio calvo con la testa ammaccata, a capo della famiglia Chinjao, una banda del Paese dei Fiori, che si iscrive al torneo del colosseo.',
+        en: 'An old man with a dented bald head who leads the Chinjao family, a gang from Kano Country, and enters the colosseum tournament.',
       },
       visual: { art: 'don-chinjao', tint: 'teal' },
     },
@@ -799,7 +805,7 @@ export const dressrosa: OnePieceSaga = {
       revealedAtChapter: 708,
       name: { it: 'Boo', en: 'Boo' },
       summary: {
-        it: 'Un gladiatore con i capelli arancioni legati in due code, arrivato al colosseo con la sua famiglia dal Paese di Kano, che trattiene il fratello irascibile quando uno sconosciuto li ringrazia per l’aiuto.',
+        it: 'Un gladiatore con i capelli arancioni legati in due code, arrivato al colosseo con la sua famiglia dal Paese dei Fiori, che trattiene il fratello irascibile quando uno sconosciuto li ringrazia per l’aiuto.',
         en: 'A gladiator with his orange hair tied in two ponytails, who comes to the colosseum with his family from Kano Country and holds his hot-headed brother back when a stranger thanks them for their help.',
       },
       visual: { art: 'boo', tint: 'orange' },
@@ -1035,12 +1041,35 @@ export const dressrosa: OnePieceSaga = {
             en: 'Samurai of Wano, in search of his son',
           },
         },
+        // He and the boy are reunited.
+        {
+          episode: 622,
+          chapter: 696,
+          value: {
+            it: 'Samurai di Wano, con suo figlio',
+            en: 'Samurai of Wano, with his son',
+          },
+        },
+        // He says so himself, on Zou.
+        {
+          episode: 767,
+          chapter: 816,
+          factions: ['kozuki-family'],
+          value: {
+            it: 'Samurai di Wano al servizio della famiglia Kozuki',
+            en: 'Samurai of Wano, retainer of the Kozuki family',
+          },
+        },
         // Orochi's ghost story names the Nine Red Scabbards in chapter 932,
         // episode 927.
         {
           episode: 927,
           chapter: 932,
-          value: { it: 'Nove Foderi Rossi', en: 'Nine Red Scabbards' },
+          factions: ['nine-red-scabbards', 'kozuki-family'],
+          value: {
+            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki',
+            en: 'Nine Red Scabbards, retainer of the Kozuki family',
+          },
         },
       ],
       origin: [{ episode: 598, value: WANO }],
@@ -1050,10 +1079,25 @@ export const dressrosa: OnePieceSaga = {
     },
     'brownbeard': {
       relationships: dressrosaRelationships.brownbeard,
-      role: {
-        it: 'Capo dei centauri di Punk Hazard',
-        en: 'Boss of the Punk Hazard centaurs',
-      },
+      role: [
+        {
+          episode: 584,
+          chapter: 661,
+          value: {
+            it: 'Capo dei centauri di Punk Hazard',
+            en: 'Boss of the Punk Hazard centaurs',
+          },
+        },
+        // He turns on Caesar, as his affiliation says.
+        {
+          episode: 600,
+          chapter: 674,
+          value: {
+            it: 'Ex capo dei centauri di Punk Hazard',
+            en: 'Former boss of the Punk Hazard centaurs',
+          },
+        },
+      ],
       log: {
         it: 'Comanda i centauri che sorvegliano l’isola, e ha una taglia che risale ai suoi anni da pirata. Scambia ogni straniero per un complice del samurai che sta facendo a pezzi i suoi uomini, e ordina di sparare prima che qualcuno possa spiegarsi.',
         en: 'He commands the centaurs who guard the island, and he has a bounty from his years as a pirate. He takes every stranger for an accomplice of the samurai who has been cutting down his men, and gives the order to shoot before anyone can explain.',
@@ -1067,14 +1111,36 @@ export const dressrosa: OnePieceSaga = {
       affiliation: [
         {
           episode: 584,
+          chapter: 661,
           value: {
             it: 'Punk Hazard, capo dei centauri',
             en: 'Punk Hazard, boss of the centaurs',
           },
         },
+        // He tells the Straw Hats whom he serves.
+        {
+          episode: 589,
+          chapter: 664,
+          factions: ['punk-hazard-laboratory'],
+          value: {
+            it: 'Laboratorio di Punk Hazard, capo dei centauri',
+            en: 'Punk Hazard laboratory, boss of the centaurs',
+          },
+        },
+        // Caesar had him attacked, and he comes back to fight him.
+        {
+          episode: 600,
+          chapter: 674,
+          factions: ['independent'],
+          value: {
+            it: 'Ex capo dei centauri di Punk Hazard, in rivolta contro Caesar',
+            en: 'Former boss of the Punk Hazard centaurs, turned on Caesar',
+          },
+        },
         {
           episode: 622,
           chapter: 696,
+          factions: ['independent'],
           value: {
             it: 'In arresto per mano della Marina',
             en: 'Under Marine arrest',
@@ -1110,8 +1176,8 @@ export const dressrosa: OnePieceSaga = {
             en: 'Punk Hazard, master of the laboratory',
           },
         },
+        // Law names Joker, the man Caesar answers to, as Doflamingo.
         {
-          // Law names Joker, the man Caesar answers to, as Doflamingo.
           episode: 599,
           chapter: 673,
           factions: ['punk-hazard-laboratory'],
@@ -1126,8 +1192,8 @@ export const dressrosa: OnePieceSaga = {
           factions: ['independent'],
           value: { it: 'Ostaggio di Law', en: 'Law’s hostage' },
         },
-        // Chapter 813, episode 764: Sanji leaves him chained inside Bege's
-        // body, and Bege leaves Zou with them both.
+        // Chapter 813, episode 764: Sanji leaves him chained inside Bege's body,
+        // and Bege leaves Zou with them both.
         {
           episode: 764,
           chapter: 813,
@@ -1139,8 +1205,19 @@ export const dressrosa: OnePieceSaga = {
         },
         {
           episode: 795,
+          chapter: 837,
           factions: ['independent'],
           value: { it: 'Prigioniero di Big Mom', en: 'Big Mom’s prisoner' },
+        },
+        // Bege hands him back his heart and he flies off, as his status.
+        {
+          episode: 843,
+          chapter: 872,
+          factions: ['independent'],
+          value: {
+            it: 'Di nuovo libero, dopo la prigionia da Big Mom',
+            en: 'Free again, after his captivity under Big Mom',
+          },
         },
       ],
       epithet: [
@@ -1181,21 +1258,33 @@ export const dressrosa: OnePieceSaga = {
       affiliation: [
         {
           episode: 587,
+          chapter: 664,
           factions: ['punk-hazard-laboratory'],
           value: {
             it: 'Punk Hazard, assistente del laboratorio',
             en: 'Punk Hazard, laboratory assistant',
           },
         },
+        // Vergo says at 598 that Monet is the agent watching Caesar; at 599 Law
+        // names the man behind them as Doflamingo.
         {
-          // Vergo says at 598 that Monet is the agent watching Caesar; at 599
-          // Law names the man behind them as Doflamingo.
           episode: 599,
           chapter: 673,
           factions: ['independent'],
           value: {
             it: 'Agente di Do Flamingo al fianco di Caesar',
             en: 'Doflamingo’s agent at Caesar’s side',
+          },
+        },
+        // His crew is named here, and Baby 5 and Buffalo wait for her with
+        // Caesar and Vergo.
+        {
+          episode: 618,
+          chapter: 692,
+          factions: ['donquixote-pirates'],
+          value: {
+            it: 'Pirati di Donquijote, agente al fianco di Caesar',
+            en: 'Donquixote Pirates, agent at Caesar’s side',
           },
         },
       ],
@@ -1253,6 +1342,17 @@ export const dressrosa: OnePieceSaga = {
             en: 'Doflamingo’s man, turned on his own G-5 Marines',
           },
         },
+        // His crew is named here. His seat keeps him among the Marines until he
+        // dies.
+        {
+          episode: 618,
+          chapter: 692,
+          factions: ['donquixote-pirates'],
+          value: {
+            it: 'Pirati di Donquijote, infiltrato nella Marina come viceammiraglio della G-5',
+            en: 'Donquixote Pirates, planted in the Marines as vice admiral of G-5',
+          },
+        },
       ],
       epithet: [
         {
@@ -1306,19 +1406,17 @@ export const dressrosa: OnePieceSaga = {
       ],
       affiliation: [
         // Momonosuke grieves his petrified father on the cart in chapter 694,
-        // episode 620.
+        // episode 620. Everybody takes him for his son, so nothing here may hint
+        // at more.
         {
           episode: 620,
           chapter: 694,
           factions: ['independent'],
-          value: {
-            it: 'Figlio di Kin’emon, a sentir lui',
-            en: 'Kin’emon’s son, so he says',
-          },
+          value: { it: 'Figlio di Kin’emon', en: 'Kin’emon’s son' },
         },
         // Kin'emon tells whose son he is in chapter 817 (p. 4-7), adapted in
-        // episode 768. Episode 726 does not show him and chapter 816 names
-        // only the Kozuki family (#986).
+        // episode 768. Episode 726 does not show him and chapter 816 names only
+        // the Kozuki family (#986).
         {
           episode: 768,
           chapter: 817,
@@ -1366,14 +1464,34 @@ export const dressrosa: OnePieceSaga = {
             en: 'Donquixote Pirates, assassin and servant',
           },
         },
-        // Sai says he will marry her in ch 771 / ep 710, as her role.
+        // Sai says he will marry her in ch 771 / ep 710, as her role. She is not
+        // in his fleet yet.
         {
           episode: 710,
           chapter: 771,
           factions: ['independent'],
+          value: { it: 'Fidanzata di Sai', en: 'Sai’s fiancée' },
+        },
+        // Her page dates her in the Happo Navy from here.
+        {
+          episode: 745,
+          chapter: 800,
+          factions: ['happo-navy'],
           value: {
-            it: 'Flotta Happo, fidanzata di Sai',
+            it: 'Naviglio degli Otto Tesori, fidanzata di Sai',
             en: 'Happo Navy, Sai’s fiancée',
+          },
+        },
+        // The wedding is on the cover of chapter 881, which the anime does not
+        // adapt; its episode only orders the step.
+        {
+          episode: 836,
+          chapter: 881,
+          source: 'chapter',
+          factions: ['happo-navy', 'chinjao-family'],
+          value: {
+            it: 'Naviglio degli Otto Tesori; famiglia Chinjao, moglie di Sai',
+            en: 'Happo Navy; Chinjao family, Sai’s wife',
           },
         },
       ],
@@ -1410,7 +1528,27 @@ export const dressrosa: OnePieceSaga = {
     'rebecca': {
       relationships: dressrosaRelationships.rebecca,
       chronicle: dressrosaChronicles.rebecca,
-      role: { it: 'Gladiatrice del colosseo', en: 'Colosseum gladiator' },
+      role: [
+        {
+          episode: 634,
+          chapter: 706,
+          value: { it: 'Gladiatrice del colosseo', en: 'Colosseum gladiator' },
+        },
+        // As her affiliation.
+        {
+          episode: 740,
+          chapter: 796,
+          value: {
+            it: 'Principessa di Dressrosa',
+            en: 'Princess of Dressrosa',
+          },
+        },
+        {
+          episode: 742,
+          chapter: 797,
+          value: { it: 'Figlia di Kyros', en: 'Kyros’ daughter' },
+        },
+      ],
       log: {
         it: 'Nel colosseo non ha mai perso un incontro, e altri due combattenti la prendono in giro dicendo che tutti aspettano di vederla battuta. Ringrazia il nuovo arrivato che ha messo al tappeto Spartan, un gladiatore che l’ha tormentata per anni, e gli racconta della statua di un campione che nel paese nessuno ricorda. Questo torneo sarà il suo ultimo, dice: vuole vincere il Frutto Foco Foco e uccidere Do Flamingo.',
         en: 'She has never lost a match in the colosseum, and two other fighters tease her that everyone is waiting to see her beaten. She thanks the newcomer who knocked out Spartan, a gladiator who bullied her for years, and tells him about the statue of a champion nobody in the country remembers. This tournament will be her last, she says: she means to win the Flame-Flame Fruit and kill Doflamingo.',
@@ -1432,18 +1570,31 @@ export const dressrosa: OnePieceSaga = {
             en: 'Colosseum gladiator of Dressrosa',
           },
         },
+        // Her grandfather says who he is in the dungeon.
+        {
+          episode: 658,
+          chapter: 726,
+          factions: ['riku-family'],
+          value: {
+            it: 'Gladiatrice del colosseo; famiglia Riku, nipote del re deposto',
+            en: 'Colosseum gladiator; Riku family, granddaughter of the deposed king',
+          },
+        },
         // Ch 796 / ep 740, where the Riku family is restored.
         {
           episode: 740,
           chapter: 796,
+          factions: ['riku-family', 'dressrosa-kingdom'],
           value: {
             it: 'Famiglia reale Riku, principessa',
             en: 'Riku royal family, princess',
           },
         },
+        // She leaves the palace to live with Kyros.
         {
           episode: 742,
           chapter: 797,
+          factions: ['riku-family'],
           value: { it: 'Famiglia reale Riku', en: 'Riku royal family' },
         },
       ],
@@ -1507,17 +1658,20 @@ export const dressrosa: OnePieceSaga = {
         {
           episode: 636,
           chapter: 706,
-          factions: ['independent'],
-          value: { it: 'Barto Club, capitano', en: 'Barto Club, captain' },
+          factions: ['barto-club'],
+          value: {
+            it: 'Pirati Barto Club, capitano',
+            en: 'Barto Club, captain',
+          },
         },
         {
           episode: 745,
           chapter: 800,
-          factions: ['straw-hat-grand-fleet'],
-          value: {
-            it: 'Grande Flotta di Cappello di Paglia; Barto Club',
-            en: 'Straw Hat Grand Fleet; Barto Club',
-          },
+          factions: ['barto-club', 'straw-hat-grand-fleet'],
+          value: inFleet({
+            it: 'Pirati Barto Club, capitano',
+            en: 'Barto Club, captain',
+          }),
         },
       ],
       origin: [
@@ -1577,18 +1731,20 @@ export const dressrosa: OnePieceSaga = {
         {
           episode: 659,
           chapter: 727,
+          factions: ['riku-family'],
           value: {
-            it: 'Ex re di Dressrosa, deposto',
-            en: 'Former king of Dressrosa, deposed',
+            it: 'Famiglia reale Riku; ex re di Dressrosa, deposto',
+            en: 'Riku royal family; former king of Dressrosa, deposed',
           },
         },
         // Ch 796 / ep 740: Doldo's return to the throne.
         {
           episode: 740,
           chapter: 796,
+          factions: ['riku-family', 'dressrosa-kingdom'],
           value: {
-            it: 'Re di Dressrosa, restaurato',
-            en: 'King of Dressrosa, restored',
+            it: 'Famiglia reale Riku; re di Dressrosa, restaurato',
+            en: 'Riku royal family; king of Dressrosa, restored',
           },
         },
       ],
@@ -1659,12 +1815,21 @@ export const dressrosa: OnePieceSaga = {
         {
           episode: 634,
           chapter: 704,
+          factions: ['beautiful-pirates'],
           value: {
-            it: 'Pirati Beautiful, capitano',
+            it: 'Pirati Splendidi, capitano',
             en: 'Beautiful Pirates, captain',
           },
         },
-        { episode: 745, chapter: 800, value: GRAND_FLEET },
+        {
+          episode: 745,
+          chapter: 800,
+          factions: ['beautiful-pirates', 'straw-hat-grand-fleet'],
+          value: inFleet({
+            it: 'Pirati Splendidi, capitano',
+            en: 'Beautiful Pirates, captain',
+          }),
+        },
       ],
       epithet: [
         {
@@ -1695,7 +1860,7 @@ export const dressrosa: OnePieceSaga = {
           episode: 645,
           chapter: 715,
           value: {
-            it: 'Tredicesimo capo della Flotta Happo',
+            it: 'Tredicesimo capo del Naviglio degli Otto Tesori',
             en: 'Thirteenth leader of the Happo Navy',
           },
         },
@@ -1716,22 +1881,34 @@ export const dressrosa: OnePieceSaga = {
       affiliation: [
         {
           episode: 633,
+          chapter: 708,
+          factions: ['chinjao-family'],
           value: {
-            it: 'Famiglia Chinjao, Regno di Kano',
-            en: 'Chinjao family, Kano Kingdom',
+            it: 'Famiglia Chinjao, Paese dei Fiori',
+            en: 'Chinjao family, Kano Country',
           },
         },
         {
           episode: 645,
+          chapter: 715,
+          factions: ['happo-navy', 'chinjao-family'],
           value: {
-            it: 'Flotta Happo, tredicesimo capo',
-            en: 'Happo Navy, thirteenth leader',
+            it: 'Naviglio degli Otto Tesori, tredicesimo capo; famiglia Chinjao',
+            en: 'Happo Navy, thirteenth leader; Chinjao family',
           },
         },
-        { episode: 745, chapter: 800, value: GRAND_FLEET },
+        {
+          episode: 745,
+          chapter: 800,
+          factions: ['happo-navy', 'chinjao-family', 'straw-hat-grand-fleet'],
+          value: inFleet({
+            it: 'Naviglio degli Otto Tesori, tredicesimo capo; famiglia Chinjao',
+            en: 'Happo Navy, thirteenth leader; Chinjao family',
+          }),
+        },
       ],
       origin: [
-        { episode: 633, value: { it: 'Paese di Kano', en: 'Kano Country' } },
+        { episode: 633, value: { it: 'Paese dei Fiori', en: 'Kano Country' } },
       ],
     },
     'don-chinjao': {
@@ -1757,21 +1934,27 @@ export const dressrosa: OnePieceSaga = {
       affiliation: [
         {
           episode: 633,
+          chapter: 708,
+          factions: ['chinjao-family'],
           value: {
-            it: 'Famiglia Chinjao, Regno di Kano',
-            en: 'Chinjao family, Kano Kingdom',
+            it: 'Famiglia Chinjao, Paese dei Fiori',
+            en: 'Chinjao family, Kano Country',
           },
         },
+        // He led the Happo Navy before it is ever named, so he is in the family
+        // alone.
         {
           episode: 645,
+          chapter: 715,
+          factions: ['chinjao-family'],
           value: {
-            it: 'Flotta Happo, dodicesimo capo, in pensione',
-            en: 'Happo Navy, twelfth leader, retired',
+            it: 'Famiglia Chinjao, capo; dodicesimo capo del Naviglio degli Otto Tesori, in pensione',
+            en: 'Chinjao family, head; retired twelfth leader of the Happo Navy',
           },
         },
       ],
       origin: [
-        { episode: 633, value: { it: 'Paese di Kano', en: 'Kano Country' } },
+        { episode: 633, value: { it: 'Paese dei Fiori', en: 'Kano Country' } },
       ],
       // The epithet is told in chapter 717, which 647 adapts (#277).
       epithet: [
@@ -1800,16 +1983,37 @@ export const dressrosa: OnePieceSaga = {
         { episode: 677, chapter: 743, value: 'alive' },
       ],
       affiliation: [
+        // The alliance is formed on Orlumbus's ship.
         {
-          // The alliance is formed on Orlumbus's ship, chapter 799.
           episode: 744,
           chapter: 799,
+          factions: ['xxx-gym-alliance'],
           value: {
-            it: 'Alleanza di arti marziali della palestra XXX',
+            it: 'Alleanza della Palestra di Arti Marziali XXX',
             en: 'XXX Gym Martial Arts Alliance',
           },
         },
-        { episode: 745, chapter: 800, value: GRAND_FLEET },
+        {
+          episode: 745,
+          chapter: 800,
+          factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
+          value: inFleet({
+            it: 'Alleanza della Palestra di Arti Marziali XXX',
+            en: 'XXX Gym Martial Arts Alliance',
+          }),
+        },
+        // The cover of chapter 888 gives the four a new name. The anime does not
+        // adapt it; its episode only orders the step.
+        {
+          episode: 855,
+          chapter: 888,
+          source: 'chapter',
+          factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
+          value: inFleet({
+            it: 'Pirati di Ideo, capitano',
+            en: 'Ideo Pirates, captain',
+          }),
+        },
       ],
       epithet: [
         // The title of episode 645 says it, in the match of chapter 715.
@@ -1844,12 +2048,40 @@ export const dressrosa: OnePieceSaga = {
         },
         {
           episode: 690,
+          chapter: 755,
           value: {
             it: 'Combattente della Tribù dalle Gambe Lunghe',
             en: 'Longleg Tribe fighter',
           },
         },
-        { episode: 745, chapter: 800, value: GRAND_FLEET },
+        // The alliance is formed on Orlumbus's ship.
+        {
+          episode: 744,
+          chapter: 799,
+          factions: ['xxx-gym-alliance'],
+          value: {
+            it: 'Alleanza della Palestra di Arti Marziali XXX',
+            en: 'XXX Gym Martial Arts Alliance',
+          },
+        },
+        {
+          episode: 745,
+          chapter: 800,
+          factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
+          value: inFleet({
+            it: 'Alleanza della Palestra di Arti Marziali XXX',
+            en: 'XXX Gym Martial Arts Alliance',
+          }),
+        },
+        // The cover of chapter 888 gives the four a new name. The anime does not
+        // adapt it; its episode only orders the step.
+        {
+          episode: 855,
+          chapter: 888,
+          source: 'chapter',
+          factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
+          value: inFleet({ it: 'Pirati di Ideo', en: 'Ideo Pirates' }),
+        },
       ],
       origin: [
         {
@@ -1880,6 +2112,8 @@ export const dressrosa: OnePieceSaga = {
       affiliation: [
         {
           episode: 633,
+          chapter: 708,
+          factions: ['prodence-kingdom'],
           value: { it: 'Re di Prodence', en: 'King of Prodence' },
         },
       ],
@@ -1911,6 +2145,25 @@ export const dressrosa: OnePieceSaga = {
           episode: 745,
           chapter: 800,
           value: {
+            it: 'Capitano di una nave della Megaflotta di Cappello di Paglia',
+            en: 'Captain of a ship of the Straw Hat Grand Fleet',
+          },
+        },
+        // As his affiliation: the cover, then the anime.
+        {
+          episode: 867,
+          chapter: 896,
+          source: 'chapter',
+          value: {
+            it: 'Capitano dei Nuovi Pirati Giganti Guerrieri',
+            en: 'Captain of the New Giant Warrior Pirates',
+          },
+        },
+        {
+          episode: 1159,
+          chapter: 1129,
+          source: 'episode',
+          value: {
             it: 'Capitano dei Nuovi Pirati Giganti Guerrieri',
             en: 'Captain of the New Giant Warrior Pirates',
           },
@@ -1932,21 +2185,58 @@ export const dressrosa: OnePieceSaga = {
       affiliation: [
         {
           episode: 639,
+          chapter: 714,
           value: { it: 'Gladiatore del colosseo', en: 'Colosseum gladiator' },
+        },
+        // He tells Luffy so on the ship. Neither medium names his own crew yet.
+        {
+          episode: 744,
+          chapter: 799,
+          value: {
+            it: 'Vuole rifondare i Pirati Giganti Guerrieri con altri quattro giganti',
+            en: 'Means to re-form the Giant Warrior Pirates with four other giants',
+          },
         },
         {
           episode: 745,
           chapter: 800,
+          factions: ['straw-hat-grand-fleet'],
           value: {
-            it: 'Nuovi Pirati Giganti Guerrieri, capitano; Grande Flotta di Cappello di Paglia',
-            en: 'New Giant Warrior Pirates, captain; Straw Hat Grand Fleet',
+            it: 'Megaflotta di Cappello di Paglia, con altri quattro giganti',
+            en: 'Straw Hat Grand Fleet, with four other giants',
           },
+        },
+        // The cover of chapter 896 prints the name. The anime does not adapt it;
+        // its episode only orders the step.
+        {
+          episode: 867,
+          chapter: 896,
+          source: 'chapter',
+          factions: ['new-giant-warrior-pirates', 'straw-hat-grand-fleet'],
+          value: inFleet({
+            it: 'Nuovi Pirati Giganti Guerrieri, capitano',
+            en: 'New Giant Warrior Pirates, captain',
+          }),
+        },
+        // The anime names the crew, and him as its captain, when Road is
+        // unmasked.
+        {
+          episode: 1159,
+          chapter: 1129,
+          source: 'episode',
+          factions: ['new-giant-warrior-pirates', 'straw-hat-grand-fleet'],
+          value: inFleet({
+            it: 'Nuovi Pirati Giganti Guerrieri, capitano',
+            en: 'New Giant Warrior Pirates, captain',
+          }),
         },
         // Learned on Elbaph, where the crew hears whose son he is.
         {
           episode: 1160,
+          chapter: 1130,
+          factions: ['new-giant-warrior-pirates', 'straw-hat-grand-fleet'],
           value: {
-            it: 'Nuovi Pirati Giganti Guerrieri, capitano; Grande Flotta di Cappello di Paglia; figlio del re di Erbaf',
+            it: 'Nuovi Pirati Giganti Guerrieri, capitano; Megaflotta di Cappello di Paglia; figlio del re di Erbaf',
             en: 'New Giant Warrior Pirates, captain; Straw Hat Grand Fleet; son of the King of Elbaph',
           },
         },
@@ -1975,6 +2265,8 @@ export const dressrosa: OnePieceSaga = {
       affiliation: [
         {
           episode: 647,
+          chapter: 717,
+          factions: ['marines'],
           value: { it: 'Marina, viceammiraglio', en: 'Marines, vice admiral' },
         },
       ],
@@ -2003,6 +2295,7 @@ export const dressrosa: OnePieceSaga = {
         {
           episode: 634,
           chapter: 708,
+          factions: ['marines'],
           value: {
             it: 'Marina, viceammiraglio, sotto copertura nel colosseo',
             en: 'Marines, vice admiral, undercover in the colosseum',
@@ -2038,8 +2331,11 @@ export const dressrosa: OnePieceSaga = {
           chapter: 708,
           value: { it: 'Gladiatore del colosseo', en: 'Colosseum gladiator' },
         },
+        // Sabo presents himself, Koala and Hack to Rebecca.
         {
           episode: 679,
+          chapter: 744,
+          factions: ['revolutionary-army'],
           value: {
             it: 'Gladiatore del colosseo; Armata Rivoluzionaria',
             en: 'Colosseum gladiator; Revolutionary Army',
@@ -2089,6 +2385,7 @@ export const dressrosa: OnePieceSaga = {
       affiliation: [
         {
           episode: 640,
+          chapter: 712,
           factions: ['donquixote-pirates'],
           value: {
             it: 'Pirati di Donquijote, Violet',
@@ -2099,7 +2396,7 @@ export const dressrosa: OnePieceSaga = {
         {
           episode: 660,
           chapter: 728,
-          factions: ['independent'],
+          factions: ['riku-family'],
           value: {
             it: 'Famiglia reale Riku, principessa',
             en: 'Riku royal family, princess',
@@ -2108,7 +2405,7 @@ export const dressrosa: OnePieceSaga = {
         {
           episode: 742,
           chapter: 797,
-          factions: ['independent'],
+          factions: ['riku-family', 'dressrosa-kingdom'],
           value: {
             it: 'Famiglia reale Riku, principessa ereditaria',
             en: 'Riku royal family, crown princess',
@@ -2276,8 +2573,18 @@ export const dressrosa: OnePieceSaga = {
         { episode: 735, chapter: 792, value: 'imprisoned' },
       ],
       affiliation: [
-        { episode: 635, value: DONQUIXOTE_PIRATES },
-        { episode: 664, chapter: 732, value: DIAMANTE_ARMY },
+        {
+          episode: 635,
+          chapter: 711,
+          factions: ['donquixote-pirates'],
+          value: DONQUIXOTE_PIRATES,
+        },
+        {
+          episode: 664,
+          chapter: 732,
+          factions: ['donquixote-pirates'],
+          value: DIAMANTE_ARMY,
+        },
       ],
     },
     'lao-g': {
@@ -2294,8 +2601,18 @@ export const dressrosa: OnePieceSaga = {
         { episode: 735, chapter: 792, value: 'imprisoned' },
       ],
       affiliation: [
-        { episode: 635, value: DONQUIXOTE_PIRATES },
-        { episode: 664, chapter: 732, value: DIAMANTE_ARMY },
+        {
+          episode: 635,
+          chapter: 711,
+          factions: ['donquixote-pirates'],
+          value: DONQUIXOTE_PIRATES,
+        },
+        {
+          episode: 664,
+          chapter: 732,
+          factions: ['donquixote-pirates'],
+          value: DIAMANTE_ARMY,
+        },
       ],
     },
     'machvise': {
@@ -2386,12 +2703,21 @@ export const dressrosa: OnePieceSaga = {
         {
           episode: 665,
           chapter: 733,
+          factions: ['yonta-maria-grand-fleet'],
           value: {
             it: 'Grande Flotta Yonta Maria, ammiraglio',
             en: 'Yonta Maria Grand Fleet, admiral',
           },
         },
-        { episode: 745, chapter: 800, value: GRAND_FLEET },
+        {
+          episode: 745,
+          chapter: 800,
+          factions: ['yonta-maria-grand-fleet', 'straw-hat-grand-fleet'],
+          value: inFleet({
+            it: 'Grande Flotta Yonta Maria, ammiraglio',
+            en: 'Yonta Maria Grand Fleet, admiral',
+          }),
+        },
       ],
       // The cover story of chapter 904, episode 885, takes him home.
       origin: [
@@ -2436,10 +2762,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'leo': {
       relationships: dressrosaRelationships.leo,
-      role: {
-        it: 'Voce nascosta di Green Bit',
-        en: 'Hidden voice of Green Bit',
-      },
+      role: { it: 'Guerriero di Tontatta', en: 'Tontatta warrior' },
       log: {
         it: 'Si nasconde nel bosco di Green Bit e chiama una squadra di marine a caccia dei Cappello di Paglia: sono buoni o cattivi? Rispondono buoni, e lui ordina di consegnare le armi. Quando rifiutano, fucili, mantelli e cappelli spariscono loro di dosso più in fretta di quanto l’occhio riesca a seguire, e una vocina dice che così imparano.',
         en: 'He hides in the Green Bit forest and calls out to a squad of Marines hunting the Straw Hats: are they good people or bad? They say good, and he tells them to hand over their weapons. When they refuse, guns, capes and hats vanish off them faster than the eye can follow, and a little voice says that will teach them.',
@@ -2471,7 +2794,7 @@ export const dressrosa: OnePieceSaga = {
           chapter: 800,
           factions: ['tontatta', 'straw-hat-grand-fleet'],
           value: {
-            it: 'Regno di Tontatta; Grande Flotta di Cappello di Paglia',
+            it: 'Regno di Tontatta; Megaflotta di Cappello di Paglia',
             en: 'Tontatta Kingdom; Straw Hat Grand Fleet',
           },
         },
@@ -2518,6 +2841,8 @@ export const dressrosa: OnePieceSaga = {
       affiliation: [
         {
           episode: 675,
+          chapter: 742,
+          factions: ['riku-family'],
           value: {
             it: 'Famiglia reale Riku, ex comandante dell’esercito; un tempo campione imbattuto del colosseo',
             en: 'Riku royal family, former army commander; once the colosseum’s undefeated champion',
@@ -2650,27 +2975,41 @@ export const dressrosa: OnePieceSaga = {
       affiliation: [
         {
           episode: 691,
+          chapter: 755,
           factions: ['independent'],
           value: {
             it: 'Samurai di Wano, compagno di Kin’emon',
             en: 'Samurai of Wano, Kin’emon’s companion',
           },
         },
+        // The heir is named as his master too, ch 817 / ep 768.
+        {
+          episode: 768,
+          chapter: 817,
+          factions: ['kozuki-family'],
+          value: {
+            it: 'Samurai di Wano al servizio della famiglia Kozuki',
+            en: 'Samurai of Wano, retainer of the Kozuki family',
+          },
+        },
         // Among the six Scabbards Zoro has met, ch 939 p. 6 / ep 936.
         {
           episode: 936,
           chapter: 939,
-          factions: ['nine-red-scabbards'],
-          value: { it: 'Nove Foderi Rossi', en: 'Nine Red Scabbards' },
+          factions: ['nine-red-scabbards', 'kozuki-family'],
+          value: {
+            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki',
+            en: 'Nine Red Scabbards, retainer of the Kozuki family',
+          },
         },
-        // He reveals himself as the spy in ch 974 / ep 977.
+        // He reveals himself as the spy, and a Kurozumi, in ch 974 / ep 977.
         {
           episode: 977,
           chapter: 974,
-          factions: ['independent'],
+          factions: ['kurozumi-family'],
           value: {
-            it: 'Spia di Orochi, smascherato',
-            en: 'Orochi’s spy, exposed',
+            it: 'Famiglia Kurozumi, spia di Orochi, smascherato',
+            en: 'Kurozumi family, Orochi’s spy, exposed',
           },
         },
       ],
@@ -2876,6 +3215,8 @@ export const dressrosa: OnePieceSaga = {
       affiliation: [
         {
           episode: 594,
+          chapter: 673,
+          factions: ['punk-hazard-laboratory'],
           value: {
             it: 'Punk Hazard, animale di Caesar Clown',
             en: 'Punk Hazard, Caesar Clown’s pet',
@@ -2975,7 +3316,7 @@ export const dressrosa: OnePieceSaga = {
         {
           episode: 633,
           chapter: 704,
-          factions: ['independent'],
+          factions: ['funk-brothers'],
           value: { it: 'Fratelli Funk', en: 'Funk Brothers' },
         },
       ],
@@ -3008,6 +3349,7 @@ export const dressrosa: OnePieceSaga = {
         {
           episode: 633,
           chapter: 704,
+          factions: ['funk-brothers'],
           value: { it: 'Fratelli Funk', en: 'Funk Brothers' },
         },
       ],
@@ -3034,6 +3376,7 @@ export const dressrosa: OnePieceSaga = {
         {
           episode: 633,
           chapter: 706,
+          factions: ['prodence-kingdom'],
           value: {
             it: 'Regno di Prodence, stratega',
             en: 'Prodence Kingdom, tactician',
@@ -3066,9 +3409,15 @@ export const dressrosa: OnePieceSaga = {
         {
           episode: 744,
           chapter: 799,
-          value: { it: 'Pirati Beautiful', en: 'Beautiful Pirates' },
+          factions: ['beautiful-pirates'],
+          value: { it: 'Pirati Splendidi', en: 'Beautiful Pirates' },
         },
-        { episode: 745, chapter: 800, value: GRAND_FLEET },
+        {
+          episode: 745,
+          chapter: 800,
+          factions: ['beautiful-pirates', 'straw-hat-grand-fleet'],
+          value: inFleet({ it: 'Pirati Splendidi', en: 'Beautiful Pirates' }),
+        },
       ],
       epithet: [
         {
@@ -3093,15 +3442,34 @@ export const dressrosa: OnePieceSaga = {
           chapter: 704,
           value: { it: 'Gladiatore del colosseo', en: 'Colosseum gladiator' },
         },
+        // The alliance is formed on Orlumbus's ship.
         {
           episode: 744,
           chapter: 799,
+          factions: ['xxx-gym-alliance'],
           value: {
-            it: 'Alleanza di arti marziali della palestra XXX',
+            it: 'Alleanza della Palestra di Arti Marziali XXX',
             en: 'XXX Gym Martial Arts Alliance',
           },
         },
-        { episode: 745, chapter: 800, value: GRAND_FLEET },
+        {
+          episode: 745,
+          chapter: 800,
+          factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
+          value: inFleet({
+            it: 'Alleanza della Palestra di Arti Marziali XXX',
+            en: 'XXX Gym Martial Arts Alliance',
+          }),
+        },
+        // The cover of chapter 888 gives the four a new name. The anime does not
+        // adapt it; its episode only orders the step.
+        {
+          episode: 855,
+          chapter: 888,
+          source: 'chapter',
+          factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
+          value: inFleet({ it: 'Pirati di Ideo', en: 'Ideo Pirates' }),
+        },
       ],
     },
     'jeet': {
@@ -3119,15 +3487,34 @@ export const dressrosa: OnePieceSaga = {
           chapter: 704,
           value: { it: 'Gladiatore del colosseo', en: 'Colosseum gladiator' },
         },
+        // The alliance is formed on Orlumbus's ship.
         {
           episode: 744,
           chapter: 799,
+          factions: ['xxx-gym-alliance'],
           value: {
-            it: 'Alleanza di arti marziali della palestra XXX',
+            it: 'Alleanza della Palestra di Arti Marziali XXX',
             en: 'XXX Gym Martial Arts Alliance',
           },
         },
-        { episode: 745, chapter: 800, value: GRAND_FLEET },
+        {
+          episode: 745,
+          chapter: 800,
+          factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
+          value: inFleet({
+            it: 'Alleanza della Palestra di Arti Marziali XXX',
+            en: 'XXX Gym Martial Arts Alliance',
+          }),
+        },
+        // The cover of chapter 888 gives the four a new name. The anime does not
+        // adapt it; its episode only orders the step.
+        {
+          episode: 855,
+          chapter: 888,
+          source: 'chapter',
+          factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
+          value: inFleet({ it: 'Pirati di Ideo', en: 'Ideo Pirates' }),
+        },
       ],
     },
     'boo': {
@@ -3135,11 +3522,11 @@ export const dressrosa: OnePieceSaga = {
       chronicle: dressrosaChronicles.boo,
       role: {
         it: 'Gladiatore della famiglia Chinjao',
-        en: 'Chinjao Family gladiator',
+        en: 'Chinjao family gladiator',
       },
       log: {
-        it: 'Arriva al colosseo con il resto della famiglia Chinjao, una banda del Paese di Kano. Quando uno sconosciuto con la barba finta stende un enorme gladiatore e un addetto fa per cacciarlo, Boo e suo fratello dicono che ha cominciato quello grosso. Il fratello si scaglia contro lo sconosciuto solo perché li ha ringraziati, ed è Boo a trattenerlo e a scusarsi: suo fratello, dice, si scalda facilmente.',
-        en: 'He arrives at the colosseum with the rest of the Chinjao Family, a gang from Kano Country. When a stranger in a fake beard knocks down a huge gladiator and a staff member moves to throw him out, Boo and his brother say the big man started it. His brother flies at the stranger for thanking them, and Boo is the one who holds him back and apologises: his brother, he says, is easily excited.',
+        it: 'Arriva al colosseo con il resto della famiglia Chinjao, una banda del Paese dei Fiori. Quando uno sconosciuto con la barba finta stende un enorme gladiatore e un addetto fa per cacciarlo, Boo e suo fratello dicono che ha cominciato quello grosso. Il fratello si scaglia contro lo sconosciuto solo perché li ha ringraziati, ed è Boo a trattenerlo e a scusarsi: suo fratello, dice, si scalda facilmente.',
+        en: 'He arrives at the colosseum with the rest of the Chinjao family, a gang from Kano Country. When a stranger in a fake beard knocks down a huge gladiator and a staff member moves to throw him out, Boo and his brother say the big man started it. His brother flies at the stranger for thanking them, and Boo is the one who holds him back and apologises: his brother, he says, is easily excited.',
       },
       status: [
         { episode: 633, value: 'alive' },
@@ -3153,33 +3540,45 @@ export const dressrosa: OnePieceSaga = {
       affiliation: [
         {
           episode: 633,
+          chapter: 708,
+          factions: ['chinjao-family'],
           value: {
-            it: 'Famiglia Chinjao, Paese di Kano',
-            en: 'Chinjao Family, Kano Country',
+            it: 'Famiglia Chinjao, Paese dei Fiori',
+            en: 'Chinjao family, Kano Country',
           },
         },
         {
           episode: 645,
+          chapter: 715,
+          factions: ['happo-navy', 'chinjao-family'],
           value: {
-            it: 'Flotta Happo, vicecomandante',
-            en: 'Happo Navy, vice-leader',
+            it: 'Naviglio degli Otto Tesori, vicecomandante; famiglia Chinjao',
+            en: 'Happo Navy, vice-leader; Chinjao family',
           },
         },
-        { episode: 745, chapter: 800, value: GRAND_FLEET },
+        {
+          episode: 745,
+          chapter: 800,
+          factions: ['happo-navy', 'chinjao-family', 'straw-hat-grand-fleet'],
+          value: inFleet({
+            it: 'Naviglio degli Otto Tesori, vicecomandante; famiglia Chinjao',
+            en: 'Happo Navy, vice-leader; Chinjao family',
+          }),
+        },
       ],
       origin: [
-        { episode: 633, value: { it: 'Paese di Kano', en: 'Kano Country' } },
+        { episode: 633, value: { it: 'Paese dei Fiori', en: 'Kano Country' } },
       ],
     },
     'gambia': {
       relationships: dressrosaRelationships.gambia,
       chronicle: dressrosaChronicles.gambia,
       role: {
-        it: 'Ufficiale di stato maggiore del Barto Club',
+        it: 'Ufficiale di stato maggiore dei Pirati Barto Club',
         en: 'Barto Club staff officer',
       },
       log: {
-        it: 'È l’ufficiale di stato maggiore del Barto Club e ha una taglia di 67 milioni. Nel colosseo sorprende un uomo che prende appunti e parla degli altri concorrenti in un lumacofono, e gli chiede con chi stia parlando. Un attimo dopo è a terra privo di sensi.',
+        it: 'È l’ufficiale di stato maggiore dei Pirati Barto Club e ha una taglia di 67 milioni. Nel colosseo sorprende un uomo che prende appunti e parla degli altri concorrenti in un lumacofono, e gli chiede con chi stia parlando. Un attimo dopo è a terra privo di sensi.',
         en: 'He is the staff officer of the Barto Club and carries a bounty of 67 million. In the colosseum he catches a man taking notes and talking about the other competitors into a transponder snail, and asks him who he is talking to. A moment later he is lying unconscious.',
       },
       status: [{ episode: 634, chapter: 705, value: 'alive' }],
@@ -3187,18 +3586,20 @@ export const dressrosa: OnePieceSaga = {
         {
           episode: 634,
           chapter: 705,
+          factions: ['barto-club'],
           value: {
-            it: 'Barto Club, ufficiale di stato maggiore',
+            it: 'Pirati Barto Club, ufficiale di stato maggiore',
             en: 'Barto Club, staff officer',
           },
         },
         {
           episode: 745,
           chapter: 800,
-          value: {
-            it: 'Grande Flotta di Cappello di Paglia; Barto Club',
-            en: 'Straw Hat Grand Fleet; Barto Club',
-          },
+          factions: ['barto-club', 'straw-hat-grand-fleet'],
+          value: inFleet({
+            it: 'Pirati Barto Club, ufficiale di stato maggiore',
+            en: 'Barto Club, staff officer',
+          }),
         },
       ],
       epithet: [
@@ -3230,6 +3631,7 @@ export const dressrosa: OnePieceSaga = {
         {
           episode: 636,
           chapter: 707,
+          factions: ['dressrosa-kingdom'],
           value: {
             it: 'Esercito di autodifesa di Dressrosa, comandante',
             en: 'Dressrosa Self-Defence Army, military captain',
@@ -3237,6 +3639,8 @@ export const dressrosa: OnePieceSaga = {
         },
         {
           episode: 658,
+          chapter: 726,
+          factions: ['dressrosa-kingdom'],
           value: {
             it: 'Esercito di autodifesa di Dressrosa, comandante; fedele al re deposto',
             en: 'Dressrosa Self-Defence Army, military captain; loyal to the deposed king',
@@ -3257,15 +3661,46 @@ export const dressrosa: OnePieceSaga = {
       },
       status: [{ episode: 640, chapter: 711, value: 'alive' }],
       affiliation: [
+        // Her people’s kingdom is named one episode after her record opens; the
+        // chapters name both together.
         {
           episode: 640,
           chapter: 711,
+          source: 'episode',
           value: {
             it: 'Tribù dei Tontatta, squadra dei ricognitori',
             en: 'Tontatta tribe, scouting unit',
           },
         },
-        { episode: 745, chapter: 800, value: GRAND_FLEET },
+        {
+          episode: 640,
+          chapter: 711,
+          source: 'chapter',
+          factions: ['tontatta'],
+          value: {
+            it: 'Regno di Tontatta, squadra dei ricognitori',
+            en: 'Tontatta Kingdom, scouting unit',
+          },
+        },
+        {
+          episode: 641,
+          chapter: 711,
+          source: 'episode',
+          factions: ['tontatta'],
+          value: {
+            it: 'Regno di Tontatta, squadra dei ricognitori',
+            en: 'Tontatta Kingdom, scouting unit',
+          },
+        },
+        {
+          episode: 745,
+          chapter: 800,
+          factions: ['tontatta', 'straw-hat-grand-fleet'],
+          value: inFleet({
+            it: 'Regno di Tontatta, squadra dei ricognitori',
+            en: 'Tontatta Kingdom, scouting unit',
+          }),
+        },
       ],
       origin: [
         {
@@ -3313,9 +3748,11 @@ export const dressrosa: OnePieceSaga = {
       affiliation: [
         {
           episode: 692,
+          chapter: 755,
+          factions: ['donquixote-pirates'],
           value: {
-            it: 'Direttrice della fabbrica di Smile',
-            en: 'SMILE Factory manager',
+            it: 'Pirati di Donquijote, direttrice della fabbrica di Smile',
+            en: 'Donquixote Pirates, manager of the SMILE Factory',
           },
         },
       ],
@@ -3339,6 +3776,7 @@ export const dressrosa: OnePieceSaga = {
         },
         {
           episode: 667,
+          factions: ['riku-family'],
           value: {
             it: 'Famiglia reale Riku, principessa',
             en: 'Riku royal family, princess',
@@ -3346,6 +3784,7 @@ export const dressrosa: OnePieceSaga = {
         },
         {
           episode: 675,
+          factions: ['riku-family'],
           value: {
             it: 'Famiglia reale Riku, ex principessa; moglie di Kyros',
             en: 'Riku royal family, former princess; Kyros’ wife',
@@ -3392,6 +3831,7 @@ export const dressrosa: OnePieceSaga = {
         {
           episode: 702,
           chapter: 763,
+          factions: ['world-nobles'],
           value: {
             it: 'Nobili Mondiali, Draghi Celesti (ha rinunciato al rango)',
             en: 'World Nobles, Celestial Dragons (gave up his rank)',
@@ -3424,12 +3864,35 @@ export const dressrosa: OnePieceSaga = {
         { episode: 706, chapter: 767, value: 'deceased' },
       ],
       affiliation: [
+        // The episode names the crew. The chapters say only "his crew" until
+        // 767, where he dies, so there he is in it as a former member at once.
         {
           episode: 704,
           chapter: 765,
+          source: 'episode',
+          factions: ['barrels-pirates'],
+          value: {
+            it: 'Pirati Barrels, capitano; ex ufficiale della Marina',
+            en: 'Barrels Pirates, captain; former Marine officer',
+          },
+        },
+        {
+          episode: 704,
+          chapter: 765,
+          source: 'chapter',
           value: {
             it: 'Ciurma di Barrels, capitano; ex ufficiale della Marina',
             en: 'Barrels’ crew, captain; former Marine officer',
+          },
+        },
+        {
+          episode: 706,
+          chapter: 767,
+          source: 'chapter',
+          factions: ['barrels-pirates'],
+          value: {
+            it: 'Pirati Barrels, capitano; ex ufficiale della Marina',
+            en: 'Barrels Pirates, captain; former Marine officer',
           },
         },
       ],

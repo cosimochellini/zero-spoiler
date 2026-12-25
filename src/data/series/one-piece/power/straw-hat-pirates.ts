@@ -47,7 +47,7 @@ export const STRAW_HAT_PIRATES: PowerBody<OnePieceVocabulary> = {
       episode: 745,
       value: {
         en: 'A pirate crew with a fleet behind it. Other crews have sworn to serve its captain as the Grand Fleet, and the captain’s own crew stays at its centre.',
-        it: 'Una ciurma con una flotta alle spalle. Altre ciurme hanno giurato di servire il suo capitano come Grande Flotta, e la ciurma del capitano ne resta il centro.',
+        it: 'Una ciurma con una flotta alle spalle. Altre ciurme hanno giurato di servire il suo capitano come Megaflotta, e la ciurma del capitano ne resta il centro.',
       },
     },
     {

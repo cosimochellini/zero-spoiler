@@ -1,4 +1,5 @@
 import { ALABASTA_CREWS } from './alabasta.factions'
+import { DRESSROSA_GROUPS } from './dressrosa.factions'
 import { EAST_BLUE_GROUPS } from './east-blue.factions'
 import type { OnePieceEntity } from './saga'
 import { SKYPIEA_GROUPS } from './skypiea.factions'
@@ -373,7 +374,7 @@ export const DRESSROSA_FACTIONS: OnePieceEntity[] = [
     revealedAtEpisode: 745,
     revealedAtChapter: 800,
     name: {
-      it: 'Grande Flotta di Cappello di Paglia',
+      it: 'Megaflotta di Cappello di Paglia',
       en: 'Straw Hat Grand Fleet',
     },
     summary: {
@@ -382,6 +383,7 @@ export const DRESSROSA_FACTIONS: OnePieceEntity[] = [
     },
     visual: { art: 'straw-hat-grand-fleet', tint: 'yellow' },
   },
+  ...DRESSROSA_GROUPS,
 ]
 
 /** Named on Zou. */

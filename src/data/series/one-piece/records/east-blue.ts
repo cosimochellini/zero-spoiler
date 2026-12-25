@@ -1100,7 +1100,7 @@ export const eastBlue: OnePieceSaga = {
           chapter: 1058,
           factions: ['straw-hat-pirates', 'emperors', 'straw-hat-grand-fleet'],
           value: {
-            it: 'Pirati di Cappello di Paglia; Imperatore; Grande Flotta di Cappello di Paglia, capitano supremo',
+            it: 'Pirati di Cappello di Paglia; Imperatore; Megaflotta di Cappello di Paglia, capitano supremo',
             en: 'Straw Hat Pirates; Emperor; Straw Hat Grand Fleet, senior captain',
           },
         },

@@ -617,7 +617,7 @@ const retained = {
     type: { en: 'Captain he follows', it: 'Capitano che segue' },
     summary: {
       en: 'Bartolomeo pledges his crew to Luffy as part of the Straw Hat Grand Fleet.',
-      it: 'Bartolomeo mette la propria ciurma al seguito di Rufy nella Grande Flotta di Cappello di Paglia.',
+      it: 'Bartolomeo mette la propria ciurma al seguito di Rufy nella Megaflotta di Cappello di Paglia.',
     },
   },
   bartoShanks: {
@@ -805,7 +805,7 @@ const retained = {
     type: { en: 'Captain he follows', it: 'Capitano che segue' },
     summary: {
       en: 'Cavendish pledges his crew to Luffy in the Straw Hat Grand Fleet.',
-      it: 'Cavendish mette la propria ciurma al seguito di Rufy nella Grande Flotta di Cappello di Paglia.',
+      it: 'Cavendish mette la propria ciurma al seguito di Rufy nella Megaflotta di Cappello di Paglia.',
     },
   },
   saiBoo: {
@@ -837,7 +837,7 @@ const retained = {
     type: { en: 'Grandfather and predecessor', it: 'Nonno e predecessore' },
     summary: {
       en: 'Chinjao recognises Sai’s strength and entrusts the Happo Navy to him.',
-      it: 'Chinjao riconosce la forza di Sai e gli affida la Flotta Happo.',
+      it: 'Chinjao riconosce la forza di Sai e gli affida il Naviglio degli Otto Tesori.',
     },
   },
   saiLao: {
@@ -853,7 +853,7 @@ const retained = {
     type: { en: 'Captain he follows', it: 'Capitano che segue' },
     summary: {
       en: 'Sai pledges the Happo Navy to Luffy as part of the Straw Hat Grand Fleet.',
-      it: 'Sai mette la Flotta Happo al seguito di Rufy nella Grande Flotta di Cappello di Paglia.',
+      it: 'Sai mette il Naviglio degli Otto Tesori al seguito di Rufy nella Megaflotta di Cappello di Paglia.',
     },
   },
   saiBabyWife: {
@@ -925,7 +925,7 @@ const retained = {
     type: { en: 'Grandson and successor', it: 'Nipote e successore' },
     summary: {
       en: 'Chinjao celebrates Sai surpassing him and hands over leadership of the Happo Navy.',
-      it: 'Chinjao festeggia Sai che lo supera e gli affida il comando della Flotta Happo.',
+      it: 'Chinjao festeggia Sai che lo supera e gli affida il comando del Naviglio degli Otto Tesori.',
     },
   },
   chinjaoLao: {
@@ -941,7 +941,7 @@ const retained = {
     type: { en: 'Captain he follows', it: 'Capitano che segue' },
     summary: {
       en: 'Ideo pledges his crew to Luffy as part of the Straw Hat Grand Fleet.',
-      it: 'Ideo mette la propria ciurma al seguito di Rufy nella Grande Flotta di Cappello di Paglia.',
+      it: 'Ideo mette la propria ciurma al seguito di Rufy nella Megaflotta di Cappello di Paglia.',
     },
   },
   ideoGilly: {
@@ -1061,7 +1061,7 @@ const retained = {
     type: { en: 'Captain he follows', it: 'Capitano che segue' },
     summary: {
       en: 'Hajrudin pledges his giant crew to Luffy in the Straw Hat Grand Fleet.',
-      it: 'Hajrudin mette la propria ciurma di giganti al seguito di Rufy nella Grande Flotta di Cappello di Paglia.',
+      it: 'Hajrudin mette la propria ciurma di giganti al seguito di Rufy nella Megaflotta di Cappello di Paglia.',
     },
   },
   hajLoki: {
@@ -1481,7 +1481,7 @@ const retained = {
     type: { en: 'Captain he follows', it: 'Capitano che segue' },
     summary: {
       en: 'Orlumbus pledges his fleet to Luffy in the Straw Hat Grand Fleet.',
-      it: 'Orlumbus mette la propria flotta al seguito di Rufy nella Grande Flotta di Cappello di Paglia.',
+      it: 'Orlumbus mette la propria flotta al seguito di Rufy nella Megaflotta di Cappello di Paglia.',
     },
   },
   orZoro: {
@@ -1572,7 +1572,7 @@ const retained = {
     type: { en: 'Captain he follows', it: 'Capitano che segue' },
     summary: {
       en: 'Leo pledges the Tontatta crew to Luffy in the Straw Hat Grand Fleet.',
-      it: 'Leo mette la ciurma dei Tontatta al seguito di Rufy nella Grande Flotta di Cappello di Paglia.',
+      it: 'Leo mette la ciurma dei Tontatta al seguito di Rufy nella Megaflotta di Cappello di Paglia.',
     },
   },
   leoSai: {
