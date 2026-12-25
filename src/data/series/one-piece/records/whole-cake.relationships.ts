@@ -1044,8 +1044,8 @@ const links = {
       it: 'Capitano e amico d’infanzia',
     },
     summary: {
-      en: 'Gerd sails under Hajrudin as the doctor of the New Giant Warrior Pirates.',
-      it: 'Gerd naviga sotto il comando di Hajrudin come medico dei Nuovi Pirati Giganti Guerrieri.',
+      en: 'Gerd sails under Hajrudin as his crew’s doctor.',
+      it: 'Gerd naviga sotto il comando di Hajrudin come medico della sua ciurma.',
     },
   },
   'gerdGoldberg': {

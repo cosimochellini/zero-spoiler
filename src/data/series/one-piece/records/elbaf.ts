@@ -380,7 +380,11 @@ export const elbaf: OnePieceSaga = {
       },
       status: [{ episode: 1159, value: 'alive' }],
       affiliation: [
-        { episode: 1159, value: NEW_GIANTS('navigatore', 'navigator') },
+        {
+          episode: 1159,
+          factions: ['new-giant-warrior-pirates'],
+          value: NEW_GIANTS('navigatore', 'navigator'),
+        },
       ],
       origin: [
         { episode: 1159, chapter: 1129, place: 'elbaf-island', value: ELBAF },
@@ -426,7 +430,13 @@ export const elbaf: OnePieceSaga = {
         en: 'He is the cook of Hajrudin’s crew, and the Straw Hats first see him on the rope bridge climbing the tree, deep in talk with Gerd. He says intruders are to be arrested and reported to Jarul, and that Road keeps smuggling them onto the island. He has little love for Road either.',
       },
       status: [{ episode: 1161, value: 'alive' }],
-      affiliation: [{ episode: 1161, value: NEW_GIANTS('cuoco', 'cook') }],
+      affiliation: [
+        {
+          episode: 1161,
+          factions: ['new-giant-warrior-pirates'],
+          value: NEW_GIANTS('cuoco', 'cook'),
+        },
+      ],
       origin: [
         { episode: 1161, chapter: 1131, place: 'elbaf-island', value: ELBAF },
       ],
@@ -487,6 +497,7 @@ export const elbaf: OnePieceSaga = {
       affiliation: [
         {
           episode: 1165,
+          factions: ['new-giant-warrior-pirates'],
           value: {
             it: 'Nuovi Pirati Giganti Guerrieri',
             en: 'New Giant Warrior Pirates',

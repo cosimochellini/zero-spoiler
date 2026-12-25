@@ -677,6 +677,16 @@ export const thrillerBark: OnePieceSaga = {
             en: 'Once a zombie general of the Thriller Bark Pirates; in life a samurai of Wano',
           },
         },
+        // Hyogoro names him Ushimaru’s ancestor (#2017).
+        {
+          episode: 1046,
+          chapter: 1023,
+          factions: ['shimotsuki-family', 'thriller-bark-pirates'],
+          value: {
+            it: 'Famiglia Shimotsuki, samurai di Wano; un tempo generale zombie dei Pirati di Thriller Bark',
+            en: 'Shimotsuki family, samurai of Wano; once a zombie general of the Thriller Bark Pirates',
+          },
+        },
       ],
       origin: [
         { episode: 345, value: { it: 'Paese di Wano', en: 'Wano Country' } },
@@ -953,6 +963,16 @@ export const thrillerBark: OnePieceSaga = {
           value: {
             it: 'Un tempo generale zombie dei Pirati di Thriller Bark; in vita pirata famigerato',
             en: 'Once a zombie general of the Thriller Bark Pirates; in life a notorious pirate',
+          },
+        },
+        // Sengoku counts him in the crew (#2017).
+        {
+          episode: 958,
+          chapter: 957,
+          factions: ['thriller-bark-pirates', 'rocks-pirates'],
+          value: {
+            it: 'Un tempo generale zombie dei Pirati di Thriller Bark; in vita pirata famigerato, un tempo dei Pirati Rocks',
+            en: 'Once a zombie general of the Thriller Bark Pirates; in life a notorious pirate, once of the Rocks Pirates',
           },
         },
       ],

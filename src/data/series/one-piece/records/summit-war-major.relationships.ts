@@ -1022,7 +1022,7 @@ const links = {
     type: { en: 'Former crewmate', it: 'Ex compagno di ciurma' },
     summary: {
       en: 'Shiki and Whitebeard sailed together in the Rocks Pirates before leading their own crews.',
-      it: 'Shiki e Barbabianca hanno navigato insieme nei Pirati di Rocks prima di comandare le proprie ciurme.',
+      it: 'Shiki e Barbabianca hanno navigato insieme nei Pirati Rocks prima di comandare le proprie ciurme.',
     },
   },
   shikiRocks: {

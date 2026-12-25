@@ -1152,6 +1152,16 @@ export const skypiea: OnePieceSaga = {
             en: 'Whitebeard Pirates, captain; Emperor',
           },
         },
+        // Sengoku tells the Marines of the crew he was in (#2017).
+        {
+          episode: 958,
+          chapter: 957,
+          factions: ['whitebeard-pirates', 'emperors', 'rocks-pirates'],
+          value: {
+            it: 'Pirati di Barbabianca, capitano; Imperatore; un tempo dei Pirati Rocks',
+            en: 'Whitebeard Pirates, captain; Emperor; once of the Rocks Pirates',
+          },
+        },
       ],
       epithet: [
         { episode: 151, value: { it: 'Barbabianca', en: 'Whitebeard' } },
@@ -1208,22 +1218,34 @@ export const skypiea: OnePieceSaga = {
         {
           episode: 632,
           chapter: 702,
-          factions: ['donquixote-pirates', 'warlords'],
+          factions: ['donquixote-pirates', 'warlords', 'dressrosa-kingdom'],
           value: {
             it: 'Pirati di Donquijote, capitano; Flotta dei Sette; re di Dressrosa',
             en: 'Donquixote Pirates, captain; Seven Warlords; king of Dressrosa',
           },
         },
+        // The people take Riku for their king again as he falls, 735 (chapter
+        // 792), so the kingdom goes. He is still a Warlord.
+        {
+          episode: 735,
+          chapter: 792,
+          factions: ['donquixote-pirates', 'warlords'],
+          value: {
+            it: 'Pirati di Donquijote, capitano; Flotta dei Sette; re di Dressrosa deposto',
+            en: 'Donquixote Pirates, captain; Seven Warlords; deposed king of Dressrosa',
+          },
+        },
         // Stripped of the title and chained in a Marine cell: 746 (chapter
-        // 801 p.6). The false news of his resignation (chapter 699, shown a
-        // lie at 711) is on the power page only.
+        // 801 p.6). His officers are arrested with him and nobody leaves the
+        // crew, so he stays its captain. The false news of his resignation
+        // (chapter 699, shown a lie at 711) is on the power page only.
         {
           episode: 746,
           chapter: 801,
-          factions: ['independent'],
+          factions: ['donquixote-pirates'],
           value: {
-            it: 'Ex membro della Flotta dei Sette, in arresto',
-            en: 'Former Warlord, under arrest',
+            it: 'Pirati di Donquijote, capitano; ex membro della Flotta dei Sette, in arresto',
+            en: 'Donquixote Pirates, captain; former Warlord, under arrest',
           },
         },
       ],

@@ -890,7 +890,7 @@ const links = {
     },
     summary: {
       en: 'Before becoming a zombie, John sailed under Rocks in the Rocks Pirates.',
-      it: 'Prima di diventare uno zombie, John navigava sotto il comando di Rocks nei Pirati di Rocks.',
+      it: 'Prima di diventare uno zombie, John navigava sotto il comando di Rocks nei Pirati Rocks.',
     },
   },
 } satisfies Record<string, Relationship>

@@ -1594,6 +1594,35 @@ export const eastBlue: OnePieceSaga = {
             en: 'Red Hair Pirates, captain; Emperor',
           },
         },
+        // Rayleigh tells of his apprenticeship in chapter 506, episode 400 (#2017).
+        {
+          episode: 400,
+          chapter: 506,
+          factions: ['red-hair-pirates', 'emperors'],
+          value: {
+            it: 'Pirati del Rosso, capitano; Imperatore; un tempo apprendista dei Pirati di Roger',
+            en: 'Red Hair Pirates, captain; Emperor; once an apprentice of the Roger Pirates',
+          },
+        },
+        // The flashback has him in the crew until Roger disbands it (#2017).
+        {
+          episode: 964,
+          chapter: 964,
+          factions: ['red-hair-pirates', 'emperors', 'roger-pirates'],
+          value: {
+            it: 'Pirati del Rosso, capitano; Imperatore; un tempo apprendista dei Pirati di Roger',
+            en: 'Red Hair Pirates, captain; Emperor; once an apprentice of the Roger Pirates',
+          },
+        },
+        {
+          episode: 969,
+          chapter: 968,
+          factions: ['red-hair-pirates', 'emperors'],
+          value: {
+            it: 'Pirati del Rosso, capitano; Imperatore; un tempo apprendista dei Pirati di Roger',
+            en: 'Red Hair Pirates, captain; Emperor; once an apprentice of the Roger Pirates',
+          },
+        },
       ],
       epithet: [{ episode: 4, value: { it: 'Il Rosso', en: 'Red-Haired' } }],
       bounty: [{ episode: 958, value: 4_048_900_000 }],
@@ -1751,14 +1780,24 @@ export const eastBlue: OnePieceSaga = {
             en: 'Buggy Pirates, captain',
           },
         },
+        // As Shanks: told by Rayleigh, in chapter 506 and episode 400 (#2017).
+        {
+          episode: 400,
+          chapter: 506,
+          factions: ['buggy-pirates'],
+          value: {
+            it: 'Pirati di Bagy, capitano; un tempo apprendista dei Pirati di Roger',
+            en: 'Buggy Pirates, captain; once an apprentice of the Roger Pirates',
+          },
+        },
         // Named in Brannew's roll of the Warlords at 629 (chapter 700).
         {
           episode: 629,
           chapter: 700,
           factions: ['buggy-pirates', 'warlords'],
           value: {
-            it: 'Pirati di Bagy, capitano; Flotta dei Sette',
-            en: 'Buggy Pirates, captain; Seven Warlords',
+            it: 'Pirati di Bagy, capitano; Flotta dei Sette; un tempo apprendista dei Pirati di Roger',
+            en: 'Buggy Pirates, captain; Seven Warlords; once an apprentice of the Roger Pirates',
           },
         },
         // The feast of his company, in chapter 803 (p. 10-11) and episode 752.
@@ -1767,8 +1806,8 @@ export const eastBlue: OnePieceSaga = {
           chapter: 803,
           factions: ['buggy-pirates', 'warlords', 'buggys-delivery'],
           value: {
-            it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; Flotta dei Sette',
-            en: 'Buggy Pirates, captain; Buggy’s Delivery, chairman; Seven Warlords',
+            it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; Flotta dei Sette; un tempo apprendista dei Pirati di Roger',
+            en: 'Buggy Pirates, captain; Buggy’s Delivery, chairman; Seven Warlords; once an apprentice of the Roger Pirates',
           },
         },
         // The Warlord system is abolished at 957 (chapter 956).
@@ -1777,8 +1816,27 @@ export const eastBlue: OnePieceSaga = {
           chapter: 956,
           factions: ['buggy-pirates', 'buggys-delivery'],
           value: {
-            it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; ex membro della Flotta dei Sette',
-            en: 'Buggy Pirates, captain; Buggy’s Delivery, chairman; former Warlord',
+            it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; ex membro della Flotta dei Sette; un tempo apprendista dei Pirati di Roger',
+            en: 'Buggy Pirates, captain; Buggy’s Delivery, chairman; former Warlord; once an apprentice of the Roger Pirates',
+          },
+        },
+        // As Shanks: in Roger’s crew until it is disbanded (#2017).
+        {
+          episode: 964,
+          chapter: 964,
+          factions: ['buggy-pirates', 'buggys-delivery', 'roger-pirates'],
+          value: {
+            it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; ex membro della Flotta dei Sette; un tempo apprendista dei Pirati di Roger',
+            en: 'Buggy Pirates, captain; Buggy’s Delivery, chairman; former Warlord; once an apprentice of the Roger Pirates',
+          },
+        },
+        {
+          episode: 969,
+          chapter: 968,
+          factions: ['buggy-pirates', 'buggys-delivery'],
+          value: {
+            it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; ex membro della Flotta dei Sette; un tempo apprendista dei Pirati di Roger',
+            en: 'Buggy Pirates, captain; Buggy’s Delivery, chairman; former Warlord; once an apprentice of the Roger Pirates',
           },
         },
         // Named one of the new Four Emperors at 1080 (chapter 1053), and put
@@ -1788,8 +1846,8 @@ export const eastBlue: OnePieceSaga = {
           chapter: 1053,
           factions: ['buggy-pirates', 'buggys-delivery', 'emperors'],
           value: {
-            it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; Imperatore',
-            en: 'Buggy Pirates, captain; Buggy’s Delivery, chairman; Emperor',
+            it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; Imperatore; un tempo apprendista dei Pirati di Roger',
+            en: 'Buggy Pirates, captain; Buggy’s Delivery, chairman; Emperor; once an apprentice of the Roger Pirates',
           },
         },
         {
@@ -1802,8 +1860,8 @@ export const eastBlue: OnePieceSaga = {
             'emperors',
           ],
           value: {
-            it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; Cross Guild; Imperatore',
-            en: 'Buggy Pirates, captain; Buggy’s Delivery, chairman; Cross Guild; Emperor',
+            it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; Cross Guild; Imperatore; un tempo apprendista dei Pirati di Roger',
+            en: 'Buggy Pirates, captain; Buggy’s Delivery, chairman; Cross Guild; Emperor; once an apprentice of the Roger Pirates',
           },
         },
         // The Guild takes his company for his debts, in chapter 1058 and
@@ -1813,8 +1871,8 @@ export const eastBlue: OnePieceSaga = {
           chapter: 1058,
           factions: ['cross-guild', 'buggy-pirates', 'emperors'],
           value: {
-            it: 'Pirati di Bagy, capitano; Cross Guild; Imperatore',
-            en: 'Buggy Pirates, captain; Cross Guild; Emperor',
+            it: 'Pirati di Bagy, capitano; Cross Guild; Imperatore; un tempo apprendista dei Pirati di Roger',
+            en: 'Buggy Pirates, captain; Cross Guild; Emperor; once an apprentice of the Roger Pirates',
           },
         },
       ],

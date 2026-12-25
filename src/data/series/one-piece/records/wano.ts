@@ -1,4 +1,4 @@
-import type { OnePieceSaga } from './saga'
+import type { OnePieceAffiliation, OnePieceSaga } from './saga'
 import { wanoChronicles } from './wano.chronicle'
 import { wanoRelationships } from './wano.relationships'
 
@@ -9,7 +9,10 @@ import { wanoRelationships } from './wano.relationships'
 
 const WANO = { it: 'Paese di Wano', en: 'Wano Country' }
 
-const RED_SCABBARDS = { it: 'Nove Foderi Rossi', en: 'Nine Red Scabbards' }
+const RED_SCABBARDS = {
+  it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki',
+  en: 'Nine Red Scabbards, retainer of the Kozuki family',
+}
 
 const TOBIROPPO = {
   it: 'Pirati delle Cento Bestie, Tobiroppo',
@@ -22,20 +25,22 @@ const TOBIROPPO_ROLE = {
 }
 
 /** Orochi's ninja, who join Kaido at 995/986. */
-const ONIWABANSHU_NINJA = [
+const ONIWABANSHU_NINJA: OnePieceAffiliation[] = [
   {
     episode: 928,
     chapter: 933,
+    factions: ['orochi-oniwabanshu'],
     value: {
-      it: 'Oniwabanshu di Orochi, ninja',
+      it: 'Guardiani del cortile di Orochi, ninja',
       en: 'Orochi Oniwabanshu, ninja',
     },
   },
   {
     episode: 995,
     chapter: 986,
+    factions: ['beasts-pirates'],
     value: {
-      it: 'Pirati delle Cento Bestie; un tempo dell’Oniwabanshu di Orochi',
+      it: 'Pirati delle Cento Bestie; un tempo dei Guardiani del cortile di Orochi',
       en: 'Beasts Pirates; once of the Orochi Oniwabanshu',
     },
   },
@@ -180,8 +185,8 @@ export const wano: OnePieceSaga = {
       revealedAtChapter: 930,
       name: { it: 'Shinobu', en: 'Shinobu' },
       summary: {
-        it: 'Una kunoichi veterana al servizio dei Kozuki, che dice di eccellere nell’arte della seduzione.',
-        en: 'A veteran kunoichi in the service of the Kozuki, who says she excels in the art of seduction.',
+        it: 'Una kunoichi veterana alleata dei Kozuki, che dice di eccellere nell’arte della seduzione.',
+        en: 'A veteran kunoichi allied with the Kozuki, who says she excels in the art of seduction.',
       },
       visual: { art: 'shinobu', tint: 'lavender' },
     },
@@ -326,8 +331,8 @@ export const wano: OnePieceSaga = {
       revealedAtChapter: 957,
       name: { it: 'Rocks D. Xebec', en: 'Rocks D. Xebec' },
       summary: {
-        it: 'Il capitano che quarant’anni fa riunì i pirati più pericolosi del mondo su una nave sola, e di cui il Governo ha cancellato il nome.',
-        en: 'The captain who forty years ago gathered the world’s most dangerous pirates onto a single ship, and whose name the Government erased.',
+        it: 'Il capitano che un tempo riunì i pirati più pericolosi del mondo su una nave sola, e di cui il Governo ha cancellato il nome.',
+        en: 'The captain who once gathered the world’s most dangerous pirates onto a single ship, and whose name the Government erased.',
       },
       visual: { art: 'rocks-d-xebec', tint: 'ivory' },
     },
@@ -673,8 +678,8 @@ export const wano: OnePieceSaga = {
       revealedAtChapter: 962,
       name: { it: 'Shimotsuki Ushimaru', en: 'Shimotsuki Ushimaru' },
       summary: {
-        it: 'Il defunto daimyo di Ringo, del clan Shimotsuki, che aveva una volpe come compagna.',
-        en: 'The late daimyo of Ringo, of the Shimotsuki Clan, who had a fox for a companion.',
+        it: 'Il defunto daimyo di Ringo, che aveva una volpe come compagna.',
+        en: 'The late daimyo of Ringo, who had a fox for a companion.',
       },
       visual: { art: 'shimotsuki-ushimaru', tint: 'blue' },
     },
@@ -908,12 +913,28 @@ export const wano: OnePieceSaga = {
       affiliation: [
         {
           episode: 899,
+          chapter: 914,
           value: {
             it: 'Casa da tè di Okobore, cameriera',
             en: 'Tea house of Okobore Town, waitress',
           },
         },
-        { episode: 936, chapter: 939, value: RED_SCABBARDS },
+        // Kin’emon tells how Oden’s retainers fled the execution, her among them.
+        {
+          episode: 910,
+          chapter: 920,
+          factions: ['kozuki-family'],
+          value: {
+            it: 'Samurai di Wano al servizio della famiglia Kozuki',
+            en: 'Samurai of Wano, retainer of the Kozuki family',
+          },
+        },
+        {
+          episode: 936,
+          chapter: 939,
+          factions: ['nine-red-scabbards', 'kozuki-family'],
+          value: RED_SCABBARDS,
+        },
       ],
       origin: [{ episode: 899, value: WANO }],
       epithet: [
@@ -972,12 +993,32 @@ export const wano: OnePieceSaga = {
         {
           episode: 912,
           chapter: 924,
+          factions: ['mt-atama-thieves'],
           value: {
-            it: 'Briganti del monte Atama, capo',
+            it: 'Briganti della Testa montuosa, capo',
             en: 'Mt. Atama Thieves, boss',
           },
         },
-        { episode: 936, chapter: 939, value: RED_SCABBARDS },
+        {
+          episode: 936,
+          chapter: 939,
+          factions: ['nine-red-scabbards', 'mt-atama-thieves'],
+          value: {
+            it: 'Nove Foderi Rossi; Briganti della Testa montuosa, capo',
+            en: 'Nine Red Scabbards; Mt. Atama Thieves, boss',
+          },
+        },
+        // He has refused Kin’emon since 918 / 925. At the graves he joins, and
+        // his gang with him.
+        {
+          episode: 950,
+          chapter: 950,
+          factions: ['nine-red-scabbards', 'kozuki-family', 'mt-atama-thieves'],
+          value: {
+            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; Briganti della Testa montuosa, capo',
+            en: 'Nine Red Scabbards, retainer of the Kozuki family; Mt. Atama Thieves, boss',
+          },
+        },
       ],
       origin: [{ episode: 910, value: WANO }],
       epithet: [
@@ -991,7 +1032,16 @@ export const wano: OnePieceSaga = {
     'page-one': {
       chronicle: wanoChronicles['page-one'],
       relationships: wanoRelationships['page-one'],
-      role: TOBIROPPO_ROLE,
+      role: [
+        { episode: 923, chapter: 929, value: TOBIROPPO_ROLE },
+        // On the cover of chapter 1148: no episode adapts it yet.
+        {
+          episode: 1180,
+          chapter: 1148,
+          source: 'chapter',
+          value: { it: 'Al seguito di Yamato', en: 'Yamato’s follower' },
+        },
+      ],
       log: {
         it: 'È uno dei Tobiroppo, i sei headliner più forti dei Pirati delle Cento Bestie, e viene mandato in missione insieme a X Drake, un altro dei sei. Quando Drake chiede perché per questo lavoro servano proprio loro due, Page One risponde che serve a dare una lezione esemplare: tutta Wano deve vedere che cosa succede a chi si mette contro la ciurma.',
         en: 'He is one of the Tobiroppo, the six strongest headliners of the Beasts Pirates, and he is sent out with X Drake, another of the six. When Drake asks why the job needs the two of them, Page One says it is to set an example: everyone in Wano should see what happens to anyone who crosses the crew.',
@@ -1003,6 +1053,17 @@ export const wano: OnePieceSaga = {
           chapter: 929,
           factions: ['beasts-pirates'],
           value: TOBIROPPO,
+        },
+        // On the cover of chapter 1148: no episode adapts it yet.
+        {
+          episode: 1180,
+          chapter: 1148,
+          source: 'chapter',
+          factions: ['independent'],
+          value: {
+            it: 'Al seguito di Yamato; un tempo Tobiroppo dei Pirati delle Cento Bestie',
+            en: 'Yamato’s follower; once a Beasts Pirates Tobiroppo',
+          },
         },
       ],
       // Ep 923 adapts ch. 929 p. 13-18: he shows the spinosaurus and it is
@@ -1072,10 +1133,25 @@ export const wano: OnePieceSaga = {
     },
     'shinobu': {
       relationships: wanoRelationships.shinobu,
-      role: {
-        it: 'Kunoichi alleata dei Kozuki',
-        en: 'Kunoichi allied with the Kozuki',
-      },
+      role: [
+        {
+          episode: 912,
+          chapter: 930,
+          value: {
+            it: 'Kunoichi alleata dei Kozuki',
+            en: 'Kunoichi allied with the Kozuki',
+          },
+        },
+        // She asks to serve them, and does, in chapter 973 (p. 5), episode 975.
+        {
+          episode: 975,
+          chapter: 973,
+          value: {
+            it: 'Kunoichi al servizio dei Kozuki',
+            en: 'Kunoichi in the Kozuki’s service',
+          },
+        },
+      ],
       log: {
         it: 'Kin’emon la presenta come alleata mentre la ciurma si traveste per muoversi nel Paese di Wano. È una kunoichi, e dice di eccellere nell’arte della seduzione.',
         en: 'Kin’emon brings her in as an ally while the crew put on disguises to move about Wano. She is a kunoichi, and says she excels in the art of seduction.',
@@ -1084,19 +1160,54 @@ export const wano: OnePieceSaga = {
       affiliation: [
         {
           episode: 912,
+          chapter: 930,
           factions: ['ninja-pirate-mink-samurai-alliance'],
           value: {
             it: 'Alleanza ninja-pirati-visoni-samurai, kunoichi',
             en: 'Ninja-Pirate-Mink-Samurai Alliance, kunoichi',
           },
         },
+        // She says in chapter 935 (p. 15), episode 931, that she left Fukurokuju.
+        {
+          episode: 931,
+          chapter: 935,
+          factions: ['ninja-pirate-mink-samurai-alliance'],
+          value: {
+            it: 'Alleanza ninja-pirati-visoni-samurai, kunoichi; un tempo dei Guardiani del cortile',
+            en: 'Ninja-Pirate-Mink-Samurai Alliance, kunoichi; once of the Oniwabanshu',
+          },
+        },
+        // The flashback shows her among the shogun’s ninja until she defies
+        // Fukurokuju, at 974 / 972.
         {
           episode: 972,
           chapter: 970,
+          factions: [
+            'ninja-pirate-mink-samurai-alliance',
+            'orochi-oniwabanshu',
+          ],
+          value: {
+            it: 'Alleanza ninja-pirati-visoni-samurai, kunoichi; un tempo dei Guardiani del cortile',
+            en: 'Ninja-Pirate-Mink-Samurai Alliance, kunoichi; once of the Oniwabanshu',
+          },
+        },
+        {
+          episode: 974,
+          chapter: 972,
           factions: ['ninja-pirate-mink-samurai-alliance'],
           value: {
-            it: 'Alleanza ninja-pirati-visoni-samurai, kunoichi; un tempo dell’Oniwabanshu',
+            it: 'Alleanza ninja-pirati-visoni-samurai, kunoichi; un tempo dei Guardiani del cortile',
             en: 'Ninja-Pirate-Mink-Samurai Alliance, kunoichi; once of the Oniwabanshu',
+          },
+        },
+        // She becomes a retainer.
+        {
+          episode: 975,
+          chapter: 973,
+          factions: ['ninja-pirate-mink-samurai-alliance', 'kozuki-family'],
+          value: {
+            it: 'Alleanza ninja-pirati-visoni-samurai, kunoichi, al servizio della famiglia Kozuki; un tempo dei Guardiani del cortile',
+            en: 'Ninja-Pirate-Mink-Samurai Alliance, kunoichi, retainer of the Kozuki family; once of the Oniwabanshu',
           },
         },
       ],
@@ -1120,6 +1231,7 @@ export const wano: OnePieceSaga = {
       affiliation: [
         {
           episode: 931,
+          chapter: 935,
           value: {
             it: 'Prigioniero del campo di lavoro di Udon; un tempo capo della yakuza di Wano',
             en: 'Prisoner of the Udon labour camp; once boss of the Wano yakuza',
@@ -1130,9 +1242,29 @@ export const wano: OnePieceSaga = {
         {
           episode: 937,
           chapter: 940,
+          factions: ['ninja-pirate-mink-samurai-alliance'],
           value: {
             it: 'Alleanza ninja-pirati-visoni-samurai',
             en: 'Ninja-Pirate-Mink-Samurai Alliance',
+          },
+        },
+        // The flashback names his family here and ends it with his capture.
+        {
+          episode: 960,
+          chapter: 960,
+          factions: ['ninja-pirate-mink-samurai-alliance', 'hyogoro-family'],
+          value: {
+            it: 'Alleanza ninja-pirati-visoni-samurai; un tempo capo della famiglia Hyogoro',
+            en: 'Ninja-Pirate-Mink-Samurai Alliance; once head of the Hyogoro family',
+          },
+        },
+        {
+          episode: 971,
+          chapter: 969,
+          factions: ['ninja-pirate-mink-samurai-alliance'],
+          value: {
+            it: 'Alleanza ninja-pirati-visoni-samurai; un tempo capo della famiglia Hyogoro',
+            en: 'Ninja-Pirate-Mink-Samurai Alliance; once head of the Hyogoro family',
           },
         },
       ],
@@ -1164,10 +1296,21 @@ export const wano: OnePieceSaga = {
       affiliation: [
         {
           episode: 930,
+          chapter: 935,
           factions: ['beasts-pirates'],
           value: {
             it: 'Pirati delle Cento Bestie, All-Star, padrone del campo di prigionia di Udon',
             en: 'Beasts Pirates, All-Star, master of the Udon prison camp',
+          },
+        },
+        // The prisoners take the camp in chapter 949, episode 949.
+        {
+          episode: 949,
+          chapter: 949,
+          factions: ['beasts-pirates'],
+          value: {
+            it: 'Pirati delle Cento Bestie, All-Star',
+            en: 'Beasts Pirates, All-Star',
           },
         },
       ],
@@ -1309,6 +1452,7 @@ export const wano: OnePieceSaga = {
         },
         {
           episode: 939,
+          chapter: 943,
           value: { it: 'Figlia di Yasuie', en: 'Yasuie’s daughter' },
         },
       ],
@@ -1318,7 +1462,7 @@ export const wano: OnePieceSaga = {
       relationships: wanoRelationships.kyoshiro,
       role: {
         it: 'Capo della famiglia Kyoshiro',
-        en: 'Boss of the Kyoshiro Family',
+        en: 'Boss of the Kyoshiro family',
       },
       log: {
         it: 'Comanda la famiglia yakuza che porta il suo nome e gestisce il denaro dello shogun. I suoi uomini pretendono soldi da chi vende per strada. Quando un cuoco di soba li sconfigge, lui non si scompone, e fa chiedere ai pirati di Kaido dei sicari per dare la caccia al cuoco.',
@@ -1328,17 +1472,22 @@ export const wano: OnePieceSaga = {
       affiliation: [
         {
           episode: 921,
+          chapter: 933,
+          factions: ['kyoshiro-family'],
           value: {
             it: 'Famiglia Kyoshiro, boss, cambiavalute di Orochi',
-            en: 'Kyoshiro Family, boss, Orochi’s money changer',
+            en: 'Kyoshiro family, boss, Orochi’s money changer',
           },
         },
+        // Each of his two records stands in the groups of its own name (#2017):
+        // the Scabbards and the Kozuki are on `denjiro`.
         {
           episode: 976,
           chapter: 973,
+          factions: ['kyoshiro-family'],
           value: {
-            it: 'Nove Foderi Rossi, Denjiro',
-            en: 'Nine Red Scabbards, Denjiro',
+            it: 'Famiglia Kyoshiro, boss; il samurai Denjiro',
+            en: 'Kyoshiro family, boss; the samurai Denjiro',
           },
         },
       ],
@@ -1369,9 +1518,37 @@ export const wano: OnePieceSaga = {
             en: 'Former daimyo of Hakumai; Tonoyasu of Ebisu Town',
           },
         },
+        // Chapter 953 names the family that ruled Hakumai, episode 965 only
+        // later: one entry for each, so the pair does not anchor the chapter
+        // table.
+        {
+          episode: 954,
+          chapter: 953,
+          source: 'chapter',
+          factions: ['shimotsuki-family'],
+          value: {
+            it: 'Famiglia Shimotsuki, ex daimyo di Hakumai; Tonoyasu del quartiere di Ebisu',
+            en: 'Shimotsuki family, former daimyo of Hakumai; Tonoyasu of Ebisu Town',
+          },
+        },
+        {
+          episode: 965,
+          source: 'episode',
+          factions: ['shimotsuki-family'],
+          value: {
+            it: 'Famiglia Shimotsuki, ex daimyo di Hakumai; Tonoyasu del quartiere di Ebisu',
+            en: 'Shimotsuki family, former daimyo of Hakumai; Tonoyasu of Ebisu Town',
+          },
+        },
       ],
       origin: [{ episode: 939, value: WANO }],
-      epithet: [{ episode: 939, value: { it: 'Tonoyasu', en: 'Tonoyasu' } }],
+      epithet: [
+        {
+          episode: 939,
+          chapter: 943,
+          value: { it: 'Tonoyasu', en: 'Tonoyasu' },
+        },
+      ],
     },
     // Onimaru gets no record of his own: he is named only at the reveal
     // (954), when the bridge monk turns back into Ushimaru's fox, so a
@@ -1388,14 +1565,35 @@ export const wano: OnePieceSaga = {
       affiliation: [
         {
           episode: 934,
+          chapter: 943,
           value: {
             it: 'Ponte di Oihagi, ladro di armi',
             en: 'Oihagi Bridge, robber of weapons',
           },
         },
+        // Chapter 953 names the daimyo’s family as well; the anime only at 965.
+        {
+          episode: 954,
+          source: 'episode',
+          value: {
+            it: 'Onimaru, la volpe del daimyo di Ringo, a guardia delle tombe della regione',
+            en: 'Onimaru, fox of the daimyo of Ringo, guardian of the region’s graves',
+          },
+        },
         {
           episode: 954,
           chapter: 953,
+          source: 'chapter',
+          factions: ['shimotsuki-family'],
+          value: {
+            it: 'Famiglia Shimotsuki, Onimaru, la volpe del daimyo di Ringo, a guardia delle tombe della regione',
+            en: 'Shimotsuki family, Onimaru, fox of the daimyo of Ringo, guardian of the region’s graves',
+          },
+        },
+        {
+          episode: 965,
+          source: 'episode',
+          factions: ['shimotsuki-family'],
           value: {
             it: 'Famiglia Shimotsuki, Onimaru, la volpe del daimyo di Ringo, a guardia delle tombe della regione',
             en: 'Shimotsuki family, Onimaru, fox of the daimyo of Ringo, guardian of the region’s graves',
@@ -1409,25 +1607,53 @@ export const wano: OnePieceSaga = {
     },
     'fukurokuju': {
       relationships: wanoRelationships.fukurokuju,
-      role: { it: 'Capo dell’Oniwabanshu', en: 'Leader of the Oniwabanshu' },
-      log: {
-        it: 'Guida l’Oniwabanshu, i ninja al servizio dello shogun Orochi, e lo serve da quando Orochi ha preso il potere. Shinobu era una dei suoi ninja e se n’è andata. Quando i suoi uomini sorprendono Robin a frugare in una stanza del castello durante un banchetto, le concede una sola possibilità di dire chi è e perché si trova lì, e le promette una morte rapida se dice la verità. Lei dà un nome falso, e quando i ninja la colpiscono la donna che hanno preso si sfalda: era una copia. I ninja si sparpagliano a cercare quella vera senza disturbare il banchetto.',
-        en: 'He leads the Oniwabanshu, the ninja who serve the shogun Orochi, and has served him since Orochi took power. Shinobu was one of his ninja and left. When his men catch Robin searching a room of the castle during a banquet, he gives her one chance to say who she is and why she is there, and promises her a quick death if she tells the truth. She gives a false name, and when his ninja strike, the woman they have caught falls apart: she was a double. The ninja spread out to find the real one without disturbing the banquet.',
-      },
-      status: [{ episode: 934, value: 'alive' }],
-      affiliation: [
+      role: [
         {
           episode: 934,
+          chapter: 943,
           value: {
-            it: 'Oniwabanshu di Orochi, capo',
-            en: 'Orochi Oniwabanshu, leader',
+            it: 'Capo dei Guardiani del cortile',
+            en: 'Leader of the Oniwabanshu',
           },
         },
         {
           episode: 995,
           chapter: 986,
           value: {
-            it: 'Pirati delle Cento Bestie; un tempo capo dell’Oniwabanshu di Orochi',
+            it: 'Ninja dei Pirati delle Cento Bestie',
+            en: 'Beasts Pirates ninja',
+          },
+        },
+        {
+          episode: 1025,
+          chapter: 1008,
+          value: {
+            it: 'Ninja al fianco di Orochi',
+            en: 'Ninja at Orochi’s side',
+          },
+        },
+      ],
+      log: {
+        it: 'Guida i Guardiani del cortile, i ninja al servizio dello shogun Orochi, e lo serve da quando Orochi ha preso il potere. Shinobu era una dei suoi ninja e se n’è andata. Quando i suoi uomini sorprendono Robin a frugare in una stanza del castello durante un banchetto, le concede una sola possibilità di dire chi è e perché si trova lì, e le promette una morte rapida se dice la verità. Lei dà un nome falso, e quando i ninja la colpiscono la donna che hanno preso si sfalda: era una copia. I ninja si sparpagliano a cercare quella vera senza disturbare il banchetto.',
+        en: 'He leads the Oniwabanshu, the ninja who serve the shogun Orochi, and has served him since Orochi took power. Shinobu was one of his ninja and left. When his men catch Robin searching a room of the castle during a banquet, he gives her one chance to say who she is and why she is there, and promises her a quick death if she tells the truth. She gives a false name, and when his ninja strike, the woman they have caught falls apart: she was a double. The ninja spread out to find the real one without disturbing the banquet.',
+      },
+      status: [{ episode: 934, value: 'alive' }],
+      affiliation: [
+        {
+          episode: 934,
+          chapter: 943,
+          factions: ['orochi-oniwabanshu'],
+          value: {
+            it: 'Guardiani del cortile di Orochi, capo',
+            en: 'Orochi Oniwabanshu, leader',
+          },
+        },
+        {
+          episode: 995,
+          chapter: 986,
+          factions: ['beasts-pirates'],
+          value: {
+            it: 'Pirati delle Cento Bestie; un tempo capo dei Guardiani del cortile di Orochi',
             en: 'Beasts Pirates; once leader of the Orochi Oniwabanshu',
           },
         },
@@ -1479,17 +1705,23 @@ export const wano: OnePieceSaga = {
         { episode: 948, chapter: 948, value: 'alive' },
       ],
       affiliation: [
-        // Hiyori names him a Scabbard in ch 939 / ep 936, below his record's
+        // Hiyori names him a Scabbard in ch 939 / ep 936, below his record’s
         // chapter, and he breaks out in ch 948 / ep 948: as his role.
         {
           episode: 936,
           chapter: 946,
+          factions: ['nine-red-scabbards', 'kozuki-family'],
           value: {
-            it: 'Nove Foderi Rossi; prigioniero del campo di lavoro di Udon',
-            en: 'Nine Red Scabbards; prisoner of the Udon labour camp',
+            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; prigioniero del campo di lavoro di Udon',
+            en: 'Nine Red Scabbards, retainer of the Kozuki family; prisoner of the Udon labour camp',
           },
         },
-        { episode: 948, chapter: 948, value: RED_SCABBARDS },
+        {
+          episode: 948,
+          chapter: 948,
+          factions: ['nine-red-scabbards', 'kozuki-family'],
+          value: RED_SCABBARDS,
+        },
       ],
       origin: [{ episode: 936, value: WANO }],
       epithet: [
@@ -1502,22 +1734,20 @@ export const wano: OnePieceSaga = {
     'rocks-d-xebec': {
       relationships: wanoRelationships['rocks-d-xebec'],
       role: {
-        it: 'Capitano dei Pirati di Rocks',
+        it: 'Capitano dei Pirati Rocks',
         en: 'Captain of the Rocks Pirates',
       },
       log: {
-        it: 'Un vecchio grand’ammiraglio racconta di una ciurma che quarant’anni fa metteva insieme uomini che oggi sono leggende, e del capitano che li teneva tutti sotto di sé. Voleva prendersi il mondo, e la sua storia finisce su un’isola chiamata God Valley, dove qualcuno lo ferma. Il Governo Mondiale ha fatto sparire quel nome da ogni documento.',
-        en: 'A retired fleet admiral tells of a crew that forty years ago held men who are legends today, and of the captain who kept every one of them under him. He meant to take the world, and his story ends on an island called God Valley, where somebody stopped him. The World Government struck his name out of every record it keeps.',
+        it: 'Un vecchio grand’ammiraglio racconta di una ciurma che un tempo metteva insieme uomini che oggi sono leggende, e del capitano che li teneva tutti sotto di sé. Voleva prendersi il mondo, e la sua storia finisce su un’isola chiamata God Valley, dove qualcuno lo ferma. Il Governo Mondiale ha fatto sparire quel nome da ogni documento.',
+        en: 'A retired fleet admiral tells of a crew that once held men who are legends today, and of the captain who kept every one of them under him. He meant to take the world, and his story ends on an island called God Valley, where somebody stopped him. The World Government struck his name out of every record it keeps.',
       },
       status: [{ episode: 958, chapter: 957, value: 'deceased' }],
       affiliation: [
         {
           episode: 958,
           chapter: 957,
-          value: {
-            it: 'Pirati di Rocks, capitano, quarant’anni fa',
-            en: 'Rocks Pirates, captain, forty years ago',
-          },
+          factions: ['rocks-pirates'],
+          value: { it: 'Pirati Rocks, capitano', en: 'Rocks Pirates, captain' },
         },
       ],
       // Chapter 1159 (p. 13-14): he tells Harald that God Valley is home. No
@@ -1541,12 +1771,14 @@ export const wano: OnePieceSaga = {
       },
       status: [{ episode: 960, chapter: 960, value: 'deceased' }],
       affiliation: [
+        // Dead when his record opens: a former member of all three.
         {
           episode: 960,
           chapter: 960,
+          factions: ['kozuki-family', 'whitebeard-pirates', 'roger-pirates'],
           value: {
-            it: 'Kuri, daimyo; Pirati di Barbabianca, comandante della seconda divisione; Pirati di Roger',
-            en: 'Kuri, daimyo; Whitebeard Pirates, second division commander; Roger Pirates',
+            it: 'Famiglia Kozuki, daimyo di Kuri; Pirati di Barbabianca, comandante della seconda divisione; Pirati di Roger',
+            en: 'Kozuki family, daimyo of Kuri; Whitebeard Pirates, second division commander; Roger Pirates',
           },
         },
       ],
@@ -1561,12 +1793,32 @@ export const wano: OnePieceSaga = {
       },
       status: [{ episode: 963, value: 'deceased' }],
       affiliation: [
+        // The manga’s record opens at 966, with the line below.
         {
           episode: 963,
+          source: 'episode',
           factions: ['kozuki-family'],
           value: {
             it: 'Famiglia Kozuki, moglie di Oden',
             en: 'Kozuki family, Oden’s wife',
+          },
+        },
+        {
+          episode: 964,
+          source: 'episode',
+          factions: ['kozuki-family', 'whitebeard-pirates'],
+          value: {
+            it: 'Famiglia Kozuki, moglie di Oden; un tempo a bordo con i Pirati di Barbabianca',
+            en: 'Kozuki family, Oden’s wife; once aboard with the Whitebeard Pirates',
+          },
+        },
+        {
+          episode: 966,
+          chapter: 966,
+          factions: ['kozuki-family', 'whitebeard-pirates', 'roger-pirates'],
+          value: {
+            it: 'Famiglia Kozuki, moglie di Oden; un tempo a bordo con i Pirati di Barbabianca e i Pirati di Roger',
+            en: 'Kozuki family, Oden’s wife; once aboard with the Whitebeard Pirates and the Roger Pirates',
           },
         },
       ],
@@ -1648,12 +1900,16 @@ export const wano: OnePieceSaga = {
       },
       status: [
         { episode: 970, value: 'alive' },
-        // Episode 1068 adapts chapter 1041: he and Maha take each other out.
-        { episode: 1068, chapter: 1041, value: 'deceased' },
+        // Episode 1068 shows Maha strike him dead. In chapter 1041 he only falls;
+        // chapter 1052 plans his burial.
+        { episode: 1068, chapter: 1041, source: 'episode', value: 'deceased' },
+        { episode: 1079, chapter: 1052, source: 'chapter', value: 'deceased' },
       ],
       affiliation: [
         {
           episode: 970,
+          chapter: 971,
+          factions: ['whitebeard-pirates'],
           value: {
             it: 'Pirati di Barbabianca; un tempo seguace di Oden',
             en: 'Whitebeard Pirates; once a follower of Oden',
@@ -1665,14 +1921,39 @@ export const wano: OnePieceSaga = {
     'ulti': {
       chronicle: wanoChronicles.ulti,
       relationships: wanoRelationships.ulti,
-      role: TOBIROPPO_ROLE,
+      role: [
+        { episode: 982, chapter: 980, value: TOBIROPPO_ROLE },
+        // On the cover of chapter 1146: no episode adapts it yet.
+        {
+          episode: 1180,
+          chapter: 1146,
+          source: 'chapter',
+          value: { it: 'Al seguito di Yamato', en: 'Yamato’s follower' },
+        },
+      ],
       log: {
         it: 'È una dei sei ufficiali di punta dell’Imperatore, e Page One, che la chiama sorella maggiore, è un altro. Mentre i sei aspettano di essere chiamati, litiga con il fratello e dice a Sasaki di smetterla di scherzare quando lui lo punzecchia. Quando chiede se Kaido sia stupido, gli altri la rimproverano.',
         en: 'She is one of the Emperor’s six leading officers, and Page One, who calls her his elder sister, is another. While the six wait to be called, she quarrels with her brother and tells Sasaki to stop messing around when he needles him. When she asks whether Kaido is stupid, the others turn on her.',
       },
       status: [{ episode: 982, value: 'alive' }],
       affiliation: [
-        { episode: 982, factions: ['beasts-pirates'], value: TOBIROPPO },
+        {
+          episode: 982,
+          chapter: 980,
+          factions: ['beasts-pirates'],
+          value: TOBIROPPO,
+        },
+        // On the cover of chapter 1146: no episode adapts it yet.
+        {
+          episode: 1180,
+          chapter: 1146,
+          source: 'chapter',
+          factions: ['independent'],
+          value: {
+            it: 'Al seguito di Yamato; un tempo Tobiroppo dei Pirati delle Cento Bestie',
+            en: 'Yamato’s follower; once a Beasts Pirates Tobiroppo',
+          },
+        },
       ],
       devilFruit: [
         {
@@ -1694,7 +1975,9 @@ export const wano: OnePieceSaga = {
       affiliation: [
         { episode: 982, factions: ['beasts-pirates'], value: TOBIROPPO },
         {
+          // Jinbe recognises the old agent in chapter 1017.
           episode: 1039,
+          chapter: 1017,
           factions: ['beasts-pirates'],
           value: {
             it: 'Pirati delle Cento Bestie, Tobiroppo; un tempo Cipher Pol 9',
@@ -1818,6 +2101,7 @@ export const wano: OnePieceSaga = {
         {
           episode: 985,
           chapter: 979,
+          factions: ['beasts-pirates'],
           value: {
             it: 'Pirati delle Cento Bestie, headliner',
             en: 'Beasts Pirates, headliner',
@@ -1901,6 +2185,8 @@ export const wano: OnePieceSaga = {
       affiliation: [
         {
           episode: 901,
+          chapter: 915,
+          factions: ['beasts-pirates'],
           value: {
             it: 'Pirati delle Cento Bestie, headliner di Bakura',
             en: 'Beasts Pirates, headliner in Bakura Town',
@@ -1937,6 +2223,8 @@ export const wano: OnePieceSaga = {
       affiliation: [
         {
           episode: 904,
+          chapter: 917,
+          factions: ['beasts-pirates'],
           value: {
             it: 'Pirati delle Cento Bestie, headliner di Bakura',
             en: 'Beasts Pirates, headliner in Bakura Town',
@@ -1950,8 +2238,10 @@ export const wano: OnePieceSaga = {
             en: 'Tama’s servant, tamed by one of her dango',
           },
         },
+        // Tama asks her to be her mother in chapter 1051, episode 1078.
         {
           episode: 1078,
+          chapter: 1051,
           value: {
             it: 'Accanto a O-Tama, come una madre',
             en: 'At Tama’s side, like a mother to her',
@@ -1964,10 +2254,25 @@ export const wano: OnePieceSaga = {
     'dobon': {
       relationships: wanoRelationships.dobon,
       chronicle: wanoChronicles.dobon,
-      role: {
-        it: 'Vicedirettore del campo di lavoro di Udon',
-        en: 'Vice warden of the Udon labour camp',
-      },
+      role: [
+        {
+          episode: 919,
+          chapter: 926,
+          value: {
+            it: 'Vicedirettore del campo di lavoro di Udon',
+            en: 'Vice warden of the Udon labour camp',
+          },
+        },
+        // The prisoners take the camp in chapter 949, episode 949.
+        {
+          episode: 949,
+          chapter: 949,
+          value: {
+            it: 'Ex vicedirettore del campo di lavoro di Udon',
+            en: 'Former vice warden of the Udon labour camp',
+          },
+        },
+      ],
       log: {
         it: 'È uno dei vicedirettori del campo di lavoro di Udon, un gran mangione che considera suo il magazzino del cibo. Ha le gambe fuse con la mascella inferiore di un enorme ippopotamo che fa di testa sua e a volte chiude la bocca mentre lui sta ancora parlando. I prigionieri che lo sfidano vengono inghiottiti e puniti là dentro, in quella che le sue guardie chiamano la sua stanza del massacro.',
         en: 'He is one of the vice wardens of the Udon labour camp, a big eater who takes the camp’s food store for his own. His legs are fused into the lower jaw of a huge hippo that has a will of its own and sometimes shuts its mouth while he is still talking. Prisoners who cross him are swallowed and punished inside it, in what his guards call his slaughter room.',
@@ -1977,9 +2282,20 @@ export const wano: OnePieceSaga = {
         {
           episode: 919,
           chapter: 926,
+          factions: ['beasts-pirates'],
           value: {
             it: 'Pirati delle Cento Bestie, Headliner, vicedirettore del campo di lavoro di Udon',
             en: 'Beasts Pirates, Headliner, vice warden of the Udon labour camp',
+          },
+        },
+        // The prisoners take the camp in chapter 949, episode 949.
+        {
+          episode: 949,
+          chapter: 949,
+          factions: ['beasts-pirates'],
+          value: {
+            it: 'Pirati delle Cento Bestie, Headliner; un tempo vicedirettore del campo di lavoro di Udon',
+            en: 'Beasts Pirates, Headliner; once vice warden of the Udon labour camp',
           },
         },
       ],
@@ -1989,10 +2305,25 @@ export const wano: OnePieceSaga = {
     'alpacaman': {
       relationships: wanoRelationships.alpacaman,
       chronicle: wanoChronicles.alpacaman,
-      role: {
-        it: 'Guardia del campo di lavoro di Udon',
-        en: 'Guard of the Udon labour camp',
-      },
+      role: [
+        {
+          episode: 929,
+          chapter: 934,
+          value: {
+            it: 'Guardia del campo di lavoro di Udon',
+            en: 'Guard of the Udon labour camp',
+          },
+        },
+        // The prisoners take the camp in chapter 949, episode 949.
+        {
+          episode: 949,
+          chapter: 949,
+          value: {
+            it: 'Ex guardia del campo di lavoro di Udon',
+            en: 'Former guard of the Udon labour camp',
+          },
+        },
+      ],
       log: {
         it: 'È un Gifter, una delle guardie del campo di lavoro di Udon, con il lungo collo e la testa di un alpaca al posto dei suoi. Interroga i prigionieri sputando loro addosso, e il suo sputo puzza. A chi gli risponde ricorda subito che cosa succede a chi reagisce.',
         en: 'He is a Gifter, one of the guards of the Udon labour camp, with the long neck and head of an alpaca in place of his own. He questions prisoners by spitting on them, and his spit stinks. Anyone who talks back is quickly reminded what happens to prisoners who hit back.',
@@ -2002,9 +2333,20 @@ export const wano: OnePieceSaga = {
         {
           episode: 929,
           chapter: 934,
+          factions: ['beasts-pirates'],
           value: {
             it: 'Pirati delle Cento Bestie, Gifter, guardia del campo di lavoro di Udon',
             en: 'Beasts Pirates, Gifter, guard of the Udon labour camp',
+          },
+        },
+        // The prisoners take the camp in chapter 949, episode 949.
+        {
+          episode: 949,
+          chapter: 949,
+          factions: ['beasts-pirates'],
+          value: {
+            it: 'Pirati delle Cento Bestie, Gifter; un tempo guardia del campo di lavoro di Udon',
+            en: 'Beasts Pirates, Gifter; once a guard of the Udon labour camp',
           },
         },
       ],
@@ -2014,10 +2356,25 @@ export const wano: OnePieceSaga = {
     'daifugo': {
       relationships: wanoRelationships.daifugo,
       chronicle: wanoChronicles.daifugo,
-      role: {
-        it: 'Vicedirettore del campo di lavoro di Udon',
-        en: 'Vice warden of the Udon labour camp',
-      },
+      role: [
+        {
+          episode: 929,
+          chapter: 935,
+          value: {
+            it: 'Vicedirettore del campo di lavoro di Udon',
+            en: 'Vice warden of the Udon labour camp',
+          },
+        },
+        // The prisoners take the camp in chapter 949, episode 949.
+        {
+          episode: 949,
+          chapter: 949,
+          value: {
+            it: 'Ex vicedirettore del campo di lavoro di Udon',
+            en: 'Former vice warden of the Udon labour camp',
+          },
+        },
+      ],
       log: {
         it: 'È uno dei vicedirettori del campo di lavoro di Udon, con una coda di scorpione che gli si alza alle spalle, e tiene il conto di chi ha guadagnato che cosa. Lì i prigionieri mangiano soltanto quello che il loro lavoro gli frutta, e un vecchio che mangia con i buoni di un altro per lui è un imbroglione da picchiare davanti a tutti. Vuole sapere chi gli ha passato quei buoni.',
         en: 'He is one of the vice wardens of the Udon labour camp, a scorpion’s tail rising behind him, and he keeps count of who has earned what. Prisoners there eat only what their work earns them, and to him an old man eating on someone else’s tickets is a cheater to be beaten in front of everyone. He wants to know who handed those tickets over.',
@@ -2026,14 +2383,28 @@ export const wano: OnePieceSaga = {
       affiliation: [
         {
           episode: 929,
+          chapter: 935,
+          factions: ['beasts-pirates'],
           value: {
             it: 'Pirati delle Cento Bestie, Headliner, vicedirettore del campo di lavoro di Udon',
             en: 'Beasts Pirates, Headliner, vice warden of the Udon labour camp',
           },
         },
+        // The prisoners take the camp in chapter 949, episode 949.
+        {
+          episode: 949,
+          chapter: 949,
+          factions: ['beasts-pirates'],
+          value: {
+            it: 'Pirati delle Cento Bestie, Headliner; un tempo vicedirettore del campo di lavoro di Udon',
+            en: 'Beasts Pirates, Headliner; once vice warden of the Udon labour camp',
+          },
+        },
+        // His page still gives him to the crew, unlike Speed’s.
         {
           episode: 1019,
           chapter: 1004,
+          factions: ['beasts-pirates'],
           value: {
             it: 'Pirati delle Cento Bestie, Headliner; addomesticato da O-Tama',
             en: 'Beasts Pirates, Headliner; tamed by Tama',
@@ -2046,10 +2417,25 @@ export const wano: OnePieceSaga = {
     'babanuki': {
       relationships: wanoRelationships.babanuki,
       chronicle: wanoChronicles.babanuki,
-      role: {
-        it: 'Direttore del campo di lavoro di Udon',
-        en: 'Warden of the Udon labour camp',
-      },
+      role: [
+        {
+          episode: 930,
+          chapter: 935,
+          value: {
+            it: 'Direttore del campo di lavoro di Udon',
+            en: 'Warden of the Udon labour camp',
+          },
+        },
+        // The prisoners take the camp in chapter 949, episode 949.
+        {
+          episode: 949,
+          chapter: 949,
+          value: {
+            it: 'Ex direttore del campo di lavoro di Udon',
+            en: 'Former warden of the Udon labour camp',
+          },
+        },
+      ],
       log: {
         it: 'Dirige il campo di lavoro di Udon per i Pirati delle Cento Bestie, e vicedirettori e guardie rispondono a lui. Dal petto gli spunta la testa di un elefante, e il suo starnuto esplode come una cannonata, abbastanza da scaraventare lontano un prigioniero con le manette di kairoseki. Quando arriva il suo superiore gli riferisce i guai del campo.',
         en: 'He runs the Udon labour camp for the Beasts Pirates, and the vice wardens and guards answer to him. An elephant’s head grows out of his chest, and its sneeze goes off like a cannonball, enough to throw a prisoner in Seastone cuffs across the yard. When his superior arrives, he reports the camp’s troubles to him.',
@@ -2058,17 +2444,32 @@ export const wano: OnePieceSaga = {
       affiliation: [
         {
           episode: 930,
+          chapter: 935,
+          factions: ['beasts-pirates'],
           value: {
             it: 'Pirati delle Cento Bestie, Headliner, direttore del campo di lavoro di Udon',
             en: 'Beasts Pirates, Headliner, warden of the Udon labour camp',
           },
         },
+        // The prisoners take the camp in chapter 949, episode 949.
+        {
+          episode: 949,
+          chapter: 949,
+          factions: ['beasts-pirates'],
+          value: {
+            it: 'Pirati delle Cento Bestie, Headliner; un tempo direttore del campo di lavoro di Udon',
+            en: 'Beasts Pirates, Headliner; once warden of the Udon labour camp',
+          },
+        },
+        // Tamed, he tells Queen that all is well at the camp. His page still
+        // gives him to the crew, unlike Speed’s.
         {
           episode: 953,
           chapter: 952,
+          factions: ['beasts-pirates'],
           value: {
-            it: 'Pirati delle Cento Bestie, Headliner, direttore del campo di lavoro di Udon; addomesticato da O-Tama',
-            en: 'Beasts Pirates, Headliner, warden of the Udon labour camp; tamed by Tama',
+            it: 'Pirati delle Cento Bestie, Headliner, un tempo direttore del campo di lavoro di Udon; addomesticato da O-Tama',
+            en: 'Beasts Pirates, Headliner, once warden of the Udon labour camp; tamed by Tama',
           },
         },
       ],
@@ -2078,10 +2479,25 @@ export const wano: OnePieceSaga = {
     'solitaire': {
       relationships: wanoRelationships.solitaire,
       chronicle: wanoChronicles.solitaire,
-      role: {
-        it: 'Vicedirettrice del campo di lavoro di Udon',
-        en: 'Vice warden of the Udon labour camp',
-      },
+      role: [
+        {
+          episode: 930,
+          chapter: 935,
+          value: {
+            it: 'Vicedirettrice del campo di lavoro di Udon',
+            en: 'Vice warden of the Udon labour camp',
+          },
+        },
+        // The prisoners take the camp in chapter 949, episode 949.
+        {
+          episode: 949,
+          chapter: 949,
+          value: {
+            it: 'Ex vicedirettrice del campo di lavoro di Udon',
+            en: 'Former vice warden of the Udon labour camp',
+          },
+        },
+      ],
       log: {
         it: 'È una dei vicedirettori del campo di lavoro di Udon, con sei braccia, una coda di scimmia e un casco da aviatore calato sugli occhi. Presta servizio nella torre di comando, dove sono custodite le chiavi delle manette di kairoseki dei prigionieri. Non ha pazienza per le guardie che si lasciano portare via quelle chiavi da un ladro.',
         en: 'She is one of the vice wardens of the Udon labour camp, with six arms, a monkey’s tail and a flier’s helmet pulled down over her eyes. She is posted in the Executive Tower, where the keys to the prisoners’ Seastone cuffs are kept. She has no patience for guards who let a thief walk off with them.',
@@ -2090,9 +2506,21 @@ export const wano: OnePieceSaga = {
       affiliation: [
         {
           episode: 930,
+          chapter: 935,
+          factions: ['beasts-pirates'],
           value: {
             it: 'Pirati delle Cento Bestie, Headliner, vicedirettrice del campo di lavoro di Udon',
             en: 'Beasts Pirates, Headliner, vice warden of the Udon labour camp',
+          },
+        },
+        // The prisoners take the camp in chapter 949, episode 949.
+        {
+          episode: 949,
+          chapter: 949,
+          factions: ['beasts-pirates'],
+          value: {
+            it: 'Pirati delle Cento Bestie, Headliner; un tempo vicedirettrice del campo di lavoro di Udon',
+            en: 'Beasts Pirates, Headliner; once vice warden of the Udon labour camp',
           },
         },
       ],
@@ -2105,7 +2533,7 @@ export const wano: OnePieceSaga = {
           episode: 928,
           chapter: 933,
           value: {
-            it: 'Ninja dell’Oniwabanshu di Orochi',
+            it: 'Ninja dei Guardiani del cortile di Orochi',
             en: 'Orochi Oniwabanshu ninja',
           },
         },
@@ -2136,7 +2564,7 @@ export const wano: OnePieceSaga = {
           episode: 928,
           chapter: 933,
           value: {
-            it: 'Ninja dell’Oniwabanshu di Orochi',
+            it: 'Ninja dei Guardiani del cortile di Orochi',
             en: 'Orochi Oniwabanshu ninja',
           },
         },
@@ -2167,7 +2595,7 @@ export const wano: OnePieceSaga = {
           episode: 928,
           chapter: 933,
           value: {
-            it: 'Ninja dell’Oniwabanshu di Orochi',
+            it: 'Ninja dei Guardiani del cortile di Orochi',
             en: 'Orochi Oniwabanshu ninja',
           },
         },
@@ -2194,8 +2622,8 @@ export const wano: OnePieceSaga = {
       relationships: wanoRelationships.hotei,
       chronicle: wanoChronicles.hotei,
       role: {
-        it: 'Capitano del Mimawarigumi',
-        en: 'Captain of the Mimawarigumi',
+        it: 'Samurai dei Pirati delle Cento Bestie',
+        en: 'Beasts Pirates samurai',
       },
       log: {
         it: 'Comandava il Mimawarigumi, la squadra di samurai al servizio dello shogun, e quando Kaido ha decapitato Orochi e ha offerto ai suoi uomini un posto nella sua ciurma oppure la morte, non ha avuto esitazioni. Pur di non morire con il suo signore ha messo il Mimawarigumi al servizio dell’Imperatore, e da allora la squadra di samurai fa parte dei Pirati delle Cento Bestie.',
@@ -2206,6 +2634,7 @@ export const wano: OnePieceSaga = {
         {
           episode: 995,
           chapter: 986,
+          factions: ['beasts-pirates'],
           value: {
             it: 'Pirati delle Cento Bestie; un tempo capitano del Mimawarigumi di Orochi',
             en: 'Beasts Pirates; once captain of Orochi’s Mimawarigumi',
@@ -2224,7 +2653,12 @@ export const wano: OnePieceSaga = {
       },
       status: [{ episode: 1068, value: 'unknown' }],
       affiliation: [
-        { episode: 1068, value: { it: 'Cipher Pol 0', en: 'Cipher Pol 0' } },
+        {
+          episode: 1068,
+          chapter: 1041,
+          factions: ['cp0'],
+          value: { it: 'Cipher Pol 0', en: 'Cipher Pol 0' },
+        },
       ],
     },
     'guernica': {
@@ -2237,7 +2671,12 @@ export const wano: OnePieceSaga = {
       },
       status: [{ episode: 1080, value: 'deceased' }],
       affiliation: [
-        { episode: 1080, value: { it: 'Cipher Pol 0', en: 'Cipher Pol 0' } },
+        {
+          episode: 1080,
+          chapter: 1053,
+          factions: ['cp0'],
+          value: { it: 'Cipher Pol 0', en: 'Cipher Pol 0' },
+        },
       ],
     },
     'kozuki-hiyori': {
@@ -2259,6 +2698,8 @@ export const wano: OnePieceSaga = {
       affiliation: [
         {
           episode: 910,
+          chapter: 920,
+          factions: ['kozuki-family'],
           value: {
             it: 'Famiglia Kozuki, sorella minore di Momonosuke',
             en: 'Kozuki family, Momonosuke’s younger sister',
@@ -2267,6 +2708,7 @@ export const wano: OnePieceSaga = {
         {
           episode: 935,
           chapter: 938,
+          factions: ['kozuki-family'],
           value: {
             it: 'Famiglia Kozuki, sorella minore di Momonosuke; l’oiran Komurasaki della Capitale fiorita',
             en: 'Kozuki family, Momonosuke’s younger sister; Komurasaki, oiran of the Flower Capital',
@@ -2286,8 +2728,8 @@ export const wano: OnePieceSaga = {
       relationships: wanoRelationships.denjiro,
       chronicle: wanoChronicles.denjiro,
       role: {
-        it: 'Samurai al servizio di Oden',
-        en: 'Samurai in Oden’s service',
+        it: 'Un tempo samurai al servizio di Oden',
+        en: 'Once a samurai in Oden’s service',
       },
       log: {
         it: 'Cresce per le strade della Capitale fiorita, e per tirare avanti imbroglia un bottegaio su una pentola. È amico di Kin’emon, il cui cinghiale bianco rubato si tira dietro sulla città il suo genitore gigante. È uno dei nove samurai che servirono Oden, e dalla morte del suo signore nessuno sa che fine abbia fatto.',
@@ -2298,13 +2740,20 @@ export const wano: OnePieceSaga = {
         { episode: 976, chapter: 973, value: 'alive' },
       ],
       affiliation: [
-        { episode: 960, chapter: 960, value: RED_SCABBARDS },
+        {
+          episode: 960,
+          chapter: 960,
+          factions: ['nine-red-scabbards', 'kozuki-family'],
+          value: RED_SCABBARDS,
+        },
+        // The Kyoshiro family is on `kyoshiro`, his other record (#2017).
         {
           episode: 976,
           chapter: 973,
+          factions: ['nine-red-scabbards', 'kozuki-family'],
           value: {
-            it: 'Nove Foderi Rossi; Famiglia Kyoshiro, boss',
-            en: 'Nine Red Scabbards; Kyoshiro Family, boss',
+            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; famiglia Kyoshiro, boss',
+            en: 'Nine Red Scabbards, retainer of the Kozuki family; Kyoshiro family, boss',
           },
         },
       ],
@@ -2339,6 +2788,7 @@ export const wano: OnePieceSaga = {
         {
           episode: 960,
           chapter: 960,
+          factions: ['kozuki-family'],
           value: {
             it: 'Famiglia Kozuki, ex shogun del Paese di Wano',
             en: 'Kozuki family, former shogun of Wano',
@@ -2346,6 +2796,8 @@ export const wano: OnePieceSaga = {
         },
         {
           episode: 1080,
+          chapter: 1053,
+          factions: ['kozuki-family'],
           value: {
             it: 'Famiglia Kozuki, ex shogun; Tengu Yama Hitetsu, fabbro di Amigasa',
             en: 'Kozuki family, former shogun; Tenguyama Hitetsu, swordsmith of Amigasa',
@@ -2370,8 +2822,26 @@ export const wano: OnePieceSaga = {
       },
       status: [{ episode: 954, value: 'deceased' }],
       affiliation: [
+        // The anime names his family at 965.
         {
           episode: 954,
+          source: 'episode',
+          value: { it: 'Ringo, daimyo', en: 'Ringo, daimyo' },
+        },
+        {
+          episode: 954,
+          chapter: 962,
+          source: 'chapter',
+          factions: ['shimotsuki-family'],
+          value: {
+            it: 'Ringo, daimyo; famiglia Shimotsuki',
+            en: 'Ringo, daimyo; Shimotsuki family',
+          },
+        },
+        {
+          episode: 965,
+          source: 'episode',
+          factions: ['shimotsuki-family'],
           value: {
             it: 'Ringo, daimyo; famiglia Shimotsuki',
             en: 'Ringo, daimyo; Shimotsuki family',
@@ -2380,6 +2850,7 @@ export const wano: OnePieceSaga = {
         {
           episode: 1046,
           chapter: 1023,
+          factions: ['shimotsuki-family'],
           value: {
             it: 'Ringo, daimyo; famiglia Shimotsuki, discendente di Ryuma',
             en: 'Ringo, daimyo; Shimotsuki family, descendant of Ryuma',
@@ -2403,11 +2874,14 @@ export const wano: OnePieceSaga = {
       affiliation: [
         {
           episode: 987,
+          chapter: 981,
+          factions: ['beasts-pirates'],
           value: { it: 'Pirati delle Cento Bestie', en: 'Beasts Pirates' },
         },
         {
           episode: 1002,
           chapter: 1006,
+          factions: ['beasts-pirates'],
           value: {
             it: 'Pirati delle Cento Bestie, Numbers',
             en: 'Beasts Pirates, Numbers',
@@ -2441,13 +2915,18 @@ export const wano: OnePieceSaga = {
         {
           episode: 1055,
           chapter: 1030,
+          factions: ['beasts-pirates'],
           value: {
             it: 'Pirati delle Cento Bestie, Numbers',
             en: 'Beasts Pirates, Numbers',
           },
         },
         {
-          episode: 1063,
+          // Yamato asks for his help against Kazenbo in chapter 1032, episode
+          // 1059, and he gladly agrees.
+          episode: 1059,
+          chapter: 1032,
+          factions: ['beasts-pirates'],
           value: {
             it: 'Pirati delle Cento Bestie, Numbers; al fianco di Yamato',
             en: 'Beasts Pirates, Numbers; at Yamato’s side',
@@ -2480,6 +2959,8 @@ export const wano: OnePieceSaga = {
       affiliation: [
         {
           episode: 1055,
+          chapter: 1030,
+          factions: ['kurozumi-family'],
           value: {
             it: 'Famiglia Kurozumi, creatura di Kanjuro',
             en: 'Kurozumi family, Kanjuro’s creation',
@@ -2499,9 +2980,11 @@ export const wano: OnePieceSaga = {
       affiliation: [
         {
           episode: 1060,
+          chapter: 1033,
+          factions: ['shimotsuki-family'],
           value: {
-            it: 'Villaggio di Shimotsuki, nonno di Kuina',
-            en: 'Shimotsuki Village, Kuina’s grandfather',
+            it: 'Famiglia Shimotsuki; Villaggio di Shimotsuki, nonno di Kuina',
+            en: 'Shimotsuki family; Shimotsuki Village, Kuina’s grandfather',
           },
         },
       ],

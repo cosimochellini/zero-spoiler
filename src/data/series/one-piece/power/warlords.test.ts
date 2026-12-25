@@ -319,8 +319,9 @@ const MOVES = [
     id: 'donquixote-doflamingo',
     chapter: 801,
     episode: 746,
-    before: 'Donquixote Pirates, captain; Seven Warlords; king of Dressrosa',
-    after: 'Former Warlord, under arrest',
+    before:
+      'Donquixote Pirates, captain; Seven Warlords; deposed king of Dressrosa',
+    after: 'Donquixote Pirates, captain; former Warlord, under arrest',
   },
 ]
 

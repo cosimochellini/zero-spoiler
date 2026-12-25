@@ -25,6 +25,9 @@ was viewed. A synopsis seldom gives the exact words.
   asks that the stories printing an old name change too, so all four do.
 - Between two gates in doubt, the later one.
 
+The dub evidence for the Italian names is in
+[the Dressrosa inventory](one-piece-factions-dressrosa.md#dub-evidence-for-the-italian-names).
+
 ## Gates
 
 | Faction                            | Episode | Chapter | Scene                                                               | Pages read                                                                                                                                                                                                                                                                         |
