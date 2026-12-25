@@ -5,9 +5,10 @@ saga adds its own (#2009 to #2019),
 [the East Blue saga](one-piece-factions-east-blue.md),
 [the Alabasta saga](one-piece-factions-alabasta.md),
 [the Skypiea saga](one-piece-factions-skypiea.md),
-[the Water Seven saga](one-piece-factions-water-seven.md) and
-[the Thriller Bark saga](one-piece-factions-thriller-bark.md) among them. They
-were every group of `src/i18n/dictionaries/one-piece/factions.ts` but
+[the Water Seven saga](one-piece-factions-water-seven.md),
+[the Thriller Bark saga](one-piece-factions-thriller-bark.md) and
+[the Fish-Man Island saga](one-piece-factions-fish-man-island.md) among them.
+They were every group of `src/i18n/dictionaries/one-piece/factions.ts` but
 `independent`. Read through the English One Piece MediaWiki API at the revisions
 linked below, on 2026-12-25. No manga page, anime frame, subtitle or transcript
 was viewed: a synopsis says what is told in a scene, seldom the exact words. The
@@ -464,8 +465,9 @@ and 0.
 
 ### Big Mom Pirates
 
-At the end of the anime 16 current and 1 former; of the manga (chapter 1172) 16
-and 1.
+With Bobbin, of
+[the Fish-Man Island saga](one-piece-factions-fish-man-island.md), at the end of
+the anime 17 current and 1 former; of the manga (chapter 1172) 17 and 1.
 
 | Member              | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | ------------------- | -------------: | --------------: | -------------: | --------------: |
@@ -656,7 +658,7 @@ faction's list is short, except where its saga's issue has landed:
 | Cipher Pol 0                       | Guernica, Maha, Stussy                                                                                              |
 | Revolutionary Army                 | Ginny, Hack                                                                                                         |
 | Kuja Pirates                       | Bacura, Salome                                                                                                      |
-| Big Mom Pirates                    | Bobbin, Charlotte Flampe, Charlotte Nusstorte, Napoleon, Prometheus, Randolph, Zeus                                 |
+| Big Mom Pirates                    | Charlotte Flampe, Charlotte Nusstorte, Napoleon, Prometheus, Randolph, Zeus                                         |
 | Donquixote Pirates                 | Dellinger, Lao G                                                                                                    |
 | Tontatta Kingdom                   | Wicca                                                                                                               |
 | Beasts Pirates                     | Alpacaman, Babanuki, Bao Huang, Daifugo, Dobon, Fuga, Hatcha, Holdem, Scratchmen Apoo, Sheepshead, Solitaire, Speed |
