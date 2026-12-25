@@ -3,6 +3,7 @@ import type { Entity } from '~/data/types'
 import { FACTION_LABELS } from '~/i18n/dictionaries/one-piece/factions'
 import type { Locale } from '~/i18n/locales'
 import { type Bookmark, serialiseBookmark } from '~/lib/progress/episode'
+import type { Faction } from '~/lib/view/faction'
 import type {
   FruitAlbumView,
   FruitPlateCount,
@@ -10,7 +11,6 @@ import type {
 } from '~/lib/view/fruits'
 import type {
   CharacterView,
-  Faction,
   FruitBandView,
   FruitEatersView,
   FruitFactionRef,

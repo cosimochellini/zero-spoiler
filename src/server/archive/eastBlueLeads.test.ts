@@ -4,6 +4,7 @@ import {
   chapterAtEpisode,
   episodeAtChapter,
 } from '~/data/series/one-piece/chapter-table'
+import type { LocalizedText } from '~/data/types'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { Gated } from '~/lib/progress/spoiler'
 import { recordIn } from '~/test/gates'
@@ -18,7 +19,12 @@ const { archive } = loadedSeries('one-piece')
  * each with the gate its pin opens it at.
  */
 const STEPS = [
-  { owner: 'don-krieg', en: 'Defeated, fled', episode: 29, chapter: 67 },
+  {
+    owner: 'don-krieg',
+    en: 'Krieg Pirates, admiral; defeated, fled',
+    episode: 29,
+    chapter: 67,
+  },
   { owner: 'helmeppo', en: 'Marines, sergeant', episode: 314, chapter: 432 },
 ]
 
@@ -37,7 +43,7 @@ describe('the East Blue leads’ dated steps', () => {
     },
   )
 
-  it('catches Hatchan at 386/491 and frees him at 388/493', () => {
+  it('catches Hatchan at 386/492 and frees him at 388/493', () => {
     expect(
       archive
         .datedOf(recordIn(archive, 'hatchan'), 'status')
@@ -48,7 +54,7 @@ describe('the East Blue leads’ dated steps', () => {
         ]),
     ).toStrictEqual([
       ['alive', 31, 74],
-      ['captured', 386, 491],
+      ['captured', 386, 492],
       ['alive', 388, 493],
     ])
   })
@@ -137,5 +143,58 @@ describe('the pin moved by the #2270 re-check', () => {
     expect(
       storyGate('ninjin-piiman-and-tamanegi', 'The pirates are coming'),
     ).toStrictEqual({ revealedAtEpisode: 9, revealedAtChapter: 23 })
+  })
+})
+
+/** The stories under one English title that a reader has reached. */
+function told(
+  owner: string,
+  title: string,
+  bookmark: Bookmark,
+): LocalizedText[] {
+  return archive
+    .reachedOf(
+      readerFor(archive, bookmark, 'en'),
+      recordIn(archive, owner),
+      'chronicle',
+    )
+    .filter(({ value }) => value.title.en === title)
+    .map(({ value }) => value.body)
+}
+
+/** What each reached story of the rock tells, English then Italian. */
+const rock = (bookmark: Bookmark): string[][] =>
+  told('sanji', 'The rock, and Zeff’s leg', bookmark).map(
+    ({ en, it: italian }) =>
+      [
+        en.includes('cut it off with a chain') ? 'chain' : '',
+        en.includes('his own leg and eating it') ? 'eaten' : '',
+        italian.includes('tranciarsela con una catena') ? 'chain' : '',
+        italian.includes('tagliandosi una gamba e mangiandola') ? 'eaten' : '',
+      ].filter((way) => way !== ''),
+  )
+
+describe('the stories #2009 pins or tells once a medium', () => {
+  it.each([
+    {
+      owner: 'charlotte-linlin',
+      title: 'No memory, a craving for oshiruko',
+      ep: 946,
+      ch: 947,
+    },
+    { owner: 'helmeppo', title: 'Lieutenant commander', ep: 879, ch: 903 },
+  ])('tells $owner’s “$title” at $ep / $ch', ({ ch, ep, owner, title }) => {
+    expect(told(owner, title, at('episode', ep - 1))).toHaveLength(0)
+    expect(told(owner, title, at('episode', ep))).toHaveLength(1)
+    expect(told(owner, title, at('chapter', ch - 1))).toHaveLength(0)
+    expect(told(owner, title, at('chapter', ch))).toHaveLength(1)
+  })
+
+  it('tells how Zeff loses his leg as each medium does', () => {
+    expect(rock(at('episode', 25))).toStrictEqual([])
+    expect(rock(at('episode', 26))).toStrictEqual([['chain', 'chain']])
+    expect(rock(at('chapter', 57))).toStrictEqual([])
+    expect(rock(at('chapter', 58))).toStrictEqual([['eaten', 'eaten']])
+    expect(rock(null)).toStrictEqual([])
   })
 })

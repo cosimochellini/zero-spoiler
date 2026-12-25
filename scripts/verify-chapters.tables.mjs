@@ -38,6 +38,8 @@ export const TITLES = {
     // No page of its own: the island's page describes the laboratory.
     'punk-hazard-laboratory': 'Punk Hazard',
     'supernovae': 'Super Rookie',
+    // The East Blue saga's (#2009): the wiki's apostrophe is straight.
+    'buggys-delivery': "Buggy's Delivery",
   },
   'hunter-x-hunter': {
     'beans': 'Mamen Beans',

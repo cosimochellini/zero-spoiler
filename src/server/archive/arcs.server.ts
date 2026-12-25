@@ -11,6 +11,7 @@ import type {
   ArcTileView,
   ArcView,
 } from '~/lib/view/arcs'
+import type { RecordView } from '~/lib/view/records'
 
 import { characterName, CHRONICLE_OPEN, segmentsOf } from './chronicle.server'
 import { debutsIn, firstIn, inSpan } from './debut.server'
@@ -22,7 +23,12 @@ import {
   inlineFirst,
   recordOf,
 } from './project.server'
-import { atDemoEnd, bookmarkPosition, type Reader } from './reader.server'
+import {
+  atDemoEnd,
+  bookmarkPosition,
+  drawnAsList,
+  type Reader,
+} from './reader.server'
 import { cardlessPage, type RecordPageOptions } from './recordPage.server'
 
 /**
@@ -41,7 +47,7 @@ const INLINE_ARCS = 6
 /**
  * How many tiles of an arc page's bands ship their drawings with them: the
  * debuts' first rows, and the first few of each other band. The rest come
- * by id (`loadDrawings`).
+ * by id (`loadDrawings`), where that call answers (`drawnAsList`).
  */
 const INLINE_DEBUTS = 8
 const INLINE_BAND = 3
@@ -233,14 +239,17 @@ function bandsOf(paged: PagedArc, r: Reader): ArcBands {
   )
 
   const stories = eventsIn(paged, r)
+  const asList = drawnAsList(paged.arc, r)
+  const drawn = <T extends RecordView>(open: T[], first: number): T[] =>
+    asList ? inlineFirst(open, first) : open
 
   return {
     covered: [...debuts.covered, ...places.covered, ...powers.covered].toSorted(
       (a, b) => r.threshold(a) - r.threshold(b),
     ),
-    debuts: inlineFirst(debuts.open, INLINE_DEBUTS),
-    places: inlineFirst(places.open, INLINE_BAND),
-    powers: inlineFirst(powers.open, INLINE_BAND),
+    debuts: drawn(debuts.open, INLINE_DEBUTS),
+    places: drawn(places.open, INLINE_BAND),
+    powers: drawn(powers.open, INLINE_BAND),
     stories: {
       entries: stories
         .slice(0, CHRONICLE_OPEN)

@@ -2244,6 +2244,12 @@ function countsOf(from: number, to: number): number[] {
   return Array.from({ length: to - from + 1 }, (_, index) => from + index)
 }
 
+/**
+ * Owners whose stage-6 steps two groups share, by medium: Davos's book
+ * steps are this group's, his show steps the Wall's (#1964).
+ */
+const SPLIT: Partial<Record<string, Unit>> = { 'davos-seaworth': 'chapter' }
+
 describe('Game of Thrones sixth-stage North pin table', () => {
   it.each([...new Set(PINS.map(({ owner }) => owner))])(
     'lists a row for every stage-6 entry of %s',
@@ -2251,7 +2257,13 @@ describe('Game of Thrones sixth-stage North pin table', () => {
       expect(
         pinnedSteps(PINS, owner).toSorted((a, b) => a.localeCompare(b)),
       ).toStrictEqual(
-        stageSixSteps(owner).toSorted((a, b) => a.localeCompare(b)),
+        stageSixSteps(owner)
+          .filter((step) => {
+            const unit = SPLIT[owner]
+
+            return unit === undefined || step.startsWith(unit)
+          })
+          .toSorted((a, b) => a.localeCompare(b)),
       )
     },
   )

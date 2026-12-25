@@ -6332,7 +6332,8 @@ const essos4 = {
  * Jon XI (220), Samwell V (222) and Jon XII (223). Ygritte dies at Castle
  * Black in both media (39 / 199), shot by a boy of the castle in the show
  * and by an unknown crossbowman in the books; Jojen dies at the cave in the
- * show alone (40). The books' Davos stays behind when Stannis sails north.
+ * show alone (40). The books' Davos sails north with the king; A Dance with
+ * Dragons has him leave the Wall for White Harbor (Davos I).
  */
 const wall4 = {
   // Gilly, the show
@@ -10595,6 +10596,1213 @@ const north6 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 6 (#1964), the Wall: Edd, Davos's show side, Melisandre, and the
+ * books' Selyse, Shireen and Lord of Bones at Castle Black. Ordering
+ * numbers as in `wall6` of season-1.relationships.ts. Davos's book side
+ * is the Winterfell and the North group's (#1965).
+ */
+const wall6 = {
+  // Eddison Tollett, the show.
+  edJon51: {
+    character: 'jon-snow',
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
+    summary: {
+      en: 'His friend and Lord Commander, killed by the mutineers. Edd closes Jon’s eyes, curses Alliser and wants revenge.',
+      it: 'Il suo amico e Lord Comandante, ucciso dagli ammutinati. Edd gli chiude gli occhi, maledice Alliser e vuole vendetta.',
+    },
+  },
+  edDavos51: {
+    character: 'davos-seaworth',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Stannis’s former Hand, who talks Edd out of a hopeless fight and sends him for the wildlings who owe Jon their lives.',
+      it: 'L’ex Primo Cavaliere di Stannis, che dissuade Edd da uno scontro senza speranza e lo manda a chiamare i bruti che devono la vita a Jon.',
+    },
+  },
+  edAlliser51: {
+    character: 'alliser-thorne',
+    type: { en: 'Mutineer', it: 'Ammutinato' },
+    summary: {
+      en: 'The First Ranger who led the mutiny. Most of the brothers side with Alliser.',
+      it: 'Il Primo Ranger che ha guidato l’ammutinamento. Quasi tutti i confratelli si schierano con Alliser.',
+    },
+  },
+  edTormund52: {
+    character: 'tormund',
+    type: { en: 'Wildling ally', it: 'Alleato bruto' },
+    summary: {
+      en: 'The wildling chief, whom Edd brings to Castle Black with the free folk and a giant. They take the castle almost without bloodshed.',
+      it: 'Il capo dei bruti, che Edd porta a Castello Nero con il popolo libero e un gigante. Prendono il castello quasi senza spargimento di sangue.',
+    },
+  },
+  edAlliser52: {
+    character: 'alliser-thorne',
+    type: { en: 'Mutineer', it: 'Ammutinato' },
+    summary: {
+      en: 'The First Ranger who led the mutiny, locked in the ice cells with Olly and the officers who joined him.',
+      it: 'Il Primo Ranger che ha guidato l’ammutinamento, rinchiuso nelle celle di ghiaccio con Olly e gli ufficiali che lo hanno seguito.',
+    },
+  },
+  edJon52: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'His friend and Lord Commander, whose body Edd shows to Tormund. Melisandre’s rite seems to fail, and Edd leaves the room.',
+      it: 'Il suo amico e Lord Comandante, di cui Edd mostra il corpo a Tormund. Il rito di Melisandre sembra fallire, ed Edd lascia la stanza.',
+    },
+  },
+  edJon53: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, alive again, whom Edd embraces in the yard. After hanging the mutineers, Jon hands Edd his Lord Commander’s cloak and leaves the Watch.',
+      it: 'Il suo amico, di nuovo vivo, che Edd abbraccia nel cortile. Dopo aver impiccato gli ammutinati, Jon consegna a Edd il mantello da Lord Comandante e lascia i Guardiani.',
+    },
+  },
+  edAlliser53: {
+    character: 'alliser-thorne',
+    type: { en: 'Mutineer', it: 'Ammutinato' },
+    summary: {
+      en: 'The First Ranger who led the mutiny, hanged by Jon with Olly and two officers.',
+      it: 'Il Primo Ranger che ha guidato l’ammutinamento, impiccato da Jon con Olly e due ufficiali.',
+    },
+  },
+  edJon54: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, packing to leave. Edd scolds Jon for breaking his oath and reminds him of the enemy they saw at Hardhome.',
+      it: 'Il suo amico, che prepara le sue cose per partire. Edd lo rimprovera per aver rotto il giuramento e gli ricorda il nemico visto ad Aspra Dimora.',
+    },
+  },
+  edJon55: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who rides out from Castle Black to take back Winterfell. Edd stays behind in command of the Watch.',
+      it: 'Il suo amico, che parte da Castello Nero per riprendere Grande Inverno. Edd resta al comando dei Guardiani.',
+    },
+  },
+  // Eddison Tollett, the books.
+  edJon279: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander. Jon orders Edd and another brother to hang Janos, then calls for a block and beheads Janos himself.',
+      it: 'Il Lord Comandante. Jon ordina a Edd e a un altro confratello di impiccare Janos, poi fa portare un ceppo e lo decapita di persona.',
+    },
+  },
+  edJanos279: {
+    character: 'janos-slynt',
+    type: { en: 'Condemned', it: 'Condannato' },
+    summary: {
+      en: 'The brother Edd escorts to the Lord Commander, beheaded for refusing Jon’s order.',
+      it: 'Il confratello che Edd scorta dal Lord Comandante, decapitato per aver rifiutato un ordine di Jon.',
+    },
+  },
+  edJon307: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who means to send Edd as chief steward to one of the empty castles he will man with wildlings.',
+      it: 'Il Lord Comandante, che intende mandare Edd come primo attendente in uno dei castelli vuoti che vuole presidiare con i bruti.',
+    },
+  },
+  // Davos Seaworth, the show.
+  daJon51: {
+    character: 'jon-snow',
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
+    summary: {
+      en: 'The Lord Commander, killed by his own brothers. Davos finds Jon’s body and holds a room with the brothers still loyal to Jon.',
+      it: 'Il Lord Comandante, ucciso dai suoi stessi confratelli. Davos trova il corpo di Jon e si barrica in una stanza con i confratelli ancora fedeli a Jon.',
+    },
+  },
+  daAlliser51: {
+    character: 'alliser-thorne',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The mutineer, who offers Davos safe passage south if the room gives up by sundown. Davos mocks the offer by asking for mutton for the road.',
+      it: 'Il capo degli ammutinati, che offre a Davos un passaggio sicuro verso sud se la stanza si arrenderà entro il tramonto. Davos si fa beffe dell’offerta chiedendo del montone per il viaggio.',
+    },
+  },
+  daEdd51: {
+    character: 'eddison-tollett',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'A brother loyal to Jon, whom Davos sends out for the wildlings who owe Jon their lives.',
+      it: 'Un confratello fedele a Jon, che Davos manda a chiamare i bruti che devono la vita a Jon.',
+    },
+  },
+  daMelisandre51: {
+    character: 'melisandre',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'The red priestess, who says she saw Jon fighting at Winterfell in her flames. Davos does not believe her.',
+      it: 'La sacerdotessa rossa, che dice di aver visto nelle fiamme Jon combattere a Grande Inverno. Davos non le crede.',
+    },
+  },
+  daMelisandre52: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who has lost her faith. Davos asks her to try to bring Jon back, and she agrees.',
+      it: 'La sacerdotessa rossa, che ha perso la fede. Davos le chiede di provare a riportare in vita Jon, e lei accetta.',
+    },
+  },
+  daAlliser52: {
+    character: 'alliser-thorne',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The mutineer, who orders the door battered in when Davos draws Jon’s sword. The wildlings arrive and Alliser is taken.',
+      it: 'Il capo degli ammutinati, che fa sfondare la porta quando Davos sguaina la spada di Jon. Arrivano i bruti, e Alliser viene catturato.',
+    },
+  },
+  daTormund52: {
+    character: 'tormund',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The wildling chief, who takes Castle Black from the mutineers.',
+      it: 'Il capo dei bruti, che strappa Castello Nero agli ammutinati.',
+    },
+  },
+  daJon52: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, whose body Melisandre prayed over. Nothing seemed to happen, and Davos left the room before Jon woke.',
+      it: 'Il Lord Comandante, sul cui corpo Melisandre ha pregato. Sembrava che non succedesse nulla, e Davos ha lasciato la stanza prima che Jon si risvegliasse.',
+    },
+  },
+  daJon53: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, alive again. Davos helps Jon to his feet and tells him to keep fighting, even if he fails again.',
+      it: 'Il Lord Comandante, di nuovo vivo. Davos aiuta Jon ad alzarsi e gli dice di continuare a combattere, anche a costo di fallire ancora.',
+    },
+  },
+  daMelisandre53: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who says the Lord of Light brought Jon back for a reason: Stannis was not the prince who was promised.',
+      it: 'La sacerdotessa rossa, che dice che il Signore della Luce ha riportato indietro Jon per un motivo: Stannis non era il principe promesso.',
+    },
+  },
+  daAlliser53: {
+    character: 'alliser-thorne',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The mutineer, hanged by Jon in the yard of Castle Black.',
+      it: 'Il capo degli ammutinati, impiccato da Jon nel cortile di Castello Nero.',
+    },
+  },
+  daMelisandre54: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who tells Davos that Stannis lost his battle. She will not speak of Shireen.',
+      it: 'La sacerdotessa rossa, che dice a Davos che Stannis ha perso la battaglia. Non vuole parlare di Shireen.',
+    },
+  },
+  daBrienne54: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Sansa’s sworn sword', it: 'Spada giurata di Sansa' },
+    summary: {
+      en: 'Sansa’s sworn sword, who knows Davos as one of Stannis’s men. Brienne tells him she executed Stannis for Renly’s murder.',
+      it: 'La spada giurata di Sansa, che riconosce in Davos uno degli uomini di Stannis. Brienne gli dice di aver giustiziato Stannis per l’omicidio di Renly.',
+    },
+  },
+  daStannis54: {
+    character: 'stannis-baratheon',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'The king, routed outside Winterfell. Brienne says she executed Stannis there.',
+      it: 'Il re, sconfitto fuori da Grande Inverno. Brienne dice di averlo giustiziato lì.',
+    },
+  },
+  daLyanna57: {
+    character: 'lyanna-mormont',
+    type: { en: 'Lady of Bear Island', it: 'Lady dell’Isola dell’Orso' },
+    summary: {
+      en: 'The young lady of Bear Island, whom Davos wins over with a warning about the dead. She gives Jon sixty-two men.',
+      it: 'La giovane lady dell’Isola dell’Orso, che Davos convince mettendola in guardia dai morti. Lei dà a Jon sessantadue uomini.',
+    },
+  },
+  daJon57: {
+    character: 'jon-snow',
+    type: { en: 'Leader', it: 'Comandante' },
+    summary: {
+      en: 'Jon, gathering the North against Ramsay. Davos goes with Jon and Sansa to Bear Island.',
+      it: 'Jon, che raduna il Nord contro Ramsay. Davos va con Jon e Sansa all’Isola dell’Orso.',
+    },
+  },
+  daSansa57: {
+    character: 'sansa-stark',
+    type: { en: 'Jon’s sister', it: 'Sorella di Jon' },
+    summary: {
+      en: 'Jon’s sister, at his side on Bear Island and Deepwood Motte.',
+      it: 'La sorella di Jon, al suo fianco sull’Isola dell’Orso e a Deepwood Motte.',
+    },
+  },
+  daShireen59: {
+    character: 'shireen-baratheon',
+    type: { en: 'Friend', it: 'Amica' },
+    summary: {
+      en: 'The king’s daughter. At dawn before the battle Davos finds the wooden stag he carved for her in the ashes of a pyre, and understands how she died.',
+      it: 'La figlia del re. All’alba prima della battaglia Davos trova tra le ceneri di una pira il cervo di legno che aveva intagliato per lei, e capisce come è morta.',
+    },
+  },
+  daMelisandre59: {
+    character: 'melisandre',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'The red priestess, whom Davos stares at across Winterfell’s yard with the burned stag in his hand.',
+      it: 'La sacerdotessa rossa, che Davos fissa dall’altra parte del cortile di Grande Inverno con il cervo bruciato in mano.',
+    },
+  },
+  daTormund59: {
+    character: 'tormund',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The wildling chief. The night before the battle, he and Davos agree they may each have served the wrong king.',
+      it: 'Il capo dei bruti. La notte prima della battaglia, lui e Davos ammettono di aver forse servito il re sbagliato.',
+    },
+  },
+  daJon59: {
+    character: 'jon-snow',
+    type: { en: 'Leader', it: 'Comandante' },
+    summary: {
+      en: 'Jon, who rides out alone when Ramsay kills Rickon. Davos sends the cavalry after Jon, and the knights of the Vale win the battle.',
+      it: 'Jon, che si lancia da solo quando Ramsay uccide Rickon. Davos manda la cavalleria dietro a Jon, e i cavalieri della Valle vincono la battaglia.',
+    },
+  },
+  daMelisandre60: {
+    character: 'melisandre',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'The red priestess, who admits she had Shireen burned. Davos asks Jon for leave to execute her. Jon banishes her, and Davos swears to kill her if she comes back.',
+      it: 'La sacerdotessa rossa, che ammette di aver fatto bruciare Shireen. Davos chiede a Jon il permesso di giustiziarla. Jon la bandisce, e Davos giura di ucciderla se tornerà.',
+    },
+  },
+  daShireen60: {
+    character: 'shireen-baratheon',
+    type: { en: 'Friend', it: 'Amica' },
+    summary: {
+      en: 'The king’s daughter, burned at Melisandre’s word. Davos says he loved Shireen like his own daughter.',
+      it: 'La figlia del re, bruciata per volere di Melisandre. Davos dice di aver amato Shireen come una figlia.',
+    },
+  },
+  daJon60: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'Jon, whom Davos hails King in the North with the lords in Winterfell’s hall.',
+      it: 'Jon, che Davos acclama Re del Nord insieme ai lord nella sala di Grande Inverno.',
+    },
+  },
+  // Melisandre, the show.
+  mlJon51: {
+    character: 'jon-snow',
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
+    summary: {
+      en: 'The Lord Commander, killed by the mutineers. She says she saw Jon fighting at Winterfell in her flames.',
+      it: 'Il Lord Comandante, ucciso dagli ammutinati. Lei dice di aver visto nelle fiamme Jon combattere a Grande Inverno.',
+    },
+  },
+  mlDavos52: {
+    character: 'davos-seaworth',
+    type: { en: 'Doubter', it: 'Scettico' },
+    summary: {
+      en: 'Stannis’s former Hand, who asks her to try to bring Jon back. She has lost her faith, but agrees.',
+      it: 'L’ex Primo Cavaliere di Stannis, che le chiede di provare a riportare in vita Jon. Lei ha perso la fede, ma accetta.',
+    },
+  },
+  mlJon52: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander. Melisandre washed his wounds, cut his hair and prayed over the body. Nothing seemed to happen, and she left before Jon woke.',
+      it: 'Il Lord Comandante. Melisandre gli ha lavato le ferite, gli ha tagliato i capelli e ha pregato sul corpo. Sembrava che non succedesse nulla, e se n’è andata prima che Jon si risvegliasse.',
+    },
+  },
+  mlJon53: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, alive again after her rite. Jon says he saw nothing after death. She tells him the Lord of Light brought him back for a reason.',
+      it: 'Il Lord Comandante, di nuovo vivo dopo il rito di lei. Jon dice di non aver visto nulla dopo la morte. Lei gli dice che il Signore della Luce lo ha riportato indietro per un motivo.',
+    },
+  },
+  mlStannis53: {
+    character: 'stannis-baratheon',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'The king she followed, who she now says was not the prince who was promised.',
+      it: 'Il re che ha seguito, che ora lei dice non essere il principe promesso.',
+    },
+  },
+  mlDavos54: {
+    character: 'davos-seaworth',
+    type: { en: 'Doubter', it: 'Scettico' },
+    summary: {
+      en: 'Stannis’s former Hand, who asks what became of Stannis and Shireen. She says Stannis was defeated, and will not speak of Shireen.',
+      it: 'L’ex Primo Cavaliere di Stannis, che le chiede che fine abbiano fatto Stannis e Shireen. Lei dice che Stannis è stato sconfitto, e non vuole parlare di Shireen.',
+    },
+  },
+  mlBrienne54: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'Sansa’s sworn sword, who served Renly. Brienne warns Melisandre that she does not forgive, and says she executed Stannis.',
+      it: 'La spada giurata di Sansa, che ha servito Renly. Brienne avverte Melisandre che non perdona, e dice di aver giustiziato Stannis.',
+    },
+  },
+  mlJon54: {
+    character: 'jon-snow',
+    type: { en: 'Prince who was promised', it: 'Principe promesso' },
+    summary: {
+      en: 'Jon, whom she now calls the prince who was promised. She will stay and do as he commands.',
+      it: 'Jon, che ora lei chiama il principe promesso. Resterà e farà quello che lui comanda.',
+    },
+  },
+  mlJon59: {
+    character: 'jon-snow',
+    type: { en: 'Prince who was promised', it: 'Principe promesso' },
+    summary: {
+      en: 'Jon, who orders her not to bring him back if he falls. She answers that it is for the Lord of Light to decide.',
+      it: 'Jon, che le ordina di non riportarlo in vita se dovesse cadere. Lei risponde che a decidere sarà il Signore della Luce.',
+    },
+  },
+  mlDavos59: {
+    character: 'davos-seaworth',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Stannis’s former Hand, who glares at her across Winterfell’s yard with Shireen’s burned stag in his hand.',
+      it: 'L’ex Primo Cavaliere di Stannis, che la fissa dall’altra parte del cortile di Grande Inverno con in mano il cervo bruciato di Shireen.',
+    },
+  },
+  mlDavos60: {
+    character: 'davos-seaworth',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Stannis’s former Hand, who throws Shireen’s burned stag at her feet. She admits she had Stannis give his daughter to the fire, and Davos asks Jon to execute her.',
+      it: 'L’ex Primo Cavaliere di Stannis, che le getta ai piedi il cervo bruciato di Shireen. Lei ammette di aver convinto Stannis a dare la figlia al fuoco, e Davos chiede a Jon di giustiziarla.',
+    },
+  },
+  mlJon60: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'Jon, who banishes her south and will hang her as a murderer if she returns.',
+      it: 'Jon, che la bandisce verso sud e la impiccherà come assassina se tornerà.',
+    },
+  },
+  mlShireen60: {
+    character: 'shireen-baratheon',
+    type: { en: 'Sacrifice', it: 'Sacrificio' },
+    summary: {
+      en: 'The king’s daughter, whom she burned. She tells Davos it had to be done, and that Shireen’s parents chose it too.',
+      it: 'La figlia del re, che lei ha bruciato. Dice a Davos che andava fatto, e che lo hanno scelto anche i genitori di Shireen.',
+    },
+  },
+  // Melisandre, the books.
+  mlJon275: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, whom she follows out from the king. She offers him her friendship and warns him of daggers in the dark.',
+      it: 'Il Lord Comandante, che lei segue fuori dalle stanze del re. Gli offre la propria amicizia e lo mette in guardia dai pugnali nel buio.',
+    },
+  },
+  mlMance275: {
+    character: 'mance-rayder',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'The captive wildling king, whom Stannis means to burn as a deserter.',
+      it: 'Il re dei bruti prigioniero, che Stannis vuole bruciare come disertore.',
+    },
+  },
+  mlMance282: {
+    character: 'mance-rayder',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'The wildling king, whom she burns in a cage before the free folk, with the great horn.',
+      it: 'Il re dei bruti, che lei brucia in una gabbia davanti al popolo libero, insieme al grande corno.',
+    },
+  },
+  mlJon282: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, whose archers end Mance’s burning with arrows.',
+      it: 'Il Lord Comandante, i cui arcieri pongono fine con le frecce al rogo di Mance.',
+    },
+  },
+  mlStannis282: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, whom she proclaims to the free folk as Azor Ahai reborn and their true king.',
+      it: 'Il re, che lei proclama davanti al popolo libero Azor Ahai rinato e loro vero re.',
+    },
+  },
+  mlStannis289: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, who plans to march south from the Wall. She means to stay behind at Castle Black.',
+      it: 'Il re, che si prepara a partire dalla Barriera verso sud. Lei intende restare a Castello Nero.',
+    },
+  },
+  mlJon289: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who warns that the mountain clans keep the old gods and would not welcome her. She tells him she will stay at the Wall.',
+      it: 'Il Lord Comandante, che la avverte che i clan delle montagne seguono gli antichi dèi e non la accoglierebbero. Lei gli dice che resterà alla Barriera.',
+    },
+  },
+  mlJon300: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander. She sees his sister fleeing on a dying horse and three of his rangers coming back dead, and offers to save the girl if he will take her hand.',
+      it: 'Il Lord Comandante. Lei vede la sorella di Jon fuggire su un cavallo morente e tre dei suoi ranger tornare morti, e si offre di salvare la ragazza se lui le prenderà la mano.',
+    },
+  },
+  mlMance303: {
+    character: 'mance-rayder',
+    type: { en: 'Prisoner she spared', it: 'Prigioniero risparmiato' },
+    summary: {
+      en: 'The wildling king she spared from the fire, giving his face to the Lord of Bones, who burned in his place. She wants Mance to bring Jon the girl she saw in her flames.',
+      it: 'Il re dei bruti che lei ha risparmiato dal fuoco, dando il suo volto al Lord delle Ossa, bruciato al suo posto. Vuole che Mance porti a Jon la ragazza vista nelle fiamme.',
+    },
+  },
+  mlLordOfBones303: {
+    character: 'lord-of-bones',
+    type: { en: 'Burned in his place', it: 'Bruciato al suo posto' },
+    summary: {
+      en: 'The wildling raider she burned in Mance’s place, under a glamour that gave him Mance’s face.',
+      it: 'Il razziatore bruto che lei ha bruciato al posto di Mance, sotto un incantesimo che gli dava il volto di Mance.',
+    },
+  },
+  mlJon303: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, ringed by death and enemies in her flames. When three of his rangers come back as heads on spears, she shows Jon who Mance is. He does not trust her.',
+      it: 'Il Lord Comandante, che nelle fiamme di lei appare circondato da morte e nemici. Quando tre dei suoi ranger tornano come teste infilzate su lance, lei mostra a Jon chi è Mance. Jon non si fida di lei.',
+    },
+  },
+  mlStannis303: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king she follows. Looking for Stannis in her fire, she sees only eyeless faces weeping blood.',
+      it: 'Il re che segue. Cercando Stannis nel fuoco, lei vede solo volti senza occhi che piangono sangue.',
+    },
+  },
+  mlDavos303: {
+    character: 'davos-seaworth',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'The king’s Hand, the most loyal of Stannis’s men. She keeps Davos’s son Devan at the Wall, out of the king’s war.',
+      it: 'Il Primo Cavaliere del re, il più leale tra gli uomini di Stannis. Lei tiene alla Barriera il figlio di Davos, Devan, lontano dalla guerra del re.',
+    },
+  },
+  mlAlys321: {
+    character: 'alys-karstark',
+    type: { en: 'Bride', it: 'Sposa' },
+    summary: {
+      en: 'Rickard Karstark’s daughter, whom she weds to Sigorn at Castle Black. The two leap a burning ditch together.',
+      it: 'La figlia di Rickard Karstark, che lei unisce in matrimonio a Sigorn a Castello Nero. I due saltano insieme un fossato in fiamme.',
+    },
+  },
+  mlSigorn321: {
+    character: 'sigorn',
+    type: { en: 'Groom', it: 'Sposo' },
+    summary: {
+      en: 'The new Magnar of Thenn, whom she weds to Alys Karstark.',
+      it: 'Il nuovo Magnar dei Thenn, che lei unisce in matrimonio ad Alys Karstark.',
+    },
+  },
+  mlJon341: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander. With the queen, she urges him to leave the free folk at Hardhome to their fate. After Ramsay’s letter Jon gives the rescue to Tormund and means to ride for Winterfell.',
+      it: 'Il Lord Comandante. Con la regina, lei lo esorta ad abbandonare al loro destino quelli rimasti ad Aspra Dimora. Dopo la lettera di Ramsay, Jon affida i soccorsi a Tormund e vuole partire per Grande Inverno.',
+    },
+  },
+  mlMance341: {
+    character: 'mance-rayder',
+    type: { en: 'Prisoner she spared', it: 'Prigioniero risparmiato' },
+    summary: {
+      en: 'The wildling king she spared and sent south. Ramsay Bolton’s letter to Jon claims to hold Mance in a cage.',
+      it: 'Il re dei bruti che lei ha risparmiato e mandato a sud. La lettera di Ramsay Bolton a Jon sostiene di tenere Mance in gabbia.',
+    },
+  },
+  // Selyse Baratheon, the books.
+  seJon316: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who warns her that the Nightfort is still mostly ruins and urges Eastwatch. She insists on the Nightfort.',
+      it: 'Il Lord Comandante, che la avverte che il Forte della Notte è ancora quasi tutto in rovina e le consiglia Forte Orientale. Lei insiste per il Forte della Notte.',
+    },
+  },
+  seShireen316: {
+    character: 'shireen-baratheon',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'Her daughter, who comes with her to Castle Black.',
+      it: 'Sua figlia, che la accompagna a Castello Nero.',
+    },
+  },
+  seWunWun316: {
+    character: 'wun-weg-wun-dar-wun',
+    type: { en: 'Giant', it: 'Gigante' },
+    summary: {
+      en: 'The giant at Castle Black, whose laugh frightens her party.',
+      it: 'Il gigante di Castello Nero, la cui risata spaventa il suo seguito.',
+    },
+  },
+  seStannis316: {
+    character: 'stannis-baratheon',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband the king, at war in the North.',
+      it: 'Suo marito il re, in guerra nel Nord.',
+    },
+  },
+  seAxell316: {
+    character: 'axell-florent',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, who comes with her to Castle Black.',
+      it: 'Suo zio, che viene con lei a Castello Nero.',
+    },
+  },
+  seJon325: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who brings her his bargain with Tormund. The free folk will not kneel to Stannis or take the Lord of Light, and she is angry.',
+      it: 'Il Lord Comandante, che le porta il suo accordo con Tormund. Il popolo libero non si inginocchierà a Stannis né abbraccerà il Signore della Luce, e lei è furiosa.',
+    },
+  },
+  seVal325: {
+    character: 'val',
+    type: { en: 'Dalla’s sister', it: 'Sorella di Dalla' },
+    summary: {
+      en: 'Dalla’s sister, who tells her the free folk do not kneel.',
+      it: 'La sorella di Dalla, che le dice che il popolo libero non si inginocchia.',
+    },
+  },
+  sePatrek325: {
+    character: 'patrek-of-kings-mountain',
+    type: { en: 'Knight', it: 'Cavaliere' },
+    summary: {
+      en: 'Her knight, in command of the queen’s men who guard her.',
+      it: 'Il suo cavaliere, al comando degli uomini della regina che la proteggono.',
+    },
+  },
+  seGerrick341: {
+    character: 'gerrick-kingsblood',
+    type: { en: 'King of the Wildlings', it: 'Re dei bruti' },
+    summary: {
+      en: 'A wildling of Raymun Redbeard’s line, whom she hails as King of the Wildlings and dresses in Stannis’s clothes. She betroths Gerrick’s three daughters to her knights.',
+      it: 'Un bruto della stirpe di Raymun Barbarossa, che lei proclama Re dei bruti e veste con gli abiti di Stannis. Promette in sposa le tre figlie di Gerrick ai propri cavalieri.',
+    },
+  },
+  sePatrek341: {
+    character: 'patrek-of-kings-mountain',
+    type: { en: 'Knight', it: 'Cavaliere' },
+    summary: {
+      en: 'Her knight, whom she meant to wed to Val. The giant kills Ser Patrek at Hardin’s Tower.',
+      it: 'Il suo cavaliere, che lei voleva dare in sposo a Val. Il gigante uccide ser Patrek alla Torre di Hardin.',
+    },
+  },
+  seJon341: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, whom she urges to leave the people at Hardhome to their fate. Ramsay Bolton’s letter to Jon demands her and her daughter.',
+      it: 'Il Lord Comandante, che lei esorta ad abbandonare al loro destino quelli di Aspra Dimora. La lettera di Ramsay Bolton a Jon reclama lei e sua figlia.',
+    },
+  },
+  seStannis341: {
+    character: 'stannis-baratheon',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband the king, whom Ramsay Bolton’s letter claims dead after a seven-day battle.',
+      it: 'Suo marito il re, che la lettera di Ramsay Bolton dice morto dopo una battaglia di sette giorni.',
+    },
+  },
+  // Shireen Baratheon, the books.
+  shSelyse316: {
+    character: 'selyse-baratheon',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'Her mother, who brings her to Castle Black on the way to the Nightfort.',
+      it: 'Sua madre, che la porta a Castello Nero diretta al Forte della Notte.',
+    },
+  },
+  shWunWun316: {
+    character: 'wun-weg-wun-dar-wun',
+    type: { en: 'Giant', it: 'Gigante' },
+    summary: {
+      en: 'The giant who kneels before her and the queen at Castle Black.',
+      it: 'Il gigante che si inginocchia davanti a lei e alla regina a Castello Nero.',
+    },
+  },
+  shJon316: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander of the Night’s Watch, who receives the queen’s party at Castle Black.',
+      it: 'Il Lord Comandante dei Guardiani della notte, che accoglie il seguito della regina a Castello Nero.',
+    },
+  },
+  shStannis316: {
+    character: 'stannis-baratheon',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Her father the king, at war in the North.',
+      it: 'Suo padre il re, in guerra nel Nord.',
+    },
+  },
+  shVal325: {
+    character: 'val',
+    type: { en: 'Dalla’s sister', it: 'Sorella di Dalla' },
+    summary: {
+      en: 'Dalla’s sister, who sees her greyscale and calls it death. Val wants the baby she calls Monster kept away from Shireen.',
+      it: 'La sorella di Dalla, che vede il suo morbo grigio e lo chiama morte. Val vuole che il bambino che chiama Mostro sia tenuto lontano da Shireen.',
+    },
+  },
+  // The Lord of Bones, the books: Melisandre I (303).
+  lbMance303: {
+    character: 'mance-rayder',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The King-Beyond-the-Wall. Melisandre glamoured the two of them to look like each other, and the Lord of Bones was the man who burned in the cage.',
+      it: 'Il Re oltre la Barriera. Melisandre ha dato a ciascuno dei due l’aspetto dell’altro con un incantesimo, e il Lord delle Ossa è l’uomo bruciato nella gabbia.',
+    },
+  },
+  lbMelisandre303: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who burned him in Mance’s likeness.',
+      it: 'La sacerdotessa rossa, che lo ha bruciato con le sembianze di Mance.',
+    },
+  },
+  lbJon303: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, whose archers ended his burning with arrows.',
+      it: 'Il Lord Comandante, i cui arcieri hanno posto fine con le frecce al suo rogo.',
+    },
+  },
+  lbStannis303: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king who had him burned as Mance, for desertion.',
+      it: 'Il re che lo ha fatto bruciare come Mance, per diserzione.',
+    },
+  },
+  edSam279: {
+    character: 'samwell-tarly',
+    type: { en: 'Fellow brother', it: 'Confratello' },
+    summary: {
+      en: 'The steward who kept the ravens, sent south by Jon to the Citadel with Maester Aemon and Gilly.',
+      it: 'L’attendente che si occupava dei corvi, mandato da Jon a sud alla Cittadella con maestro Aemon e Gilly.',
+    },
+  },
+  edSam307: {
+    character: 'samwell-tarly',
+    type: { en: 'Fellow brother', it: 'Confratello' },
+    summary: {
+      en: 'The steward who kept the ravens, gone south with Maester Aemon and Gilly to train as a maester.',
+      it: 'L’attendente che si occupava dei corvi, partito per il sud con maestro Aemon e Gilly per diventare maestro.',
+    },
+  },
+  mlStannis275: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king she followed north to save the Wall. She is sure Stannis is the one the prophecy foretold.',
+      it: 'Il re che ha seguito a nord per salvare la Barriera. Lei è certa che Stannis sia colui che la profezia ha annunciato.',
+    },
+  },
+  mlDavos275: {
+    character: 'davos-seaworth',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'The king’s Hand, who came north with Stannis to save the Wall.',
+      it: 'Il Primo Cavaliere del re, venuto a nord con Stannis per salvare la Barriera.',
+    },
+  },
+  mlMance321: {
+    character: 'mance-rayder',
+    type: { en: 'Prisoner she spared', it: 'Prigioniero risparmiato' },
+    summary: {
+      en: 'The wildling king she spared from the fire. She sent him south with six spearwives to find the girl she saw in her flames.',
+      it: 'Il re dei bruti che lei ha risparmiato dal fuoco. Lo ha mandato a sud con sei mogli di lancia a cercare la ragazza vista nelle fiamme.',
+    },
+  },
+  shMelisandre316: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who stayed at Castle Black when the king marched south.',
+      it: 'La sacerdotessa rossa, rimasta a Castello Nero quando il re è partito verso sud.',
+    },
+  },
+  mlDavos282: {
+    character: 'davos-seaworth',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'The king’s Hand, who came north with Stannis and has since sailed from the Wall to win White Harbor for the king.',
+      it: 'Il Primo Cavaliere del re, venuto a nord con Stannis e poi salpato dalla Barriera per conquistare Porto Bianco alla causa del re.',
+    },
+  },
+  mlDavos51: {
+    character: 'davos-seaworth',
+    type: { en: 'Doubter', it: 'Scettico' },
+    summary: {
+      en: 'Stannis’s former Hand, who asks her about Shireen when she comes back to Castle Black alone. Melisandre says nothing.',
+      it: 'L’ex Primo Cavaliere di Stannis, che le chiede di Shireen quando lei torna da sola a Castello Nero. Melisandre non risponde.',
+    },
+  },
+  mlDavos53: {
+    character: 'davos-seaworth',
+    type: { en: 'Doubter', it: 'Scettico' },
+    summary: {
+      en: 'Stannis’s former Hand, at whose plea she brought Jon back.',
+      it: 'L’ex Primo Cavaliere di Stannis, su richiesta del quale lei ha riportato in vita Jon.',
+    },
+  },
+  daJon54: {
+    character: 'jon-snow',
+    type: { en: 'Former Lord Commander', it: 'Ex Lord Comandante' },
+    summary: {
+      en: 'Jon, who has given up his command and left the Night’s Watch.',
+      it: 'Jon, che ha rinunciato al comando e ha lasciato i Guardiani della notte.',
+    },
+  },
+  edJon272: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The young steward who served Lord Commander Mormont, now Lord Commander himself.',
+      it: 'Il giovane attendente che ha servito il Lord Comandante Mormont, ora a sua volta Lord Comandante.',
+    },
+  },
+  edSam272: {
+    character: 'samwell-tarly',
+    type: { en: 'Fellow brother', it: 'Confratello' },
+    summary: {
+      en: 'Jon’s friend, a fellow steward whom Jon sent to the Citadel with Maester Aemon and Gilly.',
+      it: 'Amico di Jon, un attendente che Jon ha mandato alla Cittadella con maestro Aemon e Gilly.',
+    },
+  },
+  seStannis272: {
+    character: 'stannis-baratheon',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband the king, gone north to save the Wall.',
+      it: 'Suo marito il re, partito verso nord per salvare la Barriera.',
+    },
+  },
+  seMelisandre272: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess who converted her to the Lord of Light, gone north with the king.',
+      it: 'La sacerdotessa rossa che l’ha convertita al Signore della Luce, partita verso nord con il re.',
+    },
+  },
+  seShireen272: {
+    character: 'shireen-baratheon',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: { en: 'Her only daughter.', it: 'La sua unica figlia.' },
+  },
+  shEdric272: {
+    character: 'edric-storm',
+    type: { en: 'Playmate', it: 'Compagno di giochi' },
+    summary: {
+      en: 'King Robert’s bastard son, once her playmate on Dragonstone. Davos smuggled him away before Melisandre could burn him.',
+      it: 'Il figlio bastardo di re Robert, un tempo suo compagno di giochi a Roccia del Drago. Davos lo ha portato via di nascosto prima che Melisandre potesse bruciarlo.',
+    },
+  },
+  shSelyse272: {
+    character: 'selyse-baratheon',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'Her mother the queen, a follower of the Lord of Light.',
+      it: 'Sua madre la regina, seguace del Signore della Luce.',
+    },
+  },
+  shMelisandre272: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, gone north with the king.',
+      it: 'La sacerdotessa rossa, partita verso nord con il re.',
+    },
+  },
+  lbJon272: {
+    character: 'jon-snow',
+    type: { en: 'Crow he accused', it: 'Corvo che ha accusato' },
+    summary: {
+      en: 'The crow he took to Mance and bore witness against. Jon is now Lord Commander.',
+      it: 'Il corvo che ha portato da Mance e contro cui ha testimoniato. Ora Jon è Lord Comandante.',
+    },
+  },
+  lbJanos272: {
+    character: 'janos-slynt',
+    type: { en: 'Brother who mocked him', it: 'Confratello che lo ha deriso' },
+    summary: {
+      en: 'The brother who mocked him at Jon’s trial.',
+      it: 'Il confratello che lo ha deriso al processo di Jon.',
+    },
+  },
+  lbAlliser272: {
+    character: 'alliser-thorne',
+    type: {
+      en: 'Knight who brought him out',
+      it: 'Cavaliere che lo ha fatto testimoniare',
+    },
+    summary: {
+      en: 'The knight who brought him out as a witness against Jon.',
+      it: 'Il cavaliere che lo ha portato a testimoniare contro Jon.',
+    },
+  },
+  lbMance282: {
+    character: 'mance-rayder',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'The King-Beyond-the-Wall, taken during the parley and burned in a cage at Castle Black.',
+      it: 'Il Re oltre la Barriera, catturato durante il colloquio e bruciato in una gabbia a Castello Nero.',
+    },
+  },
+  lbJon289: {
+    character: 'jon-snow',
+    type: { en: 'Keeper', it: 'Custode' },
+    summary: {
+      en: 'The Lord Commander, into whose keeping Stannis hands him.',
+      it: 'Il Lord Comandante, alla cui custodia Stannis lo affida.',
+    },
+  },
+  lbStannis289: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, who hands him over to Jon.',
+      it: 'Il re, che lo affida a Jon.',
+    },
+  },
+  mlStannis293: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, gone south from the Wall. She stayed behind at Castle Black.',
+      it: 'Il re, partito dalla Barriera verso sud. Lei è rimasta a Castello Nero.',
+    },
+  },
+  edJon316: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who has sent Edd from Castle Black as steward and second in command of a castle he mans with wildlings.',
+      it: 'Il Lord Comandante, che ha mandato Edd via da Castello Nero come attendente e secondo in comando di un castello che presidia con i bruti.',
+    },
+  },
+  daStannis51: {
+    character: 'stannis-baratheon',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'The king, whose army the Boltons rout outside Winterfell.',
+      it: 'Il re, il cui esercito viene sbaragliato dai Bolton davanti a Grande Inverno.',
+    },
+  },
+  mlStannis51: {
+    character: 'stannis-baratheon',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'The king, whose camp she flees before his battle.',
+      it: 'Il re, dal cui campo fugge prima della battaglia.',
+    },
+  },
+  mlSelyse51: {
+    character: 'selyse-baratheon',
+    type: { en: 'Late queen', it: 'Regina defunta' },
+    summary: {
+      en: 'The queen, who hangs herself after Shireen’s burning.',
+      it: 'La regina, che si impicca dopo il rogo di Shireen.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Stage 6, beyond the Wall (#1966): the stage-6 snapshots of Meera and
+ * Jojen, ordered as `season-1.relationships.ts`'s `beyond6` block explains.
+ * Jojen's show page keeps the cards he died with in "The Children" (40).
+ * Facts from the Game of Thrones Wiki's "Home", "The Door", "Blood of My
+ * Blood" and "The Winds of Winter" and its Meera Reed page, and A Wiki of Ice
+ * and Fire's Dance chapters 4, 13 and 34.
+ */
+const beyond6 = {
+  // Meera, the show.
+  meBran52: {
+    character: 'bran-stark',
+    type: { en: 'Boy she protects', it: 'Ragazzo che protegge' },
+    summary: {
+      en: 'The boy she brought to the cave. Outside it Meera tells Bran she cannot stand waiting there while the war comes, and Bran answers that nowhere outside is safe. A child of the forest tells Meera that Bran will need her.',
+      it: 'Il ragazzo che ha portato fino alla grotta. Lì fuori Meera dice a Bran di non sopportare l’attesa mentre arriva la guerra, e Bran risponde che fuori non c’è più un posto sicuro. Una figlia della foresta dice a Meera che Bran avrà bisogno di lei.',
+    },
+  },
+  meHodor52: {
+    character: 'hodor',
+    type: { en: 'Companion', it: 'Compagno di viaggio' },
+    summary: {
+      en: 'The giant who carries Bran, and brings Bran out to her at the mouth of the cave.',
+      it: 'Il gigante che porta Bran, e che lo accompagna da lei all’ingresso della grotta.',
+    },
+  },
+  meBran55: {
+    character: 'bran-stark',
+    type: { en: 'Boy she protects', it: 'Ragazzo che protegge' },
+    summary: {
+      en: 'The boy she protects. When the dead break into the cave Meera kills a White Walker with a dragonglass spear, begs Bran to slip into Hodor, and drags Bran away from the cave on a sled.',
+      it: 'Il ragazzo che protegge. Quando i morti entrano nella grotta Meera uccide un Estraneo con una lancia di vetro di drago, supplica Bran di entrare in Hodor e trascina via Bran dalla grotta su una slitta.',
+    },
+  },
+  meHodor55: {
+    character: 'hodor',
+    type: { en: 'Former companion', it: 'Ex compagno di viaggio' },
+    summary: {
+      en: 'The giant who carried Bran. Meera shouts at Hodor to keep the door shut, and the dead kill Hodor holding it while she escapes with Bran.',
+      it: 'Il gigante che portava Bran. Meera grida a Hodor di tenere chiusa la porta, e i morti uccidono Hodor mentre la tiene e lei fugge con Bran.',
+    },
+  },
+  meSummer55: {
+    character: 'summer-direwolf',
+    type: { en: 'Bran’s direwolf', it: 'Meta-lupo di Bran' },
+    summary: {
+      en: 'Bran’s direwolf, killed by the dead in the cave.',
+      it: 'Il meta-lupo di Bran, ucciso dai morti nella grotta.',
+    },
+  },
+  meNightKing55: {
+    character: 'night-king',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The leader of the White Walkers, who marks Bran in a vision and leads the dead into the cave.',
+      it: 'Il capo degli Estranei, che marchia Bran in una visione e guida i morti dentro la grotta.',
+    },
+  },
+  meBenjen56: {
+    character: 'benjen-stark',
+    type: { en: 'Rescuer', it: 'Salvatore' },
+    summary: {
+      en: 'Bran’s uncle. As the dead close in, Benjen rides up with a burning chain and carries Meera and Bran off. A White Walker stabbed Benjen, he tells them, and the children of the forest kept him from turning.',
+      it: 'Lo zio di Bran. Mentre i morti li raggiungono, Benjen arriva a cavallo con una catena in fiamme e porta via Meera e Bran. Benjen racconta di essere stato trafitto da un Estraneo e che i figli della foresta gli hanno impedito di trasformarsi.',
+    },
+  },
+  meBran56: {
+    character: 'bran-stark',
+    type: { en: 'Boy she protects', it: 'Ragazzo che protegge' },
+    summary: {
+      en: 'The boy she protects. Meera drags Bran through the snow until she cannot go on, and says she is sorry as the dead come.',
+      it: 'Il ragazzo che protegge. Meera trascina Bran nella neve finché non ce la fa più, e gli chiede scusa mentre arrivano i morti.',
+    },
+  },
+  meBenjen60: {
+    character: 'benjen-stark',
+    type: { en: 'Rescuer', it: 'Salvatore' },
+    summary: {
+      en: 'Bran’s uncle, who leaves Bran and Meera at a weirwood near the Wall. The dead cannot pass the Wall, Benjen says, and he rides away to keep fighting for the living.',
+      it: 'Lo zio di Bran, che lascia Bran e Meera a un albero-diga vicino alla Barriera. I morti non possono passare la Barriera, spiega Benjen, e se ne va a cavallo per continuare a combattere per i vivi.',
+    },
+  },
+  meBran60: {
+    character: 'bran-stark',
+    type: { en: 'Boy she protects', it: 'Ragazzo che protegge' },
+    summary: {
+      en: 'The boy she protects. At the weirwood near the Wall Meera asks whether Bran is ready. Bran answers that the Three-Eyed Raven has to be, and touches the tree.',
+      it: 'Il ragazzo che protegge. All’albero-diga vicino alla Barriera Meera chiede a Bran se è pronto. Bran risponde che il Corvo con tre occhi deve esserlo, e tocca l’albero.',
+    },
+  },
+  // Meera, the books.
+  meBran276: {
+    character: 'bran-stark',
+    type: { en: 'Boy lord', it: 'Giovane lord' },
+    summary: {
+      en: 'The boy lord she goes north with, led by Coldhands. Bran says they must trust Coldhands, who saved Sam and Gilly from the dead.',
+      it: 'Il giovane lord con cui va a nord, guidati da Manifredde. Bran dice che devono fidarsi di Manifredde, che ha salvato Sam e Gilly dai morti.',
+    },
+  },
+  meColdhands276: {
+    character: 'coldhands',
+    type: { en: 'Guide', it: 'Guida' },
+    summary: {
+      en: 'The rider in black leading them north. Meera notes that Coldhands never eats, sleeps or breathes mist, and asks to see his face. He refuses.',
+      it: 'Il cavaliere in nero che li guida a nord. Meera nota che Manifredde non mangia, non dorme e non ha fiato che fumi, e chiede di vederne il viso. Lui rifiuta.',
+    },
+  },
+  meJojen276: {
+    character: 'jojen-reed',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, growing weak. Jojen will not eat, and tells her this is not the day he dies.',
+      it: 'Suo fratello, sempre più debole. Jojen non vuole mangiare e le dice che non è questo il giorno in cui morirà.',
+    },
+  },
+  meHodor276: {
+    character: 'hodor',
+    type: { en: 'Companion', it: 'Compagno di viaggio' },
+    summary: {
+      en: 'The giant who carries Bran north.',
+      it: 'Il gigante che porta Bran a nord.',
+    },
+  },
+  meJojen285: {
+    character: 'jojen-reed',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, too weak to climb alone. Meera helps him up the hill to the cave as the dead attack.',
+      it: 'Suo fratello, troppo debole per salire da solo. Meera lo aiuta a risalire la collina fino alla grotta mentre i morti attaccano.',
+    },
+  },
+  meBran285: {
+    character: 'bran-stark',
+    type: { en: 'Boy lord', it: 'Giovane lord' },
+    summary: {
+      en: 'The boy lord. As the dead burst from the snow, Bran waves Meera on to the cave.',
+      it: 'Il giovane lord. Quando i morti sbucano dalla neve, Bran fa cenno a Meera di correre alla grotta.',
+    },
+  },
+  meColdhands285: {
+    character: 'coldhands',
+    type: { en: 'Former guide', it: 'Ex guida' },
+    summary: {
+      en: 'The rider in black, who leads them to the cave and fights the dead outside it. The cave’s wards keep Coldhands out.',
+      it: 'Il cavaliere in nero, che li porta alla grotta e combatte i morti davanti all’ingresso. Le protezioni della grotta tengono fuori Manifredde.',
+    },
+  },
+  meHodor285: {
+    character: 'hodor',
+    type: { en: 'Companion', it: 'Compagno di viaggio' },
+    summary: {
+      en: 'The giant who carried Bran up the hill to the cave, and carries him inside it still.',
+      it: 'Il gigante che ha portato Bran su per la collina fino alla grotta, e che lì dentro lo porta ancora.',
+    },
+  },
+  meJojen306: {
+    character: 'jojen-reed',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, sad and solemn in the cave and still shaking with fits. Meera tries to keep up his spirits.',
+      it: 'Suo fratello, triste e cupo nella grotta, ancora scosso da tremiti. Meera cerca di tenergli alto il morale.',
+    },
+  },
+  meBran306: {
+    character: 'bran-stark',
+    type: { en: 'Boy lord', it: 'Giovane lord' },
+    summary: {
+      en: 'The boy lord, now learning from the last greenseer. Meera tries to keep up Bran’s spirits too.',
+      it: 'Il giovane lord, ora allievo dell’ultimo veggente verde. Meera cerca di tenere alto anche il morale di Bran.',
+    },
+  },
+  meCrow306: {
+    character: 'three-eyed-crow',
+    type: { en: 'Greenseer', it: 'Veggente verde' },
+    summary: {
+      en: 'The old man on the throne of roots, who teaches Bran.',
+      it: 'Il vecchio sul trono di radici, che fa da maestro a Bran.',
+    },
+  },
+  // Jojen, the books.
+  joBran276: {
+    character: 'bran-stark',
+    type: { en: 'Pupil', it: 'Allievo' },
+    summary: {
+      en: 'The boy he is taking north. Through Summer, Bran finds five dead men in black, and Jojen already knows they were brothers of the Night’s Watch.',
+      it: 'Il ragazzo che sta portando a nord. Attraverso Estate, Bran trova cinque uomini in nero morti, e Jojen sa già che erano confratelli dei Guardiani della notte.',
+    },
+  },
+  joMeera276: {
+    character: 'meera-reed',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister. Jojen will not eat, and tells Meera that this is not the day he dies.',
+      it: 'Sua sorella. Jojen non vuole mangiare e dice a Meera che non è questo il giorno in cui morirà.',
+    },
+  },
+  joColdhands276: {
+    character: 'coldhands',
+    type: { en: 'Guide', it: 'Guida' },
+    summary: {
+      en: 'The rider in black leading them north, who kills the men trailing them.',
+      it: 'Il cavaliere in nero che li guida a nord, e che uccide gli uomini che li seguono.',
+    },
+  },
+  joMeera285: {
+    character: 'meera-reed',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, who helps him up the hill to the cave when he is too weak to climb.',
+      it: 'Sua sorella, che lo aiuta a risalire la collina fino alla grotta quando lui è troppo debole per farcela.',
+    },
+  },
+  joBran285: {
+    character: 'bran-stark',
+    type: { en: 'Pupil', it: 'Allievo' },
+    summary: {
+      en: 'The boy he brought north, now at the cave of the last greenseer.',
+      it: 'Il ragazzo che ha portato a nord, ora alla grotta dell’ultimo veggente verde.',
+    },
+  },
+  joColdhands285: {
+    character: 'coldhands',
+    type: { en: 'Former guide', it: 'Ex guida' },
+    summary: {
+      en: 'The rider in black, who brings them to the cave and cannot enter it.',
+      it: 'Il cavaliere in nero, che li porta alla grotta e non può entrarvi.',
+    },
+  },
+  joBran306: {
+    character: 'bran-stark',
+    type: { en: 'Pupil', it: 'Allievo' },
+    summary: {
+      en: 'The boy he brought north, now learning from the last greenseer. Jojen grows sad and solemn in the cave.',
+      it: 'Il ragazzo che ha portato a nord, ora allievo dell’ultimo veggente verde. Nella grotta Jojen si fa triste e cupo.',
+    },
+  },
+  joMeera306: {
+    character: 'meera-reed',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, who tries to keep up his spirits in the cave.',
+      it: 'Sua sorella, che nella grotta cerca di tenergli alto il morale.',
+    },
+  },
+  joCrow306: {
+    character: 'three-eyed-crow',
+    type: { en: 'Greenseer', it: 'Veggente verde' },
+    summary: {
+      en: 'The old man on the throne of roots, to whom Jojen brought Bran.',
+      it: 'Il vecchio sul trono di radici, da cui Jojen ha portato Bran.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season2Relationships = {
   // Daisy, show only: shown round at her gate, in Pycelle’s bed at 13 and
   // sent to the king at 14. Her chapters only order her.
@@ -11584,6 +12792,119 @@ export const season2Relationships = {
         wall3.edSam24,
       ],
     },
+    // Stage 6, the Wall (#1964): the show from "The Red Woman" (51) to "The
+    // Door" (55); the books' Jon II (279) and Jon VII (307). See `wall6`.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.edJon51,
+        wall6.edDavos51,
+        wall6.edAlliser51,
+        wall5.edTormund48,
+        wall4.edGrenn39,
+      ],
+    },
+    {
+      episode: 52,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.edTormund52,
+        wall6.edAlliser52,
+        wall6.edJon52,
+        wall6.edDavos51,
+        wall4.edGrenn39,
+      ],
+    },
+    {
+      episode: 53,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.edJon53,
+        wall6.edAlliser53,
+        wall6.edTormund52,
+        wall6.edDavos51,
+        wall4.edGrenn39,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        wall6.edJon54,
+        wall6.edAlliser53,
+        wall6.edTormund52,
+        wall6.edDavos51,
+        wall4.edGrenn39,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 307,
+      source: 'episode',
+      value: [
+        wall6.edJon55,
+        wall6.edAlliser53,
+        wall6.edTormund52,
+        wall6.edDavos51,
+        wall4.edGrenn39,
+      ],
+    },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall6.edJon272,
+        wall6.edSam272,
+        wall3.edJeor177,
+        wall3.edCraster177,
+        wall3.edGrenn177,
+      ],
+    },
+    {
+      episode: 51,
+      chapter: 279,
+      source: 'chapter',
+      value: [
+        wall6.edJon279,
+        wall6.edJanos279,
+        wall3.edGrenn177,
+        wall3.edJeor177,
+        wall6.edSam279,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 307,
+      source: 'chapter',
+      value: [
+        wall6.edJon307,
+        wall6.edJanos279,
+        wall3.edGrenn177,
+        wall3.edJeor177,
+        wall6.edSam307,
+      ],
+    },
+    // Jon IX (316): Edd has left Castle Black, and Satin is Jon’s steward.
+    {
+      episode: 57,
+      chapter: 316,
+      source: 'chapter',
+      value: [
+        wall6.edJon316,
+        wall6.edJanos279,
+        wall3.edGrenn177,
+        wall3.edJeor177,
+        wall6.edSam307,
+      ],
+    },
   ],
   // The show's Craster beats Jon and sends the Watch away in episodes 12–13;
   // those cards wait for Gilly's gate at 15, which they name her in. The
@@ -12183,6 +13504,60 @@ export const season2Relationships = {
         wall4.lbMance217,
       ],
     },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall6.lbJon272,
+        wall6.lbJanos272,
+        wall6.lbAlliser272,
+        wall4.lbYgritte199,
+        wall4.lbMance217,
+      ],
+    },
+    // Jon III (282): Mance burns, as the reader believes until Melisandre I.
+    {
+      episode: 52,
+      chapter: 282,
+      source: 'chapter',
+      value: [
+        wall6.lbJon272,
+        wall6.lbJanos272,
+        wall6.lbAlliser272,
+        wall4.lbYgritte199,
+        wall6.lbMance282,
+      ],
+    },
+    // Jon IV (289): Stannis hands him over to Jon.
+    {
+      episode: 53,
+      chapter: 289,
+      source: 'chapter',
+      value: [
+        wall6.lbJon289,
+        wall6.lbStannis289,
+        wall6.lbMance282,
+        wall6.lbJanos272,
+        wall6.lbAlliser272,
+      ],
+    },
+    // Stage 6, the Wall (#1964): Melisandre I (303), which tells that he was
+    // the man burned in Mance's place. See `wall6`.
+    {
+      episode: 55,
+      chapter: 303,
+      source: 'chapter',
+      value: [
+        wall6.lbMance303,
+        wall6.lbMelisandre303,
+        wall6.lbJon303,
+        wall6.lbStannis303,
+        wall4.lbYgritte199,
+      ],
+    },
   ],
   'balon-greyjoy': [
     {
@@ -12716,6 +14091,87 @@ export const season2Relationships = {
         winterfell.meeHodor143,
       ],
     },
+    // Stage 6 (#1966). The show: "Home" (52), "The Door" (55), "Blood of My
+    // Blood" (56) and "The Winds of Winter" (60). The books: Bran I to III (276,
+    // 285, 306).
+    {
+      episode: 52,
+      chapter: 306,
+      source: 'episode',
+      value: [
+        beyond6.meBran52,
+        beyond6.meHodor52,
+        wall4.meJojen40,
+        wall4.meCrow40,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond6.meBran55,
+        beyond6.meHodor55,
+        beyond6.meSummer55,
+        beyond6.meNightKing55,
+        wall4.meJojen40,
+      ],
+    },
+    {
+      episode: 56,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond6.meBenjen56,
+        beyond6.meBran56,
+        beyond6.meHodor55,
+        wall4.meJojen40,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond6.meBenjen60,
+        beyond6.meBran60,
+        beyond6.meHodor55,
+        wall4.meJojen40,
+      ],
+    },
+    {
+      episode: 34,
+      chapter: 276,
+      source: 'chapter',
+      value: [
+        beyond6.meBran276,
+        beyond6.meColdhands276,
+        beyond6.meJojen276,
+        beyond6.meHodor276,
+      ],
+    },
+    {
+      episode: 56,
+      chapter: 285,
+      source: 'chapter',
+      value: [
+        beyond6.meJojen285,
+        beyond6.meBran285,
+        beyond6.meColdhands285,
+        beyond6.meHodor285,
+      ],
+    },
+    {
+      episode: 52,
+      chapter: 306,
+      source: 'chapter',
+      value: [
+        beyond6.meJojen306,
+        beyond6.meBran306,
+        beyond6.meCrow306,
+        beyond6.meHodor285,
+      ],
+    },
   ],
   'jojen-reed': [
     {
@@ -12822,6 +14278,26 @@ export const season2Relationships = {
         wall4.joColdhands200,
         bran3.joMeera153,
       ],
+    },
+    // Stage 6 (#1966), the books' alone: Bran I to III (276, 285, 306). His show
+    // page keeps the cards he died with in "The Children" (40).
+    {
+      episode: 34,
+      chapter: 276,
+      source: 'chapter',
+      value: [beyond6.joBran276, beyond6.joMeera276, beyond6.joColdhands276],
+    },
+    {
+      episode: 56,
+      chapter: 285,
+      source: 'chapter',
+      value: [beyond6.joMeera285, beyond6.joBran285, beyond6.joColdhands285],
+    },
+    {
+      episode: 52,
+      chapter: 306,
+      source: 'chapter',
+      value: [beyond6.joBran306, beyond6.joMeera306, beyond6.joCrow306],
     },
   ],
   'ramsay-snow': [
@@ -14331,6 +15807,192 @@ export const season2Relationships = {
         wall4.mlDavos207,
       ],
     },
+    // Stage 6, the Wall (#1964): the show from "The Red Woman" (51) to "The
+    // Winds of Winter" (60); the books from Jon I (275) to Jon XIII (341),
+    // with her own Melisandre I (303). See `wall6`.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.mlJon51,
+        wall6.mlStannis51,
+        wall6.mlDavos51,
+        wall5.mlShireen49,
+        wall6.mlSelyse51,
+      ],
+    },
+    {
+      episode: 52,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.mlDavos52,
+        wall6.mlJon52,
+        wall6.mlStannis51,
+        wall5.mlShireen49,
+        wall6.mlSelyse51,
+      ],
+    },
+    {
+      episode: 53,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.mlJon53,
+        wall6.mlStannis53,
+        wall6.mlDavos53,
+        wall5.mlShireen49,
+        wall6.mlSelyse51,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        wall6.mlDavos54,
+        wall6.mlBrienne54,
+        wall6.mlJon54,
+        wall6.mlStannis53,
+        wall5.mlShireen49,
+      ],
+    },
+    {
+      episode: 59,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.mlJon59,
+        wall6.mlDavos59,
+        wall6.mlBrienne54,
+        wall6.mlStannis53,
+        wall5.mlShireen49,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.mlDavos60,
+        wall6.mlJon60,
+        wall6.mlShireen60,
+        wall6.mlStannis53,
+        wall6.mlBrienne54,
+      ],
+    },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall6.mlStannis275,
+        wall5.mlJon231,
+        wall5.mlMance231,
+        wall5.mlAemon261,
+        wall6.mlDavos275,
+      ],
+    },
+    {
+      episode: 51,
+      chapter: 275,
+      source: 'chapter',
+      value: [
+        wall6.mlJon275,
+        wall6.mlMance275,
+        wall6.mlStannis275,
+        wall6.mlDavos275,
+        wall5.mlAemon261,
+      ],
+    },
+    {
+      episode: 52,
+      chapter: 282,
+      source: 'chapter',
+      value: [
+        wall6.mlMance282,
+        wall6.mlJon282,
+        wall6.mlStannis282,
+        wall6.mlDavos282,
+        wall5.mlAemon261,
+      ],
+    },
+    {
+      episode: 53,
+      chapter: 289,
+      source: 'chapter',
+      value: [
+        wall6.mlStannis289,
+        wall6.mlJon289,
+        wall6.mlMance282,
+        wall6.mlDavos282,
+        wall5.mlAemon261,
+      ],
+    },
+    // Jon V (293): Stannis has gone south, and she has stayed at Castle Black.
+    {
+      episode: 53,
+      chapter: 293,
+      source: 'chapter',
+      value: [
+        wall6.mlStannis293,
+        wall6.mlJon289,
+        wall6.mlMance282,
+        wall6.mlDavos282,
+        wall5.mlAemon261,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 300,
+      source: 'chapter',
+      value: [
+        wall6.mlJon300,
+        wall6.mlStannis293,
+        wall6.mlMance282,
+        wall6.mlDavos282,
+        wall5.mlAemon261,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 303,
+      source: 'chapter',
+      value: [
+        wall6.mlMance303,
+        wall6.mlLordOfBones303,
+        wall6.mlJon303,
+        wall6.mlStannis303,
+        wall6.mlDavos303,
+      ],
+    },
+    {
+      episode: 57,
+      chapter: 321,
+      source: 'chapter',
+      value: [
+        wall6.mlAlys321,
+        wall6.mlSigorn321,
+        wall6.mlJon303,
+        wall6.mlMance321,
+        wall6.mlStannis303,
+      ],
+    },
+    {
+      episode: 57,
+      chapter: 341,
+      source: 'chapter',
+      value: [
+        wall6.mlJon341,
+        wall6.mlMance341,
+        wall6.mlAlys321,
+        wall6.mlSigorn321,
+        wall6.mlStannis303,
+      ],
+    },
   ],
   'davos-seaworth': [
     {
@@ -14653,6 +16315,93 @@ export const season2Relationships = {
         north6.dvStannis281,
       ],
     },
+    // Stage 6, the Wall (#1964): the show from "The Red Woman" (51) to "The
+    // Winds of Winter" (60). His book side is the North group's (#1965).
+    // See `wall6`.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.daJon51,
+        wall6.daAlliser51,
+        wall6.daEdd51,
+        wall6.daMelisandre51,
+        wall6.daStannis51,
+      ],
+    },
+    {
+      episode: 52,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.daMelisandre52,
+        wall6.daAlliser52,
+        wall6.daTormund52,
+        wall6.daJon52,
+        wall6.daEdd51,
+      ],
+    },
+    {
+      episode: 53,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.daJon53,
+        wall6.daMelisandre53,
+        wall6.daAlliser53,
+        wall6.daTormund52,
+        wall6.daEdd51,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        wall6.daMelisandre54,
+        wall6.daBrienne54,
+        wall6.daStannis54,
+        wall6.daJon54,
+        wall5.daShireen49,
+      ],
+    },
+    {
+      episode: 57,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.daLyanna57,
+        wall6.daJon57,
+        wall6.daSansa57,
+        wall6.daMelisandre54,
+        wall5.daShireen49,
+      ],
+    },
+    {
+      episode: 59,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.daShireen59,
+        wall6.daMelisandre59,
+        wall6.daTormund59,
+        wall6.daJon59,
+        wall6.daLyanna57,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.daMelisandre60,
+        wall6.daShireen60,
+        wall6.daJon60,
+        wall6.daTormund59,
+        wall6.daLyanna57,
+      ],
+    },
   ],
   // He opens deceased in both media.
   'cressen': [
@@ -14817,6 +16566,52 @@ export const season2Relationships = {
       source: 'episode',
       value: [wall5.selShireen49, wall5.selStannis49, wall5.selMelisandre49],
     },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [wall6.seStannis272, wall6.seMelisandre272, wall6.seShireen272],
+    },
+    // Stage 6, the Wall (#1964): the books' Jon IX (316), Jon XI (325) and
+    // Jon XIII (341), at Castle Black. See `wall6`.
+    {
+      episode: 57,
+      chapter: 316,
+      source: 'chapter',
+      value: [
+        wall6.seJon316,
+        wall6.seShireen316,
+        wall6.seWunWun316,
+        wall6.seStannis316,
+        wall6.seAxell316,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 325,
+      source: 'chapter',
+      value: [
+        wall6.seJon325,
+        wall6.seVal325,
+        wall6.sePatrek325,
+        wall6.seShireen316,
+        wall6.seStannis316,
+      ],
+    },
+    {
+      episode: 57,
+      chapter: 341,
+      source: 'chapter',
+      value: [
+        wall6.seGerrick341,
+        wall6.sePatrek341,
+        wall6.seJon341,
+        wall6.seStannis341,
+        wall6.seShireen316,
+      ],
+    },
   ],
   'shireen-baratheon': [
     {
@@ -14910,6 +16705,46 @@ export const season2Relationships = {
         wall5.shiSelyse49,
         wall5.shiDavos49,
         wall5.shiGilly42,
+      ],
+    },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall6.shEdric272,
+        wall6.shSelyse272,
+        wall6.shMelisandre272,
+        stormlands.shiStannis,
+        dragonstone3.shiCressenDead180,
+      ],
+    },
+    // Stage 6, the Wall (#1964): the books' Jon IX (316) and Jon XI (325).
+    // See `wall6`.
+    {
+      episode: 57,
+      chapter: 316,
+      source: 'chapter',
+      value: [
+        wall6.shSelyse316,
+        wall6.shWunWun316,
+        wall6.shJon316,
+        wall6.shStannis316,
+        wall6.shMelisandre316,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 325,
+      source: 'chapter',
+      value: [
+        wall6.shVal325,
+        wall6.shSelyse316,
+        wall6.shWunWun316,
+        wall6.shJon316,
+        wall6.shStannis316,
       ],
     },
   ],

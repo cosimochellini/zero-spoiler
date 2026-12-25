@@ -63,9 +63,13 @@ describe('the faction tags', () => {
   })
 
   it('use every id the vocabulary labels', () => {
-    // A label no eater is tagged with and no body of power goes by is a group
+    // A label nobody is tagged with and no body of power goes by is a group
     // the archive does not need.
-    const used = new Set(ENTRIES.flatMap(({ entry }) => entry.factions ?? []))
+    const used = new Set(
+      Object.values(CHARACTER_DOSSIERS)
+        .flatMap(({ affiliation }) => affiliation)
+        .flatMap(({ factions = [] }) => factions),
+    )
     for (const { id } of BODIES) {
       used.add(id)
     }

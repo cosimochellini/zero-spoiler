@@ -894,23 +894,53 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'varys',
     ],
   },
-  { group: 'The Wall', issue: '#1964', owners: [] },
+  {
+    group: 'The Wall',
+    issue: '#1964',
+    // Davos's book side is the Winterfell and the North group's (#1965),
+    // which adds his book steps without a row of its own.
+    owners: [
+      'alliser-thorne',
+      'alys-karstark',
+      'bowen-marsh',
+      'cotter-pyke',
+      'davos-seaworth',
+      'denys-mallister',
+      'eddison-tollett',
+      'gerrick-kingsblood',
+      'ghost-direwolf',
+      'janos-slynt',
+      'jon-snow',
+      'leathers',
+      'lord-of-bones',
+      'mance-rayder',
+      'melisandre',
+      'olly',
+      'othell-yarwyck',
+      'patrek-of-kings-mountain',
+      'selyse-baratheon',
+      'shireen-baratheon',
+      'sigorn',
+      'tormund',
+      'val',
+      'wun-weg-wun-dar-wun',
+    ],
+  },
   {
     group: 'Winterfell and the North',
     issue: '#1965',
     // Theon's show side from "Book of the Stranger" (54) and Asha's show
     // side are the Meereen and Iron Islands groups' (#1968, #1970);
     // Brienne's and Podrick's show side from "The Broken Man" (57) the
-    // Riverlands group's (#1970). Davos and Stannis step here in the books'
-    // North chapters only; should the Wall's row (#1964) list them, they
-    // sit there alone, as the first group's.
+    // Riverlands group's (#1970). Davos's book steps are this group's, but
+    // he is listed in the Wall's row (#1964), the first group's; Stannis
+    // steps here in the books' North chapters only.
     owners: [
       'arnolf-karstark',
       'asha-greyjoy',
       'barbrey-dustin',
       'big-walder-frey',
       'brienne-of-tarth',
-      'davos-seaworth',
       'harald-karstark',
       'jeyne-poole',
       'little-walder-frey',
@@ -934,7 +964,21 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'yohn-royce',
     ],
   },
-  { group: 'Beyond the Wall', issue: '#1966', owners: [] },
+  {
+    group: 'Beyond the Wall',
+    issue: '#1966',
+    owners: [
+      'benjen-stark',
+      'bran-stark',
+      'coldhands',
+      'hodor',
+      'jojen-reed',
+      'meera-reed',
+      'night-king',
+      'summer-direwolf',
+      'three-eyed-crow',
+    ],
+  },
   { group: 'Braavos', issue: '#1967', owners: [] },
   { group: 'Meereen and the Dothraki', issue: '#1968', owners: [] },
   { group: 'Tyrion’s road and the Golden Company', issue: '#1969', owners: [] },
