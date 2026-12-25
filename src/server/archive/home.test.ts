@@ -5,7 +5,7 @@ import { LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { Gated } from '~/lib/progress/spoiler'
 import type { ArcStory } from '~/lib/view/arcs'
-import type { HomeStory } from '~/lib/view/records'
+import type { HomeStory, HomeView } from '~/lib/view/records'
 import { ownerIds } from '~/test/fixtures'
 import { bookmarkAt, type Unit } from '~/test/gates'
 import { LOADED_SERIES, loadedSeries, ONE_PIECE_LOADED } from '~/test/series'
@@ -286,6 +286,43 @@ describe('a scene several chronicles tell (#2245)', () => {
     },
     15_000,
   )
+})
+
+/** One Piece's home page at an episode, with these stories in place of its own. */
+const homeTelling = (stories: FiledStory[], episode: number): HomeView =>
+  homePage(
+    readerFor({ ...archive, stories }, bookmarkAt('episode', episode), 'en'),
+  )
+
+// Zou opens at episode 751 and Whole Cake Island at 783. Of the leads first met
+// in Zou, Carrot and Wanda are met by 754, and none before 753.
+describe('an arc its stories say little of', () => {
+  it('reads the arc before, and its leads, while it has no story', () => {
+    const home = homeTelling(
+      [planted('usopp', 'A walk', '[[wanda]] walks.')],
+      783,
+    )
+
+    expect(home.saga.id).toBe('whole-cake-island-arc')
+    expect(home.before).toBe(true)
+    expect(home.stories.map(({ title }) => title)).toStrictEqual(['A walk'])
+    expect(home.cast.map(({ id }) => id)).toStrictEqual(['wanda'])
+  })
+
+  it('falls back to its leads met so far when no story names one', () => {
+    const home = homeTelling([planted('usopp', 'A walk', 'He walks.')], 754)
+
+    expect(home.before).toBe(false)
+    expect(home.stories).toHaveLength(1)
+    expect(home.cast.map(({ id }) => id)).toStrictEqual(['carrot', 'wanda'])
+  })
+
+  it('leaves the cast off while no lead is named or met', () => {
+    const home = homeTelling([], 752)
+
+    expect(home.saga.id).toBe('zou-arc')
+    expect(home.cast).toStrictEqual([])
+  })
 })
 
 /** A character as an archive files it, or the test is wrong. */

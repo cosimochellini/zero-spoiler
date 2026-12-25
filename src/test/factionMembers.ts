@@ -33,6 +33,45 @@ export type FactionGate = [id: string, episode: null | number, chapter: number]
  */
 export type FactionMember = [id: string, episodes: number[], chapters: number[]]
 
+/** What one saga's characters add to the factions of its series (#2009). */
+export interface SagaFactionPins {
+  /** The groups the saga's characters add. */
+  gates: FactionGate[]
+  /** Who they add to each group, one of these or one filed before. */
+  members: Record<string, FactionMember[]>
+  /** Where a group is drawn again: the episode and the chapter of each stage. */
+  redrawn: Record<string, [episode: number, chapter: number][]>
+}
+
+/** Every saga's members in one table, each group's lists joined. */
+export function joinedMembers(
+  tables: Record<string, FactionMember[]>[],
+): Record<string, FactionMember[]> {
+  const joined: Record<string, FactionMember[]> = {}
+  const rows = tables.flatMap((table) => Object.entries(table))
+  for (const [id, members] of rows) {
+    joined[id] = [...(joined[id] ?? []), ...members]
+  }
+  return joined
+}
+
+/**
+ * Current / former / covered members at a medium's end, by the pins: who
+ * changed side an odd number of times is still in, and nobody is covered.
+ */
+export function pinnedCounts(
+  members: Record<string, FactionMember[]>,
+  unit: FactionUnit,
+): Record<string, string> {
+  return Object.fromEntries(
+    Object.entries(members).map(([id, list]) => {
+      const told = Object.values(pinnedIn(list, unit))
+      const current = told.filter((counts) => counts.length % 2 === 1).length
+      return [id, `${String(current)}/${String(told.length - current)}/0`]
+    }),
+  )
+}
+
 /** A reader of the archive at one count of one medium. */
 export function readerOf(
   archive: SeriesArchive,

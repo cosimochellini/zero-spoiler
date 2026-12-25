@@ -106,6 +106,7 @@ export const season6: ThronesSaga = {
     // through Leathers (A Wiki of Ice and Fire, Chapters 35 and 39 and Wun
     // Weg Wun Dar Wun).
     'wun-weg-wun-dar-wun': {
+      relationships: season6Relationships['wun-weg-wun-dar-wun'], // #1964
       chronicle: season6Chronicles['wun-weg-wun-dar-wun'], // #1973
       role: {
         it: 'Gigante condotto a Castello Nero da Jon Snow',
@@ -133,6 +134,7 @@ export const season6: ThronesSaga = {
     // makes him master-at-arms over Bowen Marsh's objection (A Wiki of Ice
     // and Fire, Chapters 35 and 39 and Leathers).
     'leathers': {
+      relationships: season6Relationships.leathers, // #1964
       chronicle: season6Chronicles.leathers, // #1973
       role: {
         it: 'Maestro d’armi di Castello Nero',
@@ -160,6 +162,7 @@ export const season6: ThronesSaga = {
     // Sigorn, the match Jon makes for her, with Melisandre presiding (A Wiki
     // of Ice and Fire, Chapters 44 and 49 and Alys Karstark).
     'alys-karstark': {
+      relationships: season6Relationships['alys-karstark'], // #1964
       chronicle: season6Chronicles['alys-karstark'], // #1973
       role: {
         it: 'Figlia di Rickard Karstark, moglie di Sigorn',
@@ -186,6 +189,7 @@ export const season6: ThronesSaga = {
     // burning trench with her (A Wiki of Ice and Fire, Chapters 21 and 49
     // and Sigorn).
     'sigorn': {
+      relationships: season6Relationships.sigorn, // #1964
       chronicle: season6Chronicles.sigorn, // #1973
       role: {
         it: 'Magnar di Thenn, marito di Alys Karstark',
@@ -213,6 +217,7 @@ export const season6: ThronesSaga = {
     // followed Stannis north (A Wiki of Ice and Fire, Chapters 44 and 49 and
     // Patrek of King's Mountain).
     'patrek-of-kings-mountain': {
+      relationships: season6Relationships['patrek-of-kings-mountain'], // #1964
       chronicle: season6Chronicles['patrek-of-kings-mountain'], // #1973
       role: {
         it: 'Cavaliere al servizio della regina Selyse',
@@ -246,6 +251,7 @@ export const season6: ThronesSaga = {
     // scoffs (A Wiki of Ice and Fire, Chapters 58 and 69 and Gerrick
     // Kingsblood).
     'gerrick-kingsblood': {
+      relationships: season6Relationships['gerrick-kingsblood'], // #1964
       chronicle: season6Chronicles['gerrick-kingsblood'], // #1973
       role: {
         it: 'Bruto che la regina Selyse proclama Re dei bruti',
@@ -557,6 +563,7 @@ export const season6: ThronesSaga = {
     // wiki says the episode leaves it unclear, and only the "Inside the
     // Episode" featurette states it.
     'night-king': {
+      relationships: season6Relationships['night-king'], // #1966
       role: {
         it: 'Capo degli Estranei e dell’esercito dei morti',
         en: 'Leader of the White Walkers and the army of the dead',

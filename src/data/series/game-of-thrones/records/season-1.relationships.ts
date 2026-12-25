@@ -25397,7 +25397,7 @@ const wall4 = {
   },
   brJojen40: {
     character: 'jojen-reed',
-    type: { en: 'Greenseer', it: 'Veggente verde' },
+    type: { en: 'Late greenseer', it: 'Defunto veggente verde' },
     summary: {
       en: 'The Reed boy who led him north. At the great heart tree the dead drag Jojen down and stab him, and Meera cuts his throat to spare him before a child of the forest burns his body.',
       it: 'Il ragazzo dei Reed che lo ha guidato a nord. Presso il grande albero del cuore i morti trascinano a terra Jojen e lo trafiggono, e Meera gli taglia la gola per pietà prima che una figlia della foresta ne bruci il corpo.',
@@ -25487,7 +25487,7 @@ const wall4 = {
   },
   hoJojen40: {
     character: 'jojen-reed',
-    type: { en: 'Companion', it: 'Compagno' },
+    type: { en: 'Late companion', it: 'Defunto compagno' },
     summary: {
       en: 'The Reed boy who joined them on the road north. The dead stab him at the heart tree, and Meera ends his life.',
       it: 'Il ragazzo dei Reed che si è unito a loro lungo la strada verso nord. Presso l’albero del cuore i morti lo trafiggono, e Meera pone fine alla sua vita.',
@@ -30292,7 +30292,7 @@ const wall5 = {
     type: { en: 'Master’s friend', it: 'Amico del padrone' },
     summary: {
       en: 'Jon’s friend. When two brothers beat Sam for defending Gilly, Ghost comes to their rescue.',
-      it: 'L’amico di Jon. Quando due confratelli picchiano Sam che difende Gilly, Ghost accorre in loro aiuto.',
+      it: 'L’amico di Jon. Quando due confratelli picchiano Sam che difende Gilly, Spettro accorre in loro aiuto.',
     },
   },
   ghJon50: {
@@ -32966,6 +32966,1687 @@ const kingsLanding6 = {
     summary: {
       en: 'The queen mother. Varys expects her to blame the Tyrells for Kevan’s death.',
       it: 'La regina madre. Varys si aspetta che dia la colpa ai Tyrell per la morte di Kevan.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Stage 6 (#1964), the Wall. The show: Castle Black after the mutiny, "The
+ * Red Woman" (51) to "Book of the Stranger" (54) and "The Door" (55), then
+ * Jon's march on Winterfell to "The Winds of Winter" (60). The books: Jon's
+ * A Dance with Dragons chapters, Jon I (275) to Jon XIII (341), and
+ * Melisandre I (303). A show entry is ordered by the Dance chapter its
+ * episode adapts for these scenes (341, Jon XIII, for "Book of the
+ * Stranger" 54; 307, Jon VII, for "The Door" 55), otherwise past the books
+ * at 344; a book entry by the season-6 episode at the same point of the
+ * stage, as the Wall's filing ordered its steps (#1947). Sources: the Game
+ * of Thrones Wiki's season-6 episode pages and A Wiki of Ice and Fire's
+ * Dance chapter pages (docs/content-provenance/game-of-thrones-relationships.json).
+ */
+const wall6 = {
+  // Jon Snow, the show.
+  jnDavos53: {
+    character: 'davos-seaworth',
+    type: { en: 'Knight', it: 'Cavaliere' },
+    summary: {
+      en: 'Stannis’s former Hand, at Jon’s side when he wakes on the table. Davos tells Jon to get up and keep fighting, even if he fails again.',
+      it: 'L’ex Primo Cavaliere di Stannis, accanto a Jon quando si risveglia sul tavolo. Davos gli dice di rialzarsi e continuare a combattere, anche a costo di fallire di nuovo.',
+    },
+  },
+  jnMelisandre53: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess whose rite brought him back. She asks what Jon saw after death, and he answers nothing. She now believes the Lord of Light brought Jon back for a reason.',
+      it: 'La sacerdotessa rossa il cui rito lo ha riportato in vita. Gli chiede che cosa abbia visto dopo la morte, e Jon risponde nulla. Ora lei crede che il Signore della Luce lo abbia riportato indietro per uno scopo.',
+    },
+  },
+  jnAlliser53: {
+    character: 'alliser-thorne',
+    type: { en: 'Mutineer', it: 'Ammutinato' },
+    summary: {
+      en: 'The First Ranger who led the brothers who killed him. Jon hangs Alliser for the mutiny. On the gallows Alliser says he had to betray either his Lord Commander or the Watch.',
+      it: 'Il Primo Ranger che ha guidato i confratelli che lo hanno ucciso. Jon fa impiccare Alliser per l’ammutinamento. Sul patibolo Alliser dice che doveva tradire o il suo Lord Comandante o i Guardiani.',
+    },
+  },
+  jnOlly53: {
+    character: 'olly',
+    type: { en: 'Mutineer', it: 'Ammutinato' },
+    summary: {
+      en: 'His former steward, who stabbed him with the others. Olly says nothing on the gallows and only glares, and Jon cuts the rope himself.',
+      it: 'L’ex attendente, che lo ha pugnalato con gli altri. Sul patibolo Olly non dice nulla e lo fissa con odio, e Jon taglia la corda di persona.',
+    },
+  },
+  jnEdd53: {
+    character: 'eddison-tollett',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who embraces him in the yard. After the hanging Jon hands Edd his Lord Commander’s cloak and walks away from the Watch: his watch has ended.',
+      it: 'Il suo amico, che lo abbraccia nel cortile. Dopo l’impiccagione Jon consegna a Edd il mantello da Lord Comandante e lascia i Guardiani: il suo turno di guardia è finito.',
+    },
+  },
+  jnSansa54: {
+    character: 'sansa-stark',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, who reaches Castle Black with Brienne and Podrick after escaping Ramsay. Sansa wants to take back Winterfell. Jon is done with fighting until Ramsay’s letter comes.',
+      it: 'Sua sorella, che arriva a Castello Nero con Brienne e Podrick dopo essere fuggita da Ramsay. Sansa vuole riprendersi Grande Inverno. Jon non vuole più combattere, finché non arriva la lettera di Ramsay.',
+    },
+  },
+  jnRamsay54: {
+    character: 'ramsay-snow',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The lord of Winterfell. His letter says he holds Rickon, and threatens Jon, Sansa and the wildlings unless Sansa is sent back to him.',
+      it: 'Il signore di Grande Inverno. Nella sua lettera dice di avere Rickon e minaccia Jon, Sansa e i bruti se Sansa non gli verrà restituita.',
+    },
+  },
+  jnRickon54: {
+    character: 'rickon-stark',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His youngest brother. Ramsay’s letter says Rickon is his prisoner at Winterfell.',
+      it: 'Il fratello più giovane. Secondo la lettera di Ramsay, Rickon è suo prigioniero a Grande Inverno.',
+    },
+  },
+  jnTormund54: {
+    character: 'tormund',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The wildling chief, who can send some two thousand fighters against Ramsay, far fewer than the Boltons have.',
+      it: 'Il capo dei bruti, che può mandare contro Ramsay circa duemila combattenti, molti meno di quelli dei Bolton.',
+    },
+  },
+  jnEdd54: {
+    character: 'eddison-tollett',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who scolds Jon for leaving the Watch after his oath and reminds him of the enemy they saw at Hardhome.',
+      it: 'Il suo amico, che rimprovera Jon per aver lasciato i Guardiani dopo il giuramento e gli ricorda il nemico visto ad Aspra Dimora.',
+    },
+  },
+  jnSansa55: {
+    character: 'sansa-stark',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister. At the war council Sansa says the North still remembers the Stark name. Before they ride out she gives Jon a cloak like their father’s.',
+      it: 'Sua sorella. Al consiglio di guerra Sansa dice che il Nord ricorda ancora il nome degli Stark. Prima della partenza regala a Jon un mantello come quello del loro padre.',
+    },
+  },
+  jnEdd55: {
+    character: 'eddison-tollett',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who stays at Castle Black in command of the Watch when Jon rides out to raise an army.',
+      it: 'Il suo amico, che resta al comando dei Guardiani a Castello Nero quando Jon parte per radunare un esercito.',
+    },
+  },
+  jnDavos55: {
+    character: 'davos-seaworth',
+    type: { en: 'Knight', it: 'Cavaliere' },
+    summary: {
+      en: 'Stannis’s former Hand, who sits at the war council and rides out with Jon and Sansa to gather the northern houses.',
+      it: 'L’ex Primo Cavaliere di Stannis, che siede al consiglio di guerra e parte con Jon e Sansa per radunare le casate del Nord.',
+    },
+  },
+  jnTormund55: {
+    character: 'tormund',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The wildling chief, who marches with Jon to take back Winterfell.',
+      it: 'Il capo dei bruti, che marcia con Jon per riprendere Grande Inverno.',
+    },
+  },
+  jnLyanna57: {
+    character: 'lyanna-mormont',
+    type: { en: 'Lady of Bear Island', it: 'Lady dell’Isola dell’Orso' },
+    summary: {
+      en: 'The young lady of Bear Island, who does not count Jon a Stark. Davos talks her round, and she pledges her sixty-two men.',
+      it: 'La giovane lady dell’Isola dell’Orso, che non considera Jon uno Stark. Davos la convince, e lei promette i suoi sessantadue uomini.',
+    },
+  },
+  jnRobett57: {
+    character: 'robett-glover',
+    type: { en: 'Northern lord', it: 'Lord del Nord' },
+    summary: {
+      en: 'The lord of Deepwood Motte, who will not fight for the Starks: Robb did not come when the ironborn took Deepwood Motte.',
+      it: 'Il lord di Deepwood Motte, che non vuole combattere per gli Stark: Robb non è venuto quando gli uomini di ferro hanno preso Deepwood Motte.',
+    },
+  },
+  jnTormund57: {
+    character: 'tormund',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The wildling chief, who helps Jon win the free folk’s elders over to the war against Ramsay.',
+      it: 'Il capo dei bruti, che aiuta Jon a convincere gli anziani del popolo libero a unirsi alla guerra contro Ramsay.',
+    },
+  },
+  jnSansa57: {
+    character: 'sansa-stark',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, who wants to raise more houses before they attack. Jon will not wait.',
+      it: 'Sua sorella, che vorrebbe radunare altre casate prima dell’attacco. Jon non vuole aspettare.',
+    },
+  },
+  jnDavos57: {
+    character: 'davos-seaworth',
+    type: { en: 'Knight', it: 'Cavaliere' },
+    summary: {
+      en: 'Stannis’s former Hand, who wins Lyanna Mormont over by warning her of the White Walkers.',
+      it: 'L’ex Primo Cavaliere di Stannis, che convince Lyanna Mormont mettendola in guardia dagli Estranei.',
+    },
+  },
+  jnRamsay59: {
+    character: 'ramsay-snow',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The lord of Winterfell, who kills Rickon before the battle. Inside the walls Jon beats Ramsay bloody and has the Bolton lord locked up. Sansa leaves Ramsay to his starving hounds.',
+      it: 'Il signore di Grande Inverno, che uccide Rickon prima della battaglia. Dentro le mura Jon riempie Ramsay di pugni e fa rinchiudere il lord Bolton. Sansa lascia Ramsay in pasto ai cani che lui stesso ha affamato.',
+    },
+  },
+  jnRickon59: {
+    character: 'rickon-stark',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His youngest brother. Ramsay sets Rickon running across the field towards Jon and shoots the boy dead just before Jon can reach him.',
+      it: 'Il fratello più giovane. Ramsay fa correre Rickon per il campo verso Jon e uccide il ragazzo con una freccia un attimo prima che Jon possa raggiungerlo.',
+    },
+  },
+  jnSansa59: {
+    character: 'sansa-stark',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, who brings Petyr Baelish and the knights of the Vale to the battle and saves Jon’s army.',
+      it: 'Sua sorella, che porta alla battaglia Petyr Baelish e i cavalieri della Valle e salva l’esercito di Jon.',
+    },
+  },
+  jnMelisandre59: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess. Jon orders her not to bring him back if he falls. She answers that it is for the Lord of Light to decide.',
+      it: 'La sacerdotessa rossa. Jon le ordina di non riportarlo in vita se dovesse cadere. Lei risponde che a decidere sarà il Signore della Luce.',
+    },
+  },
+  jnTormund59: {
+    character: 'tormund',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The wildling chief, who fights beside Jon and kills the Smalljon in the battle.',
+      it: 'Il capo dei bruti, che combatte accanto a Jon e uccide Smalljon Umber nella battaglia.',
+    },
+  },
+  jnMelisandre60: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess. When Davos accuses her of burning Shireen, Jon sends her south and warns that he will hang her if she comes back.',
+      it: 'La sacerdotessa rossa. Quando Davos la accusa di aver bruciato Shireen, Jon la manda a sud e la avverte che la impiccherà se tornerà.',
+    },
+  },
+  jnDavos60: {
+    character: 'davos-seaworth',
+    type: { en: 'Knight', it: 'Cavaliere' },
+    summary: {
+      en: 'Stannis’s former Hand, who accuses Melisandre of burning Shireen. In Winterfell’s hall Davos hails Jon King in the North with the lords.',
+      it: 'L’ex Primo Cavaliere di Stannis, che accusa Melisandre di aver bruciato Shireen. Nella sala di Grande Inverno Davos acclama Jon Re del Nord insieme ai lord.',
+    },
+  },
+  jnSansa60: {
+    character: 'sansa-stark',
+    type: { en: 'Lady of Winterfell', it: 'Lady di Grande Inverno' },
+    summary: {
+      en: 'His sister, the Lady of Winterfell. Jon has the lord’s chamber prepared for her, and the two agree that they must trust each other.',
+      it: 'Sua sorella, lady di Grande Inverno. Jon le fa preparare la camera del lord, e i due convengono di doversi fidare l’uno dell’altra.',
+    },
+  },
+  jnLyanna60: {
+    character: 'lyanna-mormont',
+    type: { en: 'Lady of Bear Island', it: 'Lady dell’Isola dell’Orso' },
+    summary: {
+      en: 'The lady of Bear Island, who shames the lords who did not come and calls Jon her king. The hall names Jon King in the North.',
+      it: 'La lady dell’Isola dell’Orso, che rinfaccia ai lord di non essere venuti e chiama Jon il suo re. La sala proclama Jon Re del Nord.',
+    },
+  },
+  jnTormund60: {
+    character: 'tormund',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The wildling chief, who answers Lord Royce that the free folk came to the North as guests, not invaders.',
+      it: 'Il capo dei bruti, che risponde a lord Royce che il popolo libero è venuto nel Nord su invito, non da invasore.',
+    },
+  },
+  // Jon Snow, the books.
+  jbStannis275: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king in the King’s Tower, who wants the Watch’s empty castles for his own men. Jon refuses, and offers to man them with officers of the Watch.',
+      it: 'Il re nella Torre del Re, che vuole i castelli abbandonati dei Guardiani per i propri uomini. Jon rifiuta e si offre di presidiarli con ufficiali dei Guardiani.',
+    },
+  },
+  jbMelisandre275: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who follows Jon out and offers him her friendship. She warns him of enemies at his back and daggers in the dark.',
+      it: 'La sacerdotessa rossa, che segue Jon fuori e gli offre la propria amicizia. Lo mette in guardia dai nemici alle spalle e dai pugnali nel buio.',
+    },
+  },
+  jbGhost275: {
+    character: 'ghost-direwolf',
+    type: { en: 'Direwolf', it: 'Meta-lupo' },
+    summary: {
+      en: 'His direwolf, hunting south of the Wall. In his dreams Jon sees through Ghost’s eyes.',
+      it: 'Il suo meta-lupo, a caccia a sud della Barriera. Nei sogni Jon vede con gli occhi di Spettro.',
+    },
+  },
+  jbMance275: {
+    character: 'mance-rayder',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'The captive wildling king, whom Stannis means to burn as a deserter of the Night’s Watch.',
+      it: 'Il re dei bruti prigioniero, che Stannis vuole bruciare come disertore dei Guardiani della notte.',
+    },
+  },
+  jbJanos279: {
+    character: 'janos-slynt',
+    type: { en: 'Condemned', it: 'Condannato' },
+    summary: {
+      en: 'The brother Jon orders to take command of an abandoned castle, away from Alliser. Janos refuses twice and mocks Jon before the hall. Jon beheads Janos with Longclaw.',
+      it: 'Il confratello a cui Jon ordina di prendere il comando di un castello abbandonato, lontano da Alliser. Janos rifiuta due volte e deride Jon davanti alla sala. Jon decapita Janos con Lungo Artiglio.',
+    },
+  },
+  jbStannis279: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, who watches Jon behead Janos from the steps of the King’s Tower and nods.',
+      it: 'Il re, che dalla scalinata della Torre del Re guarda Jon decapitare Janos e annuisce.',
+    },
+  },
+  jbEdd279: {
+    character: 'eddison-tollett',
+    type: { en: 'Brother of the Watch', it: 'Confratello' },
+    summary: {
+      en: 'A brother of the Watch, whom Jon orders to take Janos to the Wall and hang him. Jon calls for a block instead and does it himself.',
+      it: 'Un confratello a cui Jon ordina di portare Janos sulla Barriera e impiccarlo. Poi Jon fa portare un ceppo e se ne occupa di persona.',
+    },
+  },
+  jbMance282: {
+    character: 'mance-rayder',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'The captive king, burned in a cage before the free folk. Mance begs for mercy and denies his name, and Jon has his archers end it with arrows.',
+      it: 'Il re prigioniero, bruciato in una gabbia davanti al popolo libero. Mance implora pietà e rinnega il proprio nome, e Jon fa porre fine al supplizio dai suoi arcieri.',
+    },
+  },
+  jbMelisandre282: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who burns Mance and the great horn and proclaims Stannis the free folk’s true king.',
+      it: 'La sacerdotessa rossa, che brucia Mance e il grande corno e proclama Stannis vero re del popolo libero.',
+    },
+  },
+  jbStannis282: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, whose shining sword gives off no heat. The free folk come through the gate to kneel to Stannis.',
+      it: 'Il re, la cui spada splendente non emana calore. Il popolo libero attraversa la porta per inginocchiarsi a Stannis.',
+    },
+  },
+  jbBowen282: {
+    character: 'bowen-marsh',
+    type: { en: 'Lord Steward', it: 'Capo degli attendenti' },
+    summary: {
+      en: 'The head of the stewards, who would rather seal the gates than let thousands of wildlings south of the Wall.',
+      it: 'Il capo degli attendenti, che preferirebbe sigillare le porte piuttosto che lasciar passare migliaia di bruti a sud della Barriera.',
+    },
+  },
+  jbStannis289: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, who means to march on the Dreadfort. Jon talks Stannis into winning the mountain clans and taking Deepwood Motte instead, and again turns down Winterfell.',
+      it: 'Il re, che vuole marciare su Forte Terrore. Jon convince Stannis a conquistarsi i clan delle montagne e a prendere invece Deepwood Motte, e rifiuta di nuovo Grande Inverno.',
+    },
+  },
+  jbLordOfBones289: {
+    character: 'lord-of-bones',
+    type: { en: 'Prisoner in his charge', it: 'Prigioniero affidato a lui' },
+    summary: {
+      en: 'The wildling prisoner whom Stannis hands over to Jon. The Lord of Bones taunts Jon and shows off the ruby at his wrist.',
+      it: 'Il prigioniero bruto che Stannis affida a Jon. Il Lord delle Ossa provoca Jon e mostra il rubino che porta al polso.',
+    },
+  },
+  jbMelisandre289: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who tells Jon that she will stay at the Wall when Stannis marches.',
+      it: 'La sacerdotessa rossa, che dice a Jon che resterà alla Barriera quando Stannis partirà.',
+    },
+  },
+  jbBowen289: {
+    character: 'bowen-marsh',
+    type: { en: 'Lord Steward', it: 'Capo degli attendenti' },
+    summary: {
+      en: 'The head of the stewards, who warns that there is not food enough for the Watch, the wildlings and the king’s men through the winter. Jon cuts the rations.',
+      it: 'Il capo degli attendenti, che avverte che il cibo non basterà per tutto l’inverno ai Guardiani, ai bruti e agli uomini del re. Jon riduce le razioni.',
+    },
+  },
+  jbAlliser300: {
+    character: 'alliser-thorne',
+    type: { en: 'Brother of the Watch', it: 'Confratello' },
+    summary: {
+      en: 'The brother Jon sends ranging beyond the Wall. Alliser believes he is being sent to die, but will not refuse and give Jon a reason to behead him.',
+      it: 'Il confratello che Jon manda in ricognizione oltre la Barriera. Alliser crede di essere mandato a morire, ma non rifiuta per non dare a Jon un pretesto per decapitarlo.',
+    },
+  },
+  jbLordOfBones300: {
+    character: 'lord-of-bones',
+    type: { en: 'Prisoner in his charge', it: 'Prigioniero affidato a lui' },
+    summary: {
+      en: 'The wildling in Jon’s keeping, who bests Jon in a sparring bout in the yard.',
+      it: 'Il bruto affidato a Jon. Nel cortile, in uno scontro di allenamento, il prigioniero batte Jon.',
+    },
+  },
+  jbArya300: {
+    character: 'arya-stark',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister. A raven brings word that Arya is to marry Ramsay Bolton. Jon tells his men he has no sisters, only brothers.',
+      it: 'Sua sorella. Un corvo porta la notizia che Arya sposerà Ramsay Bolton. Jon dice ai suoi uomini di non avere sorelle, solo confratelli.',
+    },
+  },
+  jbMelisandre300: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who sees his sister fleeing the wedding on a dying horse and three of his rangers coming back dead. She asks Jon to take her hand when they do.',
+      it: 'La sacerdotessa rossa, che vede la sorella di Jon fuggire dalle nozze su un cavallo morente e tre dei suoi ranger tornare morti. Gli chiede di prenderle la mano quando accadrà.',
+    },
+  },
+  jbMance303: {
+    character: 'mance-rayder',
+    type: { en: 'King-Beyond-the-Wall', it: 'Re oltre la Barriera' },
+    summary: {
+      en: 'The wildling king, alive. Melisandre lifts a glamour to show Jon that the man he took for the Lord of Bones is Mance, spared from her fire. She means Mance to bring Jon his sister.',
+      it: 'Il re dei bruti, vivo. Melisandre scioglie un incantesimo e mostra a Jon che l’uomo creduto il Lord delle Ossa è Mance, risparmiato dal suo fuoco. Vuole che Mance porti a Jon sua sorella.',
+    },
+  },
+  jbLordOfBones303: {
+    character: 'lord-of-bones',
+    type: { en: 'Raider', it: 'Razziatore' },
+    summary: {
+      en: 'The wildling raider, who was the man burned in the cage in Mance’s likeness.',
+      it: 'Il razziatore bruto, che era l’uomo bruciato nella gabbia con le sembianze di Mance.',
+    },
+  },
+  jbMelisandre303: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, whose fires show death all around Jon. When the heads of three of his rangers come back, she shows Jon the truth about Mance. Jon does not trust her.',
+      it: 'La sacerdotessa rossa, che nelle fiamme vede la morte attorno a Jon. Quando tornano le teste di tre suoi ranger, mostra a Jon la verità su Mance. Jon non si fida di lei.',
+    },
+  },
+  jbStannis307: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, who writes that he has taken Deepwood Motte and has five thousand men. Stannis will march on Winterfell and promises to save Arya if he can.',
+      it: 'Il re, che gli scrive di aver preso Deepwood Motte e di avere cinquemila uomini. Stannis marcerà su Grande Inverno e promette di salvare Arya, se potrà.',
+    },
+  },
+  jbMance307: {
+    character: 'mance-rayder',
+    type: { en: 'King-Beyond-the-Wall', it: 'Re oltre la Barriera' },
+    summary: {
+      en: 'The wildling king, gone south with six spearwives to free the girl Ramsay is to marry.',
+      it: 'Il re dei bruti, partito verso sud con sei mogli di lancia per liberare la ragazza che Ramsay deve sposare.',
+    },
+  },
+  jbEdd307: {
+    character: 'eddison-tollett',
+    type: { en: 'Brother of the Watch', it: 'Confratello' },
+    summary: {
+      en: 'A brother of the Watch, whom Jon means to send as chief steward to one of the empty castles he will man with wildlings.',
+      it: 'Un confratello che Jon intende mandare come primo attendente in uno dei castelli vuoti che vuole presidiare con i bruti.',
+    },
+  },
+  jbVal311: {
+    character: 'val',
+    type: { en: 'Dalla’s sister', it: 'Sorella di Dalla' },
+    summary: {
+      en: 'Dalla’s sister, whom Jon sends into the haunted forest to find Tormund and offer his people shelter south of the Wall. Val promises to be back by the full moon.',
+      it: 'La sorella di Dalla, che Jon manda nella Foresta Stregata a cercare Tormund e a offrire alla sua gente riparo a sud della Barriera. Val promette di tornare entro la luna piena.',
+    },
+  },
+  jbBowen311: {
+    character: 'bowen-marsh',
+    type: { en: 'Lord Steward', it: 'Capo degli attendenti' },
+    summary: {
+      en: 'The head of the stewards, who objects to a wildling as master-at-arms and to letting Tormund’s people through. Bowen shrugs at the thought of the wildlings dying at Hardhome.',
+      it: 'Il capo degli attendenti, che protesta contro un bruto come maestro d’armi e contro il passaggio della gente di Tormund. Della morte dei bruti ad Aspra Dimora a Bowen importa poco.',
+    },
+  },
+  jbOthell311: {
+    character: 'othell-yarwyck',
+    type: { en: 'First Builder', it: 'Primo Costruttore' },
+    summary: {
+      en: 'The First Builder, horrified to learn that Jon keeps two corpses in the ice cells to see whether they rise.',
+      it: 'Il Primo Costruttore, inorridito nello scoprire che Jon tiene due cadaveri nelle celle di ghiaccio per vedere se si rialzano.',
+    },
+  },
+  jbLeathers311: {
+    character: 'leathers',
+    type: { en: 'Master-at-arms', it: 'Maestro d’armi' },
+    summary: {
+      en: 'A wildling who took the black, whom Jon makes master-at-arms of Castle Black. Leathers helps Jon speak with the giant in the Old Tongue.',
+      it: 'Un bruto che ha preso il nero, nominato da Jon maestro d’armi di Castello Nero. Leathers aiuta Jon a parlare con il gigante nell’Antica Lingua.',
+    },
+  },
+  jbWunWun311: {
+    character: 'wun-weg-wun-dar-wun',
+    type: { en: 'Giant', it: 'Gigante' },
+    summary: {
+      en: 'The giant brought back from the weirwood grove, whose name Jon learns from Leathers.',
+      it: 'Il gigante riportato dal boschetto di alberi-diga, di cui Jon ha saputo il nome da Leathers.',
+    },
+  },
+  jbSelyse316: {
+    character: 'selyse-baratheon',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The king’s wife, who comes to Castle Black with Shireen on her way to the Nightfort. Jon warns that the castle is still mostly ruins and urges Eastwatch instead.',
+      it: 'La moglie del re, che arriva a Castello Nero con Shireen diretta al Forte della Notte. Jon la avverte che quel castello è ancora quasi tutto in rovina e le consiglia invece Forte Orientale.',
+    },
+  },
+  jbShireen316: {
+    character: 'shireen-baratheon',
+    type: { en: 'Princess', it: 'Principessa' },
+    summary: {
+      en: 'The king’s daughter, who comes with her mother. The giant kneels before the queen and Shireen.',
+      it: 'La figlia del re, arrivata con la madre. Il gigante si inginocchia davanti alla regina e a Shireen.',
+    },
+  },
+  jbWunWun316: {
+    character: 'wun-weg-wun-dar-wun',
+    type: { en: 'Giant', it: 'Gigante' },
+    summary: {
+      en: 'The giant, whose laugh frightens the queen’s party. When one of the queen’s knights draws on Wun Wun, Jon warns that the giant is a guest under guest right.',
+      it: 'Il gigante, la cui risata spaventa il seguito della regina. Quando uno dei cavalieri della regina sguaina la spada contro Wun Wun, Jon ricorda che il gigante è protetto dal diritto dell’ospite.',
+    },
+  },
+  jbAxell316: {
+    character: 'axell-florent',
+    type: { en: 'Queen’s uncle', it: 'Zio della regina' },
+    summary: {
+      en: 'The queen’s uncle, who asks Jon to see Val. Jon guesses that Axell knows she is gone.',
+      it: 'Lo zio della regina, che chiede a Jon di vedere Val. Jon intuisce che Axell sa che lei è partita.',
+    },
+  },
+  jbArya316: {
+    character: 'arya-stark',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister. A girl on a dying horse reaches Castle Black in the night, but she is not Arya.',
+      it: 'Sua sorella. Nella notte una ragazza su un cavallo morente arriva a Castello Nero, ma non è Arya.',
+    },
+  },
+  jbAlys321: {
+    character: 'alys-karstark',
+    type: { en: 'Lady he shelters', it: 'Lady che protegge' },
+    summary: {
+      en: 'Rickard Karstark’s daughter, who fled to Jon from a forced marriage to Cregan Karstark. She warns that the Karstarks are false to Stannis. Jon weds her to Sigorn.',
+      it: 'La figlia di Rickard Karstark, rifugiatasi presso Jon per sottrarsi alle nozze forzate con Cregan Karstark. Lo avverte che i Karstark tradiscono Stannis. Jon le dà in sposo Sigorn.',
+    },
+  },
+  jbSigorn321: {
+    character: 'sigorn',
+    type: { en: 'Magnar of Thenn', it: 'Magnar dei Thenn' },
+    summary: {
+      en: 'The new Magnar of Thenn, wed to Alys Karstark at Castle Black. Melisandre performs the rite.',
+      it: 'Il nuovo Magnar dei Thenn, che sposa Alys Karstark a Castello Nero. Il rito è celebrato da Melisandre.',
+    },
+  },
+  jbCotter321: {
+    character: 'cotter-pyke',
+    type: { en: 'Commander of Eastwatch', it: 'Comandante di Forte Orientale' },
+    summary: {
+      en: 'The commander of Eastwatch, who has sailed with the fleet to bring the free folk away from Hardhome.',
+      it: 'Il comandante di Forte Orientale, salpato con la flotta per portare via il popolo libero da Aspra Dimora.',
+    },
+  },
+  jbStannis321: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, whom Jon warns by raven of Arnolf Karstark’s treachery.',
+      it: 'Il re, che Jon avverte con un corvo del tradimento di Arnolf Karstark.',
+    },
+  },
+  jbVal321: {
+    character: 'val',
+    type: { en: 'Dalla’s sister', it: 'Sorella di Dalla' },
+    summary: {
+      en: 'Dalla’s sister. As the wedding feast ends, the horns tell Jon that Val has done it: Tormund has come at last.',
+      it: 'La sorella di Dalla. Alla fine del banchetto nuziale i corni dicono a Jon che Val ce l’ha fatta: Tormund è arrivato.',
+    },
+  },
+  jbTormund325: {
+    character: 'tormund',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The wildling chief, who accepts Jon’s terms. Tormund’s people may pass the Wall for a hundred boys as hostages and all their valuables.',
+      it: 'Il capo dei bruti, che accetta le condizioni di Jon. La gente di Tormund potrà passare la Barriera in cambio di cento ragazzi come ostaggi e di tutti gli oggetti di valore.',
+    },
+  },
+  jbSelyse325: {
+    character: 'selyse-baratheon',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen, who expects the free folk to kneel to Stannis and take his god. Jon tells her that was never part of the bargain.',
+      it: 'La regina, che si aspetta che il popolo libero si inginocchi a Stannis e ne abbracci il dio. Jon le spiega che non ha mai fatto parte dell’accordo.',
+    },
+  },
+  jbVal325: {
+    character: 'val',
+    type: { en: 'Dalla’s sister', it: 'Sorella di Dalla' },
+    summary: {
+      en: 'Dalla’s sister, back at Castle Black. Val tells the queen that the free folk do not kneel, and warns Jon that Shireen’s greyscale is death.',
+      it: 'La sorella di Dalla, tornata a Castello Nero. Val dice alla regina che il popolo libero non si inginocchia, e avverte Jon che il morbo grigio di Shireen è una condanna a morte.',
+    },
+  },
+  jbBowen325: {
+    character: 'bowen-marsh',
+    type: { en: 'Lord Steward', it: 'Capo degli attendenti' },
+    summary: {
+      en: 'The head of the stewards, who calls the bargain with Tormund a betrayal of Jon’s vows.',
+      it: 'Il capo degli attendenti, che chiama l’accordo con Tormund un tradimento dei voti di Jon.',
+    },
+  },
+  jbTormund330: {
+    character: 'tormund',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The wildling chief, who leads three thousand of his people through the gate and gives his own son as a hostage. Tormund says the horn Melisandre burned was not the Horn of Joramun.',
+      it: 'Il capo dei bruti, che guida tremila dei suoi attraverso la porta e consegna come ostaggio il proprio figlio. Tormund dice che il corno bruciato da Melisandre non era il Corno di Joramun.',
+    },
+  },
+  jbCotter330: {
+    character: 'cotter-pyke',
+    type: { en: 'Commander of Eastwatch', it: 'Comandante di Forte Orientale' },
+    summary: {
+      en: 'The commander of Eastwatch, who writes that he is stranded at Hardhome, with dead things in the woods and in the water.',
+      it: 'Il comandante di Forte Orientale, che scrive di essere bloccato ad Aspra Dimora, con i morti nei boschi e nell’acqua.',
+    },
+  },
+  jbGhost330: {
+    character: 'ghost-direwolf',
+    type: { en: 'Direwolf', it: 'Meta-lupo' },
+    summary: {
+      en: 'His direwolf, on edge around the boar of a warg who comes with Tormund’s rearguard.',
+      it: 'Il suo meta-lupo, nervoso accanto al cinghiale di un warg arrivato con la retroguardia di Tormund.',
+    },
+  },
+  jbRamsay341: {
+    character: 'ramsay-snow',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The Bolton heir, whose letter claims that Stannis is dead and Mance in a cage. Ramsay demands his bride back, with the queen and Val. Jon resolves to ride to Winterfell himself.',
+      it: 'L’erede dei Bolton, la cui lettera sostiene che Stannis è morto e che Mance è in gabbia. Ramsay reclama la sua sposa, insieme alla regina e a Val. Jon decide di andare di persona a Grande Inverno.',
+    },
+  },
+  jbTormund341: {
+    character: 'tormund',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The wildling chief, whom Jon means to put in command of the march to Hardhome while Jon rides for Winterfell. The free folk in the hall roar to ride with Jon.',
+      it: 'Il capo dei bruti, a cui Jon vuole affidare la spedizione ad Aspra Dimora mentre Jon va a Grande Inverno. I bruti nella sala gridano che cavalcheranno con Jon.',
+    },
+  },
+  jbBowen341: {
+    character: 'bowen-marsh',
+    type: { en: 'Mutineer', it: 'Ammutinato' },
+    summary: {
+      en: 'The head of the stewards, who walks out of the hall when Jon means to ride against Ramsay. In the yard Bowen and other brothers stab Jon, for the Watch.',
+      it: 'Il capo degli attendenti, che esce dalla sala quando Jon decide di muovere contro Ramsay. Nel cortile Bowen e altri confratelli pugnalano Jon, per i Guardiani.',
+    },
+  },
+  jbWunWun341: {
+    character: 'wun-weg-wun-dar-wun',
+    type: { en: 'Giant', it: 'Gigante' },
+    summary: {
+      en: 'The giant, found bleeding at Hardin’s Tower, smashing Ser Patrek’s body against the wall. As Jon tries to calm Wun Wun, the brothers strike.',
+      it: 'Il gigante, trovato sanguinante alla Torre di Hardin mentre sbatte il corpo di ser Patrek contro il muro. Mentre Jon cerca di calmare Wun Wun, i confratelli colpiscono.',
+    },
+  },
+  jbMelisandre341: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who with the queen urges Jon to leave the people trapped at Hardhome to their fate.',
+      it: 'La sacerdotessa rossa, che con la regina esorta Jon ad abbandonare al loro destino quelli rimasti bloccati ad Aspra Dimora.',
+    },
+  },
+  // Alliser Thorne, the show.
+  alJon51: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander he killed. Alliser tells the brothers why the mutineers did it, and most of them side with Alliser.',
+      it: 'Il Lord Comandante che ha ucciso. Alliser spiega ai confratelli perché gli ammutinati lo hanno fatto, e quasi tutti si schierano con Alliser.',
+    },
+  },
+  alDavos51: {
+    character: 'davos-seaworth',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Stannis’s former Hand, barricaded with Jon’s body and the loyal brothers. Alliser offers Davos safe passage south if they give up by sundown.',
+      it: 'L’ex Primo Cavaliere di Stannis, barricato con il corpo di Jon e i confratelli fedeli. Alliser offre a Davos un passaggio sicuro verso sud se si arrenderanno entro il tramonto.',
+    },
+  },
+  alTormund52: {
+    character: 'tormund',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The wildling who once wounded him. Tormund’s wildlings and a giant take Castle Black, and Alliser is seized before he can strike.',
+      it: 'Il bruto che un tempo lo ha ferito. I bruti di Tormund e un gigante prendono Castello Nero, e Alliser viene bloccato prima di poter colpire.',
+    },
+  },
+  alDavos52: {
+    character: 'davos-seaworth',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Stannis’s former Hand, who answers Alliser’s last offer by drawing Jon’s sword. Alliser has the door battered in.',
+      it: 'L’ex Primo Cavaliere di Stannis, che risponde all’ultima offerta di Alliser sguainando la spada di Jon. Alliser fa sfondare la porta.',
+    },
+  },
+  alOlly52: {
+    character: 'olly',
+    type: { en: 'Fellow mutineer', it: 'Compagno di ammutinamento' },
+    summary: {
+      en: 'Jon’s steward, who rushes Tormund and is disarmed. Olly is led to the ice cells with Alliser.',
+      it: 'L’attendente di Jon, che si scaglia contro Tormund e viene disarmato. Olly finisce nelle celle di ghiaccio con Alliser.',
+    },
+  },
+  alEdd52: {
+    character: 'eddison-tollett',
+    type: { en: 'Jon’s friend', it: 'Amico di Jon' },
+    summary: {
+      en: 'Jon’s friend, who slips out and comes back with the wildlings.',
+      it: 'L’amico di Jon, che sguscia fuori e torna con i bruti.',
+    },
+  },
+  alJon53: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander he stabbed, alive again. Jon hangs Alliser for the mutiny. Alliser says he had to betray either his Lord Commander or the Watch.',
+      it: 'Il Lord Comandante che ha pugnalato, di nuovo vivo. Jon fa impiccare Alliser per l’ammutinamento. Alliser dice che doveva tradire o il suo Lord Comandante o i Guardiani.',
+    },
+  },
+  alOlly53: {
+    character: 'olly',
+    type: { en: 'Fellow mutineer', it: 'Compagno di ammutinamento' },
+    summary: {
+      en: 'Jon’s steward, hanged beside Alliser.',
+      it: 'L’attendente di Jon, impiccato accanto ad Alliser.',
+    },
+  },
+  alOthell53: {
+    character: 'othell-yarwyck',
+    type: { en: 'Fellow mutineer', it: 'Compagno di ammutinamento' },
+    summary: {
+      en: 'The First Builder, hanged with Alliser for the mutiny.',
+      it: 'Il Primo Costruttore, impiccato con Alliser per l’ammutinamento.',
+    },
+  },
+  alBowen53: {
+    character: 'bowen-marsh',
+    type: { en: 'Fellow mutineer', it: 'Compagno di ammutinamento' },
+    summary: {
+      en: 'The head of the stewards, hanged with Alliser for the mutiny.',
+      it: 'Il capo degli attendenti, impiccato con Alliser per l’ammutinamento.',
+    },
+  },
+  // Alliser Thorne, the books: Jon VI (300).
+  alJon300: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who sends Alliser ranging beyond the Wall. Sure that he is being sent to die, Alliser goes all the same rather than refuse and lose his head like Janos.',
+      it: 'Il Lord Comandante, che manda Alliser in ricognizione oltre la Barriera. Convinto di essere mandato a morire, Alliser parte comunque, per non rifiutare e perdere la testa come Janos.',
+    },
+  },
+  alJanos300: {
+    character: 'janos-slynt',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, beheaded by Jon for refusing an order.',
+      it: 'Il suo amico, decapitato da Jon per aver rifiutato un ordine.',
+    },
+  },
+  // Othell Yarwyck.
+  otJon53: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander he stabbed, alive again. Before Jon hangs him, Othell asks Jon to write to Othell’s mother that her son died fighting wildlings.',
+      it: 'Il Lord Comandante che ha pugnalato, di nuovo vivo. Prima dell’impiccagione Othell chiede a Jon di scrivere alla madre di Othell che il figlio è morto combattendo i bruti.',
+    },
+  },
+  otAlliser53: {
+    character: 'alliser-thorne',
+    type: { en: 'Fellow mutineer', it: 'Compagno di ammutinamento' },
+    summary: {
+      en: 'The First Ranger, hanged beside Othell.',
+      it: 'Il Primo Ranger, impiccato accanto a Othell.',
+    },
+  },
+  otOlly53: {
+    character: 'olly',
+    type: { en: 'Fellow mutineer', it: 'Compagno di ammutinamento' },
+    summary: {
+      en: 'Jon’s steward, hanged with Othell and Alliser.',
+      it: 'L’attendente di Jon, impiccato con Othell e Alliser.',
+    },
+  },
+  otJon311: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander. With Bowen, Othell objects to a wildling master-at-arms, to Tormund’s people coming through and to the corpses Jon keeps in the ice cells.',
+      it: 'Il Lord Comandante. Con Bowen, Othell protesta contro un bruto come maestro d’armi, contro il passaggio della gente di Tormund e contro i cadaveri che Jon tiene nelle celle di ghiaccio.',
+    },
+  },
+  otBowen311: {
+    character: 'bowen-marsh',
+    type: { en: 'Lord Steward', it: 'Capo degli attendenti' },
+    summary: {
+      en: 'The head of the stewards, who brings the officers’ complaints to Jon with Othell.',
+      it: 'Il capo degli attendenti, che porta a Jon con Othell le lamentele degli ufficiali.',
+    },
+  },
+  otLeathers311: {
+    character: 'leathers',
+    type: { en: 'Master-at-arms', it: 'Maestro d’armi' },
+    summary: {
+      en: 'The wildling Jon makes master-at-arms, over the officers’ objections.',
+      it: 'Il bruto che Jon nomina maestro d’armi, nonostante le proteste degli ufficiali.',
+    },
+  },
+  otJon341: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who means to ride against Ramsay Bolton. Othell and his men walk out of the hall. Soon after, brothers of the Watch stab Jon in the yard.',
+      it: 'Il Lord Comandante, che vuole muovere contro Ramsay Bolton. Othell e i suoi uomini escono dalla sala. Poco dopo, nel cortile, alcuni confratelli pugnalano Jon.',
+    },
+  },
+  otBowen341: {
+    character: 'bowen-marsh',
+    type: { en: 'Lord Steward', it: 'Capo degli attendenti' },
+    summary: {
+      en: 'The head of the stewards, who leaves the hall with Othell and later stabs Jon.',
+      it: 'Il capo degli attendenti, che esce dalla sala con Othell e poi pugnala Jon.',
+    },
+  },
+  // Ghost.
+  ghJon51: {
+    character: 'jon-snow',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'His master, killed by the mutineers. Ghost howls and scratches at his door, and Edd brings the wolf in to lie beside Jon’s body.',
+      it: 'Il suo padrone, ucciso dagli ammutinati. Spettro ulula e graffia la porta, ed Edd porta il meta-lupo accanto al corpo di Jon.',
+    },
+  },
+  ghJon52: {
+    character: 'jon-snow',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'His master. Ghost lies under the table where Jon’s body rests, and stirs just before Jon wakes, gasping for air.',
+      it: 'Il suo padrone. Spettro è sotto il tavolo su cui giace il corpo di Jon, e si scuote un attimo prima che Jon si risvegli senza fiato.',
+    },
+  },
+  ghJon275: {
+    character: 'jon-snow',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'His master, who in his dreams saw through Ghost’s eyes as the wolf hunted south of the Wall.',
+      it: 'Il suo padrone, che nei sogni vedeva con gli occhi di Spettro mentre il lupo cacciava a sud della Barriera.',
+    },
+  },
+  ghJon341: {
+    character: 'jon-snow',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'His master, stabbed in the yard by brothers of the Watch.',
+      it: 'Il suo padrone, pugnalato nel cortile da alcuni confratelli dei Guardiani.',
+    },
+  },
+  // Janos Slynt, the books: Jon II (279).
+  jaJon279: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who orders Janos to take command of an abandoned castle. Janos refuses twice and mocks Jon before the hall, and Jon beheads him with Longclaw.',
+      it: 'Il Lord Comandante, che ordina a Janos di prendere il comando di un castello abbandonato. Janos rifiuta due volte e lo deride davanti alla sala, e Jon lo decapita con Lungo Artiglio.',
+    },
+  },
+  jaStannis279: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, who watches the beheading from the King’s Tower and nods.',
+      it: 'Il re, che assiste alla decapitazione dalla Torre del Re e annuisce.',
+    },
+  },
+  jaAlliser279: {
+    character: 'alliser-thorne',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend. Jon sends Janos away to part the two of them.',
+      it: 'Il suo amico. Jon manda via Janos per separarli.',
+    },
+  },
+  // Bowen Marsh, the books.
+  boJon282: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who lets thousands of wildlings south of the Wall. Bowen would rather seal the gates, and many brothers mutter that Jon has taken Stannis’s side.',
+      it: 'Il Lord Comandante, che lascia passare a sud della Barriera migliaia di bruti. Bowen preferirebbe sigillare le porte, e molti confratelli mormorano che Jon si è schierato con Stannis.',
+    },
+  },
+  boStannis282: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, before whom the free folk knelt as they came through the gate.',
+      it: 'Il re, davanti al quale si è inginocchiato il popolo libero che attraversava la porta.',
+    },
+  },
+  boJon311: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander. Bowen objects to a wildling as master-at-arms, to Tormund’s people coming through and to the corpses in the ice cells, and shrugs at the wildlings dying at Hardhome.',
+      it: 'Il Lord Comandante. Bowen protesta contro un bruto come maestro d’armi, contro il passaggio della gente di Tormund e contro i cadaveri nelle celle di ghiaccio, e non si cura dei bruti che muoiono ad Aspra Dimora.',
+    },
+  },
+  boLeathers311: {
+    character: 'leathers',
+    type: { en: 'Master-at-arms', it: 'Maestro d’armi' },
+    summary: {
+      en: 'The wildling Jon makes master-at-arms of Castle Black over Bowen’s objection.',
+      it: 'Il bruto che Jon nomina maestro d’armi di Castello Nero nonostante le proteste di Bowen.',
+    },
+  },
+  boOthell311: {
+    character: 'othell-yarwyck',
+    type: { en: 'First Builder', it: 'Primo Costruttore' },
+    summary: {
+      en: 'The First Builder, who joins Bowen’s complaints to Jon.',
+      it: 'Il Primo Costruttore, che si unisce alle lamentele di Bowen davanti a Jon.',
+    },
+  },
+  boJon325: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, whose bargain with Tormund Bowen calls a betrayal of Jon’s vows. Jon answers that the free folk are men too, and the Watch guards the realms of men.',
+      it: 'Il Lord Comandante, il cui accordo con Tormund per Bowen è un tradimento dei voti. Jon risponde che anche il popolo libero è fatto di uomini, e i Guardiani proteggono i regni degli uomini.',
+    },
+  },
+  boTormund325: {
+    character: 'tormund',
+    type: { en: 'Wildling chief', it: 'Capo dei bruti' },
+    summary: {
+      en: 'The wildling chief whose people Jon lets through the Wall, against Bowen’s counsel.',
+      it: 'Il capo dei bruti la cui gente Jon lascia passare oltre la Barriera, contro il parere di Bowen.',
+    },
+  },
+  boJon341: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who means to ride against Ramsay. Bowen walks out of the hall, then stabs Jon in the yard with other brothers, for the Watch.',
+      it: 'Il Lord Comandante, che vuole muovere contro Ramsay. Bowen esce dalla sala, poi nel cortile pugnala Jon con altri confratelli, per i Guardiani.',
+    },
+  },
+  boOthell341: {
+    character: 'othell-yarwyck',
+    type: { en: 'First Builder', it: 'Primo Costruttore' },
+    summary: {
+      en: 'The First Builder, who leaves the hall with Bowen.',
+      it: 'Il Primo Costruttore, che esce dalla sala con Bowen.',
+    },
+  },
+  boSam282: {
+    character: 'samwell-tarly',
+    type: { en: 'Steward', it: 'Attendente' },
+    summary: {
+      en: 'The brother Bowen once sent to Maester Aemon’s library and rookery. Jon has sent Sam south to the Citadel.',
+      it: 'Il confratello che Bowen ha mandato un tempo nella biblioteca e nella voliera di maestro Aemon. Jon lo ha mandato a sud, alla Cittadella.',
+    },
+  },
+  boOthell282: {
+    character: 'othell-yarwyck',
+    type: { en: 'First Builder', it: 'Primo Costruttore' },
+    summary: {
+      en: 'The First Builder, whom Bowen and Alliser pressed to withdraw for Janos at the choosing. Othell withdrew for Jon instead.',
+      it: 'Il Primo Costruttore, che Bowen e Alliser hanno spinto a ritirarsi a favore di Janos alla scelta. Othell si è ritirato a favore di Jon.',
+    },
+  },
+  boStannis311: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, who let the free folk through the gate and has since marched south from the Wall.',
+      it: 'Il re, che ha fatto passare il popolo libero dalla porta e da allora ha lasciato la Barriera verso sud.',
+    },
+  },
+  alOthell300: {
+    character: 'othell-yarwyck',
+    type: { en: 'First Builder', it: 'Primo Costruttore' },
+    summary: {
+      en: 'The First Builder, whom Alliser and Bowen Marsh pressed to back Janos at the choosing. Othell backed Jon instead.',
+      it: 'Il Primo Costruttore, che Alliser e Bowen Marsh hanno spinto a sostenere Janos alla scelta. Othell ha sostenuto Jon.',
+    },
+  },
+  alLordOfBones300: {
+    character: 'lord-of-bones',
+    type: { en: 'Witness', it: 'Testimone' },
+    summary: {
+      en: 'The wildling, then a captive, whom Alliser and Janos brought out to say that Jon killed Qhorin Halfhand.',
+      it: 'Il bruto, allora prigioniero, che Alliser e Janos hanno portato a dire che Jon aveva ucciso Qhorin il Monco.',
+    },
+  },
+  otAlliser311: {
+    character: 'alliser-thorne',
+    type: {
+      en: 'Brother who pressed him',
+      it: 'Confratello che lo ha incalzato',
+    },
+    summary: {
+      en: 'The knight who, with Bowen Marsh, pressed Othell to withdraw for Janos at the choosing that Jon won.',
+      it: 'Il cavaliere che, con Bowen Marsh, ha spinto Othell a ritirarsi a favore di Janos alla scelta vinta da Jon.',
+    },
+  },
+  otSam53: {
+    character: 'samwell-tarly',
+    type: { en: 'Brother', it: 'Confratello' },
+    summary: {
+      en: 'The brother who swore his vow beside Jon at the heart tree, with Othell as a witness. Jon has sent Sam south to the Citadel.',
+      it: 'Il confratello che ha pronunciato i voti accanto a Jon davanti all’albero del cuore, con Othell come testimone. Jon lo ha mandato a sud, alla Cittadella.',
+    },
+  },
+  alJon272: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The steward chosen Lord Commander over Janos, though Alliser shouted against him.',
+      it: 'L’attendente scelto Lord Comandante al posto di Janos, nonostante le proteste di Alliser.',
+    },
+  },
+  alJanos272: {
+    character: 'janos-slynt',
+    type: { en: 'Candidate he backed', it: 'Candidato che ha sostenuto' },
+    summary: {
+      en: 'The candidate Alliser backed for Lord Commander, with a letter from Lord Tywin. Janos lost to Jon.',
+      it: 'Il candidato che Alliser ha sostenuto come Lord Comandante, con una lettera di Lord Tywin. Janos ha perso contro Jon.',
+    },
+  },
+  boJon272: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The steward chosen Lord Commander. Bowen and Alliser had pressed Othell to back Janos, with a letter from Lord Tywin.',
+      it: 'L’attendente scelto Lord Comandante. Bowen e Alliser avevano spinto Othell a sostenere Janos, con una lettera di Lord Tywin.',
+    },
+  },
+  boJanos272: {
+    character: 'janos-slynt',
+    type: { en: 'Candidate he backed', it: 'Candidato che ha sostenuto' },
+    summary: {
+      en: 'The candidate Bowen backed for Lord Commander after withdrawing his own name. Janos lost to Jon.',
+      it: 'Il candidato che Bowen ha sostenuto come Lord Comandante dopo aver ritirato il proprio nome. Janos ha perso contro Jon.',
+    },
+  },
+  boSam272: {
+    character: 'samwell-tarly',
+    type: { en: 'Steward', it: 'Attendente' },
+    summary: {
+      en: 'The brother Bowen once sent to Maester Aemon’s library and rookery.',
+      it: 'Il confratello che Bowen ha mandato un tempo nella biblioteca e nella voliera di maestro Aemon.',
+    },
+  },
+  otJon272: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The steward Othell backed at the choosing, now Lord Commander.',
+      it: 'L’attendente che Othell ha sostenuto alla scelta, ora Lord Comandante.',
+    },
+  },
+  otJanos272: {
+    character: 'janos-slynt',
+    type: { en: 'Rejected candidate', it: 'Candidato respinto' },
+    summary: {
+      en: 'The candidate Alliser and Bowen wanted Othell to back. Othell backed Jon instead.',
+      it: 'Il candidato che Alliser e Bowen volevano far sostenere a Othell. Othell ha sostenuto invece Jon.',
+    },
+  },
+  jaOthell272: {
+    character: 'othell-yarwyck',
+    type: { en: 'First Builder', it: 'Primo Costruttore' },
+    summary: {
+      en: 'The First Builder, whom Alliser and Bowen wanted to withdraw and back Janos. At the choosing Othell withdrew for Jon instead.',
+      it: 'Il Primo Costruttore, che Alliser e Bowen volevano far ritirare a favore di Janos. Alla scelta Othell si è ritirato invece a favore di Jon.',
+    },
+  },
+  jbStannis300: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, gone from the Wall to win the mountain clans and take Deepwood Motte, as Jon advised.',
+      it: 'Il re, partito dalla Barriera per conquistare i clan delle montagne e prendere Deepwood Motte, come gli ha consigliato Jon.',
+    },
+  },
+  alJonLate51: {
+    character: 'jon-snow',
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
+    summary: {
+      en: 'The Lord Commander he killed. Alliser tells the brothers why the mutineers did it, and most of them side with Alliser.',
+      it: 'Il Lord Comandante che ha ucciso. Alliser spiega ai confratelli perché gli ammutinati lo hanno fatto, e quasi tutti si schierano con Alliser.',
+    },
+  },
+  otJon52: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander he stabbed. Othell was among the brothers who stabbed Jon, for the Watch, and left him in the snow.',
+      it: 'Il Lord Comandante che ha pugnalato. Othell era tra i confratelli che hanno pugnalato Jon, per i Guardiani, e lo hanno lasciato nella neve.',
+    },
+  },
+  otJonLate51: {
+    character: 'jon-snow',
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
+    summary: {
+      en: 'The Lord Commander who brought the free folk through the Wall. Othell is among the brothers who stab Jon, for the Watch, and leave him in the snow.',
+      it: 'Il Lord Comandante che ha fatto passare i bruti oltre la Barriera. Othell è tra i confratelli che pugnalano Jon, per i Guardiani, e lo lasciano nella neve.',
+    },
+  },
+  jnDavos51: {
+    character: 'davos-seaworth',
+    type: { en: 'Knight', it: 'Cavaliere' },
+    summary: {
+      en: 'Stannis’s former Hand, who came back to Castle Black on the king’s orders. Jon would not ask the wildlings to fight for Stannis.',
+      it: 'L’ex Primo Cavaliere di Stannis, tornato a Castello Nero per ordine del re. Jon non ha voluto chiedere ai bruti di combattere per Stannis.',
+    },
+  },
+  jaAlliser272: {
+    character: 'alliser-thorne',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His new friend, with whom Janos came to Castle Black and put Jon on trial.',
+      it: 'Il nuovo amico con cui Janos è arrivato a Castello Nero e ha messo Jon sotto accusa.',
+    },
+  },
+  jaJon272: {
+    character: 'jon-snow',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The bastard put forward at the choosing. Janos shouted against him, but Jon won the vote and is now Lord Commander.',
+      it: 'Il bastardo proposto alla scelta. Janos ha protestato, ma Jon ha vinto la votazione e ora è Lord Comandante.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Stage 6, beyond the Wall (#1966): the stage-6 snapshots of Bran, Hodor,
+ * Summer and Benjen, ordered as `season-6.relationships.ts` explains. The
+ * show: "Home" (52, ordered by Bran III, 306), "Oathbreaker" (53), "The
+ * Door" (55), "Blood of My Blood" (56) and "The Winds of Winter" (60), each
+ * at 344. The books: Bran I (276), Bran II (285) and Bran III (306), ordered
+ * by "Oathkeeper" (34), "Blood of My Blood" (56) and "Home" (52), as the
+ * group's filing ordered its steps. Facts from the Game of Thrones Wiki's
+ * episode pages and its Bran Stark, Hodor, Meera Reed, Benjen Stark, Summer
+ * and Night King pages, and A Wiki of Ice and Fire's Dance chapters 4, 13
+ * and 34 and its Coldhands, Three-eyed crow and Leaf pages.
+ */
+const beyond6 = {
+  // Bran, the show.
+  brCrow52: {
+    character: 'three-eyed-crow',
+    type: { en: 'Teacher', it: 'Maestro' },
+    summary: {
+      en: 'The old man in the roots, who takes Bran into the past through the weirwood. At Winterfell they watch Bran’s father as a boy, and the Three-Eyed Raven pulls Bran out before he can stay too long.',
+      it: 'Il vecchio tra le radici, che porta Bran nel passato attraverso l’albero-diga. A Grande Inverno guardano il padre di Bran da ragazzo, e il Corvo con tre occhi riporta indietro Bran prima che ci resti troppo a lungo.',
+    },
+  },
+  brEddard52: {
+    character: 'eddard-stark',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, dead. In a vision of Winterfell Bran sees Ned as a boy, sparring in the yard with Benjen. Lyanna, the sister of the two boys, is there too.',
+      it: 'Suo padre, morto. In una visione di Grande Inverno Bran vede Ned da ragazzo, mentre si allena nel cortile con Benjen. C’è anche Lyanna, la sorella dei due ragazzi.',
+    },
+  },
+  brHodor52: {
+    character: 'hodor',
+    type: { en: 'Carrier', it: 'Portatore' },
+    summary: {
+      en: 'Hodor, who carries Bran. In a vision of Winterfell Bran sees Hodor young, a stableboy named Wylis who could talk. Back in the cave Bran calls Hodor by that name, and gets only “Hodor” back.',
+      it: 'Hodor, che porta Bran. In una visione di Grande Inverno Bran vede Hodor da giovane, uno stalliere di nome Wylis che sapeva parlare. Tornato nella grotta, Bran chiama Hodor con quel nome, ma la risposta è solo “Hodor”.',
+    },
+  },
+  brMeera52: {
+    character: 'meera-reed',
+    type: { en: 'Protector', it: 'Protettrice' },
+    summary: {
+      en: 'The Reed girl, still grieving for Jojen. Outside the cave Meera says she cannot stand waiting there while the war comes. Bran answers that nowhere outside is safe.',
+      it: 'La ragazza dei Reed, ancora in lutto per Jojen. Fuori dalla grotta Meera dice di non sopportare l’attesa mentre arriva la guerra. Bran risponde che fuori non c’è più un posto sicuro.',
+    },
+  },
+  brEddard53: {
+    character: 'eddard-stark',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, dead. In a vision Bran watches Ned as a young man at a tower held by two knights of the Kingsguard, at the end of Robert’s Rebellion. Ned is losing until Meera’s father stabs the last knight from behind, which is not how Bran heard the tale. When Bran calls out, Ned looks back before running into the tower.',
+      it: 'Suo padre, morto. In una visione Bran vede Ned giovane davanti a una torre difesa da due cavalieri della Guardia Reale, alla fine della ribellione di Robert. Ned sta per perdere quando il padre di Meera colpisce alle spalle l’ultimo cavaliere, e non è così che Bran aveva sentito raccontare la storia. Quando Bran chiama, Ned si volta prima di correre nella torre.',
+    },
+  },
+  brCrow53: {
+    character: 'three-eyed-crow',
+    type: { en: 'Teacher', it: 'Maestro' },
+    summary: {
+      en: 'The old man in the roots, who pulls Bran out of the vision of the tower and warns that the past cannot be changed. The old man says he has waited a thousand years for Bran, who must learn everything before leaving the cave.',
+      it: 'Il vecchio tra le radici, che riporta Bran fuori dalla visione della torre e lo avverte che il passato non si può cambiare. Dice di aver aspettato Bran per mille anni: prima di lasciare la grotta Bran deve imparare tutto.',
+    },
+  },
+  brMeera53: {
+    character: 'meera-reed',
+    type: { en: 'Protector', it: 'Protettrice' },
+    summary: {
+      en: 'The Reed girl, still grieving for Jojen. In a vision of his father’s war Bran sees Meera’s father fight at Ned’s side and save Ned’s life.',
+      it: 'La ragazza dei Reed, ancora in lutto per Jojen. In una visione della guerra di suo padre Bran vede il padre di Meera combattere al fianco di Ned e salvargli la vita.',
+    },
+  },
+  brNightKing55: {
+    character: 'night-king',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The leader of the White Walkers. When Bran goes into a vision alone, the Night King sees him and grabs his arm, leaving a mark. With the mark on Bran the cave’s magic no longer keeps the dead out, and the Night King leads them in.',
+      it: 'Il capo degli Estranei. Quando Bran entra da solo in una visione, il Re della Notte lo vede e gli afferra il braccio, lasciandogli un segno. Con quel segno su Bran la magia della grotta non tiene più fuori i morti, e il Re della Notte li guida dentro.',
+    },
+  },
+  brCrow55: {
+    character: 'three-eyed-crow',
+    type: { en: 'Late teacher', it: 'Defunto maestro' },
+    summary: {
+      en: 'The old man in the roots, who shares one last vision with Bran while the dead storm the cave. The old man tells Bran to listen to Meera. Then the Night King reaches the old man and kills him.',
+      it: 'Il vecchio tra le radici, che condivide un’ultima visione con Bran mentre i morti invadono la grotta. Il vecchio dice a Bran di ascoltare Meera. Poi il Re della Notte raggiunge il vecchio e lo uccide.',
+    },
+  },
+  brHodor55: {
+    character: 'hodor',
+    type: { en: 'Former carrier', it: 'Ex portatore' },
+    summary: {
+      en: 'Hodor, who carried Bran. At Meera’s call Bran slips into Hodor in the cave and into the young Wylis of the vision at once. Hodor holds a door shut against the dead while Meera drags Bran away, and dies holding it. In the vision Wylis falls in a fit, repeating Meera’s words until only “Hodor” is left.',
+      it: 'Hodor, che portava Bran. Alla chiamata di Meera, Bran entra insieme in Hodor nella grotta e nel giovane Wylis della visione. Hodor tiene chiusa una porta contro i morti mentre Meera trascina via Bran, e muore tenendola. Nella visione Wylis cade in preda a un attacco e ripete le parole di Meera finché ne resta solo “Hodor”.',
+    },
+  },
+  brMeera55: {
+    character: 'meera-reed',
+    type: { en: 'Protector', it: 'Protettrice' },
+    summary: {
+      en: 'The Reed girl. When the dead break into the cave Meera kills a White Walker with a dragonglass spear, then pulls Bran away on a sled while Hodor holds the door.',
+      it: 'La ragazza dei Reed. Quando i morti entrano nella grotta Meera uccide un Estraneo con una lancia di vetro di drago, poi trascina via Bran su una slitta mentre Hodor tiene la porta.',
+    },
+  },
+  brSummer55: {
+    character: 'summer-direwolf',
+    type: { en: 'Direwolf', it: 'Meta-lupo' },
+    summary: {
+      en: 'His direwolf, killed by the dead in the cave while Bran is carried away.',
+      it: 'Il suo meta-lupo, ucciso dai morti nella grotta mentre Bran viene portato via.',
+    },
+  },
+  brBenjen56: {
+    character: 'benjen-stark',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'His uncle, lost beyond the Wall soon after Jon joined the Watch. As the dead close on Bran and Meera, Benjen rides in with a burning chain and carries them off. A White Walker once stabbed Benjen and left him to turn, but the children of the forest stopped it. The Three-Eyed Raven sent him, Benjen says, and Bran must now be the raven.',
+      it: 'Suo zio, scomparso oltre la Barriera poco dopo che Jon si era unito ai Guardiani della notte. Mentre i morti raggiungono Bran e Meera, Benjen arriva a cavallo con una catena in fiamme e li porta via. Un Estraneo aveva trafitto Benjen e lo aveva lasciato a trasformarsi, ma i figli della foresta hanno fermato la trasformazione. A mandarlo è stato il Corvo con tre occhi, dice Benjen, e ora il corvo deve essere Bran.',
+    },
+  },
+  brMeera56: {
+    character: 'meera-reed',
+    type: { en: 'Protector', it: 'Protettrice' },
+    summary: {
+      en: 'The Reed girl, who drags Bran through the snow until she can go no further. Meera has no strength left and says she is sorry as the dead come, and then Benjen arrives.',
+      it: 'La ragazza dei Reed, che trascina Bran nella neve finché non ce la fa più. Meera non ha più forze e chiede scusa mentre arrivano i morti, poi arriva Benjen.',
+    },
+  },
+  brCrow56: {
+    character: 'three-eyed-crow',
+    type: { en: 'Predecessor', it: 'Predecessore' },
+    summary: {
+      en: 'The old man in the roots, killed in the cave. Benjen says that the Three-Eyed Raven is now Bran.',
+      it: 'Il vecchio tra le radici, ucciso nella grotta. Benjen dice che ora il Corvo con tre occhi è Bran.',
+    },
+  },
+  brBenjen60: {
+    character: 'benjen-stark',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'His uncle, who brings Bran and Meera to a weirwood near the Wall. The Wall’s old spells keep the dead from passing it, Benjen among them, so he leaves Bran and Meera there and rides away, to go on fighting for the living.',
+      it: 'Suo zio, che porta Bran e Meera a un albero-diga vicino alla Barriera. Gli antichi incantesimi della Barriera non lasciano passare i morti, e nemmeno Benjen, che lascia lì Bran e Meera e se ne va a cavallo, per continuare a combattere per i vivi.',
+    },
+  },
+  brMeera60: {
+    character: 'meera-reed',
+    type: { en: 'Protector', it: 'Protettrice' },
+    summary: {
+      en: 'The Reed girl. At the weirwood near the Wall Meera asks whether Bran is ready, and Bran answers that the Three-Eyed Raven has to be.',
+      it: 'La ragazza dei Reed. All’albero-diga vicino alla Barriera Meera chiede a Bran se è pronto, e Bran risponde che il Corvo con tre occhi deve esserlo.',
+    },
+  },
+  brEddard60: {
+    character: 'eddard-stark',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, dead. Back in the vision of the tower, Bran follows Ned inside and finds Ned’s sister Lyanna dying after giving birth. Lyanna begs Ned to keep her newborn son safe from Robert.',
+      it: 'Suo padre, morto. Tornato nella visione della torre, Bran segue Ned all’interno e trova Lyanna, la sorella di Ned, che muore dopo il parto. Lyanna supplica Ned di proteggere da Robert il figlio appena nato.',
+    },
+  },
+  brJon60: {
+    character: 'jon-snow',
+    type: { en: 'Lyanna’s son', it: 'Figlio di Lyanna' },
+    summary: {
+      en: 'Raised as Bran’s half-brother. In the vision of the tower Bran sees Lyanna’s newborn son and realizes the baby is Jon.',
+      it: 'Cresciuto come fratellastro di Bran. Nella visione della torre Bran vede il figlio appena nato di Lyanna e capisce che quel bambino è Jon.',
+    },
+  },
+  // Bran, the books.
+  brColdhands276: {
+    character: 'coldhands',
+    type: { en: 'Guide', it: 'Guida' },
+    summary: {
+      en: 'The rider in black who leads them north on an elk. Coldhands kills five men in black who were trailing them and will not show his face. He never eats, sleeps or breathes mist, and Bran comes to see that Coldhands is dead.',
+      it: 'Il cavaliere in nero che li guida a nord in sella a un alce. Manifredde uccide cinque uomini in nero che li seguivano e non mostra mai il viso. Non mangia, non dorme e il suo fiato non fuma, e Bran capisce che Manifredde è morto.',
+    },
+  },
+  brSummer276: {
+    character: 'summer-direwolf',
+    type: { en: 'Direwolf', it: 'Meta-lupo' },
+    summary: {
+      en: 'His direwolf, whom Bran enters more and more. As Summer, Bran beats the leader of a wolf pack and takes over the pack.',
+      it: 'Il suo meta-lupo, in cui Bran entra sempre più spesso. Nei panni di Estate, Bran sconfigge il capo di un branco di lupi e ne prende il comando.',
+    },
+  },
+  brHodor276: {
+    character: 'hodor',
+    type: { en: 'Carrier', it: 'Portatore' },
+    summary: {
+      en: 'Hodor, who carries Bran north. Bran slips into Hodor at times too, though Hodor seems to dislike it.',
+      it: 'Hodor, che porta Bran a nord. A volte Bran entra anche in Hodor, che però sembra non gradirlo.',
+    },
+  },
+  brJojen276: {
+    character: 'jojen-reed',
+    type: { en: 'Greenseer', it: 'Veggente verde' },
+    summary: {
+      en: 'The Reed boy, growing weak and ill. Jojen will not eat, and tells Meera that this is not the day he dies.',
+      it: 'Il ragazzo dei Reed, sempre più debole e malato. Jojen non vuole mangiare e dice a Meera che non è questo il giorno in cui morirà.',
+    },
+  },
+  brMeera276: {
+    character: 'meera-reed',
+    type: { en: 'Friend', it: 'Amica' },
+    summary: {
+      en: 'The Reed girl. Meera presses Coldhands to show his face, and asks who the three-eyed crow is. A friend, Coldhands answers, and the last greenseer.',
+      it: 'La ragazza dei Reed. Meera insiste perché Manifredde mostri il viso e chiede chi sia il corvo con tre occhi. Un amico, risponde Manifredde, l’ultimo veggente verde.',
+    },
+  },
+  brColdhands285: {
+    character: 'coldhands',
+    type: { en: 'Former guide', it: 'Ex guida' },
+    summary: {
+      en: 'The rider in black, who brings them to a cave in a hill and fights the dead outside it. The cave’s wards keep Coldhands out. A child of the forest tells Bran that Coldhands was killed long ago.',
+      it: 'Il cavaliere in nero, che li porta a una grotta in una collina e combatte i morti davanti all’ingresso. Le protezioni della grotta tengono fuori Manifredde. Una figlia della foresta dice a Bran che Manifredde è stato ucciso tanto tempo fa.',
+    },
+  },
+  brHodor285: {
+    character: 'hodor',
+    type: { en: 'Carrier', it: 'Portatore' },
+    summary: {
+      en: 'Hodor, who carries Bran up the hill to the cave. When the dead burst from the snow and Hodor falls, Bran slips into Hodor to fight them off.',
+      it: 'Hodor, che porta Bran su per la collina fino alla grotta. Quando i morti sbucano dalla neve e Hodor cade, Bran entra in Hodor per respingerli.',
+    },
+  },
+  brSummer285: {
+    character: 'summer-direwolf',
+    type: { en: 'Direwolf', it: 'Meta-lupo' },
+    summary: {
+      en: 'His direwolf. Outside the cave Summer tore the arm and throat from a dead man grasping Bran.',
+      it: 'Il suo meta-lupo. Davanti alla grotta Estate ha strappato il braccio e la gola a un morto aggrappato a Bran.',
+    },
+  },
+  brMeera285: {
+    character: 'meera-reed',
+    type: { en: 'Friend', it: 'Amica' },
+    summary: {
+      en: 'The Reed girl, who helps Jojen up the hill. As the dead attack, Bran waves Meera on to the cave.',
+      it: 'La ragazza dei Reed, che aiuta Jojen a salire la collina. Quando i morti attaccano, Bran le fa cenno di correre alla grotta.',
+    },
+  },
+  brJojen285: {
+    character: 'jojen-reed',
+    type: { en: 'Greenseer', it: 'Veggente verde' },
+    summary: {
+      en: 'The Reed boy, the weakest of them, whom Meera helps up the hill to the cave.',
+      it: 'Il ragazzo dei Reed, il più debole del gruppo, che Meera aiuta a salire fino alla grotta.',
+    },
+  },
+  brCrow306: {
+    character: 'three-eyed-crow',
+    type: { en: 'Teacher', it: 'Maestro' },
+    summary: {
+      en: 'The last greenseer, an old man on a throne of weirwood roots who was once a lord named Brynden. The old man teaches Bran to slip into ravens and to look into the past through the weirwoods.',
+      it: 'L’ultimo veggente verde, un vecchio su un trono di radici di albero-diga che un tempo era un lord di nome Brynden. Il vecchio insegna a Bran a entrare nei corvi e a guardare il passato attraverso gli alberi-diga.',
+    },
+  },
+  brEddard306: {
+    character: 'eddard-stark',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, dead. After eating a weirwood paste the children of the forest give him, Bran sees Ned through the heart tree of Winterfell, young and praying.',
+      it: 'Suo padre, morto. Dopo aver mangiato una pasta di albero-diga preparata dai figli della foresta, Bran vede Ned attraverso l’albero del cuore di Grande Inverno, giovane e in preghiera.',
+    },
+  },
+  brHodor306: {
+    character: 'hodor',
+    type: { en: 'Carrier', it: 'Portatore' },
+    summary: {
+      en: 'Hodor, who carries Bran to bed when the lessons end. In the cave Bran often slips into Hodor.',
+      it: 'Hodor, che porta Bran a letto quando le lezioni finiscono. Nella grotta Bran entra spesso in Hodor.',
+    },
+  },
+  brMeera306: {
+    character: 'meera-reed',
+    type: { en: 'Friend', it: 'Amica' },
+    summary: {
+      en: 'The Reed girl, who tries to keep up Bran’s spirits and Jojen’s in the cave.',
+      it: 'La ragazza dei Reed, che nella grotta cerca di tenere alto il morale di Bran e di Jojen.',
+    },
+  },
+  brJojen306: {
+    character: 'jojen-reed',
+    type: { en: 'Greenseer', it: 'Veggente verde' },
+    summary: {
+      en: 'The Reed boy, sad and solemn in the cave and still shaking with fits.',
+      it: 'Il ragazzo dei Reed, triste e cupo nella grotta, ancora scosso da tremiti.',
+    },
+  },
+  // Hodor, the show.
+  hoBran52: {
+    character: 'bran-stark',
+    type: { en: 'Boy he carries', it: 'Ragazzo che porta' },
+    summary: {
+      en: 'The boy he carries. In a vision of Winterfell Bran sees Hodor young, a stableboy named Wylis who could talk. Back in the cave Bran calls Hodor by that name, but Hodor can only say “Hodor”.',
+      it: 'Il ragazzo che porta. In una visione di Grande Inverno Bran vede Hodor da giovane, uno stalliere di nome Wylis che sapeva parlare. Tornato nella grotta, Bran chiama Hodor con quel nome, ma Hodor sa dire solo “Hodor”.',
+    },
+  },
+  hoMeera52: {
+    character: 'meera-reed',
+    type: { en: 'Companion', it: 'Compagna di viaggio' },
+    summary: {
+      en: 'The Reed girl, grieving for Jojen. Hodor carries Bran out of the cave to talk with Meera, then back in when she will not talk.',
+      it: 'La ragazza dei Reed, in lutto per Jojen. Hodor porta Bran fuori dalla grotta a parlare con Meera, poi lo riporta dentro quando lei non vuole parlare.',
+    },
+  },
+  hoBran55: {
+    character: 'bran-stark',
+    type: { en: 'Boy he carries', it: 'Ragazzo che porta' },
+    summary: {
+      en: 'The boy he carries. In a vision Bran slips into Hodor and into the young Wylis at once. Hodor drags Bran out of the cave on a sled and holds a door shut against the dead so that Meera can get Bran away. The dead kill Hodor at the door, and in the vision Wylis falls in a fit, repeating Meera’s words until only “Hodor” is left.',
+      it: 'Il ragazzo che porta. In una visione Bran entra insieme in Hodor e nel giovane Wylis. Hodor trascina Bran fuori dalla grotta su una slitta e tiene chiusa una porta contro i morti perché Meera possa portare via Bran. I morti uccidono Hodor alla porta, e nella visione Wylis cade in preda a un attacco e ripete le parole di Meera finché ne resta solo “Hodor”.',
+    },
+  },
+  hoMeera55: {
+    character: 'meera-reed',
+    type: { en: 'Companion', it: 'Compagna di viaggio' },
+    summary: {
+      en: 'The Reed girl, who shouts at Hodor to keep the door shut as she pulls Bran away into the snow.',
+      it: 'La ragazza dei Reed, che grida a Hodor di tenere chiusa la porta mentre trascina via Bran nella neve.',
+    },
+  },
+  hoSummer55: {
+    character: 'summer-direwolf',
+    type: { en: 'Bran’s direwolf', it: 'Meta-lupo di Bran' },
+    summary: {
+      en: 'Bran’s direwolf, killed by the dead during the escape from the cave.',
+      it: 'Il meta-lupo di Bran, ucciso dai morti durante la fuga dalla grotta.',
+    },
+  },
+  hoCrow55: {
+    character: 'three-eyed-crow',
+    type: { en: 'Late greenseer', it: 'Defunto veggente verde' },
+    summary: {
+      en: 'The old man in the roots, killed in the cave by the Night King.',
+      it: 'Il vecchio tra le radici, ucciso nella grotta dal Re della Notte.',
+    },
+  },
+  // Hodor, the books.
+  hoBran276: {
+    character: 'bran-stark',
+    type: { en: 'Boy he carries', it: 'Ragazzo che porta' },
+    summary: {
+      en: 'The boy he carries north. Bran slips into Hodor more often now, and Hodor seems to dislike it.',
+      it: 'Il ragazzo che porta a nord. Bran entra in Hodor sempre più spesso, e a Hodor sembra non piacere.',
+    },
+  },
+  hoColdhands276: {
+    character: 'coldhands',
+    type: { en: 'Guide', it: 'Guida' },
+    summary: {
+      en: 'The rider in black who leads them north on an elk.',
+      it: 'Il cavaliere in nero che li guida a nord in sella a un alce.',
+    },
+  },
+  hoJojen276: {
+    character: 'jojen-reed',
+    type: { en: 'Companion', it: 'Compagno di viaggio' },
+    summary: {
+      en: 'The Reed boy who goes north with them, growing weak and ill.',
+      it: 'Il ragazzo dei Reed che va a nord con loro, sempre più debole e malato.',
+    },
+  },
+  hoBran285: {
+    character: 'bran-stark',
+    type: { en: 'Boy he carries', it: 'Ragazzo che porta' },
+    summary: {
+      en: 'The boy he carries up the hill to the cave. When a dead man bursts from the snow and grabs Hodor’s leg, Bran slips into Hodor to fight.',
+      it: 'Il ragazzo che porta su per la collina fino alla grotta. Quando un morto sbuca dalla neve e afferra Hodor per una gamba, Bran entra in Hodor per combattere.',
+    },
+  },
+  hoColdhands285: {
+    character: 'coldhands',
+    type: { en: 'Former guide', it: 'Ex guida' },
+    summary: {
+      en: 'The rider in black, who fights the dead outside the cave and cannot go into the cave with Bran.',
+      it: 'Il cavaliere in nero, che combatte i morti davanti alla grotta e non può entrare nella grotta con Bran.',
+    },
+  },
+  hoMeera285: {
+    character: 'meera-reed',
+    type: { en: 'Companion', it: 'Compagna di viaggio' },
+    summary: {
+      en: 'The Reed girl, who reached the cave with them as the dead attacked.',
+      it: 'La ragazza dei Reed, arrivata alla grotta con loro mentre i morti attaccavano.',
+    },
+  },
+  hoJojen285: {
+    character: 'jojen-reed',
+    type: { en: 'Companion', it: 'Compagno di viaggio' },
+    summary: {
+      en: 'The Reed boy, too weak to climb alone, who reached the cave with them.',
+      it: 'Il ragazzo dei Reed, troppo debole per salire da solo, arrivato alla grotta con loro.',
+    },
+  },
+  hoBran306: {
+    character: 'bran-stark',
+    type: { en: 'Boy he carries', it: 'Ragazzo che porta' },
+    summary: {
+      en: 'The boy he carries through the cave and to bed. Bran often slips into Hodor there.',
+      it: 'Il ragazzo che porta per la grotta e fino a letto. Lì Bran entra spesso in Hodor.',
+    },
+  },
+  hoCrow306: {
+    character: 'three-eyed-crow',
+    type: { en: 'Greenseer', it: 'Veggente verde' },
+    summary: {
+      en: 'The old man on the throne of roots, who teaches Bran.',
+      it: 'Il vecchio sul trono di radici, che fa da maestro a Bran.',
+    },
+  },
+  // Summer, the show.
+  suBran55: {
+    character: 'bran-stark',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'The boy he belongs to. When the dead break into the cave, Summer stays behind to fight them and is killed, while Bran is carried away.',
+      it: 'Il ragazzo a cui appartiene. Quando i morti entrano nella grotta, Estate resta indietro a combatterli e viene ucciso, mentre Bran viene portato via.',
+    },
+  },
+  suMeera55: {
+    character: 'meera-reed',
+    type: { en: 'Bran’s protector', it: 'Protettrice di Bran' },
+    summary: {
+      en: 'The Reed girl, whom Summer guards as she gets Bran out of the cave.',
+      it: 'La ragazza dei Reed, che Estate difende mentre lei porta Bran fuori dalla grotta.',
+    },
+  },
+  suHodor55: {
+    character: 'hodor',
+    type: { en: 'Bran’s carrier', it: 'Chi porta Bran' },
+    summary: {
+      en: 'The man who carries Bran out of the cave while Summer holds back the dead.',
+      it: 'L’uomo che porta Bran fuori dalla grotta mentre Estate trattiene i morti.',
+    },
+  },
+  // Summer, the books.
+  suBran276: {
+    character: 'bran-stark',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'The boy he belongs to, who enters Summer more and more. Through Summer, Bran beats the leader of a wolf pack and takes over the pack.',
+      it: 'Il ragazzo a cui appartiene, che entra in Estate sempre più spesso. Attraverso Estate, Bran sconfigge il capo di un branco di lupi e ne prende il comando.',
+    },
+  },
+  suColdhands276: {
+    character: 'coldhands',
+    type: { en: 'Guide', it: 'Guida' },
+    summary: {
+      en: 'The rider in black who leads them north on an elk, with ravens about him.',
+      it: 'Il cavaliere in nero che li guida a nord in sella a un alce, circondato da corvi.',
+    },
+  },
+  suMeera276: {
+    character: 'meera-reed',
+    type: { en: 'Bran’s friend', it: 'Amica di Bran' },
+    summary: {
+      en: 'The Reed girl, who goes north with Bran.',
+      it: 'La ragazza dei Reed, che va a nord con Bran.',
+    },
+  },
+  suMeera285: {
+    character: 'meera-reed',
+    type: { en: 'Bran’s friend', it: 'Amica di Bran' },
+    summary: {
+      en: 'The Reed girl, who reached the cave with Bran.',
+      it: 'La ragazza dei Reed, arrivata alla grotta con Bran.',
+    },
+  },
+  suBran285: {
+    character: 'bran-stark',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'The boy he belongs to. Outside the cave Summer tore the arm and throat from a dead man grasping Bran.',
+      it: 'Il ragazzo a cui appartiene. Davanti alla grotta Estate ha strappato il braccio e la gola a un morto aggrappato a Bran.',
+    },
+  },
+  suColdhands285: {
+    character: 'coldhands',
+    type: { en: 'Former guide', it: 'Ex guida' },
+    summary: {
+      en: 'The rider in black, who brought them to the cave and fought the dead outside it.',
+      it: 'Il cavaliere in nero, che li ha portati alla grotta e ha combattuto i morti davanti all’ingresso.',
+    },
+  },
+  // Benjen, the show.
+  beBran56: {
+    character: 'bran-stark',
+    type: { en: 'Nephew', it: 'Nipote' },
+    summary: {
+      en: 'His brother’s son, fleeing the dead with Meera. Benjen saves the two of them with a burning chain. Bran, he says, must now be the Three-Eyed Raven.',
+      it: 'Il figlio di suo fratello, in fuga dai morti con Meera. Benjen li salva tutti e due con una catena in fiamme. Ora, dice, il Corvo con tre occhi deve essere Bran.',
+    },
+  },
+  beMeera56: {
+    character: 'meera-reed',
+    type: { en: 'Bran’s protector', it: 'Protettrice di Bran' },
+    summary: {
+      en: 'The Reed girl, worn out from pulling Bran through the snow. Benjen rides in as the dead close on them, and tells Meera how the children of the forest kept him from turning.',
+      it: 'La ragazza dei Reed, sfinita dopo aver trascinato Bran nella neve. Benjen arriva a cavallo mentre i morti li raggiungono, e racconta a Meera come i figli della foresta gli hanno impedito di trasformarsi.',
+    },
+  },
+  beCrow56: {
+    character: 'three-eyed-crow',
+    type: { en: 'Late greenseer', it: 'Defunto veggente verde' },
+    summary: {
+      en: 'The old man in the roots, who sent Benjen to find Bran before being killed in the cave.',
+      it: 'Il vecchio tra le radici, che prima di essere ucciso nella grotta ha mandato Benjen a cercare Bran.',
+    },
+  },
+  beJon56: {
+    character: 'jon-snow',
+    type: { en: 'Nephew', it: 'Nipote' },
+    summary: {
+      en: 'His brother’s bastard son, whom Benjen took north to join the Night’s Watch.',
+      it: 'Il figlio bastardo di suo fratello, che Benjen ha portato al nord perché si unisse ai Guardiani della notte.',
+    },
+  },
+  beBran60: {
+    character: 'bran-stark',
+    type: { en: 'Nephew', it: 'Nipote' },
+    summary: {
+      en: 'His brother’s son, whom Benjen brings with Meera to a weirwood near the Wall. The Wall’s old spells keep the dead from passing it, Benjen among them, so he leaves Bran and Meera there and rides away to go on fighting for the living.',
+      it: 'Il figlio di suo fratello, che Benjen porta con Meera a un albero-diga vicino alla Barriera. Gli antichi incantesimi della Barriera non lasciano passare i morti, e nemmeno Benjen, che lascia lì Bran e Meera e se ne va: continuerà a combattere per i vivi.',
+    },
+  },
+  beMeera60: {
+    character: 'meera-reed',
+    type: { en: 'Bran’s protector', it: 'Protettrice di Bran' },
+    summary: {
+      en: 'The Reed girl, whom Benjen leaves with Bran at the weirwood. Benjen cannot pass the Wall, and neither can the other dead.',
+      it: 'La ragazza dei Reed, che Benjen lascia con Bran all’albero-diga. Benjen non può passare la Barriera, come gli altri morti.',
+    },
+  },
+  beJon60: {
+    character: 'jon-snow',
+    type: { en: 'Nephew', it: 'Nipote' },
+    summary: {
+      en: 'The boy raised as his brother’s bastard son, whom Benjen took north to join the Night’s Watch.',
+      it: 'Il ragazzo cresciuto come figlio bastardo di suo fratello, che Benjen ha portato al nord perché si unisse ai Guardiani della notte.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -37117,6 +38798,105 @@ export const season1Relationships = {
         bran3.brMeera184,
       ],
     },
+    // Stage 6 (#1966). The show: "Home" (52), "Oathbreaker" (53), "The Door"
+    // (55), "Blood of My Blood" (56) and "The Winds of Winter" (60). The books:
+    // Bran I (276), Bran II (285) and Bran III (306).
+    {
+      episode: 52,
+      chapter: 306,
+      source: 'episode',
+      value: [
+        beyond6.brCrow52,
+        beyond6.brEddard52,
+        beyond6.brHodor52,
+        beyond6.brMeera52,
+        wall4.brJojen40,
+      ],
+    },
+    {
+      episode: 53,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond6.brEddard53,
+        beyond6.brCrow53,
+        beyond6.brMeera53,
+        beyond6.brHodor52,
+        wall4.brJojen40,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond6.brNightKing55,
+        beyond6.brCrow55,
+        beyond6.brHodor55,
+        beyond6.brMeera55,
+        beyond6.brSummer55,
+      ],
+    },
+    {
+      episode: 56,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond6.brBenjen56,
+        beyond6.brMeera56,
+        beyond6.brCrow56,
+        beyond6.brHodor55,
+        beyond6.brSummer55,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond6.brBenjen60,
+        beyond6.brMeera60,
+        beyond6.brEddard60,
+        beyond6.brJon60,
+        beyond6.brCrow56,
+      ],
+    },
+    {
+      episode: 34,
+      chapter: 276,
+      source: 'chapter',
+      value: [
+        beyond6.brColdhands276,
+        beyond6.brSummer276,
+        beyond6.brHodor276,
+        beyond6.brJojen276,
+        beyond6.brMeera276,
+      ],
+    },
+    {
+      episode: 56,
+      chapter: 285,
+      source: 'chapter',
+      value: [
+        beyond6.brColdhands285,
+        beyond6.brHodor285,
+        beyond6.brSummer285,
+        beyond6.brMeera285,
+        beyond6.brJojen285,
+      ],
+    },
+    {
+      episode: 52,
+      chapter: 306,
+      source: 'chapter',
+      value: [
+        beyond6.brCrow306,
+        beyond6.brEddard306,
+        beyond6.brHodor306,
+        beyond6.brMeera306,
+        beyond6.brJojen306,
+      ],
+    },
   ],
   'benjen-stark': [
     { episode: 1, chapter: 6, value: [north.benJon, north.benEddard] },
@@ -37141,6 +38921,33 @@ export const season1Relationships = {
       episode: 9,
       chapter: 66,
       value: [north.benJonRoad, north.benEddardDead, north.benTyrion],
+    },
+    // Stage 6 (#1966), the show's alone: his return in "Blood of My Blood" (56)
+    // and the weirwood near the Wall in "The Winds of Winter" (60). The books
+    // leave him off the page.
+    {
+      episode: 56,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond6.beBran56,
+        beyond6.beMeera56,
+        beyond6.beCrow56,
+        beyond6.beJon56,
+        north.benEddardDead,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond6.beBran60,
+        beyond6.beMeera60,
+        beyond6.beJon60,
+        beyond6.beCrow56,
+        north.benEddardDead,
+      ],
     },
   ],
   // The show names him only in "The Pointy End"; Jon II (chapter 11) does.
@@ -37273,6 +39080,26 @@ export const season1Relationships = {
         winterfell2.suBMeera102,
       ],
     },
+    // Stage 6 (#1966). The show: "The Door" (55), where he dies; his page keeps
+    // those cards. The books: Bran I (276) and Bran II (285).
+    {
+      episode: 55,
+      chapter: 344,
+      source: 'episode',
+      value: [beyond6.suBran55, beyond6.suMeera55, beyond6.suHodor55],
+    },
+    {
+      episode: 34,
+      chapter: 276,
+      source: 'chapter',
+      value: [beyond6.suBran276, beyond6.suColdhands276, beyond6.suMeera276],
+    },
+    {
+      episode: 56,
+      chapter: 285,
+      source: 'chapter',
+      value: [beyond6.suBran285, beyond6.suColdhands285, beyond6.suMeera285],
+    },
   ],
   'shaggydog': [
     { episode: 10, chapter: 25, source: 'chapter', value: [north.shaRickon] },
@@ -37396,6 +39223,32 @@ export const season1Relationships = {
       chapter: 341,
       source: 'episode',
       value: [wall5.ghJon50, wall5.ghSam47, wall4.ghRast35],
+    },
+    // Stage 6, the Wall (#1964): "The Red Woman" (51) and "Home" (52); the
+    // books' Jon I (275) and Jon XIII (341). See `wall6`.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [wall6.ghJon51, wall5.ghSam47, wall4.ghRast35],
+    },
+    {
+      episode: 52,
+      chapter: 344,
+      source: 'episode',
+      value: [wall6.ghJon52, wall5.ghSam47, wall4.ghRast35],
+    },
+    {
+      episode: 51,
+      chapter: 275,
+      source: 'chapter',
+      value: [wall6.ghJon275, wall4.ghYgritte199],
+    },
+    {
+      episode: 57,
+      chapter: 341,
+      source: 'chapter',
+      value: [wall6.ghJon341, wall4.ghYgritte199],
     },
   ],
   'theon-greyjoy': [
@@ -37998,6 +39851,63 @@ export const season1Relationships = {
         wall4.hoSam200,
         winterfell2.hoBJojen143,
         winterfell2.hoBMeera143,
+      ],
+    },
+    // Stage 6 (#1966). The show: "Home" (52) and "The Door" (55), where he
+    // dies; his page keeps those cards. The books: Bran I to III (276, 285, 306).
+    {
+      episode: 52,
+      chapter: 306,
+      source: 'episode',
+      value: [
+        beyond6.hoBran52,
+        beyond6.hoMeera52,
+        wall4.hoJojen40,
+        wall4.hoCrow40,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond6.hoBran55,
+        beyond6.hoMeera55,
+        beyond6.hoSummer55,
+        beyond6.hoCrow55,
+      ],
+    },
+    {
+      episode: 34,
+      chapter: 276,
+      source: 'chapter',
+      value: [
+        beyond6.hoBran276,
+        beyond6.hoColdhands276,
+        beyond6.hoJojen276,
+        winterfell2.hoBMeera143,
+      ],
+    },
+    {
+      episode: 56,
+      chapter: 285,
+      source: 'chapter',
+      value: [
+        beyond6.hoBran285,
+        beyond6.hoColdhands285,
+        beyond6.hoJojen285,
+        beyond6.hoMeera285,
+      ],
+    },
+    {
+      episode: 52,
+      chapter: 306,
+      source: 'chapter',
+      value: [
+        beyond6.hoBran306,
+        beyond6.hoCrow306,
+        beyond6.hoJojen285,
+        beyond6.hoMeera285,
       ],
     },
   ],
@@ -39477,6 +41387,19 @@ export const season1Relationships = {
         wall5.jnMelisandre50,
       ],
     },
+    // Stage 6, the Wall (#1964): episode 51, with Stannis gone, Davos is his former Hand.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall5.jnAlliser50,
+        wall5.jnOlly50,
+        wall5.jnSam50,
+        wall6.jnDavos51,
+        wall5.jnMelisandre50,
+      ],
+    },
     // The books: Samwell I (231), Samwell II (241), the swap, and Samwell IV
     // (261), Aemon's death. Jon's own chapters are A Dance with Dragons'.
     {
@@ -39513,6 +41436,250 @@ export const season1Relationships = {
         wall5.jnAemon261,
         wall5.jnStannis231,
         wall5.jnMelisandre231,
+      ],
+    },
+    // Stage 6, the Wall (#1964). The show: "Oathbreaker" (53) to "The
+    // Winds of Winter" (60); dead at 50, he has no snapshot of his own at 51
+    // or 52. The books: Jon I (275) to Jon XIII (341). See `wall6`.
+    {
+      episode: 53,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.jnAlliser53,
+        wall6.jnOlly53,
+        wall6.jnDavos53,
+        wall6.jnMelisandre53,
+        wall6.jnEdd53,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        wall6.jnSansa54,
+        wall6.jnRamsay54,
+        wall6.jnRickon54,
+        wall6.jnTormund54,
+        wall6.jnEdd54,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 307,
+      source: 'episode',
+      value: [
+        wall6.jnSansa55,
+        wall6.jnRamsay54,
+        wall6.jnEdd55,
+        wall6.jnDavos55,
+        wall6.jnTormund55,
+      ],
+    },
+    {
+      episode: 57,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.jnLyanna57,
+        wall6.jnRobett57,
+        wall6.jnTormund57,
+        wall6.jnSansa57,
+        wall6.jnDavos57,
+      ],
+    },
+    {
+      episode: 59,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.jnRamsay59,
+        wall6.jnRickon59,
+        wall6.jnSansa59,
+        wall6.jnMelisandre59,
+        wall6.jnTormund59,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.jnMelisandre60,
+        wall6.jnDavos60,
+        wall6.jnSansa60,
+        wall6.jnLyanna60,
+        wall6.jnTormund60,
+      ],
+    },
+    {
+      episode: 51,
+      chapter: 275,
+      source: 'chapter',
+      value: [
+        wall6.jbStannis275,
+        wall6.jbMelisandre275,
+        wall6.jbGhost275,
+        wall6.jbMance275,
+        wall5.jnSam231,
+      ],
+    },
+    {
+      episode: 51,
+      chapter: 279,
+      source: 'chapter',
+      value: [
+        wall6.jbJanos279,
+        wall6.jbStannis279,
+        wall6.jbEdd279,
+        wall5.jnGilly241,
+        wall5.jnSam231,
+      ],
+    },
+    {
+      episode: 52,
+      chapter: 282,
+      source: 'chapter',
+      value: [
+        wall6.jbMance282,
+        wall6.jbMelisandre282,
+        wall6.jbStannis282,
+        wall6.jbBowen282,
+        wall6.jbJanos279,
+      ],
+    },
+    {
+      episode: 53,
+      chapter: 289,
+      source: 'chapter',
+      value: [
+        wall6.jbStannis289,
+        wall6.jbLordOfBones289,
+        wall6.jbMelisandre289,
+        wall6.jbBowen289,
+        wall6.jbMance282,
+      ],
+    },
+    // Jon V (293): Stannis has gone from the Wall.
+    {
+      episode: 53,
+      chapter: 293,
+      source: 'chapter',
+      value: [
+        wall6.jbStannis300,
+        wall6.jbLordOfBones289,
+        wall6.jbMelisandre289,
+        wall6.jbBowen289,
+        wall6.jbMance282,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 300,
+      source: 'chapter',
+      value: [
+        wall6.jbAlliser300,
+        wall6.jbLordOfBones300,
+        wall6.jbArya300,
+        wall6.jbMelisandre300,
+        wall6.jbStannis300,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 303,
+      source: 'chapter',
+      value: [
+        wall6.jbMance303,
+        wall6.jbLordOfBones303,
+        wall6.jbMelisandre303,
+        wall6.jbAlliser300,
+        wall6.jbArya300,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 307,
+      source: 'chapter',
+      value: [
+        wall6.jbStannis307,
+        wall6.jbMance307,
+        wall6.jbEdd307,
+        wall6.jbArya300,
+        wall6.jbMelisandre303,
+      ],
+    },
+    {
+      episode: 56,
+      chapter: 311,
+      source: 'chapter',
+      value: [
+        wall6.jbVal311,
+        wall6.jbBowen311,
+        wall6.jbOthell311,
+        wall6.jbLeathers311,
+        wall6.jbWunWun311,
+      ],
+    },
+    {
+      episode: 57,
+      chapter: 316,
+      source: 'chapter',
+      value: [
+        wall6.jbSelyse316,
+        wall6.jbShireen316,
+        wall6.jbWunWun316,
+        wall6.jbAxell316,
+        wall6.jbArya316,
+      ],
+    },
+    {
+      episode: 57,
+      chapter: 321,
+      source: 'chapter',
+      value: [
+        wall6.jbAlys321,
+        wall6.jbSigorn321,
+        wall6.jbCotter321,
+        wall6.jbStannis321,
+        wall6.jbVal321,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 325,
+      source: 'chapter',
+      value: [
+        wall6.jbTormund325,
+        wall6.jbSelyse325,
+        wall6.jbVal325,
+        wall6.jbBowen325,
+        wall6.jbCotter321,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 330,
+      source: 'chapter',
+      value: [
+        wall6.jbTormund330,
+        wall6.jbCotter330,
+        wall6.jbGhost330,
+        wall6.jbSelyse325,
+        wall6.jbVal325,
+      ],
+    },
+    {
+      episode: 57,
+      chapter: 341,
+      source: 'chapter',
+      value: [
+        wall6.jbRamsay341,
+        wall6.jbTormund341,
+        wall6.jbBowen341,
+        wall6.jbWunWun341,
+        wall6.jbMelisandre341,
       ],
     },
   ],
@@ -40531,6 +42698,70 @@ export const season1Relationships = {
         wall5.alAemon47,
       ],
     },
+    // Stage 6, the Wall (#1964): the show from "The Red Woman" (51) to his
+    // hanging in "Oathbreaker" (53); the books' Jon VI (300). See `wall6`.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.alJonLate51,
+        wall6.alDavos51,
+        wall5.alOlly50,
+        wall5.alTormund49,
+        wall5.alSam47,
+      ],
+    },
+    {
+      episode: 52,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.alTormund52,
+        wall6.alDavos52,
+        wall6.alOlly52,
+        wall6.alEdd52,
+        wall6.alJon51,
+      ],
+    },
+    {
+      episode: 53,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.alJon53,
+        wall6.alOlly53,
+        wall6.alOthell53,
+        wall6.alBowen53,
+        wall6.alTormund52,
+      ],
+    },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall6.alJon272,
+        wall6.alJanos272,
+        wall6.alOthell300,
+        wall6.alLordOfBones300,
+        wall3.alJeorPast,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 300,
+      source: 'chapter',
+      value: [
+        wall6.alJon300,
+        wall6.alJanos300,
+        wall6.alOthell300,
+        wall6.alLordOfBones300,
+        wall3.alJeorPast,
+      ],
+    },
   ],
   // The show names him at Castle Black as he leaves with Tyrion; the book
   // has him join the party on the road north (Tyrion II, chapter 14). Only
@@ -40914,6 +43145,63 @@ export const season1Relationships = {
         links.othlSamwell,
       ],
     },
+    // Stage 6, the Wall (#1964): "The Red Woman" (51), with Sam gone south.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        wall6.otJonLate51,
+        wall5.otAlliser50,
+        wall5.otOlly50,
+        wall6.otSam53,
+      ],
+    },
+    // Stage 6, the Wall (#1964): "Home" (52), where Jon lives again.
+    {
+      episode: 52,
+      chapter: 344,
+      source: 'episode',
+      value: [wall6.otJon52, wall5.otAlliser50, wall5.otOlly50, wall6.otSam53],
+    },
+    // Stage 6, the Wall (#1964): his hanging in "Oathbreaker" (53); the
+    // books' Jon VIII (311) and Jon XIII (341). See `wall6`.
+    {
+      episode: 53,
+      chapter: 344,
+      source: 'episode',
+      value: [wall6.otJon53, wall6.otAlliser53, wall6.otOlly53, wall6.otSam53],
+    },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [wall6.otJon272, wall6.otAlliser311, wall6.otJanos272],
+    },
+    {
+      episode: 56,
+      chapter: 311,
+      source: 'chapter',
+      value: [
+        wall6.otJon311,
+        wall6.otBowen311,
+        wall6.otLeathers311,
+        wall6.otAlliser311,
+      ],
+    },
+    {
+      episode: 57,
+      chapter: 341,
+      source: 'chapter',
+      value: [
+        wall6.otJon341,
+        wall6.otBowen341,
+        wall6.otLeathers311,
+        wall6.otAlliser311,
+      ],
+    },
   ],
   // Books only: his show gate (episode 41) is past the stage.
   'bowen-marsh': [
@@ -40970,6 +43258,69 @@ export const season1Relationships = {
         wall4.boOthell223,
         links.bowSamwell,
         wall3.boJeorPast,
+      ],
+    },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall6.boJon272,
+        wall6.boJanos272,
+        wall6.boOthell282,
+        wall6.boSam272,
+        wall3.boJeorPast,
+      ],
+    },
+    // Stage 6, the Wall (#1964): the books' Jon III (282), VIII (311), XI
+    // (325) and XIII (341). His page stays the books' alone; his show
+    // hanging in "Oathbreaker" (53) is told on Jon's, Alliser's and Othell's
+    // pages. See `wall6`.
+    {
+      episode: 52,
+      chapter: 282,
+      source: 'chapter',
+      value: [
+        wall6.boJon282,
+        wall6.boStannis282,
+        wall6.boOthell282,
+        wall6.boSam282,
+        wall3.boJeorPast,
+      ],
+    },
+    {
+      episode: 56,
+      chapter: 311,
+      source: 'chapter',
+      value: [
+        wall6.boJon311,
+        wall6.boLeathers311,
+        wall6.boOthell311,
+        wall6.boStannis311,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 325,
+      source: 'chapter',
+      value: [
+        wall6.boJon325,
+        wall6.boTormund325,
+        wall6.boLeathers311,
+        wall6.boOthell311,
+      ],
+    },
+    {
+      episode: 57,
+      chapter: 341,
+      source: 'chapter',
+      value: [
+        wall6.boJon341,
+        wall6.boOthell341,
+        wall6.boTormund325,
+        wall6.boLeathers311,
       ],
     },
   ],
@@ -45855,6 +48206,33 @@ export const season1Relationships = {
         wall5.jaAlliser43,
         wall5.jaStannis43,
         wall4.jaTyrion31,
+      ],
+    },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall6.jaJon272,
+        wall4.jaStannis222,
+        wall6.jaOthell272,
+        wall4.jaBowen223,
+        wall6.jaAlliser272,
+      ],
+    },
+    // Stage 6, the Wall (#1964): the books' Jon II (279), where Jon beheads
+    // him. See `wall6`.
+    {
+      episode: 51,
+      chapter: 279,
+      source: 'chapter',
+      value: [
+        wall6.jaJon279,
+        wall6.jaStannis279,
+        wall6.jaAlliser279,
+        wall4.jaBowen223,
       ],
     },
   ],
