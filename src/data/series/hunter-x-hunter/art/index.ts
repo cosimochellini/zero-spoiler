@@ -420,16 +420,36 @@ export const DRAWINGS = {
   ...CHIMERA_ANT_ABILITY_DRAWINGS,
   ...YORKNEW_CITY_DRAWINGS,
   ...GREED_ISLAND_DRAWINGS,
-  // Hunter licence, chapter 1. Keep the emblem legible without lettering.
+  // Gon's Hunter licence, a card a little thicker than a credit card, tilted:
+  // the Association's emblem in its panel, two bold strokes leaning together
+  // over two thin ones, the diamond between them in tint. Below it the strip
+  // and the lines of script, as strokes with no letters. Satotz hands it to
+  // him in episode 20 / chapter 35, inside the arc. Seen on the wiki file pages
+  // "Hunter License card" and "Chap 35 - Satotz giving Gon his Hunter License".
   'hunter-exam-arc': [
     {
-      d: 'M35 46 L104 29 Q111 27 113 35 L139 141 Q141 149 133 151 L64 168 Q56 170 54 162 L28 56 Q26 48 35 46 Z',
+      d: 'M26.6 34.5 L104.3 15.6 Q112.1 13.7 114 21.5 L144.3 145.8 Q146.2 153.6 138.4 155.5 L60.7 174.4 Q52.9 176.3 51 168.5 L20.7 44.2 Q18.8 36.4 26.6 34.5 Z',
     },
-    { d: 'M32 68 L117 47 M50 143 L135 122' },
-    { d: 'M53 82 L103 70 L65 132 L115 120 Z', role: 'accent' },
-    { d: 'M58 103 L69 110 L62 121 M105 85 L98 96 L109 103' },
-    { d: 'M69 153 L91 148 M112 143 L125 140', role: 'soft' },
-    shadow(82, 179, 50),
+    {
+      d: 'M120.3 22 L150.6 146.3 Q153.4 158 141.8 160.8 L64.1 179.8',
+      role: 'soft',
+    },
+    { d: 'M29 44.2 L106.7 25.3 L122.8 91.4 L45.1 110.3 Z' },
+    { d: 'M70.7 46.4 L85.8 66.4 L81.6 91.1 L66.4 71.1 Z', role: 'accent' },
+    {
+      d: 'M57.1 45.6 L53.6 99 M66.4 71.1 L65.3 96.1 M82.3 39.5 L110 85.2 M85.8 66.4 L98.3 88.1 M53.2 46.6 L86.2 38.5 M53.6 99 L65.3 96.1 M110 85.2 L98.3 88.1',
+    },
+    {
+      d: 'M37.6 50.4 L55.6 68.3 M101.8 34.7 L94.1 58.9 M66.1 78.7 L79 91.7 M89.6 73 L84.1 90.5',
+    },
+    {
+      d: 'M40.1 123.9 L133.4 101.1 M43 135.5 L136.2 112.8 M49.8 121.5 L52.7 133.1 M123.7 103.5 L126.5 115.1',
+    },
+    {
+      d: 'M57.5 144.3 L127.4 127.3 M60.1 155 L83.4 149.3 M95.1 146.5 L130 138 M62.4 164.7 L78 160.9 M89.6 158.1 L113 152.4',
+      role: 'soft',
+    },
+    shadow(86, 184, 50),
   ],
 
   // Heavens Arena above the clouds, chapter 44 / episode 27.

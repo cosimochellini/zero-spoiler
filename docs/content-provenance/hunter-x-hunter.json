@@ -7,6 +7,8 @@
       "https://it.wikipedia.org/wiki/Capitoli_di_Hunter_%C3%97_Hunter?oldid=153336396#Volumi_1-10",
       "https://hunterxhunter.fandom.com/wiki/Hunter_License?oldid=405166",
       "https://hunterxhunter.fandom.com/wiki/Hunter_License/Image_Gallery?oldid=420574",
+      "https://hunterxhunter.fandom.com/wiki/Chapter_35?oldid=416145",
+      "https://hunterxhunter.fandom.com/wiki/Episode_20_(2011)?oldid=410782",
       "https://hunterxhunter.fandom.com/wiki/Hunter_Exam?oldid=425760"
     ],
     "unverified": [
@@ -14,7 +16,7 @@
       "Summary (Gon leaves Whale Island for the exam and to look for the Hunter father he never met) against the Chapter 1 and Episode 1 (2011) synopses.",
       "Italian name: Italian Wikipedia says «esame per diventare Hunter»; the short «Esame Hunter» is not checked against the Italian edition or dub.",
       "#1393: facts checked on the pinned English Wiki revisions (MediaWiki API) and Italian Wikipedia; manga pages, licensed 2011 anime frames/timestamps and Italian dub forms not viewed.",
-      "#1329: first drawing is the Hunter licence seen from its back (a credit-card-like card, a little thicker, with a magnetic strip), from the Hunter License page's Appearance; the card's front design is not described in the wiki text, so no emblem is drawn. Chapter 1 (Kite's dropped card) and episode 20 (2011, the card's anime debut) not viewed."
+      "#2414: first drawing is the front of Gon's Hunter licence, which Satotz hands him in chapter 35 and episode 20 (2011, the card's anime debut), with the Association's emblem in its panel. Seen on the wiki file pages \"Hunter License card\" and \"Chap 35 - Satotz giving Gon his Hunter License\" in a browser (the way chosen in #2320) by the orchestrator, and drawn from that description; no image is committed. The licence dropped in chapter 1 is another, a Double-Star one, and is not drawn."
     ]
   },
   "mito-freecss": {
@@ -6170,7 +6172,8 @@
     ],
     "unverified": [
       "Exact manga page, licensed anime timestamp and 2011 Italian dub form were not directly checked. See the Election coverage inventory for explicit naming evidence.",
-      "#2081: the seven other candidates (Bushidora, Cutie, Ickshonpe, Linne, Loupe, Sanbica, Teradein) are not filed among those met here: they are first shown on video (chapter 326)."
+      "#2081: the seven other candidates (Bushidora, Cutie, Ickshonpe, Linne, Loupe, Sanbica, Teradein) are not filed among those met here: they are first shown on video (chapter 326).",
+      "#2414: the emblem on the headquarters is drawn after the Association's logo, as the faction's drawing has it; the frame of the building was not viewed again."
     ]
   },
   "world-tree": {
@@ -9728,7 +9731,7 @@
       "https://it.wikipedia.org/wiki/Personaggi_di_Hunter_%C3%97_Hunter"
     ],
     "unverified": [
-      "The manga alone calls them thieves at chapter 2, so the summary says only what both media tell at 1/2: the group killed Kurapika's clan.",
+      "The manga alone calls them thieves, and Kurapika the last of his clan, at chapter 2, so the summary and the first description on the ranks page (#2412) say only what both media tell at 1/2: the group killed Kurapika's clan, and he wants to become a Hunter to catch them.",
       "#2021: the twelve-legged spider is the wiki's description of the tattoo; its exact shape was not viewed. No number is drawn. It is first shown at 9/18, after the gate, inside the opening arc and exposing nobody."
     ]
   },
@@ -9749,12 +9752,15 @@
     "sources": [
       "https://hunterxhunter.fandom.com/wiki/Chapter_39?oldid=416148",
       "https://hunterxhunter.fandom.com/wiki/Episode_22_(2011)?oldid=416397",
+      "https://hunterxhunter.fandom.com/wiki/Chapter_13?oldid=416135",
+      "https://hunterxhunter.fandom.com/wiki/Episode_7_(2011)?oldid=416003",
       "https://hunterxhunter.fandom.com/wiki/Zoldyck_Family?oldid=425887",
       "https://hunterxhunter.fandom.com/wiki/Testing_Gate?oldid=421729",
       "https://it.wikipedia.org/wiki/Personaggi_di_Hunter_%C3%97_Hunter"
     ],
     "unverified": [
-      "That the family owns the whole mountain, and that nobody has seen the house, is told by the manga alone at this gate, so the summary leaves both out.",
+      "That the family owns the whole mountain, and that nobody has seen the house, is told by the manga alone at this gate, so the summary and the description on the ranks page (#2412) leave both out.",
+      "That the family are assassins is told before this gate, in chapter 13 and episode 7; the Episode 22 synopsis does not repeat it.",
       "#2021: seen on the wiki file page \"Testing Gate Manga\" in a browser (the way chosen in #2320) by the orchestrator, and drawn from that description; no image is committed."
     ]
   },
