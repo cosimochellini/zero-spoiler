@@ -39,6 +39,22 @@ const FORMER_WARLORD = role(
   'Former Warlord',
 )
 const CROSS_GUILD = role('Membro della Cross Guild', 'Cross Guild member')
+const BW_AGENT = role('Agente di Baroque Works', 'Baroque Works agent')
+const BW_OFFICER = role(
+  'Agente ufficiale di Baroque Works',
+  'Baroque Works officer agent',
+)
+const FORMER_BW_OFFICER = role(
+  'Ex agente ufficiale di Baroque Works',
+  'Former Baroque Works officer agent',
+)
+const BW_FRONTIER = role('Agente di frontiera', 'Frontier agent')
+const FORMER_BW_FRONTIER = role(
+  'Ex agente di frontiera di Baroque Works',
+  'Former Baroque Works frontier agent',
+)
+/** Baroque Works ends with its head's arrest (#2010). */
+const COMPANY_FALLS = { episode: 127, chapter: 211 }
 const CP9_AGENT = role('Agente del Cipher Pol 9', 'Cipher Pol 9 agent')
 const CP0_AGENT = role('Agente del Cipher Pol 0', 'Cipher Pol 0 agent')
 const BLACKBEARD = role('Pirata di Barbanera', 'Blackbeard pirate')
@@ -219,8 +235,9 @@ const ROLES: { changes: Change[]; id: string }[] = [
         chapter: 107,
         onRecordChapter: true,
         from: role('Cacciatore di balene', 'Whale hunter'),
-        to: role('Agente di Baroque Works', 'Baroque Works agent'),
+        to: BW_AGENT,
       },
+      { ...COMPANY_FALLS, from: BW_AGENT, to: FORMER_BW_FRONTIER },
     ],
   },
   {
@@ -261,8 +278,8 @@ const ROLES: { changes: Change[]; id: string }[] = [
         to: role('Ex re di Drum', 'Former king of Drum'),
       },
       {
-        episode: 885,
-        chapter: 906,
+        episode: 778,
+        chapter: 823,
         from: role('Ex re di Drum', 'Former king of Drum'),
         to: role(
           'Re del Regno di Black Drum',
@@ -317,24 +334,95 @@ const ROLES: { changes: Change[]; id: string }[] = [
   {
     id: 'mr-3',
     changes: [
+      { ...COMPANY_FALLS, from: BW_AGENT, to: FORMER_BW_OFFICER },
       {
         episode: 512,
         chapter: 593,
-        from: role('Agente di Baroque Works', 'Baroque Works agent'),
+        from: FORMER_BW_OFFICER,
         to: role('Membro della ciurma di Bagy', 'Member of Buggy’s crew'),
+      },
+      {
+        episode: 1086,
+        chapter: 1058,
+        from: role('Membro della ciurma di Bagy', 'Member of Buggy’s crew'),
+        to: CROSS_GUILD,
+      },
+    ],
+  },
+  {
+    id: 'miss-monday',
+    changes: [{ ...COMPANY_FALLS, from: BW_AGENT, to: FORMER_BW_FRONTIER }],
+  },
+  {
+    id: 'mr-5',
+    changes: [{ ...COMPANY_FALLS, from: BW_AGENT, to: FORMER_BW_OFFICER }],
+  },
+  {
+    id: 'miss-valentine',
+    changes: [{ ...COMPANY_FALLS, from: BW_AGENT, to: FORMER_BW_OFFICER }],
+  },
+  {
+    id: 'miss-goldenweek',
+    changes: [{ ...COMPANY_FALLS, from: BW_AGENT, to: FORMER_BW_OFFICER }],
+  },
+  {
+    id: 'bon-clay',
+    changes: [{ ...COMPANY_FALLS, from: BW_AGENT, to: FORMER_BW_OFFICER }],
+  },
+  {
+    id: 'mr-4',
+    changes: [{ ...COMPANY_FALLS, from: BW_OFFICER, to: FORMER_BW_OFFICER }],
+  },
+  {
+    id: 'miss-doublefinger',
+    changes: [{ ...COMPANY_FALLS, from: BW_OFFICER, to: FORMER_BW_OFFICER }],
+  },
+  {
+    id: 'miss-merry-christmas',
+    changes: [{ ...COMPANY_FALLS, from: BW_OFFICER, to: FORMER_BW_OFFICER }],
+  },
+  {
+    id: 'mr-7',
+    changes: [{ ...COMPANY_FALLS, from: BW_FRONTIER, to: FORMER_BW_FRONTIER }],
+  },
+  {
+    id: 'miss-fathers-day',
+    changes: [{ ...COMPANY_FALLS, from: BW_FRONTIER, to: FORMER_BW_FRONTIER }],
+  },
+  {
+    id: 'mr-13',
+    changes: [
+      {
+        ...COMPANY_FALLS,
+        from: role('Messaggero di Baroque Works', 'Baroque Works messenger'),
+        to: role(
+          'Ex messaggero di Baroque Works',
+          'Former Baroque Works messenger',
+        ),
+      },
+    ],
+  },
+  {
+    id: 'miss-friday',
+    changes: [
+      {
+        ...COMPANY_FALLS,
+        from: role('Messaggera di Baroque Works', 'Baroque Works messenger'),
+        to: role(
+          'Ex messaggera di Baroque Works',
+          'Former Baroque Works messenger',
+        ),
       },
     ],
   },
   {
     id: 'mr-1',
     changes: [
+      { ...COMPANY_FALLS, from: BW_OFFICER, to: FORMER_BW_OFFICER },
       {
         episode: 1086,
         chapter: 1058,
-        from: role(
-          'Agente ufficiale di Baroque Works',
-          'Baroque Works officer agent',
-        ),
+        from: FORMER_BW_OFFICER,
         to: CROSS_GUILD,
       },
     ],
