@@ -2332,7 +2332,7 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Ognuno per la sua rotta', en: 'Each on his own course' },
         body: {
-          it: 'Sull’ammiraglia di [[orlumbus|Orlumbus]] Cavendish ha bevuto la sua coppa di sakè con gli altri sei capitani che hanno giurato fedeltà a [[monkey-d-luffy|Rufy]], anche se Rufy non vuole essere il capo di nessuno. Ora, finita la festa, ognuno di loro riceve un pezzo della Vivre Card di Rufy, e la Megaflotta di Cappello di Paglia si divide. Cavendish saluta e riprende il mare con la sua ciurma.',
+          it: 'Sull’ammiraglia di [[orlumbus|Orlumbus]] Cavendish ha bevuto la sua coppa di sakè con gli altri sei capitani che hanno giurato fedeltà a [[monkey-d-luffy|Rufy]], anche se Rufy non vuole essere il capo di nessuno. Ora, finita la festa, ognuno di loro riceve un pezzo della Vivre Card di Rufy, e la Grande Flotta di Cappello di Paglia si divide. Cavendish saluta e riprende il mare con la sua ciurma.',
           en: 'Aboard [[orlumbus|Orlumbus]]’s flagship Cavendish has drunk his cup of sake with the six other captains who swore loyalty to [[monkey-d-luffy|Luffy]], though Luffy wants to be nobody’s boss. Now, with the feast over, each of them receives a piece of Luffy’s vivre card, and the Straw Hat Grand Fleet goes its separate ways. Cavendish says goodbye and puts out to sea with his own crew.',
         },
       },
@@ -2439,7 +2439,7 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Sette coppe di sakè', en: 'Seven cups of sake' },
         body: {
-          it: 'Sull’ammiraglia di [[orlumbus|Orlumbus]] sette capitani offrono a [[monkey-d-luffy|Rufy]] le loro ciurme, e Bartolomeo guida la cerimonia: ognuno berrà una coppa di sakè per diventare suo sottoposto. Rufy rifiuta, non vuole sottoposti né essere il capo di nessuno. Allora, visto che possono fare quello che vogliono, decidono di bere lo stesso e di accorrere ogni volta che lui ne avrà bisogno. Bartolomeo beve con [[cavendish|Cavendish]], [[sai|Sai]], [[ideo|Ideo]], [[leo|Leo]], [[hajrudin|Hajrudin]] e Orlumbus, e nasce la Megaflotta di Cappello di Paglia.',
+          it: 'Sull’ammiraglia di [[orlumbus|Orlumbus]] sette capitani offrono a [[monkey-d-luffy|Rufy]] le loro ciurme, e Bartolomeo guida la cerimonia: ognuno berrà una coppa di sakè per diventare suo sottoposto. Rufy rifiuta, non vuole sottoposti né essere il capo di nessuno. Allora, visto che possono fare quello che vogliono, decidono di bere lo stesso e di accorrere ogni volta che lui ne avrà bisogno. Bartolomeo beve con [[cavendish|Cavendish]], [[sai|Sai]], [[ideo|Ideo]], [[leo|Leo]], [[hajrudin|Hajrudin]] e Orlumbus, e nasce la Grande Flotta di Cappello di Paglia.',
           en: 'Aboard [[orlumbus|Orlumbus]]’s flagship seven captains offer [[monkey-d-luffy|Luffy]] their crews, and Bartolomeo leads the ceremony: each will drink a cup of sake to become his subordinate. Luffy refuses; he wants no subordinates and will be nobody’s boss. So, since they can do as they please, they decide to drink anyway and to come whenever he needs them. Bartolomeo drinks with [[cavendish|Cavendish]], [[sai|Sai]], [[ideo|Ideo]], [[leo|Leo]], [[hajrudin|Hajrudin]] and Orlumbus, and the Straw Hat Grand Fleet is born.',
         },
       },

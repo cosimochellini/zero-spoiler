@@ -10,7 +10,7 @@ import type { OnePieceAffiliation, OnePieceSaga } from './saga'
  */
 
 const GRAND_FLEET = {
-  it: 'Megaflotta di Cappello di Paglia',
+  it: 'Grande Flotta di Cappello di Paglia',
   en: 'Straw Hat Grand Fleet',
 }
 
@@ -2134,7 +2134,7 @@ export const dressrosa: OnePieceSaga = {
           episode: 745,
           chapter: 800,
           value: {
-            it: 'Capitano di una nave della Megaflotta di Cappello di Paglia',
+            it: 'Capitano di una nave della Grande Flotta di Cappello di Paglia',
             en: 'Captain of a ship of the Straw Hat Grand Fleet',
           },
         },
@@ -2192,7 +2192,7 @@ export const dressrosa: OnePieceSaga = {
           chapter: 800,
           factions: ['straw-hat-grand-fleet'],
           value: {
-            it: 'Megaflotta di Cappello di Paglia, con altri quattro giganti',
+            it: 'Grande Flotta di Cappello di Paglia, con altri quattro giganti',
             en: 'Straw Hat Grand Fleet, with four other giants',
           },
         },
@@ -2226,7 +2226,7 @@ export const dressrosa: OnePieceSaga = {
           chapter: 1130,
           factions: ['new-giant-warrior-pirates', 'straw-hat-grand-fleet'],
           value: {
-            it: 'Nuovi Pirati Giganti Guerrieri, capitano; Megaflotta di Cappello di Paglia; figlio del re di Erbaf',
+            it: 'Nuovi Pirati Giganti Guerrieri, capitano; Grande Flotta di Cappello di Paglia; figlio del re di Erbaf',
             en: 'New Giant Warrior Pirates, captain; Straw Hat Grand Fleet; son of the King of Elbaph',
           },
         },
@@ -2794,7 +2794,7 @@ export const dressrosa: OnePieceSaga = {
           chapter: 800,
           factions: ['tontatta', 'straw-hat-grand-fleet'],
           value: {
-            it: 'Regno di Tontatta; Megaflotta di Cappello di Paglia',
+            it: 'Regno di Tontatta; Grande Flotta di Cappello di Paglia',
             en: 'Tontatta Kingdom; Straw Hat Grand Fleet',
           },
         },

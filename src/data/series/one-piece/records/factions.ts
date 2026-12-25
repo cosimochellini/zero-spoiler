@@ -376,7 +376,7 @@ export const DRESSROSA_FACTIONS: OnePieceEntity[] = [
     revealedAtEpisode: 745,
     revealedAtChapter: 800,
     name: {
-      it: 'Megaflotta di Cappello di Paglia',
+      it: 'Grande Flotta di Cappello di Paglia',
       en: 'Straw Hat Grand Fleet',
     },
     summary: {

@@ -108,7 +108,7 @@ export const FACTION_LABELS: Record<Locale, Record<Faction, string>> = {
   },
   it: {
     'straw-hat-pirates': 'Pirati di Cappello di Paglia',
-    'straw-hat-grand-fleet': 'Megaflotta di Cappello di Paglia',
+    'straw-hat-grand-fleet': 'Grande Flotta di Cappello di Paglia',
     'emperors': 'Imperatori',
     'warlords': 'Flotta dei Sette',
     'marines': 'Marina',

@@ -33,6 +33,9 @@ viewed. A synopsis seldom gives the exact words.
 - One group for the kingdom's family, ministers and Megalo. The Fake Straw Hat
   Crew is left out.
 
+The dub evidence for the Italian names is in
+[the Dressrosa inventory](one-piece-factions-dressrosa.md#dub-evidence-for-the-italian-names).
+
 ## Gates
 
 | Faction              | Episode | Chapter | Scene                                                                             | Sources                                                                                                                                                                                                                                                                        |
