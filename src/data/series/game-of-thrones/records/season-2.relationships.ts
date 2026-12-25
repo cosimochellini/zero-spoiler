@@ -11804,6 +11804,24 @@ const beyond6 = {
 } satisfies Record<string, Relationship>
 
 const riverlands6 = {
+  // Dagmer, the show: "The Red Woman" (51), Theon and Luwin typed for the
+  // stage, the scenes as at "Mhysa" (30).
+  dagTheon51: {
+    character: 'theon-greyjoy',
+    type: { en: 'Former commander', it: 'Ex comandante' },
+    summary: {
+      en: 'The prince he once served. When the ironmen turned on Theon, Dagmer knocked him out and handed him over to the Boltons.',
+      it: 'Il principe che un tempo serviva. Quando gli uomini di ferro si sono rivoltati contro Theon, Dagmer lo ha tramortito e consegnato ai Bolton.',
+    },
+  },
+  dagLuwin51: {
+    character: 'luwin',
+    type: { en: 'Late maester', it: 'Defunto maestro' },
+    summary: {
+      en: 'The late maester of Winterfell, who tried to stop the ironmen from taking Theon. Dagmer stabbed him with a spear.',
+      it: 'Il defunto maestro di Grande Inverno, che ha cercato di impedire agli uomini di ferro di prendere Theon. Dagmer lo ha trafitto con una lancia.',
+    },
+  },
   balYara52: {
     character: 'asha-greyjoy',
     type: { en: 'Daughter', it: 'Figlia' },
@@ -11958,10 +11976,10 @@ const riverlands6 = {
   },
   briSansa58: {
     character: 'sansa-stark',
-    type: { en: 'Lady she serves', it: 'Signora che serve' },
+    type: { en: 'Lady she serves', it: 'Lady che serve' },
     summary: {
       en: 'The lady she serves, who sent Brienne to Riverrun with a letter for the Blackfish. Brienne has Podrick send Sansa word that the Blackfish will not help.',
-      it: 'La signora che serve, che ha mandato Brienne a Delta delle Acque con una lettera per il Pesce Nero. Brienne fa mandare a Sansa la notizia che il Pesce Nero non aiuterà.',
+      it: 'La lady che serve, che ha mandato Brienne a Delta delle Acque con una lettera per il Pesce Nero. Brienne fa mandare a Sansa la notizia che il Pesce Nero non aiuterà.',
     },
   },
   briPodrick58: {
@@ -14196,6 +14214,14 @@ export const season2Relationships = {
       chapter: 344,
       source: 'episode',
       value: [bran3.daTheon30, bran3.daLuwin30, bran3.daRamsay30],
+    },
+    // Stage 6 (#1970), the show: "The Red Woman" (51), ordered by the stage's
+    // opening (272), which types Theon and Luwin for the stage.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'episode',
+      value: [riverlands6.dagTheon51, riverlands6.dagLuwin51, bran3.daRamsay30],
     },
     // Stage 6 (#1970), the books: an opening at the prologue (272), ordered by
     // "The Red Woman" (51), that types the dead Rodrik as such and tells the

@@ -154,15 +154,19 @@ as episode / site chapter; in a one-medium step the other number only orders it.
 
 ## Relationships (#1970)
 
-19 owners get stage-6 snapshots: 32 show entries and 3 book entries, 96 new
-cards. Review round 1 added Genna's book snapshot at Jaime VII (270), once the
-siege is over, and new cards on Walder Rivers's (195), the ghost of High Heart's
-(268) and Thoros's (268) pages. Each returning owner's cards stay in the module
-that filed it, in a `riverlands6` block. The group's row of `STAGE_6_GROUPS`
-lists the owners; `thronesSeason6RiverlandsRelationships.test.ts` checks each
-new card at its pin and one count before it, in both locales, and keeps it out
-of the other medium. Its 71 held rows check the reworded cards below, and the
-types of the dead, over every count the page shows them.
+19 owners get stage-6 snapshots: 33 show entries and 3 book entries. The group
+also adds book cards before the stage where an ended scene was still told as
+ongoing: Genna's snapshot at Jaime VII (270), once the siege is over, and new
+cards on Walder Rivers's (195), the ghost of High Heart's (268), Thoros's (268)
+and Emmon's (270) pages. In all, 106 new cards. Each returning owner's cards
+stay in the module that filed it, in a `riverlands6` block. The group's row of
+`STAGE_6_GROUPS` lists the owners it holds alone (Theon, Asha, Brienne and
+Podrick are in the North's row, #1965);
+`thronesSeason6RiverlandsRelationships.test.ts` checks each new stage-6 card at
+its pin (98 pins) and one count before it, in both locales, and keeps it out of
+the other medium. Its 99 held rows check the reworded cards below, the
+earlier-stage cards, and the types of the dead, over every count the page shows
+them.
 
 Ordering: a show entry carries the Dance chapter its episode adapts (227 for
 Balon's death at 52, 334 and 298 for Theon's homecoming and the kingsmoot, 245
@@ -190,14 +194,14 @@ it now covers:
 - retyped: the dead Robb as "Late king", "Late nephew" or "Late great-nephew" on
   the Blackfish's, Edmure's, Roslin's, Raynald's, Rolph's, Walder Frey's and
   Walder Rivers's pages; Eddard and Beric on Harwin's; Beric on the ghost of
-  High Heart's; Cersei as "Queen" on Bronn's (262); the escaped Blackfish as
-  "Robb's great-uncle" on Jeyne's; Grey Wind as "Wolf left with him" on
-  Raynald's; Brienne as "Accused" on Thoros's and Lem's, "Woman he saved" on
-  Gendry's and "Woman taken with him" on Hyle's; Jaime as "Enemy commander" on
-  the Blackfish's (270).
+  High Heart's; Cersei as "King's mother" on Bronn's (262); the escaped
+  Blackfish as "Robb's great-uncle" on Jeyne's; Grey Wind as "Wolf left with
+  him" on Raynald's; Brienne as "Accused" on Thoros's and Lem's, "Woman he
+  saved" on Gendry's and "Woman taken with him" on Hyle's; Jaime as "Enemy
+  commander" on the Blackfish's (270).
 
-Left to other groups: Gendry's show card on Stannis (#1965), Alyn's card on
-Beric and Ilyn's on Jaime (#1963), Theon's show card on Roose at 52 (#1965).
+Left to other groups: Alyn's card on Beric and Ilyn's on Jaime (#1963). The
+North's cards (#1965) are merged, and this group leaves them as filed.
 
 Not filed: Ray, Hoster Blackwood and Gatins (pending), Tytos and Jonos Blackwood
 (omitted); their scenes add no card. Lem is unnamed in the show.

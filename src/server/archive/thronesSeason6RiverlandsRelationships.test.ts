@@ -1002,6 +1002,26 @@ const PINS: RelationshipPin[] = [
       it: 'e i draghi della regina',
     },
   },
+  // Review round 2: Dagmer’s show page from "The Red Woman" (51).
+  {
+    owner: 'dagmer',
+    person: 'theon-greyjoy',
+    unit: 'episode',
+    at: 51,
+    order: 272,
+    words: { en: 'The prince he once served', it: 'che un tempo serviva' },
+  },
+  {
+    owner: 'dagmer',
+    person: 'luwin',
+    unit: 'episode',
+    at: 51,
+    order: 272,
+    words: {
+      en: 'The late maester of Winterfell',
+      it: 'Il defunto maestro di Grande Inverno',
+    },
+  },
 ]
 
 /** The steps of shared owners that this table pins, as `unit count` labels. */
@@ -1166,10 +1186,13 @@ const HELD: HeldRow[] = [
     person: 'cersei-lannister',
     unit: 'chapter',
     at: 272,
-    type: { en: 'Queen', it: 'Regina' },
+    type: { en: 'King’s mother', it: 'Madre del re' },
     words: { en: 'it was too late', it: 'ma era troppo tardi' },
-    gone: { en: ['it is too late'], it: ['è troppo tardi'] },
-    goneType: { en: 'Queen regent', it: 'Regina reggente' },
+    gone: {
+      en: ['it is too late', 'then queen regent'],
+      it: ['è troppo tardi', 'allora regina reggente'],
+    },
+    goneType: { en: 'Queen', it: 'Regina' },
   },
   {
     owner: 'genna-lannister',
@@ -1708,11 +1731,16 @@ const HELD: HeldRow[] = [
     person: 'arya-stark',
     unit: 'chapter',
     at: 268,
+    type: { en: 'Girl she sent away', it: 'Ragazza che ha scacciato' },
     words: {
-      en: 'where a wedding was to be held',
-      it: 'dove ci sarebbe stato un matrimonio',
+      en: 'She bade the girl leave, then told Beric',
+      it: 'Le ha ordinato di andarsene, poi ha detto',
     },
-    gone: { en: ['there is to be a wedding'], it: ['ci sarà un matrimonio'] },
+    gone: {
+      en: ['there is to be a wedding', 'She bids', 'who frightens her'],
+      it: ['ci sarà un matrimonio', 'Le ordina', 'che la spaventa.'],
+    },
+    goneType: { en: 'Girl she sends away', it: 'Ragazza che scaccia' },
   },
   {
     owner: 'thoros-of-myr',
@@ -1847,6 +1875,74 @@ const HELD: HeldRow[] = [
       it: 'finché non è suonato il corno',
     },
     gone: { en: ['horn sounds'], it: ['finché non suona'] },
+  },
+  // Review round 2 on #2436.
+  {
+    owner: 'thoros-of-myr',
+    person: 'sandor-clegane',
+    unit: 'chapter',
+    at: 268,
+    type: { en: 'Man he sent away', it: 'Uomo che ha mandato via' },
+    words: {
+      en: 'Thoros refused it and ordered him away',
+      it: 'Thoros glielo ha negato',
+    },
+    gone: { en: ['Thoros refuses it'], it: ['Thoros glielo nega'] },
+    goneType: { en: 'Man he sends away', it: 'Uomo che manda via' },
+  },
+  {
+    owner: 'emmon-frey',
+    person: 'genna-lannister',
+    unit: 'chapter',
+    at: 270,
+    words: {
+      en: 'who sent Emmon away so that Genna could speak',
+      it: 'che ha mandato via Emmon',
+    },
+    gone: { en: ['who sends Emmon'], it: ['che manda via'] },
+  },
+  {
+    owner: 'dagmer',
+    person: 'theon-greyjoy',
+    unit: 'episode',
+    at: 51,
+    type: { en: 'Former commander', it: 'Ex comandante' },
+    goneType: { en: 'Young commander', it: 'Giovane comandante' },
+  },
+  {
+    owner: 'dagmer',
+    person: 'luwin',
+    unit: 'episode',
+    at: 51,
+    type: { en: 'Late maester', it: 'Defunto maestro' },
+    goneType: { en: 'Maester', it: 'Maestro' },
+  },
+  {
+    owner: 'podrick-payne',
+    person: 'brienne-of-tarth',
+    unit: 'episode',
+    at: 58,
+    type: { en: 'Lady he squires for', it: 'Lady di cui è scudiero' },
+    words: { en: 'The woman he squires for', it: 'La lady di cui è scudiero' },
+    goneType: { it: 'Signora di cui è scudiero' },
+  },
+  {
+    owner: 'podrick-payne',
+    person: 'sansa-stark',
+    unit: 'episode',
+    at: 58,
+    type: { en: 'Lady', it: 'Lady' },
+    words: { en: 'The lady Brienne serves', it: 'La lady che Brienne serve' },
+    goneType: { it: 'Signora' },
+  },
+  {
+    owner: 'brienne-of-tarth',
+    person: 'sansa-stark',
+    unit: 'episode',
+    at: 58,
+    type: { en: 'Lady she serves', it: 'Lady che serve' },
+    words: { en: 'The lady she serves', it: 'La lady che serve' },
+    goneType: { it: 'Signora che serve' },
   },
 ]
 

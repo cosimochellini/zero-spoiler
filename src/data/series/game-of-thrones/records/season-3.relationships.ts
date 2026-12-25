@@ -5086,12 +5086,13 @@ const riverlands6 = {
   },
   ghoArya268: {
     character: 'arya-stark',
-    type: { en: 'Girl she sends away', it: 'Ragazza che scaccia' },
+    type: { en: 'Girl she sent away', it: 'Ragazza che ha scacciato' },
     summary: {
-      en: 'A girl among the outlaws who frightens her. She bids her leave, then tells Beric to seek the girl’s mother at the Twins, where a wedding was to be held.',
-      it: 'Una ragazza tra i fuorilegge che la spaventa. Le ordina di andarsene, poi dice a Beric di cercare la madre di lei alle Torri Gemelle, dove ci sarebbe stato un matrimonio.',
+      en: 'A girl among the outlaws who frightened her. She bade the girl leave, then told Beric to seek the girl’s mother at the Twins, where a wedding was to be held.',
+      it: 'Una ragazza tra i fuorilegge che la spaventava. Le ha ordinato di andarsene, poi ha detto a Beric di cercare la madre di lei alle Torri Gemelle, dove ci sarebbe stato un matrimonio.',
     },
   },
+
   lotWalder60: {
     character: 'walder-frey',
     type: { en: 'Late father', it: 'Padre defunto' },

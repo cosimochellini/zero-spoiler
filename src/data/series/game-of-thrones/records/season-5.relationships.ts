@@ -2788,6 +2788,15 @@ const kingsLanding6 = {
 } satisfies Record<string, Relationship>
 
 const riverlands6 = {
+  // Emmon, the books: Jaime VII (270), Genna’s talk with Jaime in the past.
+  emmGenna270: {
+    character: 'genna-lannister',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, who sent Emmon away so that Genna could speak with Jaime alone.',
+      it: 'La moglie, che ha mandato via Emmon per parlare da sola con Jaime.',
+    },
+  },
   // Genna, the books: Jaime VII (270), once the siege is over.
   genJaime270: {
     character: 'jaime-lannister',
@@ -4412,7 +4421,7 @@ export const season5Relationships = {
       value: [
         riverlands.emmJaime270,
         riverlands.emmEdmure270,
-        riverlands.emmGenna259,
+        riverlands6.emmGenna270,
         riverlands.emmPetyr259,
       ],
     },

@@ -29240,12 +29240,13 @@ const dorne5 = {
   },
   brnCersei262: {
     character: 'cersei-lannister',
-    type: { en: 'Queen', it: 'Regina' },
+    type: { en: 'King’s mother', it: 'Madre del re' },
     summary: {
-      en: 'The king’s mother, then queen regent, uneasy with Bronn ruling so near King’s Landing. Cersei wondered whether Falyse could be set against Bronn, but it was too late.',
-      it: 'La madre del re, allora regina reggente, a disagio con Bronn signore così vicino ad Approdo del Re. Cersei si è chiesta se si potesse usare Falyse contro Bronn, ma era troppo tardi.',
+      en: 'Uneasy with Bronn ruling so near King’s Landing. Cersei wondered whether Falyse could be set against Bronn, but it was too late.',
+      it: 'A disagio con Bronn signore così vicino ad Approdo del Re. Cersei si è chiesta se si potesse usare Falyse contro Bronn, ma era troppo tardi.',
     },
   },
+
   // Jaime, the show: "The Wars To Come" (41) to "Mother's Mercy" (50). His
   // book chapters of A Feast for Crows are the King's Landing and
   // Riverlands groups' (#1865).
@@ -36173,6 +36174,15 @@ const beyond6 = {
 } satisfies Record<string, Relationship>
 
 const riverlands6 = {
+  // Thoros, the books: Brienne VIII (268), the Hound sent away in the past.
+  thoSandor268: {
+    character: 'sandor-clegane',
+    type: { en: 'Man he sent away', it: 'Uomo che ha mandato via' },
+    summary: {
+      en: 'The Hound, who came back for the gold the outlaws took from him. Thoros refused it and ordered him away.',
+      it: 'Il Mastino, tornato a riprendersi l’oro preso dai fuorilegge. Thoros glielo ha negato e gli ha ordinato di andarsene.',
+    },
+  },
   // Thoros, the books: his card on Arya told in the past at 268.
   thoArya268: {
     character: 'arya-stark',
@@ -36376,10 +36386,10 @@ const riverlands6 = {
   },
   podBrienne58: {
     character: 'brienne-of-tarth',
-    type: { en: 'Lady he squires for', it: 'Signora di cui è scudiero' },
+    type: { en: 'Lady he squires for', it: 'Lady di cui è scudiero' },
     summary: {
       en: 'The woman he squires for, who comes to Riverrun with Sansa’s letter for the Blackfish. When the castle falls, the Blackfish puts Podrick and Brienne in a boat, and the two row away.',
-      it: 'La donna di cui è scudiero, che arriva a Delta delle Acque con la lettera di Sansa per il Pesce Nero. Quando il castello cade, il Pesce Nero fa salire Podrick e Brienne su una barca, e i due si allontanano a remi.',
+      it: 'La lady di cui è scudiero, che arriva a Delta delle Acque con la lettera di Sansa per il Pesce Nero. Quando il castello cade, il Pesce Nero fa salire Podrick e Brienne su una barca, e i due si allontanano a remi.',
     },
   },
   podBronn58: {
@@ -36400,10 +36410,10 @@ const riverlands6 = {
   },
   podSansa58: {
     character: 'sansa-stark',
-    type: { en: 'Lady', it: 'Signora' },
+    type: { en: 'Lady', it: 'Lady' },
     summary: {
       en: 'The lady Brienne serves, who sent Brienne and Podrick to ask the Blackfish for help. Brienne has Podrick send Sansa word by raven that the Blackfish will not help.',
-      it: 'La signora che Brienne serve, che ha mandato Brienne e Podrick a chiedere aiuto al Pesce Nero. Brienne fa mandare da Podrick un corvo a Sansa: il Pesce Nero non aiuterà.',
+      it: 'La lady che Brienne serve, che ha mandato Brienne e Podrick a chiedere aiuto al Pesce Nero. Brienne fa mandare da Podrick un corvo a Sansa: il Pesce Nero non aiuterà.',
     },
   },
   bryJaime57: {
@@ -52351,7 +52361,7 @@ export const season1Relationships = {
         riverlands5.thoBrienne268,
         riverlands5.thoBeric268,
         riverlands5.thoCatelyn268,
-        brotherhood3.thoSandor183,
+        riverlands6.thoSandor268,
         riverlands6.thoArya268,
       ],
     },
