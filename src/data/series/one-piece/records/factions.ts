@@ -102,8 +102,8 @@ export const ALABASTA_FACTIONS: OnePieceEntity[] = [
     revealedAtChapter: 107,
     name: { it: 'Baroque Works', en: 'Baroque Works' },
     summary: {
-      it: 'Una società segreta. I cacciatori di taglie di Whisky Peak lavorano per lei, e Zoro lo ha capito.',
-      en: 'A secret company. The bounty hunters of Whisky Peak work for it, and Zoro has worked that out.',
+      it: 'Una società segreta. I cacciatori di taglie di Whisky Peak lavorano per lei, e Zoro ne conosce il nome.',
+      en: 'A secret company. The bounty hunters of Whisky Peak work for it, and Zoro knows its name.',
     },
     visual: { art: 'baroque-works', tint: 'ocher' },
   },
@@ -128,7 +128,7 @@ export const ALABASTA_FACTIONS: OnePieceEntity[] = [
     revealedAtChapter: 157,
     name: { it: 'Pirati di Barbabianca', en: 'Whitebeard Pirates' },
     summary: {
-      it: 'I pirati di Barbabianca. In un ristorante Smoker riconosce il comandante della loro seconda flotta.',
+      it: 'I pirati di Barbabianca. In un ristorante Smoker riconosce il comandante della loro seconda divisione.',
       en: 'Whitebeard’s pirates. In a restaurant Smoker recognises the commander of their second division.',
     },
     visual: { art: 'whitebeard-pirates', tint: 'ivory' },
@@ -248,7 +248,7 @@ export const SUMMIT_WAR_FACTIONS: OnePieceEntity[] = [
     revealedAtChapter: 498,
     name: { it: 'Supernove', en: 'Supernovas' },
     summary: {
-      it: 'Undici pirati esordienti con taglie da oltre 100 milioni di berry, arrivati tutti insieme all’Arcipelago Sabaody. Shakky ne parla ai Cappello di Paglia.',
+      it: 'Undici pirati esordienti con taglie da oltre 100 milioni di berry, che si trovano tutti nello stesso momento all’Arcipelago Sabaody. Shakky ne parla ai Cappello di Paglia.',
       en: 'Eleven rookie pirates with bounties over 100 million berries, all on the Sabaody Archipelago at once. Shakky tells the Straw Hats about them.',
     },
     visual: { art: 'supernovae', tint: 'cyan' },
@@ -261,8 +261,8 @@ export const SUMMIT_WAR_FACTIONS: OnePieceEntity[] = [
     revealedAtChapter: 516,
     name: { it: 'Pirate Kuja', en: 'Kuja Pirates' },
     summary: {
-      it: 'Le piratesse guidate da Boa Hancock. I marine raccontano su di loro storie spaventose.',
-      en: 'The women pirates led by Boa Hancock. The Marines tell frightening stories about them.',
+      it: 'Le piratesse guidate da Boa Hancock. I marine ricordano storie spaventose su di loro.',
+      en: 'The women pirates led by Boa Hancock. The Marines remember frightening stories about them.',
     },
     visual: { art: 'kuja-pirates', tint: 'pink' },
   },
@@ -295,8 +295,8 @@ export const DRESSROSA_FACTIONS: OnePieceEntity[] = [
     revealedAtChapter: 659,
     name: { it: 'Laboratorio di Punk Hazard', en: 'Punk Hazard laboratory' },
     summary: {
-      it: 'Un laboratorio sull’isola di Punk Hazard. Ci lavorano uomini in tuta protettiva, agli ordini di un uomo che chiamano Maestro.',
-      en: 'A laboratory on the island of Punk Hazard. Men in protective suits work there, under a man they call Master.',
+      it: 'Un laboratorio sull’isola di Punk Hazard. Ci lavorano uomini in tuta protettiva, agli ordini di qualcuno che chiamano Maestro.',
+      en: 'A laboratory on the island of Punk Hazard. Men in protective suits work there, under someone they call Master.',
     },
     visual: { art: 'punk-hazard-laboratory', tint: 'acid' },
   },
@@ -308,8 +308,8 @@ export const DRESSROSA_FACTIONS: OnePieceEntity[] = [
     revealedAtChapter: 692,
     name: { it: 'Pirati di Donquijote', en: 'Donquixote Pirates' },
     summary: {
-      it: 'I pirati di Do Flamingo. Baby 5 e Buffalo volano a Punk Hazard per riportargli Caesar.',
-      en: 'Doflamingo’s pirates. Baby 5 and Buffalo fly to Punk Hazard to bring Caesar back to him.',
+      it: 'I pirati di Do Flamingo. Baby 5 e Buffalo arrivano a Punk Hazard, e lui ordina di riportargli Caesar.',
+      en: 'Doflamingo’s pirates. Baby 5 and Buffalo reach Punk Hazard, and he orders them to bring Caesar back to him.',
     },
     visual: { art: 'donquixote-pirates', tint: 'pink' },
   },
@@ -347,8 +347,8 @@ export const DRESSROSA_FACTIONS: OnePieceEntity[] = [
     revealedAtChapter: 795,
     name: { it: 'Pirati delle Cento Bestie', en: 'Beasts Pirates' },
     summary: {
-      it: 'La ciurma di Kaido, uno dei Quattro Imperatori, che nessuno è mai riuscito a uccidere. I suoi uomini cercano un samurai.',
-      en: 'The crew of Kaido, one of the Four Emperors, whom nobody has ever managed to kill. His men are looking for a samurai.',
+      it: 'La ciurma di Kaido, uno dei Quattro Imperatori, che nessuno è mai riuscito a uccidere.',
+      en: 'The crew of Kaido, one of the Four Emperors, whom nobody has ever managed to kill.',
     },
     visual: { art: 'beasts-pirates', tint: 'violet' },
   },
@@ -385,23 +385,26 @@ export const WHOLE_CAKE_FACTIONS: OnePieceEntity[] = [
     },
     visual: { art: 'kozuki-family', tint: 'red' },
   },
+  {
+    // The allies of Zou say what they will do next.
+    id: 'ninja-pirate-mink-samurai-alliance',
+    kind: 'faction',
+    revealedAtEpisode: 772,
+    revealedAtChapter: 820,
+    name: {
+      it: 'Alleanza ninja-pirati-visoni-samurai',
+      en: 'Ninja-Pirate-Mink-Samurai Alliance',
+    },
+    summary: {
+      it: 'Samurai fedeli ai Kozuki, visoni, ninja e pirati uniti contro lo shogun di Wano e Kaido.',
+      en: 'Samurai loyal to the Kozuki, minks, ninja and pirates united against the shogun of Wano and Kaido.',
+    },
+    visual: { art: 'ninja-pirate-mink-samurai-alliance', tint: 'orange' },
+  },
 ]
 
 /** Named in Wano Country. */
 export const WANO_FACTIONS: OnePieceEntity[] = [
-  {
-    // The allies hide in Wano while they gather men. The story gives them a longer name.
-    id: 'kozuki-alliance',
-    kind: 'faction',
-    revealedAtEpisode: 912,
-    revealedAtChapter: 930,
-    name: { it: 'Alleanza Kozuki', en: 'Kozuki alliance' },
-    summary: {
-      it: 'Samurai fedeli ai Kozuki, visoni, ninja e pirati uniti contro lo shogun e Kaido. Si preparano ad assaltare la sua base.',
-      en: 'Samurai loyal to the Kozuki, minks, ninja and pirates united against the shogun and Kaido. They are preparing to raid his base.',
-    },
-    visual: { art: 'kozuki-alliance', tint: 'orange' },
-  },
   {
     // Orochi names them at his banquet.
     id: 'nine-red-scabbards',

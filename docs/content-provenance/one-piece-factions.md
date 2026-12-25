@@ -15,8 +15,15 @@ synopsis says what is told in a scene, seldom the exact words. The drawings are
   stored value.
 - Between two gates in doubt, the later one.
 - `features.factionPages` stays off until #2008.
-- No member tag is added here, beyond the three steps under "Texts changed":
-  missing members and crews are #2009 to #2019.
+- No member tag is added here, beyond the steps under "Texts changed": missing
+  members and crews are #2009 to #2019.
+- The Kozuki alliance takes the story's own name, and its gate moves back to 772
+  / 820; its tag is now `ninja-pirate-mink-samurai-alliance`.
+- The Beasts Pirates keep the ranks gate, 739 / 795, before the name is said.
+- Kept as filed, each with its doubt below: the Straw Hat Pirates, the Thriller
+  Bark Pirates, the Kurozumi family and the Knights of God.
+- Galley-La's president and three foremen are tagged now, not in #2012: a list
+  of three spies alone gives them away.
 
 A member is tagged on an affiliation entry, or holds a seat of the body on the
 ranks page. A seat lost, a later entry without the tag or a death makes a former
@@ -28,48 +35,48 @@ A gate is the first scene both media share that names the group, or presents it
 where its name is in doubt. No body on the ranks page and no tag opens before
 its record (`src/data/factions.test.ts`), and no gate of the ranks page moved.
 
-| Faction                   | Episode | Chapter | Scene                                                                                             | Pages read                                                                                                                                                                                                    |
-| ------------------------- | ------: | ------: | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Red Hair Pirates          |       4 |       1 | Luffy's memory of the crew that stayed in his village. Ranks gate.                                | [Chapter 1](https://onepiece.fandom.com/index.php?oldid=2131942), [Episode 4](https://onepiece.fandom.com/index.php?oldid=2113718)                                                                            |
-| Marines                   |       1 |       2 | Koby tells Luffy that he wants to join them.                                                      | [Chapter 2](https://onepiece.fandom.com/index.php?oldid=2088950), [Episode 1](https://onepiece.fandom.com/index.php?oldid=2131598)                                                                            |
-| Straw Hat Pirates         |       3 |       6 | Zoro joins Luffy: from here there is a crew. Ranks gate. In doubt, see below.                     | [Chapter 6](https://onepiece.fandom.com/index.php?oldid=2046355), [Episode 3](https://onepiece.fandom.com/index.php?oldid=2122930)                                                                            |
-| Buggy Pirates             |       5 |       9 | Luffy hears from Nami who holds the town, and meets Buggy. Buggy's own gate.                      | [Chapter 9](https://onepiece.fandom.com/index.php?oldid=2046368), [Episode 5](https://onepiece.fandom.com/index.php?oldid=2094037)                                                                            |
-| Seven Warlords of the Sea |      31 |      69 | Yosaku explains the Seven Warlords to Luffy and Sanji. Ranks gate.                                | [Chapter 69](https://onepiece.fandom.com/index.php?oldid=2108466), [Episode 31](https://onepiece.fandom.com/index.php?oldid=2092571)                                                                          |
-| World Government          |      52 |      98 | An officer orders Luffy off the scaffold, which belongs to the World Government.                  | [Chapter 98](https://onepiece.fandom.com/index.php?oldid=2049155), [Episode 52](https://onepiece.fandom.com/index.php?oldid=2042943)                                                                          |
-| Baroque Works             |      64 |     107 | Zoro says the name to the agents of Whisky Peak, who are shocked that he knows it.                | [Chapter 107](https://onepiece.fandom.com/index.php?oldid=2106842), [Episode 64](https://onepiece.fandom.com/index.php?oldid=2106843)                                                                         |
-| Kingdom of Alabasta       |      65 |     110 | Mr. 5 and Miss Valentine say that Miss Wednesday is the princess of Alabasta.                     | [Chapter 110](https://onepiece.fandom.com/index.php?oldid=2020719), [Episode 65](https://onepiece.fandom.com/index.php?oldid=2134719)                                                                         |
-| Whitebeard Pirates        |      94 |     157 | Smoker recognises Ace as the commander of their second division. Ranks gate.                      | [Chapter 157](https://onepiece.fandom.com/index.php?oldid=2068008), [Episode 94](https://onepiece.fandom.com/index.php?oldid=1990789)                                                                         |
-| Blackbeard Pirates        |     151 |     234 | Laffitte asks the Warlords' meeting to remember the name. Ranks gate.                             | [Chapter 234](https://onepiece.fandom.com/index.php?oldid=2123796), [Episode 151](https://onepiece.fandom.com/index.php?oldid=2123927)                                                                        |
-| Galley-La Company         |     230 |     324 | A spectator explains to Luffy who the shipwrights are.                                            | [Chapter 324](https://onepiece.fandom.com/index.php?oldid=2082959), [Episode 230](https://onepiece.fandom.com/index.php?oldid=2101875)                                                                        |
-| Cipher Pol 9              |     244 |     345 | The masked agents show Iceburg who they are.                                                      | [Chapter 345](https://onepiece.fandom.com/index.php?oldid=2084575), [Episode 244](https://onepiece.fandom.com/index.php?oldid=2102002)                                                                        |
-| Five Elders               |     277 |     395 | Clover speaks to them, and they order the attack on Ohara.                                        | [Chapter 395](https://onepiece.fandom.com/index.php?oldid=2097501), [Episode 277](https://onepiece.fandom.com/index.php?oldid=2036622), [Chapter 394](https://onepiece.fandom.com/index.php?oldid=2097425)    |
-| Emperors                  |     314 |     432 | Garp explains the Four Emperors to Luffy. Ranks gate.                                             | [Chapter 432](https://onepiece.fandom.com/index.php?oldid=2126981), [Episode 314](https://onepiece.fandom.com/index.php?oldid=2021360)                                                                        |
-| Revolutionary Army        |     314 |     432 | Garp names Luffy's father, who leads it. Ranks gate.                                              | [Chapter 432](https://onepiece.fandom.com/index.php?oldid=2126981), [Episode 314](https://onepiece.fandom.com/index.php?oldid=2021360)                                                                        |
-| Thriller Bark Pirates     |     349 |     455 | Moria meets his officers; his own record prints the crew's name from here. In doubt.              | [Chapter 455](https://onepiece.fandom.com/index.php?oldid=2131698), [Episode 349](https://onepiece.fandom.com/index.php?oldid=1958660)                                                                        |
-| Supernovas                |     392 |     498 | Shakky tells the crew of the eleven rookies. Ranks gate.                                          | [Chapter 498](https://onepiece.fandom.com/index.php?oldid=2081702), [Episode 392](https://onepiece.fandom.com/index.php?oldid=2038733)                                                                        |
-| Kuja Pirates              |     410 |     516 | Momonga's men recall the stories about them. Hancock's own gate.                                  | [Chapter 516](https://onepiece.fandom.com/index.php?oldid=1947301), [Episode 410](https://onepiece.fandom.com/index.php?oldid=2119972)                                                                        |
-| Big Mom Pirates           |     571 |     653 | Pekoms and Tamago, of the crew, deal with Luffy over the sweets. Ranks gate.                      | [Chapter 653](https://onepiece.fandom.com/index.php?oldid=2111488), [Episode 571](https://onepiece.fandom.com/index.php?oldid=2064959)                                                                        |
-| Punk Hazard laboratory    |     584 |     659 | The men in protective suits report to their Master in the laboratory. In doubt.                   | [Chapter 659](https://onepiece.fandom.com/index.php?oldid=2085961), [Episode 584](https://onepiece.fandom.com/index.php?oldid=1880312)                                                                        |
-| Donquixote Pirates        |     618 |     692 | Baby 5 and Buffalo are introduced on their way to the island. In doubt.                           | [Chapter 692](https://onepiece.fandom.com/index.php?oldid=2018434), [Episode 618](https://onepiece.fandom.com/index.php?oldid=2129678)                                                                        |
-| Cipher Pol 0              |     635 |     705 | Its agents arrive, and are called the strongest intelligence agency in the world.                 | [Chapter 705](https://onepiece.fandom.com/index.php?oldid=2024856), [Episode 635](https://onepiece.fandom.com/index.php?oldid=2024880)                                                                        |
-| Tontatta Kingdom          |     641 |     711 | Robin wakes up among the dwarves of the kingdom.                                                  | [Chapter 711](https://onepiece.fandom.com/index.php?oldid=2093040), [Episode 641](https://onepiece.fandom.com/index.php?oldid=2080680)                                                                        |
-| Beasts Pirates            |     739 |     795 | Kaido is introduced, and his men look for a samurai. Ranks gate.                                  | [Chapter 795](https://onepiece.fandom.com/index.php?oldid=2116684), [Episode 739](https://onepiece.fandom.com/index.php?oldid=2018676)                                                                        |
-| Straw Hat Grand Fleet     |     745 |     800 | Seven captains drink to Luffy, and the fleet is formed.                                           | [Chapter 800](https://onepiece.fandom.com/index.php?oldid=2051551), [Episode 745](https://onepiece.fandom.com/index.php?oldid=1976165)                                                                        |
-| Kozuki family             |     767 |     816 | Kin'emon presents himself as a retainer of the family.                                            | [Chapter 816](https://onepiece.fandom.com/index.php?oldid=2052916), [Episode 767](https://onepiece.fandom.com/index.php?oldid=2052917)                                                                        |
-| Kozuki alliance           |     912 |     930 | Kin'emon's plan is told and the allies gather in Wano; Shinobu's text prints the label. In doubt. | [Chapter 930](https://onepiece.fandom.com/index.php?oldid=1947761), [Episode 912](https://onepiece.fandom.com/index.php?oldid=2097303), [Chapter 920](https://onepiece.fandom.com/index.php?oldid=2018476)    |
-| Nine Red Scabbards        |     927 |     932 | Orochi warns the guests of his banquet that they have come back.                                  | [Chapter 932](https://onepiece.fandom.com/index.php?oldid=2099462), [Episode 927](https://onepiece.fandom.com/index.php?oldid=2053934)                                                                        |
-| Kurozumi family           |     931 |     935 | Shinobu says that Hyogoro refused to submit to the family. In doubt.                              | [Chapter 935](https://onepiece.fandom.com/index.php?oldid=2018489), [Episode 931](https://onepiece.fandom.com/index.php?oldid=2018721)                                                                        |
-| Cross Guild               |    1083 |    1056 | Kid tells Luffy of Buggy's new organisation. Ranks gate.                                          | [Chapter 1056](https://onepiece.fandom.com/index.php?oldid=2083012), [Episode 1083](https://onepiece.fandom.com/index.php?oldid=2018635)                                                                      |
-| Knights of God            |    1117 |    1083 | Dragon speaks of them after Sabo's return. In doubt for the manga.                                | [Chapter 1083](https://onepiece.fandom.com/index.php?oldid=2113153), [Episode 1117](https://onepiece.fandom.com/index.php?oldid=2115269), [Chapter 1054](https://onepiece.fandom.com/index.php?oldid=2083009) |
+| Faction                            | Episode | Chapter | Scene                                                                                                            | Pages read                                                                                                                                                                                                                                                                     |
+| ---------------------------------- | ------: | ------: | ---------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Red Hair Pirates                   |       4 |       1 | Luffy's memory of the crew that stayed in his village. Ranks gate.                                               | [Chapter 1](https://onepiece.fandom.com/index.php?oldid=2131942), [Episode 4](https://onepiece.fandom.com/index.php?oldid=2113718)                                                                                                                                             |
+| Marines                            |       1 |       2 | Koby tells Luffy that he wants to join them.                                                                     | [Chapter 2](https://onepiece.fandom.com/index.php?oldid=2088950), [Episode 1](https://onepiece.fandom.com/index.php?oldid=2131598)                                                                                                                                             |
+| Straw Hat Pirates                  |       3 |       6 | Zoro joins Luffy: from here there is a crew. Ranks gate. In doubt, see below.                                    | [Chapter 6](https://onepiece.fandom.com/index.php?oldid=2046355), [Episode 3](https://onepiece.fandom.com/index.php?oldid=2122930)                                                                                                                                             |
+| Buggy Pirates                      |       5 |       9 | Luffy hears from Nami who holds the town, and meets Buggy. Buggy's own gate.                                     | [Chapter 9](https://onepiece.fandom.com/index.php?oldid=2046368), [Episode 5](https://onepiece.fandom.com/index.php?oldid=2094037)                                                                                                                                             |
+| Seven Warlords of the Sea          |      31 |      69 | Yosaku explains the Seven Warlords to Luffy and Sanji. Ranks gate.                                               | [Chapter 69](https://onepiece.fandom.com/index.php?oldid=2108466), [Episode 31](https://onepiece.fandom.com/index.php?oldid=2092571)                                                                                                                                           |
+| World Government                   |      52 |      98 | An officer orders Luffy off the scaffold, which belongs to the World Government.                                 | [Chapter 98](https://onepiece.fandom.com/index.php?oldid=2049155), [Episode 52](https://onepiece.fandom.com/index.php?oldid=2042943)                                                                                                                                           |
+| Baroque Works                      |      64 |     107 | Zoro says the name to the agents of Whisky Peak, who are shocked that he knows it.                               | [Chapter 107](https://onepiece.fandom.com/index.php?oldid=2106842), [Episode 64](https://onepiece.fandom.com/index.php?oldid=2106843)                                                                                                                                          |
+| Kingdom of Alabasta                |      65 |     110 | Mr. 5 and Miss Valentine say that Miss Wednesday is the princess of Alabasta.                                    | [Chapter 110](https://onepiece.fandom.com/index.php?oldid=2020719), [Episode 65](https://onepiece.fandom.com/index.php?oldid=2134719)                                                                                                                                          |
+| Whitebeard Pirates                 |      94 |     157 | Smoker recognises Ace as the commander of their second division. Ranks gate.                                     | [Chapter 157](https://onepiece.fandom.com/index.php?oldid=2068008), [Episode 94](https://onepiece.fandom.com/index.php?oldid=1990789)                                                                                                                                          |
+| Blackbeard Pirates                 |     151 |     234 | Laffitte asks the Warlords' meeting to remember the name. Ranks gate.                                            | [Chapter 234](https://onepiece.fandom.com/index.php?oldid=2123796), [Episode 151](https://onepiece.fandom.com/index.php?oldid=2123927)                                                                                                                                         |
+| Galley-La Company                  |     230 |     324 | A spectator explains to Luffy who the shipwrights are.                                                           | [Chapter 324](https://onepiece.fandom.com/index.php?oldid=2082959), [Episode 230](https://onepiece.fandom.com/index.php?oldid=2101875)                                                                                                                                         |
+| Cipher Pol 9                       |     244 |     345 | The masked agents show Iceburg who they are.                                                                     | [Chapter 345](https://onepiece.fandom.com/index.php?oldid=2084575), [Episode 244](https://onepiece.fandom.com/index.php?oldid=2102002)                                                                                                                                         |
+| Five Elders                        |     277 |     395 | Clover speaks to them, and they order the attack on Ohara.                                                       | [Chapter 395](https://onepiece.fandom.com/index.php?oldid=2097501), [Episode 277](https://onepiece.fandom.com/index.php?oldid=2036622), [Chapter 394](https://onepiece.fandom.com/index.php?oldid=2097425)                                                                     |
+| Emperors                           |     314 |     432 | Garp explains the Four Emperors to Luffy. Ranks gate.                                                            | [Chapter 432](https://onepiece.fandom.com/index.php?oldid=2126981), [Episode 314](https://onepiece.fandom.com/index.php?oldid=2021360)                                                                                                                                         |
+| Revolutionary Army                 |     314 |     432 | Garp names Luffy's father, and Robin says that he leads it. Ranks gate.                                          | [Chapter 432](https://onepiece.fandom.com/index.php?oldid=2126981), [Episode 314](https://onepiece.fandom.com/index.php?oldid=2021360)                                                                                                                                         |
+| Thriller Bark Pirates              |     349 |     455 | Moria meets his officers; his own record prints the crew's name from here. In doubt.                             | [Chapter 455](https://onepiece.fandom.com/index.php?oldid=2131698), [Episode 349](https://onepiece.fandom.com/index.php?oldid=1958660)                                                                                                                                         |
+| Supernovas                         |     392 |     498 | Shakky tells the crew of the eleven rookies. Ranks gate.                                                         | [Chapter 498](https://onepiece.fandom.com/index.php?oldid=2081702), [Episode 392](https://onepiece.fandom.com/index.php?oldid=2038733)                                                                                                                                         |
+| Kuja Pirates                       |     410 |     516 | Momonga's men recall the stories about them. Hancock's own gate.                                                 | [Chapter 516](https://onepiece.fandom.com/index.php?oldid=1947301), [Episode 410](https://onepiece.fandom.com/index.php?oldid=2119972)                                                                                                                                         |
+| Big Mom Pirates                    |     571 |     653 | Pekoms and Tamago, of the crew, deal with Luffy over the sweets, a scene that starts in chapter 651. Ranks gate. | [Chapter 653](https://onepiece.fandom.com/index.php?oldid=2111488), [Episode 571](https://onepiece.fandom.com/index.php?oldid=2064959), [Chapter 651](https://onepiece.fandom.com/index.php?oldid=2132167)                                                                     |
+| Punk Hazard laboratory             |     584 |     659 | The men in protective suits report to their Master in the laboratory. In doubt.                                  | [Chapter 659](https://onepiece.fandom.com/index.php?oldid=2085961), [Episode 584](https://onepiece.fandom.com/index.php?oldid=1880312)                                                                                                                                         |
+| Donquixote Pirates                 |     618 |     692 | Baby 5 and Buffalo are introduced on their way to the island. In doubt.                                          | [Chapter 692](https://onepiece.fandom.com/index.php?oldid=2018434), [Episode 618](https://onepiece.fandom.com/index.php?oldid=2129678)                                                                                                                                         |
+| Cipher Pol 0                       |     635 |     705 | Its agents arrive, and are called the strongest intelligence agency in the world.                                | [Chapter 705](https://onepiece.fandom.com/index.php?oldid=2024856), [Episode 635](https://onepiece.fandom.com/index.php?oldid=2024880)                                                                                                                                         |
+| Tontatta Kingdom                   |     641 |     711 | Robin wakes up among the dwarves of the kingdom.                                                                 | [Chapter 711](https://onepiece.fandom.com/index.php?oldid=2093040), [Episode 641](https://onepiece.fandom.com/index.php?oldid=2080680)                                                                                                                                         |
+| Beasts Pirates                     |     739 |     795 | Kaido is introduced. Ranks gate.                                                                                 | [Chapter 795](https://onepiece.fandom.com/index.php?oldid=2116684), [Episode 739](https://onepiece.fandom.com/index.php?oldid=2018676)                                                                                                                                         |
+| Straw Hat Grand Fleet              |     745 |     800 | Seven captains drink to Luffy, and the fleet is formed.                                                          | [Chapter 800](https://onepiece.fandom.com/index.php?oldid=2051551), [Episode 745](https://onepiece.fandom.com/index.php?oldid=1976165)                                                                                                                                         |
+| Kozuki family                      |     767 |     816 | Kin'emon presents himself as a retainer of the family.                                                           | [Chapter 816](https://onepiece.fandom.com/index.php?oldid=2052916), [Episode 767](https://onepiece.fandom.com/index.php?oldid=2052917)                                                                                                                                         |
+| Ninja-Pirate-Mink-Samurai Alliance |     772 |     820 | The allies agree to part and meet again in Wano; the synopses of both use the name.                              | [Chapter 820](https://onepiece.fandom.com/index.php?oldid=2123833), [Episode 772](https://onepiece.fandom.com/index.php?oldid=2132244), [Chapter 819](https://onepiece.fandom.com/index.php?oldid=2095519), [Episode 771](https://onepiece.fandom.com/index.php?oldid=2132243) |
+| Nine Red Scabbards                 |     927 |     932 | Orochi warns the guests of his banquet that they have come back.                                                 | [Chapter 932](https://onepiece.fandom.com/index.php?oldid=2099462), [Episode 927](https://onepiece.fandom.com/index.php?oldid=2053934)                                                                                                                                         |
+| Kurozumi family                    |     931 |     935 | Shinobu says that Hyogoro refused to submit to the family. In doubt.                                             | [Chapter 935](https://onepiece.fandom.com/index.php?oldid=2018489), [Episode 931](https://onepiece.fandom.com/index.php?oldid=2018721)                                                                                                                                         |
+| Cross Guild                        |    1083 |    1056 | Kid tells Luffy of Buggy's new organisation. Ranks gate.                                                         | [Chapter 1056](https://onepiece.fandom.com/index.php?oldid=2083012), [Episode 1083](https://onepiece.fandom.com/index.php?oldid=2018635)                                                                                                                                       |
+| Knights of God                     |    1117 |    1083 | Dragon speaks of them after Sabo's return. In doubt for the manga.                                               | [Chapter 1083](https://onepiece.fandom.com/index.php?oldid=2113153), [Episode 1117](https://onepiece.fandom.com/index.php?oldid=2115269), [Chapter 1054](https://onepiece.fandom.com/index.php?oldid=2083009)                                                                  |
 
 ### Notes on the gates
 
-- **Straw Hat Pirates, in doubt.** The crew exists from 3 / 6, the ranks page's
+- **Straw Hat Pirates, kept.** The crew exists from 3 / 6, the ranks page's
   gate, where Luffy's and Zoro's texts already print the name. The wiki says
   that nobody calls it so before Smoker, in chapter 212 and episode 127
   ([Straw Hat Pirates](https://onepiece.fandom.com/index.php?oldid=2136877)).
-  Waiting for him would close the crew's record through most of the first two
-  sagas.
+  The name gives nothing away, and waiting for him would close the crew's record
+  through most of the first two sagas.
 - **Buggy Pirates.** The wiki gives chapter 8 and episode 4, where men of the
   crew speak of their captain. Kept at Buggy's own gate, the later pair.
 - **Marines.** The ranks page tells the force's shape only from 151 / 234. The
@@ -84,48 +91,60 @@ its record (`src/data/factions.test.ts`), and no gate of the ranks page moved.
   to explain the Warlords. The scaffold is the first scene that both synopses
   tell with the name. The wiki's 142 / 91 is a later sight.
 - **Baroque Works.** The synopsis of episode 64 does not print the name. The
-  archive had already placed Zoro's line at the end of that episode, on the
-  texts of Mr. 9, Miss Monday and Igaram, and the gate follows them.
+  wiki's own first mention is this one: Zoro identifies the company in chapter
+  107 (pp. 13–14), episode 64
+  ([Baroque Works](https://onepiece.fandom.com/index.php?oldid=2136279)).
 - **Kingdom of Alabasta.** The wiki gives 113 / 78, a later sight.
 - **Blackbeard Pirates.** Dalton speaks of a pirate Blackbeard at 80 / 133, not
   of the crew.
 - **Galley-La Company.** The wiki gives chapter 323. Chapter 324 explains it.
 - **Cipher Pol 9.** Overheard in the city at 230 / 325, with nothing said of
   what it is. The gate is where the agents say it, the same as their first tags.
-- **Five Elders.** Shown at 151 / 233 with no name in the synopses. Clover asks
-  for them by name in chapter 394, at the end of episode 276 or the start
-  of 277. The body on the ranks page stays at 277 / 397.
+- **Five Elders.** Shown at 151 / 233, and named as narration in the synopses of
+  chapters 233, 303 and 355, never by anyone in the scene. Clover asks for them
+  by name in chapter 394, at the end of episode 276 or the start of 277. The
+  body on the ranks page stays at 277 / 397.
 - **Revolutionary Army.** The synopsis of episode 264 has Spandam mention it.
   Its chapters (375, 376) do not, so the ranks gate stands.
-- **Thriller Bark Pirates, in doubt.** No synopsis has anyone say the name. 349
-  / 455 is where Moria's record prints it. Perona's and Absalom's tags were at
-  343 / 452, on texts that say only "Thriller Bark".
+- **Thriller Bark Pirates, kept.** 349 / 455 is where Moria's record prints the
+  name; no synopsis there has anyone say it. The wiki cites the name at 917 /
+  925
+  ([Thriller Bark Pirates](https://onepiece.fandom.com/index.php?oldid=2097466)).
+  Perona's and Absalom's tags were at 343 / 452, on texts that say only
+  "Thriller Bark".
 - **Kuja Pirates.** The wiki gives episode 415; the men's stories are in the
   synopsis of chapter 516, which episode 410 adapts.
 - **Punk Hazard laboratory, in doubt.** The label is the archive's. Chapter 659
-  and episode 584 both show the laboratory, its men and their Master. In the
-  anime Smoker calls it Dr. Vegapunk's old laboratory; the chapter's synopsis
-  does not say so.
-- **Donquixote Pirates, in doubt.** Episode 618 and chapter 692 introduce two of
-  its members, tagged there. A synopsis first says "Donquixote Family" at 629
-  / 700. Moving the gate there would take those two tags with it.
-- **Beasts Pirates.** Kaido's introduction. The crew is named in so many words
-  by episode 757.
-- **Kozuki alliance, in doubt.** The story calls it the
-  Ninja-Pirate-Mink-Samurai Alliance, formed at 771 / 819. "Kozuki alliance" is
-  the archive's label, first printed on Shinobu's text at 912 / 930. A label
-  taken from the story's name would let the gate move back.
+  and episode 584 both show the laboratory, its men and someone they call
+  Master.
+- **Donquixote Pirates.** Not in doubt: the infoboxes of Baby 5 and Buffalo cite
+  their crew's name at 618 / 692, where both are introduced and tagged. A
+  synopsis first says "Donquixote Family" at 629 / 700.
+- **Beasts Pirates.** Kaido's introduction, the ranks gate. The crew's name is
+  first said later, at 757 / 808.
+- **Ninja-Pirate-Mink-Samurai Alliance.** Formed at 771 / 819
+  ([Ninja-Pirate-Mink-Samurai Alliance](https://onepiece.fandom.com/index.php?oldid=2129140)),
+  a meeting that goes on in 772 / 820: of the two, the later pair. That Kaido
+  and the shogun of Wano are the enemy is told just before, in
+  [Chapter 818](https://onepiece.fandom.com/index.php?oldid=2018463) and
+  [Episode 770](https://onepiece.fandom.com/index.php?oldid=2132239), and again
+  in chapter 819. The archive's former label, "Kozuki alliance", was its own.
 - **Nine Red Scabbards.**
   [Chapter 919](https://onepiece.fandom.com/index.php?oldid=2099289) has an
   earlier mention, which the synopsis of its episode does not tell.
-- **Kurozumi family, in doubt.** "Kurozumi" is in Orochi's name from 921 / 927.
-  The family as such is first spoken of by Shinobu, at 931 / 935.
-- **Knights of God, in doubt.** The manga names them first at chapter 1054, the
-  anime at episode 1117, which adapts chapter 1083. At 1054 a chapter reader
-  would have read the name 29 chapters earlier; the later pair is kept because
-  it is the same scene in both. The summary says "knights who serve the World
-  Government", from the synopsis of chapter 1083; that of episode 1117 says only
-  that Dragon mentions them.
+- **Kurozumi family, kept.** The wiki's page cites the name at 909 / 919
+  ([Kurozumi Family](https://onepiece.fandom.com/index.php?oldid=2107380)), and
+  "Kurozumi" is in Orochi's name from 921 / 927. So Shinobu, at 931 / 935, is
+  not the first to name them; hers is the first scene in both synopses that
+  speaks of the family as a power to submit to.
+- **Knights of God, kept.** The manga names them first at chapter 1054, the
+  anime at episode 1117, which adapts chapter 1083. The wiki disagrees with
+  itself on episode 1081, the one that adapts 1054
+  ([Knights of God](https://onepiece.fandom.com/index.php?oldid=2137835)). At
+  1054 a chapter reader would have read the name 29 chapters earlier; the later
+  pair is kept because it is the same scene in both. The summary says "knights
+  who serve the World Government", from the synopsis of chapter 1083; that of
+  episode 1117 says only that Dragon mentions them.
 
 ## Members
 
@@ -202,7 +221,7 @@ and 1.
 | Member | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | ------ | -------------: | --------------: | -------------: | --------------: |
 | Buggy  |              5 |            1083 |              9 |            1056 |
-| Alvida |             47 |               — |             97 |               — |
+| Alvida |             47 |               — |             98 |               — |
 | Mr. 3  |            512 |               — |            593 |               — |
 
 ### Seven Warlords of the Sea
@@ -293,36 +312,40 @@ and 0.
 | Jesus Burgess     |            151 |               — |            234 |               — |
 | Van Augur         |            151 |               — |            234 |               — |
 | Doc Q             |            151 |               — |            234 |               — |
+| Laffitte          |            151 |               — |            234 |               — |
 | Shiryu            |            452 |               — |            549 |               — |
 | Catarina Devon    |            484 |               — |            576 |               — |
 | Vasco Shot        |            484 |               — |            576 |               — |
 | San Juan Wolf     |            484 |               — |            576 |               — |
 | Avalo Pizarro     |            484 |               — |            576 |               — |
 | Aokiji            |            736 |               — |            793 |               — |
-| Laffitte          |            752 |               — |            803 |               — |
 
 ### Galley-La Company
 
-At the end of the anime 0 current and 3 former; of the manga (chapter 1172) 0
+At the end of the anime 4 current and 3 former; of the manga (chapter 1172) 4
 and 3.
 
-| Member | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
-| ------ | -------------: | --------------: | -------------: | --------------: |
-| Lucci  |            230 |             244 |            326 |             345 |
-| Kaku   |            231 |             244 |            326 |             345 |
-| Kalifa |            231 |             244 |            327 |             345 |
+| Member       | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
+| ------------ | -------------: | --------------: | -------------: | --------------: |
+| Lucci        |            230 |             244 |            326 |             345 |
+| Kaku         |            231 |             244 |            326 |             345 |
+| Kalifa       |            231 |             244 |            327 |             345 |
+| Iceburg      |            231 |               — |            327 |               — |
+| Paulie       |            232 |               — |            326 |               — |
+| Peepley Lulu |            233 |               — |            328 |               — |
+| Tilestone    |            238 |               — |            337 |               — |
 
 ### Cipher Pol 9
 
-At the end of the anime 3 current and 7 former; of the manga (chapter 1172) 3
-and 7.
+At the end of the anime 1 current and 9 former; of the manga (chapter 1172) 1
+and 9.
 
 | Member    | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | --------- | -------------: | --------------: | -------------: | --------------: |
 | Lucci     |            244 |             746 |            345 |             801 |
 | Kaku      |            244 |             886 |            345 |             907 |
-| Kalifa    |            244 |               — |            345 |               — |
-| Blueno    |            244 |               — |            345 |               — |
+| Kalifa    |            244 |            1117 |            345 |            1083 |
+| Blueno    |            244 |            1117 |            345 |            1083 |
 | Spandam   |            250 |             746 |            360 |             801 |
 | Nero      |            259 |             262 |            370 |             373 |
 | Jabra     |            264 |            1117 |            385 |            1083 |
@@ -368,7 +391,7 @@ and 1.
 | ---------------- | -------------: | --------------: | -------------: | --------------: |
 | Monkey D. Dragon |            314 |               — |            432 |               — |
 | Emporio Ivankov  |            441 |               — |            539 |               — |
-| Inazuma          |            441 |               — |            543 |               — |
+| Inazuma          |            441 |               — |            541 |               — |
 | Bartholomew Kuma |            507 |             888 |            591 |             908 |
 | Sabo             |            663 |               — |            731 |               — |
 | Koala            |            663 |               — |            731 |               — |
@@ -480,25 +503,27 @@ and 4.
 
 ### Cipher Pol 0
 
-At the end of the anime 5 current and 0 former; of the manga (chapter 1172) 5
+At the end of the anime 7 current and 0 former; of the manga (chapter 1172) 7
 and 0.
 
 | Member   | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | -------- | -------------: | --------------: | -------------: | --------------: |
 | Lucci    |            746 |               — |            801 |               — |
 | Kaku     |            886 |               — |            907 |               — |
+| Kalifa   |           1117 |               — |           1083 |               — |
+| Blueno   |           1117 |               — |           1083 |               — |
 | Jabra    |           1117 |               — |           1083 |               — |
 | Kumadori |           1117 |               — |           1083 |               — |
 | Fukurou  |           1117 |               — |           1083 |               — |
 
 ### Tontatta Kingdom
 
-At the end of the anime 1 current and 1 former; of the manga (chapter 1172) 1
-and 1.
+At the end of the anime 2 current and 0 former; of the manga (chapter 1172) 2
+and 0.
 
 | Member    | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | --------- | -------------: | --------------: | -------------: | --------------: |
-| Leo       |            641 |             745 |            711 |             800 |
+| Leo       |            641 |               — |            711 |               — |
 | Mansherry |            693 |               — |            755 |               — |
 
 ### Beasts Pirates
@@ -533,24 +558,24 @@ and 0.
 
 ### Kozuki family
 
-At the end of the anime 1 current and 1 former; of the manga (chapter 1172) 1
+At the end of the anime 2 current and 1 former; of the manga (chapter 1172) 2
 and 1.
 
 | Member      | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | ----------- | -------------: | --------------: | -------------: | --------------: |
 | Momonosuke  |            768 |               — |            817 |               — |
 | Kozuki Toki |            963 |             963 |            966 |             966 |
+| Tama        |           1083 |               — |           1056 |               — |
 
-### Kozuki alliance
+### Ninja-Pirate-Mink-Samurai Alliance
 
-At the end of the anime 3 current and 0 former; of the manga (chapter 1172) 3
+At the end of the anime 2 current and 0 former; of the manga (chapter 1172) 2
 and 0.
 
 | Member  | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | ------- | -------------: | --------------: | -------------: | --------------: |
 | Shinobu |            912 |               — |            930 |               — |
 | Yamato  |           1007 |               — |            994 |               — |
-| Tama    |           1083 |               — |           1056 |               — |
 
 ### Nine Red Scabbards
 
@@ -602,42 +627,36 @@ Tags were filed for fruit eaters only (#988), so the texts of many members name
 a faction and carry no tag. Tagging them is #2009 to #2019. Until then their
 faction's list is short:
 
-| Faction               | Named in the text, not tagged                                                                                                                                      |
-| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Red Hair Pirates      | Lucky Roux, Rockstar                                                                                                                                               |
-| Marines               | Fullbody, Gion, Guillotine, Helmeppo, Hibari, Hound, Jango, Koby, Morgan, Nezumi, Pomsky, Prince Grus, Red King, Sentomaru, T Bone, Tashigi, Tokikake, Tosa, Urban |
-| Straw Hat Pirates     | Surume, Zeus                                                                                                                                                       |
-| Buggy Pirates         | Cabaji, Mohji, Richie                                                                                                                                              |
-| World Government      | Alpha, Baskerville, Corgi, Nefertari Lili, Oimo and Kashi                                                                                                          |
-| Baroque Works         | Igaram, Miss Father’s Day, Miss Friday, Miss Goldenweek, Miss Monday, Mr. 11, Mr. 13, Mr. 4, Mr. 7, Mr. 9                                                          |
-| Kingdom of Alabasta   | Igaram, Karoo, Kohza, Matsuge, Nefertari Cobra, Nefertari Lili, Nefertari Vivi, Terracotta, Tsumegeri Guards                                                       |
-| Whitebeard Pirates    | Kozuki Oden, Thatch                                                                                                                                                |
-| Galley-La Company     | Iceburg, Paulie, Peepley Lulu, Tilestone                                                                                                                           |
-| Revolutionary Army    | Ginny, Hack                                                                                                                                                        |
-| Thriller Bark Pirates | Hogback                                                                                                                                                            |
-| Kuja Pirates          | Bacura, Salome                                                                                                                                                     |
-| Big Mom Pirates       | Bobbin, Charlotte Flampe, Charlotte Nusstorte, Napoleon, Prometheus, Randolph, Zeus                                                                                |
-| Donquixote Pirates    | Dellinger, Lao G                                                                                                                                                   |
-| Tontatta Kingdom      | Wicca                                                                                                                                                              |
-| Beasts Pirates        | Alpacaman, Babanuki, Bao Huang, Daifugo, Dobon, Fuga, Hatcha, Holdem, Scratchmen Apoo, Sheepshead, Solitaire, Speed                                                |
-| Straw Hat Grand Fleet | Abdullah, Blue Gilly, Boo, Cavendish, Gambia, Hajrudin, Ideo, Jeet, Orlumbus, Sai, Suleiman, Wicca                                                                 |
-| Kozuki family         | Komurasaki, Kozuki Hiyori, Tama                                                                                                                                    |
-| Nine Red Scabbards    | Ashura Doji, Denjiro, Inuarashi, Kawamatsu, Kiku, Kin’emon, Kyoshiro                                                                                               |
-| Kurozumi family       | Kazenbo                                                                                                                                                            |
-| Cross Guild           | Richie                                                                                                                                                             |
-| Knights of God        | Figarland Garling, Figarland Shamrock                                                                                                                              |
+| Faction                            | Named in the text, not tagged                                                                                                                                      |
+| ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Red Hair Pirates                   | Lucky Roux, Rockstar                                                                                                                                               |
+| Marines                            | Fullbody, Gion, Guillotine, Helmeppo, Hibari, Hound, Jango, Koby, Morgan, Nezumi, Pomsky, Prince Grus, Red King, Sentomaru, T Bone, Tashigi, Tokikake, Tosa, Urban |
+| Straw Hat Pirates                  | Surume, Zeus                                                                                                                                                       |
+| Buggy Pirates                      | Cabaji, Mohji, Richie                                                                                                                                              |
+| World Government                   | Alpha, Baskerville, Corgi, Nefertari Lili, Oimo and Kashi                                                                                                          |
+| Baroque Works                      | Igaram, Miss Father’s Day, Miss Friday, Miss Goldenweek, Miss Monday, Mr. 11, Mr. 13, Mr. 4, Mr. 7, Mr. 9                                                          |
+| Kingdom of Alabasta                | Igaram, Karoo, Kohza, Matsuge, Nefertari Cobra, Nefertari Lili, Nefertari Vivi, Terracotta, Tsumegeri Guards                                                       |
+| Whitebeard Pirates                 | Kozuki Oden, Thatch, Vista (anime side)                                                                                                                            |
+| Cipher Pol 0                       | Guernica, Hattori, Maha, Spandam, Stussy                                                                                                                           |
+| Revolutionary Army                 | Ginny, Hack                                                                                                                                                        |
+| Thriller Bark Pirates              | Hogback                                                                                                                                                            |
+| Kuja Pirates                       | Bacura, Salome                                                                                                                                                     |
+| Big Mom Pirates                    | Bobbin, Charlotte Flampe, Charlotte Nusstorte, Napoleon, Prometheus, Randolph, Zeus                                                                                |
+| Donquixote Pirates                 | Dellinger, Lao G                                                                                                                                                   |
+| Tontatta Kingdom                   | Wicca                                                                                                                                                              |
+| Beasts Pirates                     | Alpacaman, Babanuki, Bao Huang, Daifugo, Dobon, Fuga, Hatcha, Holdem, Scratchmen Apoo, Sheepshead, Solitaire, Speed                                                |
+| Straw Hat Grand Fleet              | Abdullah, Blue Gilly, Boo, Cavendish, Gambia, Hajrudin, Ideo, Jeet, Orlumbus, Sai, Suleiman, Wicca                                                                 |
+| Kozuki family                      | Komurasaki, Kozuki Hiyori                                                                                                                                          |
+| Ninja-Pirate-Mink-Samurai Alliance | Hyogoro                                                                                                                                                            |
+| Nine Red Scabbards                 | Ashura Doji, Denjiro, Inuarashi, Kawamatsu, Kiku, Kin’emon, Kyoshiro                                                                                               |
+| Kurozumi family                    | Kazenbo                                                                                                                                                            |
+| Cross Guild                        | Richie                                                                                                                                                             |
+| Knights of God                     | Figarland Garling, Figarland Shamrock                                                                                                                              |
 
 ### Lists that mislead as they stand
 
 To settle before the pages open (#2008):
 
-- **Galley-La Company** lists three people, Lucci, Kaku and Kalifa, and they are
-  the three who leave it as Cipher Pol 9. Before 244 / 345 a list of just those
-  three is harmless to read and suspicious to look back on; after it, the
-  company seems made of spies. Iceburg, Paulie and the other foremen are filed
-  and untagged.
-- **Tontatta Kingdom**: Leo turns former when he joins the Grand Fleet, because
-  his text drops the kingdom.
 - **Thriller Bark Pirates**: Moria turns former at 490 / 581, when his text
   becomes "Former Warlord", while Perona stays.
 - **Buggy Pirates**: Buggy turns former at 1083 / 1056, while Alvida and Mr. 3
@@ -646,7 +665,8 @@ To settle before the pages open (#2008):
   stay current after the crew's fall (746 / 801) and the company's (127 / 211).
 - **Beasts Pirates** and **Big Mom Pirates**: Kaido and Linlin stay current
   after "fell at Wano" (1080 / 1053).
-- **Cipher Pol 9**: Kalifa and Blueno stay current, with no later text.
+- **Ninja-Pirate-Mink-Samurai Alliance**: its members stay current after the
+  battle it was made for is won (chapter 1050), with no later text.
 - **Donquixote Pirates**: Monet and Vergo, Doflamingo's agents, are not listed.
 - **Kurozumi family**: Kanjuro, who is one of them (977 / 974), is not listed.
 - **Kozuki family**: only Momonosuke and Toki. Oden and Hiyori are not listed.
@@ -661,15 +681,28 @@ To settle before the pages open (#2008):
   from 349 / 455 the Thriller Bark Pirates, as Hogback already had.
 - Orochi: at 921 / 927 "Shogun of Wano", tagged `independent`; from 931 / 935
   the Kurozumi family.
-- Gold Roger's log says "the government": the World Government is named at 52
-  / 98.
+- Gold Roger's log says neither who executes him nor that the age takes his
+  name: the World Government is named at 52 / 98.
+- Alvida: her step with Buggy is pinned at chapter 98, where the manga says who
+  she is. It opened a chapter early.
+- Iceburg, Paulie, Peepley Lulu and Tilestone: tagged `galley-la`.
+- Kalifa and Blueno: Cipher Pol 0 from 1117 / 1083, their seats in Cipher Pol 9
+  emptied there.
+- Laffitte: both his steps tagged `blackbeard-pirates`.
+- Leo: from 745 / 800 the Tontatta Kingdom and the Grand Fleet, both tagged.
+- Tama: from 1083 / 1056 `kozuki-family`, which her text names.
+- Inazuma: the step of episode 441 pinned at chapter 541.
+- Shinobu, Hyogoro, Yamato and Kanjuro's tie to Orochi: the alliance's new name,
+  or no name.
 
 The new gates are anchors of the chapter table, which now reads chapter 99 as
 episode 51 (it was 49) and moves a few others. Five entries with no chapter of
 their own open earlier for a chapter reader, all at or after the chapter that
-tells them: Ryokugyu's fruit and Shanks's step (1056, told at 1053 and 1055),
-Robin's and Clover's stories of Ohara (396, told by 396), Sakazuki's step (659,
-told by 658).
+tells them: Ryokugyu's fruit (1056, told by 1054) and Shanks's step (1056, told
+at 1055), Robin's and Clover's stories of Ohara (396, told by 396), Sakazuki's
+step (659, told by 658). The alliance's gate opens two stories of episodes 769
+and 772 at chapter 820 instead of 825: Robin's red Poneglyph (told by 818) and
+Nekomamushi's voyage with Roger (told at 820).
 
 ## Drawings
 

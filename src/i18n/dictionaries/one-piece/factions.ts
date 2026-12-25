@@ -39,7 +39,7 @@ export const FACTION_LABELS: Record<Locale, Record<Faction, string>> = {
     'tontatta': 'Tontatta Kingdom',
     'punk-hazard-laboratory': 'Punk Hazard laboratory',
     'kozuki-family': 'Kozuki family',
-    'kozuki-alliance': 'Kozuki alliance',
+    'ninja-pirate-mink-samurai-alliance': 'Ninja-Pirate-Mink-Samurai Alliance',
     'nine-red-scabbards': 'Nine Red Scabbards',
     'kurozumi-family': 'Kurozumi family',
     'supernovae': 'Supernovas',
@@ -73,7 +73,8 @@ export const FACTION_LABELS: Record<Locale, Record<Faction, string>> = {
     'tontatta': 'Regno di Tontatta',
     'punk-hazard-laboratory': 'Laboratorio di Punk Hazard',
     'kozuki-family': 'Famiglia Kozuki',
-    'kozuki-alliance': 'Alleanza Kozuki',
+    'ninja-pirate-mink-samurai-alliance':
+      'Alleanza ninja-pirati-visoni-samurai',
     'nine-red-scabbards': 'Nove Foderi Rossi',
     'kurozumi-family': 'Famiglia Kurozumi',
     'supernovae': 'Supernove',

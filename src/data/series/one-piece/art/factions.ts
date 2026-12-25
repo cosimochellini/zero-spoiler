@@ -587,7 +587,7 @@ export const factionArt = {
   'beasts-pirates': [],
   'straw-hat-grand-fleet': [],
   'kozuki-family': [],
-  'kozuki-alliance': [],
+  'ninja-pirate-mink-samurai-alliance': [],
   'nine-red-scabbards': [],
   'kurozumi-family': [],
   'cross-guild': [],

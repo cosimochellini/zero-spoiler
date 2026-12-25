@@ -2458,8 +2458,11 @@ export const dressrosa: OnePieceSaga = {
         {
           episode: 745,
           chapter: 800,
-          factions: ['straw-hat-grand-fleet'],
-          value: GRAND_FLEET,
+          factions: ['tontatta', 'straw-hat-grand-fleet'],
+          value: {
+            it: 'Regno di Tontatta; Grande Flotta di Cappello di Paglia',
+            en: 'Tontatta Kingdom; Straw Hat Grand Fleet',
+          },
         },
       ],
       origin: [

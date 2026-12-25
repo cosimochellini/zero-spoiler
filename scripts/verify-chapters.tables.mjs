@@ -33,7 +33,6 @@ export const TITLES = {
     'cp0': 'CP0',
     'cp9': 'CP9',
     'emperors': 'Four Emperors',
-    'kozuki-alliance': 'Ninja-Pirate-Mink-Samurai Alliance',
     'kozuki-family': 'Kouzuki Family',
     'kurozumi-family': 'Kurozumi Family',
     // No page of its own: the island's page describes the laboratory.

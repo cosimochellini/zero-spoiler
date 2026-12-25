@@ -65,7 +65,7 @@ export const FACTIONS = new Set<string>(
     'galley-la': true,
     'independent': true,
     'knights-of-god': true,
-    'kozuki-alliance': true,
+    'ninja-pirate-mink-samurai-alliance': true,
     'kozuki-family': true,
     'kuja-pirates': true,
     'kurozumi-family': true,

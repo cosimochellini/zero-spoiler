@@ -260,8 +260,8 @@ const links = {
     character: 'kanjuro',
     type: { en: 'Spy', it: 'Spia' },
     summary: {
-      en: 'Kanjuro has been reporting the Kozuki alliance’s plans to Orochi.',
-      it: 'Kanjuro ha riferito a Orochi i piani dell’alleanza dei Kozuki.',
+      en: 'Kanjuro has been reporting the alliance’s plans to Orochi.',
+      it: 'Kanjuro ha riferito a Orochi i piani dell’alleanza.',
     },
   },
   orochiKaidoBetray: {
