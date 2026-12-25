@@ -5486,7 +5486,7 @@ const winterfell2 = {
     type: { en: 'Man he trusted', it: 'Uomo di cui si fidava' },
     summary: {
       en: 'The Dreadfort leader who lifts his helm: the man Theon knew as Reek is dead, and he is Ramsay Snow.',
-      it: 'Il capo degli uomini del Dreadfort che si toglie l’elmo: l’uomo che Theon conosceva come Reek è morto, e lui è Ramsay Snow.',
+      it: 'Il capo degli uomini di Forte Terrore che si toglie l’elmo: l’uomo che Theon conosceva come Reek è morto, e lui è Ramsay Snow.',
     },
   },
   thBLorren140: {
@@ -6174,7 +6174,7 @@ const winterfell2 = {
     type: { en: 'Man he trusted', it: 'Uomo di cui si fidava' },
     summary: {
       en: 'The Dreadfort leader whose men he took for allies. They turned on his army, and Ramsay gave Theon his body.',
-      it: 'Il capo degli uomini del Dreadfort che aveva scambiato per alleati. Si sono rivoltati contro il suo esercito, e Ramsay ha consegnato il suo corpo a Theon.',
+      it: 'Il capo degli uomini di Forte Terrore che aveva scambiato per alleati. Si sono rivoltati contro il suo esercito, e Ramsay ha consegnato il suo corpo a Theon.',
     },
   },
   miBBran109: {
@@ -19436,7 +19436,7 @@ const harrenhal3 = {
     type: { en: 'Former liege', it: 'Ex signore' },
     summary: {
       en: 'The king he served in the war, killed at the Twins during the wedding feast.',
-      it: 'Il re che ha servito in guerra, ucciso alle Torri Gemelle durante il banchetto di nozze.',
+      it: 'Il re che Roose ha servito in guerra, ucciso alle Torri Gemelle durante il banchetto di nozze.',
     },
   },
   rooCatelyn195: {
@@ -22501,7 +22501,7 @@ const eyrie4 = {
     type: { en: 'Lady of the Vale', it: 'Signora della Valle' },
     summary: {
       en: 'Lady Waynwood, who questions Petyr beside him.',
-      it: 'Lady Waynwood, che interroga Petyr al suo fianco.',
+      it: 'Lady Waynwood, che interroga Petyr al fianco di Yohn.',
     },
   },
   anyPetyr: {
@@ -23259,7 +23259,7 @@ const road4 = {
     type: { en: 'Former lord', it: 'Ex signore' },
     summary: {
       en: 'The lord he served as squire, condemned for the king’s death. Tyrion has fled the city, after killing Lord Tywin.',
-      it: 'Il signore di cui era scudiero, condannato per la morte del re. Tyrion è fuggito dalla città, dopo aver ucciso lord Tywin.',
+      it: 'Il signore di cui Podrick era scudiero, condannato per la morte del re. Tyrion è fuggito dalla città, dopo aver ucciso lord Tywin.',
     },
   },
   // Hot Pie, the show: "Mockingbird" (37).
@@ -26891,7 +26891,7 @@ const winterfell5 = {
     type: { en: 'Cousin', it: 'Cugino' },
     summary: {
       en: 'Her young cousin, whom she coaxes out of bed for the descent to the Gates of the Moon and carries across a gorge while he shakes.',
-      it: 'Il cugino piccolo, che convince ad alzarsi per la discesa verso le Porte della Luna e porta in braccio attraverso una gola mentre Robin trema.',
+      it: 'Il cugino piccolo, che Sansa convince ad alzarsi per la discesa verso le Porte della Luna e porta in braccio attraverso una gola mentre Robin trema.',
     },
   },
   sanMya267: {
@@ -27579,7 +27579,7 @@ const winterfell5 = {
     type: { en: 'Ward', it: 'Pupillo' },
     summary: {
       en: 'Lord Robin Arryn, whom he takes as his ward at Runestone to train him to fight. Yohn doubts the boy’s skill with a sword.',
-      it: 'Lord Robin Arryn, che prende come pupillo a Runestone per addestrarlo a combattere. Yohn dubita dell’abilità del ragazzo con la spada.',
+      it: 'Lord Robin Arryn, che Yohn prende come pupillo a Runestone per addestrarlo a combattere. Yohn dubita dell’abilità del ragazzo con la spada.',
     },
   },
   yohPetyr41: {
@@ -27619,7 +27619,7 @@ const winterfell5 = {
     type: { en: 'Lady of the Vale', it: 'Signora della Valle' },
     summary: {
       en: 'Lady Waynwood, one of the Lords Declarant who come up to the Eyrie with him.',
-      it: 'Lady Waynwood, una dei lord dichiaranti che salgono con lui al Nido dell’Aquila.',
+      it: 'Lady Waynwood, una dei lord dichiaranti che salgono con Yohn al Nido dell’Aquila.',
     },
   },
   yohSansa249: {
@@ -31367,7 +31367,7 @@ const riverlands5 = {
     type: { en: 'Lady he follows', it: 'Lady che segue' },
     summary: {
       en: 'The woman he rides with, who takes up his training with the sword. Podrick cannot settle on calling Brienne ser or my lady.',
-      it: 'La donna con cui viaggia, che riprende ad addestrarlo con la spada. Podrick non sa decidere se chiamare Brienne ser o mia signora.',
+      it: 'La donna con cui Podrick viaggia, che riprende ad addestrarlo con la spada. Podrick non sa decidere se chiamare Brienne ser o mia signora.',
     },
   },
   podNimbleDick246: {
@@ -31423,7 +31423,7 @@ const riverlands5 = {
     type: { en: 'Lady he follows', it: 'Lady che segue' },
     summary: {
       en: 'The woman he rides with, who will not choose between killing Jaime and the noose. Podrick faces the noose beside Brienne without a word.',
-      it: 'La donna con cui viaggia, che rifiuta di scegliere tra uccidere Jaime e la forca. Podrick affronta il cappio accanto a Brienne senza una parola.',
+      it: 'La donna con cui Podrick viaggia, che rifiuta di scegliere tra uccidere Jaime e la forca. Podrick affronta il cappio accanto a Brienne senza una parola.',
     },
   },
   podHyle268: {
@@ -32966,6 +32966,1533 @@ const kingsLanding6 = {
     summary: {
       en: 'The queen mother. Varys expects her to blame the Tyrells for Kevan’s death.',
       it: 'La regina madre. Varys si aspetta che dia la colpa ai Tyrell per la morte di Kevan.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Stage 6, Winterfell and the North (#1965): the stage-6 snapshots of
+ * the season-1 characters in the North group. The show: Sansa, Theon to
+ * "Home" (52), Roose, the Smalljon, Rickon, Osha, Robett, Yohn, Petyr,
+ * Robin, and Podrick to "The Door" (55). The books: Theon, Roose, Jeyne
+ * and Robett. Entries are ordered as `season-6.relationships.ts`
+ * explains. Facts from the Game of Thrones Wiki's season-6 episode
+ * and character pages and A Wiki of Ice and Fire's Dance chapters.
+ */
+const north6 = {
+  // Sansa, the show.
+  saTheon51: {
+    character: 'theon-greyjoy',
+    type: { en: 'Companion in flight', it: 'Compagno di fuga' },
+    summary: {
+      en: 'Theon, who leapt from the walls with her. In the woods he hides her from Ramsay’s hounds and tells her to go north to Jon. When a hunter knocks Podrick down, Theon kills the man.',
+      it: 'Theon, che si è gettato con lei dalle mura. Nel bosco la nasconde ai cani di Ramsay e le dice di andare a nord da Jon. Quando un cacciatore atterra Podrick, Theon uccide l’uomo.',
+    },
+  },
+  saBrienne51: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Sworn sword', it: 'Spada giurata' },
+    summary: {
+      en: 'Her mother’s sworn sword, who catches up with the Bolton hunters and cuts them down. Brienne kneels and offers Sansa her service, and this time Sansa accepts.',
+      it: 'La spada giurata di sua madre, che raggiunge i cacciatori dei Bolton e li abbatte. Brienne si inginocchia e offre a Sansa i suoi servigi, e questa volta Sansa accetta.',
+    },
+  },
+  saPodrick51: {
+    character: 'podrick-payne',
+    type: { en: 'Brienne’s squire', it: 'Scudiero di Brienne' },
+    summary: {
+      en: 'Brienne’s squire, who fights the Bolton hunters beside Brienne and kills one of them.',
+      it: 'Lo scudiero di Brienne, che combatte contro i cacciatori dei Bolton al fianco di Brienne e ne uccide uno.',
+    },
+  },
+  saRamsay51: {
+    character: 'ramsay-snow',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, who sends his men and his hounds after her when she flees Winterfell.',
+      it: 'Suo marito, che le manda dietro i suoi uomini e i suoi cani quando lei fugge da Grande Inverno.',
+    },
+  },
+  saJon51: {
+    character: 'jon-snow',
+    type: { en: 'Half-brother', it: 'Fratellastro' },
+    summary: {
+      en: 'Her half-brother, whom Theon tells her to seek at Castle Black.',
+      it: 'Il suo fratellastro, che Theon le dice di cercare a Castello Nero.',
+    },
+  },
+  saTheon52: {
+    character: 'theon-greyjoy',
+    type: { en: 'Rescuer', it: 'Salvatore' },
+    summary: {
+      en: 'Theon, who saved her from Ramsay’s hunters. Sure that he has wronged her family past forgiving, he will not go on to Castle Black: he leaves her with Brienne and Podrick and rides for home.',
+      it: 'Theon, che l’ha salvata dai cacciatori di Ramsay. Convinto di aver fatto alla famiglia di lei un torto che non si perdona, non prosegue per Castello Nero: la lascia con Brienne e Podrick e parte per tornare a casa.',
+    },
+  },
+  saBrienne52: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Sworn sword', it: 'Spada giurata' },
+    summary: {
+      en: 'Her sworn sword, who tells her of meeting Arya near the Bloody Gate.',
+      it: 'La sua spada giurata, che le racconta di aver incontrato Arya vicino alla Porta Insanguinata.',
+    },
+  },
+  saJon54: {
+    character: 'jon-snow',
+    type: { en: 'Half-brother', it: 'Fratellastro' },
+    summary: {
+      en: 'Her half-brother, tired of fighting when she reaches Castle Black. She means to take back Winterfell with or without him; once Ramsay’s letter comes, Jon agrees to fight.',
+      it: 'Il suo fratellastro, stanco di combattere quando lei arriva a Castello Nero. Sansa vuole riprendersi Grande Inverno con o senza di lui; quando arriva la lettera di Ramsay, Jon accetta di combattere.',
+    },
+  },
+  saRamsay54: {
+    character: 'ramsay-snow',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, who writes to Jon that he holds Rickon at Winterfell and demands Sansa back, with threats against them all.',
+      it: 'Suo marito, che scrive a Jon di tenere Rickon a Grande Inverno e pretende che Sansa gli sia restituita, minacciandoli tutti.',
+    },
+  },
+  saRickon54: {
+    character: 'rickon-stark',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her youngest brother, Ramsay’s prisoner at Winterfell, as Ramsay’s letter says.',
+      it: 'Il suo fratello minore, prigioniero di Ramsay a Grande Inverno, come dice la lettera di Ramsay.',
+    },
+  },
+  saPetyr55: {
+    character: 'petyr-baelish',
+    type: { en: 'Former protector', it: 'Ex protettore' },
+    summary: {
+      en: 'Littlefinger, who asks to meet her at Mole’s Town and says he has rallied the knights of the Vale for her. She tells him what Ramsay did to her, refuses his help and tells him never to speak to her again. He tells her that her great-uncle has retaken Riverrun.',
+      it: 'Ditocorto, che le chiede un incontro alla Città della Talpa e dice di aver radunato per lei i cavalieri della Valle. Lei gli racconta che cosa le ha fatto Ramsay, rifiuta il suo aiuto e gli dice di non rivolgerle mai più la parola. Lui le dice che il prozio di Sansa ha ripreso Delta delle Acque.',
+    },
+  },
+  saBrynden55: {
+    character: 'brynden-tully',
+    type: { en: 'Great-uncle', it: 'Prozio' },
+    summary: {
+      en: 'The Blackfish, her great-uncle, who has retaken Riverrun. She sends Brienne to ask him for help.',
+      it: 'Il Pesce Nero, suo prozio, che ha ripreso Delta delle Acque. Sansa manda Brienne a chiedergli aiuto.',
+    },
+  },
+  saJon55: {
+    character: 'jon-snow',
+    type: { en: 'Half-brother', it: 'Fratellastro' },
+    summary: {
+      en: 'Her half-brother, with whom she sets out to raise the North against Ramsay. Before they leave Castle Black she gives him a cloak like their father’s.',
+      it: 'Il suo fratellastro, con cui Sansa parte per sollevare il Nord contro Ramsay. Prima di lasciare Castello Nero Sansa gli dà un mantello come quello del loro padre.',
+    },
+  },
+  saBrienne55: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Sworn sword', it: 'Spada giurata' },
+    summary: {
+      en: 'Her sworn sword, who stands by her when she meets Littlefinger. Sansa sends Brienne and Podrick to Riverrun.',
+      it: 'La sua spada giurata, che le sta accanto quando Sansa incontra Ditocorto. Sansa manda Brienne e Podrick a Delta delle Acque.',
+    },
+  },
+  saLyanna57: {
+    character: 'lyanna-mormont',
+    type: { en: 'Lady of Bear Island', it: 'Lady dell’Isola dell’Orso' },
+    summary: {
+      en: 'The young lady of Bear Island, who calls Jon a Snow and Sansa a Bolton. Once Davos speaks of the dead, Lyanna pledges sixty-two men.',
+      it: 'La giovane lady dell’Isola dell’Orso, che chiama Jon uno Snow e Sansa una Bolton. Dopo che Davos le ha parlato dei morti, Lyanna promette sessantadue uomini.',
+    },
+  },
+  saRobett57: {
+    character: 'robett-glover',
+    type: { en: 'Lord of Deepwood Motte', it: 'Lord di Deepwood Motte' },
+    summary: {
+      en: 'The lord of Deepwood Motte, who turns Sansa and Jon away. Serving Robb cost the Glovers their home and many lives, he says.',
+      it: 'Il lord di Deepwood Motte, che respinge Sansa e Jon. Servire Robb è costato ai Glover la loro casa e molte vite, dice Robett.',
+    },
+  },
+  saPetyr57: {
+    character: 'petyr-baelish',
+    type: { en: 'Former protector', it: 'Ex protettore' },
+    summary: {
+      en: 'Littlefinger, whose help she refused at Mole’s Town.',
+      it: 'Ditocorto, di cui Sansa ha rifiutato l’aiuto alla Città della Talpa.',
+    },
+  },
+  saJon57: {
+    character: 'jon-snow',
+    type: { en: 'Half-brother', it: 'Fratellastro' },
+    summary: {
+      en: 'Her half-brother, who means to attack Winterfell at once, though few houses have joined them. Sansa writes a letter in secret.',
+      it: 'Il suo fratellastro, che vuole attaccare subito Grande Inverno anche se poche casate si sono unite a loro. Sansa scrive una lettera in segreto.',
+    },
+  },
+  saRamsay59: {
+    character: 'ramsay-snow',
+    type: { en: 'Late husband', it: 'Defunto marito' },
+    summary: {
+      en: 'Her husband, beaten at Winterfell. She visits him bound in his kennels and walks away as his starving hounds fall on him.',
+      it: 'Suo marito, sconfitto a Grande Inverno. Lei va a trovarlo legato nei canili e se ne va mentre i cani affamati di Ramsay gli si avventano contro.',
+    },
+  },
+  saRickon59: {
+    character: 'rickon-stark',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her youngest brother, whom Ramsay shoots with an arrow before the battle as Rickon runs to Jon.',
+      it: 'Il suo fratello minore, che Ramsay colpisce con una freccia prima della battaglia mentre Rickon corre verso Jon.',
+    },
+  },
+  saJon59: {
+    character: 'jon-snow',
+    type: { en: 'Half-brother', it: 'Fratellastro' },
+    summary: {
+      en: 'Her half-brother, whose army is surrounded before Winterfell until she arrives with the knights of the Vale. Jon beats Ramsay and takes back the castle.',
+      it: 'Il suo fratellastro, il cui esercito viene accerchiato davanti a Grande Inverno finché lei non arriva con i cavalieri della Valle. Jon batte Ramsay e riprende il castello.',
+    },
+  },
+  saPetyr59: {
+    character: 'petyr-baelish',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Littlefinger, who answers her letter and leads the knights of the Vale to the battle with her.',
+      it: 'Ditocorto, che risponde alla lettera di Sansa e guida con lei i cavalieri della Valle in battaglia.',
+    },
+  },
+  saJon60: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'Her half-brother, who gives her the chambers that were Ned and Catelyn’s: she is the Lady of Winterfell, he says. The northern lords and the knights of the Vale hail him King in the North; Sansa smiles, until she sees Petyr watching her.',
+      it: 'Il suo fratellastro, che le cede le stanze che erano di Ned e Catelyn: lei è la Signora di Grande Inverno, dice. I lord del Nord e i cavalieri della Valle lo acclamano Re del Nord; Sansa sorride, finché non vede Petyr che la osserva.',
+    },
+  },
+  saPetyr60: {
+    character: 'petyr-baelish',
+    type: { en: 'Suitor', it: 'Pretendente' },
+    summary: {
+      en: 'Littlefinger, who tells her in the godswood that he wants the Iron Throne with her beside him. She stops his kiss and walks away.',
+      it: 'Ditocorto, che nel parco degli dei le dice di volere il Trono di Spade con lei al suo fianco. Lei ferma il bacio di Petyr e se ne va.',
+    },
+  },
+  // Theon, the show.
+  thSansa51: {
+    character: 'sansa-stark',
+    type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
+    summary: {
+      en: 'Ramsay’s wife, with whom he leapt from the walls. In the woods Theon tells her to keep going north to Jon at Castle Black, and tries to lead the hounds away from her.',
+      it: 'La moglie di Ramsay, con cui Theon si è gettato dalle mura. Nel bosco Theon le dice di proseguire verso nord, da Jon a Castello Nero, e cerca di allontanare i cani da lei.',
+    },
+  },
+  thRamsay51: {
+    character: 'ramsay-snow',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'His master, whose men and hounds hunt them through the woods. Their leader mocks Theon with what Ramsay will do to him.',
+      it: 'Il suo padrone, i cui uomini e cani danno loro la caccia nel bosco. Il loro capo deride Theon con ciò che Ramsay gli farà.',
+    },
+  },
+  thBrienne51: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Rescuer', it: 'Salvatrice' },
+    summary: {
+      en: 'The woman who falls on the hunters with her squire and cuts them down, then offers Sansa her service.',
+      it: 'La donna che piomba sui cacciatori con il suo scudiero e li abbatte, poi offre i suoi servigi a Sansa.',
+    },
+  },
+  thPodrick51: {
+    character: 'podrick-payne',
+    type: { en: 'Brienne’s squire', it: 'Scudiero di Brienne' },
+    summary: {
+      en: 'Brienne’s squire. When a hunter knocks Podrick down, Theon picks up a sword and kills the man.',
+      it: 'Lo scudiero di Brienne. Quando un cacciatore atterra Podrick, Theon raccoglie una spada e uccide l’uomo.',
+    },
+  },
+  thSansa52: {
+    character: 'sansa-stark',
+    type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
+    summary: {
+      en: 'Eddard’s daughter, whom he saved. He has done her family too much harm to face Jon, so he will not go on to Castle Black: they embrace, and he rides for home.',
+      it: 'La figlia di Eddard, che Theon ha salvato. Ha fatto troppo male alla famiglia di lei per presentarsi davanti a Jon, perciò non prosegue per Castello Nero: si abbracciano, e lui parte per tornare a casa.',
+    },
+  },
+  thBrienne52: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Sansa’s sworn sword', it: 'Spada giurata di Sansa' },
+    summary: {
+      en: 'Sansa’s sworn sword, who will look after her better than he can, Theon says.',
+      it: 'La spada giurata di Sansa, che si prenderà cura di lei meglio di lui, dice Theon.',
+    },
+  },
+  thRamsay52: {
+    character: 'ramsay-snow',
+    type: { en: 'Former master', it: 'Ex padrone' },
+    summary: {
+      en: 'His former master, whose hunters Brienne and Podrick have cut down. Theon leaves Sansa with them and rides for home.',
+      it: 'Il suo ex padrone, i cui cacciatori Brienne e Podrick hanno abbattuto. Theon lascia Sansa con loro e parte per tornare a casa.',
+    },
+  },
+  // Roose, the show.
+  roRamsay51: {
+    character: 'ramsay-snow',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son, whose attack on Stannis cost them Sansa. Roose warns him that if he fails to get her back, the son Walda carries could be his heir instead.',
+      it: 'Suo figlio, il cui attacco a Stannis è costato loro Sansa. Roose lo avverte che, se non la riprende, il figlio che Walda porta in grembo potrebbe diventare erede al suo posto.',
+    },
+  },
+  roSansa51: {
+    character: 'sansa-stark',
+    type: { en: 'Daughter-in-law', it: 'Nuora' },
+    summary: {
+      en: 'Ramsay’s wife, who has fled. Roose says they need her to rally the North.',
+      it: 'La moglie di Ramsay, che è fuggita. Roose dice che serve loro per avere il Nord dalla loro parte.',
+    },
+  },
+  roWalda51: {
+    character: 'walda-frey',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, who is carrying his child.',
+      it: 'Sua moglie, che aspetta un figlio da lui.',
+    },
+  },
+  roStannis51: {
+    character: 'stannis-baratheon',
+    type: { en: 'Defeated claimant', it: 'Pretendente sconfitto' },
+    summary: {
+      en: 'The claimant whose army Ramsay rode out and destroyed. Roose fears what a Lannister army could do if it marched north.',
+      it: 'Il pretendente al trono il cui esercito Ramsay ha attaccato e distrutto. Roose teme che cosa potrebbe fare un esercito Lannister se marciasse a nord.',
+    },
+  },
+  roRamsay52: {
+    character: 'ramsay-snow',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son, who would storm Castle Black to take Sansa back. Roose warns him that he will be cast aside if he does not act more sensibly. When Walda gives birth to a son, Ramsay stabs him.',
+      it: 'Suo figlio, che vorrebbe assaltare Castello Nero per riprendersi Sansa. Roose lo avverte che verrà messo da parte se non agisce con più giudizio. Quando Walda dà alla luce un figlio, Ramsay pugnala Roose.',
+    },
+  },
+  roWalda52: {
+    character: 'walda-frey',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, who gives birth to a son, as the maester announces.',
+      it: 'Sua moglie, che dà alla luce un figlio, come annuncia il maestro.',
+    },
+  },
+  roWolkan52: {
+    character: 'wolkan',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'His maester, who brings him news of the birth.',
+      it: 'Il suo maestro, che gli porta la notizia della nascita.',
+    },
+  },
+  // The Smalljon, the show.
+  sjRamsay53: {
+    character: 'ramsay-snow',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The new lord of Winterfell, whom he joins against Jon Snow and the wildlings. He will not kneel to Ramsay: Roose knelt to Robb Stark, and Ramsay killed Roose, the Smalljon says.',
+      it: 'Il nuovo lord di Grande Inverno, a cui Smalljon si unisce contro Jon Snow e i bruti. Non si inginocchia davanti a Ramsay: Roose si era inginocchiato a Robb Stark, e Ramsay ha ucciso Roose, dice Smalljon.',
+    },
+  },
+  sjGreatjon53: {
+    character: 'greatjon-umber',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, now dead. The Smalljon says he might have killed him himself, had his father not died first.',
+      it: 'Suo padre, ora morto. Smalljon dice che avrebbe potuto ucciderlo lui stesso, se il padre non fosse morto prima.',
+    },
+  },
+  sjRickon53: {
+    character: 'rickon-stark',
+    type: { en: 'Gift', it: 'Dono' },
+    summary: {
+      en: 'The youngest Stark, whom he brings to Ramsay as a gift.',
+      it: 'Il più giovane degli Stark, che Smalljon porta in dono a Ramsay.',
+    },
+  },
+  sjOsha53: {
+    character: 'osha',
+    type: { en: 'Wildling', it: 'Bruta' },
+    summary: {
+      en: 'The wildling he hands to Ramsay with Rickon.',
+      it: 'La bruta che Smalljon consegna a Ramsay insieme a Rickon.',
+    },
+  },
+  sjHarald53: {
+    character: 'harald-karstark',
+    type: { en: 'Northern lord', it: 'Lord del Nord' },
+    summary: {
+      en: 'Lord Karstark, whom he reminds that the Karstarks share Stark blood, and yet serve Ramsay.',
+      it: 'Lord Karstark, a cui Smalljon ricorda che i Karstark hanno sangue degli Stark, eppure servono Ramsay.',
+    },
+  },
+  sjJon59: {
+    character: 'jon-snow',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The bastard whose army his spearmen close round before Winterfell. The Smalljon climbs the wall of bodies and fights his way toward Jon.',
+      it: 'Il bastardo il cui esercito i lancieri di Smalljon accerchiano davanti a Grande Inverno. Smalljon scala il muro di cadaveri e si apre la strada verso Jon.',
+    },
+  },
+  sjTormund59: {
+    character: 'tormund',
+    type: { en: 'Killer', it: 'Assassino' },
+    summary: {
+      en: 'The wildling who catches him off guard when the knights of the Vale arrive, and kills him.',
+      it: 'Il bruto che lo coglie di sorpresa quando arrivano i cavalieri della Valle, e lo uccide.',
+    },
+  },
+  sjRamsay59: {
+    character: 'ramsay-snow',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Lord Bolton, beside whom he rides to the parley. The Smalljon throws down Shaggydog’s head to prove they hold Rickon.',
+      it: 'Lord Bolton, al cui fianco Smalljon va alla trattativa. Smalljon getta a terra la testa di Cagnaccio per provare che hanno Rickon.',
+    },
+  },
+  sjRickon59: {
+    character: 'rickon-stark',
+    type: { en: 'Youngest Stark', it: 'Il più giovane degli Stark' },
+    summary: {
+      en: 'The boy he gave to Ramsay, whom Ramsay shoots with an arrow before the battle.',
+      it: 'Il ragazzo che Smalljon ha consegnato a Ramsay, e che Ramsay colpisce con una freccia prima della battaglia.',
+    },
+  },
+  // Rickon, the show.
+  riOsha51: {
+    character: 'osha',
+    type: { en: 'Guardian', it: 'Custode' },
+    summary: {
+      en: 'The wildling who set out with him and Shaggydog for the Umbers at Last Hearth.',
+      it: 'La bruta che è partita con lui e Cagnaccio per Ultimo Focolare, verso gli Umber.',
+    },
+  },
+  riBran51: {
+    character: 'bran-stark',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother, who sent him away with Osha to Last Hearth while he went beyond the Wall.',
+      it: 'Suo fratello, che lo ha mandato via con Osha a Ultimo Focolare mentre lui andava oltre la Barriera.',
+    },
+  },
+  riShaggydog51: {
+    character: 'shaggydog',
+    type: { en: 'Direwolf', it: 'Meta-lupo' },
+    summary: {
+      en: 'His direwolf, who left Bran’s party with him and Osha.',
+      it: 'Il suo meta-lupo, che ha lasciato con lui e Osha il gruppo di Bran.',
+    },
+  },
+  riRamsay53: {
+    character: 'ramsay-snow',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The new lord of Winterfell, who welcomes him home as a prisoner.',
+      it: 'Il nuovo lord di Grande Inverno, che gli dà il bentornato a casa come prigioniero.',
+    },
+  },
+  riSmalljon53: {
+    character: 'smalljon-umber',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'Lord Umber, who hands him to Ramsay as a gift, with the head of his direwolf.',
+      it: 'Lord Umber, che lo consegna in dono a Ramsay, con la testa del meta-lupo di Rickon.',
+    },
+  },
+  riOsha53: {
+    character: 'osha',
+    type: { en: 'Guardian', it: 'Protettrice' },
+    summary: {
+      en: 'The wildling who kept him, taken with him to Winterfell.',
+      it: 'La bruta che si è presa cura di lui, portata con lui a Grande Inverno.',
+    },
+  },
+  riShaggydog53: {
+    character: 'shaggydog',
+    type: { en: 'Direwolf', it: 'Meta-lupo' },
+    summary: {
+      en: 'His direwolf, killed. Its head is shown to Ramsay.',
+      it: 'Il suo meta-lupo, ucciso. La sua testa viene mostrata a Ramsay.',
+    },
+  },
+  riOsha59: {
+    character: 'osha',
+    type: { en: 'Late guardian', it: 'Defunta protettrice' },
+    summary: {
+      en: 'The wildling who kept him. Ramsay kills her at Winterfell.',
+      it: 'La bruta che si è presa cura di lui. Ramsay la uccide a Grande Inverno.',
+    },
+  },
+  riRamsay59: {
+    character: 'ramsay-snow',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'Ramsay, who leads him onto the field before the battle and tells him to run to his brother, then shoots him with an arrow.',
+      it: 'Ramsay, che prima della battaglia lo porta sul campo e gli dice di correre da suo fratello, poi lo colpisce con una freccia.',
+    },
+  },
+  riJon59: {
+    character: 'jon-snow',
+    type: { en: 'Half-brother', it: 'Fratellastro' },
+    summary: {
+      en: 'His half-brother, who rides out to reach him and comes too late.',
+      it: 'Il suo fratellastro, che gli corre incontro a cavallo e arriva troppo tardi.',
+    },
+  },
+  // Osha, the show.
+  osJojen51: {
+    character: 'jojen-reed',
+    type: { en: 'Reed boy', it: 'Ragazzo dei Reed' },
+    summary: {
+      en: 'The Reed boy, who meant to take Bran beyond the Wall. Osha refused to go back there: her husband died beyond it and rose again to kill her.',
+      it: 'Il ragazzo dei Reed, che voleva portare Bran oltre la Barriera. Osha si è rifiutata di tornarci: là è morto suo marito, che poi si è rialzato per ucciderla.',
+    },
+  },
+  osRickon51: {
+    character: 'rickon-stark',
+    type: { en: 'Boy she guards', it: 'Ragazzo che protegge' },
+    summary: {
+      en: 'The youngest Stark, whom Bran asked her to take to the Umbers at Last Hearth. She promised to look after him.',
+      it: 'Il più piccolo degli Stark, che Bran le ha chiesto di portare dagli Umber, a Ultimo Focolare. Osha ha promesso di badare a lui.',
+    },
+  },
+  osBran51: {
+    character: 'bran-stark',
+    type: { en: 'Boy she guarded', it: 'Ragazzo che proteggeva' },
+    summary: {
+      en: 'The boy lord who went on beyond the Wall without her.',
+      it: 'Il giovane signore che è andato oltre la Barriera senza di lei.',
+    },
+  },
+  osMeera51: {
+    character: 'meera-reed',
+    type: { en: 'Reed girl', it: 'Ragazza dei Reed' },
+    summary: {
+      en: 'Jojen’s sister, whom Osha ordered to look after Bran before she left.',
+      it: 'La sorella di Jojen, a cui Osha ha ordinato di badare a Bran prima di partire.',
+    },
+  },
+  osShaggydog51: {
+    character: 'shaggydog',
+    type: { en: 'Direwolf', it: 'Meta-lupo' },
+    summary: {
+      en: 'Rickon’s direwolf, who left with them in the night.',
+      it: 'Il meta-lupo di Rickon, che è partito con loro nella notte.',
+    },
+  },
+  osRickon53: {
+    character: 'rickon-stark',
+    type: { en: 'Boy she guards', it: 'Ragazzo che protegge' },
+    summary: {
+      en: 'The youngest Stark, delivered with her to Ramsay by the Umbers.',
+      it: 'Il più giovane degli Stark, consegnato con Osha a Ramsay dagli Umber.',
+    },
+  },
+  osSmalljon53: {
+    character: 'smalljon-umber',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'Lord Umber, who brings her and Rickon to Winterfell as a gift for Ramsay.',
+      it: 'Lord Umber, che porta Osha e Rickon a Grande Inverno in dono per Ramsay.',
+    },
+  },
+  osRamsay53: {
+    character: 'ramsay-snow',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The new lord of Winterfell, before whom she and Rickon are brought.',
+      it: 'Il nuovo lord di Grande Inverno, davanti al quale vengono portati Osha e Rickon.',
+    },
+  },
+  osShaggydog53: {
+    character: 'shaggydog',
+    type: { en: 'Direwolf', it: 'Meta-lupo' },
+    summary: {
+      en: 'Rickon’s direwolf, killed. The Umbers bring its head to Ramsay.',
+      it: 'Il meta-lupo di Rickon, ucciso. Gli Umber portano la sua testa a Ramsay.',
+    },
+  },
+  osRamsay54: {
+    character: 'ramsay-snow',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'Ramsay, who hears her disown the Starks and lets her climb onto his lap. Reek has told him how she tricked Theon; when she reaches for his knife, he cuts her throat.',
+      it: 'Ramsay, che la sente rinnegare gli Stark e la lascia salire in grembo. Reek gli ha raccontato come lei abbia ingannato Theon; quando lei cerca di prendergli il coltello, Ramsay le taglia la gola.',
+    },
+  },
+  osTheon54: {
+    character: 'theon-greyjoy',
+    type: { en: 'Man she tricked', it: 'Uomo ingannato da lei' },
+    summary: {
+      en: 'The ironborn she seduced at Winterfell to help Bran and Rickon escape. Ramsay knows of it from him.',
+      it: 'L’uomo di ferro che lei ha sedotto a Grande Inverno per aiutare Bran e Rickon a fuggire. Ramsay lo ha saputo da lui.',
+    },
+  },
+  // Robett, the show.
+  rgJon57: {
+    character: 'jon-snow',
+    type: { en: 'Petitioner', it: 'Postulante' },
+    summary: {
+      en: 'Eddard Stark’s bastard son, who comes to Deepwood Motte for men. Robett will not join an army of wildlings.',
+      it: 'Il figlio bastardo di Eddard Stark, che viene a Deepwood Motte a chiedere uomini. Robett non si unirà a un esercito di bruti.',
+    },
+  },
+  rgSansa57: {
+    character: 'sansa-stark',
+    type: { en: 'Petitioner', it: 'Postulante' },
+    summary: {
+      en: 'Eddard Stark’s daughter, who reminds him that the Glovers are sworn to House Stark. He sends them away empty-handed.',
+      it: 'La figlia di Eddard Stark, che gli ricorda che i Glover sono legati da giuramento a Casa Stark. Lui li manda via a mani vuote.',
+    },
+  },
+  rgRobb57: {
+    character: 'robb-stark',
+    type: { en: 'Late king', it: 'Defunto re' },
+    summary: {
+      en: 'The late young king for whom the Glovers fought. It cost them their home and many lives, and the Boltons, not Robb, helped Robett retake Deepwood Motte from the ironborn.',
+      it: 'Il defunto giovane re per cui i Glover hanno combattuto. È costato loro la casa e molte vite, e sono stati i Bolton, non Robb, ad aiutare Robett a riprendere Deepwood Motte agli uomini di ferro.',
+    },
+  },
+  rgJon60: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'Jon, whom he asks to forgive him for not fighting. Robett draws his sword, kneels and hails Jon King in the North.',
+      it: 'Jon, a cui Robett chiede perdono per non aver combattuto. Robett sguaina la spada, si inginocchia e acclama Jon Re del Nord.',
+    },
+  },
+  rgLyanna60: {
+    character: 'lyanna-mormont',
+    type: { en: 'Lady of Bear Island', it: 'Lady dell’Isola dell’Orso' },
+    summary: {
+      en: 'The young lady of Bear Island, who reminds him before the lords of his oath to the Starks.',
+      it: 'La giovane lady dell’Isola dell’Orso, che davanti ai lord ricorda a Robett il giuramento fatto agli Stark.',
+    },
+  },
+  // Yohn, the show.
+  yrPetyr54: {
+    character: 'petyr-baelish',
+    type: { en: 'Lord Protector', it: 'Lord Protettore' },
+    summary: {
+      en: 'Littlefinger, who accuses Yohn of telling the Boltons where Sansa was. Robin asks whether to throw Yohn through the Moon Door; Petyr has him spared.',
+      it: 'Ditocorto, che accusa Yohn di aver rivelato ai Bolton dove si trovava Sansa. Robin chiede se gettare Yohn dalla Porta della Luna; Petyr lo fa risparmiare.',
+    },
+  },
+  yrRobin54: {
+    character: 'robin-arryn',
+    type: { en: 'Ward', it: 'Pupillo' },
+    summary: {
+      en: 'The boy lord, as poor an archer as a swordsman, whom Yohn trained at Runestone. There Yohn swore his loyalty to Robin.',
+      it: 'Il giovane lord, scarso con l’arco quanto con la spada, che Yohn ha addestrato a Runestone. Lì Yohn ha giurato fedeltà a Robin.',
+    },
+  },
+  yrSansa54: {
+    character: 'sansa-stark',
+    type: { en: 'Robin’s cousin', it: 'Cugina di Robin' },
+    summary: {
+      en: 'The girl Petyr said was going with him to the Fingers, married instead to Ramsay Bolton.',
+      it: 'La ragazza che secondo Petyr sarebbe andata con lui alle Dita, sposata invece a Ramsay Bolton.',
+    },
+  },
+  yrJon60: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'The leader of the northern host. Yohn tells him the Vale cannot side with wildling invaders. He joins the others when they hail Jon King in the North.',
+      it: 'Il capo dell’esercito del Nord. Yohn gli dice che la Valle non può schierarsi con degli invasori bruti. Si unisce agli altri quando acclamano Jon Re del Nord.',
+    },
+  },
+  yrTormund60: {
+    character: 'tormund',
+    type: { en: 'Wildling', it: 'Bruto' },
+    summary: {
+      en: 'The wildling who answers that his people were invited, and are no invaders.',
+      it: 'Il bruto che risponde che il suo popolo è stato invitato, e non è un invasore.',
+    },
+  },
+  // Petyr, the show.
+  pbStannis51: {
+    character: 'stannis-baratheon',
+    type: { en: 'Defeated claimant', it: 'Pretendente sconfitto' },
+    summary: {
+      en: 'The claimant Petyr, leaving Winterfell, expected to beat the Boltons. The Boltons destroyed his army.',
+      it: 'Il pretendente che Petyr, lasciando Grande Inverno, dava per vincitore contro i Bolton. I Bolton hanno distrutto il suo esercito.',
+    },
+  },
+  pbOlenna51: {
+    character: 'olenna-tyrell',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'The Queen of Thorns, who meets him in his ransacked brothel. She reminds him of their part in Joffrey’s death and warns him against silencing her; he offers her what he gave Cersei, a handsome young man.',
+      it: 'La Regina di Spine, che lo incontra nel bordello saccheggiato di Petyr. Gli ricorda la parte che hanno avuto nella morte di Joffrey e lo avverte di non provare a farla tacere; lui le offre quello che ha dato a Cersei, un bel giovane.',
+    },
+  },
+  pbCersei51: {
+    character: 'cersei-lannister',
+    type: { en: 'King’s mother', it: 'Madre del re' },
+    summary: {
+      en: 'The king’s mother, who summoned him. Petyr tells her the Boltons mean to wed Sansa to Ramsay, without saying that the match is his own doing, offers the knights of the Vale against the winner in the North, and asks to be named Warden of the North.',
+      it: 'La madre del re, che lo ha convocato. Petyr le dice che i Bolton vogliono dare Sansa in sposa a Ramsay, senza dire di aver combinato lui il matrimonio, le offre i cavalieri della Valle contro il vincitore al Nord e chiede di essere nominato Protettore del Nord.',
+    },
+  },
+  pbLancel51: {
+    character: 'lancel-lannister',
+    type: { en: 'Sparrow', it: 'Passero' },
+    summary: {
+      en: 'A Lannister knight of the Faith Militant, who warns him the new King’s Landing will not stand for Petyr’s brothels.',
+      it: 'Un cavaliere Lannister del Credo Militante, che lo avverte che la nuova Approdo del Re non tollererà i bordelli di Petyr.',
+    },
+  },
+  pbSansa51: {
+    character: 'sansa-stark',
+    type: { en: 'Stark girl', it: 'Ragazza Stark' },
+    summary: {
+      en: 'The Stark girl he left at Winterfell. In King’s Landing he told Cersei the Boltons meant to wed Sansa to Ramsay.',
+      it: 'La ragazza Stark che Petyr ha lasciato a Grande Inverno. Ad Approdo del Re Petyr ha detto a Cersei che i Bolton volevano dare Sansa in sposa a Ramsay.',
+    },
+  },
+  pbRobin54: {
+    character: 'robin-arryn',
+    type: { en: 'Stepson', it: 'Figliastro' },
+    summary: {
+      en: 'The lord of the Vale, to whom he brings a falcon. Robin asks whether to throw Lord Royce through the Moon Door.',
+      it: 'Il lord della Valle, a cui Petyr porta un falco. Robin chiede se gettare lord Royce dalla Porta della Luna.',
+    },
+  },
+  pbYohn54: {
+    character: 'yohn-royce',
+    type: { en: 'Lord of Runestone', it: 'Lord di Runestone' },
+    summary: {
+      en: 'Lord Royce, whom Petyr accuses of telling the Boltons where Sansa was. Petyr has him spared.',
+      it: 'Lord Royce, che Petyr accusa di aver rivelato ai Bolton dove si trovava Sansa. Petyr lo fa risparmiare.',
+    },
+  },
+  pbSansa54: {
+    character: 'sansa-stark',
+    type: { en: 'Stark girl', it: 'Ragazza Stark' },
+    summary: {
+      en: 'Lysa’s niece, wed to Ramsay by Petyr’s doing. Petyr and Robin muster the knights of the Vale to go to her aid.',
+      it: 'La nipote di Lysa, sposata a Ramsay per opera di Petyr. Petyr e Robin radunano i cavalieri della Valle per andare in suo aiuto.',
+    },
+  },
+  pbSansa55: {
+    character: 'sansa-stark',
+    type: { en: 'Stark girl', it: 'Ragazza Stark' },
+    summary: {
+      en: 'Sansa, who meets him at Mole’s Town and tells him of her wedding night. She refuses his help and tells him never to speak to her again.',
+      it: 'Sansa, che lo incontra alla Città della Talpa e gli racconta la sua prima notte di nozze. Rifiuta l’aiuto di Petyr e gli dice di non rivolgerle mai più la parola.',
+    },
+  },
+  pbBrienne55: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Sansa’s sworn sword', it: 'Spada giurata di Sansa' },
+    summary: {
+      en: 'Sansa’s sworn sword, who stands by her at the meeting.',
+      it: 'La spada giurata di Sansa, che le sta accanto durante l’incontro.',
+    },
+  },
+  pbBrynden55: {
+    character: 'brynden-tully',
+    type: { en: 'Blackfish', it: 'Pesce Nero' },
+    summary: {
+      en: 'Sansa’s great-uncle. Petyr tells her the Blackfish has taken back Riverrun, and to seek him out.',
+      it: 'Il prozio di Sansa. Petyr le dice che il Pesce Nero ha ripreso Delta delle Acque e di cercarlo.',
+    },
+  },
+  pbJon55: {
+    character: 'jon-snow',
+    type: { en: 'Sansa’s half-brother', it: 'Fratellastro di Sansa' },
+    summary: {
+      en: 'Sansa’s half-brother. When she says she has an army, Petyr answers that it is her half-brother’s.',
+      it: 'Il fratellastro di Sansa. Quando lei dice di avere un esercito, Petyr risponde che è quello di Jon.',
+    },
+  },
+  pbSansa59: {
+    character: 'sansa-stark',
+    type: { en: 'Stark girl', it: 'Ragazza Stark' },
+    summary: {
+      en: 'Sansa, who wrote to him for help. He leads the knights of the Vale to her and rides with her onto the field before Winterfell.',
+      it: 'Sansa, che gli ha scritto per chiedere aiuto. Lui le porta i cavalieri della Valle e cavalca con lei sul campo davanti a Grande Inverno.',
+    },
+  },
+  pbJon59: {
+    character: 'jon-snow',
+    type: { en: 'Sansa’s half-brother', it: 'Fratellastro di Sansa' },
+    summary: {
+      en: 'Sansa’s half-brother, whose army the knights of the Vale save from being crushed.',
+      it: 'Il fratellastro di Sansa, il cui esercito i cavalieri della Valle salvano dall’annientamento.',
+    },
+  },
+  pbRamsay59: {
+    character: 'ramsay-snow',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Sansa’s husband, whose army the knights of the Vale break from behind.',
+      it: 'Il marito di Sansa, il cui esercito i cavalieri della Valle travolgono alle spalle.',
+    },
+  },
+  pbSansa60: {
+    character: 'sansa-stark',
+    type: { en: 'Stark girl', it: 'Ragazza Stark' },
+    summary: {
+      en: 'Sansa, to whom he confesses in the godswood that he wants the Iron Throne with her beside him. She stops his kiss and walks away.',
+      it: 'Sansa, a cui Petyr confessa nel parco degli dei di volere il Trono di Spade con lei al suo fianco. Lei ferma il bacio di Petyr e se ne va.',
+    },
+  },
+  pbJon60: {
+    character: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    summary: {
+      en: 'Sansa’s half-brother, whom the lords hail King in the North. Petyr asks Sansa whether the North should follow a trueborn daughter or a motherless bastard born in the south.',
+      it: 'Il fratellastro di Sansa, che i lord acclamano Re del Nord. Petyr chiede a Sansa se il Nord debba seguire una figlia legittima o un bastardo senza madre nato al sud.',
+    },
+  },
+  pbYohn60: {
+    character: 'yohn-royce',
+    type: { en: 'Lord of Runestone', it: 'Lord di Runestone' },
+    summary: {
+      en: 'Lord Royce, who speaks against the Vale allying with the wildlings.',
+      it: 'Lord Royce, che parla contro l’alleanza della Valle con i bruti.',
+    },
+  },
+  // Robin, the show.
+  rbPetyr54: {
+    character: 'petyr-baelish',
+    type: { en: 'Stepfather', it: 'Patrigno' },
+    summary: {
+      en: 'His mother’s widower, who brings him a falcon. Robin asks Petyr whether to throw Lord Royce through the Moon Door.',
+      it: 'Il vedovo di sua madre, che gli porta un falco. Robin chiede a Petyr se gettare lord Royce dalla Porta della Luna.',
+    },
+  },
+  rbYohn54: {
+    character: 'yohn-royce',
+    type: { en: 'Lord of Runestone', it: 'Lord di Runestone' },
+    summary: {
+      en: 'Lord Royce, whom Petyr accuses at Runestone. Royce swears his loyalty to Robin and is spared.',
+      it: 'Lord Royce, che Petyr accusa a Runestone. Royce giura fedeltà a Robin e viene risparmiato.',
+    },
+  },
+  rbSansa54: {
+    character: 'sansa-stark',
+    type: { en: 'Cousin', it: 'Cugina' },
+    summary: {
+      en: 'His cousin, whom the Boltons married to Ramsay. With Petyr he agrees to send the knights of the Vale to her aid.',
+      it: 'Sua cugina, che i Bolton hanno dato in sposa a Ramsay. Con Petyr Robin decide di mandare i cavalieri della Valle in aiuto di Sansa.',
+    },
+  },
+  // Podrick, the show.
+  poBrienne51: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Lady he squires for', it: 'Lady di cui è scudiero' },
+    summary: {
+      en: 'The woman he squires for, who saves Sansa from the Bolton hunters. He fights beside her and kills a man.',
+      it: 'La donna di cui Podrick è scudiero, che salva Sansa dai cacciatori dei Bolton. Lui combatte al suo fianco e uccide un uomo.',
+    },
+  },
+  poSansa51: {
+    character: 'sansa-stark',
+    type: { en: 'Lady', it: 'Lady' },
+    summary: {
+      en: 'Catelyn’s daughter, who takes Brienne into her service.',
+      it: 'La figlia di Catelyn, che prende Brienne al suo servizio.',
+    },
+  },
+  poTheon51: {
+    character: 'theon-greyjoy',
+    type: { en: 'Rescuer', it: 'Salvatore' },
+    summary: {
+      en: 'Theon, who fled Winterfell with Sansa and killed a hunter who had Pod down.',
+      it: 'Theon, fuggito da Grande Inverno con Sansa. Theon ha ucciso un cacciatore che aveva atterrato Pod.',
+    },
+  },
+  poBrienne55: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Lady he squires for', it: 'Lady di cui è scudiero' },
+    summary: {
+      en: 'The woman he squires for, whom Sansa sends to Riverrun. He rides with her.',
+      it: 'La donna di cui Podrick è scudiero, che Sansa manda a Delta delle Acque. Lui parte con lei.',
+    },
+  },
+  poSansa55: {
+    character: 'sansa-stark',
+    type: { en: 'Lady', it: 'Lady' },
+    summary: {
+      en: 'The lady Brienne serves, who sends them to ask the Blackfish for help.',
+      it: 'La lady che Brienne serve, che manda Brienne e Podrick a chiedere aiuto al Pesce Nero.',
+    },
+  },
+  poBrynden55: {
+    character: 'brynden-tully',
+    type: { en: 'Blackfish', it: 'Pesce Nero' },
+    summary: {
+      en: 'Sansa’s great-uncle, who took back Riverrun.',
+      it: 'Il prozio di Sansa, che ha ripreso Delta delle Acque.',
+    },
+  },
+  // Theon, the books.
+  thLuwin272: {
+    character: 'luwin',
+    type: { en: 'Late maester', it: 'Defunto maestro' },
+    summary: {
+      en: 'The maester who told him to yield, and then to take the black. He was cut down in the sack.',
+      it: 'Il maestro che gli ha detto di arrendersi, e poi di vestire il nero. È stato abbattuto nel saccheggio.',
+    },
+  },
+  thRodrik272: {
+    character: 'rodrik-cassel',
+    type: { en: 'Late castellan', it: 'Defunto castellano' },
+    summary: {
+      en: 'The northern knight he met at the parley, whose terms Theon answered by threatening to hang his daughter. The Dreadfort men brought Theon his corpse.',
+      it: 'Il cavaliere del Nord che Theon ha incontrato al parlamento, alle cui condizioni Theon ha risposto minacciando di impiccare sua figlia. Gli uomini di Forte Terrore hanno portato a Theon il cadavere di Rodrik.',
+    },
+  },
+  thRamsay272: {
+    character: 'ramsay-snow',
+    type: { en: 'Man he trusted', it: 'Uomo di cui si fidava' },
+    summary: {
+      en: 'The Dreadfort leader who lifted his helm: the man Theon knew as Reek, who said Reek was dead and that he was Ramsay Snow.',
+      it: 'Il capo degli uomini di Forte Terrore che si è tolto l’elmo: l’uomo che Theon conosceva come Reek, che ha detto che Reek era morto e che lui era Ramsay Snow.',
+    },
+  },
+  thLorren272: {
+    character: 'black-lorren',
+    type: { en: 'Loyal raider', it: 'Predone fedele' },
+    summary: {
+      en: 'The ironman who stayed and told him to put the castle folk to the sword, then brought Rodrik’s daughter to the wall.',
+      it: 'L’uomo di ferro che è rimasto e gli ha detto di passare a fil di spada la gente del castello, poi ha portato la figlia di Rodrik sulle mura.',
+    },
+  },
+  thWex272: {
+    character: 'wex-pyke',
+    type: { en: 'Former squire', it: 'Ex scudiero' },
+    summary: {
+      en: 'His squire then, the first to step over to his side when he offered the men a choice.',
+      it: 'Allora scudiero di Theon, il primo a schierarsi dalla sua parte quando Theon ha offerto agli uomini una scelta.',
+    },
+  },
+  thRamsay284: {
+    character: 'ramsay-snow',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'Lord Ramsay, whose Bastard’s Boys have flayed away several of Reek’s fingers and toes. Ramsay promises him a bath: Ramsay rides to war and needs Reek to bring home his bride.',
+      it: 'Lord Ramsay, i cui ragazzi del Bastardo hanno scuoiato via diverse dita delle mani e dei piedi di Reek. Ramsay gli promette un bagno: parte per la guerra e ha bisogno di Reek per portare a casa la sua sposa.',
+    },
+  },
+  thBigWalder284: {
+    character: 'big-walder-frey',
+    type: { en: 'Ramsay’s squire', it: 'Scudiero di Ramsay' },
+    summary: {
+      en: 'One of the two Frey boys who come to his cell. Reek cowers before them.',
+      it: 'Uno dei due ragazzi Frey che vengono nella cella di Theon. Reek si fa piccolo davanti a loro.',
+    },
+  },
+  thLittleWalder284: {
+    character: 'little-walder-frey',
+    type: { en: 'Ramsay’s squire', it: 'Scudiero di Ramsay' },
+    summary: {
+      en: 'The other Frey boy, who helps bring him up from the dungeons before Ramsay.',
+      it: 'L’altro ragazzo Frey, che aiuta a portarlo dalle segrete davanti a Ramsay.',
+    },
+  },
+  thArnolf284: {
+    character: 'arnolf-karstark',
+    type: { en: 'Ramsay’s guest', it: 'Ospite di Ramsay' },
+    summary: {
+      en: 'A guest at Ramsay’s table, who knows the broken man for Stark’s former ward.',
+      it: 'Un ospite alla tavola di Ramsay, che riconosce in quell’uomo distrutto l’ex pupillo di Stark.',
+    },
+  },
+  thRamsay292: {
+    character: 'ramsay-snow',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'Lord Ramsay, who sends him to Moat Cailin under a peace banner to talk the ironborn into yielding. They yield and are put to death; Ramsay rewards Reek with a place among his dogs.',
+      it: 'Lord Ramsay, che lo manda a Moat Cailin sotto un vessillo di pace a convincere gli uomini di ferro alla resa. Si arrendono e vengono messi a morte; Ramsay ricompensa Reek con un posto tra i suoi cani.',
+    },
+  },
+  thRoose292: {
+    character: 'roose-bolton',
+    type: { en: 'Ramsay’s father', it: 'Padre di Ramsay' },
+    summary: {
+      en: 'Lord of the Dreadfort and Warden of the North, who comes to Moat Cailin with Ramsay’s bride.',
+      it: 'Lord di Forte Terrore e Protettore del Nord, che arriva a Moat Cailin con la sposa di Ramsay.',
+    },
+  },
+  thJeyne292: {
+    character: 'jeyne-poole',
+    type: { en: 'False Arya', it: 'Falsa Arya' },
+    summary: {
+      en: 'Ramsay’s bride, brought north as Arya Stark. Theon knows her: she is Sansa’s friend Jeyne Poole.',
+      it: 'La sposa di Ramsay, portata al nord come Arya Stark. Theon la riconosce: è l’amica di Sansa, Jeyne Poole.',
+    },
+  },
+  thRoose304: {
+    character: 'roose-bolton',
+    type: { en: 'Ramsay’s father', it: 'Padre di Ramsay' },
+    summary: {
+      en: 'Lord Bolton, who takes him from Ramsay to Barrowton’s hall. On the way Roose tells him that Ramsay was born of a rape, and that the first Reek was a servant Roose gave the boy.',
+      it: 'Lord Bolton, che lo porta via da Ramsay fino alla sala di Città delle Tombe. Lungo la strada Roose gli racconta che Ramsay è nato da uno stupro, e che il primo Reek era un servo che Roose aveva dato al ragazzo.',
+    },
+  },
+  thRamsay304: {
+    character: 'ramsay-snow',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'Lord Ramsay, who throws him a severed head to catch. Before Roose takes him away, Ramsay tells him to watch everything and say nothing of how he is treated.',
+      it: 'Lord Ramsay, che gli lancia una testa mozzata da prendere al volo. Prima che Roose lo porti via, Ramsay gli dice di osservare tutto e di non dire nulla su come viene trattato.',
+    },
+  },
+  thBarbrey304: {
+    character: 'barbrey-dustin',
+    type: { en: 'Lady of Barrowton', it: 'Lady di Città delle Tombe' },
+    summary: {
+      en: 'The lady of Barrowton, to whom Roose presents him as Theon Greyjoy. He insists he is not the turncloak: Theon died at Winterfell.',
+      it: 'La lady di Città delle Tombe, a cui Roose lo presenta come Theon Greyjoy. Lui insiste di non essere il voltagabbana: Theon è morto a Grande Inverno.',
+    },
+  },
+  thBigWalder304: {
+    character: 'big-walder-frey',
+    type: { en: 'Ramsay’s squire', it: 'Scudiero di Ramsay' },
+    summary: {
+      en: 'The Frey boy who follows him to the stables. Big Walder tells him the head was an old man’s, one who called Ramsay Lord Snow.',
+      it: 'Il ragazzo Frey che lo segue alle stalle. Grande Walder gli dice che la testa era di un vecchio, uno che chiamava Ramsay lord Snow.',
+    },
+  },
+  thJeyne309: {
+    character: 'jeyne-poole',
+    type: { en: 'Ramsay’s bride', it: 'Sposa di Ramsay' },
+    summary: {
+      en: 'The girl passed off as Arya, whom he gives away to Ramsay in the godswood. That night Ramsay makes him cut her clothes off with a knife.',
+      it: 'La ragazza fatta passare per Arya, che Theon consegna a Ramsay nel parco degli dei. Quella notte Ramsay gli fa tagliare con un coltello i vestiti di lei.',
+    },
+  },
+  thRamsay309: {
+    character: 'ramsay-snow',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'Lord Ramsay, who weds the girl in Winterfell’s godswood, then humiliates both of them in his chambers.',
+      it: 'Lord Ramsay, che sposa la ragazza nel parco degli dei di Grande Inverno, poi umilia entrambi nelle sue stanze.',
+    },
+  },
+  thBarbrey309: {
+    character: 'barbrey-dustin',
+    type: { en: 'Lady of Barrowton', it: 'Lady di Città delle Tombe' },
+    summary: {
+      en: 'Lady Dustin, who speaks frankly to him at the wedding feast of her distrust of Lord Manderly, the Boltons and the maesters.',
+      it: 'Lady Dustin, che al banchetto di nozze gli parla apertamente della propria diffidenza verso lord Manderly, i Bolton e i maestri.',
+    },
+  },
+  thWyman309: {
+    character: 'wyman-manderly',
+    type: { en: 'Wedding guest', it: 'Ospite alle nozze' },
+    summary: {
+      en: 'Lord Manderly, at the wedding feast, much pleased with the food.',
+      it: 'Lord Manderly, al banchetto di nozze, molto soddisfatto del cibo.',
+    },
+  },
+  thBarbrey313: {
+    character: 'barbrey-dustin',
+    type: { en: 'Lady of Barrowton', it: 'Lady di Città delle Tombe' },
+    summary: {
+      en: 'Lady Dustin, whom he shows into the crypts. She tells him that Brandon Stark loved her though he was betrothed to Catelyn Tully, and that she means to feed Eddard Stark’s bones to her dogs.',
+      it: 'Lady Dustin, che lui accompagna nelle cripte. Lei gli racconta che Brandon Stark la amava pur essendo promesso a Catelyn Tully, e che intende dare le ossa di Eddard Stark ai suoi cani.',
+    },
+  },
+  thJeyne313: {
+    character: 'jeyne-poole',
+    type: { en: 'Ramsay’s wife', it: 'Moglie di Ramsay' },
+    summary: {
+      en: 'Ramsay’s wife, kept in her room. Set to tend her, Theon tells her to do as Ramsay says; she calls him Theon, and he tells her his name is Reek.',
+      it: 'La moglie di Ramsay, chiusa nella sua stanza. Incaricato di assisterla, Theon le dice di fare ciò che Ramsay vuole; lei lo chiama Theon, e lui le dice che si chiama Reek.',
+    },
+  },
+  thRoose313: {
+    character: 'roose-bolton',
+    type: { en: 'Lord Bolton', it: 'Lord Bolton' },
+    summary: {
+      en: 'Lord Bolton, snowed in at Winterfell, who says the old gods of the north do not favour Stannis.',
+      it: 'Lord Bolton, bloccato dalla neve a Grande Inverno, che dice che gli antichi dei del Nord non sono dalla parte di Stannis.',
+    },
+  },
+  thRoose318: {
+    character: 'roose-bolton',
+    type: { en: 'Lord Bolton', it: 'Lord Bolton' },
+    summary: {
+      en: 'Lord Bolton, who has him brought in: he has been seen where the dead men were found. Lady Dustin and Lord Ryswell say he is too broken to be the killer.',
+      it: 'Lord Bolton, che fa portare Theon al proprio cospetto: Theon è stato visto dove sono stati trovati i morti. Lady Dustin e lord Ryswell dicono che Theon è troppo distrutto per essere l’assassino.',
+    },
+  },
+  thBarbrey318: {
+    character: 'barbrey-dustin',
+    type: { en: 'Lady of Barrowton', it: 'Lady di Città delle Tombe' },
+    summary: {
+      en: 'Lady Dustin, who helps calm the Freys and the Manderly men before they come to blows, and speaks for him before Roose.',
+      it: 'Lady Dustin, che aiuta a calmare i Frey e gli uomini dei Manderly prima che vengano alle mani, e parla in difesa di Theon davanti a Roose.',
+    },
+  },
+  thWyman318: {
+    character: 'wyman-manderly',
+    type: { en: 'Northern lord', it: 'Lord del Nord' },
+    summary: {
+      en: 'Lord Manderly, whom the Freys blame for the loss of three of their kin.',
+      it: 'Lord Manderly, che i Frey accusano della scomparsa di tre loro parenti.',
+    },
+  },
+  thJeyne323: {
+    character: 'jeyne-poole',
+    type: { en: 'Ramsay’s wife', it: 'Moglie di Ramsay' },
+    summary: {
+      en: 'The girl passed off as Arya. With Abel’s washerwomen he gets her out of her room in a spearwife’s clothes; when they are found on the walls, he takes hold of her and jumps.',
+      it: 'La ragazza fatta passare per Arya. Con le lavandaie di Abel Theon la fa uscire dalla stanza con gli abiti di una di loro; quando li scoprono sulle mura, la afferra e salta.',
+    },
+  },
+  thWyman323: {
+    character: 'wyman-manderly',
+    type: { en: 'Northern lord', it: 'Lord del Nord' },
+    summary: {
+      en: 'Lord Manderly, cut under his chins by Hosteen Frey after Little Walder is found dead.',
+      it: 'Lord Manderly, ferito sotto il mento da Hosteen Frey dopo che Piccolo Walder è stato trovato morto.',
+    },
+  },
+  thLittleWalder323: {
+    character: 'little-walder-frey',
+    type: { en: 'Ramsay’s dead squire', it: 'Scudiero morto di Ramsay' },
+    summary: {
+      en: 'Ramsay’s squire, found dead in the snow. Abel’s women say it was none of their doing.',
+      it: 'Lo scudiero di Ramsay, trovato morto nella neve. Le donne di Abel dicono di non averci avuto parte.',
+    },
+  },
+  thRamsay323: {
+    character: 'ramsay-snow',
+    type: { en: 'Former master', it: 'Ex padrone' },
+    summary: {
+      en: 'Lord Ramsay, who with Roose ends the fight in the hall: if the men want blood, let them turn on Stannis.',
+      it: 'Lord Ramsay, che con Roose mette fine alla rissa nella sala: se gli uomini vogliono sangue, si rivolgano contro Stannis.',
+    },
+  },
+  thAsha334: {
+    character: 'asha-greyjoy',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, Stannis’s captive, who does not know him until he tells her who he is.',
+      it: 'Sua sorella, prigioniera di Stannis, che non lo riconosce finché lui non le dice chi è.',
+    },
+  },
+  thJeyne334: {
+    character: 'jeyne-poole',
+    type: { en: 'Fellow fugitive', it: 'Compagna di fuga' },
+    summary: {
+      en: 'The girl he jumped with, brought with him to Stannis’s camp, her nose black with frostbite.',
+      it: 'La ragazza con cui Theon è saltato, portata con lui al campo di Stannis, il naso nero per il congelamento.',
+    },
+  },
+  thStannis334: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king snowbound with his host in a crofters’ village, to which Theon is brought.',
+      it: 'Il re bloccato dalla neve con il suo esercito in un villaggio di contadini, dove Theon viene portato.',
+    },
+  },
+  thRamsay334: {
+    character: 'ramsay-snow',
+    type: { en: 'Former master', it: 'Ex padrone' },
+    summary: {
+      en: 'Lord Ramsay, from whom he has fled with Ramsay’s bride.',
+      it: 'Lord Ramsay, da cui Theon è fuggito con la sposa di Ramsay.',
+    },
+  },
+  // Roose, the books.
+  roRamsay292: {
+    character: 'ramsay-snow',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son, who has taken Moat Cailin from the ironborn. Roose joins him there.',
+      it: 'Suo figlio, che ha preso Moat Cailin agli uomini di ferro. Roose lo raggiunge lì.',
+    },
+  },
+  roJeyne292: {
+    character: 'jeyne-poole',
+    type: { en: 'Ramsay’s bride', it: 'Sposa di Ramsay' },
+    summary: {
+      en: 'The girl he brings north as Arya Stark, to wed Ramsay.',
+      it: 'La ragazza che Roose porta al nord come Arya Stark, perché sposi Ramsay.',
+    },
+  },
+  roTheon292: {
+    character: 'theon-greyjoy',
+    type: { en: 'Ramsay’s servant', it: 'Servo di Ramsay' },
+    summary: {
+      en: 'Theon Greyjoy, now Ramsay’s servant Reek.',
+      it: 'Theon Greyjoy, ora Reek, il servo di Ramsay.',
+    },
+  },
+  roRamsay304: {
+    character: 'ramsay-snow',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son, whom he rebukes for reckless cruelty. Roose moves the wedding to Winterfell to lure Stannis there, where Arnolf Karstark means to betray him.',
+      it: 'Suo figlio, che Roose rimprovera per la crudeltà sconsiderata. Roose sposta le nozze a Grande Inverno per attirarvi Stannis, che Arnolf Karstark intende tradire lì.',
+    },
+  },
+  roTheon304: {
+    character: 'theon-greyjoy',
+    type: { en: 'Ramsay’s servant', it: 'Servo di Ramsay' },
+    summary: {
+      en: 'Theon, whom he takes to Barrowton’s hall, telling him on the way how Ramsay was sired on a miller’s wife.',
+      it: 'Theon, che Roose porta alla sala di Città delle Tombe, raccontandogli lungo la strada come Ramsay sia stato generato con la moglie di un mugnaio.',
+    },
+  },
+  roBarbrey304: {
+    character: 'barbrey-dustin',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'The lady of Barrowton, who hates Ramsay. She was fond of Roose’s trueborn son Domeric.',
+      it: 'La lady di Città delle Tombe, che odia Ramsay. Era affezionata a Domeric, il figlio legittimo di Roose.',
+    },
+  },
+  roWalda304: {
+    character: 'walda-frey',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His new wife, of whom he has grown fond. He expects Ramsay to kill any sons she gives him.',
+      it: 'La sua nuova moglie, a cui Roose si è affezionato. Roose si aspetta che Ramsay uccida qualunque figlio di Roose lei metta al mondo.',
+    },
+  },
+  roArnolf304: {
+    character: 'arnolf-karstark',
+    type: { en: 'Secret ally', it: 'Alleato segreto' },
+    summary: {
+      en: 'The castellan of Karhold, who has baited Stannis toward the Dreadfort and will turn on him.',
+      it: 'Il castellano di Karhold, che ha attirato Stannis verso Forte Terrore e lo tradirà.',
+    },
+  },
+  roStannis313: {
+    character: 'stannis-baratheon',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The claimant marching on Winterfell through the snow. Roose says the old gods do not favour him.',
+      it: 'Il pretendente al trono che marcia su Grande Inverno nella neve. Roose dice che gli antichi dei non sono dalla parte di Stannis.',
+    },
+  },
+  roWyman318: {
+    character: 'wyman-manderly',
+    type: { en: 'Bannerman', it: 'Alfiere' },
+    summary: {
+      en: 'Lord Manderly, whom the Freys accuse over their missing kin. Roose does nothing as a duel draws near.',
+      it: 'Lord Manderly, che i Frey accusano per i loro parenti scomparsi. Roose non fa nulla mentre si arriva quasi a un duello.',
+    },
+  },
+  roTheon318: {
+    character: 'theon-greyjoy',
+    type: { en: 'Ramsay’s servant', it: 'Servo di Ramsay' },
+    summary: {
+      en: 'Theon, whom he questions: Theon has been seen where the dead men were found.',
+      it: 'Theon, che Roose interroga: Theon è stato visto dove sono stati trovati i morti.',
+    },
+  },
+  roStannis318: {
+    character: 'stannis-baratheon',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The claimant the castle believes has come when war horns sound outside the walls.',
+      it: 'Il pretendente al trono che il castello crede arrivato quando fuori dalle mura suonano i corni di guerra.',
+    },
+  },
+  roRamsay323: {
+    character: 'ramsay-snow',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son, beside whom he ends the fight in the hall over Little Walder’s death: if the men want blood, let them turn it on Stannis.',
+      it: 'Suo figlio, insieme al quale Roose mette fine alla rissa nella sala per la morte di Piccolo Walder: se gli uomini vogliono sangue, lo rivolgano contro Stannis.',
+    },
+  },
+  roWyman323: {
+    character: 'wyman-manderly',
+    type: { en: 'Bannerman', it: 'Alfiere' },
+    summary: {
+      en: 'Lord Manderly, wounded by Hosteen Frey in the hall.',
+      it: 'Lord Manderly, colpito da Hosteen Frey nella sala.',
+    },
+  },
+  roLittleWalder323: {
+    character: 'little-walder-frey',
+    type: { en: 'Wife’s brother', it: 'Fratello della moglie' },
+    summary: {
+      en: 'His wife’s younger brother, Ramsay’s squire, found dead in the snow.',
+      it: 'Il fratello minore di sua moglie, scudiero di Ramsay, trovato morto nella neve.',
+    },
+  },
+  roWalda323: {
+    character: 'walda-frey',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, who grieves for her younger brother Little Walder.',
+      it: 'Sua moglie, che piange il fratello minore Piccolo Walder.',
+    },
+  },
+  // Jeyne, the books.
+  jpArya272: {
+    character: 'arya-stark',
+    type: { en: 'Friend’s sister', it: 'Sorella dell’amica' },
+    summary: {
+      en: 'Sansa’s younger sister, with whom Jeyne and Sansa once shared needlework lessons at Winterfell.',
+      it: 'La sorella minore di Sansa, con cui Jeyne e Sansa un tempo condividevano le lezioni di ricamo a Grande Inverno.',
+    },
+  },
+  jpSansa272: {
+    character: 'sansa-stark',
+    type: { en: 'Best friend', it: 'Migliore amica' },
+    summary: {
+      en: 'Lord Eddard’s elder daughter. After the attack on the household they were locked in a room together, until Jeyne was taken away.',
+      it: 'La figlia maggiore di lord Eddard. Dopo l’attacco alla casa sono state rinchiuse insieme in una stanza, finché Jeyne non è stata portata via.',
+    },
+  },
+  jpVayon272: {
+    character: 'vayon-poole',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Her father, Lord Eddard’s steward. He was killed when the Lannisters fell on the household.',
+      it: 'Suo padre, intendente di lord Eddard. È stato ucciso quando i Lannister si sono scagliati contro la casa.',
+    },
+  },
+  jpRamsay292: {
+    character: 'ramsay-snow',
+    type: { en: 'Betrothed', it: 'Promesso sposo' },
+    summary: {
+      en: 'Roose Bolton’s son, whom she has been brought north to marry as Arya Stark.',
+      it: 'Il figlio di Roose Bolton, che Jeyne è stata portata al nord a sposare come Arya Stark.',
+    },
+  },
+  jpRoose292: {
+    character: 'roose-bolton',
+    type: { en: 'Ramsay’s father', it: 'Padre di Ramsay' },
+    summary: {
+      en: 'Lord Bolton, Ramsay’s father, who brings her north to Moat Cailin.',
+      it: 'Lord Bolton, padre di Ramsay, che la porta al nord fino a Moat Cailin.',
+    },
+  },
+  jpTheon292: {
+    character: 'theon-greyjoy',
+    type: { en: 'Ramsay’s servant', it: 'Servo di Ramsay' },
+    summary: {
+      en: 'Theon, Ramsay’s broken servant, who knows her for who she is.',
+      it: 'Theon, il servo distrutto di Ramsay, che sa chi è davvero Jeyne.',
+    },
+  },
+  jpRamsay309: {
+    character: 'ramsay-snow',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, wed in Winterfell’s godswood. In his chambers he has Reek cut her clothes off with a knife.',
+      it: 'Suo marito, sposato nel parco degli dei di Grande Inverno. Nelle sue stanze fa tagliare a Reek i vestiti di lei con un coltello.',
+    },
+  },
+  jpTheon309: {
+    character: 'theon-greyjoy',
+    type: { en: 'Ramsay’s servant', it: 'Servo di Ramsay' },
+    summary: {
+      en: 'Theon, who gives her away and tells her to think of herself as Arya at all times.',
+      it: 'Theon, che la consegna allo sposo e le dice di pensare a sé stessa sempre come Arya.',
+    },
+  },
+  jpTheon323: {
+    character: 'theon-greyjoy',
+    type: { en: 'Rescuer', it: 'Salvatore' },
+    summary: {
+      en: 'Theon, who comes for her with Abel’s washerwomen, puts her in one of their dresses and jumps with her from the walls.',
+      it: 'Theon, che viene a prenderla con le lavandaie di Abel, le fa indossare l’abito di una di loro e salta con lei dalle mura.',
+    },
+  },
+  jpRamsay323: {
+    character: 'ramsay-snow',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband. She takes the escape for a trap of his and tells the women she has been trained and will not run.',
+      it: 'Suo marito. Lei crede che la fuga sia una trappola di Ramsay e dice alle donne che è stata addestrata e non scapperà.',
+    },
+  },
+  jpTheon334: {
+    character: 'theon-greyjoy',
+    type: { en: 'Rescuer', it: 'Salvatore' },
+    summary: {
+      en: 'Theon, with whom she is brought to Stannis’s camp at the crofters’ village.',
+      it: 'Theon, con cui Jeyne viene portata al campo di Stannis nel villaggio di contadini.',
+    },
+  },
+  jpStannis334: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king whose snowbound camp she reaches, her nose black from the cold.',
+      it: 'Il re di cui Jeyne raggiunge il campo bloccato dalla neve, il naso nero per il freddo.',
+    },
+  },
+  jpAsha334: {
+    character: 'asha-greyjoy',
+    type: { en: 'Theon’s sister', it: 'Sorella di Theon' },
+    summary: {
+      en: 'Theon’s sister, Stannis’s captive.',
+      it: 'La sorella di Theon, prigioniera di Stannis.',
+    },
+  },
+  jpRamsay334: {
+    character: 'ramsay-snow',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, from whom she has fled with Theon.',
+      it: 'Suo marito, da cui Jeyne è fuggita con Theon.',
+    },
+  },
+  // Robett, the books.
+  rgRobb272: {
+    character: 'robb-stark',
+    type: { en: 'Late king', it: 'Defunto re' },
+    summary: {
+      en: 'Lord Eddard’s heir and the late king, for whom Robett came to Winterfell. Robb was killed at the Twins.',
+      it: 'L’erede di lord Eddard e defunto re, per cui Robett era venuto a Grande Inverno. Robb è stato ucciso alle Torri Gemelle.',
+    },
+  },
+  rgDavos301: {
+    character: 'davos-seaworth',
+    type: { en: 'Envoy', it: 'Inviato' },
+    summary: {
+      en: 'Stannis’s Hand, whom he leads from his cell to Lord Wyman by secret ways.',
+      it: 'Il Primo Cavaliere di Stannis, che Robett conduce dalla cella da lord Wyman per passaggi segreti.',
+    },
+  },
+  rgWyman301: {
+    character: 'wyman-manderly',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Lord Manderly, his secret ally, who faked Davos’s death to win the release of his son Wylis.',
+      it: 'Lord Manderly, alleato segreto di Robett, che ha finto la morte di Davos per ottenere la liberazione del figlio Wylis.',
+    },
+  },
+  rgRamsay301: {
+    character: 'ramsay-snow',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Roose Bolton’s bastard, sired by rape. The evil is in Ramsay’s blood, Robett tells Davos.',
+      it: 'Il bastardo di Roose Bolton, nato da uno stupro. Il male è nel sangue di Ramsay, dice Robett a Davos.',
+    },
+  },
+  rgTheon301: {
+    character: 'theon-greyjoy',
+    type: { en: 'Turncloak', it: 'Voltagabbana' },
+    summary: {
+      en: 'The turncloak, whom the Boltons took at Winterfell and are flaying, as Robett tells Davos.',
+      it: 'Il voltagabbana, che i Bolton hanno catturato a Grande Inverno e stanno scuoiando, come Robett racconta a Davos.',
+    },
+  },
+  // The Smalljon, the books.
+  sjRobb272: {
+    character: 'robb-stark',
+    type: { en: 'Late king', it: 'Defunto re' },
+    summary: {
+      en: 'The late young king he guarded. When the crossbows loosed, he threw a table over Robb to shield him, and Robb was killed all the same.',
+      it: 'Il defunto giovane re che Smalljon proteggeva. Quando le balestre hanno tirato, Smalljon ha rovesciato un tavolo su Robb per fargli scudo, e Robb è stato ucciso lo stesso.',
+    },
+  },
+  sjGreatjon272: {
+    character: 'greatjon-umber',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, who drank with the Freys at the wedding feast and carried the bride to bed.',
+      it: 'Suo padre, che al banchetto ha bevuto con i Frey e ha portato la sposa a letto.',
+    },
+  },
+  // Petyr, the books.
+  pbCersei272: {
+    character: 'cersei-lannister',
+    type: { en: 'King’s mother', it: 'Madre del re' },
+    summary: {
+      en: 'The king’s mother, whose downfall he tells Sansa about at the Gates of the Moon.',
+      it: 'La madre del re, della cui caduta Petyr parla a Sansa alle Porte della Luna.',
+    },
+  },
+  pbSansa272: {
+    character: 'sansa-stark',
+    type: { en: 'Stark girl', it: 'Ragazza Stark' },
+    summary: {
+      en: 'The girl he calls his daughter Alayne. At the Gates of the Moon he gives her a marriage contract with Harrold Hardyng, young Lord Robin’s heir, and tells her that when Robin dies the knights of the Vale will win back Winterfell for her.',
+      it: 'La ragazza che Petyr chiama sua figlia Alayne. Alle Porte della Luna le dà un contratto di matrimonio con Harrold Hardyng, erede del giovane lord Robin, e le dice che quando Robin morirà i cavalieri della Valle riconquisteranno Grande Inverno per lei.',
+    },
+  },
+  pbRobin272: {
+    character: 'robin-arryn',
+    type: { en: 'Stepson', it: 'Figliastro' },
+    summary: {
+      en: 'Lysa’s young son, the lord of the Eyrie. The boy’s heir, Petyr tells Sansa, is Harrold Hardyng.',
+      it: 'Il figlio piccolo di Lysa, lord del Nido dell’Aquila. L’erede del ragazzo, dice Petyr a Sansa, è Harrold Hardyng.',
+    },
+  },
+  pbAnya272: {
+    character: 'anya-waynwood',
+    type: { en: 'Lady of the Vale', it: 'Signora della Valle' },
+    summary: {
+      en: 'The lady of Ironoaks, who agrees to a marriage contract between Harrold Hardyng and Petyr’s daughter Alayne. House Waynwood is deep in debt, much of it now owed to Petyr.',
+      it: 'La lady di Ironoaks, che accetta un contratto di matrimonio tra Harrold Hardyng e Alayne, la figlia di Petyr. La casata Waynwood è piena di debiti, molti dei quali ora con Petyr.',
+    },
+  },
+  pbYohn272: {
+    character: 'yohn-royce',
+    type: { en: 'Lord Declarant', it: 'Lord dichiarante' },
+    summary: {
+      en: 'The lord of Runestone, who leads the Lords Declarant up to the Eyrie to remove Petyr and foster young Lord Robin at Runestone. Every lord but Yohn gives Petyr a year.',
+      it: 'Il lord di Runestone, che guida i lord dichiaranti al Nido dell’Aquila per deporre Petyr e crescere il giovane lord Robin a Runestone. Tutti i lord tranne Yohn concedono un anno a Petyr.',
+    },
+  },
+  // Rickon, the books.
+  riOsha272: {
+    character: 'osha',
+    type: { en: 'Guardian', it: 'Custode' },
+    summary: {
+      en: 'The wildling servant who took him and Shaggydog away from Winterfell, apart from Bran.',
+      it: 'La serva dei bruti che ha portato via lui e Cagnaccio da Grande Inverno, separati da Bran.',
+    },
+  },
+  riShaggydog272: {
+    character: 'shaggydog',
+    type: { en: 'Direwolf', it: 'Metalupo' },
+    summary: {
+      en: 'His direwolf, who went with him and Osha.',
+      it: 'Il suo metalupo, che è andato con lui e con Osha.',
+    },
+  },
+  riBran272: {
+    character: 'bran-stark',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother, who went north without him: Luwin had said the two must be kept apart.',
+      it: 'Suo fratello, che è andato a nord senza di lui: Luwin aveva detto che i due dovevano essere separati.',
+    },
+  },
+  // Osha, the books.
+  osRickon272: {
+    character: 'rickon-stark',
+    type: { en: 'Boy she guards', it: 'Ragazzo che custodisce' },
+    summary: {
+      en: 'The youngest Stark, whom she took away from Winterfell with Shaggydog.',
+      it: 'Il più giovane degli Stark, che Osha ha portato via da Grande Inverno con Cagnaccio.',
+    },
+  },
+  osBran272: {
+    character: 'bran-stark',
+    type: { en: 'Boy she guarded', it: 'Ragazzo che custodiva' },
+    summary: {
+      en: 'The boy lord she brought out of the crypts. He went north without her.',
+      it: 'Il giovane signore che Osha ha portato fuori dalle cripte. Lui è andato a nord senza di lei.',
+    },
+  },
+  osLuwin272: {
+    character: 'luwin',
+    type: { en: 'Late maester', it: 'Defunto maestro' },
+    summary: {
+      en: 'The dying maester, who asked her not to send the boys off together, and then asked her for a boon.',
+      it: 'Il maestro morente, che le ha chiesto di non mandare via i ragazzi insieme, e poi di fargli un favore.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -37477,6 +39004,58 @@ export const season1Relationships = {
       source: 'episode',
       value: [bran3.rkBran29, bran3.rkOsha29, bran3.rkShaggydog29],
     },
+    // Stage 6 (#1965), the show: "The Red Woman" (51), ordered at 344, then
+    // "Oathbreaker" (53), ordered by Reek I (284), which the episode lists,
+    // and "Battle of the Bastards" (59), ordered at 344. See the `north6`
+    // block.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [north6.riOsha51, north6.riBran51, north6.riShaggydog51],
+    },
+    {
+      episode: 53,
+      chapter: 284,
+      source: 'episode',
+      value: [
+        north6.riRamsay53,
+        north6.riSmalljon53,
+        north6.riOsha53,
+        north6.riShaggydog53,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north6.riOsha59,
+        north6.riRamsay53,
+        north6.riSmalljon53,
+        north6.riShaggydog53,
+      ],
+    },
+    {
+      episode: 59,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north6.riRamsay59,
+        north6.riJon59,
+        north6.riOsha59,
+        north6.riShaggydog53,
+        north6.riSmalljon53,
+      ],
+    },
+    // The books: the stage's opening (272), where Osha's journey with him is
+    // told in the past. See the `north6` block.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [north6.riOsha272, north6.riShaggydog272, north6.riBran272],
+    },
   ],
   'jory-cassel': [
     { episode: 1, chapter: 2, value: [north.joryEddard] },
@@ -38042,6 +39621,92 @@ export const season1Relationships = {
         winterfell5.sanMya267,
         winterfell5.sanLothor267,
         winterfell5.sanJon267,
+      ],
+    },
+    // Stage 6 (#1965), the show: "The Red Woman" (51) to "The Winds of Winter"
+    // (60), each entry ordered by the Dance chapter its episode adapts, or
+    // 344. The books leave Sansa in the Vale through the end of Dance. See the
+    // `north6` block.
+    {
+      episode: 51,
+      chapter: 323,
+      source: 'episode',
+      value: [
+        north6.saTheon51,
+        north6.saBrienne51,
+        north6.saPodrick51,
+        north6.saRamsay51,
+        north6.saJon51,
+      ],
+    },
+    {
+      episode: 52,
+      chapter: 318,
+      source: 'episode',
+      value: [
+        north6.saTheon52,
+        north6.saBrienne52,
+        north6.saPodrick51,
+        north6.saRamsay51,
+        north6.saJon51,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        north6.saJon54,
+        north6.saRamsay54,
+        north6.saRickon54,
+        north6.saBrienne52,
+        north6.saTheon52,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 307,
+      source: 'episode',
+      value: [
+        north6.saPetyr55,
+        north6.saBrynden55,
+        north6.saJon55,
+        north6.saBrienne55,
+        north6.saRamsay54,
+      ],
+    },
+    {
+      episode: 57,
+      chapter: 307,
+      source: 'episode',
+      value: [
+        north6.saLyanna57,
+        north6.saRobett57,
+        north6.saPetyr57,
+        north6.saJon57,
+        north6.saRamsay54,
+      ],
+    },
+    {
+      episode: 59,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north6.saRamsay59,
+        north6.saRickon59,
+        north6.saJon59,
+        north6.saPetyr59,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north6.saJon60,
+        north6.saPetyr60,
+        north6.saRamsay59,
+        north6.saRickon59,
       ],
     },
   ],
@@ -39705,6 +41370,142 @@ export const season1Relationships = {
         dreadfort4.thBran32,
       ],
     },
+    // Stage 6 (#1965), the show: "The Red Woman" (51) and "Home" (52), ordered
+    // by Theon I (323) and A Ghost in Winterfell (318), which those episodes
+    // list. His show side from "Book of the Stranger" (54) is the Meereen and
+    // Iron Islands groups' (#1968, #1970). See the `north6` block.
+    {
+      episode: 51,
+      chapter: 323,
+      source: 'episode',
+      value: [
+        north6.thSansa51,
+        north6.thRamsay51,
+        north6.thBrienne51,
+        north6.thPodrick51,
+      ],
+    },
+    {
+      episode: 52,
+      chapter: 318,
+      source: 'episode',
+      value: [
+        north6.thSansa52,
+        north6.thBrienne52,
+        north6.thRamsay52,
+        north6.thPodrick51,
+      ],
+    },
+    // Stage 6 (#1965), the books: the stage's opening (272), then Reek I (284)
+    // to Theon I (323), and The Sacrifice (334), each ordered by the season-6
+    // episode that lists its chapter, or by the stage's pace
+    // (`season-6.relationships.ts`).
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        north6.thLuwin272,
+        north6.thRodrik272,
+        north6.thRamsay272,
+        north6.thLorren272,
+        north6.thWex272,
+      ],
+    },
+    {
+      episode: 53,
+      chapter: 284,
+      source: 'chapter',
+      value: [
+        north6.thRamsay284,
+        north6.thBigWalder284,
+        north6.thLittleWalder284,
+        north6.thArnolf284,
+      ],
+    },
+    {
+      episode: 53,
+      chapter: 292,
+      source: 'chapter',
+      value: [
+        north6.thRamsay292,
+        north6.thRoose292,
+        north6.thJeyne292,
+        north6.thBigWalder284,
+        north6.thLittleWalder284,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 304,
+      source: 'chapter',
+      value: [
+        north6.thRoose304,
+        north6.thRamsay304,
+        north6.thBarbrey304,
+        north6.thBigWalder304,
+        north6.thJeyne292,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 309,
+      source: 'chapter',
+      value: [
+        north6.thJeyne309,
+        north6.thRamsay309,
+        north6.thBarbrey309,
+        north6.thWyman309,
+        north6.thRoose304,
+      ],
+    },
+    {
+      episode: 56,
+      chapter: 313,
+      source: 'chapter',
+      value: [
+        north6.thBarbrey313,
+        north6.thJeyne313,
+        north6.thRoose313,
+        north6.thRamsay309,
+        north6.thWyman309,
+      ],
+    },
+    {
+      episode: 51,
+      chapter: 318,
+      source: 'chapter',
+      value: [
+        north6.thRoose318,
+        north6.thBarbrey318,
+        north6.thWyman318,
+        north6.thJeyne313,
+        north6.thRamsay309,
+      ],
+    },
+    {
+      episode: 51,
+      chapter: 323,
+      source: 'chapter',
+      value: [
+        north6.thJeyne323,
+        north6.thWyman323,
+        north6.thLittleWalder323,
+        north6.thRamsay323,
+        north6.thRoose318,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 334,
+      source: 'chapter',
+      value: [
+        north6.thAsha334,
+        north6.thJeyne334,
+        north6.thStannis334,
+        north6.thRamsay334,
+      ],
+    },
   ],
   'luwin': [
     { episode: 1, chapter: 7, value: [north.luwEddard, north.luwCatelyn] },
@@ -40225,6 +42026,51 @@ export const season1Relationships = {
         bran3.osShaggydog29,
       ],
     },
+    // Stage 6 (#1965), the show: "The Red Woman" (51), ordered at 344, then
+    // "Oathbreaker" (53), ordered by Reek I (284), which the episode lists,
+    // and "Book of the Stranger" (54), ordered at 344. See the `north6` block.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north6.osJojen51,
+        north6.osRickon51,
+        north6.osBran51,
+        north6.osMeera51,
+        north6.osShaggydog51,
+      ],
+    },
+    {
+      episode: 53,
+      chapter: 284,
+      source: 'episode',
+      value: [
+        north6.osRickon53,
+        north6.osSmalljon53,
+        north6.osRamsay53,
+        north6.osShaggydog53,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north6.osRamsay54,
+        north6.osTheon54,
+        north6.osRickon53,
+        north6.osSmalljon53,
+      ],
+    },
+    // The books: the stage's opening (272), where her journey with Rickon is
+    // told in the past. See the `north6` block.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [north6.osRickon272, north6.osBran272, north6.osLuwin272],
+    },
   ],
   // Jeyne Poole is the book's alone. The show sends Mordane to face the
   // soldiers in "The Pointy End"; both media tell her death at 10 / 68.
@@ -40288,6 +42134,44 @@ export const season1Relationships = {
       chapter: 52,
       source: 'chapter',
       value: [north.jeySansaApart, north.jeyVayonDead, north.jeyArya],
+    },
+    // Stage 6 (#1965), the books: the stage's opening (272), Reek II (292),
+    // The Prince of Winterfell (309), Theon I (323) and The Sacrifice (334),
+    // ordered as her role steps are. See the `north6` block.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [north6.jpArya272, north6.jpSansa272, north6.jpVayon272],
+    },
+    {
+      episode: 53,
+      chapter: 292,
+      source: 'chapter',
+      value: [north6.jpRamsay292, north6.jpRoose292, north6.jpTheon292],
+    },
+    {
+      episode: 60,
+      chapter: 309,
+      source: 'chapter',
+      value: [north6.jpRamsay309, north6.jpTheon309, north6.jpRoose292],
+    },
+    {
+      episode: 51,
+      chapter: 323,
+      source: 'chapter',
+      value: [north6.jpTheon323, north6.jpRamsay323, north6.jpRoose292],
+    },
+    {
+      episode: 54,
+      chapter: 334,
+      source: 'chapter',
+      value: [
+        north6.jpTheon334,
+        north6.jpStannis334,
+        north6.jpAsha334,
+        north6.jpRamsay334,
+      ],
     },
   ],
   // Each medium at its own gate: "The Kingsroad" and Bran VI.
@@ -40401,6 +42285,40 @@ export const season1Relationships = {
       chapter: 195,
       source: 'chapter',
       value: [riverlands3.sjRobb195, riverlands3.sjGreatjon195],
+    },
+    // Stage 6 (#1965), the show, where he opens: "Oathbreaker" (53), ordered
+    // by Reek I (284), which the episode lists, and "Battle of the Bastards"
+    // (59), ordered at 344. See the `north6` block.
+    {
+      episode: 53,
+      chapter: 284,
+      source: 'episode',
+      value: [
+        north6.sjRamsay53,
+        north6.sjGreatjon53,
+        north6.sjRickon53,
+        north6.sjOsha53,
+        north6.sjHarald53,
+      ],
+    },
+    {
+      episode: 59,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north6.sjJon59,
+        north6.sjTormund59,
+        north6.sjRamsay59,
+        north6.sjRickon59,
+      ],
+    },
+    // The books: the stage's opening (272), at his episode gate (53), where
+    // Robb is typed as the late king. See the `north6` block.
+    {
+      episode: 53,
+      chapter: 272,
+      source: 'chapter',
+      value: [north6.sjRobb272, north6.sjGreatjon272],
     },
   ],
   'rickard-karstark': [
@@ -40722,6 +42640,90 @@ export const season1Relationships = {
         winterfell5.rooPetyr45,
       ],
     },
+    // Stage 6 (#1965), the show: "The Red Woman" (51) and "Home" (52), ordered
+    // at 344; the books: Reek II (292), Reek III (304), The Turncloak (313), A
+    // Ghost in Winterfell (318) and Theon I (323), each ordered by the
+    // season-6 episode that lists it or by the stage's pace
+    // (`season-6.relationships.ts`). See the `north6` block.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north6.roRamsay51,
+        north6.roSansa51,
+        north6.roWalda51,
+        north6.roStannis51,
+      ],
+    },
+    {
+      episode: 52,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north6.roRamsay52,
+        north6.roWalda52,
+        north6.roWolkan52,
+        north6.roSansa51,
+      ],
+    },
+    // Stage 6 (#1965), the books: Reek II (292), Reek III (304), The Turncloak
+    // (313), A Ghost in Winterfell (318) and Theon I (323). See the `north6`
+    // block.
+    {
+      episode: 53,
+      chapter: 292,
+      source: 'chapter',
+      value: [north6.roRamsay292, north6.roJeyne292, north6.roTheon292],
+    },
+    {
+      episode: 55,
+      chapter: 304,
+      source: 'chapter',
+      value: [
+        north6.roRamsay304,
+        north6.roTheon304,
+        north6.roBarbrey304,
+        north6.roWalda304,
+        north6.roArnolf304,
+      ],
+    },
+    {
+      episode: 56,
+      chapter: 313,
+      source: 'chapter',
+      value: [
+        north6.roStannis313,
+        north6.roRamsay304,
+        north6.roTheon304,
+        north6.roBarbrey304,
+        north6.roWalda304,
+      ],
+    },
+    {
+      episode: 51,
+      chapter: 318,
+      source: 'chapter',
+      value: [
+        north6.roWyman318,
+        north6.roTheon318,
+        north6.roStannis318,
+        north6.roRamsay304,
+        north6.roWalda304,
+      ],
+    },
+    {
+      episode: 51,
+      chapter: 323,
+      source: 'chapter',
+      value: [
+        north6.roRamsay323,
+        north6.roWyman323,
+        north6.roLittleWalder323,
+        north6.roWalda323,
+        north6.roStannis318,
+      ],
+    },
   ],
   // Show: "The Pointy End" gives him the vanguard, and "Fire and Blood" has
   // him among the lords who name Robb king. Books: Catelyn VIII, at the
@@ -40764,6 +42766,35 @@ export const season1Relationships = {
       chapter: 195,
       source: 'chapter',
       value: [riverlands3.roRobb195],
+    },
+    // Stage 6 (#1965), the show, where he opens: "The Broken Man" (57),
+    // ordered by Davos III (291), whose slur on Robb the episode lists, and
+    // "The Winds of Winter" (60), ordered by Davos IV (301); the books: Davos
+    // IV (301), ordered at 60. See the `north6` block.
+    {
+      episode: 57,
+      chapter: 291,
+      source: 'episode',
+      value: [north6.rgJon57, north6.rgSansa57, north6.rgRobb57],
+    },
+    {
+      episode: 60,
+      chapter: 301,
+      source: 'episode',
+      value: [north6.rgJon60, north6.rgLyanna60, north6.rgRobb57],
+    },
+    // The books, from the stage's opening (272), at his episode gate (57).
+    { episode: 57, chapter: 272, source: 'chapter', value: [north6.rgRobb272] },
+    {
+      episode: 60,
+      chapter: 301,
+      source: 'chapter',
+      value: [
+        north6.rgDavos301,
+        north6.rgWyman301,
+        north6.rgRamsay301,
+        north6.rgTheon301,
+      ],
     },
   ],
   // Dacey is the book's alone (Catelyn X). Both media have Maege at the
@@ -46556,6 +48587,14 @@ export const season1Relationships = {
         winterfell5.rbnYohn249,
       ],
     },
+    // Stage 6 (#1965), the show: "Book of the Stranger" (54), ordered at 344.
+    // See the `north6` block.
+    {
+      episode: 54,
+      chapter: 344,
+      source: 'episode',
+      value: [north6.rbPetyr54, north6.rbYohn54, north6.rbSansa54],
+    },
   ],
   // Show: Bronn joins Catelyn's party between "Cripples, Bastards, and
   // Broken Things" and "The Wolf and the Lion"; episode 5 is the first to
@@ -47533,6 +49572,78 @@ export const season1Relationships = {
         winterfell5.petAnya267,
         winterfell5.petCersei267,
         winterfell5.petYohn249,
+      ],
+    },
+    // Stage 6 (#1965), the show: "The Red Woman" (51), "Book of the Stranger"
+    // (54), "The Door" (55), "Battle of the Bastards" (59) and "The Winds of
+    // Winter" (60), ordered at 344. The 54 entry drops his King's Landing
+    // cards, Lancel's among them (#1963). The books leave him in the Vale
+    // through the end of Dance. See the `north6` block.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north6.pbStannis51,
+        north6.pbOlenna51,
+        north6.pbCersei51,
+        north6.pbLancel51,
+        north6.pbSansa51,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 344,
+      source: 'episode',
+      value: [north6.pbRobin54, north6.pbYohn54, north6.pbSansa54],
+    },
+    {
+      episode: 55,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north6.pbSansa55,
+        north6.pbBrienne55,
+        north6.pbBrynden55,
+        north6.pbJon55,
+        north6.pbRobin54,
+      ],
+    },
+    {
+      episode: 59,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north6.pbSansa59,
+        north6.pbJon59,
+        north6.pbRamsay59,
+        north6.pbRobin54,
+        north6.pbYohn54,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north6.pbSansa60,
+        north6.pbJon60,
+        north6.pbYohn60,
+        north6.pbRobin54,
+      ],
+    },
+    // The books: the stage's opening (272), where Cersei is the king's mother,
+    // not the regent. See the `north6` block.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        north6.pbCersei272,
+        north6.pbSansa272,
+        north6.pbRobin272,
+        north6.pbAnya272,
+        north6.pbYohn272,
       ],
     },
   ],
@@ -49939,6 +52050,25 @@ export const season1Relationships = {
         winterfell5.yohSansa249,
       ],
     },
+    // Stage 6 (#1965), the show: "Book of the Stranger" (54) and "The Winds of
+    // Winter" (60), ordered at 344. See the `north6` block.
+    {
+      episode: 54,
+      chapter: 344,
+      source: 'episode',
+      value: [north6.yrPetyr54, north6.yrRobin54, north6.yrSansa54],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north6.yrJon60,
+        north6.yrTormund60,
+        north6.yrPetyr54,
+        north6.yrRobin54,
+      ],
+    },
   ],
   'stiv': [
     {
@@ -50402,6 +52532,27 @@ export const season1Relationships = {
         riverlands5.podBrienne268,
         riverlands5.podHyle268,
         road4.podTyrion221,
+      ],
+    },
+    // Stage 6 (#1965), the show: "The Red Woman" (51), ordered by Theon I
+    // (323), and "The Door" (55), ordered at 344. His show side from "The
+    // Broken Man" (57) is the Riverlands group's (#1970). See the `north6`
+    // block.
+    {
+      episode: 51,
+      chapter: 323,
+      source: 'episode',
+      value: [north6.poBrienne51, north6.poSansa51, north6.poTheon51],
+    },
+    {
+      episode: 55,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north6.poBrienne55,
+        north6.poSansa55,
+        north6.poBrynden55,
+        north6.poTheon51,
       ],
     },
   ],

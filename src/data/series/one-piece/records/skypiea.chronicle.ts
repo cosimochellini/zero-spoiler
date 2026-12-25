@@ -108,14 +108,15 @@ export const skypieaChronicles = {
     },
     {
       episode: 377,
+      chapter: 485,
       value: {
         title: {
           it: 'Un patto che nessuno ha chiesto',
           en: 'A bargain no one asked for',
         },
         body: {
-          it: 'Thriller Bark è finita e la ciurma giace a pezzi tra le rovine quando Kuma viene a prendere la testa di [[monkey-d-luffy|Rufy]]. [[roronoa-zoro|Zoro]], che a stento si regge in piedi, non riesce a colpirlo nemmeno una volta, così offre la propria testa al suo posto e implora che il capitano sia risparmiato. Kuma risponde con un patto che nessuno gli ha chiesto: estrae ogni briciolo di dolore dal corpo distrutto di Rufy in un’unica bolla tremante, e lascia che sia Zoro a portarla al suo posto. Se ne va senza un’altra parola, una pietà da Corsaro travestita da qualcosa di più crudele della ferita stessa.',
-          en: 'Thriller Bark is over and the crew lies broken among the ruins when Kuma comes for [[monkey-d-luffy|Luffy]]’s head. [[roronoa-zoro|Zoro]], barely standing, cannot land a single blow on him, so he offers his own head instead and begs that the captain be spared. Kuma answers with a bargain no one asked for: he draws every ounce of pain out of Luffy’s ruined body into one trembling bubble, and lets Zoro carry it in his place. He leaves without another word, a Warlord’s mercy dressed up as something crueler than the wound itself.',
+          it: 'Thriller Bark è finita e la ciurma giace a pezzi tra le rovine quando Kuma viene a prendere la testa di [[monkey-d-luffy|Rufy]]. [[roronoa-zoro|Zoro]], che a stento si regge in piedi, gli ferisce una spalla ma non riesce a fermarlo, così offre la propria testa al suo posto e implora che il capitano sia risparmiato. Kuma risponde con un patto che nessuno gli ha chiesto: estrae ogni briciolo di dolore dal corpo distrutto di Rufy in un’unica bolla tremante, e lascia che sia Zoro a portarla al suo posto. Se ne va senza un’altra parola, una pietà da Corsaro travestita da qualcosa di più crudele della ferita stessa.',
+          en: 'Thriller Bark is over and the crew lies broken among the ruins when Kuma comes for [[monkey-d-luffy|Luffy]]’s head. [[roronoa-zoro|Zoro]], barely standing, cuts his shoulder but cannot stop him, so he offers his own head instead and begs that the captain be spared. Kuma answers with a bargain no one asked for: he draws every ounce of pain out of Luffy’s ruined body into one trembling bubble, and lets Zoro carry it in his place. He leaves without another word, a Warlord’s mercy dressed up as something crueler than the wound itself.',
         },
       },
     },

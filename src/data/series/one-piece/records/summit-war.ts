@@ -3,7 +3,7 @@ import type { Origin } from '~/data/types'
 import { dressrosaChronicles } from './dressrosa.chronicle'
 import { eggheadChronicles } from './egghead.chronicle'
 import { fishManIslandChronicles } from './fish-man-island.chronicle'
-import type { OnePieceSaga } from './saga'
+import type { OnePieceAffiliation, OnePieceSaga } from './saga'
 import { summitWarChronicles } from './summit-war.chronicle'
 import { summitWarRelationships } from './summit-war.relationships'
 import { wanoChronicles } from './wano.chronicle'
@@ -20,10 +20,6 @@ const STRAW_HATS = {
 }
 const WARLORDS = { it: 'Flotta dei Sette', en: 'Seven Warlords of the Sea' }
 const BLACKBEARD_CREW = { it: 'Pirati di Barbanera', en: 'Blackbeard Pirates' }
-const BEASTS_HEADLINER = {
-  it: 'Pirati delle Cento Bestie, headliner',
-  en: 'Beasts Pirates, headliner',
-}
 const AMAZON_LILY = { it: 'Amazon Lily', en: 'Amazon Lily' }
 // Hancock's two sisters, at home in the palace from chapter 521, episode 412.
 const SISTERS_ORIGIN: Origin[] = [
@@ -40,8 +36,24 @@ const CELESTIAL_DRAGONS = {
   en: 'World Nobles, Celestial Dragons',
 }
 const MARY_GEOISE = { it: 'Mary Geoise', en: 'Mary Geoise' }
-const KUJA_WARRIOR = { it: 'Tribù kuja, guerriera', en: 'Kuja tribe, warrior' }
+const KUJA_WARRIOR = { it: 'Tribù Kuja, guerriera', en: 'Kuja tribe, warrior' }
 const KUJA_WARRIOR_ROLE = { it: 'Guerriera kuja', en: 'Kuja warrior' }
+const KUJA_CREW = {
+  it: 'Pirate Kuja; Tribù Kuja',
+  en: 'Kuja Pirates; Kuja tribe',
+}
+const KUJA_CREW_ROLE = { it: 'Pirata kuja', en: 'Kuja pirate' }
+// Sweet Pea and Aphelandra, who find Luffy in the forest together and are
+// aboard the empress's ship together as he leaves it for Sabaody.
+const FOREST_WARRIOR: OnePieceAffiliation[] = [
+  { episode: 409, chapter: 515, factions: ['kuja-tribe'], value: KUJA_WARRIOR },
+  {
+    episode: 518,
+    chapter: 599,
+    factions: ['kuja-pirates', 'kuja-tribe'],
+    value: KUJA_CREW,
+  },
+]
 
 export const summitWar: OnePieceSaga = {
   name: { it: 'Saga della guerra di Barbabianca', en: 'Summit War Saga' },
@@ -1118,14 +1130,15 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 392,
-          factions: ['independent'],
+          chapter: 498,
+          factions: ['heart-pirates'],
           value: { it: 'Pirati Heart, capitano', en: 'Heart Pirates, captain' },
         },
         // Introduced as a Warlord at 584 (chapter 659), on Punk Hazard.
         {
           episode: 584,
           chapter: 659,
-          factions: ['warlords'],
+          factions: ['warlords', 'heart-pirates'],
           value: {
             it: 'Flotta dei Sette; Pirati Heart, capitano',
             en: 'Seven Warlords; Heart Pirates, captain',
@@ -1135,7 +1148,7 @@ export const summitWar: OnePieceSaga = {
         {
           episode: 643,
           chapter: 713,
-          factions: ['independent'],
+          factions: ['heart-pirates'],
           value: {
             it: 'Ex membro della Flotta dei Sette; Pirati Heart',
             en: 'Former Warlord; Heart Pirates',
@@ -1204,7 +1217,8 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 392,
-          factions: ['independent'],
+          chapter: 498,
+          factions: ['kid-pirates'],
           value: { it: 'Pirati di Kidd, capitano', en: 'Kid Pirates, captain' },
         },
       ],
@@ -1234,20 +1248,20 @@ export const summitWar: OnePieceSaga = {
         {
           episode: 410,
           chapter: 516,
-          factions: ['warlords', 'kuja-pirates'],
+          factions: ['warlords', 'kuja-pirates', 'kuja-tribe'],
           value: {
-            it: 'Flotta dei Sette; Pirate Kuja, capitana',
-            en: 'Seven Warlords; Kuja Pirates, captain',
+            it: 'Flotta dei Sette; Pirate Kuja, capitana; Tribù Kuja',
+            en: 'Seven Warlords; Kuja Pirates, captain; Kuja tribe',
           },
         },
         // The Warlord system is abolished at 957 (chapter 956).
         {
           episode: 957,
           chapter: 956,
-          factions: ['kuja-pirates'],
+          factions: ['kuja-pirates', 'kuja-tribe'],
           value: {
-            it: 'Ex membro della Flotta dei Sette; Pirate Kuja',
-            en: 'Former Warlord; Kuja Pirates',
+            it: 'Ex membro della Flotta dei Sette; Pirate Kuja; Tribù Kuja',
+            en: 'Former Warlord; Kuja Pirates; Kuja tribe',
           },
         },
       ],
@@ -1320,7 +1334,7 @@ export const summitWar: OnePieceSaga = {
         { episode: 1177, chapter: 1147, value: 'captured' },
       ],
       affiliation: [
-        { episode: 430, chapter: 528, value: WARLORDS },
+        { episode: 430, chapter: 528, factions: ['warlords'], value: WARLORDS },
         // He resigns to Sengoku in ch 557 / ep 466, the pair of his role.
         {
           episode: 466,
@@ -1330,7 +1344,12 @@ export const summitWar: OnePieceSaga = {
             en: 'Former Warlord',
           },
         },
-        { episode: 980, chapter: 976, value: STRAW_HATS },
+        {
+          episode: 980,
+          chapter: 976,
+          factions: ['straw-hat-pirates'],
+          value: STRAW_HATS,
+        },
       ],
       origin: [
         {
@@ -1456,7 +1475,7 @@ export const summitWar: OnePieceSaga = {
     'duval': {
       relationships: summitWarRelationships.duval,
       role: {
-        it: 'Capo dei Cavalieri della Vita Rosa',
+        it: 'Capo dei Bellavita Riders',
         en: 'Boss of the Rosy Life Riders',
       },
       log: {
@@ -1467,10 +1486,9 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 391,
-          value: {
-            it: 'Cavalieri della Vita Rosa, capo',
-            en: 'Rosy Life Riders, boss',
-          },
+          chapter: 497,
+          factions: ['rosy-life-riders'],
+          value: { it: 'Bellavita Riders, capo', en: 'Rosy Life Riders, boss' },
         },
       ],
       epithet: [{ episode: 391, value: { it: 'il Bello', en: 'Handsome' } }],
@@ -1509,6 +1527,18 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 398,
+          chapter: 504,
+          factions: ['roger-pirates'],
+          value: {
+            it: 'Artigiano del rivestimento a Sabaody; un tempo secondo dei Pirati di Roger',
+            en: 'Coating craftsman of Sabaody; once first mate of the Roger Pirates',
+          },
+        },
+        // He tells the crew's story to its end: Roger disbands it. The line
+        // already gave the tie as past, so only the group goes (#2014).
+        {
+          episode: 400,
+          chapter: 506,
           value: {
             it: 'Artigiano del rivestimento a Sabaody; un tempo secondo dei Pirati di Roger',
             en: 'Coating craftsman of Sabaody; once first mate of the Roger Pirates',
@@ -1550,6 +1580,8 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 392,
+          chapter: 498,
+          factions: ['kid-pirates'],
           value: {
             it: 'Pirati di Kidd, combattente',
             en: 'Kid Pirates, combatant',
@@ -1583,6 +1615,8 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 392,
+          chapter: 498,
+          factions: ['heart-pirates'],
           value: { it: 'Pirati Heart, membro', en: 'Heart Pirates, member' },
         },
       ],
@@ -1605,7 +1639,7 @@ export const summitWar: OnePieceSaga = {
         ...wanoChronicles['scratchmen-apoo'],
       ],
       role: {
-        it: 'Capitano dei Pirati On Air',
+        it: 'Capitano dei Pirati On-Air',
         en: 'Captain of the On Air Pirates',
       },
       log: {
@@ -1616,18 +1650,25 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 392,
+          chapter: 498,
+          factions: ['on-air-pirates'],
           value: {
-            it: 'Pirati On Air, capitano',
+            it: 'Pirati On-Air, capitano',
             en: 'On Air Pirates, captain',
           },
         },
         // Episode 774 adapts chapter 821, where Apoo calls Kaido to report
         // that contact with Jack's fleet is lost: both media show him
-        // working for the Beasts Pirates there.
+        // working for the Beasts Pirates there. His own crew still sails
+        // with him in 954 and 1052.
         {
           episode: 774,
           chapter: 821,
-          value: { it: 'Pirati delle Cento Bestie', en: 'Beasts Pirates' },
+          factions: ['beasts-pirates', 'on-air-pirates'],
+          value: {
+            it: 'Pirati delle Cento Bestie; Pirati On-Air, capitano',
+            en: 'Beasts Pirates; On Air Pirates, captain',
+          },
         },
       ],
       origin: [
@@ -1668,18 +1709,23 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 392,
-          factions: ['independent'],
+          chapter: 498,
+          factions: ['hawkins-pirates'],
           value: {
             it: 'Pirati di Hawkins, capitano',
             en: 'Hawkins Pirates, captain',
           },
         },
         // Chapter 911 (p. 19), episode 894: he is one of Kaido's headliners.
+        // His crew is with him in 912 and 1052.
         {
           episode: 894,
           chapter: 911,
-          factions: ['beasts-pirates'],
-          value: BEASTS_HEADLINER,
+          factions: ['beasts-pirates', 'hawkins-pirates'],
+          value: {
+            it: 'Pirati delle Cento Bestie, headliner; Pirati di Hawkins, capitano',
+            en: 'Beasts Pirates, headliner; Hawkins Pirates, captain',
+          },
         },
       ],
       origin: [{ episode: 392, value: { it: 'North Blue', en: 'North Blue' } }],
@@ -1735,7 +1781,8 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 392,
-          factions: ['independent'],
+          chapter: 498,
+          factions: ['drake-pirates'],
           value: {
             it: 'Pirati di Drake, capitano, ex marine',
             en: 'Drake Pirates, captain, former Marine',
@@ -1746,7 +1793,7 @@ export const summitWar: OnePieceSaga = {
         {
           episode: 401,
           chapter: 508,
-          factions: ['independent'],
+          factions: ['drake-pirates'],
           value: {
             it: 'Pirati di Drake, capitano, ex contrammiraglio della Marina',
             en: 'Drake Pirates, captain, former Marine rear admiral',
@@ -1756,18 +1803,22 @@ export const summitWar: OnePieceSaga = {
         {
           episode: 894,
           chapter: 912,
-          factions: ['beasts-pirates'],
-          value: BEASTS_HEADLINER,
+          factions: ['beasts-pirates', 'drake-pirates'],
+          value: {
+            it: 'Pirati delle Cento Bestie, headliner; Pirati di Drake, capitano',
+            en: 'Beasts Pirates, headliner; Drake Pirates, captain',
+          },
         },
         // Chapter 929 (pp. 17–18), episode 923: he is one of the two
-        // Tobiroppo sent after the soba seller.
+        // Tobiroppo sent after the soba seller. His crew is with him there
+        // and in 954.
         {
           episode: 923,
           chapter: 929,
-          factions: ['beasts-pirates'],
+          factions: ['beasts-pirates', 'drake-pirates'],
           value: {
-            it: 'Pirati delle Cento Bestie, Tobiroppo',
-            en: 'Beasts Pirates, Tobiroppo',
+            it: 'Pirati delle Cento Bestie, Tobiroppo; Pirati di Drake, capitano',
+            en: 'Beasts Pirates, Tobiroppo; Drake Pirates, captain',
           },
         },
         {
@@ -1797,7 +1848,7 @@ export const summitWar: OnePieceSaga = {
       relationships: summitWarRelationships.urouge,
       chronicle: [...summitWarChronicles.urouge, ...dressrosaChronicles.urouge],
       role: {
-        it: 'Capitano dei Pirati del Monaco Decaduto',
+        it: 'Capitano dei Pirati Monaci Corrotti',
         en: 'Captain of the Fallen Monk Pirates',
       },
       log: {
@@ -1808,8 +1859,10 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 392,
+          chapter: 498,
+          factions: ['fallen-monk-pirates'],
           value: {
-            it: 'Pirati del Monaco Decaduto, capitano',
+            it: 'Pirati Monaci Corrotti, capitano',
             en: 'Fallen Monk Pirates, captain',
           },
         },
@@ -1829,7 +1882,7 @@ export const summitWar: OnePieceSaga = {
         ...wholeCakeChronicles['capone-bege'],
       ],
       role: {
-        it: 'Capitano dei Pirati Fire Tank',
+        it: 'Capitano dei Pirati Firetank',
         en: 'Captain of the Fire Tank Pirates',
       },
       log: {
@@ -1840,39 +1893,43 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 392,
-          factions: ['independent'],
+          chapter: 498,
+          factions: ['fire-tank-pirates'],
           value: {
-            it: 'Pirati Fire Tank, capitano',
+            it: 'Pirati Firetank, capitano',
             en: 'Fire Tank Pirates, captain',
           },
         },
+        // Chapter 807 confirms that he sails with Big Mom, and episode 756
+        // has him aboard her crew's ship, in Nami's account. His own men come
+        // to Zou inside him at 762 / 812.
         {
-          // Chapter 812 (p. 2), episode 762: he comes to Zou with Pekoms.
-          episode: 762,
-          chapter: 812,
-          factions: ['big-mom-pirates'],
+          episode: 756,
+          chapter: 807,
+          factions: ['big-mom-pirates', 'fire-tank-pirates'],
           value: {
-            it: 'Pirati di Big Mom, membro',
-            en: 'Big Mom Pirates, member',
+            it: 'Pirati di Big Mom, membro; Pirati Firetank, capitano',
+            en: 'Big Mom Pirates, member; Fire Tank Pirates, captain',
           },
         },
+        // Chapter 857 (p. 12), episode 826: Jinbe tells his rank in the
+        // crew.
         {
-          // Chapter 857 (p. 12), episode 826: Jinbe tells his rank in the crew.
           episode: 826,
           chapter: 857,
-          factions: ['big-mom-pirates'],
+          factions: ['big-mom-pirates', 'fire-tank-pirates'],
           value: {
-            it: 'Pirati di Big Mom, combattente',
-            en: 'Big Mom Pirates, combatant',
+            it: 'Pirati di Big Mom, combattente; Pirati Firetank, capitano',
+            en: 'Big Mom Pirates, combatant; Fire Tank Pirates, captain',
           },
         },
+        // Chapter 872, episode 843: Caesar flies him out of the wedding.
         {
-          // Chapter 872, episode 843: Caesar flies him out of the wedding.
           episode: 843,
           chapter: 872,
-          factions: ['independent'],
+          factions: ['fire-tank-pirates'],
           value: {
-            it: 'Pirati Fire Tank, in fuga',
+            it: 'Pirati Firetank, in fuga',
             en: 'Fire Tank Pirates, on the run',
           },
         },
@@ -1924,7 +1981,8 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 392,
-          factions: ['independent'],
+          chapter: 498,
+          factions: ['bonney-pirates'],
           value: {
             it: 'Pirati di Bonney, capitana',
             en: 'Bonney Pirates, captain',
@@ -1932,7 +1990,8 @@ export const summitWar: OnePieceSaga = {
         },
         {
           episode: 1090,
-          factions: ['independent'],
+          chapter: 1061,
+          factions: ['bonney-pirates'],
           value: {
             it: 'Pirati di Bonney, su Egghead',
             en: 'Bonney Pirates, on Egghead',
@@ -1962,7 +2021,14 @@ export const summitWar: OnePieceSaga = {
         en: 'He crosses the archipelago on a slave’s back, his head in a resin bubble, because the air everyone else breathes is beneath him, and shoots whoever comes too close. At the auction house he buys people the way other men buy furniture. Hardly anyone moves against him, because raising a hand to him calls down an admiral.',
       },
       status: [{ episode: 396, value: 'alive' }],
-      affiliation: [{ episode: 396, value: CELESTIAL_DRAGONS }],
+      affiliation: [
+        {
+          episode: 396,
+          chapter: 502,
+          factions: ['world-nobles'],
+          value: CELESTIAL_DRAGONS,
+        },
+      ],
       // Hatchan says the World Nobles live in Mary Geoise in ch 496, ep 390,
       // before the record opens.
       origin: [
@@ -2017,20 +2083,35 @@ export const summitWar: OnePieceSaga = {
         { episode: 1154, chapter: 1124, value: 'alive' },
       ],
       affiliation: [
+        // The wiki has him captain of the Marines' Science Unit in chapter
+        // 511, and a Marine only two years later: the line says what both
+        // readings share.
         {
           episode: 403,
+          chapter: 511,
+          value: {
+            it: 'Guardia del corpo del dottor Vegapunk',
+            en: 'Dr. Vegapunk’s bodyguard',
+          },
+        },
+        // Back on Sabaody after the two years, a Marine by then.
+        {
+          episode: 521,
+          chapter: 601,
+          factions: ['marines'],
           value: {
             it: 'Marina, guardia del corpo del dottor Vegapunk',
             en: 'Marines, Dr. Vegapunk’s bodyguard',
           },
         },
+        // Chapter 1069, episode 1100: Vegapunk asks him to drive CP0 away,
+        // he answers that it would make him a traitor too, and does it.
         {
-          // Chapter 1069, episode 1100: he arrives and gives the orders.
           episode: 1100,
           chapter: 1069,
           value: {
-            it: 'Marina, al comando dei serafini a Egghead',
-            en: 'Marines, in command of the Seraphim at Egghead',
+            it: 'Al comando dei serafini a Egghead, dalla parte del dottor Vegapunk',
+            en: 'In command of the Seraphim at Egghead, on Dr. Vegapunk’s side',
           },
         },
       ],
@@ -2047,8 +2128,8 @@ export const summitWar: OnePieceSaga = {
         {
           episode: 412,
           chapter: 521,
-          factions: ['kuja-pirates'],
-          value: { it: 'Pirate Kuja', en: 'Kuja Pirates' },
+          factions: ['kuja-pirates', 'kuja-tribe'],
+          value: KUJA_CREW,
         },
       ],
       origin: SISTERS_ORIGIN,
@@ -2074,8 +2155,8 @@ export const summitWar: OnePieceSaga = {
         {
           episode: 412,
           chapter: 521,
-          factions: ['kuja-pirates'],
-          value: { it: 'Pirate Kuja', en: 'Kuja Pirates' },
+          factions: ['kuja-pirates', 'kuja-tribe'],
+          value: KUJA_CREW,
         },
       ],
       origin: SISTERS_ORIGIN,
@@ -2091,13 +2172,33 @@ export const summitWar: OnePieceSaga = {
     },
     'marguerite': {
       relationships: summitWarRelationships.marguerite,
-      role: KUJA_WARRIOR_ROLE,
+      role: [
+        { episode: 409, chapter: 518, value: KUJA_WARRIOR_ROLE },
+        // Aboard the empress's ship when it comes for Luffy, two years
+        // later.
+        { episode: 517, chapter: 598, value: KUJA_CREW_ROLE },
+      ],
       log: {
         it: 'Con due compagne trova nella foresta uno straniero coperto di funghi, e lo cura credendolo una ragazza. Quando scopre che è un uomo, il primo che vede in vita sua, vuole sapere tutto. Tira con un arco fatto di un serpente, e le sue frecce colpiscono molto più forte di quanto il legno lasci immaginare.',
         en: 'With two companions she finds a stranger covered in mushrooms in the forest, and nurses him believing he is a girl. When she learns he is a man, the first she has ever seen, she wants to know everything. She shoots with a bow made of a snake, and her arrows land far harder than the wood suggests.',
       },
       status: [{ episode: 409, value: 'alive' }],
-      affiliation: [{ episode: 409, value: KUJA_WARRIOR }],
+      affiliation: [
+        {
+          episode: 409,
+          chapter: 518,
+          factions: ['kuja-tribe'],
+          value: KUJA_WARRIOR,
+        },
+        // Aboard the empress's ship when it comes for Luffy, two years
+        // later.
+        {
+          episode: 517,
+          chapter: 598,
+          factions: ['kuja-pirates', 'kuja-tribe'],
+          value: KUJA_CREW,
+        },
+      ],
       origin: [
         {
           episode: 409,
@@ -2119,6 +2220,7 @@ export const summitWar: OnePieceSaga = {
         {
           episode: 412,
           chapter: 522,
+          factions: ['kuja-tribe'],
           value: {
             it: 'Amazon Lily, ex imperatrice e anziana',
             en: 'Amazon Lily, former empress and elder',
@@ -2137,20 +2239,50 @@ export const summitWar: OnePieceSaga = {
     },
     'magellan': {
       relationships: summitWarRelationships.magellan,
-      role: { it: 'Direttore di Impel Down', en: 'Chief warden of Impel Down' },
+      role: [
+        {
+          episode: 425,
+          chapter: 530,
+          value: {
+            it: 'Direttore di Impel Down',
+            en: 'Chief warden of Impel Down',
+          },
+        },
+        // The cover of chapter 665, which no episode adapts.
+        {
+          episode: 591,
+          chapter: 665,
+          source: 'chapter',
+          value: {
+            it: 'Vicedirettore di Impel Down',
+            en: 'Vice chief warden of Impel Down',
+          },
+        },
+      ],
       log: {
         it: 'Dirige la prigione più profonda del mondo da un ufficio al quarto livello, in mezzo a un piano in fiamme. È un uomo veleno: il veleno gli piace al punto da mangiarlo, e il suo fiato è un gas che stende il vicedirettore. Lo stesso veleno lo tiene chiuso in bagno dieci ore al giorno, e in quelle ore la prigione va avanti da sola.',
         en: 'He runs the deepest prison in the world from an office on the fourth level, in the middle of a floor that is all fire. He is a poison man: he likes poison enough to eat it, and his breath is a gas that floors the vice warden. The same poison keeps him in the lavatory ten hours a day, and in those hours the prison runs itself.',
       },
-      // No vice-chief-warden entry: only the chapter 665 cover says it.
       status: [{ episode: 425, value: 'alive' }],
       affiliation: [
         {
           episode: 425,
+          chapter: 530,
           factions: ['world-government'],
           value: {
             it: 'Impel Down, direttore',
             en: 'Impel Down, chief warden',
+          },
+        },
+        // The cover of chapter 665, which no episode adapts.
+        {
+          episode: 591,
+          chapter: 665,
+          source: 'chapter',
+          factions: ['world-government'],
+          value: {
+            it: 'Impel Down, vicedirettore',
+            en: 'Impel Down, vice chief warden',
           },
         },
       ],
@@ -2158,22 +2290,50 @@ export const summitWar: OnePieceSaga = {
     },
     'hannyabal': {
       relationships: summitWarRelationships.hannyabal,
-      role: {
-        it: 'Vicedirettore di Impel Down',
-        en: 'Vice chief warden of Impel Down',
-      },
+      role: [
+        {
+          episode: 425,
+          chapter: 530,
+          value: {
+            it: 'Vicedirettore di Impel Down',
+            en: 'Vice chief warden of Impel Down',
+          },
+        },
+        // The cover of chapter 661, which no episode adapts.
+        {
+          episode: 586,
+          chapter: 661,
+          source: 'chapter',
+          value: {
+            it: 'Direttore di Impel Down',
+            en: 'Chief warden of Impel Down',
+          },
+        },
+      ],
       log: {
         it: 'Ripete a chiunque lo ascolti che un giorno prenderà il posto del direttore, e lo dice anche davanti al direttore. Porta un copricapo da faraone, e nelle liti con i colleghi si impappina e si corregge da solo. Quando per la prima volta qualcuno si infiltra nella prigione, la chiama una calamità e ne dà la colpa al direttore.',
         en: 'He tells anyone who will listen that one day he will have the chief warden’s job, and he says it in front of the chief warden too. He wears a pharaoh’s headdress, and in arguments with colleagues he trips over his words and corrects himself. When someone breaks into the prison for the first time, he calls it a calamity and blames the chief warden for it.',
       },
-      // No chief-warden entry: only the chapter 661 cover says it.
       status: [{ episode: 425, value: 'alive' }],
       affiliation: [
         {
           episode: 425,
+          chapter: 530,
+          factions: ['world-government'],
           value: {
             it: 'Impel Down, vicedirettore',
             en: 'Impel Down, vice chief warden',
+          },
+        },
+        // The cover of chapter 661, which no episode adapts.
+        {
+          episode: 586,
+          chapter: 661,
+          source: 'chapter',
+          factions: ['world-government'],
+          value: {
+            it: 'Impel Down, direttore',
+            en: 'Impel Down, chief warden',
           },
         },
       ],
@@ -2745,6 +2905,7 @@ export const summitWar: OnePieceSaga = {
         {
           episode: 462,
           chapter: 561,
+          factions: ['whitebeard-pirates'],
           value: {
             it: 'Pirati di Barbabianca, comandante di divisione',
             en: 'Whitebeard Pirates, division commander',
@@ -2754,6 +2915,7 @@ export const summitWar: OnePieceSaga = {
         {
           episode: 470,
           chapter: 561,
+          factions: ['whitebeard-pirates'],
           value: {
             it: 'Pirati di Barbabianca, comandante della quinta divisione',
             en: 'Whitebeard Pirates, fifth division commander',
@@ -2785,6 +2947,7 @@ export const summitWar: OnePieceSaga = {
         // name is first said in chapter 572, which episode 481 adapts.
         {
           episode: 462,
+          chapter: 558,
           value: {
             it: 'Pirati di Squardo, capitano; alleato di Barbabianca',
             en: 'Squard Pirates, captain; Whitebeard’s ally',
@@ -2793,8 +2956,9 @@ export const summitWar: OnePieceSaga = {
         {
           episode: 481,
           chapter: 572,
+          factions: ['maelstrom-spider-pirates'],
           value: {
-            it: 'Pirati del Ragno di Mare, capitano; alleato di Barbabianca',
+            it: 'Pirati dell’Aracnovortice, capitano; alleato di Barbabianca',
             en: 'Maelstrom Spider Pirates, captain; Whitebeard’s ally',
           },
         },
@@ -2802,15 +2966,15 @@ export const summitWar: OnePieceSaga = {
       epithet: [
         {
           episode: 462,
-          value: { it: 'Ragno di Mare', en: 'Maelstrom Spider' },
+          value: { it: 'Aracnovortice', en: 'Maelstrom Spider' },
         },
       ],
     },
     'little-oars-jr': {
       relationships: summitWarRelationships['little-oars-jr'],
       role: {
-        it: 'Capitano dei Pirati Little',
-        en: 'Captain of the Little Pirates',
+        it: 'Capitano alleato di Barbabianca',
+        en: 'Captain allied to Whitebeard',
       },
       log: {
         it: 'È un gigante che fa sembrare piccoli gli altri giganti, e porta in testa il cappello che Ace ha intrecciato per lui. Alleato di Barbabianca, ha sfondato la linea della Marina per salvare Ace. È caduto a pochi passi dal patibolo, con la mano tesa verso l’amico.',
@@ -2823,11 +2987,13 @@ export const summitWar: OnePieceSaga = {
         { episode: 489, chapter: 580, value: 'unknown' },
       ],
       affiliation: [
+        // The crew's name, the Little Pirates, is in a databook alone.
         {
           episode: 466,
+          chapter: 560,
           value: {
-            it: 'Pirati Little, capitano; alleato di Barbabianca',
-            en: 'Little Pirates, captain; Whitebeard’s ally',
+            it: 'Ciurma alleata di Barbabianca, capitano',
+            en: 'Crew allied to Whitebeard, captain',
           },
         },
       ],
@@ -2874,6 +3040,8 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 410,
+          chapter: 523,
+          factions: ['marines'],
           value: { it: 'Marina, viceammiraglio', en: 'Marines, vice admiral' },
         },
       ],
@@ -2892,6 +3060,8 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 493,
+          chapter: 582,
+          factions: ['dadan-family'],
           value: {
             it: 'Famiglia Dadan, briganti di montagna, capo',
             en: 'Dadan Family, mountain bandits, boss',
@@ -2945,10 +3115,21 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 497,
+          chapter: 585,
           factions: ['independent'],
           value: {
             it: 'Famiglia Dadan, fratello giurato di Rufy e Ace',
             en: 'Dadan Family, sworn brother of Luffy and Ace',
+          },
+        },
+        // His father takes him home at the end of chapter 585, episode 500.
+        {
+          episode: 500,
+          chapter: 585,
+          factions: ['independent'],
+          value: {
+            it: 'Fratello giurato di Rufy e Ace',
+            en: 'Sworn brother of Luffy and Ace',
           },
         },
         // Chapter 731, episode 663: back as Koala's partner in the
@@ -3016,7 +3197,14 @@ export const summitWar: OnePieceSaga = {
         en: 'He walks the archipelago with his daughter and a huge man in chains crawling behind him on all fours, and the street kneels as he passes. He calls his slaves his captain collection, and complains that his daughter has no talent for training them, advising her to start with a child. At the auction house he tells the doorman he will not be bidding, and that his son is late because he rides a human instead of a fish-man.',
       },
       status: [{ episode: 394, value: 'alive' }],
-      affiliation: [{ episode: 394, value: CELESTIAL_DRAGONS }],
+      affiliation: [
+        {
+          episode: 394,
+          chapter: 501,
+          factions: ['world-nobles'],
+          value: CELESTIAL_DRAGONS,
+        },
+      ],
       // Hatchan says the World Nobles live in Mary Geoise in ch 496, ep 390,
       // before the record opens.
       origin: [
@@ -3036,7 +3224,14 @@ export const summitWar: OnePieceSaga = {
         en: 'Her slave, a pirate captain, runs off with the collar still round his neck, and she finds him in the street after it has gone off, no longer able to move. She kicks him for crying about his family, shoots him and walks away asking for a giant, because the weak ones bore her. At the auction house she walks in beside her father and complains that her brother is late.',
       },
       status: [{ episode: 394, value: 'alive' }],
-      affiliation: [{ episode: 394, value: CELESTIAL_DRAGONS }],
+      affiliation: [
+        {
+          episode: 394,
+          chapter: 501,
+          factions: ['world-nobles'],
+          value: CELESTIAL_DRAGONS,
+        },
+      ],
       // Hatchan says the World Nobles live in Mary Geoise in ch 496, ep 390,
       // before the record opens.
       origin: [
@@ -3087,19 +3282,25 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 399,
+          chapter: 505,
+          factions: ['heart-pirates'],
           value: { it: 'Pirati Heart, membro', en: 'Heart Pirates, member' },
         },
       ],
     },
     'sweet-pea': {
       relationships: summitWarRelationships['sweet-pea'],
-      role: KUJA_WARRIOR_ROLE,
+      role: [
+        { episode: 409, chapter: 515, value: KUJA_WARRIOR_ROLE },
+        // Aboard the empress's ship as Luffy leaves it for Sabaody.
+        { episode: 518, chapter: 599, value: KUJA_CREW_ROLE },
+      ],
       log: {
         it: 'Corre nella foresta con due compagne verso una colonna di fumo. Aiuta a staccare i funghi dal corpo che trovano e a bruciarne i gambi, ed è lei a scovare il fungo rimasto fra le gambe. Tira con tutte le sue forze, e quando quello si allunga senza staccarsi propone di passare il lavoro ad Aphelandra.',
         en: 'She runs through the forest with two companions towards a column of smoke. She helps pull the mushrooms off the body they find and burn the stems, and she is the one who spots the one mushroom left between its legs. She pulls with all her strength, and when it only stretches she suggests handing the job to Aphelandra.',
       },
       status: [{ episode: 409, chapter: 515, value: 'alive' }],
-      affiliation: [{ episode: 409, chapter: 515, value: KUJA_WARRIOR }],
+      affiliation: FOREST_WARRIOR,
       origin: [
         {
           episode: 409,
@@ -3111,13 +3312,17 @@ export const summitWar: OnePieceSaga = {
     },
     'aphelandra': {
       relationships: summitWarRelationships.aphelandra,
-      role: KUJA_WARRIOR_ROLE,
+      role: [
+        { episode: 409, chapter: 515, value: KUJA_WARRIOR_ROLE },
+        // Aboard the empress's ship as Luffy leaves it for Sabaody.
+        { episode: 518, chapter: 599, value: KUJA_CREW_ROLE },
+      ],
       log: {
         it: 'È la più grande del suo gruppo di guerriere, e quando c’è da portare qualcosa di pesante le compagne si voltano verso di lei. Si carica il ragazzo trovato nella foresta e lo porta di corsa al villaggio, dove tutte le guerriere si accalcano per guardarlo. Quando un fungo si rifiuta di staccarsi le altre decidono che deve tirare lei, e lei chiede soltanto se tocca davvero a lei.',
         en: 'She is the biggest of her band of warriors, and when something heavy needs carrying the others turn to her. She lifts the boy found in the forest and hurries him to the village, where every warrior crowds round to look. When one mushroom refuses to come off the others decide she should be the one to pull, and all she asks is whether they really mean her.',
       },
       status: [{ episode: 409, chapter: 515, value: 'alive' }],
-      affiliation: [{ episode: 409, chapter: 515, value: KUJA_WARRIOR }],
+      affiliation: FOREST_WARRIOR,
       origin: [
         {
           episode: 409,
@@ -3129,13 +3334,36 @@ export const summitWar: OnePieceSaga = {
     },
     'kikyo': {
       relationships: summitWarRelationships.kikyo,
-      role: KUJA_WARRIOR_ROLE,
+      role: [
+        { episode: 410, chapter: 516, value: KUJA_WARRIOR_ROLE },
+        // The anime alone puts her aboard the empress's ship, two years later.
+        {
+          episode: 518,
+          chapter: 599,
+          source: 'episode',
+          value: KUJA_CREW_ROLE,
+        },
+      ],
       log: {
         it: 'È fra le guerriere che si accalcano a guardare lo straniero raccolto nella foresta, e non si scompone quando lui allunga un braccio per riprendersi il cappello. Appena l’intruso si sveglia e alza la voce ordina di tendere gli archi: le scuse non la interessano, e la legge dell’isola non ha mai avuto un’eccezione. Vuole finirlo prima che torni la loro sovrana, per risparmiare la punizione alle tre che lo hanno portato al villaggio, e quando lui fugge dal tetto guida l’inseguimento.',
         en: 'She is among the warriors who crowd round the stranger brought in from the forest, and does not flinch when he stretches an arm to take back his hat. The moment the intruder wakes and raises his voice she orders bows drawn: apologies do not interest her, and the island’s law has never had an exception. She wants him finished before their ruler returns, to spare the three who carried him into the village from being punished, and when he escapes through the roof she leads the chase.',
       },
       status: [{ episode: 410, chapter: 516, value: 'alive' }],
-      affiliation: [{ episode: 410, chapter: 516, value: KUJA_WARRIOR }],
+      affiliation: [
+        {
+          episode: 410,
+          chapter: 516,
+          factions: ['kuja-tribe'],
+          value: KUJA_WARRIOR,
+        },
+        {
+          episode: 518,
+          chapter: 599,
+          source: 'episode',
+          factions: ['kuja-pirates', 'kuja-tribe'],
+          value: KUJA_CREW,
+        },
+      ],
       origin: [
         {
           episode: 410,
@@ -3157,6 +3385,7 @@ export const summitWar: OnePieceSaga = {
         {
           episode: 412,
           chapter: 518,
+          factions: ['kuja-pirates'],
           value: { it: 'Pirate Kuja, boia', en: 'Kuja Pirates, executioner' },
         },
       ],
@@ -3191,10 +3420,26 @@ export const summitWar: OnePieceSaga = {
     },
     'domino': {
       relationships: summitWarRelationships.domino,
-      role: {
-        it: 'Vicecapo dei secondini di Impel Down',
-        en: 'Vice head jailer of Impel Down',
-      },
+      role: [
+        {
+          episode: 422,
+          chapter: 526,
+          value: {
+            it: 'Vicecapo dei secondini di Impel Down',
+            en: 'Vice head jailer of Impel Down',
+          },
+        },
+        // The cover of chapter 661, which no episode adapts.
+        {
+          episode: 586,
+          chapter: 661,
+          source: 'chapter',
+          value: {
+            it: 'Capo dei secondini di Impel Down',
+            en: 'Head jailer of Impel Down',
+          },
+        },
+      ],
       log: {
         it: 'Accoglie i visitatori di Impel Down accanto al vicedirettore, con gli occhiali scuri e un ciuffo biondo che le copre l’altro occhio. Spiega che chiunque entri va perquisito da capo a piedi, e non fa eccezioni nemmeno per un membro della Flotta dei Sette. Porta la visitatrice in una stanza a parte e le porge un paio di manette che annullano i poteri dei frutti del diavolo.',
         en: 'She receives visitors to Impel Down beside the vice chief warden, dark glasses on and a lock of blonde hair over the other eye. She explains that everyone who comes in is searched from head to foot, and makes no exception even for a Warlord. She takes the visitor to a private room and holds out a pair of cuffs that cancel a devil fruit’s power.',
@@ -3203,9 +3448,22 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 422,
+          chapter: 526,
+          factions: ['world-government'],
           value: {
             it: 'Impel Down, vicecapo dei secondini',
             en: 'Impel Down, vice head jailer',
+          },
+        },
+        // The cover of chapter 661, which no episode adapts.
+        {
+          episode: 586,
+          chapter: 661,
+          source: 'chapter',
+          factions: ['world-government'],
+          value: {
+            it: 'Impel Down, capo dei secondini',
+            en: 'Impel Down, head jailer',
           },
         },
       ],
@@ -3221,6 +3479,8 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 431,
+          chapter: 530,
+          factions: ['world-government'],
           value: {
             it: 'Impel Down, capo dei Blugori',
             en: 'Impel Down, chief guard of the Blugori',
@@ -3242,6 +3502,8 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 432,
+          chapter: 531,
+          factions: ['world-government'],
           value: {
             it: 'Impel Down, comandante dei guardiani demoniaci',
             en: 'Impel Down, chief guard of the Jailer Beasts',
@@ -3263,6 +3525,8 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 433,
+          chapter: 532,
+          factions: ['world-government'],
           value: {
             it: 'Impel Down, guardiano demoniaco',
             en: 'Impel Down, Jailer Beast',
@@ -3313,6 +3577,7 @@ export const summitWar: OnePieceSaga = {
         {
           episode: 464,
           chapter: 555,
+          factions: ['marines'],
           value: {
             it: 'Marina, viceammiraglio, squadra dei giganti',
             en: 'Marines, vice admiral, Giant Squad',
@@ -3361,6 +3626,7 @@ export const summitWar: OnePieceSaga = {
         {
           episode: 465,
           chapter: 556,
+          factions: ['whitebeard-pirates'],
           value: {
             it: 'Pirati di Barbabianca, comandante della tredicesima divisione',
             en: 'Whitebeard Pirates, thirteenth division commander',
@@ -3390,6 +3656,8 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 482,
+          chapter: 573,
+          factions: ['whitebeard-pirates'],
           value: {
             it: 'Pirati di Barbabianca, comandante di divisione',
             en: 'Whitebeard Pirates, division commander',
@@ -3397,6 +3665,8 @@ export const summitWar: OnePieceSaga = {
         },
         {
           episode: 517,
+          chapter: 598,
+          factions: ['whitebeard-pirates'],
           value: {
             it: 'Pirati di Barbabianca, superstite',
             en: 'Whitebeard Pirates, remnant',
@@ -3416,6 +3686,7 @@ export const summitWar: OnePieceSaga = {
         {
           episode: 484,
           chapter: 575,
+          factions: ['kuja-pirates'],
           value: {
             it: 'Pirate Kuja, serpente dell’imperatrice',
             en: 'Kuja Pirates, the empress’s snake',
@@ -3442,6 +3713,8 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 495,
+          chapter: 584,
+          factions: ['bluejam-pirates'],
           value: {
             it: 'Pirati di Bluejam, capitano',
             en: 'Bluejam Pirates, captain',
@@ -3463,6 +3736,8 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 495,
+          chapter: 584,
+          factions: ['bluejam-pirates'],
           value: {
             it: 'Pirati di Bluejam, membro',
             en: 'Bluejam Pirates, member',
@@ -3484,6 +3759,8 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 503,
+          chapter: 588,
+          factions: ['dadan-family'],
           value: {
             it: 'Famiglia Dadan, briganti di montagna, membro',
             en: 'Dadan Family, mountain bandits, member',
@@ -3528,6 +3805,8 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 511,
+          chapter: 594,
+          factions: ['world-government'],
           value: {
             it: 'Governo Mondiale, comandante in capo',
             en: 'World Government, commander-in-chief',

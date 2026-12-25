@@ -734,7 +734,7 @@ const ROLES: { changes: Change[]; id: string }[] = [
         chapter: 476,
         from: role('Sposa zombie', 'Zombie bride'),
         to: role(
-          'Capitano dei Pirati di Rolling',
+          'Capitano dei Pirati Rolling',
           'Captain of the Rolling Pirates',
         ),
       },
@@ -1002,7 +1002,7 @@ const ROLES: { changes: Change[]; id: string }[] = [
     ],
   },
   {
-    id: 'viola',
+    id: 'violet',
     changes: [
       {
         episode: 660,

@@ -2788,6 +2788,73 @@ const kingsLanding6 = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Stage 6, Winterfell and the North (#1965): Walda's stage-6
+ * snapshots. The show: "Home" (52); the books: Reek III (304) and Theon
+ * I (323). Facts from the Game of Thrones Wiki's "Home" and A Wiki of
+ * Ice and Fire's Walda Frey (daughter of Merrett) and Dance chapters.
+ */
+const north6 = {
+  // Walda, the show.
+  waRoose52: {
+    character: 'roose-bolton',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, stabbed to death by Ramsay soon after she gives birth to their son.',
+      it: 'Suo marito, pugnalato a morte da Ramsay poco dopo che lei ha dato alla luce il loro figlio.',
+    },
+  },
+  waRamsay52: {
+    character: 'ramsay-snow',
+    type: { en: 'Stepson', it: 'Figliastro' },
+    summary: {
+      en: 'Roose’s son, who feeds her and her newborn son to his hounds.',
+      it: 'Il figlio di Roose, che dà lei e il figlio appena nato in pasto ai propri cani.',
+    },
+  },
+  waWolkan52: {
+    character: 'wolkan',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The maester who announces the birth of her son, and sees Ramsay stab Roose.',
+      it: 'Il maestro che annuncia la nascita di suo figlio, e vede Ramsay pugnalare Roose.',
+    },
+  },
+  // Walda, the books.
+  waRoose304: {
+    character: 'roose-bolton',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, who tells Theon he has grown fond of her, and that Ramsay will kill any sons she gives him.',
+      it: 'Suo marito, che dice a Theon di essersi affezionato a lei, e che Ramsay ucciderà qualunque figlio di Roose lei metta al mondo.',
+    },
+  },
+  waRamsay304: {
+    character: 'ramsay-snow',
+    type: { en: 'Stepson', it: 'Figliastro' },
+    summary: {
+      en: 'Roose’s son, who Roose expects will kill any sons she bears.',
+      it: 'Il figlio di Roose, che secondo Roose ucciderà qualunque figlio lei metta al mondo.',
+    },
+  },
+  waLittleWalder323: {
+    character: 'little-walder-frey',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her younger brother, found dead at Winterfell. She grieves for him.',
+      it: 'Suo fratello minore, trovato morto a Grande Inverno. Lei lo piange.',
+    },
+  },
+  waRoose323: {
+    character: 'roose-bolton',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband. At Winterfell she shows signs of being with child.',
+      it: 'Suo marito. A Grande Inverno lei mostra segni di gravidanza.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * Braavos (#1967), stage 6, the books alone: The Blind Girl (317), ordered
  * at episode 53 with Arya's sight, and The Ugly Little Girl (336), ordered
  * at 49 with her acolyte's step, after an opening at the Dance prologue
@@ -3891,6 +3958,29 @@ export const season5Relationships = {
       chapter: 304,
       source: 'episode',
       value: [winterfell.walRoose45, winterfell.walRamsay45],
+    },
+    // Stage 6 (#1965), the show: "Home" (52), ordered at 344; the books: Reek
+    // III (304) and Theon I (323), ordered at 55 and 51. See the `north6`
+    // block.
+    {
+      episode: 52,
+      chapter: 344,
+      source: 'episode',
+      value: [north6.waRoose52, north6.waRamsay52, north6.waWolkan52],
+    },
+    // Stage 6 (#1965), the books: Reek III (304) and Theon I (323). See the
+    // `north6` block.
+    {
+      episode: 55,
+      chapter: 304,
+      source: 'chapter',
+      value: [north6.waRoose304, north6.waRamsay304],
+    },
+    {
+      episode: 51,
+      chapter: 323,
+      source: 'chapter',
+      value: [north6.waLittleWalder323, north6.waRoose323, north6.waRamsay304],
     },
   ],
   // Books only: Sansa I (236), his gate, Alayne I (249) and Alayne II (267),

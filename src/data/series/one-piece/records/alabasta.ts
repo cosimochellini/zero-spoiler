@@ -868,6 +868,25 @@ export const alabasta: OnePieceSaga = {
             en: 'None: waits at Reverse Mountain for a crew',
           },
         },
+        // Brook's memory: "they are his crew mates" (chapter 487, #2013).
+        {
+          episode: 379,
+          chapter: 487,
+          factions: ['rumbar-pirates'],
+          value: {
+            it: 'Aspetta ai Promontori Gemelli la sua ciurma di cinquant’anni fa, i Pirati Rumbar',
+            en: 'Waits at Twin Cape for his crew of fifty years ago, the Rumbar Pirates',
+          },
+        },
+        // The crew is buried, and Brook has joined another.
+        {
+          episode: 381,
+          chapter: 489,
+          value: {
+            it: 'Nessuna: sta ai Promontori Gemelli; un tempo con i Pirati Rumbar',
+            en: 'None: at Twin Cape; once with the Rumbar Pirates',
+          },
+        },
       ],
       origin: [{ episode: 62, value: { it: 'West Blue', en: 'West Blue' } }],
     },
@@ -887,8 +906,10 @@ export const alabasta: OnePieceSaga = {
             en: 'Keeper of the Twin Cape lighthouse',
           },
         },
+        // Rayleigh tells it at 400 / 506.
         {
           episode: 400,
+          chapter: 506,
           value: {
             it: 'Guardiano del faro dei Promontori Gemelli; un tempo medico di bordo dei Pirati di Roger',
             en: 'Keeper of the Twin Cape lighthouse; once ship’s doctor of the Roger Pirates',
@@ -2032,6 +2053,26 @@ export const alabasta: OnePieceSaga = {
             en: 'Whitebeard Pirates, second division commander',
           },
         },
+        // Sengoku names his first crew from the scaffold (#2014).
+        {
+          episode: 460,
+          chapter: 551,
+          factions: ['whitebeard-pirates', 'spade-pirates'],
+          value: {
+            it: 'Pirati di Barbabianca, comandante della seconda divisione; un tempo capitano dei Pirati di Picche',
+            en: 'Whitebeard Pirates, second division commander; once captain of the Spade Pirates',
+          },
+        },
+        // The flashback ends with his crew aboard Whitebeard's ship.
+        {
+          episode: 461,
+          chapter: 552,
+          factions: ['whitebeard-pirates'],
+          value: {
+            it: 'Pirati di Barbabianca, comandante della seconda divisione; un tempo capitano dei Pirati di Picche',
+            en: 'Whitebeard Pirates, second division commander; once captain of the Spade Pirates',
+          },
+        },
       ],
       origin: [
         {
@@ -2410,6 +2451,16 @@ export const alabasta: OnePieceSaga = {
           value: {
             it: 'Ha lasciato i Pirati di Cappello di Paglia',
             en: 'Left the Straw Hat Pirates',
+          },
+        },
+        // The flashback of Ohara: the scholars are dead at 278 / 398 (#2012).
+        {
+          episode: 275,
+          chapter: 392,
+          factions: ['scholars-of-ohara'],
+          value: {
+            it: 'Ha lasciato i Pirati di Cappello di Paglia; un tempo studiosa di Ohara',
+            en: 'Left the Straw Hat Pirates; once a scholar of Ohara',
           },
         },
         // Ch 398 p. 18 / ep 278: she tells Luffy she wants to live.

@@ -25,6 +25,9 @@ import {
 import { bookmarkAt } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 import { SKYPIEA_FACTIONS } from '~/test/skypieaFactions'
+import { SUMMIT_WAR_FACTIONS } from '~/test/summitWarFactions'
+import { THRILLER_BARK_FACTIONS } from '~/test/thrillerBarkFactions'
+import { WATER_SEVEN_FACTIONS } from '~/test/waterSevenFactions'
 
 import { factionIndex } from './factions.server'
 
@@ -78,6 +81,9 @@ const SAGAS: SagaFactionPins[] = [
   EAST_BLUE_FACTIONS,
   ALABASTA_FACTIONS,
   SKYPIEA_FACTIONS,
+  WATER_SEVEN_FACTIONS,
+  THRILLER_BARK_FACTIONS,
+  SUMMIT_WAR_FACTIONS,
 ]
 
 const GATES = [...FIRST_GATES, ...SAGAS.flatMap(({ gates }) => gates)]
@@ -146,7 +152,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
   ],
   'world-government': [
     ['magellan', [425], [530]],
-    ['kong', [889], [908]],
+    ['kong', [511], [594]],
     ['im', [889], [908]],
     ['s-shark', [1095], [1065]],
     ['vegapunk', [1096, 1142], [1066, 1108]],
@@ -175,7 +181,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['marco', [316, 890], [434, 909]],
     ['jozu', [463], [556]],
     ['atmos', [465], [556]],
-    ['vista', [], [561]],
+    ['vista', [462], [561]],
     ['blenheim', [482], [573]],
   ],
   'blackbeard-pirates': [
@@ -248,7 +254,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
   'thriller-bark-pirates': [
     ['perona', [349], [455]],
     ['absalom', [349, 917], [455, 925]],
-    ['gecko-moria', [349, 490], [455, 581]],
+    ['gecko-moria', [349], [455]],
   ],
   'supernovae': [
     ['monkey-d-luffy', [392], [498]],
@@ -271,7 +277,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
   'big-mom-pirates': [
     ['pekoms', [571], [653]],
     ['baron-tamago', [571], [653]],
-    ['capone-bege', [762, 843], [812, 872]],
+    ['capone-bege', [756, 843], [807, 872]],
     ['charlotte-pudding', [786], [831]],
     ['charlotte-linlin', [786], [831]],
     ['charlotte-brulee', [792], [834]],
@@ -299,7 +305,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['diamante', [632], [702]],
     ['senor-pink', [635], [711]],
     ['machvise', [635], [711]],
-    ['viola', [640, 660], [712, 728]],
+    ['violet', [640, 660], [712, 728]],
     ['jora', [644], [714]],
     ['pica', [652], [722]],
     ['gladius', [653], [723]],
@@ -480,6 +486,13 @@ describe('the factions of One Piece', () => {
       gates: [bookmarkAt('episode', 957), bookmarkAt('chapter', 956)],
       last: [bookmarkAt('episode', 1112), bookmarkAt('chapter', 1079)],
     },
+    {
+      id: 'boa-sandersonia',
+      on: 'kuja-pirates',
+      off: 'kuja-tribe',
+      gates: [bookmarkAt('episode', 410), bookmarkAt('chapter', 516)],
+      last: [bookmarkAt('episode', 411), bookmarkAt('chapter', 520)],
+    },
   ])('cover $id on $on, never on $off', ({ gates, id, last, off, on }) => {
     for (const bookmark of [null, ...gates, ...last]) {
       expect(coveredOn(archive, on, bookmark)).toContain(id)
@@ -497,6 +510,20 @@ describe('the factions of One Piece', () => {
     expect(coveredOn(archive, 'baroque-works', episode)).not.toContain('igaram')
     expect(coveredOn(archive, 'baroque-works', null)).toContain('igaram')
     expect(coveredOn(archive, 'alabasta-kingdom', null)).not.toContain('igaram')
+  })
+
+  // Their gate at 385 holds both steps in the manga, and one in the anime.
+  it('cover Oimo and Kashi on the giants’ page in chapters alone', () => {
+    const id = 'oimo-and-kashi'
+
+    for (const [bookmark, on, off] of [
+      [null, 'world-government', 'giant-warrior-pirates'],
+      [bookmarkAt('episode', 264), 'world-government', 'giant-warrior-pirates'],
+      [bookmarkAt('chapter', 384), 'giant-warrior-pirates', 'world-government'],
+    ] as const) {
+      expect(coveredOn(archive, on, bookmark)).toContain(id)
+      expect(coveredOn(archive, off, bookmark)).not.toContain(id)
+    }
   })
 
   it('are all listed with their members', () => {
