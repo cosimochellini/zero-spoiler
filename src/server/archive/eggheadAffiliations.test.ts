@@ -875,9 +875,7 @@ describe('the affiliations and roles of the characters Egghead’s groups touch'
   })
 
   it('call no Knight of God by the older Italian name', () => {
-    expect(JSON.stringify(archive.entities)).not.toMatch(
-      /cavalier[eia] di dio/iu,
-    )
+    expect(JSON.stringify(archive)).not.toMatch(/cavalier[eia] di dio/iu)
   })
 
   it.each(SUMMARIES)('say what %s is', (id, italian, english) => {
