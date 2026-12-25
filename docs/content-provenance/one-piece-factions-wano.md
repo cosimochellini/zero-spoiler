@@ -489,4 +489,7 @@ picture. That is due before #2008.
 - The covers of chapters 1146 and 1148, beyond their synopses: 1146 does not say
   who speaks, and the text of 1148 does not name Page One.
 - What the Italian dub says for the names marked "None" above.
+- "Paese di Wano": eight Italian titles of the saga's first seventy episodes say
+  "Paese di Wa" (891, 892, 894, 921, 928, 936, 959 and 960). The archive keeps
+  "Paese di Wano"; the owner has not ruled, and nothing is changed here.
 - The seven drawings: none was compared with a picture.
