@@ -1,15 +1,18 @@
 import { describe, expect, it } from 'vitest'
 
-import type { LocalizedText } from '~/data/types'
 import {
-  FACTION_UNITS,
-  type FactionUnit,
-  readerOf,
-} from '~/test/factionMembers'
+  END,
+  type Hidden,
+  hiddenCases,
+  lineAt,
+  lineCases,
+  linesOf,
+  textsOf,
+  type Timeline,
+} from '~/test/affiliationLines'
+import { FACTION_UNITS } from '~/test/factionMembers'
 import { recordIn } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
-
-import { factionMembers } from './factions.server'
 
 /**
  * Every step of the affiliations, roles and epithets #2017 dates, corrects or
@@ -20,16 +23,7 @@ import { factionMembers } from './factions.server'
 
 const { archive } = loadedSeries('one-piece')
 
-/** Null in the medium that does not tell the step. */
-type Stage = [
-  episode: null | number,
-  chapter: null | number,
-  italian: string,
-  english: string,
-]
-type Field = 'affiliation' | 'epithet' | 'role'
-
-const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
+const TIMELINES: Timeline[] = [
   [
     'shanks',
     'affiliation',
@@ -1443,7 +1437,7 @@ const SUMMARIES = [
  * What a character's own texts and groups must not say before the scene that
  * reveals it, and do say from there on: a second name, a master, a family.
  */
-const HIDDEN: [id: string, episode: number, chapter: number, said: RegExp][] = [
+const HIDDEN: Hidden[] = [
   ['kyoshiro', 976, 973, /Denjiro/u],
   ['denjiro', 976, 973, /Kyoshiro/u],
   ['komurasaki', 935, 938, /Hiyori|Kozuki/u],
@@ -1484,91 +1478,19 @@ const NEVER = [
   ['kuina', 'shimotsuki-family', /Shimotsuki family|famiglia Shimotsuki/iu],
 ] as const
 
-interface ToldLine {
-  gate: number
-  text: LocalizedText
-}
-
-/** The last bookmark of each medium. */
-const END = { episode: 1180, chapter: 1172 }
-
-/** The stages one medium tells, the last of those that share a gate. */
-function told(stages: Stage[], unit: FactionUnit): ToldLine[] {
-  const lines = new Map<number, LocalizedText>()
-
-  for (const [episode, chapter, italian, english] of stages) {
-    const gate = unit === 'episode' ? episode : chapter
-
-    if (gate !== null) {
-      lines.set(gate, { it: italian, en: english })
-    }
-  }
-
-  return [...lines].map(([gate, text]) => ({ gate, text }))
-}
-
-/** A character's current lines and group names, as one reader reads them. */
-function linesOf(id: string, unit: FactionUnit, count: number): string {
-  const reader = readerOf(archive, unit, count)
-  const record = recordIn(archive, id)
-  const groups = archive.entities
-    .filter((entity) => entity.kind === 'faction' && reader.sees(entity))
-    .filter((faction) => {
-      const { current, former } = factionMembers(faction, reader)
-      return [...current, ...former].some((member) => member.id === id)
-    })
-    .map(({ name }) => name)
-
-  return JSON.stringify([
-    archive.roleOf(reader, record),
-    archive.latestOf(reader, record, 'affiliation'),
-    archive.latestOf(reader, record, 'epithet'),
-    groups,
-  ])
-}
-
-const CASES = TIMELINES.flatMap(([id, field, stages]) =>
-  FACTION_UNITS.flatMap((unit) =>
-    told(stages, unit).map(({ gate, text }, index, all) => ({
-      before: all.at(index - 1)?.text,
-      field,
-      first: index === 0,
-      gate,
-      id,
-      text,
-      unit,
-      until: (all.at(index + 1)?.gate ?? END[unit] + 1) - 1,
-    })),
-  ),
-)
-
 describe('the affiliations and roles of the characters Wano’s groups touch', () => {
-  it.each(CASES)(
+  it.each(lineCases(TIMELINES))(
     'tell the $field of $id from $unit $gate to $until, not before',
-    ({ before, field, first, gate, id, text, unit, until }) => {
-      const record = recordIn(archive, id)
-      const at = (count: number): unknown => {
-        const reader = readerOf(archive, unit, count)
-        if (field !== 'role') {
-          return archive.latestOf(reader, record, field)
-        }
-
-        // A single role carries no date: it opens with the record.
-        return reader.sees(record) ? archive.roleOf(reader, record) : undefined
-      }
-
-      expect(at(gate - 1)).toStrictEqual(first ? undefined : before)
-      expect(at(gate)).toStrictEqual(text)
-      expect(at(until)).toStrictEqual(text)
+    ({ before, gate, text, until, ...line }) => {
+      expect(lineAt(line, gate - 1)).toStrictEqual(before)
+      expect(lineAt(line, gate)).toStrictEqual(text)
+      expect(lineAt(line, until)).toStrictEqual(text)
     },
   )
 
   it.each(CORRECTED)('call %s’s group “%s”', (id, said, gone) => {
-    const record = recordIn(archive, id)
-    const texts = JSON.stringify([record.summary, archive.dossierOf(record)])
-
-    expect(texts).toContain(said)
-    expect(texts).not.toContain(gone)
+    expect(textsOf(id)).toContain(said)
+    expect(textsOf(id)).not.toContain(gone)
   })
 
   it.each(SUMMARIES)('say what %s is', (id, italian, english) => {
@@ -1578,12 +1500,7 @@ describe('the affiliations and roles of the characters Wano’s groups touch', (
     })
   })
 
-  it.each(
-    HIDDEN.flatMap(([id, episode, chapter, said]) => [
-      { gate: episode, id, said, unit: 'episode' as const },
-      { gate: chapter, id, said, unit: 'chapter' as const },
-    ]),
-  )(
+  it.each(hiddenCases(HIDDEN))(
     'keep $said out of $id’s lines and groups until $unit $gate',
     ({ gate, id, said, unit }) => {
       expect(linesOf(id, unit, gate - 1)).not.toMatch(said)

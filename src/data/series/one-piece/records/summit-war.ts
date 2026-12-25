@@ -2064,6 +2064,36 @@ export const summitWar: OnePieceSaga = {
             en: 'Bonney Pirates, on Egghead',
           },
         },
+        // Her childhood in Sorbet, told in a flashback: chapter 1098, episode
+        // 1132, to chapter 1101, episode 1135, where she sails away.
+        {
+          episode: 1132,
+          chapter: 1098,
+          factions: ['bonney-pirates', 'sorbet-kingdom'],
+          value: {
+            it: 'Pirati di Bonney, capitana; cresciuta nel Regno di Sorbet',
+            en: 'Bonney Pirates, captain; raised in the Sorbet Kingdom',
+          },
+        },
+        {
+          episode: 1135,
+          chapter: 1101,
+          factions: ['bonney-pirates'],
+          value: {
+            it: 'Pirati di Bonney, capitana; cresciuta nel Regno di Sorbet',
+            en: 'Bonney Pirates, captain; raised in the Sorbet Kingdom',
+          },
+        },
+        // The feast on the giants’ ship, bound for Elbaph.
+        {
+          episode: 1155,
+          chapter: 1124,
+          factions: ['bonney-pirates'],
+          value: {
+            it: 'Pirati di Bonney, capitana; partita da Egghead con i giganti; cresciuta nel Regno di Sorbet',
+            en: 'Bonney Pirates, captain; left Egghead with the giants; raised in the Sorbet Kingdom',
+          },
+        },
       ],
       origin: [{ episode: 392, value: { it: 'South Blue', en: 'South Blue' } }],
       epithet: [
@@ -2135,7 +2165,21 @@ export const summitWar: OnePieceSaga = {
         ...fishManIslandChronicles.sentomaru,
         ...eggheadChronicles.sentomaru,
       ],
-      role: { it: 'Guardia del corpo', en: 'Bodyguard' },
+      role: [
+        {
+          episode: 403,
+          chapter: 511,
+          value: { it: 'Guardia del corpo', en: 'Bodyguard' },
+        },
+        {
+          episode: 1142,
+          chapter: 1108,
+          value: {
+            it: 'Un tempo guardia del corpo del dottor Vegapunk',
+            en: 'Once Dr. Vegapunk’s bodyguard',
+          },
+        },
+      ],
       log: {
         it: 'All’inizio non vuole dire chi è, poi si lascia sfuggire il nome, e si vanta di avere la difesa più solida del mondo. Porta un’ascia enorme sulla schiena e una cintura da lottatore, e risponde alle domande con una scortesia che sembra studiata. Comanda i giganti corazzati che camminano fra le mangrovie, e li chiama con un ordine secco.',
         en: 'At first he will not say who he is, then lets his name slip, and he boasts of having the sturdiest defence in the world. A huge axe rides on his back above a wrestler’s belt, and he answers questions with a rudeness that seems rehearsed. He commands the armoured giants walking the mangroves, and calls them with a single flat order.',
@@ -2179,6 +2223,24 @@ export const summitWar: OnePieceSaga = {
           value: {
             it: 'Al comando dei serafini a Egghead, dalla parte del dottor Vegapunk',
             en: 'In command of the Seraphim at Egghead, on Dr. Vegapunk’s side',
+          },
+        },
+        // Kizaru beats him and takes his authority chip.
+        {
+          episode: 1125,
+          chapter: 1091,
+          value: {
+            it: 'Dalla parte del dottor Vegapunk; un tempo nella Marina',
+            en: 'On Dr. Vegapunk’s side; once of the Marines',
+          },
+        },
+        // Vegapunk dies.
+        {
+          episode: 1142,
+          chapter: 1108,
+          value: {
+            it: 'Un tempo guardia del corpo del dottor Vegapunk; un tempo nella Marina',
+            en: 'Once Dr. Vegapunk’s bodyguard; once of the Marines',
           },
         },
       ],

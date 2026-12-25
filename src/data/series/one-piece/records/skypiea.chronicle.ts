@@ -145,6 +145,7 @@ export const skypieaChronicles = {
     },
     {
       episode: 1137,
+      chapter: 1103,
       value: {
         title: { it: 'Un pugno a un Anziano', en: 'A punch for an Elder' },
         body: {

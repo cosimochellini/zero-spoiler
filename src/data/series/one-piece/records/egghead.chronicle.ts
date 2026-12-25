@@ -426,7 +426,7 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'L’esecuzione', en: 'The execution' },
         body: {
-          it: 'A Mary Geoise [[donquixote-mjosgard|Myosgard]] è stato giustiziato per aver difeso la famiglia reale del Regno di Ryugu contro un altro Nobile Mondiale. A eseguire la condanna è stato San Figarland Garling, comandante supremo dei Cavalieri di Dio. Intanto i Draghi Celesti si lamentano perché il cibo sta finendo.',
+          it: 'A Mary Geoise [[donquixote-mjosgard|Myosgard]] è stato giustiziato per aver difeso la famiglia reale del Regno di Ryugu contro un altro Nobile Mondiale. A eseguire la condanna è stato San Figarland Garling, comandante supremo dei Cavalieri divini. Intanto i Draghi Celesti si lamentano perché il cibo sta finendo.',
           en: 'At Mary Geoise, [[donquixote-mjosgard|Mjosgard]] has been executed for standing up for the royal family of the Ryugu Kingdom against another World Noble. The man who carried out the execution is Saint Figarland Garling, Supreme Commander of the Knights of God. Meanwhile the Celestial Dragons are complaining that their food is running out.',
         },
       },
@@ -588,8 +588,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'L’arrivo di Alpha', en: 'Alpha arrives' },
         body: {
-          it: 'Dopo sei mesi nel laboratorio di [[vegapunk|Vegapunk]], la cura di [[jewelry-bonney|Bonney]] è conclusa, e su richiesta di [[bartholomew-kuma|Kuma]] la bambina torna alla chiesa di Sorbet per finire di guarire. Lì rimane un’infermiera, Alpha, a sorvegliarla. Le condizioni sono di San [[jaygarcia-saturn|Saturn]]: il Governo Mondiale tiene la bambina in suo potere, e se Kuma verrà meno ai patti lei diventerà una schiava.',
-          en: 'After six months in [[vegapunk|Vegapunk]]’s laboratory, [[jewelry-bonney|Bonney]]’s treatment is over, and at [[bartholomew-kuma|Kuma]]’s request she goes back to the church in Sorbet to finish recovering. A nurse, Alpha, stays there to watch over her. The terms are Saint [[jaygarcia-saturn|Saturn]]’s: the World Government keeps the girl in its hands, and if Kuma breaks his side of the deal, she will be made a slave.',
+          it: 'Dopo sei mesi nel laboratorio di [[vegapunk|Vegapunk]], la cura di [[jewelry-bonney|Bonney]] è conclusa, e su richiesta di [[bartholomew-kuma|Kuma]] la bambina torna alla chiesa di Sorbet per finire di guarire. Lì rimane un’infermiera, Alpha, a prendersi cura di lei. Le condizioni sono di San [[jaygarcia-saturn|Saturn]]: il Governo Mondiale tiene la bambina in suo potere, e se Kuma verrà meno ai patti lei diventerà una schiava.',
+          en: 'After six months in [[vegapunk|Vegapunk]]’s laboratory, [[jewelry-bonney|Bonney]]’s treatment is over, and at [[bartholomew-kuma|Kuma]]’s request she goes back to the church in Sorbet to finish recovering. A nurse, Alpha, stays there to look after her. The terms are Saint [[jaygarcia-saturn|Saturn]]’s: the World Government keeps the girl in its hands, and if Kuma breaks his side of the deal, she will be made a slave.',
         },
       },
     },

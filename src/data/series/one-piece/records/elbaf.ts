@@ -13,7 +13,7 @@ import type { OnePieceSaga } from './saga'
 // The origin the archive gives every giant, Dorry and Brogy first.
 const ELBAF = { it: 'Erbaf', en: 'Elbaph' }
 
-const KNIGHTS = { it: 'Cavalieri di Dio', en: 'Knights of God' }
+const KNIGHTS = { it: 'Cavalieri divini', en: 'Knights of God' }
 
 const KNIGHT_ROLE = { it: 'Cavaliere di Dio', en: 'Knight of God' }
 
@@ -240,7 +240,7 @@ export const elbaf: OnePieceSaga = {
       revealedAtChapter: 1137,
       name: { it: 'Figarland Shamrock', en: 'Figarland Shamrock' },
       summary: {
-        it: 'San Figarland Shamrock, comandante dei Cavalieri di Dio, un Drago Celeste con una spada al fianco, che dà gli ordini agli altri cavalieri.',
+        it: 'San Figarland Shamrock, comandante dei Cavalieri divini, un Drago Celeste con una spada al fianco, che dà gli ordini agli altri cavalieri.',
         en: 'Saint Figarland Shamrock, Commander of the Knights of God, a Celestial Dragon with a sword at his hip, who gives the other knights their orders.',
       },
       visual: { art: 'figarland-shamrock', tint: 'red' },
@@ -588,11 +588,11 @@ export const elbaf: OnePieceSaga = {
     'figarland-shamrock': {
       relationships: elbafRelationships['figarland-shamrock'],
       role: {
-        it: 'Comandante dei Cavalieri di Dio',
+        it: 'Comandante dei Cavalieri divini',
         en: 'Commander of the Knights of God',
       },
       log: {
-        it: 'È San Figarland Shamrock, un Drago Celeste che comanda i Cavalieri di Dio, arrivato su Erbaf insieme a Gunko. Porta una spada al fianco e parla con la calma di chi non ha mai dovuto chiedere il permesso. Gli ordini che i cavalieri eseguono su Erbaf vengono da lui.',
+        it: 'È San Figarland Shamrock, un Drago Celeste che comanda i Cavalieri divini, arrivato su Erbaf insieme a Gunko. Porta una spada al fianco e parla con la calma di chi non ha mai dovuto chiedere il permesso. Gli ordini che i cavalieri eseguono su Erbaf vengono da lui.',
         en: 'He is Saint Figarland Shamrock, a Celestial Dragon who commands the Knights of God, come to Elbaph together with Gunko. He wears a sword at his hip and speaks with the calm of someone who has never needed permission. The orders the knights carry out on Elbaph come from him.',
       },
       status: [{ episode: 1167, value: 'alive' }],
@@ -600,7 +600,7 @@ export const elbaf: OnePieceSaga = {
         {
           episode: 1167,
           value: {
-            it: 'Cavalieri di Dio, comandante',
+            it: 'Cavalieri divini, comandante',
             en: 'Knights of God, commander',
           },
         },

@@ -113,7 +113,7 @@ export const elbafChronicles = {
           en: 'An idol who turned him away',
         },
         body: {
-          it: 'Quando il cibo è pronto, Loki dice al gruppo di [[monkey-d-luffy|Rufy]] che a ridurlo così sono stati i Cavalieri di Dio. Non dirà altro di sé finché non gli tolgono l’ultima manetta, ma quando sente che Rufy cerca [[shanks|Shanks]] gli dice di capire cosa vuol dire. Da ragazzo anche lui venerava un pirata, e quello si rifiutò di portarlo con sé. Lo sfidò a duello e ne uscì massacrato.',
+          it: 'Quando il cibo è pronto, Loki dice al gruppo di [[monkey-d-luffy|Rufy]] che a ridurlo così sono stati i Cavalieri divini. Non dirà altro di sé finché non gli tolgono l’ultima manetta, ma quando sente che Rufy cerca [[shanks|Shanks]] gli dice di capire cosa vuol dire. Da ragazzo anche lui venerava un pirata, e quello si rifiutò di portarlo con sé. Lo sfidò a duello e ne uscì massacrato.',
           en: 'Once the food is ready, Loki tells [[monkey-d-luffy|Luffy]]’s group that it was the Knights of God who left him in this state. He will say nothing more about himself until the last cuff comes off, but when he hears that Luffy is looking for [[shanks|Shanks]] he says he understands. As a boy he worshipped a pirate too, and the man refused to take him along. He challenged him to a fight and was badly beaten.',
         },
       },
@@ -137,7 +137,7 @@ export const elbafChronicles = {
       value: {
         title: { it: 'Il preside è battuto', en: 'The principal is beaten' },
         body: {
-          it: '[[rimoshifu-killingham|Killingham]], uno dei Cavalieri di Dio, sconfigge Kiba e [[ange|Ange]], e blocca Ange con il suo potere. Poi si impadronisce della rete di lumacofoni con cui Erbaf comunica. Ogni villaggio e ogni struttura importante ne ha uno, e da lì una sola voce può arrivare in tutto il paese. Killingham dice a Sommers di parlare nel lumacofono.',
+          it: '[[rimoshifu-killingham|Killingham]], uno dei Cavalieri divini, sconfigge Kiba e [[ange|Ange]], e blocca Ange con il suo potere. Poi si impadronisce della rete di lumacofoni con cui Erbaf comunica. Ogni villaggio e ogni struttura importante ne ha uno, e da lì una sola voce può arrivare in tutto il paese. Killingham dice a Sommers di parlare nel lumacofono.',
           en: '[[rimoshifu-killingham|Killingham]], one of the Knights of God, defeats Kiba and [[ange|Ange]], and holds Ange still with his power. Then he takes over the Den Den Mushi system Elbaph uses to communicate. Every village and important facility has one, so a single voice can now reach the whole country. Killingham tells Sommers to speak into the Den Den Mushi.',
         },
       },
@@ -150,7 +150,7 @@ export const elbafChronicles = {
       value: {
         title: { it: 'Unisciti ai Cavalieri', en: 'Join the Knights' },
         body: {
-          it: 'Due intrusi raggiungono [[loki|Loki]] e gli chiedono di unirsi ai Cavalieri di Dio. Lui ride loro in faccia e risponde che è ancora no: non intende sprecare l’unica vita che ha riducendosi a spazzatura. Gunko, che si dichiara una Cavaliera di Dio, vuole ucciderlo per l’insolenza, ma il suo compagno le dice di non precipitarsi. Loki le scaglia contro un lupo gigante, e lei lo uccide senza fatica. Aveva già messo fuori combattimento le due guardie del castello.',
+          it: 'Due intrusi raggiungono [[loki|Loki]] e gli chiedono di unirsi ai Cavalieri divini. Lui ride loro in faccia e risponde che è ancora no: non intende sprecare l’unica vita che ha riducendosi a spazzatura. Gunko, che si dichiara una Cavaliera di Dio, vuole ucciderlo per l’insolenza, ma il suo compagno le dice di non precipitarsi. Loki le scaglia contro un lupo gigante, e lei lo uccide senza fatica. Aveva già messo fuori combattimento le due guardie del castello.',
           en: 'Two intruders reach [[loki|Loki]] and ask him to join the Knights of God. He laughs in their faces and tells them his answer is still no: he will not waste his one life as trash. Gunko, who says she is a Knight of God, wants to kill him for his insolence, but her companion tells her not to jump the gun. Loki sets a giant wolf on her, and she kills it with ease. She has already put the castle’s two guards out of action.',
         },
       },
@@ -164,7 +164,7 @@ export const elbafChronicles = {
           en: 'Two knights instead of one',
         },
         body: {
-          it: 'Nel Regno del Sole, [[figarland-shamrock|Shamrock]] e Gunko atterrano tra i rami dell’albero su un uccello fatto di frecce, che alcuni bambini della Scuola Walrus vedono passare. Gunko apre un cerchio magico per chiamare un rinforzo, ma ne escono due altri Cavalieri di Dio. Nessuno dei due si aspettava di essere evocato. Dicono a Shamrock che lo vogliono di nuovo a Marijoa, dove da un po’ tutto va a rotoli. Shamrock dà ai tre i loro ordini: prendere i bambini dei giganti e trasformare tutto in un gioco.',
+          it: 'Nel Regno del Sole, [[figarland-shamrock|Shamrock]] e Gunko atterrano tra i rami dell’albero su un uccello fatto di frecce, che alcuni bambini della Scuola Walrus vedono passare. Gunko apre un cerchio magico per chiamare un rinforzo, ma ne escono due altri Cavalieri divini. Nessuno dei due si aspettava di essere evocato. Dicono a Shamrock che lo vogliono di nuovo a Marijoa, dove da un po’ tutto va a rotoli. Shamrock dà ai tre i loro ordini: prendere i bambini dei giganti e trasformare tutto in un gioco.',
           en: 'In the Sun World, [[figarland-shamrock|Shamrock]] and Gunko land on the tree’s branches on a bird made of arrows, which some of the Walrus School children see fly past. Gunko opens a magic circle to call in a reinforcement, but two other Knights of God come through it. Neither expected to be summoned. They tell Shamrock that he is wanted back at Mary Geoise, where everything has been falling apart. Shamrock gives the three of them their orders: take the giants’ children and make a game of it.',
         },
       },
@@ -235,7 +235,7 @@ export const elbafChronicles = {
       value: {
         title: { it: 'Le richieste di Sommers', en: 'Sommers’s demands' },
         body: {
-          it: 'Sommers parla a tutta Erbaf attraverso la rete di lumacofoni dell’isola. Dice di essere uno dei Cavalieri di Dio di Marijoa, che dietro quello che sta succedendo ci sono loro, e che tengono in ostaggio dieci bambini dei giganti, mentre [[jaguar-d-saul|Sauro]] è ferito gravemente per aver tentato di fermarli. [[ange|Ange]] deve leggere i nomi dei bambini perché i genitori li sappiano. Poi Sommers si rivolge a [[jarul|Jarl]], che guida i giganti ora che non hanno un re, e gli ordina di distruggere la scuola e la biblioteca. Ange risponde che sono entrambe sacre, e Sommers le dice di calmarsi.',
+          it: 'Sommers parla a tutta Erbaf attraverso la rete di lumacofoni dell’isola. Dice di essere uno dei Cavalieri divini di Marijoa, che dietro quello che sta succedendo ci sono loro, e che tengono in ostaggio dieci bambini dei giganti, mentre [[jaguar-d-saul|Sauro]] è ferito gravemente per aver tentato di fermarli. [[ange|Ange]] deve leggere i nomi dei bambini perché i genitori li sappiano. Poi Sommers si rivolge a [[jarul|Jarl]], che guida i giganti ora che non hanno un re, e gli ordina di distruggere la scuola e la biblioteca. Ange risponde che sono entrambe sacre, e Sommers le dice di calmarsi.',
           en: 'Sommers speaks to all of Elbaph over its own Den Den Mushi system. He says he is one of the Knights of God from Mary Geoise, that the knights are behind what is happening, and that they hold ten of the giants’ children, while [[jaguar-d-saul|Saul]] is badly hurt for trying to stop them. [[ange|Ange]] is made to read out the children’s names so their parents know. Sommers then turns to [[jarul|Jarul]], who leads the giants now that they have no king, and orders him to destroy the school and the library. Ange answers that both are sacred, and Sommers tells her to calm down.',
         },
       },
