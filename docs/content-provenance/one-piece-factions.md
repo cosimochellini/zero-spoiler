@@ -4,8 +4,8 @@ The 31 records in `src/data/series/one-piece/records/factions.ts`: every group
 of `src/i18n/dictionaries/one-piece/factions.ts` but `independent`. Read through
 the English One Piece MediaWiki API at the revisions linked below, on
 2026-12-25. No manga page, anime frame, subtitle or transcript was viewed: a
-synopsis says what is told in a scene, seldom the exact words. The drawings are
-#2007, and the pages open in #2008.
+synopsis says what is told in a scene, seldom the exact words. The pages open in
+#2008.
 
 ## Decisions (orchestrator, 2026-12-25)
 
@@ -706,8 +706,65 @@ Nekomamushi's voyage with Roger (told at 820).
 
 ## Drawings
 
-None yet (#2007). `src/data/series/one-piece/art/factions.ts` holds an empty
-drawing per faction so the records have an id to point at.
+One object or emblem each, in `src/data/series/one-piece/art/factions.ts`
+(#2007). Nothing in the first drawing is shown later than the record's gate: an
+emblem first seen after it is a dated stage. No faces, no lettering, and no
+member's mark on the Emperors, the Warlords, the Supernovas and Cipher Pol 9.
+The shapes come from the wiki's text and its source notes, and from descriptions
+of its infobox pictures; no frame or page was copied. "Seen" is episode /
+chapter. A grade of B is legible at tile size and leans on the name.
+
+| Faction                            | Object                                |              Seen | Wiki file or section                                       | Grade |
+| ---------------------------------- | ------------------------------------- | ----------------: | ---------------------------------------------------------- | ----- |
+| Red Hair Pirates                   | The flag                              |             4 / 1 | Red Hair Pirates' Original Jolly Roger                     | A     |
+| Marines                            | Uniform shirt with the gull           |             1 / 3 | Marines, infobox                                           | A     |
+| Straw Hat Pirates                  | Hat on three swords                   |             3 / 6 | —                                                          | B     |
+| Buggy Pirates                      | The flag                              |             5 / 9 | Buggy Pirates, Jolly Roger                                 | A     |
+| Seven Warlords of the Sea          | Seven shadows                         |           31 / 69 | Shadowed Seven Warlords of the Sea.png                     | B     |
+| World Government                   | Scaffold and the executioners' swords |           52 / 98 | Loguetown Execution Platform.png                           | B     |
+| Baroque Works                      | Tankard before two pistols            |          64 / 107 | —                                                          | B     |
+| Kingdom of Alabasta                | Princess on her duck                  |          65 / 110 | —                                                          | B     |
+| Whitebeard Pirates                 | The flag, as on Ace's back            |          94 / 157 | Whitebeard Pirates, Jolly Roger                            | A     |
+| Blackbeard Pirates                 | Pie, apple and rifle                  | 146–151 / 222–234 | —                                                          | B     |
+| Galley-La Company                  | Hull and crane                        |         230 / 324 | Dock 1 Infobox.png, Galley-La Company Infobox.png          | A     |
+| Cipher Pol 9                       | Bull and skull masks                  | 243–244 / 343–345 | —                                                          | B     |
+| Five Elders                        | Armchair, papers, Den Den Mushi       |         277 / 395 | Five Elders Listening to Clover.png, Room of Authority.png | B     |
+| Emperors                           | Chart with four ships                 |         314 / 432 | Garp Speaks About the Four Emperors.png                    | B     |
+| Revolutionary Army                 | Fallen crown                          |         314 / 432 | —                                                          | B     |
+| Thriller Bark Pirates              | The flag                              |         343 / 449 | Thriller Bark's Jolly Roger.png                            | A     |
+| Supernovas                         | Eleven blank posters                  |         392 / 498 | —                                                          | B     |
+| Kuja Pirates                       | The flag                              |  410 or 415 / 516 | Kuja Pirates, Jolly Roger                                  | A     |
+| Big Mom Pirates                    | The flag                              |         571 / 651 | Big Mom Pirates, Jolly Roger                               | A     |
+| Punk Hazard laboratory             | Protective suit                       |         580 / 656 | Punk Hazard Hazmat Men.png                                 | A     |
+| Donquixote Pirates                 | The flag                              |         151 / 223 | Donquixote Pirates' Jolly Roger.png                        | A     |
+| Cipher Pol 0                       | White top hat and mask                |         635 / 705 | CP0 Infobox.png                                            | A     |
+| Tontatta Kingdom                   | Round houses under flowers            |         641 / 711 | Tontatta Kingdom Infobox.png                               | A     |
+| Beasts Pirates                     | The flag                              |         739 / 795 | Beasts Pirates' Jolly Roger.png                            | A     |
+| Straw Hat Grand Fleet              | Seven cups and a large one            |         745 / 800 | Straw Hat Grand Fleet.png                                  | A     |
+| Kozuki family                      | Samurai from behind                   |         767 / 816 | —                                                          | B     |
+| Ninja-Pirate-Mink-Samurai Alliance | Star, cutlass, paw and sword          |         772 / 820 | The name itself                                            | B     |
+| Nine Red Scabbards                 | Nine sheathed swords                  |         927 / 932 | The name itself                                            | A     |
+| Kurozumi family                    | The crest                             |         892 / 909 | Kurozumi Family, Crest                                     | A     |
+| Cross Guild                        | Captain's hat, hook and black sword   |       1083 / 1056 | —                                                          | B     |
+| Knights of God                     | Armoured knight from behind           |       1117 / 1083 | Knights of God Infobox.png                                 | B     |
+
+Stages:
+
+| Faction                            | Object                    |      From | Grade |
+| ---------------------------------- | ------------------------- | --------: | ----- |
+| Straw Hat Pirates                  | The flag                  |   18 / 42 | A     |
+| World Government                   | The flag                  | 278 / 398 | A     |
+| Baroque Works                      | Winged skull              |  95 / 159 | A     |
+| Kingdom of Alabasta                | The flag                  |  79 / 130 | A     |
+| Blackbeard Pirates                 | The flag                  | 152 / 235 | A     |
+| Revolutionary Army                 | The flag                  | 880 / 904 | A     |
+| Kozuki family                      | The crest on a bared back | 768 / 817 | A     |
+| Ninja-Pirate-Mink-Samurai Alliance | Crescent on an ankle      | 911 / 920 | B     |
+
+The Cross Guild's own mark is not a stage: it was made public in March 2024,
+outside the story. The plain triangular flag of the Revolutionary Army (510
+/ 593) is not drawn, and the Red Hair Pirates' later flag is left for a check of
+the frame.
 
 ## Unverified
 
