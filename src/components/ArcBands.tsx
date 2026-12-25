@@ -3,7 +3,7 @@ import type { ReactElement } from 'react'
 
 import {
   CharacterChronicle,
-  type CharacterChronicleProps,
+  type LoadRest,
 } from '~/components/CharacterChronicle'
 import {
   type BandTitles,
@@ -22,7 +22,7 @@ import { space } from '~/styles/tokens.stylex'
 export interface ArcBandsProps {
   bands: Bands
   /** Asks the server for the reached stories the page left out. */
-  loadStories?: CharacterChronicleProps['loadRest']
+  loadStories?: LoadRest
 }
 
 /**
