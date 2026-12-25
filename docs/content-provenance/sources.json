@@ -602,6 +602,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2133504",
       "contentSha256": "c3c262e66d8a7e495ec7a4c1d086a5268f6961622d9745319d103ee1e03b2bde"
     },
+    "en-Buccaneers.json": {
+      "locale": "en",
+      "title": "Buccaneers",
+      "revision": 2125376,
+      "revisionDate": "2026-07-13T14:14:54Z",
+      "url": "https://onepiece.fandom.com/wiki/Buccaneers",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2125376",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2125376",
+      "contentSha256": "070013d85de99b53a29043e9e73e729fdce0613ddfb63ba597bb4a68937f7b4c"
+    },
     "en-Buckingham_Stussy-821.json": {
       "locale": "en",
       "title": "Buckingham Stussy",
@@ -661,6 +671,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2133809",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2133809",
       "contentSha256": "4c4797a4ba250498f58610d3783cde8a8ce0d5adf1acf82afc94c18171a2a215"
+    },
+    "en-CP8.json": {
+      "locale": "en",
+      "title": "CP8",
+      "revision": 2114123,
+      "revisionDate": "2026-04-28T00:21:12Z",
+      "url": "https://onepiece.fandom.com/wiki/CP8",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2114123",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2114123",
+      "contentSha256": "d58a8c742375aecce6ecdbe258db35125bd3721563785f5f2e283a30e58e32c1"
     },
     "en-CP9.json": {
       "locale": "en",
@@ -18102,6 +18122,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2088269",
       "contentSha256": "e110594a6a5b6d277743bc9bb2f957ccbd2936fec73f20594c4c789f67bd7d9c"
     },
+    "en-MADS.json": {
+      "locale": "en",
+      "title": "MADS",
+      "revision": 2139707,
+      "revisionDate": "2026-12-04T17:54:04Z",
+      "url": "https://onepiece.fandom.com/wiki/MADS",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2139707",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2139707",
+      "contentSha256": "e3f4f52b14d3c72755a6519ec28cbd1718c4fd0b8f8a1ba2b2cad92e842a7a82"
+    },
     "en-Macro_Pirates.json": {
       "locale": "en",
       "title": "Macro Pirates",
@@ -18772,6 +18802,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2127561",
       "contentSha256": "6cb74a687e4a66683d65360a706f55c75ddebb28b13039bb454b163ed4613fb3"
     },
+    "en-Pacifista.json": {
+      "locale": "en",
+      "title": "Pacifista",
+      "revision": 2140035,
+      "revisionDate": "2026-12-06T20:19:05Z",
+      "url": "https://onepiece.fandom.com/wiki/Pacifista",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2140035",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2140035",
+      "contentSha256": "24ec242c0866c8a296227c2b291c64c3307e73023b7f1fc8007bec934fb93e18"
+    },
     "en-Page_One.json": {
       "locale": "en",
       "title": "Page One",
@@ -19272,6 +19312,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2116354",
       "contentSha256": "79b1f527a3292b67d5f4050ee217215ceb5285c37af352b6ae965fdf258e4dfc"
     },
+    "en-SSG.json": {
+      "locale": "en",
+      "title": "SSG",
+      "revision": 2134712,
+      "revisionDate": "2026-10-04T18:39:19Z",
+      "url": "https://onepiece.fandom.com/wiki/SSG",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2134712",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2134712",
+      "contentSha256": "bc56adf3572d325bc74c7c54e3939ef831a2d9bb72ff79e3036c1588f6dbeb4c"
+    },
     "en-SWORD.json": {
       "locale": "en",
       "title": "SWORD",
@@ -19651,6 +19701,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2088309",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2088309",
       "contentSha256": "23306f65c646dedb636ea36b445704a85cd924ef71251333c2cdfe65587207a5"
+    },
+    "en-Sorbet_Kingdom.json": {
+      "locale": "en",
+      "title": "Sorbet Kingdom",
+      "revision": 2142319,
+      "revisionDate": "2026-12-23T03:52:39Z",
+      "url": "https://onepiece.fandom.com/wiki/Sorbet_Kingdom",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2142319",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2142319",
+      "contentSha256": "0cfecf48418acfad84c56c2f1a5c70d068a5a83673071669f7b8834f74a1719b"
     },
     "en-Spade_Pirates.json": {
       "locale": "en",

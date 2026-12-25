@@ -1028,7 +1028,7 @@ export const skypiea: OnePieceSaga = {
         {
           episode: 1130,
           chapter: 1096,
-          factions: ['independent', 'sorbet-kingdom'],
+          factions: ['sorbet-kingdom'],
           value: KUMA_FREED,
         },
         {

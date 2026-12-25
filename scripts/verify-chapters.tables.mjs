@@ -57,6 +57,10 @@ export const TITLES = {
     'funk-brothers': 'Kelly Funk',
     // The Wano saga's (#2017).
     'hyogoro-family': 'Hyougoro Family',
+    // The Egghead saga's (#2018). NEO MADS is on the page of the group before it.
+    'cp8': 'CP8',
+    'neo-mads': 'MADS',
+    'ssg': 'SSG',
   },
   'hunter-x-hunter': {
     'beans': 'Mamen Beans',
