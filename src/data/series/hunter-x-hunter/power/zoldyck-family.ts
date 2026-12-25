@@ -54,7 +54,7 @@ export const ZOLDYCK_FAMILY: PowerBody<HunterVocabulary> = {
       ...ESTATE,
       value: {
         en: 'A family of assassins who live on a mountain, behind a great gate. Only someone strong enough can open it, and the beast on guard there obeys the family alone.',
-        it: 'Una famiglia di assassini che vive su una montagna, dietro un grande cancello. Solo chi è abbastanza forte riesce ad aprirlo, e la bestia che fa la guardia ubbidisce soltanto alla famiglia.',
+        it: 'Una famiglia di assassini che vive su una montagna, dietro un grande cancello. Solo chi è abbastanza forte riesce ad aprirlo, e la bestia che fa la guardia obbedisce soltanto alla famiglia.',
       },
     },
   ],

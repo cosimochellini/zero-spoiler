@@ -73,8 +73,8 @@ export const PHANTOM_TROUPE: PowerBody<HunterVocabulary> = {
       chapter: 2,
       episode: 1,
       value: {
-        en: 'A group that wiped out an entire clan. A young man from that clan sets out to become a Hunter and catch them.',
-        it: 'Un gruppo che ha sterminato un intero clan. Un ragazzo di quel clan parte per diventare Hunter e catturare i responsabili.',
+        en: 'A group that wiped out a young man’s clan. He sets out to become a Hunter and catch them.',
+        it: 'Un gruppo che ha sterminato il clan di un ragazzo, che parte per diventare Hunter e catturare i responsabili.',
       },
     },
     // The count, which no source confirms the anime says: the manga's alone.
