@@ -78,7 +78,7 @@ export const SKYPIEA_GROUPS: OnePieceEntity[] = [
     revealedAtEpisode: 163,
     revealedAtChapter: 249,
     name: { it: 'Shandia', en: 'Shandia' },
-    // Gan Fall tells the Straw Hats of them, in chapter 248 too.
+    // Gan Fall tells Conis and Pagaya of them, in chapter 248 too.
     nameSaidAt: 162,
     summary: {
       it: 'Il popolo di Wiper. Vive in un villaggio nascosto tra le nuvole, e i suoi guerrieri si oppongono al Dio di Skypiea.',
@@ -94,8 +94,8 @@ export const SKYPIEA_GROUPS: OnePieceEntity[] = [
     revealedAtChapter: 264,
     name: { it: 'Guerrieri di Ener', en: 'God’s Army' },
     summary: {
-      it: 'L’esercito di Ener: i suoi sacerdoti e i guerrieri sacri, comandati da Yama. Dopo due ore di battaglia ne restano in piedi tredici.',
-      en: 'Enel’s army: his priests, and the Divine Soldiers that Yama commands. After two hours of battle thirteen of them are still standing.',
+      it: 'L’esercito di Ener: i suoi sacerdoti e i guerrieri sacri, comandati da Yama. Dopo due ore di battaglia ne restano in piedi tredici, Ener compreso.',
+      en: 'Enel’s army: his priests, and the Divine Soldiers that Yama commands. After two hours of battle thirteen are left standing, Enel included.',
     },
     visual: { art: 'gods-army', tint: 'violet' },
   },

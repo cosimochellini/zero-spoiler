@@ -20,7 +20,7 @@ synopsis seldom gives the exact words.
   Alliance stays "Alleanza Saruyama": its page
   [Coalizione della montagna delle scimmie](https://onepiece.fandom.com/it/index.php?oldid=367456)
   gives no name from the Italian edition.
-- Gedatsu has no tag: he falls a chapter before the army is named.
+- Gedatsu has no tag: he falls before the army's record opens, at 173 / 264.
 - Bellamy is in the Donquixote Pirates from 635 / 706 to 746 / 801.
 - Doflamingo is tagged with his crew from its own gate, 618 / 692, and not
   from 632. The step belongs to Dressrosa (#2016), his record to this saga.
@@ -211,11 +211,14 @@ Army, so none of them is covered there.
   [Chapter 915](https://onepiece.fandom.com/index.php?oldid=2021989). His bounty
   of 195 million is pinned at chapter 706.
 - Doflamingo: his crew at 618 / 692. King of Dressrosa stays at 632, pinned at
-  chapter 702.
+  chapter 702. He is called king at 629 / 700, on the day of the false news that
+  he had resigned, so the step is held to the colosseum.
 - Enel: "God of Skypiea, head of God’s Army" at 173 / 264.
 - Satori, Shura, Ohm and Yama: the army at 173 / 264, and "Former priest of
   Enel" or "Former commander of the Divine Soldiers" at 193 / 300, in role and
   affiliation. They were current for good.
+- Yama's first story: Robin asks him if he is one of the god's soldiers, not of
+  "God’s army", a name that opens later.
 - Fuza and Holy: the army at 173 / 264, and their masters alone at 193 / 300.
 - Gedatsu: "Former priest of Enel, fallen to the Blue Sea" at 172 / 263. For
   chapter readers he is alive at 316 and settled at 319, two covers
@@ -232,24 +235,24 @@ In `src/data/series/one-piece/art/skypiea.factions.ts`, from the wiki's text and
 from descriptions of its pictures; no picture was copied. "Seen" is episode /
 chapter.
 
-| Faction           | Object                                           |      Seen | Wiki file or section                |
-| ----------------- | ------------------------------------------------ | --------: | ----------------------------------- |
-| Masira Pirates    | The flag: a monkey’s head before crossed bananas | 144 / 219 | Masira Pirates' Jolly Roger.png     |
-| Bellamy Pirates   | The flag: lips and a tongue over crossed bones   | 146 / 223 | Bellamy Pirates' Jolly Roger.png    |
-| Shoujou Pirates   | The flag: an ape’s skull with green hair         | 147 / 226 | Shoujou Pirates' Jolly Roger.png    |
-| Saruyama Alliance | Masira’s and Shoujou’s ships, side by side       | 147 / 226 | Victory Hunter and Utan Sonar, text |
-| White Berets      | The uniform: beret and cloud-print trousers      | 155 / 241 | God Guardians Infobox.png, text     |
-| Shandia           | A grass skirt and a pair of shooters             | 153 / 237 | Shooter and Wyper, text             |
-| God’s Army        | A Divine Soldier’s robe, wings and horns         | 169 / 257 | Divine Soldiers Infobox.png         |
+| Faction           | Object                                           |            Seen | Wiki file or section                  |
+| ----------------- | ------------------------------------------------ | --------------: | ------------------------------------- |
+| Masira Pirates    | The flag: a monkey’s head before crossed bananas |       144 / 219 | Masira Pirates' Jolly Roger.png       |
+| Bellamy Pirates   | The flag: lips and a tongue over crossed bones   | 146 / not dated | Bellamy Pirates' Jolly Roger.png      |
+| Shoujou Pirates   | The flag: an ape’s skull with green hair         |       147 / 226 | Shoujou Pirates' Jolly Roger.png      |
+| Saruyama Alliance | Masira’s and Shoujou’s ships, side by side       |       147 / 226 | Victory Hunter and Utan Sonar, text   |
+| White Berets      | The uniform: beret and cloud-print trousers      |       155 / 241 | God Guardians Infobox.png, text       |
+| Shandia           | A shooter, with its breath dial                  |       153 / 237 | Shooter, text                         |
+| God’s Army        | A Divine Soldier’s robe, collar, wings, horns    |       169 / 257 | Divine Soldiers, text and Infobox.png |
 
 - The Alliance's flag, a chestnut over crossed bones, is on the wiki from a
-  databook alone. Cricket's painted castle is his own drawing.
+  databook alone. Cricket's painted castle is his own drawing. The two ships are
+  a B: at tile size they read as ships, less at once as these two.
 - Doflamingo's smile, which Sarquiss wears, is not on the Bellamy Pirates'
   drawing: whose it is comes out at 207 / 303.
 - The file of the Shandia's picture is of episode 164, after the gate. Their
-  feathers and spears are left out, and the shooters and the skirt are Wyper's,
-  who wears them from
-  [153 / 237](https://onepiece.fandom.com/index.php?oldid=2108090).
+  feathers and spears are left out, and the shooter is Wyper's, who rides a pair
+  from [153 / 237](https://onepiece.fandom.com/index.php?oldid=2108090).
 - God's Army has no emblem on the wiki.
 
 ## Unverified
@@ -259,4 +262,3 @@ chapter.
 - The chapters that first show the flags of the Bellamy Pirates and the Divine
   Soldiers' robes: the wiki's files cite the episodes.
 - That episode 193 tells of the priests' punishment.
-- That Bellamy's speech is in episode 635.

@@ -1203,6 +1203,8 @@ export const skypiea: OnePieceSaga = {
             en: 'Donquixote Pirates, captain; Seven Warlords',
           },
         },
+        // He is called king at 629 (chapter 700), on the day of the false news
+        // that he had resigned: held to the colosseum.
         {
           episode: 632,
           chapter: 702,
@@ -1772,7 +1774,7 @@ export const skypiea: OnePieceSaga = {
       ],
       affiliation: [
         { episode: 166, chapter: 254, value: ENEL_PRIESTS },
-        // He falls before the army is named, one chapter later: no tag.
+        // He falls before the army's record opens, at 173 / 264: no tag.
         {
           episode: 172,
           chapter: 263,
