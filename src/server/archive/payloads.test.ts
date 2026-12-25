@@ -782,9 +782,10 @@ describe('a faction label', () => {
     // Workers, the Rolling Pirates, the Victims' Association of Thriller Bark,
     // the Roger Pirates, the Five Elders, the Red Hair Pirates, the Rosy Life
     // Riders, the World Nobles, the Maelstrom Spider Pirates, the Dadan Family,
-    // Bluejam's crew or Urouge's, so the fruit album never groups them, and
-    // Apoo has no fruit filed. The Supernovas are a body no affiliation tags,
-    // being one is no allegiance. A faction added to this list needs a reason.
+    // Bluejam's crew, Urouge's, the New Fish-Man Pirates, the Ryugu Kingdom or
+    // the Sun Pirates, so the fruit album never groups them, and Apoo has no
+    // fruit filed. The Supernovas are a body no affiliation tags, being one is
+    // no allegiance. A faction added to this list needs a reason.
     expect(new Set(missed.map(({ faction }) => faction))).toStrictEqual(
       new Set([
         'alabasta-rebel-army',
@@ -806,6 +807,7 @@ describe('a faction label', () => {
         'maelstrom-spider-pirates',
         'masira-pirates',
         'nefertari-family',
+        'new-fish-man-pirates',
         'on-air-pirates',
         'punk-hazard-laboratory',
         'red-hair-pirates',
@@ -813,11 +815,13 @@ describe('a faction label', () => {
         'rolling-pirates',
         'rosy-life-riders',
         'rumbar-pirates',
+        'ryugu-kingdom',
         'saruyama-alliance',
         'scholars-of-ohara',
         'shandia',
         'shoujou-pirates',
         'spade-pirates',
+        'sun-pirates',
         'super-spot-billed-duck-squad',
         'supernovae',
         'thriller-bark-victims-association',

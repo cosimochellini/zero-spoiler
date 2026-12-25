@@ -152,12 +152,18 @@ const MOVED: Moved[] = [
     'Blackbeard Pirates',
   ],
   ['jinbe', 466, 557, 'Seven Warlords of the Sea', 'Former Warlord'],
-  ['jinbe', 980, 976, 'Former Warlord', 'Straw Hat Pirates'],
+  [
+    'jinbe',
+    980,
+    976,
+    'Former captain of the Sun Pirates; former Warlord',
+    'Straw Hat Pirates',
+  ],
   [
     'wadatsumi',
     790,
     830,
-    'Flying Dutchman, Vander Decken’s underling',
+    'Flying Pirates, Vander Decken’s underling; banished from Fish-Man Island',
     'Sun Pirates',
   ],
   [
@@ -550,13 +556,13 @@ const MOVED: Moved[] = [
     919,
     926,
     'Caribou Pirates, captain',
-    'Prisoner in the Udon mine',
+    'Caribou Pirates, captain; prisoner in the Udon mine',
   ],
   [
     'caribou',
     949,
     949,
-    'Prisoner in the Udon mine',
+    'Caribou Pirates, captain; prisoner in the Udon mine',
     'Caribou Pirates, captain',
   ],
   [
@@ -726,7 +732,7 @@ describe('One Piece affiliations moved to the scene that tells them', () => {
       const at = bookmark(unit, gate)
 
       expect(inFaction('caribou', 'blackbeard-pirates', at)).toBe(false)
-      expect(inFaction('caribou', 'independent', at)).toBe(true)
+      expect(inFaction('caribou', 'caribou-pirates', at)).toBe(true)
     },
   )
 })
