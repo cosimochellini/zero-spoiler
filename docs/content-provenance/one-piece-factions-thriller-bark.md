@@ -190,22 +190,35 @@ Nin and Bao there from chapter 455 to 485.
 
 For chapter readers, these open earlier:
 
-| Entry                                  | Old | New | Told in                                                                             |
-| -------------------------------------- | --: | --: | ----------------------------------------------------------------------------------- |
-| Yorki, his record, facts and cards     | 489 | 487 | chapter 487                                                                         |
-| Brook's card on Yorki                  | 489 | 487 | chapter 487                                                                         |
-| Brook's story of the farewell          | 489 | 487 | chapter 487                                                                         |
-| Jigoro as Hogback's bodyguard          | 486 | 461 | chapter 461, page 6 ([Jigoro](https://onepiece.fandom.com/index.php?oldid=2106392)) |
-| Zoro's and Kuma's steps of episode 377 | 489 | 487 | chapter 485                                                                         |
+| Entry                                    | Old | New | Told in                                                                             |
+| ---------------------------------------- | --: | --: | ----------------------------------------------------------------------------------- |
+| Yorki, his record, facts and cards       | 489 | 487 | chapter 487                                                                         |
+| Brook's card on Yorki                    | 489 | 487 | chapter 487                                                                         |
+| Brook's story of the farewell            | 489 | 487 | chapter 487                                                                         |
+| Jigoro as Hogback's bodyguard            | 486 | 461 | chapter 461, page 6 ([Jigoro](https://onepiece.fandom.com/index.php?oldid=2106392)) |
+| Zoro’s and Kuma’s stories of episode 377 | 489 | 485 | chapter 485                                                                         |
 
-The last row is the chapter table's: chapters 487 and 488 now reach episode 380
-(they reached 375), and episodes 376 to 380 open at chapter 487. Nothing moves
-for episode readers.
+Chapters 487 and 488 now reach episode 380 in the chapter table (they reached
+375), and an unpinned entry of episodes 376 to 380 would open at chapter 487,
+not 489. None is left. Nothing moves for episode readers.
+
+Reworded on the pages of their scene, after an independent check:
+
+- Yorki's log: a crew that sang at every chance and wanted to make crying
+  children smile (chapter 487, episode 380).
+- Brook's story of the farewell and his card on Yorki: Yorki asks for the song.
+  No page has Brook playing it, or Yorki laughing, as they part.
+- Zoro's and Kuma's stories of episode 377: Zoro's cut wounds Kuma's shoulder
+  ([Chapter 485](https://onepiece.fandom.com/index.php?oldid=2136401),
+  [Episode 377](https://onepiece.fandom.com/index.php?oldid=2092572)). They said
+  that he could not touch him.
+- Franky's story of the grave, in English: "the crew of fifty years ago".
 
 ## Drawings
 
 In `src/data/series/one-piece/art/thriller-bark.factions.ts`, from the wiki's
-text alone. "Seen" is episode / chapter.
+text alone. "Seen" is episode / chapter. No drawing has been compared with a
+picture yet: that is due before the pages open (#2008).
 
 | Faction                            | Object                                       |      Seen | Wiki file or section                |
 | ---------------------------------- | -------------------------------------------- | --------: | ----------------------------------- |
@@ -218,15 +231,13 @@ text alone. "Seen" is episode / chapter.
 - The association's text gives nothing its members share but the theft. The
   scissors are a B: clear, but few would know whose victims without the name.
   Spoil's lantern is his own drawing.
-- The Rumbar Pirates' skull is an A. It has no mane: the figurehead first had
-  none, and later drawings add one.
+- The Rumbar Pirates' skull is an A. It has no mane, as first drawn in chapter
+  104 and episode 63; chapter 487 and episode 380 give the figurehead one.
 
 ## Unverified
 
 - The balloons, captions and spoken lines behind every gate.
 - That episode 379 says "Rumbar Pirates" aloud, and that chapter 483 prints the
-  association's name.
+  association's name. Episode 375's synopses use it.
 - The pictures: the flag's exact skull, whether bones cross behind it, and how a
   loose shadow looks at 370 / 476.
-- That Kumashi's shadow is seen to leave him at 360 / 465, and not only the
-  salt.

@@ -51,8 +51,8 @@ export const thrillerBarkFactionArt = {
     shadow(80, 190, 50),
   ],
   // The flag’s emblem: the smiling skull of a buffalo, also the figurehead of
-  // the ship in Brook’s memory, chapter 487 and episode 379. It has no mane,
-  // which later drawings of the figurehead add.
+  // the ship in Brook’s memory. Maneless, as first drawn in chapter 104 and
+  // episode 63: chapter 487 and episode 380 give the figurehead a mane.
   'rumbar-pirates': [
     {
       d: 'M56 80 C40 82 26 74 20 58 C17 49 18 40 24 32 C10 38 2 52 4 68 C7 88 26 102 52 100 M104 80 C120 82 134 74 140 58 C143 49 142 40 136 32 C150 38 158 52 156 68 C153 88 134 102 108 100',

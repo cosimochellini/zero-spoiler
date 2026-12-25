@@ -449,6 +449,24 @@ describe('the affiliations and roles of the Thriller Bark saga’s characters', 
     expect(titles(gate)).toContain('Play it for us one last time')
   })
 
+  // Chapter 485 tells the scene, in which Zoro does wound Kuma; chapter
+  // readers met it at 489.
+  it.each([
+    ['roronoa-zoro', 'Nothing happened'],
+    ['bartholomew-kuma', 'A bargain no one asked for'],
+  ])('open %s’s “%s” at 377/485', (id, title) => {
+    const story = archive
+      .datedOf(recordIn(archive, id), 'chronicle')
+      .find(({ value }) => value.title.en === title)
+
+    expect(story?.gate).toStrictEqual({
+      revealedAtEpisode: 377,
+      revealedAtChapter: 485,
+    })
+    expect(story?.value.body.en).toContain('cuts his shoulder')
+    expect(story?.value.body.it).toContain('gli ferisce una spalla')
+  })
+
   // The dead are former members: no zombie may read so while it still serves.
   it('name no zombie’s crew before its shadow goes', () => {
     const served = AFFILIATIONS.filter(

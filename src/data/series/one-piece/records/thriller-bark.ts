@@ -751,8 +751,8 @@ export const thrillerBark: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Guidava i Pirati Rumbar con l’allegria di chi è salpato per far ballare la gente, e la sua ciurma suonava anche mentre combatteva. Poi si ammalò, e per non contagiare gli altri ordinò a chi era sano di proseguire su un’altra nave. Prima di separarsi chiese a Brook di suonare la sua canzone preferita.',
-        en: 'He led the Rumbar Pirates with the cheer of a man who set out to make people dance, and his crew played while it fought. Then he fell ill, and so as not to infect the others he ordered those still healthy to go on aboard another ship. Before they parted he asked Brook to play his favourite song.',
+        it: 'Guidava i Pirati Rumbar, una ciurma che cantava in ogni occasione e voleva far sorridere i bambini che piangono. Poi si ammalò, e per non contagiare gli altri ordinò a chi era sano di proseguire su un’altra nave. Prima di separarsi chiese a Brook di suonare la sua canzone preferita.',
+        en: 'He led the Rumbar Pirates, a crew that sang at every chance and wanted to make crying children smile. Then he fell ill, and so as not to infect the others he ordered those still healthy to go on aboard another ship. Before they parted he asked Brook to play his favourite song.',
       },
       status: [{ episode: 380, chapter: 487, value: 'unknown' }],
       affiliation: [

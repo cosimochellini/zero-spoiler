@@ -33,8 +33,8 @@ const links = {
     character: 'yorki',
     type: { en: 'Former captain', it: 'Ex capitano' },
     summary: {
-      en: 'Yorki leaves the healthy members of his crew behind when he falls ill. Brook plays their favorite song as they part.',
-      it: 'Yooki lascia i compagni sani quando si ammala. Brook suona la loro canzone preferita mentre si separano.',
+      en: 'Yorki leaves the healthy members of his crew behind when he falls ill. As they part, he asks Brook to play their favorite song.',
+      it: 'Yooki lascia i compagni sani quando si ammala. Mentre si separano, chiede a Brook di suonare la loro canzone preferita.',
     },
   },
   brookRyuma: {
