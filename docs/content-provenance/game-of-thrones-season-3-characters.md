@@ -197,8 +197,8 @@ order them.
   Tyrell, alive. Each also has scenes in Sansa II (160) and at the wedding feast
   of Sansa III (172). Elinor is a flowered maiden who rules the younger cousins
   by right of womanhood (Ice and Fire Wiki); no page read calls her the eldest,
-  so her summary says only that. No Italian page; the names stay as they are
-  until the Mondadori forms are checked.
+  so her summary says only that. No Italian page; the names are kept by owner
+  ruling (#2111, 2026-12-16).
 - Oberyn Martell: role brother of the Prince of Dorne, House Martell, alive. His
   log: he comes to King's Landing for the king's wedding in his brother Doran's
   place and tells Tyrion he wants justice for his sister Elia, told in both
@@ -500,7 +500,8 @@ order them.
   Wikipedia); Jarl kept. #1646 files Dalla's death in childbirth, `deceased` at
   219 (Samwell IV), with her drawing's stage, episode 40 ordering it (#1238).
 - Small Paul, books only: role brother of the Night's Watch; dead at 162
-  (Samwell I: the Other kills him as he carries Sam). Italian kept.
+  (Samwell I: the Other kills him as he carries Sam). Italian "Piccolo Paul"
+  (the Italian Game of Thrones Wiki; #2111).
 - Dirk, Ollo Lophand and Clubfoot Karl, books only: roles ranger, brother and
   steward of the Night's Watch, then mutineers at Craster's Keep from Samwell II
   (177), where Craster attacks Karl, Dirk slits Craster's throat and Ollo stabs
@@ -753,9 +754,9 @@ order them.
 - Steelshanks Walton: books only, role soldier in Roose Bolton's service at 181
   (Roose's "a soldier of iron loyalty"; #1667, was captain), then captain of
   Jaime Lannister's escort at 188 (Jaime VI), House Bolton, alive. His log holds
-  only Jaime V (181): Roose names him to Jaime. Italian kept: Italian Wikipedia
-  has no entry and the Mondadori form was not checked. #1645 moves his tint from
-  red to azure: his drawing is a pair of steel greaves, with nothing red on it.
+  only Jaime V (181): Roose names him to Jaime. Italian "Walton Gambe d’Acciaio"
+  (the Italian Game of Thrones Wiki; #2111). #1645 moves his tint from red to
+  azure: his drawing is a pair of steel greaves, with nothing red on it.
 
 ### Pending
 

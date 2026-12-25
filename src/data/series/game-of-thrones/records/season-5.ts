@@ -2192,15 +2192,16 @@ export const season5: ThronesSaga = {
     // brother send Brienne to find him, a line the pages read report and
     // do not quote (owner check). The record takes the name he gives
     // himself; "Crabb" is first said in Brienne IV (246). The show has no
-    // Dick; 42 only orders him, as Hyle. Italian: the name is kept; no
-    // Italian Wikipedia section, and the Mondadori form is not checked.
+    // Dick; 42 only orders him, as Hyle. Italian: the alias on the Italian
+    // Game of Thrones Wiki's Dick Crabb page (#2111), not checked against a
+    // printed Mondadori edition.
     {
       id: 'nimble-dick',
       kind: 'character',
       source: 'chapter',
       revealedAtEpisode: 42,
       revealedAtChapter: 240,
-      name: { it: 'Nimble Dick', en: 'Nimble Dick' },
+      name: { it: 'Dick lo Svelto', en: 'Nimble Dick' },
       summary: {
         it: 'Una guida che si offre di portare Brienne di Tarth a una vecchia cala di contrabbandieri.',
         en: 'A guide who offers to take Brienne of Tarth to an old smugglers’ cove.',
@@ -2814,7 +2815,7 @@ export const SEASON_5_PLACES: Record<
       en: 'Fallen walls and towers on the edge of a cliff',
     },
     log: {
-      it: 'Nimble Dick si offre di guidare Brienne di Tarth fino a una vecchia caletta di contrabbandieri oltre Punta della Chela Spezzata, e la mette in guardia dalla rocca.',
+      it: 'Dick lo Svelto si offre di guidare Brienne di Tarth fino a una vecchia caletta di contrabbandieri oltre Punta della Chela Spezzata, e la mette in guardia dalla rocca.',
       en: 'Nimble Dick offers to guide Brienne of Tarth to an old smugglers’ cove past Crackclaw Point, and warns her about the keep.',
     },
     filedHere: [],
@@ -2825,7 +2826,7 @@ export const SEASON_5_PLACES: Record<
         episode: 44,
         chapter: 246,
         value: {
-          it: 'Brienne raggiunge le rovine con Nimble Dick. Ad aspettarli ci sono tre dei Bravi Camerati: uno di loro uccide Dick, e Brienne li uccide tutti e tre.',
+          it: 'Brienne raggiunge le rovine con Dick lo Svelto. Ad aspettarli ci sono tre dei Bravi Camerati: uno di loro uccide Dick, e Brienne li uccide tutti e tre.',
           en: 'Brienne reaches the ruins with Nimble Dick. Three of the Brave Companions are waiting there: one of them kills Dick, and Brienne kills all three.',
         },
       },

@@ -182,9 +182,10 @@ Payne (no change of role the stage tells).
   3's numbers.
 - **Brienne, Podrick and Hyle at 268.** The chapter ends with the hanging under
   way; the status stays `captured`, and no fate is filed.
-- **Italian forms not checked against Mondadori:** "Nimble Dick", "Hyle Hunt",
-  "Lady Stoneheart" (Italian Wikipedia's spelling), "acclamazione di re" and
-  "Flotta di Ferro" (Italian Wikipedia, Casa Greyjoy).
+- **Italian forms not checked against Mondadori:** "Dick lo Svelto" (the Italian
+  Game of Thrones Wiki; #2111), "Hyle Hunt" (kept by owner ruling), "Lady
+  Stoneheart" (Italian Wikipedia's spelling), "acclamazione di re" and "Flotta
+  di Ferro" (Italian Wikipedia, Casa Greyjoy).
 - **Unverified ordering.** Every ordering number of a one-medium step, as listed
   above.
 
