@@ -995,7 +995,7 @@ const ROLES: { changes: Change[]; id: string }[] = [
         chapter: 800,
         from: role('Mercenario gigante', 'Giant mercenary'),
         to: role(
-          'Capitano di una nave della Megaflotta di Cappello di Paglia',
+          'Capitano di una nave della Grande Flotta di Cappello di Paglia',
           'Captain of a ship of the Straw Hat Grand Fleet',
         ),
       },

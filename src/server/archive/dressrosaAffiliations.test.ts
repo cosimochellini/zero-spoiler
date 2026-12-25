@@ -1,13 +1,17 @@
 import { describe, expect, it } from 'vitest'
 
 import type { LocalizedText } from '~/data/types'
+import { FACTION_LABELS } from '~/i18n/dictionaries/one-piece/factions'
 import {
   FACTION_UNITS,
   type FactionUnit,
   readerOf,
 } from '~/test/factionMembers'
-import { recordIn } from '~/test/gates'
+import { recordIn, sidesOf } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
+
+import { powerPage } from './power.server'
+import { readerFor } from './reader.server'
 
 /**
  * Every affiliation and role step, from the first to the last, of the
@@ -48,7 +52,7 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       [
         1086,
         1058,
-        'Pirati di Cappello di Paglia; Imperatore; Megaflotta di Cappello di Paglia, capitano supremo',
+        'Pirati di Cappello di Paglia; Imperatore; Grande Flotta di Cappello di Paglia, capitano supremo',
         'Straw Hat Pirates; Emperor; Straw Hat Grand Fleet, senior captain',
       ],
     ],
@@ -258,13 +262,13 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       [
         745,
         800,
-        'Naviglio degli Otto Tesori, fidanzata di Sai; Megaflotta di Cappello di Paglia',
+        'Naviglio degli Otto Tesori, fidanzata di Sai; Grande Flotta di Cappello di Paglia',
         'Happo Navy, Sai’s fiancée; Straw Hat Grand Fleet',
       ],
       [
         null,
         881,
-        'Naviglio degli Otto Tesori; famiglia Chinjao, moglie di Sai; Megaflotta di Cappello di Paglia',
+        'Naviglio degli Otto Tesori; famiglia Chinjao, moglie di Sai; Grande Flotta di Cappello di Paglia',
         'Happo Navy; Chinjao family, Sai’s wife; Straw Hat Grand Fleet',
       ],
     ],
@@ -301,7 +305,7 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       [
         745,
         800,
-        'Pirati Splendidi; Megaflotta di Cappello di Paglia',
+        'Pirati Splendidi; Grande Flotta di Cappello di Paglia',
         'Beautiful Pirates; Straw Hat Grand Fleet',
       ],
     ],
@@ -320,19 +324,19 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       [
         745,
         800,
-        'Alleanza della Palestra di Arti Marziali XXX; Megaflotta di Cappello di Paglia',
+        'Alleanza della Palestra di Arti Marziali XXX; Grande Flotta di Cappello di Paglia',
         'XXX Gym Martial Arts Alliance; Straw Hat Grand Fleet',
       ],
       [
         null,
         888,
-        'Pirati di Ideo; Megaflotta di Cappello di Paglia',
+        'Pirati di Ideo; Grande Flotta di Cappello di Paglia',
         'Ideo Pirates; Straw Hat Grand Fleet',
       ],
       [
         885,
         null,
-        'Pirati di Ideo; Megaflotta di Cappello di Paglia',
+        'Pirati di Ideo; Grande Flotta di Cappello di Paglia',
         'Ideo Pirates; Straw Hat Grand Fleet',
       ],
     ],
@@ -351,19 +355,19 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       [
         745,
         800,
-        'Alleanza della Palestra di Arti Marziali XXX; Megaflotta di Cappello di Paglia',
+        'Alleanza della Palestra di Arti Marziali XXX; Grande Flotta di Cappello di Paglia',
         'XXX Gym Martial Arts Alliance; Straw Hat Grand Fleet',
       ],
       [
         null,
         888,
-        'Pirati di Ideo; Megaflotta di Cappello di Paglia',
+        'Pirati di Ideo; Grande Flotta di Cappello di Paglia',
         'Ideo Pirates; Straw Hat Grand Fleet',
       ],
       [
         885,
         null,
-        'Pirati di Ideo; Megaflotta di Cappello di Paglia',
+        'Pirati di Ideo; Grande Flotta di Cappello di Paglia',
         'Ideo Pirates; Straw Hat Grand Fleet',
       ],
     ],
@@ -405,7 +409,7 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       [
         745,
         800,
-        'Naviglio degli Otto Tesori, tredicesimo capo; famiglia Chinjao; Megaflotta di Cappello di Paglia',
+        'Naviglio degli Otto Tesori, tredicesimo capo; famiglia Chinjao; Grande Flotta di Cappello di Paglia',
         'Happo Navy, thirteenth leader; Chinjao family; Straw Hat Grand Fleet',
       ],
     ],
@@ -464,7 +468,7 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       [
         745,
         800,
-        'Naviglio degli Otto Tesori, vicecomandante; famiglia Chinjao; Megaflotta di Cappello di Paglia',
+        'Naviglio degli Otto Tesori, vicecomandante; famiglia Chinjao; Grande Flotta di Cappello di Paglia',
         'Happo Navy, vice-leader; Chinjao family; Straw Hat Grand Fleet',
       ],
     ],
@@ -477,7 +481,7 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       [
         745,
         800,
-        'Pirati Splendidi, capitano; Megaflotta di Cappello di Paglia',
+        'Pirati Splendidi, capitano; Grande Flotta di Cappello di Paglia',
         'Beautiful Pirates, captain; Straw Hat Grand Fleet',
       ],
     ],
@@ -507,7 +511,7 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       [
         745,
         800,
-        'Pirati Barto Club, ufficiale di stato maggiore; Megaflotta di Cappello di Paglia',
+        'Pirati Barto Club, ufficiale di stato maggiore; Grande Flotta di Cappello di Paglia',
         'Barto Club, staff officer; Straw Hat Grand Fleet',
       ],
     ],
@@ -566,7 +570,7 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       [
         745,
         800,
-        'Pirati Barto Club, capitano; Megaflotta di Cappello di Paglia',
+        'Pirati Barto Club, capitano; Grande Flotta di Cappello di Paglia',
         'Barto Club, captain; Straw Hat Grand Fleet',
       ],
     ],
@@ -641,19 +645,19 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       [
         745,
         800,
-        'Alleanza della Palestra di Arti Marziali XXX; Megaflotta di Cappello di Paglia',
+        'Alleanza della Palestra di Arti Marziali XXX; Grande Flotta di Cappello di Paglia',
         'XXX Gym Martial Arts Alliance; Straw Hat Grand Fleet',
       ],
       [
         null,
         888,
-        'Pirati di Ideo; Megaflotta di Cappello di Paglia',
+        'Pirati di Ideo; Grande Flotta di Cappello di Paglia',
         'Ideo Pirates; Straw Hat Grand Fleet',
       ],
       [
         885,
         null,
-        'Pirati di Ideo; Megaflotta di Cappello di Paglia',
+        'Pirati di Ideo; Grande Flotta di Cappello di Paglia',
         'Ideo Pirates; Straw Hat Grand Fleet',
       ],
     ],
@@ -685,7 +689,7 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       [
         745,
         800,
-        'Grande Flotta Yonta Maria, ammiraglio; Megaflotta di Cappello di Paglia',
+        'Grande Flotta Yonta Maria, ammiraglio; Grande Flotta di Cappello di Paglia',
         'Yonta Maria Grand Fleet, admiral; Straw Hat Grand Fleet',
       ],
     ],
@@ -698,7 +702,7 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       [
         745,
         800,
-        'Capitano di una nave della Megaflotta di Cappello di Paglia',
+        'Capitano di una nave della Grande Flotta di Cappello di Paglia',
         'Captain of a ship of the Straw Hat Grand Fleet',
       ],
       [
@@ -729,25 +733,25 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       [
         745,
         800,
-        'Megaflotta di Cappello di Paglia, con altri quattro giganti',
+        'Grande Flotta di Cappello di Paglia, con altri quattro giganti',
         'Straw Hat Grand Fleet, with four other giants',
       ],
       [
         null,
         896,
-        'Nuovi Pirati Giganti Guerrieri, capitano; Megaflotta di Cappello di Paglia',
+        'Nuovi Pirati Giganti Guerrieri, capitano; Grande Flotta di Cappello di Paglia',
         'New Giant Warrior Pirates, captain; Straw Hat Grand Fleet',
       ],
       [
         1159,
         null,
-        'Nuovi Pirati Giganti Guerrieri, capitano; Megaflotta di Cappello di Paglia',
+        'Nuovi Pirati Giganti Guerrieri, capitano; Grande Flotta di Cappello di Paglia',
         'New Giant Warrior Pirates, captain; Straw Hat Grand Fleet',
       ],
       [
         1160,
         1130,
-        'Nuovi Pirati Giganti Guerrieri, capitano; Megaflotta di Cappello di Paglia; figlio del re di Erbaf',
+        'Nuovi Pirati Giganti Guerrieri, capitano; Grande Flotta di Cappello di Paglia; figlio del re di Erbaf',
         'New Giant Warrior Pirates, captain; Straw Hat Grand Fleet; son of the King of Elbaph',
       ],
     ],
@@ -765,19 +769,19 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       [
         745,
         800,
-        'Alleanza della Palestra di Arti Marziali XXX; Megaflotta di Cappello di Paglia',
+        'Alleanza della Palestra di Arti Marziali XXX; Grande Flotta di Cappello di Paglia',
         'XXX Gym Martial Arts Alliance; Straw Hat Grand Fleet',
       ],
       [
         null,
         888,
-        'Pirati di Ideo, capitano; Megaflotta di Cappello di Paglia',
+        'Pirati di Ideo, capitano; Grande Flotta di Cappello di Paglia',
         'Ideo Pirates, captain; Straw Hat Grand Fleet',
       ],
       [
         885,
         null,
-        'Pirati di Ideo, capitano; Megaflotta di Cappello di Paglia',
+        'Pirati di Ideo, capitano; Grande Flotta di Cappello di Paglia',
         'Ideo Pirates, captain; Straw Hat Grand Fleet',
       ],
     ],
@@ -807,7 +811,7 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       [
         745,
         800,
-        'Regno di Tontatta, squadra dei ricognitori; Megaflotta di Cappello di Paglia',
+        'Regno di Tontatta, squadra dei ricognitori; Grande Flotta di Cappello di Paglia',
         'Tontatta Kingdom, scouting unit; Straw Hat Grand Fleet',
       ],
     ],
@@ -852,7 +856,7 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       [
         745,
         800,
-        'Regno di Tontatta; Megaflotta di Cappello di Paglia',
+        'Regno di Tontatta; Grande Flotta di Cappello di Paglia',
         'Tontatta Kingdom; Straw Hat Grand Fleet',
       ],
     ],
@@ -1085,51 +1089,19 @@ const CORRECTED = [
     'l’Alleanza della Palestra di Arti Marziali XXX',
     'palestra XXX',
   ],
-  [
-    'bartolomeo',
-    'nella Megaflotta di Cappello di Paglia',
-    'Grande Flotta di Cappello',
-  ],
-  [
-    'cavendish',
-    'nella Megaflotta di Cappello di Paglia',
-    'Grande Flotta di Cappello',
-  ],
-  [
-    'sai',
-    'nella Megaflotta di Cappello di Paglia',
-    'Grande Flotta di Cappello',
-  ],
-  [
-    'ideo',
-    'nella Megaflotta di Cappello di Paglia',
-    'Grande Flotta di Cappello',
-  ],
-  [
-    'hajrudin',
-    'nella Megaflotta di Cappello di Paglia',
-    'Grande Flotta di Cappello',
-  ],
-  [
-    'orlumbus',
-    'nella Megaflotta di Cappello di Paglia',
-    'Grande Flotta di Cappello',
-  ],
-  [
-    'leo',
-    'nella Megaflotta di Cappello di Paglia',
-    'Grande Flotta di Cappello',
-  ],
+  ['bartolomeo', 'nella Grande Flotta di Cappello di Paglia', 'Megaflotta'],
+  ['cavendish', 'nella Grande Flotta di Cappello di Paglia', 'Megaflotta'],
+  ['sai', 'nella Grande Flotta di Cappello di Paglia', 'Megaflotta'],
+  ['ideo', 'nella Grande Flotta di Cappello di Paglia', 'Megaflotta'],
+  ['hajrudin', 'nella Grande Flotta di Cappello di Paglia', 'Megaflotta'],
+  ['orlumbus', 'nella Grande Flotta di Cappello di Paglia', 'Megaflotta'],
+  ['leo', 'nella Grande Flotta di Cappello di Paglia', 'Megaflotta'],
   [
     'cavendish',
-    'la Megaflotta di Cappello di Paglia si divide',
-    'Grande Flotta di Cappello',
+    'la Grande Flotta di Cappello di Paglia si divide',
+    'Megaflotta',
   ],
-  [
-    'bartolomeo',
-    'nasce la Megaflotta di Cappello di Paglia',
-    'Grande Flotta di Cappello',
-  ],
+  ['bartolomeo', 'nasce la Grande Flotta di Cappello di Paglia', 'Megaflotta'],
   ['momonosuke', 'Figlio di Kin’emon', 'a sentir lui'],
   ['momonosuke', 'Kin’emon’s son', 'so he says'],
 ] as const
@@ -1263,4 +1235,17 @@ describe('the affiliations and roles of the Dressrosa saga’s characters', () =
     expect(summary.it).toContain(italian)
     expect(summary.en).toContain(english)
   })
+
+  // The dub's title of episode 745 wins over the manga's "Megaflotta".
+  it.each(sidesOf({ chapter: 800, episode: 745 }, archive.series))(
+    'name the fleet as the dub does, by $unit',
+    ({ reached }) => {
+      const dub = 'Grande Flotta di Cappello di Paglia'
+      const seats = JSON.stringify(powerPage(readerFor(archive, reached, 'it')))
+
+      expect(FACTION_LABELS.it['straw-hat-grand-fleet']).toBe(dub)
+      expect(recordIn(archive, 'straw-hat-grand-fleet').name.it).toBe(dub)
+      expect(seats).toContain('servire il suo capitano come Grande Flotta')
+    },
+  )
 })

@@ -22,7 +22,9 @@ no picture of the wiki: a synopsis seldom gives the exact words.
   text and in the tag.
 - Kin'emon's and Kanjuro's later steps, of Wano, are filed here (#2017 reads
   them). Nothing before 768 / 817 hints that Momonosuke is not Kin'emon's son.
-- The Italian names follow #452, in the stories and the cards too.
+- The Italian names follow #452, in the stories and the cards too; the dub wins
+  where it is known, so the fleet stays the "Grande Flotta di Cappello di
+  Paglia".
 - Between two gates in doubt, the later one, unless a page's own sentence
   supports the earlier.
 
@@ -82,8 +84,8 @@ no picture of the wiki: a synopsis seldom gives the exact words.
 ### Italian names
 
 The rule of #452: the last name of the Italian wiki's `nomeita` field, else the
-title of the Italian page. None of these pages fills the field. Capitals are the
-house's.
+title of the Italian page; the dub wins over both. None of these pages fills the
+field. Capitals are the house's.
 
 | Name                          | Italian name                                 | Was                                          | Page                                                                                                  |
 | ----------------------------- | -------------------------------------------- | -------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
@@ -99,13 +101,73 @@ house's.
 | Barrels Pirates               | Pirati Barrels                               | —                                            | [Pirati Barrels](https://onepiece.fandom.com/it/index.php?oldid=300573)                               |
 | XXX Gym Martial Arts Alliance | Alleanza della Palestra di Arti Marziali XXX | Alleanza di arti marziali della palestra XXX | [Alleanza della palestra di arti marziali XXX](https://onepiece.fandom.com/it/index.php?oldid=338952) |
 | New Giant Warrior Pirates     | Nuovi Pirati Giganti Guerrieri               | —                                            | [Nuovi pirati giganti guerrieri](https://onepiece.fandom.com/it/index.php?oldid=371426)               |
-| Straw Hat Grand Fleet         | Megaflotta di Cappello di Paglia             | Grande Flotta di Cappello di Paglia          | [Megaflotta di Cappello di paglia](https://onepiece.fandom.com/it/index.php?oldid=369770)             |
+| Straw Hat Grand Fleet         | Grande Flotta di Cappello di Paglia          | —                                            | [Episodio 745](https://onepiece.fandom.com/it/index.php?oldid=358361), the dub title                  |
 | Kano Country                  | Paese dei Fiori                              | Regno di Kano, Paese di Kano                 | [Paese dei fiori](https://onepiece.fandom.com/it/index.php?oldid=345660)                              |
 
 The Kingdom of Dressrosa and the Funk Brothers have no Italian page of their
 own: the names are in the prose of the pages linked. The older names are out of
 the roles, lines, stories and cards of the whole archive. In English, "Kano
 Kingdom" is "Kano Country" everywhere.
+
+### Dub evidence for the Italian names
+
+`.claude/skills/tone-of-voice/SKILL.md`, "One Piece": "The dub wins over the
+Star Comics manga when they differ: "Grande Flotta di Cappello di Paglia" (the
+dub title of episode 745), not the manga's "Megaflotta". Where the dub's
+spelling has not been checked, the Star Comics one stands in until it is (the
+Italian One Piece Wiki's page title)."
+
+So every group and place name that #2434, #2435, #2437, #2441 and #2442 filed or
+changed in Italian is checked here against what the Italian wiki tells of the
+dub: the titles of the 1180 episode pages, the `nomeita` fields, and the notes
+on the dub of the whole wiki. The prose of an episode page is the editors' own,
+not the dub's. "No dub evidence" means that the name stands in until the dub is
+heard. No name here differs from the dub's where there is evidence.
+
+| Pull request | Name                               | Before                                       | Now                                          | Dub evidence                                                                                                                                                                                                                    |
+| ------------ | ---------------------------------- | -------------------------------------------- | -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| #2434        | Foxy Pirates                       | as before                                    | Pirati di Foxy                               | [Episodio 208](https://onepiece.fandom.com/it/index.php?oldid=338570): “I Pirati di Foxy”                                                                                                                                       |
+| #2434        | Franky Family                      | as before                                    | Franky Family                                | [Episodio 231](https://onepiece.fandom.com/it/index.php?oldid=335285): “La Franky Family”                                                                                                                                       |
+| #2434        | Tom’s Workers                      | as before                                    | Tom’s Workers                                | No dub evidence                                                                                                                                                                                                                 |
+| #2434        | Scholars of Ohara                  | as before                                    | Studiosi di Ohara                            | No dub evidence for the group; the place is in [Episodio 277](https://onepiece.fandom.com/it/index.php?oldid=366432): “La tragedia di Ohara”                                                                                    |
+| #2435        | Rolling Pirates                    | new                                          | Pirati Rolling                               | No dub evidence                                                                                                                                                                                                                 |
+| #2435        | Thriller Bark Victims’ Association | as before                                    | Associazione vittime del furto d’ombra       | No dub evidence                                                                                                                                                                                                                 |
+| #2435        | Rumbar Pirates                     | Pirati di Rumbar                             | Pirati Rumbar                                | No dub evidence                                                                                                                                                                                                                 |
+| #2435        | Laboon                             | Lovoon                                       | Lovon                                        | No dub evidence: the `nomeita` field does not say which edition                                                                                                                                                                 |
+| #2437        | Heart Pirates                      | as before                                    | Pirati Heart                                 | No dub evidence                                                                                                                                                                                                                 |
+| #2437        | Kid Pirates                        | as before                                    | Pirati di Kidd                               | No dub evidence for the crew; the captain is in [Episodio 919](https://onepiece.fandom.com/it/index.php?oldid=370495): “Grande fermento! I prigionieri Luffy e Kidd!”                                                           |
+| #2437        | On Air Pirates                     | Pirati On Air                                | Pirati On-Air                                | No dub evidence                                                                                                                                                                                                                 |
+| #2437        | Hawkins Pirates                    | as before                                    | Pirati di Hawkins                            | No dub evidence for the crew; the captain is in [Episodio 898](https://onepiece.fandom.com/it/index.php?oldid=369102): “La star! Entra in scena Hawkins il mago”                                                                |
+| #2437        | Drake Pirates                      | as before                                    | Pirati di Drake                              | No dub evidence                                                                                                                                                                                                                 |
+| #2437        | Fallen Monk Pirates                | Pirati del Monaco Decaduto                   | Pirati Monaci Corrotti                       | No dub evidence                                                                                                                                                                                                                 |
+| #2437        | Fire Tank Pirates                  | Pirati Fire Tank                             | Pirati Firetank                              | [Episodio 827](https://onepiece.fandom.com/it/index.php?oldid=362586): “Un incontro segreto! Rufy contro i pirati Firetank”                                                                                                     |
+| #2437        | Bonney Pirates                     | as before                                    | Pirati di Bonney                             | No dub evidence                                                                                                                                                                                                                 |
+| #2437        | Rosy Life Riders                   | Cavalieri della Vita Rosa                    | Bellavita Riders                             | No dub evidence                                                                                                                                                                                                                 |
+| #2437        | World Nobles                       | as before                                    | Nobili Mondiali                              | No dub evidence for this name; one of them is a “Drago Celeste” in [Episodio 545](https://onepiece.fandom.com/it/index.php?oldid=364919): “L’arrivo del Drago Celeste”                                                          |
+| #2437        | Kuja tribe                         | as before                                    | Tribù Kuja                                   | No dub evidence                                                                                                                                                                                                                 |
+| #2437        | Spade Pirates                      | new                                          | Pirati di Picche                             | No dub evidence                                                                                                                                                                                                                 |
+| #2437        | Maelstrom Spider Pirates           | Pirati del Ragno di Mare                     | Pirati dell’Aracnovortice                    | No dub evidence                                                                                                                                                                                                                 |
+| #2437        | Dadan Family                       | as before                                    | Famiglia Dadan                               | No dub evidence                                                                                                                                                                                                                 |
+| #2437        | Bluejam Pirates                    | as before                                    | Pirati di Bluejam                            | No dub evidence                                                                                                                                                                                                                 |
+| #2441        | Caribou Pirates                    | as before                                    | Pirati di Caribou                            | No dub evidence                                                                                                                                                                                                                 |
+| #2441        | New Fish-Man Pirates               | Nuovi Pirati Uomini-Pesce                    | Nuova Banda degli Uomini-Pesce               | No dub evidence: the `nomeita` field does not say which edition                                                                                                                                                                 |
+| #2441        | Ryugu Kingdom                      | as before                                    | Regno di Ryugu                               | No dub evidence                                                                                                                                                                                                                 |
+| #2441        | Flying Pirates                     | Olandese Volante, the ship                   | Pirati Volanti                               | No dub evidence                                                                                                                                                                                                                 |
+| #2441        | Sun Pirates                        | as before                                    | Pirati del Sole                              | [Episodio 544](https://onepiece.fandom.com/it/index.php?oldid=327354): “I Pirati del Sole si dividono”; [Episodio 874](https://onepiece.fandom.com/it/index.php?oldid=368063): “L’ultima speranza! Arrivano i Pirati del Sole!” |
+| #2442        | Kingdom of Dressrosa               | new                                          | Regno di Dressrosa                           | No dub evidence for the kingdom; the place is in many titles                                                                                                                                                                    |
+| #2442        | Funk Brothers                      | as before                                    | Fratelli Funk                                | No dub evidence                                                                                                                                                                                                                 |
+| #2442        | Chinjao family                     | as before                                    | Famiglia Chinjao                             | No dub evidence                                                                                                                                                                                                                 |
+| #2442        | Prodence Kingdom                   | as before                                    | Regno di Prodence                            | No dub evidence                                                                                                                                                                                                                 |
+| #2442        | Beautiful Pirates                  | Pirati Beautiful                             | Pirati Splendidi                             | No dub evidence                                                                                                                                                                                                                 |
+| #2442        | Barto Club                         | Barto Club                                   | Pirati Barto Club                            | No dub evidence                                                                                                                                                                                                                 |
+| #2442        | Happo Navy                         | Flotta Happo                                 | Naviglio degli Otto Tesori                   | No dub evidence                                                                                                                                                                                                                 |
+| #2442        | Riku family                        | as before                                    | Famiglia Riku                                | No dub evidence                                                                                                                                                                                                                 |
+| #2442        | Yonta Maria Grand Fleet            | as before                                    | Grande Flotta Yonta Maria                    | No dub evidence                                                                                                                                                                                                                 |
+| #2442        | Barrels Pirates                    | new                                          | Pirati Barrels                               | No dub evidence                                                                                                                                                                                                                 |
+| #2442        | XXX Gym Martial Arts Alliance      | Alleanza di arti marziali della palestra XXX | Alleanza della Palestra di Arti Marziali XXX | No dub evidence                                                                                                                                                                                                                 |
+| #2442        | New Giant Warrior Pirates          | as before                                    | Nuovi Pirati Giganti Guerrieri               | No dub evidence                                                                                                                                                                                                                 |
+| #2442        | Straw Hat Grand Fleet              | Grande Flotta di Cappello di Paglia          | Grande Flotta di Cappello di Paglia          | [Episodio 745](https://onepiece.fandom.com/it/index.php?oldid=358361): “Il giuramento - La grande flotta di Cappello di Paglia!”. [Megaflotta](https://onepiece.fandom.com/it/index.php?oldid=369770) is the manga’s            |
+| #2442        | Kano Country                       | Regno di Kano, Paese di Kano                 | Paese dei Fiori                              | No dub evidence                                                                                                                                                                                                                 |
 
 ## Members
 
@@ -384,7 +446,7 @@ Monet and Vergo in the crew.
 - The Italian and English names of Leo's and the alliance's later crews.
 - Rocks Pirates for Kaido, and the Ninja-Pirate-Mink-Samurai Alliance for
   Kin'emon and Kanjuro: #2017.
-- The twelve drawings, below.
+- The sixteen drawings, below.
 
 ## Texts changed
 
@@ -497,5 +559,6 @@ compared with a picture. That is due before #2008.
 - Kin'emon at 927 / 932 and Kanjuro at 768 / 817 in the anime.
 - The Yonta Maria Grand Fleet's name at 733 / 665.
 - The covers of chapters 881, 888, 896 and 919, beyond their synopses.
-- What the Italian edition prints: the names are the Italian wiki's.
+- What the Italian edition prints and what the Italian dub says: the names
+  marked "No dub evidence" are the Italian wiki's.
 - The sixteen drawings: none was compared with a picture.

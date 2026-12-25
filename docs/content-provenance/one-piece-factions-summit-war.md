@@ -27,6 +27,9 @@ no picture of the wiki: a synopsis seldom gives the exact words.
   no second stage.
 - Between two gates in doubt, the later one.
 
+The dub evidence for the Italian names is in
+[the Dressrosa inventory](one-piece-factions-dressrosa.md#dub-evidence-for-the-italian-names).
+
 ## Gates
 
 | Faction                  | Episode | Chapter | Scene                                                                             | Pages read                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
