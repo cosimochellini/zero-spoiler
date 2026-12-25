@@ -886,7 +886,7 @@ const ROLES: { changes: Change[]; id: string }[] = [
         chapter: 800,
         from: role('Mercenario gigante', 'Giant mercenary'),
         to: role(
-          'Capitano dei Nuovi Pirati Guerrieri Giganti',
+          'Capitano dei Nuovi Pirati Giganti Guerrieri',
           'Captain of the New Giant Warrior Pirates',
         ),
       },

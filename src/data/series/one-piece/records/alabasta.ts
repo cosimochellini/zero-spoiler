@@ -59,10 +59,39 @@ const IMPEL_DOWN = {
   en: 'Prisoner of Impel Down',
 }
 
-// From the breakout through the Gates of Justice (451, chapter 548).
 const FORMER_BW_OFFICER = {
   it: 'Ex agente ufficiale di Baroque Works',
   en: 'Former Baroque Works officer agent',
+}
+
+// Crocodile is beaten and Tashigi arrests him in chapter 211, episode 127: the
+// company ends there, for the agents who are caught and for those who are not
+// (#2010).
+const COMPANY_FALLS = { episode: 127, chapter: 211 }
+
+const FORMER_BW_FRONTIER = {
+  it: 'Ex agente di frontiera di Baroque Works',
+  en: 'Former Baroque Works frontier agent',
+}
+
+const FORMER_UNLUCKIES = {
+  it: 'Ex messaggero di Baroque Works',
+  en: 'Former Baroque Works messenger',
+}
+
+const PRINCESS = {
+  it: 'Regno di Alabasta, principessa',
+  en: 'Kingdom of Alabasta, princess',
+}
+
+const WHITEBEARD_COMMANDER = {
+  it: 'Pirati di Barbabianca, comandante della seconda divisione',
+  en: 'Whitebeard Pirates, second division commander',
+}
+
+const GIANT_CAPTAIN = {
+  it: 'Pirati Giganti Guerrieri, co-capitano',
+  en: 'Giant Warrior Pirates, co-captain',
 }
 
 const ALABASTA = { it: 'Alabasta', en: 'Alabasta' }
@@ -882,8 +911,9 @@ export const alabasta: OnePieceSaga = {
       },
       status: [{ episode: 63, value: 'alive' }],
       affiliation: [
-        { episode: 64, chapter: 107, value: BW },
-        { episode: 91, value: BW_FRONTIER },
+        { episode: 64, chapter: 107, factions: ['baroque-works'], value: BW },
+        { episode: 91, factions: ['baroque-works'], value: BW_FRONTIER },
+        { ...COMPANY_FALLS, value: FORMER_BW_FRONTIER },
       ],
     },
     'igaram': {
@@ -922,10 +952,13 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         {
           episode: 64,
+          factions: ['baroque-works'],
           value: { it: 'Baroque Works, Mr. Eight', en: 'Baroque Works, Mr. 8' },
         },
         {
           episode: 67,
+          chapter: 114,
+          factions: ['alabasta-kingdom'],
           value: {
             it: 'Regno di Alabasta, capitano della guardia reale',
             en: 'Kingdom of Alabasta, captain of the royal guard',
@@ -944,8 +977,9 @@ export const alabasta: OnePieceSaga = {
       },
       status: [{ episode: 64, value: 'alive' }],
       affiliation: [
-        { episode: 64, value: BW },
-        { episode: 91, value: BW_FRONTIER },
+        { episode: 64, factions: ['baroque-works'], value: BW },
+        { episode: 91, factions: ['baroque-works'], value: BW_FRONTIER },
+        { ...COMPANY_FALLS, value: FORMER_BW_FRONTIER },
       ],
     },
     'karoo': {
@@ -974,8 +1008,9 @@ export const alabasta: OnePieceSaga = {
         {
           episode: 113,
           chapter: 183,
+          factions: ['super-spot-billed-duck-squad', 'alabasta-kingdom'],
           value: {
-            it: 'Cavalcatura di Bibi; Squadra delle Super Anatre di Alabasta, capitano',
+            it: 'Cavalcatura di Bibi; Squadra di anatre combattenti di Alabasta, capitano',
             en: 'Vivi’s mount; Alabasta’s Super Spot-Billed Duck Squad, captain',
           },
         },
@@ -993,6 +1028,11 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         { episode: 66, factions: ['baroque-works'], value: BW },
         { episode: 91, factions: ['baroque-works'], value: BW_OFFICER },
+        {
+          ...COMPANY_FALLS,
+          factions: ['independent'],
+          value: FORMER_BW_OFFICER,
+        },
       ],
       devilFruit: [{ episode: 66, value: ['bomb-bomb-fruit'] }],
     },
@@ -1007,6 +1047,11 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         { episode: 66, factions: ['baroque-works'], value: BW },
         { episode: 91, factions: ['baroque-works'], value: BW_OFFICER },
+        {
+          ...COMPANY_FALLS,
+          factions: ['independent'],
+          value: FORMER_BW_OFFICER,
+        },
       ],
       devilFruit: [{ episode: 66, value: ['kilo-kilo-fruit'] }],
     },
@@ -1036,12 +1081,48 @@ export const alabasta: OnePieceSaga = {
         // Ch 1074 / ep 1106: seen aboard Morgans’s airship.
         { episode: 1106, chapter: 1074, value: 'alive' },
       ],
+      // Two entries at one gate are a group already left where it is told: the
+      // second stands, the first only lists her there (#2010). She is Miss
+      // Wednesday no more by her record, and the clan is a childhood memory.
       affiliation: [
         {
           episode: 67,
+          chapter: 114,
+          factions: ['baroque-works'],
           value: {
-            it: 'Regno di Alabasta, principessa',
-            en: 'Kingdom of Alabasta, princess',
+            it: 'Baroque Works, Miss Wednesday',
+            en: 'Baroque Works, Miss Wednesday',
+          },
+        },
+        {
+          episode: 67,
+          chapter: 114,
+          factions: ['alabasta-kingdom'],
+          value: PRINCESS,
+        },
+        {
+          episode: 100,
+          chapter: 164,
+          factions: ['sand-sand-clan', 'alabasta-kingdom'],
+          value: {
+            it: 'Gruppo Suna-Suna, vicecapo; Regno di Alabasta, principessa',
+            en: 'Sand-Sand Clan, vice-leader; Kingdom of Alabasta, princess',
+          },
+        },
+        {
+          episode: 100,
+          chapter: 164,
+          factions: ['alabasta-kingdom'],
+          value: PRINCESS,
+        },
+        // Doflamingo names her family to Law: ch 722 / ep 653.
+        {
+          episode: 653,
+          chapter: 722,
+          factions: ['alabasta-kingdom', 'nefertari-family'],
+          value: {
+            it: 'Regno di Alabasta, principessa; famiglia Nefertari',
+            en: 'Kingdom of Alabasta, princess; Nefertari family',
           },
         },
       ],
@@ -1070,6 +1151,7 @@ export const alabasta: OnePieceSaga = {
             en: 'Member of Buggy’s crew',
           },
         },
+        { episode: 1086, chapter: 1058, value: CROSS_GUILD_ROLE },
       ],
       log: {
         it: 'È in vacanza su un’isola con la sua socia e beve tè. Quando viene a sapere che Mr. Five è stato sconfitto non si stupisce: per lui è uno sciocco che si è fidato troppo dei poteri del suo frutto. Decide di dare una lezione a chi lo ha battuto.',
@@ -1094,6 +1176,11 @@ export const alabasta: OnePieceSaga = {
         { episode: 70, factions: ['baroque-works'], value: BW },
         { episode: 91, factions: ['baroque-works'], value: BW_OFFICER },
         {
+          ...COMPANY_FALLS,
+          factions: ['independent'],
+          value: FORMER_BW_OFFICER,
+        },
+        {
           episode: 424,
           chapter: 527,
           factions: ['independent'],
@@ -1112,6 +1199,14 @@ export const alabasta: OnePieceSaga = {
           factions: ['buggy-pirates'],
           value: { it: 'Ciurma di Bagy', en: 'Buggy’s crew' },
         },
+        // Ch 1058 p. 8 / ep 1086: he works for Crocodile again, and says he
+        // never joined Buggy's crew.
+        {
+          episode: 1086,
+          chapter: 1058,
+          factions: ['cross-guild'],
+          value: { it: 'Cross Guild', en: 'Cross Guild' },
+        },
       ],
       devilFruit: [{ episode: 73, chapter: 120, value: ['wax-wax-fruit'] }],
     },
@@ -1124,8 +1219,9 @@ export const alabasta: OnePieceSaga = {
       },
       status: [{ episode: 70, value: 'alive' }],
       affiliation: [
-        { episode: 70, value: BW },
-        { episode: 91, value: BW_OFFICER },
+        { episode: 70, factions: ['baroque-works'], value: BW },
+        { episode: 91, factions: ['baroque-works'], value: BW_OFFICER },
+        { ...COMPANY_FALLS, value: FORMER_BW_OFFICER },
       ],
     },
     'dorry': {
@@ -1148,10 +1244,8 @@ export const alabasta: OnePieceSaga = {
         {
           episode: 71,
           chapter: 118,
-          value: {
-            it: 'Pirati Guerrieri Giganti, co-capitano',
-            en: 'Giant Warrior Pirates, co-captain',
-          },
+          factions: ['giant-warrior-pirates'],
+          value: GIANT_CAPTAIN,
         },
       ],
       // Episode 71 adapts chapter 116, where he calls himself the mightiest
@@ -1192,10 +1286,8 @@ export const alabasta: OnePieceSaga = {
         {
           episode: 71,
           chapter: 118,
-          value: {
-            it: 'Pirati Guerrieri Giganti, co-capitano',
-            en: 'Giant Warrior Pirates, co-captain',
-          },
+          factions: ['giant-warrior-pirates'],
+          value: GIANT_CAPTAIN,
         },
       ],
       // Episode 71 adapts chapter 116, where he calls himself the mightiest
@@ -1262,14 +1354,18 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         {
           episode: 79,
-          factions: ['independent'],
-          value: { it: 'Capitano del Bliking', en: 'Captain of the Bliking' },
+          chapter: 133,
+          factions: ['bliking-pirates'],
+          value: { it: 'Pirati Bliking, capitano', en: 'Bliking Pirates, captain' },
         },
         {
           episode: 80,
           chapter: 133,
-          factions: ['independent'],
-          value: { it: 'Re di Drum, in esilio', en: 'King of Drum, in exile' },
+          factions: ['bliking-pirates', 'drum-kingdom'],
+          value: {
+            it: 'Re di Drum, in esilio; Pirati Bliking, capitano',
+            en: 'King of Drum, in exile; Bliking Pirates, captain',
+          },
         },
         // Ch 151 / ep 89: Luffy sends him flying out of the kingdom.
         {
@@ -1278,9 +1374,11 @@ export const alabasta: OnePieceSaga = {
           factions: ['independent'],
           value: { it: 'Deposto', en: 'Deposed' },
         },
+        // Preparing for the Reverie as its king: ch 823 p. 8 / ep 778.
         {
-          episode: 878,
-          factions: ['independent'],
+          episode: 778,
+          chapter: 823,
+          factions: ['black-drum-kingdom'],
           value: {
             it: 'Re del Regno di Black Drum',
             en: 'King of the Black Drum Kingdom',
@@ -1321,6 +1419,11 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         { episode: 78, factions: ['baroque-works'], value: BW },
         { episode: 91, factions: ['baroque-works'], value: BW_OFFICER },
+        {
+          ...COMPANY_FALLS,
+          factions: ['independent'],
+          value: FORMER_BW_OFFICER,
+        },
         // Still a prisoner at 451: he stays behind at the Gates of Justice.
         {
           episode: 431,
@@ -1359,17 +1462,17 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         {
           episode: 80,
-          factions: ['independent'],
+          factions: ['drum-kingdom'],
           value: {
-            it: 'Capitano della guardia dell’isola di Drum',
-            en: 'Captain of Drum Island’s guard',
+            it: 'Regno di Drum, capitano della guardia dell’isola',
+            en: 'Drum Kingdom, captain of the island’s guard',
           },
         },
         {
           episode: 324,
           chapter: 440,
-          factions: ['independent'],
-          value: { it: 'Isola di Drum, re', en: 'Drum Island, king' },
+          factions: ['drum-kingdom'],
+          value: { it: 'Re di Drum', en: 'King of Drum' },
         },
       ],
       origin: [
@@ -1393,8 +1496,8 @@ export const alabasta: OnePieceSaga = {
         { episode: 95, chapter: 159, value: 'deceased' },
       ],
       affiliation: [
-        { episode: 79, chapter: 130, value: BW },
-        { episode: 91, value: BW_FRONTIER },
+        { episode: 79, chapter: 130, factions: ['baroque-works'], value: BW },
+        { episode: 91, factions: ['baroque-works'], value: BW_FRONTIER },
       ],
     },
     'kureha': {
@@ -1552,9 +1655,20 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         {
           episode: 87,
+          factions: ['bliking-pirates', 'drum-kingdom'],
           value: {
-            it: 'Seguito di Wapol; ex capo di stato maggiore del Regno di Drum',
-            en: 'Wapol’s retinue; former chief of staff of the Drum Kingdom',
+            it: 'Pirati Bliking; Regno di Drum, capo di stato maggiore di Wapol',
+            en: 'Bliking Pirates; Drum Kingdom, Wapol’s chief of staff',
+          },
+        },
+        // Wapol is thrown out of the kingdom, and his rule and his crew end
+        // there: ch 151 / ep 89.
+        {
+          episode: 89,
+          chapter: 151,
+          value: {
+            it: 'Ex capo di stato maggiore del Regno di Drum',
+            en: 'Former chief of staff of the Drum Kingdom',
           },
         },
       ],
@@ -1578,9 +1692,20 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         {
           episode: 87,
+          factions: ['bliking-pirates', 'drum-kingdom'],
           value: {
-            it: 'Seguito di Wapol; ex magistrato del Regno di Drum',
-            en: 'Wapol’s retinue; former magistrate of the Drum Kingdom',
+            it: 'Pirati Bliking; Regno di Drum, magistrato di Wapol',
+            en: 'Bliking Pirates; Drum Kingdom, Wapol’s magistrate',
+          },
+        },
+        // Wapol is thrown out of the kingdom, and his rule and his crew end
+        // there: ch 151 / ep 89.
+        {
+          episode: 89,
+          chapter: 151,
+          value: {
+            it: 'Ex magistrato del Regno di Drum',
+            en: 'Former magistrate of the Drum Kingdom',
           },
         },
       ],
@@ -1601,7 +1726,10 @@ export const alabasta: OnePieceSaga = {
         en: 'He and his partner are the Unluckies, the pair who carry Mr. 0’s orders and deal with the agents who fail. He lights the bombs they drop on traitors with a pair of clawed clam shells, and fights with the same shells. At Whisky Peak he overheard the boss’s name said aloud, and sketched the faces of the pirates who heard it.',
       },
       status: [{ episode: 91, value: 'alive' }],
-      affiliation: [{ episode: 91, value: UNLUCKIES }],
+      affiliation: [
+        { episode: 91, factions: ['baroque-works'], value: UNLUCKIES },
+        { ...COMPANY_FALLS, value: FORMER_UNLUCKIES },
+      ],
     },
     'miss-friday': {
       relationships: alabastaRelationships['miss-friday'],
@@ -1611,7 +1739,10 @@ export const alabasta: OnePieceSaga = {
         en: 'She is the vulture of the Unluckies, and flies her otter partner wherever Mr. 0 sends them. From the air they drop parcel bombs on the agents who fail or run, and at close range she opens fire with the machine guns strapped to her back. She understands every word said near her, and passes it on.',
       },
       status: [{ episode: 91, value: 'alive' }],
-      affiliation: [{ episode: 91, value: UNLUCKIES }],
+      affiliation: [
+        { episode: 91, factions: ['baroque-works'], value: UNLUCKIES },
+        { ...COMPANY_FALLS, value: FORMER_UNLUCKIES },
+      ],
     },
     'crocodile': {
       relationships: alabastaRelationships.crocodile,
@@ -1719,7 +1850,18 @@ export const alabasta: OnePieceSaga = {
         {
           episode: 93,
           chapter: 160,
+          factions: ['alabasta-kingdom'],
           value: { it: 'Re di Alabasta', en: 'King of Alabasta' },
+        },
+        // Doflamingo names his family to Law: ch 722 / ep 653.
+        {
+          episode: 653,
+          chapter: 722,
+          factions: ['alabasta-kingdom', 'nefertari-family'],
+          value: {
+            it: 'Re di Alabasta; famiglia Nefertari',
+            en: 'King of Alabasta; Nefertari family',
+          },
         },
       ],
       origin: [
@@ -1761,10 +1903,22 @@ export const alabasta: OnePieceSaga = {
       status: [{ episode: 100, chapter: 164, value: 'alive' }],
       // Ch 164 / ep 100: the boy leaves the palace to build Yuba with his
       // father, and Vivi tells Nami he leads the rebels (ch 164 p19).
+      // The clan he led eleven years earlier is over: two entries at one gate, as
+      // for Vivi.
       affiliation: [
         {
           episode: 100,
           chapter: 164,
+          factions: ['sand-sand-clan'],
+          value: {
+            it: 'Gruppo Suna-Suna, capo',
+            en: 'Sand-Sand Clan, leader',
+          },
+        },
+        {
+          episode: 100,
+          chapter: 164,
+          factions: ['alabasta-rebel-army'],
           value: {
             it: 'Esercito ribelle di Alabasta, capo',
             en: 'Rebel army of Alabasta, leader',
@@ -1884,10 +2038,24 @@ export const alabasta: OnePieceSaga = {
           episode: 95,
           chapter: 159,
           factions: ['whitebeard-pirates'],
+          value: WHITEBEARD_COMMANDER,
+        },
+        // His first crew, told in ch 552 (p. 6-14) / ep 461, as he remembers how
+        // he met Whitebeard: two entries at one gate, as for Vivi.
+        {
+          episode: 461,
+          chapter: 552,
+          factions: ['spade-pirates'],
           value: {
-            it: 'Pirati di Barbabianca, comandante della seconda divisione',
-            en: 'Whitebeard Pirates, second division commander',
+            it: 'Pirati di Picche, capitano',
+            en: 'Spade Pirates, captain',
           },
+        },
+        {
+          episode: 461,
+          chapter: 552,
+          factions: ['whitebeard-pirates'],
+          value: WHITEBEARD_COMMANDER,
         },
       ],
       origin: [
@@ -1917,10 +2085,13 @@ export const alabasta: OnePieceSaga = {
             en: 'Nami’s and Vivi’s mount',
           },
         },
+        // The soldiers say Vivi made him one of the squad: ch 217 p. 11 / ep 130.
         {
           episode: 130,
+          chapter: 217,
+          factions: ['super-spot-billed-duck-squad', 'alabasta-kingdom'],
           value: {
-            it: 'Squadra delle Super Anatre di Alabasta',
+            it: 'Squadra di anatre combattenti di Alabasta',
             en: 'Alabasta’s Super Spot-Billed Duck Squad',
           },
         },
@@ -1955,6 +2126,11 @@ export const alabasta: OnePieceSaga = {
       ],
       affiliation: [
         { episode: 103, factions: ['baroque-works'], value: BW_OFFICER },
+        {
+          ...COMPANY_FALLS,
+          factions: ['independent'],
+          value: FORMER_BW_OFFICER,
+        },
         // Episode 434 adapts chapter 533, where he is first seen in Impel
         // Down, hauling lumber on Level 4.
         {
@@ -1995,6 +2171,11 @@ export const alabasta: OnePieceSaga = {
       ],
       affiliation: [
         { episode: 103, factions: ['baroque-works'], value: BW_OFFICER },
+        {
+          ...COMPANY_FALLS,
+          factions: ['independent'],
+          value: FORMER_BW_OFFICER,
+        },
       ],
       devilFruit: [
         { episode: 117, chapter: 190, value: ['spike-spike-fruit'] },
@@ -2013,7 +2194,10 @@ export const alabasta: OnePieceSaga = {
         // the beaten officer agents along with Crocodile.
         { episode: 127, chapter: 211, value: 'imprisoned' },
       ],
-      affiliation: [{ episode: 103, value: BW_OFFICER }],
+      affiliation: [
+        { episode: 103, factions: ['baroque-works'], value: BW_OFFICER },
+        { ...COMPANY_FALLS, value: FORMER_BW_OFFICER },
+      ],
     },
     'miss-merry-christmas': {
       relationships: alabastaRelationships['miss-merry-christmas'],
@@ -2034,6 +2218,11 @@ export const alabasta: OnePieceSaga = {
       ],
       affiliation: [
         { episode: 103, factions: ['baroque-works'], value: BW_OFFICER },
+        {
+          ...COMPANY_FALLS,
+          factions: ['independent'],
+          value: FORMER_BW_OFFICER,
+        },
       ],
       devilFruit: [{ episode: 113, chapter: 184, value: ['mole-mole-fruit'] }],
     },
@@ -2092,6 +2281,14 @@ export const alabasta: OnePieceSaga = {
             en: 'Baroque Works, Mr. 4’s weapon',
           },
         },
+        {
+          ...COMPANY_FALLS,
+          factions: ['independent'],
+          value: {
+            it: 'Arma di Mr. Four, un tempo di Baroque Works',
+            en: 'Mr. 4’s weapon, formerly of Baroque Works',
+          },
+        },
       ],
       devilFruit: [{ episode: 113, value: ['dog-dog-fruit-model-dachshund'] }],
     },
@@ -2107,6 +2304,7 @@ export const alabasta: OnePieceSaga = {
         {
           episode: 120,
           chapter: 196,
+          factions: ['alabasta-kingdom'],
           value: {
             it: 'Regno di Alabasta, guardia reale',
             en: 'Kingdom of Alabasta, royal guard',
@@ -2123,7 +2321,15 @@ export const alabasta: OnePieceSaga = {
         en: 'He and his partner are the snipers Crocodile has placed in the clock tower, beside a cannon set to fire on the square at a set time. He dresses in sevens, laughs as he waits to light the fuse and shoots at anyone who comes near the tower.',
       },
       status: [{ episode: 125, chapter: 206, value: 'alive' }],
-      affiliation: [{ episode: 125, chapter: 206, value: BW_FRONTIER }],
+      affiliation: [
+        {
+          episode: 125,
+          chapter: 206,
+          factions: ['baroque-works'],
+          value: BW_FRONTIER,
+        },
+        { ...COMPANY_FALLS, value: FORMER_BW_FRONTIER },
+      ],
     },
     'miss-fathers-day': {
       relationships: alabastaRelationships['miss-fathers-day'],
@@ -2133,7 +2339,15 @@ export const alabasta: OnePieceSaga = {
         en: 'She wears a frog costume, laughs like a frog and carries a gun to match. From the clock tower she shot a royal guard out of the sky. She and her partner are counting on this last mission to earn them a promotion.',
       },
       status: [{ episode: 125, chapter: 206, value: 'alive' }],
-      affiliation: [{ episode: 125, chapter: 206, value: BW_FRONTIER }],
+      affiliation: [
+        {
+          episode: 125,
+          chapter: 206,
+          factions: ['baroque-works'],
+          value: BW_FRONTIER,
+        },
+        { ...COMPANY_FALLS, value: FORMER_BW_FRONTIER },
+      ],
     },
     'hina': {
       relationships: alabastaRelationships.hina,
@@ -2179,6 +2393,7 @@ export const alabasta: OnePieceSaga = {
         {
           episode: 128,
           chapter: 213,
+          factions: ['alabasta-kingdom'],
           value: {
             it: 'Regno di Alabasta, capocuoca del palazzo',
             en: 'Kingdom of Alabasta, palace head chef',
@@ -2207,7 +2422,23 @@ export const alabasta: OnePieceSaga = {
         { episode: 1178, chapter: 1148, value: 'captured' },
       ],
       affiliation: [
-        { episode: 130, factions: ['straw-hat-pirates'], value: STRAW_HATS },
+        // She was Crocodile's partner until the company fell: two entries at one
+        // gate, as for Vivi.
+        {
+          episode: 130,
+          chapter: 218,
+          factions: ['baroque-works'],
+          value: {
+            it: 'Baroque Works, Miss All Sunday',
+            en: 'Baroque Works, Miss All Sunday',
+          },
+        },
+        {
+          episode: 130,
+          chapter: 218,
+          factions: ['straw-hat-pirates'],
+          value: STRAW_HATS,
+        },
         // Ch 340 / ep 240: she tells Sanji and Chopper goodbye and walks away.
         {
           episode: 240,
