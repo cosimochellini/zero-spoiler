@@ -1,11 +1,14 @@
+import type { Affiliation } from '~/data/types'
+
 import { electionChronicles } from './election.chronicle'
 import { kakinChronicles } from './kakin.chronicle'
-import type { HunterSaga } from './saga'
+import type { HunterSaga, HunterVocabulary } from './saga'
 
-const SHORTLIST_AFFILIATION = [
+const SHORTLIST_AFFILIATION: Affiliation<HunterVocabulary>[] = [
   {
     episode: 141,
     chapter: 326,
+    factions: ['hunter-association'],
     value: { it: 'Associazione Hunter', en: 'Hunter Association' },
   },
 ]
@@ -289,6 +292,7 @@ export const ELECTION_POLITICS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 137,
           chapter: 319,
+          factions: ['hunter-association'],
           value: { it: 'Associazione Hunter', en: 'Hunter Association' },
         },
       ],
@@ -321,6 +325,7 @@ export const ELECTION_POLITICS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 137,
           chapter: 319,
+          factions: ['hunter-association', 'zodiacs'],
           value: {
             it: 'Associazione Hunter, Zodiaco',
             en: 'Hunter Association, Zodiacs',
@@ -385,6 +390,7 @@ export const ELECTION_POLITICS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 137,
           chapter: 319,
+          factions: ['hunter-association', 'zodiacs'],
           value: {
             it: 'Associazione Hunter, Zodiaco',
             en: 'Hunter Association, Zodiacs',
@@ -462,6 +468,7 @@ export const ELECTION_POLITICS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 137,
           chapter: 320,
+          factions: ['hunter-association', 'zodiacs'],
           value: {
             it: 'Associazione Hunter, Zodiaco',
             en: 'Hunter Association, Zodiacs',
@@ -504,6 +511,7 @@ export const ELECTION_POLITICS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 137,
           chapter: 321,
+          factions: ['hunter-association', 'zodiacs'],
           value: {
             it: 'Associazione Hunter, Zodiaco',
             en: 'Hunter Association, Zodiacs',
@@ -550,6 +558,7 @@ export const ELECTION_POLITICS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 137,
           chapter: 320,
+          factions: ['hunter-association', 'zodiacs'],
           value: {
             it: 'Associazione Hunter, Zodiaco',
             en: 'Hunter Association, Zodiacs',
@@ -591,6 +600,7 @@ export const ELECTION_POLITICS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 137,
           chapter: 320,
+          factions: ['hunter-association', 'zodiacs'],
           value: {
             it: 'Associazione Hunter, Zodiaco',
             en: 'Hunter Association, Zodiacs',
@@ -632,6 +642,7 @@ export const ELECTION_POLITICS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 137,
           chapter: 326,
+          factions: ['hunter-association', 'zodiacs'],
           value: {
             it: 'Associazione Hunter, Zodiaco',
             en: 'Hunter Association, Zodiacs',
@@ -697,6 +708,7 @@ export const ELECTION_POLITICS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 137,
           chapter: 321,
+          factions: ['hunter-association', 'zodiacs'],
           value: {
             it: 'Associazione Hunter, Zodiaco',
             en: 'Hunter Association, Zodiacs',
@@ -706,6 +718,7 @@ export const ELECTION_POLITICS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
           episode: 148,
           chapter: 340,
           source: 'chapter',
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter; squadra di spedizione di Beyond Netero',
             en: 'Hunter Association; Beyond Netero’s expedition team',
@@ -761,6 +774,7 @@ export const ELECTION_POLITICS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 137,
           chapter: 320,
+          factions: ['hunter-association', 'zodiacs'],
           value: {
             it: 'Associazione Hunter, Zodiaco',
             en: 'Hunter Association, Zodiacs',
@@ -799,6 +813,7 @@ export const ELECTION_POLITICS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 137,
           chapter: 326,
+          factions: ['hunter-association', 'zodiacs'],
           value: {
             it: 'Associazione Hunter, Zodiaco',
             en: 'Hunter Association, Zodiacs',
@@ -840,6 +855,7 @@ export const ELECTION_POLITICS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 137,
           chapter: 321,
+          factions: ['hunter-association', 'zodiacs'],
           value: {
             it: 'Associazione Hunter, Zodiaco',
             en: 'Hunter Association, Zodiacs',
@@ -849,6 +865,7 @@ export const ELECTION_POLITICS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
           episode: 148,
           chapter: 348,
           source: 'chapter',
+          factions: ['hunter-association', 'zodiacs'],
           value: {
             it: 'Associazione Hunter, Zodiaco; infiltrato dalla parte di Beyond',
             en: 'Hunter Association, Zodiacs; infiltrator on Beyond’s side',

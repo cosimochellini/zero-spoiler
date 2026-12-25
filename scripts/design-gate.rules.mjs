@@ -49,7 +49,7 @@ function seriesPages(slug, own, sample) {
     const id = ids[kind] ?? listed[0]
     if (id !== undefined && !listed.includes(id)) {
       throw new Error(
-        `the sample ${slug}/${kind}/${id} is not in the sitemap: update SAMPLES in scripts/design-gate.mjs`,
+        `the sample ${slug}/${kind}/${id} is not in the sitemap: update scripts/design-gate.samples.mjs`,
       )
     }
     const index = { path: `${root}/${kind}` }

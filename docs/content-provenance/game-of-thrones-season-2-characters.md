@@ -368,7 +368,8 @@ order them.
 - Tickler: role Gregor Clegane's torturer, Gregor Clegane's men. Show: opens
   dead at 15 (Jaqen breaks his neck). Books: alive; his death in A Storm of
   Swords is past the stage. Owner check: episode 14 calls him "one known as the
-  Tickler" in narration. Italian kept as "Tickler": no Italian page.
+  Tickler" in narration. Italian "Messer Sottile" (Italian Wikipedia's TV cast
+  list; #2111).
 - Chiswyck: Gregor Clegane's man, deceased at 104 (Arya VII, a fall from a wall,
   Jaqen's first death). Italian kept as "Chiswyck".
 - Weese: understeward at Harrenhal from his gate at 104 (Arya VII; Arya VI, 100,
@@ -538,8 +539,8 @@ order them.
   (20) and the books' defeat at Torrhen's Square (told at 130) change no field.
   Italian "Dagmer" (TV cast list).
 - Black Lorren: ironborn raider; deceased at 143 (Bran VII, his body among the
-  dead), episode 20 ordering it. Italian kept as "Black Lorren" (the TV cast
-  list has "Lorren").
+  dead), episode 20 ordering it. Italian "Lorren il Nero" (the Italian Game of
+  Thrones Wiki; #2111).
 - Wex Pyke: Theon's squire. Italian kept.
 - Farlen: kennelmaster of Winterfell; deceased at 130 (Theon V: Theon beheads
   him as the scapegoat for three ironmen), episode 18 ordering it. Italian
@@ -550,7 +551,8 @@ order them.
 - Ramsay Snow: bastard of Roose Bolton, House Bolton; filed under his name
   inside the stage, not the later Bolton. Italian kept as "Ramsay Snow" (Italian
   Wikipedia heads him Ramsay Bolton, "nato Snow").
-- Big and Little Walder Frey: wards at Winterfell, House Frey. Italian kept.
+- Big and Little Walder Frey: wards at Winterfell, House Frey. Italian "Grande"
+  and "Piccolo Walder Frey" (the Italian Game of Thrones Wiki; #2111).
 - Wyman Manderly: Lord of White Harbor. Italian "Wyman Manderly".
 - Donella Hornwood: Lady of the Hornwood; `captured` at 102 (Bran IV, taken to
   wife by force), deceased at 109 (Bran V, Ser Rodrik returns with a prisoner

@@ -15,7 +15,7 @@ import {
   type Swept,
   wordsPage,
 } from './endpoint.server'
-import { factionIndex } from './factions.server'
+import { FACTION_ENDPOINTS } from './factionPayloads.server'
 import { fillerPage, peekFiller } from './filler.server'
 import { fruitPage } from './fruitPage.server'
 import {
@@ -315,12 +315,8 @@ export const ENDPOINTS = {
     keys: (archive) => archive.arcs.map(({ id }) => id),
     page: ({ id }, r) => arcs.arcBands(id, r) ?? null,
   }),
-  // The factions' index (#2005).
-  loadFactions: archivePage({
-    input: 'located',
-    reads: 'page',
-    page: (_, r) => factionIndex(r),
-  }),
+  // Last, as they came (#2005).
+  ...FACTION_ENDPOINTS,
 }
 
 /** One server function's payload, bound to one archive, as the sweep asks it. */

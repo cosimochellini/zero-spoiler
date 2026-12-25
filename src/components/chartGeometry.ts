@@ -259,3 +259,8 @@ export function nextOf(
     }
   }
 }
+
+/** A point, as a React key: no two stops share one. */
+export function keyOf({ x, y }: Point): string {
+  return `${String(x)}-${String(y)}`
+}

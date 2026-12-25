@@ -21,6 +21,7 @@ export const SHIP_DOSSIERS: Record<string, ShipDossier> = {
     fate: [
       {
         episode: 18,
+        chapter: 41,
         value: { it: 'La nave della ciurma.', en: 'The crew’s ship.' },
       },
       {

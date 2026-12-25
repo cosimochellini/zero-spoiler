@@ -2278,6 +2278,7 @@ export const summitWar: OnePieceSaga = {
         },
         {
           episode: 441,
+          chapter: 541,
           factions: ['revolutionary-army'],
           value: {
             it: 'Armata Rivoluzionaria; livello 5.5 di Impel Down',
@@ -2454,6 +2455,7 @@ export const summitWar: OnePieceSaga = {
       affiliation: [
         {
           episode: 151,
+          factions: ['blackbeard-pirates'],
           value: {
             it: 'Pirati di Barbanera; ex sceriffo del West Blue',
             en: 'Blackbeard Pirates; former West Blue sheriff',
@@ -2463,6 +2465,7 @@ export const summitWar: OnePieceSaga = {
         {
           episode: 752,
           chapter: 803,
+          factions: ['blackbeard-pirates'],
           value: {
             it: 'Pirati di Barbanera, capitano della quinta nave',
             en: 'Blackbeard Pirates, fifth ship captain',

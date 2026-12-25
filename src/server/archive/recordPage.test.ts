@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest'
 import { arcTableOf } from '~/data/arcs'
 import type { Entity } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
+import { FACTION_ARCHIVE } from '~/test/factions'
 import { bookmarkAt, recordPageOf, type Unit } from '~/test/gates'
 import { LOADED_SERIES, ONE_PIECE_LOADED } from '~/test/series'
 
@@ -25,6 +26,7 @@ const UNITS: Unit[] = ['episode', 'chapter']
 const COVERED_PINS: Extras = {
   ability: {},
   arc: {},
+  faction: {},
   character: {
     log: null,
     facts: { mode: 'facts' },
@@ -44,6 +46,7 @@ function pagedIn(copy: Reader['archive']): [keyof Extras, Entity[]][] {
     ['fruit', copy.fruits],
     ['ability', copy.abilities],
     ['arc', arcTableOf(copy).arcs.map(({ arc }) => arc)],
+    ['faction', copy.entities.filter(({ kind }) => kind === 'faction')],
   ]
 }
 
@@ -127,7 +130,11 @@ describe('a record page before its record', () => {
   })
 
   it.each(
-    LOADED_SERIES.flatMap(({ archive, slug }) =>
+    [
+      ...LOADED_SERIES,
+      // Its factions show every rule of who is a member (#2005).
+      { archive: FACTION_ARCHIVE, slug: 'the factions’ fixture' },
+    ].flatMap(({ archive, slug }) =>
       UNITS.map((unit) => ({ archive, slug, unit })),
     ),
   )(

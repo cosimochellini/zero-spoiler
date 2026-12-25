@@ -67,12 +67,14 @@ export const PHANTOM_TROUPE: PowerBody<HunterVocabulary> = {
   id: 'phantom-troupe',
   kind: 'crew',
   description: [
+    // Only what both media tell. The manga alone says at chapter 2 that they
+    // are thieves and that Kurapika is the last of his clan (#2412).
     {
       chapter: 2,
       episode: 1,
       value: {
-        en: 'A band of thieves who wiped out an entire clan, leaving a single survivor who sets out to become a Hunter and catch them.',
-        it: 'Una banda di ladri che ha sterminato un intero clan, lasciando un solo superstite deciso a diventare Hunter per catturarli.',
+        en: 'A group that wiped out a young man’s clan. He sets out to become a Hunter and catch them.',
+        it: 'Un gruppo che ha sterminato il clan di un ragazzo, che parte per diventare Hunter e catturare i responsabili.',
       },
     },
     // The count, which no source confirms the anime says: the manga's alone.

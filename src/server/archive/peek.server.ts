@@ -2,6 +2,7 @@ import type { Entity } from '~/data/types'
 
 import { abilityRecord } from './abilities.server'
 import { arcRecord } from './arcs.server'
+import { factionRecord } from './factions.server'
 import { fruitRecord } from './fruitPage.server'
 import { entityForHandle } from './handle.server'
 import { characterRecord } from './pages.server'
@@ -93,3 +94,6 @@ export const peekAbility = liftPage(abilityRecord)
 
 /** An arc, as its own page draws it. */
 export const peekArc = liftPage(arcRecord)
+
+/** A faction, as its own page draws it. */
+export const peekFaction = liftPage(factionRecord)

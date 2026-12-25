@@ -51,16 +51,16 @@ const SENT_ID = /[{,]id:"(?<id>[^"]+)"[,}]/gu
 
 /**
  * The record kinds, as their index's path names them, with no social card
- * of their own yet: arcs until #2038. Drop a kind here once it has cards,
- * so its pages are held to the card again.
+ * of their own yet: arcs until #2038, and factions (#2005). Drop a kind here
+ * once it has cards, so its pages are held to the card again.
  */
-const NO_CARD = new Set(['arcs'])
+const NO_CARD = new Set(['arcs', 'factions'])
 
 /**
  * A bookmarked page as the gate must find it. A record whose gate moved past
  * the sample's bookmark still answers 200, as a page under fog. An open
  * record's page has the record's own card as its `og:image`, or, for a kind
- * with no cards yet (arcs, #2038), the record whole in its loader data
+ * with no cards yet (`NO_CARD`), the record whole in its loader data
  * (#2000).
  * @param {{slug: string, locale: string, ep: number, id?: string, path: string}} page The
  *   page asked for.
@@ -81,6 +81,6 @@ export function bookmarkedPageProblem(page, response) {
     response.html.includes(`/og/${slug}/${locale}/${id}.png`)
     || (NO_CARD.has(kind) && sent.some((sentId) => sentId === id))
   return open ? null : (
-      `is under fog at episode ${ep}: raise the bookmark or pick another record in SAMPLES`
+      `is under fog at episode ${ep}: raise the bookmark or pick another record in scripts/design-gate.samples.mjs`
     )
 }

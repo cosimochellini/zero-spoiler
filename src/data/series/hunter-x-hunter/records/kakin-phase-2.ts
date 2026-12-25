@@ -398,6 +398,7 @@ export const KAKIN_PHASE_2: Pick<HunterSaga, 'dossiers' | 'entries'> = {
           episode: 148,
           chapter: 359,
           source: 'chapter',
+          factions: ['hunter-association'],
           value: { it: 'Associazione Hunter', en: 'Hunter Association' },
         },
       ],
@@ -523,6 +524,7 @@ export const KAKIN_PHASE_2: Pick<HunterSaga, 'dossiers' | 'entries'> = {
           episode: 148,
           chapter: 370,
           source: 'chapter',
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter; personale del tredicesimo principe',
             en: 'Hunter Association; Thirteenth Prince’s staff',
@@ -1069,7 +1071,9 @@ export const KAKIN_PHASE_2: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         it: 'Interrogato da Kurapika, dice la verità: non sapeva nulla della guerra di successione. Poi una bestia di Nen gli chiede se è libero, e lui accoltella le due guardie legate e un collega.',
         en: 'Questioned by Kurapika, he tells the truth: he knew nothing about the succession war. Then a Nen beast asks him if he is free, and he stabs the two bound guards and a colleague.',
       },
-      affiliation: [{ ...at(360), value: WOBLE_HUNTERS }],
+      affiliation: [
+        { ...at(360), factions: ['hunter-association'], value: WOBLE_HUNTERS },
+      ],
       status: [
         { ...at(360), value: 'alive' },
         // Arrested by the royal army for the three killings (361).
@@ -1175,7 +1179,9 @@ export const KAKIN_PHASE_2: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         it: 'Bill spiega che serviva proprio la sua capacità: poteva trasformarsi in una barca o in un’auto per cinque persone e portarle via dalla nave.',
         en: 'Bill explains that his was the ability they needed: he could turn into a boat or a car for five people and carry them off the ship.',
       },
-      affiliation: [{ ...at(361), value: WOBLE_HUNTERS }],
+      affiliation: [
+        { ...at(361), factions: ['hunter-association'], value: WOBLE_HUNTERS },
+      ],
       status: [{ ...at(361), value: 'deceased' }],
       relationships: [
         {

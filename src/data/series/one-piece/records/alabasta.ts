@@ -1806,7 +1806,7 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         {
           episode: 100,
-          factions: ['alabasta'],
+          factions: ['alabasta-kingdom'],
           value: {
             it: 'Regno di Alabasta, guardia reale',
             en: 'Kingdom of Alabasta, royal guard',
@@ -1838,7 +1838,7 @@ export const alabasta: OnePieceSaga = {
       affiliation: [
         {
           episode: 100,
-          factions: ['alabasta'],
+          factions: ['alabasta-kingdom'],
           value: {
             it: 'Regno di Alabasta, guardia reale',
             en: 'Kingdom of Alabasta, royal guard',

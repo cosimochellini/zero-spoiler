@@ -20,10 +20,9 @@ export interface HunterEntity extends Entity {
 /**
  * Hunter x Hunter's words, labelled in `../placeWords`: what kind of place a
  * place is, and whether it lies on an island or on the mainland, the one
- * piece of geography the Hunter Exam tells. Its groups are the bodies of the
- * ranks page alone (#1441), labelled in
- * `~/i18n/dictionaries/hunter-x-hunter/groups`: an affiliation is still prose
- * alone, tagged with no group, and no page sorts anyone by faction (#760).
+ * piece of geography the Hunter Exam tells. Its groups are its factions
+ * (`./factions`), labelled in `~/i18n/dictionaries/hunter-x-hunter/groups`: an
+ * affiliation whose prose names one is tagged with it (#2020).
  */
 export interface HunterVocabulary extends Vocabulary {
   form:

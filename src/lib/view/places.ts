@@ -8,7 +8,7 @@
 import type { Gated } from '~/lib/progress/spoiler'
 import type { ChartPoint } from '~/lib/view/chart'
 import type { Debuted } from '~/lib/view/debut'
-import type { MapRect, MapRegionView } from '~/lib/view/map'
+import type { MapPoint, MapRect, MapRegionView } from '~/lib/view/map'
 import type {
   CoveredRecord,
   PageUnit,
@@ -111,6 +111,47 @@ export interface RouteStopView {
   ship: null | number
 }
 
+/** A name written only where the map is wide (`PlaceMapNames`). */
+export interface WideName {
+  wide?: true
+}
+
+/**
+ * A place's name on a place's map: how far its middle stands off its stop's
+ * point, in pixels at a 16 px root. The words are the stop's, in `route`.
+ */
+export interface PlaceNameView extends WideName {
+  id: string
+  x: number
+  y: number
+}
+
+/** A region's name on a place's map; the words are in `regions`. */
+export interface RegionNameView extends WideName {
+  at: MapPoint
+  id: string
+}
+
+/** The name of the place a map's page is about. */
+export interface OwnNameView {
+  /** Its spot off its dot, with a line to it; absent beside the dot. */
+  at?: MapPoint
+  /** The edge of a narrow map it is set along. */
+  edge: 'bottom' | 'top'
+  lines: string[]
+  /** How wide it is on one line, in pixels at a 16 px root. */
+  width: number
+  x: number
+  y: number
+}
+
+/** The names on a routeless map's stretch, and where each stands (#2402). */
+export interface PlaceNamesView {
+  own: OwnNameView
+  places: PlaceNameView[]
+  regions: RegionNameView[]
+}
+
 /**
  * The stretch of the sea chart a place's page draws: the route the reader
  * has sailed, cropped around this place. Only open stops have a point, so
@@ -122,6 +163,11 @@ export interface PlaceChartView {
   fogged: number
   /** This place's index in `route`. */
   here: number
+  /**
+   * The names the map writes, chosen by the server (`placeNames.server`);
+   * absent for a world with a route, which names every stop.
+   */
+  names?: PlaceNamesView
   /**
    * The regions the reached stops open, with their outlines, for a series
    * whose world takes its regions from the server, those the page's frame

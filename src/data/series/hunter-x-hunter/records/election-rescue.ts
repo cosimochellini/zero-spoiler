@@ -200,6 +200,7 @@ export const ELECTION_RESCUE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 139,
           chapter: 323,
+          factions: ['zoldyck-family'],
           value: {
             it: 'Personale della tenuta Zoldick',
             en: 'Zoldyck household staff',
@@ -238,6 +239,7 @@ export const ELECTION_RESCUE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 138,
           chapter: 321,
+          factions: ['zoldyck-family'],
           value: { it: 'Famiglia Zoldick', en: 'Zoldyck family' },
         },
       ],
@@ -363,6 +365,7 @@ export const ELECTION_RESCUE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 138,
           chapter: 322,
+          factions: ['zoldyck-family'],
           value: {
             it: 'Personale della tenuta Zoldick',
             en: 'Zoldyck household staff',
@@ -412,6 +415,7 @@ export const ELECTION_RESCUE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 138,
           chapter: 322,
+          factions: ['zoldyck-family'],
           value: {
             it: 'Personale della tenuta Zoldick',
             en: 'Zoldyck household staff',
@@ -510,6 +514,7 @@ export const ELECTION_RESCUE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 140,
           chapter: 324,
+          factions: ['zoldyck-family'],
           value: {
             it: 'Personale della tenuta Zoldick',
             en: 'Zoldyck household staff',
@@ -574,6 +579,7 @@ export const ELECTION_RESCUE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 140,
           chapter: 324,
+          factions: ['zoldyck-family'],
           value: {
             it: 'Personale della tenuta Zoldick',
             en: 'Zoldyck household staff',
@@ -622,6 +628,7 @@ export const ELECTION_RESCUE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 143,
           chapter: 329,
+          factions: ['zoldyck-family'],
           value: {
             it: 'Personale della tenuta Zoldick',
             en: 'Zoldyck household staff',

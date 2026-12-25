@@ -1,6 +1,6 @@
 {
   "name": "zero-spoiler",
-  "version": "1.462.2",
+  "version": "1.466.1",
   "private": true,
   "repository": {
     "type": "git",
@@ -8,6 +8,7 @@
   },
   "type": "module",
   "scripts": {
+    "archive:cards": "node scripts/archive-cards.mjs",
     "archive:dump": "node scripts/archive-dump.mjs",
     "archive:parity": "node scripts/archive-parity.mjs",
     "archive:table": "node scripts/archive-table.mjs",

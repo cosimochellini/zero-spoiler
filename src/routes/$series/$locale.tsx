@@ -4,7 +4,6 @@ import { type ReactElement, useCallback, useEffect } from 'react'
 import { isLocale, type Locale } from '~/i18n/locales'
 import { translatorFor } from '~/i18n/translate'
 import { isMissing } from '~/lib/missing'
-import { readAt, readPlain } from '~/lib/plain'
 import { type SagaTable, SagaTableContext } from '~/lib/progress/sagaLabel'
 import { DrawingsContext } from '~/lib/view/drawings'
 import { LocaleShell } from '~/routes/-LocaleShell'
@@ -68,12 +67,8 @@ function SeriesLayout(): ReactElement {
     [series.slug],
   )
   const loadStrokes = useCallback(
-    async (ids: string[], language: Locale) => {
-      const answer = await loadDrawings({
-        data: { series: series.slug, ids, locale: language },
-      })
-      return { at: readAt(answer), strokes: await readPlain(answer) }
-    },
+    async (ids: string[], language: Locale) =>
+      loadDrawings({ data: { series: series.slug, ids, locale: language } }),
     [series.slug],
   )
   return (

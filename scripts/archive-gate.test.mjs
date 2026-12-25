@@ -150,6 +150,16 @@ describe('the slugs the gate looks for', () => {
     expect(seasons?.phrase).toMatch(/^M\d/u)
   })
 
+  it('looks for a path in the factions’ drawings, whose ids are groups', () => {
+    // The server's dictionaries hold the same ids, in a chunk every page
+    // loads, so an id there says nothing about the drawings (#2020).
+    const factions = slugCanaries(repositoryRoot, 'hunter-x-hunter').find(
+      ({ file }) => file.endsWith('/art/factions.ts'),
+    )
+
+    expect(factions?.phrase).toMatch(/^M\d/u)
+  })
+
   it('covers the slug-keyed modules that live outside the drawings', () => {
     for (const file of [
       'src/data/series/one-piece/fruit-forms.ts',
@@ -546,7 +556,7 @@ describe('series copy canaries', () => {
     expect(phrases).toStrictEqual(
       expect.arrayContaining(['Phantom Troupe', 'Formichimere']),
     )
-    expect(phrases).toContain('Kozuki alliance')
+    expect(phrases).toContain('Ninja-Pirate-Mink-Samurai Alliance')
     expect(phrases).toContain('New World')
     expect(phrases).toContain('Fascia di Bonaccia')
     expect(phrases).toContain('Dopo l’Esame Hunter')
@@ -557,7 +567,9 @@ describe('series copy canaries', () => {
       canaries.filter(({ file }) => file.endsWith('hunter-x-hunter')).length,
     ).toBeGreaterThan(0)
 
-    const leaked = [chunk('index.js', 'const f = "Kozuki alliance"')]
+    const leaked = [
+      chunk('index.js', 'const f = "Ninja-Pirate-Mink-Samurai Alliance"'),
+    ]
     expect(judge(leaked, canaries).found.map(({ file }) => file)).toStrictEqual(
       ['src/i18n/dictionaries/one-piece/factions'],
     )

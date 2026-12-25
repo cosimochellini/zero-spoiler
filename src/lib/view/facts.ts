@@ -33,6 +33,12 @@ export interface CharacterFacts {
    */
   devilFruit?: RecordLink[]
   epithet?: string
+  /**
+   * The factions the character belongs to now, each with the id of its own
+   * page (`factionLinks`): only ones the reader has opened, in a series that
+   * opens faction pages.
+   */
+  factions?: RecordLink[]
   mode: 'facts'
   nen?: NenType
   origin?: string

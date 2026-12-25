@@ -496,6 +496,32 @@ function isAbout({ label }: Text): boolean {
 }
 
 /**
+ * The other factions a description may name: the series, the group it
+ * describes and the faction. The gate scan still holds each name to its gate.
+ */
+const FACTIONS_SAID: [slug: string, body: string, faction: string][] = [
+  // Its seats are theirs, and they run the vote for its chairman.
+  ['hunter-x-hunter', 'hunter-association', 'zodiacs'],
+  // Their killer was hired by the Troupe's leader: all ten seats fall with it.
+  ['hunter-x-hunter', 'ten-dons', 'phantom-troupe'],
+  // The powers of One Piece's world are told by one another: which crew is an
+  // Emperor's, which pirates were Warlords, whom the government commands. The
+  // scan below holds each to a gate no earlier than the faction it names.
+  ['one-piece', 'beasts-pirates', 'emperors'],
+  ['one-piece', 'big-mom-pirates', 'emperors'],
+  ['one-piece', 'blackbeard-pirates', 'emperors'],
+  ['one-piece', 'blackbeard-pirates', 'warlords'],
+  ['one-piece', 'cross-guild', 'marines'],
+  ['one-piece', 'cross-guild', 'warlords'],
+  ['one-piece', 'five-elders', 'world-government'],
+  ['one-piece', 'red-hair-pirates', 'emperors'],
+  ['one-piece', 'straw-hat-pirates', 'emperors'],
+  ['one-piece', 'warlords', 'emperors'],
+  ['one-piece', 'warlords', 'marines'],
+  ['one-piece', 'world-government', 'marines'],
+]
+
+/**
  * The records a text names in either language when it is read at the very
  * first chapter and episode, where every record is filed after it.
  */
@@ -823,13 +849,26 @@ describe.each(LOADED_SERIES)(
 
     // A description holds roles, never a name (#1196): read at the very
     // first chapter and episode, every record is filed after it, so any name
-    // of any record in it fails, not only one filed later.
-    it('describe a group with no record’s name at all', () => {
-      const named = scan.texts
+    // of any record in it fails, not only one filed later. A group may say its
+    // own name, and another faction's only when `FACTIONS_SAID` lists the pair.
+    it('describe a group with no name but its own or a listed faction’s', () => {
+      const listed = FACTIONS_SAID.filter(([series]) => series === slug).map(
+        ([, body, faction]) => `${body} names ${faction}`,
+      )
+      const factions = entities.filter(({ kind }) => kind === 'faction')
+      const own = factions.map(({ id }) => `${id} names ${id}`)
+      const said = scan.texts
         .filter((text) => isAbout(text))
         .flatMap((text) => namedAtTheStart(scan, text))
+        .map((line) => line.replace(/\.about@\d+ \(\w+\)/u, ''))
 
-      expect(named).toStrictEqual([])
+      expect(
+        said.filter((pair) => ![...own, ...listed].includes(pair)),
+      ).toStrictEqual([])
+      expect(
+        listed.filter((pair) => !said.includes(pair)),
+        'listed, and in no description',
+      ).toStrictEqual([])
     })
 
     it('name no record the reader has not reached, linked or not', () => {

@@ -274,6 +274,7 @@ export const CHIMERA_ANT_ROYALS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 77,
           chapter: 187,
+          factions: ['chimera-ants'],
           value: { it: 'Formichimere', en: 'Chimera Ants' },
         },
       ],
@@ -341,7 +342,12 @@ export const CHIMERA_ANT_ROYALS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         { episode: 117, chapter: 278, value: 'deceased' },
       ],
       affiliation: [
-        { episode: 79, chapter: 192, value: SERVING_THE_QUEEN },
+        {
+          episode: 79,
+          chapter: 192,
+          factions: ['chimera-ants'],
+          value: SERVING_THE_QUEEN,
+        },
         {
           episode: 92,
           chapter: 216,
@@ -353,6 +359,7 @@ export const CHIMERA_ANT_ROYALS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 100,
           chapter: 235,
+          factions: ['chimera-ants'],
           value: {
             it: 'Formichimere, al servizio del re',
             en: 'Chimera Ants, in the King’s service',
@@ -384,7 +391,14 @@ export const CHIMERA_ANT_ROYALS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         // Queen instead of obeying, chapter 213.
         { episode: 91, chapter: 213, source: 'chapter', value: 'deceased' },
       ],
-      affiliation: [{ episode: 79, chapter: 189, value: SERVING_THE_QUEEN }],
+      affiliation: [
+        {
+          episode: 79,
+          chapter: 189,
+          factions: ['chimera-ants'],
+          value: SERVING_THE_QUEEN,
+        },
+      ],
     },
     'shaiapouf': {
       // He offers to keep watch with his own En while Pitou operates,
@@ -549,6 +563,7 @@ export const CHIMERA_ANT_ROYALS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
           episode: 92,
           chapter: 214,
           source: 'chapter',
+          factions: ['chimera-ants'],
           value: SERVING_THE_QUEEN,
         },
         // Morel swears to protect him and the baby, chapter 215 and
@@ -698,6 +713,7 @@ export const CHIMERA_ANT_ROYALS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 92,
           chapter: 215,
+          factions: ['chimera-ants'],
           value: {
             it: 'Formichimere, con le sue guardie reali',
             en: 'Chimera Ants, with his Royal Guards',

@@ -175,10 +175,9 @@ describe('the Chimera Ants', () => {
     ])
   })
 
+  // The link to the faction beside a seat says the body's name (#2005).
   it('links Colt’s page to his seat from his naming on', () => {
-    const seat = [
-      { body: 'Chimera Ants', id: 'chimera-ants', title: 'Squadron Leader' },
-    ]
+    const seat = [{ id: 'chimera-ants', title: 'Squadron Leader' }]
 
     expect(seatLinksAt('colt', episode(91))).toBeUndefined()
     expect(seatLinksAt('colt', episode(92))).toStrictEqual(seat)
@@ -188,7 +187,7 @@ describe('the Chimera Ants', () => {
   })
 
   it('links Meruem’s page to the King’s seat until his death', () => {
-    const seat = [{ body: 'Chimera Ants', id: 'chimera-ants', title: 'King' }]
+    const seat = [{ id: 'chimera-ants', title: 'King' }]
 
     expect(seatLinksAt('meruem', chapter(215))).toStrictEqual(seat)
     expect(seatLinksAt('meruem', chapter(317))).toStrictEqual(seat)

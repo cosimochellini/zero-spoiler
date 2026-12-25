@@ -1,5 +1,6 @@
 import type { ArtId } from '~/data/series/hunter-x-hunter/art'
 import type { Relationship } from '~/data/types'
+import type { HunterGroup } from '~/i18n/dictionaries/hunter-x-hunter/groups'
 import type { CharacterStatus } from '~/lib/view/records'
 
 import type { HunterSaga } from './saga'
@@ -36,6 +37,8 @@ export function link(
 export interface Filing {
   affiliation: Name
   chapter: number
+  /** The groups the affiliation names. */
+  factions?: HunterGroup[]
   id: ArtId
   /** Dated changes after the gate. */
   later?: Pick<Dossier, 'ability' | 'nen' | 'status'>
@@ -393,6 +396,7 @@ const FILINGS: Filing[] = [
     },
     role: { it: 'Vicecapo degli Xi-Yu', en: 'Xi-Yu underboss' },
     affiliation: { it: 'Famiglia Xi-Yu', en: 'Xi-Yu Family' },
+    factions: ['xi-yu-family'],
     met: 406,
     links: [
       link(
@@ -416,6 +420,7 @@ const FILINGS: Filing[] = [
     },
     role: { it: 'Capo degli Heil-Ly', en: 'Heil-Ly boss' },
     affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
+    factions: ['heil-ly-family'],
     met: 407,
     links: [
       link(
@@ -464,6 +469,7 @@ const FILINGS: Filing[] = [
     },
     role: { it: 'Capo degli Xi-Yu', en: 'Xi-Yu boss' },
     affiliation: { it: 'Famiglia Xi-Yu', en: 'Xi-Yu Family' },
+    factions: ['xi-yu-family'],
     links: [
       link(
         'zhang-lei-hui-guo-rou',
@@ -518,6 +524,7 @@ const FILINGS: Filing[] = [
     },
     role: { it: 'Guardia del corpo di Woble', en: 'Woble’s bodyguard' },
     affiliation: { it: 'Associazione Hunter', en: 'Hunter Association' },
+    factions: ['hunter-association'],
     links: [
       link(
         'kurapika',
@@ -658,7 +665,13 @@ function dossierOf(filing: Filing): Dossier {
   return {
     role: filing.role,
     log: filing.summary,
-    affiliation: [{ ...opened, value: filing.affiliation }],
+    affiliation: [
+      {
+        ...opened,
+        ...(filing.factions !== undefined && { factions: filing.factions }),
+        value: filing.affiliation,
+      },
+    ],
     status: [{ ...opened, value: filing.status ?? 'alive' }],
     ...(filing.links.length > 0 && {
       relationships: [
