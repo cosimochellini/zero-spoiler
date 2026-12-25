@@ -5,6 +5,7 @@ import {
   factionArt,
   factionRedrawn,
 } from '~/data/series/one-piece/art/factions'
+import { ALABASTA_FACTIONS } from '~/test/alabastaFactions'
 import { EAST_BLUE_FACTIONS } from '~/test/eastBlueFactions'
 import {
   changesIn,
@@ -72,7 +73,7 @@ const FIRST_GATES: FactionGate[] = [
 ]
 
 /** What each saga's characters add, in a table of its own (#2009 to #2019). */
-const SAGAS: SagaFactionPins[] = [EAST_BLUE_FACTIONS]
+const SAGAS: SagaFactionPins[] = [EAST_BLUE_FACTIONS, ALABASTA_FACTIONS]
 
 const GATES = [...FIRST_GATES, ...SAGAS.flatMap(({ gates }) => gates)]
 
@@ -123,7 +124,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
   'buggy-pirates': [
     ['buggy', [5, 1083], [9, 1056]],
     ['alvida', [47], [98]],
-    ['mr-3', [512], [593]],
+    ['mr-3', [512, 1086], [593, 1058]],
   ],
   'warlords': [
     ['dracule-mihawk', [31, 957], [69, 956]],
@@ -149,15 +150,15 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['s-hawk', [1099], [1069]],
   ],
   'baroque-works': [
-    ['mr-5', [66], [114]],
-    ['miss-valentine', [66], [114]],
-    ['mr-3', [70, 424], [120, 527]],
-    ['bon-clay', [78, 431], [133, 530]],
+    ['mr-5', [66, 127], [114, 211]],
+    ['miss-valentine', [66, 127], [114, 211]],
+    ['mr-3', [70, 127], [120, 211]],
+    ['bon-clay', [78, 127], [133, 211]],
     ['crocodile', [92, 127], [155, 211]],
-    ['mr-1', [103, 434], [170, 533]],
-    ['miss-doublefinger', [103], [170]],
-    ['miss-merry-christmas', [103], [170]],
-    ['lassoo', [113], [184]],
+    ['mr-1', [103, 127], [170, 211]],
+    ['miss-doublefinger', [103, 127], [170, 211]],
+    ['miss-merry-christmas', [103, 127], [170, 211]],
+    ['lassoo', [113, 127], [184, 211]],
   ],
   'alabasta-kingdom': [
     ['pell', [100], [167]],
@@ -472,6 +473,18 @@ describe('the factions of One Piece', () => {
       expect(coveredOn(archive, on, bookmark)).toContain(id)
       expect(coveredOn(archive, off, bookmark)).not.toContain(id)
     }
+  })
+
+  // Chapter 114 opens Igaram and unmasks him; episode 64 shows only Mr. 8.
+  it('cover Igaram as an agent in episodes, as a royal guard in chapters', () => {
+    const episode = bookmarkAt('episode', 64)
+    const chapter = bookmarkAt('chapter', 113)
+
+    expect(coveredOn(archive, 'baroque-works', chapter)).not.toContain('igaram')
+    expect(coveredOn(archive, 'alabasta-kingdom', chapter)).toContain('igaram')
+    expect(coveredOn(archive, 'baroque-works', episode)).not.toContain('igaram')
+    expect(coveredOn(archive, 'baroque-works', null)).toContain('igaram')
+    expect(coveredOn(archive, 'alabasta-kingdom', null)).not.toContain('igaram')
   })
 
   it('are all listed with their members', () => {

@@ -1,3 +1,4 @@
+import { ALABASTA_CREWS } from './alabasta.factions'
 import { EAST_BLUE_CREWS } from './east-blue.factions'
 import type { OnePieceEntity } from './saga'
 
@@ -136,6 +137,7 @@ export const ALABASTA_FACTIONS: OnePieceEntity[] = [
     },
     visual: { art: 'whitebeard-pirates', tint: 'ivory' },
   },
+  ...ALABASTA_CREWS,
 ]
 
 /** Named in Jaya. */

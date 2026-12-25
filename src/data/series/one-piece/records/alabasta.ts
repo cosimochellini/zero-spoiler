@@ -79,16 +79,6 @@ const FORMER_UNLUCKIES = {
   en: 'Former Baroque Works messenger',
 }
 
-const PRINCESS = {
-  it: 'Regno di Alabasta, principessa',
-  en: 'Kingdom of Alabasta, princess',
-}
-
-const WHITEBEARD_COMMANDER = {
-  it: 'Pirati di Barbabianca, comandante della seconda divisione',
-  en: 'Whitebeard Pirates, second division commander',
-}
-
 const GIANT_CAPTAIN = {
   it: 'Pirati Giganti Guerrieri, co-capitano',
   en: 'Giant Warrior Pirates, co-captain',
@@ -1081,39 +1071,17 @@ export const alabasta: OnePieceSaga = {
         // Ch 1074 / ep 1106: seen aboard Morgans’s airship.
         { episode: 1106, chapter: 1074, value: 'alive' },
       ],
-      // Two entries at one gate are a group already left where it is told: the
-      // second stands, the first only lists her there (#2010). She is Miss
-      // Wednesday no more by her record, and the clan is a childhood memory.
+      // Her past in Baroque Works is not tagged: a timeline takes one entry per
+      // episode, and her record opens on both (#2010).
       affiliation: [
         {
           episode: 67,
           chapter: 114,
-          factions: ['baroque-works'],
-          value: {
-            it: 'Baroque Works, Miss Wednesday',
-            en: 'Baroque Works, Miss Wednesday',
-          },
-        },
-        {
-          episode: 67,
-          chapter: 114,
           factions: ['alabasta-kingdom'],
-          value: PRINCESS,
-        },
-        {
-          episode: 100,
-          chapter: 164,
-          factions: ['sand-sand-clan', 'alabasta-kingdom'],
           value: {
-            it: 'Gruppo Suna-Suna, vicecapo; Regno di Alabasta, principessa',
-            en: 'Sand-Sand Clan, vice-leader; Kingdom of Alabasta, princess',
+            it: 'Regno di Alabasta, principessa',
+            en: 'Kingdom of Alabasta, princess',
           },
-        },
-        {
-          episode: 100,
-          chapter: 164,
-          factions: ['alabasta-kingdom'],
-          value: PRINCESS,
         },
         // Doflamingo names her family to Law: ch 722 / ep 653.
         {
@@ -1356,7 +1324,10 @@ export const alabasta: OnePieceSaga = {
           episode: 79,
           chapter: 133,
           factions: ['bliking-pirates'],
-          value: { it: 'Pirati Bliking, capitano', en: 'Bliking Pirates, captain' },
+          value: {
+            it: 'Pirati Bliking, capitano',
+            en: 'Bliking Pirates, captain',
+          },
         },
         {
           episode: 80,
@@ -1903,18 +1874,7 @@ export const alabasta: OnePieceSaga = {
       status: [{ episode: 100, chapter: 164, value: 'alive' }],
       // Ch 164 / ep 100: the boy leaves the palace to build Yuba with his
       // father, and Vivi tells Nami he leads the rebels (ch 164 p19).
-      // The clan he led eleven years earlier is over: two entries at one gate, as
-      // for Vivi.
       affiliation: [
-        {
-          episode: 100,
-          chapter: 164,
-          factions: ['sand-sand-clan'],
-          value: {
-            it: 'Gruppo Suna-Suna, capo',
-            en: 'Sand-Sand Clan, leader',
-          },
-        },
         {
           episode: 100,
           chapter: 164,
@@ -2038,24 +1998,10 @@ export const alabasta: OnePieceSaga = {
           episode: 95,
           chapter: 159,
           factions: ['whitebeard-pirates'],
-          value: WHITEBEARD_COMMANDER,
-        },
-        // His first crew, told in ch 552 (p. 6-14) / ep 461, as he remembers how
-        // he met Whitebeard: two entries at one gate, as for Vivi.
-        {
-          episode: 461,
-          chapter: 552,
-          factions: ['spade-pirates'],
           value: {
-            it: 'Pirati di Picche, capitano',
-            en: 'Spade Pirates, captain',
+            it: 'Pirati di Barbabianca, comandante della seconda divisione',
+            en: 'Whitebeard Pirates, second division commander',
           },
-        },
-        {
-          episode: 461,
-          chapter: 552,
-          factions: ['whitebeard-pirates'],
-          value: WHITEBEARD_COMMANDER,
         },
       ],
       origin: [
@@ -2422,23 +2368,7 @@ export const alabasta: OnePieceSaga = {
         { episode: 1178, chapter: 1148, value: 'captured' },
       ],
       affiliation: [
-        // She was Crocodile's partner until the company fell: two entries at one
-        // gate, as for Vivi.
-        {
-          episode: 130,
-          chapter: 218,
-          factions: ['baroque-works'],
-          value: {
-            it: 'Baroque Works, Miss All Sunday',
-            en: 'Baroque Works, Miss All Sunday',
-          },
-        },
-        {
-          episode: 130,
-          chapter: 218,
-          factions: ['straw-hat-pirates'],
-          value: STRAW_HATS,
-        },
+        { episode: 130, factions: ['straw-hat-pirates'], value: STRAW_HATS },
         // Ch 340 / ep 240: she tells Sanji and Chopper goodbye and walks away.
         {
           episode: 240,

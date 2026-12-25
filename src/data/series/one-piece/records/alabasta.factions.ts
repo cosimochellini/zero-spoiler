@@ -40,6 +40,8 @@ export const ALABASTA_CREWS: OnePieceEntity[] = [
     kind: 'faction',
     revealedAtEpisode: 80,
     revealedAtChapter: 133,
+    // Wapol asks the way to it as soon as he comes aboard.
+    nameSaidAt: 79,
     name: { it: 'Regno di Drum', en: 'Drum Kingdom' },
     summary: {
       it: 'Un regno su un’isola innevata, dove è rimasto un solo medico. Il suo re, Wapol, è fuggito quando un pugno di pirati lo ha attaccato, e la gente è contenta di essersene liberata.',
@@ -48,28 +50,12 @@ export const ALABASTA_CREWS: OnePieceEntity[] = [
     visual: { art: 'drum-kingdom', tint: 'lavender' },
   },
   {
-    // Vivi remembers how she met Kohza.
-    id: 'sand-sand-clan',
-    kind: 'faction',
-    revealedAtEpisode: 100,
-    revealedAtChapter: 164,
-    name: { it: 'Gruppo Suna-Suna', en: 'Sand-Sand Clan' },
-    summary: {
-      it: 'Una banda di bambini di Alubarna, undici anni fa. Kosa era il capo e Bibi la sua vice.',
-      en: 'A gang of children in Alubarna, eleven years ago. Kohza was its leader and Vivi his second.',
-    },
-    visual: { art: 'sand-sand-clan', tint: 'orange' },
-  },
-  {
     // Vivi tells the crew who leads it.
     id: 'alabasta-rebel-army',
     kind: 'faction',
     revealedAtEpisode: 100,
     revealedAtChapter: 164,
-    name: {
-      it: 'Esercito ribelle di Alabasta',
-      en: 'Rebel Army of Alabasta',
-    },
+    name: { it: 'Esercito ribelle di Alabasta', en: 'Rebel Army of Alabasta' },
     summary: {
       it: 'Cittadini di Alabasta in armi contro il loro re, che accusano della siccità. Li guida Kosa.',
       en: 'Citizens of Alabasta in arms against their king, whom they blame for the drought. Kohza leads them.',
@@ -91,20 +77,6 @@ export const ALABASTA_CREWS: OnePieceEntity[] = [
       en: 'The fastest ducks in Alabasta, big enough to carry a rider each. Karoo is their captain.',
     },
     visual: { art: 'super-spot-billed-duck-squad', tint: 'yellow' },
-  },
-  {
-    // Ace remembers how he met Whitebeard. Sengoku names the crew a chapter
-    // earlier; its flag is seen here.
-    id: 'spade-pirates',
-    kind: 'faction',
-    revealedAtEpisode: 461,
-    revealedAtChapter: 552,
-    name: { it: 'Pirati di Picche', en: 'Spade Pirates' },
-    summary: {
-      it: 'La prima ciurma di Ace, che ne era il capitano prima di entrare tra gli uomini di Barbabianca.',
-      en: 'Ace’s first crew. He was its captain before he became one of Whitebeard’s men.',
-    },
-    visual: { art: 'spade-pirates', tint: 'red' },
   },
   {
     // Doflamingo tells Law about the twenty kings.
