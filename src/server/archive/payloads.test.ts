@@ -782,19 +782,24 @@ describe('a faction label', () => {
     // Workers, the Rolling Pirates, the Victims' Association of Thriller Bark,
     // the Roger Pirates, the Five Elders, the Red Hair Pirates, the Rosy Life
     // Riders, the World Nobles, the Maelstrom Spider Pirates, the Dadan Family,
-    // Bluejam's crew, Urouge's, the New Fish-Man Pirates, the Ryugu Kingdom or
-    // the Sun Pirates, so the fruit album never groups them, and Apoo has no
-    // fruit filed. The Supernovas are a body no affiliation tags, being one is
-    // no allegiance. A faction added to this list needs a reason.
+    // Bluejam's crew, Urouge's, the New Fish-Man Pirates, the Ryugu Kingdom, the
+    // Sun Pirates, or the Dressrosa saga's Barrels Pirates, Beautiful Pirates,
+    // Chinjao family, New Giant Warrior Pirates, Prodence, gym alliance and Yonta
+    // Maria fleet, so the fruit album never groups them, and Apoo has no fruit
+    // filed. The Supernovas are a body no affiliation tags, being one is no
+    // allegiance. A faction added to this list needs a reason.
     expect(new Set(missed.map(({ faction }) => faction))).toStrictEqual(
       new Set([
         'alabasta-rebel-army',
         'alvida-pirates',
         'arlong-pirates',
         'baroque-works',
+        'barrels-pirates',
+        'beautiful-pirates',
         'black-cat-pirates',
         'bliking-pirates',
         'bluejam-pirates',
+        'chinjao-family',
         'dadan-family',
         'drake-pirates',
         'fallen-monk-pirates',
@@ -808,7 +813,9 @@ describe('a faction label', () => {
         'masira-pirates',
         'nefertari-family',
         'new-fish-man-pirates',
+        'new-giant-warrior-pirates',
         'on-air-pirates',
+        'prodence-kingdom',
         'punk-hazard-laboratory',
         'red-hair-pirates',
         'roger-pirates',
@@ -829,6 +836,8 @@ describe('a faction label', () => {
         'usopp-pirates',
         'white-berets',
         'world-nobles',
+        'xxx-gym-alliance',
+        'yonta-maria-grand-fleet',
       ]),
     )
   })

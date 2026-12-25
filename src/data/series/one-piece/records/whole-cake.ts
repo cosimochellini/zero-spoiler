@@ -1893,9 +1893,22 @@ export const wholeCake: OnePieceSaga = {
       },
       status: [{ episode: 836, chapter: 866, value: 'alive' }],
       affiliation: [
+        // The cover of chapter 901 names her with the crew. Episode 885 shows
+        // the giants and no page says that it names them.
+        {
+          episode: 885,
+          chapter: 901,
+          source: 'chapter',
+          factions: ['new-giant-warrior-pirates'],
+          value: {
+            it: 'Nuovi Pirati Giganti Guerrieri, medico',
+            en: 'New Giant Warrior Pirates, doctor',
+          },
+        },
         {
           episode: 1161,
           chapter: 1130,
+          factions: ['new-giant-warrior-pirates'],
           value: {
             it: 'Nuovi Pirati Giganti Guerrieri, medico',
             en: 'New Giant Warrior Pirates, doctor',

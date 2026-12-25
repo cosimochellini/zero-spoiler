@@ -7,6 +7,8 @@ import {
   opRelationshipsPage as relationshipsPage,
   withoutDrawings,
 } from '~/test/archive'
+import { gateCases } from '~/test/gates'
+import { loadedSeries } from '~/test/series'
 
 const ep = (episode: number): Bookmark => ({ mode: 'episode', episode })
 const ch = (chapter: number): Bookmark => ({ mode: 'chapter', chapter })
@@ -159,4 +161,189 @@ describe.each(LOCALES)('Dressrosa story revelations in %s', (locale) => {
       projected('mansherry', ch(774), locale),
     )
   })
+})
+
+type Card = Record<Locale, [type: string, summary: string]>
+
+const HACK_TELLS: [en: string, it: string] = [
+  'Koala and Hack exchange information during the operation in Dressrosa.',
+  'Koala e Hack si scambiano informazioni durante l’operazione a Dressrosa.',
+]
+const HACK_REPORTS: [en: string, it: string] = [
+  'Hack tries to report to Koala after his defeat in the tournament.',
+  'Hack cerca di fare rapporto a Koala dopo la sconfitta nel torneo.',
+]
+const KIN_COMES: Card = {
+  en: [
+    'Son',
+    'Kin’emon has come for his son Momonosuke and refuses to leave without him.',
+  ],
+  it: [
+    'Figlio',
+    'Kin’emon è venuto a riprendere suo figlio Momonosuke e si rifiuta di partire senza di lui.',
+  ],
+}
+const MOMO_MEETS: Card = {
+  en: [
+    'Father',
+    'Momonosuke is reunited with his father Kin’emon on Punk Hazard.',
+  ],
+  it: ['Padre', 'Momonosuke ritrova suo padre Kin’emon a Punk Hazard.'],
+}
+
+/**
+ * The cards #2016 corrects, on both sides of each gate: what the reader is
+ * told one step before it, `null` for no card yet, and what from it on.
+ */
+const CORRECTED_CARDS: {
+  after: Card
+  chapter: number
+  earlier: Card | null
+  episode: number
+  id: string
+  person: string
+}[] = [
+  {
+    id: 'koala',
+    person: 'hack',
+    episode: 678,
+    chapter: 743,
+    earlier: null,
+    after: { en: ['Colleague', HACK_TELLS[0]], it: ['Collega', HACK_TELLS[1]] },
+  },
+  {
+    id: 'koala',
+    person: 'hack',
+    episode: 679,
+    chapter: 744,
+    earlier: {
+      en: ['Colleague', HACK_TELLS[0]],
+      it: ['Collega', HACK_TELLS[1]],
+    },
+    after: {
+      en: ['Revolutionary colleague', HACK_TELLS[0]],
+      it: ['Compagno rivoluzionario', HACK_TELLS[1]],
+    },
+  },
+  {
+    id: 'hack',
+    person: 'koala',
+    episode: 669,
+    chapter: 737,
+    earlier: null,
+    after: {
+      en: ['Colleague', HACK_REPORTS[0]],
+      it: ['Collega', HACK_REPORTS[1]],
+    },
+  },
+  {
+    id: 'hack',
+    person: 'koala',
+    episode: 679,
+    chapter: 744,
+    earlier: {
+      en: ['Colleague', HACK_REPORTS[0]],
+      it: ['Collega', HACK_REPORTS[1]],
+    },
+    after: {
+      en: ['Revolutionary colleague', HACK_REPORTS[0]],
+      it: ['Compagna rivoluzionaria', HACK_REPORTS[1]],
+    },
+  },
+  {
+    id: 'kinemon',
+    person: 'momonosuke',
+    episode: 622,
+    chapter: 696,
+    earlier: null,
+    after: KIN_COMES,
+  },
+  {
+    id: 'kinemon',
+    person: 'momonosuke',
+    episode: 768,
+    chapter: 817,
+    earlier: KIN_COMES,
+    after: {
+      en: [
+        'Young lord',
+        'Kin’emon serves Momonosuke and pretends to be his father to protect him.',
+      ],
+      it: [
+        'Giovane signore',
+        'Kin’emon serve Momonosuke e si finge suo padre per proteggerlo.',
+      ],
+    },
+  },
+  {
+    id: 'momonosuke',
+    person: 'kinemon',
+    episode: 622,
+    chapter: 696,
+    earlier: null,
+    after: MOMO_MEETS,
+  },
+  {
+    id: 'momonosuke',
+    person: 'kinemon',
+    episode: 768,
+    chapter: 817,
+    earlier: MOMO_MEETS,
+    after: {
+      en: [
+        'Retainer and protector',
+        'Kin’emon protects Momonosuke and pretends to be his father during their journey.',
+      ],
+      it: [
+        'Servitore e protettore',
+        'Kin’emon protegge Momonosuke e si finge suo padre durante il viaggio.',
+      ],
+    },
+  },
+  {
+    id: 'gerd',
+    person: 'hajrudin',
+    episode: 885,
+    chapter: 901,
+    earlier: {
+      en: [
+        'Childhood friend',
+        'Gerd watches Hajrudin train to become a warrior while they are children on Elbaph.',
+      ],
+      it: [
+        'Amico d’infanzia',
+        'Gerd guarda Hajrudin allenarsi per diventare un guerriero quando sono bambini a Erbaf.',
+      ],
+    },
+    after: {
+      en: [
+        'Captain and childhood friend',
+        'Gerd sails under Hajrudin as his crew’s doctor.',
+      ],
+      it: [
+        'Capitano e amico d’infanzia',
+        'Gerd naviga sotto il comando di Hajrudin come medico della sua ciurma.',
+      ],
+    },
+  },
+]
+
+describe('the cards the Dressrosa saga corrects', () => {
+  const { series } = loadedSeries('one-piece').archive
+
+  it.each(gateCases(CORRECTED_CARDS, series))(
+    'tell $id’s tie to $person before and from $unit $gate ($locale)',
+    ({ after, before, earlier, id, locale, person, reached }) => {
+      const card = (bookmark: Bookmark): null | string[] => {
+        const found = projected(id, bookmark, locale).find(
+          (each) => each.person.id === person,
+        )
+
+        return found === undefined ? null : [found.type, found.summary]
+      }
+
+      expect(card(before)).toStrictEqual(earlier?.[locale] ?? null)
+      expect(card(reached)).toStrictEqual(after[locale])
+    },
+  )
 })

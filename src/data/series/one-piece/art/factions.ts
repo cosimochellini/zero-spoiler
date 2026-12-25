@@ -3,6 +3,10 @@ import { shadow } from '~/lib/svg/primitives'
 
 import { alabastaFactionArt } from './alabasta.factions'
 import {
+  dressrosaFactionArt,
+  dressrosaFactionRedrawn,
+} from './dressrosa.factions'
+import {
   eastBlueFactionArt,
   eastBlueFactionRedrawn,
 } from './east-blue.factions'
@@ -1009,6 +1013,7 @@ export const factionArt = {
   ...alabastaFactionArt,
   ...skypieaFactionArt,
   ...summitWarFactionArt,
+  ...dressrosaFactionArt,
   ...waterSevenFactionArt,
   ...thrillerBarkFactionArt,
   ...fishManIslandFactionArt,
@@ -1348,5 +1353,6 @@ export const factionRedrawn: Redrawings = {
     },
   ],
   ...eastBlueFactionRedrawn,
+  ...dressrosaFactionRedrawn,
   ...waterSevenFactionRedrawn,
 }

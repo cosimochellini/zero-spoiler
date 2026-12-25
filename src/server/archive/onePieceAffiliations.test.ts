@@ -26,6 +26,7 @@ type Moved = [
   onRecordChapter?: true,
 ]
 
+// The Dressrosa saga's own are in `./dressrosaAffiliations.test` (#2016).
 const MOVED: Moved[] = [
   // #2279: Spoil names the Victims’ Association; the two are pirates before.
   [
@@ -42,14 +43,6 @@ const MOVED: Moved[] = [
     608,
     'Staff at her friend Hatchan’s takoyaki stand',
     'Mermaid Café, Fish-Man Island',
-  ],
-  // #986: ch 817, where Kin'emon tells whose son he is; ep 768 adapts it.
-  [
-    'momonosuke',
-    768,
-    817,
-    'Kin’emon’s son, so he says',
-    'Kozuki Momonosuke, heir of Wano',
   ],
   // #980: the steps filed later than their scene, or (Smoker, Tashigi)
   // earlier, at a promotion Smoker refused in ch 212.
@@ -184,57 +177,6 @@ const MOVED: Moved[] = [
   ['jabra', 1117, 1083, 'Cipher Pol 9', 'Cipher Pol 0'],
   ['kumadori', 1117, 1083, 'Cipher Pol 9', 'Cipher Pol 0'],
   ['fukurou', 1117, 1083, 'Cipher Pol 9', 'Cipher Pol 0'],
-  [
-    'vergo',
-    599,
-    673,
-    undefined,
-    'Marines, vice admiral of G-5, secretly Doflamingo’s man',
-  ],
-  [
-    'baby-5',
-    710,
-    771,
-    'Donquixote Pirates, assassin and servant',
-    'Happo Navy, Sai’s fiancée',
-  ],
-  [
-    'riku-doldo-iii',
-    740,
-    796,
-    'Former king of Dressrosa, deposed',
-    'King of Dressrosa, restored',
-  ],
-  [
-    'rebecca',
-    740,
-    796,
-    'Colosseum gladiator of Dressrosa',
-    'Riku royal family, princess',
-  ],
-  ['rebecca', 742, 797, 'Riku royal family, princess', 'Riku royal family'],
-  [
-    'violet',
-    742,
-    797,
-    'Riku royal family, princess',
-    'Riku royal family, crown princess',
-  ],
-  [
-    'violet',
-    660,
-    728,
-    'Donquixote Pirates, Violet',
-    'Riku royal family, princess',
-  ],
-  [
-    'kanjuro',
-    936,
-    939,
-    'Samurai of Wano, Kin’emon’s companion',
-    'Nine Red Scabbards',
-  ],
-  ['kanjuro', 977, 974, 'Nine Red Scabbards', 'Orochi’s spy, exposed'],
   [
     'carrot',
     1083,
@@ -405,63 +347,6 @@ const MOVED: Moved[] = [
     'Bonney’s nurse',
     'World Government, intelligence agent',
   ],
-  // The Straw Hat Grand Fleet, formed in ch 800 (p. 8-12) / ep 745.
-  [
-    'bartolomeo',
-    745,
-    800,
-    'Barto Club, captain',
-    'Straw Hat Grand Fleet; Barto Club',
-  ],
-  [
-    'cavendish',
-    745,
-    800,
-    'Beautiful Pirates, captain',
-    'Straw Hat Grand Fleet',
-  ],
-  ['sai', 745, 800, 'Happo Navy, thirteenth leader', 'Straw Hat Grand Fleet'],
-  ['ideo', 745, 800, 'XXX Gym Martial Arts Alliance', 'Straw Hat Grand Fleet'],
-  ['blue-gilly', 745, 800, 'Longleg Tribe fighter', 'Straw Hat Grand Fleet'],
-  [
-    'hajrudin',
-    745,
-    800,
-    'Colosseum gladiator',
-    'New Giant Warrior Pirates, captain; Straw Hat Grand Fleet',
-  ],
-  [
-    'orlumbus',
-    745,
-    800,
-    'Yonta Maria Grand Fleet, admiral',
-    'Straw Hat Grand Fleet',
-  ],
-  [
-    'leo',
-    745,
-    800,
-    'Tontatta Kingdom, Tonta Corps leader',
-    'Tontatta Kingdom; Straw Hat Grand Fleet',
-  ],
-  ['suleiman', 745, 800, 'Beautiful Pirates', 'Straw Hat Grand Fleet'],
-  [
-    'abdullah',
-    745,
-    800,
-    'XXX Gym Martial Arts Alliance',
-    'Straw Hat Grand Fleet',
-  ],
-  ['jeet', 745, 800, 'XXX Gym Martial Arts Alliance', 'Straw Hat Grand Fleet'],
-  ['boo', 745, 800, 'Happo Navy, vice-leader', 'Straw Hat Grand Fleet'],
-  [
-    'gambia',
-    745,
-    800,
-    'Barto Club, staff officer',
-    'Straw Hat Grand Fleet; Barto Club',
-  ],
-  ['wicca', 745, 800, 'Tontatta tribe, scouting unit', 'Straw Hat Grand Fleet'],
   // #1091: the steps the crews' seats on the power page stand on.
   [
     'monkey-d-luffy',

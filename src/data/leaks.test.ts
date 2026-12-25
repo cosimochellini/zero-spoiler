@@ -1632,9 +1632,16 @@ const GATED_NAMES: (GatedName & { id: string; slug: string })[] = [
   {
     slug: 'one-piece',
     id: 'momonosuke',
-    episode: 768,
-    chapter: 817,
+    episode: 767,
+    chapter: 816,
     name: { en: 'Kozuki', it: 'Kozuki' },
+  },
+  {
+    slug: 'one-piece',
+    id: 'riku-doldo-iii',
+    episode: 658,
+    chapter: 726,
+    name: { en: 'Riku', it: 'Riku' },
   },
   {
     slug: 'one-piece',

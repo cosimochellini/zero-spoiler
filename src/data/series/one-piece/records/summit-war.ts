@@ -1154,6 +1154,26 @@ export const summitWar: OnePieceSaga = {
             en: 'Former Warlord; Heart Pirates',
           },
         },
+        // The flashback opens in the crew he joined as a boy, 700 (chapter
+        // 761), and he is out of it when Rosinante dies for him.
+        {
+          episode: 700,
+          chapter: 761,
+          factions: ['heart-pirates', 'donquixote-pirates'],
+          value: {
+            it: 'Ex membro della Flotta dei Sette; Pirati Heart; da bambino nei Pirati di Donquijote',
+            en: 'Former Warlord; Heart Pirates; as a boy in the Donquixote Pirates',
+          },
+        },
+        {
+          episode: 706,
+          chapter: 767,
+          factions: ['heart-pirates'],
+          value: {
+            it: 'Ex membro della Flotta dei Sette; Pirati Heart; da bambino è scappato dai Pirati di Donquijote',
+            en: 'Former Warlord; Heart Pirates; as a boy he got away from the Donquixote Pirates',
+          },
+        },
       ],
       origin: [
         {

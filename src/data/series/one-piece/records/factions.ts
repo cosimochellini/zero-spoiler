@@ -1,4 +1,5 @@
 import { ALABASTA_CREWS } from './alabasta.factions'
+import { DRESSROSA_GROUPS } from './dressrosa.factions'
 import { EAST_BLUE_GROUPS } from './east-blue.factions'
 import { FISH_MAN_ISLAND_GROUPS } from './fish-man-island.factions'
 import type { OnePieceEntity } from './saga'
@@ -384,6 +385,7 @@ export const DRESSROSA_FACTIONS: OnePieceEntity[] = [
     },
     visual: { art: 'straw-hat-grand-fleet', tint: 'yellow' },
   },
+  ...DRESSROSA_GROUPS,
 ]
 
 /** Named on Zou. */

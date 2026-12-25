@@ -105,3 +105,27 @@ describe('Violet’s page', () => {
     },
   )
 })
+
+// Until Kin’emon says whose son the boy is, he is the father and Momonosuke the
+// son: a word of doubt about it, near either name, tells that it is not true.
+describe('Kin’emon and Momonosuke', () => {
+  const NAMES = 'Kin’emon|Momonosuke|"kinemon"|"momonosuke"'
+  const DOUBT =
+    '\\bclaim|so he says|supposed(?:ly)? (?:son|father)|as his son|his father when|pretend|dichiarat|presunt|a sentir lui|come suo figlio|suo padre quando|si finge|dice di essere (?:il|suo)'
+  const HINT = new RegExp(
+    `(?:${NAMES}).{0,250}(?:${DOUBT})|(?:${DOUBT}).{0,250}(?:${NAMES})`,
+    'iu',
+  )
+
+  it.each(gateCases([{ chapter: 817, episode: 768 }], archive.series))(
+    'are father and son with no word of doubt before $unit $gate ($locale)',
+    ({ before, locale }) => {
+      const found = payloadsFor(archive).flatMap((payload) =>
+        naming(payload, HINT, [before, locale]),
+      )
+
+      expect(found).toStrictEqual([])
+    },
+    60_000,
+  )
+})

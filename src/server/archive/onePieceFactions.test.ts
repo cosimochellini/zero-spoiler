@@ -6,6 +6,7 @@ import {
   factionRedrawn,
 } from '~/data/series/one-piece/art/factions'
 import { ALABASTA_FACTIONS } from '~/test/alabastaFactions'
+import { DRESSROSA_FACTIONS } from '~/test/dressrosaFactions'
 import { EAST_BLUE_FACTIONS } from '~/test/eastBlueFactions'
 import {
   changesIn,
@@ -86,6 +87,7 @@ const SAGAS: SagaFactionPins[] = [
   THRILLER_BARK_FACTIONS,
   SUMMIT_WAR_FACTIONS,
   FISH_MAN_ISLAND_FACTIONS,
+  DRESSROSA_FACTIONS,
 ]
 
 const GATES = [...FIRST_GATES, ...SAGAS.flatMap(({ gates }) => gates)]
@@ -303,7 +305,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['baby-5', [618, 710], [692, 771]],
     ['buffalo', [618], [692]],
     ['trebol', [629], [700]],
-    ['donquixote-doflamingo', [618, 746], [692, 801]],
+    ['donquixote-doflamingo', [618], [692]],
     ['diamante', [632], [702]],
     ['senor-pink', [635], [711]],
     ['machvise', [635], [711]],

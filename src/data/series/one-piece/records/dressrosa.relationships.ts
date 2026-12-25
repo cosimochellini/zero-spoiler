@@ -42,6 +42,15 @@ const retained = {
       it: 'Koala e Hack si scambiano informazioni durante l’operazione a Dressrosa.',
     },
   },
+  // Before Sabo says whom Hack works for, 679/744.
+  koalaHackEarly: {
+    character: 'hack',
+    type: { en: 'Colleague', it: 'Collega' },
+    summary: {
+      en: 'Koala and Hack exchange information during the operation in Dressrosa.',
+      it: 'Koala e Hack si scambiano informazioni durante l’operazione a Dressrosa.',
+    },
+  },
   koalaRobin: {
     character: 'nico-robin',
     type: { en: 'Friend', it: 'Amica' },
@@ -84,10 +93,10 @@ const retained = {
   },
   kinMomoClaim: {
     character: 'momonosuke',
-    type: { en: 'Claimed son', it: 'Figlio dichiarato' },
+    type: { en: 'Son', it: 'Figlio' },
     summary: {
-      en: 'Kin’emon presents Momonosuke as his son and refuses to leave without him.',
-      it: 'Kin’emon presenta Momonosuke come suo figlio e si rifiuta di partire senza di lui.',
+      en: 'Kin’emon has come for his son Momonosuke and refuses to leave without him.',
+      it: 'Kin’emon è venuto a riprendere suo figlio Momonosuke e si rifiuta di partire senza di lui.',
     },
   },
   kinKanjuro: {
@@ -837,7 +846,7 @@ const retained = {
     type: { en: 'Grandfather and predecessor', it: 'Nonno e predecessore' },
     summary: {
       en: 'Chinjao recognises Sai’s strength and entrusts the Happo Navy to him.',
-      it: 'Chinjao riconosce la forza di Sai e gli affida la Flotta Happo.',
+      it: 'Chinjao riconosce la forza di Sai e gli affida il Naviglio degli Otto Tesori.',
     },
   },
   saiLao: {
@@ -853,7 +862,7 @@ const retained = {
     type: { en: 'Captain he follows', it: 'Capitano che segue' },
     summary: {
       en: 'Sai pledges the Happo Navy to Luffy as part of the Straw Hat Grand Fleet.',
-      it: 'Sai mette la Flotta Happo al seguito di Rufy nella Grande Flotta di Cappello di Paglia.',
+      it: 'Sai mette il Naviglio degli Otto Tesori al seguito di Rufy nella Grande Flotta di Cappello di Paglia.',
     },
   },
   saiBabyWife: {
@@ -925,7 +934,7 @@ const retained = {
     type: { en: 'Grandson and successor', it: 'Nipote e successore' },
     summary: {
       en: 'Chinjao celebrates Sai surpassing him and hands over leadership of the Happo Navy.',
-      it: 'Chinjao festeggia Sai che lo supera e gli affida il comando della Flotta Happo.',
+      it: 'Chinjao festeggia Sai che lo supera e gli affida il comando del Naviglio degli Otto Tesori.',
     },
   },
   chinjaoLao: {
@@ -1159,6 +1168,15 @@ const retained = {
     summary: {
       en: 'Hack knows Jinbe and shares his wish for friendship between humans and fish-men.',
       it: 'Hack conosce Jinbe e condivide il suo desiderio di amicizia tra umani e uomini-pesce.',
+    },
+  },
+  // Before Sabo says whom they both work for, 679/744.
+  hackKoalaEarly: {
+    character: 'koala',
+    type: { en: 'Colleague', it: 'Collega' },
+    summary: {
+      en: 'Hack tries to report to Koala after his defeat in the tournament.',
+      it: 'Hack cerca di fare rapporto a Koala dopo la sconfitta nel torneo.',
     },
   },
   hackKoala: {
@@ -1657,10 +1675,10 @@ const retained = {
   },
   momoKinClaim: {
     character: 'kinemon',
-    type: { en: 'Claimed father', it: 'Padre dichiarato' },
+    type: { en: 'Father', it: 'Padre' },
     summary: {
-      en: 'Momonosuke calls Kin’emon his father when they are reunited on Punk Hazard.',
-      it: 'Momonosuke chiama Kin’emon suo padre quando si ritrovano a Punk Hazard.',
+      en: 'Momonosuke is reunited with his father Kin’emon on Punk Hazard.',
+      it: 'Momonosuke ritrova suo padre Kin’emon a Punk Hazard.',
     },
   },
   momoKin: {
@@ -2418,6 +2436,17 @@ export const dressrosaRelationships = {
     {
       episode: 678,
       chapter: 743,
+      value: [
+        retained.koalaSabo,
+        retained.koalaHackEarly,
+        retained.koalaTiger,
+        retained.koalaHachi,
+        retained.koalaArlong,
+      ],
+    },
+    {
+      episode: 679,
+      chapter: 744,
       value: [
         retained.koalaSabo,
         retained.koalaHack,
@@ -3342,6 +3371,11 @@ export const dressrosaRelationships = {
     {
       episode: 669,
       chapter: 737,
+      value: [retained.hackKoalaEarly, retained.hackJinbe],
+    },
+    {
+      episode: 679,
+      chapter: 744,
       value: [retained.hackKoala, retained.hackJinbe],
     },
     {

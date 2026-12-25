@@ -7,13 +7,14 @@ saga adds its own (#2009 to #2019),
 [the Skypiea saga](one-piece-factions-skypiea.md),
 [the Water Seven saga](one-piece-factions-water-seven.md),
 [the Thriller Bark saga](one-piece-factions-thriller-bark.md),
-[the Summit War saga](one-piece-factions-summit-war.md) and
-[the Fish-Man Island saga](one-piece-factions-fish-man-island.md) among them.
-They were every group of `src/i18n/dictionaries/one-piece/factions.ts` but
-`independent`. Read through the English One Piece MediaWiki API at the revisions
-linked below, on 2026-12-25. No manga page, anime frame, subtitle or transcript
-was viewed: a synopsis says what is told in a scene, seldom the exact words. The
-pages open in #2008.
+[the Summit War saga](one-piece-factions-summit-war.md),
+[the Fish-Man Island saga](one-piece-factions-fish-man-island.md) and
+[the Dressrosa saga](one-piece-factions-dressrosa.md) among them. They were
+every group of `src/i18n/dictionaries/one-piece/factions.ts` but `independent`.
+Read through the English One Piece MediaWiki API at the revisions linked below,
+on 2026-12-25. No manga page, anime frame, subtitle or transcript was viewed: a
+synopsis says what is told in a scene, seldom the exact words. The pages open in
+#2008.
 
 ## Decisions (orchestrator, 2026-12-25)
 
@@ -404,8 +405,8 @@ and 3.
 
 ### Revolutionary Army
 
-At the end of the anime 13 current and 1 former; of the manga (chapter 1172) 13
-and 1.
+With Hack, of [the Dressrosa saga](one-piece-factions-dressrosa.md), at the end
+of the anime 14 current and 1 former; of the manga (chapter 1172) 14 and 1.
 
 | Member           | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | ---------------- | -------------: | --------------: | -------------: | --------------: |
@@ -495,8 +496,9 @@ the anime 17 current and 1 former; of the manga (chapter 1172) 17 and 1.
 
 ### Punk Hazard laboratory
 
-At the end of the anime 0 current and 2 former; of the manga (chapter 1172) 0
-and 2.
+With Brownbeard and Smiley, of
+[the Dressrosa saga](one-piece-factions-dressrosa.md), at the end of the anime 0
+current and 4 former; of the manga (chapter 1172) 0 and 4.
 
 | Member       | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | ------------ | -------------: | --------------: | -------------: | --------------: |
@@ -505,14 +507,15 @@ and 2.
 
 ### Donquixote Pirates
 
-With Bellamy, of [the Skypiea saga](one-piece-factions-skypiea.md), at the end
-of the anime 9 current and 5 former; of the manga (chapter 1172) 9 and 5.
+With Bellamy, of [the Skypiea saga](one-piece-factions-skypiea.md), and six
+members of [the Dressrosa saga](one-piece-factions-dressrosa.md), at the end of
+the anime 13 current and 7 former; of the manga (chapter 1172) 13 and 7.
 
 | Member                | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | --------------------- | -------------: | --------------: | -------------: | --------------: |
 | Baby 5                |            618 |             710 |            692 |             771 |
 | Buffalo               |            618 |               — |            692 |               — |
-| Donquixote Doflamingo |            618 |             746 |            692 |             801 |
+| Donquixote Doflamingo |            618 |               — |            692 |               — |
 | Trebol                |            629 |               — |            700 |               — |
 | Diamante              |            632 |               — |            702 |               — |
 | Señor Pink            |            635 |               — |            711 |               — |
@@ -542,8 +545,8 @@ anime 9 current and 0 former; of the manga (chapter 1172) 9 and 0.
 
 ### Tontatta Kingdom
 
-At the end of the anime 2 current and 0 former; of the manga (chapter 1172) 2
-and 0.
+With Wicca, of [the Dressrosa saga](one-piece-factions-dressrosa.md), at the end
+of the anime 3 current and 0 former; of the manga (chapter 1172) 3 and 0.
 
 | Member    | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | --------- | -------------: | --------------: | -------------: | --------------: |
@@ -572,7 +575,8 @@ With Scratchmen Apoo, of
 
 ### Straw Hat Grand Fleet
 
-At the end of the anime 3 current and 0 former; of the manga (chapter 1172) 3
+With thirteen members of [the Dressrosa saga](one-piece-factions-dressrosa.md),
+at the end of the anime 16 current and 0 former; of the manga (chapter 1172) 16
 and 0.
 
 | Member          | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
@@ -583,8 +587,9 @@ and 0.
 
 ### Kozuki family
 
-At the end of the anime 2 current and 1 former; of the manga (chapter 1172) 2
-and 1.
+With Kin’emon and Kanjuro, of
+[the Dressrosa saga](one-piece-factions-dressrosa.md), at the end of the anime 3
+current and 2 former; of the manga (chapter 1172) 3 and 2.
 
 | Member      | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | ----------- | -------------: | --------------: | -------------: | --------------: |
@@ -604,8 +609,8 @@ and 0.
 
 ### Nine Red Scabbards
 
-At the end of the anime 1 current and 1 former; of the manga (chapter 1172) 1
-and 1.
+With Kin’emon, of [the Dressrosa saga](one-piece-factions-dressrosa.md), at the
+end of the anime 2 current and 1 former; of the manga (chapter 1172) 2 and 1.
 
 | Member  | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | ------- | -------------: | --------------: | -------------: | --------------: |
@@ -614,8 +619,8 @@ and 1.
 
 ### Kurozumi family
 
-At the end of the anime 1 current and 2 former; of the manga (chapter 1172) 1
-and 2.
+With Kanjuro, of [the Dressrosa saga](one-piece-factions-dressrosa.md), at the
+end of the anime 1 current and 3 former; of the manga (chapter 1172) 1 and 3.
 
 | Member             | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | ------------------ | -------------: | --------------: | -------------: | --------------: |
@@ -661,15 +666,12 @@ faction's list is short, except where its saga's issue has landed:
 | Kingdom of Alabasta                | Nefertari Lili                                                                                     |
 | Whitebeard Pirates                 | Kozuki Oden                                                                                        |
 | Cipher Pol 0                       | Guernica, Maha, Stussy                                                                             |
-| Revolutionary Army                 | Ginny, Hack                                                                                        |
+| Revolutionary Army                 | Ginny                                                                                              |
 | Big Mom Pirates                    | Charlotte Flampe, Charlotte Nusstorte, Napoleon, Prometheus, Randolph, Zeus                        |
-| Donquixote Pirates                 | Dellinger, Lao G                                                                                   |
-| Tontatta Kingdom                   | Wicca                                                                                              |
 | Beasts Pirates                     | Alpacaman, Babanuki, Bao Huang, Daifugo, Dobon, Fuga, Hatcha, Holdem, Sheepshead, Solitaire, Speed |
-| Straw Hat Grand Fleet              | Abdullah, Blue Gilly, Boo, Cavendish, Gambia, Hajrudin, Ideo, Jeet, Orlumbus, Sai, Suleiman, Wicca |
 | Kozuki family                      | Komurasaki, Kozuki Hiyori                                                                          |
 | Ninja-Pirate-Mink-Samurai Alliance | Hyogoro                                                                                            |
-| Nine Red Scabbards                 | Ashura Doji, Denjiro, Inuarashi, Kawamatsu, Kiku, Kin’emon, Kyoshiro                               |
+| Nine Red Scabbards                 | Ashura Doji, Denjiro, Inuarashi, Kawamatsu, Kiku, Kyoshiro                                         |
 | Kurozumi family                    | Kazenbo                                                                                            |
 | Knights of God                     | Figarland Garling, Figarland Shamrock                                                              |
 
@@ -696,15 +698,13 @@ the Warlords' page does not count him. None of the three gives anyone away.
 
 To settle before the pages open (#2008):
 
-- **Donquixote Pirates**: the officers with no later text stay current after the
-  crew's fall (746 / 801).
+- **Donquixote Pirates**: Doflamingo and his officers stay current after the
+  crew's fall and their arrest (746 / 801).
 - **Beasts Pirates** and **Big Mom Pirates**: Kaido and Linlin stay current
   after "fell at Wano" (1080 / 1053).
 - **Ninja-Pirate-Mink-Samurai Alliance**: its members stay current after the
   battle it was made for is won (chapter 1050), with no later text.
-- **Donquixote Pirates**: Monet and Vergo, Doflamingo's agents, are not listed.
-- **Kurozumi family**: Kanjuro, who is one of them (977 / 974), is not listed.
-- **Kozuki family**: only Momonosuke and Toki. Oden and Hiyori are not listed.
+- **Kozuki family**: Oden and Hiyori are not listed.
 - **World Government**: neither the Five Elders nor Cipher Pol is listed.
 - **Baroque Works**: Robin's and Vivi's past in it is not listed.
 - **Cipher Pol 9**: from 1117 / 1083 its one current member is Funkfreed,
