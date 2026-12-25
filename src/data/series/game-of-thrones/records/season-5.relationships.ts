@@ -2793,6 +2793,30 @@ const kingsLanding6 = {
  * books at 344.
  */
 const wall6 = {
+  dnJonLate51: {
+    character: 'jon-snow',
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
+    summary: {
+      en: 'The steward chosen Lord Commander on Aemon’s vote. At Castle Black Jon’s own brothers stabbed him and left him in the snow.',
+      it: 'L’attendente eletto Lord Comandante con il voto di Aemon. A Castello Nero i confratelli hanno pugnalato Jon e lo hanno lasciato nella neve.',
+    },
+  },
+  dnJon52: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The steward chosen Lord Commander on Aemon’s vote. His own brothers stabbed Jon and left him in the snow, but he woke again.',
+      it: 'L’attendente eletto Lord Comandante con il voto di Aemon. I confratelli hanno pugnalato Jon e lo hanno lasciato nella neve, ma Jon si è risvegliato.',
+    },
+  },
+  dnJon53: {
+    character: 'jon-snow',
+    type: { en: 'Former Lord Commander', it: 'Ex Lord Comandante' },
+    summary: {
+      en: 'The steward chosen Lord Commander on Aemon’s vote. His own brothers stabbed Jon. Brought back, Jon gave up the command.',
+      it: 'L’attendente eletto Lord Comandante con il voto di Aemon. I confratelli hanno pugnalato Jon. Tornato in vita, Jon ha lasciato il comando.',
+    },
+  },
   olTormund52: {
     character: 'tormund',
     type: { en: 'Enemy', it: 'Nemico' },
@@ -3895,6 +3919,27 @@ export const season5Relationships = {
       chapter: 341,
       source: 'episode',
       value: [wall.dnJon50, wall.dnAlliser42, wall.dnAemon47],
+    },
+    // Stage 6, the Wall (#1964): Jon's death (51), his waking (52) and his
+    // leaving the Watch (53) reach the card from afar. Denys is in none of
+    // them.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [wall6.dnJonLate51, wall.dnAlliser42, wall.dnAemon47],
+    },
+    {
+      episode: 52,
+      chapter: 344,
+      source: 'episode',
+      value: [wall6.dnJon52, wall.dnAlliser42, wall.dnAemon47],
+    },
+    {
+      episode: 53,
+      chapter: 344,
+      source: 'episode',
+      value: [wall6.dnJon53, wall.dnAlliser42, wall.dnAemon47],
     },
   ],
   // Books only: Samwell III (252), his gate, and Samwell IV (261). Their

@@ -904,6 +904,7 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'bowen-marsh',
       'cotter-pyke',
       'davos-seaworth',
+      'denys-mallister',
       'eddison-tollett',
       'gerrick-kingsblood',
       'ghost-direwolf',

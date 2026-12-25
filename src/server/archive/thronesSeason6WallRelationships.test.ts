@@ -22,6 +22,33 @@ import {
 // one that moves with the pin.
 const PINS: RelationshipPin[] = [
   {
+    owner: 'denys-mallister',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 51,
+    order: 344,
+    words: {
+      en: 'stabbed him and left him in the snow',
+      it: 'hanno pugnalato Jon e lo hanno lasciato nella neve',
+    },
+  },
+  {
+    owner: 'denys-mallister',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 52,
+    order: 344,
+    words: { en: 'but he woke again', it: 'ma Jon si è risvegliato' },
+  },
+  {
+    owner: 'denys-mallister',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 53,
+    order: 344,
+    words: { en: 'Jon gave up the command', it: 'Jon ha lasciato il comando' },
+  },
+  {
     owner: 'mance-rayder',
     person: 'jon-snow',
     unit: 'chapter',
@@ -2199,6 +2226,33 @@ interface Refreshed {
 }
 
 const REFRESHED: Refreshed[] = [
+  {
+    owner: 'denys-mallister',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 51,
+    fresh: { en: 'Late Lord Commander · ', it: 'Defunto Lord comandante · ' },
+    stale: {
+      en: ['Jon’s own brothers stab him'],
+      it: ['i confratelli pugnalano Jon'],
+    },
+  },
+  {
+    owner: 'denys-mallister',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 52,
+    fresh: { en: 'Lord Commander · ', it: 'Lord Comandante · ' },
+    stale: { en: ['Late Lord Commander'], it: ['Defunto Lord comandante'] },
+  },
+  {
+    owner: 'denys-mallister',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 53,
+    fresh: { en: 'Former Lord Commander · ', it: 'Ex Lord Comandante · ' },
+    stale: { en: [], it: [] },
+  },
   {
     owner: 'tormund',
     person: 'jon-snow',
