@@ -190,11 +190,11 @@ only in an editor's bracket. None is on file under another id.
 
 ## Relationships (#1968)
 
-28 owners get stage-6 snapshots: 64 show entries and 79 book entries, 296 new
+28 owners get stage-6 snapshots: 65 show entries and 80 book entries, 300 new
 cards. Moro's, Quentyn's, the Tattered Prince's and Skahaz's are in
 `season-6.relationships.ts`; a returning owner's stay in the module that filed
 it, in a `meereen6` block. The Meereen row of `STAGE_6_GROUPS` lists them;
-`thronesSeason6MeereenRelationships.test.ts` checks 232 steps, in both locales,
+`thronesSeason6MeereenRelationships.test.ts` checks 237 steps, in both locales,
 at each pin and one before, and keeps each out of the other medium. Four entries
 only drop a card an earlier stage left in force (Hizdahr on the show's dragons,
 Mero on Missandei's show page, Prendahl on Daario's book page); 14 rows check

@@ -483,6 +483,100 @@ const kingsLanding6 = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Stage 6 (#1964), the Wall: the books' Cotter Pyke, sailing for Hardhome
+ * in Jon X (321) and stranded there in Jon XII (330). Ordering numbers as
+ * in `wall6` of season-1.relationships.ts.
+ */
+const wall6 = {
+  cpJon321: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, at whose orders Cotter sails the Eastwatch fleet to bring the free folk away from Hardhome.',
+      it: 'Il Lord Comandante, per ordine del quale Cotter salpa con la flotta di Forte Orientale per portare via il popolo libero da Aspra Dimora.',
+    },
+  },
+  cpJanos321: {
+    character: 'janos-slynt',
+    type: { en: 'Rival candidate', it: 'Candidato rivale' },
+    summary: {
+      en: 'The rival candidate at the choosing, since beheaded by Jon for refusing an order.',
+      it: 'Il candidato rivale alla scelta, poi decapitato da Jon per aver rifiutato un ordine.',
+    },
+  },
+  cpJon330: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, to whom Cotter writes from Hardhome for help. He is stranded, the Braavosi captains will take only women and children, and there are dead things in the woods and the water.',
+      it: 'Il Lord Comandante, a cui Cotter scrive da Aspra Dimora per chiedere aiuto. È bloccato, i capitani braavosiani accettano a bordo solo donne e bambini, e nei boschi e nell’acqua ci sono i morti.',
+    },
+  },
+  cpStannis321: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, gone south from the Wall to fight the Boltons for the North.',
+      it: 'Il re, partito dalla Barriera verso sud per strappare il Nord ai Bolton.',
+    },
+  },
+  cpSam321: {
+    character: 'samwell-tarly',
+    type: {
+      en: 'Steward who won him over',
+      it: 'Attendente che lo ha convinto',
+    },
+    summary: {
+      en: 'The steward who talked him into backing Jon at the choosing. Jon has since sent Sam south to the Citadel.',
+      it: 'L’attendente che lo ha convinto a sostenere Jon alla scelta. Da allora Jon lo ha mandato a sud, alla Cittadella.',
+    },
+  },
+  cpJon272: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The young brother he backed at the choosing, now Lord Commander.',
+      it: 'Il giovane confratello che ha sostenuto alla scelta, ora Lord Comandante.',
+    },
+  },
+  cpSam272: {
+    character: 'samwell-tarly',
+    type: {
+      en: 'Steward who won him over',
+      it: 'Attendente che lo ha convinto',
+    },
+    summary: {
+      en: 'The steward who talked him into backing Jon at the choosing.',
+      it: 'L’attendente che lo ha convinto a sostenere Jon alla scelta.',
+    },
+  },
+  cpJanos272: {
+    character: 'janos-slynt',
+    type: { en: 'Rival candidate', it: 'Candidato rivale' },
+    summary: {
+      en: 'The rival candidate at the choosing, who lost to Jon.',
+      it: 'Il candidato rivale alla scelta, sconfitto da Jon.',
+    },
+  },
+  cpStannis272: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king at Castle Black, who was angry at how long the Watch took to choose.',
+      it: 'Il re a Castello Nero, irritato per quanto i Guardiani della notte hanno impiegato a scegliere.',
+    },
+  },
+  cpStannis289: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king at Castle Black, who plans to march south to fight the Boltons for the North.',
+      it: 'Il re a Castello Nero, che si prepara a marciare verso sud per strappare il Nord ai Bolton.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * Stage 6, beyond the Wall (#1966): the stage-6 snapshots of the
  * three-eyed crow and Coldhands, ordered as `season-1.relationships.ts`'s
  * `beyond6` block explains. The crow's show page keeps the cards he dies
@@ -841,6 +935,67 @@ export const season4Relationships = {
       chapter: 223,
       source: 'chapter',
       value: [wall.cpJon223, wall.cpSam222, wall.cpJanos223, wall.cpStannis223],
+    },
+    // Stage 6, the Wall (#1964): the stage opens (272) with the earlier cards
+    // made true for the whole stretch before the next snapshot.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        wall6.cpJon272,
+        wall6.cpSam272,
+        wall6.cpJanos272,
+        wall6.cpStannis272,
+      ],
+    },
+    // Jon IV (289): Stannis plans his march south from the Wall.
+    {
+      episode: 53,
+      chapter: 289,
+      source: 'chapter',
+      value: [
+        wall6.cpJon272,
+        wall6.cpSam321,
+        wall6.cpJanos321,
+        wall6.cpStannis289,
+      ],
+    },
+    // Jon V (293): Stannis has gone south from the Wall.
+    {
+      episode: 53,
+      chapter: 293,
+      source: 'chapter',
+      value: [
+        wall6.cpJon272,
+        wall6.cpSam321,
+        wall6.cpJanos321,
+        wall6.cpStannis321,
+      ],
+    },
+    // Stage 6, the Wall (#1964): the books' Jon X (321) and Jon XII (330).
+    // See `wall6`.
+    {
+      episode: 57,
+      chapter: 321,
+      source: 'chapter',
+      value: [
+        wall6.cpJon321,
+        wall6.cpJanos321,
+        wall6.cpSam321,
+        wall6.cpStannis321,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 330,
+      source: 'chapter',
+      value: [
+        wall6.cpJon330,
+        wall6.cpJanos321,
+        wall6.cpSam321,
+        wall6.cpStannis321,
+      ],
     },
   ],
   // The show: "The Children" (40), his gate. His book gate, Bran III of A
