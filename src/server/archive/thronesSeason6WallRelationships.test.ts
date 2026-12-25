@@ -2209,7 +2209,7 @@ const PINS: RelationshipPin[] = [
 ]
 
 /**
- * Cards rewritten in review rounds 1 to 4: an earlier card carried into a
+ * Cards rewritten in review: an earlier card carried into a
  * later entry where it was no longer true, or a card that stopped being true
  * before the owner's next snapshot. A card stays on the page until that next
  * snapshot, or longer when a later snapshot reuses it, so each row checks the
