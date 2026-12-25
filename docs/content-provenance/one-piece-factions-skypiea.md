@@ -209,11 +209,12 @@ Army, so none of them is covered there.
   flag" at 633 / 704, the Donquixote Pirates at 635 / 706, on his own at 746
   / 801. For chapter readers he is a dyer from the cover of
   [Chapter 915](https://onepiece.fandom.com/index.php?oldid=2021989). His bounty
-  of 195 million is pinned at chapter 706.
+  of 195 million is pinned at chapter 706: chapter readers got it from 711.
 - Doflamingo: his crew at 618 / 692. King of Dressrosa stays at 632, pinned at
   chapter 702. He is called king at 629 / 700, on the day of the false news that
   he had resigned, so the step is held to the colosseum.
-- Enel: "God of Skypiea, head of God’s Army" at 173 / 264.
+- Enel: "God of Skypiea, head of God’s Army" at 173 / 264. "Fled to the moon" is
+  pinned at chapter 300: chapter readers got it from 304.
 - Satori, Shura, Ohm and Yama: the army at 173 / 264, and "Former priest of
   Enel" or "Former commander of the Divine Soldiers" at 193 / 300, in role and
   affiliation. They were current for good.
@@ -227,7 +228,8 @@ Army, so none of them is covered there.
 - McKinley, two of Conis's and his stories and Angel Island's text: "Berretti
   Bianchi" in Italian. English is unchanged.
 - The first affiliations of Rockstar, McKinley, Kamakiri, Braham, Genbo, Laki,
-  Kalgara, Seto, Satori, Shura and Masira now pin their record's chapter.
+  Kalgara, Seto, Satori, Shura and Masira now pin their record's chapter, where
+  they already opened.
 
 ## Drawings
 
@@ -248,6 +250,9 @@ chapter.
 - The Alliance's flag, a chestnut over crossed bones, is on the wiki from a
   databook alone. Cricket's painted castle is his own drawing. The two ships are
   a B: at tile size they read as ships, less at once as these two.
+- The Masira Pirates' flag is a B: at tile size the bananas can read as horns.
+  The Shandia's shooter is a B: large and clear, but few know it without the
+  name.
 - Doflamingo's smile, which Sarquiss wears, is not on the Bellamy Pirates'
   drawing: whose it is comes out at 207 / 303.
 - The file of the Shandia's picture is of episode 164, after the gate. Their

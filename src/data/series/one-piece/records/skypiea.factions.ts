@@ -94,8 +94,8 @@ export const SKYPIEA_GROUPS: OnePieceEntity[] = [
     revealedAtChapter: 264,
     name: { it: 'Guerrieri di Ener', en: 'God’s Army' },
     summary: {
-      it: 'L’esercito di Ener: i suoi sacerdoti e i guerrieri sacri, comandati da Yama. Dopo due ore di battaglia ne restano in piedi tredici, Ener compreso.',
-      en: 'Enel’s army: his priests, and the Divine Soldiers that Yama commands. After two hours of battle thirteen are left standing, Enel included.',
+      it: 'L’esercito di Ener: i suoi sacerdoti e i guerrieri sacri, comandati da Yama. Dopo due ore di battaglia all’esercito ne restano tredici.',
+      en: 'Enel’s army: his priests, and the Divine Soldiers that Yama commands. After two hours of battle the army has thirteen left.',
     },
     visual: { art: 'gods-army', tint: 'violet' },
   },
