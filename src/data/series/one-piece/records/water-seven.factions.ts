@@ -28,7 +28,7 @@ export const WATER_SEVEN_GROUPS: OnePieceEntity[] = [
     name: { it: 'Franky Family', en: 'Franky Family' },
     summary: {
       it: 'Cacciatori di taglie di Water Seven. Salgono sulla Going Merry per la taglia di Zoro.',
-      en: 'Bounty hunters in Water Seven. They board the Going Merry for the reward on Zoro.',
+      en: 'Bounty hunters in Water Seven. They board the Going Merry for the bounty on Zoro.',
     },
     visual: { art: 'franky-family', tint: 'cyan' },
   },

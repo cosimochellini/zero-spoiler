@@ -255,13 +255,18 @@ alone; no picture was looked at or copied. "Seen" is episode / chapter.
 | Foxy Pirates                 | The first flag: a skull with fox ears and Foxy's nose | 208 / 305 | Foxy Pirates, Jolly Rogers       |
 | Foxy Pirates, from 219 / 318 | The flag as Luffy paints it again, badly              | 219 / 318 | Foxy Pirates, Jolly Rogers       |
 | Franky Family                | The gang's goggles                                    | 231 / 325 | Zambai, Appearance               |
-| Tom's Workers                | A drafting table with a rolled plan and a mallet      | 248 / 352 | Episode 248, the drafting tables |
-| Scholars of Ohara            | The Tree of Knowledge                                 | 275 / 391 | Tree of Knowledge                |
+| Tom's Workers                | A drafting table with a rolled plan                   | 248 / 352 | Episode 248, the drafting tables |
+| Scholars of Ohara            | The Tree of Knowledge, open on its bookcases          | 275 / 391 | Tree of Knowledge                |
 
 - The word on each of the two flags is left out.
-- All five wait for a look at the wiki's files. The text gives neither the shape
-  of the goggles, nor how badly the second flag is drawn and which parts are
-  off, nor the doors and windows of the tree, nor a mallet in the yard.
+- What no page says is the author's: the shape of the goggles, the tip of the
+  nose on the flags, which parts of the second flag are off (the wiki says "very
+  badly drawn"), what the sheet on the table shows and that a plan is rolled
+  there, and the shape of the way into the tree. That people walk in, and that
+  it holds bookcases, is in
+  [Chapter 391](https://onepiece.fandom.com/index.php?oldid=2087573) and in
+  chapter 394; the agents look for blueprints at the tables in
+  [Episode 248](https://onepiece.fandom.com/index.php?oldid=2101317).
 - The scholars' medal is on the wiki (Ohara Scholar Medal.png), but no text
   describes it.
 
@@ -272,5 +277,5 @@ alone; no picture was looked at or copied. "Seen" is episode / chapter.
 - The covers of chapters 488, 654 and 657, beyond their titles.
 - The chapter that first shows the Foxy Pirates' flag.
 - The five drawings: none was compared with a picture. To check before #2008:
-  the shape of the goggles, the second Foxy flag, the door of the tree, the
-  mallet.
+  the shape of the goggles, the second Foxy flag, the way into the tree, the
+  plans on the drafting table.
