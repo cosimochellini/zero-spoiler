@@ -34317,6 +34317,185 @@ const beyond6 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 6, Dorne and the Reach (#1971): the stage-6 snapshots of Samwell,
+ * Myrcella and Balon Swann. Sam, the show: the mutiny at Castle Black
+ * after he left ("The Red Woman", 51) and its end ("Oathbreaker", 53), the
+ * ship south (53), Horn Hill ("Blood of My Blood", 56) and the Citadel
+ * ("The Winds of Winter", 60) (Game of Thrones Wiki, the episode pages and
+ * Samwell Tarly); the books: Jon's stabbing in Jon XIII (341). Myrcella and
+ * Balon, the books: The Watcher (310) and, for Balon, the epilogue (344) (A
+ * Wiki of Ice and Fire, Chapter 38, Doran Martell and Gerold Dayne).
+ */
+const dorne6 = {
+  // Samwell.
+  smJon51: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who as Lord Commander let Sam go to Oldtown to train as a maester. After Sam left, brothers of the Watch stabbed Jon at Castle Black.',
+      it: 'Il suo amico, che da Lord Comandante ha lasciato partire Sam per Vecchia Città, a diventare maestro. Dopo la partenza di Sam, alcuni confratelli dei Guardiani hanno pugnalato Jon a Castello Nero.',
+    },
+  },
+  smOlly51: {
+    character: 'olly',
+    type: { en: 'Mutineer', it: 'Ammutinato' },
+    summary: {
+      en: 'Jon’s steward, who feared the pact with Tormund. After Sam left, Olly was among the brothers who stabbed Jon.',
+      it: 'L’attendente di Jon, che temeva il patto con Tormund. Dopo la partenza di Sam, Olly è stato tra i confratelli che hanno pugnalato Jon.',
+    },
+  },
+  smAlliser51: {
+    character: 'alliser-thorne',
+    type: { en: 'Mutineer', it: 'Ammutinato' },
+    summary: {
+      en: 'The First Ranger, who warned Sam at Aemon’s pyre that Sam was losing friends one by one. After Sam left, Alliser led the brothers who stabbed Jon.',
+      it: 'Il Primo Ranger, che al rogo di Aemon ha avvertito Sam: stava perdendo gli amici uno a uno. Dopo la partenza di Sam, Alliser ha guidato i confratelli che hanno pugnalato Jon.',
+    },
+  },
+  smJon53: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who as Lord Commander let Sam go to Oldtown to train as a maester. After Sam left, brothers of the Watch stabbed Jon. Alive again, Jon hanged the mutineers and left the Watch.',
+      it: 'Il suo amico, che da Lord Comandante ha lasciato partire Sam per Vecchia Città, a diventare maestro. Dopo la partenza di Sam, alcuni confratelli dei Guardiani hanno pugnalato Jon. Tornato in vita, Jon ha fatto impiccare gli ammutinati e ha lasciato i Guardiani.',
+    },
+  },
+  smOlly53: {
+    character: 'olly',
+    type: { en: 'Mutineer', it: 'Ammutinato' },
+    summary: {
+      en: 'Jon’s steward, who stabbed Jon with the mutineers after Sam left. Jon hanged Olly for it.',
+      it: 'L’attendente di Jon, che dopo la partenza di Sam ha pugnalato Jon insieme agli ammutinati. Jon ha fatto impiccare Olly per questo.',
+    },
+  },
+  smAlliser53: {
+    character: 'alliser-thorne',
+    type: { en: 'Mutineer', it: 'Ammutinato' },
+    summary: {
+      en: 'The First Ranger, who led the brothers who stabbed Jon after Sam left. Jon hanged Alliser for it.',
+      it: 'Il Primo Ranger, che dopo la partenza di Sam ha guidato i confratelli che hanno pugnalato Jon. Jon ha fatto impiccare Alliser per questo.',
+    },
+  },
+  smGilly53: {
+    character: 'gilly',
+    type: { en: 'Woman he loves', it: 'Donna che ama' },
+    summary: {
+      en: 'The woman he loves, sailing south with Sam and her son. The Citadel admits only men, so Sam will take Gilly and the boy to his family at Horn Hill.',
+      it: 'La donna che ama, in viaggio per mare verso sud con Sam e il bambino. La Cittadella ammette solo uomini, così Sam porterà Gilly e il piccolo dalla propria famiglia, a Collina del Corno.',
+    },
+  },
+  smRandyll56: {
+    character: 'randyll-tarly',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, the lord of Horn Hill. At dinner Randyll mocks Sam, and scorns Gilly once he hears she is a wildling. Randyll bids Sam leave Horn Hill for good. That night Sam goes, taking Randyll’s Valyrian steel sword.',
+      it: 'Il padre, lord di Collina del Corno. A cena Randyll deride Sam, e disprezza Gilly appena scopre che è una bruta. Randyll ordina a Sam di lasciare Collina del Corno per sempre. Quella notte Sam se ne va, portando via la spada d’acciaio di Valyria di Randyll.',
+    },
+  },
+  smGilly56: {
+    character: 'gilly',
+    type: { en: 'Woman he loves', it: 'Donna che ama' },
+    summary: {
+      en: 'The woman he loves. Sam brings Gilly and her son to Horn Hill and means to leave them there, then changes his mind and takes them with him that night.',
+      it: 'La donna che ama. Sam porta Gilly e il bambino a Collina del Corno e vuole lasciarli lì, poi cambia idea e quella notte li porta con sé.',
+    },
+  },
+  smGilly60: {
+    character: 'gilly',
+    type: { en: 'Woman he loves', it: 'Donna che ama' },
+    summary: {
+      en: 'The woman he loves, who comes with Sam and her son to Oldtown. At the Citadel Sam is let into the library, but Gilly and the boy are turned away.',
+      it: 'La donna che ama, arrivata con Sam e il bambino a Vecchia Città. Alla Cittadella Sam viene ammesso nella biblioteca, ma Gilly e il piccolo vengono respinti.',
+    },
+  },
+  smJon341: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who swapped Gilly’s son for Mance’s to keep the boy from Melisandre’s fires. At Castle Black brothers of the Watch stab Jon.',
+      it: 'Il Lord Comandante, che ha scambiato il figlio di Gilly con quello di Mance per sottrarre il bambino ai fuochi di Melisandre. A Castello Nero alcuni confratelli dei Guardiani pugnalano Jon.',
+    },
+  },
+  // Myrcella, the books: The Watcher (310).
+  myrArianne310: {
+    character: 'arianne-martell',
+    type: { en: 'Princess', it: 'Principessa' },
+    summary: {
+      en: 'Prince Doran’s daughter, whose plot to crown Myrcella failed. Arianne is free again, and has persuaded Myrcella to tell Ser Balon that Gerold Dayne killed Arys.',
+      it: 'La figlia del principe Doran, il cui piano per incoronare Myrcella è fallito. Arianne è di nuovo libera, e ha convinto Myrcella a dire a ser Balon che è stato Gerold Dayne a uccidere Arys.',
+    },
+  },
+  myrBalon310: {
+    character: 'balon-swann',
+    type: { en: 'Kingsguard knight', it: 'Cavaliere della Guardia reale' },
+    summary: {
+      en: 'A knight of the Kingsguard, come to Sunspear to bring Myrcella home to King’s Landing.',
+      it: 'Un cavaliere della Guardia reale, venuto a Lancia del Sole per riportare Myrcella ad Approdo del Re.',
+    },
+  },
+  // Balon, the books: The Watcher (310) and the epilogue (344).
+  balDoran310: {
+    character: 'doran-martell',
+    type: { en: 'Prince of Dorne', it: 'Principe di Dorne' },
+    summary: {
+      en: 'The Prince of Dorne, who feasts Balon at Sunspear. Balon presents the Mountain’s skull and asks Doran to take Dorne’s seat on the small council.',
+      it: 'Il principe di Dorne, che accoglie Balon con un banchetto a Lancia del Sole. Balon consegna a Doran il teschio della Montagna e gli chiede di prendere il seggio di Dorne nel concilio ristretto.',
+    },
+  },
+  balMyrcella310: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Princess', it: 'Principessa' },
+    summary: {
+      en: 'Cersei’s daughter, scarred in Dorne, whom Balon has come to bring home to King’s Landing.',
+      it: 'La figlia di Cersei, sfregiata a Dorne, che Balon è venuto a riportare ad Approdo del Re.',
+    },
+  },
+  balArys310: {
+    character: 'arys-oakheart',
+    type: { en: 'Sworn brother', it: 'Confratello' },
+    summary: {
+      en: 'His brother in the Kingsguard, killed in Dorne.',
+      it: 'Il confratello della Guardia reale, ucciso a Dorne.',
+    },
+  },
+  balGregor310: {
+    character: 'gregor-clegane',
+    type: {
+      en: 'Knight who unhorsed him',
+      it: 'Cavaliere che lo ha disarcionato',
+    },
+    summary: {
+      en: 'The Mountain, who once unhorsed Balon in the Hand’s tourney. Balon brings the Mountain’s skull to Sunspear.',
+      it: 'La Montagna, che disarcionò Balon nel torneo del Primo Cavaliere. Balon porta il teschio della Montagna a Lancia del Sole.',
+    },
+  },
+  balCersei310: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'Tommen’s mother, whose council sent Balon to Dorne with the Mountain’s head.',
+      it: 'La madre di Tommen, il cui concilio ha mandato Balon a Dorne con la testa della Montagna.',
+    },
+  },
+  balGerold344: {
+    character: 'gerold-dayne',
+    type: { en: 'Quarry', it: 'Preda' },
+    summary: {
+      en: 'The Darkstar, who scarred Myrcella and is blamed for Arys’s death too. Balon is hunting Gerold in Dorne.',
+      it: 'Stella Nera, che ha sfregiato Myrcella e a cui viene attribuita anche la morte di Arys. Balon dà la caccia a Gerold a Dorne.',
+    },
+  },
+  balObara344: {
+    character: 'obara-sand',
+    type: { en: 'Guide', it: 'Guida' },
+    summary: {
+      en: 'Oberyn’s eldest daughter, whom Prince Doran sent to lead Balon to High Hermitage.',
+      it: 'La figlia maggiore di Oberyn, che il principe Doran ha mandato a guidare Balon ad Alto Eremo.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season1Relationships = {
   // The show weds her in episode 1; its wedding entry waits for episode 2,
   // the book's pair, which is later and so safe.
@@ -42066,6 +42245,71 @@ export const season1Relationships = {
         wall5.smJon241,
       ],
     },
+    // Stage 6 (#1971). The show: the mutiny after he left ("The Red Woman",
+    // 51) and Jon's return and the hangings ("Oathbreaker", 53), with the
+    // ship south (53), Horn Hill ("Blood of My Blood", 56) and the Citadel
+    // ("The Winds of Winter", 60), all ordered past the books at 344. The
+    // books: Jon XIII (341), ordered by "Mother's Mercy" (50).
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dorne6.smJon51,
+        dorne6.smOlly51,
+        dorne6.smAlliser51,
+        wall5.smGilly50,
+        wall5.smAemon47,
+      ],
+    },
+    {
+      episode: 53,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dorne6.smJon53,
+        dorne6.smGilly53,
+        dorne6.smOlly53,
+        dorne6.smAlliser53,
+        wall5.smAemon47,
+      ],
+    },
+    {
+      episode: 56,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dorne6.smRandyll56,
+        dorne6.smGilly56,
+        dorne6.smJon53,
+        dorne6.smAlliser53,
+        wall5.smAemon47,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dorne6.smGilly60,
+        dorne6.smRandyll56,
+        dorne6.smJon53,
+        dorne6.smAlliser53,
+        wall5.smAemon47,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 341,
+      source: 'chapter',
+      value: [
+        wall5.smAlleras271,
+        wall5.smMarwyn271,
+        wall5.smGilly271,
+        wall5.smAemon261,
+        dorne6.smJon341,
+      ],
+    },
   ],
   // Tyrion mocks him at the officers' table in the book alone.
   'alliser-thorne': [
@@ -45193,6 +45437,20 @@ export const season1Relationships = {
         dorne5.myrArianne266,
         dorne5.myrDoran266,
         dorne5.myrArys247,
+        kingsLanding2.myrCerseiStays,
+      ],
+    },
+    // Stage 6 (#1971), the books: The Watcher (310), where Arianne is free
+    // again and Ser Balon has come for Myrcella.
+    {
+      episode: 51,
+      chapter: 310,
+      source: 'chapter',
+      value: [
+        dorne6.myrArianne310,
+        dorne6.myrBalon310,
+        dorne5.myrDoran266,
+        dorne5.myrGerold266,
         kingsLanding2.myrCerseiStays,
       ],
     },
@@ -49149,6 +49407,32 @@ export const season1Relationships = {
         dorne5.balMyrcella266,
         dorne5.balCersei243,
         dorne5.balGregor243,
+      ],
+    },
+    // Stage 6 (#1971): The Watcher (310), at Sunspear, and the epilogue
+    // (344), where he is hunting Darkstar, as his role step holds.
+    {
+      episode: 51,
+      chapter: 310,
+      source: 'chapter',
+      value: [
+        dorne6.balDoran310,
+        dorne6.balMyrcella310,
+        dorne6.balGregor310,
+        dorne6.balArys310,
+        dorne6.balCersei310,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'chapter',
+      value: [
+        dorne6.balGerold344,
+        dorne6.balObara344,
+        dorne6.balDoran310,
+        dorne6.balMyrcella310,
+        dorne6.balArys310,
       ],
     },
   ],

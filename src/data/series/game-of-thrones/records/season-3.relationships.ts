@@ -5480,6 +5480,98 @@ const wall6 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 6, Dorne and the Reach (#1971): Ellaria's stage-6 snapshots and
+ * Olenna's card on her at the alliance. The show: "The Red Woman" (51),
+ * her coup, and "The Winds of Winter" (60), the Water Gardens (Game of
+ * Thrones Wiki, the episode pages and Ellaria Sand). The books: the Mountain
+ * is dead from stage 5 (243), so his card changes at the stage's first
+ * chapter (272), and The Watcher (310), the feast for Ser Balon (A Wiki of
+ * Ice and Fire, Chapter 38 and Ellaria Sand).
+ */
+const dorne6 = {
+  ellDoran51: {
+    character: 'doran-martell',
+    type: { en: 'Prince she kills', it: 'Principe che uccide' },
+    summary: {
+      en: 'Oberyn’s brother, who let the Lannisters go unpunished. In the Water Gardens, as word of Myrcella’s death arrives, Ellaria stabs Doran and leaves him to bleed to death. Doran begs her to spare his son, and Ellaria refuses.',
+      it: 'Il fratello di Oberyn, che ha lasciato impuniti i Lannister. Nei Giardini dell’Acqua, mentre arriva la notizia della morte di Myrcella, Ellaria pugnala Doran e lo lascia morire dissanguato. Doran la supplica di risparmiare il figlio, ed Ellaria rifiuta.',
+    },
+  },
+  ellTrystane51: {
+    character: 'trystane-martell',
+    type: { en: 'Doran’s son', it: 'Figlio di Doran' },
+    summary: {
+      en: 'Prince Doran’s son. Ellaria sends Obara and another Sand Snake to Trystane’s ship, where Obara kills Trystane with a spear.',
+      it: 'Il figlio del principe Doran. Ellaria manda Obara e un’altra Serpe delle Sabbie sulla nave di Trystane, dove Obara uccide Trystane con la lancia.',
+    },
+  },
+  ellObara51: {
+    character: 'obara-sand',
+    type: { en: 'Oberyn’s daughter', it: 'Figlia di Oberyn' },
+    summary: {
+      en: 'Oberyn’s eldest daughter, whom Ellaria sends to kill Trystane. Obara drives a spear through the back of Trystane’s head.',
+      it: 'La figlia maggiore di Oberyn, che Ellaria manda a uccidere Trystane. Obara trafigge Trystane alla nuca con la lancia.',
+    },
+  },
+  ellOlenna60: {
+    character: 'olenna-tyrell',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'Olenna Tyrell, whose son and grandchildren died in the Great Sept. In the Water Gardens Ellaria offers Olenna justice and vengeance against Cersei, who has made war on them both.',
+      it: 'Olenna Tyrell, il cui figlio e i cui nipoti sono morti nel Grande Tempio di Baelor. Nei Giardini dell’Acqua Ellaria offre a Olenna giustizia e vendetta contro Cersei, che ha mosso guerra a entrambe.',
+    },
+  },
+  ellVarys60: {
+    character: 'varys',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The former master of whisperers. In the Water Gardens Varys steps out as Ellaria makes her offer to Olenna, and names its aim: fire and blood.',
+      it: 'L’ex maestro dei sussurri. Nei Giardini dell’Acqua Varys si fa avanti mentre Ellaria fa la propria offerta a Olenna, e ne dice lo scopo: fuoco e sangue.',
+    },
+  },
+  ellGregor272: {
+    character: 'gregor-clegane',
+    type: { en: 'Oberyn’s killer', it: 'Uccisore di Oberyn' },
+    summary: {
+      en: 'The Mountain, who killed Oberyn with his bare hands before her eyes. The Mountain has since died too.',
+      it: 'La Montagna, che ha ucciso Oberyn a mani nude sotto gli occhi di Ellaria. In seguito anche la Montagna è morta.',
+    },
+  },
+  ellDoran310: {
+    character: 'doran-martell',
+    type: { en: 'Prince of Dorne', it: 'Principe di Dorne' },
+    summary: {
+      en: 'Oberyn’s brother, who feasts Ser Balon at Sunspear. In Doran’s solar Ellaria begs that the Mountain’s death be an end to vengeance, and Doran sends her to her daughters, promising they will come to no harm.',
+      it: 'Il fratello di Oberyn, che accoglie ser Balon con un banchetto a Lancia del Sole. Nelle stanze di Doran Ellaria chiede che la morte della Montagna metta fine alla vendetta, e Doran la manda dalle figlie, promettendo che non verrà fatto loro alcun male.',
+    },
+  },
+  ellObara310: {
+    character: 'obara-sand',
+    type: { en: 'Oberyn’s daughter', it: 'Figlia di Oberyn' },
+    summary: {
+      en: 'Oberyn’s eldest daughter, freed from the Spear Tower, who calls the Mountain’s death a start. Ellaria fears where such vengeance will lead her own daughters.',
+      it: 'La figlia maggiore di Oberyn, liberata dalla torre, che chiama la morte della Montagna un inizio. Ellaria teme dove una simile vendetta porterà le proprie figlie.',
+    },
+  },
+  ellGregor310: {
+    character: 'gregor-clegane',
+    type: { en: 'Oberyn’s killer', it: 'Uccisore di Oberyn' },
+    summary: {
+      en: 'The Mountain, who killed Oberyn before her eyes and has since died. At Sunspear Ellaria murmurs a prayer as the Mountain’s skull is unveiled.',
+      it: 'La Montagna, che ha ucciso Oberyn sotto gli occhi di Ellaria ed è morta in seguito. A Lancia del Sole Ellaria mormora una preghiera quando viene scoperto il teschio della Montagna.',
+    },
+  },
+  oleEllaria60: {
+    character: 'ellaria-sand',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'Ellaria Sand, who killed Prince Doran and took Dorne. In the Water Gardens Ellaria offers Olenna justice and vengeance against Cersei, and Varys steps out to name its aim: fire and blood.',
+      it: 'Ellaria Sand, che ha ucciso il principe Doran e ha preso Dorne. Nei Giardini dell’Acqua Ellaria offre a Olenna giustizia e vendetta contro Cersei, e Varys si fa avanti a dirne lo scopo: fuoco e sangue.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season3Relationships = {
   // Essos (#1650). The show: "Walk of Punishment" (episode 23), "Kissed by
   // Fire" (25) and "Second Sons" (28). The books: Daenerys III (chapter
@@ -6592,6 +6684,8 @@ export const season3Relationships = {
         kingsLanding6.oleLoras60,
         kingsLanding6.oleMace60,
         kingsLanding6.oleCersei60,
+        // Dorne and the Reach (#1971): the alliance in the Water Gardens.
+        dorne6.oleEllaria60,
       ],
     },
     {
@@ -6882,6 +6976,51 @@ export const season3Relationships = {
         dorne5.ellJaime49,
         dorne5.ellObara49,
         dorne4.ellOberynKilled,
+      ],
+    },
+    // Stage 6 (#1971). The show: "The Red Woman" (51), her coup, and "The
+    // Winds of Winter" (60). The books: the stage's first chapter (272), as
+    // the Mountain is dead, and The Watcher (310).
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dorne6.ellDoran51,
+        dorne6.ellTrystane51,
+        dorne6.ellObara51,
+        dorne5.ellMyrcella50,
+        dorne4.ellOberynKilled,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dorne6.ellOlenna60,
+        dorne6.ellVarys60,
+        dorne6.ellObara51,
+        dorne6.ellDoran51,
+        dorne6.ellTrystane51,
+      ],
+    },
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [dorne4.ellOberynKilled, dorne6.ellGregor272, dorne4.ellTyrion],
+    },
+    {
+      episode: 51,
+      chapter: 310,
+      source: 'chapter',
+      value: [
+        dorne6.ellDoran310,
+        dorne6.ellObara310,
+        dorne6.ellGregor310,
+        dorne4.ellOberynKilled,
+        dorne4.ellTyrion,
       ],
     },
   ],

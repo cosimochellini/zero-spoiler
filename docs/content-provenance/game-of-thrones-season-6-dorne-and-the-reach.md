@@ -210,3 +210,57 @@ group's drawing work; `game-of-thrones.json` holds the sources and grades.
 - `randyll-tarly`: Heartsbane longer and thinner, the scabbard narrowing to a
   point and the bow small across the grip, the mantel at a slight 3/4 (P3). It
   reads as a sword at 56 px, so the huntsman banner (P3b) is not used.
+
+## Relationships (#1971)
+
+Fourteen owners get stage-6 snapshots: 15 show entries and 18 book entries in
+the stage, plus Randyll's three earlier book entries, with 95 new cards. Each
+returning owner's cards stay in the module that filed the owner, in a `dorne6`
+block: Sam and Myrcella and Balon (season 1), Gilly and Randyll (season 2),
+Ellaria and Olenna's card on her (season 3), the Martells, Areo, the Sand Snakes
+and Gerold (season 5). The group's row of `STAGE_6_GROUPS` lists the fourteen.
+`thronesSeason6DorneRelationships.test.ts` checks 56 steps in both locales, at
+each pin and one count before. It holds 44 cards' text and type over their whole
+range, checks every stale phrase one count before it goes, and keeps the show's
+dead owners on the cards they die with.
+
+| Owner          | Show               | Books                       |
+| -------------- | ------------------ | --------------------------- |
+| Sam            | 51, 53, 56, 60     | 341                         |
+| Gilly          | 53, 56, 60         | 282, 341                    |
+| Randyll        | 56 (opening)       | 96 (opening), 107, 240, 344 |
+| Doran          | 51                 | 310                         |
+| Areo           | 51                 | 310                         |
+| Trystane       | 51                 | none (the show's only)      |
+| Obara          | 51, 60             | 310                         |
+| Ellaria        | 51, 60             | 272 (opening), 310          |
+| Myrcella       | none               | 310                         |
+| Nymeria, Tyene | none (books' only) | 310                         |
+| Arianne        | none (books' only) | 310                         |
+| Gerold         | none (books' only) | 310, 344                    |
+| Balon          | none (books' only) | 310, 344                    |
+| Olenna         | 60 (one card)      | none                        |
+
+Ordering: a show entry carries 344, since no Dance chapter tells the coup, Horn
+Hill or the Water Gardens; Trystane's 51 carries 310. A book entry carries the
+episode its chapter's step pairs with: 51 for The Watcher (310) and the prologue
+(272), 41 for 282, 50 for 341 and 60 for the epilogue (344). Randyll's book
+entries carry his episode gate, 56.
+
+- **Randyll's page.** He had no relationships. His book page opens at his gate,
+  Catelyn II (96), and his show page at 56. Because his earlier book entries
+  fall in stages 2 and 5, `STAGE_2_EARLY` and `STAGE_5_EARLY` list him for
+  #1971, as Dontos is listed for #1434.
+- **The coup (51).** Doran, Areo and Trystane die there in the show. Each gets
+  one snapshot at 51 and keeps those cards. The stage-5 cards on the betrothal,
+  the pardon and Ellaria's oath are gone from 51 on every Dorne page.
+- **The Watcher (310).** The Sand Snakes and Arianne are out of the Spear Tower
+  from 310 on every book page that held them there, and Balon is at Sunspear.
+  Cersei is "Queen", no longer "Queen regent", on Balon's page from 310.
+- **Carried cards.** Sam's show cards on Jon, Olly and Alliser are rewritten at
+  51, when the mutiny is past, and again at 53, after the hangings. Gilly's book
+  card on Mance is rewritten at 282, when Stannis condemns him to burn. The card
+  does not say who burns.
+- **Not named.** Melessa, Talla, Dickon and the Citadel's maesters of the show
+  are not records, and Trystane is "Doran's son" on book pages. On show pages
+  Nymeria and Tyene are "a sister" or "one of the Sand Snakes".
