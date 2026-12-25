@@ -389,6 +389,16 @@ export function atDemoEnd(gated: Gated, r: Reader): boolean {
 }
 
 /**
+ * Whether a record's own lists are drawn where `loadDrawings` answers: at the
+ * bookmark, or with none at the demo's end. Only then may they leave drawings
+ * for that call (#2385): past the demo it would send none, or another than the
+ * page's, so those lists carry every one.
+ */
+export function drawnAsList(gated: Gated, r: Reader): boolean {
+  return r.bookmark !== null || atDemoEnd(gated, r)
+}
+
+/**
  * The record a record's own lists (an arc page's bands, #2043) are drawn at
  * for a reader with no bookmark: none, so the end of the demo, once the demo
  * has reached the record; else the record itself, at its first appearance.

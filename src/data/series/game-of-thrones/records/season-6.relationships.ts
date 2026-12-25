@@ -434,6 +434,48 @@ const wall = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Beyond the Wall (#1966): the Night King, the show's alone, at his gate,
+ * "The Door" (55), ordered at 344. Facts from the Game of Thrones Wiki's
+ * "The Door" and its Night King and Bran Stark pages. The captive man the
+ * children turn into the first White Walker is not named as the Night King:
+ * the episode leaves it open (`game-of-thrones-season-6-beyond-the-wall.md`).
+ */
+const beyondTheWall = {
+  nkBran55: {
+    character: 'bran-stark',
+    type: { en: 'Marked boy', it: 'Ragazzo marchiato' },
+    summary: {
+      en: 'A boy who goes into a vision alone and walks among the army of the dead. The Night King sees Bran there and grabs his arm. The mark it leaves lets the dead into the cave that hid Bran.',
+      it: 'Un ragazzo che entra da solo in una visione e cammina tra l’esercito dei morti. Lì il Re della Notte vede Bran e gli afferra il braccio. Il segno che gli lascia apre ai morti la grotta che nascondeva Bran.',
+    },
+  },
+  nkCrow55: {
+    character: 'three-eyed-crow',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The old man in the roots of the cave, who has taught Bran. The Night King finds the old man there and kills him.',
+      it: 'Il vecchio tra le radici della grotta, maestro di Bran. Il Re della Notte trova il vecchio lì e lo uccide.',
+    },
+  },
+  nkMeera55: {
+    character: 'meera-reed',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'The girl who kills one of his White Walkers in the cave with a dragonglass spear, then gets away with Bran.',
+      it: 'La ragazza che nella grotta uccide uno dei suoi Estranei con una lancia di vetro di drago, poi fugge con Bran.',
+    },
+  },
+  nkHodor55: {
+    character: 'hodor',
+    type: { en: 'Bran’s carrier', it: 'Chi porta Bran' },
+    summary: {
+      en: 'The man who holds a door shut against the dead so that Bran can get away. The dead kill Hodor at the door.',
+      it: 'L’uomo che tiene chiusa una porta contro i morti perché Bran possa fuggire. I morti uccidono Hodor alla porta.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season6Relationships = {
   // King's Landing (#1963). The show: "The Red Woman" (51), her gate, to
   // "The Winds of Winter" (60). The books: Cersei I (326), her gate, and
@@ -632,6 +674,20 @@ export const season6Relationships = {
         wall.geAxell341,
         wall.geTormund341,
         wall.geJon341,
+      ],
+    },
+  ],
+  // The show only: "The Door" (55), his gate, ordered at 344 (#1966).
+  'night-king': [
+    {
+      episode: 55,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyondTheWall.nkBran55,
+        beyondTheWall.nkCrow55,
+        beyondTheWall.nkMeera55,
+        beyondTheWall.nkHodor55,
       ],
     },
   ],

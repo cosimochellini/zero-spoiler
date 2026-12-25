@@ -863,12 +863,14 @@ group's label and that no tag and no body opens before it. Hunter x Hunter files
 eleven (#2020, `records/factions.ts`), five of them also bodies of power, and
 alone opens the pages (#2022); its rulings are in
 [the inventory](content-provenance/hunter-x-hunter-factions.md). One Piece files
-its 31 (#2006, every group but `independent`), with
-[an inventory](content-provenance/one-piece-factions.md) of its own, and opens
-no page until #2008. Filing and opening are separate: a series lists `faction`
-in its `kinds` with its first record, and `features.factionPages` opens
-`/{series}/{locale}/factions` and `/{series}/{locale}/factions/{id}`, the link
-in the bar, the links from a character's facts and the sitemap entries. The
+every group but `independent`: the first 31 (#2006), with
+[an inventory](content-provenance/one-piece-factions.md) of their own, and each
+saga's in `<saga>.factions.ts`, as
+[the East Blue's](content-provenance/one-piece-factions-east-blue.md) (#2009).
+It opens no page until #2008. Filing and opening are separate: a series lists
+`faction` in its `kinds` with its first record, and `features.factionPages`
+opens `/{series}/{locale}/factions` and `/{series}/{locale}/factions/{id}`, the
+link in the bar, the links from a character's facts and the sitemap entries. The
 index sends the open factions and one fog block, up to the end of the demo with
 no bookmark. (`features.factions` is something else, the fruit album's faction
 view.) `factionMembers` (`src/server/archive/factions.server.ts`) is the one
@@ -1255,17 +1257,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                     | Count                                                   |
 | ------------------------- | ------------------------------------------------------- |
-| Records                   | 777                                                     |
+| Records                   | 785                                                     |
 | Characters                | 539                                                     |
 | Devil fruits              | 128                                                     |
-| Factions                  | 31                                                      |
+| Factions                  | 39                                                      |
 | Bodies of power           | 15, with 119 seats                                      |
 | Arcs, places, ships       | 34 · 43 · 2                                             |
 | Saga modules              | 12, plus one for the devil fruits                       |
-| Line drawings             | 777, one per record, plus 449 redrawings of 251 records |
-| Chronicle stories         | 1923, for 353 characters                                |
-| Dated timelines           | 2932                                                    |
-| Affiliation steps         | 856                                                     |
+| Line drawings             | 785, one per record, plus 451 redrawings of 253 records |
+| Chronicle stories         | 1924, for 353 characters                                |
+| Dated timelines           | 2934                                                    |
+| Affiliation steps         | 874                                                     |
 | Status steps              | 941                                                     |
 | Origins that link a place | 120                                                     |
 | Later visits to places    | 14                                                      |
@@ -1299,7 +1301,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Saga modules           | 6                                                                                       |
 | Line drawings          | 478, one per record and 6 for the seasons' headings, plus 304 redrawings of 216 records |
 | Chronicle stories      | 2792, for 318 characters                                                                |
-| Dated timelines        | 1671                                                                                    |
+| Dated timelines        | 1672                                                                                    |
 | Affiliation steps      | 407                                                                                     |
 | Status steps           | 649                                                                                     |
 | Later visits to places | 50                                                                                      |

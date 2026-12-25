@@ -274,10 +274,10 @@ const wall = {
   },
   tcJojen40: {
     character: 'jojen-reed',
-    type: { en: 'Bran’s companion', it: 'Compagno di Bran' },
+    type: { en: 'Bran’s late companion', it: 'Defunto compagno di Bran' },
     summary: {
-      en: 'Bran’s companion, who died at the heart tree. He says Jojen knew he would die helping Bran reach the cave, and came anyway.',
-      it: 'Il compagno di Bran, morto presso l’albero del cuore. Dice che Jojen sapeva che sarebbe morto aiutando Bran a raggiungere la grotta, e che è venuto lo stesso.',
+      en: 'Bran’s companion, who died at the heart tree. The old man says Jojen knew the road to the cave would end in Jojen’s death, and came anyway.',
+      it: 'Il compagno di Bran, morto presso l’albero del cuore. Il vecchio dice che Jojen sapeva che sarebbe morto lungo la strada verso la grotta, e che è venuto lo stesso.',
     },
   },
   tcMeera40: {
@@ -576,6 +576,183 @@ const wall6 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 6, beyond the Wall (#1966): the stage-6 snapshots of the
+ * three-eyed crow and Coldhands, ordered as `season-1.relationships.ts`'s
+ * `beyond6` block explains. The crow's show page keeps the cards he dies
+ * with in "The Door" (55); his book page opens at his book gate, Bran III
+ * (306). Coldhands is the books' alone: Bran I (276) and Bran II (285).
+ * Facts from the Game of Thrones Wiki's "Home", "Oathbreaker" and "The
+ * Door" and its Bran Stark and Night King pages, and A Wiki of Ice and
+ * Fire's Dance chapters 4, 13 and 34 and its Coldhands and Three-eyed crow
+ * pages.
+ */
+const beyond6 = {
+  // The crow, the show.
+  tcBran52: {
+    character: 'bran-stark',
+    type: { en: 'Pupil', it: 'Allievo' },
+    summary: {
+      en: 'The boy he is training. Through the weirwood he takes Bran into the past at Winterfell, then pulls Bran out, warning that it is dangerous to stay too long.',
+      it: 'Il ragazzo che sta istruendo. Attraverso l’albero-diga porta Bran nel passato di Grande Inverno, poi lo riporta indietro, avvertendolo che restarci troppo a lungo è pericoloso.',
+    },
+  },
+  tcHodor52: {
+    character: 'hodor',
+    type: { en: 'Bran’s carrier', it: 'Chi porta Bran' },
+    summary: {
+      en: 'The man who carries Bran. In the vision of Winterfell Bran sees Hodor young, a stableboy who could talk.',
+      it: 'L’uomo che porta Bran. Nella visione di Grande Inverno Bran vede Hodor da giovane, uno stalliere che sapeva parlare.',
+    },
+  },
+  tcBran53: {
+    character: 'bran-stark',
+    type: { en: 'Pupil', it: 'Allievo' },
+    summary: {
+      en: 'The boy he is training. At the tower in the vision he pulls Bran out before Bran can follow Ned inside, and warns that the past cannot be changed. He has waited a thousand years for Bran, who must learn everything before leaving the cave.',
+      it: 'Il ragazzo che sta istruendo. Alla torre della visione riporta indietro Bran prima che possa seguire Ned all’interno, e lo avverte che il passato non si può cambiare. Ha aspettato Bran per mille anni, e prima di lasciare la grotta Bran deve imparare tutto.',
+    },
+  },
+  tcMeera53: {
+    character: 'meera-reed',
+    type: { en: 'Bran’s companion', it: 'Compagna di Bran' },
+    summary: {
+      en: 'Jojen’s sister. In the vision of the tower the Three-Eyed Raven shows Bran Meera’s father, fighting at Ned’s side.',
+      it: 'La sorella di Jojen. Nella visione della torre il Corvo con tre occhi mostra a Bran il padre di Meera, che combatte al fianco di Ned.',
+    },
+  },
+  tcBran55: {
+    character: 'bran-stark',
+    type: { en: 'Pupil', it: 'Allievo' },
+    summary: {
+      en: 'The boy he is training. The Night King’s mark on Bran lets the dead into the cave, and the old man says Bran must become the Three-Eyed Raven before the party flees. In a last vision he tells Bran to listen to Meera.',
+      it: 'Il ragazzo che sta istruendo. Il segno del Re della Notte su Bran lascia entrare i morti nella grotta, e il vecchio dice che prima della fuga Bran deve diventare il Corvo con tre occhi. In un’ultima visione gli dice di ascoltare Meera.',
+    },
+  },
+  tcNightKing55: {
+    character: 'night-king',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The leader of the White Walkers. The Night King marks Bran in a vision, leads the dead into the cave and kills the old man in the roots.',
+      it: 'Il capo degli Estranei. Il Re della Notte marchia Bran in una visione, guida i morti nella grotta e uccide il vecchio tra le radici.',
+    },
+  },
+  tcMeera55: {
+    character: 'meera-reed',
+    type: { en: 'Bran’s companion', it: 'Compagna di Bran' },
+    summary: {
+      en: 'Jojen’s sister, who fights the dead in the cave and gets Bran away.',
+      it: 'La sorella di Jojen, che combatte i morti nella grotta e porta via Bran.',
+    },
+  },
+  tcHodor55: {
+    character: 'hodor',
+    type: { en: 'Bran’s carrier', it: 'Chi porta Bran' },
+    summary: {
+      en: 'The man who carries Bran. Hodor holds a door shut against the dead while Meera gets Bran away.',
+      it: 'L’uomo che porta Bran. Hodor tiene chiusa una porta contro i morti mentre Meera porta via Bran.',
+    },
+  },
+  // The crow, the books.
+  tcBran306: {
+    character: 'bran-stark',
+    type: { en: 'Pupil', it: 'Allievo' },
+    summary: {
+      en: 'His pupil. The old man, once a lord named Brynden, teaches Bran to slip into ravens and to look into the past through the weirwoods.',
+      it: 'Il suo allievo. Il vecchio, che un tempo era un lord di nome Brynden, insegna a Bran a entrare nei corvi e a guardare il passato attraverso gli alberi-diga.',
+    },
+  },
+  tcJojen306: {
+    character: 'jojen-reed',
+    type: { en: 'Bran’s companion', it: 'Compagno di Bran' },
+    summary: {
+      en: 'The Reed boy who brought Bran to the cave, sad and solemn there.',
+      it: 'Il ragazzo dei Reed che ha portato Bran alla grotta, e che lì si fa triste e cupo.',
+    },
+  },
+  tcMeera306: {
+    character: 'meera-reed',
+    type: { en: 'Bran’s companion', it: 'Compagna di Bran' },
+    summary: {
+      en: 'Jojen’s sister, who came to the cave with Bran.',
+      it: 'La sorella di Jojen, venuta alla grotta con Bran.',
+    },
+  },
+  tcColdhands306: {
+    character: 'coldhands',
+    type: { en: 'Bran’s former guide', it: 'Ex guida di Bran' },
+    summary: {
+      en: 'The dead rider in black who brought Bran to the cave and could not enter it.',
+      it: 'Il cavaliere in nero, morto, che ha portato Bran alla grotta senza potervi entrare.',
+    },
+  },
+  // Coldhands, the books.
+  chBran276: {
+    character: 'bran-stark',
+    type: { en: 'Boy he guides', it: 'Ragazzo che guida' },
+    summary: {
+      en: 'The boy he guides north to the last greenseer. Coldhands rides an elk among his ravens, kills five men in black who were trailing the party, and will not show his face.',
+      it: 'Il ragazzo che guida a nord dall’ultimo veggente verde. Manifredde cavalca un alce tra i suoi corvi, uccide cinque uomini in nero che seguivano il gruppo, e non mostra mai il viso.',
+    },
+  },
+  chMeera276: {
+    character: 'meera-reed',
+    type: { en: 'Girl he guides', it: 'Ragazza che guida' },
+    summary: {
+      en: 'The Reed girl, who sees that he never eats, sleeps or breathes mist, and asks to see his face. Coldhands refuses.',
+      it: 'La ragazza dei Reed, che nota come Manifredde non mangi, non dorma e non abbia fiato che fumi, e chiede di vederne il viso. Lui rifiuta.',
+    },
+  },
+  chJojen276: {
+    character: 'jojen-reed',
+    type: { en: 'Boy he guides', it: 'Ragazzo che guida' },
+    summary: {
+      en: 'The Reed boy, growing weak, who knows the men Coldhands killed were brothers of the Night’s Watch.',
+      it: 'Il ragazzo dei Reed, sempre più debole, che sa che gli uomini uccisi da Manifredde erano confratelli dei Guardiani della notte.',
+    },
+  },
+  chHodor276: {
+    character: 'hodor',
+    type: { en: 'Bran’s carrier', it: 'Chi porta Bran' },
+    summary: {
+      en: 'The giant who carries Bran.',
+      it: 'Il gigante che porta Bran.',
+    },
+  },
+  chBran285: {
+    character: 'bran-stark',
+    type: { en: 'Boy he guided', it: 'Ragazzo che ha guidato' },
+    summary: {
+      en: 'The boy he guided. Coldhands brought Bran to the cave in the hill and fought the dead outside it, but the cave’s wards kept Coldhands out.',
+      it: 'Il ragazzo che ha guidato. Manifredde ha portato Bran alla grotta nella collina e ha combattuto i morti davanti all’ingresso, ma le protezioni della grotta hanno tenuto fuori Manifredde.',
+    },
+  },
+  chMeera285: {
+    character: 'meera-reed',
+    type: { en: 'Girl he guided', it: 'Ragazza che ha guidato' },
+    summary: {
+      en: 'The Reed girl, who helped her brother up to the cave as the dead attacked.',
+      it: 'La ragazza dei Reed, che ha aiutato il fratello a salire fino alla grotta mentre i morti attaccavano.',
+    },
+  },
+  chJojen285: {
+    character: 'jojen-reed',
+    type: { en: 'Boy he guided', it: 'Ragazzo che ha guidato' },
+    summary: {
+      en: 'The Reed boy, by then the weakest of them, whom Meera helped up to the cave.',
+      it: 'Il ragazzo dei Reed, ormai il più debole del gruppo, che Meera ha aiutato a salire fino alla grotta.',
+    },
+  },
+  chHodor285: {
+    character: 'hodor',
+    type: { en: 'Bran’s carrier', it: 'Chi porta Bran' },
+    summary: {
+      en: 'The giant who carried Bran up the hill, where a dead man pulled Hodor down in the snow.',
+      it: 'Il gigante che ha portato Bran su per la collina, dove un morto ha trascinato Hodor a terra nella neve.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season4Relationships = {
   // King's Landing (#1763). Books only: Tyrion IX (chapter 210), the trial.
   // The show has no Taena; episode 36, its trial, only orders the entry.
@@ -719,6 +896,30 @@ export const season4Relationships = {
       source: 'chapter',
       value: [wall.chSam200, wall.chGilly200, wall.chBran200],
     },
+    // Stage 6 (#1966): Bran I (276) and Bran II (285), ordered by "Oathkeeper"
+    // (34) and "Blood of My Blood" (56).
+    {
+      episode: 34,
+      chapter: 276,
+      source: 'chapter',
+      value: [
+        beyond6.chBran276,
+        beyond6.chMeera276,
+        beyond6.chJojen276,
+        beyond6.chHodor276,
+      ],
+    },
+    {
+      episode: 56,
+      chapter: 285,
+      source: 'chapter',
+      value: [
+        beyond6.chBran285,
+        beyond6.chMeera285,
+        beyond6.chJojen285,
+        beyond6.chHodor285,
+      ],
+    },
   ],
   // Books only: Samwell V (chapter 222), his gate, and Jon XII (223), the
   // choosing. Episode 40 only orders them.
@@ -806,6 +1007,53 @@ export const season4Relationships = {
       chapter: 306,
       source: 'episode',
       value: [wall.tcBran40, wall.tcJojen40, wall.tcMeera40, wall.tcHodor40],
+    },
+    // Stage 6 (#1966). The show: "Home" (52), "Oathbreaker" (53) and "The
+    // Door" (55), where he dies; his page keeps those cards. The books: Bran III
+    // (306), his book gate; "Home" (52) orders it.
+    {
+      episode: 52,
+      chapter: 306,
+      source: 'episode',
+      value: [
+        beyond6.tcBran52,
+        beyond6.tcHodor52,
+        wall.tcMeera40,
+        wall.tcJojen40,
+      ],
+    },
+    {
+      episode: 53,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond6.tcBran53,
+        beyond6.tcMeera53,
+        beyond6.tcHodor52,
+        wall.tcJojen40,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        beyond6.tcBran55,
+        beyond6.tcNightKing55,
+        beyond6.tcMeera55,
+        beyond6.tcHodor55,
+      ],
+    },
+    {
+      episode: 52,
+      chapter: 306,
+      source: 'chapter',
+      value: [
+        beyond6.tcBran306,
+        beyond6.tcJojen306,
+        beyond6.tcMeera306,
+        beyond6.tcColdhands306,
+      ],
     },
   ],
 } satisfies Record<string, Timeline<Relationship[]>>
