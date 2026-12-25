@@ -274,8 +274,8 @@ SWORD's page alone, at 957–1112 / 956–1079, and never counted on the Marines
 - Helmeppo: a Marine at chapter 83, as his role says, and SWORD at 1114 / 1080.
 - Kuro: "Black Cat Pirates; defeated, fled" at 17 / 40. The three children's
   crew is disbanded at 17 / 40.
-- Hatchan: "Left the pirate life" for chapter readers at 183; seller at Sabaody,
-  and captured, at 386 / 492. Momoo: free at 524 / 605.
+- Hatchan: "Left the pirate life", and a former crewman, for chapter readers at
+  183; seller at Sabaody, and captured, at 386 / 492. Momoo: free at 524 / 605.
 - Ninjin, Piiman and Tamanegi: their role is "Children who play at pirates". It
   repeated their crew's name.
 - Sanji's story of the rock: "Zeff's crew", and one text per medium, at episode
@@ -307,7 +307,7 @@ and from descriptions of its pictures; no picture was copied. "Seen" is episode
 | Roger Pirates            | A pirate ship under a plain skull               |    8 / 19 | Chapter 19, text                   |
 | Roger Pirates, stage     | The flag: a skull with a curled moustache       | 966 / 966 | Roger Pirates' Jolly Roger.png     |
 | Buggy's Delivery         | Its emblem: a clown's skull over a striped band | 752 / 803 | Buggy's Delivery Infobox.png       |
-| SWORD                    | A Den Den Mushi off the hook                    | 957 / 956 | Drake Informs Koby.png             |
+| SWORD                    | A Den Den Mushi, its receiver in the cradle     | 957 / 956 | Drake Informs Koby.png             |
 
 - The Arlong Pirates' tattoo is not drawn: it points at Nami.
 - The Roger Pirates' ship is not the Oro Jackson, whose look is shown later. It

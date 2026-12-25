@@ -112,7 +112,7 @@ export const EAST_BLUE_GROUPS = {
       revealedAtChapter: 956,
       name: { it: 'SWORD', en: 'SWORD' },
       summary: {
-        it: 'Un’unità segreta della Marina. X Drake ne è il capitano: è sempre stato dalla loro parte.',
+        it: 'Un’unità segreta della Marina. X Drake ne è il capitano: è sempre stato dalla parte dei marine.',
         en: 'A secret unit of the Marines. X Drake is its captain: he has been on their side all along.',
       },
       visual: { art: 'sword', tint: 'cyan' },

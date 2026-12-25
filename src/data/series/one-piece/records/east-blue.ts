@@ -2868,6 +2868,16 @@ export const eastBlue: OnePieceSaga = {
             en: 'Arlong Pirates crewman',
           },
         },
+        // The cover of chapter 183, as his affiliation says.
+        {
+          episode: 111,
+          chapter: 183,
+          source: 'chapter',
+          value: {
+            it: 'Ex membro dei Pirati di Arlong',
+            en: 'Former Arlong Pirates crewman',
+          },
+        },
         // Camie’s friend who makes takoyaki at Sabaody. Chapter 491 tells of him
         // without saying who he is; the crew recognises him in chapter 492.
         {

@@ -144,3 +144,46 @@ describe('the pin moved by the #2270 re-check', () => {
     ).toStrictEqual({ revealedAtEpisode: 9, revealedAtChapter: 23 })
   })
 })
+
+/** The bodies of the stories under one title that a reader has reached. */
+function told(owner: string, title: string, bookmark: Bookmark): string[] {
+  return archive
+    .reachedOf(
+      readerFor(archive, bookmark, 'en'),
+      recordIn(archive, owner),
+      'chronicle',
+    )
+    .filter(({ value }) => value.title.en === title)
+    .map(({ value }) => value.body.en)
+}
+
+const rock = (bookmark: Bookmark): string[] =>
+  told('sanji', 'The rock, and Zeff’s leg', bookmark)
+
+describe('the stories #2009 pins or tells once a medium', () => {
+  it.each([
+    {
+      owner: 'charlotte-linlin',
+      title: 'No memory, a craving for oshiruko',
+      ep: 946,
+      ch: 947,
+    },
+    { owner: 'helmeppo', title: 'Lieutenant commander', ep: 879, ch: 903 },
+  ])('tells $owner’s “$title” at $ep / $ch', ({ ch, ep, owner, title }) => {
+    expect(told(owner, title, at('episode', ep - 1))).toHaveLength(0)
+    expect(told(owner, title, at('episode', ep))).toHaveLength(1)
+    expect(told(owner, title, at('chapter', ch - 1))).toHaveLength(0)
+    expect(told(owner, title, at('chapter', ch))).toHaveLength(1)
+  })
+
+  it('tells how Zeff loses his leg as each medium does', () => {
+    const chain = [expect.stringContaining('cut it off with a chain')]
+    const eaten = [expect.stringContaining('his own leg and eating it')]
+
+    expect(rock(at('episode', 25))).toStrictEqual([])
+    expect(rock(at('episode', 26))).toStrictEqual(chain)
+    expect(rock(at('chapter', 57))).toStrictEqual([])
+    expect(rock(at('chapter', 58))).toStrictEqual(eaten)
+    expect(rock(null)).toStrictEqual([])
+  })
+})

@@ -151,7 +151,28 @@ const ROLES: { changes: Change[]; id: string }[] = [
       {
         episode: 386,
         chapter: 492,
+        only: 'episode',
         from: role('Membro dei Pirati di Arlong', 'Arlong Pirates crewman'),
+        to: role('Venditore di takoyaki', 'Takoyaki seller'),
+      },
+      {
+        episode: 111,
+        chapter: 183,
+        only: 'chapter',
+        from: role('Membro dei Pirati di Arlong', 'Arlong Pirates crewman'),
+        to: role(
+          'Ex membro dei Pirati di Arlong',
+          'Former Arlong Pirates crewman',
+        ),
+      },
+      {
+        episode: 386,
+        chapter: 492,
+        only: 'chapter',
+        from: role(
+          'Ex membro dei Pirati di Arlong',
+          'Former Arlong Pirates crewman',
+        ),
         to: role('Venditore di takoyaki', 'Takoyaki seller'),
       },
     ],
