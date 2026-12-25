@@ -2788,6 +2788,15 @@ const kingsLanding6 = {
 } satisfies Record<string, Relationship>
 
 const riverlands6 = {
+  // Genna, the books: Jaime VII (270), her talk with Jaime in the past.
+  genCersei270: {
+    character: 'cersei-lannister',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'The queen, Genna’s niece. Genna called the arming of the Faith idiotic, and scorned the queen’s choice of councillors and the queen’s refusal of Kevan as Hand.',
+      it: 'La regina, nipote di Genna. Genna ha giudicato idiota aver riarmato la Fede, e ha disprezzato i consiglieri scelti dalla regina e il rifiuto della regina di nominare Primo Cavaliere Kevan.',
+    },
+  },
   // Emmon, the books: Jaime VII (270), Genna’s talk with Jaime in the past.
   emmGenna270: {
     character: 'genna-lannister',
@@ -4398,7 +4407,7 @@ export const season5Relationships = {
         riverlands6.genJaime270,
         riverlands6.genEmmon270,
         riverlands.genTywin259,
-        riverlands.genCersei259,
+        riverlands6.genCersei270,
       ],
     },
   ],

@@ -158,13 +158,13 @@ as episode / site chapter; in a one-medium step the other number only orders it.
 also adds book cards before the stage where an ended scene was still told as
 ongoing: Genna's snapshot at Jaime VII (270), once the siege is over, and new
 cards on Walder Rivers's (195), the ghost of High Heart's (268), Thoros's (268)
-and Emmon's (270) pages. In all, 106 new cards. Each returning owner's cards
-stay in the module that filed it, in a `riverlands6` block. The group's row of
-`STAGE_6_GROUPS` lists the owners it holds alone (Theon, Asha, Brienne and
-Podrick are in the North's row, #1965);
+and Emmon's and Genna's (270) pages. In all, 113 new cards. Each returning
+owner's cards stay in the module that filed it, in a `riverlands6` block. The
+group's row of `STAGE_6_GROUPS` lists the owners it holds alone (Theon, Asha,
+Brienne and Podrick are in the North's row, #1965);
 `thronesSeason6RiverlandsRelationships.test.ts` checks each new stage-6 card at
 its pin (98 pins) and one count before it, in both locales, and keeps it out of
-the other medium. Its 99 held rows check the reworded cards below, the
+the other medium. Its 112 held rows check the reworded cards below, the
 earlier-stage cards, and the types of the dead, over every count the page shows
 them.
 
@@ -190,7 +190,8 @@ it now covers:
   Jaime, Edmure, Jeyne, Daven and Emmon (270); the hollow hill cards of Brienne,
   Podrick, Hyle, Thoros, Lem, Gendry and Catelyn (268); the Hound's cards on
   Arya (show 40, books 218) and Brienne (show 40), which called Arya his
-  captive; Rolph's card on Grey Wind;
+  captive, and on Polliver and the Tickler (218, the inn); Rolph's card on Grey
+  Wind;
 - retyped: the dead Robb as "Late king", "Late nephew" or "Late great-nephew" on
   the Blackfish's, Edmure's, Roslin's, Raynald's, Rolph's, Walder Frey's and
   Walder Rivers's pages; Eddard and Beric on Harwin's; Beric on the ghost of
@@ -198,7 +199,9 @@ it now covers:
   Blackfish as "Robb's great-uncle" on Jeyne's; Grey Wind as "Wolf left with
   him" on Raynald's; Brienne as "Accused" on Thoros's and Lem's, "Woman he
   saved" on Gendry's and "Woman taken with him" on Hyle's; Jaime as "Enemy
-  commander" on the Blackfish's (270).
+  commander" on the Blackfish's (270); Balon as "Late brother" on Aeron's (227)
+  and "Late father" on Asha's (272, a North card); Polliver and the Tickler as
+  "Late enemy" on the Hound's (218).
 
 Left to other groups: Alyn's card on Beric and Ilyn's on Jaime (#1963). The
 North's cards (#1965) are merged, and this group leaves them as filed.

@@ -8993,7 +8993,7 @@ const riverlands5 = {
   // Drowned Man (245).
   aerBalon227: {
     character: 'balon-greyjoy',
-    type: { en: 'Brother', it: 'Fratello' },
+    type: { en: 'Late brother', it: 'Fratello defunto' },
     summary: {
       en: 'His brother the king, whose death reaches Aeron on Great Wyk. Aeron never agreed with Balon that Asha should rule the isles.',
       it: 'Il fratello re, la cui morte viene annunciata ad Aeron su Grande Wyk. Aeron non è mai stato d’accordo con Balon sul fatto che Asha dovesse regnare sulle isole.',
@@ -10323,7 +10323,7 @@ const north6 = {
   // Asha, the books.
   agBalon272: {
     character: 'balon-greyjoy',
-    type: { en: 'Father', it: 'Padre' },
+    type: { en: 'Late father', it: 'Padre defunto' },
     summary: {
       en: 'Her father, the late king, who wanted her to follow him. After Balon’s death she claimed his throne at the kingsmoot.',
       it: 'Il padre, il defunto re, che la voleva come erede. Dopo la morte di Balon lei ne ha reclamato il trono all’acclamazione di re.',

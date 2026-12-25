@@ -23531,18 +23531,18 @@ const arya4 = {
   },
   sanPolliver218: {
     character: 'polliver',
-    type: { en: 'Enemy', it: 'Nemico' },
+    type: { en: 'Late enemy', it: 'Nemico defunto' },
     summary: {
-      en: 'One of Gregor’s men, at the inn at the crossroads. He and the Tickler fight Sandor, and Sandor kills Polliver.',
-      it: 'Uno degli uomini di Gregor, alla locanda all’incrocio. Lui e Messer Sottile si battono con Sandor, e Sandor uccide Polliver.',
+      en: 'One of Gregor’s men, at the inn at the crossroads. He and the Tickler fought Sandor, and Sandor killed Polliver.',
+      it: 'Uno degli uomini di Gregor, alla locanda all’incrocio. Lui e Messer Sottile si sono battuti con Sandor, e Sandor ha ucciso Polliver.',
     },
   },
   sanTickler218: {
     character: 'tickler',
-    type: { en: 'Enemy', it: 'Nemico' },
+    type: { en: 'Late enemy', it: 'Nemico defunto' },
     summary: {
-      en: 'One of Gregor’s men, at the inn at the crossroads. He tells Sandor that Gregor wants Sandor back at Harrenhal and throws a knife at Sandor when Sandor refuses. Arya stabs the Tickler again and again and kills him.',
-      it: 'Uno degli uomini di Gregor, alla locanda all’incrocio. Dice a Sandor che Gregor rivuole Sandor a Harrenhal e gli lancia un coltello quando Sandor rifiuta. Arya lo uccide a pugnalate.',
+      en: 'One of Gregor’s men, at the inn at the crossroads. He told Sandor that Gregor wanted Sandor back at Harrenhal and threw a knife at Sandor when Sandor refused. Arya stabbed the Tickler again and again and killed him.',
+      it: 'Uno degli uomini di Gregor, alla locanda all’incrocio. Ha detto a Sandor che Gregor lo rivoleva a Harrenhal e, al rifiuto di Sandor, gli ha lanciato un coltello. Arya lo ha ucciso a pugnalate.',
     },
   },
   sanGregor218: {
@@ -31336,8 +31336,8 @@ const riverlands5 = {
     character: 'cersei-lannister',
     type: { en: 'Twin sister', it: 'Sorella gemella' },
     summary: {
-      en: 'His twin. At Riverrun a letter from Cersei reaches Jaime, and Jaime has it put in the fire.',
-      it: 'La gemella. A Delta delle Acque arriva a Jaime una lettera di Cersei, e Jaime ordina di bruciare la lettera.',
+      en: 'His twin. At Riverrun a letter from Cersei reached Jaime, and Jaime had it put in the fire.',
+      it: 'La gemella. A Delta delle Acque è arrivata a Jaime una lettera di Cersei, e Jaime ha ordinato di bruciare la lettera.',
     },
   },
   jaiTom270: {
@@ -31467,8 +31467,8 @@ const riverlands5 = {
     character: 'brienne-of-tarth',
     type: { en: 'Accused', it: 'Accusata' },
     summary: {
-      en: 'The wounded woman the outlaws brought to their cave. Thoros tells Brienne that a grimmer shadow leads the outlaws in Beric’s place.',
-      it: 'La donna ferita che i fuorilegge hanno portato nella grotta. Thoros dice a Brienne che al posto di Beric ora guida i fuorilegge un’ombra più cupa.',
+      en: 'The wounded woman the outlaws brought to their cave. Thoros told Brienne that a grimmer shadow led the outlaws in Beric’s place.',
+      it: 'La donna ferita che i fuorilegge hanno portato nella grotta. Thoros ha detto a Brienne che al posto di Beric ormai guidava i fuorilegge un’ombra più cupa.',
     },
   },
   thoBeric268: {
@@ -36174,6 +36174,56 @@ const beyond6 = {
 } satisfies Record<string, Relationship>
 
 const riverlands6 = {
+  // Beric and Thoros, the show: "No One" (58), the Gendry scenes in the past.
+  berGendry58: {
+    character: 'gendry',
+    type: { en: 'Smith he sold', it: 'Fabbro che ha venduto' },
+    summary: {
+      en: 'The young smith who stayed to forge for the Brotherhood. Beric sold him to Melisandre.',
+      it: 'Il giovane fabbro rimasto a lavorare alla forgia per la Fratellanza. Beric lo ha venduto a Melisandre.',
+    },
+  },
+  berMelisandre58: {
+    character: 'melisandre',
+    type: { en: 'Red priestess', it: 'Sacerdotessa rossa' },
+    summary: {
+      en: 'The red priestess who examined him, astonished at his six deaths, and bought Gendry from the Brotherhood for gold.',
+      it: 'La sacerdotessa rossa che lo ha esaminato, sbalordita dalle sue sei morti, e ha comprato Gendry dalla Fratellanza in cambio d’oro.',
+    },
+  },
+  berArya58: {
+    character: 'arya-stark',
+    type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
+    summary: {
+      en: 'Eddard’s daughter, who turned on him for selling Gendry. When he delayed her return to raid a Lannister company, she ran away.',
+      it: 'La figlia di Eddard, che gli si è rivoltata contro per aver venduto Gendry. Quando lui ha rimandato il suo ritorno per assaltare una compagnia di Lannister, lei è scappata.',
+    },
+  },
+  thoMelisandre58: {
+    character: 'melisandre',
+    type: { en: 'Fellow priest', it: 'Consorella' },
+    summary: {
+      en: 'The red priestess who asked what became of his mission to convert King Robert; he said he had failed. She was shaken that his prayers brought Beric back, and bought Gendry for gold.',
+      it: 'La sacerdotessa rossa che gli ha chiesto che fine avesse fatto la sua missione di convertire re Robert; lui ha risposto che aveva fallito. Lei è rimasta turbata che le sue preghiere riportassero in vita Beric, e ha comprato Gendry in cambio d’oro.',
+    },
+  },
+  thoGendry58: {
+    character: 'gendry',
+    type: { en: 'Young smith', it: 'Giovane fabbro' },
+    summary: {
+      en: 'The young smith the Brotherhood handed over to Melisandre.',
+      it: 'Il giovane fabbro che la Fratellanza ha consegnato a Melisandre.',
+    },
+  },
+  // Edmure, the show: "The Winds of Winter" (60), Jaime no longer his captor.
+  edmJaime60: {
+    character: 'jaime-lannister',
+    type: { en: 'Former captor', it: 'Ex carceriere' },
+    summary: {
+      en: 'The Kingslayer, who told Edmure that Roslin had borne Edmure a son. Jaime promised Edmure, Roslin and the baby a comfortable exile at Casterly Rock if Riverrun yielded, and threatened to throw the baby over the walls if it did not. Edmure had the gates opened.',
+      it: 'Lo Sterminatore di re, che ha detto a Edmure che Roslin gli aveva dato un figlio. Jaime ha promesso a Edmure, Roslin e il bambino un esilio comodo a Castel Granito se Delta delle Acque si fosse arresa, e ha minacciato di lanciare il bambino oltre le mura in caso contrario. Edmure ha fatto aprire le porte.',
+    },
+  },
   // Thoros, the books: Brienne VIII (268), the Hound sent away in the past.
   thoSandor268: {
     character: 'sandor-clegane',
@@ -52269,9 +52319,9 @@ export const season1Relationships = {
       value: [
         riverlands6.berSandor58,
         brotherhood3.berThoros25,
-        brotherhood3.berArya27,
-        brotherhood3.berGendry26,
-        brotherhood3.berMelisandre26,
+        riverlands6.berArya58,
+        riverlands6.berGendry58,
+        riverlands6.berMelisandre58,
       ],
     },
   ],
@@ -52373,8 +52423,8 @@ export const season1Relationships = {
       value: [
         riverlands6.thoSandor58,
         brotherhood3.thoBeric25,
-        brotherhood3.thoMelisandre26,
-        brotherhood3.thoGendry26,
+        riverlands6.thoMelisandre58,
+        riverlands6.thoGendry58,
         followUp4.thoArya27,
       ],
     },
@@ -53203,7 +53253,7 @@ export const season1Relationships = {
       source: 'episode',
       value: [
         riverlands6.edmWalder60,
-        riverlands6.edmJaime58,
+        riverlands6.edmJaime60,
         riverlands6.edmBrynden58,
         riverlands6.edmRoslin58,
         riverlands3.edCatelyn29,
