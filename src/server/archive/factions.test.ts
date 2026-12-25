@@ -13,6 +13,7 @@ import {
   TROUPE,
 } from '~/test/factions'
 import { leaksOf } from '~/test/fog'
+import { LOADED_SERIES } from '~/test/series'
 import { drawnFor, heldTo } from '~/test/visitor'
 
 import {
@@ -252,6 +253,152 @@ describe('the members of a faction', () => {
       former: [],
     })
   })
+})
+
+/** The fixture with the family opening here, and its recruit in both groups. */
+function recruitedBy(factions: string[], family: number): SeriesArchive {
+  const moved: Entity = {
+    ...FAMILY,
+    revealedAtChapter: chapterOf(family),
+    revealedAtEpisode: family,
+  }
+  return {
+    ...ARCHIVE,
+    dossierOf: (entity) => {
+      const dossier = ARCHIVE.dossierOf(entity)
+      return dossier === undefined || entity.id !== 'recruit' ?
+          dossier
+        : {
+            ...dossier,
+            affiliation: dossier.affiliation.map((entry) => ({
+              ...entry,
+              factions,
+            })),
+          }
+    },
+    entities: ARCHIVE.entities.map((entity) =>
+      entity.id === moved.id ? moved : entity,
+    ),
+    getEntity: (id) => (id === moved.id ? moved : ARCHIVE.getEntity(id)),
+  }
+}
+
+const factionsOf = ({ entities }: SeriesArchive): Entity[] =>
+  entities.filter(({ kind }) => kind === 'faction')
+
+/**
+ * The factions that cover each character for one reader: the id behind each
+ * tile's handle, and the pages it is on.
+ */
+function pagesCovering(
+  archive: SeriesArchive,
+  bookmark: Bookmark,
+): Map<string | undefined, string[]> {
+  const pages = new Map<string | undefined, string[]>()
+  for (const { id } of factionsOf(archive)) {
+    const r = pageReader(archive, bookmark, { id, locale: 'en' })
+    const { covered = [] } = factionBands(id, r) ?? {}
+    for (const held of liftedIds(covered, r)) {
+      pages.set(held, [...(pages.get(held) ?? []), id])
+    }
+  }
+  return pages
+}
+
+/** One medium of the series' own sweep, and the count that opens each faction. */
+function factionPoints(archive: SeriesArchive, medium: string): Bookmark[] {
+  const gates = factionsOf(archive).flatMap((faction): Bookmark[] => [
+    { mode: 'episode', episode: faction.revealedAtEpisode },
+    { mode: 'chapter', chapter: faction.revealedAtChapter },
+  ])
+  return [...archive.bookmarks, ...gates].filter(
+    (bookmark) => (bookmark?.mode ?? 'none') === medium,
+  )
+}
+
+/** Every page that ever covers each character, over these points. */
+function homesAcross(
+  archive: SeriesArchive,
+  points: Bookmark[],
+): Map<string | undefined, Set<string>> {
+  const homes = new Map<string | undefined, Set<string>>()
+  for (const bookmark of points) {
+    for (const [id, pages] of pagesCovering(archive, bookmark)) {
+      const known = homes.get(id) ?? new Set<string>()
+      homes.set(id, known)
+      for (const page of pages) {
+        known.add(page)
+      }
+    }
+  }
+  return homes
+}
+
+/** Where a page is open and somebody it covers at another point is not on it. */
+function gapsIn(archive: SeriesArchive, points: Bookmark[]): string[] {
+  const homes = homesAcross(archive, points)
+  const gaps: string[] = []
+  for (const bookmark of points) {
+    const { archive: told, sees } = readerFor(archive, bookmark, 'en')
+    const isOpen = (id = ''): boolean => {
+      const entity = told.getEntity(id)
+      return entity !== undefined && sees(entity)
+    }
+    const covering = pagesCovering(archive, bookmark)
+    for (const [id, [page]] of homes) {
+      if (!covering.has(id) && isOpen(page) && !isOpen(id)) {
+        gaps.push(`${String(id)} on ${String(page)}`)
+      }
+    }
+  }
+  return gaps
+}
+
+describe('the fog of every series’ factions', () => {
+  // The same handle and threshold on two pages would tell that one character,
+  // still under fog, is in both; so would a tile that moves from one to the
+  // other, or leaves, as another faction opens.
+  it.each(
+    LOADED_SERIES.flatMap(({ archive, slug }) =>
+      [...UNITS, 'none'].map((medium) => ({
+        archive,
+        medium,
+        points: factionPoints(archive, medium),
+        slug,
+      })),
+    ),
+  )(
+    'covers each character of $slug on one page, and never moves them ($medium)',
+    ({ archive, points }) => {
+      const moved = [...homesAcross(archive, points)]
+        .filter(([, pages]) => pages.size > 1)
+        .map(([id, pages]) => [id, ...pages])
+
+      expect(moved).toStrictEqual([])
+      expect(gapsIn(archive, points)).toStrictEqual([])
+    },
+  )
+
+  it.each([
+    { family: 10, tags: [TROUPE.id, FAMILY.id], covered: TROUPE.id },
+    { family: 10, tags: [FAMILY.id, TROUPE.id], covered: FAMILY.id },
+    { family: 11, tags: [TROUPE.id, FAMILY.id], covered: FAMILY.id },
+    // The family opens after the recruit is met, at 35.
+    { family: 40, tags: [TROUPE.id, FAMILY.id], covered: undefined },
+  ])(
+    'covers a member of $tags on $covered alone, the family opening at $family',
+    ({ covered, family, tags }) => {
+      const archive = recruitedBy(tags, family)
+
+      for (const unit of UNITS) {
+        const bookmark = readerAt(unit, 34).bookmark
+
+        expect(pagesCovering(archive, bookmark).get('recruit')).toStrictEqual(
+          covered === undefined ? undefined : [covered],
+        )
+      }
+    },
+  )
 })
 
 describe('the factions’ index', () => {

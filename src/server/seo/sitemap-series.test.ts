@@ -47,7 +47,7 @@ vi.mock(import('~/data/series'), async (original) => {
     places: [],
     // One faction, so its index and its page are listed (#2005).
     entities: [
-      ...base.entities,
+      ...base.entities.filter(({ kind }) => kind !== 'faction'),
       ...base.characters
         .slice(3, 4)
         .map((entity) => ({

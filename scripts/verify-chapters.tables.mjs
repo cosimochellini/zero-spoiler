@@ -28,6 +28,16 @@ export const TITLES = {
     'tsurujo': 'Tsurujo',
     'water-seven-arc': 'Water 7 Arc',
     'wolf-elbaph': 'Wolf (Elbaph)',
+    // The factions (#2006), under the wiki's own spelling.
+    'alabasta-kingdom': 'Arabasta Kingdom',
+    'cp0': 'CP0',
+    'cp9': 'CP9',
+    'emperors': 'Four Emperors',
+    'kozuki-family': 'Kouzuki Family',
+    'kurozumi-family': 'Kurozumi Family',
+    // No page of its own: the island's page describes the laboratory.
+    'punk-hazard-laboratory': 'Punk Hazard',
+    'supernovae': 'Super Rookie',
   },
   'hunter-x-hunter': {
     'beans': 'Mamen Beans',
@@ -306,6 +316,9 @@ export const ABILITY_SCENES = {
  * @type {Record<string, number>}
  */
 export const CHAPTER_KEPT = {
+  // #2006: Zoro joins in chapter 6. The wiki's page gives no first chapter; it
+  // says that the crew is first called so in chapter 212.
+  'straw-hat-pirates': 6,
   // The wiki has no page for the camp. Tyrion VIII of A Game of Thrones
   // (chapter 63) crosses the Lannister host's camp by the Green Fork, where
   // Bronn has found him Podrick and Shae.
@@ -317,6 +330,24 @@ export const CHAPTER_KEPT = {
 }
 
 /**
+ * Records kept below the wiki's first chapter after a hand check found the
+ * wiki late, as `EPISODE_KEPT` keeps an episode. The value is the chapter
+ * checked, so a record moved since falls back to the rule.
+ * @type {Record<string, number>}
+ */
+export const CHAPTER_LATE = {
+  // #2006: Koby tells Luffy that he wants to join the Marines in chapter 2;
+  // the wiki dates the first sight of them, chapter 3.
+  'marines': 2,
+  // The officers call Miss Wednesday the princess of Alabasta in chapter 110;
+  // the wiki dates Igaram's mention of it, chapter 113.
+  'alabasta-kingdom': 110,
+  // An officer says in chapter 98 that the scaffold is the World Government's;
+  // the wiki dates a later sight, chapter 142.
+  'world-government': 98,
+}
+
+/**
  * Records kept below the wiki's first episode after a hand check found the
  * wiki late: it dates a first appearance the archive has an earlier, named
  * sighting for. A Game of Thrones record is also kept where its page gives
@@ -325,6 +356,13 @@ export const CHAPTER_KEPT = {
  * @type {Record<string, number>}
  */
 export const EPISODE_KEPT = {
+  // #2006: the same scenes as in `CHAPTER_LATE`; the wiki gives episodes 78
+  // and 91.
+  'alabasta-kingdom': 65,
+  'world-government': 52,
+  // Momonga's men recall the stories about the crew in episode 410 (chapter
+  // 516); the wiki dates the first sight of it, episode 415.
+  'kuja-pirates': 410,
   // Episode 1's opening narration names him over his execution (chapter 1,
   // page 1); the wiki dates his first flashback, episode 48.
   'gold-roger': 1,

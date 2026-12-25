@@ -305,6 +305,13 @@ and 0.
 | Tsudonke   |              — |               — |            380 |               — |      |
 | Tajao      |              — |               — |            384 |               — |      |
 
+### Under fog in one faction alone
+
+Eleven records open in the Hunter Association and the Zodiacs at once: Botobai,
+Cheadle, Cluck, Ginta, Kanzai, Pyon, Gel, Pariston, Saiyu, Mizaistom and Saccho.
+Under fog they are covered on the Zodiacs' page, which opens last (136 / 318),
+and never counted on the Association's.
+
 ### Ten Dons
 
 No member. No Don is named, and

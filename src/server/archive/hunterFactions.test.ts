@@ -1,12 +1,22 @@
 import { byString } from 'sort-es'
 import { describe, expect, it } from 'vitest'
 
-import type { Entity } from '~/data/types'
+import {
+  changesIn,
+  countsAt,
+  coveredOn,
+  FACTION_UNITS,
+  type FactionGate,
+  type FactionMember,
+  gatesIn,
+  openAt,
+  pinnedIn,
+  readerOf,
+} from '~/test/factionMembers'
 import { bookmarkAt } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
-import { factionIndex, factionMembers } from './factions.server'
-import { type Reader, readerFor } from './reader.server'
+import type { Reader } from './reader.server'
 
 /**
  * Hunter x Hunter's factions and who is in each (#2020), against pins taken
@@ -16,10 +26,10 @@ import { type Reader, readerFor } from './reader.server'
 const { archive } = loadedSeries('hunter-x-hunter')
 
 const readerAt = (unit: string, count: number): Reader =>
-  readerFor(archive, bookmarkAt(unit, count), 'en')
+  readerOf(archive, unit, count)
 
 /** Each faction, and the episode and the chapter that name it. */
-const GATES: [id: string, episode: null | number, chapter: number][] = [
+const GATES: FactionGate[] = [
   ['phantom-troupe', 1, 2],
   ['hunter-association', 6, 12],
   ['zoldyck-family', 22, 39],
@@ -33,44 +43,11 @@ const GATES: [id: string, episode: null | number, chapter: number][] = [
   ['cha-r-family', null, 371],
 ]
 
-/** The gates of one medium, the factions it never names left out. */
-const gatesIn = (unit: string): [id: string, gate: number][] =>
-  GATES.flatMap(([id, episode, chapter]) => {
-    const gate = unit === 'chapter' ? chapter : episode
-    return gate === null ? [] : [[id, gate]]
-  })
-
-/** The factions a reader finds open on the index. */
-const openAt = (r: Reader): string[] => factionIndex(r).open.map(({ id }) => id)
-
-/** Every faction's current and former members at the end of a medium. */
-const membersAt = (r: Reader): Record<string, string> =>
-  Object.fromEntries(
-    archive.entities
-      .filter((entity) => entity.kind === 'faction' && r.sees(entity))
-      .map((faction) => {
-        const { covered, current, former } = factionMembers(faction, r)
-        return [
-          faction.id,
-          [current, former, covered].map((list) => list.length).join('/'),
-        ]
-      }),
-  )
-
-const UNITS = ['episode', 'chapter'] as const
-
-/**
- * A member and the counts where they change side in each medium: they join,
- * leave, and may join and leave again. None in a medium that never has them.
- * The same count twice is someone first met as they leave.
- */
-type Member = [id: string, episodes: number[], chapters: number[]]
-
 /**
  * Every member of every faction, as the inventory lists them: its rows were
  * checked against the wiki, person by person, before they were pinned here.
  */
-const MEMBERS: Record<string, Member[]> = {
+const MEMBERS: Record<string, FactionMember[]> = {
   'phantom-troupe': [
     ['hisoka', [32, 72], [55, 119]],
     ['machi', [41], [71]],
@@ -261,40 +238,6 @@ const MEMBERS: Record<string, Member[]> = {
   'ten-dons': [],
 }
 
-/** Who is on a faction's page, and whether as a current member. */
-function sidesAt(faction: Entity, r: Reader): [id: string, isIn: boolean][] {
-  if (!r.sees(faction)) {
-    return []
-  }
-  const { current, former } = factionMembers(faction, r)
-
-  return [
-    ...current.map(({ id }): [string, boolean] => [id, true]),
-    ...former.map(({ id }): [string, boolean] => [id, false]),
-  ]
-}
-
-/** The counts where each member changes side, read count by count. */
-function changesIn(
-  faction: Entity,
-  unit: (typeof UNITS)[number],
-): Record<string, number[]> {
-  const changes: Record<string, number[]> = {}
-  for (let count = 1; count <= LAST[unit]; count += 1) {
-    const sides = sidesAt(faction, readerAt(unit, count))
-    for (const [id, isIn] of sides) {
-      const told = (changes[id] ??= [])
-      const wasIn = told.length % 2 === 1
-      if (!isIn && told.length === 0) {
-        told.push(count, count)
-      } else if (isIn !== wasIn) {
-        told.push(count)
-      }
-    }
-  }
-  return changes
-}
-
 /** The last episode and the last chapter the pins cover. */
 const LAST = { chapter: 420, episode: 148 }
 
@@ -330,7 +273,7 @@ describe('the factions of Hunter x Hunter', () => {
   it.each(['episode', 'chapter'])(
     'open where each is named, and not one %s before',
     (unit) => {
-      const gates = gatesIn(unit)
+      const gates = gatesIn(GATES, unit)
 
       for (const [id, gate] of gates) {
         expect(openAt(readerAt(unit, gate)), id).toContain(id)
@@ -347,23 +290,30 @@ describe('the factions of Hunter x Hunter', () => {
 
   it.each(
     Object.entries(MEMBERS).flatMap(([faction, members]) =>
-      UNITS.map((unit) => ({ faction, members, unit })),
+      FACTION_UNITS.map((unit) => ({ faction, members, unit })),
     ),
   )(
     'gain and lose the members of $faction where the $unit tells it, and no other',
     ({ faction, members, unit }) => {
-      const pinned = members
-        .map(([id, episodes, chapters]): [string, number[]] => [
-          id,
-          unit === 'episode' ? episodes : chapters,
-        ])
-        .filter(([, counts]) => counts.length > 0)
-
       const entity = archive.getEntity(faction)
 
-      expect(entity === undefined ? {} : changesIn(entity, unit)).toStrictEqual(
-        Object.fromEntries(pinned),
-      )
+      expect(
+        entity === undefined ?
+          {}
+        : changesIn(archive, entity, [unit, LAST[unit]]),
+      ).toStrictEqual(pinnedIn(members, unit))
+    },
+  )
+
+  // The Zodiacs open after the Association, and the eleven with them.
+  it.each([null, bookmarkAt('episode', 136), bookmarkAt('chapter', 318)])(
+    'cover eleven Zodiacs on their own page and not on the Association’s (%j)',
+    (bookmark) => {
+      const zodiacs = coveredOn(archive, 'zodiacs', bookmark)
+      const hunters = coveredOn(archive, 'hunter-association', bookmark)
+
+      expect(zodiacs).toHaveLength(11)
+      expect(hunters.filter((id) => zodiacs.includes(id))).toStrictEqual([])
     },
   )
 
@@ -392,7 +342,7 @@ describe('the factions of Hunter x Hunter', () => {
 
   // Current / former / covered.
   it('count their members at the end of each medium', () => {
-    expect(membersAt(readerAt('episode', 148))).toStrictEqual({
+    expect(countsAt(archive, readerAt('episode', 148))).toStrictEqual({
       'phantom-troupe': '11/3/0',
       'hunter-association': '34/4/0',
       'zoldyck-family': '12/3/0',
@@ -402,7 +352,7 @@ describe('the factions of Hunter x Hunter', () => {
       'chimera-ants': '1/15/0',
       'zodiacs': '12/0/0',
     })
-    expect(membersAt(readerAt('chapter', 420))).toStrictEqual({
+    expect(countsAt(archive, readerAt('chapter', 420))).toStrictEqual({
       'phantom-troupe': '10/5/0',
       'hunter-association': '43/6/0',
       'zoldyck-family': '13/3/0',

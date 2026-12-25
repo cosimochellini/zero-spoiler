@@ -248,7 +248,23 @@ const MOVED: Moved[] = [
     'Beasts Pirates, governor-general; Emperor',
     'Beasts Pirates, governor-general; fell at Wano',
   ],
-  ['kurozumi-orochi', 1078, 1051, 'Shogun of Wano', 'Deposed'],
+  // #2006: Shinobu names his family; Moria's officers gather as his crew.
+  [
+    'kurozumi-orochi',
+    931,
+    935,
+    'Shogun of Wano',
+    'Shogun of Wano; Kurozumi family',
+  ],
+  ['kurozumi-orochi', 1078, 1051, 'Shogun of Wano; Kurozumi family', 'Deposed'],
+  ['perona', 349, 455, 'Thriller Bark', 'Thriller Bark Pirates'],
+  [
+    'absalom',
+    349,
+    455,
+    'Thriller Bark, general of the zombie soldiers',
+    'Thriller Bark Pirates, general of the zombie soldiers',
+  ],
   // #2243: Miss Wednesday's duck at 65, Vivi's once she is (ch 114, ep 67),
   // and captain of Alabasta's duck squad at "Captain Karoo", ch 183 p. 13,
   // ep 113.
@@ -402,7 +418,7 @@ const MOVED: Moved[] = [
     745,
     800,
     'Tontatta Kingdom, Tonta Corps leader',
-    'Straw Hat Grand Fleet',
+    'Tontatta Kingdom; Straw Hat Grand Fleet',
   ],
   ['suleiman', 745, 800, 'Beautiful Pirates', 'Straw Hat Grand Fleet'],
   [

@@ -556,7 +556,7 @@ describe('series copy canaries', () => {
     expect(phrases).toStrictEqual(
       expect.arrayContaining(['Phantom Troupe', 'Formichimere']),
     )
-    expect(phrases).toContain('Kozuki alliance')
+    expect(phrases).toContain('Ninja-Pirate-Mink-Samurai Alliance')
     expect(phrases).toContain('New World')
     expect(phrases).toContain('Fascia di Bonaccia')
     expect(phrases).toContain('Dopo l’Esame Hunter')
@@ -567,7 +567,9 @@ describe('series copy canaries', () => {
       canaries.filter(({ file }) => file.endsWith('hunter-x-hunter')).length,
     ).toBeGreaterThan(0)
 
-    const leaked = [chunk('index.js', 'const f = "Kozuki alliance"')]
+    const leaked = [
+      chunk('index.js', 'const f = "Ninja-Pirate-Mink-Samurai Alliance"'),
+    ]
     expect(judge(leaked, canaries).found.map(({ file }) => file)).toStrictEqual(
       ['src/i18n/dictionaries/one-piece/factions'],
     )
