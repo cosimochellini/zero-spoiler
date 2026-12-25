@@ -2,7 +2,7 @@ import type { CharacterDossier, LocalizedText } from '~/data/types'
 
 import { dressrosaChronicles } from './dressrosa.chronicle'
 import { dressrosaRelationships } from './dressrosa.relationships'
-import type { OnePieceSaga } from './saga'
+import type { OnePieceAffiliation, OnePieceSaga } from './saga'
 
 /**
  * The Dressrosa saga, episodes 575 to 746: an island half frozen and half on
@@ -19,6 +19,59 @@ const inFleet = (crew: LocalizedText): LocalizedText => ({
   it: `${crew.it}; ${GRAND_FLEET.it}`,
   en: `${crew.en}; ${GRAND_FLEET.en}`,
 })
+
+/** The first step the three of the Chinjao family share. */
+const CHINJAO_FAMILY: OnePieceAffiliation = {
+  episode: 633,
+  chapter: 708,
+  factions: ['chinjao-family'],
+  value: {
+    it: 'Famiglia Chinjao, Paese dei Fiori',
+    en: 'Chinjao family, Kano Country',
+  },
+}
+
+/**
+ * The steps the four of the gym alliance share. `crew` is each one's line in
+ * the crew the alliance becomes.
+ */
+const gymAlliance = (crew: LocalizedText): OnePieceAffiliation[] => [
+  // The alliance is formed on Orlumbus's ship.
+  {
+    episode: 744,
+    chapter: 799,
+    factions: ['xxx-gym-alliance'],
+    value: {
+      it: 'Alleanza della Palestra di Arti Marziali XXX',
+      en: 'XXX Gym Martial Arts Alliance',
+    },
+  },
+  {
+    episode: 745,
+    chapter: 800,
+    factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
+    value: inFleet({
+      it: 'Alleanza della Palestra di Arti Marziali XXX',
+      en: 'XXX Gym Martial Arts Alliance',
+    }),
+  },
+  // The cover of chapter 888 gives the four a new name. Episode 885 adapts
+  // it; no page says that the name is spoken there.
+  {
+    episode: 855,
+    chapter: 888,
+    source: 'chapter',
+    factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
+    value: inFleet(crew),
+  },
+  {
+    episode: 885,
+    chapter: 906,
+    source: 'episode',
+    factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
+    value: inFleet(crew),
+  },
+]
 
 const DIAMANTE_ARMY = {
   it: 'Pirati di Donquijote, ufficiale dell’Armata Diamante',
@@ -1885,15 +1938,7 @@ export const dressrosa: OnePieceSaga = {
         { episode: 677, chapter: 743, value: 'alive' },
       ],
       affiliation: [
-        {
-          episode: 633,
-          chapter: 708,
-          factions: ['chinjao-family'],
-          value: {
-            it: 'Famiglia Chinjao, Paese dei Fiori',
-            en: 'Chinjao family, Kano Country',
-          },
-        },
+        CHINJAO_FAMILY,
         {
           episode: 645,
           chapter: 715,
@@ -1938,15 +1983,7 @@ export const dressrosa: OnePieceSaga = {
         { episode: 677, chapter: 743, value: 'alive' },
       ],
       affiliation: [
-        {
-          episode: 633,
-          chapter: 708,
-          factions: ['chinjao-family'],
-          value: {
-            it: 'Famiglia Chinjao, Paese dei Fiori',
-            en: 'Chinjao family, Kano Country',
-          },
-        },
+        CHINJAO_FAMILY,
         // He led the Happo Navy before it is ever named, so he is in the family
         // alone.
         {
@@ -1989,47 +2026,10 @@ export const dressrosa: OnePieceSaga = {
         { episode: 677, chapter: 743, value: 'alive' },
       ],
       affiliation: [
-        // The alliance is formed on Orlumbus's ship.
-        {
-          episode: 744,
-          chapter: 799,
-          factions: ['xxx-gym-alliance'],
-          value: {
-            it: 'Alleanza della Palestra di Arti Marziali XXX',
-            en: 'XXX Gym Martial Arts Alliance',
-          },
-        },
-        {
-          episode: 745,
-          chapter: 800,
-          factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
-          value: inFleet({
-            it: 'Alleanza della Palestra di Arti Marziali XXX',
-            en: 'XXX Gym Martial Arts Alliance',
-          }),
-        },
-        // The cover of chapter 888 gives the four a new name. Episode 885 adapts
-        // it; no page says that the name is spoken there.
-        {
-          episode: 855,
-          chapter: 888,
-          source: 'chapter',
-          factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
-          value: inFleet({
-            it: 'Pirati di Ideo, capitano',
-            en: 'Ideo Pirates, captain',
-          }),
-        },
-        {
-          episode: 885,
-          chapter: 906,
-          source: 'episode',
-          factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
-          value: inFleet({
-            it: 'Pirati di Ideo, capitano',
-            en: 'Ideo Pirates, captain',
-          }),
-        },
+        ...gymAlliance({
+          it: 'Pirati di Ideo, capitano',
+          en: 'Ideo Pirates, captain',
+        }),
       ],
       epithet: [
         // The title of episode 645 says it, in the match of chapter 715.
@@ -2070,41 +2070,7 @@ export const dressrosa: OnePieceSaga = {
             en: 'Longleg Tribe fighter',
           },
         },
-        // The alliance is formed on Orlumbus's ship.
-        {
-          episode: 744,
-          chapter: 799,
-          factions: ['xxx-gym-alliance'],
-          value: {
-            it: 'Alleanza della Palestra di Arti Marziali XXX',
-            en: 'XXX Gym Martial Arts Alliance',
-          },
-        },
-        {
-          episode: 745,
-          chapter: 800,
-          factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
-          value: inFleet({
-            it: 'Alleanza della Palestra di Arti Marziali XXX',
-            en: 'XXX Gym Martial Arts Alliance',
-          }),
-        },
-        // The cover of chapter 888 gives the four a new name. Episode 885 adapts
-        // it; no page says that the name is spoken there.
-        {
-          episode: 855,
-          chapter: 888,
-          source: 'chapter',
-          factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
-          value: inFleet({ it: 'Pirati di Ideo', en: 'Ideo Pirates' }),
-        },
-        {
-          episode: 885,
-          chapter: 906,
-          source: 'episode',
-          factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
-          value: inFleet({ it: 'Pirati di Ideo', en: 'Ideo Pirates' }),
-        },
+        ...gymAlliance({ it: 'Pirati di Ideo', en: 'Ideo Pirates' }),
       ],
       origin: [
         {
@@ -3484,41 +3450,7 @@ export const dressrosa: OnePieceSaga = {
           chapter: 704,
           value: { it: 'Gladiatore del colosseo', en: 'Colosseum gladiator' },
         },
-        // The alliance is formed on Orlumbus's ship.
-        {
-          episode: 744,
-          chapter: 799,
-          factions: ['xxx-gym-alliance'],
-          value: {
-            it: 'Alleanza della Palestra di Arti Marziali XXX',
-            en: 'XXX Gym Martial Arts Alliance',
-          },
-        },
-        {
-          episode: 745,
-          chapter: 800,
-          factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
-          value: inFleet({
-            it: 'Alleanza della Palestra di Arti Marziali XXX',
-            en: 'XXX Gym Martial Arts Alliance',
-          }),
-        },
-        // The cover of chapter 888 gives the four a new name. Episode 885 adapts
-        // it; no page says that the name is spoken there.
-        {
-          episode: 855,
-          chapter: 888,
-          source: 'chapter',
-          factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
-          value: inFleet({ it: 'Pirati di Ideo', en: 'Ideo Pirates' }),
-        },
-        {
-          episode: 885,
-          chapter: 906,
-          source: 'episode',
-          factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
-          value: inFleet({ it: 'Pirati di Ideo', en: 'Ideo Pirates' }),
-        },
+        ...gymAlliance({ it: 'Pirati di Ideo', en: 'Ideo Pirates' }),
       ],
     },
     'jeet': {
@@ -3536,41 +3468,7 @@ export const dressrosa: OnePieceSaga = {
           chapter: 704,
           value: { it: 'Gladiatore del colosseo', en: 'Colosseum gladiator' },
         },
-        // The alliance is formed on Orlumbus's ship.
-        {
-          episode: 744,
-          chapter: 799,
-          factions: ['xxx-gym-alliance'],
-          value: {
-            it: 'Alleanza della Palestra di Arti Marziali XXX',
-            en: 'XXX Gym Martial Arts Alliance',
-          },
-        },
-        {
-          episode: 745,
-          chapter: 800,
-          factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
-          value: inFleet({
-            it: 'Alleanza della Palestra di Arti Marziali XXX',
-            en: 'XXX Gym Martial Arts Alliance',
-          }),
-        },
-        // The cover of chapter 888 gives the four a new name. Episode 885 adapts
-        // it; no page says that the name is spoken there.
-        {
-          episode: 855,
-          chapter: 888,
-          source: 'chapter',
-          factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
-          value: inFleet({ it: 'Pirati di Ideo', en: 'Ideo Pirates' }),
-        },
-        {
-          episode: 885,
-          chapter: 906,
-          source: 'episode',
-          factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
-          value: inFleet({ it: 'Pirati di Ideo', en: 'Ideo Pirates' }),
-        },
+        ...gymAlliance({ it: 'Pirati di Ideo', en: 'Ideo Pirates' }),
       ],
     },
     'boo': {
@@ -3594,15 +3492,7 @@ export const dressrosa: OnePieceSaga = {
         { episode: 677, chapter: 743, value: 'alive' },
       ],
       affiliation: [
-        {
-          episode: 633,
-          chapter: 708,
-          factions: ['chinjao-family'],
-          value: {
-            it: 'Famiglia Chinjao, Paese dei Fiori',
-            en: 'Chinjao family, Kano Country',
-          },
-        },
+        CHINJAO_FAMILY,
         {
           episode: 645,
           chapter: 715,
