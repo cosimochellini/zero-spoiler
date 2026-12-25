@@ -1045,7 +1045,7 @@ const links = {
     },
     summary: {
       en: 'Gerd sails under Hajrudin as the doctor of the New Giant Warrior Pirates.',
-      it: 'Gerd naviga sotto il comando di Hajrudin come medico dei Nuovi Pirati Guerrieri Giganti.',
+      it: 'Gerd naviga sotto il comando di Hajrudin come medico dei Nuovi Pirati Giganti Guerrieri.',
     },
   },
   'gerdGoldberg': {
@@ -1107,7 +1107,7 @@ const links = {
     type: { en: 'Lifelong comrade', it: 'Compagno di una vita' },
     summary: {
       en: 'Jorul shares the honour of former Giant Warrior captain with Jarul.',
-      it: 'Jorl condivide con Jarl l’onore di essere un ex capitano dei Pirati Guerrieri Giganti.',
+      it: 'Jorl condivide con Jarl l’onore di essere un ex capitano dei Pirati Giganti Guerrieri.',
     },
   },
   'jorulLinlin': {

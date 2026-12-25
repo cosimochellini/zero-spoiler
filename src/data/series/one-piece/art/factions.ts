@@ -1,6 +1,7 @@
 import type { Drawings, Redrawings, Stroke } from '~/data/art/stroke'
 import { shadow } from '~/lib/svg/primitives'
 
+import { alabastaFactionArt } from './alabasta.factions'
 import {
   eastBlueFactionArt,
   eastBlueFactionRedrawn,
@@ -998,6 +999,7 @@ export const factionArt = {
     shadow(78, 194, 66),
   ],
   ...eastBlueFactionArt,
+  ...alabastaFactionArt,
   ...skypieaFactionArt,
 } satisfies Drawings
 
