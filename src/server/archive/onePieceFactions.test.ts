@@ -5,6 +5,7 @@ import {
   factionArt,
   factionRedrawn,
 } from '~/data/series/one-piece/art/factions'
+import { EAST_BLUE_FACTIONS } from '~/test/eastBlueFactions'
 import {
   changesIn,
   countsAt,
@@ -13,9 +14,12 @@ import {
   type FactionGate,
   type FactionMember,
   gatesIn,
+  joinedMembers,
   openAt,
+  pinnedCounts,
   pinnedIn,
   readerOf,
+  type SagaFactionPins,
 } from '~/test/factionMembers'
 import { bookmarkAt } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
@@ -33,7 +37,7 @@ const { archive } = loadedSeries('one-piece')
 const LAST = { chapter: 1172, episode: 1180 }
 
 /** Each faction, and the episode and the chapter that name it. */
-const GATES: FactionGate[] = [
+const FIRST_GATES: FactionGate[] = [
   ['red-hair-pirates', 4, 1],
   ['marines', 1, 2],
   ['straw-hat-pirates', 3, 6],
@@ -67,9 +71,14 @@ const GATES: FactionGate[] = [
   ['knights-of-god', 1117, 1083],
 ]
 
+/** What each saga's characters add, in a table of its own (#2009 to #2019). */
+const SAGAS: SagaFactionPins[] = [EAST_BLUE_FACTIONS]
+
+const GATES = [...FIRST_GATES, ...SAGAS.flatMap(({ gates }) => gates)]
+
 /**
- * Every member of every faction, as the inventory lists them. Who joins and
- * leaves is read off the affiliation tags and the seats already filed.
+ * The members the first inventory lists (#2006). Who joins and leaves is read
+ * off the affiliation tags and the seats already filed.
  */
 const MEMBERS: Record<string, FactionMember[]> = {
   'red-hair-pirates': [
@@ -353,40 +362,11 @@ const MEMBERS: Record<string, FactionMember[]> = {
   ],
 }
 
-/** Current / former / covered members at the end of the anime. */
-const COUNTS = {
-  'red-hair-pirates': '3/0/0',
-  'marines': '17/3/0',
-  'straw-hat-pirates': '10/0/0',
-  'buggy-pirates': '2/1/0',
-  'warlords': '0/11/0',
-  'world-government': '7/1/0',
-  'baroque-works': '5/4/0',
-  'alabasta-kingdom': '2/0/0',
-  'whitebeard-pirates': '3/3/0',
-  'blackbeard-pirates': '11/0/0',
-  'galley-la': '4/3/0',
-  'cp9': '1/9/0',
-  'five-elders': '5/1/0',
-  'emperors': '4/3/0',
-  'revolutionary-army': '13/1/0',
-  'thriller-bark-pirates': '1/2/0',
-  'supernovae': '11/0/0',
-  'kuja-pirates': '3/0/0',
-  'big-mom-pirates': '16/1/0',
-  'punk-hazard-laboratory': '0/2/0',
-  'donquixote-pirates': '9/4/0',
-  'cp0': '7/0/0',
-  'tontatta': '2/0/0',
-  'beasts-pirates': '10/1/0',
-  'straw-hat-grand-fleet': '3/0/0',
-  'kozuki-family': '2/1/0',
-  'ninja-pirate-mink-samurai-alliance': '2/0/0',
-  'nine-red-scabbards': '1/1/0',
-  'kurozumi-family': '1/2/0',
-  'cross-guild': '4/0/0',
-  'knights-of-god': '3/0/0',
-}
+/** Every member of every faction, the sagas' own tables joined in. */
+const ALL_MEMBERS = joinedMembers([
+  MEMBERS,
+  ...SAGAS.map(({ members }) => members),
+])
 
 /** Where each faction drawn again first shows its emblem (#2007). */
 const REDRAWN = {
@@ -403,6 +383,9 @@ const REDRAWN = {
   'blackbeard-pirates': [[152, 235]],
   'revolutionary-army': [[880, 904]],
   'kozuki-family': [[768, 817]],
+  ...Object.fromEntries(
+    SAGAS.flatMap(({ redrawn }) => Object.entries(redrawn)),
+  ),
 }
 
 const DRAWN_AT = Object.fromEntries(
@@ -452,7 +435,7 @@ describe('the factions of One Piece', () => {
   )
 
   it.each(
-    Object.entries(MEMBERS).flatMap(([faction, members]) =>
+    Object.entries(ALL_MEMBERS).flatMap(([faction, members]) =>
       FACTION_UNITS.map((unit) => ({ faction, members, unit })),
     ),
   )(
@@ -492,18 +475,16 @@ describe('the factions of One Piece', () => {
   })
 
   it('are all listed with their members', () => {
-    expect(Object.keys(MEMBERS).toSorted(byString())).toStrictEqual(
+    expect(Object.keys(ALL_MEMBERS).toSorted(byString())).toStrictEqual(
       GATES.map(([id]) => id).toSorted(byString()),
     )
   })
 
   it('count their members at the end of each medium', () => {
-    expect(
-      countsAt(archive, readerOf(archive, 'episode', LAST.episode)),
-    ).toStrictEqual(COUNTS)
-    // Chapter 561 names Vista; no episode the archive cites does.
-    expect(
-      countsAt(archive, readerOf(archive, 'chapter', LAST.chapter)),
-    ).toStrictEqual({ ...COUNTS, 'whitebeard-pirates': '4/3/0' })
+    for (const unit of FACTION_UNITS) {
+      expect(
+        countsAt(archive, readerOf(archive, unit, LAST[unit])),
+      ).toStrictEqual(pinnedCounts(ALL_MEMBERS, unit))
+    }
   })
 })

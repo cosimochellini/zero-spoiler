@@ -94,14 +94,16 @@ export type CharacterStatus =
  * labels live on the server (`~/i18n/dictionaries/one-piece/factions`) and
  * reach a page with the fruit album's groups and the power page's bodies only.
  *
- * A group has an id when at least two fruit eaters stand in it or when it is
- * a body of power; a crew or a kingdom of one, a former member, a prisoner
- * and a vague line are `independent`, which never sits next to another id. A tag is never more
- * specific than the prose of its entry: Teach's "Former Warlord" is
+ * A group has an id when the story names it and a filed character belongs to
+ * it, or when it is a body of power. A fruit eater in none of them is
+ * `independent`, which never sits next to another id: a crew not filed, a
+ * former member, a prisoner, a vague line. A tag is never more specific than
+ * the prose of its entry: Teach's "Former Warlord" is
  * `independent`, even though the reader knows his crew.
  */
 export type Faction =
   | 'alabasta-kingdom'
+  | 'alvida-pirates'
   | 'baroque-works'
   | 'beasts-pirates'
   | 'big-mom-pirates'

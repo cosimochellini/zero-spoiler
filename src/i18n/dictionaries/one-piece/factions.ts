@@ -2,7 +2,7 @@ import type { Locale } from '~/i18n/locales'
 import type { Faction } from '~/lib/view/records'
 
 /**
- * The label of every faction a fruit eater's affiliation entry can tag, in
+ * The label of every faction an affiliation entry can tag, in
  * both locales. Server-only, and not part of One Piece's copy: some name a
  * group the reader meets late ("Kozuki family", "Cross Guild"), so the fruit
  * album sends each with its group (`fruitAlbum`), and a group is sent only
@@ -24,6 +24,7 @@ export const FACTION_LABELS: Record<Locale, Record<Faction, string>> = {
     'knights-of-god': 'Knights of God',
     'revolutionary-army': 'Revolutionary Army',
     'baroque-works': 'Baroque Works',
+    'alvida-pirates': 'Alvida Pirates',
     'buggy-pirates': 'Buggy Pirates',
     'cross-guild': 'Cross Guild',
     'red-hair-pirates': 'Red Hair Pirates',
@@ -58,6 +59,7 @@ export const FACTION_LABELS: Record<Locale, Record<Faction, string>> = {
     'knights-of-god': 'Cavalieri di Dio',
     'revolutionary-army': 'Armata Rivoluzionaria',
     'baroque-works': 'Baroque Works',
+    'alvida-pirates': 'Pirati di Alvida',
     'buggy-pirates': 'Pirati di Bagy',
     'cross-guild': 'Cross Guild',
     'red-hair-pirates': 'Pirati del Rosso',

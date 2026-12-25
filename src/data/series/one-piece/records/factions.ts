@@ -1,3 +1,4 @@
+import { EAST_BLUE_CREWS } from './east-blue.factions'
 import type { OnePieceEntity } from './saga'
 
 /**
@@ -7,7 +8,8 @@ import type { OnePieceEntity } from './saga'
  * body on the ranks page opens with it. Members are tagged on their
  * affiliation entries, or hold a seat. The scenes behind every gate, the
  * gates in doubt and the members left out are in
- * `docs/content-provenance/one-piece-factions.md`.
+ * `docs/content-provenance/one-piece-factions.md`. The groups a saga's own
+ * characters add are in its `<saga>.factions` (#2009 to #2019).
  */
 
 /** Named in the East Blue. */
@@ -90,6 +92,7 @@ export const EAST_BLUE_FACTIONS: OnePieceEntity[] = [
     },
     visual: { art: 'world-government', tint: 'blue' },
   },
+  ...EAST_BLUE_CREWS,
 ]
 
 /** Named on the way to Alabasta. */

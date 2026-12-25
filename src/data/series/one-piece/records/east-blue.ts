@@ -1123,6 +1123,8 @@ export const eastBlue: OnePieceSaga = {
       affiliation: [
         {
           episode: 1,
+          chapter: 2,
+          factions: ['alvida-pirates'],
           value: {
             it: 'Pirati di Alvida, mozzo suo malgrado',
             en: 'Alvida Pirates, unwilling cabin boy',
@@ -1180,7 +1182,8 @@ export const eastBlue: OnePieceSaga = {
       affiliation: [
         {
           episode: 1,
-          factions: ['independent'],
+          chapter: 2,
+          factions: ['alvida-pirates'],
           value: {
             it: 'Pirati di Alvida, capitano',
             en: 'Alvida Pirates, captain',
