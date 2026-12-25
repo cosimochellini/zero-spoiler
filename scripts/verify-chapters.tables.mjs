@@ -49,6 +49,8 @@ export const TITLES = {
     // The Water Seven saga's (#2012). The scholars have no page of their own:
     // their professor's dates them.
     'scholars-of-ohara': 'Clou D. Clover',
+    // The Thriller Bark saga's (#2013).
+    'thriller-bark-victims-association': "Thriller Bark Victim's Association",
     // The Summit War saga's (#2014): the people, on a page of their own.
     'kuja-tribe': 'Kuja',
   },

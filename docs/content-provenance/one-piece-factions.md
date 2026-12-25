@@ -5,7 +5,8 @@ saga adds its own (#2009 to #2019),
 [the East Blue saga](one-piece-factions-east-blue.md),
 [the Alabasta saga](one-piece-factions-alabasta.md),
 [the Skypiea saga](one-piece-factions-skypiea.md),
-[the Water Seven saga](one-piece-factions-water-seven.md) and
+[the Water Seven saga](one-piece-factions-water-seven.md),
+[the Thriller Bark saga](one-piece-factions-thriller-bark.md) and
 [the Summit War saga](one-piece-factions-summit-war.md) among them. They were
 every group of `src/i18n/dictionaries/one-piece/factions.ts` but `independent`.
 Read through the English One Piece MediaWiki API at the revisions linked below,
@@ -424,14 +425,15 @@ and 1.
 
 ### Thriller Bark Pirates
 
-At the end of the anime 1 current and 2 former; of the manga (chapter 1172) 1
-and 2.
+With the members of
+[the Thriller Bark saga](one-piece-factions-thriller-bark.md), at the end of the
+anime 3 current and 12 former; of the manga (chapter 1172) 3 and 12.
 
 | Member      | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | ----------- | -------------: | --------------: | -------------: | --------------: |
 | Perona      |            349 |               — |            455 |               — |
 | Absalom     |            349 |             917 |            455 |             925 |
-| Gecko Moria |            349 |             490 |            455 |             581 |
+| Gecko Moria |            349 |               — |            455 |               — |
 
 ### Supernovas
 
@@ -658,7 +660,6 @@ faction's list is short, except where its saga's issue has landed:
 | Whitebeard Pirates                 | Kozuki Oden                                                                                        |
 | Cipher Pol 0                       | Guernica, Maha, Stussy                                                                             |
 | Revolutionary Army                 | Ginny, Hack                                                                                        |
-| Thriller Bark Pirates              | Hogback                                                                                            |
 | Big Mom Pirates                    | Bobbin, Charlotte Flampe, Charlotte Nusstorte, Napoleon, Prometheus, Randolph, Zeus                |
 | Donquixote Pirates                 | Dellinger, Lao G                                                                                   |
 | Tontatta Kingdom                   | Wicca                                                                                              |
@@ -693,8 +694,6 @@ the Warlords' page does not count him. None of the three gives anyone away.
 
 To settle before the pages open (#2008):
 
-- **Thriller Bark Pirates**: Moria turns former at 490 / 581, when his text
-  becomes "Former Warlord", while Perona stays.
 - **Donquixote Pirates**: the officers with no later text stay current after the
   crew's fall (746 / 801).
 - **Beasts Pirates** and **Big Mom Pirates**: Kaido and Linlin stay current

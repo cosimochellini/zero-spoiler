@@ -690,7 +690,7 @@ export const CHRONICLE_SOURCES = {
     },
     377: {
       source: 'https://onepiece.fandom.com/wiki/Episode_377',
-      note: 'The long summary of 377 ends with Sanji finding Zoro: “nothing happened”.',
+      note: 'The long summary of 377 ends with Sanji finding Zoro: “nothing happened”. Zoro’s cut does wound Kuma and bares the metal: Episode_377, and Chapter_485 for the shoulder (#2013). Chapter 485 tells it all.',
     },
     404: {
       source: 'https://onepiece.fandom.com/wiki/Episode_404',
@@ -1305,7 +1305,7 @@ export const CHRONICLE_SOURCES = {
     },
     380: {
       source: 'https://onepiece.fandom.com/wiki/Episode_380',
-      note: 'Per the episode’s own title, about Binks’ Sake as the song linking past and present: Yorki’s illness, the crew splitting up, and his farewell request that Brook send them off with their song, distinct from the poisoning and Tone Dial recording already told at ep 381.',
+      note: 'Per the episode’s own title, about Binks’ Sake as the song linking past and present: Yorki’s illness, the crew splitting up, and his farewell request that Brook send them off with their song, distinct from the poisoning and Tone Dial recording already told at ep 381. Chapter_487 tells it all, and names the song (#2013). No page has Brook playing or Yorki laughing as they part, so neither is told.',
     },
     381: {
       source: 'https://onepiece.fandom.com/wiki/Episode_381',
@@ -1707,7 +1707,7 @@ export const CHRONICLE_SOURCES = {
     },
     377: {
       source: 'https://onepiece.fandom.com/wiki/Episode_377',
-      note: 'Kuma draws all the pain out of Luffy’s body into a bubble; Zoro takes it in his place, resolving within this episode’s Long Summary (“nothing happened”).',
+      note: 'Kuma draws all the pain out of Luffy’s body into a bubble; Zoro takes it in his place, resolving within this episode’s Long Summary (“nothing happened”). Zoro’s cut does wound him: Episode_377, and Chapter_485 for the shoulder (#2013). Chapter 485 tells it all.',
     },
     405: {
       source: 'https://onepiece.fandom.com/wiki/Episode_405',

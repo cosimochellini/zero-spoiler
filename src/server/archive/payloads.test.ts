@@ -773,17 +773,18 @@ describe('a faction label', () => {
     )
     // Three reasons. The sweep's bookmarks fall outside the short stretch an
     // open eater stands in Baroque Works, the Bliking Pirates, Galley-La, the
-    // laboratory, God's Army or Ohara's scholars, in both units: their eaters'
-    // next entries tag them otherwise. No open eater ever stands in the East
-    // Blue's crews, the rebel army, the giants' crew, the Nefertari family, the
-    // duck squad, the salvagers' of Jaya and their alliance, the White Berets,
-    // the Shandia, the Franky Family, Tom's Workers, the Roger Pirates, the
-    // Five Elders, the Red Hair Pirates, the Rosy Life Riders, the World
-    // Nobles, the Maelstrom Spider Pirates, the Dadan Family, Bluejam's crew or
-    // Urouge's, so the fruit album never groups them. Ace's old crew is his
-    // second tag, Drake is Kaido's man when his fruit opens, and Apoo has none filed.
-    // The Supernovas are a body no affiliation tags, being one is no
-    // allegiance. A faction added to this list needs a reason.
+    // laboratory, God's Army, Ohara's scholars or the Rumbar Pirates, in both
+    // units: their eaters' next entries tag them otherwise. No open eater ever
+    // stands in the East Blue's crews, the rebel army, the giants' crew, the
+    // Nefertari family, the duck squad, the salvagers' of Jaya and their
+    // alliance, the White Berets, the Shandia, the Franky Family, Tom's
+    // Workers, the Rolling Pirates, the Victims' Association of Thriller Bark,
+    // the Roger Pirates, the Five Elders, the Red Hair Pirates, the Rosy Life
+    // Riders, the World Nobles, the Maelstrom Spider Pirates, the Dadan Family,
+    // Bluejam's crew or Urouge's, so the fruit album never groups them. Ace's
+    // old crew is his second tag, Drake is Kaido's man when his fruit opens,
+    // and Apoo has none filed. The Supernovas are a body no affiliation tags,
+    // being one is no allegiance. A faction added to this list needs a reason.
     expect(new Set(missed.map(({ faction }) => faction))).toStrictEqual(
       new Set([
         'alabasta-rebel-army',
@@ -809,7 +810,9 @@ describe('a faction label', () => {
         'punk-hazard-laboratory',
         'red-hair-pirates',
         'roger-pirates',
+        'rolling-pirates',
         'rosy-life-riders',
+        'rumbar-pirates',
         'saruyama-alliance',
         'scholars-of-ohara',
         'shandia',
@@ -817,6 +820,7 @@ describe('a faction label', () => {
         'spade-pirates',
         'super-spot-billed-duck-squad',
         'supernovae',
+        'thriller-bark-victims-association',
         'toms-workers',
         'usopp-pirates',
         'white-berets',

@@ -1214,11 +1214,12 @@ export const eastBlueChronicles = {
     },
     {
       episode: 377,
+      chapter: 485,
       value: {
         title: { it: 'Non è successo niente', en: 'Nothing happened' },
         body: {
-          it: 'Thriller Bark è finita e la ciurma giace priva di sensi tra le rovine quando un membro della Flotta dei Sette, [[bartholomew-kuma|Orso Bartholomew]], viene a prendere la testa di [[monkey-d-luffy|Rufy]]. Zoro, che a stento sta in piedi, non riesce a scalfirlo. Allora offre la propria testa al posto di quella e chiede che il capitano sia risparmiato. Orso risponde con un patto: estrae tutto il dolore dal corpo di Rufy in un’unica bolla tremolante, e Zoro ci entra. Quando [[sanji|Sanji]] lo trova all’alba, è in una radura, inzuppato del proprio sangue, ancora in piedi. Gli chiede che cosa è successo. Zoro risponde: niente. Non è successo niente.',
-          en: 'Thriller Bark is over, and the crew lies unconscious among the ruins when a Warlord of the Sea, [[bartholomew-kuma|Bartholomew Kuma]], comes for [[monkey-d-luffy|Luffy]]’s head. Zoro, barely able to stand, cannot scratch him. So he offers his own head instead and asks that the captain be spared. Kuma answers with a bargain: he draws all the pain out of Luffy’s body into a single quivering bubble, and Zoro walks into it. When [[sanji|Sanji]] finds him at dawn he is in a clearing, drenched in his own blood, still on his feet. Asked what happened, Zoro says: nothing. Nothing happened.',
+          it: 'Thriller Bark è finita e la ciurma giace priva di sensi tra le rovine quando un membro della Flotta dei Sette, [[bartholomew-kuma|Orso Bartholomew]], viene a prendere la testa di [[monkey-d-luffy|Rufy]]. Zoro, che a stento sta in piedi, gli ferisce una spalla e sotto trova il metallo, ma non riesce a fermarlo. Allora offre la propria testa al posto di quella e chiede che il capitano sia risparmiato. Orso risponde con un patto: estrae tutto il dolore dal corpo di Rufy in un’unica bolla tremolante, e Zoro ci entra. Quando [[sanji|Sanji]] lo trova all’alba, è in una radura, inzuppato del proprio sangue, ancora in piedi. Gli chiede che cosa è successo. Zoro risponde: niente. Non è successo niente.',
+          en: 'Thriller Bark is over, and the crew lies unconscious among the ruins when a Warlord of the Sea, [[bartholomew-kuma|Bartholomew Kuma]], comes for [[monkey-d-luffy|Luffy]]’s head. Zoro, barely able to stand, cuts his shoulder and finds metal underneath, but cannot stop him. So he offers his own head instead and asks that the captain be spared. Kuma answers with a bargain: he draws all the pain out of Luffy’s body into a single quivering bubble, and Zoro walks into it. When [[sanji|Sanji]] finds him at dawn he is in a clearing, drenched in his own blood, still on his feet. Asked what happened, Zoro says: nothing. Nothing happened.',
         },
       },
     },
