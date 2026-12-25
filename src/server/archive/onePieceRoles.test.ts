@@ -759,8 +759,8 @@ const ROLES: { changes: Change[]; id: string }[] = [
         episode: 980,
         chapter: 976,
         from: role(
-          'Uomo-pesce, ex membro della Flotta dei Sette',
-          'Fish-man, former Warlord',
+          'Ex capitano dei Pirati del Sole',
+          'Former captain of the Sun Pirates',
         ),
         to: role('Timoniere', 'Helmsman'),
       },

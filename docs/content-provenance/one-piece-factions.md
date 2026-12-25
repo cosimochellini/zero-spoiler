@@ -7,7 +7,8 @@ saga adds its own (#2009 to #2019),
 [the Skypiea saga](one-piece-factions-skypiea.md),
 [the Water Seven saga](one-piece-factions-water-seven.md),
 [the Thriller Bark saga](one-piece-factions-thriller-bark.md),
-[the Summit War saga](one-piece-factions-summit-war.md) and
+[the Summit War saga](one-piece-factions-summit-war.md),
+[the Fish-Man Island saga](one-piece-factions-fish-man-island.md) and
 [the Dressrosa saga](one-piece-factions-dressrosa.md) among them. They were
 every group of `src/i18n/dictionaries/one-piece/factions.ts` but `independent`.
 Read through the English One Piece MediaWiki API at the revisions linked below,
@@ -469,8 +470,9 @@ and 0.
 
 ### Big Mom Pirates
 
-At the end of the anime 16 current and 1 former; of the manga (chapter 1172) 16
-and 1.
+With Bobbin, of
+[the Fish-Man Island saga](one-piece-factions-fish-man-island.md), at the end of
+the anime 17 current and 1 former; of the manga (chapter 1172) 17 and 1.
 
 | Member              | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | ------------------- | -------------: | --------------: | -------------: | --------------: |
@@ -665,7 +667,7 @@ faction's list is short, except where its saga's issue has landed:
 | Whitebeard Pirates                 | Kozuki Oden                                                                                        |
 | Cipher Pol 0                       | Guernica, Maha, Stussy                                                                             |
 | Revolutionary Army                 | Ginny                                                                                              |
-| Big Mom Pirates                    | Bobbin, Charlotte Flampe, Charlotte Nusstorte, Napoleon, Prometheus, Randolph, Zeus                |
+| Big Mom Pirates                    | Charlotte Flampe, Charlotte Nusstorte, Napoleon, Prometheus, Randolph, Zeus                        |
 | Beasts Pirates                     | Alpacaman, Babanuki, Bao Huang, Daifugo, Dobon, Fuga, Hatcha, Holdem, Sheepshead, Solitaire, Speed |
 | Kozuki family                      | Komurasaki, Kozuki Hiyori                                                                          |
 | Ninja-Pirate-Mink-Samurai Alliance | Hyogoro                                                                                            |
