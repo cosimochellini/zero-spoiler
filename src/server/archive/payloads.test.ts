@@ -773,13 +773,14 @@ describe('a faction label', () => {
     )
     // Three reasons. The sweep's bookmarks fall outside the short stretch an
     // open eater stands in Baroque Works, the Bliking Pirates, Galley-La, the
-    // laboratory or God's Army, in both units: their eaters' next entries tag
-    // them otherwise. No open eater ever stands in the East Blue's crews, the
-    // rebel army, the giants' crew, the Nefertari family, the duck squad, the
-    // salvagers' of Jaya and their alliance, the White Berets, the Shandia,
-    // the Roger Pirates, the Five Elders or the Red Hair Pirates, so the fruit
-    // album never groups them. The Supernovas are a body no affiliation tags,
-    // being one is no allegiance. A faction added to this list needs a reason.
+    // laboratory, God's Army or Ohara's scholars, in both units: their eaters'
+    // next entries tag them otherwise. No open eater ever stands in the East
+    // Blue's crews, the rebel army, the giants' crew, the Nefertari family, the
+    // duck squad, the salvagers' of Jaya and their alliance, the White Berets,
+    // the Shandia, the Franky Family, Tom's Workers, the Roger Pirates, the
+    // Five Elders or the Red Hair Pirates, so the fruit album never groups
+    // them. The Supernovas are a body no affiliation tags, being one is no
+    // allegiance. A faction added to this list needs a reason.
     expect(new Set(missed.map(({ faction }) => faction))).toStrictEqual(
       new Set([
         'alabasta-rebel-army',
@@ -789,6 +790,7 @@ describe('a faction label', () => {
         'black-cat-pirates',
         'bliking-pirates',
         'five-elders',
+        'franky-family',
         'galley-la',
         'giant-warrior-pirates',
         'gods-army',
@@ -799,10 +801,12 @@ describe('a faction label', () => {
         'red-hair-pirates',
         'roger-pirates',
         'saruyama-alliance',
+        'scholars-of-ohara',
         'shandia',
         'shoujou-pirates',
         'super-spot-billed-duck-squad',
         'supernovae',
+        'toms-workers',
         'usopp-pirates',
         'white-berets',
       ]),

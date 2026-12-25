@@ -2,6 +2,7 @@ import { ALABASTA_CREWS } from './alabasta.factions'
 import { EAST_BLUE_GROUPS } from './east-blue.factions'
 import type { OnePieceEntity } from './saga'
 import { SKYPIEA_GROUPS } from './skypiea.factions'
+import { WATER_SEVEN_GROUPS } from './water-seven.factions'
 
 /**
  * One Piece's factions (#2006): one record per group of
@@ -226,6 +227,7 @@ export const WATER_SEVEN_FACTIONS: OnePieceEntity[] = [
     },
     visual: { art: 'revolutionary-army', tint: 'green' },
   },
+  ...WATER_SEVEN_GROUPS,
 ]
 
 /** Met on Thriller Bark. */
