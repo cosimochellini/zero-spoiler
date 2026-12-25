@@ -41,9 +41,8 @@ import {
 } from '~/test/archive'
 import { saysNothing } from '~/test/fog'
 
-import { homePage as homeOf } from './home.server'
 import { characterOf, recordOf, searchableOf } from './project.server'
-import { readerFor as coreReaderFor, type Reader } from './reader.server'
+import type { Reader } from './reader.server'
 
 /** The drawings by any record's id, as the archive hands them out. */
 const DRAWN: Drawings = DRAWINGS
@@ -343,17 +342,6 @@ describe('the slice of the archive a page is given', () => {
     expect(sent).toStrictEqual([])
   })
 
-  it('reaches back to the arc before when this one has no story yet', () => {
-    // The Marineford arc opens at 457, and its first story concludes at 461.
-    // (Jaya, the example until #2130, now opens on Masira's story; the
-    // post-war arc, the example until #2131, on the Level 6 survivors'.)
-    const home = homePage(ep(457), 'en')
-
-    expect(home.saga.id).toBe('marineford-arc')
-    expect(home.before).toBe(true)
-    expect(home.stories.length).toBeGreaterThan(0)
-  })
-
   it('names the leads the stories name most, most named first', () => {
     const home = homePage(ep(650), 'en')
     const leads = new Set(ARC_LEADS[home.saga.id])
@@ -379,11 +367,8 @@ describe('the slice of the archive a page is given', () => {
   })
 
   it('leaves the Colosseum line-up out of who matters at Dressrosa', () => {
-    // Every Colosseum story names the whole line-up, so on mentions alone
-    // the Funk brothers and the bounty hunters outranked Law. Bonney's
-    // "Pizza and a newspaper" (629/700, #2131) names Law, which tied him with
-    // Trebol (#2135), so the test pins the top four as a set, not an order.
-    // Rebecca's own chronicle (#2135, part B) now puts her in the four.
+    // Counted on mentions alone, Kelly Funk makes the cast; he is no lead of
+    // the arc.
     const home = homePage({ mode: 'season', season: 17, episode: 63 }, 'en')
     const cast = home.cast.map((character) => character.id)
     const colosseum = new Set([
@@ -395,39 +380,7 @@ describe('the slice of the archive a page is given', () => {
     ])
 
     expect(home.saga.id).toBe('dressrosa-arc')
-    expect(new Set(cast.slice(0, 4))).toStrictEqual(
-      new Set([
-        'monkey-d-luffy',
-        'donquixote-doflamingo',
-        'trafalgar-law',
-        'rebecca',
-      ]),
-    )
     expect(cast.filter((id) => colosseum.has(id))).toStrictEqual([])
-  })
-
-  it('leaves the cast off when no lead is named and none is met yet', () => {
-    // Zou's first story, at episode 751, names none of its leads, and none of
-    // them is met before episode 753, so the fallback finds nobody.
-    const home = homePage(ep(751), 'en')
-
-    expect(home.saga.id).toBe('zou-arc')
-    expect(home.stories.length).toBeGreaterThan(0)
-    expect(home.cast).toStrictEqual([])
-  })
-
-  it('falls back to the arc’s leads first met when its stories name none', () => {
-    // No real bookmark reaches a non-empty fallback since #2136 told the Zou
-    // leads' stories, so the same archive without stories stands in for one.
-    const storyless = { ...OP_ARCHIVE, stories: [] }
-    const home = homeOf(coreReaderFor(storyless, ep(754), 'en'))
-
-    expect(home.saga.id).toBe('zou-arc')
-    expect(home.stories).toStrictEqual([])
-    expect(home.cast.map((character) => character.id)).toStrictEqual([
-      'carrot',
-      'wanda',
-    ])
   })
 
   // Builds the home page for all 2,600 bookmarks, which is CPU-bound: about

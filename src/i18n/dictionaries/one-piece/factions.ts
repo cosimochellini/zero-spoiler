@@ -1,5 +1,5 @@
 import type { Locale } from '~/i18n/locales'
-import type { Faction } from '~/lib/view/records'
+import type { Faction } from '~/lib/view/faction'
 
 /**
  * The label of every faction an affiliation entry can tag, in
@@ -17,6 +17,7 @@ export const FACTION_LABELS: Record<Locale, Record<Faction, string>> = {
     'emperors': 'Emperors',
     'warlords': 'Seven Warlords of the Sea',
     'marines': 'Marines',
+    'sword': 'SWORD',
     'world-government': 'World Government',
     'five-elders': 'Five Elders',
     'cp9': 'Cipher Pol 9',
@@ -25,7 +26,13 @@ export const FACTION_LABELS: Record<Locale, Record<Faction, string>> = {
     'revolutionary-army': 'Revolutionary Army',
     'baroque-works': 'Baroque Works',
     'alvida-pirates': 'Alvida Pirates',
+    'usopp-pirates': 'Usopp Pirates',
+    'black-cat-pirates': 'Black Cat Pirates',
+    'krieg-pirates': 'Krieg Pirates',
+    'arlong-pirates': 'Arlong Pirates',
+    'roger-pirates': 'Roger Pirates',
     'buggy-pirates': 'Buggy Pirates',
+    'buggys-delivery': 'Buggy’s Delivery',
     'cross-guild': 'Cross Guild',
     'red-hair-pirates': 'Red Hair Pirates',
     'whitebeard-pirates': 'Whitebeard Pirates',
@@ -59,6 +66,7 @@ export const FACTION_LABELS: Record<Locale, Record<Faction, string>> = {
     'emperors': 'Imperatori',
     'warlords': 'Flotta dei Sette',
     'marines': 'Marina',
+    'sword': 'SWORD',
     'world-government': 'Governo Mondiale',
     'five-elders': 'Cinque Astri di Saggezza',
     'cp9': 'Cipher Pol 9',
@@ -67,7 +75,13 @@ export const FACTION_LABELS: Record<Locale, Record<Faction, string>> = {
     'revolutionary-army': 'Armata Rivoluzionaria',
     'baroque-works': 'Baroque Works',
     'alvida-pirates': 'Pirati di Alvida',
+    'usopp-pirates': 'Pirati di Usop',
+    'black-cat-pirates': 'Pirati del Gatto Nero',
+    'krieg-pirates': 'Pirati di Creek',
+    'arlong-pirates': 'Pirati di Arlong',
+    'roger-pirates': 'Pirati di Roger',
     'buggy-pirates': 'Pirati di Bagy',
+    'buggys-delivery': 'Bagy’s Delivery',
     'cross-guild': 'Cross Guild',
     'red-hair-pirates': 'Pirati del Rosso',
     'whitebeard-pirates': 'Pirati di Barbabianca',

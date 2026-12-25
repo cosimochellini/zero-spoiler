@@ -866,7 +866,8 @@ alone opens the pages (#2022); its rulings are in
 every group but `independent`: the first 31 (#2006), with
 [an inventory](content-provenance/one-piece-factions.md) of their own, and each
 saga's in `<saga>.factions.ts`, as
-[the Alabasta saga's](content-provenance/one-piece-factions-alabasta.md)
+[the East Blue's](content-provenance/one-piece-factions-east-blue.md) (#2009)
+and [the Alabasta saga's](content-provenance/one-piece-factions-alabasta.md)
 (#2010). It opens no page until #2008. Filing and opening are separate: a series
 lists `faction` in its `kinds` with its first record, and
 `features.factionPages` opens `/{series}/{locale}/factions` and
@@ -1258,17 +1259,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                     | Count                                                   |
 | ------------------------- | ------------------------------------------------------- |
-| Records                   | 785                                                     |
+| Records                   | 792                                                     |
 | Characters                | 539                                                     |
 | Devil fruits              | 128                                                     |
-| Factions                  | 39                                                      |
+| Factions                  | 46                                                      |
 | Bodies of power           | 15, with 119 seats                                      |
 | Arcs, places, ships       | 34 · 43 · 2                                             |
 | Saga modules              | 12, plus one for the devil fruits                       |
-| Line drawings             | 785, one per record, plus 449 redrawings of 251 records |
-| Chronicle stories         | 1923, for 353 characters                                |
-| Dated timelines           | 2932                                                    |
-| Affiliation steps         | 877                                                     |
+| Line drawings             | 792, one per record, plus 451 redrawings of 253 records |
+| Chronicle stories         | 1924, for 353 characters                                |
+| Dated timelines           | 2946                                                    |
+| Affiliation steps         | 895                                                     |
 | Status steps              | 941                                                     |
 | Origins that link a place | 120                                                     |
 | Later visits to places    | 14                                                      |
@@ -1302,7 +1303,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Saga modules           | 6                                                                                       |
 | Line drawings          | 478, one per record and 6 for the seasons' headings, plus 304 redrawings of 216 records |
 | Chronicle stories      | 2792, for 318 characters                                                                |
-| Dated timelines        | 1665                                                                                    |
+| Dated timelines        | 1666                                                                                    |
 | Affiliation steps      | 407                                                                                     |
 | Status steps           | 649                                                                                     |
 | Later visits to places | 50                                                                                      |

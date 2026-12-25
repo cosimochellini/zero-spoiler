@@ -1,3 +1,10 @@
+import type { Bookmark } from '~/lib/progress/episode'
+import type { RecordImages } from '~/lib/seo/socialImage'
+import type { ChartPoint } from '~/lib/view/chart'
+import type { Debuted } from '~/lib/view/debut'
+import type { CharacterFacts } from '~/lib/view/facts'
+import type { FillerAhead } from '~/lib/view/filler'
+
 /**
  * What a page is allowed to know about a record.
  *
@@ -15,13 +22,7 @@
  * a live module edge and put the archive back in the bundle. Declaring it
  * here means no client module ever has cause to name `~/data` at all.
  */
-
-import type { Bookmark } from '~/lib/progress/episode'
-import type { RecordImages } from '~/lib/seo/socialImage'
-import type { ChartPoint } from '~/lib/view/chart'
-import type { Debuted } from '~/lib/view/debut'
-import type { CharacterFacts } from '~/lib/view/facts'
-import type { FillerAhead } from '~/lib/view/filler'
+import type { Faction } from './faction'
 
 /** The ink a stroke takes. Structurally `Role` from `~/data/art/stroke`. */
 export type StrokeRole = 'accent' | 'ambient' | 'soft'
@@ -86,62 +87,6 @@ export type CharacterStatus =
   | 'missing'
   | 'presumed-dead'
   | 'unknown'
-
-/**
- * Who a character stands with, as a group the pages can sort by: the closed
- * vocabulary behind the prose of an affiliation entry, which says the same
- * thing in its own words, and the id of a body of power (`PowerBody`). The
- * labels live on the server (`~/i18n/dictionaries/one-piece/factions`) and
- * reach a page with the fruit album's groups and the power page's bodies only.
- *
- * A group has an id when the story names it and a filed character belongs to
- * it, or when it is a body of power. A fruit eater in none of them is
- * `independent`, which never sits next to another id: a crew not filed, a
- * former member, a prisoner, a vague line. A tag is never more specific than
- * the prose of its entry: Teach's "Former Warlord" is
- * `independent`, even though the reader knows his crew.
- */
-export type Faction =
-  | 'alabasta-kingdom'
-  | 'alabasta-rebel-army'
-  | 'alvida-pirates'
-  | 'baroque-works'
-  | 'beasts-pirates'
-  | 'big-mom-pirates'
-  | 'black-drum-kingdom'
-  | 'blackbeard-pirates'
-  | 'bliking-pirates'
-  | 'buggy-pirates'
-  | 'cp0'
-  | 'cp9'
-  | 'cross-guild'
-  | 'donquixote-pirates'
-  | 'drum-kingdom'
-  | 'emperors'
-  | 'five-elders'
-  | 'galley-la'
-  | 'giant-warrior-pirates'
-  | 'independent'
-  | 'knights-of-god'
-  | 'kozuki-family'
-  | 'kuja-pirates'
-  | 'kurozumi-family'
-  | 'marines'
-  | 'nefertari-family'
-  | 'nine-red-scabbards'
-  | 'ninja-pirate-mink-samurai-alliance'
-  | 'punk-hazard-laboratory'
-  | 'red-hair-pirates'
-  | 'revolutionary-army'
-  | 'straw-hat-grand-fleet'
-  | 'straw-hat-pirates'
-  | 'super-spot-billed-duck-squad'
-  | 'supernovae'
-  | 'thriller-bark-pirates'
-  | 'tontatta'
-  | 'warlords'
-  | 'whitebeard-pirates'
-  | 'world-government'
 
 /**
  * Which of the three kinds a devil fruit is. Declared here rather than in

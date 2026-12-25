@@ -38,6 +38,8 @@ export const TITLES = {
     // No page of its own: the island's page describes the laboratory.
     'punk-hazard-laboratory': 'Punk Hazard',
     'supernovae': 'Super Rookie',
+    // The East Blue saga's (#2009): the wiki's apostrophe is straight.
+    'buggys-delivery': "Buggy's Delivery",
     // The Alabasta saga's (#2010). The rebels have no page of their own: the
     // rebellion's tells of them.
     'alabasta-rebel-army': 'Operation Utopia',

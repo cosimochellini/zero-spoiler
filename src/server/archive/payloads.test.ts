@@ -774,24 +774,30 @@ describe('a faction label', () => {
     // Three reasons. The sweep's bookmarks fall outside the short stretch an
     // open eater stands in Baroque Works, the Bliking Pirates, Galley-La or
     // the laboratory, in both units: their eaters' next entries tag them
-    // otherwise. No eater ever stands in the rebel army, the Alvida Pirates,
-    // the giants' crew, the Nefertari family, the duck squad, the Five Elders
-    // or the Red Hair Pirates. The Supernovas are a body no affiliation tags,
-    // being one is no allegiance. A faction added to this list needs a reason.
+    // otherwise. No open eater ever stands in the East Blue's crews, the Roger
+    // Pirates, the rebel army, the giants' crew, the Nefertari family, the duck
+    // squad, the Five Elders or the Red Hair Pirates. The Supernovas are a body
+    // no affiliation tags, being one is no allegiance. A faction added to this
+    // list needs a reason.
     expect(new Set(missed.map(({ faction }) => faction))).toStrictEqual(
       new Set([
         'alabasta-rebel-army',
         'alvida-pirates',
+        'arlong-pirates',
         'baroque-works',
+        'black-cat-pirates',
         'bliking-pirates',
         'five-elders',
         'galley-la',
         'giant-warrior-pirates',
+        'krieg-pirates',
         'nefertari-family',
         'punk-hazard-laboratory',
         'red-hair-pirates',
+        'roger-pirates',
         'super-spot-billed-duck-squad',
         'supernovae',
+        'usopp-pirates',
       ]),
     )
   })
