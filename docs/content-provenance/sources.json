@@ -18902,16 +18902,6 @@
       "contentSha256": "1e208fb8350f145bacf5029e973869139600329c2a6522f83a19b721f1b642a7",
       "locale": "en"
     },
-    "en-Royal_Guard.json": {
-      "locale": "en",
-      "title": "Royal Guard",
-      "revision": 2134841,
-      "revisionDate": "2026-10-07T02:52:59Z",
-      "url": "https://onepiece.fandom.com/wiki/Royal_Guard",
-      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2134841",
-      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2134841",
-      "contentSha256": "1908a240fee39900c97a2a116adeb1277c5395265a19f4bdff234d937dc66735"
-    },
     "en-Rosy_Life_Riders.json": {
       "locale": "en",
       "title": "Rosy Life Riders",
@@ -18921,6 +18911,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2139230",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2139230",
       "contentSha256": "c230c105872c008046101570163229130ea426e98ee336410679bc6d0ece7662"
+    },
+    "en-Royal_Guard.json": {
+      "locale": "en",
+      "title": "Royal Guard",
+      "revision": 2134841,
+      "revisionDate": "2026-10-07T02:52:59Z",
+      "url": "https://onepiece.fandom.com/wiki/Royal_Guard",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2134841",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2134841",
+      "contentSha256": "1908a240fee39900c97a2a116adeb1277c5395265a19f4bdff234d937dc66735"
     },
     "en-Rumbar_Pirates.json": {
       "locale": "en",
