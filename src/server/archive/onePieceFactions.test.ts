@@ -22,6 +22,7 @@ import {
   readerOf,
   type SagaFactionPins,
 } from '~/test/factionMembers'
+import { FISH_MAN_ISLAND_FACTIONS } from '~/test/fishManIslandFactions'
 import { bookmarkAt } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 import { SKYPIEA_FACTIONS } from '~/test/skypieaFactions'
@@ -84,6 +85,7 @@ const SAGAS: SagaFactionPins[] = [
   WATER_SEVEN_FACTIONS,
   THRILLER_BARK_FACTIONS,
   SUMMIT_WAR_FACTIONS,
+  FISH_MAN_ISLAND_FACTIONS,
 ]
 
 const GATES = [...FIRST_GATES, ...SAGAS.flatMap(({ gates }) => gates)]

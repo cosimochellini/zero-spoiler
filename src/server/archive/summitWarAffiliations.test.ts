@@ -13,7 +13,8 @@ import { loadedSeries } from '~/test/series'
  * Every affiliation and role step, from the first to the last, of the
  * characters whose line or group #2014 dates, corrects or renames: the scene
  * in each medium and the line it tells, in Italian and English. Who is in
- * which group is pinned in `./onePieceFactions.test`.
+ * which group is pinned in `./onePieceFactions.test`. Jinbe’s line, which
+ * #2015 goes on with, is in `./fishManIslandAffiliations.test`.
  */
 
 const { archive } = loadedSeries('one-piece')
@@ -63,15 +64,6 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
         'Ex membro della Flotta dei Sette; Pirate Kuja; Tribù Kuja',
         'Former Warlord; Kuja Pirates; Kuja tribe',
       ],
-    ],
-  ],
-  [
-    'jinbe',
-    'affiliation',
-    [
-      [430, 528, 'Flotta dei Sette', 'Seven Warlords of the Sea'],
-      [466, 557, 'Ex membro della Flotta dei Sette', 'Former Warlord'],
-      [980, 976, 'Pirati di Cappello di Paglia', 'Straw Hat Pirates'],
     ],
   ],
   [
@@ -941,25 +933,6 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
     [[95, 159, 'Comandante di divisione', 'Division commander']],
   ],
   ['crocus', 'role', [[62, 105, 'Guardiano del faro', 'Lighthouse keeper']]],
-  [
-    'jinbe',
-    'role',
-    [
-      [
-        430,
-        528,
-        'Uomo-pesce della Flotta dei Sette',
-        'Fish-man of the Seven Warlords',
-      ],
-      [
-        466,
-        557,
-        'Uomo-pesce, ex membro della Flotta dei Sette',
-        'Fish-man, former Warlord',
-      ],
-      [980, 976, 'Timoniere', 'Helmsman'],
-    ],
-  ],
   [
     'vista',
     'role',
