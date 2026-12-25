@@ -779,9 +779,10 @@ describe('a faction label', () => {
     // Nefertari family, the duck squad, the salvagers' of Jaya and their
     // alliance, the White Berets, the Shandia, the Franky Family, Tom's
     // Workers, the Rolling Pirates, the Victims' Association of Thriller Bark,
-    // the Roger Pirates, the Five Elders or the Red Hair Pirates, so the fruit
-    // album never groups them. The Supernovas are a body no affiliation tags,
-    // being one is no allegiance. A faction added to this list needs a reason.
+    // the New Fish-Man Pirates, the Ryugu Kingdom, the Sun Pirates, the Roger
+    // Pirates, the Five Elders or the Red Hair Pirates, so the fruit album
+    // never groups them. The Supernovas are a body no affiliation tags, being
+    // one is no allegiance. A faction added to this list needs a reason.
     expect(new Set(missed.map(({ faction }) => faction))).toStrictEqual(
       new Set([
         'alabasta-rebel-army',
@@ -798,15 +799,18 @@ describe('a faction label', () => {
         'krieg-pirates',
         'masira-pirates',
         'nefertari-family',
+        'new-fish-man-pirates',
         'punk-hazard-laboratory',
         'red-hair-pirates',
         'roger-pirates',
         'rolling-pirates',
         'rumbar-pirates',
+        'ryugu-kingdom',
         'saruyama-alliance',
         'scholars-of-ohara',
         'shandia',
         'shoujou-pirates',
+        'sun-pirates',
         'super-spot-billed-duck-squad',
         'supernovae',
         'thriller-bark-victims-association',
