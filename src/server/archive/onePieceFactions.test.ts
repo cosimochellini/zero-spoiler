@@ -121,7 +121,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['jinbe', [980], [976]],
   ],
   'buggy-pirates': [
-    ['buggy', [5, 1083], [9, 1056]],
+    ['buggy', [5], [9]],
     ['alvida', [47], [98]],
     ['mr-3', [512], [593]],
   ],
@@ -466,6 +466,13 @@ describe('the factions of One Piece', () => {
       off: 'warlords',
       gates: [bookmarkAt('episode', 64), bookmarkAt('chapter', 107)],
       last: [bookmarkAt('episode', 91), bookmarkAt('chapter', 154)],
+    },
+    {
+      id: 'kujaku',
+      on: 'sword',
+      off: 'marines',
+      gates: [bookmarkAt('episode', 957), bookmarkAt('chapter', 956)],
+      last: [bookmarkAt('episode', 1112), bookmarkAt('chapter', 1079)],
     },
   ])('cover $id on $on, never on $off', ({ gates, id, last, off, on }) => {
     for (const bookmark of [null, ...gates, ...last]) {

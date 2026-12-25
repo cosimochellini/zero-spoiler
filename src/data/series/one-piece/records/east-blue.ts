@@ -1,11 +1,43 @@
 import { eastBlueChronicles } from './east-blue.chronicle'
 import { eastBlueRelationships } from './east-blue.relationships'
-import type { OnePieceSaga } from './saga'
+import type { OnePieceAffiliation, OnePieceSaga } from './saga'
 
 /**
  * East Blue, episodes 1 to 61: the weakest sea, one crew member per island,
  * and the port the whole route is measured from.
  */
+
+/**
+ * The later steps Buggy's crew shares: the feast of his company in chapter 803
+ * and episode 752, and the Cross Guild, whose table they follow him to in
+ * chapter 1058 and episode 1086. The crew keeps its own tag inside both.
+ */
+const BUGGY_CREW_LATER: OnePieceAffiliation[] = [
+  {
+    episode: 752,
+    chapter: 803,
+    factions: ['buggy-pirates', 'buggys-delivery'],
+    value: {
+      it: 'Pirati di Bagy; Bagy’s Delivery',
+      en: 'Buggy Pirates; Buggy’s Delivery',
+    },
+  },
+  {
+    episode: 1086,
+    chapter: 1058,
+    factions: ['cross-guild', 'buggy-pirates'],
+    value: {
+      it: 'Cross Guild, con la ciurma di Bagy',
+      en: 'Cross Guild, with Buggy’s crew',
+    },
+  },
+]
+
+/** Arlong and his officers after chapter 492 and episode 387. */
+const ARRESTED = {
+  it: 'Sconfitto, in arresto dalla Marina',
+  en: 'Defeated, under Marine arrest',
+}
 
 const STRAW_HATS = {
   it: 'Pirati di Cappello di Paglia',
@@ -1137,21 +1169,28 @@ export const eastBlue: OnePieceSaga = {
         {
           episode: 3,
           chapter: 7,
+          factions: ['marines'],
           value: { it: 'Marina, recluta', en: 'Marines, recruit' },
         },
         {
           episode: 314,
+          chapter: 432,
+          factions: ['marines'],
           value: {
             it: 'Marina, sergente maggiore',
             en: 'Marines, sergeant major',
           },
         },
         {
-          episode: 880,
+          episode: 879,
+          chapter: 903,
+          factions: ['marines'],
           value: { it: 'Marina, capitano', en: 'Marines, captain' },
         },
         {
           episode: 1113,
+          chapter: 1080,
+          factions: ['marines', 'sword'],
           value: {
             it: 'Marina, capitano, membro dello SWORD',
             en: 'Marines, captain, member of SWORD',
@@ -1199,6 +1238,7 @@ export const eastBlue: OnePieceSaga = {
             en: 'Allied with the Buggy Pirates',
           },
         },
+        ...BUGGY_CREW_LATER,
       ],
       epithet: [
         { episode: 1, value: { it: 'Mazza di Ferro', en: 'Iron Mace' } },
@@ -1218,6 +1258,16 @@ export const eastBlue: OnePieceSaga = {
         {
           episode: 1,
           chapter: 1,
+          value: {
+            it: 'Capitano pirata; Re dei Pirati',
+            en: 'Pirate captain; King of the Pirates',
+          },
+        },
+        // His crew has its name from the record of its first mate, Rayleigh.
+        {
+          episode: 398,
+          chapter: 504,
+          factions: ['roger-pirates'],
           value: {
             it: 'Pirati di Roger, capitano; Re dei Pirati',
             en: 'Roger Pirates, captain; King of the Pirates',
@@ -1302,7 +1352,12 @@ export const eastBlue: OnePieceSaga = {
             en: 'Pirate hunter on his own account',
           },
         },
-        { episode: 3, chapter: 6, value: STRAW_HATS },
+        {
+          episode: 3,
+          chapter: 6,
+          factions: ['straw-hat-pirates'],
+          value: STRAW_HATS,
+        },
       ],
       origin: [{ episode: 2, value: { it: 'East Blue', en: 'East Blue' } }],
       epithet: [
@@ -1352,6 +1407,8 @@ export const eastBlue: OnePieceSaga = {
         // cover story of chapter 83, adapted in episode 68.
         {
           episode: 68,
+          chapter: 83,
+          factions: ['marines'],
           value: { it: 'Marina, tuttofare', en: 'Marines, chore boy' },
         },
         // Chief petty officer (gunsō) in his infobox (chapter 432 p. 13,
@@ -1359,13 +1416,27 @@ export const eastBlue: OnePieceSaga = {
         {
           episode: 314,
           chapter: 432,
+          factions: ['marines'],
           value: { it: 'Marina, sergente', en: 'Marines, sergeant' },
         },
         {
-          episode: 880,
+          episode: 879,
+          chapter: 903,
+          factions: ['marines'],
           value: {
             it: 'Marina, capitano di corvetta',
             en: 'Marines, lieutenant commander',
+          },
+        },
+        // SWORD lands on Hachinosu in chapter 1080, which episode 1114 adapts, the
+        // pair of Hibari and Prince Grus.
+        {
+          episode: 1114,
+          chapter: 1080,
+          factions: ['marines', 'sword'],
+          value: {
+            it: 'Marina, capitano di corvetta, membro dello SWORD',
+            en: 'Marines, lieutenant commander, member of SWORD',
           },
         },
       ],
@@ -1418,6 +1489,8 @@ export const eastBlue: OnePieceSaga = {
       affiliation: [
         {
           episode: 2,
+          chapter: 4,
+          factions: ['marines'],
           value: {
             it: 'Marina, capitano della base di Sheltz Town',
             en: 'Marines, captain of the Shells Town base',
@@ -1425,6 +1498,7 @@ export const eastBlue: OnePieceSaga = {
         },
         {
           episode: 3,
+          chapter: 7,
           value: {
             it: 'Radiato dalla Marina, in arresto',
             en: 'Dismissed from the Marines, under arrest',
@@ -1470,6 +1544,7 @@ export const eastBlue: OnePieceSaga = {
         {
           episode: 4,
           chapter: 1,
+          factions: ['red-hair-pirates'],
           value: {
             it: 'Pirati del Rosso, capitano',
             en: 'Red Hair Pirates, captain',
@@ -1480,6 +1555,7 @@ export const eastBlue: OnePieceSaga = {
         {
           episode: 314,
           chapter: 432,
+          factions: ['red-hair-pirates', 'emperors'],
           value: {
             it: 'Pirati del Rosso, capitano; Imperatore',
             en: 'Red Hair Pirates, captain; Emperor',
@@ -1532,6 +1608,7 @@ export const eastBlue: OnePieceSaga = {
         {
           episode: 4,
           chapter: 1,
+          factions: ['red-hair-pirates'],
           value: {
             it: 'Pirati del Rosso, primo ufficiale',
             en: 'Red Hair Pirates, first mate',
@@ -1554,6 +1631,7 @@ export const eastBlue: OnePieceSaga = {
         {
           episode: 4,
           chapter: 1,
+          factions: ['red-hair-pirates'],
           value: { it: 'Pirati del Rosso', en: 'Red Hair Pirates' },
         },
       ],
@@ -1570,6 +1648,8 @@ export const eastBlue: OnePieceSaga = {
       affiliation: [
         {
           episode: 9,
+          chapter: 25,
+          factions: ['red-hair-pirates'],
           value: {
             it: 'Pirati del Rosso, tiratore scelto',
             en: 'Red Hair Pirates, sniper',
@@ -1648,14 +1728,24 @@ export const eastBlue: OnePieceSaga = {
             en: 'Buggy Pirates, captain; Seven Warlords',
           },
         },
+        // The feast of his company, in chapter 803 (p. 10-11) and episode 752.
+        {
+          episode: 752,
+          chapter: 803,
+          factions: ['buggy-pirates', 'warlords', 'buggys-delivery'],
+          value: {
+            it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; Flotta dei Sette',
+            en: 'Buggy Pirates, captain; Buggy’s Delivery, president; Seven Warlords',
+          },
+        },
         // The Warlord system is abolished at 957 (chapter 956).
         {
           episode: 957,
           chapter: 956,
-          factions: ['buggy-pirates'],
+          factions: ['buggy-pirates', 'buggys-delivery'],
           value: {
-            it: 'Pirati di Bagy, capitano; ex membro della Flotta dei Sette',
-            en: 'Buggy Pirates, captain; former Warlord',
+            it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; ex membro della Flotta dei Sette',
+            en: 'Buggy Pirates, captain; Buggy’s Delivery, president; former Warlord',
           },
         },
         // Named one of the new Four Emperors at 1080 (chapter 1053), and put
@@ -1663,17 +1753,20 @@ export const eastBlue: OnePieceSaga = {
         {
           episode: 1080,
           chapter: 1053,
-          factions: ['buggy-pirates', 'emperors'],
+          factions: ['buggy-pirates', 'buggys-delivery', 'emperors'],
           value: {
-            it: 'Pirati di Bagy, capitano; Imperatore',
-            en: 'Buggy Pirates, captain; Emperor',
+            it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; Imperatore',
+            en: 'Buggy Pirates, captain; Buggy’s Delivery, president; Emperor',
           },
         },
         {
           episode: 1083,
           chapter: 1056,
-          factions: ['cross-guild', 'emperors'],
-          value: { it: 'Cross Guild; Imperatore', en: 'Cross Guild; Emperor' },
+          factions: ['cross-guild', 'buggy-pirates', 'emperors'],
+          value: {
+            it: 'Pirati di Bagy, capitano; Cross Guild; Imperatore',
+            en: 'Buggy Pirates, captain; Cross Guild; Emperor',
+          },
         },
       ],
       epithet: [{ episode: 5, value: { it: 'Il Clown', en: 'the Clown' } }],
@@ -1756,8 +1849,33 @@ export const eastBlue: OnePieceSaga = {
           chapter: 9,
           value: { it: 'Ladra per conto suo', en: 'Thief on her own account' },
         },
+        // Arlong tells Zoro that she draws his maps, in chapter 71 and episode 31.
+        {
+          episode: 31,
+          chapter: 71,
+          factions: ['arlong-pirates'],
+          value: {
+            it: 'Pirati di Arlong, ufficiale e cartografa',
+            en: 'Arlong Pirates, officer and cartographer',
+          },
+        },
+        // She stabs the crew’s tattoo and asks Luffy for help, in chapter 81 and
+        // episode 37.
+        {
+          episode: 37,
+          chapter: 81,
+          value: {
+            it: 'Per conto suo, contro Arlong',
+            en: 'On her own, against Arlong',
+          },
+        },
         // She sails from Cocoyasi with them in chapter 95, episode 44.
-        { episode: 44, chapter: 95, value: STRAW_HATS },
+        {
+          episode: 44,
+          chapter: 95,
+          factions: ['straw-hat-pirates'],
+          value: STRAW_HATS,
+        },
       ],
       origin: [
         // Nojiko tells Usopp that Nami grew up in her house in chapter 71,
@@ -1794,11 +1912,14 @@ export const eastBlue: OnePieceSaga = {
       affiliation: [
         {
           episode: 6,
+          chapter: 21,
+          factions: ['buggy-pirates'],
           value: {
             it: 'Pirati di Bagy, domatore',
             en: 'Buggy Pirates, beast tamer',
           },
         },
+        ...BUGGY_CREW_LATER,
       ],
       epithet: [
         { episode: 6, value: { it: 'Il Domatore', en: 'Beast Tamer' } },
@@ -1839,18 +1960,14 @@ export const eastBlue: OnePieceSaga = {
       affiliation: [
         {
           episode: 6,
+          chapter: 21,
+          factions: ['buggy-pirates'],
           value: {
             it: 'Pirati di Bagy, leone di Moji',
             en: 'Buggy Pirates, Mohji’s lion',
           },
         },
-        {
-          episode: 1086,
-          value: {
-            it: 'Cross Guild, con la ciurma di Bagy',
-            en: 'Cross Guild, with Buggy’s crew',
-          },
-        },
+        ...BUGGY_CREW_LATER,
       ],
     },
     'cabaji': {
@@ -1865,11 +1982,14 @@ export const eastBlue: OnePieceSaga = {
       affiliation: [
         {
           episode: 7,
+          chapter: 21,
+          factions: ['buggy-pirates'],
           value: {
             it: 'Pirati di Bagy, capo di stato maggiore',
             en: 'Buggy Pirates, chief of staff',
           },
         },
+        ...BUGGY_CREW_LATER,
       ],
       epithet: [{ episode: 7, value: { it: 'L’Acrobata', en: 'the Acrobat' } }],
     },
@@ -1933,13 +2053,19 @@ export const eastBlue: OnePieceSaga = {
         {
           episode: 9,
           chapter: 23,
+          factions: ['usopp-pirates'],
           value: {
             it: 'Pirati di Usop, capitano',
             en: 'Usopp Pirates, captain',
           },
         },
         // Ch 41 / ep 17: the crew takes him aboard the Going Merry.
-        { episode: 17, chapter: 41, value: STRAW_HATS },
+        {
+          episode: 17,
+          chapter: 41,
+          factions: ['straw-hat-pirates'],
+          value: STRAW_HATS,
+        },
         // Ch 331 p. 16–19 / ep 235: he quits the crew over the Going Merry.
         {
           episode: 235,
@@ -1950,7 +2076,12 @@ export const eastBlue: OnePieceSaga = {
           },
         },
         // Ch 438 p. 15–18 / ep 323: he apologises and is taken back.
-        { episode: 323, chapter: 438, value: STRAW_HATS },
+        {
+          episode: 323,
+          chapter: 438,
+          factions: ['straw-hat-pirates'],
+          value: STRAW_HATS,
+        },
       ],
       origin: [
         {
@@ -2020,6 +2151,8 @@ export const eastBlue: OnePieceSaga = {
       affiliation: [
         {
           episode: 12,
+          chapter: 28,
+          factions: ['black-cat-pirates'],
           value: {
             it: 'Pirati del Gatto Nero, capitano, nascosto da maggiordomo',
             en: 'Black Cat Pirates, captain, hidden as a butler',
@@ -2027,6 +2160,7 @@ export const eastBlue: OnePieceSaga = {
         },
         {
           episode: 17,
+          chapter: 40,
           value: { it: 'Sconfitto, in fuga', en: 'Defeated, fled' },
         },
       ],
@@ -2050,6 +2184,8 @@ export const eastBlue: OnePieceSaga = {
       affiliation: [
         {
           episode: 10,
+          chapter: 26,
+          factions: ['black-cat-pirates'],
           value: { it: 'Pirati del Gatto Nero', en: 'Black Cat Pirates' },
         },
         // The two sources enlist him apart. The manga does it in the cover of
@@ -2060,12 +2196,14 @@ export const eastBlue: OnePieceSaga = {
           episode: 128,
           chapter: 172,
           source: 'chapter',
+          factions: ['marines'],
           value: { it: 'Marina', en: 'Marines' },
         },
         {
           episode: 128,
           chapter: 214,
           source: 'episode',
+          factions: ['marines'],
           value: { it: 'Marina', en: 'Marines' },
         },
       ],
@@ -2110,10 +2248,12 @@ export const eastBlue: OnePieceSaga = {
         {
           episode: 9,
           chapter: 23,
+          factions: ['usopp-pirates'],
           value: { it: 'Pirati di Usop', en: 'Usopp Pirates' },
         },
         {
           episode: 17,
+          chapter: 41,
           value: {
             it: 'Pirati di Usop, sciolti',
             en: 'Usopp Pirates, disbanded',
@@ -2147,6 +2287,8 @@ export const eastBlue: OnePieceSaga = {
       affiliation: [
         {
           episode: 13,
+          chapter: 32,
+          factions: ['black-cat-pirates'],
           value: {
             it: 'Pirati del Gatto Nero, guardia della nave',
             en: 'Black Cat Pirates, ship guard',
@@ -2175,6 +2317,8 @@ export const eastBlue: OnePieceSaga = {
       affiliation: [
         {
           episode: 13,
+          chapter: 32,
+          factions: ['black-cat-pirates'],
           value: {
             it: 'Pirati del Gatto Nero, guardia della nave',
             en: 'Black Cat Pirates, ship guard',
@@ -2307,7 +2451,12 @@ export const eastBlue: OnePieceSaga = {
           value: { it: 'Baratie, vice-cuoco', en: 'Baratie, sous-chef' },
         },
         // He leaves the Baratie with them in chapter 68, episode 30.
-        { episode: 30, chapter: 68, value: STRAW_HATS },
+        {
+          episode: 30,
+          chapter: 68,
+          factions: ['straw-hat-pirates'],
+          value: STRAW_HATS,
+        },
       ],
       origin: [
         {
@@ -2406,8 +2555,18 @@ export const eastBlue: OnePieceSaga = {
       ],
       affiliation: [
         { episode: 21, chapter: 47, value: { it: 'Pirata', en: 'Pirate' } },
+        // He walks into the Baratie holding Krieg up, in chapter 46 and episode 22;
+        // held to the chapter that opens Krieg’s own record.
+        {
+          episode: 22,
+          chapter: 50,
+          factions: ['krieg-pirates'],
+          value: { it: 'Pirati di Creek', en: 'Krieg Pirates' },
+        },
         {
           episode: 27,
+          chapter: 59,
+          factions: ['krieg-pirates'],
           value: {
             it: 'Pirati di Creek, comandante in battaglia',
             en: 'Krieg Pirates, battle commander',
@@ -2451,14 +2610,29 @@ export const eastBlue: OnePieceSaga = {
         {
           episode: 20,
           chapter: 43,
+          factions: ['marines'],
           value: { it: 'Marina, tenente', en: 'Marines, lieutenant' },
+        },
+        // Told apart in each source, as his role is: the anime in episode 45, the
+        // manga in the cover of chapter 168.
+        {
+          episode: 45,
+          chapter: 96,
+          source: 'episode',
+          factions: ['marines'],
+          value: { it: 'Marina, degradato', en: 'Marines, demoted' },
         },
         {
           episode: 45,
+          chapter: 168,
+          source: 'chapter',
+          factions: ['marines'],
           value: { it: 'Marina, degradato', en: 'Marines, demoted' },
         },
         {
           episode: 128,
+          chapter: 217,
+          factions: ['marines'],
           value: { it: 'Marina, unità di Hina', en: 'Marines, Hina’s unit' },
         },
       ],
@@ -2516,6 +2690,7 @@ export const eastBlue: OnePieceSaga = {
         {
           episode: 22,
           chapter: 50,
+          factions: ['krieg-pirates'],
           value: {
             it: 'Pirati di Creek, ammiraglio di una flotta di cinquanta navi',
             en: 'Krieg Pirates, admiral of a fifty-ship armada',
@@ -2526,7 +2701,11 @@ export const eastBlue: OnePieceSaga = {
         {
           episode: 29,
           chapter: 67,
-          value: { it: 'Sconfitto, in fuga', en: 'Defeated, fled' },
+          factions: ['krieg-pirates'],
+          value: {
+            it: 'Pirati di Creek, ammiraglio; sconfitto, in fuga',
+            en: 'Krieg Pirates, admiral; defeated, fled',
+          },
         },
       ],
       origin: [{ episode: 22, value: EAST_BLUE }],
@@ -2553,6 +2732,7 @@ export const eastBlue: OnePieceSaga = {
         {
           episode: 25,
           chapter: 58,
+          factions: ['krieg-pirates'],
           value: {
             it: 'Pirati di Creek, scudo imbattuto',
             en: 'Krieg Pirates, unbeaten shield',
@@ -2580,6 +2760,7 @@ export const eastBlue: OnePieceSaga = {
         {
           episode: 31,
           chapter: 69,
+          factions: ['warlords'],
           value: { it: 'Flotta dei Sette', en: 'Seven Warlords of the Sea' },
         },
         // The Warlord system is abolished at 957 (chapter 956).
@@ -2595,6 +2776,7 @@ export const eastBlue: OnePieceSaga = {
         {
           episode: 1083,
           chapter: 1056,
+          factions: ['cross-guild'],
           value: { it: 'Cross Guild', en: 'Cross Guild' },
         },
       ],
@@ -2624,6 +2806,7 @@ export const eastBlue: OnePieceSaga = {
         {
           episode: 31,
           chapter: 71,
+          factions: ['arlong-pirates'],
           value: {
             it: 'Pirati di Arlong, capitano',
             en: 'Arlong Pirates, captain',
@@ -2631,14 +2814,7 @@ export const eastBlue: OnePieceSaga = {
         },
         // The anime never shows the arrest; Hatchan first tells it at 387,
         // the same scene as the status.
-        {
-          episode: 387,
-          chapter: 492,
-          value: {
-            it: 'Sconfitto, in arresto dalla Marina',
-            en: 'Defeated, under Marine arrest',
-          },
-        },
+        { episode: 387, chapter: 492, value: ARRESTED },
       ],
       // Told in Jinbe's flashback (ch 621, ep 540): nothing in the Arlong Park
       // arc ties him to the island.
@@ -2689,15 +2865,23 @@ export const eastBlue: OnePieceSaga = {
       affiliation: [
         {
           episode: 31,
+          chapter: 74,
+          factions: ['arlong-pirates'],
           value: { it: 'Pirati di Arlong', en: 'Arlong Pirates' },
         },
         // He calls himself one of the crew's top officers in 33. The manga
         // says so in a caption in chapter 69; pin at his record’s chapter, 74.
-        { episode: 33, chapter: 74, value: ARLONG_OFFICER },
+        {
+          episode: 33,
+          chapter: 74,
+          factions: ['arlong-pirates'],
+          value: ARLONG_OFFICER,
+        },
         // No arrest entry: at 387 (chapter 492) he says the Marines took the
         // crew and he got away.
         {
           episode: 386,
+          chapter: 491,
           value: {
             it: 'Venditore di takoyaki a Sabaody',
             en: 'Takoyaki seller at Sabaody',
@@ -2732,7 +2916,16 @@ export const eastBlue: OnePieceSaga = {
         { episode: 387, chapter: 492, value: 'imprisoned' },
       ],
       // The ch. 75 caption that names him calls him an officer.
-      affiliation: [{ episode: 36, chapter: 75, value: ARLONG_OFFICER }],
+      affiliation: [
+        {
+          episode: 36,
+          chapter: 75,
+          factions: ['arlong-pirates'],
+          value: ARLONG_OFFICER,
+        },
+        // Hatchan says that the Marines took Arlong and the rest of the crew.
+        { episode: 387, chapter: 492, value: ARRESTED },
+      ],
     },
     'chew': {
       relationships: eastBlueRelationships.chew,
@@ -2751,11 +2944,19 @@ export const eastBlue: OnePieceSaga = {
         {
           episode: 33,
           chapter: 75,
+          factions: ['arlong-pirates'],
           value: { it: 'Pirati di Arlong', en: 'Arlong Pirates' },
         },
         // The crew call the three of them their officers in 34, and a
         // caption in ch. 75 says so.
-        { episode: 34, chapter: 75, value: ARLONG_OFFICER },
+        {
+          episode: 34,
+          chapter: 75,
+          factions: ['arlong-pirates'],
+          value: ARLONG_OFFICER,
+        },
+        // Hatchan says that the Marines took Arlong and the rest of the crew.
+        { episode: 387, chapter: 492, value: ARRESTED },
       ],
     },
     'nojiko': {
@@ -2841,6 +3042,8 @@ export const eastBlue: OnePieceSaga = {
         // record's own chapter, so the record's chapter gates it).
         {
           episode: 35,
+          chapter: 78,
+          factions: ['marines'],
           value: {
             it: 'Ex marine; coltivatrice di mandarini, madre di Nami e Nojiko',
             en: 'Former Marine; mandarin grower, Nami’s and Nojiko’s mother',
@@ -2868,6 +3071,8 @@ export const eastBlue: OnePieceSaga = {
       affiliation: [
         {
           episode: 36,
+          chapter: 84,
+          factions: ['marines'],
           value: {
             it: 'Marina, capitano della sedicesima base',
             en: 'Marines, captain of the 16th branch',
@@ -2891,6 +3096,7 @@ export const eastBlue: OnePieceSaga = {
         {
           episode: 38,
           chapter: 82,
+          factions: ['arlong-pirates'],
           value: {
             it: 'Pirati di Arlong, bestia marina',
             en: 'Arlong Pirates, sea beast',
@@ -2898,6 +3104,7 @@ export const eastBlue: OnePieceSaga = {
         },
         {
           episode: 524,
+          chapter: 604,
           value: {
             it: 'Nessuno: sfuggito ai Pirati di Caribou',
             en: 'Nobody’s: slipped free of the Caribou Pirates',
@@ -3017,6 +3224,8 @@ export const eastBlue: OnePieceSaga = {
       affiliation: [
         {
           episode: 49,
+          chapter: 99,
+          factions: ['marines'],
           value: {
             it: 'Marina, sergente maggiore agli ordini di Smoker',
             en: 'Marines, sergeant major under Smoker',
@@ -3026,12 +3235,14 @@ export const eastBlue: OnePieceSaga = {
         {
           episode: 324,
           chapter: 439,
+          factions: ['marines'],
           value: { it: 'Marina, guardiamarina', en: 'Marines, ensign' },
         },
         // Captioned at G-5 at 572 (chapter 652).
         {
           episode: 572,
           chapter: 652,
+          factions: ['marines'],
           value: { it: 'Marina, capitano', en: 'Marines, captain' },
         },
       ],
@@ -3051,6 +3262,8 @@ export const eastBlue: OnePieceSaga = {
       affiliation: [
         {
           episode: 314,
+          chapter: 432,
+          factions: ['revolutionary-army'],
           value: {
             it: 'Armata Rivoluzionaria, comandante supremo',
             en: 'Revolutionary Army, supreme commander',

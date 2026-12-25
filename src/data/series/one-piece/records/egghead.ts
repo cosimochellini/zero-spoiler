@@ -1252,6 +1252,8 @@ export const egghead: OnePieceSaga = {
       affiliation: [
         {
           episode: 1090,
+          chapter: 1061,
+          factions: ['marines'],
           value: {
             it: 'Marina, capitano di fregata',
             en: 'Marines, commander',
@@ -1262,6 +1264,7 @@ export const egghead: OnePieceSaga = {
         {
           episode: 1114,
           chapter: 1080,
+          factions: ['marines', 'sword'],
           value: {
             it: 'Marina, capitano di fregata dello SWORD',
             en: 'Marines, SWORD commander',
@@ -1285,6 +1288,8 @@ export const egghead: OnePieceSaga = {
       affiliation: [
         {
           episode: 1090,
+          chapter: 1061,
+          factions: ['marines'],
           value: { it: 'Marina, contrammiraglio', en: 'Marines, rear admiral' },
         },
         // SWORD lands on Hachinosu in chapter 1080 (p. 13), which episode
@@ -1292,6 +1297,7 @@ export const egghead: OnePieceSaga = {
         {
           episode: 1114,
           chapter: 1080,
+          factions: ['marines', 'sword'],
           value: {
             it: 'Marina, contrammiraglio dello SWORD',
             en: 'Marines, SWORD rear admiral',
@@ -1343,7 +1349,8 @@ export const egghead: OnePieceSaga = {
       affiliation: [
         {
           episode: 1113,
-          factions: ['marines'],
+          chapter: 1080,
+          factions: ['marines', 'sword'],
           value: {
             it: 'Marina, contrammiraglio dello SWORD',
             en: 'Marines, SWORD rear admiral',

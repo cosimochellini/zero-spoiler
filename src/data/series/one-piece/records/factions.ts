@@ -1,4 +1,4 @@
-import { EAST_BLUE_CREWS } from './east-blue.factions'
+import { EAST_BLUE_GROUPS } from './east-blue.factions'
 import type { OnePieceEntity } from './saga'
 
 /**
@@ -92,7 +92,7 @@ export const EAST_BLUE_FACTIONS: OnePieceEntity[] = [
     },
     visual: { art: 'world-government', tint: 'blue' },
   },
-  ...EAST_BLUE_CREWS,
+  ...EAST_BLUE_GROUPS.eastBlue,
 ]
 
 /** Named on the way to Alabasta. */
@@ -269,6 +269,7 @@ export const SUMMIT_WAR_FACTIONS: OnePieceEntity[] = [
     },
     visual: { art: 'kuja-pirates', tint: 'pink' },
   },
+  ...EAST_BLUE_GROUPS.summitWar,
 ]
 
 /** Named on Fish-Man Island. */
@@ -404,6 +405,7 @@ export const WHOLE_CAKE_FACTIONS: OnePieceEntity[] = [
     },
     visual: { art: 'ninja-pirate-mink-samurai-alliance', tint: 'orange' },
   },
+  ...EAST_BLUE_GROUPS.wholeCake,
 ]
 
 /** Named in Wano Country. */
@@ -447,6 +449,7 @@ export const WANO_FACTIONS: OnePieceEntity[] = [
     },
     visual: { art: 'cross-guild', tint: 'teal' },
   },
+  ...EAST_BLUE_GROUPS.wano,
 ]
 
 /** Named after Wano. */

@@ -1773,7 +1773,7 @@ export const summitWar: OnePieceSaga = {
         {
           episode: 957,
           chapter: 956,
-          factions: ['marines'],
+          factions: ['marines', 'sword'],
           value: {
             it: 'Marina, capitano dello SWORD',
             en: 'Marines, SWORD captain',
