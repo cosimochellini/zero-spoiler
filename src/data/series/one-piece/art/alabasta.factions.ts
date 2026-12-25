@@ -168,9 +168,9 @@ export const alabastaFactionArt = {
       role: 'soft',
     },
     {
-      d: 'M35 110 L10 44 M29 116 L5 46 M41 134 L56 176 M35 131 L51 178 L56 176',
+      d: 'M35 110 L13 46 M29 116 L8 48 M41 134 L56 176 M35 131 L51 178 L56 176',
     },
-    { d: 'M3 48 L2 14 L16 42 Z M5 45 L4 22' },
+    { d: 'M6 50 L5 17 L19 44 Z M9 46 L8 25' },
     {
       d: 'M126 110 C142 84 150 56 146 18 C156 58 152 92 134 124 M118 132 L112 144 M126 137 L120 149',
     },
@@ -212,30 +212,40 @@ export const alabastaFactionArt = {
     { d: 'M124 142 l8 -7 M128 156 l8 -7 M130 170 l8 -7', role: 'ambient' },
     shadow(80, 194, 60),
   ],
-  // The king’s chair in the palace of Alubarna, with the patterned border of
-  // its high back. The family has no crest. Chapter 142, episode 91.
+  // The king’s coat over a robe with its sash, and his daughter’s dress as a
+  // princess, each on a stand. Chapters 160 and 216, episodes 93 and 129. The
+  // family has no crest.
   'nefertari-family': [
-    { d: 'M44 118 V34 C44 18 62 8 80 8 C98 8 116 18 116 34 V118' },
-    { d: 'M53 112 V38 C53 26 66 17 80 17 C94 17 107 26 107 38 V112' },
     {
-      d: 'M44 108 L53 100 L44 92 L53 84 L44 76 L53 68 L44 60 L53 52 L44 44 L54 35 L51 24 L64 23 L68 11 L80 17 L92 11 L96 23 L109 24 L106 35 L116 44 L107 52 L116 60 L107 68 L116 76 L107 84 L116 92 L107 100 L116 108',
+      d: 'M44 34 C34 38 24 42 18 50 L6 104 L18 108 L24 84 V170 H40 M56 34 C66 38 76 42 82 50 L94 104 L82 108 L76 84 V170 H60',
+    },
+    { d: 'M44 34 C46 42 54 42 56 34 M44 34 L40 170 M56 34 L60 170' },
+    {
+      d: 'M43 92 L58 88 V104 L42 108 Z M50 106 L47 146 L55 144 L56 104',
       role: 'accent',
     },
-    { d: 'M66 96 V48 C66 40 72 34 80 34 C88 34 94 40 94 48 V96', role: 'soft' },
+    { d: 'M42 164 H59 M43 44 C46 62 54 62 57 44', role: 'soft' },
+    { d: 'M12 90 L22 94 M88 90 L78 94 M24 160 H39 M61 160 H76', role: 'soft' },
+    { d: `${circle(50, 26, 5)} M50 170 V186 M36 188 L50 182 L64 188` },
     {
-      d: 'M40 118 C54 108 106 108 120 118 L128 134 H32 Z M32 134 V144 H128 V134',
+      d: 'M108 82 V62 M130 82 V62 M108 82 C114 88 124 88 130 82 L126 108 H112 Z',
+    },
+    { d: 'M111 108 H127 V115 H111 Z' },
+    {
+      d: 'M111 115 C108 136 100 154 94 168 C110 178 130 178 146 168 C138 154 130 136 127 115',
     },
     {
-      d: 'M44 92 C30 88 20 94 22 102 C24 108 32 106 32 100 M22 102 V150 H32 V104 M116 92 C130 88 140 94 138 102 C136 108 128 106 128 100 M138 102 V150 H128 V104',
+      d: 'M114 122 C112 140 108 156 105 166 M124 122 C126 140 130 156 134 166 M119 122 V170',
+      role: 'soft',
     },
-    { d: 'M32 144 V168 H42 V144 M118 144 V168 H128 V144' },
-    { d: 'M8 168 H152 V178 H8 Z M50 144 V168 M110 144 V168' },
-    { d: 'M62 124 H98 M56 129 H104', role: 'soft' },
     {
-      d: 'M56 160 l10 -10 M68 162 l12 -12 M82 162 l12 -12 M96 160 l10 -10',
+      d: `${circle(119, 56, 4)} M108 62 C112 66 126 66 130 62 M119 175 V186 M106 188 L119 182 L132 188`,
+    },
+    {
+      d: 'M66 118 l8 -8 M66 132 l8 -8 M66 146 l8 -8 M130 150 l6 -6',
       role: 'ambient',
     },
-    shadow(80, 190, 66),
+    shadow(80, 194, 66),
   ],
   // A dark castle of pointed towers under a stormy sky. Chapter 823, episode
   // 778.

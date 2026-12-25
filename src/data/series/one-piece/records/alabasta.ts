@@ -64,9 +64,9 @@ const FORMER_BW_OFFICER = {
   en: 'Former Baroque Works officer agent',
 }
 
-// Crocodile is beaten and Tashigi arrests him in chapter 211, episode 127: the
-// company ends there, for the agents who are caught and for those who are not
-// (#2010).
+// Crocodile is beaten in chapter 210, episode 126, and Tashigi arrests him in
+// chapter 211, episode 127: the company ends there, for the agents who are
+// caught and for those who are not (#2010).
 const COMPANY_FALLS = { episode: 127, chapter: 211 }
 
 const FORMER_BW_FRONTIER = {
@@ -76,6 +76,11 @@ const FORMER_BW_FRONTIER = {
 
 const FORMER_UNLUCKIES = {
   it: 'Ex messaggero di Baroque Works',
+  en: 'Former Baroque Works messenger',
+}
+
+const MISS_FRIDAY_FORMER = {
+  it: 'Ex messaggera di Baroque Works',
   en: 'Former Baroque Works messenger',
 }
 
@@ -894,6 +899,7 @@ export const alabasta: OnePieceSaga = {
           value: { it: 'Cacciatore di balene', en: 'Whale hunter' },
         },
         { episode: 64, chapter: 107, value: BW_AGENT_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_BW_FRONTIER },
       ],
       log: {
         it: 'Porta una corona. Con la sua socia entra nello stomaco di una balena gigante per ucciderla, perché la sua carne servirebbe alla loro città, e dall’interno prova ad aprirle un buco a colpi di bazooka. Messi fuori combattimento e buttati in mare, i due chiedono un passaggio fino a casa, e sul loro lavoro dicono solo che è segreto.',
@@ -960,7 +966,10 @@ export const alabasta: OnePieceSaga = {
     },
     'miss-monday': {
       relationships: alabastaRelationships['miss-monday'],
-      role: BW_AGENT_ROLE,
+      role: [
+        { episode: 64, chapter: 114, value: BW_AGENT_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_BW_FRONTIER },
+      ],
       log: {
         it: 'Al banchetto, vestita da suora, sfida Nami a chi beve di più. Quando i pirati si addormentano si toglie il velo, e si vede che è una donna alta e muscolosa.',
         en: 'At the banquet, in a nun’s habit, she takes on Nami in a drinking contest. When the pirates fall asleep the veil comes off, and she turns out to be a tall, muscular woman.',
@@ -1009,7 +1018,10 @@ export const alabasta: OnePieceSaga = {
     },
     'mr-5': {
       relationships: alabastaRelationships['mr-5'],
-      role: BW_AGENT_ROLE,
+      role: [
+        { episode: 66, chapter: 114, value: BW_AGENT_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_BW_OFFICER },
+      ],
       log: {
         it: 'Il suo corpo è esplosivo: gli basta una briciola tolta dal naso e lanciata come una pallottola, o un braccio che colpisce. Lavora in coppia con una collega che ride di continuo. Ha ricevuto l’ordine di eliminare chi ha scoperto il segreto del capo.',
         en: 'His body is an explosive: a crumb picked from his nose and flicked like a bullet will do, or an arm that lands a blow. He works in a pair with a colleague who laughs all the time. His orders are to kill the people who have learned the boss’s secret.',
@@ -1028,7 +1040,10 @@ export const alabasta: OnePieceSaga = {
     },
     'miss-valentine': {
       relationships: alabastaRelationships['miss-valentine'],
-      role: BW_AGENT_ROLE,
+      role: [
+        { episode: 66, chapter: 114, value: BW_AGENT_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_BW_OFFICER },
+      ],
       log: {
         it: 'Ride di continuo, anche mentre lavora, e scende dal cielo appesa a un ombrello. Può rendersi leggerissima o pesante diecimila chili, e si lascia cadere addosso a chi sta sotto. Lavora con un collega dal corpo esplosivo.',
         en: 'She laughs all the time, even at work, and comes down out of the sky under an umbrella. She can make herself almost weightless or ten thousand kilos heavy, and drops on whoever is underneath. She works with a colleague whose body is an explosive.',
@@ -1110,6 +1125,7 @@ export const alabasta: OnePieceSaga = {
       relationships: alabastaRelationships['mr-3'],
       role: [
         { episode: 70, chapter: 120, value: BW_AGENT_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_BW_OFFICER },
         // One of Buggy’s escapees in chapter 593 (p. 19), told in episode 512.
         {
           episode: 512,
@@ -1180,7 +1196,10 @@ export const alabasta: OnePieceSaga = {
     },
     'miss-goldenweek': {
       relationships: alabastaRelationships['miss-goldenweek'],
-      role: BW_AGENT_ROLE,
+      role: [
+        { episode: 70, chapter: 120, value: BW_AGENT_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_BW_OFFICER },
+      ],
       log: {
         it: 'È in vacanza su un’isola con il suo socio, che beve tè. I nuovi ordini del capo sono arrivati da giorni, ma lei non glielo ha detto. Quando lui lo scopre, partono insieme per dare una lezione a chi ha sconfitto Mr. Five.',
         en: 'She is on holiday on an island with her partner, who is drinking tea. The boss’s next orders came days ago, but she has not told him. When he finds out, they set off together to teach whoever beat Mr. 5 a lesson.',
@@ -1300,11 +1319,10 @@ export const alabasta: OnePieceSaga = {
           chapter: 151,
           value: { it: 'Ex re di Drum', en: 'Former king of Drum' },
         },
-        // King of another country at the Reverie, chapter 906 (p. 11–14),
-        // episode 885, the first pair that tells it and keeps the table.
+        // Preparing for the Reverie as its king: ch 823 p. 8 / ep 778.
         {
-          episode: 885,
-          chapter: 906,
+          episode: 778,
+          chapter: 823,
           value: {
             it: 'Re del Regno di Black Drum',
             en: 'King of the Black Drum Kingdom',
@@ -1372,7 +1390,10 @@ export const alabasta: OnePieceSaga = {
     'bon-clay': {
       chronicle: alabastaChronicles['bon-clay'],
       relationships: alabastaRelationships['bon-clay'],
-      role: BW_AGENT_ROLE,
+      role: [
+        { episode: 78, chapter: 133, value: BW_AGENT_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_BW_OFFICER },
+      ],
       log: {
         it: 'Veste da ballerino, con un cappotto a tema cigno. Viene mandato a Little Garden a occuparsi di Mr. Three.',
         en: 'He dresses as a ballet dancer, in a coat with a swan theme. He is sent to Little Garden to deal with Mr. 3.',
@@ -1443,7 +1464,7 @@ export const alabasta: OnePieceSaga = {
           episode: 324,
           chapter: 440,
           factions: ['drum-kingdom'],
-          value: { it: 'Re di Drum', en: 'King of Drum' },
+          value: { it: 'Re dell’isola di Drum', en: 'King of Drum Island' },
         },
       ],
       origin: [
@@ -1691,7 +1712,10 @@ export const alabasta: OnePieceSaga = {
     },
     'mr-13': {
       relationships: alabastaRelationships['mr-13'],
-      role: UNLUCKIES_ROLE,
+      role: [
+        { episode: 91, chapter: 155, value: UNLUCKIES_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_UNLUCKIES },
+      ],
       log: {
         it: 'Lui e la sua compagna sono gli Unluckies, la coppia che porta gli ordini di Mr. Zero e si occupa degli agenti che falliscono. Accende le bombe che sganciano sui traditori con due conchiglie artigliate, e con le stesse conchiglie combatte. A Whisky Peak ha sentito pronunciare il nome del capo e ha disegnato i volti dei pirati che lo avevano sentito.',
         en: 'He and his partner are the Unluckies, the pair who carry Mr. 0’s orders and deal with the agents who fail. He lights the bombs they drop on traitors with a pair of clawed clam shells, and fights with the same shells. At Whisky Peak he overheard the boss’s name said aloud, and sketched the faces of the pirates who heard it.',
@@ -1704,7 +1728,17 @@ export const alabasta: OnePieceSaga = {
     },
     'miss-friday': {
       relationships: alabastaRelationships['miss-friday'],
-      role: UNLUCKIES_ROLE,
+      role: [
+        {
+          episode: 91,
+          chapter: 155,
+          value: {
+            it: 'Messaggera di Baroque Works',
+            en: 'Baroque Works messenger',
+          },
+        },
+        { ...COMPANY_FALLS, value: MISS_FRIDAY_FORMER },
+      ],
       log: {
         it: 'È l’avvoltoio degli Unluckies e porta in volo il suo compagno lontra ovunque Mr. Zero li mandi. Dall’alto sganciano pacchi bomba sugli agenti che falliscono o scappano, e da vicino apre il fuoco con le mitragliatrici legate sulla schiena. Capisce ogni parola che si dice vicino a lei, e la riferisce.',
         en: 'She is the vulture of the Unluckies, and flies her otter partner wherever Mr. 0 sends them. From the air they drop parcel bombs on the agents who fail or run, and at close range she opens fire with the machine guns strapped to her back. She understands every word said near her, and passes it on.',
@@ -1712,7 +1746,7 @@ export const alabasta: OnePieceSaga = {
       status: [{ episode: 91, value: 'alive' }],
       affiliation: [
         { episode: 91, factions: ['baroque-works'], value: UNLUCKIES },
-        { ...COMPANY_FALLS, value: FORMER_UNLUCKIES },
+        { ...COMPANY_FALLS, value: MISS_FRIDAY_FORMER },
       ],
     },
     'crocodile': {
@@ -2055,6 +2089,7 @@ export const alabasta: OnePieceSaga = {
       relationships: alabastaRelationships['mr-1'],
       role: [
         { episode: 103, chapter: 170, value: BW_OFFICER_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_BW_OFFICER },
         { episode: 1086, chapter: 1058, value: CROSS_GUILD_ROLE },
       ],
       log: {
@@ -2104,7 +2139,10 @@ export const alabasta: OnePieceSaga = {
     },
     'miss-doublefinger': {
       relationships: alabastaRelationships['miss-doublefinger'],
-      role: BW_OFFICER_ROLE,
+      role: [
+        { episode: 103, chapter: 170, value: BW_OFFICER_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_BW_OFFICER },
+      ],
       log: {
         it: 'Allo Spiders Cafe si fa chiamare Paula, porta occhiali colorati e una bandana a rombi, e offre il tè agli agenti. Quando Mr. One e il ballerino si azzuffano, è lei a fermarli. Lavora accanto a lui, ed è lei a riferire l’ordine di partire per incontrare il capo.',
         en: 'At the Spiders Cafe she goes by Paula, wears tinted glasses and a diamond-patterned bandanna, and offers tea to the agents. When Mr. 1 and the dancer come to blows, she is the one who stops them. She works beside him, and she passes on the order to leave and meet the boss.',
@@ -2129,7 +2167,10 @@ export const alabasta: OnePieceSaga = {
     },
     'mr-4': {
       relationships: alabastaRelationships['mr-4'],
-      role: BW_OFFICER_ROLE,
+      role: [
+        { episode: 103, chapter: 170, value: BW_OFFICER_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_BW_OFFICER },
+      ],
       log: {
         it: 'È lentissimo: gli serve molto tempo anche solo per dire poche parole. Porta con sé una mazza da baseball e un fucile a forma di cane. La collega con cui lavora parla per tutti e due, e dà a lui la colpa dei suoi dolori.',
         en: 'He is extremely slow: it takes him a long time to get out even a few words. He carries a baseball bat and a dog-shaped gun. The colleague he works with does the talking for both of them, and blames him for her aches.',
@@ -2147,7 +2188,10 @@ export const alabasta: OnePieceSaga = {
     },
     'miss-merry-christmas': {
       relationships: alabastaRelationships['miss-merry-christmas'],
-      role: BW_OFFICER_ROLE,
+      role: [
+        { episode: 103, chapter: 170, value: BW_OFFICER_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_BW_OFFICER },
+      ],
       log: {
         it: 'È una donna bassa e robusta che entra allo Spiders Cafe lamentandosi della schiena e dei fianchi e dandone la colpa al suo compagno. Parla in fretta. Lavora con un agente lentissimo e parla al posto suo.',
         en: 'She is a short, stout woman who walks into the Spiders Cafe complaining about her back and hips and blaming her partner for it. She talks fast. She works with an extremely slow agent and speaks for him.',
@@ -2261,7 +2305,10 @@ export const alabasta: OnePieceSaga = {
     },
     'mr-7': {
       relationships: alabastaRelationships['mr-7'],
-      role: BW_FRONTIER_ROLE,
+      role: [
+        { episode: 125, chapter: 206, value: BW_FRONTIER_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_BW_FRONTIER },
+      ],
       log: {
         it: 'Lui e la sua compagna sono i cecchini che Crocodile ha piazzato nella torre dell’orologio, accanto a un cannone che deve sparare sulla piazza all’ora stabilita. Si veste di sette, ride mentre aspetta di accendere la miccia e spara a chiunque provi ad avvicinarsi alla torre.',
         en: 'He and his partner are the snipers Crocodile has placed in the clock tower, beside a cannon set to fire on the square at a set time. He dresses in sevens, laughs as he waits to light the fuse and shoots at anyone who comes near the tower.',
@@ -2279,7 +2326,10 @@ export const alabasta: OnePieceSaga = {
     },
     'miss-fathers-day': {
       relationships: alabastaRelationships['miss-fathers-day'],
-      role: BW_FRONTIER_ROLE,
+      role: [
+        { episode: 125, chapter: 206, value: BW_FRONTIER_ROLE },
+        { ...COMPANY_FALLS, value: FORMER_BW_FRONTIER },
+      ],
       log: {
         it: 'Veste da rana, ride come una rana e porta una pistola intonata al costume. Dalla torre dell’orologio ha abbattuto in volo una guardia reale. Lei e il suo compagno contano su quest’ultima missione per ottenere una promozione.',
         en: 'She wears a frog costume, laughs like a frog and carries a gun to match. From the clock tower she shot a royal guard out of the sky. She and her partner are counting on this last mission to earn them a promotion.',
