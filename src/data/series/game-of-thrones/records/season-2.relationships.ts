@@ -9763,6 +9763,209 @@ const beyond6 = {
   },
 } satisfies Record<string, Relationship>
 
+const riverlands6 = {
+  balYara52: {
+    character: 'asha-greyjoy',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'His daughter, who reads him the news that the Glovers have retaken Deepwood Motte and urges him to end the war. Balon tells Yara to obey him, or he will make another heir.',
+      it: 'Sua figlia, che gli legge la notizia che i Glover hanno ripreso Deepwood Motte e lo esorta a porre fine alla guerra. Balon dice a Yara di obbedirgli, o si farà un altro erede.',
+    },
+  },
+  balTheon52: {
+    character: 'theon-greyjoy',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son, whom the Boltons held and maimed. Balon would not bargain for Theon, and blames Yara’s raid to free her brother for the men it cost.',
+      it: 'Suo figlio, che i Bolton hanno tenuto prigioniero e mutilato. Balon non ha voluto trattare per Theon, e rimprovera a Yara gli uomini persi nell’assalto per liberare il fratello.',
+    },
+  },
+  ashBalon52: {
+    character: 'balon-greyjoy',
+    type: { en: 'Late father', it: 'Padre defunto' },
+    summary: {
+      en: 'Her father, the king, who would not end the war in the North and was killed on a bridge at Pyke. At the funeral Yara swears to find the killer, but the priest tells her the kingsmoot must choose the next ruler.',
+      it: 'Suo padre, il re, che non ha voluto porre fine alla guerra nel Nord ed è stato ucciso su un ponte di Pyke. Al funerale Yara giura di trovare l’assassino, ma il sacerdote le dice che il prossimo sovrano dovrà sceglierlo l’acclamazione di re.',
+    },
+  },
+  ashTheon52: {
+    character: 'theon-greyjoy',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, whom she found caged in Ramsay’s kennels. Theon would not come, so Yara left without her brother and told her men that Theon was dead.',
+      it: 'Suo fratello, che lei ha trovato in gabbia nei canili di Ramsay. Theon non ha voluto venire, così Yara se ne è andata senza il fratello e ha detto ai propri uomini che Theon era morto.',
+    },
+  },
+  ashRamsay52: {
+    character: 'ramsay-snow',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Roose Bolton’s son, who sent her father a piece of Theon in a box. Ramsay’s men and hounds drove her ironborn out of the Dreadfort.',
+      it: 'Il figlio di Roose Bolton, che ha mandato a Balon un pezzo di Theon in una scatola. Gli uomini e i cani di Ramsay hanno cacciato da Forte Terrore Yara e gli uomini di ferro venuti con lei.',
+    },
+  },
+  ashTheon54: {
+    character: 'theon-greyjoy',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, back at Pyke after escaping Ramsay. Yara is angry that Theon would not leave the Dreadfort with her, but Theon says he does not want the crown and will help Yara win it.',
+      it: 'Suo fratello, tornato a Pyke dopo essere fuggito da Ramsay. Yara è arrabbiata perché Theon non ha voluto lasciare Forte Terrore con lei, ma Theon dice di non volere la corona e di voler aiutare Yara a ottenerla.',
+    },
+  },
+  ashEuron55: {
+    character: 'euron-greyjoy',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, who admits killing Balon and wins the kingsmoot over her by promising to marry Daenerys. Yara, Theon and their loyalists flee with much of the Iron Fleet, and Euron calls for ships to hunt them down.',
+      it: 'Suo zio, che ammette di aver ucciso Balon e vince contro di lei l’acclamazione di re promettendo di sposare Daenerys. Yara, Theon e i loro fedeli fuggono con gran parte della Flotta di Ferro, ed Euron ordina di costruire navi per dar loro la caccia.',
+    },
+  },
+  ashTheon55: {
+    character: 'theon-greyjoy',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, who speaks for her claim at the kingsmoot. When the ironborn choose Euron, Theon flees with Yara and the best ships.',
+      it: 'Suo fratello, che all’acclamazione di re sostiene la pretesa di Yara. Quando gli uomini di ferro scelgono Euron, Theon fugge con Yara e le navi migliori.',
+    },
+  },
+  ashBalon55: {
+    character: 'balon-greyjoy',
+    type: { en: 'Late father', it: 'Padre defunto' },
+    summary: {
+      en: 'Her father, the king, killed on a bridge at Pyke. At the kingsmoot Euron admits the killing.',
+      it: 'Suo padre, il re, ucciso su un ponte di Pyke. All’acclamazione di re Euron ammette di averlo ucciso.',
+    },
+  },
+  ashAeron55: {
+    character: 'aeron-greyjoy',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, the priest, who told her at Balon’s funeral that the kingsmoot must choose the next ruler. Aeron takes Euron into the sea to be drowned by custom, and once Euron revives, Aeron crowns him king.',
+      it: 'Suo zio, il sacerdote, che al funerale di Balon le ha detto che il prossimo sovrano doveva sceglierlo l’acclamazione di re. Aeron porta Euron in mare per annegarlo secondo l’usanza, e quando Euron torna in vita Aeron lo incorona re.',
+    },
+  },
+  aerEuron55: {
+    character: 'euron-greyjoy',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'His brother, whom the ironborn choose over Yara at the kingsmoot. Aeron takes Euron into the sea to be drowned by custom. Once Euron revives, Aeron crowns him king.',
+      it: 'Il fratello, che all’acclamazione di re gli uomini di ferro preferiscono a Yara. Aeron porta Euron in mare per annegarlo secondo l’usanza. Quando Euron torna in vita, Aeron lo incorona re.',
+    },
+  },
+  aerYara55: {
+    character: 'asha-greyjoy',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'Balon’s daughter. At Balon’s funeral Aeron told Yara that the kingsmoot must choose the next ruler. She claims the throne there, and flees with Theon when Euron is chosen.',
+      it: 'La figlia di Balon. Al funerale di Balon Aeron ha detto a Yara che il prossimo sovrano doveva sceglierlo l’acclamazione di re. Yara reclama lì il trono, e fugge con Theon quando viene scelto Euron.',
+    },
+  },
+  aerTheon55: {
+    character: 'theon-greyjoy',
+    type: { en: 'Nephew', it: 'Nipote' },
+    summary: {
+      en: 'Balon’s son, who backs his sister at the kingsmoot and flees with Yara when Euron is chosen.',
+      it: 'Il figlio di Balon, che all’acclamazione di re sostiene la sorella e fugge con Yara quando viene scelto Euron.',
+    },
+  },
+  aerBalon55: {
+    character: 'balon-greyjoy',
+    type: { en: 'Late brother', it: 'Fratello defunto' },
+    summary: {
+      en: 'His brother the king, whose funeral Aeron led. At the kingsmoot Euron admits to killing Balon.',
+      it: 'Il fratello re, di cui Aeron ha celebrato il funerale. All’acclamazione di re Euron ammette di aver ucciso Balon.',
+    },
+  },
+  dagTheon272: {
+    character: 'theon-greyjoy',
+    type: { en: 'Young commander', it: 'Giovane comandante' },
+    summary: {
+      en: 'The prince who sent him against Torrhen’s Square, where Dagmer lost the fight and led the survivors back toward the coast.',
+      it: 'Il principe che lo ha mandato contro Piazza di Torrhen, dove Dagmer ha perso lo scontro e ha riportato i superstiti verso la costa.',
+    },
+  },
+  dagAsha272: {
+    character: 'asha-greyjoy',
+    type: { en: 'Balon’s daughter', it: 'Figlia di Balon' },
+    summary: {
+      en: 'Balon’s daughter, who learned before Theon that Dagmer was leading the survivors back to the coast.',
+      it: 'La figlia di Balon, che ha saputo prima di Theon che Dagmer stava riportando i superstiti verso la costa.',
+    },
+  },
+  dagRodrik272: {
+    character: 'rodrik-cassel',
+    type: { en: 'Late castellan', it: 'Castellano defunto' },
+    summary: {
+      en: 'The castellan of Winterfell, whom the siege at Torrhen’s Square drew out of the castle. Rodrik was later killed at Winterfell.',
+      it: 'Il castellano di Grande Inverno, che l’assedio di Piazza di Torrhen ha attirato fuori dal castello. Rodrik è stato poi ucciso a Grande Inverno.',
+    },
+  },
+  briJaime58: {
+    character: 'jaime-lannister',
+    type: { en: 'Old companion', it: 'Vecchio compagno' },
+    summary: {
+      en: 'Jaime, who leads the siege of Riverrun. He grants the Blackfish safe passage north if the castle yields by nightfall, and tells Brienne to keep Oathkeeper. As Brienne rows away from the fallen castle, Jaime waves to her.',
+      it: 'Jaime, che guida l’assedio di Delta delle Acque. Concede al Pesce Nero di passare verso nord se il castello si arrende entro il tramonto, e dice a Brienne di tenere Giuramento. Mentre Brienne si allontana a remi dal castello caduto, Jaime la saluta con la mano.',
+    },
+  },
+  briBrynden58: {
+    character: 'brynden-tully',
+    type: { en: 'Sansa’s late great-uncle', it: 'Prozio defunto di Sansa' },
+    summary: {
+      en: 'Sansa’s great-uncle, who would not give up Riverrun or ride north for Sansa. As the castle fell, Brynden put Brienne and Podrick in a boat and stayed to fight, and was killed.',
+      it: 'Il prozio di Sansa, che non ha voluto cedere Delta delle Acque né andare a nord per Sansa. Alla caduta del castello Brynden ha fatto salire Brienne e Podrick su una barca ed è rimasto a combattere, finché non è stato ucciso.',
+    },
+  },
+  briSansa58: {
+    character: 'sansa-stark',
+    type: { en: 'Lady she serves', it: 'Signora che serve' },
+    summary: {
+      en: 'The lady she serves, who sent Brienne to Riverrun with a letter for the Blackfish. Brienne has Podrick send Sansa word that the Blackfish will not help.',
+      it: 'La signora che serve, che ha mandato Brienne a Delta delle Acque con una lettera per il Pesce Nero. Brienne fa mandare a Sansa la notizia che il Pesce Nero non aiuterà.',
+    },
+  },
+  briPodrick58: {
+    character: 'podrick-payne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'Her squire, who comes with her to Riverrun and rows away with her as the castle falls.',
+      it: 'Il suo scudiero, che va con lei a Delta delle Acque e si allontana con lei a remi mentre il castello cade.',
+    },
+  },
+  briJaime320: {
+    character: 'jaime-lannister',
+    type: { en: 'Old companion', it: 'Vecchio compagno' },
+    summary: {
+      en: 'The Kingslayer, who sent her after Sansa with Oathkeeper. Her face bandaged, Brienne finds Jaime at Pennytree and says she has found Sansa. Jaime must come with her alone, Brienne says, or the Hound will kill the girl.',
+      it: 'Lo Sterminatore di re, che ha mandato Brienne a cercare Sansa con Giuramento. Con il viso bendato, Brienne trova Jaime a Pennytree e dice di aver trovato Sansa. Jaime deve seguirla da solo, dice Brienne, o il Mastino ucciderà la ragazza.',
+    },
+  },
+  briCatelyn320: {
+    character: 'catelyn-stark',
+    type: { en: 'Judge', it: 'Giudice' },
+    summary: {
+      en: 'The lady Brienne served, back from the grave as Lady Stoneheart. Lady Stoneheart told Brienne to kill Jaime or hang. When Brienne would not choose, Lady Stoneheart ordered her hanged with Podrick and Hyle.',
+      it: 'La lady che Brienne serviva, tornata dalla tomba come Lady Stoneheart. Lady Stoneheart ha posto Brienne davanti a una scelta: uccidere Jaime o essere impiccata. Quando Brienne non ha scelto, Lady Stoneheart ha ordinato di impiccarla insieme a Podrick e Hyle.',
+    },
+  },
+  briPodrick320: {
+    character: 'podrick-payne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'Tyrion’s squire, who was taken with her and faced the noose without a word.',
+      it: 'Lo scudiero di Tyrion, preso prigioniero con lei, che ha affrontato il cappio senza una parola.',
+    },
+  },
+  briHyle320: {
+    character: 'hyle-hunt',
+    type: { en: 'Knight taken with her', it: 'Cavaliere preso con lei' },
+    summary: {
+      en: 'The knight who rode with her, taken with her and Podrick. Hyle begged for mercy as the nooses went round their necks.',
+      it: 'Il cavaliere che viaggiava con lei, preso insieme a lei e a Podrick. Hyle ha chiesto pietà mentre i cappi si stringevano al collo dei tre.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season2Relationships = {
   // Daisy, show only: shown round at her gate, in Pycelle’s bed at 13 and
   // sent to the king at 14. Her chapters only order her.
@@ -11410,6 +11613,18 @@ export const season2Relationships = {
         bran3.baAeron189,
       ],
     },
+    // Stage 6 (#1970), the show: "Home" (52), where he dies, ordered by The
+    // Prophet (227). He keeps the cards he died with.
+    {
+      episode: 52,
+      chapter: 227,
+      source: 'episode',
+      value: [
+        riverlands6.balYara52,
+        riverlands6.balTheon52,
+        dreadfort4.baRamsay36,
+      ],
+    },
   ],
   'asha-greyjoy': [
     {
@@ -11502,6 +11717,40 @@ export const season2Relationships = {
         riverlands5.ashBalon255,
       ],
     },
+    // Stage 6 (#1970), the show: "Home" (52), "Book of the Stranger" (54) and
+    // "The Door" (55), ordered as her roles and Theon's are. From "The Broken
+    // Man" (57) she is Meereen's (#1968).
+    {
+      episode: 52,
+      chapter: 227,
+      source: 'episode',
+      value: [
+        riverlands6.ashBalon52,
+        riverlands6.ashTheon52,
+        riverlands6.ashRamsay52,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 334,
+      source: 'episode',
+      value: [
+        riverlands6.ashTheon54,
+        riverlands6.ashBalon52,
+        riverlands6.ashRamsay52,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 298,
+      source: 'episode',
+      value: [
+        riverlands6.ashEuron55,
+        riverlands6.ashTheon55,
+        riverlands6.ashBalon55,
+        riverlands6.ashAeron55,
+      ],
+    },
   ],
   'aeron-greyjoy': [
     {
@@ -11566,6 +11815,19 @@ export const season2Relationships = {
         riverlands5.aerVictarion245,
         riverlands5.aerAsha245,
         riverlands5.aerBalon227,
+      ],
+    },
+    // Stage 6 (#1970), the show: "The Door" (55), his gate, ordered by The
+    // Drowned Man (245).
+    {
+      episode: 55,
+      chapter: 245,
+      source: 'episode',
+      value: [
+        riverlands6.aerEuron55,
+        riverlands6.aerYara55,
+        riverlands6.aerTheon55,
+        riverlands6.aerBalon55,
       ],
     },
   ],
@@ -11678,6 +11940,19 @@ export const season2Relationships = {
       chapter: 344,
       source: 'episode',
       value: [bran3.daTheon30, bran3.daLuwin30, bran3.daRamsay30],
+    },
+    // Stage 6 (#1970), the books: an opening at the prologue (272), ordered by
+    // "The Red Woman" (51), that types the dead Rodrik as such and tells the
+    // retreat in the past.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        riverlands6.dagTheon272,
+        riverlands6.dagAsha272,
+        riverlands6.dagRodrik272,
+      ],
     },
   ],
   'black-lorren': [
@@ -14187,6 +14462,32 @@ export const season2Relationships = {
         riverlands5.briThoros268,
         riverlands5.briHyle268,
         riverlands5.briPodrick268,
+        riverlands5.briGendry268,
+      ],
+    },
+    // Stage 6 (#1970), the show: Riverrun, "No One" (58), ordered as her role
+    // is. The books: Jaime I (320), ordered by "No One" (58). Her show side to
+    // 56 is the North's (#1965).
+    {
+      episode: 58,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        riverlands6.briJaime58,
+        riverlands6.briBrynden58,
+        riverlands6.briSansa58,
+        riverlands6.briPodrick58,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 320,
+      source: 'chapter',
+      value: [
+        riverlands6.briJaime320,
+        riverlands6.briCatelyn320,
+        riverlands6.briPodrick320,
+        riverlands6.briHyle320,
         riverlands5.briGendry268,
       ],
     },

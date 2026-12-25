@@ -2117,24 +2117,24 @@ const riverlands = {
     character: 'catelyn-stark',
     type: { en: 'Judge', it: 'Giudice' },
     summary: {
-      en: 'Catelyn Stark, back from the grave as Lady Stoneheart, who leads the outlaws holding Hyle, Brienne and Podrick. Hyle begs for mercy, but Lady Stoneheart orders all three hanged.',
-      it: 'Catelyn Stark, tornata dalla tomba come Lady Stoneheart, a capo dei fuorilegge che tengono prigionieri Hyle, Brienne e Podrick. Hyle chiede pietà, ma Lady Stoneheart ordina di impiccarli tutti e tre.',
+      en: 'Catelyn Stark, back from the grave as Lady Stoneheart, who leads the outlaws holding Hyle, Brienne and Podrick. Hyle begged for mercy, but Lady Stoneheart ordered all three hanged.',
+      it: 'Catelyn Stark, tornata dalla tomba come Lady Stoneheart, a capo dei fuorilegge che tengono prigionieri Hyle, Brienne e Podrick. Hyle ha chiesto pietà, ma Lady Stoneheart ha ordinato di impiccarli tutti e tre.',
     },
   },
   hylBrienne268: {
     character: 'brienne-of-tarth',
-    type: { en: 'Fellow captive', it: 'Compagna di prigionia' },
+    type: { en: 'Woman taken with him', it: 'Donna presa con lui' },
     summary: {
-      en: 'The woman brought with Hyle before Lady Stoneheart. Brienne will not choose between killing Jaime and the noose, and the nooses go round all three captives’ necks.',
-      it: 'La donna portata insieme a Hyle davanti a Lady Stoneheart. Brienne rifiuta di scegliere tra uccidere Jaime e la forca, e i cappi si stringono al collo di tutti e tre i prigionieri.',
+      en: 'The woman brought with Hyle before Lady Stoneheart. Brienne would not choose between killing Jaime and the noose, and the nooses went round all three captives’ necks.',
+      it: 'La donna portata insieme a Hyle davanti a Lady Stoneheart. Brienne ha rifiutato di scegliere tra uccidere Jaime e la forca, e i cappi si sono stretti al collo di tutti e tre i prigionieri.',
     },
   },
   hylPodrick268: {
     character: 'podrick-payne',
     type: { en: 'Fellow captive', it: 'Compagno di prigionia' },
     summary: {
-      en: 'Brienne’s squire, taken with Hyle and Brienne. Podrick faces the noose without a word.',
-      it: 'Lo scudiero di Brienne, prigioniero con Hyle e Brienne. Podrick affronta il cappio senza una parola.',
+      en: 'Brienne’s squire, taken with Hyle and Brienne. Podrick faced the noose without a word.',
+      it: 'Lo scudiero di Brienne, prigioniero con Hyle e Brienne. Podrick ha affrontato il cappio senza una parola.',
     },
   },
   // Nimble Dick, the books: Brienne III (240), his gate, and Brienne IV
@@ -2233,8 +2233,8 @@ const riverlands = {
     character: 'daenerys-targaryen',
     type: { en: 'Bride he wants', it: 'Sposa che vuole' },
     summary: {
-      en: 'The dragon queen in Slaver’s Bay, whom Euron means to marry so as to take the Iron Throne. Euron sends Victarion to bring Daenerys back.',
-      it: 'La regina dei draghi nella Baia degli Schiavisti, che Euron vuole sposare per prendersi il Trono di Spade. Euron manda Victarion a riportare Daenerys.',
+      en: 'The dragon queen across the narrow sea, whom Euron means to marry so as to take the Iron Throne. Euron sends Victarion to bring Daenerys back.',
+      it: 'La regina dei draghi oltre il Mare Stretto, che Euron vuole sposare per prendersi il Trono di Spade. Euron manda Victarion a riportare Daenerys.',
     },
   },
   eurAsha255: {
@@ -2282,8 +2282,8 @@ const riverlands = {
     character: 'cersei-lannister',
     type: { en: 'Niece', it: 'Nipote' },
     summary: {
-      en: 'The queen regent, Genna’s niece. Genna calls the arming of the Faith idiotic, and scorns the queen’s choice of councillors and the queen’s refusal of Kevan as Hand.',
-      it: 'La regina reggente, nipote di Genna. Genna giudica idiota aver riarmato la Fede, e disprezza i consiglieri scelti dalla regina e il rifiuto della regina di nominare Primo Cavaliere Kevan.',
+      en: 'The queen, Genna’s niece. Genna calls the arming of the Faith idiotic, and scorns the queen’s choice of councillors and the queen’s refusal of Kevan as Hand.',
+      it: 'La regina, nipote di Genna. Genna giudica idiota aver riarmato la Fede, e disprezza i consiglieri scelti dalla regina e il rifiuto della regina di nominare Primo Cavaliere Kevan.',
     },
   },
   // Emmon Frey, the books: Jaime V (259), his gate, and Jaime VII (270),
@@ -2316,16 +2316,16 @@ const riverlands = {
     character: 'jaime-lannister',
     type: { en: 'Wife’s nephew', it: 'Nipote della moglie' },
     summary: {
-      en: 'Genna’s nephew, who has taken Riverrun for Emmon without a battle. Emmon demands Edmure’s head, and Jaime refuses.',
-      it: 'Il nipote di Genna, che ha preso Delta delle Acque per Emmon senza combattere. Emmon pretende la testa di Edmure, e Jaime rifiuta.',
+      en: 'Genna’s nephew, who took Riverrun for Emmon without a battle. Emmon demanded Edmure’s head, and Jaime refused.',
+      it: 'Il nipote di Genna, che ha preso Delta delle Acque per Emmon senza combattere. Emmon ha preteso la testa di Edmure, e Jaime ha rifiutato.',
     },
   },
   emmEdmure270: {
     character: 'edmure-tully',
     type: { en: 'Former lord of Riverrun', it: 'Ex lord di Delta delle Acque' },
     summary: {
-      en: 'Lord Hoster’s son, who helped Brynden escape when Riverrun was yielded. Emmon demands Edmure’s head, but Jaime sends Edmure west to Casterly Rock as a prisoner.',
-      it: 'Il figlio di lord Hoster, che alla resa di Delta delle Acque ha aiutato Brynden a fuggire. Emmon pretende la testa di Edmure, ma Jaime manda Edmure prigioniero a Castel Granito.',
+      en: 'Lord Hoster’s son, who helped Brynden escape when Riverrun was yielded. Emmon demanded Edmure’s head, but Jaime sent Edmure west to Casterly Rock as a prisoner.',
+      it: 'Il figlio di lord Hoster, che alla resa di Delta delle Acque ha aiutato Brynden a fuggire. Emmon ha preteso la testa di Edmure, ma Jaime ha mandato Edmure prigioniero a Castel Granito.',
     },
   },
   // Daven Lannister, the books: Jaime V (259), his gate, and Jaime VII
@@ -2390,8 +2390,8 @@ const riverlands = {
     character: 'jaime-lannister',
     type: { en: 'Cousin', it: 'Cugino' },
     summary: {
-      en: 'His cousin, the Lord Commander, who takes Riverrun without a battle.',
-      it: 'Il cugino, Lord Comandante, che prende Delta delle Acque senza combattere.',
+      en: 'His cousin, the Lord Commander, who took Riverrun without a battle.',
+      it: 'Il cugino, Lord Comandante, che ha preso Delta delle Acque senza combattere.',
     },
   },
   davBrynden270: {
@@ -2406,8 +2406,8 @@ const riverlands = {
     character: 'edmure-tully',
     type: { en: 'Prisoner', it: 'Prigioniero' },
     summary: {
-      en: 'Lord Hoster’s son, who yielded Riverrun and helped Brynden escape. Jaime sends Edmure west as a prisoner.',
-      it: 'Il figlio di lord Hoster, che ha ceduto Delta delle Acque e ha aiutato Brynden a fuggire. Jaime manda Edmure prigioniero a ovest.',
+      en: 'Lord Hoster’s son, who yielded Riverrun and helped Brynden escape. Jaime sent Edmure west as a prisoner.',
+      it: 'Il figlio di lord Hoster, che ha ceduto Delta delle Acque e ha aiutato Brynden a fuggire. Jaime ha mandato Edmure prigioniero a ovest.',
     },
   },
   davEmmon270: {
@@ -2783,6 +2783,49 @@ const kingsLanding6 = {
     summary: {
       en: 'The young queen, awaiting her trial. The High Septon admits that the case against her is weak.',
       it: 'La giovane regina, in attesa del processo. L’Alto Septon ammette che le accuse contro di lei sono deboli.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+const riverlands6 = {
+  eurBalon55: {
+    character: 'balon-greyjoy',
+    type: { en: 'Brother he killed', it: 'Fratello che ha ucciso' },
+    summary: {
+      en: 'His brother the king, whom Euron threw from a rope bridge at Pyke. At the kingsmoot Euron admits the killing: his only regret is not doing it sooner.',
+      it: 'Il fratello re, che Euron ha gettato da un ponte di corda di Pyke. All’acclamazione di re Euron ammette l’omicidio: rimpiange solo di non averlo fatto prima.',
+    },
+  },
+  eurYara55: {
+    character: 'asha-greyjoy',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'Balon’s daughter, who claims the throne at the kingsmoot and accuses Euron of Balon’s murder. When the ironborn choose Euron, Yara flees with Theon and the best ships, and Euron orders a fleet built to hunt them down.',
+      it: 'La figlia di Balon, che all’acclamazione di re reclama il trono e accusa Euron dell’omicidio di Balon. Quando gli uomini di ferro scelgono Euron, Yara fugge con Theon e le navi migliori, ed Euron ordina di costruire una flotta per dar loro la caccia.',
+    },
+  },
+  eurTheon55: {
+    character: 'theon-greyjoy',
+    type: { en: 'Nephew', it: 'Nipote' },
+    summary: {
+      en: 'Balon’s son. Before the ironborn Euron mocks Theon’s defeats and maiming. Theon backs his sister’s claim and flees with Yara.',
+      it: 'Il figlio di Balon. Davanti agli uomini di ferro Euron deride le sconfitte e la mutilazione di Theon. Theon sostiene la pretesa della sorella e fugge con Yara.',
+    },
+  },
+  eurAeron55: {
+    character: 'aeron-greyjoy',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother the priest, who leads the kingsmoot. Aeron takes Euron into the sea to be drowned by custom. Once Euron revives, Aeron crowns him king.',
+      it: 'Il fratello sacerdote, che guida l’acclamazione di re. Aeron porta Euron in mare per annegarlo secondo l’usanza. Quando Euron torna in vita, Aeron lo incorona re.',
+    },
+  },
+  eurDaenerys55: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Bride he wants', it: 'Sposa che vuole' },
+    summary: {
+      en: 'The dragon queen. Euron wins the kingsmoot by promising to marry Daenerys and bring the queen’s army and dragons to Westeros.',
+      it: 'La regina dei draghi. Euron vince l’acclamazione di re promettendo di sposare Daenerys e di portare a Westeros l’esercito e i draghi della regina.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -3932,6 +3975,20 @@ export const season5Relationships = {
         riverlands.eurDaenerys255,
         riverlands.eurAsha255,
         riverlands.eurAeron255,
+      ],
+    },
+    // Stage 6 (#1970), the show: "The Door" (55), his gate, ordered by The
+    // Drowned Man (245).
+    {
+      episode: 55,
+      chapter: 245,
+      source: 'episode',
+      value: [
+        riverlands6.eurBalon55,
+        riverlands6.eurYara55,
+        riverlands6.eurTheon55,
+        riverlands6.eurAeron55,
+        riverlands6.eurDaenerys55,
       ],
     },
   ],

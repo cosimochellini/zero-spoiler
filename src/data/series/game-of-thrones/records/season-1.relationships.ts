@@ -4777,7 +4777,7 @@ const north = {
   },
   harEddardDead: {
     character: 'eddard-stark',
-    type: { en: 'Lord', it: 'Signore' },
+    type: { en: 'Late lord', it: 'Signore defunto' },
     summary: {
       en: 'The lord who sent him with Lord Beric. Eddard was beheaded in the capital.',
       it: 'Il lord che lo aveva mandato con lord Beric. Eddard è stato decapitato nella capitale.',
@@ -14849,7 +14849,7 @@ const riverlands3 = {
   },
   edRobb29: {
     character: 'robb-stark',
-    type: { en: 'Nephew and king', it: 'Nipote e re' },
+    type: { en: 'Late nephew', it: 'Nipote defunto' },
     summary: {
       en: 'His nephew, who called him the best match House Frey was ever offered. He was killed at the Twins the night of the wedding.',
       it: 'Suo nipote, che lo aveva definito il miglior partito mai offerto a Casa Frey. È stato ucciso alle Torri Gemelle la notte delle nozze.',
@@ -15148,7 +15148,7 @@ const riverlands3 = {
   },
   brRobb29: {
     character: 'robb-stark',
-    type: { en: 'Great-nephew and king', it: 'Pronipote e re' },
+    type: { en: 'Late great-nephew', it: 'Pronipote defunto' },
     summary: {
       en: 'Catelyn’s son, whom Brynden followed to the Twins for Edmure’s wedding. He was killed at the feast after Brynden left the hall.',
       it: 'Il figlio di Catelyn, che Brynden aveva seguito alle Torri Gemelle per le nozze di Edmure. È stato ucciso al banchetto dopo che Brynden era uscito dalla sala.',
@@ -15174,8 +15174,8 @@ const riverlands3 = {
     character: 'walder-frey',
     type: { en: 'Host', it: 'Ospite che accoglie' },
     summary: {
-      en: 'The lord of the Twins, at whose wedding feast Brynden drinks too much and leaves the hall to relieve himself.',
-      it: 'Il signore delle Torri Gemelle, alla cui festa nuziale Brynden beve troppo ed esce dalla sala per liberarsi.',
+      en: 'The lord of the Twins, at whose wedding feast Brynden drank too much and left the hall to relieve himself.',
+      it: 'Il signore delle Torri Gemelle, alla cui festa nuziale Brynden ha bevuto troppo ed è uscito dalla sala per liberarsi.',
     },
   },
   // Brynden, the books
@@ -15277,7 +15277,7 @@ const riverlands3 = {
   },
   brRobb195: {
     character: 'robb-stark',
-    type: { en: 'Great-nephew and king', it: 'Pronipote e re' },
+    type: { en: 'Late great-nephew', it: 'Pronipote defunto' },
     summary: {
       en: 'Catelyn’s son, with whom Brynden berated Edmure and heard Lord Walder’s terms. He was killed at the Twins.',
       it: 'Il figlio di Catelyn, con cui Brynden aveva rimproverato Edmure e ascoltato le condizioni di lord Walder. È stato ucciso alle Torri Gemelle.',
@@ -15552,10 +15552,7 @@ const riverlands3 = {
   },
   wfRobb30: {
     character: 'robb-stark',
-    type: {
-      en: 'King who broke his word',
-      it: 'Re che ha mancato alla parola',
-    },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'The king who broke his promise to marry a Frey, and was killed in Walder’s hall for it.',
       it: 'Il re che aveva mancato alla promessa di sposare una Frey, e per questo è stato ucciso nella sala di Walder.',
@@ -15631,10 +15628,7 @@ const riverlands3 = {
   },
   wfRobb195: {
     character: 'robb-stark',
-    type: {
-      en: 'King who broke his word',
-      it: 'Re che ha mancato alla parola',
-    },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'The king who broke his oath to marry a Frey. When the slaughter began Walder watched from his seat, and mocked him as he rose wounded.',
       it: 'Il re che aveva infranto il giuramento di sposare una Frey. Quando è cominciato il massacro Walder ha guardato dal suo seggio, e lo ha deriso mentre si rialzava ferito.',
@@ -23482,16 +23476,16 @@ const arya4 = {
     character: 'arya-stark',
     type: { en: 'Girl who leaves him', it: 'Ragazza che lo abbandona' },
     summary: {
-      en: 'Eddard’s daughter, his captive. Badly hurt after the fight with Brienne, he begs her to kill him. She takes his silver and leaves him.',
-      it: 'La figlia di Eddard, sua prigioniera. Gravemente ferito dopo lo scontro con Brienne, lui la implora di ucciderlo. Lei gli prende l’argento e lo lascia lì.',
+      en: 'Eddard’s daughter, who was his captive. Badly hurt after the fight with Brienne, Sandor begged Arya to kill him. She took his silver and left him.',
+      it: 'La figlia di Eddard, che era sua prigioniera. Gravemente ferito dopo lo scontro con Brienne, Sandor ha implorato Arya di ucciderlo. Lei gli ha preso l’argento e lo ha lasciato lì.',
     },
   },
   sanBrienne40: {
     character: 'brienne-of-tarth',
     type: { en: 'Opponent', it: 'Avversaria' },
     summary: {
-      en: 'A woman sworn to Arya’s mother, who wants to take Arya with her. He says her sword is Lannister gold and accuses her of serving the Lannisters. They fight, and she beats him and leaves him wounded at the foot of a drop.',
-      it: 'Una donna che aveva giurato fedeltà alla madre di Arya e vuole portare Arya con sé. Lui la accusa di servire i Lannister per via della spada di Brienne, si battono, e lei lo sconfigge e lo lascia ferito ai piedi di un dirupo.',
+      en: 'A woman sworn to Arya’s mother, who wanted to take Arya with her. Sandor said her sword was Lannister gold and accused her of serving the Lannisters. They fought, and Brienne beat him and left him wounded at the foot of a drop.',
+      it: 'Una donna che aveva giurato fedeltà alla madre di Arya e voleva portare Arya con sé. Sandor l’ha accusata di servire i Lannister per via della spada di Brienne; si sono battuti, e Brienne lo ha sconfitto e lo ha lasciato ferito ai piedi di un dirupo.',
     },
   },
   sanPodrick40: {
@@ -23531,8 +23525,8 @@ const arya4 = {
     character: 'arya-stark',
     type: { en: 'Girl who leaves him', it: 'Ragazza che lo abbandona' },
     summary: {
-      en: 'Eddard’s daughter, his captive. She fights beside him at the inn at the crossroads. Wounded and feverish, he falls from his horse and asks her to kill him. She leaves him and rides on.',
-      it: 'La figlia di Eddard, sua prigioniera. Combatte al fianco di Sandor alla locanda all’incrocio. Ferito e con la febbre, lui cade da cavallo e le chiede di ucciderlo. Lei lo lascia lì e prosegue a cavallo.',
+      en: 'Eddard’s daughter, who was his captive. She fought beside him at the inn at the crossroads. Wounded and feverish, he fell from his horse and asked her to kill him. She left him and rode on.',
+      it: 'La figlia di Eddard, che era sua prigioniera. Ha combattuto al fianco di Sandor alla locanda all’incrocio. Ferito e con la febbre, Sandor è caduto da cavallo e le ha chiesto di ucciderlo. Lei lo ha lasciato lì ed è ripartita a cavallo.',
     },
   },
   sanPolliver218: {
@@ -29246,10 +29240,10 @@ const dorne5 = {
   },
   brnCersei262: {
     character: 'cersei-lannister',
-    type: { en: 'Queen regent', it: 'Regina reggente' },
+    type: { en: 'Queen', it: 'Regina' },
     summary: {
-      en: 'The queen regent, uneasy with Bronn ruling so near King’s Landing. Cersei wonders whether Falyse could be set against Bronn, but it is too late.',
-      it: 'La regina reggente, a disagio con Bronn signore così vicino ad Approdo del Re. Cersei si chiede se si possa usare Falyse contro Bronn, ma è troppo tardi.',
+      en: 'The king’s mother, then queen regent, uneasy with Bronn ruling so near King’s Landing. Cersei wondered whether Falyse could be set against Bronn, but it was too late.',
+      it: 'La madre del re, allora regina reggente, a disagio con Bronn signore così vicino ad Approdo del Re. Cersei si è chiesta se si potesse usare Falyse contro Bronn, ma era troppo tardi.',
     },
   },
   // Jaime, the show: "The Wars To Come" (41) to "Mother's Mercy" (50). His
@@ -30983,24 +30977,24 @@ const riverlands5 = {
     character: 'edmure-tully',
     type: { en: 'Prisoner', it: 'Prigioniero' },
     summary: {
-      en: 'Lord Hoster’s son, who yielded Riverrun and helped Brynden escape from it. Jaime will not give Emmon Frey Edmure’s head, and sends Edmure west to Casterly Rock as a prisoner.',
-      it: 'Il figlio di lord Hoster, che ha ceduto Delta delle Acque e ha aiutato Brynden a fuggire. Jaime non concede a Emmon Frey la testa di Edmure, e manda Edmure prigioniero a Castel Granito.',
+      en: 'Lord Hoster’s son, who yielded Riverrun and helped Brynden escape from it. Jaime would not give Emmon Frey Edmure’s head, and sent Edmure west to Casterly Rock as a prisoner.',
+      it: 'Il figlio di lord Hoster, che ha ceduto Delta delle Acque e ha aiutato Brynden a fuggire. Jaime non ha concesso a Emmon Frey la testa di Edmure, e ha mandato Edmure prigioniero a Castel Granito.',
     },
   },
   jaiBrynden270: {
     character: 'brynden-tully',
     type: { en: 'Escaped knight', it: 'Cavaliere fuggito' },
     summary: {
-      en: 'Catelyn’s uncle, who held Riverrun. Brynden escaped when Edmure yielded the castle; the Lannisters search, but Jaime knows Brynden will not be found.',
-      it: 'Lo zio di Catelyn, che difendeva Delta delle Acque. Brynden è fuggito quando Edmure ha ceduto il castello; i Lannister lo cercano, ma Jaime sa che non verrà trovato.',
+      en: 'Catelyn’s uncle, who held Riverrun. Brynden escaped when Edmure yielded the castle; the Lannisters searched, but Jaime knew Brynden would not be found.',
+      it: 'Lo zio di Catelyn, che difendeva Delta delle Acque. Brynden è fuggito quando Edmure ha ceduto il castello; i Lannister lo hanno cercato, ma Jaime sapeva che non sarebbe stato trovato.',
     },
   },
   jaiJeyne270: {
     character: 'jeyne-westerling',
     type: { en: 'Robb’s widow', it: 'Vedova di Robb' },
     summary: {
-      en: 'Robb Stark’s widow. When Lady Sybell moves to slap Jeyne, Jaime steps in and gently sends Jeyne from the room. Jaime has Jeyne sent west under guard with Edmure, and judges Jeyne twice as dangerous as Edmure.',
-      it: 'La vedova di Robb Stark. Quando lady Sybell fa per schiaffeggiare Jeyne, Jaime interviene e fa uscire Jeyne con gentilezza. Jaime manda Jeyne a ovest sotto scorta insieme a Edmure, e giudica Jeyne due volte più pericolosa di Edmure.',
+      en: 'Robb Stark’s widow. When Lady Sybell moved to slap Jeyne, Jaime stepped in and gently sent Jeyne from the room. Jaime had Jeyne sent west under guard with Edmure, and judged Jeyne twice as dangerous as Edmure.',
+      it: 'La vedova di Robb Stark. Quando lady Sybell ha fatto per schiaffeggiare Jeyne, Jaime è intervenuto e ha fatto uscire Jeyne con gentilezza. Jaime ha mandato Jeyne a ovest sotto scorta insieme a Edmure, e ha giudicato Jeyne due volte più pericolosa di Edmure.',
     },
   },
   jaiCersei270: {
@@ -31080,24 +31074,24 @@ const riverlands5 = {
     character: 'catelyn-stark',
     type: { en: 'Judge', it: 'Giudice' },
     summary: {
-      en: 'Lady Stoneheart, who leads the outlaws now. Lady Stoneheart orders Podrick hanged with Brienne and Hyle.',
-      it: 'Lady Stoneheart, che ora guida i fuorilegge. Lady Stoneheart ordina di impiccare Podrick insieme a Brienne e Hyle.',
+      en: 'Lady Stoneheart, who leads the outlaws now. Lady Stoneheart ordered Podrick hanged with Brienne and Hyle.',
+      it: 'Lady Stoneheart, che ora guida i fuorilegge. Lady Stoneheart ha ordinato di impiccare Podrick insieme a Brienne e Hyle.',
     },
   },
   podBrienne268: {
     character: 'brienne-of-tarth',
     type: { en: 'Lady he follows', it: 'Lady che segue' },
     summary: {
-      en: 'The woman he rides with, who will not choose between killing Jaime and the noose. Podrick faces the noose beside Brienne without a word.',
-      it: 'La donna con cui viaggia, che rifiuta di scegliere tra uccidere Jaime e la forca. Podrick affronta il cappio accanto a Brienne senza una parola.',
+      en: 'The woman he rode with, who would not choose between killing Jaime and the noose. Podrick faced the noose beside Brienne without a word.',
+      it: 'La donna con cui viaggiava, che ha rifiutato di scegliere tra uccidere Jaime e la forca. Podrick ha affrontato il cappio accanto a Brienne senza una parola.',
     },
   },
   podHyle268: {
     character: 'hyle-hunt',
     type: { en: 'Fellow captive', it: 'Compagno di prigionia' },
     summary: {
-      en: 'The knight taken with Podrick and Brienne, who begs for mercy.',
-      it: 'Il cavaliere preso con Podrick e Brienne, che chiede pietà.',
+      en: 'The knight taken with Podrick and Brienne, who begged for mercy.',
+      it: 'Il cavaliere preso con Podrick e Brienne, che ha chiesto pietà.',
     },
   },
   // Catelyn, the books: Brienne VIII (268), as Lady Stoneheart.
@@ -31105,8 +31099,8 @@ const riverlands5 = {
     character: 'brienne-of-tarth',
     type: { en: 'Accused', it: 'Accusata' },
     summary: {
-      en: 'Her former sworn sword, brought before Lady Stoneheart with Oathkeeper and King Tommen’s writ. Brienne will not choose between killing Jaime and the noose, and Lady Stoneheart orders Brienne hanged with Podrick and Hyle.',
-      it: 'La sua ex spada giurata, portata davanti a Lady Stoneheart con Giuramento e la lettera di re Tommen. Brienne rifiuta di scegliere tra uccidere Jaime e la forca, e Lady Stoneheart ordina di impiccare Brienne insieme a Podrick e Hyle.',
+      en: 'Her former sworn sword, brought before Lady Stoneheart with Oathkeeper and King Tommen’s writ. Brienne would not choose between killing Jaime and the noose, and Lady Stoneheart ordered Brienne hanged with Podrick and Hyle.',
+      it: 'La sua ex spada giurata, portata davanti a Lady Stoneheart con Giuramento e la lettera di re Tommen. Brienne ha rifiutato di scegliere tra uccidere Jaime e la forca, e Lady Stoneheart ha ordinato di impiccare Brienne insieme a Podrick e Hyle.',
     },
   },
   ctJaime268: {
@@ -31136,10 +31130,10 @@ const riverlands5 = {
   // Thoros, the books: Brienne VIII (268).
   thoBrienne268: {
     character: 'brienne-of-tarth',
-    type: { en: 'Prisoner', it: 'Prigioniera' },
+    type: { en: 'Accused', it: 'Accusata' },
     summary: {
-      en: 'The wounded woman the outlaws bring to their cave. Thoros tells Brienne that a grimmer shadow leads the outlaws in Beric’s place.',
-      it: 'La donna ferita che i fuorilegge portano nella grotta. Thoros dice a Brienne che al posto di Beric ora guida i fuorilegge un’ombra più cupa.',
+      en: 'The wounded woman the outlaws brought to their cave. Thoros tells Brienne that a grimmer shadow leads the outlaws in Beric’s place.',
+      it: 'La donna ferita che i fuorilegge hanno portato nella grotta. Thoros dice a Brienne che al posto di Beric ora guida i fuorilegge un’ombra più cupa.',
     },
   },
   thoBeric268: {
@@ -31212,10 +31206,10 @@ const riverlands5 = {
   },
   genBrienne268: {
     character: 'brienne-of-tarth',
-    type: { en: 'Prisoner', it: 'Prigioniera' },
+    type: { en: 'Woman he saved', it: 'Donna che ha salvato' },
     summary: {
-      en: 'The woman Biter mauled at the inn. The outlaws carry Brienne to Lady Stoneheart, who orders Brienne hanged.',
-      it: 'La donna aggredita da Mordente alla locanda. I fuorilegge portano Brienne da Lady Stoneheart, che ordina di impiccare Brienne.',
+      en: 'The woman Biter mauled at the inn. The outlaws carried Brienne to Lady Stoneheart, who ordered Brienne hanged.',
+      it: 'La donna aggredita da Mordente alla locanda. I fuorilegge hanno portato Brienne da Lady Stoneheart, che ha ordinato di impiccare Brienne.',
     },
   },
   // Brynden, the books: Jaime VI (264), the parley, and Jaime VII (270).
@@ -31255,23 +31249,23 @@ const riverlands5 = {
     character: 'edmure-tully',
     type: { en: 'Nephew', it: 'Nipote' },
     summary: {
-      en: 'His nephew, who yields Riverrun to the Lannisters and helps Brynden slip out of the castle. Edmure is sent west as a prisoner.',
-      it: 'Il nipote, che cede Delta delle Acque ai Lannister e aiuta Brynden a uscire dal castello. Edmure viene mandato prigioniero a ovest.',
+      en: 'His nephew, who yielded Riverrun to the Lannisters and helped Brynden slip out of the castle. Edmure was sent west as a prisoner.',
+      it: 'Il nipote, che ha ceduto Delta delle Acque ai Lannister e ha aiutato Brynden a uscire dal castello. Edmure è stato mandato prigioniero a ovest.',
     },
   },
   brJaime270: {
     character: 'jaime-lannister',
-    type: { en: 'Besieger', it: 'Assediante' },
+    type: { en: 'Enemy commander', it: 'Comandante nemico' },
     summary: {
-      en: 'The Lord Commander who takes Riverrun without a battle. Jaime’s men search for Brynden in vain.',
-      it: 'Il Lord Comandante che prende Delta delle Acque senza combattere. Gli uomini di Jaime cercano Brynden invano.',
+      en: 'The Lord Commander who took Riverrun without a battle. Jaime’s men searched for Brynden in vain.',
+      it: 'Il Lord Comandante che ha preso Delta delle Acque senza combattere. Gli uomini di Jaime hanno cercato Brynden invano.',
     },
   },
   brJeyne270: {
     character: 'jeyne-westerling',
     type: { en: 'Robb’s widow', it: 'Vedova di Robb' },
     summary: {
-      en: 'Robb’s widow, sent west under guard once the castle is yielded.',
+      en: 'Robb’s widow, sent west under guard once the castle was yielded.',
       it: 'La vedova di Robb, mandata a ovest sotto scorta dopo la resa del castello.',
     },
   },
@@ -31328,24 +31322,24 @@ const riverlands5 = {
     character: 'jaime-lannister',
     type: { en: 'Captor', it: 'Carceriere' },
     summary: {
-      en: 'The Kingslayer, to whom Edmure yields Riverrun. Jaime will not give Edmure’s head to Emmon Frey, and sends Edmure west to Casterly Rock as a prisoner.',
-      it: 'Lo Sterminatore di re, a cui Edmure cede Delta delle Acque. Jaime non concede a Emmon Frey la testa di Edmure, e manda Edmure prigioniero a Castel Granito.',
+      en: 'The Kingslayer, to whom Edmure yielded Riverrun. Jaime would not give Edmure’s head to Emmon Frey, and sent Edmure west to Casterly Rock as a prisoner.',
+      it: 'Lo Sterminatore di re, a cui Edmure ha ceduto Delta delle Acque. Jaime non ha concesso a Emmon Frey la testa di Edmure, e ha mandato Edmure prigioniero a Castel Granito.',
     },
   },
   edBrynden270: {
     character: 'brynden-tully',
     type: { en: 'Uncle', it: 'Zio' },
     summary: {
-      en: 'His uncle, whom Edmure helps escape as the castle is yielded.',
-      it: 'Lo zio, che Edmure aiuta a fuggire mentre cede il castello.',
+      en: 'His uncle, whom Edmure helped escape as the castle was yielded.',
+      it: 'Lo zio, che Edmure ha aiutato a fuggire mentre cedeva il castello.',
     },
   },
   edEmmon270: {
     character: 'emmon-frey',
     type: { en: 'Riverrun’s new lord', it: 'Nuovo lord di Delta delle Acque' },
     summary: {
-      en: 'Lord Walder’s son, Lord of Riverrun now in fact, who demands Edmure’s head.',
-      it: 'Il figlio di lord Walder, ora lord di Delta delle Acque di fatto, che pretende la testa di Edmure.',
+      en: 'Lord Walder’s son, Lord of Riverrun now in fact, who demanded Edmure’s head.',
+      it: 'Il figlio di lord Walder, ora lord di Delta delle Acque di fatto, che ha preteso la testa di Edmure.',
     },
   },
   // Ilyn, the books: Jaime III (253), Jaime IV (256) and Jaime VI (264).
@@ -31412,7 +31406,7 @@ const riverlands5 = {
   // card on Beric turns to the past.
   harBeric268: {
     character: 'beric-dondarrion',
-    type: { en: 'Commander', it: 'Comandante' },
+    type: { en: 'Late commander', it: 'Comandante defunto' },
     summary: {
       en: 'The lord Harwin rode with against Gregor Clegane, and who led the outlaws who fought in King Robert’s name. Beric has died, giving Catelyn the kiss of life.',
       it: 'Il lord con cui Harwin cavalcò contro Gregor Clegane, e che guidava i fuorilegge che combattevano nel nome di re Robert. Beric è morto dando a Catelyn il bacio della vita.',
@@ -33174,6 +33168,473 @@ const beyond6 = {
     summary: {
       en: 'The boy raised as his brother’s bastard son, whom Benjen took north to join the Night’s Watch.',
       it: 'Il ragazzo cresciuto come figlio bastardo di suo fratello, che Benjen ha portato al nord perché si unisse ai Guardiani della notte.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+const riverlands6 = {
+  thnYara54: {
+    character: 'asha-greyjoy',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, who is angry that he would not leave the Dreadfort with her. Back at Pyke, Theon tells Yara that he does not want the crown and will help her win it.',
+      it: 'Sua sorella, arrabbiata perché Theon non ha voluto lasciare Forte Terrore con lei. Tornato a Pyke, Theon dice a Yara che non vuole la corona e che aiuterà Yara a ottenerla.',
+    },
+  },
+  thnBalon54: {
+    character: 'balon-greyjoy',
+    type: { en: 'Late father', it: 'Padre defunto' },
+    summary: {
+      en: 'His father, the king, killed on a bridge at Pyke. Theon learns of Balon’s death when he comes home.',
+      it: 'Suo padre, il re, ucciso su un ponte di Pyke. Theon viene a sapere della morte di Balon quando torna a casa.',
+    },
+  },
+  thnRamsay54: {
+    character: 'ramsay-snow',
+    type: { en: 'Former master', it: 'Ex padrone' },
+    summary: {
+      en: 'His former master, who broke him at the Dreadfort. Theon fled from Ramsay with Sansa.',
+      it: 'Il suo ex padrone, che lo ha spezzato a Forte Terrore. Theon è fuggito da Ramsay insieme a Sansa.',
+    },
+  },
+  thnSansa54: {
+    character: 'sansa-stark',
+    type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
+    summary: {
+      en: 'Eddard’s daughter, whom he saved from Winterfell. He left Sansa with Brienne and rode for home.',
+      it: 'La figlia di Eddard, che Theon ha salvato da Grande Inverno. Theon ha lasciato Sansa con Brienne ed è tornato a casa.',
+    },
+  },
+  thnYara55: {
+    character: 'asha-greyjoy',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, whom Theon backs for the throne at the kingsmoot. When the ironborn choose Euron, Theon and Yara flee with much of the Iron Fleet.',
+      it: 'Sua sorella, che Theon sostiene per il trono all’acclamazione di re. Quando gli uomini di ferro scelgono Euron, Theon e Yara fuggono con gran parte della Flotta di Ferro.',
+    },
+  },
+  thnEuron55: {
+    character: 'euron-greyjoy',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'His uncle, who admits killing Balon and mocks Theon’s defeats and maiming before the ironborn. Euron wins the kingsmoot, and Theon flees with Yara before Euron can kill them.',
+      it: 'Suo zio, che ammette di aver ucciso Balon e davanti agli uomini di ferro deride Theon per le sconfitte e la mutilazione subite. Euron vince l’acclamazione di re, e Theon fugge con Yara prima che Euron possa ucciderli.',
+    },
+  },
+  jaiBrynden57: {
+    character: 'brynden-tully',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Catelyn’s uncle, who has retaken Riverrun. At the parley Jaime warns that the Lannisters will show no mercy unless the castle yields. Brynden refuses: he has food for two years.',
+      it: 'Lo zio di Catelyn, che ha ripreso Delta delle Acque. Alla trattativa Jaime avverte che i Lannister non avranno pietà se il castello non si arrende. Brynden rifiuta: ha cibo per due anni.',
+    },
+  },
+  jaiEdmure57: {
+    character: 'edmure-tully',
+    type: { en: 'Hostage', it: 'Ostaggio' },
+    summary: {
+      en: 'Lord Hoster’s son, a prisoner of the Freys, who bring Edmure before the walls with a noose round his neck. The Blackfish calls their bluff, and Jaime takes the siege out of the Freys’ hands.',
+      it: 'Il figlio di lord Hoster, prigioniero dei Frey, che portano Edmure davanti alle mura con un cappio al collo. Il Pesce Nero non cede al ricatto, e Jaime toglie l’assedio dalle mani dei Frey.',
+    },
+  },
+  jaiBronn57: {
+    character: 'bronn',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'The sellsword who rides with Jaime at the head of the Lannister army to Riverrun.',
+      it: 'Il mercenario che cavalca con Jaime alla testa dell’esercito dei Lannister fino a Delta delle Acque.',
+    },
+  },
+  jaiBronn60: {
+    character: 'bronn',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'The sellsword who rode with Jaime to Riverrun. The two feast at the Twins, then lead the army back to King’s Landing.',
+      it: 'Il mercenario che ha cavalcato con Jaime fino a Delta delle Acque. I due banchettano alle Torri Gemelle, poi riportano l’esercito ad Approdo del Re.',
+    },
+  },
+  jaiBrienne58: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Old companion', it: 'Vecchia compagna' },
+    summary: {
+      en: 'Brienne, who comes to the siege to win the Blackfish over for Sansa. Jaime lets Brienne try, offering the Blackfish safe passage, and tells her to keep Oathkeeper. As Brienne rows away from the fallen castle, Jaime waves to her.',
+      it: 'Brienne, che arriva all’assedio per convincere il Pesce Nero ad aiutare Sansa. Jaime lascia tentare Brienne, offrendo al Pesce Nero di andarsene indenne, e le dice di tenere Giuramento. Mentre Brienne si allontana a remi dal castello caduto, Jaime la saluta con la mano.',
+    },
+  },
+  jaiEdmure58: {
+    character: 'edmure-tully',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'Lord Hoster’s son. Jaime tells Edmure that Roslin has borne Edmure a son, and threatens to throw the baby over the walls with a catapult unless Riverrun yields. Edmure has the gates opened.',
+      it: 'Il figlio di lord Hoster. Jaime dice a Edmure che Roslin ha dato a Edmure un figlio, e minaccia di lanciare il bambino oltre le mura con una catapulta se Delta delle Acque non si arrende. Edmure fa aprire le porte.',
+    },
+  },
+  jaiBrynden58: {
+    character: 'brynden-tully',
+    type: { en: 'Late enemy', it: 'Nemico defunto' },
+    summary: {
+      en: 'Catelyn’s uncle, who would not yield Riverrun. When Edmure opened the gates, Brynden stayed to fight and was killed.',
+      it: 'Lo zio di Catelyn, che non ha voluto cedere Delta delle Acque. Quando Edmure ha aperto le porte, Brynden è rimasto a combattere ed è stato ucciso.',
+    },
+  },
+  jaiCersei58: {
+    character: 'cersei-lannister',
+    type: { en: 'Sister and lover', it: 'Sorella e amante' },
+    summary: {
+      en: 'His twin. Jaime tells Edmure that, to get back to Cersei, Jaime would kill every Tully who stood in the way.',
+      it: 'La gemella. Jaime dice a Edmure che per tornare da Cersei ucciderebbe tutti i Tully che si mettessero in mezzo.',
+    },
+  },
+  jaiCersei60: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'His twin. Back in King’s Landing, Jaime finds the Great Sept destroyed and watches Cersei crowned Queen of the Seven Kingdoms.',
+      it: 'La gemella. Tornato ad Approdo del Re, Jaime trova il Grande Tempio di Baelor distrutto e assiste all’incoronazione di Cersei a regina dei Sette Regni.',
+    },
+  },
+  jaiTommen60: {
+    character: 'tommen-baratheon',
+    type: { en: 'Late king and son', it: 'Re e figlio defunto' },
+    summary: {
+      en: 'The boy king, who stripped Jaime of his place in the Kingsguard. Tommen threw himself from a window after the Great Sept burned.',
+      it: 'Il giovane re, che ha rimosso Jaime dalla Guardia reale. Tommen si è gettato da una finestra dopo l’incendio del Grande Tempio di Baelor.',
+    },
+  },
+  jaiWalder60: {
+    character: 'walder-frey',
+    type: { en: 'Late ally', it: 'Alleato defunto' },
+    summary: {
+      en: 'The lord of the Twins, who feasts Jaime for the taking of Riverrun and calls the two of them kingslayers. Jaime scorns Walder and walks out. After Jaime leaves, Arya Stark kills Walder in the hall of the Twins.',
+      it: 'Il signore delle Torri Gemelle, che festeggia con Jaime la presa di Delta delle Acque e dice che sono entrambi sterminatori di re. Jaime disprezza Walder e se ne va. Dopo la partenza di Jaime, Arya Stark uccide Walder nella sala delle Torri Gemelle.',
+    },
+  },
+  jaiBrienne320: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Old companion', it: 'Vecchia compagna' },
+    summary: {
+      en: 'Brienne, whom Jaime sent after Sansa with Oathkeeper. Her face bandaged, Brienne finds Jaime at Pennytree and says she has found Sansa. Jaime must come with her alone, Brienne says, or the Hound will kill the girl.',
+      it: 'Brienne, che Jaime ha mandato a cercare Sansa con Giuramento. Con il viso bendato, Brienne trova Jaime a Pennytree e dice di aver trovato Sansa. Jaime deve seguirla da solo, dice Brienne, o il Mastino ucciderà la ragazza.',
+    },
+  },
+  brnJaime51: {
+    character: 'jaime-lannister',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'Jaime, who argued in Dorne that Bronn only followed orders. The Martells let Bronn sail home with Jaime.',
+      it: 'Jaime, che a Dorne ha sostenuto che Bronn aveva solo eseguito gli ordini. I Martell hanno lasciato che Bronn tornasse a casa con Jaime.',
+    },
+  },
+  brnTrystane51: {
+    character: 'trystane-martell',
+    type: { en: 'Late prince', it: 'Principe defunto' },
+    summary: {
+      en: 'Prince Doran’s son, who spared Bronn on one condition, and to whom Bronn apologised for the blow. The Sand Snakes killed Trystane when Ellaria seized Dorne.',
+      it: 'Il figlio del principe Doran, che ha risparmiato Bronn a una condizione e a cui Bronn si è scusato per il colpo. Le Serpi delle Sabbie hanno ucciso Trystane quando Ellaria ha preso Dorne.',
+    },
+  },
+  brnAreo51: {
+    character: 'areo-hotah',
+    type: { en: 'Late captain', it: 'Capitano defunto' },
+    summary: {
+      en: 'Prince Doran’s captain, who elbowed Bronn to the floor for the blow to Trystane. Areo was stabbed in the back when Ellaria seized Dorne.',
+      it: 'Il capitano del principe Doran, che ha steso Bronn con una gomitata per il colpo dato a Trystane. Areo è stato pugnalato alla schiena quando Ellaria ha preso Dorne.',
+    },
+  },
+  brnJaime57: {
+    character: 'jaime-lannister',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'Jaime, with whom Bronn leads the Lannister army to Riverrun. There Jaime takes the siege out of the Freys’ hands.',
+      it: 'Jaime, con cui Bronn guida l’esercito dei Lannister a Delta delle Acque. Lì Jaime toglie l’assedio dalle mani dei Frey.',
+    },
+  },
+  brnJaime60: {
+    character: 'jaime-lannister',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'Jaime, with whom Bronn took Riverrun. The two feast at the Twins, then lead the army back to King’s Landing and find the Great Sept destroyed.',
+      it: 'Jaime, con cui Bronn ha preso Delta delle Acque. I due banchettano alle Torri Gemelle, poi riportano l’esercito ad Approdo del Re e trovano il Grande Tempio di Baelor distrutto.',
+    },
+  },
+  brnPodrick58: {
+    character: 'podrick-payne',
+    type: { en: 'Old acquaintance', it: 'Vecchia conoscenza' },
+    summary: {
+      en: 'Tyrion’s old squire, now Brienne’s, whom Bronn grabs by the neck in the Lannister camp. Bronn teases Podrick, then offers to teach him to fight dirty.',
+      it: 'Il vecchio scudiero di Tyrion, ora di Brienne, che Bronn afferra per il collo nel campo dei Lannister. Bronn prende in giro Podrick, poi si offre di insegnargli a combattere sporco.',
+    },
+  },
+  podBrienne58: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Lady he squires for', it: 'Signora di cui è scudiero' },
+    summary: {
+      en: 'The woman he squires for, who comes to Riverrun with Sansa’s letter for the Blackfish. When the castle falls, the Blackfish puts Podrick and Brienne in a boat, and the two row away.',
+      it: 'La donna di cui è scudiero, che arriva a Delta delle Acque con la lettera di Sansa per il Pesce Nero. Quando il castello cade, il Pesce Nero fa salire Podrick e Brienne su una barca, e i due si allontanano a remi.',
+    },
+  },
+  podBronn58: {
+    character: 'bronn',
+    type: { en: 'Old acquaintance', it: 'Vecchia conoscenza' },
+    summary: {
+      en: 'The sellsword, now riding with Jaime, who grabs Podrick by the neck in the Lannister camp. Bronn teases Podrick and offers him a lesson in fighting dirty.',
+      it: 'Il mercenario, ora al seguito di Jaime, che nel campo dei Lannister afferra Podrick per il collo. Bronn prende in giro Podrick e gli offre una lezione di combattimento sporco.',
+    },
+  },
+  podBrynden58: {
+    character: 'brynden-tully',
+    type: { en: 'Sansa’s late great-uncle', it: 'Prozio defunto di Sansa' },
+    summary: {
+      en: 'Sansa’s great-uncle, who would not leave Riverrun to help her. As the castle fell, Brynden put Podrick and Brienne in a boat and stayed to fight, and was killed.',
+      it: 'Il prozio di Sansa, che non ha voluto lasciare Delta delle Acque per aiutarla. Alla caduta del castello Brynden ha fatto salire Podrick e Brienne su una barca ed è rimasto a combattere, finché non è stato ucciso.',
+    },
+  },
+  podSansa58: {
+    character: 'sansa-stark',
+    type: { en: 'Lady', it: 'Signora' },
+    summary: {
+      en: 'The lady Brienne serves, who sent Brienne and Podrick to ask the Blackfish for help. Brienne has Podrick send Sansa word by raven that the Blackfish will not help.',
+      it: 'La signora che Brienne serve, che ha mandato Brienne e Podrick a chiedere aiuto al Pesce Nero. Brienne fa mandare da Podrick un corvo a Sansa: il Pesce Nero non aiuterà.',
+    },
+  },
+  bryJaime57: {
+    character: 'jaime-lannister',
+    type: { en: 'Besieger', it: 'Assediante' },
+    summary: {
+      en: 'The Kingslayer, who takes over the siege from the Freys and asks for a parley. Brynden refuses to yield: Riverrun has food for two years, and thousands of Lannister men would die taking it.',
+      it: 'Lo Sterminatore di re, che prende in mano l’assedio al posto dei Frey e chiede di trattare. Brynden rifiuta di arrendersi: Delta delle Acque ha cibo per due anni, e migliaia di uomini dei Lannister morirebbero per prenderla.',
+    },
+  },
+  bryEdmure57: {
+    character: 'edmure-tully',
+    type: { en: 'Nephew', it: 'Nipote' },
+    summary: {
+      en: 'His nephew, a prisoner of the Freys since the wedding. The Freys bring Edmure before the walls with a noose round his neck, and Brynden calls their bluff.',
+      it: 'Il nipote, prigioniero dei Frey dalle nozze. I Frey portano Edmure davanti alle mura con un cappio al collo, e Brynden non cede al ricatto.',
+    },
+  },
+  bryBrienne58: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Sansa’s sworn sword', it: 'Spada giurata di Sansa' },
+    summary: {
+      en: 'Sansa’s sworn sword, who brings a letter in which Sansa asks Brynden for help in the North. Brynden will not leave Riverrun. When the castle falls, he puts Brienne and Podrick in a boat and stays behind to fight.',
+      it: 'La spada giurata di Sansa, che porta la lettera con cui Sansa chiede aiuto a Brynden nel Nord. Brynden non vuole lasciare Delta delle Acque. Quando il castello cade, fa salire Brienne e Podrick su una barca e resta a combattere.',
+    },
+  },
+  bryEdmure58: {
+    character: 'edmure-tully',
+    type: { en: 'Nephew', it: 'Nipote' },
+    summary: {
+      en: 'His nephew, who comes back from Jaime’s camp and has the gates opened. Edmure orders the garrison to yield Riverrun and to seize Brynden.',
+      it: 'Il nipote, che torna dal campo di Jaime e fa aprire le porte. Edmure ordina alla guarnigione di cedere Delta delle Acque e di catturare Brynden.',
+    },
+  },
+  bryJaime58: {
+    character: 'jaime-lannister',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The Kingslayer, whose terms Brynden refused. Edmure yields Riverrun to Jaime.',
+      it: 'Lo Sterminatore di re, di cui Brynden ha rifiutato le condizioni. Edmure cede Delta delle Acque a Jaime.',
+    },
+  },
+  brySansa58: {
+    character: 'sansa-stark',
+    type: { en: 'Great-niece', it: 'Pronipote' },
+    summary: {
+      en: 'Catelyn’s daughter, whose letter Brienne brings. Brynden feels for Sansa, but will not leave Riverrun to help her.',
+      it: 'La figlia di Catelyn, di cui Brienne porta la lettera. Brynden si commuove per Sansa, ma non lascia Delta delle Acque per aiutarla.',
+    },
+  },
+  bryPodrick58: {
+    character: 'podrick-payne',
+    type: { en: 'Brienne’s squire', it: 'Scudiero di Brienne' },
+    summary: {
+      en: 'Brienne’s squire, whom Brynden puts in the boat with Brienne as the castle falls.',
+      it: 'Lo scudiero di Brienne, che Brynden fa salire sulla barca con Brienne mentre il castello cade.',
+    },
+  },
+  edmWalder56: {
+    character: 'walder-frey',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'His father-in-law, who has held Edmure prisoner since the Red Wedding. When the Blackfish retakes Riverrun, Walder has Edmure brought out of the cells to use against the Blackfish.',
+      it: 'Il suocero, che tiene Edmure prigioniero dalle Nozze Rosse. Quando il Pesce Nero riprende Delta delle Acque, Walder fa portare Edmure fuori dalle celle per usarlo contro il Pesce Nero.',
+    },
+  },
+  edmBrynden56: {
+    character: 'brynden-tully',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'His uncle, who escaped the Red Wedding and has retaken Riverrun from the Freys.',
+      it: 'Lo zio, scampato alle Nozze Rosse, che ha ripreso Delta delle Acque ai Frey.',
+    },
+  },
+  edmRoslin56: {
+    character: 'roslin-frey',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'The Frey bride he married at the Twins on the night of the slaughter.',
+      it: 'La sposa Frey che ha sposato alle Torri Gemelle la notte del massacro.',
+    },
+  },
+  edmJaime58: {
+    character: 'jaime-lannister',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The Kingslayer, who told Edmure that Roslin had borne Edmure a son. Jaime promised Edmure, Roslin and the baby a comfortable exile at Casterly Rock if Riverrun yielded, and threatened to throw the baby over the walls if it did not. Edmure had the gates opened.',
+      it: 'Lo Sterminatore di re, che ha detto a Edmure che Roslin gli aveva dato un figlio. Jaime ha promesso a Edmure, Roslin e il bambino un esilio comodo a Castel Granito se Delta delle Acque si fosse arresa, e ha minacciato di lanciare il bambino oltre le mura in caso contrario. Edmure ha fatto aprire le porte.',
+    },
+  },
+  edmBrynden58: {
+    character: 'brynden-tully',
+    type: { en: 'Late uncle', it: 'Zio defunto' },
+    summary: {
+      en: 'His uncle, who would not yield Riverrun. Edmure had the gates opened and ordered Brynden seized, but Brynden stayed to fight and was killed.',
+      it: 'Lo zio, che non voleva cedere Delta delle Acque. Edmure ha fatto aprire le porte e ha ordinato di catturare Brynden, ma Brynden è rimasto a combattere ed è stato ucciso.',
+    },
+  },
+  edmRoslin58: {
+    character: 'roslin-frey',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'The Frey bride he married at the Twins, who has since borne Edmure a son.',
+      it: 'La sposa Frey che ha sposato alle Torri Gemelle, e che da allora ha dato a Edmure un figlio.',
+    },
+  },
+  edmWalder60: {
+    character: 'walder-frey',
+    type: { en: 'Late captor', it: 'Carceriere defunto' },
+    summary: {
+      en: 'His father-in-law, who had Edmure put back in the dungeons of the Twins after Riverrun was yielded. Arya Stark killed Walder in the hall of the Twins.',
+      it: 'Il suocero, che dopo la resa di Delta delle Acque ha fatto rinchiudere di nuovo Edmure nelle segrete delle Torri Gemelle. Arya Stark ha ucciso Walder nella sala delle Torri Gemelle.',
+    },
+  },
+  walBrynden51: {
+    character: 'brynden-tully',
+    type: { en: 'One who escaped', it: 'Uno che è scampato' },
+    summary: {
+      en: 'Catelyn’s uncle, who slipped out of the hall before the slaughter began.',
+      it: 'Lo zio di Catelyn, che è uscito dalla sala prima che cominciasse il massacro.',
+    },
+  },
+  walEdmure51: {
+    character: 'edmure-tully',
+    type: { en: 'Son-in-law', it: 'Genero' },
+    summary: {
+      en: 'Lord Hoster’s son, married to Walder’s daughter Roslin at the Twins on the night of the slaughter.',
+      it: 'Il figlio di lord Hoster, sposato con Roslin, la figlia di Walder, alle Torri Gemelle la notte del massacro.',
+    },
+  },
+  walBrynden56: {
+    character: 'brynden-tully',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Catelyn’s uncle, who escaped the Red Wedding and has retaken Riverrun. Walder blames his sons for letting Brynden get away, and orders the castle taken back.',
+      it: 'Lo zio di Catelyn, scampato alle Nozze Rosse, che ha ripreso Delta delle Acque. Walder accusa i figli di essersi lasciati sfuggire Brynden, e ordina di riprendere il castello.',
+    },
+  },
+  walEdmure56: {
+    character: 'edmure-tully',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'His son-in-law, held prisoner since the Red Wedding. Walder brings Edmure into the hall to force the Blackfish to yield, and jokes that Edmure is going home.',
+      it: 'Il genero, prigioniero dalle Nozze Rosse. Walder fa portare Edmure nella sala per costringere il Pesce Nero ad arrendersi, e scherza dicendo che Edmure torna a casa.',
+    },
+  },
+  walBrynden58: {
+    character: 'brynden-tully',
+    type: { en: 'Late enemy', it: 'Nemico defunto' },
+    summary: {
+      en: 'Catelyn’s uncle, who held Riverrun against the Freys until Edmure yielded it. Brynden was killed there.',
+      it: 'Lo zio di Catelyn, che ha tenuto Delta delle Acque contro i Frey finché Edmure non l’ha ceduta. Brynden è stato ucciso lì.',
+    },
+  },
+  walEdmure58: {
+    character: 'edmure-tully',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'His son-in-law, whom Jaime used to make Riverrun yield.',
+      it: 'Il genero, che Jaime ha usato per far cedere Delta delle Acque.',
+    },
+  },
+  walJaime58: {
+    character: 'jaime-lannister',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The Kingslayer, sent by the crown, who took the siege out of the hands of Walder’s sons and won Riverrun back for the Freys.',
+      it: 'Lo Sterminatore di re, mandato dalla corona, che ha tolto l’assedio dalle mani dei figli di Walder e ha riconquistato Delta delle Acque per i Frey.',
+    },
+  },
+  walJaime60: {
+    character: 'jaime-lannister',
+    type: { en: 'Guest', it: 'Ospite' },
+    summary: {
+      en: 'The Kingslayer, whom Walder feasts at the Twins for the taking of Riverrun. When Walder calls the two of them kingslayers, Jaime scorns him and walks out.',
+      it: 'Lo Sterminatore di re, che Walder festeggia alle Torri Gemelle per la presa di Delta delle Acque. Quando Walder dice che sono entrambi sterminatori di re, Jaime lo disprezza e se ne va.',
+    },
+  },
+  walArya60: {
+    character: 'arya-stark',
+    type: { en: 'Killer', it: 'Assassina' },
+    summary: {
+      en: 'A serving girl he does not know, who brings him a pie made from his sons. She takes off her face to show she is Arya Stark, and cuts his throat.',
+      it: 'Una serva che non conosce, che gli porta un pasticcio fatto con i figli di Walder. Si toglie il volto, mostra di essere Arya Stark e gli taglia la gola.',
+    },
+  },
+  walLothar60: {
+    character: 'lothar-frey',
+    type: { en: 'Late son', it: 'Figlio defunto' },
+    summary: {
+      en: 'His son, whom Walder blamed for losing Riverrun. Arya killed Lothar and baked him into the pie served to Walder.',
+      it: 'Il figlio, che Walder ha accusato di aver perso Delta delle Acque. Arya ha ucciso Lothar e lo ha cotto nel pasticcio servito a Walder.',
+    },
+  },
+  walRivers60: {
+    character: 'walder-rivers',
+    type: { en: 'Late son', it: 'Figlio defunto' },
+    summary: {
+      en: 'His bastard son, whom Walder blamed with Lothar for losing Riverrun. Arya killed Walder Rivers and baked him into the pie served to Walder.',
+      it: 'Il figlio bastardo, che Walder ha accusato con Lothar di aver perso Delta delle Acque. Arya ha ucciso Walder Rivers e lo ha cotto nel pasticcio servito a Walder.',
+    },
+  },
+  walEdmure60: {
+    character: 'edmure-tully',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'His son-in-law, back in the dungeons of the Twins now that Riverrun has been yielded.',
+      it: 'Il genero, di nuovo nelle segrete delle Torri Gemelle ora che Delta delle Acque è stata ceduta.',
+    },
+  },
+  sanBeric58: {
+    character: 'beric-dondarrion',
+    type: { en: 'Brotherhood leader', it: 'Capo della Fratellanza' },
+    summary: {
+      en: 'The lord of the Brotherhood, whom Sandor fought in a trial by combat. Beric is hanging the outlaws who killed the villagers Sandor lived with, and lets Sandor hang two of them. Then Beric asks Sandor to join the Brotherhood.',
+      it: 'Il lord della Fratellanza, che Sandor ha affrontato in un processo per combattimento. Beric sta impiccando i fuorilegge che hanno ucciso gli abitanti del villaggio dove viveva Sandor, e lascia che Sandor ne impicchi due. Poi Beric chiede a Sandor di unirsi alla Fratellanza.',
+    },
+  },
+  sanThoros58: {
+    character: 'thoros-of-myr',
+    type: { en: 'Red priest', it: 'Prete rosso' },
+    summary: {
+      en: 'The red priest of the Brotherhood, who will not let Sandor butcher the condemned men. Sandor lets them hang instead.',
+      it: 'Il prete rosso della Fratellanza, che non permette a Sandor di fare a pezzi i condannati. Sandor si accontenta di impiccarli.',
+    },
+  },
+  berSandor58: {
+    character: 'sandor-clegane',
+    type: { en: 'Man he asks to join', it: 'Uomo invitato a unirsi' },
+    summary: {
+      en: 'The Hound, who once killed Beric in a trial by combat. Sandor finds the Brotherhood hanging the outlaws who murdered the villagers Sandor lived with. Beric lets Sandor hang two of them, then asks Sandor to join the Brotherhood.',
+      it: 'Il Mastino, che un tempo ha ucciso Beric in un processo per combattimento. Sandor trova la Fratellanza che impicca i fuorilegge che hanno massacrato il villaggio dove viveva Sandor. Beric lascia che Sandor ne impicchi due, poi chiede a Sandor di unirsi alla Fratellanza.',
+    },
+  },
+  thoSandor58: {
+    character: 'sandor-clegane',
+    type: { en: 'Old adversary', it: 'Vecchio avversario' },
+    summary: {
+      en: 'The Hound, who killed Beric in the trial by combat. Thoros will not let Sandor butcher the outlaws who murdered the villagers Sandor lived with, so Sandor hangs two of them instead.',
+      it: 'Il Mastino, che ha ucciso Beric nel processo per combattimento. Thoros non permette a Sandor di fare a pezzi i fuorilegge che hanno massacrato il villaggio dove viveva Sandor, così Sandor ne impicca due.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -37898,6 +38359,33 @@ export const season1Relationships = {
         winterfell5.theRamsay50,
         winterfell5.theRoose43,
         dreadfort4.thBran32,
+      ],
+    },
+    // Stage 6 (#1970), the show: "Book of the Stranger" (54) and "The Door"
+    // (55), at Pyke and the kingsmoot. Ordered by The Sacrifice (334) and The
+    // Wayward Bride (298), as his roles are. From "The Broken Man" (57) he is
+    // Meereen's (#1968).
+    {
+      episode: 54,
+      chapter: 334,
+      source: 'episode',
+      value: [
+        riverlands6.thnYara54,
+        riverlands6.thnBalon54,
+        riverlands6.thnRamsay54,
+        riverlands6.thnSansa54,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 298,
+      source: 'episode',
+      value: [
+        riverlands6.thnYara55,
+        riverlands6.thnEuron55,
+        riverlands6.thnBalon54,
+        riverlands6.thnRamsay54,
+        riverlands6.thnSansa54,
       ],
     },
   ],
@@ -43034,6 +43522,57 @@ export const season1Relationships = {
         kingsLanding6.jaiOlenna54,
       ],
     },
+    // Stage 6 (#1970), the show: Riverrun, "The Broken Man" (57) and "No One"
+    // (58), ordered by Jaime V (259) and Jaime VII (270), and "The Winds of
+    // Winter" (60). The books: Jaime I (320), ordered by "No One" (58).
+    {
+      episode: 57,
+      chapter: 259,
+      source: 'episode',
+      value: [
+        riverlands6.jaiBrynden57,
+        riverlands6.jaiEdmure57,
+        riverlands6.jaiBronn57,
+        kingsLanding6.jaiCersei56,
+        kingsLanding6.jaiTommen56,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 270,
+      source: 'episode',
+      value: [
+        riverlands6.jaiBrienne58,
+        riverlands6.jaiEdmure58,
+        riverlands6.jaiBrynden58,
+        riverlands6.jaiCersei58,
+        riverlands6.jaiBronn57,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        riverlands6.jaiCersei60,
+        riverlands6.jaiTommen60,
+        riverlands6.jaiWalder60,
+        riverlands6.jaiBrienne58,
+        riverlands6.jaiBronn60,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 320,
+      source: 'chapter',
+      value: [
+        riverlands6.jaiBrienne320,
+        riverlands5.jaiEdmure270,
+        riverlands5.jaiBrynden270,
+        riverlands5.jaiJeyne270,
+        riverlands5.jaiCersei270,
+      ],
+    },
   ],
   'tywin-lannister': [
     {
@@ -44404,6 +44943,37 @@ export const season1Relationships = {
         dorne5.brnTyrion242,
       ],
     },
+    // Stage 6 (#1970), the show: an opening at "The Red Woman" (51), where the
+    // Dorne cards end, then Riverrun, "The Broken Man" (57) and "No One" (58),
+    // ordered as his roles are, and "The Winds of Winter" (60).
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        riverlands6.brnJaime51,
+        riverlands6.brnTrystane51,
+        riverlands6.brnAreo51,
+      ],
+    },
+    {
+      episode: 57,
+      chapter: 259,
+      source: 'episode',
+      value: [riverlands6.brnJaime57],
+    },
+    {
+      episode: 58,
+      chapter: 270,
+      source: 'episode',
+      value: [riverlands6.brnJaime57, riverlands6.brnPodrick58],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [riverlands6.brnJaime60, riverlands6.brnPodrick58],
+    },
   ],
   'shae': [
     { episode: 9, chapter: 63, value: [crown.shaTyrion, crown.shaBronn] },
@@ -44580,6 +45150,55 @@ export const season1Relationships = {
         riverlands3.wfAegon195,
         riverlands3.wfEdmure195,
         riverlands3.wfRoslin195,
+      ],
+    },
+    // Stage 6 (#1970), the show: an opening at "The Red Woman" (51) that drops
+    // Tywin and Roose, then "Blood of My Blood" (56), "No One" (58), ordered
+    // by Jaime VII (270), and "The Winds of Winter" (60), where he dies.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        riverlands3.wfRobb30,
+        riverlands3.wfCatelyn30,
+        riverlands6.walBrynden51,
+        riverlands6.walEdmure51,
+      ],
+    },
+    {
+      episode: 56,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        riverlands6.walBrynden56,
+        riverlands6.walEdmure56,
+        riverlands3.wfRobb30,
+        riverlands3.wfCatelyn30,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 270,
+      source: 'episode',
+      value: [
+        riverlands6.walJaime58,
+        riverlands6.walBrynden58,
+        riverlands6.walEdmure58,
+        riverlands3.wfRobb30,
+        riverlands3.wfCatelyn30,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        riverlands6.walJaime60,
+        riverlands6.walArya60,
+        riverlands6.walLothar60,
+        riverlands6.walRivers60,
+        riverlands6.walEdmure60,
       ],
     },
   ],
@@ -45965,6 +46584,20 @@ export const season1Relationships = {
         arya4.sanTickler218,
         arya4.sanGregor243,
         brotherhood3.sanSansa191,
+      ],
+    },
+    // Stage 6 (#1970), the show: "No One" (58). The septon of "The Broken Man"
+    // (57) is not filed, so that episode adds no card.
+    {
+      episode: 58,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        riverlands6.sanBeric58,
+        riverlands6.sanThoros58,
+        arya4.sanArya40,
+        arya4.sanBrienne40,
+        arya4.sanGregor37,
       ],
     },
   ],
@@ -47404,6 +48037,19 @@ export const season1Relationships = {
         riverlands5.berGendry268,
       ],
     },
+    // Stage 6 (#1970), the show: "No One" (58).
+    {
+      episode: 58,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        riverlands6.berSandor58,
+        brotherhood3.berThoros25,
+        brotherhood3.berArya27,
+        brotherhood3.berGendry26,
+        brotherhood3.berMelisandre26,
+      ],
+    },
   ],
   'thoros-of-myr': [
     {
@@ -47493,6 +48139,19 @@ export const season1Relationships = {
         riverlands5.thoCatelyn268,
         brotherhood3.thoSandor183,
         brotherhood3.thoArya178,
+      ],
+    },
+    // Stage 6 (#1970), the show: "No One" (58).
+    {
+      episode: 58,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        riverlands6.thoSandor58,
+        brotherhood3.thoBeric25,
+        brotherhood3.thoMelisandre26,
+        brotherhood3.thoGendry26,
+        followUp4.thoArya27,
       ],
     },
   ],
@@ -48026,6 +48685,19 @@ export const season1Relationships = {
         road4.podTyrion221,
       ],
     },
+    // Stage 6 (#1970), the show: Riverrun, "No One" (58), ordered as Brienne's
+    // role is.
+    {
+      episode: 58,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        riverlands6.podBrienne58,
+        riverlands6.podBronn58,
+        riverlands6.podBrynden58,
+        riverlands6.podSansa58,
+      ],
+    },
   ],
   'stevron-frey': [
     { episode: 9, chapter: 60, value: [crown.steWalder, crown.steCatelyn] },
@@ -48235,6 +48907,44 @@ export const season1Relationships = {
         riverlands3.edCatelyn195,
       ],
     },
+    // Stage 6 (#1970), the show: "Blood of My Blood" (56), "No One" (58),
+    // ordered by Jaime VII (270), and "The Winds of Winter" (60).
+    {
+      episode: 56,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        riverlands6.edmWalder56,
+        riverlands6.edmBrynden56,
+        riverlands6.edmRoslin56,
+        riverlands3.edCatelyn29,
+        riverlands3.edRobb29,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 270,
+      source: 'episode',
+      value: [
+        riverlands6.edmJaime58,
+        riverlands6.edmBrynden58,
+        riverlands6.edmRoslin58,
+        riverlands6.edmWalder56,
+        riverlands3.edCatelyn29,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        riverlands6.edmWalder60,
+        riverlands6.edmJaime58,
+        riverlands6.edmBrynden58,
+        riverlands6.edmRoslin58,
+        riverlands3.edCatelyn29,
+      ],
+    },
   ],
   'hoster-tully': [
     {
@@ -48434,6 +49144,32 @@ export const season1Relationships = {
         riverlands5.brJeyne270,
         riverlands5.brCatelyn264,
         riverlands3.brRobb195,
+      ],
+    },
+    // Stage 6 (#1970), the show: "The Broken Man" (57) and "No One" (58),
+    // where he dies, ordered by Jaime V (259) and Jaime VI (264).
+    {
+      episode: 57,
+      chapter: 259,
+      source: 'episode',
+      value: [
+        riverlands6.bryJaime57,
+        riverlands6.bryEdmure57,
+        riverlands3.brWalder29,
+        riverlands3.brRobb29,
+        riverlands3.brCatelyn29,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 264,
+      source: 'episode',
+      value: [
+        riverlands6.bryBrienne58,
+        riverlands6.bryEdmure58,
+        riverlands6.bryJaime58,
+        riverlands6.brySansa58,
+        riverlands6.bryPodrick58,
       ],
     },
   ],
