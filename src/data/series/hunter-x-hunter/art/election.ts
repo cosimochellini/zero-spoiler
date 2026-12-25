@@ -690,7 +690,8 @@ export const ELECTION_DRAWINGS = {
   ],
 
   // The city's high-rises round the headquarters of the Hunter Association,
-  // the crossed emblem on its front in tint: the election is held here,
+  // its emblem on the front in tint, the leaning strokes and the diamond
+  // alone at this size: the election is held here,
   // episode 142 / chapter 328.
   'swardani-city': [
     {
@@ -719,7 +720,10 @@ export const ELECTION_DRAWINGS = {
       d: 'M98 40 L106 35 L106 113 M94 22 L101 18 L101 37 M66 22 L73 18 L101 18 M10 84 L16 80.4 L36 80.4 L36 109.4 M34.5 147.3 L30 150 M30 84 L36 80.4',
       role: 'soft',
     },
-    { d: 'M70 48 H90 V72 H70 Z M73 51 L87 69 M87 51 L73 69', role: 'accent' },
+    {
+      d: 'M73 47 H87 M76 47 L67 74 M84 47 L93 74 M80 52 L84.5 62 L80 73 L75.5 62 Z',
+      role: 'accent',
+    },
     {
       d: 'M100 52 L104 48 M100 65 L104 61 M100 78 L104 74 M100 91 L104 87 M100 104 L104 100 M101 116 L104 113',
       role: 'ambient',

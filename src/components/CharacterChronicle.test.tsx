@@ -1,12 +1,15 @@
-import { screen } from '@testing-library/react'
+import { act, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
+import { type ReactElement, useState } from 'react'
 import { describe, expect, it, vi } from 'vitest'
 
-import type { ChronicleEntry } from '~/lib/view/records'
+import { plain } from '~/lib/plain'
+import type { Bookmark } from '~/lib/progress/episode'
 import { chronicle, story } from '~/test/fixtures'
-import { renderWithProviders } from '~/test/providers'
+import { held } from '~/test/held'
+import { ep, renderWithProviders, settle } from '~/test/providers'
 
-import { CharacterChronicle } from './CharacterChronicle'
+import { CharacterChronicle, type LoadRest } from './CharacterChronicle'
 
 /**
  * The ledger, the marks and the links. Which story the reader has reached is
@@ -95,7 +98,7 @@ describe('CharacterChronicle', () => {
     renderWithProviders(
       <CharacterChronicle
         chronicle={chronicle([story({ title: 'One' })])}
-        loadRest={vi.fn<() => Promise<ChronicleEntry[]>>()}
+        loadRest={vi.fn<LoadRest>()}
       />,
     )
 
@@ -104,8 +107,10 @@ describe('CharacterChronicle', () => {
 
   it('loads the older stories on the click, after the others', async () => {
     const loadRest = vi
-      .fn<() => Promise<ChronicleEntry[]>>()
-      .mockResolvedValue([story({ revealedAtEpisode: 1, title: 'Older' })])
+      .fn<LoadRest>()
+      .mockResolvedValue(
+        plain([story({ revealedAtEpisode: 1, title: 'Older' })], ''),
+      )
     const user = userEvent.setup()
     renderWithProviders(
       <CharacterChronicle
@@ -133,9 +138,7 @@ describe('CharacterChronicle', () => {
     renderWithProviders(
       <CharacterChronicle
         chronicle={chronicle([story({ title: 'Newer' })], 2)}
-        loadRest={vi
-          .fn<() => Promise<ChronicleEntry[]>>()
-          .mockRejectedValue(new Error('offline'))}
+        loadRest={vi.fn<LoadRest>().mockRejectedValue(new Error('offline'))}
       />,
     )
 
@@ -145,4 +148,104 @@ describe('CharacterChronicle', () => {
 
     expect(screen.getByRole('button', { name: 'Show more' })).toBeEnabled()
   })
+
+  it.each<[string, Bookmark, Response]>([
+    ['a later one', ep(10), plain([story({ title: 'Dropped' })], '20')],
+    ['one, on a page with none', null, plain([story()], '20')],
+    ['one an older server does not name', ep(10), Response.json([story()])],
+  ])(
+    'draws no story read at another bookmark, %s, and the button works again (#2405)',
+    async (_, bookmark, first) => {
+      const user = userEvent.setup()
+      const loadRest = vi
+        .fn<LoadRest>()
+        .mockResolvedValueOnce(first)
+        .mockResolvedValueOnce(
+          plain([story({ title: 'Own' })], bookmark === null ? '' : '10'),
+        )
+      renderWithProviders(
+        <CharacterChronicle
+          chronicle={chronicle([story({ title: 'Newer' })], 1)}
+          loadRest={loadRest}
+        />,
+        { bookmark },
+      )
+      await user.click(screen.getByRole('button', { name: 'Show more' }))
+
+      await expect(screen.findByRole('alert')).resolves.toBeInTheDocument()
+      expect(screen.getAllByRole('heading', { level: 3 })).toHaveLength(1)
+
+      await user.click(screen.getByRole('button', { name: 'Show more' }))
+
+      await expect(screen.findByText('Own')).resolves.toBeInTheDocument()
+      expect(screen.queryByRole('alert')).not.toBeInTheDocument()
+    },
+  )
+
+  it('leaves a press, and its late answer, with the page it was made on (#2405)', async () => {
+    const user = userEvent.setup()
+    const late = held(plain([story({ title: 'Dropped' })], '20'))
+    const own = held(plain([story({ title: 'Own' })], '10'))
+    const loadRest = vi
+      .fn<LoadRest>()
+      .mockReturnValueOnce(late.promise)
+      .mockReturnValueOnce(own.promise)
+    renderWithProviders(<Reread loadRest={loadRest} />, { bookmark: ep(10) })
+    const more = (): HTMLElement =>
+      screen.getByRole('button', { name: 'Show more' })
+
+    await user.click(more())
+
+    expect(more()).toBeDisabled()
+
+    await user.click(screen.getByRole('button', { name: 'read again' }))
+
+    expect(more()).toBeEnabled()
+
+    // The old answer lands under a newer press, and changes nothing.
+    await user.click(more())
+    await act(async () => {
+      late.release()
+      await late.promise
+    })
+    await settle()
+
+    expect(more()).toBeDisabled()
+    expect(screen.queryByRole('alert')).not.toBeInTheDocument()
+
+    await act(async () => {
+      own.release()
+      await own.promise
+    })
+    await settle()
+
+    expect(screen.getByText('Own')).toBeInTheDocument()
+    expect(screen.queryByText('Dropped')).not.toBeInTheDocument()
+  })
 })
+
+interface RereadProps {
+  loadRest: LoadRest
+}
+
+/** A page whose records can be read again, as a move does. */
+function Reread({ loadRest }: RereadProps): ReactElement {
+  const [shown, setShown] = useState(() => chronicle([story()], 1))
+
+  return (
+    <>
+      <button
+        onClick={() => {
+          setShown(chronicle([story()], 1))
+        }}
+        type="button"
+      >
+        read again
+      </button>
+      <CharacterChronicle
+        chronicle={shown}
+        loadRest={loadRest}
+      />
+    </>
+  )
+}

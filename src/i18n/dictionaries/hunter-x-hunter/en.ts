@@ -101,7 +101,8 @@ export const hunterXHunterEn = {
   // and chapter, so it names no one a reader has not met (#2089).
   'characters.searchPlaceholder': 'Gon',
   'kind.arc': 'Arc',
-  // The factions' index (#2005), in the series' words.
+  // The factions' index and a faction's own page (#2005), in the series'
+  // words.
   'kind.faction': 'Faction',
   'factions.title': 'Factions',
   'factions.pageTitle': 'Factions | {series} | Zero Spoiler',
@@ -111,6 +112,22 @@ export const hunterXHunterEn = {
     '{count} factions. Each one opens at the episode or chapter that names it.',
   'factions.countOne':
     '1 faction. It opens at the episode or chapter that names it.',
+  'faction.foggedName': 'A faction under fog',
+  'faction.foggedTitle': 'A faction under fog | {series} | Zero Spoiler',
+  'faction.foggedDescription.episode':
+    'A {series} faction first named in episode {threshold}. Set your bookmark to read this page.',
+  'faction.foggedDescription.season':
+    'A {series} faction first named in {threshold}. Set your bookmark to read this page.',
+  'faction.foggedDescription.chapter':
+    'A {series} faction first named in chapter {threshold}. Set your bookmark to read this page.',
+  'faction.foggedDescription.book':
+    'A {series} faction first named in book {book}, chapter {chapter}. Set your bookmark to read this page.',
+  'faction.back': 'All factions',
+  'faction.pageTitle': '{name} | Factions | {series} | Zero Spoiler',
+  'faction.notFoundTitle': 'Faction not found',
+  'faction.notFoundBody':
+    'There is no faction at this address. The factions page lists all of them.',
+  'ranks.faction': 'Who holds its ranks',
   // The arcs' index and an arc's own page (#1997), in the series' words.
   'arcs.title': 'Arcs',
   'arcs.pageTitle': 'Arcs | {series} | Zero Spoiler',

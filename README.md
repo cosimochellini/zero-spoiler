@@ -53,7 +53,9 @@ site.
   about 330 characters, 120 Nen abilities and 40 places. The abilities page
   groups the Nen abilities by Nen type. The Ranks page shows who holds the ranks
   in five groups, such as the Hunter Association. Each arc has a page with the
-  characters, places and Nen abilities that first appear in it.
+  characters, places and Nen abilities that first appear in it. Each of about
+  ten factions, such as the Phantom Troupe, has a page with its current and
+  former members.
 - **Game of Thrones**, the first five seasons and the first four books, with the
   sixth season and the fifth book being filed: about 300 characters and 140
   places. Each season of the show has a page with the characters and places that

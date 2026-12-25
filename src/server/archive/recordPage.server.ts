@@ -25,6 +25,7 @@ export interface Extras {
   ability: Debuted
   arc: object
   character: Debuted & Pick<CharacterDetail, 'chronicle' | 'facts' | 'log'>
+  faction: object
   fruit: Debuted
     & Pick<FruitDetail, 'drawings' | 'history' | 'log' | 'saga' | 'sagaRail'>
   place: Debuted
@@ -40,6 +41,7 @@ export interface Extras {
 export const COVERED: { [K in keyof Extras]: () => Extras[K] } = {
   ability: () => ({}),
   arc: () => ({}),
+  faction: () => ({}),
   character: () => ({
     log: null,
     facts: { mode: 'facts' },
@@ -87,6 +89,23 @@ export function recordPage<
       r.sees(page.entity) ? page.open() : COVERED[page.kind](),
     ),
   }
+}
+
+/**
+ * The page of a kind with no social pictures yet, an arc (#2038) or a faction
+ * (#2005): its head keeps the site's card. `undefined`, for an id that files
+ * no such page, stays so: the route turns it into its 404.
+ */
+export function cardlessPage<K extends keyof Extras, V>(
+  page: RecordPageOptions<K, V, object> | undefined,
+  r: Reader,
+): RecordPageResult<K, V, object> | undefined {
+  if (page === undefined) {
+    return undefined
+  }
+  const { head, detail } = recordPage(page, r)
+
+  return { head: { description: head.description, title: head.title }, detail }
 }
 
 /**

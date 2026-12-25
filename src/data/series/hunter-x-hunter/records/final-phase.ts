@@ -107,6 +107,7 @@ export const finalPhase: HunterSaga = {
         {
           episode: 21,
           chapter: 37,
+          factions: ['hunter-association'],
           value: {
             en: 'Hunter Association, Hunter',
             it: 'Associazione Hunter, Hunter',
@@ -116,6 +117,7 @@ export const finalPhase: HunterSaga = {
         {
           episode: 53,
           chapter: 100,
+          factions: ['hunter-association'],
           value: {
             en: 'Hunter Association, Hunter; hired by Chrollo',
             it: 'Associazione Hunter, Hunter; ingaggiato da Quoll',
@@ -126,6 +128,7 @@ export const finalPhase: HunterSaga = {
           episode: 148,
           chapter: 377,
           source: 'chapter',
+          factions: ['hunter-association', 'phantom-troupe'],
           value: {
             en: 'Hunter Association, Hunter; Phantom Troupe',
             it: 'Associazione Hunter, Hunter; Brigata Fantasma',

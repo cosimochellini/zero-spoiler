@@ -187,8 +187,9 @@ describe('the Zoldyck family', () => {
 
   it('links Killua’s page to his seat once the family is met', () => {
     expect(killuaSeatsAt(episode(21))).toBeUndefined()
+    // The link to the faction beside the seat says the body's name (#2005).
     expect(killuaSeatsAt(episode(22))).toStrictEqual([
-      { body: 'Zoldyck family', id: 'zoldyck-family', title: 'Son' },
+      { id: 'zoldyck-family', title: 'Son' },
     ])
   })
 

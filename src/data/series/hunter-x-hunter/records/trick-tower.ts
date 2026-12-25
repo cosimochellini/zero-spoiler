@@ -136,6 +136,7 @@ export const trickTower: HunterSaga = {
         {
           episode: 8,
           chapter: 17,
+          factions: ['hunter-association'],
           value: { it: 'Associazione Hunter', en: 'Hunter Association' },
         },
       ],
@@ -218,6 +219,7 @@ export const trickTower: HunterSaga = {
           episode: 10,
           chapter: 19,
           source: 'episode',
+          factions: ['hunter-association'],
           value: { it: 'Associazione Hunter', en: 'Hunter Association' },
         },
       ],

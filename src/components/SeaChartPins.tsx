@@ -9,7 +9,6 @@ import {
   placeOf,
   type Point,
   pullIn,
-  type Rect,
   type Side,
   sideOf,
   wholeOf,
@@ -55,8 +54,6 @@ interface PinProps extends AtProps {
   children: ReactNode
   side: null | Side
   sx: stylex.StyleXStyles
-  /** The stretch of the chart in view, which the words are pulled into. */
-  view?: Rect | undefined
 }
 
 /** Words set beside a point, on the side that keeps them on the chart. */
@@ -67,13 +64,12 @@ function Pin({
   orientation,
   side,
   sx,
-  view,
 }: PinProps): ReactElement {
   const { left, top } = placeOf(at, orientation, box)
   const pull = pullIn(at, side, {
     box,
     orientation,
-    view: view ?? wholeOf(orientation, box),
+    view: wholeOf(orientation, box),
   })
 
   return (
@@ -86,11 +82,6 @@ function Pin({
 export interface RegionNamesProps extends InBoxProps {
   /** The regions the reader has opened, each with its label and name. */
   regions: MapRegionView[]
-  /**
-   * The stretch in view, for a place's map: each name is pulled into it, as
-   * across the whole chart on the places page.
-   */
-  view?: Rect | undefined
 }
 
 /**
@@ -101,7 +92,6 @@ export function RegionNames({
   box,
   orientation,
   regions,
-  view,
 }: RegionNamesProps): ReactElement {
   return (
     <>
@@ -120,7 +110,6 @@ export function RegionNames({
                   && label.upright === true
                   && styles.upright,
               ]}
-              view={view}
             >
               {name}
             </Pin>

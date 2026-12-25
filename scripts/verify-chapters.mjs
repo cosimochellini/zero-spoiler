@@ -56,6 +56,7 @@ import {
 } from './verify-chapters.report.mjs'
 import {
   CHAPTER_KEPT,
+  CHAPTER_LATE,
   EPISODE_KEPT,
   TITLES,
 } from './verify-chapters.tables.mjs'
@@ -485,7 +486,8 @@ export function verdictOf(filed, source) {
 /**
  * Which way a record's chapter stands (`verdictOf`), where a record whose
  * wiki page no chapter page links is kept after a hand check found its
- * chapter (`CHAPTER_KEPT`).
+ * chapter (`CHAPTER_KEPT`), and so is one filed below a first chapter that the
+ * wiki dates late (`CHAPTER_LATE`).
  * @param {{ id: string, revealedAtChapter: number }} record The record.
  * @param {Source} source What the wiki says.
  * @returns {'episode only' | 'equal' | 'kept' | 'too low' | 'unresolved'} The verdict.
@@ -494,9 +496,11 @@ export function chapterStandOf(record, source) {
   const verdict = verdictOf(record.revealedAtChapter, source)
 
   return (
-      verdict === 'unresolved'
+      (verdict === 'unresolved'
         && source.wiki === undefined
-        && CHAPTER_KEPT[record.id] === record.revealedAtChapter
+        && CHAPTER_KEPT[record.id] === record.revealedAtChapter)
+        || (verdict === 'too low'
+          && CHAPTER_LATE[record.id] === record.revealedAtChapter)
     ) ?
       'kept'
     : verdict

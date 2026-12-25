@@ -1031,6 +1031,7 @@ export const waterSeven: OnePieceSaga = {
         {
           episode: 231,
           chapter: 327,
+          factions: ['galley-la'],
           value: {
             it: 'Galley-La Company, presidente e sindaco di Water Seven',
             en: 'Galley-La Company, president and mayor of Water Seven',
@@ -1059,7 +1060,14 @@ export const waterSeven: OnePieceSaga = {
         // survived, caught below the cliff by Paulie’s ropes.
         { episode: 310, chapter: 428, value: 'alive' },
       ],
-      affiliation: [{ episode: 232, chapter: 326, value: GALLEY_LA_DOCK_ONE }],
+      affiliation: [
+        {
+          episode: 232,
+          chapter: 326,
+          factions: ['galley-la'],
+          value: GALLEY_LA_DOCK_ONE,
+        },
+      ],
     },
     'kokoro': {
       relationships: waterSevenRelationships.kokoro,
@@ -1224,6 +1232,7 @@ export const waterSeven: OnePieceSaga = {
         },
         // The masks come off in chapter 345; episode 244 has Lucci explain CP9.
         { episode: 244, chapter: 345, value: CP9_AGENT },
+        { episode: 1117, chapter: 1083, value: CP0_AGENT },
       ],
       // The first role is what episode 230 tells. It adapts chapters 323
       // (p. 13-19), 324 (p. 9-18) and 325 (p. 6-9): her job comes in 231.
@@ -1245,6 +1254,12 @@ export const waterSeven: OnePieceSaga = {
           },
         },
         { episode: 244, chapter: 345, factions: ['cp9'], value: CIPHER_POL_9 },
+        {
+          episode: 1117,
+          chapter: 1083,
+          factions: ['cp0'],
+          value: CIPHER_POL_0,
+        },
       ],
       // Nami names the fruit, and Kalifa owns up to it, in chapter 408, which
       // episode 293 adapts; 287/403 shows only what it did to Sanji (#2237).
@@ -1263,6 +1278,7 @@ export const waterSeven: OnePieceSaga = {
         },
         // The masks come off in chapter 345; episode 244 has Lucci explain CP9.
         { episode: 244, chapter: 345, value: CP9_AGENT },
+        { episode: 1117, chapter: 1083, value: CP0_AGENT },
       ],
       log: {
         it: 'Gestisce un bar nel centro di Water Seven e lucida i bicchieri dietro un lungo bancone, con le bottiglie sugli scaffali alle spalle e gli sgabelli davanti. Franky è un cliente fisso: entra chiedendo di riempirgli di cola le bottiglie, e Blueno gli domanda prima se ha i soldi. Kiwi e Mozu hanno ancora un milione di berry, così Franky offre da bere a tutto il locale. Anche Kokoro è nel locale e attacca discorso con Franky.',
@@ -1280,6 +1296,12 @@ export const waterSeven: OnePieceSaga = {
           },
         },
         { episode: 244, chapter: 345, factions: ['cp9'], value: CIPHER_POL_9 },
+        {
+          episode: 1117,
+          chapter: 1083,
+          factions: ['cp0'],
+          value: CIPHER_POL_0,
+        },
       ],
       // The masked man names it in chapter 343, episode 242; the mask comes off,
       // and he is Blueno, in chapter 345, episode 243.
@@ -1392,7 +1414,9 @@ export const waterSeven: OnePieceSaga = {
         // survived, caught below the cliff by Paulie’s ropes.
         { episode: 310, chapter: 428, value: 'alive' },
       ],
-      affiliation: [{ episode: 233, value: GALLEY_LA_DOCK_ONE }],
+      affiliation: [
+        { episode: 233, factions: ['galley-la'], value: GALLEY_LA_DOCK_ONE },
+      ],
     },
     'corgi': {
       relationships: waterSevenRelationships.corgi,
@@ -1497,7 +1521,9 @@ export const waterSeven: OnePieceSaga = {
         // survived, caught below the cliff by Paulie’s ropes.
         { episode: 310, chapter: 428, value: 'alive' },
       ],
-      affiliation: [{ episode: 238, value: GALLEY_LA_DOCK_ONE }],
+      affiliation: [
+        { episode: 238, factions: ['galley-la'], value: GALLEY_LA_DOCK_ONE },
+      ],
     },
     'tom': {
       relationships: waterSevenRelationships.tom,

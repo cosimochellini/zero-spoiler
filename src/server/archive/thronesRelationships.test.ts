@@ -19305,7 +19305,7 @@ describe.each(LOCALES)(
         deathWords[locale],
       )
       expect(said('brienne-of-tarth', 'nimble-dick', ch(246))).toMatch(
-        locale === 'it' ? /uccide Nimble Dick/u : /kills Nimble Dick/u,
+        locale === 'it' ? /uccide Dick lo Svelto/u : /kills Nimble Dick/u,
       )
       expect(people('brienne-of-tarth', ch(251))).not.toContain('nimble-dick')
       expect(projected('nimble-dick', ch(271), locale)).toStrictEqual(

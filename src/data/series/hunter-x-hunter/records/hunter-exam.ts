@@ -1,4 +1,4 @@
-import type { Relationship, Timeline } from '~/data/types'
+import type { Affiliation, Relationship, Timeline } from '~/data/types'
 import type { NenType } from '~/lib/view/facts'
 
 import { chimeraAntPhase1Chronicles } from './chimera-ant-phase-1.chronicle'
@@ -11,7 +11,7 @@ import { greedIslandReturningChronicles } from './greed-island-returning.chronic
 import { hunterExamChronicles } from './hunter-exam.chronicle'
 import { hunterExamRelationships } from './hunter-exam.relationships'
 import { kakinChronicles } from './kakin.chronicle'
-import { type HunterSaga, passedExam } from './saga'
+import { type HunterSaga, type HunterVocabulary, passedExam } from './saga'
 import { trickTower } from './trick-tower'
 import { zevil } from './zevil'
 
@@ -170,6 +170,37 @@ const NETERO_KILLUA: Relationship = {
     en: 'Netero asks Killua how strong the enemy is, then tells him that he and Gon must beat two opponents before they may join him.',
   },
 }
+
+/** Gon's and Killua's steps from the alliance to the dodgeball match. */
+const GREED_ISLAND_ALLIES: Affiliation<HunterVocabulary>[] = [
+  {
+    episode: 67,
+    chapter: 154,
+    factions: ['hunter-association'],
+    value: {
+      it: 'Associazione Hunter, Hunter; in un’alleanza di giocatori per impedire a Boomer di completare Greed Island',
+      en: 'Hunter Association, Hunter; in a player alliance to stop the Bomber from clearing Greed Island',
+    },
+  },
+  {
+    episode: 68,
+    chapter: 158,
+    factions: ['hunter-association'],
+    value: {
+      it: 'Associazione Hunter, Hunter; cerca nuovi compagni per la sfida sportiva di Greed Island e accetta l’aiuto di Hisoka',
+      en: 'Hunter Association, Hunter; recruiting for Greed Island’s sports challenge and accepting Hisoka’s help',
+    },
+  },
+  {
+    episode: 69,
+    chapter: 161,
+    factions: ['hunter-association'],
+    value: {
+      it: 'Associazione Hunter, Hunter; affronta la squadra di Razer in una partita di palla avvelenata',
+      en: 'Hunter Association, Hunter; facing Razor’s team in a dodgeball match',
+    },
+  },
+]
 
 const earlyExam: HunterSaga = {
   name: { it: 'Esame Hunter', en: 'Hunter Exam' },
@@ -612,6 +643,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 21,
           chapter: 37,
+          factions: ['hunter-association'],
           value: {
             en: 'Hunter Association, Hunter',
             it: 'Associazione Hunter, Hunter',
@@ -622,6 +654,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 29,
           chapter: 48,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; allievo di Wing',
             en: 'Hunter Association, Hunter; Wing’s pupil',
@@ -630,6 +663,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 60,
           chapter: 126,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; allievo di Wing; al servizio di Battera per Greed Island',
             en: 'Hunter Association, Hunter; Wing’s pupil; playing Greed Island for Battera',
@@ -638,6 +672,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 62,
           chapter: 137,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; al servizio di Battera per Greed Island; Biscuit offre di allenarlo',
             en: 'Hunter Association, Hunter; playing Greed Island for Battera; Biscuit offers to train him',
@@ -646,6 +681,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 63,
           chapter: 138,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; al servizio di Battera per Greed Island; allievo di Biscuit, si allena contro Binolt',
             en: 'Hunter Association, Hunter; playing Greed Island for Battera; Biscuit’s pupil, training against Binolt',
@@ -655,6 +691,7 @@ const earlyExam: HunterSaga = {
           episode: 64,
           chapter: 141,
           source: 'chapter',
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; al servizio di Battera per Greed Island; allievo di Biscuit, si allena con i mostri e impara Ken',
             en: 'Hunter Association, Hunter; playing Greed Island for Battera; Biscuit’s pupil, training against monsters and learning Ken',
@@ -664,6 +701,7 @@ const earlyExam: HunterSaga = {
           episode: 64,
           chapter: 142,
           source: 'chapter',
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; al servizio di Battera per Greed Island; allievo di Biscuit, impara a distribuire l’aura durante il combattimento',
             en: 'Hunter Association, Hunter; playing Greed Island for Battera; Biscuit’s pupil, learning to redistribute aura during combat',
@@ -673,6 +711,7 @@ const earlyExam: HunterSaga = {
           episode: 64,
           chapter: 144,
           source: 'chapter',
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; al servizio di Battera per Greed Island; allievo di Biscuit, inizia gli esercizi per categoria di Nen',
             en: 'Hunter Association, Hunter; playing Greed Island for Battera; Biscuit’s pupil, beginning aura-category exercises',
@@ -682,6 +721,7 @@ const earlyExam: HunterSaga = {
           episode: 64,
           chapter: 145,
           source: 'episode',
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; al servizio di Battera per Greed Island; allievo di Biscuit, impara Ken, la distribuzione dell’aura durante il combattimento e gli esercizi per categoria di Nen',
             en: 'Hunter Association, Hunter; playing Greed Island for Battera; Biscuit’s pupil, learning Ken, aura distribution during combat and aura-category exercises',
@@ -690,6 +730,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 65,
           chapter: 145,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; allievo di Biscuit, sviluppa una tecnica basata sulla morra cinese',
             en: 'Hunter Association, Hunter; Biscuit’s pupil, developing a rock-paper-scissors technique',
@@ -698,39 +739,18 @@ const earlyExam: HunterSaga = {
         {
           episode: 66,
           chapter: 150,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; raccoglie carte di Greed Island con Killua e Biscuit',
             en: 'Hunter Association, Hunter; collecting Greed Island cards with Killua and Biscuit',
           },
         },
-        {
-          episode: 67,
-          chapter: 154,
-          value: {
-            it: 'Associazione Hunter, Hunter; in un’alleanza di giocatori per impedire a Boomer di completare Greed Island',
-            en: 'Hunter Association, Hunter; in a player alliance to stop the Bomber from clearing Greed Island',
-          },
-        },
-        {
-          episode: 68,
-          chapter: 158,
-          value: {
-            it: 'Associazione Hunter, Hunter; cerca nuovi compagni per la sfida sportiva di Greed Island e accetta l’aiuto di Hisoka',
-            en: 'Hunter Association, Hunter; recruiting for Greed Island’s sports challenge and accepting Hisoka’s help',
-          },
-        },
-        {
-          episode: 69,
-          chapter: 161,
-          value: {
-            it: 'Associazione Hunter, Hunter; affronta la squadra di Razer in una partita di palla avvelenata',
-            en: 'Hunter Association, Hunter; facing Razor’s team in a dodgeball match',
-          },
-        },
+        ...GREED_ISLAND_ALLIES,
         {
           episode: 74,
           chapter: 181,
           source: 'chapter',
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; ha sconfitto e catturato Gensul',
             en: 'Hunter Association, Hunter; has defeated and captured Genthru',
@@ -739,6 +759,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 75,
           chapter: 184,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; ha completato Greed Island',
             en: 'Hunter Association, Hunter; has cleared Greed Island',
@@ -747,6 +768,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 77,
           chapter: 186,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; si unisce alla ricerca di nuove specie di Kaito',
             en: 'Hunter Association, Hunter; joins Kite’s survey of new species',
@@ -755,6 +777,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 79,
           chapter: 189,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; in NGL con la squadra di ricerca di Kaito',
             en: 'Hunter Association, Hunter; in NGL with Kite’s survey team',
@@ -763,6 +786,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 85,
           chapter: 199,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; deve battere due avversari mandati da Netero prima di unirsi alla lotta contro le formichimere',
             en: 'Hunter Association, Hunter; must beat two opponents Netero has sent before joining the fight against the Chimera Ants',
@@ -771,6 +795,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 86,
           chapter: 201,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; di nuovo allievo di Biscuit, si allena per battere Nackul e Schult',
             en: 'Hunter Association, Hunter; Biscuit’s pupil again, training to beat Knuckle and Shoot',
@@ -779,6 +804,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 91,
           chapter: 214,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; ha perso il duello con Nackul e non può usare il Nen per 30 giorni',
             en: 'Hunter Association, Hunter; lost his duel with Knuckle and cannot use Nen for 30 days',
@@ -787,6 +813,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 95,
           chapter: 223,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; ritrovato il Nen, deve tenere Neferpito lontano dal re con Killua',
             en: 'Hunter Association, Hunter; his Nen back, he is to keep Neferpitou away from the King with Killua',
@@ -795,6 +822,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 145,
           chapter: 334,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter',
             en: 'Hunter Association, Hunter',
@@ -896,6 +924,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 21,
           chapter: 37,
+          factions: ['hunter-association'],
           value: {
             en: 'Hunter Association, Hunter',
             it: 'Associazione Hunter, Hunter',
@@ -905,6 +934,7 @@ const earlyExam: HunterSaga = {
           episode: 148,
           chapter: 343,
           source: 'chapter',
+          factions: ['hunter-association', 'zodiacs'],
           value: {
             it: 'Associazione Hunter, Zodiaco',
             en: 'Hunter Association, Zodiacs',
@@ -1018,6 +1048,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 21,
           chapter: 37,
+          factions: ['hunter-association'],
           value: {
             en: 'Hunter Association, Hunter',
             it: 'Associazione Hunter, Hunter',
@@ -1028,6 +1059,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 41,
           chapter: 71,
+          factions: ['hunter-association', 'nostrade-family'],
           value: {
             en: 'Hunter Association, Hunter; Nostrade family, Neon’s bodyguard',
             it: 'Associazione Hunter, Hunter; famiglia Nostrad, guardia del corpo di Neon',
@@ -1036,6 +1068,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 46,
           chapter: 79,
+          factions: ['hunter-association', 'nostrade-family'],
           value: {
             en: 'Hunter Association, Hunter; Nostrade family, head of Neon’s bodyguards',
             it: 'Associazione Hunter, Hunter; famiglia Nostrad, capo delle guardie del corpo di Neon',
@@ -1045,6 +1078,7 @@ const earlyExam: HunterSaga = {
           episode: 148,
           chapter: 343,
           source: 'chapter',
+          factions: ['hunter-association', 'nostrade-family', 'zodiacs'],
           value: {
             it: 'Associazione Hunter, Zodiaco; famiglia Nostrad',
             en: 'Hunter Association, Zodiacs; Nostrade family',
@@ -1240,6 +1274,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 21,
           chapter: 37,
+          factions: ['hunter-association'],
           value: {
             en: 'Hunter Association, Hunter',
             it: 'Associazione Hunter, Hunter',
@@ -1248,6 +1283,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 28,
           chapter: 47,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; lottatore del 200º piano dell’Arena Celeste',
             en: 'Hunter Association, Hunter; 200th-floor fighter at Heavens Arena',
@@ -1258,6 +1294,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 32,
           chapter: 55,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; finto membro della Brigata Fantasma',
             en: 'Hunter Association, Hunter; fake member of the Phantom Troupe',
@@ -1268,6 +1305,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 58,
           chapter: 119,
+          factions: ['hunter-association'],
           value: {
             en: 'Hunter Association, Hunter',
             it: 'Associazione Hunter, Hunter',
@@ -1276,6 +1314,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 66,
           chapter: 149,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; cerca un esorcista di Nen per poter affrontare Chrollo',
             en: 'Hunter Association, Hunter; searching for a Nen Exorcist so he can fight Chrollo',
@@ -1284,6 +1323,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 68,
           chapter: 158,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; aiuta Gon e Killua nella sfida sportiva di Greed Island mentre cerca un esorcista per Chrollo',
             en: 'Hunter Association, Hunter; helping Gon and Killua with Greed Island’s sports challenge while seeking an Exorcist for Chrollo',
@@ -1292,6 +1332,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 69,
           chapter: 161,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; affronta la squadra di Razer in una partita di palla avvelenata mentre cerca un esorcista per Chrollo',
             en: 'Hunter Association, Hunter; facing Razor’s team in a dodgeball match while seeking an Exorcist for Chrollo',
@@ -1300,6 +1341,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 142,
           chapter: 327,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; aiuta Illumi',
             en: 'Hunter Association, Hunter; helps Illumi',
@@ -1309,6 +1351,7 @@ const earlyExam: HunterSaga = {
           episode: 148,
           chapter: 351,
           source: 'chapter',
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; sfidante di Quoll all’Arena Celeste',
             en: 'Hunter Association, Hunter; Chrollo’s opponent at Heavens Arena',
@@ -1318,6 +1361,7 @@ const earlyExam: HunterSaga = {
           episode: 148,
           chapter: 357,
           source: 'chapter',
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; dà la caccia alla Brigata Fantasma',
             en: 'Hunter Association, Hunter; hunting the Phantom Troupe',
@@ -1405,6 +1449,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 21,
           chapter: 37,
+          factions: ['hunter-association'],
           value: {
             en: 'Hunter Association, Hunter',
             it: 'Associazione Hunter, Hunter',
@@ -1414,6 +1459,7 @@ const earlyExam: HunterSaga = {
           episode: 148,
           chapter: 350,
           source: 'chapter',
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; scorta di Momoze',
             en: 'Hunter Association, Hunter; Momoze’s bodyguards',
@@ -1424,6 +1470,7 @@ const earlyExam: HunterSaga = {
           episode: 148,
           chapter: 361,
           source: 'chapter',
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; scorta di Marayam',
             en: 'Hunter Association, Hunter; Marayam’s bodyguards',
@@ -1475,9 +1522,20 @@ const earlyExam: HunterSaga = {
       },
       status: [{ episode: 3, chapter: 6, value: 'alive' }],
       affiliation: [
+        // The Association is named only when its airship arrives, chapter 12
+        // and episode 6.
         {
           episode: 3,
           chapter: 6,
+          value: {
+            it: 'Esame Hunter, esaminatore',
+            en: 'Hunter Exam, examiner',
+          },
+        },
+        {
+          episode: 6,
+          chapter: 12,
+          factions: ['hunter-association'],
           value: { it: 'Associazione Hunter', en: 'Hunter Association' },
         },
       ],
@@ -1713,6 +1771,7 @@ const earlyExam: HunterSaga = {
           episode: 66,
           chapter: 148,
           source: 'chapter',
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; unico promosso del 288º Esame Hunter',
             en: 'Hunter Association, Hunter; sole successful applicant of the 288th Hunter Exam',
@@ -1722,6 +1781,7 @@ const earlyExam: HunterSaga = {
           episode: 66,
           chapter: 150,
           source: 'chapter',
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; raccoglie carte di Greed Island con Gon e Biscuit',
             en: 'Hunter Association, Hunter; collecting Greed Island cards with Gon and Biscuit',
@@ -1731,38 +1791,17 @@ const earlyExam: HunterSaga = {
           episode: 66,
           chapter: 150,
           source: 'episode',
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; raccoglie carte di Greed Island con Gon e Biscuit',
             en: 'Hunter Association, Hunter; collecting Greed Island cards with Gon and Biscuit',
           },
         },
-        {
-          episode: 67,
-          chapter: 154,
-          value: {
-            it: 'Associazione Hunter, Hunter; in un’alleanza di giocatori per impedire a Boomer di completare Greed Island',
-            en: 'Hunter Association, Hunter; in a player alliance to stop the Bomber from clearing Greed Island',
-          },
-        },
-        {
-          episode: 68,
-          chapter: 158,
-          value: {
-            it: 'Associazione Hunter, Hunter; cerca nuovi compagni per la sfida sportiva di Greed Island e accetta l’aiuto di Hisoka',
-            en: 'Hunter Association, Hunter; recruiting for Greed Island’s sports challenge and accepting Hisoka’s help',
-          },
-        },
-        {
-          episode: 69,
-          chapter: 161,
-          value: {
-            it: 'Associazione Hunter, Hunter; affronta la squadra di Razer in una partita di palla avvelenata',
-            en: 'Hunter Association, Hunter; facing Razor’s team in a dodgeball match',
-          },
-        },
+        ...GREED_ISLAND_ALLIES,
         {
           episode: 75,
           chapter: 184,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; ha completato Greed Island',
             en: 'Hunter Association, Hunter; has cleared Greed Island',
@@ -1771,6 +1810,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 77,
           chapter: 186,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; si unisce con Gon alla ricerca di nuove specie di Kaito',
             en: 'Hunter Association, Hunter; joins Kite’s survey of new species with Gon',
@@ -1779,6 +1819,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 79,
           chapter: 189,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; in NGL con Gon e la squadra di ricerca di Kaito',
             en: 'Hunter Association, Hunter; in NGL with Gon and Kite’s survey team',
@@ -1787,6 +1828,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 85,
           chapter: 199,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; deve battere con Gon due avversari mandati da Netero prima di unirsi alla lotta contro le formichimere',
             en: 'Hunter Association, Hunter; must beat, with Gon, two opponents Netero has sent before joining the fight against the Chimera Ants',
@@ -1795,6 +1837,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 86,
           chapter: 201,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; di nuovo allievo di Biscuit, si allena per battere Nackul e Schult',
             en: 'Hunter Association, Hunter; Biscuit’s pupil again, training to beat Knuckle and Shoot',
@@ -1803,6 +1846,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 89,
           chapter: 210,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; allievo di Biscuit, dovrà lasciare Gon se non batte Schult',
             en: 'Hunter Association, Hunter; Biscuit’s pupil, must leave Gon if he cannot beat Shoot',
@@ -1811,6 +1855,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 91,
           chapter: 214,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; protegge Gon per i 30 giorni senza Nen, poi lo lascerà',
             en: 'Hunter Association, Hunter; protects Gon for his 30 days without Nen, then means to leave him',
@@ -1819,6 +1864,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 94,
           chapter: 219,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; protegge Gon per i 30 giorni senza Nen, poi lo lascerà; si è tolto l’ago di Illumi',
             en: 'Hunter Association, Hunter; protects Gon for his 30 days without Nen, then means to leave him; has pulled out Illumi’s needle',
@@ -1827,6 +1873,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 95,
           chapter: 223,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; deve tenere Neferpito lontano dal re con Gon',
             en: 'Hunter Association, Hunter; is to keep Neferpitou away from the King with Gon',
@@ -1835,6 +1882,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 147,
           chapter: 338,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, Hunter; parte con sua sorella',
             en: 'Hunter Association, Hunter; leaves with his sister',
@@ -1866,9 +1914,21 @@ const earlyExam: HunterSaga = {
       },
       status: [{ episode: 6, chapter: 10, value: 'alive' }],
       affiliation: [
+        // The Association is named only when its airship arrives, chapter 12
+        // and episode 6.
         {
           episode: 6,
           chapter: 10,
+          source: 'chapter',
+          value: {
+            it: 'Esame Hunter, esaminatrice',
+            en: 'Hunter Exam, examiner',
+          },
+        },
+        {
+          episode: 6,
+          chapter: 12,
+          factions: ['hunter-association'],
           value: { it: 'Associazione Hunter', en: 'Hunter Association' },
         },
       ],
@@ -1886,9 +1946,21 @@ const earlyExam: HunterSaga = {
       },
       status: [{ episode: 6, chapter: 10, value: 'alive' }],
       affiliation: [
+        // The Association is named only when its airship arrives, chapter 12
+        // and episode 6.
         {
           episode: 6,
           chapter: 10,
+          source: 'chapter',
+          value: {
+            it: 'Esame Hunter, esaminatore',
+            en: 'Hunter Exam, examiner',
+          },
+        },
+        {
+          episode: 6,
+          chapter: 12,
+          factions: ['hunter-association'],
           value: { it: 'Associazione Hunter', en: 'Hunter Association' },
         },
       ],
@@ -2019,6 +2091,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 6,
           chapter: 12,
+          factions: ['hunter-association'],
           value: { it: 'Associazione Hunter', en: 'Hunter Association' },
         },
         // The team's name is first said in chapter 194 and no episode
@@ -2026,6 +2099,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 85,
           chapter: 199,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter; guida la squadra inviata a sterminare le formichimere',
             en: 'Hunter Association; leads the team sent to exterminate the Chimera Ants',
@@ -2034,6 +2108,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 92,
           chapter: 215,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter; guida la squadra inviata a sterminare le formichimere; è andato a trovare una vecchia conoscenza',
             en: 'Hunter Association; leads the team sent to exterminate the Chimera Ants; has gone to see an old acquaintance',
@@ -2044,6 +2119,7 @@ const earlyExam: HunterSaga = {
         {
           episode: 95,
           chapter: 223,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter; guida la squadra inviata a sterminare le formichimere; affronterà il re di persona',
             en: 'Hunter Association; leads the team sent to exterminate the Chimera Ants; will face the King himself',
