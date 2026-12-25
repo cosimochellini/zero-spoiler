@@ -8463,7 +8463,7 @@ const wall5 = {
   },
   giAemon47: {
     character: 'aemon',
-    type: { en: 'Maester', it: 'Maestro' },
+    type: { en: 'Late maester', it: 'Defunto maestro' },
     summary: {
       en: 'The dying maester, who holds Gilly’s son and tells her to leave the Wall with the boy before winter. She watches over Aemon until he dies.',
       it: 'Il maestro morente, che tiene in braccio il figlio di Gilly e le dice di lasciare la Barriera con il bambino prima dell’inverno. Lei veglia Aemon fino alla morte.',
@@ -8524,8 +8524,8 @@ const wall5 = {
       it: 'Padre del bambino che allatta',
     },
     summary: {
-      en: 'The captive wildling king, whose son she carries south in place of her own.',
-      it: 'Il re dei bruti prigioniero, di cui porta a sud il figlio al posto del proprio.',
+      en: 'The captive wildling king, whose son she took from the Wall in place of her own.',
+      it: 'Il re dei bruti prigioniero, di cui ha portato via dalla Barriera il figlio al posto del proprio.',
     },
   },
   giDareon241: {
@@ -8562,7 +8562,7 @@ const wall5 = {
   },
   giAemon261: {
     character: 'aemon',
-    type: { en: 'Maester', it: 'Maestro' },
+    type: { en: 'Late maester', it: 'Defunto maestro' },
     summary: {
       en: 'The old maester, who dies at sea. Gilly will name Mance’s son after Aemon, and thinks Jon sent Aemon away from Melisandre’s fires.',
       it: 'Il vecchio maestro, che muore in mare. Gilly darà il nome di Aemon al figlio di Mance, e pensa che Jon abbia allontanato Aemon dai fuochi di Melisandre.',
@@ -11803,7 +11803,248 @@ const beyond6 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 6, Dorne and the Reach (#1971): Gilly's stage-6 snapshots and
+ * Randyll Tarly's cards, which #1961 left to this issue. The show: the ship
+ * south in "Oathbreaker" (53), Horn Hill in "Blood of My Blood" (56) and
+ * Oldtown in "The Winds of Winter" (60) (Game of Thrones Wiki, the episode
+ * pages, Gilly and Randyll Tarly). The books: Gilly is in no Dance chapter,
+ * but Mance's burning in Jon III (282) and Jon's stabbing in Jon XIII (341)
+ * change her cards. Randyll's book side is told from his gate, Catelyn II
+ * of A Clash of Kings (96), through Catelyn IV (107), Brienne III of A
+ * Feast for Crows (240) and the epilogue of A Dance with Dragons (344) (A
+ * Wiki of Ice and Fire, those chapters and Randyll Tarly).
+ */
+const dorne6 = {
+  // Gilly.
+  giSam53: {
+    character: 'samwell-tarly',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Her lover, sailing south with her and her son. The Citadel admits only men, so Sam will take Gilly and the boy to the Tarlys at Horn Hill.',
+      it: 'Il suo amante, in viaggio per mare verso sud con lei e il bambino. La Cittadella ammette solo uomini, così Sam porterà Gilly e il piccolo dai Tarly, a Collina del Corno.',
+    },
+  },
+  giSam56: {
+    character: 'samwell-tarly',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Her lover, who brings her and her son to Horn Hill and asks her to hide that she is a wildling. Sam means to leave them there, then changes his mind and takes them with him that night.',
+      it: 'Il suo amante, che porta lei e il bambino a Collina del Corno e le chiede di nascondere che è una bruta. Sam vuole lasciarli lì, poi cambia idea e quella notte li porta con sé.',
+    },
+  },
+  giRandyll56: {
+    character: 'randyll-tarly',
+    type: { en: 'Sam’s father', it: 'Padre di Sam' },
+    summary: {
+      en: 'The lord of Horn Hill, who scorns Gilly once he hears she is a wildling. Randyll would keep her in the kitchens and raise her son as Sam’s bastard, but Sam takes them away that night.',
+      it: 'Il lord di Collina del Corno, che disprezza Gilly appena scopre che è una bruta. Randyll la terrebbe nelle cucine e crescerebbe il figlio di Gilly come bastardo di Sam, ma quella notte Sam li porta via.',
+    },
+  },
+  giSam60: {
+    character: 'samwell-tarly',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Her lover, who brings her and her son to Oldtown. The Citadel lets Sam into its library but turns Gilly and the boy away.',
+      it: 'Il suo amante, che porta lei e il bambino a Vecchia Città. La Cittadella ammette Sam nella biblioteca, ma respinge Gilly e il piccolo.',
+    },
+  },
+  giMance282: {
+    character: 'mance-rayder',
+    type: {
+      en: 'Father of the baby she nurses',
+      it: 'Padre del bambino che allatta',
+    },
+    summary: {
+      en: 'The wildling king, whose son she nurses in place of her own. At Castle Black, Stannis condemns Mance to burn.',
+      it: 'Il re dei bruti, di cui allatta il figlio al posto del proprio. A Castello Nero, Stannis condanna Mance al rogo.',
+    },
+  },
+  giJon341: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who sent her south with Mance and Dalla’s son in place of her own. At Castle Black brothers of the Watch stab Jon.',
+      it: 'Il Lord Comandante, che l’ha mandata a sud con il figlio di Mance e Dalla al posto del proprio. A Castello Nero alcuni confratelli dei Guardiani pugnalano Jon.',
+    },
+  },
+  // Randyll, the show: "Blood of My Blood" (56), his gate.
+  raSam56: {
+    character: 'samwell-tarly',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His eldest son, sent to the Night’s Watch, who comes home with a wildling woman and her baby. At dinner Randyll mocks Sam and tells him to leave Horn Hill for good. That night Sam goes, taking Randyll’s Valyrian steel sword.',
+      it: 'Il primogenito, mandato nei Guardiani della notte, che torna a casa con una bruta e il bambino di lei. A cena Randyll deride Sam e gli ordina di lasciare Collina del Corno per sempre. Quella notte Sam se ne va, portando via la spada d’acciaio di Valyria di Randyll.',
+    },
+  },
+  raGilly56: {
+    character: 'gilly',
+    type: { en: 'Wildling', it: 'Bruta' },
+    summary: {
+      en: 'The wildling woman Sam brings home. Randyll would let her work in the kitchens and have her son raised as Sam’s bastard, but Sam takes them both away that night.',
+      it: 'La bruta che Sam porta a casa. Randyll la lascerebbe lavorare nelle cucine e farebbe crescere il figlio di Gilly come bastardo di Sam, ma quella notte Sam li porta via entrambi.',
+    },
+  },
+  // Randyll, the books.
+  raRenly96: {
+    character: 'renly-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king he serves. When Randyll says Robb should have come to pay homage in person, Renly warns Randyll that Lady Stark outmatches him.',
+      it: 'Il re che Randyll serve. Quando Randyll dice che Robb sarebbe dovuto venire di persona a rendere omaggio, Renly avverte Randyll che Lady Stark è più forte di lui.',
+    },
+  },
+  raCatelyn96: {
+    character: 'catelyn-stark',
+    type: { en: 'Robb’s mother', it: 'Madre di Robb' },
+    summary: {
+      en: 'Lady Stark, at Renly’s court for her son. When Randyll says Robb should have come in person, she answers that Robb is fighting a war, not playing at one.',
+      it: 'Lady Stark, alla corte di Renly per conto del figlio. Quando Randyll dice che Robb sarebbe dovuto venire di persona, lei risponde che Robb combatte una guerra, non ci gioca.',
+    },
+  },
+  raSam96: {
+    character: 'samwell-tarly',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His eldest son, whom Randyll made choose between the Night’s Watch and death, so that Horn Hill would go to a younger son.',
+      it: 'Il primogenito, che Randyll ha costretto a scegliere tra i Guardiani della notte e la morte, perché Collina del Corno andasse a un figlio minore.',
+    },
+  },
+  raRenly107: {
+    character: 'renly-baratheon',
+    type: { en: 'Late king', it: 'Defunto re' },
+    summary: {
+      en: 'The king he served. On the morning of the battle with Stannis, Randyll counsels attacking before dawn. After the lords leave, Renly is killed in his tent.',
+      it: 'Il re che Randyll serviva. La mattina della battaglia contro Stannis, Randyll consiglia di attaccare prima dell’alba. Usciti i lord, Renly viene ucciso nella propria tenda.',
+    },
+  },
+  raBrienne240: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Renly’s former guard', it: 'Ex guardia di Renly' },
+    summary: {
+      en: 'The woman of Tarth who served in Renly’s guard, brought before him at Maidenpool. Randyll asks Brienne whether she killed Renly, and says he should send her back to Tarth.',
+      it: 'La donna di Tarth che era nella guardia di Renly, portata davanti a Randyll a Maidenpool. Randyll chiede a Brienne se ha ucciso Renly, e dice che farebbe bene a rimandarla a Tarth.',
+    },
+  },
+  raHyle240: {
+    character: 'hyle-hunt',
+    type: { en: 'Knight of his host', it: 'Cavaliere del suo esercito' },
+    summary: {
+      en: 'A knight high in Randyll’s host, who brings Brienne before him at Maidenpool.',
+      it: 'Un cavaliere di rango nell’esercito di Randyll, che porta Brienne davanti a lui a Maidenpool.',
+    },
+  },
+  raHyle251: {
+    character: 'hyle-hunt',
+    type: {
+      en: 'Former knight of his host',
+      it: 'Ex cavaliere del suo esercito',
+    },
+    summary: {
+      en: 'A knight who brought Brienne before Randyll at Maidenpool. Randyll sent Hyle after Brienne, and Hyle has since left Randyll’s service.',
+      it: 'Il cavaliere che a Maidenpool ha portato Brienne davanti a Randyll. Randyll ha mandato Hyle a seguire Brienne, e poi Hyle ha lasciato il servizio di Randyll.',
+    },
+  },
+  raMace240: {
+    character: 'mace-tyrell',
+    type: { en: 'Liege lord', it: 'Signore supremo' },
+    summary: {
+      en: 'The lord of Highgarden, whose van Randyll has led for many years.',
+      it: 'Il lord di Alto Giardino, di cui Randyll guida l’avanguardia da molti anni.',
+    },
+  },
+  raKevan344: {
+    character: 'kevan-lannister',
+    type: { en: 'Lord Regent', it: 'Lord reggente' },
+    summary: {
+      en: 'The Lord Regent, who made Randyll master of laws. At the council Kevan chides Randyll and Mace for their reluctance to march against the invaders in the stormlands. That night Varys kills Kevan.',
+      it: 'Il lord reggente, che ha nominato Randyll maestro delle leggi. Al concilio Kevan rimprovera Randyll e Mace per la riluttanza a marciare contro gli invasori nelle Terre della Tempesta. Quella notte Varys uccide Kevan.',
+    },
+  },
+  raMace344: {
+    character: 'mace-tyrell',
+    type: { en: 'Liege lord', it: 'Signore supremo' },
+    summary: {
+      en: 'The lord of Highgarden, now Hand of the King. Both lords have brought armies to King’s Landing, and both mistrust Cersei’s new champion.',
+      it: 'Il lord di Alto Giardino, ora Primo Cavaliere del re. Entrambi i lord hanno portato un esercito ad Approdo del Re, ed entrambi diffidano del nuovo campione di Cersei.',
+    },
+  },
+  raStrong344: {
+    character: 'robert-strong',
+    type: { en: 'Cersei’s champion', it: 'Campione di Cersei' },
+    summary: {
+      en: 'The knight who will fight for Cersei at her trial. Randyll has deep misgivings about Ser Robert.',
+      it: 'Il cavaliere che combatterà per Cersei al processo. Randyll nutre forti dubbi su ser Robert.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season2Relationships = {
+  // Dorne and the Reach (#1971). The show: "Blood of My Blood" (56), his
+  // gate, ordered at 344 as Gilly's is. The books, each ordered at his
+  // episode gate (56) until the epilogue (344, "The Winds of Winter"):
+  // Catelyn II (96), his gate, and Catelyn IV (107) of A Clash of Kings,
+  // Brienne III of A Feast for Crows (240), and the epilogue of A Dance
+  // with Dragons (344). Melessa, Talla and Dickon are pending, so they have
+  // no cards.
+  'randyll-tarly': [
+    {
+      episode: 56,
+      chapter: 344,
+      source: 'episode',
+      value: [dorne6.raSam56, dorne6.raGilly56],
+    },
+    {
+      episode: 56,
+      chapter: 96,
+      source: 'chapter',
+      value: [dorne6.raRenly96, dorne6.raCatelyn96, dorne6.raSam96],
+    },
+    {
+      episode: 56,
+      chapter: 107,
+      source: 'chapter',
+      value: [dorne6.raRenly107, dorne6.raSam96],
+    },
+    {
+      episode: 56,
+      chapter: 240,
+      source: 'chapter',
+      value: [
+        dorne6.raBrienne240,
+        dorne6.raHyle240,
+        dorne6.raMace240,
+        dorne6.raRenly107,
+        dorne6.raSam96,
+      ],
+    },
+    // Brienne V (251): Hyle tells Brienne he is no longer in Lord Tarly's
+    // service (A Wiki of Ice and Fire, A Feast for Crows, Chapter 25).
+    {
+      episode: 56,
+      chapter: 251,
+      source: 'chapter',
+      value: [
+        dorne6.raBrienne240,
+        dorne6.raHyle251,
+        dorne6.raMace240,
+        dorne6.raRenly107,
+        dorne6.raSam96,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'chapter',
+      value: [
+        dorne6.raKevan344,
+        dorne6.raMace344,
+        dorne6.raStrong344,
+        dorne6.raBrienne240,
+        dorne6.raSam96,
+      ],
+    },
+  ],
   // Daisy, show only: shown round at her gate, in Pycelle’s bed at 13 and
   // sent to the king at 14. Her chapters only order her.
   'daisy': [
@@ -13201,6 +13442,62 @@ export const season2Relationships = {
         wall5.giAemon261,
         wall5.giJon241,
         wall5.giMance241,
+        wall5.giDareon260,
+      ],
+    },
+    // Stage 6 (#1971). The show: "Oathbreaker" (53), "Blood of My Blood"
+    // (56) and "The Winds of Winter" (60), none of which a Dance chapter
+    // tells, so all three sit at 344. The books: Jon III (282), ordered by
+    // "The Wars to Come" (41), and Jon XIII (341), by "Mother's Mercy" (50).
+    {
+      episode: 53,
+      chapter: 344,
+      source: 'episode',
+      value: [dorne6.giSam53, wall5.giAemon47, wall3.giCraster24],
+    },
+    {
+      episode: 56,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dorne6.giSam56,
+        dorne6.giRandyll56,
+        wall5.giAemon47,
+        wall3.giCraster24,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dorne6.giSam60,
+        dorne6.giRandyll56,
+        wall5.giAemon47,
+        wall3.giCraster24,
+      ],
+    },
+    {
+      episode: 41,
+      chapter: 282,
+      source: 'chapter',
+      value: [
+        wall5.giSam271,
+        wall5.giAemon261,
+        wall5.giJon241,
+        dorne6.giMance282,
+        wall5.giDareon260,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 341,
+      source: 'chapter',
+      value: [
+        wall5.giSam271,
+        wall5.giAemon261,
+        dorne6.giJon341,
+        dorne6.giMance282,
         wall5.giDareon260,
       ],
     },

@@ -273,7 +273,15 @@ const STAGE_2_GROUPS: { group: string; issue: string; owners: string[] }[] = [
  * Season-1 owners with a stage-2 card filed before the stage-2 children, by
  * the issue that filed it: each leaves this list for its group's row.
  */
-const STAGE_2_EARLY: Record<string, string> = { 'dontos-hollard': '#1434' }
+/**
+ * Randyll Tarly, a stage-6 record whose book gate, Catelyn II (96), sits in
+ * stage 2, gets his book cards from the stage-6 Dorne and Reach child
+ * (#1971), as Mag the Mighty does in `STAGE_3_EARLY`.
+ */
+const STAGE_2_EARLY: Record<string, string> = {
+  'dontos-hollard': '#1434',
+  'randyll-tarly': '#1971',
+}
 
 /**
  * The owners each stage-3 relationships child authors (#1632), one row per
@@ -854,6 +862,12 @@ const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
 ]
 
 /**
+ * Owners with a stage-5 card filed outside the stage-5 relationships
+ * children, as `STAGE_2_EARLY`: Randyll Tarly's Brienne III (240).
+ */
+const STAGE_5_EARLY: Record<string, string> = { 'randyll-tarly': '#1971' }
+
+/**
  * The owners each stage-6 relationships child authors (#1943), one row per
  * cast group of #1937: its new characters and the earlier characters it
  * gives a stage-6 snapshot. Each child fills its own row's `owners`. An
@@ -989,7 +1003,28 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
   { group: 'Meereen and the Dothraki', issue: '#1968', owners: [] },
   { group: 'Tyrion’s road and the Golden Company', issue: '#1969', owners: [] },
   { group: 'The Riverlands and the Iron Islands', issue: '#1970', owners: [] },
-  { group: 'Dorne and the Reach', issue: '#1971', owners: [] },
+  {
+    group: 'Dorne and the Reach',
+    issue: '#1971',
+    // Olenna's card on Ellaria at 60 is this group's, in her King's Landing
+    // entry; she stays in that row.
+    owners: [
+      'areo-hotah',
+      'arianne-martell',
+      'balon-swann',
+      'doran-martell',
+      'ellaria-sand',
+      'gerold-dayne',
+      'gilly',
+      'myrcella-baratheon',
+      'nymeria-sand',
+      'obara-sand',
+      'randyll-tarly',
+      'samwell-tarly',
+      'trystane-martell',
+      'tyene-sand',
+    ],
+  },
 ]
 
 /** Ids in alphabetical order. */
@@ -1118,7 +1153,7 @@ describe('Game of Thrones relationship stages', () => {
     { stage: 2, groups: STAGE_2_GROUPS, early: STAGE_2_EARLY },
     { stage: 3, groups: STAGE_3_GROUPS, early: STAGE_3_EARLY },
     { stage: 4, groups: STAGE_4_GROUPS, early: STAGE_4_EARLY },
-    { stage: 5, groups: STAGE_5_GROUPS, early: {} },
+    { stage: 5, groups: STAGE_5_GROUPS, early: STAGE_5_EARLY },
     { stage: 6, groups: STAGE_6_GROUPS, early: {} },
   ])(
     'files every stage-$stage owner in exactly one group row',
