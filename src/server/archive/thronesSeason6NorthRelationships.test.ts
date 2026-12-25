@@ -2006,6 +2006,22 @@ interface Retyped {
 
 const RETYPED: Retyped[] = [
   {
+    owner: 'ramsay-snow',
+    person: 'myranda',
+    unit: 'episode',
+    from: 51,
+    to: 52,
+    type: { en: 'Late lover', it: 'Defunta amante' },
+  },
+  {
+    owner: 'rickon-stark',
+    person: 'osha',
+    unit: 'episode',
+    from: 54,
+    to: 60,
+    type: { en: 'Late guardian', it: 'Defunta protettrice' },
+  },
+  {
     owner: 'theon-greyjoy',
     person: 'ramsay-snow',
     unit: 'chapter',

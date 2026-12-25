@@ -33085,7 +33085,7 @@ const north6 = {
   },
   riOsha59: {
     character: 'osha',
-    type: { en: 'Guardian', it: 'Protettrice' },
+    type: { en: 'Late guardian', it: 'Defunta protettrice' },
     summary: {
       en: 'The wildling who kept him. Ramsay kills her at Winterfell.',
       it: 'La bruta che si è presa cura di lui. Ramsay la uccide a Grande Inverno.',

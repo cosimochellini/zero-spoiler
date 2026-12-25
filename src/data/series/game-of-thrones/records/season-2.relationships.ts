@@ -9522,7 +9522,7 @@ const north6 = {
   // Ramsay, the show.
   raMyranda51: {
     character: 'myranda',
-    type: { en: 'Lover', it: 'Amante' },
+    type: { en: 'Late lover', it: 'Defunta amante' },
     summary: {
       en: 'His lover, dead from her fall. He tells Maester Wolkan that she was the one who did not fear him, then has her body fed to the hounds.',
       it: 'La sua amante, morta nella caduta. Ramsay dice al maestro Wolkan che lei era l’unica a non avere paura di lui, poi fa dare il corpo di lei in pasto ai cani.',
