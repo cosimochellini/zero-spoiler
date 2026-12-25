@@ -635,6 +635,7 @@ export const greedIsland: HunterSaga = {
           episode: 59,
           chapter: 121,
           source: 'chapter',
+          factions: ['hunter-association'],
           value: { it: 'Associazione Hunter', en: 'Hunter Association' },
         },
       ],
@@ -733,6 +734,7 @@ export const greedIsland: HunterSaga = {
         {
           episode: 63,
           chapter: 138,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter; maestra di Gon e Killua',
             en: 'Hunter Association; Gon and Killua’s teacher',
@@ -741,6 +743,7 @@ export const greedIsland: HunterSaga = {
         {
           episode: 64,
           chapter: 141,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter; insegna a Gon e Killua a studiare i mostri e a difendersi con Ken',
             en: 'Hunter Association; teaches Gon and Killua to study monsters and defend with Ken',
@@ -752,6 +755,7 @@ export const greedIsland: HunterSaga = {
           episode: 65,
           chapter: 142,
           source: 'chapter',
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter; insegna a Gon e Killua a distribuire l’aura durante il combattimento',
             en: 'Hunter Association; teaches Gon and Killua to distribute aura during combat',
@@ -761,6 +765,7 @@ export const greedIsland: HunterSaga = {
           episode: 65,
           chapter: 142,
           source: 'episode',
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter; insegna a Gon e Killua a distribuire l’aura durante il combattimento',
             en: 'Hunter Association; teaches Gon and Killua to distribute aura during combat',
@@ -769,6 +774,7 @@ export const greedIsland: HunterSaga = {
         {
           episode: 66,
           chapter: 150,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter; raccoglie carte con Gon e Killua dopo l’allenamento',
             en: 'Hunter Association; collects cards with Gon and Killua after their training',
@@ -777,6 +783,7 @@ export const greedIsland: HunterSaga = {
         {
           episode: 69,
           chapter: 160,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter; partecipa con Gon e Killua alla sfida contro i pirati',
             en: 'Hunter Association; joins Gon and Killua in challenging the pirates',
@@ -785,6 +792,7 @@ export const greedIsland: HunterSaga = {
         {
           episode: 72,
           chapter: 170,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter; prepara Gon e Killua ad affrontare il Boomer',
             en: 'Hunter Association; prepares Gon and Killua to fight the Bomber',
@@ -793,6 +801,7 @@ export const greedIsland: HunterSaga = {
         {
           episode: 73,
           chapter: 177,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter; sconfigge uno dei complici del Boomer',
             en: 'Hunter Association; defeats one of the Bomber’s accomplices',
@@ -801,6 +810,7 @@ export const greedIsland: HunterSaga = {
         {
           episode: 75,
           chapter: 185,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter; saluta Gon e Killua dopo aver completato Greed Island con loro',
             en: 'Hunter Association; says goodbye to Gon and Killua after completing Greed Island with them',
@@ -809,6 +819,7 @@ export const greedIsland: HunterSaga = {
         {
           episode: 86,
           chapter: 201,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter; allena di nuovo Gon e Killua per lo scontro con Nackul e Schult',
             en: 'Hunter Association; trains Gon and Killua again for their fight with Knuckle and Shoot',
@@ -818,6 +829,7 @@ export const greedIsland: HunterSaga = {
           episode: 148,
           chapter: 350,
           source: 'chapter',
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter; scorta di Marayam',
             en: 'Hunter Association; Marayam’s bodyguards',

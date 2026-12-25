@@ -1065,6 +1065,7 @@ export const KAKIN_PHASE_1: Pick<HunterSaga, 'dossiers' | 'entries'> = {
           episode: 148,
           chapter: 344,
           source: 'chapter',
+          factions: ['zoldyck-family'],
           value: { it: 'Famiglia Zoldick', en: 'Zoldyck family' },
         },
       ],

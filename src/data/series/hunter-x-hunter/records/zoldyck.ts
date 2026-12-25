@@ -273,6 +273,7 @@ export const zoldyck: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 24,
           chapter: 42,
+          factions: ['zoldyck-family'],
           value: {
             it: 'Famiglia Zoldick, apprendista maggiordoma',
             en: 'Zoldyck family, apprentice butler',
@@ -281,6 +282,7 @@ export const zoldyck: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 140,
           chapter: 324,
+          factions: ['zoldyck-family'],
           value: {
             it: 'Famiglia Zoldick, apprendista maggiordoma; accompagna Killua e sua sorella',
             en: 'Zoldyck family, apprentice butler; escorts Killua and his sister',
@@ -308,6 +310,7 @@ export const zoldyck: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 25,
           chapter: 43,
+          factions: ['zoldyck-family'],
           value: {
             it: 'Famiglia Zoldick, maggiordomo',
             en: 'Zoldyck family, butler',
@@ -332,6 +335,7 @@ export const zoldyck: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 23,
           chapter: 42,
+          factions: ['zoldyck-family'],
           value: { it: 'Famiglia Zoldick', en: 'Zoldyck family' },
         },
       ],
@@ -363,6 +367,7 @@ export const zoldyck: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 24,
           chapter: 42,
+          factions: ['zoldyck-family'],
           value: { it: 'Famiglia Zoldick', en: 'Zoldyck family' },
         },
         // Hired by the Ten Dons to kill the Troupe, chapter 95 and episode 51;
@@ -370,6 +375,7 @@ export const zoldyck: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 51,
           chapter: 95,
+          factions: ['zoldyck-family'],
           value: {
             it: 'Famiglia Zoldick; ingaggiato dai Dieci Anziani',
             en: 'Zoldyck family; hired by the Ten Dons',
@@ -378,6 +384,7 @@ export const zoldyck: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 53,
           chapter: 100,
+          factions: ['zoldyck-family'],
           value: { it: 'Famiglia Zoldick', en: 'Zoldyck family' },
         },
       ],
@@ -402,6 +409,7 @@ export const zoldyck: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 24,
           chapter: 95,
+          factions: ['zoldyck-family'],
           value: { it: 'Famiglia Zoldick', en: 'Zoldyck family' },
         },
         // Hired by the Ten Dons to kill the Troupe, chapter 95 and episode 51;
@@ -409,6 +417,7 @@ export const zoldyck: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 51,
           chapter: 95,
+          factions: ['zoldyck-family'],
           value: {
             it: 'Famiglia Zoldick; ingaggiato dai Dieci Anziani',
             en: 'Zoldyck family; hired by the Ten Dons',
@@ -417,6 +426,7 @@ export const zoldyck: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 53,
           chapter: 100,
+          factions: ['zoldyck-family'],
           value: { it: 'Famiglia Zoldick', en: 'Zoldyck family' },
         },
       ],
@@ -447,6 +457,7 @@ export const zoldyck: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 24,
           chapter: 42,
+          factions: ['zoldyck-family'],
           value: { it: 'Famiglia Zoldick', en: 'Zoldyck family' },
         },
         // Nobunaga introduces him to Hisoka as Hisoka's replacement in the
@@ -455,6 +466,7 @@ export const zoldyck: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 72,
           chapter: 170,
+          factions: ['zoldyck-family', 'phantom-troupe'],
           value: {
             it: 'Famiglia Zoldick; Brigata Fantasma',
             en: 'Zoldyck family; Phantom Troupe',

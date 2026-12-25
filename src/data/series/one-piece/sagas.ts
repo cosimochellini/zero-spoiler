@@ -5,6 +5,19 @@ import { dressrosa } from './records/dressrosa'
 import { eastBlue } from './records/east-blue'
 import { egghead } from './records/egghead'
 import { elbaf } from './records/elbaf'
+import {
+  ALABASTA_FACTIONS,
+  DRESSROSA_FACTIONS,
+  EAST_BLUE_FACTIONS,
+  EGGHEAD_FACTIONS,
+  FISH_MAN_ISLAND_FACTIONS,
+  SKYPIEA_FACTIONS,
+  SUMMIT_WAR_FACTIONS,
+  THRILLER_BARK_FACTIONS,
+  WANO_FACTIONS,
+  WATER_SEVEN_FACTIONS,
+  WHOLE_CAKE_FACTIONS,
+} from './records/factions'
 import { fishManIsland } from './records/fish-man-island'
 import type { OnePieceDossier, OnePieceSaga } from './records/saga'
 import { skypiea } from './records/skypiea'
@@ -25,17 +38,23 @@ import { wholeCake } from './records/whole-cake'
 
 /** The sagas in the order the anime reaches them. */
 export const sagas: OnePieceSaga[] = [
-  eastBlue,
-  alabasta,
-  skypiea,
-  waterSeven,
-  thrillerBark,
-  summitWar,
-  fishManIsland,
-  dressrosa,
-  wholeCake,
-  wano,
-  egghead,
+  { ...eastBlue, entries: [...eastBlue.entries, ...EAST_BLUE_FACTIONS] },
+  { ...alabasta, entries: [...alabasta.entries, ...ALABASTA_FACTIONS] },
+  { ...skypiea, entries: [...skypiea.entries, ...SKYPIEA_FACTIONS] },
+  { ...waterSeven, entries: [...waterSeven.entries, ...WATER_SEVEN_FACTIONS] },
+  {
+    ...thrillerBark,
+    entries: [...thrillerBark.entries, ...THRILLER_BARK_FACTIONS],
+  },
+  { ...summitWar, entries: [...summitWar.entries, ...SUMMIT_WAR_FACTIONS] },
+  {
+    ...fishManIsland,
+    entries: [...fishManIsland.entries, ...FISH_MAN_ISLAND_FACTIONS],
+  },
+  { ...dressrosa, entries: [...dressrosa.entries, ...DRESSROSA_FACTIONS] },
+  { ...wholeCake, entries: [...wholeCake.entries, ...WHOLE_CAKE_FACTIONS] },
+  { ...wano, entries: [...wano.entries, ...WANO_FACTIONS] },
+  { ...egghead, entries: [...egghead.entries, ...EGGHEAD_FACTIONS] },
   elbaf,
 ]
 

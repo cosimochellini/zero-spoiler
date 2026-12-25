@@ -2570,7 +2570,7 @@ export const season3: ThronesSaga = {
       source: 'chapter',
       revealedAtEpisode: 21,
       revealedAtChapter: 144,
-      name: { it: 'Small Paul', en: 'Small Paul' },
+      name: { it: 'Piccolo Paul', en: 'Small Paul' },
       // An ordinary word (the small council).
       shortNames: { drop: ['Small'] },
       summary: {
@@ -2832,7 +2832,9 @@ export const season3: ThronesSaga = {
       source: 'chapter',
       revealedAtEpisode: 27,
       revealedAtChapter: 181,
-      name: { it: 'Steelshanks Walton', en: 'Steelshanks Walton' },
+      name: { it: 'Walton Gambe d’Acciaio', en: 'Steelshanks Walton' },
+      // An ordinary word (Strada dell’Acciaio).
+      shortNames: { drop: ['Acciaio'] },
       summary: {
         it: 'Un soldato al servizio di Roose Bolton.',
         en: 'A soldier in Roose Bolton’s service.',

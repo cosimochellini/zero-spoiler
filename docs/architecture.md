@@ -56,11 +56,12 @@ gates.
   and a person get the same records (#1430). The places map's orientation is the
   one thing the `User-Agent` decides (below). `pageReader`
   (`src/server/archive/reader.server.ts`) draws a record page at the record's
-  own first appearance (an arc's page too), and a list (characters, places, a
-  region's page, fruits, abilities, ranks, the filler guide, the arcs' index) at
-  the end of the demo. An arc page's bands and stories stand at the later of the
-  two (`bandOf`, #2043): the demo's end once the demo has reached the arc, else
-  the arc's own first appearance. Each is drawn with `revealAt`
+  own first appearance (an arc's and a faction's page too), and a list
+  (characters, places, a region's page, fruits, abilities, ranks, the filler
+  guide, the arcs' and the factions' indexes) at the end of the demo. An arc
+  page's bands and stories, and a faction page's members, stand at the later of
+  the two (`bandOf`, #2043): the demo's end once the demo has reached the arc,
+  else the arc's own first appearance. Each is drawn with `revealAt`
   (`src/data/reveal.ts`): what a reader at the point's episode and one at its
   chapter would both see. The reader keeps the null bookmark and the
   null-bookmark archive copy, so its handles are the ones “Show anyway”
@@ -76,7 +77,7 @@ gates.
   thresholds, and opens the bookmark form, in chapters. Lists keep the null
   copy. A bookmark or a trial gets its own reader, unchanged. Each such payload
   says so (`reads: 'page'`, `reads: 'list'` for a list keyed by a word that is
-  no record id, or `reads: 'band'` for an arc page's bands, in
+  no record id, or `reads: 'band'` for an arc's or a faction page's bands, in
   `src/server/archive/payloads.server.ts`, hence its `drawnAt`), and the leak
   sweep reads every key of it with no bookmark, in both locales, held to both of
   its points, or, for a record of one source only, to the one bookmark of its
@@ -92,14 +93,14 @@ gates.
   band's lede names. A covered page sends none. `payloads.test.ts` holds every
   record's at its gate, one point earlier and at the unit's last bookmark, and
   checks its arc; `debut.test.ts` pins a page per series.
-- Every record page (a character, place, ship, fruit, ability or arc) is built
-  by `recordPage` (`src/server/archive/recordPage.server.ts`, #2053): its head,
-  its slot and, only while the reader sees the record, its extras (log, facts,
-  chronicle, chart, drawings, visits, natives, history, saga, debut). A covered
-  page gets the covered defaults written once there (`COVERED`) and shows only
-  its unit and, on a place, its index and total. `recordPage.test.ts` holds
-  every record page of every series, one unit before its record, to exactly
-  that.
+- Every record page (a character, place, ship, fruit, ability, arc or faction)
+  is built by `recordPage` (`src/server/archive/recordPage.server.ts`, #2053):
+  its head, its slot and, only while the reader sees the record, its extras
+  (log, facts, chronicle, chart, drawings, visits, natives, history, saga,
+  debut). A covered page gets the covered defaults written once there
+  (`COVERED`) and shows only its unit and, on a place, its index and total.
+  `recordPage.test.ts` holds every record page of every series, one unit before
+  its record, to exactly that.
 - Drawings, search aliases, relationships, place labels and source credits use
   the same gates as prose. Later information belongs in dated entries.
 - A record's social pictures (`public/og/`, [Social pictures](#social-pictures))
@@ -114,7 +115,12 @@ gates.
   access control.
 - Personalized HTML and archive responses stay out of shared caches. Deferred
   drawings and lists are filtered server-side too; results belong to the
-  bookmark they were fetched for.
+  bookmark they were fetched for. A plain answer names the bookmark it was read
+  at (`x-bookmark`). One asked for after the page came (deferred drawings, the
+  fruit album, the rest of a chronicle or of an arc's stories) goes through
+  `src/lib/pageAnswer.ts`: read at another bookmark than the page's, or not
+  naming one, it is refused as a failed call is, since the cookie moves before
+  the page does (#2401, #2405).
 
 ### Fog on the server
 
@@ -850,6 +856,50 @@ character's chronicle. The first five come with the page and the rest through
 `loadArcStories` on the reader's click. A covered story is in no list and no
 count, as on a character's page, so the fog block counts the bands alone.
 
+Factions (#2005) are records of kind `faction`, whose id is the group's: the one
+its members' affiliation entries tag (`Affiliation.factions`) and its body of
+power has. `src/data/factions.test.ts` holds that the record's name is the
+group's label and that no tag and no body opens before it. Hunter x Hunter files
+eleven (#2020, `records/factions.ts`), five of them also bodies of power, and
+alone opens the pages (#2022); its rulings are in
+[the inventory](content-provenance/hunter-x-hunter-factions.md). One Piece files
+its 31 (#2006, every group but `independent`), with
+[an inventory](content-provenance/one-piece-factions.md) of its own, and opens
+no page until #2008. Filing and opening are separate: a series lists `faction`
+in its `kinds` with its first record, and `features.factionPages` opens
+`/{series}/{locale}/factions` and `/{series}/{locale}/factions/{id}`, the link
+in the bar, the links from a character's facts and the sitemap entries. The
+index sends the open factions and one fog block, up to the end of the demo with
+no bookmark. (`features.factions` is something else, the fruit album's faction
+view.) `factionMembers` (`src/server/archive/factions.server.ts`) is the one
+reader of a faction's members at a bookmark. Current: the latest affiliation
+entry reached tags the group, or the character holds a seat of it by their own
+page's rule (`seatsHeldBy`: a body that has ended seats no one). Former: whoever
+was and no longer is, and the `deceased`; `presumed-dead` moves nobody, and a
+later status other than `deceased` moves the dead back. Covered: a character not
+reached yet whose membership opens with their own record. One who joins, or is
+revealed, later is absent from every list and count until then, since a covered
+tile's threshold would tell who it is about. One whose record opens in several
+factions at once is covered in one alone (`homeOf`), since the same handle and
+threshold on two pages would tell that somebody is in both: the faction that
+opens last in the reader's medium, on a tie the first in the order of the tags.
+The archive fixes that choice, not the bookmark, so until that faction opens the
+character is on no page and in no count. With no bookmark the medium is the
+episode. A faction's page is built as an arc's: the stage, a generic page under
+fog whose "Show anyway" lifts the stage alone (`liftFaction`), and the members
+apart (`loadFactionBands`, `reads: 'band'`), drawn with no bookmark at the
+demo's end once the demo has reached the faction, else at the faction's own
+first appearance; the banner says how far (`visitor.faction`). It lists the
+current members, the former ones and one fog block, and draws no band for an
+empty list. It links the faction's section of the ranks page when that page
+lists it for the same reader (`powerPage`). The drawings past the first few of
+each band come through `loadDrawings`, except with no bookmark past the demo,
+where that call would not send the page's (#2385). A character's facts link the
+factions they belong to now that the reader has opened (`factionLinks`, the same
+rule): the affiliation line itself when it is a faction's name and nothing more,
+else a row of their own; a seat leaves out its body's name when that body is the
+one faction linked. Factions have no social pictures yet.
+
 Content routes are `/<series>/<locale>/…`; `/<locale>` is the hub and hosts
 legal/privacy pages. Unknown series and locales return 404. A 404 without a
 route's own not-found page, and a record route of a section its series does not
@@ -956,8 +1006,9 @@ fruit album group an open eater stands in, or, once a body of power is met and
 one of its seats is held or vacant, as that body's name on the ranks page and on
 the seat links of a character who holds one of its seats (`seatsHeldBy`). Hunter
 x Hunter's group names live in `src/i18n/dictionaries/hunter-x-hunter/groups.ts`
-and reach a page only the second way. Both tables are a series' `groups` in the
-registry (`src/data/series/index.ts`), read through `groupLabel`
+and reach a page the second way, or as the name of an open faction record, on
+the faction pages and in a character's links to them. Both tables are a series'
+`groups` in the registry (`src/data/series/index.ts`), read through `groupLabel`
 (`src/server/archive/printed.server.ts`). One Piece's seas' names live in
 `src/i18n/dictionaries/one-piece/seas.ts` and reach the places page only for the
 regions its open stops open on the map ([Places map](#places-map)), and a
@@ -1028,12 +1079,46 @@ names come from `seasOf`.
 draws no leg, tail or origin. A covered place gets no stop on the map, only the
 count under it, and the roving focus moves between open stops alone
 (`SeaChartStops.tsx`). A place's map frames the place and its region's label
-point, not its neighbours in the story (`placeMapStretch.ts`); a sea place is
-framed alone. With no route there are no stops to count, so the maps number
-places in the series' own words: `useChartWords` on the places page (the stop
-labels, the peek, the map's label and the count under it), `useBandWords` on a
-place's page. Each series' copy words the number as `place.order`: One Piece's
-"Stop N of M", "Place N of M" for Hunter x Hunter and Game of Thrones (#2076).
+point, not its neighbours in the story (`placeFrame`); a sea place is framed
+alone. With no route there are no stops to count, so the maps number places in
+the series' own words: `useChartWords` on the places page (the stop labels, the
+peek, the map's label and the count under it), `useBandWords` on a place's page.
+Each series' copy words the number as `place.order`: One Piece's "Stop N of M",
+"Place N of M" for Hunter x Hunter and Game of Thrones (#2076).
+
+**What a place's map leaves out.** On a server-region world, a place's page
+sends the part of the map its frame shows and no more (`inFrame`,
+`placePage.server.ts`, #2394): the open places in the frame, and the open
+regions whose bounds reach it, whole. The server and the browser read the frame
+from one function (`placeFrame`, `src/lib/view/map.ts`), and the map never zooms
+or pans, so nothing outside it can come into view. A margin of a tenth of the
+frame's width keeps the edge of a dot that stands just outside, at any screen
+width. That page and the places index send each outline as path data, not as
+points: the hydration data writes a point as an object. A region's page keeps
+the points, which the browser moves into its stretch. `placeFrame.test.ts` holds
+the framed map to the whole one: all that shows is sent, and nothing the whole
+map lacks. That the rest is left out is checked by size alone, on `winterfell`
+and `pennytree`.
+
+**The names on a place's map.** On a world with a route every reached stop in
+the frame is named, by the places page's own layout (`StopNames`). On a
+routeless world the server chooses the names that fit and sends them with the
+map (`names`, `fitNames` in `placeNames.server.ts`, #2402): the page's own place
+always, then the regions, then the other places nearest first, each right beside
+its dot; a place with no room keeps its dot alone. A name is chosen when it
+stands clear of every other name and dot at every width the map is drawn at,
+worked out from the length of its letters, so nothing is measured or chosen in
+the browser, on hydration or with JavaScript off. The payload holds ids and
+offsets: the words stay on the sent places and regions. A page with no `names`,
+from an older server during a deploy, names every stop as a route's map does.
+
+The page's own name with no room beside its dot stands at the nearest clear
+spot, with a line to the dot. A region's name lies under the dots and moves
+inside its region to cover fewer, never the page's own. CSS container queries in
+`rem` do the rest: more names from 27.5rem, and under 17.75rem (a very narrow
+map, or large text) the page's own name alone, on one line along the map's edge,
+its letters smaller where the map is narrower than the name.
+`placeNames.test.ts` checks every open place, in both media and languages.
 
 **Region pages.** A world may set two flags (`mapWorld.ts`); only Game of
 Thrones' sets them (owner, #1921). `placeNames: 'region-only'` writes no place's
@@ -1098,7 +1183,8 @@ sent. Only `game-of-thrones/archive.ts` imports the geometry
   round-trip checks read the same entry. A new entry goes at the end of the
   table, after the deployed ones, so One Piece's sweep and dump stay byte for
   byte: `loadArcs`, `loadArc` and `liftArc` (#1997), then `loadArcStories`
-  (#1999) and `loadArcBands` (#2043), are the last.
+  (#1999), `loadArcBands` (#2043), and `loadFactions`, `loadFaction`,
+  `loadFactionBands` and `liftFaction` (#2005), are the last.
 - Register new prose outside a series' `records/` in its `EXTRA.prose` entry in
   `scripts/archive-gate.mjs` and in `textsOf` in `src/data/leaks.test.ts`, using
   the page's actual gate.
@@ -1125,8 +1211,11 @@ sent. Only `game-of-thrones/archive.ts` imports the geometry
   gate and its seat's `told`, and each version of a body's `description` (one to
   three, a turning point each, shown under the body's name) as kind `about` at
   the later of the body's gate and its own; the page sends the latest one the
-  bookmark reaches, in its medium, and no version names a record at all. A
-  character's page lists the seats they hold now (`seatsHeldBy` in
+  bookmark reaches, in its medium. A version may name its own group, and another
+  faction only where `leaks.test.ts` lists the pair with its reason (the Zodiacs
+  in the Hunter Association's, the Phantom Troupe in the Ten Dons', One Piece's
+  great powers in one another's); it names no other record. A character's page
+  lists the seats they hold now (`seatsHeldBy` in
   `src/server/archive/power.server.ts`), read through the same `holderOf` as the
   ranks page, less a body that has ended; each links to its body's section
   (`powerAnchor`, `#ranks-{body}`). The page lists a body only once a seat of it
@@ -1166,16 +1255,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                     | Count                                                   |
 | ------------------------- | ------------------------------------------------------- |
-| Records                   | 746                                                     |
+| Records                   | 777                                                     |
 | Characters                | 539                                                     |
 | Devil fruits              | 128                                                     |
+| Factions                  | 31                                                      |
 | Bodies of power           | 15, with 119 seats                                      |
 | Arcs, places, ships       | 34 · 43 · 2                                             |
 | Saga modules              | 12, plus one for the devil fruits                       |
-| Line drawings             | 746, one per record, plus 439 redrawings of 242 records |
+| Line drawings             | 777, one per record, plus 449 redrawings of 251 records |
 | Chronicle stories         | 1923, for 353 characters                                |
-| Dated timelines           | 2923                                                    |
-| Affiliation steps         | 851                                                     |
+| Dated timelines           | 2932                                                    |
+| Affiliation steps         | 856                                                     |
 | Status steps              | 941                                                     |
 | Origins that link a place | 120                                                     |
 | Later visits to places    | 14                                                      |
@@ -1184,16 +1274,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                     | Count                                                   |
 | ------------------------- | ------------------------------------------------------- |
-| Records                   | 504                                                     |
+| Records                   | 515                                                     |
 | Characters                | 333                                                     |
 | Nen abilities             | 120                                                     |
+| Factions                  | 11                                                      |
 | Bodies of power           | 5, with 61 seats                                        |
 | Arcs, places              | 7 · 44                                                  |
 | Saga modules              | 7                                                       |
-| Line drawings             | 504, one per record, plus 195 redrawings of 128 records |
+| Line drawings             | 515, one per record, plus 195 redrawings of 128 records |
 | Chronicle stories         | 1076, for 333 characters                                |
 | Dated timelines           | 1724                                                    |
-| Affiliation steps         | 508                                                     |
+| Affiliation steps         | 512                                                     |
 | Status steps              | 440                                                     |
 | Origins that link a place | 11                                                      |
 | Later visits to places    | 10                                                      |

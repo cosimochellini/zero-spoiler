@@ -12,7 +12,7 @@ import { recordIn } from './gates'
 import { LOADED_SERIES, type LoadedSeries, ONE_PIECE_LOADED } from './series'
 
 /** Who the fixture seats: one met early, one met much later. */
-export const EARLY = recordIn(ONE_PIECE_LOADED.archive, 'dracule-mihawk')
+export const EARLY = recordIn(ONE_PIECE_LOADED.archive, 'arlong')
 export const LATE = recordIn(ONE_PIECE_LOADED.archive, 'boa-hancock')
 
 /** When the fixture's first seat is vacated and its third one told. */

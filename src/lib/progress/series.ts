@@ -57,6 +57,14 @@ export interface Series extends BookmarkSeries {
      */
     arcPages: 'show' | boolean
     bounty: boolean
+    /**
+     * Whether it opens the pages of its groups (#2005): the `/factions`
+     * index and `/factions/{id}`, and a character's links to them. Apart
+     * from filing them: a series lists `faction` in its `kinds` with its
+     * first faction record, and opens the pages when all are ready.
+     */
+    factionPages: boolean
+    /** Whether its fruit album groups the fruits by faction (One Piece's). */
     factions: boolean
     filler: boolean
     fruits: boolean
@@ -139,10 +147,12 @@ export const ONE_PIECE_SERIES: Series = {
   shortName: 'OP',
   theme: 'one-piece',
   units: ['episode', 'season', 'chapter'],
-  kinds: ['arc', 'character', 'fruit', 'place', 'ship'],
+  kinds: ['arc', 'character', 'faction', 'fruit', 'place', 'ship'],
   features: {
     arcPages: true,
     bounty: true,
+    // Filed (#2006); their pages open in #2008.
+    factionPages: false,
     factions: true,
     filler: true,
     fruits: true,
@@ -185,9 +195,9 @@ const HUNTER_X_HUNTER_BOOKMARK: BookmarkSeries = {
 }
 
 /**
- * Hunter x Hunter's public description. No bounty, no factions, no devil
- * fruits and no filler guide: those are One Piece's (owner, 2026-10-23). The
- * kinds are the ones it launches with. Its own feature is the Nen type, a
+ * Hunter x Hunter's public description. No bounty, no devil fruits, no fruit
+ * album by faction and no filler guide: those are One Piece's (owner,
+ * 2026-10-23). Its own feature is the Nen type, a
  * dated field of the character (#922). It has the ranks page (#1441), which
  * opened before its first body was filed (owner, 2026-11-21, #1442).
  */
@@ -197,10 +207,11 @@ export const HUNTER_X_HUNTER_SERIES: Series = {
   shortName: 'HxH',
   theme: 'hunter-x-hunter',
   units: ['episode', 'season', 'chapter'],
-  kinds: ['ability', 'arc', 'character', 'place'],
+  kinds: ['ability', 'arc', 'character', 'faction', 'place'],
   features: {
     arcPages: true,
     bounty: false,
+    factionPages: true,
     factions: false,
     filler: false,
     fruits: false,
@@ -261,6 +272,7 @@ export const GAME_OF_THRONES_SERIES: Series = {
   features: {
     arcPages: 'show',
     bounty: false,
+    factionPages: false,
     factions: false,
     filler: false,
     fruits: false,
@@ -272,7 +284,14 @@ export const GAME_OF_THRONES_SERIES: Series = {
 
 /** A page under `/{series}/{locale}/` that only some series have. */
 export type SeriesPage =
-  'abilities' | 'arcs' | 'characters' | 'filler' | 'fruits' | 'places' | 'ranks'
+  | 'abilities'
+  | 'arcs'
+  | 'characters'
+  | 'factions'
+  | 'filler'
+  | 'fruits'
+  | 'places'
+  | 'ranks'
 
 /** What decides each of those pages: a kind the series files, or a feature. */
 const PAGES: Record<SeriesPage, (series: Series) => boolean> = {
@@ -283,6 +302,8 @@ const PAGES: Record<SeriesPage, (series: Series) => boolean> = {
   characters: (series) => series.kinds.includes('character'),
   places: (series) =>
     series.kinds.includes('place') || series.kinds.includes('ship'),
+  // A faction's page and their index, once the series opens them (#2005).
+  factions: (series) => series.features.factionPages,
   fruits: (series) => series.features.fruits,
   filler: (series) => series.features.filler,
   ranks: (series) => series.features.power,
@@ -316,8 +337,8 @@ function isSeriesPage(page: string): page is SeriesPage {
 }
 
 /**
- * Only an archive index, a record, a region's page, the filler guide or the
- * ranks page carries a bookmark.
+ * Only an archive index, a record, a region's page, the filler guide or
+ * the ranks page carries a bookmark.
  */
 function isContentPage(page: string | undefined, rest: string[]): boolean {
   if (page === undefined) {

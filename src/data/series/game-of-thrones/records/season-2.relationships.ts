@@ -3506,7 +3506,7 @@ const winterfell = {
     type: { en: 'Lord of the castle', it: 'Signore del castello' },
     summary: {
       en: 'The boy who holds Winterfell for Robb. When Little Walder mocks Bran’s carrier, Big Walder looks ashamed.',
-      it: 'Il ragazzo che regge Grande Inverno per Robb. Quando Little Walder prende in giro chi porta Bran, Big Walder sembra vergognarsi.',
+      it: 'Il ragazzo che regge Grande Inverno per Robb. Quando Piccolo Walder prende in giro chi porta Bran, Grande Walder sembra vergognarsi.',
     },
   },
   bigLuwin: {
@@ -3522,7 +3522,7 @@ const winterfell = {
     type: { en: 'Playmate', it: 'Compagno di giochi' },
     summary: {
       en: 'The youngest Stark, who took to the wards after Shaggydog bit Little Walder. They play monsters and maidens together.',
-      it: 'Il più giovane degli Stark, che si è affezionato ai pupilli dopo che Cagnaccio ha morso Little Walder. Giocano insieme ai mostri e alle fanciulle.',
+      it: 'Il più giovane degli Stark, che si è affezionato ai pupilli dopo che Cagnaccio ha morso Piccolo Walder. Giocano insieme ai mostri e alle fanciulle.',
     },
   },
   bigWalder: {
@@ -3546,7 +3546,7 @@ const winterfell = {
     type: { en: 'Lord of the castle', it: 'Signore del castello' },
     summary: {
       en: 'The boy who holds Winterfell. When Bran threatens to set Summer on him, Little Walder says he wants a wolfskin cloak.',
-      it: 'Il ragazzo che regge Grande Inverno. Quando Bran minaccia di sguinzagliargli contro Estate, Little Walder dice che vorrebbe un mantello di pelle di lupo.',
+      it: 'Il ragazzo che regge Grande Inverno. Quando Bran minaccia di sguinzagliargli contro Estate, Piccolo Walder dice che vorrebbe un mantello di pelle di lupo.',
     },
   },
   litHodor: {
@@ -3570,7 +3570,7 @@ const winterfell = {
     type: { en: 'Maester', it: 'Maestro' },
     summary: {
       en: 'The maester who scolds him for mocking Hodor. Little Walder stays haughty.',
-      it: 'Il maestro che lo rimprovera per aver preso in giro Hodor. Little Walder resta altezzoso.',
+      it: 'Il maestro che lo rimprovera per aver preso in giro Hodor. Piccolo Walder resta altezzoso.',
     },
   },
   wymBran: {
@@ -6169,7 +6169,7 @@ const arya4 = {
     type: { en: 'Killer', it: 'Assassino' },
     summary: {
       en: 'The Hound, who will not go back to Harrenhal. Polliver and the Tickler fight him at the inn at the crossroads, and the Hound kills Polliver.',
-      it: 'Il Mastino, che non vuole tornare a Harrenhal. Polliver e Tickler si battono con lui alla locanda all’incrocio, e il Mastino uccide Polliver.',
+      it: 'Il Mastino, che non vuole tornare a Harrenhal. Polliver e Messer Sottile si battono con lui alla locanda all’incrocio, e il Mastino uccide Polliver.',
     },
   },
   polTickler218: {
@@ -6202,7 +6202,7 @@ const arya4 = {
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
       en: 'The Hound. The Tickler tells him the news of the realm, and that Gregor wants him back at Harrenhal. When Sandor refuses, the Tickler throws a knife at him.',
-      it: 'Il Mastino. Tickler gli racconta le notizie del reame, e che Gregor lo rivuole a Harrenhal. Quando Sandor rifiuta, Tickler gli lancia un coltello.',
+      it: 'Il Mastino. Messer Sottile gli racconta le notizie del reame, e che Gregor lo rivuole a Harrenhal. Quando Sandor rifiuta, Messer Sottile gli lancia un coltello.',
     },
   },
   tikPolliver218: {
@@ -8783,7 +8783,7 @@ const riverlands5 = {
     type: { en: 'Guide', it: 'Guida' },
     summary: {
       en: 'A Maidenpool man who sent a fool travelling with two girls to an old smugglers’ cove. For gold, Nimble Dick agrees to take Brienne there.',
-      it: 'Un uomo di Maidenpool che ha mandato un giullare in viaggio con due ragazze a una vecchia baia dei contrabbandieri. Per dell’oro, Nimble Dick accetta di portarci Brienne.',
+      it: 'Un uomo di Maidenpool che ha mandato un giullare in viaggio con due ragazze a una vecchia baia dei contrabbandieri. Per dell’oro, Dick lo Svelto accetta di portarci Brienne.',
     },
   },
   briSansa240: {
@@ -8807,7 +8807,7 @@ const riverlands5 = {
     type: { en: 'Guide', it: 'Guida' },
     summary: {
       en: 'The guide who leads her to the Whispers, caught going through her saddlebags. There the fool turns out to be one of the Brave Companions, and kills Nimble Dick. Brienne kills the fool and the fool’s two men, and leaves two gold dragons on Nimble Dick’s grave.',
-      it: 'La guida che la porta ai Sussurri, sorpresa a frugare nelle bisacce di Brienne. Lì il giullare si rivela uno dei Bravi Camerati e uccide Nimble Dick. Brienne uccide il giullare e i due compagni del giullare, e lascia due draghi d’oro sulla tomba di Nimble Dick.',
+      it: 'La guida che la porta ai Sussurri, sorpresa a frugare nelle bisacce di Brienne. Lì il giullare si rivela uno dei Bravi Camerati e uccide Dick lo Svelto. Brienne uccide il giullare e i due compagni del giullare, e lascia due draghi d’oro sulla tomba di Dick lo Svelto.',
     },
   },
   briHyle246: {

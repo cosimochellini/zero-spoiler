@@ -395,6 +395,15 @@ describe('the verdict', () => {
     expect(chapterStandOf({ ...record, id: 'x' }, {})).toBe('unresolved')
     expect(chapterStandOf(record, { wiki: 64 })).toBe('too low')
   })
+
+  it('keeps a chapter below a wiki that a hand check found late', () => {
+    const marines = { id: 'marines', revealedAtChapter: 2 }
+    expect(chapterStandOf(marines, { wiki: 3 })).toBe('kept')
+    // A kept record moved since falls back to the rule.
+    expect(
+      chapterStandOf({ ...marines, revealedAtChapter: 1 }, { wiki: 3 }),
+    ).toBe('too low')
+  })
 })
 
 describe('the episode verdict', () => {

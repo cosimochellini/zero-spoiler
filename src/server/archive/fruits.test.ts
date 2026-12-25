@@ -429,7 +429,7 @@ describe('a fruit’s own page', () => {
       chapter: 998,
     },
     { id: 'magnet-magnet-fruit', episode: 1058, chapter: 1031 },
-    { id: 'woods-woods-fruit', episode: 1081, chapter: 1061 },
+    { id: 'woods-woods-fruit', episode: 1081, chapter: 1056 },
     { id: 'swamp-swamp-fruit', episode: 531, chapter: 612 },
     { id: 'mark-mark-fruit', episode: 532, chapter: 620 },
     { id: 'paw-paw-fruit', episode: 376, chapter: 484 },

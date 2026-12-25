@@ -1,4 +1,47 @@
-import type { Faction } from '~/lib/view/records'
+import type {
+  CharacterView,
+  CoveredRecord,
+  DocumentHead,
+  Faction,
+  PageUnit,
+  RecordView,
+  Slot,
+  WaypointView,
+} from '~/lib/view/records'
+
+/**
+ * The factions' index (#2005): the open factions in the reader's order, the
+ * covered ones, and how many there are either way.
+ */
+export interface FactionIndexView {
+  covered: CoveredRecord[]
+  filed: number
+  open: RecordView[]
+}
+
+/** A faction's members at one bookmark, each list in the reader's order. */
+export interface FactionMembers {
+  covered: CoveredRecord[]
+  current: CharacterView[]
+  former: CharacterView[]
+}
+
+/** What stands under an open faction's stage: its members and its ranks. */
+export interface FactionBands extends FactionMembers {
+  /**
+   * Drawn with no bookmark at the end of the demo, past the point the header
+   * stands at, as an arc page's bands are (#2043).
+   */
+  demo?: true
+  /** The reader's ranks page lists the faction, with a seat not under fog. */
+  ranks?: true
+}
+
+/** What a faction's page is sent: its head, and the record or its handle. */
+export interface FactionPage {
+  detail: PageUnit & { slot: Slot<WaypointView> }
+  head: DocumentHead
+}
 
 /**
  * Every faction, keyed so a faction added to the union does not compile until
@@ -7,7 +50,7 @@ import type { Faction } from '~/lib/view/records'
  */
 export const FACTIONS = new Set<string>(
   Object.keys({
-    'alabasta': true,
+    'alabasta-kingdom': true,
     'baroque-works': true,
     'beasts-pirates': true,
     'big-mom-pirates': true,
@@ -22,13 +65,13 @@ export const FACTIONS = new Set<string>(
     'galley-la': true,
     'independent': true,
     'knights-of-god': true,
-    'kozuki-alliance': true,
+    'ninja-pirate-mink-samurai-alliance': true,
     'kozuki-family': true,
     'kuja-pirates': true,
     'kurozumi-family': true,
     'marines': true,
     'nine-red-scabbards': true,
-    'punk-hazard': true,
+    'punk-hazard-laboratory': true,
     'red-hair-pirates': true,
     'revolutionary-army': true,
     'straw-hat-grand-fleet': true,

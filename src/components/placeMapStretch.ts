@@ -2,8 +2,8 @@ import type { Point, Rect } from '~/components/chartGeometry'
 import { spacedAlong } from '~/components/chartRoute'
 import type { MapWorld } from '~/components/mapWorld'
 import { isOnRoute } from '~/components/seaChartNames'
-import { cropAround, type MapRegionView } from '~/lib/view/map'
-import type { PlaceChartView, RouteStopView } from '~/lib/view/places'
+import { cropAround, type MapRegionView, placeFrame } from '~/lib/view/map'
+import type { PlaceChartView } from '~/lib/view/places'
 
 /**
  * The stretch of the world a place's map frames (`PlaceMap`): around the
@@ -13,16 +13,6 @@ import type { PlaceChartView, RouteStopView } from '~/lib/view/places'
 
 /** Past the stop after this one, as a slice's end. */
 const NEXT_END = 2
-
-/** Whether a point lies inside the stretch framed. */
-export function isIn(at: Point, crop: Rect): boolean {
-  return (
-    at.x >= crop.x
-    && at.x <= crop.x + crop.width
-    && at.y >= crop.y
-    && at.y <= crop.y + crop.height
-  )
-}
 
 /** What the stretch is framed on: the regions drawn, and the world. */
 export interface StretchOfOptions {
@@ -44,8 +34,9 @@ export interface StretchOfResult {
  * The stretch to frame, and the fog tail: from the reader's last stop, as on
  * the places page. The frame holds this stop and the ones either side; the
  * one before the first stop is the route's origin, and the one after the
- * reader's is the first dot of the tail. Without a route there is neither
- * (`routelessStretch`).
+ * reader's is the first dot of the tail. Without a route there is neither:
+ * the frame is the one the server read to send the map (`placeFrame`), since
+ * the places before and after it in the story can lie anywhere on the map.
  */
 export function stretchOf(
   { fogged, here, route }: PlaceChartView,
@@ -53,7 +44,13 @@ export function stretchOf(
 ): StretchOfResult {
   const { route: way } = world
   if (way === undefined) {
-    return routelessStretch(route[here], { regions, world })
+    const { at, sea } = route[here] ?? { at: world.fogEnd, sea: null }
+
+    return {
+      crop: placeFrame({ at, sea }, regions, world.box),
+      from: at,
+      tail: [],
+    }
   }
   // From the last stop the ship sails to, as on the places page: not
   // Luffy's own way, not a place only shown.
@@ -68,23 +65,9 @@ export function stretchOf(
   return { crop: cropAround(near, world.box), from, tail }
 }
 
-/**
- * A routeless map's stretch (Game of Thrones, #1737): the place, and the
- * point its region is named at when the region is drawn with a name. The
- * sea has neither, so a place on it is framed alone. The places before and
- * after it in the story can lie anywhere on the map, so they are not
- * framed; the places nearby the reader has reached fall in the frame and
- * are named there.
- */
-function routelessStretch(
-  stop: RouteStopView | undefined,
-  { regions, world }: StretchOfOptions,
-): StretchOfResult {
-  const at = stop?.at ?? world.fogEnd
-  // A sent region's id is the region word its places are filed under.
-  const region = regions.find(({ id }) => id === stop?.sea)
-  const label = region?.name === undefined ? undefined : region.label
-  const near = label === undefined ? [at] : [at, label.at]
+const PERCENT = 100
 
-  return { crop: cropAround(near, world.box), from: at, tail: [] }
+/** A share of a length, as a CSS percentage. */
+export function percent(value: number, of: number): string {
+  return `${String((value / of) * PERCENT)}%`
 }

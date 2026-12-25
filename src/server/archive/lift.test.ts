@@ -4,11 +4,13 @@ import type { Entity } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { EntityKind } from '~/lib/view/records'
+import { FACTION_LOADED } from '~/test/factions'
 import { recordPageOf } from '~/test/gates'
 import { LOADED_SERIES, type LoadedSeries } from '~/test/series'
 
 import { abilityRecord } from './abilities.server'
 import { arcRecord } from './arcs.server'
+import { factionRecord } from './factions.server'
 import { fruitRecord } from './fruitPage.server'
 import { handleOf } from './handle.server'
 import { characterRecord } from './pages.server'
@@ -32,6 +34,7 @@ const PAGE_LIFT: Record<EntityKind, string> = {
   ability: 'liftAbility',
   arc: 'liftArc',
   character: 'liftDossier',
+  faction: 'liftFaction',
   fruit: 'liftFruit',
   place: 'liftPort',
   ship: 'liftShip',
@@ -48,6 +51,7 @@ const DESCRIBE: Record<
   ability: abilityRecord,
   arc: arcRecord,
   character: characterRecord,
+  faction: factionRecord,
   fruit: fruitRecord,
   place: placeRecord,
   ship: shipRecord,
@@ -107,7 +111,11 @@ function ceilingOf({ archive }: LoadedSeries): NonNullable<Bookmark> {
   return { mode: 'chapter', chapter: archive.series.chapterCeiling }
 }
 
-describe.each(LOADED_SERIES)('lifting a record in $slug', (series) => {
+// The fixture's factions beside the series' own (#2005).
+describe.each([
+  ...LOADED_SERIES.map((series) => ({ name: series.slug, series })),
+  { name: 'the factions’ fixture', series: FACTION_LOADED },
+])('lifting a record in $name', ({ series }) => {
   const { archive } = series
   const payloads = payloadsFor(archive)
 

@@ -17,8 +17,8 @@ import { serve } from './serve.server'
  * Each function is described once, in `ENDPOINTS`
  * (`./archive/payloads.server`): its input, the bookmark it reads, its
  * projection and whether it answers in plain JSON. The leak sweep asks the
- * same table. A record page and a list (`reads: 'page'`), and an arc page's
- * bands (`reads: 'band'`), are drawn through `pageReader`: with no bookmark,
+ * same table. A record page and a list (`reads: 'page'`), and an arc's or
+ * a faction's bands (`reads: 'band'`), are drawn through `pageReader`: with no bookmark,
  * at a point the page itself picks, the record's first appearance or the end
  * of the demo, and never at one the request names. The id only says which record the page is about.
  *
@@ -184,3 +184,19 @@ export const loadArcStories = createServerFn()
 export const loadArcBands = createServerFn()
   .validator(INPUTS.addressed)
   .handler(async ({ data }) => serve(ENDPOINTS.loadArcBands, data))
+
+export const loadFactions = createServerFn()
+  .validator(INPUTS.located)
+  .handler(async ({ data }) => serve(ENDPOINTS.loadFactions, data))
+
+export const loadFaction = createServerFn()
+  .validator(INPUTS.addressed)
+  .handler(async ({ data }) => serve(ENDPOINTS.loadFaction, data))
+
+export const loadFactionBands = createServerFn()
+  .validator(INPUTS.addressed)
+  .handler(async ({ data }) => serve(ENDPOINTS.loadFactionBands, data))
+
+export const liftFaction = createServerFn()
+  .validator(INPUTS.handled)
+  .handler(async ({ data }) => serve(ENDPOINTS.liftFaction, data))

@@ -1,15 +1,10 @@
 import * as stylex from '@stylexjs/stylex'
-import { type ReactElement, useId, useState } from 'react'
+import { type ReactElement, useId } from 'react'
 
-import {
-  type Box,
-  placeOf,
-  type Point,
-  type Rect,
-} from '~/components/chartGeometry'
-import { tintOf } from '~/components/drawing'
+import { keyOf, type Point } from '~/components/chartGeometry'
 import { drawnRegionsOf, type MapWorld } from '~/components/mapWorld'
-import { isIn, stretchOf } from '~/components/placeMapStretch'
+import { Marks } from '~/components/PlaceMapMarks'
+import { percent, stretchOf } from '~/components/placeMapStretch'
 import { styles as chart } from '~/components/SeaChart.styles'
 import {
   type IsleMark,
@@ -17,25 +12,11 @@ import {
   SeaRoute,
   SeaWorld,
 } from '~/components/SeaChartDrawing'
-import { StopNames } from '~/components/SeaChartLabels'
-import {
-  nameSideOf,
-  sagaTintOf,
-  type StopName,
-} from '~/components/seaChartNames'
-import { RegionNames, Spot } from '~/components/SeaChartPins'
-import { ASSUMED_PHONE, useFrameWidth } from '~/components/useFrameWidth'
+import { sagaTintOf } from '~/components/seaChartNames'
 import { useMapWorld } from '~/components/useMapWorld'
 import type { MapRegionView } from '~/lib/view/map'
 import type { PlaceChartView } from '~/lib/view/places'
 import { color, radius, rule } from '~/styles/tokens.stylex'
-
-const PERCENT = 100
-
-/** A share of a length, as a CSS percentage. */
-function percent(value: number, of: number): string {
-  return `${String((value / of) * PERCENT)}%`
-}
 
 export interface PlaceMapProps {
   label: string
@@ -51,14 +32,16 @@ export interface PlaceMapProps {
  *
  * A world with no route (Game of Thrones) frames the place and its
  * region's name instead: the stops before and after it in the story can lie
- * anywhere on the map. The regions in the stretch are named as on the places
- * page, from the names the server sent with the page: those of the regions
- * the reader has reached, and no other.
+ * anywhere on the map. The regions in the stretch are named from the names
+ * the server sent with the page: those of the regions the reader has
+ * reached, and no other.
  *
- * Every reached stop in the stretch is named as on the places page, this
- * one in gold. Past the reader's last stop the route goes on dashed into
- * fog, its dots spaced evenly as on the places page, so the stop after the
- * reader's is an anonymous dot with no name. The drawing is one image with
+ * On a world with a route every reached stop in the stretch is named as on
+ * the places page, this one in gold; on a world with none this one is, and
+ * the others where they fit beside their dot (`map.names`, #2402). Past the
+ * reader's last stop the route goes on dashed into fog, its dots spaced
+ * evenly as on the places page, so the stop after the reader's is an
+ * anonymous dot with no name. The drawing is one image with
  * one label: the names are for the eye.
  */
 export function PlaceMap({ label, map }: PlaceMapProps): ReactElement {
@@ -76,7 +59,11 @@ export function PlaceMap({ label, map }: PlaceMapProps): ReactElement {
     <div
       aria-label={label}
       role="img"
-      {...stylex.props(styles.frame, styles.ratio(crop.width / crop.height))}
+      {...stylex.props(
+        styles.frame,
+        styles.ratio(crop.width / crop.height),
+        map.names !== undefined && styles.measured,
+      )}
     >
       <div
         {...stylex.props(
@@ -96,13 +83,8 @@ export function PlaceMap({ label, map }: PlaceMapProps): ReactElement {
           tail={tail}
           world={world}
         />
-        <Names
-          box={box}
+        <Marks
           crop={crop}
-          map={map}
-          regions={regions}
-        />
-        <Stops
           map={map}
           tail={tail}
           world={world}
@@ -184,154 +166,6 @@ function islesOf({ route }: PlaceChartView, world: MapWorld): IsleMark[] {
   return isles
 }
 
-interface NamesProps {
-  box: Box
-  crop: Rect
-  map: PlaceChartView
-  regions: MapRegionView[]
-}
-
-/**
- * The names of the regions and of the reached stops inside the stretch,
- * kept inside it, this one's in gold. For the eye only: the frame's label
- * speaks for the map.
- */
-function Names({ box, crop, map, regions }: NamesProps): ReactElement {
-  // The layer spans the whole chart, so its width over the chart's is the
-  // scale; a phone's frame is assumed until the browser measures it.
-  const [layer, setLayer] = useState<HTMLDivElement | null>(null)
-  const width = useFrameWidth(layer, (ASSUMED_PHONE * box.width) / crop.width)
-
-  return (
-    <div
-      aria-hidden="true"
-      ref={setLayer}
-      {...stylex.props(chart.layer)}
-    >
-      <RegionNames
-        box={box}
-        orientation="across"
-        regions={regions.filter(
-          ({ label, name }) =>
-            name !== undefined && label !== undefined && isIn(label.at, crop),
-        )}
-        view={crop}
-      />
-      <StopNames
-        bounds={crop}
-        box={box}
-        here={null}
-        marked={map.route[map.here]?.id}
-        names={namesIn(map, { box, crop })}
-        orientation="across"
-        scale={width / box.width}
-      />
-    </div>
-  )
-}
-
-/** The world's box, and the stretch of it framed. */
-interface NamesInOptions {
-  box: Box
-  crop: Rect
-}
-
-/**
- * The reached stops inside the stretch, each named on its side: this one
- * first, so its name is the one set right beside its dot.
- */
-function namesIn(
-  { here, route }: PlaceChartView,
-  { box, crop }: NamesInOptions,
-): StopName[] {
-  const names: StopName[] = []
-  const own = route[here]
-  const order = own === undefined ? route : [own, ...route.toSpliced(here, 1)]
-  for (const { at, id, name } of order) {
-    if (isIn(at, crop)) {
-      names.push({
-        port: { chart: at, id, name },
-        side: {
-          across: nameSideOf(at, 'across', box),
-          down: nameSideOf(at, 'down', box),
-        },
-      })
-    }
-  }
-
-  return names
-}
-
-interface StopsProps {
-  map: PlaceChartView
-  tail: Point[]
-  world: MapWorld
-}
-
-/**
- * The origin, every stop the reader has reached in its saga's hue with
- * this one ringed in gold, and the dots under fog. The frame cuts off the
- * ones outside the stretch.
- */
-function Stops({ map, tail, world }: StopsProps): ReactElement {
-  const { box } = world
-
-  return (
-    <>
-      {world.route === undefined ? null : (
-        <Spot
-          at={world.route.origin}
-          box={box}
-          orientation="across"
-        />
-      )}
-      {map.route.map((stop, index) => {
-        return (
-          <Dot
-            key={keyOf(stop.at)}
-            at={stop.at}
-            box={box}
-            sx={[
-              chart.dotOpen(tintOf(sagaTintOf(stop.saga, world.sagaTints))),
-              index === map.here && chart.dotHere,
-            ]}
-          />
-        )
-      })}
-      {tail.map((point) => {
-        return (
-          <Dot
-            key={keyOf(point)}
-            at={point}
-            box={box}
-            sx={chart.dotFog}
-          />
-        )
-      })}
-    </>
-  )
-}
-
-/** A point, as a React key: no two stops share one. */
-function keyOf({ x, y }: Point): string {
-  return `${String(x)}-${String(y)}`
-}
-
-interface DotProps {
-  at: Point
-  box: Box
-  sx: stylex.StyleXStyles
-}
-
-/** One stop's dot, centred on its point. */
-function Dot({ at, box, sx }: DotProps): ReactElement {
-  const { left, top } = placeOf(at, 'across', box)
-
-  return (
-    <span {...stylex.props(chart.spot, chart.at(left, top), chart.dot, sx)} />
-  )
-}
-
 const styles = stylex.create({
   // The window: the stretch's own proportions, the rest of the chart cut off
   // at its edge.
@@ -345,6 +179,8 @@ const styles = stylex.create({
     width: '100%',
   },
   ratio: (ratio: number) => ({ aspectRatio: ratio }),
+  // The names are written by the map's own width (`PlaceMapNames`).
+  measured: { containerType: 'inline-size' },
   // The whole chart, scaled so the stretch fills the window and moved so it
   // sits in it. The stops are placed on it as on the places page.
   world: { position: 'absolute' },

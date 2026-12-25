@@ -184,6 +184,27 @@ describe('the arc pages a series declares (#1997)', () => {
   })
 })
 
+describe('the faction pages a series opens (#2005)', () => {
+  const shut: Series = {
+    ...HUNTER_X_HUNTER_SERIES,
+    features: { ...HUNTER_X_HUNTER_SERIES.features, factionPages: false },
+  }
+
+  it.each([
+    '/hunter-x-hunter/en/factions',
+    '/hunter-x-hunter/it/factions/phantom-troupe',
+  ])(
+    'carry the bookmark once the series opens them, and not before: %s',
+    (path) => {
+      expect(linkedSeries(path, filed)).toBe(HUNTER_X_HUNTER_SERIES)
+      expect(linkedSeries(path, () => shut)).toBeNull()
+      expect(
+        linkedSeries('/hunter-x-hunter/en/factions/ten-dons/extra', filed),
+      ).toBeNull()
+    },
+  )
+})
+
 describe('bookmark rules from the series description', () => {
   it('validates episode, chapter and season counts against their own limits', () => {
     expect(parseBookmark('12', OTHER)).toStrictEqual({

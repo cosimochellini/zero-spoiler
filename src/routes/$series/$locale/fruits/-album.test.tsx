@@ -22,13 +22,11 @@ const load = vi.mocked(loadFruitAlbum)
 function answerAt(
   bookmark: Bookmark,
 ): Awaited<ReturnType<typeof loadFruitAlbum>> {
-  return plain({
-    at: bookmark === null ? '' : serialiseBookmark(bookmark),
-    bands: [fruitBand()],
-    factions: [],
-    later: [],
-    sagas: [],
-  })
+  const at = bookmark === null ? '' : serialiseBookmark(bookmark)
+  return plain(
+    { at, bands: [fruitBand()], factions: [], later: [], sagas: [] },
+    at,
+  )
 }
 
 /** What the page would draw: the plates, or nothing, and the retry. */

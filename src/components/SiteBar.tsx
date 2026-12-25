@@ -127,6 +127,11 @@ const NAV: PageEntry<CommonKey | TranslationKey>[] = [
   },
   { page: 'places', to: '/$series/$locale/places', label: 'nav.places' },
   { page: 'arcs', to: '/$series/$locale/arcs', label: 'arcs.title' },
+  {
+    page: 'factions',
+    to: '/$series/$locale/factions',
+    label: 'factions.title',
+  },
 ]
 
 /** One Piece's own pages in the bar, in its words. */
@@ -145,6 +150,9 @@ const HUNTER_NAV: PageEntry<TranslationKey<'hunter-x-hunter'>>[] = [
   { page: 'ranks', to: '/$series/$locale/ranks', label: 'nav.ranks' },
 ]
 
+/** With more pages than these, the bar sets them closer together. */
+const FEW_PAGES = 5
+
 /**
  * Content navigation belongs to the series selected by the route, and lists
  * the pages it declares.
@@ -155,11 +163,13 @@ function SeriesNavigation(): ReactElement {
   const links = usePageLinks(NAV, ONE_PIECE_NAV, HUNTER_NAV)
   const boxRef = useRef<HTMLElement>(null)
   useRevealedPage(boxRef, useRouter())
+  const closer = links.length > FEW_PAGES
+
   return (
     <nav
       aria-label={t('nav.label')}
       ref={boxRef}
-      {...stylex.props(styles.pages)}
+      {...stylex.props(styles.pages, closer && styles.closerPages)}
     >
       {links.map(({ label, to }) => (
         <Link
@@ -167,7 +177,7 @@ function SeriesNavigation(): ReactElement {
           activeProps={{ 'aria-current': 'page' }}
           params={params}
           to={to}
-          {...stylex.props(styles.link)}
+          {...stylex.props(styles.link, closer && styles.closerLink)}
         >
           {label}
         </Link>

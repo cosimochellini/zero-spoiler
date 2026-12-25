@@ -70,8 +70,9 @@ only orders it. Each has its own drawing (#1948, below), and is `pending` →
 - **Gerrick Kingsblood**: wildling hailed by Queen Selyse as King of the
   Wildlings, Wildlings, alive.
 
-Italian names are kept (no Italian Wikipedia section), Patrek's apart; the
-Mondadori forms are not checked.
+Italian names are kept by owner ruling (#2111; no Italian Wikipedia section),
+apart from Patrek's and Gerrick's: "Gerrick Sanguereale" is the Italian Game of
+Thrones Wiki's form. None is checked against a printed Mondadori edition.
 
 ## Earlier records stepped
 

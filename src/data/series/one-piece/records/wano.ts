@@ -844,7 +844,7 @@ export const wano: OnePieceSaga = {
         {
           episode: 1083,
           chapter: 1056,
-          factions: ['kozuki-alliance'],
+          factions: ['kozuki-family'],
           value: {
             it: 'Servitori dei Kozuki, allieva',
             en: 'Kozuki retainers, apprentice',
@@ -1041,8 +1041,18 @@ export const wano: OnePieceSaga = {
         {
           episode: 921,
           chapter: 927,
-          factions: ['kurozumi-family'],
+          factions: ['independent'],
           value: { it: 'Shogun del Paese di Wano', en: 'Shogun of Wano' },
+        },
+        // Shinobu names the family that rules with him.
+        {
+          episode: 931,
+          chapter: 935,
+          factions: ['kurozumi-family'],
+          value: {
+            it: 'Shogun del Paese di Wano; famiglia Kurozumi',
+            en: 'Shogun of Wano; Kurozumi family',
+          },
         },
         {
           episode: 1078,
@@ -1063,8 +1073,8 @@ export const wano: OnePieceSaga = {
     'shinobu': {
       relationships: wanoRelationships.shinobu,
       role: {
-        it: 'Kunoichi dell’alleanza Kozuki',
-        en: 'Kozuki alliance kunoichi',
+        it: 'Kunoichi alleata dei Kozuki',
+        en: 'Kunoichi allied with the Kozuki',
       },
       log: {
         it: 'Kin’emon la presenta come alleata mentre la ciurma si traveste per muoversi nel Paese di Wano. È una kunoichi, e dice di eccellere nell’arte della seduzione.',
@@ -1074,19 +1084,19 @@ export const wano: OnePieceSaga = {
       affiliation: [
         {
           episode: 912,
-          factions: ['kozuki-alliance'],
+          factions: ['ninja-pirate-mink-samurai-alliance'],
           value: {
-            it: 'Alleanza Kozuki, kunoichi',
-            en: 'Kozuki alliance, kunoichi',
+            it: 'Alleanza ninja-pirati-visoni-samurai, kunoichi',
+            en: 'Ninja-Pirate-Mink-Samurai Alliance, kunoichi',
           },
         },
         {
           episode: 972,
           chapter: 970,
-          factions: ['kozuki-alliance'],
+          factions: ['ninja-pirate-mink-samurai-alliance'],
           value: {
-            it: 'Alleanza Kozuki, kunoichi; un tempo dell’Oniwabanshu',
-            en: 'Kozuki alliance, kunoichi; once of the Oniwabanshu',
+            it: 'Alleanza ninja-pirati-visoni-samurai, kunoichi; un tempo dell’Oniwabanshu',
+            en: 'Ninja-Pirate-Mink-Samurai Alliance, kunoichi; once of the Oniwabanshu',
           },
         },
       ],
@@ -1120,7 +1130,10 @@ export const wano: OnePieceSaga = {
         {
           episode: 937,
           chapter: 940,
-          value: { it: 'Alleanza Kozuki', en: 'Kozuki alliance' },
+          value: {
+            it: 'Alleanza ninja-pirati-visoni-samurai',
+            en: 'Ninja-Pirate-Mink-Samurai Alliance',
+          },
         },
       ],
       origin: [{ episode: 931, value: WANO }],
@@ -1775,8 +1788,11 @@ export const wano: OnePieceSaga = {
         {
           episode: 1007,
           chapter: 994,
-          factions: ['kozuki-alliance'],
-          value: { it: 'Alleanza Kozuki', en: 'Kozuki alliance' },
+          factions: ['ninja-pirate-mink-samurai-alliance'],
+          value: {
+            it: 'Alleanza ninja-pirati-visoni-samurai',
+            en: 'Ninja-Pirate-Mink-Samurai Alliance',
+          },
         },
       ],
       devilFruit: [

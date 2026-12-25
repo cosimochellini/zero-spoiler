@@ -69,38 +69,41 @@ export const THRONES_STAGE_3_TITLES = {
 export const THRONES_STAGE_3_KEPT = {
   // #1639. Italian Wikipedia names Kraznys, Mero and Prendahl only in its TV
   // cast table, with no heading of their own; it names the Yunkish envoy
-  // only as the show's Razdal mo Eraz, and the books' Grazdan stays as it is
-  // until the Mondadori form is checked.
+  // only as the show's Razdal mo Eraz, and the books' Grazdan is kept by
+  // owner ruling (#2111, 2026-12-16).
   'kraznys-mo-nakloz': 'Kraznys mo Nakloz',
   'grazdan-mo-eraz': 'Grazdan mo Eraz',
   'mero': 'Mero',
   'prendahl-na-ghezn': 'Prendahl na Ghezn',
   // #1634. Italian Wikipedia heads Olenna's entry by her maiden name,
   // Redwyne, and the record keeps the name both media use; it has no entry
-  // for Margaery's three cousins, whose names stay as they are until the
-  // Mondadori forms are checked.
+  // for Margaery's three cousins, whose names are kept by owner ruling
+  // (#2111, 2026-12-16).
   'olenna-tyrell': 'Olenna Tyrell',
   'megga-tyrell': 'Megga Tyrell',
   'alla-tyrell': 'Alla Tyrell',
   'elinor-tyrell': 'Elinor Tyrell',
   // #1635. Italian Wikipedia names Lothar Frey and Walder Rivers only in its
   // TV cast list, and has no entry for Rolph Spicer or Raynald Westerling,
-  // whose names stay as they are until the Mondadori forms are checked.
+  // whose names are kept by owner ruling (#2111, 2026-12-16).
   'lothar-frey': 'Lothar Frey',
   'walder-rivers': 'Walder Rivers',
   'rolph-spicer': 'Rolph Spicer',
   'raynald-westerling': 'Raynald Westerling',
-  // #1638. No Italian Wikipedia entry: these names stay as they are until
-  // the Mondadori forms are checked.
+  // #1638. No Italian Wikipedia entry: Orell and Jarl are kept by owner
+  // ruling (#2111, 2026-12-16). Piccolo Paul and Ollo Lophand are the Italian
+  // Game of Thrones Wiki's pages (owner, 2026-12-25), not checked against a
+  // printed Mondadori edition.
   'orell': 'Orell',
   'jarl': 'Jarl',
-  'small-paul': 'Small Paul',
+  'small-paul': 'Piccolo Paul',
   'ollo-lophand': 'Ollo Lophand',
   // #1636. Anguy, Lem and Edric Dayne are named in the prose of the
   // Brotherhood's section, with no heading of their own. Italian Wikipedia
   // gives Tom only as "Tom Settecorde" and names none of the others; these
-  // are the Italian Game of Thrones Wiki's forms, kept until the Mondadori
-  // ones are checked.
+  // are the Italian Game of Thrones Wiki's forms. All are kept by owner
+  // ruling (#2111: 2026-12-16, and 2026-12-25 for Jack), not checked against a
+  // printed Mondadori edition.
   'anguy': 'Anguy',
   'lem': 'Lem',
   'edric-dayne': 'Edric Dayne',
@@ -109,13 +112,14 @@ export const THRONES_STAGE_3_KEPT = {
   'greenbeard': 'Barbaverde',
   'mad-huntsman': 'Cacciatore Pazzo',
   'ghost-of-high-heart': 'Fantasma di Cuore Alto',
-  // #1637. Italian Wikipedia has no entry for Steelshanks Walton, whose name
-  // stays as it is until the Mondadori form is checked.
-  'steelshanks-walton': 'Steelshanks Walton',
+  // #1637. Italian Wikipedia has no entry for Steelshanks Walton: the epithet
+  // is the one on the Italian Game of Thrones Wiki's Walton page (#2111,
+  // owner, 2026-12-25), not checked against a printed Mondadori edition.
+  'steelshanks-walton': 'Walton Gambe d’Acciaio',
   // #1640. Italian Wikipedia names Edric Storm and Alester Florent only in
   // other characters' prose and has no entry for Axell Florent, whose name
-  // the Italian Game of Thrones Wiki keeps; none is checked against the
-  // Mondadori edition.
+  // the Italian Game of Thrones Wiki keeps. All three are kept by owner
+  // ruling (#2111, 2026-12-16).
   'edric-storm': 'Edric Storm',
   'alester-florent': 'Alester Florent',
   'axell-florent': 'Axell Florent',

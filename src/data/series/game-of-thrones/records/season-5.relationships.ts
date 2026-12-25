@@ -2144,7 +2144,7 @@ const riverlands = {
     type: { en: 'Woman who pays him', it: 'Donna che lo paga' },
     summary: {
       en: 'The woman who buys Nimble Dick drinks in a Maidenpool tavern to hear about a fool who sought passage across the narrow sea with two girls. For more gold, Nimble Dick agrees to take Brienne to the smugglers’ cove where Nimble Dick sent the fool.',
-      it: 'La donna che in una taverna di Maidenpool offre da bere a Nimble Dick per sentire di un giullare che cercava un passaggio oltre il Mare Stretto con due ragazze. Per altro oro, Nimble Dick accetta di guidare Brienne alla baia dei contrabbandieri dove Nimble Dick ha mandato il giullare.',
+      it: 'La donna che in una taverna di Maidenpool offre da bere a Dick lo Svelto per sentire di un giullare che cercava un passaggio oltre il Mare Stretto con due ragazze. Per altro oro, Dick lo Svelto accetta di guidare Brienne alla baia dei contrabbandieri dove Dick lo Svelto ha mandato il giullare.',
     },
   },
   nimBrienne246: {
@@ -2152,7 +2152,7 @@ const riverlands = {
     type: { en: 'Woman he guided', it: 'Donna che ha guidato' },
     summary: {
       en: 'The woman Nimble Dick led to the ruins of the Whispers. There the fool turned out to be one of the Brave Companions, and killed Nimble Dick. Brienne had the grave dug and left two gold dragons on it.',
-      it: 'La donna che Nimble Dick guidò fino alle rovine dei Sussurri. Lì il giullare si rivelò uno dei Bravi Camerati e uccise Nimble Dick. Brienne fece scavare la fossa e ci lasciò sopra due draghi d’oro.',
+      it: 'La donna che Dick lo Svelto guidò fino alle rovine dei Sussurri. Lì il giullare si rivelò uno dei Bravi Camerati e uccise Dick lo Svelto. Brienne fece scavare la fossa e ci lasciò sopra due draghi d’oro.',
     },
   },
   nimPodrick246: {
@@ -2160,7 +2160,7 @@ const riverlands = {
     type: { en: 'Brienne’s squire', it: 'Scudiero di Brienne' },
     summary: {
       en: 'The boy who rode with Brienne, and who caught Nimble Dick going through Brienne’s saddlebags.',
-      it: 'Il ragazzo che viaggiava con Brienne, e che sorprese Nimble Dick a frugare nelle bisacce di Brienne.',
+      it: 'Il ragazzo che viaggiava con Brienne, e che sorprese Dick lo Svelto a frugare nelle bisacce di Brienne.',
     },
   },
   // Euron Greyjoy, the books: The Iron Captain (244), his gate; The

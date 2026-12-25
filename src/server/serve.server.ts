@@ -1,5 +1,6 @@
 import { archiveOf, descriptionOf } from '~/data/series'
 import { type Plain, plain } from '~/lib/plain'
+import { serialiseBookmark } from '~/lib/progress/episode'
 import { readBookmark, readTrial } from '~/lib/progress/readBookmark'
 import type { Series } from '~/lib/progress/series'
 
@@ -58,5 +59,8 @@ export async function serve<K extends InputKind, R>(
     trial,
   )
 
-  return entry.plain === true ? plain(answer) : answer
+  if (entry.plain !== true) {
+    return answer
+  }
+  return plain(answer, bookmark === null ? '' : serialiseBookmark(bookmark))
 }

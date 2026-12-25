@@ -294,8 +294,8 @@ describe('Game of Thrones’ map in the places payload', () => {
 
 /**
  * A place open at the first episode and the first chapter (the pins above):
- * its page carries the map at every bookmark that sets one, and with it every
- * region and place the reader has reached, as any open place's page does.
+ * its page carries the map at every bookmark that sets one, so the maps read
+ * below are never none.
  */
 const ALWAYS_OPEN = 'haunted-forest'
 
@@ -355,14 +355,22 @@ describe('Game of Thrones’ map on a place’s page', () => {
         open: false,
       })
 
-      // Another place's map: no name, outline or point of the region.
-      const other = pageMapOf(ALWAYS_OPEN, ask, [pin[locale], pin.region])
+      // Every open place's map, each of which sends its own stretch alone:
+      // no name, outline or point of the region on any, and between them
+      // every land open by then.
+      const others = openMapsAt(ask, [pin[locale], pin.region])
 
-      expect(Object.keys(other.names).toSorted(byText)).toStrictEqual(
-        landsOpenAt(unit, pin[unit].at - 1),
+      expect(
+        [
+          ...new Set(others.flatMap(({ names }) => Object.keys(names))),
+        ].toSorted(byText),
+      ).toStrictEqual(landsOpenAt(unit, pin[unit].at - 1))
+      expect(others.flatMap(({ leaks }) => leaks)).toStrictEqual([])
+      expect(others.flatMap(({ route }) => route)).not.toContain(place)
+      // Set before the first unit, no page has a map.
+      expect(others.some(({ here }) => here === ALWAYS_OPEN)).toBe(
+        ask.bookmark !== null,
       )
-      expect(other.leaks).toStrictEqual([])
-      expect(other.route).not.toContain(place)
     },
   )
 
@@ -372,12 +380,16 @@ describe('Game of Thrones’ map on a place’s page', () => {
       const { at, place } = pin[unit]
       const map = pageMapOf(place, { bookmark: bookmarkIn(unit, at), locale })
       const lands = landsOpenAt(unit, at)
+      const drawn = Object.keys(map.names)
 
       expect(map.here).toBe(place)
       expect(map.point).toStrictEqual(POINTS[place])
-      // Every land drawn is named in the locale; the sea is never drawn.
+      // Every land drawn is open and named in the locale; the sea is never
+      // drawn. Which of the open lands the stretch shows is in
+      // `placeFrame.test.ts`.
+      expect(drawn.filter((id) => !lands.includes(id))).toStrictEqual([])
       expect(map.names).toStrictEqual(
-        Object.fromEntries(lands.map((id) => [id, pinnedName(id, locale)])),
+        Object.fromEntries(drawn.map((id) => [id, pinnedName(id, locale)])),
       )
       expect(map.names[pin.region] ?? null).toBe(drawnName)
       expect((map.shapes[pin.region] ?? 0) > 0).toBe(drawnName !== null)
@@ -437,6 +449,15 @@ function pageMapOf(id: string, ask: PageAsk, words: string[] = []): PageMap {
       regions.map((region) => [region.id, region.shapes.length]),
     ),
   }
+}
+
+/** The map of every place open at an ask; none with no bookmark set. */
+function openMapsAt(ask: PageAsk, words: string[]): PageMap[] {
+  return ask.bookmark === null ?
+      []
+    : thronesPlacesPage(ask.bookmark, ask.locale).open.map(({ id }) =>
+        pageMapOf(id, ask, words),
+      )
 }
 
 /** A filed Game of Thrones place's region; `undefined` for no such place. */

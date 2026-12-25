@@ -1095,7 +1095,7 @@ export const dressrosa: OnePieceSaga = {
         {
           episode: 588,
           chapter: 663,
-          factions: ['punk-hazard'],
+          factions: ['punk-hazard-laboratory'],
           value: {
             it: 'Punk Hazard, padrone del laboratorio',
             en: 'Punk Hazard, master of the laboratory',
@@ -1105,7 +1105,7 @@ export const dressrosa: OnePieceSaga = {
           // Law names Joker, the man Caesar answers to, as Doflamingo.
           episode: 599,
           chapter: 673,
-          factions: ['punk-hazard'],
+          factions: ['punk-hazard-laboratory'],
           value: {
             it: 'Punk Hazard, padrone del laboratorio; al servizio di Do Flamingo',
             en: 'Punk Hazard, master of the laboratory; Doflamingo’s employee',
@@ -1172,7 +1172,7 @@ export const dressrosa: OnePieceSaga = {
       affiliation: [
         {
           episode: 587,
-          factions: ['punk-hazard'],
+          factions: ['punk-hazard-laboratory'],
           value: {
             it: 'Punk Hazard, assistente del laboratorio',
             en: 'Punk Hazard, laboratory assistant',
@@ -2458,8 +2458,11 @@ export const dressrosa: OnePieceSaga = {
         {
           episode: 745,
           chapter: 800,
-          factions: ['straw-hat-grand-fleet'],
-          value: GRAND_FLEET,
+          factions: ['tontatta', 'straw-hat-grand-fleet'],
+          value: {
+            it: 'Regno di Tontatta; Grande Flotta di Cappello di Paglia',
+            en: 'Tontatta Kingdom; Straw Hat Grand Fleet',
+          },
         },
       ],
       origin: [

@@ -5,7 +5,7 @@
       "egghead:visits": "ruling:#2100",
       "elbaf:visits": "ruling:#2100"
     },
-    "features": { "nen": "ruling:#921" }
+    "features": { "factionPages": "#2008", "nen": "ruling:#921" }
   },
   "hunter-x-hunter": {
     "arcFields": {
@@ -17,7 +17,7 @@
     },
     "features": {
       "bounty": "ruling:src/lib/progress/series.ts",
-      "factions": "#2022",
+      "factions": "ruling:src/lib/progress/series.ts",
       "filler": "ruling:src/lib/progress/series.ts",
       "fruits": "ruling:src/lib/progress/series.ts",
       "worldMap": "ruling:#1733"
@@ -54,7 +54,8 @@
     },
     "features": {
       "bounty": "ruling:src/lib/progress/series.ts",
-      "factions": "#2032",
+      "factionPages": "#2032",
+      "factions": "ruling:src/lib/progress/series.ts",
       "filler": "ruling:src/lib/progress/series.ts",
       "fruits": "ruling:src/lib/progress/series.ts",
       "nen": "ruling:#921",

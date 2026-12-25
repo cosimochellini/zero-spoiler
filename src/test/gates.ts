@@ -10,6 +10,7 @@ import type { Debuted } from '~/lib/view/debut'
 import type { DocumentHead, Slot } from '~/lib/view/records'
 import { abilityPage } from '~/server/archive/abilities.server'
 import { arcPage } from '~/server/archive/arcs.server'
+import { factionPage } from '~/server/archive/factions.server'
 import { fruitPage } from '~/server/archive/fruitPage.server'
 import { characterPage, drawingsFor } from '~/server/archive/pages.server'
 import { placePage } from '~/server/archive/placePage.server'
@@ -255,6 +256,7 @@ export function recordPageOf(
     ?? abilityPage(id, reader)
     ?? fruitPage(id, reader)
     ?? arcPage(id, reader)
+    ?? factionPage(id, reader)
   if (page === undefined) {
     return undefined
   }

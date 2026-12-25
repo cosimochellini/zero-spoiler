@@ -8,7 +8,11 @@ import {
   ONE_PIECE_SERIES,
 } from '~/lib/progress/series'
 import type { MapRegionView } from '~/lib/view/map'
-import type { PlaceChartView, PlaceDetail } from '~/lib/view/places'
+import type {
+  PlaceChartView,
+  PlaceDetail,
+  RouteStopView,
+} from '~/lib/view/places'
 import type { PortView, RecordView, ShipView } from '~/lib/view/records'
 import {
   at,
@@ -416,6 +420,11 @@ const ESSOS: MapRegionView = {
 const thronesMap: PlaceChartView = {
   fogged: 3,
   here: 0,
+  names: {
+    own: { edge: 'top', lines: ['Winterfell'], width: 70, x: 48, y: 0 },
+    places: [],
+    regions: [{ at: { x: 250, y: 190 }, id: 'the-north' }],
+  },
   regions: [
     { ...NORTH, name: 'The North' },
     { ...ESSOS, name: 'Essos' },
@@ -490,6 +499,75 @@ describe('a Game of Thrones place on the map', () => {
     // Essos and Pentos are sent, but lie outside the stretch.
     expect(screen.queryByText('Essos')).not.toBeInTheDocument()
     expect([...names].map((name) => name.textContent)).toStrictEqual([
+      'Winterfell',
+    ])
+  })
+
+  it('names the places round it that fit, and its own over them', async () => {
+    const motte: RouteStopView = {
+      at: { x: 120, y: 200 },
+      id: 'deepwood-motte',
+      name: 'Deepwood Motte',
+      saga: 1,
+      sea: 'the-north',
+      ship: null,
+    }
+    const { container } = await renderUnderSeries(
+      <MapBand
+        detail={detailOf({
+          ...winterfell,
+          chart: {
+            ...thronesMap,
+            names: {
+              own: {
+                at: { x: 300, y: 300 },
+                edge: 'top',
+                lines: ['Winter', 'fell'],
+                width: 70,
+                x: 0,
+                y: 0,
+              },
+              places: [
+                { id: 'deepwood-motte', x: 60, y: 0 },
+                // Not on the map sent: nothing to write.
+                { id: 'the-wall', x: 60, y: 0 },
+              ],
+              regions: [{ at: { x: 200, y: 200 }, id: 'the-north' }],
+            },
+            route: [...thronesMap.route, motte],
+          },
+        })}
+      />,
+      {
+        path: '/game-of-thrones/en/places/winterfell',
+        series: GAME_OF_THRONES_SERIES,
+      },
+    )
+    const names = container.querySelectorAll('[data-chart-name]')
+
+    expect([...names].map((name) => name.textContent)).toStrictEqual([
+      'Deepwood Motte',
+      'Winter\nfell',
+    ])
+    // The line to its dot is drawn first, so a region's name lies over it.
+    const region = screen.getByText('The North')
+    expect(region.previousElementSibling?.tagName).toBe('svg')
+  })
+
+  // A page from a server older than the names it sends (a deploy between).
+  it('names every stop where the server chose no names', async () => {
+    const { here, regions = [], route } = thronesMap
+    const older = { fogged: 3, here, regions, route }
+    const { container } = await renderUnderSeries(
+      <MapBand detail={detailOf({ ...winterfell, chart: older })} />,
+      {
+        path: '/game-of-thrones/en/places/winterfell',
+        series: GAME_OF_THRONES_SERIES,
+      },
+    )
+    const written = container.querySelectorAll('[data-chart-name]')
+
+    expect([...written].map((name) => name.textContent)).toStrictEqual([
       'Winterfell',
     ])
   })

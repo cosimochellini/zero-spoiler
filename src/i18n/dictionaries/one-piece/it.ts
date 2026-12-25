@@ -12,6 +12,33 @@ export const onePieceIt: SeriesWords<'one-piece'> = {
   'characters.sectionFogged': 'Saga nella nebbia',
   'characters.searchPlaceholder': 'Rufy',
   'kind.arc': 'Saga',
+  // The factions' index and a faction's own page (#2005), in the series'
+  // words.
+  'kind.faction': 'Fazione',
+  'factions.title': 'Fazioni',
+  'factions.pageTitle': 'Fazioni | {series} | Zero Spoiler',
+  'factions.pageDescription':
+    'Le ciurme, le organizzazioni e le alleanze di One Piece. Ognuna è nascosta fino all’episodio o al capitolo che la nomina.',
+  'factions.count':
+    '{count} fazioni. Ognuna si apre all’episodio o al capitolo che la nomina.',
+  'factions.countOne':
+    '1 fazione. Si apre all’episodio o al capitolo che la nomina.',
+  'faction.foggedName': 'Una fazione nella nebbia',
+  'faction.foggedTitle': 'Una fazione nella nebbia | {series} | Zero Spoiler',
+  'faction.foggedDescription.episode':
+    'Una fazione di {series} nominata per la prima volta nell’episodio {threshold}. Imposta il segnalibro per leggere la pagina.',
+  'faction.foggedDescription.season':
+    'Una fazione di {series} nominata per la prima volta in {threshold}. Imposta il segnalibro per leggere la pagina.',
+  'faction.foggedDescription.chapter':
+    'Una fazione di {series} nominata per la prima volta nel capitolo {threshold}. Imposta il segnalibro per leggere la pagina.',
+  'faction.foggedDescription.book':
+    'Una fazione di {series} nominata per la prima volta nel libro {book}, capitolo {chapter}. Imposta il segnalibro per leggere la pagina.',
+  'faction.back': 'Tutte le fazioni',
+  'faction.pageTitle': '{name} | Fazioni | {series} | Zero Spoiler',
+  'faction.notFoundTitle': 'Fazione non trovata',
+  'faction.notFoundBody':
+    'A questo indirizzo non c’è nessuna fazione. Le trovi tutte nella pagina Fazioni.',
+  'ranks.faction': 'Chi ricopre le sue cariche',
   // The arcs' index and an arc's own page (#1997), in the series' words.
   'arcs.title': 'Saghe',
   'arcs.pageTitle': 'Saghe | {series} | Zero Spoiler',

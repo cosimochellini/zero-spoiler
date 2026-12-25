@@ -87,9 +87,11 @@ export const itDictionary: Dictionary = {
   'trial.leave': 'Esci dalla prova',
 
   'visitor.record':
-    'Vedi {name} com’era alla prima apparizione ({at}). Il resto rimane nella nebbia.',
+    'Vedi {name} alla prima apparizione ({at}). Il resto rimane nella nebbia.',
   'visitor.arc':
     'Vedi {name} com’era alla prima apparizione ({at}). Quello che vi compare per la prima volta è visibile fino all’episodio {episode} e al capitolo {chapter}. Il resto rimane nella nebbia.',
+  'visitor.faction':
+    'Vedi {name} alla prima apparizione ({at}). I membri sono visibili fino all’episodio {episode} e al capitolo {chapter}. Il resto rimane nella nebbia.',
   'visitor.list':
     'Senza segnalibro è visibile solo l’inizio della storia. Il resto rimane nella nebbia.',
   'visitor.listEmpty':
@@ -396,6 +398,17 @@ export const itDictionary: Dictionary = {
   'arc.opensAt.season': 'Comincia in {threshold}',
   'arc.opensAt.chapter': 'Comincia nel capitolo {threshold}',
   'arc.opensAt.book': 'Comincia nel libro {book}, capitolo {chapter}',
+  'faction.opensAt.episode':
+    'Nominata per la prima volta nell’episodio {threshold}',
+  'faction.opensAt.season': 'Nominata per la prima volta in {threshold}',
+  'faction.opensAt.chapter':
+    'Nominata per la prima volta nel capitolo {threshold}',
+  'faction.opensAt.book':
+    'Nominata per la prima volta nel libro {book}, capitolo {chapter}',
+  'faction.member': 'Membro',
+  'faction.members': 'Membri',
+  'faction.formerMember': 'Ex membro',
+  'faction.formerMembers': 'Ex membri',
   'arc.debuts': 'Prime apparizioni',
   'arc.stories': 'Storie',
   'arc.story': 'Storia',
