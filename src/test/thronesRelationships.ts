@@ -17,9 +17,10 @@ import { loadedSeries } from '~/test/series'
  * per step, written from the scene, and the cards a reader sees at a count.
  * Every stage's tests can also hold a card to its words for as long as it
  * stays on the page (`HeldRow`, `checkHeld`).
- * The expected steps come from the rows alone; the kit reads the archive
- * only for the dial's ceilings and, in `stageSixSteps`, for the entries a
- * table must list.
+ * The expected words and counts come from the rows alone; the kit reads the
+ * archive for the dial's ceilings, for the entries a table must list
+ * (`stageSixSteps`), and for where a `HeldRow` with no `through` stops: the
+ * end of the card at its pin, or of the medium.
  */
 
 const { archive } = loadedSeries('game-of-thrones')
@@ -167,7 +168,8 @@ export function checkPins(pins: RelationshipPin[], locale: Locale): void {
  * The kit cannot tell a misspelt `gone` or `goneType` from one that is truly
  * gone: many rows name words that a review replaced before they were filed.
  * When the old words are on the card before `at`, check them there too, one
- * count before.
+ * count before. A `gone` or `goneType` in one language leaves the other
+ * unchecked.
  */
 export interface HeldRow {
   /** The first count the row speaks of, in `unit`. */
@@ -260,9 +262,12 @@ function cardFaults(
   locale: Locale,
 ): string[] {
   const { at, person, through, unit } = row
-  const cards = ranges.filter(({ card }) => card.character === person)
+  const end = through ?? Infinity
+  const cards = ranges.filter(
+    ({ card, from }) => card.character === person && from <= end,
+  )
   if (cards.length === 0) {
-    return [`no ${unit} shows a card on ${person}`]
+    return [`no ${unit} up to the row's end shows a card on ${person}`]
   }
   const upTo = (last: number): CardRange[] =>
     cards.filter((range) => range.through >= at && range.from <= last)
@@ -274,9 +279,7 @@ function cardFaults(
       (fault) =>
         `${unit} ${String(range.from)}-${String(range.through)} ${fault}`,
     )
-  const stale = upTo(through ?? Infinity).flatMap((range) =>
-    said(range, staleOn),
-  )
+  const stale = upTo(end).flatMap((range) => said(range, staleOn))
   if (row.type === undefined && row.words === undefined) {
     return stale
   }

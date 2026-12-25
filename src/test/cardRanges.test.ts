@@ -234,8 +234,19 @@ describe('a row held over its range', () => {
 
   it('fails a person the medium never shows, whose row would check nothing', () => {
     expect(faults({ person: 'other', gone: { en: ['serves'] } })).toStrictEqual(
-      ['no episode shows a card on other'],
+      ["no episode up to the row's end shows a card on other"],
     )
+  })
+
+  it('fails old words over counts that all come before the first card', () => {
+    const gone = { en: ['serves'] }
+
+    expect(faults({ at: 2, through: 4, gone })).toStrictEqual([
+      "no episode up to the row's end shows a card on target",
+    ])
+    expect(faults({ at: 2, through: 5, gone })).toStrictEqual([
+      'episode 5-8 still says "serves"',
+    ])
   })
 
   it.each([
