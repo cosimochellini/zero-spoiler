@@ -1269,7 +1269,16 @@
         "got-en-Unbowed,_Unbent,_Unbroken-744721.json",
         "got-en-Hardhome_(episode)-734023.json",
         "got-en-The_Dance_of_Dragons_(episode)-736904.json",
-        "got-en-Mother's_Mercy-748545.json"
+        "got-en-Mother's_Mercy-748545.json",
+        "got-en-The_Red_Woman-748678.json",
+        "got-en-Home-740218.json",
+        "got-en-Oathbreaker-740219.json",
+        "got-en-The_Door-740221.json",
+        "got-en-Blood_of_My_Blood-740222.json",
+        "got-en-The_Broken_Man-740223.json",
+        "got-en-No_One-740224.json",
+        "got-en-The_Winds_of_Winter-748970.json",
+        "got-en-Lady_Crane-728010.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -1303,7 +1312,12 @@
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_74",
           "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_6",
           "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_22",
-          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_34"
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_34",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_45",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_64",
+          "https://awoiaf.westeros.org/index.php/Waif",
+          "https://awoiaf.westeros.org/index.php/Kindly_man",
+          "https://awoiaf.westeros.org/index.php/Brusco"
         ]
       }
     },
@@ -4346,7 +4360,13 @@
         "got-en-Unbowed,_Unbent,_Unbroken-744721.json",
         "got-en-Hardhome_(episode)-734023.json",
         "got-en-The_Dance_of_Dragons_(episode)-736904.json",
-        "got-en-Mother's_Mercy-748545.json"
+        "got-en-Mother's_Mercy-748545.json",
+        "got-en-Home-740218.json",
+        "got-en-Oathbreaker-740219.json",
+        "got-en-The_Door-740221.json",
+        "got-en-Blood_of_My_Blood-740222.json",
+        "got-en-No_One-740224.json",
+        "got-en-Lady_Crane-728010.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -5791,7 +5811,9 @@
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_22",
           "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_34",
-          "https://awoiaf.westeros.org/index.php/Waif"
+          "https://awoiaf.westeros.org/index.php/Waif",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_45",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_64"
         ]
       }
     },
@@ -5815,7 +5837,9 @@
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_34",
-          "https://awoiaf.westeros.org/index.php/Brusco"
+          "https://awoiaf.westeros.org/index.php/Brusco",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_45",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_64"
         ]
       }
     },
@@ -6071,11 +6095,18 @@
         "got-en-Night_King-728334.json",
         "got-en-Bran_Stark-748683.json"
       ]
+    },
+    "lady-crane": {
+      "sources": [
+        "got-en-The_Door-740221.json",
+        "got-en-Blood_of_My_Blood-740222.json",
+        "got-en-No_One-740224.json",
+        "got-en-Lady_Crane-728010.json"
+      ]
     }
   },
   "omitted": {},
   "pending": {
-    "lady-crane": "#1967",
     "moro": "#1968",
     "quentyn-martell": "#1968",
     "tattered-prince": "#1968",

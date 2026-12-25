@@ -2855,6 +2855,81 @@ const north6 = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Braavos (#1967), stage 6, the books alone: The Blind Girl (317), ordered
+ * at episode 53 with Arya's sight, and The Ugly Little Girl (336), ordered
+ * at 49 with her acolyte's step, after an opening at the Dance prologue
+ * (272), ordered at 51, that restates the stage-5 cards in the past tense.
+ * The show's Brusco gets the same opening at episode 51, ordered at 344. Facts from A Wiki of Ice
+ * and Fire's Dance chapters 45 and 64 and its Waif and Brusco pages.
+ */
+const braavos6 = {
+  // Openings, in the past tense: the waif's and Brusco's book pages at
+  // the Dance prologue (272), and Brusco's show page at episode 51.
+  waifArya272: {
+    character: 'arya-stark',
+    type: { en: 'Pupil', it: 'Allieva' },
+    summary: {
+      en: 'The novice, back at the temple for the black moon. The waif taught Arya poisons and told a story with a lie in it. At the old priest’s word the waif brought Arya warm milk, and the next morning Arya woke blind.',
+      it: 'La novizia, tornata al tempio per la luna nera. L’Orfana ha insegnato ad Arya i veleni e ha raccontato una storia con dentro una bugia. Su ordine del vecchio sacerdote l’Orfana ha portato ad Arya del latte caldo, e la mattina dopo Arya si è svegliata cieca.',
+    },
+  },
+  bruArya272: {
+    character: 'arya-stark',
+    type: { en: 'Girl he took in', it: 'Ragazza che lui ha accolto' },
+    summary: {
+      en: 'The girl who sold his clams as Cat of the Canals. She slept in a bed with his daughters, and went back to the House of Black and White at each black moon.',
+      it: 'La ragazza che vendeva vongole per Brusco come Cat dei Canali. Dormiva in un letto con le figlie di Brusco, e a ogni luna nera tornava alla Casa del Bianco e del Nero.',
+    },
+  },
+  bruArya51: {
+    character: 'arya-stark',
+    type: {
+      en: 'Girl at the brothel door',
+      it: 'Ragazza alla porta del bordello',
+    },
+    summary: {
+      en: 'A girl who sold oysters at the brothel’s door. Brusco would have sent the girl away, until one of the women told Brusco to let the girl in.',
+      it: 'Una ragazza che vendeva ostriche alla porta del bordello. Brusco voleva mandare via la ragazza, finché una delle donne non gli ha detto di farla entrare.',
+    },
+  },
+  // The waif: The Blind Girl (317) and The Ugly Little Girl (336).
+  waifArya317: {
+    character: 'arya-stark',
+    type: { en: 'Pupil', it: 'Allieva' },
+    summary: {
+      en: 'The novice. Each night the waif brought Arya the milk that kept Arya blind. The waif trained Arya with a staff and in the lying game, and dressed Arya to beg in the streets, until Arya could see again.',
+      it: 'La novizia. Ogni sera l’Orfana portava ad Arya il latte che teneva Arya cieca. L’Orfana addestrava Arya con il bastone e nel gioco delle bugie, e vestiva Arya per mendicare per le strade, finché Arya non è tornata a vedere.',
+    },
+  },
+  waifArya336: {
+    character: 'arya-stark',
+    type: { en: 'Acolyte', it: 'Accolita' },
+    summary: {
+      en: 'The waif helped Arya make the poison for a man the temple wanted dead, and helped the old priest give Arya a new face. After Arya’s poisoned coin reached the man, the priest made Arya an acolyte.',
+      it: 'L’Orfana ha aiutato Arya a preparare il veleno per un uomo che il tempio voleva morto, e ha aiutato il vecchio sacerdote a dare ad Arya un volto nuovo. Quando la moneta avvelenata di Arya è arrivata a quell’uomo, il sacerdote ha fatto di Arya un’accolita.',
+    },
+  },
+  // Brusco: The Blind Girl (317), where Arya only remembers him, and The
+  // Ugly Little Girl (336), where she comes back to him.
+  bruArya317: {
+    character: 'arya-stark',
+    type: { en: 'Girl he took in', it: 'Ragazza che lui ha accolto' },
+    summary: {
+      en: 'The girl who sold his clams as Cat of the Canals and slept in a bed with his daughters. She went back to the House of Black and White at a black moon, and has stayed there since.',
+      it: 'La ragazza che vendeva vongole per Brusco come Cat dei Canali e dormiva in un letto con le figlie di Brusco. È tornata alla Casa del Bianco e del Nero per una luna nera, e da allora è rimasta lì.',
+    },
+  },
+  bruArya336: {
+    character: 'arya-stark',
+    type: { en: 'Girl he took in', it: 'Ragazza che lui ha accolto' },
+    summary: {
+      en: 'The girl who came back to sell his fish as Cat of the Canals, as if she had never been away. She was there to watch a man the temple wanted dead. Once she knew how to kill that man, she went back to the House of Black and White.',
+      it: 'La ragazza tornata a vendere il pesce di Brusco come Cat dei Canali, come se non se ne fosse mai andata. Era lì per osservare un uomo che il tempio voleva morto. Quando ha capito come uccidere quell’uomo, è tornata alla Casa del Bianco e del Nero.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * Stage 6 (#1964), the Wall: Olly in the show, held in the ice cells in
  * "Home" (52) and hanged in "Oathbreaker" (53). Both are ordered past the
  * books at 344.
@@ -3893,6 +3968,25 @@ export const season5Relationships = {
       source: 'chapter',
       value: [braavos.waifArya260],
     },
+    // Stage 6 (#1967), the books.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [braavos6.waifArya272],
+    },
+    {
+      episode: 53,
+      chapter: 317,
+      source: 'chapter',
+      value: [braavos6.waifArya317],
+    },
+    {
+      episode: 49,
+      chapter: 336,
+      source: 'chapter',
+      value: [braavos6.waifArya336],
+    },
   ],
   // Books only: Arya I (232), his gate.
   'ternesio-terys': [
@@ -3917,6 +4011,31 @@ export const season5Relationships = {
       chapter: 260,
       source: 'chapter',
       value: [braavos.bruArya260],
+    },
+    // Stage 6 (#1967): an opening on each side, then the books.
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [braavos6.bruArya51],
+    },
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [braavos6.bruArya272],
+    },
+    {
+      episode: 53,
+      chapter: 317,
+      source: 'chapter',
+      value: [braavos6.bruArya317],
+    },
+    {
+      episode: 49,
+      chapter: 336,
+      source: 'chapter',
+      value: [braavos6.bruArya336],
     },
   ],
   // The Wall (#1861): Olly and Denys Mallister in the show; Xhondo, Pate,

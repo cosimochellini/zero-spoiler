@@ -1,5 +1,7 @@
+import { ALABASTA_CREWS } from './alabasta.factions'
 import { EAST_BLUE_GROUPS } from './east-blue.factions'
 import type { OnePieceEntity } from './saga'
+import { SKYPIEA_GROUPS } from './skypiea.factions'
 
 /**
  * One Piece's factions (#2006): one record per group of
@@ -136,9 +138,10 @@ export const ALABASTA_FACTIONS: OnePieceEntity[] = [
     },
     visual: { art: 'whitebeard-pirates', tint: 'ivory' },
   },
+  ...ALABASTA_CREWS,
 ]
 
-/** Named in Jaya. */
+/** Named in Jaya and on Skypiea. */
 export const SKYPIEA_FACTIONS: OnePieceEntity[] = [
   {
     // Laffitte asks the meeting to remember the name.
@@ -153,6 +156,7 @@ export const SKYPIEA_FACTIONS: OnePieceEntity[] = [
     },
     visual: { art: 'blackbeard-pirates', tint: 'violet' },
   },
+  ...SKYPIEA_GROUPS,
 ]
 
 /** Named in Water Seven and at Enies Lobby. */

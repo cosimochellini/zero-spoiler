@@ -293,7 +293,7 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
     arc: 'skypiea',
     landmark: { it: 'La spiaggia di nuvola', en: 'The beach made of cloud' },
     log: {
-      it: 'La ciurma sbarca su una spiaggia fatta di nuvola, dove una ragazza con le ali e suo padre le offrono il pranzo e le spiegano i dial prima che qualcuno nomini la tassa d’ingresso mai pagata. Poi i White Berets trovano un reato in ogni cosa che fa e dichiarano l’intera ciurma criminale di seconda classe. Quando tre di loro percorrono Lovely Street, l’unica via di negozi dell’isola, la gente si scosta al loro passaggio.',
+      it: 'La ciurma sbarca su una spiaggia fatta di nuvola, dove una ragazza con le ali e suo padre le offrono il pranzo e le spiegano i dial prima che qualcuno nomini la tassa d’ingresso mai pagata. Poi i Berretti Bianchi trovano un reato in ogni cosa che fa e dichiarano l’intera ciurma criminale di seconda classe. Quando tre di loro percorrono Lovely Street, l’unica via di negozi dell’isola, la gente si scosta al loro passaggio.',
       en: 'The crew comes ashore on a beach made of cloud, where a winged girl and her father give it lunch and explain dials before anyone mentions the entry fee it never paid. The White Berets then find a crime in everything it does and declare the whole crew criminals of the second class. When three of them walk down Lovely Street, the island’s one shopping street, the residents step out of their way.',
     },
     filedHere: ['su', 'conis', 'pagaya', 'mckinley'],
