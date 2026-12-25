@@ -1291,7 +1291,12 @@
         "got-en-Mhysa-740189.json",
         "got-en-Oathkeeper_(episode)-729801.json",
         "got-en-First_of_His_Name-740194.json",
-        "got-en-The_Children-740200.json"
+        "got-en-The_Children-740200.json",
+        "got-en-Home-740218.json",
+        "got-en-Oathbreaker-740219.json",
+        "got-en-The_Door-740221.json",
+        "got-en-Blood_of_My_Blood-740222.json",
+        "got-en-The_Winds_of_Winter-748970.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -1306,7 +1311,10 @@
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_69",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_9",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_40",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_56"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_56",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_4",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_13",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_34"
         ]
       }
     },
@@ -1316,7 +1324,10 @@
         "got-en-The_Kingsroad-743072.json",
         "got-en-Lord_Snow-740188.json",
         "got-en-Benjen_Stark-748680.json",
-        "iaf-en-Jon_I_-_A_Game_of_Thrones-25477.json"
+        "iaf-en-Jon_I_-_A_Game_of_Thrones-25477.json",
+        "got-en-Home-740218.json",
+        "got-en-Blood_of_My_Blood-740222.json",
+        "got-en-The_Winds_of_Winter-748970.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -1381,7 +1392,8 @@
         "iaf-en-Bran_III_-_A_Game_of_Thrones-24683.json",
         "got-en-What_Is_Dead_May_Never_Die-740166.json",
         "got-en-Dark_Wings,_Dark_Words-740180.json",
-        "got-en-The_Rains_of_Castamere_(episode)-729892.json"
+        "got-en-The_Rains_of_Castamere_(episode)-729892.json",
+        "got-en-The_Door-740221.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -1390,7 +1402,9 @@
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_4",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_28",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_9",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_40"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_40",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_4",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_13"
         ]
       }
     },
@@ -1562,7 +1576,9 @@
         "got-en-Mhysa-740189.json",
         "got-en-Oathkeeper_(episode)-729801.json",
         "got-en-First_of_His_Name-740194.json",
-        "got-en-The_Children-740200.json"
+        "got-en-The_Children-740200.json",
+        "got-en-Home-740218.json",
+        "got-en-The_Door-740221.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -1573,7 +1589,10 @@
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_69",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_9",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_40",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_56"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_56",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_4",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_13",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_34"
         ]
       }
     },
@@ -3963,7 +3982,12 @@
         "got-en-Mhysa-740189.json",
         "got-en-Oathkeeper_(episode)-729801.json",
         "got-en-First_of_His_Name-740194.json",
-        "got-en-The_Children-740200.json"
+        "got-en-The_Children-740200.json",
+        "got-en-Home-740218.json",
+        "got-en-The_Door-740221.json",
+        "got-en-Blood_of_My_Blood-740222.json",
+        "got-en-The_Winds_of_Winter-748970.json",
+        "got-en-Meera_Reed-749525.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -3973,7 +3997,10 @@
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_69",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_9",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_24",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_56"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_56",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_4",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_13",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_34"
         ]
       }
     },
@@ -3995,7 +4022,10 @@
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_35",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_69",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_9",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_56"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_56",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_4",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_13",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_34"
         ]
       }
     },
@@ -5334,7 +5364,9 @@
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_56",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_75",
-          "https://awoiaf.westeros.org/index.php/Coldhands"
+          "https://awoiaf.westeros.org/index.php/Coldhands",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_4",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_13"
         ]
       }
     },
@@ -5350,7 +5382,23 @@
         ]
       }
     },
-    "three-eyed-crow": { "sources": ["got-en-The_Children-740200.json"] },
+    "three-eyed-crow": {
+      "sources": [
+        "got-en-The_Children-740200.json",
+        "got-en-Home-740218.json",
+        "got-en-Oathbreaker-740219.json",
+        "got-en-The_Door-740221.json",
+        "got-en-Three-Eyed_Raven-748437.json"
+      ],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_13",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_34",
+          "https://awoiaf.westeros.org/index.php/Three-eyed_crow"
+        ]
+      }
+    },
     "oznak-zo-pahl": {
       "sources": ["iaf-en-Oznak_zo_Pahl-27007.json"],
       "unpinned": {
@@ -5723,6 +5771,13 @@
         ]
       }
     },
+    "night-king": {
+      "sources": [
+        "got-en-The_Door-740221.json",
+        "got-en-Night_King-728334.json",
+        "got-en-Bran_Stark-748683.json"
+      ]
+    },
     "griff": {
       "sources": [],
       "unpinned": {
@@ -5855,7 +5910,6 @@
     "wylla-manderly": "#1965",
     "barbrey-dustin": "#1965",
     "arnolf-karstark": "#1965",
-    "night-king": "#1966",
     "moro": "#1968",
     "quentyn-martell": "#1968",
     "tattered-prince": "#1968",
