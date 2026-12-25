@@ -1,9 +1,10 @@
 import { groupsOf, placeWordsOf } from '~/data/series'
 import type { LocalizedText } from '~/data/types'
 import { SEA_LABELS } from '~/i18n/dictionaries/one-piece/seas'
+import type { Faction } from '~/lib/view/faction'
 import { FACTIONS } from '~/lib/view/factions'
 import type { StopView } from '~/lib/view/places'
-import type { Faction, PlaceWordsView } from '~/lib/view/records'
+import type { PlaceWordsView } from '~/lib/view/records'
 
 import type { Reader } from './reader.server'
 

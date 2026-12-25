@@ -896,7 +896,21 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
   },
   { group: 'The Wall', issue: '#1964', owners: [] },
   { group: 'Winterfell and the North', issue: '#1965', owners: [] },
-  { group: 'Beyond the Wall', issue: '#1966', owners: [] },
+  {
+    group: 'Beyond the Wall',
+    issue: '#1966',
+    owners: [
+      'benjen-stark',
+      'bran-stark',
+      'coldhands',
+      'hodor',
+      'jojen-reed',
+      'meera-reed',
+      'night-king',
+      'summer-direwolf',
+      'three-eyed-crow',
+    ],
+  },
   { group: 'Braavos', issue: '#1967', owners: [] },
   {
     group: 'Meereen and the Dothraki',
