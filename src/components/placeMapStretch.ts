@@ -64,3 +64,10 @@ export function stretchOf(
 
   return { crop: cropAround(near, world.box), from, tail }
 }
+
+const PERCENT = 100
+
+/** A share of a length, as a CSS percentage. */
+export function percent(value: number, of: number): string {
+  return `${String((value / of) * PERCENT)}%`
+}
