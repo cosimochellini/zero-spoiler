@@ -46,6 +46,8 @@ export const TITLES = {
     'black-drum-kingdom': 'Evil Black Drum Kingdom',
     'nefertari-family': 'Nefertari Family',
     'super-spot-billed-duck-squad': 'Super Spot-Billed Duck Troops',
+    // The Thriller Bark saga's (#2013).
+    'thriller-bark-victims-association': "Thriller Bark Victim's Association",
   },
   'hunter-x-hunter': {
     'beans': 'Mamen Beans',
