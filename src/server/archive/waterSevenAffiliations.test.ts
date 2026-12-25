@@ -197,7 +197,7 @@ const latest = (
   archive.latestOf(readerOf(archive, unit, count), recordIn(archive, id), field)
 
 const line = (text?: Line): LocalizedText | undefined =>
-  text && { it: text[0], en: text[1] }
+  text === undefined ? undefined : { it: text[0], en: text[1] }
 
 describe('the affiliations and roles of the Water Seven saga’s characters', () => {
   it.each(CASES)(

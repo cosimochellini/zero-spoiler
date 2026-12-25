@@ -3,9 +3,9 @@ import { shadow } from '~/lib/svg/primitives'
 
 /** The drawings of the groups the Water Seven saga’s characters add (#2012). */
 export const waterSevenFactionArt = {
-  // The crew’s first flag: a skull with a fox’s ears and Foxy’s long, round-
-  // tipped nose, over two crossed bones. The name written on it is left out. It
-  // flies over the Sexy Foxy from episode 208.
+  // The crew’s first flag: a skull with a fox’s ears and Foxy’s long nose,
+  // round at the tip, over two crossed bones. The name written on it is left
+  // out. It flies over the Sexy Foxy from episode 208.
   'foxy-pirates': [
     {
       d: 'M44 72 C36 52 34 30 40 12 C54 22 65 34 72 48 M116 72 C124 52 126 30 120 12 C106 22 95 34 88 48 M75 86 C74 97 68 101 68 110 C68 126 92 126 92 110 C92 101 86 97 85 86',
@@ -63,8 +63,8 @@ export const waterSevenFactionArt = {
     shadow(82, 152, 66),
   ],
   // A drafting table in the yard’s office, in 3/4: the slanted board on its
-  // trestle with a sheet pinned to it, the first lines of a hull on the sheet, a
-  // rolled plan along the ledge and a mallet on the floor. The agents
+  // legs with a sheet pinned to it, the first lines of a ship on the sheet,
+  // a rolled plan along the ledge and a mallet on the floor. The agents
   // break into the room and find the tables (248, ch. 352).
   'toms-workers': [
     {
@@ -122,7 +122,7 @@ export const waterSevenFactionArt = {
   ],
 } satisfies Drawings
 
-/** The one flag that changes: the stage opens with the scene that changes it. */
+/** The one flag that changes, where the scene that changes it is told. */
 export const waterSevenFactionRedrawn: Redrawings = {
   // Luffy takes the flag he won and paints them another on the sail, a clumsy
   // copy: one ear short and bent, the eyes of two sizes, the nose off centre.
