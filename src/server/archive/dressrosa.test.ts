@@ -38,7 +38,7 @@ const RECORDS = [
   { id: 'bastille', episode: 647, chapter: 717 },
   { id: 'maynard', episode: 634, chapter: 708 },
   { id: 'hack', episode: 636, chapter: 708 },
-  { id: 'viola', episode: 640, chapter: 712 },
+  { id: 'violet', episode: 640, chapter: 712 },
   { id: 'sugar', episode: 663, chapter: 731 },
   { id: 'diamante', episode: 632, chapter: 702 },
   { id: 'pica', episode: 652, chapter: 722 },

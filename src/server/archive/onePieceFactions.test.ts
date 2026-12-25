@@ -305,7 +305,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['diamante', [632], [702]],
     ['senor-pink', [635], [711]],
     ['machvise', [635], [711]],
-    ['viola', [640, 660], [712, 728]],
+    ['violet', [640, 660], [712, 728]],
     ['jora', [644], [714]],
     ['pica', [652], [722]],
     ['gladius', [653], [723]],
