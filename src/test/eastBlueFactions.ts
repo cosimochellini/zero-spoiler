@@ -39,14 +39,14 @@ export const EAST_BLUE_FACTIONS: SagaFactionPins = {
     'arlong-pirates': [
       ['arlong', [31, 387], [71, 492]],
       ['nami', [31, 37], [71, 81]],
-      ['hatchan', [31, 386], [74, 492]],
+      ['hatchan', [31, 386], [74, 183]],
       ['chew', [33, 387], [75, 492]],
       ['kuroobi', [36, 387], [75, 492]],
       ['momoo', [38, 524], [82, 605]],
     ],
     'roger-pirates': [['gold-roger', [398, 398], [504, 504]]],
     'buggys-delivery': [
-      ['buggy', [752, 1083], [803, 1056]],
+      ['buggy', [752, 1086], [803, 1058]],
       ['alvida', [752, 1086], [803, 1058]],
       ['mohji', [752, 1086], [803, 1058]],
       ['cabaji', [752, 1086], [803, 1058]],

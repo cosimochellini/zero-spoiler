@@ -86,7 +86,6 @@ const LINES: Line[] = [
     'Krieg Pirates, admiral of a fifty-ship armada',
     'Krieg Pirates, admiral; defeated, fled',
   ],
-  ['hatchan', 386, 492, OFFICER, 'Takoyaki seller at Sabaody'],
   ['chew', 387, 492, OFFICER, ARRESTED],
   ['kuroobi', 387, 492, OFFICER, ARRESTED],
   [
@@ -101,20 +100,27 @@ const LINES: Line[] = [
     752,
     803,
     'Buggy Pirates, captain; Seven Warlords',
-    'Buggy Pirates, captain; Buggy’s Delivery, president; Seven Warlords',
+    'Buggy Pirates, captain; Buggy’s Delivery, chairman; Seven Warlords',
   ],
   [
     'buggy',
     957,
     956,
-    'Buggy Pirates, captain; Buggy’s Delivery, president; Seven Warlords',
-    'Buggy Pirates, captain; Buggy’s Delivery, president; former Warlord',
+    'Buggy Pirates, captain; Buggy’s Delivery, chairman; Seven Warlords',
+    'Buggy Pirates, captain; Buggy’s Delivery, chairman; former Warlord',
   ],
   [
     'buggy',
     1083,
     1056,
-    'Buggy Pirates, captain; Buggy’s Delivery, president; Emperor',
+    'Buggy Pirates, captain; Buggy’s Delivery, chairman; Emperor',
+    'Buggy Pirates, captain; Buggy’s Delivery, chairman; Cross Guild; Emperor',
+  ],
+  [
+    'buggy',
+    1086,
+    1058,
+    'Buggy Pirates, captain; Buggy’s Delivery, chairman; Cross Guild; Emperor',
     'Buggy Pirates, captain; Cross Guild; Emperor',
   ],
   ...[
@@ -169,4 +175,16 @@ describe('the affiliations of the East Blue’s characters', () => {
       expect(lineAt(id, unit, gate)).toBe(to)
     },
   )
+
+  // A cover alone tells that he left; the anime's steps skip it.
+  it('retire Hatchan at chapter 183, for chapter readers alone', () => {
+    const seller = 'Takoyaki seller at Sabaody'
+
+    expect(lineAt('hatchan', 'chapter', 182)).toBe(OFFICER)
+    expect(lineAt('hatchan', 'chapter', 183)).toBe('Left the pirate life')
+    expect(lineAt('hatchan', 'chapter', 491)).toBe('Left the pirate life')
+    expect(lineAt('hatchan', 'chapter', 492)).toBe(seller)
+    expect(lineAt('hatchan', 'episode', 385)).toBe(OFFICER)
+    expect(lineAt('hatchan', 'episode', 386)).toBe(seller)
+  })
 })

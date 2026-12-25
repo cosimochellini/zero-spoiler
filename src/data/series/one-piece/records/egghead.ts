@@ -1259,8 +1259,9 @@ export const egghead: OnePieceSaga = {
             en: 'Marines, commander',
           },
         },
-        // SWORD lands on Hachinosu in chapter 1080 (p. 13), which episode
-        // 1114 adapts.
+        // Chapter 1061 already says SWORD, but episode 1090's synopsis does not:
+        // the later gate, when it lands on Hachinosu in chapter 1080 (p. 13),
+        // which episode 1114 adapts.
         {
           episode: 1114,
           chapter: 1080,
@@ -1292,8 +1293,9 @@ export const egghead: OnePieceSaga = {
           factions: ['marines'],
           value: { it: 'Marina, contrammiraglio', en: 'Marines, rear admiral' },
         },
-        // SWORD lands on Hachinosu in chapter 1080 (p. 13), which episode
-        // 1114 adapts.
+        // Chapter 1061 already says SWORD, but episode 1090's synopsis does not:
+        // the later gate, when it lands on Hachinosu in chapter 1080 (p. 13),
+        // which episode 1114 adapts.
         {
           episode: 1114,
           chapter: 1080,

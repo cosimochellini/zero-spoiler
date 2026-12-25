@@ -12,7 +12,8 @@ was viewed. A synopsis seldom gives the exact words.
 - Buggy's Delivery is filed, though it lives only from 752 / 803 to 1086 / 1058.
 - The Baratie stays a place, not a faction.
 - Buggy and his crew are in both the Cross Guild and the Buggy Pirates, from
-  1083 / 1056 for him and 1086 / 1058 for them. Mr. 3 is #2010's.
+  1083 / 1056 for him and 1086 / 1058 for them. His company folds into the Guild
+  at 1086 / 1058, for all of them. Mr. 3 is #2010's.
 - Nami has a step of her own at 37 / 81. Nothing points at her time with Arlong
   before 31 / 71.
 - `sword` is tagged here on X Drake, Kujaku, Hibari and Prince Grus, whose texts
@@ -93,7 +94,7 @@ inventory. The factions filed before list only whom this issue adds.
 | ------- | -------------: | --------------: | -------------: | --------------: |
 | Arlong  |             31 |             387 |             71 |             492 |
 | Nami    |             31 |              37 |             71 |              81 |
-| Hatchan |             31 |             386 |             74 |             492 |
+| Hatchan |             31 |             386 |             74 |             183 |
 | Chew    |             33 |             387 |             75 |             492 |
 | Kuroobi |             36 |             387 |             75 |             492 |
 | Momoo   |             38 |             524 |             82 |             605 |
@@ -108,7 +109,7 @@ inventory. The factions filed before list only whom this issue adds.
 
 | Member | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | ------ | -------------: | --------------: | -------------: | --------------: |
-| Buggy  |            752 |            1083 |            803 |            1056 |
+| Buggy  |            752 |            1086 |            803 |            1058 |
 | Alvida |            752 |            1086 |            803 |            1058 |
 | Mohji  |            752 |            1086 |            803 |            1058 |
 | Cabaji |            752 |            1086 |            803 |            1058 |
@@ -174,12 +175,15 @@ Pirates at 1083 / 1056.
   in it before; the synopses of
   [Episode 957](https://onepiece.fandom.com/index.php?oldid=2050518) and
   [Episode 1090](https://onepiece.fandom.com/index.php?oldid=2070683) do not say
-  so.
+  so. The later gate is kept, for Hibari and Prince Grus too.
 - **Kuro, Buchi and Sham** stay current. Luffy throws the beaten Kuro to his
   crew, who run for the ship
   ([Chapter 40](https://onepiece.fandom.com/index.php?oldid=1947172)), and no
   page read shows any of them leave.
-- **Hatchan** leaves at 386 / 492.
+- **Hatchan** leaves at chapter 183, on whose cover he gives up his pirate days
+  ([Chapter 183](https://onepiece.fandom.com/index.php?oldid=2119151)); the
+  anime does not tell it, so an episode reader learns it at 386. He sells
+  takoyaki from 386 / 492:
   [Chapter 491](https://onepiece.fandom.com/index.php?oldid=2124796) tells of
   Camie's friend without saying who he is; the crew recognises him in
   [Chapter 492](https://onepiece.fandom.com/index.php?oldid=2136754).
@@ -261,16 +265,17 @@ SWORD's page alone, at 957–1112 / 956–1079, and never counted on the Marines
 - Gin: "Krieg Pirates" at 22 / 50; battle commander at 59, which was at 69.
 - Don Krieg: "Krieg Pirates, admiral; defeated, fled" at 29 / 67.
 - Chew and Kuroobi: "Defeated, under Marine arrest" at 387 / 492.
-- Buggy: his company from 752 / 803, and his crew beside the Cross Guild from
-  1083 / 1056. Alvida, Mohji, Cabaji and Richie: both steps.
+- Buggy: his company from 752 / 803 to 1086 / 1058, and his crew beside the
+  Cross Guild from 1083 / 1056. Alvida, Mohji, Cabaji and Richie: both steps.
 - Koby and Helmeppo: their new ranks at 879 / 903
   ([Chapter 903](https://onepiece.fandom.com/index.php?oldid=2126889)); they
-  were at 880.
+  were at 880. Helmeppo's story "Lieutenant commander" moves with them.
+  Charlotte Linlin's story at episode 946 is pinned at chapter 947.
 - Helmeppo: a Marine at chapter 83, as his role says, and SWORD at 1114 / 1080.
 - Kuro: "Black Cat Pirates; defeated, fled" at 17 / 40. The three children's
   crew is disbanded at 17 / 40.
-- Hatchan: seller at Sabaody, and captured, at 386 / 492. Momoo: free at 524
-  / 605.
+- Hatchan: "Left the pirate life" for chapter readers at 183; seller at Sabaody,
+  and captured, at 386 / 492. Momoo: free at 524 / 605.
 - Ninjin, Piiman and Tamanegi: their role is "Children who play at pirates". It
   repeated their crew's name.
 - Sanji's story of the rock: "Zeff's crew", and one text per medium, at episode

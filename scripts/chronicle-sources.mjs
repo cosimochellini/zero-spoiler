@@ -1637,7 +1637,7 @@ export const CHRONICLE_SOURCES = {
     },
     '946': {
       source: 'https://onepiece.fandom.com/wiki/Episode_946',
-      note: "Matches the issue's candidate exactly. Queen's dive-bomb strike to Big Mom's head at the quarry, after the failed oshiruko search and the chase through the Prisoner Mines, restores her memory within 946. Second pass: the story originally opened with her fall from Onigashima as the cause of her amnesia, but per the Wano Country Arc summary she lost her memory falling into the sea when King's attack sent the Queen Mama Chanter down before it ever reached Wano — corrected to match.",
+      note: "Matches the issue's candidate exactly. Queen's dive-bomb strike to Big Mom's head at the quarry, after the failed oshiruko search and the chase through the Prisoner Mines, restores her memory within 946. Second pass: the story originally opened with her fall from Onigashima as the cause of her amnesia, but per the Wano Country Arc summary she lost her memory falling into the sea when King's attack sent the Queen Mama Chanter down before it ever reached Wano — corrected to match. Chapter: 947, where Queen lands on her and her memory returns; the hunt for the oshiruko starts in 946.",
     },
     '1067:1040': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1067',
@@ -1921,7 +1921,7 @@ export const CHRONICLE_SOURCES = {
     },
     879: {
       source: 'https://onepiece.fandom.com/wiki/Episode_879',
-      note: 'Episode 879 and chapter 903: Koby is not given his rank, which opens at episode 880. Escorting the Dressrosa and Prodence ships, Koby deflects the submarine’s torpedo, Helmeppo has taken out the pirates, the royals thank a humble Koby, Rebecca hands him the paper with Luffy on it, and she sees through him: the chapter has her ask whether he is a fan, the episode whether they are friends, so the story says only that she asks about him and Luffy. The flashback to Alvida’s ship in the episode is left out. https://onepiece.fandom.com/wiki/Chapter_903',
+      note: 'Episode 879 and chapter 903: the story does not give Koby’s rank, which opens at this pair since #2009. Escorting the Dressrosa and Prodence ships, Koby deflects the submarine’s torpedo, Helmeppo has taken out the pirates, the royals thank a humble Koby, Rebecca hands him the paper with Luffy on it, and she sees through him: the chapter has her ask whether he is a fan, the episode whether they are friends, so the story says only that she asks about him and Luffy. The flashback to Alvida’s ship in the episode is left out. https://onepiece.fandom.com/wiki/Chapter_903',
     },
     1122: {
       source: 'https://onepiece.fandom.com/wiki/Koby',
@@ -4256,9 +4256,9 @@ export const CHRONICLE_SOURCES = {
       source: 'https://onepiece.fandom.com/wiki/Episode_315',
       note: 'Helmeppo History, Qref name=c432 and chap=433 ep=315: he and Koby attack Zoro and Luffy at Water Seven and are beaten; Luffy and Zoro do not know who Helmeppo is until he reminds them; the two promise to meet Luffy again in the New World, stronger. History (cover 102-119): Garp took both to Marine Headquarters to train them. Chapter: 433. Verifier (#2150): Koby has to tell Luffy who he is too (Chapter_432).',
     },
-    880: {
-      source: 'https://onepiece.fandom.com/wiki/Episode_880',
-      note: 'Added after the verifier (#2150): his lieutenant commander step at 880. Chapter_903: on the way to the Levely the Dressrosa and Prodence ships are attacked by a submarine holding Princess Komane; Captain Koby deflects the torpedo and Lieutenant Commander Helmeppo has beaten the pirates; the royals thank them. Episode_879 tells the same rescue; the story is filed at 880, with the rank step, the later of the two. Komane is not a record and stays a princess. Verifier pass 3: only Koby is thanked. Chapter: 905, not 903: the story names Lieutenant Commander Helmeppo and Captain Koby, and both rank steps are filed at episode 880 without a chapter, so they open at 905, the chapter episode 880 derives. A later gate, and no anchor moves.',
+    879: {
+      source: 'https://onepiece.fandom.com/wiki/Episode_879',
+      note: 'Added after the verifier (#2150). Chapter_903: on the way to the Levely the Dressrosa and Prodence ships are attacked by a submarine holding Princess Komane; Captain Koby deflects the torpedo and Lieutenant Commander Helmeppo has beaten the pirates; the royals thank them. Episode_879 tells the same rescue. Komane is not a record and stays a princess. Verifier pass 3: only Koby is thanked. Filed at 879/903 since #2009, with both rank steps; it was at 880/905.',
     },
   },
   'morgan': {

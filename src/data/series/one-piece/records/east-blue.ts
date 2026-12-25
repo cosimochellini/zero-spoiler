@@ -1428,8 +1428,9 @@ export const eastBlue: OnePieceSaga = {
             en: 'Marines, lieutenant commander',
           },
         },
-        // SWORD lands on Hachinosu in chapter 1080, which episode 1114 adapts, the
-        // pair of Hibari and Prince Grus.
+        // Chapter 1061 already says it, but episode 1090's synopsis does not, so
+        // the step waits for SWORD's landing on Hachinosu, chapter 1080 and
+        // episode 1114, as Hibari's and Prince Grus's do.
         {
           episode: 1114,
           chapter: 1080,
@@ -1735,7 +1736,7 @@ export const eastBlue: OnePieceSaga = {
           factions: ['buggy-pirates', 'warlords', 'buggys-delivery'],
           value: {
             it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; Flotta dei Sette',
-            en: 'Buggy Pirates, captain; Buggy’s Delivery, president; Seven Warlords',
+            en: 'Buggy Pirates, captain; Buggy’s Delivery, chairman; Seven Warlords',
           },
         },
         // The Warlord system is abolished at 957 (chapter 956).
@@ -1745,7 +1746,7 @@ export const eastBlue: OnePieceSaga = {
           factions: ['buggy-pirates', 'buggys-delivery'],
           value: {
             it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; ex membro della Flotta dei Sette',
-            en: 'Buggy Pirates, captain; Buggy’s Delivery, president; former Warlord',
+            en: 'Buggy Pirates, captain; Buggy’s Delivery, chairman; former Warlord',
           },
         },
         // Named one of the new Four Emperors at 1080 (chapter 1053), and put
@@ -1756,12 +1757,28 @@ export const eastBlue: OnePieceSaga = {
           factions: ['buggy-pirates', 'buggys-delivery', 'emperors'],
           value: {
             it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; Imperatore',
-            en: 'Buggy Pirates, captain; Buggy’s Delivery, president; Emperor',
+            en: 'Buggy Pirates, captain; Buggy’s Delivery, chairman; Emperor',
           },
         },
         {
           episode: 1083,
           chapter: 1056,
+          factions: [
+            'cross-guild',
+            'buggy-pirates',
+            'buggys-delivery',
+            'emperors',
+          ],
+          value: {
+            it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; Cross Guild; Imperatore',
+            en: 'Buggy Pirates, captain; Buggy’s Delivery, chairman; Cross Guild; Emperor',
+          },
+        },
+        // The Guild takes his company for his debts, in chapter 1058 and
+        // episode 1086.
+        {
+          episode: 1086,
+          chapter: 1058,
           factions: ['cross-guild', 'buggy-pirates', 'emperors'],
           value: {
             it: 'Pirati di Bagy, capitano; Cross Guild; Imperatore',
@@ -2884,6 +2901,17 @@ export const eastBlue: OnePieceSaga = {
           chapter: 74,
           factions: ['arlong-pirates'],
           value: ARLONG_OFFICER,
+        },
+        // The cover of chapter 183, which the anime does not adapt: he leaves his
+        // pirate days behind.
+        {
+          episode: 111,
+          chapter: 183,
+          source: 'chapter',
+          value: {
+            it: 'Ha lasciato la vita da pirata',
+            en: 'Left the pirate life',
+          },
         },
         // No arrest entry: at 387 (chapter 492) he says the Marines took the
         // crew and he got away.

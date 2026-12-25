@@ -3303,8 +3303,8 @@ export const eastBlueChronicles = {
       },
     },
     {
-      episode: 880,
-      chapter: 905,
+      episode: 879,
+      chapter: 903,
       value: {
         title: { it: 'Capitano di corvetta', en: 'Lieutenant commander' },
         body: {
