@@ -13202,6 +13202,71 @@ export const season1Chronicles = {
         en: 'Bran remembers the horror tales of the Nightfort, but [[meera-reed|Meera]] and [[jojen-reed|Jojen]] are not afraid. At night footsteps come up the well. Bran wargs into [[hodor|Hodor]] and makes Hodor take up a sword, but only [[samwell-tarly|Sam]] and [[gilly|Gilly]] climb out, with Gilly’s baby. [[coldhands|Coldhands]], they say, brought them to the Black Gate and sent them to find Bran. Sam recognises Bran and swears to keep Bran’s secret. Sam opens the Black Gate for them, and Bran goes on north of the Wall.',
       },
     ),
+    // The sixth stage, beyond the Wall (#1975).
+    inBooks(
+      [51, 276],
+      { it: 'Verso l’ultimo veggente verde', en: 'Toward the last greenseer' },
+      {
+        it: 'Sulla schiena di [[hodor|Hodor]], Bran attraversa la Foresta Stregata con [[meera-reed|Meera]], [[jojen-reed|Jojen]] e la loro guida, [[coldhands|Manifredde]], in cerca del corvo con tre occhi. Bran entra spesso nella mente di [[summer-direwolf|Estate]]. Meera non si fida della loro guida, ma Bran le ricorda che Manifredde ha salvato [[samwell-tarly|Sam]] e [[gilly|Gilly]] dai non morti. Bran chiede a Manifredde perché abbia le mani nere, e Manifredde spiega che in un uomo morto il sangue scende alle mani e ai piedi e lì si rapprende. Bran capisce che i morti vestiti di nero trovati da Estate nel bosco erano confratelli dei Guardiani della notte.',
+        en: 'Riding on [[hodor|Hodor]]’s back, Bran crosses the haunted forest with [[meera-reed|Meera]], [[jojen-reed|Jojen]] and their guide, [[coldhands|Coldhands]], in search of the three-eyed crow. Bran often slips into [[summer-direwolf|Summer]]. Meera does not trust their guide, but Bran reminds her that Coldhands saved [[samwell-tarly|Sam]] and [[gilly|Gilly]] from the dead. Bran asks why Coldhands’ hands are black, and Coldhands explains that once a man is dead his blood runs down to his hands and feet and thickens there. The dead men in black that Summer finds in the woods, Bran understands, were brothers of the Night’s Watch.',
+      },
+    ),
+    inBooks(
+      [56, 285],
+      { it: 'Il trono di radici', en: 'The throne of roots' },
+      {
+        it: 'Sfinito dalla fame e dal freddo, il gruppo sale l’ultima collina verso una grotta, mentre i corvi spronano Bran. Vicino all’ingresso [[hodor|Hodor]] inciampa, e dalla neve sbucano dei morti. Bran cade dalla gerla e viene afferrato, finché [[summer-direwolf|Estate]] non azzanna il non morto e glielo strappa di dosso. Bran entra nella mente di Hodor per combattere, poi qualcuno dà fuoco ai morti. Bran si risveglia nella grotta, e una dei figli della foresta conduce il gruppo sotto le radici e su un pavimento di ossa, mentre [[coldhands|Manifredde]] resta fuori. Su un trono di radici siede un uomo così consunto da sembrare uno scheletro. Non può guarire le gambe di Bran, ma promette che Bran, invece, volerà.',
+        en: 'Weak from hunger and cold, the party climbs the last hill toward a cave, the ravens urging Bran on. Near the entrance [[hodor|Hodor]] trips, and dead men burst out of the snow. Bran tumbles from his basket and is seized, until [[summer-direwolf|Summer]] tears the wight away. Bran slips into Hodor to fight, then someone sets the dead on fire. Bran wakes in the cave, and a child of the forest leads the party down under the roots and across a floor of bones, while [[coldhands|Coldhands]] stays outside. On a throne of roots sits a man so wasted he looks like a skeleton. He cannot heal Bran’s legs, but promises that Bran will fly instead.',
+      },
+    ),
+    inBooks(
+      [52, 306],
+      { it: 'Attraverso l’albero del cuore', en: 'Through the heart tree' },
+      {
+        it: 'Nella grotta Bran riceve un trono di albero-diga tutto suo, accanto al [[three-eyed-crow|corvo con tre occhi]], che gli insegna a entrare nella mente dei corvi e a guardare attraverso gli alberi-diga. Il corvo racconta di essere stato un tempo un lord di nome Brynden, e dice che il passato non si può cambiare. I figli della foresta danno a Bran una pasta di albero-diga, e attraverso l’albero del cuore di Grande Inverno Bran vede suo padre, [[eddard-stark|Eddard]]. Una dei figli della foresta lo avverte di non cercare di richiamare il padre dalla morte. Nel sonno Bran vede ancora: Eddard giovane in preghiera, una bambina e un bambino che si battono con dei rami, antichi lord di Grande Inverno, e una donna dai capelli bianchi che uccide un prigioniero con un falcetto di bronzo.',
+        en: 'In the cave Bran gets a weirwood throne of his own beside the [[three-eyed-crow|three-eyed crow]], who teaches him to slip into ravens and to look through the weirwoods. The crow says he was once a lord named Brynden, and that the past cannot be changed. The children of the forest feed Bran a weirwood paste, and through the heart tree of Winterfell Bran sees his father, [[eddard-stark|Eddard]]. A child of the forest warns Bran not to try to call his father back from death. In his sleep Bran sees more: a young Eddard at prayer, a girl and a boy fighting with branches, old lords of Winterfell, and a white-haired woman killing a captive with a bronze sickle.',
+      },
+    ),
+    onScreen(
+      [52, 306],
+      { it: 'Grande Inverno, anni fa', en: 'Winterfell, years ago' },
+      {
+        it: 'Sotto l’albero il [[three-eyed-crow|Corvo con tre occhi]] mostra a Bran Grande Inverno com’era molti anni prima. Nel cortile un giovane [[rodrik-cassel|ser Rodrik]] addestra il padre di Bran, [[eddard-stark|Ned]], e il fratello minore di Ned, [[benjen-stark|Benjen]]. Bran vede anche la [[old-nan|Vecchia Nan]] e la sorella del padre, oltre a uno stalliere di nome Wylis, che sa parlare ed è [[hodor|Hodor]] da giovane. Bran vorrebbe restare, ma il Corvo lo riporta indietro, avvertendolo che è pericoloso attardarsi nel passato. Tornato nella grotta, Bran prova a chiamare Hodor con quel vecchio nome, ma la risposta è solo “Hodor”.',
+        en: 'Under the tree the [[three-eyed-crow|Three-Eyed Raven]] shows Bran Winterfell as it was long ago. In the yard a young [[rodrik-cassel|Ser Rodrik]] trains Bran’s father, [[eddard-stark|Ned]], and Ned’s little brother, [[benjen-stark|Benjen]]. Bran also sees [[old-nan|Old Nan]] and his father’s sister, and a stableboy named Wylis, who can talk and is a young [[hodor|Hodor]]. Bran wants to stay, but the Raven pulls him out, warning that it is dangerous to linger in the past. Back in the cave Bran tries calling Hodor by that old name, and gets only “Hodor” in reply.',
+      },
+    ),
+    onScreen(
+      [53, 344],
+      { it: 'La torre di Dorne', en: 'The tower in Dorne' },
+      {
+        it: 'Il [[three-eyed-crow|Corvo con tre occhi]] porta Bran davanti a una torre di Dorne, alla fine della ribellione di Robert. Due cavalieri della Guardia reale sbarrano la strada al giovane [[eddard-stark|Ned]] e ai suoi uomini, tra i quali c’è il padre di [[meera-reed|Meera]]. Ned chiede dove sia sua sorella, e i cavalieri sguainano le spade. Ned ne uccide uno, ma l’altro, che secondo il Corvo è uno spadaccino migliore di Ned, lo disarma. Allora il padre di Meera trafigge alla nuca quel cavaliere, e Ned lo finisce. Bran è sconvolto: i racconti parlavano di un duello diverso. Quando una donna urla nella torre, Ned corre dentro, e Bran lo chiama. Ned sembra sentirlo e si volta, ma il Corvo riporta indietro Bran, ricordandogli che il passato non si può cambiare.',
+        en: 'The [[three-eyed-crow|Three-Eyed Raven]] takes Bran to a tower in Dorne at the end of Robert’s Rebellion. Two knights of the Kingsguard bar the way to young [[eddard-stark|Ned]] and his men, among them [[meera-reed|Meera]]’s father. Ned asks where his sister is, and the knights draw their swords. Ned kills one of them, but the other, a better swordsman than Ned by the Raven’s account, disarms him. Then Meera’s father stabs that knight through the back of the neck, and Ned finishes him. Bran is shaken: the tales told it otherwise. When a woman screams in the tower, Ned runs inside, and Bran calls after him. Ned seems to hear and looks back, but the Raven pulls Bran out, reminding him that the past cannot be changed.',
+      },
+    ),
+    onScreen(
+      [55, 344],
+      { it: 'Il segno sul braccio', en: 'The mark on his arm' },
+      {
+        it: 'In una visione il [[three-eyed-crow|Corvo con tre occhi]] mostra a Bran i Figli della Foresta che creano il primo Estraneo, conficcando del vetro di drago nel petto di un prigioniero. Una dei Figli spiega a Bran che erano disperati, in guerra con i Primi Uomini. Quella notte Bran entra nell’albero da solo e cammina tra l’esercito dei morti, finché il [[night-king|Re della Notte]] lo vede e gli afferra il braccio. Il segno guida i morti fino alla grotta. Mentre Bran, in un’ultima visione, guarda il giovane [[eddard-stark|Ned]] lasciare Grande Inverno, [[meera-reed|Meera]] implora Bran di entrare nella mente di [[hodor|Hodor]]. Bran entra contemporaneamente in Hodor e nel giovane Wylis, e Hodor trascina via Bran su una slitta. [[summer-direwolf|Estate]] e il Corvo muoiono nella grotta.',
+        en: 'In a vision the [[three-eyed-crow|Three-Eyed Raven]] shows Bran the Children of the Forest making the first White Walker by driving dragonglass into a captive’s chest. One of the children tells Bran they were desperate, at war with the First Men. That night Bran enters the tree alone and walks among the army of the dead, until the [[night-king|Night King]] sees him and grabs Bran’s arm. The mark leads the dead to the cave. While Bran watches young [[eddard-stark|Ned]] leave Winterfell in one last vision, [[meera-reed|Meera]] begs Bran to slip into [[hodor|Hodor]]. Bran enters Hodor and the young Wylis at once, and Hodor hauls Bran away on a sled. [[summer-direwolf|Summer]] and the Raven die in the cave.',
+      },
+    ),
+    onScreen(
+      [56, 344],
+      { it: 'Il cavaliere incappucciato', en: 'The hooded rider' },
+      {
+        it: '[[meera-reed|Meera]] trascina Bran nella neve sulla slitta, mentre lui è perso in un fiume di visioni: il Re Folle, le Nozze Rosse, i morti ad Aspra Dimora, i draghi, il Trono di Spade. Bran si risveglia per avvertirla che i morti li hanno trovati, e Meera, sfinita, gli chiede scusa. Un cavaliere incappucciato abbatte i non morti con una catena infuocata e porta via i due. All’accampamento il cavaliere dice che lo ha mandato il [[three-eyed-crow|Corvo con tre occhi]], poi mostra il viso: è [[benjen-stark|Benjen]], lo zio di Bran. Benjen racconta che un Estraneo lo ha trafitto e lasciato a morire, finché i Figli della Foresta non lo hanno salvato. Ora, dice Benjen, sarà Bran il Corvo con tre occhi.',
+        en: '[[meera-reed|Meera]] drags Bran through the snow on the sled while he is lost in a flood of visions: the Mad King, the Red Wedding, the dead at Hardhome, dragons, the Iron Throne. Bran wakes to warn her that the dead have found them, and Meera, exhausted, says she is sorry. A hooded rider cuts down the wights with a flaming chain and carries the two away. At their camp the rider says the [[three-eyed-crow|Three-Eyed Raven]] sent him, then shows his face: he is Bran’s uncle [[benjen-stark|Benjen]]. Benjen explains that a White Walker stabbed him and left him to die, until the Children of the Forest saved him. Now, Benjen says, Bran must be the Three-Eyed Raven.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Di nuovo alla torre', en: 'Back to the tower' },
+      {
+        it: '[[benjen-stark|Benjen]] lascia Bran e [[meera-reed|Meera]] presso un albero-diga in vista della Barriera, la cui magia impedisce ai morti di attraversarla, e Benjen è uno di loro. Meera dubita che Bran sia pronto, ma Bran risponde che, come Corvo con tre occhi, deve esserlo, e posa la mano sull’albero. Bran torna alla torre dove ha combattuto suo padre, e questa volta segue [[eddard-stark|Ned]] all’interno senza chiamarlo. Lì Ned trova la sorella Lyanna, morente in un letto pieno di sangue. Lyanna sussurra qualcosa a Ned e lo implora di proteggere il figlio appena nato, che [[robert-baratheon|Robert]] ucciderebbe se scoprisse chi è. Quando il bambino apre gli occhi, Bran capisce che si tratta di [[jon-snow|Jon]].',
+        en: '[[benjen-stark|Benjen]] leaves Bran and [[meera-reed|Meera]] at a weirwood within sight of the Wall, whose magic keeps the dead from crossing it, Benjen among them. Meera doubts that Bran is ready, but Bran says that as the Three-Eyed Raven he has to be, and lays his hand on the tree. Bran returns to the tower where his father fought, and this time follows [[eddard-stark|Ned]] inside without calling out. There Ned finds his sister Lyanna dying in a bloodied bed. Lyanna whispers to Ned and begs him to protect her newborn son, whom [[robert-baratheon|Robert]] would kill if he learned who the boy is. When the baby opens his eyes, Bran understands that the child is [[jon-snow|Jon]].',
+      },
+    ),
   ],
   'rickon-stark': [
     inBoth(
@@ -13913,6 +13978,47 @@ export const season1Chronicles = {
         en: 'Taken prisoner at Craster’s Keep with [[bran-stark|Bran]] and the Reeds, Hodor is tormented by the mutineers. When brothers of the Watch led by [[jon-snow|Jon]] attack the keep, one of Jon’s men slips into the hut and tries to carry Bran off. Bran wargs into Hodor, and Hodor kills the man. Then Hodor carries Bran away from the keep and back onto the road north with [[meera-reed|Meera]] and [[jojen-reed|Jojen]].',
       },
     ),
+    // The sixth stage, beyond the Wall (#1975).
+    inBooks(
+      [51, 276],
+      { it: 'Un fuoco all’alba', en: 'A fire at dawn' },
+      {
+        it: 'Hodor porta [[bran-stark|Bran]] attraverso la Foresta Stregata dietro a [[coldhands|Manifredde]], insieme a [[meera-reed|Meera]] e [[jojen-reed|Jojen]], verso il corvo con tre occhi. Il gruppo si ripara in un villaggio dei bruti abbandonato, che Bran trova con gli occhi di [[summer-direwolf|Estate]]. Tutti e quattro sono quasi morti di fame, ma Manifredde vieta di accendere il fuoco. Verso l’alba Manifredde torna con un maiale che ha ucciso e permette di accendere un fuoco per arrostirlo.',
+        en: 'Hodor carries [[bran-stark|Bran]] through the haunted forest behind [[coldhands|Coldhands]], with [[meera-reed|Meera]] and [[jojen-reed|Jojen]], toward the three-eyed crow. The party shelters in an abandoned wildling village that Bran finds through [[summer-direwolf|Summer]]’s eyes. All four of them are close to starving, but Coldhands forbids a fire. Near dawn Coldhands brings back a pig he has killed and lets them light one to roast it.',
+      },
+    ),
+    inBooks(
+      [56, 285],
+      { it: 'La caduta nella neve', en: 'The fall in the snow' },
+      {
+        it: 'Hodor porta [[bran-stark|Bran]] su per l’ultima collina dietro a [[coldhands|Manifredde]], vicino a una grotta con un fuoco all’ingresso. Poi Hodor inciampa, e un non morto sbuca dalla neve e afferra Hodor per una gamba. Bran cade dalla gerla mentre Hodor lotta con il morto, e altri morti emergono dalla neve. Bran entra allora nella mente di Hodor e combatte attraverso di lui. Quando i non morti prendono fuoco, una dei figli della foresta conduce il gruppo giù nella grotta, sotto le radici e su un pavimento di ossa, fino a un uomo seduto su un trono di radici.',
+        en: 'Hodor carries [[bran-stark|Bran]] up the last hill behind [[coldhands|Coldhands]], close to a cave with a fire at its mouth. Then Hodor trips, and a wight bursts out of the snow and grabs Hodor by the leg. Bran falls from the basket while Hodor struggles with the dead man, and more of the dead rise from the snow. Bran slips into Hodor and fights through him. Once the wights are burning, a child of the forest takes the party down into the cave, under the roots and across a floor of bones, to a man seated on a throne of roots.',
+      },
+    ),
+    inBooks(
+      [52, 306],
+      { it: 'Le gambe di Bran', en: 'Bran’s legs' },
+      {
+        it: 'Nella grotta [[bran-stark|Bran]] entra spesso nella mente di Hodor per esplorare i passaggi con le gambe di Hodor. Così Bran trova una sala di figli della foresta seduti in nidi di radici di albero-diga, come il [[three-eyed-crow|corvo con tre occhi]]. Quasi tutti sembrano morti, ma quando Hodor si avvicina aprono gli occhi e seguono la torcia, e uno di loro sembra provare a parlare. Quando il corvo è stanco di istruire Bran e lo congeda, Hodor porta il ragazzo a letto.',
+        en: 'In the cave [[bran-stark|Bran]] often slips into Hodor’s skin to roam the passages on Hodor’s legs. Through Hodor, Bran finds a chamber of children of the forest seated in nests of weirwood roots, like the [[three-eyed-crow|three-eyed crow]]. Most of them look dead, but their eyes open and follow the torch as Hodor comes near, and one of them seems to try to speak. When the crow tires of teaching Bran and sends the boy away, Hodor carries Bran to bed.',
+      },
+    ),
+    onScreen(
+      [52, 306],
+      { it: 'Wylis', en: 'Wylis' },
+      {
+        it: 'In una visione di Grande Inverno di molti anni prima, [[bran-stark|Bran]] vede Hodor da giovane, uno stalliere di nome Wylis che parla come chiunque altro. Wylis aiuta la sorella di Ned a scendere da cavallo mentre i giovani [[eddard-stark|Ned]] e [[benjen-stark|Benjen]] si allenano, e la ragazza propone a Benjen di battersi con Wylis quando Ned partirà per il Nido dell’Aquila. Prima che i due possano affrontarsi, la [[old-nan|Vecchia Nan]] richiama Wylis: uno stalliere non deve occuparsi di spade. Tornato nella grotta, Bran chiama Hodor con quel vecchio nome, ma Hodor risponde solo “Hodor”.',
+        en: 'In a vision of Winterfell long ago, [[bran-stark|Bran]] sees Hodor as a young stableboy named Wylis, who speaks like anyone else. Wylis helps Ned’s sister down from her horse while the young [[eddard-stark|Ned]] and [[benjen-stark|Benjen]] spar, and she urges Benjen to take Wylis as a sparring partner once Ned leaves for the Eyrie. Before the two can fight, [[old-nan|Old Nan]] calls Wylis away: a stableboy has no business with swords. Back in the cave Bran calls Hodor by that old name, but Hodor answers only “Hodor”.',
+      },
+    ),
+    onScreen(
+      [55, 344],
+      { it: 'Tenere la porta', en: 'Holding the door' },
+      {
+        it: 'Quando i morti attaccano la grotta, [[meera-reed|Meera]] cerca invano di convincere Hodor, spaventato, a portare via [[bran-stark|Bran]]. Bran, immerso in una visione, sente Meera ed entra contemporaneamente in Hodor, nella grotta, e nel giovane Wylis, nel passato. Guidato da Bran, Hodor trascina Bran lungo un tunnel su una slitta e apre a fatica la porta in fondo. Meera grida a Hodor di tenere la porta, e Hodor la tiene chiusa contro i non morti che lo dilaniano, finché muore, e intanto Meera fugge con Bran. Nella visione Wylis cade in preda a un attacco e ripete le parole di Meera finché non si confondono in “Hodor”.',
+        en: 'When the dead attack the cave, [[meera-reed|Meera]] pleads with the frightened Hodor to carry [[bran-stark|Bran]] out, to no avail. Bran, deep in a vision, hears Meera and slips at once into Hodor in the cave and into the young Wylis of the past. Under Bran’s control Hodor hauls Bran down a tunnel on a sled and forces open the door at its end. Meera shouts at Hodor to hold the door, and Hodor holds it shut while the wights claw at him, until he dies there and Meera gets away with Bran. In the vision Wylis falls in a fit, repeating “hold the door” until the words slur into “Hodor”.',
+      },
+    ),
   ],
   'osha': [
     inBoth(
@@ -14186,6 +14292,39 @@ export const season1Chronicles = {
         en: 'Summer hunts in the wolfswood with [[bran-stark|Bran]] inside him. He finds a wolf pack that has brought down a deer, challenges its leader and forces the pack to submit. As he starts to eat, [[hodor|Hodor]] speaks to Bran and wakes him from the dream. [[jojen-reed|Jojen]] reminds Bran that he and Summer are different beings, and warns him not to spend too long in the wolf’s skin.',
       },
     ),
+    // The sixth stage, beyond the Wall (#1975).
+    inBooks(
+      [51, 276],
+      { it: 'Un nuovo branco', en: 'A new pack' },
+      {
+        it: 'Mentre [[coldhands|Manifredde]] guida il gruppo di [[bran-stark|Bran]] attraverso la Foresta Stregata, Bran entra nella mente di Estate per trovare un villaggio dei bruti abbandonato dove il gruppo può ripararsi. Durante una caccia notturna Estate trova i corpi di cinque uomini vestiti di nero, e i lupi che ci sono arrivati per primi. Estate affronta il capo del branco, nei cui occhi Bran riconosce un metamorfo come lui, e lo vince. Il branco diventa di Estate, che si prende le parti migliori dei morti.',
+        en: 'As [[coldhands|Coldhands]] leads [[bran-stark|Bran]]’s party through the haunted forest, Bran slips into Summer to find an abandoned wildling village where the party can shelter. Hunting by night, Summer comes upon the bodies of five men in black, and upon the wolves that reached them first. Summer faces the leader of the pack, in whose eyes Bran sees a warg like himself, and beats him. The pack becomes Summer’s, and Summer takes the best of the dead men’s flesh.',
+      },
+    ),
+    inBooks(
+      [56, 285],
+      { it: 'Il non morto nella neve', en: 'The wight in the snow' },
+      {
+        it: 'Nell’ultima salita verso la grotta Estate si ferma davanti a un ripido tratto di neve intatta, e [[bran-stark|Bran]], sulla schiena di [[hodor|Hodor]], sente che qualcosa non va. [[coldhands|Manifredde]] continua a salire e Hodor lo segue, finché dalla neve sbucano i non morti. Quando uno dei morti afferra Bran, Estate strappa al non morto un braccio e la gola, e Bran comincia a strisciare verso la grotta. Poi una dei figli della foresta conduce il gruppo all’interno, dove Manifredde non può seguirli.',
+        en: 'On the last climb to the cave Summer stops short at a steep stretch of unbroken snow, and [[bran-stark|Bran]], on [[hodor|Hodor]]’s back, senses that something is wrong. [[coldhands|Coldhands]] keeps climbing and Hodor follows, until wights burst from the snow. When one of the dead seizes Bran, Summer tears off the wight’s arm and throat, and Bran starts to crawl toward the cave. A child of the forest then leads the party inside, where Coldhands cannot follow.',
+      },
+    ),
+    inBooks(
+      [52, 306],
+      { it: 'A caccia con il branco', en: 'Out with the pack' },
+      {
+        it: 'Mentre [[bran-stark|Bran]] si addestra nella grotta, Estate esce a cacciare con il suo branco, scavandosi un passaggio tra i cumuli di neve all’ingresso. Bran entra spesso nella mente di Estate, come entra in quella di [[hodor|Hodor]] per esplorare la grotta. Fuori, la neve ha sepolto quasi tutti i non morti che hanno attaccato il gruppo, ma i morti non se ne sono andati.',
+        en: 'While [[bran-stark|Bran]] trains in the cave, Summer goes out to hunt with his pack, digging a way through the snowdrifts at the cave’s mouth. Bran often slips into Summer, as he slips into [[hodor|Hodor]] to explore the cave. Outside, the snow has buried most of the wights that attacked the party, but they have not gone.',
+      },
+    ),
+    onScreen(
+      [55, 344],
+      { it: 'L’ultima difesa nella grotta', en: 'The last stand in the cave' },
+      {
+        it: 'Estate è rimasto con [[bran-stark|Bran]] nella grotta del [[three-eyed-crow|Corvo con tre occhi]]. Dopo che il [[night-king|Re della Notte]] ha marchiato Bran in una visione, gli Estranei e i morti attaccano la grotta. Estate combatte al fianco dei Figli della Foresta per proteggere [[meera-reed|Meera]] e [[hodor|Hodor]] mentre portano via Bran. Mentre Hodor trascina Bran lungo il tunnel, Estate resta indietro ad attaccare i non morti e viene ucciso.',
+        en: 'Summer has stayed with [[bran-stark|Bran]] in the cave of the [[three-eyed-crow|Three-Eyed Raven]]. After the [[night-king|Night King]] marks Bran in a vision, the White Walkers and the dead attack the cave. Summer fights beside the Children of the Forest to protect [[meera-reed|Meera]] and [[hodor|Hodor]] as they get Bran away. While Hodor drags Bran down the tunnel, Summer stays behind to attack the wights and is killed.',
+      },
+    ),
   ],
   'shaggydog': [
     inBooks(
@@ -14426,6 +14565,26 @@ export const season1Chronicles = {
       {
         it: 'Benjen, ranger dei Guardiani della notte e fratello minore di [[eddard-stark|Eddard Stark]], è partito per una perlustrazione a nord della Barriera, e da allora non è più tornato. Il nipote [[jon-snow|Jon Snow]] resta al Castello Nero, dove si addestra con le altre reclute dei Guardiani. Ora Benjen è dato per disperso al di là della Barriera, e nessuno sa che fine abbia fatto.',
         en: 'Benjen, a ranger of the Night’s Watch and the younger brother of [[eddard-stark|Eddard Stark]], rode out on a ranging north of the Wall, and he has not come back since. His nephew [[jon-snow|Jon Snow]] stays at Castle Black, where he trains with the Watch’s other recruits. Benjen is now counted missing beyond the Wall, and no one knows what has become of him.',
+      },
+    ),
+    // The sixth stage, beyond the Wall (#1975).
+    onScreen(
+      [56, 344],
+      {
+        it: 'Il cavaliere con la catena infuocata',
+        en: 'The rider with the flaming chain',
+      },
+      {
+        it: 'Oltre la Barriera un cavaliere incappucciato compare mentre i morti stanno per raggiungere [[bran-stark|Bran]] e [[meera-reed|Meera]]. Abbatte i non morti con una catena infuocata, fa salire i due sul suo cavallo e si allontana al galoppo. All’accampamento dà da bere a Bran il sangue di un coniglio morto, e dice che lo ha mandato il [[three-eyed-crow|Corvo con tre occhi]]. Poi abbassa cappuccio e sciarpa: è Benjen, lo zio di Bran. Durante la sua ultima spedizione, racconta Benjen, un Estraneo lo ha trafitto con una lama di ghiaccio e lasciato a morire, ma i Figli della Foresta gli hanno impedito di trasformarsi conficcandogli nel petto del vetro di drago. Ora, dice, Bran deve essere il Corvo con tre occhi.',
+        en: 'Beyond the Wall a hooded rider appears as the dead close in on [[bran-stark|Bran]] and [[meera-reed|Meera]]. He cuts the wights down with a flaming chain, pulls the two onto his horse and rides away. At their camp he gives Bran the blood of a dead rabbit to drink, and says the [[three-eyed-crow|Three-Eyed Raven]] sent him. Then he lowers his hood and scarf: he is Bran’s uncle, Benjen. On his last ranging, Benjen explains, a White Walker stabbed him with an ice blade and left him to die, but the Children of the Forest kept him from turning by pushing dragonglass into his chest. Bran, he says, must now be the Three-Eyed Raven.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Fino alla Barriera', en: 'As far as the Wall' },
+      {
+        it: 'Benjen porta [[bran-stark|Bran]] e [[meera-reed|Meera]] presso un albero-diga in vista della Barriera, e non va oltre. Spiega che la Barriera è stata innalzata con incantesimi che impediscono ai morti di attraversarla, e che ormai lui è uno dei morti. Benjen dice che continuerà a combattere per i vivi finché potrà. Bran lo ringrazia, e Benjen si allontana a cavallo.',
+        en: 'Benjen brings [[bran-stark|Bran]] and [[meera-reed|Meera]] to a weirwood within sight of the Wall, and goes no farther. The Wall was raised with spells that keep the dead from crossing it, he explains, and he is one of the dead now. Benjen says he will go on fighting for the living for as long as he can. Bran thanks him, and Benjen rides off.',
       },
     ),
   ],
