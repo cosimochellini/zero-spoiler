@@ -24,6 +24,7 @@ import {
 import { bookmarkAt } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 import { SKYPIEA_FACTIONS } from '~/test/skypieaFactions'
+import { WATER_SEVEN_FACTIONS } from '~/test/waterSevenFactions'
 
 import { factionIndex } from './factions.server'
 
@@ -73,7 +74,11 @@ const FIRST_GATES: FactionGate[] = [
 ]
 
 /** What each saga's characters add, in a table of its own (#2009 to #2019). */
-const SAGAS: SagaFactionPins[] = [EAST_BLUE_FACTIONS, SKYPIEA_FACTIONS]
+const SAGAS: SagaFactionPins[] = [
+  EAST_BLUE_FACTIONS,
+  SKYPIEA_FACTIONS,
+  WATER_SEVEN_FACTIONS,
+]
 
 const GATES = [...FIRST_GATES, ...SAGAS.flatMap(({ gates }) => gates)]
 

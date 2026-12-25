@@ -122,7 +122,13 @@ const MOVED: Moved[] = [
     'Giant Warrior Pirates, freed',
     true,
   ],
-  ['franky', 322, 437, 'Franky Family, boss', 'Straw Hat Pirates'],
+  [
+    'franky',
+    322,
+    437,
+    'Franky Family, boss; once Tom’s apprentice',
+    'Straw Hat Pirates',
+  ],
   ['lola', 370, 476, undefined, 'Rolling Pirates, captain'],
   // #1109: ch 835 p. 19, which ep 797 adapts, shows she is Big Mom's daughter.
   [

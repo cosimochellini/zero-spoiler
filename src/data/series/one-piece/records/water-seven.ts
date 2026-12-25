@@ -35,6 +35,27 @@ const GALLEY_LA_DOCK_ONE = {
   en: 'Galley-La Company, foreman of Dock One',
 }
 
+/**
+ * What Tom's people are now, and what they were in his yard (#2012): the text
+ * of the flashback and of what follows it.
+ */
+const ICEBURG_AND_TOM = {
+  it: 'Galley-La Company, presidente e sindaco di Water Seven; un tempo allievo di Tom',
+  en: 'Galley-La Company, president and mayor of Water Seven; once Tom’s apprentice',
+}
+const FRANKY_AND_TOM = {
+  it: 'Franky Family, capo; un tempo allievo di Tom',
+  en: 'Franky Family, boss; once Tom’s apprentice',
+}
+const KOKORO_AND_TOM = {
+  it: 'Stazione Shift, capostazione del treno del mare; un tempo segretaria di Tom’s Workers',
+  en: 'Shift Station, station master of the sea train; once secretary of Tom’s Workers',
+}
+const YOKOZUNA_AND_TOM = {
+  it: 'Un tempo animale domestico di Tom’s Workers',
+  en: 'Once the pet of Tom’s Workers',
+}
+
 export const waterSeven: OnePieceSaga = {
   name: { it: 'Saga di Water Seven', en: 'Water Seven Saga' },
   entries: [
@@ -743,7 +764,7 @@ export const waterSeven: OnePieceSaga = {
         {
           episode: 208,
           chapter: 307,
-          factions: ['independent'],
+          factions: ['foxy-pirates'],
           value: {
             it: 'Pirati di Foxy, capitano',
             en: 'Foxy Pirates, captain',
@@ -773,7 +794,12 @@ export const waterSeven: OnePieceSaga = {
       },
       status: [{ episode: 208, value: 'alive' }],
       affiliation: [
-        { episode: 208, value: { it: 'Pirati di Foxy', en: 'Foxy Pirates' } },
+        {
+          episode: 208,
+          chapter: 315,
+          factions: ['foxy-pirates'],
+          value: { it: 'Pirati di Foxy', en: 'Foxy Pirates' },
+        },
       ],
     },
     'hamburg': {
@@ -788,7 +814,12 @@ export const waterSeven: OnePieceSaga = {
       },
       status: [{ episode: 208, value: 'alive' }],
       affiliation: [
-        { episode: 208, value: { it: 'Pirati di Foxy', en: 'Foxy Pirates' } },
+        {
+          episode: 208,
+          chapter: 315,
+          factions: ['foxy-pirates'],
+          value: { it: 'Pirati di Foxy', en: 'Foxy Pirates' },
+        },
       ],
     },
     'tonjit': {
@@ -843,6 +874,7 @@ export const waterSeven: OnePieceSaga = {
         {
           episode: 209,
           chapter: 307,
+          factions: ['foxy-pirates'],
           value: { it: 'Pirati di Foxy', en: 'Foxy Pirates' },
         },
       ],
@@ -863,6 +895,7 @@ export const waterSeven: OnePieceSaga = {
         {
           episode: 210,
           chapter: 309,
+          factions: ['foxy-pirates'],
           value: {
             it: 'Pirati di Foxy, Groggy Monsters',
             en: 'Foxy Pirates, Groggy Monsters',
@@ -885,6 +918,8 @@ export const waterSeven: OnePieceSaga = {
       affiliation: [
         {
           episode: 210,
+          chapter: 315,
+          factions: ['foxy-pirates'],
           value: {
             it: 'Pirati di Foxy, Groggy Monsters',
             en: 'Foxy Pirates, Groggy Monsters',
@@ -988,14 +1023,14 @@ export const waterSeven: OnePieceSaga = {
         { episode: 310, chapter: 428, value: 'alive' },
       ],
       affiliation: [
+        // The flashback of the yard, over by then: it runs to 250 / 358.
         {
           episode: 248,
           chapter: 357,
-          value: {
-            it: 'Tom’s Workers, animale domestico',
-            en: 'Tom’s Workers, pet',
-          },
+          factions: ['toms-workers'],
+          value: YOKOZUNA_AND_TOM,
         },
+        { episode: 250, chapter: 358, value: YOKOZUNA_AND_TOM },
       ],
     },
     'iceburg': {
@@ -1037,6 +1072,19 @@ export const waterSeven: OnePieceSaga = {
             en: 'Galley-La Company, president and mayor of Water Seven',
           },
         },
+        // The flashback of Tom’s yard runs to 250 / 358.
+        {
+          episode: 248,
+          chapter: 357,
+          factions: ['galley-la', 'toms-workers'],
+          value: ICEBURG_AND_TOM,
+        },
+        {
+          episode: 250,
+          chapter: 358,
+          factions: ['galley-la'],
+          value: ICEBURG_AND_TOM,
+        },
       ],
     },
     'paulie': {
@@ -1045,7 +1093,19 @@ export const waterSeven: OnePieceSaga = {
       // The introduction box already calls him a foreman at chapter 326,
       // page 17 (Paulie wiki intro Qref). Gambling and clothing complaints
       // follow in chapter 327 and belong in the dated story.
-      role: DOCK_ONE,
+      role: [
+        { episode: 232, chapter: 326, value: DOCK_ONE },
+        // The cover of chapter 488, as his affiliation says.
+        {
+          episode: 375,
+          chapter: 488,
+          source: 'chapter',
+          value: {
+            it: 'Vicepresidente della Galley-La',
+            en: 'Vice president of Galley-La',
+          },
+        },
+      ],
       log: {
         it: 'È un caposquadra del Dock 1, con un sigaro in bocca e gli occhialoni sulla fronte. Inseguito dai creditori, usa le corde per impossessarsi dello Yagara Bull su cui la Franky Family sta portando via le valigie dei Cappello di Paglia.',
         en: 'He is a Dock One foreman with a cigar in his mouth and goggles on his forehead. Chased by creditors, he uses ropes to seize the Yagara Bull on which the Franky Family is carrying off the Straw Hats’ suitcases.',
@@ -1067,6 +1127,17 @@ export const waterSeven: OnePieceSaga = {
           factions: ['galley-la'],
           value: GALLEY_LA_DOCK_ONE,
         },
+        // The cover of chapter 488, which the anime does not adapt.
+        {
+          episode: 375,
+          chapter: 488,
+          source: 'chapter',
+          factions: ['galley-la'],
+          value: {
+            it: 'Galley-La Company, vicepresidente',
+            en: 'Galley-La Company, vice president',
+          },
+        },
       ],
     },
     'kokoro': {
@@ -1084,11 +1155,20 @@ export const waterSeven: OnePieceSaga = {
       affiliation: [
         {
           episode: 229,
+          chapter: 323,
           value: {
             it: 'Stazione Shift, capostazione del treno del mare',
             en: 'Shift Station, station master of the sea train',
           },
         },
+        // The flashback of Tom’s yard runs to 250 / 358.
+        {
+          episode: 248,
+          chapter: 357,
+          factions: ['toms-workers'],
+          value: KOKORO_AND_TOM,
+        },
+        { episode: 250, chapter: 358, value: KOKORO_AND_TOM },
       ],
     },
     'chimney': {
@@ -1105,6 +1185,7 @@ export const waterSeven: OnePieceSaga = {
       affiliation: [
         {
           episode: 229,
+          chapter: 323,
           value: {
             it: 'Stazione Shift, nipote di Kokoro',
             en: 'Shift Station, Kokoro’s granddaughter',
@@ -1325,6 +1406,7 @@ export const waterSeven: OnePieceSaga = {
         {
           episode: 244,
           chapter: 345,
+          factions: ['cp9'],
           value: {
             it: 'Cipher Pol 9, piccione di Rob Lucci',
             en: 'Cipher Pol 9, Rob Lucci’s pigeon',
@@ -1333,6 +1415,7 @@ export const waterSeven: OnePieceSaga = {
         {
           episode: 746,
           chapter: 801,
+          factions: ['cp0'],
           value: {
             it: 'Cipher Pol 0, piccione di Rob Lucci',
             en: 'Cipher Pol 0, Rob Lucci’s pigeon',
@@ -1342,10 +1425,23 @@ export const waterSeven: OnePieceSaga = {
     },
     'kiwi-and-mozu': {
       relationships: waterSevenRelationships['kiwi-and-mozu'],
-      role: {
-        it: 'Sorelle della Franky Family',
-        en: 'Sisters of the Franky Family',
-      },
+      role: [
+        {
+          episode: 265,
+          chapter: 377,
+          value: {
+            it: 'Sorelle della Franky Family',
+            en: 'Sisters of the Franky Family',
+          },
+        },
+        // The cover of chapter 654, as their affiliation says.
+        {
+          episode: 578,
+          chapter: 654,
+          source: 'chapter',
+          value: { it: 'Bariste', en: 'Barkeepers' },
+        },
+      ],
       log: {
         it: 'Sbarcano a Enies Lobby con la Franky Family per riprendersi il capo, con i capelli tagliati a squadra e due katana dalla guardia quadrata. Si muovono spesso insieme, come se una fosse lo specchio dell’altra.',
         en: 'They land on Enies Lobby with the Franky Family to get their boss back, hair cut square and katanas with square guards. They often move together, as if each were the other’s mirror image.',
@@ -1364,16 +1460,44 @@ export const waterSeven: OnePieceSaga = {
         {
           episode: 265,
           chapter: 377,
+          factions: ['franky-family'],
           value: { it: 'Franky Family', en: 'Franky Family' },
+        },
+        // The cover of chapter 654, which the anime does not adapt.
+        {
+          episode: 578,
+          chapter: 654,
+          source: 'chapter',
+          factions: ['independent'],
+          value: {
+            it: 'Vecchio bar di Blueno, bariste; ex membri della Franky Family',
+            en: 'Blueno’s old bar, barkeepers; former members of the Franky Family',
+          },
         },
       ],
     },
     'zambai': {
       relationships: waterSevenRelationships.zambai,
-      role: {
-        it: 'Smantellatore della Franky Family',
-        en: 'Franky Family dismantler',
-      },
+      role: [
+        {
+          episode: 266,
+          chapter: 378,
+          value: {
+            it: 'Smantellatore della Franky Family',
+            en: 'Franky Family dismantler',
+          },
+        },
+        // The cover of chapter 657, as his affiliation says.
+        {
+          episode: 579,
+          chapter: 657,
+          source: 'chapter',
+          value: {
+            it: 'Smantellatore della Galley-La',
+            en: 'Galley-La dismantler',
+          },
+        },
+      ],
       log: {
         it: 'Porta un bazooka ed è ancora fasciato dopo la rissa con i Cappello di Paglia. Mette da parte il rancore e supplica proprio loro di portare con sé la Franky Family, pur di salvare il capo.',
         en: 'He carries a bazooka and is still bandaged from the fight with the Straw Hats. He puts that grudge aside and begs those same pirates to take the Franky Family along, so that they can save their boss.',
@@ -1392,7 +1516,20 @@ export const waterSeven: OnePieceSaga = {
         {
           episode: 266,
           chapter: 378,
+          factions: ['franky-family'],
           value: { it: 'Franky Family', en: 'Franky Family' },
+        },
+        // The cover of chapter 657, which the anime does not adapt: Zambai’s
+        // Company Union.
+        {
+          episode: 579,
+          chapter: 657,
+          source: 'chapter',
+          factions: ['galley-la'],
+          value: {
+            it: 'Galley-La Company; ex membro della Franky Family',
+            en: 'Galley-La Company; former member of the Franky Family',
+          },
         },
       ],
     },
@@ -1415,7 +1552,12 @@ export const waterSeven: OnePieceSaga = {
         { episode: 310, chapter: 428, value: 'alive' },
       ],
       affiliation: [
-        { episode: 233, factions: ['galley-la'], value: GALLEY_LA_DOCK_ONE },
+        {
+          episode: 233,
+          chapter: 328,
+          factions: ['galley-la'],
+          value: GALLEY_LA_DOCK_ONE,
+        },
       ],
     },
     'corgi': {
@@ -1433,6 +1575,8 @@ export const waterSeven: OnePieceSaga = {
       affiliation: [
         {
           episode: 234,
+          chapter: 331,
+          factions: ['world-government'],
           value: {
             it: 'Governo Mondiale, funzionario',
             en: 'World Government, official',
@@ -1440,6 +1584,8 @@ export const waterSeven: OnePieceSaga = {
         },
         {
           episode: 253,
+          chapter: 362,
+          factions: ['world-government'],
           value: {
             it: 'Governo Mondiale, capo della sicurezza sul treno del mare',
             en: 'World Government, head of security aboard the sea train',
@@ -1484,9 +1630,29 @@ export const waterSeven: OnePieceSaga = {
         {
           episode: 235,
           chapter: 329,
+          factions: ['franky-family'],
           value: { it: 'Franky Family, capo', en: 'Franky Family, boss' },
         },
-        { episode: 322, chapter: 437, value: STRAW_HATS },
+        // He tells Lucci to leave the photograph of the yard alone: he grew up
+        // there. The flashback runs to 250 / 358.
+        {
+          episode: 248,
+          chapter: 357,
+          factions: ['franky-family', 'toms-workers'],
+          value: FRANKY_AND_TOM,
+        },
+        {
+          episode: 250,
+          chapter: 358,
+          factions: ['franky-family'],
+          value: FRANKY_AND_TOM,
+        },
+        {
+          episode: 322,
+          chapter: 437,
+          factions: ['straw-hat-pirates'],
+          value: STRAW_HATS,
+        },
       ],
       // Franky says it himself at 385 (chapter 490).
       origin: [
@@ -1522,7 +1688,12 @@ export const waterSeven: OnePieceSaga = {
         { episode: 310, chapter: 428, value: 'alive' },
       ],
       affiliation: [
-        { episode: 238, factions: ['galley-la'], value: GALLEY_LA_DOCK_ONE },
+        {
+          episode: 238,
+          chapter: 337,
+          factions: ['galley-la'],
+          value: GALLEY_LA_DOCK_ONE,
+        },
       ],
     },
     'tom': {
@@ -1542,6 +1713,8 @@ export const waterSeven: OnePieceSaga = {
       affiliation: [
         {
           episode: 248,
+          chapter: 357,
+          factions: ['toms-workers'],
           value: {
             it: 'Tom’s Workers, maestro d’ascia',
             en: 'Tom’s Workers, master shipwright',
@@ -1590,6 +1763,7 @@ export const waterSeven: OnePieceSaga = {
       affiliation: [
         {
           episode: 249,
+          chapter: 360,
           value: { it: 'Cipher Pol N. 5', en: 'Cipher Pol No. 5' },
         },
         // Chief on the call in ch 358 / ep 250, raised to his record's 360.
@@ -1597,9 +1771,10 @@ export const waterSeven: OnePieceSaga = {
         {
           episode: 250,
           chapter: 360,
+          factions: ['cp9'],
           value: { it: 'Cipher Pol 9, capo', en: 'Cipher Pol 9, chief' },
         },
-        { episode: 746, chapter: 801, value: CIPHER_POL_0 },
+        { episode: 746, chapter: 801, factions: ['cp0'], value: CIPHER_POL_0 },
       ],
     },
     'jerry': {
@@ -1614,6 +1789,8 @@ export const waterSeven: OnePieceSaga = {
       affiliation: [
         {
           episode: 253,
+          chapter: 362,
+          factions: ['world-government'],
           value: {
             it: 'Cipher Pol 6, capo della sicurezza dell’ultima carrozza',
             en: 'Cipher Pol 6, head of security in the last car',
@@ -1634,7 +1811,12 @@ export const waterSeven: OnePieceSaga = {
       },
       status: [{ episode: 258, value: 'alive' }],
       affiliation: [
-        { episode: 258, value: { it: 'Cipher Pol 7', en: 'Cipher Pol 7' } },
+        {
+          episode: 258,
+          chapter: 369,
+          factions: ['world-government'],
+          value: { it: 'Cipher Pol 7', en: 'Cipher Pol 7' },
+        },
       ],
       epithet: [{ episode: 258, value: { it: 'Mad Wanze', en: 'Mad Wanze' } }],
     },
@@ -1665,7 +1847,7 @@ export const waterSeven: OnePieceSaga = {
         { episode: 262, chapter: 373, value: 'unknown' },
       ],
       affiliation: [
-        { episode: 259, value: CIPHER_POL_9 },
+        { episode: 259, chapter: 370, factions: ['cp9'], value: CIPHER_POL_9 },
         {
           episode: 262,
           chapter: 373,
@@ -1714,11 +1896,13 @@ export const waterSeven: OnePieceSaga = {
         {
           episode: 261,
           chapter: 371,
+          factions: ['marines'],
           value: { it: 'Marina, capitano', en: 'Marines, captain' },
         },
         {
           episode: 1116,
           chapter: 1082,
+          factions: ['marines'],
           value: { it: 'Marina, viceammiraglio', en: 'Marines, vice admiral' },
         },
       ],
@@ -1815,6 +1999,7 @@ export const waterSeven: OnePieceSaga = {
         {
           episode: 264,
           chapter: 383,
+          factions: ['franky-family'],
           value: { it: 'Franky Family', en: 'Franky Family' },
         },
       ],
@@ -1855,6 +2040,8 @@ export const waterSeven: OnePieceSaga = {
       affiliation: [
         {
           episode: 265,
+          chapter: 385,
+          factions: ['world-government'],
           value: {
             it: 'Enies Lobby, guardiani del cancello per il Governo Mondiale',
             en: 'Enies Lobby, gatekeepers under the World Government',
@@ -1897,6 +2084,7 @@ export const waterSeven: OnePieceSaga = {
         {
           episode: 267,
           chapter: 380,
+          factions: ['world-government'],
           value: {
             it: 'Governo Mondiale, tribunale di Enies Lobby',
             en: 'World Government, Enies Lobby courthouse',
@@ -1983,6 +2171,8 @@ export const waterSeven: OnePieceSaga = {
       affiliation: [
         {
           episode: 275,
+          chapter: 392,
+          factions: ['scholars-of-ohara'],
           value: {
             it: 'Studiosi di Ohara, professore',
             en: 'Scholars of Ohara, professor',
@@ -2011,10 +2201,16 @@ export const waterSeven: OnePieceSaga = {
       affiliation: [
         {
           episode: 276,
-          value: { it: 'Cipher Pol 9, capo', en: 'Cipher Pol 9, chief' },
+          chapter: 394,
+          value: {
+            it: 'Cipher Pol 9, capo vent’anni prima',
+            en: 'Cipher Pol 9, chief twenty years earlier',
+          },
         },
+        // Spandam tells Robin who his father is.
         {
           episode: 301,
+          chapter: 419,
           value: {
             it: 'Cipher Pol 9, ex capo; padre di Spandam',
             en: 'Cipher Pol 9, former chief; Spandam’s father',
@@ -2043,6 +2239,7 @@ export const waterSeven: OnePieceSaga = {
         {
           episode: 276,
           chapter: 393,
+          factions: ['scholars-of-ohara'],
           value: {
             it: 'Studiosi di Ohara, archeologa',
             en: 'Scholars of Ohara, archaeologist',
@@ -2095,11 +2292,14 @@ export const waterSeven: OnePieceSaga = {
       affiliation: [
         {
           episode: 313,
+          chapter: 431,
+          factions: ['marines'],
           value: { it: 'Marina, viceammiraglio', en: 'Marines, vice admiral' },
         },
         {
           episode: 1156,
           chapter: 1126,
+          factions: ['marines'],
           value: {
             it: 'Marina, viceammiraglio, catturato dai Pirati di Barbanera',
             en: 'Marines, vice admiral, captured by the Blackbeard Pirates',
@@ -2148,6 +2348,7 @@ export const waterSeven: OnePieceSaga = {
         {
           episode: 325,
           chapter: 440,
+          factions: ['whitebeard-pirates'],
           value: {
             it: 'Pirati di Barbabianca, comandante della quarta divisione',
             en: 'Whitebeard Pirates, fourth division commander',

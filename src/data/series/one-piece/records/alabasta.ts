@@ -2218,6 +2218,16 @@ export const alabasta: OnePieceSaga = {
             en: 'Left the Straw Hat Pirates',
           },
         },
+        // The flashback of Ohara: the scholars are dead at 278 / 398 (#2012).
+        {
+          episode: 275,
+          chapter: 392,
+          factions: ['independent', 'scholars-of-ohara'],
+          value: {
+            it: 'Ha lasciato i Pirati di Cappello di Paglia; un tempo studiosa di Ohara',
+            en: 'Left the Straw Hat Pirates; once a scholar of Ohara',
+          },
+        },
         // Ch 398 p. 18 / ep 278: she tells Luffy she wants to live.
         {
           episode: 278,
