@@ -6,9 +6,9 @@ import {
   lineAt,
   lineCases,
   linesOf,
+  type LineTimeline,
   pageText,
   textsOf,
-  type Timeline,
 } from '~/test/affiliationLines'
 import { coveredOn, FACTION_UNITS } from '~/test/factionMembers'
 import { bookmarkAt, recordIn } from '~/test/gates'
@@ -25,7 +25,7 @@ import { loadedSeries } from '~/test/series'
 
 const { archive } = loadedSeries('one-piece')
 
-const TIMELINES: Timeline[] = [
+const TIMELINES: LineTimeline[] = [
   [
     'helmeppo',
     'affiliation',

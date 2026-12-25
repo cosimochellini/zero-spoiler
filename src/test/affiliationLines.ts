@@ -21,8 +21,8 @@ export type Stage = [
   italian: string,
   english: string,
 ]
-export type Field = 'affiliation' | 'epithet' | 'role'
-export type Timeline = [id: string, field: Field, stages: Stage[]]
+export type LineField = 'affiliation' | 'epithet' | 'role'
+export type LineTimeline = [id: string, field: LineField, stages: Stage[]]
 
 /** A line kept out of a character's own until its pair of gates. */
 export type Hidden = [
@@ -32,7 +32,7 @@ export type Hidden = [
   said: RegExp,
 ]
 
-interface ToldLine {
+export interface ToldLine {
   gate: number
   text: LocalizedText
 }
@@ -40,7 +40,7 @@ interface ToldLine {
 /** One line of a timeline, from its gate to the last bookmark that keeps it. */
 export interface LineCase extends ToldLine {
   before: LocalizedText | undefined
-  field: Field
+  field: LineField
   id: string
   unit: FactionUnit
   until: number
@@ -72,7 +72,7 @@ function told(stages: Stage[], unit: FactionUnit): ToldLine[] {
 }
 
 /** Each line of each timeline, in the media that tell it. */
-export function lineCases(timelines: Timeline[]): LineCase[] {
+export function lineCases(timelines: LineTimeline[]): LineCase[] {
   return timelines.flatMap(([id, field, stages]) =>
     FACTION_UNITS.flatMap((unit) =>
       told(stages, unit).map(({ gate, text }, index, all) => ({
