@@ -1,6 +1,11 @@
 import type { Drawings, Redrawings, Stroke } from '~/data/art/stroke'
 import { shadow } from '~/lib/svg/primitives'
 
+import {
+  eastBlueFactionArt,
+  eastBlueFactionRedrawn,
+} from './east-blue.factions'
+
 /** The factions' drawings, one object or emblem each, with no lettering. */
 export const factionArt = {
   // The flag: a skull with its jaw wide open and three stripes across one eye,
@@ -991,6 +996,7 @@ export const factionArt = {
     { d: 'M84 156 L84 188 L100 188 L100 154 M84 170 L100 170' },
     shadow(78, 194, 66),
   ],
+  ...eastBlueFactionArt,
 } satisfies Drawings
 
 /** The back of a uniform shirt with the gull, the word on it left out. */
@@ -1326,4 +1332,5 @@ export const factionRedrawn: Redrawings = {
       ],
     },
   ],
+  ...eastBlueFactionRedrawn,
 }

@@ -62,6 +62,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2138746",
       "contentSha256": "cce1b9e806310f271e4c9846395a1e2f5d43bd0576af88f40c883f75ca893fed"
     },
+    "en-Alvida_Pirates.json": {
+      "locale": "en",
+      "title": "Alvida Pirates",
+      "revision": 2114632,
+      "revisionDate": "2026-04-29T18:39:56Z",
+      "url": "https://onepiece.fandom.com/wiki/Alvida_Pirates",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2114632",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2114632",
+      "contentSha256": "3f2d99187ec6105479973823902b0ffd4385759ee5f709da6652d13419d13fce"
+    },
     "en-Ange-2133491.json": {
       "locale": "en",
       "title": "Ange",
@@ -111,6 +121,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2135431",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2135431",
       "contentSha256": "9f95c3ab3c225e6bb58356f9c4b124c5c8bd6fd9d06033a996cb4258be0eae79"
+    },
+    "en-Arlong_Pirates.json": {
+      "locale": "en",
+      "title": "Arlong Pirates",
+      "revision": 2072523,
+      "revisionDate": "2025-07-15T02:10:13Z",
+      "url": "https://onepiece.fandom.com/wiki/Arlong_Pirates",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2072523",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2072523",
+      "contentSha256": "1900c8fa3d2fb5b064f19b6e39cd5fbf39c872d782b92f3bd17bb14a384edfbd"
     },
     "en-Ashura_Doji.json": {
       "locale": "en",
@@ -322,6 +342,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2135227",
       "contentSha256": "a16f3dcc5eb808a670f85fb62e3c1c8e2a19dd7c069beb164bc3d792f25e11e4"
     },
+    "en-Black_Cat_Pirates.json": {
+      "locale": "en",
+      "title": "Black Cat Pirates",
+      "revision": 2092803,
+      "revisionDate": "2025-12-18T22:20:40Z",
+      "url": "https://onepiece.fandom.com/wiki/Black_Cat_Pirates",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2092803",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2092803",
+      "contentSha256": "54dd12fcf71032fd57bfba5ce9478c01d39acbfc2d557054326f2db3efae941b"
+    },
     "en-Black_Maria.json": {
       "locale": "en",
       "title": "Black Maria",
@@ -481,6 +511,26 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2125959",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2125959",
       "contentSha256": "54032cc5143bad7119bd3eb4ad0e3b37ef85793f67504a996925fc898e8c4299"
+    },
+    "en-Buggy's_Delivery.json": {
+      "locale": "en",
+      "title": "Buggy's Delivery",
+      "revision": 2137790,
+      "revisionDate": "2026-11-15T18:58:18Z",
+      "url": "https://onepiece.fandom.com/wiki/Buggy's_Delivery",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2137790",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2137790",
+      "contentSha256": "3cd69d09750a55a7d7ec95504ef586134e4f4c221906cd56a36cc26ed9d4ea47"
+    },
+    "en-Buggy_and_Alvida_Alliance.json": {
+      "locale": "en",
+      "title": "Buggy and Alvida Alliance",
+      "revision": 2124447,
+      "revisionDate": "2026-07-04T22:53:52Z",
+      "url": "https://onepiece.fandom.com/wiki/Buggy_and_Alvida_Alliance",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2124447",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2124447",
+      "contentSha256": "d7a0c2f7f67b6d51aa7f5c72435ee6436de8cd5c6e510276312d7b7c50f58a2f"
     },
     "en-Buhichuck.json": {
       "locale": "en",
@@ -3822,6 +3872,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2131702",
       "contentSha256": "7463eba2e95b7422b3685f058e19e1a86aff44b171ad4a82d44448ce24fee27c"
     },
+    "en-Chapter_46.json": {
+      "locale": "en",
+      "title": "Chapter 46",
+      "revision": 1947238,
+      "revisionDate": "2023-07-30T14:21:51Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_46",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=1947238",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=1947238",
+      "contentSha256": "91eae77cab9fe003f74669ca676f4d089d7fcd8675fb8f195dfed61449613ba3"
+    },
     "en-Chapter_460.json": {
       "locale": "en",
       "title": "Chapter 460",
@@ -4211,6 +4271,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2115683",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2115683",
       "contentSha256": "e817d5c8d18e9b76a4e93e2cac93a4fef011c78892dbc98d9cab0884901348a6"
+    },
+    "en-Chapter_500.json": {
+      "locale": "en",
+      "title": "Chapter 500",
+      "revision": 2136758,
+      "revisionDate": "2026-10-31T19:37:26Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_500",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2136758",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2136758",
+      "contentSha256": "323fc80b4fbfc175d02cb418fc9d9617d05e2ac2ca03c47520bbbfb095aed47c"
     },
     "en-Chapter_501.r1947285.json": {
       "title": "Chapter 501",
@@ -4741,6 +4811,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2123818",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2123818",
       "contentSha256": "90e2aaaf4a44ca1a0664cc2ee6daec66e89e11ac45d4cd92ad8779a2ec5f9bb0"
+    },
+    "en-Chapter_57.json": {
+      "locale": "en",
+      "title": "Chapter 57",
+      "revision": 2062711,
+      "revisionDate": "2025-05-02T01:03:40Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_57",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2062711",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2062711",
+      "contentSha256": "954119b43221267fe5f04ab5bac22fef6dfd8463dee45e51a15471074d87ac7d"
     },
     "en-Chapter_571-814.json": {
       "locale": "en",
@@ -8331,6 +8411,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2111944",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2111944",
       "contentSha256": "4062edfee8e6701d887c8e1843dcaa824d83569d63c6f9b5b9a42491ec8be802"
+    },
+    "en-Cook_Pirates.json": {
+      "locale": "en",
+      "title": "Cook Pirates",
+      "revision": 2137897,
+      "revisionDate": "2026-11-17T03:58:49Z",
+      "url": "https://onepiece.fandom.com/wiki/Cook_Pirates",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2137897",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2137897",
+      "contentSha256": "b57fae3e0fdd10c3f1c7332739b6f2ad12ecfe917974f963011bc060a05f72a8"
     },
     "en-Coribou.json": {
       "locale": "en",
@@ -16152,6 +16242,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2137168",
       "contentSha256": "49f57402f4a7bfa1cfc176fda825eeb18cc80b15c88558593fe01455add8ba68"
     },
+    "en-Freedom_Fighters.json": {
+      "locale": "en",
+      "title": "Freedom Fighters",
+      "revision": 2132109,
+      "revisionDate": "2026-09-07T23:30:43Z",
+      "url": "https://onepiece.fandom.com/wiki/Freedom_Fighters",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2132109",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2132109",
+      "contentSha256": "2154d15c9e1ce4f03b264f90203c9c84d0f6c8eef8f6b3243f95f5a2d2eaca12"
+    },
     "en-From_the_Decks_of_the_World.json": {
       "locale": "en",
       "title": "From the Decks of the World",
@@ -17051,6 +17151,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2122048",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2122048",
       "contentSha256": "1053fb9c7c03af7ded94a8944505243b9fb4b6a23e08733091b1e8456c6639ea"
+    },
+    "en-Krieg_Pirates.json": {
+      "locale": "en",
+      "title": "Krieg Pirates",
+      "revision": 2114684,
+      "revisionDate": "2026-04-29T19:08:39Z",
+      "url": "https://onepiece.fandom.com/wiki/Krieg_Pirates",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2114684",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2114684",
+      "contentSha256": "3e0c00c65ad1adbe4db6a52b7de1376bd3b98d2c460de8bc1b99ee64a1cdb13f"
     },
     "en-Kujaku-2121705.json": {
       "locale": "en",
@@ -18062,6 +18172,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2134935",
       "contentSha256": "a77268ccd6c9e5d963549dc4de62ef74385f6e3a6a68204f5dcbd379ea310147"
     },
+    "en-Roger_Pirates.json": {
+      "locale": "en",
+      "title": "Roger Pirates",
+      "revision": 2136196,
+      "revisionDate": "2026-10-22T15:21:11Z",
+      "url": "https://onepiece.fandom.com/wiki/Roger_Pirates",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2136196",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2136196",
+      "contentSha256": "6ab7638c8f374c2a83bda721c85e01b05ead7aab59c287adbde7c0bdd48b32b8"
+    },
     "en-Roronoa_Zoro.json": {
       "locale": "en",
       "title": "Roronoa Zoro",
@@ -18171,6 +18291,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2116354",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2116354",
       "contentSha256": "79b1f527a3292b67d5f4050ee217215ceb5285c37af352b6ae965fdf258e4dfc"
+    },
+    "en-SWORD.json": {
+      "locale": "en",
+      "title": "SWORD",
+      "revision": 2141426,
+      "revisionDate": "2026-12-16T03:55:41Z",
+      "url": "https://onepiece.fandom.com/wiki/SWORD",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2141426",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2141426",
+      "contentSha256": "356cf4ab53a94a3b52554bac20aacefda5c4b52b4b5628426791a1bd7ed9d746"
     },
     "en-Sabo.r2127001.json": {
       "locale": "en",
@@ -18582,6 +18712,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2131361",
       "contentSha256": "3470cb1b0829a637aad7a324b276dac23f844073f50c2bd9028a1a1d56e81f48"
     },
+    "en-Sun_Pirates.json": {
+      "locale": "en",
+      "title": "Sun Pirates",
+      "revision": 2117556,
+      "revisionDate": "2026-05-19T03:15:20Z",
+      "url": "https://onepiece.fandom.com/wiki/Sun_Pirates",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2117556",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2117556",
+      "contentSha256": "a6e3ee8a2498db315da11aa8860ec2ad76db497699c870924fe76421fc0cfb8d"
+    },
     "en-Super_Spot-Billed_Duck_Troops.json": {
       "locale": "en",
       "title": "Super Spot-Billed Duck Troops",
@@ -18862,6 +19002,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2122349",
       "contentSha256": "5d4dbb72b4840f44fda31bed45c07c5f7600ee1f599b1d79996e3ebe4554b9f8"
     },
+    "en-Usopp_Pirates.json": {
+      "locale": "en",
+      "title": "Usopp Pirates",
+      "revision": 2127710,
+      "revisionDate": "2026-07-30T05:06:22Z",
+      "url": "https://onepiece.fandom.com/wiki/Usopp_Pirates",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2127710",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2127710",
+      "contentSha256": "70ad8ffcde002af9dcceea351a5c40b14584d0b0a8fd1a851585c307fb24800a"
+    },
     "en-Van_Augur.r2124899.json": {
       "title": "Van Augur",
       "revision": 2124899,
@@ -18971,6 +19121,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2125777",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2125777",
       "contentSha256": "e2bdffe1eef46f9f4c0298a62cedf2f14dadfa4ddd999a6d477dee0977970d7b"
+    },
+    "en-Vinsmoke_Family.json": {
+      "locale": "en",
+      "title": "Vinsmoke Family",
+      "revision": 2136933,
+      "revisionDate": "2026-11-01T23:52:57Z",
+      "url": "https://onepiece.fandom.com/wiki/Vinsmoke_Family",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2136933",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2136933",
+      "contentSha256": "0663b9c802c9ca708257b370c1d77976a34884941d257fcf308775b5d6da38e6"
     },
     "en-Vinsmoke_Ichiji-821.json": {
       "locale": "en",

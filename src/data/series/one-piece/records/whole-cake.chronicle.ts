@@ -115,6 +115,7 @@ export const wholeCakeChronicles = {
     },
     {
       episode: 946,
+      chapter: 947,
       value: {
         title: {
           it: 'Nessun ricordo, una voglia di oshiruko',
