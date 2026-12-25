@@ -1,6 +1,7 @@
 import { byString } from 'sort-es'
 import { describe, expect, it } from 'vitest'
 
+import { factionRedrawn } from '~/data/series/one-piece/art/factions'
 import {
   changesIn,
   countsAt,
@@ -380,7 +381,30 @@ const COUNTS = {
   'knights-of-god': '3/0/0',
 }
 
+/** Where each faction drawn again first shows its emblem (#2007). */
+const REDRAWN = {
+  'red-hair-pirates': [[1081, 1054]],
+  'straw-hat-pirates': [[18, 42]],
+  'world-government': [[278, 398]],
+  'baroque-works': [[95, 159]],
+  'alabasta-kingdom': [[79, 130]],
+  'blackbeard-pirates': [[152, 235]],
+  'revolutionary-army': [[880, 904]],
+  'kozuki-family': [[768, 817]],
+}
+
+const DRAWN_AT = Object.fromEntries(
+  Object.entries(factionRedrawn).map(([id, stages]) => [
+    id,
+    stages.map(({ chapter, episode }) => [episode, chapter]),
+  ]),
+)
+
 describe('the factions of One Piece', () => {
+  it('are drawn again where their emblem is first shown', () => {
+    expect(DRAWN_AT).toStrictEqual(REDRAWN)
+  })
+
   it.each(FACTION_UNITS)(
     'open where each is named, and not one %s before',
     (unit) => {
