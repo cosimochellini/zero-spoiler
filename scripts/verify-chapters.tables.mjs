@@ -53,6 +53,12 @@ export const TITLES = {
     'thriller-bark-victims-association': "Thriller Bark Victim's Association",
     // The Summit War saga's (#2014): the people, on a page of their own.
     'kuja-tribe': 'Kuja',
+    // The Dressrosa saga's (#2016). The brothers have no page of their own: the
+    // elder's dates them. The kingdom is on the island's.
+    'chinjao-family': 'Chinjao Family',
+    'dressrosa-kingdom': 'Dressrosa',
+    'funk-brothers': 'Kelly Funk',
+    'riku-family': 'Riku Family',
   },
   'hunter-x-hunter': {
     'beans': 'Mamen Beans',
@@ -367,6 +373,9 @@ export const CHAPTER_LATE = {
   // #2014: Sengoku names Ace's old crew in chapter 551; the wiki dates the first
   // sight of it, chapter 552.
   'spade-pirates': 551,
+  // #2016: Dagama comes from there in chapter 704; the wiki dates the first
+  // sight of the kingdom, chapter 823.
+  'prodence-kingdom': 704,
 }
 
 /**
@@ -389,6 +398,9 @@ export const EPISODE_KEPT = {
   // #2014: Sengoku names Ace's old crew in episode 460; the wiki dates the first
   // sight of it, episode 461.
   'spade-pirates': 460,
+  // #2016: Dagama comes from there in episode 633 (chapter 704); the wiki dates
+  // the first sight of the kingdom, episode 778.
+  'prodence-kingdom': 633,
   // Momonga's men recall the stories about the crew in episode 410 (chapter
   // 516); the wiki dates the first sight of it, episode 415.
   'kuja-pirates': 410,

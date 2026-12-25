@@ -873,9 +873,11 @@ saga's in `<saga>.factions.ts`, as
 [the Water Seven saga's](content-provenance/one-piece-factions-water-seven.md)
 (#2012),
 [the Thriller Bark saga's](content-provenance/one-piece-factions-thriller-bark.md)
-(#2013) and
+(#2013),
 [the Summit War saga's](content-provenance/one-piece-factions-summit-war.md)
-(#2014). It opens no page until #2008. Filing and opening are separate: a series
+(#2014) and
+[the Dressrosa saga's](content-provenance/one-piece-factions-dressrosa.md)
+(#2016). It opens no page until #2008. Filing and opening are separate: a series
 lists `faction` in its `kinds` with its first record, and
 `features.factionPages` opens `/{series}/{locale}/factions` and
 `/{series}/{locale}/factions/{id}`, the link in the bar, the links from a
@@ -1266,17 +1268,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                     | Count                                                   |
 | ------------------------- | ------------------------------------------------------- |
-| Records                   | 821                                                     |
+| Records                   | 833                                                     |
 | Characters                | 539                                                     |
 | Devil fruits              | 128                                                     |
-| Factions                  | 75                                                      |
+| Factions                  | 87                                                      |
 | Bodies of power           | 15, with 119 seats                                      |
 | Arcs, places, ships       | 34 · 43 · 2                                             |
 | Saga modules              | 12, plus one for the devil fruits                       |
-| Line drawings             | 821, one per record, plus 452 redrawings of 254 records |
+| Line drawings             | 833, one per record, plus 456 redrawings of 258 records |
 | Chronicle stories         | 1924, for 353 characters                                |
-| Dated timelines           | 2964                                                    |
-| Affiliation steps         | 953                                                     |
+| Dated timelines           | 2970                                                    |
+| Affiliation steps         | 980                                                     |
 | Status steps              | 942                                                     |
 | Origins that link a place | 120                                                     |
 | Later visits to places    | 14                                                      |
