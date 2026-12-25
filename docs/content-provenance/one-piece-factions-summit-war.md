@@ -48,13 +48,20 @@ no picture of the wiki: a synopsis seldom gives the exact words.
 | Bluejam Pirates          |     495 |     584 | Bluejam's own gate.                                                               | [Chapter 583](https://onepiece.fandom.com/index.php?oldid=1997856), [Chapter 584](https://onepiece.fandom.com/index.php?oldid=1997857), [Episode 495](https://onepiece.fandom.com/index.php?oldid=2057598), [Bluejam Pirates](https://onepiece.fandom.com/index.php?oldid=2141473)                                                                                                                                                                                                         |
 
 - **The Supernova crews.** Each crew's page, English and Italian, gives chapter
-  498 and episode 392 as its first appearance.
+  498 and episode 392 as its first appearance. An open doubt: no anime page read
+  names the On Air, Hawkins, Fallen Monk, Fire Tank or Bonney Pirates in prose
+  that early. The captains' own lines already name every crew at 392 today, so
+  the pages open there too.
 - **World Nobles.** Hatchan warns of them at 390 / 496 (`nameSaidAt`), and they
   are shown and explained at 391 / 497. The page of Sabaody names them from 390.
+  CP9's text may name them (`FACTIONS_SAID` in `src/data/leaks.test.ts`): the
+  one that does opens at 746 / 801.
 - **Kuja tribe.** Episode 408 and chapter 514 name or show them before anyone of
   theirs is filed.
 - **Spade Pirates.** The wiki gives 461 / 552, the first sight of the crew. It
   is named one point before.
+- **Dadan Family.** Chapter 582 prints the name in its cast list alone. The
+  family's own page cites pages 17 and 18 of it.
 - **Maelstrom Spider Pirates.** Before 481 / 572 the name is Squard's epithet
   alone, and the synopsis of
   [Episode 467](https://onepiece.fandom.com/index.php?oldid=2123937) says
@@ -85,6 +92,16 @@ that, and a hyphen in a fifth. Dictionary capitals are the house's.
 | Maelstrom Spider Pirates | Pirati dell’Aracnovortice | Pirati del Ragno di Mare   | [Pirati dell'Aracnovortice](https://onepiece.fandom.com/it/index.php?oldid=360884) |
 | Dadan Family             | Famiglia Dadan            | —                          | [Famiglia Dadan](https://onepiece.fandom.com/it/index.php?oldid=345658)            |
 | Bluejam Pirates          | Pirati di Bluejam         | —                          | [Pirati di Bluejam](https://onepiece.fandom.com/it/index.php?oldid=322206)         |
+
+The Italian wiki's editors say which of these names Star Comics prints:
+Bellavita Riders (the move of 2019-01-12,
+[267733](https://onepiece.fandom.com/it/index.php?oldid=267733)), Pirati
+Firetank ([344066](https://onepiece.fandom.com/it/index.php?oldid=344066)),
+Pirati On-Air, in volume 51 and the SBS of volume 74
+([286637](https://onepiece.fandom.com/it/index.php?oldid=286637)), and Pirati
+Monaci Corrotti, in volume 51, where two databooks have "eretici"
+([Nomi Star Comics](https://onepiece.fandom.com/it/index.php?oldid=359127)).
+Pirati dell'Aracnovortice stays unconfirmed.
 
 Squard's Italian epithet follows his crew's: "L'Aracnovortice"
 ([Squardo](https://onepiece.fandom.com/it/index.php?oldid=371673)).
@@ -223,6 +240,7 @@ inventory. The factions filed before list only whom this issue adds.
 | Marguerite |            517 |               — |            598 |               — |
 | Sweet Pea  |            518 |               — |            599 |               — |
 | Aphelandra |            518 |               — |            599 |               — |
+| Kikyo      |            518 |               — |              — |               — |
 
 ### Roger Pirates
 
@@ -237,9 +255,11 @@ inventory. The factions filed before list only whom this issue adds.
 | Scratchmen Apoo |            774 |               — |            821 |               — |
 
 Vista, in the Whitebeard Pirates for chapter readers from 561, is in it for
-anime readers too from 462. Kong's line put him in the World Government at 511 /
-594 and nothing tagged it until his seat at 889 / 908. Law, Hawkins, Drake and
-Bege keep the memberships filed before.
+anime readers too from 462. That Tashigi already calls him the fifth division's
+commander there is only a note of the wiki's: the rank stays at 470. Kong's line
+put him in the World Government at 511 / 594 and nothing tagged it until his
+seat at 889 / 908. Law, Hawkins, Drake and Bege keep the memberships filed
+before.
 
 - **Law** is a Warlord from 584 / 659 to 643 / 713 and captain of his crew all
   along ([Chapter 659](https://onepiece.fandom.com/index.php?oldid=2085961),
@@ -254,9 +274,16 @@ Bege keep the memberships filed before.
   [Chapter 929](https://onepiece.fandom.com/index.php?oldid=2024858)). **Drake**
   leaves his at 957 / 956, where his line says Marines and SWORD, as
   [the East Blue inventory](one-piece-factions-east-blue.md) dates it. Nothing
-  before that point says more than "former Marine", as the story does at 498.
-- **Bege** sails under Big Mom from 762 / 812 to 843 / 872, with his men
-  ([Chapter 812](https://onepiece.fandom.com/index.php?oldid=2018460),
+  before that point says more than "former Marine", as the story does at 498. No
+  page tells the crew's end; it closes here because the captain's cover does
+  (#2009).
+- **Bege** sails under Big Mom from 756 / 807, where chapter 807 confirms the
+  tie and episode 756 has him on her crew's ship, to 843 / 872. His men come to
+  Zou with him at 762 / 812. No text, tag or tie of his between the two gates
+  says otherwise
+  ([Chapter 807](https://onepiece.fandom.com/index.php?oldid=2096070),
+  [Episode 756](https://onepiece.fandom.com/index.php?oldid=2132183),
+  [Chapter 812](https://onepiece.fandom.com/index.php?oldid=2018460),
   [Chapter 857](https://onepiece.fandom.com/index.php?oldid=1947676),
   [Fire Tank Pirates](https://onepiece.fandom.com/index.php?oldid=2141527)).
 - **Marguerite, Sweet Pea and Aphelandra** are aboard the empress's ship at 517
@@ -265,10 +292,9 @@ Bege keep the memberships filed before.
   [Chapter 599](https://onepiece.fandom.com/index.php?oldid=2103680),
   [Episode 517](https://onepiece.fandom.com/index.php?oldid=2064958),
   [Episode 518](https://onepiece.fandom.com/index.php?oldid=2011067)). **Kikyo**
-  is aboard in the anime alone, and stays in the tribe. **Nyon** left the crew
-  long ago.
-- **Hancock, Sandersonia and Marigold** are in both, and their text says the
-  crew's.
+  is aboard in the anime alone, as the trivia of episode 518 says, and chapter
+  readers keep her in the tribe. **Nyon** left the crew long ago.
+- **Hancock, Sandersonia and Marigold** are in both, and their text names both.
 - **Ace** is in the Spade Pirates from 460 / 551 to 461 / 552, where the
   flashback has the crew aboard Whitebeard's ship
   ([Chapter 552](https://onepiece.fandom.com/index.php?oldid=2123804),
@@ -333,9 +359,10 @@ Bege keep the memberships filed before.
   too; "Marines, Dr. Vegapunk's bodyguard" from 521 / 601; "In command of the
   Seraphim at Egghead, on Dr. Vegapunk's side" from 1100 / 1069, where it said
   "Marines".
-- Marguerite, Sweet Pea and Aphelandra: "Kuja Pirates; Kuja tribe", and "Kuja
-  pirate" as a role, from the points above. They were warriors of the tribe for
-  good.
+- Marguerite, Sweet Pea, Aphelandra and, in the anime, Kikyo: "Kuja Pirates;
+  Kuja tribe", and "Kuja pirate" as a role, from the points above. They were
+  warriors of the tribe for good.
+- Hancock, Sandersonia and Marigold: "Kuja tribe" after the crew, in every step.
 - Sabo: "Sworn brother of Luffy and Ace" from episode 500, the end of chapter
   585, where his father takes him home
   ([Chapter 585](https://onepiece.fandom.com/index.php?oldid=1947377),
@@ -349,7 +376,11 @@ Bege keep the memberships filed before.
   [Chapter 661](https://onepiece.fandom.com/index.php?oldid=1947462). Magellan:
   vice chief warden, the same, from the cover of
   [Chapter 665](https://onepiece.fandom.com/index.php?oldid=1947466). Role and
-  affiliation both.
+  affiliation both. The sources differ on Domino's new rank: the chapter's cover
+  says "Chief Guard", her page "Head Jailer"
+  ([Domino](https://onepiece.fandom.com/index.php?oldid=2095674)), and the
+  Italian page of the prison "capo carceriere"
+  ([Impel Down](https://onepiece.fandom.com/it/index.php?oldid=368021)).
 - The Italian names of the table above, in the roles, lines and stories of
   Duval, Apoo, Urouge, Bege, Squard, Vito, Gotti and Chiffon.
 
@@ -363,6 +394,8 @@ Bege keep the memberships filed before.
 | Ace, "once captain of the Spade Pirates"          | never     | 460 / 551                    |
 | Marguerite, the Kuja Pirates                      | never     | 517 / 598                    |
 | Sweet Pea and Aphelandra, the Kuja Pirates        | never     | 518 / 599                    |
+| Kikyo, the Kuja Pirates                           | never     | episode 518                  |
+| Bege, Big Mom Pirates                             | 762 / 812 | 756 / 807                    |
 | Hannyabal, chief warden; Domino, head jailer      | never     | chapter 661                  |
 | Magellan, vice chief warden                       | never     | chapter 665                  |
 | Little Oars Jr., "Little Pirates"                 | 466 / 560 | never                        |
@@ -385,35 +418,44 @@ alone; no picture was looked at or copied. All fifteen are graded B: true to the
 text and apart from one another, but never compared with a picture. That is due
 before #2008.
 
-| Faction                  | Object                                                         | Stated by                                                                                                                 | The author's                |
-| ------------------------ | -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | --------------------------- |
-| Heart Pirates            | The emblem of the boiler suits, a smiling face with six arms   | [Heart Pirates](https://onepiece.fandom.com/index.php?oldid=2105292): smiley, protrusions in six directions, on the suits | The arms' length, the rim   |
-| Kid Pirates              | A studded leather belt                                         | [Kid Pirates](https://onepiece.fandom.com/index.php?oldid=2141357): heavy metal looks, leather                            | The belt and its studs      |
-| On Air Pirates           | A gown closed to one side                                      | [On Air Pirates](https://onepiece.fandom.com/index.php?oldid=2004947): clothes after the Manchu qizhuang, two gowns       | The cut                     |
-| Hawkins Pirates          | A dark cloak with a templar cross                              | [Hawkins Pirates](https://onepiece.fandom.com/index.php?oldid=2128686): dark cloaks, the cross on several                 | The cut                     |
-| Drake Pirates            | A fencing sword                                                | [Drake Pirates](https://onepiece.fandom.com/index.php?oldid=2124809): like European fencers and musketeers                | The guard                   |
-| Fallen Monk Pirates      | A ring of beads with two wings: the flag without its face      | [Fallen Monk Pirates](https://onepiece.fandom.com/index.php?oldid=2082668), from the SBS of volume 74                     | The wings' shape            |
-| Fire Tank Pirates        | A felt hat with a band                                         | [Fire Tank Pirates](https://onepiece.fandom.com/index.php?oldid=2141527): suits and fedoras                               | The dents                   |
-| Bonney Pirates           | A stack of emptied plates                                      | [Chapter 498](https://onepiece.fandom.com/index.php?oldid=2081702): she eats everything in sight                          | That the plates are stacked |
-| Rosy Life Riders         | A flying fish with handlebars and saddle                       | [Bellavita Riders](https://onepiece.fandom.com/it/index.php?oldid=352227)                                                 | The fin's size              |
-| World Nobles             | The bubble worn over the head, empty, on the suit              | [World Noble](https://onepiece.fandom.com/index.php?oldid=2141629)                                                        | The collar and seams        |
-| Kuja tribe               | A live snake as a bow, level                                   | [Kuja](https://onepiece.fandom.com/index.php?oldid=2128510), the snake weapons, seen at 409 / 515                         | The bands                   |
-| Spade Pirates            | A playing card with a large spade                              | The name alone                                                                                                            | The cards                   |
-| Maelstrom Spider Pirates | A spider with a spiral for its back, two legs raised: the flag | [Maelstrom Spider Pirates](https://onepiece.fandom.com/index.php?oldid=2124027)                                           | The other six legs          |
-| Dadan Family             | The bandits' hut among the trees                               | [Curly Dadan](https://onepiece.fandom.com/index.php?oldid=2125914): the house on Mount Colubo                             | How it is built             |
-| Bluejam Pirates          | A cutlass                                                      | [Bluejam Pirates](https://onepiece.fandom.com/index.php?oldid=2141473) gives no flag                                      | The whole blade             |
+| Faction                  | Object                                                         | Stated by                                                                                                                                                                                   | The author's                    |
+| ------------------------ | -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------- |
+| Heart Pirates            | The emblem of the boiler suits, a smiling face with six arms   | [Heart Pirates](https://onepiece.fandom.com/index.php?oldid=2105292): smiley, protrusions in six directions, on the suits                                                                   | The arms' length, the rim       |
+| Kid Pirates              | A studded leather belt                                         | [Kid Pirates](https://onepiece.fandom.com/index.php?oldid=2141357): heavy metal looks, leather                                                                                              | The belt and its studs          |
+| On Air Pirates           | A gown closed to one side                                      | [On Air Pirates](https://onepiece.fandom.com/index.php?oldid=2004947): clothes after the Manchu qizhuang, two gowns                                                                         | The cut                         |
+| Hawkins Pirates          | A dark cloak with a templar cross                              | [Hawkins Pirates](https://onepiece.fandom.com/index.php?oldid=2128686): dark cloaks, the cross on several                                                                                   | The cut                         |
+| Drake Pirates            | A wide hat with a long plume                                   | [Drake Pirates](https://onepiece.fandom.com/index.php?oldid=2124809): like European fencers and musketeers                                                                                  | The hat, its plume and its band |
+| Fallen Monk Pirates      | A ring of beads with two wings, both on Urouge at 392 / 498    | [Urouge](https://onepiece.fandom.com/index.php?oldid=2131457); [Fallen Monk Pirates](https://onepiece.fandom.com/index.php?oldid=2082668): the flag repeats them, from the SBS of volume 74 | How they are set together       |
+| Fire Tank Pirates        | A felt hat with a band                                         | [Fire Tank Pirates](https://onepiece.fandom.com/index.php?oldid=2141527): suits and fedoras                                                                                                 | The dents and the band          |
+| Bonney Pirates           | A stack of emptied plates                                      | [Chapter 498](https://onepiece.fandom.com/index.php?oldid=2081702): she eats everything in sight                                                                                            | The plates and their stack      |
+| Rosy Life Riders         | A flying fish with handlebars and saddle                       | [Bellavita Riders](https://onepiece.fandom.com/it/index.php?oldid=352227)                                                                                                                   | The fin's size                  |
+| World Nobles             | The bubble worn over the head, empty, on the suit              | [World Noble](https://onepiece.fandom.com/index.php?oldid=2141629)                                                                                                                          | The collar and seams            |
+| Kuja tribe               | A live snake as a bow, level                                   | [Kuja](https://onepiece.fandom.com/index.php?oldid=2128510), the snake weapons, seen at 409 / 515                                                                                           | The bands                       |
+| Spade Pirates            | A playing card with a large spade                              | The name alone                                                                                                                                                                              | The cards                       |
+| Maelstrom Spider Pirates | A spider with a spiral for its back, two legs raised: the flag | [Maelstrom Spider Pirates](https://onepiece.fandom.com/index.php?oldid=2124027)                                                                                                             | The other six legs              |
+| Dadan Family             | The bandits' hut among the trees                               | [Curly Dadan](https://onepiece.fandom.com/index.php?oldid=2125914): the house on Mount Colubo                                                                                               | The trees, and how it is built  |
+| Bluejam Pirates          | A cutlass                                                      | [Bluejam Pirates](https://onepiece.fandom.com/index.php?oldid=2141473) gives no flag                                                                                                        | The whole blade                 |
 
 - The Fire Tank Pirates' castle is on their flag and points at a power told at
   763 / 812: left out.
 - The Fallen Monk Pirates' flag is known from an SBS, and no page says that it
-  is on screen by 392. Wings and beads are both on Urouge himself at 392.
+  is on screen by 392.
+- The Drake Pirates' page compares them with the Three Musketeers and gives them
+  no garment. Their flag's two fencing swords, on a captain the story later
+  calls something else, say too much: no sword. Their ship first shows after the
+  gate.
+- The Dadan Family's emblem, three mountains over two crossed swords
+  ([Famiglia Dadan](https://onepiece.fandom.com/it/index.php?oldid=345658)), is
+  not drawn.
+- For the Kid Pirates and the Bluejam Pirates no page gives a closer object that
+  is shown by the gate: the flag and ship of the one come undated or later, the
+  ship of the other at 501 / 586.
 
 ## Unverified
 
 - The balloons, captions and spoken lines behind every gate.
 - The covers of chapters 661 and 665, beyond their titles.
-- Whether the Italian edition prints any of the fifteen names as the Italian
-  wiki has them.
+- The Italian edition's names, beyond what the wiki's editors say above.
 - The fifteen drawings: none was compared with a picture. To check before #2008:
   the Heart emblem, the cloaks' cross, the gown, the saddle, the bubble's
   collar, the hut, whether a flag of Bluejam's is ever shown.

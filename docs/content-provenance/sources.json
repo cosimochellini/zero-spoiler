@@ -14092,6 +14092,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2052920",
       "contentSha256": "6201fc66673e89914d1e63d41912e174c666348c7037efcd3c1c3e7e7a8de7a5"
     },
+    "en-Episode_756.json": {
+      "locale": "en",
+      "title": "Episode 756",
+      "revision": 2132183,
+      "revisionDate": "2026-09-09T13:19:57Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_756",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2132183",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2132183",
+      "contentSha256": "f645e10e09035510f6eae182de291818a88f0627fb069876dd9c9a4d25044822"
+    },
     "en-Episode_757-821.json": {
       "locale": "en",
       "title": "Episode 757",

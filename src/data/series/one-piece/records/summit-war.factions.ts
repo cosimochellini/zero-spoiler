@@ -146,8 +146,8 @@ export const SUMMIT_WAR_GROUPS: OnePieceEntity[] = [
     revealedAtChapter: 515,
     name: { it: 'Tribù Kuja', en: 'Kuja tribe' },
     summary: {
-      it: 'Le donne di un’isola della Fascia di Bonaccia dove nessun uomo può mettere piede. Sono guerriere e portano con sé serpenti vivi.',
-      en: 'The women of an island in the Calm Belt where no man may set foot. They are warriors and carry live snakes.',
+      it: 'Le donne di un’isola dove nessun uomo può mettere piede. Sono guerriere e portano con sé serpenti vivi.',
+      en: 'The women of an island where no man may set foot. They are warriors and carry live snakes.',
     },
     visual: { art: 'kuja-tribe', tint: 'teal' },
   },
@@ -198,8 +198,8 @@ export const SUMMIT_WAR_GROUPS: OnePieceEntity[] = [
     revealedAtChapter: 584,
     name: { it: 'Pirati di Bluejam', en: 'Bluejam Pirates' },
     summary: {
-      it: 'La ciurma di Bluejam, un pirata famigerato sull’isola di Rufy. Polchemy era uno dei suoi uomini.',
-      en: 'The crew of Bluejam, a notorious pirate on Luffy’s home island. Porchemy was one of his men.',
+      it: 'La ciurma di Bluejam, un pirata che fa da padrone nella discarica fuori dalle mura. Polchemy era uno dei suoi uomini.',
+      en: 'The crew of Bluejam, a pirate who lords it over the rubbish tip outside the walls. Porchemy was one of his men.',
     },
     visual: { art: 'bluejam-pirates', tint: 'blue' },
   },

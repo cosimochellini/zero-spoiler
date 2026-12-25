@@ -18,10 +18,10 @@ import { loadedSeries } from '~/test/series'
 
 const { archive } = loadedSeries('one-piece')
 
-/** No episode where the anime does not tell the step. */
+/** Null in the medium that does not tell the step. */
 type Stage = [
   episode: null | number,
-  chapter: number,
+  chapter: null | number,
   italian: string,
   english: string,
 ]
@@ -54,14 +54,14 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       [
         410,
         516,
-        'Flotta dei Sette; Pirate Kuja, capitana',
-        'Seven Warlords; Kuja Pirates, captain',
+        'Flotta dei Sette; Pirate Kuja, capitana; Tribù Kuja',
+        'Seven Warlords; Kuja Pirates, captain; Kuja tribe',
       ],
       [
         957,
         956,
-        'Ex membro della Flotta dei Sette; Pirate Kuja',
-        'Former Warlord; Kuja Pirates',
+        'Ex membro della Flotta dei Sette; Pirate Kuja; Tribù Kuja',
+        'Former Warlord; Kuja Pirates; Kuja tribe',
       ],
     ],
   ],
@@ -173,8 +173,8 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
     [
       [392, 498, 'Pirati Firetank, capitano', 'Fire Tank Pirates, captain'],
       [
-        762,
-        812,
+        756,
+        807,
         'Pirati di Big Mom, membro; Pirati Firetank, capitano',
         'Big Mom Pirates, member; Fire Tank Pirates, captain',
       ],
@@ -246,6 +246,24 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
     [
       [409, 515, 'Tribù Kuja, guerriera', 'Kuja tribe, warrior'],
       [518, 599, 'Pirate Kuja; Tribù Kuja', 'Kuja Pirates; Kuja tribe'],
+    ],
+  ],
+  [
+    'boa-sandersonia',
+    'affiliation',
+    [[412, 521, 'Pirate Kuja; Tribù Kuja', 'Kuja Pirates; Kuja tribe']],
+  ],
+  [
+    'boa-marigold',
+    'affiliation',
+    [[412, 521, 'Pirate Kuja; Tribù Kuja', 'Kuja Pirates; Kuja tribe']],
+  ],
+  [
+    'kikyo',
+    'affiliation',
+    [
+      [410, 516, 'Tribù Kuja, guerriera', 'Kuja tribe, warrior'],
+      [518, null, 'Pirate Kuja; Tribù Kuja', 'Kuja Pirates; Kuja tribe'],
     ],
   ],
   [
@@ -427,6 +445,14 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
     [
       [409, 515, 'Guerriera kuja', 'Kuja warrior'],
       [518, 599, 'Pirata kuja', 'Kuja pirate'],
+    ],
+  ],
+  [
+    'kikyo',
+    'role',
+    [
+      [410, 516, 'Guerriera kuja', 'Kuja warrior'],
+      [518, null, 'Pirata kuja', 'Kuja pirate'],
     ],
   ],
   [

@@ -66,8 +66,8 @@ const FACTS = [
     owner: 'capone-bege',
     field: 'affiliation',
     shows: 'Big Mom Pirates, member; Fire Tank Pirates, captain',
-    episode: 762,
-    chapter: 812,
+    episode: 756,
+    chapter: 807,
   },
   {
     owner: 'capone-bege',

@@ -1239,8 +1239,8 @@ export const summitWar: OnePieceSaga = {
           chapter: 516,
           factions: ['warlords', 'kuja-pirates', 'kuja-tribe'],
           value: {
-            it: 'Flotta dei Sette; Pirate Kuja, capitana',
-            en: 'Seven Warlords; Kuja Pirates, captain',
+            it: 'Flotta dei Sette; Pirate Kuja, capitana; Tribù Kuja',
+            en: 'Seven Warlords; Kuja Pirates, captain; Kuja tribe',
           },
         },
         // The Warlord system is abolished at 957 (chapter 956).
@@ -1249,8 +1249,8 @@ export const summitWar: OnePieceSaga = {
           chapter: 956,
           factions: ['kuja-pirates', 'kuja-tribe'],
           value: {
-            it: 'Ex membro della Flotta dei Sette; Pirate Kuja',
-            en: 'Former Warlord; Kuja Pirates',
+            it: 'Ex membro della Flotta dei Sette; Pirate Kuja; Tribù Kuja',
+            en: 'Former Warlord; Kuja Pirates; Kuja tribe',
           },
         },
       ],
@@ -1889,11 +1889,12 @@ export const summitWar: OnePieceSaga = {
             en: 'Fire Tank Pirates, captain',
           },
         },
-        // Chapter 812 (p. 2), episode 762: he comes to Zou with Pekoms, his
-        // own men inside him.
+        // Chapter 807 confirms that he sails with Big Mom, and episode 756
+        // has him aboard her crew's ship, in Nami's account. His own men come
+        // to Zou inside him at 762 / 812.
         {
-          episode: 762,
-          chapter: 812,
+          episode: 756,
+          chapter: 807,
           factions: ['big-mom-pirates', 'fire-tank-pirates'],
           value: {
             it: 'Pirati di Big Mom, membro; Pirati Firetank, capitano',
@@ -2117,7 +2118,7 @@ export const summitWar: OnePieceSaga = {
           episode: 412,
           chapter: 521,
           factions: ['kuja-pirates', 'kuja-tribe'],
-          value: { it: 'Pirate Kuja', en: 'Kuja Pirates' },
+          value: KUJA_CREW,
         },
       ],
       origin: SISTERS_ORIGIN,
@@ -2144,7 +2145,7 @@ export const summitWar: OnePieceSaga = {
           episode: 412,
           chapter: 521,
           factions: ['kuja-pirates', 'kuja-tribe'],
-          value: { it: 'Pirate Kuja', en: 'Kuja Pirates' },
+          value: KUJA_CREW,
         },
       ],
       origin: SISTERS_ORIGIN,
@@ -3350,7 +3351,16 @@ export const summitWar: OnePieceSaga = {
     },
     'kikyo': {
       relationships: summitWarRelationships.kikyo,
-      role: KUJA_WARRIOR_ROLE,
+      role: [
+        { episode: 410, chapter: 516, value: KUJA_WARRIOR_ROLE },
+        // The anime alone puts her aboard the empress's ship, two years later.
+        {
+          episode: 518,
+          chapter: 599,
+          source: 'episode',
+          value: KUJA_CREW_ROLE,
+        },
+      ],
       log: {
         it: 'È fra le guerriere che si accalcano a guardare lo straniero raccolto nella foresta, e non si scompone quando lui allunga un braccio per riprendersi il cappello. Appena l’intruso si sveglia e alza la voce ordina di tendere gli archi: le scuse non la interessano, e la legge dell’isola non ha mai avuto un’eccezione. Vuole finirlo prima che torni la loro sovrana, per risparmiare la punizione alle tre che lo hanno portato al villaggio, e quando lui fugge dal tetto guida l’inseguimento.',
         en: 'She is among the warriors who crowd round the stranger brought in from the forest, and does not flinch when he stretches an arm to take back his hat. The moment the intruder wakes and raises his voice she orders bows drawn: apologies do not interest her, and the island’s law has never had an exception. She wants him finished before their ruler returns, to spare the three who carried him into the village from being punished, and when he escapes through the roof she leads the chase.',
@@ -3362,6 +3372,13 @@ export const summitWar: OnePieceSaga = {
           chapter: 516,
           factions: ['kuja-tribe'],
           value: KUJA_WARRIOR,
+        },
+        {
+          episode: 518,
+          chapter: 599,
+          source: 'episode',
+          factions: ['kuja-pirates', 'kuja-tribe'],
+          value: KUJA_CREW,
         },
       ],
       origin: [

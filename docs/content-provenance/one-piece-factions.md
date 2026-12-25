@@ -121,10 +121,10 @@ its record (`src/data/factions.test.ts`), and no gate of the ranks page moved.
   "Thriller Bark".
 - **Kuja Pirates, kept at 410.** The wiki gives episode 415, the first sight of
   the ship and its flag (chapter 516, p. 9). But Boa Hancock's record opens at
-  410 / 516 and prints "Seven Warlords; Kuja Pirates, captain", tagged, and that
-  episode has the crew argue with the Marines; the men's stories are in the
-  synopsis of chapter 516, which it adapts. In the anime the drawing shows the
-  flag five episodes early.
+  410 / 516 and prints "Seven Warlords; Kuja Pirates, captain; Kuja tribe",
+  tagged, and that episode has the crew argue with the Marines; the men's
+  stories are in the synopsis of chapter 516, which it adapts. In the anime the
+  drawing shows the flag five episodes early.
 - **Punk Hazard laboratory, in doubt.** The label is the archive's. Chapter 659
   and episode 584 both show the laboratory, its men and someone they call
   Master.
@@ -456,8 +456,8 @@ and 0.
 
 ### Kuja Pirates
 
-With five members of [the Summit War saga](one-piece-factions-summit-war.md), at
-the end of the anime 8 current and 0 former; of the manga (chapter 1172) 8
+With six members of [the Summit War saga](one-piece-factions-summit-war.md), at
+the end of the anime 9 current and 0 former; of the manga (chapter 1172) 8
 and 0.
 
 | Member          | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
@@ -475,7 +475,7 @@ and 1.
 | ------------------- | -------------: | --------------: | -------------: | --------------: |
 | Pekoms              |            571 |               — |            653 |               — |
 | Baron Tamago        |            571 |               — |            653 |               — |
-| Capone Bege         |            762 |             843 |            812 |             872 |
+| Capone Bege         |            756 |             843 |            807 |             872 |
 | Charlotte Pudding   |            786 |               — |            831 |               — |
 | Charlotte Linlin    |            786 |               — |            831 |               — |
 | Charlotte Brûlée    |            792 |               — |            834 |               — |

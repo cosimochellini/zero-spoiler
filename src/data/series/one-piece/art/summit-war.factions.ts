@@ -49,7 +49,8 @@ export const summitWarFactionArt = {
   ],
 
   // The Manchu-style gown the crew wears, laid out from the front: a high
-  // collar, a flap that closes to one side, wide sleeves and a long skirt.
+  // collar, a flap that closes to one side, wide sleeves and a long skirt. The
+  // cut is ours.
   'on-air-pirates': [
     {
       d: 'M66 34 L14 52 L20 84 L54 74 L42 172 H118 L106 74 L140 84 L146 52 L94 34',
@@ -96,31 +97,38 @@ export const summitWarFactionArt = {
     shadow(80, 190, 62),
   ],
 
-  // A single fencing sword stood on its point, its guard swept round the
-  // hand: the crew dresses like European fencers and musketeers. The shape of
-  // the guard is ours.
+  // A musketeer's hat, wide in the brim, a long plume sweeping over it: the
+  // crew looks like European fencers, in the manner of the Three Musketeers.
+  // The hat, its plume and its band are ours.
   'drake-pirates': [
-    { d: 'M77 70 L79 182 L80 190 L81 182 L83 70 Z' },
-    { d: 'M80 78 V150', role: 'soft' },
-    { d: 'M46 58 C52 78 108 78 114 58 C106 66 54 66 46 58 Z' },
-    { d: 'M34 62 H126', role: 'soft' },
-    { d: `${circle(31, 62, 4)} ${circle(129, 62, 4)}` },
-    { d: 'M76 62 V26 H84 V62' },
     {
-      d: 'M76 34 L84 30 M76 42 L84 38 M76 50 L84 46 M76 58 L84 54',
-      role: 'soft',
+      d: 'M6 138 C22 122 38 118 50 118 M112 116 C132 118 148 126 154 138 C146 160 112 172 78 170 C44 168 14 156 6 138',
     },
-    { d: circle(80, 18, 8) },
     {
-      d: 'M110 62 C122 44 110 24 88 20 M104 65 C112 48 102 34 84 34',
+      d: 'M50 120 C46 96 50 78 62 74 C76 68 94 70 102 78 C112 88 114 102 112 118',
+    },
+    {
+      d: 'M49 108 C64 120 98 120 113 106 V120 C98 134 64 134 50 122 Z',
       role: 'accent',
     },
-    { d: 'M60 66 l6 5 M70 68 l6 6 M88 68 l5 5 M98 67 l4 4', role: 'ambient' },
-    shadow(80, 194, 24),
+    {
+      d: 'M108 128 C120 104 100 70 72 54 C50 42 30 44 16 58 C8 38 26 16 54 14 C96 12 132 46 132 88 C132 106 124 122 114 130 Z',
+    },
+    { d: 'M112 126 C124 92 98 48 62 34 C46 28 32 32 24 42', role: 'soft' },
+    {
+      d: 'M54 14 L58 24 M80 20 L78 32 M104 36 L98 46 M122 60 L112 66 M131 86 L118 88 M72 54 L74 44 M94 72 L98 62',
+      role: 'soft',
+    },
+    { d: 'M20 142 C40 158 116 164 142 140', role: 'soft' },
+    {
+      d: 'M100 158 L110 146 M112 155 L122 143 M124 151 L133 140',
+      role: 'ambient',
+    },
+    shadow(80, 184, 62),
   ],
 
-  // The marks of the crew's flag without its face: a ring of large prayer
-  // beads and the small pair of wings behind it.
+  // The beads and wings Urouge wears at 392 / 498; the crew's flag, known from
+  // SBS 74, repeats them. How they are set together is ours.
   'fallen-monk-pirates': [
     {
       d: 'M46 78 C34 50 14 42 6 46 C6 56 10 62 16 65 C10 68 10 76 18 80 C14 84 18 92 26 92 C32 94 38 92 42 90',
@@ -163,7 +171,8 @@ export const summitWarFactionArt = {
   ],
 
   // A mafioso's felt hat, pinched at the crown, its band in the crew's
-  // colour. Many of the men wear one with their suits.
+  // colour. Many of the men wear one with their suits. The dents and the band
+  // are ours.
   'fire-tank-pirates': [
     { d: 'M8 122 C22 148 138 148 152 118 C146 112 136 112 124 114' },
     { d: 'M8 122 C8 112 24 110 36 112' },
@@ -186,7 +195,7 @@ export const summitWarFactionArt = {
 
   // The plates her crew's captain has emptied, stacked on the table, the top
   // one askew. The crew is at that meal when it is introduced, in episode 392
-  // (ch. 498).
+  // (ch. 498). The plates and their stack are ours.
   'bonney-pirates': [
     { d: 'M22 62 C34 40 112 28 130 42 C136 56 44 80 22 62 Z', role: 'accent' },
     { d: 'M46 58 C56 46 102 40 110 46 C110 54 62 64 46 58 Z', role: 'soft' },
@@ -324,8 +333,7 @@ export const summitWarFactionArt = {
     shadow(80, 184, 44),
   ],
 
-  // The bandits' hut on Mount Colubo, alone among the trees: planks, a door
-  // and a plain pitched roof. How it is built is ours.
+  // The bandits' hut on Mount Colubo. The trees and how it is built are ours.
   'dadan-family': [
     { d: 'M44 104 V162 H98 V104 M98 162 L134 150 V98' },
     { d: 'M32 108 L70 60 L110 108 Z', role: 'accent' },

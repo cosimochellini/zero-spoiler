@@ -277,7 +277,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
   'big-mom-pirates': [
     ['pekoms', [571], [653]],
     ['baron-tamago', [571], [653]],
-    ['capone-bege', [762, 843], [812, 872]],
+    ['capone-bege', [756, 843], [807, 872]],
     ['charlotte-pudding', [786], [831]],
     ['charlotte-linlin', [786], [831]],
     ['charlotte-brulee', [792], [834]],
