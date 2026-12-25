@@ -270,7 +270,7 @@ export const season6Chronicles = {
       [53, 284],
       { it: 'Il pupillo degli Stark', en: 'Stark’s ward' },
       {
-        it: 'Arnolf Karstark è a Forte Terrore con [[ramsay-snow|Ramsay]] e Hother Umber quando [[big-walder-frey|Big Walder]] e [[little-walder-frey|Little Walder]] portano su dalle segrete un prigioniero distrutto. Ramsay deride l’uomo davanti agli ospiti, e Arnolf riconosce in lui [[theon-greyjoy|Theon]], un tempo pupillo degli Stark. Ramsay dice al prigioniero che sta per partire per la guerra.',
+        it: 'Arnolf Karstark è a Forte Terrore con [[ramsay-snow|Ramsay]] e Hother Umber quando [[big-walder-frey|Grande Walder]] e [[little-walder-frey|Piccolo Walder]] portano su dalle segrete un prigioniero distrutto. Ramsay deride l’uomo davanti agli ospiti, e Arnolf riconosce in lui [[theon-greyjoy|Theon]], un tempo pupillo degli Stark. Ramsay dice al prigioniero che sta per partire per la guerra.',
         en: 'Arnolf Karstark is at the Dreadfort with [[ramsay-snow|Ramsay]] and Hother Umber when [[big-walder-frey|Big Walder]] and [[little-walder-frey|Little Walder]] bring up a broken prisoner from the dungeons. Ramsay taunts the man in front of his guests, and Arnolf recognises him as [[theon-greyjoy|Theon]], once Stark’s ward. Ramsay tells the prisoner that he is riding to war.',
       },
     ),
@@ -348,7 +348,7 @@ export const season6Chronicles = {
       [60, 301],
       { it: 'Una ragazza coraggiosa', en: 'A brave girl' },
       {
-        it: 'Wylla è promessa a [[little-walder-frey|Little Walder Frey]] come parte della pace di Porto Bianco con re Tommen. Quando [[davos-seaworth|Davos]] si presenta nella Corte del Tritone davanti al nonno di Wylla, lord [[wyman-manderly|Wyman Manderly]], Wylla si dice d’accordo con l’appello di Davos a vendicare [[robb-stark|Robb Stark]], rifiuta di sposare Little Walder e ricorda le promesse di fedeltà dei Manderly a Casa Stark, finché la madre non la trascina fuori dalla sala. Più tardi, dopo aver finto l’esecuzione di Davos, Wyman rivela ciò che pensa davvero dei Frey e dice a Davos che Wylla è stata coraggiosa.',
+        it: 'Wylla è promessa a [[little-walder-frey|Piccolo Walder Frey]] come parte della pace di Porto Bianco con re Tommen. Quando [[davos-seaworth|Davos]] si presenta nella Corte del Tritone davanti al nonno di Wylla, lord [[wyman-manderly|Wyman Manderly]], Wylla si dice d’accordo con l’appello di Davos a vendicare [[robb-stark|Robb Stark]], rifiuta di sposare Piccolo Walder e ricorda le promesse di fedeltà dei Manderly a Casa Stark, finché la madre non la trascina fuori dalla sala. Più tardi, dopo aver finto l’esecuzione di Davos, Wyman rivela ciò che pensa davvero dei Frey e dice a Davos che Wylla è stata coraggiosa.',
         en: 'Wylla is betrothed to [[little-walder-frey|Little Walder Frey]] as part of White Harbor’s peace with King Tommen. When [[davos-seaworth|Davos]] comes before her grandfather, Lord [[wyman-manderly|Wyman Manderly]], in the Merman’s Court, Wylla speaks out in agreement with Davos’s call for vengeance for [[robb-stark|Robb Stark]], refuses to marry Little Walder and recalls the Manderlys’ promises of loyalty to House Stark, until her mother drags her from the hall. Later, after faking Davos’s execution, Wyman reveals his true feelings about the Freys and tells Davos that Wylla was brave.',
       },
     ),

@@ -299,45 +299,49 @@ export const THRONES_NAMES_KEPT = {
   'eroeh': 'Eroeh',
   // #1463. Italian Wikipedia names Daisy and Hallyne only in its TV cast
   // list and Alayaya inside Chataya's section; it has no entry for Jacelyn
-  // Bywater, whose name stays as it is until the Mondadori form is checked.
+  // Bywater, whose name is kept by owner ruling (#2111, 2026-12-16). Daisy is
+  // the show's alone.
   'daisy': 'Daisy',
   'hallyne': 'Hallyne',
   'alayaya': 'Alayaya',
   'jacelyn-bywater': 'Jacelyn Bywater',
   // #1464. Italian Wikipedia files Selyse under her maiden name, Florent,
   // and the record keeps the show's; it names Matthos only in the TV cast
-  // list and has no entry for Cortnay Penrose, whose name stays as it is
-  // until the Mondadori form is checked.
+  // list and has no entry for Cortnay Penrose, whose name is kept by owner
+  // ruling (#2111, 2026-12-16).
   'selyse-baratheon': 'Selyse Baratheon',
   'matthos-seaworth': 'Matthos Seaworth',
   'cortnay-penrose': 'Cortnay Penrose',
   // #1465. Italian Wikipedia names Amory Lorch and Polliver only in its TV
   // cast list and Cleos Frey inside Genna Lannister's section; it has no
-  // entry for the Tickler, Chiswyck or Weese, whose names stay as they are
-  // until the dub and Mondadori forms are checked.
+  // entry for Chiswyck or Weese, whose names are kept by owner ruling (#2111,
+  // 2026-12-16). The Tickler is "Messer Sottile" in the same cast list, with
+  // his dubbing actor, and on the Italian Game of Thrones Wiki (#2111).
   'amory-lorch': 'Amory Lorch',
   'polliver': 'Polliver',
   'cleos-frey': 'Cleos Frey',
-  'tickler': 'Tickler',
+  'tickler': 'Messer Sottile',
   'chiswyck': 'Chiswyck',
   'weese': 'Weese',
   // #1466. Italian Wikipedia names Dagmer and Lorren only in its TV cast
   // list, Farlen inside the Starks' servants and Ramsay under his later name
   // (Ramsay Bolton, "nato Snow"); it has no entry for the book-only Wex
-  // Pyke, the two Walder Freys and Donella Hornwood, whose names stay as
-  // they are until the Mondadori forms are checked.
+  // Pyke and Donella Hornwood, whose names are kept by owner ruling (#2111,
+  // 2026-12-16), nor for the two Walder Freys. Theirs and Lorren il Nero are
+  // the Italian Game of Thrones Wiki's forms (owner, 2026-12-25), not checked
+  // against a printed Mondadori edition.
   'dagmer': 'Dagmer',
-  'black-lorren': 'Black Lorren',
+  'black-lorren': 'Lorren il Nero',
   'farlen': 'Farlen',
   'ramsay-snow': 'Ramsay Snow',
   'wex-pyke': 'Wex Pyke',
-  'big-walder-frey': 'Big Walder Frey',
-  'little-walder-frey': 'Little Walder Frey',
+  'big-walder-frey': 'Grande Walder Frey',
+  'little-walder-frey': 'Piccolo Walder Frey',
   'donella-hornwood': 'Donella Hornwood',
   // #1467. No Italian Wikipedia entry: the Italian Game of Thrones Wiki's
-  // Qhorin page keeps Stonesnake, Ebben and Dalbridge as they are, and the
-  // other three book-only rangers' names stay as they are until the
-  // Mondadori forms are checked.
+  // Qhorin page keeps Stonesnake, Ebben and Dalbridge as they are. All six
+  // rangers' names are kept by owner ruling (#2111: 2026-12-16, and 2026-12-25
+  // for Stonesnake), not checked against a printed Mondadori edition.
   'stonesnake': 'Stonesnake',
   'ebben': 'Ebben',
   'dalbridge': 'Dalbridge',

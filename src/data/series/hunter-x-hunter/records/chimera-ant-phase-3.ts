@@ -303,7 +303,24 @@ export const CHIMERA_ANT_PHASE_3: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         it: 'Osserva Gon di nascosto, senza farsi notare, mentre altre formichimere lo attaccano.',
         en: 'Watches Gon from hiding, unnoticed, while other Chimera Ants attack him.',
       },
-      affiliation: [{ episode: 98, chapter: 241, value: CHIMERA_ANTS }],
+      affiliation: [
+        {
+          episode: 98,
+          chapter: 241,
+          factions: ['chimera-ants'],
+          value: CHIMERA_ANTS,
+        },
+        // He tells Gon he means to kill the King, and they shake hands as
+        // partners.
+        {
+          episode: 102,
+          chapter: 242,
+          value: {
+            it: 'Alleato di Gon contro il re',
+            en: 'Gon’s ally against the King',
+          },
+        },
+      ],
       status: [
         { episode: 98, chapter: 241, value: 'alive' },
         { episode: 132, chapter: 308, value: 'captured' },
@@ -319,7 +336,14 @@ export const CHIMERA_ANT_PHASE_3: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         it: 'Pike lo cita durante uno scontro: nemmeno lui, il più forte dei comandanti di divisione, saprebbe spezzare la tela di Pike.',
         en: 'Pike mentions him during a fight: not even he, the strongest of the Squadron Leaders, could break Pike’s web.',
       },
-      affiliation: [{ episode: 97, chapter: 227, value: CHIMERA_ANTS }],
+      affiliation: [
+        {
+          episode: 97,
+          chapter: 227,
+          factions: ['chimera-ants'],
+          value: CHIMERA_ANTS,
+        },
+      ],
       status: [{ episode: 97, chapter: 227, value: 'alive' }],
     },
     flutter: {
@@ -370,7 +394,14 @@ export const CHIMERA_ANT_PHASE_3: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         it: 'Avverte un compagno del pericolo.',
         en: 'Warns an ally of danger.',
       },
-      affiliation: [{ episode: 100, chapter: 235, value: CHIMERA_ANTS }],
+      affiliation: [
+        {
+          episode: 100,
+          chapter: 235,
+          factions: ['chimera-ants'],
+          value: CHIMERA_ANTS,
+        },
+      ],
       // Knov leaves him unconscious in his dimension, chapter 248 /
       // episode 104; the first sign he is dead is his corpse among the
       // Extermination Team, chapter 262 / episode 110.
@@ -403,7 +434,14 @@ export const CHIMERA_ANT_PHASE_3: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         it: 'Combatte contro Shalnark, che lo uccide.',
         en: 'Fights Shalnark, who kills him.',
       },
-      affiliation: [{ episode: 96, chapter: 226, value: CHIMERA_ANTS }],
+      affiliation: [
+        {
+          episode: 96,
+          chapter: 226,
+          factions: ['chimera-ants'],
+          value: CHIMERA_ANTS,
+        },
+      ],
       // Shalnark kills him in the episode that names him, episode 96, so
       // the record opens on his death and keeps its first drawing.
       status: [{ episode: 96, chapter: 226, value: 'deceased' }],
@@ -492,7 +530,14 @@ export const CHIMERA_ANT_PHASE_3: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         it: 'Aiuta due formichimere a prendere di mira Killua.',
         en: 'Helps two Chimera Ants target Killua.',
       },
-      affiliation: [{ episode: 101, chapter: 238, value: CHIMERA_ANTS }],
+      affiliation: [
+        {
+          episode: 101,
+          chapter: 238,
+          factions: ['chimera-ants'],
+          value: CHIMERA_ANTS,
+        },
+      ],
       status: [{ episode: 101, chapter: 238, value: 'alive' }],
     },
     ikalgo: {
@@ -631,7 +676,13 @@ export const CHIMERA_ANT_PHASE_3: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       },
       status: [{ episode: 101, chapter: 238, value: 'alive' }],
       affiliation: [
-        { episode: 101, chapter: 238, source: 'chapter', value: CHIMERA_ANTS },
+        {
+          episode: 101,
+          chapter: 238,
+          source: 'chapter',
+          factions: ['chimera-ants'],
+          value: CHIMERA_ANTS,
+        },
         // He turns on his comrades to save Killua, chapter 241 / episode
         // 101: the anime's first entry, as above.
         {
@@ -686,7 +737,12 @@ export const CHIMERA_ANT_PHASE_3: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       },
       status: [{ episode: 104, chapter: 246, value: 'alive' }],
       affiliation: [
-        { episode: 104, chapter: 246, value: KINGS_SERVICE },
+        {
+          episode: 104,
+          chapter: 246,
+          factions: ['chimera-ants'],
+          value: KINGS_SERVICE,
+        },
         {
           episode: 136,
           chapter: 315,
@@ -730,7 +786,12 @@ export const CHIMERA_ANT_PHASE_3: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       },
       status: [{ episode: 104, chapter: 246, value: 'alive' }],
       affiliation: [
-        { episode: 104, chapter: 246, value: KINGS_SERVICE },
+        {
+          episode: 104,
+          chapter: 246,
+          factions: ['chimera-ants'],
+          value: KINGS_SERVICE,
+        },
         {
           episode: 136,
           chapter: 315,

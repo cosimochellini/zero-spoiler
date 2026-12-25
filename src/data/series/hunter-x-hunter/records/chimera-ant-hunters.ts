@@ -304,10 +304,16 @@ export const CHIMERA_ANT_HUNTERS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       },
       status: [{ episode: 86, chapter: 200, value: 'alive' }],
       affiliation: [
-        { episode: 86, chapter: 200, value: NETERO_TEAM },
+        {
+          episode: 86,
+          chapter: 200,
+          factions: ['hunter-association'],
+          value: NETERO_TEAM,
+        },
         {
           episode: 95,
           chapter: 223,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, squadra di Netero; deve tenere Shawapf lontano dal re con Morau',
             en: 'Hunter Association, Netero’s team; is to keep Shaiapouf away from the King with Morel',
@@ -316,6 +322,7 @@ export const CHIMERA_ANT_HUNTERS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 140,
           chapter: 325,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter; organizza le cure per Gon',
             en: 'Hunter Association; arranges care for Gon',
@@ -437,11 +444,17 @@ export const CHIMERA_ANT_HUNTERS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       },
       status: [{ episode: 86, chapter: 199, value: 'alive' }],
       affiliation: [
-        { episode: 86, chapter: 199, value: NETERO_TEAM },
+        {
+          episode: 86,
+          chapter: 199,
+          factions: ['hunter-association'],
+          value: NETERO_TEAM,
+        },
         // The matchups against the Royal Guards, chapter 223 / episode 95.
         {
           episode: 95,
           chapter: 223,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter, squadra di Netero; deve tenere Shawapf lontano dal re con Nobu',
             en: 'Hunter Association, Netero’s team; is to keep Shaiapouf away from the King with Knov',
@@ -450,6 +463,7 @@ export const CHIMERA_ANT_HUNTERS: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         {
           episode: 140,
           chapter: 325,
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter; organizza le cure per Gon',
             en: 'Hunter Association; arranges care for Gon',

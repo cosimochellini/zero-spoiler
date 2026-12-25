@@ -6,7 +6,6 @@ import { type ReactElement, useCallback } from 'react'
 import { ArcBands } from '~/components/ArcBands'
 import { VisitorBanner } from '~/components/VisitorBanner'
 import { useSeriesT } from '~/i18n/LocaleContext'
-import { readPlain } from '~/lib/plain'
 import {
   PageUnitContext,
   useSeriesParams,
@@ -14,9 +13,9 @@ import {
 import { recordHead } from '~/routes/$locale/-head'
 import { RecordBackLink, SectionNotFound } from '~/routes/$series/$locale/-back'
 import {
-  orNotFound,
   recordArgs,
   requirePage,
+  withBands,
 } from '~/routes/$series/$locale/-found'
 import { recordStyles } from '~/routes/$series/$locale/-record.styles'
 import { loadArc, loadArcBands, loadArcStories } from '~/server/api'
@@ -32,8 +31,7 @@ export const Route = createFileRoute('/$series/$locale/arcs/$id')({
   // apart, drawn at their own point with no bookmark (#2043).
   loader: async (match) => {
     const args = recordArgs(match)
-    const [page, bands] = await Promise.all([loadArc(args), loadArcBands(args)])
-    return { ...orNotFound(page), bands: await readPlain(bands) }
+    return withBands(loadArc(args), loadArcBands(args))
   },
   head: (match) => recordHead(match, 'arcs') ?? {},
   component: ArcPage,
@@ -52,7 +50,7 @@ function ArcPage(): ReactElement {
   const { locale, series } = useSeriesParams()
   const askStories = useServerFn(loadArcStories)
   const loadStories = useCallback(
-    async () => readPlain(await askStories({ data: { id, locale, series } })),
+    async () => askStories({ data: { id, locale, series } }),
     [askStories, id, locale, series],
   )
 
@@ -68,7 +66,7 @@ function ArcPage(): ReactElement {
 
         <VisitorBanner
           slot={detail.slot}
-          toDemo={bands?.demo === true}
+          toDemo={bands?.demo === true ? 'arc' : undefined}
         />
 
         <div>

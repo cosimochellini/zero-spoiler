@@ -9,9 +9,12 @@
 import * as stylex from '@stylexjs/stylex'
 import type { ReactElement } from 'react'
 
-import { CharacterChronicle } from '~/components/CharacterChronicle'
+import {
+  CharacterChronicle,
+  type LoadRest,
+} from '~/components/CharacterChronicle'
 import { useSeriesT } from '~/i18n/LocaleContext'
-import type { CharacterDetail, ChronicleEntry } from '~/lib/view/records'
+import type { CharacterDetail } from '~/lib/view/records'
 import { dossierStyles as styles } from '~/routes/$series/$locale/-record.parts.styles'
 import { settleStyles } from '~/styles/settle'
 
@@ -20,7 +23,7 @@ export interface ChronicleBandProps {
   /** Which band down the page this is, for the settle delay. */
   band: number
   detail: CharacterDetail
-  loadRest?: (() => Promise<ChronicleEntry[]>) | undefined
+  loadRest?: LoadRest
 }
 
 /**

@@ -5158,7 +5158,7 @@ const winterfell2 = {
     type: { en: 'Playmate', it: 'Compagno di giochi' },
     summary: {
       en: 'The other Frey ward, who plays with him and Little Walder.',
-      it: 'L’altro pupillo dei Frey, che gioca con lui e con Little Walder.',
+      it: 'L’altro pupillo dei Frey, che gioca con lui e con Piccolo Walder.',
     },
   },
   riBShaggydog95: {
@@ -5614,7 +5614,7 @@ const winterfell2 = {
     type: { en: 'Ward', it: 'Pupillo' },
     summary: {
       en: 'The ward he scolds for mocking Hodor. Little Walder stays haughty.',
-      it: 'Il pupillo che rimprovera per aver preso in giro Hodor. Little Walder resta altezzoso.',
+      it: 'Il pupillo che rimprovera per aver preso in giro Hodor. Piccolo Walder resta altezzoso.',
     },
   },
   luBTheon124: {
@@ -6006,7 +6006,7 @@ const winterfell2 = {
     type: { en: 'Master', it: 'Padrone' },
     summary: {
       en: 'The boy he belongs to. Shaggydog obeyed him until Little Walder hit Rickon with a stick, and since the bite he is kept in the godswood.',
-      it: 'Il ragazzo a cui appartiene. Cagnaccio gli obbediva finché Little Walder non ha colpito Rickon con un bastone, e dal morso è tenuto nel parco degli dèi.',
+      it: 'Il ragazzo a cui appartiene. Cagnaccio gli obbediva finché Piccolo Walder non ha colpito Rickon con un bastone, e dal morso è tenuto nel parco degli dèi.',
     },
   },
   shBLittle95: {
@@ -11223,7 +11223,7 @@ const riverlands2 = {
     type: { en: 'Debtor', it: 'Debitore' },
     summary: {
       en: 'The man who owes her three deaths. She names the Tickler first, then Ser Amory, whom she needs gone at once.',
-      it: 'L’uomo che le deve tre morti. Nomina per prima il Tickler, poi ser Amory, che le serve fuori gioco subito.',
+      it: 'L’uomo che le deve tre morti. Nomina per primo Messer Sottile, poi ser Amory, che le serve fuori gioco subito.',
     },
   },
   aryTickler: {
@@ -23402,7 +23402,7 @@ const arya4 = {
     type: { en: 'Captor she leaves', it: 'Rapitore che abbandona' },
     summary: {
       en: 'The Hound. At the inn at the crossroads he fights Polliver and the Tickler and is badly wounded. Feverish, he falls from his horse and asks her to kill him. She leaves him and rides on.',
-      it: 'Il Mastino. Alla locanda all’incrocio combatte con Polliver e Tickler e resta gravemente ferito. Con la febbre, cade da cavallo e le chiede di ucciderlo. Lei lo lascia lì e prosegue a cavallo.',
+      it: 'Il Mastino. Alla locanda all’incrocio combatte con Polliver e Messer Sottile e resta gravemente ferito. Con la febbre, cade da cavallo e le chiede di ucciderlo. Lei lo lascia lì e prosegue a cavallo.',
     },
   },
   aryPolliver218: {
@@ -23540,7 +23540,7 @@ const arya4 = {
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
       en: 'One of Gregor’s men, at the inn at the crossroads. He and the Tickler fight Sandor, and Sandor kills Polliver.',
-      it: 'Uno degli uomini di Gregor, alla locanda all’incrocio. Lui e Tickler si battono con Sandor, e Sandor uccide Polliver.',
+      it: 'Uno degli uomini di Gregor, alla locanda all’incrocio. Lui e Messer Sottile si battono con Sandor, e Sandor uccide Polliver.',
     },
   },
   sanTickler218: {
@@ -31041,7 +31041,7 @@ const riverlands5 = {
     type: { en: 'Guide', it: 'Guida' },
     summary: {
       en: 'The guide who leads Podrick and Brienne to the Whispers. Podrick catches Nimble Dick going through Brienne’s saddlebags; at the ruins Nimble Dick is killed.',
-      it: 'La guida che porta Podrick e Brienne ai Sussurri. Podrick sorprende Nimble Dick a frugare nelle bisacce di Brienne; tra le rovine Nimble Dick viene ucciso.',
+      it: 'La guida che porta Podrick e Brienne ai Sussurri. Podrick sorprende Dick lo Svelto a frugare nelle bisacce di Brienne; tra le rovine Dick lo Svelto viene ucciso.',
     },
   },
   podBrienne246: {

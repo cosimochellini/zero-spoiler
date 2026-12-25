@@ -147,6 +147,7 @@ const FILINGS: Filing[] = [
       it: 'Associazione Hunter; personale del sesto principe',
       en: 'Hunter Association; Sixth Prince’s staff',
     },
+    factions: ['hunter-association'],
     links: [
       link('tyson-hui-guo-rou', PROTECTS, {
         it: 'Le dice di aver apprezzato il suo libro, che non ha letto.',
@@ -199,6 +200,7 @@ const FILINGS: Filing[] = [
       it: 'Associazione Hunter; personale del quarto principe',
       en: 'Hunter Association; Fourth Prince’s staff',
     },
+    factions: ['hunter-association'],
     links: [
       link(
         'tserriednich-hui-guo-rou',
@@ -251,6 +253,7 @@ const FILINGS: Filing[] = [
     },
     role: { it: 'Membro della famiglia Cha-R', en: 'Cha-R Family member' },
     affiliation: CHA_R,
+    factions: ['cha-r-family'],
     links: [
       link(
         'chrollo',
@@ -272,6 +275,7 @@ const FILINGS: Filing[] = [
     },
     role: { it: 'Capo dei Cha-R', en: 'Cha-R boss' },
     affiliation: CHA_R,
+    factions: ['cha-r-family'],
     links: [
       link(
         'onior',
@@ -301,6 +305,7 @@ const FILINGS: Filing[] = [
     },
     role: { it: 'Membro della famiglia Heil-Ly', en: 'Heil-Ly Family member' },
     affiliation: HEIL_LY,
+    factions: ['heil-ly-family'],
     links: [
       link(
         'morena',
@@ -347,6 +352,7 @@ const FILINGS: Filing[] = [
     },
     role: { it: 'Consigliere dei Cha-R', en: 'Cha-R consigliere' },
     affiliation: CHA_R,
+    factions: ['cha-r-family'],
     links: [
       link(
         'franklin',
@@ -371,6 +377,7 @@ const FILINGS: Filing[] = [
     },
     role: { it: 'Supervisore dei Cha-R', en: 'Cha-R supervisor' },
     affiliation: CHA_R,
+    factions: ['cha-r-family'],
     links: [
       link(
         'ken-i-wang',
@@ -506,6 +513,7 @@ const FILINGS: Filing[] = [
       it: 'Associazione Hunter; personale del settimo principe',
       en: 'Hunter Association; Seventh Prince’s staff',
     },
+    factions: ['hunter-association'],
     links: [
       link(
         'basho',
@@ -694,6 +702,7 @@ export const KAKIN_PHASE_3: Pick<HunterSaga, 'dossiers' | 'entries'> = {
           episode: 148,
           chapter: 379,
           source: 'chapter',
+          factions: ['cha-r-family'],
           value: { it: 'Famiglia Cha-R', en: 'Cha-R Family' },
         },
       ],
@@ -732,6 +741,7 @@ export const KAKIN_PHASE_3: Pick<HunterSaga, 'dossiers' | 'entries'> = {
           episode: 148,
           chapter: 379,
           source: 'chapter',
+          factions: ['heil-ly-family'],
           value: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
         },
       ],
@@ -778,6 +788,7 @@ export const KAKIN_PHASE_3: Pick<HunterSaga, 'dossiers' | 'entries'> = {
           episode: 148,
           chapter: 381,
           source: 'chapter',
+          factions: ['hunter-association'],
           value: {
             it: 'Associazione Hunter; personale del decimo principe',
             en: 'Hunter Association; Tenth Prince’s staff',

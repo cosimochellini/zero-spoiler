@@ -19,7 +19,7 @@ const AGENT = { en: 'Agent', it: 'Agente' }
 /** Jabra, Kumadori and Fukurou report to the chief at Enies Lobby: chapter 375 (pp. 15–17), episode 264. */
 const AT_ENIES_LOBBY = { episode: 264, chapter: 375 }
 
-/** When Jabra, Kumadori and Fukurou show up in CP0: chapter 1083 (p. 13), episode 1117. */
+/** When the other five agents show up in CP0: chapter 1083 (p. 13), episode 1117. */
 const IN_CP0 = { episode: 1117, chapter: 1083, value: null }
 
 /** One of the three agents waiting at Enies Lobby, until they show up in CP0. */
@@ -37,10 +37,9 @@ function atEniesLobby(holder: string): Seat {
 /**
  * CP9, a chain under its chief (#1090). Each seat empties at the chapter
  * that shows its holder in CP0 (owner, 2026-11-07): Spandam and Lucci at
- * chapter 801, episode 746, Kaku at chapter 907, episode 886, and Jabra,
- * Kumadori and Fukurou at chapter 1083, episode 1117. Kalifa and Blueno keep
- * theirs: only an SBS and a cover story put them in CP0. The story never says
- * CP9 is dissolved, so the body has no end.
+ * chapter 801, episode 746, Kaku at chapter 907, episode 886, and Kalifa,
+ * Blueno, Jabra, Kumadori and Fukurou at chapter 1083, episode 1117. The story
+ * never says CP9 is dissolved, so the body has no end.
  */
 export const CP9: PowerBody<OnePieceVocabulary> = {
   ...TOLD,
@@ -94,12 +93,12 @@ export const CP9: PowerBody<OnePieceVocabulary> = {
     {
       told: TOLD,
       title: AGENT,
-      holders: [{ ...CHIEF_CALLS, value: 'kalifa' }],
+      holders: [{ ...CHIEF_CALLS, value: 'kalifa' }, IN_CP0],
     },
     {
       told: TOLD,
       title: AGENT,
-      holders: [{ ...CHIEF_CALLS, value: 'blueno' }],
+      holders: [{ ...CHIEF_CALLS, value: 'blueno' }, IN_CP0],
     },
     // CP9's newest agent is introduced at chapter 369, episode 259, and Lucci
     // throws him out at chapter 373, episode 262. The seat opens at his

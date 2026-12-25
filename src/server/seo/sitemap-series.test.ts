@@ -22,7 +22,7 @@ vi.mock(import('~/data/series'), async (original) => {
         // Arc pages declared, so the index and the pages are listed (#1997).
         arcPages: true,
         bounty: false,
-        // Its factions' index too (#2005).
+        // Its factions' pages too (#2005).
         factionPages: true,
         factions: false,
         filler: false,
@@ -45,6 +45,17 @@ vi.mock(import('~/data/series'), async (original) => {
         })),
     ],
     places: [],
+    // One faction, so its index and its page are listed (#2005).
+    entities: [
+      ...base.entities.filter(({ kind }) => kind !== 'faction'),
+      ...base.characters
+        .slice(3, 4)
+        .map((entity) => ({
+          ...entity,
+          id: 'test-faction',
+          kind: 'faction' as const,
+        })),
+    ],
     // One Nen ability, so its index and its page are listed (#923).
     features: {
       abilities: {
@@ -131,12 +142,20 @@ describe('a sitemap with more than one series', () => {
     )
   })
 
-  it('lists the factions’ index of a series that opens it, and of no other', async () => {
+  it('lists the faction pages of a series that opens them, with no picture, and of no other', async () => {
     const xml = await sitemapXml()
 
     expect(xml).toContain(`${SITE_ORIGIN}/test-series/en/factions</loc>`)
     expect(xml).toContain(`${SITE_ORIGIN}/test-series/it/factions</loc>`)
+    expect(xml).toContain(
+      `<loc>${SITE_ORIGIN}/test-series/it/factions/test-faction</loc>\n    <xhtml:link`,
+    )
+    expect(xml).not.toContain('/og/test-series/en/test-faction')
+    expect(
+      xml.match(/<loc>[^<]*\/test-series\/en\/factions\/[^<]*<\/loc>/gu),
+    ).toHaveLength(1)
     expect(xml).not.toContain(`${SITE_ORIGIN}/one-piece/en/factions`)
+    expect(xml).not.toContain(`${SITE_ORIGIN}/game-of-thrones/en/factions`)
   })
 
   it('lists the abilities of a series that files the kind', async () => {

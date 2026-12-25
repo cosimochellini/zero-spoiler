@@ -21,7 +21,8 @@ export const gameOfThronesEn = {
   // and chapter, so it names no one a reader has not met (#2089).
   'characters.searchPlaceholder': 'Waymar Royce',
   'kind.arc': 'Season',
-  // The factions' index (#2005), in the series' words.
+  // The factions' index and a faction's own page (#2005), in the series'
+  // words.
   'kind.faction': 'House',
   'factions.title': 'Houses',
   'factions.pageTitle': 'Houses | {series} | Zero Spoiler',
@@ -31,6 +32,21 @@ export const gameOfThronesEn = {
     '{count} houses. Each one opens at the episode or chapter that names it.',
   'factions.countOne':
     '1 house. It opens at the episode or chapter that names it.',
+  'faction.foggedName': 'A house under fog',
+  'faction.foggedTitle': 'A house under fog | {series} | Zero Spoiler',
+  'faction.foggedDescription.episode':
+    'A {series} house first named in episode {threshold}. Set your bookmark to read this page.',
+  'faction.foggedDescription.season':
+    'A {series} house first named in {threshold}. Set your bookmark to read this page.',
+  'faction.foggedDescription.chapter':
+    'A {series} house first named in chapter {threshold}. Set your bookmark to read this page.',
+  'faction.foggedDescription.book':
+    'A {series} house first named in book {book}, chapter {chapter}. Set your bookmark to read this page.',
+  'faction.back': 'All houses',
+  'faction.pageTitle': '{name} | Houses | {series} | Zero Spoiler',
+  'faction.notFoundTitle': 'House not found',
+  'faction.notFoundBody':
+    'There is no house at this address. The houses page lists all of them.',
   // The arcs' index and an arc's own page (#1997), in the series' words.
   'arcs.title': 'Seasons',
   'arcs.pageTitle': 'Seasons | {series} | Zero Spoiler',

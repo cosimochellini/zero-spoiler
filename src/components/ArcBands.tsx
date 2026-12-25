@@ -1,26 +1,28 @@
 import * as stylex from '@stylexjs/stylex'
-import { type ReactElement, type ReactNode, useId } from 'react'
+import type { ReactElement } from 'react'
 
 import {
   CharacterChronicle,
-  type CharacterChronicleProps,
+  type LoadRest,
 } from '~/components/CharacterChronicle'
-import { styles as grid } from '~/components/CharacterGrid.styles'
-import { CharacterTile } from '~/components/CharacterTile'
+import {
+  type BandTitles,
+  CharacterBand,
+  CountBand,
+} from '~/components/CountBand'
 import { FogRun } from '~/components/FogRun'
 import { OpenRecordTile } from '~/components/RecordTile'
 import { useKindLabel } from '~/components/useKindLabel'
 import { useSeriesT } from '~/i18n/LocaleContext'
 import type { ArcBands as Bands } from '~/lib/view/arcs'
 import type { RecordView } from '~/lib/view/records'
-import { settleStyles } from '~/styles/settle'
-import { color, font, leading, space, text } from '~/styles/tokens.stylex'
+import { space } from '~/styles/tokens.stylex'
 
 /** What first appears in the arc, as the server split it at the bookmark. */
 export interface ArcBandsProps {
   bands: Bands
   /** Asks the server for the reached stories the page left out. */
-  loadStories?: CharacterChronicleProps['loadRest']
+  loadStories?: LoadRest
 }
 
 /**
@@ -42,21 +44,12 @@ export function ArcBands({ bands, loadStories }: ArcBandsProps): ReactElement {
 
   return (
     <>
-      <Band
+      <CharacterBand
         at={1}
-        count={bands.debuts.length}
         many={t('arc.debuts')}
         one={t('debut.title')}
-      >
-        <ul {...stylex.props(grid.tiles)}>
-          {bands.debuts.map((record) => (
-            <CharacterTile
-              key={record.id}
-              record={record}
-            />
-          ))}
-        </ul>
-      </Band>
+        records={bands.debuts}
+      />
       <RecordBand
         at={2}
         many={t('places.title')}
@@ -71,7 +64,7 @@ export function ArcBands({ bands, loadStories }: ArcBandsProps): ReactElement {
           records={bands.powers}
         />
       )}
-      <Band
+      <CountBand
         at={4}
         count={bands.stories.entries.length + bands.stories.rest}
         many={t('arc.stories')}
@@ -81,59 +74,9 @@ export function ArcBands({ bands, loadStories }: ArcBandsProps): ReactElement {
           chronicle={bands.stories}
           loadRest={loadStories}
         />
-      </Band>
+      </CountBand>
       <FogRun covered={bands.covered} />
     </>
-  )
-}
-
-/**
- * One band's title, for one entry and for more: the count stands in front
- * of it, so "1 Places" would misread.
- */
-interface BandTitles {
-  many: string
-  one: string
-}
-
-/** One band: where it settles, how many it holds, its titles and its tiles. */
-interface BandProps extends BandTitles {
-  at: number
-  children: ReactNode
-  count: number
-}
-
-/**
- * A band headed by its count, large, and its title; nothing at all when it
- * holds nothing open, so no heading stands over an empty grid.
- */
-function Band({
-  at,
-  children,
-  count,
-  many,
-  one,
-}: BandProps): null | ReactElement {
-  const titleId = useId()
-
-  if (count === 0) {
-    return null
-  }
-
-  return (
-    <section
-      aria-labelledby={titleId}
-      {...stylex.props(styles.band, settleStyles.band, settleStyles.at(at))}
-    >
-      <h2
-        id={titleId}
-        {...stylex.props(styles.head)}
-      >
-        <span {...stylex.props(styles.count)}>{count}</span>{' '}
-        <span {...stylex.props(styles.title)}>{count === 1 ? one : many}</span>
-      </h2>
-      {children}
-    </section>
   )
 }
 
@@ -146,7 +89,7 @@ interface RecordBandProps extends BandTitles {
 /** Places and powers: a plate per record, each a link to its page. */
 function RecordBand({ at, many, one, records }: RecordBandProps): ReactElement {
   return (
-    <Band
+    <CountBand
       at={at}
       count={records.length}
       many={many}
@@ -162,40 +105,11 @@ function RecordBand({ at, many, one, records }: RecordBandProps): ReactElement {
           </li>
         ))}
       </ul>
-    </Band>
+    </CountBand>
   )
 }
 
 const styles = stylex.create({
-  band: { gap: space.lg, display: 'grid', minWidth: 0 },
-  // The count stands as large as the page's headline, on the title's
-  // baseline: how much of the arc the reader has met is the band's news.
-  head: {
-    alignItems: 'baseline',
-    columnGap: space.sm,
-    display: 'flex',
-    flexWrap: 'wrap',
-    minWidth: 0,
-  },
-  count: {
-    color: color.accent,
-    fontFamily: font.display,
-    fontSize: text.display,
-    fontVariantNumeric: 'tabular-nums',
-    fontWeight: 800,
-    letterSpacing: '-0.04em',
-    lineHeight: leading.display,
-  },
-  title: {
-    color: color.ink,
-    fontFamily: font.display,
-    fontSize: text.xl,
-    fontWeight: 800,
-    letterSpacing: '-0.02em',
-    lineHeight: leading.heading,
-    overflowWrap: 'anywhere',
-    minWidth: 0,
-  },
   plates: {
     gap: space.md,
     display: 'grid',
