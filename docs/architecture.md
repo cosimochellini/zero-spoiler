@@ -1271,17 +1271,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                     | Count                                                   |
 | ------------------------- | ------------------------------------------------------- |
-| Records                   | 838                                                     |
+| Records                   | 844                                                     |
 | Characters                | 539                                                     |
 | Devil fruits              | 128                                                     |
-| Factions                  | 92                                                      |
+| Factions                  | 98                                                      |
 | Bodies of power           | 15, with 119 seats                                      |
 | Arcs, places, ships       | 34 · 43 · 2                                             |
 | Saga modules              | 12, plus one for the devil fruits                       |
-| Line drawings             | 838, one per record, plus 456 redrawings of 258 records |
+| Line drawings             | 844, one per record, plus 458 redrawings of 259 records |
 | Chronicle stories         | 1924, for 353 characters                                |
-| Dated timelines           | 2977                                                    |
-| Affiliation steps         | 1009                                                    |
+| Dated timelines           | 2986                                                    |
+| Affiliation steps         | 1048                                                    |
 | Status steps              | 942                                                     |
 | Origins that link a place | 120                                                     |
 | Later visits to places    | 14                                                      |

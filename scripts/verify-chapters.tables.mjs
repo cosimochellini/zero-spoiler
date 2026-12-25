@@ -356,6 +356,9 @@ export const CHAPTER_LATE = {
   // #2006: Koby tells Luffy that he wants to join the Marines in chapter 2;
   // the wiki dates the first sight of them, chapter 3.
   'marines': 2,
+  // #2017: Holdem calls Shutenmaru their leader in chapter 917; the wiki dates
+  // the first sight of them, chapter 921.
+  'mt-atama-thieves': 917,
   // The officers call Miss Wednesday the princess of Alabasta in chapter 110;
   // the wiki dates Igaram's mention of it, chapter 113.
   'alabasta-kingdom': 110,
