@@ -38,7 +38,14 @@
         "got-en-The_Gift-740212.json",
         "got-en-Hardhome_(episode)-734023.json",
         "got-en-The_Dance_of_Dragons_(episode)-736904.json",
-        "got-en-Mother's_Mercy-748545.json"
+        "got-en-Mother's_Mercy-748545.json",
+        "got-en-The_Red_Woman-748678.json",
+        "got-en-Book_of_the_Stranger-748989.json",
+        "got-en-The_Door-740221.json",
+        "got-en-Blood_of_My_Blood-740222.json",
+        "got-en-No_One-740224.json",
+        "got-en-Battle_of_the_Bastards-740225.json",
+        "got-en-The_Winds_of_Winter-748970.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -65,7 +72,17 @@
           "https://awoiaf.westeros.org/index.php/Daario_Naharis",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71",
-          "https://awoiaf.westeros.org/index.php/Ben_Plumm"
+          "https://awoiaf.westeros.org/index.php/Ben_Plumm",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_2",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_11",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_16",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_23",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_30",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_36",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_43",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_50",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_52",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_71"
         ]
       }
     },
@@ -150,7 +167,10 @@
         "got-en-The_Gift-740212.json",
         "got-en-Hardhome_(episode)-734023.json",
         "got-en-The_Dance_of_Dragons_(episode)-736904.json",
-        "got-en-Mother's_Mercy-748545.json"
+        "got-en-Mother's_Mercy-748545.json",
+        "got-en-The_Red_Woman-748678.json",
+        "got-en-Book_of_the_Stranger-748989.json",
+        "got-en-The_Door-740221.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -209,7 +229,8 @@
           "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_11",
           "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_23",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_12",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_52"
         ]
       }
     },
@@ -251,7 +272,8 @@
           "https://awoiaf.westeros.org/index.php/Haggo",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_12",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_48",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_55"
         ]
       }
     },
@@ -326,7 +348,8 @@
           "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_11",
           "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_23",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_12",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_52"
         ]
       }
     },
@@ -343,7 +366,8 @@
           "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_72",
           "https://awoiaf.westeros.org/index.php/Cohollo",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_12",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_55"
         ]
       }
     },
@@ -360,7 +384,8 @@
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_12",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_40",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_48",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_50"
         ]
       }
     },
@@ -675,7 +700,21 @@
         "got-en-Kill_the_Boy-740307.json",
         "got-en-The_Gift-740212.json",
         "got-en-The_Dance_of_Dragons_(episode)-736904.json"
-      ]
+      ],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_2",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_11",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_23",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_36",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_43",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_50",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_52",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_55",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_67"
+        ]
+      }
     },
     "alliser-thorne": {
       "sources": [
@@ -1461,7 +1500,9 @@
         "got-en-Unbowed,_Unbent,_Unbroken-744721.json",
         "got-en-The_Gift-740212.json",
         "got-en-Hardhome_(episode)-734023.json",
-        "got-en-Mother's_Mercy-748545.json"
+        "got-en-Mother's_Mercy-748545.json",
+        "got-en-The_Broken_Man-740223.json",
+        "got-en-Battle_of_the_Bastards-740225.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -2067,7 +2108,16 @@
         "got-en-The_Gift-740212.json",
         "got-en-Hardhome_(episode)-734023.json",
         "got-en-The_Dance_of_Dragons_(episode)-736904.json",
-        "got-en-Mother's_Mercy-748545.json"
+        "got-en-Mother's_Mercy-748545.json",
+        "got-en-The_Red_Woman-748678.json",
+        "got-en-Home-740218.json",
+        "got-en-Oathbreaker-740219.json",
+        "got-en-Book_of_the_Stranger-748989.json",
+        "got-en-The_Door-740221.json",
+        "got-en-No_One-740224.json",
+        "got-en-Battle_of_the_Bastards-740225.json",
+        "got-en-The_Winds_of_Winter-748970.json",
+        "got-en-Tyrion_Lannister-748952.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -2460,7 +2510,13 @@
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71",
-          "https://awoiaf.westeros.org/index.php/Ben_Plumm"
+          "https://awoiaf.westeros.org/index.php/Ben_Plumm",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_2",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_50",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_55",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_59",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_67",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_70"
         ]
       }
     },
@@ -2539,7 +2595,13 @@
         "got-en-The_Wars_To_Come-740202.json",
         "got-en-The_House_of_Black_and_White-748570.json",
         "got-en-High_Sparrow_(episode)-742038.json",
-        "got-en-Mother's_Mercy-748545.json"
+        "got-en-Mother's_Mercy-748545.json",
+        "got-en-The_Red_Woman-748678.json",
+        "got-en-Home-740218.json",
+        "got-en-Oathbreaker-740219.json",
+        "got-en-The_Door-740221.json",
+        "got-en-No_One-740224.json",
+        "got-en-The_Winds_of_Winter-748970.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -3414,7 +3476,8 @@
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_27",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_40",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_63",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_16"
         ]
       }
     },
@@ -3438,7 +3501,9 @@
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_27",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_40",
           "https://awoiaf.westeros.org/index.php/Quaithe",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_11",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_52"
         ]
       }
     },
@@ -3448,7 +3513,12 @@
         "got-en-The_Children-740200.json",
         "got-en-The_House_of_Black_and_White-748570.json",
         "got-en-The_Dance_of_Dragons_(episode)-736904.json",
-        "got-en-Mother's_Mercy-748545.json"
+        "got-en-Mother's_Mercy-748545.json",
+        "got-en-The_Red_Woman-748678.json",
+        "got-en-Blood_of_My_Blood-740222.json",
+        "got-en-Battle_of_the_Bastards-740225.json",
+        "got-en-The_Winds_of_Winter-748970.json",
+        "got-en-Drogon-748699.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -3456,31 +3526,51 @@
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_12",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_48",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_27",
-          "https://awoiaf.westeros.org/index.php/Kraznys_mo_Nakloz"
+          "https://awoiaf.westeros.org/index.php/Kraznys_mo_Nakloz",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_11",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_52",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_68",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_71"
         ]
       }
     },
     "rhaegal": {
       "sources": [
         "got-en-The_Wars_To_Come-740202.json",
-        "got-en-Kill_the_Boy-740307.json"
+        "got-en-Kill_the_Boy-740307.json",
+        "got-en-The_Red_Woman-748678.json",
+        "got-en-Home-740218.json",
+        "got-en-Battle_of_the_Bastards-740225.json",
+        "got-en-The_Winds_of_Winter-748970.json",
+        "got-en-Rhaegal-748039.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
-          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_12"
+          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_12",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_11",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_50",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_68"
         ]
       }
     },
     "viserion": {
       "sources": [
         "got-en-The_Wars_To_Come-740202.json",
-        "got-en-Kill_the_Boy-740307.json"
+        "got-en-Kill_the_Boy-740307.json",
+        "got-en-The_Red_Woman-748678.json",
+        "got-en-Home-740218.json",
+        "got-en-Battle_of_the_Bastards-740225.json",
+        "got-en-The_Winds_of_Winter-748970.json",
+        "got-en-Viserion-748037.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
-          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_12"
+          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_12",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_11",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_50",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_68"
         ]
       }
     },
@@ -3491,7 +3581,8 @@
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_63",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57",
-          "https://awoiaf.westeros.org/index.php/Oznak_zo_Pahl"
+          "https://awoiaf.westeros.org/index.php/Oznak_zo_Pahl",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_52"
         ]
       }
     },
@@ -3842,7 +3933,9 @@
         "got-en-Yara_Greyjoy-732245.json",
         "got-en-Mhysa-740189.json",
         "got-en-The_Laws_of_Gods_and_Men-748947.json",
-        "got-en-The_Door-740221.json"
+        "got-en-The_Door-740221.json",
+        "got-en-The_Broken_Man-740223.json",
+        "got-en-Battle_of_the_Bastards-740225.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -3880,7 +3973,9 @@
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_45",
           "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_18",
           "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_19",
-          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_29"
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_29",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_56",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_63"
         ]
       }
     },
@@ -4578,7 +4673,13 @@
         "got-en-The_Children-740200.json",
         "got-en-Kill_the_Boy-740307.json",
         "got-en-The_Dance_of_Dragons_(episode)-736904.json",
-        "got-en-Mother's_Mercy-748545.json"
+        "got-en-Mother's_Mercy-748545.json",
+        "got-en-The_Red_Woman-748678.json",
+        "got-en-Home-740218.json",
+        "got-en-Book_of_the_Stranger-748989.json",
+        "got-en-No_One-740224.json",
+        "got-en-Battle_of_the_Bastards-740225.json",
+        "got-en-The_Winds_of_Winter-748970.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -4586,7 +4687,11 @@
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_23",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_27",
           "https://awoiaf.westeros.org/index.php/Kraznys_mo_Nakloz",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_11",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_50",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_55",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_70"
         ]
       }
     },
@@ -4614,21 +4719,31 @@
         "got-en-The_House_of_Black_and_White-748570.json",
         "got-en-Sons_of_the_Harpy_(episode)-742046.json",
         "got-en-Kill_the_Boy-740307.json",
-        "got-en-Mother's_Mercy-748545.json"
+        "got-en-Mother's_Mercy-748545.json",
+        "got-en-Home-740218.json",
+        "got-en-Book_of_the_Stranger-748989.json",
+        "got-en-No_One-740224.json",
+        "got-en-Battle_of_the_Bastards-740225.json",
+        "got-en-The_Winds_of_Winter-748970.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_42",
           "https://awoiaf.westeros.org/index.php/Grey_Worm",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_30",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_36",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_70"
         ]
       }
     },
     "grazdan-mo-eraz": {
       "sources": [
         "got-en-Razdal_mo_Eraz-728052.json",
-        "got-en-The_Bear_and_the_Maiden_Fair_(episode)-729794.json"
+        "got-en-The_Bear_and_the_Maiden_Fair_(episode)-729794.json",
+        "got-en-Book_of_the_Stranger-748989.json",
+        "got-en-Battle_of_the_Bastards-740225.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -4668,7 +4783,12 @@
         "got-en-Kill_the_Boy-740307.json",
         "got-en-The_Gift-740212.json",
         "got-en-The_Dance_of_Dragons_(episode)-736904.json",
-        "got-en-Mother's_Mercy-748545.json"
+        "got-en-Mother's_Mercy-748545.json",
+        "got-en-The_Red_Woman-748678.json",
+        "got-en-Book_of_the_Stranger-748989.json",
+        "got-en-The_Door-740221.json",
+        "got-en-Blood_of_My_Blood-740222.json",
+        "got-en-The_Winds_of_Winter-748970.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -4676,7 +4796,12 @@
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_42",
           "https://awoiaf.westeros.org/index.php/Daario_Naharis",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_2",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_23",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_36",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_43",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_50"
         ]
       }
     },
@@ -5702,6 +5827,54 @@
           "https://awoiaf.westeros.org/index.php/Robert_Strong"
         ]
       }
+    },
+    "moro": {
+      "sources": [
+        "got-en-The_Red_Woman-748678.json",
+        "got-en-Book_of_the_Stranger-748989.json",
+        "got-en-Moro-728297.json"
+      ]
+    },
+    "quentyn-martell": {
+      "sources": [],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_6",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_25",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_43",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_50",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_59",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_60",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_68"
+        ]
+      }
+    },
+    "tattered-prince": {
+      "sources": [],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_25",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_50",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_60",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_70"
+        ]
+      }
+    },
+    "skahaz-mo-kandaq": {
+      "sources": [],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_23",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_30",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_50",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_55",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_67",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_70"
+        ]
+      }
     }
   },
   "omitted": {},
@@ -5720,10 +5893,6 @@
     "barbrey-dustin": "#1965",
     "arnolf-karstark": "#1965",
     "night-king": "#1966",
-    "moro": "#1968",
-    "quentyn-martell": "#1968",
-    "tattered-prince": "#1968",
-    "skahaz-mo-kandaq": "#1968",
     "griff": "#1969",
     "haldon": "#1969",
     "duck": "#1969",

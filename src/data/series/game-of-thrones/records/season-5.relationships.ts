@@ -2787,6 +2787,115 @@ const kingsLanding6 = {
   },
 } satisfies Record<string, Relationship>
 
+// Stage 6, Meereen and the Dothraki (#1968): Hizdahr in the books. The show's
+// Hizdahr keeps the cards he died with.
+const meereen6 = {
+  hizDaenerys274: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen who rules Meereen, whom he asks for the sixth time to reopen the fighting pits. She refuses again.',
+      it: 'La regina che governa Meereen, a cui chiede per la sesta volta di riaprire le fosse da combattimento. Lei rifiuta di nuovo.',
+    },
+  },
+  hizDaenerys283: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen who rules Meereen. He asked her for the seventh time to reopen the fighting pits, bringing former fighters who asked to fight again, and she promised to think on it.',
+      it: 'La regina che governa Meereen. Per la settima volta le ha chiesto di riaprire le fosse da combattimento, portando ex combattenti che chiedevano di tornare a combattere, e lei ha promesso di pensarci.',
+    },
+  },
+  hizDaenerys295: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he would wed', it: 'Regina che vuole sposare' },
+    summary: {
+      en: 'The queen who rules Meereen, to whom a priestess of the Graces put him forward as a husband. Hizdahr promised to end the killings by the Sons of the Harpy; if Meereen has ninety days of peace, she will accept him.',
+      it: 'La regina che governa Meereen, a cui una sacerdotessa delle Grazie lo ha proposto come marito. Hizdahr ha promesso di fermare le uccisioni dei Figli dell’Arpia; se Meereen avrà novanta giorni di pace, lei lo accetterà.',
+    },
+  },
+  hizSkahaz295: {
+    character: 'skahaz-mo-kandaq',
+    type: { en: 'Commander of the watch', it: 'Comandante della guardia' },
+    summary: {
+      en: 'The shaven-headed noble who commands the queen’s city watch. Hizdahr told the queen that Skahaz would soon have Hizdahr confessing to anything.',
+      it: 'Il nobile dal capo rasato che comanda la guardia cittadina della regina. Hizdahr ha detto alla regina che Skahaz farebbe presto confessare qualunque cosa a Hizdahr.',
+    },
+  },
+  hizDaenerys308: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Betrothed', it: 'Promessa sposa' },
+    summary: {
+      en: 'The queen, who has agreed to marry him for the good of the city. Over dinner Hizdahr told her that Yunkai will make peace for a price and the freedom to go on trading slaves.',
+      it: 'La regina, che ha accettato di sposarlo per il bene della città. A cena Hizdahr le ha detto che Yunkai farà la pace in cambio di un prezzo e della libertà di continuare a commerciare schiavi.',
+    },
+  },
+  hizDaenerys315: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'The queen, whom he married for the peace of Meereen. The marriage made Hizdahr king.',
+      it: 'La regina, che ha sposato per la pace di Meereen. Il matrimonio ha fatto di Hizdahr un re.',
+    },
+  },
+  hizDaenerys322: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, the queen. At Hizdahr’s feast the peace with Yunkai was sealed, and she gave hostages for it.',
+      it: 'Sua moglie, la regina. Al banchetto di Hizdahr è stata suggellata la pace con Yunkai, e lei ha consegnato degli ostaggi per garantirla.',
+    },
+  },
+  hizSkahaz322: {
+    character: 'skahaz-mo-kandaq',
+    type: { en: 'Noble of Meereen', it: 'Nobile di Meereen' },
+    summary: {
+      en: 'The shaven-headed noble who commanded the queen’s city watch, until Hizdahr gave the command to a cousin of Hizdahr’s.',
+      it: 'Il nobile dal capo rasato che comandava la guardia cittadina della regina, finché Hizdahr non ha affidato il comando a un proprio cugino.',
+    },
+  },
+  hizDaenerys324: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, the queen, who sat beside him in the royal box at the reopening of the great pit. When Drogon came down into the pit, she climbed on the dragon’s back and flew away.',
+      it: 'Sua moglie, la regina, che sedeva accanto a lui nel palco reale alla riapertura della grande fossa. Quando Drogon è sceso nella fossa, lei è salita in groppa al drago ed è volata via.',
+    },
+  },
+  hizDrogon324: {
+    character: 'drogon',
+    type: { en: 'Queen’s dragon', it: 'Drago della regina' },
+    summary: {
+      en: 'The black dragon, who came down into the great pit drawn by the blood. Hizdahr called on the spearmen to kill Drogon.',
+      it: 'Il drago nero, sceso nella grande fossa attirato dal sangue. Hizdahr ha ordinato ai lancieri di uccidere Drogon.',
+    },
+  },
+  hizBelwas324: {
+    character: 'strong-belwas',
+    type: { en: 'Queen’s guard', it: 'Guardia della regina' },
+    summary: {
+      en: 'The queen’s eunuch guard, who ate the honeyed locusts offered in the royal box and fell sick.',
+      it: 'L’eunuco di guardia alla regina, che ha mangiato le locuste al miele offerte nel palco reale e si è sentito male.',
+    },
+  },
+  hizBarristan327: {
+    character: 'barristan-selmy',
+    type: { en: 'Queen’s knight', it: 'Cavaliere della regina' },
+    summary: {
+      en: 'The old knight of the queen’s guard, whom Hizdahr keeps away from the Yunkish guests while pit fighters guard the king.',
+      it: 'Il vecchio cavaliere della guardia della regina, che Hizdahr tiene lontano dagli ospiti di Yunkai mentre a fare la guardia al re sono i combattenti delle fosse.',
+    },
+  },
+  hizBarristan339: {
+    character: 'barristan-selmy',
+    type: { en: 'Queen’s knight', it: 'Cavaliere della regina' },
+    summary: {
+      en: 'The old knight of the queen’s guard, who came to the king’s chambers at night and accused Hizdahr of the poisoning. Barristan killed Hizdahr’s pit-fighter guard and said he would take Hizdahr to a cell until the queen returns.',
+      it: 'Il vecchio cavaliere della guardia della regina, venuto di notte nelle stanze del re ad accusare Hizdahr dell’avvelenamento. Barristan ha ucciso il combattente delle fosse che faceva la guardia a Hizdahr e ha detto che avrebbe portato Hizdahr in una cella fino al ritorno della regina.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season5Relationships = {
   // King's Landing (#1858). The show: "High Sparrow" (43), his gate, to
   // "Mother's Mercy" (50). The books: Cersei VIII (262), his gate, and
@@ -4051,6 +4160,79 @@ export const season5Relationships = {
         meereen.hizDaario49,
         meereen.hizBarristan49,
         meereen.hizRhaegal49,
+      ],
+    },
+    // Stage 6, the books (#1968), from Daenerys I (274), his book gate. The
+    // show’s Hizdahr keeps the cards he died with at 49.
+    {
+      episode: 51,
+      chapter: 274,
+      source: 'chapter',
+      value: [meereen6.hizDaenerys274],
+    },
+    {
+      episode: 52,
+      chapter: 283,
+      source: 'chapter',
+      value: [meereen6.hizDaenerys283],
+    },
+    {
+      episode: 58,
+      chapter: 295,
+      source: 'chapter',
+      value: [meereen6.hizDaenerys295, meereen6.hizSkahaz295],
+    },
+    {
+      episode: 54,
+      chapter: 308,
+      source: 'chapter',
+      value: [meereen6.hizDaenerys308, meereen6.hizSkahaz295],
+    },
+    {
+      episode: 56,
+      chapter: 315,
+      source: 'chapter',
+      value: [meereen6.hizDaenerys315, meereen6.hizSkahaz295],
+    },
+    {
+      episode: 54,
+      chapter: 322,
+      source: 'chapter',
+      value: [meereen6.hizDaenerys322, meereen6.hizSkahaz322],
+    },
+    {
+      episode: 58,
+      chapter: 324,
+      source: 'chapter',
+      value: [
+        meereen6.hizDaenerys324,
+        meereen6.hizDrogon324,
+        meereen6.hizBelwas324,
+        meereen6.hizSkahaz322,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 327,
+      source: 'chapter',
+      value: [
+        meereen6.hizBarristan327,
+        meereen6.hizDaenerys324,
+        meereen6.hizDrogon324,
+        meereen6.hizBelwas324,
+        meereen6.hizSkahaz322,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 339,
+      source: 'chapter',
+      value: [
+        meereen6.hizBarristan339,
+        meereen6.hizDaenerys324,
+        meereen6.hizDrogon324,
+        meereen6.hizBelwas324,
+        meereen6.hizSkahaz322,
       ],
     },
   ],

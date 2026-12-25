@@ -44,7 +44,7 @@ function projected(
 }
 
 /** The summary an owner shows on a person at a count, if any. */
-function cardOn(
+export function cardOn(
   [owner, person]: [string, string],
   [unit, count]: [Unit, number],
   locale: Locale,
@@ -52,6 +52,17 @@ function cardOn(
   return projected(owner, bookmarkAt(unit, count), locale).find(
     (relation) => relation.person.id === person,
   )?.summary
+}
+
+/** The type an owner gives a person at a count, if any. */
+export function typeOn(
+  [owner, person]: [string, string],
+  [unit, count]: [Unit, number],
+  locale: Locale,
+): string | undefined {
+  return projected(owner, bookmarkAt(unit, count), locale).find(
+    (relation) => relation.person.id === person,
+  )?.type
 }
 
 /** The people an owner shows cards on at a count. */

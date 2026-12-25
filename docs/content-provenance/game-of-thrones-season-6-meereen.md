@@ -188,6 +188,49 @@ only in an editor's bracket. None is on file under another id.
 - **Filed by Tyrion's road (#1957):** Moqorro, books only, at 305, with his
   steps in Victarion's service.
 
+## Relationships (#1968)
+
+27 owners get stage-6 snapshots: 64 show entries and 76 book entries, 289 new
+cards. Moro's, Quentyn's, the Tattered Prince's and Skahaz's are in
+`season-6.relationships.ts`; a returning owner's stay in the module that filed
+it, in a `meereen6` block. The Meereen row of `STAGE_6_GROUPS` lists them;
+`thronesSeason6MeereenRelationships.test.ts` checks 223 steps, in both locales,
+at each pin and one before, and keeps each out of the other medium. Four entries
+only drop a card an earlier stage left in force (Hizdahr on the show's dragons,
+Mero on Missandei's show page, Prendahl on Daario's book page); 14 rows check
+that a replaced card stays true, in text and type, while the page shows it.
+
+Ordering: a show entry carries the Dance chapter its episode lists for the scene
+(277 for 52, 322 for 54 in Meereen, 299 for 55 in Meereen, 343 for 56, 328 for
+57, 342 for 58 and 59), else 344; a book entry carries the first episode whose
+"In the books" lists its chapter, else the stage's pace (51 + 10 × (chapter
+− 272) ÷ 73), floored at the owner's episode gate (Skahaz 58, the Tattered
+Prince 54).
+
+Left to other groups: Tyrion's and Jorah's book sides (#1969), Varys's book
+epilogue (#1963), Theon's and Yara's show sides to 56 (#1970) and Theon's books
+side (#1965). Theon and Asha sit in both this row and the North row of #2357:
+the branch that merges second drops them from its row. Moqorro and Yezzan stay
+pending to #1969.
+
+Sources: the ten episode pages and the show's character pages already pinned in
+`sources.json`; A Wiki of Ice and Fire's synopses of the Dance chapters, listed
+unpinned (#1009).
+
+Owner checks:
+
+- **Grazdan's book page** said "the queen camped outside Yunkai" to the ceiling;
+  A Dance with Dragons tells nothing of him, so an opening at 272 only moves the
+  queen on to Meereen.
+
+- **Hizdahr at The Kingbreaker (339)**: Barristan confronts him and says he will
+  take him to a cell; the cards call him king until The Queen's Hand (342),
+  where the filed `captured` step and the "Deposed king" type both sit.
+- **Stage 5's Meereen book test** kept the group's book pages as stage 4 left
+  them to the ceiling; it now stops at 273, before Daenerys I.
+- **The King's Landing table** listed every stage-6 step of Varys; it now leaves
+  his show steps to this group's table.
+
 ## Drawing audit (#1981)
 
 The owner's answers on the sixth stage's drawing audit, applied after this

@@ -864,14 +864,26 @@ const BOOKS_ONLY = [
   'osney-kettleblack',
 ]
 
+/**
+ * Steps another group's table pins: Varys's show side is the Meereen group's
+ * (#1968, thronesSeason6MeereenRelationships.test.ts).
+ */
+const PINNED_ELSEWHERE: Record<string, string> = { varys: 'episode ' }
+
 describe('Game of Thrones sixth-stage King’s Landing pin table', () => {
   it.each([...new Set(PINS.map(({ owner }) => owner))])(
     'lists a row for every stage-6 entry of %s',
     (owner) => {
+      const elsewhere = PINNED_ELSEWHERE[owner]
+
       expect(
         pinnedSteps(PINS, owner).toSorted((a, b) => a.localeCompare(b)),
       ).toStrictEqual(
-        stageSixSteps(owner).toSorted((a, b) => a.localeCompare(b)),
+        stageSixSteps(owner)
+          .filter(
+            (step) => elsewhere === undefined || !step.startsWith(elsewhere),
+          )
+          .toSorted((a, b) => a.localeCompare(b)),
       )
     },
   )

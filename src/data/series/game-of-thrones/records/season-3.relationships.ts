@@ -5065,6 +5065,476 @@ const kingsLanding6 = {
   },
 } satisfies Record<string, Relationship>
 
+// Stage 6, Meereen and the Dothraki (#1968): Daario, Grey Worm and Missandei in
+// both media, and the show's Yunkai master.
+const meereen6 = {
+  daaDaenerys51: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen and lover', it: 'Regina e amante' },
+    summary: {
+      en: 'The queen he serves, whom Drogon carried north out of Meereen. Riding with Jorah across the Dothraki Sea, Daario found the ring she dropped where a khalasar took her.',
+      it: 'La regina che serve, che Drogon ha portato a nord, via da Meereen. Cavalcando con Jorah nel Mare Dothraki, Daario ha trovato l’anello che lei ha lasciato cadere dove l’ha presa un khalasar.',
+    },
+  },
+  daaJorah51: {
+    character: 'jorah-mormont',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'Daenerys’s banished knight, who rides with Daario across the Dothraki Sea to find the queen. Daario gets Jorah to admit that he loves her.',
+      it: 'Il cavaliere esiliato da Daenerys, che cavalca con Daario nel Mare Dothraki per ritrovare la regina. Daario fa ammettere a Jorah che la ama.',
+    },
+  },
+  daaDaenerys54: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen and lover', it: 'Regina e amante' },
+    summary: {
+      en: 'The queen he loves. Daario and Jorah crept into Vaes Dothrak to free her; she had them bar the doors of the temple where the khals met, and walked out of the fire unhurt.',
+      it: 'La regina che ama. Daario e Jorah sono entrati di nascosto a Vaes Dothrak per liberarla; lei ha fatto sbarrare loro le porte del tempio dove si riunivano i khal, ed è uscita illesa dal fuoco.',
+    },
+  },
+  daaJorah54: {
+    character: 'jorah-mormont',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'Daenerys’s banished knight, with whom Daario crept into Vaes Dothrak to free the queen. Daario saw Jorah’s greyscale, and saved Jorah from a Dothraki rider with a hidden dagger.',
+      it: 'Il cavaliere esiliato da Daenerys, con cui Daario è entrato di nascosto a Vaes Dothrak per liberare la regina. Daario ha visto il morbo grigio di Jorah, e ha salvato Jorah da un cavaliere dothraki con un pugnale nascosto.',
+    },
+  },
+  daaJorah55: {
+    character: 'jorah-mormont',
+    type: { en: 'Former companion', it: 'Ex compagno' },
+    summary: {
+      en: 'Daenerys’s knight, who rode with Daario to Vaes Dothrak. Jorah showed the queen his greyscale and left at her command to find a cure.',
+      it: 'Il cavaliere di Daenerys, che ha cavalcato con Daario fino a Vaes Dothrak. Jorah ha mostrato alla regina il suo morbo grigio ed è partito per ordine della regina a cercare una cura.',
+    },
+  },
+  daaDaenerys56: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen and lover', it: 'Regina e amante' },
+    summary: {
+      en: 'The queen he loves, who leads the Dothraki back toward Meereen. Daario told her it would take a thousand ships to carry her army across the sea, and that she is a conqueror more than a ruler.',
+      it: 'La regina che ama, che guida i dothraki verso Meereen. Daario le ha detto che servirebbero mille navi per portare il suo esercito oltre il mare, e che lei è più una conquistatrice che una regnante.',
+    },
+  },
+  daaDaenerys60: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen and former lover', it: 'Regina ed ex amante' },
+    summary: {
+      en: 'The queen he loves, who leaves Daario and the Second Sons to keep the peace in Meereen while she sails for Westeros. Daario begs to come, and sees that Tyrion advised her.',
+      it: 'La regina che ama, che lascia Daario e i Secondi Figli a mantenere la pace a Meereen mentre lei salpa per Westeros. Daario la supplica di portarlo con sé, e capisce che è stato Tyrion a consigliarla.',
+    },
+  },
+  daaTyrion60: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'Tyrion Lannister, whom the queen has named her Hand. Daario sees that Tyrion advised her to leave Daario behind.',
+      it: 'Tyrion Lannister, che la regina ha nominato suo Primo Cavaliere. Daario capisce che è stato Tyrion a consigliarle di lasciare Daario a Meereen.',
+    },
+  },
+  daaGreyWorm60: {
+    character: 'grey-worm',
+    type: { en: 'Comrade in arms', it: 'Compagno d’armi' },
+    summary: {
+      en: 'The Unsullied commander, who sails with the queen for Westeros.',
+      it: 'Il comandante degli Immacolati, che salpa con la regina per Westeros.',
+    },
+  },
+  greTyrion52: {
+    character: 'tyrion-lannister',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Tyrion Lannister, the queen’s adviser, who holds Meereen with Grey Worm and Missandei while she is gone. Tyrion went down alone to the chained dragons and freed them.',
+      it: 'Tyrion Lannister, il consigliere della regina, che tiene Meereen con Verme Grigio e Missandei mentre lei è lontana. Tyrion è sceso da solo dai draghi incatenati e li ha liberati.',
+    },
+  },
+  greMissandei52: {
+    character: 'missandei',
+    type: { en: 'Beloved', it: 'Amata' },
+    summary: {
+      en: 'Daenerys’s interpreter, who kissed him when he woke from his wounds. Missandei and Grey Worm hold Meereen with Tyrion while the queen is gone.',
+      it: 'L’interprete di Daenerys, che lo ha baciato quando si è risvegliato dalle ferite. Missandei e Verme Grigio tengono Meereen con Tyrion mentre la regina è lontana.',
+    },
+  },
+  greTyrion54: {
+    character: 'tyrion-lannister',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Tyrion Lannister, the queen’s adviser, who offered the masters seven years to end slavery in their cities. Grey Worm was angered by the offer, but backed Tyrion before the freedmen.',
+      it: 'Tyrion Lannister, il consigliere della regina, che ha offerto ai padroni sette anni per mettere fine alla schiavitù nelle loro città. L’offerta ha fatto infuriare Verme Grigio, che però ha sostenuto Tyrion davanti ai liberti.',
+    },
+  },
+  greGrazdan54: {
+    character: 'grazdan-mo-eraz',
+    type: { en: 'Master of Yunkai', it: 'Padrone di Yunkai' },
+    summary: {
+      en: 'A master of Yunkai, one of the three envoys who came to Meereen to hear Tyrion’s offer. Grey Worm warns that the masters will never leave the city in peace.',
+      it: 'Un padrone di Yunkai, uno dei tre inviati venuti a Meereen ad ascoltare l’offerta di Tyrion. Verme Grigio avverte che i padroni non lasceranno mai in pace la città.',
+    },
+  },
+  greTyrion58: {
+    character: 'tyrion-lannister',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Tyrion Lannister, the queen’s adviser, who got Grey Worm to drink and tell a joke. When the masters’ fleet bombarded the city, Tyrion admitted his diplomacy had failed.',
+      it: 'Tyrion Lannister, il consigliere della regina, che ha convinto Verme Grigio a bere e a raccontare una barzelletta. Quando la flotta dei padroni ha bombardato la città, Tyrion ha ammesso che la sua diplomazia era fallita.',
+    },
+  },
+  greDaenerys58: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves, who comes back to Meereen on Drogon as the masters’ fleet bombards the city.',
+      it: 'La regina che serve, che torna a Meereen su Drogon mentre la flotta dei padroni bombarda la città.',
+    },
+  },
+  greJorah58: {
+    character: 'jorah-mormont',
+    type: { en: 'Teacher', it: 'Maestro' },
+    summary: {
+      en: 'The knight who taught him words of the Common Tongue, banished by Daenerys. Jorah found the queen with Daario, then left to find a cure for his greyscale.',
+      it: 'Il cavaliere che gli ha insegnato parole della lingua comune, esiliato da Daenerys. Jorah ha ritrovato la regina con Daario, poi è partito a cercare una cura per il suo morbo grigio.',
+    },
+  },
+  greMissandei58: {
+    character: 'missandei',
+    type: { en: 'Beloved', it: 'Amata' },
+    summary: {
+      en: 'Daenerys’s interpreter, who kissed him when he woke from his wounds, and who held Meereen with him and Tyrion while the queen was gone.',
+      it: 'L’interprete di Daenerys, che lo ha baciato quando si è risvegliato dalle ferite, e che ha tenuto Meereen con lui e Tyrion mentre la regina era lontana.',
+    },
+  },
+  misGreyWorm58: {
+    character: 'grey-worm',
+    type: { en: 'Beloved', it: 'Amato' },
+    summary: {
+      en: 'The Unsullied commander, whom she kissed when he woke from his wounds, and who held Meereen with her and Tyrion while the queen was gone.',
+      it: 'Il comandante degli Immacolati, che lei ha baciato quando si è risvegliato dalle ferite, e che ha tenuto Meereen con lei e Tyrion mentre la regina era lontana.',
+    },
+  },
+  greDaenerys59: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves. When the masters demanded Grey Worm and Missandei back to be sold, she burned their fleet, and Grey Worm cut the throats of two of the masters.',
+      it: 'La regina che serve. Quando i padroni hanno preteso di riavere Verme Grigio e Missandei per venderli, lei ha bruciato la loro flotta, e Verme Grigio ha tagliato la gola a due dei padroni.',
+    },
+  },
+  greGrazdan59: {
+    character: 'grazdan-mo-eraz',
+    type: { en: 'Slain slaver', it: 'Schiavista ucciso' },
+    summary: {
+      en: 'The master of Yunkai, back with the slavers’ fleet, who wanted Grey Worm back to sell. After the battle Grey Worm cut his throat.',
+      it: 'Il padrone di Yunkai, tornato con la flotta degli schiavisti, che voleva riavere Verme Grigio per venderlo. Dopo la battaglia Verme Grigio gli ha tagliato la gola.',
+    },
+  },
+  greDaario59: {
+    character: 'daario-naharis',
+    type: { en: 'Comrade in arms', it: 'Compagno d’armi' },
+    summary: {
+      en: 'The sellsword captain, who found the queen with Jorah and led her Dothraki against the Sons of the Harpy in Meereen.',
+      it: 'Il capitano mercenario, che ha ritrovato la regina con Jorah e ha guidato i dothraki di lei contro i Figli dell’Arpia a Meereen.',
+    },
+  },
+  greDaenerys60: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves, who sails for Westeros with Grey Worm and the Unsullied.',
+      it: 'La regina che serve, che salpa per Westeros con Verme Grigio e gli Immacolati.',
+    },
+  },
+  greTyrion60: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'Tyrion Lannister, who ruled Meereen with Grey Worm while the queen was gone, and whom she has named her Hand.',
+      it: 'Tyrion Lannister, che ha governato Meereen con Verme Grigio mentre la regina era lontana, e che lei ha nominato suo Primo Cavaliere.',
+    },
+  },
+  greDaario60: {
+    character: 'daario-naharis',
+    type: { en: 'Comrade in arms', it: 'Compagno d’armi' },
+    summary: {
+      en: 'The sellsword captain, whom the queen leaves in Meereen with the Second Sons to keep the peace.',
+      it: 'Il capitano mercenario, che la regina lascia a Meereen con i Secondi Figli a mantenere la pace.',
+    },
+  },
+  misTyrion52: {
+    character: 'tyrion-lannister',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Tyrion Lannister, the queen’s adviser, who holds Meereen with Missandei and Grey Worm while she is gone. Tyrion went down alone to the chained dragons and freed them.',
+      it: 'Tyrion Lannister, il consigliere della regina, che tiene Meereen con Missandei e Verme Grigio mentre lei è lontana. Tyrion è sceso da solo dai draghi incatenati e li ha liberati.',
+    },
+  },
+  misGreyWorm52: {
+    character: 'grey-worm',
+    type: { en: 'Beloved', it: 'Amato' },
+    summary: {
+      en: 'The Unsullied commander, whom she kissed when he woke from his wounds. Grey Worm and Missandei hold Meereen with Tyrion while the queen is gone.',
+      it: 'Il comandante degli Immacolati, che lei ha baciato quando si è risvegliato dalle ferite. Verme Grigio e Missandei tengono Meereen con Tyrion mentre la regina è lontana.',
+    },
+  },
+  misTyrion54: {
+    character: 'tyrion-lannister',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Tyrion Lannister, the queen’s adviser, who offered the masters seven years to end slavery in their cities. Missandei told Tyrion that he does not know what slavery is, but backed his offer before the freedmen.',
+      it: 'Tyrion Lannister, il consigliere della regina, che ha offerto ai padroni sette anni per mettere fine alla schiavitù nelle loro città. Missandei ha detto a Tyrion che non sa che cosa sia la schiavitù, ma ha sostenuto l’offerta di Tyrion davanti ai liberti.',
+    },
+  },
+  misGrazdan54: {
+    character: 'grazdan-mo-eraz',
+    type: { en: 'Master of Yunkai', it: 'Padrone di Yunkai' },
+    summary: {
+      en: 'A master of Yunkai, one of the three envoys who came to Meereen to hear Tyrion’s offer. Missandei warns Tyrion that the masters will use him.',
+      it: 'Un padrone di Yunkai, uno dei tre inviati venuti a Meereen ad ascoltare l’offerta di Tyrion. Missandei avverte Tyrion che i padroni lo useranno.',
+    },
+  },
+  misTyrion58: {
+    character: 'tyrion-lannister',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Tyrion Lannister, the queen’s adviser, with whom she shared wine and a joke. When the masters’ fleet bombarded the city, Tyrion admitted his diplomacy had failed.',
+      it: 'Tyrion Lannister, il consigliere della regina, con cui lei ha diviso il vino e una barzelletta. Quando la flotta dei padroni ha bombardato la città, Tyrion ha ammesso che la sua diplomazia era fallita.',
+    },
+  },
+  misDaenerys58: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen she serves, who comes back to Meereen on Drogon as the masters’ fleet bombards the city.',
+      it: 'La regina che serve, che torna a Meereen su Drogon mentre la flotta dei padroni bombarda la città.',
+    },
+  },
+  misDaenerys59: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen she serves. When the masters demanded Missandei and Grey Worm back to be sold, the queen burned their fleet.',
+      it: 'La regina che serve. Quando i padroni hanno preteso di riavere Missandei e Verme Grigio per venderli, la regina ha bruciato la loro flotta.',
+    },
+  },
+  misGrazdan59: {
+    character: 'grazdan-mo-eraz',
+    type: { en: 'Slain slaver', it: 'Schiavista ucciso' },
+    summary: {
+      en: 'The master of Yunkai, back with the slavers’ fleet, who wanted Missandei back as a slave. After the battle Grey Worm cut his throat.',
+      it: 'Il padrone di Yunkai, tornato con la flotta degli schiavisti, che voleva riavere Missandei come schiava. Dopo la battaglia Verme Grigio gli ha tagliato la gola.',
+    },
+  },
+  misGreyWorm59: {
+    character: 'grey-worm',
+    type: { en: 'Beloved', it: 'Amato' },
+    summary: {
+      en: 'The Unsullied commander, whom she kissed when he woke from his wounds. After the battle Grey Worm cut the throats of two of the masters.',
+      it: 'Il comandante degli Immacolati, che lei ha baciato quando si è risvegliato dalle ferite. Dopo la battaglia Verme Grigio ha tagliato la gola a due dei padroni.',
+    },
+  },
+  misDaario59: {
+    character: 'daario-naharis',
+    type: { en: 'Sellsword captain', it: 'Capitano mercenario' },
+    summary: {
+      en: 'The sellsword captain, who found the queen with Jorah and led her Dothraki against the Sons of the Harpy in Meereen.',
+      it: 'Il capitano mercenario, che ha ritrovato la regina con Jorah e ha guidato i dothraki di lei contro i Figli dell’Arpia a Meereen.',
+    },
+  },
+  misDaenerys60: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen she serves, beside whom Missandei stands on the deck of the flagship as the fleet sails for Westeros.',
+      it: 'La regina che serve, accanto a cui Missandei sta sul ponte della nave ammiraglia mentre la flotta salpa per Westeros.',
+    },
+  },
+  misTyrion60: {
+    character: 'tyrion-lannister',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'Tyrion Lannister, who ruled Meereen with Missandei’s help while the queen was gone, and whom the queen has named her Hand.',
+      it: 'Tyrion Lannister, che ha governato Meereen con l’aiuto di Missandei mentre la regina era lontana, e che la regina ha nominato suo Primo Cavaliere.',
+    },
+  },
+  misDaario60: {
+    character: 'daario-naharis',
+    type: { en: 'Sellsword captain', it: 'Capitano mercenario' },
+    summary: {
+      en: 'The sellsword captain, whom the queen leaves in Meereen with the Second Sons to keep the peace.',
+      it: 'Il capitano mercenario, che la regina lascia a Meereen con i Secondi Figli a mantenere la pace.',
+    },
+  },
+  graTyrion54: {
+    character: 'tyrion-lannister',
+    type: { en: 'Queen’s adviser', it: 'Consigliere della regina' },
+    summary: {
+      en: 'The queen’s adviser in Meereen, who offered him and the other masters seven years to end slavery, with payment for their losses, if their cities stop funding the Sons of the Harpy.',
+      it: 'Il consigliere della regina a Meereen, che a lui e agli altri padroni ha offerto sette anni per mettere fine alla schiavitù, con un compenso per le perdite, se le loro città smettono di finanziare i Figli dell’Arpia.',
+    },
+  },
+  graDaenerys54: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Invader', it: 'Invasora' },
+    summary: {
+      en: 'The queen who took Yunkai and Meereen from the masters. Outside Yunkai he offered her gold to spare the city, and her dragons drove him off.',
+      it: 'La regina che ha tolto Yunkai e Meereen ai padroni. Fuori Yunkai lui le ha offerto dell’oro perché risparmiasse la città, e i draghi di lei lo hanno scacciato.',
+    },
+  },
+  graDaenerys59: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'The dragon queen, back in Meereen. When he offered to let her leave if she gave up her Unsullied, her interpreter and her dragons, she rode Drogon against the masters’ fleet. At her word Grey Worm cut his throat.',
+      it: 'La regina dei draghi, tornata a Meereen. Quando lui le ha offerto di lasciarla andare se rinunciava agli Immacolati, alla sua interprete e ai draghi, lei ha cavalcato Drogon contro la flotta dei padroni. All’ordine della regina Verme Grigio gli ha tagliato la gola.',
+    },
+  },
+  graGreyWorm59: {
+    character: 'grey-worm',
+    type: { en: 'Killer', it: 'Uccisore' },
+    summary: {
+      en: 'The commander of the Unsullied, whom the masters wanted back to sell. After the battle Grey Worm cut his throat.',
+      it: 'Il comandante degli Immacolati, che i padroni volevano riavere per venderlo. Dopo la battaglia Verme Grigio gli ha tagliato la gola.',
+    },
+  },
+  // The books.
+  graBDaenerys272: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Invader', it: 'Invasora' },
+    summary: {
+      en: 'The queen who went on to take Meereen. Outside Yunkai he brought her gold to spare the city and threatened to sell her as a bedslave; she sent him back with his gold and a warning that she would attack in three days.',
+      it: 'La regina che poi ha preso Meereen. Fuori Yunkai lui le ha portato oro perché risparmiasse la città e ha minacciato di venderla come schiava di letto; lei lo ha rimandato indietro con il suo oro e con l’avvertimento che avrebbe attaccato fra tre giorni.',
+    },
+  },
+  daaBDaenerys295: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves, to whom he came back from Lhazar with his company. His savage advice angered her, and she will not see Daario alone.',
+      it: 'La regina che serve, presso cui è tornato da Lhazar con la sua compagnia. I consigli brutali di Daario l’hanno irritata, e lei non vuole vederlo da sola.',
+    },
+  },
+  daaBDaenerys308: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen and lover', it: 'Regina e amante' },
+    summary: {
+      en: 'The queen he serves, who took him to her bed when he came back with sellswords who left Yunkai for him.',
+      it: 'La regina che serve, che lo ha portato nel proprio letto quando lui è tornato con dei mercenari che avevano lasciato Yunkai per lui.',
+    },
+  },
+  daaBDaenerys315: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen and lover', it: 'Regina e amante' },
+    summary: {
+      en: 'The queen he loves, who married Hizdahr for the peace of Meereen. Daario asked her to marry him instead, knowing she would not.',
+      it: 'La regina che ama, che ha sposato Hizdahr per la pace di Meereen. Daario le ha chiesto di sposare lui, sapendo che non lo avrebbe fatto.',
+    },
+  },
+  daaBQuentyn315: {
+    character: 'quentyn-martell',
+    type: { en: 'Dornish prince', it: 'Principe dorniano' },
+    summary: {
+      en: 'One of three Dornishmen who left the Windblown and came over to Daario, who brought them to the queen. Quentyn is a prince of Dorne.',
+      it: 'Uno dei tre dorniani che hanno lasciato la Compagnia del Vento e sono passati con Daario, che li ha portati dalla regina. Quentyn è un principe di Dorne.',
+    },
+  },
+  daaBHizdahr315: {
+    character: 'hizdahr-zo-loraq',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The nobleman the queen married for the peace of Meereen.',
+      it: 'Il nobile che la regina ha sposato per la pace di Meereen.',
+    },
+  },
+  daaBDaenerys322: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen and lover', it: 'Regina e amante' },
+    summary: {
+      en: 'The queen he loves, who gave him to the Yunkai’i as a hostage for the peace.',
+      it: 'La regina che ama, che lo ha consegnato a Yunkai come ostaggio per la pace.',
+    },
+  },
+  greBDaenerys302: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen who freed the Unsullied. He brought her word that Astapor has fallen and its sick survivors are fleeing toward Meereen.',
+      it: 'La regina che ha liberato gli Immacolati. Lui le ha portato la notizia che Astapor è caduta e che i superstiti malati fuggono verso Meereen.',
+    },
+  },
+  greBDaenerys308: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen who freed the Unsullied, who sent him with fifty men to wash and feed the sick Astapori outside the walls and burn their dead.',
+      it: 'La regina che ha liberato gli Immacolati, e che lo ha mandato con cinquanta uomini a lavare e nutrire gli astapori malati fuori dalle mura e a bruciarne i morti.',
+    },
+  },
+  greBDaenerys342: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen who freed the Unsullied, missing since she flew from the great pit on Drogon’s back.',
+      it: 'La regina che ha liberato gli Immacolati, scomparsa da quando è volata via dalla grande fossa in groppa a Drogon.',
+    },
+  },
+  greBBarristan342: {
+    character: 'barristan-selmy',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'The old knight who leads the council ruling Meereen in the queen’s absence. With Grey Worm and the council, Barristan plans battle against the Yunkai’i.',
+      it: 'Il vecchio cavaliere che guida il consiglio che governa Meereen in assenza della regina. Con Verme Grigio e il consiglio, Barristan prepara la battaglia contro Yunkai.',
+    },
+  },
+  misBDaenerys283: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen she serves, who offered to send her home to Naath when the Sons of the Harpy killed one of Missandei’s brothers. Missandei feels safer with the queen.',
+      it: 'La regina che serve, che si è offerta di rimandarla a casa, a Naath, quando i Figli dell’Arpia hanno ucciso uno dei fratelli di Missandei. Missandei si sente più al sicuro con la regina.',
+    },
+  },
+  misBDaenerys322: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen she serves, whom Missandei comforted on the night of the peace feast with talk of Naath.',
+      it: 'La regina che serve, che Missandei ha consolato la notte del banchetto per la pace parlandole di Naath.',
+    },
+  },
+  misBDaenerys327: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen she serves, carried off from the great pit on Drogon’s back. Missandei is sure the queen would not leave them behind.',
+      it: 'La regina che serve, portata via dalla grande fossa in groppa a Drogon. Missandei è sicura che la regina non li abbandonerebbe.',
+    },
+  },
+  misBBarristan327: {
+    character: 'barristan-selmy',
+    type: { en: 'Protector', it: 'Protettore' },
+    summary: {
+      en: 'The old knight of the queen’s guard, to whom Missandei brings Skahaz’s request for a secret meeting.',
+      it: 'Il vecchio cavaliere della guardia della regina, a cui Missandei porta la richiesta di Skahaz di un incontro segreto.',
+    },
+  },
+  misBBarristan342: {
+    character: 'barristan-selmy',
+    type: { en: 'Hand of the Queen', it: 'Primo Cavaliere della regina' },
+    summary: {
+      en: 'The old knight who rules Meereen as the queen’s Hand until she returns. Missandei was the only one who would help Barristan tend the dying Quentyn.',
+      it: 'Il vecchio cavaliere che governa Meereen come Primo Cavaliere della regina finché lei non torna. Missandei è stata l’unica disposta ad aiutare Barristan a curare Quentyn morente.',
+    },
+  },
+  misBQuentyn342: {
+    character: 'quentyn-martell',
+    type: { en: 'Late prince', it: 'Principe defunto' },
+    summary: {
+      en: 'The prince of Dorne, burned when he tried to tame the queen’s dragons. Missandei helped Barristan tend Quentyn for the three days he took to die.',
+      it: 'Il principe di Dorne, bruciato quando ha cercato di domare i draghi della regina. Missandei ha aiutato Barristan a curare Quentyn nei tre giorni che ci ha messo a morire.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season3Relationships = {
   // Essos (#1650). The show: "Walk of Punishment" (episode 23), "Kissed by
   // Fire" (25) and "Second Sons" (28). The books: Daenerys III (chapter
@@ -5194,6 +5664,120 @@ export const season3Relationships = {
         meereen5.misDaenerys49,
         meereen5.misGreyWorm45,
         essos.misMero,
+      ],
+    },
+    // Stage 6, Meereen and the Dothraki (#1968).
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        meereen5.misTyrion50,
+        meereen5.misDaario50,
+        meereen5.misDaenerys49,
+        meereen5.misGreyWorm45,
+      ],
+    },
+    {
+      episode: 52,
+      chapter: 277,
+      source: 'episode',
+      value: [
+        meereen6.misTyrion52,
+        meereen6.misGreyWorm52,
+        meereen5.misDaario50,
+        meereen5.misDaenerys49,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 322,
+      source: 'episode',
+      value: [
+        meereen6.misTyrion54,
+        meereen6.misGrazdan54,
+        meereen6.misGreyWorm52,
+        meereen5.misDaenerys49,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 342,
+      source: 'episode',
+      value: [
+        meereen6.misDaenerys58,
+        meereen6.misTyrion58,
+        meereen6.misGreyWorm58,
+        meereen6.misGrazdan54,
+      ],
+    },
+    {
+      episode: 59,
+      chapter: 342,
+      source: 'episode',
+      value: [
+        meereen6.misDaenerys59,
+        meereen6.misGrazdan59,
+        meereen6.misGreyWorm59,
+        meereen6.misDaario59,
+        meereen6.misTyrion58,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        meereen6.misDaenerys60,
+        meereen6.misTyrion60,
+        meereen6.misDaario60,
+        meereen6.misGreyWorm59,
+        meereen6.misGrazdan59,
+      ],
+    },
+    {
+      episode: 52,
+      chapter: 283,
+      source: 'chapter',
+      value: [
+        meereen6.misBDaenerys283,
+        essos4.misBarristan201,
+        essos4.misMero201,
+        essos.misKraznys,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 322,
+      source: 'chapter',
+      value: [
+        meereen6.misBDaenerys322,
+        essos4.misBarristan201,
+        essos4.misMero201,
+        essos.misKraznys,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 327,
+      source: 'chapter',
+      value: [
+        meereen6.misBDaenerys327,
+        meereen6.misBBarristan327,
+        essos4.misMero201,
+        essos.misKraznys,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 342,
+      source: 'chapter',
+      value: [
+        meereen6.misBBarristan342,
+        meereen6.misBQuentyn342,
+        meereen6.misBDaenerys327,
+        essos4.misMero201,
+        essos.misKraznys,
       ],
     },
   ],
@@ -5337,6 +5921,98 @@ export const season3Relationships = {
         meereen5.greMissandei45,
       ],
     },
+    // Stage 6, Meereen and the Dothraki (#1968).
+    {
+      episode: 52,
+      chapter: 277,
+      source: 'episode',
+      value: [
+        meereen6.greTyrion52,
+        meereen6.greMissandei52,
+        meereen5.greDaario50,
+        meereen5.greDaenerys50,
+        meereen5.greJorah50,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 322,
+      source: 'episode',
+      value: [
+        meereen6.greTyrion54,
+        meereen6.greGrazdan54,
+        meereen6.greMissandei52,
+        meereen5.greDaenerys50,
+        meereen5.greJorah50,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 342,
+      source: 'episode',
+      value: [
+        meereen6.greDaenerys58,
+        meereen6.greTyrion58,
+        meereen6.greMissandei58,
+        meereen6.greJorah58,
+        meereen6.greGrazdan54,
+      ],
+    },
+    {
+      episode: 59,
+      chapter: 342,
+      source: 'episode',
+      value: [
+        meereen6.greDaenerys59,
+        meereen6.greGrazdan59,
+        meereen6.greDaario59,
+        meereen6.greTyrion58,
+        meereen6.greMissandei58,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        meereen6.greDaenerys60,
+        meereen6.greTyrion60,
+        meereen6.greDaario60,
+        meereen6.greMissandei58,
+        meereen6.greGrazdan59,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 302,
+      source: 'chapter',
+      value: [
+        meereen6.greBDaenerys302,
+        essos4.greDaario201,
+        essos4.greJorah201,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 308,
+      source: 'chapter',
+      value: [
+        meereen6.greBDaenerys308,
+        essos4.greDaario201,
+        essos4.greJorah201,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 342,
+      source: 'chapter',
+      value: [
+        meereen6.greBDaenerys342,
+        meereen6.greBBarristan342,
+        essos4.greDaario201,
+        essos4.greJorah201,
+      ],
+    },
   ],
   // The show keeps the gold and gives Drogon no name in this stage; the
   // books' envoy takes his gold back after Drogon burns his tokar (Game of
@@ -5353,6 +6029,33 @@ export const season3Relationships = {
       chapter: 186,
       source: 'chapter',
       value: [essos.graDaenerysBooks, essos.graDrogon],
+    },
+    // Stage 6, the show (#1968): the master of Yunkai at Meereen. He keeps
+    // the cards he died with.
+    {
+      episode: 54,
+      chapter: 322,
+      source: 'episode',
+      value: [meereen6.graTyrion54, meereen6.graDaenerys54, essos.graMissandei],
+    },
+    {
+      episode: 59,
+      chapter: 342,
+      source: 'episode',
+      value: [
+        meereen6.graDaenerys59,
+        meereen6.graGreyWorm59,
+        meereen6.graTyrion54,
+        essos.graMissandei,
+      ],
+    },
+    // The books: Dance tells nothing of him, so an opening at 272 only
+    // moves the queen out of her camp outside Yunkai.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [meereen6.graBDaenerys272, essos.graDrogon],
     },
   ],
   // The show's Daario kills him in "Second Sons" (28), the episode that
@@ -5545,6 +6248,109 @@ export const season3Relationships = {
         meereen5.daaTyrion50,
         meereen5.daaGreyWorm50,
         meereen5.daaHizdahr49,
+      ],
+    },
+    // Stage 6, Meereen and the Dothraki (#1968).
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        meereen6.daaDaenerys51,
+        meereen6.daaJorah51,
+        meereen5.daaTyrion50,
+        meereen5.daaGreyWorm50,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        meereen6.daaDaenerys54,
+        meereen6.daaJorah54,
+        meereen5.daaTyrion50,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        meereen6.daaJorah55,
+        meereen6.daaDaenerys54,
+        meereen5.daaTyrion50,
+      ],
+    },
+    {
+      episode: 56,
+      chapter: 343,
+      source: 'episode',
+      value: [
+        meereen6.daaDaenerys56,
+        meereen6.daaJorah55,
+        meereen5.daaTyrion50,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        meereen6.daaDaenerys60,
+        meereen6.daaTyrion60,
+        meereen6.daaGreyWorm60,
+        meereen6.daaJorah55,
+      ],
+    },
+    {
+      episode: 51,
+      chapter: 274,
+      source: 'chapter',
+      value: [essos4.daaDaenerys215, essos4.daaJorah215, essos4.daaGreyWorm201],
+    },
+    {
+      episode: 58,
+      chapter: 295,
+      source: 'chapter',
+      value: [
+        meereen6.daaBDaenerys295,
+        essos4.daaJorah215,
+        essos4.daaGreyWorm201,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 308,
+      source: 'chapter',
+      value: [
+        meereen6.daaBDaenerys308,
+        essos4.daaJorah215,
+        essos4.daaGreyWorm201,
+      ],
+    },
+    {
+      episode: 56,
+      chapter: 315,
+      source: 'chapter',
+      value: [
+        meereen6.daaBDaenerys315,
+        meereen6.daaBQuentyn315,
+        meereen6.daaBHizdahr315,
+        essos4.daaJorah215,
+        essos4.daaGreyWorm201,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 322,
+      source: 'chapter',
+      value: [
+        meereen6.daaBDaenerys322,
+        meereen6.daaBQuentyn315,
+        meereen6.daaBHizdahr315,
+        essos4.daaJorah215,
+        essos4.daaGreyWorm201,
       ],
     },
   ],

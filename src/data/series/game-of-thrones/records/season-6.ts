@@ -594,6 +594,7 @@ export const season6: ThronesSaga = {
     // Vaes Dothrak (Game of Thrones Wiki, Moro and "The Red Woman"). No
     // Dance chapter tells it, so chapter 344 orders every entry.
     'moro': {
+      relationships: season6Relationships.moro, // #1968
       role: {
         it: 'Khal a capo di un khalasar dothraki',
         en: 'Khal at the head of a Dothraki khalasar',
@@ -626,6 +627,7 @@ export const season6: ThronesSaga = {
     // take him, whose captain he does not trust (A Wiki of Ice and Fire,
     // Chapter 6).
     'quentyn-martell': {
+      relationships: season6Relationships['quentyn-martell'], // #1968
       role: [
         {
           episode: 51,
@@ -690,6 +692,7 @@ export const season6: ThronesSaga = {
     // Daenerys, so the company stands with the winners either way (A Wiki
     // of Ice and Fire, Chapter 25 and Tattered Prince).
     'tattered-prince': {
+      relationships: season6Relationships['tattered-prince'], // #1968
       role: {
         it: 'Capitano della Compagnia del Vento',
         en: 'Captain of the Windblown',
@@ -717,6 +720,7 @@ export const season6: ThronesSaga = {
     // Harpy, and he urges her to answer the Harpy's killings with blood (A
     // Wiki of Ice and Fire, Chapters 2, 11, 16 and 23, and Skahaz mo Kandaq).
     'skahaz-mo-kandaq': {
+      relationships: season6Relationships['skahaz-mo-kandaq'], // #1968
       role: [
         {
           episode: 58,
