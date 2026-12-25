@@ -21,7 +21,7 @@ const RECORDS = [
   { id: 'victoria-cindry', episode: 342, chapter: 452 },
   { id: 'ryuma', episode: 345, chapter: 462 },
   { id: 'oars', episode: 358, chapter: 472 },
-  { id: 'yorki', episode: 380, chapter: 489 },
+  { id: 'yorki', episode: 380, chapter: 487 },
   { id: 'hildon', episode: 339, chapter: 444 },
   { id: 'cerberus-thriller-bark', episode: 339, chapter: 444 },
   { id: 'buhichuck', episode: 341, chapter: 447 },

@@ -476,7 +476,7 @@ const retained = {
     },
   },
   rebeccaViola: {
-    character: 'viola',
+    character: 'violet',
     type: { en: 'Aunt', it: 'Zia' },
     summary: {
       en: 'Viola is Rebecca’s aunt and has watched over her during Doflamingo’s rule.',
@@ -637,7 +637,7 @@ const retained = {
     },
   },
   rikuViola: {
-    character: 'viola',
+    character: 'violet',
     type: { en: 'Daughter', it: 'Figlia' },
     summary: {
       en: 'Viola agrees to serve Doflamingo to save Riku’s life.',
@@ -1189,8 +1189,8 @@ const retained = {
     character: 'sanji',
     type: { en: 'Ally', it: 'Alleato' },
     summary: {
-      en: 'Viola reads Sanji’s intentions and decides to help him instead of handing him over.',
-      it: 'Viola legge le intenzioni di Sanji e decide di aiutarlo invece di consegnarlo.',
+      en: 'Violet reads Sanji’s intentions and decides to help him instead of handing him over.',
+      it: 'Violet legge le intenzioni di Sanji e decide di aiutarlo invece di consegnarlo.',
     },
   },
   violaRiku: {
@@ -1501,11 +1501,11 @@ const retained = {
     },
   },
   glaViola: {
-    character: 'viola',
+    character: 'violet',
     type: { en: 'Defector he pursues', it: 'Disertrice che vuole punire' },
     summary: {
-      en: 'Gladius wants to punish Viola for turning against the crew.',
-      it: 'Gladius vuole punire Viola per essersi rivoltata contro la ciurma.',
+      en: 'Gladius wants to punish Violet for turning against the crew.',
+      it: 'Gladius vuole punire Violet per essersi rivoltata contro la ciurma.',
     },
   },
   glaBarto: {
@@ -1608,7 +1608,7 @@ const retained = {
     },
   },
   kyrosViola: {
-    character: 'viola',
+    character: 'violet',
     type: { en: 'Sister-in-law', it: 'Cognata' },
     summary: {
       en: 'Viola is the younger sister of Kyros’s wife and recognises his kindness.',
@@ -2226,7 +2226,7 @@ const retained = {
     },
   },
   tankViola: {
-    character: 'viola',
+    character: 'violet',
     type: { en: 'Princess he protects', it: 'Principessa che protegge' },
     summary: {
       en: 'Tank has watched over Viola during the years after her father’s overthrow.',
@@ -2250,7 +2250,7 @@ const retained = {
     },
   },
   wiccaViola: {
-    character: 'viola',
+    character: 'violet',
     type: { en: 'Ally she trusts', it: 'Alleata di cui si fida' },
     summary: {
       en: 'Viola has watched over Wicca with her power, and thanks her for believing in her father.',
@@ -2306,7 +2306,7 @@ const retained = {
     },
   },
   scarViola: {
-    character: 'viola',
+    character: 'violet',
     type: { en: 'Younger sister', it: 'Sorella minore' },
     summary: {
       en: 'Viola visits Scarlett’s new family from time to time.',
@@ -3356,7 +3356,7 @@ export const dressrosaRelationships = {
     },
   ],
   // No romance with Sanji is inferred.
-  'viola': [
+  'violet': [
     { episode: 642, chapter: 712, value: [retained.violaSanji] },
     {
       episode: 660,

@@ -1,3 +1,5 @@
+import type { LocalizedText } from '~/data/types'
+
 import { eastBlueChronicles } from './east-blue.chronicle'
 import { eastBlueRelationships } from './east-blue.relationships'
 import type { OnePieceAffiliation, OnePieceSaga } from './saga'
@@ -72,6 +74,36 @@ const ARLONG_OFFICER = {
   it: 'Pirati di Arlong, ufficiale',
   en: 'Arlong Pirates, officer',
 }
+
+const TAKOYAKI_SELLER = {
+  it: 'Venditore di takoyaki a Sabaody',
+  en: 'Takoyaki seller at Sabaody',
+}
+
+/**
+ * Jinbe's story, told with this line still true: Arlong and his men are in
+ * Fisher Tiger's crew in chapter 620, episode 540, and part with it in
+ * chapter 624, episode 544.
+ */
+const inTheSunPirates = (now: LocalizedText): OnePieceAffiliation[] => [
+  {
+    episode: 540,
+    chapter: 620,
+    factions: ['sun-pirates'],
+    value: {
+      it: `${now.it}; anni prima nei Pirati del Sole`,
+      en: `${now.en}; in the Sun Pirates years before`,
+    },
+  },
+  {
+    episode: 544,
+    chapter: 624,
+    value: {
+      it: `${now.it}; un tempo nei Pirati del Sole`,
+      en: `${now.en}; once of the Sun Pirates`,
+    },
+  },
+]
 
 export const eastBlue: OnePieceSaga = {
   name: { it: 'Saga del East Blue', en: 'East Blue Saga' },
@@ -2840,6 +2872,7 @@ export const eastBlue: OnePieceSaga = {
         // The anime never shows the arrest; Hatchan first tells it at 387,
         // the same scene as the status.
         { episode: 387, chapter: 492, value: ARRESTED },
+        ...inTheSunPirates(ARRESTED),
       ],
       // Told in Jinbe's flashback (ch 621, ep 540): nothing in the Arlong Park
       // arc ties him to the island.
@@ -2925,14 +2958,8 @@ export const eastBlue: OnePieceSaga = {
         },
         // No arrest entry: at 387 (chapter 492) he says the Marines took the
         // crew and he got away.
-        {
-          episode: 386,
-          chapter: 492,
-          value: {
-            it: 'Venditore di takoyaki a Sabaody',
-            en: 'Takoyaki seller at Sabaody',
-          },
-        },
+        { episode: 386, chapter: 492, value: TAKOYAKI_SELLER },
+        ...inTheSunPirates(TAKOYAKI_SELLER),
       ],
       // He calls himself the number-two swordsman on Fish-Man Island in ch 84,
       // ep 39.
@@ -2971,6 +2998,7 @@ export const eastBlue: OnePieceSaga = {
         },
         // Hatchan says that the Marines took Arlong and the rest of the crew.
         { episode: 387, chapter: 492, value: ARRESTED },
+        ...inTheSunPirates(ARRESTED),
       ],
     },
     'chew': {
@@ -3003,6 +3031,7 @@ export const eastBlue: OnePieceSaga = {
         },
         // Hatchan says that the Marines took Arlong and the rest of the crew.
         { episode: 387, chapter: 492, value: ARRESTED },
+        ...inTheSunPirates(ARRESTED),
       ],
     },
     'nojiko': {

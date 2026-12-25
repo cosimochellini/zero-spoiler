@@ -690,7 +690,7 @@ export const CHRONICLE_SOURCES = {
     },
     377: {
       source: 'https://onepiece.fandom.com/wiki/Episode_377',
-      note: 'The long summary of 377 ends with Sanji finding Zoro: “nothing happened”.',
+      note: 'The long summary of 377 ends with Sanji finding Zoro: “nothing happened”. Zoro’s cut does wound Kuma and bares the metal: Episode_377, and Chapter_485 for the shoulder (#2013). Chapter 485 tells it all.',
     },
     404: {
       source: 'https://onepiece.fandom.com/wiki/Episode_404',
@@ -1305,7 +1305,7 @@ export const CHRONICLE_SOURCES = {
     },
     380: {
       source: 'https://onepiece.fandom.com/wiki/Episode_380',
-      note: 'Per the episode’s own title, about Binks’ Sake as the song linking past and present: Yorki’s illness, the crew splitting up, and his farewell request that Brook send them off with their song, distinct from the poisoning and Tone Dial recording already told at ep 381.',
+      note: 'Per the episode’s own title, about Binks’ Sake as the song linking past and present: Yorki’s illness, the crew splitting up, and his farewell request that Brook send them off with their song, distinct from the poisoning and Tone Dial recording already told at ep 381. Chapter_487 tells it all, and names the song (#2013). No page has Brook playing or Yorki laughing as they part, so neither is told.',
     },
     381: {
       source: 'https://onepiece.fandom.com/wiki/Episode_381',
@@ -1707,7 +1707,7 @@ export const CHRONICLE_SOURCES = {
     },
     377: {
       source: 'https://onepiece.fandom.com/wiki/Episode_377',
-      note: 'Kuma draws all the pain out of Luffy’s body into a bubble; Zoro takes it in his place, resolving within this episode’s Long Summary (“nothing happened”).',
+      note: 'Kuma draws all the pain out of Luffy’s body into a bubble; Zoro takes it in his place, resolving within this episode’s Long Summary (“nothing happened”). Zoro’s cut does wound him: Episode_377, and Chapter_485 for the shoulder (#2013). Chapter 485 tells it all.',
     },
     405: {
       source: 'https://onepiece.fandom.com/wiki/Episode_405',
@@ -6846,7 +6846,7 @@ export const CHRONICLE_SOURCES = {
       note: 'Chapter 800 and episode 745 (Kyros page n:c800; Episode_745: on the Flower Field Rebecca and Kyros watch the Straw Hats depart holding bare hands). Whether it is the first time ever (chapter) or the first in ten years (episode) differs, so the story says only that it is his bare hand.',
     },
   },
-  'viola': {
+  'violet': {
     '697:758': {
       source: 'https://onepiece.fandom.com/wiki/Episode_697',
       note: 'Chapter 758 and episode 697 (Viola page n:c758; Episode_697: Usopp’s shot guided by Viola’s ability while Riku and the others hold off the mob, Sugar unconscious again, Viola congratulating a tied-up Usopp, Luffy and Law reaching Doflamingo). Added after the independent verifier (#2135). Usopp’s “A shot into the palace” tells his side.',

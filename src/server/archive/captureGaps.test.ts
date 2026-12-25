@@ -415,7 +415,7 @@ describe('the stories that tell a capture', () => {
     { owner: 'sanji', en: 'Violet’s memories', at: [641, 712] },
     // Violet hands over the map in chapter 713, episode 643: a chapter after
     // she frees him.
-    { owner: 'viola', en: 'A map for Sanji', at: [643, 713] },
+    { owner: 'violet', en: 'A map for Sanji', at: [643, 713] },
     { owner: 'trafalgar-law', en: 'Carried to the palace', at: [662, 730] },
     { owner: 'trafalgar-law', en: 'Thrown out with the rest', at: [680, 745] },
     { owner: 'tony-tony-chopper', en: 'Inside the mirror', at: [797, 836] },

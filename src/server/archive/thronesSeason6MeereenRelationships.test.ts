@@ -2630,6 +2630,24 @@ function listedSteps(owner: string): string[] {
 /** Owners whose other medium another group's table pins. */
 const ONLY: Record<string, Unit> = { varys: 'episode' }
 
+/**
+ * Owners whose show steps this group pins only from "The Broken Man" (57):
+ * Theon's and Asha's earlier steps are the North's (#1965) and the Iron
+ * Islands group's (#1970).
+ */
+const SHOW_FROM: Partial<Record<string, number>> = {
+  'asha-greyjoy': 57,
+  'theon-greyjoy': 57,
+}
+
+/** Whether a `unit count` step of the owner is this group's to pin. */
+function ownStep(owner: string, step: string): boolean {
+  const from = SHOW_FROM[owner]
+  const [unit, count] = step.split(' ', 2)
+
+  return from === undefined || (unit === 'episode' && Number(count) >= from)
+}
+
 /** The group's dead, the medium, and the count each dies at. */
 const DEAD: [string, Unit, number][] = [
   ['moro', 'episode', 54],
@@ -2660,6 +2678,7 @@ describe('Game of Thrones sixth-stage Meereen pin table', () => {
       expect(listedSteps(owner)).toStrictEqual(
         stageSixSteps(owner)
           .filter((step) => only === undefined || step.startsWith(only))
+          .filter((step) => ownStep(owner, step))
           .toSorted((a, b) => a.localeCompare(b)),
       )
     },

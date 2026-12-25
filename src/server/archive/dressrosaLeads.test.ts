@@ -296,16 +296,16 @@ const STORIES = [
     chapter: 796,
   },
   { owner: 'kyros', en: 'Bare hands', episode: 745, chapter: 800 },
-  { owner: 'viola', en: 'The assassin', episode: 640, chapter: 712 },
-  { owner: 'viola', en: 'A map for Sanji', episode: 643, chapter: 713 },
-  { owner: 'viola', en: 'The screen', episode: 656, chapter: 725 },
-  { owner: 'viola', en: 'The king’s daughter', episode: 660, chapter: 728 },
-  { owner: 'viola', en: 'The secret passage', episode: 667, chapter: 735 },
-  { owner: 'viola', en: 'Trusting pirates', episode: 686, chapter: 750 },
-  { owner: 'viola', en: 'Usopp’s eyes', episode: 697, chapter: 758 },
-  { owner: 'viola', en: 'Facing Doflamingo', episode: 731, chapter: 789 },
-  { owner: 'viola', en: 'Close your eyes', episode: 732, chapter: 789 },
-  { owner: 'viola', en: 'Like her sister', episode: 742, chapter: 797 },
+  { owner: 'violet', en: 'The assassin', episode: 640, chapter: 712 },
+  { owner: 'violet', en: 'A map for Sanji', episode: 643, chapter: 713 },
+  { owner: 'violet', en: 'The screen', episode: 656, chapter: 725 },
+  { owner: 'violet', en: 'The king’s daughter', episode: 660, chapter: 728 },
+  { owner: 'violet', en: 'The secret passage', episode: 667, chapter: 735 },
+  { owner: 'violet', en: 'Trusting pirates', episode: 686, chapter: 750 },
+  { owner: 'violet', en: 'Usopp’s eyes', episode: 697, chapter: 758 },
+  { owner: 'violet', en: 'Facing Doflamingo', episode: 731, chapter: 789 },
+  { owner: 'violet', en: 'Close your eyes', episode: 732, chapter: 789 },
+  { owner: 'violet', en: 'Like her sister', episode: 742, chapter: 797 },
   {
     owner: 'riku-doldo-iii',
     en: 'Ricky takes off his helmet',
@@ -524,7 +524,7 @@ const STATUSES: [owner: string, steps: Step[]][] = [
   ],
   ['kyros', [['alive', 675, 742]]],
   [
-    'viola',
+    'violet',
     [
       ['alive', 640, 712],
       ['captured', 731, 789],
@@ -614,7 +614,7 @@ const AFFILIATIONS: [owner: string, steps: Step[]][] = [
     ],
   ],
   [
-    'viola',
+    'violet',
     [
       ['Donquixote Pirates, Violet', 640, 712],
       ['Riku royal family, princess', 660, 728],
@@ -701,7 +701,11 @@ describe('the Dressrosa leads’ steps', () => {
     ['chapter', 789, 'alive'],
   ])('shows Viola as of %s %i: %s', (unit, count, status) => {
     const reader = readerFor(archive, bookmarkAt(unit, count), 'en')
-    const shown = archive.latestOf(reader, recordIn(archive, 'viola'), 'status')
+    const shown = archive.latestOf(
+      reader,
+      recordIn(archive, 'violet'),
+      'status',
+    )
 
     expect(shown).toBe(status)
   })

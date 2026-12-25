@@ -53,14 +53,15 @@ export const thrillerBarkChronicles = {
     },
     {
       episode: 380,
+      chapter: 487,
       value: {
         title: {
           it: 'Cantacela un’ultima volta',
           en: 'Play it for us one last time',
         },
         body: {
-          it: 'Cinquant’anni prima, il capitano [[yorki|Yooki]] e altri dieci Pirati di Rumbar si ammalano di un male che il loro medico non sa curare. Per non contagiare il resto della ciurma, Yooki ordina ai sani di prendere una nuova nave e decide di attraversare la Cintura della Calma con i malati, verso una morte quasi certa. Prima di separarsi, tiene la mano di Brook e gli chiede una cosa sola: che la loro nave parta al suono della loro canzone preferita. Brook imbraccia il violino e suona Binks’ Sake mentre il capitano si allontana per sempre, ridendo fino all’ultimo.',
-          en: 'Fifty years earlier, Captain [[yorki|Yorki]] and ten other Rumbar Pirates fall ill with a disease their own doctor cannot cure. To spare the rest of the crew, Yorki orders the healthy ones to take a new ship and decides to cross the Calm Belt with the sick, toward an almost certain death. Before they part, he takes Brook’s hand and asks for only one thing: that their ship set off to the sound of their favorite song. Brook picks up his violin and plays Binks’ Sake as the captain sails away for good, laughing until the very end.',
+          it: 'Cinquant’anni prima, il capitano [[yorki|Yooki]] e altri dieci Pirati Rumbar si ammalano di un male che il loro medico non sa curare. Per non contagiare il resto della ciurma, Yooki ordina ai sani di prendere una nuova nave e decide di attraversare la Cintura della Calma con i malati, verso una morte quasi certa. Prima di separarsi, mano nella mano con Brook, gli chiede una cosa sola: che la loro nave parta al suono della loro canzone preferita, Binks’ Sake. Poi le due parti della ciurma si dividono.',
+          en: 'Fifty years earlier, Captain [[yorki|Yorki]] and ten other Rumbar Pirates fall ill with a disease their own doctor cannot cure. To spare the rest of the crew, Yorki orders the healthy ones to take a new ship and decides to cross the Calm Belt with the sick, toward an almost certain death. Before they part, hand in hand with Brook, he asks for only one thing: that their ship set off to the sound of their favorite song, Binks’ Sake. Then the two parts of the crew go their separate ways.',
         },
       },
     },
@@ -69,7 +70,7 @@ export const thrillerBarkChronicles = {
       value: {
         title: { it: 'La canzone per Lovon', en: 'The song for Laboon' },
         body: {
-          it: 'Prima di morire, Brook era il musicista dei Pirati di Rumbar. La ciurma aveva promesso a una balena di nome [[laboon|Lovon]] che sarebbe tornata, ma il veleno e le battaglie li hanno presi uno dopo l’altro. Grazie al suo frutto Brook torna alla nave quando è ormai ossa, conserva l’ultima registrazione di Binks’ Sake e scopre che Lovon aspetta ancora. Quando [[monkey-d-luffy|Rufy]] gli offre un posto, sale a bordo: vuole portare quella canzone alla balena.',
+          it: 'Prima di morire, Brook era il musicista dei Pirati Rumbar. La ciurma aveva promesso a una balena di nome [[laboon|Lovon]] che sarebbe tornata, ma il veleno e le battaglie li hanno presi uno dopo l’altro. Grazie al suo frutto Brook torna alla nave quando è ormai ossa, conserva l’ultima registrazione di Binks’ Sake e scopre che Lovon aspetta ancora. Quando [[monkey-d-luffy|Rufy]] gli offre un posto, sale a bordo: vuole portare quella canzone alla balena.',
           en: 'Before he died, Brook was the musician of the Rumbar Pirates. The crew promised a whale called [[laboon|Laboon]] that they would return, but poison and battle took them one by one. Thanks to his fruit Brook returns to the ship when he is already bones, keeps their final recording of Binks’ Sake, and learns that Laboon is still waiting. When [[monkey-d-luffy|Luffy]] offers him a place, he boards: he wants to carry that song to the whale.',
         },
       },
@@ -547,7 +548,7 @@ export const thrillerBarkChronicles = {
           en: 'A hundred shadows in one body',
         },
         body: {
-          it: 'Mentre corre verso la villa, [[monkey-d-luffy|Rufy]] viene fermato nella foresta da degli sconosciuti: sono i fratelli Risky dei Pirati di Rolling, la ciurma di [[lola|Laura]], che gli chiede subito di sposarla e si sente dire di no. Come tutti gli altri che si nascondono in quel bosco, vivono senza ombra. Gli mostrano cosa hanno scoperto: un’ombra catturata si può infilare in un corpo vivo, che per dieci minuti ne prende la forza. Con l’alba vicina, gli infilano dentro tutte le ombre che hanno raccolto, e Rufy si rialza traboccante di potenza.',
+          it: 'Mentre corre verso la villa, [[monkey-d-luffy|Rufy]] viene fermato nella foresta da degli sconosciuti: sono i fratelli Risky dei Pirati Rolling, la ciurma di [[lola|Laura]], che gli chiede subito di sposarla e si sente dire di no. Come tutti gli altri che si nascondono in quel bosco, vivono senza ombra. Gli mostrano cosa hanno scoperto: un’ombra catturata si può infilare in un corpo vivo, che per dieci minuti ne prende la forza. Con l’alba vicina, gli infilano dentro tutte le ombre che hanno raccolto, e Rufy si rialza traboccante di potenza.',
           en: 'Racing back to the mansion, [[monkey-d-luffy|Luffy]] is stopped in the forest by strangers: the Risky Brothers of the Rolling Pirates, the crew of [[lola|Lola]], who proposes to him on the spot and is turned down. Like everyone else hiding in these woods, they live without shadows. They show him what they have learned: a captured shadow can be pushed into a living body, which takes on its strength for ten minutes. With dawn close, they push in every shadow they have collected, and Luffy stands up bursting with power.',
         },
       },

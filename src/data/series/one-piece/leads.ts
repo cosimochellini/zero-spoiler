@@ -314,7 +314,7 @@ export const ARC_LEADS: Record<string, string[]> = {
     'rebecca',
     'kyros',
     'sabo',
-    'viola',
+    'violet',
     'bartolomeo',
     'cavendish',
     'riku-doldo-iii',

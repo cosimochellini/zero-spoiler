@@ -146,7 +146,7 @@ const MOVES = [
     id: 'sabo',
     chapter: 731,
     episode: 663,
-    before: 'Dadan Family, sworn brother of Luffy and Ace',
+    before: 'Sworn brother of Luffy and Ace',
     after: 'Revolutionary Army',
   },
   {

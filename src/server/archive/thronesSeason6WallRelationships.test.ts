@@ -3627,6 +3627,12 @@ const GATES: [string, number][] = [
   ['gerrick-kingsblood', 341],
 ]
 
+/**
+ * Owners whose stage-6 steps two groups share, by medium: Davos's show
+ * steps are this group's, his book steps the North's (#1965).
+ */
+const SPLIT: Partial<Record<string, Unit>> = { 'davos-seaworth': 'episode' }
+
 describe('Game of Thrones sixth-stage Wall pin table', () => {
   it.each([...new Set(PINS.map(({ owner }) => owner))])(
     'lists a row for every stage-6 entry of %s',
@@ -3634,7 +3640,13 @@ describe('Game of Thrones sixth-stage Wall pin table', () => {
       expect(
         pinnedSteps(PINS, owner).toSorted((a, b) => a.localeCompare(b)),
       ).toStrictEqual(
-        stageSixSteps(owner).toSorted((a, b) => a.localeCompare(b)),
+        stageSixSteps(owner)
+          .filter((step) => {
+            const unit = SPLIT[owner]
+
+            return unit === undefined || step.startsWith(unit)
+          })
+          .toSorted((a, b) => a.localeCompare(b)),
       )
     },
   )

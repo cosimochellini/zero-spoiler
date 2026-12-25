@@ -235,6 +235,67 @@ Stannis's march (334) are roles or states of the body; Wolkan's end of service
 (59) and Lyanna's, Wylla's and Barbrey's records have no later look within the
 stage.
 
+## Relationships (#1965)
+
+27 owners get stage-6 snapshots: 49 show entries and 67 book entries, 368 new
+cards. Wolkan's, Harald's, Lyanna's, Wylla's, Barbrey's and Arnolf's are in
+`season-6.relationships.ts`; a returning owner's stay in the module that filed
+it, in a `north6` block. The North row of `STAGE_6_GROUPS` lists 26 of them;
+Davos is in the Wall's row (#1964), and his book steps are filed here;
+`thronesSeason6NorthRelationships.test.ts` checks 116 steps, in both locales, at
+each pin and one before, at every count from the pin until a snapshot drops the
+card, and keeps each out of the other medium. It also checks every card in force
+on these pages, text and type, at every count its snapshot covers. Its helpers
+are in `src/test/thronesRelationships.ts`.
+
+Ordering: a show entry carries the Dance chapter its episode adapts (318 or 323
+for 51, 318 for 52, 284 for 53, 341 for Ramsay's letter in 54, 307 for the
+northern houses in 55 and 57, 291 for Glover's refusal, 301 for the lords at
+60), 344 otherwise; a show-only record's entries all sit at 344, its chapter
+gate. A book entry carries the first season-6 episode whose "In the books" list
+names its chapter (51 for Jon I, Jon II, A Ghost in Winterfell and Theon I, 52
+for Jon III and The Wayward Bride, 53 for Reek I and Jon IV, 54 for The
+Sacrifice, 57 for Davos III and The King's Prize, 60 for Davos IV and The Prince
+of Winterfell), or the stage's pace (52 for Davos I, 53 for Davos II and Reek
+II, 55 for Reek III, 56 for The Turncloak), floored at the owner's episode gate
+(Barbrey's 318 sits at 55, Wyman's and Wylla's at 60).
+
+Openings: Ramsay, Jeyne, Wyman, Big Walder, Little Walder, Davos, Stannis, Asha,
+Robett, the Smalljon, Petyr, Rickon, Osha and Theon open the books' stage at
+272, and Petyr, Osha and Rickon the show's at 51, before their first step. Their
+earlier cards were false from there on (Bran holding Winterfell, Theon as its
+prince, Rodrik still castellan, Arya at the needlework lessons, Stannis about to
+behead Davos, Tommen still to be named, Balon and Robb still kings, Cersei still
+regent, Stannis still a claimant, Osha still to take Rickon down the kingsroad
+or to Last Hearth, Jojen still to take Bran beyond the Wall, Wex still Theon's
+squire, Luwin and Rodrik alive), so the opening entry restates what still holds,
+in the past tense, and adds nothing the reader has not read.
+
+Left to other groups: Theon's show side from 54 and Asha's show side (#1968,
+#1970), Brienne's and Podrick's show side from 57 (#1970), Jon's (#1964), and
+Davos's show side (#1964). Stannis's Wall chapters (Jon I to Jon IV, 275 to 289)
+are here, so that his stage-4 page (Janos alive, Val's match, Melisandre asking
+for Edric) stops at 275.
+
+Owner checks:
+
+- **Harald at 59**: the Game of Thrones Wiki says he is killed in the battle,
+  and that his fate is only confirmed in season 7. His cards and Ramsay's say he
+  leads the charge and that Ramsay's archers loose on their own men, not that he
+  dies.
+- **Wylla's Davos III scene** (291) comes before her gate (301), so her one
+  entry at 301 tells both chapters. Wyman's and Davos's 291 entries leave her
+  out, and no card names her betrothal to Little Walder, who dies at 323.
+- **Wolkan at 59**: he has no scene after "Home" (52). His 59 entry only says
+  that Ramsay, the lord he served, is beaten and fed to his hounds, so his page
+  does not show Ramsay as lord of Winterfell to the stage's edge.
+- **Davos and Stannis** step here in the books' North chapters only. Davos is
+  listed in the Wall's row (#1964), which has his show steps; Stannis stays in
+  this row.
+- **The Wayward Bride (298) and A Ghost in Winterfell (318)** are ordered by the
+  episodes whose lists name them (52 and 51), not by the stage's pace this
+  filing gives them.
+
 ## Drawing audit (#1981)
 
 The owner's answers on the sixth stage's drawing audit, applied after this

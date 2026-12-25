@@ -27,8 +27,8 @@ const THREE_AT_THE_TOP = {
   value: {
     title: { it: 'I tre in cima', en: 'The three at the top' },
     body: {
-      it: 'In spalla a [[roronoa-zoro|Zoro]] per le vie di Acacia, Wicca prova a guidarlo e intanto lo informa: a dare l’assalto alla sua nave è [[jora|Jora]], e gli spiega che cosa può fare il potere di lei. Dice di non poter dimenticare i nomi, le facce e i poteri dei tre che dieci anni fa hanno annientato l’intero esercito di Dressrosa: Trebol, Diamante e Pica. Poi li raggiungono [[sanji|Sanji]] e [[kinemon|Kin’emon]], e [[viola|Violet]] rivela che la nave è stata dirottata verso Green Bit.',
-      en: 'Riding with [[roronoa-zoro|Zoro]] through the streets of Acacia, Wicca tries to guide him and briefs him on the way: the one attacking his ship is [[jora|Jora]], and she tells him what Jora’s power can do. She says that she cannot forget the names, faces and powers of the three who wiped out the whole Dressrosa army ten years ago: Trebol, Diamante and Pica. Then [[sanji|Sanji]] and [[kinemon|Kin’emon]] catch up with them, and [[viola|Violet]] reveals that the ship has been hijacked and taken toward Green Bit.',
+      it: 'In spalla a [[roronoa-zoro|Zoro]] per le vie di Acacia, Wicca prova a guidarlo e intanto lo informa: a dare l’assalto alla sua nave è [[jora|Jora]], e gli spiega che cosa può fare il potere di lei. Dice di non poter dimenticare i nomi, le facce e i poteri dei tre che dieci anni fa hanno annientato l’intero esercito di Dressrosa: Trebol, Diamante e Pica. Poi li raggiungono [[sanji|Sanji]] e [[kinemon|Kin’emon]], e [[violet|Violet]] rivela che la nave è stata dirottata verso Green Bit.',
+      en: 'Riding with [[roronoa-zoro|Zoro]] through the streets of Acacia, Wicca tries to guide him and briefs him on the way: the one attacking his ship is [[jora|Jora]], and she tells him what Jora’s power can do. She says that she cannot forget the names, faces and powers of the three who wiped out the whole Dressrosa army ten years ago: Trebol, Diamante and Pica. Then [[sanji|Sanji]] and [[kinemon|Kin’emon]] catch up with them, and [[violet|Violet]] reveals that the ship has been hijacked and taken toward Green Bit.',
     },
   },
 } satisfies Dated<Story>
@@ -518,8 +518,8 @@ export const dressrosaChronicles = {
           en: 'The countdown from the palace',
         },
         body: {
-          it: 'Si arrampica sull’altopiano del palazzo e parla a tutta l’isola: ricordatevi della stella del torneo di oggi nel colosseo, dice, perché quella stella era [[monkey-d-luffy|Monkey D. Rufy]], che ha promesso di abbattere [[donquixote-doflamingo|Do Flamingo]] con un colpo solo. Poi si rivolge a Do Flamingo in persona, lo condanna e lo provoca per distoglierlo da [[viola|Viola]] e [[rebecca|Rebecca]]. Annuncia che mancano dieci secondi al ritorno di Rufy, ma prima che il conto finisca i fili di Do Flamingo lo trafiggono, e lui crolla.',
-          en: 'He climbs the palace plateau and speaks to the whole island: remember the star of today’s tournament in the colosseum, he says, because that star was [[monkey-d-luffy|Monkey D. Luffy]], who has promised to bring [[donquixote-doflamingo|Doflamingo]] down with one blow. Then he turns on Doflamingo himself, condemns him and taunts him to draw him away from [[viola|Viola]] and [[rebecca|Rebecca]]. He announces that Luffy will be back in ten seconds, but before the count is over Doflamingo’s strings run him through, and he falls.',
+          it: 'Si arrampica sull’altopiano del palazzo e parla a tutta l’isola: ricordatevi della stella del torneo di oggi nel colosseo, dice, perché quella stella era [[monkey-d-luffy|Monkey D. Rufy]], che ha promesso di abbattere [[donquixote-doflamingo|Do Flamingo]] con un colpo solo. Poi si rivolge a Do Flamingo in persona, lo condanna e lo provoca per distoglierlo da [[violet|Viola]] e [[rebecca|Rebecca]]. Annuncia che mancano dieci secondi al ritorno di Rufy, ma prima che il conto finisca i fili di Do Flamingo lo trafiggono, e lui crolla.',
+          en: 'He climbs the palace plateau and speaks to the whole island: remember the star of today’s tournament in the colosseum, he says, because that star was [[monkey-d-luffy|Monkey D. Luffy]], who has promised to bring [[donquixote-doflamingo|Doflamingo]] down with one blow. Then he turns on Doflamingo himself, condemns him and taunts him to draw him away from [[violet|Viola]] and [[rebecca|Rebecca]]. He announces that Luffy will be back in ten seconds, but before the count is over Doflamingo’s strings run him through, and he falls.',
         },
       },
     },
@@ -951,8 +951,8 @@ export const dressrosaChronicles = {
           en: 'She was watching all along',
         },
         body: {
-          it: 'Wicca guida [[monkey-d-luffy|Rufy]], [[roronoa-zoro|Zoro]] e [[kinemon|Kin’emon]] all’altopiano del palazzo reale, uno degli ingressi alla fabbrica, dove [[viola|Violet]] li aspetta per farli entrare. Wicca fa capolino dal travestimento di Zoro, e Violet la riconosce: con il suo potere l’ha osservata per tutto questo tempo, e sa che il piccolo popolo lavora insieme al soldato con una gamba sola. Wicca scoppia in lacrime, e Violet la ringrazia per aver creduto in suo padre.',
-          en: 'Wicca guides [[monkey-d-luffy|Luffy]], [[roronoa-zoro|Zoro]] and [[kinemon|Kin’emon]] to the plateau of the royal palace, one of the ways into the factory, where [[viola|Violet]] is waiting to take them inside. Wicca peeks out of Zoro’s disguise, and Violet knows her: with her power she has been watching her all this time, and she knows the little people are working with the one-legged soldier. Wicca bursts into tears, and Violet thanks her for believing in her father.',
+          it: 'Wicca guida [[monkey-d-luffy|Rufy]], [[roronoa-zoro|Zoro]] e [[kinemon|Kin’emon]] all’altopiano del palazzo reale, uno degli ingressi alla fabbrica, dove [[violet|Violet]] li aspetta per farli entrare. Wicca fa capolino dal travestimento di Zoro, e Violet la riconosce: con il suo potere l’ha osservata per tutto questo tempo, e sa che il piccolo popolo lavora insieme al soldato con una gamba sola. Wicca scoppia in lacrime, e Violet la ringrazia per aver creduto in suo padre.',
+          en: 'Wicca guides [[monkey-d-luffy|Luffy]], [[roronoa-zoro|Zoro]] and [[kinemon|Kin’emon]] to the plateau of the royal palace, one of the ways into the factory, where [[violet|Violet]] is waiting to take them inside. Wicca peeks out of Zoro’s disguise, and Violet knows her: with her power she has been watching her all this time, and she knows the little people are working with the one-legged soldier. Wicca bursts into tears, and Violet thanks her for believing in her father.',
         },
       },
     },
@@ -1027,8 +1027,8 @@ export const dressrosaChronicles = {
           en: 'The princess and the commander',
         },
         body: {
-          it: 'Anni prima era la principessa di Dressrosa, e non si fidava del nuovo comandante dell’esercito, [[kyros|Kyros]], grande eroe del colosseo con un passato da assassino: gli intimava di stare lontano da lei e dalla sorellina [[viola|Viola]]. Poi alcuni pirati la rapirono, e fu Kyros a salvarla. I due si innamorarono. Per via del passato di lui, convinse il padre, re [[riku-doldo-iii|Riku]], a fingere la sua morte, lasciò la famiglia reale e andò a vivere con Kyros. Ebbero una figlia, [[rebecca|Rebecca]].',
-          en: 'Years before, she was the princess of Dressrosa, and she did not trust the army’s new commander, [[kyros|Kyros]], a great hero of the colosseum with a past as a murderer: she told him to keep away from her and her little sister [[viola|Viola]]. Then pirates kidnapped her, and it was Kyros who saved her. The two fell in love. Because of his past, she persuaded her father, King [[riku-doldo-iii|Riku]], to fake her death, left the royal family and went to live with Kyros. They had a daughter, [[rebecca|Rebecca]].',
+          it: 'Anni prima era la principessa di Dressrosa, e non si fidava del nuovo comandante dell’esercito, [[kyros|Kyros]], grande eroe del colosseo con un passato da assassino: gli intimava di stare lontano da lei e dalla sorellina [[violet|Viola]]. Poi alcuni pirati la rapirono, e fu Kyros a salvarla. I due si innamorarono. Per via del passato di lui, convinse il padre, re [[riku-doldo-iii|Riku]], a fingere la sua morte, lasciò la famiglia reale e andò a vivere con Kyros. Ebbero una figlia, [[rebecca|Rebecca]].',
+          en: 'Years before, she was the princess of Dressrosa, and she did not trust the army’s new commander, [[kyros|Kyros]], a great hero of the colosseum with a past as a murderer: she told him to keep away from her and her little sister [[violet|Viola]]. Then pirates kidnapped her, and it was Kyros who saved her. The two fell in love. Because of his past, she persuaded her father, King [[riku-doldo-iii|Riku]], to fake her death, left the royal family and went to live with Kyros. They had a daughter, [[rebecca|Rebecca]].',
         },
       },
     },
@@ -1616,8 +1616,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Fuori dal palazzo', en: 'Out of the palace' },
         body: {
-          it: 'Nel palazzo [[donquixote-doflamingo|Do Flamingo]] ordina a Pica di buttare fuori i suoi nemici. Il pavimento si muove e mani di pietra giganti afferrano [[monkey-d-luffy|Rufy]], [[viola|Viola]], [[kyros|Kyros]], [[trafalgar-law|Law]] e il re [[riku-doldo-iii|Riku]] e li scaraventano giù dal palazzo, e il pallone di Rufy attutisce la caduta. Mentre la gabbia di fili si chiude sul paese, Pica si fonde con la terra: il palazzo si sposta, e la fabbrica e il campo di fiori si sollevano dal suolo.',
-          en: 'In the palace [[donquixote-doflamingo|Doflamingo]] orders Pica to throw his enemies out. The floor shifts, and giant stone hands seize [[monkey-d-luffy|Luffy]], [[viola|Viola]], [[kyros|Kyros]], [[trafalgar-law|Law]] and King [[riku-doldo-iii|Riku]] and hurl them from the palace, and Luffy’s balloon breaks their fall. As the cage of strings closes over the country, Pica merges with the land: the palace moves away, and the factory and the flower field rise from the ground.',
+          it: 'Nel palazzo [[donquixote-doflamingo|Do Flamingo]] ordina a Pica di buttare fuori i suoi nemici. Il pavimento si muove e mani di pietra giganti afferrano [[monkey-d-luffy|Rufy]], [[violet|Viola]], [[kyros|Kyros]], [[trafalgar-law|Law]] e il re [[riku-doldo-iii|Riku]] e li scaraventano giù dal palazzo, e il pallone di Rufy attutisce la caduta. Mentre la gabbia di fili si chiude sul paese, Pica si fonde con la terra: il palazzo si sposta, e la fabbrica e il campo di fiori si sollevano dal suolo.',
+          en: 'In the palace [[donquixote-doflamingo|Doflamingo]] orders Pica to throw his enemies out. The floor shifts, and giant stone hands seize [[monkey-d-luffy|Luffy]], [[violet|Viola]], [[kyros|Kyros]], [[trafalgar-law|Law]] and King [[riku-doldo-iii|Riku]] and hurl them from the palace, and Luffy’s balloon breaks their fall. As the cage of strings closes over the country, Pica merges with the land: the palace moves away, and the factory and the flower field rise from the ground.',
         },
       },
     },
@@ -1917,8 +1917,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Costretta a colpire', en: 'Made to strike' },
         body: {
-          it: 'Rebecca corre a cercare [[donquixote-doflamingo|Do Flamingo]], perché finché lui resta in piedi la gabbia non si fermerà. Lo trova già davanti a sua zia [[viola|Viola]]. Do Flamingo immobilizza Viola con i fili, prende il controllo del corpo di Rebecca e la fa avanzare verso la zia con la spada alzata. Rebecca piange, impotente, e colpisce, e la lama si spezza sulla fronte di [[monkey-d-luffy|Rufy]]: [[trafalgar-law|Law]] lo ha scambiato di posto con Viola.',
-          en: 'Rebecca runs to find [[donquixote-doflamingo|Doflamingo]], because as long as he stands the cage will not stop. She finds her aunt, [[viola|Viola]], already facing him. Doflamingo binds Viola in strings, takes control of Rebecca’s body and walks her towards her aunt with her sword raised. Rebecca weeps, powerless, and strikes, and the blade snaps on [[monkey-d-luffy|Luffy]]’s forehead: [[trafalgar-law|Law]] has swapped him with Viola.',
+          it: 'Rebecca corre a cercare [[donquixote-doflamingo|Do Flamingo]], perché finché lui resta in piedi la gabbia non si fermerà. Lo trova già davanti a sua zia [[violet|Viola]]. Do Flamingo immobilizza Viola con i fili, prende il controllo del corpo di Rebecca e la fa avanzare verso la zia con la spada alzata. Rebecca piange, impotente, e colpisce, e la lama si spezza sulla fronte di [[monkey-d-luffy|Rufy]]: [[trafalgar-law|Law]] lo ha scambiato di posto con Viola.',
+          en: 'Rebecca runs to find [[donquixote-doflamingo|Doflamingo]], because as long as he stands the cage will not stop. She finds her aunt, [[violet|Viola]], already facing him. Doflamingo binds Viola in strings, takes control of Rebecca’s body and walks her towards her aunt with her sword raised. Rebecca weeps, powerless, and strikes, and the blade snaps on [[monkey-d-luffy|Luffy]]’s forehead: [[trafalgar-law|Law]] has swapped him with Viola.',
         },
       },
     },
@@ -1939,8 +1939,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Un solo padre', en: 'Only one father' },
         body: {
-          it: '[[monkey-d-luffy|Rufy]] si arrampica fino alla finestra della sua stanza a palazzo e le chiede se le sta bene che [[kyros|Kyros]] esca per sempre dalla sua vita. Non le sta bene. Rebecca chiede un favore a sua zia [[viola|Viola]], poi si fa portare via da Rufy sui tetti, inseguita dai marine e dai cittadini. Lui la lascia dietro la collina. Rebecca corre nel bosco fino alla casetta nel campo di fiori, cade e si rialza, e trova Kyros sulla porta, pronto a partire. Non mentire, gli dice: non le importa del suo passato, ha un solo padre. Lo abbraccia e gli chiede di restare con lei.',
-          en: '[[monkey-d-luffy|Luffy]] climbs to the window of her room in the palace and asks Rebecca whether she is fine with [[kyros|Kyros]] leaving her life for good. She is not. Rebecca asks her aunt, [[viola|Viola]], for a favour, then lets Luffy carry her off across the rooftops, chased by the Marines and the townspeople. He leaves her behind the hill. She runs through the woods to the little house in the flower field, falling and getting up again, and finds Kyros at the door, ready to leave. Do not lie, she tells him: she does not care about his past, she has only one father. She holds him and asks him to stay with her.',
+          it: '[[monkey-d-luffy|Rufy]] si arrampica fino alla finestra della sua stanza a palazzo e le chiede se le sta bene che [[kyros|Kyros]] esca per sempre dalla sua vita. Non le sta bene. Rebecca chiede un favore a sua zia [[violet|Viola]], poi si fa portare via da Rufy sui tetti, inseguita dai marine e dai cittadini. Lui la lascia dietro la collina. Rebecca corre nel bosco fino alla casetta nel campo di fiori, cade e si rialza, e trova Kyros sulla porta, pronto a partire. Non mentire, gli dice: non le importa del suo passato, ha un solo padre. Lo abbraccia e gli chiede di restare con lei.',
+          en: '[[monkey-d-luffy|Luffy]] climbs to the window of her room in the palace and asks Rebecca whether she is fine with [[kyros|Kyros]] leaving her life for good. She is not. Rebecca asks her aunt, [[violet|Viola]], for a favour, then lets Luffy carry her off across the rooftops, chased by the Marines and the townspeople. He leaves her behind the hill. She runs through the woods to the little house in the flower field, falling and getting up again, and finds Kyros at the door, ready to leave. Do not lie, she tells him: she does not care about his past, she has only one father. She holds him and asks him to stay with her.',
         },
       },
     },
@@ -1974,8 +1974,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Il ritorno di Kyros', en: 'Kyros returns' },
         body: {
-          it: 'Quando [[sugar|Sugar]] sviene, il soldatino che aspetta fuori dalla sala del palazzo torna a essere un uomo, e chiunque lo conoscesse si ricorda di lui. [[viola|Viola]] scoppia a piangere e spiega a [[monkey-d-luffy|Rufy]] chi è: il campione della statua del colosseo, l’ex comandante dell’esercito di [[riku-doldo-iii|Riku]] e il padre di [[rebecca|Rebecca]]. Kyros irrompe nella sala. Riku, in catene, gli chiede se è davvero lui; Kyros risponde di sì, gli chiede scusa per averlo fatto aspettare dieci anni e con un solo colpo stacca la testa a [[donquixote-doflamingo|Do Flamingo]].',
-          en: 'When [[sugar|Sugar]] faints, the toy soldier waiting outside a hall of the palace becomes a man again, and everyone who knew him remembers. [[viola|Viola]] bursts into tears and tells [[monkey-d-luffy|Luffy]] who he is: the champion of the colosseum statue, the former commander of [[riku-doldo-iii|Riku]]’s army and [[rebecca|Rebecca]]’s father. Kyros charges into the hall. Riku, in chains, asks whether it is really him; Kyros says yes, apologises for making him wait ten years and with a single stroke cuts off [[donquixote-doflamingo|Doflamingo]]’s head.',
+          it: 'Quando [[sugar|Sugar]] sviene, il soldatino che aspetta fuori dalla sala del palazzo torna a essere un uomo, e chiunque lo conoscesse si ricorda di lui. [[violet|Viola]] scoppia a piangere e spiega a [[monkey-d-luffy|Rufy]] chi è: il campione della statua del colosseo, l’ex comandante dell’esercito di [[riku-doldo-iii|Riku]] e il padre di [[rebecca|Rebecca]]. Kyros irrompe nella sala. Riku, in catene, gli chiede se è davvero lui; Kyros risponde di sì, gli chiede scusa per averlo fatto aspettare dieci anni e con un solo colpo stacca la testa a [[donquixote-doflamingo|Do Flamingo]].',
+          en: 'When [[sugar|Sugar]] faints, the toy soldier waiting outside a hall of the palace becomes a man again, and everyone who knew him remembers. [[violet|Viola]] bursts into tears and tells [[monkey-d-luffy|Luffy]] who he is: the champion of the colosseum statue, the former commander of [[riku-doldo-iii|Riku]]’s army and [[rebecca|Rebecca]]’s father. Kyros charges into the hall. Riku, in chains, asks whether it is really him; Kyros says yes, apologises for making him wait ten years and with a single stroke cuts off [[donquixote-doflamingo|Doflamingo]]’s head.',
         },
       },
     },
@@ -2035,7 +2035,7 @@ export const dressrosaChronicles = {
       },
     },
   ],
-  'viola': [
+  'violet': [
     THE_ASSASSIN,
     {
       episode: 643,
@@ -2202,8 +2202,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Continuate a correre', en: 'Keep running' },
         body: {
-          it: 'Al lumacofono [[viola|Viola]] dice a suo padre che [[donquixote-doflamingo|Do Flamingo]] è l’unico nemico ancora in piedi. Mentre la gabbia si stringe e i cittadini si arrendono alla disperazione, Riku parla a tutta l’isola: il loro incubo sta per finire, devono continuare a fuggire dalla gabbia in qualunque stato siano e sopravvivere, perché c’è ancora speranza. Le sue parole rimettono in piedi chi era caduto, e la gente riprende a correre.',
-          en: 'Over the transponder snail [[viola|Viola]] tells her father that [[donquixote-doflamingo|Doflamingo]] is the only enemy still standing. As the cage closes in and the townspeople give way to despair, Riku speaks to the whole island: their nightmare will soon be over, they must keep running from the cage whatever state they are in and survive, because there is still hope. His words get the fallen back on their feet, and the people run on.',
+          it: 'Al lumacofono [[violet|Viola]] dice a suo padre che [[donquixote-doflamingo|Do Flamingo]] è l’unico nemico ancora in piedi. Mentre la gabbia si stringe e i cittadini si arrendono alla disperazione, Riku parla a tutta l’isola: il loro incubo sta per finire, devono continuare a fuggire dalla gabbia in qualunque stato siano e sopravvivere, perché c’è ancora speranza. Le sue parole rimettono in piedi chi era caduto, e la gente riprende a correre.',
+          en: 'Over the transponder snail [[violet|Viola]] tells her father that [[donquixote-doflamingo|Doflamingo]] is the only enemy still standing. As the cage closes in and the townspeople give way to despair, Riku speaks to the whole island: their nightmare will soon be over, they must keep running from the cage whatever state they are in and survive, because there is still hope. His words get the fallen back on their feet, and the people run on.',
         },
       },
     },

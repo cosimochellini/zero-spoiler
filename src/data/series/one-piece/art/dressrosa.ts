@@ -1166,7 +1166,7 @@ export const dressrosaArt = {
   // hatched, and the red rose from her hair lying in front of it on its
   // stem. She dances in both in episode 632 and throws Sanji the rose
   // after. No fan and no castanets: she dances with neither.
-  'viola': [
+  'violet': [
     {
       d: 'M22 162 C22 150 40 144 56 140 C76 134 92 120 104 100 C110 92 120 90 126 96 C132 102 134 112 132 120',
       transform: VIOLA_SHOE,
@@ -3408,14 +3408,14 @@ export const dressrosaRedrawn: Redrawings = {
   // hairband she wears as Princess Viola at nineteen, the accent: in the
   // flashback of 660 (ch. 728) Violet is told as Viola, the king's
   // daughter.
-  'viola': [
+  'violet': [
     {
       episode: 660,
       chapter: 728,
       value: [
-        ...dressrosaArt.viola.slice(0, 5),
-        ...withoutAccent(dressrosaArt.viola.slice(5, 7)),
-        ...dressrosaArt.viola.slice(7, 9),
+        ...dressrosaArt.violet.slice(0, 5),
+        ...withoutAccent(dressrosaArt.violet.slice(5, 7)),
+        ...dressrosaArt.violet.slice(7, 9),
         {
           d: 'M137.3 161.7 A26 10 0 1 1 139.6 151.8 A3.3 3.3 0 0 1 133.7 153.3 M132 159.7 A3.3 3.3 0 0 0 137.3 161.7',
           role: 'accent',
@@ -3425,7 +3425,7 @@ export const dressrosaRedrawn: Redrawings = {
           d: 'M137.3 165.2 A26 10 0 0 1 90.3 160.9 M137.3 161.7 V165.2 M90.3 157.4 V160.9',
           role: 'soft',
         },
-        ...dressrosaArt.viola.slice(9),
+        ...dressrosaArt.violet.slice(9),
       ],
     },
   ],

@@ -60,7 +60,7 @@ describe.each(LOCALES)('Dressrosa story revelations in %s', (locale) => {
         'kyros',
         'scarlett',
         'riku-doldo-iii',
-        'viola',
+        'violet',
         'monkey-d-luffy',
       ])
       expect(family[0]?.type).toBe(locale === 'en' ? 'Father' : 'Padre')

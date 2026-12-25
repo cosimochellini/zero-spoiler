@@ -61,7 +61,13 @@ const MOVED: Moved[] = [
     'Marines, sergeant major under Smoker',
     'Marines, ensign',
   ],
-  ['wapol', 89, 151, 'King of Drum, in exile', 'Deposed'],
+  [
+    'wapol',
+    89,
+    151,
+    'King of Drum, in exile; Bliking Pirates, captain',
+    'Deposed',
+  ],
   // #2151: Krieg tells Zeff's past at ch 48 / ep 23. Jango enlists in the
   // cover of ch 172 and is first seen a Marine in ep 128, one entry each.
   [
@@ -122,15 +128,21 @@ const MOVED: Moved[] = [
     'Giant Warrior Pirates, freed',
     true,
   ],
-  ['franky', 322, 437, 'Franky Family, boss', 'Straw Hat Pirates'],
+  [
+    'franky',
+    322,
+    437,
+    'Franky Family, boss; once Tom’s apprentice',
+    'Straw Hat Pirates',
+  ],
   ['lola', 370, 476, undefined, 'Rolling Pirates, captain'],
   // #1109: ch 835 p. 19, which ep 797 adapts, shows she is Big Mom's daughter.
   [
     'lola',
     797,
     835,
-    'Rolling Pirates, captain',
-    'Rolling Pirates, daughter of Big Mom',
+    'Rolling Pirates, captain; Thriller Bark Victims’ Association',
+    'Rolling Pirates, daughter of Big Mom; Thriller Bark Victims’ Association',
   ],
   [
     'shiryu',
@@ -140,12 +152,18 @@ const MOVED: Moved[] = [
     'Blackbeard Pirates',
   ],
   ['jinbe', 466, 557, 'Seven Warlords of the Sea', 'Former Warlord'],
-  ['jinbe', 980, 976, 'Former Warlord', 'Straw Hat Pirates'],
+  [
+    'jinbe',
+    980,
+    976,
+    'Former captain of the Sun Pirates; former Warlord',
+    'Straw Hat Pirates',
+  ],
   [
     'wadatsumi',
     790,
     830,
-    'Flying Dutchman, Vander Decken’s underling',
+    'Flying Pirates, Vander Decken’s underling; banished from Fish-Man Island',
     'Sun Pirates',
   ],
   [
@@ -155,7 +173,13 @@ const MOVED: Moved[] = [
     'Sun Pirates, doctor',
     'Sun Pirates, vice captain, under Big Mom',
   ],
-  ['x-drake', 957, 956, 'Beasts Pirates, Tobiroppo', 'Marines, SWORD captain'],
+  [
+    'x-drake',
+    957,
+    956,
+    'Beasts Pirates, Tobiroppo; Drake Pirates, captain',
+    'Marines, SWORD captain',
+  ],
   ['t-bone', 1116, 1082, 'Marines, captain', 'Marines, vice admiral'],
   ['jabra', 1117, 1083, 'Cipher Pol 9', 'Cipher Pol 0'],
   ['kumadori', 1117, 1083, 'Cipher Pol 9', 'Cipher Pol 0'],
@@ -190,14 +214,14 @@ const MOVED: Moved[] = [
   ],
   ['rebecca', 742, 797, 'Riku royal family, princess', 'Riku royal family'],
   [
-    'viola',
+    'violet',
     742,
     797,
     'Riku royal family, princess',
     'Riku royal family, crown princess',
   ],
   [
-    'viola',
+    'violet',
     660,
     728,
     'Donquixote Pirates, Violet',
@@ -465,7 +489,13 @@ const MOVED: Moved[] = [
   ['usopp', 17, 41, 'Usopp Pirates, captain', 'Straw Hat Pirates'],
   ['usopp', 235, 331, 'Straw Hat Pirates', 'Left the Straw Hat Pirates'],
   ['nico-robin', 240, 340, 'Straw Hat Pirates', 'Left the Straw Hat Pirates'],
-  ['nico-robin', 278, 398, 'Left the Straw Hat Pirates', 'Straw Hat Pirates'],
+  [
+    'nico-robin',
+    278,
+    398,
+    'Left the Straw Hat Pirates; once a scholar of Ohara',
+    'Straw Hat Pirates',
+  ],
   ['usopp', 323, 438, 'Left the Straw Hat Pirates', 'Straw Hat Pirates'],
   ['brook', 381, 489, 'Rumbar Pirates, once', 'Straw Hat Pirates'],
   [
@@ -526,13 +556,13 @@ const MOVED: Moved[] = [
     919,
     926,
     'Caribou Pirates, captain',
-    'Prisoner in the Udon mine',
+    'Caribou Pirates, captain; prisoner in the Udon mine',
   ],
   [
     'caribou',
     949,
     949,
-    'Prisoner in the Udon mine',
+    'Caribou Pirates, captain; prisoner in the Udon mine',
     'Caribou Pirates, captain',
   ],
   [
@@ -597,7 +627,7 @@ const FACTIONS: [
   ['charlotte-linlin', 'emperors', false, 1080, 1053],
   ['marco', 'whitebeard-pirates', false, 890, 909],
   ['baby-5', 'donquixote-pirates', false, 710, 771],
-  ['viola', 'donquixote-pirates', false, 660, 728],
+  ['violet', 'donquixote-pirates', false, 660, 728],
   ['leo', 'straw-hat-grand-fleet', true, 745, 800],
   ['nico-robin', 'straw-hat-pirates', false, 240, 340],
   ['nico-robin', 'straw-hat-pirates', true, 278, 398],
@@ -702,7 +732,7 @@ describe('One Piece affiliations moved to the scene that tells them', () => {
       const at = bookmark(unit, gate)
 
       expect(inFaction('caribou', 'blackbeard-pirates', at)).toBe(false)
-      expect(inFaction('caribou', 'independent', at)).toBe(true)
+      expect(inFaction('caribou', 'caribou-pirates', at)).toBe(true)
     },
   )
 })

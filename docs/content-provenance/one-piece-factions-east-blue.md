@@ -220,7 +220,8 @@ SWORD's page alone, at 957–1112 / 956–1079, and never counted on the Marines
   Pirates tag (400 / 506).
 - **Sun Pirates.** Arlong, Hatchan, Kuroobi and Chew are past members
   ([Sun Pirates](https://onepiece.fandom.com/index.php?oldid=2117556)). Filed
-  with Fish-Man Island (#2015).
+  with [Fish-Man Island](one-piece-factions-fish-man-island.md) (#2015), where
+  they are members from 540 / 620 to 544 / 624.
 - **Freedom Fighters.** Dragon's past
   ([Freedom Fighters](https://onepiece.fandom.com/index.php?oldid=2132109)).
   #2018.
@@ -245,9 +246,10 @@ SWORD's page alone, at 957–1112 / 956–1079, and never counted on the Marines
 
 ### Before the pages open (#2008)
 
-- The Roger Pirates' page lists Gold Roger alone. Crocus (#2010), Scopper Gaban
-  and Oden, whose first step says "Roger Pirates" at 960 / 960 (#2017), are
-  other sagas'.
+- The Roger Pirates' page lists Gold Roger and, from 398 / 504 to 400 / 506,
+  Rayleigh ([the Summit War saga](one-piece-factions-summit-war.md)). Crocus
+  (#2010), Scopper Gaban and Oden, whose first step says "Roger Pirates" at 960
+  / 960 (#2017), are other sagas'.
 - Living members who left before the reader meets them need a way to be listed:
   Rayleigh, Shanks and Buggy here.
 

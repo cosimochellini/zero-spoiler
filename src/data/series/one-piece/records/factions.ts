@@ -1,5 +1,11 @@
+import { ALABASTA_CREWS } from './alabasta.factions'
 import { EAST_BLUE_GROUPS } from './east-blue.factions'
+import { FISH_MAN_ISLAND_GROUPS } from './fish-man-island.factions'
 import type { OnePieceEntity } from './saga'
+import { SKYPIEA_GROUPS } from './skypiea.factions'
+import { SUMMIT_WAR_GROUPS } from './summit-war.factions'
+import { THRILLER_BARK_GROUPS } from './thriller-bark.factions'
+import { WATER_SEVEN_GROUPS } from './water-seven.factions'
 
 /**
  * One Piece's factions (#2006): one record per group of
@@ -136,9 +142,10 @@ export const ALABASTA_FACTIONS: OnePieceEntity[] = [
     },
     visual: { art: 'whitebeard-pirates', tint: 'ivory' },
   },
+  ...ALABASTA_CREWS,
 ]
 
-/** Named in Jaya. */
+/** Named in Jaya and on Skypiea. */
 export const SKYPIEA_FACTIONS: OnePieceEntity[] = [
   {
     // Laffitte asks the meeting to remember the name.
@@ -153,6 +160,7 @@ export const SKYPIEA_FACTIONS: OnePieceEntity[] = [
     },
     visual: { art: 'blackbeard-pirates', tint: 'violet' },
   },
+  ...SKYPIEA_GROUPS,
 ]
 
 /** Named in Water Seven and at Enies Lobby. */
@@ -222,6 +230,7 @@ export const WATER_SEVEN_FACTIONS: OnePieceEntity[] = [
     },
     visual: { art: 'revolutionary-army', tint: 'green' },
   },
+  ...WATER_SEVEN_GROUPS,
 ]
 
 /** Met on Thriller Bark. */
@@ -239,6 +248,7 @@ export const THRILLER_BARK_FACTIONS: OnePieceEntity[] = [
     },
     visual: { art: 'thriller-bark-pirates', tint: 'lavender' },
   },
+  ...THRILLER_BARK_GROUPS,
 ]
 
 /** Named between Sabaody and Amazon Lily. */
@@ -270,6 +280,7 @@ export const SUMMIT_WAR_FACTIONS: OnePieceEntity[] = [
     visual: { art: 'kuja-pirates', tint: 'pink' },
   },
   ...EAST_BLUE_GROUPS.summitWar,
+  ...SUMMIT_WAR_GROUPS,
 ]
 
 /** Named on Fish-Man Island. */
@@ -287,6 +298,7 @@ export const FISH_MAN_ISLAND_FACTIONS: OnePieceEntity[] = [
     },
     visual: { art: 'big-mom-pirates', tint: 'flamingo' },
   },
+  ...FISH_MAN_ISLAND_GROUPS,
 ]
 
 /** Named from Punk Hazard to Dressrosa. */
