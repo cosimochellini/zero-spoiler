@@ -418,7 +418,7 @@ const MOVED: Moved[] = [
     745,
     800,
     'Tontatta Kingdom, Tonta Corps leader',
-    'Straw Hat Grand Fleet',
+    'Tontatta Kingdom; Straw Hat Grand Fleet',
   ],
   ['suleiman', 745, 800, 'Beautiful Pirates', 'Straw Hat Grand Fleet'],
   [

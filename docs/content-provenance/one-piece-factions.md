@@ -692,6 +692,8 @@ To settle before the pages open (#2008):
 - Leo: from 745 / 800 the Tontatta Kingdom and the Grand Fleet, both tagged.
 - Tama: from 1083 / 1056 `kozuki-family`, which her text names.
 - Inazuma: the step of episode 441 pinned at chapter 541.
+- The Going Merry's first fate is pinned at chapter 41, her record's: the flag
+  stage of 18 / 42 would have moved it a chapter later.
 - Shinobu, Hyogoro, Yamato and Kanjuro's tie to Orochi: the alliance's new name,
   or no name.
 
