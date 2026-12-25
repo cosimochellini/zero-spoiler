@@ -1356,8 +1356,8 @@ export const egghead: OnePieceSaga = {
           source: 'chapter',
           factions: ['marines', 'sword'],
           value: {
-            it: 'Marina, capitano di fregata dello SWORD',
-            en: 'Marines, SWORD commander',
+            it: 'Marina, capitano di fregata, membro dello SWORD',
+            en: 'Marines, commander, member of SWORD',
           },
         },
         {
@@ -1366,8 +1366,8 @@ export const egghead: OnePieceSaga = {
           source: 'episode',
           factions: ['marines', 'sword'],
           value: {
-            it: 'Marina, capitano di fregata dello SWORD',
-            en: 'Marines, SWORD commander',
+            it: 'Marina, capitano di fregata, membro dello SWORD',
+            en: 'Marines, commander, member of SWORD',
           },
         },
       ],
@@ -1401,8 +1401,8 @@ export const egghead: OnePieceSaga = {
           source: 'chapter',
           factions: ['marines', 'sword'],
           value: {
-            it: 'Marina, contrammiraglio dello SWORD',
-            en: 'Marines, SWORD rear admiral',
+            it: 'Marina, contrammiraglio, membro dello SWORD',
+            en: 'Marines, rear admiral, member of SWORD',
           },
         },
         {
@@ -1411,8 +1411,8 @@ export const egghead: OnePieceSaga = {
           source: 'episode',
           factions: ['marines', 'sword'],
           value: {
-            it: 'Marina, contrammiraglio dello SWORD',
-            en: 'Marines, SWORD rear admiral',
+            it: 'Marina, contrammiraglio, membro dello SWORD',
+            en: 'Marines, rear admiral, member of SWORD',
           },
         },
       ],

@@ -696,7 +696,7 @@ const links = {
     type: { en: 'Recruit', it: 'Recluta' },
     summary: {
       en: 'Shamrock tries to force Loki to become a Knight of God.',
-      it: 'Shamrock cerca di costringere Loki a diventare un Cavaliere di Dio.',
+      it: 'Shamrock cerca di costringere Loki a diventare un Cavaliere divino.',
     },
   },
   shamrockLokiAttack: {

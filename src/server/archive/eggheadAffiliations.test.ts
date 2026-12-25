@@ -82,6 +82,12 @@ const TIMELINES: LineTimeline[] = [
         'Ex membro della Flotta dei Sette; schiavo dei Nobili Mondiali, liberato; un tempo ufficiale dell’Armata Rivoluzionaria e re di Sorbet',
         'Former Warlord; slave of the World Nobles, freed; once a Revolutionary Army officer and king of Sorbet',
       ],
+      [
+        1130,
+        1096,
+        'Ex membro della Flotta dei Sette; schiavo dei Nobili Mondiali, liberato; nato nel Regno di Sorbet, poi suo re; un tempo ufficiale dell’Armata Rivoluzionaria',
+        'Former Warlord; slave of the World Nobles, freed; born in the Sorbet Kingdom, later its king; once a Revolutionary Army officer',
+      ],
     ],
   ],
   [
@@ -146,14 +152,14 @@ const TIMELINES: LineTimeline[] = [
       [
         null,
         1061,
-        'Marina, capitano di fregata dello SWORD',
-        'Marines, SWORD commander',
+        'Marina, capitano di fregata, membro dello SWORD',
+        'Marines, commander, member of SWORD',
       ],
       [
         1114,
         null,
-        'Marina, capitano di fregata dello SWORD',
-        'Marines, SWORD commander',
+        'Marina, capitano di fregata, membro dello SWORD',
+        'Marines, commander, member of SWORD',
       ],
     ],
   ],
@@ -165,14 +171,14 @@ const TIMELINES: LineTimeline[] = [
       [
         null,
         1061,
-        'Marina, contrammiraglio dello SWORD',
-        'Marines, SWORD rear admiral',
+        'Marina, contrammiraglio, membro dello SWORD',
+        'Marines, rear admiral, member of SWORD',
       ],
       [
         1114,
         null,
-        'Marina, contrammiraglio dello SWORD',
-        'Marines, SWORD rear admiral',
+        'Marina, contrammiraglio, membro dello SWORD',
+        'Marines, rear admiral, member of SWORD',
       ],
     ],
   ],
@@ -698,6 +704,14 @@ const CORRECTED = [
   ['alpha', 'to look after her for the rest', 'watch over'],
   ['alpha', 'Alpha, a prendersi cura di lei', 'a sorvegliarla'],
   ['alpha', 'stays there to look after her', 'watch over'],
+  [
+    'conney',
+    'lascia Bonney a Bulldog e a Conney e va a difendere',
+    'ex regnanti',
+  ],
+  ['conney', 'Bonney with Bulldog and Conney and goes', 'former royals'],
+  ['bartholomew-kuma', 'He puts himself between them', 'pulls Bonney away'],
+  ['bartholomew-kuma', 'Si mette in mezzo e lascia', 'Strappa via Bonney'],
   ['conney', 'La regina madre del Regno di Sorbet, una vecchina', 'ex regina'],
   ['conney', 'The queen dowager of the Sorbet Kingdom', 'ormer queen'],
   ['conney', 'e la regina madre di Sorbet', 'ex regina'],
@@ -728,7 +742,7 @@ const HIDDEN: Hidden[] = [
   ['york', 1123, 1089, /World Government|Governo Mondiale|Elders|Astri/u],
   ['alpha', 1135, 1101, /Cipher Pol|World Government|Governo Mondiale/u],
   ['jewelry-bonney', 1132, 1098, /Sorbet/u],
-  ['bartholomew-kuma', 1130, 1096, /Sorbet Kingdom/u],
+  ['bartholomew-kuma', 1130, 1096, /born in the Sorbet|nato nel Regno/u],
   ['ginny', 1130, 1096, /Sorbet/u],
   ['ginny', 1131, 1097, /Revolutionary|Rivoluzionaria/u],
   ['sentomaru', 1100, 1069, /Seraphim|serafini/u],
@@ -834,8 +848,8 @@ const UNTOLD: {
 
 /** Stories and cards moved or reworded: the pair that opens each phrase. */
 const PHRASES: Hidden[] = [
-  ['bartholomew-kuma', 1137, 1103, /A punch for an Elder/u],
-  ['bartholomew-kuma', 1137, 1103, /Un pugno a un Anziano/u],
+  ['bartholomew-kuma', 1137, 1104, /A punch for an Elder/u],
+  ['bartholomew-kuma', 1137, 1104, /Un pugno a un Anziano/u],
   ['alpha', 1134, 1100, /Alpha is the nurse at the church in Sorbet/u],
   ['alpha', 1134, 1100, /Alpha è l’infermiera alla chiesa di Sorbet/u],
   ['alpha', 1134, 1100, /Bambina che assiste/u],
@@ -858,6 +872,12 @@ describe('the affiliations and roles of the characters Egghead’s groups touch'
 
     expect(texts).toContain(said)
     expect(texts).not.toContain(gone)
+  })
+
+  it('call no Knight of God by the older Italian name', () => {
+    expect(JSON.stringify(archive.entities)).not.toMatch(
+      /cavalier[eia] di dio/iu,
+    )
   })
 
   it.each(SUMMARIES)('say what %s is', (id, italian, english) => {

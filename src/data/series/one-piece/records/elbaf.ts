@@ -15,7 +15,7 @@ const ELBAF = { it: 'Erbaf', en: 'Elbaph' }
 
 const KNIGHTS = { it: 'Cavalieri divini', en: 'Knights of God' }
 
-const KNIGHT_ROLE = { it: 'Cavaliere di Dio', en: 'Knight of God' }
+const KNIGHT_ROLE = { it: 'Cavaliere divino', en: 'Knight of God' }
 
 function NEW_GIANTS(it: string, en: string): LocalizedText {
   return {
@@ -216,7 +216,7 @@ export const elbaf: OnePieceSaga = {
         ],
       },
       summary: {
-        it: 'Una donna incappucciata sbarcata su Erbaf accanto a un altro intruso incappucciato, che ferisce le guardie con strisce di stoffa simili a bende ed è venuta come Cavaliere di Dio a reclutare Loki.',
+        it: 'Una donna incappucciata sbarcata su Erbaf accanto a un altro intruso incappucciato, che ferisce le guardie con strisce di stoffa simili a bende ed è venuta come Cavaliere divino a reclutare Loki.',
         en: 'A hooded woman who lands on Elbaph beside another hooded intruder, cuts down the guards with bandage-like strips of cloth, and has come as a Knight of God to recruit Loki.',
       },
       visual: { art: 'manmayer-gunko', tint: 'violet' },
@@ -277,7 +277,7 @@ export const elbaf: OnePieceSaga = {
       revealedAtChapter: 1143,
       name: { it: 'Shepherd Sommers', en: 'Shepherd Sommers' },
       summary: {
-        it: 'Un Cavaliere di Dio evocato su Erbaf ancora in mutande, un Drago Celeste che si lamenta della fame a Marijoa e chiede se Shamrock è venuto per la tomba di Harald.',
+        it: 'Un Cavaliere divino evocato su Erbaf ancora in mutande, un Drago Celeste che si lamenta della fame a Marijoa e chiede se Shamrock è venuto per la tomba di Harald.',
         en: 'A Knight of God summoned to Elbaph still in his underwear, a Celestial Dragon grumbling about Mary Geoise going hungry and asking if Shamrock came for Harald’s grave.',
       },
       visual: { art: 'shepherd-sommers', tint: 'green' },
@@ -290,7 +290,7 @@ export const elbaf: OnePieceSaga = {
       revealedAtChapter: 1143,
       name: { it: 'Rimoshifu Killingham', en: 'Rimoshifu Killingham' },
       summary: {
-        it: 'Un Cavaliere di Dio evocato su Erbaf con la testa di una bestia cornuta su un corpo da uomo, e di fretta perché è in ritardo.',
+        it: 'Un Cavaliere divino evocato su Erbaf con la testa di una bestia cornuta su un corpo da uomo, e di fretta perché è in ritardo.',
         en: 'A Knight of God summoned to Elbaph with the head of a horned beast on a man’s body, and in a hurry because he is late.',
       },
       visual: { art: 'rimoshifu-killingham', tint: 'ice' },
@@ -554,7 +554,7 @@ export const elbaf: OnePieceSaga = {
       chronicle: elbafChronicles['manmayer-gunko'],
       role: KNIGHT_ROLE,
       log: {
-        it: 'Arriva su Erbaf dentro un cerchio magico, avvolta in un mantello col cappuccio calato sul viso, e mette fuori combattimento due guardie giganti del castello. Con le bende dei suoi vestiti solleva per il collo perfino un lupo del Mondo Sotterraneo. Dice di essere un Cavaliere di Dio, e di essere venuta a cercare Loki.',
+        it: 'Arriva su Erbaf dentro un cerchio magico, avvolta in un mantello col cappuccio calato sul viso, e mette fuori combattimento due guardie giganti del castello. Con le bende dei suoi vestiti solleva per il collo perfino un lupo del Mondo Sotterraneo. Dice di essere un Cavaliere divino, e di essere venuta a cercare Loki.',
         en: 'She arrives on Elbaph inside a magic circle, wrapped in a cloak with its hood pulled over her face, and puts two giant castle guards out of action. With the bandages of her clothes she hoists even an Underworld wolf by the neck. She says she is a Knight of God, and that she has come looking for Loki.',
       },
       status: [{ episode: 1166, value: 'alive' }],

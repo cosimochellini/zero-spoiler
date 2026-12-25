@@ -65,7 +65,7 @@ evidence was found.
 | Knights of God              | Cavalieri divini            | Cavalieri di Dio | [Cavalieri divini](https://onepiece.fandom.com/it/index.php?oldid=373462)                                       |
 
 The older name of the Knights is out of every role, line, story and card, those
-of Elbaph too.
+of Elbaph too, and so is its singular: "Cavaliere divino", "Cavaliera divina".
 
 ## Members
 
@@ -193,10 +193,11 @@ the first inventory.
   ([Chapter 1096](https://onepiece.fandom.com/index.php?oldid=2108843),
   [Chapter 1099](https://onepiece.fandom.com/index.php?oldid=2111675),
   [Episode 1130](https://onepiece.fandom.com/index.php?oldid=2097316),
-  [Episode 1133](https://onepiece.fandom.com/index.php?oldid=2097319)). His line
-  is the same before, inside and after it, his present ties first. Within the
-  flashback he has the kingdom's tag alone, since `independent` stands beside no
-  group.
+  [Episode 1133](https://onepiece.fandom.com/index.php?oldid=2097319)). From
+  there his line says that he was born in the kingdom and was later its king,
+  with his present ties first: a member then, not now. His birth is told a step
+  before, his freedom at 1081 / 1054. Within the flashback he has the kingdom's
+  tag alone, since `independent` stands beside no group.
 - **Bonney** is Sorbet's from 1132 / 1098 to 1135 / 1101, where she sails as a
   pirate ([Chapter 1098](https://onepiece.fandom.com/index.php?oldid=2108845),
   [Chapter 1101](https://onepiece.fandom.com/index.php?oldid=2031353),
@@ -232,7 +233,13 @@ the first inventory.
   [Chapter 1061](https://onepiece.fandom.com/index.php?oldid=2033098) has
   Hibari, Prince Grus and Helmeppo in it; the synopsis of
   [Episode 1090](https://onepiece.fandom.com/index.php?oldid=2070683) does not
-  say so.
+  say so. In the anime
+  [Episode 1113](https://onepiece.fandom.com/index.php?oldid=2054233) prints the
+  name, for Koby and Kujaku, and
+  [Episode 1114](https://onepiece.fandom.com/index.php?oldid=2021954) shows the
+  other three beside them.
+- **Ginny and Bekori** are met only in the flashback, so their lines there speak
+  of its present. Bonney's says that she was raised in the kingdom.
 
 ### Under fog in one faction alone
 
@@ -295,6 +302,8 @@ stands on Cipher Pol 8.
   after his death.
 - Bulldog and Conney were "former" while they reign.
 - Bonney was on Egghead for good.
+- Hibari's and Prince Grus's lines say "member of SWORD", as Helmeppo's does.
+- Conney's story no longer calls her and Bulldog former royals.
 - Shaka's and Pythagoras's lines said "Destroyed" between 1110 / 1077 and 1155 /
   1125: their status says it.
 
@@ -305,7 +314,7 @@ stands on Cipher Pol 8.
 | York, the traitor                          | 1111 / 1080            | 1111 / 1078   |
 | York, with the Five Elders                 | 1123 / 1094            | 1123 / 1089   |
 | Ginny, in Sorbet                           | 1130 / 1097            | 1130 / 1096   |
-| Kuma's story "A punch for an Elder"        | 1137 / 1107            | 1137 / 1103   |
+| Kuma's story "A punch for an Elder"        | 1137 / 1107            | 1137 / 1104   |
 | Helmeppo, Hibari, Prince Grus, SWORD       | 1114 / 1080            | 1114 / 1061   |
 | Alpha, watching Bonney for the Government  | 1134 / 1100, in a card | 1135 / 1101   |
 | Vegapunk, the satellites, S-Shark, the SSG | never                  | 1096 / 1066   |
@@ -327,13 +336,17 @@ Each clause that opens earlier is told by the chapter named: the traitor by
 [Chapter 1078](https://onepiece.fandom.com/index.php?oldid=2099464), the deal by
 [Chapter 1089](https://onepiece.fandom.com/index.php?oldid=2095486), Sorbet by
 [Chapter 1096](https://onepiece.fandom.com/index.php?oldid=2108843), the punch
-by [Chapter 1103](https://onepiece.fandom.com/index.php?oldid=2021268), SWORD by
+by [Chapter 1104](https://onepiece.fandom.com/index.php?oldid=2031355), since
+1103 ends before it lands, SWORD by
 [Chapter 1061](https://onepiece.fandom.com/index.php?oldid=2033098).
 
 Lucci's and Kaku's story of 1109 / 1076 says that one of the Vegapunks wants
-them all dead. The chapter does
-([Chapter 1076](https://onepiece.fandom.com/index.php?oldid=2099069)); it names
-nobody, and it is on no satellite's page, so it stays.
+them all dead.
+[Episode 1108](https://onepiece.fandom.com/index.php?oldid=2011888) has Shaka
+deduce it; in
+[Chapter 1075](https://onepiece.fandom.com/index.php?oldid=1946833) he fears
+that Vegapunk himself commands the Seraphim and that someone wants them all
+dead. The story names nobody, and it is on no satellite's page, so it stays.
 
 The chapter table does not move: the SSG and Cipher Pol 8 are `unanchored`, NEO
 MADS has a chapter alone, and Sorbet's gate agrees with the pairs around it.
@@ -362,6 +375,8 @@ compared with a picture. That is due before #2008.
 
 - The balloons, captions and spoken lines behind every gate.
 - The names of the SSG before episode 1096 and of Cipher Pol 8 in the anime.
+- Bulldog king again in the anime: the synopsis of episode 1133 has Kuma trust
+  Bonney to him and his mother, and does not say who reigns.
 - The satellites' joining: no scene is told.
 - What the Italian dub says for the Knights of God.
 - The five drawings: none was compared with a picture.

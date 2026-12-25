@@ -7,7 +7,7 @@ import type { OnePieceEntity } from './saga'
  */
 export const EGGHEAD_GROUPS = {
   wholeCake: [
-    // Its queen dowager is among the guests of the Reverie.
+    // Kuma is told to be its former king.
     {
       id: 'sorbet-kingdom',
       kind: 'faction',

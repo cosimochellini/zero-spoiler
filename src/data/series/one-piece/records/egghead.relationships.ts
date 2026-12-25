@@ -1282,7 +1282,7 @@ const links = {
     type: { en: 'King he recruits', it: 'Re che recluta' },
     summary: {
       en: 'The Elders make Harald a Devoted Blade and promise Elbaph admission if he becomes a Knight of God.',
-      it: 'Gli Astri nominano Harald Lama Devota e promettono l’ingresso di Erbaf se diventerà un Cavaliere di Dio.',
+      it: 'Gli Astri nominano Harald Lama Devota e promettono l’ingresso di Erbaf se diventerà un Cavaliere divino.',
     },
   },
   'marcus-marsHaraldDemand': {
@@ -1298,7 +1298,7 @@ const links = {
     type: { en: 'King he recruits', it: 'Re che recluta' },
     summary: {
       en: 'The Elders make Harald a Devoted Blade and promise Elbaph admission if he becomes a Knight of God.',
-      it: 'Gli Astri nominano Harald Lama Devota e promettono l’ingresso di Erbaf se diventerà un Cavaliere di Dio.',
+      it: 'Gli Astri nominano Harald Lama Devota e promettono l’ingresso di Erbaf se diventerà un Cavaliere divino.',
     },
   },
   'topman-warcuryHaraldDemand': {
@@ -1314,7 +1314,7 @@ const links = {
     type: { en: 'King he recruits', it: 'Re che recluta' },
     summary: {
       en: 'The Elders make Harald a Devoted Blade and promise Elbaph admission if he becomes a Knight of God.',
-      it: 'Gli Astri nominano Harald Lama Devota e promettono l’ingresso di Erbaf se diventerà un Cavaliere di Dio.',
+      it: 'Gli Astri nominano Harald Lama Devota e promettono l’ingresso di Erbaf se diventerà un Cavaliere divino.',
     },
   },
   'ethanbaron-v-nusjuroHaraldDemand': {
@@ -1330,7 +1330,7 @@ const links = {
     type: { en: 'King he recruits', it: 'Re che recluta' },
     summary: {
       en: 'The Elders make Harald a Devoted Blade and promise Elbaph admission if he becomes a Knight of God.',
-      it: 'Gli Astri nominano Harald Lama Devota e promettono l’ingresso di Erbaf se diventerà un Cavaliere di Dio.',
+      it: 'Gli Astri nominano Harald Lama Devota e promettono l’ingresso di Erbaf se diventerà un Cavaliere divino.',
     },
   },
   'shepherd-ju-peterHaraldDemand': {
@@ -1346,7 +1346,7 @@ const links = {
     type: { en: 'King he recruits', it: 'Re che recluta' },
     summary: {
       en: 'The Elders make Harald a Devoted Blade and promise Elbaph admission if he becomes a Knight of God.',
-      it: 'Gli Astri nominano Harald Lama Devota e promettono l’ingresso di Erbaf se diventerà un Cavaliere di Dio.',
+      it: 'Gli Astri nominano Harald Lama Devota e promettono l’ingresso di Erbaf se diventerà un Cavaliere divino.',
     },
   },
   'saturnImVessel': {

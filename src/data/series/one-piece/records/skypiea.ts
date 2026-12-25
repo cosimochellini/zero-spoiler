@@ -31,9 +31,10 @@ const FORMER_WARLORD_ROLE = {
 }
 
 /** Kuma after his rescue, on three steps that differ by tag alone. */
-const KUMA_FREED = {
-  it: 'Ex membro della Flotta dei Sette; schiavo dei Nobili Mondiali, liberato; un tempo ufficiale dell’Armata Rivoluzionaria e re di Sorbet',
-  en: 'Former Warlord; slave of the World Nobles, freed; once a Revolutionary Army officer and king of Sorbet',
+/** From the flashback that tells his birth and his years in Sorbet. */
+const KUMA_OF_SORBET = {
+  it: 'Ex membro della Flotta dei Sette; schiavo dei Nobili Mondiali, liberato; nato nel Regno di Sorbet, poi suo re; un tempo ufficiale dell’Armata Rivoluzionaria',
+  en: 'Former Warlord; slave of the World Nobles, freed; born in the Sorbet Kingdom, later its king; once a Revolutionary Army officer',
 }
 
 export const skypiea: OnePieceSaga = {
@@ -1021,7 +1022,10 @@ export const skypiea: OnePieceSaga = {
           episode: 1081,
           chapter: 1054,
           factions: ['independent'],
-          value: KUMA_FREED,
+          value: {
+            it: 'Ex membro della Flotta dei Sette; schiavo dei Nobili Mondiali, liberato; un tempo ufficiale dell’Armata Rivoluzionaria e re di Sorbet',
+            en: 'Former Warlord; slave of the World Nobles, freed; once a Revolutionary Army officer and king of Sorbet',
+          },
         },
         // His years in Sorbet, told in a flashback: chapter 1096, episode 1130,
         // to chapter 1099, episode 1133, where he leaves the throne.
@@ -1029,13 +1033,13 @@ export const skypiea: OnePieceSaga = {
           episode: 1130,
           chapter: 1096,
           factions: ['sorbet-kingdom'],
-          value: KUMA_FREED,
+          value: KUMA_OF_SORBET,
         },
         {
           episode: 1133,
           chapter: 1099,
           factions: ['independent'],
-          value: KUMA_FREED,
+          value: KUMA_OF_SORBET,
         },
       ],
       // Born under the 1129 caption "47 years ago, Sorbet Kingdom, South

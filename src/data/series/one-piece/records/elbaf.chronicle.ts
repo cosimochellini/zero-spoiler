@@ -150,7 +150,7 @@ export const elbafChronicles = {
       value: {
         title: { it: 'Unisciti ai Cavalieri', en: 'Join the Knights' },
         body: {
-          it: 'Due intrusi raggiungono [[loki|Loki]] e gli chiedono di unirsi ai Cavalieri divini. Lui ride loro in faccia e risponde che è ancora no: non intende sprecare l’unica vita che ha riducendosi a spazzatura. Gunko, che si dichiara una Cavaliera di Dio, vuole ucciderlo per l’insolenza, ma il suo compagno le dice di non precipitarsi. Loki le scaglia contro un lupo gigante, e lei lo uccide senza fatica. Aveva già messo fuori combattimento le due guardie del castello.',
+          it: 'Due intrusi raggiungono [[loki|Loki]] e gli chiedono di unirsi ai Cavalieri divini. Lui ride loro in faccia e risponde che è ancora no: non intende sprecare l’unica vita che ha riducendosi a spazzatura. Gunko, che si dichiara una Cavaliera divina, vuole ucciderlo per l’insolenza, ma il suo compagno le dice di non precipitarsi. Loki le scaglia contro un lupo gigante, e lei lo uccide senza fatica. Aveva già messo fuori combattimento le due guardie del castello.',
           en: 'Two intruders reach [[loki|Loki]] and ask him to join the Knights of God. He laughs in their faces and tells them his answer is still no: he will not waste his one life as trash. Gunko, who says she is a Knight of God, wants to kill him for his insolence, but her companion tells her not to jump the gun. Loki sets a giant wolf on her, and she kills it with ease. She has already put the castle’s two guards out of action.',
         },
       },
@@ -175,7 +175,7 @@ export const elbafChronicles = {
       value: {
         title: { it: 'Gunko prende Collon', en: 'Gunko takes Colon' },
         body: {
-          it: 'Gunko compare a prua della nave di [[colon|Collon]] e si definisce una divinità, non un’umana. Dice a [[nami|Nami]], [[jinbe|Jinbe]], [[usopp|Usop]] e [[brook|Brook]] che i bambini andranno a Marijoa, ed è Brook a capire che è una Cavaliera di Dio. Nami le scaglia contro Zeus e lei lo rimanda indietro. Quando Collon si fa avanti per combattere, gli avvolge una freccia intorno al collo, poi fa scontrare gli attacchi di Jinbe e Brook, abbatte Nami e Usop e porta via Collon prigioniero.',
+          it: 'Gunko compare a prua della nave di [[colon|Collon]] e si definisce una divinità, non un’umana. Dice a [[nami|Nami]], [[jinbe|Jinbe]], [[usopp|Usop]] e [[brook|Brook]] che i bambini andranno a Marijoa, ed è Brook a capire che è una Cavaliera divina. Nami le scaglia contro Zeus e lei lo rimanda indietro. Quando Collon si fa avanti per combattere, gli avvolge una freccia intorno al collo, poi fa scontrare gli attacchi di Jinbe e Brook, abbatte Nami e Usop e porta via Collon prigioniero.',
           en: 'Gunko appears on the bow of [[colon|Colon]]’s ship and calls herself a god, not a human. She tells [[nami|Nami]], [[jinbe|Jinbe]], [[usopp|Usopp]] and [[brook|Brook]] that the children are going to Mary Geoise, and Brook is the one who works out that she is a Knight of God. Nami sends Zeus at her, and she turns it back on Nami. When Colon steps forward to fight, she wraps an arrow around his neck, then makes Jinbe’s and Brook’s attacks hit each other, knocks Nami and Usopp down and carries Colon off as her captive.',
         },
       },

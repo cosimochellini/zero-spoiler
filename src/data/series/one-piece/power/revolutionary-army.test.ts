@@ -135,7 +135,7 @@ const MOVES = [
     episode: 1114,
     source: 'episode',
     before: 'Marines, commander',
-    after: 'Marines, SWORD commander',
+    after: 'Marines, commander, member of SWORD',
   },
   {
     id: 'prince-grus',
@@ -143,7 +143,7 @@ const MOVES = [
     episode: 1114,
     source: 'episode',
     before: 'Marines, rear admiral',
-    after: 'Marines, SWORD rear admiral',
+    after: 'Marines, rear admiral, member of SWORD',
   },
   {
     id: 'sabo',

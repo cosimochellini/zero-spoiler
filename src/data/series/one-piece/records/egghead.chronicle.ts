@@ -436,7 +436,7 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Prima della caccia', en: 'Before the hunt' },
         body: {
-          it: 'Nel racconto del passato di [[bartholomew-kuma|Kuma]], trentotto anni fa, i Draghi Celesti portano i loro schiavi a God Valley per una gara di caccia. L’isola non fa parte del Governo Mondiale, e le prede sono i suoi abitanti. Prima ancora che la gara cominci, Garling, un Cavaliere di Dio, abbatte il re dell’isola.',
+          it: 'Nel racconto del passato di [[bartholomew-kuma|Kuma]], trentotto anni fa, i Draghi Celesti portano i loro schiavi a God Valley per una gara di caccia. L’isola non fa parte del Governo Mondiale, e le prede sono i suoi abitanti. Prima ancora che la gara cominci, Garling, un Cavaliere divino, abbatte il re dell’isola.',
           en: 'In the story of [[bartholomew-kuma|Kuma]]’s past, thirty-eight years ago, the Celestial Dragons bring their slaves to God Valley for a hunting competition. The island does not belong to the World Government, and its people are the prey. Before the competition even begins, Garling, a Knight of God, cuts down the island’s king.',
         },
       },
@@ -553,8 +553,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Chi resta con Bonney', en: 'Who stays with Bonney' },
         body: {
-          it: 'Dopo la rivoluzione di un uomo solo, [[bartholomew-kuma|Kuma]] è il nuovo re di Sorbet, ma continua a vivere nella sua chiesa con [[jewelry-bonney|Bonney]], che ha sviluppato il potere di un frutto del diavolo. Conney arriva alla chiesa con [[bulldog|Bulldog]] per parlare del ritorno di [[bekori|Bekori]], e viene scambiata per Bonney, come se la bambina si fosse trasformata in una vecchia. Bekori vuole riprendersi il trono con l’aiuto della Marina. Kuma sa che fermandolo diventerà un criminale: perciò lascia Bonney a Bulldog e a Conney, due ex regnanti di Sorbet, e va a difendere il paese.',
-          en: 'After the Solo Revolution, [[bartholomew-kuma|Kuma]] is the new king of Sorbet, but he goes on living in his church with [[jewelry-bonney|Bonney]], who has developed a Devil Fruit power. Conney comes to the church with [[bulldog|Bulldog]] to talk about [[bekori|Bekori]]’s return, and she is taken for Bonney, as if the girl had made herself old. Bekori means to take the throne back with the Marines. Kuma knows that stopping him will make him a criminal, so he leaves Bonney with Bulldog and Conney, two former royals of Sorbet, and goes to defend the country.',
+          it: 'Dopo la rivoluzione di un uomo solo, [[bartholomew-kuma|Kuma]] è il nuovo re di Sorbet, ma continua a vivere nella sua chiesa con [[jewelry-bonney|Bonney]], che ha sviluppato il potere di un frutto del diavolo. Conney arriva alla chiesa con [[bulldog|Bulldog]] per parlare del ritorno di [[bekori|Bekori]], e viene scambiata per Bonney, come se la bambina si fosse trasformata in una vecchia. Bekori vuole riprendersi il trono con l’aiuto della Marina. Kuma sa che fermandolo diventerà un criminale: perciò lascia Bonney a Bulldog e a Conney e va a difendere il paese.',
+          en: 'After the Solo Revolution, [[bartholomew-kuma|Kuma]] is the new king of Sorbet, but he goes on living in his church with [[jewelry-bonney|Bonney]], who has developed a Devil Fruit power. Conney comes to the church with [[bulldog|Bulldog]] to talk about [[bekori|Bekori]]’s return, and she is taken for Bonney, as if the girl had made herself old. Bekori means to take the throne back with the Marines. Kuma knows that stopping him will make him a criminal, so he leaves Bonney with Bulldog and Conney and goes to defend the country.',
         },
       },
     },
