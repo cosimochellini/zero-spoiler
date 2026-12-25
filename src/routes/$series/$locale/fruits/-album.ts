@@ -25,7 +25,7 @@ import { loadFruitAlbum } from '~/server/api'
  * A sibling of the route rather than a component: it names `~/server`.
  */
 
-interface Asked {
+export interface Asked {
   locale: Locale
   series: string
 }
