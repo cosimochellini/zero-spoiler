@@ -22,7 +22,9 @@ export function cardArgs(args) {
     options: { series: { type: 'string' } },
   })
   if (positionals.length === 0) {
-    throw new Error('Usage: archive:cards -- [--series <slug>] <owner id>...')
+    throw new Error(
+      'Usage: archive:cards -- [--series <slug>] <owner id>... (--series is one-piece by default)',
+    )
   }
 
   return {

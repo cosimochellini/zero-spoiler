@@ -15,6 +15,11 @@ export interface CardRange {
   through: number
 }
 
+/** The last count of a unit in a series. */
+export function lastCountOf({ series }: SeriesArchive, unit: Unit): number {
+  return unit === 'episode' ? series.episodeCeiling : series.chapterCeiling
+}
+
 /** The cards an owner's page shows at a bookmark, in both languages. */
 function cardsAt(
   archive: SeriesArchive,
@@ -46,12 +51,9 @@ export function cardRanges(
 ): CardRange[] {
   const entity = archive.getCharacter(owner)
   if (entity === undefined) {
-    throw new Error(`${owner} is not a character`)
+    throw new Error(`${owner} is not a character of ${archive.series.slug}`)
   }
-  const last =
-    unit === 'episode' ?
-      archive.series.episodeCeiling
-    : archive.series.chapterCeiling
+  const last = lastCountOf(archive, unit)
   const ranges: CardRange[] = []
   let open: CardRange[] = []
   let reached = 0

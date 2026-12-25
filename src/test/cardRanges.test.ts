@@ -148,31 +148,27 @@ describe('how long a card stays on the page', () => {
 
   it('names an owner that is not a character', () => {
     expect(() => cardRanges(archiveOf([]), 'nobody', 'episode')).toThrow(
-      'nobody is not a character',
+      'nobody is not a character of one-piece',
     )
   })
 })
 
 describe('a row held over its range', () => {
   // Rewritten at 9, dropped at 13, back with the first words at 16.
-  const ranges = cardRanges(
-    archiveOf([
-      { episode: 5, chapter: 7, value: [card('target', 'He serves.')] },
-      { episode: 9, chapter: 12, value: [card('target', 'He left.', 'Foe')] },
-      {
-        episode: 11,
-        chapter: 14,
-        value: [card('target', 'He left. He died.', 'Foe')],
-      },
-      { episode: 13, chapter: 16, value: [card('guest', 'New.')] },
-      { episode: 16, chapter: 19, value: [card('target', 'He serves.')] },
-    ]),
-    'owner',
-    'episode',
-  )
+  const archive = archiveOf([
+    { episode: 5, chapter: 7, value: [card('target', 'He serves.')] },
+    { episode: 9, chapter: 12, value: [card('target', 'He left.', 'Foe')] },
+    {
+      episode: 11,
+      chapter: 14,
+      value: [card('target', 'He left. He died.', 'Foe')],
+    },
+    { episode: 13, chapter: 16, value: [card('guest', 'New.')] },
+    { episode: 16, chapter: 19, value: [card('target', 'He serves.')] },
+  ])
   const faults = (row: Partial<HeldRow>): string[] =>
     heldFaults(
-      ranges,
+      archive,
       { owner: 'owner', person: 'target', unit: 'episode', at: 9, ...row },
       'en',
     )
@@ -240,5 +236,50 @@ describe('a row held over its range', () => {
     expect(faults({ person: 'other', gone: { en: ['serves'] } })).toStrictEqual(
       ['no episode shows a card on other'],
     )
+  })
+
+  it.each([
+    { at: 0, through: 9 },
+    { at: 0 },
+    { at: 21 },
+    { at: 9, through: 21 },
+    { at: 9, through: 8 },
+  ])(
+    'fails counts $at to $through, which are no range of the dial',
+    (counts) => {
+      const text = `episode ${String(counts.at)}-${String(counts.through ?? counts.at)} is not a range within 1-20`
+
+      expect(faults({ ...counts, gone: { en: ['never said'] } })).toStrictEqual(
+        [text],
+      )
+      expect(faults({ ...counts, words: both('never said') })).toStrictEqual([
+        text,
+      ])
+    },
+  )
+
+  it('takes the first and the last count of the dial', () => {
+    expect(
+      faults({ at: 1, through: 20, gone: { en: ['never said'] } }),
+    ).toStrictEqual([])
+    expect(faults({ at: 20, words: both('serves') })).toStrictEqual([])
+  })
+
+  it.each([
+    {},
+    { gone: {} },
+    { gone: { en: [], it: [] } },
+    { goneType: {} },
+    { words: both('') },
+    { type: both('Foe'), words: both('') },
+  ])('fails a row with nothing to check: %j', (row) => {
+    expect(faults(row)).toStrictEqual([
+      'the row has no text to check, or an empty one',
+    ])
+  })
+
+  it('takes old words filed in one language only', () => {
+    expect(faults({ gone: { it: ['serviva'] } })).toStrictEqual([])
+    expect(faults({ goneType: { it: 'Capo' } })).toStrictEqual([])
   })
 })

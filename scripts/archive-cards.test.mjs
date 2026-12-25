@@ -24,7 +24,7 @@ describe('archive cards', () => {
       series: ['--series', 'game-of-thrones'],
     })
     expect(cardArgs(['a'])).toEqual({ owners: ['a'], series: [] })
-    expect(() => cardArgs([])).toThrow(/^Usage/u)
+    expect(() => cardArgs([])).toThrow(/^Usage.*one-piece by default/u)
   })
 
   it('prints a card’s counts, the snapshots it is carried into and its words', () => {
@@ -62,6 +62,6 @@ describe('archive cards', () => {
 
     expect(status).toBe(2)
     expect(stdout).toBe('')
-    expect(stderr).toBe('nobody is not a character\n')
+    expect(stderr).toBe('nobody is not a character of one-piece\n')
   })
 })
