@@ -996,11 +996,64 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       ],
     ],
   ],
-  ['saint-charloss', 'role', [[396, 502, 'Nobile Mondiale', 'World Noble']]],
-  ['sentomaru', 'role', [[403, 511, 'Guardia del corpo', 'Bodyguard']]],
-  ['rosward', 'role', [[394, 501, 'Nobile Mondiale', 'World Noble']]],
-  ['shalria', 'role', [[394, 501, 'Nobile Mondiale', 'World Noble']]],
-  ['crocus', 'role', [[62, 105, 'Guardiano del faro', 'Lighthouse keeper']]],
+  [
+    'momonga',
+    'affiliation',
+    [[410, 523, 'Marina, viceammiraglio', 'Marines, vice admiral']],
+  ],
+  [
+    'momonga',
+    'role',
+    [[410, 523, 'Viceammiraglio della Marina', 'Marine vice admiral']],
+  ],
+  [
+    'lacroix',
+    'affiliation',
+    [
+      [
+        464,
+        555,
+        'Marina, viceammiraglio, squadra dei giganti',
+        'Marines, vice admiral, Giant Squad',
+      ],
+    ],
+  ],
+  [
+    'lacroix',
+    'role',
+    [
+      [
+        464,
+        555,
+        'Viceammiraglio della squadra dei giganti',
+        'Giant Squad vice admiral',
+      ],
+    ],
+  ],
+  [
+    'atmos',
+    'affiliation',
+    [
+      [
+        465,
+        556,
+        'Pirati di Barbabianca, comandante della tredicesima divisione',
+        'Whitebeard Pirates, thirteenth division commander',
+      ],
+    ],
+  ],
+  [
+    'atmos',
+    'role',
+    [
+      [
+        465,
+        556,
+        'Comandante della tredicesima divisione',
+        'Thirteenth division commander',
+      ],
+    ],
+  ],
   [
     'vito',
     'role',
