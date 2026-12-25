@@ -762,10 +762,33 @@ export const fishManIsland: OnePieceSaga = {
     'vander-decken-ix': {
       relationships: fishManIslandRelationships['vander-decken-ix'],
       chronicle: fishManIslandChronicles['vander-decken-ix'],
-      role: {
-        it: 'Capitano dell’Olandese Volante',
-        en: 'Captain of the Flying Dutchman',
-      },
+      role: [
+        {
+          episode: 529,
+          chapter: 615,
+          value: {
+            it: 'Capitano dell’Olandese Volante',
+            en: 'Captain of the Flying Dutchman',
+          },
+        },
+        // The next two as his affiliation. At chapter 615 the last one wins.
+        {
+          episode: 532,
+          chapter: 615,
+          value: {
+            it: 'Capitano dei Pirati Volanti',
+            en: 'Captain of the Flying Pirates',
+          },
+        },
+        {
+          episode: 569,
+          chapter: 649,
+          value: {
+            it: 'Capitano dei Pirati Volanti, in prigione',
+            en: 'Captain of the Flying Pirates, imprisoned',
+          },
+        },
+      ],
       log: {
         it: 'Naviga sull’Olandese Volante, la nave fantasma della vecchia leggenda di un capitano maledetto a vagare per sempre. Canta che ogni tesoro sommerso è suo. Quando il suo gigante e la sua rana pescatrice raggiungono la Sunny, vuole la nave abbattuta e non mangiata, per prendersi il tesoro, e si ritira solo quando erutta il vulcano sottomarino.',
         en: 'He sails the Flying Dutchman, the ghost ship of an old sailors’ legend about a captain cursed to drift forever. He sings that every sunken treasure is his. When his giant and his anglerfish catch the Sunny, he wants the ship knocked down rather than eaten, so he can take its treasure, and he pulls back only when the undersea volcano erupts.',
@@ -796,6 +819,16 @@ export const fishManIsland: OnePieceSaga = {
           value: {
             it: 'Pirati Volanti, capitano',
             en: 'Flying Pirates, captain',
+          },
+        },
+        // In a cell of the palace, as his status.
+        {
+          episode: 569,
+          chapter: 649,
+          factions: ['flying-pirates'],
+          value: {
+            it: 'Pirati Volanti, capitano; in prigione nel Palazzo di Ryugu',
+            en: 'Flying Pirates, captain; imprisoned in the Ryugu Palace',
           },
         },
       ],
@@ -893,6 +926,16 @@ export const fishManIsland: OnePieceSaga = {
           value: {
             it: 'Pirati Volanti, sottoposto di Van Der Decken',
             en: 'Flying Pirates, Vander Decken’s underling',
+          },
+        },
+        // No cell holds him, so he is sent away. No page has him leave the crew.
+        {
+          episode: 569,
+          chapter: 649,
+          factions: ['flying-pirates'],
+          value: {
+            it: 'Pirati Volanti, sottoposto di Van Der Decken; bandito dall’Isola degli Uomini-Pesce',
+            en: 'Flying Pirates, Vander Decken’s underling; banished from Fish-Man Island',
           },
         },
         {

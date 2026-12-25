@@ -320,6 +320,15 @@ const AFFILIATIONS: Record<string, Step[]> = {
       ['Pirati Volanti, capitano', 'Flying Pirates, captain'],
       'flying-pirates',
     ],
+    [
+      569,
+      649,
+      [
+        'Pirati Volanti, capitano; in prigione nel Palazzo di Ryugu',
+        'Flying Pirates, captain; imprisoned in the Ryugu Palace',
+      ],
+      'flying-pirates',
+    ],
   ],
   'ankoro': [
     [
@@ -360,6 +369,15 @@ const AFFILIATIONS: Record<string, Step[]> = {
       [
         'Pirati Volanti, sottoposto di Van Der Decken',
         'Flying Pirates, Vander Decken’s underling',
+      ],
+      'flying-pirates',
+    ],
+    [
+      569,
+      649,
+      [
+        'Pirati Volanti, sottoposto di Van Der Decken; bandito dall’Isola degli Uomini-Pesce',
+        'Flying Pirates, Vander Decken’s underling; banished from Fish-Man Island',
       ],
       'flying-pirates',
     ],
@@ -414,8 +432,8 @@ const AFFILIATIONS: Record<string, Step[]> = {
       540,
       620,
       [
-        'Pirati del Sole; ex membro della Flotta dei Sette',
-        'Sun Pirates; former Warlord',
+        'Ex membro della Flotta dei Sette; nei Pirati del Sole dai tempi di Fisher Tiger',
+        'Former Warlord; in the Sun Pirates since Fisher Tiger’s day',
       ],
       'sun-pirates',
     ],
@@ -519,6 +537,26 @@ const OFFICER_IN_PRISON: Line = [
 ]
 
 const ROLES: Record<string, Step[]> = {
+  'vander-decken-ix': [
+    [
+      529,
+      615,
+      ['Capitano dell’Olandese Volante', 'Captain of the Flying Dutchman'],
+    ],
+    [
+      532,
+      615,
+      ['Capitano dei Pirati Volanti', 'Captain of the Flying Pirates'],
+    ],
+    [
+      569,
+      649,
+      [
+        'Capitano dei Pirati Volanti, in prigione',
+        'Captain of the Flying Pirates, imprisoned',
+      ],
+    ],
+  ],
   'hody-jones': [
     [
       530,
@@ -643,6 +681,39 @@ describe('the affiliations and roles of the Fish-Man Island saga’s characters'
 
     expect(before).not.toHaveLength(0)
     expect(JSON.stringify(before)).not.toMatch(/straw hat|paglia/iu)
+  })
+
+  it.each<[string, Line]>([
+    [
+      'caribou-pirates',
+      [
+        'La ciurma dei fratelli Caribou e Coribou, entrambi capitani',
+        'The crew of the brothers Caribou and Coribou, both captains',
+      ],
+    ],
+    [
+      'new-fish-man-pirates',
+      ['dice loro di unirsi o morire', 'tells them to join or die'],
+    ],
+    [
+      'ryugu-kingdom',
+      [
+        'I suoi tre principi vengono di persona alla Baia delle Sirene',
+        'Its three princes come to Mermaid Cove in person',
+      ],
+    ],
+    [
+      'flying-pirates',
+      [
+        'La ciurma di Van Der Decken IX, a bordo dell’Olandese Volante',
+        'Vander Decken IX’s crew, aboard the Flying Dutchman',
+      ],
+    ],
+  ])('sum up %s as its pages do', (id, [italian, english]) => {
+    const { summary } = recordIn(archive, id)
+
+    expect(summary.it).toContain(italian)
+    expect(summary.en).toContain(english)
   })
 
   const story = (id: string, title: string): LocalizedText | undefined =>

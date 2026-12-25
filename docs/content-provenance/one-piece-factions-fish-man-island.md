@@ -14,9 +14,12 @@ viewed. A synopsis seldom gives the exact words.
 - The New Fish-Man Pirates are "Nuova Banda degli Uomini-Pesce" in Italian,
   everywhere. It is the wiki's `nomeita`
   ([Nuovi pirati uomini-pesce](https://onepiece.fandom.com/it/index.php?oldid=322220)),
-  so #452's rule picks it over "Nuovi Pirati Uomini-Pesce".
-- Hody Jones and his officers stay in their crew after 569 / 649. Role and
-  affiliation both keep the crew and add the prison.
+  which wins by #452's rule. The same page says that Star Comics uses "Nuova
+  banda pirata degli uomini-pesce", and the Italian episode pages write "Nuovi
+  pirati uomini-pesce".
+- Hody Jones and his officers stay in their crew after 569 / 649, and so does
+  Vander Decken IX in his. Role and affiliation both keep the crew and add the
+  prison.
 - The Flying Pirates open at 532 / 615, a doubt for the anime.
 - Jinbe leaves the Sun Pirates at 874 / 899. Until 980 / 976 no line says where
   he goes.
@@ -40,6 +43,10 @@ viewed. A synopsis seldom gives the exact words.
 | Flying Pirates       |     532 |     615 | Decken and Hody meet. In doubt for the anime, see below.                          | [Chapter 613](https://onepiece.fandom.com/index.php?oldid=2141405), [Episode 532](https://onepiece.fandom.com/index.php?oldid=2012370), [Flying Pirates](https://onepiece.fandom.com/index.php?oldid=2037935)                                                                  |
 | Sun Pirates          |     540 |     620 | Jinbe tells how Fisher Tiger formed the crew.                                     | [Chapter 620](https://onepiece.fandom.com/index.php?oldid=2070819), [Episode 540](https://onepiece.fandom.com/index.php?oldid=2044858), [Sun Pirates](https://onepiece.fandom.com/index.php?oldid=2117556)                                                                     |
 
+- **Caribou Pirates.** Episode 519 rests on the caption that the wiki reports
+  for Caribou: name, crew, position, epithet and bounty. The first episode page
+  that names the crew in its prose is
+  [Episode 523](https://onepiece.fandom.com/index.php?oldid=2039455).
 - **Ryugu Kingdom.** The princes open first in the anime (529), Neptune and
   Megalo in the manga (611). The summary names none of them.
 - **Flying Pirates.** The synopsis of chapter 613 has the name, and so has
@@ -133,13 +140,12 @@ inventory. The factions filed before list only whom this issue adds.
   ([Chapter 649](https://onepiece.fandom.com/index.php?oldid=2111487),
   [Episode 569](https://onepiece.fandom.com/index.php?oldid=2057139)). In
   [Chapter 650](https://onepiece.fandom.com/index.php?oldid=2036750) they still
-  plan their revenge. The crew's page calls it "no longer active", and that of
-  the Flying Pirates says that it was disbanded; no scene tells either. Arlong's
-  men went the other way in the first inventory of the East Blue: Hatchan
-  himself tells, at 387 / 492, that the Marines took Arlong and the rest and
-  that he alone got away, his own line then has another trade, and
-  [Arlong Pirates](https://onepiece.fandom.com/index.php?oldid=2072523) is among
-  the wiki's former crews.
+  plan their revenge. The wiki files the three crews of this kind, theirs, the
+  Flying Pirates and the
+  [Arlong Pirates](https://onepiece.fandom.com/index.php?oldid=2072523), as
+  former; no scene tells the end of the first two. Keeping Hody's men is the
+  orchestrator's ruling. Arlong's side rests on Hatchan, who tells at 387 / 492
+  that the Marines took Arlong and the rest and that he alone got away.
 - **Otohime** and **Fisher Tiger** are dead when they are told
   ([Otohime](https://onepiece.fandom.com/index.php?oldid=2141525),
   [Fisher Tiger](https://onepiece.fandom.com/index.php?oldid=2142460)), so they
@@ -167,8 +173,9 @@ inventory. The factions filed before list only whom this issue adds.
 - **Wadatsumi** and **Praline** are with the Sun Pirates at 790 / 830
   ([Chapter 830](https://onepiece.fandom.com/index.php?oldid=1848055),
   [Episode 790](https://onepiece.fandom.com/index.php?oldid=2131751)). Decken
-  leaves Wadatsumi behind at 560 / 639 and he is banished at 569 / 649, but no
-  page says that he leaves the crew.
+  leaves Wadatsumi behind at 560 / 639 and he is banished at 569 / 649, too big
+  for any cell. His affiliation adds that and keeps the crew: no page says that
+  he leaves it. Of Ankoro the pages tell nothing after the battle.
 - **Bobbin** joins Pekoms and Tamago at 571 / 653. He is `presumed-dead` later,
   which moves nobody.
 
@@ -218,14 +225,16 @@ it covers:
 
 | Who                                                | Episode | Chapter | Text                                                                                                        |
 | -------------------------------------------------- | ------: | ------: | ----------------------------------------------------------------------------------------------------------- |
-| Vander Decken IX, Wadatsumi, Ankoro                |     532 |     615 | New: the crew's name, no longer the ship's                                                                  |
+| Vander Decken IX (and role), Wadatsumi, Ankoro     |     532 |     615 | New: the crew's name, no longer the ship's                                                                  |
 | Ikaros Much, Dosun, role                           |     539 |     620 | New: officers, as their affiliation says                                                                    |
-| Jinbe                                              |     540 |     620 | New: "Sun Pirates; former Warlord"                                                                          |
+| Jinbe                                              |     540 |     620 | New: "Former Warlord; in the Sun Pirates since Fisher Tiger's day"                                          |
 | Arlong, Hatchan, Chew, Kuroobi                     |     540 |     620 | New: "in the Sun Pirates years before"                                                                      |
 | Jinbe, and role                                    |     544 |     624 | New: captain of the Sun Pirates                                                                             |
 | Arlong, Hatchan, Chew, Kuroobi                     |     544 |     624 | New: "once of the Sun Pirates"                                                                              |
 | Hody Jones, and role                               |     569 |     649 | "New Fish-Man Pirates, captain; imprisoned in the Ryugu Palace"; it said "Imprisoned". The role step is new |
 | Hyouzou, Ikaros Much, Dosun, Zeo, Daruma, and role |     569 |     649 | New: the crew and the prison                                                                                |
+| Vander Decken IX, and role                         |     569 |     649 | New: the crew and the prison                                                                                |
+| Wadatsumi                                          |     569 |     649 | New: "banished from Fish-Man Island", after the crew                                                        |
 | Aladine                                            |     829 |     860 | New: vice captain, no longer under Big Mom                                                                  |
 | Jinbe, and role                                    |     874 |     899 | New: former captain of the Sun Pirates                                                                      |
 | Caribou                                            |     919 |     926 | "Caribou Pirates, captain; prisoner in the Udon mine"; it said the prison alone                             |
@@ -257,8 +266,10 @@ picture yet: that is due before the pages open (#2008).
   thin skull with Caribou's hair, has no date. The cut of the cross and of the
   shirt is a choice. The date is that of the brothers' records.
 - **New Fish-Man Pirates**, a B: the animal is clear, the crew less. Their flag
-  has no date either. The episode's text has only "one of the sea-beasts"; the
-  chapter's has the giraffe. Its patches, mane and pose are a choice.
+  has no date either. Chapter 607 has the giraffe; the page of episode 527 has
+  only "one of the sea-beasts", so an anime reader may not see a giraffe there.
+  It is the first drawing to compare with pictures. Its patches, mane and pose
+  are a choice.
 - **Ryugu Kingdom**, a B: at tile size the fish reads as an animal that carries
   a small house. The shape of the carriage, the crest and the number of oars are
   a choice.

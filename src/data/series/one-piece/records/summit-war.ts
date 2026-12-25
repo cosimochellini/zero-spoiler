@@ -1355,8 +1355,8 @@ export const summitWar: OnePieceSaga = {
           chapter: 620,
           factions: ['sun-pirates'],
           value: {
-            it: 'Pirati del Sole; ex membro della Flotta dei Sette',
-            en: 'Sun Pirates; former Warlord',
+            it: 'Ex membro della Flotta dei Sette; nei Pirati del Sole dai tempi di Fisher Tiger',
+            en: 'Former Warlord; in the Sun Pirates since Fisher Tiger’s day',
           },
         },
         // The next two as his role.

@@ -31,9 +31,10 @@ export const fishManIslandFactionArt = {
       role: 'ambient',
     },
   ],
-  // The sea monster like a giraffe that Hammond rides when he stops the crew,
-  // in chapter 607 and episode 527. Its patches are in the crew’s colour. How
-  // it is built below the neck is not told, so it rises out of the frame.
+  // The sea monster Hammond rides when he stops the crew. Chapter 607 has the
+  // giraffe; the page of episode 527 has only “one of the sea-beasts”. Its
+  // patches are in the crew’s colour. How it is built below the neck is not
+  // told, so it rises out of the frame.
   'new-fish-man-pirates': [
     { d: 'M58 200 C58 160 62 120 72 82 M116 200 C112 160 108 124 110 88' },
     {
