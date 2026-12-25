@@ -18,7 +18,12 @@ const { archive } = loadedSeries('one-piece')
  * each with the gate its pin opens it at.
  */
 const STEPS = [
-  { owner: 'don-krieg', en: 'Defeated, fled', episode: 29, chapter: 67 },
+  {
+    owner: 'don-krieg',
+    en: 'Krieg Pirates, admiral; defeated, fled',
+    episode: 29,
+    chapter: 67,
+  },
   { owner: 'helmeppo', en: 'Marines, sergeant', episode: 314, chapter: 432 },
 ]
 

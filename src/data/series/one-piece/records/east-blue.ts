@@ -2238,7 +2238,10 @@ export const eastBlue: OnePieceSaga = {
     'ninjin-piiman-and-tamanegi': {
       chronicle: eastBlueChronicles['ninjin-piiman-and-tamanegi'],
       relationships: eastBlueRelationships['ninjin-piiman-and-tamanegi'],
-      role: { it: 'Pirati di Usop', en: 'Usopp Pirates' },
+      role: {
+        it: 'Ragazzini che giocano ai pirati',
+        en: 'Children who play at pirates',
+      },
       log: {
         it: 'Sono tutti i Pirati di Usop: tre ragazzini che seguono il loro capitano ovunque. Quando uno di loro avvista dei pirati, corrono alla costa per ricacciarli indietro, ma lasciano il capitano ad affrontarli da solo.',
         en: 'They are the whole of the Usopp Pirates: three boys who follow their captain everywhere. When one of them spots pirates, they rush to the coast to drive them off, but leave their captain to face them alone.',
