@@ -8463,7 +8463,7 @@ const wall5 = {
   },
   giAemon47: {
     character: 'aemon',
-    type: { en: 'Maester', it: 'Maestro' },
+    type: { en: 'Late maester', it: 'Defunto maestro' },
     summary: {
       en: 'The dying maester, who holds Gilly’s son and tells her to leave the Wall with the boy before winter. She watches over Aemon until he dies.',
       it: 'Il maestro morente, che tiene in braccio il figlio di Gilly e le dice di lasciare la Barriera con il bambino prima dell’inverno. Lei veglia Aemon fino alla morte.',
@@ -8524,8 +8524,8 @@ const wall5 = {
       it: 'Padre del bambino che allatta',
     },
     summary: {
-      en: 'The captive wildling king, whose son she carries south in place of her own.',
-      it: 'Il re dei bruti prigioniero, di cui porta a sud il figlio al posto del proprio.',
+      en: 'The captive wildling king, whose son she took from the Wall in place of her own.',
+      it: 'Il re dei bruti prigioniero, di cui ha portato via dalla Barriera il figlio al posto del proprio.',
     },
   },
   giDareon241: {
@@ -8562,7 +8562,7 @@ const wall5 = {
   },
   giAemon261: {
     character: 'aemon',
-    type: { en: 'Maester', it: 'Maestro' },
+    type: { en: 'Late maester', it: 'Defunto maestro' },
     summary: {
       en: 'The old maester, who dies at sea. Gilly will name Mance’s son after Aemon, and thinks Jon sent Aemon away from Melisandre’s fires.',
       it: 'Il vecchio maestro, che muore in mare. Gilly darà il nome di Aemon al figlio di Mance, e pensa che Jon abbia allontanato Aemon dai fuochi di Melisandre.',
@@ -10848,6 +10848,17 @@ const dorne6 = {
       it: 'Un cavaliere di rango nell’esercito di Randyll, che porta Brienne davanti a lui a Maidenpool.',
     },
   },
+  raHyle251: {
+    character: 'hyle-hunt',
+    type: {
+      en: 'Former knight of his host',
+      it: 'Ex cavaliere del suo esercito',
+    },
+    summary: {
+      en: 'A knight who brought Brienne before Randyll at Maidenpool. Randyll sent Hyle after Brienne, and Hyle has since left Randyll’s service.',
+      it: 'Il cavaliere che a Maidenpool ha portato Brienne davanti a Randyll. Randyll ha mandato Hyle a seguire Brienne, e poi Hyle ha lasciato il servizio di Randyll.',
+    },
+  },
   raMace240: {
     character: 'mace-tyrell',
     type: { en: 'Liege lord', it: 'Signore supremo' },
@@ -10907,7 +10918,7 @@ export const season2Relationships = {
       episode: 56,
       chapter: 107,
       source: 'chapter',
-      value: [dorne6.raRenly107, dorne6.raCatelyn96, dorne6.raSam96],
+      value: [dorne6.raRenly107, dorne6.raSam96],
     },
     {
       episode: 56,
@@ -10916,6 +10927,20 @@ export const season2Relationships = {
       value: [
         dorne6.raBrienne240,
         dorne6.raHyle240,
+        dorne6.raMace240,
+        dorne6.raRenly107,
+        dorne6.raSam96,
+      ],
+    },
+    // Brienne V (251): Hyle tells Brienne he is no longer in Lord Tarly's
+    // service (A Wiki of Ice and Fire, A Feast for Crows, Chapter 25).
+    {
+      episode: 56,
+      chapter: 251,
+      source: 'chapter',
+      value: [
+        dorne6.raBrienne240,
+        dorne6.raHyle251,
         dorne6.raMace240,
         dorne6.raRenly107,
         dorne6.raSam96,

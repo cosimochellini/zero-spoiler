@@ -28923,7 +28923,7 @@ const dorne5 = {
   },
   myrArys247: {
     character: 'arys-oakheart',
-    type: { en: 'Sworn shield', it: 'Scudo giurato' },
+    type: { en: 'Late sworn shield', it: 'Defunto scudo giurato' },
     summary: {
       en: 'Her Kingsguard knight, who brings Myrcella to Arianne without a word of the plan. On the Greenblood Arys dies charging Areo’s barge.',
       it: 'Il cavaliere della Guardia reale di Myrcella, che porta Myrcella da Arianne senza dire nulla del piano. Sul Sangue Verde Arys muore caricando la chiatta di Areo.',
@@ -29769,7 +29769,7 @@ const wall5 = {
   },
   smAemon47: {
     character: 'aemon',
-    type: { en: 'Maester', it: 'Maestro' },
+    type: { en: 'Late maester', it: 'Defunto maestro' },
     summary: {
       en: 'The maester he served. Sam sits with Aemon through the night Aemon dies, then speaks at the pyre and lights it.',
       it: 'Il maestro che serviva. Sam veglia Aemon nella notte in cui Aemon muore, poi parla al rogo e lo accende.',
@@ -29929,7 +29929,7 @@ const wall5 = {
   },
   smAemon261: {
     character: 'aemon',
-    type: { en: 'Maester', it: 'Maestro' },
+    type: { en: 'Late maester', it: 'Defunto maestro' },
     summary: {
       en: 'The old maester he served, who dies aboard the Summer Islanders’ ship. Sam leads the prayers for Aemon.',
       it: 'Il vecchio maestro che serviva, morto a bordo della nave delle Isole dell’Estate. Sam guida le preghiere per Aemon.',

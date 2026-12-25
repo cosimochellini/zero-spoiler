@@ -1553,7 +1553,7 @@ const dorne = {
     character: 'areo-hotah',
     type: { en: 'Captain of the guards', it: 'Capitano delle guardie' },
     summary: {
-      en: 'Prince Doran’s captain. When Tyene reaches out to touch the prince, Areo brings the longaxe down: “My lady, you presume.”',
+      en: 'Prince Doran’s captain. When Tyene reaches out to touch the prince, Areo brings the longaxe down on the floor and orders Tyene off the dais.',
       it: 'Il capitano del principe Doran. Quando Tyene allunga la mano verso il principe, Areo batte l’ascia sul pavimento e le ordina di scendere dal palco.',
     },
   },
@@ -3147,9 +3147,17 @@ const dorne6 = {
       it: 'Lo zio, il principe di Dorne, ucciso da Ellaria nei Giardini dell’Acqua.',
     },
   },
+  obaBronn51: {
+    character: 'bronn',
+    type: { en: 'Former fellow prisoner', it: 'Ex compagno di prigionia' },
+    summary: {
+      en: 'Jaime’s companion, who was released from the cells while Obara tried to sleep.',
+      it: 'Il compagno di Jaime, liberato dalle celle mentre Obara cercava di dormire.',
+    },
+  },
   obaAreo51: {
     character: 'areo-hotah',
-    type: { en: 'Prince’s captain', it: 'Capitano del principe' },
+    type: { en: 'Prince’s late captain', it: 'Defunto capitano del principe' },
     summary: {
       en: 'Prince Doran’s captain, who once brought Obara from the cells. Areo is killed beside the prince.',
       it: 'Il capitano del principe Doran, che un tempo ha portato Obara fuori dalle celle. Areo viene ucciso accanto al principe.',
@@ -4227,7 +4235,7 @@ export const season5Relationships = {
         dorne6.obaEllaria51,
         dorne6.obaDoran51,
         dorne6.obaAreo51,
-        dorne.obaBronn49,
+        dorne6.obaBronn51,
       ],
     },
     {

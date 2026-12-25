@@ -653,10 +653,7 @@ const HELD: HeldRow[] = [
     person: 'mance-rayder',
     unit: 'chapter',
     at: 282,
-    gone: {
-      en: ['captive wildling king', 'carries south'],
-      it: ['prigioniero', 'porta a sud'],
-    },
+    gone: { en: ['captive wildling king'], it: ['prigioniero'] },
   },
   {
     owner: 'gilly',
@@ -968,6 +965,94 @@ const HELD: HeldRow[] = [
     type: { en: 'Queen', it: 'Regina' },
     goneType: { en: 'Queen regent', it: 'Regina reggente' },
   },
+  // Brienne V (251): Hyle has left Randyll's service.
+  {
+    owner: 'randyll-tarly',
+    person: 'hyle-hunt',
+    unit: 'chapter',
+    at: 251,
+    type: {
+      en: 'Former knight of his host',
+      it: 'Ex cavaliere del suo esercito',
+    },
+    words: {
+      en: 'Hyle has since left Randyll’s service',
+      it: 'poi Hyle ha lasciato il servizio di Randyll',
+    },
+    gone: {
+      en: ['who brings Brienne before him'],
+      it: ['che porta Brienne davanti a lui'],
+    },
+    goneType: { en: 'Knight of his host', it: 'Cavaliere del suo esercito' },
+  },
+  // The cells are behind Obara at 51.
+  {
+    owner: 'obara-sand',
+    person: 'bronn',
+    unit: 'episode',
+    at: 51,
+    type: { en: 'Former fellow prisoner', it: 'Ex compagno di prigionia' },
+    words: {
+      en: 'who was released from the cells',
+      it: 'liberato dalle celle mentre Obara cercava di dormire',
+    },
+    goneType: { en: 'Fellow prisoner', it: 'Compagno di prigionia' },
+  },
+  // The dead typed as dead from the snapshot that tells the death.
+  {
+    owner: 'obara-sand',
+    person: 'areo-hotah',
+    unit: 'episode',
+    at: 51,
+    type: { en: 'Prince’s late captain', it: 'Defunto capitano del principe' },
+  },
+  {
+    owner: 'samwell-tarly',
+    person: 'aemon',
+    unit: 'episode',
+    at: 47,
+    type: { en: 'Late maester', it: 'Defunto maestro' },
+  },
+  {
+    owner: 'gilly',
+    person: 'aemon',
+    unit: 'episode',
+    at: 47,
+    type: { en: 'Late maester', it: 'Defunto maestro' },
+  },
+  {
+    owner: 'samwell-tarly',
+    person: 'aemon',
+    unit: 'chapter',
+    at: 261,
+    type: { en: 'Late maester', it: 'Defunto maestro' },
+  },
+  {
+    owner: 'gilly',
+    person: 'aemon',
+    unit: 'chapter',
+    at: 261,
+    type: { en: 'Late maester', it: 'Defunto maestro' },
+  },
+  {
+    owner: 'myrcella-baratheon',
+    person: 'arys-oakheart',
+    unit: 'chapter',
+    at: 247,
+    through: 309,
+    type: { en: 'Late sworn shield', it: 'Defunto scudo giurato' },
+  },
+  // Tyene at the Water Gardens (228): the scene told, not quoted.
+  {
+    owner: 'tyene-sand',
+    person: 'areo-hotah',
+    unit: 'chapter',
+    at: 228,
+    words: {
+      en: 'orders Tyene off the dais',
+      it: 'le ordina di scendere dal palco',
+    },
+  },
 ]
 
 /** The show's dead owners and the episode each dies in. */
@@ -1084,6 +1169,10 @@ describe.each(LOCALES)(
       expect(renly(106)).toBe(locale === 'en' ? 'King' : 'Re')
       expect(renly(107)).toBe(locale === 'en' ? 'Late king' : 'Defunto re')
       expect(renly(239)).toBe(renly(107))
+      expect(people('randyll-tarly', ['chapter', 107], locale)).toStrictEqual([
+        'renly-baratheon',
+        'samwell-tarly',
+      ])
     })
 
     it('brings Brienne to Randyll at Maidenpool in Brienne III', () => {
