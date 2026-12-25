@@ -40,6 +40,17 @@ export const TITLES = {
     'supernovae': 'Super Rookie',
     // The East Blue saga's (#2009): the wiki's apostrophe is straight.
     'buggys-delivery': "Buggy's Delivery",
+    // The Alabasta saga's (#2010). The rebels have no page of their own:
+    // their leader's dates them.
+    'alabasta-rebel-army': 'Koza',
+    'black-drum-kingdom': 'Evil Black Drum Kingdom',
+    'nefertari-family': 'Nefertari Family',
+    'super-spot-billed-duck-squad': 'Super Spot-Billed Duck Troops',
+    // The Water Seven saga's (#2012). The scholars have no page of their own:
+    // their professor's dates them.
+    'scholars-of-ohara': 'Clou D. Clover',
+    // The Thriller Bark saga's (#2013).
+    'thriller-bark-victims-association': "Thriller Bark Victim's Association",
   },
   'hunter-x-hunter': {
     'beans': 'Mamen Beans',
@@ -347,6 +358,10 @@ export const CHAPTER_LATE = {
   // An officer says in chapter 98 that the scaffold is the World Government's;
   // the wiki dates a later sight, chapter 142.
   'world-government': 98,
+  // #2010: Mr. 3 names the crew in chapter 118 and Dalton tells of the kingdom
+  // in chapter 133; the wiki dates later sights, chapters 129 and 142.
+  'giant-warrior-pirates': 118,
+  'drum-kingdom': 133,
 }
 
 /**
@@ -362,6 +377,10 @@ export const EPISODE_KEPT = {
   // and 91.
   'alabasta-kingdom': 65,
   'world-government': 52,
+  // #2010: Mr. 3 names the crew in episode 71 (chapter 118) and Dalton tells of
+  // the kingdom in episode 80 (chapter 133); the wiki dates later sights.
+  'giant-warrior-pirates': 71,
+  'drum-kingdom': 80,
   // Momonga's men recall the stories about the crew in episode 410 (chapter
   // 516); the wiki dates the first sight of it, episode 415.
   'kuja-pirates': 410,

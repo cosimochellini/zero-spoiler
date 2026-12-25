@@ -1,10 +1,17 @@
 import type { Drawings, Redrawings, Stroke } from '~/data/art/stroke'
 import { shadow } from '~/lib/svg/primitives'
 
+import { alabastaFactionArt } from './alabasta.factions'
 import {
   eastBlueFactionArt,
   eastBlueFactionRedrawn,
 } from './east-blue.factions'
+import { skypieaFactionArt } from './skypiea.factions'
+import { thrillerBarkFactionArt } from './thriller-bark.factions'
+import {
+  waterSevenFactionArt,
+  waterSevenFactionRedrawn,
+} from './water-seven.factions'
 
 /** The factions' drawings, one object or emblem each, with no lettering. */
 export const factionArt = {
@@ -997,6 +1004,10 @@ export const factionArt = {
     shadow(78, 194, 66),
   ],
   ...eastBlueFactionArt,
+  ...alabastaFactionArt,
+  ...skypieaFactionArt,
+  ...waterSevenFactionArt,
+  ...thrillerBarkFactionArt,
 } satisfies Drawings
 
 /** The back of a uniform shirt with the gull, the word on it left out. */
@@ -1333,4 +1344,5 @@ export const factionRedrawn: Redrawings = {
     },
   ],
   ...eastBlueFactionRedrawn,
+  ...waterSevenFactionRedrawn,
 }

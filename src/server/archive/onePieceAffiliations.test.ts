@@ -61,7 +61,13 @@ const MOVED: Moved[] = [
     'Marines, sergeant major under Smoker',
     'Marines, ensign',
   ],
-  ['wapol', 89, 151, 'King of Drum, in exile', 'Deposed'],
+  [
+    'wapol',
+    89,
+    151,
+    'King of Drum, in exile; Bliking Pirates, captain',
+    'Deposed',
+  ],
   // #2151: Krieg tells Zeff's past at ch 48 / ep 23. Jango enlists in the
   // cover of ch 172 and is first seen a Marine in ep 128, one entry each.
   [
@@ -122,15 +128,21 @@ const MOVED: Moved[] = [
     'Giant Warrior Pirates, freed',
     true,
   ],
-  ['franky', 322, 437, 'Franky Family, boss', 'Straw Hat Pirates'],
+  [
+    'franky',
+    322,
+    437,
+    'Franky Family, boss; once Tom’s apprentice',
+    'Straw Hat Pirates',
+  ],
   ['lola', 370, 476, undefined, 'Rolling Pirates, captain'],
   // #1109: ch 835 p. 19, which ep 797 adapts, shows she is Big Mom's daughter.
   [
     'lola',
     797,
     835,
-    'Rolling Pirates, captain',
-    'Rolling Pirates, daughter of Big Mom',
+    'Rolling Pirates, captain; Thriller Bark Victims’ Association',
+    'Rolling Pirates, daughter of Big Mom; Thriller Bark Victims’ Association',
   ],
   [
     'shiryu',
@@ -465,7 +477,13 @@ const MOVED: Moved[] = [
   ['usopp', 17, 41, 'Usopp Pirates, captain', 'Straw Hat Pirates'],
   ['usopp', 235, 331, 'Straw Hat Pirates', 'Left the Straw Hat Pirates'],
   ['nico-robin', 240, 340, 'Straw Hat Pirates', 'Left the Straw Hat Pirates'],
-  ['nico-robin', 278, 398, 'Left the Straw Hat Pirates', 'Straw Hat Pirates'],
+  [
+    'nico-robin',
+    278,
+    398,
+    'Left the Straw Hat Pirates; once a scholar of Ohara',
+    'Straw Hat Pirates',
+  ],
   ['usopp', 323, 438, 'Left the Straw Hat Pirates', 'Straw Hat Pirates'],
   ['brook', 381, 489, 'Rumbar Pirates, once', 'Straw Hat Pirates'],
   [

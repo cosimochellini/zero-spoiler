@@ -1896,7 +1896,7 @@ export const wholeCake: OnePieceSaga = {
           episode: 1161,
           chapter: 1130,
           value: {
-            it: 'Nuovi Pirati Guerrieri Giganti, medico',
+            it: 'Nuovi Pirati Giganti Guerrieri, medico',
             en: 'New Giant Warrior Pirates, doctor',
           },
         },
@@ -2705,7 +2705,7 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles.jorul,
       role: { it: 'Eroe dei giganti', en: 'Hero of the giants' },
       log: {
-        it: 'Nel ricordo è uno dei due ex capitani dei Pirati Guerrieri Giganti, un eroe a cui ogni gigante guarda con rispetto, con una barba che cade fino a terra come l’acqua. Arriva al villaggio con il vecchio compagno per dividere la semla con i bambini della Casa delle Pecore prima del digiuno.',
+        it: 'Nel ricordo è uno dei due ex capitani dei Pirati Giganti Guerrieri, un eroe a cui ogni gigante guarda con rispetto, con una barba che cade fino a terra come l’acqua. Arriva al villaggio con il vecchio compagno per dividere la semla con i bambini della Casa delle Pecore prima del digiuno.',
         en: 'In the memory he is one of the two former captains of the Giant Warrior Pirates, a hero every giant looks up to, with a beard that falls to the ground like water. He comes into the village with his old comrade to share semla with the children of the Sheep’s House before the fast.',
       },
       status: [
@@ -2719,7 +2719,7 @@ export const wholeCake: OnePieceSaga = {
           episode: 836,
           chapter: 866,
           value: {
-            it: 'Pirati Guerrieri Giganti, ex capitano; Erbaf',
+            it: 'Pirati Giganti Guerrieri, ex capitano; Erbaf',
             en: 'Giant Warrior Pirates, former co-captain; Elbaph',
           },
         },

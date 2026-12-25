@@ -155,12 +155,14 @@ as episode / site chapter; in a one-medium step the other number only orders it.
 ## Relationships (#1970)
 
 19 owners get stage-6 snapshots: 32 show entries and 3 book entries, 96 new
-cards. Each returning owner's cards stay in the module that filed it, in a
-`riverlands6` block. The group's row of `STAGE_6_GROUPS` lists the owners;
-`thronesSeason6RiverlandsRelationships.test.ts` checks each new card at its pin
-and one count before it, in both locales, and keeps it out of the other medium.
-Its 71 held rows check the reworded cards below, and the types of the dead, over
-every count the page shows them.
+cards. Review round 1 added Genna's book snapshot at Jaime VII (270), once the
+siege is over, and new cards on Walder Rivers's (195), the ghost of High Heart's
+(268) and Thoros's (268) pages. Each returning owner's cards stay in the module
+that filed it, in a `riverlands6` block. The group's row of `STAGE_6_GROUPS`
+lists the owners; `thronesSeason6RiverlandsRelationships.test.ts` checks each
+new card at its pin and one count before it, in both locales, and keeps it out
+of the other medium. Its 71 held rows check the reworded cards below, and the
+types of the dead, over every count the page shows them.
 
 Ordering: a show entry carries the Dance chapter its episode adapts (227 for
 Balon's death at 52, 334 and 298 for Theon's homecoming and the kingsmoot, 245
@@ -173,7 +175,9 @@ Shared owners. Theon's show side from "Book of the Stranger" (54) to "The Door"
 Broken Man" (57) they are Meereen's (#1968), and their book sides and Theon's
 show entries to 52 are the North's (#1965). Brienne's and Podrick's show sides
 to 56 are the North's. Jaime is listed in the King's Landing row (#1963); his
-show side from 57 and his book entry at 320 are here.
+show side from 57 and his book entry at 320 are here. Theon, Asha, Brienne and
+Podrick stay in the North row; `thronesSeason6NorthRelationships.test.ts` leaves
+the steps above to this group's table (`PINNED_ELSEWHERE`).
 
 Earlier-stage cards reworded in place, so that each is true over the whole range
 it now covers:
