@@ -852,6 +852,25 @@ export const season5Chronicles = {
         en: 'At the black moon the waif teaches [[arya-stark|Arya]] to recognize certain poisons. Then the waif tells how she came to the temple: she is the eldest child of an ancient house, and when her stepmother had a daughter of her own, the stepmother tried to poison the waif. The waif’s father gave two-thirds of his wealth to the House of Black and White, and soon the stepmother was dead. The waif admits that part of the tale is a lie. Before Arya can guess which part, the old priest comes. The priest questions Arya, then has the waif bring Arya warm milk to help her sleep. The next morning Arya wakes blind.',
       },
     ),
+    // The sixth stage, Braavos (#1976). The books alone: The Blind Girl
+    // (317) at 53 and The Ugly Little Girl (336) at 49, the episodes Arya's
+    // steps for those chapters take.
+    inBooks(
+      [53, 317],
+      { it: 'Lezioni al buio', en: 'Lessons in the dark' },
+      {
+        it: 'Ogni notte l’Orfana porta ad [[arya-stark|Arya]] una tazza di latte che la tiene cieca, e Arya la beve senza lamentarsi: se chiedesse di riavere la vista, la manderebbero via. L’Orfana insegna ad Arya a combattere con un bastone, a riconoscere una bugia dalla voce e dai muscoli di un volto, e a distinguere le monete al tatto. Quando Arya esce a chiedere l’elemosina come Beth, l’Orfana la trucca perché sembri davvero una mendicante. Poco dopo che Arya ha superato l’ultima prova da cieca, la vista le ritorna.',
+        en: 'Each night the waif brings [[arya-stark|Arya]] a cup of milk that keeps her blind, and Arya drinks it without complaint: if she asks for her sight, she will be sent away. The waif teaches Arya to fight with a staff, to tell a lie by the voice and by the muscles of a face, and to tell coins apart by touch. When Arya goes out to beg as Beth, the waif makes her up to look the part. Soon after Arya passes her last test as a blind girl, she can see again.',
+      },
+    ),
+    inBooks(
+      [49, 336],
+      { it: 'Il veleno e il volto', en: 'The poison and the face' },
+      {
+        it: 'L’Orfana partecipa a un’adunanza dei servitori del Dio dei Mille Volti nel tempio, dopo la quale ad [[arya-stark|Arya]] viene affidata la sua prima uccisione: un vecchio che vende assicurazioni. Arya decide di usare il veleno, e l’Orfana la aiuta a prepararlo. Il vecchio sacerdote dice che per quel compito Arya ha bisogno di un volto nuovo. Lui e l’Orfana portano Arya in una sala nascosta nel profondo del tempio, con le pareti coperte dai volti dei morti. Lì l’Orfana aiuta il sacerdote a dare ad Arya il volto di una ragazza brutta. Quando la moneta avvelenata di Arya ha raggiunto il vecchio, Arya torna al tempio e viene fatta accolita.',
+        en: 'The waif is at a meeting in the temple of those who serve the Many-Faced God. After it, [[arya-stark|Arya]] is given her first killing: an old man who sells insurance. Arya chooses poison, which the waif helps her prepare. The old priest says that Arya needs a new face for the task. He and the waif take Arya down to a hidden hall deep beneath the temple, its walls hung with the faces of the dead. There the waif helps the priest give Arya the face of an ugly girl. Once Arya’s poisoned coin has reached the old man, Arya returns to the temple and is made an acolyte.',
+      },
+    ),
   ],
   'ternesio-terys': [
     inBooks(
@@ -878,6 +897,16 @@ export const season5Chronicles = {
       {
         it: 'Brusco fa il buttafuori in un bordello di Braavos. Una notte arriva ser [[meryn-trant|Meryn Trant]] con alcune guardie dei Lannister, e [[arya-stark|Arya]], che nei panni di Lanna vende ostriche e vongole da un cesto, cerca di entrare dietro a Meryn. Brusco non vuole farla entrare, ma una delle donne, che compra spesso da Arya, dice a Brusco di lasciar restare Arya, perché le ostriche sono ritenute afrodisiache. Arya ne vende qualcuna, poi scivola nelle stanze sul retro a spiare Meryn, finché la tenutaria non la incontra e la caccia fuori.',
         en: 'Brusco keeps the door of a brothel in Braavos. One night Ser [[meryn-trant|Meryn Trant]] comes with a few Lannister guards, and [[arya-stark|Arya]], selling oysters and clams from a basket as Lanna, tries to follow Meryn in. Brusco does not want to let her in, but one of the women, who often buys from Arya, tells Brusco to let Arya stay, since oysters are held to stir desire. Arya sells a few, then slips into the back rooms to spy on Meryn, until the madam runs into her and shoos her out.',
+      },
+    ),
+    // The sixth stage, Braavos (#1976). The books alone: The Ugly Little
+    // Girl (336) at 49, the episode Arya's step for that chapter takes.
+    inBooks(
+      [49, 336],
+      { it: 'Il ritorno di Cat', en: 'Cat comes back' },
+      {
+        it: 'Quando il tempio le affida la sua prima uccisione, [[arya-stark|Arya]] torna a essere Cat dei Canali e rientra nella casa di Brusco come se non se ne fosse mai andata. Vende i frutti di mare di Brusco al porto, e così può osservare il suo bersaglio, un vecchio che assicura capitani e armatori. Quando Arya sa come ucciderà il vecchio, lascia la casa di Brusco e torna alla Casa del Bianco e del Nero, dove le vengono preparati un veleno e un volto nuovo.',
+        en: 'When the temple gives her a first killing, [[arya-stark|Arya]] takes up the part of Cat of the Canals again and returns to Brusco’s household as if she had never been away. She sells Brusco’s seafood at the harbour, which lets her watch her target, an old man who insures captains and shipowners. Once Arya knows how she will kill the old man, she leaves Brusco’s house for the House of Black and White, where a poison and a new face are made ready for her.',
       },
     ),
   ],

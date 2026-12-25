@@ -25,7 +25,6 @@
   },
   "game-of-thrones": {
     "chronicle": {
-      "lady-crane": "#1944",
       "moro": "#1944",
       "quentyn-martell": "#1944",
       "tattered-prince": "#1944",
@@ -44,8 +43,6 @@
     },
     "deathDrawing": {},
     "leadsNamed": {
-      "season-6:waif": "#1944",
-      "season-6:lady-crane": "#1944",
       "season-6:euron-greyjoy": "#1944",
       "season-6:moro": "#1944",
       "season-6:quentyn-martell": "#1944",

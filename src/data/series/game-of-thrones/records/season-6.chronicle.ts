@@ -53,6 +53,14 @@ import { inBooks, onScreen } from './media'
  * and 344 for the rest. The rescue in 56 is listed for Bran II (285), but its
  * stories link the three-eyed crow, whose book record opens at 306, so they
  * stay at 344 with the show's steps of 56.
+ *
+ * Braavos (#1976) holds Lady Crane, the show's alone; her stories of 55,
+ * 56 and 58 sit at 344, since no Dance chapter tells the playhouse, and
+ * open at her gate. The group's returning cast keeps its stories in the
+ * modules that filed it: a show story at The Blind Girl (317) for 51 to
+ * 53, whose pages list it, and at 344 after; a book story at the episode
+ * its chapter's step takes, 53 for The Blind Girl and 49 for The Ugly
+ * Little Girl (336).
  */
 export const season6Chronicles = {
   // King’s Landing (#1972).
@@ -350,6 +358,36 @@ export const season6Chronicles = {
       {
         it: 'Wylla è promessa a [[little-walder-frey|Piccolo Walder Frey]] come parte della pace di Porto Bianco con re Tommen. Quando [[davos-seaworth|Davos]] si presenta nella Corte del Tritone davanti al nonno di Wylla, lord [[wyman-manderly|Wyman Manderly]], Wylla si dice d’accordo con l’appello di Davos a vendicare [[robb-stark|Robb Stark]], rifiuta di sposare Piccolo Walder e ricorda le promesse di fedeltà dei Manderly a Casa Stark, finché la madre non la trascina fuori dalla sala. Più tardi, dopo aver finto l’esecuzione di Davos, Wyman rivela ciò che pensa davvero dei Frey e dice a Davos che Wylla è stata coraggiosa.',
         en: 'Wylla is betrothed to [[little-walder-frey|Little Walder Frey]] as part of White Harbor’s peace with King Tommen. When [[davos-seaworth|Davos]] comes before her grandfather, Lord [[wyman-manderly|Wyman Manderly]], in the Merman’s Court, Wylla speaks out in agreement with Davos’s call for vengeance for [[robb-stark|Robb Stark]], refuses to marry Little Walder and recalls the Manderlys’ promises of loyalty to House Stark, until her mother drags her from the hall. Later, after faking Davos’s execution, Wyman reveals his true feelings about the Freys and tells Davos that Wylla was brave.',
+      },
+    ),
+  ],
+  // Braavos (#1976).
+  'lady-crane': [
+    onScreen(
+      [55, 344],
+      {
+        it: 'L’attrice che interpreta Cersei',
+        en: 'The actress who plays Cersei',
+      },
+      {
+        it: 'Lady Crane è un’attrice di una compagnia teatrale di Braavos. In uno spettacolo sulla guerra a Westeros interpreta [[cersei-lannister|Cersei Lannister]]. [[jaqen-hghar|Jaqen]] affida ad [[arya-stark|Arya]] il compito di ucciderla. Arya guarda lo spettacolo, poi si intrufola dietro le quinte per osservare Lady Crane, che le sembra intelligente e gentile. Lady Crane è l’unica della compagnia a bere rum, e Arya pensa di avvelenarlo. Arya sospetta che a pagare per quella morte sia stata un’attrice più giovane della compagnia.',
+        en: 'Lady Crane is an actress in a company of players in Braavos. In a play about the war in Westeros she plays [[cersei-lannister|Cersei Lannister]]. [[jaqen-hghar|Jaqen]] gives [[arya-stark|Arya]] the task of killing her. Arya watches the play, then slips backstage to observe Lady Crane, who seems clever and kind. Lady Crane is the only one in the company who drinks rum, and Arya plans to poison it. Arya suspects that a younger actress in the company has paid for the death.',
+      },
+    ),
+    onScreen(
+      [56, 344],
+      { it: 'Dietro le quinte', en: 'Backstage' },
+      {
+        it: 'Dopo un’altra replica, Lady Crane trova dietro le quinte [[arya-stark|Arya]], che ha appena avvelenato il rum dell’attrice, e la riconosce perché l’ha vista tra il pubblico. Le due parlano della vita a teatro, e Lady Crane racconta di essere scappata da una casa povera per unirsi a una compagnia. Arya dice che la vera Cersei non piangerebbe il figlio, ma vorrebbe vendetta. Quando Lady Crane le chiede se le piace fingere di essere un’altra, Arya se ne va. Più tardi Lady Crane discute per migliorare il copione. Proprio mentre sta per bere il rum, Arya torna di corsa, le fa cadere la tazza di mano e la mette in guardia da un’attrice più giovane.',
+        en: 'After another showing, Lady Crane finds [[arya-stark|Arya]] backstage, just after Arya has poisoned the actress’s rum, and knows her from the audience. They talk about life in the theatre, and Lady Crane tells how she ran away from a poor home to join the players. Arya says that the real Cersei would not weep for her son but want revenge. When Lady Crane asks whether Arya likes pretending to be someone else, Arya leaves. Later Lady Crane argues for changes to the script. Lady Crane is raising the rum to drink when Arya rushes back, knocks the cup from Lady Crane’s hand and warns her about a younger actress.',
+      },
+    ),
+    onScreen(
+      [58, 344],
+      { it: 'Riparo per una ragazza ferita', en: 'Shelter for a wounded girl' },
+      {
+        it: 'Ora Lady Crane interpreta Cersei come le ha suggerito [[arya-stark|Arya]]: davanti alla morte del figlio giura vendetta invece di limitarsi a piangere. Uscita di scena, trova Arya gravemente ferita, venuta da lei in cerca di rifugio. Lady Crane le cura le ferite, la nutre, le propone di unirsi alla compagnia in partenza per Pentos e le dà del latte di papavero perché dorma e guarisca. Il mattino dopo Lady Crane vede qualcuno nella sua stanza. È la ragazza del tempio, venuta per Arya, e uccide Lady Crane. Il rumore sveglia Arya, che trova l’attrice morta.',
+        en: 'Lady Crane now plays Cersei as [[arya-stark|Arya]] suggested: faced with her son’s death, she swears revenge instead of only weeping. Leaving the stage, she finds Arya badly wounded, come to her for shelter. Lady Crane dresses Arya’s wounds, feeds her, asks her to join the company on its way to Pentos, and gives her milk of the poppy so that she can sleep and heal. The next morning Lady Crane sees someone in her room. It is the girl of the temple, come for Arya, and she kills Lady Crane. The noise wakes Arya, who finds the actress dead.',
       },
     ),
   ],
