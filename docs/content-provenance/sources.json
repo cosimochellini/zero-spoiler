@@ -16592,16 +16592,6 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2132023",
       "contentSha256": "99bf5b0ef136464891700341b0c6d2bbef25b245930821887f170953f052507d"
     },
-    "en-Fisher_Tiger-2142460.json": {
-      "locale": "en",
-      "title": "Fisher Tiger",
-      "revision": 2142460,
-      "revisionDate": "2026-12-24T21:37:47Z",
-      "url": "https://onepiece.fandom.com/wiki/Fisher_Tiger",
-      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2142460",
-      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2142460",
-      "contentSha256": "ed2f572b11e5572dd11cd90722cb880d80fe97111dab32e87e2f73c38af6fe07"
-    },
     "en-Fire_Tank_Pirates.json": {
       "locale": "en",
       "title": "Fire Tank Pirates",
@@ -16611,6 +16601,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2141527",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2141527",
       "contentSha256": "afe48959cd2bd3052be2d7bf7d2e4d28ce593146a728ef81fa338c6a920f7331"
+    },
+    "en-Fisher_Tiger-2142460.json": {
+      "locale": "en",
+      "title": "Fisher Tiger",
+      "revision": 2142460,
+      "revisionDate": "2026-12-24T21:37:47Z",
+      "url": "https://onepiece.fandom.com/wiki/Fisher_Tiger",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2142460",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2142460",
+      "contentSha256": "ed2f572b11e5572dd11cd90722cb880d80fe97111dab32e87e2f73c38af6fe07"
     },
     "en-Fisher_Tiger.json": {
       "locale": "en",
