@@ -399,8 +399,16 @@ export const thrillerBark: OnePieceSaga = {
         {
           episode: 343,
           chapter: 452,
-          factions: ['thriller-bark-pirates'],
+          factions: ['independent'],
           value: { it: 'Thriller Bark', en: 'Thriller Bark' },
+        },
+        {
+          // One of Moria's officers in chapter 455, pages 11-13, which
+          // episode 349 adapts.
+          episode: 349,
+          chapter: 455,
+          factions: ['thriller-bark-pirates'],
+          value: { it: 'Pirati di Thriller Bark', en: 'Thriller Bark Pirates' },
         },
       ],
       epithet: [
@@ -542,10 +550,21 @@ export const thrillerBark: OnePieceSaga = {
         {
           episode: 343,
           chapter: 452,
-          factions: ['thriller-bark-pirates'],
+          factions: ['independent'],
           value: {
             it: 'Thriller Bark, generale dei soldati zombie',
             en: 'Thriller Bark, general of the zombie soldiers',
+          },
+        },
+        {
+          // One of Moria's officers in chapter 455, pages 11-13, which
+          // episode 349 adapts.
+          episode: 349,
+          chapter: 455,
+          factions: ['thriller-bark-pirates'],
+          value: {
+            it: 'Pirati di Thriller Bark, generale dei soldati zombie',
+            en: 'Thriller Bark Pirates, general of the zombie soldiers',
           },
         },
       ],

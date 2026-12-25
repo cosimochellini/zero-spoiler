@@ -282,10 +282,10 @@ describe('the Wano captures', () => {
     },
   )
 
-  it('files Hyogoro with the Kozuki alliance at 937/940', () => {
+  it('files Hyogoro with the Ninja-Pirate-Mink-Samurai Alliance at 937/940', () => {
     const step = archive
       .datedOf(recordIn(archive, 'hyogoro'), 'affiliation')
-      .find(({ value }) => value.en === 'Kozuki alliance')
+      .find(({ value }) => value.en === 'Ninja-Pirate-Mink-Samurai Alliance')
     expect(step?.gate).toStrictEqual({
       revealedAtEpisode: 937,
       revealedAtChapter: 940,

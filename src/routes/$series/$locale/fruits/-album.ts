@@ -3,9 +3,9 @@ import { useEffect, useSyncExternalStore } from 'react'
 
 import type { Album } from '~/components/SpecimenBands'
 import type { Locale } from '~/i18n/locales'
+import { holdToPage, usePageAt } from '~/lib/pageAnswer'
 import { readPlain } from '~/lib/plain'
-import { useBookmark, useSeriesParams } from '~/lib/progress/BookmarkContext'
-import { serialiseBookmark } from '~/lib/progress/episode'
+import { useSeriesParams } from '~/lib/progress/BookmarkContext'
 import { loadFruitAlbum } from '~/server/api'
 
 /**
@@ -25,7 +25,7 @@ import { loadFruitAlbum } from '~/server/api'
  * A sibling of the route rather than a component: it names `~/server`.
  */
 
-interface Asked {
+export interface Asked {
   locale: Locale
   series: string
 }
@@ -53,29 +53,44 @@ function notify(): void {
 }
 
 /**
- * Asks for the album and files it under the bookmark the server read. A
- * failed call files nothing. With `wanted`, the key the page is waiting
- * for, a call that leaves it empty marks it failed.
+ * Asks for the album, files it under the bookmark the server read and hands
+ * back the answer. A failed call files nothing, and rejects.
  */
-async function fetchAlbum(data: Asked, wanted?: string): Promise<void> {
-  try {
-    const { at, ...album } = await readPlain(await loadFruitAlbum({ data }))
-    albums.set(keyOf(data.series, data.locale, at), album)
-  } catch {
-    // Filed as failed below.
-  }
-  if (wanted !== undefined && !albums.has(wanted)) {
-    failed.add(wanted)
-  }
+async function fetchAlbum(data: Asked): Promise<Response> {
+  const answer = await loadFruitAlbum({ data })
+  const { at, ...album } = await readPlain(answer)
+  albums.set(keyOf(data.series, data.locale, at), album)
   notify()
+  return answer
+}
+
+/**
+ * The album for a page at `at`. A call that fails, or answers for another
+ * bookmark, marks the page's own as failed.
+ */
+async function fetchForPage(data: Asked, at: string): Promise<void> {
+  try {
+    holdToPage(await fetchAlbum(data), at)
+  } catch {
+    failed.add(keyOf(data.series, data.locale, at))
+    notify()
+  }
 }
 
 /**
  * For the loader: the album on a navigation in the browser, awaited, so a
  * bookmark move commits its plates with the rest of the page. Nothing on
- * the server, which is the point.
+ * the server, which is the point. A failed call is the page's to make again.
  */
-export const primeAlbum = createIsomorphicFn().client(fetchAlbum)
+export const primeAlbum = createIsomorphicFn().client(
+  async (data: Asked): Promise<void> => {
+    try {
+      await fetchAlbum(data)
+    } catch {
+      // The page finds no album and asks for it itself.
+    }
+  },
+)
 
 export interface FruitAlbumResult {
   album: Album | null
@@ -93,12 +108,8 @@ export interface FruitAlbumResult {
  */
 export function useFruitAlbum(): FruitAlbumResult {
   const { locale, series } = useSeriesParams()
-  const { bookmark } = useBookmark()
-  const key = keyOf(
-    series,
-    locale,
-    bookmark === null ? '' : serialiseBookmark(bookmark),
-  )
+  const at = usePageAt()
+  const key = keyOf(series, locale, at)
   const album = useSyncExternalStore(
     subscribe,
     () => albums.get(key) ?? null,
@@ -113,9 +124,9 @@ export function useFruitAlbum(): FruitAlbumResult {
   // eslint-disable-next-line no-restricted-syntax -- fetches the album from the network
   useEffect(() => {
     if (!albums.has(key) && !failed.has(key)) {
-      void fetchAlbum({ series, locale }, key)
+      void fetchForPage({ series, locale }, at)
     }
-  }, [key, locale, series])
+  }, [at, key, locale, series])
 
   return {
     album,
@@ -124,7 +135,7 @@ export function useFruitAlbum(): FruitAlbumResult {
         () => {
           failed.delete(key)
           notify()
-          void fetchAlbum({ series, locale }, key)
+          void fetchForPage({ series, locale }, at)
         }
       : undefined,
   }

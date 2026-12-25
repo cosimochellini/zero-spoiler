@@ -25,6 +25,7 @@ import type {
 
 import { debutOf } from './debut.server'
 import type { HeadKeys } from './head.server'
+import { fitNames } from './placeNames.server'
 import {
   inkedOf,
   namedRegionsOf,
@@ -257,14 +258,17 @@ function inFrame({ fogged, here, regions, route }: WholeChart): PlaceChartView {
     height: crop.height + margin + margin,
   }
   const shown = route.filter(({ at }) => isIn(at, frame))
-  const drawn: MapRegionView[] = []
-  for (const region of regions) {
-    if (region.shapes.some((shape) => reaches(shape, frame))) {
-      drawn.push(inkedOf(region))
-    }
-  }
+  const drawn = regions.filter(({ shapes }) =>
+    shapes.some((shape) => reaches(shape, frame)),
+  )
 
-  return { fogged, here: shown.indexOf(own), regions: drawn, route: shown }
+  return {
+    fogged,
+    here: shown.indexOf(own),
+    names: fitNames({ crop, own, regions: drawn, route: shown }),
+    regions: drawn.map((region) => inkedOf(region)),
+    route: shown,
+  }
 }
 
 /** Whether a piece's bounds reach a stretch; a path has none to read, so it does. */

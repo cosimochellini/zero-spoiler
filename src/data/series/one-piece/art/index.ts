@@ -5,6 +5,7 @@ import { dressrosaArt, dressrosaRedrawn } from './dressrosa'
 import { eastBlueArt, eastBlueRedrawn } from './east-blue'
 import { eggheadArt, eggheadRedrawn } from './egghead'
 import { elbafArt, elbafRedrawn } from './elbaf'
+import { factionArt, factionRedrawn } from './factions'
 import { fishManIslandArt, fishManIslandRedrawn } from './fish-man-island'
 import { fruitArt, fruitRedrawn } from './fruits'
 import { skypieaArt, skypieaRedrawn } from './skypiea'
@@ -33,6 +34,7 @@ export const DRAWINGS = {
   ...wanoArt,
   ...eggheadArt,
   ...elbafArt,
+  ...factionArt,
   ...fruitArt,
 }
 
@@ -56,6 +58,7 @@ export const REDRAWINGS: Redrawings = {
   ...wanoRedrawn,
   ...eggheadRedrawn,
   ...elbafRedrawn,
+  ...factionRedrawn,
   ...fruitRedrawn,
 }
 

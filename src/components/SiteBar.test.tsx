@@ -24,6 +24,21 @@ vi.mock(import('~/components/LocaleSwitch'), () => ({ LocaleSwitch }))
 
 const OTHER_SERIES = { ...ONE_PIECE_BOOKMARK, slug: 'other-series' }
 
+/** The classes of a series' page links and of the box they stand in. */
+async function navStyles(series: Series): Promise<(null | string)[]> {
+  const { unmount } = await renderUnderSeries(<SiteBar />, {
+    path: `/${series.slug}/it`,
+    locale: 'it',
+    series,
+  })
+  const box = screen.getByRole('navigation', { name: 'Pagine' })
+  const names = [box, ...within(box).getAllByRole('link')].map((element) =>
+    element.getAttribute('class'),
+  )
+  unmount()
+  return names
+}
+
 function OtherSeriesBar(): ReactElement {
   const bookmark = useBookmark()
   const value = useMemo(
@@ -313,14 +328,6 @@ describe('SiteBar', () => {
     },
     {
       series: HUNTER_X_HUNTER_SERIES,
-      pages: ['Characters', 'Places', 'Arcs', 'Abilities', 'Ranks'],
-    },
-    // The factions' index, once a series opens it (#2005).
-    {
-      series: {
-        ...HUNTER_X_HUNTER_SERIES,
-        features: { ...HUNTER_X_HUNTER_SERIES.features, factionPages: true },
-      },
       pages: ['Characters', 'Places', 'Arcs', 'Factions', 'Abilities', 'Ranks'],
     },
   ])(
@@ -340,6 +347,15 @@ describe('SiteBar', () => {
       )
     },
   )
+
+  // Six pages at a five-page bar's spacing cut "HxH" off at 900px (#2022).
+  it('sets six pages closer together than five', async () => {
+    const [fiveBox, fiveLink] = await navStyles(ONE_PIECE_SERIES)
+    const [sixBox, sixLink] = await navStyles(HUNTER_X_HUNTER_SERIES)
+
+    expect(sixBox).not.toBe(fiveBox)
+    expect(sixLink).not.toBe(fiveLink)
+  })
 
   // Owner, 2026-12-14 (#2003): Game of Thrones' seasons are the show's, so
   // a reader of the books has no seasons link; every other reader has it.

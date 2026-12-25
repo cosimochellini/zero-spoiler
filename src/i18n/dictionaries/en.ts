@@ -99,6 +99,8 @@ export const enDictionary = {
     'You are seeing {name} as first seen ({at}). The rest stays under fog.',
   'visitor.arc':
     'You are seeing {name} as first seen ({at}). What first appears in it is open up to episode {episode} and chapter {chapter}. The rest stays under fog.',
+  'visitor.faction':
+    'You are seeing {name} as first seen ({at}). Members are shown up to episode {episode} and chapter {chapter}. The rest stays under fog.',
   'visitor.list':
     'Without a bookmark, only the start of the story is open. The rest stays under fog.',
   'visitor.listEmpty':
@@ -394,6 +396,14 @@ export const enDictionary = {
   'arc.opensAt.season': 'Starts in {threshold}',
   'arc.opensAt.chapter': 'Starts in chapter {threshold}',
   'arc.opensAt.book': 'Starts in book {book}, chapter {chapter}',
+  'faction.opensAt.episode': 'First named in episode {threshold}',
+  'faction.opensAt.season': 'First named in {threshold}',
+  'faction.opensAt.chapter': 'First named in chapter {threshold}',
+  'faction.opensAt.book': 'First named in book {book}, chapter {chapter}',
+  'faction.member': 'Member',
+  'faction.members': 'Members',
+  'faction.formerMember': 'Former member',
+  'faction.formerMembers': 'Former members',
   'arc.debuts': 'First appearances',
   'arc.stories': 'Stories',
   'arc.story': 'Story',

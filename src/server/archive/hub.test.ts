@@ -7,6 +7,7 @@ import { LOADED_SERIES, ONE_PIECE_LOADED } from '~/test/series'
 import { plant } from '~/test/sourceOnly'
 
 import { abilitySheet } from './abilities.server'
+import { factionIndex } from './factions.server'
 import { fruitSheet } from './fruits.server'
 import { hubFor, hubSeries, openArchives, openDescriptions } from './hub.server'
 import { shelvesPage } from './pages.server'
@@ -106,7 +107,7 @@ describe('the count on the hub', () => {
 /**
  * The open count against what the listings send at the same bookmark: the
  * arcs and characters on the shelves, the places and ships on the places
- * page, the fruits' plates and the abilities' bands. Two known differences:
+ * page, the fruits' plates, the abilities' bands and the factions' index. Two known differences:
  * One Piece's first arc, East Blue, is an entry no shelf carries, and Game of
  * Thrones' shelves are headed by seasons that are not entries.
  */
@@ -147,6 +148,7 @@ describe('the open count on the hub', () => {
         + places.ships.length
         + fruitSheet(r).plates.reduce((sum, plate) => sum + plate.opened, 0)
         + abilitySheet(r).bands.reduce((sum, band) => sum + band.open.length, 0)
+        + factionIndex(r).open.length
 
       expect(hubSeries(archive, bookmark).open).toBe(listed)
     },

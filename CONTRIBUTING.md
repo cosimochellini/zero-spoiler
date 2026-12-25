@@ -91,11 +91,11 @@ wildcard inside `{}`, and on one that matches no finding any more, so remove a
 waiver in the change that fixes its page. A waiver that states the house style
 is kept for good: start its reason with `Permanent: ` and the gate lets it match
 nothing. The gate prints `no sample for …` for a series or page type it scans
-with no entry in `SAMPLES` (`scripts/design-gate.mjs`), and fails when a page
-type named there leaves the sitemap. The detector loads `DESIGN.md` only for a
-local file, never for a page address, so the gate also saves each page's server
-markup beside a copy of `DESIGN.md` and scans the copies at 1440 px for the
-`design-system-*` rules. It fails on a font outside the tokens on a text
+with no entry in `SAMPLES` (`scripts/design-gate.samples.mjs`), and fails when a
+page type named there leaves the sitemap. The detector loads `DESIGN.md` only
+for a local file, never for a page address, so the gate also saves each page's
+server markup beside a copy of `DESIGN.md` and scans the copies at 1440 px for
+the `design-system-*` rules. It fails on a font outside the tokens on a text
 element, and on a text, background, border or outline colour outside them; a
 canary page in an off-token font and colour must be flagged or the gate cannot
 vouch for the scan. It does not see `box-shadow`, SVG `fill` and `stroke`,

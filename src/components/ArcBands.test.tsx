@@ -2,11 +2,12 @@ import { screen } from '@testing-library/react'
 import { describe, expect, it, vi } from 'vitest'
 
 import { HUNTER_X_HUNTER_SERIES } from '~/lib/progress/series'
-import type { ArcStory, ArcBands as Bands } from '~/lib/view/arcs'
+import type { ArcBands as Bands } from '~/lib/view/arcs'
 import { at, character, coveredRecord, record, story } from '~/test/fixtures'
 import { renderUnderSeries, renderWithProviders } from '~/test/providers'
 
 import { ArcBands } from './ArcBands'
+import type { LoadRest } from './CharacterChronicle'
 
 /** Bands with nothing in them but what a test gives. */
 function bands(over: Partial<Bands> = {}): Bands {
@@ -109,7 +110,7 @@ describe('ArcBands', () => {
             rest: 2,
           },
         })}
-        loadStories={vi.fn<() => Promise<ArcStory[]>>()}
+        loadStories={vi.fn<LoadRest>()}
       />,
     )
 

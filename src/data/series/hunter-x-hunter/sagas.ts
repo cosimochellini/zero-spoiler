@@ -1,6 +1,12 @@
 import { chapterOne } from './records/chapter-one'
 import { chimeraAnt } from './records/chimera-ant'
 import { election } from './records/election'
+import {
+  CHIMERA_ANT_FACTIONS,
+  HUNTER_EXAM_FACTIONS,
+  KAKIN_FACTIONS,
+  YORKNEW_CITY_FACTIONS,
+} from './records/factions'
 import { finalPhase } from './records/final-phase'
 import { greedIsland } from './records/greed-island'
 import { heavensArena } from './records/heavens-arena'
@@ -19,6 +25,7 @@ export const sagas: HunterSaga[] = [
       ...chapterOne.entries,
       ...finalPhase.entries,
       ...zoldyck.entries,
+      ...HUNTER_EXAM_FACTIONS,
     ],
     dossiers: {
       ...hunterExam.dossiers,
@@ -28,9 +35,12 @@ export const sagas: HunterSaga[] = [
     },
   },
   heavensArena,
-  yorknewCity,
+  {
+    ...yorknewCity,
+    entries: [...yorknewCity.entries, ...YORKNEW_CITY_FACTIONS],
+  },
   greedIsland,
-  chimeraAnt,
+  { ...chimeraAnt, entries: [...chimeraAnt.entries, ...CHIMERA_ANT_FACTIONS] },
   election,
-  kakin,
+  { ...kakin, entries: [...kakin.entries, ...KAKIN_FACTIONS] },
 ]

@@ -2,6 +2,7 @@ import { screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { describe, expect, it, vi } from 'vitest'
 
+import { plain } from '~/lib/plain'
 import { HUNTER_X_HUNTER_SERIES, ONE_PIECE_SERIES } from '~/lib/progress/series'
 import { DrawingsContext, type Load } from '~/lib/view/drawings'
 import { at, searchable } from '~/test/fixtures'
@@ -79,10 +80,7 @@ describe('CharacterTile', () => {
   it('asks for a deferred drawing by id and draws what comes back', async () => {
     const load = vi
       .fn<Load>()
-      .mockResolvedValue({
-        at: '10',
-        strokes: { 'test-deferred': nami.visual.strokes },
-      })
+      .mockResolvedValue(plain({ 'test-deferred': nami.visual.strokes }, '10'))
     const later = searchable({ id: 'test-deferred', name: 'Later', ...at(5) })
     const { container } = renderWithProviders(
       <DrawingsContext value={load}>
@@ -144,7 +142,7 @@ describe('CharacterTile', () => {
       const strokes = nami.visual.strokes.slice(0, index + 1)
       const load = vi
         .fn<Load>()
-        .mockResolvedValue({ at: read, strokes: { [id]: strokes } })
+        .mockResolvedValue(plain({ [id]: strokes }, read))
       const { container } = renderWithProviders(
         <DrawingsContext value={load}>
           <ul>
@@ -191,10 +189,7 @@ describe('CharacterTile', () => {
     const load = vi
       .fn<Load>()
       .mockRejectedValueOnce(new Error('offline'))
-      .mockResolvedValue({
-        at: '10',
-        strokes: { 'test-retried': nami.visual.strokes },
-      })
+      .mockResolvedValue(plain({ 'test-retried': nami.visual.strokes }, '10'))
     const later = searchable({ id: 'test-retried', name: 'Later', ...at(5) })
     const { container } = renderWithProviders(
       <DrawingsContext value={load}>

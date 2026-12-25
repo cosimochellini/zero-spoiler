@@ -358,7 +358,7 @@ export function pointOf(
 }
 
 /** The end of a series' demo: its last episode and its last chapter. */
-export function demoPoint(series: BookmarkSeries): Gated {
+function demoPoint(series: BookmarkSeries): Gated {
   return {
     revealedAtEpisode: series.demoLastEpisode,
     revealedAtChapter: series.demoLastChapter,
@@ -372,6 +372,20 @@ export function demoPoint(series: BookmarkSeries): Gated {
  */
 export function reachedByDemo(gated: Gated, series: BookmarkSeries): boolean {
   return revealAt(demoPoint(series), series).sees(gated)
+}
+
+/**
+ * Whether a record's own lists are drawn at the demo's end with no bookmark
+ * (`bandOf`): the demo has reached the record, and the reader stands there.
+ * It asks the reader itself, so one at the record's own point never claims it.
+ */
+export function atDemoEnd(gated: Gated, r: Reader): boolean {
+  const { series } = r.archive
+  return (
+    r.bookmark === null
+    && reachedByDemo(gated, series)
+    && r.sees(demoPoint(series))
+  )
 }
 
 /**

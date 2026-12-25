@@ -8,6 +8,7 @@ import type { Source } from '~/lib/progress/spoiler'
 import type { RelationshipView } from '~/lib/view/relationships'
 import { withoutDrawings } from '~/test/archive'
 import { loadedSeries } from '~/test/series'
+import { checkHeld, type HeldRow } from '~/test/thronesRelationships'
 
 // eslint-disable-next-line no-restricted-imports -- The omissions live beside the factual evidence.
 import coverage from '../../../docs/content-provenance/game-of-thrones-relationships.json' with { type: 'json' }
@@ -5804,31 +5805,6 @@ describe.each(LOCALES)(
     })
 
     it.each([
-      // Sansa vanishes at 32: no card keeps her match current (#1795 review).
-      {
-        owner: 'bronn',
-        person: 'tyrion-lannister',
-        stale: /is to marry Sansa/u,
-      },
-      {
-        owner: 'olenna-tyrell',
-        person: 'sansa-stark',
-        stale: /mean to wed her/u,
-      },
-      { owner: 'shae', person: 'sansa-stark', stale: /she serves/u },
-    ] as const)(
-      'drops Sansa’s match from $owner’s show card on $person at 32',
-      ({ owner, person, stale }) => {
-        const summary = (episode: number): string | undefined =>
-          wordsOf([owner, person], ep(episode), 'en')?.summary
-
-        expect(summary(31)).toMatch(stale)
-        expect(summary(32)).toBeDefined()
-        expect(summary(32)).not.toMatch(stale)
-      },
-    )
-
-    it.each([
       // Sansa's vanishing, told in the medium's own scenes (#1795 review).
       {
         owner: 'olenna-tyrell',
@@ -8417,14 +8393,8 @@ describe.each(LOCALES)(
     )
 
     it('ends the attack on the Wall where each medium ends it', () => {
-      const climb = locale === 'en' ? /climb the Wall/u : /scalare la Barriera/u
-
       // The show: Tormund's band strikes Castle Black at 39, the night
       // Mance's host attacks from the north; Stannis breaks the host at 40.
-      expect(said('tormund', 'mance-rayder', ep(38))).toMatch(climb)
-      expect(said('tormund', 'mance-rayder', ep(39))).not.toMatch(climb)
-      expect(said('mance-rayder', 'tormund', ep(38))).toMatch(climb)
-      expect(said('mance-rayder', 'tormund', ep(39))).not.toMatch(climb)
       expect(people('mance-rayder', ep(39))).not.toContain('stannis-baratheon')
       expect(people('mance-rayder', ep(40))).toContain('stannis-baratheon')
 
@@ -8567,15 +8537,7 @@ describe.each(LOCALES)(
       },
     )
 
-    it('drops Davos’s cell from Stannis’s show card on Shireen at 33', () => {
-      const cell = locale === 'en' ? /dungeon/u : /in cella/u
-
-      expect(said('stannis-baratheon', 'shireen-baratheon', ep(32))).toMatch(
-        cell,
-      )
-      expect(
-        said('stannis-baratheon', 'shireen-baratheon', ep(33)),
-      ).not.toMatch(cell)
+    it('puts Davos on Stannis’s show page at 33', () => {
       expect(people('stannis-baratheon', ep(33))).toContain('davos-seaworth')
     })
 
@@ -9736,6 +9698,65 @@ const FORMER_HAND: { at: number; owner: string; through: number }[] = [
   { owner: 'janos-slynt', at: 141, through: 203 },
 ]
 
+/**
+ * Words a snapshot ends: on the card one count before `at`, and on none of
+ * the owner's cards on that person from `at` to the end of the show.
+ */
+const ENDED: (HeldRow & { gone: Record<Locale, string[]> })[] = [
+  // Sansa vanishes (32): no card keeps her match current (#1795 review).
+  {
+    owner: 'bronn',
+    person: 'tyrion-lannister',
+    unit: 'episode',
+    at: 32,
+    gone: { en: ['is to marry Sansa'], it: ['dovrà sposare Sansa'] },
+  },
+  {
+    owner: 'olenna-tyrell',
+    person: 'sansa-stark',
+    unit: 'episode',
+    at: 32,
+    gone: { en: ['mean to wed her'], it: ['vogliono darla in moglie'] },
+  },
+  {
+    owner: 'shae',
+    person: 'sansa-stark',
+    unit: 'episode',
+    at: 32,
+    gone: { en: ['she serves'], it: ['che serve'] },
+  },
+  // Tormund’s band strikes Castle Black (39).
+  {
+    owner: 'tormund',
+    person: 'mance-rayder',
+    unit: 'episode',
+    at: 39,
+    gone: { en: ['climb the Wall'], it: ['scalare la Barriera'] },
+  },
+  {
+    owner: 'mance-rayder',
+    person: 'tormund',
+    unit: 'episode',
+    at: 39,
+    gone: { en: ['climb the Wall'], it: ['scalare la Barriera'] },
+  },
+  // Davos is out of Stannis’s cell.
+  {
+    owner: 'stannis-baratheon',
+    person: 'shireen-baratheon',
+    unit: 'episode',
+    at: 33,
+    gone: { en: ['dungeon'], it: ['in cella'] },
+  },
+  {
+    owner: 'shireen-baratheon',
+    person: 'stannis-baratheon',
+    unit: 'episode',
+    at: 40,
+    gone: { en: ['dungeon'], it: ['cella'] },
+  },
+]
+
 describe.each(LOCALES)(
   'Game of Thrones stage-4 follow-up revelations in %s',
   (locale) => {
@@ -9773,16 +9794,20 @@ describe.each(LOCALES)(
       },
     )
 
-    it('drops Davos’s cell from Shireen’s show card on Stannis at 40', () => {
-      const cell = { en: /dungeon/u, it: /cella/u }
+    it.each(ENDED)(
+      'keeps the old words on $owner’s card on $person until $unit $at',
+      ({ owner, person, unit, at, gone }) => {
+        const old = said(owner, person, markIn(unit, at - 1))
+        const words = gone[locale]
 
-      expect(said('shireen-baratheon', 'stannis-baratheon', ep(39))).toMatch(
-        cell[locale],
-      )
-      expect(
-        said('shireen-baratheon', 'stannis-baratheon', ep(40)),
-      ).not.toMatch(cell[locale])
-    })
+        for (const each of words) {
+          expect(old).toContain(each)
+        }
+        expect(said(owner, person, markIn(unit, at))).toBeDefined()
+      },
+    )
+
+    checkHeld(ENDED, locale)
   },
 )
 
@@ -19321,7 +19346,7 @@ describe.each(LOCALES)(
         deathWords[locale],
       )
       expect(said('brienne-of-tarth', 'nimble-dick', ch(246))).toMatch(
-        locale === 'it' ? /uccide Nimble Dick/u : /kills Nimble Dick/u,
+        locale === 'it' ? /uccide Dick lo Svelto/u : /kills Nimble Dick/u,
       )
       expect(people('brienne-of-tarth', ch(251))).not.toContain('nimble-dick')
       expect(projected('nimble-dick', ch(271), locale)).toStrictEqual(
