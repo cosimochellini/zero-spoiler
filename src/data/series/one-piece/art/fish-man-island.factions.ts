@@ -4,8 +4,8 @@ import { circle, shadow } from '~/lib/svg/primitives'
 export const fishManIslandFactionArt = {
   // The cross fleury the brothers wear on their shirts, large, on the front of
   // one. The wiki names the cross and the shirts and dates neither; both
-  // captains open in episode 519 and chapter 602. The cut of its arms is a
-  // choice.
+  // captains open in episode 519 and chapter 602. The cut of the cross and of
+  // the shirt, with its collar and folds, is ours.
   'caribou-pirates': [
     {
       d: 'M52 14 C40 20 24 26 14 34 C6 44 0 58 -4 74 M108 14 C120 20 136 26 146 34 C154 44 160 58 164 74',
@@ -32,9 +32,11 @@ export const fishManIslandFactionArt = {
     },
   ],
   // The sea monster Hammond rides when he stops the crew. Chapter 607 has the
-  // giraffe; the page of episode 527 has only “one of the sea-beasts”. Its
-  // patches are in the crew’s colour. How it is built below the neck is not
-  // told, so it rises out of the frame. The dash on the muzzle is a nostril.
+  // giraffe; the page of episode 527 has only “one of the sea-beasts”. The
+  // pages give no more, so the rest is ours: the pose, the patches in the
+  // crew’s colour, the mane with its ticks, the horns, the dash of a nostril
+  // and the five bubbles. How it is built below the neck is not told, so it
+  // rises out of the frame.
   'new-fish-man-pirates': [
     { d: 'M58 200 C58 160 62 120 72 82 M116 200 C112 160 108 124 110 88' },
     {
@@ -63,9 +65,11 @@ export const fishManIslandFactionArt = {
       role: 'ambient',
     },
   ],
-  // The royal gondola that brings the princes to Mermaid Cove: a large oarfish
-  // with a carriage built into it and oars sticking out, in chapter 609 and
-  // episode 528. The carriage’s shape and the number of oars are a choice.
+  // The royal gondola that brings the princes to Mermaid Cove. Chapter 609 and
+  // episode 528 give a large oarfish with a carriage built into it and oars
+  // sticking out. The rest is ours: the crest on the fish’s head and the fin
+  // along its back, the carriage’s roof, posts and windows, and how many oars
+  // there are.
   'ryugu-kingdom': [
     {
       d: 'M152 62 C148 50 134 46 124 54 C114 64 116 86 108 98 C96 112 66 112 44 104 C26 98 10 102 -4 116 M152 62 L150 74 C144 76 140 80 138 90 C134 116 120 132 96 136 C70 140 48 130 32 128 C18 126 6 132 -4 144',
@@ -92,9 +96,11 @@ export const fishManIslandFactionArt = {
       role: 'ambient',
     },
   ],
-  // The flag’s emblem: an oval skull with sharp teeth and no jaw, over two
-  // cutlasses with their blades down. The top sail and the figurehead of the
-  // Flying Dutchman bear it; the ship itself is its captain’s drawing.
+  // The flag’s emblem. The wiki gives an oval skull with sharp teeth and no
+  // jaw, over two cutlasses with their blades down, on the top sail and the
+  // figurehead of the Flying Dutchman; the ship itself is its captain’s
+  // drawing. The shape of the eye sockets, the nose and the hilts and the
+  // number of teeth are ours.
   'flying-pirates': [
     {
       d: 'M58 118 C38 108 30 88 32 64 C34 36 54 14 80 14 C106 14 126 36 128 64 C130 88 122 108 102 118',
@@ -123,8 +129,8 @@ export const fishManIslandFactionArt = {
       role: 'ambient',
     },
   ],
-  // The flag, simply a sun. The number and the length of the rays are a
-  // choice.
+  // The flag. The wiki gives a plain red sun. The number and the length of the
+  // rays, the pole and the folds of the cloth are ours.
   'sun-pirates': [
     { d: 'M20 12 V192 M26 12 V192' },
     { d: circle(23, 7, 5) },

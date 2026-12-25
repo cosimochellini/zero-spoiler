@@ -264,21 +264,27 @@ picture yet: that is due before the pages open (#2008).
 
 - **Caribou Pirates**, a B: few would name the crew by the cross. Their flag, a
   thin skull with Caribou's hair, has no date. The cut of the cross and of the
-  shirt is a choice. The date is that of the brothers' records.
+  shirt, with its collar and folds, is a choice. The date is that of the
+  brothers' records.
 - **New Fish-Man Pirates**, a B: the animal is clear, the crew less. Their flag
   has no date either. Chapter 607 has the giraffe; the page of episode 527 has
   only "one of the sea-beasts", so an anime reader may not see a giraffe there.
-  It is the first drawing to compare with pictures. Its patches, mane and pose
-  are a choice.
+  It is the first drawing to compare with pictures. The pages give no more, so
+  its pose, patches, horns, mane with its ticks, nostril and the five bubbles
+  round it are a choice.
 - **Ryugu Kingdom**, a B: at tile size the fish reads as an animal that carries
-  a small house. The shape of the carriage, the crest and the number of oars are
-  a choice.
+  a small house. The pages give a large oarfish, a carriage built into it and
+  oars sticking out. The crest on its head, the fin along its back, the
+  carriage's roof, posts and windows, and the number of oars are a choice.
 - **Flying Pirates**, a B until it is compared with the picture. The ship has no
   bubble round it: only the deck where Decken sits is coated. The ship is
   already his own drawing, so this is the emblem on its top sail and figurehead.
-  The date is the ship's first.
-- **Sun Pirates**, a B: a plain flag. The number and length of the rays are a
-  choice. Nothing shows the brand the mark covers.
+  The pages give the oval skull, the sharp teeth, the missing jaw and the two
+  cutlasses with their blades down. The shape of the eye sockets, the nose and
+  the hilts and the number of teeth are a choice. The date is the ship's first.
+- **Sun Pirates**, a B: a plain flag. The pages give a red sun. The number and
+  length of the rays, the pole and the folds of the cloth are a choice. Nothing
+  shows the brand the mark covers.
 
 ## Unverified
 

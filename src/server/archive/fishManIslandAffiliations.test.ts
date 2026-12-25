@@ -704,37 +704,49 @@ describe('the affiliations and roles of the Fish-Man Island saga’s characters'
     expect(JSON.stringify(before)).not.toMatch(/straw hat|paglia/iu)
   })
 
+  // Whole, so that no fact in them moves unseen. The brand under the Sun
+  // Pirates’ mark stays out of theirs.
   it.each<[string, Line]>([
     [
       'caribou-pirates',
       [
-        'La ciurma dei fratelli Caribou e Coribou, entrambi capitani',
-        'The crew of the brothers Caribou and Coribou, both captains',
+        'La ciurma dei fratelli Caribou e Coribou, entrambi capitani. Si presenta a Sabaody tra i pirati che vogliono unirsi ai Cappello di Paglia.',
+        'The crew of the brothers Caribou and Coribou, both captains. It turns up at Sabaody among the pirates who want to join the Straw Hats.',
       ],
     ],
     [
       'new-fish-man-pirates',
-      ['dice loro di unirsi o morire', 'tells them to join or die'],
+      [
+        'Una ciurma di uomini-pesce. Ferma i Cappello di Paglia all’ingresso dell’Isola degli Uomini-Pesce e dice loro di unirsi o morire.',
+        'A crew of fish-men. It stops the Straw Hats at the entrance to Fish-Man Island and tells them to join or die.',
+      ],
     ],
     [
       'ryugu-kingdom',
       [
-        'I suoi tre principi vengono di persona alla Baia delle Sirene',
-        'Its three princes come to Mermaid Cove in person',
+        'Il regno dell’Isola degli Uomini-Pesce. I suoi tre principi vengono di persona alla Baia delle Sirene a cercare chi è entrato illegalmente sull’isola.',
+        'The kingdom of Fish-Man Island. Its three princes come to Mermaid Cove in person, looking for whoever entered the island illegally.',
       ],
     ],
     [
       'flying-pirates',
       [
-        'La ciurma di Van Der Decken IX, a bordo dell’Olandese Volante',
-        'Vander Decken IX’s crew, aboard the Flying Dutchman',
+        'La ciurma di Van Der Decken IX, a bordo dell’Olandese Volante. Il gigante Wadatsumi e la rana pescatrice Lucetto servono il capitano.',
+        'Vander Decken IX’s crew, aboard the Flying Dutchman. The giant Wadatsumi and the anglerfish Ankoro serve its captain.',
+      ],
+    ],
+    [
+      'sun-pirates',
+      [
+        'La ciurma che Fisher Tiger fonda con gli uomini-pesce che ha liberato a Mary Geoise. Il suo simbolo è un sole.',
+        'The crew Fisher Tiger founds with the fish-men he has freed at Mary Geoise. Its symbol is a sun.',
       ],
     ],
   ])('sum up %s as its pages do', (id, [italian, english]) => {
-    const { summary } = recordIn(archive, id)
-
-    expect(summary.it).toContain(italian)
-    expect(summary.en).toContain(english)
+    expect(recordIn(archive, id).summary).toStrictEqual({
+      it: italian,
+      en: english,
+    })
   })
 
   const story = (id: string, title: string): LocalizedText | undefined =>
@@ -760,12 +772,6 @@ describe('the affiliations and roles of the Fish-Man Island saga’s characters'
       text: archive.dossierOf(recordIn(archive, 'praline'))?.log,
       says: ['ventunesima figlia', '21st daughter'],
       never: ['ventinovesima', '29th'],
-    },
-    {
-      of: 'the Sun Pirates’ summary',
-      text: recordIn(archive, 'sun-pirates').summary,
-      says: ['Il suo simbolo è un sole', 'Its symbol is a sun'],
-      never: ['marchi', 'brand'],
     },
     {
       of: 'the kraken that changes sides',
