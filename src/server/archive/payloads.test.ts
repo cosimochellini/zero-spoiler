@@ -772,11 +772,12 @@ describe('a faction label', () => {
       met.map(({ label }) => label),
     )
     // Three reasons. The sweep's bookmarks fall outside the short stretch an
-    // open eater stands in Galley-La, the laboratory or God's Army, in both
-    // units: their eaters' next entries tag them otherwise. No open eater ever
+    // open eater stands in Galley-La, the laboratory, God's Army or Ohara's
+    // scholars, in both units: their eaters' next entries tag them otherwise. No open eater ever
     // stands in the East Blue's crews, the salvagers' of Jaya and their
-    // alliance, the White Berets, the Shandia, the Roger Pirates, the Five
-    // Elders or the Red Hair Pirates, so the fruit album never groups them.
+    // alliance, the White Berets, the Shandia, the Franky Family, Tom's
+    // Workers, the Roger Pirates, the Five Elders or the Red Hair Pirates, so
+    // the fruit album never groups them.
     // The Supernovas are a body no affiliation tags, being one is no
     // allegiance. A faction added to this list needs a reason.
     expect(new Set(missed.map(({ faction }) => faction))).toStrictEqual(
@@ -785,6 +786,7 @@ describe('a faction label', () => {
         'arlong-pirates',
         'black-cat-pirates',
         'five-elders',
+        'franky-family',
         'galley-la',
         'gods-army',
         'krieg-pirates',
@@ -793,9 +795,11 @@ describe('a faction label', () => {
         'red-hair-pirates',
         'roger-pirates',
         'saruyama-alliance',
+        'scholars-of-ohara',
         'shandia',
         'shoujou-pirates',
         'supernovae',
+        'toms-workers',
         'usopp-pirates',
         'white-berets',
       ]),

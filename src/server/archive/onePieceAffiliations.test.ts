@@ -471,7 +471,13 @@ const MOVED: Moved[] = [
   ['usopp', 17, 41, 'Usopp Pirates, captain', 'Straw Hat Pirates'],
   ['usopp', 235, 331, 'Straw Hat Pirates', 'Left the Straw Hat Pirates'],
   ['nico-robin', 240, 340, 'Straw Hat Pirates', 'Left the Straw Hat Pirates'],
-  ['nico-robin', 278, 398, 'Left the Straw Hat Pirates', 'Straw Hat Pirates'],
+  [
+    'nico-robin',
+    278,
+    398,
+    'Left the Straw Hat Pirates; once a scholar of Ohara',
+    'Straw Hat Pirates',
+  ],
   ['usopp', 323, 438, 'Left the Straw Hat Pirates', 'Straw Hat Pirates'],
   ['brook', 381, 489, 'Rumbar Pirates, once', 'Straw Hat Pirates'],
   [

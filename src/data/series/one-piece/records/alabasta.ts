@@ -2222,7 +2222,7 @@ export const alabasta: OnePieceSaga = {
         {
           episode: 275,
           chapter: 392,
-          factions: ['independent', 'scholars-of-ohara'],
+          factions: ['scholars-of-ohara'],
           value: {
             it: 'Ha lasciato i Pirati di Cappello di Paglia; un tempo studiosa di Ohara',
             en: 'Left the Straw Hat Pirates; once a scholar of Ohara',
