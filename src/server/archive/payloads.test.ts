@@ -781,7 +781,7 @@ describe('a faction label', () => {
       new Set([
         'five-elders',
         'galley-la',
-        'punk-hazard',
+        'punk-hazard-laboratory',
         'red-hair-pirates',
         'supernovae',
       ]),

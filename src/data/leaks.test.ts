@@ -504,6 +504,21 @@ const FACTIONS_SAID: [slug: string, body: string, faction: string][] = [
   ['hunter-x-hunter', 'hunter-association', 'zodiacs'],
   // Their killer was hired by the Troupe's leader: all ten seats fall with it.
   ['hunter-x-hunter', 'ten-dons', 'phantom-troupe'],
+  // The powers of One Piece's world are told by one another: which crew is an
+  // Emperor's, which pirates were Warlords, whom the government commands. The
+  // scan below holds each to a gate no earlier than the faction it names.
+  ['one-piece', 'beasts-pirates', 'emperors'],
+  ['one-piece', 'big-mom-pirates', 'emperors'],
+  ['one-piece', 'blackbeard-pirates', 'emperors'],
+  ['one-piece', 'blackbeard-pirates', 'warlords'],
+  ['one-piece', 'cross-guild', 'marines'],
+  ['one-piece', 'cross-guild', 'warlords'],
+  ['one-piece', 'five-elders', 'world-government'],
+  ['one-piece', 'red-hair-pirates', 'emperors'],
+  ['one-piece', 'straw-hat-pirates', 'emperors'],
+  ['one-piece', 'warlords', 'emperors'],
+  ['one-piece', 'warlords', 'marines'],
+  ['one-piece', 'world-government', 'marines'],
 ]
 
 /**

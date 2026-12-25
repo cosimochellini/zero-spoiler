@@ -1205,8 +1205,8 @@ export const eastBlue: OnePieceSaga = {
       relationships: eastBlueRelationships['gold-roger'],
       role: { it: 'Re dei Pirati', en: 'King of the Pirates' },
       log: {
-        it: 'Ha percorso tutti i mari e preso tutto quello che c’era da prendere, e il Governo Mondiale lo giustizia in piazza davanti a una folla enorme. Sul patibolo gli chiedono dove sia il suo tesoro, e lui sorride: è là fuori, e se lo prenda chi lo vuole. Quel giorno migliaia di uomini prendono il mare, e l’epoca che ne nasce porta il suo nome.',
-        en: 'He sailed every sea and took everything there was to take, and the World Government executes him in a public square before an enormous crowd. On the scaffold they ask where his treasure is and he smiles: it is out there, and whoever wants it may have it. Thousands put to sea that day, and the age that follows is named after him.',
+        it: 'Ha percorso tutti i mari e preso tutto quello che c’era da prendere, e il governo lo giustizia in piazza davanti a una folla enorme. Sul patibolo gli chiedono dove sia il suo tesoro, e lui sorride: è là fuori, e se lo prenda chi lo vuole. Quel giorno migliaia di uomini prendono il mare, e l’epoca che ne nasce porta il suo nome.',
+        en: 'He sailed every sea and took everything there was to take, and the government executes him in a public square before an enormous crowd. On the scaffold they ask where his treasure is and he smiles: it is out there, and whoever wants it may have it. Thousands put to sea that day, and the age that follows is named after him.',
       },
       status: [{ episode: 1, chapter: 1, value: 'deceased' }],
       affiliation: [

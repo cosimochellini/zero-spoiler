@@ -26,11 +26,11 @@ export const EAST_BLUE_FACTIONS: OnePieceEntity[] = [
     visual: { art: 'red-hair-pirates', tint: 'vermilion' },
   },
   {
-    // Koby wants to join, and reaches the base with Luffy in chapter 3.
+    // Koby tells Luffy that he wants to join.
     id: 'marines',
     kind: 'faction',
     revealedAtEpisode: 1,
-    revealedAtChapter: 3,
+    revealedAtChapter: 2,
     name: { it: 'Marina', en: 'Marines' },
     summary: {
       it: 'La forza che dà la caccia ai pirati. Kobi vuole entrarci.',
@@ -95,11 +95,11 @@ export const EAST_BLUE_FACTIONS: OnePieceEntity[] = [
 /** Named on the way to Alabasta. */
 export const ALABASTA_FACTIONS: OnePieceEntity[] = [
   {
-    // Zoro says at Whisky Peak that he knows them.
+    // Zoro names it to the agents of Whisky Peak.
     id: 'baroque-works',
     kind: 'faction',
-    revealedAtEpisode: 65,
-    revealedAtChapter: 108,
+    revealedAtEpisode: 64,
+    revealedAtChapter: 107,
     name: { it: 'Baroque Works', en: 'Baroque Works' },
     summary: {
       it: 'Una società segreta. I cacciatori di taglie di Whisky Peak lavorano per lei, e Zoro lo ha capito.',
@@ -121,15 +121,15 @@ export const ALABASTA_FACTIONS: OnePieceEntity[] = [
     visual: { art: 'alabasta-kingdom', tint: 'sand' },
   },
   {
-    // Smoker recognises Ace.
+    // Smoker recognises one of its commanders.
     id: 'whitebeard-pirates',
     kind: 'faction',
     revealedAtEpisode: 94,
     revealedAtChapter: 157,
     name: { it: 'Pirati di Barbabianca', en: 'Whitebeard Pirates' },
     summary: {
-      it: 'I pirati di Barbabianca. Smoker riconosce Ace, che ne comanda la seconda flotta.',
-      en: 'Whitebeard’s pirates. Smoker recognises Ace, who commands their second division.',
+      it: 'I pirati di Barbabianca. In un ristorante Smoker riconosce il comandante della loro seconda flotta.',
+      en: 'Whitebeard’s pirates. In a restaurant Smoker recognises the commander of their second division.',
     },
     visual: { art: 'whitebeard-pirates', tint: 'ivory' },
   },
@@ -185,7 +185,7 @@ export const WATER_SEVEN_FACTIONS: OnePieceEntity[] = [
     id: 'five-elders',
     kind: 'faction',
     revealedAtEpisode: 277,
-    revealedAtChapter: 397,
+    revealedAtChapter: 395,
     name: { it: 'Cinque Astri di Saggezza', en: 'Five Elders' },
     summary: {
       it: 'I cinque uomini al vertice del Governo Mondiale. Quando sentono quanto sa Clover, ordinano di distruggere Ohara.',
@@ -397,8 +397,8 @@ export const WANO_FACTIONS: OnePieceEntity[] = [
     revealedAtChapter: 930,
     name: { it: 'Alleanza Kozuki', en: 'Kozuki alliance' },
     summary: {
-      it: 'Samurai fedeli ai Kozuki, visoni, ninja e pirati uniti contro Kaido e lo shogun. Si preparano ad assaltare Onigashima.',
-      en: 'Samurai loyal to the Kozuki, minks, ninja and pirates united against Kaido and the shogun. They are preparing to raid Onigashima.',
+      it: 'Samurai fedeli ai Kozuki, visoni, ninja e pirati uniti contro lo shogun e Kaido. Si preparano ad assaltare la sua base.',
+      en: 'Samurai loyal to the Kozuki, minks, ninja and pirates united against the shogun and Kaido. They are preparing to raid his base.',
     },
     visual: { art: 'kozuki-alliance', tint: 'orange' },
   },
@@ -410,8 +410,8 @@ export const WANO_FACTIONS: OnePieceEntity[] = [
     revealedAtChapter: 932,
     name: { it: 'Nove Foderi Rossi', en: 'Nine Red Scabbards' },
     summary: {
-      it: 'I samurai di Kozuki Oden. Lo shogun Orochi teme che siano tornati, guidati da Kin’emon, per riprendersi Wano.',
-      en: 'Kozuki Oden’s samurai. The shogun Orochi fears that they have come back, led by Kin’emon, to retake Wano.',
+      it: 'Nove samurai della famiglia Kozuki. Lo shogun Orochi teme che siano tornati, guidati da Kin’emon, per riprendersi Wano.',
+      en: 'Nine samurai of the Kozuki family. The shogun Orochi fears that they have come back, led by Kin’emon, to retake Wano.',
     },
     visual: { art: 'nine-red-scabbards', tint: 'vermilion' },
   },
