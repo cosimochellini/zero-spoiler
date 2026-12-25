@@ -2192,8 +2192,9 @@ export const season5: ThronesSaga = {
     // brother send Brienne to find him, a line the pages read report and
     // do not quote (owner check). The record takes the name he gives
     // himself; "Crabb" is first said in Brienne IV (246). The show has no
-    // Dick; 42 only orders him, as Hyle. Italian: the name is kept; no
-    // Italian Wikipedia section, and the Mondadori form is not checked.
+    // Dick; 42 only orders him, as Hyle. Italian: the alias on the Italian
+    // Game of Thrones Wiki's Dick Crabb page (#2111), not checked against a
+    // printed Mondadori edition.
     {
       id: 'nimble-dick',
       kind: 'character',

@@ -1369,8 +1369,9 @@ export const season6: ThronesSaga = {
     // "Gerrick of House Redbeard, King of the Wildlings." (A Wiki of Ice and
     // Fire, Gerrick Kingsblood, quotes, citing Chapter 69). He crosses the
     // Wall in Jon XII (330), with no quoted naming read (owner check). The
-    // show has no Gerrick. Italian: the name is kept; the Mondadori form is
-    // not checked.
+    // show has no Gerrick. Italian: the form of the Italian Game of Thrones
+    // Wiki's Casa Barbarossa page (#2111), not checked against a printed
+    // Mondadori edition.
     // Tint: green, the green velvets Selyse dresses him in, which his
     // drawing shows (#1948); no red mark is drawn, so red stays off him
     // (`game-of-thrones.md`, Palette).
