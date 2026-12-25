@@ -190,7 +190,7 @@ only in an editor's bracket. None is on file under another id.
 
 ## Relationships (#1968)
 
-27 owners get stage-6 snapshots: 64 show entries and 76 book entries, 289 new
+28 owners get stage-6 snapshots: 60 show entries and 76 book entries, 289 new
 cards. Moro's, Quentyn's, the Tattered Prince's and Skahaz's are in
 `season-6.relationships.ts`; a returning owner's stay in the module that filed
 it, in a `meereen6` block. The Meereen row of `STAGE_6_GROUPS` lists them;
