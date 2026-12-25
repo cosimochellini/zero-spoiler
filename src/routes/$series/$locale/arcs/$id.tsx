@@ -6,7 +6,6 @@ import { type ReactElement, useCallback } from 'react'
 import { ArcBands } from '~/components/ArcBands'
 import { VisitorBanner } from '~/components/VisitorBanner'
 import { useSeriesT } from '~/i18n/LocaleContext'
-import { readPlain } from '~/lib/plain'
 import {
   PageUnitContext,
   useSeriesParams,
@@ -51,7 +50,7 @@ function ArcPage(): ReactElement {
   const { locale, series } = useSeriesParams()
   const askStories = useServerFn(loadArcStories)
   const loadStories = useCallback(
-    async () => readPlain(await askStories({ data: { id, locale, series } })),
+    async () => askStories({ data: { id, locale, series } }),
     [askStories, id, locale, series],
   )
 

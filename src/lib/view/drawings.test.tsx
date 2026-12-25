@@ -3,13 +3,15 @@ import userEvent from '@testing-library/user-event'
 import { type ReactElement, useState } from 'react'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 
+import { type Plain, plain } from '~/lib/plain'
 import { useBookmark } from '~/lib/progress/BookmarkContext'
 import type { Bookmark } from '~/lib/progress/episode'
 import { HUNTER_X_HUNTER_SERIES } from '~/lib/progress/series'
+import { held } from '~/test/held'
 import { ep, renderWithProviders, settle } from '~/test/providers'
 
-import { DrawingsContext, type Load, type Loaded, useDrawing } from './drawings'
-import type { Drawing } from './records'
+import { DrawingsContext, type Load, useDrawing } from './drawings'
+import type { Drawing, Stroke } from './records'
 
 const VISUAL: Drawing = { deferred: true, strokes: [], tint: 'red' }
 
@@ -44,29 +46,12 @@ function Probe({ id }: ProbeProps): ReactElement {
 const drawnAt = (at: null | string): string => `at "${String(at)}"`
 
 /** The answer for one id, read at `at`: its only stroke says where. */
-function answer(id: string, at: null | string): Loaded {
-  return { at, strokes: { [id]: [{ d: drawnAt(at) }] } }
-}
-
-interface Held<T> {
-  promise: Promise<T>
-  release: () => void
-}
-
-/** A step of the test that waits until it is released. */
-function held<T>(value: T): Held<T> {
-  const line = new EventTarget()
-  const promise = new Promise<T>((resolve) => {
-    line.addEventListener('release', () => {
-      resolve(value)
-    })
-  })
-  return {
-    promise,
-    release: () => {
-      line.dispatchEvent(new Event('release'))
-    },
-  }
+function answer(
+  id: string,
+  at: null | string,
+): Plain<Record<string, Stroke[]>> {
+  const strokes = { [id]: [{ d: drawnAt(at) }] }
+  return at === null ? Response.json(strokes) : plain(strokes, at)
 }
 
 /** The page's bookmark, the first answer's, and the page's serialised. */
@@ -177,10 +162,10 @@ function idsOf(list: string, count: number): string[] {
 function answers(at: string): Load {
   return async (ids) => {
     await Promise.resolve()
-    return {
+    return plain(
+      Object.fromEntries(ids.map((id) => [id, [{ d: drawnAt(at) }]])),
       at,
-      strokes: Object.fromEntries(ids.map((id) => [id, [{ d: drawnAt(at) }]])),
-    }
+    )
   }
 }
 

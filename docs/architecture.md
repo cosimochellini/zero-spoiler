@@ -115,7 +115,12 @@ gates.
   access control.
 - Personalized HTML and archive responses stay out of shared caches. Deferred
   drawings and lists are filtered server-side too; results belong to the
-  bookmark they were fetched for.
+  bookmark they were fetched for. A plain answer names the bookmark it was read
+  at (`x-bookmark`). One asked for after the page came (deferred drawings, the
+  fruit album, the rest of a chronicle or of an arc's stories) goes through
+  `src/lib/pageAnswer.ts`: read at another bookmark than the page's, or not
+  naming one, it is refused as a failed call is, since the cookie moves before
+  the page does (#2401, #2405).
 
 ### Fog on the server
 
