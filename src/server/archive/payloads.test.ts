@@ -773,14 +773,17 @@ describe('a faction label', () => {
     )
     // Three reasons. The sweep's bookmarks fall outside the short stretch an
     // open eater stands in Baroque Works, the Bliking Pirates, Galley-La, the
-    // laboratory, God's Army, Ohara's scholars or the Rumbar Pirates, in both
-    // units: their eaters' next entries tag them otherwise. No open eater ever
+    // laboratory, God's Army, Ohara's scholars, the Rumbar Pirates, Ace's old
+    // crew (460 / 551) or Drake's (923 / 929, as he turns into an allosaurus),
+    // in both units: their eaters' next entries tag them otherwise. No open eater ever
     // stands in the East Blue's crews, the rebel army, the giants' crew, the
     // Nefertari family, the duck squad, the salvagers' of Jaya and their
     // alliance, the White Berets, the Shandia, the Franky Family, Tom's
     // Workers, the Rolling Pirates, the Victims' Association of Thriller Bark,
-    // the Roger Pirates, the Five Elders or the Red Hair Pirates, so the fruit
-    // album never groups them. The Supernovas are a body no affiliation tags,
+    // the Roger Pirates, the Five Elders, the Red Hair Pirates, the Rosy Life
+    // Riders, the World Nobles, the Maelstrom Spider Pirates, the Dadan Family,
+    // Bluejam's crew or Urouge's, so the fruit album never groups them, and
+    // Apoo has no fruit filed. The Supernovas are a body no affiliation tags,
     // being one is no allegiance. A faction added to this list needs a reason.
     expect(new Set(missed.map(({ faction }) => faction))).toStrictEqual(
       new Set([
@@ -790,29 +793,38 @@ describe('a faction label', () => {
         'baroque-works',
         'black-cat-pirates',
         'bliking-pirates',
+        'bluejam-pirates',
+        'dadan-family',
+        'drake-pirates',
+        'fallen-monk-pirates',
         'five-elders',
         'franky-family',
         'galley-la',
         'giant-warrior-pirates',
         'gods-army',
         'krieg-pirates',
+        'maelstrom-spider-pirates',
         'masira-pirates',
         'nefertari-family',
+        'on-air-pirates',
         'punk-hazard-laboratory',
         'red-hair-pirates',
         'roger-pirates',
         'rolling-pirates',
+        'rosy-life-riders',
         'rumbar-pirates',
         'saruyama-alliance',
         'scholars-of-ohara',
         'shandia',
         'shoujou-pirates',
+        'spade-pirates',
         'super-spot-billed-duck-squad',
         'supernovae',
         'thriller-bark-victims-association',
         'toms-workers',
         'usopp-pirates',
         'white-berets',
+        'world-nobles',
       ]),
     )
   })

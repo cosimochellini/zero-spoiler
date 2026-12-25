@@ -51,6 +51,8 @@ export const TITLES = {
     'scholars-of-ohara': 'Clou D. Clover',
     // The Thriller Bark saga's (#2013).
     'thriller-bark-victims-association': "Thriller Bark Victim's Association",
+    // The Summit War saga's (#2014): the people, on a page of their own.
+    'kuja-tribe': 'Kuja',
   },
   'hunter-x-hunter': {
     'beans': 'Mamen Beans',
@@ -362,6 +364,9 @@ export const CHAPTER_LATE = {
   // in chapter 133; the wiki dates later sights, chapters 129 and 142.
   'giant-warrior-pirates': 118,
   'drum-kingdom': 133,
+  // #2014: Sengoku names Ace's old crew in chapter 551; the wiki dates the first
+  // sight of it, chapter 552.
+  'spade-pirates': 551,
 }
 
 /**
@@ -381,6 +386,9 @@ export const EPISODE_KEPT = {
   // the kingdom in episode 80 (chapter 133); the wiki dates later sights.
   'giant-warrior-pirates': 71,
   'drum-kingdom': 80,
+  // #2014: Sengoku names Ace's old crew in episode 460; the wiki dates the first
+  // sight of it, episode 461.
+  'spade-pirates': 460,
   // Momonga's men recall the stories about the crew in episode 410 (chapter
   // 516); the wiki dates the first sight of it, episode 415.
   'kuja-pirates': 410,
