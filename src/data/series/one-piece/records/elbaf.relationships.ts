@@ -626,7 +626,7 @@ const links = {
     type: { en: 'Recruit she tortures', it: 'Recluta che tortura' },
     summary: {
       en: 'Gunko attacks Loki to force him to join the Knights of God.',
-      it: 'Gunko attacca Loki per costringerlo a unirsi ai Cavalieri di Dio.',
+      it: 'Gunko attacca Loki per costringerlo a unirsi ai Cavalieri divini.',
     },
   },
   gunkoKillingham: {
@@ -696,7 +696,7 @@ const links = {
     type: { en: 'Recruit', it: 'Recluta' },
     summary: {
       en: 'Shamrock tries to force Loki to become a Knight of God.',
-      it: 'Shamrock cerca di costringere Loki a diventare un Cavaliere di Dio.',
+      it: 'Shamrock cerca di costringere Loki a diventare un Cavaliere divino.',
     },
   },
   shamrockLokiAttack: {

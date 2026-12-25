@@ -8,6 +8,7 @@ import {
 import { ALABASTA_FACTIONS } from '~/test/alabastaFactions'
 import { DRESSROSA_FACTIONS } from '~/test/dressrosaFactions'
 import { EAST_BLUE_FACTIONS } from '~/test/eastBlueFactions'
+import { EGGHEAD_FACTIONS } from '~/test/eggheadFactions'
 import {
   changesIn,
   countsAt,
@@ -91,6 +92,7 @@ const SAGAS: SagaFactionPins[] = [
   FISH_MAN_ISLAND_FACTIONS,
   DRESSROSA_FACTIONS,
   WANO_FACTIONS,
+  EGGHEAD_FACTIONS,
 ]
 
 const GATES = [...FIRST_GATES, ...SAGAS.flatMap(({ gates }) => gates)]
@@ -162,7 +164,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['kong', [511], [594]],
     ['im', [889], [908]],
     ['s-shark', [1095], [1065]],
-    ['vegapunk', [1096, 1142], [1066, 1108]],
+    ['vegapunk', [1096, 1100], [1066, 1069]],
     ['s-bear', [1098], [1068]],
     ['s-snake', [1099], [1069]],
     ['s-hawk', [1099], [1069]],

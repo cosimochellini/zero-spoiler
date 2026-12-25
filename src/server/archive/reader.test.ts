@@ -60,14 +60,15 @@ describe('readerFor', () => {
     // Every list page draws one horizon between two runs, which only works
     // when nothing open comes after something covered in the reader's unit.
     const r = readerFor(mark, 'en')
-    const split = r.split(entities, (entity) => entity)
-    const ordered = r.order(entities)
+    const told = r.archive.entities
+    const split = r.split(told, (entity) => entity)
+    const ordered = r.order(told)
     const open = ordered.filter((entity) => r.sees(entity))
 
-    expect(split.total).toBe(entities.length)
+    expect(split.total).toBe(told.length)
     expect(split.open).toStrictEqual(ordered.slice(0, open.length))
     expect(split.covered.map((covered) => covered.handle)).toStrictEqual(
-      ordered.slice(open.length).map((entity) => handleOf(entity.id)),
+      ordered.slice(open.length).map((entity) => handleOf(entity.id, mark)),
     )
   })
 

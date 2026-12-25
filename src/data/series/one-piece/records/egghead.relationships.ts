@@ -739,10 +739,10 @@ const links = {
   },
   'alphaBonney': {
     character: 'jewelry-bonney',
-    type: { en: 'Child she guards', it: 'Bambina che sorveglia' },
+    type: { en: 'Child she nurses', it: 'Bambina che assiste' },
     summary: {
-      en: 'Alpha poses as Bonney’s nurse while keeping her under government surveillance.',
-      it: 'Alpha si finge infermiera di Bonney mentre la tiene sotto sorveglianza per il Governo.',
+      en: 'Alpha is the nurse at the church in Sorbet when Bonney comes home from the laboratory.',
+      it: 'Alpha è l’infermiera alla chiesa di Sorbet quando Bonney torna dal laboratorio.',
     },
   },
   'alphaBonneyEscape': {
@@ -752,8 +752,8 @@ const links = {
       it: 'Prigioniera che la sconfigge',
     },
     summary: {
-      en: 'Alpha pursues Bonney when she escapes, but Bonney knocks her down.',
-      it: 'Alpha insegue Bonney durante la fuga, ma Bonney la abbatte.',
+      en: 'Alpha has posed as Bonney’s nurse to hold her for the Government. She pursues her when she escapes, but Bonney knocks her down.',
+      it: 'Alpha si è finta infermiera di Bonney per trattenerla per conto del Governo. La insegue durante la fuga, ma Bonney la abbatte.',
     },
   },
   'alphaKuma': {
@@ -871,7 +871,7 @@ const links = {
     type: { en: 'Son', it: 'Figlio' },
     summary: {
       en: 'Shamrock, the commander of the Knights of God, is revealed to be Garling’s son.',
-      it: 'Shamrock, comandante dei Cavalieri di Dio, si rivela figlio di Garling.',
+      it: 'Shamrock, comandante dei Cavalieri divini, si rivela figlio di Garling.',
     },
   },
   'garlingShanks': {
@@ -1282,7 +1282,7 @@ const links = {
     type: { en: 'King he recruits', it: 'Re che recluta' },
     summary: {
       en: 'The Elders make Harald a Devoted Blade and promise Elbaph admission if he becomes a Knight of God.',
-      it: 'Gli Astri nominano Harald Lama Devota e promettono l’ingresso di Erbaf se diventerà un Cavaliere di Dio.',
+      it: 'Gli Astri nominano Harald Lama Devota e promettono l’ingresso di Erbaf se diventerà un Cavaliere divino.',
     },
   },
   'marcus-marsHaraldDemand': {
@@ -1298,7 +1298,7 @@ const links = {
     type: { en: 'King he recruits', it: 'Re che recluta' },
     summary: {
       en: 'The Elders make Harald a Devoted Blade and promise Elbaph admission if he becomes a Knight of God.',
-      it: 'Gli Astri nominano Harald Lama Devota e promettono l’ingresso di Erbaf se diventerà un Cavaliere di Dio.',
+      it: 'Gli Astri nominano Harald Lama Devota e promettono l’ingresso di Erbaf se diventerà un Cavaliere divino.',
     },
   },
   'topman-warcuryHaraldDemand': {
@@ -1314,7 +1314,7 @@ const links = {
     type: { en: 'King he recruits', it: 'Re che recluta' },
     summary: {
       en: 'The Elders make Harald a Devoted Blade and promise Elbaph admission if he becomes a Knight of God.',
-      it: 'Gli Astri nominano Harald Lama Devota e promettono l’ingresso di Erbaf se diventerà un Cavaliere di Dio.',
+      it: 'Gli Astri nominano Harald Lama Devota e promettono l’ingresso di Erbaf se diventerà un Cavaliere divino.',
     },
   },
   'ethanbaron-v-nusjuroHaraldDemand': {
@@ -1330,7 +1330,7 @@ const links = {
     type: { en: 'King he recruits', it: 'Re che recluta' },
     summary: {
       en: 'The Elders make Harald a Devoted Blade and promise Elbaph admission if he becomes a Knight of God.',
-      it: 'Gli Astri nominano Harald Lama Devota e promettono l’ingresso di Erbaf se diventerà un Cavaliere di Dio.',
+      it: 'Gli Astri nominano Harald Lama Devota e promettono l’ingresso di Erbaf se diventerà un Cavaliere divino.',
     },
   },
   'shepherd-ju-peterHaraldDemand': {
@@ -1346,7 +1346,7 @@ const links = {
     type: { en: 'King he recruits', it: 'Re che recluta' },
     summary: {
       en: 'The Elders make Harald a Devoted Blade and promise Elbaph admission if he becomes a Knight of God.',
-      it: 'Gli Astri nominano Harald Lama Devota e promettono l’ingresso di Erbaf se diventerà un Cavaliere di Dio.',
+      it: 'Gli Astri nominano Harald Lama Devota e promettono l’ingresso di Erbaf se diventerà un Cavaliere divino.',
     },
   },
   'saturnImVessel': {

@@ -13,9 +13,9 @@ import type { OnePieceSaga } from './saga'
 // The origin the archive gives every giant, Dorry and Brogy first.
 const ELBAF = { it: 'Erbaf', en: 'Elbaph' }
 
-const KNIGHTS = { it: 'Cavalieri di Dio', en: 'Knights of God' }
+const KNIGHTS = { it: 'Cavalieri divini', en: 'Knights of God' }
 
-const KNIGHT_ROLE = { it: 'Cavaliere di Dio', en: 'Knight of God' }
+const KNIGHT_ROLE = { it: 'Cavaliere divino', en: 'Knight of God' }
 
 function NEW_GIANTS(it: string, en: string): LocalizedText {
   return {
@@ -216,7 +216,7 @@ export const elbaf: OnePieceSaga = {
         ],
       },
       summary: {
-        it: 'Una donna incappucciata sbarcata su Erbaf accanto a un altro intruso incappucciato, che ferisce le guardie con strisce di stoffa simili a bende ed è venuta come Cavaliere di Dio a reclutare Loki.',
+        it: 'Una donna incappucciata sbarcata su Erbaf accanto a un altro intruso incappucciato, che ferisce le guardie con strisce di stoffa simili a bende ed è venuta come Cavaliere divino a reclutare Loki.',
         en: 'A hooded woman who lands on Elbaph beside another hooded intruder, cuts down the guards with bandage-like strips of cloth, and has come as a Knight of God to recruit Loki.',
       },
       visual: { art: 'manmayer-gunko', tint: 'violet' },
@@ -240,7 +240,7 @@ export const elbaf: OnePieceSaga = {
       revealedAtChapter: 1137,
       name: { it: 'Figarland Shamrock', en: 'Figarland Shamrock' },
       summary: {
-        it: 'San Figarland Shamrock, comandante dei Cavalieri di Dio, un Drago Celeste con una spada al fianco, che dà gli ordini agli altri cavalieri.',
+        it: 'San Figarland Shamrock, comandante dei Cavalieri divini, un Drago Celeste con una spada al fianco, che dà gli ordini agli altri cavalieri.',
         en: 'Saint Figarland Shamrock, Commander of the Knights of God, a Celestial Dragon with a sword at his hip, who gives the other knights their orders.',
       },
       visual: { art: 'figarland-shamrock', tint: 'red' },
@@ -277,7 +277,7 @@ export const elbaf: OnePieceSaga = {
       revealedAtChapter: 1143,
       name: { it: 'Shepherd Sommers', en: 'Shepherd Sommers' },
       summary: {
-        it: 'Un Cavaliere di Dio evocato su Erbaf ancora in mutande, un Drago Celeste che si lamenta della fame a Marijoa e chiede se Shamrock è venuto per la tomba di Harald.',
+        it: 'Un Cavaliere divino evocato su Erbaf ancora in mutande, un Drago Celeste che si lamenta della fame a Marijoa e chiede se Shamrock è venuto per la tomba di Harald.',
         en: 'A Knight of God summoned to Elbaph still in his underwear, a Celestial Dragon grumbling about Mary Geoise going hungry and asking if Shamrock came for Harald’s grave.',
       },
       visual: { art: 'shepherd-sommers', tint: 'green' },
@@ -290,7 +290,7 @@ export const elbaf: OnePieceSaga = {
       revealedAtChapter: 1143,
       name: { it: 'Rimoshifu Killingham', en: 'Rimoshifu Killingham' },
       summary: {
-        it: 'Un Cavaliere di Dio evocato su Erbaf con la testa di una bestia cornuta su un corpo da uomo, e di fretta perché è in ritardo.',
+        it: 'Un Cavaliere divino evocato su Erbaf con la testa di una bestia cornuta su un corpo da uomo, e di fretta perché è in ritardo.',
         en: 'A Knight of God summoned to Elbaph with the head of a horned beast on a man’s body, and in a hurry because he is late.',
       },
       visual: { art: 'rimoshifu-killingham', tint: 'ice' },
@@ -554,7 +554,7 @@ export const elbaf: OnePieceSaga = {
       chronicle: elbafChronicles['manmayer-gunko'],
       role: KNIGHT_ROLE,
       log: {
-        it: 'Arriva su Erbaf dentro un cerchio magico, avvolta in un mantello col cappuccio calato sul viso, e mette fuori combattimento due guardie giganti del castello. Con le bende dei suoi vestiti solleva per il collo perfino un lupo del Mondo Sotterraneo. Dice di essere un Cavaliere di Dio, e di essere venuta a cercare Loki.',
+        it: 'Arriva su Erbaf dentro un cerchio magico, avvolta in un mantello col cappuccio calato sul viso, e mette fuori combattimento due guardie giganti del castello. Con le bende dei suoi vestiti solleva per il collo perfino un lupo del Mondo Sotterraneo. Dice di essere un Cavaliere divino, e di essere venuta a cercare Loki.',
         en: 'She arrives on Elbaph inside a magic circle, wrapped in a cloak with its hood pulled over her face, and puts two giant castle guards out of action. With the bandages of her clothes she hoists even an Underworld wolf by the neck. She says she is a Knight of God, and that she has come looking for Loki.',
       },
       status: [{ episode: 1166, value: 'alive' }],
@@ -588,11 +588,11 @@ export const elbaf: OnePieceSaga = {
     'figarland-shamrock': {
       relationships: elbafRelationships['figarland-shamrock'],
       role: {
-        it: 'Comandante dei Cavalieri di Dio',
+        it: 'Comandante dei Cavalieri divini',
         en: 'Commander of the Knights of God',
       },
       log: {
-        it: 'È San Figarland Shamrock, un Drago Celeste che comanda i Cavalieri di Dio, arrivato su Erbaf insieme a Gunko. Porta una spada al fianco e parla con la calma di chi non ha mai dovuto chiedere il permesso. Gli ordini che i cavalieri eseguono su Erbaf vengono da lui.',
+        it: 'È San Figarland Shamrock, un Drago Celeste che comanda i Cavalieri divini, arrivato su Erbaf insieme a Gunko. Porta una spada al fianco e parla con la calma di chi non ha mai dovuto chiedere il permesso. Gli ordini che i cavalieri eseguono su Erbaf vengono da lui.',
         en: 'He is Saint Figarland Shamrock, a Celestial Dragon who commands the Knights of God, come to Elbaph together with Gunko. He wears a sword at his hip and speaks with the calm of someone who has never needed permission. The orders the knights carry out on Elbaph come from him.',
       },
       status: [{ episode: 1167, value: 'alive' }],
@@ -600,7 +600,7 @@ export const elbaf: OnePieceSaga = {
         {
           episode: 1167,
           value: {
-            it: 'Cavalieri di Dio, comandante',
+            it: 'Cavalieri divini, comandante',
             en: 'Knights of God, commander',
           },
         },

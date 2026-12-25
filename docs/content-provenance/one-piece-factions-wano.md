@@ -401,7 +401,8 @@ record opens is never covered there.
 - Shinobu's summary said that she was in the service of the Kozuki from the
   start. It says "allied with" now, as her role; the role follows her at 975
   / 973.
-- Every Scabbard's line now says whom they serve, as Kin'emon's did.
+- The Scabbards' lines now say whom they serve, as Kin'emon's did; Ashura Doji's
+  only from 950 / 950.
 
 ### Timing changes for today's readers
 

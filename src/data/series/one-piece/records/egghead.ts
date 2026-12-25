@@ -1,4 +1,4 @@
-import type { Origin } from '~/data/types'
+import type { LocalizedText, Origin } from '~/data/types'
 
 import { eggheadChronicles } from './egghead.chronicle'
 import { eggheadRelationships } from './egghead.relationships'
@@ -13,14 +13,14 @@ const EGGHEAD = { it: 'Egghead', en: 'Egghead' }
 
 const MARY_GEOISE = { it: 'Mary Geoise', en: 'Mary Geoise' }
 
-const DESTROYED = { it: 'Distrutto', en: 'Destroyed' }
+type Undated = Omit<OnePieceAffiliation, 'chapter' | 'episode'>
 
-/** The four Seraphim's one affiliation, prose and tag, without its episode. */
-const SERAPHIM: Omit<OnePieceAffiliation, 'episode'> = {
-  factions: ['world-government'],
+/** A Seraphim's affiliation once the reader has met the group that made it. */
+const SERAPHIM: Undated = {
+  factions: ['world-government', 'ssg'],
   value: {
-    it: 'Serafino, arma del Governo Mondiale',
-    en: 'Seraphim, World Government weapon',
+    it: 'Serafino, arma del Governo Mondiale; Special Science Group',
+    en: 'Seraphim, World Government weapon; Special Science Group',
   },
 }
 
@@ -34,14 +34,66 @@ const SERAPHIM_ORIGIN: Origin[] = [
   { episode: 1107, chapter: 1074, place: 'egghead-island', value: EGGHEAD },
 ]
 
-const SHAKA_SATELLITE = {
-  it: 'Satellite di Vegapunk, Punk-01 Good',
-  en: 'Vegapunk satellite, Punk-01 Good',
+/** A vice admiral of the fleet at Egghead. */
+const VICE_ADMIRAL: Undated = {
+  factions: ['marines'],
+  value: { it: 'Marina, viceammiraglio', en: 'Marines, vice admiral' },
 }
 
-const PYTHAGORAS_SATELLITE = {
-  it: 'Satellite di Vegapunk, Punk-04 Wisdom',
-  en: 'Vegapunk satellite, Punk-04 Wisdom',
+/** One of the Five Elders under his title, a World Noble like the others. */
+const elder = (it: string, en: string): Undated => ({
+  factions: ['five-elders', 'world-nobles'],
+  value: {
+    it: `Cinque Astri di Saggezza, Dio Guerriero ${it}; Nobili Mondiali`,
+    en: `Five Elders, Warrior God of ${en}; World Nobles`,
+  },
+})
+
+interface Gate {
+  chapter: number
+  episode: number
+}
+
+/** A satellite's step at the gate that names the group. */
+const inTheSsg = ({ en, it }: LocalizedText): OnePieceAffiliation => ({
+  episode: 1096,
+  chapter: 1066,
+  factions: ['ssg'],
+  value: {
+    it: `Special Science Group; ${it}`,
+    en: `Special Science Group; ${en}`,
+  },
+})
+
+/** Where a satellite first appears, and where it leaves the Government. */
+interface SatelliteGates {
+  leaves: Gate
+  opens: Gate
+}
+
+/**
+ * A satellite's steps, by its number and name. Episode 1096, chapter 1066,
+ * calls Vegapunk the leader of the Special Science Group, whose page counts
+ * his satellites as members: all six take the tag there, York included.
+ */
+const satellite = (
+  name: string,
+  { leaves, opens }: SatelliteGates,
+): OnePieceAffiliation[] => {
+  const it = `satellite di Vegapunk, ${name}`
+  const en = `Vegapunk satellite, ${name}`
+
+  return [
+    { ...opens, value: { it: `Satellite di Vegapunk, ${name}`, en } },
+    inTheSsg({ en, it }),
+    {
+      ...leaves,
+      value: {
+        it: `Satellite di Vegapunk, ${name}; un tempo nella Special Science Group`,
+        en: `${en}; once of the Special Science Group`,
+      },
+    },
+  ]
 }
 
 const ELDER_ROLE = {
@@ -373,7 +425,7 @@ export const egghead: OnePieceSaga = {
       revealedAtChapter: 1086,
       name: { it: 'Figarland Garling', en: 'Figarland Garling' },
       summary: {
-        it: 'Il comandante supremo dei Cavalieri di Dio, capelli tirati in punte rigide e occhiali rotondi rossi, che a Mary Geoise giustizia un Drago Celeste.',
+        it: 'Il comandante supremo dei Cavalieri divini, capelli tirati in punte rigide e occhiali rotondi rossi, che a Mary Geoise giustizia un Drago Celeste.',
         en: 'The Supreme Commander of the Knights of God, his hair set in stiff spikes behind round red glasses, who executes a Celestial Dragon at Mary Geoise.',
       },
       visual: { art: 'figarland-garling', tint: 'red' },
@@ -486,8 +538,8 @@ export const egghead: OnePieceSaga = {
       revealedAtChapter: 1099,
       name: { it: 'Conney', en: 'Conney' },
       summary: {
-        it: 'L’ex regina madre del Regno di Sorbet, una vecchina minuta e piena di rughe che si prende cura di Bonney quando Kuma va a combattere.',
-        en: 'The former queen dowager of the Sorbet Kingdom, a tiny, wrinkled old woman who takes care of Bonney when Kuma goes to fight.',
+        it: 'La regina madre del Regno di Sorbet, una vecchina minuta e piena di rughe che si prende cura di Bonney quando Kuma va a combattere.',
+        en: 'The queen dowager of the Sorbet Kingdom, a tiny, wrinkled old woman who takes care of Bonney when Kuma goes to fight.',
       },
       visual: { art: 'conney', tint: 'yellow' },
     },
@@ -498,8 +550,8 @@ export const egghead: OnePieceSaga = {
       revealedAtChapter: 1099,
       name: { it: 'Bulldog', en: 'Bulldog' },
       summary: {
-        it: 'Un vecchio con un colbacco a paraorecchie, re di Sorbet prima di Bekori, che ora aiuta re Kuma a governare il paese.',
-        en: 'An old man in a fur hat with ear flaps, who reigned in Sorbet before Bekori and now helps King Kuma run the country.',
+        it: 'Un vecchio con un colbacco a paraorecchie, re di Sorbet prima di Bekori, che aiuta re Kuma a governare il paese e torna sul trono quando lui deve fuggire.',
+        en: 'An old man in a fur hat with ear flaps, who reigned in Sorbet before Bekori, helps King Kuma run the country and takes the throne back when Kuma has to flee.',
       },
       visual: { art: 'bulldog', tint: 'azure' },
     },
@@ -510,8 +562,8 @@ export const egghead: OnePieceSaga = {
       revealedAtChapter: 1100,
       name: { it: 'Alpha', en: 'Alpha' },
       summary: {
-        it: 'Un’infermiera con gli occhiali che arriva alla chiesa di Sorbet per sorvegliare Bonney dopo la cura.',
-        en: 'A nurse in glasses who comes to the church in Sorbet to watch over Bonney after her treatment.',
+        it: 'Un’infermiera con gli occhiali che arriva alla chiesa di Sorbet per badare a Bonney dopo la cura.',
+        en: 'A nurse in glasses who comes to the church in Sorbet to look after Bonney after her treatment.',
       },
       visual: { art: 'alpha', tint: 'teal' },
     },
@@ -624,10 +676,24 @@ export const egghead: OnePieceSaga = {
     'vegapunk': {
       relationships: eggheadRelationships.vegapunk,
       chronicle: eggheadChronicles.vegapunk,
-      role: {
-        it: 'Scienziato capo del Governo Mondiale',
-        en: 'World Government chief scientist',
-      },
+      role: [
+        {
+          episode: 1096,
+          chapter: 1066,
+          value: {
+            it: 'Scienziato capo del Governo Mondiale',
+            en: 'World Government chief scientist',
+          },
+        },
+        {
+          episode: 1100,
+          chapter: 1069,
+          value: {
+            it: 'Un tempo scienziato capo del Governo Mondiale',
+            en: 'Once the World Government’s chief scientist',
+          },
+        },
+      ],
       log: {
         it: 'Il Governo Mondiale lo tiene su un’isola tutta sua nel Nuovo Mondo, e dal suo lavoro escono le navi, le armi e i Pacifista che la Marina usa da anni. Chi approda su Egghead trova un vecchio gentile e distratto che, dopo un teletrasporto fallito, resta incastrato dentro un robot e deve gridare aiuto. Bonney lo riconosce subito: è il vero Vegapunk, l’uomo che si dice abbia il cervello migliore del mondo.',
         en: 'The World Government keeps him on an island of his own in the New World, and out of his work come the ships, the weapons and the Pacifista the Marines have used for years. Whoever lands on Egghead finds a kindly, scatterbrained old man who gets himself stuck inside a robot after a failed warp and has to shout for help. Bonney knows him at once as the real Vegapunk, the man said to have the best brain in the world.',
@@ -648,10 +714,22 @@ export const egghead: OnePieceSaga = {
       affiliation: [
         {
           episode: 1096,
-          factions: ['world-government'],
+          chapter: 1066,
+          factions: ['ssg', 'world-government'],
           value: {
-            it: 'Governo Mondiale, scienziato capo',
-            en: 'World Government, chief scientist',
+            it: 'Special Science Group, capo; Governo Mondiale, scienziato capo',
+            en: 'Special Science Group, leader; World Government, chief scientist',
+          },
+        },
+        // Chapter 1069, episode 1100: CP0 has come to kill him, and Sentomaru
+        // would be a traitor too if he helped him.
+        {
+          episode: 1100,
+          chapter: 1069,
+          factions: ['ssg'],
+          value: {
+            it: 'Special Science Group, capo; un tempo scienziato capo del Governo Mondiale',
+            en: 'Special Science Group, leader; once the World Government’s chief scientist',
           },
         },
       ],
@@ -691,14 +769,10 @@ export const egghead: OnePieceSaga = {
         // his body from the destroyed satellites and Shaka speaks from it.
         { episode: 1155, chapter: 1125, value: 'alive' },
       ],
-      affiliation: [
-        { episode: 1092, chapter: 1065, value: SHAKA_SATELLITE },
-        // Episode 1110 adapts chapter 1077, where he is shot in the head.
-        { episode: 1110, chapter: 1077, value: DESTROYED },
-        // Episode 1155 adapts chapter 1125, where Edison rebuilds a body
-        // from spare parts and Shaka speaks from it.
-        { episode: 1155, chapter: 1125, value: SHAKA_SATELLITE },
-      ],
+      affiliation: satellite('Punk-01 Good', {
+        leaves: { episode: 1155, chapter: 1125 },
+        opens: { episode: 1092, chapter: 1065 },
+      }),
       origin: [
         {
           episode: 1091,
@@ -720,16 +794,10 @@ export const egghead: OnePieceSaga = {
         en: 'She is Punk-02, the evil Vegapunk, and does nothing to hide it. She greets the ships that come near Egghead with an army of mechanical sea beasts and a demand for their valuables, because the research budget is always short and she is the one worrying about it. Anyone who thanks her for a rescue learns that she never meant to save them.',
       },
       status: [{ episode: 1091, value: 'alive' }],
-      affiliation: [
-        {
-          episode: 1092,
-          chapter: 1062,
-          value: {
-            it: 'Satellite di Vegapunk, Punk-02 Evil',
-            en: 'Vegapunk satellite, Punk-02 Evil',
-          },
-        },
-      ],
+      affiliation: satellite('Punk-02 Evil', {
+        leaves: { episode: 1155, chapter: 1124 },
+        opens: { episode: 1092, chapter: 1062 },
+      }),
       origin: [
         {
           episode: 1091,
@@ -762,7 +830,7 @@ export const egghead: OnePieceSaga = {
         // moved to their ship once they are recharged.
         { episode: 1155, chapter: 1125, value: 'alive' },
       ],
-      affiliation: [{ episode: 1099, ...SERAPHIM }],
+      affiliation: [{ episode: 1099, chapter: 1069, ...SERAPHIM }],
       origin: SERAPHIM_ORIGIN,
       devilFruit: [{ episode: 1101, value: ['love-love-fruit'] }],
     },
@@ -782,7 +850,7 @@ export const egghead: OnePieceSaga = {
         // moved to their ship once they are recharged.
         { episode: 1155, chapter: 1125, value: 'alive' },
       ],
-      affiliation: [{ episode: 1099, ...SERAPHIM }],
+      affiliation: [{ episode: 1099, chapter: 1069, ...SERAPHIM }],
       origin: SERAPHIM_ORIGIN,
       devilFruit: [{ episode: 1108, value: ['dice-dice-fruit'] }],
     },
@@ -802,7 +870,7 @@ export const egghead: OnePieceSaga = {
         // moved to their ship once they are recharged.
         { episode: 1155, chapter: 1125, value: 'alive' },
       ],
-      affiliation: [{ episode: 1098, ...SERAPHIM }],
+      affiliation: [{ episode: 1098, chapter: 1068, ...SERAPHIM }],
       origin: SERAPHIM_ORIGIN,
       devilFruit: [{ episode: 1099, value: ['paw-paw-fruit'] }],
     },
@@ -822,7 +890,19 @@ export const egghead: OnePieceSaga = {
         // moved to their ship once they are recharged.
         { episode: 1155, chapter: 1125, value: 'alive' },
       ],
-      affiliation: [{ episode: 1095, ...SERAPHIM }],
+      affiliation: [
+        // Met before the group is told, at 1096 (chapter 1066).
+        {
+          episode: 1095,
+          chapter: 1065,
+          factions: ['world-government'],
+          value: {
+            it: 'Serafino, arma del Governo Mondiale',
+            en: 'Seraphim, World Government weapon',
+          },
+        },
+        { episode: 1096, chapter: 1066, ...SERAPHIM },
+      ],
       origin: SERAPHIM_ORIGIN,
       devilFruit: [{ episode: 1101, value: ['swim-swim-fruit'] }],
     },
@@ -853,15 +933,10 @@ export const egghead: OnePieceSaga = {
         // and he rebuilds a body for the three others.
         { episode: 1155, chapter: 1125, value: 'alive' },
       ],
-      affiliation: [
-        {
-          episode: 1095,
-          value: {
-            it: 'Satellite di Vegapunk, Punk-03 Thinker',
-            en: 'Vegapunk satellite, Punk-03 Thinker',
-          },
-        },
-      ],
+      affiliation: satellite('Punk-03 Thinker', {
+        leaves: { episode: 1155, chapter: 1125 },
+        opens: { episode: 1095, chapter: 1065 },
+      }),
       origin: [
         {
           episode: 1095,
@@ -891,14 +966,10 @@ export const egghead: OnePieceSaga = {
         // his body from the destroyed satellites and Pythagoras speaks from it.
         { episode: 1155, chapter: 1125, value: 'alive' },
       ],
-      affiliation: [
-        { episode: 1095, value: PYTHAGORAS_SATELLITE },
-        // Episode 1111 adapts chapter 1078, where S-Snake crushes his head.
-        { episode: 1111, chapter: 1078, value: DESTROYED },
-        // Episode 1155 adapts chapter 1125, where Edison rebuilds a body
-        // from spare parts and Pythagoras speaks from it.
-        { episode: 1155, chapter: 1125, value: PYTHAGORAS_SATELLITE },
-      ],
+      affiliation: satellite('Punk-04 Wisdom', {
+        leaves: { episode: 1155, chapter: 1125 },
+        opens: { episode: 1095, chapter: 1065 },
+      }),
       origin: [
         {
           episode: 1095,
@@ -928,16 +999,10 @@ export const egghead: OnePieceSaga = {
         // his body from the destroyed satellites and Atlas speaks from it.
         { episode: 1155, chapter: 1125, value: 'alive' },
       ],
-      affiliation: [
-        {
-          episode: 1092,
-          chapter: 1062,
-          value: {
-            it: 'Satellite di Vegapunk, Punk-05 Violence',
-            en: 'Vegapunk satellite, Punk-05 Violence',
-          },
-        },
-      ],
+      affiliation: satellite('Punk-05 Violence', {
+        leaves: { episode: 1155, chapter: 1125 },
+        opens: { episode: 1092, chapter: 1062 },
+      }),
       origin: [
         {
           episode: 1091,
@@ -950,10 +1015,24 @@ export const egghead: OnePieceSaga = {
     },
     'york': {
       relationships: eggheadRelationships.york,
-      role: {
-        it: 'Satellite di Vegapunk, Punk-06',
-        en: 'Vegapunk satellite, Punk-06',
-      },
+      role: [
+        {
+          episode: 1095,
+          chapter: 1065,
+          value: {
+            it: 'Satellite di Vegapunk, Punk-06',
+            en: 'Vegapunk satellite, Punk-06',
+          },
+        },
+        {
+          episode: 1111,
+          chapter: 1078,
+          value: {
+            it: 'Traditrice degli altri Vegapunk',
+            en: 'Traitor to the other Vegapunks',
+          },
+        },
+      ],
       log: {
         it: 'La sesta e ultima parte di Vegapunk è quella che vuole tutto: dorme quanto può e mangia per tutti. Quando Edison è troppo occupato per mangiare o Pythagoras per andare in bagno, ci pensa York al posto loro. Così mangia, va in bagno e dorme più volte al giorno.',
         en: 'The sixth and last part of Vegapunk is the one that wants everything: she sleeps as much as she can and eats for all of them. When Edison is too busy to eat or Pythagoras too busy to go to the bathroom, York does it for them. So she eats, goes to the bathroom and sleeps several times a day.',
@@ -970,23 +1049,36 @@ export const egghead: OnePieceSaga = {
       affiliation: [
         {
           episode: 1095,
+          chapter: 1065,
           value: {
             it: 'Satellite di Vegapunk, Punk-06 Greed',
             en: 'Vegapunk satellite, Punk-06 Greed',
           },
         },
+        inTheSsg({
+          it: 'satellite di Vegapunk, Punk-06 Greed',
+          en: 'Vegapunk satellite, Punk-06 Greed',
+        }),
+        // Chapter 1078, episode 1111: she shoots Shaka and gives herself
+        // away.
         {
           episode: 1111,
+          chapter: 1078,
+          factions: ['ssg'],
           value: {
-            it: 'Traditrice degli altri Vegapunk',
-            en: 'Traitor to the other Vegapunks',
+            it: 'Special Science Group; traditrice degli altri Vegapunk',
+            en: 'Special Science Group; traitor to the other Vegapunks',
           },
         },
+        // Chapter 1089, episode 1123: chained up, she begs the Five Elders to
+        // rescue her.
         {
           episode: 1123,
+          chapter: 1089,
+          factions: ['world-government', 'ssg'],
           value: {
-            it: 'Traditrice, in combutta con i Cinque Astri di Saggezza',
-            en: 'Traitor, in league with the Five Elders',
+            it: 'Governo Mondiale, in combutta con i Cinque Astri di Saggezza; Special Science Group; traditrice degli altri Vegapunk',
+            en: 'World Government, in league with the Five Elders; Special Science Group; traitor to the other Vegapunks',
           },
         },
       ],
@@ -1027,21 +1119,26 @@ export const egghead: OnePieceSaga = {
       affiliation: [
         {
           episode: 1105,
-          value: { it: 'Cinque Astri di Saggezza', en: 'Five Elders' },
-        },
-        {
-          episode: 1120,
+          chapter: 1073,
+          factions: ['five-elders', 'world-nobles'],
           value: {
-            it: 'Cinque Astri di Saggezza, Dio Guerriero della Scienza e della Difesa',
-            en: 'Five Elders, Warrior God of Science and Defence',
+            it: 'Cinque Astri di Saggezza; Nobili Mondiali',
+            en: 'Five Elders; World Nobles',
           },
         },
         {
+          episode: 1120,
+          chapter: 1086,
+          ...elder('della Scienza e della Difesa', 'Science and Defence'),
+        },
+        // Dead there, so former in both groups whatever the tags say.
+        {
           episode: 1155,
           chapter: 1125,
+          factions: ['five-elders', 'world-nobles'],
           value: {
-            it: 'Ex membro dei Cinque Astri di Saggezza',
-            en: 'Former member of the Five Elders',
+            it: 'Ex membro dei Cinque Astri di Saggezza; Nobili Mondiali',
+            en: 'Former member of the Five Elders; World Nobles',
           },
         },
       ],
@@ -1100,6 +1197,7 @@ export const egghead: OnePieceSaga = {
       affiliation: [
         {
           episode: 1129,
+          chapter: 1095,
           value: {
             it: 'Schiava dei Draghi Celesti',
             en: 'Slave of the Celestial Dragons',
@@ -1107,6 +1205,8 @@ export const egghead: OnePieceSaga = {
         },
         {
           episode: 1130,
+          chapter: 1096,
+          factions: ['sorbet-kingdom'],
           value: {
             it: 'Regno di Sorbet; un tempo schiava dei Draghi Celesti',
             en: 'Sorbet Kingdom; formerly a slave of the Celestial Dragons',
@@ -1114,6 +1214,8 @@ export const egghead: OnePieceSaga = {
         },
         {
           episode: 1131,
+          chapter: 1097,
+          factions: ['revolutionary-army'],
           value: {
             it: 'Armata Rivoluzionaria, capitano dell’Armata dell’Est',
             en: 'Revolutionary Army, East Army captain',
@@ -1135,10 +1237,8 @@ export const egghead: OnePieceSaga = {
       affiliation: [
         {
           episode: 1120,
-          value: {
-            it: 'Cinque Astri di Saggezza, Dio Guerriero dell’Ambiente',
-            en: 'Five Elders, Warrior God of Environment',
-          },
+          chapter: 1086,
+          ...elder('dell’Ambiente', 'Environment'),
         },
       ],
       origin: [
@@ -1164,10 +1264,8 @@ export const egghead: OnePieceSaga = {
       affiliation: [
         {
           episode: 1120,
-          value: {
-            it: 'Cinque Astri di Saggezza, Dio Guerriero della Giustizia',
-            en: 'Five Elders, Warrior God of Justice',
-          },
+          chapter: 1086,
+          ...elder('della Giustizia', 'Justice'),
         },
       ],
       origin: [
@@ -1191,13 +1289,7 @@ export const egghead: OnePieceSaga = {
       },
       status: [{ episode: 1120, value: 'alive' }],
       affiliation: [
-        {
-          episode: 1120,
-          value: {
-            it: 'Cinque Astri di Saggezza, Dio Guerriero della Finanza',
-            en: 'Five Elders, Warrior God of Finance',
-          },
-        },
+        { episode: 1120, chapter: 1086, ...elder('della Finanza', 'Finance') },
       ],
       origin: [
         {
@@ -1222,10 +1314,8 @@ export const egghead: OnePieceSaga = {
       affiliation: [
         {
           episode: 1120,
-          value: {
-            it: 'Cinque Astri di Saggezza, Dio Guerriero dell’Agricoltura',
-            en: 'Five Elders, Warrior God of Agriculture',
-          },
+          chapter: 1086,
+          ...elder('dell’Agricoltura', 'Agriculture'),
         },
       ],
       origin: [
@@ -1237,9 +1327,7 @@ export const egghead: OnePieceSaga = {
         },
       ],
     },
-    // The wiki cites SWORD from 1090/1061, but Episode_1090's summary does not
-    // say it, so the step waits for 1114/1080. North
-    // Blue comes from her Vivre Card alone, so there is no origin line.
+    // North Blue comes from her Vivre Card alone, so there is no origin line.
     'hibari': {
       relationships: eggheadRelationships.hibari,
       chronicle: eggheadChronicles.hibari,
@@ -1250,32 +1338,43 @@ export const egghead: OnePieceSaga = {
       },
       status: [{ episode: 1090, value: 'alive' }],
       affiliation: [
+        // Chapter 1061 calls her a member of SWORD; episode 1090 does not, and
+        // the anime waits for the landing on Hachinosu, episode 1114.
         {
           episode: 1090,
           chapter: 1061,
+          source: 'episode',
           factions: ['marines'],
           value: {
             it: 'Marina, capitano di fregata',
             en: 'Marines, commander',
           },
         },
-        // Chapter 1061 already says SWORD, but episode 1090's synopsis does not:
-        // the later gate, when it lands on Hachinosu in chapter 1080 (p. 13),
-        // which episode 1114 adapts.
+        {
+          episode: 1090,
+          chapter: 1061,
+          source: 'chapter',
+          factions: ['marines', 'sword'],
+          value: {
+            it: 'Marina, capitano di fregata, membro dello SWORD',
+            en: 'Marines, commander, member of SWORD',
+          },
+        },
         {
           episode: 1114,
           chapter: 1080,
+          source: 'episode',
           factions: ['marines', 'sword'],
           value: {
-            it: 'Marina, capitano di fregata dello SWORD',
-            en: 'Marines, SWORD commander',
+            it: 'Marina, capitano di fregata, membro dello SWORD',
+            en: 'Marines, commander, member of SWORD',
           },
         },
       ],
     },
     // No `devilFruit` line: the Glorp-Glorp Fruit is named at 1114, but the
     // wiki gives its type as unknown, so no fruit record can be filed for it
-    // yet. SWORD is dated at 1114; West Blue comes from his Vivre Card alone, so
+    // yet. West Blue comes from his Vivre Card alone, so
     // there is no origin line.
     'prince-grus': {
       relationships: eggheadRelationships['prince-grus'],
@@ -1287,22 +1386,33 @@ export const egghead: OnePieceSaga = {
       },
       status: [{ episode: 1090, value: 'alive' }],
       affiliation: [
+        // Chapter 1061 calls him a member of SWORD; episode 1090 does not, and
+        // the anime waits for the landing on Hachinosu, episode 1114.
         {
           episode: 1090,
           chapter: 1061,
+          source: 'episode',
           factions: ['marines'],
           value: { it: 'Marina, contrammiraglio', en: 'Marines, rear admiral' },
         },
-        // Chapter 1061 already says SWORD, but episode 1090's synopsis does not:
-        // the later gate, when it lands on Hachinosu in chapter 1080 (p. 13),
-        // which episode 1114 adapts.
+        {
+          episode: 1090,
+          chapter: 1061,
+          source: 'chapter',
+          factions: ['marines', 'sword'],
+          value: {
+            it: 'Marina, contrammiraglio, membro dello SWORD',
+            en: 'Marines, rear admiral, member of SWORD',
+          },
+        },
         {
           episode: 1114,
           chapter: 1080,
+          source: 'episode',
           factions: ['marines', 'sword'],
           value: {
-            it: 'Marina, contrammiraglio dello SWORD',
-            en: 'Marines, SWORD rear admiral',
+            it: 'Marina, contrammiraglio, membro dello SWORD',
+            en: 'Marines, rear admiral, member of SWORD',
           },
         },
       ],
@@ -1322,6 +1432,8 @@ export const egghead: OnePieceSaga = {
       affiliation: [
         {
           episode: 1090,
+          chapter: 1061,
+          factions: ['marines'],
           value: {
             it: 'Marina, viceammiraglio, comandante della base G-14',
             en: 'Marines, vice admiral, commander of Naval Branch G-14',
@@ -1329,6 +1441,8 @@ export const egghead: OnePieceSaga = {
         },
         {
           episode: 1142,
+          chapter: 1108,
+          factions: ['marines'],
           value: {
             it: 'Marina, viceammiraglio, comandante della base G-14; un tempo sotto Hagwor D. Sauro',
             en: 'Marines, vice admiral, commander of Naval Branch G-14; once under Jaguar D. Saul',
@@ -1501,7 +1615,7 @@ export const egghead: OnePieceSaga = {
           episode: 1120,
           chapter: 1086,
           value: {
-            it: 'Comandante supremo dei Cavalieri di Dio',
+            it: 'Comandante supremo dei Cavalieri divini',
             en: 'Supreme Commander of the Knights of God',
           },
         },
@@ -1516,24 +1630,29 @@ export const egghead: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'A Mary Geoise Donquijote Myosgard viene giustiziato per aver difeso la famiglia reale del Regno di Ryugu. A eseguire la condanna è San Figarland Garling, comandante supremo dei Cavalieri di Dio: capelli tirati in punte rigide, occhiali rotondi rossi. Intanto i Draghi Celesti si lamentano perché il cibo sta finendo.',
+        it: 'A Mary Geoise Donquijote Myosgard viene giustiziato per aver difeso la famiglia reale del Regno di Ryugu. A eseguire la condanna è San Figarland Garling, comandante supremo dei Cavalieri divini: capelli tirati in punte rigide, occhiali rotondi rossi. Intanto i Draghi Celesti si lamentano perché il cibo sta finendo.',
         en: 'At Mary Geoise, Donquixote Mjosgard is executed for defending the royal family of the Ryugu Kingdom. The man who carries out the execution is Saint Figarland Garling, Supreme Commander of the Knights of God, his hair set in stiff spikes behind round red glasses. Meanwhile the Celestial Dragons complain that their food is running out.',
       },
       status: [{ episode: 1120, value: 'alive' }],
       affiliation: [
         {
           episode: 1120,
+          chapter: 1086,
+          factions: ['knights-of-god', 'world-nobles'],
           value: {
-            it: 'Cavalieri di Dio, comandante supremo',
-            en: 'Knights of God, Supreme Commander',
+            it: 'Cavalieri divini, comandante supremo; Nobili Mondiali',
+            en: 'Knights of God, Supreme Commander; World Nobles',
           },
         },
+        // The wiki’s Garling page: "prior to this, he held the position of Supreme
+        // Commander of the Knights of God".
         {
           episode: 1155,
           chapter: 1125,
+          factions: ['five-elders', 'world-nobles'],
           value: {
-            it: 'Cinque Astri di Saggezza, Dio Guerriero della Scienza e della Difesa',
-            en: 'Five Elders, Warrior God of Science and Defence',
+            it: 'Cinque Astri di Saggezza, Dio Guerriero della Scienza e della Difesa; Nobili Mondiali; un tempo comandante supremo dei Cavalieri divini',
+            en: 'Five Elders, Warrior God of Science and Defence; World Nobles; once Supreme Commander of the Knights of God',
           },
         },
       ],
@@ -1579,12 +1698,7 @@ export const egghead: OnePieceSaga = {
         en: 'He is one of the vice admirals who land on Egghead, and the first to find the pirate girl the Marines are hunting. She drops his men with a move that makes them believe they have died. When a Straw Hat cook comes to take her away, Pomsky changes into a half-otter shape and brings down on the two of them a maul with a seashell for a head.',
       },
       status: [{ episode: 1128, value: 'alive' }],
-      affiliation: [
-        {
-          episode: 1128,
-          value: { it: 'Marina, viceammiraglio', en: 'Marines, vice admiral' },
-        },
-      ],
+      affiliation: [{ episode: 1128, chapter: 1108, ...VICE_ADMIRAL }],
     },
     // Dies in the same flashback that names him, decades before the present,
     // so the fate a viewer holds at the threshold is already `deceased`, as
@@ -1603,9 +1717,11 @@ export const egghead: OnePieceSaga = {
       affiliation: [
         {
           episode: 1129,
+          chapter: 1095,
+          factions: ['sorbet-kingdom'],
           value: {
-            it: 'Bucanieri; schiavo dei Draghi Celesti',
-            en: 'Buccaneers; slave of the Celestial Dragons',
+            it: 'Bucanieri; dal Regno di Sorbet, schiavo dei Draghi Celesti',
+            en: 'Buccaneers; from the Sorbet Kingdom, slave of the Celestial Dragons',
           },
         },
       ],
@@ -1655,13 +1771,16 @@ export const egghead: OnePieceSaga = {
       affiliation: [
         {
           episode: 1131,
+          chapter: 1097,
+          factions: ['sorbet-kingdom'],
           value: { it: 'Regno di Sorbet, re', en: 'Sorbet Kingdom, king' },
         },
         {
           episode: 1133,
+          chapter: 1099,
           value: {
-            it: 'Regno di Sorbet, re deposto, in esilio',
-            en: 'Sorbet Kingdom, deposed king in exile',
+            it: 'Re deposto del Regno di Sorbet, in esilio',
+            en: 'Deposed king of the Sorbet Kingdom, in exile',
           },
         },
       ],
@@ -1675,26 +1794,28 @@ export const egghead: OnePieceSaga = {
         },
       ],
     },
-    // No origin line: the anime makes her the former queen dowager of Sorbet
+    // No origin line: the anime makes her the queen dowager of Sorbet
     // but never says where she was born.
     'conney': {
       relationships: eggheadRelationships.conney,
       chronicle: eggheadChronicles.conney,
       role: {
-        it: 'Ex regina madre del Regno di Sorbet',
-        en: 'Former queen dowager of Sorbet',
+        it: 'Regina madre del Regno di Sorbet',
+        en: 'Queen dowager of Sorbet',
       },
       log: {
-        it: 'È la madre di Bulldog e l’ex regina madre di Sorbet. Quando Bekori si muove per riprendersi il trono, re Kuma affida Bonney a lei e a Bulldog e va a difendere il paese.',
-        en: 'She is Bulldog’s mother and the former queen dowager of Sorbet. When Bekori moves to take the throne back, King Kuma leaves Bonney in her care and in Bulldog’s, and goes to defend the country.',
+        it: 'È la madre di Bulldog e la regina madre di Sorbet. Quando Bekori si muove per riprendersi il trono, re Kuma affida Bonney a lei e a Bulldog e va a difendere il paese.',
+        en: 'She is Bulldog’s mother and the queen dowager of Sorbet. When Bekori moves to take the throne back, King Kuma leaves Bonney in her care and in Bulldog’s, and goes to defend the country.',
       },
       status: [{ episode: 1133, value: 'alive' }],
       affiliation: [
         {
           episode: 1133,
+          chapter: 1099,
+          factions: ['sorbet-kingdom'],
           value: {
-            it: 'Regno di Sorbet, ex regina madre',
-            en: 'Sorbet Kingdom, former queen dowager',
+            it: 'Regno di Sorbet, regina madre',
+            en: 'Sorbet Kingdom, queen dowager',
           },
         },
       ],
@@ -1702,19 +1823,20 @@ export const egghead: OnePieceSaga = {
     'bulldog': {
       relationships: eggheadRelationships.bulldog,
       chronicle: eggheadChronicles.bulldog,
-      role: { it: 'Ex re del Regno di Sorbet', en: 'Former king of Sorbet' },
+      role: { it: 'Re del Regno di Sorbet', en: 'King of Sorbet' },
       log: {
-        it: 'Ha regnato a Sorbet prima di Bekori. Ora che Kuma ha rovesciato Bekori ed è diventato re, Bulldog lo aiuta a svolgere il suo compito. Quando Bekori si muove per riprendersi il trono, con il Governo Mondiale dalla sua, Kuma affida Bonney a Bulldog e a Conney e va a difendere il paese.',
-        en: 'He reigned in Sorbet before Bekori. Now that Kuma has overthrown Bekori and become king, Bulldog helps him do the job. When Bekori moves to take the throne back with the World Government behind him, Kuma entrusts Bonney to Bulldog and Conney and goes to defend the country.',
+        it: 'Ha regnato a Sorbet prima di Bekori. Ora che Kuma ha rovesciato Bekori ed è diventato re, Bulldog lo aiuta a svolgere il suo compito. Quando Bekori si muove per riprendersi il trono, con il Governo Mondiale dalla sua, Kuma affida Bonney a Bulldog e a Conney e va a difendere il paese. Diventato un ricercato, Kuma se ne va, e Bulldog torna re.',
+        en: 'He reigned in Sorbet before Bekori. Now that Kuma has overthrown Bekori and become king, Bulldog helps him do the job. When Bekori moves to take the throne back with the World Government behind him, Kuma entrusts Bonney to Bulldog and Conney and goes to defend the country. A fugitive after that, Kuma leaves, and Bulldog is king again.',
       },
       status: [{ episode: 1133, value: 'alive' }],
       affiliation: [
+        // He helps King Kuma govern, and takes the throne back in the same chapter,
+        // when Kuma becomes a fugitive.
         {
           episode: 1133,
-          value: {
-            it: 'Regno di Sorbet, ex re; aiutante di re Kuma',
-            en: 'Sorbet Kingdom, former king; aide to King Kuma',
-          },
+          chapter: 1099,
+          factions: ['sorbet-kingdom'],
+          value: { it: 'Regno di Sorbet, re', en: 'Sorbet Kingdom, king' },
         },
       ],
       origin: [
@@ -1751,21 +1873,23 @@ export const egghead: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Arriva alla chiesa di Sorbet quando Bonney torna dal laboratorio di Vegapunk, per sorvegliarla finché non sarà guarita. La bambina è l’ostaggio del Governo Mondiale: Kuma ne ha accettato le condizioni, e se verrà meno ai patti lei diventerà una schiava.',
-        en: 'She comes to the church in Sorbet when Bonney returns from Vegapunk’s laboratory, to watch over her for the rest of her recovery. The girl is the World Government’s hostage: Kuma has accepted its terms, and if he breaks the deal she will be made a slave.',
+        it: 'Arriva alla chiesa di Sorbet quando Bonney torna dal laboratorio di Vegapunk, per badare a lei finché non sarà guarita. La bambina è l’ostaggio del Governo Mondiale: Kuma ne ha accettato le condizioni, e se verrà meno ai patti lei diventerà una schiava.',
+        en: 'She comes to the church in Sorbet when Bonney returns from Vegapunk’s laboratory, to look after her for the rest of her recovery. The girl is the World Government’s hostage: Kuma has accepted its terms, and if he breaks the deal she will be made a slave.',
       },
       status: [{ episode: 1134, value: 'alive' }],
       affiliation: [
         {
           episode: 1134,
+          chapter: 1100,
           value: { it: 'Infermiera di Bonney', en: 'Bonney’s nurse' },
         },
         {
           episode: 1135,
           chapter: 1101,
+          factions: ['cp8'],
           value: {
-            it: 'Governo Mondiale, agente dei servizi segreti',
-            en: 'World Government, intelligence agent',
+            it: 'Cipher Pol 8, agente del Governo Mondiale',
+            en: 'Cipher Pol 8, World Government agent',
           },
         },
       ],
@@ -1779,12 +1903,7 @@ export const egghead: OnePieceSaga = {
         en: 'He is one of the vice admirals of the fleet besieging Egghead, a bald giant of a man with a stack of chins on a long neck and one enormous gauntlet, which he drives into the laboratory’s Sea Beast Weapons in a burst of steam. When the Pacifistas turn on the fleet, he has the warships fire on them, although they are the Marines’ own weapons.',
       },
       status: [{ episode: 1141, value: 'alive' }],
-      affiliation: [
-        {
-          episode: 1141,
-          value: { it: 'Marina, viceammiraglio', en: 'Marines, vice admiral' },
-        },
-      ],
+      affiliation: [{ episode: 1141, chapter: 1107, ...VICE_ADMIRAL }],
     },
     // No `devilFruit` line: the Dog-Dog Fruit, Model: Hound is named only in
     // SBS volume 110, and no episode up to the end of Egghead says it or
@@ -1797,12 +1916,7 @@ export const egghead: OnePieceSaga = {
         en: 'He is one of the vice admirals of the fleet besieging Egghead: tall and square-jawed, in a pinstriped suit, black gloves and a pair of glasses that end in points. When the Pacifistas turn on the ships, he is the one who asks whether the Buster Call could still be called off. A colleague will not hear of it, and the order that goes out is a different one: kill the girl who commands the Pacifistas.',
       },
       status: [{ episode: 1142, value: 'alive' }],
-      affiliation: [
-        {
-          episode: 1142,
-          value: { it: 'Marina, viceammiraglio', en: 'Marines, vice admiral' },
-        },
-      ],
+      affiliation: [{ episode: 1142, chapter: 1108, ...VICE_ADMIRAL }],
     },
     'guillotine': {
       relationships: eggheadRelationships.guillotine,
@@ -1813,12 +1927,7 @@ export const egghead: OnePieceSaga = {
         en: 'He is one of the vice admirals of the fleet besieging Egghead: tall, in sunglasses, with an orange beard down to his stomach and a crescent-shaped blade sitting on his head like an ornament. When the Pacifistas turn on the ships and a colleague asks whether the Buster Call could be called off, he says no: the laboratory’s own scientist let a pirate take control of those Marine weapons.',
       },
       status: [{ episode: 1142, value: 'alive' }],
-      affiliation: [
-        {
-          episode: 1142,
-          value: { it: 'Marina, viceammiraglio', en: 'Marines, vice admiral' },
-        },
-      ],
+      affiliation: [{ episode: 1142, chapter: 1108, ...VICE_ADMIRAL }],
     },
     // Status opens as `unknown`: episode 1142 ends with him smashed into the
     // ground and his line dead, and only 1155 shows him back on his feet.
@@ -1836,12 +1945,7 @@ export const egghead: OnePieceSaga = {
         // meeting with Saturn.
         { episode: 1155, chapter: 1125, value: 'alive' },
       ],
-      affiliation: [
-        {
-          episode: 1142,
-          value: { it: 'Marina, viceammiraglio', en: 'Marines, vice admiral' },
-        },
-      ],
+      affiliation: [{ episode: 1142, chapter: 1108, ...VICE_ADMIRAL }],
     },
     // No `devilFruit` line: the cannon is on screen from 1129, but the fruit
     // (the Barrel-Barrel Fruit) is named only in SBS volume 110.
@@ -1854,12 +1958,7 @@ export const egghead: OnePieceSaga = {
         en: 'He is one of the vice admirals of the fleet besieging Egghead, tall and pale, with fangs in his mouth and red hair that reaches his feet. When Saturn holds the pirate girl up for the Marines to shoot, the top of his hat turns into the mouth of a cannon aimed at her. He keeps track of his comrades too: he notices when contact with one of them is lost.',
       },
       status: [{ episode: 1142, value: 'alive' }],
-      affiliation: [
-        {
-          episode: 1142,
-          value: { it: 'Marina, viceammiraglio', en: 'Marines, vice admiral' },
-        },
-      ],
+      affiliation: [{ episode: 1142, chapter: 1108, ...VICE_ADMIRAL }],
     },
     // No devil fruit: at 1148 the wiki gives him a body like rubber, as
     // Nika's (Joy_Boy, Qref chap=1114 page=14-15 ep=1148); which fruit he

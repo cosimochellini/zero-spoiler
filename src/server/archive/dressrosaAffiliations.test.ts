@@ -180,6 +180,7 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
         'Di nuovo libero, dopo la prigionia da Big Mom',
         'Free again, after his captivity under Big Mom',
       ],
+      [null, 1078, 'NEO MADS, fondatore', 'NEO MADS, founder'],
     ],
   ],
   [

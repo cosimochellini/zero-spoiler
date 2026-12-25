@@ -197,7 +197,8 @@ Army, so none of them is covered there.
 - **Gedatsu** is in no list of God's Army, so its page has three priests of
   four.
 - **Kuma** as king of Sorbet and founder of the Freedom Fighters, both over when
-  told: #2018.
+  told: the first is in [the Egghead saga](one-piece-factions-egghead.md), in
+  the flashback (#2018).
 - **Teach** with the Whitebeard Pirates: over when his record opens.
 - **Newgate** in the Rocks Pirates, told after his death: #2017.
 - **Doflamingo** in his family of World Nobles: over when told.

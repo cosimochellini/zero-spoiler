@@ -56,9 +56,9 @@ export const EAST_BLUE_FACTIONS: SagaFactionPins = {
       ['x-drake', [957], [956]],
       ['koby', [1113], [1080]],
       ['kujaku', [1113], [1080]],
-      ['helmeppo', [1114], [1080]],
-      ['hibari', [1114], [1080]],
-      ['prince-grus', [1114], [1080]],
+      ['helmeppo', [1114], [1061]],
+      ['hibari', [1114], [1061]],
+      ['prince-grus', [1114], [1061]],
     ],
     'red-hair-pirates': [['lucky-roux', [4], [1]]],
     'marines': [
