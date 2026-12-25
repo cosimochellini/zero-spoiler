@@ -34,7 +34,6 @@ export const TITLES = {
     'cp9': 'CP9',
     'emperors': 'Four Emperors',
     'kozuki-family': 'Kouzuki Family',
-    'kurozumi-family': 'Kurozumi Family',
     // No page of its own: the island's page describes the laboratory.
     'punk-hazard-laboratory': 'Punk Hazard',
     'supernovae': 'Super Rookie',
@@ -44,7 +43,6 @@ export const TITLES = {
     // their leader's dates them.
     'alabasta-rebel-army': 'Koza',
     'black-drum-kingdom': 'Evil Black Drum Kingdom',
-    'nefertari-family': 'Nefertari Family',
     'super-spot-billed-duck-squad': 'Super Spot-Billed Duck Troops',
     // The Water Seven saga's (#2012). The scholars have no page of their own:
     // their professor's dates them.
@@ -55,10 +53,10 @@ export const TITLES = {
     'kuja-tribe': 'Kuja',
     // The Dressrosa saga's (#2016). The brothers have no page of their own: the
     // elder's dates them. The kingdom is on the island's.
-    'chinjao-family': 'Chinjao Family',
     'dressrosa-kingdom': 'Dressrosa',
     'funk-brothers': 'Kelly Funk',
-    'riku-family': 'Riku Family',
+    // The Wano saga's (#2017).
+    'hyogoro-family': 'Hyougoro Family',
   },
   'hunter-x-hunter': {
     'beans': 'Mamen Beans',
@@ -80,8 +78,6 @@ export const TITLES = {
     'phinks': 'Phinks Magcub',
     'bonolenov': 'Bonolenov Ndongo',
     'chrollo': 'Chrollo Lucilfer',
-    'zoldyck-family': 'Zoldyck Family',
-    'nostrade-family': 'Nostrade Family',
     // Kakin phase 5 (#1138): filed under the name said in chapters 401–420.
     'balsamilco': 'Balsamilco Might',
     'hinrigh': 'Hinrigh Biganduffno',
@@ -360,6 +356,9 @@ export const CHAPTER_LATE = {
   // #2006: Koby tells Luffy that he wants to join the Marines in chapter 2;
   // the wiki dates the first sight of them, chapter 3.
   'marines': 2,
+  // #2017: Holdem calls Shutenmaru their leader in chapter 917; the wiki dates
+  // the first sight of them, chapter 921.
+  'mt-atama-thieves': 917,
   // The officers call Miss Wednesday the princess of Alabasta in chapter 110;
   // the wiki dates Igaram's mention of it, chapter 113.
   'alabasta-kingdom': 110,

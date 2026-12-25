@@ -1152,6 +1152,16 @@ export const skypiea: OnePieceSaga = {
             en: 'Whitebeard Pirates, captain; Emperor',
           },
         },
+        // Sengoku tells the Marines of the crew he was in (#2017).
+        {
+          episode: 958,
+          chapter: 957,
+          factions: ['whitebeard-pirates', 'emperors', 'rocks-pirates'],
+          value: {
+            it: 'Pirati di Barbabianca, capitano; Imperatore; un tempo dei Pirati Rocks',
+            en: 'Whitebeard Pirates, captain; Emperor; once of the Rocks Pirates',
+          },
+        },
       ],
       epithet: [
         { episode: 151, value: { it: 'Barbabianca', en: 'Whitebeard' } },

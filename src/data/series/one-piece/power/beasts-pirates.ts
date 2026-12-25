@@ -40,7 +40,8 @@ function tobiroppo(holders: Seat['holders']): Seat {
  * The Beasts Pirates (#1092), a crew under its leader, alone until the rank
  * of his three All-Stars is told; then the six Tobiroppo. The rank of governor-general is told only at ch 922
  * (p.10, ep 913), so the lead seat is titled Leader, as Cross Guild's is.
- * Drake's seat empties when he is found out, and no one takes it. Kaido falls
+ * Drake's seat empties when he is found out, Page One's and Ulti's when they
+ * follow Yamato, and no one takes them. Kaido falls
  * at Wano, but the story never says the crew ends.
  */
 export const BEASTS_PIRATES: PowerBody<OnePieceVocabulary> = {
@@ -79,14 +80,22 @@ export const BEASTS_PIRATES: PowerBody<OnePieceVocabulary> = {
     // Both records open at chapter 935.
     allStar([{ episode: 930, chapter: 925, value: 'queen' }]),
     allStar([{ episode: 985, chapter: 925, value: 'king' }]),
-    tobiroppo([{ episode: 923, chapter: 929, value: 'page-one' }]),
+    tobiroppo([
+      { episode: 923, chapter: 929, value: 'page-one' },
+      // On the covers of ch. 1148 and 1146 he and Ulti follow Yamato: no
+      // episode adapts them yet.
+      { episode: 1180, chapter: 1148, source: 'chapter', value: null },
+    ]),
     tobiroppo([
       { episode: 923, chapter: 929, value: 'x-drake' },
       // Ch. 990 p.14–17: found out as a spy and declared an enemy.
       { episode: 1001, chapter: 990, value: null },
     ]),
     // Their records open at chapter 980; the seats wait for them.
-    tobiroppo([{ ...WITH_THE_REST, value: 'ulti' }]),
+    tobiroppo([
+      { ...WITH_THE_REST, value: 'ulti' },
+      { episode: 1180, chapter: 1146, source: 'chapter', value: null },
+    ]),
     tobiroppo([{ ...WITH_THE_REST, value: 'whos-who' }]),
     tobiroppo([{ ...WITH_THE_REST, value: 'black-maria' }]),
     tobiroppo([{ ...WITH_THE_REST, value: 'sasaki' }]),

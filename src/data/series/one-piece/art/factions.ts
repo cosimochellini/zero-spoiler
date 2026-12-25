@@ -14,6 +14,7 @@ import { fishManIslandFactionArt } from './fish-man-island.factions'
 import { skypieaFactionArt } from './skypiea.factions'
 import { summitWarFactionArt } from './summit-war.factions'
 import { thrillerBarkFactionArt } from './thriller-bark.factions'
+import { wanoFactionArt, wanoFactionRedrawn } from './wano.factions'
 import {
   waterSevenFactionArt,
   waterSevenFactionRedrawn,
@@ -1015,6 +1016,7 @@ export const factionArt = {
   ...summitWarFactionArt,
   ...dressrosaFactionArt,
   ...waterSevenFactionArt,
+  ...wanoFactionArt,
   ...thrillerBarkFactionArt,
   ...fishManIslandFactionArt,
 } satisfies Drawings
@@ -1355,4 +1357,5 @@ export const factionRedrawn: Redrawings = {
   ...eastBlueFactionRedrawn,
   ...dressrosaFactionRedrawn,
   ...waterSevenFactionRedrawn,
+  ...wanoFactionRedrawn,
 }

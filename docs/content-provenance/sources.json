@@ -17332,6 +17332,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2126911",
       "contentSha256": "a02d563ce013e3dcbe02b37c52138a4eb8959e1c4ae5e1bf19c644228894ce75"
     },
+    "en-Hyougoro_Family.json": {
+      "locale": "en",
+      "title": "Hyougoro Family",
+      "revision": 2127757,
+      "revisionDate": "2026-07-30T06:16:31Z",
+      "url": "https://onepiece.fandom.com/wiki/Hyougoro_Family",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2127757",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2127757",
+      "contentSha256": "6283589a6becd86f868dd57db702cfed2419b10df4b130ac6175d2cb3789a835"
+    },
     "en-Hyouzou.json": {
       "locale": "en",
       "title": "Hyouzou",
@@ -17942,6 +17952,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2126022",
       "contentSha256": "d416aea338bf60e979bfc3655d6ad7c206906780ce0debcff5e5b940c0b8d887"
     },
+    "en-Kyoshiro_Family.json": {
+      "locale": "en",
+      "title": "Kyoshiro Family",
+      "revision": 2127818,
+      "revisionDate": "2026-07-30T08:30:53Z",
+      "url": "https://onepiece.fandom.com/wiki/Kyoshiro_Family",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2127818",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2127818",
+      "contentSha256": "839c2372e37d042c6f44626e83c22d5de2ebbd0ddfeb2b68f75aace46a851a10"
+    },
     "en-Laboon-814.json": {
       "locale": "en",
       "title": "Laboon",
@@ -18232,6 +18252,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2135785",
       "contentSha256": "141e44bed2c9a8a60dd87f0e2d2c4a998edcc8904b0d8fccb924f8f99d7535ed"
     },
+    "en-Mimawarigumi.json": {
+      "locale": "en",
+      "title": "Mimawarigumi",
+      "revision": 2137769,
+      "revisionDate": "2026-11-15T11:46:13Z",
+      "url": "https://onepiece.fandom.com/wiki/Mimawarigumi",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2137769",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2137769",
+      "contentSha256": "6ff78fc331c499c55da3d969d2acdda46c5b9f77a20ab23afc5b65e98601691c"
+    },
     "en-Minister_of_the_Left.json": {
       "locale": "en",
       "title": "Minister of the Left",
@@ -18451,6 +18481,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2135775",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2135775",
       "contentSha256": "03c3be96fcee5c70ec8ebe0a5e9ffe35e2447f6134288e72d0e026abc68f6246"
+    },
+    "en-Mt._Atama_Thieves.json": {
+      "locale": "en",
+      "title": "Mt. Atama Thieves",
+      "revision": 2127704,
+      "revisionDate": "2026-07-30T05:00:16Z",
+      "url": "https://onepiece.fandom.com/wiki/Mt._Atama_Thieves",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2127704",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2127704",
+      "contentSha256": "35c5cc08715dd0e8e20fb1963003ec073bd852b226b716cc46c08e9d006d0142"
     },
     "en-Naglfar.json": {
       "locale": "en",
@@ -18701,6 +18741,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2130878",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2130878",
       "contentSha256": "6f68d5959651ead9b859c5f1b4378c2f565b7915f08f5000105af073ac31d368"
+    },
+    "en-Orochi_Oniwabanshu.json": {
+      "locale": "en",
+      "title": "Orochi Oniwabanshu",
+      "revision": 2127762,
+      "revisionDate": "2026-07-30T06:25:16Z",
+      "url": "https://onepiece.fandom.com/wiki/Orochi_Oniwabanshu",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2127762",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2127762",
+      "contentSha256": "fda898f4d9e838964aebda96487f04a31b0a2baecddd68a4a7235daed3f012a9"
     },
     "en-Otohime-2141525.json": {
       "locale": "en",
@@ -19031,6 +19081,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2134935",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2134935",
       "contentSha256": "a77268ccd6c9e5d963549dc4de62ef74385f6e3a6a68204f5dcbd379ea310147"
+    },
+    "en-Rocks_Pirates.json": {
+      "locale": "en",
+      "title": "Rocks Pirates",
+      "revision": 2137665,
+      "revisionDate": "2026-11-14T06:51:35Z",
+      "url": "https://onepiece.fandom.com/wiki/Rocks_Pirates",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2137665",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2137665",
+      "contentSha256": "ca2ab93b833c8e9b6836a750de21259435a61c1769cd799f8b09b0c842730d94"
     },
     "en-Roger_Pirates.json": {
       "locale": "en",

@@ -184,20 +184,6 @@ const MOVED: Moved[] = [
     'Mokomo Dukedom, Inuarashi Musketeers',
     'Mokomo Dukedom, ruler',
   ],
-  [
-    'inuarashi',
-    936,
-    939,
-    'Mokomo Dukedom, ruler of the day',
-    'Nine Red Scabbards',
-  ],
-  [
-    'inuarashi',
-    1083,
-    1056,
-    'Nine Red Scabbards',
-    'Wano, Momonosuke’s retainer',
-  ],
   // #1196: the rank of governor-general is told at ch 922 p.10, ep 913, not
   // at the crew's debut.
   [
@@ -211,8 +197,8 @@ const MOVED: Moved[] = [
     'kaido',
     1080,
     1053,
-    'Beasts Pirates, governor-general; Emperor',
-    'Beasts Pirates, governor-general; fell at Wano',
+    'Beasts Pirates, governor-general; Emperor; once of the Rocks Pirates',
+    'Beasts Pirates, governor-general; fell at Wano; once of the Rocks Pirates',
   ],
   // #2006: Shinobu names his family; Moria's officers gather as his crew.
   [
@@ -257,8 +243,8 @@ const MOVED: Moved[] = [
     'charlotte-linlin',
     1080,
     1053,
-    'Big Mom Pirates, captain; Emperor',
-    'Big Mom Pirates, captain; fell at Wano',
+    'Big Mom Pirates, captain; Emperor; once of the Rocks Pirates',
+    'Big Mom Pirates, captain; fell at Wano; once of the Rocks Pirates',
   ],
   [
     'stussy',
@@ -295,35 +281,6 @@ const MOVED: Moved[] = [
     1018,
     'Cast off by Big Mom',
     'Straw Hat Pirates, Nami’s partner',
-  ],
-  [
-    'kiku',
-    936,
-    939,
-    'Tea house of Okobore Town, waitress',
-    'Nine Red Scabbards',
-  ],
-  ['ashura-doji', 936, 939, 'Mt. Atama Thieves, boss', 'Nine Red Scabbards'],
-  [
-    'kawamatsu',
-    936,
-    946,
-    undefined,
-    'Nine Red Scabbards; prisoner of the Udon labour camp',
-  ],
-  [
-    'kawamatsu',
-    948,
-    948,
-    'Nine Red Scabbards; prisoner of the Udon labour camp',
-    'Nine Red Scabbards',
-  ],
-  [
-    'speed',
-    906,
-    918,
-    'Beasts Pirates, headliner in Bakura Town',
-    'Tama’s servant, tamed by one of her dango',
   ],
   // #2231: Garling takes his seat before Im kills him.
   [

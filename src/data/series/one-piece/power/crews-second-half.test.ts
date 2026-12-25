@@ -215,6 +215,37 @@ const BEASTS_CHAPTERS: Steps = [
     ],
   ],
   [990, ['kaido', 'jack', 'queen', 'king', 'page-one', V, ...TOBIROPPO_FOUR]],
+  // On their covers Ulti, then Page One, follow Yamato.
+  [
+    1146,
+    [
+      'kaido',
+      'jack',
+      'queen',
+      'king',
+      'page-one',
+      V,
+      V,
+      'whos-who',
+      'black-maria',
+      'sasaki',
+    ],
+  ],
+  [
+    1148,
+    [
+      'kaido',
+      'jack',
+      'queen',
+      'king',
+      V,
+      V,
+      V,
+      'whos-who',
+      'black-maria',
+      'sasaki',
+    ],
+  ],
 ]
 
 // The anime drops chapter 925's captions: Queen's rank waits for his record,

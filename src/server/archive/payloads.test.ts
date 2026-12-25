@@ -780,12 +780,13 @@ describe('a faction label', () => {
     // Nefertari family, the duck squad, the salvagers' of Jaya and their
     // alliance, the White Berets, the Shandia, the Franky Family, Tom's
     // Workers, the Rolling Pirates, the Victims' Association of Thriller Bark,
-    // the Roger Pirates, the Five Elders, the Red Hair Pirates, the Rosy Life
+    // the Five Elders, the Red Hair Pirates, the Rosy Life
     // Riders, the World Nobles, the Maelstrom Spider Pirates, the Dadan Family,
     // Bluejam's crew, Urouge's, the New Fish-Man Pirates, the Ryugu Kingdom, the
     // Sun Pirates, or the Dressrosa saga's Barrels Pirates, Beautiful Pirates,
     // Chinjao family, New Giant Warrior Pirates, Prodence, gym alliance and Yonta
-    // Maria fleet, so the fruit album never groups them, and Apoo has no fruit
+    // Maria fleet, or the Wano saga's Mt. Atama Thieves, Orochi's ninja and
+    // Kyoshiro, Hyogoro and Shimotsuki families, so the fruit album never groups them, and Apoo has no fruit
     // filed. The Supernovas are a body no affiliation tags, being one is no
     // allegiance. A faction added to this list needs a reason.
     expect(new Set(missed.map(({ faction }) => faction))).toStrictEqual(
@@ -808,17 +809,20 @@ describe('a faction label', () => {
         'galley-la',
         'giant-warrior-pirates',
         'gods-army',
+        'hyogoro-family',
         'krieg-pirates',
+        'kyoshiro-family',
         'maelstrom-spider-pirates',
         'masira-pirates',
+        'mt-atama-thieves',
         'nefertari-family',
         'new-fish-man-pirates',
         'new-giant-warrior-pirates',
         'on-air-pirates',
+        'orochi-oniwabanshu',
         'prodence-kingdom',
         'punk-hazard-laboratory',
         'red-hair-pirates',
-        'roger-pirates',
         'rolling-pirates',
         'rosy-life-riders',
         'rumbar-pirates',
@@ -826,6 +830,7 @@ describe('a faction label', () => {
         'saruyama-alliance',
         'scholars-of-ohara',
         'shandia',
+        'shimotsuki-family',
         'shoujou-pirates',
         'spade-pirates',
         'sun-pirates',
