@@ -337,7 +337,7 @@ const road = {
   // Chapters 8, 22, 24 and 61, and Haldon).
   haTyrion280: {
     character: 'tyrion-lannister',
-    type: { en: 'Dwarf he escorts', it: 'Nano sotto scorta' },
+    type: { en: 'Dwarf he escorted', it: 'Nano da lui scortato' },
     summary: {
       en: 'The dwarf Haldon and Duck took from Illyrio’s litter to Griff’s boat. On the way Haldon and Tyrion tested each other’s learning from books.',
       it: 'Il nano che Haldon e Duck hanno portato dalla lettiga di Illyrio alla barca di Griff. Lungo la strada Haldon e Tyrion hanno messo alla prova a vicenda ciò che avevano imparato dai libri.',
@@ -631,8 +631,8 @@ const road = {
     character: 'daenerys-targaryen',
     type: { en: 'Queen she favours', it: 'Regina che sostiene' },
     summary: {
-      en: 'The queen who frees slaves. Through Jorah and Tyrion the widow sent word to Daenerys that the slaves of Volantis are waiting for her.',
-      it: 'La regina che libera gli schiavi. Tramite Jorah e Tyrion la vedova ha fatto sapere a Daenerys che gli schiavi di Volantis la aspettano.',
+      en: 'The queen who frees slaves. The widow gave Jorah and Tyrion a message for Daenerys: the slaves of Volantis are waiting for her.',
+      it: 'La regina che libera gli schiavi. La vedova ha affidato a Jorah e Tyrion un messaggio per Daenerys: gli schiavi di Volantis la aspettano.',
     },
   },
   // Moqorro, books only: Tyrion VIII (305), his gate, Tyrion IX (312), The
@@ -792,7 +792,7 @@ const road = {
   },
   hsYoungGriff333: {
     character: 'young-griff',
-    type: { en: 'Prince he serves', it: 'Principe al cui servizio è' },
+    type: { en: 'His prince', it: 'Il suo principe' },
     summary: {
       en: 'The young man presented to the Golden Company as Prince Aegon. His plan to sail for Westeros at once won over every officer but Harry, who had no choice but to go along.',
       it: 'Il giovane presentato alla Compagnia Dorata come il principe Aegon. Il suo piano di salpare subito per Westeros ha convinto tutti gli ufficiali tranne Harry, che ha dovuto adeguarsi.',

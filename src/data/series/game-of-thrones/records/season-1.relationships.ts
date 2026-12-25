@@ -26625,8 +26625,8 @@ const road6 = {
     character: 'illyrio-mopatis',
     type: { en: 'Host', it: 'Padrone di casa' },
     summary: {
-      en: 'The magister of Pentos, who smuggled Tyrion out of the city in his litter and travelled with him toward the Rhoyne. Illyrio told Tyrion that Tyrion and a sellsword were to meet Daenerys in Volantis, and that the Golden Company would take her side.',
-      it: 'Il magistro di Pentos, che ha fatto uscire Tyrion dalla città nella propria lettiga e ha viaggiato con lui verso il Rhoyne. Illyrio ha detto a Tyrion che Tyrion e un mercenario avrebbero incontrato Daenerys a Volantis, e che la Compagnia Dorata si sarebbe schierata con la regina.',
+      en: 'The magister of Pentos, who smuggled Tyrion out of the city in his litter and travelled with him toward the Rhoyne. According to Illyrio, Tyrion and a sellsword were to meet Daenerys in Volantis, and the Golden Company would take her side.',
+      it: 'Il magistro di Pentos, che ha fatto uscire Tyrion dalla città nella propria lettiga e ha viaggiato con lui verso il Rhoyne. Secondo Illyrio, Tyrion e un mercenario avrebbero incontrato Daenerys a Volantis, e la Compagnia Dorata si sarebbe schierata con la regina.',
     },
   },
   tyDaenerys277: {
@@ -27009,8 +27009,8 @@ const road6 = {
     character: 'tyrion-lannister',
     type: { en: 'Guest', it: 'Ospite' },
     summary: {
-      en: 'The dwarf Illyrio smuggles out of Pentos in his litter, travelling with him toward the Rhoyne. Illyrio tells Tyrion that Tyrion and a sellsword are to meet Daenerys in Volantis, and that the Golden Company will take her side.',
-      it: 'Il nano che Illyrio fa uscire da Pentos di nascosto nella propria lettiga, viaggiando con lui verso il Rhoyne. Illyrio dice a Tyrion che Tyrion e un mercenario incontreranno Daenerys a Volantis, e che la Compagnia Dorata si schiererà con la regina.',
+      en: 'The dwarf Illyrio smuggles out of Pentos in his litter, travelling with him toward the Rhoyne. According to Illyrio, Tyrion and a sellsword are to meet Daenerys in Volantis, and the Golden Company will take her side.',
+      it: 'Il nano che Illyrio fa uscire da Pentos di nascosto nella propria lettiga, viaggiando con lui verso il Rhoyne. Secondo Illyrio, Tyrion e un mercenario incontreranno Daenerys a Volantis, e la Compagnia Dorata si schiererà con la regina.',
     },
   },
   ilVarys277: {

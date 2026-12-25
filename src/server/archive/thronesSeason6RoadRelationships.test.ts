@@ -1782,7 +1782,7 @@ const HELD: HeldRow[] = [
     person: 'tyrion-lannister',
     unit: 'chapter',
     at: 280,
-    type: { en: 'Dwarf he escorts', it: 'Nano sotto scorta' },
+    type: { en: 'Dwarf he escorted', it: 'Nano da lui scortato' },
     words: {
       en: 'from Illyrio’s litter to Griff’s boat',
       it: 'dalla lettiga di Illyrio alla barca di Griff',
@@ -2320,7 +2320,7 @@ const HELD: HeldRow[] = [
     person: 'young-griff',
     unit: 'chapter',
     at: 333,
-    type: { en: 'Prince he serves', it: 'Principe al cui servizio è' },
+    type: { en: 'His prince', it: 'Il suo principe' },
     words: { en: 'had no choice but to go along', it: 'ha dovuto adeguarsi' },
   },
 ]
