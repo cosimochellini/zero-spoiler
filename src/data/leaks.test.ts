@@ -511,6 +511,7 @@ const FACTIONS_SAID: [slug: string, body: string, faction: string][] = [
   ['one-piece', 'big-mom-pirates', 'emperors'],
   ['one-piece', 'blackbeard-pirates', 'emperors'],
   ['one-piece', 'blackbeard-pirates', 'warlords'],
+  ['one-piece', 'cp9', 'world-nobles'],
   ['one-piece', 'cross-guild', 'marines'],
   ['one-piece', 'cross-guild', 'warlords'],
   ['one-piece', 'five-elders', 'world-government'],

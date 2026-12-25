@@ -778,8 +778,11 @@ describe('a faction label', () => {
     // Blue's crews, the rebel army, the giants' crew, the Nefertari family, the
     // duck squad, the salvagers' of Jaya and their alliance, the White Berets,
     // the Shandia, the Franky Family, Tom's Workers, the Roger Pirates, the
-    // Five Elders or the Red Hair Pirates, so the fruit album never groups
-    // them. The Supernovas are a body no affiliation tags, being one is no
+    // Five Elders, the Red Hair Pirates, the Rosy Life Riders, the World
+    // Nobles, the Maelstrom Spider Pirates, the Dadan Family, Bluejam's crew or
+    // Urouge's, so the fruit album never groups them. Ace's old crew is his
+    // second tag, Drake is Kaido's man when his fruit opens, and Apoo has none filed.
+    // The Supernovas are a body no affiliation tags, being one is no
     // allegiance. A faction added to this list needs a reason.
     expect(new Set(missed.map(({ faction }) => faction))).toStrictEqual(
       new Set([
@@ -789,26 +792,35 @@ describe('a faction label', () => {
         'baroque-works',
         'black-cat-pirates',
         'bliking-pirates',
+        'bluejam-pirates',
+        'dadan-family',
+        'drake-pirates',
+        'fallen-monk-pirates',
         'five-elders',
         'franky-family',
         'galley-la',
         'giant-warrior-pirates',
         'gods-army',
         'krieg-pirates',
+        'maelstrom-spider-pirates',
         'masira-pirates',
         'nefertari-family',
+        'on-air-pirates',
         'punk-hazard-laboratory',
         'red-hair-pirates',
         'roger-pirates',
+        'rosy-life-riders',
         'saruyama-alliance',
         'scholars-of-ohara',
         'shandia',
         'shoujou-pirates',
+        'spade-pirates',
         'super-spot-billed-duck-squad',
         'supernovae',
         'toms-workers',
         'usopp-pirates',
         'white-berets',
+        'world-nobles',
       ]),
     )
   })

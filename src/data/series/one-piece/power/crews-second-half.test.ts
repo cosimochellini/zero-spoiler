@@ -389,15 +389,17 @@ function affiliationAt(
 const TEXTS = {
   en: {
     beasts: 'Beasts Pirates',
-    headliner: 'Beasts Pirates, headliner',
-    tobiroppo: 'Beasts Pirates, Tobiroppo',
+    headliner: 'Beasts Pirates, headliner; Drake Pirates, captain',
+    tobiroppo: 'Beasts Pirates, Tobiroppo; Drake Pirates, captain',
     allStar: 'Beasts Pirates, All-Star',
     rightHand: 'Beasts Pirates, one of Kaido’s three right-hand men',
   },
   it: {
     beasts: 'Pirati delle Cento Bestie',
-    headliner: 'Pirati delle Cento Bestie, headliner',
-    tobiroppo: 'Pirati delle Cento Bestie, Tobiroppo',
+    headliner:
+      'Pirati delle Cento Bestie, headliner; Pirati di Drake, capitano',
+    tobiroppo:
+      'Pirati delle Cento Bestie, Tobiroppo; Pirati di Drake, capitano',
     allStar: 'Pirati delle Cento Bestie, All-Star',
     rightHand: 'Pirati delle Cento Bestie, uno dei tre bracci destri di Kaido',
   },

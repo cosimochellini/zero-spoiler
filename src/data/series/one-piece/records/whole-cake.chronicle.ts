@@ -397,7 +397,7 @@ export const wholeCakeChronicles = {
           en: 'Nobody insults a friend',
         },
         body: {
-          it: 'Sulla nave che porta [[sanji|Sanji]] alle sue nozze, Sanji intima al pirata dei Fire Tank che continua a seguirlo di uscire dalla sua stanza, e Gotti lo sente. Non tollera che qualcuno manchi di rispetto a un compagno: punta la mitragliatrice contro Sanji, mentre il compagno cerca di calmarlo. Sanji dice a tutti e due di andarsene, e Gotti si infuria ancora di più. Poi entra una donna e lo blocca: chi fa del male a Sanji la paga cara. La donna trascina Gotti fuori dalla stanza per un orecchio.',
+          it: 'Sulla nave che porta [[sanji|Sanji]] alle sue nozze, Sanji intima al pirata dei Firetank che continua a seguirlo di uscire dalla sua stanza, e Gotti lo sente. Non tollera che qualcuno manchi di rispetto a un compagno: punta la mitragliatrice contro Sanji, mentre il compagno cerca di calmarlo. Sanji dice a tutti e due di andarsene, e Gotti si infuria ancora di più. Poi entra una donna e lo blocca: chi fa del male a Sanji la paga cara. La donna trascina Gotti fuori dalla stanza per un orecchio.',
           en: 'On the ship carrying [[sanji|Sanji]] to his wedding, Sanji tells the Fire Tank Pirate who keeps following him to get out of his room, and Gotti hears it. He will not have anyone being rude to his crewmate: he points his machine gun at Sanji, while the crewmate tries to calm him down. Sanji tells them both to get out, and Gotti grows angrier still. Then a woman walks in and stops him: harming Sanji has a price. She drags Gotti out of the room by the ear.',
         },
       },
@@ -408,7 +408,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Un pugno per Pekoms', en: 'A punch for Pekoms' },
         body: {
-          it: 'All’incontro fra le due ciurme, [[capone-bege|Bege]] chiede a [[monkey-d-luffy|Rufy]] se vuole un’alleanza. Rufy, per tutta risposta, cerca di prendere a pugni Bege, che ha sparato a [[pekoms|Pekoms]]. Gotti e gli altri Pirati Fire Tank si rivoltano subito contro Rufy. [[jinbe|Jinbe]] si mette in mezzo e convince le due parti a mettere da parte i contrasti.',
+          it: 'All’incontro fra le due ciurme, [[capone-bege|Bege]] chiede a [[monkey-d-luffy|Rufy]] se vuole un’alleanza. Rufy, per tutta risposta, cerca di prendere a pugni Bege, che ha sparato a [[pekoms|Pekoms]]. Gotti e gli altri Pirati Firetank si rivoltano subito contro Rufy. [[jinbe|Jinbe]] si mette in mezzo e convince le due parti a mettere da parte i contrasti.',
           en: 'At the meeting between the two crews, [[capone-bege|Bege]] asks [[monkey-d-luffy|Luffy]] whether he wants an alliance. Luffy’s answer is to try to punch Bege for shooting [[pekoms|Pekoms]]. Gotti and the rest of the Fire Tank Pirates turn on Luffy at once. [[jinbe|Jinbe]] steps in and gets both sides to put their differences aside.',
         },
       },
@@ -853,7 +853,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Il piano', en: 'The plan' },
         body: {
-          it: 'È stato [[jinbe|Jinbe]] a combinare l’incontro, e nel nascondiglio dei Pirati Fire Tank Bege si trova davanti [[monkey-d-luffy|Rufy]], che vuole prenderlo a pugni per quello che ha fatto a [[pekoms|Pekoms]]. Poi Bege spiega come uccideranno [[charlotte-linlin|Big Mom]] durante il tè delle nozze: rompere il ritratto a cui lei tiene di più, così che il suo urlo la indebolisca, e colpirla con le armi di [[caesar-clown|Caesar]]. Rufy farà da esca. Alla fine scapperanno attraverso uno specchio, e quando saranno fuori l’alleanza sarà finita.',
+          it: 'È stato [[jinbe|Jinbe]] a combinare l’incontro, e nel nascondiglio dei Pirati Firetank Bege si trova davanti [[monkey-d-luffy|Rufy]], che vuole prenderlo a pugni per quello che ha fatto a [[pekoms|Pekoms]]. Poi Bege spiega come uccideranno [[charlotte-linlin|Big Mom]] durante il tè delle nozze: rompere il ritratto a cui lei tiene di più, così che il suo urlo la indebolisca, e colpirla con le armi di [[caesar-clown|Caesar]]. Rufy farà da esca. Alla fine scapperanno attraverso uno specchio, e quando saranno fuori l’alleanza sarà finita.',
           en: 'It was [[jinbe|Jinbe]] who set up the meeting, and in the Fire Tank Pirates’ hideout Bege finds himself facing [[monkey-d-luffy|Luffy]], who wants to punch him for what he did to [[pekoms|Pekoms]]. Then Bege explains how they will kill [[charlotte-linlin|Big Mom]] at the wedding tea party: break the portrait she treasures most, so that her scream weakens her, and hit her with [[caesar-clown|Caesar]]’s weapons. Luffy will be the bait. At the end they will escape through a mirror, and once they are out the alliance is over.',
         },
       },
@@ -875,7 +875,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Fuori da Totto Land', en: 'Out of Totto Land' },
         body: {
-          it: 'Sulla Nostra Castello, Bege vorrebbe avvelenare la torta che deve fermare [[charlotte-linlin|Big Mom]], ma [[sanji|Sanji]] glielo vieta. [[charlotte-chiffon|Chiffon]] gli chiede di portarla fino a Funwari, per lasciare più strada ai pirati di Cappello di Paglia, e Bege tiene la rotta anche quando Big Mom minaccia di bruciare la nave. Lasciano la torta sull’isola, e mentre Big Mom la mangia i Pirati Fire Tank scappano su una nave rubata. Più tardi Bege legge il giornale: la sua taglia è salita, ma il merito di tutto se lo prende [[monkey-d-luffy|Rufy]], e lui non ne è contento.',
+          it: 'Sulla Nostra Castello, Bege vorrebbe avvelenare la torta che deve fermare [[charlotte-linlin|Big Mom]], ma [[sanji|Sanji]] glielo vieta. [[charlotte-chiffon|Chiffon]] gli chiede di portarla fino a Funwari, per lasciare più strada ai pirati di Cappello di Paglia, e Bege tiene la rotta anche quando Big Mom minaccia di bruciare la nave. Lasciano la torta sull’isola, e mentre Big Mom la mangia i Pirati Firetank scappano su una nave rubata. Più tardi Bege legge il giornale: la sua taglia è salita, ma il merito di tutto se lo prende [[monkey-d-luffy|Rufy]], e lui non ne è contento.',
           en: 'On the Nostra Castello, Bege wants to poison the cake that is meant to stop [[charlotte-linlin|Big Mom]], but [[sanji|Sanji]] will not let him. [[charlotte-chiffon|Chiffon]] asks him to take her on to Funwari, to give the Straw Hats more distance, and Bege keeps his course even when Big Mom threatens to burn the ship. They leave the cake on the island, and while Big Mom eats it the Fire Tank Pirates escape on a stolen ship. Later Bege reads the newspaper: his bounty has gone up, but [[monkey-d-luffy|Luffy]] gets the credit for everything, and he is not pleased.',
         },
       },

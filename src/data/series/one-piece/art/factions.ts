@@ -7,6 +7,7 @@ import {
   eastBlueFactionRedrawn,
 } from './east-blue.factions'
 import { skypieaFactionArt } from './skypiea.factions'
+import { summitWarFactionArt } from './summit-war.factions'
 import {
   waterSevenFactionArt,
   waterSevenFactionRedrawn,
@@ -1005,6 +1006,7 @@ export const factionArt = {
   ...eastBlueFactionArt,
   ...alabastaFactionArt,
   ...skypieaFactionArt,
+  ...summitWarFactionArt,
   ...waterSevenFactionArt,
 } satisfies Drawings
 
