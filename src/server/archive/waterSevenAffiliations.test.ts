@@ -10,10 +10,10 @@ import { recordIn } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
 /**
- * Every affiliation and role of the Water Seven saga’s characters to whom
- * #2012 gives more than one step, from the first to the last: the scene in
- * each medium and the line it tells, in Italian and English. Who is in which
- * group is pinned in `./onePieceFactions.test`.
+ * Every affiliation step, from the first to the last, of the 16 characters to
+ * whom #2012 gives more than one, and the role steps of Paulie, Kiwi and Mozu,
+ * and Zambai alone: the scene in each medium and the line it tells, in Italian
+ * and English. Who is in which group is pinned in `./onePieceFactions.test`.
  */
 
 const { archive } = loadedSeries('one-piece')

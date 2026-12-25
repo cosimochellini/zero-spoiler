@@ -66,18 +66,19 @@ export const waterSevenFactionArt = {
   // A drafting table in the yard’s hidden room, in 3/4: the slanted board on
   // its four legs, a sheet with the first lines of a ship, and a rolled plan
   // along the ledge. The agents find the tables and look there for the
-  // blueprints (248, ch. 352).
+  // blueprints (248, ch. 352). The roll lies in front: the sheet and the board
+  // stop at it.
   'toms-workers': [
     {
-      d: 'M14 104 L56 34 L148 48 L112 122 Z M14 104 V112 L112 131 V122 M112 131 L148 57 V48',
+      d: 'M24.8 86 L56 34 L148 48 L112 122 L14 104 L17.6 98 M14 104 V112 L112 131 V122 M112 131 L148 57 V48',
     },
-    { d: 'M34 98 L64 47 L134 58 L106 111 Z' },
+    { d: 'M39.8 88 L64 47 L134 58 L111.4 100.8' },
     {
-      d: 'M59.7 67.6 Q82.2 82.7 120 73 C104.4 93.4 89 98.7 74.6 96.2 C60.3 93.6 53 84.4 59.7 67.6 M85.1 77.5 L96.7 56.7 M96.1 57.7 Q114.3 66.3 106.4 75.3 L87.4 73.3',
+      d: 'M59.7 67.6 Q82.2 82.7 120 73 C104.4 89 89 93 75.5 91 C62 89 54 82 59.7 67.6 M85.1 77.5 L96.7 56.7 M96.1 57.7 Q114.3 66.3 106.4 75.3 L87.4 73.3',
       role: 'soft',
     },
     {
-      d: 'M20 98 C16 92 20 85 27 87 L108 102 C115 104 115 114 108 114 L26 100 M108 102 C103 104 103 112 108 114 M108 105.5 C106 107 107 110 109 109.5',
+      d: 'M20 98 C16 92 20 85 27 87 L108 102 C115 104 115 114 108 114 L20 98 M108 102 C103 104 103 112 108 114 M108 105.5 C106 107 107 110 109 109.5',
       role: 'accent',
     },
     {
