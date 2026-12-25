@@ -467,6 +467,65 @@ describe('the affiliations and roles of the Thriller Bark saga’s characters', 
     expect(story?.value.body.it).toContain('gli ferisce una spalla')
   })
 
+  const story = (id: string, title: string): LocalizedText | undefined =>
+    archive
+      .datedOf(recordIn(archive, id), 'chronicle')
+      .find(({ value }) => value.title.en === title)?.value.body
+
+  // Read against the pages of their scene: what each text must say, and the
+  // mistake that must not come back.
+  it.each<{
+    never: Line
+    of: string
+    says: Line
+    text: LocalizedText | undefined
+  }>([
+    {
+      of: 'Yorki’s log',
+      text: archive.dossierOf(recordIn(archive, 'yorki'))?.log,
+      says: [
+        'far sorridere i bambini che piangono',
+        'make crying children smile',
+      ],
+      never: ['anche mentre combatteva', 'played while it fought'],
+    },
+    {
+      of: 'Brook’s farewell',
+      text: story('brook', 'Play it for us one last time'),
+      says: ['gli chiede una cosa sola', 'he asks for only one thing'],
+      never: ['violino', 'violin'],
+    },
+    {
+      of: 'Brook’s card on Yorki',
+      text: archive
+        .latestOf(
+          readerOf(archive, 'episode', 380),
+          recordIn(archive, 'brook'),
+          'relationships',
+        )
+        ?.find(({ character }) => character === 'yorki')?.summary,
+      says: ['chiede a Brook di suonare', 'he asks Brook to play'],
+      never: ['Brook suona', 'Brook plays'],
+    },
+    {
+      of: 'Franky’s grave',
+      text: story('franky', 'A grave of West Blue soil'),
+      says: ['la ciurma di cinquant’anni fa', 'the crew of fifty years ago'],
+      never: ['ciurma cinquantenne', 'fifty-year-old crew'],
+    },
+    {
+      of: 'the Rumbar Pirates’ summary',
+      text: recordIn(archive, 'rumbar-pirates').summary,
+      says: ['cantava in ogni occasione', 'sang at every chance'],
+      never: ['Pirati di Rumbar', 'fifty-year-old crew'],
+    },
+  ])('tell $of as its pages do', ({ never, says, text }) => {
+    expect(text?.it).toContain(says[0])
+    expect(text?.en).toContain(says[1])
+    expect(text?.it).not.toContain(never[0])
+    expect(text?.en).not.toContain(never[1])
+  })
+
   // The dead are former members: no zombie may read so while it still serves.
   it('name no zombie’s crew before its shadow goes', () => {
     const served = AFFILIATIONS.filter(

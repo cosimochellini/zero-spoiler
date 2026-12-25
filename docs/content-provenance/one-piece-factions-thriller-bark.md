@@ -231,8 +231,10 @@ picture yet: that is due before the pages open (#2008).
 - The association's text gives nothing its members share but the theft. The
   scissors are a B: clear, but few would know whose victims without the name.
   Spoil's lantern is his own drawing.
-- The Rumbar Pirates' skull is an A. It has no mane, as first drawn in chapter
-  104 and episode 63; chapter 487 and episode 380 give the figurehead one.
+- The Rumbar Pirates' skull is a B until it is compared with the picture. The
+  Italian page gives the smiling buffalo's skull; the horns' shape is a choice.
+  It has no mane, as first drawn in chapter 104 and episode 63; chapter 487 and
+  episode 380 give the figurehead one.
 
 ## Unverified
 

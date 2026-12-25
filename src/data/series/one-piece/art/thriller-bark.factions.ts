@@ -72,10 +72,6 @@ export const thrillerBarkFactionArt = {
       d: 'M70 76 C73 82 74 86 74 91 M90 76 C87 82 86 86 86 91 M80 112 V128',
       role: 'soft',
     },
-    {
-      d: 'M6 58 L18 52 M6 74 L21 63 M15 87 L27 72 M29 96 L36 79 M154 58 L142 52 M154 74 L139 63 M145 87 L133 72 M131 96 L124 79',
-      role: 'soft',
-    },
     { d: 'M92 127 L102 115 M93 136 L99 128 M94 144 L99 138', role: 'ambient' },
   ],
 } satisfies Drawings
