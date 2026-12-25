@@ -22462,6 +22462,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=731981",
       "contentSha256": "4e5d936911ee81e2dc9e37547869bed3a820b256745e44a2e14e461997295f51"
     },
+    "got-en-Meera_Reed-749525.json": {
+      "locale": "en",
+      "title": "Meera Reed",
+      "revision": 749525,
+      "revisionDate": "2026-12-09T16:44:00Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Meera_Reed",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=749525",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749525",
+      "contentSha256": "179d3199d1b420647f56eb67ed6b1209cbbb6601f35d2975349eb1bb360d76b0"
+    },
     "got-en-Meereen-720784.json": {
       "locale": "en",
       "title": "Meereen",
