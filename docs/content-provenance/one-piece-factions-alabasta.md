@@ -255,7 +255,7 @@ copied. "Seen" is episode / chapter.
 | ---------------------------- | -------------------------------------------- | --------: | ------------------------------------------------------ | ----- |
 | Giant Warrior Pirates        | Horned helmet over a sword and an axe        |  71 / 118 | Dorry vs. Brogy.png                                    | A     |
 | Bliking Pirates              | Their round ship, hippo at the bow           |  79 / 131 | Bliking_Infobox.png                                    | B     |
-| Drum Kingdom                 | Its castle under snow                        |  80 / 133 | Drum Castle.png                                        | A     |
+| Drum Kingdom                 | Its castle under snow                        |  80 / 132 | Drum Castle.png                                        | A     |
 | Rebel Army of Alabasta       | Head cloth, sabre and spear                  | 100 / 164 | Koza’s Rebellion and Arabasta’s Royal Guards Clash.png | B     |
 | Super Spot-Billed Duck Squad | A duck in cap and goggles, saluting          | 112 / 181 | Super Spot-Billed Duck Troops Infobox.png              | A     |
 | Nefertari family             | The king’s coat and sash, a princess’s dress | 129 / 216 | Nefertari Cobra and Nefertari Vivi, Appearance         | B     |

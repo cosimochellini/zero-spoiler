@@ -29,7 +29,7 @@ export const ALABASTA_CREWS: OnePieceEntity[] = [
     revealedAtChapter: 133,
     name: { it: 'Pirati Bliking', en: 'Bliking Pirates' },
     summary: {
-      it: 'La ciurma di Wapol, che viaggia su una nave capace di andare sott’acqua. Abbordano la Going Merry in cerca della rotta per Drum.',
+      it: 'La ciurma di Wapol viaggia su una nave capace di andare sott’acqua. Abborda la Going Merry in cerca della rotta per Drum.',
       en: 'Wapol’s crew, on a ship that can travel under water. They board the Going Merry in search of the way to Drum.',
     },
     visual: { art: 'bliking-pirates', tint: 'violet' },

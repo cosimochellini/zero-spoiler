@@ -92,7 +92,7 @@ export const alabastaFactionArt = {
     ...SEA,
   ],
   // Drum Castle under snow, on the flat top of its mountain: the steep hall,
-  // the round towers and the gatehouse. Chapter 133, episode 80. The flag on
+  // the round towers and the gatehouse. Chapter 132, episode 80. The flag on
   // its roof is not drawn: Wapol’s has been burnt, and the one in its place
   // has a story the reader has not been told.
   'drum-kingdom': [
