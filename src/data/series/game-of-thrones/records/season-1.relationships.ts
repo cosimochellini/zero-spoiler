@@ -11223,7 +11223,7 @@ const riverlands2 = {
     type: { en: 'Debtor', it: 'Debitore' },
     summary: {
       en: 'The man who owes her three deaths. She names the Tickler first, then Ser Amory, whom she needs gone at once.',
-      it: 'L’uomo che le deve tre morti. Nomina per prima Messer Sottile, poi ser Amory, che le serve fuori gioco subito.',
+      it: 'L’uomo che le deve tre morti. Nomina per primo Messer Sottile, poi ser Amory, che le serve fuori gioco subito.',
     },
   },
   aryTickler: {
