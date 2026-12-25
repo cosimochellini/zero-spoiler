@@ -3108,13 +3108,23 @@ export const dressrosa: OnePieceSaga = {
             en: 'Beasts Pirates, governor-general; Emperor',
           },
         },
+        // Sengoku counts him in the old crew; its tie is over (#2017).
+        {
+          episode: 958,
+          chapter: 957,
+          factions: ['beasts-pirates', 'emperors'],
+          value: {
+            it: 'Pirati delle Cento Bestie, governatore generale; Imperatore; un tempo dei Pirati Rocks',
+            en: 'Beasts Pirates, governor-general; Emperor; once of the Rocks Pirates',
+          },
+        },
         {
           episode: 1080,
           chapter: 1053,
           factions: ['beasts-pirates'],
           value: {
-            it: 'Pirati delle Cento Bestie, governatore generale; caduto a Wano',
-            en: 'Beasts Pirates, governor-general; fell at Wano',
+            it: 'Pirati delle Cento Bestie, governatore generale; caduto a Wano; un tempo dei Pirati Rocks',
+            en: 'Beasts Pirates, governor-general; fell at Wano; once of the Rocks Pirates',
           },
         },
       ],

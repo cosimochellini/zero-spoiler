@@ -42,8 +42,14 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
         'Red Hair Pirates, captain; Emperor',
       ],
       [
-        966,
-        966,
+        400,
+        506,
+        'Pirati del Rosso, capitano; Imperatore; un tempo apprendista dei Pirati di Roger',
+        'Red Hair Pirates, captain; Emperor; once an apprentice of the Roger Pirates',
+      ],
+      [
+        964,
+        964,
         'Pirati del Rosso, capitano; Imperatore; un tempo apprendista dei Pirati di Roger',
         'Red Hair Pirates, captain; Emperor; once an apprentice of the Roger Pirates',
       ],
@@ -61,26 +67,32 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
     [
       [5, 9, 'Pirati di Bagy, capitano', 'Buggy Pirates, captain'],
       [
+        400,
+        506,
+        'Pirati di Bagy, capitano; un tempo apprendista dei Pirati di Roger',
+        'Buggy Pirates, captain; once an apprentice of the Roger Pirates',
+      ],
+      [
         629,
         700,
-        'Pirati di Bagy, capitano; Flotta dei Sette',
-        'Buggy Pirates, captain; Seven Warlords',
+        'Pirati di Bagy, capitano; Flotta dei Sette; un tempo apprendista dei Pirati di Roger',
+        'Buggy Pirates, captain; Seven Warlords; once an apprentice of the Roger Pirates',
       ],
       [
         752,
         803,
-        'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; Flotta dei Sette',
-        'Buggy Pirates, captain; Buggy’s Delivery, chairman; Seven Warlords',
+        'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; Flotta dei Sette; un tempo apprendista dei Pirati di Roger',
+        'Buggy Pirates, captain; Buggy’s Delivery, chairman; Seven Warlords; once an apprentice of the Roger Pirates',
       ],
       [
         957,
         956,
-        'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; ex membro della Flotta dei Sette',
-        'Buggy Pirates, captain; Buggy’s Delivery, chairman; former Warlord',
+        'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; ex membro della Flotta dei Sette; un tempo apprendista dei Pirati di Roger',
+        'Buggy Pirates, captain; Buggy’s Delivery, chairman; former Warlord; once an apprentice of the Roger Pirates',
       ],
       [
-        966,
-        966,
+        964,
+        964,
         'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; ex membro della Flotta dei Sette; un tempo apprendista dei Pirati di Roger',
         'Buggy Pirates, captain; Buggy’s Delivery, chairman; former Warlord; once an apprentice of the Roger Pirates',
       ],
@@ -93,20 +105,20 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       [
         1080,
         1053,
-        'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; Imperatore',
-        'Buggy Pirates, captain; Buggy’s Delivery, chairman; Emperor',
+        'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; Imperatore; un tempo apprendista dei Pirati di Roger',
+        'Buggy Pirates, captain; Buggy’s Delivery, chairman; Emperor; once an apprentice of the Roger Pirates',
       ],
       [
         1083,
         1056,
-        'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; Cross Guild; Imperatore',
-        'Buggy Pirates, captain; Buggy’s Delivery, chairman; Cross Guild; Emperor',
+        'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; Cross Guild; Imperatore; un tempo apprendista dei Pirati di Roger',
+        'Buggy Pirates, captain; Buggy’s Delivery, chairman; Cross Guild; Emperor; once an apprentice of the Roger Pirates',
       ],
       [
         1086,
         1058,
-        'Pirati di Bagy, capitano; Cross Guild; Imperatore',
-        'Buggy Pirates, captain; Cross Guild; Emperor',
+        'Pirati di Bagy, capitano; Cross Guild; Imperatore; un tempo apprendista dei Pirati di Roger',
+        'Buggy Pirates, captain; Cross Guild; Emperor; once an apprentice of the Roger Pirates',
       ],
     ],
   ],
@@ -218,6 +230,36 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
     [[958, 962, 'Pirati Rocks, ex membro', 'Rocks Pirates, former member']],
   ],
   [
+    'kaido',
+    'affiliation',
+    [
+      [
+        739,
+        795,
+        'Pirati delle Cento Bestie; Imperatore',
+        'Beasts Pirates; Emperor',
+      ],
+      [
+        913,
+        922,
+        'Pirati delle Cento Bestie, governatore generale; Imperatore',
+        'Beasts Pirates, governor-general; Emperor',
+      ],
+      [
+        958,
+        957,
+        'Pirati delle Cento Bestie, governatore generale; Imperatore; un tempo dei Pirati Rocks',
+        'Beasts Pirates, governor-general; Emperor; once of the Rocks Pirates',
+      ],
+      [
+        1080,
+        1053,
+        'Pirati delle Cento Bestie, governatore generale; caduto a Wano; un tempo dei Pirati Rocks',
+        'Beasts Pirates, governor-general; fell at Wano; once of the Rocks Pirates',
+      ],
+    ],
+  ],
+  [
     'inuarashi',
     'affiliation',
     [
@@ -234,10 +276,16 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
         'Mokomo Dukedom, ruler of the day; retainer of the Kozuki family',
       ],
       [
+        772,
+        820,
+        'Ducato di Mokomo, sovrano del giorno; al servizio della famiglia Kozuki; un tempo sulle navi di Barbabianca e di Roger',
+        'Mokomo Dukedom, ruler of the day; retainer of the Kozuki family; once aboard Whitebeard’s and Roger’s ships',
+      ],
+      [
         936,
         939,
-        'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano del giorno',
-        'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the day',
+        'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano del giorno; un tempo sulle navi di Barbabianca e di Roger',
+        'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the day; once aboard Whitebeard’s and Roger’s ships',
       ],
       [
         964,
@@ -260,8 +308,8 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       [
         1083,
         1056,
-        'Nove Foderi Rossi, al servizio della famiglia Kozuki; a Wano con Momonosuke',
-        'Nine Red Scabbards, retainer of the Kozuki family; in Wano with Momonosuke',
+        'Nove Foderi Rossi, al servizio della famiglia Kozuki; a Wano con Momonosuke; un tempo sulle navi di Barbabianca e di Roger',
+        'Nine Red Scabbards, retainer of the Kozuki family; in Wano with Momonosuke; once aboard Whitebeard’s and Roger’s ships',
       ],
     ],
   ],
@@ -282,10 +330,16 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
         'Mokomo Dukedom, ruler of the night; retainer of the Kozuki family',
       ],
       [
+        772,
+        820,
+        'Ducato di Mokomo, sovrano della notte; al servizio della famiglia Kozuki; un tempo sulle navi di Barbabianca e di Roger',
+        'Mokomo Dukedom, ruler of the night; retainer of the Kozuki family; once aboard Whitebeard’s and Roger’s ships',
+      ],
+      [
         936,
         939,
-        'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano della notte',
-        'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the night',
+        'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano della notte; un tempo sulle navi di Barbabianca e di Roger',
+        'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the night; once aboard Whitebeard’s and Roger’s ships',
       ],
       [
         964,
@@ -308,8 +362,8 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       [
         1083,
         1056,
-        'Nove Foderi Rossi, al servizio della famiglia Kozuki; a Wano con Momonosuke',
-        'Nine Red Scabbards, retainer of the Kozuki family; in Wano with Momonosuke',
+        'Nove Foderi Rossi, al servizio della famiglia Kozuki; a Wano con Momonosuke; un tempo sulle navi di Barbabianca e di Roger',
+        'Nine Red Scabbards, retainer of the Kozuki family; in Wano with Momonosuke; once aboard Whitebeard’s and Roger’s ships',
       ],
     ],
   ],
@@ -332,6 +386,30 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
     ],
   ],
   [
+    'charlotte-linlin',
+    'affiliation',
+    [
+      [
+        786,
+        831,
+        'Pirati di Big Mom, capitano; Imperatore',
+        'Big Mom Pirates, captain; Emperor',
+      ],
+      [
+        958,
+        957,
+        'Pirati di Big Mom, capitano; Imperatore; un tempo dei Pirati Rocks',
+        'Big Mom Pirates, captain; Emperor; once of the Rocks Pirates',
+      ],
+      [
+        1080,
+        1053,
+        'Pirati di Big Mom, capitano; caduta a Wano; un tempo dei Pirati Rocks',
+        'Big Mom Pirates, captain; fell at Wano; once of the Rocks Pirates',
+      ],
+    ],
+  ],
+  [
     'kiku',
     'affiliation',
     [
@@ -342,8 +420,8 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
         'Tea house of Okobore Town, waitress',
       ],
       [
-        909,
-        919,
+        910,
+        920,
         'Samurai di Wano al servizio della famiglia Kozuki',
         'Samurai of Wano, retainer of the Kozuki family',
       ],
@@ -444,6 +522,12 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
         'Ninja-Pirate-Mink-Samurai Alliance, kunoichi',
       ],
       [
+        931,
+        935,
+        'Alleanza ninja-pirati-visoni-samurai, kunoichi; un tempo dei Guardiani del cortile',
+        'Ninja-Pirate-Mink-Samurai Alliance, kunoichi; once of the Oniwabanshu',
+      ],
+      [
         972,
         970,
         'Alleanza ninja-pirati-visoni-samurai, kunoichi; un tempo dei Guardiani del cortile',
@@ -452,8 +536,32 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       [
         974,
         972,
+        'Alleanza ninja-pirati-visoni-samurai, kunoichi; un tempo dei Guardiani del cortile',
+        'Ninja-Pirate-Mink-Samurai Alliance, kunoichi; once of the Oniwabanshu',
+      ],
+      [
+        975,
+        973,
         'Alleanza ninja-pirati-visoni-samurai, kunoichi, al servizio della famiglia Kozuki; un tempo dei Guardiani del cortile',
         'Ninja-Pirate-Mink-Samurai Alliance, kunoichi, retainer of the Kozuki family; once of the Oniwabanshu',
+      ],
+    ],
+  ],
+  [
+    'shinobu',
+    'role',
+    [
+      [
+        912,
+        930,
+        'Kunoichi alleata dei Kozuki',
+        'Kunoichi allied with the Kozuki',
+      ],
+      [
+        975,
+        973,
+        'Kunoichi al servizio dei Kozuki',
+        'Kunoichi in the Kozuki’s service',
       ],
     ],
   ],
@@ -1064,6 +1172,12 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
         'Kozuki family, Oden’s wife',
       ],
       [
+        964,
+        null,
+        'Famiglia Kozuki, moglie di Oden; un tempo a bordo con i Pirati di Barbabianca',
+        'Kozuki family, Oden’s wife; once aboard with the Whitebeard Pirates',
+      ],
+      [
         966,
         966,
         'Famiglia Kozuki, moglie di Oden; un tempo a bordo con i Pirati di Barbabianca e i Pirati di Roger',
@@ -1192,8 +1306,8 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
         'Beasts Pirates, Numbers',
       ],
       [
-        1063,
-        1036,
+        1059,
+        1032,
         'Pirati delle Cento Bestie, Numbers; al fianco di Yamato',
         'Beasts Pirates, Numbers; at Yamato’s side',
       ],
@@ -1270,6 +1384,16 @@ const CORRECTED = [
     'forty years ago',
   ],
   [
+    'shinobu',
+    'Una kunoichi veterana alleata dei Kozuki, che dice',
+    'al servizio dei Kozuki, che dice',
+  ],
+  [
+    'shinobu',
+    'A veteran kunoichi allied with the Kozuki, who says',
+    'in the service of the Kozuki, who',
+  ],
+  [
     'shimotsuki-ushimaru',
     'Il defunto daimyo di Ringo, che aveva una volpe',
     'del clan Shimotsuki',
@@ -1300,7 +1424,7 @@ const SUMMARIES = [
   ],
   [
     'rocks-pirates',
-    'Una ciurma così violenta che i suoi uomini si combattevano a bordo della stessa nave. Garp e Roger unirono le forze per sconfiggerla a God Valley.',
+    'Una ciurma così violenta che i suoi membri si combattevano a bordo della stessa nave. Garp e Roger unirono le forze per sconfiggerla a God Valley.',
     'A crew so violent that its members fought one another aboard the same ship. Garp and Roger joined forces to defeat it at God Valley.',
   ],
   [
@@ -1330,13 +1454,21 @@ const HIDDEN: [id: string, episode: number, chapter: number, said: RegExp][] = [
   ['x-drake', 957, 956, /SWORD/u],
   ['momonosuke', 768, 817, /Kozuki/u],
   ['yamato', 1007, 994, /Alliance|Alleanza/u],
-  ['kiku', 909, 919, /Kozuki|Samurai/u],
+  ['kiku', 909, 919, /Kin’emon/u],
+  ['kiku', 910, 920, /Kozuki|Samurai/u],
   ['kiku', 936, 939, /Scabbard|Foderi/u],
   ['ashura-doji', 936, 939, /Scabbard|Foderi/u],
   ['inuarashi', 768, 817, /Kozuki/u],
   ['nekomamushi', 768, 817, /Kozuki/u],
   ['nekomamushi', 936, 939, /Scabbard|Foderi/u],
-  ['shinobu', 972, 970, /Oniwabanshu|Guardiani/u],
+  ['shanks', 400, 506, /Roger/u],
+  ['buggy', 400, 506, /Roger/u],
+  ['inuarashi', 772, 820, /Roger|Whitebeard|Barbabianca/u],
+  ['nekomamushi', 772, 820, /Roger|Whitebeard|Barbabianca/u],
+  ['kaido', 958, 957, /Rocks/u],
+  ['charlotte-linlin', 958, 957, /Rocks/u],
+  ['shinobu', 931, 935, /Oniwabanshu|Guardiani/u],
+  ['shinobu', 975, 973, /retainer|service|al servizio/u],
   ['shimotsuki-yasuie', 965, 953, /Shimotsuki/u],
   ['ryuma', 1046, 1023, /Shimotsuki/u],
 ]

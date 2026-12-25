@@ -88,39 +88,25 @@ export const wanoFactionArt = {
     shadow(80, 194, 64),
   ],
 
-  // The bow of their ship and the corpse that is its figurehead, chapter 957
-  // (p. 7) and episode 958. The head hangs away from the reader; the ribs, the
-  // rope and the hull are ours.
+  // The corpse that is their ship’s figurehead, chapter 957 (p. 7) and episode
+  // 958, met head-on: it hangs by its arms across the bow, its head sunk on its
+  // chest. The pose, the bare ribs and the hull are ours.
   'rocks-pirates': [
-    { d: 'M164 72 L92 80 C90 116 102 148 128 172' },
-    { d: 'M164 62 L88 70 L92 80 M164 40 L140 43 V65 M112 47 V67 M88 50 V70' },
-    { d: 'M88 50 L140 43' },
+    { d: 'M10 44 C16 104 40 148 80 176 C120 148 144 104 150 44' },
     {
-      d: 'M93 96 L164 90 M97 116 L164 112 M106 136 L164 133 M118 156 L164 154',
-      role: 'soft',
+      d: 'M66 60 C50 58 32 50 14 34 C10 30 4 34 6 42 M94 60 C110 58 128 50 146 34 C150 30 156 34 154 42',
     },
-    { d: 'M90 74 L40 34 L36 38 L88 82' },
     {
-      d: 'M76 74 C60 72 48 84 46 102 C45 120 53 133 67 134 C81 132 89 117 88 101 C87 88 84 80 76 74 Z',
+      d: 'M80 14 C58 14 54 36 62 50 C66 58 72 62 80 62 C88 62 94 58 98 50 C106 36 102 14 80 14 Z',
+    },
+    {
+      d: 'M80 70 V146 M80 76 C58 70 44 80 48 98 M80 76 C102 70 116 80 112 98 M80 96 C62 90 50 100 54 116 M80 96 C98 90 110 100 106 116 M80 116 C68 111 58 119 62 132 M80 116 C92 111 102 119 98 132',
       role: 'accent',
     },
     {
-      d: 'M69 74 C65 94 65 114 67 134 M50 89 C62 84 76 86 86 92 M46 102 C59 97 77 99 88 105 M48 115 C61 110 76 112 85 118',
+      d: 'M26 100 C31 110 36 118 42 125 M134 100 C129 110 124 118 118 125',
       role: 'soft',
     },
-    { d: 'M57 78 C52 60 34 52 20 62 C8 72 12 92 28 95 C37 96 44 93 49 88' },
-    {
-      d: 'M15 86 L9 106 M22 93 L18 116 M30 95 L28 118 M37 95 L37 112',
-      role: 'soft',
-    },
-    {
-      d: 'M48 116 C40 128 38 138 40 150 M40 150 L33 160 M40 150 L40 164 M40 150 L48 160',
-    },
-    {
-      d: 'M67 134 C66 146 74 154 84 158 L106 163 M78 130 C80 140 88 147 99 150',
-    },
-    { d: 'M58 48 C48 62 54 70 64 74 M64 52 C58 62 60 68 70 71' },
-    { d: wave(176), role: 'ambient' },
     { d: wave(188), role: 'ambient' },
   ],
 

@@ -1088,18 +1088,28 @@ export const wholeCake: OnePieceSaga = {
             en: 'Mokomo Dukedom, ruler of the day; retainer of the Kozuki family',
           },
         },
+        // He tells of the two ships in chapter 820, episode 772 (#2017).
+        {
+          episode: 772,
+          chapter: 820,
+          factions: ['kozuki-family'],
+          value: {
+            it: 'Ducato di Mokomo, sovrano del giorno; al servizio della famiglia Kozuki; un tempo sulle navi di Barbabianca e di Roger',
+            en: 'Mokomo Dukedom, ruler of the day; retainer of the Kozuki family; once aboard Whitebeard’s and Roger’s ships',
+          },
+        },
         // The Scabbards are named, ch 939 / ep 936.
         {
           episode: 936,
           chapter: 939,
           factions: ['nine-red-scabbards', 'kozuki-family'],
           value: {
-            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano del giorno',
-            en: 'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the day',
+            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano del giorno; un tempo sulle navi di Barbabianca e di Roger',
+            en: 'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the day; once aboard Whitebeard’s and Roger’s ships',
           },
         },
         // The flashback follows him aboard with Oden, from ship to ship and back
-        // to Wano; the line gives both ties as past.
+        // to Wano; the line has told both ties, as past, since 772 / 820.
         {
           episode: 964,
           chapter: 964,
@@ -1137,8 +1147,8 @@ export const wholeCake: OnePieceSaga = {
           chapter: 1056,
           factions: ['nine-red-scabbards', 'kozuki-family'],
           value: {
-            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; a Wano con Momonosuke',
-            en: 'Nine Red Scabbards, retainer of the Kozuki family; in Wano with Momonosuke',
+            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; a Wano con Momonosuke; un tempo sulle navi di Barbabianca e di Roger',
+            en: 'Nine Red Scabbards, retainer of the Kozuki family; in Wano with Momonosuke; once aboard Whitebeard’s and Roger’s ships',
           },
         },
       ],
@@ -1217,18 +1227,28 @@ export const wholeCake: OnePieceSaga = {
             en: 'Mokomo Dukedom, ruler of the night; retainer of the Kozuki family',
           },
         },
+        // He tells of the two ships in chapter 820, episode 772 (#2017).
+        {
+          episode: 772,
+          chapter: 820,
+          factions: ['kozuki-family'],
+          value: {
+            it: 'Ducato di Mokomo, sovrano della notte; al servizio della famiglia Kozuki; un tempo sulle navi di Barbabianca e di Roger',
+            en: 'Mokomo Dukedom, ruler of the night; retainer of the Kozuki family; once aboard Whitebeard’s and Roger’s ships',
+          },
+        },
         // The Scabbards are named, ch 939 / ep 936.
         {
           episode: 936,
           chapter: 939,
           factions: ['nine-red-scabbards', 'kozuki-family'],
           value: {
-            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano della notte',
-            en: 'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the night',
+            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano della notte; un tempo sulle navi di Barbabianca e di Roger',
+            en: 'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the night; once aboard Whitebeard’s and Roger’s ships',
           },
         },
         // The flashback follows him aboard with Oden, from ship to ship and back
-        // to Wano; the line gives both ties as past.
+        // to Wano; the line has told both ties, as past, since 772 / 820.
         {
           episode: 964,
           chapter: 964,
@@ -1266,8 +1286,8 @@ export const wholeCake: OnePieceSaga = {
           chapter: 1056,
           factions: ['nine-red-scabbards', 'kozuki-family'],
           value: {
-            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; a Wano con Momonosuke',
-            en: 'Nine Red Scabbards, retainer of the Kozuki family; in Wano with Momonosuke',
+            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; a Wano con Momonosuke; un tempo sulle navi di Barbabianca e di Roger',
+            en: 'Nine Red Scabbards, retainer of the Kozuki family; in Wano with Momonosuke; once aboard Whitebeard’s and Roger’s ships',
           },
         },
       ],
@@ -1471,14 +1491,24 @@ export const wholeCake: OnePieceSaga = {
             en: 'Big Mom Pirates, captain; Emperor',
           },
         },
+        // Sengoku counts her in the old crew; its tie is over (#2017).
+        {
+          episode: 958,
+          chapter: 957,
+          factions: ['big-mom-pirates', 'emperors'],
+          value: {
+            it: 'Pirati di Big Mom, capitano; Imperatore; un tempo dei Pirati Rocks',
+            en: 'Big Mom Pirates, captain; Emperor; once of the Rocks Pirates',
+          },
+        },
         // The new Emperors are named in ch 1053 / ep 1080, as her role.
         {
           episode: 1080,
           chapter: 1053,
           factions: ['big-mom-pirates'],
           value: {
-            it: 'Pirati di Big Mom, capitano; caduta a Wano',
-            en: 'Big Mom Pirates, captain; fell at Wano',
+            it: 'Pirati di Big Mom, capitano; caduta a Wano; un tempo dei Pirati Rocks',
+            en: 'Big Mom Pirates, captain; fell at Wano; once of the Rocks Pirates',
           },
         },
       ],

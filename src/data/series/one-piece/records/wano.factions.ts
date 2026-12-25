@@ -53,7 +53,7 @@ export const WANO_GROUPS: OnePieceEntity[] = [
     revealedAtChapter: 957,
     name: { it: 'Pirati Rocks', en: 'Rocks Pirates' },
     summary: {
-      it: 'Una ciurma così violenta che i suoi uomini si combattevano a bordo della stessa nave. Garp e Roger unirono le forze per sconfiggerla a God Valley.',
+      it: 'Una ciurma così violenta che i suoi membri si combattevano a bordo della stessa nave. Garp e Roger unirono le forze per sconfiggerla a God Valley.',
       en: 'A crew so violent that its members fought one another aboard the same ship. Garp and Roger joined forces to defeat it at God Valley.',
     },
     visual: { art: 'rocks-pirates', tint: 'red' },

@@ -969,7 +969,7 @@ export const thrillerBark: OnePieceSaga = {
         {
           episode: 958,
           chapter: 957,
-          factions: ['rocks-pirates', 'thriller-bark-pirates'],
+          factions: ['thriller-bark-pirates', 'rocks-pirates'],
           value: {
             it: 'Un tempo generale zombie dei Pirati di Thriller Bark; in vita pirata famigerato, un tempo dei Pirati Rocks',
             en: 'Once a zombie general of the Thriller Bark Pirates; in life a notorious pirate, once of the Rocks Pirates',

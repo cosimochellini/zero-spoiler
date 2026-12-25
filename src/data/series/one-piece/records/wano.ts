@@ -185,8 +185,8 @@ export const wano: OnePieceSaga = {
       revealedAtChapter: 930,
       name: { it: 'Shinobu', en: 'Shinobu' },
       summary: {
-        it: 'Una kunoichi veterana al servizio dei Kozuki, che dice di eccellere nell’arte della seduzione.',
-        en: 'A veteran kunoichi in the service of the Kozuki, who says she excels in the art of seduction.',
+        it: 'Una kunoichi veterana alleata dei Kozuki, che dice di eccellere nell’arte della seduzione.',
+        en: 'A veteran kunoichi allied with the Kozuki, who says she excels in the art of seduction.',
       },
       visual: { art: 'shinobu', tint: 'lavender' },
     },
@@ -919,10 +919,10 @@ export const wano: OnePieceSaga = {
             en: 'Tea house of Okobore Town, waitress',
           },
         },
-        // Kin’emon says that she is one of those who came from twenty years ago.
+        // Kin’emon tells how Oden’s retainers fled the execution, her among them.
         {
-          episode: 909,
-          chapter: 919,
+          episode: 910,
+          chapter: 920,
           factions: ['kozuki-family'],
           value: {
             it: 'Samurai di Wano al servizio della famiglia Kozuki',
@@ -1133,10 +1133,25 @@ export const wano: OnePieceSaga = {
     },
     'shinobu': {
       relationships: wanoRelationships.shinobu,
-      role: {
-        it: 'Kunoichi alleata dei Kozuki',
-        en: 'Kunoichi allied with the Kozuki',
-      },
+      role: [
+        {
+          episode: 912,
+          chapter: 930,
+          value: {
+            it: 'Kunoichi alleata dei Kozuki',
+            en: 'Kunoichi allied with the Kozuki',
+          },
+        },
+        // She asks to serve them, and does, in chapter 973 (p. 5), episode 975.
+        {
+          episode: 975,
+          chapter: 973,
+          value: {
+            it: 'Kunoichi al servizio dei Kozuki',
+            en: 'Kunoichi in the Kozuki’s service',
+          },
+        },
+      ],
       log: {
         it: 'Kin’emon la presenta come alleata mentre la ciurma si traveste per muoversi nel Paese di Wano. È una kunoichi, e dice di eccellere nell’arte della seduzione.',
         en: 'Kin’emon brings her in as an ally while the crew put on disguises to move about Wano. She is a kunoichi, and says she excels in the art of seduction.',
@@ -1152,8 +1167,18 @@ export const wano: OnePieceSaga = {
             en: 'Ninja-Pirate-Mink-Samurai Alliance, kunoichi',
           },
         },
-        // The flashback shows her among the shogun’s ninja until she breaks with
-        // them, at 974 / 972.
+        // She says in chapter 935 (p. 15), episode 931, that she left Fukurokuju.
+        {
+          episode: 931,
+          chapter: 935,
+          factions: ['ninja-pirate-mink-samurai-alliance'],
+          value: {
+            it: 'Alleanza ninja-pirati-visoni-samurai, kunoichi; un tempo dei Guardiani del cortile',
+            en: 'Ninja-Pirate-Mink-Samurai Alliance, kunoichi; once of the Oniwabanshu',
+          },
+        },
+        // The flashback shows her among the shogun’s ninja until she defies
+        // Fukurokuju, at 974 / 972.
         {
           episode: 972,
           chapter: 970,
@@ -1169,6 +1194,16 @@ export const wano: OnePieceSaga = {
         {
           episode: 974,
           chapter: 972,
+          factions: ['ninja-pirate-mink-samurai-alliance'],
+          value: {
+            it: 'Alleanza ninja-pirati-visoni-samurai, kunoichi; un tempo dei Guardiani del cortile',
+            en: 'Ninja-Pirate-Mink-Samurai Alliance, kunoichi; once of the Oniwabanshu',
+          },
+        },
+        // She becomes a retainer.
+        {
+          episode: 975,
+          chapter: 973,
           factions: ['ninja-pirate-mink-samurai-alliance', 'kozuki-family'],
           value: {
             it: 'Alleanza ninja-pirati-visoni-samurai, kunoichi, al servizio della famiglia Kozuki; un tempo dei Guardiani del cortile',
@@ -1769,6 +1804,15 @@ export const wano: OnePieceSaga = {
           },
         },
         {
+          episode: 964,
+          source: 'episode',
+          factions: ['kozuki-family', 'whitebeard-pirates'],
+          value: {
+            it: 'Famiglia Kozuki, moglie di Oden; un tempo a bordo con i Pirati di Barbabianca',
+            en: 'Kozuki family, Oden’s wife; once aboard with the Whitebeard Pirates',
+          },
+        },
+        {
           episode: 966,
           chapter: 966,
           factions: ['kozuki-family', 'whitebeard-pirates', 'roger-pirates'],
@@ -1856,8 +1900,10 @@ export const wano: OnePieceSaga = {
       },
       status: [
         { episode: 970, value: 'alive' },
-        // Episode 1068 adapts chapter 1041: he and Maha take each other out.
-        { episode: 1068, chapter: 1041, value: 'deceased' },
+        // Episode 1068 shows Maha strike him dead. In chapter 1041 he only falls;
+        // chapter 1052 plans his burial.
+        { episode: 1068, chapter: 1041, source: 'episode', value: 'deceased' },
+        { episode: 1079, chapter: 1052, source: 'chapter', value: 'deceased' },
       ],
       affiliation: [
         {
@@ -2876,9 +2922,10 @@ export const wano: OnePieceSaga = {
           },
         },
         {
-          // He breaks down the gate of the armory in chapter 1036.
-          episode: 1063,
-          chapter: 1036,
+          // Yamato asks for his help against Kazenbo in chapter 1032, episode
+          // 1059, and he gladly agrees.
+          episode: 1059,
+          chapter: 1032,
           factions: ['beasts-pirates'],
           value: {
             it: 'Pirati delle Cento Bestie, Numbers; al fianco di Yamato',

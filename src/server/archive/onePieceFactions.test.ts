@@ -33,6 +33,7 @@ import { WANO_FACTIONS } from '~/test/wanoFactions'
 import { WATER_SEVEN_FACTIONS } from '~/test/waterSevenFactions'
 
 import { factionIndex } from './factions.server'
+import { drawingsFor } from './pages.server'
 
 /**
  * One Piece's factions and who is in each (#2006), against pins taken from
@@ -431,6 +432,24 @@ describe('the factions of One Piece', () => {
       point.drawn === 'boat' ?
         factionArt.marines
       : factionRedrawn['marines']?.[0]?.value,
+    )
+  })
+
+  // Two stages, one for each medium: no reader gets both.
+  it.each([
+    { unit: 'episode', count: 912, drawn: 'symbol' },
+    { unit: 'chapter', count: 917, drawn: 'sack' },
+    { unit: 'chapter', count: 920, drawn: 'sack' },
+    { unit: 'chapter', count: 921, drawn: 'symbol' },
+  ])('draw the Mt. Atama Thieves at $unit $count as the $drawn', (point) => {
+    const reader = readerOf(archive, point.unit, point.count)
+
+    expect(
+      drawingsFor(['mt-atama-thieves'], reader)['mt-atama-thieves'],
+    ).toStrictEqual(
+      point.drawn === 'sack' ?
+        factionArt['mt-atama-thieves']
+      : factionRedrawn['mt-atama-thieves']?.[0]?.value,
     )
   })
 

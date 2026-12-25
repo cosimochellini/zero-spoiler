@@ -197,8 +197,8 @@ const MOVED: Moved[] = [
     'kaido',
     1080,
     1053,
-    'Beasts Pirates, governor-general; Emperor',
-    'Beasts Pirates, governor-general; fell at Wano',
+    'Beasts Pirates, governor-general; Emperor; once of the Rocks Pirates',
+    'Beasts Pirates, governor-general; fell at Wano; once of the Rocks Pirates',
   ],
   // #2006: Shinobu names his family; Moria's officers gather as his crew.
   [
@@ -243,8 +243,8 @@ const MOVED: Moved[] = [
     'charlotte-linlin',
     1080,
     1053,
-    'Big Mom Pirates, captain; Emperor',
-    'Big Mom Pirates, captain; fell at Wano',
+    'Big Mom Pirates, captain; Emperor; once of the Rocks Pirates',
+    'Big Mom Pirates, captain; fell at Wano; once of the Rocks Pirates',
   ],
   [
     'stussy',
