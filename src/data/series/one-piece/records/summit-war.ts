@@ -3,7 +3,7 @@ import type { Origin } from '~/data/types'
 import { dressrosaChronicles } from './dressrosa.chronicle'
 import { eggheadChronicles } from './egghead.chronicle'
 import { fishManIslandChronicles } from './fish-man-island.chronicle'
-import type { OnePieceSaga } from './saga'
+import type { OnePieceAffiliation, OnePieceSaga } from './saga'
 import { summitWarChronicles } from './summit-war.chronicle'
 import { summitWarRelationships } from './summit-war.relationships'
 import { wanoChronicles } from './wano.chronicle'
@@ -43,6 +43,17 @@ const KUJA_CREW = {
   en: 'Kuja Pirates; Kuja tribe',
 }
 const KUJA_CREW_ROLE = { it: 'Pirata kuja', en: 'Kuja pirate' }
+// Sweet Pea and Aphelandra, who find Luffy in the forest together and are
+// aboard the empress's ship together as he leaves it for Sabaody.
+const FOREST_WARRIOR: OnePieceAffiliation[] = [
+  { episode: 409, chapter: 515, factions: ['kuja-tribe'], value: KUJA_WARRIOR },
+  {
+    episode: 518,
+    chapter: 599,
+    factions: ['kuja-pirates', 'kuja-tribe'],
+    value: KUJA_CREW,
+  },
+]
 
 export const summitWar: OnePieceSaga = {
   name: { it: 'Saga della guerra di Barbabianca', en: 'Summit War Saga' },
@@ -3289,21 +3300,7 @@ export const summitWar: OnePieceSaga = {
         en: 'She runs through the forest with two companions towards a column of smoke. She helps pull the mushrooms off the body they find and burn the stems, and she is the one who spots the one mushroom left between its legs. She pulls with all her strength, and when it only stretches she suggests handing the job to Aphelandra.',
       },
       status: [{ episode: 409, chapter: 515, value: 'alive' }],
-      affiliation: [
-        {
-          episode: 409,
-          chapter: 515,
-          factions: ['kuja-tribe'],
-          value: KUJA_WARRIOR,
-        },
-        // Aboard the empress's ship as Luffy leaves it for Sabaody.
-        {
-          episode: 518,
-          chapter: 599,
-          factions: ['kuja-pirates', 'kuja-tribe'],
-          value: KUJA_CREW,
-        },
-      ],
+      affiliation: FOREST_WARRIOR,
       origin: [
         {
           episode: 409,
@@ -3325,21 +3322,7 @@ export const summitWar: OnePieceSaga = {
         en: 'She is the biggest of her band of warriors, and when something heavy needs carrying the others turn to her. She lifts the boy found in the forest and hurries him to the village, where every warrior crowds round to look. When one mushroom refuses to come off the others decide she should be the one to pull, and all she asks is whether they really mean her.',
       },
       status: [{ episode: 409, chapter: 515, value: 'alive' }],
-      affiliation: [
-        {
-          episode: 409,
-          chapter: 515,
-          factions: ['kuja-tribe'],
-          value: KUJA_WARRIOR,
-        },
-        // Aboard the empress's ship as Luffy leaves it for Sabaody.
-        {
-          episode: 518,
-          chapter: 599,
-          factions: ['kuja-pirates', 'kuja-tribe'],
-          value: KUJA_CREW,
-        },
-      ],
+      affiliation: FOREST_WARRIOR,
       origin: [
         {
           episode: 409,
