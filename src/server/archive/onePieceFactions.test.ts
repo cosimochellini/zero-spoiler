@@ -24,6 +24,7 @@ import {
 } from '~/test/factionMembers'
 import { bookmarkAt } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
+import { SKYPIEA_FACTIONS } from '~/test/skypieaFactions'
 
 import { factionIndex } from './factions.server'
 
@@ -73,7 +74,11 @@ const FIRST_GATES: FactionGate[] = [
 ]
 
 /** What each saga's characters add, in a table of its own (#2009 to #2019). */
-const SAGAS: SagaFactionPins[] = [EAST_BLUE_FACTIONS, ALABASTA_FACTIONS]
+const SAGAS: SagaFactionPins[] = [
+  EAST_BLUE_FACTIONS,
+  ALABASTA_FACTIONS,
+  SKYPIEA_FACTIONS,
+]
 
 const GATES = [...FIRST_GATES, ...SAGAS.flatMap(({ gates }) => gates)]
 
@@ -290,7 +295,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['baby-5', [618, 710], [692, 771]],
     ['buffalo', [618], [692]],
     ['trebol', [629], [700]],
-    ['donquixote-doflamingo', [632, 746], [702, 801]],
+    ['donquixote-doflamingo', [618, 746], [692, 801]],
     ['diamante', [632], [702]],
     ['senor-pink', [635], [711]],
     ['machvise', [635], [711]],

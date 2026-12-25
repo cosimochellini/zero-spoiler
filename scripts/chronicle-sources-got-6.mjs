@@ -66,6 +66,19 @@ const SHOW_EDD = `${SHOW}Eddison_Tollett`
 const SHOW_OLLY = `${SHOW}Olly`
 const SHOW_GHOST = `${SHOW}Ghost`
 
+// The cast beyond the Wall of the sixth stage (#1975): the Bran chapters of
+// A Dance with Dragons, by site chapter, and the character pages read.
+const BTW6_276 = `${ADWD_AWOIAF}4`
+const BTW6_285 = `${ADWD_AWOIAF}13`
+const BTW6_306 = `${ADWD_AWOIAF}34`
+const COLDHANDS_AWOIAF = `${AWOIAF}Coldhands`
+const CAVE_AWOIAF = `${AWOIAF}Cave_of_the_three-eyed_crow`
+const SHOW_BRAN = `${SHOW}Bran_Stark`
+const SHOW_HODOR = `${SHOW}Hodor`
+const SHOW_MEERA = `${SHOW}Meera_Reed`
+const SHOW_BENJEN = `${SHOW}Benjen_Stark`
+const SHOW_SUMMER = `${SHOW}Summer`
+const SHOW_NIGHT_KING = `${SHOW}Night_King`
 // Winterfell and the North in the sixth stage (#1974): the North's chapters
 // of A Dance with Dragons, by site chapter, and the character pages read.
 const NORTH6_275 = `${ADWD_AWOIAF}3`
@@ -925,6 +938,169 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     '52:341': {
       source: SHOW_GHOST,
       note: 'Show: the Game of Thrones Wiki’s Ghost page, citing Home (GOT602), and the episode’s Wall synopsis: Ghost with the loyalists, the wildlings’ arrival, Ghost asleep under the table during the rite, roused, the first to see Jon wake. The episode page lists Jon XIII (341) for the giant smashing a man at the gate, which orders the episode’s Castle Black stories.',
+    },
+  },
+  // Beyond the Wall (#1975).
+  'bran-stark': {
+    '51:276': {
+      source: BTW6_276,
+      note: 'Books: A Wiki of Ice and Fire’s cached synopsis of Bran I: the party through the haunted forest, Summer ridden, Meera’s doubts about the guide, Sam and Gilly saved, the black hands, the five dead men in black. Bran I (276) is listed by no season-6 episode page, so the step rule’s formula, 51 + ⌊10 × 4 ÷ 73⌋, orders it at 51; every record it links is open there.',
+    },
+    '56:285': {
+      source: BTW6_285,
+      note: 'Books: the cached synopsis of Bran II: hunger and cold, the ravens, Hodor’s fall, the basket, Summer and the wight, Bran in Hodor, the fire, the child of the forest, Coldhands kept out, the floor of bones, the throne of roots; the Three-eyed crow page, citing Chapter 13, for the legs he cannot heal and the promise of flight. The child of the forest and the old man stay unnamed: the crow’s book gate is 306 and the child is pending. Blood of My Blood (56), the first season-6 episode to list Bran II (285), orders it; every record it links is open there.',
+    },
+    '52:chapter': {
+      source: BTW6_306,
+      note: 'Books: the cached synopsis of Bran III: the ravens and the weirwoods, the lord called Brynden, the past that cannot change, the weirwood paste, Eddard through the heart tree, the sleeping visions; the cave page for Bran’s own throne and the Leaf page for the warning, both citing Chapter 34. The child is left unnamed, pending. Home (52), the first season-6 episode to list Bran III (306), orders it; every record it links is open there.',
+    },
+    '52:episode': {
+      source: EPISODE_52,
+      note: 'Show: the Beyond the Wall synopsis (GOT602) and the Game of Thrones Wiki’s Bran and Hodor pages: young Ned and Benjen trained by Rodrik, Ned’s sister, Old Nan, Wylis, the pull out of the vision, the old name tried on Hodor. The episode page lists Bran III (306) for the vision, which orders it. Ned’s sister is not named before Lyanna Mormont opens at 57.',
+    },
+    '53:344': {
+      source: EPISODE_53,
+      note: 'Show: the Beyond the Wall synopsis (GOT603) and the Bran page: the tower in Dorne, the two Kingsguard, Meera’s father, the question about the sister, the duel, the blow from behind, the scream, Bran’s call and Ned’s glance back, the past that cannot change. Howland Reed, Arthur Dayne and Gerold Hightower are pending, so none is named. The episode page lists no Dance chapter for the scene, so 344 orders it.',
+    },
+    '55:344': {
+      source: EPISODE_55,
+      note: 'Show: the Beyond the Wall synopsis (GOT605) and the Bran page: the first White Walker made, the war with the First Men, the vision taken alone, the Night King’s grip and mark, Ned leaving Winterfell, Meera’s call, Hodor and Wylis entered at once, the sled, Summer’s and the Raven’s deaths. The man made into the first White Walker is not called the Night King. No Dance chapter is listed for it, so 344 orders it.',
+    },
+    '56:344': {
+      source: EPISODE_56,
+      note: 'Show: the Beyond the Wall synopsis (GOT606) and the Bran page: the flood of visions, the warning, Meera’s apology, the hooded rider and his flaming chain, the Raven who sent him, Benjen unmasked, stabbed by a White Walker and saved by the Children, Bran to be the new Raven. The episode page lists Bran II (285) for the rescue, but the story links the Three-Eyed Raven, whose record opens at 306 in the books, so 344 orders it, as the show steps of 56 / 344 do.',
+    },
+    '60:344': {
+      source: EPISODE_60,
+      note: 'Show: the Beyond the Wall synopsis (GOT610) and the Bran page: the weirwood near the Wall, the dead unable to cross, Bran ready because he must be, the tower, Lyanna dying, the plea for her son, Jon’s eyes. The page lists only chapters of earlier books for the scene, such as Bran IV of A Storm of Swords (200), and those do not order a stage-6 show story, so 344 orders it.',
+    },
+  },
+  'hodor': {
+    '51:276': {
+      source: BTW6_276,
+      note: 'Books: the cached synopsis of Bran I: Hodor carrying Bran, the wildling village found through Summer, the four close to starving, no fire until Coldhands brings the pig near dawn. Bran I (276) is listed by no season-6 episode page, so the step rule’s formula, 51 + ⌊10 × 4 ÷ 73⌋, orders it at 51; every record it links is open there.',
+    },
+    '56:285': {
+      source: BTW6_285,
+      note: 'Books: the cached synopsis of Bran II: the climb behind Coldhands, the fire at the cave mouth, the fall, the wight at Hodor’s leg, Bran’s fall from the basket, Bran fighting through Hodor, the burning wights, the way down under the roots. Blood of My Blood (56), the first season-6 episode to list Bran II (285), orders it; every record it links is open there.',
+    },
+    '52:chapter': {
+      source: CAVE_AWOIAF,
+      note: 'Books: A Wiki of Ice and Fire’s cached cave page, citing Chapter 34, for Bran exploring through Hodor and the singers enthroned in roots whose eyes follow his torch; the Bran III synopsis for Hodor carrying Bran to bed. Home (52), the first season-6 episode to list Bran III (306), orders it; every record it links is open there.',
+    },
+    '52:episode': {
+      source: SHOW_HODOR,
+      note: 'Show: the Game of Thrones Wiki’s Hodor page, citing Home (GOT602): Wylis the stablehand who could talk, Ned’s sister helped down from her horse, the sparring suggested and stopped by Old Nan, the old name tried. The outside scene with Meera is left to her own story at 344. The episode page lists Bran III (306) for the vision, which orders it.',
+    },
+    '55:344': {
+      source: EPISODE_55,
+      note: 'Show: the Beyond the Wall synopsis (GOT605) and the Hodor page: the frightened Hodor, Bran entering Hodor and Wylis, the sled and the tunnel, the door, Meera’s cry, the wights tearing at him, Wylis’s fit and the words slurring into his name. No Dance chapter is listed, so 344 orders it, as Hodor’s show death of 55 / 344 does.',
+    },
+  },
+  'summer-direwolf': {
+    '51:276': {
+      source: BTW6_276,
+      note: 'Books: the cached synopsis of Bran I: Bran entering Summer to find the village, the five dead men in black, the pack and its leader with a warg’s eyes, the pack won, the best of the meat. Varamyr, whose wolves these were, is pending and left out. Bran I (276) is listed by no season-6 episode page, so the step rule’s formula, 51 + ⌊10 × 4 ÷ 73⌋, orders it at 51; every record it links is open there.',
+    },
+    '56:285': {
+      source: BTW6_285,
+      note: 'Books: the cached synopsis of Bran II: Summer stopping at the unbroken snow, Bran on Hodor’s back sensing it, the climb, the wights, the arm and throat torn from the wight on Bran, the crawl, Coldhands left outside. Blood of My Blood (56), the first season-6 episode to list Bran II (285), orders it; every record it links is open there.',
+    },
+    '52:306': {
+      source: CAVE_AWOIAF,
+      note: 'Books: A Wiki of Ice and Fire’s cached cave page, citing Chapter 34: Summer digging through the drifts to hunt with his pack, Bran exploring in Hodor, the buried wights still there; the Bran III synopsis for Bran entering Summer and Hodor. Home (52), the first season-6 episode to list Bran III (306), orders it; every record it links is open there.',
+    },
+    '55:344': {
+      source: SHOW_SUMMER,
+      note: 'Show: the Game of Thrones Wiki’s Summer page, citing The Door (GOT605), and the episode synopsis: Summer with Bran in the cave, the attack after the Night King’s touch, Summer beside the Children protecting Meera and Hodor, staying behind and killed. No Dance chapter is listed, so 344 orders it, as Summer’s show death of 55 / 344 does.',
+    },
+  },
+  'benjen-stark': {
+    '56:344': {
+      source: SHOW_BENJEN,
+      note: 'Show: the Game of Thrones Wiki’s Benjen page, citing Blood of My Blood (GOT606), and the episode synopsis: the hooded rider and the flaming chain, the two pulled onto his horse, the rabbit’s blood, the Raven who sent him, the hood and scarf lowered, the ice sword in his gut, the dragonglass the Children pushed into his chest, Bran to be the Raven. The episode page lists Bran II (285) for the rescue, but the story links the Three-Eyed Raven, whose record opens at 306 in the books, so 344 orders it, as the show steps of 56 / 344 do.',
+    },
+    '60:344': {
+      source: SHOW_BENJEN,
+      note: 'Show: the Benjen page, citing The Winds of Winter (GOT610), and the episode synopsis: the weirwood near the Wall, the spells that keep the dead from crossing, fighting for the living, Bran’s thanks, riding off. The page lists only chapters of earlier books for the scene, such as Bran IV of A Storm of Swords (200), and those do not order a stage-6 show story, so 344 orders it. Who asks why he stops is left out: the episode synopsis says Bran and the Benjen page says Meera.',
+    },
+  },
+  'meera-reed': {
+    '51:276': {
+      source: BTW6_276,
+      note: 'Books: the cached synopsis of Bran I: no breath seen, no food, drink or sleep, the black hands, the face Coldhands will not show, the question about the crow and his answer; the Ice and Fire Wiki’s Meera page for her distrust. The scarf is from the Coldhands page, citing Chapter 4. Bran I (276) is listed by no season-6 episode page, so the step rule’s formula, 51 + ⌊10 × 4 ÷ 73⌋, orders it at 51; every record it links is open there.',
+    },
+    '56:285': {
+      source: COLDHANDS_AWOIAF,
+      note: 'Books: A Wiki of Ice and Fire’s cached Coldhands page, citing Chapter 13, for the elk Meera helps butcher; the Bran II synopsis for the hunger, Jojen held up, the wights on Hodor and Bran, the fire and the way in; the Ice and Fire Wiki’s Meera page for Meera fighting beside Coldhands. Blood of My Blood (56), the first season-6 episode to list Bran II (285), orders it; every record it links is open there.',
+    },
+    '52:306': {
+      source: BTW6_306,
+      note: 'Books: the cached synopsis of Bran III and the Leaf page, citing Chapter 34: the names too long to say and the names given, Meera keeping up Bran’s and Jojen’s spirits, Jojen’s fits, the warning about the passages. The child is left unnamed, pending. Home (52), the first season-6 episode to list Bran III (306), orders it; every record it links is open there.',
+    },
+    '52:344': {
+      source: SHOW_MEERA,
+      note: 'Show: the Game of Thrones Wiki’s Meera page, citing Home (GOT602), and its Hodor and Bran pages: Meera outside the cave, grief for Jojen, the war she cannot wait out, nowhere safe, Hodor carrying Bran out and back, the child’s words on her role. The episode page lists Bran III (306) for the vision alone; Meera is not in it, so 344 orders this scene.',
+    },
+    '55:344': {
+      source: SHOW_MEERA,
+      note: 'Show: the Meera page, citing The Door (GOT605), and the episode synopsis: woken by the scream, the Raven’s warning, the army seen, the dragonglass spear and the White Walker it kills, the call to Bran, the sled, the cry to hold the door, the escape into the snow. No Dance chapter is listed, so 344 orders it.',
+    },
+    '56:344': {
+      source: SHOW_MEERA,
+      note: 'Show: the Meera page, citing Blood of My Blood (GOT606), and the episode synopsis: the sled dragged through the snow, the exhaustion and the apology, the hooded rider, the question why he helped, the Raven who sent him, Benjen revealed and his wound. The episode page lists Bran II (285) for the rescue, but the story links the Three-Eyed Raven, whose record opens at 306 in the books, so 344 orders it, as the show steps of 56 / 344 do.',
+    },
+    '60:344': {
+      source: SHOW_MEERA,
+      note: 'Show: the Meera page, citing The Winds of Winter (GOT610), and the episode synopsis: the weirwood near the Wall, Benjen’s farewell and the spells of the Wall, Meera’s doubt and Bran’s answer, Meera watching warily as he touches the tree. The page lists only chapters of earlier books for the scene, such as Bran IV of A Storm of Swords (200), and those do not order a stage-6 show story, so 344 orders it.',
+    },
+  },
+  'jojen-reed': {
+    '51:276': {
+      source: BTW6_276,
+      note: 'Books: the cached synopsis of Bran I: Jojen ill and weak, refusing food at the village, the day he does not die, the only one listening when Bran asks about the dead men, the question Meera puts to him and his answer. Bran I (276) is listed by no season-6 episode page, so the step rule’s formula, 51 + ⌊10 × 4 ÷ 73⌋, orders it at 51; every record it links is open there.',
+    },
+    '56:285': {
+      source: BTW6_285,
+      note: 'Books: the cached synopsis of Bran II: the elk eaten, Jojen the weakest, Meera bearing his weight, Bran seized while warning the two below; the Ice and Fire Wiki’s Meera page for Meera and Coldhands getting the others inside. Blood of My Blood (56), the first season-6 episode to list Bran II (285), orders it; every record it links is open there.',
+    },
+    '52:306': {
+      source: CAVE_AWOIAF,
+      note: 'Books: A Wiki of Ice and Fire’s cached cave page, citing Chapter 34, for Jojen exploring, sullen, watching the haunted forest from the entrance; the Bran III synopsis for his sadness, his fits and Meera’s efforts. Home (52), the first season-6 episode to list Bran III (306), orders it; every record it links is open there.',
+    },
+  },
+  'coldhands': {
+    '51:276': {
+      source: COLDHANDS_AWOIAF,
+      note: 'Books: A Wiki of Ice and Fire’s cached Coldhands page and the Bran I synopsis, both on Chapter 4: the elk and the ravens, the foes he goes back for, the village, the pig and the fire before dawn, his fear of the flames, the dead men he does not deny, the black hands, the face he will not show, the realisation that he is dead. Bran I (276) is listed by no season-6 episode page, so the step rule’s formula, 51 + ⌊10 × 4 ÷ 73⌋, orders it at 51; every record it links is open there.',
+    },
+    '56:285': {
+      source: COLDHANDS_AWOIAF,
+      note: 'Books: the cached Coldhands page, citing Chapter 13: the elk’s collapse, the blessing in an unknown tongue, the butchering with Meera, the dwindling ravens, the fight below the cave, kept out, and the child’s answer that he was killed long ago; the Bran II synopsis for the Others sensed and the wards. Blood of My Blood (56), the first season-6 episode to list Bran II (285), orders it; every record it links is open there. It matches his books role step of 56 / 285.',
+    },
+  },
+  'three-eyed-crow': {
+    '52:chapter': {
+      source: BTW6_306,
+      note: 'Books: the cached synopsis of Bran III and the Three-eyed crow page, citing Chapter 34: the teacher on his throne of roots, ravens and weirwoods, the lord called Brynden, his ghosts, the past that cannot change, Bran sent away when he tires. Which lord he was stays out, as his role step says. Home (52), the first season-6 episode to list Bran III (306), orders it; every record it links is open there.',
+    },
+    '52:episode': {
+      source: SHOW_BRAN,
+      note: 'Show: the Game of Thrones Wiki’s Bran page, citing Home (GOT602), and the episode synopsis: the training at the tree, young Ned and Benjen in the yard, young Hodor, the pull out of the vision and its reason. The episode page lists Bran III (306) for the vision, which orders it.',
+    },
+    '53:344': {
+      source: EPISODE_53,
+      note: 'Show: the Beyond the Wall synopsis (GOT603): the tower, Meera’s father pointed out, the better swordsman, Bran pulled back, the past that cannot change, the thousand years of waiting and everything still to learn. No Dance chapter is listed, so 344 orders it.',
+    },
+    '55:344': {
+      source: EPISODE_55,
+      note: 'Show: the Beyond the Wall synopsis (GOT605): the first White Walker shown, the mark explained, the leaving and the becoming, not ready, the last vision, the advice to listen to Meera, the Night King killing him, the figure blown away. No Dance chapter is listed, so 344 orders it, as his show death of 55 / 344 does.',
+    },
+  },
+  'night-king': {
+    '55:344': {
+      source: SHOW_NIGHT_KING,
+      note: 'Show: the Game of Thrones Wiki’s Night King page, citing The Door (GOT605), and the episode synopsis: the army and three other White Walkers in Bran’s vision, the grip and the mark, the cave found and its magic no longer a bar, the march with three White Walkers, the Children overrun, the Raven killed with his blade, Meera and Hodor getting Bran away. The captive made into the first White Walker is not called the Night King: the episode leaves it open. No Dance chapter is listed, so 344 orders it, at his gate.',
     },
   },
   // Winterfell and the North (#1974).
