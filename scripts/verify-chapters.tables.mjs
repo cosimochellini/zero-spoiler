@@ -38,6 +38,12 @@ export const TITLES = {
     // No page of its own: the island's page describes the laboratory.
     'punk-hazard-laboratory': 'Punk Hazard',
     'supernovae': 'Super Rookie',
+    // The Alabasta saga's (#2010). The rebels have no page of their own: the
+    // rebellion's tells of them.
+    'alabasta-rebel-army': 'Operation Utopia',
+    'black-drum-kingdom': 'Evil Black Drum Kingdom',
+    'nefertari-family': 'Nefertari Family',
+    'super-spot-billed-duck-squad': 'Super Spot-Billed Duck Troops',
   },
   'hunter-x-hunter': {
     'beans': 'Mamen Beans',
