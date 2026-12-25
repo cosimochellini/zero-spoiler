@@ -57,10 +57,9 @@ describe.each(REAL_NAMES)('the real name of $title', (pin) => {
   it.each(gateCases([pin], archive.series))(
     'is in no payload before $unit $gate ($locale)',
     ({ before, locale }) => {
-      // A filler cover lifted by hand shows its later episode's text.
-      const found = payloadsFor(archive)
-        .filter(({ name }) => name !== 'liftFiller')
-        .flatMap((payload) => naming(payload, said, [before, locale]))
+      const found = payloadsFor(archive).flatMap((payload) =>
+        naming(payload, said, [before, locale]),
+      )
 
       expect(found).toStrictEqual([])
     },
