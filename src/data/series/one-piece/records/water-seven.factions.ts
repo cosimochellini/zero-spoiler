@@ -53,8 +53,8 @@ export const WATER_SEVEN_GROUPS: OnePieceEntity[] = [
     revealedAtChapter: 392,
     name: { it: 'Studiosi di Ohara', en: 'Scholars of Ohara' },
     summary: {
-      it: 'Gli archeologi di Ohara. Studiano la storia nella biblioteca dell’Albero della Conoscenza, e Clover è il loro professore.',
-      en: 'The archaeologists of Ohara. They study history in the library of the Tree of Knowledge, and Clover is their professor.',
+      it: 'Gli archeologi di Ohara, vent’anni prima. Studiavano la storia nella biblioteca dell’Albero della Conoscenza, e Clover era il loro professore.',
+      en: 'The archaeologists of Ohara, twenty years earlier. They studied history in the library of the Tree of Knowledge, and Clover was their professor.',
     },
     visual: { art: 'scholars-of-ohara', tint: 'teal' },
   },

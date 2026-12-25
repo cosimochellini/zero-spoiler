@@ -46,11 +46,9 @@ no picture of the wiki: a synopsis seldom gives the exact words.
   his `nameSaidAt` allows.
 - **Tom's Workers.** Chapter 352 has the name as its title. The record says
   Tom's, so it waits for him.
-- **Scholars of Ohara.** In doubt: the pages read introduce the archaeologists
-  at 275 / 391, and say "scholars" from 276 / 393
-  ([Chapter 393](https://onepiece.fandom.com/index.php?oldid=2097423),
-  [Episode 276](https://onepiece.fandom.com/index.php?oldid=2102451)). The wiki
-  calls them the Ohara Archaeologists. The Italian wiki has no page for them;
+- **Scholars of Ohara.** Chapter 391 and episode 275 already call Robin a
+  scholar. The exact name is the archive's: the wiki calls them the Ohara
+  Archaeologists. The Italian wiki has no page for them;
   [Ohara](https://onepiece.fandom.com/it/index.php?oldid=366060) and
   [Clover](https://onepiece.fandom.com/it/index.php?oldid=367917) say
   "archeologi".
@@ -185,7 +183,7 @@ inventory. The factions filed before list only whom this issue adds.
   ([Chapter 801](https://onepiece.fandom.com/index.php?oldid=2103658),
   [Episode 746](https://onepiece.fandom.com/index.php?oldid=1976166),
   [Hattori](https://onepiece.fandom.com/index.php?oldid=2093495)). The synopsis
-  of the episode names Spandam and not Hattori, whose page cites both.
+  of the episode names Spandam alone; its list of characters has Hattori too.
 - **Oimo and Kashi** leave the World Government at 271 / 384, where they learn
   that it lied to them, and are Dorry and Brogy's men again. Their record opens
   at chapter 385, so a chapter reader meets them as former guards.
@@ -270,6 +268,9 @@ alone; no picture was looked at or copied. "Seen" is episode / chapter.
 ## Unverified
 
 - The balloons, captions and spoken lines behind every gate.
-- That "scholars of Ohara" is said by 275 / 392.
+- The spoken phrase "scholars of Ohara".
 - The covers of chapters 488, 654 and 657, beyond their titles.
 - The chapter that first shows the Foxy Pirates' flag.
+- The five drawings: none was compared with a picture. To check before #2008:
+  the shape of the goggles, the second Foxy flag, the door of the tree, the
+  mallet.
