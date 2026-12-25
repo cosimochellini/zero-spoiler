@@ -367,8 +367,8 @@ describe('the slice of the archive a page is given', () => {
   })
 
   it('leaves the Colosseum line-up out of who matters at Dressrosa', () => {
-    // Every Colosseum story names the whole line-up, so on mentions alone
-    // the Funk brothers and the bounty hunters outranked Law.
+    // Counted on mentions alone, Kelly Funk makes the cast; he is no lead of
+    // the arc.
     const home = homePage({ mode: 'season', season: 17, episode: 63 }, 'en')
     const cast = home.cast.map((character) => character.id)
     const colosseum = new Set([
