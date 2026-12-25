@@ -51,6 +51,7 @@ export interface FactionPage {
 export const FACTIONS = new Set<string>(
   Object.keys({
     'alabasta-kingdom': true,
+    'alvida-pirates': true,
     'baroque-works': true,
     'beasts-pirates': true,
     'big-mom-pirates': true,
