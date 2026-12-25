@@ -14,6 +14,7 @@ const IN_THE_FLEET = [
   'orlumbus',
   'wicca',
   'hajrudin',
+  'baby-5',
 ].map((id): FactionMember => [id, [745], [800]])
 
 /**
@@ -43,7 +44,7 @@ export const DRESSROSA_FACTIONS: SagaFactionPins = {
       ['tank-lepanto', [636], [707]],
       ['riku-doldo-iii', [740], [796]],
       ['rebecca', [740, 742], [796, 797]],
-      ['violet', [742], [797]],
+      ['violet', [740], [796]],
     ],
     'funk-brothers': [
       ['kelly-funk', [633], [704]],
@@ -90,7 +91,14 @@ export const DRESSROSA_FACTIONS: SagaFactionPins = {
       ['jeet', [744], [799]],
       ['blue-gilly', [744], [799]],
     ],
-    'new-giant-warrior-pirates': [['hajrudin', [1159], [896]]],
+    'new-giant-warrior-pirates': [
+      ['hajrudin', [1159], [896]],
+      // On a cover; the anime's episode does not name her with the crew.
+      ['gerd', [1161], [901]],
+      ['road', [1159], [1129]],
+      ['goldberg', [1161], [1131]],
+      ['stansen', [1165], [1135]],
+    ],
     'straw-hat-grand-fleet': IN_THE_FLEET,
     'donquixote-pirates': [
       ['dellinger', [635], [711]],

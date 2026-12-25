@@ -70,7 +70,7 @@ export const dressrosaFactionArt = {
     shadow(80, 192, 66),
   ],
 
-  // The checkered cape with a furred collar its king wears out of the ring.
+  // The checkered cape with a furred collar its king wears.
   // The way it is spread is ours.
   'prodence-kingdom': [
     {
@@ -184,37 +184,23 @@ export const dressrosaFactionArt = {
     { d: 'M98 34 l8 10 M92 24 l8 8', role: 'ambient' },
   ],
 
-  // A round shield and the blow that broke it: their leader shatters one, and
-  // a helmet, as the announcer presents him. The shape and the cracks are ours.
+  // The puffy trousers with thick bands across that all its men wear. Sai has
+  // his on in the colosseum; the sash and the folds are ours.
   'happo-navy': [
     {
-      d: 'M88 16 A74 74 0 1 0 98 160 L88 134 L104 116 L84 92 L104 70 L86 48 Z',
+      d: 'M50 38 C32 62 14 92 18 124 C20 142 32 154 46 158 H66 C76 138 80 112 80 90 C80 112 84 138 94 158 H114 C128 154 140 142 142 124 C146 92 128 62 110 38',
     },
+    { d: 'M48 22 H112 V38 H48 Z', role: 'accent' },
+    { d: 'M44 158 H68 V170 H44 Z M92 158 H116 V170 H92 Z' },
     {
-      d: 'M108 22 A72 72 0 0 1 118 154 L106 134 L126 114 L106 92 L126 70 L106 46 Z',
+      d: 'M40 54 Q80 66 120 54 M29 74 Q80 88 131 74 M20 100 Q50 112 79 104 M81 104 Q110 112 140 100 M19 128 Q46 140 74 128 M86 128 Q114 140 141 128',
     },
+    { d: 'M100 38 L108 60 M106 38 L118 56', role: 'accent' },
     {
-      d: 'M78 30 A60 60 0 0 0 82 148 M120 38 A58 58 0 0 1 127 140',
-      role: 'soft',
-    },
-    { d: 'M84 92 A24 24 0 1 1 90 58 M96 82 L84 92 L95 104', role: 'accent' },
-    { d: 'M30 60 L56 74 M26 108 L54 100 M56 142 L66 116' },
-    {
-      d: dots([
-        [36, 48],
-        [20, 88],
-        [34, 130],
-        [70, 156],
-        [144, 60],
-        [148, 104],
-      ]),
-    },
-    {
-      d: 'M132 130 L144 112 M130 118 L146 92 M46 134 L56 120',
+      d: 'M28 114 L40 98 M96 122 L108 106 M58 154 L68 140 M112 86 L122 72',
       role: 'ambient',
     },
-    { d: 'M98 166 l8 10 l6 -9 Z M128 164 l10 4 l-8 8 Z M78 170 l6 8 l-12 2 Z' },
-    shadow(84, 190, 58),
+    shadow(80, 186, 58),
   ],
 
   // The throne they were driven from, empty. Its shape is ours.
@@ -311,8 +297,8 @@ export const dressrosaFactionArt = {
   ],
 
   // Their ship, the Naglfar, side on: a horned ox skull over feathers at the
-  // prow, round shields along the rail, a striped sail and long oars. Which
-  // marks the shields carry is ours.
+  // prow, shields along the rail, a striped sail and long oars. One mast of the
+  // two is drawn; the shields' round shape is ours.
   'new-giant-warrior-pirates': [
     {
       d: 'M34 112 C46 146 66 152 92 152 C122 152 142 138 152 88 L140 96 C136 108 130 112 120 112 Z',

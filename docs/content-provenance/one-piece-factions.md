@@ -573,8 +573,8 @@ With Scratchmen Apoo, of
 
 ### Straw Hat Grand Fleet
 
-With twelve members of [the Dressrosa saga](one-piece-factions-dressrosa.md), at
-the end of the anime 15 current and 0 former; of the manga (chapter 1172) 15
+With thirteen members of [the Dressrosa saga](one-piece-factions-dressrosa.md),
+at the end of the anime 16 current and 0 former; of the manga (chapter 1172) 16
 and 0.
 
 | Member          | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |

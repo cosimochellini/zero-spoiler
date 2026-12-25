@@ -37,7 +37,7 @@ no picture of the wiki: a synopsis seldom gives the exact words.
 | Beautiful Pirates             |     634 |     704 | Cavendish is presented as their captain. His own gate.                                                 | [Chapter 704](https://onepiece.fandom.com/index.php?oldid=1947509), [Episode 634](https://onepiece.fandom.com/index.php?oldid=2015357), [Beautiful Pirates](https://onepiece.fandom.com/index.php?oldid=2094885)                                                                        |
 | Barto Club                    |     634 |     705 | Gambia, of the Barto Club, questions Maynard. His own gate.                                            | [Chapter 705](https://onepiece.fandom.com/index.php?oldid=2024856), [Episode 634](https://onepiece.fandom.com/index.php?oldid=2015357), [Barto Club](https://onepiece.fandom.com/index.php?oldid=2123504)                                                                               |
 | Happo Navy                    |     645 |     715 | The announcer presents Sai, Boo and Chinjao.                                                           | [Chapter 715](https://onepiece.fandom.com/index.php?oldid=2051550), [Episode 645](https://onepiece.fandom.com/index.php?oldid=2021974), [Happo Navy](https://onepiece.fandom.com/index.php?oldid=2105018)                                                                               |
-| Riku family                   |     658 |     726 | Ricky says who he is, and that he is Rebecca’s grandfather.                                            | [Chapter 726](https://onepiece.fandom.com/index.php?oldid=2128760), [Episode 658](https://onepiece.fandom.com/index.php?oldid=1883262), [Riku Family](https://onepiece.fandom.com/index.php?oldid=2038641)                                                                              |
+| Riku family                   |     658 |     726 | Ricky says that he is the former king, Rebecca’s grandfather.                                          | [Chapter 726](https://onepiece.fandom.com/index.php?oldid=2128760), [Episode 658](https://onepiece.fandom.com/index.php?oldid=1883262), [Riku Family](https://onepiece.fandom.com/index.php?oldid=2038641)                                                                              |
 | Yonta Maria Grand Fleet       |     665 |     733 | Orlumbus fights in the last block.                                                                     | [Chapter 733](https://onepiece.fandom.com/index.php?oldid=2027190), [Episode 665](https://onepiece.fandom.com/index.php?oldid=2122604), [Orlumbus](https://onepiece.fandom.com/index.php?oldid=2128690), [Yonta Maria Grand Fleet](https://onepiece.fandom.com/index.php?oldid=2128691) |
 | Barrels Pirates               |     704 |     767 | The fruit is in the hands of Barrels’s crew. The manga’s prose names it at 767, the anime’s at 704.    | [Chapter 765](https://onepiece.fandom.com/index.php?oldid=1947576), [Chapter 767](https://onepiece.fandom.com/index.php?oldid=1947578), [Episode 704](https://onepiece.fandom.com/index.php?oldid=2021372), [Barrels Pirates](https://onepiece.fandom.com/index.php?oldid=2128674)      |
 | XXX Gym Martial Arts Alliance |     744 |     799 | The four fighters set out together.                                                                    | [Chapter 799](https://onepiece.fandom.com/index.php?oldid=2034089), [Episode 744](https://onepiece.fandom.com/index.php?oldid=1976164), [Ideo Pirates](https://onepiece.fandom.com/index.php?oldid=2102118)                                                                             |
@@ -49,12 +49,16 @@ no picture of the wiki: a synopsis seldom gives the exact words.
   [Chapter 722](https://onepiece.fandom.com/index.php?oldid=2036515),
   [Episode 651](https://onepiece.fandom.com/index.php?oldid=1883246),
   [Episode 653](https://onepiece.fandom.com/index.php?oldid=2018670)). The later
-  scene is kept: it is the first that ties a filed character to it.
+  scene is kept: there Ricky says that he is the former king, Rebecca's
+  grandfather.
 - **Yonta Maria Grand Fleet.** Orlumbus's own page says in its lead that he
   commands it and cites 733 / 665. The synopses name it at 799 alone.
 - **XXX Gym Martial Arts Alliance.** An open doubt for the anime: no synopsis of
-  an episode, English or Italian, prints the name. Episode 744 tells the
-  alliance itself, and the archive's texts already named it there.
+  an episode, English or Italian, prints the name. The group's own page dates
+  its first sight at episode 744, and says of the scene that the XXX Gym Martial
+  Arts Alliance forms there
+  ([Ideo Pirates](https://onepiece.fandom.com/index.php?oldid=2102118)); the
+  archive's texts already named it at that gate.
 - **New Giant Warrior Pirates.** At 744 / 799 Hajrudin means to form the Giant
   Warrior Pirates again
   ([Chapter 799](https://onepiece.fandom.com/index.php?oldid=2034089),
@@ -62,8 +66,11 @@ no picture of the wiki: a synopsis seldom gives the exact words.
   745 / 800 the giants join the fleet
   ([Chapter 800](https://onepiece.fandom.com/index.php?oldid=2051551),
   [Episode 745](https://onepiece.fandom.com/index.php?oldid=1976165)): no
-  sentence there has "New". The record does not anchor the chapter table
-  (`unanchored`), and its two gates do not either.
+  sentence there has "New". Episode 885 shows the giants, and no page says that
+  their name is told
+  ([Episode 885](https://onepiece.fandom.com/index.php?oldid=2059420)): the gate
+  stays at 1159. The record does not anchor the chapter table (`unanchored`),
+  and its two gates do not either.
 - **Barrels Pirates.** The group's page cites chapter 765 for its first sight;
   the synopsis of 765 has the name in its list of characters alone.
 - **Prodence.** Chapter 704 tells Dagama's kingdom, chapter 706 that he is its
@@ -113,7 +120,7 @@ inventory. The factions filed before list only whom this issue adds.
 | Tank Lepanto          |            636 |               — |            707 |               — |
 | Riku Doldo III        |            740 |               — |            796 |               — |
 | Rebecca               |            740 |             742 |            796 |             797 |
-| Violet                |            742 |               — |            797 |               — |
+| Violet                |            740 |               — |            796 |               — |
 
 ### Funk Brothers
 
@@ -196,6 +203,10 @@ inventory. The factions filed before list only whom this issue adds.
 | Member   | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | -------- | -------------: | --------------: | -------------: | --------------: |
 | Hajrudin |           1159 |               — |            896 |               — |
+| Gerd     |           1161 |               — |            901 |               — |
+| Road     |           1159 |               — |           1129 |               — |
+| Goldberg |           1161 |               — |           1131 |               — |
+| Stansen  |           1165 |               — |           1135 |               — |
 
 ### Straw Hat Grand Fleet
 
@@ -213,6 +224,7 @@ inventory. The factions filed before list only whom this issue adds.
 | Orlumbus   |            745 |               — |            800 |               — |
 | Wicca      |            745 |               — |            800 |               — |
 | Hajrudin   |            745 |               — |            800 |               — |
+| Baby 5     |            745 |               — |            800 |               — |
 
 ### Donquixote Pirates
 
@@ -282,8 +294,8 @@ inventory. The factions filed before list only whom this issue adds.
   ([Chapter 771](https://onepiece.fandom.com/index.php?oldid=2021292),
   [Episode 710](https://onepiece.fandom.com/index.php?oldid=2021374)); her page
   puts her in the navy at 745 / 800
-  ([Baby 5](https://onepiece.fandom.com/index.php?oldid=2140298)). The wedding
-  is on the cover of chapter 881
+  ([Baby 5](https://onepiece.fandom.com/index.php?oldid=2140298)). She is in the
+  Grand Fleet with it. The wedding is on the cover of chapter 881
   ([Chapter 881](https://onepiece.fandom.com/index.php?oldid=1947705)), for
   chapter readers alone, and with it the Chinjao family.
 - **Don Chinjao** has retired from the navy when it is told, so he is in the
@@ -326,6 +338,12 @@ inventory. The factions filed before list only whom this issue adds.
 - **Maynard** and **Bastille** carry the Marines' tag they had by their seats:
   no list changes.
 
+- **Gerd, Road, Goldberg and Stansen** are tagged here, where their own lines
+  name the crew: Hajrudin alone would mislead (#2019 reads them). Gerd joins on
+  the cover of chapter 901.
+- **Violet** and **Tank Lepanto** are the kingdom's under Riku, king again at
+  740 / 796.
+
 ### Under fog in one faction alone
 
 Only Rosinante opens in two factions at once, as before. Whoever joins after his
@@ -341,7 +359,11 @@ Monet and Vergo in the crew.
   889 and 919
   ([Tontatta Pirates](https://onepiece.fandom.com/index.php?oldid=2092799)).
 - **Ideo Pirates**: the alliance's name from the cover of chapter 888
-  ([Chapter 888](https://onepiece.fandom.com/index.php?oldid=1947712)).
+  ([Chapter 888](https://onepiece.fandom.com/index.php?oldid=1947712)), which
+  episode 885 adapts
+  ([Episode 885](https://onepiece.fandom.com/index.php?oldid=2059420)): a step
+  for each medium, under the tag of the alliance. No page says that the episode
+  speaks the name.
 - **Longleg and Longarm tribes**: peoples; Blue Gilly's text keeps his.
 - **Corrida Colosseum**: a place. **Yeti Cool Brothers**: one record.
 - **The Donquixote family of World Nobles**: over when it is told.
@@ -371,7 +393,14 @@ Monet and Vergo in the crew.
 - Blue Gilly had no step in the alliance.
 - Hajrudin: "Captain of a ship of the Straw Hat Grand Fleet" at 745 / 800; the
   New Giant Warrior Pirates from 1159 / 896, role and line.
-- Gerd's card with Hajrudin says "his crew’s doctor": it opens at chapter 885.
+- Gerd's card with Hajrudin says "his crew’s doctor": it opens at 885 / 901, and
+  the anime has not named the crew by then. Her own line opens for chapter
+  readers on the cover of chapter 901
+  ([Chapter 901](https://onepiece.fandom.com/index.php?oldid=2015669)).
+- Kin'emon's and Momonosuke's cards say "Son" and "Father". "Claimed", and
+  "presents him as his son", told before 768 / 817 that the tie is false.
+- Hack's and Koala's cards of one another say "Colleague" until 679 / 744.
+- Tank Lepanto is loyal to King Riku from 740 / 796.
 - Doflamingo: "deposed king of Dressrosa" from 735 / 792, "former Warlord, under
   arrest" from 746 / 801, captain in both.
 - Kin'emon: "with his son" at 622 / 696, the Kozuki family from 767 / 816, the
@@ -392,30 +421,37 @@ Monet and Vergo in the crew.
 
 ### Timing changes for today's readers
 
-| Entry                                   | Old gate      | New gate          |
-| --------------------------------------- | ------------- | ----------------- |
-| Rebecca, the Riku royal family          | 740 / 796     | 658 / 726         |
-| Tank Lepanto, loyal to the deposed king | 658 / 742     | 658 / 726         |
-| Hack, the Revolutionary Army            | 679 / 755     | 679 / 744         |
-| Doflamingo, no longer king              | 746 / 801     | 735 / 792         |
-| Doflamingo, out of his crew             | 746 / 801     | never             |
-| Baby 5, the Happo Navy                  | 710 / 771     | 745 / 800         |
-| Baby 5, Sai’s wife                      | never         | chapter 881       |
-| Kin’emon, his son found                 | 927 / 932     | 622 / 696         |
-| Kin’emon, the Kozuki family             | never         | 767 / 816         |
-| Kanjuro, the Kozuki family              | never         | 768 / 817         |
-| Kanjuro, the Kurozumi family            | never         | 977 / 974         |
-| Caesar, free again                      | never         | 843 / 872         |
-| Brownbeard, Caesar’s man                | never         | 589 / 664         |
-| Brownbeard, no longer the boss          | never         | 600 / 674         |
-| Monet and Vergo, the Donquixote Pirates | never         | 618 / 692         |
-| Law, a boy of the Donquixote Pirates    | never         | 700–706 / 761–767 |
-| Hajrudin, the New Giant Warrior Pirates | 745 / 800     | 1159 / 896        |
-| Blue Gilly, the alliance                | never         | 744 / 799         |
-| Diez Barrels, the crew’s name           | 704 / 765     | 704 / 767         |
-| Wicca, the Tontatta Kingdom             | 640 / 711     | 641 / 711         |
-| Dagama, the Prodence Kingdom            | 633 / 706     | 633 / 704         |
-| Leo’s role                              | never changed | 641 / 711         |
+| Entry                                        | Old gate               | New gate          |
+| -------------------------------------------- | ---------------------- | ----------------- |
+| Rebecca, the Riku royal family               | 740 / 796              | 658 / 726         |
+| Tank Lepanto, loyal to the deposed king      | 658 / 742              | 658 / 726         |
+| Hack, the Revolutionary Army                 | 679 / 755              | 679 / 744         |
+| Doflamingo, no longer king                   | 746 / 801              | 735 / 792         |
+| Doflamingo, out of his crew                  | 746 / 801              | never             |
+| Baby 5, the Happo Navy                       | 710 / 771              | 745 / 800         |
+| Baby 5, Sai’s wife                           | never                  | chapter 881       |
+| Kin’emon, his son found                      | 927 / 932              | 622 / 696         |
+| Kin’emon, the Kozuki family                  | never                  | 767 / 816         |
+| Kanjuro, the Kozuki family                   | never                  | 768 / 817         |
+| Kanjuro, the Kurozumi family                 | never                  | 977 / 974         |
+| Caesar, free again                           | never                  | 843 / 872         |
+| Brownbeard, Caesar’s man                     | never                  | 589 / 664         |
+| Brownbeard, no longer the boss               | never                  | 600 / 674         |
+| Monet and Vergo, the Donquixote Pirates      | never                  | 618 / 692         |
+| Law, a boy of the Donquixote Pirates         | never                  | 700–706 / 761–767 |
+| Hajrudin, the New Giant Warrior Pirates      | 745 / 800              | 1159 / 896        |
+| Blue Gilly, the alliance                     | never                  | 744 / 799         |
+| Diez Barrels, the crew’s name                | 704 / 765              | 704 / 767         |
+| Wicca, the Tontatta Kingdom                  | 640 / 711              | 641 / 711         |
+| Dagama, the Prodence Kingdom                 | 633 / 706              | 633 / 704         |
+| Kin’emon’s and Momonosuke’s cards, "Claimed" | 622 / 696 to 768 / 817 | never             |
+| Hack’s card with Koala, revolutionary        | 669 / 737              | 679 / 744         |
+| Koala’s card with Hack, revolutionary        | 678 / 743              | 679 / 744         |
+| Caesar, Big Mom’s prisoner                   | 795 / 837              | 795 / 834         |
+| Tank Lepanto, loyal to King Riku             | never                  | 740 / 796         |
+| The Ideo Pirates’ name                       | never                  | 885 / 888         |
+| Gerd, the New Giant Warrior Pirates          | 1161 / 1130            | 1161 / 901        |
+| Leo’s role                                   | never changed          | 641 / 711         |
 
 The gate of the alliance is an anchor of the chapter table: chapter 799 now
 reads as episode 744 (it was 739), and episodes 740 to 744 as chapter 799 (it
@@ -428,24 +464,24 @@ alone; no picture was looked at or copied. All are graded B: true to the text
 and apart from one another and from their members' own drawings, but never
 compared with a picture. That is due before #2008.
 
-| Faction                       | Gate        | Object                                                                              | Stated by                                                                                                                                                                                                     | The author’s                               |
-| ----------------------------- | ----------- | ----------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------ |
-| Kingdom of Dressrosa          | 632 / 702   | A sunflower                                                                         | [Dressrosa](https://onepiece.fandom.com/index.php?oldid=2141111): flower fields, and sunflowers on the hill at the middle of the island                                                                       | The one flower, and its place at this gate |
-| Funk Brothers                 | 633 / 704   | Two daggers, one huge and one short                                                 | [Kelly Funk](https://onepiece.fandom.com/index.php?oldid=2127640), [Bobby Funk](https://onepiece.fandom.com/index.php?oldid=2127641): two assassins, one short and one huge                                   | The daggers                                |
-| Chinjao family                | 633 / 708   | The gate of a city                                                                  | [Kano Country](https://onepiece.fandom.com/index.php?oldid=2082103): houses like those of old China                                                                                                           | The gate, its roofs and lantern            |
-| Prodence Kingdom              | 633 / 704   | A checkered cape with a furred collar                                               | [Elizabello II](https://onepiece.fandom.com/index.php?oldid=2135138)                                                                                                                                          | The way it is spread                       |
-| Beautiful Pirates             | 634 / 704   | A high-heeled boot, ruffle and buckled strap                                        | [Cavendish](https://onepiece.fandom.com/index.php?oldid=2140137)                                                                                                                                              | The heel’s shape                           |
-| Barto Club                    | 634 / 705   | Gambia: beehive hair, goggles, sunglasses                                           | [Gambia](https://onepiece.fandom.com/index.php?oldid=2119090)                                                                                                                                                 | The proportions                            |
-| Barto Club                    | 650 / 720   | The flag: a skull with spiky hair, crossed spikes                                   | [Barto Club](https://onepiece.fandom.com/index.php?oldid=2123504), [Chapter 720](https://onepiece.fandom.com/index.php?oldid=2036514)                                                                         | The proportions                            |
-| Happo Navy                    | 645 / 715   | A broken round shield                                                               | [Chapter 715](https://onepiece.fandom.com/index.php?oldid=2051550), [Episode 645](https://onepiece.fandom.com/index.php?oldid=2021974): Sai shatters a shield                                                 | Its shape and the cracks                   |
-| Riku family                   | 658 / 726   | An empty throne                                                                     | [Riku Family](https://onepiece.fandom.com/index.php?oldid=2038641): the throne lost ten years ago                                                                                                             | The throne                                 |
-| Riku family                   | 740 / 796   | The throne with a royal mantle over it                                              | [Chapter 796](https://onepiece.fandom.com/index.php?oldid=1991174), [Episode 740](https://onepiece.fandom.com/index.php?oldid=2088353), [Riku Doldo III](https://onepiece.fandom.com/index.php?oldid=2132294) | How it hangs                               |
-| Yonta Maria Grand Fleet       | 665 / 733   | A bicorn with a skull and four braids                                               | [Orlumbus](https://onepiece.fandom.com/index.php?oldid=2128690)                                                                                                                                               | The proportions                            |
-| Yonta Maria Grand Fleet       | 745 / 800   | The flag: skull and bones between two halves of an egg                              | [Yonta Maria Grand Fleet](https://onepiece.fandom.com/index.php?oldid=2128691)                                                                                                                                | The proportions                            |
-| Barrels Pirates               | 704 / 767   | A mansion on the hill of a ghost town, in the snow                                  | [Barrels Pirates](https://onepiece.fandom.com/index.php?oldid=2128674), [Episode 704](https://onepiece.fandom.com/index.php?oldid=2021372)                                                                    | Towers, windows, the dead tree             |
-| XXX Gym Martial Arts Alliance | 744 / 799   | A punching bag with three crosses                                                   | [Ideo](https://onepiece.fandom.com/index.php?oldid=2132162): his fighting rank, and the gym’s name                                                                                                            | The bag                                    |
-| New Giant Warrior Pirates     | 1159 / 896  | Their ship: a horned skull over feathers at the prow, shields, a striped sail, oars | [Naglfar](https://onepiece.fandom.com/index.php?oldid=2122426)                                                                                                                                                | The marks on the shields                   |
-| New Giant Warrior Pirates     | chapter 919 | The flag: a skull in a horned helmet over two swords                                | [Chapter 919](https://onepiece.fandom.com/index.php?oldid=2099289), [New Giant Warrior Pirates](https://onepiece.fandom.com/index.php?oldid=2118281)                                                          | The proportions                            |
+| Faction                       | Gate        | Object                                                                              | Stated by                                                                                                                                                                                                     | The author’s                                           |
+| ----------------------------- | ----------- | ----------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
+| Kingdom of Dressrosa          | 632 / 702   | A sunflower                                                                         | [Dressrosa](https://onepiece.fandom.com/index.php?oldid=2141111): flower fields, and sunflowers on the hill at the middle of the island                                                                       | The one flower, and its place at this gate             |
+| Funk Brothers                 | 633 / 704   | Two daggers, one huge and one short                                                 | [Kelly Funk](https://onepiece.fandom.com/index.php?oldid=2127640), [Bobby Funk](https://onepiece.fandom.com/index.php?oldid=2127641): two assassins, one short and one huge                                   | The daggers                                            |
+| Chinjao family                | 633 / 708   | The gate of a city                                                                  | [Kano Country](https://onepiece.fandom.com/index.php?oldid=2082103): houses like those of old China                                                                                                           | The gate, its roofs and lantern                        |
+| Prodence Kingdom              | 633 / 704   | A checkered cape with a furred collar                                               | [Elizabello II](https://onepiece.fandom.com/index.php?oldid=2135138)                                                                                                                                          | The way it is spread                                   |
+| Beautiful Pirates             | 634 / 704   | A high-heeled boot, ruffle and buckled strap                                        | [Cavendish](https://onepiece.fandom.com/index.php?oldid=2140137)                                                                                                                                              | The heel’s shape                                       |
+| Barto Club                    | 634 / 705   | Gambia: beehive hair, goggles, sunglasses                                           | [Gambia](https://onepiece.fandom.com/index.php?oldid=2119090)                                                                                                                                                 | The proportions                                        |
+| Barto Club                    | 650 / 720   | The flag: a skull with spiky hair, crossed spikes                                   | [Barto Club](https://onepiece.fandom.com/index.php?oldid=2123504), [Chapter 720](https://onepiece.fandom.com/index.php?oldid=2036514)                                                                         | The proportions                                        |
+| Happo Navy                    | 645 / 715   | Puffy trousers with bands across                                                    | [Happo Navy](https://onepiece.fandom.com/index.php?oldid=2105018), [Sai](https://onepiece.fandom.com/index.php?oldid=2115933): all its men wear horizontal striped trousers, his puffy and thick-striped      | The sash, the folds, the cuffs                         |
+| Riku family                   | 658 / 726   | An empty throne                                                                     | [Riku Family](https://onepiece.fandom.com/index.php?oldid=2038641): the throne lost ten years ago                                                                                                             | The throne                                             |
+| Riku family                   | 740 / 796   | The throne with a royal mantle over it                                              | [Chapter 796](https://onepiece.fandom.com/index.php?oldid=1991174), [Episode 740](https://onepiece.fandom.com/index.php?oldid=2088353), [Riku Doldo III](https://onepiece.fandom.com/index.php?oldid=2132294) | How it hangs                                           |
+| Yonta Maria Grand Fleet       | 665 / 733   | A bicorn with a skull and four braids                                               | [Orlumbus](https://onepiece.fandom.com/index.php?oldid=2128690)                                                                                                                                               | The proportions                                        |
+| Yonta Maria Grand Fleet       | 745 / 800   | The flag: skull and bones between two halves of an egg                              | [Yonta Maria Grand Fleet](https://onepiece.fandom.com/index.php?oldid=2128691)                                                                                                                                | The proportions                                        |
+| Barrels Pirates               | 704 / 767   | A mansion on the hill of a ghost town, in the snow                                  | [Barrels Pirates](https://onepiece.fandom.com/index.php?oldid=2128674), [Episode 704](https://onepiece.fandom.com/index.php?oldid=2021372)                                                                    | Towers, windows, the dead tree                         |
+| XXX Gym Martial Arts Alliance | 744 / 799   | A punching bag with three crosses                                                   | [Ideo](https://onepiece.fandom.com/index.php?oldid=2132162): his fighting rank, and the gym’s name                                                                                                            | The bag                                                |
+| New Giant Warrior Pirates     | 1159 / 896  | Their ship: a horned skull over feathers at the prow, shields, a striped sail, oars | [Naglfar](https://onepiece.fandom.com/index.php?oldid=2122426)                                                                                                                                                | The shields’ round shape. One mast of the two is drawn |
+| New Giant Warrior Pirates     | chapter 919 | The flag: a skull in a horned helmet over two swords                                | [Chapter 919](https://onepiece.fandom.com/index.php?oldid=2099289), [New Giant Warrior Pirates](https://onepiece.fandom.com/index.php?oldid=2118281)                                                          | The proportions                                        |
 
 - No page dates the Beautiful Pirates' flag or the Happo Navy's sail, so neither
   is drawn.
@@ -456,7 +492,10 @@ compared with a picture. That is due before #2008.
 ## Unverified
 
 - The balloons, captions and spoken lines behind every gate.
-- The alliance's name in the anime, and "Riku family" before 658 / 726.
+- The alliance's name in the anime, the Ideo Pirates' at 885, and "Riku family"
+  before 658 / 726.
+- Kin'emon at 927 / 932 and Kanjuro at 768 / 817 in the anime.
+- The Yonta Maria Grand Fleet's name at 733 / 665.
 - The covers of chapters 881, 888, 896 and 919, beyond their synopses.
 - What the Italian edition prints: the names are the Italian wiki's.
 - The sixteen drawings: none was compared with a picture.

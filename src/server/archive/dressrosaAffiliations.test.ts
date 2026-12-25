@@ -85,37 +85,6 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
     ],
   ],
   [
-    'trafalgar-law',
-    'affiliation',
-    [
-      [392, 498, 'Pirati Heart, capitano', 'Heart Pirates, captain'],
-      [
-        584,
-        659,
-        'Flotta dei Sette; Pirati Heart, capitano',
-        'Seven Warlords; Heart Pirates, captain',
-      ],
-      [
-        643,
-        713,
-        'Ex membro della Flotta dei Sette; Pirati Heart',
-        'Former Warlord; Heart Pirates',
-      ],
-      [
-        700,
-        761,
-        'Ex membro della Flotta dei Sette; Pirati Heart; da bambino nei Pirati di Donquijote',
-        'Former Warlord; Heart Pirates; as a boy in the Donquixote Pirates',
-      ],
-      [
-        706,
-        767,
-        'Ex membro della Flotta dei Sette; Pirati Heart; da bambino è scappato dai Pirati di Donquijote',
-        'Former Warlord; Heart Pirates; as a boy he got away from the Donquixote Pirates',
-      ],
-    ],
-  ],
-  [
     'brownbeard',
     'role',
     [
@@ -200,7 +169,7 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       ],
       [623, 697, 'Ostaggio di Law', 'Law’s hostage'],
       [764, 813, 'Prigioniero di Capone Bege', 'Capone Bege’s prisoner'],
-      [795, 837, 'Prigioniero di Big Mom', 'Big Mom’s prisoner'],
+      [795, 834, 'Prigioniero di Big Mom', 'Big Mom’s prisoner'],
       [
         843,
         872,
@@ -289,14 +258,14 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       [
         745,
         800,
-        'Naviglio degli Otto Tesori, fidanzata di Sai',
-        'Happo Navy, Sai’s fiancée',
+        'Naviglio degli Otto Tesori, fidanzata di Sai; Megaflotta di Cappello di Paglia',
+        'Happo Navy, Sai’s fiancée; Straw Hat Grand Fleet',
       ],
       [
         null,
         881,
-        'Naviglio degli Otto Tesori; famiglia Chinjao, moglie di Sai',
-        'Happo Navy; Chinjao family, Sai’s wife',
+        'Naviglio degli Otto Tesori; famiglia Chinjao, moglie di Sai; Megaflotta di Cappello di Paglia',
+        'Happo Navy; Chinjao family, Sai’s wife; Straw Hat Grand Fleet',
       ],
     ],
   ],
@@ -360,6 +329,12 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
         'Pirati di Ideo; Megaflotta di Cappello di Paglia',
         'Ideo Pirates; Straw Hat Grand Fleet',
       ],
+      [
+        885,
+        null,
+        'Pirati di Ideo; Megaflotta di Cappello di Paglia',
+        'Ideo Pirates; Straw Hat Grand Fleet',
+      ],
     ],
   ],
   [
@@ -382,6 +357,12 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       [
         null,
         888,
+        'Pirati di Ideo; Megaflotta di Cappello di Paglia',
+        'Ideo Pirates; Straw Hat Grand Fleet',
+      ],
+      [
+        885,
+        null,
         'Pirati di Ideo; Megaflotta di Cappello di Paglia',
         'Ideo Pirates; Straw Hat Grand Fleet',
       ],
@@ -632,6 +613,12 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
         'Esercito di autodifesa di Dressrosa, comandante; fedele al re deposto',
         'Dressrosa Self-Defence Army, military captain; loyal to the deposed king',
       ],
+      [
+        740,
+        796,
+        'Esercito di autodifesa di Dressrosa, comandante; fedele a re Riku',
+        'Dressrosa Self-Defence Army, military captain; loyal to King Riku',
+      ],
     ],
   ],
   [
@@ -660,6 +647,12 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       [
         null,
         888,
+        'Pirati di Ideo; Megaflotta di Cappello di Paglia',
+        'Ideo Pirates; Straw Hat Grand Fleet',
+      ],
+      [
+        885,
+        null,
         'Pirati di Ideo; Megaflotta di Cappello di Paglia',
         'Ideo Pirates; Straw Hat Grand Fleet',
       ],
@@ -781,6 +774,12 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
         'Pirati di Ideo, capitano; Megaflotta di Cappello di Paglia',
         'Ideo Pirates, captain; Straw Hat Grand Fleet',
       ],
+      [
+        885,
+        null,
+        'Pirati di Ideo, capitano; Megaflotta di Cappello di Paglia',
+        'Ideo Pirates, captain; Straw Hat Grand Fleet',
+      ],
     ],
   ],
   [
@@ -821,6 +820,12 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       [
         660,
         728,
+        'Famiglia reale Riku, principessa',
+        'Riku royal family, princess',
+      ],
+      [
+        740,
+        796,
         'Famiglia reale Riku, principessa',
         'Riku royal family, princess',
       ],
@@ -981,6 +986,60 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
         767,
         'Pirati Barrels, capitano; ex ufficiale della Marina',
         'Barrels Pirates, captain; former Marine officer',
+      ],
+    ],
+  ],
+  [
+    'gerd',
+    'affiliation',
+    [
+      [
+        null,
+        901,
+        'Nuovi Pirati Giganti Guerrieri, medico',
+        'New Giant Warrior Pirates, doctor',
+      ],
+      [
+        1161,
+        1130,
+        'Nuovi Pirati Giganti Guerrieri, medico',
+        'New Giant Warrior Pirates, doctor',
+      ],
+    ],
+  ],
+  [
+    'road',
+    'affiliation',
+    [
+      [
+        1159,
+        1129,
+        'Nuovi Pirati Giganti Guerrieri, navigatore',
+        'New Giant Warrior Pirates, navigator',
+      ],
+    ],
+  ],
+  [
+    'goldberg',
+    'affiliation',
+    [
+      [
+        1161,
+        1131,
+        'Nuovi Pirati Giganti Guerrieri, cuoco',
+        'New Giant Warrior Pirates, cook',
+      ],
+    ],
+  ],
+  [
+    'stansen',
+    'affiliation',
+    [
+      [
+        1165,
+        1135,
+        'Nuovi Pirati Giganti Guerrieri',
+        'New Giant Warrior Pirates',
       ],
     ],
   ],

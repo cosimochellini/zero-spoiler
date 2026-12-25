@@ -1211,7 +1211,7 @@ export const dressrosa: OnePieceSaga = {
         },
         {
           episode: 795,
-          chapter: 837,
+          chapter: 834,
           factions: ['independent'],
           value: { it: 'Prigioniero di Big Mom', en: 'Big Mom’s prisoner' },
         },
@@ -1482,23 +1482,23 @@ export const dressrosa: OnePieceSaga = {
         {
           episode: 745,
           chapter: 800,
-          factions: ['happo-navy'],
-          value: {
+          factions: ['happo-navy', 'straw-hat-grand-fleet'],
+          value: inFleet({
             it: 'Naviglio degli Otto Tesori, fidanzata di Sai',
             en: 'Happo Navy, Sai’s fiancée',
-          },
+          }),
         },
         // The wedding is on the cover of chapter 881, which the anime does not
         // adapt; its episode only orders the step.
         {
-          episode: 836,
+          episode: 853,
           chapter: 881,
           source: 'chapter',
-          factions: ['happo-navy', 'chinjao-family'],
-          value: {
+          factions: ['happo-navy', 'chinjao-family', 'straw-hat-grand-fleet'],
+          value: inFleet({
             it: 'Naviglio degli Otto Tesori; famiglia Chinjao, moglie di Sai',
             en: 'Happo Navy; Chinjao family, Sai’s wife',
-          },
+          }),
         },
       ],
       devilFruit: [{ episode: 620, chapter: 692, value: ['arms-arms-fruit'] }],
@@ -2008,12 +2008,22 @@ export const dressrosa: OnePieceSaga = {
             en: 'XXX Gym Martial Arts Alliance',
           }),
         },
-        // The cover of chapter 888 gives the four a new name. The anime does not
-        // adapt it; its episode only orders the step.
+        // The cover of chapter 888 gives the four a new name. Episode 885 adapts
+        // it; no page says that the name is spoken there.
         {
           episode: 855,
           chapter: 888,
           source: 'chapter',
+          factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
+          value: inFleet({
+            it: 'Pirati di Ideo, capitano',
+            en: 'Ideo Pirates, captain',
+          }),
+        },
+        {
+          episode: 885,
+          chapter: 906,
+          source: 'episode',
           factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
           value: inFleet({
             it: 'Pirati di Ideo, capitano',
@@ -2079,12 +2089,19 @@ export const dressrosa: OnePieceSaga = {
             en: 'XXX Gym Martial Arts Alliance',
           }),
         },
-        // The cover of chapter 888 gives the four a new name. The anime does not
-        // adapt it; its episode only orders the step.
+        // The cover of chapter 888 gives the four a new name. Episode 885 adapts
+        // it; no page says that the name is spoken there.
         {
           episode: 855,
           chapter: 888,
           source: 'chapter',
+          factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
+          value: inFleet({ it: 'Pirati di Ideo', en: 'Ideo Pirates' }),
+        },
+        {
+          episode: 885,
+          chapter: 906,
+          source: 'episode',
           factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
           value: inFleet({ it: 'Pirati di Ideo', en: 'Ideo Pirates' }),
         },
@@ -2194,7 +2211,8 @@ export const dressrosa: OnePieceSaga = {
           chapter: 714,
           value: { it: 'Gladiatore del colosseo', en: 'Colosseum gladiator' },
         },
-        // He tells Luffy so on the ship. Neither medium names his own crew yet.
+        // He tells Luffy so on the ship. Neither medium gives the
+        // crew's new name yet.
         {
           episode: 744,
           chapter: 799,
@@ -2403,6 +2421,16 @@ export const dressrosa: OnePieceSaga = {
           episode: 660,
           chapter: 728,
           factions: ['riku-family'],
+          value: {
+            it: 'Famiglia reale Riku, principessa',
+            en: 'Riku royal family, princess',
+          },
+        },
+        // Her father is king again.
+        {
+          episode: 740,
+          chapter: 796,
+          factions: ['riku-family', 'dressrosa-kingdom'],
           value: {
             it: 'Famiglia reale Riku, principessa',
             en: 'Riku royal family, princess',
@@ -3475,12 +3503,19 @@ export const dressrosa: OnePieceSaga = {
             en: 'XXX Gym Martial Arts Alliance',
           }),
         },
-        // The cover of chapter 888 gives the four a new name. The anime does not
-        // adapt it; its episode only orders the step.
+        // The cover of chapter 888 gives the four a new name. Episode 885 adapts
+        // it; no page says that the name is spoken there.
         {
           episode: 855,
           chapter: 888,
           source: 'chapter',
+          factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
+          value: inFleet({ it: 'Pirati di Ideo', en: 'Ideo Pirates' }),
+        },
+        {
+          episode: 885,
+          chapter: 906,
+          source: 'episode',
           factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
           value: inFleet({ it: 'Pirati di Ideo', en: 'Ideo Pirates' }),
         },
@@ -3520,12 +3555,19 @@ export const dressrosa: OnePieceSaga = {
             en: 'XXX Gym Martial Arts Alliance',
           }),
         },
-        // The cover of chapter 888 gives the four a new name. The anime does not
-        // adapt it; its episode only orders the step.
+        // The cover of chapter 888 gives the four a new name. Episode 885 adapts
+        // it; no page says that the name is spoken there.
         {
           episode: 855,
           chapter: 888,
           source: 'chapter',
+          factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
+          value: inFleet({ it: 'Pirati di Ideo', en: 'Ideo Pirates' }),
+        },
+        {
+          episode: 885,
+          chapter: 906,
+          source: 'episode',
           factions: ['xxx-gym-alliance', 'straw-hat-grand-fleet'],
           value: inFleet({ it: 'Pirati di Ideo', en: 'Ideo Pirates' }),
         },
@@ -3658,6 +3700,15 @@ export const dressrosa: OnePieceSaga = {
           value: {
             it: 'Esercito di autodifesa di Dressrosa, comandante; fedele al re deposto',
             en: 'Dressrosa Self-Defence Army, military captain; loyal to the deposed king',
+          },
+        },
+        {
+          episode: 740,
+          chapter: 796,
+          factions: ['dressrosa-kingdom'],
+          value: {
+            it: 'Esercito di autodifesa di Dressrosa, comandante; fedele a re Riku',
+            en: 'Dressrosa Self-Defence Army, military captain; loyal to King Riku',
           },
         },
       ],
