@@ -2265,8 +2265,8 @@ const PINS: RelationshipPin[] = [
     at: 59,
     order: 342,
     words: {
-      en: 'led the Dothraki back to Meereen',
-      it: 'ha guidato i dothraki fino a Meereen',
+      en: 'arrived with her Dothraki',
+      it: 'arrivato con i dothraki di lei',
     },
   },
   {
@@ -2332,6 +2332,61 @@ const PINS: RelationshipPin[] = [
       it: 'Quentyn è morto tre giorni dopo',
     },
   },
+  {
+    owner: 'grey-worm',
+    person: 'jorah-mormont',
+    unit: 'episode',
+    at: 54,
+    order: 322,
+    words: {
+      en: 'rode out with Daario to find the queen',
+      it: 'è partito con Daario per ritrovare la regina',
+    },
+  },
+  {
+    owner: 'grey-worm',
+    person: 'jorah-mormont',
+    unit: 'episode',
+    at: 55,
+    order: 299,
+    words: {
+      en: 'found the queen with Daario',
+      it: 'ha ritrovato la regina con Daario',
+    },
+  },
+  {
+    owner: 'daario-naharis',
+    person: 'tyrion-lannister',
+    unit: 'episode',
+    at: 54,
+    order: 344,
+    words: {
+      en: 'left Tyrion behind to hold Meereen',
+      it: 'ha lasciato Tyrion a tenere Meereen',
+    },
+  },
+  {
+    owner: 'strong-belwas',
+    person: 'hizdahr-zo-loraq',
+    unit: 'chapter',
+    at: 342,
+    order: 58,
+    words: {
+      en: 'shut Hizdahr in a cell',
+      it: 'ha chiuso Hizdahr in una cella',
+    },
+  },
+  {
+    owner: 'tyrion-lannister',
+    person: 'missandei',
+    unit: 'episode',
+    at: 60,
+    order: 344,
+    words: {
+      en: 'sails with the queen for Westeros',
+      it: 'salpa con la regina per Westeros',
+    },
+  },
 ]
 
 /**
@@ -2364,6 +2419,47 @@ const STAYS = {
 }
 
 const REFRESHED: HeldRow[] = [
+  {
+    owner: 'grey-worm',
+    person: 'jorah-mormont',
+    unit: 'episode',
+    at: 54,
+    words: {
+      en: 'Jorah rode out with Daario',
+      it: 'Jorah è partito con Daario',
+    },
+    gone: { en: ['Jorah rides out'], it: ['Jorah parte'] },
+    type: { en: 'Teacher', it: 'Maestro' },
+  },
+  {
+    owner: 'daario-naharis',
+    person: 'tyrion-lannister',
+    unit: 'episode',
+    at: 54,
+    words: { en: 'left Tyrion behind', it: 'ha lasciato Tyrion' },
+    gone: {
+      en: ['will not take Tyrion along', 'new adviser'],
+      it: ['non vuole portare Tyrion', 'nuovo consigliere'],
+    },
+    type: { en: 'Queen’s adviser', it: 'Consigliere della regina' },
+  },
+  {
+    owner: 'strong-belwas',
+    person: 'hizdahr-zo-loraq',
+    unit: 'chapter',
+    at: 342,
+    words: { en: 'shut Hizdahr in a cell', it: 'chiuso Hizdahr in una cella' },
+    type: { en: 'Deposed king', it: 'Re deposto' },
+    goneType: { en: 'King', it: 'Re' },
+  },
+  {
+    owner: 'tyrion-lannister',
+    person: 'missandei',
+    unit: 'episode',
+    at: 60,
+    words: { en: 'sails with the queen', it: 'salpa con la regina' },
+    gone: { en: ['tells Tyrion a joke'], it: ['racconta una barzelletta'] },
+  },
   {
     owner: 'jhogo',
     person: 'daenerys-targaryen',

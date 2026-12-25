@@ -5128,8 +5128,8 @@ const meereen6 = {
     character: 'daenerys-targaryen',
     type: { en: 'Queen and lover', it: 'Regina e amante' },
     summary: {
-      en: 'The queen he loves, back in Meereen. Daario, who led the Dothraki back to Meereen, leads them against the Sons of the Harpy at the queen’s command.',
-      it: 'La regina che ama, tornata a Meereen. Daario, che ha guidato i dothraki fino a Meereen, li guida contro i Figli dell’Arpia per ordine della regina.',
+      en: 'The queen he loves, back in Meereen. Daario, who arrived with her Dothraki, leads them against the Sons of the Harpy at the city gates.',
+      it: 'La regina che ama, tornata a Meereen. Daario, arrivato con i dothraki di lei, li guida contro i Figli dell’Arpia alle porte della città.',
     },
   },
   daaTyrion58: {
@@ -5140,6 +5140,15 @@ const meereen6 = {
       it: 'Tyrion Lannister, il consigliere della regina. Daario non ha voluto portare Tyrion con sé, e ha confidato che Tyrion e Verme Grigio tenessero Meereen mentre lei era lontana.',
     },
   },
+  daaTyrion54: {
+    character: 'tyrion-lannister',
+    type: { en: 'Queen’s adviser', it: 'Consigliere della regina' },
+    summary: {
+      en: 'Tyrion Lannister, the queen’s adviser. Daario left Tyrion behind to hold Meereen with Grey Worm and Missandei.',
+      it: 'Tyrion Lannister, il consigliere della regina. Daario ha lasciato Tyrion a tenere Meereen con Verme Grigio e Missandei.',
+    },
+  },
+
   daaDaenerys60: {
     character: 'daenerys-targaryen',
     type: { en: 'Queen and former lover', it: 'Regina ed ex amante' },
@@ -5220,6 +5229,15 @@ const meereen6 = {
       it: 'Il cavaliere che gli ha insegnato parole della lingua comune, esiliato da Daenerys. Jorah ha ritrovato la regina con Daario, poi è partito a cercare una cura per il suo morbo grigio.',
     },
   },
+  greJorah54: {
+    character: 'jorah-mormont',
+    type: { en: 'Teacher', it: 'Maestro' },
+    summary: {
+      en: 'The knight who taught him words of the Common Tongue, banished by Daenerys. Jorah rode out with Daario to find the queen.',
+      it: 'Il cavaliere che gli ha insegnato alcune parole della lingua comune, bandito da Daenerys. Jorah è partito con Daario per ritrovare la regina.',
+    },
+  },
+
   greMissandei58: {
     character: 'missandei',
     type: { en: 'Beloved', it: 'Amata' },
@@ -5408,8 +5426,8 @@ const meereen6 = {
     character: 'daenerys-targaryen',
     type: { en: 'Enemy', it: 'Nemica' },
     summary: {
-      en: 'The dragon queen, back in Meereen. When he offered to let her leave if she gave up her Unsullied, her interpreter and her dragons, she rode Drogon against the masters’ fleet. At her word Grey Worm cut his throat.',
-      it: 'La regina dei draghi, tornata a Meereen. Quando lui le ha offerto di lasciarla andare se rinunciava agli Immacolati, alla sua interprete e ai draghi, lei ha cavalcato Drogon contro la flotta dei padroni. All’ordine della regina Verme Grigio gli ha tagliato la gola.',
+      en: 'The dragon queen, back in Meereen. When he offered to let her leave if she gave up her Unsullied, her interpreter and her dragons, she rode Drogon against the masters’ fleet. After the battle Grey Worm cut his throat.',
+      it: 'La regina dei draghi, tornata a Meereen. Quando lui le ha offerto di lasciarla andare se rinunciava agli Immacolati, alla sua interprete e ai draghi, lei ha cavalcato Drogon contro la flotta dei padroni. Dopo la battaglia Verme Grigio gli ha tagliato la gola.',
     },
   },
   graGreyWorm59: {
@@ -5975,7 +5993,19 @@ export const season3Relationships = {
         meereen6.greGrazdan54,
         meereen6.greMissandei52,
         meereen5.greDaenerys50,
-        meereen5.greJorah50,
+        meereen6.greJorah54,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 299,
+      source: 'episode',
+      value: [
+        meereen6.greTyrion54,
+        meereen6.greGrazdan54,
+        meereen6.greMissandei52,
+        meereen5.greDaenerys50,
+        meereen6.greJorah58,
       ],
     },
     {
@@ -6301,7 +6331,7 @@ export const season3Relationships = {
       value: [
         meereen6.daaDaenerys54,
         meereen6.daaJorah54,
-        meereen5.daaTyrion50,
+        meereen6.daaTyrion54,
       ],
     },
     {
@@ -6311,7 +6341,7 @@ export const season3Relationships = {
       value: [
         meereen6.daaJorah55,
         meereen6.daaDaenerys54,
-        meereen5.daaTyrion50,
+        meereen6.daaTyrion54,
       ],
     },
     {
@@ -6321,7 +6351,7 @@ export const season3Relationships = {
       value: [
         meereen6.daaDaenerys56,
         meereen6.daaJorah55,
-        meereen5.daaTyrion50,
+        meereen6.daaTyrion54,
       ],
     },
     {

@@ -33325,6 +33325,15 @@ const meereen6 = {
       it: 'L’interprete della regina, che davanti a un bicchiere di vino racconta una barzelletta a Tyrion. Quando arriva la flotta dei padroni, Missandei dice che gli schiavisti sono tornati a riprendersi la loro proprietà.',
     },
   },
+  tyMissandei60: {
+    character: 'missandei',
+    type: { en: 'Queen’s interpreter', it: 'Interprete della regina' },
+    summary: {
+      en: 'The queen’s interpreter, who held Meereen with Tyrion and Grey Worm. Missandei sails with the queen for Westeros.',
+      it: 'L’interprete della regina, che ha tenuto Meereen con Tyrion e Verme Grigio. Missandei salpa con la regina per Westeros.',
+    },
+  },
+
   tyDaenerys58: {
     character: 'daenerys-targaryen',
     type: { en: 'Queen he advises', it: 'Regina che consiglia' },
@@ -43430,7 +43439,7 @@ export const season1Relationships = {
         meereen6.tyDaario60,
         meereen6.tyVarys60,
         meereen6.tyGreyWorm59,
-        meereen6.tyMissandei58,
+        meereen6.tyMissandei60,
       ],
     },
   ],

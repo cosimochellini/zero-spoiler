@@ -9885,6 +9885,15 @@ const meereen6 = {
       it: 'Il marito della regina, che le ha offerto locuste al miele nel palco reale della grande fossa. Le ha mangiate Belwas, che si è sentito male.',
     },
   },
+  belHizdahr342: {
+    character: 'hizdahr-zo-loraq',
+    type: { en: 'Deposed king', it: 'Re deposto' },
+    summary: {
+      en: 'The queen’s husband, who offered her honeyed locusts in the royal box at the great pit. Belwas ate them and fell sick. Barristan has since shut Hizdahr in a cell.',
+      it: 'Il marito della regina, che le ha offerto locuste al miele nel palco reale della grande fossa. Le ha mangiate Belwas, che si è sentito male. Poi Barristan ha chiuso Hizdahr in una cella.',
+    },
+  },
+
   xarDaenerys288: {
     character: 'daenerys-targaryen',
     type: { en: 'Queen', it: 'Regina' },
@@ -11220,6 +11229,18 @@ export const season2Relationships = {
       value: [
         meereen6.belDaenerys324,
         meereen6.belHizdahr324,
+        essos4.belBarristan201,
+        essos4.belIllyrio201,
+        essos4.belOznak201,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 342,
+      source: 'chapter',
+      value: [
+        meereen6.belDaenerys324,
+        meereen6.belHizdahr342,
         essos4.belBarristan201,
         essos4.belIllyrio201,
         essos4.belOznak201,
