@@ -174,7 +174,13 @@
           "https://awoiaf.westeros.org/index.php/Grey_Worm",
           "https://awoiaf.westeros.org/index.php/Daario_Naharis",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_27",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_33",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_40",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_47",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_57",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_66"
         ]
       }
     },
@@ -190,7 +196,10 @@
           "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_3",
           "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_11",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_63",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_1",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_5",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_8"
         ]
       }
     },
@@ -2086,7 +2095,18 @@
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_60",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_66",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_70",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_77"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_77",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_1",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_5",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_8",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_18",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_22",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_27",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_33",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_40",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_47",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_57",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_66"
         ]
       }
     },
@@ -5702,6 +5722,122 @@
           "https://awoiaf.westeros.org/index.php/Robert_Strong"
         ]
       }
+    },
+    "griff": {
+      "sources": [],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_8",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_18",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_22",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_24",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_61"
+        ]
+      }
+    },
+    "haldon": {
+      "sources": [],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_8",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_22",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_24",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_61",
+          "https://awoiaf.westeros.org/index.php/Haldon"
+        ]
+      }
+    },
+    "duck": {
+      "sources": [],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_8",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_24",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_61",
+          "https://awoiaf.westeros.org/index.php/Rolly_Duckfield"
+        ]
+      }
+    },
+    "lemore": {
+      "sources": [],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_22",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_24",
+          "https://awoiaf.westeros.org/index.php/Lemore"
+        ]
+      }
+    },
+    "young-griff": {
+      "sources": [],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_22",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_24",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_61"
+        ]
+      }
+    },
+    "widow-of-the-waterfront": {
+      "sources": [],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_27",
+          "https://awoiaf.westeros.org/index.php/Widow_of_the_waterfront"
+        ]
+      }
+    },
+    "moqorro": {
+      "sources": [],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_33",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_40",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_56",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_63",
+          "https://awoiaf.westeros.org/index.php/Moqorro"
+        ]
+      }
+    },
+    "yezzan-zo-qaggaz": {
+      "sources": [],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_47",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_57",
+          "https://awoiaf.westeros.org/index.php/Yezzan_zo_Qaggaz"
+        ]
+      }
+    },
+    "ben-plumm": {
+      "sources": [],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_57",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_66",
+          "https://awoiaf.westeros.org/index.php/Ben_Plumm"
+        ]
+      }
+    },
+    "harry-strickland": {
+      "sources": [],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_24",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_61",
+          "https://awoiaf.westeros.org/index.php/Harry_Strickland"
+        ]
+      }
     }
   },
   "omitted": {},
@@ -5724,16 +5860,6 @@
     "quentyn-martell": "#1968",
     "tattered-prince": "#1968",
     "skahaz-mo-kandaq": "#1968",
-    "griff": "#1969",
-    "haldon": "#1969",
-    "duck": "#1969",
-    "lemore": "#1969",
-    "young-griff": "#1969",
-    "widow-of-the-waterfront": "#1969",
-    "moqorro": "#1969",
-    "yezzan-zo-qaggaz": "#1969",
-    "ben-plumm": "#1969",
-    "harry-strickland": "#1969",
     "randyll-tarly": "#1971"
   }
 }

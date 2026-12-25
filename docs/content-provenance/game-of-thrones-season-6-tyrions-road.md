@@ -158,6 +158,51 @@ book step's episode only orders it.
 - **Other groups:** Victarion Greyjoy and the Iron Fleet (#1959); Daenerys,
   Meereen and the show's Dothraki (#1955); the places (#1941).
 
+## Relationships (#1969)
+
+The books' alone. 13 owners get stage-6 snapshots: 46 book entries and 125 new
+cards, in English and Italian. The ten records this group filed get their first
+timelines in `records/season-6.relationships.ts`, in a `road` block; Tyrion's,
+Jorah's and Illyrio's book entries sit in a `road6` block of
+`season-1.relationships.ts`. The group's row of `STAGE_6_GROUPS` lists the 13;
+`thronesSeason6RoadRelationships.test.ts` pins every entry at its chapter and
+one before, and holds every card on the group's book pages to its type and words
+for as long as the page shows it.
+
+- **Tyrion**: the prologue (272), which restates his stage-4 cards in the past
+  tense and types Varys "Former master of whisperers", as his role step has
+  since A Feast for Crows (243); then Tyrion I (273), II (277), III (280), V
+  (290), VI (294), VII (299), VIII (305), IX (312), X (319), XI (329) and XII
+  (338). Tyrion IV (286) changes no card.
+- **Jorah**: Tyrion VII (299), where Tyrion names him, IX, X, XI and XII. Tyrion
+  VI (294) keeps him the stranger who seizes Tyrion, so neither page shows the
+  other before 299.
+- **Illyrio**: Tyrion I, II and III (273, 277, 280).
+- **Griff** (280, 290, 294, 296, 333), **Haldon** (280, 294, 296, 333), **Duck**
+  (280, 296, 333), **Lemore** (294, 296), **Young Griff** (296, 333), **the
+  widow of the waterfront** (299), **Moqorro** (305, 312, 328, 335), **Yezzan**
+  (319, 329), **Ben Plumm** (329, 338) and **Harry Strickland** (333).
+
+Ordering: a book entry carries the episode at the same point of the stage, as
+the filing orders its steps above: 55 for Tyrion VII and VIII, which "The Door"
+lists. Tyrion's and Jorah's show sides in season 6 are the Meereen group's
+(#1968); both owners sit in both rows until one branch merges.
+
+- No card names Griff's identity before Tyrion V (290), and none says who the
+  boy is before then. From 290 the cards say what Tyrion has worked out, and
+  from 296 that Griff presents the boy as Prince Aegon; none says it is proven.
+- The dwarf girl stays unnamed, as Penny is pending.
+- Yezzan dies at 332 and keeps the cards of 329. Tyrion's and Jorah's cards on
+  him are typed "Former master" from 329 and "Late master" from 338.
+- Moqorro's cards hold while he is lost at sea (312 to 327); Tyrion's and
+  Jorah's cards on him tell only that the storm swept him overboard. His cards
+  on Victarion match Victarion's own on him (#1968).
+
+Sources: A Wiki of Ice and Fire's synopses of A Dance with Dragons chapters 1,
+5, 8, 18, 22, 24, 27, 33, 40, 47, 56, 57, 61, 63 and 66, and its Haldon, Rolly
+Duckfield, Lemore, Harry Strickland, Ben Plumm, Moqorro, Widow of the waterfront
+and Yezzan zo Qaggaz pages, from the cache; listed unpinned (#1009).
+
 ## Drawings (#1958)
 
 Each record's placeholder bust is replaced by a drawing of its own, in

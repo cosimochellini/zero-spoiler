@@ -26558,6 +26558,504 @@ const road5 = {
 } satisfies Record<string, Relationship>
 
 /**
+ * The sixth stage on Tyrion's road (#1969), the books' alone: A Dance with
+ * Dragons, site chapter 272 + N. Tyrion's and Jorah's show sides in season 6
+ * are the Meereen group's (#1968). A book entry is ordered by the episode at
+ * the same point of the stage, 51 + 10 × (chapter − 272) ÷ 73, rounded down,
+ * as the group's filing orders its steps (#1957): 55 for The Door's Tyrion
+ * VII (299) and VIII (305). Facts from A Wiki of Ice and Fire's synopses of
+ * Chapters 1, 5, 8, 18, 22, 27, 33, 40, 47, 57 and 66, and its Yezzan zo
+ * Qaggaz, Ben Plumm, Widow of the waterfront and Moqorro pages. Each card is
+ * written to hold until the owner's next snapshot that drops it.
+ */
+const road6 = {
+  // Tyrion, the books. The prologue (272) opens the stage in the past
+  // tense: Varys had left the council in A Feast for Crows.
+  tyTywin272: {
+    character: 'tywin-lannister',
+    type: { en: 'Late father', it: 'Defunto padre' },
+    summary: {
+      en: 'His father, who condemned him. On the night of his escape Tyrion found Tywin in the privy and killed him with a crossbow.',
+      it: 'Suo padre, che lo aveva condannato. La notte della fuga Tyrion ha trovato Tywin nella latrina e lo ha ucciso con una balestra.',
+    },
+  },
+  tyShae272: {
+    character: 'shae',
+    type: { en: 'Late lover', it: 'Amante defunta' },
+    summary: {
+      en: 'His lover, who testified against him at his trial. On the night of his escape Tyrion found Shae in Tywin’s bed and strangled her.',
+      it: 'La sua amante, che ha testimoniato contro di lui al processo. La notte della fuga Tyrion ha trovato Shae nel letto di Tywin e l’ha strangolata.',
+    },
+  },
+  tyJaime272: {
+    character: 'jaime-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother, who let Tyrion out of his cell after the sentence and arranged his escape.',
+      it: 'Suo fratello, che dopo la condanna ha fatto uscire Tyrion di cella e ne ha organizzato la fuga.',
+    },
+  },
+  tyVarys272: {
+    character: 'varys',
+    type: { en: 'Former master of whisperers', it: 'Ex maestro dei sussurri' },
+    summary: {
+      en: 'The eunuch who testified against him, then helped Jaime get Tyrion out of King’s Landing on a ship.',
+      it: 'L’eunuco che ha testimoniato contro di lui, e che poi ha aiutato Jaime a portare Tyrion fuori da Approdo del Re su una nave.',
+    },
+  },
+  // Tyrion I (273): Pentos.
+  tyIllyrio273: {
+    character: 'illyrio-mopatis',
+    type: { en: 'Host', it: 'Padrone di casa' },
+    summary: {
+      en: 'The magister of Pentos, into whose house Tyrion was carried in a barrel after crossing the narrow sea. Over dinner Illyrio tells Tyrion that Westeros needs a saviour from across the sea, a dragon with three heads.',
+      it: 'Il magistro di Pentos, nella cui casa Tyrion è stato portato dentro una botte dopo aver attraversato il Mare Stretto. A cena Illyrio dice a Tyrion che Westeros ha bisogno di un salvatore d’oltremare, un drago con tre teste.',
+    },
+  },
+  tyVarys273: {
+    character: 'varys',
+    type: { en: 'Former master of whisperers', it: 'Ex maestro dei sussurri' },
+    summary: {
+      en: 'The eunuch who testified against him, then got Tyrion out of King’s Landing and sent him across the narrow sea to Illyrio.',
+      it: 'L’eunuco che ha testimoniato contro di lui, e che poi ha portato Tyrion fuori da Approdo del Re e lo ha mandato da Illyrio, oltre il Mare Stretto.',
+    },
+  },
+  // Tyrion II (277): Illyrio's litter.
+  tyIllyrio277: {
+    character: 'illyrio-mopatis',
+    type: { en: 'Host', it: 'Padrone di casa' },
+    summary: {
+      en: 'The magister of Pentos, who smuggled Tyrion out of the city in his litter and travelled with him toward the Rhoyne. Illyrio told Tyrion that Tyrion and a sellsword were to meet Daenerys in Volantis, and that the Golden Company would take her side.',
+      it: 'Il magistro di Pentos, che ha fatto uscire Tyrion dalla città nella propria lettiga e ha viaggiato con lui verso il Rhoyne. Illyrio ha detto a Tyrion che Tyrion e un mercenario avrebbero incontrato Daenerys a Volantis, e che la Compagnia Dorata si sarebbe schierata con la regina.',
+    },
+  },
+  tyDaenerys277: {
+    character: 'daenerys-targaryen',
+    type: {
+      en: 'Queen he sets out to join',
+      it: 'Regina che va a raggiungere',
+    },
+    summary: {
+      en: 'Viserys’s sister, who hatched dragons and took Meereen. Illyrio sends Tyrion east to join her, and tells him how meek and fearful she was in Illyrio’s house before her wedding.',
+      it: 'La sorella di Viserys, che ha fatto nascere dei draghi e ha preso Meereen. Illyrio manda Tyrion a est a raggiungerla, e gli racconta quanto lei fosse docile e timorosa in casa di Illyrio prima delle nozze.',
+    },
+  },
+  tyVarys277: {
+    character: 'varys',
+    type: { en: 'Former master of whisperers', it: 'Ex maestro dei sussurri' },
+    summary: {
+      en: 'The eunuch who got Tyrion out of King’s Landing. Illyrio told Tyrion that Illyrio and Varys were once thieves together in Pentos, before the Mad King made Varys his master of whisperers.',
+      it: 'L’eunuco che ha portato Tyrion fuori da Approdo del Re. Illyrio ha raccontato a Tyrion che Illyrio e Varys sono stati ladri insieme a Pentos, prima che il Re Folle facesse di Varys il suo maestro dei sussurri.',
+    },
+  },
+  // Tyrion III (280): to the boat at Ghoyan Drohe.
+  tyGriff280: {
+    character: 'griff',
+    type: { en: 'Leader of the party', it: 'Capo del gruppo' },
+    summary: {
+      en: 'The sellsword who waited on a boat at Ghoyan Drohe and read Illyrio’s letter about Tyrion. Tyrion promised to serve Daenerys, but Griff did not trust him and told him to guard his tongue. Tyrion doubts that Griff is a common sellsword: Griff reads, and knighted Duck himself.',
+      it: 'Il mercenario che aspettava su una barca a Ghoyan Drohe e ha letto la lettera di Illyrio su Tyrion. Tyrion ha promesso di servire Daenerys, ma Griff non si fidava e gli ha detto di tenere a freno la lingua. Tyrion dubita che Griff sia un mercenario qualunque: Griff sa leggere, e ha nominato cavaliere Duck di persona.',
+    },
+  },
+  tyHaldon280: {
+    character: 'haldon',
+    type: { en: 'Halfmaester', it: 'Mezzo maestro' },
+    summary: {
+      en: 'The halfmaester of Griff’s party, who took Tyrion from Illyrio’s litter to the river with Duck. On the way Haldon and Tyrion tested each other’s learning from books.',
+      it: 'Il mezzo maestro del gruppo di Griff, che con Duck ha portato Tyrion dalla lettiga di Illyrio fino al fiume. Lungo la strada Haldon e Tyrion hanno messo alla prova a vicenda ciò che avevano imparato dai libri.',
+    },
+  },
+  tyDuck280: {
+    character: 'duck',
+    type: { en: 'Knight', it: 'Cavaliere' },
+    summary: {
+      en: 'A brawny knight of Griff’s party, who rode with Haldon to fetch Tyrion and told him how Griff had knighted Duck.',
+      it: 'Un cavaliere corpulento del gruppo di Griff, che è andato con Haldon a prendere Tyrion e gli ha raccontato come Griff abbia nominato cavaliere Duck.',
+    },
+  },
+  tyIllyrio280: {
+    character: 'illyrio-mopatis',
+    type: { en: 'Former host', it: 'Ex padrone di casa' },
+    summary: {
+      en: 'The magister of Pentos, who hid Tyrion in his house and carried him toward the Rhoyne, then handed him to Haldon and Duck under a false name.',
+      it: 'Il magistro di Pentos, che ha nascosto Tyrion in casa propria e lo ha portato verso il Rhoyne, per poi affidarlo a Haldon e Duck sotto falso nome.',
+    },
+  },
+  tyDaenerys280: {
+    character: 'daenerys-targaryen',
+    type: {
+      en: 'Queen he swore to serve',
+      it: 'Regina che ha giurato di servire',
+    },
+    summary: {
+      en: 'Viserys’s sister, who hatched dragons and took Meereen. On Griff’s boat Tyrion promised to serve her faithfully, though he asked what would happen if the talk of dragons proved to be a sailor’s tale.',
+      it: 'La sorella di Viserys, che ha fatto nascere dei draghi e ha preso Meereen. Sulla barca di Griff Tyrion ha promesso di servirla fedelmente, pur chiedendo che cosa sarebbe successo se i draghi si fossero rivelati una storia da marinai.',
+    },
+  },
+  // Tyrion V (290): the Sorrows.
+  tyGriff290: {
+    character: 'griff',
+    type: { en: 'Exiled lord', it: 'Lord in esilio' },
+    summary: {
+      en: 'The man leading the boat down the Rhoyne. Tyrion has worked out that Griff is Jon Connington, once Hand to the Mad King, and takes the boy Griff calls his son for Prince Aegon, Rhaegar’s son. In the fog Tyrion lets slip what he knows of the boy and says that he is a Lannister, before stone men attack the boat and one drags Tyrion into the river.',
+      it: 'L’uomo che guida la barca lungo il Rhoyne. Tyrion ha capito che Griff è Jon Connington, un tempo Primo Cavaliere del Re Folle, e che il ragazzo che Griff chiama figlio sarebbe il principe Aegon, figlio di Rhaegar. Nella nebbia Tyrion lascia capire ciò che sa del ragazzo e dice di essere un Lannister, poco prima che degli uomini di pietra assaltino la barca e uno di loro trascini Tyrion nel fiume.',
+    },
+  },
+  // Tyrion VI (294): Selhorys.
+  tyGriff294: {
+    character: 'griff',
+    type: { en: 'Exiled lord', it: 'Lord in esilio' },
+    summary: {
+      en: 'Jon Connington, who goes by Griff and pulled Tyrion out of the river when the stone men attacked. While the boat waits at Selhorys, Griff sends Haldon into the town for news.',
+      it: 'Jon Connington, che si fa chiamare Griff e ha ripescato Tyrion dal fiume durante l’assalto degli uomini di pietra. Mentre la barca è ferma a Selhorys, Griff manda Haldon in città a cercare notizie.',
+    },
+  },
+  tyHaldon294: {
+    character: 'haldon',
+    type: { en: 'Halfmaester', it: 'Mezzo maestro' },
+    summary: {
+      en: 'The halfmaester of Griff’s party, who washed Tyrion with vinegar against greyscale. Haldon took Tyrion into Selhorys for news of Daenerys and let him go off to a brothel, where a stranger seized Tyrion.',
+      it: 'Il mezzo maestro del gruppo di Griff, che ha lavato Tyrion con l’aceto contro il morbo grigio. Haldon ha portato Tyrion a Selhorys per avere notizie di Daenerys e lo ha lasciato andare in un bordello, dove uno sconosciuto ha catturato Tyrion.',
+    },
+  },
+  tyLemore294: {
+    character: 'lemore',
+    type: { en: 'Septa', it: 'Septa' },
+    summary: {
+      en: 'The septa of Griff’s party, who forced the water from Tyrion’s lungs after he was pulled from the river. Tyrion cannot work out who she really is.',
+      it: 'La septa del gruppo di Griff, che ha fatto uscire l’acqua dai polmoni di Tyrion dopo che lui era stato ripescato dal fiume. Tyrion non riesce a capire chi sia davvero.',
+    },
+  },
+  // Tyrion VII (299): Volantis.
+  tyJorah299: {
+    character: 'jorah-mormont',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The man who seized Tyrion in Selhorys, whom Tyrion names in Volantis as Ser Jorah Mormont, once Varys’s informer. Jorah chains Tyrion like a slave and means to take him to Daenerys.',
+      it: 'L’uomo che ha catturato Tyrion a Selhorys, e che a Volantis Tyrion riconosce come ser Jorah Mormont, un tempo informatore di Varys. Jorah incatena Tyrion come uno schiavo e intende portarlo da Daenerys.',
+    },
+  },
+  tyWidow299: {
+    character: 'widow-of-the-waterfront',
+    type: {
+      en: 'Widow who found them a ship',
+      it: 'Vedova che ha trovato loro una nave',
+    },
+    summary: {
+      en: 'A freed slave and a triarch’s widow, who runs his docks from the Merchant’s House. She doubted Jorah’s reasons, but after Tyrion spoke honestly she sent them to a cog bound for Qarth, with a message for Daenerys: the slaves of Volantis are waiting.',
+      it: 'Una schiava liberata, vedova di un triarca, che ne gestisce i moli dalla Casa del Mercante. La vedova dubitava delle ragioni di Jorah, ma dopo che Tyrion le ha parlato con sincerità li ha mandati su una cocca diretta a Qarth, con un messaggio per Daenerys: gli schiavi di Volantis la aspettano.',
+    },
+  },
+  tyYoungGriff299: {
+    character: 'young-griff',
+    type: { en: 'Prince, by his own account', it: 'Principe, a suo dire' },
+    summary: {
+      en: 'The boy who passed as Griff’s son and says he is Rhaegar’s son Aegon, whom Tyrion urged to sail for Westeros. In Volantis Tyrion heard that the Golden Company, the boy’s army, was heading west.',
+      it: 'Il ragazzo che passava per il figlio di Griff e dice di essere Aegon, figlio di Rhaegar, e che Tyrion ha esortato a salpare per Westeros. A Volantis Tyrion ha saputo che la Compagnia Dorata, l’esercito del ragazzo, era diretta a ovest.',
+    },
+  },
+  // Tyrion VIII (305): the Selaesori Qhoran.
+  tyMoqorro305: {
+    character: 'moqorro',
+    type: { en: 'Red priest', it: 'Sacerdote rosso' },
+    summary: {
+      en: 'A red priest sent by the temple of Volantis to Daenerys, who leads the evening prayers on the cog. Moqorro tells Tyrion he has seen dragons in the flames, with Tyrion in their midst.',
+      it: 'Un sacerdote rosso mandato dal tempio di Volantis da Daenerys, che guida le preghiere della sera sulla cocca. Moqorro dice a Tyrion di aver visto nelle fiamme dei draghi, con Tyrion in mezzo a loro.',
+    },
+  },
+  // Tyrion IX (312): the storm.
+  tyMoqorro312: {
+    character: 'moqorro',
+    type: { en: 'Fellow passenger', it: 'Compagno di viaggio' },
+    summary: {
+      en: 'The red priest sent to Daenerys, who saw dragons in the flames with Tyrion in their midst. Moqorro foresaw the storm that would keep the cog from Qarth, and when it struck he was swept overboard.',
+      it: 'Il sacerdote rosso mandato da Daenerys, che ha visto nelle fiamme dei draghi con Tyrion in mezzo a loro. Moqorro aveva previsto la tempesta che avrebbe impedito alla cocca di arrivare a Qarth, e quando è arrivata il sacerdote è finito in mare.',
+    },
+  },
+  tyJorah312: {
+    character: 'jorah-mormont',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The exiled knight taking Tyrion to Daenerys. After the storm cripples the cog, Jorah is the one who sees that the sail coming toward them is a slaver’s.',
+      it: 'Il cavaliere in esilio che porta Tyrion da Daenerys. Dopo che la tempesta ha ridotto la cocca a un relitto, è Jorah ad accorgersi che la vela in arrivo è quella di una nave di schiavisti.',
+    },
+  },
+  // Tyrion X (319): the slave market outside Meereen.
+  tyYezzan319: {
+    character: 'yezzan-zo-qaggaz',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'The immensely fat Wise Master who buys Tyrion and a dwarf girl at the slave market outside Meereen, then Jorah at Tyrion’s urging. Yezzan has the two dwarfs joust for his guests, and wins gold betting on Tyrion at cyvasse.',
+      it: 'L’enorme Saggio Padrone che al mercato degli schiavi davanti a Meereen compra Tyrion e una nana, e poi Jorah su insistenza di Tyrion. Yezzan fa giostrare i due nani per i suoi ospiti, e vince dell’oro scommettendo su Tyrion a cyvasse.',
+    },
+  },
+  tyJorah319: {
+    character: 'jorah-mormont',
+    type: { en: 'Fellow slave', it: 'Compagno di schiavitù' },
+    summary: {
+      en: 'The exiled knight who was taking Tyrion to Daenerys, beaten half to death after fighting the slavers. Tyrion talks Yezzan’s overseer into buying Jorah too.',
+      it: 'Il cavaliere in esilio che portava Tyrion da Daenerys, picchiato quasi a morte dopo essersi battuto con gli schiavisti. Tyrion convince il sorvegliante di Yezzan a comprare anche Jorah.',
+    },
+  },
+  // Tyrion XI (329): out of Yezzan's camp.
+  tyYezzan329: {
+    character: 'yezzan-zo-qaggaz',
+    type: { en: 'Former master', it: 'Ex padrone' },
+    summary: {
+      en: 'The Wise Master who bought Tyrion. While Yezzan lay dying of the bloody flux, Tyrion slipped out of his camp with Jorah and the dwarf girl.',
+      it: 'Il Saggio Padrone che ha comprato Tyrion. Mentre Yezzan era in punto di morte per la dissenteria, Tyrion è sgattaiolato fuori dal campo insieme a Jorah e alla nana.',
+    },
+  },
+  tyBenPlumm329: {
+    character: 'ben-plumm',
+    type: {
+      en: 'Commander who took him in',
+      it: 'Comandante che lo ha accolto',
+    },
+    summary: {
+      en: 'Brown Ben, commander of the Second Sons, who tried to buy Tyrion at the slave market. Tyrion leads Jorah to the company’s tents, speaks of Plumm’s Targaryen blood, and talks Plumm out of taking Tyrion’s head to Cersei for a lordship and into taking them in.',
+      it: 'Ben il Marrone, comandante dei Secondi Figli, che ha cercato di comprare Tyrion al mercato degli schiavi. Tyrion porta Jorah alle tende della compagnia, parla a Plumm del sangue Targaryen di Plumm, e lo convince a non portare la testa di Tyrion a Cersei in cambio di un titolo di lord, ma ad accoglierli.',
+    },
+  },
+  tyJorah329: {
+    character: 'jorah-mormont',
+    type: { en: 'Fellow runaway', it: 'Compagno di fuga' },
+    summary: {
+      en: 'The exiled knight bought with Tyrion by Yezzan. Sent with Tyrion to fetch water, Jorah follows him to the Second Sons, whose commander knows Jorah on sight.',
+      it: 'Il cavaliere in esilio comprato da Yezzan insieme a Tyrion. Mandato con Tyrion a prendere l’acqua, Jorah lo segue fino ai Secondi Figli, il cui comandante riconosce Jorah a prima vista.',
+    },
+  },
+  tyDaenerys329: {
+    character: 'daenerys-targaryen',
+    type: {
+      en: 'Queen he swore to serve',
+      it: 'Regina che ha giurato di servire',
+    },
+    summary: {
+      en: 'Viserys’s sister, whom Tyrion promised Griff to serve. At the well the slaves argue whether she flew off on her dragon or died; Tyrion holds that she lives, since no body was found.',
+      it: 'La sorella di Viserys, che Tyrion ha promesso a Griff di servire. Al pozzo gli schiavi discutono se la regina sia volata via sul suo drago o sia morta; Tyrion sostiene che sia viva, perché il corpo non è stato trovato.',
+    },
+  },
+  // Tyrion XII (338): the Second Sons.
+  tyBenPlumm338: {
+    character: 'ben-plumm',
+    type: { en: 'Commander', it: 'Comandante' },
+    summary: {
+      en: 'Brown Ben, commander of the Second Sons, who took Tyrion into the company. Tyrion signed its register in blood and wrote Plumm a promise of a hundred thousand dragons, land, a castle and a lordship.',
+      it: 'Ben il Marrone, comandante dei Secondi Figli, che ha preso Tyrion nella compagnia. Tyrion ne ha firmato il registro col sangue e ha promesso per iscritto a Plumm centomila dragoni d’oro, delle terre, un castello e un titolo di lord.',
+    },
+  },
+  tyJorah338: {
+    character: 'jorah-mormont',
+    type: { en: 'Fellow sellsword', it: 'Compagno d’arme' },
+    summary: {
+      en: 'The exiled knight who fled Yezzan’s camp with Tyrion and has joined the Second Sons too, in a mismatch of armour. Tyrion and Jorah agree that the company is on the losing side.',
+      it: 'Il cavaliere in esilio che è fuggito con Tyrion dal campo di Yezzan e si è unito anche lui ai Secondi Figli, con un’armatura spaiata. Tyrion e Jorah concordano che la compagnia stia dalla parte di chi perderà.',
+    },
+  },
+  tyYezzan338: {
+    character: 'yezzan-zo-qaggaz',
+    type: { en: 'Late master', it: 'Defunto padrone' },
+    summary: {
+      en: 'The Wise Master who bought Tyrion, and from whose camp Tyrion fled while Yezzan lay dying of the bloody flux.',
+      it: 'Il Saggio Padrone che ha comprato Tyrion, e dal cui campo Tyrion è fuggito mentre Yezzan era in punto di morte per la dissenteria.',
+    },
+  },
+  tyDaenerys338: {
+    character: 'daenerys-targaryen',
+    type: {
+      en: 'Queen he swore to serve',
+      it: 'Regina che ha giurato di servire',
+    },
+    summary: {
+      en: 'Viserys’s sister, whom Tyrion promised Griff to serve. With the Second Sons in Yunkai’s pay against her, Tyrion means to see that the company changes sides again.',
+      it: 'La sorella di Viserys, che Tyrion ha promesso a Griff di servire. Ora che i Secondi Figli combattono per Yunkai contro la regina, Tyrion intende fare in modo che la compagnia cambi di nuovo bandiera.',
+    },
+  },
+  // Jorah, the books: from Tyrion VII (299), where Tyrion names him; at
+  // Tyrion VI (294) he is still the stranger who seizes Tyrion.
+  joTyrion299: {
+    character: 'tyrion-lannister',
+    type: { en: 'Captive', it: 'Prigioniero' },
+    summary: {
+      en: 'The dwarf Jorah seized in a Selhorys brothel and means to take to Daenerys. In Volantis Tyrion names Jorah and says that both of them serve Varys, but Jorah chains Tyrion like a slave.',
+      it: 'Il nano che Jorah ha catturato in un bordello di Selhorys e intende portare da Daenerys. A Volantis Tyrion chiama Jorah per nome e dice che entrambi servono Varys, ma Jorah incatena Tyrion come uno schiavo.',
+    },
+  },
+  joWidow299: {
+    character: 'widow-of-the-waterfront',
+    type: {
+      en: 'Widow who found them a ship',
+      it: 'Vedova che ha trovato loro una nave',
+    },
+    summary: {
+      en: 'A freed slave and a triarch’s widow, whom Jorah brought a gift of gloves and asked for passage to Meereen. She doubted his reasons, but sent Jorah and Tyrion to a cog bound for Qarth, with a message for Daenerys.',
+      it: 'Una schiava liberata, vedova di un triarca, a cui Jorah ha portato in dono dei guanti per chiederle un passaggio fino a Meereen. La vedova dubitava delle ragioni di Jorah, ma ha mandato Jorah e Tyrion su una cocca diretta a Qarth, con un messaggio per Daenerys.',
+    },
+  },
+  joDaenerys299: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen who exiled him', it: 'Regina che lo ha esiliato' },
+    summary: {
+      en: 'The queen he served, who exiled him from Meereen. In Volantis Jorah sought passage to her and told the widow of the waterfront that he meant to serve and defend Daenerys, and die for her if need be.',
+      it: 'La regina che Jorah serviva, e che lo ha esiliato da Meereen. A Volantis Jorah ha cercato un passaggio per raggiungerla e ha detto alla vedova del porto di voler servire e difendere Daenerys, e morire per la regina se necessario.',
+    },
+  },
+  // Tyrion IX (312).
+  joTyrion312: {
+    character: 'tyrion-lannister',
+    type: { en: 'Captive', it: 'Prigioniero' },
+    summary: {
+      en: 'The dwarf Jorah is taking to Daenerys. After the storm cripples their cog, Jorah is the one who sees that the sail coming toward them is a slaver’s.',
+      it: 'Il nano che Jorah sta portando da Daenerys. Dopo che la tempesta ha ridotto la cocca a un relitto, è Jorah ad accorgersi che la vela in arrivo è quella di una nave di schiavisti.',
+    },
+  },
+  joMoqorro312: {
+    character: 'moqorro',
+    type: { en: 'Fellow passenger', it: 'Compagno di viaggio' },
+    summary: {
+      en: 'A red priest sent by the temple of Volantis to Daenerys, who sailed on the same cog until the storm swept him overboard.',
+      it: 'Un sacerdote rosso mandato dal tempio di Volantis da Daenerys, che ha viaggiato sulla stessa cocca finché la tempesta non lo ha trascinato in mare.',
+    },
+  },
+  // Tyrion X (319).
+  joYezzan319: {
+    character: 'yezzan-zo-qaggaz',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'The Wise Master who buys Jorah at the slave market outside Meereen, after Tyrion and a dwarf girl. Jorah had fought the slavers and been beaten until his face could hardly be known.',
+      it: 'Il Saggio Padrone che compra Jorah al mercato degli schiavi davanti a Meereen, dopo Tyrion e una nana. Jorah si era battuto con gli schiavisti ed era stato picchiato fino a diventare quasi irriconoscibile.',
+    },
+  },
+  joTyrion319: {
+    character: 'tyrion-lannister',
+    type: { en: 'Fellow slave', it: 'Compagno di schiavitù' },
+    summary: {
+      en: 'The dwarf Jorah was taking to Daenerys. Sold first to Yezzan, Tyrion talks the master’s overseer into buying Jorah too.',
+      it: 'Il nano che Jorah portava da Daenerys. Venduto per primo a Yezzan, Tyrion convince il sorvegliante del padrone a comprare anche Jorah.',
+    },
+  },
+  // Tyrion XI (329).
+  joYezzan329: {
+    character: 'yezzan-zo-qaggaz',
+    type: { en: 'Former master', it: 'Ex padrone' },
+    summary: {
+      en: 'The Wise Master who bought Jorah. Sent out for water while Yezzan lay dying of the bloody flux, Jorah fled the camp with Tyrion and the dwarf girl.',
+      it: 'Il Saggio Padrone che ha comprato Jorah. Mandato a prendere l’acqua mentre Yezzan era in punto di morte per la dissenteria, Jorah è fuggito dal campo con Tyrion e la nana.',
+    },
+  },
+  joBenPlumm329: {
+    character: 'ben-plumm',
+    type: {
+      en: 'Commander who took him in',
+      it: 'Comandante che lo ha accolto',
+    },
+    summary: {
+      en: 'Brown Ben, commander of the Second Sons, who knows Jorah on sight when Tyrion leads them to the company’s tents, and is talked into taking them in.',
+      it: 'Ben il Marrone, comandante dei Secondi Figli, che riconosce Jorah a prima vista quando Tyrion li porta alle tende della compagnia, e che Tyrion convince ad accoglierli.',
+    },
+  },
+  joTyrion329: {
+    character: 'tyrion-lannister',
+    type: { en: 'Fellow runaway', it: 'Compagno di fuga' },
+    summary: {
+      en: 'The dwarf who leads Jorah away from Yezzan’s camp to the Second Sons and talks Ben Plumm into taking them in.',
+      it: 'Il nano che porta Jorah via dal campo di Yezzan fino ai Secondi Figli e convince Ben Plumm ad accoglierli.',
+    },
+  },
+  // Tyrion XII (338).
+  joBenPlumm338: {
+    character: 'ben-plumm',
+    type: { en: 'Commander', it: 'Comandante' },
+    summary: {
+      en: 'Brown Ben, commander of the Second Sons, sellswords in Yunkai’s pay, who took Jorah and Tyrion into the company. Jorah now serves under Plumm in a mismatch of armour.',
+      it: 'Ben il Marrone, comandante dei Secondi Figli, mercenari al soldo di Yunkai, che ha preso Jorah e Tyrion nella compagnia. Ora Jorah serve agli ordini di Plumm con un’armatura spaiata.',
+    },
+  },
+  joTyrion338: {
+    character: 'tyrion-lannister',
+    type: { en: 'Fellow sellsword', it: 'Compagno d’arme' },
+    summary: {
+      en: 'The dwarf who fled Yezzan’s camp with Jorah and has signed on with the Second Sons too. Jorah and Tyrion agree that the company is on the losing side.',
+      it: 'Il nano che è fuggito con Jorah dal campo di Yezzan e si è arruolato anche lui nei Secondi Figli. Jorah e Tyrion concordano che la compagnia stia dalla parte di chi perderà.',
+    },
+  },
+  joYezzan338: {
+    character: 'yezzan-zo-qaggaz',
+    type: { en: 'Late master', it: 'Defunto padrone' },
+    summary: {
+      en: 'The Wise Master who bought Jorah, and from whose camp Jorah fled while Yezzan lay dying of the bloody flux.',
+      it: 'Il Saggio Padrone che ha comprato Jorah, e dal cui campo Jorah è fuggito mentre Yezzan era in punto di morte per la dissenteria.',
+    },
+  },
+  // Illyrio, the books: Tyrion I (273), II (277) and III (280).
+  ilTyrion273: {
+    character: 'tyrion-lannister',
+    type: { en: 'Guest', it: 'Ospite' },
+    summary: {
+      en: 'The dwarf Varys sent across the narrow sea, carried into Illyrio’s house in a barrel. Over a dinner of mushrooms Illyrio tells Tyrion that Westeros needs a dragon with three heads.',
+      it: 'Il nano che Varys ha mandato oltre il Mare Stretto, portato in casa di Illyrio dentro una botte. Durante una cena a base di funghi Illyrio dice a Tyrion che a Westeros serve un drago con tre teste.',
+    },
+  },
+  ilVarys273: {
+    character: 'varys',
+    type: { en: 'Old friend', it: 'Vecchio amico' },
+    summary: {
+      en: 'The eunuch who got Tyrion out of King’s Landing and sent him to Illyrio’s house in Pentos.',
+      it: 'L’eunuco che ha portato Tyrion fuori da Approdo del Re e lo ha mandato a casa di Illyrio, a Pentos.',
+    },
+  },
+  ilTyrion277: {
+    character: 'tyrion-lannister',
+    type: { en: 'Guest', it: 'Ospite' },
+    summary: {
+      en: 'The dwarf Illyrio smuggles out of Pentos in his litter, travelling with him toward the Rhoyne. Illyrio tells Tyrion that Tyrion and a sellsword are to meet Daenerys in Volantis, and that the Golden Company will take her side.',
+      it: 'Il nano che Illyrio fa uscire da Pentos di nascosto nella propria lettiga, viaggiando con lui verso il Rhoyne. Illyrio dice a Tyrion che Tyrion e un mercenario incontreranno Daenerys a Volantis, e che la Compagnia Dorata si schiererà con la regina.',
+    },
+  },
+  ilVarys277: {
+    character: 'varys',
+    type: { en: 'Old friend', it: 'Vecchio amico' },
+    summary: {
+      en: 'The eunuch who sent Tyrion to Illyrio. Illyrio told Tyrion that Illyrio and Varys were once thieves together in Pentos, before the Mad King made Varys his master of whisperers.',
+      it: 'L’eunuco che ha mandato Tyrion da Illyrio. Illyrio ha raccontato a Tyrion che Illyrio e Varys sono stati ladri insieme a Pentos, prima che il Re Folle facesse di Varys il suo maestro dei sussurri.',
+    },
+  },
+  ilDaenerys277: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Former guest', it: 'Ex ospite' },
+    summary: {
+      en: 'The queen he once kept in his house, then young and fearful. Illyrio told Tyrion that Viserys had promised Illyrio the post of master of coin, and that Illyrio expected Daenerys to come to Volantis.',
+      it: 'La regina che un tempo ospitava in casa sua, allora giovane e timorosa. Illyrio ha raccontato a Tyrion che Viserys aveva promesso a Illyrio la carica di maestro del conio, e che Illyrio si aspettava che Daenerys venisse a Volantis.',
+    },
+  },
+  ilTyrion280: {
+    character: 'tyrion-lannister',
+    type: { en: 'Former guest', it: 'Ex ospite' },
+    summary: {
+      en: 'The dwarf Illyrio hid in his house and carried toward the Rhoyne, then handed to Haldon and Duck under the name Yollo, to go on with Griff to Daenerys.',
+      it: 'Il nano che Illyrio ha nascosto in casa propria e portato verso il Rhoyne, per poi affidarlo a Haldon e Duck con il nome di Yollo, perché proseguisse con Griff fino da Daenerys.',
+    },
+  },
+  ilHaldon280: {
+    character: 'haldon',
+    type: { en: 'Tyrion’s escort', it: 'Scorta di Tyrion' },
+    summary: {
+      en: 'The halfmaester of Griff’s party, who met Illyrio’s litter with Duck, took on Illyrio’s supplies and led Tyrion away to the river.',
+      it: 'Il mezzo maestro del gruppo di Griff, che con Duck è andato incontro alla lettiga di Illyrio, ha caricato le provviste del magistro e ha portato Tyrion verso il fiume.',
+    },
+  },
+  ilDuck280: {
+    character: 'duck',
+    type: { en: 'Tyrion’s escort', it: 'Scorta di Tyrion' },
+    summary: {
+      en: 'A brawny knight who came with Haldon to collect Tyrion and Illyrio’s supplies for Griff.',
+      it: 'Un cavaliere corpulento venuto con Haldon a prendere Tyrion e le provviste di Illyrio per Griff.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * Winterfell (#1862), stage 5: the returning season-1 owners of the group
  * through season 5 (episodes 41–50) and A Feast for Crows (chapters
  * 226–271). The show takes Sansa from the Vale to Winterfell and her
@@ -33648,6 +34146,63 @@ export const season1Relationships = {
         essos4.jorBelwas201,
       ],
     },
+    // Stage 6, the books (#1969): Tyrion VII (299), where Tyrion names him,
+    // to Tyrion XII (338); in Tyrion VI (294) he is still the stranger who
+    // seizes Tyrion. His show side in season 6 is the Meereen group's
+    // (#1968). Ordered as `road6` says.
+    {
+      episode: 55,
+      chapter: 299,
+      source: 'chapter',
+      value: [road6.joTyrion299, road6.joWidow299, road6.joDaenerys299],
+    },
+    {
+      episode: 56,
+      chapter: 312,
+      source: 'chapter',
+      value: [
+        road6.joTyrion312,
+        road6.joMoqorro312,
+        road6.joDaenerys299,
+        road6.joWidow299,
+      ],
+    },
+    {
+      episode: 57,
+      chapter: 319,
+      source: 'chapter',
+      value: [
+        road6.joYezzan319,
+        road6.joTyrion319,
+        road6.joDaenerys299,
+        road6.joMoqorro312,
+        road6.joWidow299,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 329,
+      source: 'chapter',
+      value: [
+        road6.joYezzan329,
+        road6.joBenPlumm329,
+        road6.joTyrion329,
+        road6.joDaenerys299,
+        road6.joMoqorro312,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 338,
+      source: 'chapter',
+      value: [
+        road6.joBenPlumm338,
+        road6.joTyrion338,
+        road6.joYezzan338,
+        road6.joDaenerys299,
+        road6.joMoqorro312,
+      ],
+    },
     // Stage 5 (#1864), the show: "High Sparrow" (43), where he seizes
     // Tyrion, to "Mother's Mercy" (50). Chapters only order these entries
     // (see `road5`); the books' page stays at Daenerys VI (215).
@@ -33823,6 +34378,44 @@ export const season1Relationships = {
         essos4.ilyDaenerys201,
         essos4.ilyBelwas201,
         essos4.ilyBarristan201,
+      ],
+    },
+    // Stage 6, the books (#1969): Tyrion I (273), II (277) and III (280),
+    // ordered as `road6` says.
+    {
+      episode: 51,
+      chapter: 273,
+      source: 'chapter',
+      value: [
+        road6.ilTyrion273,
+        road6.ilVarys273,
+        essos4.ilyDaenerys201,
+        essos4.ilyBelwas201,
+        essos4.ilyBarristan201,
+      ],
+    },
+    {
+      episode: 51,
+      chapter: 277,
+      source: 'chapter',
+      value: [
+        road6.ilTyrion277,
+        road6.ilVarys277,
+        road6.ilDaenerys277,
+        essos4.ilyBelwas201,
+        essos4.ilyBarristan201,
+      ],
+    },
+    {
+      episode: 52,
+      chapter: 280,
+      source: 'chapter',
+      value: [
+        road6.ilTyrion280,
+        road6.ilHaldon280,
+        road6.ilDuck280,
+        road6.ilDaenerys277,
+        road6.ilVarys277,
       ],
     },
   ],
@@ -41004,6 +41597,151 @@ export const season1Relationships = {
         kingsLanding4.tyrShaeStrangled,
         kingsLanding4.tyrJaimeFrees,
         kingsLanding4.tyrVarysShip,
+        kingsLanding4.tyrCerseiHate,
+      ],
+    },
+    // Stage 6, the books (#1969): the prologue (272), Tyrion I (273) to
+    // Tyrion XII (338). His show side in season 6 is the Meereen group's
+    // (#1968). Tyrion IV (286) changes no card. Ordered as `road6` says.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        road6.tyTywin272,
+        road6.tyShae272,
+        road6.tyJaime272,
+        road6.tyVarys272,
+        kingsLanding4.tyrCerseiHate,
+      ],
+    },
+    {
+      episode: 51,
+      chapter: 273,
+      source: 'chapter',
+      value: [
+        road6.tyIllyrio273,
+        road6.tyVarys273,
+        road6.tyTywin272,
+        road6.tyJaime272,
+        kingsLanding4.tyrCerseiHate,
+      ],
+    },
+    {
+      episode: 51,
+      chapter: 277,
+      source: 'chapter',
+      value: [
+        road6.tyIllyrio277,
+        road6.tyDaenerys277,
+        road6.tyVarys277,
+        road6.tyTywin272,
+        kingsLanding4.tyrCerseiHate,
+      ],
+    },
+    {
+      episode: 52,
+      chapter: 280,
+      source: 'chapter',
+      value: [
+        road6.tyGriff280,
+        road6.tyHaldon280,
+        road6.tyDuck280,
+        road6.tyIllyrio280,
+        road6.tyDaenerys280,
+      ],
+    },
+    {
+      episode: 53,
+      chapter: 290,
+      source: 'chapter',
+      value: [
+        road6.tyGriff290,
+        road6.tyHaldon280,
+        road6.tyDuck280,
+        road6.tyIllyrio280,
+        road6.tyDaenerys280,
+      ],
+    },
+    {
+      episode: 54,
+      chapter: 294,
+      source: 'chapter',
+      value: [
+        road6.tyGriff294,
+        road6.tyHaldon294,
+        road6.tyLemore294,
+        road6.tyDaenerys280,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 299,
+      source: 'chapter',
+      value: [
+        road6.tyJorah299,
+        road6.tyWidow299,
+        road6.tyYoungGriff299,
+        road6.tyDaenerys280,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 305,
+      source: 'chapter',
+      value: [
+        road6.tyMoqorro305,
+        road6.tyJorah299,
+        road6.tyDaenerys280,
+        road6.tyWidow299,
+        road6.tyYoungGriff299,
+      ],
+    },
+    {
+      episode: 56,
+      chapter: 312,
+      source: 'chapter',
+      value: [
+        road6.tyMoqorro312,
+        road6.tyJorah312,
+        road6.tyDaenerys280,
+        road6.tyWidow299,
+        road6.tyYoungGriff299,
+      ],
+    },
+    {
+      episode: 57,
+      chapter: 319,
+      source: 'chapter',
+      value: [
+        road6.tyYezzan319,
+        road6.tyJorah319,
+        road6.tyDaenerys280,
+        road6.tyMoqorro312,
+        road6.tyYoungGriff299,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 329,
+      source: 'chapter',
+      value: [
+        road6.tyYezzan329,
+        road6.tyBenPlumm329,
+        road6.tyJorah329,
+        road6.tyDaenerys329,
+        kingsLanding4.tyrCerseiHate,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 338,
+      source: 'chapter',
+      value: [
+        road6.tyBenPlumm338,
+        road6.tyJorah338,
+        road6.tyYezzan338,
+        road6.tyDaenerys338,
         kingsLanding4.tyrCerseiHate,
       ],
     },
