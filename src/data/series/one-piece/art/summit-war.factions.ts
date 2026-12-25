@@ -27,25 +27,28 @@ export const summitWarFactionArt = {
     { d: 'M60 108 L100 108', role: 'soft' },
     { d: 'M100 124 l10 -10 M106 128 l10 -12', role: 'ambient' },
   ],
-  // A studded leather belt, buckled and stood on its edge. Leather and metal
-  // are what the whole crew wears; the belt and its studs are ours.
+  // A leather belt lying open, on it the large round buckle with a four-leaf
+  // clover that fastens Kid's own. Leather is what the whole crew wears; the
+  // studs, the holes and the way it lies are ours.
   'kid-pirates': [
-    { d: 'M18 78 C18 58 142 58 142 78 C142 98 18 98 18 78 Z' },
-    { d: 'M18 78 V124 C18 146 142 146 142 124 V78' },
-    { d: 'M26 78 C26 64 134 64 134 78', role: 'soft' },
-    { d: 'M58 84 H102 V148 H58 Z M66 92 H94 V140 H66 Z', role: 'accent' },
-    { d: 'M80 92 V118 M76 118 H84' },
     {
-      d: `${circle(30, 104, 5)} ${circle(46, 112, 5)} ${circle(114, 112, 5)} ${circle(130, 104, 5)}`,
+      d: 'M66 50 H112 C162 50 162 150 112 150 H26 L10 136 L26 122 H108 C126 122 126 78 108 78 H66',
+    },
+    { d: circle(42, 64, 32), role: 'accent' },
+    { d: circle(42, 64, 25), role: 'soft' },
+    {
+      d: 'M42 64 C28 58 32 44 42 50 C52 44 56 58 42 64 C48 50 62 54 56 64 C62 74 48 78 42 64 C56 70 52 84 42 78 C32 84 28 70 42 64 C36 78 22 74 28 64 C22 54 36 50 42 64 Z',
+      role: 'accent',
     },
     {
-      d: `${circle(30, 124, 5)} ${circle(46, 132, 5)} ${circle(114, 132, 5)} ${circle(130, 124, 5)}`,
+      d: `${circle(88, 64, 5)} ${circle(108, 64, 5)} ${circle(127, 73, 5)} ${circle(136, 90, 5)} ${circle(136, 110, 5)} ${circle(127, 127, 5)} ${circle(108, 136, 5)} ${circle(88, 136, 5)}`,
     },
+    { d: `${circle(32, 136, 2)} ${circle(48, 136, 2)} ${circle(64, 136, 2)}` },
     {
-      d: 'M44 72 l8 -5 M62 70 l8 -6 M84 70 l8 -6 M106 71 l7 -5',
+      d: 'M96 57 l6 -5 M118 146 l7 -6 M96 146 l7 -7 M74 146 l7 -7 M143 104 l5 -6',
       role: 'ambient',
     },
-    shadow(80, 172, 60),
+    shadow(80, 172, 64),
   ],
 
   // The Manchu-style gown the crew wears, laid out from the front: a high
@@ -233,7 +236,6 @@ export const summitWarFactionArt = {
     },
     { d: 'M40 82 L32 58 M20 60 C24 50 40 50 46 58' },
     { d: 'M40 92 C48 104 48 118 40 132', role: 'soft' },
-    { d: circle(28, 102, 3) },
     {
       d: 'M56 122 l8 -8 M70 126 l10 -10 M88 124 l9 -9 M104 120 l8 -8',
       role: 'ambient',
