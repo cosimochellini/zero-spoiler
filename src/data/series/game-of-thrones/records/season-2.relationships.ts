@@ -11941,8 +11941,8 @@ const dorne6 = {
       it: 'Ex cavaliere del suo esercito',
     },
     summary: {
-      en: 'A knight who brought Brienne before Randyll at Maidenpool. Randyll sent Hyle after Brienne, and Hyle has since left Randyll’s service.',
-      it: 'Il cavaliere che a Maidenpool ha portato Brienne davanti a Randyll. Randyll ha mandato Hyle a seguire Brienne, e poi Hyle ha lasciato il servizio di Randyll.',
+      en: 'A knight who brought Brienne before Randyll at Maidenpool. Randyll sent Hyle after Brienne, and has since dismissed Hyle from his service.',
+      it: 'Un cavaliere che a Maidenpool ha portato Brienne davanti a Randyll. Randyll ha mandato Hyle a seguire Brienne, e in seguito ha congedato Hyle dal proprio servizio.',
     },
   },
   raMace240: {

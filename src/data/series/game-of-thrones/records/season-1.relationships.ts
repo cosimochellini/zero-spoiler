@@ -29066,7 +29066,7 @@ const dorne5 = {
   },
   balArys266: {
     character: 'arys-oakheart',
-    type: { en: 'Sworn brother', it: 'Confratello' },
+    type: { en: 'Late sworn brother', it: 'Defunto confratello' },
     summary: {
       en: 'His brother in the Kingsguard, killed in Dorne. Balon has yet to learn of it.',
       it: 'Il confratello della Guardia reale, ucciso a Dorne. Balon non lo sa ancora.',
@@ -36192,6 +36192,15 @@ const dorne6 = {
   // Samwell.
   smJon51: {
     character: 'jon-snow',
+    type: { en: 'Late friend', it: 'Defunto amico' },
+    summary: {
+      en: 'His friend, who as Lord Commander let Sam go to Oldtown to train as a maester. After Sam left, brothers of the Watch stabbed Jon to death at Castle Black.',
+      it: 'Il suo amico, che da Lord Comandante ha lasciato partire Sam per Vecchia Città, a diventare maestro. Dopo la partenza di Sam, alcuni confratelli dei Guardiani hanno pugnalato a morte Jon a Castello Nero.',
+    },
+  },
+  // "Home" (52): Jon lives again.
+  smJon52: {
+    character: 'jon-snow',
     type: { en: 'Friend', it: 'Amico' },
     summary: {
       en: 'His friend, who as Lord Commander let Sam go to Oldtown to train as a maester. After Sam left, brothers of the Watch stabbed Jon at Castle Black.',
@@ -36314,7 +36323,7 @@ const dorne6 = {
   },
   balArys310: {
     character: 'arys-oakheart',
-    type: { en: 'Sworn brother', it: 'Confratello' },
+    type: { en: 'Late sworn brother', it: 'Defunto confratello' },
     summary: {
       en: 'His brother in the Kingsguard, killed in Dorne.',
       it: 'Il confratello della Guardia reale, ucciso a Dorne.',
@@ -44748,6 +44757,19 @@ export const season1Relationships = {
       source: 'episode',
       value: [
         dorne6.smJon51,
+        dorne6.smOlly51,
+        dorne6.smAlliser51,
+        wall5.smGilly50,
+        wall5.smAemon47,
+      ],
+    },
+    // "Home" (52): Jon lives again, so he is no longer late.
+    {
+      episode: 52,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dorne6.smJon52,
         dorne6.smOlly51,
         dorne6.smAlliser51,
         wall5.smGilly50,

@@ -29,6 +29,17 @@ const PINS: RelationshipPin[] = [
     at: 51,
     order: 344,
     words: {
+      en: 'stabbed Jon to death at Castle Black',
+      it: 'hanno pugnalato a morte Jon a Castello Nero',
+    },
+  },
+  {
+    owner: 'samwell-tarly',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 52,
+    order: 344,
+    words: {
       en: 'stabbed Jon at Castle Black',
       it: 'hanno pugnalato Jon a Castello Nero',
     },
@@ -577,6 +588,8 @@ const HELD: HeldRow[] = [
     person: 'jon-snow',
     unit: 'episode',
     at: 51,
+    through: 51,
+    type: { en: 'Late friend', it: 'Defunto amico' },
     gone: {
       en: ['After Sam has gone, Jon’s brothers stab Jon'],
       it: ['Dopo la partenza di Sam, i confratelli pugnalano Jon'],
@@ -976,8 +989,8 @@ const HELD: HeldRow[] = [
       it: 'Ex cavaliere del suo esercito',
     },
     words: {
-      en: 'Hyle has since left Randyll’s service',
-      it: 'poi Hyle ha lasciato il servizio di Randyll',
+      en: 'has since dismissed Hyle from his service',
+      it: 'in seguito ha congedato Hyle dal proprio servizio',
     },
     gone: {
       en: ['who brings Brienne before him'],
@@ -1052,6 +1065,62 @@ const HELD: HeldRow[] = [
       en: 'orders Tyene off the dais',
       it: 'le ordina di scendere dal palco',
     },
+  },
+  // Jon lives again at 52.
+  {
+    owner: 'samwell-tarly',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 52,
+    through: 52,
+    type: { en: 'Friend', it: 'Amico' },
+  },
+  // Arys died at 247: typed as dead on every book page from there.
+  {
+    owner: 'balon-swann',
+    person: 'arys-oakheart',
+    unit: 'chapter',
+    at: 266,
+    through: 309,
+    type: { en: 'Late sworn brother', it: 'Defunto confratello' },
+  },
+  {
+    owner: 'balon-swann',
+    person: 'arys-oakheart',
+    unit: 'chapter',
+    at: 310,
+    type: { en: 'Late sworn brother', it: 'Defunto confratello' },
+  },
+  {
+    owner: 'arianne-martell',
+    person: 'arys-oakheart',
+    unit: 'chapter',
+    at: 247,
+    through: 265,
+    type: { en: 'Late lover', it: 'Defunto amante' },
+  },
+  {
+    owner: 'arianne-martell',
+    person: 'arys-oakheart',
+    unit: 'chapter',
+    at: 266,
+    through: 309,
+    type: { en: 'Late lover', it: 'Defunto amante' },
+  },
+  {
+    owner: 'arianne-martell',
+    person: 'arys-oakheart',
+    unit: 'chapter',
+    at: 310,
+    type: { en: 'Late lover', it: 'Defunto amante' },
+  },
+  {
+    owner: 'gerold-dayne',
+    person: 'arys-oakheart',
+    unit: 'chapter',
+    at: 247,
+    type: { en: 'Late rival knight', it: 'Defunto cavaliere rivale' },
+    words: { en: 'who was wary of Gerold', it: 'che diffidava di Gerold' },
   },
 ]
 

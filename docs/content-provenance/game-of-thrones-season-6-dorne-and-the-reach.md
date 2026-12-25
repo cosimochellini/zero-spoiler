@@ -213,20 +213,20 @@ group's drawing work; `game-of-thrones.json` holds the sources and grades.
 
 ## Relationships (#1971)
 
-Fourteen owners get stage-6 snapshots: 15 show entries and 18 book entries in
-the stage, plus Randyll's four earlier book entries, with 97 new cards. Each
+Fourteen owners get stage-6 snapshots: 16 show entries and 18 book entries in
+the stage, plus Randyll's four earlier book entries, with 98 new cards. Each
 returning owner's cards stay in the module that filed the owner, in a `dorne6`
 block: Sam and Myrcella and Balon (season 1), Gilly and Randyll (season 2),
 Ellaria and Olenna's card on her (season 3), the Martells, Areo, the Sand Snakes
 and Gerold (season 5). The group's row of `STAGE_6_GROUPS` lists the fourteen.
-`thronesSeason6DorneRelationships.test.ts` checks 56 steps in both locales, at
-each pin and one count before. It holds 53 cards' text and type over their whole
+`thronesSeason6DorneRelationships.test.ts` checks 58 steps in both locales, at
+each pin and one count before. It holds 59 cards' text and type over their whole
 range, checks every stale phrase one count before it goes, and keeps the show's
 dead owners on the cards they die with.
 
 | Owner          | Show               | Books                            |
 | -------------- | ------------------ | -------------------------------- |
-| Sam            | 51, 53, 56, 60     | 341                              |
+| Sam            | 51, 52, 53, 56, 60 | 341                              |
 | Gilly          | 53, 56, 60         | 282, 341                         |
 | Randyll        | 56 (opening)       | 96 (opening), 107, 240, 251, 344 |
 | Doran          | 51                 | 310                              |
@@ -250,8 +250,8 @@ entries carry his episode gate, 56.
 - **Randyll's page.** He had no relationships. His book page opens at his gate,
   Catelyn II (96), and his show page at 56. Because his earlier book entries
   fall in stages 2 and 5, `STAGE_2_EARLY` and `STAGE_5_EARLY` list him for
-  #1971, as Dontos is listed for #1434. At Brienne V (251) Hyle, who has left
-  his service, becomes "Former knight of his host".
+  #1971, as Dontos is listed for #1434. At Brienne V (251) Hyle, whom Randyll
+  has dismissed from his service, becomes "Former knight of his host".
 - **The coup (51).** Doran, Areo and Trystane die there in the show. Each gets
   one snapshot at 51 and keeps those cards. The stage-5 cards on the betrothal,
   the pardon and Ellaria's oath are gone from 51 on every Dorne page.
@@ -259,9 +259,10 @@ entries carry his episode gate, 56.
   from 310 on every book page that held them there, and Balon is at Sunspear.
   Cersei is "Queen", no longer "Queen regent", on Balon's page from 310.
 - **Carried cards.** Sam's show cards on Jon, Olly and Alliser are rewritten at
-  51, when the mutiny is past, and again at 53, after the hangings. Gilly's book
-  card on Mance is rewritten at 282, when Stannis condemns him to burn. The card
-  does not say who burns.
+  51, when the mutiny is past (Jon is "Late friend" at 51 and "Friend" again
+  from 52, when he lives again), and again at 53, after the hangings. Gilly's
+  book card on Mance is rewritten at 282, when Stannis condemns him to burn. The
+  card does not say who burns.
 - **Not named.** Melessa, Talla, Dickon and the Citadel's maesters of the show
   are not records, and Trystane is "Doran's son" on book pages. On show pages
   Nymeria and Tyene are "a sister" or "one of the Sand Snakes".

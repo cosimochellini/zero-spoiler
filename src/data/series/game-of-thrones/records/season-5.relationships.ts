@@ -1650,7 +1650,7 @@ const dorne = {
   },
   ariArys247: {
     character: 'arys-oakheart',
-    type: { en: 'Lover', it: 'Amante' },
+    type: { en: 'Late lover', it: 'Defunto amante' },
     summary: {
       en: 'Her lover, who tells Arianne that Tywin is dead. When Areo springs the trap, Arys charges the barge to protect the two princesses, and Areo’s longaxe kills Arys.',
       it: 'L’amante, che dice ad Arianne che Tywin è morto. Quando Areo fa scattare la trappola, Arys carica la chiatta per difendere le due principesse, e l’ascia di Areo uccide Arys.',
@@ -1706,7 +1706,7 @@ const dorne = {
   },
   ariArys266: {
     character: 'arys-oakheart',
-    type: { en: 'Lover', it: 'Amante' },
+    type: { en: 'Late lover', it: 'Defunto amante' },
     summary: {
       en: 'Her lover, killed on the Greenblood. In the tower Arianne thinks of what she lost with Arys.',
       it: 'L’amante, ucciso sul Sangue Verde. Nella torre Arianne pensa a quello che ha perso con Arys.',
@@ -1740,10 +1740,10 @@ const dorne = {
   },
   gerArys247: {
     character: 'arys-oakheart',
-    type: { en: 'Rival knight', it: 'Cavaliere rivale' },
+    type: { en: 'Late rival knight', it: 'Defunto cavaliere rivale' },
     summary: {
-      en: 'Myrcella’s Kingsguard knight, wary of Gerold. Arys dies on the Greenblood, charging Areo’s barge.',
-      it: 'Il cavaliere della Guardia reale di Myrcella, che diffida di Gerold. Arys muore sul Sangue Verde caricando la chiatta di Areo.',
+      en: 'Myrcella’s Kingsguard knight, who was wary of Gerold. Arys died on the Greenblood, charging Areo’s barge.',
+      it: 'Il cavaliere della Guardia reale di Myrcella, che diffidava di Gerold. Arys è morto sul Sangue Verde caricando la chiatta di Areo.',
     },
   },
   gerAreo247: {
@@ -3396,7 +3396,7 @@ const dorne6 = {
   },
   ariArys310: {
     character: 'arys-oakheart',
-    type: { en: 'Lover', it: 'Amante' },
+    type: { en: 'Late lover', it: 'Defunto amante' },
     summary: {
       en: 'Her lover, killed on the Greenblood.',
       it: 'L’amante, ucciso sul Sangue Verde.',
