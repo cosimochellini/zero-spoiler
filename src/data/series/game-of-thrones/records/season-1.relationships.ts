@@ -31076,6 +31076,340 @@ const braavos5 = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Braavos (#1967), stage 6: Arya and Jaqen through season 6 (episodes
+ * 51–60) and A Dance with Dragons (chapters 272–344). The show: Arya begging
+ * blind (51), Jaqen taking her back (52), her sight given back (53), the
+ * actress to kill (55), the actress spared (56), the hunt and her name told
+ * to Jaqen (58), and Lord Walder Frey at the Twins (60). The books: The
+ * Blind Girl (317) and The Ugly Little Girl (336), where the temple's priest
+ * is not Jaqen, so Jaqen's book page gets only an opening at the Dance
+ * prologue (272) that restates its earlier cards in the past tense, as
+ * Arya's does before The Blind Girl. The show's
+ * waif is not a record (the name is never said in its dialogue), so its
+ * cards call her a girl of the temple. A show entry is ordered by the
+ * chapter its episode adapts: 317, The Blind Girl, for "The Red Woman"
+ * (51), "Home" (52) and "Oathbreaker" (53), and 344 for the scenes no Dance
+ * chapter adapts (55 to 60). A book entry is ordered by the episode its
+ * chapter's step pairs with: 53 for The Blind Girl, 49 for The Ugly Little
+ * Girl. Facts from the Game of Thrones Wiki's season-6 episode pages and its
+ * Jaqen H'ghar and Lady Crane pages, and A Wiki of Ice and Fire's Dance
+ * chapters 45 and 64 and its Waif, Kindly man and Brusco pages.
+ */
+const braavos6 = {
+  // The opening of the stage, in the past tense: Arya's book page at the
+  // Dance prologue (272), and Jaqen's on both sides (51, 272).
+  aryDareon272: {
+    character: 'dareon',
+    type: { en: 'Deserter she killed', it: 'Disertore che lei ha ucciso' },
+    summary: {
+      en: 'A black brother who deserted and sang in Braavos. At the black moon Arya told the old priest that Arya of House Stark had cut Dareon’s throat.',
+      it: 'Un confratello dei Guardiani della notte che ha disertato e cantava a Braavos. Alla luna nera Arya ha detto al vecchio sacerdote che Arya della Casa Stark aveva tagliato la gola a Dareon.',
+    },
+  },
+  aryBrusco272: {
+    character: 'brusco',
+    type: { en: 'Former employer', it: 'Ex datore di lavoro' },
+    summary: {
+      en: 'The fishmonger she sold clams for as Cat of the Canals, sleeping in a bed with his daughters and going back to the temple at each black moon.',
+      it: 'Il pescivendolo per cui Arya vendeva vongole come Cat dei Canali, dormendo in un letto con le figlie di Brusco e tornando al tempio a ogni luna nera.',
+    },
+  },
+  aryWaif272: {
+    character: 'waif',
+    type: { en: 'Teacher', it: 'Maestra' },
+    summary: {
+      en: 'At the black moon Arya learned poisons from the waif and heard the waif’s story, a part of it a lie. At the old priest’s word the waif brought Arya warm milk, and the next morning Arya woke blind.',
+      it: 'Alla luna nera Arya ha imparato i veleni dall’Orfana e ha ascoltato la storia dell’Orfana, in parte una bugia. Su ordine del vecchio sacerdote l’Orfana ha portato ad Arya del latte caldo, e la mattina dopo Arya si è svegliata cieca.',
+    },
+  },
+  aryJaqen272: {
+    character: 'jaqen-hghar',
+    type: { en: 'Helper', it: 'Alleato' },
+    summary: {
+      en: 'The man who gave her the coin. When Arya asked the old priest how to change her face as Jaqen did, the priest said that name was unknown to him, and that it takes years of prayer and study.',
+      it: 'L’uomo che le ha dato la moneta. Quando Arya ha chiesto al vecchio sacerdote come cambiare volto come faceva Jaqen, il sacerdote ha detto di non conoscere quel nome, e che servono anni di preghiera e di studio.',
+    },
+  },
+  jaqArya51: {
+    character: 'arya-stark',
+    type: { en: 'Pupil', it: 'Allieva' },
+    summary: {
+      en: 'She killed Meryn Trant, a life that was not hers to take. In the Hall of Faces Arya lost her sight, and now she begs blind in the streets.',
+      it: 'Ha ucciso Meryn Trant, una vita che non spettava a lei. Nella Sala dei Volti Arya ha perso la vista, e ora chiede l’elemosina, cieca, per le strade.',
+    },
+  },
+  jaqArya272: {
+    character: 'arya-stark',
+    type: { en: 'Girl he helped', it: 'Ragazza che lui ha aiutato' },
+    summary: {
+      en: 'The girl who named him as her last death. He repaid the debt the night Harrenhal fell and left her a coin. She showed it to a Braavosi captain with the words Jaqen taught her, and the captain gave her a cabin and passage to Braavos.',
+      it: 'La ragazza che lo ha nominato come ultima morte. Lui ha saldato il debito la notte in cui Harrenhal è caduta e le ha lasciato una moneta. Arya l’ha mostrata a un capitano braavosiano con le parole che Jaqen le aveva insegnato, e il capitano le ha dato una cabina e un passaggio per Braavos.',
+    },
+  },
+  jaqRobett272: {
+    character: 'robett-glover',
+    type: { en: 'Prisoner he freed', it: 'Prigioniero che lui ha liberato' },
+    summary: {
+      en: 'The northern lord in the cells beneath one of the towers. Jaqen brought Robett the kettles and freed him.',
+      it: 'Il lord del Nord che stava nelle celle sotto una delle torri. Jaqen gli ha portato i paioli e lo ha liberato.',
+    },
+  },
+  jaqRorge272: {
+    character: 'rorge',
+    type: { en: 'Late companion', it: 'Defunto compagno' },
+    summary: {
+      en: 'The noseless man who carried a kettle of soup and unlocked the cell door. Rorge has since been killed.',
+      it: 'L’uomo senza naso che portò un paiolo di brodo e aprì la porta della cella. Rorge è stato poi ucciso.',
+    },
+  },
+  jaqBiter272: {
+    character: 'biter',
+    type: { en: 'Late companion', it: 'Defunto compagno' },
+    summary: {
+      en: 'The mute man who carried two kettles of soup at once. Biter has since been killed.',
+      it: 'L’uomo muto che portò due paioli di brodo alla volta. Biter è stato poi ucciso.',
+    },
+  },
+  // Arya Stark, the show: "The Red Woman" (51) to "The Winds of Winter"
+  // (60).
+  aryMeryn51: {
+    character: 'meryn-trant',
+    type: { en: 'Man she killed', it: 'Uomo che lei ha ucciso' },
+    summary: {
+      en: 'Once a knight of the Kingsguard and a name on her list. Wearing another girl’s face, Arya cut Meryn’s throat in a Braavos brothel.',
+      it: 'Un tempo cavaliere della Guardia reale e nome della lista di Arya. Con il volto di un’altra ragazza, Arya ha tagliato la gola a Meryn in un bordello di Braavos.',
+    },
+  },
+  arySyrio51: {
+    character: 'syrio-forel',
+    type: { en: 'Teacher', it: 'Maestro' },
+    summary: {
+      en: 'Her sword master. Before she cut Meryn Trant’s throat, Arya reminded Meryn that he killed Syrio.',
+      it: 'Il maestro di spada di Arya. Prima di tagliare la gola a Meryn Trant, Arya ha rinfacciato a Meryn la morte di Syrio.',
+    },
+  },
+  aryJaqen51: {
+    character: 'jaqen-hghar',
+    type: { en: 'Teacher in the temple', it: 'Maestro del tempio' },
+    summary: {
+      en: 'Jaqen told her that Meryn’s life was not hers to take. In the Hall of Faces she lost her sight, and now she begs blind in the streets of Braavos.',
+      it: 'Jaqen le ha detto che la vita di Meryn non spettava a lei. Nella Sala dei Volti Arya ha perso la vista, e ora chiede l’elemosina, cieca, per le strade di Braavos.',
+    },
+  },
+  aryJaqen52: {
+    character: 'jaqen-hghar',
+    type: { en: 'Teacher in the temple', it: 'Maestro del tempio' },
+    summary: {
+      en: 'Jaqen comes to her as she begs blind in the streets. He offers her a roof, food and her sight if she says her name. Each time Arya says she has no name, so Jaqen takes her back into the temple.',
+      it: 'Jaqen la raggiunge mentre chiede l’elemosina, cieca, per le strade. Le offre un tetto, cibo e la vista se dirà come si chiama. Ogni volta Arya risponde di non avere nome, così Jaqen la riporta al tempio.',
+    },
+  },
+  aryJaqen53: {
+    character: 'jaqen-hghar',
+    type: { en: 'Teacher in the temple', it: 'Maestro del tempio' },
+    summary: {
+      en: 'In the temple Arya learns to fight blind. Jaqen offers her water from the temple’s well, which others have died drinking. Arya drinks it, sees again, and tells Jaqen she is no one.',
+      it: 'Nel tempio Arya impara a combattere da cieca. Jaqen le offre l’acqua della fonte del tempio, un’acqua che ha ucciso altri prima di lei. Arya la beve, torna a vedere e dice a Jaqen di essere nessuno.',
+    },
+  },
+  arySandor53: {
+    character: 'sandor-clegane',
+    type: { en: 'Man she left to die', it: 'Uomo lasciato a morire' },
+    summary: {
+      en: 'Asked in the temple about the Hound, Arya admitted that she had wanted him dead, but had left him to die instead of killing him.',
+      it: 'Interrogata nel tempio sul Mastino, Arya ha ammesso di averlo voluto morto, ma di averlo lasciato a morire invece di ucciderlo.',
+    },
+  },
+  aryJaqen55: {
+    character: 'jaqen-hghar',
+    type: { en: 'Teacher in the temple', it: 'Maestro del tempio' },
+    summary: {
+      en: 'Jaqen tells her that the first Faceless Men were slaves in Valyria. He gives her a vial of poison and an actress to kill, and stops Arya when she wonders who paid for the death.',
+      it: 'Jaqen le racconta che i primi Uomini senza volto erano schiavi a Valyria. Le dà una fiala di veleno e un’attrice da uccidere, e zittisce Arya quando lei si chiede chi abbia pagato per quella morte.',
+    },
+  },
+  aryLadyCrane55: {
+    character: 'lady-crane',
+    type: { en: 'Target', it: 'Bersaglio' },
+    summary: {
+      en: 'An actress who plays Cersei in a play about the court of King’s Landing. Jaqen gives Arya the task of killing Lady Crane, and Arya means to poison the rum that no one else in the company drinks.',
+      it: 'Un’attrice che interpreta Cersei in uno spettacolo sulla corte di Approdo del Re. Jaqen affida ad Arya il compito di uccidere Lady Crane, e Arya vuole avvelenare il rum che nessun altro della compagnia beve.',
+    },
+  },
+  aryJaqen56: {
+    character: 'jaqen-hghar',
+    type: { en: 'Teacher she left', it: 'Maestro che lei ha lasciato' },
+    summary: {
+      en: 'Arya spared the actress Jaqen sent her to kill, took Needle back and hid. Jaqen lets a girl of the temple go after Arya, as long as Arya does not suffer.',
+      it: 'Arya ha risparmiato l’attrice che Jaqen le aveva ordinato di uccidere, ha ripreso Ago e si è nascosta. Jaqen permette a una ragazza del tempio di dare la caccia ad Arya, purché Arya non soffra.',
+    },
+  },
+  aryLadyCrane56: {
+    character: 'lady-crane',
+    type: { en: 'Actress she spared', it: 'Attrice che lei ha risparmiato' },
+    summary: {
+      en: 'The actress Arya was sent to kill. Arya poisoned Lady Crane’s rum, then talked with the actress backstage. As Lady Crane was about to drink, Arya knocked the rum from Lady Crane’s hand and warned her about another actress.',
+      it: 'L’attrice che Arya doveva uccidere. Arya ha avvelenato il rum di Lady Crane, poi ha parlato con l’attrice dietro le quinte. Mentre Lady Crane stava per bere, Arya le ha fatto cadere il rum di mano e l’ha messa in guardia da un’altra attrice.',
+    },
+  },
+  aryJaqen58: {
+    character: 'jaqen-hghar',
+    type: { en: 'Former teacher', it: 'Ex maestro' },
+    summary: {
+      en: 'Jaqen sent a girl of the temple to kill Arya. Arya killed that girl in the dark, and Jaqen found the girl’s face in the Hall of Faces. Jaqen told Arya she was no one at last. Arya answered that she was Arya Stark of Winterfell, going home.',
+      it: 'Jaqen ha mandato una ragazza del tempio a uccidere Arya. Arya ha ucciso quella ragazza al buio, e Jaqen ha trovato il volto della ragazza nella Sala dei Volti. Jaqen ha detto ad Arya che finalmente era nessuno. Arya ha risposto di essere Arya Stark di Grande Inverno, e di tornare a casa.',
+    },
+  },
+  aryLadyCrane58: {
+    character: 'lady-crane',
+    type: { en: 'Late protector', it: 'Protettrice defunta' },
+    summary: {
+      en: 'The actress Arya spared. When Arya came to her wounded, Lady Crane tended the wounds and asked Arya to come with the company to Pentos. The next morning the girl of the temple who was hunting Arya killed Lady Crane.',
+      it: 'L’attrice che Arya ha risparmiato. Quando Arya è arrivata da lei ferita, Lady Crane ha medicato le ferite di Arya e le ha chiesto di partire con la compagnia per Pentos. La mattina dopo la ragazza del tempio che dava la caccia ad Arya ha ucciso Lady Crane.',
+    },
+  },
+  aryWalder60: {
+    character: 'walder-frey',
+    type: { en: 'Man she killed', it: 'Uomo che lei ha ucciso' },
+    summary: {
+      en: 'The man who had Robb and Catelyn killed at the Red Wedding. Disguised as a serving girl at the Twins, Arya served Walder a pie made from two of his sons, then showed him her own face and cut his throat.',
+      it: 'L’uomo che ha fatto uccidere Robb e Catelyn alle Nozze Rosse. Travestita da serva alle Torri Gemelle, Arya ha servito a Walder un pasticcio fatto con due dei figli di Walder, poi gli ha mostrato il proprio volto e gli ha tagliato la gola.',
+    },
+  },
+  // Arya Stark, the books: The Blind Girl (317) and The Ugly Little Girl
+  // (336).
+  aryWaif317: {
+    character: 'waif',
+    type: { en: 'Teacher', it: 'Maestra' },
+    summary: {
+      en: 'Each night the waif brought Arya the milk that kept Arya blind, and trained Arya to fight with a staff and to hear a lie in a voice. The waif dressed Arya as a blind beggar for the streets, until Arya could see again.',
+      it: 'Ogni sera l’Orfana portava ad Arya il latte che teneva Arya cieca, e addestrava Arya a combattere con un bastone e a sentire una bugia nella voce. L’Orfana travestiva Arya da mendicante cieca per le strade, finché Arya non è tornata a vedere.',
+    },
+  },
+  aryBrusco317: {
+    character: 'brusco',
+    type: { en: 'Former employer', it: 'Ex datore di lavoro' },
+    summary: {
+      en: 'The fishmonger she sold clams for as Cat of the Canals, sleeping in a bed with his daughters, until she was blinded in the House of Black and White.',
+      it: 'Il pescivendolo per cui Arya vendeva vongole come Cat dei Canali, dormendo in un letto con le figlie di Brusco, finché non è stata resa cieca alla Casa del Bianco e del Nero.',
+    },
+  },
+  aryDareon317: {
+    character: 'dareon',
+    type: { en: 'Deserter she killed', it: 'Disertore che lei ha ucciso' },
+    summary: {
+      en: 'A black brother who deserted and sang in Braavos. Arya cut Dareon’s throat, and the old priest told her that the servants of the temple do not judge who should die.',
+      it: 'Un confratello dei Guardiani della notte che ha disertato e cantava a Braavos. Arya ha tagliato la gola a Dareon, e il vecchio sacerdote le ha detto che i servitori del tempio non decidono chi deve morire.',
+    },
+  },
+  aryCatelyn317: {
+    character: 'catelyn-stark',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'Her mother, who was inside the castle at the Twins for the wedding. The Hound told Arya that Catelyn was already dead.',
+      it: 'Sua madre, che era dentro il castello alle Torri Gemelle per le nozze. Il Mastino ha detto ad Arya che Catelyn era già morta.',
+    },
+  },
+  aryWaif336: {
+    character: 'waif',
+    type: { en: 'Teacher', it: 'Maestra' },
+    summary: {
+      en: 'The waif helped Arya make the poison for a man the temple wanted dead, and helped the old priest give Arya a new face in a chamber under the temple.',
+      it: 'L’Orfana ha aiutato Arya a preparare il veleno per un uomo che il tempio voleva morto, e ha aiutato il vecchio sacerdote a dare ad Arya un volto nuovo in una sala sotto il tempio.',
+    },
+  },
+  aryBrusco336: {
+    character: 'brusco',
+    type: { en: 'Former employer', it: 'Ex datore di lavoro' },
+    summary: {
+      en: 'The fishmonger Arya went back to as Cat of the Canals, as if she had never been away, to watch the man she was to kill.',
+      it: 'Il pescivendolo da cui Arya è tornata come Cat dei Canali, come se non se ne fosse mai andata, per osservare l’uomo che doveva uccidere.',
+    },
+  },
+  // Jaqen H'ghar, the show: "Home" (52) to "No One" (58).
+  jaqArya52: {
+    character: 'arya-stark',
+    type: { en: 'Pupil', it: 'Allieva' },
+    summary: {
+      en: 'The girl he took in, found begging blind in the streets. He offers her a roof, food and her sight if she says her name. Each time Arya says she has no name, so Jaqen takes her back into the temple.',
+      it: 'La ragazza che lui ha accolto, trovata cieca a chiedere l’elemosina per le strade. Jaqen le offre un tetto, cibo e la vista se dirà come si chiama. Ogni volta Arya risponde di non avere nome, così Jaqen la riporta al tempio.',
+    },
+  },
+  jaqGendry51: {
+    character: 'gendry',
+    type: { en: 'Friend of Arya', it: 'Amico di Arya' },
+    summary: {
+      en: 'One of the friends he let out through the gate. The guards were already dead.',
+      it: 'Uno degli amici che ha fatto uscire dal cancello. Le guardie erano già morte.',
+    },
+  },
+  jaqHotPie51: {
+    character: 'hot-pie',
+    type: { en: 'Friend of Arya', it: 'Amico di Arya' },
+    summary: {
+      en: 'One of the friends he let out through the gate. The guards were already dead.',
+      it: 'Uno degli amici che ha fatto uscire dal cancello. Le guardie erano già morte.',
+    },
+  },
+  jaqArya53: {
+    character: 'arya-stark',
+    type: { en: 'Pupil', it: 'Allieva' },
+    summary: {
+      en: 'She learns to fight blind in the temple. He gives her water from the temple’s well, which others have died drinking. Arya drinks it, sees again, and says she is no one.',
+      it: 'Impara a combattere da cieca nel tempio. Jaqen le dà l’acqua della fonte del tempio, un’acqua che ha ucciso altri prima di lei. Arya la beve, torna a vedere e dice di essere nessuno.',
+    },
+  },
+  jaqArya55: {
+    character: 'arya-stark',
+    type: { en: 'Pupil', it: 'Allieva' },
+    summary: {
+      en: 'He tells her the first Faceless Men were slaves in Valyria, and gives her a vial of poison and an actress to kill. When Arya wonders who paid for the death, Jaqen reminds her that a servant does not ask.',
+      it: 'Le racconta che i primi Uomini senza volto erano schiavi a Valyria, e le dà una fiala di veleno e un’attrice da uccidere. Quando Arya si chiede chi abbia pagato per quella morte, Jaqen le ricorda che chi serve non fa domande.',
+    },
+  },
+  jaqLadyCrane55: {
+    character: 'lady-crane',
+    type: { en: 'Target', it: 'Bersaglio' },
+    summary: {
+      en: 'An actress in a company of players. Jaqen gives Arya a vial of poison and the task of killing Lady Crane.',
+      it: 'Un’attrice di una compagnia teatrale. Jaqen dà ad Arya una fiala di veleno e il compito di uccidere Lady Crane.',
+    },
+  },
+  jaqArya56: {
+    character: 'arya-stark',
+    type: { en: 'Runaway pupil', it: 'Allieva fuggita' },
+    summary: {
+      en: 'Arya poisoned the actress’s rum, then knocked the cup from the actress’s hand. Told of it by a girl of the temple, Jaqen lets that girl kill Arya, as long as Arya does not suffer.',
+      it: 'Arya ha avvelenato il rum dell’attrice, poi ha fatto cadere il bicchiere di mano all’attrice. Saputolo da una ragazza del tempio, Jaqen permette a quella ragazza di uccidere Arya, purché Arya non soffra.',
+    },
+  },
+  jaqLadyCrane56: {
+    character: 'lady-crane',
+    type: { en: 'Actress Arya spared', it: 'Attrice risparmiata da Arya' },
+    summary: {
+      en: 'The actress Jaqen gave Arya to kill. Arya poisoned Lady Crane’s rum, then knocked it from Lady Crane’s hand before the actress could drink it.',
+      it: 'L’attrice che Jaqen ha affidato ad Arya da uccidere. Arya ha avvelenato il rum di Lady Crane, poi lo ha fatto cadere di mano a Lady Crane prima che l’attrice potesse berlo.',
+    },
+  },
+  jaqArya58: {
+    character: 'arya-stark',
+    type: { en: 'Former pupil', it: 'Ex allieva' },
+    summary: {
+      en: 'He sent a girl of the temple to kill Arya, but Arya killed that girl in the dark, and Jaqen found the girl’s face in the Hall of Faces. Jaqen told Arya she was no one at last. Arya answered that she was Arya Stark of Winterfell, going home, and Jaqen let her go.',
+      it: 'Ha mandato una ragazza del tempio a uccidere Arya, ma Arya ha ucciso quella ragazza al buio, e Jaqen ha trovato il volto della ragazza nella Sala dei Volti. Jaqen ha detto ad Arya che finalmente era nessuno. Arya ha risposto di essere Arya Stark di Grande Inverno, e di tornare a casa, e Jaqen l’ha lasciata andare.',
+    },
+  },
+  jaqLadyCrane58: {
+    character: 'lady-crane',
+    type: { en: 'Actress Arya spared', it: 'Attrice risparmiata da Arya' },
+    summary: {
+      en: 'The actress Jaqen gave Arya to kill, and whom Arya spared. Jaqen sent a girl of the temple after Arya, and that girl killed Lady Crane in the actress’s rooms.',
+      it: 'L’attrice che Jaqen ha affidato ad Arya da uccidere, e che Arya ha risparmiato. La ragazza del tempio mandata da Jaqen a cercare Arya ha ucciso Lady Crane nelle stanze dell’attrice.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * Stage 5, Meereen (#1863): Daenerys's rule of the city, the Sons of the
  * Harpy, Hizdahr, Barristan's death, the great pit and Drogon, all in the
  * show (episodes 41-50). A Feast for Crows has no Daenerys chapter: the books
@@ -38652,6 +38986,133 @@ export const season1Relationships = {
         braavos5.aryWaif260,
         braavos5.aryJaqen248,
         brotherhood3.aryCatelyn196,
+      ],
+    },
+    // Stage 6 (#1967). The show: begging blind (51), Jaqen's return (52),
+    // her sight (53), the actress (55, 56), the hunt and her name (58), and
+    // the Twins (60). Meryn and Syrio leave the page at 55, the Hound at 60.
+    {
+      episode: 51,
+      chapter: 317,
+      source: 'episode',
+      value: [
+        braavos6.aryJaqen51,
+        braavos6.aryMeryn51,
+        braavos6.arySyrio51,
+        brotherhood3.aryRobb30,
+        brotherhood3.aryCatelyn30,
+      ],
+    },
+    {
+      episode: 52,
+      chapter: 317,
+      source: 'episode',
+      value: [
+        braavos6.aryJaqen52,
+        braavos6.aryMeryn51,
+        braavos6.arySyrio51,
+        brotherhood3.aryRobb30,
+        brotherhood3.aryCatelyn30,
+      ],
+    },
+    {
+      episode: 53,
+      chapter: 317,
+      source: 'episode',
+      value: [
+        braavos6.aryJaqen53,
+        braavos6.arySandor53,
+        braavos6.aryMeryn51,
+        brotherhood3.aryRobb30,
+        brotherhood3.aryCatelyn30,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        braavos6.aryLadyCrane55,
+        braavos6.aryJaqen55,
+        braavos6.arySandor53,
+        brotherhood3.aryRobb30,
+        brotherhood3.aryCatelyn30,
+      ],
+    },
+    {
+      episode: 56,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        braavos6.aryLadyCrane56,
+        braavos6.aryJaqen56,
+        braavos6.arySandor53,
+        brotherhood3.aryRobb30,
+        brotherhood3.aryCatelyn30,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        braavos6.aryJaqen58,
+        braavos6.aryLadyCrane58,
+        braavos6.arySandor53,
+        brotherhood3.aryRobb30,
+        brotherhood3.aryCatelyn30,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        braavos6.aryWalder60,
+        braavos6.aryJaqen58,
+        braavos6.aryLadyCrane58,
+        brotherhood3.aryRobb30,
+        brotherhood3.aryCatelyn30,
+      ],
+    },
+    // The books: an opening at the Dance prologue (272), ordered at 51,
+    // that restates the stage-5 cards in the past tense; The Blind Girl
+    // (317), ordered at 53 with her sight; and The Ugly Little Girl (336),
+    // ordered at 49 with her acolyte's step.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        braavos6.aryDareon272,
+        braavos6.aryBrusco272,
+        braavos6.aryWaif272,
+        braavos6.aryJaqen272,
+        braavos6.aryCatelyn317,
+      ],
+    },
+    {
+      episode: 53,
+      chapter: 317,
+      source: 'chapter',
+      value: [
+        braavos6.aryWaif317,
+        braavos6.aryBrusco317,
+        braavos6.aryDareon317,
+        braavos6.aryJaqen272,
+        braavos6.aryCatelyn317,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 336,
+      source: 'chapter',
+      value: [
+        braavos6.aryWaif336,
+        braavos6.aryBrusco336,
+        braavos6.aryDareon317,
+        braavos6.aryJaqen272,
+        braavos6.aryCatelyn317,
       ],
     },
   ],
@@ -51343,6 +51804,74 @@ export const season1Relationships = {
       chapter: 260,
       source: 'episode',
       value: [braavos5.jaqArya50, riverlands2.jaqGendry, riverlands2.jaqHotPie],
+    },
+    // Stage 6 (#1967), the show's alone: an opening at "The Red Woman"
+    // (51), which restates the stage-5 cards in the past tense, then
+    // "Home" (52) to "No One" (58).
+    {
+      episode: 51,
+      chapter: 317,
+      source: 'episode',
+      value: [braavos6.jaqArya51, braavos6.jaqGendry51, braavos6.jaqHotPie51],
+    },
+    {
+      episode: 52,
+      chapter: 317,
+      source: 'episode',
+      value: [braavos6.jaqArya52, braavos6.jaqGendry51, braavos6.jaqHotPie51],
+    },
+    {
+      episode: 53,
+      chapter: 317,
+      source: 'episode',
+      value: [braavos6.jaqArya53, braavos6.jaqGendry51, braavos6.jaqHotPie51],
+    },
+    {
+      episode: 55,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        braavos6.jaqArya55,
+        braavos6.jaqLadyCrane55,
+        braavos6.jaqGendry51,
+        braavos6.jaqHotPie51,
+      ],
+    },
+    {
+      episode: 56,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        braavos6.jaqArya56,
+        braavos6.jaqLadyCrane56,
+        braavos6.jaqGendry51,
+        braavos6.jaqHotPie51,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        braavos6.jaqArya58,
+        braavos6.jaqLadyCrane58,
+        braavos6.jaqGendry51,
+        braavos6.jaqHotPie51,
+      ],
+    },
+    // The books: an opening at the Dance prologue (272), ordered at 51.
+    // Jaqen is in no Dance chapter, so the opening restates his stage-4
+    // and stage-5 cards in the past tense, with Rorge and Biter dead.
+    {
+      episode: 51,
+      chapter: 272,
+      source: 'chapter',
+      value: [
+        braavos6.jaqArya272,
+        braavos6.jaqRobett272,
+        braavos6.jaqRorge272,
+        braavos6.jaqBiter272,
+      ],
     },
   ],
   // Books only (#1457).
