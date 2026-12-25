@@ -37,8 +37,6 @@ const TOLD_LATER: Record<string, Told[]> = {
     ['vergo', 673],
     ['baby-5', 692],
     ['momonosuke', 694],
-    // First called the tactician; 704 tells only his kingdom.
-    ['dagama', 706],
     ['ideo', 799],
     // In the Musketeers' ranks in the flashback of Jack's attack.
     ['wanda', 809],

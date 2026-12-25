@@ -29,25 +29,6 @@ type Field = 'affiliation' | 'role'
 
 const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
   [
-    'trafalgar-law',
-    'affiliation',
-    [
-      [392, 498, 'Pirati Heart, capitano', 'Heart Pirates, captain'],
-      [
-        584,
-        659,
-        'Flotta dei Sette; Pirati Heart, capitano',
-        'Seven Warlords; Heart Pirates, captain',
-      ],
-      [
-        643,
-        713,
-        'Ex membro della Flotta dei Sette; Pirati Heart',
-        'Former Warlord; Heart Pirates',
-      ],
-    ],
-  ],
-  [
     'boa-hancock',
     'affiliation',
     [

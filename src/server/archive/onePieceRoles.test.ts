@@ -981,7 +981,7 @@ const ROLES: { changes: Change[]; id: string }[] = [
           'Young man of the Chinjao family',
         ),
         to: role(
-          'Tredicesimo capo della Flotta Happo',
+          'Tredicesimo capo del Naviglio degli Otto Tesori',
           'Thirteenth leader of the Happo Navy',
         ),
       },
@@ -995,8 +995,8 @@ const ROLES: { changes: Change[]; id: string }[] = [
         chapter: 800,
         from: role('Mercenario gigante', 'Giant mercenary'),
         to: role(
-          'Capitano dei Nuovi Pirati Giganti Guerrieri',
-          'Captain of the New Giant Warrior Pirates',
+          'Capitano di una nave della Megaflotta di Cappello di Paglia',
+          'Captain of a ship of the Straw Hat Grand Fleet',
         ),
       },
     ],

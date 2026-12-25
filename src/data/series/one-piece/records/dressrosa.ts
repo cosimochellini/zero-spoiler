@@ -177,7 +177,8 @@ export const dressrosa: OnePieceSaga = {
       // it as a short name.
       shortNames: {
         add: [
-          { episode: 768, chapter: 817, name: { it: 'Kozuki', en: 'Kozuki' } },
+          // Kin'emon names the family before he tells whose heir the boy is.
+          { episode: 767, chapter: 816, name: { it: 'Kozuki', en: 'Kozuki' } },
         ],
       },
       summary: {
@@ -276,6 +277,11 @@ export const dressrosa: OnePieceSaga = {
       revealedAtEpisode: 659,
       revealedAtChapter: 727,
       name: { it: 'Riku Dold III', en: 'Riku Doldo III' },
+      // He says his name in the dungeon one chapter before the record opens.
+      shortNames: {
+        add: [{ episode: 658, chapter: 726, name: { it: 'Riku', en: 'Riku' } }],
+        drop: ['Riku'],
+      },
       summary: {
         it: 'Il vecchio re di Dressrosa, cacciato dal trono dieci anni fa, che ora gira per il colosseo con la barba lunga e un altro nome.',
         en: 'The old king of Dressrosa, driven from his throne ten years ago, who now walks the colosseum long-bearded and under another name.',
@@ -3373,6 +3379,14 @@ export const dressrosa: OnePieceSaga = {
       },
       status: DROPPED_AT_657,
       affiliation: [
+        // Chapter 704 tells only his kingdom; 706 calls him the tactician.
+        {
+          episode: 633,
+          chapter: 704,
+          source: 'chapter',
+          factions: ['prodence-kingdom'],
+          value: { it: 'Regno di Prodence', en: 'Prodence Kingdom' },
+        },
         {
           episode: 633,
           chapter: 706,
