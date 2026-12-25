@@ -473,7 +473,7 @@ const riverlands = {
   },
   jeyRobbDead: {
     character: 'robb-stark',
-    type: { en: 'Husband', it: 'Marito' },
+    type: { en: 'Late husband', it: 'Marito defunto' },
     summary: {
       en: 'The king she married, who left her at Riverrun to ride to the Twins for Edmure’s wedding. He was killed at the wedding feast.',
       it: 'Il re che aveva sposato, che l’aveva lasciata a Delta delle Acque per andare alle nozze di Edmure alle Torri Gemelle. Alla festa nuziale è stato ucciso.',
@@ -843,7 +843,7 @@ const riverlands = {
   },
   lotEdmureFeast: {
     character: 'edmure-tully',
-    type: { en: 'Bridegroom', it: 'Sposo' },
+    type: { en: 'Sister’s husband', it: 'Marito della sorella' },
     summary: {
       en: 'Lord Hoster’s son, who married Roslin at the Twins and was carried off to the bedding.',
       it: 'Il figlio di lord Hoster, che ha sposato Roslin alle Torri Gemelle ed è stato portato via per la cerimonia della consumazione.',
@@ -5066,9 +5066,35 @@ const kingsLanding6 = {
 } satisfies Record<string, Relationship>
 
 const riverlands6 = {
-  lotWalder60: {
+  // Walder Rivers, the books: the embassy told in the past from Catelyn VII
+  // (195). The ghost of High Heart, the books: the wedding past at 268.
+  wriWalder195: {
     character: 'walder-frey',
     type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, the lord of the Twins, whose terms he and Lothar brought to Riverrun.',
+      it: 'Suo padre, il signore delle Torri Gemelle, di cui lui e Lothar hanno portato le condizioni a Delta delle Acque.',
+    },
+  },
+  wriLothar195: {
+    character: 'lothar-frey',
+    type: { en: 'Half-brother', it: 'Fratellastro' },
+    summary: {
+      en: 'His father’s son, who spoke for Lord Walder at Riverrun.',
+      it: 'Il figlio di suo padre, che ha parlato per lord Walder a Delta delle Acque.',
+    },
+  },
+  ghoArya268: {
+    character: 'arya-stark',
+    type: { en: 'Girl she sends away', it: 'Ragazza che scaccia' },
+    summary: {
+      en: 'A girl among the outlaws who frightens her. She bids her leave, then tells Beric to seek the girl’s mother at the Twins, where a wedding was to be held.',
+      it: 'Una ragazza tra i fuorilegge che la spaventa. Le ordina di andarsene, poi dice a Beric di cercare la madre di lei alle Torri Gemelle, dove ci sarebbe stato un matrimonio.',
+    },
+  },
+  lotWalder60: {
+    character: 'walder-frey',
+    type: { en: 'Late father', it: 'Padre defunto' },
     summary: {
       en: 'His father, who blamed Lothar and Walder Rivers for losing Riverrun. Arya Stark served Lord Walder a pie made from the two sons, then cut Lord Walder’s throat.',
       it: 'Suo padre, che ha accusato Lothar e Walder Rivers di aver perso Delta delle Acque. Arya Stark ha servito a lord Walder un pasticcio fatto con i due figli, poi gli ha tagliato la gola.',
@@ -5076,7 +5102,7 @@ const riverlands6 = {
   },
   lotRivers60: {
     character: 'walder-rivers',
-    type: { en: 'Brother', it: 'Fratello' },
+    type: { en: 'Late brother', it: 'Fratello defunto' },
     summary: {
       en: 'Lord Walder’s bastard son, who shared the blame for losing Riverrun with Lothar. Arya Stark killed them both.',
       it: 'Il figlio bastardo di lord Walder, che con Lothar ha avuto la colpa della perdita di Delta delle Acque. Arya Stark li ha uccisi entrambi.',
@@ -5092,7 +5118,7 @@ const riverlands6 = {
   },
   wriWalder60: {
     character: 'walder-frey',
-    type: { en: 'Father', it: 'Padre' },
+    type: { en: 'Late father', it: 'Padre defunto' },
     summary: {
       en: 'His father, who blamed Walder Rivers and Lothar for losing Riverrun. Arya Stark served Lord Walder a pie made from the two sons, then cut Lord Walder’s throat.',
       it: 'Suo padre, che ha accusato Walder Rivers e Lothar di aver perso Delta delle Acque. Arya Stark ha servito a lord Walder un pasticcio fatto con i due figli, poi gli ha tagliato la gola.',
@@ -5100,7 +5126,7 @@ const riverlands6 = {
   },
   wriLothar60: {
     character: 'lothar-frey',
-    type: { en: 'Brother', it: 'Fratello' },
+    type: { en: 'Late brother', it: 'Fratello defunto' },
     summary: {
       en: 'Lord Walder’s son, who shared the blame for losing Riverrun with Walder Rivers. Arya Stark killed them both.',
       it: 'Il figlio di lord Walder, che con Walder Rivers ha avuto la colpa della perdita di Delta delle Acque. Arya Stark li ha uccisi entrambi.',
@@ -6319,8 +6345,8 @@ export const season3Relationships = {
       chapter: 195,
       source: 'chapter',
       value: [
-        riverlands.wriWalder,
-        riverlands.wriLothar,
+        riverlands6.wriWalder195,
+        riverlands6.wriLothar195,
         riverlands.wriRobbDead,
       ],
     },
@@ -8321,7 +8347,7 @@ export const season3Relationships = {
       source: 'chapter',
       value: [
         riverlands5.ghoBeric268,
-        brotherhood.ghoArya187,
+        riverlands6.ghoArya268,
         brotherhood.ghoTom187,
         brotherhood.ghoLem187,
         brotherhood.ghoGreenbeard187,

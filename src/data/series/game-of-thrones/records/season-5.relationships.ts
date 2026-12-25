@@ -2788,6 +2788,23 @@ const kingsLanding6 = {
 } satisfies Record<string, Relationship>
 
 const riverlands6 = {
+  // Genna, the books: Jaime VII (270), once the siege is over.
+  genJaime270: {
+    character: 'jaime-lannister',
+    type: { en: 'Nephew', it: 'Nipote' },
+    summary: {
+      en: 'Her nephew, who told her that her son Cleos died bravely, which was a lie. Genna advised Jaime to behead Edmure rather than parley with Brynden, and told Jaime that Tyrion, not Jaime, is Tywin’s son.',
+      it: 'Il nipote, che le ha raccontato che il figlio di lei, Cleos, è morto da valoroso: una bugia. Genna ha consigliato a Jaime di decapitare Edmure invece di trattare con Brynden, e gli ha detto che il figlio di Tywin è Tyrion, non Jaime.',
+    },
+  },
+  genEmmon270: {
+    character: 'emmon-frey',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, who complained that the siege would damage Riverrun, now granted to Emmon. Genna sent Emmon away to speak with Jaime alone.',
+      it: 'Il marito, che si lamentava perché l’assedio avrebbe danneggiato Delta delle Acque, ora concessa a Emmon. Genna ha mandato via Emmon per parlare da sola con Jaime.',
+    },
+  },
   eurBalon55: {
     character: 'balon-greyjoy',
     type: { en: 'Brother he killed', it: 'Fratello che ha ucciso' },
@@ -4149,6 +4166,19 @@ export const season5Relationships = {
       value: [
         riverlands.genJaime259,
         riverlands.genEmmon259,
+        riverlands.genTywin259,
+        riverlands.genCersei259,
+      ],
+    },
+    // Jaime VII (270, #1970): the siege is over, and her cards on Jaime and
+    // Emmon are told in the past.
+    {
+      episode: 58,
+      chapter: 270,
+      source: 'chapter',
+      value: [
+        riverlands6.genJaime270,
+        riverlands6.genEmmon270,
         riverlands.genTywin259,
         riverlands.genCersei259,
       ],

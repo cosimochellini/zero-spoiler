@@ -9035,24 +9035,24 @@ const riverlands5 = {
     character: 'euron-greyjoy',
     type: { en: 'King', it: 'Re' },
     summary: {
-      en: 'The eldest of Aeron’s living brothers, who wins the kingsmoot with a dragon horn and the promise of dragons. The captains make Euron king.',
-      it: 'Il maggiore dei fratelli ancora vivi, che vince l’acclamazione di re con un corno di drago e la promessa dei draghi. I capitani acclamano re Euron.',
+      en: 'The eldest of Aeron’s living brothers, who won the kingsmoot with a dragon horn and the promise of dragons. The captains made Euron king.',
+      it: 'Il maggiore dei fratelli ancora vivi, che ha vinto l’acclamazione di re con un corno di drago e la promessa dei draghi. I capitani hanno acclamato re Euron.',
     },
   },
   aerVictarion245: {
     character: 'victarion-greyjoy',
     type: { en: 'Brother', it: 'Fratello' },
     summary: {
-      en: 'His brother, whose claim Aeron blesses at the kingsmoot. The captains’ cheers for Victarion fade before Euron’s horn.',
-      it: 'Il fratello, di cui Aeron benedice la pretesa all’acclamazione di re. Le acclamazioni dei capitani per Victarion si spengono davanti al corno di Euron.',
+      en: 'His brother, whose claim Aeron blessed at the kingsmoot. The captains’ cheers for Victarion faded before Euron’s horn.',
+      it: 'Il fratello, di cui Aeron ha benedetto la pretesa all’acclamazione di re. Le acclamazioni dei capitani per Victarion si sono spente davanti al corno di Euron.',
     },
   },
   aerAsha245: {
     character: 'asha-greyjoy',
     type: { en: 'Niece', it: 'Nipote' },
     summary: {
-      en: 'Balon’s daughter, whose offer of peace wins loud support, to Aeron’s dismay, until Euron’s horn sounds.',
-      it: 'La figlia di Balon, la cui offerta di pace raccoglie molti consensi, con sgomento di Aeron, finché non suona il corno di Euron.',
+      en: 'Balon’s daughter, whose offer of peace won loud support, to Aeron’s dismay, until Euron’s horn sounded.',
+      it: 'La figlia di Balon, la cui offerta di pace ha raccolto molti consensi, con sgomento di Aeron, finché non è suonato il corno di Euron.',
     },
   },
   // Victarion, the books: The Iron Captain (244), The Drowned Man (245)
@@ -10832,7 +10832,7 @@ const riverlands6 = {
   },
   dagTheon272: {
     character: 'theon-greyjoy',
-    type: { en: 'Young commander', it: 'Giovane comandante' },
+    type: { en: 'Former commander', it: 'Ex comandante' },
     summary: {
       en: 'The prince who sent him against Torrhen’s Square, where Dagmer lost the fight and led the survivors back toward the coast.',
       it: 'Il principe che lo ha mandato contro Piazza di Torrhen, dove Dagmer ha perso lo scontro e ha riportato i superstiti verso la costa.',

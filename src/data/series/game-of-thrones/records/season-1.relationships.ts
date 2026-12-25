@@ -14687,7 +14687,7 @@ const riverlands3 = {
   },
   ctRobb195: {
     character: 'robb-stark',
-    type: { en: 'Son and king', it: 'Figlio e re' },
+    type: { en: 'Late son and king', it: 'Figlio e re defunto' },
     summary: {
       en: 'Her son, struck by crossbow bolts at the wedding feast. She begged Lord Walder to trade his life for a Frey’s, and watched a man in a pink cloak run him through.',
       it: 'Suo figlio, colpito dai dardi delle balestre alla festa nuziale. Lei ha implorato lord Walder di scambiare la sua vita con quella di un Frey, e ha visto un uomo dal mantello rosa trafiggerlo.',
@@ -23474,7 +23474,7 @@ const arya4 = {
   },
   sanArya40: {
     character: 'arya-stark',
-    type: { en: 'Girl who leaves him', it: 'Ragazza che lo abbandona' },
+    type: { en: 'Girl who left him', it: 'Ragazza che lo ha abbandonato' },
     summary: {
       en: 'Eddard’s daughter, who was his captive. Badly hurt after the fight with Brienne, Sandor begged Arya to kill him. She took his silver and left him.',
       it: 'La figlia di Eddard, che era sua prigioniera. Gravemente ferito dopo lo scontro con Brienne, Sandor ha implorato Arya di ucciderlo. Lei gli ha preso l’argento e lo ha lasciato lì.',
@@ -23523,7 +23523,7 @@ const arya4 = {
   },
   sanArya218: {
     character: 'arya-stark',
-    type: { en: 'Girl who leaves him', it: 'Ragazza che lo abbandona' },
+    type: { en: 'Girl who left him', it: 'Ragazza che lo ha abbandonato' },
     summary: {
       en: 'Eddard’s daughter, who was his captive. She fought beside him at the inn at the crossroads. Wounded and feverish, he fell from his horse and asked her to kill him. She left him and rode on.',
       it: 'La figlia di Eddard, che era sua prigioniera. Ha combattuto al fianco di Sandor alla locanda all’incrocio. Ferito e con la febbre, Sandor è caduto da cavallo e le ha chiesto di ucciderlo. Lei lo ha lasciato lì ed è ripartita a cavallo.',
@@ -31080,7 +31080,7 @@ const riverlands5 = {
   },
   podBrienne268: {
     character: 'brienne-of-tarth',
-    type: { en: 'Lady he follows', it: 'Lady che segue' },
+    type: { en: 'Lady he followed', it: 'Lady che ha seguito' },
     summary: {
       en: 'The woman he rode with, who would not choose between killing Jaime and the noose. Podrick faced the noose beside Brienne without a word.',
       it: 'La donna con cui viaggiava, che ha rifiutato di scegliere tra uccidere Jaime e la forca. Podrick ha affrontato il cappio accanto a Brienne senza una parola.',
@@ -31148,8 +31148,8 @@ const riverlands5 = {
     character: 'catelyn-stark',
     type: { en: 'Outlaws’ leader', it: 'Capo dei fuorilegge' },
     summary: {
-      en: 'Lady Stoneheart, raised by Beric’s kiss of life, who leads the outlaws now and sits in judgement on Brienne.',
-      it: 'Lady Stoneheart, riportata in vita dal bacio di Beric, che ora guida i fuorilegge e giudica Brienne.',
+      en: 'Lady Stoneheart, raised by Beric’s kiss of life, who leads the outlaws now and sat in judgement on Brienne.',
+      it: 'Lady Stoneheart, riportata in vita dal bacio di Beric, che ora guida i fuorilegge e ha giudicato Brienne.',
     },
   },
   // Gendry, the books: Brienne VII (263) and Brienne VIII (268).
@@ -34312,6 +34312,15 @@ const beyond6 = {
 } satisfies Record<string, Relationship>
 
 const riverlands6 = {
+  // Thoros, the books: his card on Arya told in the past at 268.
+  thoArya268: {
+    character: 'arya-stark',
+    type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
+    summary: {
+      en: 'The Stark girl who knew him as a fat priest with a fake flaming sword, and hardly knew him when they met again.',
+      it: 'La ragazza Stark che lo ricordava come un prete grasso con una finta spada fiammeggiante, e che quando lo ha rivisto stentava a riconoscerlo.',
+    },
+  },
   thnYara54: {
     character: 'asha-greyjoy',
     type: { en: 'Sister', it: 'Sorella' },
@@ -49771,7 +49780,7 @@ export const season1Relationships = {
         riverlands5.thoBeric268,
         riverlands5.thoCatelyn268,
         brotherhood3.thoSandor183,
-        brotherhood3.thoArya178,
+        riverlands6.thoArya268,
       ],
     },
     // Stage 6 (#1970), the show: "No One" (58).
