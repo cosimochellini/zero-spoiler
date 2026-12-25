@@ -676,6 +676,9 @@ To settle before the pages open (#2008):
 - **Kozuki family**: only Momonosuke and Toki. Oden and Hiyori are not listed.
 - **World Government**: neither the Five Elders nor Cipher Pol is listed.
 - **Baroque Works**: Robin's past in it is not listed.
+- **Cipher Pol 9**: from 1117 / 1083 its one current member is Funkfreed,
+  Spandam's sword. The wiki's infobox puts him in CP0 with no scene, and dates
+  nothing of his after the time skip, so he has no later text.
 - **Beasts Pirates and Marines**: X Drake's seat keeps him in the first after
   his text says SWORD, from 957 / 956 to 1001 / 990.
 
@@ -713,17 +716,20 @@ Nekomamushi's voyage with Roger (told at 820).
 ## Drawings
 
 One object or emblem each, in `src/data/series/one-piece/art/factions.ts`
-(#2007). Nothing in the first drawing is shown later than the record's gate: an
-emblem first seen after it is a dated stage. No faces, no lettering, and no
-member's mark on the Emperors, the Warlords, the Supernovas and Cipher Pol 9.
-The shapes come from the wiki's text and its source notes, and from descriptions
-of its pictures; no frame or page was copied. "Seen" is episode / chapter. A
-grade of B is legible at tile size and leans on the name.
+(#2007). An emblem first seen after the record's gate is a dated stage, with one
+exception: the Kuja Pirates open at 410 / 516, where Hancock's text names the
+crew, and the wiki dates the ship that flies their flag to episode 415, so an
+anime reader sees it five episodes early. For the Donquixote Pirates' flag the
+wiki gives a chapter and no episode. No faces, no lettering, and no member's
+mark on the Emperors, the Warlords, the Supernovas and Cipher Pol 9. The shapes
+come from the wiki's text and its source notes, and from descriptions of its
+pictures; no frame or page was copied. "Seen" is episode / chapter. A grade of B
+is legible at tile size and leans on the name.
 
 | Faction                            | Object                                |              Seen | Wiki file or section                                       | Grade |
 | ---------------------------------- | ------------------------------------- | ----------------: | ---------------------------------------------------------- | ----- |
 | Red Hair Pirates                   | The flag                              |             4 / 1 | Red Hair Pirates' Original Jolly Roger                     | A     |
-| Marines                            | Uniform shirt with the gull           |             1 / 3 | Marines, infobox                                           | A     |
+| Marines                            | The boat Koby built                   |             — / 2 | Chapter 2, Koby                                            | B     |
 | Straw Hat Pirates                  | Hat on three swords                   |             3 / 6 | —                                                          | B     |
 | Buggy Pirates                      | The flag                              |             5 / 9 | Buggy Pirates, Jolly Roger                                 | A     |
 | Seven Warlords of the Sea          | Seven shadows in a row                |           31 / 69 | Shadowed Seven Warlords of the Sea.png                     | B     |
@@ -754,18 +760,23 @@ grade of B is legible at tile size and leans on the name.
 | Cross Guild                        | Captain's hat, hook and black sword   |       1083 / 1056 | Cross Guild Poster.png                                     | B     |
 | Knights of God                     | Armoured knight from behind           |       1117 / 1083 | Knights of God, text                                       | B     |
 
+The boat is chapter 2's alone, and the wiki does not say how it looks. Episode 1
+shows the gull, so an anime reader has the stage from the start. It is filed
+once a medium, and a visitor with no bookmark keeps the boat.
+
 Stages:
 
-| Faction             | Object               |        From | Grade |
-| ------------------- | -------------------- | ----------: | ----- |
-| Red Hair Pirates    | The flag, jaw closed | 1081 / 1054 | A     |
-| Straw Hat Pirates   | The flag             |     18 / 42 | A     |
-| World Government    | The flag             |   278 / 398 | A     |
-| Baroque Works       | Winged skull         |    95 / 159 | A     |
-| Kingdom of Alabasta | The flag             |    79 / 130 | A     |
-| Blackbeard Pirates  | The flag             |   152 / 235 | A     |
-| Revolutionary Army  | The flag             |   880 / 904 | A     |
-| Kozuki family       | The crest            |   768 / 817 | A     |
+| Faction             | Object                      |        From | Grade |
+| ------------------- | --------------------------- | ----------: | ----- |
+| Marines             | Uniform shirt with the gull |       1 / 3 | A     |
+| Red Hair Pirates    | The flag, jaw closed        | 1081 / 1054 | A     |
+| Straw Hat Pirates   | The flag                    |     18 / 42 | A     |
+| World Government    | The flag                    |   278 / 398 | A     |
+| Baroque Works       | Winged skull                |    95 / 159 | A     |
+| Kingdom of Alabasta | The flag                    |    79 / 130 | A     |
+| Blackbeard Pirates  | The flag                    |   152 / 235 | A     |
+| Revolutionary Army  | The flag                    |   880 / 904 | A     |
+| Kozuki family       | The crest                   |   768 / 817 | A     |
 
 The Cross Guild's own mark is not a stage: it was made public in March 2024,
 outside the story. The plain triangular flag of the Revolutionary Army (510

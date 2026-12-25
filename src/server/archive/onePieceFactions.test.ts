@@ -1,7 +1,10 @@
 import { byString } from 'sort-es'
 import { describe, expect, it } from 'vitest'
 
-import { factionRedrawn } from '~/data/series/one-piece/art/factions'
+import {
+  factionArt,
+  factionRedrawn,
+} from '~/data/series/one-piece/art/factions'
 import {
   changesIn,
   countsAt,
@@ -14,6 +17,9 @@ import {
   readerOf,
 } from '~/test/factionMembers'
 import { loadedSeries } from '~/test/series'
+
+import { factionBands, factionIndex } from './factions.server'
+import { entityForHandle } from './handle.server'
 
 /**
  * One Piece's factions and who is in each (#2006), against pins taken from
@@ -383,6 +389,11 @@ const COUNTS = {
 
 /** Where each faction drawn again first shows its emblem (#2007). */
 const REDRAWN = {
+  // One stage for each medium.
+  'marines': [
+    [1, 3],
+    [1, 3],
+  ],
   'red-hair-pirates': [[1081, 1054]],
   'straw-hat-pirates': [[18, 42]],
   'world-government': [[278, 398]],
@@ -400,9 +411,39 @@ const DRAWN_AT = Object.fromEntries(
   ]),
 )
 
+/** Rosinante on the Marines' page and on the Donquixote Pirates', if there. */
+function rosinanteAt(unit: string, count: number): (string | undefined)[][] {
+  const reader = readerOf(archive, unit, count)
+  return ['marines', 'donquixote-pirates'].map((faction) => {
+    const { covered = [], former = [] } = factionBands(faction, reader) ?? {}
+    return [
+      ...covered.map(({ handle }) => entityForHandle(handle, reader.archive)),
+      ...former,
+    ]
+      .map((member) => member?.id)
+      .filter((id) => id === 'donquixote-rosinante')
+  })
+}
+
 describe('the factions of One Piece', () => {
   it('are drawn again where their emblem is first shown', () => {
     expect(DRAWN_AT).toStrictEqual(REDRAWN)
+  })
+
+  it.each([
+    { unit: 'episode', count: 1, drawn: 'gull' },
+    { unit: 'chapter', count: 2, drawn: 'boat' },
+    { unit: 'chapter', count: 3, drawn: 'gull' },
+  ])('draw the Marines at $unit $count as the $drawn', (point) => {
+    const { open } = factionIndex(readerOf(archive, point.unit, point.count))
+
+    expect(
+      open.find(({ id }) => id === 'marines')?.visual.strokes,
+    ).toStrictEqual(
+      point.drawn === 'boat' ?
+        factionArt.marines
+      : factionRedrawn['marines']?.[0]?.value,
+    )
   })
 
   it.each(FACTION_UNITS)(
@@ -437,6 +478,21 @@ describe('the factions of One Piece', () => {
           {}
         : changesIn(archive, entity, [unit, LAST[unit]]),
       ).toStrictEqual(pinnedIn(members, unit))
+    },
+  )
+
+  // His record opens in both, so neither page says a thing before it does.
+  it.each([
+    { unit: 'episode', at: 704 },
+    { unit: 'chapter', at: 768 },
+  ])(
+    'say nothing of Rosinante, in two of them, before $unit $at',
+    ({ unit, at }) => {
+      expect(rosinanteAt(unit, at - 1)).toStrictEqual([[], []])
+      expect(rosinanteAt(unit, at)).toStrictEqual([
+        ['donquixote-rosinante'],
+        ['donquixote-rosinante'],
+      ])
     },
   )
 

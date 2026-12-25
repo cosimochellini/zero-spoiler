@@ -46,7 +46,7 @@ export const EAST_BLUE_FACTIONS: OnePieceEntity[] = [
     revealedAtChapter: 6,
     name: { it: 'Pirati di Cappello di Paglia', en: 'Straw Hat Pirates' },
     summary: {
-      it: 'La ciurma che Rufy sta mettendo insieme per diventare Re dei pirati. Zoro è il primo a entrarci.',
+      it: 'La ciurma che Rufy sta mettendo insieme per diventare Re dei Pirati. Zoro è il primo a entrarci.',
       en: 'The crew Luffy is putting together to become King of the Pirates. Zoro is the first to join.',
     },
     visual: { art: 'straw-hat-pirates', tint: 'yellow' },
@@ -85,7 +85,7 @@ export const EAST_BLUE_FACTIONS: OnePieceEntity[] = [
     revealedAtChapter: 98,
     name: { it: 'Governo Mondiale', en: 'World Government' },
     summary: {
-      it: 'Il governo a cui appartiene il patibolo di Rogue Town. Una guardia ordina a Rufy di scendere.',
+      it: 'Il governo a cui appartiene il patibolo di Rogue Town. Un ufficiale ordina a Rufy di scendere.',
       en: 'The government that owns the execution platform in Loguetown. An officer orders Luffy to come down from it.',
     },
     visual: { art: 'world-government', tint: 'blue' },

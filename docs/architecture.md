@@ -874,7 +874,9 @@ was and no longer is, and the `deceased`; `presumed-dead` moves nobody, and a
 later status other than `deceased` moves the dead back. Covered: a character not
 reached yet whose membership opens with their own record. One who joins, or is
 revealed, later is absent from every list and count until then, since a covered
-tile's threshold would tell who it is about. A faction's page is built as an
+tile's threshold would tell who it is about. Nor is one whose record opens in
+several factions at once, on any of their pages: the same handle and threshold
+on two would tell that somebody is in both. A faction's page is built as an
 arc's: the stage, a generic page under fog whose "Show anyway" lifts the stage
 alone (`liftFaction`), and the members apart (`loadFactionBands`,
 `reads: 'band'`), drawn with no bookmark at the demo's end once the demo has
@@ -1252,9 +1254,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Bodies of power           | 15, with 119 seats                                      |
 | Arcs, places, ships       | 34 · 43 · 2                                             |
 | Saga modules              | 12, plus one for the devil fruits                       |
-| Line drawings             | 777, one per record, plus 447 redrawings of 250 records |
+| Line drawings             | 777, one per record, plus 449 redrawings of 251 records |
 | Chronicle stories         | 1923, for 353 characters                                |
-| Dated timelines           | 2931                                                    |
+| Dated timelines           | 2932                                                    |
 | Affiliation steps         | 856                                                     |
 | Status steps              | 941                                                     |
 | Origins that link a place | 120                                                     |

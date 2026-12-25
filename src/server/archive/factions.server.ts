@@ -165,19 +165,20 @@ export function factionLinks(
  * - Covered: a character not reached yet, only where the membership opens
  *   with the character's own record. One who joins, or is revealed, later is
  *   in no list and no count until then: a tile's threshold would tell which
- *   character it is about once that record opens.
+ *   character it is about once that record opens. Nor is one whose record
+ *   opens in several factions at once: the same handle and threshold on two
+ *   pages would tell that somebody is in both.
  */
 export function factionMembers(faction: Entity, r: Reader): FactionMembers {
-  const { id } = faction
-  const seated = seatGatesOf(id, r)
+  const gatesIn = membershipGates(r)
+  const others = r.archive.entities.filter(
+    ({ id, kind }) => kind === 'faction' && id !== faction.id,
+  )
   const members: FactionMembers = { covered: [], current: [], former: [] }
 
   for (const entity of r.order(r.archive.characters)) {
-    const gates = [
-      ...r.archive.tagGatesOf(entity, id),
-      ...(seated.get(entity.id) ?? []),
-    ]
-    const standing = standingOf({ entity, gates, group: id }, r)
+    const asked = { entity, gatesIn, group: faction.id, others }
+    const standing = standingOf(asked, r)
     if (standing === 'covered') {
       members.covered.push(coveredOf(entity, r.archive))
     } else if (standing !== null) {
@@ -188,26 +189,47 @@ export function factionMembers(faction: Entity, r: Reader): FactionMembers {
   return members
 }
 
-/** A character, a group, and the gate of each membership that joins them. */
+/** The gate of each membership that joins a character to a group. */
+type GatesIn = (entity: Entity, group: string) => Gated[]
+
+/** A character and a group, with the gates and the series' other factions. */
 interface Membership {
   entity: Entity
-  gates: Gated[]
+  gatesIn: GatesIn
   group: string
+  others: Entity[]
 }
 
 /** The list a character goes in, if any (`factionMembers`). */
 function standingOf(
-  { entity, gates, group }: Membership,
+  { entity, gatesIn, group, others }: Membership,
   r: Reader,
 ): keyof FactionMembers | null {
   if (!r.sees(entity)) {
-    return gates.some((gate) => opensWith(gate, entity, r)) ? 'covered' : null
+    const opensIn = (id: string): boolean =>
+      gatesIn(entity, id).some((gate) => opensWith(gate, entity, r))
+    const once = opensIn(group) && others.every(({ id }) => !opensIn(id))
+    return once ? 'covered' : null
   }
-  if (gates.some((gate) => r.sees(gate))) {
+  if (gatesIn(entity, group).some((gate) => r.sees(gate))) {
     return belongs({ entity, group }, r) ? 'current' : 'former'
   }
 
   return null
+}
+
+/** Tags and seats, a group's seats read once for every character asked. */
+function membershipGates(r: Reader): GatesIn {
+  const seated = new Map<string, Map<string, Gated[]>>()
+
+  return (entity, group) => {
+    const seats = seated.get(group) ?? seatGatesOf(group, r)
+    seated.set(group, seats)
+    return [
+      ...r.archive.tagGatesOf(entity, group),
+      ...(seats.get(entity.id) ?? []),
+    ]
+  }
 }
 
 /** The gate of every holding of a group's seats, by its holder's id. */

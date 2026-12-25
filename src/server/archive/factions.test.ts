@@ -13,6 +13,7 @@ import {
   TROUPE,
 } from '~/test/factions'
 import { leaksOf } from '~/test/fog'
+import { LOADED_SERIES } from '~/test/series'
 import { drawnFor, heldTo } from '~/test/visitor'
 
 import {
@@ -252,6 +253,61 @@ describe('the members of a faction', () => {
       former: [],
     })
   })
+})
+
+const factionsOf = ({ entities }: SeriesArchive): Entity[] =>
+  entities.filter(({ kind }) => kind === 'faction')
+
+/**
+ * The factions that cover each character for one reader: the id behind each
+ * tile's handle, and the pages it is on.
+ */
+function pagesCovering(
+  archive: SeriesArchive,
+  bookmark: Bookmark,
+): Map<string | undefined, string[]> {
+  const pages = new Map<string | undefined, string[]>()
+  for (const { id } of factionsOf(archive)) {
+    const r = pageReader(archive, bookmark, { id, locale: 'en' })
+    const { covered = [] } = factionBands(id, r) ?? {}
+    for (const held of liftedIds(covered, r)) {
+      pages.set(held, [...(pages.get(held) ?? []), id])
+    }
+  }
+  return pages
+}
+
+/** Whoever this reader is shown under fog on two pages or more. */
+function coveredTwice(archive: SeriesArchive, bookmark: Bookmark): unknown[] {
+  return [...pagesCovering(archive, bookmark)]
+    .filter(([, pages]) => pages.length > 1)
+    .map(([id, pages]) => ({ bookmark, id, pages }))
+}
+
+/** The series' own sweep, and the count that opens each faction. */
+function factionPoints(archive: SeriesArchive): Bookmark[] {
+  return [
+    ...archive.bookmarks,
+    ...factionsOf(archive).flatMap((faction): Bookmark[] => [
+      { mode: 'episode', episode: faction.revealedAtEpisode },
+      { mode: 'chapter', chapter: faction.revealedAtChapter },
+    ]),
+  ]
+}
+
+describe('the fog of every series’ factions', () => {
+  // The same handle and threshold on two pages would tell that one character,
+  // still under fog, is in both.
+  it.each(LOADED_SERIES)(
+    'covers no character of $slug on two pages',
+    ({ archive }) => {
+      const twice = factionPoints(archive).flatMap((bookmark) =>
+        coveredTwice(archive, bookmark),
+      )
+
+      expect(twice).toStrictEqual([])
+    },
+  )
 })
 
 describe('the factions’ index', () => {
