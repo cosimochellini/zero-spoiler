@@ -214,32 +214,32 @@ group's drawing work; `game-of-thrones.json` holds the sources and grades.
 ## Relationships (#1971)
 
 Fourteen owners get stage-6 snapshots: 15 show entries and 18 book entries in
-the stage, plus Randyll's three earlier book entries, with 95 new cards. Each
+the stage, plus Randyll's four earlier book entries, with 97 new cards. Each
 returning owner's cards stay in the module that filed the owner, in a `dorne6`
 block: Sam and Myrcella and Balon (season 1), Gilly and Randyll (season 2),
 Ellaria and Olenna's card on her (season 3), the Martells, Areo, the Sand Snakes
 and Gerold (season 5). The group's row of `STAGE_6_GROUPS` lists the fourteen.
 `thronesSeason6DorneRelationships.test.ts` checks 56 steps in both locales, at
-each pin and one count before. It holds 44 cards' text and type over their whole
+each pin and one count before. It holds 53 cards' text and type over their whole
 range, checks every stale phrase one count before it goes, and keeps the show's
 dead owners on the cards they die with.
 
-| Owner          | Show               | Books                       |
-| -------------- | ------------------ | --------------------------- |
-| Sam            | 51, 53, 56, 60     | 341                         |
-| Gilly          | 53, 56, 60         | 282, 341                    |
-| Randyll        | 56 (opening)       | 96 (opening), 107, 240, 344 |
-| Doran          | 51                 | 310                         |
-| Areo           | 51                 | 310                         |
-| Trystane       | 51                 | none (the show's only)      |
-| Obara          | 51, 60             | 310                         |
-| Ellaria        | 51, 60             | 272 (opening), 310          |
-| Myrcella       | none               | 310                         |
-| Nymeria, Tyene | none (books' only) | 310                         |
-| Arianne        | none (books' only) | 310                         |
-| Gerold         | none (books' only) | 310, 344                    |
-| Balon          | none (books' only) | 310, 344                    |
-| Olenna         | 60 (one card)      | none                        |
+| Owner          | Show               | Books                            |
+| -------------- | ------------------ | -------------------------------- |
+| Sam            | 51, 53, 56, 60     | 341                              |
+| Gilly          | 53, 56, 60         | 282, 341                         |
+| Randyll        | 56 (opening)       | 96 (opening), 107, 240, 251, 344 |
+| Doran          | 51                 | 310                              |
+| Areo           | 51                 | 310                              |
+| Trystane       | 51                 | none (the show's only)           |
+| Obara          | 51, 60             | 310                              |
+| Ellaria        | 51, 60             | 272 (opening), 310               |
+| Myrcella       | none               | 310                              |
+| Nymeria, Tyene | none (books' only) | 310                              |
+| Arianne        | none (books' only) | 310                              |
+| Gerold         | none (books' only) | 310, 344                         |
+| Balon          | none (books' only) | 310, 344                         |
+| Olenna         | 60 (one card)      | none                             |
 
 Ordering: a show entry carries 344, since no Dance chapter tells the coup, Horn
 Hill or the Water Gardens; Trystane's 51 carries 310. A book entry carries the
@@ -250,7 +250,8 @@ entries carry his episode gate, 56.
 - **Randyll's page.** He had no relationships. His book page opens at his gate,
   Catelyn II (96), and his show page at 56. Because his earlier book entries
   fall in stages 2 and 5, `STAGE_2_EARLY` and `STAGE_5_EARLY` list him for
-  #1971, as Dontos is listed for #1434.
+  #1971, as Dontos is listed for #1434. At Brienne V (251) Hyle, who has left
+  his service, becomes "Former knight of his host".
 - **The coup (51).** Doran, Areo and Trystane die there in the show. Each gets
   one snapshot at 51 and keeps those cards. The stage-5 cards on the betrothal,
   the pardon and Ellaria's oath are gone from 51 on every Dorne page.
