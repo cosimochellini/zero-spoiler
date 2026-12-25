@@ -461,7 +461,7 @@ export const season2: ThronesSaga = {
       kind: 'character',
       revealedAtEpisode: 15,
       revealedAtChapter: 100,
-      name: { it: 'Tickler', en: 'Tickler' },
+      name: { it: 'Messer Sottile', en: 'Tickler' },
       summary: {
         it: 'Uno degli uomini di Gregor Clegane, che interroga i prigionieri sotto tortura.',
         en: 'One of Gregor Clegane’s men, who questions prisoners under torture.',
@@ -625,9 +625,9 @@ export const season2: ThronesSaga = {
       source: 'chapter',
       revealedAtEpisode: 17,
       revealedAtChapter: 124,
-      name: { it: 'Black Lorren', en: 'Black Lorren' },
-      // An ordinary word (Castle Black, the black brothers).
-      shortNames: { drop: ['Black'] },
+      name: { it: 'Lorren il Nero', en: 'Black Lorren' },
+      // Ordinary words (Castle Black, Castello Nero, the black brothers).
+      shortNames: { drop: ['Black', 'Nero'] },
       summary: {
         it: 'Uno degli uomini di ferro che prendono Grande Inverno con Theon Greyjoy.',
         en: 'One of the ironborn who take Winterfell with Theon Greyjoy.',
@@ -742,7 +742,10 @@ export const season2: ThronesSaga = {
       source: 'chapter',
       revealedAtEpisode: 13,
       revealedAtChapter: 90,
-      name: { it: 'Big Walder Frey', en: 'Big Walder Frey' },
+      name: { it: 'Grande Walder Frey', en: 'Big Walder Frey' },
+      // "Grande" is an ordinary word (Grande Inverno), so the scan reads the
+      // two words he goes by together.
+      shortNames: { add: ['Grande Walder'], drop: ['Grande'] },
       summary: {
         it: 'Un nipote di Walder Frey, mandato a Grande Inverno come pupillo.',
         en: 'A grandson of Walder Frey, sent to Winterfell as a ward.',
@@ -756,9 +759,11 @@ export const season2: ThronesSaga = {
       source: 'chapter',
       revealedAtEpisode: 13,
       revealedAtChapter: 90,
-      name: { it: 'Little Walder Frey', en: 'Little Walder Frey' },
-      // An ordinary word (“Little dove”).
-      shortNames: { drop: ['Little'] },
+      name: { it: 'Piccolo Walder Frey', en: 'Little Walder Frey' },
+      // Piccolo Paul shares the first word and the other Walders the second,
+      // so the scan reads the two together. "Little" is an ordinary word
+      // (“Little dove”).
+      shortNames: { add: ['Piccolo Walder'], drop: ['Little'] },
       summary: {
         it: 'Un altro nipote di Walder Frey, mandato a Grande Inverno come pupillo.',
         en: 'Another grandson of Walder Frey, sent to Winterfell as a ward.',
@@ -2800,7 +2805,7 @@ export const season2: ThronesSaga = {
         en: 'Man-at-arms of Gregor Clegane',
       },
       log: {
-        it: 'Aiuta il Tickler a interrogare i prigionieri durante la marcia verso Harrenhal. Arya lo odia perché si crede spiritoso.',
+        it: 'Aiuta Messer Sottile a interrogare i prigionieri durante la marcia verso Harrenhal. Arya lo odia perché si crede spiritoso.',
         en: 'He helps the Tickler question the prisoners on the march to Harrenhal. Arya hates him for thinking he is funny.',
       },
       status: [
@@ -3413,7 +3418,7 @@ export const season2: ThronesSaga = {
         },
       ],
       log: {
-        it: 'Lui e il cugino Little Walder sono pupilli a Grande Inverno, secondo il patto tra Robb Stark e lord Walder Frey.',
+        it: 'Lui e il cugino Piccolo Walder sono pupilli a Grande Inverno, secondo il patto tra Robb Stark e lord Walder Frey.',
         en: 'He and his cousin Little Walder are wards at Winterfell, under the pact between Robb Stark and Lord Walder Frey.',
       },
       status: [{ episode: 13, chapter: 90, source: 'chapter', value: 'alive' }],
@@ -3451,7 +3456,7 @@ export const season2: ThronesSaga = {
         },
       ],
       log: {
-        it: 'Lui e il cugino Big Walder sono pupilli a Grande Inverno, secondo il patto tra Robb Stark e lord Walder Frey.',
+        it: 'Lui e il cugino Grande Walder sono pupilli a Grande Inverno, secondo il patto tra Robb Stark e lord Walder Frey.',
         en: 'He and his cousin Big Walder are wards at Winterfell, under the pact between Robb Stark and Lord Walder Frey.',
       },
       status: [

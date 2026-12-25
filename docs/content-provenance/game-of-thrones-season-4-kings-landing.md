@@ -51,8 +51,8 @@ to order it.
   with no scene of her own in the synopses (`verify:chapters` puts her book
   floor at 150); if any of them names her in quoted speech, the gate is that
   chapter. Stage 3 omitted her as a background courtier of Sansa I and III. No
-  Italian Wikipedia entry; the name stays as it is until the Mondadori form is
-  checked. Drawn by #1755 as the Merryweather sigil, a golden horn of plenty.
+  Italian Wikipedia entry; the name is kept by owner ruling (#2111, 2026-12-16).
+  Drawn by #1755 as the Merryweather sigil, a golden horn of plenty.
   Relationships: `pending` → #1763.
 
 ## Earlier records stepped

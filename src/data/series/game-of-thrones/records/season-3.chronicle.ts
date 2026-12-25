@@ -1302,7 +1302,7 @@ export const season3Chronicles = {
       [27, 188],
       { it: 'Con la scorta', en: 'With the escort' },
       {
-        it: 'Quando [[roose-bolton|Roose Bolton]] manda [[jaime-lannister|Jaime]] da lord Tywin, Qyburn viaggia con la scorta di [[steelshanks-walton|Steelshanks Walton]]. Chiede a Jaime se la sera prima si è goduto Pia, e scopre che Jaime l’ha mandata via. Gli racconta che lord Selwyn Tarth ha promesso a [[vargo-hoat|Vargo Hoat]] trecento dragoni d’oro perché [[brienne-of-tarth|Brienne]] torni sana e salva, ma che Vargo vuole di più, convinto che a Tarth ci siano zaffiri. Quando di notte Jaime grida per un sogno febbrile, Qyburn e Walton vanno a vedere come sta. Jaime fa tornare la colonna a Harrenhal, e Qyburn va con lui.',
+        it: 'Quando [[roose-bolton|Roose Bolton]] manda [[jaime-lannister|Jaime]] da lord Tywin, Qyburn viaggia con la scorta di [[steelshanks-walton|Walton Gambe d’Acciaio]]. Chiede a Jaime se la sera prima si è goduto Pia, e scopre che Jaime l’ha mandata via. Gli racconta che lord Selwyn Tarth ha promesso a [[vargo-hoat|Vargo Hoat]] trecento dragoni d’oro perché [[brienne-of-tarth|Brienne]] torni sana e salva, ma che Vargo vuole di più, convinto che a Tarth ci siano zaffiri. Quando di notte Jaime grida per un sogno febbrile, Qyburn e Walton vanno a vedere come sta. Jaime fa tornare la colonna a Harrenhal, e Qyburn va con lui.',
         en: 'When [[roose-bolton|Roose Bolton]] sends [[jaime-lannister|Jaime]] to Lord Tywin, Qyburn rides with the escort of [[steelshanks-walton|Steelshanks Walton]]. He asks Jaime whether he enjoyed Pia the night before, and learns that Jaime sent her away. He tells Jaime that Lord Selwyn Tarth has promised [[vargo-hoat|Vargo Hoat]] three hundred gold dragons for [[brienne-of-tarth|Brienne]]’s safe return, but that Vargo wants more, sure there are sapphires on Tarth. When Jaime cries out from a fever dream in the night, Qyburn and Walton come to check on him. Jaime turns the column back to Harrenhal, and Qyburn goes with it.',
       },
     ),
@@ -1453,7 +1453,7 @@ export const season3Chronicles = {
       [27, 181],
       { it: 'Un soldato di ferrea lealtà', en: 'A soldier of iron loyalty' },
       {
-        it: 'Steelshanks Walton è uno degli uomini di [[roose-bolton|Roose Bolton]] a Harrenhal, alto e cupo, e deve il nome agli schinieri d’acciaio che porta sulle lunghe gambe. Era con le forze di Roose quando hanno preso il castello. Quando [[jaime-lannister|Jaime Lannister]] e [[brienne-of-tarth|Brienne]] vengono condotti da Roose, Roose accetta di rimandare Jaime da lord Tywin. A Harrenhal Roose nomina Steelshanks a Jaime: un soldato di ferrea lealtà.',
+        it: 'Walton Gambe d’Acciaio è uno degli uomini di [[roose-bolton|Roose Bolton]] a Harrenhal, alto e cupo, e deve il nome agli schinieri d’acciaio che porta sulle lunghe gambe. Era con le forze di Roose quando hanno preso il castello. Quando [[jaime-lannister|Jaime Lannister]] e [[brienne-of-tarth|Brienne]] vengono condotti da Roose, Roose accetta di rimandare Jaime da lord Tywin. A Harrenhal Roose nomina Walton a Jaime: un soldato di ferrea lealtà.',
         en: 'Steelshanks Walton is one of [[roose-bolton|Roose Bolton]]’s men at Harrenhal, a tall, dour man who takes his name from the steel greaves over his long legs. He was with Roose’s force when it took the castle. When [[jaime-lannister|Jaime Lannister]] and [[brienne-of-tarth|Brienne]] are brought before Roose, Roose agrees to send Jaime on to Lord Tywin. At Harrenhal Roose names Steelshanks to Jaime: a soldier of iron loyalty.',
       },
     ),
@@ -1461,7 +1461,7 @@ export const season3Chronicles = {
       [27, 188],
       { it: 'Ritorno a Harrenhal', en: 'Back to Harrenhal' },
       {
-        it: 'Steelshanks guida i duecento uomini di Forte Terrore che scortano [[jaime-lannister|Jaime Lannister]] da Harrenhal ad Approdo del Re, insieme a [[qyburn|Qyburn]]. Prende una strada lungo la riva orientale dell’Occhio degli Dei e vorrebbe fermarsi in un villaggio bruciato, ma Jaime insiste per proseguire. Dopo un sogno febbrile, Jaime vuole tornare indietro. Steelshanks rifiuta, finché Jaime non minaccia di dire a lord Tywin che a tagliargli la mano è stato Walton, non Zollo. A Harrenhal Jaime salta nella fossa dell’orso per salvare [[brienne-of-tarth|Brienne]], e gli uomini di Walton crivellano l’orso di quadrelli. In inferiorità di due a uno, i Bravi Camerati non possono fermarli.',
+        it: 'Walton guida i duecento uomini di Forte Terrore che scortano [[jaime-lannister|Jaime Lannister]] da Harrenhal ad Approdo del Re, insieme a [[qyburn|Qyburn]]. Prende una strada lungo la riva orientale dell’Occhio degli Dei e vorrebbe fermarsi in un villaggio bruciato, ma Jaime insiste per proseguire. Dopo un sogno febbrile, Jaime vuole tornare indietro. Walton rifiuta, finché Jaime non minaccia di dire a lord Tywin che a tagliargli la mano è stato lui, non Zollo. A Harrenhal Jaime salta nella fossa dell’orso per salvare [[brienne-of-tarth|Brienne]], e gli uomini di Walton crivellano l’orso di quadrelli. In inferiorità di due a uno, i Bravi Camerati non possono fermarli.',
         en: 'Steelshanks leads the two hundred Dreadfort men who escort [[jaime-lannister|Jaime Lannister]] from Harrenhal to King’s Landing, with [[qyburn|Qyburn]] riding along. He takes a lake road on the eastern shore of the Gods Eye and wants to rest in a burned village, but Jaime insists they go on. After a fever dream, Jaime wants to turn back. Steelshanks refuses until Jaime threatens to tell Lord Tywin that it was Walton, not Zollo, who cut off his hand. At Harrenhal Jaime jumps into the bear pit to save [[brienne-of-tarth|Brienne]], and Walton’s men fill the bear with quarrels. Outnumbered two to one, the Brave Companions cannot stop them.',
       },
     ),
@@ -1471,7 +1471,7 @@ export const season3Chronicles = {
       [31, 206],
       { it: 'L’oro promesso', en: 'The promised gold' },
       {
-        it: 'Steelshanks Walton e i suoi uomini di Forte Terrore portano a termine il viaggio da Harrenhal e conducono [[jaime-lannister|Jaime Lannister]] e [[brienne-of-tarth|Brienne]] ad Approdo del Re, con [[qyburn|Qyburn]] al seguito. Lì Walton e i suoi uomini ricevono l’oro che Jaime aveva promesso loro per tornare indietro a Harrenhal, e [[balon-swann|ser Balon Swann]] trova un alloggio per gli uomini dei Bolton.',
+        it: 'Walton Gambe d’Acciaio e i suoi uomini di Forte Terrore portano a termine il viaggio da Harrenhal e conducono [[jaime-lannister|Jaime Lannister]] e [[brienne-of-tarth|Brienne]] ad Approdo del Re, con [[qyburn|Qyburn]] al seguito. Lì Walton e i suoi uomini ricevono l’oro che Jaime aveva promesso loro per tornare indietro a Harrenhal, e [[balon-swann|ser Balon Swann]] trova un alloggio per gli uomini dei Bolton.',
         en: 'Steelshanks Walton and his Dreadfort men finish the journey from Harrenhal and bring [[jaime-lannister|Jaime Lannister]] and [[brienne-of-tarth|Brienne]] to King’s Landing, with [[qyburn|Qyburn]] riding along. There Walton and his men are paid the gold that Jaime promised them for turning back to Harrenhal, and [[balon-swann|Ser Balon Swann]] finds quarters for the Bolton men.',
       },
     ),
@@ -1479,7 +1479,7 @@ export const season3Chronicles = {
       [35, 216],
       { it: 'Una ragazza per il Nord', en: 'A girl for the north' },
       {
-        it: 'Steelshanks Walton e i suoi uomini si preparano a lasciare Approdo del Re per il Nord con una ragazza che dice di essere [[arya-stark|Arya Stark]]. La ragazza sarà presentata a [[roose-bolton|Roose Bolton]], che il re ha appena nominato Protettore del Nord, e al figlio di Roose, Ramsay, a Forte Terrore. [[jaime-lannister|Jaime]] li guarda partire, ed è quasi certo che la ragazza non sia la vera Arya.',
+        it: 'Walton Gambe d’Acciaio e i suoi uomini si preparano a lasciare Approdo del Re per il Nord con una ragazza che dice di essere [[arya-stark|Arya Stark]]. La ragazza sarà presentata a [[roose-bolton|Roose Bolton]], che il re ha appena nominato Protettore del Nord, e al figlio di Roose, Ramsay, a Forte Terrore. [[jaime-lannister|Jaime]] li guarda partire, ed è quasi certo che la ragazza non sia la vera Arya.',
         en: 'Steelshanks Walton and his men make ready to leave King’s Landing for the north with a girl who claims to be [[arya-stark|Arya Stark]]. She is to be presented to [[roose-bolton|Roose Bolton]], whom the king has just named Warden of the North, and to Roose’s son Ramsay at the Dreadfort. [[jaime-lannister|Jaime]] watches them go, and is fairly sure the girl is not the real Arya.',
       },
     ),
@@ -1510,7 +1510,7 @@ export const season3Chronicles = {
         en: 'A bride from beyond the Wall',
       },
       {
-        it: 'La regina [[selyse-baratheon|Selyse]] veste [[gerrick-kingsblood|Gerrick Kingsblood]] con gli abiti del marito e sostiene che sia il Re dei bruti, della stirpe di Raymun Barbarossa. Ser Axell Florent, Primo Cavaliere della regina, presenta Gerrick alla corte come membro di Casa Barbarossa e Re dei bruti. La regina promette in sposa le tre figlie di Gerrick ad Axell e a due degli uomini della regina, ser Brus Buckler e ser Malegorn di Redpool.',
+        it: 'La regina [[selyse-baratheon|Selyse]] veste [[gerrick-kingsblood|Gerrick Sanguereale]] con gli abiti del marito e sostiene che sia il Re dei bruti, della stirpe di Raymun Barbarossa. Ser Axell Florent, Primo Cavaliere della regina, presenta Gerrick alla corte come membro di Casa Barbarossa e Re dei bruti. La regina promette in sposa le tre figlie di Gerrick ad Axell e a due degli uomini della regina, ser Brus Buckler e ser Malegorn di Redpool.',
         en: 'Queen [[selyse-baratheon|Selyse]] dresses [[gerrick-kingsblood|Gerrick Kingsblood]] in her husband’s clothes and holds that he is King of the Wildlings, of the line of Raymun Redbeard. Ser Axell Florent, the queen’s Hand, presents Gerrick to the court as of House Redbeard, King of the Wildlings. The queen betroths Gerrick’s three daughters to Axell and to two of her queen’s men, Ser Brus Buckler and Ser Malegorn of Redpool.',
       },
     ),
@@ -2042,7 +2042,7 @@ export const season3Chronicles = {
       [21, 144],
       { it: 'Il corvo del lord comandante', en: 'The Lord Commander’s raven' },
       {
-        it: 'Oltre la Barriera, Small Paul va a caccia di un orso vicino al Fiumelatte con [[chett|Chett]] e un altro confratello, senza prenderlo. È uno dei quattordici che tramano con Chett di disertare. A lui spetta uccidere il lord comandante [[jeor-mormont|Jeor Mormont]], con l’aiuto di un altro confratello. Small Paul vuole per sé il corvo di Mormont. Quella notte però comincia a nevicare: nella neve fresca i disertori lascerebbero tracce, e il piano salta. Poco dopo un corno suona tre volte.',
+        it: 'Oltre la Barriera, Piccolo Paul va a caccia di un orso vicino al Fiumelatte con [[chett|Chett]] e un altro confratello, senza prenderlo. È uno dei quattordici che tramano con Chett di disertare. A lui spetta uccidere il lord comandante [[jeor-mormont|Jeor Mormont]], con l’aiuto di un altro confratello. Piccolo Paul vuole per sé il corvo di Mormont. Quella notte però comincia a nevicare: nella neve fresca i disertori lascerebbero tracce, e il piano salta. Poco dopo un corno suona tre volte.',
         en: 'Beyond the Wall, Small Paul hunts a bear near the Milkwater with [[chett|Chett]] and another brother, without success. He is one of the fourteen plotting with Chett to desert. His part is to kill Lord Commander [[jeor-mormont|Jeor Mormont]], with another brother’s help. Small Paul wants Mormont’s raven for himself. That night, though, it starts to snow: in fresh snow the deserters would leave tracks, and the plan is ruined. Soon after, a horn sounds three times.',
       },
     ),
@@ -2050,7 +2050,7 @@ export const season3Chronicles = {
       [21, 162],
       { it: 'Sam sulle spalle', en: 'Carrying Sam' },
       {
-        it: 'Nella fuga dal Pugno dei Primi Uomini, [[samwell-tarly|Sam]] crolla nella neve e non ce la fa più. Small Paul se lo carica in spalla e gli chiede un corvo come animale, ma al Pugno sono stati liberati tutti. Lui, Sam e [[grenn|Grenn]] restano indietro rispetto alle torce degli altri. Dalla neve esce un Estraneo in sella a un cavallo morto. Small Paul lo carica con l’ascia, ma la spada dell’Estraneo lo trafigge. Morendo, Small Paul crolla addosso all’Estraneo e gli strappa la spada di mano, e Sam pugnala l’Estraneo con il vetro di drago. Grenn chiude gli occhi a Small Paul.',
+        it: 'Nella fuga dal Pugno dei Primi Uomini, [[samwell-tarly|Sam]] crolla nella neve e non ce la fa più. Piccolo Paul se lo carica in spalla e gli chiede un corvo come animale, ma al Pugno sono stati liberati tutti. Lui, Sam e [[grenn|Grenn]] restano indietro rispetto alle torce degli altri. Dalla neve esce un Estraneo in sella a un cavallo morto. Piccolo Paul lo carica con l’ascia, ma la spada dell’Estraneo lo trafigge. Morendo, Piccolo Paul crolla addosso all’Estraneo e gli strappa la spada di mano, e Sam pugnala l’Estraneo con il vetro di drago. Grenn chiude gli occhi a Piccolo Paul.',
         en: 'On the flight from the Fist of the First Men, [[samwell-tarly|Sam]] falls in the snow and cannot go on. Small Paul carries him, and asks Sam for a raven as a pet, but every bird was released at the Fist. He, Sam and [[grenn|Grenn]] fall behind the others’ torches. An Other comes out of the snow on a dead horse. Small Paul charges it with his axe, but the Other’s sword runs him through. Dying, he crashes into the Other and tears the sword from its hands, and Sam stabs it with dragonglass. Grenn closes Small Paul’s eyes.',
       },
     ),
@@ -2058,7 +2058,7 @@ export const season3Chronicles = {
       [28, 190],
       { it: 'Il morto nella capanna', en: 'The dead man in the hut' },
       {
-        it: 'A Whitetree, sulla strada per la Barriera, il cadavere di Small Paul esce dalla neve ed entra nella capanna dove si riparano [[samwell-tarly|Sam]] e [[gilly|Gilly]]. Il pugnale di vetro di drago di Sam si spezza contro la maglia di ferro del morto, che comincia a strangolarlo, finché Sam non gli caccia in bocca un tizzone acceso e il cadavere prende fuoco.',
+        it: 'A Whitetree, sulla strada per la Barriera, il cadavere di Piccolo Paul esce dalla neve ed entra nella capanna dove si riparano [[samwell-tarly|Sam]] e [[gilly|Gilly]]. Il pugnale di vetro di drago di Sam si spezza contro la maglia di ferro del morto, che comincia a strangolarlo, finché Sam non gli caccia in bocca un tizzone acceso e il cadavere prende fuoco.',
         en: 'At Whitetree, on the road to the Wall, Small Paul’s corpse comes out of the snow into the hut where [[samwell-tarly|Sam]] and [[gilly|Gilly]] are sheltering. Sam’s dragonglass dagger shatters on the dead man’s mail, and the corpse starts to strangle him, until Sam thrusts a burning stick into its mouth and the corpse goes up in flames.',
       },
     ),

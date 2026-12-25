@@ -30,7 +30,7 @@ export const THRONES_STAGE_4_TITLES = {
  */
 export const THRONES_STAGE_4_KEPT = {
   // #1747, the fourth stage's King's Landing cast. No Italian Wikipedia
-  // entry: the name stays as it is until the Mondadori form is checked.
+  // entry: the name is kept by owner ruling (#2111, 2026-12-16).
   'taena-merryweather': 'Taena Merryweather',
   // #1754, the fourth stage's Essos and Meereen cast. Italian Wikipedia names
   // Oznak only in the prose of Barristan Selmy's section, as the books do.
@@ -39,8 +39,10 @@ export const THRONES_STAGE_4_KEPT = {
   // (filed in season 3 for his book gate). No Italian Wikipedia entry: the
   // forms are the Italian Game of Thrones Wiki's (the show's Karl Tanner,
   // Mag il Possente, the dub's Corvo con Tre Occhi written as the books'
-  // lower-case form) and its Manifredde for the books' Coldhands, until the
-  // Mondadori forms are checked.
+  // lower-case form) and its Manifredde for the books' Coldhands. Mag and
+  // Coldhands are kept by owner ruling of 2026-12-16 and the crow by that of
+  // 2026-12-25 (#2111), not checked against a printed Mondadori edition; Karl
+  // Tanner is the show's alone.
   'karl-tanner': 'Karl Tanner',
   'mag-the-mighty': 'Mag il Possente',
   'coldhands': 'Manifredde',
