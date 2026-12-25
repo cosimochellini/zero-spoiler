@@ -214,8 +214,8 @@ export const PALACE_SHOT = {
   value: {
     title: { it: 'Un tiro verso il palazzo', en: 'A shot into the palace' },
     body: {
-      it: 'Con [[viola|Viola]] a guidare la mira, Usop punta contro Sugar attraverso una finestra del palazzo. Lei sta per raggiungere [[monkey-d-luffy|Rufy]] e [[trafalgar-law|Law]]. Poco prima di tirare, Usop percepisce dove si trovano tutti e tre. Il suo tiro porta il disegno di [[kanjuro|Kanjuro]] che riproduce la faccia che ha già spaventato Sugar. Lei lo vede e perde di nuovo i sensi.',
-      en: 'With [[viola|Viola]] guiding his aim, Usopp lines up a shot at Sugar through a palace window. She is about to reach [[monkey-d-luffy|Luffy]] and [[trafalgar-law|Law]]. Just before he fires, he senses where all three are. His shot carries [[kanjuro|Kanjuro]]’s drawing of the face that frightened Sugar before. She sees it and passes out again.',
+      it: 'Con [[violet|Viola]] a guidare la mira, Usop punta contro Sugar attraverso una finestra del palazzo. Lei sta per raggiungere [[monkey-d-luffy|Rufy]] e [[trafalgar-law|Law]]. Poco prima di tirare, Usop percepisce dove si trovano tutti e tre. Il suo tiro porta il disegno di [[kanjuro|Kanjuro]] che riproduce la faccia che ha già spaventato Sugar. Lei lo vede e perde di nuovo i sensi.',
+      en: 'With [[violet|Viola]] guiding his aim, Usopp lines up a shot at Sugar through a palace window. She is about to reach [[monkey-d-luffy|Luffy]] and [[trafalgar-law|Law]]. Just before he fires, he senses where all three are. His shot carries [[kanjuro|Kanjuro]]’s drawing of the face that frightened Sugar before. She sees it and passes out again.',
     },
   },
 } satisfies Dated<Story>
@@ -1914,8 +1914,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'I ricordi di Violet', en: 'Violet’s memories' },
         body: {
-          it: 'Le parole di Sanji fanno arrabbiare gli uomini di [[donquixote-doflamingo|Do Flamingo]], che decidono di ucciderlo. A fermarli è [[viola|Violet]]: li mette al tappeto lei stessa, e lo ringrazia per aver creduto in una nemica. Gli dice che sono caduti in una trappola, e con il suo potere gli lascia vedere i suoi ricordi di quella mattina.',
-          en: 'Sanji’s words anger [[donquixote-doflamingo|Doflamingo]]’s men, and they decide to kill him. It is [[viola|Violet]] who stops them: she takes them down herself, and thanks him for believing in an enemy. She tells him that they have fallen into a trap, and with her power she lets him see her memories of that morning.',
+          it: 'Le parole di Sanji fanno arrabbiare gli uomini di [[donquixote-doflamingo|Do Flamingo]], che decidono di ucciderlo. A fermarli è [[violet|Violet]]: li mette al tappeto lei stessa, e lo ringrazia per aver creduto in una nemica. Gli dice che sono caduti in una trappola, e con il suo potere gli lascia vedere i suoi ricordi di quella mattina.',
+          en: 'Sanji’s words anger [[donquixote-doflamingo|Doflamingo]]’s men, and they decide to kill him. It is [[violet|Violet]] who stops them: she takes them down herself, and thanks him for believing in an enemy. She tells him that they have fallen into a trap, and with her power she lets him see her memories of that morning.',
         },
       },
     },

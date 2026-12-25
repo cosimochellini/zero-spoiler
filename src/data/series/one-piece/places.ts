@@ -691,7 +691,7 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
       'trebol',
       'diamante',
       'pica',
-      'viola',
+      'violet',
       'wicca',
       'sugar',
       'riku-doldo-iii',

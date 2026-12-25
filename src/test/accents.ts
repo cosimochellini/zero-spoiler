@@ -130,7 +130,7 @@ export const ACCENT_EXCEPTIONS: Record<
   'one-piece/elizabello-ii@first': [3, OLD],
   'one-piece/maynard@first': [2, OLD],
   'one-piece/hack@first': [3, OLD],
-  'one-piece/viola@first': [2, OLD],
+  'one-piece/violet@first': [2, OLD],
   'one-piece/senor-pink@first': [2, OLD],
   'one-piece/dellinger@first': [2, OLD],
   'one-piece/lao-g@first': [2, OLD],
