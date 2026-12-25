@@ -563,6 +563,7 @@ export const season6: ThronesSaga = {
     // Episode" featurette states it.
     'night-king': {
       relationships: season6Relationships['night-king'], // #1966
+      chronicle: season6Chronicles['night-king'], // #1975
       role: {
         it: 'Capo degli Estranei e dell’esercito dei morti',
         en: 'Leader of the White Walkers and the army of the dead',
