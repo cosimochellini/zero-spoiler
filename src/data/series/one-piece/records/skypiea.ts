@@ -12,6 +12,19 @@ const SHANDIA_WARRIOR = { it: 'Guerriero shandia', en: 'Shandia warrior' }
 const SKY_ISLAND = { it: 'Skypiea', en: 'Skypiea' }
 const ENEL_PRIESTS = { it: 'Sacerdoti di Ener', en: 'Enel’s priests' }
 const ENEL_PRIEST = { it: 'Sacerdote di Ener', en: 'One of Enel’s priests' }
+const GODS_ARMY_PRIEST = {
+  it: 'Guerrieri di Ener, sacerdote',
+  en: 'God’s Army, priest',
+}
+const FORMER_PRIEST = {
+  it: 'Ex sacerdote di Ener',
+  en: 'Former priest of Enel',
+}
+const FORMER_COMMANDER = {
+  it: 'Ex comandante dei guerrieri sacri',
+  en: 'Former commander of the Divine Soldiers',
+}
+const OHMS_DOG = { it: 'Cane di Ohm', en: 'Ohm’s dog' }
 const FORMER_WARLORD_ROLE = {
   it: 'Ex membro della Flotta dei Sette',
   en: 'Former Warlord',
@@ -398,7 +411,7 @@ export const skypiea: OnePieceSaga = {
       revealedAtChapter: 242,
       name: { it: 'McKinley', en: 'McKinley' },
       summary: {
-        it: 'Il capitano dei White Berets di Skypiea, un ufficiale alato con un cappotto a mantella che si avvicina agli stranieri strisciando sulla spiaggia e legge loro le multe.',
+        it: 'Il capitano dei Berretti Bianchi di Skypiea, un ufficiale alato con un cappotto a mantella che si avvicina agli stranieri strisciando sulla spiaggia e legge loro le multe.',
         en: 'The captain of Skypiea’s White Berets, a winged officer in a caped coat who crawls up to strangers on the beach and reads them their fines.',
       },
       visual: { art: 'mckinley', tint: 'blue' },
@@ -618,9 +631,22 @@ export const skypiea: OnePieceSaga = {
       affiliation: [
         {
           episode: 144,
+          chapter: 222,
+          factions: ['masira-pirates'],
           value: {
             it: 'Pirati di Masira, capitano; recuperatore di relitti',
             en: 'Masira Pirates, captain; salvager',
+          },
+        },
+        // The Alliance is named in chapter 228, episode 148, in Cricket’s house:
+        // held to the chapter that opens Cricket.
+        {
+          episode: 148,
+          chapter: 229,
+          factions: ['masira-pirates', 'saruyama-alliance'],
+          value: {
+            it: 'Pirati di Masira, capitano; Alleanza Saruyama; recuperatore di relitti',
+            en: 'Masira Pirates, captain; Saruyama Alliance; salvager',
           },
         },
       ],
@@ -644,9 +670,20 @@ export const skypiea: OnePieceSaga = {
         {
           episode: 147,
           chapter: 226,
+          factions: ['shoujou-pirates'],
           value: {
             it: 'Pirati di Orangutan, capitano',
             en: 'Shoujou Pirates, captain',
+          },
+        },
+        // As Masira’s: held to the chapter that opens Cricket.
+        {
+          episode: 148,
+          chapter: 229,
+          factions: ['shoujou-pirates', 'saruyama-alliance'],
+          value: {
+            it: 'Pirati di Orangutan, capitano; Alleanza Saruyama',
+            en: 'Shoujou Pirates, captain; Saruyama Alliance',
           },
         },
       ],
@@ -675,6 +712,13 @@ export const skypiea: OnePieceSaga = {
             en: 'Former captain of the Bellamy Pirates',
           },
         },
+        // The cover of chapter 915, as his affiliation says.
+        {
+          episode: 902,
+          chapter: 915,
+          source: 'chapter',
+          value: { it: 'Tintore', en: 'Dyer' },
+        },
       ],
       log: {
         it: 'Comanda una ciurma pirata e ha una taglia di cinquantacinque milioni di berry, e a Mock Town nessuno osa contraddire lui o i suoi uomini. La sua ciurma ha preso in affitto l’intero albergo della città. A una partita a carte ha accusato di barare l’uomo che lo aveva battuto, e lo ha steso in strada.',
@@ -693,7 +737,7 @@ export const skypiea: OnePieceSaga = {
         {
           episode: 146,
           chapter: 224,
-          factions: ['independent'],
+          factions: ['bellamy-pirates'],
           value: {
             it: 'Pirati di Bellamy, capitano',
             en: 'Bellamy Pirates, captain',
@@ -704,10 +748,42 @@ export const skypiea: OnePieceSaga = {
         {
           episode: 633,
           chapter: 704,
+          factions: ['bellamy-pirates'],
+          value: {
+            it: 'Pirati di Bellamy, capitano; gladiatore del Colosseo sotto la bandiera di Do Flamingo',
+            en: 'Bellamy Pirates, captain; Colosseum gladiator under Doflamingo’s flag',
+          },
+        },
+        // He tells Luffy that he lost men on a sky island and will board
+        // Doflamingo’s ship: chapter 706 p.8, episode 635.
+        {
+          episode: 635,
+          chapter: 706,
+          factions: ['donquixote-pirates'],
+          value: {
+            it: 'Pirati di Donquijote; ex capitano dei Pirati di Bellamy',
+            en: 'Donquixote Pirates; former captain of the Bellamy Pirates',
+          },
+        },
+        // He takes a piece of Luffy’s Vivre Card and goes his own way.
+        {
+          episode: 746,
+          chapter: 801,
           factions: ['independent'],
           value: {
-            it: 'Gladiatore del Colosseo sotto la bandiera di Do Flamingo',
-            en: 'Colosseum gladiator under Doflamingo’s flag',
+            it: 'Per conto suo; ex membro dei Pirati di Donquijote',
+            en: 'On his own; former member of the Donquixote Pirates',
+          },
+        },
+        // The cover of chapter 915, which the anime does not adapt.
+        {
+          episode: 902,
+          chapter: 915,
+          source: 'chapter',
+          factions: ['independent'],
+          value: {
+            it: 'Tintore; ha lasciato la pirateria',
+            en: 'Dyer; retired pirate',
           },
         },
       ],
@@ -725,7 +801,7 @@ export const skypiea: OnePieceSaga = {
       ],
       bounty: [
         { episode: 146, value: 55_000_000 },
-        { episode: 635, value: 195_000_000 },
+        { episode: 635, chapter: 706, value: 195_000_000 },
       ],
     },
     'roshio': {
@@ -773,6 +849,7 @@ export const skypiea: OnePieceSaga = {
         {
           episode: 146,
           chapter: 224,
+          factions: ['bellamy-pirates'],
           value: {
             it: 'Pirati di Bellamy, vicecapitano',
             en: 'Bellamy Pirates, first mate',
@@ -793,6 +870,7 @@ export const skypiea: OnePieceSaga = {
         {
           episode: 148,
           chapter: 229,
+          factions: ['saruyama-alliance'],
           value: {
             it: 'Alleanza Saruyama, capo; discendente di Noland',
             en: 'Saruyama Alliance, leader; descendant of Noland',
@@ -1115,9 +1193,19 @@ export const skypiea: OnePieceSaga = {
           value: { it: 'Flotta dei Sette', en: 'Seven Warlords of the Sea' },
         },
         // The crew is first named on screen at 618 (chapter 692), in Baby 5's
-        // and Buffalo's captions.
+        // and Buffalo's captions, as they call him.
+        {
+          episode: 618,
+          chapter: 692,
+          factions: ['donquixote-pirates', 'warlords'],
+          value: {
+            it: 'Pirati di Donquijote, capitano; Flotta dei Sette',
+            en: 'Donquixote Pirates, captain; Seven Warlords',
+          },
+        },
         {
           episode: 632,
+          chapter: 702,
           factions: ['donquixote-pirates', 'warlords'],
           value: {
             it: 'Pirati di Donquijote, capitano; Flotta dei Sette; re di Dressrosa',
@@ -1164,6 +1252,8 @@ export const skypiea: OnePieceSaga = {
       affiliation: [
         {
           episode: 151,
+          chapter: 234,
+          factions: ['red-hair-pirates'],
           value: {
             it: 'Pirati del Rosso, nuova recluta',
             en: 'Red Hair Pirates, newcomer',
@@ -1337,10 +1427,11 @@ export const skypiea: OnePieceSaga = {
       },
       status: [{ episode: 163, chapter: 249, value: 'alive' }],
       affiliation: [
-        { episode: 163, chapter: 249, value: SHANDIA },
+        { episode: 163, chapter: 249, factions: ['shandia'], value: SHANDIA },
         {
           episode: 165,
           chapter: 251,
+          factions: ['shandia'],
           value: {
             it: 'Guerrieri shandia, capo',
             en: 'Shandia warriors, leader',
@@ -1379,7 +1470,9 @@ export const skypiea: OnePieceSaga = {
         en: 'He is one of the Shandia warriors, like Wyper, and carries a long knife with a cross-guard. He scolds Aisa for slipping off to Upper Yard, and loses his temper when she answers that he still has not beaten God.',
       },
       status: [{ episode: 163, value: 'alive' }],
-      affiliation: [{ episode: 163, value: SHANDIA }],
+      affiliation: [
+        { episode: 163, chapter: 280, factions: ['shandia'], value: SHANDIA },
+      ],
       origin: [{ episode: 163, value: SKY_ISLAND }],
     },
     'braham': {
@@ -1390,7 +1483,9 @@ export const skypiea: OnePieceSaga = {
         en: 'At the warriors’ meeting he stops Aisa as she is about to walk into the tent, because Wyper is angry. When the warriors set out, he goes with them to attack Upper Yard.',
       },
       status: [{ episode: 164, value: 'alive' }],
-      affiliation: [{ episode: 164, value: SHANDIA }],
+      affiliation: [
+        { episode: 164, chapter: 280, factions: ['shandia'], value: SHANDIA },
+      ],
       origin: [{ episode: 164, value: SKY_ISLAND }],
     },
     'genbo': {
@@ -1401,7 +1496,9 @@ export const skypiea: OnePieceSaga = {
         en: 'He carries the heaviest weapon in the band on his own. He is at the meeting where the warriors decide the time has come to attack, and sets out with the others to raid the sky land.',
       },
       status: [{ episode: 164, value: 'alive' }],
-      affiliation: [{ episode: 164, value: SHANDIA }],
+      affiliation: [
+        { episode: 164, chapter: 280, factions: ['shandia'], value: SHANDIA },
+      ],
       origin: [{ episode: 164, value: SKY_ISLAND }],
     },
     'laki': {
@@ -1412,7 +1509,9 @@ export const skypiea: OnePieceSaga = {
         en: 'At the warriors’ meeting she argues that the enemy of their enemy is a comrade, like Gan Fall, and Wyper answers that she must not join the battle. She takes Aisa’s little bag to fill it with soil from Upper Yard. In the attack on the forest she fires her rifle at a huge white dog that is biting her comrades.',
       },
       status: [{ episode: 165, value: 'alive' }],
-      affiliation: [{ episode: 165, value: SHANDIA }],
+      affiliation: [
+        { episode: 165, chapter: 280, factions: ['shandia'], value: SHANDIA },
+      ],
       origin: [{ episode: 165, value: SKY_ISLAND }],
     },
     'aisa': {
@@ -1428,6 +1527,7 @@ export const skypiea: OnePieceSaga = {
         {
           episode: 163,
           chapter: 250,
+          factions: ['shandia'],
           value: {
             it: 'Shandia, una bambina del villaggio',
             en: 'Shandia, a child of the village',
@@ -1517,7 +1617,7 @@ export const skypiea: OnePieceSaga = {
       relationships: skypieaRelationships.mckinley,
       chronicle: skypieaChronicles.mckinley,
       role: {
-        it: 'Capitano dei White Berets',
+        it: 'Capitano dei Berretti Bianchi',
         en: 'Captain of the White Berets',
       },
       log: {
@@ -1528,7 +1628,12 @@ export const skypiea: OnePieceSaga = {
       affiliation: [
         {
           episode: 156,
-          value: { it: 'White Berets, capitano', en: 'White Berets, captain' },
+          chapter: 242,
+          factions: ['white-berets'],
+          value: {
+            it: 'Berretti Bianchi, capitano',
+            en: 'White Berets, captain',
+          },
         },
       ],
     },
@@ -1561,8 +1666,19 @@ export const skypiea: OnePieceSaga = {
           factions: ['independent'],
           value: { it: 'Dio di Skypiea', en: 'God of Skypiea' },
         },
+        // He counts who is left standing, his own army among them.
+        {
+          episode: 173,
+          chapter: 264,
+          factions: ['gods-army'],
+          value: {
+            it: 'Dio di Skypiea, a capo dei Guerrieri di Ener',
+            en: 'God of Skypiea, head of God’s Army',
+          },
+        },
         {
           episode: 193,
+          chapter: 300,
           factions: ['independent'],
           value: { it: 'Fuggito sulla luna', en: 'Fled to the moon' },
         },
@@ -1581,7 +1697,10 @@ export const skypiea: OnePieceSaga = {
     },
     'satori': {
       relationships: skypieaRelationships.satori,
-      role: ENEL_PRIEST,
+      role: [
+        { episode: 160, chapter: 256, value: ENEL_PRIEST },
+        { episode: 193, chapter: 300, value: FORMER_PRIEST },
+      ],
       log: {
         it: 'Tiene la prova delle sfere, dove ogni nuvola può contenere un premio o una bestia, e ride mentre chi è entrato deve scegliere. Prevede i colpi prima che partano, come se leggesse le intenzioni nell’aria. Dice che alla sua prova sopravvive uno su dieci.',
         en: 'He keeps the ordeal of balls, where every cloud may hold a prize or a beast, and laughs while whoever entered has to choose. He sees blows coming before they are thrown, as though he read intentions straight out of the air. He says that one in ten survives his ordeal.',
@@ -1592,11 +1711,24 @@ export const skypiea: OnePieceSaga = {
         // priests set adrift on a cloud, the sky's death penalty.
         { episode: 193, chapter: 300, value: 'unknown' },
       ],
-      affiliation: [{ episode: 160, value: ENEL_PRIESTS }],
+      affiliation: [
+        { episode: 160, chapter: 256, value: ENEL_PRIESTS },
+        {
+          episode: 173,
+          chapter: 264,
+          factions: ['gods-army'],
+          value: GODS_ARMY_PRIEST,
+        },
+        // Beaten and set adrift on a cloud in chapter 300, episode 193, as his status.
+        { episode: 193, chapter: 300, value: FORMER_PRIEST },
+      ],
     },
     'shura': {
       relationships: skypieaRelationships.shura,
-      role: ENEL_PRIEST,
+      role: [
+        { episode: 162, chapter: 260, value: ENEL_PRIEST },
+        { episode: 193, chapter: 300, value: FORMER_PRIEST },
+      ],
       log: {
         it: 'Vola in groppa a un enorme uccello fino all’altare dove è stata portata la Going Merry, e si irrita di trovarci come offerta soltanto Chopper. Dà fuoco alla nave con la lancia e dice a Chopper che dovrà morire al posto di chi è scappato. Spiega che la foresta è divisa in quattro territori, uno per ogni sacerdote, e che l’altare non appartiene a nessuno di loro.',
         en: 'He flies a huge bird to the altar where the Going Merry has been brought, and is annoyed to find only Chopper there as an offering. He sets the ship on fire with his lance and tells Chopper he must die in place of the ones who escaped. The forest, he explains, is split into four territories, one for each priest, and the altar belongs to none of them.',
@@ -1607,11 +1739,24 @@ export const skypiea: OnePieceSaga = {
         // priests set adrift on a cloud, the sky's death penalty.
         { episode: 193, chapter: 300, value: 'unknown' },
       ],
-      affiliation: [{ episode: 162, value: ENEL_PRIESTS }],
+      affiliation: [
+        { episode: 162, chapter: 260, value: ENEL_PRIESTS },
+        {
+          episode: 173,
+          chapter: 264,
+          factions: ['gods-army'],
+          value: GODS_ARMY_PRIEST,
+        },
+        // Beaten and set adrift on a cloud in chapter 300, episode 193, as his status.
+        { episode: 193, chapter: 300, value: FORMER_PRIEST },
+      ],
     },
     'gedatsu': {
       relationships: skypieaRelationships.gedatsu,
-      role: ENEL_PRIEST,
+      role: [
+        { episode: 166, chapter: 254, value: ENEL_PRIEST },
+        { episode: 172, chapter: 263, value: FORMER_PRIEST },
+      ],
       log: {
         it: 'Dopo che i sacerdoti hanno inseguito un intruso per Upper Yard, avverte gli altri che sette persone venute dal mare azzurro sono entrate senza permesso. Quando gli shandia attaccano la foresta, li combatte insieme agli altri sacerdoti. Quando i guerrieri ripiegano, porta l’ordine di Ener: i sacerdoti devono presentarsi da lui.',
         en: 'After the priests have chased an intruder across Upper Yard, he tells the others that seven people from the blue sea have come in without leave. When the Shandia raid the forest, he fights them alongside the other priests. Once the warriors fall back, he brings word that Enel has called the priests to him.',
@@ -1621,12 +1766,39 @@ export const skypiea: OnePieceSaga = {
         // Episode 172 adapts chapter 263: beaten by Chopper, he flies off
         // upside down and falls to the Blue Sea, and the story leaves him.
         { episode: 172, chapter: 263, value: 'unknown' },
+        // On the cover of chapter 316 a man digs him out alive. The anime does
+        // not adapt it.
+        { episode: 210, chapter: 316, source: 'chapter', value: 'alive' },
       ],
-      affiliation: [{ episode: 166, chapter: 254, value: ENEL_PRIESTS }],
+      affiliation: [
+        { episode: 166, chapter: 254, value: ENEL_PRIESTS },
+        // He falls before the army is named, one chapter later: no tag.
+        {
+          episode: 172,
+          chapter: 263,
+          value: {
+            it: 'Ex sacerdote di Ener, caduto nel Mare Blu',
+            en: 'Former priest of Enel, fallen to the Blue Sea',
+          },
+        },
+        // The cover of chapter 319, which the anime does not adapt.
+        {
+          episode: 210,
+          chapter: 319,
+          source: 'chapter',
+          value: {
+            it: 'Ex sacerdote di Ener, si è stabilito nel Mare Blu',
+            en: 'Former priest of Enel, settled on the Blue Sea',
+          },
+        },
+      ],
     },
     'ohm': {
       relationships: skypieaRelationships.ohm,
-      role: ENEL_PRIEST,
+      role: [
+        { episode: 166, chapter: 253, value: ENEL_PRIEST },
+        { episode: 193, chapter: 300, value: FORMER_PRIEST },
+      ],
       log: {
         it: 'Insegue un intruso per Upper Yard insieme al suo cane, e gli altri sacerdoti si uniscono alla caccia finché un fulmine non abbatte l’uomo. Da lontano sente che Gan Foll è stato battuto da un sacerdote e che gli stranieri ne hanno battuto un altro, e dice che gli shandia che attaccano la foresta non vedranno l’alba. Nell’attacco il suo cane afferra i guerrieri fra le fauci mentre lui combatte con la spada. Quando gli shandia ripiegano fa per fermare Wiper, ma un altro sacerdote lo richiama: Ener li ha convocati.',
         en: 'He chases a trespasser across Upper Yard with his dog, and the other priests join in until a bolt of lightning strikes the man down. From far away he can tell that Gan Fall has lost to one priest and that the strangers have beaten another, and he says the Shandia raiding the forest will not see the dawn. In the raid his dog snatches warriors up in its jaws while he fights with a sword. When the Shandia fall back he moves to stop Wyper, but another priest calls him off: Enel has summoned them.',
@@ -1637,7 +1809,17 @@ export const skypiea: OnePieceSaga = {
         // priests set adrift on a cloud, the sky's death penalty.
         { episode: 193, chapter: 300, value: 'unknown' },
       ],
-      affiliation: [{ episode: 166, chapter: 253, value: ENEL_PRIESTS }],
+      affiliation: [
+        { episode: 166, chapter: 253, value: ENEL_PRIESTS },
+        {
+          episode: 173,
+          chapter: 264,
+          factions: ['gods-army'],
+          value: GODS_ARMY_PRIEST,
+        },
+        // Beaten and set adrift on a cloud in chapter 300, episode 193, as his status.
+        { episode: 193, chapter: 300, value: FORMER_PRIEST },
+      ],
     },
     'fuza': {
       relationships: skypieaRelationships.fuza,
@@ -1656,16 +1838,37 @@ export const skypiea: OnePieceSaga = {
             en: 'Enel’s priests, Shura’s mount',
           },
         },
+        {
+          episode: 173,
+          chapter: 264,
+          factions: ['gods-army'],
+          value: {
+            it: 'Guerrieri di Ener, cavalcatura di Shura',
+            en: 'God’s Army, Shura’s mount',
+          },
+        },
+        {
+          episode: 193,
+          chapter: 300,
+          value: { it: 'Cavalcatura di Shura', en: 'Shura’s mount' },
+        },
       ],
       chronicle: skypieaChronicles.fuza,
     },
     'yama': {
       relationships: skypieaRelationships.yama,
       chronicle: skypieaChronicles.yama,
-      role: {
-        it: 'Comandante dei guerrieri sacri',
-        en: 'Commander of the Divine Soldiers',
-      },
+      role: [
+        {
+          episode: 172,
+          chapter: 261,
+          value: {
+            it: 'Comandante dei guerrieri sacri',
+            en: 'Commander of the Divine Soldiers',
+          },
+        },
+        { episode: 193, chapter: 300, value: FORMER_COMMANDER },
+      ],
       log: {
         it: 'Rimprovera i sacerdoti che litigano nel santuario di Ener. Comanda i guerrieri sacri, e quando un guerriero shandia ne ha abbattuti parecchi esce lui ad affrontarlo. Per la sua mole salta e calcia come un acrobata: rispedisce indietro con un calcio la palla di cannone che gli hanno sparato.',
         en: 'He scolds the priests for squabbling in Enel’s shrine. He commands the Divine Soldiers, and once a Shandia warrior has brought down a good many of them he comes out to face him himself. For a man his size he jumps and kicks like an acrobat: he kicks the cannonball fired at him straight back.',
@@ -1684,14 +1887,31 @@ export const skypiea: OnePieceSaga = {
             en: 'Enel’s Divine Soldiers, commander',
           },
         },
+        {
+          episode: 173,
+          chapter: 264,
+          factions: ['gods-army'],
+          value: {
+            it: 'Guerrieri di Ener, comandante dei guerrieri sacri',
+            en: 'God’s Army, commander of the Divine Soldiers',
+          },
+        },
+        { episode: 193, chapter: 300, value: FORMER_COMMANDER },
       ],
     },
     'holy': {
       relationships: skypieaRelationships.holy,
-      role: {
-        it: 'Cane di un sacerdote di Ener',
-        en: 'Dog of one of Enel’s priests',
-      },
+      role: [
+        {
+          episode: 164,
+          chapter: 251,
+          value: {
+            it: 'Cane di un sacerdote di Ener',
+            en: 'Dog of one of Enel’s priests',
+          },
+        },
+        { episode: 193, chapter: 300, value: OHMS_DOG },
+      ],
       log: {
         it: 'Quando i sacerdoti inseguono un intruso per l’Upper Yard, il cane esce ululando dalla foresta e si lancia dietro di lui, e l’uomo per poco non finisce fra le sue fauci prima che un altro sacerdote allontani il cane con un calcio. Quando gli shandia attaccano la foresta, è al fianco del suo padrone, che lo chiama Holy e dice che gli assalitori non vedranno l’alba.',
         en: 'When the priests chase a trespasser across Upper Yard, the dog comes howling out of the forest after him, and the man very nearly ends up in his jaws before another priest kicks the dog aside. When the Shandia raid the forest, he is at his master’s side, and his master calls him Holy and says the raiders will not see the dawn.',
@@ -1718,6 +1938,16 @@ export const skypiea: OnePieceSaga = {
             en: 'Enel’s priests, Ohm’s dog',
           },
         },
+        {
+          episode: 173,
+          chapter: 264,
+          factions: ['gods-army'],
+          value: {
+            it: 'Guerrieri di Ener, cane di Ohm',
+            en: 'God’s Army, Ohm’s dog',
+          },
+        },
+        { episode: 193, chapter: 300, value: OHMS_DOG },
       ],
       chronicle: skypieaChronicles.holy,
     },
@@ -1733,6 +1963,7 @@ export const skypiea: OnePieceSaga = {
         {
           episode: 181,
           chapter: 275,
+          factions: ['shandia'],
           value: { it: 'Shandia, capo', en: 'Shandia, chief' },
         },
       ],
@@ -1787,6 +2018,8 @@ export const skypiea: OnePieceSaga = {
       affiliation: [
         {
           episode: 187,
+          chapter: 292,
+          factions: ['shandia'],
           value: {
             it: 'Shandia, il grande guerriero, quattrocento anni fa',
             en: 'Shandia, the great warrior, four hundred years ago',
@@ -1813,6 +2046,8 @@ export const skypiea: OnePieceSaga = {
       affiliation: [
         {
           episode: 187,
+          chapter: 292,
+          factions: ['shandia'],
           value: {
             it: 'Shandia, un giovane del villaggio, quattrocento anni fa',
             en: 'Shandia, a youth of the village, four hundred years ago',
@@ -1841,6 +2076,7 @@ export const skypiea: OnePieceSaga = {
         {
           episode: 187,
           chapter: 288,
+          factions: ['shandia'],
           value: {
             it: 'Shandia, una giovane del villaggio, quattrocento anni fa',
             en: 'Shandia, a young woman of the village, four hundred years ago',

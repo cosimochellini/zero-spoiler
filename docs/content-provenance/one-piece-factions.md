@@ -2,10 +2,11 @@
 
 The first 31 records of `src/data/series/one-piece/records/factions.ts`; each
 saga adds its own (#2009 to #2019),
-[the East Blue saga](one-piece-factions-east-blue.md) among them. They were
-every group of `src/i18n/dictionaries/one-piece/factions.ts` but `independent`.
-Read through the English One Piece MediaWiki API at the revisions linked below,
-on 2026-12-25. No manga page, anime frame, subtitle or transcript was viewed: a
+[the East Blue saga](one-piece-factions-east-blue.md) and
+[the Skypiea saga](one-piece-factions-skypiea.md) among them. They were every
+group of `src/i18n/dictionaries/one-piece/factions.ts` but `independent`. Read
+through the English One Piece MediaWiki API at the revisions linked below, on
+2026-12-25. No manga page, anime frame, subtitle or transcript was viewed: a
 synopsis says what is told in a scene, seldom the exact words. The pages open in
 #2008.
 
@@ -164,8 +165,9 @@ they leave.
 
 ### Red Hair Pirates
 
-With Lucky Roux, of [the East Blue saga](one-piece-factions-east-blue.md), at
-the end of both media 4 current and 0 former.
+With Lucky Roux, of [the East Blue saga](one-piece-factions-east-blue.md), and
+Rockstar, of [the Skypiea saga](one-piece-factions-skypiea.md), at the end of
+both media 5 current and 0 former.
 
 | Member       | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | ------------ | -------------: | --------------: | -------------: | --------------: |
@@ -488,15 +490,15 @@ and 2.
 
 ### Donquixote Pirates
 
-At the end of the anime 9 current and 4 former; of the manga (chapter 1172) 9
-and 4.
+With Bellamy, of [the Skypiea saga](one-piece-factions-skypiea.md), at the end
+of the anime 9 current and 5 former; of the manga (chapter 1172) 9 and 5.
 
 | Member                | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | --------------------- | -------------: | --------------: | -------------: | --------------: |
 | Baby 5                |            618 |             710 |            692 |             771 |
 | Buffalo               |            618 |               — |            692 |               — |
+| Donquixote Doflamingo |            618 |             746 |            692 |             801 |
 | Trebol                |            629 |               — |            700 |               — |
-| Donquixote Doflamingo |            632 |             746 |            702 |             801 |
 | Diamante              |            632 |               — |            702 |               — |
 | Señor Pink            |            635 |               — |            711 |               — |
 | Machvise              |            635 |               — |            711 |               — |
@@ -635,7 +637,6 @@ faction's list is short, except where its saga's issue has landed:
 
 | Faction                            | Named in the text, not tagged                                                                                       |
 | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
-| Red Hair Pirates                   | Rockstar                                                                                                            |
 | Marines                            | Gion, Guillotine, Hound, Pomsky, Red King, Sentomaru, T Bone, Tokikake, Tosa, Urban                                 |
 | Straw Hat Pirates                  | Surume, Zeus                                                                                                        |
 | World Government                   | Alpha, Baskerville, Corgi, Nefertari Lili, Oimo and Kashi                                                           |

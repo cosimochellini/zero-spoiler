@@ -11,7 +11,8 @@ const FACTS = [
   {
     owner: 'bellamy',
     field: 'affiliation',
-    shows: 'Colosseum gladiator under Doflamingo’s flag',
+    shows:
+      'Bellamy Pirates, captain; Colosseum gladiator under Doflamingo’s flag',
     episode: 633,
     chapter: 704,
   },
