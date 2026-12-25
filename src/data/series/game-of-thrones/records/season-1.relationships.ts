@@ -30642,7 +30642,7 @@ const braavos6 = {
   },
   jaqArya272: {
     character: 'arya-stark',
-    type: { en: 'Girl he helped', it: 'Ragazza che ha aiutato' },
+    type: { en: 'Girl he helped', it: 'Ragazza che lui ha aiutato' },
     summary: {
       en: 'The girl who named him as her last death. He repaid the debt the night Harrenhal fell and left her a coin. She showed it to a Braavosi captain with the words Jaqen taught her, and the captain gave her a cabin and passage to Braavos.',
       it: 'La ragazza che lo ha nominato come ultima morte. Lui ha saldato il debito la notte in cui Harrenhal è caduta e le ha lasciato una moneta. Arya l’ha mostrata a un capitano braavosiano con le parole che Jaqen le aveva insegnato, e il capitano le ha dato una cabina e un passaggio per Braavos.',
@@ -30834,7 +30834,7 @@ const braavos6 = {
     type: { en: 'Pupil', it: 'Allieva' },
     summary: {
       en: 'The girl he took in, now begging blind in the streets. He offers her a roof, food and her sight if she says her name. Each time Arya says she has no name, so Jaqen takes her back into the temple.',
-      it: 'La ragazza che ha accolto, ora cieca a chiedere l’elemosina per le strade. Jaqen le offre un tetto, cibo e la vista se dirà come si chiama. Ogni volta Arya risponde di non avere nome, così Jaqen la riporta al tempio.',
+      it: 'La ragazza che lui ha accolto, che ora, cieca, chiede l’elemosina per le strade. Jaqen le offre un tetto, cibo e la vista se dirà come si chiama. Ogni volta Arya risponde di non avere nome, così Jaqen la riporta al tempio.',
     },
   },
   jaqGendry51: {
@@ -30905,7 +30905,7 @@ const braavos6 = {
     character: 'lady-crane',
     type: { en: 'Actress Arya spared', it: 'Attrice risparmiata da Arya' },
     summary: {
-      en: 'The actress Jaqen gave Arya to kill, and whom Arya spared. The girl of the temple Jaqen sent after Arya killed Lady Crane in the actress’s rooms.',
+      en: 'The actress Jaqen gave Arya to kill, and whom Arya spared. Jaqen sent a girl of the temple after Arya, and that girl killed Lady Crane in the actress’s rooms.',
       it: 'L’attrice che Jaqen ha affidato ad Arya da uccidere, e che Arya ha risparmiato. La ragazza del tempio mandata da Jaqen a cercare Arya ha ucciso Lady Crane nelle stanze dell’attrice.',
     },
   },

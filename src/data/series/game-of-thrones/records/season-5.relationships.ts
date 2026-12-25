@@ -2856,8 +2856,8 @@ const braavos6 = {
     character: 'arya-stark',
     type: { en: 'Girl he took in', it: 'Ragazza che lui ha accolto' },
     summary: {
-      en: 'The girl who came back to sell his fish as Cat of the Canals, as if she had never been away. She was there to watch a man the temple wanted dead, and went back to the House of Black and White once her poisoned coin reached that man.',
-      it: 'La ragazza tornata a vendere il pesce di Brusco come Cat dei Canali, come se non se ne fosse mai andata. Era lì per osservare un uomo che il tempio voleva morto, ed è tornata alla Casa del Bianco e del Nero quando la moneta avvelenata di Arya è arrivata a quell’uomo.',
+      en: 'The girl who came back to sell his fish as Cat of the Canals, as if she had never been away. She was there to watch a man the temple wanted dead. Once she knew how to kill that man, she went back to the House of Black and White.',
+      it: 'La ragazza tornata a vendere il pesce di Brusco come Cat dei Canali, come se non se ne fosse mai andata. Era lì per osservare un uomo che il tempio voleva morto. Quando ha capito come uccidere quell’uomo, è tornata alla Casa del Bianco e del Nero.',
     },
   },
 } satisfies Record<string, Relationship>

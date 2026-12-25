@@ -255,7 +255,7 @@ const PINS: RelationshipPin[] = [
     order: 317,
     words: {
       en: 'now begging blind in the streets',
-      it: 'ora cieca a chiedere l’elemosina',
+      it: 'ora, cieca, chiede l’elemosina',
     },
   },
   {
@@ -388,8 +388,8 @@ const PINS: RelationshipPin[] = [
     at: 336,
     order: 49,
     words: {
-      en: 'once her poisoned coin reached that man',
-      it: 'quando la moneta avvelenata di Arya è arrivata a quell’uomo',
+      en: 'Once she knew how to kill that man',
+      it: 'Quando ha capito come uccidere quell’uomo',
     },
   },
   {
