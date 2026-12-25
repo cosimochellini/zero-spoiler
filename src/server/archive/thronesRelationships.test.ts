@@ -926,7 +926,44 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'wun-weg-wun-dar-wun',
     ],
   },
-  { group: 'Winterfell and the North', issue: '#1965', owners: [] },
+  {
+    group: 'Winterfell and the North',
+    issue: '#1965',
+    // Theon's show side from "Book of the Stranger" (54) and Asha's show
+    // side are the Meereen and Iron Islands groups' (#1968, #1970);
+    // Brienne's and Podrick's show side from "The Broken Man" (57) the
+    // Riverlands group's (#1970). Davos's book steps are this group's, but
+    // he is listed in the Wall's row (#1964), the first group's; Stannis
+    // steps here in the books' North chapters only.
+    owners: [
+      'arnolf-karstark',
+      'asha-greyjoy',
+      'barbrey-dustin',
+      'big-walder-frey',
+      'brienne-of-tarth',
+      'harald-karstark',
+      'jeyne-poole',
+      'little-walder-frey',
+      'lyanna-mormont',
+      'osha',
+      'petyr-baelish',
+      'podrick-payne',
+      'ramsay-snow',
+      'rickon-stark',
+      'robett-glover',
+      'robin-arryn',
+      'roose-bolton',
+      'sansa-stark',
+      'smalljon-umber',
+      'stannis-baratheon',
+      'theon-greyjoy',
+      'walda-frey',
+      'wolkan',
+      'wylla-manderly',
+      'wyman-manderly',
+      'yohn-royce',
+    ],
+  },
   {
     group: 'Beyond the Wall',
     issue: '#1966',
@@ -1516,14 +1553,22 @@ describe.each(LOCALES)(
         'dacey-mormont',
         'harwin',
         'alyn',
-        'smalljon-umber',
-        'robett-glover',
         'wendel-manderly',
       ]) {
         expect(
           projected(id, ep(archive.series.episodeCeiling), locale),
           id,
         ).toStrictEqual([])
+        expect(projected(id, ch(73), locale), id).not.toStrictEqual([])
+      }
+
+      // The Smalljon's and Robett's show cards open with the North's stage
+      // 6 (#1965), at 53 and 57.
+      for (const [id, last] of [
+        ['smalljon-umber', 52],
+        ['robett-glover', 56],
+      ] as const) {
+        expect(projected(id, ep(last), locale), id).toStrictEqual([])
         expect(projected(id, ch(73), locale), id).not.toStrictEqual([])
       }
 
@@ -18135,10 +18180,16 @@ describe.each(LOCALES)(
       ).toStrictEqual([])
     })
 
-    it.each(['myranda', 'walda-frey'])('keeps %s off book pages', (owner) => {
+    it('keeps myranda off book pages', () => {
       expect(
-        projected(owner, ch(archive.series.chapterCeiling), locale),
+        projected('myranda', ch(archive.series.chapterCeiling), locale),
       ).toStrictEqual([])
+    })
+
+    // Walda's book cards open in Reek III (304), with the North's stage 6
+    // (#1965).
+    it('opens no book page for walda-frey before Reek III (304)', () => {
+      expect(projected('walda-frey', ch(303), locale)).toStrictEqual([])
     })
 
     // A one-medium card read at its snapshot's own ordering number in the

@@ -25,6 +25,8 @@ import {
 import { bookmarkAt } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 import { SKYPIEA_FACTIONS } from '~/test/skypieaFactions'
+import { THRILLER_BARK_FACTIONS } from '~/test/thrillerBarkFactions'
+import { WATER_SEVEN_FACTIONS } from '~/test/waterSevenFactions'
 
 import { factionIndex } from './factions.server'
 
@@ -78,6 +80,8 @@ const SAGAS: SagaFactionPins[] = [
   EAST_BLUE_FACTIONS,
   ALABASTA_FACTIONS,
   SKYPIEA_FACTIONS,
+  WATER_SEVEN_FACTIONS,
+  THRILLER_BARK_FACTIONS,
 ]
 
 const GATES = [...FIRST_GATES, ...SAGAS.flatMap(({ gates }) => gates)]
@@ -248,7 +252,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
   'thriller-bark-pirates': [
     ['perona', [349], [455]],
     ['absalom', [349, 917], [455, 925]],
-    ['gecko-moria', [349, 490], [455, 581]],
+    ['gecko-moria', [349], [455]],
   ],
   'supernovae': [
     ['monkey-d-luffy', [392], [498]],
@@ -497,6 +501,20 @@ describe('the factions of One Piece', () => {
     expect(coveredOn(archive, 'baroque-works', episode)).not.toContain('igaram')
     expect(coveredOn(archive, 'baroque-works', null)).toContain('igaram')
     expect(coveredOn(archive, 'alabasta-kingdom', null)).not.toContain('igaram')
+  })
+
+  // Their gate at 385 holds both steps in the manga, and one in the anime.
+  it('cover Oimo and Kashi on the giants’ page in chapters alone', () => {
+    const id = 'oimo-and-kashi'
+
+    for (const [bookmark, on, off] of [
+      [null, 'world-government', 'giant-warrior-pirates'],
+      [bookmarkAt('episode', 264), 'world-government', 'giant-warrior-pirates'],
+      [bookmarkAt('chapter', 384), 'giant-warrior-pirates', 'world-government'],
+    ] as const) {
+      expect(coveredOn(archive, on, bookmark)).toContain(id)
+      expect(coveredOn(archive, off, bookmark)).not.toContain(id)
+    }
   })
 
   it('are all listed with their members', () => {
