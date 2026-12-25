@@ -134,6 +134,13 @@ const AFFILIATIONS: Step[] = [
     ],
   },
   {
+    id: 'spoil',
+    episode: 375,
+    chapter: 483,
+    onRecord: 'both',
+    to: [`${ASSOCIATION[0]}, presidente`, `${ASSOCIATION[1]}, chairman`],
+  },
+  {
     id: 'gecko-moria',
     episode: 490,
     chapter: 581,
@@ -365,6 +372,31 @@ describe('the affiliations and roles of the Thriller Bark saga’s characters', 
       expect(latest(id, field, [unit, gate])).toStrictEqual(line(to))
     },
   )
+
+  // A pin below its record's own gate changes nothing a reader sees, so the
+  // numbers of the steps that open with a record are read as they are filed.
+  it.each(AFFILIATIONS)(
+    'file the affiliation of $id at $episode/$chapter',
+    ({ chapter, episode, id, to }) => {
+      const filed = archive
+        .dossierOf(recordIn(archive, id))
+        ?.affiliation.find(({ value }) => value.en === to[1])
+
+      expect([filed?.episode, filed?.chapter]).toStrictEqual([episode, chapter])
+    },
+  )
+
+  it('file every fact Yorki opens with at 380/487', () => {
+    const { epithet, origin, relationships, role, status } =
+      archive.dossierOf(recordIn(archive, 'yorki')) ?? {}
+
+    expect(
+      [epithet, origin, relationships, role, status].map((entries) => {
+        const [first] = Array.isArray(entries) ? entries : []
+        return [first?.episode, first?.chapter]
+      }),
+    ).toStrictEqual(Array.from({ length: 5 }, () => [380, 487]))
+  })
 
   // Chapter readers met him at 489, once his crew's story was over.
   it.each(YORKI)('open Yorki’s facts with him at %s %i', (unit, gate) => {
