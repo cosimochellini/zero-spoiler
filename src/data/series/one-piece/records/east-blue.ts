@@ -2161,7 +2161,11 @@ export const eastBlue: OnePieceSaga = {
         {
           episode: 17,
           chapter: 40,
-          value: { it: 'Sconfitto, in fuga', en: 'Defeated, fled' },
+          factions: ['black-cat-pirates'],
+          value: {
+            it: 'Pirati del Gatto Nero; sconfitto, in fuga',
+            en: 'Black Cat Pirates; defeated, fled',
+          },
         },
       ],
       epithet: [
@@ -2256,7 +2260,8 @@ export const eastBlue: OnePieceSaga = {
         },
         {
           episode: 17,
-          chapter: 41,
+          // Usopp disbands them in chapter 40.
+          chapter: 40,
           value: {
             it: 'Pirati di Usop, sciolti',
             en: 'Usopp Pirates, disbanded',
@@ -2846,11 +2851,11 @@ export const eastBlue: OnePieceSaga = {
             en: 'Arlong Pirates crewman',
           },
         },
-        // Camie’s friend who makes takoyaki at Sabaody, chapter 491 (p. 6–8,
-        // 14), episode 386, as his affiliation says.
+        // Camie’s friend who makes takoyaki at Sabaody. Chapter 491 tells of him
+        // without saying who he is; the crew recognises him in chapter 492.
         {
           episode: 386,
-          chapter: 491,
+          chapter: 492,
           value: { it: 'Venditore di takoyaki', en: 'Takoyaki seller' },
         },
       ],
@@ -2860,9 +2865,9 @@ export const eastBlue: OnePieceSaga = {
       },
       status: [
         { episode: 31, value: 'alive' },
-        // Hatchan History: caught by Macro's crew at chap=491 ep=386, freed by
-        // Zoro at chap=493 ep=388.
-        { episode: 386, chapter: 491, value: 'captured' },
+        // Caught by Macro's crew in chapter 491, but identified in 492; episode
+        // 386. Freed by Zoro in chapter 493, episode 388.
+        { episode: 386, chapter: 492, value: 'captured' },
         { episode: 388, chapter: 493, value: 'alive' },
       ],
       affiliation: [
@@ -2884,7 +2889,7 @@ export const eastBlue: OnePieceSaga = {
         // crew and he got away.
         {
           episode: 386,
-          chapter: 491,
+          chapter: 492,
           value: {
             it: 'Venditore di takoyaki a Sabaody',
             en: 'Takoyaki seller at Sabaody',
@@ -3107,7 +3112,8 @@ export const eastBlue: OnePieceSaga = {
         },
         {
           episode: 524,
-          chapter: 604,
+          // He flees in harness in chapter 604, and is freed in 605.
+          chapter: 605,
           value: {
             it: 'Nessuno: sfuggito ai Pirati di Caribou',
             en: 'Nobody’s: slipped free of the Caribou Pirates',

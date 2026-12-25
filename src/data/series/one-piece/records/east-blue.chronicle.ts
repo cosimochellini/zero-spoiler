@@ -1696,8 +1696,12 @@ export const eastBlueChronicles = {
         },
       },
     },
+    // The anime changes how Zeff loses his leg (the wiki's notes on him): each
+    // medium has its own story.
     {
       episode: 26,
+      chapter: 58,
+      source: 'episode',
       value: {
         title: {
           it: 'Lo scoglio e la gamba di Zef',
@@ -1710,6 +1714,21 @@ export const eastBlueChronicles = {
       },
     },
     {
+      episode: 26,
+      chapter: 58,
+      source: 'chapter',
+      value: {
+        title: {
+          it: 'Lo scoglio e la gamba di Zef',
+          en: 'The rock, and Zeff’s leg',
+        },
+        body: {
+          it: 'Colpito a terra da [[pearl|Pearl]] durante l’assedio al Baratie, Sanji ripensa a quando, ragazzino, un’onda lo spazzò via dalla nave da crociera appena abbordata dalla ciurma di [[zeff|Zef]]. Zef si tuffò per salvarlo, e un’altra onda affondò entrambe le navi. Si ritrovarono su uno scoglio deserto, dove Zef gli diede una parte del cibo e lo mandò sul lato opposto. Quando finì, Sanji andò a rubare la sacca di Zef: dentro c’era solo tesoro. Zef gli aveva dato tutto il cibo, ed era sopravvissuto tagliandosi una gamba e mangiandola.',
+          en: 'Knocked down by [[pearl|Pearl]] during the siege of the Baratie, Sanji remembers the boy he was, swept overboard by a wave from a cruise ship just raided by [[zeff|Zeff]]’s crew. Zeff dove in to save him, and another wave sank both ships. They were washed up on a deserted rock, where Zeff gave him a share of the food and sent him to the opposite side. When it ran out, Sanji went to steal Zeff’s bag: inside was only treasure. Zeff had given him all the food, and had survived by cutting off his own leg and eating it.',
+        },
+      },
+    },
+    {
       episode: 30,
       value: {
         title: {
@@ -1717,8 +1736,8 @@ export const eastBlueChronicles = {
           en: 'Thanks for everything, old man',
         },
         body: {
-          it: 'Ha dato da mangiare a [[gin|Gin]], un pirata affamato, e [[gin|Gin]] è tornato con la flotta di [[don-krieg|Don Creek]] a prendersi il ristorante. Sotto i colpi Sanji non ha ceduto il Baratie, e i cuochi hanno capito perché: da bambino, naufrago su uno scoglio, [[zeff|Zef]] gli ha dato tutto il cibo e ha perso una gamba per strapparlo al mare. Ora [[don-krieg|Don Creek]] è stato battuto da [[monkey-d-luffy|Rufy]], che vuole Sanji come cuoco, e tutti in cucina fingono che la sua zuppa sia immangiabile per spingerlo a partire. Sanji cade in ginocchio davanti a [[zeff|Zef]], lo ringrazia di tutto insultandolo, e salpa in cerca dell’All Blue.',
-          en: 'He fed [[gin|Gin]], a starving pirate, and [[gin|Gin]] came back with [[don-krieg|Don Krieg]]’s fleet to take the restaurant. Under the blows Sanji would not give up the Baratie, and the cooks learned why: as a boy, shipwrecked on a bare rock, he was given every scrap of food by [[zeff|Zeff]], who lost a leg pulling him from the sea. Now [[don-krieg|Don Krieg]] has been beaten by [[monkey-d-luffy|Luffy]], who wants Sanji as his cook, and everyone in the kitchen pretends his soup is inedible to push him out the door. Sanji drops to his knees before [[zeff|Zeff]], thanks him for everything while insulting him, and sails in search of the All Blue.',
+          it: 'Ha dato da mangiare a [[gin|Gin]], un pirata affamato, e [[gin|Gin]] è tornato con la flotta di [[don-krieg|Don Creek]] a prendersi il ristorante. Sotto i colpi Sanji non ha ceduto il Baratie, e i cuochi hanno capito perché: da bambino, naufrago su uno scoglio, [[zeff|Zef]] gli ha dato tutto il cibo e ha perso una gamba per salvarlo. Ora [[don-krieg|Don Creek]] è stato battuto da [[monkey-d-luffy|Rufy]], che vuole Sanji come cuoco, e tutti in cucina fingono che la sua zuppa sia immangiabile per spingerlo a partire. Sanji cade in ginocchio davanti a [[zeff|Zef]], lo ringrazia di tutto insultandolo, e salpa in cerca dell’All Blue.',
+          en: 'He fed [[gin|Gin]], a starving pirate, and [[gin|Gin]] came back with [[don-krieg|Don Krieg]]’s fleet to take the restaurant. Under the blows Sanji would not give up the Baratie, and the cooks learned why: as a boy, shipwrecked on a bare rock, he was given every scrap of food by [[zeff|Zeff]], who lost a leg to save him. Now [[don-krieg|Don Krieg]] has been beaten by [[monkey-d-luffy|Luffy]], who wants Sanji as his cook, and everyone in the kitchen pretends his soup is inedible to push him out the door. Sanji drops to his knees before [[zeff|Zeff]], thanks him for everything while insulting him, and sails in search of the All Blue.',
         },
       },
     },

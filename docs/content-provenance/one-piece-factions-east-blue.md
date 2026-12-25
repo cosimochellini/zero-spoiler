@@ -68,14 +68,14 @@ inventory. The factions filed before list only whom this issue adds.
 | Member                      | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | --------------------------- | -------------: | --------------: | -------------: | --------------: |
 | Usopp                       |              9 |              17 |             23 |              41 |
-| Ninjin, Piiman and Tamanegi |              9 |              17 |             23 |              41 |
+| Ninjin, Piiman and Tamanegi |              9 |              17 |             23 |              40 |
 
 ### Black Cat Pirates
 
 | Member | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | ------ | -------------: | --------------: | -------------: | --------------: |
 | Jango  |             10 |             128 |             26 |             172 |
-| Kuro   |             12 |              17 |             28 |              40 |
+| Kuro   |             12 |               — |             28 |               — |
 | Buchi  |             13 |               — |             32 |               — |
 | Sham   |             13 |               — |             32 |               — |
 
@@ -93,21 +93,16 @@ inventory. The factions filed before list only whom this issue adds.
 | ------- | -------------: | --------------: | -------------: | --------------: |
 | Arlong  |             31 |             387 |             71 |             492 |
 | Nami    |             31 |              37 |             71 |              81 |
-| Hatchan |             31 |             386 |             74 |             491 |
+| Hatchan |             31 |             386 |             74 |             492 |
 | Chew    |             33 |             387 |             75 |             492 |
 | Kuroobi |             36 |             387 |             75 |             492 |
-| Momoo   |             38 |             524 |             82 |             604 |
+| Momoo   |             38 |             524 |             82 |             605 |
 
 ### Roger Pirates
 
 | Member     | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | ---------- | -------------: | --------------: | -------------: | --------------: |
 | Gold Roger |            398 |             398 |            504 |             504 |
-| Buggy      |            752 |            1083 |            803 |            1056 |
-| Alvida     |            752 |            1086 |            803 |            1058 |
-| Mohji      |            752 |            1086 |            803 |            1058 |
-| Cabaji     |            752 |            1086 |            803 |            1058 |
-| Richie     |            752 |            1086 |            803 |            1058 |
 
 ### Buggy’s Delivery
 
@@ -132,19 +127,9 @@ inventory. The factions filed before list only whom this issue adds.
 
 ### Red Hair Pirates
 
-| Member      | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
-| ----------- | -------------: | --------------: | -------------: | --------------: |
-| Lucky Roux  |              4 |               — |              1 |               — |
-| Morgan      |              2 |               3 |              4 |               7 |
-| Koby        |              3 |               — |              7 |               — |
-| Fullbody    |             20 |               — |             43 |               — |
-| Bell-mère   |             35 |              35 |             78 |              78 |
-| Nezumi      |             36 |               — |             84 |               — |
-| Tashigi     |             49 |               — |             99 |               — |
-| Helmeppo    |             68 |               — |             83 |               — |
-| Jango       |            128 |               — |            172 |               — |
-| Hibari      |           1090 |               — |           1061 |               — |
-| Prince Grus |           1090 |               — |           1061 |               — |
+| Member     | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
+| ---------- | -------------: | --------------: | -------------: | --------------: |
+| Lucky Roux |              4 |               — |              1 |               — |
 
 ### Marines
 
@@ -190,7 +175,20 @@ Pirates at 1083 / 1056.
   [Episode 957](https://onepiece.fandom.com/index.php?oldid=2050518) and
   [Episode 1090](https://onepiece.fandom.com/index.php?oldid=2070683) do not say
   so.
-- **Buchi** and **Sham** stay current: no page read tells what becomes of them.
+- **Kuro, Buchi and Sham** stay current. Luffy throws the beaten Kuro to his
+  crew, who run for the ship
+  ([Chapter 40](https://onepiece.fandom.com/index.php?oldid=1947172)), and no
+  page read shows any of them leave.
+- **Hatchan** leaves at 386 / 492.
+  [Chapter 491](https://onepiece.fandom.com/index.php?oldid=2124796) tells of
+  Camie's friend without saying who he is; the crew recognises him in
+  [Chapter 492](https://onepiece.fandom.com/index.php?oldid=2136754).
+- **Momoo** flees still in harness in
+  [Chapter 604](https://onepiece.fandom.com/index.php?oldid=1947399), and is
+  freed in [Chapter 605](https://onepiece.fandom.com/index.php?oldid=2101287).
+- **The three children** leave when Usopp disbands the crew in
+  [Chapter 40](https://onepiece.fandom.com/index.php?oldid=1947172). Usopp joins
+  the Straw Hats at 17 / 41.
 - **Chew** and **Kuroobi** leave with Arlong, when Hatchan says that the Marines
   took the crew
   ([Chapter 492](https://onepiece.fandom.com/index.php?oldid=2136754),
@@ -269,11 +267,19 @@ SWORD's page alone, at 957–1112 / 956–1079, and never counted on the Marines
   ([Chapter 903](https://onepiece.fandom.com/index.php?oldid=2126889)); they
   were at 880.
 - Helmeppo: a Marine at chapter 83, as his role says, and SWORD at 1114 / 1080.
-- Kuro defeated at chapter 40, Hatchan at Sabaody at 386 / 491, Momoo free at
-  chapter 604.
+- Kuro: "Black Cat Pirates; defeated, fled" at 17 / 40. The three children's
+  crew is disbanded at 17 / 40.
+- Hatchan: seller at Sabaody, and captured, at 386 / 492. Momoo: free at 524
+  / 605.
 - Ninjin, Piiman and Tamanegi: their role is "Children who play at pirates". It
   repeated their crew's name.
-- Sanji's story at 26 / 69: "Zeff's crew".
+- Sanji's story of the rock: "Zeff's crew", and one text per medium, at episode
+  26 and chapter 58. In the anime Zeff cuts his leg free of the wreck
+  ([Episode 26](https://onepiece.fandom.com/index.php?oldid=2126929)); in the
+  manga he cuts it off on the rock and eats it
+  ([Chapter 57](https://onepiece.fandom.com/index.php?oldid=2062711),
+  [Chapter 58](https://onepiece.fandom.com/index.php?oldid=2062712)). The next
+  story, at 30 / 68, says that he lost it to save Sanji, which holds in both.
 
 Hina's unit stays at 128 / 217 for Fullbody. The cover of
 [Chapter 172](https://onepiece.fandom.com/index.php?oldid=2020746) tells it, but

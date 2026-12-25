@@ -42,7 +42,7 @@ describe('the East Blue leads’ dated steps', () => {
     },
   )
 
-  it('catches Hatchan at 386/491 and frees him at 388/493', () => {
+  it('catches Hatchan at 386/492 and frees him at 388/493', () => {
     expect(
       archive
         .datedOf(recordIn(archive, 'hatchan'), 'status')
@@ -53,7 +53,7 @@ describe('the East Blue leads’ dated steps', () => {
         ]),
     ).toStrictEqual([
       ['alive', 31, 74],
-      ['captured', 386, 491],
+      ['captured', 386, 492],
       ['alive', 388, 493],
     ])
   })

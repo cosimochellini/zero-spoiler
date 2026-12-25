@@ -4812,6 +4812,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2123818",
       "contentSha256": "90e2aaaf4a44ca1a0664cc2ee6daec66e89e11ac45d4cd92ad8779a2ec5f9bb0"
     },
+    "en-Chapter_57.json": {
+      "locale": "en",
+      "title": "Chapter 57",
+      "revision": 2062711,
+      "revisionDate": "2025-05-02T01:03:40Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_57",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2062711",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2062711",
+      "contentSha256": "954119b43221267fe5f04ab5bac22fef6dfd8463dee45e51a15471074d87ac7d"
+    },
     "en-Chapter_571-814.json": {
       "locale": "en",
       "title": "Chapter 571",

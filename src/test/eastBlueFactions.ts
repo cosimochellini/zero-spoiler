@@ -23,11 +23,11 @@ export const EAST_BLUE_FACTIONS: SagaFactionPins = {
     ],
     'usopp-pirates': [
       ['usopp', [9, 17], [23, 41]],
-      ['ninjin-piiman-and-tamanegi', [9, 17], [23, 41]],
+      ['ninjin-piiman-and-tamanegi', [9, 17], [23, 40]],
     ],
     'black-cat-pirates': [
       ['jango', [10, 128], [26, 172]],
-      ['kuro', [12, 17], [28, 40]],
+      ['kuro', [12], [28]],
       ['buchi', [13], [32]],
       ['sham', [13], [32]],
     ],
@@ -39,10 +39,10 @@ export const EAST_BLUE_FACTIONS: SagaFactionPins = {
     'arlong-pirates': [
       ['arlong', [31, 387], [71, 492]],
       ['nami', [31, 37], [71, 81]],
-      ['hatchan', [31, 386], [74, 491]],
+      ['hatchan', [31, 386], [74, 492]],
       ['chew', [33, 387], [75, 492]],
       ['kuroobi', [36, 387], [75, 492]],
-      ['momoo', [38, 524], [82, 604]],
+      ['momoo', [38, 524], [82, 605]],
     ],
     'roger-pirates': [['gold-roger', [398, 398], [504, 504]]],
     'buggys-delivery': [

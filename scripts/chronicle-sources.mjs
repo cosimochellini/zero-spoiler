@@ -929,125 +929,129 @@ export const CHRONICLE_SOURCES = {
     },
   },
   'sanji': {
-    20: {
+    '20': {
       source: 'https://onepiece.fandom.com/wiki/Episode_20',
       note: 'Threshold entry, rewritten and pinned to chapter 43 by #1829 so it shows at Sanji’s own first appearance. Chapter_43 / Episode_20: Fullbody and his date, the wine he names wrong, the fly in the soup, the table smashed, the cooks begging Sanji not to react, Fullbody beaten bloody for wasting food, and the line that picking a fight with a cook at sea is suicide. Zeff (chapter 46) and Luffy’s chore-boy work are left out, since both come after chapter 43.',
     },
-    26: {
+    '26:episode': {
       source: 'https://onepiece.fandom.com/wiki/Episode_26',
-      note: 'Candidate was episode 25-26 (Qref ep=25,26). The Zeff/rock flashback plays out during the Pearl fight and closes at the end of 26, per the episode’s own Long Summary: a wave sweeps Sanji overboard from Zeff’s raided ship, another sinks both, Zeff dives in but his leg is caught in the wreckage and he cuts it off with a chain to free himself, then marooned together he gives Sanji all the food and Sanji only discovers the missing leg and the empty food bag once his own rations run out. Corrected twice after review: a first pass wrongly had Zeff lose the leg secretly cutting it off on the island to eat, which is the manga account (Episode 26’s own Anime Notes flag this exact divergence) — the anime version above is what this site follows.',
+      note: 'Candidate was episode 25-26 (Qref ep=25,26). The Zeff/rock flashback plays out during the Pearl fight and closes at the end of 26, per the episode’s own Long Summary: a wave sweeps Sanji overboard from Zeff’s raided ship, another sinks both, Zeff dives in but his leg is caught in the wreckage and he cuts it off with a chain to free himself, then marooned together he gives Sanji all the food and Sanji only discovers the missing leg and the empty food bag once his own rations run out. Corrected twice after review: a first pass wrongly had Zeff lose the leg secretly cutting it off on the island to eat, which is the manga account (Episode 26’s own Anime Notes flag this exact divergence) — the anime version above is this story’s; the manga’s has its own since #2009.',
     },
-    30: {
+    '26:chapter': {
+      source: 'https://onepiece.fandom.com/wiki/Chapter_58',
+      note: 'Manga only (#2009): the anime changes how Zeff loses his leg. Chapter_57 Long Summary: the cruise ship raided, a wave throws Sanji overboard, Zeff jumps in, a bigger wave smashes both ships; Sanji wakes on a deserted rock, Zeff gives him a portion of the food and sends him to the other side, then severs his own leg with a boulder. Chapter_58: the food runs out, Sanji goes to steal Zeff’s bag and finds only treasure; Zeff had given him all the food and survived by eating his leg. Chapter: 58.',
+    },
+    '30': {
       source: 'https://onepiece.fandom.com/wiki/Episode_30',
       note: 'The soup, the prostration before Zeff, All Blue.',
     },
-    40: {
+    '40': {
       source: 'https://onepiece.fandom.com/wiki/Episode_40',
       note: 'No Qref citation; verified directly. Sanji loses the underwater phase against Kuroobi (held down, pressure-crushed) then beats him on land with a rapid combo and Mouton Shot, all within episode 40 — chronologically after the existing episode 30 entry.',
     },
-    77: {
+    '77': {
       source: 'https://onepiece.fandom.com/wiki/Episode_77',
       note: 'Candidate was episode 76, no Qref; 76 only shows the call starting. Sanji actually posing as Mr. 3 and fooling Mr. 0 resolves in 77, along with the Unluckies attacking and the Eternal Pose. Corrected to 77.',
     },
-    108: {
+    '108': {
       source: 'https://onepiece.fandom.com/wiki/Episode_108',
       note: 'Reworded by #2381. Episode_108 and chapters 173-174, with Arabasta_Arc, which cites chapter 173 / episode 108 for the call and the crew recognising Sanji, and chapter 174 / episode 108 for the trick that sends Crocodile outside and the bridge. The hour is chapter 173; Vivi leaving the room, her fear of being trapped and Sanji’s answer are chapter 174; Episode_108 has all three. Chopper as the decoy is left out: chapter 175 explains it.',
     },
-    116: {
+    '116': {
       source: 'https://onepiece.fandom.com/wiki/Episode_116',
       note: 'Bon Kurei’s Nami-transformation trick and Sanji finally seeing through it, ending the fight evenly, both resolve within 116.',
     },
-    186: {
+    '186': {
       source: 'https://onepiece.fandom.com/wiki/Episode_186',
       note: 'Confirms Sanji dislodged the gear choking off Enel’s storm machinery and is found blackened and unconscious; episode 184 (the issue’s candidate) only covers the boarding, before the sabotage. Chapter 285: the ship’s systems fail from his sabotage while he lies unconscious; 284 has the shock.',
     },
-    261: {
+    '261': {
       source: 'https://onepiece.fandom.com/wiki/Episode_261',
       note: 'Wanze appears at the end of 258, the fight runs through 259–260 and ends in 261 with the three sins and Santen Découpage throwing Wanze into the CP9 car. Candidate 257–258 → 261. Chapter (#366): 372, where Sanji cuts the suit apart, lists the three crimes and sends Wanze flying into the CP9 car (Chapter_372).',
     },
-    298: {
+    '298': {
       source: 'https://onepiece.fandom.com/wiki/Episode_298',
       note: 'Jabra’s sister story seen through, Diable Jambe, the key taken.',
     },
-    320: {
+    '320': {
       source: 'https://onepiece.fandom.com/wiki/Episode_320',
       note: 'The Franky Family brings the new posters at the end of episode 320: Black Leg Sanji, 77,000,000, with a drawing instead of a photo. The Fish-Man Island talk is earlier in the same episode.',
     },
-    347: THRILLER_BARK_ONE_AT_A_TIME,
-    353: THRILLER_BARK_AWAKE,
-    359: {
+    '347': THRILLER_BARK_ONE_AT_A_TIME,
+    '353': THRILLER_BARK_AWAKE,
+    '359': {
       source: 'https://onepiece.fandom.com/wiki/Absalom',
       note: 'Absalom’s history dates Sanji identifying his Devil Fruit and defeating him with Extra Hachis to ep 359 (chap 464, Qref); Lola’s interruption and Nami’s own defeat of Absalom come later, at ep 366. Chapter (#169): 464, the last event: Absalom attacks Sanji from behind while he holds Nami (a stab in the chapter, a kick on television, so the story says neither); Sanji gives up the dream and defeats him (Chapter_464 has the stab, Nami put down, the ability renounced and Extra Hachis (Absalom Qref chap=464 ep=359)).',
     },
-    403: {
+    '403': {
       source: 'https://onepiece.fandom.com/wiki/Episode_403',
       note: 'Corrected from 401: 401–402 only set up the Pacifista fight; Sanji’s Diable Jambe finishing blow alongside Zoro and Luffy against PX-1 lands within 403.',
     },
-    514: {
+    '514': {
       source: 'https://onepiece.fandom.com/wiki/Episode_514',
       note: 'Reads the news at Kamabakka (ep 512), the 99 recipes deal (ep 514).',
     },
-    529: {
+    '529': {
       source: 'https://onepiece.fandom.com/wiki/Episode_529',
       note: 'Episode 528 has the near-fatal blood loss; 529 confirms his S RH- blood type and reveals the two donors, behind a curtain, as the okama pirate twins Splash and Splatter.',
     },
-    566: {
+    '566': {
       source: 'https://onepiece.fandom.com/wiki/Episode_566',
       note: "Jinbe's water fist launches Wadatsumi skyward; Sanji follows him up through the air and finishes him with a flaming kick, Hell Memories.",
     },
-    580: PUNK_HAZARD_OFF_THE_SUNNY,
-    582: PUNK_HAZARD_OUT_OF_THE_CELL,
-    640: DRESSROSA_THE_ASSASSIN,
-    641: DRESSROSA_VIOLETS_MEMORIES,
-    655: {
+    '580': PUNK_HAZARD_OFF_THE_SUNNY,
+    '582': PUNK_HAZARD_OUT_OF_THE_CELL,
+    '640': DRESSROSA_THE_ASSASSIN,
+    '641': DRESSROSA_VIOLETS_MEMORIES,
+    '655': {
       source: 'https://onepiece.fandom.com/wiki/Episode_655',
       note: "Both halves are inside 655: Sanji pinned by the strings with Overheat winding up, and Law's log-Shambles swap from the shore. Second pass: none of Sanji's kicks connect — the admission is about a blocked one — and the log takes Law's own place, not Sanji's; both corrected.",
     },
-    763: {
+    '763': {
       source: 'https://onepiece.fandom.com/wiki/Episode_763',
       note: 'Episode_763 Long Summary (read through the MediaWiki API, #725): two days earlier, in Brook’s account, Bege shoots Pekoms after Pekoms offers to fail the mission out of gratitude, takes Sanji, Brook, Nami, Chopper and Caesar into his body fortress, and hands Sanji the Tea Party invitation: as third son of the Vinsmoke family he is to marry Big Mom’s daughter; Caesar explains the crew would fall under Big Mom; Sanji refuses, Bege turns the fortress on the crew and says the invitation cannot be refused, and Vito whispers something that makes Sanji ask how they know. Vito (filed 785) and Pudding (filed 786) stay unnamed. Moved from the issue’s ~759–760: Brook only starts this account in 762, and the invitation lands in 763. Chapter (#169): 813, the last event, the whisper (Chapter_813 Short Summary; the invitation itself starts at the end of 812).',
     },
-    764: OFF_TO_MEET_SOURCE,
-    794: {
+    '764': OFF_TO_MEET_SOURCE,
+    '794': {
       source: 'https://onepiece.fandom.com/wiki/Episode_794',
       note: 'Judge defeats Sanji in their duel and Reiju treats his wounds within this same episode; 793 only covers the challenge/buildup. Ichiji and Niji are not named since their own threshold (795) is one episode later. The brother whose face Sanji smashed is Yonji: 793 shows his face being fixed (Chapter 833, pages 3-4), and Yonji opens at 784. Chapter (#169): 833. Both passes put the story at 840 only for the line where Sanji remembers the dark cell; the manga first tells the iron mask and the dungeon in chapter 840 (Sanji/History Qref chap=840 ep=803), and episode 794 adds the memory early. The line was cut in both locales, and the rest (duel, kicks only, Judge striking through his own soldier, Reiju tending him) is chapter 833 (Qref chap=833 ep=794). Raised from 833 to 837: the story names Judge, whose record opens at chapter 837.',
     },
-    795: {
+    '795': {
       source: 'https://onepiece.fandom.com/wiki/Episode_795',
       note: 'Filed late: the challenge and the childhood flashback are episode 793.',
     },
-    803: {
+    '803': {
       source: 'https://onepiece.fandom.com/wiki/Episode_803',
       note: 'Episode 803 and Chapter 840 show the threat to Zeff, the unchanged body, the funeral and Sanji’s confinement. His escape follows in Episode 804 and Chapter 841. Chapter source: https://onepiece.fandom.com/wiki/Chapter_840.',
     },
-    820: FAKE_CUFFS_SOURCE,
-    825: {
+    '820': FAKE_CUFFS_SOURCE,
+    '825': {
       source: 'https://onepiece.fandom.com/wiki/Episode_825',
       note: 'The bento, the punch, Sanji saying he wants to go back, Luffy decides to crash the wedding.',
     },
-    832: {
+    '832': {
       source: 'https://onepiece.fandom.com/wiki/Episode_832',
       note: 'Corrected from the candidate 834–835: the third-eye reveal and Sanji’s compliment calling it beautiful happen at the altar in episode 832 (confirmed via Charlotte Pudding’s own wiki page, chapter 862). Episodes 834–835 cover a later, different scene (the Vinsmokes’ near-assassination) with no third-eye content. Chapter (#169): 862, the last event: Sanji calls the third eye beautiful; Pudding, whose mother made her hide it, breaks down and cannot shoot (Charlotte Pudding: Big Mom finds the third eye creepy and talked Pudding into growing her bangs over it (Qref chap=862 ep=832); Chapter_862: Pudding shows the eye and Sanji is shocked, but because he finds it beautiful). Shared with Pudding (#1999, #2136): filed under her too as FIRST_TO_SAY_IT, so it no longer links her.',
     },
-    842: HELD_ON_THE_ROOF_SOURCE,
-    843: OUT_OF_THE_CASTLE_SOURCE,
-    866: {
+    '842': HELD_ON_THE_ROOF_SOURCE,
+    '843': OUT_OF_THE_CASTLE_SOURCE,
+    '866': {
       source: 'https://onepiece.fandom.com/wiki/Episode_866',
       note: 'By 866 Sanji finishes the cake and it is sent out as bait; Big Mom catches its scent and breaks off chasing the Sunny to pursue it instead. Episode 863 is included as the moment Sanji refuses to poison it.',
     },
-    925: {
+    '925': {
       source: 'https://onepiece.fandom.com/wiki/Episode_925',
       note: 'Candidate 924–925 (Qref ep=924,925). 924 ends with Page One rampaging through the Flower Capital destroying soba shops, Sanji running away, then turning back at the citizens’ cries and taking out the raid suit. The suit itself is only activated in 925: the can, Stealth Black renamed Soba Mask, the kick that knocks Page One down, the cape shield, invisibility, Page One throwing him into houses unharmed, the last attack and the escape into the sky while Usopp, Law and Franky flee. Filed at 925. The episode has the kick to the throat; the character history says stomach, so the body just says a kick.',
     },
-    1020: {
+    '1020': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1020',
       note: 'Candidate 1020. The build-up runs from 1010 (Sanji hears a woman being harassed on the stairs with Luffy and Jinbe) through 1011 (the web trap, the corpses in the closet), 1013 (her ancient spider form) and 1016 (he burns the webs with Diable Jambe but cannot attack Black Maria, who questions him about Robin). 1020 has the women’s game that knocks him out, the web crucifixion, the brass knuckles, his cry for Robin broadcast by the Marys, and Robin’s giant arm striking Black Maria before the last blow. Brook freeing him is 1021 and is left out, so 1020 holds everything the story says.',
     },
-    1061: {
+    '1061': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1061',
       note: 'Copied Vinsmoke weapons, Ifrit Jambe, Queen sent off Onigashima, Sanji collapses.',
     },
-    1141: {
+    '1141': {
       source: 'https://onepiece.fandom.com/wiki/Episode_1141',
       note: 'Candidate was 1141 (Qref ep=1141). Episode 1140 has Luffy return in Gear 5 and punch Kizaru away from Bonney and Kuma; Luffy launching Saturn, Vegapunk staying behind and Sanji deflecting Kizaru’s beam with his leg are in 1141. The beam’s target is left unnamed: the Long Summary says Vegapunk, Sanji/History says Bonney.',
     },

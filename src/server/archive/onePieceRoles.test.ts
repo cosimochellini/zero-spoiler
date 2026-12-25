@@ -150,7 +150,7 @@ const ROLES: { changes: Change[]; id: string }[] = [
     changes: [
       {
         episode: 386,
-        chapter: 491,
+        chapter: 492,
         from: role('Membro dei Pirati di Arlong', 'Arlong Pirates crewman'),
         to: role('Venditore di takoyaki', 'Takoyaki seller'),
       },
