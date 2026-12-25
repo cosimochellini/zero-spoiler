@@ -57,9 +57,8 @@ export const TITLES = {
     'funk-brothers': 'Kelly Funk',
     // The Wano saga's (#2017).
     'hyogoro-family': 'Hyougoro Family',
-    // The Egghead saga's (#2018). NEO MADS is on the page of the group before it.
+    // The Egghead saga's (#2018).
     'cp8': 'CP8',
-    'neo-mads': 'MADS',
     'ssg': 'SSG',
   },
   'hunter-x-hunter': {
@@ -379,6 +378,13 @@ export const CHAPTER_LATE = {
   // #2016: Dagama comes from there in chapter 704; the wiki dates the first
   // sight of the kingdom, chapter 823.
   'prodence-kingdom': 704,
+  // #2018: Rosward calls Kuma the former king of the country in chapter 908;
+  // Brannew tells the Marines of the SSG in chapter 957; Lucci tells of the lost
+  // CP8 ship in chapter 1068. The wiki dates the first sight of each, chapters
+  // 1095, 1059 and 1076.
+  'sorbet-kingdom': 908,
+  'ssg': 957,
+  'cp8': 1068,
 }
 
 /**
@@ -404,6 +410,9 @@ export const EPISODE_KEPT = {
   // #2016: Dagama comes from there in episode 633 (chapter 704); the wiki dates
   // the first sight of the kingdom, episode 778.
   'prodence-kingdom': 633,
+  // #2018: Kuma is its former king, a slave at Mary Geoise, in episode 888
+  // (chapter 908); the wiki dates the first sight of the country, episode 1129.
+  'sorbet-kingdom': 888,
   // Momonga's men recall the stories about the crew in episode 410 (chapter
   // 516); the wiki dates the first sight of it, episode 415.
   'kuja-pirates': 410,

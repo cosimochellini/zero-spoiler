@@ -16,7 +16,7 @@ no picture of the wiki: a synopsis seldom gives the exact words.
   1100 / 1069, and leads the SSG until he dies.
 - Garling leaves the Knights of God where he becomes an Elder. His page: "prior
   to this, he held the position of Supreme Commander of the Knights of God"
-  ([Figarland Garling](https://onepiece.fandom.com/index.php?oldid=2142031)).
+  ([Figarland Garling](https://onepiece.fandom.com/index.php?oldid=2128201)).
 - Hibari, Prince Grus and Helmeppo are in SWORD from chapter 1061 for chapter
   readers, and from episode 1114 in the anime.
 - Clapp, Kuma and Bonney are past members of the Sorbet Kingdom. Their present
@@ -37,7 +37,7 @@ no picture of the wiki: a synopsis seldom gives the exact words.
 | Sorbet Kingdom        |     888 |     908 | Kuma is told to be its former king.                                 | [Chapter 908](https://onepiece.fandom.com/index.php?oldid=2132002), [Episode 888](https://onepiece.fandom.com/index.php?oldid=1977184), [Sorbet Kingdom](https://onepiece.fandom.com/index.php?oldid=2142319) |
 | Special Science Group |    1096 |     957 | The Marines are told of its work, which is to replace the Warlords. | [Chapter 957](https://onepiece.fandom.com/index.php?oldid=2075183), [Episode 1096](https://onepiece.fandom.com/index.php?oldid=2039000), [SSG](https://onepiece.fandom.com/index.php?oldid=2134712)           |
 | Cipher Pol 8          |    1108 |    1068 | Lucci tells of its lost ship.                                       | [Chapter 1068](https://onepiece.fandom.com/index.php?oldid=2101271), [Episode 1108](https://onepiece.fandom.com/index.php?oldid=2011888), [CP8](https://onepiece.fandom.com/index.php?oldid=2114123)          |
-| NEO MADS              |       — |    1078 | The cover: its formation.                                           | [Chapter 1078](https://onepiece.fandom.com/index.php?oldid=2099464), [MADS](https://onepiece.fandom.com/index.php?oldid=2139707)                                                                              |
+| NEO MADS              |       — |    1078 | The cover: its formation.                                           | [Chapter 1078](https://onepiece.fandom.com/index.php?oldid=2099464), [NEO MADS](https://onepiece.fandom.com/index.php?oldid=2127705)                                                                          |
 
 - **Special Science Group.** An open doubt for the anime: the group's page cites
   episode 958 for the name, and the synopsis of neither 957 nor 958 has it
@@ -184,8 +184,8 @@ the first inventory.
   [Episode 1142](https://onepiece.fandom.com/index.php?oldid=2097329)): former
   from there. A fall is not a death: nothing on his page says it before.
 - **The Elders** are World Nobles by
-  [Chapter 1086](https://onepiece.fandom.com/index.php?oldid=2140026) and
-  [Five Elders](https://onepiece.fandom.com/index.php?oldid=2142038). Saturn,
+  [Chapter 1086](https://onepiece.fandom.com/index.php?oldid=2112788) and
+  [Five Elders](https://onepiece.fandom.com/index.php?oldid=2137168). Saturn,
   the first met, has both groups from his record on. He dies as he is removed,
   1155 / 1125, and his last line keeps both.
 - **Kuma** is Sorbet's from 1130 / 1096, where the flashback has him live there,
@@ -217,12 +217,12 @@ the first inventory.
   ([Bekori](https://onepiece.fandom.com/index.php?oldid=2116807)).
 - **Clapp** is dead when his record opens
   ([Chapter 1095](https://onepiece.fandom.com/index.php?oldid=2111674),
-  [Clapp](https://onepiece.fandom.com/index.php?oldid=2140999)).
+  [Clapp](https://onepiece.fandom.com/index.php?oldid=2076110)).
 - **Alpha** is the nurse of the church until 1135 / 1101, where her tie to
   Cipher Pol 8 is told
   ([Chapter 1101](https://onepiece.fandom.com/index.php?oldid=2031353),
   [Episode 1135](https://onepiece.fandom.com/index.php?oldid=2101530),
-  [Alpha](https://onepiece.fandom.com/index.php?oldid=2141648)).
+  [Alpha](https://onepiece.fandom.com/index.php?oldid=2113662)).
 - **Sentomaru** has no tag again after 1100 / 1069. The line says that he was
   once of the Marines from 1125 / 1091, where Kizaru takes back the Seraphim
   ([Chapter 1091](https://onepiece.fandom.com/index.php?oldid=2111671),
@@ -277,7 +277,7 @@ stands on Cipher Pol 8.
 - The Rocks Pirates at God Valley, chapter 1096: #2019.
 - York as a World Noble: promised to her, not told by chapter 1125 (#2019).
 - Sentomaru in the SSG: his page has him in the Science Unit
-  ([Sentomaru](https://onepiece.fandom.com/index.php?oldid=2140843)).
+  ([Sentomaru](https://onepiece.fandom.com/index.php?oldid=2134700)).
 - The five drawings, below. File names on the wiki to compare them with: "SSG
   Manga Infobox.png", "Sorbet Original Castle.png", "Castle Town.png", "NEO
   MADS.png".

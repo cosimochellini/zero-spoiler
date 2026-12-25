@@ -18522,6 +18522,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2127704",
       "contentSha256": "35c5cc08715dd0e8e20fb1963003ec073bd852b226b716cc46c08e9d006d0142"
     },
+    "en-NEO_MADS.json": {
+      "locale": "en",
+      "title": "NEO MADS",
+      "revision": 2127705,
+      "revisionDate": "2026-07-30T05:02:03Z",
+      "url": "https://onepiece.fandom.com/wiki/NEO_MADS",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2127705",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2127705",
+      "contentSha256": "c63e38842bc963213b263862ede0a77b6632819dafe0612e7c051cc66f4692de"
+    },
     "en-Naglfar.json": {
       "locale": "en",
       "title": "Naglfar",
