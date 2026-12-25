@@ -1594,6 +1594,25 @@ export const eastBlue: OnePieceSaga = {
             en: 'Red Hair Pirates, captain; Emperor',
           },
         },
+        // The flashback has him in the crew until Roger disbands it (#2017).
+        {
+          episode: 966,
+          chapter: 966,
+          factions: ['red-hair-pirates', 'emperors', 'roger-pirates'],
+          value: {
+            it: 'Pirati del Rosso, capitano; Imperatore; un tempo apprendista dei Pirati di Roger',
+            en: 'Red Hair Pirates, captain; Emperor; once an apprentice of the Roger Pirates',
+          },
+        },
+        {
+          episode: 969,
+          chapter: 968,
+          factions: ['red-hair-pirates', 'emperors'],
+          value: {
+            it: 'Pirati del Rosso, capitano; Imperatore; un tempo apprendista dei Pirati di Roger',
+            en: 'Red Hair Pirates, captain; Emperor; once an apprentice of the Roger Pirates',
+          },
+        },
       ],
       epithet: [{ episode: 4, value: { it: 'Il Rosso', en: 'Red-Haired' } }],
       bounty: [{ episode: 958, value: 4_048_900_000 }],
@@ -1779,6 +1798,25 @@ export const eastBlue: OnePieceSaga = {
           value: {
             it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; ex membro della Flotta dei Sette',
             en: 'Buggy Pirates, captain; Buggy’s Delivery, chairman; former Warlord',
+          },
+        },
+        // As Shanks: in Roger’s crew until it is disbanded (#2017).
+        {
+          episode: 966,
+          chapter: 966,
+          factions: ['buggy-pirates', 'buggys-delivery', 'roger-pirates'],
+          value: {
+            it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; ex membro della Flotta dei Sette; un tempo apprendista dei Pirati di Roger',
+            en: 'Buggy Pirates, captain; Buggy’s Delivery, chairman; former Warlord; once an apprentice of the Roger Pirates',
+          },
+        },
+        {
+          episode: 969,
+          chapter: 968,
+          factions: ['buggy-pirates', 'buggys-delivery'],
+          value: {
+            it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; ex membro della Flotta dei Sette; un tempo apprendista dei Pirati di Roger',
+            en: 'Buggy Pirates, captain; Buggy’s Delivery, chairman; former Warlord; once an apprentice of the Roger Pirates',
           },
         },
         // Named one of the new Four Emperors at 1080 (chapter 1053), and put

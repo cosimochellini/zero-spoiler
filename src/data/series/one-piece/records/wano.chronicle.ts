@@ -716,7 +716,7 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Tra gli sconfitti', en: 'Among the beaten' },
         body: {
-          it: 'Da quando [[kaido|Kaido]] ha decapitato lo shogun, l’Oniwabanshu serve i Pirati delle Cento Bestie, e a Onigashima combatte contro i samurai dell’assalto mentre il virus Ice Oni di [[queen|Queen]] si diffonde. Anche [[hyogoro|Hyogoro]] viene contagiato, e con le ultime forze si scaglia contro i nemici. Quando ha finito, l’Oniwabanshu e il Mimawarigumi sono quasi al completo a terra, e Daikoku è tra gli sconfitti.',
+          it: 'Da quando [[kaido|Kaido]] ha decapitato lo shogun, i Guardiani del cortile servono i Pirati delle Cento Bestie, e a Onigashima combattono contro i samurai dell’assalto mentre il virus Ice Oni di [[queen|Queen]] si diffonde. Anche [[hyogoro|Hyogoro]] viene contagiato, e con le ultime forze si scaglia contro i nemici. Quando ha finito, i Guardiani del cortile e il Mimawarigumi sono quasi al completo a terra, e Daikoku è tra gli sconfitti.',
           en: 'Since [[kaido|Kaido]] beheaded the shogun, the Oniwabanshu have served the Beasts Pirates, and on Onigashima they fight the samurai of the raid while [[queen|Queen]]’s Ice Oni virus spreads. [[hyogoro|Hyogoro]] is infected too, and with the last of his strength he goes after the enemy. By the time he is done, nearly all of the Oniwabanshu and the Mimawarigumi lie beaten, and Daikoku is one of them.',
         },
       },
@@ -732,7 +732,7 @@ export const wanoChronicles = {
           en: 'A skeleton in the castle',
         },
         body: {
-          it: 'La geisha che l’Oniwabanshu aveva messo alle strette nel castello di [[kurozumi-orochi|Orochi]] si è dissolta quando i ninja l’hanno attaccata, e loro si sono divisi per trovare quella vera. Durante la ricerca Raijin e [[fujin|Fujin]] incontrano qualcosa di peggio, uno scheletro fluttuante che scambiano per un fantasma. Scappano, e anche gli altri si spaventano. È l’anima di [[brook|Brook]], uscita per proteggere [[nico-robin|Robin]], e alla fine i ninja si accorgono che non li attacca.',
+          it: 'La geisha che i Guardiani del cortile avevano messo alle strette nel castello di [[kurozumi-orochi|Orochi]] si è dissolta quando i ninja l’hanno attaccata, e loro si sono divisi per trovare quella vera. Durante la ricerca Raijin e [[fujin|Fujin]] incontrano qualcosa di peggio, uno scheletro fluttuante che scambiano per un fantasma. Scappano, e anche gli altri si spaventano. È l’anima di [[brook|Brook]], uscita per proteggere [[nico-robin|Robin]], e alla fine i ninja si accorgono che non li attacca.',
           en: 'The geisha the Oniwabanshu had cornered in [[kurozumi-orochi|Orochi]]’s castle fell apart when they attacked her, and the ninja have split up to find the real one. While searching, Raijin and [[fujin|Fujin]] meet something worse, a floating skeleton that they take for a ghost. They run from it, and the others take fright too. It is the soul of [[brook|Brook]], out to protect [[nico-robin|Robin]], and in the end the ninja realise that it is not attacking them.',
         },
       },
@@ -743,7 +743,7 @@ export const wanoChronicles = {
       value: {
         title: { it: 'Il suo grido', en: 'Her scream' },
         body: {
-          it: 'Dopo l’esecuzione di [[shimotsuki-yasuie|Yasuie]] i Cappello di Paglia combattono contro gli uomini di [[kurozumi-orochi|Orochi]], e nella lotta entra anche l’Oniwabanshu. Raijin e [[fujin|Fujin]] si avventano su [[kozuki-hiyori|Hiyori]], e il grido di lei si sente in mezzo allo scontro. [[roronoa-zoro|Zoro]] la raggiunge per primo: allontana Raijin e la porta al sicuro.',
+          it: 'Dopo l’esecuzione di [[shimotsuki-yasuie|Yasuie]] i Cappello di Paglia combattono contro gli uomini di [[kurozumi-orochi|Orochi]], e nella lotta entrano anche i Guardiani del cortile. Raijin e [[fujin|Fujin]] si avventano su [[kozuki-hiyori|Hiyori]], e il grido di lei si sente in mezzo allo scontro. [[roronoa-zoro|Zoro]] la raggiunge per primo: allontana Raijin e la porta al sicuro.',
           en: 'After [[shimotsuki-yasuie|Yasuie]]’s execution the Straw Hats are fighting [[kurozumi-orochi|Orochi]]’s men, and the Oniwabanshu join in. Raijin and [[fujin|Fujin]] go for [[kozuki-hiyori|Hiyori]], and her scream is heard across the fight. [[roronoa-zoro|Zoro]] is the first to reach her: he drives Raijin away from her and carries her out of danger.',
         },
       },
@@ -767,7 +767,7 @@ export const wanoChronicles = {
       value: {
         title: { it: 'In due su Hiyori', en: 'Two after Hiyori' },
         body: {
-          it: 'L’Oniwabanshu arriva nello scontro scoppiato dopo l’esecuzione di [[shimotsuki-yasuie|Yasuie]] e, grazie a [[basil-hawkins|Hawkins]], riconosce i Pirati di Cappello di Paglia. Fujin e [[raijin|Raijin]] attaccano [[kozuki-hiyori|Hiyori]], che grida. Prima che i due possano fare altro, [[roronoa-zoro|Zoro]] la raggiunge e la porta al sicuro.',
+          it: 'I Guardiani del cortile arrivano nello scontro scoppiato dopo l’esecuzione di [[shimotsuki-yasuie|Yasuie]] e, grazie a [[basil-hawkins|Hawkins]], riconoscono i Pirati di Cappello di Paglia. Fujin e [[raijin|Raijin]] attaccano [[kozuki-hiyori|Hiyori]], che grida. Prima che i due possano fare altro, [[roronoa-zoro|Zoro]] la raggiunge e la porta al sicuro.',
           en: 'The Oniwabanshu reach the fight that has broken out after [[shimotsuki-yasuie|Yasuie]]’s execution and, with [[basil-hawkins|Hawkins]]’s help, recognise the Straw Hat Pirates. Fujin and [[raijin|Raijin]] attack [[kozuki-hiyori|Hiyori]], who screams. Before the two of them can do more, [[roronoa-zoro|Zoro]] gets to her and takes her away to safety.',
         },
       },

@@ -29,6 +29,7 @@ import { loadedSeries } from '~/test/series'
 import { SKYPIEA_FACTIONS } from '~/test/skypieaFactions'
 import { SUMMIT_WAR_FACTIONS } from '~/test/summitWarFactions'
 import { THRILLER_BARK_FACTIONS } from '~/test/thrillerBarkFactions'
+import { WANO_FACTIONS } from '~/test/wanoFactions'
 import { WATER_SEVEN_FACTIONS } from '~/test/waterSevenFactions'
 
 import { factionIndex } from './factions.server'
@@ -88,6 +89,7 @@ const SAGAS: SagaFactionPins[] = [
   SUMMIT_WAR_FACTIONS,
   FISH_MAN_ISLAND_FACTIONS,
   DRESSROSA_FACTIONS,
+  WANO_FACTIONS,
 ]
 
 const GATES = [...FIRST_GATES, ...SAGAS.flatMap(({ gates }) => gates)]
@@ -334,10 +336,10 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['jack', [757], [809]],
     ['basil-hawkins', [894], [911]],
     ['x-drake', [894, 1001], [912, 990]],
-    ['page-one', [923], [929]],
+    ['page-one', [923], [929, 1148]],
     ['king', [923], [935]],
     ['queen', [930], [935]],
-    ['ulti', [982], [980]],
+    ['ulti', [982], [980, 1146]],
     ['whos-who', [982], [980]],
     ['black-maria', [982], [980]],
     ['sasaki', [982], [980]],

@@ -1275,48 +1275,6 @@ const ROLES: { changes: Change[]; id: string }[] = [
     ],
   },
   {
-    id: 'daikoku',
-    changes: [
-      {
-        episode: 995,
-        chapter: 986,
-        from: role(
-          'Ninja dell’Oniwabanshu di Orochi',
-          'Orochi Oniwabanshu ninja',
-        ),
-        to: role('Ninja dei Pirati delle Cento Bestie', 'Beasts Pirates ninja'),
-      },
-    ],
-  },
-  {
-    id: 'raijin',
-    changes: [
-      {
-        episode: 995,
-        chapter: 986,
-        from: role(
-          'Ninja dell’Oniwabanshu di Orochi',
-          'Orochi Oniwabanshu ninja',
-        ),
-        to: role('Ninja dei Pirati delle Cento Bestie', 'Beasts Pirates ninja'),
-      },
-    ],
-  },
-  {
-    id: 'fujin',
-    changes: [
-      {
-        episode: 995,
-        chapter: 986,
-        from: role(
-          'Ninja dell’Oniwabanshu di Orochi',
-          'Orochi Oniwabanshu ninja',
-        ),
-        to: role('Ninja dei Pirati delle Cento Bestie', 'Beasts Pirates ninja'),
-      },
-    ],
-  },
-  {
     id: 'ginny',
     changes: [
       {

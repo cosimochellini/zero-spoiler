@@ -915,6 +915,24 @@ export const alabasta: OnePieceSaga = {
             en: 'Keeper of the Twin Cape lighthouse; once ship’s doctor of the Roger Pirates',
           },
         },
+        // The flashback has him in the crew until Roger disbands it (#2017).
+        {
+          episode: 966,
+          chapter: 966,
+          factions: ['roger-pirates'],
+          value: {
+            it: 'Guardiano del faro dei Promontori Gemelli; un tempo medico di bordo dei Pirati di Roger',
+            en: 'Keeper of the Twin Cape lighthouse; once ship’s doctor of the Roger Pirates',
+          },
+        },
+        {
+          episode: 969,
+          chapter: 968,
+          value: {
+            it: 'Guardiano del faro dei Promontori Gemelli; un tempo medico di bordo dei Pirati di Roger',
+            en: 'Keeper of the Twin Cape lighthouse; once ship’s doctor of the Roger Pirates',
+          },
+        },
       ],
       chronicle: alabastaChronicles.crocus,
     },

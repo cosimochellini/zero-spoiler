@@ -6,6 +6,7 @@ import type { OnePieceEntity } from './saga'
 import { SKYPIEA_GROUPS } from './skypiea.factions'
 import { SUMMIT_WAR_GROUPS } from './summit-war.factions'
 import { THRILLER_BARK_GROUPS } from './thriller-bark.factions'
+import { WANO_GROUPS } from './wano.factions'
 import { WATER_SEVEN_GROUPS } from './water-seven.factions'
 
 /**
@@ -464,6 +465,7 @@ export const WANO_FACTIONS: OnePieceEntity[] = [
     visual: { art: 'cross-guild', tint: 'teal' },
   },
   ...EAST_BLUE_GROUPS.wano,
+  ...WANO_GROUPS,
 ]
 
 /** Named after Wano. */

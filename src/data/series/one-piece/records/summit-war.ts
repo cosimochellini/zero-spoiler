@@ -3901,7 +3901,7 @@ export const summitWar: OnePieceSaga = {
         {
           episode: 958,
           value: {
-            it: 'Pirati di Rocks, ex membro',
+            it: 'Pirati Rocks, ex membro',
             en: 'Rocks Pirates, former member',
           },
         },

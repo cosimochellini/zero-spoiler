@@ -116,13 +116,6 @@ const FACTS = [
   },
   {
     owner: 'raizo',
-    field: 'affiliation',
-    shows: 'Ninja of Wano, in hiding on Zou',
-    episode: 768,
-    chapter: 817,
-  },
-  {
-    owner: 'raizo',
     field: 'epithet',
     shows: 'Raizo of the Mist',
     episode: 768,

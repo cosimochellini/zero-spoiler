@@ -877,9 +877,10 @@ saga's in `<saga>.factions.ts`, as
 [the Summit War saga's](content-provenance/one-piece-factions-summit-war.md)
 (#2014),
 [the Fish-Man Island saga's](content-provenance/one-piece-factions-fish-man-island.md)
-(#2015) and
+(#2015),
 [the Dressrosa saga's](content-provenance/one-piece-factions-dressrosa.md)
-(#2016). It opens no page until #2008. Filing and opening are separate: a series
+(#2016) and [the Wano saga's](content-provenance/one-piece-factions-wano.md)
+(#2017). It opens no page until #2008. Filing and opening are separate: a series
 lists `faction` in its `kinds` with its first record, and
 `features.factionPages` opens `/{series}/{locale}/factions` and
 `/{series}/{locale}/factions/{id}`, the link in the bar, the links from a
