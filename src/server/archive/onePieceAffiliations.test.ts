@@ -26,6 +26,7 @@ type Moved = [
   onRecordChapter?: true,
 ]
 
+// The Dressrosa saga's own are in `./dressrosaAffiliations.test` (#2016).
 const MOVED: Moved[] = [
   // #2279: Spoil names the Victims’ Association; the two are pirates before.
   [
@@ -42,14 +43,6 @@ const MOVED: Moved[] = [
     608,
     'Staff at her friend Hatchan’s takoyaki stand',
     'Mermaid Café, Fish-Man Island',
-  ],
-  // #986: ch 817, where Kin'emon tells whose son he is; ep 768 adapts it.
-  [
-    'momonosuke',
-    768,
-    817,
-    'Kin’emon’s son, so he says',
-    'Kozuki Momonosuke, heir of Wano',
   ],
   // #980: the steps filed later than their scene, or (Smoker, Tashigi)
   // earlier, at a promotion Smoker refused in ch 212.
@@ -152,12 +145,18 @@ const MOVED: Moved[] = [
     'Blackbeard Pirates',
   ],
   ['jinbe', 466, 557, 'Seven Warlords of the Sea', 'Former Warlord'],
-  ['jinbe', 980, 976, 'Former Warlord', 'Straw Hat Pirates'],
+  [
+    'jinbe',
+    980,
+    976,
+    'Former captain of the Sun Pirates; former Warlord',
+    'Straw Hat Pirates',
+  ],
   [
     'wadatsumi',
     790,
     830,
-    'Flying Dutchman, Vander Decken’s underling',
+    'Flying Pirates, Vander Decken’s underling; banished from Fish-Man Island',
     'Sun Pirates',
   ],
   [
@@ -167,82 +166,23 @@ const MOVED: Moved[] = [
     'Sun Pirates, doctor',
     'Sun Pirates, vice captain, under Big Mom',
   ],
-  ['x-drake', 957, 956, 'Beasts Pirates, Tobiroppo', 'Marines, SWORD captain'],
+  [
+    'x-drake',
+    957,
+    956,
+    'Beasts Pirates, Tobiroppo; Drake Pirates, captain',
+    'Marines, SWORD captain',
+  ],
   ['t-bone', 1116, 1082, 'Marines, captain', 'Marines, vice admiral'],
   ['jabra', 1117, 1083, 'Cipher Pol 9', 'Cipher Pol 0'],
   ['kumadori', 1117, 1083, 'Cipher Pol 9', 'Cipher Pol 0'],
   ['fukurou', 1117, 1083, 'Cipher Pol 9', 'Cipher Pol 0'],
-  [
-    'vergo',
-    599,
-    673,
-    undefined,
-    'Marines, vice admiral of G-5, secretly Doflamingo’s man',
-  ],
-  [
-    'baby-5',
-    710,
-    771,
-    'Donquixote Pirates, assassin and servant',
-    'Happo Navy, Sai’s fiancée',
-  ],
-  [
-    'riku-doldo-iii',
-    740,
-    796,
-    'Former king of Dressrosa, deposed',
-    'King of Dressrosa, restored',
-  ],
-  [
-    'rebecca',
-    740,
-    796,
-    'Colosseum gladiator of Dressrosa',
-    'Riku royal family, princess',
-  ],
-  ['rebecca', 742, 797, 'Riku royal family, princess', 'Riku royal family'],
-  [
-    'viola',
-    742,
-    797,
-    'Riku royal family, princess',
-    'Riku royal family, crown princess',
-  ],
-  [
-    'viola',
-    660,
-    728,
-    'Donquixote Pirates, Violet',
-    'Riku royal family, princess',
-  ],
-  [
-    'kanjuro',
-    936,
-    939,
-    'Samurai of Wano, Kin’emon’s companion',
-    'Nine Red Scabbards',
-  ],
-  ['kanjuro', 977, 974, 'Nine Red Scabbards', 'Orochi’s spy, exposed'],
   [
     'carrot',
     1083,
     1056,
     'Mokomo Dukedom, Inuarashi Musketeers',
     'Mokomo Dukedom, ruler',
-  ],
-  [
-    'inuarashi',
-    936,
-    939,
-    'Mokomo Dukedom, ruler of the day',
-    'Nine Red Scabbards',
-  ],
-  [
-    'inuarashi',
-    1083,
-    1056,
-    'Nine Red Scabbards',
-    'Wano, Momonosuke’s retainer',
   ],
   // #1196: the rank of governor-general is told at ch 922 p.10, ep 913, not
   // at the crew's debut.
@@ -257,8 +197,8 @@ const MOVED: Moved[] = [
     'kaido',
     1080,
     1053,
-    'Beasts Pirates, governor-general; Emperor',
-    'Beasts Pirates, governor-general; fell at Wano',
+    'Beasts Pirates, governor-general; Emperor; once of the Rocks Pirates',
+    'Beasts Pirates, governor-general; fell at Wano; once of the Rocks Pirates',
   ],
   // #2006: Shinobu names his family; Moria's officers gather as his crew.
   [
@@ -303,8 +243,8 @@ const MOVED: Moved[] = [
     'charlotte-linlin',
     1080,
     1053,
-    'Big Mom Pirates, captain; Emperor',
-    'Big Mom Pirates, captain; fell at Wano',
+    'Big Mom Pirates, captain; Emperor; once of the Rocks Pirates',
+    'Big Mom Pirates, captain; fell at Wano; once of the Rocks Pirates',
   ],
   [
     'stussy',
@@ -342,35 +282,6 @@ const MOVED: Moved[] = [
     'Cast off by Big Mom',
     'Straw Hat Pirates, Nami’s partner',
   ],
-  [
-    'kiku',
-    936,
-    939,
-    'Tea house of Okobore Town, waitress',
-    'Nine Red Scabbards',
-  ],
-  ['ashura-doji', 936, 939, 'Mt. Atama Thieves, boss', 'Nine Red Scabbards'],
-  [
-    'kawamatsu',
-    936,
-    946,
-    undefined,
-    'Nine Red Scabbards; prisoner of the Udon labour camp',
-  ],
-  [
-    'kawamatsu',
-    948,
-    948,
-    'Nine Red Scabbards; prisoner of the Udon labour camp',
-    'Nine Red Scabbards',
-  ],
-  [
-    'speed',
-    906,
-    918,
-    'Beasts Pirates, headliner in Bakura Town',
-    'Tama’s servant, tamed by one of her dango',
-  ],
   // #2231: Garling takes his seat before Im kills him.
   [
     'jaygarcia-saturn',
@@ -393,63 +304,6 @@ const MOVED: Moved[] = [
     'Bonney’s nurse',
     'World Government, intelligence agent',
   ],
-  // The Straw Hat Grand Fleet, formed in ch 800 (p. 8-12) / ep 745.
-  [
-    'bartolomeo',
-    745,
-    800,
-    'Barto Club, captain',
-    'Straw Hat Grand Fleet; Barto Club',
-  ],
-  [
-    'cavendish',
-    745,
-    800,
-    'Beautiful Pirates, captain',
-    'Straw Hat Grand Fleet',
-  ],
-  ['sai', 745, 800, 'Happo Navy, thirteenth leader', 'Straw Hat Grand Fleet'],
-  ['ideo', 745, 800, 'XXX Gym Martial Arts Alliance', 'Straw Hat Grand Fleet'],
-  ['blue-gilly', 745, 800, 'Longleg Tribe fighter', 'Straw Hat Grand Fleet'],
-  [
-    'hajrudin',
-    745,
-    800,
-    'Colosseum gladiator',
-    'New Giant Warrior Pirates, captain; Straw Hat Grand Fleet',
-  ],
-  [
-    'orlumbus',
-    745,
-    800,
-    'Yonta Maria Grand Fleet, admiral',
-    'Straw Hat Grand Fleet',
-  ],
-  [
-    'leo',
-    745,
-    800,
-    'Tontatta Kingdom, Tonta Corps leader',
-    'Tontatta Kingdom; Straw Hat Grand Fleet',
-  ],
-  ['suleiman', 745, 800, 'Beautiful Pirates', 'Straw Hat Grand Fleet'],
-  [
-    'abdullah',
-    745,
-    800,
-    'XXX Gym Martial Arts Alliance',
-    'Straw Hat Grand Fleet',
-  ],
-  ['jeet', 745, 800, 'XXX Gym Martial Arts Alliance', 'Straw Hat Grand Fleet'],
-  ['boo', 745, 800, 'Happo Navy, vice-leader', 'Straw Hat Grand Fleet'],
-  [
-    'gambia',
-    745,
-    800,
-    'Barto Club, staff officer',
-    'Straw Hat Grand Fleet; Barto Club',
-  ],
-  ['wicca', 745, 800, 'Tontatta tribe, scouting unit', 'Straw Hat Grand Fleet'],
   // #1091: the steps the crews' seats on the power page stand on.
   [
     'monkey-d-luffy',
@@ -544,13 +398,13 @@ const MOVED: Moved[] = [
     919,
     926,
     'Caribou Pirates, captain',
-    'Prisoner in the Udon mine',
+    'Caribou Pirates, captain; prisoner in the Udon mine',
   ],
   [
     'caribou',
     949,
     949,
-    'Prisoner in the Udon mine',
+    'Caribou Pirates, captain; prisoner in the Udon mine',
     'Caribou Pirates, captain',
   ],
   [
@@ -615,7 +469,7 @@ const FACTIONS: [
   ['charlotte-linlin', 'emperors', false, 1080, 1053],
   ['marco', 'whitebeard-pirates', false, 890, 909],
   ['baby-5', 'donquixote-pirates', false, 710, 771],
-  ['viola', 'donquixote-pirates', false, 660, 728],
+  ['violet', 'donquixote-pirates', false, 660, 728],
   ['leo', 'straw-hat-grand-fleet', true, 745, 800],
   ['nico-robin', 'straw-hat-pirates', false, 240, 340],
   ['nico-robin', 'straw-hat-pirates', true, 278, 398],
@@ -720,7 +574,7 @@ describe('One Piece affiliations moved to the scene that tells them', () => {
       const at = bookmark(unit, gate)
 
       expect(inFaction('caribou', 'blackbeard-pirates', at)).toBe(false)
-      expect(inFaction('caribou', 'independent', at)).toBe(true)
+      expect(inFaction('caribou', 'caribou-pirates', at)).toBe(true)
     },
   )
 })

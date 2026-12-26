@@ -240,6 +240,9 @@ export const NAMES_KEPT = {
   // His page is titled Kuzan and gives Aokiji as his nickname; the record
   // keeps the admiral's name, since the real one comes at 276/393 (#2342).
   'kuzan': 'Aokiji',
+  // Her page is titled Viola and gives Violet as her alias; the real name
+  // comes at 660/728 (#2439).
+  'violet': 'Violet',
   // The Italian wiki titles her page Tsurujo; the record keeps the name of the
   // show, where at episode 899 she says "My name is Tsuru." under the caption
   // "OTSURU - A TEAHOUSE OWNER" (PR #131).

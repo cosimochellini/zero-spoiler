@@ -34,7 +34,6 @@ export const TITLES = {
     'cp9': 'CP9',
     'emperors': 'Four Emperors',
     'kozuki-family': 'Kouzuki Family',
-    'kurozumi-family': 'Kurozumi Family',
     // No page of its own: the island's page describes the laboratory.
     'punk-hazard-laboratory': 'Punk Hazard',
     'supernovae': 'Super Rookie',
@@ -44,13 +43,20 @@ export const TITLES = {
     // their leader's dates them.
     'alabasta-rebel-army': 'Koza',
     'black-drum-kingdom': 'Evil Black Drum Kingdom',
-    'nefertari-family': 'Nefertari Family',
     'super-spot-billed-duck-squad': 'Super Spot-Billed Duck Troops',
     // The Water Seven saga's (#2012). The scholars have no page of their own:
     // their professor's dates them.
     'scholars-of-ohara': 'Clou D. Clover',
     // The Thriller Bark saga's (#2013).
     'thriller-bark-victims-association': "Thriller Bark Victim's Association",
+    // The Summit War saga's (#2014): the people, on a page of their own.
+    'kuja-tribe': 'Kuja',
+    // The Dressrosa saga's (#2016). The brothers have no page of their own: the
+    // elder's dates them. The kingdom is on the island's.
+    'dressrosa-kingdom': 'Dressrosa',
+    'funk-brothers': 'Kelly Funk',
+    // The Wano saga's (#2017).
+    'hyogoro-family': 'Hyougoro Family',
   },
   'hunter-x-hunter': {
     'beans': 'Mamen Beans',
@@ -72,8 +78,6 @@ export const TITLES = {
     'phinks': 'Phinks Magcub',
     'bonolenov': 'Bonolenov Ndongo',
     'chrollo': 'Chrollo Lucilfer',
-    'zoldyck-family': 'Zoldyck Family',
-    'nostrade-family': 'Nostrade Family',
     // Kakin phase 5 (#1138): filed under the name said in chapters 401–420.
     'balsamilco': 'Balsamilco Might',
     'hinrigh': 'Hinrigh Biganduffno',
@@ -352,6 +356,9 @@ export const CHAPTER_LATE = {
   // #2006: Koby tells Luffy that he wants to join the Marines in chapter 2;
   // the wiki dates the first sight of them, chapter 3.
   'marines': 2,
+  // #2017: Holdem calls Shutenmaru their leader in chapter 917; the wiki dates
+  // the first sight of them, chapter 921.
+  'mt-atama-thieves': 917,
   // The officers call Miss Wednesday the princess of Alabasta in chapter 110;
   // the wiki dates Igaram's mention of it, chapter 113.
   'alabasta-kingdom': 110,
@@ -362,6 +369,12 @@ export const CHAPTER_LATE = {
   // in chapter 133; the wiki dates later sights, chapters 129 and 142.
   'giant-warrior-pirates': 118,
   'drum-kingdom': 133,
+  // #2014: Sengoku names Ace's old crew in chapter 551; the wiki dates the first
+  // sight of it, chapter 552.
+  'spade-pirates': 551,
+  // #2016: Dagama comes from there in chapter 704; the wiki dates the first
+  // sight of the kingdom, chapter 823.
+  'prodence-kingdom': 704,
 }
 
 /**
@@ -381,6 +394,12 @@ export const EPISODE_KEPT = {
   // the kingdom in episode 80 (chapter 133); the wiki dates later sights.
   'giant-warrior-pirates': 71,
   'drum-kingdom': 80,
+  // #2014: Sengoku names Ace's old crew in episode 460; the wiki dates the first
+  // sight of it, episode 461.
+  'spade-pirates': 460,
+  // #2016: Dagama comes from there in episode 633 (chapter 704); the wiki dates
+  // the first sight of the kingdom, episode 778.
+  'prodence-kingdom': 633,
   // Momonga's men recall the stories about the crew in episode 410 (chapter
   // 516); the wiki dates the first sight of it, episode 415.
   'kuja-pirates': 410,

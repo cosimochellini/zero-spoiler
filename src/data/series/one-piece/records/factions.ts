@@ -1,8 +1,12 @@
 import { ALABASTA_CREWS } from './alabasta.factions'
+import { DRESSROSA_GROUPS } from './dressrosa.factions'
 import { EAST_BLUE_GROUPS } from './east-blue.factions'
+import { FISH_MAN_ISLAND_GROUPS } from './fish-man-island.factions'
 import type { OnePieceEntity } from './saga'
 import { SKYPIEA_GROUPS } from './skypiea.factions'
+import { SUMMIT_WAR_GROUPS } from './summit-war.factions'
 import { THRILLER_BARK_GROUPS } from './thriller-bark.factions'
+import { WANO_GROUPS } from './wano.factions'
 import { WATER_SEVEN_GROUPS } from './water-seven.factions'
 
 /**
@@ -278,6 +282,7 @@ export const SUMMIT_WAR_FACTIONS: OnePieceEntity[] = [
     visual: { art: 'kuja-pirates', tint: 'pink' },
   },
   ...EAST_BLUE_GROUPS.summitWar,
+  ...SUMMIT_WAR_GROUPS,
 ]
 
 /** Named on Fish-Man Island. */
@@ -295,6 +300,7 @@ export const FISH_MAN_ISLAND_FACTIONS: OnePieceEntity[] = [
     },
     visual: { art: 'big-mom-pirates', tint: 'flamingo' },
   },
+  ...FISH_MAN_ISLAND_GROUPS,
 ]
 
 /** Named from Punk Hazard to Dressrosa. */
@@ -380,6 +386,7 @@ export const DRESSROSA_FACTIONS: OnePieceEntity[] = [
     },
     visual: { art: 'straw-hat-grand-fleet', tint: 'yellow' },
   },
+  ...DRESSROSA_GROUPS,
 ]
 
 /** Named on Zou. */
@@ -458,6 +465,7 @@ export const WANO_FACTIONS: OnePieceEntity[] = [
     visual: { art: 'cross-guild', tint: 'teal' },
   },
   ...EAST_BLUE_GROUPS.wano,
+  ...WANO_GROUPS,
 ]
 
 /** Named after Wano. */

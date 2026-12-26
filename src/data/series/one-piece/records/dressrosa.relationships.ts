@@ -42,6 +42,15 @@ const retained = {
       it: 'Koala e Hack si scambiano informazioni durante l’operazione a Dressrosa.',
     },
   },
+  // Before Sabo says whom Hack works for, 679/744.
+  koalaHackEarly: {
+    character: 'hack',
+    type: { en: 'Colleague', it: 'Collega' },
+    summary: {
+      en: 'Koala and Hack exchange information during the operation in Dressrosa.',
+      it: 'Koala e Hack si scambiano informazioni durante l’operazione a Dressrosa.',
+    },
+  },
   koalaRobin: {
     character: 'nico-robin',
     type: { en: 'Friend', it: 'Amica' },
@@ -84,10 +93,10 @@ const retained = {
   },
   kinMomoClaim: {
     character: 'momonosuke',
-    type: { en: 'Claimed son', it: 'Figlio dichiarato' },
+    type: { en: 'Son', it: 'Figlio' },
     summary: {
-      en: 'Kin’emon presents Momonosuke as his son and refuses to leave without him.',
-      it: 'Kin’emon presenta Momonosuke come suo figlio e si rifiuta di partire senza di lui.',
+      en: 'Kin’emon has come for his son Momonosuke and refuses to leave without him.',
+      it: 'Kin’emon è venuto a riprendere suo figlio Momonosuke e si rifiuta di partire senza di lui.',
     },
   },
   kinKanjuro: {
@@ -476,7 +485,7 @@ const retained = {
     },
   },
   rebeccaViola: {
-    character: 'viola',
+    character: 'violet',
     type: { en: 'Aunt', it: 'Zia' },
     summary: {
       en: 'Viola is Rebecca’s aunt and has watched over her during Doflamingo’s rule.',
@@ -637,7 +646,7 @@ const retained = {
     },
   },
   rikuViola: {
-    character: 'viola',
+    character: 'violet',
     type: { en: 'Daughter', it: 'Figlia' },
     summary: {
       en: 'Viola agrees to serve Doflamingo to save Riku’s life.',
@@ -837,7 +846,7 @@ const retained = {
     type: { en: 'Grandfather and predecessor', it: 'Nonno e predecessore' },
     summary: {
       en: 'Chinjao recognises Sai’s strength and entrusts the Happo Navy to him.',
-      it: 'Chinjao riconosce la forza di Sai e gli affida la Flotta Happo.',
+      it: 'Chinjao riconosce la forza di Sai e gli affida il Naviglio degli Otto Tesori.',
     },
   },
   saiLao: {
@@ -853,7 +862,7 @@ const retained = {
     type: { en: 'Captain he follows', it: 'Capitano che segue' },
     summary: {
       en: 'Sai pledges the Happo Navy to Luffy as part of the Straw Hat Grand Fleet.',
-      it: 'Sai mette la Flotta Happo al seguito di Rufy nella Grande Flotta di Cappello di Paglia.',
+      it: 'Sai mette il Naviglio degli Otto Tesori al seguito di Rufy nella Grande Flotta di Cappello di Paglia.',
     },
   },
   saiBabyWife: {
@@ -925,7 +934,7 @@ const retained = {
     type: { en: 'Grandson and successor', it: 'Nipote e successore' },
     summary: {
       en: 'Chinjao celebrates Sai surpassing him and hands over leadership of the Happo Navy.',
-      it: 'Chinjao festeggia Sai che lo supera e gli affida il comando della Flotta Happo.',
+      it: 'Chinjao festeggia Sai che lo supera e gli affida il comando del Naviglio degli Otto Tesori.',
     },
   },
   chinjaoLao: {
@@ -1161,6 +1170,15 @@ const retained = {
       it: 'Hack conosce Jinbe e condivide il suo desiderio di amicizia tra umani e uomini-pesce.',
     },
   },
+  // Before Sabo says whom they both work for, 679/744.
+  hackKoalaEarly: {
+    character: 'koala',
+    type: { en: 'Colleague', it: 'Collega' },
+    summary: {
+      en: 'Hack tries to report to Koala after his defeat in the tournament.',
+      it: 'Hack cerca di fare rapporto a Koala dopo la sconfitta nel torneo.',
+    },
+  },
   hackKoala: {
     character: 'koala',
     type: { en: 'Revolutionary colleague', it: 'Compagna rivoluzionaria' },
@@ -1189,8 +1207,8 @@ const retained = {
     character: 'sanji',
     type: { en: 'Ally', it: 'Alleato' },
     summary: {
-      en: 'Viola reads Sanji’s intentions and decides to help him instead of handing him over.',
-      it: 'Viola legge le intenzioni di Sanji e decide di aiutarlo invece di consegnarlo.',
+      en: 'Violet reads Sanji’s intentions and decides to help him instead of handing him over.',
+      it: 'Violet legge le intenzioni di Sanji e decide di aiutarlo invece di consegnarlo.',
     },
   },
   violaRiku: {
@@ -1501,11 +1519,11 @@ const retained = {
     },
   },
   glaViola: {
-    character: 'viola',
+    character: 'violet',
     type: { en: 'Defector he pursues', it: 'Disertrice che vuole punire' },
     summary: {
-      en: 'Gladius wants to punish Viola for turning against the crew.',
-      it: 'Gladius vuole punire Viola per essersi rivoltata contro la ciurma.',
+      en: 'Gladius wants to punish Violet for turning against the crew.',
+      it: 'Gladius vuole punire Violet per essersi rivoltata contro la ciurma.',
     },
   },
   glaBarto: {
@@ -1608,7 +1626,7 @@ const retained = {
     },
   },
   kyrosViola: {
-    character: 'viola',
+    character: 'violet',
     type: { en: 'Sister-in-law', it: 'Cognata' },
     summary: {
       en: 'Viola is the younger sister of Kyros’s wife and recognises his kindness.',
@@ -1657,10 +1675,10 @@ const retained = {
   },
   momoKinClaim: {
     character: 'kinemon',
-    type: { en: 'Claimed father', it: 'Padre dichiarato' },
+    type: { en: 'Father', it: 'Padre' },
     summary: {
-      en: 'Momonosuke calls Kin’emon his father when they are reunited on Punk Hazard.',
-      it: 'Momonosuke chiama Kin’emon suo padre quando si ritrovano a Punk Hazard.',
+      en: 'Momonosuke is reunited with his father Kin’emon on Punk Hazard.',
+      it: 'Momonosuke ritrova suo padre Kin’emon a Punk Hazard.',
     },
   },
   momoKin: {
@@ -2226,7 +2244,7 @@ const retained = {
     },
   },
   tankViola: {
-    character: 'viola',
+    character: 'violet',
     type: { en: 'Princess he protects', it: 'Principessa che protegge' },
     summary: {
       en: 'Tank has watched over Viola during the years after her father’s overthrow.',
@@ -2250,7 +2268,7 @@ const retained = {
     },
   },
   wiccaViola: {
-    character: 'viola',
+    character: 'violet',
     type: { en: 'Ally she trusts', it: 'Alleata di cui si fida' },
     summary: {
       en: 'Viola has watched over Wicca with her power, and thanks her for believing in her father.',
@@ -2306,7 +2324,7 @@ const retained = {
     },
   },
   scarViola: {
-    character: 'viola',
+    character: 'violet',
     type: { en: 'Younger sister', it: 'Sorella minore' },
     summary: {
       en: 'Viola visits Scarlett’s new family from time to time.',
@@ -2418,6 +2436,17 @@ export const dressrosaRelationships = {
     {
       episode: 678,
       chapter: 743,
+      value: [
+        retained.koalaSabo,
+        retained.koalaHackEarly,
+        retained.koalaTiger,
+        retained.koalaHachi,
+        retained.koalaArlong,
+      ],
+    },
+    {
+      episode: 679,
+      chapter: 744,
       value: [
         retained.koalaSabo,
         retained.koalaHack,
@@ -3342,6 +3371,11 @@ export const dressrosaRelationships = {
     {
       episode: 669,
       chapter: 737,
+      value: [retained.hackKoalaEarly, retained.hackJinbe],
+    },
+    {
+      episode: 679,
+      chapter: 744,
       value: [retained.hackKoala, retained.hackJinbe],
     },
     {
@@ -3356,7 +3390,7 @@ export const dressrosaRelationships = {
     },
   ],
   // No romance with Sanji is inferred.
-  'viola': [
+  'violet': [
     { episode: 642, chapter: 712, value: [retained.violaSanji] },
     {
       episode: 660,

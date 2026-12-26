@@ -37,7 +37,10 @@ const MOKOMO_MUSKETEERS = {
   en: 'Mokomo Dukedom, Inuarashi Musketeers',
 }
 
-const RED_SCABBARDS = { it: 'Nove Foderi Rossi', en: 'Nine Red Scabbards' }
+const RED_SCABBARDS = {
+  it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki',
+  en: 'Nine Red Scabbards, retainer of the Kozuki family',
+}
 
 const BIG_MOM_DAUGHTER = {
   it: 'Figlia di Big Mom',
@@ -192,8 +195,8 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 830,
       name: { it: 'Praline', en: 'Praline' },
       summary: {
-        it: 'Una sirena squalo martello, ventinovesima figlia di Big Mom e moglie di Aladin, che tra lui e la madre sceglierebbe lui.',
-        en: 'A hammerhead shark mermaid, Big Mom’s 29th daughter and Aladine’s wife, who would choose him over her mother.',
+        it: 'Una sirena squalo martello, ventunesima figlia di Big Mom e moglie di Aladin, che tra lui e la madre sceglierebbe lui.',
+        en: 'A hammerhead shark mermaid, Big Mom’s 21st daughter and Aladine’s wife, who would choose him over her mother.',
       },
       visual: { art: 'praline', tint: 'cyan' },
     },
@@ -374,7 +377,7 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 834,
       name: { it: 'Charlotte Chiffon', en: 'Charlotte Chiffon' },
       summary: {
-        it: 'Una figlia di Big Mom sposata al capo dei Fire Tank, con un figlio piccolo e un carattere che fa paura anche agli uomini del marito.',
+        it: 'Una figlia di Big Mom sposata al capo dei Firetank, con un figlio piccolo e un carattere che fa paura anche agli uomini del marito.',
         en: 'A daughter of Big Mom married to the captain of the Fire Tank Pirates, with a small son and a temper even her husband’s men are afraid of.',
       },
       visual: { art: 'charlotte-chiffon', tint: 'pink' },
@@ -685,7 +688,7 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 825,
       name: { it: 'Gotti', en: 'Gotti' },
       summary: {
-        it: 'Un enorme pirata dei Fire Tank con una mitragliatrice a tre canne al posto del braccio destro, che si scaglia contro chi insulta un compagno e trema davanti a una donna sola.',
+        it: 'Un enorme pirata dei Firetank con una mitragliatrice a tre canne al posto del braccio destro, che si scaglia contro chi insulta un compagno e trema davanti a una donna sola.',
         en: 'A huge Fire Tank Pirate with a three-barrelled gun for a right arm, who flies at anyone who insults a crewmate and trembles before one woman alone.',
       },
       visual: { art: 'gotti', tint: 'green' },
@@ -1075,15 +1078,77 @@ export const wholeCake: OnePieceSaga = {
             en: 'Mokomo Dukedom, ruler of the day',
           },
         },
-        // Among the six Scabbards Zoro has met, ch 939 / ep 936.
-        { episode: 936, chapter: 939, value: RED_SCABBARDS },
+        // He serves Momonosuke, the heir of the Kozuki (#2017).
+        {
+          episode: 768,
+          chapter: 817,
+          factions: ['kozuki-family'],
+          value: {
+            it: 'Ducato di Mokomo, sovrano del giorno; al servizio della famiglia Kozuki',
+            en: 'Mokomo Dukedom, ruler of the day; retainer of the Kozuki family',
+          },
+        },
+        // He tells of the two ships in chapter 820, episode 772 (#2017).
+        {
+          episode: 772,
+          chapter: 820,
+          factions: ['kozuki-family'],
+          value: {
+            it: 'Ducato di Mokomo, sovrano del giorno; al servizio della famiglia Kozuki; un tempo sulle navi di Barbabianca e di Roger',
+            en: 'Mokomo Dukedom, ruler of the day; retainer of the Kozuki family; once aboard Whitebeard’s and Roger’s ships',
+          },
+        },
+        // The Scabbards are named, ch 939 / ep 936.
+        {
+          episode: 936,
+          chapter: 939,
+          factions: ['nine-red-scabbards', 'kozuki-family'],
+          value: {
+            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano del giorno; un tempo sulle navi di Barbabianca e di Roger',
+            en: 'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the day; once aboard Whitebeard’s and Roger’s ships',
+          },
+        },
+        // The flashback follows him aboard with Oden, from ship to ship and back
+        // to Wano; the line has told both ties, as past, since 772 / 820.
+        {
+          episode: 964,
+          chapter: 964,
+          factions: [
+            'nine-red-scabbards',
+            'kozuki-family',
+            'whitebeard-pirates',
+          ],
+          value: {
+            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano del giorno; un tempo sulle navi di Barbabianca e di Roger',
+            en: 'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the day; once aboard Whitebeard’s and Roger’s ships',
+          },
+        },
+        {
+          episode: 966,
+          chapter: 966,
+          factions: ['nine-red-scabbards', 'kozuki-family', 'roger-pirates'],
+          value: {
+            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano del giorno; un tempo sulle navi di Barbabianca e di Roger',
+            en: 'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the day; once aboard Whitebeard’s and Roger’s ships',
+          },
+        },
+        {
+          episode: 968,
+          chapter: 967,
+          factions: ['nine-red-scabbards', 'kozuki-family'],
+          value: {
+            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano del giorno; un tempo sulle navi di Barbabianca e di Roger',
+            en: 'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the day; once aboard Whitebeard’s and Roger’s ships',
+          },
+        },
         // He stays in Wano to serve Momonosuke, ch 1056 / ep 1083.
         {
           episode: 1083,
           chapter: 1056,
+          factions: ['nine-red-scabbards', 'kozuki-family'],
           value: {
-            it: 'Wano, servitore di Momonosuke',
-            en: 'Wano, Momonosuke’s retainer',
+            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; a Wano con Momonosuke; un tempo sulle navi di Barbabianca e di Roger',
+            en: 'Nine Red Scabbards, retainer of the Kozuki family; in Wano with Momonosuke; once aboard Whitebeard’s and Roger’s ships',
           },
         },
       ],
@@ -1146,9 +1211,83 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 761,
+          chapter: 813,
           value: {
             it: 'Ducato di Mokomo, sovrano della notte',
             en: 'Mokomo Dukedom, ruler of the night',
+          },
+        },
+        // He serves Momonosuke, the heir of the Kozuki (#2017).
+        {
+          episode: 768,
+          chapter: 817,
+          factions: ['kozuki-family'],
+          value: {
+            it: 'Ducato di Mokomo, sovrano della notte; al servizio della famiglia Kozuki',
+            en: 'Mokomo Dukedom, ruler of the night; retainer of the Kozuki family',
+          },
+        },
+        // He tells of the two ships in chapter 820, episode 772 (#2017).
+        {
+          episode: 772,
+          chapter: 820,
+          factions: ['kozuki-family'],
+          value: {
+            it: 'Ducato di Mokomo, sovrano della notte; al servizio della famiglia Kozuki; un tempo sulle navi di Barbabianca e di Roger',
+            en: 'Mokomo Dukedom, ruler of the night; retainer of the Kozuki family; once aboard Whitebeard’s and Roger’s ships',
+          },
+        },
+        // The Scabbards are named, ch 939 / ep 936.
+        {
+          episode: 936,
+          chapter: 939,
+          factions: ['nine-red-scabbards', 'kozuki-family'],
+          value: {
+            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano della notte; un tempo sulle navi di Barbabianca e di Roger',
+            en: 'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the night; once aboard Whitebeard’s and Roger’s ships',
+          },
+        },
+        // The flashback follows him aboard with Oden, from ship to ship and back
+        // to Wano; the line has told both ties, as past, since 772 / 820.
+        {
+          episode: 964,
+          chapter: 964,
+          factions: [
+            'nine-red-scabbards',
+            'kozuki-family',
+            'whitebeard-pirates',
+          ],
+          value: {
+            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano della notte; un tempo sulle navi di Barbabianca e di Roger',
+            en: 'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the night; once aboard Whitebeard’s and Roger’s ships',
+          },
+        },
+        {
+          episode: 966,
+          chapter: 966,
+          factions: ['nine-red-scabbards', 'kozuki-family', 'roger-pirates'],
+          value: {
+            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano della notte; un tempo sulle navi di Barbabianca e di Roger',
+            en: 'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the night; once aboard Whitebeard’s and Roger’s ships',
+          },
+        },
+        {
+          episode: 968,
+          chapter: 967,
+          factions: ['nine-red-scabbards', 'kozuki-family'],
+          value: {
+            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano della notte; un tempo sulle navi di Barbabianca e di Roger',
+            en: 'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the night; once aboard Whitebeard’s and Roger’s ships',
+          },
+        },
+        // He stays in Wano to serve Momonosuke, ch 1056 / ep 1083.
+        {
+          episode: 1083,
+          chapter: 1056,
+          factions: ['nine-red-scabbards', 'kozuki-family'],
+          value: {
+            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; a Wano con Momonosuke; un tempo sulle navi di Barbabianca e di Roger',
+            en: 'Nine Red Scabbards, retainer of the Kozuki family; in Wano with Momonosuke; once aboard Whitebeard’s and Roger’s ships',
           },
         },
       ],
@@ -1170,15 +1309,17 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 768,
-          factions: ['independent'],
+          chapter: 817,
+          factions: ['kozuki-family'],
           value: {
-            it: 'Ninja di Wano, nascosto a Zo',
-            en: 'Ninja of Wano, in hiding on Zou',
+            it: 'Ninja di Wano al servizio della famiglia Kozuki, nascosto a Zo',
+            en: 'Ninja of Wano, retainer of the Kozuki family, in hiding on Zou',
           },
         },
         {
           episode: 930,
-          factions: ['nine-red-scabbards'],
+          chapter: 935,
+          factions: ['nine-red-scabbards', 'kozuki-family'],
           value: RED_SCABBARDS,
         },
       ],
@@ -1247,7 +1388,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'vito': {
       relationships: wholeCakeRelationships.vito,
-      role: { it: 'Pirata dei Fire Tank', en: 'Fire Tank Pirates crewman' },
+      role: { it: 'Pirata dei Firetank', en: 'Fire Tank Pirates crewman' },
       log: {
         it: 'Fa parte della ciurma di Capone Bege e accende il sigaro al capo senza che glielo chieda. Ha una lingua lunghissima che gli pende dalla bocca e mette a disagio chi gli parla. Sulla nave segue Sanji ovunque per parlargli di un fumetto del giornale in cui il Germa 66 combatte l’eroe, e lui tifa per i cattivi. Quando Sanji gli dice che con loro non ha niente a che fare e lo caccia, Gotti punta l’arma su Sanji e Vito cerca di calmarlo.',
         en: 'He belongs to Capone Bege’s crew and lights the boss’s cigar without being asked. He has a very long tongue that hangs out of his mouth and puts people off. On the ship he follows Sanji everywhere to talk about a comic strip in the paper where the Germa 66 fight the hero, and he is on the villains’ side. When Sanji says he has nothing to do with them and throws him out, Gotti aims his gun at Sanji, and Vito tries to calm him down.',
@@ -1256,7 +1397,7 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 785,
-          value: { it: 'Pirati Fire Tank', en: 'Fire Tank Pirates' },
+          value: { it: 'Pirati Firetank', en: 'Fire Tank Pirates' },
         },
       ],
     },
@@ -1264,14 +1405,15 @@ export const wholeCake: OnePieceSaga = {
       relationships: wholeCakeRelationships.praline,
       role: BIG_MOM_DAUGHTER,
       log: {
-        it: 'È la ventinovesima figlia di Big Mom, una sirena squalo martello sposata con Aladin dei Pirati del Sole. Sorprende i pirati a parlare di lei e chiede se lo stanno facendo alle sue spalle. Se la madre si arrabbia, dice ad Aladin, lei sceglierà lui e partirà con lui. Ma avverte che chi ha voluto lasciare la ciurma della madre è morto, tutti quanti.',
-        en: 'She is Big Mom’s 29th daughter, a hammerhead shark mermaid married to Aladine of the Sun Pirates. She catches the pirates talking about her and asks whether they are doing it behind her back. If her mother gets angry, she tells Aladine, she will choose him and leave with him. But she warns that everyone who wished to leave her mother’s crew is dead.',
+        it: 'È la ventunesima figlia di Big Mom, una sirena squalo martello sposata con Aladin dei Pirati del Sole. Sorprende i pirati a parlare di lei e chiede se lo stanno facendo alle sue spalle. Se la madre si arrabbia, dice ad Aladin, lei sceglierà lui e partirà con lui. Ma avverte che chi ha voluto lasciare la ciurma della madre è morto, tutti quanti.',
+        en: 'She is Big Mom’s 21st daughter, a hammerhead shark mermaid married to Aladine of the Sun Pirates. She catches the pirates talking about her and asks whether they are doing it behind her back. If her mother gets angry, she tells Aladine, she will choose him and leave with him. But she warns that everyone who wished to leave her mother’s crew is dead.',
       },
       status: [{ episode: 790, chapter: 830, value: 'alive' }],
       affiliation: [
         {
           episode: 790,
           chapter: 830,
+          factions: ['sun-pirates'],
           value: {
             it: 'Pirati del Sole, moglie di Aladin; figlia di Big Mom',
             en: 'Sun Pirates, Aladine’s wife; Big Mom’s daughter',
@@ -1349,14 +1491,24 @@ export const wholeCake: OnePieceSaga = {
             en: 'Big Mom Pirates, captain; Emperor',
           },
         },
+        // Sengoku counts her in the old crew; its tie is over (#2017).
+        {
+          episode: 958,
+          chapter: 957,
+          factions: ['big-mom-pirates', 'emperors'],
+          value: {
+            it: 'Pirati di Big Mom, capitano; Imperatore; un tempo dei Pirati Rocks',
+            en: 'Big Mom Pirates, captain; Emperor; once of the Rocks Pirates',
+          },
+        },
         // The new Emperors are named in ch 1053 / ep 1080, as her role.
         {
           episode: 1080,
           chapter: 1053,
           factions: ['big-mom-pirates'],
           value: {
-            it: 'Pirati di Big Mom, capitano; caduta a Wano',
-            en: 'Big Mom Pirates, captain; fell at Wano',
+            it: 'Pirati di Big Mom, capitano; caduta a Wano; un tempo dei Pirati Rocks',
+            en: 'Big Mom Pirates, captain; fell at Wano; once of the Rocks Pirates',
           },
         },
       ],
@@ -1732,7 +1884,7 @@ export const wholeCake: OnePieceSaga = {
           episode: 795,
           chapter: 834,
           value: {
-            it: 'Pirati Fire Tank, moglie di Bege; figlia di Big Mom',
+            it: 'Pirati Firetank, moglie di Bege; figlia di Big Mom',
             en: 'Fire Tank Pirates, Bege’s wife; Big Mom’s daughter',
           },
         },
@@ -1892,9 +2044,22 @@ export const wholeCake: OnePieceSaga = {
       },
       status: [{ episode: 836, chapter: 866, value: 'alive' }],
       affiliation: [
+        // The cover of chapter 901 names her with the crew. Episode 885 shows
+        // the giants and no page says that it names them.
+        {
+          episode: 885,
+          chapter: 901,
+          source: 'chapter',
+          factions: ['new-giant-warrior-pirates'],
+          value: {
+            it: 'Nuovi Pirati Giganti Guerrieri, medico',
+            en: 'New Giant Warrior Pirates, doctor',
+          },
+        },
         {
           episode: 1161,
           chapter: 1130,
+          factions: ['new-giant-warrior-pirates'],
           value: {
             it: 'Nuovi Pirati Giganti Guerrieri, medico',
             en: 'New Giant Warrior Pirates, doctor',
@@ -2325,18 +2490,18 @@ export const wholeCake: OnePieceSaga = {
       relationships: wholeCakeRelationships.gotti,
       chronicle: wholeCakeChronicles.gotti,
       role: {
-        it: 'Sicario dei Pirati Fire Tank',
+        it: 'Sicario dei Pirati Firetank',
         en: 'Fire Tank Pirates hit man',
       },
       log: {
-        it: 'Naviga con i Pirati Fire Tank ed è un omone con l’avambraccio destro sostituito da una mitragliatrice a tre canne, che spara tirando una catena. Chi manca di rispetto a un compagno deve vedersela con lui. Una sola donna a bordo riesce a bloccarlo e a trascinarlo via per un orecchio.',
+        it: 'Naviga con i Pirati Firetank ed è un omone con l’avambraccio destro sostituito da una mitragliatrice a tre canne, che spara tirando una catena. Chi manca di rispetto a un compagno deve vedersela con lui. Una sola donna a bordo riesce a bloccarlo e a trascinarlo via per un orecchio.',
         en: 'He sails with the Fire Tank Pirates, a very big man whose right forearm has been replaced by a three-barrelled gun fired with a pull chain. Anyone who is rude to a crewmate has him to deal with. One woman on board can stop him and drag him off by the ear.',
       },
       status: [{ episode: 783, value: 'alive' }],
       affiliation: [
         {
           episode: 783,
-          value: { it: 'Pirati Fire Tank', en: 'Fire Tank Pirates' },
+          value: { it: 'Pirati Firetank', en: 'Fire Tank Pirates' },
         },
       ],
       epithet: [

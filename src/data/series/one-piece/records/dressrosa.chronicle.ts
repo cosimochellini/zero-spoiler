@@ -27,8 +27,8 @@ const THREE_AT_THE_TOP = {
   value: {
     title: { it: 'I tre in cima', en: 'The three at the top' },
     body: {
-      it: 'In spalla a [[roronoa-zoro|Zoro]] per le vie di Acacia, Wicca prova a guidarlo e intanto lo informa: a dare l’assalto alla sua nave è [[jora|Jora]], e gli spiega che cosa può fare il potere di lei. Dice di non poter dimenticare i nomi, le facce e i poteri dei tre che dieci anni fa hanno annientato l’intero esercito di Dressrosa: Trebol, Diamante e Pica. Poi li raggiungono [[sanji|Sanji]] e [[kinemon|Kin’emon]], e [[viola|Violet]] rivela che la nave è stata dirottata verso Green Bit.',
-      en: 'Riding with [[roronoa-zoro|Zoro]] through the streets of Acacia, Wicca tries to guide him and briefs him on the way: the one attacking his ship is [[jora|Jora]], and she tells him what Jora’s power can do. She says that she cannot forget the names, faces and powers of the three who wiped out the whole Dressrosa army ten years ago: Trebol, Diamante and Pica. Then [[sanji|Sanji]] and [[kinemon|Kin’emon]] catch up with them, and [[viola|Violet]] reveals that the ship has been hijacked and taken toward Green Bit.',
+      it: 'In spalla a [[roronoa-zoro|Zoro]] per le vie di Acacia, Wicca prova a guidarlo e intanto lo informa: a dare l’assalto alla sua nave è [[jora|Jora]], e gli spiega che cosa può fare il potere di lei. Dice di non poter dimenticare i nomi, le facce e i poteri dei tre che dieci anni fa hanno annientato l’intero esercito di Dressrosa: Trebol, Diamante e Pica. Poi li raggiungono [[sanji|Sanji]] e [[kinemon|Kin’emon]], e [[violet|Violet]] rivela che la nave è stata dirottata verso Green Bit.',
+      en: 'Riding with [[roronoa-zoro|Zoro]] through the streets of Acacia, Wicca tries to guide him and briefs him on the way: the one attacking his ship is [[jora|Jora]], and she tells him what Jora’s power can do. She says that she cannot forget the names, faces and powers of the three who wiped out the whole Dressrosa army ten years ago: Trebol, Diamante and Pica. Then [[sanji|Sanji]] and [[kinemon|Kin’emon]] catch up with them, and [[violet|Violet]] reveals that the ship has been hijacked and taken toward Green Bit.',
     },
   },
 } satisfies Dated<Story>
@@ -241,7 +241,7 @@ const ONE_QUESTION = {
   value: {
     title: { it: 'Una domanda di troppo', en: 'One question too many' },
     body: {
-      it: 'Finito il blocco A, Gambia il Missionario, ufficiale di stato maggiore del Barto Club, sorprende un gladiatore che prende appunti e riferisce in un lumacofono notizie sugli altri concorrenti. Ha sentito tutto, e gli chiede se stia parlando con qualcuno all’esterno o da solo. Il gladiatore è Maynard, viceammiraglio della Marina sotto copertura: mette Gambia fuori combattimento e lo lascia privo di sensi in una stanza.',
+      it: 'Finito il blocco A, Gambia il Missionario, ufficiale di stato maggiore dei Pirati Barto Club, sorprende un gladiatore che prende appunti e riferisce in un lumacofono notizie sugli altri concorrenti. Ha sentito tutto, e gli chiede se stia parlando con qualcuno all’esterno o da solo. Il gladiatore è Maynard, viceammiraglio della Marina sotto copertura: mette Gambia fuori combattimento e lo lascia privo di sensi in una stanza.',
       en: 'After block A, Gambia the Missionary, staff officer of the Barto Club, walks in on a gladiator who is taking notes and reporting on the other competitors over a transponder snail. Gambia has overheard him, and asks whether he is talking to someone outside or to himself. The gladiator is Maynard, a Marine vice admiral undercover: he knocks Gambia out and leaves him unconscious in a room.',
     },
   },
@@ -518,8 +518,8 @@ export const dressrosaChronicles = {
           en: 'The countdown from the palace',
         },
         body: {
-          it: 'Si arrampica sull’altopiano del palazzo e parla a tutta l’isola: ricordatevi della stella del torneo di oggi nel colosseo, dice, perché quella stella era [[monkey-d-luffy|Monkey D. Rufy]], che ha promesso di abbattere [[donquixote-doflamingo|Do Flamingo]] con un colpo solo. Poi si rivolge a Do Flamingo in persona, lo condanna e lo provoca per distoglierlo da [[viola|Viola]] e [[rebecca|Rebecca]]. Annuncia che mancano dieci secondi al ritorno di Rufy, ma prima che il conto finisca i fili di Do Flamingo lo trafiggono, e lui crolla.',
-          en: 'He climbs the palace plateau and speaks to the whole island: remember the star of today’s tournament in the colosseum, he says, because that star was [[monkey-d-luffy|Monkey D. Luffy]], who has promised to bring [[donquixote-doflamingo|Doflamingo]] down with one blow. Then he turns on Doflamingo himself, condemns him and taunts him to draw him away from [[viola|Viola]] and [[rebecca|Rebecca]]. He announces that Luffy will be back in ten seconds, but before the count is over Doflamingo’s strings run him through, and he falls.',
+          it: 'Si arrampica sull’altopiano del palazzo e parla a tutta l’isola: ricordatevi della stella del torneo di oggi nel colosseo, dice, perché quella stella era [[monkey-d-luffy|Monkey D. Rufy]], che ha promesso di abbattere [[donquixote-doflamingo|Do Flamingo]] con un colpo solo. Poi si rivolge a Do Flamingo in persona, lo condanna e lo provoca per distoglierlo da [[violet|Viola]] e [[rebecca|Rebecca]]. Annuncia che mancano dieci secondi al ritorno di Rufy, ma prima che il conto finisca i fili di Do Flamingo lo trafiggono, e lui crolla.',
+          en: 'He climbs the palace plateau and speaks to the whole island: remember the star of today’s tournament in the colosseum, he says, because that star was [[monkey-d-luffy|Monkey D. Luffy]], who has promised to bring [[donquixote-doflamingo|Doflamingo]] down with one blow. Then he turns on Doflamingo himself, condemns him and taunts him to draw him away from [[violet|Viola]] and [[rebecca|Rebecca]]. He announces that Luffy will be back in ten seconds, but before the count is over Doflamingo’s strings run him through, and he falls.',
         },
       },
     },
@@ -582,7 +582,7 @@ export const dressrosaChronicles = {
           en: 'Nobody calls him short',
         },
         body: {
-          it: 'Nella battaglia reale del blocco C Kelly continua a picchiare un avversario che ha perso i sensi da un pezzo, e il pubblico gli urla di smettere. [[bobby-funk|Bobby]] prova a trattenere il fratello e per due volte afferra la vittima al posto suo. Quello gli ha dato del tappo, spiega Kelly: è forse un tappo? No, lo rassicura Bobby. Il cronista li presenta come i fratelli Funk, assassini del Regno di Mogaro, che si dice abbiano tolto di mezzo pirati con taglie oltre i cento milioni. Poi [[boo|Boo]] della Flotta Happo lo scaraventa via con un diretto al mento, dandogli del tappo anche lui. «Mettilo», ordina Kelly a Bobby, e quello che sembra un Kelly molto più grosso tempesta Boo di pugni finché non perde i sensi, poi minaccia di aprirgli la gola a morsi.',
+          it: 'Nella battaglia reale del blocco C Kelly continua a picchiare un avversario che ha perso i sensi da un pezzo, e il pubblico gli urla di smettere. [[bobby-funk|Bobby]] prova a trattenere il fratello e per due volte afferra la vittima al posto suo. Quello gli ha dato del tappo, spiega Kelly: è forse un tappo? No, lo rassicura Bobby. Il cronista li presenta come i fratelli Funk, assassini del Regno di Mogaro, che si dice abbiano tolto di mezzo pirati con taglie oltre i cento milioni. Poi [[boo|Boo]] del Naviglio degli Otto Tesori lo scaraventa via con un diretto al mento, dandogli del tappo anche lui. «Mettilo», ordina Kelly a Bobby, e quello che sembra un Kelly molto più grosso tempesta Boo di pugni finché non perde i sensi, poi minaccia di aprirgli la gola a morsi.',
           en: 'In the block C battle royale Kelly goes on pounding a fighter long after the man has passed out, and the crowd shouts at him to stop. [[bobby-funk|Bobby]] tries to hold his brother back and grabs the victim instead, twice. The man called him a midget, Kelly explains; is he a midget? No, Bobby assures him. The announcer names them the Funk Brothers, assassins from the Mogaro Kingdom, rumoured to have taken down pirates worth over a hundred million. Then [[boo|Boo]] of the Happo Navy sends Kelly flying with a jab to the chin, calling him a midget too. Kelly tells Bobby to put it on, and what looks like a much bigger Kelly batters Boo until he is out cold, then threatens to bite his throat out.',
         },
       },
@@ -633,7 +633,7 @@ export const dressrosaChronicles = {
           en: 'The back that breaks an axe',
         },
         body: {
-          it: 'Mentre [[kelly-funk|Kelly]] continua a picchiare un avversario svenuto, Bobby gli dice di smettere, per due volte afferra l’uomo sbagliato e gli ricorda con un filo di voce che quello è un incontro. Poi [[boo|Boo]] della Flotta Happo scaraventa via Kelly e si volta verso di lui. Bobby dice di non aver mai fatto a botte e gli volta le spalle, e l’ascia che gli cala sulla schiena va in pezzi, anche se era rinforzata con l’Haki dell’Armatura. Il fratello, quasi senza sensi, gli dice: «Mettilo». Poco dopo un combattente molto più grosso sta pestando Boo fino a fargli perdere i sensi, e il cronista immagina che Kelly si sia trasformato in un altro uomo.',
+          it: 'Mentre [[kelly-funk|Kelly]] continua a picchiare un avversario svenuto, Bobby gli dice di smettere, per due volte afferra l’uomo sbagliato e gli ricorda con un filo di voce che quello è un incontro. Poi [[boo|Boo]] del Naviglio degli Otto Tesori scaraventa via Kelly e si volta verso di lui. Bobby dice di non aver mai fatto a botte e gli volta le spalle, e l’ascia che gli cala sulla schiena va in pezzi, anche se era rinforzata con l’Haki dell’Armatura. Il fratello, quasi senza sensi, gli dice: «Mettilo». Poco dopo un combattente molto più grosso sta pestando Boo fino a fargli perdere i sensi, e il cronista immagina che Kelly si sia trasformato in un altro uomo.',
           en: 'While [[kelly-funk|Kelly]] goes on pounding an unconscious fighter, Bobby tells him to stop, grabs the wrong man twice, and meekly reminds him that this is a match. Then [[boo|Boo]] of the Happo Navy sends Kelly flying and turns on Bobby. Bobby says he has never been in a fight and turns his back, and the axe that comes down on it shatters, though it was infused with Armament Haki. His brother, barely conscious, tells him to put it on. Moments later a much bigger fighter is battering Boo senseless, and the announcer guesses that Kelly has turned into a different man.',
         },
       },
@@ -797,7 +797,7 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Una nuova alleanza', en: 'A new alliance' },
         body: {
-          it: 'In fuga da Dressrosa, i combattenti del colosseo raggiungono l’enorme nave ammiraglia di [[orlumbus|Orlumbus]], e lì, una ciurma dopo l’altra, dicono a [[monkey-d-luffy|Rufy]] che vogliono mettersi ai suoi ordini. [[ideo|Ideo]] ha stretto un’alleanza con [[blue-gilly|Blue Gilly]], Abdullah e [[jeet|Jeet]], e i quattro si presentano insieme come l’Alleanza di arti marziali della palestra XXX, con Ideo come rappresentante. Lo avevano deciso mentre erano al palazzo. Poi [[bartolomeo|Bartolomeo]] chiede a Rufy di prendere tutte e sette le ciurme come sue sottoposte.',
+          it: 'In fuga da Dressrosa, i combattenti del colosseo raggiungono l’enorme nave ammiraglia di [[orlumbus|Orlumbus]], e lì, una ciurma dopo l’altra, dicono a [[monkey-d-luffy|Rufy]] che vogliono mettersi ai suoi ordini. [[ideo|Ideo]] ha stretto un’alleanza con [[blue-gilly|Blue Gilly]], Abdullah e [[jeet|Jeet]], e i quattro si presentano insieme come l’Alleanza della Palestra di Arti Marziali XXX, con Ideo come rappresentante. Lo avevano deciso mentre erano al palazzo. Poi [[bartolomeo|Bartolomeo]] chiede a Rufy di prendere tutte e sette le ciurme come sue sottoposte.',
           en: 'Fleeing Dressrosa, the colosseum fighters reach [[orlumbus|Orlumbus]]’s enormous flagship, and there, crew after crew, they tell [[monkey-d-luffy|Luffy]] they mean to serve under him. [[ideo|Ideo]] has joined forces with [[blue-gilly|Blue Gilly]], Abdullah and [[jeet|Jeet]], and the four come forward together as the XXX Gym Martial Arts Alliance, with Ideo as its representative. They had settled it during their stay at the palace. Then [[bartolomeo|Bartolomeo]] asks Luffy to take all seven crews on as his subordinates.',
         },
       },
@@ -856,10 +856,13 @@ export const dressrosaChronicles = {
     {
       episode: 633,
       value: {
-        title: { it: 'Due fratelli da Kano', en: 'Two brothers from Kano' },
+        title: {
+          it: 'Due fratelli dal Paese dei Fiori',
+          en: 'Two brothers from Kano',
+        },
         body: {
-          it: 'Nella sala d’attesa del colosseo uno sconosciuto con la barba finta, [[monkey-d-luffy|Rufy]] iscritto con il nome di Lucy, stende un enorme gladiatore, e un addetto fa per squalificarlo. Si mette in mezzo la famiglia Chinjao, del Paese di Kano: Boo e suo fratello [[sai|Sai]], con accanto [[don-chinjao|Don Chinjao]]. Ha cominciato quello grosso, dicono, quindi è lui che va buttato fuori. Quando Rufy li ringrazia, Sai gli si scaglia contro proprio per questo. Boo trattiene il fratello e si scusa con lo sconosciuto: Sai, gli spiega, si scalda facilmente.',
-          en: 'In the colosseum’s waiting room a stranger in a fake beard, [[monkey-d-luffy|Luffy]] entered under the name Lucy, knocks out a huge gladiator, and a staff member moves to disqualify him. The Chinjao Family of Kano Country steps in: Boo and his brother [[sai|Sai]], with [[don-chinjao|Don Chinjao]] beside them. The big man started it, they say, so he is the one who should be thrown out. When Luffy thanks them, Sai flies at him for doing so. Boo holds his brother back and apologises to the stranger: Sai, he explains, is easily fired up.',
+          it: 'Nella sala d’attesa del colosseo uno sconosciuto con la barba finta, [[monkey-d-luffy|Rufy]] iscritto con il nome di Lucy, stende un enorme gladiatore, e un addetto fa per squalificarlo. Si mette in mezzo la famiglia Chinjao, del Paese dei Fiori: Boo e suo fratello [[sai|Sai]], con accanto [[don-chinjao|Don Chinjao]]. Ha cominciato quello grosso, dicono, quindi è lui che va buttato fuori. Quando Rufy li ringrazia, Sai gli si scaglia contro proprio per questo. Boo trattiene il fratello e si scusa con lo sconosciuto: Sai, gli spiega, si scalda facilmente.',
+          en: 'In the colosseum’s waiting room a stranger in a fake beard, [[monkey-d-luffy|Luffy]] entered under the name Lucy, knocks out a huge gladiator, and a staff member moves to disqualify him. The Chinjao family of Kano Country steps in: Boo and his brother [[sai|Sai]], with [[don-chinjao|Don Chinjao]] beside them. The big man started it, they say, so he is the one who should be thrown out. When Luffy thanks them, Sai flies at him for doing so. Boo holds his brother back and apologises to the stranger: Sai, he explains, is easily fired up.',
         },
       },
     },
@@ -869,7 +872,7 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Secoli di storia', en: 'Centuries of history' },
         body: {
-          it: 'Nel blocco C il cronista esalta la Flotta Happo e i suoi secoli di esperienza nelle arti marziali. Boo scaraventa via [[kelly-funk|Kelly Funk]] con un solo pugno, e gli dà del tappo. Poi se la prende con il fratello minore dell’assassino, che gli volta le spalle e dice di non aver mai fatto a botte, e Boo gli cala addosso un’ascia rinforzata con l’Haki dell’Armatura. L’ascia si spezza. Mentre Boo si chiede quanto sia duro quel corpo, quello che sembra un Kelly molto più grosso gli si rivolta contro e lo tempesta di pugni finché non perde i sensi.',
+          it: 'Nel blocco C il cronista esalta il Naviglio degli Otto Tesori e i suoi secoli di esperienza nelle arti marziali. Boo scaraventa via [[kelly-funk|Kelly Funk]] con un solo pugno, e gli dà del tappo. Poi se la prende con il fratello minore dell’assassino, che gli volta le spalle e dice di non aver mai fatto a botte, e Boo gli cala addosso un’ascia rinforzata con l’Haki dell’Armatura. L’ascia si spezza. Mentre Boo si chiede quanto sia duro quel corpo, quello che sembra un Kelly molto più grosso gli si rivolta contro e lo tempesta di pugni finché non perde i sensi.',
           en: 'In block C the announcer praises the Happo Navy and its centuries of martial experience. Boo sends [[kelly-funk|Kelly Funk]] flying with a single punch, and calls him a midget. He turns next on the assassin’s younger brother, who turns his back and says he has never been in a fight, and brings an axe infused with Armament Haki down on him. The axe breaks. While Boo is still wondering how hard that body is, what looks like a much bigger Kelly turns on him and batters him until he is out cold.',
         },
       },
@@ -883,8 +886,8 @@ export const dressrosaChronicles = {
           en: 'A grandson nobody remembers',
         },
         body: {
-          it: 'Eliminato dal torneo, Boo precipita in una fossa piena di giocattoli rotti sotto il colosseo, dove ritrova suo fratello [[sai|Sai]] e il nonno [[don-chinjao|Don Chinjao]]. Laggiù la famiglia Chinjao spiega perché è venuta: il re di Kano ha ordinato alla Flotta Happo di stroncare il traffico d’armi di [[donquixote-doflamingo|Do Flamingo]], che rifornisce i nemici del paese. Poi qualcosa di appiccicoso trascina via Sai. Più tardi Boo viene trasformato in un giocattolo: in preda al panico perché il corpo si muove da solo, spera in silenzio che il nonno venga a salvarlo. Il nonno, nella stessa fossa, sta dicendo a un altro prigioniero che non ha nipoti a cui lasciare la flotta.',
-          en: 'Knocked out of the tournament, Boo is dropped into a pit full of broken toys beneath the colosseum, where he finds his brother [[sai|Sai]] and their grandfather [[don-chinjao|Don Chinjao]]. Down there the Chinjao Family says why it came: the king of Kano ordered the Happo Navy to break the weapons trade [[donquixote-doflamingo|Doflamingo]] runs, which supplies his country’s enemies. Then something sticky drags Sai away. Later Boo is turned into a toy: panicking as his body moves on its own, he silently wishes his grandfather would come to save him. His grandfather, in the same pit, is telling another prisoner that he has no grandchildren to leave his fleet to.',
+          it: 'Eliminato dal torneo, Boo precipita in una fossa piena di giocattoli rotti sotto il colosseo, dove ritrova suo fratello [[sai|Sai]] e il nonno [[don-chinjao|Don Chinjao]]. Laggiù la famiglia Chinjao spiega perché è venuta: il re del Paese dei Fiori ha ordinato al Naviglio degli Otto Tesori di stroncare il traffico d’armi di [[donquixote-doflamingo|Do Flamingo]], che rifornisce i nemici del paese. Poi qualcosa di appiccicoso trascina via Sai. Più tardi Boo viene trasformato in un giocattolo: in preda al panico perché il corpo si muove da solo, spera in silenzio che il nonno venga a salvarlo. Il nonno, nella stessa fossa, sta dicendo a un altro prigioniero che non ha nipoti a cui lasciare la flotta.',
+          en: 'Knocked out of the tournament, Boo is dropped into a pit full of broken toys beneath the colosseum, where he finds his brother [[sai|Sai]] and their grandfather [[don-chinjao|Don Chinjao]]. Down there the Chinjao family says why it came: the king of Kano ordered the Happo Navy to break the weapons trade [[donquixote-doflamingo|Doflamingo]] runs, which supplies his country’s enemies. Then something sticky drags Sai away. Later Boo is turned into a toy: panicking as his body moves on its own, he silently wishes his grandfather would come to save him. His grandfather, in the same pit, is telling another prisoner that he has no grandchildren to leave his fleet to.',
         },
       },
     },
@@ -951,8 +954,8 @@ export const dressrosaChronicles = {
           en: 'She was watching all along',
         },
         body: {
-          it: 'Wicca guida [[monkey-d-luffy|Rufy]], [[roronoa-zoro|Zoro]] e [[kinemon|Kin’emon]] all’altopiano del palazzo reale, uno degli ingressi alla fabbrica, dove [[viola|Violet]] li aspetta per farli entrare. Wicca fa capolino dal travestimento di Zoro, e Violet la riconosce: con il suo potere l’ha osservata per tutto questo tempo, e sa che il piccolo popolo lavora insieme al soldato con una gamba sola. Wicca scoppia in lacrime, e Violet la ringrazia per aver creduto in suo padre.',
-          en: 'Wicca guides [[monkey-d-luffy|Luffy]], [[roronoa-zoro|Zoro]] and [[kinemon|Kin’emon]] to the plateau of the royal palace, one of the ways into the factory, where [[viola|Violet]] is waiting to take them inside. Wicca peeks out of Zoro’s disguise, and Violet knows her: with her power she has been watching her all this time, and she knows the little people are working with the one-legged soldier. Wicca bursts into tears, and Violet thanks her for believing in her father.',
+          it: 'Wicca guida [[monkey-d-luffy|Rufy]], [[roronoa-zoro|Zoro]] e [[kinemon|Kin’emon]] all’altopiano del palazzo reale, uno degli ingressi alla fabbrica, dove [[violet|Violet]] li aspetta per farli entrare. Wicca fa capolino dal travestimento di Zoro, e Violet la riconosce: con il suo potere l’ha osservata per tutto questo tempo, e sa che il piccolo popolo lavora insieme al soldato con una gamba sola. Wicca scoppia in lacrime, e Violet la ringrazia per aver creduto in suo padre.',
+          en: 'Wicca guides [[monkey-d-luffy|Luffy]], [[roronoa-zoro|Zoro]] and [[kinemon|Kin’emon]] to the plateau of the royal palace, one of the ways into the factory, where [[violet|Violet]] is waiting to take them inside. Wicca peeks out of Zoro’s disguise, and Violet knows her: with her power she has been watching her all this time, and she knows the little people are working with the one-legged soldier. Wicca bursts into tears, and Violet thanks her for believing in her father.',
         },
       },
     },
@@ -1027,8 +1030,8 @@ export const dressrosaChronicles = {
           en: 'The princess and the commander',
         },
         body: {
-          it: 'Anni prima era la principessa di Dressrosa, e non si fidava del nuovo comandante dell’esercito, [[kyros|Kyros]], grande eroe del colosseo con un passato da assassino: gli intimava di stare lontano da lei e dalla sorellina [[viola|Viola]]. Poi alcuni pirati la rapirono, e fu Kyros a salvarla. I due si innamorarono. Per via del passato di lui, convinse il padre, re [[riku-doldo-iii|Riku]], a fingere la sua morte, lasciò la famiglia reale e andò a vivere con Kyros. Ebbero una figlia, [[rebecca|Rebecca]].',
-          en: 'Years before, she was the princess of Dressrosa, and she did not trust the army’s new commander, [[kyros|Kyros]], a great hero of the colosseum with a past as a murderer: she told him to keep away from her and her little sister [[viola|Viola]]. Then pirates kidnapped her, and it was Kyros who saved her. The two fell in love. Because of his past, she persuaded her father, King [[riku-doldo-iii|Riku]], to fake her death, left the royal family and went to live with Kyros. They had a daughter, [[rebecca|Rebecca]].',
+          it: 'Anni prima era la principessa di Dressrosa, e non si fidava del nuovo comandante dell’esercito, [[kyros|Kyros]], grande eroe del colosseo con un passato da assassino: gli intimava di stare lontano da lei e dalla sorellina [[violet|Viola]]. Poi alcuni pirati la rapirono, e fu Kyros a salvarla. I due si innamorarono. Per via del passato di lui, convinse il padre, re [[riku-doldo-iii|Riku]], a fingere la sua morte, lasciò la famiglia reale e andò a vivere con Kyros. Ebbero una figlia, [[rebecca|Rebecca]].',
+          en: 'Years before, she was the princess of Dressrosa, and she did not trust the army’s new commander, [[kyros|Kyros]], a great hero of the colosseum with a past as a murderer: she told him to keep away from her and her little sister [[violet|Viola]]. Then pirates kidnapped her, and it was Kyros who saved her. The two fell in love. Because of his past, she persuaded her father, King [[riku-doldo-iii|Riku]], to fake her death, left the royal family and went to live with Kyros. They had a daughter, [[rebecca|Rebecca]].',
         },
       },
     },
@@ -1616,8 +1619,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Fuori dal palazzo', en: 'Out of the palace' },
         body: {
-          it: 'Nel palazzo [[donquixote-doflamingo|Do Flamingo]] ordina a Pica di buttare fuori i suoi nemici. Il pavimento si muove e mani di pietra giganti afferrano [[monkey-d-luffy|Rufy]], [[viola|Viola]], [[kyros|Kyros]], [[trafalgar-law|Law]] e il re [[riku-doldo-iii|Riku]] e li scaraventano giù dal palazzo, e il pallone di Rufy attutisce la caduta. Mentre la gabbia di fili si chiude sul paese, Pica si fonde con la terra: il palazzo si sposta, e la fabbrica e il campo di fiori si sollevano dal suolo.',
-          en: 'In the palace [[donquixote-doflamingo|Doflamingo]] orders Pica to throw his enemies out. The floor shifts, and giant stone hands seize [[monkey-d-luffy|Luffy]], [[viola|Viola]], [[kyros|Kyros]], [[trafalgar-law|Law]] and King [[riku-doldo-iii|Riku]] and hurl them from the palace, and Luffy’s balloon breaks their fall. As the cage of strings closes over the country, Pica merges with the land: the palace moves away, and the factory and the flower field rise from the ground.',
+          it: 'Nel palazzo [[donquixote-doflamingo|Do Flamingo]] ordina a Pica di buttare fuori i suoi nemici. Il pavimento si muove e mani di pietra giganti afferrano [[monkey-d-luffy|Rufy]], [[violet|Viola]], [[kyros|Kyros]], [[trafalgar-law|Law]] e il re [[riku-doldo-iii|Riku]] e li scaraventano giù dal palazzo, e il pallone di Rufy attutisce la caduta. Mentre la gabbia di fili si chiude sul paese, Pica si fonde con la terra: il palazzo si sposta, e la fabbrica e il campo di fiori si sollevano dal suolo.',
+          en: 'In the palace [[donquixote-doflamingo|Doflamingo]] orders Pica to throw his enemies out. The floor shifts, and giant stone hands seize [[monkey-d-luffy|Luffy]], [[violet|Viola]], [[kyros|Kyros]], [[trafalgar-law|Law]] and King [[riku-doldo-iii|Riku]] and hurl them from the palace, and Luffy’s balloon breaks their fall. As the cage of strings closes over the country, Pica merges with the land: the palace moves away, and the factory and the flower field rise from the ground.',
         },
       },
     },
@@ -1917,8 +1920,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Costretta a colpire', en: 'Made to strike' },
         body: {
-          it: 'Rebecca corre a cercare [[donquixote-doflamingo|Do Flamingo]], perché finché lui resta in piedi la gabbia non si fermerà. Lo trova già davanti a sua zia [[viola|Viola]]. Do Flamingo immobilizza Viola con i fili, prende il controllo del corpo di Rebecca e la fa avanzare verso la zia con la spada alzata. Rebecca piange, impotente, e colpisce, e la lama si spezza sulla fronte di [[monkey-d-luffy|Rufy]]: [[trafalgar-law|Law]] lo ha scambiato di posto con Viola.',
-          en: 'Rebecca runs to find [[donquixote-doflamingo|Doflamingo]], because as long as he stands the cage will not stop. She finds her aunt, [[viola|Viola]], already facing him. Doflamingo binds Viola in strings, takes control of Rebecca’s body and walks her towards her aunt with her sword raised. Rebecca weeps, powerless, and strikes, and the blade snaps on [[monkey-d-luffy|Luffy]]’s forehead: [[trafalgar-law|Law]] has swapped him with Viola.',
+          it: 'Rebecca corre a cercare [[donquixote-doflamingo|Do Flamingo]], perché finché lui resta in piedi la gabbia non si fermerà. Lo trova già davanti a sua zia [[violet|Viola]]. Do Flamingo immobilizza Viola con i fili, prende il controllo del corpo di Rebecca e la fa avanzare verso la zia con la spada alzata. Rebecca piange, impotente, e colpisce, e la lama si spezza sulla fronte di [[monkey-d-luffy|Rufy]]: [[trafalgar-law|Law]] lo ha scambiato di posto con Viola.',
+          en: 'Rebecca runs to find [[donquixote-doflamingo|Doflamingo]], because as long as he stands the cage will not stop. She finds her aunt, [[violet|Viola]], already facing him. Doflamingo binds Viola in strings, takes control of Rebecca’s body and walks her towards her aunt with her sword raised. Rebecca weeps, powerless, and strikes, and the blade snaps on [[monkey-d-luffy|Luffy]]’s forehead: [[trafalgar-law|Law]] has swapped him with Viola.',
         },
       },
     },
@@ -1939,8 +1942,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Un solo padre', en: 'Only one father' },
         body: {
-          it: '[[monkey-d-luffy|Rufy]] si arrampica fino alla finestra della sua stanza a palazzo e le chiede se le sta bene che [[kyros|Kyros]] esca per sempre dalla sua vita. Non le sta bene. Rebecca chiede un favore a sua zia [[viola|Viola]], poi si fa portare via da Rufy sui tetti, inseguita dai marine e dai cittadini. Lui la lascia dietro la collina. Rebecca corre nel bosco fino alla casetta nel campo di fiori, cade e si rialza, e trova Kyros sulla porta, pronto a partire. Non mentire, gli dice: non le importa del suo passato, ha un solo padre. Lo abbraccia e gli chiede di restare con lei.',
-          en: '[[monkey-d-luffy|Luffy]] climbs to the window of her room in the palace and asks Rebecca whether she is fine with [[kyros|Kyros]] leaving her life for good. She is not. Rebecca asks her aunt, [[viola|Viola]], for a favour, then lets Luffy carry her off across the rooftops, chased by the Marines and the townspeople. He leaves her behind the hill. She runs through the woods to the little house in the flower field, falling and getting up again, and finds Kyros at the door, ready to leave. Do not lie, she tells him: she does not care about his past, she has only one father. She holds him and asks him to stay with her.',
+          it: '[[monkey-d-luffy|Rufy]] si arrampica fino alla finestra della sua stanza a palazzo e le chiede se le sta bene che [[kyros|Kyros]] esca per sempre dalla sua vita. Non le sta bene. Rebecca chiede un favore a sua zia [[violet|Viola]], poi si fa portare via da Rufy sui tetti, inseguita dai marine e dai cittadini. Lui la lascia dietro la collina. Rebecca corre nel bosco fino alla casetta nel campo di fiori, cade e si rialza, e trova Kyros sulla porta, pronto a partire. Non mentire, gli dice: non le importa del suo passato, ha un solo padre. Lo abbraccia e gli chiede di restare con lei.',
+          en: '[[monkey-d-luffy|Luffy]] climbs to the window of her room in the palace and asks Rebecca whether she is fine with [[kyros|Kyros]] leaving her life for good. She is not. Rebecca asks her aunt, [[violet|Viola]], for a favour, then lets Luffy carry her off across the rooftops, chased by the Marines and the townspeople. He leaves her behind the hill. She runs through the woods to the little house in the flower field, falling and getting up again, and finds Kyros at the door, ready to leave. Do not lie, she tells him: she does not care about his past, she has only one father. She holds him and asks him to stay with her.',
         },
       },
     },
@@ -1974,8 +1977,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Il ritorno di Kyros', en: 'Kyros returns' },
         body: {
-          it: 'Quando [[sugar|Sugar]] sviene, il soldatino che aspetta fuori dalla sala del palazzo torna a essere un uomo, e chiunque lo conoscesse si ricorda di lui. [[viola|Viola]] scoppia a piangere e spiega a [[monkey-d-luffy|Rufy]] chi è: il campione della statua del colosseo, l’ex comandante dell’esercito di [[riku-doldo-iii|Riku]] e il padre di [[rebecca|Rebecca]]. Kyros irrompe nella sala. Riku, in catene, gli chiede se è davvero lui; Kyros risponde di sì, gli chiede scusa per averlo fatto aspettare dieci anni e con un solo colpo stacca la testa a [[donquixote-doflamingo|Do Flamingo]].',
-          en: 'When [[sugar|Sugar]] faints, the toy soldier waiting outside a hall of the palace becomes a man again, and everyone who knew him remembers. [[viola|Viola]] bursts into tears and tells [[monkey-d-luffy|Luffy]] who he is: the champion of the colosseum statue, the former commander of [[riku-doldo-iii|Riku]]’s army and [[rebecca|Rebecca]]’s father. Kyros charges into the hall. Riku, in chains, asks whether it is really him; Kyros says yes, apologises for making him wait ten years and with a single stroke cuts off [[donquixote-doflamingo|Doflamingo]]’s head.',
+          it: 'Quando [[sugar|Sugar]] sviene, il soldatino che aspetta fuori dalla sala del palazzo torna a essere un uomo, e chiunque lo conoscesse si ricorda di lui. [[violet|Viola]] scoppia a piangere e spiega a [[monkey-d-luffy|Rufy]] chi è: il campione della statua del colosseo, l’ex comandante dell’esercito di [[riku-doldo-iii|Riku]] e il padre di [[rebecca|Rebecca]]. Kyros irrompe nella sala. Riku, in catene, gli chiede se è davvero lui; Kyros risponde di sì, gli chiede scusa per averlo fatto aspettare dieci anni e con un solo colpo stacca la testa a [[donquixote-doflamingo|Do Flamingo]].',
+          en: 'When [[sugar|Sugar]] faints, the toy soldier waiting outside a hall of the palace becomes a man again, and everyone who knew him remembers. [[violet|Viola]] bursts into tears and tells [[monkey-d-luffy|Luffy]] who he is: the champion of the colosseum statue, the former commander of [[riku-doldo-iii|Riku]]’s army and [[rebecca|Rebecca]]’s father. Kyros charges into the hall. Riku, in chains, asks whether it is really him; Kyros says yes, apologises for making him wait ten years and with a single stroke cuts off [[donquixote-doflamingo|Doflamingo]]’s head.',
         },
       },
     },
@@ -2035,7 +2038,7 @@ export const dressrosaChronicles = {
       },
     },
   ],
-  'viola': [
+  'violet': [
     THE_ASSASSIN,
     {
       episode: 643,
@@ -2202,8 +2205,8 @@ export const dressrosaChronicles = {
       value: {
         title: { it: 'Continuate a correre', en: 'Keep running' },
         body: {
-          it: 'Al lumacofono [[viola|Viola]] dice a suo padre che [[donquixote-doflamingo|Do Flamingo]] è l’unico nemico ancora in piedi. Mentre la gabbia si stringe e i cittadini si arrendono alla disperazione, Riku parla a tutta l’isola: il loro incubo sta per finire, devono continuare a fuggire dalla gabbia in qualunque stato siano e sopravvivere, perché c’è ancora speranza. Le sue parole rimettono in piedi chi era caduto, e la gente riprende a correre.',
-          en: 'Over the transponder snail [[viola|Viola]] tells her father that [[donquixote-doflamingo|Doflamingo]] is the only enemy still standing. As the cage closes in and the townspeople give way to despair, Riku speaks to the whole island: their nightmare will soon be over, they must keep running from the cage whatever state they are in and survive, because there is still hope. His words get the fallen back on their feet, and the people run on.',
+          it: 'Al lumacofono [[violet|Viola]] dice a suo padre che [[donquixote-doflamingo|Do Flamingo]] è l’unico nemico ancora in piedi. Mentre la gabbia si stringe e i cittadini si arrendono alla disperazione, Riku parla a tutta l’isola: il loro incubo sta per finire, devono continuare a fuggire dalla gabbia in qualunque stato siano e sopravvivere, perché c’è ancora speranza. Le sue parole rimettono in piedi chi era caduto, e la gente riprende a correre.',
+          en: 'Over the transponder snail [[violet|Viola]] tells her father that [[donquixote-doflamingo|Doflamingo]] is the only enemy still standing. As the cage closes in and the townspeople give way to despair, Riku speaks to the whole island: their nightmare will soon be over, they must keep running from the cage whatever state they are in and survive, because there is still hope. His words get the fallen back on their feet, and the people run on.',
         },
       },
     },

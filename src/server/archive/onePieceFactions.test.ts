@@ -6,6 +6,7 @@ import {
   factionRedrawn,
 } from '~/data/series/one-piece/art/factions'
 import { ALABASTA_FACTIONS } from '~/test/alabastaFactions'
+import { DRESSROSA_FACTIONS } from '~/test/dressrosaFactions'
 import { EAST_BLUE_FACTIONS } from '~/test/eastBlueFactions'
 import {
   changesIn,
@@ -22,13 +23,17 @@ import {
   readerOf,
   type SagaFactionPins,
 } from '~/test/factionMembers'
+import { FISH_MAN_ISLAND_FACTIONS } from '~/test/fishManIslandFactions'
 import { bookmarkAt } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 import { SKYPIEA_FACTIONS } from '~/test/skypieaFactions'
+import { SUMMIT_WAR_FACTIONS } from '~/test/summitWarFactions'
 import { THRILLER_BARK_FACTIONS } from '~/test/thrillerBarkFactions'
+import { WANO_FACTIONS } from '~/test/wanoFactions'
 import { WATER_SEVEN_FACTIONS } from '~/test/waterSevenFactions'
 
 import { factionIndex } from './factions.server'
+import { drawingsFor } from './pages.server'
 
 /**
  * One Piece's factions and who is in each (#2006), against pins taken from
@@ -82,6 +87,10 @@ const SAGAS: SagaFactionPins[] = [
   SKYPIEA_FACTIONS,
   WATER_SEVEN_FACTIONS,
   THRILLER_BARK_FACTIONS,
+  SUMMIT_WAR_FACTIONS,
+  FISH_MAN_ISLAND_FACTIONS,
+  DRESSROSA_FACTIONS,
+  WANO_FACTIONS,
 ]
 
 const GATES = [...FIRST_GATES, ...SAGAS.flatMap(({ gates }) => gates)]
@@ -150,7 +159,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
   ],
   'world-government': [
     ['magellan', [425], [530]],
-    ['kong', [889], [908]],
+    ['kong', [511], [594]],
     ['im', [889], [908]],
     ['s-shark', [1095], [1065]],
     ['vegapunk', [1096, 1142], [1066, 1108]],
@@ -179,7 +188,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['marco', [316, 890], [434, 909]],
     ['jozu', [463], [556]],
     ['atmos', [465], [556]],
-    ['vista', [], [561]],
+    ['vista', [462], [561]],
     ['blenheim', [482], [573]],
   ],
   'blackbeard-pirates': [
@@ -275,7 +284,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
   'big-mom-pirates': [
     ['pekoms', [571], [653]],
     ['baron-tamago', [571], [653]],
-    ['capone-bege', [762, 843], [812, 872]],
+    ['capone-bege', [756, 843], [807, 872]],
     ['charlotte-pudding', [786], [831]],
     ['charlotte-linlin', [786], [831]],
     ['charlotte-brulee', [792], [834]],
@@ -299,11 +308,11 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['baby-5', [618, 710], [692, 771]],
     ['buffalo', [618], [692]],
     ['trebol', [629], [700]],
-    ['donquixote-doflamingo', [618, 746], [692, 801]],
+    ['donquixote-doflamingo', [618], [692]],
     ['diamante', [632], [702]],
     ['senor-pink', [635], [711]],
     ['machvise', [635], [711]],
-    ['viola', [640, 660], [712, 728]],
+    ['violet', [640, 660], [712, 728]],
     ['jora', [644], [714]],
     ['pica', [652], [722]],
     ['gladius', [653], [723]],
@@ -328,10 +337,10 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['jack', [757], [809]],
     ['basil-hawkins', [894], [911]],
     ['x-drake', [894, 1001], [912, 990]],
-    ['page-one', [923], [929]],
+    ['page-one', [923], [929, 1148]],
     ['king', [923], [935]],
     ['queen', [930], [935]],
-    ['ulti', [982], [980]],
+    ['ulti', [982], [980, 1146]],
     ['whos-who', [982], [980]],
     ['black-maria', [982], [980]],
     ['sasaki', [982], [980]],
@@ -426,6 +435,24 @@ describe('the factions of One Piece', () => {
     )
   })
 
+  // Two stages, one for each medium: no reader gets both.
+  it.each([
+    { unit: 'episode', count: 912, drawn: 'symbol' },
+    { unit: 'chapter', count: 917, drawn: 'sack' },
+    { unit: 'chapter', count: 920, drawn: 'sack' },
+    { unit: 'chapter', count: 921, drawn: 'symbol' },
+  ])('draw the Mt. Atama Thieves at $unit $count as the $drawn', (point) => {
+    const reader = readerOf(archive, point.unit, point.count)
+
+    expect(
+      drawingsFor(['mt-atama-thieves'], reader)['mt-atama-thieves'],
+    ).toStrictEqual(
+      point.drawn === 'sack' ?
+        factionArt['mt-atama-thieves']
+      : factionRedrawn['mt-atama-thieves']?.[0]?.value,
+    )
+  })
+
   it.each(FACTION_UNITS)(
     'open where each is named, and not one %s before',
     (unit) => {
@@ -483,6 +510,13 @@ describe('the factions of One Piece', () => {
       off: 'marines',
       gates: [bookmarkAt('episode', 957), bookmarkAt('chapter', 956)],
       last: [bookmarkAt('episode', 1112), bookmarkAt('chapter', 1079)],
+    },
+    {
+      id: 'boa-sandersonia',
+      on: 'kuja-pirates',
+      off: 'kuja-tribe',
+      gates: [bookmarkAt('episode', 410), bookmarkAt('chapter', 516)],
+      last: [bookmarkAt('episode', 411), bookmarkAt('chapter', 520)],
     },
   ])('cover $id on $on, never on $off', ({ gates, id, last, off, on }) => {
     for (const bookmark of [null, ...gates, ...last]) {

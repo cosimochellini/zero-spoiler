@@ -511,6 +511,9 @@ const FACTIONS_SAID: [slug: string, body: string, faction: string][] = [
   ['one-piece', 'big-mom-pirates', 'emperors'],
   ['one-piece', 'blackbeard-pirates', 'emperors'],
   ['one-piece', 'blackbeard-pirates', 'warlords'],
+  // Only the text CP9 reads as from 746 / 801 names them, and Hatchan warns of
+  // the World Nobles at 390 / 496.
+  ['one-piece', 'cp9', 'world-nobles'],
   ['one-piece', 'cross-guild', 'marines'],
   ['one-piece', 'cross-guild', 'warlords'],
   ['one-piece', 'five-elders', 'world-government'],
@@ -1607,6 +1610,13 @@ const GATED_NAMES: (GatedName & { id: string; slug: string })[] = [
   },
   {
     slug: 'one-piece',
+    id: 'violet',
+    episode: 660,
+    chapter: 728,
+    name: { en: 'Viola', it: 'Viola' },
+  },
+  {
+    slug: 'one-piece',
     id: 'gold-roger',
     episode: 91,
     chapter: 154,
@@ -1622,9 +1632,16 @@ const GATED_NAMES: (GatedName & { id: string; slug: string })[] = [
   {
     slug: 'one-piece',
     id: 'momonosuke',
-    episode: 768,
-    chapter: 817,
+    episode: 767,
+    chapter: 816,
     name: { en: 'Kozuki', it: 'Kozuki' },
+  },
+  {
+    slug: 'one-piece',
+    id: 'riku-doldo-iii',
+    episode: 658,
+    chapter: 726,
+    name: { en: 'Riku', it: 'Riku' },
   },
   {
     slug: 'one-piece',

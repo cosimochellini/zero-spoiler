@@ -89,7 +89,8 @@ export function titlesOf(record, slug = 'one-piece') {
     return [[en], [japaneseNameOf(record.name)]]
   }
 
-  return [[en]]
+  // The archive writes "Riku family", the wiki's page "Riku Family".
+  return [[en.replace(/ family$/u, ' Family')]]
 }
 
 /**

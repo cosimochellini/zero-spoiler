@@ -1982,8 +1982,8 @@ export const FILLER: FillerEntry[] = [
       it: 'Fino all’ultimo respiro. Fermare la gabbia per uccelli!',
     },
     summary: {
-      en: 'Marines and citizens help push back the Birdcage, and it briefly stops. Viola attacks Doflamingo and is beaten, then he controls Rebecca. The anime adds detail to Issho’s arrival.',
-      it: 'Marine e cittadini aiutano a spingere indietro la gabbia, che si ferma per un attimo. Viola attacca Do Flamingo e perde, poi lui controlla Rebecca. L’anime aggiunge dettagli sull’arrivo di Issho.',
+      en: 'Marines and citizens help push back the Birdcage, and it briefly stops. Violet attacks Doflamingo and is beaten, then he controls Rebecca. The anime adds detail to Issho’s arrival.',
+      it: 'Marine e cittadini aiutano a spingere indietro la gabbia, che si ferma per un attimo. Violet attacca Do Flamingo e perde, poi lui controlla Rebecca. L’anime aggiunge dettagli sull’arrivo di Issho.',
     },
   },
   {

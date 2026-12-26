@@ -906,8 +906,28 @@ export const alabasta: OnePieceSaga = {
             en: 'Keeper of the Twin Cape lighthouse',
           },
         },
+        // Rayleigh tells it at 400 / 506.
         {
           episode: 400,
+          chapter: 506,
+          value: {
+            it: 'Guardiano del faro dei Promontori Gemelli; un tempo medico di bordo dei Pirati di Roger',
+            en: 'Keeper of the Twin Cape lighthouse; once ship’s doctor of the Roger Pirates',
+          },
+        },
+        // The flashback has him in the crew until Roger disbands it (#2017).
+        {
+          episode: 966,
+          chapter: 966,
+          factions: ['roger-pirates'],
+          value: {
+            it: 'Guardiano del faro dei Promontori Gemelli; un tempo medico di bordo dei Pirati di Roger',
+            en: 'Keeper of the Twin Cape lighthouse; once ship’s doctor of the Roger Pirates',
+          },
+        },
+        {
+          episode: 969,
+          chapter: 968,
           value: {
             it: 'Guardiano del faro dei Promontori Gemelli; un tempo medico di bordo dei Pirati di Roger',
             en: 'Keeper of the Twin Cape lighthouse; once ship’s doctor of the Roger Pirates',
@@ -2049,6 +2069,26 @@ export const alabasta: OnePieceSaga = {
           value: {
             it: 'Pirati di Barbabianca, comandante della seconda divisione',
             en: 'Whitebeard Pirates, second division commander',
+          },
+        },
+        // Sengoku names his first crew from the scaffold (#2014).
+        {
+          episode: 460,
+          chapter: 551,
+          factions: ['whitebeard-pirates', 'spade-pirates'],
+          value: {
+            it: 'Pirati di Barbabianca, comandante della seconda divisione; un tempo capitano dei Pirati di Picche',
+            en: 'Whitebeard Pirates, second division commander; once captain of the Spade Pirates',
+          },
+        },
+        // The flashback ends with his crew aboard Whitebeard's ship.
+        {
+          episode: 461,
+          chapter: 552,
+          factions: ['whitebeard-pirates'],
+          value: {
+            it: 'Pirati di Barbabianca, comandante della seconda divisione; un tempo capitano dei Pirati di Picche',
+            en: 'Whitebeard Pirates, second division commander; once captain of the Spade Pirates',
           },
         },
       ],

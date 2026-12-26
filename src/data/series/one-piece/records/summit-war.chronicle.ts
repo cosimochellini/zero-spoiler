@@ -571,7 +571,7 @@ export const summitWarChronicles = {
           en: 'God Valley, before Sabaody',
         },
         body: {
-          it: 'Decenni prima di Sabaody, un Rayleigh molto più giovane sfonda il blocco navale della Marina al fianco di Gol D. Roger, mentre i Pirati di Rocks fanno lo stesso dall’altra parte dell’isola. Nessuno dei due equipaggi è lì per caso: i Nobili Mondiali hanno messo in palio due frutti del diavolo per una battuta di caccia agli schiavi, e mezzo mondo pirata converge su God Valley per strapparglieli di mano. Quando la battaglia finisce, il Governo Mondiale farà sparire l’intero episodio dalla storia ufficiale, come se non fosse mai accaduto.',
+          it: 'Decenni prima di Sabaody, un Rayleigh molto più giovane sfonda il blocco navale della Marina al fianco di Gol D. Roger, mentre i Pirati Rocks fanno lo stesso dall’altra parte dell’isola. Nessuno dei due equipaggi è lì per caso: i Nobili Mondiali hanno messo in palio due frutti del diavolo per una battuta di caccia agli schiavi, e mezzo mondo pirata converge su God Valley per strapparglieli di mano. Quando la battaglia finisce, il Governo Mondiale farà sparire l’intero episodio dalla storia ufficiale, come se non fosse mai accaduto.',
           en: 'Decades before Sabaody, a much younger Rayleigh smashes through the Marine blockade at Roger’s side, while the Rocks Pirates do the same on the other side of the island. Neither crew is there by chance: the World Nobles have put up two Devil Fruits as the prize for a slave-hunting game, and half the pirate world converges on God Valley to snatch them away. When the battle ends, the World Government will erase the entire incident from official history, as though it had never happened.',
         },
       },
@@ -833,7 +833,7 @@ export const summitWarChronicles = {
       value: {
         title: { it: 'Una ciurma di leggende', en: 'A crew of legends' },
         body: {
-          it: 'Quando si viene a sapere che [[kaido|Kaido]] e [[charlotte-linlin|Big Mom]] vogliono allearsi, [[sengoku|Sengoku]] spiega ai marine che cosa li univa un tempo: i Pirati di Rocks, una ciurma così violenta che i suoi membri si battevano tra loro sulla loro stessa nave. Il capitano [[rocks-d-xebec|Rocks]] aveva con sé [[edward-newgate|Barbabianca]], Big Mom e Kaido, e anche Shiki il Leone dorato. La ciurma finì a God Valley, dove fu sconfitta da [[monkey-d-garp|Garp]], che combatteva al fianco di [[gold-roger|Roger]].',
+          it: 'Quando si viene a sapere che [[kaido|Kaido]] e [[charlotte-linlin|Big Mom]] vogliono allearsi, [[sengoku|Sengoku]] spiega ai marine che cosa li univa un tempo: i Pirati Rocks, una ciurma così violenta che i suoi membri si battevano tra loro sulla loro stessa nave. Il capitano [[rocks-d-xebec|Rocks]] aveva con sé [[edward-newgate|Barbabianca]], Big Mom e Kaido, e anche Shiki il Leone dorato. La ciurma finì a God Valley, dove fu sconfitta da [[monkey-d-garp|Garp]], che combatteva al fianco di [[gold-roger|Roger]].',
           en: 'With word that [[kaido|Kaido]] and [[charlotte-linlin|Big Mom]] mean to form an alliance, [[sengoku|Sengoku]] tells the Marines what the two once had in common: the Rocks Pirates, a crew so violent that its members fought one another aboard their own ship. Captain [[rocks-d-xebec|Rocks]] had [[edward-newgate|Whitebeard]], Big Mom and Kaido under him, and Shiki the Golden Lion too. The crew met its end at God Valley, where [[monkey-d-garp|Garp]], fighting alongside [[gold-roger|Roger]], defeated it.',
         },
       },
@@ -1567,7 +1567,7 @@ export const summitWarChronicles = {
       value: {
         title: { it: 'Nella baia ghiacciata', en: 'Into the frozen bay' },
         body: {
-          it: 'La nave di Squardo è una delle quarantatré che rispondono alla chiamata di [[edward-newgate|Barbabianca]] e arrivano a Marineford per salvare [[portgas-d-ace|Ace]]. I loro capitani sono fra i più temuti del Nuovo Mondo, e Squardo, il Ragno di Mare, è uno di loro. Quando [[kuzan|Aokiji]] congela la baia e la battaglia scoppia sul ghiaccio, Squardo manda all’attacco i suoi uomini.',
+          it: 'La nave di Squardo è una delle quarantatré che rispondono alla chiamata di [[edward-newgate|Barbabianca]] e arrivano a Marineford per salvare [[portgas-d-ace|Ace]]. I loro capitani sono fra i più temuti del Nuovo Mondo, e Squardo, l’Aracnovortice, è uno di loro. Quando [[kuzan|Aokiji]] congela la baia e la battaglia scoppia sul ghiaccio, Squardo manda all’attacco i suoi uomini.',
           en: 'Squard’s ship is one of the forty-three that answer [[edward-newgate|Whitebeard]]’s call and sail to Marineford to save [[portgas-d-ace|Ace]]. Their captains are among the most feared in the New World, and Squard, the Maelstrom Spider, is one of them. When [[kuzan|Aokiji]] freezes the bay and the battle breaks out on the ice, Squard sends his men to charge.',
         },
       },
@@ -1600,7 +1600,7 @@ export const summitWarChronicles = {
       value: {
         title: { it: 'Per rimediare', en: 'To make amends' },
         body: {
-          it: '[[marco|Marco]] ha detto a Squardo che piangere non rimedia a niente. Adesso Squardo lancia una nave a pale nella piazza di Marineford con la sua ciurma, i Pirati del Ragno di Mare, pronto a trattenere la Marina mentre gli altri fuggono: non ha altro modo per perdonarsi. [[edward-newgate|Barbabianca]] ferma la nave con una mano. Non lascerà che un suo figlio butti via la vita. Poi ordina a tutta la ciurma di ritirarsi.',
+          it: '[[marco|Marco]] ha detto a Squardo che piangere non rimedia a niente. Adesso Squardo lancia una nave a pale nella piazza di Marineford con la sua ciurma, i Pirati dell’Aracnovortice, pronto a trattenere la Marina mentre gli altri fuggono: non ha altro modo per perdonarsi. [[edward-newgate|Barbabianca]] ferma la nave con una mano. Non lascerà che un suo figlio butti via la vita. Poi ordina a tutta la ciurma di ritirarsi.',
           en: '[[marco|Marco]] has told Squard that crying will not set anything right. Now Squard drives a paddle ship into the Marineford plaza with his crew, the Maelstrom Spider Pirates, ready to hold the Marines off while the others escape: he cannot forgive himself any other way. [[edward-newgate|Whitebeard]] stops the ship with one hand. He will not let a son of his throw his life away. Then he orders the whole crew to retreat.',
         },
       },
