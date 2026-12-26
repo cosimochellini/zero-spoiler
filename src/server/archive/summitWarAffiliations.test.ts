@@ -127,6 +127,12 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
         'Drake Pirates, captain, former Marine rear admiral',
       ],
       [
+        706,
+        767,
+        'Pirati di Drake, capitano, ex contrammiraglio della Marina; un tempo nei Pirati Barrels',
+        'Drake Pirates, captain, former Marine rear admiral; once of the Barrels Pirates',
+      ],
+      [
         894,
         912,
         'Pirati delle Cento Bestie, headliner; Pirati di Drake, capitano',
@@ -954,24 +960,6 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
         561,
         'Comandante della quinta divisione',
         'Fifth division commander',
-      ],
-    ],
-  ],
-  ['vito', 'affiliation', [[785, 830, 'Pirati Firetank', 'Fire Tank Pirates']]],
-  [
-    'gotti',
-    'affiliation',
-    [[783, 825, 'Pirati Firetank', 'Fire Tank Pirates']],
-  ],
-  [
-    'charlotte-chiffon',
-    'affiliation',
-    [
-      [
-        795,
-        834,
-        'Pirati Firetank, moglie di Bege; figlia di Big Mom',
-        'Fire Tank Pirates, Bege’s wife; Big Mom’s daughter',
       ],
     ],
   ],

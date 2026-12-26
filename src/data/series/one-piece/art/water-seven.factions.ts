@@ -3,62 +3,56 @@ import { shadow } from '~/lib/svg/primitives'
 
 /** The drawings of the groups the Water Seven saga’s characters add (#2012). */
 export const waterSevenFactionArt = {
-  // The crew’s first flag: a skull with a fox’s ears and Foxy’s long nose,
-  // over two crossed bones. The name written on it is left out. It flies over
-  // the Sexy Foxy from episode 208.
+  // The crew’s first flag: a wide, flat head with two short ears, the eyes shut
+  // to slits, Foxy’s nose spread like a moustache with a point in the middle,
+  // and a narrow jaw, over two crossed bones. The name written on it is left
+  // out. It flies over the Sexy Foxy from episode 208.
   'foxy-pirates': [
     {
-      d: 'M44 72 C36 52 34 30 40 12 C54 22 65 34 72 48 M116 72 C124 52 126 30 120 12 C106 22 95 34 88 48 M75 86 C74 97 68 101 68 110 C68 126 92 126 92 110 C92 101 86 97 85 86',
+      d: 'M80 87 C88 78 102 82 109 88 C115 92 122 91 127 84 C126 101 108 108 95 102 C88 99 84 102 80 111 C76 102 72 99 65 102 C52 108 34 101 33 84 C38 91 45 92 51 88 C58 82 72 78 80 87 Z',
       role: 'accent',
     },
     {
-      d: 'M72 48 C77 46.6 83 46.6 88 48 M44 72 C32 86 33 106 46 115 C52 119 56 121 57 127 V146 C70 153 90 153 103 146 V127 C104 121 108 119 114 115 C127 106 128 86 116 72',
+      d: 'M56 118 C40 116 24 104 24 84 C24 74 27 66 32 60 L28 30 L54 45 C70 41 90 41 106 45 L132 30 L128 60 C133 66 136 74 136 84 C136 104 120 116 104 118',
     },
+    { d: 'M41 67 Q56 63 69 73 M119 67 Q104 63 91 73' },
+    { d: 'M56 116 L59 144 C70 151 90 151 101 144 L104 116' },
     {
-      d: 'M44 84 C50 76 62 78 67 88 C66 100 52 104 46 97 C43 93 42 88 44 84 Z M116 84 C110 76 98 78 93 88 C94 100 108 104 114 97 C117 93 118 88 116 84 Z',
-    },
-    {
-      d: 'M57 134 C70 139 90 139 103 134 M69 130 V150 M80 129 V151 M91 130 V150',
+      d: 'M58 128 C70 134 90 134 102 128 M69 116 V148 M80 118 V149 M91 116 V148',
       role: 'soft',
     },
+    { d: 'M37 53 L35 41 L46 47 M123 53 L125 41 L114 47', role: 'soft' },
+    { d: 'M119 106 L130 94 M111 109 L122 98', role: 'ambient' },
     {
-      d: 'M47 56 C44 45 43 36 44 27 C51 33 56 39 60 46 M113 56 C116 45 117 36 116 27 C109 33 104 39 100 46',
-      role: 'soft',
-    },
-    {
-      d: 'M107 112 L120 99 M104 122 L122 106 M112 90 L121 81',
-      role: 'ambient',
-    },
-    {
-      d: 'M132.7 61 L146.7 48 A5.6 5.6 0 1 0 147 40.3 A5.6 5.6 0 1 0 139.3 40 L125.3 53 M34.7 53 L20.7 40 A5.6 5.6 0 1 0 13 40.3 A5.6 5.6 0 1 0 13.3 48 L27.3 61 M46 130.2 L18 160.2 A5.6 5.6 0 1 0 18.2 168 A5.6 5.6 0 1 0 26 167.8 L54 137.8 M106 137.8 L134 167.8 A5.6 5.6 0 1 0 141.8 168 A5.6 5.6 0 1 0 142 160.2 L114 130.2',
+      d: 'M139.9 68.4 L146.9 62.4 A5.6 5.6 0 1 0 147.8 55.8 A5.6 5.6 0 1 0 141.1 55.6 L134.1 61.6 M25.9 61.6 L18.9 55.6 A5.6 5.6 0 1 0 12.2 55.8 A5.6 5.6 0 1 0 13.1 62.4 L20.1 68.4 M46.9 130.7 L16.9 158.7 A5.6 5.6 0 1 0 16.4 165.4 A5.6 5.6 0 1 0 23.1 165.3 L53.1 137.3 M106.9 137.3 L136.9 165.3 A5.6 5.6 0 1 0 143.6 165.4 A5.6 5.6 0 1 0 143.1 158.7 L113.1 130.7',
     },
   ],
-  // The gang’s goggles, off and lying in 3/4: two boxy lenses in deep frames,
-  // blank and hatched, on the band that goes round the head. The men who come
-  // for Zoro wear them on the Going Merry (231, ch. 325). No page says what
-  // shape they are: the boxes are ours.
+  // The gang’s goggles, off and lying in 3/4: two round lenses in thick rims
+  // with cups at the sides, a short bridge between them, on the band that goes
+  // round the head. The men who come for Zoro wear them on the Going Merry
+  // (231, ch. 325). The way they lie is ours.
   'franky-family': [
     {
-      d: 'M20 92 Q19 84 27 83 L73 78 Q81 77 82 85 L86 125 Q87 133 79 134 L34 141 Q26 142 25 134 Z M98 84 Q97 77 104 76 L134 73 Q141 72 142 79 L145 114 Q146 121 139 122 L109 127 Q102 128 101 121 Z',
+      d: 'M18 108 a32 32 0 1 0 64 0 a32 32 0 1 0 -64 0 M91 102 a27 27 0 1 0 54 0 a27 27 0 1 0 -54 0',
       role: 'accent',
     },
     {
-      d: 'M28 97 Q28 92 33 91 L68 87 Q74 86 74 92 L77 119 Q78 125 72 126 L39 131 Q33 132 32 126 Z M105 88 Q105 84 109 83 L130 81 Q135 80 135 85 L138 109 Q138 114 134 114 L114 118 Q109 119 108 114 Z',
+      d: 'M28 108 a22 22 0 1 0 44 0 a22 22 0 1 0 -44 0 M100 102 a18 18 0 1 0 36 0 a18 18 0 1 0 -36 0',
     },
-    { d: 'M82 96 Q91 89 99 93 M84 109 Q92 102 100 105' },
+    { d: 'M81 100 Q87 93 93 97 M81 112 Q87 105 92 108' },
     {
-      d: 'M20 92 L10 84 Q8 77 15 75 L62 69 Q69 68 73 78 M10 84 L15 124 L25 134 M98 84 L91 77 Q90 71 96 70 L125 67 Q131 66 134 73',
+      d: 'M22 92 L14 82 C18 72 32 66 46 67 L56 76 M14 82 C8 96 8 114 16 124 L24 127 M106 78 L104 70 C114 65 128 66 136 72 L139 85',
     },
     {
-      d: 'M11 92 C-2 74 8 46 46 36 C88 26 138 36 148 62 C151 72 148 82 142 88 M14 112 C6 106 2 98 3 86 M22 74 C22 62 34 54 54 49 C86 42 122 48 131 60 C133 63 133 65 132 67',
+      d: 'M12 88 C-2 66 14 42 50 34 C90 26 136 34 148 58 C152 68 150 80 144 92 M22 73 C24 58 38 50 56 46 C88 40 122 46 132 58 C134 62 135 66 135 71',
     },
-    { d: 'M66 32 L70 46 M78 31 L81 45', role: 'soft' },
+    { d: 'M68 31 L71 44 M80 30 L82 43', role: 'soft' },
     {
-      d: 'M34 118 L54 92 M40 126 L66 92 M54 125 L72 101 M68 123 L75 113 M110 106 L126 84 M113 115 L134 88 M126 113 L136 99',
+      d: 'M34 114 L52 90 M41 122 L62 94 M52 126 L69 104 M107 108 L122 88 M112 115 L131 92 M121 118 L134 102',
       role: 'ambient',
     },
     {
-      d: 'M34 54 L46 40 M20 66 L30 50 M130 44 L128 56 M140 52 L134 64',
+      d: 'M34 52 L46 38 M20 62 L30 46 M128 40 L126 52 M140 48 L133 60',
       role: 'ambient',
     },
     shadow(82, 152, 66),
@@ -124,36 +118,37 @@ export const waterSevenFactionArt = {
 
 /** The one flag that changes, where the scene that changes it is told. */
 export const waterSevenFactionRedrawn: Redrawings = {
-  // Luffy takes the flag he won and paints them another on the sail. The wiki
-  // says only that it is the same flag, "very badly drawn": which parts are
-  // off is ours. One ear is short and bent, the eyes have two sizes and the
-  // nose is off centre. The word on it is left out.
+  // Luffy takes the flag he won and paints them another on the sail, the same
+  // one badly drawn: a round head with round ears, two staring eyes that do not
+  // match, a line down to a ball of a nose, scribbles under it, no jaw, and fat
+  // uneven bones. The word on it is left out.
   'foxy-pirates': [
     {
       episode: 219,
       chapter: 318,
       value: [
         {
-          d: 'M46 74 C34 60 26 44 22 20 C40 24 58 38 68 54 M110 66 C116 56 126 44 124 28 C112 32 100 42 94 52 M70 90 C74 98 62 104 63 113 C64 127 87 126 86 112 C85 104 79 98 81 88',
+          d: 'M81 66 C78 75 83 82 79 90 C70 89 66 97 69 104 C73 112 89 112 91 102 C92 94 87 89 79 90',
           role: 'accent',
         },
         {
-          d: 'M68 54 C76 48 88 50 94 52 M46 74 C30 84 36 110 45 114 C54 120 50 126 54 130 L51 148 C66 160 84 146 106 154 L102 128 C112 124 124 112 122 96 C122 82 118 74 110 66',
+          d: 'M56 44 C68 37 90 36 103 42 M121 58 C134 76 134 104 118 122 C102 140 62 142 44 124 C26 108 24 80 39 60',
         },
         {
-          d: 'M44 88 C46 76 64 76 66 88 C66 104 44 104 44 88 Z M92 86 C92 80 104 80 105 87 C105 95 92 95 92 86 Z',
+          d: 'M56 44 C56 30 40 26 33 36 C27 46 30 56 39 60 M103 42 C102 32 112 24 122 30 C132 38 131 54 121 58',
         },
         {
-          d: 'M54 136 C66 146 86 132 102 142 M64 136 L62 153 M78 137 L80 151 M91 136 L90 151',
+          d: 'M39 80 a15 15 0 1 0 30 0 a15 15 0 1 0 -30 0 M88 74 C88 64 108 62 109 75 C109 86 89 87 88 74 Z',
+        },
+        {
+          d: 'M52 82 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0 M94 72 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0',
+        },
+        {
+          d: 'M64 104 C54 102 50 113 38 107 M66 111 C57 112 58 122 48 122 M73 115 C74 121 66 122 67 130 M81 115 C78 121 85 123 81 131 M89 112 C92 119 97 117 99 126 M95 105 C103 102 108 113 119 106',
           role: 'soft',
         },
         {
-          d: 'M50 60 C44 52 38 42 35 32 M112 52 C115 46 117 41 118 37',
-          role: 'soft',
-        },
-        { d: 'M106 116 L116 102 M100 122 L110 110', role: 'ambient' },
-        {
-          d: 'M128 68 L146 59 A4.6 4.6 0 1 0 148 53 A4.6 4.6 0 1 0 142 51 L124 60 M34.7 63.3 L20.7 52.3 A6.1 6.1 0 1 0 12.3 53.3 A6.1 6.1 0 1 0 13.3 61.7 L27.3 72.7 M42.5 133.2 L16.5 152.2 A6.1 6.1 0 1 0 15.2 160.5 A6.1 6.1 0 1 0 23.5 161.8 L49.5 142.8 M110.1 134.3 L128.1 164.3 A4.6 4.6 0 1 0 134.3 165.9 A4.6 4.6 0 1 0 135.9 159.7 L117.9 129.7',
+          d: 'M139.9 75.9 L145.9 69.9 A7 7 0 1 0 146.4 59.6 A7 7 0 1 0 136.1 60.1 L130.1 66.1 M32.7 67.8 L21.7 60.8 A6.5 6.5 0 1 0 14.4 62 A6.5 6.5 0 1 0 16.3 69.2 L27.3 76.2 M42.9 124.5 L18.9 146.5 A8 8 0 1 0 17.9 157.6 A8 8 0 1 0 29.1 157.5 L53.1 135.5 M107.5 135.1 L129.5 167.1 A6 6 0 1 0 137.4 169 A6 6 0 1 0 138.5 160.9 L116.5 128.9',
         },
       ],
     },

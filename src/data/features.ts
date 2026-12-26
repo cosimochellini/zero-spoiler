@@ -172,6 +172,8 @@ export interface GroupTags<V extends Vocabulary> {
    * reached, the same entry `latestOf` prints. `undefined` with none reached.
    */
   factionsOf: (at: Reveal, owner: Entity) => undefined | V['group'][]
+  /** The gate of each entry that tells they had already left this group. */
+  formerGatesOf: (owner: Entity, group: string) => Gated[]
   /** The gate of each affiliation entry that tags this group, in order. */
   tagGatesOf: (owner: Entity, group: string) => Gated[]
 }
@@ -468,6 +470,12 @@ export function withFeatures<V extends Vocabulary>(
         .dossierOf(owner)
         ?.affiliation.findLast((entry) => at.sees(gateOf(entry, owner)))
         ?.factions,
+    formerGatesOf: (owner, group) =>
+      (core.dossierOf(owner)?.affiliation ?? []).flatMap((entry) =>
+        entry.formerFactions?.includes(group) === true ?
+          gateOf(entry, owner)
+        : [],
+      ),
     tagGatesOf: (owner, group) =>
       (core.dossierOf(owner)?.affiliation ?? []).flatMap((entry) =>
         entry.factions?.includes(group) === true ? gateOf(entry, owner) : [],

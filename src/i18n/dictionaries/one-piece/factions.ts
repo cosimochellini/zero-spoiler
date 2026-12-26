@@ -8,7 +8,9 @@ import type { Faction } from '~/lib/view/faction'
  * album sends each with its group (`fruitAlbum`), and a group is sent only
  * once an eater the reader has reached stands in it (#988), at the
  * affiliation entry's gate. The ranks page sends a body's label once the body
- * is met and a seat of it is held or vacant (`powerPage`).
+ * is met and a seat of it is held or vacant (`powerPage`). The faction pages
+ * and a character's links to them print the record's name, once its gate is
+ * reached (#2008).
  */
 export const FACTION_LABELS: Record<Locale, Record<Faction, string>> = {
   en: {
@@ -118,6 +120,15 @@ export const FACTION_LABELS: Record<Locale, Record<Faction, string>> = {
     'walrus-school': 'Walrus School',
     'figarland-family': 'Figarland family',
     'davy-family': 'Davy family',
+    'goa-kingdom': 'Goa Kingdom',
+    'mokomo-dukedom': 'Mokomo Dukedom',
+    'whale-forest-guardians': 'Guardians',
+    'inuarashi-musketeers': 'Inuarashi Musketeers',
+    'charlotte-family': 'Charlotte family',
+    'vinsmoke-family': 'Vinsmoke family',
+    'germa-66': 'Germa 66',
+    'underworld-emperors': 'Emperors of the Underworld',
+    'sheeps-house': 'Sheep’s House',
     'independent': 'Independent',
   },
   it: {
@@ -229,6 +240,15 @@ export const FACTION_LABELS: Record<Locale, Record<Faction, string>> = {
     'walrus-school': 'Scuola del Tricheco',
     'figarland-family': 'Famiglia Figarland',
     'davy-family': 'Famiglia Davy',
+    'goa-kingdom': 'Regno di Goa',
+    'mokomo-dukedom': 'Ducato di Mokomo',
+    'whale-forest-guardians': 'Guardiani',
+    'inuarashi-musketeers': 'Moschettieri di Cane-tempesta',
+    'charlotte-family': 'Famiglia Charlotte',
+    'vinsmoke-family': 'Famiglia Vinsmoke',
+    'germa-66': 'Germa 66',
+    'underworld-emperors': 'Signori della malavita',
+    'sheeps-house': 'Casa delle Pecorelle',
     'independent': 'Indipendenti',
   },
 }

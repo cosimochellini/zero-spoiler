@@ -17,7 +17,7 @@ export const EGGHEAD_FACTIONS: SagaFactionPins = {
     'sorbet-kingdom': [
       ['clapp', [1129, 1129], [1095, 1095]],
       ['ginny', [1130, 1131], [1096, 1097]],
-      ['bartholomew-kuma', [1130, 1133], [1096, 1099]],
+      ['bartholomew-kuma', [888, 888, 1130, 1133], [908, 908, 1096, 1099]],
       ['bekori', [1131, 1133], [1097, 1099]],
       ['jewelry-bonney', [1132, 1135], [1098, 1101]],
       ['conney', [1133], [1099]],

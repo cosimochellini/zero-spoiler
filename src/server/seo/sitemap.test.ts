@@ -16,8 +16,10 @@ import { hasRegionPages, regionPagesOf, sitemapXml } from './sitemap.server'
 /** The series filed but not open: none once every series has opened. */
 const CLOSED = SERIES.filter(({ open }) => !open)
 
-/** One Piece's indexes: its home, characters, fruits, places, filler, ranks and arcs. */
-const SECTION_COUNT = 7
+/** One Piece's indexes: its home, characters, fruits, places, filler, ranks, arcs and factions. */
+const SECTION_COUNT = 8
+/** One Piece's factions, the two the manga alone names among them (#2008). */
+const FACTION_COUNT = 115
 const LOCALE_COUNT = 2
 
 const document = await sitemapXml()
@@ -253,6 +255,7 @@ describe('the sitemap', () => {
         + fruits.length
         + places.length
         + ships.length
+        + FACTION_COUNT
         + arcTableOf(loadedSeries('one-piece').archive).arcs.length)
         * LOCALE_COUNT,
     )
@@ -271,6 +274,26 @@ describe('the sitemap', () => {
     expect(
       locations().filter((url) => url.includes('/one-piece/en/arcs/')),
     ).toHaveLength(33)
+  })
+
+  it('lists One Piece’s factions with no picture, the manga’s two too (#2008)', () => {
+    const entries = document.split('<url>')
+    for (const locale of ['en', 'it']) {
+      const root = `${SITE_ORIGIN}/one-piece/${locale}/factions`
+      const pages = locations().filter((url) => url.startsWith(`${root}/`))
+
+      expect(locations()).toContain(root)
+      expect(pages).toHaveLength(FACTION_COUNT)
+      for (const id of ['straw-hat-pirates', 'neo-mads', 'davy-family']) {
+        expect(pages).toContain(`${root}/${id}`)
+      }
+      for (const page of pages) {
+        const entry = entries.find((at) => at.includes(`<loc>${page}</loc>`))
+
+        expect(entry, page).toContain('hreflang="x-default"')
+        expect(entry, page).not.toContain('<image:')
+      }
+    }
   })
 
   it('lists Game of Thrones’ six seasons with no picture, show material as it is (#2002)', () => {

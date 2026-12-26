@@ -34,6 +34,14 @@ export interface Box {
  */
 export type Orientation = 'across' | 'down'
 
+/** Pixels in a rem: the names on a map are placed at a 16 px root. */
+export const REM = 16
+
+/** A length in rem, so a name's room grows with its text. */
+export function rem(pixels: number): string {
+  return `${String(pixels / REM)}rem`
+}
+
 /** The default box: twice as wide as it is tall. */
 export const CHART_WIDTH = WORLD_BOX.width
 export const CHART_HEIGHT = WORLD_BOX.height

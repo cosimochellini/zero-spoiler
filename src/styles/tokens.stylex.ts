@@ -288,3 +288,14 @@ export const pin = stylex.defineVars({
 export const CONTROLS = stylex.defineConsts({
   whole: '@media (min-width: 40rem) and (min-height: 32rem)',
 })
+
+/**
+ * How wide a place's map is, against its text, to write more than its own
+ * place's name (`narrow`) and the names that need more room (`wide`).
+ * `NARROW` and `WIDE` in placeRoom.server.ts are the same widths in pixels at
+ * a 16 px root: change both.
+ */
+export const PLACE_MAP = stylex.defineConsts({
+  narrow: '@container (min-width: 17.75rem)',
+  wide: '@container (min-width: 27.5rem)',
+})

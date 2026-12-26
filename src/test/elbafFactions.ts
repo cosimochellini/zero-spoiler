@@ -54,17 +54,24 @@ export const ELBAF_FACTIONS: SagaFactionPins = {
       ['rimoshifu-killingham', [], [1143]],
     ],
     'rocks-pirates': [
-      ['shiki', [], [1155, 1165]],
-      ['bakkin', [], [1155, 1165]],
-      ['charlotte-linlin', [], [1156, 1165]],
-      ['kaido', [], [1156, 1165]],
-      ['streusen', [], [1156, 1165]],
-      ['nyon', [], [1157, 1165]],
+      ['shiki', [958, 958], [962, 962, 1155, 1165]],
+      ['bakkin', [1105, 1105], [1073, 1073, 1155, 1165]],
+      ['charlotte-linlin', [958, 958], [957, 957, 1156, 1165]],
+      ['kaido', [958, 958], [957, 957, 1156, 1165]],
+      ['streusen', [], [1096, 1096, 1156, 1165]],
+      ['nyon', [], [1096, 1096, 1157, 1165]],
     ],
-    'roger-pirates': [['scopper-gaban', [], [1156, 1167]]],
-    'kuja-pirates': [['shakky', [], [1156, 1157]]],
+    'roger-pirates': [
+      ['scopper-gaban', [1169, 1169], [1139, 1139, 1156, 1167]],
+    ],
+    'kuja-pirates': [
+      ['shakky', [1088, 1088], [1059, 1059, 1156, 1157]],
+      // Captain, and out within the chapter.
+      ['nyon', [], [1156, 1156]],
+    ],
     'kuja-tribe': [['shakky', [1088], [1059]]],
-    'marines': [['monkey-d-dragon', [], [1159, 1166]]],
+    'marines': [['monkey-d-dragon', [1131, 1131], [1097, 1097, 1159, 1166]]],
+    'giant-warrior-pirates': [['kiba', [1172, 1172], [1142, 1142]]],
   },
   redrawn: {},
 }

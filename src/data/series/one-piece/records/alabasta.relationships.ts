@@ -322,6 +322,14 @@ const retained = {
       it: 'Scacco segue Wapol e combatte per riportarlo sul trono di Drum.',
     },
   },
+  chessWapolFormer: {
+    character: 'wapol',
+    type: { en: 'Ruler he served', it: 'Sovrano che serviva' },
+    summary: {
+      en: 'Chess followed Wapol and fought to restore his rule over Drum.',
+      it: 'Scacco seguiva Wapol e ha combattuto per riportarlo sul trono di Drum.',
+    },
+  },
   chessPartner: {
     character: 'kuromarimo',
     type: { en: 'Combat partner', it: 'Compagno di combattimento' },
@@ -344,6 +352,14 @@ const retained = {
     summary: {
       en: 'Kuromarimo follows Wapol and fights to restore his rule over Drum.',
       it: 'Kuromarino segue Wapol e combatte per riportarlo sul trono di Drum.',
+    },
+  },
+  kuromarimoWapolFormer: {
+    character: 'wapol',
+    type: { en: 'Ruler he served', it: 'Sovrano che serviva' },
+    summary: {
+      en: 'Kuromarimo followed Wapol and fought to restore his rule over Drum.',
+      it: 'Kuromarino seguiva Wapol e ha combattuto per riportarlo sul trono di Drum.',
     },
   },
   kuromarimoPartner: {
@@ -434,6 +450,14 @@ const retained = {
       it: 'Pell serve Cobra nella guardia reale di Alabasta.',
     },
   },
+  pellCobraFormer: {
+    character: 'nefertari-cobra',
+    type: { en: 'King he guarded', it: 'Re che proteggeva' },
+    summary: {
+      en: 'Pell served Cobra in Alabasta’s royal guard.',
+      it: 'Pell serviva Cobra nella guardia reale di Alabasta.',
+    },
+  },
   pellOther: {
     character: 'chaka',
     type: { en: 'Fellow guardian', it: 'Compagno nella guardia' },
@@ -448,6 +472,14 @@ const retained = {
     summary: {
       en: 'Chaka serves Cobra in Alabasta’s royal guard.',
       it: 'Chaka serve Cobra nella guardia reale di Alabasta.',
+    },
+  },
+  chakaCobraFormer: {
+    character: 'nefertari-cobra',
+    type: { en: 'King he guarded', it: 'Re che proteggeva' },
+    summary: {
+      en: 'Chaka served Cobra in Alabasta’s royal guard.',
+      it: 'Chaka serviva Cobra nella guardia reale di Alabasta.',
     },
   },
   chakaOther: {
@@ -1146,6 +1178,14 @@ const retained = {
       it: 'Igaram guida la guardia reale di Cobra e protegge Bibi durante la missione.',
     },
   },
+  cobraIgaramFormer: {
+    character: 'igaram',
+    type: { en: 'Guard captain', it: 'Capitano della guardia' },
+    summary: {
+      en: 'Igaram led Cobra’s royal guard and protected Vivi on her mission.',
+      it: 'Igaram guidava la guardia reale di Cobra e ha protetto Bibi durante la missione.',
+    },
+  },
   cobraPell: {
     character: 'pell',
     type: { en: 'Royal guard', it: 'Guardia reale' },
@@ -1154,12 +1194,28 @@ const retained = {
       it: 'Pell serve Cobra e protegge la famiglia reale.',
     },
   },
+  cobraPellFormer: {
+    character: 'pell',
+    type: { en: 'Royal guard', it: 'Guardia reale' },
+    summary: {
+      en: 'Pell served Cobra and protected the royal family.',
+      it: 'Pell serviva Cobra e proteggeva la famiglia reale.',
+    },
+  },
   cobraChaka: {
     character: 'chaka',
     type: { en: 'Royal guard', it: 'Guardia reale' },
     summary: {
       en: 'Chaka serves Cobra and helps defend the palace.',
       it: 'Chaka serve Cobra e contribuisce alla difesa del palazzo.',
+    },
+  },
+  cobraChakaFormer: {
+    character: 'chaka',
+    type: { en: 'Royal guard', it: 'Guardia reale' },
+    summary: {
+      en: 'Chaka served Cobra and helped defend the palace.',
+      it: 'Chaka serviva Cobra e ha contribuito alla difesa del palazzo.',
     },
   },
   cobraLuffy: {
@@ -1705,6 +1761,15 @@ export const alabastaRelationships = {
         retained.chessChopper,
       ],
     },
+    {
+      episode: 89,
+      chapter: 151,
+      value: [
+        retained.chessWapolFormer,
+        retained.chessPartner,
+        retained.chessChopper,
+      ],
+    },
   ],
   'kuromarimo': [
     {
@@ -1717,6 +1782,15 @@ export const alabastaRelationships = {
       chapter: 149,
       value: [
         retained.kuromarimoWapol,
+        retained.kuromarimoPartner,
+        retained.kuromarimoChopper,
+      ],
+    },
+    {
+      episode: 89,
+      chapter: 151,
+      value: [
+        retained.kuromarimoWapolFormer,
         retained.kuromarimoPartner,
         retained.kuromarimoChopper,
       ],
@@ -1774,12 +1848,26 @@ export const alabastaRelationships = {
       chapter: 209,
       value: [retained.pellViviBomb, retained.pellCobra, retained.pellOther],
     },
+    {
+      episode: 1081,
+      chapter: 1054,
+      value: [
+        retained.pellViviBomb,
+        retained.pellCobraFormer,
+        retained.pellOther,
+      ],
+    },
   ],
   'chaka': [
     {
       episode: 105,
       chapter: 167,
       value: [retained.chakaCobra, retained.chakaOther],
+    },
+    {
+      episode: 1081,
+      chapter: 1054,
+      value: [retained.chakaCobraFormer, retained.chakaOther],
     },
   ],
   'miss-doublefinger': [
@@ -2297,13 +2385,24 @@ export const alabastaRelationships = {
       ],
     },
     {
+      episode: 1081,
+      chapter: 1054,
+      value: [
+        retained.cobraVivi,
+        retained.cobraIgaramFormer,
+        retained.cobraPellFormer,
+        retained.cobraChakaFormer,
+        retained.cobraLuffy,
+      ],
+    },
+    {
       episode: 1119,
       chapter: 1085,
       value: [
         retained.cobraVivi,
         retained.cobraSabo,
         retained.cobraIm,
-        retained.cobraIgaram,
+        retained.cobraIgaramFormer,
         retained.cobraLuffy,
       ],
     },

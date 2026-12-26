@@ -1,6 +1,9 @@
 import { describe, expect, it } from 'vitest'
 
+import { DRAWINGS, REDRAWINGS } from '~/data/series/one-piece/art'
 import { summitWar } from '~/data/series/one-piece/records/summit-war'
+import type { Bookmark } from '~/lib/progress/episode'
+import { opDrawingsFor } from '~/test/archive'
 import { gateCases, opened, recordIds } from '~/test/gates'
 import { ONE_PIECE_LOADED } from '~/test/series'
 
@@ -89,6 +92,10 @@ const RECORDS = [
   { id: 'kong', episode: 511, chapter: 594 },
 ]
 
+/** Jozu's strokes at a bookmark. */
+const jozuAt = (bookmark: Bookmark): unknown =>
+  opDrawingsFor(['jozu'], bookmark, 'en')['jozu']
+
 describe('the Summit War saga', () => {
   it('files exactly these records', () => {
     expect(recordIds(summitWar.entries)).toStrictEqual(recordIds(RECORDS))
@@ -101,4 +108,21 @@ describe('the Summit War saga', () => {
       expect(opened(id, readerFor(archive, reached, locale))).toBe(true)
     },
   )
+
+  it.each<{ after: Bookmark; before: Bookmark; unit: string }>([
+    {
+      unit: 'episode 478',
+      before: { mode: 'episode', episode: 477 },
+      after: { mode: 'episode', episode: 478 },
+    },
+    {
+      unit: 'chapter 569',
+      before: { mode: 'chapter', chapter: 568 },
+      after: { mode: 'chapter', chapter: 569 },
+    },
+  ])('draws Jozu without his right arm from $unit (#2264)', (gate) => {
+    expect(REDRAWINGS['jozu']).toHaveLength(1)
+    expect(jozuAt(gate.before)).toBe(DRAWINGS.jozu)
+    expect(jozuAt(gate.after)).toBe(REDRAWINGS['jozu']?.[0]?.value)
+  })
 })
