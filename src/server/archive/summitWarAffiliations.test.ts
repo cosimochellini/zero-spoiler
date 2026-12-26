@@ -542,18 +542,6 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
     ],
   ],
   [
-    'nyon',
-    'affiliation',
-    [
-      [
-        412,
-        522,
-        'Amazon Lily, ex imperatrice e anziana',
-        'Amazon Lily, former empress and elder',
-      ],
-    ],
-  ],
-  [
     'curly-dadan',
     'affiliation',
     [

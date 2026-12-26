@@ -4091,7 +4091,7 @@ export const CHRONICLE_SOURCES = {
       note: 'Episode_1176 short summary: Killingham seizes control of Elbaph’s Den Den Mushi system. Chapter_1146 (pages 2 to 17): Killingham has just defeated Kiba and Ange, whose body is held still by his Min’ei-ka power, remarks that every village and important facility has a Den Den Mushi and tells Sommers to speak into it so his voice carries across Elbaph. The Kiba page cites chapter 1146 pages 14 to 15 and episode 1176 for the defeat.',
     },
   },
-  'manmayer-gunko': {
+  'gunko': {
     1166: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1166',
       note: 'Episode_1166 short and long summary: the two intruders reach Loki and want him to join the Knights of God, he refuses, Gunko wants to kill him for his insolence, her companion tells her not to jump the gun, Loki sends a wolf and she kills it; she has already taken out both castle guards. Chapter_1136 is the page the episode adapts (pages 2 to 17). The record’s chapter is 1137, where her fruit and her family are named (her surname waits for 1167/1137, #2343), so the story holds what chapter 1136 shows. Her companion and her fruit are left unnamed because those records open at 1167. The record opens here, so the chronicle opens here.',

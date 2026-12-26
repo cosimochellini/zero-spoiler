@@ -787,9 +787,11 @@ describe('a faction label', () => {
     // Sun Pirates, or the Dressrosa saga's Barrels Pirates, Beautiful Pirates,
     // Chinjao family, New Giant Warrior Pirates, Prodence, gym alliance and Yonta
     // Maria fleet, or the Wano saga's Mt. Atama Thieves, Orochi's ninja and
-    // Kyoshiro, Hyogoro and Shimotsuki families, or Cipher Pol 8, so the
-    // fruit album never groups them, and Apoo has no fruit filed. NEO MADS is in
-    // the manga alone: chapter readers get it, below, and episode readers never. The Supernovas are a body no affiliation tags, being one is no
+    // Kyoshiro, Hyogoro and Shimotsuki families, the Egghead saga's Cipher
+    // Pol 8, or the Elbaph saga's royal family, Walrus School and
+    // Figarland family, so the fruit album never groups them, and Apoo has no fruit
+    // filed. NEO MADS and the Davy family are in the manga alone: chapter readers get them, below, and
+    // episode readers never. The Supernovas are a body no affiliation tags, being one is no
     // allegiance. A faction added to this list needs a reason.
     expect(new Set(missed.map(({ faction }) => faction))).toStrictEqual(
       new Set([
@@ -805,8 +807,11 @@ describe('a faction label', () => {
         'chinjao-family',
         'cp8',
         'dadan-family',
+        'davy-family',
         'drake-pirates',
+        'elbaph-royal-family',
         'fallen-monk-pirates',
+        'figarland-family',
         'five-elders',
         'franky-family',
         'galley-la',
@@ -844,6 +849,7 @@ describe('a faction label', () => {
         'thriller-bark-victims-association',
         'toms-workers',
         'usopp-pirates',
+        'walrus-school',
         'white-berets',
         'world-nobles',
         'xxx-gym-alliance',
@@ -852,16 +858,22 @@ describe('a faction label', () => {
     )
   })
 
-  it('names NEO MADS to chapter readers alone', () => {
-    const first = firstGroups()
-    const told = EVERY_LABEL.filter(({ faction }) => faction === 'neo-mads')
+  it.each(['neo-mads', 'davy-family'] as const)(
+    'names %s to chapter readers alone',
+    (group) => {
+      const first = firstGroups()
+      const told = EVERY_LABEL.filter(({ faction }) => faction === group)
 
-    expect(
-      told.flatMap(({ at }) => (first.has(at) ? [[at, first.get(at)]] : [])),
-    ).toStrictEqual(
-      LOCALES.map((locale) => [`neo-mads chapter ${locale}`, 'NEO MADS']),
-    )
-  })
+      expect(
+        told.flatMap(({ at }) => (first.has(at) ? [[at, first.get(at)]] : [])),
+      ).toStrictEqual(
+        LOCALES.map((locale) => [
+          `${group} chapter ${locale}`,
+          FACTION_LABELS[locale][group],
+        ]),
+      )
+    },
+  )
 })
 
 /**

@@ -722,43 +722,6 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
     ],
   ],
   [
-    'hajrudin',
-    'affiliation',
-    [
-      [639, 714, 'Gladiatore del colosseo', 'Colosseum gladiator'],
-      [
-        744,
-        799,
-        'Vuole rifondare i Pirati Giganti Guerrieri con altri quattro giganti',
-        'Means to re-form the Giant Warrior Pirates with four other giants',
-      ],
-      [
-        745,
-        800,
-        'Grande Flotta di Cappello di Paglia, con altri quattro giganti',
-        'Straw Hat Grand Fleet, with four other giants',
-      ],
-      [
-        null,
-        896,
-        'Nuovi Pirati Giganti Guerrieri, capitano; Grande Flotta di Cappello di Paglia',
-        'New Giant Warrior Pirates, captain; Straw Hat Grand Fleet',
-      ],
-      [
-        1159,
-        null,
-        'Nuovi Pirati Giganti Guerrieri, capitano; Grande Flotta di Cappello di Paglia',
-        'New Giant Warrior Pirates, captain; Straw Hat Grand Fleet',
-      ],
-      [
-        1160,
-        1130,
-        'Nuovi Pirati Giganti Guerrieri, capitano; Grande Flotta di Cappello di Paglia; figlio del re di Erbaf',
-        'New Giant Warrior Pirates, captain; Straw Hat Grand Fleet; son of the King of Elbaph',
-      ],
-    ],
-  ],
-  [
     'ideo',
     'affiliation',
     [
@@ -992,60 +955,6 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
         767,
         'Pirati Barrels, capitano; ex ufficiale della Marina',
         'Barrels Pirates, captain; former Marine officer',
-      ],
-    ],
-  ],
-  [
-    'gerd',
-    'affiliation',
-    [
-      [
-        null,
-        901,
-        'Nuovi Pirati Giganti Guerrieri, medico',
-        'New Giant Warrior Pirates, doctor',
-      ],
-      [
-        1161,
-        1130,
-        'Nuovi Pirati Giganti Guerrieri, medico',
-        'New Giant Warrior Pirates, doctor',
-      ],
-    ],
-  ],
-  [
-    'road',
-    'affiliation',
-    [
-      [
-        1159,
-        1129,
-        'Nuovi Pirati Giganti Guerrieri, navigatore',
-        'New Giant Warrior Pirates, navigator',
-      ],
-    ],
-  ],
-  [
-    'goldberg',
-    'affiliation',
-    [
-      [
-        1161,
-        1131,
-        'Nuovi Pirati Giganti Guerrieri, cuoco',
-        'New Giant Warrior Pirates, cook',
-      ],
-    ],
-  ],
-  [
-    'stansen',
-    'affiliation',
-    [
-      [
-        1165,
-        1135,
-        'Nuovi Pirati Giganti Guerrieri',
-        'New Giant Warrior Pirates',
       ],
     ],
   ],

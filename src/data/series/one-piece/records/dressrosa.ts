@@ -1,3 +1,4 @@
+import { inFleet, reopened } from '~/data/series/one-piece/steps'
 import type { CharacterDossier, LocalizedText } from '~/data/types'
 
 import { dressrosaChronicles } from './dressrosa.chronicle'
@@ -8,17 +9,6 @@ import type { OnePieceAffiliation, OnePieceSaga } from './saga'
  * The Dressrosa saga, episodes 575 to 746: an island half frozen and half on
  * fire, then a kingdom of living toys and a colosseum.
  */
-
-const GRAND_FLEET = {
-  it: 'Grande Flotta di Cappello di Paglia',
-  en: 'Straw Hat Grand Fleet',
-}
-
-/** A crew that swears loyalty to Luffy keeps its own name beside the fleet's. */
-const inFleet = (crew: LocalizedText): LocalizedText => ({
-  it: `${crew.it}; ${GRAND_FLEET.it}`,
-  en: `${crew.en}; ${GRAND_FLEET.en}`,
-})
 
 /** The first step the three of the Chinjao family share. */
 const CHINJAO_FAMILY: OnePieceAffiliation = {
@@ -72,6 +62,11 @@ const gymAlliance = (crew: LocalizedText): OnePieceAffiliation[] => [
     value: inFleet(crew),
   },
 ]
+
+const KAIDO_FALLEN = {
+  it: 'Pirati delle Cento Bestie, governatore generale; caduto a Wano; un tempo dei Pirati Rocks',
+  en: 'Beasts Pirates, governor-general; fell at Wano; once of the Rocks Pirates',
+}
 
 const DIAMANTE_ARMY = {
   it: 'Pirati di Donquijote, ufficiale dell’Armata Diamante',
@@ -2232,10 +2227,28 @@ export const dressrosa: OnePieceSaga = {
         {
           episode: 1160,
           chapter: 1130,
-          factions: ['new-giant-warrior-pirates', 'straw-hat-grand-fleet'],
+          factions: [
+            'new-giant-warrior-pirates',
+            'straw-hat-grand-fleet',
+            'elbaph-royal-family',
+          ],
           value: {
             it: 'Nuovi Pirati Giganti Guerrieri, capitano; Grande Flotta di Cappello di Paglia; figlio del re di Erbaf',
             en: 'New Giant Warrior Pirates, captain; Straw Hat Grand Fleet; son of the King of Elbaph',
+          },
+        },
+        // Road tells of his mother before the king’s portrait.
+        {
+          episode: 1167,
+          chapter: 1137,
+          factions: [
+            'new-giant-warrior-pirates',
+            'straw-hat-grand-fleet',
+            'elbaph-royal-family',
+          ],
+          value: {
+            it: 'Nuovi Pirati Giganti Guerrieri, capitano; Grande Flotta di Cappello di Paglia; figlio del re di Erbaf e di una donna che non era la regina',
+            en: 'New Giant Warrior Pirates, captain; Straw Hat Grand Fleet; son of the King of Elbaph and of a woman who was not the queen',
           },
         },
       ],
@@ -3130,11 +3143,14 @@ export const dressrosa: OnePieceSaga = {
           episode: 1080,
           chapter: 1053,
           factions: ['beasts-pirates'],
-          value: {
-            it: 'Pirati delle Cento Bestie, governatore generale; caduto a Wano; un tempo dei Pirati Rocks',
-            en: 'Beasts Pirates, governor-general; fell at Wano; once of the Rocks Pirates',
-          },
+          value: KAIDO_FALLEN,
         },
+        // The crew counts him by chapter 1156 and ends in chapter 1165.
+        ...reopened(KAIDO_FALLEN, {
+          group: 'rocks-pirates',
+          chapters: [1156, 1165],
+          kept: ['beasts-pirates'],
+        }),
       ],
       epithet: [
         {

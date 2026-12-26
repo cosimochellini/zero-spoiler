@@ -1,8 +1,9 @@
+import { inFleet, reopened } from '~/data/series/one-piece/steps'
 import type { LocalizedText } from '~/data/types'
 
 import { elbafChronicles } from './elbaf.chronicle'
 import { elbafRelationships } from './elbaf.relationships'
-import type { OnePieceSaga } from './saga'
+import type { OnePieceAffiliation, OnePieceSaga } from './saga'
 
 /**
  * The Elbaph arc, episodes 1156 to 1179 as aired: the giants’ homeland at
@@ -13,7 +14,30 @@ import type { OnePieceSaga } from './saga'
 // The origin the archive gives every giant, Dorry and Brogy first.
 const ELBAF = { it: 'Erbaf', en: 'Elbaph' }
 
-const KNIGHTS = { it: 'Cavalieri divini', en: 'Knights of God' }
+/**
+ * A knight's first step. Chapter 1136 has Loki refuse the Knights because they
+ * are World Nobles, and chapter 1140 gives the noble families of Sommers and
+ * Killingham; no episode's page says that these three are.
+ */
+const KNIGHT = (episode: number, chapter: number): OnePieceAffiliation[] => [
+  {
+    episode,
+    chapter,
+    source: 'episode',
+    factions: ['knights-of-god'],
+    value: { it: 'Cavalieri divini', en: 'Knights of God' },
+  },
+  {
+    episode,
+    chapter,
+    source: 'chapter',
+    factions: ['knights-of-god', 'world-nobles'],
+    value: {
+      it: 'Cavalieri divini; Nobili Mondiali',
+      en: 'Knights of God; World Nobles',
+    },
+  },
+]
 
 const KNIGHT_ROLE = { it: 'Cavaliere divino', en: 'Knight of God' }
 
@@ -24,8 +48,28 @@ function NEW_GIANTS(it: string, en: string): LocalizedText {
   }
 }
 
-function WALRUS_SCHOOL(it: string, en: string): LocalizedText {
-  return { it: `Scuola Walrus, ${it}`, en: `Walrus School, ${en}` }
+/** What each one does at the school, from the scene that names it. */
+const WALRUS_SCHOOL = (
+  [episode, chapter]: [number, number],
+  it: string,
+  en: string,
+): OnePieceAffiliation[] => [
+  {
+    episode,
+    chapter,
+    factions: ['walrus-school'],
+    value: { it: `Scuola del Tricheco, ${it}`, en: `Walrus School, ${en}` },
+  },
+]
+
+const SHAMROCK_OF_FIGARLAND = {
+  it: 'Cavalieri divini, comandante; Nobili Mondiali; Famiglia Figarland',
+  en: 'Knights of God, commander; World Nobles; Figarland family',
+}
+
+const GABAN_ONCE_WITH_ROGER = {
+  it: 'Pirati di Roger, ex',
+  en: 'Roger Pirates, former',
 }
 
 export const elbaf: OnePieceSaga = {
@@ -145,7 +189,7 @@ export const elbaf: OnePieceSaga = {
       revealedAtChapter: 1134,
       name: { it: 'Ange', en: 'Ange' },
       summary: {
-        it: 'Una giovane insegnante della Scuola Walrus, una pila di libri tra le braccia, assistente di Sauro, che insegna le lingue e tiene la biblioteca.',
+        it: 'Una giovane insegnante della Scuola del Tricheco, una pila di libri tra le braccia, assistente di Sauro, che insegna le lingue e tiene la biblioteca.',
         en: 'A young teacher at the Walrus School, books stacked in her arms, Saul’s assistant, who teaches languages and keeps the library.',
       },
       visual: { art: 'ange', tint: 'pink' },
@@ -157,7 +201,7 @@ export const elbaf: OnePieceSaga = {
       revealedAtChapter: 1134,
       name: { it: 'Ripley', en: 'Ripley' },
       summary: {
-        it: 'Una gigante che insegna biologia alla Scuola Walrus, una delle guerriere dell’ultima generazione di Erbaf, che spiega alla ciurma come il defunto re ha cambiato i giganti.',
+        it: 'Una gigante che insegna biologia alla Scuola del Tricheco, una delle guerriere dell’ultima generazione di Erbaf, che spiega alla ciurma come il defunto re ha cambiato i giganti.',
         en: 'A giantess teaching biology at the Walrus School, one of Elbaph’s last generation of warriors, who tells the crew how the late king changed the giants.',
       },
       visual: { art: 'ripley', tint: 'vermilion' },
@@ -181,8 +225,8 @@ export const elbaf: OnePieceSaga = {
       revealedAtChapter: 1135,
       name: { it: 'Collon', en: 'Colon' },
       summary: {
-        it: 'Un ragazzo mezzo gigante, il teppista della Scuola Walrus, che attacca briga mentre i compagni rifiutano la violenza e vuole a tutti i costi diventare un guerriero.',
-        en: 'A half-giant boy, the Walrus School’s delinquent, who picks fights while his classmates shun violence and wants more than anything to become a warrior.',
+        it: 'Un ragazzo mezzo gigante che attacca briga mentre gli altri bambini rifiutano la violenza e vuole a tutti i costi diventare un guerriero.',
+        en: 'A half-giant boy who picks fights while the other children shun violence and wants more than anything to become a warrior.',
       },
       visual: { art: 'colon', tint: 'acid' },
     },
@@ -199,7 +243,7 @@ export const elbaf: OnePieceSaga = {
       visual: { art: 'biblo', tint: 'lavender' },
     },
     {
-      id: 'manmayer-gunko',
+      id: 'gunko',
       kind: 'character',
       revealedAtEpisode: 1166,
       // Chapter rounded up to the one that names this knight’s fruit.
@@ -219,7 +263,7 @@ export const elbaf: OnePieceSaga = {
         it: 'Una donna incappucciata sbarcata su Erbaf accanto a un altro intruso incappucciato, che ferisce le guardie con strisce di stoffa simili a bende ed è venuta come Cavaliere divino a reclutare Loki.',
         en: 'A hooded woman who lands on Elbaph beside another hooded intruder, cuts down the guards with bandage-like strips of cloth, and has come as a Knight of God to recruit Loki.',
       },
-      visual: { art: 'manmayer-gunko', tint: 'violet' },
+      visual: { art: 'gunko', tint: 'violet' },
     },
     {
       id: 'harald',
@@ -264,7 +308,7 @@ export const elbaf: OnePieceSaga = {
       revealedAtChapter: 1139,
       name: { it: 'Scopper Gabin', en: 'Scopper Gaban' },
       summary: {
-        it: 'Un vecchio umano con due asce, che su Erbaf si faceva chiamare Mr. Ya e si rivela Scopper Gabin, la Mano Sinistra del Re dei Pirati.',
+        it: 'Un vecchio umano con due asce, che su Erbaf si faceva chiamare Mr. Ya e si rivela Scopper Gabin, il Braccio Sinistro del Re dei Pirati.',
         en: 'An old human with two axes, who went by Mr. Ya on Elbaph and turns out to be Scopper Gaban, the Left Hand of the Pirate King.',
       },
       visual: { art: 'scopper-gaban', tint: 'azure' },
@@ -277,8 +321,8 @@ export const elbaf: OnePieceSaga = {
       revealedAtChapter: 1143,
       name: { it: 'Shepherd Sommers', en: 'Shepherd Sommers' },
       summary: {
-        it: 'Un Cavaliere divino evocato su Erbaf ancora in mutande, un Drago Celeste che si lamenta della fame a Marijoa e chiede se Shamrock è venuto per la tomba di Harald.',
-        en: 'A Knight of God summoned to Elbaph still in his underwear, a Celestial Dragon grumbling about Mary Geoise going hungry and asking if Shamrock came for Harald’s grave.',
+        it: 'Un Cavaliere divino evocato su Erbaf ancora in mutande, che si lamenta della fame a Marijoa e chiede se Shamrock è venuto per la tomba di Harald.',
+        en: 'A Knight of God summoned to Elbaph still in his underwear, grumbling about Mary Geoise going hungry and asking if Shamrock came for Harald’s grave.',
       },
       visual: { art: 'shepherd-sommers', tint: 'green' },
     },
@@ -314,7 +358,7 @@ export const elbaf: OnePieceSaga = {
       revealedAtChapter: 1142,
       name: { it: 'Kiba', en: 'Kiba' },
       summary: {
-        it: 'Il preside della Scuola Walrus, un vecchio gigante che un tempo navigava con i Pirati Giganti Guerrieri e oggi veglia sui bambini del villaggio.',
+        it: 'Il preside della Scuola del Tricheco, un vecchio gigante che un tempo navigava con i Pirati Giganti Guerrieri e oggi veglia sui bambini del villaggio.',
         en: 'The principal of the Walrus School, an old giant who once sailed with the Giant Warrior Pirates and now watches over the village children.',
       },
       visual: { art: 'kiba', tint: 'sand' },
@@ -328,7 +372,7 @@ export const elbaf: OnePieceSaga = {
       commonWord: true,
       name: { it: 'Wolf', en: 'Wolf' },
       summary: {
-        it: 'L’insegnante di ginnastica della Scuola Walrus, un gigante robusto che viene trovato gravemente ferito e chiede prima di tutto dei bambini.',
+        it: 'L’insegnante di ginnastica della Scuola del Tricheco, un gigante robusto che viene trovato gravemente ferito e chiede prima di tutto dei bambini.',
         en: 'The Walrus School’s gym teacher, a sturdy giant who is found badly hurt and asks first about the children.',
       },
       visual: { art: 'wolf-elbaph', tint: 'cyan' },
@@ -340,7 +384,7 @@ export const elbaf: OnePieceSaga = {
       revealedAtChapter: 1142,
       name: { it: 'Blade', en: 'Blade' },
       summary: {
-        it: 'L’insegnante di matematica della Scuola Walrus, il gigante che corre in sala professori ad avvertire che un serpente del Mondo Sotterraneo è arrivato alla scuola.',
+        it: 'L’insegnante di matematica della Scuola del Tricheco, il gigante che corre in sala professori ad avvertire che un serpente del Mondo Sotterraneo è arrivato alla scuola.',
         en: 'The Walrus School’s maths teacher, the giant who runs into the staff room to warn that a serpent from the Underworld has reached the school.',
       },
       visual: { art: 'blade', tint: 'flamingo' },
@@ -382,8 +426,8 @@ export const elbaf: OnePieceSaga = {
       affiliation: [
         {
           episode: 1159,
-          factions: ['new-giant-warrior-pirates'],
-          value: NEW_GIANTS('navigatore', 'navigator'),
+          factions: ['new-giant-warrior-pirates', 'straw-hat-grand-fleet'],
+          value: inFleet(NEW_GIANTS('navigatore', 'navigator')),
         },
       ],
       origin: [
@@ -402,6 +446,8 @@ export const elbaf: OnePieceSaga = {
       affiliation: [
         {
           episode: 1160,
+          chapter: 1130,
+          factions: ['elbaph-royal-family'],
           value: {
             it: 'Famiglia reale di Erbaf, principe',
             en: 'Elbaph royal family, prince',
@@ -433,8 +479,8 @@ export const elbaf: OnePieceSaga = {
       affiliation: [
         {
           episode: 1161,
-          factions: ['new-giant-warrior-pirates'],
-          value: NEW_GIANTS('cuoco', 'cook'),
+          factions: ['new-giant-warrior-pirates', 'straw-hat-grand-fleet'],
+          value: inFleet(NEW_GIANTS('cuoco', 'cook')),
         },
       ],
       origin: [
@@ -444,41 +490,36 @@ export const elbaf: OnePieceSaga = {
     'ange': {
       relationships: elbafRelationships.ange,
       role: {
-        it: 'Insegnante di lingue della Scuola Walrus',
+        it: 'Insegnante di lingue della Scuola del Tricheco',
         en: 'Walrus School language teacher',
       },
       log: {
-        it: 'Alla Scuola Walrus fa da assistente a Sauro, e tra una lezione e l’altra insegna le lingue ai bambini del villaggio. È lei che corre a gridare che Sauro è crollato, ed era d’accordo con lui fin dall’inizio per lo scherzo. Poi si offre di guidare la ciurma per il villaggio.',
+        it: 'Alla Scuola del Tricheco fa da assistente a Sauro, e tra una lezione e l’altra insegna le lingue ai bambini del villaggio. È lei che corre a gridare che Sauro è crollato, ed era d’accordo con lui fin dall’inizio per lo scherzo. Poi si offre di guidare la ciurma per il villaggio.',
         en: 'At the Walrus School she assists Saul, and between lessons she teaches languages to the village children. She is the one who runs shouting that Saul has collapsed, and she was in on his prank from the start. Then she offers to show the crew around the village.',
       },
       status: [{ episode: 1164, value: 'alive' }],
-      affiliation: [
-        {
-          episode: 1164,
-          value: WALRUS_SCHOOL(
-            'insegnante di lingue e bibliotecaria',
-            'language teacher and librarian',
-          ),
-        },
-      ],
+      affiliation: WALRUS_SCHOOL(
+        [1164, 1134],
+        'insegnante di lingue e bibliotecaria',
+        'language teacher and librarian',
+      ),
     },
     'ripley': {
       relationships: elbafRelationships.ripley,
       role: {
-        it: 'Insegnante di biologia della Scuola Walrus',
+        it: 'Insegnante di biologia della Scuola del Tricheco',
         en: 'Walrus School biology teacher',
       },
       log: {
-        it: 'Insegna biologia alla Scuola Walrus, e la ciurma la incontra standole in piedi sopra senza accorgersene. Racconta che le leggende sui giganti pirati hanno cent’anni, e che il defunto re voleva un’Erbaf che commerciasse invece di saccheggiare. È dell’ultima generazione di guerrieri, e la trasformazione di Rufy le ricorda un eroe delle vecchie storie.',
+        it: 'Insegna biologia alla Scuola del Tricheco, e la ciurma la incontra standole in piedi sopra senza accorgersene. Racconta che le leggende sui giganti pirati hanno cent’anni, e che il defunto re voleva un’Erbaf che commerciasse invece di saccheggiare. È dell’ultima generazione di guerrieri, e la trasformazione di Rufy le ricorda un eroe delle vecchie storie.',
         en: 'She teaches biology at the Walrus School, and the Straw Hats meet her while standing on her without realising. She tells them the tales of fearsome giant pirates are a century old, and that the late king wanted Elbaph to trade rather than plunder. She is of the last generation of warriors, and Luffy’s transformation reminds her of a hero from the old stories.',
       },
       status: [{ episode: 1164, value: 'alive' }],
-      affiliation: [
-        {
-          episode: 1164,
-          value: WALRUS_SCHOOL('insegnante di biologia', 'biology teacher'),
-        },
-      ],
+      affiliation: WALRUS_SCHOOL(
+        [1164, 1134],
+        'insegnante di biologia',
+        'biology teacher',
+      ),
       origin: [
         { episode: 1164, chapter: 1134, place: 'elbaf-island', value: ELBAF },
       ],
@@ -497,11 +538,11 @@ export const elbaf: OnePieceSaga = {
       affiliation: [
         {
           episode: 1165,
-          factions: ['new-giant-warrior-pirates'],
-          value: {
+          factions: ['new-giant-warrior-pirates', 'straw-hat-grand-fleet'],
+          value: inFleet({
             it: 'Nuovi Pirati Giganti Guerrieri',
             en: 'New Giant Warrior Pirates',
-          },
+          }),
         },
       ],
       origin: [
@@ -510,10 +551,13 @@ export const elbaf: OnePieceSaga = {
     },
     'colon': {
       relationships: elbafRelationships.colon,
-      role: { it: 'Alunno della Scuola Walrus', en: 'Walrus School pupil' },
+      role: {
+        it: 'Ragazzo mezzo gigante di Erbaf',
+        en: 'Half-giant boy of Elbaph',
+      },
       log: {
-        it: 'È mezzo gigante, più rissoso di tutti i compagni, e alla Scuola Walrus lo conoscono come il teppista. Colpisce Rufy in testa con una spada di legno, che si spezza, ed è entusiasta quando Rufy risponde con un pugno nel terreno; sua madre Ripley lo sgrida ma loda il colpo, e suo padre è un ex pirata umano. Vuole diventare un guerriero di Erbaf, e non gli importa quanti pugni deve prendere per arrivarci.',
-        en: 'He is half giant, quicker to fight than any of his classmates, and at the Walrus School he is known as the delinquent. He swings a wooden sword at Luffy’s head, which snaps, and is thrilled when Luffy answers with a punch into the ground; his mother Ripley scolds him but praises the strike, and his father is a human former pirate. He wants to become a warrior of Elbaph, and does not care how many punches it takes.',
+        it: 'È mezzo gigante, più rissoso di tutti gli altri bambini, e alla Scuola del Tricheco lo conoscono come il teppista. Colpisce Rufy in testa con una spada di legno, che si spezza, ed è entusiasta quando Rufy risponde con un pugno nel terreno; sua madre Ripley lo sgrida ma loda il colpo, e suo padre è un ex pirata umano. Vuole diventare un guerriero di Erbaf, e non gli importa quanti pugni deve prendere per arrivarci.',
+        en: 'He is half giant, quicker to fight than any of the other children, and at the Walrus School he is known as the delinquent. He swings a wooden sword at Luffy’s head, which snaps, and is thrilled when Luffy answers with a punch into the ground; his mother Ripley scolds him but praises the strike, and his father is a human former pirate. He wants to become a warrior of Elbaph, and does not care how many punches it takes.',
       },
       status: [
         { episode: 1165, value: 'alive' },
@@ -522,7 +566,17 @@ export const elbaf: OnePieceSaga = {
         // leaves the branch in chapter 1174, which no episode adapts yet.
         { episode: 1176, chapter: 1146, value: 'captured' },
       ],
-      affiliation: [{ episode: 1165, value: WALRUS_SCHOOL('alunno', 'pupil') }],
+      // He no longer goes to the school: no tag.
+      affiliation: [
+        {
+          episode: 1165,
+          chapter: 1135,
+          value: {
+            it: 'Erbaf; figlio di Ripley, insegnante della Scuola del Tricheco',
+            en: 'Elbaph; son of Ripley, a teacher at the Walrus School',
+          },
+        },
+      ],
       origin: [
         { episode: 1165, chapter: 1135, place: 'elbaf-island', value: ELBAF },
       ],
@@ -549,9 +603,9 @@ export const elbaf: OnePieceSaga = {
       ],
       devilFruit: [{ episode: 1165, value: ['grow-grow-fruit'] }],
     },
-    'manmayer-gunko': {
-      relationships: elbafRelationships['manmayer-gunko'],
-      chronicle: elbafChronicles['manmayer-gunko'],
+    'gunko': {
+      relationships: elbafRelationships.gunko,
+      chronicle: elbafChronicles.gunko,
       role: KNIGHT_ROLE,
       log: {
         it: 'Arriva su Erbaf dentro un cerchio magico, avvolta in un mantello col cappuccio calato sul viso, e mette fuori combattimento due guardie giganti del castello. Con le bende dei suoi vestiti solleva per il collo perfino un lupo del Mondo Sotterraneo. Dice di essere un Cavaliere divino, e di essere venuta a cercare Loki.',
@@ -559,7 +613,18 @@ export const elbaf: OnePieceSaga = {
       },
       status: [{ episode: 1166, value: 'alive' }],
       affiliation: [
-        { episode: 1166, factions: ['knights-of-god'], value: KNIGHTS },
+        ...KNIGHT(1166, 1137),
+        // A World Noble calls her so at God Valley, in the flashback.
+        {
+          episode: 1180,
+          chapter: 1160,
+          source: 'chapter',
+          factions: ['knights-of-god', 'world-nobles'],
+          value: {
+            it: 'Cavalieri divini; Nobili Mondiali; un tempo Devota Lama Divina',
+            en: 'Knights of God; World Nobles; once a Devoted Blade of God',
+          },
+        },
       ],
       devilFruit: [{ episode: 1167, value: ['arrow-arrow-fruit'] }],
       epithet: [
@@ -579,7 +644,36 @@ export const elbaf: OnePieceSaga = {
       },
       status: [{ episode: 1167, value: 'deceased' }],
       affiliation: [
-        { episode: 1167, value: { it: 'Erbaf, re', en: 'Elbaph, king' } },
+        {
+          episode: 1167,
+          chapter: 1137,
+          factions: ['elbaph-royal-family'],
+          value: {
+            it: 'Famiglia reale di Erbaf, re',
+            en: 'Elbaph royal family, king',
+          },
+        },
+        // The Five Elders name him a Devoted Blade; Imu makes him a knight.
+        {
+          episode: 1180,
+          chapter: 1167,
+          source: 'chapter',
+          factions: ['elbaph-royal-family'],
+          value: {
+            it: 'Famiglia reale di Erbaf, re; un tempo Devota Lama Divina',
+            en: 'Elbaph royal family, king; once a Devoted Blade of God',
+          },
+        },
+        {
+          episode: 1180,
+          chapter: 1168,
+          source: 'chapter',
+          factions: ['elbaph-royal-family', 'knights-of-god'],
+          value: {
+            it: 'Famiglia reale di Erbaf, re; un tempo Devota Lama Divina, poi Cavaliere divino',
+            en: 'Elbaph royal family, king; once a Devoted Blade of God, then a Knight of God',
+          },
+        },
       ],
       origin: [
         { episode: 1167, chapter: 1137, place: 'elbaf-island', value: ELBAF },
@@ -597,12 +691,30 @@ export const elbaf: OnePieceSaga = {
       },
       status: [{ episode: 1167, value: 'alive' }],
       affiliation: [
+        // Episode 1167 names his family; chapter 1137 has only the surname.
         {
           episode: 1167,
+          chapter: 1137,
+          source: 'episode',
+          factions: ['knights-of-god', 'world-nobles', 'figarland-family'],
+          value: SHAMROCK_OF_FIGARLAND,
+        },
+        {
+          episode: 1167,
+          chapter: 1137,
+          source: 'chapter',
+          factions: ['knights-of-god', 'world-nobles'],
           value: {
-            it: 'Cavalieri divini, comandante',
-            en: 'Knights of God, commander',
+            it: 'Cavalieri divini, comandante; Nobili Mondiali',
+            en: 'Knights of God, commander; World Nobles',
           },
+        },
+        {
+          episode: 1168,
+          chapter: 1138,
+          source: 'chapter',
+          factions: ['knights-of-god', 'world-nobles', 'figarland-family'],
+          value: SHAMROCK_OF_FIGARLAND,
         },
       ],
     },
@@ -632,26 +744,27 @@ export const elbaf: OnePieceSaga = {
       chronicle: elbafChronicles['scopper-gaban'],
       role: { it: 'Ex membro dei Pirati di Roger', en: 'Former Roger Pirate' },
       log: {
-        it: 'Su Erbaf viveva da anni come Mr. Ya, un vecchio umano con due asce, ex pirata, che i giganti chiamavano con rispetto Ya-san. Poi si rivela Scopper Gabin, il Mangiamontagne, la Mano Sinistra del Re dei Pirati, che navigò con Roger fino alla fine. È il marito di Ripley e il padre di Collon.',
+        it: 'Su Erbaf viveva da anni come Mr. Ya, un vecchio umano con due asce, ex pirata, che i giganti chiamavano con rispetto Ya-san. Poi si rivela Scopper Gabin, il Divora Montagne, il Braccio Sinistro del Re dei Pirati, che navigò con Roger fino alla fine. È il marito di Ripley e il padre di Collon.',
         en: 'For years he lived on Elbaph as Mr. Ya, an old human with two axes, a former pirate the giants respectfully called Ya-san. Then he is revealed as Scopper Gaban, the Mountain-Eater, the Left Hand of the Pirate King, who sailed with Roger to the end. He is Ripley’s husband and Colon’s father.',
       },
       // Gunko's arrows send him off the branch into the Underworld in chapter
       // 1149, which episode 1179 adapts, and episode 1180 leaves him there.
-      // Chopper catches him in chapter 1151, which no episode adapts yet.
       status: [
         { episode: 1169, value: 'alive' },
         { episode: 1179, chapter: 1149, value: 'presumed-dead' },
       ],
       affiliation: [
-        {
-          episode: 1169,
-          value: { it: 'Pirati di Roger, ex', en: 'Roger Pirates, former' },
-        },
+        { episode: 1169, value: GABAN_ONCE_WITH_ROGER },
+        // With Roger from chapter 1156; chapter 1167 moves on past the crew.
+        ...reopened(GABAN_ONCE_WITH_ROGER, {
+          group: 'roger-pirates',
+          chapters: [1156, 1167],
+        }),
       ],
       epithet: [
         {
           episode: 1169,
-          value: { it: 'Mangiamontagne', en: 'Mountain-Eater' },
+          value: { it: 'Divora Montagne', en: 'Mountain-Eater' },
         },
       ],
     },
@@ -664,9 +777,7 @@ export const elbaf: OnePieceSaga = {
         en: 'The magic circle drags him to Elbaph while he is still in his underwear, complaining about the food shortage in Mary Geoise. Getting dressed, he asks Shamrock whether he came to visit Harald’s grave. Then he listens to the commander’s plan to kidnap the giants’ children.',
       },
       status: [{ episode: 1170, value: 'alive' }],
-      affiliation: [
-        { episode: 1170, factions: ['knights-of-god'], value: KNIGHTS },
-      ],
+      affiliation: KNIGHT(1170, 1143),
       // Named a Thorn Human in chapter 1143, which episode 1173 tells.
       devilFruit: [
         { episode: 1173, chapter: 1143, value: ['thorn-thorn-fruit'] },
@@ -680,9 +791,7 @@ export const elbaf: OnePieceSaga = {
         en: 'The magic circle summons him to Elbaph when he least expects it, and he arrives with the head of a horned beast on a man’s body, already late. He brings Shamrock the order to return to Mary Geoise, where everything has been falling apart since the Levely. Then he stays with the others for the commander’s game.',
       },
       status: [{ episode: 1170, value: 'alive' }],
-      affiliation: [
-        { episode: 1170, factions: ['knights-of-god'], value: KNIGHTS },
-      ],
+      affiliation: KNIGHT(1170, 1143),
       // His fruit is named and shown in chapter 1143, as in episode 1173.
       devilFruit: [
         {
@@ -712,21 +821,21 @@ export const elbaf: OnePieceSaga = {
       relationships: elbafRelationships.kiba,
       chronicle: elbafChronicles.kiba,
       role: {
-        it: 'Preside della Scuola Walrus',
+        it: 'Preside della Scuola del Tricheco',
         en: 'Walrus School principal',
       },
       log: {
-        it: 'È il preside della Scuola Walrus, un vecchio gigante che un tempo navigava con i Pirati Giganti Guerrieri e che ora bada ai bambini. I bambini hanno sentito dire che un tempo era un guerriero, ed è vero. Quando un serpente gigante devasta la scuola lo carica col martello e fa suonare il corno in tutto il paese.',
+        it: 'È il preside della Scuola del Tricheco, un vecchio gigante che un tempo navigava con i Pirati Giganti Guerrieri e che ora bada ai bambini. I bambini hanno sentito dire che un tempo era un guerriero, ed è vero. Quando un serpente gigante devasta la scuola lo carica col martello e fa suonare il corno in tutto il paese.',
         en: 'He is the principal of the Walrus School, an old giant who once sailed with the Giant Warrior Pirates and now looks after the children. The children have heard that he was once a warrior, and it is true. When a giant serpent tears into the school he charges it with his hammer and has the horn sounded across the country.',
       },
+      // Episode 1168 shows him asleep at his window. The record waits for 1172 /
+      // 1142: his summary, his log and his hammer are all from there.
       status: [{ episode: 1172, chapter: 1142, value: 'alive' }],
-      affiliation: [
-        {
-          episode: 1172,
-          chapter: 1142,
-          value: WALRUS_SCHOOL('preside', 'principal'),
-        },
-      ],
+      affiliation: WALRUS_SCHOOL(
+        [1172, 1142],
+        'preside; un tempo dei Pirati Giganti Guerrieri',
+        'principal; once of the Giant Warrior Pirates',
+      ),
       origin: [
         { episode: 1172, chapter: 1142, place: 'elbaf-island', value: ELBAF },
       ],
@@ -734,42 +843,38 @@ export const elbaf: OnePieceSaga = {
     'wolf-elbaph': {
       relationships: elbafRelationships['wolf-elbaph'],
       role: {
-        it: 'Insegnante di ginnastica della Scuola Walrus',
+        it: 'Insegnante di ginnastica della Scuola del Tricheco',
         en: 'Walrus School gym teacher',
       },
       log: {
-        it: 'Alla Scuola Walrus insegna ginnastica. Dopo che un serpente gigante attacca la scuola lo trovano gravemente ferito, e quando gli chiedono cosa sia successo parla solo degli alunni. È lui ad avvertire Sauro di non toccare i bambini che camminano nel sonno verso la spiaggia.',
+        it: 'Alla Scuola del Tricheco insegna ginnastica. Dopo che un serpente gigante attacca la scuola lo trovano gravemente ferito, e quando gli chiedono cosa sia successo parla solo degli alunni. È lui ad avvertire Sauro di non toccare i bambini che camminano nel sonno verso la spiaggia.',
         en: 'At the Walrus School he teaches gym. After a giant serpent attacks the school he is found badly hurt, and when asked what happened he talks only about the pupils. It is he who warns Saul not to touch the children sleepwalking toward the beach.',
       },
       status: [{ episode: 1172, chapter: 1142, value: 'alive' }],
-      affiliation: [
-        {
-          episode: 1172,
-          chapter: 1142,
-          value: WALRUS_SCHOOL('insegnante di ginnastica', 'gym teacher'),
-        },
-      ],
+      affiliation: WALRUS_SCHOOL(
+        [1172, 1142],
+        'insegnante di ginnastica',
+        'gym teacher',
+      ),
       origin: [
         { episode: 1172, chapter: 1142, place: 'elbaf-island', value: ELBAF },
       ],
     },
     'blade': {
       role: {
-        it: 'Insegnante di matematica della Scuola Walrus',
+        it: 'Insegnante di matematica della Scuola del Tricheco',
         en: 'Walrus School maths teacher',
       },
       log: {
-        it: 'Insegna matematica alla Scuola Walrus, insieme agli altri insegnanti che la ciurma conosce tra i rami dell’albero. È lui a dare l’allarme in sala professori: un serpente gigante, che dovrebbe vivere nel Mondo Sotterraneo, sta distruggendo la scuola. I colleghi si chiedono chi proteggerà i bambini mentre si chiamano i capi.',
+        it: 'Insegna matematica alla Scuola del Tricheco, insieme agli altri insegnanti che la ciurma conosce tra i rami dell’albero. È lui a dare l’allarme in sala professori: un serpente gigante, che dovrebbe vivere nel Mondo Sotterraneo, sta distruggendo la scuola. I colleghi si chiedono chi proteggerà i bambini mentre si chiamano i capi.',
         en: 'He teaches maths at the Walrus School, alongside the other teachers the crew meets among the tree’s branches. He is the one who raises the alarm in the staff room: a giant serpent that should live in the Underworld is tearing the school apart. His colleagues ask who will protect the children while the chiefs are called.',
       },
       status: [{ episode: 1172, chapter: 1142, value: 'alive' }],
-      affiliation: [
-        {
-          episode: 1172,
-          chapter: 1142,
-          value: WALRUS_SCHOOL('insegnante di matematica', 'maths teacher'),
-        },
-      ],
+      affiliation: WALRUS_SCHOOL(
+        [1172, 1142],
+        'insegnante di matematica',
+        'maths teacher',
+      ),
       origin: [
         { episode: 1172, chapter: 1142, place: 'elbaf-island', value: ELBAF },
       ],

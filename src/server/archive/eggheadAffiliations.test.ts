@@ -496,24 +496,6 @@ const TIMELINES: LineTimeline[] = [
     ],
   ],
   [
-    'figarland-garling',
-    'affiliation',
-    [
-      [
-        1120,
-        1086,
-        'Cavalieri divini, comandante supremo; Nobili Mondiali',
-        'Knights of God, Supreme Commander; World Nobles',
-      ],
-      [
-        1155,
-        1125,
-        'Cinque Astri di Saggezza, Dio Guerriero della Scienza e della Difesa; Nobili Mondiali; un tempo comandante supremo dei Cavalieri divini',
-        'Five Elders, Warrior God of Science and Defence; World Nobles; once Supreme Commander of the Knights of God',
-      ],
-    ],
-  ],
-  [
     'marcus-mars',
     'affiliation',
     [
@@ -664,16 +646,6 @@ const TIMELINES: LineTimeline[] = [
     [[1142, 1108, 'Marina, viceammiraglio', 'Marines, vice admiral']],
   ],
   [
-    'manmayer-gunko',
-    'affiliation',
-    [[1166, 1137, 'Cavalieri divini', 'Knights of God']],
-  ],
-  [
-    'figarland-shamrock',
-    'affiliation',
-    [[1167, 1137, 'Cavalieri divini, comandante', 'Knights of God, commander']],
-  ],
-  [
     'figarland-shamrock',
     'role',
     [
@@ -684,16 +656,6 @@ const TIMELINES: LineTimeline[] = [
         'Commander of the Knights of God',
       ],
     ],
-  ],
-  [
-    'shepherd-sommers',
-    'affiliation',
-    [[1170, 1143, 'Cavalieri divini', 'Knights of God']],
-  ],
-  [
-    'rimoshifu-killingham',
-    'affiliation',
-    [[1170, 1143, 'Cavalieri divini', 'Knights of God']],
   ],
 ]
 

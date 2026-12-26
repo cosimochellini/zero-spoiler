@@ -1,3 +1,5 @@
+import { inFleet, reopened } from '~/data/series/one-piece/steps'
+
 import type { OnePieceSaga } from './saga'
 import { wanoChronicles } from './wano.chronicle'
 import { wholeCakeChronicles } from './whole-cake.chronicle'
@@ -48,6 +50,21 @@ const BIG_MOM_DAUGHTER = {
 }
 
 const MARY_GEOISE = { it: 'Mary Geoise', en: 'Mary Geoise' }
+
+const BIG_MOM_FALLEN = {
+  it: 'Pirati di Big Mom, capitano; caduta a Wano; un tempo dei Pirati Rocks',
+  en: 'Big Mom Pirates, captain; fell at Wano; once of the Rocks Pirates',
+}
+
+const STREUSEN_ONCE_OF_ROCKS = {
+  it: 'Pirati di Big Mom, capocuoco; un tempo dei Pirati Rocks',
+  en: 'Big Mom Pirates, head chef; once of the Rocks Pirates',
+}
+
+const BUCKIN_ONCE_OF_ROCKS = {
+  it: 'Al seguito del figlio; un tempo dei Pirati Rocks, sulla stessa nave di Barbabianca',
+  en: 'At her son’s side; once of the Rocks Pirates, on the same ship as Whitebeard',
+}
 
 export const wholeCake: OnePieceSaga = {
   name: { it: 'Saga di Whole Cake Island', en: 'Whole Cake Island Saga' },
@@ -1506,11 +1523,14 @@ export const wholeCake: OnePieceSaga = {
           episode: 1080,
           chapter: 1053,
           factions: ['big-mom-pirates'],
-          value: {
-            it: 'Pirati di Big Mom, capitano; caduta a Wano; un tempo dei Pirati Rocks',
-            en: 'Big Mom Pirates, captain; fell at Wano; once of the Rocks Pirates',
-          },
+          value: BIG_MOM_FALLEN,
         },
+        // The crew counts her by chapter 1156 and ends in chapter 1165.
+        ...reopened(BIG_MOM_FALLEN, {
+          group: 'rocks-pirates',
+          chapters: [1156, 1165],
+          kept: ['big-mom-pirates'],
+        }),
       ],
       origin: [{ episode: 786, value: TOTTO_LAND }],
       epithet: [{ episode: 786, value: { it: 'Big Mom', en: 'Big Mom' } }],
@@ -2006,6 +2026,20 @@ export const wholeCake: OnePieceSaga = {
             en: 'Big Mom Pirates, head chef',
           },
         },
+        // Seen with the old crew at God Valley. No episode page has him there.
+        {
+          episode: 1130,
+          chapter: 1096,
+          source: 'chapter',
+          factions: ['big-mom-pirates'],
+          value: STREUSEN_ONCE_OF_ROCKS,
+        },
+        // As Big Mom.
+        ...reopened(STREUSEN_ONCE_OF_ROCKS, {
+          group: 'rocks-pirates',
+          chapters: [1156, 1165],
+          kept: ['big-mom-pirates'],
+        }),
       ],
       origin: [{ episode: 830, value: TOTTO_LAND }],
       devilFruit: [{ episode: 838, chapter: 868, value: ['cook-cook-fruit'] }],
@@ -2061,20 +2095,20 @@ export const wholeCake: OnePieceSaga = {
           episode: 885,
           chapter: 901,
           source: 'chapter',
-          factions: ['new-giant-warrior-pirates'],
-          value: {
+          factions: ['new-giant-warrior-pirates', 'straw-hat-grand-fleet'],
+          value: inFleet({
             it: 'Nuovi Pirati Giganti Guerrieri, medico',
             en: 'New Giant Warrior Pirates, doctor',
-          },
+          }),
         },
         {
           episode: 1161,
           chapter: 1130,
-          factions: ['new-giant-warrior-pirates'],
-          value: {
+          factions: ['new-giant-warrior-pirates', 'straw-hat-grand-fleet'],
+          value: inFleet({
             it: 'Nuovi Pirati Giganti Guerrieri, medico',
             en: 'New Giant Warrior Pirates, doctor',
-          },
+          }),
         },
       ],
       origin: [
@@ -2098,7 +2132,10 @@ export const wholeCake: OnePieceSaga = {
         {
           episode: 836,
           chapter: 866,
-          value: { it: 'Erbaf, anziano', en: 'Elbaph, elder' },
+          value: {
+            it: 'Erbaf, anziano; un tempo uno dei due capitani dei Pirati Giganti Guerrieri',
+            en: 'Elbaph, elder; once co-captain of the Giant Warrior Pirates',
+          },
         },
       ],
       origin: [
@@ -2450,6 +2487,14 @@ export const wholeCake: OnePieceSaga = {
             en: 'At her son’s side; once a pirate, on the same ship as Whitebeard',
           },
         },
+        // Chapter 1072 tells it of the woman Stussy was cloned from alone. That
+        // she is Weevil’s mother is told here, with her full name.
+        { episode: 1105, chapter: 1073, value: BUCKIN_ONCE_OF_ROCKS },
+        // She is in the first crew of chapter 1155; it ends in chapter 1165.
+        ...reopened(BUCKIN_ONCE_OF_ROCKS, {
+          group: 'rocks-pirates',
+          chapters: [1155, 1165],
+        }),
       ],
     },
     'zunesha': {

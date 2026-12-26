@@ -349,8 +349,8 @@ before.
 - **Whitebeard Pirates**: Vista, Jozu, Atmos and Blenheim stay current after the
   crew's defeat, told at 820. The wiki calls them former commanders; no synopsis
   read says that the crew was disbanded.
-- **Shakky** as a former empress of the Kuja (1088 / 1059): a tag there is no
-  spoiler, one at her record would be.
+- **Shakky** as a former empress of the Kuja (1088 / 1059): in
+  [the Elbaph saga](one-piece-factions-elbaf.md) (#2019).
 - The fifteen drawings, below.
 
 ## Texts changed

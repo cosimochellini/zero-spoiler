@@ -1,0 +1,45 @@
+import type { LocalizedText } from '~/data/types'
+
+import type { OnePieceAffiliation } from './records/saga'
+
+/** Affiliation texts and steps that characters of several sagas share. */
+
+const GRAND_FLEET = {
+  it: 'Grande Flotta di Cappello di Paglia',
+  en: 'Straw Hat Grand Fleet',
+}
+
+/** A crew that swears loyalty to Luffy keeps its own name beside the fleet's. */
+export const inFleet = (crew: LocalizedText): LocalizedText => ({
+  it: `${crew.it}; ${GRAND_FLEET.it}`,
+  en: `${crew.en}; ${GRAND_FLEET.en}`,
+})
+
+/** A group an affiliation can tag. */
+export type Faction = NonNullable<OnePieceAffiliation['factions']>[number]
+
+/** A group, the chapters that open and close it, and the groups kept beside. */
+export interface PastTie {
+  chapters: [opens: number, closes: number]
+  group: Faction
+  kept?: Faction[]
+}
+
+/**
+ * A past tie the flashback of chapters 1154 to 1168 shows from inside: the
+ * group is tagged from the chapter that has them in it to the one that ends it,
+ * and the line, the same at both, goes on telling it as past. No episode adapts
+ * those chapters yet: 1180, the last one, only orders the steps.
+ */
+export function reopened(
+  value: LocalizedText,
+  { chapters, group, kept }: PastTie,
+): OnePieceAffiliation[] {
+  const [opens, closes] = chapters
+  const step = { episode: 1180, source: 'chapter' as const, value }
+
+  return [
+    { ...step, chapter: opens, factions: [...(kept ?? []), group] },
+    { ...step, chapter: closes, ...(kept !== undefined && { factions: kept }) },
+  ]
+}
