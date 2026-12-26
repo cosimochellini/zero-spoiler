@@ -70,8 +70,8 @@ const LOST = {
       'twin-cape': 2,
     },
     [PHONE]: {
-      'fish-man-island': 3,
-      'impel-down': 5,
+      'fish-man-island': 1,
+      'impel-down': 3,
       'loguetown': 4,
       'marineford': 3,
       'sabaody-archipelago': 1,
@@ -102,7 +102,7 @@ const LOST = {
     [PHONE]: {
       'fish-man-island': 1,
       'florian-triangle': 1,
-      'impel-down': 5,
+      'impel-down': 3,
       'loguetown': 5,
       'marineford': 3,
       'mary-geoise': 1,
@@ -200,58 +200,6 @@ function covered(names: Drawn[]): string[] {
   )
 }
 
-/** A dot on a map this wide, in pixels, as the names are. */
-interface Dot {
-  id: string
-  x: number
-  y: number
-}
-
-/** How far a dot is from a name's box. */
-function farFrom(name: Drawn, dot: Dot): number {
-  return Math.hypot(
-    Math.max(0, Math.abs(dot.x - name.x) - name.width / 2),
-    Math.max(0, Math.abs(dot.y - name.y) - name.height / 2),
-  )
-}
-
-/**
- * The names right over or under a dot left unnamed, and off their own. The
- * page's own and the stops next to it are named all the same.
- */
-function misread(map: PlaceChartView, width: number): string[] {
-  const names = namesOn(map, width)
-  const scale = width / stretchOf(map, { regions: [], world: MAP }).crop.width
-  const shown = new Set(namesOn(map, HUGE).map(({ id }) => id))
-  const dots = map.route
-    .filter(({ id }) => shown.has(id))
-    .map(({ at, id }): Dot => ({ id, x: at.x * scale, y: at.y * scale }))
-  const bare = dots.filter((dot) => names.every(({ id }) => id !== dot.id))
-
-  const beside = new Set(
-    map.route
-      .slice(Math.max(map.here - 1, 0), map.here + 2)
-      .map(({ id }) => id),
-  )
-
-  return names.flatMap((name) => {
-    if (beside.has(name.id)) {
-      return []
-    }
-    const own = dots.find(({ id }) => id === name.id)
-    const far = own === undefined ? 0 : farFrom(name, own)
-
-    return bare
-      .filter(
-        (dot) =>
-          far > 12
-          && farFrom(name, dot) < Math.min(far, 24)
-          && Math.abs(dot.x - name.x) <= 20,
-      )
-      .map((dot) => `${name.id} by ${dot.id} on ${String(map.here)}`)
-  })
-}
-
 describe(
   'the names on a One Piece place’s map on a phone',
   { timeout: 60_000 },
@@ -315,15 +263,6 @@ describe(
           expect(missingAt(SMALL), `${id} at 320px`).toStrictEqual([])
           expect(missingAt(PHONE), `${id} at 390px`).toStrictEqual([])
         }
-      },
-    )
-
-    it.each(ASKS)(
-      'do not read as the name of a dot left unnamed, at $at in $locale',
-      (ask) => {
-        const found = mapsAt(ask).flatMap(([, map]) => misread(map, PHONE))
-
-        expect(found).toStrictEqual([])
       },
     )
   },

@@ -1123,10 +1123,8 @@ frame are named by the places page's own layout (`StopNames`), the page's own
 first. A name with no clear place left that would cover one before it is left
 out, and its place keeps its dot (#2408). A map that would leave out the stop
 just before or after the page's own is laid again by how many stops away each
-place is. From 340 px of map width, a name moved off its own dot and right over
-or under a dot with no name is left out too, but for the page's own and the
-stops next to it. The places page's chart, which zooms, writes every name. The
-layout reads the reached stops and the frame alone, never a dot under fog.
+place is. The places page's chart, which zooms, writes every name. The layout
+reads the reached stops and the frame alone, never a dot under fog.
 `PlaceMap.test.tsx` checks every open place and how many names each map leaves
 out. On a routeless world the server chooses the names that fit and sends them
 with the map (`names`, `fitNames` in `placeNames.server.ts`, #2402): the page's
