@@ -450,6 +450,14 @@ const retained = {
       it: 'Pell serve Cobra nella guardia reale di Alabasta.',
     },
   },
+  pellCobraFormer: {
+    character: 'nefertari-cobra',
+    type: { en: 'King he guarded', it: 'Re che proteggeva' },
+    summary: {
+      en: 'Pell served Cobra in Alabasta’s royal guard.',
+      it: 'Pell serviva Cobra nella guardia reale di Alabasta.',
+    },
+  },
   pellOther: {
     character: 'chaka',
     type: { en: 'Fellow guardian', it: 'Compagno nella guardia' },
@@ -464,6 +472,14 @@ const retained = {
     summary: {
       en: 'Chaka serves Cobra in Alabasta’s royal guard.',
       it: 'Chaka serve Cobra nella guardia reale di Alabasta.',
+    },
+  },
+  chakaCobraFormer: {
+    character: 'nefertari-cobra',
+    type: { en: 'King he guarded', it: 'Re che proteggeva' },
+    summary: {
+      en: 'Chaka served Cobra in Alabasta’s royal guard.',
+      it: 'Chaka serviva Cobra nella guardia reale di Alabasta.',
     },
   },
   chakaOther: {
@@ -1162,6 +1178,14 @@ const retained = {
       it: 'Igaram guida la guardia reale di Cobra e protegge Bibi durante la missione.',
     },
   },
+  cobraIgaramFormer: {
+    character: 'igaram',
+    type: { en: 'Guard captain', it: 'Capitano della guardia' },
+    summary: {
+      en: 'Igaram led Cobra’s royal guard and protected Vivi on her mission.',
+      it: 'Igaram guidava la guardia reale di Cobra e ha protetto Bibi durante la missione.',
+    },
+  },
   cobraPell: {
     character: 'pell',
     type: { en: 'Royal guard', it: 'Guardia reale' },
@@ -1170,12 +1194,28 @@ const retained = {
       it: 'Pell serve Cobra e protegge la famiglia reale.',
     },
   },
+  cobraPellFormer: {
+    character: 'pell',
+    type: { en: 'Royal guard', it: 'Guardia reale' },
+    summary: {
+      en: 'Pell served Cobra and protected the royal family.',
+      it: 'Pell serviva Cobra e proteggeva la famiglia reale.',
+    },
+  },
   cobraChaka: {
     character: 'chaka',
     type: { en: 'Royal guard', it: 'Guardia reale' },
     summary: {
       en: 'Chaka serves Cobra and helps defend the palace.',
       it: 'Chaka serve Cobra e contribuisce alla difesa del palazzo.',
+    },
+  },
+  cobraChakaFormer: {
+    character: 'chaka',
+    type: { en: 'Royal guard', it: 'Guardia reale' },
+    summary: {
+      en: 'Chaka served Cobra and helped defend the palace.',
+      it: 'Chaka serviva Cobra e ha contribuito alla difesa del palazzo.',
     },
   },
   cobraLuffy: {
@@ -1808,12 +1848,26 @@ export const alabastaRelationships = {
       chapter: 209,
       value: [retained.pellViviBomb, retained.pellCobra, retained.pellOther],
     },
+    {
+      episode: 1081,
+      chapter: 1054,
+      value: [
+        retained.pellViviBomb,
+        retained.pellCobraFormer,
+        retained.pellOther,
+      ],
+    },
   ],
   'chaka': [
     {
       episode: 105,
       chapter: 167,
       value: [retained.chakaCobra, retained.chakaOther],
+    },
+    {
+      episode: 1081,
+      chapter: 1054,
+      value: [retained.chakaCobraFormer, retained.chakaOther],
     },
   ],
   'miss-doublefinger': [
@@ -2331,13 +2385,24 @@ export const alabastaRelationships = {
       ],
     },
     {
+      episode: 1081,
+      chapter: 1054,
+      value: [
+        retained.cobraVivi,
+        retained.cobraIgaramFormer,
+        retained.cobraPellFormer,
+        retained.cobraChakaFormer,
+        retained.cobraLuffy,
+      ],
+    },
+    {
       episode: 1119,
       chapter: 1085,
       value: [
         retained.cobraVivi,
         retained.cobraSabo,
         retained.cobraIm,
-        retained.cobraIgaram,
+        retained.cobraIgaramFormer,
         retained.cobraLuffy,
       ],
     },

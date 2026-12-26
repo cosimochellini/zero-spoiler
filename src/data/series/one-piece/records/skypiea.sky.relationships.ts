@@ -101,6 +101,14 @@ const retained = {
       it: 'Wiper combatte per strappare Upper Yard al dominio di Ener.',
     },
   },
+  wyperEnelFormer: {
+    character: 'enel',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Wyper fought to take Upper Yard back from Enel.',
+      it: 'Wiper ha combattuto per strappare Upper Yard al dominio di Ener.',
+    },
+  },
   wyperLuffyEnemy: {
     character: 'monkey-d-luffy',
     type: { en: 'Opponent', it: 'Avversario' },
@@ -773,9 +781,10 @@ export const skyRelationships = {
         retained.ganChopper,
       ],
     },
+    // His defeat, as on Enel’s own card.
     {
       episode: 193,
-      chapter: 300,
+      chapter: 299,
       value: [
         retained.ganPierre,
         retained.ganEnelFormer,
@@ -866,7 +875,7 @@ export const skyRelationships = {
         retained.wyperLuffyAlly,
         retained.wyperGanPeace,
         retained.wyperAisa,
-        retained.wyperEnel,
+        retained.wyperEnelFormer,
       ],
     },
     // The later anime appearance does not establish these cover-only guard roles.
@@ -879,7 +888,7 @@ export const skyRelationships = {
         retained.wyperLuffyAlly,
         retained.wyperGanGuard,
         retained.wyperAisa,
-        retained.wyperEnel,
+        retained.wyperEnelFormer,
       ],
     },
   ],

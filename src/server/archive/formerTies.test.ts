@@ -7,8 +7,13 @@ import {
   lineCases,
   type LineTimeline,
   type Turned,
+  type TurnedCase,
   turnedCases,
 } from '~/test/affiliationLines'
+import { recordIn } from '~/test/gates'
+import { loadedSeries } from '~/test/series'
+
+const { archive } = loadedSeries('one-piece')
 
 /**
  * The ties #2008 and #2461 close, whole and in both languages: the lines of the alliance
@@ -926,8 +931,8 @@ const CARDS: Turned[] = [
       'Infiltrato. Vergo serve Do Flamingo nascondendo la propria lealtà all’interno della Marina.',
     ],
     [
-      'Infiltrator. Vergo served Doflamingo while hiding his allegiance inside the Marines.',
-      'Infiltrato. Vergo serviva Do Flamingo nascondendo la propria lealtà all’interno della Marina.',
+      'Former infiltrator. Vergo served Doflamingo while hiding his allegiance inside the Marines.',
+      'Ex infiltrato. Vergo serviva Do Flamingo nascondendo la propria lealtà all’interno della Marina.',
     ],
   ],
   [
@@ -990,7 +995,7 @@ const CARDS: Turned[] = [
     'gan-fall',
     'enel',
     193,
-    300,
+    299,
     [
       'Usurper. Enel overthrew Gan Fall and took control of Skypiea. Gan Fall opposes his rule.',
       'Usurpatore. Ener ha spodestato Gan Foll e si è impadronito di Skypiea. Gan Foll si oppone al suo dominio.',
@@ -1042,15 +1047,130 @@ const CARDS: Turned[] = [
       'Sovrano che serviva. Kuromarino seguiva Wapol e ha combattuto per riportarlo sul trono di Drum.',
     ],
   ],
+  [
+    'caesar-clown',
+    'vergo',
+    624,
+    698,
+    [
+      'Accomplice. Caesar entrusts Law’s heart to Vergo to keep him under control.',
+      'Complice. Caesar affida a Vergo il cuore di Law per tenerlo sotto controllo.',
+    ],
+    [
+      'Accomplice. Caesar entrusted Law’s heart to Vergo to keep him under control.',
+      'Complice. Caesar ha affidato a Vergo il cuore di Law per tenerlo sotto controllo.',
+    ],
+  ],
+  [
+    'wyper',
+    'enel',
+    193,
+    300,
+    [
+      'Enemy. Wyper fights to take Upper Yard back from Enel.',
+      'Nemico. Wiper combatte per strappare Upper Yard al dominio di Ener.',
+    ],
+    [
+      'Enemy. Wyper fought to take Upper Yard back from Enel.',
+      'Nemico. Wiper ha combattuto per strappare Upper Yard al dominio di Ener.',
+    ],
+  ],
+  [
+    'pell',
+    'nefertari-cobra',
+    1081,
+    1054,
+    [
+      'King he guards. Pell serves Cobra in Alabasta’s royal guard.',
+      'Re che protegge. Pell serve Cobra nella guardia reale di Alabasta.',
+    ],
+    [
+      'King he guarded. Pell served Cobra in Alabasta’s royal guard.',
+      'Re che proteggeva. Pell serviva Cobra nella guardia reale di Alabasta.',
+    ],
+  ],
+  [
+    'chaka',
+    'nefertari-cobra',
+    1081,
+    1054,
+    [
+      'King he guards. Chaka serves Cobra in Alabasta’s royal guard.',
+      'Re che protegge. Chaka serve Cobra nella guardia reale di Alabasta.',
+    ],
+    [
+      'King he guarded. Chaka served Cobra in Alabasta’s royal guard.',
+      'Re che proteggeva. Chaka serviva Cobra nella guardia reale di Alabasta.',
+    ],
+  ],
+  [
+    'nefertari-cobra',
+    'igaram',
+    1081,
+    1054,
+    [
+      'Guard captain. Igaram leads Cobra’s royal guard and protects Vivi on her mission.',
+      'Capitano della guardia. Igaram guida la guardia reale di Cobra e protegge Bibi durante la missione.',
+    ],
+    [
+      'Guard captain. Igaram led Cobra’s royal guard and protected Vivi on her mission.',
+      'Capitano della guardia. Igaram guidava la guardia reale di Cobra e ha protetto Bibi durante la missione.',
+    ],
+  ],
+  [
+    'nefertari-cobra',
+    'pell',
+    1081,
+    1054,
+    [
+      'Royal guard. Pell serves Cobra and protects the royal family.',
+      'Guardia reale. Pell serve Cobra e protegge la famiglia reale.',
+    ],
+    [
+      'Royal guard. Pell served Cobra and protected the royal family.',
+      'Guardia reale. Pell serviva Cobra e proteggeva la famiglia reale.',
+    ],
+  ],
+  [
+    'nefertari-cobra',
+    'chaka',
+    1081,
+    1054,
+    [
+      'Royal guard. Chaka serves Cobra and helps defend the palace.',
+      'Guardia reale. Chaka serve Cobra e contribuisce alla difesa del palazzo.',
+    ],
+    [
+      'Royal guard. Chaka served Cobra and helped defend the palace.',
+      'Guardia reale. Chaka serviva Cobra e ha contribuito alla difesa del palazzo.',
+    ],
+  ],
 ]
 
 /** The last bookmark of a card that turns again, or that another replaces. */
 const REPLACED: Record<string, typeof END> = {
   'caesar-clown on donquixote-doflamingo': { episode: 827, chapter: 858 },
+  'caesar-clown on vergo': { episode: 794, chapter: 833 },
+  'nefertari-cobra on pell': { episode: 1118, chapter: 1084 },
+  'nefertari-cobra on chaka': { episode: 1118, chapter: 1084 },
   'donquixote-doflamingo on trebol': { episode: 759, chapter: 809 },
   'donquixote-doflamingo on vergo': { episode: 723, chapter: 781 },
   'kaido on donquixote-doflamingo': { episode: 994, chapter: 984 },
   'momonosuke on monkey-d-luffy': { episode: 1084, chapter: 1056 },
+}
+
+/** The last bookmark of a turned card, and each later step of its owner's cards. */
+function heldAt({ card, gate, id, unit }: TurnedCase): number[] {
+  const until = (REPLACED[`${id} on ${card}`] ?? END)[unit]
+  const steps = archive.dossierOf(recordIn(archive, id))?.relationships ?? []
+
+  return [
+    ...steps
+      .map((step) => step[unit])
+      .filter((count) => count !== undefined)
+      .filter((count) => count > gate && count < until),
+    until,
+  ]
 }
 
 /** The first line of each is there as what the next one replaces. */
@@ -1070,12 +1190,16 @@ describe('the ties #2008 and #2461 close', () => {
 
   it.each(turnedCases(CARDS))(
     'turn $id’s card on $card at $unit $gate',
-    ({ after, before, gate, ...turn }) => {
-      const until = (REPLACED[`${turn.id} on ${turn.card}`] ?? END)[turn.unit]
+    (turn) => {
+      const { after, before, gate } = turn
 
       expect(cardOn(turn, gate - 1)).toStrictEqual(before)
-      expect(cardOn(turn, gate)).toStrictEqual(after)
-      expect(cardOn(turn, until)).toStrictEqual(after)
+      for (const count of [gate, ...heldAt(turn)]) {
+        expect(
+          cardOn(turn, count),
+          `${turn.unit} ${String(count)}`,
+        ).toStrictEqual(after)
+      }
     },
   )
 })

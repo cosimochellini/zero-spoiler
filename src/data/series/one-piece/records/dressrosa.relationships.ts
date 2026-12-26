@@ -246,6 +246,14 @@ const retained = {
       it: 'Caesar affida a Vergo il cuore di Law per tenerlo sotto controllo.',
     },
   },
+  caesarVergoFormer: {
+    character: 'vergo',
+    type: { en: 'Accomplice', it: 'Complice' },
+    summary: {
+      en: 'Caesar entrusted Law’s heart to Vergo to keep him under control.',
+      it: 'Caesar ha affidato a Vergo il cuore di Law per tenerlo sotto controllo.',
+    },
+  },
   caesarLuffy: {
     character: 'monkey-d-luffy',
     type: { en: 'Captor', it: 'Carceriere' },
@@ -2828,6 +2836,17 @@ export const dressrosaRelationships = {
       ],
     },
     {
+      episode: 624,
+      chapter: 698,
+      value: [
+        retained.caesarLuffy,
+        retained.caesarLaw,
+        retained.caesarDoffy,
+        retained.caesarMonetVictim,
+        retained.caesarVergoFormer,
+      ],
+    },
+    {
       episode: 735,
       chapter: 792,
       value: [
@@ -2835,7 +2854,7 @@ export const dressrosaRelationships = {
         retained.caesarLaw,
         retained.caesarDoffyFormer,
         retained.caesarMonetVictim,
-        retained.caesarVergo,
+        retained.caesarVergoFormer,
       ],
     },
     {

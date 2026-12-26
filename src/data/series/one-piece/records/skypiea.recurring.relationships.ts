@@ -721,7 +721,7 @@ const retained = {
   },
   doffyVergoFormer: {
     character: 'vergo',
-    type: { en: 'Infiltrator', it: 'Infiltrato' },
+    type: { en: 'Former infiltrator', it: 'Ex infiltrato' },
     summary: {
       en: 'Vergo served Doflamingo while hiding his allegiance inside the Marines.',
       it: 'Vergo serviva Do Flamingo nascondendo la propria lealtà all’interno della Marina.',
