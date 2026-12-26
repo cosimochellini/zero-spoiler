@@ -16,8 +16,9 @@ import type { EntityKind, Stroke } from '~/lib/view/records'
  * record is yet: for every kind, a twin of a demo record under its own
  * id and name, filed in every list the real one is in. The twin character
  * also ate the real fruit the twin fruit copies, is met at the real place
- * the twin place copies, and is shelved alone under a real arc. On the first featured character, an epithet inside
- * the demo and a redrawing at the ceiling that only the same source tells.
+ * the twin place copies, and is shelved beside the character it copies. On
+ * the first featured character, an epithet inside the demo and a
+ * redrawing at the ceiling that only the same source tells.
  *
  * Planted beside the archive rather than in it, so a test can hold that a
  * reader of the other source is sent the very bytes they were sent before.
@@ -177,7 +178,7 @@ export function plant(base: SeriesArchive, source: Source): Planted {
     chart,
     arcs: filed(base.arcs, twin.arc),
     places: filed(base.places, twin.place),
-    bookSections: shelved(base, twin.arc, twin.character),
+    bookSections: shelved(base, twin),
     sagas: base.sagas.map((saga) => ({
       ...saga,
       entries: [
@@ -242,32 +243,34 @@ function eaterOf(entity: Entity, base: SeriesArchive): Eater {
 /**
  * The shelves with the twin arc's own after the first shelf of several,
  * holding that shelf's last character, which a reader without the twin arc
- * must find back where it was; and the twin character alone on the shelf of
- * a real arc that has none, which such a reader must not be shown at all.
+ * must find back where it was; and the twin character beside the one it
+ * copies, so every arc keeps one shelf.
  */
 function shelved(
   base: SeriesArchive,
-  arc: Entity,
-  character: Entity,
+  { arc, character }: Record<PlantedKind, Entity>,
 ): BookSection[] {
   const sections = base.bookSections
   const at = sections.findIndex((section) => section.characters.length > 1)
   const section = sections[at]
   const moved = section?.characters.at(-1)
-  const bare = base.arcs.find((real) =>
-    sections.every((shelf) => shelf.arc !== real),
-  )
-  if (section === undefined || moved === undefined || bare === undefined) {
+  if (section === undefined || moved === undefined) {
     throw new Error('No shelf to plant beside')
   }
 
-  return [
+  const original = originalOf('character', base)
+  const split = [
     ...sections.slice(0, at),
     { arc: section.arc, characters: section.characters.slice(0, -1) },
     { arc, characters: [moved] },
     ...sections.slice(at + 1),
-    { arc: bare, characters: [character] },
   ]
+
+  return split.map((shelf) =>
+    shelf.characters.includes(original) ?
+      { ...shelf, characters: filed(shelf.characters, character) }
+    : shelf,
+  )
 }
 
 /**

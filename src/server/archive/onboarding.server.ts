@@ -119,11 +119,9 @@ export function demoOf(entity: Entity, r: Reader): DemoEntry {
   }
 }
 
-/** The demo's arcs: the ones with leads of their own, not the sagas. */
+/** The arcs that start inside the demo in both units. */
 export function demoArcs(r: Reader): Entity[] {
-  return r.archive.arcs.filter(
-    (arc) => inDemo(arc, r) && Object.hasOwn(r.archive.leads, arc.id),
-  )
+  return r.archive.arcs.filter((arc) => inDemo(arc, r))
 }
 
 /** Every lead of those arcs, once each, in the order they first appear. */

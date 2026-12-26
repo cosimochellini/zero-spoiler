@@ -793,9 +793,8 @@ Arc pages (#1997) are one generic route each series declares
 (`features.arcPages`, open for One Piece since #2000, Hunter x Hunter since
 #2001 and Game of Thrones' seasons since #2002): `/{series}/{locale}/arcs`, the
 open arcs saga by saga and every covered one in one fog block, and `/arcs/{id}`,
-an arc's page. Arc records have one, except an arc that starts where the next
-one starts in every unit (One Piece's `east-blue`, the saga filed as an arc,
-#2037). Game of Thrones files no arc record. Each of its seasons has a page
+an arc's page. Every arc record has one, and no two of a series start together
+in a unit. Game of Thrones files no arc record. Each of its seasons has a page
 under its heading's id (`SeriesArchive.seasonPages`). The page opens at the
 season's first episode in the show's table and runs over that season's episodes,
 so season 5 is episodes 41–50. Its heading opens there too: a season heading's
@@ -1273,14 +1272,14 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                     | Count                                                   |
 | ------------------------- | ------------------------------------------------------- |
-| Records                   | 852                                                     |
+| Records                   | 851                                                     |
 | Characters                | 539                                                     |
 | Devil fruits              | 128                                                     |
 | Factions                  | 106                                                     |
 | Bodies of power           | 15, with 119 seats                                      |
-| Arcs, places, ships       | 34 · 43 · 2                                             |
+| Arcs, places, ships       | 33 · 43 · 2                                             |
 | Saga modules              | 12, plus one for the devil fruits                       |
-| Line drawings             | 852, one per record, plus 460 redrawings of 260 records |
+| Line drawings             | 851, one per record, plus 460 redrawings of 260 records |
 | Chronicle stories         | 1924, for 353 characters                                |
 | Dated timelines           | 2991                                                    |
 | Affiliation steps         | 1118                                                    |
