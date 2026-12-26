@@ -222,6 +222,14 @@ const retained = {
       it: 'Caesar svolge le sue ricerche sotto la protezione di Do Flamingo.',
     },
   },
+  caesarDoffyFormer: {
+    character: 'donquixote-doflamingo',
+    type: { en: 'Former employer', it: 'Ex datore di lavoro' },
+    summary: {
+      en: 'Caesar ran his research under Doflamingo’s protection.',
+      it: 'Caesar svolgeva le sue ricerche sotto la protezione di Do Flamingo.',
+    },
+  },
   caesarLaw: {
     character: 'trafalgar-law',
     type: { en: 'Hostile guest', it: 'Ospite ostile' },
@@ -236,6 +244,14 @@ const retained = {
     summary: {
       en: 'Caesar entrusts Law’s heart to Vergo to keep him under control.',
       it: 'Caesar affida a Vergo il cuore di Law per tenerlo sotto controllo.',
+    },
+  },
+  caesarVergoFormer: {
+    character: 'vergo',
+    type: { en: 'Accomplice', it: 'Complice' },
+    summary: {
+      en: 'Caesar entrusted Law’s heart to Vergo to keep him under control.',
+      it: 'Caesar ha affidato a Vergo il cuore di Law per tenerlo sotto controllo.',
     },
   },
   caesarLuffy: {
@@ -364,12 +380,28 @@ const retained = {
       it: 'Vergo si infiltra nella Marina mentre serve in segreto Do Flamingo.',
     },
   },
+  vergoDoffyFormer: {
+    character: 'donquixote-doflamingo',
+    type: { en: 'Captain he served', it: 'Capitano che serviva' },
+    summary: {
+      en: 'Vergo infiltrated the Marines while secretly serving Doflamingo.',
+      it: 'Vergo si era infiltrato nella Marina mentre serviva in segreto Do Flamingo.',
+    },
+  },
   vergoCaesar: {
     character: 'caesar-clown',
     type: { en: 'Accomplice', it: 'Complice' },
     summary: {
       en: 'Vergo helps Caesar conceal the kidnapping of children.',
       it: 'Vergo aiuta Caesar a nascondere i rapimenti dei bambini.',
+    },
+  },
+  vergoCaesarFormer: {
+    character: 'caesar-clown',
+    type: { en: 'Accomplice', it: 'Complice' },
+    summary: {
+      en: 'Vergo helped Caesar conceal the kidnapping of children.',
+      it: 'Vergo ha aiutato Caesar a nascondere i rapimenti dei bambini.',
     },
   },
   vergoSmoker: {
@@ -576,6 +608,17 @@ const retained = {
     summary: {
       en: 'Issho cooperates with Doflamingo while prioritising the safety of Dressrosa’s people.',
       it: 'Issho collabora con Do Flamingo dando la precedenza alla sicurezza degli abitanti di Dressrosa.',
+    },
+  },
+  isshoDoffyFormer: {
+    character: 'donquixote-doflamingo',
+    type: {
+      en: 'Warlord he distrusted',
+      it: 'Membro della Flotta dei Sette di cui diffidava',
+    },
+    summary: {
+      en: 'Issho cooperated with Doflamingo while prioritising the safety of Dressrosa’s people.',
+      it: 'Issho ha collaborato con Do Flamingo dando la precedenza alla sicurezza degli abitanti di Dressrosa.',
     },
   },
   isshoRiku: {
@@ -2035,12 +2078,13 @@ const retained = {
       it: 'Sengoku accoglie Rosinante da bambino e arriva a considerarlo un figlio.',
     },
   },
+  // It opens after the arrest, 735/792, so the tie is already over.
   kaidoDoffy: {
     character: 'donquixote-doflamingo',
-    type: { en: 'Supplier', it: 'Fornitore' },
+    type: { en: 'Former supplier', it: 'Ex fornitore' },
     summary: {
-      en: 'Kaido relies on Doflamingo for the artificial fruits used to strengthen his army.',
-      it: 'Kaido si affida a Do Flamingo per i frutti artificiali con cui rafforza il proprio esercito.',
+      en: 'Kaido relied on Doflamingo for the artificial fruits used to strengthen his army.',
+      it: 'Kaido si affidava a Do Flamingo per i frutti artificiali con cui rafforzava il proprio esercito.',
     },
   },
   kaidoLuffy: {
@@ -2792,13 +2836,35 @@ export const dressrosaRelationships = {
       ],
     },
     {
+      episode: 624,
+      chapter: 698,
+      value: [
+        retained.caesarLuffy,
+        retained.caesarLaw,
+        retained.caesarDoffy,
+        retained.caesarMonetVictim,
+        retained.caesarVergoFormer,
+      ],
+    },
+    {
+      episode: 735,
+      chapter: 792,
+      value: [
+        retained.caesarLuffy,
+        retained.caesarLaw,
+        retained.caesarDoffyFormer,
+        retained.caesarMonetVictim,
+        retained.caesarVergoFormer,
+      ],
+    },
+    {
       episode: 795,
       chapter: 834,
       value: [
         retained.caesarBigMom,
         retained.caesarLuffy,
         retained.caesarLaw,
-        retained.caesarDoffy,
+        retained.caesarDoffyFormer,
       ],
     },
     {
@@ -2904,14 +2970,24 @@ export const dressrosaRelationships = {
       ],
     },
     {
+      episode: 624,
+      chapter: 698,
+      value: [
+        retained.vergoDoffyFormer,
+        retained.vergoLawDefeat,
+        retained.vergoSmoker,
+        retained.vergoCaesarFormer,
+      ],
+    },
+    {
       episode: 705,
       chapter: 768,
       value: [
-        retained.vergoDoffy,
+        retained.vergoDoffyFormer,
         retained.vergoLawDefeat,
         retained.vergoRosi,
         retained.vergoSmoker,
-        retained.vergoCaesar,
+        retained.vergoCaesarFormer,
       ],
     },
   ],
@@ -3115,13 +3191,22 @@ export const dressrosaRelationships = {
       value: [retained.isshoLuffy, retained.isshoSakazuki, retained.isshoDoffy],
     },
     {
+      episode: 735,
+      chapter: 792,
+      value: [
+        retained.isshoLuffy,
+        retained.isshoSakazuki,
+        retained.isshoDoffyFormer,
+      ],
+    },
+    {
       episode: 736,
       chapter: 793,
       value: [
         retained.isshoRiku,
         retained.isshoLuffy,
         retained.isshoSakazukiDispute,
-        retained.isshoDoffy,
+        retained.isshoDoffyFormer,
       ],
     },
     {
@@ -3131,7 +3216,7 @@ export const dressrosaRelationships = {
         retained.isshoLuffyRespect,
         retained.isshoRiku,
         retained.isshoSakazukiDispute,
-        retained.isshoDoffy,
+        retained.isshoDoffyFormer,
       ],
     },
     {
@@ -3142,7 +3227,7 @@ export const dressrosaRelationships = {
         retained.isshoRiku,
         retained.isshoSakazukiDispute,
         retained.isshoAramaki,
-        retained.isshoDoffy,
+        retained.isshoDoffyFormer,
       ],
     },
   ],
