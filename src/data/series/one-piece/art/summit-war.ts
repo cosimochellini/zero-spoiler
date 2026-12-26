@@ -1646,7 +1646,8 @@ export const summitWarArt = {
   // `summitWarRedrawn`.
   'sakazuki': [...CAP_ON_SUIT, { d: SAKAZUKI_ROSE, role: 'accent' }],
 
-  // A diamond the size of a shoulder plate.
+  // A diamond the size of a shoulder plate. The same diamond with one side
+  // broken off is drawn from 478, in `summitWarRedrawn`.
   'jozu': [
     { d: 'M80 36 L128 88 L80 164 L32 88z', role: 'accent' },
     { d: 'M32 88 h96', role: 'accent' },
@@ -2855,6 +2856,31 @@ export const summitWarRedrawn: Redrawings = {
           d: 'M108 94 C116 96 118 104 113 108 C109 110 106 106 109 103 M113 108 v4 M111 108 l-2 4 M115 107 l2 4',
           role: 'accent',
         },
+      ],
+    },
+  ],
+  // The same diamond with his right side, on the viewer's left, broken off
+  // along a jagged edge in his colour, and the piece lying on the ground beside
+  // it: Aokiji freezes him whole, he falls, and his right arm breaks off at
+  // the shoulder at 478 (ch. 569).
+  'jozu': [
+    {
+      episode: 478,
+      chapter: 569,
+      value: [
+        { d: 'M64 53.3 L80 36 L128 88 L80 164 L60 132.3' },
+        {
+          d: 'M64 53.3 L72 72 L60 80 L74 98 L58 110 L60 132.3',
+          role: 'accent',
+        },
+        { d: 'M67.7 62 H104 M66.2 88 H128' },
+        { d: 'M74 98 L80 164 M104 62 L92 88 L80 164', role: 'soft' },
+        { d: 'M138 104 L116 96' },
+        { d: 'M4 174 L16 146 L34 136 L30 152 L42 158 L44 174 Z' },
+        { d: 'M16 146 L22 158 L4 174 M22 158 L30 152', role: 'soft' },
+        { d: 'M50 174 L55 165 L61 174 Z', role: 'soft' },
+        { d: 'M68 174 h58', role: 'ambient', dashed: true },
+        shadow(80, 184, 60),
       ],
     },
   ],
