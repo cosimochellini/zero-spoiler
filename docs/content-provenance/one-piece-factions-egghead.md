@@ -5,7 +5,8 @@ the saga's 41 characters read against every faction filed. It follows
 [the first inventory](one-piece-factions.md), whose rules hold here. Read
 through the One Piece MediaWiki API at the revisions linked below, on
 2026-12-26. No manga page, anime frame, subtitle or transcript was viewed, and
-no picture of the wiki: a synopsis seldom gives the exact words.
+no picture of the wiki but beside the drawings (below): a synopsis seldom gives
+the exact words.
 
 ## Decisions (orchestrator, 2026-12-26)
 
@@ -286,9 +287,6 @@ stands on Cipher Pol 8.
 - York as a World Noble: promised to her, not told by chapter 1125 (#2019).
 - Sentomaru in the SSG: his page has him in the Science Unit
   ([Sentomaru](https://onepiece.fandom.com/index.php?oldid=2134700)).
-- The five drawings, below. File names on the wiki to compare them with: "SSG
-  Manga Infobox.png", "Sorbet Original Castle.png", "Castle Town.png", "NEO
-  MADS.png".
 
 ## Texts changed
 
@@ -358,10 +356,14 @@ MADS has a chapter alone, and Sorbet's gate agrees with the pairs around it.
 
 ## Drawings
 
-In `src/data/series/one-piece/art/egghead.factions.ts`, from the wiki's text
-alone; no picture was looked at or copied. All are graded B: true to the text
-and apart from one another and from their members' own drawings, but never
-compared with a picture. That is due before #2008.
+In `src/data/series/one-piece/art/egghead.factions.ts`, from the wiki's text; no
+picture was copied. All are graded B: true to the text and apart from one
+another and from their members' own drawings.
+
+Compared with the wiki's picture by the orchestrator on 2026-12-26, for every
+drawing the wiki has a picture of: they hold. The pictures are "SSG Manga
+Infobox.png" and "Sorbet Original Castle.png"; the English wiki has no "Castle
+Town.png", "MADS.png" or "NEO MADS.png".
 
 | Faction               | Gate        | Object                                            | Stated by                                                                                                                                                                                         | The author's                      |
 | --------------------- | ----------- | ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------- |
@@ -384,4 +386,3 @@ compared with a picture. That is due before #2008.
   Bonney to him and his mother, and does not say who reigns.
 - The satellites' joining: no scene is told.
 - What the Italian dub says for the Knights of God.
-- The five drawings: none was compared with a picture.

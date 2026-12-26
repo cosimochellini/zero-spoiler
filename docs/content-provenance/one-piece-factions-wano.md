@@ -5,7 +5,8 @@ saga's 52 characters read against every faction filed. It follows
 [the first inventory](one-piece-factions.md), whose rules hold here. Read
 through the One Piece MediaWiki API at the revisions linked below, on
 2026-12-25. No manga page, anime frame, subtitle or transcript was viewed, and
-no picture of the wiki: a synopsis seldom gives the exact words.
+no picture of the wiki but beside the drawings (below): a synopsis seldom gives
+the exact words.
 
 ## Decisions (orchestrator, 2026-12-25)
 
@@ -361,7 +362,6 @@ record opens is never covered there.
   the Scabbards Denjiro. Komurasaki's and Hitetsu's lines name the Kozuki with
   no tag.
 - The end of the alliance and of the Beasts Pirates has no dated scene.
-- The seven drawings, below.
 - The other members of the alliance, with their gates:
   [the Whole Cake Island saga's list](one-piece-factions-whole-cake.md#the-alliance-one-pass-before-2008).
 
@@ -447,10 +447,13 @@ opens earlier or later for it.
 
 ## Drawings
 
-In `src/data/series/one-piece/art/wano.factions.ts`, from the wiki's text alone;
-no picture was looked at or copied. All are graded B: true to the text and apart
-from one another and from their members' own drawings, but never compared with a
-picture. That is due before #2008.
+In `src/data/series/one-piece/art/wano.factions.ts`, from the wiki's text; no
+picture was copied. All are graded B: true to the text and apart from one
+another and from their members' own drawings.
+
+Compared with the wiki's picture by the orchestrator on 2026-12-26, for every
+drawing the wiki has a picture of: they hold. The Kurozumi family's crest,
+redrawn that day, is in [the first inventory](one-piece-factions.md#drawings).
 
 | Faction            | Gate      | Object                                             | Stated by                                                                                                                                                        | The author’s                              |
 | ------------------ | --------- | -------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------- |
@@ -482,4 +485,3 @@ picture. That is due before #2008.
 - "Paese di Wano": eight Italian titles of the saga's first seventy episodes say
   "Paese di Wa" (891, 892, 894, 921, 928, 936, 959 and 960). The archive keeps
   "Paese di Wano"; the owner has not ruled, and nothing is changed here.
-- The seven drawings: none was compared with a picture.

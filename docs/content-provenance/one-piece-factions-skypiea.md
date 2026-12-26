@@ -238,6 +238,9 @@ In `src/data/series/one-piece/art/skypiea.factions.ts`, from the wiki's text and
 from descriptions of its pictures; no picture was copied. "Seen" is episode /
 chapter.
 
+Compared with the wiki's picture by the orchestrator on 2026-12-26, for every
+drawing the wiki has a picture of: they hold.
+
 | Faction           | Object                                           |            Seen | Wiki file or section                  |
 | ----------------- | ------------------------------------------------ | --------------: | ------------------------------------- |
 | Masira Pirates    | The flag: a monkey’s head before crossed bananas |       144 / 219 | Masira Pirates' Jolly Roger.png       |

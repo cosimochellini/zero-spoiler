@@ -1,46 +1,32 @@
 import type { Drawings, Redrawings } from '~/data/art/stroke'
-import { circle, dots, ellipse, shadow } from '~/lib/svg/primitives'
+import { circle, dots, shadow } from '~/lib/svg/primitives'
 
 /**
  * The groups of the Whole Cake Island saga, one large object each. Drawn from
- * the wiki's text: `docs/content-provenance/one-piece-factions-whole-cake.md`
+ * the wiki: `docs/content-provenance/one-piece-factions-whole-cake.md`
  * says which marks are its own and which are the drawing's.
  */
 export const wholeCakeFactionArt = {
-  // The badge of the kingdom, a daisy under three feathers, as the group's
-  // page describes it. The round rim is ours. Episode 496, chapter 584.
+  // The badge of the kingdom: a round flower seen as a wheel, a small hub and
+  // eight spokes in a thick rim, and three broad veined feathers fanned out
+  // from the hub over its upper right. The nicks in the feathers are ours.
+  // Episode 496, chapter 584.
   'goa-kingdom': [
-    { d: circle(80, 98, 74) },
-    { d: circle(80, 98, 67), role: 'soft' },
     {
-      d: 'M76 84 L74 76 L68 71 L72 67 C70 57 71 48 80 38 C89 48 90 57 88 65 L93 69 L87 75 L84 84',
+      d: 'M 61.2 105.4 C 61.5 88.9 58.4 73.5 61.5 62 L 67.7 65.7 L 63.6 54.2 C 67.8 34.7 74.2 26 85.1 27.9 C 93.5 31.2 96.7 42.4 95.1 56.5 M 66.9 106 C 74 93.3 77.6 77 90.3 64.3 L 94.5 72.7 L 95.9 58.6 C 108.7 45.9 120 41.6 129.2 49.4 C 137.7 59.3 134.1 71.3 126.3 79.1 L 115 79.1 L 118.6 86.9 C 103 102.4 86.7 106 74 113.1 M 74.6 118.8 C 91.1 118.5 106.5 121.6 118 118.5 L 114.3 112.3 L 125.8 116.4 C 145.3 112.2 154 105.8 152.1 94.9 C 148.8 86.5 137.6 83.3 123.5 84.9',
+      role: 'accent',
     },
     {
-      d: 'M76 84 L74 76 L68 71 L72 67 C70 57 71 48 80 38 C89 48 90 57 88 65 L93 69 L87 75 L84 84',
-      transform: 'rotate(-48 80 116)',
+      d: 'M 65.6 104.5 L 84.8 33 M 69.5 63.1 L 72.6 78.4 L 83 66.7 M 72.4 48.3 L 76.2 64.9 L 87.8 52.5 M 76 34.8 L 79.9 51.4 L 91.5 38.9 M 71.9 108.1 L 124.2 55.8 M 95.9 74.2 L 91 89 L 105.8 84.1 M 105.8 62.8 L 100.9 79.1 L 117.2 74.2 M 115.7 52.9 L 110.8 69.2 L 127.1 64.3 M 75.5 114.4 L 147 95.2 M 113.3 97 L 101.6 107.4 L 116.9 110.5 M 127.5 92.2 L 115.1 103.8 L 131.7 107.6 M 141.1 88.5 L 128.6 100.1 L 145.2 104',
+      role: 'soft',
     },
+    { d: 'M117.9 120.9 A56 56 0 1 1 59.1 62.1' },
+    { d: 'M111.9 120.6 A50 50 0 1 1 59.4 68.1' },
+    { d: 'M54 118 a8 8 0 1 0 16 0 a8 8 0 1 0 -16 0' },
     {
-      d: 'M76 84 L74 76 L68 71 L72 67 C70 57 71 48 80 38 C89 48 90 57 88 65 L93 69 L87 75 L84 84',
-      transform: 'rotate(48 80 116)',
+      d: 'M75.6 121.1 L100 119.7 Q107 120 106.3 125.8 A45 45 0 0 1 98.9 143.8 Q95.2 148.4 90 143.7 L73.9 125.4 Z M69.4 129.9 L87.7 146 Q92.4 151.2 87.8 154.9 A45 45 0 0 1 69.8 162.3 Q64 163 63.7 156 L65.1 131.6 Z M58.9 131.6 L60.3 156 Q60 163 54.2 162.3 A45 45 0 0 1 36.2 154.9 Q31.6 151.2 36.3 146 L54.6 129.9 Z M50.1 125.4 L34 143.7 Q28.8 148.4 25.1 143.8 A45 45 0 0 1 17.7 125.8 Q17 120 24 119.7 L48.4 121.1 Z M48.4 114.9 L24 116.3 Q17 116 17.7 110.2 A45 45 0 0 1 25.1 92.2 Q28.8 87.6 34 92.3 L50.1 110.6 Z M54.6 106.1 L36.3 90 Q31.6 84.8 36.2 81.1 A45 45 0 0 1 54.2 73.7 Q60 73 60.3 80 L58.9 104.4 Z',
     },
-    { d: 'M80 48 V84 M80 63 L75 57 M80 63 L85 57', role: 'soft' },
-    {
-      d: 'M80 48 V84 M80 63 L75 57 M80 63 L85 57',
-      transform: 'rotate(-48 80 116)',
-    },
-    {
-      d: 'M80 48 V84 M80 63 L75 57 M80 63 L85 57',
-      transform: 'rotate(48 80 116)',
-    },
-    {
-      d: `${ellipse(80, 96, 7, 11)} ${ellipse(80, 136, 7, 11)} ${ellipse(60, 116, 11, 7)} ${ellipse(100, 116, 11, 7)}`,
-    },
-    {
-      d: `${ellipse(80, 96, 7, 11)} ${ellipse(80, 136, 7, 11)} ${ellipse(60, 116, 11, 7)} ${ellipse(100, 116, 11, 7)}`,
-      transform: 'rotate(45 80 116)',
-    },
-    { d: circle(80, 116, 9), role: 'accent' },
-    shadow(80, 186, 52),
+    shadow(66, 188, 44),
   ],
 
   // A duke's coronet, leaves and no points, tilted on a broken block of the
@@ -279,39 +265,46 @@ export const wholeCakeFactionArt = {
 
 /** The groups drawn again, from the episode that shows what marks them. */
 export const wholeCakeFactionRedrawn: Redrawings = {
-  // A soldier of the army as the group's page describes the uniform: a pointed
-  // white cowl over the shoulders, thin goggles, headphones. The number is
-  // left out.
+  // A soldier of the army in uniform: a smooth white hood close to the skull
+  // with a short point at the back, a band over it to round headphones, small
+  // oval lenses, a knotted neckerchief and a double-breasted cape. The number
+  // is left out.
   'germa-66': [
     {
       episode: 784,
       chapter: 826,
       value: [
         {
-          d: 'M80 4 C70 30 40 44 38 84 M38 110 C38 124 42 134 36 144 C22 150 12 160 8 178 H152 C148 160 138 150 124 144 C118 134 122 124 122 110 M122 84 C120 44 90 30 80 4',
+          d: 'M58 116 C40 106 30 88 30 66 C30 34 50 14 78 14 C96 14 110 21 118 32 C124 37 131 39 140 39 C134 47 129 52 124 57 C127 78 120 100 104 114',
         },
         {
-          d: 'M50 88 C50 66 62 56 80 56 C98 56 110 66 110 88 M50 104 C52 124 64 138 80 138 C96 138 108 124 110 104',
+          d: 'M44 70 C44 50 54 42 68 42 C84 42 94 52 94 72 C94 94 82 110 68 110 C54 110 44 92 44 70 Z',
         },
         {
-          d: 'M46 87 H114 V101 C104 108 90 107 80 100 C70 107 56 108 46 101 Z',
+          d: 'M45 72 a10 7.5 0 1 0 20 0 a10 7.5 0 1 0 -20 0 M71 72 a10 7.5 0 1 0 20 0 a10 7.5 0 1 0 -20 0 M65 71 Q68 69 71 71',
           role: 'accent',
         },
-        { d: `${ellipse(36, 97, 9, 14)} ${ellipse(124, 97, 9, 14)}` },
-        { d: 'M38 82 C42 34 118 34 122 82', role: 'soft' },
         {
-          d: 'M80 14 C78 28 78 34 80 42 M54 142 C60 156 70 164 80 168 C90 164 100 156 106 142 M36 144 C46 152 50 164 50 178 M124 144 C114 152 110 164 110 178',
+          d: 'M98 76 a13 15 0 1 0 26 0 a13 15 0 1 0 -26 0 M104 76 a7 9 0 1 0 14 0 a7 9 0 1 0 -14 0 M31 58 C22 60 21 88 33 90',
+        },
+        {
+          d: 'M28 60 C30 24 50 4 78 5 C100 6 114 32 114 61 M36 62 C38 34 54 18 74 19 C94 20 104 40 106 62',
           role: 'soft',
         },
         {
-          d: 'M56 98 L62 90 M66 100 L74 90 M88 100 L96 90 M100 101 L107 90',
-          role: 'ambient',
+          d: 'M56 114 C64 124 90 124 104 113 L112 124 C100 134 88 136 80 134 M56 114 L48 124 C56 132 64 135 72 134 M72 128 H82 V139 H72 Z M73 139 L62 160 L74 156 L77 139 L84 157 L94 156 L81 139',
         },
         {
-          d: 'M18 172 L26 156 M27 174 L34 158 M126 174 L132 158 M136 174 L141 162',
+          d: 'M48 124 C28 130 14 146 10 184 H150 C146 148 134 132 112 124 M58 160 L56 184 M98 154 L104 184',
+        },
+        {
+          d: 'M67 166 a2 2 0 1 0 4 0 a2 2 0 1 0 -4 0 M67 177 a2 2 0 1 0 4 0 a2 2 0 1 0 -4 0 M91 166 a2 2 0 1 0 4 0 a2 2 0 1 0 -4 0 M92 177 a2 2 0 1 0 4 0 a2 2 0 1 0 -4 0',
+        },
+        {
+          d: 'M124 150 L134 140 M126 162 L139 149 M130 172 L143 159',
           role: 'ambient',
         },
-        shadow(80, 188, 66),
+        shadow(80, 190, 68),
       ],
     },
   ],
