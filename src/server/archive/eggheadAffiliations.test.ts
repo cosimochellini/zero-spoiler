@@ -1,6 +1,9 @@
 import { describe, expect, it } from 'vitest'
 
+import type { LocalizedText } from '~/data/types'
 import {
+  CORRECT,
+  correctionIn,
   type Hidden,
   hiddenCases,
   lineAt,
@@ -10,7 +13,12 @@ import {
   pageText,
   textsOf,
 } from '~/test/affiliationLines'
-import { coveredOn, FACTION_UNITS } from '~/test/factionMembers'
+import {
+  coveredOn,
+  FACTION_UNITS,
+  type FactionUnit,
+  readerOf,
+} from '~/test/factionMembers'
 import { bookmarkAt, recordIn } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
@@ -177,6 +185,23 @@ const TIMELINES: LineTimeline[] = [
       [
         1114,
         null,
+        'Marina, contrammiraglio, membro dello SWORD',
+        'Marines, rear admiral, member of SWORD',
+      ],
+    ],
+  ],
+  [
+    'kujaku',
+    'role',
+    [[1113, 1080, 'Contrammiraglio della Marina', 'Marine rear admiral']],
+  ],
+  [
+    'kujaku',
+    'affiliation',
+    [
+      [
+        1113,
+        1080,
         'Marina, contrammiraglio, membro dello SWORD',
         'Marines, rear admiral, member of SWORD',
       ],
@@ -656,7 +681,60 @@ const SUMMARIES = [
     'Un gruppo di scienziati fondato da Judge e Caesar, che hanno fatto di Vegapunk il nemico comune.',
     'A group of scientists founded by Judge and Caesar, who have made Vegapunk their common enemy.',
   ],
+  [
+    'bulldog',
+    'Un vecchio con un colbacco a paraorecchie, re di Sorbet prima di Bekori, che aiuta re Kuma a governare il paese e torna sul trono quando lui deve fuggire.',
+    'An old man in a fur hat with ear flaps, who reigned in Sorbet before Bekori, helps King Kuma run the country and takes the throne back when Kuma has to flee.',
+  ],
+  [
+    'kujaku',
+    'Contrammiraglio della Marina, membro dello SWORD e nipote di Tsuru, con un vestito rosa e un cappello a campana, che frusta gli edifici di Hachinosu finché non si spostano dove dice lei.',
+    'A Marine rear admiral, member of SWORD and granddaughter of Tsuru, in a pink dress and a cloche hat, who whips the buildings of Hachinosu until they move where she tells them.',
+  ],
 ] as const
+
+/** Cards reworded, whole, at the pair of gates each opens at. */
+const CARDS: {
+  at: Record<FactionUnit, number>
+  id: string
+  on: string
+  summary: LocalizedText
+  type: LocalizedText
+}[] = [
+  {
+    id: 'bulldog',
+    on: 'bartholomew-kuma',
+    at: { episode: 1133, chapter: 1099 },
+    type: { en: 'King he helped rule', it: 'Re che ha aiutato a governare' },
+    summary: {
+      en: 'Bulldog, who reigned in Sorbet before Bekori, helped King Kuma run the country and took the throne back when Kuma became a fugitive.',
+      it: 'Bulldog, che regnava a Sorbet prima di Bekori, ha aiutato re Kuma a governare il paese e si è ripreso il trono quando Kuma è diventato un ricercato.',
+    },
+  },
+  {
+    id: 'alpha',
+    on: 'jewelry-bonney',
+    at: { episode: 1134, chapter: 1100 },
+    type: { en: 'Child she nurses', it: 'Bambina che assiste' },
+    summary: {
+      en: 'Alpha is the nurse at the church in Sorbet when Bonney comes home from the laboratory.',
+      it: 'Alpha è l’infermiera alla chiesa di Sorbet quando Bonney torna dal laboratorio.',
+    },
+  },
+  {
+    id: 'alpha',
+    on: 'jewelry-bonney',
+    at: { episode: 1135, chapter: 1101 },
+    type: {
+      en: 'Prisoner who defeats her',
+      it: 'Prigioniera che la sconfigge',
+    },
+    summary: {
+      en: 'Alpha has posed as Bonney’s nurse to hold her for the Government. She pursues her when she escapes, but Bonney knocks her down.',
+      it: 'Alpha si è finta infermiera di Bonney per trattenerla per conto del Governo. La insegue durante la fuga, ma Bonney la abbatte.',
+    },
+  },
+]
 
 /** Texts corrected: what they say now, and what they no longer say. */
 const CORRECTED = [
@@ -680,6 +758,10 @@ const CORRECTED = [
   ['conney', 'and the queen dowager of Sorbet', 'ormer queen'],
   ['bulldog', 'torna sul trono quando lui deve fuggire', 'Ex re'],
   ['bulldog', 'takes the throne back when Kuma has to flee', 'Former king'],
+  ['bulldog', 'si è ripreso il trono', 'ex re di'],
+  ['bulldog', 'took the throne back when Kuma', 'the new king, run'],
+  ['kujaku', 'Contrammiraglio della Marina', 'contrammiraglio dello'],
+  ['kujaku', 'A Marine rear admiral', 'SWORD rear admiral'],
   ['bulldog', 'Kuma se ne va, e Bulldog torna re', 'aiutante di re'],
   ['bulldog', 'and Bulldog is king again', 'aide to King'],
   ['shaka', 'satellite di Vegapunk, Punk-01', 'Distrutto'],
@@ -700,18 +782,18 @@ const CORRECTED = [
 /** Ties, one step below the scene that tells them, on the owner's own lines. */
 const HIDDEN: Hidden[] = [
   ['vegapunk', 1100, 1069, /Once|Un tempo/iu],
-  ['york', 1111, 1078, /[Tt]raitor|[Tt]raditrice/u],
-  ['york', 1123, 1089, /World Government|Governo Mondiale|Elders|Astri/u],
-  ['alpha', 1135, 1101, /Cipher Pol|World Government|Governo Mondiale/u],
-  ['jewelry-bonney', 1132, 1098, /Sorbet/u],
-  ['bartholomew-kuma', 1130, 1096, /born in the Sorbet|nato nel Regno/u],
-  ['ginny', 1130, 1096, /Sorbet/u],
-  ['ginny', 1131, 1097, /Revolutionary|Rivoluzionaria/u],
-  ['sentomaru', 1100, 1069, /Seraphim|serafini/u],
-  ['sentomaru', 1125, 1091, /once of the Marines|un tempo nella Marina/u],
-  ['sentomaru', 1142, 1108, /Once Dr|Un tempo guardia/u],
-  ['s-shark', 1096, 1066, /Special Science Group/u],
-  ['figarland-garling', 1155, 1125, /Five Elders|Astri/u],
+  ['york', 1111, 1078, /traitor|traditrice/iu],
+  ['york', 1123, 1089, /World Government|Governo Mondiale|Elders|Astri/iu],
+  ['alpha', 1135, 1101, /Cipher Pol|World Government|Governo Mondiale/iu],
+  ['jewelry-bonney', 1132, 1098, /Sorbet/iu],
+  ['bartholomew-kuma', 1130, 1096, /born in the Sorbet|nato nel Regno/iu],
+  ['ginny', 1130, 1096, /Sorbet/iu],
+  ['ginny', 1131, 1097, /Revolutionary|Rivoluzionaria/iu],
+  ['sentomaru', 1100, 1069, /Seraphim|serafini/iu],
+  ['sentomaru', 1125, 1091, /once of the Marines|un tempo nella Marina/iu],
+  ['sentomaru', 1142, 1108, /Once Dr|Un tempo guardia/iu],
+  ['s-shark', 1096, 1066, /Special Science Group/iu],
+  ['figarland-garling', 1155, 1125, /Five Elders|Astri/iu],
 ]
 
 const SATELLITES = ['shaka', 'lilith', 'edison', 'pythagoras', 'atlas', 'york']
@@ -810,13 +892,13 @@ const UNTOLD: {
 
 /** Stories and cards moved or reworded: the pair that opens each phrase. */
 const PHRASES: Hidden[] = [
-  ['bartholomew-kuma', 1137, 1104, /A punch for an Elder/u],
-  ['bartholomew-kuma', 1137, 1104, /Un pugno a un Anziano/u],
-  ['alpha', 1134, 1100, /Alpha is the nurse at the church in Sorbet/u],
-  ['alpha', 1134, 1100, /Alpha è l’infermiera alla chiesa di Sorbet/u],
-  ['alpha', 1134, 1100, /Bambina che assiste/u],
-  ['alpha', 1135, 1101, /posed as Bonney’s nurse to hold her for the Gov/u],
-  ['alpha', 1135, 1101, /finta infermiera di Bonney per trattenerla/u],
+  ['bartholomew-kuma', 1137, 1104, /A punch for an Elder/iu],
+  ['bartholomew-kuma', 1137, 1104, /Un pugno a un Anziano/iu],
+  ['alpha', 1134, 1100, /Alpha is the nurse at the church in Sorbet/iu],
+  ['alpha', 1134, 1100, /Alpha è l’infermiera alla chiesa di Sorbet/iu],
+  ['alpha', 1134, 1100, /Bambina che assiste/iu],
+  ['alpha', 1135, 1101, /posed as Bonney’s nurse to hold her for the Gov/iu],
+  ['alpha', 1135, 1101, /finta infermiera di Bonney per trattenerla/iu],
 ]
 
 describe('the affiliations and roles of the characters Egghead’s groups touch', () => {
@@ -830,10 +912,7 @@ describe('the affiliations and roles of the characters Egghead’s groups touch'
   )
 
   it.each(CORRECTED)('write in %s “%s”', (id, said, gone) => {
-    const texts = textsOf(id)
-
-    expect(texts).toContain(said)
-    expect(texts).not.toContain(gone)
+    expect(correctionIn(textsOf(id), said, gone)).toStrictEqual(CORRECT)
   })
 
   it('call no Knight of God by the older Italian name', () => {
@@ -845,6 +924,25 @@ describe('the affiliations and roles of the characters Egghead’s groups touch'
 
     expect(summary).toStrictEqual({ en: english, it: italian })
   })
+
+  it.each(CARDS)(
+    'write $id’s card on $on whole at $at',
+    ({ at, id, on, summary, type }) => {
+      for (const unit of FACTION_UNITS) {
+        const cards = archive.latestOf(
+          readerOf(archive, unit, at[unit]),
+          recordIn(archive, id),
+          'relationships',
+        )
+
+        expect(cards?.find(({ character }) => character === on)).toStrictEqual({
+          character: on,
+          summary,
+          type,
+        })
+      }
+    },
+  )
 
   it.each(hiddenCases(HIDDEN))(
     'keep $said out of $id’s lines and groups until $unit $gate',

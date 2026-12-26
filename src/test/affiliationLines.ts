@@ -91,14 +91,23 @@ export function lineCases(timelines: LineTimeline[]): LineCase[] {
   )
 }
 
-/** Each hidden line, once in each medium that tells it. */
+/**
+ * Each hidden line, once in each medium that tells it, whatever the case it is
+ * written in.
+ */
 export function hiddenCases(hidden: Hidden[]): HiddenCase[] {
-  return hidden.flatMap(([id, episode, chapter, said]) => [
-    ...(episode === null ?
-      []
-    : [{ gate: episode, id, said, unit: 'episode' as const }]),
-    { gate: chapter, id, said, unit: 'chapter' as const },
-  ])
+  return hidden.flatMap(([id, episode, chapter, said]) => {
+    if (!said.ignoreCase) {
+      throw new Error(`${String(said)} misses the same words in another case`)
+    }
+
+    return [
+      ...(episode === null ?
+        []
+      : [{ gate: episode, id, said, unit: 'episode' as const }]),
+      { gate: chapter, id, said, unit: 'chapter' as const },
+    ]
+  })
 }
 
 /** One field of a character, as a reader at a count reads it. */
@@ -134,6 +143,29 @@ export function linesOf(id: string, unit: FactionUnit, count: number): string {
     archive.latestOf(reader, record, 'epithet'),
     groups,
   ])
+}
+
+/** What a text says of a correction: its new words, its old ones. */
+export interface Correction {
+  now: boolean
+  old: boolean
+}
+
+export const CORRECT: Correction = { now: true, old: false }
+
+/**
+ * Whether a corrected text says its new words, and whether it still says the
+ * old ones anywhere, whatever their case: a banned phrase can open a sentence.
+ */
+export function correctionIn(
+  text: string | undefined,
+  now: string,
+  gone: string,
+): Correction {
+  return {
+    now: text?.includes(now) ?? false,
+    old: text?.toLowerCase().includes(gone.toLowerCase()) ?? false,
+  }
 }
 
 /** Everything the archive writes of a record, whatever the bookmark. */

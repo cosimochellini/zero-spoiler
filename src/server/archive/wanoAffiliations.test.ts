@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest'
 
 import {
+  CORRECT,
+  correctionIn,
   END,
   type Hidden,
   hiddenCases,
@@ -1343,38 +1345,38 @@ const SUMMARIES = [
  * reveals it, and do say from there on: a second name, a master, a family.
  */
 const HIDDEN: Hidden[] = [
-  ['kyoshiro', 976, 973, /Denjiro/u],
-  ['denjiro', 976, 973, /Kyoshiro/u],
-  ['komurasaki', 935, 938, /Hiyori|Kozuki/u],
-  ['kozuki-hiyori', 935, 938, /Komurasaki/u],
-  ['tenguyama-hitetsu', 1080, 1053, /Sukiyaki|Kozuki/u],
-  ['kozuki-sukiyaki', 1080, 1053, /Hitetsu|Amigasa/u],
-  ['kanjuro', 977, 974, /Orochi|Kurozumi/u],
-  ['x-drake', 957, 956, /SWORD/u],
-  ['momonosuke', 768, 817, /Kozuki/u],
-  ['yamato', 1007, 994, /Alliance|Alleanza/u],
-  ['kiku', 909, 919, /Kin’emon/u],
-  ['kiku', 910, 920, /Kozuki|Samurai/u],
-  ['kiku', 936, 939, /Scabbard|Foderi/u],
-  ['ashura-doji', 936, 939, /Scabbard|Foderi/u],
-  ['inuarashi', 768, 817, /Kozuki/u],
-  ['nekomamushi', 768, 817, /Kozuki/u],
-  ['nekomamushi', 936, 939, /Scabbard|Foderi/u],
-  ['shanks', 400, 506, /Roger/u],
-  ['buggy', 400, 506, /Roger/u],
-  ['inuarashi', 772, 820, /Roger|Whitebeard|Barbabianca/u],
-  ['nekomamushi', 772, 820, /Roger|Whitebeard|Barbabianca/u],
-  ['kaido', 958, 957, /Rocks/u],
-  ['charlotte-linlin', 958, 957, /Rocks/u],
-  ['shinobu', 931, 935, /Oniwabanshu|Guardiani/u],
-  ['shinobu', 975, 973, /retainer|service|al servizio/u],
-  ['shimotsuki-yasuie', 965, 953, /Shimotsuki/u],
-  ['ryuma', 1046, 1023, /Shimotsuki/u],
+  ['kyoshiro', 976, 973, /Denjiro/iu],
+  ['denjiro', 976, 973, /Kyoshiro/iu],
+  ['komurasaki', 935, 938, /Hiyori|Kozuki/iu],
+  ['kozuki-hiyori', 935, 938, /Komurasaki/iu],
+  ['tenguyama-hitetsu', 1080, 1053, /Sukiyaki|Kozuki/iu],
+  ['kozuki-sukiyaki', 1080, 1053, /Hitetsu|Amigasa/iu],
+  ['kanjuro', 977, 974, /Orochi|Kurozumi/iu],
+  ['x-drake', 957, 956, /SWORD/iu],
+  ['momonosuke', 768, 817, /Kozuki/iu],
+  ['yamato', 1007, 994, /Alliance|Alleanza/iu],
+  ['kiku', 909, 919, /Kin’emon/iu],
+  ['kiku', 910, 920, /Kozuki|Samurai/iu],
+  ['kiku', 936, 939, /Scabbard|Foderi/iu],
+  ['ashura-doji', 936, 939, /Scabbard|Foderi/iu],
+  ['inuarashi', 768, 817, /Kozuki/iu],
+  ['nekomamushi', 768, 817, /Kozuki/iu],
+  ['nekomamushi', 936, 939, /Scabbard|Foderi/iu],
+  ['shanks', 400, 506, /Roger/iu],
+  ['buggy', 400, 506, /Roger/iu],
+  ['inuarashi', 772, 820, /Roger|Whitebeard|Barbabianca/iu],
+  ['nekomamushi', 772, 820, /Roger|Whitebeard|Barbabianca/iu],
+  ['kaido', 958, 957, /Rocks/iu],
+  ['charlotte-linlin', 958, 957, /Rocks/iu],
+  ['shinobu', 931, 935, /Oniwabanshu|Guardiani/iu],
+  ['shinobu', 975, 973, /retainer|service|al servizio/iu],
+  ['shimotsuki-yasuie', 965, 953, /Shimotsuki/iu],
+  ['ryuma', 1046, 1023, /Shimotsuki/iu],
 ]
 
 /** The ties only the author's letters to readers tell: never here. */
 const NEVER = [
-  ['tama', 'kurozumi-family', /Kurozumi/u],
+  ['tama', 'kurozumi-family', /Kurozumi/iu],
   [
     'roronoa-zoro',
     'shimotsuki-family',
@@ -1394,8 +1396,7 @@ describe('the affiliations and roles of the characters Wano’s groups touch', (
   )
 
   it.each(CORRECTED)('call %s’s group “%s”', (id, said, gone) => {
-    expect(textsOf(id)).toContain(said)
-    expect(textsOf(id)).not.toContain(gone)
+    expect(correctionIn(textsOf(id), said, gone)).toStrictEqual(CORRECT)
   })
 
   it.each(SUMMARIES)('say what %s is', (id, italian, english) => {

@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest'
 
 import {
+  CORRECT,
+  correctionIn,
   END,
   type Hidden,
   hiddenCases,
@@ -841,10 +843,7 @@ describe('the affiliations and roles of the characters Elbaph’s groups touch',
   )
 
   it.each(CORRECTED)('write in %s “%s”', (id, said, gone) => {
-    const texts = textsOf(id)
-
-    expect(texts).toContain(said)
-    expect(texts.toLowerCase()).not.toContain(gone.toLowerCase())
+    expect(correctionIn(textsOf(id), said, gone)).toStrictEqual(CORRECT)
   })
 
   it('call the school, the Blade and Gaban by the Italian names alone', () => {

@@ -344,8 +344,8 @@ export const egghead: OnePieceSaga = {
       revealedAtChapter: 1080,
       name: { it: 'Kujaku', en: 'Kujaku' },
       summary: {
-        it: 'Contrammiraglio dello SWORD e nipote di Tsuru, con un vestito rosa e un cappello a campana, che frusta gli edifici di Hachinosu finché non si spostano dove dice lei.',
-        en: 'A SWORD rear admiral and granddaughter of Tsuru, in a pink dress and a cloche hat, who whips the buildings of Hachinosu until they move where she tells them.',
+        it: 'Contrammiraglio della Marina, membro dello SWORD e nipote di Tsuru, con un vestito rosa e un cappello a campana, che frusta gli edifici di Hachinosu finché non si spostano dove dice lei.',
+        en: 'A Marine rear admiral, member of SWORD and granddaughter of Tsuru, in a pink dress and a cloche hat, who whips the buildings of Hachinosu until they move where she tells them.',
       },
       visual: { art: 'kujaku', tint: 'flamingo' },
     },
@@ -1461,7 +1461,7 @@ export const egghead: OnePieceSaga = {
     'kujaku': {
       relationships: eggheadRelationships.kujaku,
       chronicle: eggheadChronicles.kujaku,
-      role: { it: 'Contrammiraglio dello SWORD', en: 'SWORD rear admiral' },
+      role: { it: 'Contrammiraglio della Marina', en: 'Marine rear admiral' },
       log: {
         it: 'È contrammiraglio al Quartier Generale della Marina, fa parte dello SWORD ed è la nipote di Tsuru. Sbarca a Hachinosu con un vestito rosa e un cappello a campana, il cappotto della Marina sulle spalle e una frusta in mano. Tutto ciò che frusta le obbedisce, edifici compresi.',
         en: 'She is a rear admiral at Marine Headquarters, a member of SWORD and the granddaughter of Tsuru. She comes ashore on Hachinosu in a pink dress and a cloche hat, a Marine coat over her shoulders and a whip in her hand. Whatever she whips obeys her, buildings included.',
@@ -1473,8 +1473,8 @@ export const egghead: OnePieceSaga = {
           chapter: 1080,
           factions: ['marines', 'sword'],
           value: {
-            it: 'Marina, contrammiraglio dello SWORD',
-            en: 'Marines, SWORD rear admiral',
+            it: 'Marina, contrammiraglio, membro dello SWORD',
+            en: 'Marines, rear admiral, member of SWORD',
           },
         },
       ],
