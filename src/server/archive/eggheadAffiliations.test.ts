@@ -183,6 +183,18 @@ const TIMELINES: LineTimeline[] = [
     ],
   ],
   [
+    'kujaku',
+    'affiliation',
+    [
+      [
+        1113,
+        1080,
+        'Marina, contrammiraglio, membro dello SWORD',
+        'Marines, rear admiral, member of SWORD',
+      ],
+    ],
+  ],
+  [
     'doll',
     'affiliation',
     [

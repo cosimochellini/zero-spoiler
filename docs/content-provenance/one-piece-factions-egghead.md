@@ -302,7 +302,8 @@ stands on Cipher Pol 8.
   after his death.
 - Bulldog and Conney were "former" while they reign.
 - Bonney was on Egghead for good.
-- Hibari's and Prince Grus's lines say "member of SWORD", as Helmeppo's does.
+- Hibari's, Prince Grus's and Kujaku's lines say "member of SWORD", as
+  Helmeppo's does.
 - Conney's story no longer calls her and Bulldog former royals.
 - Shaka's and Pythagoras's lines said "Destroyed" between 1110 / 1077 and 1155 /
   1125: their status says it.

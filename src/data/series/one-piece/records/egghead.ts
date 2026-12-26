@@ -1468,8 +1468,8 @@ export const egghead: OnePieceSaga = {
           chapter: 1080,
           factions: ['marines', 'sword'],
           value: {
-            it: 'Marina, contrammiraglio dello SWORD',
-            en: 'Marines, SWORD rear admiral',
+            it: 'Marina, contrammiraglio, membro dello SWORD',
+            en: 'Marines, rear admiral, member of SWORD',
           },
         },
       ],
