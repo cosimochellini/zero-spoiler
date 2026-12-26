@@ -772,6 +772,16 @@ export const skypiea: OnePieceSaga = {
             en: 'Donquixote Pirates; former captain of the Bellamy Pirates',
           },
         },
+        // The crew ends: ch 793 / ep 736 (#2008).
+        {
+          episode: 736,
+          chapter: 793,
+          factions: ['independent'],
+          value: {
+            it: 'Ex membro dei Pirati di Donquijote ed ex capitano dei Pirati di Bellamy',
+            en: 'Former member of the Donquixote Pirates and former captain of the Bellamy Pirates',
+          },
+        },
         // He takes a piece of Luffy’s Vivre Card and goes his own way.
         {
           episode: 746,
@@ -1285,8 +1295,8 @@ export const skypiea: OnePieceSaga = {
           chapter: 793,
           factions: ['warlords'],
           value: {
-            it: 'Flotta dei Sette; un tempo capitano dei Pirati di Donquijote, re di Dressrosa e Nobile Mondiale',
-            en: 'Seven Warlords; once captain of the Donquixote Pirates, king of Dressrosa and World Noble',
+            it: 'Flotta dei Sette; un tempo capitano dei Pirati di Donquijote, re di Dressrosa e Nobile Mondiale, in arresto',
+            en: 'Seven Warlords; once captain of the Donquixote Pirates, king of Dressrosa and World Noble, under arrest',
           },
         },
         // Stripped of the title and chained in a Marine cell: 746 (chapter

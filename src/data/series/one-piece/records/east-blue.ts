@@ -1,4 +1,4 @@
-import { allied, reopened } from '~/data/series/one-piece/steps'
+import { allied, inAlliance, reopened } from '~/data/series/one-piece/steps'
 import type { LocalizedText } from '~/data/types'
 
 import { eastBlueChronicles } from './east-blue.chronicle'
@@ -2648,17 +2648,29 @@ export const eastBlue: OnePieceSaga = {
             en: 'Straw Hat Pirates; born a Vinsmoke, disowned by his father',
           },
         },
-        // Away on Whole Cake Island when it is made: counted in it from the
-        // raid, where its members show themselves, ch 987 / ep 996.
-        ...allied({
-          episode: 996,
-          chapter: 987,
+        // Away on Whole Cake Island when it is made: he is in its plan in
+        // Wano, ch 921 / ep 911.
+        inAlliance(
+          {
+            episode: 911,
+            chapter: 921,
+            factions: ['straw-hat-pirates'],
+            value: STRAW_HATS,
+          },
+          {
+            it: 'nato Vinsmoke, rinnegato dal padre',
+            en: 'born a Vinsmoke, disowned by his father',
+          },
+        ),
+        {
+          episode: 1083,
+          chapter: 1056,
           factions: ['straw-hat-pirates'],
           value: {
             it: 'Pirati di Cappello di Paglia; nato Vinsmoke, rinnegato dal padre',
             en: 'Straw Hat Pirates; born a Vinsmoke, disowned by his father',
           },
-        }),
+        },
       ],
       origin: [
         {

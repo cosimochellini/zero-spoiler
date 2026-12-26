@@ -67,6 +67,10 @@ const RECRUIT: Line = [
   'Pirati di Donquijote; ex capitano dei Pirati di Bellamy',
   'Donquixote Pirates; former captain of the Bellamy Pirates',
 ]
+const FREED_RECRUIT: Line = [
+  'Ex membro dei Pirati di Donquijote ed ex capitano dei Pirati di Bellamy',
+  'Former member of the Donquixote Pirates and former captain of the Bellamy Pirates',
+]
 const ALONE: Line = [
   'Per conto suo; ex membro dei Pirati di Donquijote',
   'On his own; former member of the Donquixote Pirates',
@@ -111,7 +115,14 @@ const AFFILIATIONS: Step[] = [
     to: GLADIATOR,
   },
   { id: 'bellamy', episode: 635, chapter: 706, from: GLADIATOR, to: RECRUIT },
-  { id: 'bellamy', episode: 746, chapter: 801, from: RECRUIT, to: ALONE },
+  {
+    id: 'bellamy',
+    episode: 736,
+    chapter: 793,
+    from: RECRUIT,
+    to: FREED_RECRUIT,
+  },
+  { id: 'bellamy', episode: 746, chapter: 801, from: FREED_RECRUIT, to: ALONE },
   {
     id: 'bellamy',
     chapter: 915,

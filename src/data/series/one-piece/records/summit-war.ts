@@ -1,4 +1,4 @@
-import { allied, reopened } from '~/data/series/one-piece/steps'
+import { allied, inAlliance, reopened } from '~/data/series/one-piece/steps'
 import type { Origin } from '~/data/types'
 
 import { dressrosaChronicles } from './dressrosa.chronicle'
@@ -1190,15 +1190,30 @@ export const summitWar: OnePieceSaga = {
             en: 'Former Warlord; Heart Pirates; as a boy he got away from the Donquixote Pirates',
           },
         },
-        ...allied({
-          episode: 772,
-          chapter: 820,
+        inAlliance(
+          {
+            episode: 772,
+            chapter: 820,
+            factions: ['heart-pirates'],
+            value: {
+              it: 'Ex membro della Flotta dei Sette; Pirati Heart',
+              en: 'Former Warlord; Heart Pirates',
+            },
+          },
+          {
+            it: 'da bambino è scappato dai Pirati di Donquijote',
+            en: 'as a boy he got away from the Donquixote Pirates',
+          },
+        ),
+        {
+          episode: 1083,
+          chapter: 1056,
           factions: ['heart-pirates'],
           value: {
             it: 'Ex membro della Flotta dei Sette; Pirati Heart; da bambino è scappato dai Pirati di Donquijote',
             en: 'Former Warlord; Heart Pirates; as a boy he got away from the Donquixote Pirates',
           },
-        }),
+        },
       ],
       origin: [
         {

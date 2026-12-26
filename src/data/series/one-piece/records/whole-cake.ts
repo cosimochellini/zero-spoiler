@@ -131,8 +131,8 @@ interface DukeOfMokomo {
 }
 
 const ABOARD_BOTH_SHIPS = {
-  it: '; un tempo sulle navi di Barbabianca e di Roger',
-  en: '; once aboard Whitebeard’s and Roger’s ships',
+  it: 'un tempo sulle navi di Barbabianca e di Roger',
+  en: 'once aboard Whitebeard’s and Roger’s ships',
 }
 
 const SCABBARDS: OnePieceFactions = ['nine-red-scabbards', 'kozuki-family']
@@ -147,8 +147,8 @@ function dukeAmongScabbards(
   duke: LocalizedText,
 ): OnePieceAffiliation[] {
   const value = {
-    it: `${RED_SCABBARDS.it}; ${duke.it}${ABOARD_BOTH_SHIPS.it}`,
-    en: `${RED_SCABBARDS.en}; ${duke.en}${ABOARD_BOTH_SHIPS.en}`,
+    it: `${RED_SCABBARDS.it}; ${duke.it}`,
+    en: `${RED_SCABBARDS.en}; ${duke.en}`,
   }
   const factions: OnePieceFactions = [...SCABBARDS, ...country]
 
@@ -170,7 +170,7 @@ function dukeAmongScabbards(
   ]
 
   return [
-    ...within.map((step) => inAlliance(step)),
+    ...within.map((step) => inAlliance(step, ABOARD_BOTH_SHIPS)),
     // He leaves the country to Carrot and stays in Wano to serve Momonosuke,
     // ch 1056 / ep 1083.
     {
@@ -178,8 +178,8 @@ function dukeAmongScabbards(
       chapter: 1056,
       factions: SCABBARDS,
       value: {
-        it: `${RED_SCABBARDS.it}; a Wano con Momonosuke${ABOARD_BOTH_SHIPS.it}`,
-        en: `${RED_SCABBARDS.en}; in Wano with Momonosuke${ABOARD_BOTH_SHIPS.en}`,
+        it: `${RED_SCABBARDS.it}; a Wano con Momonosuke; ${ABOARD_BOTH_SHIPS.it}`,
+        en: `${RED_SCABBARDS.en}; in Wano with Momonosuke; ${ABOARD_BOTH_SHIPS.en}`,
       },
     },
   ]
@@ -214,16 +214,16 @@ function dukeOfMokomo({
       value: retainer,
     },
     // He tells of the two ships in chapter 820, episode 772 (#2017).
-    inAlliance({
-      episode: 772,
-      chapter: 820,
-      factions: ['kozuki-family', ...country],
-      formerFactions: ['whitebeard-pirates', 'roger-pirates'],
-      value: {
-        it: `${retainer.it}${ABOARD_BOTH_SHIPS.it}`,
-        en: `${retainer.en}${ABOARD_BOTH_SHIPS.en}`,
+    inAlliance(
+      {
+        episode: 772,
+        chapter: 820,
+        factions: ['kozuki-family', ...country],
+        formerFactions: ['whitebeard-pirates', 'roger-pirates'],
+        value: retainer,
       },
-    }),
+      ABOARD_BOTH_SHIPS,
+    ),
     ...dukeAmongScabbards(country, duke),
   ]
 }
@@ -1355,15 +1355,21 @@ export const wholeCake: OnePieceSaga = {
           },
         }),
         // Tamago meets him again and names the old crew.
-        inAlliance({
-          episode: 816,
-          chapter: 849,
-          factions: ['mokomo-dukedom', 'whale-forest-guardians'],
-          value: {
-            it: 'Ducato di Mokomo, capitano dei Guardiani; un tempo capitano dei Pirati Nox',
-            en: 'Mokomo Dukedom, Guardians captain; once captain of the Nox Pirates',
+        inAlliance(
+          {
+            episode: 816,
+            chapter: 849,
+            factions: ['mokomo-dukedom', 'whale-forest-guardians'],
+            value: {
+              it: 'Ducato di Mokomo, capitano dei Guardiani',
+              en: 'Mokomo Dukedom, Guardians captain',
+            },
           },
-        }),
+          {
+            it: 'un tempo capitano dei Pirati Nox',
+            en: 'once captain of the Nox Pirates',
+          },
+        ),
       ],
       origin: [{ episode: 757, chapter: 810, place: 'zou', value: ZOU }],
       bounty: [{ episode: 816, value: 382_000_000 }],
@@ -1434,8 +1440,8 @@ export const wholeCake: OnePieceSaga = {
             chapter: 820,
             factions: ['kozuki-family'],
             value: {
-              it: 'Ninja di Wano al servizio della famiglia Kozuki, nascosto a Zo',
-              en: 'Ninja of Wano, retainer of the Kozuki family, in hiding on Zou',
+              it: 'Ninja di Wano al servizio della famiglia Kozuki',
+              en: 'Ninja of Wano, retainer of the Kozuki family',
             },
           },
           {

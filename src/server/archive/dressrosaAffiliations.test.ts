@@ -102,8 +102,8 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       [
         736,
         793,
-        'Flotta dei Sette; un tempo capitano dei Pirati di Donquijote, re di Dressrosa e Nobile Mondiale',
-        'Seven Warlords; once captain of the Donquixote Pirates, king of Dressrosa and World Noble',
+        'Flotta dei Sette; un tempo capitano dei Pirati di Donquijote, re di Dressrosa e Nobile Mondiale, in arresto',
+        'Seven Warlords; once captain of the Donquixote Pirates, king of Dressrosa and World Noble, under arrest',
       ],
       [
         746,
@@ -321,6 +321,24 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
         817,
         'Kozuki Momonosuke, erede di Wano',
         'Kozuki Momonosuke, heir of Wano',
+      ],
+      [
+        772,
+        820,
+        'Kozuki Momonosuke, erede di Wano; Alleanza ninja-pirati-visoni-samurai',
+        'Kozuki Momonosuke, heir of Wano; Ninja-Pirate-Mink-Samurai Alliance',
+      ],
+      [
+        1078,
+        1051,
+        'Kozuki Momonosuke, shogun di Wano; Alleanza ninja-pirati-visoni-samurai',
+        'Kozuki Momonosuke, shogun of Wano; Ninja-Pirate-Mink-Samurai Alliance',
+      ],
+      [
+        1083,
+        1056,
+        'Kozuki Momonosuke, shogun di Wano',
+        'Kozuki Momonosuke, shogun of Wano',
       ],
     ],
   ],

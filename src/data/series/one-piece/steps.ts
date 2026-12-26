@@ -27,14 +27,28 @@ export const onceMercenary = (
 /** Law calls the alliance over as he and Luffy part: ch 1056 / ep 1083. */
 const ALLIANCE_ENDS = { episode: 1083, chapter: 1056 }
 
-/** A step inside the Ninja-Pirate-Mink-Samurai Alliance, beside its groups. */
-export const inAlliance = (step: OnePieceAffiliation): OnePieceAffiliation => ({
+const ALLIANCE = {
+  it: 'Alleanza ninja-pirati-visoni-samurai',
+  en: 'Ninja-Pirate-Mink-Samurai Alliance',
+}
+
+/** A line of several clauses, in their order. */
+const joined = (...clauses: LocalizedText[]): LocalizedText => ({
+  it: clauses.map(({ it }) => it).join('; '),
+  en: clauses.map(({ en }) => en).join('; '),
+})
+
+/**
+ * A step inside the Ninja-Pirate-Mink-Samurai Alliance, beside its groups. A
+ * clause on the past goes last, after the alliance.
+ */
+export const inAlliance = (
+  step: OnePieceAffiliation,
+  ...past: LocalizedText[]
+): OnePieceAffiliation => ({
   ...step,
   factions: [...(step.factions ?? []), 'ninja-pirate-mink-samurai-alliance'],
-  value: {
-    it: `${step.value.it}; Alleanza ninja-pirati-visoni-samurai`,
-    en: `${step.value.en}; Ninja-Pirate-Mink-Samurai Alliance`,
-  },
+  value: joined(step.value, ALLIANCE, ...past),
 })
 
 /** The steps of who stays in it to its end, and the last one's line after. */

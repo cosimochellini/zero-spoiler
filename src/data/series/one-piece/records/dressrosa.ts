@@ -82,10 +82,38 @@ const DIAMANTE_ARMY = {
 // 652 (chapter 722), and the three armies and who serves in each are laid out
 // at 664 (chapter 732). A member filed before then has a plain role, and the
 // rank is a dated affiliation (#225, #277).
-const DONQUIXOTE_MEMBER_ROLE = {
-  it: 'Membro della famiglia Donquijote',
-  en: 'Member of the Donquixote family',
+interface Opening {
+  chapter: number
+  episode: number
 }
+
+interface RoleStep extends Opening {
+  value: LocalizedText
+}
+
+/** A role in the Donquixote crew, over with it: ch 793 / ep 736 (#2008). */
+const untilCrewEnds = (
+  opens: Opening,
+  role: LocalizedText,
+  former: LocalizedText,
+): RoleStep[] => [
+  { ...opens, value: role },
+  { episode: 736, chapter: 793, value: former },
+]
+
+/** The role of its officers, from the gate of their own record. */
+const donquixoteOfficer = (episode: number, chapter: number): RoleStep[] =>
+  untilCrewEnds(
+    { episode, chapter },
+    {
+      it: 'Membro della famiglia Donquijote',
+      en: 'Member of the Donquixote family',
+    },
+    {
+      it: 'Ex membro della famiglia Donquijote',
+      en: 'Former member of the Donquixote family',
+    },
+  )
 
 const DONQUIXOTE_PIRATES = {
   it: 'Pirati di Donquijote',
@@ -1504,15 +1532,27 @@ export const dressrosa: OnePieceSaga = {
             en: 'Kozuki Momonosuke, heir of Wano',
           },
         },
-        ...allied({
-          episode: 772,
-          chapter: 820,
-          factions: ['kozuki-family'],
-          value: {
-            it: 'Kozuki Momonosuke, erede di Wano',
-            en: 'Kozuki Momonosuke, heir of Wano',
+        ...allied(
+          {
+            episode: 772,
+            chapter: 820,
+            factions: ['kozuki-family'],
+            value: {
+              it: 'Kozuki Momonosuke, erede di Wano',
+              en: 'Kozuki Momonosuke, heir of Wano',
+            },
           },
-        }),
+          // He tells Wano that he is its shogun: ch 1051 / ep 1078.
+          {
+            episode: 1078,
+            chapter: 1051,
+            factions: ['kozuki-family'],
+            value: {
+              it: 'Kozuki Momonosuke, shogun di Wano',
+              en: 'Kozuki Momonosuke, shogun of Wano',
+            },
+          },
+        ),
       ],
       origin: [{ episode: 620, value: WANO }],
       devilFruit: [{ episode: 611, value: ['artificial-dragon-dragon-fruit'] }],
@@ -1586,10 +1626,17 @@ export const dressrosa: OnePieceSaga = {
     },
     'buffalo': {
       relationships: dressrosaRelationships.buffalo,
-      role: {
-        it: 'Combattente dei Pirati di Donquijote',
-        en: 'Donquixote Pirates combatant',
-      },
+      role: untilCrewEnds(
+        { episode: 618, chapter: 692 },
+        {
+          it: 'Combattente dei Pirati di Donquijote',
+          en: 'Donquixote Pirates combatant',
+        },
+        {
+          it: 'Ex combattente dei Pirati di Donquijote',
+          en: 'Former Donquixote Pirates combatant',
+        },
+      ),
       log: {
         it: 'Porta in volo Baby 5 fino all’isola girando su sé stesso come un’elica, e chiude quasi ogni frase con lo stesso intercalare. Le dice che deve imparare a dire di no, e un attimo dopo le chiede dei soldi in prestito. Girando solleva un vento abbastanza forte da spazzare via parte del gas sull’isola.',
         en: 'He flies Baby 5 to the island by spinning like a propeller, and ends almost every sentence with the same verbal tic. He tells her she has to learn to say no, then asks to borrow money from her in the same breath. His spinning raises a wind strong enough to blow back the gas over the island.',
@@ -1854,7 +1901,7 @@ export const dressrosa: OnePieceSaga = {
     'trebol': {
       relationships: dressrosaRelationships.trebol,
       chronicle: dressrosaChronicles.trebol,
-      role: DONQUIXOTE_MEMBER_ROLE,
+      role: donquixoteOfficer(629, 700),
       log: {
         it: 'Baby 5 lo trova in cima a una torre, a ridere del panico di sotto, e deve ricordargli di non starle addosso. Lui le chiede del suo ultimo fidanzato, le propone di sposarlo, poi dice che scherzava. Cola giù dal soffitto per portare al suo capo la scatola che gli ha chiesto, e anche Do Flamingo deve dirgli di stare a distanza.',
         en: 'Baby 5 finds him at the top of a tower, laughing at the panic below, and has to remind him about personal space. He asks about her latest fiancé, proposes to her, then says he is joking. He drips down from the ceiling to bring his boss the box he asked for, and Doflamingo too has to tell him to keep his distance.',
@@ -2502,7 +2549,7 @@ export const dressrosa: OnePieceSaga = {
     'sugar': {
       relationships: dressrosaRelationships.sugar,
       chronicle: dressrosaChronicles.sugar,
-      role: DONQUIXOTE_MEMBER_ROLE,
+      role: donquixoteOfficer(663, 731),
       log: {
         it: 'Siede accanto a Do Flamingo fuori dal palazzo e mangia acini d’uva dalle dita mentre Baby 5 lo attacca. Quando lui lascia il palazzo, va a cercarlo e dice a Lao G che la sua stanza è vuota e la finestra spalancata.',
         en: 'She sits beside Doflamingo outside the palace and eats grapes off her fingers while Baby 5 attacks him. When he leaves the palace, she goes looking for him and tells Lao G that his room is empty and the window wide open.',
@@ -2543,7 +2590,7 @@ export const dressrosa: OnePieceSaga = {
     'diamante': {
       relationships: dressrosaRelationships.diamante,
       chronicle: dressrosaChronicles.diamante,
-      role: DONQUIXOTE_MEMBER_ROLE,
+      role: donquixoteOfficer(632, 702),
       log: {
         it: 'Do Flamingo gli lascia in custodia il frutto del diavolo che è il premio del torneo del colosseo. Quando il torneo va in onda, l’annunciatore lo presenta per ultimo, dopo altri quattro membri della famiglia, come l’eroe del colosseo.',
         en: 'Doflamingo leaves in his keeping the devil fruit that is the prize of the colosseum tournament. When the tournament is broadcast, the announcer presents him last, after four other members of the family, as the hero of the colosseum.',
@@ -2597,7 +2644,7 @@ export const dressrosa: OnePieceSaga = {
     'pica': {
       relationships: dressrosaRelationships.pica,
       chronicle: dressrosaChronicles.pica,
-      role: DONQUIXOTE_MEMBER_ROLE,
+      role: donquixoteOfficer(652, 722),
       log: {
         it: 'Siede a palazzo con Diamante e Trebol mentre Do Flamingo affida a Diamante il premio del colosseo. I seggi dei membri più vicini della famiglia sono segnati con i semi delle carte, e il suo è quello di picche. Resta nell’ombra e non dice niente.',
         en: 'He sits in the palace with Diamante and Trebol while Doflamingo leaves the colosseum’s prize with Diamante. The seats of the family’s closest members are marked with card suits, and his is the spade. He stays in shadow and says nothing.',
@@ -2634,10 +2681,17 @@ export const dressrosa: OnePieceSaga = {
     },
     'senor-pink': {
       relationships: dressrosaRelationships['senor-pink'],
-      role: {
-        it: 'Gangster della famiglia Donquijote',
-        en: 'Gangster of the Donquixote family',
-      },
+      role: untilCrewEnds(
+        { episode: 635, chapter: 711 },
+        {
+          it: 'Gangster della famiglia Donquijote',
+          en: 'Gangster of the Donquixote family',
+        },
+        {
+          it: 'Ex gangster della famiglia Donquijote',
+          en: 'Former gangster of the Donquixote family',
+        },
+      ),
       log: {
         it: 'Porta una cuffietta rosa, occhiali da aviatore, una sciarpa a pois e un bavaglino, con il ciuccio in bocca. Quando il colosseo trasmette il torneo, è il primo membro della famiglia a essere presentato, prima di Diamante.',
         en: 'He wears a pink bonnet, aviator sunglasses, a polka-dot scarf and a bib, with a dummy in his mouth. When the colosseum broadcasts the tournament, he is the first member of the family it presents, before Diamante.',
@@ -2674,7 +2728,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'dellinger': {
       relationships: dressrosaRelationships.dellinger,
-      role: DONQUIXOTE_MEMBER_ROLE,
+      role: donquixoteOfficer(635, 711),
       log: {
         it: 'Quando il colosseo apre il torneo, l’annunciatore lo presenta sullo schermo come uno dei quattro membri della famiglia Donquijote che affronteranno il vincitore di ogni blocco, dopo Senor Pink e prima di Lao G. Sullo schermo porta un berretto bianco con un corno per lato.',
         en: 'When the colosseum opens the tournament, the announcer presents him on the screen as one of the four members of the Donquixote family who will face the winner of each block, after Señor Pink and before Lao G. On the screen he wears a white cap with a horn on each side.',
@@ -2711,7 +2765,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'lao-g': {
       relationships: dressrosaRelationships['lao-g'],
-      role: DONQUIXOTE_MEMBER_ROLE,
+      role: donquixoteOfficer(635, 711),
       log: {
         it: 'A palazzo gioca a carte con altri della famiglia. Quando Do Flamingo non si trova, pensa alla stanza al quarto piano, poi dice che è uscito di nuovo da solo. Quando i giornali riportano che Do Flamingo ha lasciato la Flotta dei Sette, risponde che la famiglia farà ciò che decide il suo capo. Al colosseo lo schermo lo presenta tra i combattenti della famiglia nel torneo, dopo Dellinger e prima di Machvise.',
         en: 'At the palace he plays cards with others of the family. When Doflamingo cannot be found, he guesses the room on the fourth floor, then says he has gone out on his own again. When the papers report that Doflamingo has quit the Seven Warlords, he answers that the family does as the Young Master decides. At the colosseum the screen presents him among the family’s fighters in the tournament, after Dellinger and before Machvise.',
@@ -2748,7 +2802,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'machvise': {
       relationships: dressrosaRelationships.machvise,
-      role: DONQUIXOTE_MEMBER_ROLE,
+      role: donquixoteOfficer(635, 711),
       log: {
         it: 'È a palazzo alle spalle di Do Flamingo quando Baby 5 lo attacca, e le dice di calmarsi. Quando Do Flamingo annuncia di aver lasciato la Flotta dei Sette, dice che se la Marina viene ad attaccare vuole combattere anche lui. Al torneo del colosseo l’annunciatore lo presenta sullo schermo come uno dei quattro membri della famiglia che affronteranno il vincitore di ogni blocco.',
         en: 'He is at the palace behind Doflamingo when Baby 5 attacks him, and tells her to calm down. When Doflamingo announces he has left the Seven Warlords, he says that if the Navy comes to attack, he wants to fight too. At the colosseum tournament the announcer presents him on the screen as one of the four members of the family the winner of each block will face.',
@@ -2785,7 +2839,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'jora': {
       relationships: dressrosaRelationships.jora,
-      role: DONQUIXOTE_MEMBER_ROLE,
+      role: donquixoteOfficer(644, 714),
       log: {
         it: 'Gioca a carte con Lao G a palazzo. Quando Trebol chiede per scherzo a Baby 5 di sposarlo e lei si domanda se lui abbia davvero bisogno di lei, lei e Lao G le dicono di lasciar perdere.',
         en: 'She plays cards with Lao G at the palace. When Trebol proposes to Baby 5 as a joke and she wonders whether he really needs her, she and Lao G tell her to leave it alone.',
@@ -2879,7 +2933,7 @@ export const dressrosa: OnePieceSaga = {
     },
     'gladius': {
       relationships: dressrosaRelationships.gladius,
-      role: DONQUIXOTE_MEMBER_ROLE,
+      role: donquixoteOfficer(653, 723),
       log: {
         it: 'Porta un lungo cappotto nero con le borchie dorate, gli occhialoni e una maschera bianca sulla metà inferiore del viso. Quando Baby 5 attacca Do Flamingo fuori dal palazzo, le spara per calmarla.',
         en: 'He wears a long black coat studded with gold, goggles and a white mask over the lower half of his face. When Baby 5 attacks Doflamingo outside the palace, he shoots her to calm her down.',
@@ -3872,10 +3926,17 @@ export const dressrosa: OnePieceSaga = {
     'kyuin': {
       relationships: dressrosaRelationships.kyuin,
       chronicle: dressrosaChronicles.kyuin,
-      role: {
-        it: 'Direttrice della fabbrica di Smile',
-        en: 'SMILE Factory manager',
-      },
+      role: untilCrewEnds(
+        { episode: 692, chapter: 755 },
+        {
+          it: 'Direttrice della fabbrica di Smile',
+          en: 'SMILE Factory manager',
+        },
+        {
+          it: 'Ex direttrice della fabbrica di Smile',
+          en: 'Former SMILE Factory manager',
+        },
+      ),
       log: {
         it: 'È la direttrice della fabbrica di Smile, e dice ai piccoli operai che sono nati per essere soltanto schiavi. Quando si ribellano e cercano di aprire la porta della fabbrica, li ferma con un aspirapolvere e ne risucchia diversi. Non ha intenzione di lasciarli andare.',
         en: 'She is the manager of the SMILE Factory, and she tells the little workers they were born to be nothing but slaves. When they rise and try to open the factory door, she stops them with a vacuum machine and sucks several of them up. She does not intend to let them go.',
@@ -3894,6 +3955,7 @@ export const dressrosa: OnePieceSaga = {
         {
           episode: 736,
           chapter: 793,
+          factions: ['independent'],
           value: {
             it: 'Un tempo direttrice della fabbrica di Smile per i Pirati di Donquijote',
             en: 'Once manager of the SMILE Factory for the Donquixote Pirates',

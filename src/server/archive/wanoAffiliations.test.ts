@@ -202,8 +202,8 @@ const TIMELINES: LineTimeline[] = [
       [
         772,
         820,
-        'Ninja di Wano al servizio della famiglia Kozuki, nascosto a Zo; Alleanza ninja-pirati-visoni-samurai',
-        'Ninja of Wano, retainer of the Kozuki family, in hiding on Zou; Ninja-Pirate-Mink-Samurai Alliance',
+        'Ninja di Wano al servizio della famiglia Kozuki; Alleanza ninja-pirati-visoni-samurai',
+        'Ninja of Wano, retainer of the Kozuki family; Ninja-Pirate-Mink-Samurai Alliance',
       ],
       [
         930,
@@ -232,6 +232,12 @@ const TIMELINES: LineTimeline[] = [
       [
         910,
         920,
+        'Samurai di Wano al servizio della famiglia Kozuki',
+        'Samurai of Wano, retainer of the Kozuki family',
+      ],
+      [
+        911,
+        921,
         'Samurai di Wano al servizio della famiglia Kozuki; Alleanza ninja-pirati-visoni-samurai',
         'Samurai of Wano, retainer of the Kozuki family; Ninja-Pirate-Mink-Samurai Alliance',
       ],
@@ -1039,8 +1045,8 @@ const TIMELINES: LineTimeline[] = [
       [
         992,
         984,
-        'Un tempo dei Pirati di Barbabianca e al servizio della famiglia Kozuki; Alleanza ninja-pirati-visoni-samurai',
-        'Once of the Whitebeard Pirates and a retainer of the Kozuki family; Ninja-Pirate-Mink-Samurai Alliance',
+        'Al servizio della famiglia Kozuki; un tempo dei Pirati di Barbabianca; Alleanza ninja-pirati-visoni-samurai',
+        'Retainer of the Kozuki family; once of the Whitebeard Pirates; Ninja-Pirate-Mink-Samurai Alliance',
       ],
     ],
   ],

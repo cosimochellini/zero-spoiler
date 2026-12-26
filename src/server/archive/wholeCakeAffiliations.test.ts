@@ -157,8 +157,8 @@ const TIMELINES: LineTimeline[] = [
       [
         816,
         849,
-        'Ducato di Mokomo, capitano dei Guardiani; un tempo capitano dei Pirati Nox; Alleanza ninja-pirati-visoni-samurai',
-        'Mokomo Dukedom, Guardians captain; once captain of the Nox Pirates; Ninja-Pirate-Mink-Samurai Alliance',
+        'Ducato di Mokomo, capitano dei Guardiani; Alleanza ninja-pirati-visoni-samurai; un tempo capitano dei Pirati Nox',
+        'Mokomo Dukedom, Guardians captain; Ninja-Pirate-Mink-Samurai Alliance; once captain of the Nox Pirates',
       ],
     ],
   ],
@@ -181,14 +181,14 @@ const TIMELINES: LineTimeline[] = [
       [
         772,
         820,
-        'Ducato di Mokomo, sovrano del giorno, con i Moschettieri di Cane-tempesta; al servizio della famiglia Kozuki; un tempo sulle navi di Barbabianca e di Roger; Alleanza ninja-pirati-visoni-samurai',
-        'Mokomo Dukedom, ruler of the day, with the Inuarashi Musketeers; retainer of the Kozuki family; once aboard Whitebeard’s and Roger’s ships; Ninja-Pirate-Mink-Samurai Alliance',
+        'Ducato di Mokomo, sovrano del giorno, con i Moschettieri di Cane-tempesta; al servizio della famiglia Kozuki; Alleanza ninja-pirati-visoni-samurai; un tempo sulle navi di Barbabianca e di Roger',
+        'Mokomo Dukedom, ruler of the day, with the Inuarashi Musketeers; retainer of the Kozuki family; Ninja-Pirate-Mink-Samurai Alliance; once aboard Whitebeard’s and Roger’s ships',
       ],
       [
         936,
         939,
-        'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano del giorno, con i Moschettieri di Cane-tempesta; un tempo sulle navi di Barbabianca e di Roger; Alleanza ninja-pirati-visoni-samurai',
-        'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the day, with the Inuarashi Musketeers; once aboard Whitebeard’s and Roger’s ships; Ninja-Pirate-Mink-Samurai Alliance',
+        'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano del giorno, con i Moschettieri di Cane-tempesta; Alleanza ninja-pirati-visoni-samurai; un tempo sulle navi di Barbabianca e di Roger',
+        'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the day, with the Inuarashi Musketeers; Ninja-Pirate-Mink-Samurai Alliance; once aboard Whitebeard’s and Roger’s ships',
       ],
       [
         1083,
@@ -241,14 +241,14 @@ const TIMELINES: LineTimeline[] = [
       [
         772,
         820,
-        'Ducato di Mokomo, sovrano della notte, alla guida dei Guardiani; al servizio della famiglia Kozuki; un tempo sulle navi di Barbabianca e di Roger; Alleanza ninja-pirati-visoni-samurai',
-        'Mokomo Dukedom, ruler of the night, leading the Guardians; retainer of the Kozuki family; once aboard Whitebeard’s and Roger’s ships; Ninja-Pirate-Mink-Samurai Alliance',
+        'Ducato di Mokomo, sovrano della notte, alla guida dei Guardiani; al servizio della famiglia Kozuki; Alleanza ninja-pirati-visoni-samurai; un tempo sulle navi di Barbabianca e di Roger',
+        'Mokomo Dukedom, ruler of the night, leading the Guardians; retainer of the Kozuki family; Ninja-Pirate-Mink-Samurai Alliance; once aboard Whitebeard’s and Roger’s ships',
       ],
       [
         936,
         939,
-        'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano della notte, alla guida dei Guardiani; un tempo sulle navi di Barbabianca e di Roger; Alleanza ninja-pirati-visoni-samurai',
-        'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the night, leading the Guardians; once aboard Whitebeard’s and Roger’s ships; Ninja-Pirate-Mink-Samurai Alliance',
+        'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano della notte, alla guida dei Guardiani; Alleanza ninja-pirati-visoni-samurai; un tempo sulle navi di Barbabianca e di Roger',
+        'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the night, leading the Guardians; Ninja-Pirate-Mink-Samurai Alliance; once aboard Whitebeard’s and Roger’s ships',
       ],
       [
         1083,

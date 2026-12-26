@@ -848,10 +848,10 @@ export const wano: OnePieceSaga = {
             en: 'Kuri, Wano, a child of Amigasa Village',
           },
         },
-        // She celebrates the victory with “the rest of the alliance”.
+        // Her plan turns Kaido’s Gifters to the raid’s side.
         inAlliance({
-          episode: 1077,
-          chapter: 1050,
+          episode: 1019,
+          chapter: 1004,
           value: {
             it: 'Kuri, Paese di Wano, bambina del villaggio di Amigasa',
             en: 'Kuri, Wano, a child of Amigasa Village',
@@ -931,10 +931,20 @@ export const wano: OnePieceSaga = {
           },
         },
         // Kin’emon tells how Oden’s retainers fled the execution, her among them.
+        {
+          episode: 910,
+          chapter: 920,
+          factions: ['kozuki-family'],
+          value: {
+            it: 'Samurai di Wano al servizio della famiglia Kozuki',
+            en: 'Samurai of Wano, retainer of the Kozuki family',
+          },
+        },
+        // She gets her part in the alliance's plan: ch 921 / ep 911.
         ...allied(
           {
-            episode: 910,
-            chapter: 920,
+            episode: 911,
+            chapter: 921,
             factions: ['kozuki-family'],
             value: {
               it: 'Samurai di Wano al servizio della famiglia Kozuki',
@@ -1956,13 +1966,15 @@ export const wano: OnePieceSaga = {
             en: 'Whitebeard Pirates; once a retainer of the Kozuki family',
           },
         },
-        // Dead before the alliance ends.
+        // He goes back to Wano to fight for the family. Dead before the alliance
+        // ends.
         inAlliance({
           episode: 992,
           chapter: 984,
+          factions: ['kozuki-family'],
           value: {
-            it: 'Un tempo dei Pirati di Barbabianca e al servizio della famiglia Kozuki',
-            en: 'Once of the Whitebeard Pirates and a retainer of the Kozuki family',
+            it: 'Al servizio della famiglia Kozuki; un tempo dei Pirati di Barbabianca',
+            en: 'Retainer of the Kozuki family; once of the Whitebeard Pirates',
           },
         }),
       ],

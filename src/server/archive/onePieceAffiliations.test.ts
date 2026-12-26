@@ -324,16 +324,16 @@ const MOVED: Moved[] = [
   ],
   [
     'sanji',
-    996,
-    987,
+    911,
+    921,
     'Straw Hat Pirates; born a Vinsmoke, disowned by his father',
-    'Straw Hat Pirates; born a Vinsmoke, disowned by his father; Ninja-Pirate-Mink-Samurai Alliance',
+    'Straw Hat Pirates; Ninja-Pirate-Mink-Samurai Alliance; born a Vinsmoke, disowned by his father',
   ],
   [
     'sanji',
     1083,
     1056,
-    'Straw Hat Pirates; born a Vinsmoke, disowned by his father; Ninja-Pirate-Mink-Samurai Alliance',
+    'Straw Hat Pirates; Ninja-Pirate-Mink-Samurai Alliance; born a Vinsmoke, disowned by his father',
     'Straw Hat Pirates; born a Vinsmoke, disowned by his father',
   ],
   [
@@ -341,13 +341,13 @@ const MOVED: Moved[] = [
     772,
     820,
     'Former Warlord; Heart Pirates; as a boy he got away from the Donquixote Pirates',
-    'Former Warlord; Heart Pirates; as a boy he got away from the Donquixote Pirates; Ninja-Pirate-Mink-Samurai Alliance',
+    'Former Warlord; Heart Pirates; Ninja-Pirate-Mink-Samurai Alliance; as a boy he got away from the Donquixote Pirates',
   ],
   [
     'trafalgar-law',
     1083,
     1056,
-    'Former Warlord; Heart Pirates; as a boy he got away from the Donquixote Pirates; Ninja-Pirate-Mink-Samurai Alliance',
+    'Former Warlord; Heart Pirates; Ninja-Pirate-Mink-Samurai Alliance; as a boy he got away from the Donquixote Pirates',
     'Former Warlord; Heart Pirates; as a boy he got away from the Donquixote Pirates',
   ],
   [
@@ -377,20 +377,6 @@ const MOVED: Moved[] = [
     1056,
     'Heart Pirates, member; Ninja-Pirate-Mink-Samurai Alliance',
     'Heart Pirates, member',
-  ],
-  [
-    'momonosuke',
-    772,
-    820,
-    'Kozuki Momonosuke, heir of Wano',
-    'Kozuki Momonosuke, heir of Wano; Ninja-Pirate-Mink-Samurai Alliance',
-  ],
-  [
-    'momonosuke',
-    1083,
-    1056,
-    'Kozuki Momonosuke, heir of Wano; Ninja-Pirate-Mink-Samurai Alliance',
-    'Kozuki Momonosuke, heir of Wano',
   ],
   [
     'marco',
@@ -422,8 +408,8 @@ const MOVED: Moved[] = [
   ],
   [
     'tama',
-    1077,
-    1050,
+    1019,
+    1004,
     'Kuri, Wano, a child of Amigasa Village',
     'Kuri, Wano, a child of Amigasa Village; Ninja-Pirate-Mink-Samurai Alliance',
   ],

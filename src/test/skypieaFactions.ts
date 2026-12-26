@@ -53,7 +53,7 @@ export const SKYPIEA_FACTIONS: SagaFactionPins = {
       ['gedatsu', [173, 173], [264, 264]],
     ],
     'red-hair-pirates': [['rockstar', [151], [234]]],
-    'donquixote-pirates': [['bellamy', [635, 746], [706, 801]]],
+    'donquixote-pirates': [['bellamy', [635, 736], [706, 793]]],
     'whitebeard-pirates': [
       // Told as over when his record opens.
       ['marshall-d-teach', [151, 151], [234, 234]],
