@@ -8,7 +8,9 @@ import type { Faction } from '~/lib/view/faction'
  * album sends each with its group (`fruitAlbum`), and a group is sent only
  * once an eater the reader has reached stands in it (#988), at the
  * affiliation entry's gate. The ranks page sends a body's label once the body
- * is met and a seat of it is held or vacant (`powerPage`).
+ * is met and a seat of it is held or vacant (`powerPage`). The faction pages
+ * and a character's links to them print the record's name, once its gate is
+ * reached (#2008).
  */
 export const FACTION_LABELS: Record<Locale, Record<Faction, string>> = {
   en: {

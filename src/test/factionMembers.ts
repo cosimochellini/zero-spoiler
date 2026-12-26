@@ -1,10 +1,6 @@
 import type { Entity, SeriesArchive } from '~/data/types'
 import type { Bookmark } from '~/lib/progress/episode'
-import {
-  factionBands,
-  factionIndex,
-  factionMembers,
-} from '~/server/archive/factions.server'
+import { factionIndex, factionMembers } from '~/server/archive/factions.server'
 import { entityForHandle } from '~/server/archive/handle.server'
 import {
   pageReader,
@@ -101,15 +97,21 @@ export function openAt(reader: Reader): string[] {
   return factionIndex(reader).open.map(({ id }) => id)
 }
 
-/** Who a faction's page covers for this bookmark, `null` with none. */
+/**
+ * Who a faction covers for this bookmark, `null` with none. Its page sends
+ * them only from two up (`factionBands`), so one alone is asked for here.
+ */
 export function coveredOn(
   archive: SeriesArchive,
   id: string,
   bookmark: Bookmark,
 ): (string | undefined)[] {
   const reader = pageReader(archive, bookmark, { id, locale: 'en' })
-  const { covered = [] } = factionBands(id, reader) ?? {}
-  return covered.map(
+  const faction = reader.archive.getEntity(id)
+  if (faction === undefined || !reader.sees(faction)) {
+    return []
+  }
+  return factionMembers(faction, reader).covered.map(
     ({ handle }) => entityForHandle(handle, reader.archive)?.id,
   )
 }

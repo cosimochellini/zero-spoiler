@@ -43,6 +43,8 @@ export const onePieceEn = {
   'faction.notFoundTitle': 'Faction not found',
   'faction.notFoundBody':
     'There is no faction at this address. The factions page lists all of them.',
+  // With nobody to list: true whether or not a member is still to come.
+  'faction.nobody': 'No members to show at this point of the story.',
   'ranks.faction': 'Who holds its ranks',
   // The arcs' index and an arc's own page (#1997), in the series' words.
   'arcs.title': 'Arcs',
