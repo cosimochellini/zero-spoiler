@@ -171,7 +171,11 @@ export function correctionIn(
 /** Everything the archive writes of a record, whatever the bookmark. */
 export function textsOf(id: string): string {
   const record = recordIn(archive, id)
-  return JSON.stringify([record.summary, archive.dossierOf(record)])
+  return JSON.stringify([
+    record.summary,
+    archive.dossierOf(record),
+    archive.placeDossierOf(record),
+  ])
 }
 
 /**
