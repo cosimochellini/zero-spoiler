@@ -337,32 +337,37 @@ export const dressrosaFactionArt = {
 /** The later stages of the saga's groups, by record (`Dated`). */
 export const dressrosaFactionRedrawn: Redrawings = {
   // The crew's flag, first seen in chapter 720 (p. 4), episode 650: a skull
-  // with spiky hair along its top and crossed spikes behind it.
+  // like a drop upside down, two lobes at the top and a long, narrow, open jaw,
+  // with flames round its top and sides and two thin curved blades crossed
+  // behind it. The hilts are ours.
   'barto-club': [
     {
       episode: 650,
       chapter: 720,
       value: [
         {
-          d: 'M40 62 L26 44 L44 46 L38 22 L56 36 L60 8 L74 28 L86 4 L94 28 L110 12 L110 36 L128 26 L118 48 L136 48 L120 64',
+          d: 'M43 102 C24 98 12 80 18 58 C21 68 25 71 30 69 C22 50 29 32 44 22 C42 31 46 34 50 32 C50 18 62 13 70 4 C70 13 74 16 80 16 C88 14 90 10 94 5 C98 14 110 18 111 32 C115 33 118 29 116 21 C131 32 138 50 130 69 C135 71 139 67 142 57 C148 80 136 98 117 102',
           role: 'accent',
         },
         {
-          d: 'M40 62 C36 82 40 96 50 104 L52 136 Q80 148 108 136 L110 104 C120 96 124 82 120 64 C104 50 58 50 40 62 Z',
+          d: 'M80 46 C74 32 56 30 46 42 C36 56 42 76 50 88 C57 98 60 104 61 112 L65 162 C70 172 90 172 95 162 L99 112 C100 104 103 98 110 88 C118 76 124 56 114 42 C104 30 86 32 80 46 Z',
         },
         {
-          d: 'M50 78 C60 72 70 78 72 90 C64 98 52 94 50 78 Z M110 78 C100 72 90 78 88 90 C96 98 108 94 110 78 Z',
+          d: 'M51 62 C58 54 72 60 74 74 C68 84 54 80 51 62 Z M109 62 C102 54 88 60 86 74 C92 84 106 80 109 62 Z',
         },
-        { d: 'M80 94 L74 106 H86 Z' },
+        { d: 'M80 84 L76 93 H84 Z' },
+        { d: 'M67 112 C74 108 86 108 93 112 L90 154 C86 160 74 160 70 154 Z' },
         {
-          d: 'M54 118 Q80 128 106 118 M62 120 V138 M72 122 V141 M88 122 V141 M98 120 V138',
+          d: 'M68 119 H92 M74 110 V119 M80 109 V119 M86 110 V119 M70 149 H90 M75 149 V158 M80 149 V159 M85 149 V158',
           role: 'soft',
         },
         {
-          d: 'M50 142 L18 172 L10 188 L28 182 L64 146 M110 142 L142 172 L150 188 L132 182 L96 146',
+          d: 'M155 98 C148 130 128 148 100 158 M155 98 C144 127 125 143 99 152 M62 168 C54 172 46 175 38 177 M61 160 C54 165 46 169 38 171 M5 98 C12 130 32 148 60 158 M5 98 C16 127 35 143 61 152 M98 168 C106 172 114 175 122 177 M99 160 C106 165 114 169 122 171',
         },
-        { d: 'M22 176 L34 186 M138 176 L126 186', role: 'soft' },
-        { d: 'M56 90 l8 -10 M94 90 l8 -10 M106 112 l8 -12', role: 'ambient' },
+        {
+          d: 'M42 164 L45 182 M38 169 L22 174 L24 183 L38 177 M118 164 L115 182 M122 169 L138 174 L136 183 L122 177',
+        },
+        { d: 'M104 52 L112 46 M106 88 L115 72', role: 'ambient' },
       ],
     },
   ],

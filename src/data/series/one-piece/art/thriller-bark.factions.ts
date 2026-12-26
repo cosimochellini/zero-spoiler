@@ -50,28 +50,26 @@ export const thrillerBarkFactionArt = {
     },
     shadow(80, 190, 50),
   ],
-  // The flag’s emblem: the smiling skull of a buffalo, also the figurehead of
-  // the ship in Brook’s memory. Maneless, as first drawn in chapter 104 and
-  // episode 63: chapter 487 and episode 380 give the figurehead a mane.
+  // The flag’s emblem: a human skull with angry eye holes, pointed cheeks and a
+  // long toothed jaw that widens downwards, a buffalo’s horns curling up and in
+  // from its sides, and two bones crossed behind. The number of teeth is ours.
   'rumbar-pirates': [
     {
-      d: 'M56 80 C40 82 26 74 20 58 C17 49 18 40 24 32 C10 38 2 52 4 68 C7 88 26 102 52 100 M104 80 C120 82 134 74 140 58 C143 49 142 40 136 32 C150 38 158 52 156 68 C153 88 134 102 108 100',
+      d: 'M54 66 C30 70 8 56 8 34 C8 16 22 6 36 14 C24 16 20 26 25 34 C30 42 42 46 55 46 M106 66 C130 70 152 56 152 34 C152 16 138 6 124 14 C136 16 140 26 135 34 C130 42 118 46 105 46',
       role: 'accent',
     },
     {
-      d: 'M56 80 C62 68 98 68 104 80 C112 86 112 96 108 102 C108 114 102 122 100 132 L102 154 C104 166 96 172 80 172 C64 172 56 166 58 154 L60 132 C58 122 52 114 52 102 C48 96 48 86 56 80 Z',
+      d: 'M55 46 C58 32 68 26 80 26 C92 26 102 32 105 46 M54 66 L43 94 L61 107 L52 158 C66 168 94 168 108 158 L99 107 L117 94 L106 66',
     },
+    { d: 'M53 70 L76 80 L73 93 L57 90 Z M107 70 L84 80 L87 93 L103 90 Z' },
+    { d: 'M80 94 L75 105 H85 Z' },
     {
-      d: 'M58 104 C60 94 72 94 75 104 C75 114 68 119 63 116 C59 113 57 109 58 104 Z M102 104 C100 94 88 94 85 104 C85 114 92 119 97 116 C101 113 103 109 102 104 Z',
-    },
-    { d: 'M72 134 C68 138 69 146 74 148 M88 134 C92 138 91 146 86 148' },
-    {
-      d: 'M60 150 C68 161 92 161 100 150 M68 157 V169 M76 159 V172 M84 159 V172 M92 157 V169',
-    },
-    {
-      d: 'M70 76 C73 82 74 86 74 91 M90 76 C87 82 86 86 86 91 M80 112 V128',
+      d: 'M57 131 C70 139 90 139 103 131 M61 119 C72 124 88 124 99 119 M66 121 L63 162 M75 123 L74 165 M85 123 L86 165 M94 121 L97 162',
       role: 'soft',
     },
-    { d: 'M92 127 L102 115 M93 136 L99 128 M94 144 L99 138', role: 'ambient' },
+    { d: 'M98 40 L103 50 M91 36 L99 51', role: 'ambient' },
+    {
+      d: 'M112.3 115.9 L146.3 95.9 A5.6 5.6 0 1 0 148.3 89.5 A5.6 5.6 0 1 0 141.7 88.1 L107.7 108.1 M52.3 108.1 L18.3 88.1 A5.6 5.6 0 1 0 11.7 89.5 A5.6 5.6 0 1 0 13.7 95.9 L47.7 115.9 M45.3 140.4 L15.3 162.4 A5.6 5.6 0 1 0 14 168.9 A5.6 5.6 0 1 0 20.7 169.6 L50.7 147.6 M109.3 147.6 L139.3 169.6 A5.6 5.6 0 1 0 146 168.9 A5.6 5.6 0 1 0 144.7 162.4 L114.7 140.4',
+    },
   ],
 } satisfies Drawings

@@ -220,29 +220,34 @@ Reworded on the pages of their scene, after an independent check:
 ## Drawings
 
 In `src/data/series/one-piece/art/thriller-bark.factions.ts`, from the wiki's
-text alone. "Seen" is episode / chapter. No drawing has been compared with a
-picture yet: that is due before the pages open (#2008).
+text alone. "Seen" is episode / chapter.
 
-| Faction                            | Object                                       |      Seen | Wiki file or section                |
-| ---------------------------------- | -------------------------------------------- | --------: | ----------------------------------- |
-| Rolling Pirates                    | A loose shadow, with nobody to cast it       | 370 / 476 | Episode 370 and Chapter 476, text   |
-| Thriller Bark Victims’ Association | The giant scissors that cut their shadows    | 349 / 455 | Episode 349 and Gecko Moria, text   |
-| Rumbar Pirates                     | The flag’s emblem: a buffalo’s smiling skull | 379 / 487 | Rumbar Pirates, text; it-wiki, text |
+Compared with the wiki's picture by the orchestrator on 2026-12-26, for every
+drawing the wiki has a picture of: they hold, but for the Rumbar Pirates' flag.
+Redrawn from the orchestrator's description, in the site's own strokes; no
+picture was copied.
+
+| Faction                            | Object                                                     |      Seen | Wiki file or section                       |
+| ---------------------------------- | ---------------------------------------------------------- | --------: | ------------------------------------------ |
+| Rolling Pirates                    | A loose shadow, with nobody to cast it                     | 370 / 476 | Episode 370 and Chapter 476, text          |
+| Thriller Bark Victims’ Association | The giant scissors that cut their shadows                  | 349 / 455 | Episode 349 and Gecko Moria, text          |
+| Rumbar Pirates                     | The flag’s emblem: a horned human skull over crossed bones | 379 / 487 | Rumbar Pirates, Jolly Roger; it-wiki, text |
 
 - The Rolling Pirates have no flag on the wiki. Their drawing is a B: at tile
   size it reads as a shadow, not at once as this crew.
 - The association's text gives nothing its members share but the theft. The
   scissors are a B: clear, but few would know whose victims without the name.
   Spoil's lantern is his own drawing.
-- The Rumbar Pirates' skull is a B until it is compared with the picture. The
-  Italian page gives the smiling buffalo's skull; the horns' shape is a choice.
-  It has no mane, as first drawn in chapter 104 and episode 63; chapter 487 and
-  episode 380 give the figurehead one.
+- The Rumbar Pirates' flag is an A. The picture shows a human skull, not a
+  bull's: angular, angry eye holes, pointed cheeks, a long toothed jaw that
+  widens at the bottom, horns that come out sideways and curl up and in, and two
+  bones crossed behind. The number of teeth is a choice. The Italian page calls
+  it a smiling buffalo's skull, which fits the figurehead: that has no mane in
+  chapter 104 and episode 63, and one in chapter 487 and episode 380.
 
 ## Unverified
 
 - The balloons, captions and spoken lines behind every gate.
 - That episode 379 says "Rumbar Pirates" aloud, and that chapter 483 prints the
   association's name. Episode 375's synopses use it.
-- The pictures: the flag's exact skull, whether bones cross behind it, and how a
-  loose shadow looks at 370 / 476.
+- How a loose shadow looks at 370 / 476.

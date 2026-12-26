@@ -6,7 +6,8 @@ filed, with Sanji, Lola, Bepo and the cards of Pekoms and Lucci. It follows
 [the first inventory](one-piece-factions.md), whose rules hold here. Read
 through the One Piece MediaWiki API at the revisions linked below, on
 2026-12-26. No manga page, anime frame, subtitle or transcript was viewed, and
-no picture of the wiki: a synopsis seldom gives the exact words.
+no picture of the wiki but beside the drawings (below): a synopsis seldom gives
+the exact words.
 
 It is the last saga. What stays without a tag in the whole archive is in
 [the first inventory](one-piece-factions.md#left-out), by reason.
@@ -350,11 +351,6 @@ record opens, so no tile covers them there.
 - **The Beasts and Big Mom Pirates** after their fall, as the first inventory
   has it.
 - **Umit, Giberson, Drug Peclo, Galette, Snack, Moscato** are not filed.
-- **The nine drawings**, below, with the wiki's pictures to compare them with:
-  "Goa Kingdom Symbol.png", "Germa 66 Soldier Uniform.png", "Sheep's House
-  Infobox.png", "Elbaph Sheep's House.png", "The Three Musketeers of
-  Inuarashi.png"; Italian wiki "Guardiani.png", "moschettieri.png", "Famiglia
-  Charlotte.png".
 
 ### The alliance, one pass before #2008
 
@@ -556,23 +552,27 @@ chapter 860.
 
 ## Drawings
 
-In `src/data/series/one-piece/art/whole-cake.factions.ts`, from the wiki's text
-alone; no picture was looked at or copied. All are graded B: true to the text
-and apart from one another and from their members' own drawings, but never
-compared with a picture. That is due before #2008.
+In `src/data/series/one-piece/art/whole-cake.factions.ts`, from the wiki's text;
+no picture was copied. All are graded B: true to the text and apart from one
+another and from their members' own drawings.
 
-| Faction                    | Gate      | Object                                  | Stated by                                                                                                                              | The author's                  |
-| -------------------------- | --------- | --------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------- |
-| Goa Kingdom                | 496 / 584 | A badge, a daisy under three feathers   | [Goa Kingdom](https://onepiece.fandom.com/index.php?oldid=2141500), "Symbol"                                                           | The round rim                 |
-| Mokomo Dukedom             | 753 / 807 | A ducal coronet on a broken block       | [Chapter 807](https://onepiece.fandom.com/index.php?oldid=2096070): a duchy, in ruins                                                  | The coronet, the block        |
-| Guardians                  | 754 / 805 | A bough scored by three claw marks      | [Guardians](https://onepiece.fandom.com/index.php?oldid=2123996): minks hidden among the trees                                         | The bough, the marks          |
-| Inuarashi Musketeers       | 758 / 808 | A cuffed glove across a sheathed sword  | [Inuarashi Musketeer Squad](https://onepiece.fandom.com/index.php?oldid=2088428): swords                                               | The glove, the hilt           |
-| Charlotte family           | 763 / 812 | The invitation, a blank seal            | [Chapter 812](https://onepiece.fandom.com/index.php?oldid=2018460)                                                                     | The envelope, the seal        |
-| Vinsmoke family            | 763 / 812 | A ring in its open box                  | [Chapter 812](https://onepiece.fandom.com/index.php?oldid=2018460): the marriage                                                       | The ring, the box             |
-| Germa 66                   | 765 / 815 | Three rifles, stacked                   | [Chapter 815](https://onepiece.fandom.com/index.php?oldid=2095600): an army                                                            | The rifles, the strap         |
-| Germa 66, redrawn          | 784 / 826 | A soldier in a pointed cowl and goggles | [Germa 66](https://onepiece.fandom.com/index.php?oldid=2137536)                                                                        | —                             |
-| Emperors of the Underworld | 830 / 861 | A closed carriage, its step let down    | [Episode 830](https://onepiece.fandom.com/index.php?oldid=2142491), [Chapter 860](https://onepiece.fandom.com/index.php?oldid=2020974) | Its look                      |
-| Sheep's House              | 836 / 866 | A giant door with a small one in it     | [Sheep's House](https://onepiece.fandom.com/index.php?oldid=2103544)                                                                   | The arch, the iron, the steps |
+Compared with the wiki's picture by the orchestrator on 2026-12-26, for every
+drawing the wiki has a picture of: they hold, but for the badge of the Goa
+Kingdom and the soldier of Germa 66. Redrawn from the orchestrator's
+description, in the site's own strokes; no picture was copied.
+
+| Faction                    | Gate      | Object                                                                                                                  | Stated by                                                                                                                              | The author's                  |
+| -------------------------- | --------- | ----------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------- |
+| Goa Kingdom                | 496 / 584 | The badge: a round flower like a wheel, eight spokes and a thick rim, three veined feathers over its upper right        | [Goa Kingdom](https://onepiece.fandom.com/index.php?oldid=2141500), "Symbol"                                                           | The nicks in the feathers     |
+| Mokomo Dukedom             | 753 / 807 | A ducal coronet on a broken block                                                                                       | [Chapter 807](https://onepiece.fandom.com/index.php?oldid=2096070): a duchy, in ruins                                                  | The coronet, the block        |
+| Guardians                  | 754 / 805 | A bough scored by three claw marks                                                                                      | [Guardians](https://onepiece.fandom.com/index.php?oldid=2123996): minks hidden among the trees                                         | The bough, the marks          |
+| Inuarashi Musketeers       | 758 / 808 | A cuffed glove across a sheathed sword                                                                                  | [Inuarashi Musketeer Squad](https://onepiece.fandom.com/index.php?oldid=2088428): swords                                               | The glove, the hilt           |
+| Charlotte family           | 763 / 812 | The invitation, a blank seal                                                                                            | [Chapter 812](https://onepiece.fandom.com/index.php?oldid=2018460)                                                                     | The envelope, the seal        |
+| Vinsmoke family            | 763 / 812 | A ring in its open box                                                                                                  | [Chapter 812](https://onepiece.fandom.com/index.php?oldid=2018460): the marriage                                                       | The ring, the box             |
+| Germa 66                   | 765 / 815 | Three rifles, stacked                                                                                                   | [Chapter 815](https://onepiece.fandom.com/index.php?oldid=2095600): an army                                                            | The rifles, the strap         |
+| Germa 66, redrawn          | 784 / 826 | A soldier: a smooth hood with a short point at the back, headphones, oval lenses, a neckerchief, a double-breasted cape | [Germa 66](https://onepiece.fandom.com/index.php?oldid=2137536)                                                                        | The pose                      |
+| Emperors of the Underworld | 830 / 861 | A closed carriage, its step let down                                                                                    | [Episode 830](https://onepiece.fandom.com/index.php?oldid=2142491), [Chapter 860](https://onepiece.fandom.com/index.php?oldid=2020974) | Its look                      |
+| Sheep's House              | 836 / 866 | A giant door with a small one in it                                                                                     | [Sheep's House](https://onepiece.fandom.com/index.php?oldid=2103544)                                                                   | The arch, the iron, the steps |
 
 - No eyes and no mouths. The soldier's number, which is lettering, is left out.
 - Nothing points at a member or an event not told: no curled eyebrow on the
@@ -586,5 +586,5 @@ compared with a picture. That is due before #2008.
 - What the Italian dub says for every name without a title above.
 - The accuracy of "the pleasure district" as one or several: the Italian page
   has the plural, the English one the singular.
-- The ten drawings: none was compared with a picture.
+
 - The alliance's table, to be read again when it is filed.

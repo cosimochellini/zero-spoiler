@@ -6,7 +6,8 @@ Valley flashback brings back. It follows
 [the first inventory](one-piece-factions.md), whose rules hold here. Read
 through the One Piece MediaWiki API at the revisions linked below, on
 2026-12-26. No manga page, anime frame, subtitle or transcript was viewed, and
-no picture of the wiki: a synopsis seldom gives the exact words.
+no picture of the wiki but beside the drawings (below): a synopsis seldom gives
+the exact words.
 
 The manga is read to chapter 1172, as in the first inventories. The anime stops
 at episode 1180, which adapts chapter 1150, so what chapters 1151 to 1172 tell
@@ -293,9 +294,6 @@ other member joins after their own record opens.
 - The royal family's emblem of
   [Chapter 1153](https://onepiece.fandom.com/index.php?oldid=2116132), a helmet
   over two crossed axes, waits for the anime by the drawing rule: #2449.
-- The four drawings, below. File names on the wiki to compare them with: "Walrus
-  School Infobox.png", "Elbaph Royal Emblem.png", "Figarland Family
-  Infobox.png", "Davy Family Infobox.png".
 
 ## Texts changed
 
@@ -376,10 +374,12 @@ own have one now, at the value they were read with.
 
 ## Drawings
 
-In `src/data/series/one-piece/art/elbaf.factions.ts`, from the wiki's text
-alone; no picture was looked at or copied. All are graded B: true to the text
-and apart from one another and from their members' own drawings, but never
-compared with a picture. That is due before #2008.
+In `src/data/series/one-piece/art/elbaf.factions.ts`, from the wiki's text; no
+picture was copied. All are graded B: true to the text and apart from one
+another and from their members' own drawings.
+
+Compared with the wiki's picture by the orchestrator on 2026-12-26, for every
+drawing the wiki has a picture of: they hold.
 
 | Faction             | Gate        | Object                                      | Stated by                                                                                          | The author's                                   |
 | ------------------- | ----------- | ------------------------------------------- | -------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
@@ -400,4 +400,3 @@ compared with a picture. That is due before #2008.
   [Episode 1172](https://onepiece.fandom.com/index.php?oldid=2131209): neither
   synopsis says it. Her page and his summary, live before this, do.
 - What the Italian dub says for every name above.
-- The four drawings: none was compared with a picture.

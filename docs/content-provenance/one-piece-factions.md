@@ -781,6 +781,12 @@ come from the wiki's text and its source notes, and from descriptions of its
 pictures; no frame or page was copied. "Seen" is episode / chapter. A grade of B
 is legible at tile size and leans on the name.
 
+Compared with the wiki's picture by the orchestrator on 2026-12-26, for every
+drawing the wiki has a picture of: they hold, but for the Kurozumi family's
+crest: its picture shows five fat petals, flat along the pentagon and cut into
+three lobes by two short notches, with no veins. Redrawn from the orchestrator's
+description, in the site's own strokes; no picture was copied.
+
 | Faction                            | Object                                |              Seen | Wiki file or section                                       | Grade |
 | ---------------------------------- | ------------------------------------- | ----------------: | ---------------------------------------------------------- | ----- |
 | Red Hair Pirates                   | The flag                              |             4 / 1 | Red Hair Pirates' Original Jolly Roger                     | A     |
