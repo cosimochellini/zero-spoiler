@@ -53,9 +53,7 @@ const at = (archive: SeriesArchive, bookmark: Bookmark): Reader =>
   readerFor(archive, bookmark, 'en')
 
 /**
- * Every arc with a page, in the order the anime reaches them. One Piece's
- * `east-blue` is not one: it is the East Blue Saga filed as an arc, where
- * Romance Dawn starts in both media (owner, 2026-12-13; #2037). Game of
+ * Every arc with a page, in the order the anime reaches them. Game of
  * Thrones files no arc record: its seasons have the pages (#2002).
  */
 const PAGED: Record<string, string[]> = {
@@ -115,7 +113,7 @@ const PAGED: Record<string, string[]> = {
 
 describe('the arcs with a page', () => {
   it.each([ONE_PIECE, HUNTER, THRONES])(
-    'are every arc record or season of $series.slug but an arc that covers no stretch',
+    'are every arc record or season of $series.slug',
     (archive) => {
       expect(arcTableOf(archive).arcs.map(({ arc }) => arc.id)).toStrictEqual(
         PAGED[archive.series.slug],
@@ -123,12 +121,14 @@ describe('the arcs with a page', () => {
     },
   )
 
-  it('leave out the East Blue Saga, filed where Romance Dawn starts', () => {
-    const r = readerFor(ONE_PIECE, episode(1000), 'en')
-
-    expect(arcPage('east-blue', r)).toBeUndefined()
-    expect(JSON.stringify(arcIndex(r))).not.toContain('east-blue')
-  })
+  it.each([episode(1), chapter(1)])(
+    'open One Piece on Romance Dawn, under the East Blue Saga’s name, at $mode 1 (#2037)',
+    (bookmark) => {
+      expect(arcIndex(at(ONE_PIECE, bookmark)).sagas).toMatchObject([
+        { arcs: [{ id: 'romance-dawn' }], title: 'East Blue Saga' },
+      ])
+    },
+  )
 })
 
 /**
@@ -382,7 +382,6 @@ describe('an arc page', () => {
       'Enies Lobby',
     )
     expect(peekArc(handleOf('nami', told), r)).toBeUndefined()
-    expect(peekArc(handleOf('east-blue', told), r)).toBeUndefined()
   })
 })
 

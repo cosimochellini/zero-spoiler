@@ -116,18 +116,6 @@ export const eastBlue: OnePieceSaga = {
   name: { it: 'Saga del East Blue', en: 'East Blue Saga' },
   entries: [
     {
-      id: 'east-blue',
-      kind: 'arc',
-      revealedAtEpisode: 1,
-      revealedAtChapter: 1,
-      name: { it: 'Saga del East Blue', en: 'East Blue Saga' },
-      summary: {
-        it: 'Il mare in cui Rufy salpa da solo su una barchetta, in cerca di una ciurma.',
-        en: 'The sea Luffy sets out on, alone in a small boat, to look for a crew.',
-      },
-      visual: { art: 'east-blue', tint: 'ivory' },
-    },
-    {
       id: 'romance-dawn',
       kind: 'arc',
       revealedAtEpisode: 1,

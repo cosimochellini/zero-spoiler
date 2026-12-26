@@ -73,11 +73,8 @@ const UNITS: Source[] = ['episode', 'chapter']
  * over its episodes in the show's table, and no chapter.
  *
  * An arc runs from its own start to the point before the next arc the unit
- * tells, filler included. An arc that starts where the next one starts in
- * every unit that tells it covers no stretch at all and gets no page: One
- * Piece's `east-blue` is its saga filed as an arc, at the first episode and
- * chapter, where Romance Dawn starts too (owner, 2026-12-13; #2037 refiles
- * it as the saga's heading).
+ * tells, filler included. No two arc records of a series start together in a
+ * unit (`arcs.test.ts`), so each covers at least one point.
  */
 export function arcTableOf(archive: ArcSource): ArcTable {
   const known = tables.get(archive)
@@ -153,10 +150,7 @@ function seasonsOf({ sagas, seasonPages = [], series }: ArcSource): PagedArc[] {
   })
 }
 
-/**
- * Each arc's stretch in every unit that tells it, by id; an arc with none
- * in any unit is not in the map.
- */
+/** Each arc's stretch in every unit that tells it, by id. */
 function stretchesOf(
   route: ArcTable['route'],
 ): Map<string, PagedArc['stretch']> {
@@ -164,28 +158,23 @@ function stretchesOf(
   for (const unit of UNITS) {
     const told = route[unit]
     for (const [at, arc] of told.entries()) {
-      const stretch = stretchIn(arc, told[at + 1], unit)
-      if (stretch !== undefined) {
-        stretches.set(arc.id, { ...stretches.get(arc.id), [unit]: stretch })
-      }
+      stretches.set(arc.id, {
+        ...stretches.get(arc.id),
+        [unit]: stretchIn(arc, told[at + 1], unit),
+      })
     }
   }
   return stretches
 }
 
-/**
- * An arc's stretch in one unit, up to the next arc's start, or `undefined`
- * when the next starts where it does.
- */
+/** An arc's stretch in one unit, up to the next arc's start. */
 function stretchIn(
   arc: Entity,
   next: Entity | undefined,
   unit: Source,
-): ArcStretch | undefined {
+): ArcStretch {
   const first = thresholdIn(arc, unit)
-  if (next === undefined) {
-    return { first }
-  }
-  const last = thresholdIn(next, unit) - 1
-  return last < first ? undefined : { first, last }
+  return next === undefined ?
+      { first }
+    : { first, last: thresholdIn(next, unit) - 1 }
 }
