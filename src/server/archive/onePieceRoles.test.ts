@@ -1130,7 +1130,7 @@ const ROLES: { changes: Change[]; id: string }[] = [
       {
         episode: 1083,
         chapter: 1056,
-        from: role('Mink di Zo', 'Mink of Zou'),
+        from: role('Visone di Zo', 'Mink of Zou'),
         to: role('Sovrana del Ducato di Mokomo', 'Ruler of the Mokomo Dukedom'),
       },
     ],
@@ -1175,8 +1175,8 @@ const ROLES: { changes: Change[]; id: string }[] = [
       {
         episode: 1080,
         chapter: 1053,
-        from: role('Imperatore di Totto Land', 'Emperor of Totto Land'),
-        to: role('Ex Imperatore', 'Former Emperor'),
+        from: role('Imperatrice di Tottoland', 'Emperor of Totto Land'),
+        to: role('Ex Imperatrice', 'Former Emperor'),
       },
     ],
   },

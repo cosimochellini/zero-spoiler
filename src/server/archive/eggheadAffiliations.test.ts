@@ -6,6 +6,7 @@ import {
   correctionIn,
   type Hidden,
   hiddenCases,
+  italianTexts,
   lineAt,
   lineCases,
   linesOf,
@@ -898,7 +899,7 @@ describe('the affiliations and roles of the characters Egghead’s groups touch'
   })
 
   it('call no Knight of God by the older Italian name', () => {
-    expect(JSON.stringify(archive)).not.toMatch(/cavalier[eia] di dio/iu)
+    expect(italianTexts()).not.toMatch(/cavalier[eia] di dio/iu)
   })
 
   it.each(SUMMARIES)('say what %s is', (id, italian, english) => {

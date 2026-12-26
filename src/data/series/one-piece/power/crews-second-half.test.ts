@@ -367,10 +367,10 @@ describe('the crews of the second half', () => {
     expect(titles('big-mom-pirates')).toStrictEqual([
       'Pirati di Big Mom',
       [
-        'Capitano',
-        'Sweet Commander',
-        'Sweet Commander',
-        'Sweet Commander',
+        'Capitana',
+        'Generale dei dolci',
+        'Generale dei dolci',
+        'Generale dei dolci',
         'Ministro delle caramelle',
         'Ministro della panna montata',
         'Ministro del formaggio',

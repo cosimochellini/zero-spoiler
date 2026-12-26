@@ -8,6 +8,7 @@ import {
   END,
   type Hidden,
   hiddenCases,
+  italianTexts,
   lineAt,
   lineCases,
   linesOf,
@@ -969,10 +970,7 @@ describe('the affiliations and roles of the characters Elbaph’s groups touch',
   })
 
   it('call the school, the Blade, Gaban and the layers by the Italian names alone', () => {
-    // The archive files a place's texts behind a lookup, so they are added.
-    const places = archive.places.map((place) => archive.placeDossierOf(place))
-
-    expect(JSON.stringify([archive, places])).not.toMatch(
+    expect(italianTexts()).not.toMatch(
       /Scuola Walrus|Lam[ae] Devot|Mangiamontagne|Mano Sinistra del Re|Pirati Guerrieri Giganti|Mondo Sotterraneo|Mondo del Cielo/iu,
     )
   })
