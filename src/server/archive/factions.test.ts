@@ -333,7 +333,8 @@ const factionsOf = ({ entities }: SeriesArchive): Entity[] =>
 
 /**
  * The factions that cover each character for one reader: the id behind each
- * tile's handle, and the pages it is on.
+ * tile's handle, and the factions it is under. Their members and not their
+ * pages, which send no covered one alone (#2008).
  */
 function pagesCovering(
   archive: SeriesArchive,
@@ -342,7 +343,11 @@ function pagesCovering(
   const pages = new Map<string | undefined, string[]>()
   for (const { id } of factionsOf(archive)) {
     const r = pageReader(archive, bookmark, { id, locale: 'en' })
-    const { covered = [] } = factionBands(id, r) ?? {}
+    const faction = r.archive.getEntity(id)
+    const covered =
+      faction !== undefined && r.sees(faction) ?
+        factionMembers(faction, r).covered
+      : []
     for (const held of liftedIds(covered, r)) {
       pages.set(held, [...(pages.get(held) ?? []), id])
     }
@@ -449,19 +454,11 @@ describe('the fog of every series’ factions', () => {
     ({ covered, family, tags }) => {
       const archive = recruitedBy(tags, family)
 
-      // The members, not the page: it leaves out one alone (#2008).
       for (const unit of UNITS) {
-        const r = readerAt(unit, 34, archive)
-        const covering = factionsOf(archive).filter(
-          (faction) =>
-            r.sees(faction)
-            && liftedIds(factionMembers(faction, r).covered, r).includes(
-              'recruit',
-            ),
-        )
+        const bookmark = readerAt(unit, 34).bookmark
 
-        expect(covering.map(({ id }) => id)).toStrictEqual(
-          covered === undefined ? [] : [covered],
+        expect(pagesCovering(archive, bookmark).get('recruit')).toStrictEqual(
+          covered === undefined ? undefined : [covered],
         )
       }
     },
@@ -624,21 +621,35 @@ describe('a faction’s page', () => {
     })
   })
 
-  // One threshold as all a page holds says who opens there (#2008).
+  // One threshold under a faction's name dates its next member (#2008).
   it.each(UNITS)(
-    'covers two later members, one beside an open one, and never one alone (%s)',
+    'sends two covered members or more, and never one, whoever else is listed (%s)',
     (unit) => {
-      const coveredWith = (members: Record<string, number>): unknown => {
+      const sentWith = (members: Record<string, number>): unknown => {
         const r = readerAt(unit, 42, familyOf(members))
-        return liftedIds(factionBands(FAMILY.id, r)?.covered ?? [], r)
+        const bands = factionBands(FAMILY.id, r)
+        return {
+          covered: liftedIds(bands?.covered ?? [], r),
+          current: bands?.current.map(({ id }) => id),
+        }
       }
 
-      expect(coveredWith({ joiner: 45, leaver: 46 })).toStrictEqual([
-        'joiner',
-        'leaver',
-      ])
-      expect(coveredWith({ joiner: 41, leaver: 46 })).toStrictEqual(['leaver'])
-      expect(coveredWith({ joiner: 45 })).toStrictEqual([])
+      expect(sentWith({ joiner: 45, leaver: 46 })).toStrictEqual({
+        covered: ['joiner', 'leaver'],
+        current: [],
+      })
+      expect(sentWith({ joiner: 41, leaver: 46, captain: 47 })).toStrictEqual({
+        covered: ['leaver', 'captain'],
+        current: ['joiner'],
+      })
+      expect(sentWith({ joiner: 41, leaver: 46 })).toStrictEqual({
+        covered: [],
+        current: ['joiner'],
+      })
+      expect(sentWith({ joiner: 45 })).toStrictEqual({
+        covered: [],
+        current: [],
+      })
     },
   )
 

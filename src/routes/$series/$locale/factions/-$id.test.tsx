@@ -8,7 +8,7 @@ import { ONE_PIECE_SERIES } from '~/lib/progress/series'
 import { factionBands, factionPage } from '~/server/archive/factions.server'
 import { readerFor } from '~/server/archive/reader.server'
 import { FACTION_ARCHIVE, FAMILY, TROUPE } from '~/test/factions'
-import { coveredRecord } from '~/test/fixtures'
+import { character, coveredRecord } from '~/test/fixtures'
 import { ep, renderUnderSeries } from '~/test/providers'
 
 import { FactionBands, type FactionBandsProps } from './-$id.bands'
@@ -108,33 +108,37 @@ describe('a faction’s page', () => {
       nobody: 'Nessun membro da mostrare a questo punto della storia.',
     },
   ] as const)(
-    'says a One Piece faction has nobody to list, and only then ($locale)',
+    'says nobody is listed on One Piece’s page, to a bookmark alone ($locale)',
     async ({ locale, nobody }) => {
-      const covered = coveredRecord({ revealedAtEpisode: 310 })
-      const drawBands = async (
-        later: FactionBandsProps['bands']['covered'],
-      ): Promise<ReturnType<typeof renderUnderSeries>> =>
-        renderUnderSeries(
+      const isSaid = async (
+        bands: Partial<FactionBandsProps['bands']>,
+        bookmark: Bookmark = ep(300),
+      ): Promise<boolean> => {
+        const { unmount } = await renderUnderSeries(
           <FactionBands
-            bands={{ covered: later, current: [], former: [] }}
+            bands={{ covered: [], current: [], former: [], ...bands }}
             id="five-elders"
           />,
           {
-            bookmark: ep(300),
+            bookmark,
             locale,
             path: `/one-piece/${locale}/factions/five-elders`,
             series: ONE_PIECE_SERIES,
           },
         )
-      const { unmount } = await drawBands([])
+        const said = screen.queryByText(nobody) !== null
+        unmount()
+        return said
+      }
 
-      expect(screen.getByText(nobody)).toBeVisible()
-
-      unmount()
-      await drawBands([covered])
-
-      expect(screen.queryByText(nobody)).not.toBeInTheDocument()
-      expect(screen.getByText(FOG[locale])).toBeVisible()
+      await expect(isSaid({})).resolves.toBe(true)
+      // With no bookmark the banner is enough.
+      await expect(isSaid({}, null)).resolves.toBe(false)
+      await expect(isSaid({ current: [character()] })).resolves.toBe(false)
+      await expect(isSaid({ former: [character()] })).resolves.toBe(false)
+      await expect(
+        isSaid({ covered: [coveredRecord(), coveredRecord()] }),
+      ).resolves.toBe(false)
     },
   )
 

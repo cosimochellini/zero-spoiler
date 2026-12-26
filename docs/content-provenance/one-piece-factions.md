@@ -766,7 +766,7 @@ of the faction that opens last, and never counted on the other:
 | Character            | Opens     | Covered on            | Shown under fog       | Never counted on          |
 | -------------------- | --------- | --------------------- | --------------------- | ------------------------- |
 | Crocodile            | 92 / 155  | Baroque Works         | 64–91 / 107–154       | Warlords                  |
-| Donquixote Rosinante | 704 / 768 | Donquixote Pirates    | 618–703 / 692–767     | Marines                   |
+| Donquixote Rosinante | 704 / 768 | Donquixote Pirates    | 618–691 / 692–754     | Marines                   |
 | Charlotte Linlin     | 786 / 831 | Charlotte family      | 763–785 / 812–830     | Emperors, Big Mom Pirates |
 | Gecko Moria          | 349 / 455 | Thriller Bark Pirates | never, same threshold | Warlords                  |
 | Boa Hancock          | 410 / 516 | Kuja Pirates          | never, same threshold | Warlords                  |
@@ -776,6 +776,11 @@ A tile prints a threshold and no name, so it says only that some member's record
 opens there. Crocodile's does not say that he is the head, or a Warlord: the
 ranks page prints a seat of an unmet holder with no threshold and no handle, and
 the Warlords' page does not count him. None of the three gives anyone away.
+
+A page with only one left under fog prints neither the count nor the threshold,
+whoever else is listed (#2008): under a faction's name it would date the next
+member, as Robin's on the Straw Hats' page. So Rosinante's stops at 692 / 755,
+when he is the last, and every range in the sagas' tables stops there too.
 
 ### Lists that misled, settled (#2008)
 

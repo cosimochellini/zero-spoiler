@@ -114,8 +114,7 @@ export function factionBands(id: string, r: Reader): FactionBands | undefined {
   if (faction === undefined || !r.sees(faction)) {
     return undefined
   }
-  const members = factionMembers(faction, r)
-  const { current, former } = members
+  const { covered, current, former } = factionMembers(faction, r)
   const demo = atDemoEnd(faction, r)
   const asList = drawnAsList(faction, r)
   const ranks = asList && powerPage(r).bodies.some((body) => body.id === id)
@@ -124,7 +123,7 @@ export function factionBands(id: string, r: Reader): FactionBands | undefined {
     asList ? inlineFirst(list, first) : list
 
   return {
-    covered: coveredBeside(members),
+    covered: coveredToSend(covered),
     current: drawn(current, INLINE_MEMBERS),
     former: drawn(former, INLINE_FORMER),
     ...(demo && { demo }),
@@ -133,17 +132,12 @@ export function factionBands(id: string, r: Reader): FactionBands | undefined {
 }
 
 /**
- * The covered members a page sends: all of them, but for one alone on it. Its
- * threshold is among the characters' covered ones already, but as all a page
- * holds it would tell that somebody of this very faction opens there (#2008).
+ * The covered members a page sends: none where only one is left, whoever else
+ * is on it. One threshold under a faction's name dates its next member: the
+ * Straw Hats' would tell when Robin's record opens (#2008).
  */
-function coveredBeside({
-  covered,
-  current,
-  former,
-}: FactionMembers): CoveredRecord[] {
-  const isAlone = covered.length === 1 && current.length + former.length === 0
-  return isAlone ? [] : covered
+function coveredToSend(covered: CoveredRecord[]): CoveredRecord[] {
+  return covered.length === 1 ? [] : covered
 }
 
 /**

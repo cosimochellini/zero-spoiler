@@ -1665,8 +1665,7 @@ const COVERED: [id: string, episode: null | string, chapter: null | string][] =
     ['vinsmoke-sora', 'vinsmoke-family', 'vinsmoke-family'],
     ['stussy', null, null],
     ['gotti', 'fire-tank-pirates', 'fire-tank-pirates'],
-    // Alone on the Goa Kingdom's page, which leaves one alone out (#2008).
-    ['sterry', null, null],
+    ['sterry', 'goa-kingdom', 'goa-kingdom'],
     ['donquixote-mjosgard', 'world-nobles', 'world-nobles'],
     ['gion', 'marines', 'marines'],
   ]

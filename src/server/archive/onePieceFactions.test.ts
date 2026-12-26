@@ -37,7 +37,6 @@ import { WHOLE_CAKE_FACTIONS } from '~/test/wholeCakeFactions'
 
 import { factionBands, factionIndex } from './factions.server'
 import { characterPage, drawingsFor } from './pages.server'
-import { pageReader } from './reader.server'
 
 /**
  * One Piece's factions and who is in each (#2006), against pins taken from
@@ -558,28 +557,31 @@ describe('the factions of One Piece', () => {
     }
   })
 
-  // Stelly at 883 / 906 and Kyoshiro at 921 / 933 are the only one to come on
-  // their page, which would tell whose they are; CP0 has two (#2008).
+  // The last one covered before it opens: its page prints no threshold for it,
+  // which would date the next member: Robin, 130 / 218, on the Straw Hats'.
+  // Stelly and Kyoshiro are the only ones to come on their pages (#2008).
   it.each([
-    { id: 'goa-kingdom', points: [496, 882, 584, 905], covered: 0 },
-    { id: 'kyoshiro-family', points: [920, 920, 927, 932], covered: 0 },
-    { id: 'cp0', points: [635, 745, 705, 800], covered: 2 },
+    { id: 'straw-hat-pirates', unit: 'episode', two: [], one: [3, 129] },
+    { id: 'straw-hat-pirates', unit: 'chapter', two: [], one: [6, 217] },
+    { id: 'goa-kingdom', unit: 'episode', two: [], one: [496, 882] },
+    { id: 'goa-kingdom', unit: 'chapter', two: [], one: [584, 905] },
+    { id: 'kyoshiro-family', unit: 'episode', two: [], one: [920, 920] },
+    { id: 'kyoshiro-family', unit: 'chapter', two: [], one: [927, 932] },
+    { id: 'cp0', unit: 'episode', two: [635, 1067], one: [1068, 1079] },
+    { id: 'cp0', unit: 'chapter', two: [705, 1040], one: [1041, 1052] },
   ])(
-    'cover $covered on $id while it lists nobody',
-    ({ covered, id, points }) => {
-      const [first = 0, last = 0, ...chapters] = points
-      const bookmarks = [
-        null,
-        ...[first, last].map((at) => bookmarkAt('episode', at)),
-        ...chapters.map((at) => bookmarkAt('chapter', at)),
-      ]
+    'send two covered on $id at $two and never the one at $one ($unit)',
+    ({ id, one, two, unit }) => {
+      const sent = (count: number): number | undefined =>
+        factionBands(id, readerOf(archive, unit, count))?.covered.length
+      const covered = (count: number): number =>
+        coveredOn(archive, id, bookmarkAt(unit, count)).length
 
-      for (const bookmark of bookmarks) {
-        const reader = pageReader(archive, bookmark, { id, locale: 'en' })
-        const bands = factionBands(id, reader)
-
-        expect(bands).toMatchObject({ current: [], former: [] })
-        expect(bands?.covered).toHaveLength(covered)
+      for (const count of two) {
+        expect([covered(count), sent(count)]).toStrictEqual([2, 2])
+      }
+      for (const count of one) {
+        expect([covered(count), sent(count)]).toStrictEqual([1, 0])
       }
     },
   )
