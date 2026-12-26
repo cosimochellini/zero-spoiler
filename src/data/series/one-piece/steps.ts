@@ -1,4 +1,5 @@
 import type { LocalizedText } from '~/data/types'
+import type { Faction } from '~/lib/view/faction'
 
 import type { OnePieceAffiliation } from './records/saga'
 
@@ -58,9 +59,6 @@ export const allied = (
   ...steps.map((step) => inAlliance(step)),
   { ...(steps.at(-1) ?? steps[0]), ...ALLIANCE_ENDS },
 ]
-
-/** A group an affiliation can tag. */
-export type Faction = NonNullable<OnePieceAffiliation['factions']>[number]
 
 /** A group, the chapters that open and close it, and the groups kept beside. */
 export interface PastTie {
