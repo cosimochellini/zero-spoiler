@@ -880,42 +880,43 @@ saga's in `<saga>.factions.ts`, as
 (#2015),
 [the Dressrosa saga's](content-provenance/one-piece-factions-dressrosa.md)
 (#2016), [the Wano saga's](content-provenance/one-piece-factions-wano.md)
-(#2017) and
-[the Egghead saga's](content-provenance/one-piece-factions-egghead.md) (#2018).
-It opens no page until #2008. Filing and opening are separate: a series lists
-`faction` in its `kinds` with its first record, and `features.factionPages`
-opens `/{series}/{locale}/factions` and `/{series}/{locale}/factions/{id}`, the
-link in the bar, the links from a character's facts and the sitemap entries. The
-index sends the open factions and one fog block, up to the end of the demo with
-no bookmark. (`features.factions` is something else, the fruit album's faction
-view.) `factionMembers` (`src/server/archive/factions.server.ts`) is the one
-reader of a faction's members at a bookmark. Current: the latest affiliation
-entry reached tags the group, or the character holds a seat of it by their own
-page's rule (`seatsHeldBy`: a body that has ended seats no one). Former: whoever
-was and no longer is, and the `deceased`; `presumed-dead` moves nobody, and a
-later status other than `deceased` moves the dead back. Covered: a character not
-reached yet whose membership opens with their own record. One who joins, or is
-revealed, later is absent from every list and count until then, since a covered
-tile's threshold would tell who it is about. One whose record opens in several
-factions at once is covered in one alone (`homeOf`), since the same handle and
-threshold on two pages would tell that somebody is in both: the faction that
-opens last in the reader's medium, on a tie the first in the order of the tags.
-The archive fixes that choice, not the bookmark, so until that faction opens the
-character is on no page and in no count. With no bookmark the medium is the
-episode. A faction's page is built as an arc's: the stage, a generic page under
-fog whose "Show anyway" lifts the stage alone (`liftFaction`), and the members
-apart (`loadFactionBands`, `reads: 'band'`), drawn with no bookmark at the
-demo's end once the demo has reached the faction, else at the faction's own
-first appearance; the banner says how far (`visitor.faction`). It lists the
-current members, the former ones and one fog block, and draws no band for an
-empty list. It links the faction's section of the ranks page when that page
-lists it for the same reader (`powerPage`). The drawings past the first few of
-each band come through `loadDrawings`, except with no bookmark past the demo,
-where that call would not send the page's (#2385). A character's facts link the
-factions they belong to now that the reader has opened (`factionLinks`, the same
-rule): the affiliation line itself when it is a faction's name and nothing more,
-else a row of their own; a seat leaves out its body's name when that body is the
-one faction linked. Factions have no social pictures yet.
+(#2017), [the Egghead saga's](content-provenance/one-piece-factions-egghead.md)
+(#2018) and [the Elbaph saga's](content-provenance/one-piece-factions-elbaf.md)
+(#2019). It opens no page until #2008. Filing and opening are separate: a series
+lists `faction` in its `kinds` with its first record, and
+`features.factionPages` opens `/{series}/{locale}/factions` and
+`/{series}/{locale}/factions/{id}`, the link in the bar, the links from a
+character's facts and the sitemap entries. The index sends the open factions and
+one fog block, up to the end of the demo with no bookmark. (`features.factions`
+is something else, the fruit album's faction view.) `factionMembers`
+(`src/server/archive/factions.server.ts`) is the one reader of a faction's
+members at a bookmark. Current: the latest affiliation entry reached tags the
+group, or the character holds a seat of it by their own page's rule
+(`seatsHeldBy`: a body that has ended seats no one). Former: whoever was and no
+longer is, and the `deceased`; `presumed-dead` moves nobody, and a later status
+other than `deceased` moves the dead back. Covered: a character not reached yet
+whose membership opens with their own record. One who joins, or is revealed,
+later is absent from every list and count until then, since a covered tile's
+threshold would tell who it is about. One whose record opens in several factions
+at once is covered in one alone (`homeOf`), since the same handle and threshold
+on two pages would tell that somebody is in both: the faction that opens last in
+the reader's medium, on a tie the first in the order of the tags. The archive
+fixes that choice, not the bookmark, so until that faction opens the character
+is on no page and in no count. With no bookmark the medium is the episode. A
+faction's page is built as an arc's: the stage, a generic page under fog whose
+"Show anyway" lifts the stage alone (`liftFaction`), and the members apart
+(`loadFactionBands`, `reads: 'band'`), drawn with no bookmark at the demo's end
+once the demo has reached the faction, else at the faction's own first
+appearance; the banner says how far (`visitor.faction`). It lists the current
+members, the former ones and one fog block, and draws no band for an empty list.
+It links the faction's section of the ranks page when that page lists it for the
+same reader (`powerPage`). The drawings past the first few of each band come
+through `loadDrawings`, except with no bookmark past the demo, where that call
+would not send the page's (#2385). A character's facts link the factions they
+belong to now that the reader has opened (`factionLinks`, the same rule): the
+affiliation line itself when it is a faction's name and nothing more, else a row
+of their own; a seat leaves out its body's name when that body is the one
+faction linked. Factions have no social pictures yet.
 
 Content routes are `/<series>/<locale>/…`; `/<locale>` is the hub and hosts
 legal/privacy pages. Unknown series and locales return 404. A 404 without a

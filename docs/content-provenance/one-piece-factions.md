@@ -10,10 +10,11 @@ saga adds its own (#2009 to #2019),
 [the Summit War saga](one-piece-factions-summit-war.md),
 [the Fish-Man Island saga](one-piece-factions-fish-man-island.md),
 [the Dressrosa saga](one-piece-factions-dressrosa.md),
-[the Wano saga](one-piece-factions-wano.md) and
-[the Egghead saga](one-piece-factions-egghead.md) among them. They were every
-group of `src/i18n/dictionaries/one-piece/factions.ts` but `independent`. Read
-through the English One Piece MediaWiki API at the revisions linked below, on
+[the Wano saga](one-piece-factions-wano.md),
+[the Egghead saga](one-piece-factions-egghead.md) and
+[the Elbaph saga](one-piece-factions-elbaf.md) among them. They were every group
+of `src/i18n/dictionaries/one-piece/factions.ts` but `independent`. Read through
+the English One Piece MediaWiki API at the revisions linked below, on
 2026-12-25. No manga page, anime frame, subtitle or transcript was viewed: a
 synopsis says what is told in a scene, seldom the exact words. The pages open in
 #2008.
@@ -187,9 +188,10 @@ both media 5 current and 0 former.
 
 With the members of [the East Blue saga](one-piece-factions-east-blue.md), T
 Bone, of [the Water Seven saga](one-piece-factions-water-seven.md), Sentomaru,
-of [the Summit War saga](one-piece-factions-summit-war.md), and six members of
-[the Egghead saga](one-piece-factions-egghead.md), at the end of both media 31
-current and 7 former.
+of [the Summit War saga](one-piece-factions-summit-war.md), six members of
+[the Egghead saga](one-piece-factions-egghead.md) and Dragon, of
+[the Elbaph saga](one-piece-factions-elbaf.md), at the end of the anime 31
+current and 7 former; of the manga (chapter 1172) 31 and 8.
 
 | Member               | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | -------------------- | -------------: | --------------: | -------------: | --------------: |
@@ -463,9 +465,9 @@ and 0.
 
 ### Kuja Pirates
 
-With six members of [the Summit War saga](one-piece-factions-summit-war.md), at
-the end of the anime 9 current and 0 former; of the manga (chapter 1172) 8
-and 0.
+With six members of [the Summit War saga](one-piece-factions-summit-war.md) and
+Shakky, of [the Elbaph saga](one-piece-factions-elbaf.md), at the end of the
+anime 9 current and 0 former; of the manga (chapter 1172) 8 and 1.
 
 | Member          | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | --------------- | -------------: | --------------: | -------------: | --------------: |
@@ -582,9 +584,9 @@ and 3 former; of the manga (chapter 1172) 22 and 5.
 
 ### Straw Hat Grand Fleet
 
-With thirteen members of [the Dressrosa saga](one-piece-factions-dressrosa.md),
-at the end of the anime 16 current and 0 former; of the manga (chapter 1172) 16
-and 0.
+With thirteen members of [the Dressrosa saga](one-piece-factions-dressrosa.md)
+and four of [the Elbaph saga](one-piece-factions-elbaf.md), at the end of both
+media 20 current and 0 former.
 
 | Member          | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | --------------- | -------------: | --------------: | -------------: | --------------: |
@@ -653,8 +655,9 @@ both media 9 current and 0 former.
 
 ### Knights of God
 
-With Garling, of [the Egghead saga](one-piece-factions-egghead.md), at the end
-of both media 3 current and 1 former.
+With Garling, of [the Egghead saga](one-piece-factions-egghead.md), and Shamrock
+and Harald, of [the Elbaph saga](one-piece-factions-elbaf.md), at the end of the
+anime 4 current and 1 former; of the manga (chapter 1172) 4 and 2.
 
 | Member               | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | -------------------- | -------------: | --------------: | -------------: | --------------: |
@@ -682,7 +685,6 @@ faction's list is short, except where its saga's issue has landed:
 | Ninja-Pirate-Mink-Samurai Alliance | Hyogoro                                                                                            |
 | Nine Red Scabbards                 | Ashura Doji, Denjiro, Inuarashi, Kawamatsu, Kiku, Kyoshiro                                         |
 | Kurozumi family                    | Kazenbo                                                                                            |
-| Knights of God                     | Figarland Shamrock                                                                                 |
 
 ### Under fog in one faction alone
 
