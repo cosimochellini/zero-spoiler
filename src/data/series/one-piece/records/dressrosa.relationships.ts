@@ -1207,7 +1207,7 @@ const retained = {
     type: { en: 'Half-brother he frees', it: 'Fratellastro che libera' },
     summary: {
       en: 'Once he knows how their father died, Hajrudin undoes Loki’s last cuff and asks him to fight for Elbaph with him.',
-      it: 'Quando sa come è morto il padre, Hajrudin toglie a Loki l’ultima manetta e gli chiede di combattere con lui per Erbaf.',
+      it: 'Quando scopre com’è morto il loro padre, Hajrudin toglie a Loki l’ultima manetta e gli chiede di combattere con lui per Erbaf.',
     },
   },
   hajLokiHostile: {

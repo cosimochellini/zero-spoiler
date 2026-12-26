@@ -1126,7 +1126,7 @@ const links = {
     },
     summary: {
       en: 'At Loki’s request Jarul hides how Harald died, and later protects him from those who want him executed.',
-      it: 'Su richiesta di Loki, Jarl nasconde come è morto Harald, e in seguito lo protegge da chi vuole la sua esecuzione.',
+      it: 'Su richiesta di Loki, Jarl tiene nascosto com’è morto Harald, e in seguito lo protegge da chi vuole la sua esecuzione.',
     },
   },
   'jarulLokiCleared': {

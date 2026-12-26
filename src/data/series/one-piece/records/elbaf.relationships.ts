@@ -322,7 +322,7 @@ const links = {
     },
     summary: {
       en: 'Losing himself to Im’s orders, Harald begs Loki to eat the royal family’s devil fruit and kill him.',
-      it: 'Mentre perde se stesso agli ordini di Im, Harald supplica Loki di mangiare il frutto del diavolo della famiglia reale e di ucciderlo.',
+      it: 'Mentre gli ordini di Im prendono il sopravvento, Harald supplica Loki di mangiare il frutto del diavolo della famiglia reale e di ucciderlo.',
     },
   },
   lokiHaraldKilled: {
@@ -371,7 +371,7 @@ const links = {
     },
     summary: {
       en: 'Once he knows how their father died, Hajrudin undoes Loki’s last cuff and apologises to him.',
-      it: 'Quando sa come è morto il padre, Hajrudin toglie a Loki l’ultima manetta e gli chiede scusa.',
+      it: 'Quando scopre com’è morto il loro padre, Hajrudin toglie a Loki l’ultima manetta e gli chiede scusa.',
     },
   },
   lokiRocks: {
@@ -507,7 +507,7 @@ const links = {
     },
     summary: {
       en: 'Losing himself to Im’s orders, Harald begs Loki to eat the royal family’s devil fruit and kill him.',
-      it: 'Mentre perde se stesso agli ordini di Im, Harald supplica Loki di mangiare il frutto del diavolo della famiglia reale e di ucciderlo.',
+      it: 'Mentre gli ordini di Im prendono il sopravvento, Harald supplica Loki di mangiare il frutto del diavolo della famiglia reale e di ucciderlo.',
     },
   },
   haraldLokiKiller: {
@@ -518,7 +518,7 @@ const links = {
     },
     summary: {
       en: 'Before Im’s orders take hold of him again, Harald tells Loki he loves him. Then Loki kills him.',
-      it: 'Prima che gli ordini di Im lo riprendano, Harald dice a Loki che gli vuole bene. Poi Loki lo uccide.',
+      it: 'Prima che gli ordini di Im abbiano di nuovo la meglio, Harald dice a Loki che gli vuole bene. Poi Loki lo uccide.',
     },
   },
   haraldJarulWounded: {

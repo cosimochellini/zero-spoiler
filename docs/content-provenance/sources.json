@@ -18362,6 +18362,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2134209",
       "contentSha256": "d5501a4504599b5fead36904ee89dd18c5da5b664c9032c857ee74b4e5c5d3cc"
     },
+    "en-Loki-2140416.json": {
+      "locale": "en",
+      "title": "Loki",
+      "revision": 2140416,
+      "revisionDate": "2026-12-08T15:21:17Z",
+      "url": "https://onepiece.fandom.com/wiki/Loki",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2140416",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2140416",
+      "contentSha256": "a0bff3e75002bfd8626226ef1b31dde4a4f07ca879c27c7d544223a23b2ebb6c"
+    },
     "en-Lola_(Zombie).json": {
       "locale": "en",
       "title": "Lola (Zombie)",
