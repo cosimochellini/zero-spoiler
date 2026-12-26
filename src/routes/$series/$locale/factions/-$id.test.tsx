@@ -144,6 +144,8 @@ describe('a faction’s page', () => {
     expect(headings()).toStrictEqual(['Zoldyck family'])
     expect(screen.queryByRole('link')).not.toBeInTheDocument()
     expect(screen.queryByText(/later in the story/u)).not.toBeInTheDocument()
+    // The line that says so is One Piece's alone (#2008).
+    expect(screen.queryByText(/No members/u)).not.toBeInTheDocument()
   })
 
   it.each(LOCALES)(
