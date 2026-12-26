@@ -101,6 +101,17 @@ const untilCrewEnds = (
   { episode: 736, chapter: 793, value: former },
 ]
 
+/** The officers' last step in the crew, which ends with their arrest. */
+const OFFICER_ARRESTED: OnePieceAffiliation = {
+  episode: 736,
+  chapter: 793,
+  factions: ['independent'],
+  value: {
+    it: 'Un tempo ufficiale dei Pirati di Donquijote, in arresto',
+    en: 'Once an officer of the Donquixote Pirates, under arrest',
+  },
+}
+
 /** The role of its officers, from the gate of their own record. */
 const donquixoteOfficer = (episode: number, chapter: number): RoleStep[] =>
   untilCrewEnds(
@@ -2573,15 +2584,7 @@ export const dressrosa: OnePieceSaga = {
           factions: ['donquixote-pirates'],
           value: TREBOL_ARMY,
         },
-        {
-          episode: 736,
-          chapter: 793,
-          factions: ['independent'],
-          value: {
-            it: 'Un tempo ufficiale dei Pirati di Donquijote, in arresto',
-            en: 'Once an officer of the Donquixote Pirates, under arrest',
-          },
-        },
+        OFFICER_ARRESTED,
       ],
       devilFruit: [
         { episode: 663, chapter: 731, value: ['hobby-hobby-fruit'] },
@@ -2714,15 +2717,7 @@ export const dressrosa: OnePieceSaga = {
           factions: ['donquixote-pirates'],
           value: DIAMANTE_ARMY,
         },
-        {
-          episode: 736,
-          chapter: 793,
-          factions: ['independent'],
-          value: {
-            it: 'Un tempo ufficiale dei Pirati di Donquijote, in arresto',
-            en: 'Once an officer of the Donquixote Pirates, under arrest',
-          },
-        },
+        OFFICER_ARRESTED,
       ],
       devilFruit: [{ episode: 667, chapter: 735, value: ['swim-swim-fruit'] }],
     },
@@ -2752,15 +2747,7 @@ export const dressrosa: OnePieceSaga = {
           factions: ['donquixote-pirates'],
           value: DIAMANTE_ARMY,
         },
-        {
-          episode: 736,
-          chapter: 793,
-          factions: ['independent'],
-          value: {
-            it: 'Un tempo ufficiale dei Pirati di Donquijote, in arresto',
-            en: 'Once an officer of the Donquixote Pirates, under arrest',
-          },
-        },
+        OFFICER_ARRESTED,
       ],
     },
     'lao-g': {
@@ -2789,15 +2776,7 @@ export const dressrosa: OnePieceSaga = {
           factions: ['donquixote-pirates'],
           value: DIAMANTE_ARMY,
         },
-        {
-          episode: 736,
-          chapter: 793,
-          factions: ['independent'],
-          value: {
-            it: 'Un tempo ufficiale dei Pirati di Donquijote, in arresto',
-            en: 'Once an officer of the Donquixote Pirates, under arrest',
-          },
-        },
+        OFFICER_ARRESTED,
       ],
     },
     'machvise': {
@@ -2825,15 +2804,7 @@ export const dressrosa: OnePieceSaga = {
           factions: ['donquixote-pirates'],
           value: DIAMANTE_ARMY,
         },
-        {
-          episode: 736,
-          chapter: 793,
-          factions: ['independent'],
-          value: {
-            it: 'Un tempo ufficiale dei Pirati di Donquijote, in arresto',
-            en: 'Once an officer of the Donquixote Pirates, under arrest',
-          },
-        },
+        OFFICER_ARRESTED,
       ],
       devilFruit: [{ episode: 682, chapter: 747, value: ['ton-ton-fruit'] }],
     },
@@ -2862,15 +2833,7 @@ export const dressrosa: OnePieceSaga = {
           factions: ['donquixote-pirates'],
           value: TREBOL_ARMY,
         },
-        {
-          episode: 736,
-          chapter: 793,
-          factions: ['independent'],
-          value: {
-            it: 'Un tempo ufficiale dei Pirati di Donquijote, in arresto',
-            en: 'Once an officer of the Donquixote Pirates, under arrest',
-          },
-        },
+        OFFICER_ARRESTED,
       ],
       devilFruit: [{ episode: 648, chapter: 718, value: ['art-art-fruit'] }],
     },
@@ -2960,15 +2923,7 @@ export const dressrosa: OnePieceSaga = {
             en: 'Donquixote Pirates, Pica Army officer',
           },
         },
-        {
-          episode: 736,
-          chapter: 793,
-          factions: ['independent'],
-          value: {
-            it: 'Un tempo ufficiale dei Pirati di Donquijote, in arresto',
-            en: 'Once an officer of the Donquixote Pirates, under arrest',
-          },
-        },
+        OFFICER_ARRESTED,
       ],
       devilFruit: [{ episode: 673, chapter: 740, value: ['pop-pop-fruit'] }],
     },
