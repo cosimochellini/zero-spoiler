@@ -858,6 +858,14 @@ const retained = {
       it: 'Karl accompagna Bibi nella missione e resta al suo fianco.',
     },
   },
+  viviKarooFormer: {
+    character: 'karoo',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'Karoo accompanied Vivi on her mission and stayed at her side.',
+      it: 'Karl ha accompagnato Bibi nella missione ed è rimasto al suo fianco.',
+    },
+  },
   viviLuffyEscort: {
     character: 'monkey-d-luffy',
     type: { en: 'Escort', it: 'Accompagnatore' },
@@ -880,6 +888,14 @@ const retained = {
     summary: {
       en: 'Kohza was Vivi’s childhood friend and now leads the rebellion against her father.',
       it: 'Kosa era amico di Bibi da bambino e ora guida la ribellione contro suo padre.',
+    },
+  },
+  viviKohzaFormer: {
+    character: 'kohza',
+    type: { en: 'Childhood friend', it: 'Amico d’infanzia' },
+    summary: {
+      en: 'Kohza was Vivi’s childhood friend and led the rebellion against her father.',
+      it: 'Kosa era amico di Bibi da bambino e ha guidato la ribellione contro suo padre.',
     },
   },
   viviLuffyAlly: {
@@ -1010,6 +1026,14 @@ const retained = {
       it: 'Dori e Brogi continuano da cent’anni il loro duello a Little Garden.',
     },
   },
+  dorryRivalFormer: {
+    character: 'brogy',
+    type: { en: 'Friend and duelling rival', it: 'Amico e rivale in duello' },
+    summary: {
+      en: 'Dorry and Brogy duelled on Little Garden for a hundred years.',
+      it: 'Dori e Brogi si sono sfidati in duello a Little Garden per cent’anni.',
+    },
+  },
   dorryLuffy: {
     character: 'monkey-d-luffy',
     type: { en: 'Ally', it: 'Alleato' },
@@ -1048,6 +1072,14 @@ const retained = {
     summary: {
       en: 'Brogy and Dorry have continued their duel on Little Garden for a hundred years.',
       it: 'Brogi e Dori continuano da cent’anni il loro duello a Little Garden.',
+    },
+  },
+  brogyRivalFormer: {
+    character: 'dorry',
+    type: { en: 'Friend and duelling rival', it: 'Amico e rivale in duello' },
+    summary: {
+      en: 'Brogy and Dorry duelled on Little Garden for a hundred years.',
+      it: 'Brogi e Dori si sono sfidati in duello a Little Garden per cent’anni.',
     },
   },
   brogyLuffy: {
@@ -1339,6 +1371,14 @@ const retained = {
     summary: {
       en: 'Igaram leads Cobra’s royal guard and protects Vivi on her mission.',
       it: 'Igaram guida la guardia reale di Cobra e protegge Bibi durante la missione.',
+    },
+  },
+  cobraIgaramMission: {
+    character: 'igaram',
+    type: { en: 'Guard captain', it: 'Capitano della guardia' },
+    summary: {
+      en: 'Igaram leads Cobra’s royal guard and protected Vivi on her mission.',
+      it: 'Igaram guida la guardia reale di Cobra e ha protetto Bibi durante la missione.',
     },
   },
   cobraIgaramFormer: {
@@ -2227,11 +2267,22 @@ export const alabastaRelationships = {
       ],
     },
     {
+      episode: 127,
+      chapter: 211,
+      value: [
+        retained.viviCobra,
+        retained.viviKarooFormer,
+        retained.viviLuffyAlly,
+        retained.viviIgaram,
+        retained.viviKohzaFormer,
+      ],
+    },
+    {
       episode: 129,
       chapter: 216,
       value: [
         retained.viviCobra,
-        retained.viviKaroo,
+        retained.viviKarooFormer,
         retained.viviLuffyFriend,
         retained.viviIgaram,
         retained.viviKohzaReconciled,
@@ -2242,7 +2293,7 @@ export const alabastaRelationships = {
       chapter: 1054,
       value: [
         retained.viviCobraDead,
-        retained.viviKaroo,
+        retained.viviKarooFormer,
         retained.viviLuffyFriend,
         retained.viviIgaram,
         retained.viviKohzaReconciled,
@@ -2253,7 +2304,7 @@ export const alabastaRelationships = {
       chapter: 1074,
       value: [
         retained.viviCobraDead,
-        retained.viviKaroo,
+        retained.viviKarooFormer,
         retained.viviLuffyFriend,
         retained.viviWapol,
         retained.viviMorgans,
@@ -2265,7 +2316,7 @@ export const alabastaRelationships = {
       chapter: 1085,
       value: [
         retained.viviCobraDead,
-        retained.viviKaroo,
+        retained.viviKarooFormer,
         retained.viviLuffyFriend,
         retained.viviWapolEscape,
         retained.viviMorgans,
@@ -2347,15 +2398,24 @@ export const alabastaRelationships = {
       value: [retained.dorryRival, retained.dorryLuffy],
     },
     {
+      episode: 1109,
+      chapter: 1076,
+      value: [retained.dorryRivalFormer, retained.dorryLuffy],
+    },
+    {
       episode: 1112,
       chapter: 1079,
-      value: [retained.dorryRival, retained.dorryLuffy, retained.dorryShanks],
+      value: [
+        retained.dorryRivalFormer,
+        retained.dorryLuffy,
+        retained.dorryShanks,
+      ],
     },
     {
       episode: 1144,
       chapter: 1110,
       value: [
-        retained.dorryRival,
+        retained.dorryRivalFormer,
         retained.dorryLuffyRescue,
         retained.dorryShanks,
       ],
@@ -2388,10 +2448,19 @@ export const alabastaRelationships = {
       value: [retained.brogyRival, retained.brogyUsopp, retained.brogyLuffy],
     },
     {
+      episode: 1109,
+      chapter: 1076,
+      value: [
+        retained.brogyRivalFormer,
+        retained.brogyUsopp,
+        retained.brogyLuffy,
+      ],
+    },
+    {
       episode: 1112,
       chapter: 1079,
       value: [
-        retained.brogyRival,
+        retained.brogyRivalFormer,
         retained.brogyUsopp,
         retained.brogyLuffy,
         retained.brogyShanks,
@@ -2401,7 +2470,7 @@ export const alabastaRelationships = {
       episode: 1144,
       chapter: 1110,
       value: [
-        retained.brogyRival,
+        retained.brogyRivalFormer,
         retained.brogyUsopp,
         retained.brogyLuffyRescue,
         retained.brogyShanks,
@@ -2630,11 +2699,21 @@ export const alabastaRelationships = {
       ],
     },
     {
+      episode: 127,
+      chapter: 211,
+      value: [
+        retained.cobraVivi,
+        retained.cobraIgaramMission,
+        retained.cobraPell,
+        retained.cobraChaka,
+      ],
+    },
+    {
       episode: 128,
       chapter: 213,
       value: [
         retained.cobraVivi,
-        retained.cobraIgaram,
+        retained.cobraIgaramMission,
         retained.cobraPell,
         retained.cobraChaka,
         retained.cobraLuffy,

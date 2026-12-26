@@ -310,6 +310,17 @@ const links = {
       it: 'Jinbe lascia la cella e si unisce alla fuga per impedire l’esecuzione di Ace.',
     },
   },
+  jinbeAceRescueFormer: {
+    character: 'portgas-d-ace',
+    type: {
+      en: 'Friend he tried to rescue',
+      it: 'Amico che ha cercato di salvare',
+    },
+    summary: {
+      en: 'Jinbe left his cell and joined the escape to prevent Ace’s execution.',
+      it: 'Jinbe ha lasciato la cella e si è unito alla fuga per impedire l’esecuzione di Ace.',
+    },
+  },
   jinbeAceLost: {
     character: 'portgas-d-ace',
     type: {
@@ -804,8 +815,8 @@ const links = {
     character: 'marshall-d-teach',
     type: { en: 'Captor', it: 'Carceriere' },
     summary: {
-      en: 'Blackbeard holds Bonney prisoner and tries to trade her to the Marines for a ship.',
-      it: 'Barbanera tiene Bonney prigioniera e cerca di scambiarla con la Marina in cambio di una nave.',
+      en: 'Blackbeard held Bonney prisoner and tried to trade her to the Marines for a ship.',
+      it: 'Barbanera ha tenuto Bonney prigioniera e ha cercato di scambiarla con la Marina in cambio di una nave.',
     },
   },
   bonneyLuffy: {
@@ -1074,6 +1085,14 @@ const links = {
     summary: {
       en: 'Inazuma works with Ivankov in the hidden refuge inside Impel Down.',
       it: 'Inazuma collabora con Ivankov nel rifugio nascosto dentro Impel Down.',
+    },
+  },
+  ivaInazumaFormer: {
+    character: 'inazuma',
+    type: { en: 'Companion in the escape', it: 'Compagno nella fuga' },
+    summary: {
+      en: 'Inazuma worked with Ivankov in the hidden refuge inside Impel Down.',
+      it: 'Inazuma ha collaborato con Ivankov nel rifugio nascosto dentro Impel Down.',
     },
   },
   ivaLuffy: {
@@ -1471,11 +1490,20 @@ export const majorRelationships = {
       ],
     },
     {
+      episode: 483,
+      chapter: 574,
+      value: [
+        links.jinbeLuffyAlly,
+        links.jinbeAceRescueFormer,
+        links.jinbeWhitebeard,
+      ],
+    },
+    {
       episode: 485,
       chapter: 576,
       value: [
         links.jinbeLuffyAlly,
-        links.jinbeAceRescue,
+        links.jinbeAceRescueFormer,
         links.jinbeWhitebeardFormer,
       ],
     },
@@ -2030,12 +2058,22 @@ export const majorRelationships = {
       value: [links.ivaLuffy, links.ivaDragon, links.ivaInazuma, links.ivaBon],
     },
     {
+      episode: 451,
+      chapter: 548,
+      value: [
+        links.ivaLuffy,
+        links.ivaDragon,
+        links.ivaInazumaFormer,
+        links.ivaBon,
+      ],
+    },
+    {
       episode: 469,
       chapter: 560,
       value: [
         links.ivaLuffy,
         links.ivaDragon,
-        links.ivaInazuma,
+        links.ivaInazumaFormer,
         links.ivaKuma,
         links.ivaBon,
       ],
@@ -2048,7 +2086,7 @@ export const majorRelationships = {
         links.ivaGinny,
         links.ivaDragon,
         links.ivaLuffy,
-        links.ivaInazuma,
+        links.ivaInazumaFormer,
       ],
     },
   ],

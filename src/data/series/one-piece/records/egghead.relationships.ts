@@ -445,6 +445,14 @@ const links = {
       it: 'York mangia per Edison mentre lui lavora a nuove idee.',
     },
   },
+  'yorkEdisonFormer': {
+    character: 'edison',
+    type: { en: 'Fellow satellite', it: 'Altro satellite' },
+    summary: {
+      en: 'York ate for Edison while he worked on new ideas.',
+      it: 'York mangiava per Edison mentre lui lavorava a nuove idee.',
+    },
+  },
   'yorkStellaTraitor': {
     character: 'vegapunk',
     type: { en: 'Original she betrays', it: 'Originale che tradisce' },
@@ -1713,7 +1721,7 @@ export const eggheadRelationships = {
     {
       episode: 1111,
       chapter: 1078,
-      value: [links.yorkStellaTraitor, links.yorkShaka, links.yorkEdison],
+      value: [links.yorkStellaTraitor, links.yorkShaka, links.yorkEdisonFormer],
     },
     {
       episode: 1112,
@@ -1722,7 +1730,7 @@ export const eggheadRelationships = {
         links.yorkStellaTraitor,
         links.yorkShaka,
         links.yorkSnake,
-        links.yorkEdison,
+        links.yorkEdisonFormer,
       ],
     },
     {
@@ -1733,7 +1741,7 @@ export const eggheadRelationships = {
         links.yorkShaka,
         links.yorkSnake,
         links.yorkMars,
-        links.yorkEdison,
+        links.yorkEdisonFormer,
       ],
     },
     {

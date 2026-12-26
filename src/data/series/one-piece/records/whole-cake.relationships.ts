@@ -873,6 +873,14 @@ const links = {
       it: 'Big Mom maltratta Chiffon perché somiglia a Laura, che ha rifiutato un matrimonio combinato.',
     },
   },
+  'chiffonLinlinFormer': {
+    character: 'charlotte-linlin',
+    type: { en: 'Abusive mother', it: 'Madre violenta' },
+    summary: {
+      en: 'Big Mom mistreated Chiffon because she resembled Lola, who had refused an arranged marriage.',
+      it: 'Big Mom maltrattava Chiffon perché somigliava a Laura, che aveva rifiutato un matrimonio combinato.',
+    },
+  },
   'chiffonPudding': {
     character: 'charlotte-pudding',
     type: { en: 'Sister and fellow baker', it: 'Sorella e compagna in cucina' },
@@ -1516,6 +1524,14 @@ const links = {
       it: 'Weeble segue gli ordini della madre e dà la caccia agli ex alleati di Barbabianca per l’eredità.',
     },
   },
+  'weevilBakkinFormer': {
+    character: 'bakkin',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'Weevil followed his mother’s orders to hunt Whitebeard’s former allies for an inheritance.',
+      it: 'Weeble seguiva gli ordini della madre e dava la caccia agli ex alleati di Barbabianca per l’eredità.',
+    },
+  },
   'weevilNewgate': {
     character: 'edward-newgate',
     type: { en: 'Claimed father', it: 'Padre dichiarato' },
@@ -1538,6 +1554,14 @@ const links = {
     summary: {
       en: 'Miss Buckin directs Weevil to pursue Whitebeard’s alleged fortune.',
       it: 'Miss Bakkin indirizza Weeble alla ricerca della presunta fortuna di Barbabianca.',
+    },
+  },
+  'bakkinWeevilFormer': {
+    character: 'edward-weevil',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'Miss Buckin directed Weevil to pursue Whitebeard’s alleged fortune.',
+      it: 'Miss Bakkin indirizzava Weeble alla ricerca della presunta fortuna di Barbabianca.',
     },
   },
   'bakkinNewgate': {
@@ -2978,12 +3002,17 @@ export const wholeCakeRelationships = {
       value: [links.chiffonBege, links.chiffonLola, links.chiffonLinlin],
     },
     {
+      episode: 843,
+      chapter: 872,
+      value: [links.chiffonBege, links.chiffonLola, links.chiffonLinlinFormer],
+    },
+    {
       episode: 845,
       chapter: 874,
       value: [
         links.chiffonBege,
         links.chiffonLola,
-        links.chiffonLinlin,
+        links.chiffonLinlinFormer,
         links.chiffonPudding,
       ],
     },
@@ -2997,7 +3026,7 @@ export const wholeCakeRelationships = {
         links.chiffonLola,
         links.chiffonPound,
         links.chiffonPudding,
-        links.chiffonLinlin,
+        links.chiffonLinlinFormer,
       ],
     },
   ],
@@ -3417,7 +3446,7 @@ export const wholeCakeRelationships = {
     {
       episode: 1105,
       chapter: 1073,
-      value: [links.weevilBakkin, links.weevilNewgate, links.weevilRyo],
+      value: [links.weevilBakkinFormer, links.weevilNewgate, links.weevilRyo],
     },
   ],
   'bakkin': [
@@ -3430,7 +3459,7 @@ export const wholeCakeRelationships = {
       episode: 1105,
       chapter: 1073,
       value: [
-        links.bakkinWeevil,
+        links.bakkinWeevilFormer,
         links.bakkinMarco,
         links.bakkinStussy,
         links.bakkinNewgate,

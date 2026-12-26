@@ -523,6 +523,17 @@ const retained = {
       it: 'Sengoku rivela l’identità del padre di Ace prima dell’esecuzione a Marineford.',
     },
   },
+  sengokuAceFormer: {
+    character: 'portgas-d-ace',
+    type: {
+      en: 'Prisoner he wanted executed',
+      it: 'Prigioniero che voleva giustiziare',
+    },
+    summary: {
+      en: 'Sengoku announced Ace’s parentage before the execution at Marineford.',
+      it: 'Sengoku ha rivelato l’identità del padre di Ace prima dell’esecuzione a Marineford.',
+    },
+  },
   sengokuWhitebeard: {
     character: 'edward-newgate',
     type: { en: 'Enemy commander', it: 'Comandante nemico' },
@@ -554,8 +565,8 @@ const retained = {
     character: 'donquixote-rosinante',
     type: { en: 'Undercover officer', it: 'Ufficiale infiltrato' },
     summary: {
-      en: 'Rosinante reports to Sengoku while infiltrating Doflamingo’s crew.',
-      it: 'Rosinante riferisce a Sengoku mentre si infiltra nella ciurma di Do Flamingo.',
+      en: 'Rosinante reported to Sengoku while infiltrating Doflamingo’s crew.',
+      it: 'Rosinante riferiva a Sengoku mentre era infiltrato nella ciurma di Do Flamingo.',
     },
   },
   sengokuRosinanteSon: {
@@ -1348,12 +1359,23 @@ export const recurringRelationships = {
       ],
     },
     {
+      episode: 483,
+      chapter: 574,
+      value: [
+        retained.sengokuWhitebeard,
+        retained.sengokuAceFormer,
+        retained.sengokuGarp,
+        retained.sengokuDoffy,
+        retained.sengokuKuma,
+      ],
+    },
+    {
       episode: 487,
       chapter: 578,
       value: [
         retained.sengokuTeach,
         retained.sengokuWhitebeard,
-        retained.sengokuAce,
+        retained.sengokuAceFormer,
         retained.sengokuGarp,
       ],
     },
@@ -1365,7 +1387,7 @@ export const recurringRelationships = {
         retained.sengokuGarp,
         retained.sengokuWhitebeard,
         retained.sengokuTeach,
-        retained.sengokuAce,
+        retained.sengokuAceFormer,
       ],
     },
     {

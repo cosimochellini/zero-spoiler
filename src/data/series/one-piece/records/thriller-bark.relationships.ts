@@ -129,6 +129,17 @@ const links = {
       it: 'La sposa zombie Laura insegue Absalom e vuole sposarlo. Lui respinge le sue proposte.',
     },
   },
+  lolaAbsalomFormer: {
+    character: 'absalom',
+    type: {
+      en: 'Unrequited love of the zombie bride',
+      it: 'Amore non ricambiato della sposa zombie',
+    },
+    summary: {
+      en: 'The zombie bride Lola pursued Absalom and wanted to marry him. He rejected her advances.',
+      it: 'La sposa zombie Laura inseguiva Absalom e voleva sposarlo. Lui respingeva le sue proposte.',
+    },
+  },
   lolaNami: {
     character: 'nami',
     type: { en: 'Friend of the zombie bride', it: 'Amica della sposa zombie' },
@@ -666,7 +677,7 @@ const links = {
     type: { en: 'Master', it: 'Padrone' },
     summary: {
       en: 'Gyoro, Nin and Bao wake Moria, deliver reports and open the way to his special freezer on his orders.',
-      it: 'Gyoro, Nin e Bao svegliano Moria, gli portano notizie e aprono il suo congelatore speciale su suo ordine.',
+      it: 'Gyoro, Nin e Bao svegliano Moria, gli portano notizie e su suo ordine gli aprono la strada verso il suo congelatore speciale.',
     },
   },
   trioMoriaFormer: {
@@ -674,7 +685,7 @@ const links = {
     type: { en: 'Former master', it: 'Ex padrone' },
     summary: {
       en: 'Gyoro, Nin and Bao woke Moria, delivered reports and opened the way to his special freezer on his orders.',
-      it: 'Gyoro, Nin e Bao svegliavano Moria, gli portavano notizie e hanno aperto il suo congelatore speciale su suo ordine.',
+      it: 'Gyoro, Nin e Bao svegliavano Moria, gli portavano notizie e su suo ordine gli hanno aperto la strada verso il suo congelatore speciale.',
     },
   },
   riskyLola: {
@@ -1270,16 +1281,21 @@ export const thrillerBarkRelationships = {
       chapter: 471,
       value: [links.lolaNamiProtected, links.lolaAbsalom],
     },
+    {
+      episode: 373,
+      chapter: 481,
+      value: [links.lolaNamiProtected, links.lolaAbsalomFormer],
+    },
     // The Absalom card explicitly remains a fact about the zombie bride, not the human captain.
     {
       episode: 378,
       chapter: 486,
-      value: [links.lolaHumanNami, links.lolaAbsalom],
+      value: [links.lolaHumanNami, links.lolaAbsalomFormer],
     },
     {
       episode: 381,
       chapter: 489,
-      value: [links.lolaHumanNamiCard, links.lolaAbsalom],
+      value: [links.lolaHumanNamiCard, links.lolaAbsalomFormer],
     },
     // These are the human captain’s family ties; the zombie bride’s pursuit of Absalom is not transferred to her.
     {

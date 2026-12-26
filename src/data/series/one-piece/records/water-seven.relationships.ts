@@ -248,12 +248,20 @@ const retained = {
       it: 'Lucci si rivolta contro Iceburg e cerca i progetti che custodisce.',
     },
   },
+  iceburgLucciBetrayalFormer: {
+    character: 'rob-lucci',
+    type: { en: 'Undercover enemy', it: 'Nemico sotto copertura' },
+    summary: {
+      en: 'Lucci turned against Iceburg and sought the blueprints he protected.',
+      it: 'Lucci si è rivoltato contro Iceburg e cercava i progetti che custodiva.',
+    },
+  },
   iceburgTom: {
     character: 'tom',
     type: { en: 'Teacher', it: 'Maestro' },
     summary: {
-      en: 'Tom trains Iceburg as a shipwright alongside Franky.',
-      it: 'Tom insegna a Iceburg il mestiere di carpentiere insieme a Franky.',
+      en: 'Tom trained Iceburg as a shipwright alongside Franky.',
+      it: 'Tom ha insegnato a Iceburg il mestiere di carpentiere insieme a Franky.',
     },
   },
   iceburgFranky: {
@@ -458,8 +466,8 @@ const retained = {
     character: 'gold-roger',
     type: { en: 'Client', it: 'Committente' },
     summary: {
-      en: 'Tom builds the Oro Jackson for Roger and remains proud of his work despite his sentence.',
-      it: 'Tom costruisce la Oro Jackson per Roger e resta orgoglioso del proprio lavoro nonostante la condanna.',
+      en: 'Tom built the Oro Jackson for Roger and was proud of his work despite his sentence.',
+      it: 'Tom ha costruito la Oro Jackson per Roger ed era orgoglioso del proprio lavoro nonostante la condanna.',
     },
   },
   tomKokoro: {
@@ -621,16 +629,16 @@ const retained = {
     character: 'iceburg',
     type: { en: 'Target of his mission', it: 'Bersaglio della sua missione' },
     summary: {
-      en: 'Kaku’s job with Iceburg is a cover for a CP9 mission to obtain the blueprints.',
-      it: 'Il lavoro di Kaku per Iceburg è una copertura per una missione del CP9 volta a ottenere i progetti.',
+      en: 'Kaku’s job with Iceburg was a cover for a CP9 mission to obtain the blueprints.',
+      it: 'Il lavoro di Kaku per Iceburg era una copertura per una missione del CP9 volta a ottenere i progetti.',
     },
   },
   kakuLucciAgent: {
     character: 'rob-lucci',
     type: { en: 'Cipher Pol partner', it: 'Compagno nel Cipher Pol' },
     summary: {
-      en: 'Kaku works with Lucci as an undercover CP9 agent in Water Seven.',
-      it: 'Kaku lavora con Lucci come agente del CP9 sotto copertura a Water Seven.',
+      en: 'Kaku worked with Lucci as an undercover CP9 agent in Water Seven.',
+      it: 'Kaku ha lavorato con Lucci come agente del CP9 sotto copertura a Water Seven.',
     },
   },
   kakuZoro: {
@@ -720,8 +728,8 @@ const retained = {
     character: 'kaku',
     type: { en: 'Cipher Pol partner', it: 'Compagno nel Cipher Pol' },
     summary: {
-      en: 'Lucci and Kaku carry out the CP9 infiltration of Water Seven together.',
-      it: 'Lucci e Kaku svolgono insieme la missione di infiltrazione del CP9 a Water Seven.',
+      en: 'Lucci and Kaku carried out the CP9 infiltration of Water Seven together.',
+      it: 'Lucci e Kaku hanno svolto insieme la missione di infiltrazione del CP9 a Water Seven.',
     },
   },
   lucciSpandam: {
@@ -838,16 +846,16 @@ const retained = {
     character: 'iceburg',
     type: { en: 'Target of her mission', it: 'Bersaglio della sua missione' },
     summary: {
-      en: 'Kalifa’s secretarial job is a cover for a CP9 mission against Iceburg.',
-      it: 'Il lavoro di Califa come segretaria è una copertura per una missione del CP9 contro Iceburg.',
+      en: 'Kalifa’s secretarial job was a cover for a CP9 mission against Iceburg.',
+      it: 'Il lavoro di Califa come segretaria era una copertura per una missione del CP9 contro Iceburg.',
     },
   },
   kalifaLucci: {
     character: 'rob-lucci',
     type: { en: 'Cipher Pol colleague', it: 'Collega nel Cipher Pol' },
     summary: {
-      en: 'Kalifa infiltrates Water Seven alongside Lucci and the other CP9 agents.',
-      it: 'Califa si infiltra a Water Seven insieme a Lucci e agli altri agenti del CP9.',
+      en: 'Kalifa infiltrated Water Seven alongside Lucci and the other CP9 agents.',
+      it: 'Califa si è infiltrata a Water Seven insieme a Lucci e agli altri agenti del CP9.',
     },
   },
   kalifaNami: {
@@ -862,8 +870,8 @@ const retained = {
     character: 'rob-lucci',
     type: { en: 'Cipher Pol colleague', it: 'Collega nel Cipher Pol' },
     summary: {
-      en: 'Blueno works with Lucci in the undercover CP9 operation in Water Seven.',
-      it: 'Blueno lavora con Lucci nell’operazione sotto copertura del CP9 a Water Seven.',
+      en: 'Blueno worked with Lucci in the undercover CP9 operation in Water Seven.',
+      it: 'Blueno ha lavorato con Lucci nell’operazione sotto copertura del CP9 a Water Seven.',
     },
   },
   bluenoIceburg: {
@@ -904,6 +912,14 @@ const retained = {
     summary: {
       en: 'Corgi keeps coming back with new offers for “it”, and Iceburg turns him down every time.',
       it: 'Coogy torna di continuo con nuove offerte per «quella cosa», e Iceburg rifiuta ogni volta.',
+    },
+  },
+  corgiIceburgFormer: {
+    character: 'iceburg',
+    type: { en: 'Person he pressured', it: 'Persona su cui faceva pressioni' },
+    summary: {
+      en: 'Corgi kept coming back with new offers for “it”, and Iceburg turned him down every time.',
+      it: 'Coogy tornava di continuo con nuove offerte per «quella cosa», e Iceburg rifiutava ogni volta.',
     },
   },
   corgiRobin: {
@@ -1419,8 +1435,8 @@ const retained = {
     character: 'vegapunk',
     type: { en: 'Old acquaintance', it: 'Vecchia conoscenza' },
     summary: {
-      en: 'Vegapunk knows Clover from his years as an explorer and visits Ohara after its destruction.',
-      it: 'Vegapunk conosce Clover dai suoi anni da esploratore e visita Ohara dopo la sua distruzione.',
+      en: 'Vegapunk knew Clover from his years as an explorer and visited Ohara after its destruction.',
+      it: 'Vegapunk conosceva Clover dai suoi anni da esploratore e ha visitato Ohara dopo la sua distruzione.',
     },
   },
   cloverVegapunkRequest: {
@@ -1802,6 +1818,17 @@ export const waterSevenRelationships = {
       ],
     },
     {
+      episode: 252,
+      chapter: 360,
+      value: [
+        retained.iceburgTom,
+        retained.iceburgFranky,
+        retained.iceburgPaulie,
+        retained.iceburgKalifaBetrayal,
+        retained.iceburgLucciBetrayalFormer,
+      ],
+    },
+    {
       episode: 316,
       chapter: 435,
       value: [
@@ -1809,7 +1836,7 @@ export const waterSevenRelationships = {
         retained.iceburgFrankyShip,
         retained.iceburgPaulie,
         retained.iceburgKalifaBetrayal,
-        retained.iceburgLucciBetrayal,
+        retained.iceburgLucciBetrayalFormer,
       ],
     },
     {
@@ -1820,7 +1847,7 @@ export const waterSevenRelationships = {
         retained.iceburgFrankyDeparture,
         retained.iceburgPaulie,
         retained.iceburgKalifaBetrayal,
-        retained.iceburgLucciBetrayal,
+        retained.iceburgLucciBetrayalFormer,
       ],
     },
   ],
@@ -2246,7 +2273,7 @@ export const waterSevenRelationships = {
     {
       episode: 252,
       chapter: 360,
-      value: [retained.corgiIceburg, retained.corgiRobin],
+      value: [retained.corgiIceburgFormer, retained.corgiRobin],
     },
   ],
   'spandam': [

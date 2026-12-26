@@ -117,6 +117,14 @@ const links = {
       it: 'Kiku lavora nella casa da tè di O-Tsuru a Okobore.',
     },
   },
+  kikuTsuruFormer: {
+    character: 'tsurujo',
+    type: { en: 'Former employer', it: 'Ex datrice di lavoro' },
+    summary: {
+      en: 'Kiku worked at Tsuru’s tea house in Okobore Town.',
+      it: 'Kiku lavorava nella casa da tè di O-Tsuru a Okobore.',
+    },
+  },
   kikuZoro: {
     character: 'roronoa-zoro',
     type: { en: 'Guest she treats', it: 'Ospite che cura' },
@@ -490,6 +498,14 @@ const links = {
       it: 'O-Toko assiste Komurasaki come sua kamuro.',
     },
   },
+  komuTokoFormer: {
+    character: 'toko',
+    type: { en: 'Former attendant', it: 'Ex assistente' },
+    summary: {
+      en: 'Toko attended Komurasaki as her kamuro.',
+      it: 'O-Toko assisteva Komurasaki come sua kamuro.',
+    },
+  },
   komuOrochi: {
     character: 'kurozumi-orochi',
     type: { en: 'Shogun she defies', it: 'Shogun a cui si oppone' },
@@ -547,6 +563,14 @@ const links = {
     summary: {
       en: 'Toko works as Komurasaki’s kamuro and accompanies her procession.',
       it: 'O-Toko lavora come kamuro di Komurasaki e ne accompagna il corteo.',
+    },
+  },
+  tokoKomuFormer: {
+    character: 'komurasaki',
+    type: { en: 'Courtesan she served', it: 'Cortigiana che assisteva' },
+    summary: {
+      en: 'Toko worked as Komurasaki’s kamuro and accompanied her procession.',
+      it: 'O-Toko lavorava come kamuro di Komurasaki e ne accompagnava il corteo.',
     },
   },
   tokoYasu: {
@@ -617,8 +641,8 @@ const links = {
     character: 'toko',
     type: { en: 'Daughter', it: 'Figlia' },
     summary: {
-      en: 'Yasuie cares for Toko, who tries to reach him before his execution.',
-      it: 'Yasuie si prende cura di O-Toko, che cerca di raggiungerlo prima dell’esecuzione.',
+      en: 'Yasuie cared for Toko, who tried to reach him before his execution.',
+      it: 'Yasuie si prendeva cura di O-Toko, che ha cercato di raggiungerlo prima dell’esecuzione.',
     },
   },
   yasuOrochi: {
@@ -1088,6 +1112,14 @@ const links = {
       it: 'Yamato si oppone a Kaido e vuole realizzare il desiderio di Oden di aprire Wano.',
     },
   },
+  yamatoKaidoFormer: {
+    character: 'kaido',
+    type: { en: 'Father he opposed', it: 'Padre a cui si opponeva' },
+    summary: {
+      en: 'Yamato opposed Kaido and wanted to fulfil Oden’s wish to open Wano.',
+      it: 'Yamato si opponeva a Kaido e voleva realizzare il desiderio di Oden di aprire Wano.',
+    },
+  },
   yamatoOden: {
     character: 'kozuki-oden',
     type: {
@@ -1159,6 +1191,14 @@ const links = {
     summary: {
       en: 'Tsuru employs Kiku at her tea house in Okobore Town.',
       it: 'O-Tsuru impiega Kiku nella propria casa da tè a Okobore.',
+    },
+  },
+  tsuruKikuFormer: {
+    character: 'kiku',
+    type: { en: 'Former employee', it: 'Ex dipendente' },
+    summary: {
+      en: 'Tsuru employed Kiku at her tea house in Okobore Town.',
+      it: 'O-Tsuru impiegava Kiku nella propria casa da tè a Okobore.',
     },
   },
   tsuruZoro: {
@@ -1325,6 +1365,14 @@ const links = {
       it: 'Daifugo picchia Hyogoro perché mangia cibo ottenuto con i buoni pasto di un altro.',
     },
   },
+  daifugoHyoFormer: {
+    character: 'hyogoro',
+    type: { en: 'Prisoner he abused', it: 'Prigioniero che maltrattava' },
+    summary: {
+      en: 'Daifugo beat Hyogoro for eating food earned with someone else’s meal tickets.',
+      it: 'Daifugo ha picchiato Hyogoro perché mangiava cibo ottenuto con i buoni pasto di un altro.',
+    },
+  },
   daifugoTama: {
     character: 'tama',
     type: {
@@ -1369,6 +1417,14 @@ const links = {
     summary: {
       en: 'Solitaire orders the search for Raizo after he steals keys from the prison tower.',
       it: 'Solitaire ordina di cercare Raizo dopo che ha rubato delle chiavi dalla torre della prigione.',
+    },
+  },
+  solitaireRaizoFormer: {
+    character: 'raizo',
+    type: { en: 'Thief she pursued', it: 'Ladro a cui dava la caccia' },
+    summary: {
+      en: 'Solitaire ordered the search for Raizo after he stole keys from the prison tower.',
+      it: 'Solitaire ha ordinato di cercare Raizo dopo che aveva rubato delle chiavi dalla torre della prigione.',
     },
   },
   ushiGyuki: {
@@ -1908,12 +1964,17 @@ export const wanoRelationships = {
     {
       episode: 909,
       chapter: 919,
-      value: [links.kikuKin, links.kikuTsuru, links.kikuZoro],
+      value: [links.kikuKin, links.kikuTsuruFormer, links.kikuZoro],
     },
     {
       episode: 970,
       chapter: 971,
-      value: [links.kikuKin, links.kikuIzo, links.kikuOden, links.kikuTsuru],
+      value: [
+        links.kikuKin,
+        links.kikuIzo,
+        links.kikuOden,
+        links.kikuTsuruFormer,
+      ],
     },
     {
       episode: 992,
@@ -1922,7 +1983,7 @@ export const wanoRelationships = {
         links.kikuKin,
         links.kikuIzoReunion,
         links.kikuOden,
-        links.kikuTsuru,
+        links.kikuTsuruFormer,
       ],
     },
     {
@@ -1933,7 +1994,7 @@ export const wanoRelationships = {
         links.kikuIzoReunion,
         links.kikuOden,
         links.kikuKanjuro,
-        links.kikuTsuru,
+        links.kikuTsuruFormer,
       ],
     },
     {
@@ -2204,12 +2265,16 @@ export const wanoRelationships = {
   ],
   'komurasaki': [
     { episode: 921, chapter: 933, source: 'episode', value: [links.komuToko] },
-    { episode: 928, chapter: 933, value: [links.komuToko, links.komuOrochi] },
+    {
+      episode: 928,
+      chapter: 933,
+      value: [links.komuTokoFormer, links.komuOrochi],
+    },
     {
       episode: 936,
       chapter: 946,
       value: [
-        links.komuToko,
+        links.komuTokoFormer,
         links.hiyoriMomo,
         links.hiyoriZoro,
         links.hiyoriKawa,
@@ -2220,7 +2285,7 @@ export const wanoRelationships = {
       episode: 976,
       chapter: 973,
       value: [
-        links.komuToko,
+        links.komuTokoFormer,
         links.hiyoriDenjiro,
         links.hiyoriMomo,
         links.hiyoriKawa,
@@ -2231,7 +2296,7 @@ export const wanoRelationships = {
       episode: 1068,
       chapter: 1041,
       value: [
-        links.komuToko,
+        links.komuTokoFormer,
         links.hiyoriDenjiro,
         links.hiyoriMomo,
         links.hiyoriKawa,
@@ -2248,7 +2313,7 @@ export const wanoRelationships = {
         links.hiyoriMomo,
         links.hiyoriZoro,
         links.hiyoriKawa,
-        links.komuToko,
+        links.komuTokoFormer,
       ],
     },
     {
@@ -2259,7 +2324,7 @@ export const wanoRelationships = {
         links.hiyoriDenjiro,
         links.hiyoriKawa,
         links.hiyoriZoro,
-        links.komuToko,
+        links.komuTokoFormer,
       ],
     },
     {
@@ -2276,11 +2341,16 @@ export const wanoRelationships = {
   ],
   'toko': [
     { episode: 921, chapter: 933, value: [links.tokoKomu] },
-    { episode: 939, chapter: 943, value: [links.tokoYasu, links.tokoKomu] },
+    { episode: 928, chapter: 933, value: [links.tokoKomuFormer] },
+    {
+      episode: 939,
+      chapter: 943,
+      value: [links.tokoYasu, links.tokoKomuFormer],
+    },
     {
       episode: 1077,
       chapter: 1050,
-      value: [links.tokoYasuMemory, links.tokoKomu],
+      value: [links.tokoYasuMemory, links.tokoKomuFormer],
     },
   ],
   'kyoshiro': [
@@ -2729,6 +2799,17 @@ export const wanoRelationships = {
       ],
     },
     {
+      episode: 1076,
+      chapter: 1049,
+      value: [
+        links.yamatoLuffy,
+        links.yamatoKaidoFormer,
+        links.yamatoOden,
+        links.yamatoMomo,
+        links.yamatoAce,
+      ],
+    },
+    {
       episode: 1088,
       chapter: 1059,
       value: [
@@ -2736,7 +2817,7 @@ export const wanoRelationships = {
         links.yamatoMomoStay,
         links.yamatoOden,
         links.yamatoAce,
-        links.yamatoKaido,
+        links.yamatoKaidoFormer,
       ],
     },
     {
@@ -2791,11 +2872,16 @@ export const wanoRelationships = {
       value: [links.tsuruKiku, links.tsuruZoro, links.tsuruTama],
     },
     {
+      episode: 909,
+      chapter: 919,
+      value: [links.tsuruKikuFormer, links.tsuruZoro, links.tsuruTama],
+    },
+    {
       episode: 911,
       chapter: 921,
       value: [
         links.tsuruKin,
-        links.tsuruKiku,
+        links.tsuruKikuFormer,
         links.tsuruZoro,
         links.tsuruTama,
       ],
@@ -2805,7 +2891,7 @@ export const wanoRelationships = {
       chapter: 1053,
       value: [
         links.tsuruKinReturn,
-        links.tsuruKiku,
+        links.tsuruKikuFormer,
         links.tsuruZoro,
         links.tsuruTama,
       ],
@@ -2816,7 +2902,7 @@ export const wanoRelationships = {
       source: 'chapter',
       value: [
         links.tsuruKinReturn,
-        links.tsuruKiku,
+        links.tsuruKikuFormer,
         links.tsuruZoro,
         links.tsuruTama,
         links.tsuruYamato,
@@ -2872,10 +2958,11 @@ export const wanoRelationships = {
   'alpacaman': [{ episode: 936, chapter: 939, value: [links.alpacaHyo] }],
   'daifugo': [
     { episode: 931, chapter: 935, value: [links.daifugoHyo] },
+    { episode: 949, chapter: 949, value: [links.daifugoHyoFormer] },
     {
       episode: 1019,
       chapter: 1004,
-      value: [links.daifugoTama, links.daifugoHyo],
+      value: [links.daifugoTama, links.daifugoHyoFormer],
     },
   ],
   'babanuki': [
@@ -2887,7 +2974,10 @@ export const wanoRelationships = {
       value: [links.babaTama, links.babaQueenFormer],
     },
   ],
-  'solitaire': [{ episode: 932, chapter: 936, value: [links.solitaireRaizo] }],
+  'solitaire': [
+    { episode: 932, chapter: 936, value: [links.solitaireRaizo] },
+    { episode: 949, chapter: 949, value: [links.solitaireRaizoFormer] },
+  ],
   'shimotsuki-ushimaru': [
     { episode: 954, chapter: 962, value: [links.ushiGyuki] },
   ],
