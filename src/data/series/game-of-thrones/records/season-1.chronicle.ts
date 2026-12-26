@@ -12626,7 +12626,7 @@ export const season1Chronicles = {
       [51, 317],
       { it: 'Mendicante e cieca', en: 'Begging blind' },
       {
-        it: 'Cieca da quando ha perso la vista nella Sala dei Volti, Arya chiede l’elemosina per le strade di Braavos. Una ragazza del tempio le si avvicina con due bastoni e gliene dà uno. Arya dice che non può combattere, perché non vede, ma la ragazza comincia comunque a colpirla. Arya prova a difendersi e non ci riesce mai. Alla fine la ragazza si ferma e le dice che si rivedranno il giorno dopo.',
+        it: 'Arya, che ha perso la vista nella Sala dei Volti, chiede l’elemosina per le strade di Braavos. Una ragazza del tempio le si avvicina con due bastoni e gliene dà uno. Arya dice che non può combattere, perché non vede, ma la ragazza comincia comunque a colpirla. Arya prova a difendersi e non ci riesce mai. Alla fine la ragazza si ferma e le dice che si rivedranno il giorno dopo.',
         en: 'Blind since the Hall of Faces, Arya begs in the streets of Braavos. A girl of the temple comes up to her with two sticks and gives her one. Arya says that she cannot fight, since she cannot see, but the girl starts beating her anyway. Arya tries to defend herself and fails every time. At last the girl stops, and says that they will meet again the next day.',
       },
     ),
