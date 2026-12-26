@@ -202,7 +202,7 @@ export type Turned = [
   after: string[],
 ]
 
-interface TurnedCase {
+export interface TurnedCase {
   after: string[]
   before: string[]
   card: string
