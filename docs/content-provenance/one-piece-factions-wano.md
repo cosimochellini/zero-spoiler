@@ -362,7 +362,6 @@ record opens is never covered there.
   the Scabbards Denjiro. Komurasaki's and Hitetsu's lines name the Kozuki with
   no tag.
 - The end of the alliance and of the Beasts Pirates has no dated scene.
-
 - The other members of the alliance, with their gates:
   [the Whole Cake Island saga's list](one-piece-factions-whole-cake.md#the-alliance-one-pass-before-2008).
 

@@ -258,8 +258,9 @@ text; no picture was copied. "Seen" is episode / chapter.
 Compared with the wiki's picture by the orchestrator on 2026-12-26, for every
 drawing the wiki has a picture of: they hold, but for the two Foxy flags and the
 Franky Family's goggles. Redrawn from the orchestrator's description, in the
-site's own strokes; no picture was copied. The first flag is an A, the second
-flag and the goggles a B.
+site's own strokes; no picture was copied. The orchestrator looked at the new
+drawings beside the pictures the same day: they match. The first flag is an A,
+the second flag and the goggles a B.
 
 | Faction                      | Object                                                    |      Seen | Wiki file or section             |
 | ---------------------------- | --------------------------------------------------------- | --------: | -------------------------------- |

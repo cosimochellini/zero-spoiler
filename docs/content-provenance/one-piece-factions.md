@@ -785,7 +785,8 @@ Compared with the wiki's picture by the orchestrator on 2026-12-26, for every
 drawing the wiki has a picture of: they hold, but for the Kurozumi family's
 crest: its picture shows five fat petals, flat along the pentagon and cut into
 three lobes by two short notches, with no veins. Redrawn from the orchestrator's
-description, in the site's own strokes; no picture was copied.
+description, in the site's own strokes; no picture was copied. The orchestrator
+looked at the new drawing beside the picture the same day: it matches.
 
 | Faction                            | Object                                |              Seen | Wiki file or section                                       | Grade |
 | ---------------------------------- | ------------------------------------- | ----------------: | ---------------------------------------------------------- | ----- |

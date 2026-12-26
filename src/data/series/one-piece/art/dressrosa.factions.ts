@@ -20,8 +20,9 @@ const BONES =
 
 /**
  * The groups of the Dressrosa saga, one large object each. Drawn from the
- * wiki's text: `docs/content-provenance/one-piece-factions-dressrosa.md` says
- * which marks are its own and which are the drawing's.
+ * wiki's text, and the Barto Club's flag from its picture:
+ * `docs/content-provenance/one-piece-factions-dressrosa.md` says which marks
+ * are the wiki's and which are the drawing's.
  */
 export const dressrosaFactionArt = {
   // Two daggers for two assassins, one huge and one short. That they are
@@ -339,7 +340,8 @@ export const dressrosaFactionRedrawn: Redrawings = {
   // The crew's flag, first seen in chapter 720 (p. 4), episode 650: a skull
   // like a drop upside down, two lobes at the top and a long, narrow, open jaw,
   // with flames round its top and sides and two thin curved blades crossed
-  // behind it. The hilts are ours.
+  // behind it. It follows the wiki's picture where the page's text differs:
+  // there it has spiky hair and crossed spikes. The hilts are ours.
   'barto-club': [
     {
       episode: 650,

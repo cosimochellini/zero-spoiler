@@ -456,8 +456,8 @@ drawing the wiki has a picture of: they hold.
 - For the Kid Pirates no page gives a thing of the crew's that is shown by 392 /
   498: the flag comes undated, the ship later, and the arm of Marine weapons at
   399 / 505. The belt is their captain's, and his own drawing leaves it out.
-- For the Bluejam Pirates no page gives a closer object: their ship comes at 501
-  / 586.
+- For the Bluejam Pirates the wiki has no picture of a flag and no page gives a
+  closer object, so the cutlass is ours. Their ship comes at 501 / 586.
 - No eyes and no mouths, on the flying fish and the snake bow too; the snake
   keeps its tongue, which tells it from a plain bow. The smile of the Heart
   emblem is their flag's.
@@ -467,4 +467,3 @@ drawing the wiki has a picture of: they hold.
 - The balloons, captions and spoken lines behind every gate.
 - The covers of chapters 661 and 665, beyond their titles.
 - The Italian edition's names, beyond what the wiki's editors say above.
-- Whether a flag of Bluejam's is ever shown.

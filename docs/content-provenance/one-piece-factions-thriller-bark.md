@@ -225,7 +225,8 @@ text alone. "Seen" is episode / chapter.
 Compared with the wiki's picture by the orchestrator on 2026-12-26, for every
 drawing the wiki has a picture of: they hold, but for the Rumbar Pirates' flag.
 Redrawn from the orchestrator's description, in the site's own strokes; no
-picture was copied.
+picture was copied. The orchestrator looked at the new drawing beside the
+picture the same day: it matches.
 
 | Faction                            | Object                                                     |      Seen | Wiki file or section                       |
 | ---------------------------------- | ---------------------------------------------------------- | --------: | ------------------------------------------ |
@@ -233,8 +234,9 @@ picture was copied.
 | Thriller Bark Victims’ Association | The giant scissors that cut their shadows                  | 349 / 455 | Episode 349 and Gecko Moria, text          |
 | Rumbar Pirates                     | The flag’s emblem: a horned human skull over crossed bones | 379 / 487 | Rumbar Pirates, Jolly Roger; it-wiki, text |
 
-- The Rolling Pirates have no flag on the wiki. Their drawing is a B: at tile
-  size it reads as a shadow, not at once as this crew.
+- The Rolling Pirates have no flag on the wiki, nor has it a picture of a loose
+  shadow: its look is ours. Their drawing is a B: at tile size it reads as a
+  shadow, not at once as this crew.
 - The association's text gives nothing its members share but the theft. The
   scissors are a B: clear, but few would know whose victims without the name.
   Spoil's lantern is his own drawing.
@@ -250,4 +252,3 @@ picture was copied.
 - The balloons, captions and spoken lines behind every gate.
 - That episode 379 says "Rumbar Pirates" aloud, and that chapter 483 prints the
   association's name. Episode 375's synopses use it.
-- How a loose shadow looks at 370 / 476.

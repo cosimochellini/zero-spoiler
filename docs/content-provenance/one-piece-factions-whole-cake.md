@@ -559,7 +559,8 @@ another and from their members' own drawings.
 Compared with the wiki's picture by the orchestrator on 2026-12-26, for every
 drawing the wiki has a picture of: they hold, but for the badge of the Goa
 Kingdom and the soldier of Germa 66. Redrawn from the orchestrator's
-description, in the site's own strokes; no picture was copied.
+description, in the site's own strokes; no picture was copied. The orchestrator
+looked at the new drawings beside the pictures the same day: they match.
 
 | Faction                    | Gate      | Object                                                                                                                  | Stated by                                                                                                                              | The author's                  |
 | -------------------------- | --------- | ----------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------- |
@@ -586,5 +587,4 @@ description, in the site's own strokes; no picture was copied.
 - What the Italian dub says for every name without a title above.
 - The accuracy of "the pleasure district" as one or several: the Italian page
   has the plural, the English one the singular.
-
 - The alliance's table, to be read again when it is filed.

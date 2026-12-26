@@ -259,7 +259,8 @@ text alone. "Seen" is episode / chapter.
 Compared with the wiki's picture by the orchestrator on 2026-12-26, for every
 drawing the wiki has a picture of: they hold, but for the Sun Pirates' flag.
 Redrawn from the orchestrator's description, in the site's own strokes; no
-picture was copied.
+picture was copied. The orchestrator looked at the new drawing beside the
+picture the same day: it matches.
 
 | Faction              | Object                                          |      Seen | Wiki text                       |
 | -------------------- | ----------------------------------------------- | --------: | ------------------------------- |
