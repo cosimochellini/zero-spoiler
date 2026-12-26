@@ -7,7 +7,7 @@ export const ONE_SHOT = {
   value: {
     title: { it: 'Un colpo solo', en: 'One shot' },
     body: {
-      it: 'Su un’isola che appartiene alla ciurma del Rosso, Bartolomeo ha bruciato la loro bandiera e issato quella di [[monkey-d-luffy|Rufy]]. Pur di non portare a Rufy il veleno che gli hanno consegnato, lo beve lui stesso; ma il veleno era finto, e [[shanks|Shanks]] lo lascia andare. Il Barto Club scappa in fretta. Yasop però non ha finito con loro: da lontano spara alla loro nave, che esplode e affonda, e la sorte dell’equipaggio resta sconosciuta.',
+      it: 'Su un’isola che appartiene alla ciurma del Rosso, Bartolomeo ha bruciato la loro bandiera e issato quella di [[monkey-d-luffy|Rufy]]. Pur di non portare a Rufy il veleno che gli hanno consegnato, lo beve lui stesso; ma il veleno era finto, e [[shanks|Shanks]] lo lascia andare. I Pirati Barto Club scappano in fretta. Yasop però non ha finito con loro: da lontano spara alla loro nave, che esplode e affonda, e la sorte dell’equipaggio resta sconosciuta.',
       en: 'On an island that belongs to the Red Hair Pirates, Bartolomeo has burned their flag and raised [[monkey-d-luffy|Luffy]]’s. Rather than give Luffy the poison he was handed, he drinks it himself; but the poison was fake, and [[shanks|Shanks]] lets him go. The Barto Club hurries away. Yasopp is not finished with them: from far off he fires at their ship, which explodes and sinks, and the crew’s fate is left unknown.',
     },
   },
@@ -214,8 +214,8 @@ export const PALACE_SHOT = {
   value: {
     title: { it: 'Un tiro verso il palazzo', en: 'A shot into the palace' },
     body: {
-      it: 'Con [[viola|Viola]] a guidare la mira, Usop punta contro Sugar attraverso una finestra del palazzo. Lei sta per raggiungere [[monkey-d-luffy|Rufy]] e [[trafalgar-law|Law]]. Poco prima di tirare, Usop percepisce dove si trovano tutti e tre. Il suo tiro porta il disegno di [[kanjuro|Kanjuro]] che riproduce la faccia che ha già spaventato Sugar. Lei lo vede e perde di nuovo i sensi.',
-      en: 'With [[viola|Viola]] guiding his aim, Usopp lines up a shot at Sugar through a palace window. She is about to reach [[monkey-d-luffy|Luffy]] and [[trafalgar-law|Law]]. Just before he fires, he senses where all three are. His shot carries [[kanjuro|Kanjuro]]’s drawing of the face that frightened Sugar before. She sees it and passes out again.',
+      it: 'Con [[violet|Viola]] a guidare la mira, Usop punta contro Sugar attraverso una finestra del palazzo. Lei sta per raggiungere [[monkey-d-luffy|Rufy]] e [[trafalgar-law|Law]]. Poco prima di tirare, Usop percepisce dove si trovano tutti e tre. Il suo tiro porta il disegno di [[kanjuro|Kanjuro]] che riproduce la faccia che ha già spaventato Sugar. Lei lo vede e perde di nuovo i sensi.',
+      en: 'With [[violet|Viola]] guiding his aim, Usopp lines up a shot at Sugar through a palace window. She is about to reach [[monkey-d-luffy|Luffy]] and [[trafalgar-law|Law]]. Just before he fires, he senses where all three are. His shot carries [[kanjuro|Kanjuro]]’s drawing of the face that frightened Sugar before. She sees it and passes out again.',
     },
   },
 } satisfies Dated<Story>
@@ -956,7 +956,7 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'Un lampo di futuro', en: 'A flash of the future' },
         body: {
-          it: 'Nel Mirro-World, [[charlotte-katakuri|Katakuri]] lo ha appena scaraventato a terra con un pugno di mochi indurito, ma qualcosa cambia nella testa di Rufy: per un istante vede l’attacco successivo prima che parta, un’immagine netta di pochi secondi nel futuro, non solo l’istinto affinato in due anni di allenamento con [[silvers-rayleigh|Rayleigh]]. Schiva il colpo che Katakuri non ha ancora sferrato, e lo Sweet Commander se ne accorge subito: nessuno, a parte lui stesso, aveva mai risposto ai suoi attacchi in quel modo. I due tornano a scontrarsi, ormai pari, ciascuno capace di leggere l’altro un passo prima che accada.',
+          it: 'Nel Mirro-World, [[charlotte-katakuri|Katakuri]] lo ha appena scaraventato a terra con un pugno di mochi indurito, ma qualcosa cambia nella testa di Rufy: per un istante vede l’attacco successivo prima che parta, un’immagine netta di pochi secondi nel futuro, non solo l’istinto affinato in due anni di allenamento con [[silvers-rayleigh|Rayleigh]]. Schiva il colpo che Katakuri non ha ancora sferrato, e il generale dei dolci se ne accorge subito: nessuno, a parte lui stesso, aveva mai risposto ai suoi attacchi in quel modo. I due tornano a scontrarsi, ormai pari, ciascuno capace di leggere l’altro un passo prima che accada.',
           en: 'In the Mirro-World, [[charlotte-katakuri|Katakuri]] has just slammed him down with a hardened mochi fist, but something shifts in Luffy’s head: for an instant he sees the next attack before it starts, a clear image a few seconds into the future, not just the instinct honed over two years of training with [[silvers-rayleigh|Rayleigh]]. He dodges a blow Katakuri hasn’t even thrown yet, and the Sweet Commander notices at once: no one but himself had ever answered his attacks that way. The two clash again, evenly matched now, each reading the other a step before it happens.',
         },
       },
@@ -1914,8 +1914,8 @@ export const eastBlueChronicles = {
       value: {
         title: { it: 'I ricordi di Violet', en: 'Violet’s memories' },
         body: {
-          it: 'Le parole di Sanji fanno arrabbiare gli uomini di [[donquixote-doflamingo|Do Flamingo]], che decidono di ucciderlo. A fermarli è [[viola|Violet]]: li mette al tappeto lei stessa, e lo ringrazia per aver creduto in una nemica. Gli dice che sono caduti in una trappola, e con il suo potere gli lascia vedere i suoi ricordi di quella mattina.',
-          en: 'Sanji’s words anger [[donquixote-doflamingo|Doflamingo]]’s men, and they decide to kill him. It is [[viola|Violet]] who stops them: she takes them down herself, and thanks him for believing in an enemy. She tells him that they have fallen into a trap, and with her power she lets him see her memories of that morning.',
+          it: 'Le parole di Sanji fanno arrabbiare gli uomini di [[donquixote-doflamingo|Do Flamingo]], che decidono di ucciderlo. A fermarli è [[violet|Violet]]: li mette al tappeto lei stessa, e lo ringrazia per aver creduto in una nemica. Gli dice che sono caduti in una trappola, e con il suo potere gli lascia vedere i suoi ricordi di quella mattina.',
+          en: 'Sanji’s words anger [[donquixote-doflamingo|Doflamingo]]’s men, and they decide to kill him. It is [[violet|Violet]] who stops them: she takes them down herself, and thanks him for believing in an enemy. She tells him that they have fallen into a trap, and with her power she lets him see her memories of that morning.',
         },
       },
     },

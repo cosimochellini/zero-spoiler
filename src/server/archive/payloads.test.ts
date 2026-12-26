@@ -773,49 +773,113 @@ describe('a faction label', () => {
     )
     // Three reasons. The sweep's bookmarks fall outside the short stretch an
     // open eater stands in Baroque Works, the Bliking Pirates, Galley-La, the
-    // laboratory, God's Army, Ohara's scholars or the Rumbar Pirates, in both
-    // units: their eaters' next entries tag them otherwise. No open eater ever
+    // laboratory, God's Army, Ohara's scholars, the Rumbar Pirates, Ace's old
+    // crew (460 / 551), Drake's (923 / 929, as he turns into an allosaurus) or Sorbet
+    // (Kuma's and Bonney's past, 1130 / 1096 to 1135 / 1101),
+    // in both units: their eaters' next entries tag them otherwise. No open eater ever
     // stands in the East Blue's crews, the rebel army, the giants' crew, the
     // Nefertari family, the duck squad, the salvagers' of Jaya and their
     // alliance, the White Berets, the Shandia, the Franky Family, Tom's
     // Workers, the Rolling Pirates, the Victims' Association of Thriller Bark,
-    // the Roger Pirates, the Five Elders or the Red Hair Pirates, so the fruit
-    // album never groups them. The Supernovas are a body no affiliation tags,
-    // being one is no allegiance. A faction added to this list needs a reason.
+    // the Five Elders, the Red Hair Pirates, the Rosy Life
+    // Riders, the World Nobles, the Maelstrom Spider Pirates, the Dadan Family,
+    // Bluejam's crew, Urouge's, the New Fish-Man Pirates, the Ryugu Kingdom, the
+    // Sun Pirates, or the Dressrosa saga's Barrels Pirates, Beautiful Pirates,
+    // Chinjao family, New Giant Warrior Pirates, Prodence, gym alliance and Yonta
+    // Maria fleet, or the Wano saga's Mt. Atama Thieves, Orochi's ninja and
+    // Kyoshiro, Hyogoro and Shimotsuki families, the Egghead saga's Cipher
+    // Pol 8, or the Elbaph saga's royal family, Walrus School and
+    // Figarland family, so the fruit album never groups them, and Apoo has no fruit
+    // filed. NEO MADS and the Davy family are in the manga alone: chapter readers get them, below, and
+    // episode readers never. The Supernovas are a body no affiliation tags, being one is no
+    // allegiance. A faction added to this list needs a reason.
     expect(new Set(missed.map(({ faction }) => faction))).toStrictEqual(
       new Set([
         'alabasta-rebel-army',
         'alvida-pirates',
         'arlong-pirates',
         'baroque-works',
+        'barrels-pirates',
+        'beautiful-pirates',
         'black-cat-pirates',
         'bliking-pirates',
+        'bluejam-pirates',
+        'chinjao-family',
+        'cp8',
+        'dadan-family',
+        'davy-family',
+        'drake-pirates',
+        'elbaph-royal-family',
+        'fallen-monk-pirates',
+        'figarland-family',
         'five-elders',
         'franky-family',
         'galley-la',
+        'germa-66',
         'giant-warrior-pirates',
+        'goa-kingdom',
         'gods-army',
+        'hyogoro-family',
+        'inuarashi-musketeers',
         'krieg-pirates',
+        'kyoshiro-family',
+        'maelstrom-spider-pirates',
         'masira-pirates',
+        'mokomo-dukedom',
+        'mt-atama-thieves',
         'nefertari-family',
+        'neo-mads',
+        'new-fish-man-pirates',
+        'new-giant-warrior-pirates',
+        'on-air-pirates',
+        'orochi-oniwabanshu',
+        'prodence-kingdom',
         'punk-hazard-laboratory',
         'red-hair-pirates',
-        'roger-pirates',
         'rolling-pirates',
+        'rosy-life-riders',
         'rumbar-pirates',
+        'ryugu-kingdom',
         'saruyama-alliance',
         'scholars-of-ohara',
         'shandia',
+        'shimotsuki-family',
         'shoujou-pirates',
+        'sorbet-kingdom',
+        'spade-pirates',
+        'sun-pirates',
         'super-spot-billed-duck-squad',
         'supernovae',
         'thriller-bark-victims-association',
         'toms-workers',
         'usopp-pirates',
+        'vinsmoke-family',
+        'walrus-school',
+        'whale-forest-guardians',
         'white-berets',
+        'world-nobles',
+        'xxx-gym-alliance',
+        'yonta-maria-grand-fleet',
       ]),
     )
   })
+
+  it.each(['neo-mads', 'davy-family'] as const)(
+    'names %s to chapter readers alone',
+    (group) => {
+      const first = firstGroups()
+      const told = EVERY_LABEL.filter(({ faction }) => faction === group)
+
+      expect(
+        told.flatMap(({ at }) => (first.has(at) ? [[at, first.get(at)]] : [])),
+      ).toStrictEqual(
+        LOCALES.map((locale) => [
+          `${group} chapter ${locale}`,
+          FACTION_LABELS[locale][group],
+        ]),
+      )
+    },
+  )
 })
 
 /**

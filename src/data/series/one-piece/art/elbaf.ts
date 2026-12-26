@@ -560,7 +560,7 @@ export const elbafArt = {
 
   // One of the bandage-like strips she cuts the castle guards down with,
   // spiralling up off the ground and ending in an arrowhead (1165).
-  'manmayer-gunko': [
+  'gunko': [
     {
       d: 'M80 168 C84 166.8 98.4 163.8 104 160.5 C109.7 157.3 112.3 150.5 114 148.5 M80 177 C84 175.8 98.4 172.8 104 169.5 C109.7 166.3 112.3 159.5 114 157.5 M46 131.5 C47.7 132.1 50.3 134.6 56 135 C61.6 135.4 72 135.4 80 134 C88 132.6 98.4 129.8 104 126.5 C109.7 123.3 112.3 116.5 114 114.5 M46 140.5 C47.7 141.1 50.3 143.6 56 144 C61.6 144.4 72 144.4 80 143 C88 141.6 98.4 138.8 104 135.5 C109.7 132.3 112.3 125.5 114 123.5 M46 97.5 C47.7 98.1 50.3 100.6 56 101 C61.6 101.4 76 100.2 80 100 M46 106.5 C47.7 107.1 50.3 109.6 56 110 C61.6 110.4 76 109.2 80 109',
     },
@@ -827,7 +827,7 @@ const LOKI_CUFF = elbafArt.loki.slice(7, 12)
 
 /** Gunko's bandage strip and its arrowhead, a little smaller, without its shadow. */
 const GUNKO_COIL = moved(
-  elbafArt['manmayer-gunko'].slice(0, 7),
+  elbafArt.gunko.slice(0, 7),
   'translate(80 124) scale(0.8) translate(-80 -124)',
 )
 
@@ -864,7 +864,7 @@ export const elbafRedrawn: Redrawings = {
   // tail curling out under it to a point like her arrows: Im possesses her
   // and flies her body over Elbaph from 1180 (ch. 1150). The trident it
   // carries is left out, and the shadow goes: she is in the air.
-  'manmayer-gunko': [
+  'gunko': [
     {
       episode: 1180,
       chapter: 1150,

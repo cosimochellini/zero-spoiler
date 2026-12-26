@@ -19,7 +19,7 @@ import {
 const WIDE = '@media (min-width: 40rem)'
 // A series bar needs more room for one row: the wordmark, the short name,
 // its pages, the bookmark and the language fit from `BAR.seriesWide` with the
-// most pages (six, Hunter x Hunter's, in Italian), which stand closer up to
+// most pages (six, One Piece's and Hunter x Hunter's, in Italian), which stand closer up to
 // `UNCROWDED` (`styles.closerPages`). Below it
 // the name and the pages fold under, as on a phone, where the name keeps its
 // width and the pages scroll sideways.

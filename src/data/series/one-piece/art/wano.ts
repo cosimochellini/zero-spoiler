@@ -155,6 +155,20 @@ const IZO_FLINTLOCK: Stroke[] = [
 ]
 
 /**
+ * One of his flintlocks dropped flat on the floor, smoke still rising from its
+ * muzzle: he and Maha bring each other down in the castle.
+ */
+const IZO_DROPPED: Stroke[] = [
+  ...placed(IZO_FLINTLOCK, 'translate(72 150) rotate(4)'),
+  {
+    d: 'M136 134 C130 126 140 120 134 110 C130 102 138 96 134 86',
+    role: 'ambient',
+    dashed: true,
+  },
+  { d: 'M6 180 H154', role: 'ambient', dashed: true },
+]
+
+/**
  * One of the folding fans Izo dances with as a boy, open, the rivet at
  * (0, 0) and the leaf above it: the paper leaf in his colour, the pleats,
  * the sticks that run from the rivet to the leaf, and the hatching on every
@@ -2200,22 +2214,9 @@ export const wanoRedrawn: Redrawings = {
         shadow(80, 182, 60),
       ],
     },
-    // One of his flintlocks dropped flat on the floor, smoke still rising
-    // from its muzzle: he and Maha bring each other down in the castle at
-    // 1068 (ch. 1041).
-    {
-      episode: 1068,
-      chapter: 1041,
-      value: [
-        ...placed(IZO_FLINTLOCK, 'translate(72 150) rotate(4)'),
-        {
-          d: 'M136 134 C130 126 140 120 134 110 C130 102 138 96 134 86',
-          role: 'ambient',
-          dashed: true,
-        },
-        { d: 'M6 180 H154', role: 'ambient', dashed: true },
-      ],
-    },
+    // His death: episode 1068 for the anime, chapter 1052 for the manga.
+    { episode: 1068, chapter: 1041, source: 'episode', value: IZO_DROPPED },
+    { episode: 1079, chapter: 1052, source: 'chapter', value: IZO_DROPPED },
   ],
   // The pachycephalosaur she turns into, side on: the thick dome of its skull
   // in her colour with the knobbed ridge along its base, the heavy body, the

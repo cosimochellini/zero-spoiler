@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 
 import type { LocalizedText } from '~/data/types'
+import { CORRECT, correctionIn } from '~/test/affiliationLines'
 import {
   FACTION_UNITS,
   type FactionUnit,
@@ -91,29 +92,6 @@ const AFFILIATIONS: Step[] = [
     to: [
       'Ex capitano dei Pirati Rumbar',
       'Former captain of the Rumbar Pirates',
-    ],
-  },
-  {
-    id: 'lola',
-    episode: 375,
-    chapter: 483,
-    from: ['Pirati Rolling, capitano', 'Rolling Pirates, captain'],
-    to: [
-      `Pirati Rolling, capitano; ${ASSOCIATION[0]}`,
-      `Rolling Pirates, captain; ${ASSOCIATION[1]}`,
-    ],
-  },
-  {
-    id: 'lola',
-    episode: 797,
-    chapter: 835,
-    from: [
-      `Pirati Rolling, capitano; ${ASSOCIATION[0]}`,
-      `Rolling Pirates, captain; ${ASSOCIATION[1]}`,
-    ],
-    to: [
-      `Pirati Rolling, figlia di Big Mom; ${ASSOCIATION[0]}`,
-      `Rolling Pirates, daughter of Big Mom; ${ASSOCIATION[1]}`,
     ],
   },
   {
@@ -520,10 +498,10 @@ describe('the affiliations and roles of the Thriller Bark saga’s characters', 
       never: ['Pirati di Rumbar', 'fifty-year-old crew'],
     },
   ])('tell $of as its pages do', ({ never, says, text }) => {
-    expect(text?.it).toContain(says[0])
-    expect(text?.en).toContain(says[1])
-    expect(text?.it).not.toContain(never[0])
-    expect(text?.en).not.toContain(never[1])
+    expect([
+      correctionIn(text?.it, says[0], never[0]),
+      correctionIn(text?.en, says[1], never[1]),
+    ]).toStrictEqual([CORRECT, CORRECT])
   })
 
   // The dead are former members: no zombie may read so while it still serves.

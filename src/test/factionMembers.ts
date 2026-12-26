@@ -1,10 +1,6 @@
 import type { Entity, SeriesArchive } from '~/data/types'
 import type { Bookmark } from '~/lib/progress/episode'
-import {
-  factionBands,
-  factionIndex,
-  factionMembers,
-} from '~/server/archive/factions.server'
+import { factionIndex, factionMembers } from '~/server/archive/factions.server'
 import { entityForHandle } from '~/server/archive/handle.server'
 import {
   pageReader,
@@ -57,17 +53,21 @@ export function joinedMembers(
 
 /**
  * Current / former / covered members at a medium's end, by the pins: who
- * changed side an odd number of times is still in, and nobody is covered.
+ * changed side an odd number of times is still in, and nobody is covered. A
+ * group with no member in a medium is one that medium never names.
  */
 export function pinnedCounts(
   members: Record<string, FactionMember[]>,
   unit: FactionUnit,
 ): Record<string, string> {
   return Object.fromEntries(
-    Object.entries(members).map(([id, list]) => {
+    Object.entries(members).flatMap(([id, list]) => {
       const told = Object.values(pinnedIn(list, unit))
+      if (told.length === 0) {
+        return []
+      }
       const current = told.filter((counts) => counts.length % 2 === 1).length
-      return [id, `${String(current)}/${String(told.length - current)}/0`]
+      return [[id, `${String(current)}/${String(told.length - current)}/0`]]
     }),
   )
 }
@@ -97,15 +97,21 @@ export function openAt(reader: Reader): string[] {
   return factionIndex(reader).open.map(({ id }) => id)
 }
 
-/** Who a faction's page covers for this bookmark, `null` with none. */
+/**
+ * Who a faction covers for this bookmark, `null` with none. Its page sends
+ * them only from two up (`factionBands`), so one alone is asked for here.
+ */
 export function coveredOn(
   archive: SeriesArchive,
   id: string,
   bookmark: Bookmark,
 ): (string | undefined)[] {
   const reader = pageReader(archive, bookmark, { id, locale: 'en' })
-  const { covered = [] } = factionBands(id, reader) ?? {}
-  return covered.map(
+  const faction = reader.archive.getEntity(id)
+  if (faction === undefined || !reader.sees(faction)) {
+    return []
+  }
+  return factionMembers(faction, reader).covered.map(
     ({ handle }) => entityForHandle(handle, reader.archive)?.id,
   )
 }

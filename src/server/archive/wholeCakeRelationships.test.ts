@@ -89,11 +89,10 @@ describe.each(LOCALES)('Whole Cake Island verified events in %s', (locale) => {
   })
 
   it('keeps Stussy’s identity and betrayal separate from her CP0 colleagues', () => {
-    const colleague = locale === 'en' ? 'CP0 colleague' : 'Collega della CP0'
-    const incapacitated =
+    const [colleague, former, incapacitated] =
       locale === 'en' ?
-        'Colleague she incapacitates'
-      : 'Collega che neutralizza'
+        ['CP0 colleague', 'Former CP0 colleague', 'Colleague she incapacitates']
+      : ['Collega della CP0', 'Ex collega della CP0', 'Collega che neutralizza']
     for (const [before, kaku, lucci] of [
       [ep(1103), ep(1104), ep(1105)],
       [ch(1071), ch(1072), ch(1073)],
@@ -101,7 +100,8 @@ describe.each(LOCALES)('Whole Cake Island verified events in %s', (locale) => {
       expect(pair('stussy', 'kaku', before)?.type).toBe(colleague)
       expect(pair('stussy', 'bakkin', before)).toBeUndefined()
       expect(pair('stussy', 'kaku', kaku)?.type).toBe(incapacitated)
-      expect(pair('stussy', 'rob-lucci', kaku)?.type).toBe(colleague)
+      expect(pair('stussy', 'rob-lucci', before)?.type).toBe(colleague)
+      expect(pair('stussy', 'rob-lucci', kaku)?.type).toBe(former)
       expect(pair('stussy', 'bakkin', kaku)).toBeUndefined()
       expect(pair('stussy', 'bakkin', lucci)).toBeDefined()
       expect(pair('stussy', 'rob-lucci', lucci)?.type).toBe(incapacitated)
@@ -189,18 +189,12 @@ describe.each(LOCALES)('Whole Cake Island verified events in %s', (locale) => {
       [ep(1178), ep(1179), ep(1180)],
       [ch(1148), ch(1149), ch(1150)],
     ] as const) {
-      expect(pair('im', 'manmayer-gunko', before)).toBeUndefined()
-      expect(pair('im', 'manmayer-gunko', possession)).toBeDefined()
+      expect(pair('im', 'gunko', before)).toBeUndefined()
+      expect(pair('im', 'gunko', possession)).toBeDefined()
       expect(pair('im', 'dorry', possession)).toBeUndefined()
       expect(
         projected('im', transformation, locale).map(({ person }) => person.id),
-      ).toStrictEqual([
-        'manmayer-gunko',
-        'dorry',
-        'brogy',
-        'figarland-garling',
-        'sabo',
-      ])
+      ).toStrictEqual(['gunko', 'dorry', 'brogy', 'figarland-garling', 'sabo'])
       expect(pair('im', 'dorry', before)).toBeUndefined()
     }
   })

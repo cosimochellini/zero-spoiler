@@ -1,3 +1,5 @@
+import { allied } from '~/data/series/one-piece/steps'
+
 import type { OnePieceSaga } from './saga'
 import { waterSevenChronicles } from './water-seven.chronicle'
 import { waterSevenRelationships } from './water-seven.relationships'
@@ -210,7 +212,9 @@ export const waterSeven: OnePieceSaga = {
       revealedAtEpisode: 229,
       revealedAtChapter: 323,
       // 323, where the city is first seen, as its drawing shows it.
-      name: { it: 'Saga di Water Seven', en: 'Water Seven Saga' },
+      // The city's own name, which Kuzan reads off the Log Pose at 228.
+      nameSaidAt: 228,
+      name: { it: 'Water Seven', en: 'Water Seven' },
       summary: {
         it: 'Una città d’acqua di maestri d’ascia, dove la ciurma arriva per far riparare la Going Merry.',
         en: 'A city of shipwrights built on water, where the crew comes to have the Going Merry repaired.',
@@ -1653,6 +1657,12 @@ export const waterSeven: OnePieceSaga = {
           factions: ['straw-hat-pirates'],
           value: STRAW_HATS,
         },
+        ...allied({
+          episode: 772,
+          chapter: 820,
+          factions: ['straw-hat-pirates'],
+          value: STRAW_HATS,
+        }),
       ],
       // Franky says it himself at 385 (chapter 490).
       origin: [
@@ -2114,10 +2124,9 @@ export const waterSeven: OnePieceSaga = {
             en: 'Giant castaway on Ohara',
           },
         },
-        // Elbaph’s history professor in chapter 1133; the episode is his
-        // affiliation’s, 1164, which shows the school.
+        // Elbaph’s history professor in chapter 1133, episode 1163.
         {
-          episode: 1164,
+          episode: 1163,
           chapter: 1133,
           value: {
             it: 'Insegnante di storia a Erbaf',
@@ -2141,16 +2150,28 @@ export const waterSeven: OnePieceSaga = {
         {
           episode: 277,
           chapter: 396,
+          formerFactions: ['marines'],
           value: {
             it: 'Marina, ex viceammiraglio',
             en: 'Marines, former vice admiral',
           },
         },
+        // He teaches history at 1163 / 1133; the school is named at 1164 / 1134.
+        {
+          episode: 1163,
+          chapter: 1133,
+          value: {
+            it: 'Erbaf, insegnante di storia; un tempo viceammiraglio della Marina',
+            en: 'Elbaph, history teacher; once a Marine vice admiral',
+          },
+        },
         {
           episode: 1164,
+          chapter: 1134,
+          factions: ['walrus-school'],
           value: {
-            it: 'Scuola Walrus, insegnante di storia',
-            en: 'Walrus School, history teacher',
+            it: 'Scuola del Tricheco, insegnante di storia; un tempo viceammiraglio della Marina',
+            en: 'Walrus School, history teacher; once a Marine vice admiral',
           },
         },
       ],
@@ -2203,6 +2224,7 @@ export const waterSeven: OnePieceSaga = {
         {
           episode: 276,
           chapter: 394,
+          formerFactions: ['cp9'],
           value: {
             it: 'Cipher Pol 9, capo vent’anni prima',
             en: 'Cipher Pol 9, chief twenty years earlier',

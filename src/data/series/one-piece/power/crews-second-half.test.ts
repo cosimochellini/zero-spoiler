@@ -215,6 +215,37 @@ const BEASTS_CHAPTERS: Steps = [
     ],
   ],
   [990, ['kaido', 'jack', 'queen', 'king', 'page-one', V, ...TOBIROPPO_FOUR]],
+  // On their covers Ulti, then Page One, follow Yamato.
+  [
+    1146,
+    [
+      'kaido',
+      'jack',
+      'queen',
+      'king',
+      'page-one',
+      V,
+      V,
+      'whos-who',
+      'black-maria',
+      'sasaki',
+    ],
+  ],
+  [
+    1148,
+    [
+      'kaido',
+      'jack',
+      'queen',
+      'king',
+      V,
+      V,
+      V,
+      'whos-who',
+      'black-maria',
+      'sasaki',
+    ],
+  ],
 ]
 
 // The anime drops chapter 925's captions: Queen's rank waits for his record,
@@ -336,16 +367,16 @@ describe('the crews of the second half', () => {
     expect(titles('big-mom-pirates')).toStrictEqual([
       'Pirati di Big Mom',
       [
-        'Capitano',
-        'Sweet Commander',
-        'Sweet Commander',
-        'Sweet Commander',
+        'Capitana',
+        'Generale dei dolci',
+        'Generale dei dolci',
+        'Generale dei dolci',
         'Ministro delle caramelle',
         'Ministro della panna montata',
         'Ministro del formaggio',
         'Ministra della frutta',
-        'Ministro dei fagioli',
-        'Ministro della doratura',
+        'Ministro dei fagiolini',
+        'Ministro della tostatura',
         'Ministra di Nuts Island',
       ],
     ])
@@ -389,15 +420,17 @@ function affiliationAt(
 const TEXTS = {
   en: {
     beasts: 'Beasts Pirates',
-    headliner: 'Beasts Pirates, headliner',
-    tobiroppo: 'Beasts Pirates, Tobiroppo',
+    headliner: 'Beasts Pirates, headliner; Drake Pirates, captain',
+    tobiroppo: 'Beasts Pirates, Tobiroppo; Drake Pirates, captain',
     allStar: 'Beasts Pirates, All-Star',
     rightHand: 'Beasts Pirates, one of Kaido’s three right-hand men',
   },
   it: {
     beasts: 'Pirati delle Cento Bestie',
-    headliner: 'Pirati delle Cento Bestie, headliner',
-    tobiroppo: 'Pirati delle Cento Bestie, Tobiroppo',
+    headliner:
+      'Pirati delle Cento Bestie, headliner; Pirati di Drake, capitano',
+    tobiroppo:
+      'Pirati delle Cento Bestie, Tobiroppo; Pirati di Drake, capitano',
     allStar: 'Pirati delle Cento Bestie, All-Star',
     rightHand: 'Pirati delle Cento Bestie, uno dei tre bracci destri di Kaido',
   },

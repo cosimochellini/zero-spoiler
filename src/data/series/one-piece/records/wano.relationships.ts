@@ -216,6 +216,14 @@ const links = {
       it: 'Page One accompagna Drake per punire il venditore di soba che si è opposto alla ciurma.',
     },
   },
+  pageDrakeFormer: {
+    character: 'x-drake',
+    type: { en: 'Former fellow officer', it: 'Ex compagno ufficiale' },
+    summary: {
+      en: 'Page One accompanied Drake to punish the soba seller who had opposed their crew.',
+      it: 'Page One ha accompagnato Drake per punire il venditore di soba che si era opposto alla ciurma.',
+    },
+  },
   pageSanji: {
     character: 'sanji',
     type: { en: 'Opponent', it: 'Avversario' },
@@ -893,6 +901,14 @@ const links = {
     summary: {
       en: 'Izo remains aboard Whitebeard’s ship when Oden joins Roger.',
       it: 'Izo resta sulla nave di Barbabianca quando Oden si unisce a Roger.',
+    },
+  },
+  izoWhitebeardFormer: {
+    character: 'edward-newgate',
+    type: { en: 'Former captain', it: 'Ex capitano' },
+    summary: {
+      en: 'Izo remained aboard Whitebeard’s ship when Oden joined Roger.',
+      it: 'Izo è rimasto sulla nave di Barbabianca quando Oden si è unito a Roger.',
     },
   },
   izoKikuReunion: {
@@ -1896,13 +1912,18 @@ export const wanoRelationships = {
       value: [links.pageUlti, links.pageSanji, links.pageDrake],
     },
     {
+      episode: 1001,
+      chapter: 990,
+      value: [links.pageUlti, links.pageSanji, links.pageDrakeFormer],
+    },
+    {
       episode: 1032,
       chapter: 1011,
       value: [
         links.pageUlti,
         links.pageLinlin,
         links.pageSanji,
-        links.pageDrake,
+        links.pageDrakeFormer,
       ],
     },
     {
@@ -1914,7 +1935,7 @@ export const wanoRelationships = {
         links.pageYamato,
         links.pageLinlin,
         links.pageSanji,
-        links.pageDrake,
+        links.pageDrakeFormer,
       ],
     },
   ],
@@ -2491,7 +2512,7 @@ export const wanoRelationships = {
     {
       episode: 992,
       chapter: 984,
-      value: [links.izoKikuReunion, links.izoOden, links.izoWhitebeard],
+      value: [links.izoKikuReunion, links.izoOden, links.izoWhitebeardFormer],
     },
     {
       episode: 1068,
@@ -2499,7 +2520,7 @@ export const wanoRelationships = {
       value: [
         links.izoKikuReunion,
         links.izoOden,
-        links.izoWhitebeard,
+        links.izoWhitebeardFormer,
         links.izoMaha,
       ],
     },

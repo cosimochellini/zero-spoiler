@@ -10,8 +10,8 @@ import { type Frame, HALF, type Mark, type Size } from './mapBoxes.server'
 
 /**
  * The narrowest map that writes more than its own place's name, 17.75rem,
- * and the one with room for more of them, 27.5rem. `PlaceMapNames` shows
- * them by the same two widths.
+ * and the one with room for more of them, 27.5rem. `PLACE_MAP`
+ * (tokens.stylex.ts) is the same two widths, in rem: change both.
  */
 export const NARROW = 284
 export const WIDE = 440

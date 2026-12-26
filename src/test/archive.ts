@@ -61,9 +61,19 @@ export function opReaderFor(
   return coreReader(OP_ARCHIVE, bookmark, locale)
 }
 
-/** One Piece-bound fixture for handleOf. */
-export function opHandleOf(id: string): ReturnType<typeof core_handleOf> {
-  return core_handleOf(id, OP_ARCHIVE)
+/**
+ * One Piece-bound fixture for handleOf: numbered in the whole archive or, with
+ * a bookmark, as its reader is handed it. A record of the manga alone shifts
+ * the ones after it.
+ */
+export function opHandleOf(
+  id: string,
+  bookmark?: Bookmark,
+): ReturnType<typeof core_handleOf> {
+  return core_handleOf(
+    id,
+    bookmark === undefined ? OP_ARCHIVE : opReaderFor(bookmark, 'en').archive,
+  )
 }
 
 /** One Piece-bound fixture for entityForHandle. */

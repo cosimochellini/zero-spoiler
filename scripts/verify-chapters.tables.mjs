@@ -34,7 +34,6 @@ export const TITLES = {
     'cp9': 'CP9',
     'emperors': 'Four Emperors',
     'kozuki-family': 'Kouzuki Family',
-    'kurozumi-family': 'Kurozumi Family',
     // No page of its own: the island's page describes the laboratory.
     'punk-hazard-laboratory': 'Punk Hazard',
     'supernovae': 'Super Rookie',
@@ -44,13 +43,32 @@ export const TITLES = {
     // their leader's dates them.
     'alabasta-rebel-army': 'Koza',
     'black-drum-kingdom': 'Evil Black Drum Kingdom',
-    'nefertari-family': 'Nefertari Family',
     'super-spot-billed-duck-squad': 'Super Spot-Billed Duck Troops',
     // The Water Seven saga's (#2012). The scholars have no page of their own:
     // their professor's dates them.
     'scholars-of-ohara': 'Clou D. Clover',
     // The Thriller Bark saga's (#2013).
     'thriller-bark-victims-association': "Thriller Bark Victim's Association",
+    // The Summit War saga's (#2014): the people, on a page of their own.
+    'kuja-tribe': 'Kuja',
+    // The Dressrosa saga's (#2016). The brothers have no page of their own: the
+    // elder's dates them. The kingdom is on the island's.
+    'dressrosa-kingdom': 'Dressrosa',
+    'funk-brothers': 'Kelly Funk',
+    // The Wano saga's (#2017).
+    'hyogoro-family': 'Hyougoro Family',
+    // The Egghead saga's (#2018).
+    'cp8': 'CP8',
+    'ssg': 'SSG',
+    // The Elbaph saga's (#2019). The royal family has no page of its own: the
+    // prince's dates it.
+    'elbaph-royal-family': 'Loki',
+    // The Whole Cake Island saga's (#2420). The Emperors of the Underworld have
+    // no page of their own: the Underworld's describes them.
+    'inuarashi-musketeers': 'Inuarashi Musketeer Squad',
+    'sheeps-house': "Sheep's House",
+    'underworld-emperors': 'Underworld',
+    'whale-forest-guardians': 'Guardians',
   },
   'hunter-x-hunter': {
     'beans': 'Mamen Beans',
@@ -72,8 +90,6 @@ export const TITLES = {
     'phinks': 'Phinks Magcub',
     'bonolenov': 'Bonolenov Ndongo',
     'chrollo': 'Chrollo Lucilfer',
-    'zoldyck-family': 'Zoldyck Family',
-    'nostrade-family': 'Nostrade Family',
     // Kakin phase 5 (#1138): filed under the name said in chapters 401–420.
     'balsamilco': 'Balsamilco Might',
     'hinrigh': 'Hinrigh Biganduffno',
@@ -127,68 +143,6 @@ export const TITLES = {
     // #1849: the guide's page is his house name.
     'nimble-dick': 'Dick Crabb',
   },
-}
-
-/**
- * Other titles A Wiki of Ice and Fire's chapter pages link a page by, by the
- * page's title: the wiki's redirects, which the Firecrawl cache cannot ask
- * for, so each is added here when a chapter page shows it.
- * @type {Record<string, string[]>}
- */
-export const BOOK_ALIASES = {
-  // His name before his legitimisation, linked from Bran II of A Clash of
-  // Kings (chapter 90) on.
-  'Ramsay Bolton': ['Ramsay Snow'],
-  // Jon V of A Clash of Kings links `Lord_of_Bones` (chapter 117).
-  'Rattleshirt': ['Lord of Bones'],
-  // His epithet, linked from chapter 289.
-  'Jon Umber': ['Greatjon Umber'],
-  // Linked so from chapter 99; A Game of Thrones links `Hugh`.
-  'Hugh': ['Hugh of the Vale'],
-  // Arya I of A Clash of Kings lists `Lommy` (chapter 75), a redirect.
-  'Lommy Greenhands': ['Lommy'],
-  // Catelyn X of A Game of Thrones (chapter 64) is set in the wood: its
-  // infobox names the place, which this does not read, and its Events list
-  // links the battle fought there.
-  'the Whispering Wood': ['Battle in the Whispering Wood'],
-}
-
-/**
- * A Game of Thrones record's page on the Game of Thrones Wiki where its
- * English name is another page: a namesake's, or one that redirects to one.
- * @type {Record<string, string>}
- */
-export const SHOW_TITLES = {
-  'nymeria': 'Nymeria (direwolf)',
-  // `Aggo` is a disambiguation page; this is Daenerys's bloodrider.
-  'aggo': 'Aggo (The North Remembers)',
-  'viserys-targaryen': 'Viserys Targaryen (son of Aerys II)',
-  'asha-greyjoy': 'Yara Greyjoy',
-  'ramsay-snow': 'Ramsay Bolton',
-  'qhorin-halfhand': 'Qhorin',
-  // #1639: the show renamed the Yunkish envoy.
-  'grazdan-mo-eraz': 'Razdal mo Eraz',
-  // #1635: the wiki titles her by her married name.
-  'roslin-frey': 'Roslin Tully',
-  // #1668: `The Wall`, `The Red Keep` and `The Citadel` are the pages of
-  // Histories & Lore shorts, `Eastwatch` an episode's.
-  'the-wall': 'Wall',
-  'red-keep': 'Red Keep',
-  'the-citadel': 'Citadel',
-  'eastwatch': 'Eastwatch-by-the-Sea',
-  // No page of its own: the guild's page dates its first scene, Tyrion's
-  // visit to Hallyne at the guildhall.
-  'guildhall-of-the-alchemists': "Alchemists' Guild",
-  // #1752: the giant's page is his full name. `Three-Eyed Raven` is the
-  // wiki's page for the title, first cited in season 6; the man Bran meets
-  // in "The Children" has the page of the name both media give him only
-  // later, past the stage.
-  'mag-the-mighty': 'Mag Mar Tun Doh Weg',
-  'three-eyed-crow': 'Brynden Rivers',
-  // #1846: the wiki titles her by her married name.
-  'walda-frey': 'Walda Bolton',
-  // #1838: `The House of Black and White` is the episode's page.
-  'house-of-black-and-white': 'House of Black and White',
 }
 
 // The reviewed first-use pins. See the scene evidence in the Nen inventory.
@@ -352,6 +306,9 @@ export const CHAPTER_LATE = {
   // #2006: Koby tells Luffy that he wants to join the Marines in chapter 2;
   // the wiki dates the first sight of them, chapter 3.
   'marines': 2,
+  // #2017: Holdem calls Shutenmaru their leader in chapter 917; the wiki dates
+  // the first sight of them, chapter 921.
+  'mt-atama-thieves': 917,
   // The officers call Miss Wednesday the princess of Alabasta in chapter 110;
   // the wiki dates Igaram's mention of it, chapter 113.
   'alabasta-kingdom': 110,
@@ -362,6 +319,24 @@ export const CHAPTER_LATE = {
   // in chapter 133; the wiki dates later sights, chapters 129 and 142.
   'giant-warrior-pirates': 118,
   'drum-kingdom': 133,
+  // #2014: Sengoku names Ace's old crew in chapter 551; the wiki dates the first
+  // sight of it, chapter 552.
+  'spade-pirates': 551,
+  // #2016: Dagama comes from there in chapter 704; the wiki dates the first
+  // sight of the kingdom, chapter 823.
+  'prodence-kingdom': 704,
+  // #2018: Rosward calls Kuma the former king of the country in chapter 908;
+  // Brannew tells the Marines of the SSG in chapter 957; Lucci tells of the lost
+  // CP8 ship in chapter 1068. The wiki dates the first sight of each, chapters
+  // 1095, 1059 and 1076.
+  'sorbet-kingdom': 908,
+  'ssg': 957,
+  'cp8': 1068,
+  // #2420: chapter 584 (episode 496) names the kingdom and chapter 815
+  // (episode 765) the army; the wiki dates the first sight of each, chapters
+  // 585 and 825.
+  'goa-kingdom': 584,
+  'germa-66': 815,
 }
 
 /**
@@ -381,6 +356,18 @@ export const EPISODE_KEPT = {
   // the kingdom in episode 80 (chapter 133); the wiki dates later sights.
   'giant-warrior-pirates': 71,
   'drum-kingdom': 80,
+  // #2014: Sengoku names Ace's old crew in episode 460; the wiki dates the first
+  // sight of it, episode 461.
+  'spade-pirates': 460,
+  // #2016: Dagama comes from there in episode 633 (chapter 704); the wiki dates
+  // the first sight of the kingdom, episode 778.
+  'prodence-kingdom': 633,
+  // #2018: Kuma is its former king, a slave at Mary Geoise, in episode 888
+  // (chapter 908); the wiki dates the first sight of the country, episode 1129.
+  'sorbet-kingdom': 888,
+  // #2420: Pekoms tells of the army in episode 765 (chapter 815); the wiki
+  // dates the first sight of it, episode 783.
+  'germa-66': 765,
   // Momonga's men recall the stories about the crew in episode 410 (chapter
   // 516); the wiki dates the first sight of it, episode 415.
   'kuja-pirates': 410,
