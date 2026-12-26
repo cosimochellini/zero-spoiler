@@ -30,7 +30,7 @@ const FACTS = [
   { field: 'origin', shows: 'Standing Kingdom', episode: 885, chapter: 904 },
   {
     field: 'affiliation',
-    shows: 'Straw Hat Grand Fleet',
+    shows: 'Yonta Maria Grand Fleet, admiral; Straw Hat Grand Fleet',
     episode: 745,
     chapter: 800,
   },

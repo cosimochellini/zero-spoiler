@@ -61,12 +61,20 @@ const links = {
       it: 'Wanda difende il valore di Cane-tempesta dopo l’attacco a Zo.',
     },
   },
+  'wandaInuServed': {
+    character: 'inuarashi',
+    type: { en: 'Duke she served', it: 'Duca che serviva' },
+    summary: {
+      en: 'Wanda defends Inuarashi’s strength after the attack on Zou.',
+      it: 'Wanda difende il valore di Cane-tempesta dopo l’attacco a Zo.',
+    },
+  },
   'wandaNami': {
     character: 'nami',
     type: { en: 'Friend', it: 'Amica' },
     summary: {
       en: 'Wanda embraces Nami and thanks her for helping save the minks.',
-      it: 'Wanda abbraccia Nami e la ringrazia per aver contribuito a salvare i mink.',
+      it: 'Wanda abbraccia Nami e la ringrazia per aver contribuito a salvare i visoni.',
     },
   },
   'wandaCarrot': {
@@ -235,7 +243,7 @@ const links = {
     type: { en: 'Comrade he protects', it: 'Compagno che protegge' },
     summary: {
       en: 'Nekomamushi keeps Raizo hidden despite Jack’s torture of the minks.',
-      it: 'Gatto-vipera tiene nascosto Raizo nonostante le torture di Jack ai mink.',
+      it: 'Gatto-vipera tiene nascosto Raizo nonostante le torture di Jack ai visoni.',
     },
   },
   'nekoMomo': {
@@ -396,7 +404,7 @@ const links = {
     type: { en: 'Research partner', it: 'Socio nella ricerca' },
     summary: {
       en: 'Judge and Caesar form NEO MADS after leaving Totto Land.',
-      it: 'Judge e Caesar fondano NEO MADS dopo aver lasciato Totto Land.',
+      it: 'Judge e Caesar fondano NEO MADS dopo aver lasciato Tottoland.',
     },
   },
   'IchijiSanji': {
@@ -615,7 +623,7 @@ const links = {
     type: { en: 'Captor', it: 'Carceriere' },
     summary: {
       en: 'Pudding is held aboard Blackbeard’s ship after being taken from Totto Land.',
-      it: 'Pudding è prigioniera sulla nave di Barbanera dopo essere stata portata via da Totto Land.',
+      it: 'Pudding è prigioniera sulla nave di Barbanera dopo essere stata portata via da Tottoland.',
     },
   },
   'linlinJinbe': {
@@ -720,7 +728,7 @@ const links = {
     type: { en: 'Mother and captain', it: 'Madre e capitana' },
     summary: {
       en: 'Cracker fights for his mother Big Mom as one of her Sweet Commanders.',
-      it: 'Cracker combatte per la madre Big Mom come uno dei suoi Sweet Commander.',
+      it: 'Cracker combatte per la madre Big Mom come uno dei suoi generali dei dolci.',
     },
   },
   'crackerLuffy': {
@@ -795,7 +803,7 @@ const links = {
     type: { en: 'Mother and captain', it: 'Madre e capitana' },
     summary: {
       en: 'Katakuri protects Big Mom’s tea party as one of her Sweet Commanders.',
-      it: 'Katakuri protegge il Tea Party di Big Mom come uno dei suoi Sweet Commander.',
+      it: 'Katakuri protegge il Tea Party di Big Mom come uno dei suoi generali dei dolci.',
     },
   },
   'kataLuffy': {
@@ -853,8 +861,8 @@ const links = {
     character: 'lola',
     type: { en: 'Twin sister', it: 'Sorella gemella' },
     summary: {
-      en: 'Chiffon tells Nami that Lola is her twin and that she helped her leave Totto Land.',
-      it: 'Chiffon racconta a Nami che Laura è sua gemella e che l’ha aiutata a lasciare Totto Land.',
+      en: 'Chiffon is overjoyed to hear from Nami how Lola, her twin, is doing.',
+      it: 'Chiffon è felicissima quando Nami le racconta di Laura, la sua gemella.',
     },
   },
   'chiffonLinlin': {
@@ -886,7 +894,7 @@ const links = {
     type: { en: 'Mother and captain', it: 'Madre e capitana' },
     summary: {
       en: 'Smoothie serves Big Mom as one of her Sweet Commanders.',
-      it: 'Smoothie serve Big Mom come uno dei suoi Sweet Commander.',
+      it: 'Smoothie serve Big Mom come una dei suoi generali dei dolci.',
     },
   },
   'smoothieOpera': {
@@ -1044,8 +1052,8 @@ const links = {
       it: 'Capitano e amico d’infanzia',
     },
     summary: {
-      en: 'Gerd sails under Hajrudin as the doctor of the New Giant Warrior Pirates.',
-      it: 'Gerd naviga sotto il comando di Hajrudin come medico dei Nuovi Pirati Giganti Guerrieri.',
+      en: 'Gerd sails under Hajrudin as his crew’s doctor.',
+      it: 'Gerd naviga sotto il comando di Hajrudin come medico della sua ciurma.',
     },
   },
   'gerdGoldberg': {
@@ -1100,6 +1108,41 @@ const links = {
     summary: {
       en: 'Jarul says that Loki’s attack drove a sword through his head fourteen years earlier.',
       it: 'Jarl racconta che l’attacco di Loki gli ha conficcato una spada in testa quattordici anni prima.',
+    },
+  },
+  'jarulLokiHelped': {
+    character: 'loki',
+    type: { en: 'Prince he helps', it: 'Principe che aiuta' },
+    summary: {
+      en: 'Jarul sends Loki to the royal family’s devil fruit and stabs Harald to keep him from eating it.',
+      it: 'Jarl manda Loki a prendere il frutto del diavolo della famiglia reale e trafigge Harald per impedirgli di mangiarlo.',
+    },
+  },
+  'jarulLokiSecret': {
+    character: 'loki',
+    type: {
+      en: 'Prince whose secret he keeps',
+      it: 'Principe di cui mantiene il segreto',
+    },
+    summary: {
+      en: 'At Loki’s request Jarul hides how Harald died, and later protects him from those who want him executed.',
+      it: 'Su richiesta di Loki, Jarl tiene nascosto com’è morto Harald, e in seguito lo protegge da chi vuole la sua esecuzione.',
+    },
+  },
+  'jarulLokiCleared': {
+    character: 'loki',
+    type: { en: 'Prince he clears', it: 'Principe che scagiona' },
+    summary: {
+      en: 'Jarul tells all of Elbaph that Loki did not murder Harald and chose to take the blame.',
+      it: 'Jarl dice a tutta Erbaf che Loki non ha assassinato Harald e che ha scelto di prendersi la colpa.',
+    },
+  },
+  'jarulHarald': {
+    character: 'harald',
+    type: { en: 'King who wounds him', it: 'Re che lo ferisce' },
+    summary: {
+      en: 'Under Im’s control, Harald drives a sword into Jarul’s head. Jarul survives.',
+      it: 'Sotto il controllo di Im, Harald conficca una spada nella testa di Jarl. Jarl sopravvive.',
     },
   },
   'jorulJarul': {
@@ -1564,6 +1607,14 @@ const links = {
       it: 'Sicilian serve Cane-tempesta come capitano dei suoi moschettieri.',
     },
   },
+  'shishiInuServed': {
+    character: 'inuarashi',
+    type: { en: 'Former duke', it: 'Ex duca' },
+    summary: {
+      en: 'Shishilian served Inuarashi as captain of his musketeers.',
+      it: 'Sicilian serviva Cane-tempesta come capitano dei suoi moschettieri.',
+    },
+  },
   'shishiLuffy': {
     character: 'monkey-d-luffy',
     type: { en: 'Benefactor', it: 'Benefattore' },
@@ -1727,6 +1778,14 @@ const links = {
       it: 'Stussy morde Kaku e lo addormenta, rivoltandosi contro i compagni della CP0.',
     },
   },
+  'stussyLucciTurns': {
+    character: 'rob-lucci',
+    type: { en: 'Former CP0 colleague', it: 'Ex collega della CP0' },
+    summary: {
+      en: 'Stussy comes to Egghead with Lucci, then turns against CP0.',
+      it: 'Stussy arriva a Egghead con Lucci, poi si rivolta contro la CP0.',
+    },
+  },
   'stussyLucciBetray': {
     character: 'rob-lucci',
     type: { en: 'Colleague she incapacitates', it: 'Collega che neutralizza' },
@@ -1829,6 +1888,14 @@ const links = {
       it: 'Zeus è l’homie nuvola di Big Mom e combatte ai suoi ordini.',
     },
   },
+  'zeusLinlinLeft': {
+    character: 'charlotte-linlin',
+    type: { en: 'Creator and former mistress', it: 'Creatrice ed ex padrona' },
+    summary: {
+      en: 'Zeus is Big Mom’s thundercloud homie, but he serves Nami now.',
+      it: 'Zeus è l’homie nuvola di Big Mom, ma ora serve Nami.',
+    },
+  },
   'zeusNami': {
     character: 'nami',
     type: {
@@ -1840,12 +1907,55 @@ const links = {
       it: 'Nami attira Zeus lontano da Big Mom dandogli da mangiare nuvole temporalesche.',
     },
   },
+  'zeusNamiAgrees': {
+    character: 'nami',
+    type: { en: 'Mistress', it: 'Padrona' },
+    summary: {
+      en: 'Zeus agrees to serve Nami.',
+      it: 'Zeus accetta di servire Nami.',
+    },
+  },
   'zeusNamiServant': {
     character: 'nami',
     type: { en: 'Mistress', it: 'Padrona' },
     summary: {
       en: 'Zeus lives inside Nami’s Clima-Tact and accepts being her servant.',
       it: 'Zeus vive nel Clima-Tact di Nami e accetta di essere il suo servitore.',
+    },
+  },
+  'zeusNamiAttacked': {
+    character: 'nami',
+    type: { en: 'Former mistress', it: 'Ex padrona' },
+    summary: {
+      en: 'Back under Big Mom’s control, Zeus attacks Nami.',
+      it: 'Tornato sotto il controllo di Big Mom, Zeus attacca Nami.',
+    },
+  },
+  'zeusNamiAttackedBefore': {
+    character: 'nami',
+    type: { en: 'Former mistress', it: 'Ex padrona' },
+    summary: {
+      en: 'Zeus attacked Nami while he was back under Big Mom’s control.',
+      it: 'Zeus ha attaccato Nami quando era tornato sotto il controllo di Big Mom.',
+    },
+  },
+  'zeusNamiClimaTact': {
+    character: 'nami',
+    type: {
+      en: 'Owner of the weapon he lives in',
+      it: 'Proprietaria dell’arma in cui vive',
+    },
+    summary: {
+      en: 'Zeus is inside Nami’s Clima-Tact and helps her fight Ulti.',
+      it: 'Zeus è dentro il Clima-Tact di Nami e la aiuta a combattere Ulti.',
+    },
+  },
+  'zeusLinlinCastOff': {
+    character: 'charlotte-linlin',
+    type: { en: 'Creator who discards him', it: 'Creatrice che lo ripudia' },
+    summary: {
+      en: 'Big Mom tells Zeus that she no longer needs him.',
+      it: 'Big Mom dice a Zeus che non ha più bisogno di lui.',
     },
   },
   'zeusLinlinReject': {
@@ -1860,8 +1970,8 @@ const links = {
     character: 'nami',
     type: { en: 'Partner', it: 'Compagna' },
     summary: {
-      en: 'Zeus asks to be Nami’s partner and helps her defeat Ulti from inside the Clima-Tact.',
-      it: 'Zeus chiede di essere il compagno di Nami e la aiuta a sconfiggere Ulti dall’interno del Clima-Tact.',
+      en: 'Nami takes Zeus as her partner after he helps her defeat Ulti from inside the Clima-Tact.',
+      it: 'Nami prende Zeus come compagno dopo che lui l’ha aiutata a sconfiggere Ulti dall’interno del Clima-Tact.',
     },
   },
   'promLinlin': {
@@ -2062,7 +2172,7 @@ const links = {
     },
     summary: {
       en: 'Big Mom took fifty years of Pedro’s lifespan during his earlier expedition to Totto Land.',
-      it: 'Big Mom ha sottratto cinquant’anni di vita a Pedro durante la sua precedente spedizione a Totto Land.',
+      it: 'Big Mom ha sottratto cinquant’anni di vita a Pedro durante la sua precedente spedizione a Tottoland.',
     },
   },
   'stussyKakuReleased': {
@@ -2074,7 +2184,7 @@ const links = {
     },
   },
   'imGunko': {
-    character: 'manmayer-gunko',
+    character: 'gunko',
     type: {
       en: 'Knight whose body Im possesses',
       it: 'Cavaliera di cui Im possiede il corpo',
@@ -2184,7 +2294,7 @@ export const wholeCakeRelationships = {
       value: [
         links.wandaCarrotRuler,
         links.wandaNami,
-        links.wandaInu,
+        links.wandaInuServed,
         links.wandaPero,
       ],
     },
@@ -2664,7 +2774,7 @@ export const wholeCakeRelationships = {
       chapter: 1072,
       value: [
         links.stussyKakuBetray,
-        links.stussyLucci,
+        links.stussyLucciTurns,
         links.stussyLinlin,
         links.stussyFeld,
       ],
@@ -2971,6 +3081,39 @@ export const wholeCakeRelationships = {
       episode: 1167,
       chapter: 1137,
       value: [links.jarulLoki, links.jarulJorulDead, links.jarulLinlin],
+    },
+    {
+      episode: 1180,
+      chapter: 1169,
+      source: 'chapter',
+      value: [
+        links.jarulLokiHelped,
+        links.jarulHarald,
+        links.jarulJorulDead,
+        links.jarulLinlin,
+      ],
+    },
+    {
+      episode: 1180,
+      chapter: 1171,
+      source: 'chapter',
+      value: [
+        links.jarulLokiSecret,
+        links.jarulHarald,
+        links.jarulJorulDead,
+        links.jarulLinlin,
+      ],
+    },
+    {
+      episode: 1180,
+      chapter: 1172,
+      source: 'chapter',
+      value: [
+        links.jarulLokiCleared,
+        links.jarulHarald,
+        links.jarulJorulDead,
+        links.jarulLinlin,
+      ],
     },
   ],
   'donquixote-mjosgard': [
@@ -3280,6 +3423,12 @@ export const wholeCakeRelationships = {
   ],
   'shishilian': [
     { episode: 758, chapter: 809, value: [links.shishiInu, links.shishiLuffy] },
+    // The duke leaves Mokomo to Carrot.
+    {
+      episode: 1083,
+      chapter: 1056,
+      value: [links.shishiInuServed, links.shishiLuffy],
+    },
   ],
   'gotti': [
     { episode: 785, chapter: 830, source: 'chapter', value: [links.gottiVito] },
@@ -3330,19 +3479,38 @@ export const wholeCakeRelationships = {
   'zeus': [
     { episode: 806, chapter: 843, value: [links.zeusLinlin] },
     { episode: 846, chapter: 875, value: [links.zeusLinlin, links.zeusNami] },
+    // From here on every step stands at the pair of his role and his line.
+    {
+      episode: 865,
+      chapter: 903,
+      source: 'episode',
+      value: [links.zeusNamiAgrees, links.zeusLinlinLeft],
+    },
     {
       episode: 878,
       chapter: 903,
-      value: [links.zeusNamiServant, links.zeusLinlin],
+      value: [links.zeusNamiServant, links.zeusLinlinLeft],
     },
     {
-      episode: 1034,
+      episode: 998,
+      chapter: 988,
+      value: [links.zeusLinlin, links.zeusNamiAttacked],
+    },
+    {
+      episode: 1033,
       chapter: 1013,
-      value: [links.zeusLinlinReject, links.zeusNamiServant],
+      value: [links.zeusLinlinCastOff, links.zeusNamiAttackedBefore],
     },
+    // His page cites chapter 1016 and episode 1037 for him in the Clima-Tact.
     {
-      episode: 1038,
+      episode: 1037,
       chapter: 1016,
+      value: [links.zeusNamiClimaTact, links.zeusLinlinReject],
+    },
+    // The pair of his role: Nami makes him her partner after the blow at Ulti.
+    {
+      episode: 1040,
+      chapter: 1018,
       value: [links.zeusNamiPartner, links.zeusLinlinReject],
     },
   ],

@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 
 import type { LocalizedText } from '~/data/types'
 import type { Reader } from '~/server/archive/reader.server'
+import { CORRECT, correctionIn } from '~/test/affiliationLines'
 import {
   FACTION_UNITS,
   type FactionUnit,
@@ -25,12 +26,12 @@ const LAST = { chapter: 1172, episode: 1180 }
 /** A line in Italian and in English. */
 type Line = [italian: string, english: string]
 
-/** Where a line opens, what it says, its group and the one medium it has. */
+/** Where a line opens, what it says, its group or groups and the one medium it has. */
 type Step = [
   episode: number,
   chapter: number,
   line: Line,
-  group?: string | undefined,
+  group?: string | string[] | undefined,
   source?: FactionUnit,
 ]
 
@@ -96,7 +97,7 @@ function pinned(steps: Step[], unit: FactionUnit): Told[] {
       opened[count] = [
         count,
         { it: italian, en: english },
-        group === undefined ? [] : [group],
+        group === undefined ? [] : [group].flat(),
       ]
     }
   }
@@ -420,17 +421,6 @@ const AFFILIATIONS: Record<string, Step[]> = {
       'sun-pirates',
     ],
   ],
-  'praline': [
-    [
-      790,
-      830,
-      [
-        'Pirati del Sole, moglie di Aladin; figlia di Big Mom',
-        'Sun Pirates, Aladine’s wife; Big Mom’s daughter',
-      ],
-      'sun-pirates',
-    ],
-  ],
   'jinbe': [
     [430, 528, ['Flotta dei Sette', 'Seven Warlords of the Sea'], 'warlords'],
     [466, 557, ['Ex membro della Flotta dei Sette', 'Former Warlord']],
@@ -463,6 +453,15 @@ const AFFILIATIONS: Record<string, Step[]> = {
     [
       980,
       976,
+      [
+        'Pirati di Cappello di Paglia; Alleanza ninja-pirati-visoni-samurai',
+        'Straw Hat Pirates; Ninja-Pirate-Mink-Samurai Alliance',
+      ],
+      ['straw-hat-pirates', 'ninja-pirate-mink-samurai-alliance'],
+    ],
+    [
+      1083,
+      1056,
       ['Pirati di Cappello di Paglia', 'Straw Hat Pirates'],
       'straw-hat-pirates',
     ],
@@ -801,10 +800,10 @@ describe('the affiliations and roles of the Fish-Man Island saga’s characters'
       never: ['Nuovi Pirati', 'Neptune Army'],
     },
   ])('tell $of as its pages do', ({ never, says, text }) => {
-    expect(text?.it).toContain(says[0])
-    expect(text?.en).toContain(says[1])
-    expect(text?.it).not.toContain(never[0])
-    expect(text?.en).not.toContain(never[1])
+    expect([
+      correctionIn(text?.it, says[0], never[0]),
+      correctionIn(text?.en, says[1], never[1]),
+    ]).toStrictEqual([CORRECT, CORRECT])
   })
 
   it('name the crew of Hody Jones one way in Italian', () => {

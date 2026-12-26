@@ -117,7 +117,7 @@ const links = {
     type: { en: 'Teacher she assists', it: 'Insegnante che assiste' },
     summary: {
       en: 'Ange assists Saul at the Walrus School and helps arrange his reunion with Robin.',
-      it: 'Ange assiste Sauro alla Scuola Walrus e aiuta a organizzare il suo incontro con Robin.',
+      it: 'Ange assiste Sauro alla Scuola del Tricheco e aiuta a organizzare il suo incontro con Robin.',
     },
   },
   angeKiba: {
@@ -314,6 +314,39 @@ const links = {
       it: 'Loki dubita che Harald torni per lui e si sorprende quando suo padre arriva dopo aver saputo che è ferito.',
     },
   },
+  lokiHaraldPlea: {
+    character: 'harald',
+    type: {
+      en: 'Father who begs him to kill him',
+      it: 'Padre che lo supplica di ucciderlo',
+    },
+    summary: {
+      en: 'Losing himself to Im’s orders, Harald begs Loki to eat the royal family’s devil fruit and kill him.',
+      it: 'Mentre gli ordini di Im prendono il sopravvento, Harald supplica Loki di mangiare il frutto del diavolo della famiglia reale e di ucciderlo.',
+    },
+  },
+  lokiHaraldKilled: {
+    character: 'harald',
+    type: {
+      en: 'Father he is forced to kill',
+      it: 'Padre che è costretto a uccidere',
+    },
+    summary: {
+      en: 'Harald comes to his senses for a moment and asks Loki to finish him. Loki kills him in tears.',
+      it: 'Harald torna in sé per un momento e chiede a Loki di finirlo. Loki lo uccide in lacrime.',
+    },
+  },
+  lokiHaraldCleared: {
+    character: 'harald',
+    type: {
+      en: 'Father he is cleared of murdering',
+      it: 'Padre del cui omicidio viene scagionato',
+    },
+    summary: {
+      en: 'Loki killed Harald at his father’s own request and let Elbaph blame him for it. Fourteen years later Jarul clears him.',
+      it: 'Loki ha ucciso Harald perché era stato suo padre a chiederglielo, e ha lasciato che Erbaf lo incolpasse. Quattordici anni dopo Jarl lo scagiona.',
+    },
+  },
   lokiHajrudin: {
     character: 'hajrudin',
     type: { en: 'Hostile half-brother', it: 'Fratellastro ostile' },
@@ -328,6 +361,17 @@ const links = {
     summary: {
       en: 'As a child, Loki bullies Hajrudin and mocks his defence of their father’s reforms.',
       it: 'Da bambino Loki maltratta Hajrudin e deride la sua difesa delle riforme del padre.',
+    },
+  },
+  lokiHajrudinFrees: {
+    character: 'hajrudin',
+    type: {
+      en: 'Half-brother who frees him',
+      it: 'Fratellastro che lo libera',
+    },
+    summary: {
+      en: 'Once he knows how their father died, Hajrudin undoes Loki’s last cuff and apologises to him.',
+      it: 'Quando scopre com’è morto il loro padre, Hajrudin toglie a Loki l’ultima manetta e gli chiede scusa.',
     },
   },
   lokiRocks: {
@@ -455,6 +499,36 @@ const links = {
       it: 'Prima di lasciare Erbaf, Harald chiede a Hajrudin di collaborare con Loki per la loro patria.',
     },
   },
+  haraldLokiPlea: {
+    character: 'loki',
+    type: {
+      en: 'Son he begs to kill him',
+      it: 'Figlio che supplica di ucciderlo',
+    },
+    summary: {
+      en: 'Losing himself to Im’s orders, Harald begs Loki to eat the royal family’s devil fruit and kill him.',
+      it: 'Mentre gli ordini di Im prendono il sopravvento, Harald supplica Loki di mangiare il frutto del diavolo della famiglia reale e di ucciderlo.',
+    },
+  },
+  haraldLokiKiller: {
+    character: 'loki',
+    type: {
+      en: 'Son who kills him at his request',
+      it: 'Figlio che lo uccide su sua richiesta',
+    },
+    summary: {
+      en: 'Before Im’s orders take hold of him again, Harald tells Loki he loves him. Then Loki kills him.',
+      it: 'Prima che gli ordini di Im abbiano di nuovo la meglio, Harald dice a Loki che gli vuole bene. Poi Loki lo uccide.',
+    },
+  },
+  haraldJarulWounded: {
+    character: 'jarul',
+    type: { en: 'Elder he wounds', it: 'Anziano che ferisce' },
+    summary: {
+      en: 'Under Im’s control, Harald drives a sword into Jarul’s head.',
+      it: 'Sotto il controllo di Im, Harald conficca una spada nella testa di Jarl.',
+    },
+  },
   haraldSaul: {
     character: 'jaguar-d-saul',
     type: { en: 'Teacher he recruits', it: 'Insegnante che recluta' },
@@ -531,7 +605,7 @@ const links = {
     },
   },
   colonGunko: {
-    character: 'manmayer-gunko',
+    character: 'gunko',
     type: { en: 'Captor', it: 'Carceriera' },
     summary: {
       en: 'Gunko holds Colon hostage to force Gaban to surrender.',
@@ -567,7 +641,7 @@ const links = {
     type: { en: 'Former captain', it: 'Ex capitano' },
     summary: {
       en: 'Gaban sailed with Roger and was known as the Pirate King’s Left Hand.',
-      it: 'Gabin navigava con Roger ed era conosciuto come la Mano Sinistra del Re dei Pirati.',
+      it: 'Gabin navigava con Roger ed era conosciuto come il Braccio Sinistro del Re dei Pirati.',
     },
   },
   gabanRayleigh: {
@@ -626,7 +700,7 @@ const links = {
     type: { en: 'Recruit she tortures', it: 'Recluta che tortura' },
     summary: {
       en: 'Gunko attacks Loki to force him to join the Knights of God.',
-      it: 'Gunko attacca Loki per costringerlo a unirsi ai Cavalieri di Dio.',
+      it: 'Gunko attacca Loki per costringerlo a unirsi ai Cavalieri divini.',
     },
   },
   gunkoKillingham: {
@@ -684,7 +758,7 @@ const links = {
     },
   },
   shamrockGunko: {
-    character: 'manmayer-gunko',
+    character: 'gunko',
     type: { en: 'Subordinate', it: 'Subordinata' },
     summary: {
       en: 'Shamrock directs Gunko during their attempt to recruit Loki.',
@@ -696,7 +770,7 @@ const links = {
     type: { en: 'Recruit', it: 'Recluta' },
     summary: {
       en: 'Shamrock tries to force Loki to become a Knight of God.',
-      it: 'Shamrock cerca di costringere Loki a diventare un Cavaliere di Dio.',
+      it: 'Shamrock cerca di costringere Loki a diventare un Cavaliere divino.',
     },
   },
   shamrockLokiAttack: {
@@ -754,7 +828,7 @@ const links = {
     },
   },
   sommersGunko: {
-    character: 'manmayer-gunko',
+    character: 'gunko',
     type: { en: 'Accomplice', it: 'Complice' },
     summary: {
       en: 'Sommers works with Gunko to take Elbaph’s children hostage.',
@@ -805,7 +879,7 @@ const links = {
     },
   },
   killinghamGunko: {
-    character: 'manmayer-gunko',
+    character: 'gunko',
     type: { en: 'Accomplice', it: 'Complice' },
     summary: {
       en: 'Killingham coordinates the children’s abduction with Gunko.',
@@ -825,7 +899,7 @@ const links = {
     type: { en: 'Principal he defeats', it: 'Preside che sconfigge' },
     summary: {
       en: 'Killingham knocks Kiba unconscious at the Walrus School.',
-      it: 'Killingham fa perdere i sensi a Kiba alla Scuola Walrus.',
+      it: 'Killingham fa perdere i sensi a Kiba alla Scuola del Tricheco.',
     },
   },
   killinghamAnge: {
@@ -1058,6 +1132,54 @@ export const elbafRelationships = {
         links.lokiRocksDead,
       ],
     },
+    {
+      episode: 1180,
+      chapter: 1169,
+      source: 'chapter',
+      value: [
+        links.lokiLuffyInvite,
+        links.lokiShanksCaptor,
+        links.lokiHaraldPlea,
+        links.lokiHajrudinChild,
+        links.lokiRocksDead,
+      ],
+    },
+    {
+      episode: 1180,
+      chapter: 1170,
+      source: 'chapter',
+      value: [
+        links.lokiLuffyInvite,
+        links.lokiShanksCaptor,
+        links.lokiHaraldKilled,
+        links.lokiHajrudinChild,
+        links.lokiRocksDead,
+      ],
+    },
+    {
+      episode: 1180,
+      chapter: 1171,
+      source: 'chapter',
+      value: [
+        links.lokiLuffyInvite,
+        links.lokiShanksCaptor,
+        links.lokiHaraldKilled,
+        links.lokiHajrudinFrees,
+        links.lokiRocksDead,
+      ],
+    },
+    {
+      episode: 1180,
+      chapter: 1172,
+      source: 'chapter',
+      value: [
+        links.lokiLuffyInvite,
+        links.lokiShanksCaptor,
+        links.lokiHaraldCleared,
+        links.lokiHajrudinFrees,
+        links.lokiRocksDead,
+      ],
+    },
   ],
   'harald': [
     {
@@ -1117,6 +1239,30 @@ export const elbafRelationships = {
         links.haraldHajrudinRequest,
         links.haraldRocksRegret,
         links.haraldJarul,
+        links.haraldSaul,
+      ],
+    },
+    {
+      episode: 1180,
+      chapter: 1169,
+      source: 'chapter',
+      value: [
+        links.haraldLokiPlea,
+        links.haraldHajrudinRequest,
+        links.haraldRocksRegret,
+        links.haraldJarulWounded,
+        links.haraldSaul,
+      ],
+    },
+    {
+      episode: 1180,
+      chapter: 1170,
+      source: 'chapter',
+      value: [
+        links.haraldLokiKiller,
+        links.haraldHajrudinRequest,
+        links.haraldRocksRegret,
+        links.haraldJarulWounded,
         links.haraldSaul,
       ],
     },
@@ -1213,7 +1359,7 @@ export const elbafRelationships = {
       ],
     },
   ],
-  'manmayer-gunko': [
+  'gunko': [
     {
       episode: 1167,
       chapter: 1137,

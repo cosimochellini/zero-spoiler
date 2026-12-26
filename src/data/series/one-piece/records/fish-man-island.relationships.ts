@@ -610,6 +610,14 @@ const links = {
       it: 'Bege spara a Pekoms quando lui rifiuta di eseguire la missione contro i Cappello di Paglia come previsto.',
     },
   },
+  pekomsPedroOldShipmate: {
+    character: 'pedro',
+    type: { en: 'Old shipmate', it: 'Vecchio compagno di viaggio' },
+    summary: {
+      en: 'Pekoms once sailed with Pedro as a pirate, looking for Poneglyphs.',
+      it: 'Pekoms un tempo navigava con Pedro come pirata, alla ricerca dei Poneglyph.',
+    },
+  },
   pekomsPedroFormerCaptain: {
     character: 'pedro',
     type: { en: 'Former captain', it: 'Ex capitano' },
@@ -624,6 +632,14 @@ const links = {
     summary: {
       en: 'Pekoms serves Big Mom and fears the consequences of disobeying her.',
       it: 'Pekoms serve Big Mom e teme le conseguenze della disobbedienza.',
+    },
+  },
+  pekomsCharlotteLinlinDefied: {
+    character: 'charlotte-linlin',
+    type: { en: 'Captain he defies', it: 'Capitana a cui disobbedisce' },
+    summary: {
+      en: 'Pekoms goes against Big Mom’s crew to help Luffy escape.',
+      it: 'Pekoms si mette contro la ciurma di Big Mom per aiutare Rufy a fuggire.',
     },
   },
   pekomsCaponeBegeAttackerHeRefusesToJoin: {
@@ -2011,7 +2027,7 @@ export const fishManIslandRelationships = {
         links.pekomsBaronTamagoPartnerCollectingTribute,
         links.pekomsMonkeyDLuffySaviourOfHisHomeland,
         links.pekomsCaponeBegeCrewmateWhoShootsHim,
-        links.pekomsPedroFormerCaptain,
+        links.pekomsPedroOldShipmate,
         links.pekomsCharlotteLinlinCaptain,
       ],
     },
@@ -2021,7 +2037,20 @@ export const fishManIslandRelationships = {
       value: [
         links.pekomsBaronTamagoPartnerCollectingTribute,
         links.pekomsMonkeyDLuffySaviourOfHisHomeland,
-        links.pekomsCaponeBegeAttackerHeRefusesToJoin,
+        links.pekomsCaponeBegeCrewmateWhoShootsHim,
+        links.pekomsPedroOldShipmate,
+        links.pekomsCharlotteLinlinCaptain,
+      ],
+    },
+    // Chapter 849 and episode 816 name the Nox Pirates and their captain; that
+    // Pekoms had been one of them is cited to chapter 850.
+    {
+      episode: 816,
+      chapter: 850,
+      value: [
+        links.pekomsBaronTamagoPartnerCollectingTribute,
+        links.pekomsMonkeyDLuffySaviourOfHisHomeland,
+        links.pekomsCaponeBegeCrewmateWhoShootsHim,
         links.pekomsPedroFormerCaptain,
         links.pekomsCharlotteLinlinCaptain,
       ],
@@ -2029,6 +2058,18 @@ export const fishManIslandRelationships = {
     {
       episode: 824,
       chapter: 856,
+      value: [
+        links.pekomsBaronTamagoPartnerCollectingTribute,
+        links.pekomsJinbeRescuer,
+        links.pekomsCaponeBegeCrewmateWhoShootsHim,
+        links.pekomsPedroFormerCaptain,
+        links.pekomsCharlotteLinlinCaptain,
+      ],
+    },
+    // Jinbe tells the crew what Bege had asked of him.
+    {
+      episode: 826,
+      chapter: 857,
       value: [
         links.pekomsBaronTamagoPartnerCollectingTribute,
         links.pekomsJinbeRescuer,
@@ -2045,7 +2086,7 @@ export const fishManIslandRelationships = {
         links.pekomsPedroFormerCaptainWhoseSacrificeHeHonours,
         links.pekomsJinbeRescuer,
         links.pekomsCaponeBegeAttackerHeRefusesToJoin,
-        links.pekomsCharlotteLinlinCaptain,
+        links.pekomsCharlotteLinlinDefied,
       ],
     },
     {

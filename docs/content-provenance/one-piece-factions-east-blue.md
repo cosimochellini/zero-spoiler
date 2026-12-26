@@ -122,9 +122,9 @@ inventory. The factions filed before list only whom this issue adds.
 | X Drake     |            957 |               — |            956 |               — |
 | Koby        |           1113 |               — |           1080 |               — |
 | Kujaku      |           1113 |               — |           1080 |               — |
-| Helmeppo    |           1114 |               — |           1080 |               — |
-| Hibari      |           1114 |               — |           1080 |               — |
-| Prince Grus |           1114 |               — |           1080 |               — |
+| Helmeppo    |           1114 |               — |           1061 |               — |
+| Hibari      |           1114 |               — |           1061 |               — |
+| Prince Grus |           1114 |               — |           1061 |               — |
 
 ### Red Hair Pirates
 
@@ -175,7 +175,9 @@ Pirates at 1083 / 1056.
   in it before; the synopses of
   [Episode 957](https://onepiece.fandom.com/index.php?oldid=2050518) and
   [Episode 1090](https://onepiece.fandom.com/index.php?oldid=2070683) do not say
-  so. The later gate is kept, for Hibari and Prince Grus too.
+  so. The anime keeps the later gate, for Hibari and Prince Grus too; since
+  [the Egghead saga](one-piece-factions-egghead.md) (#2018) the manga has
+  Helmeppo, Hibari and Prince Grus there from chapter 1061.
 - **Kuro, Buchi and Sham** stay current. Luffy throws the beaten Kuro to his
   crew, who run for the ship
   ([Chapter 40](https://onepiece.fandom.com/index.php?oldid=1947172)), and no
@@ -244,14 +246,11 @@ SWORD's page alone, at 957–1112 / 956–1079, and never counted on the Marines
   Kuina, Johnny, Yosaku, Nojiko, Genzo, the Lord of the Coast, Zeff, Carne and
   Patty.
 
-### Before the pages open (#2008)
+### Settled before the pages open (#2008)
 
-- The Roger Pirates' page lists Gold Roger and, from 398 / 504 to 400 / 506,
-  Rayleigh ([the Summit War saga](one-piece-factions-summit-war.md)). Crocus
-  (#2010), Scopper Gaban and Oden, whose first step says "Roger Pirates" at 960
-  / 960 (#2017), are other sagas'.
-- Living members who left before the reader meets them need a way to be listed:
-  Rayleigh, Shanks and Buggy here.
+Rayleigh, Crocus, Shanks, Buggy and Scopper Gaban are former Roger Pirates from
+the gate that tells it:
+[the list](one-piece-factions.md#who-had-already-left-2008).
 
 ## Texts changed
 
@@ -273,7 +272,7 @@ SWORD's page alone, at 957–1112 / 956–1079, and never counted on the Marines
   ([Chapter 903](https://onepiece.fandom.com/index.php?oldid=2126889)); they
   were at 880. Helmeppo's story "Lieutenant commander" moves with them.
   Charlotte Linlin's story at episode 946 is pinned at chapter 947.
-- Helmeppo: a Marine at chapter 83, as his role says, and SWORD at 1114 / 1080.
+- Helmeppo: a Marine at chapter 83, as his role says, and SWORD at 1114 / 1061.
 - Kuro: "Black Cat Pirates; defeated, fled" at 17 / 40. The three children's
   crew is disbanded at 17 / 40.
 - Hatchan: "Left the pirate life", and a former crewman, for chapter readers at
@@ -297,6 +296,9 @@ Hina's record opens at 217.
 In `src/data/series/one-piece/art/east-blue.factions.ts`, from the wiki's text
 and from descriptions of its pictures; no picture was copied. "Seen" is episode
 / chapter.
+
+Compared with the wiki's picture by the orchestrator on 2026-12-26, for every
+drawing the wiki has a picture of: they hold.
 
 | Faction                  | Object                                          |      Seen | Wiki file or section               |
 | ------------------------ | ----------------------------------------------- | --------: | ---------------------------------- |

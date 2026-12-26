@@ -11,7 +11,7 @@ const TOLD = { revealedAtEpisode: 571, revealedAtChapter: 653 }
 /** Cracker is introduced as one of the three Sweet Commanders: ch. 835 p.19, ep 796. */
 const COMMANDERS_TOLD = { revealedAtEpisode: 796, revealedAtChapter: 835 }
 
-const SWEET_COMMANDER = { en: 'Sweet Commander', it: 'Sweet Commander' }
+const SWEET_COMMANDER = { en: 'Sweet Commander', it: 'Generale dei dolci' }
 
 /** One of the three Sweet Commanders, held from where the story names them. */
 function commander(holding: Seat['holders'][number]): Seat {
@@ -59,14 +59,14 @@ export const BIG_MOM_PIRATES: PowerBody<OnePieceVocabulary> = {
       episode: 806,
       value: {
         en: 'A crew with three Sweet Commanders, and ministers who are each named for a sweet or a food.',
-        it: 'Una ciurma con tre Sweet Commander e dei ministri, ognuno con il nome di un dolce o di un cibo.',
+        it: 'Una ciurma con tre generali dei dolci, e con ministri che portano ognuno il nome di un dolce o di un cibo.',
       },
     },
   ],
   seats: [
     {
       told: TOLD,
-      title: { en: 'Captain', it: 'Capitano' },
+      title: { en: 'Captain', it: 'Capitana' },
       // Her record opens at chapter 831, episode 786; the seat waits for it.
       holders: [{ episode: 571, chapter: 653, value: 'charlotte-linlin' }],
     },
@@ -98,11 +98,11 @@ export const BIG_MOM_PIRATES: PowerBody<OnePieceVocabulary> = {
     // anime shows both arriving at the chateau earlier, in episodes 826 and
     // 827; their seats wait for the episode that adapts the chapter.
     minister(
-      { en: 'Minister of Beans', it: 'Ministro dei fagioli' },
+      { en: 'Minister of Beans', it: 'Ministro dei fagiolini' },
       { episode: 834, chapter: 864, value: 'charlotte-daifuku' },
     ),
     minister(
-      { en: 'Minister of Browning', it: 'Ministro della doratura' },
+      { en: 'Minister of Browning', it: 'Ministro della tostatura' },
       { episode: 834, chapter: 864, value: 'charlotte-oven' },
     ),
     // Ch. 877 p.14: Amande's post is told.

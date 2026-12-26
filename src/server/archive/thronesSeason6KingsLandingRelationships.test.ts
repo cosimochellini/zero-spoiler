@@ -865,24 +865,34 @@ const BOOKS_ONLY = [
 ]
 
 /**
- * Steps another group's table pins: Varys's show side is the Meereen group's
- * (#1968, thronesSeason6MeereenRelationships.test.ts).
+ * Steps another group’s table pins: Varys’s show side is the Meereen
+ * group’s (#1968, thronesSeason6MeereenRelationships.test.ts). Jaime’s show side from "The Broken Man"
+ * (57) and his book side are the Riverlands group’s (#1970,
+ * thronesSeason6RiverlandsRelationships.test.ts).
  */
-const PINNED_ELSEWHERE: Record<string, string> = { varys: 'episode ' }
+const PINNED_ELSEWHERE: Record<string, string[]> = {
+  'jaime-lannister': ['episode 57', 'episode 58', 'episode 60', 'chapter 320'],
+  'varys': [
+    'episode 51',
+    'episode 52',
+    'episode 53',
+    'episode 55',
+    'episode 58',
+    'episode 60',
+  ],
+}
 
 describe('Game of Thrones sixth-stage King’s Landing pin table', () => {
   it.each([...new Set(PINS.map(({ owner }) => owner))])(
     'lists a row for every stage-6 entry of %s',
     (owner) => {
-      const elsewhere = PINNED_ELSEWHERE[owner]
+      const elsewhere = PINNED_ELSEWHERE[owner] ?? []
 
       expect(
         pinnedSteps(PINS, owner).toSorted((a, b) => a.localeCompare(b)),
       ).toStrictEqual(
         stageSixSteps(owner)
-          .filter(
-            (step) => elsewhere === undefined || !step.startsWith(elsewhere),
-          )
+          .filter((step) => !elsewhere.includes(step))
           .toSorted((a, b) => a.localeCompare(b)),
       )
     },

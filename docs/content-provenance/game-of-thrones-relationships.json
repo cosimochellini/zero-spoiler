@@ -1582,7 +1582,9 @@
         "got-en-The_Broken_Man-740223.json",
         "got-en-Battle_of_the_Bastards-740225.json",
         "got-en-The_Red_Woman-748678.json",
-        "got-en-Home-740218.json"
+        "got-en-Home-740218.json",
+        "got-en-Book_of_the_Stranger-748989.json",
+        "got-en-The_Door-740221.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -2149,7 +2151,8 @@
         "got-en-No_One-740224.json",
         "got-en-The_Red_Woman-748678.json",
         "got-en-Home-740218.json",
-        "got-en-Book_of_the_Stranger-748989.json"
+        "got-en-Book_of_the_Stranger-748989.json",
+        "got-en-The_Winds_of_Winter-748970.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -2171,7 +2174,8 @@
           "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_30",
           "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_33",
           "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_38",
-          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_44"
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_44",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_48"
         ]
       }
     },
@@ -2496,7 +2500,10 @@
         "got-en-Sons_of_the_Harpy_(episode)-742046.json",
         "got-en-Unbowed,_Unbent,_Unbroken-744721.json",
         "got-en-The_Gift-740212.json",
-        "got-en-The_Dance_of_Dragons_(episode)-736904.json"
+        "got-en-The_Dance_of_Dragons_(episode)-736904.json",
+        "got-en-The_Red_Woman-748678.json",
+        "got-en-The_Broken_Man-740223.json",
+        "got-en-No_One-740224.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -2546,7 +2553,11 @@
         "got-en-Walder_Frey-728091.json",
         "iaf-en-Walder_Frey-26270.json",
         "got-en-The_Rains_of_Castamere_(episode)-729892.json",
-        "got-en-Mhysa-740189.json"
+        "got-en-Mhysa-740189.json",
+        "got-en-The_Red_Woman-748678.json",
+        "got-en-Blood_of_My_Blood-740222.json",
+        "got-en-No_One-740224.json",
+        "got-en-The_Winds_of_Winter-748970.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -2800,7 +2811,8 @@
         "got-en-Mockingbird-740196.json",
         "got-en-The_Mountain_and_the_Viper-741423.json",
         "got-en-The_Children-740200.json",
-        "iaf-en-Polliver-15135.json"
+        "iaf-en-Polliver-15135.json",
+        "got-en-No_One-740224.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -3481,7 +3493,10 @@
         "got-en-The_Rains_of_Castamere_(episode)-729892.json",
         "got-en-Robb_Stark-749427.json",
         "got-en-The_Broken_Man-740223.json",
-        "got-en-No_One-740224.json"
+        "got-en-No_One-740224.json",
+        "got-en-Blood_of_My_Blood-740222.json",
+        "got-en-The_Winds_of_Winter-748970.json",
+        "got-en-Edmure_Tully-731983.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -4045,7 +4060,8 @@
         "got-en-What_Is_Dead_May_Never_Die-740166.json",
         "got-en-Balon_Greyjoy-728154.json",
         "got-en-Mhysa-740189.json",
-        "got-en-The_Laws_of_Gods_and_Men-748947.json"
+        "got-en-The_Laws_of_Gods_and_Men-748947.json",
+        "got-en-Home-740218.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -4065,7 +4081,9 @@
         "got-en-The_Laws_of_Gods_and_Men-748947.json",
         "got-en-The_Door-740221.json",
         "got-en-The_Broken_Man-740223.json",
-        "got-en-Battle_of_the_Bastards-740225.json"
+        "got-en-Battle_of_the_Bastards-740225.json",
+        "got-en-Home-740218.json",
+        "got-en-Book_of_the_Stranger-748989.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -4083,7 +4101,7 @@
       }
     },
     "aeron-greyjoy": {
-      "sources": ["got-en-The_Door-740221.json"],
+      "sources": ["got-en-The_Door-740221.json", "got-en-Home-740218.json"],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
@@ -4794,7 +4812,8 @@
           "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_25",
           "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_31",
           "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_37",
-          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_42"
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_42",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_48"
         ]
       }
     },
@@ -5197,7 +5216,7 @@
       ]
     },
     "lothar-frey": {
-      "sources": [],
+      "sources": ["got-en-The_Winds_of_Winter-748970.json"],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
@@ -5208,7 +5227,7 @@
       }
     },
     "walder-rivers": {
-      "sources": [],
+      "sources": ["got-en-The_Winds_of_Winter-748970.json"],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
@@ -5221,7 +5240,9 @@
       "sources": [
         "got-en-The_Climb-740184.json",
         "got-en-The_Rains_of_Castamere_(episode)-729892.json",
-        "got-en-Roslin_Tully-728505.json"
+        "got-en-Roslin_Tully-728505.json",
+        "got-en-The_Winds_of_Winter-748970.json",
+        "got-en-Edmure_Tully-731983.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",

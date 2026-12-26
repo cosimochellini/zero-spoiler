@@ -97,8 +97,8 @@ const retained = {
       it: 'Ex capitano che lo ha usato',
     },
     summary: {
-      en: 'Doflamingo turns Bellamy into a shield and an unwilling attacker despite Bellamy’s loyalty.',
-      it: 'Do Flamingo usa Bellamy come scudo e lo costringe ad attaccare nonostante la sua lealtà.',
+      en: 'Doflamingo turned Bellamy into a shield and an unwilling attacker despite Bellamy’s loyalty.',
+      it: 'Do Flamingo ha usato Bellamy come scudo e lo ha costretto ad attaccare nonostante la sua lealtà.',
     },
   },
   bellamyLuffyVivre: {
@@ -719,6 +719,14 @@ const retained = {
       it: 'Vergo serve Do Flamingo nascondendo la propria lealtà all’interno della Marina.',
     },
   },
+  doffyVergoFormer: {
+    character: 'vergo',
+    type: { en: 'Former infiltrator', it: 'Ex infiltrato' },
+    summary: {
+      en: 'Vergo served Doflamingo while hiding his allegiance inside the Marines.',
+      it: 'Vergo serviva Do Flamingo nascondendo la propria lealtà all’interno della Marina.',
+    },
+  },
   doffyCaesar: {
     character: 'caesar-clown',
     type: { en: 'Supplier', it: 'Fornitore' },
@@ -773,6 +781,14 @@ const retained = {
       it: 'Trebol dà al giovane Do Flamingo una pistola e un frutto del diavolo e lo aiuta a costruire il suo potere.',
     },
   },
+  doffyTrebolFormer: {
+    character: 'trebol',
+    type: { en: 'Former officer', it: 'Ex ufficiale' },
+    summary: {
+      en: 'Trebol gave the young Doflamingo a pistol and a Devil Fruit and helped him build his power.',
+      it: 'Trebol ha dato al giovane Do Flamingo una pistola e un frutto del diavolo e lo ha aiutato a costruire il suo potere.',
+    },
+  },
   doffyLuffy: {
     character: 'monkey-d-luffy',
     type: { en: 'Pirate who defeats him', it: 'Pirata che lo sconfigge' },
@@ -791,10 +807,10 @@ const retained = {
   },
   doffyKaido: {
     character: 'kaido',
-    type: { en: 'Business partner', it: 'Socio in affari' },
+    type: { en: 'Former business partner', it: 'Ex socio in affari' },
     summary: {
-      en: 'Doflamingo supplies Kaido with SMILE fruits; his capture cuts off that supply.',
-      it: 'Do Flamingo fornisce a Kaido i frutti SMILE; la sua cattura interrompe le forniture.',
+      en: 'Doflamingo supplied Kaido with SMILE fruits until his capture cut off that supply.',
+      it: 'Do Flamingo ha fornito a Kaido i frutti SMILE finché la sua cattura non ha interrotto le forniture.',
     },
   },
   marcoWhitebeard: {
@@ -982,6 +998,16 @@ export const recurringRelationships = {
       chapter: 759,
       value: [
         retained.bellamyDoffyControl,
+        retained.bellamyLuffyFriend,
+        retained.bellamyBart,
+        retained.bellamyDellinger,
+      ],
+    },
+    {
+      episode: 736,
+      chapter: 793,
+      value: [
+        retained.bellamyDoffyFormer,
         retained.bellamyLuffyFriend,
         retained.bellamyBart,
         retained.bellamyDellinger,
@@ -1471,11 +1497,22 @@ export const recurringRelationships = {
       ],
     },
     {
+      episode: 624,
+      chapter: 698,
+      value: [
+        retained.doffyLaw,
+        retained.doffyVergoFormer,
+        retained.doffyCaesar,
+        retained.doffyBellamy,
+        retained.doffyCrocodile,
+      ],
+    },
+    {
       episode: 661,
       chapter: 729,
       value: [
         retained.doffyLawEnemy,
-        retained.doffyVergo,
+        retained.doffyVergoFormer,
         retained.doffyCaesar,
         retained.doffyBellamy,
         retained.doffyCrocodile,
@@ -1489,7 +1526,7 @@ export const recurringRelationships = {
         retained.doffyHoming,
         retained.doffyLawEnemy,
         retained.doffyCaesar,
-        retained.doffyVergo,
+        retained.doffyVergoFormer,
       ],
     },
     {
@@ -1523,6 +1560,17 @@ export const recurringRelationships = {
         retained.doffyRosinante,
         retained.doffyIssho,
         retained.doffyTrebol,
+      ],
+    },
+    {
+      episode: 736,
+      chapter: 793,
+      value: [
+        retained.doffyLuffy,
+        retained.doffyLawEnemy,
+        retained.doffyRosinante,
+        retained.doffyIssho,
+        retained.doffyTrebolFormer,
       ],
     },
     {

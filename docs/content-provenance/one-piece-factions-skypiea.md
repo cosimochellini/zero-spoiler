@@ -20,8 +20,10 @@ synopsis seldom gives the exact words.
   Alliance stays "Alleanza Saruyama": its page
   [Coalizione della montagna delle scimmie](https://onepiece.fandom.com/it/index.php?oldid=367456)
   gives no name from the Italian edition.
-- Gedatsu has no tag: he falls before the army's record opens, at 173 / 264.
-- Bellamy is in the Donquixote Pirates from 635 / 706 to 746 / 801.
+- Gedatsu falls before the army's record opens, at 173 / 264: a former member
+  from there (#2008).
+- Bellamy is in the Donquixote Pirates from 635 / 706 to 736 / 793, where the
+  crew ends (#2008).
 - Doflamingo is tagged with his crew from its own gate, 618 / 692, and not
   from 632. The step belongs to Dressrosa (#2016), his record to this saga.
 - Between two gates in doubt, the later one.
@@ -129,7 +131,7 @@ inventory. The factions filed before list only whom this issue adds.
 
 | Member  | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | ------- | -------------: | --------------: | -------------: | --------------: |
-| Bellamy |            635 |             746 |            706 |             801 |
+| Bellamy |            635 |             736 |            706 |             793 |
 
 A member filed before whose step changes: Doflamingo joins the Donquixote
 Pirates at 618 / 692, where Baby 5 and Buffalo are introduced and call him
@@ -142,8 +144,9 @@ Pirates at 618 / 692, where Baby 5 and Buffalo are introduced and call him
   [Bellamy](https://onepiece.fandom.com/index.php?oldid=2131044), which cites
   episode 635). The long synopsis of
   [Episode 635](https://onepiece.fandom.com/index.php?oldid=2024880) leaves the
-  scene out; its short one has the two of them meet. He goes his own way at 746
-  / 801 ([Episode 746](https://onepiece.fandom.com/index.php?oldid=1976166),
+  scene out; its short one has the two of them meet. The crew ends at 736 / 793
+  (#2008), and he goes his own way at 746 / 801
+  ([Episode 746](https://onepiece.fandom.com/index.php?oldid=1976166),
   [Chapter 801](https://onepiece.fandom.com/index.php?oldid=2103658)).
 - **Sarquiss** stays current: "it is unknown what became of Sarquiss"
   ([Sarquiss](https://onepiece.fandom.com/index.php?oldid=2131043)).
@@ -192,24 +195,23 @@ Army, so none of them is covered there.
 - **No group**: Roshio, Gan Foll, Su, Conis, Pagaya, Noland, Nola. Pierre is
   `independent`. The tags of Teach, Kuma, Sengoku, Newgate and Marco were right.
 
-### Before the pages open (#2008)
+### Settled before the pages open (#2008)
 
-- **Gedatsu** is in no list of God's Army, so its page has three priests of
-  four.
-- **Kuma** as king of Sorbet and founder of the Freedom Fighters, both over when
-  told: #2018.
-- **Teach** with the Whitebeard Pirates: over when his record opens.
-- **Newgate** in the Rocks Pirates, told after his death: #2017.
-- **Doflamingo** in his family of World Nobles: over when told.
+- **Gedatsu**, **Teach**, **Kuma** as king of Sorbet and **Doflamingo** as a
+  World Noble: former members,
+  [in the list](one-piece-factions.md#who-had-already-left-2008).
+- **Kuma** as a founder of the Freedom Fighters, left out: no record of them.
+- **Newgate** in the Rocks Pirates: filed by #2017.
 
 ## Texts changed
 
 - Masira and Shoujou: the Alliance beside their crews from 148 / 229.
 - Bellamy: "Bellamy Pirates, captain; Colosseum gladiator under Doflamingo’s
-  flag" at 633 / 704, the Donquixote Pirates at 635 / 706, on his own at 746
-  / 801. For chapter readers he is a dyer from the cover of
-  [Chapter 915](https://onepiece.fandom.com/index.php?oldid=2021989). His bounty
-  of 195 million is pinned at chapter 706: chapter readers got it from 711.
+  flag" at 633 / 704, the Donquixote Pirates at 635 / 706, a former member at
+  736 / 793, on his own at 746 / 801. For chapter readers he is a dyer from the
+  cover of [Chapter 915](https://onepiece.fandom.com/index.php?oldid=2021989).
+  His bounty of 195 million is pinned at chapter 706: chapter readers got it
+  from 711.
 - Doflamingo: his crew at 618 / 692. King of Dressrosa stays at 632, pinned at
   chapter 702. He is called king at 629 / 700, on the day of the false news that
   he had resigned, so the step is held to the colosseum.
@@ -236,6 +238,9 @@ Army, so none of them is covered there.
 In `src/data/series/one-piece/art/skypiea.factions.ts`, from the wiki's text and
 from descriptions of its pictures; no picture was copied. "Seen" is episode /
 chapter.
+
+Compared with the wiki's picture by the orchestrator on 2026-12-26, for every
+drawing the wiki has a picture of: they hold.
 
 | Faction           | Object                                           |            Seen | Wiki file or section                  |
 | ----------------- | ------------------------------------------------ | --------------: | ------------------------------------- |

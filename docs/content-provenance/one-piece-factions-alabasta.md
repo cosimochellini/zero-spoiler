@@ -202,26 +202,16 @@ kingdom's page. Crocodile stays covered on Baroque Works.
 - **Karoo and Matsuge before the squad.** Karoo's mount duty at 65 would give
   Miss Wednesday away.
 
-### Before the pages open (#2008)
+### Settled before the pages open (#2008)
 
-A timeline holds one entry per episode, so a living person who has already left
-a group when the story tells of it cannot open as its former member. No tag was
-filed for:
-
-- **Baroque Works**: Vivi (Miss Wednesday, unmasked at 65 / 110; her record
-  opens at 67 / 114) and Robin (Miss All Sunday; her record opens at 130 / 218).
-- **Roger Pirates**: Crocus, once their ship's doctor (400 / 506).
-- **Sand-Sand Clan**, no record: Kohza, its leader, and Vivi, his second, as
-  children, told at 100 / 164
-  ([Sand-Sand Clan](https://onepiece.fandom.com/index.php?oldid=2127763),
+- **Vivi and Robin** in Baroque Works, **Crocus** in the Roger Pirates: former
+  members from their gates,
+  [in the list](one-piece-factions.md#who-had-already-left-2008).
+- **Spade Pirates**: filed by #2014, with Ace as a member of the flashback.
+- **Sand-Sand Clan**, left out: a children's gang with no record, told at 100 /
+  164 ([Sand-Sand Clan](https://onepiece.fandom.com/index.php?oldid=2127763),
   [Chapter 163](https://onepiece.fandom.com/index.php?oldid=2020740)). It-wiki
   calls it "Gruppo Suna-Suna".
-- **Spade Pirates**, no record: Ace, its captain before he joined Whitebeard.
-  Told at 460 / 551, the ship and the flag seen at 461 / 552
-  ([Spade Pirates](https://onepiece.fandom.com/index.php?oldid=2136146),
-  [Chapter 551](https://onepiece.fandom.com/index.php?oldid=2132835),
-  [Episode 460](https://onepiece.fandom.com/index.php?oldid=2106662)). It-wiki
-  calls them "Pirati di picche".
 
 ## Texts changed
 
@@ -250,6 +240,9 @@ so none moves.
 One object each, in `src/data/series/one-piece/art/alabasta.factions.ts`, from
 the wiki's text and from descriptions of its pictures; no frame or page was
 copied. "Seen" is episode / chapter.
+
+Compared with the wiki's picture by the orchestrator on 2026-12-26, for every
+drawing the wiki has a picture of: they hold.
 
 | Faction                      | Object                                       |      Seen | Wiki file or section                                   | Grade |
 | ---------------------------- | -------------------------------------------- | --------: | ------------------------------------------------------ | ----- |

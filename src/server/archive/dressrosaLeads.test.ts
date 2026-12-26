@@ -554,40 +554,10 @@ const STATUSES: [owner: string, steps: Step[]][] = [
   ['bastille', [['alive', 647, 717]]],
 ]
 
-// The affiliation steps these leads pin or add: Caesar passes from Law to
-// Bege at Zou (764/813), and Kin’emon’s and Momonosuke’s steps sit at the
-// chapters their stories tell (927/932, 620/694). Part B pins every
-// affiliation step of its ten; Issho’s rank (634/706) and Maynard’s cover
-// (634/708) sit at their record pairs, where their stories tell them.
+// The affiliation steps of the leads #2016 leaves as they were; Issho’s rank
+// (634/706) sits at his record pair, where his story tells it. The others are
+// in `./dressrosaAffiliations.test`, both languages.
 const AFFILIATIONS: [owner: string, steps: Step[]][] = [
-  [
-    'caesar-clown',
-    [
-      ['Punk Hazard, master of the laboratory', 588, 663],
-      [
-        'Punk Hazard, master of the laboratory; Doflamingo’s employee',
-        599,
-        673,
-      ],
-      ['Law’s hostage', 623, 697],
-      ['Capone Bege’s prisoner', 764, 813],
-      ['Big Mom’s prisoner', 795, 837],
-    ],
-  ],
-  [
-    'kinemon',
-    [
-      ['Samurai of Wano, in search of his son', 598, 672],
-      ['Nine Red Scabbards', 927, 932],
-    ],
-  ],
-  [
-    'momonosuke',
-    [
-      ['Kin’emon’s son, so he says', 620, 694],
-      ['Kozuki Momonosuke, heir of Wano', 768, 817],
-    ],
-  ],
   [
     'koala',
     [
@@ -595,59 +565,7 @@ const AFFILIATIONS: [owner: string, steps: Step[]][] = [
       ['Revolutionary Army, assistant Fish-Man Karate instructor', 663, 731],
     ],
   ],
-  [
-    'rebecca',
-    [
-      ['Colosseum gladiator of Dressrosa', 634, 706],
-      ['Riku royal family, princess', 740, 796],
-      ['Riku royal family', 742, 797],
-    ],
-  ],
-  [
-    'kyros',
-    [
-      [
-        'Riku royal family, former army commander; once the colosseum’s undefeated champion',
-        675,
-        742,
-      ],
-    ],
-  ],
-  [
-    'violet',
-    [
-      ['Donquixote Pirates, Violet', 640, 712],
-      ['Riku royal family, princess', 660, 728],
-      ['Riku royal family, crown princess', 742, 797],
-    ],
-  ],
-  [
-    'riku-doldo-iii',
-    [
-      ['Former king of Dressrosa, deposed', 659, 727],
-      ['King of Dressrosa, restored', 740, 796],
-    ],
-  ],
-  [
-    'cavendish',
-    [
-      ['Beautiful Pirates, captain', 634, 704],
-      ['Straw Hat Grand Fleet', 745, 800],
-    ],
-  ],
-  [
-    'bartolomeo',
-    [
-      ['Barto Club, captain', 636, 706],
-      ['Straw Hat Grand Fleet; Barto Club', 745, 800],
-    ],
-  ],
   ['issho', [['Marines, admiral', 634, 706]]],
-  [
-    'maynard',
-    [['Marines, vice admiral, undercover in the colosseum', 634, 708]],
-  ],
-  ['bastille', [['Marines, vice admiral', 647, 717]]],
 ]
 
 describe('the Dressrosa leads’ steps', () => {

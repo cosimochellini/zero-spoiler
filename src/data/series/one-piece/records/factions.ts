@@ -1,11 +1,15 @@
 import { ALABASTA_CREWS } from './alabasta.factions'
+import { DRESSROSA_GROUPS } from './dressrosa.factions'
 import { EAST_BLUE_GROUPS } from './east-blue.factions'
+import { EGGHEAD_GROUPS } from './egghead.factions'
 import { FISH_MAN_ISLAND_GROUPS } from './fish-man-island.factions'
 import type { OnePieceEntity } from './saga'
 import { SKYPIEA_GROUPS } from './skypiea.factions'
 import { SUMMIT_WAR_GROUPS } from './summit-war.factions'
 import { THRILLER_BARK_GROUPS } from './thriller-bark.factions'
+import { WANO_GROUPS } from './wano.factions'
 import { WATER_SEVEN_GROUPS } from './water-seven.factions'
+import { WHOLE_CAKE_GROUPS } from './whole-cake.factions'
 
 /**
  * One Piece's factions (#2006): one record per group of
@@ -15,7 +19,7 @@ import { WATER_SEVEN_GROUPS } from './water-seven.factions'
  * affiliation entries, or hold a seat. The scenes behind every gate, the
  * gates in doubt and the members left out are in
  * `docs/content-provenance/one-piece-factions.md`. The groups a saga's own
- * characters add are in its `<saga>.factions` (#2009 to #2019).
+ * characters add are in its `<saga>.factions` (#2009 to #2019, #2420).
  */
 
 /** Named in the East Blue. */
@@ -280,6 +284,7 @@ export const SUMMIT_WAR_FACTIONS: OnePieceEntity[] = [
     visual: { art: 'kuja-pirates', tint: 'pink' },
   },
   ...EAST_BLUE_GROUPS.summitWar,
+  ...WHOLE_CAKE_GROUPS.summitWar,
   ...SUMMIT_WAR_GROUPS,
 ]
 
@@ -384,6 +389,7 @@ export const DRESSROSA_FACTIONS: OnePieceEntity[] = [
     },
     visual: { art: 'straw-hat-grand-fleet', tint: 'yellow' },
   },
+  ...DRESSROSA_GROUPS,
 ]
 
 /** Named on Zou. */
@@ -418,6 +424,8 @@ export const WHOLE_CAKE_FACTIONS: OnePieceEntity[] = [
     visual: { art: 'ninja-pirate-mink-samurai-alliance', tint: 'orange' },
   },
   ...EAST_BLUE_GROUPS.wholeCake,
+  ...EGGHEAD_GROUPS.wholeCake,
+  ...WHOLE_CAKE_GROUPS.wholeCake,
 ]
 
 /** Named in Wano Country. */
@@ -462,6 +470,8 @@ export const WANO_FACTIONS: OnePieceEntity[] = [
     visual: { art: 'cross-guild', tint: 'teal' },
   },
   ...EAST_BLUE_GROUPS.wano,
+  ...WANO_GROUPS,
+  ...EGGHEAD_GROUPS.wano,
 ]
 
 /** Named after Wano. */
@@ -472,11 +482,12 @@ export const EGGHEAD_FACTIONS: OnePieceEntity[] = [
     kind: 'faction',
     revealedAtEpisode: 1117,
     revealedAtChapter: 1083,
-    name: { it: 'Cavalieri di Dio', en: 'Knights of God' },
+    name: { it: 'Cavalieri divini', en: 'Knights of God' },
     summary: {
       it: 'Cavalieri al servizio del Governo Mondiale. Dragon ne parla quando Sabo torna da Mary Geoise.',
       en: 'Knights who serve the World Government. Dragon speaks of them when Sabo comes back from Mary Geoise.',
     },
     visual: { art: 'knights-of-god', tint: 'sand' },
   },
+  ...EGGHEAD_GROUPS.egghead,
 ]

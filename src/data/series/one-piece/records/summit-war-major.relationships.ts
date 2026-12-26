@@ -722,6 +722,17 @@ const links = {
       it: 'Bege è al servizio di Big Mom e ne esegue gli ordini.',
     },
   },
+  begeBigMomPlot: {
+    character: 'charlotte-linlin',
+    type: {
+      en: 'Leader he plots against',
+      it: 'Comandante contro cui complotta',
+    },
+    summary: {
+      en: 'Bege is plotting against Big Mom while he serves in her crew.',
+      it: 'Bege complotta contro Big Mom mentre è al suo servizio.',
+    },
+  },
   begeBigMom: {
     character: 'charlotte-linlin',
     type: {
@@ -1022,7 +1033,7 @@ const links = {
     type: { en: 'Former crewmate', it: 'Ex compagno di ciurma' },
     summary: {
       en: 'Shiki and Whitebeard sailed together in the Rocks Pirates before leading their own crews.',
-      it: 'Shiki e Barbabianca hanno navigato insieme nei Pirati di Rocks prima di comandare le proprie ciurme.',
+      it: 'Shiki e Barbabianca hanno navigato insieme nei Pirati Rocks prima di comandare le proprie ciurme.',
     },
   },
   shikiRocks: {
@@ -1308,8 +1319,8 @@ export const majorRelationships = {
       ],
     },
     {
-      episode: 1085,
-      chapter: 1057,
+      episode: 1083,
+      chapter: 1056,
       value: [
         links.lawRosinante,
         links.lawLuffyFormer,
@@ -1693,6 +1704,17 @@ export const majorRelationships = {
       value: [
         links.begeChiffonEarly,
         links.begeBigMomLeader,
+        links.begeSanji,
+        links.begePekoms,
+      ],
+    },
+    // Jinbe tells of the plot: chapter 857 has no more than that.
+    {
+      episode: 826,
+      chapter: 857,
+      value: [
+        links.begeChiffonEarly,
+        links.begeBigMomPlot,
         links.begeSanji,
         links.begePekoms,
       ],

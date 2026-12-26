@@ -1,3 +1,5 @@
+import { allied } from '~/data/series/one-piece/steps'
+
 import type { OnePieceSaga } from './saga'
 import { thrillerBarkChronicles } from './thriller-bark.chronicle'
 import { thrillerBarkRelationships } from './thriller-bark.relationships'
@@ -366,6 +368,12 @@ export const thrillerBark: OnePieceSaga = {
           factions: ['straw-hat-pirates'],
           value: STRAW_HATS,
         },
+        ...allied({
+          episode: 772,
+          chapter: 820,
+          factions: ['straw-hat-pirates'],
+          value: STRAW_HATS,
+        }),
       ],
       // His infobox cites it to chapter 487 (page 9), episode 379. In chapter
       // 443 he only says that Thriller Bark is from there (#2329).
@@ -473,10 +481,14 @@ export const thrillerBark: OnePieceSaga = {
         {
           episode: 797,
           chapter: 835,
-          factions: ['rolling-pirates', 'thriller-bark-victims-association'],
+          factions: [
+            'rolling-pirates',
+            'thriller-bark-victims-association',
+            'charlotte-family',
+          ],
           value: {
-            it: 'Pirati Rolling, figlia di Big Mom; Associazione vittime del furto d’ombra',
-            en: 'Rolling Pirates, daughter of Big Mom; Thriller Bark Victims’ Association',
+            it: 'Pirati Rolling, capitano; figlia di Big Mom, famiglia Charlotte; Associazione vittime del furto d’ombra',
+            en: 'Rolling Pirates, captain; Big Mom’s daughter, Charlotte family; Thriller Bark Victims’ Association',
           },
         },
       ],
@@ -484,7 +496,7 @@ export const thrillerBark: OnePieceSaga = {
         {
           episode: 797,
           chapter: 835,
-          value: { it: 'Totto Land', en: 'Totto Land' },
+          value: { it: 'Tottoland', en: 'Totto Land' },
         },
       ],
       epithet: [
@@ -675,6 +687,16 @@ export const thrillerBark: OnePieceSaga = {
           value: {
             it: 'Un tempo generale zombie dei Pirati di Thriller Bark; in vita samurai di Wano',
             en: 'Once a zombie general of the Thriller Bark Pirates; in life a samurai of Wano',
+          },
+        },
+        // Hyogoro names him Ushimaru’s ancestor (#2017).
+        {
+          episode: 1046,
+          chapter: 1023,
+          factions: ['shimotsuki-family', 'thriller-bark-pirates'],
+          value: {
+            it: 'Famiglia Shimotsuki, samurai di Wano; un tempo generale zombie dei Pirati di Thriller Bark',
+            en: 'Shimotsuki family, samurai of Wano; once a zombie general of the Thriller Bark Pirates',
           },
         },
       ],
@@ -953,6 +975,16 @@ export const thrillerBark: OnePieceSaga = {
           value: {
             it: 'Un tempo generale zombie dei Pirati di Thriller Bark; in vita pirata famigerato',
             en: 'Once a zombie general of the Thriller Bark Pirates; in life a notorious pirate',
+          },
+        },
+        // Sengoku counts him in the crew (#2017).
+        {
+          episode: 958,
+          chapter: 957,
+          factions: ['thriller-bark-pirates', 'rocks-pirates'],
+          value: {
+            it: 'Un tempo generale zombie dei Pirati di Thriller Bark; in vita pirata famigerato, un tempo dei Pirati Rocks',
+            en: 'Once a zombie general of the Thriller Bark Pirates; in life a notorious pirate, once of the Rocks Pirates',
           },
         },
       ],

@@ -1294,7 +1294,7 @@ const REFRESHED: Refreshed[] = [
     person: 'ramsay-snow',
     unit: 'episode',
     from: 52,
-    to: 56,
+    to: 53,
     fresh: {
       en: 'whose hunters Brienne and Podrick',
       it: 'i cui cacciatori Brienne e Podrick',
@@ -1402,7 +1402,7 @@ const REFRESHED: Refreshed[] = [
     person: 'brynden-tully',
     unit: 'episode',
     from: 55,
-    to: 60,
+    to: 57,
     fresh: {
       en: 'who took back Riverrun',
       it: 'che ha ripreso Delta delle Acque',
@@ -1414,7 +1414,7 @@ const REFRESHED: Refreshed[] = [
     person: 'brynden-tully',
     unit: 'episode',
     from: 55,
-    to: 60,
+    to: 57,
     fresh: {
       en: 'who took back Riverrun',
       it: 'che ha ripreso Delta delle Acque',
@@ -1483,7 +1483,7 @@ const REFRESHED: Refreshed[] = [
     person: 'theon-greyjoy',
     unit: 'episode',
     from: 51,
-    to: 60,
+    to: 57,
     fresh: {
       en: 'killed a hunter who had Pod down',
       it: 'ha ucciso un cacciatore che aveva atterrato Pod',
@@ -1507,7 +1507,7 @@ const REFRESHED: Refreshed[] = [
     person: 'ramsay-snow',
     unit: 'episode',
     from: 52,
-    to: 58,
+    to: 53,
     fresh: { en: 'His former master', it: 'Il suo ex padrone' },
     stale: { en: 'His master,', it: 'Il suo padrone,' },
   },
@@ -2251,12 +2251,22 @@ function countsOf(from: number, to: number): number[] {
 const SPLIT: Partial<Record<string, Unit>> = { 'davos-seaworth': 'chapter' }
 
 /**
- * Owners whose show steps from this episode on another group pins: Theon's
- * and Asha's from "The Broken Man" (57) are Meereen's (#1968).
+ * Steps of this group's owners that another group's table pins: Theon and
+ * Yara at Pyke and the kingsmoot, Brienne and Podrick at Riverrun, are the
+ * Riverlands and Iron Islands group's (#1970); Theon's and Yara's from "The
+ * Broken Man" (57) are Meereen's (#1968).
  */
-const SHOW_UNTIL: Partial<Record<string, number>> = {
-  'asha-greyjoy': 57,
-  'theon-greyjoy': 57,
+const PINNED_ELSEWHERE: Partial<Record<string, string[]>> = {
+  'asha-greyjoy': [
+    'episode 52',
+    'episode 54',
+    'episode 55',
+    'episode 57',
+    'episode 59',
+  ],
+  'brienne-of-tarth': ['chapter 320', 'episode 58'],
+  'podrick-payne': ['episode 58'],
+  'theon-greyjoy': ['episode 54', 'episode 55', 'episode 57', 'episode 59'],
 }
 
 describe('Game of Thrones sixth-stage North pin table', () => {
@@ -2270,14 +2280,9 @@ describe('Game of Thrones sixth-stage North pin table', () => {
           .filter((step) => {
             const unit = SPLIT[owner]
 
-            return unit === undefined || step.startsWith(unit)
-          })
-          .filter((step) => {
-            const until = SHOW_UNTIL[owner]
-            const [unit, count] = step.split(' ', 2)
-
             return (
-              until === undefined || unit !== 'episode' || Number(count) < until
+              (unit === undefined || step.startsWith(unit))
+              && !(PINNED_ELSEWHERE[owner] ?? []).includes(step)
             )
           })
           .toSorted((a, b) => a.localeCompare(b)),

@@ -27,8 +27,8 @@ export function hubSeries(
     name: series.name,
     theme: series.theme,
     count: entities.length,
-    // Every kind: characters, places, ships, fruits, abilities and arcs, East
-    // Blue included though no shelf carries it.
+    // Every kind: characters, places, ships, fruits, abilities, arcs and
+    // factions.
     open: entities.filter((entity) => sees(entity)).length,
     bookmark,
     demoLastEpisode: series.demoLastEpisode,

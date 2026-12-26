@@ -71,14 +71,17 @@ const TIMELINES: Record<string, Step[]> = {
     [
       67,
       114,
-      ['Kingdom of Alabasta, princess', 'Regno di Alabasta, principessa'],
+      [
+        'Kingdom of Alabasta, princess; once undercover in Baroque Works',
+        'Regno di Alabasta, principessa; un tempo infiltrata in Baroque Works',
+      ],
     ],
     [
       653,
       722,
       [
-        'Kingdom of Alabasta, princess; Nefertari family',
-        'Regno di Alabasta, principessa; famiglia Nefertari',
+        'Kingdom of Alabasta, princess; Nefertari family; once undercover in Baroque Works',
+        'Regno di Alabasta, principessa; famiglia Nefertari; un tempo infiltrata in Baroque Works',
       ],
     ],
   ],

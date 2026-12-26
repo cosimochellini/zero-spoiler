@@ -34,6 +34,10 @@ const FALLEN: Line = [
   'Ex sacerdote di Ener, caduto nel Mare Blu',
   'Former priest of Enel, fallen to the Blue Sea',
 ]
+const FALLEN_FROM_THE_ARMY: Line = [
+  'Ex sacerdote dei Guerrieri di Ener, caduto nel Mare Blu',
+  'Former priest of God’s Army, fallen to the Blue Sea',
+]
 const COMMANDER: Line = [
   'Guerrieri di Ener, comandante dei guerrieri sacri',
   'God’s Army, commander of the Divine Soldiers',
@@ -62,6 +66,10 @@ const GLADIATOR: Line = [
 const RECRUIT: Line = [
   'Pirati di Donquijote; ex capitano dei Pirati di Bellamy',
   'Donquixote Pirates; former captain of the Bellamy Pirates',
+]
+const FREED_RECRUIT: Line = [
+  'Ex membro dei Pirati di Donquijote ed ex capitano dei Pirati di Bellamy',
+  'Former member of the Donquixote Pirates and former captain of the Bellamy Pirates',
 ]
 const ALONE: Line = [
   'Per conto suo; ex membro dei Pirati di Donquijote',
@@ -107,7 +115,14 @@ const AFFILIATIONS: Step[] = [
     to: GLADIATOR,
   },
   { id: 'bellamy', episode: 635, chapter: 706, from: GLADIATOR, to: RECRUIT },
-  { id: 'bellamy', episode: 746, chapter: 801, from: RECRUIT, to: ALONE },
+  {
+    id: 'bellamy',
+    episode: 736,
+    chapter: 793,
+    from: RECRUIT,
+    to: FREED_RECRUIT,
+  },
+  { id: 'bellamy', episode: 746, chapter: 801, from: FREED_RECRUIT, to: ALONE },
   {
     id: 'bellamy',
     chapter: 915,
@@ -148,10 +163,11 @@ const AFFILIATIONS: Step[] = [
     { id, ...BEATEN, from: ARMY_PRIEST, to: FORMER_PRIEST },
   ]),
   { id: 'gedatsu', episode: 172, chapter: 263, from: PRIESTS, to: FALLEN },
+  { id: 'gedatsu', ...NAMED, from: FALLEN, to: FALLEN_FROM_THE_ARMY },
   {
     id: 'gedatsu',
     chapter: 319,
-    from: FALLEN,
+    from: FALLEN_FROM_THE_ARMY,
     to: [
       'Ex sacerdote di Ener, si è stabilito nel Mare Blu',
       'Former priest of Enel, settled on the Blue Sea',
@@ -289,7 +305,7 @@ describe('the affiliations and roles of the Skypiea saga’s characters', () => 
       line(FORMER_CAPTAIN),
     )
     expect(latest('gedatsu', 'affiliation', ['episode', 1180])).toStrictEqual(
-      line(FALLEN),
+      line(FALLEN_FROM_THE_ARMY),
     )
     expect(latest('gedatsu', 'status', ['episode', 1180])).toBe('unknown')
   })

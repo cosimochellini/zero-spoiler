@@ -215,6 +215,37 @@ const BEASTS_CHAPTERS: Steps = [
     ],
   ],
   [990, ['kaido', 'jack', 'queen', 'king', 'page-one', V, ...TOBIROPPO_FOUR]],
+  // On their covers Ulti, then Page One, follow Yamato.
+  [
+    1146,
+    [
+      'kaido',
+      'jack',
+      'queen',
+      'king',
+      'page-one',
+      V,
+      V,
+      'whos-who',
+      'black-maria',
+      'sasaki',
+    ],
+  ],
+  [
+    1148,
+    [
+      'kaido',
+      'jack',
+      'queen',
+      'king',
+      V,
+      V,
+      V,
+      'whos-who',
+      'black-maria',
+      'sasaki',
+    ],
+  ],
 ]
 
 // The anime drops chapter 925's captions: Queen's rank waits for his record,
@@ -336,16 +367,16 @@ describe('the crews of the second half', () => {
     expect(titles('big-mom-pirates')).toStrictEqual([
       'Pirati di Big Mom',
       [
-        'Capitano',
-        'Sweet Commander',
-        'Sweet Commander',
-        'Sweet Commander',
+        'Capitana',
+        'Generale dei dolci',
+        'Generale dei dolci',
+        'Generale dei dolci',
         'Ministro delle caramelle',
         'Ministro della panna montata',
         'Ministro del formaggio',
         'Ministra della frutta',
-        'Ministro dei fagioli',
-        'Ministro della doratura',
+        'Ministro dei fagiolini',
+        'Ministro della tostatura',
         'Ministra di Nuts Island',
       ],
     ])

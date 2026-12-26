@@ -14,7 +14,7 @@ export const elbafChronicles = {
       value: {
         title: { it: 'Mr. Ya prende la chiave', en: 'Mr. Ya takes the key' },
         body: {
-          it: 'Nella sala del trono del castello una voce chiama [[monkey-d-luffy|Rufy]], e un’ascia lanciata contro [[road|Lord]] gli fa lasciar cadere tutti quelli che porta. Sul trono siede un uomo che i giganti chiamano Mr. Ya, un ex pirata umano, marito di [[ripley|Ripley]] e padre di [[colon|Collon]], che si definisce un “Predicatore dell’Amore”. Dice a Rufy che solo [[shanks|Shanks]] è riuscito a rinchiudere [[loki|Loki]], poi fa spingere via il trono a Lord. Dietro c’è una camera nascosta con la chiave delle manette di Loki, e Mr. Ya la prende e dice a Rufy di strapparla dalle sue mani con la forza. Al villaggio i giganti spiegano a [[usopp|Usop]] chi è davvero: Scopper Gabin, il Mangiamontagne, la Mano Sinistra del Re dei Pirati.',
+          it: 'Nella sala del trono del castello una voce chiama [[monkey-d-luffy|Rufy]], e un’ascia lanciata contro [[road|Lord]] gli fa lasciar cadere tutti quelli che porta. Sul trono siede un uomo che i giganti chiamano Mr. Ya, un ex pirata umano, marito di [[ripley|Ripley]] e padre di [[colon|Collon]], che si definisce un “Predicatore dell’Amore”. Dice a Rufy che solo [[shanks|Shanks]] è riuscito a rinchiudere [[loki|Loki]], poi fa spingere via il trono a Lord. Dietro c’è una camera nascosta con la chiave delle manette di Loki, e Mr. Ya la prende e dice a Rufy di strapparla dalle sue mani con la forza. Al villaggio i giganti spiegano a [[usopp|Usop]] chi è davvero: Scopper Gabin, il Divora Montagne, il Braccio Sinistro del Re dei Pirati.',
           en: 'In the castle’s throne room a voice calls out to [[monkey-d-luffy|Luffy]], and an axe thrown at [[road|Road]] makes him drop everyone he is carrying. On the throne sits a man the giants call Mr. Ya, a human former pirate who is [[ripley|Ripley]]’s husband and [[colon|Colon]]’s father, and who calls himself a Preacher of Love. He tells Luffy that only [[shanks|Shanks]] ever managed to lock [[loki|Loki]] up, then has Road push the throne aside. A hidden chamber behind it holds the key to Loki’s cuffs, and Mr. Ya takes it and tells Luffy to take it from him by force. In the village the giants tell [[usopp|Usopp]] who he really is: Scopper Gaban, the Mountain-Eater, the Left Hand of the Pirate King.',
         },
       },
@@ -50,8 +50,8 @@ export const elbafChronicles = {
       value: {
         title: { it: 'Gabin si arrende', en: 'Gaban gives up' },
         body: {
-          it: 'Dopo che Gabin ha abbattuto [[shepherd-sommers|Sommers]] con un solo fendente, la ferita non si richiude, e lui corre a salvare i bambini. [[manmayer-gunko|Gunko]] sente [[colon|Collon]] chiamarlo padre e prende Collon in ostaggio, con la punta di una freccia contro il collo. Gabin dice al figlio di resistere ancora un secondo, ma con l’Haki dell’osservazione vede che non riuscirà a salvarlo in tempo. Lascia cadere le asce e si arrende. Gunko lo riempie di frecce, lo chiama debole e lo getta giù dai rami. Lui cade chiedendo scusa al figlio e a Erbaf.',
-          en: 'After Gaban cuts [[shepherd-sommers|Sommers]] down with a single slash, the wound will not close, and he runs on to save the children. [[manmayer-gunko|Gunko]] hears [[colon|Colon]] call him father and takes Colon hostage with an arrow held to his neck. Gaban tells his son to hold on for one more second, but his Observation Haki shows him that he cannot save Colon in time. He drops his axes and gives up. Gunko fills him with arrows, calls him weak and throws him off the branches. He falls apologising to his son and to Elbaph.',
+          it: 'Dopo che Gabin ha abbattuto [[shepherd-sommers|Sommers]] con un solo fendente, la ferita non si richiude, e lui corre a salvare i bambini. [[gunko|Gunko]] sente [[colon|Collon]] chiamarlo padre e prende Collon in ostaggio, con la punta di una freccia contro il collo. Gabin dice al figlio di resistere ancora un secondo, ma con l’Haki dell’osservazione vede che non riuscirà a salvarlo in tempo. Lascia cadere le asce e si arrende. Gunko lo riempie di frecce, lo chiama debole e lo getta giù dai rami. Lui cade chiedendo scusa al figlio e a Erbaf.',
+          en: 'After Gaban cuts [[shepherd-sommers|Sommers]] down with a single slash, the wound will not close, and he runs on to save the children. [[gunko|Gunko]] hears [[colon|Colon]] call him father and takes Colon hostage with an arrow held to his neck. Gaban tells his son to hold on for one more second, but his Observation Haki shows him that he cannot save Colon in time. He drops his axes and gives up. Gunko fills him with arrows, calls him weak and throws him off the branches. He falls apologising to his son and to Elbaph.',
         },
       },
     },
@@ -63,7 +63,7 @@ export const elbafChronicles = {
       value: {
         title: { it: 'Il Principe Maledetto', en: 'The Accursed Prince' },
         body: {
-          it: 'Al largo, i giganti dei Pirati Guerrieri Giganti raccontano alla ciurma del Principe Maledetto di Erbaf. È incatenato da anni, dicono, e ha ucciso il re suo padre per ottenere il frutto del diavolo che la famiglia reale si tramanda. Se mai si libererà, sarà la fine di Erbaf. Intanto [[monkey-d-luffy|Rufy]] lascia il ponte per seguire una presenza potente e lo trova incatenato e bendato. Loki sente Rufy lo stesso e gli fa dire il suo nome. Dice che sono a Erbaf, la terra da cui nascono le guerre, e si definisce il Dio del Sole che porterà la fine del mondo.',
+          it: 'Al largo, i giganti dei Pirati Giganti Guerrieri raccontano alla ciurma del Principe Maledetto di Erbaf. È incatenato da anni, dicono, e ha ucciso il re suo padre per ottenere il frutto del diavolo che la famiglia reale si tramanda. Se mai si libererà, sarà la fine di Erbaf. Intanto [[monkey-d-luffy|Rufy]] lascia il ponte per seguire una presenza potente e lo trova incatenato e bendato. Loki sente Rufy lo stesso e gli fa dire il suo nome. Dice che sono a Erbaf, la terra da cui nascono le guerre, e si definisce il Dio del Sole che porterà la fine del mondo.',
           en: 'Out at sea, the giants of the Giant Warrior Pirates tell the crew about the Accursed Prince of Elbaph. He has been chained up for years, they say, and killed the king, his father, to get the devil fruit the royal family hands down. If he ever breaks free, it will be the end of Elbaph. Meanwhile [[monkey-d-luffy|Luffy]] leaves the bridge to follow a powerful presence and finds him chained and blindfolded. Loki senses Luffy anyway and has him give his name. He says they are in Elbaph, the land where wars come from, and calls himself the Sun God who will bring the end of the world.',
         },
       },
@@ -74,7 +74,7 @@ export const elbafChronicles = {
       value: {
         title: { it: 'Una sola manetta', en: 'One cuff left' },
         body: {
-          it: 'Nel Mondo Sotterraneo [[monkey-d-luffy|Rufy]] e [[roronoa-zoro|Zoro]] trovano Loki privo di sensi tra i suoi animali feriti. Rufy vuole liberarlo e farlo curare. Zoro non si fida ancora, e accetta di aprire le catene solo a una condizione: una manetta di agalmatolite resta chiusa, così Loki non potrà usare il suo frutto del diavolo se si sveglia. [[hajrudin|Hajrudin]] e i Nuovi Pirati Guerrieri Giganti arrivano per fermarli, ma Zoro ha già finito. Loki apre gli occhi, si rimette in piedi e afferra il suo martello, [[ragnir|Ragnir]].',
+          it: 'Negli Inferi [[monkey-d-luffy|Rufy]] e [[roronoa-zoro|Zoro]] trovano Loki privo di sensi tra i suoi animali feriti. Rufy vuole liberarlo e farlo curare. Zoro non si fida ancora, e accetta di aprire le catene solo a una condizione: una manetta di agalmatolite resta chiusa, così Loki non potrà usare il suo frutto del diavolo se si sveglia. [[hajrudin|Hajrudin]] e i Nuovi Pirati Giganti Guerrieri arrivano per fermarli, ma Zoro ha già finito. Loki apre gli occhi, si rimette in piedi e afferra il suo martello, [[ragnir|Ragnir]].',
           en: 'In the Underworld [[monkey-d-luffy|Luffy]] and [[roronoa-zoro|Zoro]] find Loki unconscious among his beaten animals. Luffy wants to free him and have his wounds treated. Zoro does not trust him yet, so he agrees to unlock the chains on one condition: one Seastone cuff stays on, so Loki cannot use his devil fruit if he wakes. [[hajrudin|Hajrudin]] and the New Giant Warrior Pirates arrive to stop them, but Zoro has already finished. Loki opens his eyes, gets to his feet and takes hold of his hammer, [[ragnir|Ragnir]].',
         },
       },
@@ -113,7 +113,7 @@ export const elbafChronicles = {
           en: 'An idol who turned him away',
         },
         body: {
-          it: 'Quando il cibo è pronto, Loki dice al gruppo di [[monkey-d-luffy|Rufy]] che a ridurlo così sono stati i Cavalieri di Dio. Non dirà altro di sé finché non gli tolgono l’ultima manetta, ma quando sente che Rufy cerca [[shanks|Shanks]] gli dice di capire cosa vuol dire. Da ragazzo anche lui venerava un pirata, e quello si rifiutò di portarlo con sé. Lo sfidò a duello e ne uscì massacrato.',
+          it: 'Quando il cibo è pronto, Loki dice al gruppo di [[monkey-d-luffy|Rufy]] che a ridurlo così sono stati i Cavalieri divini. Non dirà altro di sé finché non gli tolgono l’ultima manetta, ma quando sente che Rufy cerca [[shanks|Shanks]] gli dice di capire cosa vuol dire. Da ragazzo anche lui venerava un pirata, e quello si rifiutò di portarlo con sé. Lo sfidò a duello e ne uscì massacrato.',
           en: 'Once the food is ready, Loki tells [[monkey-d-luffy|Luffy]]’s group that it was the Knights of God who left him in this state. He will say nothing more about himself until the last cuff comes off, but when he hears that Luffy is looking for [[shanks|Shanks]] he says he understands. As a boy he worshipped a pirate too, and the man refused to take him along. He challenged him to a fight and was badly beaten.',
         },
       },
@@ -126,7 +126,7 @@ export const elbafChronicles = {
       value: {
         title: { it: 'Il preside corre fuori', en: 'The principal runs out' },
         body: {
-          it: 'Alla Scuola Walrus un serpente gigante, che si dice venga dal Mondo Sotterraneo, sventra l’edificio. Il preside Kiba dice che bisogna chiamare i capi, ma [[ange|Ange]] chiede chi proteggerà i bambini nel frattempo. Lui esce di corsa con il martello e colpisce il serpente da solo, mentre [[jaguar-d-saul|Sauro]] corre su un ramo sopra la bestia e le dà il colpo di grazia. I bambini restano a bocca aperta: la voce che Kiba sia stato un guerriero è vera. Poco dopo si vedono i bambini camminare nel sonno verso la spiaggia, e Kiba fa suonare il corno per avvertire tutto il paese.',
+          it: 'Alla Scuola del Tricheco un serpente gigante, che si dice venga dagli Inferi, sventra l’edificio. Il preside Kiba dice che bisogna chiamare i capi, ma [[ange|Ange]] chiede chi proteggerà i bambini nel frattempo. Lui esce di corsa con il martello e colpisce il serpente da solo, mentre [[jaguar-d-saul|Sauro]] corre su un ramo sopra la bestia e le dà il colpo di grazia. I bambini restano a bocca aperta: la voce che Kiba sia stato un guerriero è vera. Poco dopo si vedono i bambini camminare nel sonno verso la spiaggia, e Kiba fa suonare il corno per avvertire tutto il paese.',
           en: 'At the Walrus School a giant snake, said to come from the Underworld, tears into the building. Principal Kiba says the chiefs must be called, but [[ange|Ange]] asks who will protect the children until then. He runs out with his hammer and hits the snake himself, and [[jaguar-d-saul|Saul]] runs along a branch above it to deal the final blow. The children are amazed that the rumour is true: Kiba was a warrior once. Soon after, the children are seen sleepwalking toward the beach, and Kiba has the horn blown to warn the whole country.',
         },
       },
@@ -137,20 +137,20 @@ export const elbafChronicles = {
       value: {
         title: { it: 'Il preside è battuto', en: 'The principal is beaten' },
         body: {
-          it: '[[rimoshifu-killingham|Killingham]], uno dei Cavalieri di Dio, sconfigge Kiba e [[ange|Ange]], e blocca Ange con il suo potere. Poi si impadronisce della rete di lumacofoni con cui Erbaf comunica. Ogni villaggio e ogni struttura importante ne ha uno, e da lì una sola voce può arrivare in tutto il paese. Killingham dice a Sommers di parlare nel lumacofono.',
+          it: '[[rimoshifu-killingham|Killingham]], uno dei Cavalieri divini, sconfigge Kiba e [[ange|Ange]], e blocca Ange con il suo potere. Poi si impadronisce della rete di lumacofoni con cui Erbaf comunica. Ogni villaggio e ogni struttura importante ne ha uno, e da lì una sola voce può arrivare in tutto il paese. Killingham dice a Sommers di parlare nel lumacofono.',
           en: '[[rimoshifu-killingham|Killingham]], one of the Knights of God, defeats Kiba and [[ange|Ange]], and holds Ange still with his power. Then he takes over the Den Den Mushi system Elbaph uses to communicate. Every village and important facility has one, so a single voice can now reach the whole country. Killingham tells Sommers to speak into the Den Den Mushi.',
         },
       },
     },
   ],
-  'manmayer-gunko': [
+  'gunko': [
     {
       episode: 1166,
       chapter: 1137,
       value: {
         title: { it: 'Unisciti ai Cavalieri', en: 'Join the Knights' },
         body: {
-          it: 'Due intrusi raggiungono [[loki|Loki]] e gli chiedono di unirsi ai Cavalieri di Dio. Lui ride loro in faccia e risponde che è ancora no: non intende sprecare l’unica vita che ha riducendosi a spazzatura. Gunko, che si dichiara una Cavaliera di Dio, vuole ucciderlo per l’insolenza, ma il suo compagno le dice di non precipitarsi. Loki le scaglia contro un lupo gigante, e lei lo uccide senza fatica. Aveva già messo fuori combattimento le due guardie del castello.',
+          it: 'Due intrusi raggiungono [[loki|Loki]] e gli chiedono di unirsi ai Cavalieri divini. Lui ride loro in faccia e risponde che è ancora no: non intende sprecare l’unica vita che ha riducendosi a spazzatura. Gunko, che si dichiara una Cavaliera divina, vuole ucciderlo per l’insolenza, ma il suo compagno le dice di non precipitarsi. Loki le scaglia contro un lupo gigante, e lei lo uccide senza fatica. Aveva già messo fuori combattimento le due guardie del castello.',
           en: 'Two intruders reach [[loki|Loki]] and ask him to join the Knights of God. He laughs in their faces and tells them his answer is still no: he will not waste his one life as trash. Gunko, who says she is a Knight of God, wants to kill him for his insolence, but her companion tells her not to jump the gun. Loki sets a giant wolf on her, and she kills it with ease. She has already put the castle’s two guards out of action.',
         },
       },
@@ -164,7 +164,7 @@ export const elbafChronicles = {
           en: 'Two knights instead of one',
         },
         body: {
-          it: 'Nel Regno del Sole, [[figarland-shamrock|Shamrock]] e Gunko atterrano tra i rami dell’albero su un uccello fatto di frecce, che alcuni bambini della Scuola Walrus vedono passare. Gunko apre un cerchio magico per chiamare un rinforzo, ma ne escono due altri Cavalieri di Dio. Nessuno dei due si aspettava di essere evocato. Dicono a Shamrock che lo vogliono di nuovo a Marijoa, dove da un po’ tutto va a rotoli. Shamrock dà ai tre i loro ordini: prendere i bambini dei giganti e trasformare tutto in un gioco.',
+          it: 'Nel Regno del Sole, [[figarland-shamrock|Shamrock]] e Gunko atterrano tra i rami dell’albero su un uccello fatto di frecce, che alcuni bambini della Scuola del Tricheco vedono passare. Gunko apre un cerchio magico per chiamare un rinforzo, ma ne escono due altri Cavalieri divini. Nessuno dei due si aspettava di essere evocato. Dicono a Shamrock che lo vogliono di nuovo a Marijoa, dove da un po’ tutto va a rotoli. Shamrock dà ai tre i loro ordini: prendere i bambini dei giganti e trasformare tutto in un gioco.',
           en: 'In the Sun World, [[figarland-shamrock|Shamrock]] and Gunko land on the tree’s branches on a bird made of arrows, which some of the Walrus School children see fly past. Gunko opens a magic circle to call in a reinforcement, but two other Knights of God come through it. Neither expected to be summoned. They tell Shamrock that he is wanted back at Mary Geoise, where everything has been falling apart. Shamrock gives the three of them their orders: take the giants’ children and make a game of it.',
         },
       },
@@ -175,7 +175,7 @@ export const elbafChronicles = {
       value: {
         title: { it: 'Gunko prende Collon', en: 'Gunko takes Colon' },
         body: {
-          it: 'Gunko compare a prua della nave di [[colon|Collon]] e si definisce una divinità, non un’umana. Dice a [[nami|Nami]], [[jinbe|Jinbe]], [[usopp|Usop]] e [[brook|Brook]] che i bambini andranno a Marijoa, ed è Brook a capire che è una Cavaliera di Dio. Nami le scaglia contro Zeus e lei lo rimanda indietro. Quando Collon si fa avanti per combattere, gli avvolge una freccia intorno al collo, poi fa scontrare gli attacchi di Jinbe e Brook, abbatte Nami e Usop e porta via Collon prigioniero.',
+          it: 'Gunko compare a prua della nave di [[colon|Collon]] e si definisce una divinità, non un’umana. Dice a [[nami|Nami]], [[jinbe|Jinbe]], [[usopp|Usop]] e [[brook|Brook]] che i bambini andranno a Marijoa, ed è Brook a capire che è una Cavaliera divina. Nami le scaglia contro Zeus e lei lo rimanda indietro. Quando Collon si fa avanti per combattere, gli avvolge una freccia intorno al collo, poi fa scontrare gli attacchi di Jinbe e Brook, abbatte Nami e Usop e porta via Collon prigioniero.',
           en: 'Gunko appears on the bow of [[colon|Colon]]’s ship and calls herself a god, not a human. She tells [[nami|Nami]], [[jinbe|Jinbe]], [[usopp|Usopp]] and [[brook|Brook]] that the children are going to Mary Geoise, and Brook is the one who works out that she is a Knight of God. Nami sends Zeus at her, and she turns it back on Nami. When Colon steps forward to fight, she wraps an arrow around his neck, then makes Jinbe’s and Brook’s attacks hit each other, knocks Nami and Usopp down and carries Colon off as her captive.',
         },
       },
@@ -235,7 +235,7 @@ export const elbafChronicles = {
       value: {
         title: { it: 'Le richieste di Sommers', en: 'Sommers’s demands' },
         body: {
-          it: 'Sommers parla a tutta Erbaf attraverso la rete di lumacofoni dell’isola. Dice di essere uno dei Cavalieri di Dio di Marijoa, che dietro quello che sta succedendo ci sono loro, e che tengono in ostaggio dieci bambini dei giganti, mentre [[jaguar-d-saul|Sauro]] è ferito gravemente per aver tentato di fermarli. [[ange|Ange]] deve leggere i nomi dei bambini perché i genitori li sappiano. Poi Sommers si rivolge a [[jarul|Jarl]], che guida i giganti ora che non hanno un re, e gli ordina di distruggere la scuola e la biblioteca. Ange risponde che sono entrambe sacre, e Sommers le dice di calmarsi.',
+          it: 'Sommers parla a tutta Erbaf attraverso la rete di lumacofoni dell’isola. Dice di essere uno dei Cavalieri divini di Marijoa, che dietro quello che sta succedendo ci sono loro, e che tengono in ostaggio dieci bambini dei giganti, mentre [[jaguar-d-saul|Sauro]] è ferito gravemente per aver tentato di fermarli. [[ange|Ange]] deve leggere i nomi dei bambini perché i genitori li sappiano. Poi Sommers si rivolge a [[jarul|Jarl]], che guida i giganti ora che non hanno un re, e gli ordina di distruggere la scuola e la biblioteca. Ange risponde che sono entrambe sacre, e Sommers le dice di calmarsi.',
           en: 'Sommers speaks to all of Elbaph over its own Den Den Mushi system. He says he is one of the Knights of God from Mary Geoise, that the knights are behind what is happening, and that they hold ten of the giants’ children, while [[jaguar-d-saul|Saul]] is badly hurt for trying to stop them. [[ange|Ange]] is made to read out the children’s names so their parents know. Sommers then turns to [[jarul|Jarul]], who leads the giants now that they have no king, and orders him to destroy the school and the library. Ange answers that both are sacred, and Sommers tells her to calm down.',
         },
       },

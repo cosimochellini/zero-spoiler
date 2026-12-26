@@ -382,6 +382,26 @@ describe('the archive a reader is handed', () => {
     expect(readerFor(BASE, null, 'en').archive).not.toBe(episodes)
   })
 
+  it.each([at('episode', 1), null])(
+    'leaves out a shelf whose characters the other source alone tells, at %j',
+    (bookmark) => {
+      const [first, second, rest] = firstShelves()
+      const characters = second.characters.map((character) => ({
+        ...character,
+        source: 'chapter' as const,
+      }))
+      const { archive } = readerFor(
+        { ...BASE, bookSections: [first, { ...second, characters }, ...rest] },
+        bookmark,
+        'en',
+      )
+
+      expect(archive.bookSections.map(({ arc }) => arc.id)).toStrictEqual(
+        [first, ...rest].map(({ arc }) => arc.id),
+      )
+    },
+  )
+
   it('refuses to shelve the characters of a first arc it drops', () => {
     const [first, second, rest] = firstShelves()
     const archive = {

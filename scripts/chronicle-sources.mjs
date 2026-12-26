@@ -3308,7 +3308,7 @@ export const CHRONICLE_SOURCES = {
   'pedro': {
     757: {
       source: 'https://onepiece.fandom.com/wiki/Episode_757',
-      note: 'Threshold entry; the record opens at 757. Episode_754 Long Summary: the Guardians secretly surround Luffy in the Whale Forest while Roddy and Blackback fight him; Wanda and Carrot arrive, Wanda apologises to Pedro on a treetop and asks him to call the Guardians back, they disperse, Luffy had not known they were there, and Wanda tells him to be glad it is not a moonlit night. Pedro page: debut Qref chap=805 ep=754. Nothing in the story is later than 757. Second pass: Wanda says to be glad this was not a moonlit night (Episode_754); the scene is by day, so the line is past tense, and it says moonlit, not full moon.',
+      note: 'Threshold entry; the record opens at 757. Episode_754 Long Summary: the Guardians secretly surround Luffy in the Whale Forest while Roddy and Blackback fight him; Wanda and Carrot arrive, Wanda apologises to Pedro on a treetop and asks him to call the Guardians back, they disperse, and Luffy had not known they were there. Pedro page: debut Qref chap=805 ep=754. Nothing in the story is later than 757. The treetop, the apology and the moonlit night are the episode’s alone and left out, and no page numbers the Guardians (#2420).',
     },
     772: {
       source: 'https://onepiece.fandom.com/wiki/Episode_772',
@@ -4091,7 +4091,7 @@ export const CHRONICLE_SOURCES = {
       note: 'Episode_1176 short summary: Killingham seizes control of Elbaph’s Den Den Mushi system. Chapter_1146 (pages 2 to 17): Killingham has just defeated Kiba and Ange, whose body is held still by his Min’ei-ka power, remarks that every village and important facility has a Den Den Mushi and tells Sommers to speak into it so his voice carries across Elbaph. The Kiba page cites chapter 1146 pages 14 to 15 and episode 1176 for the defeat.',
     },
   },
-  'manmayer-gunko': {
+  'gunko': {
     1166: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1166',
       note: 'Episode_1166 short and long summary: the two intruders reach Loki and want him to join the Knights of God, he refuses, Gunko wants to kill him for his insolence, her companion tells her not to jump the gun, Loki sends a wolf and she kills it; she has already taken out both castle guards. Chapter_1136 is the page the episode adapts (pages 2 to 17). The record’s chapter is 1137, where her fruit and her family are named (her surname waits for 1167/1137, #2343), so the story holds what chapter 1136 shows. Her companion and her fruit are left unnamed because those records open at 1167. The record opens here, so the chronicle opens here.',
@@ -6001,7 +6001,7 @@ export const CHRONICLE_SOURCES = {
   'wanda': {
     '754:806': {
       source: 'https://onepiece.fandom.com/wiki/Episode_754',
-      note: 'Threshold entry. Chapters 804–805 and episodes 753–754 (Chapter_804, Chapter_805, Episode_753 and Episode_754: Wanda stopping the rabbit mink, Nami’s clothes, the ride to the Whale Forest, the Guardians calmed and called back, the country laid waste, the offer to take Luffy to his friends, her silence when he is glad Sanji is alive). Filed at the record’s pair. Carrot (807), Pedro (810) and Jack (809) open later and stay unnamed; the corpse line is left out.',
+      note: 'Threshold entry. Chapters 804–805 and episodes 753–754 (Chapter_804, Chapter_805, Episode_753 and Episode_754: Wanda stopping the rabbit mink, Nami’s clothes, the ride to the Whale Forest, the Guardians calmed and called back, the country laid waste, the offer to take Luffy to his friends, her silence when he is glad Sanji is alive). Filed at the record’s pair. Carrot (807), Pedro (810) and Jack (809) open later and stay unnamed, and the country is not called a dukedom, which the manga says at 807 (#2420); the corpse line is left out.',
     },
     '761:811': {
       source: 'https://onepiece.fandom.com/wiki/Episode_761',

@@ -1632,9 +1632,16 @@ const GATED_NAMES: (GatedName & { id: string; slug: string })[] = [
   {
     slug: 'one-piece',
     id: 'momonosuke',
-    episode: 768,
-    chapter: 817,
+    episode: 767,
+    chapter: 816,
     name: { en: 'Kozuki', it: 'Kozuki' },
+  },
+  {
+    slug: 'one-piece',
+    id: 'riku-doldo-iii',
+    episode: 658,
+    chapter: 726,
+    name: { en: 'Riku', it: 'Riku' },
   },
   {
     slug: 'one-piece',
@@ -1653,7 +1660,7 @@ const GATED_NAMES: (GatedName & { id: string; slug: string })[] = [
   // Told in the volume print of chapter 1137; the magazine print lacks it.
   {
     slug: 'one-piece',
-    id: 'manmayer-gunko',
+    id: 'gunko',
     episode: 1167,
     chapter: 1137,
     name: { en: 'Manmayer', it: 'Manmayer' },
