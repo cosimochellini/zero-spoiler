@@ -500,12 +500,12 @@ The album is live and files a fruit under every group its eater is tagged with.
 Every eater was compared at every bookmark, before and after: no fruit leaves a
 group.
 
-| Fruit, of                                                                                               | Also under                 | From                 |
-| ------------------------------------------------------------------------------------------------------- | -------------------------- | -------------------- |
-| Memo-Memo, Lick-Lick, Bis-Bis, Mirror-Mirror, Mochi-Mochi, Wring-Wring, Heat-Heat, Puff-Puff, Book-Book | Charlotte family           | the fruit's own gate |
-| Soul-Soul, Big Mom                                                                                      | Charlotte family           | 796 / 837            |
-| Soul-Soul, Big Mom and Carmel                                                                           | Sheep's House              | 836 / 866            |
-| Bird-Bird, Model: Albatross, Morgans                                                                    | Emperors of the Underworld | 830 / 861            |
+| Fruit, of                                                                                               | Also under                 | From                                 |
+| ------------------------------------------------------------------------------------------------------- | -------------------------- | ------------------------------------ |
+| Memo-Memo, Lick-Lick, Bis-Bis, Mirror-Mirror, Mochi-Mochi, Wring-Wring, Heat-Heat, Puff-Puff, Book-Book | Charlotte family           | the fruit's own gate                 |
+| Soul-Soul, Big Mom                                                                                      | Charlotte family           | 796 / 837                            |
+| Soul-Soul, Big Mom, then Carmel                                                                         | Sheep's House              | 836 / 866 alone, then from 838 / 868 |
+| Bird-Bird, Model: Albatross, Morgans                                                                    | Emperors of the Underworld | 830 / 861                            |
 
 ### What opens earlier
 
