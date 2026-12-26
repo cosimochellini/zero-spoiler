@@ -11,7 +11,7 @@ import type {
   PlaceNameView,
   RouteStopView,
 } from '~/lib/view/places'
-import { color, text } from '~/styles/tokens.stylex'
+import { color, PLACE_MAP, text } from '~/styles/tokens.stylex'
 
 /**
  * The names on a routeless map's stretch, where the server placed them
@@ -19,7 +19,7 @@ import { color, text } from '~/styles/tokens.stylex'
  * places' over them, so each is a layer of its own.
  */
 
-/** A place's name's size, in pixels at that root (`text.xs`). */
+/** A place's name's size, in pixels at a 16 px root (`text.xs`). */
 const LETTERS = 12
 /** The room its padding needs when only the letters shrink. */
 const PAD = 4
@@ -182,14 +182,9 @@ function OwnName({
   )
 }
 
-/** The map is wide enough for more than its own place's name (`NARROW`). */
-const FROM_NARROW = '@container (min-width: 17.75rem)'
-/** The map is wide enough for the names that need more room (`WIDE`). */
-const FROM_WIDE = '@container (min-width: 27.5rem)'
-
 const styles = stylex.create({
-  narrow: { display: { [FROM_NARROW]: 'block', default: 'none' } },
-  wide: { display: { [FROM_WIDE]: 'block', default: 'none' } },
+  narrow: { display: { [PLACE_MAP.narrow]: 'block', default: 'none' } },
+  wide: { display: { [PLACE_MAP.wide]: 'block', default: 'none' } },
   line: { whiteSpace: 'nowrap' },
   leader: { inset: 0, position: 'absolute', height: '100%', width: '100%' },
   // The line ends behind the name, so its ground hides it.
@@ -197,23 +192,23 @@ const styles = stylex.create({
   // Beside its dot; on a narrower map, large text's included, the page's own
   // name is alone: whole along the map's edge, between its sides.
   across: (beside: string, left: string, right: string) => ({
-    marginInline: { [FROM_NARROW]: 0, default: 'auto' },
-    left: { [FROM_NARROW]: beside, default: left },
-    right: { [FROM_NARROW]: 'auto', default: right },
-    width: { [FROM_NARROW]: 'max-content', default: 'fit-content' },
+    marginInline: { [PLACE_MAP.narrow]: 0, default: 'auto' },
+    left: { [PLACE_MAP.narrow]: beside, default: left },
+    right: { [PLACE_MAP.narrow]: 'auto', default: right },
+    width: { [PLACE_MAP.narrow]: 'max-content', default: 'fit-content' },
   }),
   down: (beside: string, top: string, bottom: string) => ({
-    bottom: { [FROM_NARROW]: 'auto', default: bottom },
-    top: { [FROM_NARROW]: beside, default: top },
+    bottom: { [PLACE_MAP.narrow]: 'auto', default: bottom },
+    top: { [PLACE_MAP.narrow]: beside, default: top },
   }),
   // There on one line, its letters smaller where the map is too narrow for
   // them: a second line would reach its own dot.
   off: (transform: string, letters: string) => ({
     fontSize: {
-      [FROM_NARROW]: text.xs,
+      [PLACE_MAP.narrow]: text.xs,
       default: `min(${text.xs}, ${letters})`,
     },
-    transform: { [FROM_NARROW]: transform, default: 'none' },
-    whiteSpace: { [FROM_NARROW]: 'pre', default: 'nowrap' },
+    transform: { [PLACE_MAP.narrow]: transform, default: 'none' },
+    whiteSpace: { [PLACE_MAP.narrow]: 'pre', default: 'nowrap' },
   }),
 })

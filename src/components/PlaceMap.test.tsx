@@ -1,3 +1,4 @@
+import * as stylex from '@stylexjs/stylex'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 
 import type { Bookmark } from '~/lib/progress/episode'
@@ -5,6 +6,7 @@ import type { PlaceChartView } from '~/lib/view/places'
 import { placePage } from '~/server/archive/placePage.server'
 import { placesPage } from '~/server/archive/places.server'
 import { readerFor } from '~/server/archive/reader.server'
+import { PLACE_MAP } from '~/styles/tokens.stylex'
 import { renderWithProviders } from '~/test/providers'
 import { loadedSeries } from '~/test/series'
 
@@ -28,7 +30,7 @@ const SMALL_LARGE = 254
 const PHONE_LARGE = 324
 /** The maps the server assumes: `ASSUMED_PHONE`, and a phone's at 200% text. */
 const ASSUMED = 375
-const ASSUMED_LARGE = 320
+const ASSUMED_LARGE = 254
 /** A map with room for every name. */
 const HUGE = 10_000
 
@@ -225,6 +227,18 @@ function drawnIn(map: PlaceChartView, world: Size, text: number): Drawn[] {
   return names
 }
 
+/** The rules the map is held to: StyleX gives one rule one class. */
+const rules = stylex.create({
+  frame: { containerType: 'inline-size' },
+  large: { display: { [PLACE_MAP.narrow]: 'none', default: 'block' } },
+  usual: { display: { [PLACE_MAP.narrow]: 'block', default: 'none' } },
+})
+
+/** The classes one of those rules gives. */
+function namesOf(rule: stylex.StyleXStyles): string {
+  return stylex.props(rule).className ?? ''
+}
+
 /** The names that lie on another by more than a pixel at 100% text, in pairs. */
 function covered(names: Drawn[], text = 1): string[] {
   return names.flatMap((a, index) =>
@@ -309,6 +323,32 @@ describe(
         }
       },
     )
+
+    // jsdom applies no container query, so the classes say which one shows.
+    it('shows the usual layout where the map is wide enough, else the large', () => {
+      vi.stubGlobal('ResizeObserver', undefined)
+      const map = mapOf('loguetown', { ...BOOKMARKS[0], locale: 'en' })
+      const { container } = renderWithProviders(
+        <>
+          {map === null ? null : (
+            <PlaceMap
+              label="map"
+              map={map}
+            />
+          )}
+        </>,
+      )
+      const [usual, large] = Array.from(
+        container.querySelectorAll('[data-chart-name="loguetown"]'),
+        (name) => name.parentElement,
+      )
+
+      expect(usual).toHaveClass(namesOf(rules.usual))
+      expect(large).toHaveClass(namesOf(rules.large))
+      expect(container.querySelector('[role="img"]')).toHaveClass(
+        namesOf(rules.frame),
+      )
+    })
 
     // More left out is a map that reads worse; none is a name on another.
     it.each(ASKS.slice(0, LAST))(

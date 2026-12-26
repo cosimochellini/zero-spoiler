@@ -22,6 +22,7 @@ import { Spot } from '~/components/SeaChartPins'
 import { ASSUMED_PHONE, useFrameWidth } from '~/components/useFrameWidth'
 import { isIn } from '~/lib/view/map'
 import type { PlaceChartView } from '~/lib/view/places'
+import { PLACE_MAP } from '~/styles/tokens.stylex'
 
 /**
  * What a place's map sets over its drawing (`PlaceMap`): the dots, and the
@@ -77,8 +78,8 @@ export function Marks({ crop, map, tail, world }: MarksProps): ReactElement {
   )
 }
 
-/** A phone's map at 200% text, in text pixels: its margins grow too. */
-const LARGE_TEXT_PHONE = 160
+/** A 320 px screen's map at 200% text, in text pixels: the least room there is. */
+const LARGE_TEXT_PHONE = 127
 
 interface NamesProps {
   box: Box
@@ -231,13 +232,10 @@ function Dot({ at, box, sx }: DotProps): ReactElement {
   )
 }
 
-/** The map has a phone's room for its text, as in `PlaceMapNames`. */
-const FROM_NARROW = '@container (min-width: 17.75rem)'
-
 const styles = stylex.create({
   // Large text leaves few spots clear of the dots, so there a name is written
   // over them, to be read.
-  names: { zIndex: { [FROM_NARROW]: 'auto', default: 1 } },
-  usual: { display: { [FROM_NARROW]: 'block', default: 'none' } },
-  large: { display: { [FROM_NARROW]: 'none', default: 'block' } },
+  names: { zIndex: { [PLACE_MAP.narrow]: 'auto', default: 1 } },
+  usual: { display: { [PLACE_MAP.narrow]: 'block', default: 'none' } },
+  large: { display: { [PLACE_MAP.narrow]: 'none', default: 'block' } },
 })
