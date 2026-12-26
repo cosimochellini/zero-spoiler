@@ -219,10 +219,10 @@ are not covered there.
   Jabra, Kumadori, Fukurou, Funkfreed, Iceburg, Paulie, Lulu and Tilestone in
   the groups filed before were right.
 
-### Before the pages open (#2008)
+### Settled before the pages open (#2008)
 
-- **Saul**, a former vice admiral when it is told.
-- **Spandine**, chief of Cipher Pol 9 twenty years before.
+**Saul**, once a vice admiral, and **Spandine**, once chief of Cipher Pol 9:
+[in the list](one-piece-factions.md#who-had-already-left-2008).
 
 ## Texts changed
 

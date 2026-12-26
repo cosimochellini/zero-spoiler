@@ -20,7 +20,8 @@ synopsis seldom gives the exact words.
   Alliance stays "Alleanza Saruyama": its page
   [Coalizione della montagna delle scimmie](https://onepiece.fandom.com/it/index.php?oldid=367456)
   gives no name from the Italian edition.
-- Gedatsu has no tag: he falls before the army's record opens, at 173 / 264.
+- Gedatsu falls before the army's record opens, at 173 / 264: a former member
+  from there (#2008).
 - Bellamy is in the Donquixote Pirates from 635 / 706 to 746 / 801.
 - Doflamingo is tagged with his crew from its own gate, 618 / 692, and not
   from 632. The step belongs to Dressrosa (#2016), his record to this saga.
@@ -192,16 +193,13 @@ Army, so none of them is covered there.
 - **No group**: Roshio, Gan Foll, Su, Conis, Pagaya, Noland, Nola. Pierre is
   `independent`. The tags of Teach, Kuma, Sengoku, Newgate and Marco were right.
 
-### Before the pages open (#2008)
+### Settled before the pages open (#2008)
 
-- **Gedatsu** is in no list of God's Army, so its page has three priests of
-  four.
-- **Kuma** as king of Sorbet and founder of the Freedom Fighters, both over when
-  told: the first is in [the Egghead saga](one-piece-factions-egghead.md), in
-  the flashback (#2018).
-- **Teach** with the Whitebeard Pirates: over when his record opens.
-- **Newgate** in the Rocks Pirates, told after his death: #2017.
-- **Doflamingo** in his family of World Nobles: over when told.
+- **Gedatsu**, **Teach**, **Kuma** as king of Sorbet and **Doflamingo** as a
+  World Noble: former members,
+  [in the list](one-piece-factions.md#who-had-already-left-2008).
+- **Kuma** as a founder of the Freedom Fighters, left out: no record of them.
+- **Newgate** in the Rocks Pirates: filed by #2017.
 
 ## Texts changed
 

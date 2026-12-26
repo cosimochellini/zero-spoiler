@@ -52,10 +52,11 @@ The dub evidence for the Italian names is in
 | Bluejam Pirates          |     495 |     584 | Bluejam's own gate.                                                               | [Chapter 583](https://onepiece.fandom.com/index.php?oldid=1997856), [Chapter 584](https://onepiece.fandom.com/index.php?oldid=1997857), [Episode 495](https://onepiece.fandom.com/index.php?oldid=2057598), [Bluejam Pirates](https://onepiece.fandom.com/index.php?oldid=2141473)                                                                                                                                                                                                         |
 
 - **The Supernova crews.** Each crew's page, English and Italian, gives chapter
-  498 and episode 392 as its first appearance. An open doubt: no anime page read
-  names the On Air, Hawkins, Fallen Monk, Fire Tank or Bonney Pirates in prose
-  that early. The captains' own lines already name every crew at 392 today, so
-  the pages open there too.
+  498 and episode 392 as its first appearance. A doubt for the anime, closed by
+  #2008, since each crew's page cites the episode: no anime page read names the
+  On Air, Hawkins, Fallen Monk, Fire Tank or Bonney Pirates in prose that early.
+  The captains' own lines already name every crew at 392 today, so the pages
+  open there too.
 - **World Nobles.** Hatchan warns of them at 390 / 496 (`nameSaidAt`), and they
   are shown and explained at 391 / 497. The page of Sabaody names them from 390.
   CP9's text may name them (`FACTIONS_SAID` in `src/data/leaks.test.ts`): the
@@ -345,13 +346,22 @@ before.
   Whitey Bay, Little Oars Jr. The tags of the nine Blackbeard Pirates,
   Borsalino, Tsuru, Sakazuki, Jozu, Magellan, Ivankov and Inazuma were right.
 
-### Before the pages open (#2008)
+### Settled before the pages open (#2008)
 
-- **Whitebeard Pirates**: Vista, Jozu, Atmos and Blenheim stay current after the
-  crew's defeat, told at 820. The wiki calls them former commanders; no synopsis
-  read says that the crew was disbanded.
-- **Shakky** as a former empress of the Kuja (1088 / 1059): in
-  [the Elbaph saga](one-piece-factions-elbaf.md) (#2019).
+- **Whitebeard Pirates**: Vista, Jozu, Atmos and Blenheim stay current, by
+  [their seats](one-piece-factions.md#lists-that-misled-settled-2008).
+- **Shakky** as a former captain of the Kuja:
+  [in the list](one-piece-factions.md#who-had-already-left-2008).
+- **The eight rookies' crews at 392 / 498** stay. Each crew's page cites episode
+  392 for it, by the caption that introduces its captain
+  ([Kid Pirates](https://onepiece.fandom.com/index.php?oldid=2141357),
+  [Heart Pirates](https://onepiece.fandom.com/index.php?oldid=2105292),
+  [On Air Pirates](https://onepiece.fandom.com/index.php?oldid=2004947),
+  [Hawkins Pirates](https://onepiece.fandom.com/index.php?oldid=2128686),
+  [Drake Pirates](https://onepiece.fandom.com/index.php?oldid=2124809),
+  [Fallen Monk Pirates](https://onepiece.fandom.com/index.php?oldid=2082668),
+  [Fire Tank Pirates](https://onepiece.fandom.com/index.php?oldid=2141527),
+  [Bonney Pirates](https://onepiece.fandom.com/index.php?oldid=2140931)).
 
 ## Texts changed
 

@@ -56,10 +56,10 @@ the exact words.
   grandfather.
 - **Yonta Maria Grand Fleet.** Orlumbus's own page says in its lead that he
   commands it and cites 733 / 665. The synopses name it at 799 alone.
-- **XXX Gym Martial Arts Alliance.** An open doubt for the anime: no synopsis of
-  an episode, English or Italian, prints the name. The group's own page dates
-  its first sight at episode 744, and says of the scene that the XXX Gym Martial
-  Arts Alliance forms there
+- **XXX Gym Martial Arts Alliance.** A doubt for the anime, closed by #2008: no
+  synopsis of an episode, English or Italian, prints the name. The group's own
+  page dates its first sight at episode 744, and says of the scene that the XXX
+  Gym Martial Arts Alliance forms there
   ([Ideo Pirates](https://onepiece.fandom.com/index.php?oldid=2102118)); the
   archive's texts already named it at that gate.
 - **New Giant Warrior Pirates.** At 744 / 799 Hajrudin means to form the Giant
@@ -350,9 +350,9 @@ inventory. The factions filed before list only whom this issue adds.
   people call Riku king, at 735 / 792
   ([Chapter 792](https://onepiece.fandom.com/index.php?oldid=1947606),
   [Episode 735](https://onepiece.fandom.com/index.php?oldid=1999456)). In the
-  crew he has no end any more: he left at 746 / 801. Its page calls the crew
-  disbanded and gives no scene
-  ([Donquixote Pirates](https://onepiece.fandom.com/index.php?oldid=2132211)).
+  crew he ends at 736 / 793, where its page says that the arrests disband it
+  (#2008,
+  [Donquixote Pirates](https://onepiece.fandom.com/index.php?oldid=2132211)).
 - **Baby 5**: Sai promises to marry her at 710 / 771
   ([Chapter 771](https://onepiece.fandom.com/index.php?oldid=2021292),
   [Episode 710](https://onepiece.fandom.com/index.php?oldid=2021374)); her page
@@ -436,16 +436,30 @@ Monet and Vergo in the crew.
 - **No group**: Mocha, Rock and Scotch, Spartan, Gatz, Ucy, Jean Ango, Trafalgar
   Lami.
 
-### Before the pages open (#2008)
+### Settled before the pages open (#2008)
 
-- Brownbeard Pirates: broken up when he tells of them (589 / 664).
-- X Drake as a boy in the Barrels Pirates (706 / 767), already gone.
-- Hajrudin in Buggy's Delivery, told when he has left it (752 / 803).
-- Don Chinjao as the navy's former leader.
-- Bartolomeo's, Cavendish's and Orlumbus's lives before the sea.
-- The Italian and English names of Leo's and the alliance's later crews.
-- Rocks Pirates for Kaido, and the Ninja-Pirate-Mink-Samurai Alliance for
-  Kin'emon and Kanjuro: #2017.
+- **X Drake** in the Barrels Pirates, **Hajrudin** in Buggy's Delivery and **Don
+  Chinjao** in the Happo Navy: former members,
+  [in the list](one-piece-factions.md#who-had-already-left-2008).
+- **Kaido** in the Rocks Pirates, there too; **Kin'emon** and **Kanjuro** in
+  [the alliance](one-piece-factions-whole-cake.md#the-alliance-2008).
+- **Brownbeard Pirates**, left out: broken up when he tells of them (589 / 664),
+  with no record.
+- **Bartolomeo's, Cavendish's and Orlumbus's lives before the sea**, left out:
+  no record of a group.
+- **Leo's and the alliance's later crews**, left out: no record, so no name to
+  settle.
+- **Yonta Maria Grand Fleet, 665 / 733**, stays: no synopsis names the fleet,
+  but its captain's page cites chapter 733 and episode 665 for his place in it
+  ([Orlumbus](https://onepiece.fandom.com/index.php?oldid=2128690)).
+- **XXX Gym Martial Arts Alliance, 744 / 799**, stays: the episode tells of the
+  four's alliance, and the group's page cites it
+  ([Episode 744](https://onepiece.fandom.com/index.php?oldid=1976164),
+  [XXX Gym Martial Arts Alliance](https://onepiece.fandom.com/index.php?oldid=2102118)).
+- **Kanjuro**, retainer of the Kozuki at 768 / 817, stays: his page cites both
+  ([Kurozumi Kanjuro](https://onepiece.fandom.com/index.php?oldid=2137704)). So
+  does **Kin'emon**, one of the Nine Red Scabbards at 927 / 932
+  ([Episode 927](https://onepiece.fandom.com/index.php?oldid=2053934)).
 
 ## Texts changed
 

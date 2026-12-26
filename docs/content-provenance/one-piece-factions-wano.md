@@ -57,8 +57,9 @@ the exact words.
   prose of 912 has the name. That they rob the shogun's farm is told by 900 and
   914 ([Episode 900](https://onepiece.fandom.com/index.php?oldid=2044879),
   [Chapter 914](https://onepiece.fandom.com/index.php?oldid=2018472)).
-- **Hyogoro family.** An open doubt for the anime: no synopsis of an episode
-  prints the name. The group's own page cites episode 960.
+- **Hyogoro family.** A doubt for the anime, closed by #2008: no synopsis of an
+  episode prints the name, but the group's own page cites episode 960 for its
+  introduction.
 - **Shimotsuki family.** Episode 954 tells of Ringo's daimyo and his fox without
   the family
   ([Episode 954](https://onepiece.fandom.com/index.php?oldid=2018743)). The two
@@ -346,24 +347,24 @@ record opens is never covered there.
 - **Ties the author tells only in his letters to readers**: no tag, no text.
 - **No group**: Komurasaki, Tenguyama Hitetsu, Toko, Tsuru, Urashima.
 
-### Before the pages open (#2008)
+### Settled before the pages open (#2008)
 
-- Kaido, Big Mom and Shiki in the Rocks Pirates: told as over at 958 / 957, so
-  their lines say it there without a tag. A flashback that shows the crew from
-  inside could open and close the tie: it does, for chapter readers, in
-  [the Elbaph saga](one-piece-factions-elbaf.md) (#2019).
-- Ulti and Page One: the covers of chapters 1139 to 1145 show them held by
-  Who's-Who: #2448.
-- Hotei in the Mimawarigumi: only if his record opens at the first naming.
-- Scopper Gaban in the Roger Pirates: his record opens after the flashback.
-- Izo in the Kozuki family, Who's-Who in Cipher Pol 9, Queen in his old
-  laboratory: told as over.
-- Two records, one person: from 976 / 973 the Kyoshiro family lists Kyoshiro and
-  the Scabbards Denjiro. Komurasaki's and Hitetsu's lines name the Kozuki with
-  no tag.
-- The end of the alliance and of the Beasts Pirates has no dated scene.
-- The other members of the alliance, with their gates:
-  [the Whole Cake Island saga's list](one-piece-factions-whole-cake.md#the-alliance-one-pass-before-2008).
+- **Kaido, Big Mom and Shiki** in the Rocks Pirates, **Gaban** in the Roger
+  Pirates, **Izo** in the Kozuki family and **Who's-Who** in Cipher Pol 9:
+  former members,
+  [in the list](one-piece-factions.md#who-had-already-left-2008).
+- **The end of the alliance** is told at 1083 / 1056, and the list of its
+  members is
+  [in the Whole Cake Island saga's](one-piece-factions-whole-cake.md#the-alliance-2008).
+- **The Beasts Pirates** have no end: no page says that the crew is over.
+- **Hyogoro family, 960 / 960**, stays: its page cites both for its introduction
+  ([Hyougoro Family](https://onepiece.fandom.com/index.php?oldid=2127757)).
+- **Queen** in his old laboratory, left out: MADS has no record (#2018).
+- **Hotei in the Mimawarigumi**, left out: no record of the group.
+- **Two records, one person**: from 976 / 973 the Kyoshiro family lists Kyoshiro
+  and the Scabbards Denjiro. Komurasaki's and Hitetsu's lines name the Kozuki
+  with no tag. They stay so: each list holds the record its reader knows.
+- **Ulti and Page One**: the covers of chapters 1139 to 1145 are #2448.
 
 ## Texts changed
 
