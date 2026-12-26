@@ -300,6 +300,9 @@ In `src/data/series/one-piece/art/east-blue.factions.ts`, from the wiki's text
 and from descriptions of its pictures; no picture was copied. "Seen" is episode
 / chapter.
 
+Compared with the wiki's picture by the orchestrator on 2026-12-26, for every
+drawing the wiki has a picture of: they hold.
+
 | Faction                  | Object                                          |      Seen | Wiki file or section               |
 | ------------------------ | ----------------------------------------------- | --------: | ---------------------------------- |
 | Alvida Pirates           | The flag: a skull in profile with a heart       |     1 / 2 | Alvida Pirates' Jolly Roger.png    |

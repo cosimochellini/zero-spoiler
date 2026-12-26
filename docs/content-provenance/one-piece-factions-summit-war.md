@@ -6,7 +6,8 @@ characters read against every faction filed. It follows
 [the first inventory](one-piece-factions.md), whose rules hold here. Read
 through the One Piece MediaWiki API at the revisions linked below, on
 2026-12-25. No manga page, anime frame, subtitle or transcript was viewed, and
-no picture of the wiki: a synopsis seldom gives the exact words.
+no picture of the wiki but beside the drawings (below): a synopsis seldom gives
+the exact words.
 
 ## Decisions (orchestrator, 2026-12-25)
 
@@ -351,7 +352,6 @@ before.
   read says that the crew was disbanded.
 - **Shakky** as a former empress of the Kuja (1088 / 1059): in
   [the Elbaph saga](one-piece-factions-elbaf.md) (#2019).
-- The fifteen drawings, below.
 
 ## Texts changed
 
@@ -417,10 +417,12 @@ The scenes are in chapters 560 to 571.
 
 ## Drawings
 
-In `src/data/series/one-piece/art/summit-war.factions.ts`, from the wiki's text
-alone; no picture was looked at or copied. All fifteen are graded B: true to the
-text and apart from one another, but never compared with a picture. That is due
-before #2008.
+In `src/data/series/one-piece/art/summit-war.factions.ts`, from the wiki's text;
+no picture was copied. All fifteen are graded B: true to the text and apart from
+one another.
+
+Compared with the wiki's picture by the orchestrator on 2026-12-26, for every
+drawing the wiki has a picture of: they hold.
 
 | Faction                  | Object                                                         | Stated by                                                                                                                                                                                                   | The author's                          |
 | ------------------------ | -------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------- |
@@ -454,8 +456,8 @@ before #2008.
 - For the Kid Pirates no page gives a thing of the crew's that is shown by 392 /
   498: the flag comes undated, the ship later, and the arm of Marine weapons at
   399 / 505. The belt is their captain's, and his own drawing leaves it out.
-- For the Bluejam Pirates no page gives a closer object: their ship comes at 501
-  / 586.
+- For the Bluejam Pirates the wiki has no picture of a flag and no page gives a
+  closer object, so the cutlass is ours. Their ship comes at 501 / 586.
 - No eyes and no mouths, on the flying fish and the snake bow too; the snake
   keeps its tongue, which tells it from a plain bow. The smile of the Heart
   emblem is their flag's.
@@ -465,6 +467,3 @@ before #2008.
 - The balloons, captions and spoken lines behind every gate.
 - The covers of chapters 661 and 665, beyond their titles.
 - The Italian edition's names, beyond what the wiki's editors say above.
-- The fifteen drawings: none was compared with a picture. To check before #2008:
-  the Heart emblem, the cloaks' cross, the gown, the saddle, the bubble's
-  collar, the hut, whether a flag of Bluejam's is ever shown.
