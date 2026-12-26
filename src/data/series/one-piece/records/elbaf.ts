@@ -16,7 +16,8 @@ const ELBAF = { it: 'Erbaf', en: 'Elbaph' }
 
 /**
  * A knight's first step. Chapter 1136 has Loki refuse the Knights because they
- * are World Nobles; no episode's page says that these three are.
+ * are World Nobles, and chapter 1140 gives the noble families of Sommers and
+ * Killingham; no episode's page says that these three are.
  */
 const KNIGHT = (episode: number, chapter: number): OnePieceAffiliation[] => [
   {
@@ -224,8 +225,8 @@ export const elbaf: OnePieceSaga = {
       revealedAtChapter: 1135,
       name: { it: 'Collon', en: 'Colon' },
       summary: {
-        it: 'Un ragazzo mezzo gigante, il teppista della Scuola del Tricheco, che attacca briga mentre i compagni rifiutano la violenza e vuole a tutti i costi diventare un guerriero.',
-        en: 'A half-giant boy, the Walrus School’s delinquent, who picks fights while his classmates shun violence and wants more than anything to become a warrior.',
+        it: 'Un ragazzo mezzo gigante che attacca briga mentre gli altri bambini rifiutano la violenza e vuole a tutti i costi diventare un guerriero.',
+        en: 'A half-giant boy who picks fights while the other children shun violence and wants more than anything to become a warrior.',
       },
       visual: { art: 'colon', tint: 'acid' },
     },
@@ -551,12 +552,12 @@ export const elbaf: OnePieceSaga = {
     'colon': {
       relationships: elbafRelationships.colon,
       role: {
-        it: 'Alunno della Scuola del Tricheco',
-        en: 'Walrus School pupil',
+        it: 'Ragazzo mezzo gigante di Erbaf',
+        en: 'Half-giant boy of Elbaph',
       },
       log: {
-        it: 'È mezzo gigante, più rissoso di tutti i compagni, e alla Scuola del Tricheco lo conoscono come il teppista. Colpisce Rufy in testa con una spada di legno, che si spezza, ed è entusiasta quando Rufy risponde con un pugno nel terreno; sua madre Ripley lo sgrida ma loda il colpo, e suo padre è un ex pirata umano. Vuole diventare un guerriero di Erbaf, e non gli importa quanti pugni deve prendere per arrivarci.',
-        en: 'He is half giant, quicker to fight than any of his classmates, and at the Walrus School he is known as the delinquent. He swings a wooden sword at Luffy’s head, which snaps, and is thrilled when Luffy answers with a punch into the ground; his mother Ripley scolds him but praises the strike, and his father is a human former pirate. He wants to become a warrior of Elbaph, and does not care how many punches it takes.',
+        it: 'È mezzo gigante, più rissoso di tutti gli altri bambini, e alla Scuola del Tricheco lo conoscono come il teppista. Colpisce Rufy in testa con una spada di legno, che si spezza, ed è entusiasta quando Rufy risponde con un pugno nel terreno; sua madre Ripley lo sgrida ma loda il colpo, e suo padre è un ex pirata umano. Vuole diventare un guerriero di Erbaf, e non gli importa quanti pugni deve prendere per arrivarci.',
+        en: 'He is half giant, quicker to fight than any of the other children, and at the Walrus School he is known as the delinquent. He swings a wooden sword at Luffy’s head, which snaps, and is thrilled when Luffy answers with a punch into the ground; his mother Ripley scolds him but praises the strike, and his father is a human former pirate. He wants to become a warrior of Elbaph, and does not care how many punches it takes.',
       },
       status: [
         { episode: 1165, value: 'alive' },
@@ -565,7 +566,17 @@ export const elbaf: OnePieceSaga = {
         // leaves the branch in chapter 1174, which no episode adapts yet.
         { episode: 1176, chapter: 1146, value: 'captured' },
       ],
-      affiliation: WALRUS_SCHOOL([1165, 1135], 'alunno', 'pupil'),
+      // He no longer goes to the school: no tag.
+      affiliation: [
+        {
+          episode: 1165,
+          chapter: 1135,
+          value: {
+            it: 'Erbaf; figlio di Ripley, insegnante della Scuola del Tricheco',
+            en: 'Elbaph; son of Ripley, a teacher at the Walrus School',
+          },
+        },
+      ],
       origin: [
         { episode: 1165, chapter: 1135, place: 'elbaf-island', value: ELBAF },
       ],
@@ -601,7 +612,20 @@ export const elbaf: OnePieceSaga = {
         en: 'She arrives on Elbaph inside a magic circle, wrapped in a cloak with its hood pulled over her face, and puts two giant castle guards out of action. With the bandages of her clothes she hoists even an Underworld wolf by the neck. She says she is a Knight of God, and that she has come looking for Loki.',
       },
       status: [{ episode: 1166, value: 'alive' }],
-      affiliation: KNIGHT(1166, 1137),
+      affiliation: [
+        ...KNIGHT(1166, 1137),
+        // A World Noble calls her so at God Valley, in the flashback.
+        {
+          episode: 1180,
+          chapter: 1160,
+          source: 'chapter',
+          factions: ['knights-of-god', 'world-nobles'],
+          value: {
+            it: 'Cavalieri divini; Nobili Mondiali; un tempo Devota Lama Divina',
+            en: 'Knights of God; World Nobles; once a Devoted Blade of God',
+          },
+        },
+      ],
       devilFruit: [{ episode: 1167, value: ['arrow-arrow-fruit'] }],
       epithet: [
         {
@@ -804,6 +828,8 @@ export const elbaf: OnePieceSaga = {
         it: 'È il preside della Scuola del Tricheco, un vecchio gigante che un tempo navigava con i Pirati Giganti Guerrieri e che ora bada ai bambini. I bambini hanno sentito dire che un tempo era un guerriero, ed è vero. Quando un serpente gigante devasta la scuola lo carica col martello e fa suonare il corno in tutto il paese.',
         en: 'He is the principal of the Walrus School, an old giant who once sailed with the Giant Warrior Pirates and now looks after the children. The children have heard that he was once a warrior, and it is true. When a giant serpent tears into the school he charges it with his hammer and has the horn sounded across the country.',
       },
+      // Episode 1168 shows him asleep at his window. The record waits for 1172 /
+      // 1142: his summary, his log and his hammer are all from there.
       status: [{ episode: 1172, chapter: 1142, value: 'alive' }],
       affiliation: WALRUS_SCHOOL(
         [1172, 1142],

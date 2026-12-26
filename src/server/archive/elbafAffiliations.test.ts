@@ -88,26 +88,26 @@ const TIMELINES: LineTimeline[] = [
       [
         369,
         474,
-        'Pirati di Barbanera, capitano; Flotta dei Sette',
-        'Blackbeard Pirates, captain; Seven Warlords',
+        'Pirati di Barbanera, capitano; Flotta dei Sette; un tempo dei Pirati di Barbabianca',
+        'Blackbeard Pirates, captain; Seven Warlords; formerly of the Whitebeard Pirates',
       ],
       [
         485,
         576,
-        'Pirati di Barbanera, capitano; ex membro della Flotta dei Sette',
-        'Blackbeard Pirates, captain; former Warlord',
+        'Pirati di Barbanera, capitano; ex membro della Flotta dei Sette; un tempo dei Pirati di Barbabianca',
+        'Blackbeard Pirates, captain; former Warlord; formerly of the Whitebeard Pirates',
       ],
       [
         570,
         650,
-        'Pirati di Barbanera, capitano; Imperatore',
-        'Blackbeard Pirates, captain; Emperor',
+        'Pirati di Barbanera, capitano; Imperatore; un tempo dei Pirati di Barbabianca',
+        'Blackbeard Pirates, captain; Emperor; formerly of the Whitebeard Pirates',
       ],
       [
         null,
         1159,
-        'Pirati di Barbanera, capitano; Imperatore; Famiglia Davy',
-        'Blackbeard Pirates, captain; Emperor; Davy family',
+        'Pirati di Barbanera, capitano; Imperatore; Famiglia Davy; un tempo dei Pirati di Barbabianca',
+        'Blackbeard Pirates, captain; Emperor; Davy family; formerly of the Whitebeard Pirates',
       ],
     ],
   ],
@@ -117,7 +117,7 @@ const TIMELINES: LineTimeline[] = [
     [
       [277, 396, 'Marina, ex viceammiraglio', 'Marines, former vice admiral'],
       [
-        null,
+        1163,
         1133,
         'Erbaf, insegnante di storia; un tempo viceammiraglio della Marina',
         'Elbaph, history teacher; once a Marine vice admiral',
@@ -334,8 +334,8 @@ const TIMELINES: LineTimeline[] = [
         'At her son’s side; once a pirate, on the same ship as Whitebeard',
       ],
       [
-        1104,
-        1072,
+        1105,
+        1073,
         'Al seguito del figlio; un tempo dei Pirati Rocks, sulla stessa nave di Barbabianca',
         'At her son’s side; once of the Rocks Pirates, on the same ship as Whitebeard',
       ],
@@ -459,7 +459,14 @@ const TIMELINES: LineTimeline[] = [
   [
     'colon',
     'affiliation',
-    [[1165, 1135, 'Scuola del Tricheco, alunno', 'Walrus School, pupil']],
+    [
+      [
+        1165,
+        1135,
+        'Erbaf; figlio di Ripley, insegnante della Scuola del Tricheco',
+        'Elbaph; son of Ripley, a teacher at the Walrus School',
+      ],
+    ],
   ],
   [
     'gunko',
@@ -471,6 +478,12 @@ const TIMELINES: LineTimeline[] = [
         1137,
         'Cavalieri divini; Nobili Mondiali',
         'Knights of God; World Nobles',
+      ],
+      [
+        null,
+        1160,
+        'Cavalieri divini; Nobili Mondiali; un tempo Devota Lama Divina',
+        'Knights of God; World Nobles; once a Devoted Blade of God',
       ],
     ],
   ],
@@ -611,7 +624,14 @@ const TIMELINES: LineTimeline[] = [
   [
     'colon',
     'role',
-    [[1165, 1135, 'Alunno della Scuola del Tricheco', 'Walrus School pupil']],
+    [
+      [
+        1165,
+        1135,
+        'Ragazzo mezzo gigante di Erbaf',
+        'Half-giant boy of Elbaph',
+      ],
+    ],
   ],
   [
     'kiba',
@@ -660,8 +680,8 @@ const TIMELINES: LineTimeline[] = [
 const SUMMARIES = [
   [
     'elbaph-royal-family',
-    'La famiglia che regna sui giganti di Erbaf. Al suo interno si tramanda un frutto del diavolo leggendario.',
-    'The family that reigns over the giants of Elbaph. A legendary devil fruit is handed down in it.',
+    'La famiglia dei re di Erbaf. Al suo interno si tramanda un frutto del diavolo leggendario.',
+    'The family of Elbaph’s kings. A legendary devil fruit is handed down in it.',
   ],
   [
     'walrus-school',
@@ -687,6 +707,8 @@ const CORRECTED = [
   ['jaguar-d-saul', 'attacca la Scuola del Tricheco', 'Scuola Walrus'],
   ['ange', 'Alla Scuola del Tricheco fa da assistente', 'Scuola Walrus'],
   ['ange', 'Una giovane insegnante della Scuola del Tricheco', 'Scuola Walrus'],
+  ['colon', 'gli altri bambini rifiutano la violenza', 'teppista della Scuola'],
+  ['colon', 'than any of the other children', 'classmate'],
   ['scopper-gaban', 'il Braccio Sinistro del Re dei Pirati', 'Mano Sinistra'],
   ['scopper-gaban', 'il Divora Montagne', 'Mangiamontagne'],
   ['jaygarcia-saturn', 'nominano Harald Devota Lama Divina', 'Lama Devota'],
@@ -694,24 +716,25 @@ const CORRECTED = [
 
 /** Ties, one step below the scene that tells them, on the owner's own lines. */
 const HIDDEN: Hidden[] = [
-  ['shanks', 1168, 1138, /Figarland/u],
-  ['shanks', null, 1167, /Devoted Blade|Devota Lama/u],
-  ['figarland-garling', 1167, 1138, /Figarland/u],
-  ['figarland-shamrock', null, 1138, /Figarland/u],
-  ['gunko', 1167, 1137, /Manmayer/u],
-  ['hajrudin', 1160, 1130, /King of Elbaph|re di Erbaf|royal family/u],
-  ['hajrudin', 1167, 1137, /queen|regina/u],
-  ['harald', null, 1167, /Devoted Blade|Devota Lama/u],
-  ['harald', null, 1168, /Knight|Cavalier/u],
-  ['jaguar-d-saul', null, 1133, /history teacher|insegnante di storia/iu],
-  ['nyon', null, 1096, /Rocks/u],
-  ['nyon', null, 1156, /captain|capitana/u],
-  ['streusen', null, 1096, /Rocks/u],
-  ['bakkin', 1104, 1072, /Rocks/u],
-  ['shakky', 1088, 1059, /Kuja/u],
-  ['monkey-d-dragon', 1131, 1097, /Marine|Marina/u],
-  ['rocks-d-xebec', null, 1159, /Davy/u],
-  ['marshall-d-teach', null, 1159, /Davy/u],
+  ['shanks', 1168, 1138, /Figarland/iu],
+  ['shanks', null, 1167, /Devoted Blade|Devota Lama/iu],
+  ['figarland-garling', 1167, 1138, /Figarland/iu],
+  ['figarland-shamrock', null, 1138, /Figarland/iu],
+  ['gunko', 1167, 1137, /Manmayer/iu],
+  ['hajrudin', 1160, 1130, /King of Elbaph|re di Erbaf|royal family/iu],
+  ['hajrudin', 1167, 1137, /queen|regina/iu],
+  ['harald', null, 1167, /Devoted Blade|Devota Lama/iu],
+  ['harald', null, 1168, /Knight|Cavalier/iu],
+  ['gunko', null, 1160, /Devoted Blade|Devota Lama/iu],
+  ['jaguar-d-saul', 1163, 1133, /history teacher|insegnante di storia/iu],
+  ['nyon', null, 1096, /Rocks/iu],
+  ['nyon', null, 1156, /captain|capitana/iu],
+  ['streusen', null, 1096, /Rocks/iu],
+  ['bakkin', 1105, 1073, /Rocks/iu],
+  ['shakky', 1088, 1059, /Kuja/iu],
+  ['monkey-d-dragon', 1131, 1097, /Marine|Marina/iu],
+  ['rocks-d-xebec', null, 1159, /Davy/iu],
+  ['marshall-d-teach', null, 1159, /Davy/iu],
 ]
 
 const ROYALS = ['loki', 'harald', 'hajrudin', 'jarul']
@@ -747,14 +770,14 @@ const UNTOLD: {
     on: ['hajrudin', 'jarul'],
     episode: 1160,
     chapter: 1130,
-    said: /King of Elbaph|re di Erbaf|Harald|Loki/u,
+    said: /King of Elbaph|re di Erbaf|Harald|Loki/iu,
   },
   {
     what: 'what Harald did for the Government',
     on: [...ROYALS, 'figarland-garling', 'topman-warcury', 'im'],
     episode: null,
     chapter: 1167,
-    said: /Devoted Blade|Devota Lama|Covenant/u,
+    said: /Devoted Blade|Devota Lama|Covenant/iu,
   },
   {
     what: 'Loki’s denial',
@@ -771,18 +794,32 @@ const UNTOLD: {
     said: /takes control|possess|prende il controllo|possiede/iu,
   },
   {
+    what: 'whom Stussy was cloned from',
+    on: ['stussy', 'edward-weevil', 'marco'],
+    episode: 1105,
+    chapter: 1073,
+    said: /Buckingham|\bclone of\b|clone d[ei]/iu,
+  },
+  {
+    what: 'Miss Buckin’s old crew and her clone',
+    on: ['bakkin'],
+    episode: 1105,
+    chapter: 1073,
+    said: /Rocks|Stussy|MADS|clon/iu,
+  },
+  {
     what: 'whose son Teach is',
     on: ['rocks-d-xebec', 'marshall-d-teach'],
     episode: null,
     chapter: 1154,
-    said: /Teach’s father|padre di Teach/u,
+    said: /Teach’s father|padre di Teach/iu,
   },
   {
     what: 'the Davy family',
     on: ['rocks-d-xebec', 'marshall-d-teach', 'harald', 'im'],
     episode: null,
     chapter: 1159,
-    said: /Davy/u,
+    said: /Davy/iu,
   },
 ]
 
@@ -807,12 +844,12 @@ describe('the affiliations and roles of the characters Elbaph’s groups touch',
     const texts = textsOf(id)
 
     expect(texts).toContain(said)
-    expect(texts).not.toContain(gone)
+    expect(texts.toLowerCase()).not.toContain(gone.toLowerCase())
   })
 
   it('call the school, the Blade and Gaban by the Italian names alone', () => {
     expect(JSON.stringify(archive)).not.toMatch(
-      /Scuola Walrus|Lam[ae] Devot|Mangiamontagne|Mano Sinistra del Re/iu,
+      /Scuola Walrus|Lam[ae] Devot|Mangiamontagne|Mano Sinistra del Re|Pirati Guerrieri Giganti/iu,
     )
   })
 

@@ -14,8 +14,8 @@ export const ELBAF_GROUPS: OnePieceEntity[] = [
     revealedAtChapter: 1130,
     name: { it: 'Famiglia reale di Erbaf', en: 'Elbaph royal family' },
     summary: {
-      it: 'La famiglia che regna sui giganti di Erbaf. Al suo interno si tramanda un frutto del diavolo leggendario.',
-      en: 'The family that reigns over the giants of Elbaph. A legendary devil fruit is handed down in it.',
+      it: 'La famiglia dei re di Erbaf. Al suo interno si tramanda un frutto del diavolo leggendario.',
+      en: 'The family of Elbaph’s kings. A legendary devil fruit is handed down in it.',
     },
     visual: { art: 'elbaph-royal-family', tint: 'ice' },
   },

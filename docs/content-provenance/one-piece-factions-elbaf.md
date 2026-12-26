@@ -14,7 +14,7 @@ is for chapter readers alone.
 
 ## Decisions (orchestrator, 2026-12-26)
 
-- The Walrus School is a group: seven filed characters have no other.
+- The Walrus School is a group: six filed characters have no other.
 - The Figarland family opens where each medium first names it as a family. The
   surname and the kinship are a chapter older.
 - Hajrudin is in the royal family; his line keeps what the pages say of his
@@ -30,9 +30,10 @@ is for chapter readers alone.
 - The Shepherd, Rimoshifu and Manmayer families are not filed.
 - Miss Buckin's tie to the Rocks Pirates is told here; the rest is #2420.
 
-One departure. The plan freed Loki (chapter 1171) and Gaban (chapter 1151) in
-their status. The owner's ruling on #1554 says that "dossier statuses stop at
-that window", chapter 1150, and #1700 waits for the anime. Neither is filed.
+One departure, confirmed. The plan freed Loki (chapter 1171) and Gaban
+(chapter 1151) in their status. The owner's ruling on #1554 says that "dossier
+statuses stop at that window", chapter 1150. #1700 and #644 wait for the anime.
+Neither is filed.
 
 ## Gates
 
@@ -89,7 +90,6 @@ beside it is a tie the manga alone tells.
 | Jaguar D. Saul |           1164 |               — |           1134 |               — |
 | Ange           |           1164 |               — |           1134 |               — |
 | Ripley         |           1164 |               — |           1134 |               — |
-| Colon          |           1165 |               — |           1135 |               — |
 | Kiba           |           1172 |               — |           1142 |               — |
 | Wolf           |           1172 |               — |           1142 |               — |
 | Blade          |           1172 |               — |           1142 |               — |
@@ -188,10 +188,28 @@ beside it is a tie the manga alone tells.
   [Chapter 1168](https://onepiece.fandom.com/index.php?oldid=2126737) says that
   he "had left the Knights of God just as he was about to become one".
 - **Garling and Shamrock** join it with the family's own gate.
-- **Saul** teaches on Elbaph from chapter 1133 and at the school, named a
-  chapter later, from 1164 / 1134
+- **Saul** teaches on Elbaph from 1163 / 1133 and at the school, named next,
+  from 1164 / 1134
   ([Chapter 1133](https://onepiece.fandom.com/index.php?oldid=2130570),
-  [Chapter 1134](https://onepiece.fandom.com/index.php?oldid=2119609)).
+  [Chapter 1134](https://onepiece.fandom.com/index.php?oldid=2119609)). His own
+  page cites episode 1163 for the office
+  ([Jaguar D. Saul](https://onepiece.fandom.com/index.php?oldid=2140954)); its
+  synopsis does not name it.
+- **Colon** is no member: his page tells of a "lack of attendance at the school"
+  ([Colon](https://onepiece.fandom.com/index.php?oldid=2139989)).
+- **Kiba** sleeps at his window in
+  [Episode 1168](https://onepiece.fandom.com/index.php?oldid=2131895), four
+  episodes before he acts. His record stays at 1172 / 1142, since his summary,
+  his log and his hammer are all from there.
+- **Gunko** is called a Devoted Blade of God at God Valley
+  ([Chapter 1160](https://onepiece.fandom.com/index.php?oldid=2104532)).
+- **Miss Buckin.**
+  [Chapter 1072](https://onepiece.fandom.com/index.php?oldid=2030975) and
+  [Episode 1104](https://onepiece.fandom.com/index.php?oldid=2101309) say it of
+  Miss Buckingham Stussy, whom Stussy was cloned from. That she is Weevil's
+  mother is told at 1105 / 1073
+  ([Chapter 1073](https://onepiece.fandom.com/index.php?oldid=2123789),
+  [Episode 1105](https://onepiece.fandom.com/index.php?oldid=2123923)).
 - **Kiba** was one of the Giant Warrior Pirates, and **Jarul** their co-captain:
   both are former in the scene that says so
   ([Chapter 1142](https://onepiece.fandom.com/index.php?oldid=2128185),
@@ -208,8 +226,9 @@ beside it is a tie the manga alone tells.
   [Chapter 1157](https://onepiece.fandom.com/index.php?oldid=2142164); the crew
   ends in [Chapter 1165](https://onepiece.fandom.com/index.php?oldid=2123792).
 - **Streusen and Nyon** are told to have been in it at God Valley
-  ([Chapter 1096](https://onepiece.fandom.com/index.php?oldid=2108843)). The
-  episode's page has it only in its cast, so the manga alone.
+  ([Chapter 1096](https://onepiece.fandom.com/index.php?oldid=2108843)). Episode
+  1130's page has Nyon in its cast alone and Streusen nowhere, so the manga
+  alone.
 - **Nyon** is captain of the Kuja and steps down in
   [Chapter 1156](https://onepiece.fandom.com/index.php?oldid=2076395): one scene
   is no window, so the words alone. **Shakky** is captain there and leaves in
@@ -270,10 +289,10 @@ other member joins after their own record opens.
 - York as a World Noble: promised, not told by chapter 1172.
 - A chapter reader at 1137 has met Shamrock while his family is under fog.
 - Gaban's status in the manga, against his card of chapter 1152: the ruling
-  above holds until #1700's window moves.
+  above holds until #644.
 - The royal family's emblem of
   [Chapter 1153](https://onepiece.fandom.com/index.php?oldid=2116132), a helmet
-  over two crossed axes, waits for the anime by the drawing rule.
+  over two crossed axes, waits for the anime by the drawing rule: #2449.
 - The four drawings, below. File names on the wiki to compare them with: "Walrus
   School Infobox.png", "Elbaph Royal Emblem.png", "Figarland Family
   Infobox.png", "Davy Family Infobox.png".
@@ -287,36 +306,47 @@ other member joins after their own record opens.
   teacher's, and forgot them from 1164 / 1134.
 - Jarul's line did not say that he led the Giant Warrior Pirates, as Jorul's
   does.
+- Colon was a pupil and a classmate in his role, line, summary and log: he no
+  longer goes to the school.
+- Teach's line dropped his old crew from 369 / 474. He betrayed it
+  ([Marshall D. Teach](https://onepiece.fandom.com/index.php?oldid=2140652)), so
+  every step says so.
+- Four older stories wrote "Pirati Guerrieri Giganti" for the Pirati Giganti
+  Guerrieri.
 - Sommers's summary called him a Celestial Dragon, which no episode page says.
 - The Italian names above.
 
 ### Timing changes for today's readers
 
-| Entry                                                  | Old gate    | New gate          |
-| ------------------------------------------------------ | ----------- | ----------------- |
-| Gunko's family name, in her address                    | 1166        | 1167 / 1137       |
-| Saul, teacher in his line                              | 1164 / 1134 | 1164 / 1133       |
-| Jarul, once co-captain                                 | never       | 836 / 866         |
-| Shakky, once empress and captain                       | never       | 1088 / 1059       |
-| Miss Buckin, once of the Rocks Pirates, in her line    | never       | 1104 / 1072       |
-| Streusen and Nyon, once of the Rocks Pirates           | never       | chapter 1096      |
-| Dragon, once a Marine, in his line                     | never       | 1131 / 1097       |
-| The four giants, the Grand Fleet, in their lines       | never       | their crew's gate |
-| Hajrudin, the queen not his mother, in his line        | never       | 1167 / 1137       |
-| Shamrock, the Figarland family, in his line            | never       | 1167 / 1138       |
-| Shamrock, a World Noble, in his line                   | never       | 1167 / 1137       |
-| Garling, the Figarland family, in his line             | never       | 1167 / 1138       |
-| Shanks, born into it, in his line                      | never       | 1168 / 1138       |
-| Gunko, a World Noble, in her line                      | never       | chapter 1137      |
-| Sommers and Killingham, World Nobles, in their lines   | never       | chapter 1143      |
-| Kiba, once of the Giant Warrior Pirates, in his line   | never       | 1172 / 1142       |
-| Nyon, once captain of the Kuja                         | never       | chapter 1156      |
-| Rocks and Teach, the Davy family                       | never       | chapter 1159      |
-| Harald and Shanks, once Devoted Blades, in their lines | never       | chapter 1167      |
-| Harald, a Knight of God, in his line                   | never       | chapter 1168      |
+| Entry                                                  | Old gate        | New gate          |
+| ------------------------------------------------------ | --------------- | ----------------- |
+| Gunko's family name, in her address                    | 1166            | 1167 / 1137       |
+| Saul, teacher in his line                              | 1164 / 1134     | 1163 / 1133       |
+| Saul, teacher in his role                              | 1164 / 1133     | 1163 / 1133       |
+| Colon, a pupil of the school                           | 1165 / 1135     | never             |
+| Teach, formerly of the Whitebeard Pirates, in his line | until 369 / 474 | throughout        |
+| Jarul, once co-captain                                 | never           | 836 / 866         |
+| Shakky, once empress and captain                       | never           | 1088 / 1059       |
+| Miss Buckin, once of the Rocks Pirates, in her line    | never           | 1105 / 1073       |
+| Streusen and Nyon, once of the Rocks Pirates           | never           | chapter 1096      |
+| Dragon, once a Marine, in his line                     | never           | 1131 / 1097       |
+| The four giants, the Grand Fleet, in their lines       | never           | their crew's gate |
+| Hajrudin, the queen not his mother, in his line        | never           | 1167 / 1137       |
+| Shamrock, the Figarland family, in his line            | never           | 1167 / 1138       |
+| Shamrock, a World Noble, in his line                   | never           | 1167 / 1137       |
+| Garling, the Figarland family, in his line             | never           | 1167 / 1138       |
+| Shanks, born into it, in his line                      | never           | 1168 / 1138       |
+| Gunko, a World Noble, in her line                      | never           | chapter 1137      |
+| Gunko, once a Devoted Blade                            | never           | chapter 1160      |
+| Sommers and Killingham, World Nobles, in their lines   | never           | chapter 1143      |
+| Kiba, once of the Giant Warrior Pirates, in his line   | never           | 1172 / 1142       |
+| Nyon, once captain of the Kuja                         | never           | chapter 1156      |
+| Rocks and Teach, the Davy family                       | never           | chapter 1159      |
+| Harald and Shanks, once Devoted Blades, in their lines | never           | chapter 1167      |
+| Harald, a Knight of God, in his line                   | never           | chapter 1168      |
 
-No text of a story, a card or a log opens earlier. Saul's line is the one entry
-that does, and
+No text of a story, a card or a log opens earlier. Saul's role and line are the
+entries that do, and
 [Chapter 1133](https://onepiece.fandom.com/index.php?oldid=2130570) tells both
 its clauses with the older 277 / 396.
 

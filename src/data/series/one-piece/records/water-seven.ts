@@ -2114,10 +2114,9 @@ export const waterSeven: OnePieceSaga = {
             en: 'Giant castaway on Ohara',
           },
         },
-        // Elbaph’s history professor in chapter 1133; the episode is his
-        // affiliation’s, 1164, which shows the school.
+        // Elbaph’s history professor in chapter 1133, episode 1163.
         {
-          episode: 1164,
+          episode: 1163,
           chapter: 1133,
           value: {
             it: 'Insegnante di storia a Erbaf',
@@ -2146,12 +2145,10 @@ export const waterSeven: OnePieceSaga = {
             en: 'Marines, former vice admiral',
           },
         },
-        // Chapter 1133 has him teach history; 1134 and episode 1164 name the
-        // school.
+        // He teaches history at 1163 / 1133; the school is named at 1164 / 1134.
         {
-          episode: 1164,
+          episode: 1163,
           chapter: 1133,
-          source: 'chapter',
           value: {
             it: 'Erbaf, insegnante di storia; un tempo viceammiraglio della Marina',
             en: 'Elbaph, history teacher; once a Marine vice admiral',

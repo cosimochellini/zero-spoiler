@@ -8762,6 +8762,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2136406",
       "contentSha256": "c0e779482041e46f012442c7521a700cece7f902fcf5f7f6ee6a663d2b8f34d8"
     },
+    "en-Colon.json": {
+      "locale": "en",
+      "title": "Colon",
+      "revision": 2139989,
+      "revisionDate": "2026-12-06T16:36:35Z",
+      "url": "https://onepiece.fandom.com/wiki/Colon",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2139989",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2139989",
+      "contentSha256": "bd7c44d10c7659181a63c8f2591da9822d64a3a976119b11965abe350c705302"
+    },
     "en-Conney-2111944.json": {
       "locale": "en",
       "title": "Conney",
@@ -17512,6 +17522,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2119924",
       "contentSha256": "6acbcd84b277009bb83266835b55f6a423cd152c7010c0de0394b6696b0fb5b5"
     },
+    "en-Jaguar_D._Saul.json": {
+      "locale": "en",
+      "title": "Jaguar D. Saul",
+      "revision": 2140954,
+      "revisionDate": "2026-12-11T21:47:11Z",
+      "url": "https://onepiece.fandom.com/wiki/Jaguar_D._Saul",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2140954",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2140954",
+      "contentSha256": "847df5cf5f4435acaa2116a6a2868278be59bcad7febcb6e86fe23b91fc09cdc"
+    },
     "en-Jango's_Dance_Paradise.json": {
       "locale": "en",
       "title": "Jango's Dance Paradise",
@@ -18281,6 +18301,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2115236",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2115236",
       "contentSha256": "1182e51c760dd278e24562dd438b1fb6d6c82e4a6f8f18be28aab98b21c57af4"
+    },
+    "en-Marshall_D._Teach.json": {
+      "locale": "en",
+      "title": "Marshall D. Teach",
+      "revision": 2140652,
+      "revisionDate": "2026-12-10T00:24:40Z",
+      "url": "https://onepiece.fandom.com/wiki/Marshall_D._Teach",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2140652",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2140652",
+      "contentSha256": "0fdb32aaad7a7a7545c4981628835d619005f1b42e81711e87d5123e34a3225c"
     },
     "en-Masira_Pirates.json": {
       "locale": "en",

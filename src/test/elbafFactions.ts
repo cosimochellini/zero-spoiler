@@ -24,7 +24,6 @@ export const ELBAF_FACTIONS: SagaFactionPins = {
       ['jaguar-d-saul', [1164], [1134]],
       ['ange', [1164], [1134]],
       ['ripley', [1164], [1134]],
-      ['colon', [1165], [1135]],
       ['kiba', [1172], [1142]],
       ['wolf-elbaph', [1172], [1142]],
       ['blade', [1172], [1142]],

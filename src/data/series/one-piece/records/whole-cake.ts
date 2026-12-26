@@ -2487,8 +2487,9 @@ export const wholeCake: OnePieceSaga = {
             en: 'At her son’s side; once a pirate, on the same ship as Whitebeard',
           },
         },
-        // Told as Stussy turns on Lucci.
-        { episode: 1104, chapter: 1072, value: BUCKIN_ONCE_OF_ROCKS },
+        // Chapter 1072 tells it of the woman Stussy was cloned from alone. That
+        // she is Weevil’s mother is told here, with her full name.
+        { episode: 1105, chapter: 1073, value: BUCKIN_ONCE_OF_ROCKS },
         // She is in the first crew of chapter 1155; it ends in chapter 1165.
         ...reopened(BUCKIN_ONCE_OF_ROCKS, {
           group: 'rocks-pirates',

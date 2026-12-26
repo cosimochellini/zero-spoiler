@@ -36,12 +36,13 @@ const BUGGY_CREW_LATER: OnePieceAffiliation[] = [
   },
 ]
 
-/** Arlong and his officers after chapter 492 and episode 387. */
+/** Told in chapter 1097 and in episode 1131, where Dragon defects. */
 const DRAGON_ONCE_A_MARINE = {
   it: 'Armata Rivoluzionaria, comandante supremo; un tempo nella Marina',
   en: 'Revolutionary Army, supreme commander; once a Marine',
 }
 
+/** Arlong and his officers after chapter 492 and episode 387. */
 const ARRESTED = {
   it: 'Sconfitto, in arresto dalla Marina',
   en: 'Defeated, under Marine arrest',
