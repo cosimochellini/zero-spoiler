@@ -210,7 +210,9 @@ export const waterSeven: OnePieceSaga = {
       revealedAtEpisode: 229,
       revealedAtChapter: 323,
       // 323, where the city is first seen, as its drawing shows it.
-      name: { it: 'Saga di Water Seven', en: 'Water Seven Saga' },
+      // The city's own name, which Kuzan reads off the Log Pose at 228.
+      nameSaidAt: 228,
+      name: { it: 'Water Seven', en: 'Water Seven' },
       summary: {
         it: 'Una città d’acqua di maestri d’ascia, dove la ciurma arriva per far riparare la Going Merry.',
         en: 'A city of shipwrights built on water, where the crew comes to have the Going Merry repaired.',

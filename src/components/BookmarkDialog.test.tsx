@@ -45,9 +45,10 @@ function renderMark(bookmark: Bookmark = null): RenderResult {
 // Two sagas and one run of filler: enough to read a label and its mark.
 const SAGAS: SagaTable = {
   episode: [
-    { from: 92, name: 'Alabasta Saga' },
+    { from: 92, name: 'Alabasta' },
     { from: 579, name: 'Punk Hazard' },
     { from: 629, name: 'Dressrosa' },
+    { from: 892, name: 'Wano Country Saga' },
   ],
   chapter: [],
   filler: [{ first: 747, last: 750 }],
@@ -368,11 +369,16 @@ describe('EpisodeMark', () => {
 
     expect(within(dialog()).getByText('Arc · Dressrosa · Filler')).toBeVisible()
 
-    // A name that already says what it is goes without the prefix.
     await user.clear(field('Last episode you watched'))
     await user.type(field('Last episode you watched'), '100')
 
-    expect(within(dialog()).getByText('Alabasta Saga')).toBeVisible()
+    expect(within(dialog()).getByText('Arc · Alabasta')).toBeVisible()
+
+    // A name that already says what it is goes without the prefix.
+    await user.clear(field('Last episode you watched'))
+    await user.type(field('Last episode you watched'), '900')
+
+    expect(within(dialog()).getByText('Wano Country Saga')).toBeVisible()
   })
 
   it('names no season past the first on Game of Thrones, and describes the field without it', async () => {

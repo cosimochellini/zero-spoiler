@@ -254,9 +254,7 @@ export const skypiea: OnePieceSaga = {
       kind: 'arc',
       revealedAtEpisode: 153,
       revealedAtChapter: 237,
-      name: { it: 'Saga di Skypiea', en: 'Skypiea Saga' },
-      // The island, without “Saga”.
-      shortNames: { add: ['Skypiea'] },
+      name: { it: 'Skypiea', en: 'Skypiea' },
       summary: {
         it: 'Un’isola sospesa sopra il mare, raggiunta da una corrente che spara le navi verso l’alto.',
         en: 'An island suspended above the sea, reached by a current that fires ships upward.',
