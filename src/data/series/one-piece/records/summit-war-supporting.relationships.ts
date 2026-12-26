@@ -668,8 +668,8 @@ const links = {
     character: 'emporio-ivankov',
     type: { en: 'Leader', it: 'Capo' },
     summary: {
-      en: 'Inazuma worked alongside Ivankov in Newkama Land.',
-      it: 'Inazuma ha collaborato con Ivankov a Newkama Land.',
+      en: 'Inazuma works alongside Ivankov, as in Newkama Land.',
+      it: 'Inazuma collabora con Ivankov, come a Newkama Land.',
     },
   },
   inazumaMonkeyDLuffy: {
@@ -1132,14 +1132,6 @@ const links = {
     summary: {
       en: 'Tsuru serves alongside Sengoku at Marine headquarters.',
       it: 'Tsuru presta servizio con Sengoku al quartier generale della Marina.',
-    },
-  },
-  tsuruSengokuFormer: {
-    character: 'sengoku',
-    type: { en: 'Colleague', it: 'Collega' },
-    summary: {
-      en: 'Tsuru served alongside Sengoku at Marine headquarters.',
-      it: 'Tsuru ha prestato servizio con Sengoku al quartier generale della Marina.',
     },
   },
   tsuruDonquixoteDoflamingo: {
@@ -2600,16 +2592,11 @@ export const supportingRelationships = {
       value: [links.tsuruMonkeyDGarp, links.tsuruSengoku],
     },
     {
-      episode: 511,
-      chapter: 594,
-      value: [links.tsuruMonkeyDGarp, links.tsuruSengokuFormer],
-    },
-    {
       episode: 703,
       chapter: 766,
       value: [
         links.tsuruMonkeyDGarp,
-        links.tsuruSengokuFormer,
+        links.tsuruSengoku,
         links.tsuruDonquixoteDoflamingo,
       ],
     },
@@ -2618,7 +2605,7 @@ export const supportingRelationships = {
       chapter: 792,
       value: [
         links.tsuruMonkeyDGarp,
-        links.tsuruSengokuFormer,
+        links.tsuruSengoku,
         links.tsuruDonquixoteDoflamingoFormer,
       ],
     },
@@ -2627,7 +2614,7 @@ export const supportingRelationships = {
       chapter: 801,
       value: [
         links.tsuruMonkeyDGarp,
-        links.tsuruSengokuFormer,
+        links.tsuruSengoku,
         links.tsuruDonquixoteDoflamingo2,
       ],
     },
@@ -2637,7 +2624,7 @@ export const supportingRelationships = {
       value: [
         links.tsuruKujaku,
         links.tsuruMonkeyDGarp,
-        links.tsuruSengokuFormer,
+        links.tsuruSengoku,
         links.tsuruDonquixoteDoflamingo2,
       ],
     },

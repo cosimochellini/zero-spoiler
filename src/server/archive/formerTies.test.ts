@@ -10,6 +10,7 @@ import {
   type TurnedCase,
   turnedCases,
 } from '~/test/affiliationLines'
+import { FACTION_UNITS } from '~/test/factionMembers'
 import { recordIn } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
@@ -2052,132 +2053,6 @@ const CARDS: Turned[] = [
     ],
   ],
   [
-    'hyouzou',
-    'hody-jones',
-    569,
-    649,
-    [
-      'Employer. Hyouzou fights for Hody as a hired swordsman.',
-      'Datore di lavoro. Hyouzou combatte per Hody come spadaccino mercenario.',
-    ],
-    [
-      'Employer he fought for. Hyouzou fought for Hody as a hired swordsman.',
-      'Datore di lavoro per cui ha combattuto. Hyouzou ha combattuto per Hody come spadaccino mercenario.',
-    ],
-  ],
-  [
-    'ikaros-much',
-    'hody-jones',
-    569,
-    649,
-    [
-      'Captain. He serves Hody during the rebellion against Ryugu Kingdom.',
-      'Capitano. Serve Hody durante la ribellione contro il Regno di Ryugu.',
-    ],
-    [
-      'Captain he fought under. He served Hody during the rebellion against Ryugu Kingdom.',
-      'Capitano per cui ha combattuto. Ha servito Hody durante la ribellione contro il Regno di Ryugu.',
-    ],
-  ],
-  [
-    'dosun',
-    'hody-jones',
-    569,
-    649,
-    [
-      'Captain. He serves Hody during the rebellion against Ryugu Kingdom.',
-      'Capitano. Serve Hody durante la ribellione contro il Regno di Ryugu.',
-    ],
-    [
-      'Captain he fought under. He served Hody during the rebellion against Ryugu Kingdom.',
-      'Capitano per cui ha combattuto. Ha servito Hody durante la ribellione contro il Regno di Ryugu.',
-    ],
-  ],
-  [
-    'zeo',
-    'hody-jones',
-    569,
-    649,
-    [
-      'Captain. He serves Hody during the rebellion against Ryugu Kingdom.',
-      'Capitano. Serve Hody durante la ribellione contro il Regno di Ryugu.',
-    ],
-    [
-      'Captain he fought under. He served Hody during the rebellion against Ryugu Kingdom.',
-      'Capitano per cui ha combattuto. Ha servito Hody durante la ribellione contro il Regno di Ryugu.',
-    ],
-  ],
-  [
-    'daruma',
-    'hody-jones',
-    569,
-    649,
-    [
-      'Captain. He serves Hody during the rebellion against Ryugu Kingdom.',
-      'Capitano. Serve Hody durante la ribellione contro il Regno di Ryugu.',
-    ],
-    [
-      'Captain he fought under. He served Hody during the rebellion against Ryugu Kingdom.',
-      'Capitano per cui ha combattuto. Ha servito Hody durante la ribellione contro il Regno di Ryugu.',
-    ],
-  ],
-  [
-    'hammond',
-    'hody-jones',
-    569,
-    649,
-    [
-      'Captain. Hammond reports the Straw Hats’ arrival to Hody and receives orders to bring them to him.',
-      'Capitano. Hammond riferisce a Hody l’arrivo dei Cappello di Paglia e riceve l’ordine di condurli da lui.',
-    ],
-    [
-      'Captain he reported to. Hammond reported the Straw Hats’ arrival to Hody and received orders to bring them to him.',
-      'Capitano a cui riferiva. Hammond ha riferito a Hody l’arrivo dei Cappello di Paglia e ha ricevuto l’ordine di condurli da lui.',
-    ],
-  ],
-  [
-    'ankoro',
-    'vander-decken-ix',
-    569,
-    649,
-    [
-      'Captain. Ankoro accompanies Vander Decken’s crew in the deep sea.',
-      'Capitano. Lucetto accompagna la ciurma di Van Der Decken nelle profondità marine.',
-    ],
-    [
-      'Captain he accompanied. Ankoro accompanied Vander Decken’s crew in the deep sea.',
-      'Capitano che accompagnava. Lucetto accompagnava la ciurma di Van Der Decken nelle profondità marine.',
-    ],
-  ],
-  [
-    'wadatsumi',
-    'vander-decken-ix',
-    569,
-    649,
-    [
-      'Captain. Wadatsumi obeys Decken and attacks ships at his command.',
-      'Capitano. Wadatsumi obbedisce a Decken e attacca le navi al suo comando.',
-    ],
-    [
-      'Captain he obeyed. Wadatsumi obeyed Decken and attacked ships at his command.',
-      'Capitano a cui obbediva. Wadatsumi obbediva a Decken e attaccava le navi al suo comando.',
-    ],
-  ],
-  [
-    'vander-decken-ix',
-    'wadatsumi',
-    569,
-    649,
-    [
-      'Subordinate. Wadatsumi follows Decken’s orders during the attack on the Straw Hats’ ship.',
-      'Subordinato. Wadatsumi segue gli ordini di Decken durante l’attacco alla nave dei Cappello di Paglia.',
-    ],
-    [
-      'Subordinate he commanded. Wadatsumi followed Decken’s orders during the attack on the Straw Hats’ ship.',
-      'Subordinato che comandava. Wadatsumi ha seguito gli ordini di Decken durante l’attacco alla nave dei Cappello di Paglia.',
-    ],
-  ],
-  [
     'monet',
     'vergo',
     620,
@@ -2214,20 +2089,6 @@ const CARDS: Turned[] = [
     [
       'Employer. Caesar ran his research at Punk Hazard under Doflamingo’s protection.',
       'Datore di lavoro. Caesar svolgeva le sue ricerche a Punk Hazard sotto la protezione di Do Flamingo.',
-    ],
-  ],
-  [
-    'leo',
-    'kyros',
-    736,
-    793,
-    [
-      'Commander. Leo follows Kyros in the rebellion against Doflamingo.',
-      'Comandante. Leo segue Kyros nella ribellione contro Do Flamingo.',
-    ],
-    [
-      'Former commander. Leo followed Kyros in the rebellion against Doflamingo.',
-      'Ex comandante. Leo ha seguito Kyros nella ribellione contro Do Flamingo.',
     ],
   ],
   [
@@ -2270,34 +2131,6 @@ const CARDS: Turned[] = [
     [
       'Former jailer. Queen oversaw Hyogoro’s imprisonment at Udon.',
       'Ex carceriere. Queen sorvegliava la prigionia di Hyogoro a Udon.',
-    ],
-  ],
-  [
-    'queen',
-    'kaido',
-    949,
-    949,
-    [
-      'Captain. Queen runs the Udon prison as one of Kaido’s All-Stars.',
-      'Capitano. Queen dirige la prigione di Udon come uno degli All-Star di Kaido.',
-    ],
-    [
-      'Captain. Queen serves Kaido as one of his All-Stars.',
-      'Capitano. Queen serve Kaido come uno dei suoi All-Star.',
-    ],
-  ],
-  [
-    'queen',
-    'kaido',
-    1080,
-    1053,
-    [
-      'Captain. Queen serves Kaido as one of his All-Stars.',
-      'Capitano. Queen serve Kaido come uno dei suoi All-Star.',
-    ],
-    [
-      'Captain he fought under. Queen fought for Kaido as one of his All-Stars.',
-      'Capitano per cui ha combattuto. Queen ha combattuto per Kaido come uno dei suoi All-Star.',
     ],
   ],
   [
@@ -2553,20 +2386,6 @@ const CARDS: Turned[] = [
   ],
   [
     'genzo',
-    'nami',
-    43,
-    94,
-    [
-      'Girl he protects. Genzo watches over Nami and tries to protect her family from Arlong.',
-      'Ragazza che protegge. Genzo veglia su Nami e cerca di proteggere la sua famiglia da Arlong.',
-    ],
-    [
-      'Girl he protected. Genzo watched over Nami and tried to protect her family from Arlong.',
-      'Ragazza che proteggeva. Genzo vegliava su Nami e ha cercato di proteggere la sua famiglia da Arlong.',
-    ],
-  ],
-  [
-    'genzo',
     'bell-mere',
     36,
     81,
@@ -2585,20 +2404,6 @@ const CARDS: Turned[] = [
     [
       'First mate. Rayleigh served as Roger’s first mate until Roger disbanded the crew before turning himself in.',
       'Vicecapitano. Rayleigh è stato il vicecapitano di Roger fino a quando Roger ha sciolto la ciurma prima di consegnarsi.',
-    ],
-  ],
-  [
-    'nefertari-vivi',
-    'karoo',
-    127,
-    211,
-    [
-      'Companion. Karoo accompanies Vivi on her mission and stays at her side.',
-      'Compagno. Karl accompagna Bibi nella missione e resta al suo fianco.',
-    ],
-    [
-      'Companion. Karoo accompanied Vivi on her mission and stayed at her side.',
-      'Compagno. Karl ha accompagnato Bibi nella missione ed è rimasto al suo fianco.',
     ],
   ],
   [
@@ -2836,48 +2641,6 @@ const CARDS: Turned[] = [
     ],
   ],
   [
-    'emporio-ivankov',
-    'inazuma',
-    451,
-    548,
-    [
-      'Companion in the escape. Inazuma works with Ivankov in the hidden refuge inside Impel Down.',
-      'Compagno nella fuga. Inazuma collabora con Ivankov nel rifugio nascosto dentro Impel Down.',
-    ],
-    [
-      'Companion in the escape. Inazuma worked with Ivankov in the hidden refuge inside Impel Down.',
-      'Compagno nella fuga. Inazuma ha collaborato con Ivankov nel rifugio nascosto dentro Impel Down.',
-    ],
-  ],
-  [
-    'inazuma',
-    'emporio-ivankov',
-    451,
-    548,
-    [
-      'Leader. Inazuma works alongside Ivankov in Newkama Land.',
-      'Capo. Inazuma collabora con Ivankov a Newkama Land.',
-    ],
-    [
-      'Leader. Inazuma worked alongside Ivankov in Newkama Land.',
-      'Capo. Inazuma ha collaborato con Ivankov a Newkama Land.',
-    ],
-  ],
-  [
-    'tsuru',
-    'sengoku',
-    511,
-    594,
-    [
-      'Colleague. Tsuru serves alongside Sengoku at Marine headquarters.',
-      'Collega. Tsuru presta servizio con Sengoku al quartier generale della Marina.',
-    ],
-    [
-      'Colleague. Tsuru served alongside Sengoku at Marine headquarters.',
-      'Collega. Tsuru ha prestato servizio con Sengoku al quartier generale della Marina.',
-    ],
-  ],
-  [
     'tsuru',
     'donquixote-doflamingo',
     735,
@@ -3006,34 +2769,6 @@ const CARDS: Turned[] = [
     ],
   ],
   [
-    'shirahoshi',
-    'megalo',
-    569,
-    649,
-    [
-      'Trusted companion. Megalo is Shirahoshi’s companion during her confinement in the tower.',
-      'Compagno fidato. Megalo tiene compagnia a Shirahoshi durante la sua reclusione nella torre.',
-    ],
-    [
-      'Trusted companion. Megalo was Shirahoshi’s companion during her confinement in the tower.',
-      'Compagno fidato. Megalo ha tenuto compagnia a Shirahoshi durante la sua reclusione nella torre.',
-    ],
-  ],
-  [
-    'megalo',
-    'shirahoshi',
-    569,
-    649,
-    [
-      'Princess he keeps company. Megalo is Shirahoshi’s trusted companion in the tower.',
-      'Principessa a cui tiene compagnia. Megalo è il compagno fidato di Shirahoshi nella torre.',
-    ],
-    [
-      'Princess he kept company. Megalo was Shirahoshi’s trusted companion in the tower.',
-      'Principessa a cui teneva compagnia. Megalo era il compagno fidato di Shirahoshi nella torre.',
-    ],
-  ],
-  [
     'vander-decken-ix',
     'shirahoshi',
     569,
@@ -3067,17 +2802,6 @@ const CARDS: Turned[] = [
     [
       'Husband. Neptune supported Otohime’s efforts to improve relations with humans.',
       'Marito. Nettuno sosteneva gli sforzi di Otohime per migliorare i rapporti con gli umani.',
-    ],
-  ],
-  [
-    'minister-of-the-left',
-    'neptune',
-    544,
-    626,
-    [],
-    [
-      'King he advises. The minister advised Neptune and questioned the risks Otohime took by speaking directly to the public.',
-      'Re che consiglia. Il ministro consigliava Nettuno e metteva in dubbio i rischi corsi da Otohime parlando direttamente alla popolazione.',
     ],
   ],
   [
@@ -3190,95 +2914,6 @@ const CARDS: Turned[] = [
     ],
   ],
   [
-    'kiku',
-    'tsurujo',
-    909,
-    919,
-    [
-      'Employer. Kiku works at Tsuru’s tea house in Okobore Town.',
-      'Datore di lavoro. Kiku lavora nella casa da tè di O-Tsuru a Okobore.',
-    ],
-    [
-      'Former employer. Kiku worked at Tsuru’s tea house in Okobore Town.',
-      'Ex datrice di lavoro. Kiku lavorava nella casa da tè di O-Tsuru a Okobore.',
-    ],
-  ],
-  [
-    'tsurujo',
-    'kiku',
-    909,
-    919,
-    [
-      'Employee. Tsuru employs Kiku at her tea house in Okobore Town.',
-      'Dipendente. O-Tsuru impiega Kiku nella propria casa da tè a Okobore.',
-    ],
-    [
-      'Former employee. Tsuru employed Kiku at her tea house in Okobore Town.',
-      'Ex dipendente. O-Tsuru impiegava Kiku nella propria casa da tè a Okobore.',
-    ],
-  ],
-  [
-    'komurasaki',
-    'toko',
-    928,
-    null,
-    [
-      'Attendant. Toko attends Komurasaki as her kamuro.',
-      'Assistente. O-Toko assiste Komurasaki come sua kamuro.',
-    ],
-    [
-      'Former attendant. Toko attended Komurasaki as her kamuro.',
-      'Ex assistente. O-Toko assisteva Komurasaki come sua kamuro.',
-    ],
-  ],
-  [
-    'komurasaki',
-    'toko',
-    null,
-    933,
-    [],
-    [
-      'Former attendant. Toko attended Komurasaki as her kamuro.',
-      'Ex assistente. O-Toko assisteva Komurasaki come sua kamuro.',
-    ],
-  ],
-  [
-    'kozuki-hiyori',
-    'toko',
-    936,
-    946,
-    [],
-    [
-      'Former attendant. Toko attended Komurasaki as her kamuro.',
-      'Ex assistente. O-Toko assisteva Komurasaki come sua kamuro.',
-    ],
-  ],
-  [
-    'toko',
-    'komurasaki',
-    928,
-    null,
-    [
-      'Courtesan she serves. Toko works as Komurasaki’s kamuro and accompanies her procession.',
-      'Cortigiana che assiste. O-Toko lavora come kamuro di Komurasaki e ne accompagna il corteo.',
-    ],
-    [
-      'Courtesan she served. Toko worked as Komurasaki’s kamuro and accompanied her procession.',
-      'Cortigiana che assisteva. O-Toko lavorava come kamuro di Komurasaki e ne accompagnava il corteo.',
-    ],
-  ],
-  [
-    'toko',
-    'komurasaki',
-    null,
-    933,
-    [],
-    [
-      'Courtesan she served. Toko worked as Komurasaki’s kamuro and accompanied her procession.',
-      'Cortigiana che assisteva. O-Toko lavorava come kamuro di Komurasaki e ne accompagnava il corteo.',
-    ],
-  ],
-  [
     'shimotsuki-yasuie',
     'toko',
     940,
@@ -3315,6 +2950,400 @@ const CARDS: Turned[] = [
     [
       'Fellow satellite. York ate for Edison while he worked on new ideas.',
       'Altro satellite. York mangiava per Edison mentre lui lavorava a nuove idee.',
+    ],
+  ],
+  [
+    'megalo',
+    'shirahoshi',
+    569,
+    649,
+    [
+      'Princess he keeps company. Megalo is Shirahoshi’s trusted companion in the tower.',
+      'Principessa a cui tiene compagnia. Megalo è il compagno fidato di Shirahoshi nella torre.',
+    ],
+    [
+      'Princess he keeps company. Megalo is Shirahoshi’s trusted companion and was with her in the tower.',
+      'Principessa a cui tiene compagnia. Megalo è il compagno fidato di Shirahoshi ed era con lei nella torre.',
+    ],
+  ],
+  [
+    'shirahoshi',
+    'megalo',
+    569,
+    649,
+    [
+      'Trusted companion. Megalo is Shirahoshi’s companion during her confinement in the tower.',
+      'Compagno fidato. Megalo tiene compagnia a Shirahoshi durante la sua reclusione nella torre.',
+    ],
+    [
+      'Trusted companion. Megalo is Shirahoshi’s companion and stayed with her during her confinement in the tower.',
+      'Compagno fidato. Megalo è il compagno di Shirahoshi ed è rimasto con lei durante la sua reclusione nella torre.',
+    ],
+  ],
+  [
+    'nefertari-vivi',
+    'karoo',
+    127,
+    211,
+    [
+      'Companion. Karoo accompanies Vivi on her mission and stays at her side.',
+      'Compagno. Karl accompagna Bibi nella missione e resta al suo fianco.',
+    ],
+    [
+      'Companion. Karoo is Vivi’s companion and accompanied her on her mission.',
+      'Compagno. Karl è il compagno di Bibi e l’ha accompagnata nella missione.',
+    ],
+  ],
+  [
+    'genzo',
+    'nami',
+    43,
+    94,
+    [
+      'Girl he protects. Genzo watches over Nami and tries to protect her family from Arlong.',
+      'Ragazza che protegge. Genzo veglia su Nami e cerca di proteggere la sua famiglia da Arlong.',
+    ],
+    [
+      'Girl he cares about. Genzo watched over Nami and tried to protect her family from Arlong.',
+      'Ragazza a cui vuole bene. Genzo ha vegliato su Nami e ha cercato di proteggere la sua famiglia da Arlong.',
+    ],
+  ],
+  [
+    'minister-of-the-left',
+    'neptune',
+    544,
+    626,
+    [],
+    [
+      'King he advises. The minister advises Neptune and questioned the risks Otohime took by speaking directly to the public.',
+      'Re che consiglia. Il ministro consiglia Nettuno e metteva in dubbio i rischi corsi da Otohime parlando direttamente alla popolazione.',
+    ],
+  ],
+  [
+    'emporio-ivankov',
+    'inazuma',
+    451,
+    548,
+    [
+      'Companion in the escape. Inazuma works with Ivankov in the hidden refuge inside Impel Down.',
+      'Compagno nella fuga. Inazuma collabora con Ivankov nel rifugio nascosto dentro Impel Down.',
+    ],
+    [
+      'Companion. Inazuma works with Ivankov, as in the hidden refuge inside Impel Down.',
+      'Compagno. Inazuma collabora con Ivankov, come nel rifugio nascosto dentro Impel Down.',
+    ],
+  ],
+  [
+    'inazuma',
+    'emporio-ivankov',
+    451,
+    548,
+    [
+      'Leader. Inazuma works alongside Ivankov in Newkama Land.',
+      'Capo. Inazuma collabora con Ivankov a Newkama Land.',
+    ],
+    [
+      'Leader. Inazuma works alongside Ivankov, as in Newkama Land.',
+      'Capo. Inazuma collabora con Ivankov, come a Newkama Land.',
+    ],
+  ],
+  [
+    'leo',
+    'kyros',
+    736,
+    793,
+    [
+      'Commander. Leo follows Kyros in the rebellion against Doflamingo.',
+      'Comandante. Leo segue Kyros nella ribellione contro Do Flamingo.',
+    ],
+    [
+      'Comrade in arms. Leo followed Kyros in the rebellion against Doflamingo.',
+      'Compagno d’armi. Leo ha seguito Kyros nella ribellione contro Do Flamingo.',
+    ],
+  ],
+  [
+    'zeo',
+    'hody-jones',
+    569,
+    649,
+    [
+      'Captain. He serves Hody during the rebellion against Ryugu Kingdom.',
+      'Capitano. Serve Hody durante la ribellione contro il Regno di Ryugu.',
+    ],
+    [
+      'Captain. He served Hody during the rebellion against Ryugu Kingdom.',
+      'Capitano. Ha servito Hody durante la ribellione contro il Regno di Ryugu.',
+    ],
+  ],
+  [
+    'daruma',
+    'hody-jones',
+    569,
+    649,
+    [
+      'Captain. He serves Hody during the rebellion against Ryugu Kingdom.',
+      'Capitano. Serve Hody durante la ribellione contro il Regno di Ryugu.',
+    ],
+    [
+      'Captain. He served Hody during the rebellion against Ryugu Kingdom.',
+      'Capitano. Ha servito Hody durante la ribellione contro il Regno di Ryugu.',
+    ],
+  ],
+  [
+    'ikaros-much',
+    'hody-jones',
+    569,
+    649,
+    [
+      'Captain. He serves Hody during the rebellion against Ryugu Kingdom.',
+      'Capitano. Serve Hody durante la ribellione contro il Regno di Ryugu.',
+    ],
+    [
+      'Captain. He served Hody during the rebellion against Ryugu Kingdom.',
+      'Capitano. Ha servito Hody durante la ribellione contro il Regno di Ryugu.',
+    ],
+  ],
+  [
+    'dosun',
+    'hody-jones',
+    569,
+    649,
+    [
+      'Captain. He serves Hody during the rebellion against Ryugu Kingdom.',
+      'Capitano. Serve Hody durante la ribellione contro il Regno di Ryugu.',
+    ],
+    [
+      'Captain. He served Hody during the rebellion against Ryugu Kingdom.',
+      'Capitano. Ha servito Hody durante la ribellione contro il Regno di Ryugu.',
+    ],
+  ],
+  [
+    'hammond',
+    'hody-jones',
+    569,
+    649,
+    [
+      'Captain. Hammond reports the Straw Hats’ arrival to Hody and receives orders to bring them to him.',
+      'Capitano. Hammond riferisce a Hody l’arrivo dei Cappello di Paglia e riceve l’ordine di condurli da lui.',
+    ],
+    [
+      'Captain. Hammond reported the Straw Hats’ arrival to Hody and received orders to bring them to him.',
+      'Capitano. Hammond ha riferito a Hody l’arrivo dei Cappello di Paglia e ha ricevuto l’ordine di condurli da lui.',
+    ],
+  ],
+  [
+    'hyouzou',
+    'hody-jones',
+    569,
+    649,
+    [
+      'Employer. Hyouzou fights for Hody as a hired swordsman.',
+      'Datore di lavoro. Hyouzou combatte per Hody come spadaccino mercenario.',
+    ],
+    [
+      'Employer. Hyouzou fought for Hody as a hired swordsman.',
+      'Datore di lavoro. Hyouzou ha combattuto per Hody come spadaccino mercenario.',
+    ],
+  ],
+  [
+    'ankoro',
+    'vander-decken-ix',
+    569,
+    649,
+    [
+      'Captain. Ankoro accompanies Vander Decken’s crew in the deep sea.',
+      'Capitano. Lucetto accompagna la ciurma di Van Der Decken nelle profondità marine.',
+    ],
+    [
+      'Captain. Ankoro accompanied Vander Decken’s crew in the deep sea.',
+      'Capitano. Lucetto accompagnava la ciurma di Van Der Decken nelle profondità marine.',
+    ],
+  ],
+  [
+    'wadatsumi',
+    'vander-decken-ix',
+    569,
+    649,
+    [
+      'Captain. Wadatsumi obeys Decken and attacks ships at his command.',
+      'Capitano. Wadatsumi obbedisce a Decken e attacca le navi al suo comando.',
+    ],
+    [
+      'Captain. Wadatsumi obeyed Decken and attacked ships at his command.',
+      'Capitano. Wadatsumi obbediva a Decken e attaccava le navi al suo comando.',
+    ],
+  ],
+  [
+    'vander-decken-ix',
+    'wadatsumi',
+    569,
+    649,
+    [
+      'Subordinate. Wadatsumi follows Decken’s orders during the attack on the Straw Hats’ ship.',
+      'Subordinato. Wadatsumi segue gli ordini di Decken durante l’attacco alla nave dei Cappello di Paglia.',
+    ],
+    [
+      'Subordinate. Wadatsumi followed Decken’s orders during the attack on the Straw Hats’ ship.',
+      'Subordinato. Wadatsumi ha seguito gli ordini di Decken durante l’attacco alla nave dei Cappello di Paglia.',
+    ],
+  ],
+  [
+    'vander-decken-ix',
+    'wadatsumi',
+    790,
+    785,
+    [
+      'Subordinate. Wadatsumi followed Decken’s orders during the attack on the Straw Hats’ ship.',
+      'Subordinato. Wadatsumi ha seguito gli ordini di Decken durante l’attacco alla nave dei Cappello di Paglia.',
+    ],
+    [
+      'Former subordinate. Wadatsumi followed Decken’s orders during the attack on the Straw Hats’ ship.',
+      'Ex subordinato. Wadatsumi ha seguito gli ordini di Decken durante l’attacco alla nave dei Cappello di Paglia.',
+    ],
+  ],
+  [
+    'queen',
+    'kaido',
+    1080,
+    1053,
+    [
+      'Captain. Queen serves Kaido as one of his All-Stars.',
+      'Capitano. Queen serve Kaido come uno dei suoi All-Star.',
+    ],
+    [
+      'Captain. Queen fought for Kaido as one of his All-Stars.',
+      'Capitano. Queen ha combattuto per Kaido come uno dei suoi All-Star.',
+    ],
+  ],
+  [
+    'komurasaki',
+    'toko',
+    935,
+    938,
+    [
+      'Former attendant. Toko attended Komurasaki as her kamuro.',
+      'Ex assistente. O-Toko assisteva Komurasaki come sua kamuro.',
+    ],
+    [
+      'Companion. Toko was her kamuro. The two left the Flower Capital together and remain close.',
+      'Compagna. O-Toko era la sua kamuro. Le due hanno lasciato insieme la Capitale fiorita e restano legate.',
+    ],
+  ],
+  [
+    'toko',
+    'komurasaki',
+    935,
+    938,
+    [
+      'Courtesan she served. Toko worked as Komurasaki’s kamuro and accompanied her procession.',
+      'Cortigiana che assisteva. O-Toko lavorava come kamuro di Komurasaki e ne accompagnava il corteo.',
+    ],
+    [
+      'Companion. Toko was Komurasaki’s kamuro. The two left the Flower Capital together and remain close.',
+      'Compagna. O-Toko era la kamuro di Komurasaki. Le due hanno lasciato insieme la Capitale fiorita e restano legate.',
+    ],
+  ],
+  [
+    'kozuki-hiyori',
+    'toko',
+    936,
+    946,
+    [],
+    [
+      'Companion. Toko was her kamuro. The two left the Flower Capital together and remain close.',
+      'Compagna. O-Toko era la sua kamuro. Le due hanno lasciato insieme la Capitale fiorita e restano legate.',
+    ],
+  ],
+  [
+    'kiku',
+    'tsurujo',
+    910,
+    920,
+    [
+      'Employer. Kiku works at Tsuru’s tea house in Okobore Town.',
+      'Datore di lavoro. Kiku lavora nella casa da tè di O-Tsuru a Okobore.',
+    ],
+    [
+      'Former employer. Kiku worked at Tsuru’s tea house in Okobore Town.',
+      'Ex datrice di lavoro. Kiku lavorava nella casa da tè di O-Tsuru a Okobore.',
+    ],
+  ],
+  [
+    'tsurujo',
+    'kiku',
+    910,
+    920,
+    [
+      'Employee. Tsuru employs Kiku at her tea house in Okobore Town.',
+      'Dipendente. O-Tsuru impiega Kiku nella propria casa da tè a Okobore.',
+    ],
+    [
+      'Former employee. Tsuru employed Kiku at her tea house in Okobore Town.',
+      'Ex dipendente. O-Tsuru impiegava Kiku nella propria casa da tè a Okobore.',
+    ],
+  ],
+  [
+    'queen',
+    'kaido',
+    949,
+    949,
+    [
+      'Captain. Queen runs the Udon prison as one of Kaido’s All-Stars.',
+      'Capitano. Queen dirige la prigione di Udon come uno degli All-Star di Kaido.',
+    ],
+    [
+      'Captain. Queen serves Kaido as one of his All-Stars.',
+      'Capitano. Queen serve Kaido come uno dei suoi All-Star.',
+    ],
+  ],
+  [
+    'komurasaki',
+    'toko',
+    928,
+    null,
+    [
+      'Attendant. Toko attends Komurasaki as her kamuro.',
+      'Assistente. O-Toko assiste Komurasaki come sua kamuro.',
+    ],
+    [
+      'Former attendant. Toko attended Komurasaki as her kamuro.',
+      'Ex assistente. O-Toko assisteva Komurasaki come sua kamuro.',
+    ],
+  ],
+  [
+    'komurasaki',
+    'toko',
+    null,
+    933,
+    [],
+    [
+      'Former attendant. Toko attended Komurasaki as her kamuro.',
+      'Ex assistente. O-Toko assisteva Komurasaki come sua kamuro.',
+    ],
+  ],
+  [
+    'toko',
+    'komurasaki',
+    928,
+    null,
+    [
+      'Courtesan she serves. Toko works as Komurasaki’s kamuro and accompanies her procession.',
+      'Cortigiana che assiste. O-Toko lavora come kamuro di Komurasaki e ne accompagna il corteo.',
+    ],
+    [
+      'Courtesan she served. Toko worked as Komurasaki’s kamuro and accompanied her procession.',
+      'Cortigiana che assisteva. O-Toko lavorava come kamuro di Komurasaki e ne accompagnava il corteo.',
+    ],
+  ],
+  [
+    'toko',
+    'komurasaki',
+    null,
+    933,
+    [],
+    [
+      'Courtesan she served. Toko worked as Komurasaki’s kamuro and accompanied her procession.',
+      'Cortigiana che assisteva. O-Toko lavorava come kamuro di Komurasaki e ne accompagnava il corteo.',
     ],
   ],
 ]
@@ -3401,40 +3430,39 @@ function laterThan(turn: TurnedCase): number[] {
   ]
 }
 
-interface UntoldTurn extends TurnedCase {
-  /** The last bookmark before the medium tells the same turn, if it does. */
-  until: number
+/** The turns of the same card that one medium tells, the earliest first. */
+function turnsOf({ card, id, unit }: Omit<TurnedCase, 'gate'>): TurnedCase[] {
+  return CARD_TURNS.filter(
+    (turn) => turn.id === id && turn.card === card && turn.unit === unit,
+  ).toSorted((one, other) => one.gate - other.gate)
 }
 
 /**
  * A turn one medium alone tells, read in the other one: a cover the anime has
- * not, or a card the two tell at a pair of rows.
+ * not, or a card the two tell at a pair of rows. Its gate there is the last
+ * bookmark before that medium tells the same turn, if it does.
  */
-const UNTOLD_TURNS: UntoldTurn[] = CARDS.flatMap(
+const UNTOLD_TURNS: TurnedCase[] = CARDS.flatMap(
   ([id, card, episode, chapter, before, after]) =>
-    (['episode', 'chapter'] as const)
-      .filter((unit) => (unit === 'episode' ? episode : chapter) === null)
-      .map((unit) => {
-        const told = CARD_TURNS.find(
-          (turn) =>
-            turn.id === id
-            && turn.card === card
-            && turn.unit === unit
-            && turn.after.join('') === after.join(''),
-        )
-        const until = told === undefined ? END[unit] : told.gate - 1
+    FACTION_UNITS.filter(
+      (unit) => (unit === 'episode' ? episode : chapter) === null,
+    ).map((unit) => {
+      const turn = { after, before, card, id, unit }
+      const told = turnsOf(turn).find(
+        (other) => other.after.join('') === after.join(''),
+      )
 
-        return {
-          after,
-          before: told?.before ?? before,
-          card,
-          gate: until,
-          id,
-          unit,
-          until,
-        }
-      }),
+      return { ...turn, gate: (told?.gate ?? END[unit] + 1) - 1 }
+    }),
 )
+
+/** The card the medium does tell at a bookmark, from the turns it has. */
+function oldCard(turn: TurnedCase, count: number): string[] {
+  const told = turnsOf(turn)
+  const last = told.findLast(({ gate }) => gate <= count)
+
+  return last?.after ?? told.at(0)?.before ?? turn.before
+}
 
 /** The first line of each is there as what the next one replaces. */
 const TURNS = lineCases(LINES).filter(({ before }) => before !== undefined)
@@ -3473,23 +3501,22 @@ describe('the ties #2008, #2461 and #2464 close', () => {
   })
 
   it.each(UNTOLD_TURNS)(
-    'keep the turn of $id’s card on $card from the $unit reader up to $until',
+    'keep the turn of $id’s card on $card from the $unit reader up to $gate',
     (turn) => {
-      const { after, before, id, unit, until } = turn
+      const { gate, id, unit } = turn
       const steps = archive.dossierOf(recordIn(archive, id))?.relationships
       // A step of the other medium counts too: its number here only orders it.
       const counts = (steps ?? [])
         .map((step) => step[unit])
         .filter((count) => count !== undefined)
-        .filter((count) => count <= until)
+        .filter((count) => count <= gate)
 
-      for (const count of [...counts, until]) {
+      for (const count of [...counts, gate]) {
         expect(
-          cardOn(turn, count),
+          [[], oldCard(turn, count)],
           `${unit} ${String(count)}`,
-        ).not.toStrictEqual(after)
+        ).toContainEqual(cardOn(turn, count))
       }
-      expect([[], before]).toContainEqual(cardOn(turn, until))
     },
   )
 })

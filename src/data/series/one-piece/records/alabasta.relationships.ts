@@ -862,8 +862,8 @@ const retained = {
     character: 'karoo',
     type: { en: 'Companion', it: 'Compagno' },
     summary: {
-      en: 'Karoo accompanied Vivi on her mission and stayed at her side.',
-      it: 'Karl ha accompagnato Bibi nella missione ed è rimasto al suo fianco.',
+      en: 'Karoo is Vivi’s companion and accompanied her on her mission.',
+      it: 'Karl è il compagno di Bibi e l’ha accompagnata nella missione.',
     },
   },
   viviLuffyEscort: {

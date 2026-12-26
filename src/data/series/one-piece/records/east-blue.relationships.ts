@@ -52,10 +52,10 @@ const retained = {
   },
   genzoNamiFormer: {
     character: 'nami',
-    type: { en: 'Girl he protected', it: 'Ragazza che proteggeva' },
+    type: { en: 'Girl he cares about', it: 'Ragazza a cui vuole bene' },
     summary: {
       en: 'Genzo watched over Nami and tried to protect her family from Arlong.',
-      it: 'Genzo vegliava su Nami e ha cercato di proteggere la sua famiglia da Arlong.',
+      it: 'Genzo ha vegliato su Nami e ha cercato di proteggere la sua famiglia da Arlong.',
     },
   },
   hatchanRoronoaZoroOpponent: {

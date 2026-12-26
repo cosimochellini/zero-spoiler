@@ -1089,10 +1089,10 @@ const links = {
   },
   ivaInazumaFormer: {
     character: 'inazuma',
-    type: { en: 'Companion in the escape', it: 'Compagno nella fuga' },
+    type: { en: 'Companion', it: 'Compagno' },
     summary: {
-      en: 'Inazuma worked with Ivankov in the hidden refuge inside Impel Down.',
-      it: 'Inazuma ha collaborato con Ivankov nel rifugio nascosto dentro Impel Down.',
+      en: 'Inazuma works with Ivankov, as in the hidden refuge inside Impel Down.',
+      it: 'Inazuma collabora con Ivankov, come nel rifugio nascosto dentro Impel Down.',
     },
   },
   ivaLuffy: {

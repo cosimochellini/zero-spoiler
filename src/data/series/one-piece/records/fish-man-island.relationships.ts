@@ -19,7 +19,7 @@ const links = {
   },
   ankoroVanderDeckenIxCaptainFormer: {
     character: 'vander-decken-ix',
-    type: { en: 'Captain he accompanied', it: 'Capitano che accompagnava' },
+    type: { en: 'Captain', it: 'Capitano' },
     summary: {
       en: 'Ankoro accompanied Vander Decken’s crew in the deep sea.',
       it: 'Lucetto accompagnava la ciurma di Van Der Decken nelle profondità marine.',
@@ -215,7 +215,7 @@ const links = {
   },
   hammondHodyJonesCaptainFormer: {
     character: 'hody-jones',
-    type: { en: 'Captain he reported to', it: 'Capitano a cui riferiva' },
+    type: { en: 'Captain', it: 'Capitano' },
     summary: {
       en: 'Hammond reported the Straw Hats’ arrival to Hody and received orders to bring them to him.',
       it: 'Hammond ha riferito a Hody l’arrivo dei Cappello di Paglia e ha ricevuto l’ordine di condurli da lui.',
@@ -309,7 +309,15 @@ const links = {
   },
   vanderDeckenIxWadatsumiSubordinateFormer: {
     character: 'wadatsumi',
-    type: { en: 'Subordinate he commanded', it: 'Subordinato che comandava' },
+    type: { en: 'Subordinate', it: 'Subordinato' },
+    summary: {
+      en: 'Wadatsumi followed Decken’s orders during the attack on the Straw Hats’ ship.',
+      it: 'Wadatsumi ha seguito gli ordini di Decken durante l’attacco alla nave dei Cappello di Paglia.',
+    },
+  },
+  vanderDeckenIxWadatsumiSubordinateLeft: {
+    character: 'wadatsumi',
+    type: { en: 'Former subordinate', it: 'Ex subordinato' },
     summary: {
       en: 'Wadatsumi followed Decken’s orders during the attack on the Straw Hats’ ship.',
       it: 'Wadatsumi ha seguito gli ordini di Decken durante l’attacco alla nave dei Cappello di Paglia.',
@@ -344,7 +352,7 @@ const links = {
   },
   wadatsumiVanderDeckenIxCaptainFormer: {
     character: 'vander-decken-ix',
-    type: { en: 'Captain he obeyed', it: 'Capitano a cui obbediva' },
+    type: { en: 'Captain', it: 'Capitano' },
     summary: {
       en: 'Wadatsumi obeyed Decken and attacked ships at his command.',
       it: 'Wadatsumi obbediva a Decken e attaccava le navi al suo comando.',
@@ -570,8 +578,8 @@ const links = {
     character: 'megalo',
     type: { en: 'Trusted companion', it: 'Compagno fidato' },
     summary: {
-      en: 'Megalo was Shirahoshi’s companion during her confinement in the tower.',
-      it: 'Megalo ha tenuto compagnia a Shirahoshi durante la sua reclusione nella torre.',
+      en: 'Megalo is Shirahoshi’s companion and stayed with her during her confinement in the tower.',
+      it: 'Megalo è il compagno di Shirahoshi ed è rimasto con lei durante la sua reclusione nella torre.',
     },
   },
   shirahoshiVanderDeckenIxPersecutor: {
@@ -608,10 +616,7 @@ const links = {
   },
   hyouzouHodyJonesEmployerFormer: {
     character: 'hody-jones',
-    type: {
-      en: 'Employer he fought for',
-      it: 'Datore di lavoro per cui ha combattuto',
-    },
+    type: { en: 'Employer', it: 'Datore di lavoro' },
     summary: {
       en: 'Hyouzou fought for Hody as a hired swordsman.',
       it: 'Hyouzou ha combattuto per Hody come spadaccino mercenario.',
@@ -627,10 +632,7 @@ const links = {
   },
   zeoHodyJonesCaptainFormer: {
     character: 'hody-jones',
-    type: {
-      en: 'Captain he fought under',
-      it: 'Capitano per cui ha combattuto',
-    },
+    type: { en: 'Captain', it: 'Capitano' },
     summary: {
       en: 'He served Hody during the rebellion against Ryugu Kingdom.',
       it: 'Ha servito Hody durante la ribellione contro il Regno di Ryugu.',
@@ -650,12 +652,12 @@ const links = {
   megaloShirahoshiPrincessHeKeepsCompanyFormer: {
     character: 'shirahoshi',
     type: {
-      en: 'Princess he kept company',
-      it: 'Principessa a cui teneva compagnia',
+      en: 'Princess he keeps company',
+      it: 'Principessa a cui tiene compagnia',
     },
     summary: {
-      en: 'Megalo was Shirahoshi’s trusted companion in the tower.',
-      it: 'Megalo era il compagno fidato di Shirahoshi nella torre.',
+      en: 'Megalo is Shirahoshi’s trusted companion and was with her in the tower.',
+      it: 'Megalo è il compagno fidato di Shirahoshi ed era con lei nella torre.',
     },
   },
   megaloMonkeyDLuffyRescuer: {
@@ -686,8 +688,8 @@ const links = {
     character: 'neptune',
     type: { en: 'King he advises', it: 'Re che consiglia' },
     summary: {
-      en: 'The minister advised Neptune and questioned the risks Otohime took by speaking directly to the public.',
-      it: 'Il ministro consigliava Nettuno e metteva in dubbio i rischi corsi da Otohime parlando direttamente alla popolazione.',
+      en: 'The minister advises Neptune and questioned the risks Otohime took by speaking directly to the public.',
+      it: 'Il ministro consiglia Nettuno e metteva in dubbio i rischi corsi da Otohime parlando direttamente alla popolazione.',
     },
   },
   ministerOfTheLeftOtohimeQueenHeServes: {
@@ -1326,6 +1328,16 @@ export const fishManIslandRelationships = {
         links.vanderDeckenIxShirahoshiTargetOfHisThreatsFormer,
         links.vanderDeckenIxHodyJonesAllyWhoBetraysHim,
         links.vanderDeckenIxWadatsumiSubordinateFormer,
+        links.vanderDeckenIxMonkeyDLuffyOpponentProtectingShirahoshi,
+      ],
+    },
+    {
+      episode: 790,
+      chapter: 785,
+      value: [
+        links.vanderDeckenIxShirahoshiTargetOfHisThreatsFormer,
+        links.vanderDeckenIxHodyJonesAllyWhoBetraysHim,
+        links.vanderDeckenIxWadatsumiSubordinateLeft,
         links.vanderDeckenIxMonkeyDLuffyOpponentProtectingShirahoshi,
       ],
     },

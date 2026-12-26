@@ -449,10 +449,7 @@ const links = {
   },
   queenKaidoFormer: {
     character: 'kaido',
-    type: {
-      en: 'Captain he fought under',
-      it: 'Capitano per cui ha combattuto',
-    },
+    type: { en: 'Captain', it: 'Capitano' },
     summary: {
       en: 'Queen fought for Kaido as one of his All-Stars.',
       it: 'Queen ha combattuto per Kaido come uno dei suoi All-Star.',
@@ -504,6 +501,14 @@ const links = {
     summary: {
       en: 'Toko attended Komurasaki as her kamuro.',
       it: 'O-Toko assisteva Komurasaki come sua kamuro.',
+    },
+  },
+  komuTokoClose: {
+    character: 'toko',
+    type: { en: 'Companion', it: 'Compagna' },
+    summary: {
+      en: 'Toko was her kamuro. The two left the Flower Capital together and remain close.',
+      it: 'O-Toko era la sua kamuro. Le due hanno lasciato insieme la Capitale fiorita e restano legate.',
     },
   },
   komuOrochi: {
@@ -571,6 +576,14 @@ const links = {
     summary: {
       en: 'Toko worked as Komurasaki’s kamuro and accompanied her procession.',
       it: 'O-Toko lavorava come kamuro di Komurasaki e ne accompagnava il corteo.',
+    },
+  },
+  tokoKomuClose: {
+    character: 'komurasaki',
+    type: { en: 'Companion', it: 'Compagna' },
+    summary: {
+      en: 'Toko was Komurasaki’s kamuro. The two left the Flower Capital together and remain close.',
+      it: 'O-Toko era la kamuro di Komurasaki. Le due hanno lasciato insieme la Capitale fiorita e restano legate.',
     },
   },
   tokoYasu: {
@@ -1964,6 +1977,11 @@ export const wanoRelationships = {
     {
       episode: 909,
       chapter: 919,
+      value: [links.kikuKin, links.kikuTsuru, links.kikuZoro],
+    },
+    {
+      episode: 910,
+      chapter: 920,
       value: [links.kikuKin, links.kikuTsuruFormer, links.kikuZoro],
     },
     {
@@ -2271,10 +2289,15 @@ export const wanoRelationships = {
       value: [links.komuTokoFormer, links.komuOrochi],
     },
     {
+      episode: 935,
+      chapter: 938,
+      value: [links.komuTokoClose, links.komuOrochi],
+    },
+    {
       episode: 936,
       chapter: 946,
       value: [
-        links.komuTokoFormer,
+        links.komuTokoClose,
         links.hiyoriMomo,
         links.hiyoriZoro,
         links.hiyoriKawa,
@@ -2285,7 +2308,7 @@ export const wanoRelationships = {
       episode: 976,
       chapter: 973,
       value: [
-        links.komuTokoFormer,
+        links.komuTokoClose,
         links.hiyoriDenjiro,
         links.hiyoriMomo,
         links.hiyoriKawa,
@@ -2296,7 +2319,7 @@ export const wanoRelationships = {
       episode: 1068,
       chapter: 1041,
       value: [
-        links.komuTokoFormer,
+        links.komuTokoClose,
         links.hiyoriDenjiro,
         links.hiyoriMomo,
         links.hiyoriKawa,
@@ -2313,7 +2336,7 @@ export const wanoRelationships = {
         links.hiyoriMomo,
         links.hiyoriZoro,
         links.hiyoriKawa,
-        links.komuTokoFormer,
+        links.komuTokoClose,
       ],
     },
     {
@@ -2324,7 +2347,7 @@ export const wanoRelationships = {
         links.hiyoriDenjiro,
         links.hiyoriKawa,
         links.hiyoriZoro,
-        links.komuTokoFormer,
+        links.komuTokoClose,
       ],
     },
     {
@@ -2342,15 +2365,16 @@ export const wanoRelationships = {
   'toko': [
     { episode: 921, chapter: 933, source: 'episode', value: [links.tokoKomu] },
     { episode: 928, chapter: 933, value: [links.tokoKomuFormer] },
+    { episode: 935, chapter: 938, value: [links.tokoKomuClose] },
     {
       episode: 939,
       chapter: 943,
-      value: [links.tokoYasu, links.tokoKomuFormer],
+      value: [links.tokoYasu, links.tokoKomuClose],
     },
     {
       episode: 1077,
       chapter: 1050,
-      value: [links.tokoYasuMemory, links.tokoKomuFormer],
+      value: [links.tokoYasuMemory, links.tokoKomuClose],
     },
   ],
   'kyoshiro': [
@@ -2872,8 +2896,8 @@ export const wanoRelationships = {
       value: [links.tsuruKiku, links.tsuruZoro, links.tsuruTama],
     },
     {
-      episode: 909,
-      chapter: 919,
+      episode: 910,
+      chapter: 920,
       value: [links.tsuruKikuFormer, links.tsuruZoro, links.tsuruTama],
     },
     {

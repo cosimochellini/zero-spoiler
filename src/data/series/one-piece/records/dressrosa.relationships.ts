@@ -1796,7 +1796,7 @@ const retained = {
   },
   leoKyrosFormer: {
     character: 'kyros',
-    type: { en: 'Former commander', it: 'Ex comandante' },
+    type: { en: 'Comrade in arms', it: 'Compagno d’armi' },
     summary: {
       en: 'Leo followed Kyros in the rebellion against Doflamingo.',
       it: 'Leo ha seguito Kyros nella ribellione contro Do Flamingo.',
