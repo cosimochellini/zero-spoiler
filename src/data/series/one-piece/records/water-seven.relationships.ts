@@ -2104,7 +2104,7 @@ export const waterSevenRelationships = {
       ],
     },
     {
-      episode: 1104,
+      episode: 1105,
       chapter: 1073,
       value: [
         retained.lucciLuffyDefeat,

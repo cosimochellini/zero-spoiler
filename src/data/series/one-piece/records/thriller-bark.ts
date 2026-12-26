@@ -473,10 +473,14 @@ export const thrillerBark: OnePieceSaga = {
         {
           episode: 797,
           chapter: 835,
-          factions: ['rolling-pirates', 'thriller-bark-victims-association'],
+          factions: [
+            'rolling-pirates',
+            'thriller-bark-victims-association',
+            'charlotte-family',
+          ],
           value: {
-            it: 'Pirati Rolling, figlia di Big Mom; Associazione vittime del furto d’ombra',
-            en: 'Rolling Pirates, daughter of Big Mom; Thriller Bark Victims’ Association',
+            it: 'Pirati Rolling, capitano; figlia di Big Mom, famiglia Charlotte; Associazione vittime del furto d’ombra',
+            en: 'Rolling Pirates, captain; Big Mom’s daughter, Charlotte family; Thriller Bark Victims’ Association',
           },
         },
       ],

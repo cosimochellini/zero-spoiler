@@ -853,8 +853,8 @@ const links = {
     character: 'lola',
     type: { en: 'Twin sister', it: 'Sorella gemella' },
     summary: {
-      en: 'Chiffon tells Nami that Lola is her twin and that she helped her leave Totto Land.',
-      it: 'Chiffon racconta a Nami che Laura è sua gemella e che l’ha aiutata a lasciare Totto Land.',
+      en: 'Chiffon is overjoyed to hear from Nami how Lola, her twin, is doing.',
+      it: 'Chiffon è felicissima quando Nami le racconta di Laura, la sua gemella.',
     },
   },
   'chiffonLinlin': {

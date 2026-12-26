@@ -31,6 +31,9 @@ export type OnePiecePlace = PlaceDossier<OnePieceVocabulary>
 /** A One Piece affiliation entry, its groups among One Piece's factions. */
 export type OnePieceAffiliation = Affiliation<OnePieceVocabulary>
 
+/** The groups an affiliation entry names. */
+export type OnePieceFactions = NonNullable<OnePieceAffiliation['factions']>
+
 /**
  * A One Piece record, drawn by one of its own drawings: `art` is the id of a
  * drawing filed in `../art`, a type derived from the drawings, so a record

@@ -291,8 +291,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'I Guardiani si ritirano', en: 'The Guardians fall back' },
         body: {
-          it: 'Nella Foresta della Balena [[monkey-d-luffy|Rufy]] si scontra con due mink che gli sbarrano la strada, e non sa che decine di altri lo hanno già circondato tra gli alberi. Sono i Guardiani, che hanno il compito di tenere gli intrusi fuori dalla foresta, e dalla cima di un albero li comanda Pedro, un mink giaguaro. Arrivano [[wanda|Wanda]] e [[carrot|Carrot]] a fermare lo scontro. Wanda si scusa con Pedro per l’intrusione e gli chiede di richiamare i suoi uomini. Pedro dà l’ordine, e i Guardiani spariscono tutti insieme. Rufy non si era accorto di nessuno di loro, e Wanda gli dice di ringraziare che non fosse una notte di luna.',
-          en: 'In the Whale Forest [[monkey-d-luffy|Luffy]] clashes with two minks who block his way, without knowing that dozens more have already surrounded him in the trees. They are the Guardians, whose job is to keep intruders out of the forest, and from a treetop Pedro, a jaguar mink, commands them. [[wanda|Wanda]] and [[carrot|Carrot]] ride in to stop the fight. Wanda apologises to Pedro for the intrusion and asks him to call his men back. Pedro gives the order, and the Guardians vanish all at once. Luffy had not sensed a single one of them, and Wanda tells him to be glad it was not a moonlit night.',
+          it: 'Nella Foresta della Balena [[monkey-d-luffy|Rufy]] si scontra con due mink che gli sbarrano la strada, e non sa che decine di altri lo hanno già circondato tra gli alberi. Sono i Guardiani, che hanno il compito di tenere gli intrusi fuori dalla foresta, e tra loro c’è Pedro, un mink giaguaro. Arrivano [[wanda|Wanda]] e [[carrot|Carrot]] a fermare lo scontro. Wanda chiede a Pedro di richiamare i Guardiani, e lui dà l’ordine di ritirarsi. Rufy non si era accorto di essere circondato.',
+          en: 'In the Whale Forest [[monkey-d-luffy|Luffy]] clashes with two minks who block his way, without knowing that dozens more have already surrounded him in the trees. They are the Guardians, whose job is to keep intruders out of the forest, and among them is Pedro, a jaguar mink. [[wanda|Wanda]] and [[carrot|Carrot]] ride in to stop the fight. Wanda asks Pedro to call the Guardians back, and he gives the order to retreat. Luffy had not noticed that he was surrounded.',
         },
       },
     },
@@ -778,7 +778,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Semla prima del digiuno', en: 'Semla before the fast' },
         body: {
-          it: 'Sessantatré anni fa, a Erbaf, arrivano al villaggio due giganti antichissimi: Jorl, detto Barba di Cascata, e [[jarul|Jarl]], Barba di Montagna, ex capitani dei Pirati Giganti Guerrieri ed eroi di tutti i giganti. Sono venuti a dividere la semla con i bambini della Casa delle Pecore prima del digiuno. A digiuno iniziato, [[charlotte-linlin|Linlin]] devasta il villaggio chiedendo a gran voce altra semla. Jorl la chiama un dio maligno nel corpo di una bambina e, mentre [[carmel|Carmel]] lo supplica di fermarsi, alza la spada contro di lei.',
+          it: 'Sessantatré anni fa, a Erbaf, arrivano al villaggio due giganti antichissimi: Jorl, detto Barba di Cascata, e [[jarul|Jarl]], Barba di Montagna, ex capitani dei Pirati Giganti Guerrieri ed eroi di tutti i giganti. Sono venuti a dividere la semla con i bambini della Casa delle Pecorelle prima del digiuno. A digiuno iniziato, [[charlotte-linlin|Linlin]] devasta il villaggio chiedendo a gran voce altra semla. Jorl la chiama un dio maligno nel corpo di una bambina e, mentre [[carmel|Carmel]] lo supplica di fermarsi, alza la spada contro di lei.',
           en: 'Sixty-three years ago on Elbaph, two ancient giants come into the village: Jorul, called Waterfall Beard, and [[jarul|Jarul]], Mountain Beard, former captains of the Giant Warrior Pirates and heroes to every giant. They have come to share semla with the children of the Sheep’s House before the fast. Once the fast is under way, [[charlotte-linlin|Linlin]] tears the village apart, screaming for more semla. Jorul calls her an evil god in a child’s body and, while [[carmel|Carmel]] begs him to stop, raises his sword against her.',
         },
       },
@@ -1623,7 +1623,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Rovente al tatto', en: 'Burning to the touch' },
         body: {
-          it: 'Oven è il quarto figlio della famiglia Charlotte e il ministro della doratura di Totto Land, e arriva al tea party di [[charlotte-linlin|Big Mom]] allo Whole Cake Chateau. È enorme, e porta un mantello arancione dal colletto alto, chiuso sul davanti da un grande fiocco giallo. Il calore viene dal suo stesso corpo: qualunque cosa tocchi diventa rovente.',
+          it: 'Oven è il quarto figlio della famiglia Charlotte e il ministro della tostatura di Totto Land, e arriva al tea party di [[charlotte-linlin|Big Mom]] allo Whole Cake Chateau. È enorme, e porta un mantello arancione dal colletto alto, chiuso sul davanti da un grande fiocco giallo. Il calore viene dal suo stesso corpo: qualunque cosa tocchi diventa rovente.',
           en: 'Oven is the fourth son of the Charlotte family and Totto Land’s minister of browning, and he comes to [[charlotte-linlin|Big Mom]]’s tea party at Whole Cake Chateau. He is huge, and wears a high-collared orange cape tied at the front with a big yellow bow. The heat comes from his own body: whatever he touches turns burning hot.',
         },
       },
@@ -1702,7 +1702,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Il genio', en: 'The genie' },
         body: {
-          it: 'Daifuku è il terzo figlio della famiglia Charlotte e il ministro dei fagioli di Totto Land, e arriva al tea party di [[charlotte-linlin|Big Mom]] allo Whole Cake Chateau. È altissimo e massiccio, con la testa rasata, dei baffetti e una lampada da genio sulla fibbia della cintura. Quando lo chiama, dal suo corpo esce un genio gigantesco che fa quello che lui vuole.',
+          it: 'Daifuku è il terzo figlio della famiglia Charlotte e il ministro dei fagiolini di Totto Land, e arriva al tea party di [[charlotte-linlin|Big Mom]] allo Whole Cake Chateau. È altissimo e massiccio, con la testa rasata, dei baffetti e una lampada da genio sulla fibbia della cintura. Quando lo chiama, dal suo corpo esce un genio gigantesco che fa quello che lui vuole.',
           en: 'Daifuku is the third son of the Charlotte family and Totto Land’s minister of beans, and he comes to [[charlotte-linlin|Big Mom]]’s tea party at Whole Cake Chateau. He is very tall and broad, with a shaved head, a small moustache and a genie’s lamp on his belt buckle. When he calls on it, a giant genie comes out of his body and does what he wants done.',
         },
       },

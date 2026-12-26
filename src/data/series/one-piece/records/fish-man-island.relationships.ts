@@ -610,6 +610,14 @@ const links = {
       it: 'Bege spara a Pekoms quando lui rifiuta di eseguire la missione contro i Cappello di Paglia come previsto.',
     },
   },
+  pekomsPedroOldShipmate: {
+    character: 'pedro',
+    type: { en: 'Old shipmate', it: 'Vecchio compagno di viaggio' },
+    summary: {
+      en: 'Pekoms once sailed with Pedro as a pirate, looking for Poneglyphs.',
+      it: 'Pekoms un tempo navigava con Pedro come pirata, alla ricerca dei Poneglyph.',
+    },
+  },
   pekomsPedroFormerCaptain: {
     character: 'pedro',
     type: { en: 'Former captain', it: 'Ex capitano' },
@@ -2011,7 +2019,7 @@ export const fishManIslandRelationships = {
         links.pekomsBaronTamagoPartnerCollectingTribute,
         links.pekomsMonkeyDLuffySaviourOfHisHomeland,
         links.pekomsCaponeBegeCrewmateWhoShootsHim,
-        links.pekomsPedroFormerCaptain,
+        links.pekomsPedroOldShipmate,
         links.pekomsCharlotteLinlinCaptain,
       ],
     },
@@ -2021,14 +2029,26 @@ export const fishManIslandRelationships = {
       value: [
         links.pekomsBaronTamagoPartnerCollectingTribute,
         links.pekomsMonkeyDLuffySaviourOfHisHomeland,
-        links.pekomsCaponeBegeAttackerHeRefusesToJoin,
-        links.pekomsPedroFormerCaptain,
+        links.pekomsCaponeBegeCrewmateWhoShootsHim,
+        links.pekomsPedroOldShipmate,
         links.pekomsCharlotteLinlinCaptain,
       ],
     },
     {
       episode: 824,
       chapter: 856,
+      value: [
+        links.pekomsBaronTamagoPartnerCollectingTribute,
+        links.pekomsJinbeRescuer,
+        links.pekomsCaponeBegeCrewmateWhoShootsHim,
+        links.pekomsPedroFormerCaptain,
+        links.pekomsCharlotteLinlinCaptain,
+      ],
+    },
+    // Jinbe tells the crew what Bege had asked of him.
+    {
+      episode: 826,
+      chapter: 857,
       value: [
         links.pekomsBaronTamagoPartnerCollectingTribute,
         links.pekomsJinbeRescuer,
