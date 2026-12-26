@@ -532,17 +532,11 @@ export const alabasta: OnePieceSaga = {
       kind: 'arc',
       revealedAtEpisode: 92,
       revealedAtChapter: 155,
-      name: { it: 'Saga di Alabasta', en: 'Alabasta Saga' },
-      // The kingdom, named when Vivi is unmasked at Whisky Peak.
-      shortNames: {
-        add: [
-          {
-            episode: 65,
-            chapter: 110,
-            name: { it: 'Alabasta', en: 'Alabasta' },
-          },
-        ],
-      },
+      name: ALABASTA,
+      // The kingdom, named when Vivi is unmasked at Whisky Peak. The gated
+      // name repeats it to hold the chapter too, which `nameSaidAt` does not.
+      nameSaidAt: 65,
+      shortNames: { add: [{ episode: 65, chapter: 110, name: ALABASTA }] },
       summary: {
         it: 'Un regno del deserto sull’orlo della guerra civile, e la prima volta che la ciurma si oppone a un’organizzazione invece che a un pirata.',
         en: 'A desert kingdom on the edge of civil war, and the first time the crew stands against an organisation rather than a pirate.',

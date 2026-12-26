@@ -270,6 +270,35 @@ describe('an arc page', () => {
     },
   )
 
+  it.each([
+    { id: 'alabasta', name: 'Alabasta', gate: 92 },
+    { id: 'skypiea', name: 'Skypiea', gate: 153 },
+    { id: 'water-seven-arc', name: 'Water Seven', gate: 229 },
+  ])(
+    'names $id apart from the saga that holds it (#2070)',
+    ({ gate, id, name }) => {
+      const pageIn = (locale: Locale, point: number): unknown => {
+        const page = arcPage(id, readerFor(ONE_PIECE, episode(point), locale))
+        const slot = page?.detail.slot
+        return slot?.open === true ?
+            [slot.record.name, slot.record.saga, page?.head.title]
+          : null
+      }
+
+      expect(pageIn('en', gate)).toStrictEqual([
+        name,
+        `${name} Saga`,
+        `${name} | Arcs | One Piece | Zero Spoiler`,
+      ])
+      expect(pageIn('it', gate)).toStrictEqual([
+        name,
+        `Saga di ${name}`,
+        `${name} | Saghe | One Piece | Zero Spoiler`,
+      ])
+      expect(pageIn('en', gate - 1)).toBeNull()
+    },
+  )
+
   it('names the index in its title, as One Piece words it (#2000)', () => {
     expect(eniesTitleIn('en')).toBe(
       'Enies Lobby | Arcs | One Piece | Zero Spoiler',

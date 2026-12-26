@@ -267,7 +267,7 @@ describe('CharacterGrid', () => {
     // link, no drawing, and one block that says how many and from when.
     const covered = shelf(/Arc under fog/u)
 
-    expect(screen.queryByText('Alabasta Saga')).not.toBeInTheDocument()
+    expect(screen.queryByText(/Alabasta/u)).not.toBeInTheDocument()
     expect(within(covered).queryByRole('link')).not.toBeInTheDocument()
     expect(covered.querySelectorAll('path')).toHaveLength(0)
     expect(within(covered).getByText(ONE_AT_130)).toBeVisible()
