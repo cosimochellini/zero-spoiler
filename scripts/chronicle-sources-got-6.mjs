@@ -367,7 +367,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     // Dorne and the Reach (#1980).
     '60:344': {
       source: EPISODE_60,
-      note: 'Show: the Water Gardens synopsis (GOT610): Olenna in mourning, the Sand Snakes silenced, the call to work together against Cersei, Olenna’s distrust over the deaths of Doran and Trystane, her house’s lost future, survival refused, justice and vengeance, Varys with fire and blood. The episode lists The Princess in the Tower (266), but Olenna’s alliance step sits at 60 / 344, after her step at 57 / 344, so 344 orders it.',
+      note: 'Show: the Water Gardens synopsis (GOT610): Olenna in mourning, her distrust over the deaths of Doran and Trystane as the scene opens, the Sand Snakes silenced, the call to work together against Cersei, her house’s lost future, survival refused, justice and vengeance, Varys with fire and blood. The episode lists The Princess in the Tower (266), but Olenna’s alliance step sits at 60 / 344, after her step at 57 / 344, so 344 orders it.',
     },
   },
   'qyburn': {
@@ -1603,7 +1603,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '51:310': {
       source: DORNE6_310,
-      note: 'Books: The Watcher (site 310), cached synopsis and the Areo Hotah page, citing Chapter 38: Areo at the feast, the skull, Balon judged a harder foe than Arys and the thought of a fight, Oberyn’s daughters and the toast, Areo present in the solar, the story Myrcella is to tell Balon. The Red Woman (51) is the first season-6 episode to list The Watcher, and every record the story links is open there, so it orders it.',
+      note: 'Books: The Watcher (site 310), cached synopsis and the Areo Hotah page, citing Chapter 38: Areo at the feast, the skull, Balon judged a harder foe than Arys and the thought of a fight, Oberyn’s daughters and the toast to Tommen, Areo present in the solar, the story Myrcella is to tell Balon. The Red Woman (51) is the first season-6 episode to list The Watcher, and every record the story links is open there, so it orders it.',
     },
   },
   'ellaria-sand': {
@@ -1613,7 +1613,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '60:344': {
       source: EPISODE_60,
-      note: 'Show: the Water Gardens synopsis (GOT610): Olenna in mourning, the Sand Snakes silenced, the call to work together against Cersei, Olenna’s distrust over the deaths of Doran and Trystane, her house’s lost future, survival refused, justice and vengeance, Varys stepping out with fire and blood. The episode lists The Princess in the Tower (266), but Ellaria’s show stories and her alliance step sit at 344, so 344 orders it, as that step of 60 / 344 does.',
+      note: 'Show: the Water Gardens synopsis (GOT610): Olenna in mourning, her distrust over the deaths of Doran and Trystane as the scene opens, the Sand Snakes silenced, the call to work together against Cersei, her house’s lost future, survival refused, justice and vengeance, Varys stepping out with fire and blood. The episode lists The Princess in the Tower (266), but Ellaria’s show stories and her alliance step sit at 344, so 344 orders it, as that step of 60 / 344 does.',
     },
     '51:310': {
       source: DORNE6_310,
@@ -1633,7 +1633,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '60:344': {
       source: EPISODE_60,
-      note: 'Show: the Water Gardens synopsis (GOT610): Olenna in mourning, the Sand Snakes silenced, Ellaria’s call to work together against Cersei, survival refused, justice and vengeance, Varys with fire and blood. The episode lists The Princess in the Tower (266), but Obara’s show stories from 51 and her alliance step sit at 344, so 344 orders it, as that step of 60 / 344 does.',
+      note: 'Show: the Water Gardens synopsis (GOT610): Olenna in mourning, Obara’s line that each side needs the other and Olenna’s mockery of her name and looks, the other Sand Snakes silenced, Ellaria’s call to work together against Cersei, survival refused, justice and vengeance, Varys with fire and blood. The episode lists The Princess in the Tower (266), but Obara’s show stories from 51 and her alliance step sit at 344, so 344 orders it, as that step of 60 / 344 does.',
     },
     '51:chapter': {
       source: DORNE6_310,
@@ -1667,7 +1667,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
   'arianne-martell': {
     '51:310': {
       source: DORNE6_310,
-      note: 'Books: The Watcher (site 310), cached synopsis and the Arianne Martell, Obara Sand and Tyene Sand pages, citing Chapter 38: Arianne freed and aware of the plans, her seat at Doran’s right, the skull, the solar, Myrcella’s story for Balon, Obara and High Hermitage, Cersei’s plot against Doran’s son. The Red Woman (51) is the first season-6 episode to list The Watcher, and every record the story links is open there, so it orders it. Arianne’s brother is not named, as his record is the show’s alone.',
+      note: 'Books: The Watcher (site 310), cached synopsis and the Arianne Martell, Obara Sand and Tyene Sand pages, citing Chapter 38: Arianne freed and aware of the plans, her seat at Doran’s right, the skull, her flirting with Balon, harder to sway than Arys, the solar, the story she has persuaded Myrcella to tell Balon, Obara and High Hermitage, Cersei’s plot against Doran’s son. The Red Woman (51) is the first season-6 episode to list The Watcher, and every record the story links is open there, so it orders it. Arianne’s brother is not named, as his record is the show’s alone.',
     },
   },
   'nymeria-sand': {
