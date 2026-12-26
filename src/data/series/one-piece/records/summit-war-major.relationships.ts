@@ -1319,8 +1319,8 @@ export const majorRelationships = {
       ],
     },
     {
-      episode: 1085,
-      chapter: 1057,
+      episode: 1083,
+      chapter: 1056,
       value: [
         links.lawRosinante,
         links.lawLuffyFormer,

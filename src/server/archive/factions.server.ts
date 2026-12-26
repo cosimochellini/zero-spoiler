@@ -160,9 +160,10 @@ export function factionLinks(
  *   hold a seat of it, by their own page's rule (`seatsHeldBy`: a body that
  *   has ended seats no one).
  * - Former: neither any more, or dead. `presumed-dead` moves nobody, and a
- *   later status that is not `deceased` moves them back. So does an entry
- *   that tells they had already left it (`formerFactions`), from its own gate
- *   on, until one tags the faction: before it they are in no list, and never
+ *   later status that is not `deceased` moves them back. Former too:
+ *   whoever an entry tells had already left it (`formerFactions`), from that
+ *   entry's gate on. A tag or a seat of the faction makes them current again
+ *   for as long as it lasts. Before the gate they are in no list, and never
  *   covered, whichever gate it is.
  * - Covered: a character not reached yet, only where the membership opens
  *   with the character's own record. One who joins, or is revealed, later is

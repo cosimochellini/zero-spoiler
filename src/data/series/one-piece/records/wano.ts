@@ -1940,10 +1940,24 @@ export const wano: OnePieceSaga = {
     },
     'izo': {
       relationships: wanoRelationships.izo,
-      role: {
-        it: 'Pirata di Barbabianca nato a Wano',
-        en: 'Whitebeard Pirate from Wano',
-      },
+      role: [
+        {
+          episode: 970,
+          chapter: 971,
+          value: {
+            it: 'Pirata di Barbabianca nato a Wano',
+            en: 'Whitebeard Pirate from Wano',
+          },
+        },
+        {
+          episode: 992,
+          chapter: 984,
+          value: {
+            it: 'Al servizio della famiglia Kozuki',
+            en: 'Retainer of the Kozuki family',
+          },
+        },
+      ],
       log: {
         it: 'Da bambino balla per strada per qualche moneta, finché Oden non gli dà da mangiare e lui si unisce agli uomini che lo seguono. Più tardi, quando Oden sgattaiola via di notte dietro alla nave di Barbabianca, Izo gli corre dietro per riportarlo a casa e finisce a bordo anche lui. Da allora naviga con la ciurma di Barbabianca, e quando nasce Momonosuke insiste perché Oden torni a casa per il bene della sua famiglia. Quando Oden parte con Roger, Izo resta sulla nave di Barbabianca, perché, dice Oden, ormai è affiatato con la ciurma.',
         en: 'As a child he dances in the streets for a few coins, until Oden feeds him and he joins the men who follow him. Later, when Oden slips out at night after Whitebeard’s ship, Izo goes after him to bring him back and ends up on board himself. From then on he sails with Whitebeard’s crew, and after Momonosuke is born he urges Oden to go home for his family’s sake. When Oden leaves with Roger, Izo stays on Whitebeard’s ship, because, Oden says, he has meshed with the crew.',
@@ -1968,15 +1982,21 @@ export const wano: OnePieceSaga = {
         },
         // He goes back to Wano to fight for the family. Dead before the alliance
         // ends.
-        inAlliance({
-          episode: 992,
-          chapter: 984,
-          factions: ['kozuki-family'],
-          value: {
-            it: 'Al servizio della famiglia Kozuki; un tempo dei Pirati di Barbabianca',
-            en: 'Retainer of the Kozuki family; once of the Whitebeard Pirates',
+        inAlliance(
+          {
+            episode: 992,
+            chapter: 984,
+            factions: ['kozuki-family'],
+            value: {
+              it: 'Al servizio della famiglia Kozuki',
+              en: 'Retainer of the Kozuki family',
+            },
           },
-        }),
+          {
+            it: 'un tempo dei Pirati di Barbabianca',
+            en: 'once of the Whitebeard Pirates',
+          },
+        ),
       ],
       origin: [{ episode: 970, value: WANO }],
     },

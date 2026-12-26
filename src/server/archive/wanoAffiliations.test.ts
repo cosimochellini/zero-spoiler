@@ -1034,6 +1034,25 @@ const TIMELINES: LineTimeline[] = [
   ],
   [
     'izo',
+    'role',
+    [
+      [
+        970,
+        971,
+        'Pirata di Barbabianca nato a Wano',
+        'Whitebeard Pirate from Wano',
+      ],
+      // Dead at 1068 / 1052, he keeps it.
+      [
+        992,
+        984,
+        'Al servizio della famiglia Kozuki',
+        'Retainer of the Kozuki family',
+      ],
+    ],
+  ],
+  [
+    'izo',
     'affiliation',
     [
       [
@@ -1045,8 +1064,8 @@ const TIMELINES: LineTimeline[] = [
       [
         992,
         984,
-        'Al servizio della famiglia Kozuki; un tempo dei Pirati di Barbabianca; Alleanza ninja-pirati-visoni-samurai',
-        'Retainer of the Kozuki family; once of the Whitebeard Pirates; Ninja-Pirate-Mink-Samurai Alliance',
+        'Al servizio della famiglia Kozuki; Alleanza ninja-pirati-visoni-samurai; un tempo dei Pirati di Barbabianca',
+        'Retainer of the Kozuki family; Ninja-Pirate-Mink-Samurai Alliance; once of the Whitebeard Pirates',
       ],
     ],
   ],

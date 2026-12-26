@@ -779,8 +779,9 @@ the Warlords' page does not count him. None of the three gives anyone away.
 
 ### Lists that misled, settled (#2008)
 
-- **Donquixote Pirates**: closed at 736 / 793. Chapter 793 and episode 736 tell
-  the defeat and the arrests; only the crew's page dates the disbanding, there
+- **Donquixote Pirates**: closed at 736 / 793. Chapter 792 and episode 735 tell
+  the arrests, 793 and 736 what follows them; only the crew's page dates the
+  disbanding, at 736 / 793
   ([Donquixote Pirates](https://onepiece.fandom.com/index.php?oldid=2132211)).
   Doflamingo, his officers, Buffalo, Kyuin and Bellamy are former members from
   there, and their roles say so. #2016 had kept them.

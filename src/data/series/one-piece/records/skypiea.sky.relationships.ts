@@ -560,6 +560,14 @@ const retained = {
       it: 'Gedatsu serve Ener e combatte gli intrusi a Upper Yard.',
     },
   },
+  gedatsuEnelFormer: {
+    character: 'enel',
+    type: { en: 'Ruler he served', it: 'Governante che serviva' },
+    summary: {
+      en: 'Gedatsu served Enel and fought the intruders on Upper Yard.',
+      it: 'Gedatsu serviva Ener e ha combattuto gli intrusi a Upper Yard.',
+    },
+  },
   ohmEnel: {
     character: 'enel',
     type: { en: 'Ruler he serves', it: 'Governante che serve' },
@@ -1245,6 +1253,11 @@ export const skyRelationships = {
       episode: 172,
       chapter: 263,
       value: [retained.gedatsuChopper, retained.gedatsuEnel],
+    },
+    {
+      episode: 173,
+      chapter: 264,
+      value: [retained.gedatsuChopper, retained.gedatsuEnelFormer],
     },
   ],
   'ohm': [
