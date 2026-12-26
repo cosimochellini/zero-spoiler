@@ -748,6 +748,17 @@ const retained = {
       it: 'Lucci viaggia con Stussy e Kaku nella missione per eliminare Vegapunk.',
     },
   },
+  lucciStussyTurns: {
+    character: 'stussy',
+    type: {
+      en: 'Former colleague who turns on him',
+      it: 'Ex collega che gli si rivolta contro',
+    },
+    summary: {
+      en: 'Stussy puts Kaku to sleep and turns on Lucci.',
+      it: 'Stussy addormenta Kaku e si rivolta contro Lucci.',
+    },
+  },
   lucciStussyBetrayal: {
     character: 'stussy',
     type: { en: 'Colleague who betrays him', it: 'Collega che lo tradisce' },
@@ -2099,6 +2110,17 @@ export const waterSevenRelationships = {
         retained.lucciLuffyDefeat,
         retained.lucciKakuAgent,
         retained.lucciStussy,
+        retained.lucciSpandamSubordinate,
+        retained.lucciHattori,
+      ],
+    },
+    {
+      episode: 1104,
+      chapter: 1072,
+      value: [
+        retained.lucciLuffyDefeat,
+        retained.lucciKakuAgent,
+        retained.lucciStussyTurns,
         retained.lucciSpandamSubordinate,
         retained.lucciHattori,
       ],

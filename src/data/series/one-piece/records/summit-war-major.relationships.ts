@@ -722,6 +722,17 @@ const links = {
       it: 'Bege è al servizio di Big Mom e ne esegue gli ordini.',
     },
   },
+  begeBigMomPlot: {
+    character: 'charlotte-linlin',
+    type: {
+      en: 'Leader he plots against',
+      it: 'Comandante contro cui complotta',
+    },
+    summary: {
+      en: 'Bege is plotting against Big Mom while he serves in her crew.',
+      it: 'Bege complotta contro Big Mom mentre è al suo servizio.',
+    },
+  },
   begeBigMom: {
     character: 'charlotte-linlin',
     type: {
@@ -1693,6 +1704,17 @@ export const majorRelationships = {
       value: [
         links.begeChiffonEarly,
         links.begeBigMomLeader,
+        links.begeSanji,
+        links.begePekoms,
+      ],
+    },
+    // Jinbe tells of the plot: chapter 857 has no more than that.
+    {
+      episode: 826,
+      chapter: 857,
+      value: [
+        links.begeChiffonEarly,
+        links.begeBigMomPlot,
         links.begeSanji,
         links.begePekoms,
       ],

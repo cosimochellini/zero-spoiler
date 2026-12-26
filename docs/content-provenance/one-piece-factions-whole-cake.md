@@ -285,7 +285,11 @@ groups filed before list only whom this issue adds.
   ([Chapter 1073](https://onepiece.fandom.com/index.php?oldid=2123789),
   [Episode 1105](https://onepiece.fandom.com/index.php?oldid=2123923)).
 - **Zeus** serves Big Mom, then Nami from 865 / 903, then Big Mom again from 998
-  / 988 until she casts him off (1033 / 1013).
+  / 988 until she casts him off (1033 / 1013). He is in the Clima-Tact from 1037
+  / 1016 ([Chapter 1016](https://onepiece.fandom.com/index.php?oldid=2025318),
+  [Episode 1037](https://onepiece.fandom.com/index.php?oldid=2123906)) and
+  Nami's partner from 1040 / 1018. His role, his line and both his cards turn at
+  these pairs.
   [Chapter 890](https://onepiece.fandom.com/index.php?oldid=2123836) ends before
   his answer, which
   [Episode 865](https://onepiece.fandom.com/index.php?oldid=1983720) gives;
@@ -429,7 +433,16 @@ repeats both.
 
 - **Bege's plot** opened 31 episodes and 23 chapters early, in Pekoms's card.
   The card of 826 / 857 has it now; the earlier ones say what Bege does to him.
-- **Stussy's side** opened an episode early, in Lucci's card.
+- **Stussy's side** opened an episode early, in Lucci's card. A step before it,
+  at 1104 / 1072, she and he were still colleagues on their cards about each
+  other, while she had left Cipher Pol in her line.
+- **Bege** still carried out Big Mom's orders on his card at 826 / 857, where
+  his plot is told
+  ([Chapter 857](https://onepiece.fandom.com/index.php?oldid=1947676),
+  [Episode 826](https://onepiece.fandom.com/index.php?oldid=2142472)), and
+  **Pekoms** still served her at 871 / 896, where he helps Luffy escape
+  ([Chapter 896](https://onepiece.fandom.com/index.php?oldid=1947721),
+  [Episode 871](https://onepiece.fandom.com/index.php?oldid=1976314)).
 - **The Nox name** opened 26 episodes early, in Pekoms's card about Pedro, whose
   type also called him a captain.
   [Chapter 849](https://onepiece.fandom.com/index.php?oldid=1947667) names the
@@ -440,8 +453,8 @@ repeats both.
   [Episode 765](https://onepiece.fandom.com/index.php?oldid=2021387)).
 - **Zeus** was called a Straw Hat from 865 / 890. The crew's page never names
   him. Nami's servant opens at 865 / 903 now, Big Mom's homie again at 998
-  / 988. His cards follow: one on Nami, whom he attacks at 998 / 988, and their
-  partnership on both pages at 1040 / 1018, where Nami offers it
+  / 988. His cards on her and on Big Mom turn with his role; their partnership
+  is on both pages at 1040 / 1018, where Nami offers it
   ([Chapter 1018](https://onepiece.fandom.com/index.php?oldid=2101492),
   [Episode 1040](https://onepiece.fandom.com/index.php?oldid=2118866)).
 - **The minks' cards on their dukes** went on in the present tense after 1083
@@ -461,51 +474,59 @@ repeats both.
 
 ### Timing changes for today's readers
 
-| Entry                                                       | Old gate                | New gate                       |
-| ----------------------------------------------------------- | ----------------------- | ------------------------------ |
-| Pekoms's card, Bege's plot                                  | 795 / 834               | 826 / 857                      |
-| Lucci's card, Stussy on Vegapunk's side                     | 1104 / 1073             | 1105 / 1073                    |
-| Pedro and the Nox Pirates, on Pekoms's card                 | 790 / 831               | 816 / 850                      |
-| Pedro and the Nox Pirates, in his line                      | never                   | 816 / 849                      |
-| Pekoms's card about Pedro, of the type "former captain"     | 790 / 831               | 816 / 850                      |
-| Zeus, Nami's servant, in his role and line                  | 865 / 890               | 865 / 903                      |
-| Zeus, Big Mom's again, in his role and line                 | 994 / 985               | 998 / 988                      |
-| Zeus's card about Nami, whom he attacks                     | never                   | 998 / 988                      |
-| Zeus's card about Big Mom, as his former mistress           | never                   | 878 / 903, to 998 / 988        |
-| Zeus and Nami, partners, on the cards of both               | 1038 / 1016             | 1040 / 1018                    |
-| Wanda's and Shishilian's cards about Inuarashi, in the past | never                   | 1083 / 1056                    |
-| Pedro, captain, in his role and line                        | 757 / 810               | 765 / 814                      |
-| Carrot, the Mokomo Dukedom in her line                      | 758 / 809               | 753 / 807                      |
-| Wanda, the Mokomo Dukedom                                   | role and log, 754 / 806 | line, 754 / 807                |
-| Bepo, the Mokomo Dukedom in his origin                      | 754 / 805               | never                          |
-| Stussy's epithet                                            | 830 / 867               | 830 / 860                      |
-| Jack's bounty and fruit                                     | 759 / 813               | 759 / 812                      |
-| Amande, on the Big Mom Pirates' page                        | 849 / 877               | 809 / 845                      |
-| Sanji, the Vinsmoke family in his line                      | never                   | 763 / 812, past from 804 / 841 |
-| The dukes, their Musketeers and Guardians                   | never                   | 758 / 808, 761 / 813           |
-| Big Mom, the Charlotte family in her line                   | never                   | 786 / 831                      |
-| Big Mom, the Sheep's House in her line                      | never                   | 836 / 866                      |
-| Her children, the Charlotte family in their lines           | never                   | their record's gate            |
-| Amande, the same                                            | never                   | 859 / 885                      |
-| Judge and his children, the Vinsmoke family in their lines  | never                   | their record's gate            |
-| Chiffon, the family as past                                 | never                   | 827 / 858                      |
-| Stussy, Morgans and Lu Feld, Emperors of the Underworld     | never                   | 830 / 861                      |
-| Stussy, Vegapunk's ally in her line                         | never                   | 1105 / 1073                    |
-| Miss Buckin, once of MADS, in her line                      | never                   | 1105 / 1073                    |
-| Carrot, once of the Musketeers                              | never                   | 1083 / 1056                    |
+| Entry                                                                 | Old gate                | New gate                         |
+| --------------------------------------------------------------------- | ----------------------- | -------------------------------- |
+| Pekoms's card, Bege's plot                                            | 795 / 834               | 826 / 857                        |
+| Lucci's card, Stussy on Vegapunk's side                               | 1104 / 1073             | 1105 / 1073                      |
+| Pedro and the Nox Pirates, on Pekoms's card                           | 790 / 831               | 816 / 850                        |
+| Pedro and the Nox Pirates, in his line                                | never                   | 816 / 849                        |
+| Pekoms's card about Pedro, of the type "former captain"               | 790 / 831               | 816 / 850                        |
+| Zeus, Nami's servant, in his role and line                            | 865 / 890               | 865 / 903                        |
+| Zeus, Big Mom's again, in his role and line                           | 994 / 985               | 998 / 988                        |
+| Zeus's card about Nami, whom he serves                                | 878 / 903               | 865 / 903                        |
+| Zeus's card about Nami, whom he attacks                               | never                   | 998 / 988, past from 1033 / 1013 |
+| Zeus's card about Big Mom, as his former mistress                     | never                   | 865 / 903, to 998 / 988          |
+| Zeus's card about Big Mom, who discards him                           | 1034 / 1013             | 1033 / 1013; Hera at 1037 / 1016 |
+| Zeus in the Clima-Tact, in his role, his line and his card about Nami | never                   | 1037 / 1016                      |
+| Bege's card about Big Mom, against whom he plots                      | 827 / 858               | 826 / 857                        |
+| Pekoms's card about Big Mom, whom he defies                           | never                   | 871 / 896, to 872 / 897          |
+| Stussy's and Lucci's cards about each other, as former colleagues     | 1105 / 1073             | 1104 / 1072                      |
+| Zeus and Nami, partners, on the cards of both                         | 1038 / 1016             | 1040 / 1018                      |
+| Wanda's and Shishilian's cards about Inuarashi, in the past           | never                   | 1083 / 1056                      |
+| Pedro, captain, in his role and line                                  | 757 / 810               | 765 / 814                        |
+| Carrot, the Mokomo Dukedom in her line                                | 758 / 809               | 753 / 807                        |
+| Wanda, the Mokomo Dukedom                                             | role and log, 754 / 806 | line, 754 / 807                  |
+| Bepo, the Mokomo Dukedom in his origin                                | 754 / 805               | never                            |
+| Stussy's epithet                                                      | 830 / 867               | 830 / 860                        |
+| Jack's bounty and fruit                                               | 759 / 813               | 759 / 812                        |
+| Amande, on the Big Mom Pirates' page                                  | 849 / 877               | 809 / 845                        |
+| Sanji, the Vinsmoke family in his line                                | never                   | 763 / 812, past from 804 / 841   |
+| The dukes, their Musketeers and Guardians                             | never                   | 758 / 808, 761 / 813             |
+| Big Mom, the Charlotte family in her line                             | never                   | 786 / 831                        |
+| Big Mom, the Sheep's House in her line                                | never                   | 836 / 866                        |
+| Her children, the Charlotte family in their lines                     | never                   | their record's gate              |
+| Amande, the same                                                      | never                   | 859 / 885                        |
+| Judge and his children, the Vinsmoke family in their lines            | never                   | their record's gate              |
+| Chiffon, the family as past                                           | never                   | 827 / 858                        |
+| Stussy, Morgans and Lu Feld, Emperors of the Underworld               | never                   | 830 / 861                        |
+| Stussy, Vegapunk's ally in her line                                   | never                   | 1105 / 1073                      |
+| Miss Buckin, once of MADS, in her line                                | never                   | 1105 / 1073                      |
+| Carrot, once of the Musketeers                                        | never                   | 1083 / 1056                      |
 
 ### The fruit album
 
 The album is live and files a fruit under every group its eater is tagged with.
-Every eater was compared at every bookmark, before and after: no fruit leaves a
-group.
+Every fruit was compared at every bookmark, before and after. Two leave
+"Independent", which the page has as a group of its own: Bird-Bird, Model:
+Albatross from 830 / 867, its own gate, and Soul-Soul from 838 / 868, where it
+stood through Carmel. No fruit leaves another group.
 
 | Fruit, of                                                                                               | Also under                 | From                                 |
 | ------------------------------------------------------------------------------------------------------- | -------------------------- | ------------------------------------ |
 | Memo-Memo, Lick-Lick, Bis-Bis, Mirror-Mirror, Mochi-Mochi, Wring-Wring, Heat-Heat, Puff-Puff, Book-Book | Charlotte family           | the fruit's own gate                 |
 | Soul-Soul, Big Mom                                                                                      | Charlotte family           | 796 / 837                            |
 | Soul-Soul, Big Mom, then Carmel                                                                         | Sheep's House              | 836 / 866 alone, then from 838 / 868 |
-| Bird-Bird, Model: Albatross, Morgans                                                                    | Emperors of the Underworld | 830 / 861                            |
+| Bird-Bird, Model: Albatross, Morgans                                                                    | Emperors of the Underworld | 830 / 867, its own gate              |
 
 ### What opens earlier
 

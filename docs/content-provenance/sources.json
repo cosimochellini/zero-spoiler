@@ -15162,6 +15162,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2097340",
       "contentSha256": "671e5121ec9c20ad7daec300776749ce6380b31519d9e66eeb65143712765996"
     },
+    "en-Episode_826.r2142472.json": {
+      "locale": "en",
+      "title": "Episode 826",
+      "revision": 2142472,
+      "revisionDate": "2026-12-25T04:15:05Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_826",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2142472",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2142472",
+      "contentSha256": "bb42b7c7b366e2c911798e57c107a869b43a7e78c38a95742f2a01916dcf391a"
+    },
     "en-Episode_827-821.json": {
       "locale": "en",
       "title": "Episode 827",

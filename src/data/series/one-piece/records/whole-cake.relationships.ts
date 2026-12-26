@@ -1743,6 +1743,14 @@ const links = {
       it: 'Stussy morde Kaku e lo addormenta, rivoltandosi contro i compagni della CP0.',
     },
   },
+  'stussyLucciTurns': {
+    character: 'rob-lucci',
+    type: { en: 'Former CP0 colleague', it: 'Ex collega della CP0' },
+    summary: {
+      en: 'Stussy comes to Egghead with Lucci, then turns against CP0.',
+      it: 'Stussy arriva a Egghead con Lucci, poi si rivolta contro la CP0.',
+    },
+  },
   'stussyLucciBetray': {
     character: 'rob-lucci',
     type: { en: 'Colleague she incapacitates', it: 'Collega che neutralizza' },
@@ -1864,6 +1872,14 @@ const links = {
       it: 'Nami attira Zeus lontano da Big Mom dandogli da mangiare nuvole temporalesche.',
     },
   },
+  'zeusNamiAgrees': {
+    character: 'nami',
+    type: { en: 'Mistress', it: 'Padrona' },
+    summary: {
+      en: 'Zeus agrees to serve Nami.',
+      it: 'Zeus accetta di servire Nami.',
+    },
+  },
   'zeusNamiServant': {
     character: 'nami',
     type: { en: 'Mistress', it: 'Padrona' },
@@ -1878,6 +1894,33 @@ const links = {
     summary: {
       en: 'Back under Big Mom’s control, Zeus attacks Nami.',
       it: 'Tornato sotto il controllo di Big Mom, Zeus attacca Nami.',
+    },
+  },
+  'zeusNamiAttackedBefore': {
+    character: 'nami',
+    type: { en: 'Former mistress', it: 'Ex padrona' },
+    summary: {
+      en: 'Zeus attacked Nami while he was back under Big Mom’s control.',
+      it: 'Zeus ha attaccato Nami quando era tornato sotto il controllo di Big Mom.',
+    },
+  },
+  'zeusNamiClimaTact': {
+    character: 'nami',
+    type: {
+      en: 'Owner of the weapon he lives in',
+      it: 'Proprietaria dell’arma in cui vive',
+    },
+    summary: {
+      en: 'Zeus is inside Nami’s Clima-Tact and helps her fight Ulti.',
+      it: 'Zeus è dentro il Clima-Tact di Nami e la aiuta a combattere Ulti.',
+    },
+  },
+  'zeusLinlinCastOff': {
+    character: 'charlotte-linlin',
+    type: { en: 'Creator who discards him', it: 'Creatrice che lo ripudia' },
+    summary: {
+      en: 'Big Mom tells Zeus that she no longer needs him.',
+      it: 'Big Mom dice a Zeus che non ha più bisogno di lui.',
     },
   },
   'zeusLinlinReject': {
@@ -2696,7 +2739,7 @@ export const wholeCakeRelationships = {
       chapter: 1072,
       value: [
         links.stussyKakuBetray,
-        links.stussyLucci,
+        links.stussyLucciTurns,
         links.stussyLinlin,
         links.stussyFeld,
       ],
@@ -3368,6 +3411,13 @@ export const wholeCakeRelationships = {
   'zeus': [
     { episode: 806, chapter: 843, value: [links.zeusLinlin] },
     { episode: 846, chapter: 875, value: [links.zeusLinlin, links.zeusNami] },
+    // From here on every step stands at the pair of his role and his line.
+    {
+      episode: 865,
+      chapter: 903,
+      source: 'episode',
+      value: [links.zeusNamiAgrees, links.zeusLinlinLeft],
+    },
     {
       episode: 878,
       chapter: 903,
@@ -3379,9 +3429,15 @@ export const wholeCakeRelationships = {
       value: [links.zeusLinlin, links.zeusNamiAttacked],
     },
     {
-      episode: 1034,
+      episode: 1033,
       chapter: 1013,
-      value: [links.zeusLinlinReject, links.zeusNamiAttacked],
+      value: [links.zeusLinlinCastOff, links.zeusNamiAttackedBefore],
+    },
+    // His page cites chapter 1016 and episode 1037 for him in the Clima-Tact.
+    {
+      episode: 1037,
+      chapter: 1016,
+      value: [links.zeusNamiClimaTact, links.zeusLinlinReject],
     },
     // The pair of his role: Nami makes him her partner after the blow at Ulti.
     {

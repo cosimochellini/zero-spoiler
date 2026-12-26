@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 
 import {
+  cardOn,
   CORRECT,
   correctionIn,
   type Hidden,
@@ -11,6 +12,8 @@ import {
   type LineTimeline,
   pageText,
   textsOf,
+  type Turned,
+  turnedCases,
   type Untold,
   untoldCases,
   whoSays,
@@ -498,6 +501,12 @@ const TIMELINES: LineTimeline[] = [
       ],
       [1033, 1013, 'Scartato da Big Mom', 'Cast off by Big Mom'],
       [
+        1037,
+        1016,
+        'Nel Clima-Tact di Nami; un tempo dei Pirati di Big Mom',
+        'In Nami’s Clima-Tact; once of the Big Mom Pirates',
+      ],
+      [
         1040,
         1018,
         'Compagno di Nami; un tempo dei Pirati di Big Mom',
@@ -798,6 +807,12 @@ const TIMELINES: LineTimeline[] = [
         'Nuvola del tuono scartata da Big Mom',
         'Thundercloud cast off by Big Mom',
       ],
+      [
+        1037,
+        1016,
+        'Nuvola del tuono nel Clima-Tact di Nami',
+        'Thundercloud in Nami’s Clima-Tact',
+      ],
       [1040, 1018, 'Compagno di Nami', 'Nami’s partner'],
     ],
   ],
@@ -1011,34 +1026,425 @@ const HIDDEN: Hidden[] = [
   ['vinsmoke-judge', null, 1078, /NEO MADS/iu],
 ]
 
-/** Cards that turn, by what the owner's page says from then on. */
-const TURNED = [
-  { id: 'zeus', says: 'but he serves Nami now', episode: 878, chapter: 903 },
-  {
-    id: 'zeus',
-    says: 'Back under Big Mom’s control',
-    episode: 998,
-    chapter: 988,
-  },
-  {
-    id: 'zeus',
-    says: 'Nami takes Zeus as her partner',
-    episode: 1040,
-    chapter: 1018,
-  },
-  {
-    id: 'nami',
-    says: 'Zeus lives in Nami’s Clima-Tact',
-    episode: 1040,
-    chapter: 1018,
-  },
-  { id: 'wanda', says: 'Duke she served', episode: 1083, chapter: 1056 },
-  {
-    id: 'shishilian',
-    says: 'Shishilian served Inuarashi',
-    episode: 1083,
-    chapter: 1056,
-  },
+/**
+ * The cards that turn with a side, a role or a rank, whole, in English and
+ * Italian: one step before the scene, and from it.
+ */
+const TURNED: Turned[] = [
+  [
+    'zeus',
+    'nami',
+    865,
+    null,
+    [
+      'Weather sorceress who tempts him. Nami lures Zeus away from Big Mom by feeding him thunderclouds.',
+      'Esperta del clima che lo tenta. Nami attira Zeus lontano da Big Mom dandogli da mangiare nuvole temporalesche.',
+    ],
+    [
+      'Mistress. Zeus agrees to serve Nami.',
+      'Padrona. Zeus accetta di servire Nami.',
+    ],
+  ],
+  [
+    'zeus',
+    'charlotte-linlin',
+    865,
+    903,
+    [
+      'Creator and mistress. Zeus is Big Mom’s thundercloud homie and fights at her command.',
+      'Creatrice e padrona. Zeus è l’homie nuvola di Big Mom e combatte ai suoi ordini.',
+    ],
+    [
+      'Creator and former mistress. Zeus is Big Mom’s thundercloud homie, but he serves Nami now.',
+      'Creatrice ed ex padrona. Zeus è l’homie nuvola di Big Mom, ma ora serve Nami.',
+    ],
+  ],
+  [
+    'zeus',
+    'nami',
+    878,
+    null,
+    [
+      'Mistress. Zeus agrees to serve Nami.',
+      'Padrona. Zeus accetta di servire Nami.',
+    ],
+    [
+      'Mistress. Zeus lives inside Nami’s Clima-Tact and accepts being her servant.',
+      'Padrona. Zeus vive nel Clima-Tact di Nami e accetta di essere il suo servitore.',
+    ],
+  ],
+  [
+    'zeus',
+    'nami',
+    null,
+    903,
+    [
+      'Weather sorceress who tempts him. Nami lures Zeus away from Big Mom by feeding him thunderclouds.',
+      'Esperta del clima che lo tenta. Nami attira Zeus lontano da Big Mom dandogli da mangiare nuvole temporalesche.',
+    ],
+    [
+      'Mistress. Zeus lives inside Nami’s Clima-Tact and accepts being her servant.',
+      'Padrona. Zeus vive nel Clima-Tact di Nami e accetta di essere il suo servitore.',
+    ],
+  ],
+  [
+    'zeus',
+    'nami',
+    998,
+    988,
+    [
+      'Mistress. Zeus lives inside Nami’s Clima-Tact and accepts being her servant.',
+      'Padrona. Zeus vive nel Clima-Tact di Nami e accetta di essere il suo servitore.',
+    ],
+    [
+      'Former mistress. Back under Big Mom’s control, Zeus attacks Nami.',
+      'Ex padrona. Tornato sotto il controllo di Big Mom, Zeus attacca Nami.',
+    ],
+  ],
+  [
+    'zeus',
+    'charlotte-linlin',
+    998,
+    988,
+    [
+      'Creator and former mistress. Zeus is Big Mom’s thundercloud homie, but he serves Nami now.',
+      'Creatrice ed ex padrona. Zeus è l’homie nuvola di Big Mom, ma ora serve Nami.',
+    ],
+    [
+      'Creator and mistress. Zeus is Big Mom’s thundercloud homie and fights at her command.',
+      'Creatrice e padrona. Zeus è l’homie nuvola di Big Mom e combatte ai suoi ordini.',
+    ],
+  ],
+  [
+    'zeus',
+    'nami',
+    1033,
+    1013,
+    [
+      'Former mistress. Back under Big Mom’s control, Zeus attacks Nami.',
+      'Ex padrona. Tornato sotto il controllo di Big Mom, Zeus attacca Nami.',
+    ],
+    [
+      'Former mistress. Zeus attacked Nami while he was back under Big Mom’s control.',
+      'Ex padrona. Zeus ha attaccato Nami quando era tornato sotto il controllo di Big Mom.',
+    ],
+  ],
+  [
+    'zeus',
+    'charlotte-linlin',
+    1033,
+    1013,
+    [
+      'Creator and mistress. Zeus is Big Mom’s thundercloud homie and fights at her command.',
+      'Creatrice e padrona. Zeus è l’homie nuvola di Big Mom e combatte ai suoi ordini.',
+    ],
+    [
+      'Creator who discards him. Big Mom tells Zeus that she no longer needs him.',
+      'Creatrice che lo ripudia. Big Mom dice a Zeus che non ha più bisogno di lui.',
+    ],
+  ],
+  [
+    'zeus',
+    'nami',
+    1037,
+    1016,
+    [
+      'Former mistress. Zeus attacked Nami while he was back under Big Mom’s control.',
+      'Ex padrona. Zeus ha attaccato Nami quando era tornato sotto il controllo di Big Mom.',
+    ],
+    [
+      'Owner of the weapon he lives in. Zeus is inside Nami’s Clima-Tact and helps her fight Ulti.',
+      'Proprietaria dell’arma in cui vive. Zeus è dentro il Clima-Tact di Nami e la aiuta a combattere Ulti.',
+    ],
+  ],
+  [
+    'zeus',
+    'charlotte-linlin',
+    1037,
+    1016,
+    [
+      'Creator who discards him. Big Mom tells Zeus that she no longer needs him.',
+      'Creatrice che lo ripudia. Big Mom dice a Zeus che non ha più bisogno di lui.',
+    ],
+    [
+      'Creator who discards him. Big Mom replaces Zeus and orders Hera to eat him.',
+      'Creatrice che lo ripudia. Big Mom sostituisce Zeus e ordina a Hera di mangiarlo.',
+    ],
+  ],
+  [
+    'zeus',
+    'nami',
+    1040,
+    1018,
+    [
+      'Owner of the weapon he lives in. Zeus is inside Nami’s Clima-Tact and helps her fight Ulti.',
+      'Proprietaria dell’arma in cui vive. Zeus è dentro il Clima-Tact di Nami e la aiuta a combattere Ulti.',
+    ],
+    [
+      'Partner. Nami takes Zeus as her partner after he helps her defeat Ulti from inside the Clima-Tact.',
+      'Compagna. Nami prende Zeus come compagno dopo che lui l’ha aiutata a sconfiggere Ulti dall’interno del Clima-Tact.',
+    ],
+  ],
+  [
+    'nami',
+    'zeus',
+    1040,
+    1018,
+    [],
+    [
+      'Partner. Zeus lives in Nami’s Clima-Tact and helps her defeat Ulti.',
+      'Compagno. Zeus vive nel Clima-Tact di Nami e la aiuta a sconfiggere Ulti.',
+    ],
+  ],
+  [
+    'wanda',
+    'inuarashi',
+    1083,
+    1056,
+    [
+      'Duke she serves. Wanda defends Inuarashi’s strength after the attack on Zou.',
+      'Duca che serve. Wanda difende il valore di Cane-tempesta dopo l’attacco a Zo.',
+    ],
+    [
+      'Duke she served. Wanda defends Inuarashi’s strength after the attack on Zou.',
+      'Duca che serviva. Wanda difende il valore di Cane-tempesta dopo l’attacco a Zo.',
+    ],
+  ],
+  [
+    'shishilian',
+    'inuarashi',
+    1083,
+    1056,
+    [
+      'Duke. Shishilian serves Inuarashi as captain of his musketeers.',
+      'Duca. Sicilian serve Cane-tempesta come capitano dei suoi moschettieri.',
+    ],
+    [
+      'Former duke. Shishilian served Inuarashi as captain of his musketeers.',
+      'Ex duca. Sicilian serviva Cane-tempesta come capitano dei suoi moschettieri.',
+    ],
+  ],
+  [
+    'capone-bege',
+    'charlotte-linlin',
+    826,
+    857,
+    [
+      'Leader. Bege serves Big Mom and carries out her orders.',
+      'Comandante. Bege è al servizio di Big Mom e ne esegue gli ordini.',
+    ],
+    [
+      'Leader he plots against. Bege is plotting against Big Mom while he serves in her crew.',
+      'Comandante contro cui complotta. Bege complotta contro Big Mom mentre è al suo servizio.',
+    ],
+  ],
+  [
+    'capone-bege',
+    'charlotte-linlin',
+    827,
+    858,
+    [
+      'Leader he plots against. Bege is plotting against Big Mom while he serves in her crew.',
+      'Comandante contro cui complotta. Bege complotta contro Big Mom mentre è al suo servizio.',
+    ],
+    [
+      'Leader he plots to kill. Bege plans to assassinate Big Mom from within her organisation.',
+      'Comandante che vuole uccidere. Bege progetta di assassinare Big Mom dall’interno della sua organizzazione.',
+    ],
+  ],
+  [
+    'capone-bege',
+    'charlotte-linlin',
+    843,
+    872,
+    [
+      'Leader he plots to kill. Bege plans to assassinate Big Mom from within her organisation.',
+      'Comandante che vuole uccidere. Bege progetta di assassinare Big Mom dall’interno della sua organizzazione.',
+    ],
+    [
+      'Former leader and enemy. Bege escapes Big Mom after his attempt to assassinate her fails.',
+      'Ex comandante e nemica. Bege sfugge a Big Mom dopo il fallimento del suo tentativo di assassinarla.',
+    ],
+  ],
+  [
+    'charlotte-chiffon',
+    'charlotte-linlin',
+    827,
+    858,
+    [],
+    [
+      'Abusive mother. Big Mom mistreats Chiffon because she resembles Lola, who refused an arranged marriage.',
+      'Madre violenta. Big Mom maltratta Chiffon perché somiglia a Laura, che ha rifiutato un matrimonio combinato.',
+    ],
+  ],
+  [
+    'pekoms',
+    'capone-bege',
+    826,
+    857,
+    [
+      'Crewmate who shoots him. Bege shoots Pekoms when he refuses to carry out the mission against the Straw Hats as planned.',
+      'Compagno che gli spara. Bege spara a Pekoms quando lui rifiuta di eseguire la missione contro i Cappello di Paglia come previsto.',
+    ],
+    [
+      'Attacker he refuses to join. Pekoms refuses Bege’s plot against Big Mom. Bege shoots him off a cliff.',
+      'Aggressore a cui rifiuta di unirsi. Pekoms rifiuta il complotto di Bege contro Big Mom. Bege gli spara e lo fa cadere da una scogliera.',
+    ],
+  ],
+  [
+    'pekoms',
+    'pedro',
+    816,
+    850,
+    [
+      'Old shipmate. Pekoms once sailed with Pedro as a pirate, looking for Poneglyphs.',
+      'Vecchio compagno di viaggio. Pekoms un tempo navigava con Pedro come pirata, alla ricerca dei Poneglyph.',
+    ],
+    [
+      'Former captain. Pekoms once sailed with Pedro in the Nox Pirates.',
+      'Ex capitano. Pekoms un tempo navigava con Pedro nei Pirati Nox.',
+    ],
+  ],
+  [
+    'pekoms',
+    'charlotte-linlin',
+    871,
+    896,
+    [
+      'Captain. Pekoms serves Big Mom and fears the consequences of disobeying her.',
+      'Capitana. Pekoms serve Big Mom e teme le conseguenze della disobbedienza.',
+    ],
+    [
+      'Captain he defies. Pekoms goes against Big Mom’s crew to help Luffy escape.',
+      'Capitana a cui disobbedisce. Pekoms si mette contro la ciurma di Big Mom per aiutare Rufy a fuggire.',
+    ],
+  ],
+  [
+    'charlotte-pudding',
+    'sanji',
+    817,
+    850,
+    [
+      'Arranged fiancé. Pudding is promised to Sanji in a marriage arranged by their families.',
+      'Promesso sposo. Pudding è promessa a Sanji in un matrimonio organizzato dalle loro famiglie.',
+    ],
+    [
+      'Intended victim. Pudding reveals that she plans to shoot Sanji during their wedding.',
+      'Vittima designata. Pudding rivela di voler sparare a Sanji durante le nozze.',
+    ],
+  ],
+  [
+    'charlotte-pudding',
+    'sanji',
+    832,
+    862,
+    [
+      'Intended victim. Pudding reveals that she plans to shoot Sanji during their wedding.',
+      'Vittima designata. Pudding rivela di voler sparare a Sanji durante le nozze.',
+    ],
+    [
+      'Man she falls for. Sanji calls Pudding’s third eye beautiful, leaving her unable to carry out the assassination.',
+      'Uomo di cui si innamora. Sanji trova bello il terzo occhio di Pudding, che non riesce più a portare a termine l’assassinio.',
+    ],
+  ],
+  [
+    'sanji',
+    'monkey-d-luffy',
+    808,
+    844,
+    [
+      'Captain. Sanji leaves the Baratie to join Luffy and search for the All Blue.',
+      'Capitano. Sanji lascia il Baratie per unirsi a Rufy e cercare l’All Blue.',
+    ],
+    [
+      'Captain he turns away. Sanji attacks Luffy and tells him to leave to keep his friends out of the marriage plot.',
+      'Capitano che respinge. Sanji attacca Rufy e gli dice di andarsene per tenere gli amici fuori dal complotto matrimoniale.',
+    ],
+  ],
+  [
+    'sanji',
+    'monkey-d-luffy',
+    825,
+    856,
+    [
+      'Captain he turns away. Sanji attacks Luffy and tells him to leave to keep his friends out of the marriage plot.',
+      'Capitano che respinge. Sanji attacca Rufy e gli dice di andarsene per tenere gli amici fuori dal complotto matrimoniale.',
+    ],
+    [
+      'Captain he returns to. Sanji tells Luffy he wants to return to the crew and asks for help saving his family.',
+      'Capitano da cui torna. Sanji dice a Rufy che vuole tornare nella ciurma e chiede aiuto per salvare la famiglia.',
+    ],
+  ],
+  [
+    'stussy',
+    'kaku',
+    1104,
+    1072,
+    [
+      'CP0 colleague. Stussy travels to Egghead with Kaku as part of CP0’s mission.',
+      'Collega della CP0. Stussy raggiunge Egghead con Kaku per la missione della CP0.',
+    ],
+    [
+      'Colleague she incapacitates. Stussy bites Kaku and puts him to sleep, turning against her CP0 partners.',
+      'Collega che neutralizza. Stussy morde Kaku e lo addormenta, rivoltandosi contro i compagni della CP0.',
+    ],
+  ],
+  [
+    'stussy',
+    'rob-lucci',
+    1104,
+    1072,
+    [
+      'CP0 colleague. Stussy accompanies Lucci on CP0’s mission to Egghead.',
+      'Collega della CP0. Stussy accompagna Lucci nella missione della CP0 a Egghead.',
+    ],
+    [
+      'Former CP0 colleague. Stussy comes to Egghead with Lucci, then turns against CP0.',
+      'Ex collega della CP0. Stussy arriva a Egghead con Lucci, poi si rivolta contro la CP0.',
+    ],
+  ],
+  [
+    'stussy',
+    'rob-lucci',
+    1105,
+    1073,
+    [
+      'Former CP0 colleague. Stussy comes to Egghead with Lucci, then turns against CP0.',
+      'Ex collega della CP0. Stussy arriva a Egghead con Lucci, poi si rivolta contro la CP0.',
+    ],
+    [
+      'Colleague she incapacitates. Stussy uses seastone to weaken Lucci and puts him to sleep with a bite.',
+      'Collega che neutralizza. Stussy usa l’agalmatolite per indebolire Lucci e lo addormenta con un morso.',
+    ],
+  ],
+  [
+    'rob-lucci',
+    'stussy',
+    1104,
+    1072,
+    [
+      'Cipher Pol colleague. Lucci travels with Stussy and Kaku on the mission to eliminate Vegapunk.',
+      'Collega nel Cipher Pol. Lucci viaggia con Stussy e Kaku nella missione per eliminare Vegapunk.',
+    ],
+    [
+      'Former colleague who turns on him. Stussy puts Kaku to sleep and turns on Lucci.',
+      'Ex collega che gli si rivolta contro. Stussy addormenta Kaku e si rivolta contro Lucci.',
+    ],
+  ],
+  [
+    'rob-lucci',
+    'stussy',
+    1105,
+    1073,
+    [
+      'Former colleague who turns on him. Stussy puts Kaku to sleep and turns on Lucci.',
+      'Ex collega che gli si rivolta contro. Stussy addormenta Kaku e si rivolta contro Lucci.',
+    ],
+    [
+      'Colleague who betrays him. Stussy reveals her allegiance to Vegapunk and puts Lucci to sleep after attacking Kaku.',
+      'Collega che lo tradisce. Stussy rivela di essere alleata di Vegapunk e addormenta Lucci dopo aver attaccato Kaku.',
+    ],
+  ],
 ]
 
 /** What nobody's page may hint at one step below its scene. */
@@ -1058,7 +1464,7 @@ const UNTOLD: Untold[] = [
     ],
     episode: 826,
     chapter: 857,
-    said: /plot against|complotto di|assassinat|assassinar/iu,
+    said: /plot(?:ting)? against|complotto di|complotta contro|assassinat|assassinar/iu,
   },
   {
     what: 'Pudding’s true face, and the plan against the Vinsmokes',
@@ -1295,17 +1701,12 @@ describe('the affiliations and roles of the characters Whole Cake Island’s gro
     },
   )
 
-  // The cards that turn with a role or a rank, each at the scene that turns it.
-  it.each(TURNED)(
-    'change $id’s card to “$says” at $episode and $chapter',
-    ({ chapter, episode, id, says }) => {
-      for (const [unit, gate] of [
-        ['episode', episode],
-        ['chapter', chapter],
-      ] as const) {
-        expect(pageText(id, unit, gate - 1)).not.toContain(says)
-        expect(pageText(id, unit, gate)).toContain(says)
-      }
+  // The new card opens as the old one goes, on the page of its owner.
+  it.each(turnedCases(TURNED))(
+    'turn $id’s card about $card at $unit $gate',
+    ({ after, before, gate, ...turned }) => {
+      expect(cardOn(turned, gate - 1)).toStrictEqual(before)
+      expect(cardOn(turned, gate)).toStrictEqual(after)
     },
   )
 

@@ -3000,6 +3000,15 @@ export const wholeCake: OnePieceSaga = {
             en: 'Thundercloud cast off by Big Mom',
           },
         },
+        // In the Clima-Tact from chapter 1016, episode 1037; not forgiven yet.
+        {
+          episode: 1037,
+          chapter: 1016,
+          value: {
+            it: 'Nuvola del tuono nel Clima-Tact di Nami',
+            en: 'Thundercloud in Nami’s Clima-Tact',
+          },
+        },
         // Nami makes him her partner in chapter 1018, episode 1040.
         {
           episode: 1040,
@@ -3046,6 +3055,14 @@ export const wholeCake: OnePieceSaga = {
           episode: 1033,
           chapter: 1013,
           value: { it: 'Scartato da Big Mom', en: 'Cast off by Big Mom' },
+        },
+        {
+          episode: 1037,
+          chapter: 1016,
+          value: {
+            it: 'Nel Clima-Tact di Nami; un tempo dei Pirati di Big Mom',
+            en: 'In Nami’s Clima-Tact; once of the Big Mom Pirates',
+          },
         },
         {
           episode: 1040,

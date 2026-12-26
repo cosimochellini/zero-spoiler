@@ -634,6 +634,14 @@ const links = {
       it: 'Pekoms serve Big Mom e teme le conseguenze della disobbedienza.',
     },
   },
+  pekomsCharlotteLinlinDefied: {
+    character: 'charlotte-linlin',
+    type: { en: 'Captain he defies', it: 'Capitana a cui disobbedisce' },
+    summary: {
+      en: 'Pekoms goes against Big Mom’s crew to help Luffy escape.',
+      it: 'Pekoms si mette contro la ciurma di Big Mom per aiutare Rufy a fuggire.',
+    },
+  },
   pekomsCaponeBegeAttackerHeRefusesToJoin: {
     character: 'capone-bege',
     type: {
@@ -2078,7 +2086,7 @@ export const fishManIslandRelationships = {
         links.pekomsPedroFormerCaptainWhoseSacrificeHeHonours,
         links.pekomsJinbeRescuer,
         links.pekomsCaponeBegeAttackerHeRefusesToJoin,
-        links.pekomsCharlotteLinlinCaptain,
+        links.pekomsCharlotteLinlinDefied,
       ],
     },
     {
