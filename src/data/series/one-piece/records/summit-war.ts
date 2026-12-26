@@ -1,4 +1,4 @@
-import { reopened } from '~/data/series/one-piece/steps'
+import { allied, reopened } from '~/data/series/one-piece/steps'
 import type { Origin } from '~/data/types'
 
 import { dressrosaChronicles } from './dressrosa.chronicle'
@@ -1190,6 +1190,15 @@ export const summitWar: OnePieceSaga = {
             en: 'Former Warlord; Heart Pirates; as a boy he got away from the Donquixote Pirates',
           },
         },
+        ...allied({
+          episode: 772,
+          chapter: 820,
+          factions: ['heart-pirates'],
+          value: {
+            it: 'Ex membro della Flotta dei Sette; Pirati Heart; da bambino è scappato dai Pirati di Donquijote',
+            en: 'Former Warlord; Heart Pirates; as a boy he got away from the Donquixote Pirates',
+          },
+        }),
       ],
       origin: [
         {
@@ -1427,12 +1436,12 @@ export const summitWar: OnePieceSaga = {
             en: 'Former captain of the Sun Pirates; former Warlord',
           },
         },
-        {
+        ...allied({
           episode: 980,
           chapter: 976,
           factions: ['straw-hat-pirates'],
           value: STRAW_HATS,
-        },
+        }),
       ],
       origin: [
         {
@@ -1706,6 +1715,12 @@ export const summitWar: OnePieceSaga = {
           factions: ['heart-pirates'],
           value: { it: 'Pirati Heart, membro', en: 'Heart Pirates, member' },
         },
+        ...allied({
+          episode: 772,
+          chapter: 820,
+          factions: ['heart-pirates'],
+          value: { it: 'Pirati Heart, membro', en: 'Heart Pirates, member' },
+        }),
       ],
       // Law says Bepo left Zou as a child in ch 805, ep 754.
       origin: [
@@ -1929,6 +1944,16 @@ export const summitWar: OnePieceSaga = {
             en: 'Marines, SWORD captain',
           },
         },
+        // Luffy takes him in against Apoo: ch 991 / ep 1002.
+        ...allied({
+          episode: 1002,
+          chapter: 991,
+          factions: ['marines', 'sword'],
+          value: {
+            it: 'Marina, capitano dello SWORD',
+            en: 'Marines, SWORD captain',
+          },
+        }),
       ],
       origin: [{ episode: 392, value: { it: 'North Blue', en: 'North Blue' } }],
       epithet: [
@@ -3474,6 +3499,12 @@ export const summitWar: OnePieceSaga = {
           factions: ['heart-pirates'],
           value: { it: 'Pirati Heart, membro', en: 'Heart Pirates, member' },
         },
+        ...allied({
+          episode: 772,
+          chapter: 820,
+          factions: ['heart-pirates'],
+          value: { it: 'Pirati Heart, membro', en: 'Heart Pirates, member' },
+        }),
       ],
     },
     'sweet-pea': {

@@ -1,4 +1,4 @@
-import { reopened } from '~/data/series/one-piece/steps'
+import { allied, reopened } from '~/data/series/one-piece/steps'
 import type { LocalizedText } from '~/data/types'
 
 import { eastBlueChronicles } from './east-blue.chronicle'
@@ -1110,16 +1110,25 @@ export const eastBlue: OnePieceSaga = {
           factions: ['straw-hat-pirates'],
           value: STRAW_HATS,
         },
-        // Named one of the new Four Emperors at 1080 (chapter 1053).
-        {
-          episode: 1080,
-          chapter: 1053,
-          factions: ['straw-hat-pirates', 'emperors'],
-          value: {
-            it: 'Pirati di Cappello di Paglia; Imperatore',
-            en: 'Straw Hat Pirates; Emperor',
+        // The alliance is made on Zou: ch 820 / ep 772. He is named one of the
+        // new Four Emperors at 1080 (chapter 1053).
+        ...allied(
+          {
+            episode: 772,
+            chapter: 820,
+            factions: ['straw-hat-pirates'],
+            value: STRAW_HATS,
           },
-        },
+          {
+            episode: 1080,
+            chapter: 1053,
+            factions: ['straw-hat-pirates', 'emperors'],
+            value: {
+              it: 'Pirati di Cappello di Paglia; Imperatore',
+              en: 'Straw Hat Pirates; Emperor',
+            },
+          },
+        ),
         // The bounty news names him senior captain of the Grand Fleet at 1086
         // (chapter 1058). "Capitano supremo" is an unofficial rendering of 大船長.
         {
@@ -1385,6 +1394,13 @@ export const eastBlue: OnePieceSaga = {
           factions: ['straw-hat-pirates'],
           value: STRAW_HATS,
         },
+        // The alliance is made on Zou: ch 820 / ep 772 (#2008).
+        ...allied({
+          episode: 772,
+          chapter: 820,
+          factions: ['straw-hat-pirates'],
+          value: STRAW_HATS,
+        }),
       ],
       origin: [{ episode: 2, value: { it: 'East Blue', en: 'East Blue' } }],
       epithet: [
@@ -2011,6 +2027,12 @@ export const eastBlue: OnePieceSaga = {
           factions: ['straw-hat-pirates'],
           value: STRAW_HATS,
         },
+        ...allied({
+          episode: 772,
+          chapter: 820,
+          factions: ['straw-hat-pirates'],
+          value: STRAW_HATS,
+        }),
       ],
       origin: [
         // Nojiko tells Usopp that Nami grew up in her house in chapter 71,
@@ -2217,6 +2239,12 @@ export const eastBlue: OnePieceSaga = {
           factions: ['straw-hat-pirates'],
           value: STRAW_HATS,
         },
+        ...allied({
+          episode: 772,
+          chapter: 820,
+          factions: ['straw-hat-pirates'],
+          value: STRAW_HATS,
+        }),
       ],
       origin: [
         {
@@ -2620,6 +2648,17 @@ export const eastBlue: OnePieceSaga = {
             en: 'Straw Hat Pirates; born a Vinsmoke, disowned by his father',
           },
         },
+        // Away on Whole Cake Island when it is made: counted in it from the
+        // raid, where its members show themselves, ch 987 / ep 996.
+        ...allied({
+          episode: 996,
+          chapter: 987,
+          factions: ['straw-hat-pirates'],
+          value: {
+            it: 'Pirati di Cappello di Paglia; nato Vinsmoke, rinnegato dal padre',
+            en: 'Straw Hat Pirates; born a Vinsmoke, disowned by his father',
+          },
+        }),
       ],
       origin: [
         {

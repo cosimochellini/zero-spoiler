@@ -15,6 +15,27 @@ export const inFleet = (crew: LocalizedText): LocalizedText => ({
   en: `${crew.en}; ${GRAND_FLEET.en}`,
 })
 
+/** Law calls the alliance over as he and Luffy part: ch 1056 / ep 1083. */
+const ALLIANCE_ENDS = { episode: 1083, chapter: 1056 }
+
+/** A step inside the Ninja-Pirate-Mink-Samurai Alliance, beside its groups. */
+export const inAlliance = (step: OnePieceAffiliation): OnePieceAffiliation => ({
+  ...step,
+  factions: [...(step.factions ?? []), 'ninja-pirate-mink-samurai-alliance'],
+  value: {
+    it: `${step.value.it}; Alleanza ninja-pirati-visoni-samurai`,
+    en: `${step.value.en}; Ninja-Pirate-Mink-Samurai Alliance`,
+  },
+})
+
+/** The steps of who stays in it to its end, and the last one's line after. */
+export const allied = (
+  ...steps: [OnePieceAffiliation, ...OnePieceAffiliation[]]
+): OnePieceAffiliation[] => [
+  ...steps.map((step) => inAlliance(step)),
+  { ...(steps.at(-1) ?? steps[0]), ...ALLIANCE_ENDS },
+]
+
 /** A group an affiliation can tag. */
 export type Faction = NonNullable<OnePieceAffiliation['factions']>[number]
 

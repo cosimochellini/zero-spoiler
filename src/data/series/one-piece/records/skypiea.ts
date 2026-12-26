@@ -1,3 +1,5 @@
+import { inAlliance } from '~/data/series/one-piece/steps'
+
 import type { OnePieceSaga } from './saga'
 import { skypieaChronicles } from './skypiea.chronicle'
 import { skypieaRelationships } from './skypiea.relationships'
@@ -1393,6 +1395,24 @@ export const skypiea: OnePieceSaga = {
         {
           episode: 890,
           chapter: 909,
+          factions: ['independent'],
+          value: {
+            it: 'Medico dell’isola natale di Barbabianca',
+            en: 'Doctor on Whitebeard’s home island',
+          },
+        },
+        // He lands on Onigashima with Izo and Nekomamushi: ch 984 / ep 992.
+        inAlliance({
+          episode: 992,
+          chapter: 984,
+          value: {
+            it: 'Medico dell’isola natale di Barbabianca',
+            en: 'Doctor on Whitebeard’s home island',
+          },
+        }),
+        {
+          episode: 1083,
+          chapter: 1056,
           factions: ['independent'],
           value: {
             it: 'Medico dell’isola natale di Barbabianca',

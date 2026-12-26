@@ -45,8 +45,20 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       ],
       [3, 6, 'Pirati di Cappello di Paglia', 'Straw Hat Pirates'],
       [
+        772,
+        820,
+        'Pirati di Cappello di Paglia; Alleanza ninja-pirati-visoni-samurai',
+        'Straw Hat Pirates; Ninja-Pirate-Mink-Samurai Alliance',
+      ],
+      [
         1080,
         1053,
+        'Pirati di Cappello di Paglia; Imperatore; Alleanza ninja-pirati-visoni-samurai',
+        'Straw Hat Pirates; Emperor; Ninja-Pirate-Mink-Samurai Alliance',
+      ],
+      [
+        1083,
+        1056,
         'Pirati di Cappello di Paglia; Imperatore',
         'Straw Hat Pirates; Emperor',
       ],
@@ -225,8 +237,20 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
         'Samurai of Wano, retainer of the Kozuki family',
       ],
       [
+        772,
+        820,
+        'Samurai di Wano al servizio della famiglia Kozuki; Alleanza ninja-pirati-visoni-samurai',
+        'Samurai of Wano, retainer of the Kozuki family; Ninja-Pirate-Mink-Samurai Alliance',
+      ],
+      [
         927,
         932,
+        'Nove Foderi Rossi, al servizio della famiglia Kozuki; Alleanza ninja-pirati-visoni-samurai',
+        'Nine Red Scabbards, retainer of the Kozuki family; Ninja-Pirate-Mink-Samurai Alliance',
+      ],
+      [
+        1083,
+        1056,
         'Nove Foderi Rossi, al servizio della famiglia Kozuki',
         'Nine Red Scabbards, retainer of the Kozuki family',
       ],
@@ -903,10 +927,16 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
         'Samurai of Wano, retainer of the Kozuki family',
       ],
       [
+        772,
+        820,
+        'Samurai di Wano al servizio della famiglia Kozuki; Alleanza ninja-pirati-visoni-samurai',
+        'Samurai of Wano, retainer of the Kozuki family; Ninja-Pirate-Mink-Samurai Alliance',
+      ],
+      [
         936,
         939,
-        'Nove Foderi Rossi, al servizio della famiglia Kozuki',
-        'Nine Red Scabbards, retainer of the Kozuki family',
+        'Nove Foderi Rossi, al servizio della famiglia Kozuki; Alleanza ninja-pirati-visoni-samurai',
+        'Nine Red Scabbards, retainer of the Kozuki family; Ninja-Pirate-Mink-Samurai Alliance',
       ],
       [
         977,

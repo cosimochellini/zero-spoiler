@@ -1,3 +1,5 @@
+import { allied, inAlliance } from '~/data/series/one-piece/steps'
+
 import type { OnePieceAffiliation, OnePieceSaga } from './saga'
 import { wanoChronicles } from './wano.chronicle'
 import { wanoRelationships } from './wano.relationships'
@@ -846,6 +848,15 @@ export const wano: OnePieceSaga = {
             en: 'Kuri, Wano, a child of Amigasa Village',
           },
         },
+        // She celebrates the victory with “the rest of the alliance”.
+        inAlliance({
+          episode: 1077,
+          chapter: 1050,
+          value: {
+            it: 'Kuri, Paese di Wano, bambina del villaggio di Amigasa',
+            en: 'Kuri, Wano, a child of Amigasa Village',
+          },
+        }),
         {
           episode: 1083,
           chapter: 1056,
@@ -920,21 +931,23 @@ export const wano: OnePieceSaga = {
           },
         },
         // Kin’emon tells how Oden’s retainers fled the execution, her among them.
-        {
-          episode: 910,
-          chapter: 920,
-          factions: ['kozuki-family'],
-          value: {
-            it: 'Samurai di Wano al servizio della famiglia Kozuki',
-            en: 'Samurai of Wano, retainer of the Kozuki family',
+        ...allied(
+          {
+            episode: 910,
+            chapter: 920,
+            factions: ['kozuki-family'],
+            value: {
+              it: 'Samurai di Wano al servizio della famiglia Kozuki',
+              en: 'Samurai of Wano, retainer of the Kozuki family',
+            },
           },
-        },
-        {
-          episode: 936,
-          chapter: 939,
-          factions: ['nine-red-scabbards', 'kozuki-family'],
-          value: RED_SCABBARDS,
-        },
+          {
+            episode: 936,
+            chapter: 939,
+            factions: ['nine-red-scabbards', 'kozuki-family'],
+            value: RED_SCABBARDS,
+          },
+        ),
       ],
       origin: [{ episode: 899, value: WANO }],
       epithet: [
@@ -1010,7 +1023,7 @@ export const wano: OnePieceSaga = {
         },
         // He has refused Kin’emon since 918 / 925. At the graves he joins, and
         // his gang with him.
-        {
+        inAlliance({
           episode: 950,
           chapter: 950,
           factions: ['nine-red-scabbards', 'kozuki-family', 'mt-atama-thieves'],
@@ -1018,7 +1031,7 @@ export const wano: OnePieceSaga = {
             it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; Briganti della Testa montuosa, capo',
             en: 'Nine Red Scabbards, retainer of the Kozuki family; Mt. Atama Thieves, boss',
           },
-        },
+        }),
       ],
       origin: [{ episode: 910, value: WANO }],
       epithet: [
@@ -1210,6 +1223,15 @@ export const wano: OnePieceSaga = {
             en: 'Ninja-Pirate-Mink-Samurai Alliance, kunoichi, retainer of the Kozuki family; once of the Oniwabanshu',
           },
         },
+        {
+          episode: 1083,
+          chapter: 1056,
+          factions: ['kozuki-family'],
+          value: {
+            it: 'Kunoichi al servizio della famiglia Kozuki; un tempo dei Guardiani del cortile',
+            en: 'Kunoichi, retainer of the Kozuki family; once of the Oniwabanshu',
+          },
+        },
       ],
       origin: [{ episode: 912, value: WANO }],
       devilFruit: [{ episode: 916, value: ['ripe-ripe-fruit'] }],
@@ -1265,6 +1287,14 @@ export const wano: OnePieceSaga = {
           value: {
             it: 'Alleanza ninja-pirati-visoni-samurai; un tempo capo della famiglia Hyogoro',
             en: 'Ninja-Pirate-Mink-Samurai Alliance; once head of the Hyogoro family',
+          },
+        },
+        {
+          episode: 1083,
+          chapter: 1056,
+          value: {
+            it: 'Un tempo capo della famiglia Hyogoro',
+            en: 'Once head of the Hyogoro family',
           },
         },
       ],
@@ -1716,12 +1746,12 @@ export const wano: OnePieceSaga = {
             en: 'Nine Red Scabbards, retainer of the Kozuki family; prisoner of the Udon labour camp',
           },
         },
-        {
+        ...allied({
           episode: 948,
           chapter: 948,
           factions: ['nine-red-scabbards', 'kozuki-family'],
           value: RED_SCABBARDS,
-        },
+        }),
       ],
       origin: [{ episode: 936, value: WANO }],
       epithet: [
@@ -1926,6 +1956,15 @@ export const wano: OnePieceSaga = {
             en: 'Whitebeard Pirates; once a retainer of the Kozuki family',
           },
         },
+        // Dead before the alliance ends.
+        inAlliance({
+          episode: 992,
+          chapter: 984,
+          value: {
+            it: 'Un tempo dei Pirati di Barbabianca e al servizio della famiglia Kozuki',
+            en: 'Once of the Whitebeard Pirates and a retainer of the Kozuki family',
+          },
+        }),
       ],
       origin: [{ episode: 970, value: WANO }],
     },
@@ -2087,6 +2126,15 @@ export const wano: OnePieceSaga = {
           value: {
             it: 'Alleanza ninja-pirati-visoni-samurai',
             en: 'Ninja-Pirate-Mink-Samurai Alliance',
+          },
+        },
+        {
+          episode: 1083,
+          chapter: 1056,
+          factions: ['independent'],
+          value: {
+            it: 'Nessuna: un tempo nell’Alleanza ninja-pirati-visoni-samurai',
+            en: 'None: once of the Ninja-Pirate-Mink-Samurai Alliance',
           },
         },
       ],
@@ -2768,6 +2816,16 @@ export const wano: OnePieceSaga = {
             en: 'Nine Red Scabbards, retainer of the Kozuki family; Kyoshiro family, boss',
           },
         },
+        // He tells the others who he is, and joins them.
+        ...allied({
+          episode: 979,
+          chapter: 975,
+          factions: ['nine-red-scabbards', 'kozuki-family'],
+          value: {
+            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; famiglia Kyoshiro, boss',
+            en: 'Nine Red Scabbards, retainer of the Kozuki family; Kyoshiro family, boss',
+          },
+        }),
       ],
       origin: [{ episode: 960, chapter: 960, value: WANO }],
       epithet: [

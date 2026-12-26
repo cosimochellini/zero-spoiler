@@ -1,4 +1,9 @@
-import { inFleet, reopened } from '~/data/series/one-piece/steps'
+import {
+  allied,
+  inAlliance,
+  inFleet,
+  reopened,
+} from '~/data/series/one-piece/steps'
 import type { LocalizedText } from '~/data/types'
 
 import type {
@@ -146,7 +151,7 @@ function dukeAmongScabbards(
   }
   const factions: OnePieceFactions = [...SCABBARDS, ...country]
 
-  return [
+  const within: OnePieceAffiliation[] = [
     { episode: 936, chapter: 939, factions, value },
     {
       episode: 964,
@@ -161,6 +166,10 @@ function dukeAmongScabbards(
       value,
     },
     { episode: 968, chapter: 967, factions, value },
+  ]
+
+  return [
+    ...within.map((step) => inAlliance(step)),
     // He leaves the country to Carrot and stays in Wano to serve Momonosuke,
     // ch 1056 / ep 1083.
     {
@@ -204,7 +213,7 @@ function dukeOfMokomo({
       value: retainer,
     },
     // He tells of the two ships in chapter 820, episode 772 (#2017).
-    {
+    inAlliance({
       episode: 772,
       chapter: 820,
       factions: ['kozuki-family', ...country],
@@ -213,7 +222,7 @@ function dukeOfMokomo({
         it: `${retainer.it}${ABOARD_BOTH_SHIPS.it}`,
         en: `${retainer.en}${ABOARD_BOTH_SHIPS.en}`,
       },
-    },
+    }),
     ...dukeAmongScabbards(country, duke),
   ]
 }
@@ -1165,6 +1174,12 @@ export const wholeCake: OnePieceSaga = {
           factions: ['mokomo-dukedom', 'inuarashi-musketeers'],
           value: MOKOMO_MUSKETEERS,
         },
+        ...allied({
+          episode: 772,
+          chapter: 820,
+          factions: ['mokomo-dukedom', 'inuarashi-musketeers'],
+          value: MOKOMO_MUSKETEERS,
+        }),
       ],
       origin: [{ episode: 754, chapter: 806, place: 'zou', value: ZOU }],
     },
@@ -1221,6 +1236,12 @@ export const wholeCake: OnePieceSaga = {
           factions: ['mokomo-dukedom', 'inuarashi-musketeers'],
           value: MOKOMO_MUSKETEERS,
         },
+        inAlliance({
+          episode: 772,
+          chapter: 820,
+          factions: ['mokomo-dukedom', 'inuarashi-musketeers'],
+          value: MOKOMO_MUSKETEERS,
+        }),
         // Appointed in ch 1056 / ep 1083.
         {
           episode: 1083,
@@ -1323,8 +1344,17 @@ export const wholeCake: OnePieceSaga = {
             en: 'Mokomo Dukedom, Guardians captain',
           },
         },
+        inAlliance({
+          episode: 772,
+          chapter: 820,
+          factions: ['mokomo-dukedom', 'whale-forest-guardians'],
+          value: {
+            it: 'Ducato di Mokomo, capitano dei Guardiani',
+            en: 'Mokomo Dukedom, Guardians captain',
+          },
+        }),
         // Tamago meets him again and names the old crew.
-        {
+        inAlliance({
           episode: 816,
           chapter: 849,
           factions: ['mokomo-dukedom', 'whale-forest-guardians'],
@@ -1332,7 +1362,7 @@ export const wholeCake: OnePieceSaga = {
             it: 'Ducato di Mokomo, capitano dei Guardiani; un tempo capitano dei Pirati Nox',
             en: 'Mokomo Dukedom, Guardians captain; once captain of the Nox Pirates',
           },
-        },
+        }),
       ],
       origin: [{ episode: 757, chapter: 810, place: 'zou', value: ZOU }],
       bounty: [{ episode: 816, value: 382_000_000 }],
@@ -1397,12 +1427,23 @@ export const wholeCake: OnePieceSaga = {
             en: 'Ninja of Wano, retainer of the Kozuki family, in hiding on Zou',
           },
         },
-        {
-          episode: 930,
-          chapter: 935,
-          factions: ['nine-red-scabbards', 'kozuki-family'],
-          value: RED_SCABBARDS,
-        },
+        ...allied(
+          {
+            episode: 772,
+            chapter: 820,
+            factions: ['kozuki-family'],
+            value: {
+              it: 'Ninja di Wano al servizio della famiglia Kozuki, nascosto a Zo',
+              en: 'Ninja of Wano, retainer of the Kozuki family, in hiding on Zou',
+            },
+          },
+          {
+            episode: 930,
+            chapter: 935,
+            factions: ['nine-red-scabbards', 'kozuki-family'],
+            value: RED_SCABBARDS,
+          },
+        ),
       ],
       origin: [
         { episode: 768, value: { it: 'Paese di Wano', en: 'Wano Country' } },
@@ -2723,6 +2764,15 @@ export const wholeCake: OnePieceSaga = {
             en: 'Mokomo Dukedom, Inuarashi Musketeers captain',
           },
         },
+        ...allied({
+          episode: 772,
+          chapter: 820,
+          factions: ['mokomo-dukedom', 'inuarashi-musketeers'],
+          value: {
+            it: 'Ducato di Mokomo, capitano dei Moschettieri di Cane-tempesta',
+            en: 'Mokomo Dukedom, Inuarashi Musketeers captain',
+          },
+        }),
       ],
       origin: [{ episode: 758, chapter: 808, place: 'zou', value: ZOU }],
       epithet: [

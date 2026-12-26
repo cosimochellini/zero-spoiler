@@ -362,8 +362,8 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['kozuki-toki', [963, 963], [966, 966]],
   ],
   'ninja-pirate-mink-samurai-alliance': [
-    ['shinobu', [912], [930]],
-    ['yamato', [1007], [994]],
+    ['shinobu', [912, 1083], [930, 1056]],
+    ['yamato', [1007, 1083], [994, 1056]],
   ],
   'nine-red-scabbards': [
     ['raizo', [930], [935]],

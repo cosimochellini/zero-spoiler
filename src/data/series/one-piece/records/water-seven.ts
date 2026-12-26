@@ -1,3 +1,5 @@
+import { allied } from '~/data/series/one-piece/steps'
+
 import type { OnePieceSaga } from './saga'
 import { waterSevenChronicles } from './water-seven.chronicle'
 import { waterSevenRelationships } from './water-seven.relationships'
@@ -1653,6 +1655,12 @@ export const waterSeven: OnePieceSaga = {
           factions: ['straw-hat-pirates'],
           value: STRAW_HATS,
         },
+        ...allied({
+          episode: 772,
+          chapter: 820,
+          factions: ['straw-hat-pirates'],
+          value: STRAW_HATS,
+        }),
       ],
       // Franky says it himself at 385 (chapter 490).
       origin: [

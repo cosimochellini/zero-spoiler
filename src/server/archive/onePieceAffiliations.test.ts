@@ -141,7 +141,7 @@ const MOVED: Moved[] = [
     980,
     976,
     'Former captain of the Sun Pirates; former Warlord',
-    'Straw Hat Pirates',
+    'Straw Hat Pirates; Ninja-Pirate-Mink-Samurai Alliance',
   ],
   [
     'wadatsumi',
@@ -220,7 +220,7 @@ const MOVED: Moved[] = [
     'tama',
     1083,
     1056,
-    'Kuri, Wano, a child of Amigasa Village',
+    'Kuri, Wano, a child of Amigasa Village; Ninja-Pirate-Mink-Samurai Alliance',
     'Kozuki retainers, apprentice',
   ],
   // #1091: the steps the crews' seats on the power page stand on.

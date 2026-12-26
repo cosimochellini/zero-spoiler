@@ -1,4 +1,9 @@
-import { inFleet, reopened } from '~/data/series/one-piece/steps'
+import {
+  allied,
+  inAlliance,
+  inFleet,
+  reopened,
+} from '~/data/series/one-piece/steps'
 import type { CharacterDossier, LocalizedText } from '~/data/types'
 
 import { dressrosaChronicles } from './dressrosa.chronicle'
@@ -1114,17 +1119,28 @@ export const dressrosa: OnePieceSaga = {
             en: 'Samurai of Wano, retainer of the Kozuki family',
           },
         },
-        // Orochi's ghost story names the Nine Red Scabbards in chapter 932,
-        // episode 927.
-        {
-          episode: 927,
-          chapter: 932,
-          factions: ['nine-red-scabbards', 'kozuki-family'],
-          value: {
-            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki',
-            en: 'Nine Red Scabbards, retainer of the Kozuki family',
+        ...allied(
+          {
+            episode: 772,
+            chapter: 820,
+            factions: ['kozuki-family'],
+            value: {
+              it: 'Samurai di Wano al servizio della famiglia Kozuki',
+              en: 'Samurai of Wano, retainer of the Kozuki family',
+            },
           },
-        },
+          // Orochi's ghost story names the Nine Red Scabbards in chapter 932,
+          // episode 927.
+          {
+            episode: 927,
+            chapter: 932,
+            factions: ['nine-red-scabbards', 'kozuki-family'],
+            value: {
+              it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki',
+              en: 'Nine Red Scabbards, retainer of the Kozuki family',
+            },
+          },
+        ),
       ],
       origin: [{ episode: 598, value: WANO }],
       epithet: [
@@ -1488,6 +1504,15 @@ export const dressrosa: OnePieceSaga = {
             en: 'Kozuki Momonosuke, heir of Wano',
           },
         },
+        ...allied({
+          episode: 772,
+          chapter: 820,
+          factions: ['kozuki-family'],
+          value: {
+            it: 'Kozuki Momonosuke, erede di Wano',
+            en: 'Kozuki Momonosuke, heir of Wano',
+          },
+        }),
       ],
       origin: [{ episode: 620, value: WANO }],
       devilFruit: [{ episode: 611, value: ['artificial-dragon-dragon-fruit'] }],
@@ -3025,8 +3050,17 @@ export const dressrosa: OnePieceSaga = {
             en: 'Samurai of Wano, retainer of the Kozuki family',
           },
         },
+        inAlliance({
+          episode: 772,
+          chapter: 820,
+          factions: ['kozuki-family'],
+          value: {
+            it: 'Samurai di Wano al servizio della famiglia Kozuki',
+            en: 'Samurai of Wano, retainer of the Kozuki family',
+          },
+        }),
         // Among the six Scabbards Zoro has met, ch 939 p. 6 / ep 936.
-        {
+        inAlliance({
           episode: 936,
           chapter: 939,
           factions: ['nine-red-scabbards', 'kozuki-family'],
@@ -3034,7 +3068,7 @@ export const dressrosa: OnePieceSaga = {
             it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki',
             en: 'Nine Red Scabbards, retainer of the Kozuki family',
           },
-        },
+        }),
         // He reveals himself as the spy, and a Kurozumi, in ch 974 / ep 977.
         {
           episode: 977,

@@ -1,3 +1,4 @@
+import { allied } from '~/data/series/one-piece/steps'
 import type { Faction } from '~/lib/view/faction'
 
 import { alabastaChronicles } from './alabasta.chronicle'
@@ -1616,6 +1617,12 @@ export const alabasta: OnePieceSaga = {
           factions: ['straw-hat-pirates'],
           value: STRAW_HATS,
         },
+        ...allied({
+          episode: 772,
+          chapter: 820,
+          factions: ['straw-hat-pirates'],
+          value: STRAW_HATS,
+        }),
       ],
       origin: [
         {
@@ -2499,6 +2506,12 @@ export const alabasta: OnePieceSaga = {
           factions: ['straw-hat-pirates'],
           value: STRAW_HATS,
         },
+        ...allied({
+          episode: 772,
+          chapter: 820,
+          factions: ['straw-hat-pirates'],
+          value: STRAW_HATS,
+        }),
       ],
       origin: [
         { episode: 130, value: { it: 'West Blue', en: 'West Blue' } },
