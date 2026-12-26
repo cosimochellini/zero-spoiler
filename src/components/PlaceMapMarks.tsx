@@ -77,6 +77,9 @@ export function Marks({ crop, map, tail, world }: MarksProps): ReactElement {
   )
 }
 
+/** How many times its usual size large text is assumed to be. */
+const LARGE_TEXT = 2
+
 interface NamesProps {
   box: Box
   crop: Rect
@@ -87,28 +90,47 @@ interface NamesProps {
  * The names of the reached stops inside the stretch, on a world with a
  * route, kept inside it, this one's in gold. For the eye only: the frame's
  * label speaks for the map.
+ *
+ * Laid out in text pixels, so large text is a narrower map. Until the browser
+ * measures it, and with JavaScript off, a phone's map is laid out at the usual
+ * text size and at twice that, and CSS shows the one for the room there is.
  */
 function Names({ box, crop, map }: NamesProps): ReactElement {
   // The layer spans the whole chart, so its width over the chart's is the
-  // scale; a phone's frame is assumed until the browser measures it.
+  // scale; 0 until the browser measures it.
   const [layer, setLayer] = useState<HTMLDivElement | null>(null)
-  const width = useFrameWidth(layer, (ASSUMED_PHONE * box.width) / crop.width)
+  const width = useFrameWidth(layer, 0, 'text')
+  const names = stopNamesOf(map, { box, crop })
+  const namesAt = (scale: number): ReactElement => (
+    <StopNames
+      bounds={crop}
+      box={box}
+      here={null}
+      marked={map.route[map.here]?.id}
+      names={names}
+      orientation="across"
+      scale={scale}
+    />
+  )
+  const phone = ASSUMED_PHONE / crop.width
 
   return (
     <div
       aria-hidden="true"
       ref={setLayer}
-      {...stylex.props(chart.layer)}
+      {...stylex.props(chart.layer, styles.names)}
     >
-      <StopNames
-        bounds={crop}
-        box={box}
-        here={null}
-        marked={map.route[map.here]?.id}
-        names={stopNamesOf(map, { box, crop })}
-        orientation="across"
-        scale={width / box.width}
-      />
+      {width > 0 ?
+        namesAt(width / box.width)
+      : <>
+          <div {...stylex.props(chart.layer, styles.usual)}>
+            {namesAt(phone)}
+          </div>
+          <div {...stylex.props(chart.layer, styles.large)}>
+            {namesAt(phone / LARGE_TEXT)}
+          </div>
+        </>
+      }
     </div>
   )
 }
@@ -209,3 +231,14 @@ function Dot({ at, box, sx }: DotProps): ReactElement {
     <span {...stylex.props(chart.spot, chart.at(left, top), chart.dot, sx)} />
   )
 }
+
+/** The map has a phone's room for its text, as in `PlaceMapNames`. */
+const FROM_NARROW = '@container (min-width: 17.75rem)'
+
+const styles = stylex.create({
+  // Large text leaves few spots clear of the dots, so there a name is written
+  // over them, to be read.
+  names: { zIndex: { [FROM_NARROW]: 'auto', default: 1 } },
+  usual: { display: { [FROM_NARROW]: 'block', default: 'none' } },
+  large: { display: { [FROM_NARROW]: 'none', default: 'block' } },
+})

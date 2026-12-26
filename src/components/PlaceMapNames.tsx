@@ -1,7 +1,7 @@
 import * as stylex from '@stylexjs/stylex'
 import type { ReactElement } from 'react'
 
-import { type Box, placeOf, type Point } from '~/components/chartGeometry'
+import { type Box, placeOf, type Point, rem } from '~/components/chartGeometry'
 import { percent } from '~/components/placeMapStretch'
 import { styles as chart } from '~/components/SeaChart.styles'
 import type { MapRect } from '~/lib/view/map'
@@ -19,19 +19,12 @@ import { color, text } from '~/styles/tokens.stylex'
  * places' over them, so each is a layer of its own.
  */
 
-/** Pixels in a rem: the names are placed at a 16 px root. */
-const REM = 16
 /** A place's name's size, in pixels at that root (`text.xs`). */
 const LETTERS = 12
 /** The room its padding needs when only the letters shrink. */
 const PAD = 4
 /** The map's whole width, in `cqi`. */
 const WHOLE = 100
-
-/** A length in rem, so a name's room grows with its text. */
-function rem(pixels: number): string {
-  return `${String(pixels / REM)}rem`
-}
 
 export interface InWorldProps {
   /** The world's box, which the layers span. */

@@ -1130,6 +1130,13 @@ out, and its place keeps its dot (#2408). A map that would leave out the stop
 just before or after the page's own is laid again by how many stops away each
 place is. The places page's chart, which zooms, writes every name. The layout
 reads the reached stops and the frame alone, never a dot under fog.
+
+Its boxes are in `rem`, and the browser measures the map in text pixels
+(`useFrameWidth`), so a map at 200% text is laid out as one half as wide
+(#2454). The server sends two layouts, a phone's at the usual text and at twice
+that, and a container query shows the one for the room there is until the
+browser has measured the map, or for good with JavaScript off. Under 17.75rem
+the names are drawn over the dots, since few spots are clear of them.
 `PlaceMap.test.tsx` checks every open place and how many names each map leaves
 out. On a routeless world the server chooses the names that fit and sends them
 with the map (`names`, `fitNames` in `placeNames.server.ts`, #2402): the page's

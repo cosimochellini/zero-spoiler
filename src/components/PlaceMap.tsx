@@ -59,11 +59,7 @@ export function PlaceMap({ label, map }: PlaceMapProps): ReactElement {
     <div
       aria-label={label}
       role="img"
-      {...stylex.props(
-        styles.frame,
-        styles.ratio(crop.width / crop.height),
-        map.names !== undefined && styles.measured,
-      )}
+      {...stylex.props(styles.frame, styles.ratio(crop.width / crop.height))}
     >
       <div
         {...stylex.props(
@@ -175,12 +171,13 @@ const styles = stylex.create({
     borderStyle: 'solid',
     borderWidth: rule.hair,
     overflow: 'hidden',
+    // The names are written by the map's own width (`PlaceMapMarks`).
+    containerType: 'inline-size',
+    isolation: 'isolate',
     position: 'relative',
     width: '100%',
   },
   ratio: (ratio: number) => ({ aspectRatio: ratio }),
-  // The names are written by the map's own width (`PlaceMapNames`).
-  measured: { containerType: 'inline-size' },
   // The whole chart, scaled so the stretch fills the window and moved so it
   // sits in it. The stops are placed on it as on the places page.
   world: { position: 'absolute' },

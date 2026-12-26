@@ -23,6 +23,11 @@ const { archive } = loadedSeries('one-piece')
 /** The map's width, inside its border, on screens of 320 and 390 px. */
 const SMALL = 286
 const PHONE = 356
+/** The same at 200% text, whose margins are wider. */
+const SMALL_LARGE = 254
+const PHONE_LARGE = 324
+/** The map the server assumes (`ASSUMED_PHONE`). */
+const ASSUMED = 375
 /** A map with room for every name. */
 const HUGE = 10_000
 
@@ -110,16 +115,28 @@ const LOST = {
   },
 }
 
+/** Pixels in a rem at 100% text. */
+const REM = 16
 /** A letter's width on average, a name's padding and its line, in pixels. */
 const LETTER = 6.6
 const PAD = 10
 const LINE = 17
 
-/** A name as the map draws it: its middle and its size, in pixels. */
-interface Drawn {
+/**
+ * How many names all the maps write on a 390 px screen at 200% text, at the
+ * last episode or chapter. Fewer is a map that reads worse.
+ */
+const WRITTEN_LARGE = { en: 133, it: 127 }
+
+/** A drawing's size, in pixels. */
+interface Size {
   height: number
-  id: string
   width: number
+}
+
+/** A name as the map draws it: its middle and its size, in pixels. */
+interface Drawn extends Size {
+  id: string
   x: number
   y: number
 }
@@ -141,11 +158,21 @@ function mapsAt(ask: Ask): [string, PlaceChartView][] {
   })
 }
 
-/** The names a map this wide writes, once the browser has measured it. */
-function namesOn(map: PlaceChartView, width: number): Drawn[] {
+/** The whole world's size round a map this wide. */
+function worldOf(map: PlaceChartView, width: number): Size {
   const { crop } = stretchOf(map, { regions: [], world: MAP })
   const scale = width / crop.width
-  const world = { height: MAP.box.height * scale, width: MAP.box.width * scale }
+
+  return { height: MAP.box.height * scale, width: MAP.box.width * scale }
+}
+
+/**
+ * The names a map this wide writes, once the browser has measured it, with
+ * the reader's text `text` times its usual size.
+ */
+function namesOn(map: PlaceChartView, width: number, text = 1): Drawn[] {
+  const world = worldOf(map, width)
+  document.documentElement.style.fontSize = `${String(REM * text)}px`
   vi.stubGlobal(
     'ResizeObserver',
     class {
@@ -158,6 +185,12 @@ function namesOn(map: PlaceChartView, width: number): Drawn[] {
       }
     },
   )
+
+  return drawnIn(map, world, text)
+}
+
+/** Every name drawn, read back in pixels. */
+function drawnIn(map: PlaceChartView, world: Size, text: number): Drawn[] {
   const { container, unmount } = renderWithProviders(
     <PlaceMap
       label="map"
@@ -167,17 +200,22 @@ function namesOn(map: PlaceChartView, width: number): Drawn[] {
   const names = Array.from(
     container.querySelectorAll<HTMLElement>('[data-chart-name]'),
     (name): Drawn => {
-      const read = (part: string): number =>
-        Number(name.style.getPropertyValue(`--x-${part}`).replace(/%|px/u, ''))
-      const box = read('width')
-      const letters = (name.textContent.length * LETTER + PAD) / box
+      const read = (part: string, unit: string): number => {
+        const value = name.style.getPropertyValue(`--x-${part}`)
+
+        expect(value.endsWith(unit), value).toBe(true)
+
+        return Number(value.slice(0, -unit.length))
+      }
+      const box = read('width', 'rem') * REM * text
+      const letters = ((name.textContent.length * LETTER + PAD) * text) / box
 
       return {
-        height: Math.ceil(letters - 0.001) * LINE,
+        height: Math.ceil(letters - 0.001) * LINE * text,
         id: name.dataset['chartName'] ?? '',
         width: box,
-        x: (read('left') / 100) * world.width,
-        y: (read('top') / 100) * world.height,
+        x: (read('left', '%') / 100) * world.width,
+        y: (read('top', '%') / 100) * world.height,
       }
     },
   )
@@ -186,15 +224,15 @@ function namesOn(map: PlaceChartView, width: number): Drawn[] {
   return names
 }
 
-/** The names that lie on another one by more than a pixel, in pairs. */
-function covered(names: Drawn[]): string[] {
+/** The names that lie on another by more than a pixel at 100% text, in pairs. */
+function covered(names: Drawn[], text = 1): string[] {
   return names.flatMap((a, index) =>
     names
       .slice(index + 1)
       .filter(
         (b) =>
-          Math.abs(a.x - b.x) < (a.width + b.width) / 2 - 1
-          && Math.abs(a.y - b.y) < (a.height + b.height) / 2 - 1,
+          Math.abs(a.x - b.x) < (a.width + b.width) / 2 - text
+          && Math.abs(a.y - b.y) < (a.height + b.height) / 2 - text,
       )
       .map((b) => `${a.id} on ${b.id}`),
   )
@@ -206,6 +244,7 @@ describe(
   () => {
     afterEach(() => {
       vi.unstubAllGlobals()
+      document.documentElement.style.removeProperty('font-size')
     })
 
     it.each(ASKS)('cover no other name, at $at in $locale', (ask) => {
@@ -224,6 +263,52 @@ describe(
         }
       }
     })
+
+    it.each(ASKS)('cover no other at 200% text, at $at in $locale', (ask) => {
+      for (const [id, map] of mapsAt(ask)) {
+        for (const width of [SMALL_LARGE, PHONE_LARGE]) {
+          const names = namesOn(map, width, 2)
+
+          expect(names[0]?.id, id).toBe(id)
+          expect(
+            covered(names, 2),
+            `${id} at ${String(width)}px`,
+          ).toStrictEqual([])
+        }
+      }
+    })
+
+    it.each(ASKS.slice(0, LAST))(
+      'are still written at 200% text, at $at in $locale',
+      (ask) => {
+        const names = mapsAt(ask).flatMap(([, map]) =>
+          namesOn(map, PHONE_LARGE, 2),
+        )
+
+        expect(names).toHaveLength(WRITTEN_LARGE[ask.locale])
+      },
+    )
+
+    // CSS shows one of the two, by the room the text has.
+    it.each(ASKS)(
+      'are laid out for both text sizes unmeasured, at $at in $locale',
+      (ask) => {
+        vi.stubGlobal('ResizeObserver', undefined)
+        for (const [id, map] of mapsAt(ask)) {
+          const world = worldOf(map, ASSUMED)
+          const usual = drawnIn(map, world, 1)
+          const large = usual.findLastIndex((name) => name.id === id)
+
+          expect(usual[0]?.id, id).toBe(id)
+          expect(large, id).toBeGreaterThan(0)
+          expect(covered(usual.slice(0, large)), id).toStrictEqual([])
+          expect(
+            covered(drawnIn(map, world, 2).slice(large), 2),
+            `${id} at 200%`,
+          ).toStrictEqual([])
+        }
+      },
+    )
 
     // More left out is a map that reads worse; none is a name on another.
     it.each(ASKS.slice(0, LAST))(
