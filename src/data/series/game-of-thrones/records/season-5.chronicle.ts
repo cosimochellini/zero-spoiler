@@ -668,6 +668,23 @@ export const season5Chronicles = {
         en: 'Prince Doran has [[areo-hotah|Areo Hotah]] bring his daughter [[arianne-martell|Arianne]] down from the Spear Tower. [[gerold-dayne|Gerold Dayne]] has not been caught, and the scar he left on Princess [[myrcella-baratheon|Myrcella]], a ward of their house, dishonours the Martells. Dorne, Doran admits, is the least populous of the Seven Kingdoms and could not survive open war with the Iron Throne, and Ser [[balon-swann|Balon Swann]] is on his way to Sunspear. Doran has not imprisoned Arianne’s companions but sent them away, and will not tell her who betrayed her. He tells her that he has worked at Lord [[tywin-lannister|Tywin]]’s downfall since he heard of Elia and her children, that Dorne will be Arianne’s, and that he had promised her to Prince [[viserys-targaryen|Viserys]]. Arianne’s brother is overseas on Doran’s errand.',
       },
     ),
+    // The sixth stage, Dorne and the Reach (#1980).
+    onScreen(
+      [51, 344],
+      { it: 'Un messaggio per il principe', en: 'A message for the prince' },
+      {
+        it: 'Nei Giardini dell’Acqua [[ellaria-sand|Ellaria]] aiuta Doran a sedersi sulla sedia a rotelle, e i due ricordano [[oberyn-martell|Oberyn]]. Doran confessa di aver invidiato al fratello la sua vita avventurosa. Poi il maestro di Doran gli porta un messaggio: [[myrcella-baratheon|Myrcella]] è morta. Prima che Doran possa reagire, una delle Serpi delle Sabbie pugnala alla schiena [[areo-hotah|Areo Hotah]], ed Ellaria pugnala Doran al petto. Le altre guardie non fanno nulla. Ellaria rinfaccia a Doran di non aver fatto niente quando sono stati uccisi la sorella e il fratello del principe, e gli dice che ora il popolo di Dorne sta con lei. Doran la supplica di risparmiare il figlio, [[trystane-martell|Trystane]], ma Ellaria lo deride, e Doran muore sul pavimento.',
+        en: 'In the Water Gardens, [[ellaria-sand|Ellaria]] helps Doran into his wheelchair, and the two remember [[oberyn-martell|Oberyn]]. Doran says he envied his brother’s adventurous life. Then Doran’s maester brings him a message: [[myrcella-baratheon|Myrcella]] is dead. Before Doran can react, one of the Sand Snakes stabs [[areo-hotah|Areo Hotah]] in the back, and Ellaria stabs Doran in the chest. The other guards do nothing. Ellaria tells Doran that he did nothing when his sister and his brother were killed, and that Dorne’s people now stand with her. Doran begs Ellaria to spare his son, [[trystane-martell|Trystane]], but she scoffs, and Doran dies on the floor.',
+      },
+    ),
+    inBooks(
+      [51, 310],
+      { it: 'Un’imboscata sulla strada', en: 'An ambush on the road' },
+      {
+        it: 'A Lancia del Sole Doran offre un banchetto a ser [[balon-swann|Balon Swann]], con la figlia [[arianne-martell|Arianne]] alla sua destra. Balon gli presenta il teschio di ser [[gregor-clegane|Gregor Clegane]], lo invita a occupare il seggio di Dorne nel concilio ristretto e chiede che [[myrcella-baratheon|Myrcella]] e il figlio di Doran vadano ad Approdo del Re. Quando Doran propone di viaggiare per mare, Balon obietta che il mare è troppo pericoloso. Poi, nel solario, Doran rivela ad Arianne e alle Serpi delle Sabbie ciò che sa da un amico a corte: [[cersei-lannister|Cersei]] vuole far uccidere il figlio di Doran per strada da dei fuorilegge, e l’obiezione di Balon lo conferma. Doran vieta di fare del male ai suoi ospiti. Manda [[obara-sand|Obara]] con Balon a dare la caccia a [[gerold-dayne|Gerold Dayne]], [[nymeria-sand|lady Nym]] al concilio con Myrcella e [[tyene-sand|Tyene]] dal nuovo Alto Septon.',
+        en: 'At Sunspear, Doran holds a feast for Ser [[balon-swann|Balon Swann]], with his daughter [[arianne-martell|Arianne]] at his right. Balon presents the skull of Ser [[gregor-clegane|Gregor Clegane]], invites Doran to take Dorne’s seat on the small council, and asks that [[myrcella-baratheon|Myrcella]] and Doran’s son come to King’s Landing. When Doran suggests going by ship, Balon argues that the sea is too dangerous. Afterwards, in his solar, Doran tells Arianne and the Sand Snakes what a friend at court has told him: [[cersei-lannister|Cersei]] plans to have Doran’s son killed on the road by outlaws, and Balon’s objection to the sea confirms it. Doran forbids any harm to his guests. He sends [[obara-sand|Obara]] with Balon to hunt [[gerold-dayne|Gerold Dayne]], [[nymeria-sand|Lady Nym]] to the council with Myrcella, and [[tyene-sand|Tyene]] to the new High Septon.',
+      },
+    ),
   ],
   'areo-hotah': [
     inBooks(
@@ -702,6 +719,23 @@ export const season5Chronicles = {
         en: 'Areo Hotah escorts [[jaime-lannister|Jaime Lannister]] into the solar where [[doran-martell|Prince Doran]] receives him. Later Areo leads [[bronn|Bronn]] from the cells to the solar, where Bronn apologizes to [[trystane-martell|Trystane]] for hitting Trystane. The Martells will let Bronn go with Jaime on one condition, and Areo delivers it without a word, striking Bronn in the face with his elbow so hard that Bronn falls to the floor. In the courtyard, Areo brings [[ellaria-sand|Ellaria]] and the Sand Snakes before Doran, who makes Ellaria choose between swearing allegiance to him and death.',
       },
     ),
+    // The sixth stage, Dorne and the Reach (#1980).
+    onScreen(
+      [51, 344],
+      { it: 'Al fianco del principe', en: 'At the prince’s side' },
+      {
+        it: 'Areo Hotah è con il principe [[doran-martell|Doran]] nei Giardini dell’Acqua mentre [[ellaria-sand|Ellaria]] aiuta il principe a sedersi sulla sedia a rotelle e i due parlano di [[oberyn-martell|Oberyn]]. Poi il maestro di Doran porta la notizia che [[myrcella-baratheon|Myrcella]] è morta. Prima che Doran possa reagire, una delle Serpi delle Sabbie pugnala Areo alla schiena e lo uccide, ed Ellaria pugnala Doran al petto. Le altre guardie non fanno nulla. Rigirando il pugnale, Ellaria dice a Doran che ora il popolo di Dorne sta con lei.',
+        en: 'Areo Hotah is with Prince [[doran-martell|Doran]] in the Water Gardens as [[ellaria-sand|Ellaria]] helps the prince into his wheelchair and the two talk of [[oberyn-martell|Oberyn]]. Then Doran’s maester brings word that [[myrcella-baratheon|Myrcella]] is dead. Before Doran can react, one of the Sand Snakes stabs Areo in the back and kills him, and Ellaria stabs Doran in the chest. The other guards do nothing. Twisting her knife, Ellaria tells Doran that the people of Dorne are with her now.',
+      },
+    ),
+    inBooks(
+      [51, 310],
+      { it: 'Un avversario più duro', en: 'A harder foe' },
+      {
+        it: 'Areo Hotah è al banchetto di Lancia del Sole in cui ser [[balon-swann|Balon Swann]] della Guardia reale porta al principe [[doran-martell|Doran]] il teschio di ser [[gregor-clegane|Gregor Clegane]]. Osservando Balon, Areo lo giudica un avversario più duro di quanto fosse ser [[arys-oakheart|Arys Oakheart]], e si chiede se anche con lui si arriverà a combattere. Areo nota che le figlie di Oberyn non si uniscono al brindisi di Doran a re [[tommen-baratheon|Tommen]]. Dopo il banchetto Areo è nel solario del principe mentre Doran espone i suoi piani ad [[arianne-martell|Arianne]], [[obara-sand|Obara]], [[nymeria-sand|lady Nym]] e [[tyene-sand|Tyene]]: [[myrcella-baratheon|Myrcella]] dovrà dire a Balon che è stato [[gerold-dayne|Gerold Dayne]] a uccidere Arys.',
+        en: 'Areo Hotah is at the feast in Sunspear where Ser [[balon-swann|Balon Swann]] of the Kingsguard brings Prince [[doran-martell|Doran]] the skull of Ser [[gregor-clegane|Gregor Clegane]]. Watching Balon, Areo judges him a harder foe than Ser [[arys-oakheart|Arys Oakheart]] was, and wonders whether it will come to a fight between them too. Areo notes that Oberyn’s daughters do not join Doran’s toast to King [[tommen-baratheon|Tommen]]. After the feast Areo is in Doran’s solar while the prince shares his plans with [[arianne-martell|Arianne]], [[obara-sand|Obara]], [[nymeria-sand|Lady Nym]] and [[tyene-sand|Tyene]]: [[myrcella-baratheon|Myrcella]] is to tell Balon that it was [[gerold-dayne|Gerold Dayne]] who killed Arys.',
+      },
+    ),
   ],
   'trystane-martell': [
     onScreen(
@@ -718,6 +752,15 @@ export const season5Chronicles = {
       {
         it: 'Trystane siede accanto alla principessa [[myrcella-baratheon|Myrcella]] quando il padre, il principe [[doran-martell|Doran]], riceve [[jaime-lannister|Jaime Lannister]]. Doran accetta di rimandare Myrcella ad Approdo del Re, come ordina re [[tommen-baratheon|Tommen]], ma Trystane partirà con lei per prendere il seggio dello zio [[oberyn-martell|Oberyn]] nel concilio ristretto, e il fidanzamento resterà valido. Myrcella è felicissima. Quando si parla di [[bronn|Bronn]], che ha steso Trystane nei giardini, Trystane dice di aver imparato da Doran il valore della clemenza, ma pone una condizione: [[areo-hotah|Areo Hotah]] colpisce Bronn in faccia con il gomito, per ripagarlo.',
         en: 'Trystane sits with Princess [[myrcella-baratheon|Myrcella]] when his father, [[doran-martell|Prince Doran]], receives [[jaime-lannister|Jaime Lannister]]. Doran agrees to send Myrcella back to King’s Landing, as King [[tommen-baratheon|Tommen]] commands, but Trystane will go with her, to take his uncle [[oberyn-martell|Oberyn]]’s seat on the small council, and the betrothal will stand. Myrcella is delighted. When talk turns to [[bronn|Bronn]], who knocked Trystane down in the gardens, Trystane says he has learned the value of mercy from Doran, but sets one condition: [[areo-hotah|Areo Hotah]] strikes Bronn in the face with his elbow, as payback.',
+      },
+    ),
+    // The sixth stage, Dorne and the Reach (#1980).
+    onScreen(
+      [51, 310],
+      { it: 'La scelta dell’avversaria', en: 'A choice of opponent' },
+      {
+        it: 'Trystane è sulla sua nave quando due delle Serpi delle Sabbie, [[obara-sand|Obara]] e un’altra delle sorelle, salgono a bordo e annunciano di essere venute a ucciderlo. La sorella di Obara lascia scegliere a Trystane quale delle due affrontare, e Trystane sceglie la sorella. Mentre Trystane la fronteggia, Obara gli trafigge la nuca con una lancia, e il principe muore.',
+        en: 'Trystane is aboard his ship when two of the Sand Snakes, [[obara-sand|Obara]] and another of the sisters, come aboard and announce that they have come to kill him. Obara’s sister lets Trystane choose which of the two he will fight, and Trystane chooses the sister. As Trystane faces her, Obara drives a spear through the back of his head, and he dies.',
       },
     ),
   ],
@@ -754,6 +797,31 @@ export const season5Chronicles = {
         en: 'In the cells of the Water Gardens, Obara tries to sleep while two of her sisters spar out of boredom, and the guards come to free [[bronn|Bronn]]. Later [[areo-hotah|Areo Hotah]] brings Obara, her sisters and [[ellaria-sand|Ellaria]] before [[doran-martell|Prince Doran]] in the courtyard. Doran gives Ellaria the choice between swearing allegiance to him and death. Holding back tears, Ellaria kneels and kisses his hand, and Doran forgives her, warning that he does not believe in third chances.',
       },
     ),
+    // The sixth stage, Dorne and the Reach (#1980).
+    onScreen(
+      [51, 310],
+      { it: 'Sulla nave del principe', en: 'Aboard the prince’s ship' },
+      {
+        it: 'Obara e un’altra delle Serpi delle Sabbie salgono sulla nave di [[trystane-martell|Trystane]], il figlio del principe Doran, e annunciano di essere venute a ucciderlo. La sorella di Obara lascia scegliere a Trystane quale delle due affrontare, e Trystane sceglie la sorella. Mentre Trystane la fronteggia, Obara gli trafigge la nuca con una lancia, e il principe cade morto.',
+        en: 'Obara and another of the Sand Snakes come aboard the ship of Prince Doran’s son, [[trystane-martell|Trystane]], and announce that they have come to kill him. Obara’s sister lets Trystane choose which of the two he will fight, and Trystane chooses the sister. While Trystane faces her, Obara drives a spear through the back of his head, and he falls dead.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Zittita', en: 'Cut short' },
+      {
+        it: 'Obara e le altre Serpi delle Sabbie sono con [[ellaria-sand|Ellaria]] nei Giardini dell’Acqua quando arriva [[olenna-tyrell|Olenna Tyrell]], in lutto per il figlio e per i nipoti. Quando le Serpi delle Sabbie cercano di parlare, Olenna le zittisce. Ellaria propone di allearsi contro [[cersei-lannister|Cersei]], che ha mosso guerra a entrambe le parti. Olenna risponde che non è la sopravvivenza ciò che cerca, ed Ellaria le offre giustizia e vendetta. In quel momento [[varys|Varys]] si fa avanti e dà un nome allo scopo dell’alleanza: fuoco e sangue.',
+        en: 'Obara and the other Sand Snakes are with [[ellaria-sand|Ellaria]] in the Water Gardens when [[olenna-tyrell|Olenna Tyrell]] comes, in mourning for her son and grandchildren. When the Sand Snakes try to speak, Olenna cuts them short. Ellaria proposes that the two sides work together against [[cersei-lannister|Cersei]], who has made war on them both. Olenna answers that survival is not what she is after, and Ellaria offers her justice and vengeance. At that, [[varys|Varys]] steps out and gives the alliance its aim: fire and blood.',
+      },
+    ),
+    inBooks(
+      [51, 310],
+      { it: 'Verso Alto Eremo', en: 'To High Hermitage' },
+      {
+        it: 'Liberata dalla Torre della Lancia, Obara è al banchetto di Lancia del Sole in cui ser [[balon-swann|Balon Swann]] porta il teschio di ser [[gregor-clegane|Gregor Clegane]], e non si unisce al brindisi del principe [[doran-martell|Doran]] a re [[tommen-baratheon|Tommen]]. Più tardi Obara spinge la sedia di Doran fino al solario, con troppa foga per i gusti del principe, e dà al teschio un bacio beffardo. Quando Obara definisce la morte della Montagna un inizio e invoca la guerra contro i Lannister, [[ellaria-sand|Ellaria]] si allarma. Doran fa giurare fedeltà a Obara e alle sorelle prima di rivelare il complotto della regina contro il figlio del principe. Poi Doran ordina a Obara di guidare ser Balon fino ad Alto Eremo, per dare la caccia a [[gerold-dayne|Gerold Dayne]].',
+        en: 'Freed from the Spear Tower, Obara is at the feast in Sunspear where Ser [[balon-swann|Balon Swann]] brings the skull of Ser [[gregor-clegane|Gregor Clegane]], and she does not join Prince [[doran-martell|Doran]]’s toast to King [[tommen-baratheon|Tommen]]. Afterwards Obara wheels Doran to his solar, too roughly for his liking, and gives the skull a mocking kiss. When Obara calls the Mountain’s death a start and speaks for war with the Lannisters, [[ellaria-sand|Ellaria]] is alarmed. Doran has Obara and her sisters swear loyalty to him before he tells them of the queen’s plot against Doran’s son. Then Doran orders Obara to lead Ser Balon to High Hermitage, to hunt down [[gerold-dayne|Gerold Dayne]].',
+      },
+    ),
   ],
   'nymeria-sand': [
     inBooks(
@@ -764,6 +832,15 @@ export const season5Chronicles = {
         en: 'On the road back to Sunspear, Prince Doran’s party comes upon Lady Nym, one of [[oberyn-martell|Oberyn Martell]]’s bastard daughters. She is far more tactful than her elder sister Obara, but just as set on avenging their father. Nym scoffs at Obara’s call for war: she needs only her sister [[tyene-sand|Tyene]], and the two of them will kill Queen [[cersei-lannister|Cersei]], [[jaime-lannister|Jaime]], Lord [[tywin-lannister|Tywin]] and King [[tommen-baratheon|Tommen]]. Doran says that Oberyn was only meant to take the measure of [[joffrey-baratheon|Joffrey]]’s court, not to avenge Elia. Nym answers that her sisters and she will not wait seventeen years for their vengeance. Later Doran has Nym locked in the Spear Tower.',
       },
     ),
+    // The sixth stage, Dorne and the Reach (#1980).
+    inBooks(
+      [51, 310],
+      { it: 'Il seggio di Dorne', en: 'Dorne’s seat' },
+      {
+        it: 'Liberata dalla Torre della Lancia, lady Nym è al banchetto di Lancia del Sole in cui ser [[balon-swann|Balon Swann]] presenta il teschio di ser [[gregor-clegane|Gregor Clegane]], e come le sorelle non si unisce al brindisi a re [[tommen-baratheon|Tommen]]. Più tardi, nel suo solario, il principe [[doran-martell|Doran]] fa giurare fedeltà a Nym, a [[obara-sand|Obara]] e a [[tyene-sand|Tyene]], poi rivela che [[cersei-lannister|Cersei]] trama per far uccidere il figlio del principe lungo la strada. Le sorelle sono furiose, ma Doran vieta loro di fare del male a Balon, che è suo ospite. Nym dovrà invece riportare [[myrcella-baratheon|Myrcella]] ad Approdo del Re e occupare il seggio di Dorne nel concilio ristretto.',
+        en: 'Released from the Spear Tower, Lady Nym is at the feast in Sunspear where Ser [[balon-swann|Balon Swann]] presents the skull of Ser [[gregor-clegane|Gregor Clegane]], and like her sisters she does not join the toast to King [[tommen-baratheon|Tommen]]. In his solar afterwards, Prince [[doran-martell|Doran]] has Nym, [[obara-sand|Obara]] and [[tyene-sand|Tyene]] swear loyalty to him, then tells them that [[cersei-lannister|Cersei]] plots to have Doran’s son killed on the road. The sisters are enraged, but Doran forbids them to harm Balon, a guest under his roof. Instead Nym is to take [[myrcella-baratheon|Myrcella]] back to King’s Landing and claim Dorne’s seat on the small council.',
+      },
+    ),
   ],
   'tyene-sand': [
     inBooks(
@@ -772,6 +849,15 @@ export const season5Chronicles = {
       {
         it: 'Tyene Sand, un’altra delle figlie bastarde di [[oberyn-martell|Oberyn Martell]], aspetta lo zio, il principe Doran, nella sala del trono di Lancia del Sole, ricamando. Gli offre la stoffa, che ritrae il padre su un destriero delle sabbie, perché Doran non dimentichi Oberyn. Lo esorta a dare subito in sposa [[myrcella-baratheon|Myrcella]] a suo figlio e a incoronarla, come si usa a Dorne: la regina reggente e Alto Giardino marcerebbero su Dorne e si dissanguerebbero nei suoi passi e nei suoi deserti. Quando Tyene allunga la mano verso lo zio, il capitano delle guardie batte il calcio dell’ascia sul pavimento e le ordina di scendere dal palco. Dopo che se n’è andata, un maestro controlla che il principe non sia stato punto dagli aghi di Tyene. Poco dopo Doran la fa rinchiudere nella Torre della Lancia.',
         en: 'Tyene Sand, another of [[oberyn-martell|Oberyn Martell]]’s bastard daughters, waits for her uncle, Prince Doran, in the throne room at Sunspear, embroidering. She offers him the cloth, which shows her father on a sand steed, so that Doran will not forget Oberyn. She urges him to wed his son to [[myrcella-baratheon|Myrcella]] now and crown her, as is the Dornish way: the queen regent and Highgarden would march on Dorne and bleed in its passes and deserts. When Tyene reaches out to her uncle, the captain of his guards brings the butt of his longaxe down on the floor and orders her off the dais. After she leaves, a maester checks the prince for pricks from her needles. Soon after, Doran has her locked in the Spear Tower.',
+      },
+    ),
+    // The sixth stage, Dorne and the Reach (#1980).
+    inBooks(
+      [51, 310],
+      { it: 'Vicina all’Alto Septon', en: 'Close to the High Septon' },
+      {
+        it: 'Liberata con le sorelle dalla Torre della Lancia, Tyene è al banchetto di Lancia del Sole quando ser [[balon-swann|Balon Swann]] porta al principe [[doran-martell|Doran]] il teschio di ser [[gregor-clegane|Gregor Clegane]]. Tyene è contenta di sapere che la Montagna ha urlato per giorni prima che il veleno lo uccidesse, e quando si brinda a re [[tommen-baratheon|Tommen]] declina con un mormorio. Più tardi, nel suo solario, Doran fa giurare fedeltà a Tyene, a [[obara-sand|Obara]] e a [[nymeria-sand|lady Nym]] prima di rivelare i suoi piani. Tyene andrà ad Approdo del Re con Nym e, vestita da septa, cercherà di conquistare la fiducia del nuovo Alto Septon.',
+        en: 'Freed with her sisters from the Spear Tower, Tyene is at the feast in Sunspear when Ser [[balon-swann|Balon Swann]] brings Prince [[doran-martell|Doran]] the skull of Ser [[gregor-clegane|Gregor Clegane]]. Tyene is pleased to learn that the Mountain screamed for days before the poison killed him, and when a toast is raised to King [[tommen-baratheon|Tommen]], she declines with a murmur. Afterwards, in his solar, Doran has Tyene, [[obara-sand|Obara]] and [[nymeria-sand|Lady Nym]] swear their loyalty before he shares his plans. Tyene is to go to King’s Landing with Nym and, dressed as a septa, win the confidence of the new High Septon.',
       },
     ),
   ],
@@ -806,6 +892,15 @@ export const season5Chronicles = {
       {
         it: 'Arianne è prigioniera in cima alla Torre della Lancia. Non si aspettava che [[gerold-dayne|Gerold Dayne]] attaccasse [[myrcella-baratheon|Myrcella]]: Gerold è fuggito, ma ha lasciato una terribile cicatrice sul viso di Myrcella. Passano settimane in cui nessuno le rivolge la parola; una giovane serva accetta di portare una sua lettera a lord Fowler e non torna più. Poi [[areo-hotah|Areo Hotah]] la conduce dal padre. Il principe [[doran-martell|Doran]] le dice che la ferita di Myrcella ha disonorato la loro casa, che Dorne non sopravvivrebbe a una guerra con il Trono di Spade e che ser [[balon-swann|Balon Swann]] sta arrivando a Lancia del Sole. Arianne lo accusa di averla delusa per anni. Doran le rivela che Dorne sarà sua, che l’aveva promessa al principe [[viserys-targaryen|Viserys]] e che il fratello di Arianne è oltremare per volere del padre.',
         en: 'Arianne is a prisoner at the top of the Spear Tower. She never expected [[gerold-dayne|Gerold Dayne]] to attack [[myrcella-baratheon|Myrcella]]: Gerold escaped, but left a terrible scar on Myrcella’s face. Weeks pass with no one speaking to her; a young serving girl agrees to carry a letter of hers to Lord Fowler and never comes back. Then [[areo-hotah|Areo Hotah]] brings her before her father. [[doran-martell|Prince Doran]] tells her that Myrcella’s wound has dishonoured their house, that Dorne could not survive a war with the Iron Throne, and that Ser [[balon-swann|Balon Swann]] is on his way to Sunspear. Arianne tells him he has disappointed her for years. Doran reveals that Dorne will be hers, that he had promised her to Prince [[viserys-targaryen|Viserys]], and that Arianne’s brother is overseas on their father’s errand.',
+      },
+    ),
+    // The sixth stage, Dorne and the Reach (#1980).
+    inBooks(
+      [51, 310],
+      { it: 'Alla destra del padre', en: 'At her father’s right' },
+      {
+        it: 'Liberata dalla Torre della Lancia e ormai a conoscenza dei piani del padre, Arianne siede alla destra del principe [[doran-martell|Doran]], un posto di grande onore, al banchetto di Lancia del Sole per ser [[balon-swann|Balon Swann]], e guarda Balon presentare il teschio di ser [[gregor-clegane|Gregor Clegane]]. Più tardi Arianne raggiunge il padre e le Serpi delle Sabbie nel solario del principe. Doran spiega che [[myrcella-baratheon|Myrcella]] dirà a Balon che è stato [[gerold-dayne|Gerold Dayne]] a ferirla e a uccidere [[arys-oakheart|Arys]], e che [[obara-sand|Obara]] guiderà Balon fino ad Alto Eremo. Doran rivela anche che [[cersei-lannister|Cersei]] vuole far uccidere il fratello di Arianne lungo la strada per Approdo del Re.',
+        en: 'Freed from the Spear Tower and now aware of her father’s plans, Arianne sits at Prince [[doran-martell|Doran]]’s right, a place of high honour, at the feast in Sunspear for Ser [[balon-swann|Balon Swann]], and watches Balon present the skull of Ser [[gregor-clegane|Gregor Clegane]]. Afterwards Arianne joins her father and the Sand Snakes in his solar. Doran explains that [[myrcella-baratheon|Myrcella]] will tell Balon it was [[gerold-dayne|Gerold Dayne]] who wounded her and killed [[arys-oakheart|Arys]], and that [[obara-sand|Obara]] is to lead Balon to High Hermitage. Doran also reveals that [[cersei-lannister|Cersei]] means to have Arianne’s brother killed on the road to King’s Landing.',
       },
     ),
   ],
