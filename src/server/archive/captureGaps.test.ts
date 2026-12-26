@@ -440,3 +440,17 @@ describe('the stories that tell a capture', () => {
     })
   })
 })
+
+describe('Who’s-Who’s hideout', () => {
+  // On the covers alone (#2448): the two are silhouettes at 1139 and shown
+  // held at 1140. At 1145 Yamato has freed them.
+  it.each(['ulti', 'page-one'])(
+    'holds %s from chapter 1140 to 1145, never in the anime',
+    (owner) => {
+      expect(statusOf(owner).slice(1)).toStrictEqual([
+        ['captured', 1180, 1140, 'chapter'],
+        ['alive', 1180, 1145, 'chapter'],
+      ])
+    },
+  )
+})
