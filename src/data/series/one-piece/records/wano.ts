@@ -1679,6 +1679,14 @@ export const wano: OnePieceSaga = {
             en: 'Ninja at Orochi’s side',
           },
         },
+        {
+          episode: 1075,
+          chapter: 1048,
+          value: {
+            it: 'Ex capo dei Guardiani del cortile',
+            en: 'Former leader of the Oniwabanshu',
+          },
+        },
       ],
       log: {
         it: 'Guida i Guardiani del cortile, i ninja al servizio dello shogun Orochi, e lo serve da quando Orochi ha preso il potere. Shinobu era una dei suoi ninja e se n’è andata. Quando i suoi uomini sorprendono Robin a frugare in una stanza del castello durante un banchetto, le concede una sola possibilità di dire chi è e perché si trova lì, e le promette una morte rapida se dice la verità. Lei dà un nome falso, e quando i ninja la colpiscono la donna che hanno preso si sfalda: era una copia. I ninja si sparpagliano a cercare quella vera senza disturbare il banchetto.',
@@ -1711,6 +1719,15 @@ export const wano: OnePieceSaga = {
           value: {
             it: 'Di nuovo al fianco di Orochi',
             en: 'At Orochi’s side again',
+          },
+        },
+        // Orochi dies (ch. 1048, ep 1075).
+        {
+          episode: 1075,
+          chapter: 1048,
+          value: {
+            it: 'Un tempo capo dei Guardiani del cortile di Orochi',
+            en: 'Once leader of the Orochi Oniwabanshu',
           },
         },
       ],

@@ -34,12 +34,12 @@ describe.each(LOCALES)(
           )
 
         expect(pair(ch(631))?.type).toBe(
-          locale === 'en' ? 'Colleague' : 'Collega',
+          locale === 'en' ? 'Former colleague' : 'Ex collega',
         )
         expect(pair(ch(632))?.type).toBe(locale === 'en' ? english : italian)
         expect(pair(ch(1150))).toStrictEqual(pair(ch(632)))
         expect(pair(ep(1180))?.type).toBe(
-          locale === 'en' ? 'Colleague' : 'Collega',
+          locale === 'en' ? 'Former colleague' : 'Ex collega',
         )
       }
     })
