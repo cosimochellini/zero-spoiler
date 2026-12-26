@@ -1,6 +1,7 @@
 import { ALABASTA_CREWS } from './alabasta.factions'
 import { DRESSROSA_GROUPS } from './dressrosa.factions'
 import { EAST_BLUE_GROUPS } from './east-blue.factions'
+import { EGGHEAD_GROUPS } from './egghead.factions'
 import { FISH_MAN_ISLAND_GROUPS } from './fish-man-island.factions'
 import type { OnePieceEntity } from './saga'
 import { SKYPIEA_GROUPS } from './skypiea.factions'
@@ -421,6 +422,7 @@ export const WHOLE_CAKE_FACTIONS: OnePieceEntity[] = [
     visual: { art: 'ninja-pirate-mink-samurai-alliance', tint: 'orange' },
   },
   ...EAST_BLUE_GROUPS.wholeCake,
+  ...EGGHEAD_GROUPS.wholeCake,
 ]
 
 /** Named in Wano Country. */
@@ -466,6 +468,7 @@ export const WANO_FACTIONS: OnePieceEntity[] = [
   },
   ...EAST_BLUE_GROUPS.wano,
   ...WANO_GROUPS,
+  ...EGGHEAD_GROUPS.wano,
 ]
 
 /** Named after Wano. */
@@ -476,11 +479,12 @@ export const EGGHEAD_FACTIONS: OnePieceEntity[] = [
     kind: 'faction',
     revealedAtEpisode: 1117,
     revealedAtChapter: 1083,
-    name: { it: 'Cavalieri di Dio', en: 'Knights of God' },
+    name: { it: 'Cavalieri divini', en: 'Knights of God' },
     summary: {
       it: 'Cavalieri al servizio del Governo Mondiale. Dragon ne parla quando Sabo torna da Mary Geoise.',
       en: 'Knights who serve the World Government. Dragon speaks of them when Sabo comes back from Mary Geoise.',
     },
     visual: { art: 'knights-of-god', tint: 'sand' },
   },
+  ...EGGHEAD_GROUPS.egghead,
 ]

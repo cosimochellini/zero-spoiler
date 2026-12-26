@@ -879,8 +879,10 @@ saga's in `<saga>.factions.ts`, as
 [the Fish-Man Island saga's](content-provenance/one-piece-factions-fish-man-island.md)
 (#2015),
 [the Dressrosa saga's](content-provenance/one-piece-factions-dressrosa.md)
-(#2016) and [the Wano saga's](content-provenance/one-piece-factions-wano.md)
-(#2017). It opens no page until #2008. Filing and opening are separate: a series
+(#2016), [the Wano saga's](content-provenance/one-piece-factions-wano.md)
+(#2017), [the Egghead saga's](content-provenance/one-piece-factions-egghead.md)
+(#2018) and [the Elbaph saga's](content-provenance/one-piece-factions-elbaf.md)
+(#2019). It opens no page until #2008. Filing and opening are separate: a series
 lists `faction` in its `kinds` with its first record, and
 `features.factionPages` opens `/{series}/{locale}/factions` and
 `/{series}/{locale}/factions/{id}`, the link in the bar, the links from a
@@ -1271,17 +1273,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                     | Count                                                   |
 | ------------------------- | ------------------------------------------------------- |
-| Records                   | 844                                                     |
+| Records                   | 852                                                     |
 | Characters                | 539                                                     |
 | Devil fruits              | 128                                                     |
-| Factions                  | 98                                                      |
+| Factions                  | 106                                                     |
 | Bodies of power           | 15, with 119 seats                                      |
 | Arcs, places, ships       | 34 · 43 · 2                                             |
 | Saga modules              | 12, plus one for the devil fruits                       |
-| Line drawings             | 844, one per record, plus 459 redrawings of 259 records |
+| Line drawings             | 852, one per record, plus 460 redrawings of 260 records |
 | Chronicle stories         | 1924, for 353 characters                                |
-| Dated timelines           | 2987                                                    |
-| Affiliation steps         | 1057                                                    |
+| Dated timelines           | 2991                                                    |
+| Affiliation steps         | 1118                                                    |
 | Status steps              | 943                                                     |
 | Origins that link a place | 120                                                     |
 | Later visits to places    | 14                                                      |

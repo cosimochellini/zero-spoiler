@@ -37,6 +37,15 @@ const REAL_NAMES = [
     chapter: 728,
     episode: 660,
   },
+  {
+    // Her family, one episode after her name: ch. 1137, ep. 1167 (#2019).
+    id: 'gunko',
+    title: 'Gunko',
+    real: 'Manmayer Gunko',
+    said: /manmayer/iu,
+    chapter: 1137,
+    episode: 1167,
+  },
 ]
 
 /** The keys at which a payload says a name. */

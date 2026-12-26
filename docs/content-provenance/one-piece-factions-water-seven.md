@@ -210,7 +210,8 @@ are not covered there.
 - **Nobody filed.** The Just Eleven Jurymen, the Watchdog Unit, the Fanged Toad
   Pirates, the Candy Pirates.
 - **Not a group.** Tonjit's tribe, which has no name; Shift Station; the Walrus
-  School (Saul, #2019).
+  School (Saul), until [the Elbaph saga](one-piece-factions-elbaf.md) met its
+  staff (#2019).
 - **Cipher Pol 9 on the run**, on the covers from chapter 491: its members keep
   their seats until Cipher Pol 0 (owner, 2026-11-07).
 - **No group**: Tonjit, Chimney. The tags of Kuzan, Lucci, Kaku, Kalifa, Blueno,

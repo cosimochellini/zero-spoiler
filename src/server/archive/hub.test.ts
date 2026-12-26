@@ -66,6 +66,8 @@ describe('the count on the hub', () => {
   const { archive } = ONE_PIECE_LOADED
   const episodeOnly = plant(archive, 'episode').archive
   const chapterOnly = plant(archive, 'chapter').archive
+  // One Piece files records the manga alone tells: only its reader counts them.
+  const told = archive.entities.filter(({ source }) => source !== 'chapter')
   const planted = episodeOnly.entities.length - archive.entities.length
   const countAt = (
     base: typeof archive,
@@ -82,10 +84,8 @@ describe('the count on the hub', () => {
   ] as const)(
     'counts the episode-only records for $reader reader',
     ({ bookmark }) => {
-      expect(countAt(episodeOnly, bookmark)).toBe(
-        archive.entities.length + planted,
-      )
-      expect(countAt(chapterOnly, bookmark)).toBe(archive.entities.length)
+      expect(countAt(episodeOnly, bookmark)).toBe(told.length + planted)
+      expect(countAt(chapterOnly, bookmark)).toBe(told.length)
     },
   )
 
@@ -99,8 +99,8 @@ describe('the count on the hub', () => {
   })
 
   it('counts only what both sources tell for a reader with no bookmark', () => {
-    expect(countAt(episodeOnly, null)).toBe(archive.entities.length)
-    expect(countAt(chapterOnly, null)).toBe(archive.entities.length)
+    expect(countAt(episodeOnly, null)).toBe(told.length)
+    expect(countAt(chapterOnly, null)).toBe(told.length)
   })
 })
 

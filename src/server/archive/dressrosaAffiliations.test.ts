@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 
 import type { LocalizedText } from '~/data/types'
 import { FACTION_LABELS } from '~/i18n/dictionaries/one-piece/factions'
+import { CORRECT, correctionIn, textsOf } from '~/test/affiliationLines'
 import {
   FACTION_UNITS,
   type FactionUnit,
@@ -180,6 +181,7 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
         'Di nuovo libero, dopo la prigionia da Big Mom',
         'Free again, after his captivity under Big Mom',
       ],
+      [null, 1078, 'NEO MADS, fondatore', 'NEO MADS, founder'],
     ],
   ],
   [
@@ -720,43 +722,6 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
     ],
   ],
   [
-    'hajrudin',
-    'affiliation',
-    [
-      [639, 714, 'Gladiatore del colosseo', 'Colosseum gladiator'],
-      [
-        744,
-        799,
-        'Vuole rifondare i Pirati Giganti Guerrieri con altri quattro giganti',
-        'Means to re-form the Giant Warrior Pirates with four other giants',
-      ],
-      [
-        745,
-        800,
-        'Grande Flotta di Cappello di Paglia, con altri quattro giganti',
-        'Straw Hat Grand Fleet, with four other giants',
-      ],
-      [
-        null,
-        896,
-        'Nuovi Pirati Giganti Guerrieri, capitano; Grande Flotta di Cappello di Paglia',
-        'New Giant Warrior Pirates, captain; Straw Hat Grand Fleet',
-      ],
-      [
-        1159,
-        null,
-        'Nuovi Pirati Giganti Guerrieri, capitano; Grande Flotta di Cappello di Paglia',
-        'New Giant Warrior Pirates, captain; Straw Hat Grand Fleet',
-      ],
-      [
-        1160,
-        1130,
-        'Nuovi Pirati Giganti Guerrieri, capitano; Grande Flotta di Cappello di Paglia; figlio del re di Erbaf',
-        'New Giant Warrior Pirates, captain; Straw Hat Grand Fleet; son of the King of Elbaph',
-      ],
-    ],
-  ],
-  [
     'ideo',
     'affiliation',
     [
@@ -993,60 +958,6 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       ],
     ],
   ],
-  [
-    'gerd',
-    'affiliation',
-    [
-      [
-        null,
-        901,
-        'Nuovi Pirati Giganti Guerrieri, medico',
-        'New Giant Warrior Pirates, doctor',
-      ],
-      [
-        1161,
-        1130,
-        'Nuovi Pirati Giganti Guerrieri, medico',
-        'New Giant Warrior Pirates, doctor',
-      ],
-    ],
-  ],
-  [
-    'road',
-    'affiliation',
-    [
-      [
-        1159,
-        1129,
-        'Nuovi Pirati Giganti Guerrieri, navigatore',
-        'New Giant Warrior Pirates, navigator',
-      ],
-    ],
-  ],
-  [
-    'goldberg',
-    'affiliation',
-    [
-      [
-        1161,
-        1131,
-        'Nuovi Pirati Giganti Guerrieri, cuoco',
-        'New Giant Warrior Pirates, cook',
-      ],
-    ],
-  ],
-  [
-    'stansen',
-    'affiliation',
-    [
-      [
-        1165,
-        1135,
-        'Nuovi Pirati Giganti Guerrieri',
-        'New Giant Warrior Pirates',
-      ],
-    ],
-  ],
 ]
 
 /**
@@ -1072,7 +983,6 @@ const CORRECTED = [
   ['don-chinjao', 'il comando del Naviglio degli Otto Tesori', 'Flotta Happo'],
   ['don-chinjao', 'Chinjao family, a gang from Kano Country', 'Kano Kingdom'],
   ['sai', 'Chinjao family, a gang from Kano Country', 'Kano Kingdom'],
-  ['boo', 'The Chinjao family of Kano Country steps in', 'Chinjao Family'],
   [
     'gambia',
     'È l’ufficiale di stato maggiore dei Pirati Barto Club',
@@ -1222,11 +1132,13 @@ describe('the affiliations and roles of the Dressrosa saga’s characters', () =
   )
 
   it.each(CORRECTED)('call %s’s group “%s”', (id, said, gone) => {
-    const record = recordIn(archive, id)
-    const texts = JSON.stringify([record.summary, archive.dossierOf(record)])
+    expect(correctionIn(textsOf(id), said, gone)).toStrictEqual(CORRECT)
+  })
 
-    expect(texts).toContain(said)
-    expect(texts).not.toContain(gone)
+  // The capital alone was wrong here, so the case counts.
+  it('write the Chinjao family as the other families', () => {
+    expect(textsOf('boo')).toContain('The Chinjao family of Kano Country')
+    expect(textsOf('boo')).not.toContain('Chinjao Family')
   })
 
   it.each(SUMMARIES)('say of %s “%s” and “%s”', (id, italian, english) => {

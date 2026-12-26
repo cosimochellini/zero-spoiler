@@ -282,28 +282,6 @@ const MOVED: Moved[] = [
     'Cast off by Big Mom',
     'Straw Hat Pirates, Nami’s partner',
   ],
-  // #2231: Garling takes his seat before Im kills him.
-  [
-    'jaygarcia-saturn',
-    1155,
-    1125,
-    'Five Elders, Warrior God of Science and Defence',
-    'Former member of the Five Elders',
-  ],
-  [
-    'figarland-garling',
-    1155,
-    1125,
-    'Knights of God, Supreme Commander',
-    'Five Elders, Warrior God of Science and Defence',
-  ],
-  [
-    'alpha',
-    1135,
-    1101,
-    'Bonney’s nurse',
-    'World Government, intelligence agent',
-  ],
   // #1091: the steps the crews' seats on the power page stand on.
   [
     'monkey-d-luffy',

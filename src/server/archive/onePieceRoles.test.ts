@@ -719,7 +719,7 @@ const ROLES: { changes: Change[]; id: string }[] = [
     id: 'jaguar-d-saul',
     changes: [
       {
-        episode: 1164,
+        episode: 1163,
         chapter: 1133,
         from: role('Gigante naufragato a Ohara', 'Giant castaway on Ohara'),
         to: role('Insegnante di storia a Erbaf', 'History teacher on Elbaph'),
@@ -1307,7 +1307,7 @@ const ROLES: { changes: Change[]; id: string }[] = [
         episode: 1155,
         chapter: 1125,
         from: role(
-          'Comandante supremo dei Cavalieri di Dio',
+          'Comandante supremo dei Cavalieri divini',
           'Supreme Commander of the Knights of God',
         ),
         to: role('Uno dei Cinque Astri di Saggezza', 'One of the Five Elders'),

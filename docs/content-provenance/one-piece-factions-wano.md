@@ -349,9 +349,10 @@ record opens is never covered there.
 
 - Kaido, Big Mom and Shiki in the Rocks Pirates: told as over at 958 / 957, so
   their lines say it there without a tag. A flashback that shows the crew from
-  inside could open and close the tie (#2019).
+  inside could open and close the tie: it does, for chapter readers, in
+  [the Elbaph saga](one-piece-factions-elbaf.md) (#2019).
 - Ulti and Page One: the covers of chapters 1139 to 1145 show them held by
-  Who's-Who. Outside this issue.
+  Who's-Who: #2448.
 - Hotei in the Mimawarigumi: only if his record opens at the first naming.
 - Scopper Gaban in the Roger Pirates: his record opens after the flashback.
 - Izo in the Kozuki family, Who's-Who in Cipher Pol 9, Queen in his old
@@ -401,7 +402,8 @@ record opens is never covered there.
 - Shinobu's summary said that she was in the service of the Kozuki from the
   start. It says "allied with" now, as her role; the role follows her at 975
   / 973.
-- Every Scabbard's line now says whom they serve, as Kin'emon's did.
+- The Scabbards' lines now say whom they serve, as Kin'emon's did; Ashura Doji's
+  only from 950 / 950.
 
 ### Timing changes for today's readers
 

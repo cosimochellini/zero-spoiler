@@ -1,3 +1,4 @@
+import { reopened } from '~/data/series/one-piece/steps'
 import type { Origin } from '~/data/types'
 
 import { dressrosaChronicles } from './dressrosa.chronicle'
@@ -54,6 +55,21 @@ const FOREST_WARRIOR: OnePieceAffiliation[] = [
     value: KUJA_CREW,
   },
 ]
+
+const SHIKI_ONCE_OF_ROCKS = {
+  it: 'Pirati Rocks, ex membro',
+  en: 'Rocks Pirates, former member',
+}
+
+const SHAKKY_ONCE_EMPRESS = {
+  it: 'Bar della Rapina, proprietaria; Tribù Kuja, un tempo sua imperatrice e capitana delle Pirate Kuja',
+  en: 'Shakky’s Rip-Off Bar, owner; Kuja tribe, once its empress and captain of the Kuja Pirates',
+}
+
+const NYON_ONCE_CAPTAIN = {
+  it: 'Amazon Lily, ex imperatrice e anziana; un tempo capitana delle Pirate Kuja, poi nei Pirati Rocks',
+  en: 'Amazon Lily, former empress and elder; once captain of the Kuja Pirates, then one of the Rocks Pirates',
+}
 
 export const summitWar: OnePieceSaga = {
   name: { it: 'Saga della guerra di Barbabianca', en: 'Summit War Saga' },
@@ -1580,6 +1596,19 @@ export const summitWar: OnePieceSaga = {
             en: 'Shakky’s Rip-Off Bar, owner',
           },
         },
+        // Told beside Hancock once Blackbeard has left Amazon Lily.
+        {
+          episode: 1088,
+          chapter: 1059,
+          factions: ['kuja-tribe'],
+          value: SHAKKY_ONCE_EMPRESS,
+        },
+        // First mate, then captain in chapter 1156; she leaves in chapter 1157.
+        ...reopened(SHAKKY_ONCE_EMPRESS, {
+          group: 'kuja-pirates',
+          chapters: [1156, 1157],
+          kept: ['kuja-tribe'],
+        }),
       ],
     },
     'silvers-rayleigh': {
@@ -2064,6 +2093,36 @@ export const summitWar: OnePieceSaga = {
             en: 'Bonney Pirates, on Egghead',
           },
         },
+        // Her childhood in Sorbet, told in a flashback: chapter 1098, episode
+        // 1132, to chapter 1101, episode 1135, where she sails away.
+        {
+          episode: 1132,
+          chapter: 1098,
+          factions: ['bonney-pirates', 'sorbet-kingdom'],
+          value: {
+            it: 'Pirati di Bonney, capitana; cresciuta nel Regno di Sorbet',
+            en: 'Bonney Pirates, captain; raised in the Sorbet Kingdom',
+          },
+        },
+        {
+          episode: 1135,
+          chapter: 1101,
+          factions: ['bonney-pirates'],
+          value: {
+            it: 'Pirati di Bonney, capitana; cresciuta nel Regno di Sorbet',
+            en: 'Bonney Pirates, captain; raised in the Sorbet Kingdom',
+          },
+        },
+        // The feast on the giants’ ship, bound for Elbaph.
+        {
+          episode: 1155,
+          chapter: 1124,
+          factions: ['bonney-pirates'],
+          value: {
+            it: 'Pirati di Bonney, capitana; partita da Egghead con i giganti; cresciuta nel Regno di Sorbet',
+            en: 'Bonney Pirates, captain; left Egghead with the giants; raised in the Sorbet Kingdom',
+          },
+        },
       ],
       origin: [{ episode: 392, value: { it: 'South Blue', en: 'South Blue' } }],
       epithet: [
@@ -2135,7 +2194,21 @@ export const summitWar: OnePieceSaga = {
         ...fishManIslandChronicles.sentomaru,
         ...eggheadChronicles.sentomaru,
       ],
-      role: { it: 'Guardia del corpo', en: 'Bodyguard' },
+      role: [
+        {
+          episode: 403,
+          chapter: 511,
+          value: { it: 'Guardia del corpo', en: 'Bodyguard' },
+        },
+        {
+          episode: 1142,
+          chapter: 1108,
+          value: {
+            it: 'Un tempo guardia del corpo del dottor Vegapunk',
+            en: 'Once Dr. Vegapunk’s bodyguard',
+          },
+        },
+      ],
       log: {
         it: 'All’inizio non vuole dire chi è, poi si lascia sfuggire il nome, e si vanta di avere la difesa più solida del mondo. Porta un’ascia enorme sulla schiena e una cintura da lottatore, e risponde alle domande con una scortesia che sembra studiata. Comanda i giganti corazzati che camminano fra le mangrovie, e li chiama con un ordine secco.',
         en: 'At first he will not say who he is, then lets his name slip, and he boasts of having the sturdiest defence in the world. A huge axe rides on his back above a wrestler’s belt, and he answers questions with a rudeness that seems rehearsed. He commands the armoured giants walking the mangroves, and calls them with a single flat order.',
@@ -2179,6 +2252,24 @@ export const summitWar: OnePieceSaga = {
           value: {
             it: 'Al comando dei serafini a Egghead, dalla parte del dottor Vegapunk',
             en: 'In command of the Seraphim at Egghead, on Dr. Vegapunk’s side',
+          },
+        },
+        // Kizaru beats him and takes his authority chip.
+        {
+          episode: 1125,
+          chapter: 1091,
+          value: {
+            it: 'Dalla parte del dottor Vegapunk; un tempo nella Marina',
+            en: 'On Dr. Vegapunk’s side; once of the Marines',
+          },
+        },
+        // Vegapunk dies.
+        {
+          episode: 1142,
+          chapter: 1108,
+          value: {
+            it: 'Un tempo guardia del corpo del dottor Vegapunk; un tempo nella Marina',
+            en: 'Once Dr. Vegapunk’s bodyguard; once of the Marines',
           },
         },
       ],
@@ -2293,6 +2384,31 @@ export const summitWar: OnePieceSaga = {
             en: 'Amazon Lily, former empress and elder',
           },
         },
+        // Seen with the old crew at God Valley. The episode page only lists her.
+        {
+          episode: 1130,
+          chapter: 1096,
+          source: 'chapter',
+          factions: ['kuja-tribe'],
+          value: {
+            it: 'Amazon Lily, ex imperatrice e anziana; un tempo dei Pirati Rocks',
+            en: 'Amazon Lily, former empress and elder; once of the Rocks Pirates',
+          },
+        },
+        // She leads the Kuja Pirates and steps down within the chapter.
+        {
+          episode: 1180,
+          chapter: 1156,
+          source: 'chapter',
+          factions: ['kuja-tribe'],
+          value: NYON_ONCE_CAPTAIN,
+        },
+        // She has joined the old crew by chapter 1157; it ends in chapter 1165.
+        ...reopened(NYON_ONCE_CAPTAIN, {
+          group: 'rocks-pirates',
+          chapters: [1157, 1165],
+          kept: ['kuja-tribe'],
+        }),
       ],
       origin: [
         {
@@ -3898,13 +4014,12 @@ export const summitWar: OnePieceSaga = {
       },
       status: [{ episode: 425, value: 'alive' }],
       affiliation: [
-        {
-          episode: 958,
-          value: {
-            it: 'Pirati Rocks, ex membro',
-            en: 'Rocks Pirates, former member',
-          },
-        },
+        { episode: 958, value: SHIKI_ONCE_OF_ROCKS },
+        // He is in the first crew of chapter 1155; it ends in chapter 1165.
+        ...reopened(SHIKI_ONCE_OF_ROCKS, {
+          group: 'rocks-pirates',
+          chapters: [1155, 1165],
+        }),
       ],
       epithet: [
         { episode: 425, value: { it: 'Leone dorato', en: 'Golden Lion' } },

@@ -311,19 +311,29 @@ function factionPoints(archive: SeriesArchive, medium: string): Bookmark[] {
     { mode: 'episode', episode: faction.revealedAtEpisode },
     { mode: 'chapter', chapter: faction.revealedAtChapter },
   ])
-  return [...archive.bookmarks, ...gates].filter(
+  const points = [...archive.bookmarks, ...gates].filter(
     (bookmark) => (bookmark?.mode ?? 'none') === medium,
   )
+  // A faction often opens where the sweep already stops: read it once.
+  const byPoint = new Map(
+    points.map((bookmark) => [JSON.stringify(bookmark), bookmark]),
+  )
+  return [...byPoint].map(([, bookmark]) => bookmark)
+}
+
+/** One reader's point, and who each page covers there. */
+interface Covering {
+  bookmark: Bookmark
+  pages: ReturnType<typeof pagesCovering>
 }
 
 /** Every page that ever covers each character, over these points. */
 function homesAcross(
-  archive: SeriesArchive,
-  points: Bookmark[],
+  coverings: Covering[],
 ): Map<string | undefined, Set<string>> {
   const homes = new Map<string | undefined, Set<string>>()
-  for (const bookmark of points) {
-    for (const [id, pages] of pagesCovering(archive, bookmark)) {
+  for (const { pages: covering } of coverings) {
+    for (const [id, pages] of covering) {
       const known = homes.get(id) ?? new Set<string>()
       homes.set(id, known)
       for (const page of pages) {
@@ -335,16 +345,15 @@ function homesAcross(
 }
 
 /** Where a page is open and somebody it covers at another point is not on it. */
-function gapsIn(archive: SeriesArchive, points: Bookmark[]): string[] {
-  const homes = homesAcross(archive, points)
+function gapsIn(archive: SeriesArchive, coverings: Covering[]): string[] {
+  const homes = homesAcross(coverings)
   const gaps: string[] = []
-  for (const bookmark of points) {
+  for (const { bookmark, pages: covering } of coverings) {
     const { archive: told, sees } = readerFor(archive, bookmark, 'en')
     const isOpen = (id = ''): boolean => {
       const entity = told.getEntity(id)
       return entity !== undefined && sees(entity)
     }
-    const covering = pagesCovering(archive, bookmark)
     for (const [id, [page]] of homes) {
       if (!covering.has(id) && isOpen(page) && !isOpen(id)) {
         gaps.push(`${String(id)} on ${String(page)}`)
@@ -370,12 +379,17 @@ describe('the fog of every series’ factions', () => {
   )(
     'covers each character of $slug on one page, and never moves them ($medium)',
     ({ archive, points }) => {
-      const moved = [...homesAcross(archive, points)]
+      // The slow part, so read once for both checks.
+      const coverings = points.map((bookmark) => ({
+        bookmark,
+        pages: pagesCovering(archive, bookmark),
+      }))
+      const moved = [...homesAcross(coverings)]
         .filter(([, pages]) => pages.size > 1)
         .map(([id, pages]) => [id, ...pages])
 
       expect(moved).toStrictEqual([])
-      expect(gapsIn(archive, points)).toStrictEqual([])
+      expect(gapsIn(archive, coverings)).toStrictEqual([])
     },
   )
 

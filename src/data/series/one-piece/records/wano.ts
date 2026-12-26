@@ -1749,6 +1749,16 @@ export const wano: OnePieceSaga = {
           factions: ['rocks-pirates'],
           value: { it: 'Pirati Rocks, capitano', en: 'Rocks Pirates, captain' },
         },
+        {
+          episode: 1180,
+          chapter: 1159,
+          source: 'chapter',
+          factions: ['rocks-pirates', 'davy-family'],
+          value: {
+            it: 'Pirati Rocks, capitano; Famiglia Davy',
+            en: 'Rocks Pirates, captain; Davy family',
+          },
+        },
       ],
       // Chapter 1159 (p. 13-14): he tells Harald that God Valley is home. No
       // episode adapts it yet.

@@ -774,7 +774,8 @@ describe('a faction label', () => {
     // Three reasons. The sweep's bookmarks fall outside the short stretch an
     // open eater stands in Baroque Works, the Bliking Pirates, Galley-La, the
     // laboratory, God's Army, Ohara's scholars, the Rumbar Pirates, Ace's old
-    // crew (460 / 551) or Drake's (923 / 929, as he turns into an allosaurus),
+    // crew (460 / 551), Drake's (923 / 929, as he turns into an allosaurus) or Sorbet
+    // (Kuma's and Bonney's past, 1130 / 1096 to 1135 / 1101),
     // in both units: their eaters' next entries tag them otherwise. No open eater ever
     // stands in the East Blue's crews, the rebel army, the giants' crew, the
     // Nefertari family, the duck squad, the salvagers' of Jaya and their
@@ -786,8 +787,11 @@ describe('a faction label', () => {
     // Sun Pirates, or the Dressrosa saga's Barrels Pirates, Beautiful Pirates,
     // Chinjao family, New Giant Warrior Pirates, Prodence, gym alliance and Yonta
     // Maria fleet, or the Wano saga's Mt. Atama Thieves, Orochi's ninja and
-    // Kyoshiro, Hyogoro and Shimotsuki families, so the fruit album never groups them, and Apoo has no fruit
-    // filed. The Supernovas are a body no affiliation tags, being one is no
+    // Kyoshiro, Hyogoro and Shimotsuki families, the Egghead saga's Cipher
+    // Pol 8, or the Elbaph saga's royal family, Walrus School and
+    // Figarland family, so the fruit album never groups them, and Apoo has no fruit
+    // filed. NEO MADS and the Davy family are in the manga alone: chapter readers get them, below, and
+    // episode readers never. The Supernovas are a body no affiliation tags, being one is no
     // allegiance. A faction added to this list needs a reason.
     expect(new Set(missed.map(({ faction }) => faction))).toStrictEqual(
       new Set([
@@ -801,9 +805,13 @@ describe('a faction label', () => {
         'bliking-pirates',
         'bluejam-pirates',
         'chinjao-family',
+        'cp8',
         'dadan-family',
+        'davy-family',
         'drake-pirates',
+        'elbaph-royal-family',
         'fallen-monk-pirates',
+        'figarland-family',
         'five-elders',
         'franky-family',
         'galley-la',
@@ -816,6 +824,7 @@ describe('a faction label', () => {
         'masira-pirates',
         'mt-atama-thieves',
         'nefertari-family',
+        'neo-mads',
         'new-fish-man-pirates',
         'new-giant-warrior-pirates',
         'on-air-pirates',
@@ -832,6 +841,7 @@ describe('a faction label', () => {
         'shandia',
         'shimotsuki-family',
         'shoujou-pirates',
+        'sorbet-kingdom',
         'spade-pirates',
         'sun-pirates',
         'super-spot-billed-duck-squad',
@@ -839,6 +849,7 @@ describe('a faction label', () => {
         'thriller-bark-victims-association',
         'toms-workers',
         'usopp-pirates',
+        'walrus-school',
         'white-berets',
         'world-nobles',
         'xxx-gym-alliance',
@@ -846,6 +857,23 @@ describe('a faction label', () => {
       ]),
     )
   })
+
+  it.each(['neo-mads', 'davy-family'] as const)(
+    'names %s to chapter readers alone',
+    (group) => {
+      const first = firstGroups()
+      const told = EVERY_LABEL.filter(({ faction }) => faction === group)
+
+      expect(
+        told.flatMap(({ at }) => (first.has(at) ? [[at, first.get(at)]] : [])),
+      ).toStrictEqual(
+        LOCALES.map((locale) => [
+          `${group} chapter ${locale}`,
+          FACTION_LABELS[locale][group],
+        ]),
+      )
+    },
+  )
 })
 
 /**

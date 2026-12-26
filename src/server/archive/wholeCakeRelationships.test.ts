@@ -189,18 +189,12 @@ describe.each(LOCALES)('Whole Cake Island verified events in %s', (locale) => {
       [ep(1178), ep(1179), ep(1180)],
       [ch(1148), ch(1149), ch(1150)],
     ] as const) {
-      expect(pair('im', 'manmayer-gunko', before)).toBeUndefined()
-      expect(pair('im', 'manmayer-gunko', possession)).toBeDefined()
+      expect(pair('im', 'gunko', before)).toBeUndefined()
+      expect(pair('im', 'gunko', possession)).toBeDefined()
       expect(pair('im', 'dorry', possession)).toBeUndefined()
       expect(
         projected('im', transformation, locale).map(({ person }) => person.id),
-      ).toStrictEqual([
-        'manmayer-gunko',
-        'dorry',
-        'brogy',
-        'figarland-garling',
-        'sabo',
-      ])
+      ).toStrictEqual(['gunko', 'dorry', 'brogy', 'figarland-garling', 'sabo'])
       expect(pair('im', 'dorry', before)).toBeUndefined()
     }
   })

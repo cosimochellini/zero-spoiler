@@ -30,6 +30,13 @@ const FORMER_WARLORD_ROLE = {
   en: 'Former Warlord',
 }
 
+/** Kuma after his rescue, on three steps that differ by tag alone. */
+/** From the flashback that tells his birth and his years in Sorbet. */
+const KUMA_OF_SORBET = {
+  it: 'Ex membro della Flotta dei Sette; schiavo dei Nobili Mondiali, liberato; nato nel Regno di Sorbet, poi suo re; un tempo ufficiale dell’Armata Rivoluzionaria',
+  en: 'Former Warlord; slave of the World Nobles, freed; born in the Sorbet Kingdom, later its king; once a Revolutionary Army officer',
+}
+
 export const skypiea: OnePieceSaga = {
   name: { it: 'Saga di Skypiea', en: 'Skypiea Saga' },
   entries: [
@@ -906,8 +913,8 @@ export const skypiea: OnePieceSaga = {
           chapter: 474,
           factions: ['blackbeard-pirates', 'warlords'],
           value: {
-            it: 'Pirati di Barbanera, capitano; Flotta dei Sette',
-            en: 'Blackbeard Pirates, captain; Seven Warlords',
+            it: 'Pirati di Barbanera, capitano; Flotta dei Sette; un tempo dei Pirati di Barbabianca',
+            en: 'Blackbeard Pirates, captain; Seven Warlords; formerly of the Whitebeard Pirates',
           },
         },
         // Gives up the title at Marineford at 485 (chapter 576), and is
@@ -917,8 +924,8 @@ export const skypiea: OnePieceSaga = {
           chapter: 576,
           factions: ['blackbeard-pirates'],
           value: {
-            it: 'Pirati di Barbanera, capitano; ex membro della Flotta dei Sette',
-            en: 'Blackbeard Pirates, captain; former Warlord',
+            it: 'Pirati di Barbanera, capitano; ex membro della Flotta dei Sette; un tempo dei Pirati di Barbabianca',
+            en: 'Blackbeard Pirates, captain; former Warlord; formerly of the Whitebeard Pirates',
           },
         },
         {
@@ -926,8 +933,18 @@ export const skypiea: OnePieceSaga = {
           chapter: 650,
           factions: ['blackbeard-pirates', 'emperors'],
           value: {
-            it: 'Pirati di Barbanera, capitano; Imperatore',
-            en: 'Blackbeard Pirates, captain; Emperor',
+            it: 'Pirati di Barbanera, capitano; Imperatore; un tempo dei Pirati di Barbabianca',
+            en: 'Blackbeard Pirates, captain; Emperor; formerly of the Whitebeard Pirates',
+          },
+        },
+        {
+          episode: 1180,
+          chapter: 1159,
+          source: 'chapter',
+          factions: ['blackbeard-pirates', 'emperors', 'davy-family'],
+          value: {
+            it: 'Pirati di Barbanera, capitano; Imperatore; Famiglia Davy; un tempo dei Pirati di Barbabianca',
+            en: 'Blackbeard Pirates, captain; Emperor; Davy family; formerly of the Whitebeard Pirates',
           },
         },
       ],
@@ -1019,6 +1036,20 @@ export const skypiea: OnePieceSaga = {
             it: 'Ex membro della Flotta dei Sette; schiavo dei Nobili Mondiali, liberato; un tempo ufficiale dell’Armata Rivoluzionaria e re di Sorbet',
             en: 'Former Warlord; slave of the World Nobles, freed; once a Revolutionary Army officer and king of Sorbet',
           },
+        },
+        // His years in Sorbet, told in a flashback: chapter 1096, episode 1130,
+        // to chapter 1099, episode 1133, where he leaves the throne.
+        {
+          episode: 1130,
+          chapter: 1096,
+          factions: ['sorbet-kingdom'],
+          value: KUMA_OF_SORBET,
+        },
+        {
+          episode: 1133,
+          chapter: 1099,
+          factions: ['independent'],
+          value: KUMA_OF_SORBET,
         },
       ],
       // Born under the 1129 caption "47 years ago, Sorbet Kingdom, South

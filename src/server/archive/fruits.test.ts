@@ -534,7 +534,7 @@ describe('a fruit and its eaters', () => {
             .find((record) => record.id === id)
           const covered = sheet.bands
             .flatMap((band) => band.covered)
-            .find((record) => record.handle === handleOf(id))
+            .find((record) => record.handle === handleOf(id, bookmark))
           const linked = eaters.some((eater) =>
             fruitLinks(eater, bookmark, locale).includes(id),
           )
@@ -937,9 +937,8 @@ describe('the saga view', () => {
 })
 
 const BY_ID = new Map<string, Entity>(fruits.map((fruit) => [fruit.id, fruit]))
-const BY_HANDLE = new Map<string, Entity>(
-  fruits.map((fruit) => [handleOf(fruit.id), fruit]),
-)
+const byHandleAt = (bookmark: Bookmark): Map<string, Entity> =>
+  new Map(fruits.map((fruit) => [handleOf(fruit.id, bookmark), fruit]))
 
 /** The fruits these ids or handles stand for. */
 function lookUp(keys: string[], from: Map<string, Entity>): Entity[] {
@@ -969,6 +968,7 @@ interface SagaViewAt {
 function sagaViewAt(bookmark: NonNullable<Bookmark>): SagaViewAt {
   const sheet = fruitAlbum(bookmark, 'en')
   const at = reveal(bookmark, ONE_PIECE_BOOKMARK)
+  const byHandle = byHandleAt(bookmark)
   const starts = sagaStarts(at.mode === 'chapter' ? 'chapter' : 'episode')
   const position =
     bookmark.mode === 'chapter' ?
@@ -982,9 +982,9 @@ function sagaViewAt(bookmark: NonNullable<Bookmark>): SagaViewAt {
         group.open.map(({ id }) => id),
         BY_ID,
       ),
-      covered: lookUp(group.covered, BY_HANDLE),
+      covered: lookUp(group.covered, byHandle),
     })),
-    later: lookUp(sheet.later, BY_HANDLE),
+    later: lookUp(sheet.later, byHandle),
     position,
     reached: starts.filter((saga) => saga.from <= position),
     sagaFor: (fruit) =>

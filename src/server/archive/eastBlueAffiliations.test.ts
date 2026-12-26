@@ -43,13 +43,6 @@ const LINES: Line[] = [
   ['helmeppo', 68, 83, 'Captain Morgan’s son', 'Marines, chore boy'],
   ['helmeppo', 879, 903, 'Marines, sergeant', 'Marines, lieutenant commander'],
   [
-    'helmeppo',
-    1114,
-    1080,
-    'Marines, lieutenant commander',
-    'Marines, lieutenant commander, member of SWORD',
-  ],
-  [
     'nami',
     31,
     71,

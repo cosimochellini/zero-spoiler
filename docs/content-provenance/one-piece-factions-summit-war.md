@@ -349,8 +349,8 @@ before.
 - **Whitebeard Pirates**: Vista, Jozu, Atmos and Blenheim stay current after the
   crew's defeat, told at 820. The wiki calls them former commanders; no synopsis
   read says that the crew was disbanded.
-- **Shakky** as a former empress of the Kuja (1088 / 1059): a tag there is no
-  spoiler, one at her record would be.
+- **Shakky** as a former empress of the Kuja (1088 / 1059): in
+  [the Elbaph saga](one-piece-factions-elbaf.md) (#2019).
 - The fifteen drawings, below.
 
 ## Texts changed
@@ -361,7 +361,8 @@ before.
 - Sentomaru: "Dr. Vegapunk's bodyguard" from 403 / 511, where it said "Marines"
   too; "Marines, Dr. Vegapunk's bodyguard" from 521 / 601; "In command of the
   Seraphim at Egghead, on Dr. Vegapunk's side" from 1100 / 1069, where it said
-  "Marines".
+  "Marines". Two later lines are of
+  [the Egghead saga](one-piece-factions-egghead.md) (#2018).
 - Marguerite, Sweet Pea, Aphelandra and, in the anime, Kikyo: "Kuja Pirates;
   Kuja tribe", and "Kuja pirate" as a role, from the points above. They were
   warriors of the tribe for good.
