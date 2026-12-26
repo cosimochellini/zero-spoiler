@@ -6,6 +6,7 @@ import {
   correctionIn,
   type Hidden,
   hiddenCases,
+  italianTexts,
   lineAt,
   lineCases,
   linesOf,
@@ -316,25 +317,25 @@ const TIMELINES: LineTimeline[] = [
       [
         786,
         831,
-        'Pirati di Big Mom, capitano; Imperatore; a capo della famiglia Charlotte',
+        'Pirati di Big Mom, capitana; Imperatrice; a capo della famiglia Charlotte',
         'Big Mom Pirates, captain; Emperor; head of the Charlotte family',
       ],
       [
         836,
         866,
-        'Pirati di Big Mom, capitano; Imperatore; a capo della famiglia Charlotte; un tempo tra i bambini della Casa delle Pecorelle',
+        'Pirati di Big Mom, capitana; Imperatrice; a capo della famiglia Charlotte; un tempo tra i bambini della Casa delle Pecorelle',
         'Big Mom Pirates, captain; Emperor; head of the Charlotte family; once among the children of the Sheep’s House',
       ],
       [
         958,
         957,
-        'Pirati di Big Mom, capitano; Imperatore; a capo della famiglia Charlotte; un tempo tra i bambini della Casa delle Pecorelle, poi dei Pirati Rocks',
+        'Pirati di Big Mom, capitana; Imperatrice; a capo della famiglia Charlotte; un tempo tra i bambini della Casa delle Pecorelle, poi dei Pirati Rocks',
         'Big Mom Pirates, captain; Emperor; head of the Charlotte family; once among the children of the Sheep’s House, then of the Rocks Pirates',
       ],
       [
         1080,
         1053,
-        'Pirati di Big Mom, capitano; caduta a Wano; a capo della famiglia Charlotte; un tempo tra i bambini della Casa delle Pecorelle, poi dei Pirati Rocks',
+        'Pirati di Big Mom, capitana; caduta a Wano; a capo della famiglia Charlotte; un tempo tra i bambini della Casa delle Pecorelle, poi dei Pirati Rocks',
         'Big Mom Pirates, captain; fell at Wano; head of the Charlotte family; once among the children of the Sheep’s House, then of the Rocks Pirates',
       ],
     ],
@@ -435,7 +436,7 @@ const TIMELINES: LineTimeline[] = [
       [
         796,
         835,
-        'Pirati di Big Mom, Sweet Commander; famiglia Charlotte',
+        'Pirati di Big Mom, generale dei dolci; famiglia Charlotte',
         'Big Mom Pirates, Sweet Commander; Charlotte family',
       ],
     ],
@@ -588,7 +589,7 @@ const TIMELINES: LineTimeline[] = [
       [
         812,
         854,
-        'Pirati di Big Mom, Sweet Commander; famiglia Charlotte',
+        'Pirati di Big Mom, generale dei dolci; famiglia Charlotte',
         'Big Mom Pirates, Sweet Commander; Charlotte family',
       ],
     ],
@@ -624,7 +625,7 @@ const TIMELINES: LineTimeline[] = [
       [
         825,
         860,
-        'Pirati di Big Mom, Sweet Commander; famiglia Charlotte',
+        'Pirati di Big Mom, generale dei dolci; famiglia Charlotte',
         'Big Mom Pirates, Sweet Commander; Charlotte family',
       ],
     ],
@@ -800,7 +801,7 @@ const TIMELINES: LineTimeline[] = [
     'affiliation',
     [[887, 907, 'Marina, viceammiraglio', 'Marines, vice admiral']],
   ],
-  ['wanda', 'role', [[754, 806, 'Mink di Zo', 'Mink of Zou']]],
+  ['wanda', 'role', [[754, 806, 'Visone di Zo', 'Mink of Zou']]],
   [
     'pedro',
     'role',
@@ -949,12 +950,12 @@ const SUMMARIES = [
   ],
   [
     'wanda',
-    'Una mink cane che ferma i Guardiani mentre attaccano Rufy, gli racconta come è stato distrutto il paese e gli offre un passaggio sulla sua cavalcatura.',
+    'Una visone cane che ferma i Guardiani mentre attaccano Rufy, gli racconta come è stato distrutto il paese e gli offre un passaggio sulla sua cavalcatura.',
     'A dog mink who stops the Guardians attacking Luffy, tells him how the country was ruined and offers him a ride on her mount.',
   ],
   [
     'pedro',
-    'Un mink giaguaro dei Guardiani della foresta di Zo, che li richiama da Rufy quando Wanda glielo chiede.',
+    'Un visone giaguaro dei Guardiani della foresta di Zo, che li richiama da Rufy quando Wanda glielo chiede.',
     'A jaguar mink of the Guardians of Zou’s forest, who calls them off Luffy when Wanda asks him to.',
   ],
   [
@@ -964,12 +965,12 @@ const SUMMARIES = [
   ],
   [
     'charlotte-daifuku',
-    'Il ministro dei fagiolini di Totto Land e il terzo figlio di Big Mom, dal cui corpo esce un genio gigantesco.',
+    'Il ministro dei fagiolini di Tottoland e il terzo figlio di Big Mom, dal cui corpo esce un genio gigantesco.',
     'The minister of beans of Totto Land and Big Mom’s third son, out of whose body comes a giant genie.',
   ],
   [
     'charlotte-oven',
-    'Il ministro della tostatura di Totto Land e il quarto figlio di Big Mom, che rende rovente tutto quello che tocca.',
+    'Il ministro della tostatura di Tottoland e il quarto figlio di Big Mom, che rende rovente tutto quello che tocca.',
     'The minister of browning of Totto Land and Big Mom’s fourth son, who makes whatever he touches burning hot.',
   ],
 ] as const
@@ -993,12 +994,12 @@ const LOGS = [
   ],
   [
     'charlotte-oven',
-    'È il quarto figlio della famiglia Charlotte e il ministro della tostatura di Totto Land. È enorme e porta un mantello arancione dal colletto alto, chiuso sul davanti da un grande fiocco giallo. Il calore viene dal suo corpo, e quello che tocca diventa rovente.',
+    'È il quarto figlio della famiglia Charlotte e il ministro della tostatura di Tottoland. È enorme e porta un mantello arancione dal colletto alto, chiuso sul davanti da un grande fiocco giallo. Il calore viene dal suo corpo, e quello che tocca diventa rovente.',
     'He is the fourth son of the Charlotte family and Totto Land’s minister of browning. He is huge, and wears a high-collared orange cape tied at the front with a big yellow bow. The heat comes from his own body, and whatever he touches turns burning hot.',
   ],
   [
     'charlotte-daifuku',
-    'È il terzo figlio della famiglia Charlotte e il ministro dei fagiolini di Totto Land. È altissimo e massiccio, con la testa rasata, dei baffetti e una lampada da genio sulla fibbia della cintura. Dal suo corpo esce un genio gigantesco che fa le cose al posto suo.',
+    'È il terzo figlio della famiglia Charlotte e il ministro dei fagiolini di Tottoland. È altissimo e massiccio, con la testa rasata, dei baffetti e una lampada da genio sulla fibbia della cintura. Dal suo corpo esce un genio gigantesco che fa le cose al posto suo.',
     'He is the third son of the Charlotte family and Totto Land’s minister of beans. He is very tall and broad, with a shaved head, a small moustache and a genie’s lamp on his belt buckle. A giant genie comes out of his body and does things for him.',
   ],
   [
@@ -1017,10 +1018,14 @@ const LOGS = [
 const CORRECTED = [
   [
     'pedro',
-    'e tra loro c’è Pedro, un mink giaguaro',
+    'e tra loro c’è Pedro, un visone giaguaro',
     'dalla cima di un albero',
   ],
   ['pedro', 'and among them is Pedro, a jaguar mink', 'from a treetop'],
+  ['charlotte-linlin', 'L’Imperatrice che regna su Tottoland', 'L’Imperatore'],
+  ['pound', 'un tempo sposò l’Imperatrice di Tottoland', 'l’Imperatore'],
+  ['whole-cake-island-arc', 'dove regna un’Imperatrice', 'un Imperatore'],
+  ['charlotte-perospero', 'la ciurma di un’Imperatrice', 'un Imperatore'],
   ['pedro', 'he gives the order to retreat', 'moonlit night'],
   [
     'charlotte-chiffon',
@@ -1699,8 +1704,15 @@ describe('the affiliations and roles of the characters Whole Cake Island’s gro
   })
 
   it('call the house and the Guardians by their Italian names alone', () => {
-    expect(JSON.stringify(archive)).not.toMatch(
+    expect(italianTexts()).not.toMatch(
       /Casa delle Pecore\b|Le Guardie (?:mentre|attaccano)/iu,
+    )
+  })
+
+  it('call the minks, Totto Land and its commanders by the dub’s words alone', () => {
+    // An id keeps the English word, between hyphens.
+    expect(italianTexts()).not.toMatch(
+      /(?<!-)\bminks?\b(?!-)|Totto[ -]Land|Sweet Commander/iu,
     )
   })
 

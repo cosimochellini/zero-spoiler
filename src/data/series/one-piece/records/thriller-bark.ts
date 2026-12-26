@@ -496,7 +496,7 @@ export const thrillerBark: OnePieceSaga = {
         {
           episode: 797,
           chapter: 835,
-          value: { it: 'Totto Land', en: 'Totto Land' },
+          value: { it: 'Tottoland', en: 'Totto Land' },
         },
       ],
       epithet: [

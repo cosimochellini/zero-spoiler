@@ -74,7 +74,7 @@ const links = {
     type: { en: 'Friend', it: 'Amica' },
     summary: {
       en: 'Wanda embraces Nami and thanks her for helping save the minks.',
-      it: 'Wanda abbraccia Nami e la ringrazia per aver contribuito a salvare i mink.',
+      it: 'Wanda abbraccia Nami e la ringrazia per aver contribuito a salvare i visoni.',
     },
   },
   'wandaCarrot': {
@@ -243,7 +243,7 @@ const links = {
     type: { en: 'Comrade he protects', it: 'Compagno che protegge' },
     summary: {
       en: 'Nekomamushi keeps Raizo hidden despite Jack’s torture of the minks.',
-      it: 'Gatto-vipera tiene nascosto Raizo nonostante le torture di Jack ai mink.',
+      it: 'Gatto-vipera tiene nascosto Raizo nonostante le torture di Jack ai visoni.',
     },
   },
   'nekoMomo': {
@@ -404,7 +404,7 @@ const links = {
     type: { en: 'Research partner', it: 'Socio nella ricerca' },
     summary: {
       en: 'Judge and Caesar form NEO MADS after leaving Totto Land.',
-      it: 'Judge e Caesar fondano NEO MADS dopo aver lasciato Totto Land.',
+      it: 'Judge e Caesar fondano NEO MADS dopo aver lasciato Tottoland.',
     },
   },
   'IchijiSanji': {
@@ -623,7 +623,7 @@ const links = {
     type: { en: 'Captor', it: 'Carceriere' },
     summary: {
       en: 'Pudding is held aboard Blackbeard’s ship after being taken from Totto Land.',
-      it: 'Pudding è prigioniera sulla nave di Barbanera dopo essere stata portata via da Totto Land.',
+      it: 'Pudding è prigioniera sulla nave di Barbanera dopo essere stata portata via da Tottoland.',
     },
   },
   'linlinJinbe': {
@@ -728,7 +728,7 @@ const links = {
     type: { en: 'Mother and captain', it: 'Madre e capitana' },
     summary: {
       en: 'Cracker fights for his mother Big Mom as one of her Sweet Commanders.',
-      it: 'Cracker combatte per la madre Big Mom come uno dei suoi Sweet Commander.',
+      it: 'Cracker combatte per la madre Big Mom come uno dei suoi generali dei dolci.',
     },
   },
   'crackerLuffy': {
@@ -803,7 +803,7 @@ const links = {
     type: { en: 'Mother and captain', it: 'Madre e capitana' },
     summary: {
       en: 'Katakuri protects Big Mom’s tea party as one of her Sweet Commanders.',
-      it: 'Katakuri protegge il Tea Party di Big Mom come uno dei suoi Sweet Commander.',
+      it: 'Katakuri protegge il Tea Party di Big Mom come uno dei suoi generali dei dolci.',
     },
   },
   'kataLuffy': {
@@ -894,7 +894,7 @@ const links = {
     type: { en: 'Mother and captain', it: 'Madre e capitana' },
     summary: {
       en: 'Smoothie serves Big Mom as one of her Sweet Commanders.',
-      it: 'Smoothie serve Big Mom come uno dei suoi Sweet Commander.',
+      it: 'Smoothie serve Big Mom come una dei suoi generali dei dolci.',
     },
   },
   'smoothieOpera': {
@@ -2172,7 +2172,7 @@ const links = {
     },
     summary: {
       en: 'Big Mom took fifty years of Pedro’s lifespan during his earlier expedition to Totto Land.',
-      it: 'Big Mom ha sottratto cinquant’anni di vita a Pedro durante la sua precedente spedizione a Totto Land.',
+      it: 'Big Mom ha sottratto cinquant’anni di vita a Pedro durante la sua precedente spedizione a Tottoland.',
     },
   },
   'stussyKakuReleased': {

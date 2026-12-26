@@ -97,8 +97,20 @@ other evidence of the dub.
 | Daifuku's ministry         | ministro dei fagiolini                | dei fagioli                      | [Charlotte Daifuku](https://onepiece.fandom.com/it/index.php?oldid=371799)                                                                                                                                                                                                                   |
 | Stussy's title             | regina dei quartieri del divertimento | regina del quartiere dei piaceri | [Stussy](https://onepiece.fandom.com/it/index.php?oldid=367748)                                                                                                                                                                                                                              |
 
-The older names are out of every role, line, story and card. Left to #2452:
-"Visoni", "Tottoland", "generale dei dolci" and "Imperatrice".
+The older names are out of every role, line, story and card. So are four words
+that kept the English one, or the masculine, until #2452; each is the dubbed
+title's own:
+
+| Word                | Italian            | Was             | Evidence                                                                                                                                         |
+| ------------------- | ------------------ | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Mink                | visone, visoni     | mink            | titles of episodes [754](https://onepiece.fandom.com/it/index.php?oldid=358994) and [761](https://onepiece.fandom.com/it/index.php?oldid=359492) |
+| Totto Land          | Tottoland          | Totto Land      | title of episode [786](https://onepiece.fandom.com/it/index.php?oldid=360701)                                                                    |
+| Sweet Commander     | generale dei dolci | Sweet Commander | titles of episodes [797](https://onepiece.fandom.com/it/index.php?oldid=361308) and [851](https://onepiece.fandom.com/it/index.php?oldid=366322) |
+| Emperor, of Big Mom | Imperatrice        | Imperatore      | titles of episodes [786](https://onepiece.fandom.com/it/index.php?oldid=360701) and [787](https://onepiece.fandom.com/it/index.php?oldid=360896) |
+
+The body stays "Imperatori". A woman of the Mink Tribe is "una visone", as in
+the Italian pages of [Wanda](https://onepiece.fandom.com/it/wiki/Wanda) and
+[Carrot](https://onepiece.fandom.com/it/wiki/Carrot).
 
 ## Members
 

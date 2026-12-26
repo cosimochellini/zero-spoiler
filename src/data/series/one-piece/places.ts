@@ -773,7 +773,7 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
       en: 'A roof of chocolate tiles',
     },
     log: {
-      it: 'La prima isola di Totto Land su cui la ciurma mette piede, dopo che Pekoms ha convinto le guardie a tenere il segreto. La città è di cioccolato dai muri ai tavoli e se ne può mangiare quanto si vuole, ma la legge vieta di mangiare le tegole, che riparano dalla pioggia. Rufy e Chopper divorano un caffè intero, e la proprietaria li salva dall’arresto, felice che sia piaciuto loro fino a quel punto.',
+      it: 'La prima isola di Tottoland su cui la ciurma mette piede, dopo che Pekoms ha convinto le guardie a tenere il segreto. La città è di cioccolato dai muri ai tavoli e se ne può mangiare quanto si vuole, ma la legge vieta di mangiare le tegole, che riparano dalla pioggia. Rufy e Chopper divorano un caffè intero, e la proprietaria li salva dall’arresto, felice che sia piaciuto loro fino a quel punto.',
       en: 'The first island of Totto Land the crew sets foot on, after Pekoms talks the guards into keeping quiet. The town is chocolate from the walls to the tables and anyone may eat it, but the law forbids eating the roof tiles, which keep off the rain. Luffy and Chopper eat a whole cafe, and its owner saves them from arrest, delighted they liked it that much.',
     },
     filedHere: ['charlotte-pudding'],
