@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest'
 
+import type { Faction } from '~/lib/view/faction'
+import { fruitAlbum } from '~/server/archive/fruits.server'
 import {
   CORRECT,
   correctionIn,
@@ -13,7 +15,12 @@ import {
   pageText,
   textsOf,
 } from '~/test/affiliationLines'
-import { coveredOn, FACTION_UNITS, readerOf } from '~/test/factionMembers'
+import {
+  coveredOn,
+  FACTION_UNITS,
+  type FactionUnit,
+  readerOf,
+} from '~/test/factionMembers'
 import { bookmarkAt, recordIn } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
@@ -678,7 +685,7 @@ const TIMELINES: LineTimeline[] = [
   ],
 ]
 
-/** What this saga's groups say, whole. */
+/** What this saga's groups say, and the summaries corrected, whole. */
 const SUMMARIES = [
   [
     'elbaph-royal-family',
@@ -700,21 +707,184 @@ const SUMMARIES = [
     'I discendenti del pirata Davy Jones. Il Governo Mondiale cerca da tempo di nascondere che esistono.',
     'The descendants of the pirate Davy Jones. The World Government has long tried to hide that they exist.',
   ],
+  [
+    'ange',
+    'Una giovane insegnante della Scuola del Tricheco, una pila di libri tra le braccia, assistente di Sauro, che insegna le lingue e tiene la biblioteca.',
+    'A young teacher at the Walrus School, books stacked in her arms, Saul’s assistant, who teaches languages and keeps the library.',
+  ],
+  [
+    'ripley',
+    'Una gigante che insegna biologia alla Scuola del Tricheco, una delle guerriere dell’ultima generazione di Erbaf, che spiega alla ciurma come il defunto re ha cambiato i giganti.',
+    'A giantess teaching biology at the Walrus School, one of Elbaph’s last generation of warriors, who tells the crew how the late king changed the giants.',
+  ],
+  [
+    'colon',
+    'Un ragazzo mezzo gigante che attacca briga mentre gli altri bambini rifiutano la violenza e vuole a tutti i costi diventare un guerriero.',
+    'A half-giant boy who picks fights while the other children shun violence and wants more than anything to become a warrior.',
+  ],
+  [
+    'scopper-gaban',
+    'Un vecchio umano con due asce, che su Erbaf si faceva chiamare Mr. Ya e si rivela Scopper Gabin, il Braccio Sinistro del Re dei Pirati.',
+    'An old human with two axes, who went by Mr. Ya on Elbaph and turns out to be Scopper Gaban, the Left Hand of the Pirate King.',
+  ],
+  [
+    'shepherd-sommers',
+    'Un Cavaliere divino evocato su Erbaf ancora in mutande, che si lamenta della fame a Marijoa e chiede se Shamrock è venuto per la tomba di Harald.',
+    'A Knight of God summoned to Elbaph still in his underwear, grumbling about Mary Geoise going hungry and asking if Shamrock came for Harald’s grave.',
+  ],
+  [
+    'kiba',
+    'Il preside della Scuola del Tricheco, un vecchio gigante che un tempo navigava con i Pirati Giganti Guerrieri e oggi veglia sui bambini del villaggio.',
+    'The principal of the Walrus School, an old giant who once sailed with the Giant Warrior Pirates and now watches over the village children.',
+  ],
+  [
+    'wolf-elbaph',
+    'L’insegnante di ginnastica della Scuola del Tricheco, un gigante robusto che viene trovato gravemente ferito e chiede prima di tutto dei bambini.',
+    'The Walrus School’s gym teacher, a sturdy giant who is found badly hurt and asks first about the children.',
+  ],
+  [
+    'blade',
+    'L’insegnante di matematica della Scuola del Tricheco, il gigante che corre in sala professori ad avvertire che un serpente del Mondo Sotterraneo è arrivato alla scuola.',
+    'The Walrus School’s maths teacher, the giant who runs into the staff room to warn that a serpent from the Underworld has reached the school.',
+  ],
 ] as const
 
-/** Texts corrected: what they say now, and what they no longer say. */
+/** The logs corrected, whole. */
+const LOGS = [
+  [
+    'ange',
+    'Alla Scuola del Tricheco fa da assistente a Sauro, e tra una lezione e l’altra insegna le lingue ai bambini del villaggio. È lei che corre a gridare che Sauro è crollato, ed era d’accordo con lui fin dall’inizio per lo scherzo. Poi si offre di guidare la ciurma per il villaggio.',
+    'At the Walrus School she assists Saul, and between lessons she teaches languages to the village children. She is the one who runs shouting that Saul has collapsed, and she was in on his prank from the start. Then she offers to show the crew around the village.',
+  ],
+  [
+    'ripley',
+    'Insegna biologia alla Scuola del Tricheco, e la ciurma la incontra standole in piedi sopra senza accorgersene. Racconta che le leggende sui giganti pirati hanno cent’anni, e che il defunto re voleva un’Erbaf che commerciasse invece di saccheggiare. È dell’ultima generazione di guerrieri, e la trasformazione di Rufy le ricorda un eroe delle vecchie storie.',
+    'She teaches biology at the Walrus School, and the Straw Hats meet her while standing on her without realising. She tells them the tales of fearsome giant pirates are a century old, and that the late king wanted Elbaph to trade rather than plunder. She is of the last generation of warriors, and Luffy’s transformation reminds her of a hero from the old stories.',
+  ],
+  [
+    'colon',
+    'È mezzo gigante, più rissoso di tutti gli altri bambini, e alla Scuola del Tricheco lo conoscono come il teppista. Colpisce Rufy in testa con una spada di legno, che si spezza, ed è entusiasta quando Rufy risponde con un pugno nel terreno; sua madre Ripley lo sgrida ma loda il colpo, e suo padre è un ex pirata umano. Vuole diventare un guerriero di Erbaf, e non gli importa quanti pugni deve prendere per arrivarci.',
+    'He is half giant, quicker to fight than any of the other children, and at the Walrus School he is known as the delinquent. He swings a wooden sword at Luffy’s head, which snaps, and is thrilled when Luffy answers with a punch into the ground; his mother Ripley scolds him but praises the strike, and his father is a human former pirate. He wants to become a warrior of Elbaph, and does not care how many punches it takes.',
+  ],
+  [
+    'scopper-gaban',
+    'Su Erbaf viveva da anni come Mr. Ya, un vecchio umano con due asce, ex pirata, che i giganti chiamavano con rispetto Ya-san. Poi si rivela Scopper Gabin, il Divora Montagne, il Braccio Sinistro del Re dei Pirati, che navigò con Roger fino alla fine. È il marito di Ripley e il padre di Collon.',
+    'For years he lived on Elbaph as Mr. Ya, an old human with two axes, a former pirate the giants respectfully called Ya-san. Then he is revealed as Scopper Gaban, the Mountain-Eater, the Left Hand of the Pirate King, who sailed with Roger to the end. He is Ripley’s husband and Colon’s father.',
+  ],
+  [
+    'kiba',
+    'È il preside della Scuola del Tricheco, un vecchio gigante che un tempo navigava con i Pirati Giganti Guerrieri e che ora bada ai bambini. I bambini hanno sentito dire che un tempo era un guerriero, ed è vero. Quando un serpente gigante devasta la scuola lo carica col martello e fa suonare il corno in tutto il paese.',
+    'He is the principal of the Walrus School, an old giant who once sailed with the Giant Warrior Pirates and now looks after the children. The children have heard that he was once a warrior, and it is true. When a giant serpent tears into the school he charges it with his hammer and has the horn sounded across the country.',
+  ],
+  [
+    'wolf-elbaph',
+    'Alla Scuola del Tricheco insegna ginnastica. Dopo che un serpente gigante attacca la scuola lo trovano gravemente ferito, e quando gli chiedono cosa sia successo parla solo degli alunni. È lui ad avvertire Sauro di non toccare i bambini che camminano nel sonno verso la spiaggia.',
+    'At the Walrus School he teaches gym. After a giant serpent attacks the school he is found badly hurt, and when asked what happened he talks only about the pupils. It is he who warns Saul not to touch the children sleepwalking toward the beach.',
+  ],
+  [
+    'blade',
+    'Insegna matematica alla Scuola del Tricheco, insieme agli altri insegnanti che la ciurma conosce tra i rami dell’albero. È lui a dare l’allarme in sala professori: un serpente gigante, che dovrebbe vivere nel Mondo Sotterraneo, sta distruggendo la scuola. I colleghi si chiedono chi proteggerà i bambini mentre si chiamano i capi.',
+    'He teaches maths at the Walrus School, alongside the other teachers the crew meets among the tree’s branches. He is the one who raises the alarm in the staff room: a giant serpent that should live in the Underworld is tearing the school apart. His colleagues ask who will protect the children while the chiefs are called.',
+  ],
+] as const
+
+/**
+ * Stories and an epithet corrected: what they say now, and the Italian name
+ * they no longer use. Their English never changed.
+ */
 const CORRECTED = [
-  ['shepherd-sommers', 'ancora in mutande, che si lamenta', 'Drago Celeste'],
-  ['shepherd-sommers', 'in his underwear, grumbling', 'Celestial Dragon'],
   ['jaguar-d-saul', 'attacca la Scuola del Tricheco', 'Scuola Walrus'],
-  ['ange', 'Alla Scuola del Tricheco fa da assistente', 'Scuola Walrus'],
-  ['ange', 'Una giovane insegnante della Scuola del Tricheco', 'Scuola Walrus'],
-  ['colon', 'gli altri bambini rifiutano la violenza', 'teppista della Scuola'],
-  ['colon', 'than any of the other children', 'classmate'],
   ['scopper-gaban', 'il Braccio Sinistro del Re dei Pirati', 'Mano Sinistra'],
   ['scopper-gaban', 'il Divora Montagne', 'Mangiamontagne'],
   ['jaygarcia-saturn', 'nominano Harald Devota Lama Divina', 'Lama Devota'],
 ] as const
+
+/** Words neither language of a text may use again. */
+const DROPPED = [
+  [
+    'colon',
+    /classmate|pupil|delinquent, who|compagn|alunn|il teppista della/iu,
+  ],
+  ['shepherd-sommers', /Celestial Dragon|Drago Celeste/iu],
+  ['elbaph-royal-family', /reign|regna/iu],
+] as const
+
+/**
+ * The groups the live album files a fruit under for a chapter reader, before
+ * its eater's tie opens and inside it: the present crew never goes.
+ */
+const ALBUM: {
+  chapter: number
+  closes?: number
+  fruit: string
+  gains: Faction
+  keeps: Faction[]
+}[] = [
+  {
+    fruit: 'soul-soul-fruit',
+    keeps: ['big-mom-pirates', 'independent'],
+    gains: 'rocks-pirates',
+    chapter: 1156,
+    closes: 1165,
+  },
+  {
+    fruit: 'cook-cook-fruit',
+    keeps: ['big-mom-pirates'],
+    gains: 'rocks-pirates',
+    chapter: 1156,
+    closes: 1165,
+  },
+  {
+    fruit: 'fish-fish-fruit-mythical-model-azure-dragon',
+    keeps: ['beasts-pirates'],
+    gains: 'rocks-pirates',
+    chapter: 1156,
+    closes: 1165,
+  },
+  {
+    fruit: 'dark-dark-fruit',
+    keeps: ['blackbeard-pirates', 'emperors'],
+    gains: 'davy-family',
+    chapter: 1159,
+  },
+  {
+    fruit: 'tremor-tremor-fruit',
+    keeps: [
+      'blackbeard-pirates',
+      'emperors',
+      'rocks-pirates',
+      'whitebeard-pirates',
+    ],
+    gains: 'davy-family',
+    chapter: 1159,
+  },
+  {
+    fruit: 'arrow-arrow-fruit',
+    keeps: ['knights-of-god'],
+    gains: 'world-nobles',
+    chapter: 1137,
+  },
+  {
+    fruit: 'thorn-thorn-fruit',
+    keeps: ['knights-of-god'],
+    gains: 'world-nobles',
+    chapter: 1143,
+  },
+  {
+    fruit: 'dragon-dragon-fruit-mythical-model-kirin',
+    keeps: ['knights-of-god'],
+    gains: 'world-nobles',
+    chapter: 1143,
+  },
+]
+
+/** The groups the album files a fruit under, in alphabetical order. */
+function albumOf(fruit: string, unit: FactionUnit, count: number): string[] {
+  return fruitAlbum(readerOf(archive, unit, count))
+    .factions.filter(({ open }) => open.some(({ id }) => id === fruit))
+    .map(({ faction }) => String(faction))
+    .toSorted((a, b) => a.localeCompare(b))
+}
 
 /** Ties, one step below the scene that tells them, on the owner's own lines. */
 const HIDDEN: Hidden[] = [
@@ -857,6 +1027,34 @@ describe('the affiliations and roles of the characters Elbaph’s groups touch',
 
     expect(summary).toStrictEqual({ en: english, it: italian })
   })
+
+  it.each(LOGS)('log %s whole', (id, italian, english) => {
+    expect(archive.dossierOf(recordIn(archive, id))?.log).toStrictEqual({
+      en: english,
+      it: italian,
+    })
+  })
+
+  it.each(DROPPED)('write no more of %s in the old words', (id, old) => {
+    expect(textsOf(id)).not.toMatch(old)
+  })
+
+  it.each(ALBUM)(
+    'file $fruit under $gains too, beside its eater’s own crew',
+    ({ chapter, closes, fruit, gains, keeps }) => {
+      const inside = [...keeps, gains].toSorted((a, b) => a.localeCompare(b))
+      const last = closes === undefined ? END.chapter : closes - 1
+
+      expect(albumOf(fruit, 'chapter', chapter - 1)).not.toContain(gains)
+      expect(albumOf(fruit, 'chapter', chapter)).toStrictEqual(inside)
+      expect(albumOf(fruit, 'chapter', last)).toStrictEqual(inside)
+      expect(albumOf(fruit, 'chapter', last + 1).includes(gains)).toBe(
+        closes === undefined,
+      )
+      // No episode adapts any of it.
+      expect(albumOf(fruit, 'episode', END.episode)).not.toContain(gains)
+    },
+  )
 
   it.each(hiddenCases(HIDDEN))(
     'keep $said out of $id’s lines and groups until $unit $gate',

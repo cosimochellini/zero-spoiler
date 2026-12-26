@@ -345,6 +345,25 @@ other member joins after their own record opens.
 | Harald and Shanks, once Devoted Blades, in their lines | never           | chapter 1167      |
 | Harald, a Knight of God, in his line                   | never           | chapter 1168      |
 
+### The fruit album
+
+The album is live and files a fruit under every group its eater is tagged with,
+so the new tags show there, for chapter readers alone. Every fruit was compared
+at every bookmark from episode and chapter 830, before and after: none leaves a
+group.
+
+| Fruit, of                          | Also under    | From chapter | To chapter | Still under                       |
+| ---------------------------------- | ------------- | -----------: | ---------: | --------------------------------- |
+| Soul-Soul, Big Mom                 | Rocks Pirates |         1156 |       1164 | Big Mom Pirates                   |
+| Cook-Cook, Streusen                | Rocks Pirates |         1156 |       1164 | Big Mom Pirates                   |
+| Azure Dragon, Kaido                | Rocks Pirates |         1156 |       1164 | Beasts Pirates                    |
+| Dark-Dark and Tremor-Tremor, Teach | Davy family   |         1159 |          — | Blackbeard Pirates, Four Emperors |
+| Arrow-Arrow, Gunko                 | World Nobles  |         1137 |          — | Knights of God                    |
+| Thorn-Thorn, Sommers               | World Nobles  |         1143 |          — | Knights of God                    |
+| Kirin, Killingham                  | World Nobles  |         1143 |          — | Knights of God                    |
+
+### What opens earlier
+
 No text of a story, a card or a log opens earlier. Saul's role and line are the
 entries that do, and
 [Chapter 1133](https://onepiece.fandom.com/index.php?oldid=2130570) tells both
