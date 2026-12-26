@@ -1160,7 +1160,7 @@ const ROLES: { changes: Change[]; id: string }[] = [
     changes: [
       {
         episode: 865,
-        chapter: 890,
+        chapter: 903,
         from: role(
           'Homie nuvola del tuono di Big Mom',
           'Big Mom’s thundercloud homie',
@@ -1171,8 +1171,8 @@ const ROLES: { changes: Change[]; id: string }[] = [
         ),
       },
       {
-        episode: 994,
-        chapter: 985,
+        episode: 998,
+        chapter: 988,
         from: role(
           'Nuvola del tuono al servizio di Nami',
           'Thundercloud serving Nami',

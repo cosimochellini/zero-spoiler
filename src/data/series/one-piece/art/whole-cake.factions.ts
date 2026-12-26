@@ -203,7 +203,8 @@ export const wholeCakeFactionArt = {
   ],
 
   // The closed carriage they step out of at the chateau, its step let down.
-  // Both media have the carriage; its look is ours. Episode 830, chapter 861.
+  // Both media have the carriage, in episode 830 and chapter 860; its look is
+  // ours. The manga names them in chapter 861.
   'underworld-emperors': [
     {
       d: 'M30 46 C30 36 38 32 48 32 H110 C120 32 128 38 128 48 V106 C128 122 116 128 104 128 H54 C40 128 30 120 30 106 Z',

@@ -80,7 +80,7 @@ const TIMELINES: LineTimeline[] = [
         1105,
         1073,
         'Madre di Edward Weeble, prigioniero; un tempo dei Pirati Rocks, sulla stessa nave di Barbabianca, e del MADS',
-        'Mother of Edward Weevil, a prisoner; once of the Rocks Pirates, on the same ship as Whitebeard, and of MADS',
+        'Mother of the imprisoned Edward Weevil; once of the Rocks Pirates, on the same ship as Whitebeard, and of MADS',
       ],
     ],
   ],
@@ -480,13 +480,19 @@ const TIMELINES: LineTimeline[] = [
       ],
       [
         865,
-        890,
+        null,
         'Al servizio di Nami; un tempo dei Pirati di Big Mom',
         'Nami’s servant; once of the Big Mom Pirates',
       ],
       [
-        994,
-        985,
+        null,
+        903,
+        'Al servizio di Nami; un tempo dei Pirati di Big Mom',
+        'Nami’s servant; once of the Big Mom Pirates',
+      ],
+      [
+        998,
+        988,
         'Di nuovo nei Pirati di Big Mom, homie di Big Mom',
         'Big Mom Pirates again, Big Mom’s homie',
       ],
@@ -615,25 +621,25 @@ const TIMELINES: LineTimeline[] = [
       [
         830,
         861,
-        'Imperatori della malavita, regina dei quartieri del divertimento',
+        'Signori della malavita, regina dei quartieri del divertimento',
         'Emperors of the Underworld, queen of the pleasure district',
       ],
       [
         841,
         871,
-        'Cipher Pol 0, in incognito tra gli Imperatori della malavita',
+        'Cipher Pol 0, in incognito tra i Signori della malavita',
         'Cipher Pol 0, undercover among the Emperors of the Underworld',
       ],
       [
         1104,
         1072,
-        'Disertrice del Cipher Pol 0; Imperatori della malavita; clone creato dal MADS',
+        'Disertrice del Cipher Pol 0; Signori della malavita; clone creato dal MADS',
         'Defector from Cipher Pol 0; Emperors of the Underworld; a clone made by MADS',
       ],
       [
         1105,
         1073,
-        'Alleata di Vegapunk, disertrice del Cipher Pol 0; Imperatori della malavita; clone creato dal MADS',
+        'Alleata di Vegapunk, disertrice del Cipher Pol 0; Signori della malavita; clone creato dal MADS',
         'Vegapunk’s ally, defector from Cipher Pol 0; Emperors of the Underworld; a clone made by MADS',
       ],
     ],
@@ -651,7 +657,7 @@ const TIMELINES: LineTimeline[] = [
       [
         830,
         861,
-        'Imperatori della malavita; Quotidiano dell’economia, presidente',
+        'Signori della malavita; Quotidiano dell’economia, presidente',
         'Emperors of the Underworld; World Economy News Paper, president',
       ],
     ],
@@ -669,7 +675,7 @@ const TIMELINES: LineTimeline[] = [
       [
         830,
         861,
-        'Imperatori della malavita, re degli strozzini; Conglomerato Du Feld',
+        'Signori della malavita, re degli strozzini; Conglomerato Du Feld',
         'Emperors of the Underworld, Loan Shark King; Lu Feld Conglomerate',
       ],
     ],
@@ -759,6 +765,43 @@ const TIMELINES: LineTimeline[] = [
     ],
   ],
   [
+    'zeus',
+    'role',
+    [
+      [
+        806,
+        843,
+        'Homie nuvola del tuono di Big Mom',
+        'Big Mom’s thundercloud homie',
+      ],
+      [
+        865,
+        null,
+        'Nuvola del tuono al servizio di Nami',
+        'Thundercloud serving Nami',
+      ],
+      [
+        null,
+        903,
+        'Nuvola del tuono al servizio di Nami',
+        'Thundercloud serving Nami',
+      ],
+      [
+        998,
+        988,
+        'Homie nuvola del tuono di Big Mom',
+        'Big Mom’s thundercloud homie',
+      ],
+      [
+        1033,
+        1013,
+        'Nuvola del tuono scartata da Big Mom',
+        'Thundercloud cast off by Big Mom',
+      ],
+      [1040, 1018, 'Compagno di Nami', 'Nami’s partner'],
+    ],
+  ],
+  [
     'charlotte-daifuku',
     'role',
     [[826, 864, 'Ministro dei fagiolini', 'Minister of beans']],
@@ -835,8 +878,8 @@ const SUMMARIES = [
   ],
   [
     'vinsmoke-family',
-    'La famiglia di Sanji, che ne è il terzo figlio. Gli è stata promessa una figlia di Big Mom.',
-    'Sanji’s family. He is its third son, and one of Big Mom’s daughters is promised to him.',
+    'La famiglia di Sanji, che ne è il terzo figlio. Per lui è stato combinato un matrimonio.',
+    'Sanji’s family. He is its third son, and a wedding has been arranged for him.',
   ],
   [
     'germa-66',
@@ -963,9 +1006,39 @@ const HIDDEN: Hidden[] = [
   ['charlotte-chiffon', 827, 858, /once of|un tempo/iu],
   ['lola', 797, 835, /Big Mom|Charlotte/iu],
   ['amande', 859, 885, /Charlotte|daughter|figlia/iu],
-  ['lu-feld', 830, 861, /Emperors|Imperatori/iu],
-  ['morgans', 830, 861, /Emperors|Imperatori/iu],
+  ['lu-feld', 830, 861, /Emperors|Signori della malavita/iu],
+  ['morgans', 830, 861, /Emperors|Signori della malavita/iu],
   ['vinsmoke-judge', null, 1078, /NEO MADS/iu],
+]
+
+/** Cards that turn, by what the owner's page says from then on. */
+const TURNED = [
+  { id: 'zeus', says: 'but he serves Nami now', episode: 878, chapter: 903 },
+  {
+    id: 'zeus',
+    says: 'Back under Big Mom’s control',
+    episode: 998,
+    chapter: 988,
+  },
+  {
+    id: 'zeus',
+    says: 'Nami takes Zeus as her partner',
+    episode: 1040,
+    chapter: 1018,
+  },
+  {
+    id: 'nami',
+    says: 'Zeus lives in Nami’s Clima-Tact',
+    episode: 1040,
+    chapter: 1018,
+  },
+  { id: 'wanda', says: 'Duke she served', episode: 1083, chapter: 1056 },
+  {
+    id: 'shishilian',
+    says: 'Shishilian served Inuarashi',
+    episode: 1083,
+    chapter: 1056,
+  },
 ]
 
 /** What nobody's page may hint at one step below its scene. */
@@ -1208,7 +1281,7 @@ describe('the affiliations and roles of the characters Whole Cake Island’s gro
   // Pekoms and Pedro were pirates together before the pages say who led them.
   it.each([
     ['episode', 790, 816],
-    ['chapter', 831, 849],
+    ['chapter', 831, 850],
   ] as const)(
     'call Pedro an old shipmate of Pekoms from %s %i, no captain before %i',
     (unit, from, told) => {
@@ -1217,6 +1290,21 @@ describe('the affiliations and roles of the characters Whole Cake Island’s gro
 
         expect(text).toMatch(/Old shipmate/u)
         expect(text).not.toMatch(/Former captain|Ex capitano/u)
+      }
+      expect(pageText('pekoms', unit, told)).toMatch(/in the Nox Pirates/u)
+    },
+  )
+
+  // The cards that turn with a role or a rank, each at the scene that turns it.
+  it.each(TURNED)(
+    'change $id’s card to “$says” at $episode and $chapter',
+    ({ chapter, episode, id, says }) => {
+      for (const [unit, gate] of [
+        ['episode', episode],
+        ['chapter', chapter],
+      ] as const) {
+        expect(pageText(id, unit, gate - 1)).not.toContain(says)
+        expect(pageText(id, unit, gate)).toContain(says)
       }
     },
   )

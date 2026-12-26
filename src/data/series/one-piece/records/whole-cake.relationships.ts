@@ -61,6 +61,14 @@ const links = {
       it: 'Wanda difende il valore di Cane-tempesta dopo l’attacco a Zo.',
     },
   },
+  'wandaInuServed': {
+    character: 'inuarashi',
+    type: { en: 'Duke she served', it: 'Duca che serviva' },
+    summary: {
+      en: 'Wanda defends Inuarashi’s strength after the attack on Zou.',
+      it: 'Wanda difende il valore di Cane-tempesta dopo l’attacco a Zo.',
+    },
+  },
   'wandaNami': {
     character: 'nami',
     type: { en: 'Friend', it: 'Amica' },
@@ -1564,6 +1572,14 @@ const links = {
       it: 'Sicilian serve Cane-tempesta come capitano dei suoi moschettieri.',
     },
   },
+  'shishiInuServed': {
+    character: 'inuarashi',
+    type: { en: 'Former duke', it: 'Ex duca' },
+    summary: {
+      en: 'Shishilian served Inuarashi as captain of his musketeers.',
+      it: 'Sicilian serviva Cane-tempesta come capitano dei suoi moschettieri.',
+    },
+  },
   'shishiLuffy': {
     character: 'monkey-d-luffy',
     type: { en: 'Benefactor', it: 'Benefattore' },
@@ -1829,6 +1845,14 @@ const links = {
       it: 'Zeus è l’homie nuvola di Big Mom e combatte ai suoi ordini.',
     },
   },
+  'zeusLinlinLeft': {
+    character: 'charlotte-linlin',
+    type: { en: 'Creator and former mistress', it: 'Creatrice ed ex padrona' },
+    summary: {
+      en: 'Zeus is Big Mom’s thundercloud homie, but he serves Nami now.',
+      it: 'Zeus è l’homie nuvola di Big Mom, ma ora serve Nami.',
+    },
+  },
   'zeusNami': {
     character: 'nami',
     type: {
@@ -1848,6 +1872,14 @@ const links = {
       it: 'Zeus vive nel Clima-Tact di Nami e accetta di essere il suo servitore.',
     },
   },
+  'zeusNamiAttacked': {
+    character: 'nami',
+    type: { en: 'Former mistress', it: 'Ex padrona' },
+    summary: {
+      en: 'Back under Big Mom’s control, Zeus attacks Nami.',
+      it: 'Tornato sotto il controllo di Big Mom, Zeus attacca Nami.',
+    },
+  },
   'zeusLinlinReject': {
     character: 'charlotte-linlin',
     type: { en: 'Creator who discards him', it: 'Creatrice che lo ripudia' },
@@ -1860,8 +1892,8 @@ const links = {
     character: 'nami',
     type: { en: 'Partner', it: 'Compagna' },
     summary: {
-      en: 'Zeus asks to be Nami’s partner and helps her defeat Ulti from inside the Clima-Tact.',
-      it: 'Zeus chiede di essere il compagno di Nami e la aiuta a sconfiggere Ulti dall’interno del Clima-Tact.',
+      en: 'Nami takes Zeus as her partner after he helps her defeat Ulti from inside the Clima-Tact.',
+      it: 'Nami prende Zeus come compagno dopo che lui l’ha aiutata a sconfiggere Ulti dall’interno del Clima-Tact.',
     },
   },
   'promLinlin': {
@@ -2184,7 +2216,7 @@ export const wholeCakeRelationships = {
       value: [
         links.wandaCarrotRuler,
         links.wandaNami,
-        links.wandaInu,
+        links.wandaInuServed,
         links.wandaPero,
       ],
     },
@@ -3280,6 +3312,12 @@ export const wholeCakeRelationships = {
   ],
   'shishilian': [
     { episode: 758, chapter: 809, value: [links.shishiInu, links.shishiLuffy] },
+    // The duke leaves Mokomo to Carrot.
+    {
+      episode: 1083,
+      chapter: 1056,
+      value: [links.shishiInuServed, links.shishiLuffy],
+    },
   ],
   'gotti': [
     { episode: 785, chapter: 830, source: 'chapter', value: [links.gottiVito] },
@@ -3333,16 +3371,22 @@ export const wholeCakeRelationships = {
     {
       episode: 878,
       chapter: 903,
-      value: [links.zeusNamiServant, links.zeusLinlin],
+      value: [links.zeusNamiServant, links.zeusLinlinLeft],
+    },
+    {
+      episode: 998,
+      chapter: 988,
+      value: [links.zeusLinlin, links.zeusNamiAttacked],
     },
     {
       episode: 1034,
       chapter: 1013,
-      value: [links.zeusLinlinReject, links.zeusNamiServant],
+      value: [links.zeusLinlinReject, links.zeusNamiAttacked],
     },
+    // The pair of his role: Nami makes him her partner after the blow at Ulti.
     {
-      episode: 1038,
-      chapter: 1016,
+      episode: 1040,
+      chapter: 1018,
       value: [links.zeusNamiPartner, links.zeusLinlinReject],
     },
   ],

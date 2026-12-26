@@ -102,9 +102,19 @@ const STREUSEN_ONCE_OF_ROCKS = {
   en: 'Big Mom Pirates, head chef; once of the Rocks Pirates',
 }
 
+const ZEUS_SERVES_NAMI = {
+  it: 'Nuvola del tuono al servizio di Nami',
+  en: 'Thundercloud serving Nami',
+}
+
+const ZEUS_ONCE_OF_BIG_MOM = {
+  it: 'Al servizio di Nami; un tempo dei Pirati di Big Mom',
+  en: 'Nami’s servant; once of the Big Mom Pirates',
+}
+
 const BUCKIN_ONCE_OF_ROCKS = {
   it: 'Madre di Edward Weeble, prigioniero; un tempo dei Pirati Rocks, sulla stessa nave di Barbabianca, e del MADS',
-  en: 'Mother of Edward Weevil, a prisoner; once of the Rocks Pirates, on the same ship as Whitebeard, and of MADS',
+  en: 'Mother of the imprisoned Edward Weevil; once of the Rocks Pirates, on the same ship as Whitebeard, and of MADS',
 }
 
 interface DukeOfMokomo {
@@ -1765,7 +1775,7 @@ export const wholeCake: OnePieceSaga = {
           chapter: 861,
           factions: ['underworld-emperors'],
           value: {
-            it: 'Imperatori della malavita, regina dei quartieri del divertimento',
+            it: 'Signori della malavita, regina dei quartieri del divertimento',
             en: 'Emperors of the Underworld, queen of the pleasure district',
           },
         },
@@ -1774,7 +1784,7 @@ export const wholeCake: OnePieceSaga = {
           chapter: 871,
           factions: ['cp0', 'underworld-emperors'],
           value: {
-            it: 'Cipher Pol 0, in incognito tra gli Imperatori della malavita',
+            it: 'Cipher Pol 0, in incognito tra i Signori della malavita',
             en: 'Cipher Pol 0, undercover among the Emperors of the Underworld',
           },
         },
@@ -1784,7 +1794,7 @@ export const wholeCake: OnePieceSaga = {
           chapter: 1072,
           factions: ['underworld-emperors'],
           value: {
-            it: 'Disertrice del Cipher Pol 0; Imperatori della malavita; clone creato dal MADS',
+            it: 'Disertrice del Cipher Pol 0; Signori della malavita; clone creato dal MADS',
             en: 'Defector from Cipher Pol 0; Emperors of the Underworld; a clone made by MADS',
           },
         },
@@ -1794,7 +1804,7 @@ export const wholeCake: OnePieceSaga = {
           chapter: 1073,
           factions: ['underworld-emperors'],
           value: {
-            it: 'Alleata di Vegapunk, disertrice del Cipher Pol 0; Imperatori della malavita; clone creato dal MADS',
+            it: 'Alleata di Vegapunk, disertrice del Cipher Pol 0; Signori della malavita; clone creato dal MADS',
             en: 'Vegapunk’s ally, defector from Cipher Pol 0; Emperors of the Underworld; a clone made by MADS',
           },
         },
@@ -1838,7 +1848,7 @@ export const wholeCake: OnePieceSaga = {
           chapter: 861,
           factions: ['underworld-emperors'],
           value: {
-            it: 'Imperatori della malavita; Quotidiano dell’economia, presidente',
+            it: 'Signori della malavita; Quotidiano dell’economia, presidente',
             en: 'Emperors of the Underworld; World Economy News Paper, president',
           },
         },
@@ -2955,20 +2965,27 @@ export const wholeCake: OnePieceSaga = {
             en: 'Big Mom’s thundercloud homie',
           },
         },
-        // Nami captures him in chapter 890; episode 865 has him agree to serve
-        // her.
+        // Episode 865 has him agree to serve her. Chapter 890 ends on her threat,
+        // before his answer: chapter 903 is the first to show him in her
+        // Clima-Tact. One entry per source, so that chapters 890 to 902 are not
+        // held below episode 865.
         {
           episode: 865,
-          chapter: 890,
-          value: {
-            it: 'Nuvola del tuono al servizio di Nami',
-            en: 'Thundercloud serving Nami',
-          },
+          chapter: 903,
+          source: 'episode',
+          value: ZEUS_SERVES_NAMI,
         },
-        // Back in Big Mom’s hand in chapter 985, the pair of his affiliation.
         {
-          episode: 994,
-          chapter: 985,
+          episode: 878,
+          chapter: 903,
+          source: 'chapter',
+          value: ZEUS_SERVES_NAMI,
+        },
+        // Big Mom only catches him in chapter 985, episode 994. In chapter 988,
+        // episode 998, he is hers again and attacks Nami.
+        {
+          episode: 998,
+          chapter: 988,
           value: {
             it: 'Homie nuvola del tuono di Big Mom',
             en: 'Big Mom’s thundercloud homie',
@@ -3002,18 +3019,22 @@ export const wholeCake: OnePieceSaga = {
           factions: ['big-mom-pirates'],
           value: BIG_MOM_HOMIE,
         },
-        // Ch 890 / ep 865, as his role. The Straw Hats never count him.
+        // Ep 865 / ch 903, as his role. The Straw Hats never count him.
         {
           episode: 865,
-          chapter: 890,
-          value: {
-            it: 'Al servizio di Nami; un tempo dei Pirati di Big Mom',
-            en: 'Nami’s servant; once of the Big Mom Pirates',
-          },
+          chapter: 903,
+          source: 'episode',
+          value: ZEUS_ONCE_OF_BIG_MOM,
         },
         {
-          episode: 994,
-          chapter: 985,
+          episode: 878,
+          chapter: 903,
+          source: 'chapter',
+          value: ZEUS_ONCE_OF_BIG_MOM,
+        },
+        {
+          episode: 998,
+          chapter: 988,
           factions: ['big-mom-pirates'],
           value: {
             it: 'Di nuovo nei Pirati di Big Mom, homie di Big Mom',
@@ -3108,7 +3129,7 @@ export const wholeCake: OnePieceSaga = {
           chapter: 861,
           factions: ['underworld-emperors'],
           value: {
-            it: 'Imperatori della malavita, re degli strozzini; Conglomerato Du Feld',
+            it: 'Signori della malavita, re degli strozzini; Conglomerato Du Feld',
             en: 'Emperors of the Underworld, Loan Shark King; Lu Feld Conglomerate',
           },
         },

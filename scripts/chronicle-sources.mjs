@@ -3308,7 +3308,7 @@ export const CHRONICLE_SOURCES = {
   'pedro': {
     757: {
       source: 'https://onepiece.fandom.com/wiki/Episode_757',
-      note: 'Threshold entry; the record opens at 757. Episode_754 Long Summary: the Guardians secretly surround Luffy in the Whale Forest while Roddy and Blackback fight him; Wanda and Carrot arrive, Wanda apologises to Pedro on a treetop and asks him to call the Guardians back, they disperse, and Luffy had not known they were there. Pedro page: debut Qref chap=805 ep=754. Nothing in the story is later than 757. The treetop, the apology and the moonlit night are the episode’s alone and left out (#2420).',
+      note: 'Threshold entry; the record opens at 757. Episode_754 Long Summary: the Guardians secretly surround Luffy in the Whale Forest while Roddy and Blackback fight him; Wanda and Carrot arrive, Wanda apologises to Pedro on a treetop and asks him to call the Guardians back, they disperse, and Luffy had not known they were there. Pedro page: debut Qref chap=805 ep=754. Nothing in the story is later than 757. The treetop, the apology and the moonlit night are the episode’s alone and left out, and no page numbers the Guardians (#2420).',
     },
     772: {
       source: 'https://onepiece.fandom.com/wiki/Episode_772',
@@ -6001,7 +6001,7 @@ export const CHRONICLE_SOURCES = {
   'wanda': {
     '754:806': {
       source: 'https://onepiece.fandom.com/wiki/Episode_754',
-      note: 'Threshold entry. Chapters 804–805 and episodes 753–754 (Chapter_804, Chapter_805, Episode_753 and Episode_754: Wanda stopping the rabbit mink, Nami’s clothes, the ride to the Whale Forest, the Guardians calmed and called back, the country laid waste, the offer to take Luffy to his friends, her silence when he is glad Sanji is alive). Filed at the record’s pair. Carrot (807), Pedro (810) and Jack (809) open later and stay unnamed; the corpse line is left out.',
+      note: 'Threshold entry. Chapters 804–805 and episodes 753–754 (Chapter_804, Chapter_805, Episode_753 and Episode_754: Wanda stopping the rabbit mink, Nami’s clothes, the ride to the Whale Forest, the Guardians calmed and called back, the country laid waste, the offer to take Luffy to his friends, her silence when he is glad Sanji is alive). Filed at the record’s pair. Carrot (807), Pedro (810) and Jack (809) open later and stay unnamed, and the country is not called a dukedom, which the manga says at 807 (#2420); the corpse line is left out.',
     },
     '761:811': {
       source: 'https://onepiece.fandom.com/wiki/Episode_761',

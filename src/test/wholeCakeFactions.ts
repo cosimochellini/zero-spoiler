@@ -86,7 +86,7 @@ export const WHOLE_CAKE_FACTIONS: SagaFactionPins = {
     'big-mom-pirates': [
       ['randolph', [792], [832]],
       ['prometheus', [806], [843]],
-      ['zeus', [806, 865, 994, 1033], [843, 890, 985, 1013]],
+      ['zeus', [806, 865, 998, 1033], [843, 903, 988, 1013]],
       ['napoleon', [816], [853]],
       ['charlotte-nusstorte', [855], [882]],
       ['charlotte-flampe', [867], [892]],

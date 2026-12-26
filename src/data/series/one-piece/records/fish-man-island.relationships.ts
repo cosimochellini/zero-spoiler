@@ -2034,6 +2034,19 @@ export const fishManIslandRelationships = {
         links.pekomsCharlotteLinlinCaptain,
       ],
     },
+    // Chapter 849 and episode 816 name the Nox Pirates and their captain; that
+    // Pekoms had been one of them is cited to chapter 850.
+    {
+      episode: 816,
+      chapter: 850,
+      value: [
+        links.pekomsBaronTamagoPartnerCollectingTribute,
+        links.pekomsMonkeyDLuffySaviourOfHisHomeland,
+        links.pekomsCaponeBegeCrewmateWhoShootsHim,
+        links.pekomsPedroFormerCaptain,
+        links.pekomsCharlotteLinlinCaptain,
+      ],
+    },
     {
       episode: 824,
       chapter: 856,

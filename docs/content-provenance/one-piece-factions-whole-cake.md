@@ -58,7 +58,7 @@ Departures, for the review:
 | Charlotte family           |     763 |     812 | Bege hands over the invitation.                     | [Chapter 812](https://onepiece.fandom.com/index.php?oldid=2018460), [Episode 763](https://onepiece.fandom.com/index.php?oldid=2024589), [Charlotte Family](https://onepiece.fandom.com/index.php?oldid=2123860)          |
 | Vinsmoke family            |     763 |     812 | Sanji is told to be its third son.                  | [Chapter 812](https://onepiece.fandom.com/index.php?oldid=2018460), [Episode 763](https://onepiece.fandom.com/index.php?oldid=2024589), [Vinsmoke Family](https://onepiece.fandom.com/index.php?oldid=2136933)           |
 | Germa 66                   |     765 |     815 | The family's army is named.                         | [Chapter 815](https://onepiece.fandom.com/index.php?oldid=2095600), [Episode 765](https://onepiece.fandom.com/index.php?oldid=2021387), [Germa 66](https://onepiece.fandom.com/index.php?oldid=2137536)                  |
-| Emperors of the Underworld |     830 |     861 | They step out of their carriage.                    | [Chapter 861](https://onepiece.fandom.com/index.php?oldid=2021826), [Episode 830](https://onepiece.fandom.com/index.php?oldid=2142491), [Underworld](https://onepiece.fandom.com/index.php?oldid=2141053)                |
+| Emperors of the Underworld |     830 |     861 | The guests of the Tea Party are called so.          | [Chapter 861](https://onepiece.fandom.com/index.php?oldid=2021826), [Episode 830](https://onepiece.fandom.com/index.php?oldid=2142491), [Underworld](https://onepiece.fandom.com/index.php?oldid=2141053)                |
 | Sheep's House              |     836 |     866 | Big Mom's childhood opens on it.                    | [Chapter 866](https://onepiece.fandom.com/index.php?oldid=2100786), [Episode 836](https://onepiece.fandom.com/index.php?oldid=2134282), [Sheep's House](https://onepiece.fandom.com/index.php?oldid=2103544)             |
 
 - **Mokomo Dukedom.** The group's box cites chapter 804; no synopsis has the
@@ -69,7 +69,8 @@ Departures, for the review:
 - **Emperors of the Underworld.** The boxes cite chapters 857 and 860, whose
   synopses have only "rulers" and "guests"
   ([Chapter 857](https://onepiece.fandom.com/index.php?oldid=1947676),
-  [Chapter 860](https://onepiece.fandom.com/index.php?oldid=2020974)). Their
+  [Chapter 860](https://onepiece.fandom.com/index.php?oldid=2020974)). They step
+  out of the carriage at 860; 861 is the first to call them emperors. Their
   episode opens with the people; in chapters the three join a step after their
   records.
 
@@ -79,21 +80,21 @@ The rule of #452: the last name of the Italian wiki's `nomeita` field, else the
 wording of the Italian pages. The dubbed titles of episodes 751 to 960 are the
 other evidence of the dub.
 
-| Name                       | Italian name                          | Was                              | Evidence                                                                                                             |
-| -------------------------- | ------------------------------------- | -------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
-| Charlotte family           | Famiglia Charlotte                    | —                                | [Famiglia Charlotte](https://onepiece.fandom.com/it/index.php?oldid=371765)                                          |
-| Vinsmoke family            | Famiglia Vinsmoke                     | —                                | [Famiglia Vinsmoke](https://onepiece.fandom.com/it/index.php?oldid=355621); title of episode 800                     |
-| Germa 66                   | Germa 66                              | —                                | [Germa 66](https://onepiece.fandom.com/it/index.php?oldid=357166); titles of episodes 784, 802, 835 and 839          |
-| Mokomo Dukedom             | Ducato di Mokomo                      | —                                | [Zo](https://onepiece.fandom.com/it/index.php?oldid=371734)                                                          |
-| Guardians                  | Guardiani                             | Guardie, in Wanda's texts        | [Guardiani](https://onepiece.fandom.com/it/index.php?oldid=371761); titles of episodes 765 and 849                   |
-| Inuarashi Musketeers       | Moschettieri di Cane-tempesta         | —                                | [Moschettieri](https://onepiece.fandom.com/it/index.php?oldid=352820)                                                |
-| Emperors of the Underworld | Imperatori della malavita             | —                                | the archive's own, from "signore della malavita" in [Morgans](https://onepiece.fandom.com/it/index.php?oldid=370022) |
-| Goa Kingdom                | Regno di Goa                          | —                                | [Sterry](https://onepiece.fandom.com/it/index.php?oldid=368471)                                                      |
-| Sheep's House              | Casa delle Pecorelle                  | Casa delle Pecore                | [Casa delle Pecorelle](https://onepiece.fandom.com/it/index.php?oldid=339122)                                        |
-| World Economy News Paper   | Quotidiano dell'economia              | the English name                 | the page "Giornali"                                                                                                  |
-| Oven's ministry            | ministro della tostatura              | della doratura                   | [Charlotte Oven](https://onepiece.fandom.com/it/index.php?oldid=365266)                                              |
-| Daifuku's ministry         | ministro dei fagiolini                | dei fagioli                      | [Charlotte Daifuku](https://onepiece.fandom.com/it/index.php?oldid=371799)                                           |
-| Stussy's title             | regina dei quartieri del divertimento | regina del quartiere dei piaceri | [Stussy](https://onepiece.fandom.com/it/index.php?oldid=367748)                                                      |
+| Name                       | Italian name                          | Was                              | Evidence                                                                                                                                                                                                                                                                                     |
+| -------------------------- | ------------------------------------- | -------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Charlotte family           | Famiglia Charlotte                    | —                                | [Famiglia Charlotte](https://onepiece.fandom.com/it/index.php?oldid=371765)                                                                                                                                                                                                                  |
+| Vinsmoke family            | Famiglia Vinsmoke                     | —                                | [Famiglia Vinsmoke](https://onepiece.fandom.com/it/index.php?oldid=355621); title of episode 800                                                                                                                                                                                             |
+| Germa 66                   | Germa 66                              | —                                | [Germa 66](https://onepiece.fandom.com/it/index.php?oldid=357166); titles of episodes 784, 802, 835 and 839                                                                                                                                                                                  |
+| Mokomo Dukedom             | Ducato di Mokomo                      | —                                | [Zo](https://onepiece.fandom.com/it/index.php?oldid=371734)                                                                                                                                                                                                                                  |
+| Guardians                  | Guardiani                             | Guardie, in Wanda's texts        | [Guardiani](https://onepiece.fandom.com/it/index.php?oldid=371761); titles of episodes 765 and 849                                                                                                                                                                                           |
+| Inuarashi Musketeers       | Moschettieri di Cane-tempesta         | —                                | [Moschettieri](https://onepiece.fandom.com/it/index.php?oldid=352820)                                                                                                                                                                                                                        |
+| Emperors of the Underworld | Signori della malavita                | —                                | "signore della malavita" in [Morgans](https://onepiece.fandom.com/it/index.php?oldid=370022) and [Du Feld](https://onepiece.fandom.com/it/index.php?oldid=370248); "I signori della malavita arrivano al castello" opens the synopsis of the page "Episodio 830", whose dub title is another |
+| Goa Kingdom                | Regno di Goa                          | —                                | [Sterry](https://onepiece.fandom.com/it/index.php?oldid=368471)                                                                                                                                                                                                                              |
+| Sheep's House              | Casa delle Pecorelle                  | Casa delle Pecore                | [Casa delle Pecorelle](https://onepiece.fandom.com/it/index.php?oldid=339122)                                                                                                                                                                                                                |
+| World Economy News Paper   | Quotidiano dell'economia              | the English name                 | the page "Giornali"                                                                                                                                                                                                                                                                          |
+| Oven's ministry            | ministro della tostatura              | della doratura                   | [Charlotte Oven](https://onepiece.fandom.com/it/index.php?oldid=365266)                                                                                                                                                                                                                      |
+| Daifuku's ministry         | ministro dei fagiolini                | dei fagioli                      | [Charlotte Daifuku](https://onepiece.fandom.com/it/index.php?oldid=371799)                                                                                                                                                                                                                   |
+| Stussy's title             | regina dei quartieri del divertimento | regina del quartiere dei piaceri | [Stussy](https://onepiece.fandom.com/it/index.php?oldid=367748)                                                                                                                                                                                                                              |
 
 The older names are out of every role, line, story and card. Left to #2452:
 "Visoni", "Tottoland", "generale dei dolci" and "Imperatrice".
@@ -203,8 +204,8 @@ groups filed before list only whom this issue adds.
 | ------------------- | -------------: | --------------: | -------------: | --------------: |
 | Randolph            |            792 |               — |            832 |               — |
 | Prometheus          |            806 |               — |            843 |               — |
-| Zeus                |            806 |             865 |            843 |             890 |
-| Zeus, again         |            994 |            1033 |            985 |            1013 |
+| Zeus                |            806 |             865 |            843 |             903 |
+| Zeus, again         |            998 |            1033 |            988 |            1013 |
 | Napoleon            |            816 |               — |            853 |               — |
 | Charlotte Nusstorte |            855 |               — |            882 |               — |
 | Charlotte Flampe    |            867 |               — |            892 |               — |
@@ -283,8 +284,18 @@ groups filed before list only whom this issue adds.
   ally she is comes a step later
   ([Chapter 1073](https://onepiece.fandom.com/index.php?oldid=2123789),
   [Episode 1105](https://onepiece.fandom.com/index.php?oldid=2123923)).
-- **Zeus** serves Big Mom, then Nami, then Big Mom again (994 / 985) until she
-  casts him off (1033 / 1013).
+- **Zeus** serves Big Mom, then Nami from 865 / 903, then Big Mom again from 998
+  / 988 until she casts him off (1033 / 1013).
+  [Chapter 890](https://onepiece.fandom.com/index.php?oldid=2123836) ends before
+  his answer, which
+  [Episode 865](https://onepiece.fandom.com/index.php?oldid=1983720) gives;
+  [Chapter 903](https://onepiece.fandom.com/index.php?oldid=2126889) has him in
+  the Clima-Tact.
+  [Chapter 985](https://onepiece.fandom.com/index.php?oldid=2018531) and
+  [Episode 994](https://onepiece.fandom.com/index.php?oldid=2068690) only catch
+  him; [Chapter 988](https://onepiece.fandom.com/index.php?oldid=2098347) has
+  him attack Nami, in
+  [Episode 998](https://onepiece.fandom.com/index.php?oldid=2018780).
 
 ### Under fog in one faction alone
 
@@ -419,14 +430,25 @@ repeats both.
 - **Bege's plot** opened 31 episodes and 23 chapters early, in Pekoms's card.
   The card of 826 / 857 has it now; the earlier ones say what Bege does to him.
 - **Stussy's side** opened an episode early, in Lucci's card.
-- **The Nox name** opened 25 episodes early, in Pekoms's card about Pedro, whose
+- **The Nox name** opened 26 episodes early, in Pekoms's card about Pedro, whose
   type also called him a captain.
+  [Chapter 849](https://onepiece.fandom.com/index.php?oldid=1947667) names the
+  crew and its captain; that Pekoms had been in it is cited to chapter 850
+  ([Pekoms](https://onepiece.fandom.com/index.php?oldid=2132379)).
 - **Pedro's rank** opened at 757 / 810; the pages give it at 765 / 814
   ([Chapter 814](https://onepiece.fandom.com/index.php?oldid=1947631),
   [Episode 765](https://onepiece.fandom.com/index.php?oldid=2021387)).
-- **Zeus** was called a Straw Hat from 865 / 890.
-  [Chapter 890](https://onepiece.fandom.com/index.php?oldid=2123836) ends on
-  Nami's choice, and the crew's page never names him.
+- **Zeus** was called a Straw Hat from 865 / 890. The crew's page never names
+  him. Nami's servant opens at 865 / 903 now, Big Mom's homie again at 998
+  / 988. His cards follow: one on Nami, whom he attacks at 998 / 988, and their
+  partnership on both pages at 1040 / 1018, where Nami offers it
+  ([Chapter 1018](https://onepiece.fandom.com/index.php?oldid=2101492),
+  [Episode 1040](https://onepiece.fandom.com/index.php?oldid=2118866)).
+- **The minks' cards on their dukes** went on in the present tense after 1083
+  / 1056. Wanda's and Shishilian's change there; no other card between minks had
+  the slip.
+- **Wanda's story** of 754 / 806 called the country a dukedom, a word chapter
+  readers hear at 807; **Pedro's** of 757 / 810 gave the Guardians a number.
 - **Miss Buckin** was "at her son's side" for good, though he is a prisoner from
   1105 / 1073. Her line says so, and that she was of MADS.
 - **Chiffon's card about Lola** said that she helped her leave Totto Land. No
@@ -439,32 +461,38 @@ repeats both.
 
 ### Timing changes for today's readers
 
-| Entry                                                      | Old gate                | New gate                       |
-| ---------------------------------------------------------- | ----------------------- | ------------------------------ |
-| Pekoms's card, Bege's plot                                 | 795 / 834               | 826 / 857                      |
-| Lucci's card, Stussy on Vegapunk's side                    | 1104 / 1073             | 1105 / 1073                    |
-| Pedro and the Nox Pirates, on Pekoms's card                | 790 / 831               | 824 / 856                      |
-| Pedro and the Nox Pirates, in his line                     | never                   | 816 / 849                      |
-| Pekoms's card about Pedro, of the type "former captain"    | 790 / 831               | 824 / 856                      |
-| Pedro, captain, in his role and line                       | 757 / 810               | 765 / 814                      |
-| Carrot, the Mokomo Dukedom in her line                     | 758 / 809               | 753 / 807                      |
-| Wanda, the Mokomo Dukedom                                  | role and log, 754 / 806 | line, 754 / 807                |
-| Bepo, the Mokomo Dukedom in his origin                     | 754 / 805               | never                          |
-| Stussy's epithet                                           | 830 / 867               | 830 / 860                      |
-| Jack's bounty and fruit                                    | 759 / 813               | 759 / 812                      |
-| Amande, on the Big Mom Pirates' page                       | 849 / 877               | 809 / 845                      |
-| Sanji, the Vinsmoke family in his line                     | never                   | 763 / 812, past from 804 / 841 |
-| The dukes, their Musketeers and Guardians                  | never                   | 758 / 808, 761 / 813           |
-| Big Mom, the Charlotte family in her line                  | never                   | 786 / 831                      |
-| Big Mom, the Sheep's House in her line                     | never                   | 836 / 866                      |
-| Her children, the Charlotte family in their lines          | never                   | their record's gate            |
-| Amande, the same                                           | never                   | 859 / 885                      |
-| Judge and his children, the Vinsmoke family in their lines | never                   | their record's gate            |
-| Chiffon, the family as past                                | never                   | 827 / 858                      |
-| Stussy, Morgans and Lu Feld, Emperors of the Underworld    | never                   | 830 / 861                      |
-| Stussy, Vegapunk's ally in her line                        | never                   | 1105 / 1073                    |
-| Miss Buckin, once of MADS, in her line                     | never                   | 1105 / 1073                    |
-| Carrot, once of the Musketeers                             | never                   | 1083 / 1056                    |
+| Entry                                                       | Old gate                | New gate                       |
+| ----------------------------------------------------------- | ----------------------- | ------------------------------ |
+| Pekoms's card, Bege's plot                                  | 795 / 834               | 826 / 857                      |
+| Lucci's card, Stussy on Vegapunk's side                     | 1104 / 1073             | 1105 / 1073                    |
+| Pedro and the Nox Pirates, on Pekoms's card                 | 790 / 831               | 816 / 850                      |
+| Pedro and the Nox Pirates, in his line                      | never                   | 816 / 849                      |
+| Pekoms's card about Pedro, of the type "former captain"     | 790 / 831               | 816 / 850                      |
+| Zeus, Nami's servant, in his role and line                  | 865 / 890               | 865 / 903                      |
+| Zeus, Big Mom's again, in his role and line                 | 994 / 985               | 998 / 988                      |
+| Zeus's card about Nami, whom he attacks                     | never                   | 998 / 988                      |
+| Zeus's card about Big Mom, as his former mistress           | never                   | 878 / 903, to 998 / 988        |
+| Zeus and Nami, partners, on the cards of both               | 1038 / 1016             | 1040 / 1018                    |
+| Wanda's and Shishilian's cards about Inuarashi, in the past | never                   | 1083 / 1056                    |
+| Pedro, captain, in his role and line                        | 757 / 810               | 765 / 814                      |
+| Carrot, the Mokomo Dukedom in her line                      | 758 / 809               | 753 / 807                      |
+| Wanda, the Mokomo Dukedom                                   | role and log, 754 / 806 | line, 754 / 807                |
+| Bepo, the Mokomo Dukedom in his origin                      | 754 / 805               | never                          |
+| Stussy's epithet                                            | 830 / 867               | 830 / 860                      |
+| Jack's bounty and fruit                                     | 759 / 813               | 759 / 812                      |
+| Amande, on the Big Mom Pirates' page                        | 849 / 877               | 809 / 845                      |
+| Sanji, the Vinsmoke family in his line                      | never                   | 763 / 812, past from 804 / 841 |
+| The dukes, their Musketeers and Guardians                   | never                   | 758 / 808, 761 / 813           |
+| Big Mom, the Charlotte family in her line                   | never                   | 786 / 831                      |
+| Big Mom, the Sheep's House in her line                      | never                   | 836 / 866                      |
+| Her children, the Charlotte family in their lines           | never                   | their record's gate            |
+| Amande, the same                                            | never                   | 859 / 885                      |
+| Judge and his children, the Vinsmoke family in their lines  | never                   | their record's gate            |
+| Chiffon, the family as past                                 | never                   | 827 / 858                      |
+| Stussy, Morgans and Lu Feld, Emperors of the Underworld     | never                   | 830 / 861                      |
+| Stussy, Vegapunk's ally in her line                         | never                   | 1105 / 1073                    |
+| Miss Buckin, once of MADS, in her line                      | never                   | 1105 / 1073                    |
+| Carrot, once of the Musketeers                              | never                   | 1083 / 1056                    |
 
 ### The fruit album
 
@@ -498,6 +526,13 @@ chapter 813 to 812, told in
 [Chapter 810](https://onepiece.fandom.com/index.php?oldid=2018458). The steps
 touched here have a chapter of their own now, at the value they were read with.
 
+### Independent verifier corrections
+
+Two readers checked the texts against the pages after the first pass. They moved
+Zeus's gates and the cards above, asked for the Vinsmoke summary to say no more
+than the marriage, chose "Signori della malavita", and put the carriage at
+chapter 860.
+
 ## Drawings
 
 In `src/data/series/one-piece/art/whole-cake.factions.ts`, from the wiki's text
@@ -515,7 +550,7 @@ compared with a picture. That is due before #2008.
 | Vinsmoke family            | 763 / 812 | A ring in its open box                  | [Chapter 812](https://onepiece.fandom.com/index.php?oldid=2018460): the marriage                                                       | The ring, the box             |
 | Germa 66                   | 765 / 815 | Three rifles, stacked                   | [Chapter 815](https://onepiece.fandom.com/index.php?oldid=2095600): an army                                                            | The rifles, the strap         |
 | Germa 66, redrawn          | 784 / 826 | A soldier in a pointed cowl and goggles | [Germa 66](https://onepiece.fandom.com/index.php?oldid=2137536)                                                                        | —                             |
-| Emperors of the Underworld | 830 / 861 | A closed carriage, its step let down    | [Episode 830](https://onepiece.fandom.com/index.php?oldid=2142491), [Chapter 861](https://onepiece.fandom.com/index.php?oldid=2021826) | Its look                      |
+| Emperors of the Underworld | 830 / 861 | A closed carriage, its step let down    | [Episode 830](https://onepiece.fandom.com/index.php?oldid=2142491), [Chapter 860](https://onepiece.fandom.com/index.php?oldid=2020974) | Its look                      |
 | Sheep's House              | 836 / 866 | A giant door with a small one in it     | [Sheep's House](https://onepiece.fandom.com/index.php?oldid=2103544)                                                                   | The arch, the iron, the steps |
 
 - No eyes and no mouths. The soldier's number, which is lettering, is left out.

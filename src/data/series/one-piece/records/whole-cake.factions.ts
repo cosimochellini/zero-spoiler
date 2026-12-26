@@ -88,8 +88,8 @@ export const WHOLE_CAKE_GROUPS: Record<
       revealedAtChapter: 812,
       name: { it: 'Famiglia Vinsmoke', en: 'Vinsmoke family' },
       summary: {
-        it: 'La famiglia di Sanji, che ne è il terzo figlio. Gli è stata promessa una figlia di Big Mom.',
-        en: 'Sanji’s family. He is its third son, and one of Big Mom’s daughters is promised to him.',
+        it: 'La famiglia di Sanji, che ne è il terzo figlio. Per lui è stato combinato un matrimonio.',
+        en: 'Sanji’s family. He is its third son, and a wedding has been arranged for him.',
       },
       visual: { art: 'vinsmoke-family', tint: 'ice' },
     },
@@ -107,15 +107,13 @@ export const WHOLE_CAKE_GROUPS: Record<
       visual: { art: 'germa-66', tint: 'blue' },
     },
     {
-      // They step out of their carriage at the wedding.
+      // The carriage they step out of is episode 830 and chapter 860; the
+      // episode names them there, the manga in chapter 861.
       id: 'underworld-emperors',
       kind: 'faction',
       revealedAtEpisode: 830,
       revealedAtChapter: 861,
-      name: {
-        it: 'Imperatori della malavita',
-        en: 'Emperors of the Underworld',
-      },
+      name: { it: 'Signori della malavita', en: 'Emperors of the Underworld' },
       summary: {
         it: 'Le persone più potenti della malavita. Big Mom le ha invitate alle nozze di Pudding.',
         en: 'The most powerful people in the underworld. Big Mom has invited them to Pudding’s wedding.',

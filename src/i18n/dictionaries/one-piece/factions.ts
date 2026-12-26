@@ -245,7 +245,7 @@ export const FACTION_LABELS: Record<Locale, Record<Faction, string>> = {
     'charlotte-family': 'Famiglia Charlotte',
     'vinsmoke-family': 'Famiglia Vinsmoke',
     'germa-66': 'Germa 66',
-    'underworld-emperors': 'Imperatori della malavita',
+    'underworld-emperors': 'Signori della malavita',
     'sheeps-house': 'Casa delle Pecorelle',
     'independent': 'Indipendenti',
   },
