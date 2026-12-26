@@ -232,11 +232,16 @@ export interface OwnPlaceWords<V extends Vocabulary = Vocabulary> {
  * tags change exactly when the prose does, because they sit on the same
  * entry, and say no more than it: a group the prose has not named is not a
  * tag.
+ *
+ * `formerFactions` are the groups the prose says the character had already
+ * left when the reader is told: from this entry on they stand among the
+ * former members (`factionMembers`), and nowhere before it.
  */
 export interface Affiliation<
   V extends Vocabulary = Vocabulary,
 > extends Dated<LocalizedText> {
   factions?: V['group'][]
+  formerFactions?: V['group'][]
 }
 
 /**

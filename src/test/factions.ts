@@ -66,6 +66,8 @@ interface Step {
   at: number
   /** The chapter that tells it, when not the episode's own (`chapterOf`). */
   chapter?: number
+  /** Whether it tells that they had already left the troupe. */
+  former?: true
   source?: Source
   tagged: boolean
 }
@@ -144,15 +146,45 @@ const MEMBERS: Member[] = [
   { id: 'twist', at: 36, steps: [{ at: 41, chapter: 72, tagged: true }] },
   // Met at 37 in both media, a member in the manga alone.
   { id: 'exile', at: 37, steps: [{ at: 37, tagged: true, source: 'chapter' }] },
+  // Met at 38, told at 46 to have left long before; at 53 nothing of it.
+  {
+    id: 'elder',
+    at: 38,
+    steps: [
+      { at: 38, tagged: false },
+      { at: 46, former: true, tagged: false },
+      { at: 53, tagged: false },
+    ],
+  },
+  // The same, told in the manga alone.
+  {
+    id: 'legend',
+    at: 39,
+    steps: [
+      { at: 39, tagged: false },
+      { at: 46, former: true, source: 'chapter', tagged: false },
+    ],
+  },
+  // Told to have left as they are met, back in it at 51, and out at 55.
+  {
+    id: 'veteran',
+    at: 47,
+    steps: [
+      { at: 47, former: true, tagged: false },
+      { at: 51, tagged: true },
+      { at: 55, tagged: false },
+    ],
+  },
 ]
 
 function dossierOf({ status, steps }: Member): CharacterDossier {
   return {
-    affiliation: steps.map(({ at, chapter, source, tagged }) => ({
+    affiliation: steps.map(({ at, chapter, former, source, tagged }) => ({
       episode: at,
       chapter: chapter ?? chapterOf(at),
       value: { en: 'A line.', it: 'Una riga.' },
       ...(tagged && { factions: [TROUPE.id] }),
+      ...(former && { formerFactions: [TROUPE.id] }),
       ...(source !== undefined && { source }),
     })),
     log: { en: 'A log.', it: 'Un diario.' },
@@ -222,7 +254,8 @@ const FACTION_SERIES: Series = {
 const BOOKMARKS: Bookmark[] = [
   null,
   ...[
-    1, 9, 10, 12, 14, 20, 22, 25, 28, 30, 33, 35, 38, 39, 40, 45, 50, 60,
+    1, 9, 10, 12, 14, 20, 22, 25, 28, 30, 33, 35, 38, 39, 40, 45, 46, 47, 50,
+    51, 53, 55, 60,
   ].flatMap((episode): Bookmark[] => [
     { mode: 'episode', episode },
     { mode: 'chapter', chapter: chapterOf(episode) - 1 },

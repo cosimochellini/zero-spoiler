@@ -117,6 +117,17 @@ const PINS: Record<string, Pins> = {
     [41, 'current'],
   ],
   exile: [[10, 'absent']],
+  elder: [
+    [10, 'absent'],
+    [46, 'former'],
+  ],
+  legend: [[10, 'absent']],
+  veteran: [
+    [10, 'absent'],
+    [47, 'former'],
+    [51, 'current'],
+    [55, 'former'],
+  ],
 }
 
 /** Those the manga tells otherwise. */
@@ -136,6 +147,10 @@ const MANGA_PINS: Record<string, Pins> = {
   exile: [
     [10, 'covered'],
     [37, 'current'],
+  ],
+  legend: [
+    [10, 'absent'],
+    [46, 'former'],
   ],
 }
 
