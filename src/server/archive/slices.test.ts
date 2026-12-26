@@ -279,7 +279,7 @@ describe('the slice of the archive a page is given', () => {
     expect(next.revealedAtChapter).toBe(ONE_PIECE_BOOKMARK.demoLastChapter + 1)
   })
 
-  it('puts a reader at the first episode in the arc, not the saga', () => {
+  it('puts a reader at the first episode in Romance Dawn', () => {
     const home = homePage(ep(1), 'en')
 
     expect(home.saga.id).toBe('romance-dawn')

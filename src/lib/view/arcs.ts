@@ -27,7 +27,7 @@ export interface ArcSpan {
 
 /**
  * An open arc as its tile draws it. No span when the reader's unit has none
- * for it: the next arc starts where it does.
+ * for it.
  */
 export interface ArcTileView extends RecordView {
   span?: ArcSpan
