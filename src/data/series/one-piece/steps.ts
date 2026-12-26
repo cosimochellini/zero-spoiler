@@ -18,7 +18,7 @@ export const inFleet = (crew: LocalizedText): LocalizedText => ({
 type Faction = NonNullable<OnePieceAffiliation['factions']>[number]
 
 /** A group, the chapters that open and close it, and the groups kept beside. */
-interface PastTie {
+export interface PastTie {
   chapters: [opens: number, closes: number]
   group: Faction
   kept?: Faction[]
