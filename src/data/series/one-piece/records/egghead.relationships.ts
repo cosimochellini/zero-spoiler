@@ -890,6 +890,14 @@ const links = {
       it: 'Saturn viaggia verso Egghead sulla nave di Kizaru e discute con lui di Vegapunk.',
     },
   },
+  'saturnKizaruFormer': {
+    character: 'borsalino',
+    type: { en: 'Former subordinate', it: 'Ex subordinato' },
+    summary: {
+      en: 'Saturn travelled to Egghead aboard Kizaru’s ship and discussed Vegapunk with him.',
+      it: 'Saturn ha viaggiato verso Egghead sulla nave di Kizaru e ha discusso con lui di Vegapunk.',
+    },
+  },
   'saturnIm': {
     character: 'im',
     type: { en: 'Sovereign', it: 'Sovrano' },
@@ -2009,7 +2017,7 @@ export const eggheadRelationships = {
         links.saturnKuma,
         links.saturnBonney,
         links.saturnGinny,
-        links.saturnKizaru,
+        links.saturnKizaruFormer,
       ],
     },
     // Manga-only revelation; the episode number only orders this source-specific snapshot.

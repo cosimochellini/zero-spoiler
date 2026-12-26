@@ -846,6 +846,12 @@ const TIMELINES: LineTimeline[] = [
         'Beasts Pirates; once leader of the Orochi Oniwabanshu',
       ],
       [1025, 1008, 'Di nuovo al fianco di Orochi', 'At Orochi’s side again'],
+      [
+        1075,
+        1048,
+        'Un tempo capo dei Guardiani del cortile di Orochi',
+        'Once leader of the Orochi Oniwabanshu',
+      ],
     ],
   ],
   [
@@ -855,6 +861,12 @@ const TIMELINES: LineTimeline[] = [
       [934, 943, 'Capo dei Guardiani del cortile', 'Leader of the Oniwabanshu'],
       [995, 986, 'Ninja dei Pirati delle Cento Bestie', 'Beasts Pirates ninja'],
       [1025, 1008, 'Ninja al fianco di Orochi', 'Ninja at Orochi’s side'],
+      [
+        1075,
+        1048,
+        'Ex capo dei Guardiani del cortile',
+        'Former leader of the Oniwabanshu',
+      ],
     ],
   ],
   [

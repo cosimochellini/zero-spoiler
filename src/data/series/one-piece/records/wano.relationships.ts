@@ -268,8 +268,8 @@ const links = {
     character: 'kanjuro',
     type: { en: 'Spy', it: 'Spia' },
     summary: {
-      en: 'Kanjuro has been reporting the alliance’s plans to Orochi.',
-      it: 'Kanjuro ha riferito a Orochi i piani dell’alleanza.',
+      en: 'Kanjuro had been reporting the alliance’s plans to Orochi.',
+      it: 'Kanjuro riferiva a Orochi i piani dell’alleanza.',
     },
   },
   orochiKaidoBetray: {
@@ -429,6 +429,25 @@ const links = {
     summary: {
       en: 'Queen runs the Udon prison as one of Kaido’s All-Stars.',
       it: 'Queen dirige la prigione di Udon come uno degli All-Star di Kaido.',
+    },
+  },
+  queenKaidoOfficer: {
+    character: 'kaido',
+    type: { en: 'Captain', it: 'Capitano' },
+    summary: {
+      en: 'Queen serves Kaido as one of his All-Stars.',
+      it: 'Queen serve Kaido come uno dei suoi All-Star.',
+    },
+  },
+  queenKaidoFormer: {
+    character: 'kaido',
+    type: {
+      en: 'Captain he fought under',
+      it: 'Capitano per cui ha combattuto',
+    },
+    summary: {
+      en: 'Queen fought for Kaido as one of his All-Stars.',
+      it: 'Queen ha combattuto per Kaido come uno dei suoi All-Star.',
     },
   },
   queenKing: {
@@ -656,6 +675,22 @@ const links = {
       it: 'Fukurokuju guida i ninja di Orochi e ordina di cercare Robin.',
     },
   },
+  fukuOrochiFormer: {
+    character: 'kurozumi-orochi',
+    type: { en: 'Shogun he served', it: 'Shogun che serviva' },
+    summary: {
+      en: 'Fukurokuju led Orochi’s ninja until he pledged himself to Kaido.',
+      it: 'Fukurokuju ha guidato i ninja di Orochi finché non ha giurato fedeltà a Kaido.',
+    },
+  },
+  fukuOrochiReturn: {
+    character: 'kurozumi-orochi',
+    type: { en: 'Shogun he returned to', it: 'Shogun da cui è tornato' },
+    summary: {
+      en: 'Fukurokuju returned to Orochi’s side after leaving him for Kaido.',
+      it: 'Fukurokuju è tornato al fianco di Orochi dopo averlo lasciato per Kaido.',
+    },
+  },
   fukuShinobu: {
     character: 'shinobu',
     type: { en: 'Former subordinate', it: 'Ex subordinata' },
@@ -873,10 +908,10 @@ const links = {
   },
   semiOrochi: {
     character: 'kurozumi-orochi',
-    type: { en: 'Shogun he protects', it: 'Shogun che protegge' },
+    type: { en: 'Shogun he protected', it: 'Shogun che proteggeva' },
     summary: {
-      en: 'Semimaru uses a barrier to stop Oden from reaching Orochi.',
-      it: 'Semimaru usa una barriera per impedire a Oden di raggiungere Orochi.',
+      en: 'Semimaru used a barrier to stop Oden from reaching Orochi.',
+      it: 'Semimaru ha usato una barriera per impedire a Oden di raggiungere Orochi.',
     },
   },
   izoKiku: {
@@ -1309,6 +1344,14 @@ const links = {
       it: 'Babanuki riferisce a Queen i problemi della prigione.',
     },
   },
+  babaQueenFormer: {
+    character: 'queen',
+    type: { en: 'Commander', it: 'Comandante' },
+    summary: {
+      en: 'Babanuki reported the prison’s troubles to Queen.',
+      it: 'Babanuki riferiva a Queen i problemi della prigione.',
+    },
+  },
   babaTama: {
     character: 'tama',
     type: {
@@ -1507,12 +1550,31 @@ const links = {
       it: 'Who’s-Who tortura Ulti dopo il suo rifiuto di incolpare Kaido per la sconfitta della ciurma.',
     },
   },
+  whoUltiFormer: {
+    character: 'ulti',
+    type: {
+      en: 'Former captive he tortured',
+      it: 'Ex prigioniera che ha torturato',
+    },
+    summary: {
+      en: 'Who’s-Who tortured Ulti after she refused to blame Kaido for the crew’s defeat.',
+      it: 'Who’s-Who ha torturato Ulti dopo il suo rifiuto di incolpare Kaido per la sconfitta della ciurma.',
+    },
+  },
   whoPage: {
     character: 'page-one',
     type: { en: 'Captive', it: 'Prigioniero' },
     summary: {
       en: 'Who’s-Who holds Page One captive alongside Ulti.',
       it: 'Who’s-Who tiene prigioniero Page One insieme a Ulti.',
+    },
+  },
+  whoPageFormer: {
+    character: 'page-one',
+    type: { en: 'Former captive', it: 'Ex prigioniero' },
+    summary: {
+      en: 'Who’s-Who held Page One captive alongside Ulti.',
+      it: 'Who’s-Who ha tenuto prigioniero Page One insieme a Ulti.',
     },
   },
   whoYamato: {
@@ -1709,12 +1771,20 @@ const links = {
       it: 'Queen sorveglia la prigionia di Hyogoro a Udon.',
     },
   },
+  hyoQueenFormer: {
+    character: 'queen',
+    type: { en: 'Former jailer', it: 'Ex carceriere' },
+    summary: {
+      en: 'Queen oversaw Hyogoro’s imprisonment at Udon.',
+      it: 'Queen sorvegliava la prigionia di Hyogoro a Udon.',
+    },
+  },
   hyoOden: {
     character: 'kozuki-oden',
-    type: { en: 'Daimyo he supports', it: 'Daimyo che sostiene' },
+    type: { en: 'Daimyo he supported', it: 'Daimyo che sosteneva' },
     summary: {
-      en: 'Hyogoro stands by Oden even while he is publicly disgraced under Orochi’s rule.',
-      it: 'Hyogoro resta al fianco di Oden anche durante il suo disonore pubblico sotto il governo di Orochi.',
+      en: 'Hyogoro stood by Oden even while he was publicly disgraced under Orochi’s rule.',
+      it: 'Hyogoro è rimasto al fianco di Oden anche durante il suo disonore pubblico sotto il governo di Orochi.',
     },
   },
   hatchaYamato: {
@@ -2046,9 +2116,14 @@ export const wanoRelationships = {
       value: [links.hyoLuffyStudent, links.hyoQueen],
     },
     {
+      episode: 949,
+      chapter: 949,
+      value: [links.hyoLuffyStudent, links.hyoQueenFormer],
+    },
+    {
       episode: 971,
       chapter: 969,
-      value: [links.hyoLuffyStudent, links.hyoOden, links.hyoQueen],
+      value: [links.hyoLuffyStudent, links.hyoOden, links.hyoQueenFormer],
     },
     {
       episode: 1023,
@@ -2056,7 +2131,7 @@ export const wanoRelationships = {
       value: [
         links.hyoLuffyStudent,
         links.hyoChopper,
-        links.hyoQueen,
+        links.hyoQueenFormer,
         links.hyoOden,
       ],
     },
@@ -2096,9 +2171,14 @@ export const wanoRelationships = {
   'queen': [
     { episode: 930, chapter: 935, value: [links.queenKaido, links.queenKing] },
     {
+      episode: 949,
+      chapter: 949,
+      value: [links.queenKaidoOfficer, links.queenKing],
+    },
+    {
       episode: 1045,
       chapter: 1022,
-      value: [links.queenSanji, links.queenKaido, links.queenKing],
+      value: [links.queenSanji, links.queenKaidoOfficer, links.queenKing],
     },
     {
       episode: 1061,
@@ -2106,7 +2186,7 @@ export const wanoRelationships = {
       value: [
         links.queenSanjiDefeat,
         links.queenJudge,
-        links.queenKaido,
+        links.queenKaidoOfficer,
         links.queenKing,
       ],
     },
@@ -2116,7 +2196,7 @@ export const wanoRelationships = {
       value: [
         links.queenSanjiDefeat,
         links.queenJudge,
-        links.queenKaido,
+        links.queenKaidoFormer,
         links.queenKing,
         links.kingRyoku,
       ],
@@ -2320,14 +2400,24 @@ export const wanoRelationships = {
       value: [links.fukuOrochi, links.fukuShinobu],
     },
     {
+      episode: 995,
+      chapter: 986,
+      value: [links.fukuOrochiFormer, links.fukuShinobu],
+    },
+    {
+      episode: 1025,
+      chapter: 1008,
+      value: [links.fukuOrochiReturn, links.fukuShinobu],
+    },
+    {
       episode: 1063,
       chapter: 1036,
-      value: [links.fukuOrochi, links.fukuRaizo, links.fukuShinobu],
+      value: [links.fukuOrochiReturn, links.fukuRaizo, links.fukuShinobu],
     },
     {
       episode: 1069,
       chapter: 1041,
-      value: [links.fukuOrochi, links.fukuRaizoEnd, links.fukuShinobu],
+      value: [links.fukuOrochiReturn, links.fukuRaizoEnd, links.fukuShinobu],
     },
   ],
   'kawamatsu': [
@@ -2571,6 +2661,18 @@ export const wanoRelationships = {
         links.whoShanks,
       ],
     },
+    {
+      episode: 1180,
+      chapter: 1145,
+      source: 'chapter',
+      value: [
+        links.whoYamato,
+        links.whoUltiFormer,
+        links.whoPageFormer,
+        links.whoJinbeEnd,
+        links.whoShanks,
+      ],
+    },
   ],
   'black-maria': [
     { episode: 1010, chapter: 997, value: [links.mariaSanji] },
@@ -2778,7 +2880,12 @@ export const wanoRelationships = {
   ],
   'babanuki': [
     { episode: 930, chapter: 935, value: [links.babaQueen] },
-    { episode: 953, chapter: 952, value: [links.babaTama, links.babaQueen] },
+    { episode: 949, chapter: 949, value: [links.babaQueenFormer] },
+    {
+      episode: 953,
+      chapter: 952,
+      value: [links.babaTama, links.babaQueenFormer],
+    },
   ],
   'solitaire': [{ episode: 932, chapter: 936, value: [links.solitaireRaizo] }],
   'shimotsuki-ushimaru': [

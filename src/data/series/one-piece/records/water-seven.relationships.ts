@@ -185,8 +185,8 @@ const retained = {
     character: 'tom',
     type: { en: 'Caretaker', it: 'Custode' },
     summary: {
-      en: 'Yokozuna lives with Tom and his workers at the shipyard.',
-      it: 'Yokozuna vive con Tom e i suoi collaboratori nel cantiere.',
+      en: 'Yokozuna lived with Tom and his workers at the shipyard.',
+      it: 'Yokozuna viveva con Tom e i suoi collaboratori nel cantiere.',
     },
   },
   yokozunaKokoro: {
@@ -332,26 +332,26 @@ const retained = {
     character: 'tom',
     type: { en: 'Former employer', it: 'Ex datore di lavoro' },
     summary: {
-      en: 'Kokoro works as Tom’s secretary during the construction of the sea train.',
-      it: 'Kokoro lavora come segretaria di Tom durante la costruzione del treno del mare.',
+      en: 'Kokoro worked as Tom’s secretary during the construction of the sea train.',
+      it: 'Kokoro lavorava come segretaria di Tom durante la costruzione del treno del mare.',
     },
   },
   kokoroFranky: {
     character: 'franky',
     type: {
-      en: 'Apprentice she looks after',
-      it: 'Apprendista di cui si prende cura',
+      en: 'Apprentice she looked after',
+      it: 'Apprendista di cui si prendeva cura',
     },
     summary: {
-      en: 'Kokoro looks after Franky while he trains at Tom’s workshop.',
-      it: 'Kokoro si prende cura di Franky mentre impara il mestiere nel cantiere di Tom.',
+      en: 'Kokoro looked after Franky while he trained at Tom’s workshop.',
+      it: 'Kokoro si prendeva cura di Franky mentre imparava il mestiere nel cantiere di Tom.',
     },
   },
   kokoroIceburg: {
     character: 'iceburg',
     type: {
-      en: 'Apprentice she looks after',
-      it: 'Apprendista di cui si prende cura',
+      en: 'Apprentice she looked after',
+      it: 'Apprendista di cui si prendeva cura',
     },
     summary: {
       en: 'Kokoro knows Iceburg from his apprenticeship with Tom.',
@@ -372,6 +372,14 @@ const retained = {
     summary: {
       en: 'Kiwi and Mozu accompany the rescue party sent to free Franky from Enies Lobby.',
       it: 'Kiwi e Mozu accompagnano il gruppo partito per liberare Franky da Enies Lobby.',
+    },
+  },
+  kiwiFrankyFormer: {
+    character: 'franky',
+    type: { en: 'Former boss they supported', it: 'Ex capo che sostenevano' },
+    summary: {
+      en: 'Kiwi and Mozu accompanied the rescue party sent to free Franky from Enies Lobby.',
+      it: 'Kiwi e Mozu hanno accompagnato il gruppo partito per liberare Franky da Enies Lobby.',
     },
   },
   zambaiFranky: {
@@ -442,8 +450,8 @@ const retained = {
     character: 'iceburg',
     type: { en: 'Apprentice', it: 'Allievo' },
     summary: {
-      en: 'Iceburg learns shipbuilding from Tom and helps him construct the sea train.',
-      it: 'Iceburg impara da Tom a costruire navi e lo aiuta a realizzare il treno del mare.',
+      en: 'Iceburg learned shipbuilding from Tom and helped him construct the sea train.',
+      it: 'Iceburg ha imparato da Tom a costruire navi e lo ha aiutato a realizzare il treno del mare.',
     },
   },
   tomRoger: {
@@ -458,8 +466,8 @@ const retained = {
     character: 'kokoro',
     type: { en: 'Secretary', it: 'Segretaria' },
     summary: {
-      en: 'Kokoro works alongside Tom as his secretary at the shipyard.',
-      it: 'Kokoro lavora al fianco di Tom come segretaria del cantiere.',
+      en: 'Kokoro worked alongside Tom as his secretary at the shipyard.',
+      it: 'Kokoro lavorava al fianco di Tom come segretaria del cantiere.',
     },
   },
   tomSpandam: {
@@ -1102,16 +1110,16 @@ const retained = {
     character: 'dorry',
     type: { en: 'Captain', it: 'Capitano' },
     summary: {
-      en: 'Oimo and Kashi serve at Enies Lobby after being falsely told that their captain Dorry is imprisoned.',
-      it: 'Oimo e Karsee prestano servizio a Enies Lobby dopo essere stati ingannati sulla prigionia del loro capitano Dori.',
+      en: 'Oimo and Kashi served at Enies Lobby after being falsely told that their captain Dorry was imprisoned.',
+      it: 'Oimo e Karsee hanno prestato servizio a Enies Lobby dopo essere stati ingannati sulla prigionia del loro capitano Dori.',
     },
   },
   giantsBrogy: {
     character: 'brogy',
     type: { en: 'Captain', it: 'Capitano' },
     summary: {
-      en: 'Oimo and Kashi are tricked into working for the Government by a false claim that their captain Brogy is imprisoned.',
-      it: 'Oimo e Karsee vengono ingannati e lavorano per il Governo a causa della falsa notizia che il loro capitano Brogi sia prigioniero.',
+      en: 'Oimo and Kashi were tricked into working for the Government by a false claim that their captain Brogy was imprisoned.',
+      it: 'Oimo e Karsee sono stati ingannati e hanno lavorato per il Governo a causa della falsa notizia che il loro capitano Brogi fosse prigioniero.',
     },
   },
   giantsUsopp: {
@@ -1395,8 +1403,8 @@ const retained = {
     character: 'nico-olvia',
     type: { en: 'Fellow scholar', it: 'Collega studiosa' },
     summary: {
-      en: 'Clover and Olvia belong to the scholars researching the forbidden history of Ohara.',
-      it: 'Clover e Olvia fanno parte degli studiosi che indagano sulla storia proibita a Ohara.',
+      en: 'Clover and Olvia belonged to the scholars researching the forbidden history of Ohara.',
+      it: 'Clover e Olvia facevano parte degli studiosi che indagavano sulla storia proibita a Ohara.',
     },
   },
   cloverSpandine: {
@@ -1624,10 +1632,10 @@ const retained = {
   },
   thatchWhitebeard: {
     character: 'edward-newgate',
-    type: { en: 'Captain', it: 'Capitano' },
+    type: { en: 'Captain he served', it: 'Capitano che serviva' },
     summary: {
-      en: 'Thatch serves as the fourth division commander in Whitebeard’s crew.',
-      it: 'Satch comanda la quarta divisione della ciurma di Barbabianca.',
+      en: 'Thatch served as the fourth division commander in Whitebeard’s crew.',
+      it: 'Satch comandava la quarta divisione della ciurma di Barbabianca.',
     },
   },
   thatchAce: {
@@ -1860,6 +1868,12 @@ export const waterSevenRelationships = {
   'chimney': [{ episode: 229, chapter: 323, value: [retained.chimneyKokoro] }],
   'kiwi-and-mozu': [
     { episode: 265, chapter: 377, value: [retained.kiwiFranky] },
+    {
+      episode: 578,
+      chapter: 654,
+      source: 'chapter',
+      value: [retained.kiwiFrankyFormer],
+    },
   ],
   'zambai': [
     { episode: 266, chapter: 378, value: [retained.zambaiFranky] },

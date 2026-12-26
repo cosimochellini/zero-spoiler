@@ -294,6 +294,14 @@ const links = {
       it: 'Jinbe rifiuta l’ordine di combattere contro Barbabianca, che protegge l’Isola degli Uomini-Pesce.',
     },
   },
+  jinbeWhitebeardFormer: {
+    character: 'edward-newgate',
+    type: { en: 'Protector he defended', it: 'Protettore che ha difeso' },
+    summary: {
+      en: 'Jinbe refused the order to fight Whitebeard, whose protection kept Fish-Man Island safe.',
+      it: 'Jinbe ha rifiutato l’ordine di combattere contro Barbabianca, che proteggeva l’Isola degli Uomini-Pesce.',
+    },
+  },
   jinbeAceRescue: {
     character: 'portgas-d-ace',
     type: { en: 'Friend he tries to rescue', it: 'Amico che cerca di salvare' },
@@ -985,6 +993,14 @@ const links = {
       it: 'Sentomaru accetta di proteggere Vegapunk, che gli ha dato un lavoro quando non aveva dove andare.',
     },
   },
+  sentomaruVegapunkFormer: {
+    character: 'vegapunk',
+    type: { en: 'Benefactor he protected', it: 'Benefattore che proteggeva' },
+    summary: {
+      en: 'Sentomaru agreed to protect Vegapunk, who had given him a job when he had nowhere to go.',
+      it: 'Sentomaru aveva accettato di proteggere Vegapunk, che gli aveva dato un lavoro quando non aveva dove andare.',
+    },
+  },
   sentomaruLuffyAlly: {
     character: 'monkey-d-luffy',
     type: {
@@ -1452,6 +1468,15 @@ export const majorRelationships = {
         links.jinbeLuffyAlly,
         links.jinbeAceRescue,
         links.jinbeWhitebeard,
+      ],
+    },
+    {
+      episode: 485,
+      chapter: 576,
+      value: [
+        links.jinbeLuffyAlly,
+        links.jinbeAceRescue,
+        links.jinbeWhitebeardFormer,
       ],
     },
     {
@@ -1948,6 +1973,17 @@ export const majorRelationships = {
       chapter: 1091,
       value: [
         links.sentomaruVegapunk,
+        links.sentomaruBorsalinoEnemy,
+        links.sentomaruBonney,
+        links.sentomaruLuffyAlly,
+        links.sentomaruLucci,
+      ],
+    },
+    {
+      episode: 1142,
+      chapter: 1108,
+      value: [
+        links.sentomaruVegapunkFormer,
         links.sentomaruBorsalinoEnemy,
         links.sentomaruBonney,
         links.sentomaruLuffyAlly,

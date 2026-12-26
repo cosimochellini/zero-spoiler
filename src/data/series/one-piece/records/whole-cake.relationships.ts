@@ -1719,6 +1719,14 @@ const links = {
       it: 'Pedro conosce Pekoms dai loro viaggi precedenti e viene scelto per tenerlo a bada.',
     },
   },
+  'pedroPekomsFormer': {
+    character: 'pekoms',
+    type: { en: 'Old companion', it: 'Vecchio compagno' },
+    summary: {
+      en: 'Pedro knew Pekoms from their earlier voyages and was chosen to keep him in check.',
+      it: 'Pedro conosceva Pekoms dai loro viaggi precedenti ed era stato scelto per tenerlo a bada.',
+    },
+  },
   'pedroCarrot': {
     character: 'carrot',
     type: { en: 'Young companion', it: 'Giovane compagna' },
@@ -1811,6 +1819,14 @@ const links = {
     summary: {
       en: 'Stussy reveals that she has been helping Vegapunk from inside CP0.',
       it: 'Stussy rivela di aver aiutato Vegapunk dall’interno della CP0.',
+    },
+  },
+  'stussyVegapunkFormer': {
+    character: 'vegapunk',
+    type: { en: 'Scientist she protected', it: 'Scienziato che proteggeva' },
+    summary: {
+      en: 'Stussy revealed that she had been helping Vegapunk from inside CP0.',
+      it: 'Stussy ha rivelato di aver aiutato Vegapunk dall’interno della CP0.',
     },
   },
   'stussyLucciAttack': {
@@ -2432,6 +2448,17 @@ export const wholeCakeRelationships = {
         links.pedroLinlin,
       ],
     },
+    {
+      episode: 850,
+      chapter: 878,
+      value: [
+        links.pedroPero,
+        links.pedroCarrot,
+        links.pedroPekomsFormer,
+        links.pedroTamago,
+        links.pedroLinlin,
+      ],
+    },
   ],
   'nekomamushi': [
     { episode: 761, chapter: 813, source: 'chapter', value: [links.nekoInu] },
@@ -2802,10 +2829,21 @@ export const wholeCakeRelationships = {
       ],
     },
     {
+      episode: 1142,
+      chapter: 1108,
+      value: [
+        links.stussyVegapunkFormer,
+        links.stussyLucciAttack,
+        links.stussyKakuBetray,
+        links.stussyBakkin,
+        links.stussyFeld,
+      ],
+    },
+    {
       episode: 1151,
       chapter: 1119,
       value: [
-        links.stussyVegapunk,
+        links.stussyVegapunkFormer,
         links.stussyLucciAttack,
         links.stussyKakuReleased,
         links.stussyBakkin,

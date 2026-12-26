@@ -222,6 +222,14 @@ const retained = {
       it: 'Caesar svolge le sue ricerche sotto la protezione di Do Flamingo.',
     },
   },
+  caesarDoffyCaptured: {
+    character: 'donquixote-doflamingo',
+    type: { en: 'Employer', it: 'Datore di lavoro' },
+    summary: {
+      en: 'Caesar ran his research at Punk Hazard under Doflamingo’s protection.',
+      it: 'Caesar svolgeva le sue ricerche a Punk Hazard sotto la protezione di Do Flamingo.',
+    },
+  },
   caesarDoffyFormer: {
     character: 'donquixote-doflamingo',
     type: { en: 'Former employer', it: 'Ex datore di lavoro' },
@@ -330,6 +338,14 @@ const retained = {
     summary: {
       en: 'Monet knows Vergo’s true allegiance while he operates inside the Marines.',
       it: 'Monet conosce la vera fedeltà di Vergo mentre opera nella Marina.',
+    },
+  },
+  monetVergoFormer: {
+    character: 'vergo',
+    type: { en: 'Fellow agent she knew', it: 'Compagno agente che conosceva' },
+    summary: {
+      en: 'Monet knew Vergo’s true allegiance while he operated inside the Marines.',
+      it: 'Monet conosceva la vera fedeltà di Vergo mentre lui operava nella Marina.',
     },
   },
   monetZoro: {
@@ -1751,6 +1767,14 @@ const retained = {
       it: 'Leo segue Kyros nella ribellione contro Do Flamingo.',
     },
   },
+  leoKyrosFormer: {
+    character: 'kyros',
+    type: { en: 'Former commander', it: 'Ex comandante' },
+    summary: {
+      en: 'Leo followed Kyros in the rebellion against Doflamingo.',
+      it: 'Leo ha seguito Kyros nella ribellione contro Do Flamingo.',
+    },
+  },
   leoMansherry: {
     character: 'mansherry',
     type: {
@@ -2838,7 +2862,7 @@ export const dressrosaRelationships = {
       value: [
         retained.caesarLuffy,
         retained.caesarLaw,
-        retained.caesarDoffy,
+        retained.caesarDoffyCaptured,
         retained.caesarMonetVictim,
         retained.caesarVergo,
       ],
@@ -2849,7 +2873,7 @@ export const dressrosaRelationships = {
       value: [
         retained.caesarLuffy,
         retained.caesarLaw,
-        retained.caesarDoffy,
+        retained.caesarDoffyCaptured,
         retained.caesarMonetVictim,
         retained.caesarVergoFormer,
       ],
@@ -2933,7 +2957,7 @@ export const dressrosaRelationships = {
       value: [
         retained.monetDoffySacrifice,
         retained.monetCaesarKiller,
-        retained.monetVergo,
+        retained.monetVergoFormer,
         retained.monetZoro,
       ],
     },
@@ -2945,7 +2969,7 @@ export const dressrosaRelationships = {
         retained.monetSugar,
         retained.monetDoffySacrifice,
         retained.monetCaesarKiller,
-        retained.monetVergo,
+        retained.monetVergoFormer,
         retained.monetZoro,
       ],
     },
@@ -4042,12 +4066,22 @@ export const dressrosaRelationships = {
       ],
     },
     {
+      episode: 736,
+      chapter: 793,
+      value: [
+        retained.leoMansherryFree,
+        retained.leoUsopp,
+        retained.leoKyrosFormer,
+        retained.leoJora,
+      ],
+    },
+    {
       episode: 745,
       chapter: 800,
       value: [
         retained.leoMansherryFree,
         retained.leoUsopp,
-        retained.leoKyros,
+        retained.leoKyrosFormer,
         retained.leoLuffy,
         retained.leoJora,
       ],
@@ -4058,7 +4092,7 @@ export const dressrosaRelationships = {
       value: [
         retained.leoMansherryFree,
         retained.leoUsopp,
-        retained.leoKyros,
+        retained.leoKyrosFormer,
         retained.leoLuffy,
         retained.leoSai,
       ],

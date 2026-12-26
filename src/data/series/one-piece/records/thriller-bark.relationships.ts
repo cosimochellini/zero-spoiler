@@ -86,12 +86,28 @@ const links = {
       it: 'Perona dà ordini a Kumacy ma lo sgrida ogni volta che parla.',
     },
   },
+  peronaKumashiFormer: {
+    character: 'kumashi',
+    type: { en: 'Former servant', it: 'Ex servitore' },
+    summary: {
+      en: 'Perona gave Kumashi orders but scolded him whenever he spoke.',
+      it: 'Perona dava ordini a Kumacy ma lo sgridava ogni volta che parlava.',
+    },
+  },
   peronaMoria: {
     character: 'gecko-moria',
     type: { en: 'Captain', it: 'Capitano' },
     summary: {
       en: 'Perona commands the wild zombies in Moria’s crew.',
       it: 'Perona comanda gli zombie selvatici nella ciurma di Moria.',
+    },
+  },
+  peronaMoriaFormer: {
+    character: 'gecko-moria',
+    type: { en: 'Captain', it: 'Capitano' },
+    summary: {
+      en: 'Perona commanded the wild zombies in Moria’s crew on Thriller Bark.',
+      it: 'Perona comandava gli zombie selvatici nella ciurma di Moria a Thriller Bark.',
     },
   },
   peronaUsopp: {
@@ -162,6 +178,14 @@ const links = {
       it: 'Hogback prepara i cadaveri che Moria anima con le ombre rubate.',
     },
   },
+  moriaHogbackFormer: {
+    character: 'hogback',
+    type: { en: 'Surgeon in his service', it: 'Chirurgo al suo servizio' },
+    summary: {
+      en: 'Hogback prepared the corpses that Moria animated with stolen shadows on Thriller Bark.',
+      it: 'Hogback preparava i cadaveri che Moria animava con le ombre rubate a Thriller Bark.',
+    },
+  },
   moriaPerona: {
     character: 'perona',
     type: { en: 'Officer', it: 'Ufficiale' },
@@ -170,12 +194,28 @@ const links = {
       it: 'Perona serve Moria e comanda i suoi zombie selvatici.',
     },
   },
+  moriaPeronaFormer: {
+    character: 'perona',
+    type: { en: 'Officer', it: 'Ufficiale' },
+    summary: {
+      en: 'Perona served Moria on Thriller Bark and commanded his wild zombies.',
+      it: 'Perona serviva Moria a Thriller Bark e comandava i suoi zombie selvatici.',
+    },
+  },
   moriaAbsalom: {
     character: 'absalom',
     type: { en: 'Officer', it: 'Ufficiale' },
     summary: {
       en: 'Absalom serves Moria and commands the soldier and general zombies.',
       it: 'Absalom serve Moria e comanda gli zombie soldati e generali.',
+    },
+  },
+  moriaAbsalomFormer: {
+    character: 'absalom',
+    type: { en: 'Officer', it: 'Ufficiale' },
+    summary: {
+      en: 'Absalom served Moria on Thriller Bark and commanded the soldier and general zombies.',
+      it: 'Absalom serviva Moria a Thriller Bark e comandava gli zombie soldati e generali.',
     },
   },
   moriaLuffy: {
@@ -195,6 +235,14 @@ const links = {
     summary: {
       en: 'Moria uses Luffy’s shadow to animate Oars and turn the giant corpse into a weapon.',
       it: 'Moria usa l’ombra di Rufy per animare Ozu e trasformare il cadavere gigante in un’arma.',
+    },
+  },
+  moriaOarsFormer: {
+    character: 'oars',
+    type: { en: 'Former zombie weapon', it: 'Ex arma zombie' },
+    summary: {
+      en: 'Moria used Luffy’s shadow to animate Oars and turn the giant corpse into a weapon.',
+      it: 'Moria ha usato l’ombra di Rufy per animare Ozu e trasformare il cadavere gigante in un’arma.',
     },
   },
   moriaLuffyDefeat: {
@@ -222,6 +270,14 @@ const links = {
     summary: {
       en: 'Absalom commands zombies for Moria and reports to him on Thriller Bark.',
       it: 'Absalom comanda gli zombie di Moria e gli riferisce quanto accade a Thriller Bark.',
+    },
+  },
+  absalomMoriaFormer: {
+    character: 'gecko-moria',
+    type: { en: 'Captain', it: 'Capitano' },
+    summary: {
+      en: 'Absalom commanded zombies for Moria and reported to him on Thriller Bark.',
+      it: 'Absalom comandava gli zombie di Moria e gli riferiva quanto accadeva a Thriller Bark.',
     },
   },
   absalomNami: {
@@ -314,6 +370,14 @@ const links = {
       it: 'Hogback prepara i cadaveri che Moria anima con le ombre rubate.',
     },
   },
+  hogbackMoriaFormer: {
+    character: 'gecko-moria',
+    type: { en: 'Captain and collaborator', it: 'Capitano e collaboratore' },
+    summary: {
+      en: 'Hogback prepared corpses for Moria to animate with stolen shadows on Thriller Bark.',
+      it: 'Hogback preparava i cadaveri che Moria animava con le ombre rubate a Thriller Bark.',
+    },
+  },
   hogbackChopper: {
     character: 'tony-tony-chopper',
     type: {
@@ -380,6 +444,17 @@ const links = {
       it: 'Lo zombie Ryuma è animato dall’ombra rubata a Brook e usa le sue tecniche di spada.',
     },
   },
+  ryumaBrookFormer: {
+    character: 'brook',
+    type: {
+      en: 'Owner of the shadow that animated him',
+      it: 'Proprietario dell’ombra che lo animava',
+    },
+    summary: {
+      en: 'The zombie Ryuma was animated by Brook’s stolen shadow and used his sword techniques.',
+      it: 'Lo zombie Ryuma era animato dall’ombra rubata a Brook e usava le sue tecniche di spada.',
+    },
+  },
   ryumaZoro: {
     character: 'roronoa-zoro',
     type: {
@@ -402,6 +477,17 @@ const links = {
       it: 'Moria anima il cadavere di Ozu con l’ombra rubata a Rufy, dando allo zombie i suoi modi di fare e le sue mosse.',
     },
   },
+  oarsLuffyFormer: {
+    character: 'monkey-d-luffy',
+    type: {
+      en: 'Owner of the shadow that animated him',
+      it: 'Proprietario dell’ombra che lo animava',
+    },
+    summary: {
+      en: 'Moria animated Oars’s corpse with Luffy’s stolen shadow, giving the zombie Luffy’s mannerisms and fighting moves.',
+      it: 'Moria ha animato il cadavere di Ozu con l’ombra rubata a Rufy, dando allo zombie i suoi modi di fare e le sue mosse.',
+    },
+  },
   oarsMoria: {
     character: 'gecko-moria',
     type: {
@@ -411,6 +497,14 @@ const links = {
     summary: {
       en: 'Moria commands the zombie Oars and uses his body to fight the Straw Hats.',
       it: 'Moria comanda lo zombie Ozu e ne usa il corpo per combattere i Cappello di Paglia.',
+    },
+  },
+  oarsMoriaFormer: {
+    character: 'gecko-moria',
+    type: { en: 'Former master of his body', it: 'Ex padrone del suo corpo' },
+    summary: {
+      en: 'Moria commanded the zombie Oars and used his body to fight the Straw Hats.',
+      it: 'Moria comandava lo zombie Ozu e ne usava il corpo per combattere i Cappello di Paglia.',
     },
   },
   yorkiBrook: {
@@ -448,6 +542,14 @@ const links = {
       it: 'Hildon porta agli ufficiali la convocazione di Moria e riferisce sugli intrusi.',
     },
   },
+  hildonMoriaFormer: {
+    character: 'gecko-moria',
+    type: { en: 'Former master', it: 'Ex padrone' },
+    summary: {
+      en: 'Hildon carried Moria’s summons to his officers and reported on the intruders.',
+      it: 'Hildon portava agli ufficiali la convocazione di Moria e riferiva sugli intrusi.',
+    },
+  },
   cerberusLuffy: {
     character: 'monkey-d-luffy',
     type: { en: 'Pirate who tames it', it: 'Pirata che lo doma' },
@@ -462,6 +564,14 @@ const links = {
     summary: {
       en: 'Kumashi follows Perona’s orders even though she scolds him for speaking.',
       it: 'Kumacy esegue gli ordini di Perona anche se lei lo sgrida quando parla.',
+    },
+  },
+  kumashiPeronaFormer: {
+    character: 'perona',
+    type: { en: 'Former mistress', it: 'Ex padrona' },
+    summary: {
+      en: 'Kumashi followed Perona’s orders even though she scolded him for speaking.',
+      it: 'Kumacy eseguiva gli ordini di Perona anche se lei lo sgridava quando parlava.',
     },
   },
   kumashiUsopp: {
@@ -483,6 +593,17 @@ const links = {
       it: 'Absalom convoca lo zombie John insieme agli altri generali zombie per la caccia notturna.',
     },
   },
+  johnAbsalomFormer: {
+    character: 'absalom',
+    type: {
+      en: 'Former commander of his zombie body',
+      it: 'Ex comandante del suo corpo zombie',
+    },
+    summary: {
+      en: 'Absalom summoned the zombie John with the other general zombies for the night attack.',
+      it: 'Absalom ha convocato lo zombie John insieme agli altri generali zombie per la caccia notturna.',
+    },
+  },
   jigoroZoro: {
     character: 'roronoa-zoro',
     type: {
@@ -494,12 +615,31 @@ const links = {
       it: 'Lo zombie Jigoro porta l’ombra rubata a Zoro e ne riproduce le tecniche di spada.',
     },
   },
+  jigoroZoroFormer: {
+    character: 'roronoa-zoro',
+    type: {
+      en: 'Owner of the shadow that animated him',
+      it: 'Proprietario dell’ombra che lo animava',
+    },
+    summary: {
+      en: 'The zombie Jigoro carried Zoro’s stolen shadow and reproduced his sword techniques.',
+      it: 'Lo zombie Jigoro portava l’ombra rubata a Zoro e ne riproduceva le tecniche di spada.',
+    },
+  },
   jigoroHogback: {
     character: 'hogback',
     type: { en: 'Master he guards', it: 'Padrone che protegge' },
     summary: {
       en: 'Jigoro obeys Hogback’s orders and guards him against Chopper and Robin.',
       it: 'Jigoro obbedisce agli ordini di Hogback e lo protegge da Chopper e Robin.',
+    },
+  },
+  jigoroHogbackFormer: {
+    character: 'hogback',
+    type: { en: 'Former master', it: 'Ex padrone' },
+    summary: {
+      en: 'Jigoro obeyed Hogback’s orders and guarded him against Chopper and Robin.',
+      it: 'Jigoro obbediva agli ordini di Hogback e lo proteggeva da Chopper e Robin.',
     },
   },
   tararanBrook: {
@@ -527,6 +667,14 @@ const links = {
     summary: {
       en: 'Gyoro, Nin and Bao wake Moria, deliver reports and open the way to his special freezer on his orders.',
       it: 'Gyoro, Nin e Bao svegliano Moria, gli portano notizie e aprono il suo congelatore speciale su suo ordine.',
+    },
+  },
+  trioMoriaFormer: {
+    character: 'gecko-moria',
+    type: { en: 'Former master', it: 'Ex padrone' },
+    summary: {
+      en: 'Gyoro, Nin and Bao woke Moria, delivered reports and opened the way to his special freezer on his orders.',
+      it: 'Gyoro, Nin e Bao svegliavano Moria, gli portavano notizie e hanno aperto il suo congelatore speciale su suo ordine.',
     },
   },
   riskyLola: {
@@ -1023,16 +1171,30 @@ export const thrillerBarkRelationships = {
       value: [links.peronaMoria, links.peronaKumashi],
     },
     {
+      episode: 360,
+      chapter: 465,
+      value: [links.peronaMoria, links.peronaKumashiFormer],
+    },
+    {
       episode: 361,
       chapter: 466,
-      value: [links.peronaMoria, links.peronaKumashi, links.peronaUsopp],
+      value: [links.peronaMoria, links.peronaKumashiFormer, links.peronaUsopp],
+    },
+    {
+      episode: 373,
+      chapter: 481,
+      value: [
+        links.peronaMoriaFormer,
+        links.peronaKumashiFormer,
+        links.peronaUsopp,
+      ],
     },
     {
       episode: 421,
       chapter: 524,
       value: [
-        links.peronaMoria,
-        links.peronaKumashi,
+        links.peronaMoriaFormer,
+        links.peronaKumashiFormer,
         links.peronaZoro,
         links.peronaUsopp,
       ],
@@ -1041,8 +1203,8 @@ export const thrillerBarkRelationships = {
       episode: 509,
       chapter: 592,
       value: [
-        links.peronaMoria,
-        links.peronaKumashi,
+        links.peronaMoriaFormer,
+        links.peronaKumashiFormer,
         links.peronaZoro,
         links.peronaMihawk,
         links.peronaUsopp,
@@ -1052,8 +1214,8 @@ export const thrillerBarkRelationships = {
       episode: 522,
       chapter: 602,
       value: [
-        links.peronaMoria,
-        links.peronaKumashi,
+        links.peronaMoriaFormer,
+        links.peronaKumashiFormer,
         links.peronaZoroAid,
         links.peronaMihawk,
         links.peronaUsopp,
@@ -1064,7 +1226,7 @@ export const thrillerBarkRelationships = {
       chapter: 925,
       value: [
         links.peronaMoriaSearch,
-        links.peronaKumashi,
+        links.peronaKumashiFormer,
         links.peronaZoroAid,
         links.peronaMihawkFarewell,
         links.peronaUsopp,
@@ -1076,7 +1238,7 @@ export const thrillerBarkRelationships = {
       value: [
         links.peronaMoriaPrison,
         links.peronaKoby,
-        links.peronaKumashi,
+        links.peronaKumashiFormer,
         links.peronaZoroAid,
         links.peronaMihawkFarewell,
       ],
@@ -1087,7 +1249,7 @@ export const thrillerBarkRelationships = {
       value: [
         links.peronaMoriaFree,
         links.peronaKoby,
-        links.peronaKumashi,
+        links.peronaKumashiFormer,
         links.peronaZoroAid,
         links.peronaMihawkFarewell,
       ],
@@ -1210,14 +1372,25 @@ export const thrillerBarkRelationships = {
       ],
     },
     {
+      episode: 373,
+      chapter: 481,
+      value: [
+        links.moriaHogbackFormer,
+        links.moriaPeronaFormer,
+        links.moriaAbsalomFormer,
+        links.moriaLuffy,
+        links.moriaOarsFormer,
+      ],
+    },
+    {
       episode: 375,
       chapter: 483,
       value: [
         links.moriaLuffyDefeat,
-        links.moriaHogback,
-        links.moriaPerona,
-        links.moriaAbsalom,
-        links.moriaOars,
+        links.moriaHogbackFormer,
+        links.moriaPeronaFormer,
+        links.moriaAbsalomFormer,
+        links.moriaOarsFormer,
       ],
     },
     {
@@ -1225,10 +1398,10 @@ export const thrillerBarkRelationships = {
       chapter: 486,
       value: [
         links.moriaAbsalomRescue,
-        links.moriaHogback,
-        links.moriaPerona,
+        links.moriaHogbackFormer,
+        links.moriaPeronaFormer,
         links.moriaLuffyDefeat,
-        links.moriaOars,
+        links.moriaOarsFormer,
       ],
     },
     {
@@ -1237,8 +1410,8 @@ export const thrillerBarkRelationships = {
       value: [
         links.moriaDoflamingo,
         links.moriaAbsalomRescue,
-        links.moriaHogback,
-        links.moriaPerona,
+        links.moriaHogbackFormer,
+        links.moriaPeronaFormer,
         links.moriaLuffyDefeat,
       ],
     },
@@ -1250,8 +1423,8 @@ export const thrillerBarkRelationships = {
         links.moriaKaido,
         links.moriaDoflamingo,
         links.moriaAbsalomRescue,
-        links.moriaHogback,
-        links.moriaPerona,
+        links.moriaHogbackFormer,
+        links.moriaPeronaFormer,
       ],
     },
     {
@@ -1260,7 +1433,7 @@ export const thrillerBarkRelationships = {
       value: [
         links.moriaAbsalomDeath,
         links.moriaTeach,
-        links.moriaPerona,
+        links.moriaPeronaFormer,
         links.moriaKaido,
         links.moriaDoflamingo,
       ],
@@ -1312,6 +1485,16 @@ export const thrillerBarkRelationships = {
         links.absalomNamiDefeat,
         links.absalomSanji,
         links.absalomMoria,
+        links.absalomHogback,
+      ],
+    },
+    {
+      episode: 373,
+      chapter: 481,
+      value: [
+        links.absalomNamiDefeat,
+        links.absalomSanji,
+        links.absalomMoriaFormer,
         links.absalomHogback,
       ],
     },
@@ -1368,6 +1551,15 @@ export const thrillerBarkRelationships = {
         links.hogbackChopper,
       ],
     },
+    {
+      episode: 373,
+      chapter: 481,
+      value: [
+        links.hogbackCindryRefusal,
+        links.hogbackMoriaFormer,
+        links.hogbackChopper,
+      ],
+    },
   ],
   'victoria-cindry': [
     { episode: 342, chapter: 452, value: [links.cindryHogback] },
@@ -1384,16 +1576,25 @@ export const thrillerBarkRelationships = {
   ],
   'ryuma': [
     { episode: 353, chapter: 462, value: [links.ryumaBrook] },
-    { episode: 362, chapter: 467, value: [links.ryumaZoro, links.ryumaBrook] },
+    {
+      episode: 362,
+      chapter: 467,
+      value: [links.ryumaZoro, links.ryumaBrookFormer],
+    },
     {
       episode: 1046,
       chapter: 1023,
-      value: [links.ryumaZoro, links.ryumaBrook, links.ryumaUshimaru],
+      value: [links.ryumaZoro, links.ryumaBrookFormer, links.ryumaUshimaru],
     },
   ],
   'oars': [
     { episode: 358, chapter: 472, value: [links.oarsLuffy] },
     { episode: 370, chapter: 476, value: [links.oarsMoria, links.oarsLuffy] },
+    {
+      episode: 373,
+      chapter: 481,
+      value: [links.oarsMoriaFormer, links.oarsLuffyFormer],
+    },
   ],
   'yorki': [
     {
@@ -1410,6 +1611,11 @@ export const thrillerBarkRelationships = {
       chapter: 456,
       value: [links.hildonMoria, links.hildonChopper],
     },
+    {
+      episode: 373,
+      chapter: 481,
+      value: [links.hildonMoriaFormer, links.hildonChopper],
+    },
   ],
   'cerberus-thriller-bark': [
     { episode: 341, chapter: 447, value: [links.cerberusLuffy] },
@@ -1419,13 +1625,18 @@ export const thrillerBarkRelationships = {
     {
       episode: 360,
       chapter: 465,
-      value: [links.kumashiPerona, links.kumashiUsopp],
+      value: [links.kumashiPeronaFormer, links.kumashiUsopp],
     },
   ],
   'john': [
     { episode: 345, chapter: 455, value: [links.johnAbsalom] },
+    { episode: 373, chapter: 481, value: [links.johnAbsalomFormer] },
     // Chapter 957 page 6 identifies John; episode 958 adapts pages 3–19 (Template:WC).
-    { episode: 958, chapter: 957, value: [links.johnRocks, links.johnAbsalom] },
+    {
+      episode: 958,
+      chapter: 957,
+      value: [links.johnRocks, links.johnAbsalomFormer],
+    },
   ],
   'jigoro': [
     { episode: 356, chapter: 461, value: [links.jigoroHogback] },
@@ -1433,6 +1644,11 @@ export const thrillerBarkRelationships = {
       episode: 363,
       chapter: 468,
       value: [links.jigoroZoro, links.jigoroHogback],
+    },
+    {
+      episode: 373,
+      chapter: 481,
+      value: [links.jigoroZoroFormer, links.jigoroHogbackFormer],
     },
   ],
   'tararan': [
@@ -1445,7 +1661,8 @@ export const thrillerBarkRelationships = {
   ],
   'gyoro-nin-and-bao': [
     // The grouped record’s chapter-486 naming gate delays the earlier service; the trio remains one archive record.
-    { episode: 350, chapter: 486, value: [links.trioMoria] },
+    { episode: 350, chapter: 486, source: 'episode', value: [links.trioMoria] },
+    { episode: 373, chapter: 486, value: [links.trioMoriaFormer] },
   ],
   'risky-brothers': [
     { episode: 370, chapter: 476, value: [links.riskyLola, links.riskyLuffy] },

@@ -2,6 +2,46 @@ import type { Relationship, Timeline } from '~/data/types'
 
 /** Identical reached states stay identical when retained by a later selection. */
 const retained = {
+  hatchanRoronoaZoroOpponent: {
+    character: 'roronoa-zoro',
+    type: { en: 'Opponent', it: 'Avversario' },
+    summary: {
+      en: 'Hatchan loses his six-sword duel against Zoro.',
+      it: 'Octy perde contro Zoro il duello con le sei spade.',
+    },
+  },
+  nezumiArlongCorruptPartner: {
+    character: 'arlong',
+    type: { en: 'Corrupt partner', it: 'Complice corrotto' },
+    summary: {
+      en: 'Nezumi helps Arlong by seizing Nami’s savings.',
+      it: 'Nezumi aiuta Arlong confiscando i risparmi di Nami.',
+    },
+  },
+  nezumiArlongCorruptPartnerFormer: {
+    character: 'arlong',
+    type: { en: 'Former corrupt partner', it: 'Ex complice corrotto' },
+    summary: {
+      en: 'Nezumi helped Arlong by seizing Nami’s savings.',
+      it: 'Nezumi ha aiutato Arlong confiscando i risparmi di Nami.',
+    },
+  },
+  nezumiNamiVictimOfExtortion: {
+    character: 'nami',
+    type: { en: 'Victim of extortion', it: 'Vittima di estorsione' },
+    summary: {
+      en: 'Nezumi confiscates Nami’s treasure under the pretext that it was stolen.',
+      it: 'Nezumi confisca il tesoro di Nami con il pretesto che sia stato rubato.',
+    },
+  },
+  arlongJinbeFellowOfficer: {
+    character: 'jinbe',
+    type: { en: 'Former fellow officer', it: 'Ex compagno ufficiale' },
+    summary: {
+      en: 'Arlong and Jinbe served together under Fisher Tiger.',
+      it: 'Arlong e Jinbe servivano insieme sotto Fisher Tiger.',
+    },
+  },
   monkeyDLuffyShanksInspiration: {
     character: 'shanks',
     type: { en: 'Inspiration', it: 'Modello' },
@@ -355,6 +395,14 @@ const retained = {
       it: 'I tre bambini seguono Usop come capitano della loro ciurma per gioco.',
     },
   },
+  usoppNinjinPiimanAndTamanegiYoungFollowersFormer: {
+    character: 'ninjin-piiman-and-tamanegi',
+    type: { en: 'Young friends he led', it: 'Giovani amici che guidava' },
+    summary: {
+      en: 'The three children followed Usopp as their pretend pirate captain.',
+      it: 'I tre bambini seguivano Usop come capitano della loro ciurma per gioco.',
+    },
+  },
   usoppMonkeyDLuffyCaptain: {
     character: 'monkey-d-luffy',
     type: { en: 'Captain', it: 'Capitano' },
@@ -551,8 +599,8 @@ const retained = {
     character: 'fisher-tiger',
     type: { en: 'Former captain', it: 'Ex capitano' },
     summary: {
-      en: 'Arlong serves under Fisher Tiger but argues against his refusal to kill humans.',
-      it: 'Arlong serve sotto Fisher Tiger ma contesta il suo rifiuto di uccidere gli umani.',
+      en: 'Arlong served under Fisher Tiger but argued against his refusal to kill humans.',
+      it: 'Arlong serviva sotto Fisher Tiger ma contestava il suo rifiuto di uccidere gli umani.',
     },
   },
   hatchanArlongCaptain: {
@@ -561,6 +609,14 @@ const retained = {
     summary: {
       en: 'Hatchan serves as one of Arlong’s officers.',
       it: 'Octy serve come ufficiale di Arlong.',
+    },
+  },
+  hatchanArlongCaptainFormer: {
+    character: 'arlong',
+    type: { en: 'Former captain', it: 'Ex capitano' },
+    summary: {
+      en: 'Hatchan served as one of Arlong’s officers.',
+      it: 'Octy serviva come ufficiale di Arlong.',
     },
   },
   hatchanCamieFriendAndEmployee: {
@@ -595,6 +651,14 @@ const retained = {
       it: 'Kuroobi serve come ufficiale di Arlong.',
     },
   },
+  kuroobiArlongCaptainFormer: {
+    character: 'arlong',
+    type: { en: 'Captain he served', it: 'Capitano che serviva' },
+    summary: {
+      en: 'Kuroobi served as one of Arlong’s officers.',
+      it: 'Kuroobi serviva come ufficiale di Arlong.',
+    },
+  },
   kuroobiSanjiOpponent: {
     character: 'sanji',
     type: { en: 'Opponent', it: 'Avversario' },
@@ -617,6 +681,14 @@ const retained = {
     summary: {
       en: 'Chew serves as one of Arlong’s officers.',
       it: 'Pciù serve come ufficiale di Arlong.',
+    },
+  },
+  chewArlongCaptainFormer: {
+    character: 'arlong',
+    type: { en: 'Captain he served', it: 'Capitano che serviva' },
+    summary: {
+      en: 'Chew served as one of Arlong’s officers.',
+      it: 'Pciù serviva come ufficiale di Arlong.',
     },
   },
   chewUsoppOpponent: {
@@ -762,8 +834,8 @@ const retained = {
     character: 'crocus',
     type: { en: 'Ship’s doctor', it: 'Medico di bordo' },
     summary: {
-      en: 'Crocus accompanies Roger on his final voyage as the crew’s doctor.',
-      it: 'Crocus accompagna Roger nell’ultimo viaggio come medico della ciurma.',
+      en: 'Crocus accompanied Roger on his final voyage as the crew’s doctor.',
+      it: 'Crocus ha accompagnato Roger nell’ultimo viaggio come medico della ciurma.',
     },
   },
   goldRogerPortgasDAceSon: {
@@ -1823,12 +1895,22 @@ export const eastBlueRelationships = {
     },
     {
       episode: 17,
+      chapter: 40,
+      source: 'chapter',
+      value: [
+        retained.usoppKayaFriend,
+        retained.usoppYasoppFather,
+        retained.usoppNinjinPiimanAndTamanegiYoungFollowersFormer,
+      ],
+    },
+    {
+      episode: 17,
       chapter: 41,
       value: [
         retained.usoppMonkeyDLuffyCaptain,
         retained.usoppKayaFriend,
         retained.usoppYasoppFather,
-        retained.usoppNinjinPiimanAndTamanegiYoungFollowers,
+        retained.usoppNinjinPiimanAndTamanegiYoungFollowersFormer,
       ],
     },
     {
@@ -2024,7 +2106,7 @@ export const eastBlueRelationships = {
       value: [
         {
           character: 'usopp',
-          type: { en: 'Captain and friend', it: 'Capitano e amico' },
+          type: { en: 'Friend and former captain', it: 'Amico ed ex capitano' },
           summary: {
             en: 'The children help Usopp protect Kaya and say goodbye when he leaves to become a pirate.',
             it: 'I bambini aiutano Usop a proteggere Kaya e lo salutano quando parte per diventare un pirata.',
@@ -2544,14 +2626,7 @@ export const eastBlueRelationships = {
         retained.arlongNamiFormerCartographer,
         retained.arlongMonkeyDLuffyDefeatingOpponent,
         retained.arlongFisherTigerFormerCaptain,
-        {
-          character: 'jinbe',
-          type: { en: 'Fellow officer', it: 'Compagno ufficiale' },
-          summary: {
-            en: 'Arlong and Jinbe serve together under Fisher Tiger.',
-            it: 'Arlong e Jinbe servono insieme sotto Fisher Tiger.',
-          },
-        },
+        retained.arlongJinbeFellowOfficer,
       ],
     },
     {
@@ -2578,14 +2653,26 @@ export const eastBlueRelationships = {
       chapter: 85,
       value: [
         retained.hatchanArlongCaptain,
-        {
-          character: 'roronoa-zoro',
-          type: { en: 'Opponent', it: 'Avversario' },
-          summary: {
-            en: 'Hatchan loses his six-sword duel against Zoro.',
-            it: 'Octy perde contro Zoro il duello con le sei spade.',
-          },
-        },
+        retained.hatchanRoronoaZoroOpponent,
+      ],
+    },
+    // The cover of chapter 183 shows him past the pirate life; episode 386, as
+    // his line does, shows the takoyaki seller.
+    {
+      episode: 111,
+      chapter: 183,
+      source: 'chapter',
+      value: [
+        retained.hatchanArlongCaptainFormer,
+        retained.hatchanRoronoaZoroOpponent,
+      ],
+    },
+    {
+      episode: 386,
+      chapter: 492,
+      value: [
+        retained.hatchanArlongCaptainFormer,
+        retained.hatchanRoronoaZoroOpponent,
       ],
     },
     // Hatchan's liberation needs episode 387, not 386; Camie and Pappag are
@@ -2596,7 +2683,7 @@ export const eastBlueRelationships = {
       value: [
         retained.hatchanCamieFriendAndEmployee,
         retained.hatchanPappagFriend,
-        retained.hatchanArlongCaptain,
+        retained.hatchanArlongCaptainFormer,
         retained.hatchanMonkeyDLuffyRescuer,
       ],
     },
@@ -2633,10 +2720,18 @@ export const eastBlueRelationships = {
       value: [retained.kuroobiArlongCaptain, retained.kuroobiSanjiOpponent],
     },
     {
+      episode: 387,
+      chapter: 492,
+      value: [
+        retained.kuroobiArlongCaptainFormer,
+        retained.kuroobiSanjiOpponent,
+      ],
+    },
+    {
       episode: 541,
       chapter: 622,
       value: [
-        retained.kuroobiArlongCaptain,
+        retained.kuroobiArlongCaptainFormer,
         retained.kuroobiSanjiOpponent,
         retained.kuroobiFisherTigerFormerCaptain,
       ],
@@ -2650,10 +2745,15 @@ export const eastBlueRelationships = {
       value: [retained.chewArlongCaptain, retained.chewUsoppOpponent],
     },
     {
+      episode: 387,
+      chapter: 492,
+      value: [retained.chewArlongCaptainFormer, retained.chewUsoppOpponent],
+    },
+    {
       episode: 541,
       chapter: 622,
       value: [
-        retained.chewArlongCaptain,
+        retained.chewArlongCaptainFormer,
         retained.chewUsoppOpponent,
         retained.kuroobiFisherTigerFormerCaptain,
       ],
@@ -2744,22 +2844,16 @@ export const eastBlueRelationships = {
       episode: 37,
       chapter: 84,
       value: [
-        {
-          character: 'arlong',
-          type: { en: 'Corrupt partner', it: 'Complice corrotto' },
-          summary: {
-            en: 'Nezumi helps Arlong by seizing Nami’s savings.',
-            it: 'Nezumi aiuta Arlong confiscando i risparmi di Nami.',
-          },
-        },
-        {
-          character: 'nami',
-          type: { en: 'Victim of extortion', it: 'Vittima di estorsione' },
-          summary: {
-            en: 'Nezumi confiscates Nami’s treasure under the pretext that it was stolen.',
-            it: 'Nezumi confisca il tesoro di Nami con il pretesto che sia stato rubato.',
-          },
-        },
+        retained.nezumiArlongCorruptPartner,
+        retained.nezumiNamiVictimOfExtortion,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 94,
+      value: [
+        retained.nezumiArlongCorruptPartnerFormer,
+        retained.nezumiNamiVictimOfExtortion,
       ],
     },
   ],

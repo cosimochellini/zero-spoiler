@@ -620,6 +620,14 @@ const retained = {
       it: 'Marco comanda la prima divisione di Barbabianca ed è a bordo quando Shanks sale sulla nave.',
     },
   },
+  whitebeardMarcoFormer: {
+    character: 'marco',
+    type: { en: 'Division commander', it: 'Comandante di divisione' },
+    summary: {
+      en: 'Marco commanded Whitebeard’s first division and was aboard when Shanks came onto the ship.',
+      it: 'Marco comandava la prima divisione di Barbabianca ed era a bordo quando Shanks è salito sulla nave.',
+    },
+  },
   whitebeardTeach: {
     character: 'marshall-d-teach',
     type: { en: 'Traitor', it: 'Traditore' },
@@ -729,10 +737,10 @@ const retained = {
   },
   doffyCaesar: {
     character: 'caesar-clown',
-    type: { en: 'Supplier', it: 'Fornitore' },
+    type: { en: 'Captured supplier', it: 'Fornitore catturato' },
     summary: {
-      en: 'Caesar works for Doflamingo and produces SAD for his business.',
-      it: 'Caesar lavora per Do Flamingo e produce il SAD per i suoi affari.',
+      en: 'Caesar worked for Doflamingo and produced SAD for his business.',
+      it: 'Caesar lavorava per Do Flamingo e produceva il SAD per i suoi affari.',
     },
   },
   doffyLaw: {
@@ -819,6 +827,14 @@ const retained = {
     summary: {
       en: 'Marco commands Whitebeard’s first division and, when Shanks comes aboard, tells the younger men to stand back.',
       it: 'Marco comanda la prima divisione di Barbabianca e, quando Shanks sale a bordo, dice ai più giovani di farsi indietro.',
+    },
+  },
+  marcoWhitebeardFormer: {
+    character: 'edward-newgate',
+    type: { en: 'Captain he served', it: 'Capitano che serviva' },
+    summary: {
+      en: 'Marco commanded Whitebeard’s first division and, when Shanks came aboard, told the younger men to stand back.',
+      it: 'Marco comandava la prima divisione di Barbabianca e, quando Shanks è salito a bordo, ha detto ai più giovani di farsi indietro.',
     },
   },
   marcoShanks: {
@@ -1447,7 +1463,7 @@ export const recurringRelationships = {
         retained.whitebeardAceDead,
         retained.whitebeardTeachKiller,
         retained.whitebeardRoger,
-        retained.whitebeardMarco,
+        retained.whitebeardMarcoFormer,
         retained.whitebeardLuffyBacked,
       ],
     },
@@ -1615,6 +1631,16 @@ export const recurringRelationships = {
       chapter: 575,
       value: [
         retained.marcoWhitebeard,
+        retained.marcoAceDead,
+        retained.marcoLuffy,
+        retained.marcoShanks,
+      ],
+    },
+    {
+      episode: 485,
+      chapter: 576,
+      value: [
+        retained.marcoWhitebeardFormer,
         retained.marcoAceDead,
         retained.marcoLuffy,
         retained.marcoShanks,

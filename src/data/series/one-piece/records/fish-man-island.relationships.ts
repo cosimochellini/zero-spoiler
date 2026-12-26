@@ -1,6 +1,110 @@
 import type { Relationship, Timeline } from '~/data/types'
 
 const links = {
+  ankoroWadatsumiKeeper: {
+    character: 'wadatsumi',
+    type: { en: 'Keeper', it: 'Custode' },
+    summary: {
+      en: 'Wadatsumi stops Ankoro from swallowing the Straw Hats’ ship.',
+      it: 'Wadatsumi impedisce a Lucetto di inghiottire la nave dei Cappello di Paglia.',
+    },
+  },
+  ankoroVanderDeckenIxCaptain: {
+    character: 'vander-decken-ix',
+    type: { en: 'Captain', it: 'Capitano' },
+    summary: {
+      en: 'Ankoro accompanies Vander Decken’s crew in the deep sea.',
+      it: 'Lucetto accompagna la ciurma di Van Der Decken nelle profondità marine.',
+    },
+  },
+  ankoroVanderDeckenIxCaptainFormer: {
+    character: 'vander-decken-ix',
+    type: { en: 'Captain he accompanied', it: 'Capitano che accompagnava' },
+    summary: {
+      en: 'Ankoro accompanied Vander Decken’s crew in the deep sea.',
+      it: 'Lucetto accompagnava la ciurma di Van Der Decken nelle profondità marine.',
+    },
+  },
+  hyouzouRoronoaZoroOpponentWhoDefeatsHim: {
+    character: 'roronoa-zoro',
+    type: { en: 'Opponent who defeats him', it: 'Avversario che lo sconfigge' },
+    summary: {
+      en: 'Zoro defeats him during the battle in Gyoncorde Plaza.',
+      it: 'Zoro lo sconfigge durante la battaglia in Piazza Gyoncorde.',
+    },
+  },
+  ikarosMuchFrankyOpponentWhoDefeatsHim: {
+    character: 'franky',
+    type: { en: 'Opponent who defeats him', it: 'Avversario che lo sconfigge' },
+    summary: {
+      en: 'Franky defeats him during the battle in Gyoncorde Plaza.',
+      it: 'Franky lo sconfigge durante la battaglia in Piazza Gyoncorde.',
+    },
+  },
+  dosunTonyTonyChopperOpponentWhoDefeatsHim: {
+    character: 'tony-tony-chopper',
+    type: { en: 'Opponent who defeats him', it: 'Avversario che lo sconfigge' },
+    summary: {
+      en: 'Chopper defeats him during the battle in Gyoncorde Plaza.',
+      it: 'Chopper lo sconfigge durante la battaglia in Piazza Gyoncorde.',
+    },
+  },
+  zeoBrookOpponentWhoDefeatsHim: {
+    character: 'brook',
+    type: { en: 'Opponent who defeats him', it: 'Avversario che lo sconfigge' },
+    summary: {
+      en: 'Brook defeats him during the battle in Gyoncorde Plaza.',
+      it: 'Brook lo sconfigge durante la battaglia in Piazza Gyoncorde.',
+    },
+  },
+  darumaUsoppOpponentWhoDefeatsHim: {
+    character: 'usopp',
+    type: { en: 'Opponent who defeats him', it: 'Avversario che lo sconfigge' },
+    summary: {
+      en: 'Usopp defeats him during the battle in Gyoncorde Plaza.',
+      it: 'Usop lo sconfigge durante la battaglia in Piazza Gyoncorde.',
+    },
+  },
+  hammondNicoRobinOpponentWhoDefeatsHim: {
+    character: 'nico-robin',
+    type: { en: 'Opponent who defeats him', it: 'Avversaria che lo sconfigge' },
+    summary: {
+      en: 'Robin frees Hammond’s human captives and defeats him.',
+      it: 'Robin libera i prigionieri umani di Hammond e lo sconfigge.',
+    },
+  },
+  wadatsumiJinbeOpponentWhoDefeatsHim: {
+    character: 'jinbe',
+    type: { en: 'Opponent who defeats him', it: 'Avversario che lo sconfigge' },
+    summary: {
+      en: 'Jinbe and Sanji combine their attacks to defeat Wadatsumi.',
+      it: 'Jinbe e Sanji uniscono i loro attacchi per sconfiggere Wadatsumi.',
+    },
+  },
+  wadatsumiZeoPirateWhoManipulatesHim: {
+    character: 'zeo',
+    type: { en: 'Pirate who manipulates him', it: 'Pirata che lo manipola' },
+    summary: {
+      en: 'Zeo persuades Wadatsumi that Decken has not abandoned him and gives him an Energy Steroid.',
+      it: 'Zeo convince Wadatsumi che Decken non lo ha abbandonato e gli dà uno Steroide Energetico.',
+    },
+  },
+  vanderDeckenIxHodyJonesAllyWhoBetraysHim: {
+    character: 'hody-jones',
+    type: { en: 'Ally who betrays him', it: 'Alleato che lo tradisce' },
+    summary: {
+      en: 'Hody stabs Decken aboard Noah, ending their alliance.',
+      it: 'Hody trafigge Decken a bordo di Noah, ponendo fine alla loro alleanza.',
+    },
+  },
+  aladineJinbeFellowSunPirate: {
+    character: 'jinbe',
+    type: { en: 'Fellow Sun Pirate', it: 'Compagno dei Pirati del Sole' },
+    summary: {
+      en: 'Aladine sailed alongside Jinbe in Tiger’s crew.',
+      it: 'Aladin navigava al fianco di Jinbe nella ciurma di Tiger.',
+    },
+  },
   caribouCoribouYoungerBrother: {
     character: 'coribou',
     type: { en: 'Younger brother', it: 'Fratello minore' },
@@ -109,6 +213,14 @@ const links = {
       it: 'Hammond riferisce a Hody l’arrivo dei Cappello di Paglia e riceve l’ordine di condurli da lui.',
     },
   },
+  hammondHodyJonesCaptainFormer: {
+    character: 'hody-jones',
+    type: { en: 'Captain he reported to', it: 'Capitano a cui riferiva' },
+    summary: {
+      en: 'Hammond reported the Straw Hats’ arrival to Hody and received orders to bring them to him.',
+      it: 'Hammond ha riferito a Hody l’arrivo dei Cappello di Paglia e ha ricevuto l’ordine di condurli da lui.',
+    },
+  },
   hammondMonkeyDLuffyOpponentWhoRepelsHim: {
     character: 'monkey-d-luffy',
     type: { en: 'Opponent who repels him', it: 'Avversario che lo respinge' },
@@ -187,6 +299,14 @@ const links = {
       it: 'Wadatsumi segue gli ordini di Decken durante l’attacco alla nave dei Cappello di Paglia.',
     },
   },
+  vanderDeckenIxWadatsumiSubordinateFormer: {
+    character: 'wadatsumi',
+    type: { en: 'Subordinate he commanded', it: 'Subordinato che comandava' },
+    summary: {
+      en: 'Wadatsumi followed Decken’s orders during the attack on the Straw Hats’ ship.',
+      it: 'Wadatsumi ha seguito gli ordini di Decken durante l’attacco alla nave dei Cappello di Paglia.',
+    },
+  },
   vanderDeckenIxMonkeyDLuffyOpponentProtectingShirahoshi: {
     character: 'monkey-d-luffy',
     type: {
@@ -212,6 +332,14 @@ const links = {
     summary: {
       en: 'Wadatsumi obeys Decken and attacks ships at his command.',
       it: 'Wadatsumi obbedisce a Decken e attacca le navi al suo comando.',
+    },
+  },
+  wadatsumiVanderDeckenIxCaptainFormer: {
+    character: 'vander-decken-ix',
+    type: { en: 'Captain he obeyed', it: 'Capitano a cui obbediva' },
+    summary: {
+      en: 'Wadatsumi obeyed Decken and attacked ships at his command.',
+      it: 'Wadatsumi obbediva a Decken e attaccava le navi al suo comando.',
     },
   },
   wadatsumiSanjiOpponentWhoDefeatsHim: {
@@ -438,12 +566,34 @@ const links = {
       it: 'Hyouzou combatte per Hody come spadaccino mercenario.',
     },
   },
+  hyouzouHodyJonesEmployerFormer: {
+    character: 'hody-jones',
+    type: {
+      en: 'Employer he fought for',
+      it: 'Datore di lavoro per cui ha combattuto',
+    },
+    summary: {
+      en: 'Hyouzou fought for Hody as a hired swordsman.',
+      it: 'Hyouzou ha combattuto per Hody come spadaccino mercenario.',
+    },
+  },
   zeoHodyJonesCaptain: {
     character: 'hody-jones',
     type: { en: 'Captain', it: 'Capitano' },
     summary: {
       en: 'He serves Hody during the rebellion against Ryugu Kingdom.',
       it: 'Serve Hody durante la ribellione contro il Regno di Ryugu.',
+    },
+  },
+  zeoHodyJonesCaptainFormer: {
+    character: 'hody-jones',
+    type: {
+      en: 'Captain he fought under',
+      it: 'Capitano per cui ha combattuto',
+    },
+    summary: {
+      en: 'He served Hody during the rebellion against Ryugu Kingdom.',
+      it: 'Ha servito Hody durante la ribellione contro il Regno di Ryugu.',
     },
   },
   megaloShirahoshiPrincessHeKeepsCompany: {
@@ -525,8 +675,8 @@ const links = {
     character: 'jinbe',
     type: { en: 'Trusted crewmate', it: 'Compagno fidato' },
     summary: {
-      en: 'Jinbe sails with Tiger and supports his command of the Sun Pirates.',
-      it: 'Jinbe naviga con Tiger e ne sostiene il comando dei Pirati del Sole.',
+      en: 'Jinbe sailed with Tiger and supported his command of the Sun Pirates.',
+      it: 'Jinbe navigava con Tiger e ne sosteneva il comando dei Pirati del Sole.',
     },
   },
   fisherTigerArlongCrewmateHeRestrains: {
@@ -1008,17 +1158,16 @@ export const fishManIslandRelationships = {
       value: [
         links.hammondHodyJonesCaptain,
         links.hammondMonkeyDLuffyOpponentWhoRepelsHim,
-        {
-          character: 'nico-robin',
-          type: {
-            en: 'Opponent who defeats him',
-            it: 'Avversaria che lo sconfigge',
-          },
-          summary: {
-            en: 'Robin frees Hammond’s human captives and defeats him.',
-            it: 'Robin libera i prigionieri umani di Hammond e lo sconfigge.',
-          },
-        },
+        links.hammondNicoRobinOpponentWhoDefeatsHim,
+      ],
+    },
+    {
+      episode: 569,
+      chapter: 649,
+      value: [
+        links.hammondHodyJonesCaptainFormer,
+        links.hammondMonkeyDLuffyOpponentWhoRepelsHim,
+        links.hammondNicoRobinOpponentWhoDefeatsHim,
       ],
     },
   ],
@@ -1077,23 +1226,14 @@ export const fishManIslandRelationships = {
     {
       episode: 529,
       chapter: 615,
+      value: [links.ankoroWadatsumiKeeper, links.ankoroVanderDeckenIxCaptain],
+    },
+    {
+      episode: 569,
+      chapter: 649,
       value: [
-        {
-          character: 'wadatsumi',
-          type: { en: 'Keeper', it: 'Custode' },
-          summary: {
-            en: 'Wadatsumi stops Ankoro from swallowing the Straw Hats’ ship.',
-            it: 'Wadatsumi impedisce a Lucetto di inghiottire la nave dei Cappello di Paglia.',
-          },
-        },
-        {
-          character: 'vander-decken-ix',
-          type: { en: 'Captain', it: 'Capitano' },
-          summary: {
-            en: 'Ankoro accompanies Vander Decken’s crew in the deep sea.',
-            it: 'Lucetto accompagna la ciurma di Van Der Decken nelle profondità marine.',
-          },
-        },
+        links.ankoroWadatsumiKeeper,
+        links.ankoroVanderDeckenIxCaptainFormer,
       ],
     },
   ],
@@ -1123,15 +1263,18 @@ export const fishManIslandRelationships = {
       chapter: 641,
       value: [
         links.vanderDeckenIxShirahoshiTargetOfHisThreats,
-        {
-          character: 'hody-jones',
-          type: { en: 'Ally who betrays him', it: 'Alleato che lo tradisce' },
-          summary: {
-            en: 'Hody stabs Decken aboard Noah, ending their alliance.',
-            it: 'Hody trafigge Decken a bordo di Noah, ponendo fine alla loro alleanza.',
-          },
-        },
+        links.vanderDeckenIxHodyJonesAllyWhoBetraysHim,
         links.vanderDeckenIxWadatsumiSubordinate,
+        links.vanderDeckenIxMonkeyDLuffyOpponentProtectingShirahoshi,
+      ],
+    },
+    {
+      episode: 569,
+      chapter: 649,
+      value: [
+        links.vanderDeckenIxShirahoshiTargetOfHisThreats,
+        links.vanderDeckenIxHodyJonesAllyWhoBetraysHim,
+        links.vanderDeckenIxWadatsumiSubordinateFormer,
         links.vanderDeckenIxMonkeyDLuffyOpponentProtectingShirahoshi,
       ],
     },
@@ -1193,29 +1336,19 @@ export const fishManIslandRelationships = {
       chapter: 646,
       value: [
         links.wadatsumiVanderDeckenIxCaptain,
-        {
-          character: 'jinbe',
-          type: {
-            en: 'Opponent who defeats him',
-            it: 'Avversario che lo sconfigge',
-          },
-          summary: {
-            en: 'Jinbe and Sanji combine their attacks to defeat Wadatsumi.',
-            it: 'Jinbe e Sanji uniscono i loro attacchi per sconfiggere Wadatsumi.',
-          },
-        },
+        links.wadatsumiJinbeOpponentWhoDefeatsHim,
         links.wadatsumiSanjiOpponentWhoDefeatsHim,
-        {
-          character: 'zeo',
-          type: {
-            en: 'Pirate who manipulates him',
-            it: 'Pirata che lo manipola',
-          },
-          summary: {
-            en: 'Zeo persuades Wadatsumi that Decken has not abandoned him and gives him an Energy Steroid.',
-            it: 'Zeo convince Wadatsumi che Decken non lo ha abbandonato e gli dà uno Steroide Energetico.',
-          },
-        },
+        links.wadatsumiZeoPirateWhoManipulatesHim,
+      ],
+    },
+    {
+      episode: 569,
+      chapter: 649,
+      value: [
+        links.wadatsumiVanderDeckenIxCaptainFormer,
+        links.wadatsumiJinbeOpponentWhoDefeatsHim,
+        links.wadatsumiSanjiOpponentWhoDefeatsHim,
+        links.wadatsumiZeoPirateWhoManipulatesHim,
       ],
     },
     {
@@ -1610,17 +1743,15 @@ export const fishManIslandRelationships = {
       chapter: 646,
       value: [
         links.hyouzouHodyJonesEmployer,
-        {
-          character: 'roronoa-zoro',
-          type: {
-            en: 'Opponent who defeats him',
-            it: 'Avversario che lo sconfigge',
-          },
-          summary: {
-            en: 'Zoro defeats him during the battle in Gyoncorde Plaza.',
-            it: 'Zoro lo sconfigge durante la battaglia in Piazza Gyoncorde.',
-          },
-        },
+        links.hyouzouRoronoaZoroOpponentWhoDefeatsHim,
+      ],
+    },
+    {
+      episode: 569,
+      chapter: 649,
+      value: [
+        links.hyouzouHodyJonesEmployerFormer,
+        links.hyouzouRoronoaZoroOpponentWhoDefeatsHim,
       ],
     },
   ],
@@ -1629,19 +1760,14 @@ export const fishManIslandRelationships = {
     {
       episode: 566,
       chapter: 646,
+      value: [links.zeoHodyJonesCaptain, links.zeoBrookOpponentWhoDefeatsHim],
+    },
+    {
+      episode: 569,
+      chapter: 649,
       value: [
-        links.zeoHodyJonesCaptain,
-        {
-          character: 'brook',
-          type: {
-            en: 'Opponent who defeats him',
-            it: 'Avversario che lo sconfigge',
-          },
-          summary: {
-            en: 'Brook defeats him during the battle in Gyoncorde Plaza.',
-            it: 'Brook lo sconfigge durante la battaglia in Piazza Gyoncorde.',
-          },
-        },
+        links.zeoHodyJonesCaptainFormer,
+        links.zeoBrookOpponentWhoDefeatsHim,
       ],
     },
   ],
@@ -1652,17 +1778,15 @@ export const fishManIslandRelationships = {
       chapter: 646,
       value: [
         links.zeoHodyJonesCaptain,
-        {
-          character: 'usopp',
-          type: {
-            en: 'Opponent who defeats him',
-            it: 'Avversario che lo sconfigge',
-          },
-          summary: {
-            en: 'Usopp defeats him during the battle in Gyoncorde Plaza.',
-            it: 'Usop lo sconfigge durante la battaglia in Piazza Gyoncorde.',
-          },
-        },
+        links.darumaUsoppOpponentWhoDefeatsHim,
+      ],
+    },
+    {
+      episode: 569,
+      chapter: 649,
+      value: [
+        links.zeoHodyJonesCaptainFormer,
+        links.darumaUsoppOpponentWhoDefeatsHim,
       ],
     },
   ],
@@ -1673,17 +1797,15 @@ export const fishManIslandRelationships = {
       chapter: 646,
       value: [
         links.zeoHodyJonesCaptain,
-        {
-          character: 'franky',
-          type: {
-            en: 'Opponent who defeats him',
-            it: 'Avversario che lo sconfigge',
-          },
-          summary: {
-            en: 'Franky defeats him during the battle in Gyoncorde Plaza.',
-            it: 'Franky lo sconfigge durante la battaglia in Piazza Gyoncorde.',
-          },
-        },
+        links.ikarosMuchFrankyOpponentWhoDefeatsHim,
+      ],
+    },
+    {
+      episode: 569,
+      chapter: 649,
+      value: [
+        links.zeoHodyJonesCaptainFormer,
+        links.ikarosMuchFrankyOpponentWhoDefeatsHim,
       ],
     },
   ],
@@ -1694,17 +1816,15 @@ export const fishManIslandRelationships = {
       chapter: 646,
       value: [
         links.zeoHodyJonesCaptain,
-        {
-          character: 'tony-tony-chopper',
-          type: {
-            en: 'Opponent who defeats him',
-            it: 'Avversario che lo sconfigge',
-          },
-          summary: {
-            en: 'Chopper defeats him during the battle in Gyoncorde Plaza.',
-            it: 'Chopper lo sconfigge durante la battaglia in Piazza Gyoncorde.',
-          },
-        },
+        links.dosunTonyTonyChopperOpponentWhoDefeatsHim,
+      ],
+    },
+    {
+      episode: 569,
+      chapter: 649,
+      value: [
+        links.zeoHodyJonesCaptainFormer,
+        links.dosunTonyTonyChopperOpponentWhoDefeatsHim,
       ],
     },
   ],
@@ -1947,14 +2067,7 @@ export const fishManIslandRelationships = {
       chapter: 628,
       value: [
         links.aladineFisherTigerCaptainHeTriesToSave,
-        {
-          character: 'jinbe',
-          type: { en: 'Fellow Sun Pirate', it: 'Compagno dei Pirati del Sole' },
-          summary: {
-            en: 'Aladine sails alongside Jinbe in Tiger’s crew.',
-            it: 'Aladin naviga al fianco di Jinbe nella ciurma di Tiger.',
-          },
-        },
+        links.aladineJinbeFellowSunPirate,
       ],
     },
     {

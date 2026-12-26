@@ -16,10 +16,10 @@ import { loadedSeries } from '~/test/series'
 const { archive } = loadedSeries('one-piece')
 
 /**
- * The ties #2008 and #2461 close, whole and in both languages: the lines of the alliance
- * of Wano and of Doflamingo's crew that no saga's own test holds, each from the
- * step before the first it changes, and the relationship cards that turn with
- * a tie.
+ * The ties #2008, #2461 and #2464 close, whole and in both languages: the lines
+ * of the alliance of Wano and of Doflamingo's crew that no saga's own test
+ * holds, each from the step before the first it changes, and the relationship
+ * cards that turn with a tie.
  */
 
 const LINES: LineTimeline[] = [
@@ -871,8 +871,8 @@ const CARDS: Turned[] = [
     735,
     792,
     [
-      'Employer. Caesar runs his research under Doflamingo’s protection.',
-      'Datore di lavoro. Caesar svolge le sue ricerche sotto la protezione di Do Flamingo.',
+      'Employer. Caesar ran his research at Punk Hazard under Doflamingo’s protection.',
+      'Datore di lavoro. Caesar svolgeva le sue ricerche a Punk Hazard sotto la protezione di Do Flamingo.',
     ],
     [
       'Former employer. Caesar ran his research under Doflamingo’s protection.',
@@ -1145,9 +1145,1309 @@ const CARDS: Turned[] = [
       'Guardia reale. Chaka serviva Cobra e ha contribuito alla difesa del palazzo.',
     ],
   ],
+  [
+    'mr-1',
+    'miss-doublefinger',
+    127,
+    211,
+    [
+      'Agent partner. Mr. 1 works with Miss Doublefinger on Baroque Works missions.',
+      'Collega in missione. Mr. One lavora con Miss Double Finger nelle missioni della Baroque Works.',
+    ],
+    [
+      'Former agent partner. Mr. 1 worked with Miss Doublefinger on Baroque Works missions.',
+      'Ex collega in missione. Mr. One lavorava con Miss Double Finger nelle missioni della Baroque Works.',
+    ],
+  ],
+  [
+    'miss-doublefinger',
+    'mr-1',
+    127,
+    211,
+    [
+      'Agent partner. Miss Doublefinger carries out Baroque Works missions with Mr. 1.',
+      'Collega in missione. Miss Double Finger svolge le missioni della Baroque Works con Mr. One.',
+    ],
+    [
+      'Former agent partner. Miss Doublefinger carried out Baroque Works missions with Mr. 1.',
+      'Ex collega in missione. Miss Double Finger svolgeva le missioni della Baroque Works con Mr. One.',
+    ],
+  ],
+  [
+    'mr-3',
+    'miss-goldenweek',
+    127,
+    211,
+    [
+      'Agent partner. Mr. 3 works in a pair with Miss Goldenweek.',
+      'Collega in missione. Mr. Three lavora in coppia con Miss Golden Week.',
+    ],
+    [
+      'Former agent partner. Mr. 3 worked in a pair with Miss Goldenweek for Baroque Works.',
+      'Ex collega in missione. Mr. Three lavorava in coppia con Miss Golden Week per la Baroque Works.',
+    ],
+  ],
+  [
+    'miss-goldenweek',
+    'mr-3',
+    127,
+    211,
+    [
+      'Agent partner. Miss Goldenweek works in a pair with Mr. 3.',
+      'Collega in missione. Miss Golden Week lavora in coppia con Mr. Three.',
+    ],
+    [
+      'Former agent partner. Miss Goldenweek worked in a pair with Mr. 3 for Baroque Works.',
+      'Ex collega in missione. Miss Golden Week lavorava in coppia con Mr. Three per la Baroque Works.',
+    ],
+  ],
+  [
+    'mr-5',
+    'miss-valentine',
+    127,
+    211,
+    [
+      'Agent partner. Mr. 5 works with Miss Valentine to eliminate the infiltrators at Whisky Peak.',
+      'Collega in missione. Mr. Five lavora con Miss Valentine per eliminare gli infiltrati a Whisky Peak.',
+    ],
+    [
+      'Former agent partner. Mr. 5 worked with Miss Valentine to eliminate the infiltrators at Whisky Peak.',
+      'Ex collega in missione. Mr. Five ha lavorato con Miss Valentine per eliminare gli infiltrati a Whisky Peak.',
+    ],
+  ],
+  [
+    'miss-valentine',
+    'mr-5',
+    127,
+    211,
+    [
+      'Agent partner. Miss Valentine carries out missions with Mr. 5.',
+      'Collega in missione. Miss Valentine svolge le missioni con Mr. Five.',
+    ],
+    [
+      'Former agent partner. Miss Valentine carried out Baroque Works missions with Mr. 5.',
+      'Ex collega in missione. Miss Valentine svolgeva le missioni della Baroque Works con Mr. Five.',
+    ],
+  ],
+  [
+    'mr-5',
+    'miss-valentine',
+    null,
+    365,
+    [
+      'Former agent partner. Mr. 5 worked with Miss Valentine to eliminate the infiltrators at Whisky Peak.',
+      'Ex collega in missione. Mr. Five ha lavorato con Miss Valentine per eliminare gli infiltrati a Whisky Peak.',
+    ],
+    [
+      'Rescue companion. Miss Valentine, once his partner in Baroque Works, leaves Little Garden with him to free their captured colleagues.',
+      'Compagna di soccorso. Miss Valentine, un tempo sua collega nella Baroque Works, lascia Little Garden con lui per liberare i colleghi catturati.',
+    ],
+  ],
+  [
+    'miss-valentine',
+    'mr-5',
+    null,
+    365,
+    [
+      'Former agent partner. Miss Valentine carried out Baroque Works missions with Mr. 5.',
+      'Ex collega in missione. Miss Valentine svolgeva le missioni della Baroque Works con Mr. Five.',
+    ],
+    [
+      'Rescue companion. Mr. 5, once her partner in Baroque Works, leaves Little Garden with her to free their captured colleagues.',
+      'Compagno di soccorso. Mr. Five, un tempo suo collega nella Baroque Works, lascia Little Garden con lei per liberare i colleghi catturati.',
+    ],
+  ],
+  [
+    'mr-7',
+    'miss-fathers-day',
+    127,
+    211,
+    [
+      'Sniper partner. Mr. 7 guards the cannon with Miss Father’s Day.',
+      'Collega tiratrice. Mr. Seven sorveglia il cannone con Miss Father’s Day.',
+    ],
+    [
+      'Former sniper partner. Mr. 7 guarded the cannon with Miss Father’s Day.',
+      'Ex collega tiratrice. Mr. Seven sorvegliava il cannone con Miss Father’s Day.',
+    ],
+  ],
+  [
+    'miss-fathers-day',
+    'mr-7',
+    127,
+    211,
+    [
+      'Sniper partner. Miss Father’s Day guards the cannon with Mr. 7.',
+      'Collega tiratore. Miss Father’s Day sorveglia il cannone con Mr. Seven.',
+    ],
+    [
+      'Former sniper partner. Miss Father’s Day guarded the cannon with Mr. 7.',
+      'Ex collega tiratore. Miss Father’s Day sorvegliava il cannone con Mr. Seven.',
+    ],
+  ],
+  [
+    'mr-9',
+    'miss-monday',
+    127,
+    211,
+    [
+      'Colleague. Mr. 9 and Miss Monday work among the bounty hunters of Whisky Peak.',
+      'Collega. Mr. Nine e Miss Monday lavorano fra i cacciatori di taglie di Whisky Peak.',
+    ],
+    [
+      'Former colleague. Mr. 9 and Miss Monday worked among the bounty hunters of Whisky Peak.',
+      'Ex collega. Mr. Nine e Miss Monday lavoravano fra i cacciatori di taglie di Whisky Peak.',
+    ],
+  ],
+  [
+    'miss-monday',
+    'mr-9',
+    127,
+    211,
+    [
+      'Colleague. Miss Monday and Mr. 9 work together at Whisky Peak.',
+      'Collega. Miss Monday e Mr. Nine lavorano insieme a Whisky Peak.',
+    ],
+    [
+      'Former colleague. Miss Monday and Mr. 9 worked together at Whisky Peak.',
+      'Ex collega. Miss Monday e Mr. Nine lavoravano insieme a Whisky Peak.',
+    ],
+  ],
+  [
+    'mr-13',
+    'miss-friday',
+    127,
+    211,
+    [
+      'Messenger partner. Mr. 13 travels with Miss Friday to deliver orders and punish agents who fail.',
+      'Collega messaggera. Mr. Thirteen viaggia con Miss Friday per consegnare ordini e punire gli agenti che falliscono.',
+    ],
+    [
+      'Former messenger partner. Mr. 13 travelled with Miss Friday to deliver orders and punish agents who failed.',
+      'Ex collega messaggera. Mr. Thirteen viaggiava con Miss Friday per consegnare ordini e punire gli agenti che fallivano.',
+    ],
+  ],
+  [
+    'miss-friday',
+    'mr-13',
+    127,
+    211,
+    [
+      'Messenger partner. Miss Friday carries Mr. 13 while they carry out their orders.',
+      'Collega messaggero. Miss Friday trasporta Mr. Thirteen mentre eseguono gli ordini.',
+    ],
+    [
+      'Former messenger partner. Miss Friday carried Mr. 13 while they carried out their orders.',
+      'Ex collega messaggero. Miss Friday trasportava Mr. Thirteen mentre eseguivano gli ordini.',
+    ],
+  ],
+  [
+    'mr-4',
+    'miss-merry-christmas',
+    127,
+    211,
+    [
+      'Agent partner. Mr. 4 does what Miss Merry Christmas tells him.',
+      'Collega in missione. Mr. Four fa quello che gli dice Miss Merry Christmas.',
+    ],
+    [
+      'Former agent partner. Mr. 4 did what Miss Merry Christmas told him.',
+      'Ex collega in missione. Mr. Four faceva quello che gli diceva Miss Merry Christmas.',
+    ],
+  ],
+  [
+    'miss-merry-christmas',
+    'mr-4',
+    127,
+    211,
+    [
+      'Agent partner. Miss Merry Christmas gives Mr. 4 his orders and speaks for them both.',
+      'Collega in missione. Miss Merry Christmas dà ordini a Mr. Four e parla per tutti e due.',
+    ],
+    [
+      'Former agent partner. Miss Merry Christmas gave Mr. 4 his orders and spoke for them both.',
+      'Ex collega in missione. Miss Merry Christmas dava ordini a Mr. Four e parlava per tutti e due.',
+    ],
+  ],
+  [
+    'mr-4',
+    'lassoo',
+    127,
+    211,
+    [
+      'Weapon companion. Lassoo fires the exploding balls that Mr. 4 strikes with his bat.',
+      'Compagno d’armi. Laassiù spara le palle esplosive che Mr. Four colpisce con la mazza.',
+    ],
+    [
+      'Weapon companion. Lassoo fired the exploding balls that Mr. 4 struck with his bat.',
+      'Compagno d’armi. Laassiù sparava le palle esplosive che Mr. Four colpiva con la mazza.',
+    ],
+  ],
+  [
+    'lassoo',
+    'mr-4',
+    127,
+    211,
+    [
+      'Combat partner. Lassoo supplies Mr. 4 with the exploding balls used in their attacks.',
+      'Compagno di combattimento. Laassiù fornisce a Mr. Four le palle esplosive usate nei loro attacchi.',
+    ],
+    [
+      'Combat partner. Lassoo supplied Mr. 4 with the exploding balls used in their attacks.',
+      'Compagno di combattimento. Laassiù forniva a Mr. Four le palle esplosive usate nei loro attacchi.',
+    ],
+  ],
+  [
+    'mr-1',
+    'crocodile',
+    127,
+    211,
+    [
+      'Boss. Mr. 1 carries out Crocodile’s orders as a Baroque Works officer.',
+      'Capo. Mr. One esegue gli ordini di Crocodile come agente ufficiale della Baroque Works.',
+    ],
+    [
+      'Boss in Baroque Works. Mr. 1 carried out Crocodile’s orders as a Baroque Works officer.',
+      'Capo nella Baroque Works. Mr. One eseguiva gli ordini di Crocodile come agente ufficiale della Baroque Works.',
+    ],
+  ],
+  [
+    'crocodile',
+    'mr-1',
+    127,
+    211,
+    [
+      'Officer. Mr. 1 carries out Crocodile’s orders in Alabasta.',
+      'Agente ufficiale. Mr. One esegue gli ordini di Crocodile ad Alabasta.',
+    ],
+    [
+      'Officer in Baroque Works. Mr. 1 carried out Crocodile’s orders in Alabasta.',
+      'Agente ufficiale nella Baroque Works. Mr. One eseguiva gli ordini di Crocodile ad Alabasta.',
+    ],
+  ],
+  [
+    'igaram',
+    'miss-monday',
+    67,
+    null,
+    [
+      'Agent partner. As Mr. 8, Igaram works with Miss Monday at Whisky Peak.',
+      'Collega in missione. Con il nome di Mr. Eight, Igaram lavora con Miss Monday a Whisky Peak.',
+    ],
+    [
+      'Former agent partner. As Mr. 8, Igaram worked with Miss Monday at Whisky Peak.',
+      'Ex collega in missione. Con il nome di Mr. Eight, Igaram lavorava con Miss Monday a Whisky Peak.',
+    ],
+  ],
+  [
+    'igaram',
+    'miss-monday',
+    null,
+    114,
+    [],
+    [
+      'Former agent partner. As Mr. 8, Igaram worked with Miss Monday at Whisky Peak.',
+      'Ex collega in missione. Con il nome di Mr. Eight, Igaram lavorava con Miss Monday a Whisky Peak.',
+    ],
+  ],
+  [
+    'miss-monday',
+    'igaram',
+    67,
+    null,
+    [
+      'Agent partner. Miss Monday works with Mr. 8 among the bounty hunters of Whisky Peak.',
+      'Collega in missione. Miss Monday lavora con Mr. Eight fra i cacciatori di taglie di Whisky Peak.',
+    ],
+    [
+      'Former agent partner. Miss Monday worked with Mr. 8 among the bounty hunters of Whisky Peak.',
+      'Ex collega in missione. Miss Monday lavorava con Mr. Eight fra i cacciatori di taglie di Whisky Peak.',
+    ],
+  ],
+  [
+    'miss-monday',
+    'igaram',
+    null,
+    114,
+    [],
+    [
+      'Former agent partner. Miss Monday worked with Mr. 8 among the bounty hunters of Whisky Peak.',
+      'Ex collega in missione. Miss Monday lavorava con Mr. Eight fra i cacciatori di taglie di Whisky Peak.',
+    ],
+  ],
+  [
+    'nefertari-cobra',
+    'nefertari-vivi',
+    93,
+    160,
+    [],
+    [
+      'Daughter. Vivi is Cobra’s daughter. She infiltrated Baroque Works to protect Alabasta.',
+      'Figlia. Bibi è la figlia di Cobra. Si era infiltrata nella Baroque Works per proteggere Alabasta.',
+    ],
+  ],
+  [
+    'usopp',
+    'ninjin-piiman-and-tamanegi',
+    null,
+    40,
+    [
+      'Young followers. The three children follow Usopp as their pretend pirate captain.',
+      'Giovani seguaci. I tre bambini seguono Usop come capitano della loro ciurma per gioco.',
+    ],
+    [
+      'Young friends he led. The three children followed Usopp as their pretend pirate captain.',
+      'Giovani amici che guidava. I tre bambini seguivano Usop come capitano della loro ciurma per gioco.',
+    ],
+  ],
+  [
+    'ninjin-piiman-and-tamanegi',
+    'usopp',
+    17,
+    41,
+    [],
+    [
+      'Friend and former captain. The children help Usopp protect Kaya and say goodbye when he leaves to become a pirate.',
+      'Amico ed ex capitano. I bambini aiutano Usop a proteggere Kaya e lo salutano quando parte per diventare un pirata.',
+    ],
+  ],
+  [
+    'nezumi',
+    'arlong',
+    43,
+    94,
+    [
+      'Corrupt partner. Nezumi helps Arlong by seizing Nami’s savings.',
+      'Complice corrotto. Nezumi aiuta Arlong confiscando i risparmi di Nami.',
+    ],
+    [
+      'Former corrupt partner. Nezumi helped Arlong by seizing Nami’s savings.',
+      'Ex complice corrotto. Nezumi ha aiutato Arlong confiscando i risparmi di Nami.',
+    ],
+  ],
+  [
+    'hatchan',
+    'arlong',
+    null,
+    183,
+    [
+      'Captain. Hatchan serves as one of Arlong’s officers.',
+      'Capitano. Octy serve come ufficiale di Arlong.',
+    ],
+    [
+      'Former captain. Hatchan served as one of Arlong’s officers.',
+      'Ex capitano. Octy serviva come ufficiale di Arlong.',
+    ],
+  ],
+  [
+    'hatchan',
+    'arlong',
+    386,
+    null,
+    [
+      'Captain. Hatchan serves as one of Arlong’s officers.',
+      'Capitano. Octy serve come ufficiale di Arlong.',
+    ],
+    [
+      'Former captain. Hatchan served as one of Arlong’s officers.',
+      'Ex capitano. Octy serviva come ufficiale di Arlong.',
+    ],
+  ],
+  [
+    'chew',
+    'arlong',
+    387,
+    492,
+    [
+      'Captain. Chew serves as one of Arlong’s officers.',
+      'Capitano. Pciù serve come ufficiale di Arlong.',
+    ],
+    [
+      'Captain he served. Chew served as one of Arlong’s officers.',
+      'Capitano che serviva. Pciù serviva come ufficiale di Arlong.',
+    ],
+  ],
+  [
+    'kuroobi',
+    'arlong',
+    387,
+    492,
+    [
+      'Captain. Kuroobi serves as one of Arlong’s officers.',
+      'Capitano. Kuroobi serve come ufficiale di Arlong.',
+    ],
+    [
+      'Captain he served. Kuroobi served as one of Arlong’s officers.',
+      'Capitano che serviva. Kuroobi serviva come ufficiale di Arlong.',
+    ],
+  ],
+  [
+    'arlong',
+    'jinbe',
+    541,
+    622,
+    [],
+    [
+      'Former fellow officer. Arlong and Jinbe served together under Fisher Tiger.',
+      'Ex compagno ufficiale. Arlong e Jinbe servivano insieme sotto Fisher Tiger.',
+    ],
+  ],
+  [
+    'arlong',
+    'fisher-tiger',
+    541,
+    622,
+    [],
+    [
+      'Former captain. Arlong served under Fisher Tiger but argued against his refusal to kill humans.',
+      'Ex capitano. Arlong serviva sotto Fisher Tiger ma contestava il suo rifiuto di uccidere gli umani.',
+    ],
+  ],
+  [
+    'gold-roger',
+    'crocus',
+    400,
+    506,
+    [],
+    [
+      'Ship’s doctor. Crocus accompanied Roger on his final voyage as the crew’s doctor.',
+      'Medico di bordo. Crocus ha accompagnato Roger nell’ultimo viaggio come medico della ciurma.',
+    ],
+  ],
+  [
+    'yokozuna',
+    'tom',
+    248,
+    357,
+    [],
+    [
+      'Caretaker. Yokozuna lived with Tom and his workers at the shipyard.',
+      'Custode. Yokozuna viveva con Tom e i suoi collaboratori nel cantiere.',
+    ],
+  ],
+  [
+    'kokoro',
+    'tom',
+    248,
+    357,
+    [],
+    [
+      'Former employer. Kokoro worked as Tom’s secretary during the construction of the sea train.',
+      'Ex datore di lavoro. Kokoro lavorava come segretaria di Tom durante la costruzione del treno del mare.',
+    ],
+  ],
+  [
+    'kokoro',
+    'franky',
+    248,
+    357,
+    [],
+    [
+      'Apprentice she looked after. Kokoro looked after Franky while he trained at Tom’s workshop.',
+      'Apprendista di cui si prendeva cura. Kokoro si prendeva cura di Franky mentre imparava il mestiere nel cantiere di Tom.',
+    ],
+  ],
+  [
+    'kokoro',
+    'iceburg',
+    248,
+    357,
+    [],
+    [
+      'Apprentice she looked after. Kokoro knows Iceburg from his apprenticeship with Tom.',
+      'Apprendista di cui si prendeva cura. Kokoro conosce Iceburg dai tempi del suo apprendistato con Tom.',
+    ],
+  ],
+  [
+    'tom',
+    'kokoro',
+    250,
+    360,
+    [],
+    [
+      'Secretary. Kokoro worked alongside Tom as his secretary at the shipyard.',
+      'Segretaria. Kokoro lavorava al fianco di Tom come segretaria del cantiere.',
+    ],
+  ],
+  [
+    'tom',
+    'iceburg',
+    250,
+    360,
+    [],
+    [
+      'Apprentice. Iceburg learned shipbuilding from Tom and helped him construct the sea train.',
+      'Allievo. Iceburg ha imparato da Tom a costruire navi e lo ha aiutato a realizzare il treno del mare.',
+    ],
+  ],
+  [
+    'clover',
+    'nico-olvia',
+    276,
+    394,
+    [],
+    [
+      'Fellow scholar. Clover and Olvia belonged to the scholars researching the forbidden history of Ohara.',
+      'Collega studiosa. Clover e Olvia facevano parte degli studiosi che indagavano sulla storia proibita a Ohara.',
+    ],
+  ],
+  [
+    'kiwi-and-mozu',
+    'franky',
+    null,
+    654,
+    [
+      'Boss they support. Kiwi and Mozu accompany the rescue party sent to free Franky from Enies Lobby.',
+      'Capo che sostengono. Kiwi e Mozu accompagnano il gruppo partito per liberare Franky da Enies Lobby.',
+    ],
+    [
+      'Former boss they supported. Kiwi and Mozu accompanied the rescue party sent to free Franky from Enies Lobby.',
+      'Ex capo che sostenevano. Kiwi e Mozu hanno accompagnato il gruppo partito per liberare Franky da Enies Lobby.',
+    ],
+  ],
+  [
+    'oimo-and-kashi',
+    'dorry',
+    271,
+    385,
+    [],
+    [
+      'Captain. Oimo and Kashi served at Enies Lobby after being falsely told that their captain Dorry was imprisoned.',
+      'Capitano. Oimo e Karsee hanno prestato servizio a Enies Lobby dopo essere stati ingannati sulla prigionia del loro capitano Dori.',
+    ],
+  ],
+  [
+    'oimo-and-kashi',
+    'brogy',
+    271,
+    385,
+    [],
+    [
+      'Captain. Oimo and Kashi were tricked into working for the Government by a false claim that their captain Brogy was imprisoned.',
+      'Capitano. Oimo e Karsee sono stati ingannati e hanno lavorato per il Governo a causa della falsa notizia che il loro capitano Brogi fosse prigioniero.',
+    ],
+  ],
+  [
+    'hildon',
+    'gecko-moria',
+    373,
+    481,
+    [
+      'Master. Hildon carries Moria’s summons to his officers and reports on the intruders.',
+      'Padrone. Hildon porta agli ufficiali la convocazione di Moria e riferisce sugli intrusi.',
+    ],
+    [
+      'Former master. Hildon carried Moria’s summons to his officers and reported on the intruders.',
+      'Ex padrone. Hildon portava agli ufficiali la convocazione di Moria e riferiva sugli intrusi.',
+    ],
+  ],
+  [
+    'jigoro',
+    'hogback',
+    373,
+    481,
+    [
+      'Master he guards. Jigoro obeys Hogback’s orders and guards him against Chopper and Robin.',
+      'Padrone che protegge. Jigoro obbedisce agli ordini di Hogback e lo protegge da Chopper e Robin.',
+    ],
+    [
+      'Former master. Jigoro obeyed Hogback’s orders and guarded him against Chopper and Robin.',
+      'Ex padrone. Jigoro obbediva agli ordini di Hogback e lo proteggeva da Chopper e Robin.',
+    ],
+  ],
+  [
+    'jigoro',
+    'roronoa-zoro',
+    373,
+    481,
+    [
+      'Owner of the shadow animating him. The zombie Jigoro carries Zoro’s stolen shadow and reproduces his sword techniques.',
+      'Proprietario dell’ombra che lo anima. Lo zombie Jigoro porta l’ombra rubata a Zoro e ne riproduce le tecniche di spada.',
+    ],
+    [
+      'Owner of the shadow that animated him. The zombie Jigoro carried Zoro’s stolen shadow and reproduced his sword techniques.',
+      'Proprietario dell’ombra che lo animava. Lo zombie Jigoro portava l’ombra rubata a Zoro e ne riproduceva le tecniche di spada.',
+    ],
+  ],
+  [
+    'oars',
+    'gecko-moria',
+    373,
+    481,
+    [
+      'Master controlling his body. Moria commands the zombie Oars and uses his body to fight the Straw Hats.',
+      'Padrone che controlla il suo corpo. Moria comanda lo zombie Ozu e ne usa il corpo per combattere i Cappello di Paglia.',
+    ],
+    [
+      'Former master of his body. Moria commanded the zombie Oars and used his body to fight the Straw Hats.',
+      'Ex padrone del suo corpo. Moria comandava lo zombie Ozu e ne usava il corpo per combattere i Cappello di Paglia.',
+    ],
+  ],
+  [
+    'oars',
+    'monkey-d-luffy',
+    373,
+    481,
+    [
+      'Owner of the shadow animating him. Moria animates Oars’s corpse with Luffy’s stolen shadow, giving the zombie Luffy’s mannerisms and fighting moves.',
+      'Proprietario dell’ombra che lo anima. Moria anima il cadavere di Ozu con l’ombra rubata a Rufy, dando allo zombie i suoi modi di fare e le sue mosse.',
+    ],
+    [
+      'Owner of the shadow that animated him. Moria animated Oars’s corpse with Luffy’s stolen shadow, giving the zombie Luffy’s mannerisms and fighting moves.',
+      'Proprietario dell’ombra che lo animava. Moria ha animato il cadavere di Ozu con l’ombra rubata a Rufy, dando allo zombie i suoi modi di fare e le sue mosse.',
+    ],
+  ],
+  [
+    'gecko-moria',
+    'oars',
+    373,
+    481,
+    [
+      'Zombie weapon. Moria uses Luffy’s shadow to animate Oars and turn the giant corpse into a weapon.',
+      'Arma zombie. Moria usa l’ombra di Rufy per animare Ozu e trasformare il cadavere gigante in un’arma.',
+    ],
+    [
+      'Former zombie weapon. Moria used Luffy’s shadow to animate Oars and turn the giant corpse into a weapon.',
+      'Ex arma zombie. Moria ha usato l’ombra di Rufy per animare Ozu e trasformare il cadavere gigante in un’arma.',
+    ],
+  ],
+  [
+    'gecko-moria',
+    'hogback',
+    373,
+    481,
+    [
+      'Surgeon in his service. Hogback prepares the corpses that Moria animates with stolen shadows.',
+      'Chirurgo al suo servizio. Hogback prepara i cadaveri che Moria anima con le ombre rubate.',
+    ],
+    [
+      'Surgeon in his service. Hogback prepared the corpses that Moria animated with stolen shadows on Thriller Bark.',
+      'Chirurgo al suo servizio. Hogback preparava i cadaveri che Moria animava con le ombre rubate a Thriller Bark.',
+    ],
+  ],
+  [
+    'gecko-moria',
+    'perona',
+    373,
+    481,
+    [
+      'Officer. Perona serves Moria and commands his wild zombies.',
+      'Ufficiale. Perona serve Moria e comanda i suoi zombie selvatici.',
+    ],
+    [
+      'Officer. Perona served Moria on Thriller Bark and commanded his wild zombies.',
+      'Ufficiale. Perona serviva Moria a Thriller Bark e comandava i suoi zombie selvatici.',
+    ],
+  ],
+  [
+    'gecko-moria',
+    'absalom',
+    373,
+    481,
+    [
+      'Officer. Absalom serves Moria and commands the soldier and general zombies.',
+      'Ufficiale. Absalom serve Moria e comanda gli zombie soldati e generali.',
+    ],
+    [
+      'Officer. Absalom served Moria on Thriller Bark and commanded the soldier and general zombies.',
+      'Ufficiale. Absalom serviva Moria a Thriller Bark e comandava gli zombie soldati e generali.',
+    ],
+  ],
+  [
+    'hogback',
+    'gecko-moria',
+    373,
+    481,
+    [
+      'Captain and collaborator. Hogback prepares corpses for Moria to animate with stolen shadows.',
+      'Capitano e collaboratore. Hogback prepara i cadaveri che Moria anima con le ombre rubate.',
+    ],
+    [
+      'Captain and collaborator. Hogback prepared corpses for Moria to animate with stolen shadows on Thriller Bark.',
+      'Capitano e collaboratore. Hogback preparava i cadaveri che Moria animava con le ombre rubate a Thriller Bark.',
+    ],
+  ],
+  [
+    'perona',
+    'gecko-moria',
+    373,
+    481,
+    [
+      'Captain. Perona commands the wild zombies in Moria’s crew.',
+      'Capitano. Perona comanda gli zombie selvatici nella ciurma di Moria.',
+    ],
+    [
+      'Captain. Perona commanded the wild zombies in Moria’s crew on Thriller Bark.',
+      'Capitano. Perona comandava gli zombie selvatici nella ciurma di Moria a Thriller Bark.',
+    ],
+  ],
+  [
+    'absalom',
+    'gecko-moria',
+    373,
+    481,
+    [
+      'Captain. Absalom commands zombies for Moria and reports to him on Thriller Bark.',
+      'Capitano. Absalom comanda gli zombie di Moria e gli riferisce quanto accade a Thriller Bark.',
+    ],
+    [
+      'Captain. Absalom commanded zombies for Moria and reported to him on Thriller Bark.',
+      'Capitano. Absalom comandava gli zombie di Moria e gli riferiva quanto accadeva a Thriller Bark.',
+    ],
+  ],
+  [
+    'john',
+    'absalom',
+    373,
+    481,
+    [
+      'Commander of his zombie body. Absalom summons the zombie John with the other general zombies for the night attack.',
+      'Comandante del suo corpo zombie. Absalom convoca lo zombie John insieme agli altri generali zombie per la caccia notturna.',
+    ],
+    [
+      'Former commander of his zombie body. Absalom summoned the zombie John with the other general zombies for the night attack.',
+      'Ex comandante del suo corpo zombie. Absalom ha convocato lo zombie John insieme agli altri generali zombie per la caccia notturna.',
+    ],
+  ],
+  [
+    'perona',
+    'kumashi',
+    360,
+    465,
+    [
+      'Servant. Perona gives Kumashi orders but scolds him whenever he speaks.',
+      'Servitore. Perona dà ordini a Kumacy ma lo sgrida ogni volta che parla.',
+    ],
+    [
+      'Former servant. Perona gave Kumashi orders but scolded him whenever he spoke.',
+      'Ex servitore. Perona dava ordini a Kumacy ma lo sgridava ogni volta che parlava.',
+    ],
+  ],
+  [
+    'kumashi',
+    'perona',
+    360,
+    465,
+    [
+      'Mistress. Kumashi follows Perona’s orders even though she scolds him for speaking.',
+      'Padrona. Kumacy esegue gli ordini di Perona anche se lei lo sgrida quando parla.',
+    ],
+    [
+      'Former mistress. Kumashi followed Perona’s orders even though she scolded him for speaking.',
+      'Ex padrona. Kumacy eseguiva gli ordini di Perona anche se lei lo sgridava quando parlava.',
+    ],
+  ],
+  [
+    'ryuma',
+    'brook',
+    362,
+    467,
+    [
+      'Owner of the shadow animating him. The zombie Ryuma is animated by Brook’s stolen shadow and uses his sword techniques.',
+      'Proprietario dell’ombra che lo anima. Lo zombie Ryuma è animato dall’ombra rubata a Brook e usa le sue tecniche di spada.',
+    ],
+    [
+      'Owner of the shadow that animated him. The zombie Ryuma was animated by Brook’s stolen shadow and used his sword techniques.',
+      'Proprietario dell’ombra che lo animava. Lo zombie Ryuma era animato dall’ombra rubata a Brook e usava le sue tecniche di spada.',
+    ],
+  ],
+  [
+    'gyoro-nin-and-bao',
+    'gecko-moria',
+    373,
+    null,
+    [
+      'Master. Gyoro, Nin and Bao wake Moria, deliver reports and open the way to his special freezer on his orders.',
+      'Padrone. Gyoro, Nin e Bao svegliano Moria, gli portano notizie e aprono il suo congelatore speciale su suo ordine.',
+    ],
+    [
+      'Former master. Gyoro, Nin and Bao woke Moria, delivered reports and opened the way to his special freezer on his orders.',
+      'Ex padrone. Gyoro, Nin e Bao svegliavano Moria, gli portavano notizie e hanno aperto il suo congelatore speciale su suo ordine.',
+    ],
+  ],
+  [
+    'gyoro-nin-and-bao',
+    'gecko-moria',
+    null,
+    486,
+    [],
+    [
+      'Former master. Gyoro, Nin and Bao woke Moria, delivered reports and opened the way to his special freezer on his orders.',
+      'Ex padrone. Gyoro, Nin e Bao svegliavano Moria, gli portavano notizie e hanno aperto il suo congelatore speciale su suo ordine.',
+    ],
+  ],
+  [
+    'thatch',
+    'edward-newgate',
+    325,
+    440,
+    [],
+    [
+      'Captain he served. Thatch served as the fourth division commander in Whitebeard’s crew.',
+      'Capitano che serviva. Satch comandava la quarta divisione della ciurma di Barbabianca.',
+    ],
+  ],
+  [
+    'edward-newgate',
+    'marco',
+    485,
+    576,
+    [
+      'Division commander. Marco commands Whitebeard’s first division and is aboard when Shanks comes onto the ship.',
+      'Comandante di divisione. Marco comanda la prima divisione di Barbabianca ed è a bordo quando Shanks sale sulla nave.',
+    ],
+    [
+      'Division commander. Marco commanded Whitebeard’s first division and was aboard when Shanks came onto the ship.',
+      'Comandante di divisione. Marco comandava la prima divisione di Barbabianca ed era a bordo quando Shanks è salito sulla nave.',
+    ],
+  ],
+  [
+    'marco',
+    'edward-newgate',
+    485,
+    576,
+    [
+      'Captain. Marco commands Whitebeard’s first division and, when Shanks comes aboard, tells the younger men to stand back.',
+      'Capitano. Marco comanda la prima divisione di Barbabianca e, quando Shanks sale a bordo, dice ai più giovani di farsi indietro.',
+    ],
+    [
+      'Captain he served. Marco commanded Whitebeard’s first division and, when Shanks came aboard, told the younger men to stand back.',
+      'Capitano che serviva. Marco comandava la prima divisione di Barbabianca e, quando Shanks è salito a bordo, ha detto ai più giovani di farsi indietro.',
+    ],
+  ],
+  [
+    'jinbe',
+    'edward-newgate',
+    485,
+    576,
+    [
+      'Protector he defends. Jinbe refuses the order to fight Whitebeard, whose protection keeps Fish-Man Island safe.',
+      'Protettore che difende. Jinbe rifiuta l’ordine di combattere contro Barbabianca, che protegge l’Isola degli Uomini-Pesce.',
+    ],
+    [
+      'Protector he defended. Jinbe refused the order to fight Whitebeard, whose protection kept Fish-Man Island safe.',
+      'Protettore che ha difeso. Jinbe ha rifiutato l’ordine di combattere contro Barbabianca, che proteggeva l’Isola degli Uomini-Pesce.',
+    ],
+  ],
+  [
+    'fisher-tiger',
+    'jinbe',
+    541,
+    626,
+    [],
+    [
+      'Trusted crewmate. Jinbe sailed with Tiger and supported his command of the Sun Pirates.',
+      'Compagno fidato. Jinbe navigava con Tiger e ne sosteneva il comando dei Pirati del Sole.',
+    ],
+  ],
+  [
+    'aladine',
+    'jinbe',
+    543,
+    628,
+    [],
+    [
+      'Fellow Sun Pirate. Aladine sailed alongside Jinbe in Tiger’s crew.',
+      'Compagno dei Pirati del Sole. Aladin navigava al fianco di Jinbe nella ciurma di Tiger.',
+    ],
+  ],
+  [
+    'hyouzou',
+    'hody-jones',
+    569,
+    649,
+    [
+      'Employer. Hyouzou fights for Hody as a hired swordsman.',
+      'Datore di lavoro. Hyouzou combatte per Hody come spadaccino mercenario.',
+    ],
+    [
+      'Employer he fought for. Hyouzou fought for Hody as a hired swordsman.',
+      'Datore di lavoro per cui ha combattuto. Hyouzou ha combattuto per Hody come spadaccino mercenario.',
+    ],
+  ],
+  [
+    'ikaros-much',
+    'hody-jones',
+    569,
+    649,
+    [
+      'Captain. He serves Hody during the rebellion against Ryugu Kingdom.',
+      'Capitano. Serve Hody durante la ribellione contro il Regno di Ryugu.',
+    ],
+    [
+      'Captain he fought under. He served Hody during the rebellion against Ryugu Kingdom.',
+      'Capitano per cui ha combattuto. Ha servito Hody durante la ribellione contro il Regno di Ryugu.',
+    ],
+  ],
+  [
+    'dosun',
+    'hody-jones',
+    569,
+    649,
+    [
+      'Captain. He serves Hody during the rebellion against Ryugu Kingdom.',
+      'Capitano. Serve Hody durante la ribellione contro il Regno di Ryugu.',
+    ],
+    [
+      'Captain he fought under. He served Hody during the rebellion against Ryugu Kingdom.',
+      'Capitano per cui ha combattuto. Ha servito Hody durante la ribellione contro il Regno di Ryugu.',
+    ],
+  ],
+  [
+    'zeo',
+    'hody-jones',
+    569,
+    649,
+    [
+      'Captain. He serves Hody during the rebellion against Ryugu Kingdom.',
+      'Capitano. Serve Hody durante la ribellione contro il Regno di Ryugu.',
+    ],
+    [
+      'Captain he fought under. He served Hody during the rebellion against Ryugu Kingdom.',
+      'Capitano per cui ha combattuto. Ha servito Hody durante la ribellione contro il Regno di Ryugu.',
+    ],
+  ],
+  [
+    'daruma',
+    'hody-jones',
+    569,
+    649,
+    [
+      'Captain. He serves Hody during the rebellion against Ryugu Kingdom.',
+      'Capitano. Serve Hody durante la ribellione contro il Regno di Ryugu.',
+    ],
+    [
+      'Captain he fought under. He served Hody during the rebellion against Ryugu Kingdom.',
+      'Capitano per cui ha combattuto. Ha servito Hody durante la ribellione contro il Regno di Ryugu.',
+    ],
+  ],
+  [
+    'hammond',
+    'hody-jones',
+    569,
+    649,
+    [
+      'Captain. Hammond reports the Straw Hats’ arrival to Hody and receives orders to bring them to him.',
+      'Capitano. Hammond riferisce a Hody l’arrivo dei Cappello di Paglia e riceve l’ordine di condurli da lui.',
+    ],
+    [
+      'Captain he reported to. Hammond reported the Straw Hats’ arrival to Hody and received orders to bring them to him.',
+      'Capitano a cui riferiva. Hammond ha riferito a Hody l’arrivo dei Cappello di Paglia e ha ricevuto l’ordine di condurli da lui.',
+    ],
+  ],
+  [
+    'ankoro',
+    'vander-decken-ix',
+    569,
+    649,
+    [
+      'Captain. Ankoro accompanies Vander Decken’s crew in the deep sea.',
+      'Capitano. Lucetto accompagna la ciurma di Van Der Decken nelle profondità marine.',
+    ],
+    [
+      'Captain he accompanied. Ankoro accompanied Vander Decken’s crew in the deep sea.',
+      'Capitano che accompagnava. Lucetto accompagnava la ciurma di Van Der Decken nelle profondità marine.',
+    ],
+  ],
+  [
+    'wadatsumi',
+    'vander-decken-ix',
+    569,
+    649,
+    [
+      'Captain. Wadatsumi obeys Decken and attacks ships at his command.',
+      'Capitano. Wadatsumi obbedisce a Decken e attacca le navi al suo comando.',
+    ],
+    [
+      'Captain he obeyed. Wadatsumi obeyed Decken and attacked ships at his command.',
+      'Capitano a cui obbediva. Wadatsumi obbediva a Decken e attaccava le navi al suo comando.',
+    ],
+  ],
+  [
+    'vander-decken-ix',
+    'wadatsumi',
+    569,
+    649,
+    [
+      'Subordinate. Wadatsumi follows Decken’s orders during the attack on the Straw Hats’ ship.',
+      'Subordinato. Wadatsumi segue gli ordini di Decken durante l’attacco alla nave dei Cappello di Paglia.',
+    ],
+    [
+      'Subordinate he commanded. Wadatsumi followed Decken’s orders during the attack on the Straw Hats’ ship.',
+      'Subordinato che comandava. Wadatsumi ha seguito gli ordini di Decken durante l’attacco alla nave dei Cappello di Paglia.',
+    ],
+  ],
+  [
+    'monet',
+    'vergo',
+    620,
+    694,
+    [
+      'Fellow agent. Monet knows Vergo’s true allegiance while he operates inside the Marines.',
+      'Compagno agente. Monet conosce la vera fedeltà di Vergo mentre opera nella Marina.',
+    ],
+    [
+      'Fellow agent she knew. Monet knew Vergo’s true allegiance while he operated inside the Marines.',
+      'Compagno agente che conosceva. Monet conosceva la vera fedeltà di Vergo mentre lui operava nella Marina.',
+    ],
+  ],
+  [
+    'donquixote-doflamingo',
+    'caesar-clown',
+    621,
+    695,
+    [],
+    [
+      'Captured supplier. Caesar worked for Doflamingo and produced SAD for his business.',
+      'Fornitore catturato. Caesar lavorava per Do Flamingo e produceva il SAD per i suoi affari.',
+    ],
+  ],
+  [
+    'caesar-clown',
+    'donquixote-doflamingo',
+    621,
+    695,
+    [
+      'Employer. Caesar runs his research under Doflamingo’s protection.',
+      'Datore di lavoro. Caesar svolge le sue ricerche sotto la protezione di Do Flamingo.',
+    ],
+    [
+      'Employer. Caesar ran his research at Punk Hazard under Doflamingo’s protection.',
+      'Datore di lavoro. Caesar svolgeva le sue ricerche a Punk Hazard sotto la protezione di Do Flamingo.',
+    ],
+  ],
+  [
+    'leo',
+    'kyros',
+    736,
+    793,
+    [
+      'Commander. Leo follows Kyros in the rebellion against Doflamingo.',
+      'Comandante. Leo segue Kyros nella ribellione contro Do Flamingo.',
+    ],
+    [
+      'Former commander. Leo followed Kyros in the rebellion against Doflamingo.',
+      'Ex comandante. Leo ha seguito Kyros nella ribellione contro Do Flamingo.',
+    ],
+  ],
+  [
+    'pedro',
+    'pekoms',
+    850,
+    878,
+    [
+      'Old companion. Pedro knows Pekoms from their earlier voyages and is chosen to keep him in check.',
+      'Vecchio compagno. Pedro conosce Pekoms dai loro viaggi precedenti e viene scelto per tenerlo a bada.',
+    ],
+    [
+      'Old companion. Pedro knew Pekoms from their earlier voyages and was chosen to keep him in check.',
+      'Vecchio compagno. Pedro conosceva Pekoms dai loro viaggi precedenti ed era stato scelto per tenerlo a bada.',
+    ],
+  ],
+  [
+    'babanuki',
+    'queen',
+    949,
+    949,
+    [
+      'Commander. Babanuki reports the prison’s troubles to Queen.',
+      'Comandante. Babanuki riferisce a Queen i problemi della prigione.',
+    ],
+    [
+      'Commander. Babanuki reported the prison’s troubles to Queen.',
+      'Comandante. Babanuki riferiva a Queen i problemi della prigione.',
+    ],
+  ],
+  [
+    'hyogoro',
+    'queen',
+    949,
+    949,
+    [
+      'Jailer. Queen oversees Hyogoro’s imprisonment at Udon.',
+      'Carceriere. Queen sorveglia la prigionia di Hyogoro a Udon.',
+    ],
+    [
+      'Former jailer. Queen oversaw Hyogoro’s imprisonment at Udon.',
+      'Ex carceriere. Queen sorvegliava la prigionia di Hyogoro a Udon.',
+    ],
+  ],
+  [
+    'queen',
+    'kaido',
+    949,
+    949,
+    [
+      'Captain. Queen runs the Udon prison as one of Kaido’s All-Stars.',
+      'Capitano. Queen dirige la prigione di Udon come uno degli All-Star di Kaido.',
+    ],
+    [
+      'Captain. Queen serves Kaido as one of his All-Stars.',
+      'Capitano. Queen serve Kaido come uno dei suoi All-Star.',
+    ],
+  ],
+  [
+    'queen',
+    'kaido',
+    1080,
+    1053,
+    [
+      'Captain. Queen serves Kaido as one of his All-Stars.',
+      'Capitano. Queen serve Kaido come uno dei suoi All-Star.',
+    ],
+    [
+      'Captain he fought under. Queen fought for Kaido as one of his All-Stars.',
+      'Capitano per cui ha combattuto. Queen ha combattuto per Kaido come uno dei suoi All-Star.',
+    ],
+  ],
+  [
+    'hyogoro',
+    'kozuki-oden',
+    971,
+    969,
+    [],
+    [
+      'Daimyo he supported. Hyogoro stood by Oden even while he was publicly disgraced under Orochi’s rule.',
+      'Daimyo che sosteneva. Hyogoro è rimasto al fianco di Oden anche durante il suo disonore pubblico sotto il governo di Orochi.',
+    ],
+  ],
+  [
+    'kurozumi-orochi',
+    'kanjuro',
+    977,
+    974,
+    [],
+    [
+      'Spy. Kanjuro had been reporting the alliance’s plans to Orochi.',
+      'Spia. Kanjuro riferiva a Orochi i piani dell’alleanza.',
+    ],
+  ],
+  [
+    'kurozumi-semimaru',
+    'kurozumi-orochi',
+    970,
+    969,
+    [],
+    [
+      'Shogun he protected. Semimaru used a barrier to stop Oden from reaching Orochi.',
+      'Shogun che proteggeva. Semimaru ha usato una barriera per impedire a Oden di raggiungere Orochi.',
+    ],
+  ],
+  [
+    'fukurokuju',
+    'kurozumi-orochi',
+    995,
+    986,
+    [
+      'Shogun he serves. Fukurokuju leads Orochi’s ninja and orders the search for Robin.',
+      'Shogun che serve. Fukurokuju guida i ninja di Orochi e ordina di cercare Robin.',
+    ],
+    [
+      'Shogun he served. Fukurokuju led Orochi’s ninja until he pledged himself to Kaido.',
+      'Shogun che serviva. Fukurokuju ha guidato i ninja di Orochi finché non ha giurato fedeltà a Kaido.',
+    ],
+  ],
+  [
+    'fukurokuju',
+    'kurozumi-orochi',
+    1025,
+    1008,
+    [
+      'Shogun he served. Fukurokuju led Orochi’s ninja until he pledged himself to Kaido.',
+      'Shogun che serviva. Fukurokuju ha guidato i ninja di Orochi finché non ha giurato fedeltà a Kaido.',
+    ],
+    [
+      'Shogun he returned to. Fukurokuju returned to Orochi’s side after leaving him for Kaido.',
+      'Shogun da cui è tornato. Fukurokuju è tornato al fianco di Orochi dopo averlo lasciato per Kaido.',
+    ],
+  ],
+  [
+    'whos-who',
+    'ulti',
+    null,
+    1145,
+    [
+      'Captive he tortures. Who’s-Who tortures Ulti after she refuses to blame Kaido for the crew’s defeat.',
+      'Prigioniera che tortura. Who’s-Who tortura Ulti dopo il suo rifiuto di incolpare Kaido per la sconfitta della ciurma.',
+    ],
+    [
+      'Former captive he tortured. Who’s-Who tortured Ulti after she refused to blame Kaido for the crew’s defeat.',
+      'Ex prigioniera che ha torturato. Who’s-Who ha torturato Ulti dopo il suo rifiuto di incolpare Kaido per la sconfitta della ciurma.',
+    ],
+  ],
+  [
+    'whos-who',
+    'page-one',
+    null,
+    1145,
+    [
+      'Captive. Who’s-Who holds Page One captive alongside Ulti.',
+      'Prigioniero. Who’s-Who tiene prigioniero Page One insieme a Ulti.',
+    ],
+    [
+      'Former captive. Who’s-Who held Page One captive alongside Ulti.',
+      'Ex prigioniero. Who’s-Who ha tenuto prigioniero Page One insieme a Ulti.',
+    ],
+  ],
+  [
+    'sentomaru',
+    'vegapunk',
+    1142,
+    1108,
+    [
+      'Benefactor he protects. Sentomaru agrees to protect Vegapunk, who gave him a job when he had nowhere to go.',
+      'Benefattore che protegge. Sentomaru accetta di proteggere Vegapunk, che gli ha dato un lavoro quando non aveva dove andare.',
+    ],
+    [
+      'Benefactor he protected. Sentomaru agreed to protect Vegapunk, who had given him a job when he had nowhere to go.',
+      'Benefattore che proteggeva. Sentomaru aveva accettato di proteggere Vegapunk, che gli aveva dato un lavoro quando non aveva dove andare.',
+    ],
+  ],
+  [
+    'stussy',
+    'vegapunk',
+    1142,
+    1108,
+    [
+      'Scientist she protects. Stussy reveals that she has been helping Vegapunk from inside CP0.',
+      'Scienziato che protegge. Stussy rivela di aver aiutato Vegapunk dall’interno della CP0.',
+    ],
+    [
+      'Scientist she protected. Stussy revealed that she had been helping Vegapunk from inside CP0.',
+      'Scienziato che proteggeva. Stussy ha rivelato di aver aiutato Vegapunk dall’interno della CP0.',
+    ],
+  ],
+  [
+    'jaygarcia-saturn',
+    'borsalino',
+    1155,
+    1125,
+    [
+      'Subordinate. Saturn travels to Egghead aboard Kizaru’s ship and discusses Vegapunk with him.',
+      'Subordinato. Saturn viaggia verso Egghead sulla nave di Kizaru e discute con lui di Vegapunk.',
+    ],
+    [
+      'Former subordinate. Saturn travelled to Egghead aboard Kizaru’s ship and discussed Vegapunk with him.',
+      'Ex subordinato. Saturn ha viaggiato verso Egghead sulla nave di Kizaru e ha discusso con lui di Vegapunk.',
+    ],
+  ],
+  [
+    'usopp',
+    'ninjin-piiman-and-tamanegi',
+    17,
+    null,
+    [
+      'Young followers. The three children follow Usopp as their pretend pirate captain.',
+      'Giovani seguaci. I tre bambini seguono Usop come capitano della loro ciurma per gioco.',
+    ],
+    [
+      'Young friends he led. The three children followed Usopp as their pretend pirate captain.',
+      'Giovani amici che guidava. I tre bambini seguivano Usop come capitano della loro ciurma per gioco.',
+    ],
+  ],
 ]
 
-/** The last bookmark of a card that turns again, or that another replaces. */
+/** The last bookmark of a card that one not pinned here replaces. */
 const REPLACED: Record<string, typeof END> = {
   'caesar-clown on donquixote-doflamingo': { episode: 827, chapter: 858 },
   'caesar-clown on vergo': { episode: 794, chapter: 833 },
@@ -1157,11 +2457,43 @@ const REPLACED: Record<string, typeof END> = {
   'donquixote-doflamingo on vergo': { episode: 723, chapter: 781 },
   'kaido on donquixote-doflamingo': { episode: 994, chapter: 984 },
   'momonosuke on monkey-d-luffy': { episode: 1084, chapter: 1056 },
+  'mr-9 on miss-monday': { episode: 1180, chapter: 631 },
+  'miss-monday on mr-9': { episode: 1180, chapter: 631 },
+  'mr-1 on crocodile': { episode: 443, chapter: 540 },
+  'crocodile on mr-1': { episode: 511, chapter: 592 },
+  'usopp on ninjin-piiman-and-tamanegi': { episode: 71, chapter: 116 },
+  'hatchan on arlong': { episode: 540, chapter: 621 },
+  'arlong on jinbe': { episode: 543, chapter: 623 },
+  'gold-roger on crocus': { episode: 459, chapter: 550 },
+  'oimo-and-kashi on dorry': { episode: 1155, chapter: 1125 },
+  'oimo-and-kashi on brogy': { episode: 1155, chapter: 1125 },
+  'gecko-moria on oars': { episode: 489, chapter: 580 },
+  'gecko-moria on hogback': { episode: 916, chapter: 924 },
+  'gecko-moria on perona': { episode: 1112, chapter: 1079 },
+  'gecko-moria on absalom': { episode: 377, chapter: 485 },
+  'perona on gecko-moria': { episode: 916, chapter: 924 },
+  'absalom on gecko-moria': { episode: 377, chapter: 485 },
+  'edward-newgate on marco': { episode: 963, chapter: 963 },
+  'marco on edward-newgate': { episode: 504, chapter: 589 },
+  'jinbe on edward-newgate': { episode: 504, chapter: 589 },
+  'aladine on jinbe': { episode: 789, chapter: 829 },
+  'wadatsumi on vander-decken-ix': { episode: 789, chapter: 784 },
+  'donquixote-doflamingo on caesar-clown': { episode: 732, chapter: 789 },
+  'sentomaru on vegapunk': { episode: 1153, chapter: 1123 },
+  'jaygarcia-saturn on borsalino': { episode: 1180, chapter: 1156 },
 }
 
-/** The last bookmark of a turned card. */
-function lastOf({ card, id, unit }: TurnedCase): number {
-  return (REPLACED[`${id} on ${card}`] ?? END)[unit]
+const CARD_TURNS = turnedCases(CARDS)
+
+/** The last bookmark of a turned card, before its next turn. */
+function lastOf({ card, gate, id, unit }: TurnedCase): number {
+  const next = CARD_TURNS.filter(
+    (turn) => turn.id === id && turn.card === card && turn.unit === unit,
+  )
+    .map((turn) => turn.gate - 1)
+    .filter((count) => count >= gate)
+
+  return Math.min((REPLACED[`${id} on ${card}`] ?? END)[unit], ...next)
 }
 
 /** Each step of the owner's cards past the turn, and the card's last bookmark. */
@@ -1181,7 +2513,7 @@ function laterThan(turn: TurnedCase): number[] {
 /** The first line of each is there as what the next one replaces. */
 const TURNS = lineCases(LINES).filter(({ before }) => before !== undefined)
 
-describe('the ties #2008 and #2461 close', () => {
+describe('the ties #2008, #2461 and #2464 close', () => {
   it.each(TURNS)(
     'turn $id’s $field at $unit $gate',
     ({ before, field, gate, id, text, unit, until }) => {
@@ -1193,27 +2525,24 @@ describe('the ties #2008 and #2461 close', () => {
     },
   )
 
-  it.each(turnedCases(CARDS))(
-    'turn $id’s card on $card at $unit $gate',
-    (turn) => {
-      const { after, before, gate, unit } = turn
-      const later = laterThan(turn)
-      const kept = later.filter((step) => step <= lastOf(turn))
+  it.each(CARD_TURNS)('turn $id’s card on $card at $unit $gate', (turn) => {
+    const { after, before, gate, unit } = turn
+    const later = laterThan(turn)
+    const kept = later.filter((step) => step <= lastOf(turn))
 
-      expect(cardOn(turn, gate - 1)).toStrictEqual(before)
-      expect(cardOn(turn, gate)).toStrictEqual(after)
-      for (const count of kept) {
-        expect(cardOn(turn, count), `${unit} ${String(count)}`).toStrictEqual(
-          after,
-        )
-      }
-      // Past its last bookmark another card may stand, never the old one.
-      for (const count of later) {
-        expect(
-          cardOn(turn, count).filter((text) => before.includes(text)),
-          `${unit} ${String(count)}`,
-        ).toStrictEqual([])
-      }
-    },
-  )
+    expect(cardOn(turn, gate - 1)).toStrictEqual(before)
+    expect(cardOn(turn, gate)).toStrictEqual(after)
+    for (const count of kept) {
+      expect(cardOn(turn, count), `${unit} ${String(count)}`).toStrictEqual(
+        after,
+      )
+    }
+    // Past its last bookmark another card may stand, never the old one.
+    for (const count of later) {
+      expect(
+        cardOn(turn, count).filter((text) => before.includes(text)),
+        `${unit} ${String(count)}`,
+      ).toStrictEqual([])
+    }
+  })
 })
