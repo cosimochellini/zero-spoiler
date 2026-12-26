@@ -71,7 +71,7 @@ const LOST = {
     },
     [PHONE]: {
       'fish-man-island': 3,
-      'impel-down': 4,
+      'impel-down': 5,
       'loguetown': 4,
       'marineford': 3,
       'sabaody-archipelago': 1,
@@ -102,7 +102,7 @@ const LOST = {
     [PHONE]: {
       'fish-man-island': 1,
       'florian-triangle': 1,
-      'impel-down': 4,
+      'impel-down': 5,
       'loguetown': 5,
       'marineford': 3,
       'mary-geoise': 1,
@@ -246,7 +246,7 @@ function misread(map: PlaceChartView, width: number): string[] {
         (dot) =>
           far > 12
           && farFrom(name, dot) < Math.min(far, 24)
-          && Math.abs(dot.x - name.x) <= 15,
+          && Math.abs(dot.x - name.x) <= 20,
       )
       .map((dot) => `${name.id} by ${dot.id} on ${String(map.here)}`)
   })

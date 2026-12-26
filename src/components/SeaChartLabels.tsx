@@ -91,7 +91,7 @@ interface PlacedOfOptions extends LabelFrame {
 /** How far a name's edge is from a dot it reads as the name of, in pixels. */
 const NEAR = 24
 /** How far that dot is off the name's middle. */
-const CENTRED = 15
+const CENTRED = 20
 /** A name this near its own dot is read as its own. */
 const BESIDE = 12
 /** The least width of a place's map with names to spare for it. */
