@@ -8,6 +8,7 @@ import {
   type Point,
   project,
   type Rect,
+  rem,
   sideOf,
 } from '~/components/chartGeometry'
 import { type LabelFrame, layoutLabels } from '~/components/chartLabelLayout'
@@ -42,7 +43,8 @@ export interface StopNamesProps {
 /**
  * Reached names stay written at every zoom, with leaders when they need room.
  * A place's map keeps them inside its stretch (`bounds`), leaves out one that
- * would cover another, and sets its own stop's name in gold (`marked`).
+ * would cover another, sets its own stop's name in gold (`marked`), and takes
+ * its `scale` in text pixels (`useFrameWidth`): its boxes grow with the text.
  */
 export function StopNames({
   bounds,
@@ -74,6 +76,7 @@ export function StopNames({
         <NameLabel
           key={label.id}
           label={label}
+          length={bounds === undefined ? px : rem}
           room={room}
         />
       ))}
@@ -175,13 +178,18 @@ function Leaders({ labels, scale, world }: LeadersProps): ReactElement {
   )
 }
 
+/** A length in screen pixels: the places page's chart, which zooms. */
+const px = (pixels: number): string => `${String(pixels)}px`
+
 interface NameLabelProps {
   label: PlacedName
+  /** How the box's width is written, from pixels at a 16 px root. */
+  length: (pixels: number) => string
   room: Point
 }
 
 /** A bounded wrapping label; its source is always an open stop. */
-function NameLabel({ label, room }: NameLabelProps): ReactElement {
+function NameLabel({ label, length, room }: NameLabelProps): ReactElement {
   return (
     <span
       data-chart-name={label.id}
@@ -191,7 +199,7 @@ function NameLabel({ label, room }: NameLabelProps): ReactElement {
         styles.nameBox(
           `${String((label.box.x / room.x) * PERCENT)}%`,
           `${String((label.box.y / room.y) * PERCENT)}%`,
-          `${String(label.box.width)}px`,
+          length(label.box.width),
         ),
       )}
     >

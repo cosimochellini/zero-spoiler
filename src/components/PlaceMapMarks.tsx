@@ -22,6 +22,7 @@ import { Spot } from '~/components/SeaChartPins'
 import { ASSUMED_PHONE, useFrameWidth } from '~/components/useFrameWidth'
 import { isIn } from '~/lib/view/map'
 import type { PlaceChartView } from '~/lib/view/places'
+import { PLACE_MAP } from '~/styles/tokens.stylex'
 
 /**
  * What a place's map sets over its drawing (`PlaceMap`): the dots, and the
@@ -77,6 +78,9 @@ export function Marks({ crop, map, tail, world }: MarksProps): ReactElement {
   )
 }
 
+/** A 320 px screen's map at 200% text, in text pixels: the least room there is. */
+const LARGE_TEXT_PHONE = 127
+
 interface NamesProps {
   box: Box
   crop: Rect
@@ -87,28 +91,46 @@ interface NamesProps {
  * The names of the reached stops inside the stretch, on a world with a
  * route, kept inside it, this one's in gold. For the eye only: the frame's
  * label speaks for the map.
+ *
+ * Laid out in text pixels, so large text is a narrower map. Until the browser
+ * measures it, and with JavaScript off, a phone's map is laid out for the usual
+ * text and for 200%, and CSS shows the one for the room there is.
  */
 function Names({ box, crop, map }: NamesProps): ReactElement {
   // The layer spans the whole chart, so its width over the chart's is the
-  // scale; a phone's frame is assumed until the browser measures it.
+  // scale; 0 until the browser measures it.
   const [layer, setLayer] = useState<HTMLDivElement | null>(null)
-  const width = useFrameWidth(layer, (ASSUMED_PHONE * box.width) / crop.width)
+  const width = useFrameWidth(layer, 0, 'text')
+  const names = stopNamesOf(map, { box, crop })
+  const namesAt = (scale: number): ReactElement => (
+    <StopNames
+      bounds={crop}
+      box={box}
+      here={null}
+      marked={map.route[map.here]?.id}
+      names={names}
+      orientation="across"
+      scale={scale}
+    />
+  )
 
   return (
     <div
       aria-hidden="true"
       ref={setLayer}
-      {...stylex.props(chart.layer)}
+      {...stylex.props(chart.layer, styles.names)}
     >
-      <StopNames
-        bounds={crop}
-        box={box}
-        here={null}
-        marked={map.route[map.here]?.id}
-        names={stopNamesOf(map, { box, crop })}
-        orientation="across"
-        scale={width / box.width}
-      />
+      {width > 0 ?
+        namesAt(width / box.width)
+      : <>
+          <div {...stylex.props(chart.layer, styles.usual)}>
+            {namesAt(ASSUMED_PHONE / crop.width)}
+          </div>
+          <div {...stylex.props(chart.layer, styles.large)}>
+            {namesAt(LARGE_TEXT_PHONE / crop.width)}
+          </div>
+        </>
+      }
     </div>
   )
 }
@@ -209,3 +231,11 @@ function Dot({ at, box, sx }: DotProps): ReactElement {
     <span {...stylex.props(chart.spot, chart.at(left, top), chart.dot, sx)} />
   )
 }
+
+const styles = stylex.create({
+  // Large text leaves few spots clear of the dots, so there a name is written
+  // over them, to be read.
+  names: { zIndex: { [PLACE_MAP.narrow]: 'auto', default: 1 } },
+  usual: { display: { [PLACE_MAP.narrow]: 'block', default: 'none' } },
+  large: { display: { [PLACE_MAP.narrow]: 'none', default: 'block' } },
+})
