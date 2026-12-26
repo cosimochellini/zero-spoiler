@@ -8022,6 +8022,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2099478",
       "contentSha256": "1446ee6ec9791350a3fdd41d05e6b188cf33bfda03d68a24858bd71e499549ce"
     },
+    "en-Chapter_938.json": {
+      "locale": "en",
+      "title": "Chapter 938",
+      "revision": 2125008,
+      "revisionDate": "2026-07-11T11:45:25Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_938",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2125008",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2125008",
+      "contentSha256": "bb993d436e1e54258d15bfea01a3360f9e65959425c77b3d4020160983e5d7f5"
+    },
     "en-Chapter_939.json": {
       "locale": "en",
       "title": "Chapter 939",
@@ -16381,6 +16391,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2021415",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2021415",
       "contentSha256": "a53820c5cc073e7e69d9dbced0da3c69407174bdd20f5227277bf7c9a374f6b3"
+    },
+    "en-Episode_935.json": {
+      "locale": "en",
+      "title": "Episode 935",
+      "revision": 2043637,
+      "revisionDate": "2024-12-28T10:26:27Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_935",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2043637",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2043637",
+      "contentSha256": "51542788e7553f1f5b25cf117ba2ca8ef4e416454d237fdc321d744e14af6d20"
     },
     "en-Episode_936.json": {
       "locale": "en",
