@@ -188,7 +188,7 @@ before list only whom this issue adds.
 | Nekomamushi |            964 |             966 |            964 |             966 |
 | Kozuki Oden |            960 |             960 |            960 |             960 |
 | Kozuki Toki |            964 |             964 |            966 |             966 |
-| Izo         |            970 |            1068 |            971 |            1052 |
+| Izo         |            970 |             992 |            971 |             984 |
 
 ### Beasts Pirates
 
