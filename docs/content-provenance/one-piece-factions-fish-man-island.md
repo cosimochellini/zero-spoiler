@@ -20,7 +20,7 @@ viewed. A synopsis seldom gives the exact words.
 - Hody Jones and his officers stay in their crew after 569 / 649, and so does
   Vander Decken IX in his. Role and affiliation both keep the crew and add the
   prison.
-- The Flying Pirates open at 532 / 615, a doubt for the anime.
+- The Flying Pirates open at 532 / 615.
 - Jinbe leaves the Sun Pirates at 874 / 899. Until 980 / 976 no line says where
   he goes.
 - Wadatsumi is one of the Flying Pirates until 790 / 830.
@@ -43,7 +43,7 @@ The dub evidence for the Italian names is in
 | Caribou Pirates      |     519 |     602 | The caption that introduces Caribou has his crew. Held to the brothers' own gate. | [Chapter 600](https://onepiece.fandom.com/index.php?oldid=2092535), [Episode 519](https://onepiece.fandom.com/index.php?oldid=2133318), [Caribou](https://onepiece.fandom.com/index.php?oldid=2122954), [Caribou Pirates](https://onepiece.fandom.com/index.php?oldid=2102874) |
 | New Fish-Man Pirates |     527 |     610 | Hammond tells the crew to join them or die. Held to his own gate.                 | [Chapter 607](https://onepiece.fandom.com/index.php?oldid=2110050), [Episode 527](https://onepiece.fandom.com/index.php?oldid=2109799), [New Fish-Man Pirates](https://onepiece.fandom.com/index.php?oldid=2138527)                                                            |
 | Ryugu Kingdom        |     529 |     611 | Trumpets announce its princes. Held to the first member's gate in each medium.    | [Chapter 609](https://onepiece.fandom.com/index.php?oldid=1947404), [Episode 528](https://onepiece.fandom.com/index.php?oldid=2043168), [Ryugu Kingdom](https://onepiece.fandom.com/index.php?oldid=2091939)                                                                   |
-| Flying Pirates       |     532 |     615 | Decken and Hody meet. In doubt for the anime, see below.                          | [Chapter 613](https://onepiece.fandom.com/index.php?oldid=2141405), [Episode 532](https://onepiece.fandom.com/index.php?oldid=2012370), [Flying Pirates](https://onepiece.fandom.com/index.php?oldid=2037935)                                                                  |
+| Flying Pirates       |     532 |     615 | Decken and Hody meet. See below.                                                  | [Chapter 613](https://onepiece.fandom.com/index.php?oldid=2141405), [Episode 532](https://onepiece.fandom.com/index.php?oldid=2012370), [Flying Pirates](https://onepiece.fandom.com/index.php?oldid=2037935)                                                                  |
 | Sun Pirates          |     540 |     620 | Jinbe tells how Fisher Tiger formed the crew.                                     | [Chapter 620](https://onepiece.fandom.com/index.php?oldid=2070819), [Episode 540](https://onepiece.fandom.com/index.php?oldid=2044858), [Sun Pirates](https://onepiece.fandom.com/index.php?oldid=2117556)                                                                     |
 
 - **Caribou Pirates.** Episode 519 rests on the caption that the wiki reports
@@ -58,7 +58,8 @@ The dub evidence for the Italian names is in
   heading in their lists of characters, from
   [Episodio 525](https://onepiece.fandom.com/it/index.php?oldid=327330) on,
   [Episodio 532](https://onepiece.fandom.com/it/index.php?oldid=328226) too.
-  Episode 532 adapts the scene of chapter 613, so the gate stands as a doubt.
+  Episode 532 adapts the scene of chapter 613, and the crew's own page cites it
+  for the captain's pact with Hody: the gate stands, and #2008 closed the doubt.
   The crew's lines said "Flying Dutchman", which is the ship
   ([Flying Dutchman](https://onepiece.fandom.com/index.php?oldid=2129423)); they
   still do before 532.
@@ -254,8 +255,13 @@ it covers:
 ## Drawings
 
 In `src/data/series/one-piece/art/fish-man-island.factions.ts`, from the wiki's
-text alone. "Seen" is episode / chapter. No drawing has been compared with a
-picture yet: that is due before the pages open (#2008).
+text alone. "Seen" is episode / chapter.
+
+Compared with the wiki's picture by the orchestrator on 2026-12-26, for every
+drawing the wiki has a picture of: they hold, but for the Sun Pirates' flag.
+Redrawn from the orchestrator's description, in the site's own strokes; no
+picture was copied. The orchestrator looked at the new drawing beside the
+picture the same day: it matches.
 
 | Faction              | Object                                          |      Seen | Wiki text                       |
 | -------------------- | ----------------------------------------------- | --------: | ------------------------------- |
@@ -263,7 +269,7 @@ picture yet: that is due before the pages open (#2008).
 | New Fish-Man Pirates | The giraffe-like sea monster Hammond rides      | 527 / 607 | Chapter 607, Episode 527        |
 | Ryugu Kingdom        | The royal gondola, an oarfish with a carriage   | 528 / 609 | Chapter 609, Episode 528        |
 | Flying Pirates       | The flag's emblem: a fanged skull and cutlasses | 525 / 606 | Flying Pirates, Flying Dutchman |
-| Sun Pirates          | The flag: a plain sun                           | 540 / 620 | Sun Pirates                     |
+| Sun Pirates          | The flag: a disc in a ring of hooked flames     | 540 / 620 | Sun Pirates                     |
 
 - **Caribou Pirates**, a B: few would name the crew by the cross. Their flag, a
   thin skull with Caribou's hair, has no date. The cut of the cross and of the
@@ -272,22 +278,22 @@ picture yet: that is due before the pages open (#2008).
 - **New Fish-Man Pirates**, a B: the animal is clear, the crew less. Their flag
   has no date either. Chapter 607 has the giraffe; the page of episode 527 has
   only "one of the sea-beasts", so an anime reader may not see a giraffe there.
-  It is the first drawing to compare with pictures. The pages give no more, so
-  its pose, patches, horns, mane with its ticks, nostril and the five bubbles
-  round it are a choice.
+  The pages give no more, so its pose, patches, horns, mane with its ticks,
+  nostril and the five bubbles round it are a choice.
 - **Ryugu Kingdom**, a B: at tile size the fish reads as an animal that carries
   a small house. The pages give a large oarfish, a carriage built into it and
   oars sticking out. The crest on its head, the fin along its back, the
   carriage's roof, posts and windows, and the number of oars are a choice.
-- **Flying Pirates**, a B until it is compared with the picture. The ship has no
-  bubble round it: only the deck where Decken sits is coated. The ship is
-  already his own drawing, so this is the emblem on its top sail and figurehead.
-  The pages give the oval skull, the sharp teeth, the missing jaw and the two
-  cutlasses with their blades down. The shape of the eye sockets, the nose and
-  the hilts and the number of teeth are a choice. The date is the ship's first.
-- **Sun Pirates**, a B: a plain flag. The pages give a red sun. The number and
-  length of the rays, the pole and the folds of the cloth are a choice. Nothing
-  shows the brand the mark covers.
+- **Flying Pirates**, a B. The ship has no bubble round it: only the deck where
+  Decken sits is coated. The ship is already his own drawing, so this is the
+  emblem on its top sail and figurehead. The pages give the oval skull, the
+  sharp teeth, the missing jaw and the two cutlasses with their blades down. The
+  shape of the eye sockets, the nose and the hilts and the number of teeth are a
+  choice. The date is the ship's first.
+- **Sun Pirates**, a B: the picture shows a solid disc inside a thin ring, with
+  about ten flames round it that lean and hook, some large and some small. The
+  disc is hatched, as no drawing here is filled; the pole and the folds of the
+  cloth are a choice. Nothing shows the brand the mark covers.
 
 ## Unverified
 
@@ -295,4 +301,3 @@ picture yet: that is due before the pages open (#2008).
 - That episode 532, or any other, says "Flying Pirates" aloud.
 - That chapter 899 or episode 874 calls Jinbe the former captain in so many
   words.
-- Every picture: the flags, the cross, the sea monster and the gondola.

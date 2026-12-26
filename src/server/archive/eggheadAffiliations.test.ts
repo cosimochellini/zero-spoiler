@@ -6,6 +6,7 @@ import {
   correctionIn,
   type Hidden,
   hiddenCases,
+  italianTexts,
   lineAt,
   lineCases,
   linesOf,
@@ -95,24 +96,6 @@ const TIMELINES: LineTimeline[] = [
         1096,
         'Ex membro della Flotta dei Sette; schiavo dei Nobili Mondiali, liberato; nato nel Regno di Sorbet, poi suo re; un tempo ufficiale dell’Armata Rivoluzionaria',
         'Former Warlord; slave of the World Nobles, freed; born in the Sorbet Kingdom, later its king; once a Revolutionary Army officer',
-      ],
-    ],
-  ],
-  [
-    'vinsmoke-judge',
-    'affiliation',
-    [
-      [
-        793,
-        837,
-        'Regno di Germa, re; Germa 66, comandante',
-        'Germa Kingdom, king; Germa 66, commander',
-      ],
-      [
-        null,
-        1078,
-        'Regno di Germa, re; Germa 66, comandante; NEO MADS, fondatore',
-        'Germa Kingdom, king; Germa 66, commander; NEO MADS, founder',
       ],
     ],
   ],
@@ -916,7 +899,7 @@ describe('the affiliations and roles of the characters Egghead’s groups touch'
   })
 
   it('call no Knight of God by the older Italian name', () => {
-    expect(JSON.stringify(archive)).not.toMatch(/cavalier[eia] di dio/iu)
+    expect(italianTexts()).not.toMatch(/cavalier[eia] di dio/iu)
   })
 
   it.each(SUMMARIES)('say what %s is', (id, italian, english) => {

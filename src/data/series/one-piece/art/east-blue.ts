@@ -657,28 +657,6 @@ const LOGUETOWN_DECK: Stroke[] = [
 ]
 
 export const eastBlueArt = {
-  // Luffy's dinghy setting out, seen in 3/4 from off the bow: the near and far
-  // gunwales with the inside of the far side and a thwart, a plank along the
-  // near side and the hull hatched where it turns under, the mast and boom, and
-  // the one sail. A low island sits on the horizon behind. He sails away alone
-  // in it in chapter 1 and leaves in a dinghy again in episode 1.
-  'east-blue': [
-    { d: 'M30 124 Q78 140 134 112 M34 118 Q86 108 134 112 M30 124 L34 118' },
-    { d: 'M30 124 L36 144 Q84 156 122 132 L134 112' },
-    { d: 'M38 122 Q86 114 128 115 M88 136 L92 113', role: 'soft' },
-    { d: 'M33 134 Q82 148 128 122', role: 'soft' },
-    { d: 'M40 142 l6 -10 M50 145 l6 -11 M60 147 l6 -11', role: 'ambient' },
-    { d: 'M76 128 V36 M76 108 L118 104' },
-    { d: 'M78 38 Q110 64 116 102 L78 106 Z', role: 'accent' },
-    { d: 'M80 60 Q96 72 100 104', role: 'soft' },
-    {
-      d: 'M2 112 C14 110 22 96 34 97 C46 98 50 108 62 112 M2 112 H62 M120 112 H158',
-      role: 'ambient',
-    },
-    { d: 'M12 150 Q22 144 32 148 M122 140 Q134 134 148 140', role: 'ambient' },
-    ...SEA.slice(1),
-  ],
-
   // The drifting barrel (episode 1, chapter 2), caught in a breaking swell.
   'romance-dawn': [
     ...moved(

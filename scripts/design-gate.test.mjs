@@ -119,7 +119,7 @@ describe('the pages the design gate scans', () => {
       saga: {
         ...SAMPLES.saga,
         indexes: ['filler'],
-        pages: ['places/regions/north'],
+        pages: ['places/regions/south?ep=60', 'places/regions/north'],
       },
     }
     const { bookmarked, landing } = pagesOf(sitemapOf(SAGA), samples, 'en')
@@ -129,6 +129,11 @@ describe('the pages the design gate scans', () => {
       slug: 'saga',
       locale: 'en',
       ep: 40,
+    })
+    // A page may ask for a bookmark of its own.
+    expect(bookmarked.at(-2)).toMatchObject({
+      path: '/saga/en/places/regions/south',
+      ep: 60,
     })
     expect(landing).not.toContain('/saga/en/places/regions/north')
   })

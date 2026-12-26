@@ -63,6 +63,12 @@ export const TITLES = {
     // The Elbaph saga's (#2019). The royal family has no page of its own: the
     // prince's dates it.
     'elbaph-royal-family': 'Loki',
+    // The Whole Cake Island saga's (#2420). The Emperors of the Underworld have
+    // no page of their own: the Underworld's describes them.
+    'inuarashi-musketeers': 'Inuarashi Musketeer Squad',
+    'sheeps-house': "Sheep's House",
+    'underworld-emperors': 'Underworld',
+    'whale-forest-guardians': 'Guardians',
   },
   'hunter-x-hunter': {
     'beans': 'Mamen Beans',
@@ -326,6 +332,11 @@ export const CHAPTER_LATE = {
   'sorbet-kingdom': 908,
   'ssg': 957,
   'cp8': 1068,
+  // #2420: chapter 584 (episode 496) names the kingdom and chapter 815
+  // (episode 765) the army; the wiki dates the first sight of each, chapters
+  // 585 and 825.
+  'goa-kingdom': 584,
+  'germa-66': 815,
 }
 
 /**
@@ -354,6 +365,9 @@ export const EPISODE_KEPT = {
   // #2018: Kuma is its former king, a slave at Mary Geoise, in episode 888
   // (chapter 908); the wiki dates the first sight of the country, episode 1129.
   'sorbet-kingdom': 888,
+  // #2420: Pekoms tells of the army in episode 765 (chapter 815); the wiki
+  // dates the first sight of it, episode 783.
+  'germa-66': 765,
   // Momonga's men recall the stories about the crew in episode 410 (chapter
   // 516); the wiki dates the first sight of it, episode 415.
   'kuja-pirates': 410,

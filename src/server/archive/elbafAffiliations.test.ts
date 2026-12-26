@@ -8,12 +8,15 @@ import {
   END,
   type Hidden,
   hiddenCases,
+  italianTexts,
   lineAt,
   lineCases,
   linesOf,
   type LineTimeline,
-  pageText,
   textsOf,
+  type Untold,
+  untoldCases,
+  whoSays,
 } from '~/test/affiliationLines'
 import {
   coveredOn,
@@ -204,6 +207,12 @@ const TIMELINES: LineTimeline[] = [
         'Straw Hat Grand Fleet, with four other giants',
       ],
       [
+        752,
+        803,
+        'Grande Flotta di Cappello di Paglia, con altri quattro giganti; un tempo mercenario della Bagy’s Delivery',
+        'Straw Hat Grand Fleet, with four other giants; once a mercenary of Buggy’s Delivery',
+      ],
+      [
         null,
         896,
         'Nuovi Pirati Giganti Guerrieri, capitano; Grande Flotta di Cappello di Paglia',
@@ -260,30 +269,6 @@ const TIMELINES: LineTimeline[] = [
     ],
   ],
   [
-    'charlotte-linlin',
-    'affiliation',
-    [
-      [
-        786,
-        831,
-        'Pirati di Big Mom, capitano; Imperatore',
-        'Big Mom Pirates, captain; Emperor',
-      ],
-      [
-        958,
-        957,
-        'Pirati di Big Mom, capitano; Imperatore; un tempo dei Pirati Rocks',
-        'Big Mom Pirates, captain; Emperor; once of the Rocks Pirates',
-      ],
-      [
-        1080,
-        1053,
-        'Pirati di Big Mom, capitano; caduta a Wano; un tempo dei Pirati Rocks',
-        'Big Mom Pirates, captain; fell at Wano; once of the Rocks Pirates',
-      ],
-    ],
-  ],
-  [
     'streusen',
     'affiliation',
     [
@@ -303,14 +288,14 @@ const TIMELINES: LineTimeline[] = [
       [
         null,
         901,
-        'Nuovi Pirati Giganti Guerrieri, medico; Grande Flotta di Cappello di Paglia',
-        'New Giant Warrior Pirates, doctor; Straw Hat Grand Fleet',
+        'Nuovi Pirati Giganti Guerrieri, medico; Grande Flotta di Cappello di Paglia; un tempo mercenaria della Bagy’s Delivery',
+        'New Giant Warrior Pirates, doctor; Straw Hat Grand Fleet; once a mercenary of Buggy’s Delivery',
       ],
       [
         1161,
         null,
-        'Nuovi Pirati Giganti Guerrieri, medico; Grande Flotta di Cappello di Paglia',
-        'New Giant Warrior Pirates, doctor; Straw Hat Grand Fleet',
+        'Nuovi Pirati Giganti Guerrieri, medico; Grande Flotta di Cappello di Paglia; un tempo mercenaria della Bagy’s Delivery',
+        'New Giant Warrior Pirates, doctor; Straw Hat Grand Fleet; once a mercenary of Buggy’s Delivery',
       ],
     ],
   ],
@@ -323,30 +308,6 @@ const TIMELINES: LineTimeline[] = [
         866,
         'Erbaf, anziano; un tempo uno dei due capitani dei Pirati Giganti Guerrieri',
         'Elbaph, elder; once co-captain of the Giant Warrior Pirates',
-      ],
-    ],
-  ],
-  [
-    'bakkin',
-    'affiliation',
-    [
-      [
-        752,
-        802,
-        'Al seguito del figlio, Edward Weeble',
-        'At the side of her son, Edward Weevil',
-      ],
-      [
-        890,
-        909,
-        'Al seguito del figlio; un tempo piratessa, sulla stessa nave di Barbabianca',
-        'At her son’s side; once a pirate, on the same ship as Whitebeard',
-      ],
-      [
-        1105,
-        1073,
-        'Al seguito del figlio; un tempo dei Pirati Rocks, sulla stessa nave di Barbabianca',
-        'At her son’s side; once of the Rocks Pirates, on the same ship as Whitebeard',
       ],
     ],
   ],
@@ -400,8 +361,8 @@ const TIMELINES: LineTimeline[] = [
       [
         1159,
         1129,
-        'Nuovi Pirati Giganti Guerrieri, navigatore; Grande Flotta di Cappello di Paglia',
-        'New Giant Warrior Pirates, navigator; Straw Hat Grand Fleet',
+        'Nuovi Pirati Giganti Guerrieri, navigatore; Grande Flotta di Cappello di Paglia; un tempo mercenario della Bagy’s Delivery',
+        'New Giant Warrior Pirates, navigator; Straw Hat Grand Fleet; once a mercenary of Buggy’s Delivery',
       ],
     ],
   ],
@@ -424,8 +385,8 @@ const TIMELINES: LineTimeline[] = [
       [
         1161,
         1131,
-        'Nuovi Pirati Giganti Guerrieri, cuoco; Grande Flotta di Cappello di Paglia',
-        'New Giant Warrior Pirates, cook; Straw Hat Grand Fleet',
+        'Nuovi Pirati Giganti Guerrieri, cuoco; Grande Flotta di Cappello di Paglia; un tempo mercenario della Bagy’s Delivery',
+        'New Giant Warrior Pirates, cook; Straw Hat Grand Fleet; once a mercenary of Buggy’s Delivery',
       ],
     ],
   ],
@@ -460,8 +421,8 @@ const TIMELINES: LineTimeline[] = [
       [
         1165,
         1135,
-        'Nuovi Pirati Giganti Guerrieri; Grande Flotta di Cappello di Paglia',
-        'New Giant Warrior Pirates; Straw Hat Grand Fleet',
+        'Nuovi Pirati Giganti Guerrieri; Grande Flotta di Cappello di Paglia; un tempo mercenario della Bagy’s Delivery',
+        'New Giant Warrior Pirates; Straw Hat Grand Fleet; once a mercenary of Buggy’s Delivery',
       ],
     ],
   ],
@@ -744,7 +705,7 @@ const SUMMARIES = [
   ],
   [
     'blade',
-    'L’insegnante di matematica della Scuola del Tricheco, il gigante che corre in sala professori ad avvertire che un serpente del Mondo Sotterraneo è arrivato alla scuola.',
+    'L’insegnante di matematica della Scuola del Tricheco, il gigante che corre in sala professori ad avvertire che un serpente degli Inferi è arrivato alla scuola.',
     'The Walrus School’s maths teacher, the giant who runs into the staff room to warn that a serpent from the Underworld has reached the school.',
   ],
 ] as const
@@ -783,7 +744,7 @@ const LOGS = [
   ],
   [
     'blade',
-    'Insegna matematica alla Scuola del Tricheco, insieme agli altri insegnanti che la ciurma conosce tra i rami dell’albero. È lui a dare l’allarme in sala professori: un serpente gigante, che dovrebbe vivere nel Mondo Sotterraneo, sta distruggendo la scuola. I colleghi si chiedono chi proteggerà i bambini mentre si chiamano i capi.',
+    'Insegna matematica alla Scuola del Tricheco, insieme agli altri insegnanti che la ciurma conosce tra i rami dell’albero. È lui a dare l’allarme in sala professori: un serpente gigante, che dovrebbe vivere negli Inferi, sta distruggendo la scuola. I colleghi si chiedono chi proteggerà i bambini mentre si chiamano i capi.',
     'He teaches maths at the Walrus School, alongside the other teachers the crew meets among the tree’s branches. He is the one who raises the alarm in the staff room: a giant serpent that should live in the Underworld is tearing the school apart. His colleagues ask who will protect the children while the chiefs are called.',
   ],
 ] as const
@@ -797,6 +758,15 @@ const CORRECTED = [
   ['scopper-gaban', 'il Braccio Sinistro del Re dei Pirati', 'Mano Sinistra'],
   ['scopper-gaban', 'il Divora Montagne', 'Mangiamontagne'],
   ['jaygarcia-saturn', 'nominano Harald Devota Lama Divina', 'Lama Devota'],
+  // Elbaph's layers, by the Italian anime titles' word and the Italian wiki's.
+  ['sun-world', 'sotto il quale si aprono gli Inferi.', 'Mondo Sotterraneo'],
+  ['sun-world', 'Sotto ci sono gli Inferi, bui e freddi.', 'Mondo Sotterraneo'],
+  ['sun-world', 'sopra c’è il Regno del Paradiso.', 'Mondo del Cielo'],
+  ['gunko', 'un lupo degli Inferi.', 'Mondo Sotterraneo'],
+  ['blade', 'dovrebbe vivere negli Inferi,', 'Mondo Sotterraneo'],
+  ['kiba', 'si dice venga dagli Inferi,', 'Mondo Sotterraneo'],
+  ['loki', 'Negli Inferi [[monkey-d-luffy|Rufy]]', 'Mondo Sotterraneo'],
+  ['nico-robin', 'lasciata cadere negli Inferi.', 'Mondo Sotterraneo'],
 ] as const
 
 /** Words neither language of a text may use again. */
@@ -822,7 +792,7 @@ const ALBUM: {
 }[] = [
   {
     fruit: 'soul-soul-fruit',
-    keeps: ['big-mom-pirates', 'independent'],
+    keeps: ['big-mom-pirates', 'charlotte-family', 'sheeps-house'],
     gains: 'rocks-pirates',
     chapter: 1156,
     closes: 1165,
@@ -911,18 +881,8 @@ const HIDDEN: Hidden[] = [
 
 const ROYALS = ['loki', 'harald', 'hajrudin', 'jarul']
 
-/**
- * What nobody's page may hint at one step below its scene: facts, summary,
- * log, stories and relationship cards, in both languages. Someone's page must
- * say it at the gate, or the words are the wrong ones.
- */
-const UNTOLD: {
-  chapter: number
-  episode: null | number
-  on: string[]
-  said: RegExp
-  what: string
-}[] = [
+/** What nobody's page may hint at one step below its scene. */
+const UNTOLD: Untold[] = [
   {
     what: 'the twins',
     on: ['shanks', 'figarland-shamrock', 'figarland-garling'],
@@ -995,13 +955,6 @@ const UNTOLD: {
   },
 ]
 
-const UNTOLD_CASES = UNTOLD.flatMap(({ chapter, episode, ...row }) => [
-  ...(episode === null ?
-    []
-  : [{ ...row, gate: episode, unit: 'episode' as const }]),
-  { ...row, gate: chapter, unit: 'chapter' as const },
-])
-
 describe('the affiliations and roles of the characters Elbaph’s groups touch', () => {
   it.each(lineCases(TIMELINES))(
     'tell the $field of $id from $unit $gate to $until, not before',
@@ -1016,9 +969,9 @@ describe('the affiliations and roles of the characters Elbaph’s groups touch',
     expect(correctionIn(textsOf(id), said, gone)).toStrictEqual(CORRECT)
   })
 
-  it('call the school, the Blade and Gaban by the Italian names alone', () => {
-    expect(JSON.stringify(archive)).not.toMatch(
-      /Scuola Walrus|Lam[ae] Devot|Mangiamontagne|Mano Sinistra del Re|Pirati Guerrieri Giganti/iu,
+  it('call the school, the Blade, Gaban and the layers by the Italian names alone', () => {
+    expect(italianTexts()).not.toMatch(
+      /Scuola Walrus|Lam[ae] Devot|Mangiamontagne|Mano Sinistra del Re|Pirati Guerrieri Giganti|Mondo Sotterraneo|Mondo del Cielo/iu,
     )
   })
 
@@ -1064,14 +1017,11 @@ describe('the affiliations and roles of the characters Elbaph’s groups touch',
     },
   )
 
-  it.each(UNTOLD_CASES)(
+  it.each(untoldCases(UNTOLD))(
     'hint at $what on no page before $unit $gate',
-    ({ gate, on, said, unit }) => {
-      const saying = (count: number): string[] =>
-        on.filter((id) => said.test(pageText(id, unit, count)))
-
-      expect(saying(gate - 1)).toStrictEqual([])
-      expect(saying(gate)).not.toStrictEqual([])
+    ({ gate, unit, ...untold }) => {
+      expect(whoSays(untold, unit, gate - 1)).toStrictEqual([])
+      expect(whoSays(untold, unit, gate)).not.toStrictEqual([])
     },
   )
 

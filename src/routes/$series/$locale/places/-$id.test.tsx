@@ -319,8 +319,11 @@ describe('a place on the map', () => {
     })
     const names = container.querySelectorAll('[data-chart-name]')
 
-    // The page's own stop claims its room first.
+    // The page's own stop claims its room first. Unmeasured, the map holds a
+    // layout for the usual text and one for large text.
     expect([...names].map((name) => name.textContent)).toStrictEqual([
+      'Baratie',
+      'Orange Town',
       'Baratie',
       'Orange Town',
     ])
@@ -565,9 +568,11 @@ describe('a Game of Thrones place on the map', () => {
         series: GAME_OF_THRONES_SERIES,
       },
     )
+    // Once for the usual text and once for large text.
     const written = container.querySelectorAll('[data-chart-name]')
 
     expect([...written].map((name) => name.textContent)).toStrictEqual([
+      'Winterfell',
       'Winterfell',
     ])
   })

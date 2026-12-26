@@ -6,7 +6,8 @@ Valley flashback brings back. It follows
 [the first inventory](one-piece-factions.md), whose rules hold here. Read
 through the One Piece MediaWiki API at the revisions linked below, on
 2026-12-26. No manga page, anime frame, subtitle or transcript was viewed, and
-no picture of the wiki: a synopsis seldom gives the exact words.
+no picture of the wiki but beside the drawings (below): a synopsis seldom gives
+the exact words.
 
 The manga is read to chapter 1172, as in the first inventories. The anime stops
 at episode 1180, which adapts chapter 1150, so what chapters 1151 to 1172 tell
@@ -26,7 +27,7 @@ is for chapter readers alone.
 - The ties the flashback shows from inside open and close at two chapters, and
   every line reads as past throughout.
 - The Italian names of the wiki for the school, the Blade, Gaban's epithet and
-  his place beside Roger. The Italian name of the Underworld is #2447.
+  his place beside Roger. The Underworld is "Inferi" in Italian (#2447).
 - The Shepherd, Rimoshifu and Manmayer families are not filed.
 - Miss Buckin's tie to the Rocks Pirates is told here; the rest is #2420.
 
@@ -277,25 +278,21 @@ other member joins after their own record opens.
 - **Loki among the Knights**: he refuses
   ([Chapter 1136](https://onepiece.fandom.com/index.php?oldid=2122799)).
 
-### Before the pages open (#2008)
+### Settled before the pages open (#2008)
 
-- Shanks among the Knights: he leaves as he is about to become one. Not ready.
-- Kiba, Jarul and Jorul in the Giant Warrior Pirates, Saul in the Marines:
-  former when told. Not ready.
-- Nyon in the Kuja Pirates: captain and out in one chapter.
-- The flashback's windows for episode readers, once the anime tells chapters
-  1155 to 1168.
-- Lili in the Nefertari family and Alabasta: still `missing` at chapter 1172.
-- York as a World Noble: promised, not told by chapter 1172.
-- A chapter reader at 1137 has met Shamrock while his family is under fog.
-- Gaban's status in the manga, against his card of chapter 1152: the ruling
-  above holds until #644.
-- The royal family's emblem of
-  [Chapter 1153](https://onepiece.fandom.com/index.php?oldid=2116132), a helmet
-  over two crossed axes, waits for the anime by the drawing rule: #2449.
-- The four drawings, below. File names on the wiki to compare them with: "Walrus
-  School Infobox.png", "Elbaph Royal Emblem.png", "Figarland Family
-  Infobox.png", "Davy Family Infobox.png".
+- **Kiba, Jarul and Jorul** in the Giant Warrior Pirates, **Saul** in the
+  Marines, **Nyon** in the Kuja Pirates: former members,
+  [in the list](one-piece-factions.md#who-had-already-left-2008).
+- **Shanks** among the Knights, left out: he leaves as he is about to become
+  one.
+- **The flashback's windows for episode readers** wait for the anime to tell
+  chapters 1155 to 1168.
+- **Lili** and **York**: as in
+  [the Egghead saga](one-piece-factions-egghead.md).
+- **Shamrock** at chapter 1137, met while his family is still under fog, stays:
+  the family is named one chapter later.
+- **Gaban's status** in the manga is #644, and the royal family's emblem of
+  [Chapter 1153](https://onepiece.fandom.com/index.php?oldid=2116132) is #2449.
 
 ## Texts changed
 
@@ -376,10 +373,12 @@ own have one now, at the value they were read with.
 
 ## Drawings
 
-In `src/data/series/one-piece/art/elbaf.factions.ts`, from the wiki's text
-alone; no picture was looked at or copied. All are graded B: true to the text
-and apart from one another and from their members' own drawings, but never
-compared with a picture. That is due before #2008.
+In `src/data/series/one-piece/art/elbaf.factions.ts`, from the wiki's text; no
+picture was copied. All are graded B: true to the text and apart from one
+another and from their members' own drawings.
+
+Compared with the wiki's picture by the orchestrator on 2026-12-26, for every
+drawing the wiki has a picture of: they hold.
 
 | Faction             | Gate        | Object                                      | Stated by                                                                                          | The author's                                   |
 | ------------------- | ----------- | ------------------------------------------- | -------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
@@ -400,4 +399,3 @@ compared with a picture. That is due before #2008.
   [Episode 1172](https://onepiece.fandom.com/index.php?oldid=2131209): neither
   synopsis says it. Her page and his summary, live before this, do.
 - What the Italian dub says for every name above.
-- The four drawings: none was compared with a picture.

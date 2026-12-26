@@ -9,6 +9,7 @@ import { SUMMIT_WAR_GROUPS } from './summit-war.factions'
 import { THRILLER_BARK_GROUPS } from './thriller-bark.factions'
 import { WANO_GROUPS } from './wano.factions'
 import { WATER_SEVEN_GROUPS } from './water-seven.factions'
+import { WHOLE_CAKE_GROUPS } from './whole-cake.factions'
 
 /**
  * One Piece's factions (#2006): one record per group of
@@ -18,7 +19,7 @@ import { WATER_SEVEN_GROUPS } from './water-seven.factions'
  * affiliation entries, or hold a seat. The scenes behind every gate, the
  * gates in doubt and the members left out are in
  * `docs/content-provenance/one-piece-factions.md`. The groups a saga's own
- * characters add are in its `<saga>.factions` (#2009 to #2019).
+ * characters add are in its `<saga>.factions` (#2009 to #2019, #2420).
  */
 
 /** Named in the East Blue. */
@@ -283,6 +284,7 @@ export const SUMMIT_WAR_FACTIONS: OnePieceEntity[] = [
     visual: { art: 'kuja-pirates', tint: 'pink' },
   },
   ...EAST_BLUE_GROUPS.summitWar,
+  ...WHOLE_CAKE_GROUPS.summitWar,
   ...SUMMIT_WAR_GROUPS,
 ]
 
@@ -423,6 +425,7 @@ export const WHOLE_CAKE_FACTIONS: OnePieceEntity[] = [
   },
   ...EAST_BLUE_GROUPS.wholeCake,
   ...EGGHEAD_GROUPS.wholeCake,
+  ...WHOLE_CAKE_GROUPS.wholeCake,
 ]
 
 /** Named in Wano Country. */

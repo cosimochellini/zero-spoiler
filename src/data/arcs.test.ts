@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 
 import { ONE_PIECE_SERIES } from '~/lib/progress/series'
-import type { Source } from '~/lib/progress/spoiler'
+import { type Source, thresholdIn } from '~/lib/progress/spoiler'
 import { LOADED_SERIES } from '~/test/series'
 
 import {
@@ -179,6 +179,13 @@ describe.each(LOADED_SERIES)('$slug’s arc table', ({ archive }) => {
     // as its pages do, so the three records of episode 41 that earlier
     // modules file are under season 5 on both (#2065).
     expect(idsIn(wrong)).toStrictEqual([])
+  })
+
+  it.each(UNITS)('starts no two arcs at the same %s', (unit) => {
+    const told = arcTableOf(archiveIn(archive, unit)).route[unit]
+    const starts = new Set(told.map((entry) => thresholdIn(entry, unit)))
+
+    expect(starts.size).toBe(told.length)
   })
 
   it('orders the arcs both units tell the same way in both', () => {

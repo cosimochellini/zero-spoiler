@@ -37,12 +37,16 @@ import { pageReader, type Reader, readerFor } from './reader.server'
 const UNITS: Source[] = ['episode', 'chapter']
 
 /** The reader at the point an episode tells, in either medium. */
-function readerAt(unit: Source, episode: number): Reader {
+function readerAt(
+  unit: Source,
+  episode: number,
+  archive: SeriesArchive = ARCHIVE,
+): Reader {
   const bookmark: Bookmark =
     unit === 'chapter' ?
       { mode: 'chapter', chapter: chapterOf(episode) }
     : { mode: 'episode', episode }
-  return readerFor(ARCHIVE, bookmark, 'en')
+  return readerFor(archive, bookmark, 'en')
 }
 
 /** The ids behind the handles of covered records. */
@@ -117,6 +121,17 @@ const PINS: Record<string, Pins> = {
     [41, 'current'],
   ],
   exile: [[10, 'absent']],
+  elder: [
+    [10, 'absent'],
+    [46, 'former'],
+  ],
+  legend: [[10, 'absent']],
+  veteran: [
+    [10, 'absent'],
+    [47, 'former'],
+    [51, 'current'],
+    [55, 'former'],
+  ],
 }
 
 /** Those the manga tells otherwise. */
@@ -136,6 +151,10 @@ const MANGA_PINS: Record<string, Pins> = {
   exile: [
     [10, 'covered'],
     [37, 'current'],
+  ],
+  legend: [
+    [10, 'absent'],
+    [46, 'former'],
   ],
 }
 
@@ -167,6 +186,15 @@ function troupeToldIn(
   }
 }
 
+/** Whether the one told to have left is a current member, and a former one. */
+function veteranIn(r: Reader): [current: boolean, former: boolean] {
+  const { current, former } = factionMembers(TROUPE, r)
+  return [
+    current.some(({ id }) => id === 'veteran'),
+    former.some(({ id }) => id === 'veteran'),
+  ]
+}
+
 describe('the members of a faction', () => {
   it('pins every character of the fixture', () => {
     expect(ARCHIVE.characters.map(({ id }) => id)).toStrictEqual(
@@ -193,6 +221,23 @@ describe('the members of a faction', () => {
       })
     }
   })
+
+  it.each(UNITS)(
+    'are current again by a seat alone, for one told to have left (%s)',
+    (unit) => {
+      const seated = withOneSeat('veteran', 49)
+      const standing = [48, 49, 55].map((episode) =>
+        veteranIn(readerAt(unit, episode, seated)),
+      )
+
+      expect(standing).toStrictEqual([
+        [false, true],
+        [true, false],
+        // The tag of 51 ends here; the seat does not.
+        [true, false],
+      ])
+    },
+  )
 
   it.each(UNITS)('name no character not reached yet (%s)', (unit) => {
     for (const point of POINTS) {
@@ -288,7 +333,8 @@ const factionsOf = ({ entities }: SeriesArchive): Entity[] =>
 
 /**
  * The factions that cover each character for one reader: the id behind each
- * tile's handle, and the pages it is on.
+ * tile's handle, and the factions it is under. Their members and not their
+ * pages, which send no covered one alone (#2008).
  */
 function pagesCovering(
   archive: SeriesArchive,
@@ -297,7 +343,11 @@ function pagesCovering(
   const pages = new Map<string | undefined, string[]>()
   for (const { id } of factionsOf(archive)) {
     const r = pageReader(archive, bookmark, { id, locale: 'en' })
-    const { covered = [] } = factionBands(id, r) ?? {}
+    const faction = r.archive.getEntity(id)
+    const covered =
+      faction !== undefined && r.sees(faction) ?
+        factionMembers(faction, r).covered
+      : []
     for (const held of liftedIds(covered, r)) {
       pages.set(held, [...(pages.get(held) ?? []), id])
     }
@@ -571,10 +621,42 @@ describe('a faction’s page', () => {
     })
   })
 
+  // One threshold under a faction's name dates its next member (#2008).
+  it.each(UNITS)(
+    'sends two covered members or more, and never one, whoever else is listed (%s)',
+    (unit) => {
+      const sentWith = (members: Record<string, number>): unknown => {
+        const r = readerAt(unit, 42, familyOf(members))
+        const bands = factionBands(FAMILY.id, r)
+        return {
+          covered: liftedIds(bands?.covered ?? [], r),
+          current: bands?.current.map(({ id }) => id),
+        }
+      }
+
+      expect(sentWith({ joiner: 45, leaver: 46 })).toStrictEqual({
+        covered: ['joiner', 'leaver'],
+        current: [],
+      })
+      expect(sentWith({ joiner: 41, leaver: 46, captain: 47 })).toStrictEqual({
+        covered: ['leaver', 'captain'],
+        current: ['joiner'],
+      })
+      expect(sentWith({ joiner: 41, leaver: 46 })).toStrictEqual({
+        covered: [],
+        current: ['joiner'],
+      })
+      expect(sentWith({ joiner: 45 })).toStrictEqual({
+        covered: [],
+        current: [],
+      })
+    },
+  )
+
   it.each(UNITS)(
     'links the ranks page once it lists the faction (%s)',
     (unit) => {
-      const archive = heirsSeat()
+      const archive = withOneSeat('heir', 10)
       const ranksAt = (point: number): boolean | undefined =>
         factionBands(
           TROUPE.id,
@@ -659,6 +741,34 @@ const charactersIn = (source: Source): string[] =>
     .filter((entity) => (entity.source ?? source) === source)
     .map(({ id }) => id)
 
+/** The fixture with only these characters, in the family from their gates. */
+function familyOf(members: Record<string, number>): SeriesArchive {
+  return {
+    ...ARCHIVE,
+    characters: ARCHIVE.characters.flatMap((entity) => {
+      const at = members[entity.id]
+      return at === undefined ?
+          []
+        : { ...entity, revealedAtChapter: chapterOf(at), revealedAtEpisode: at }
+    }),
+    dossierOf: ({ id }) => {
+      const at = members[id] ?? 0
+      return {
+        affiliation: [
+          {
+            chapter: chapterOf(at),
+            episode: at,
+            factions: [FAMILY.id],
+            value: { en: 'A line.', it: 'Una riga.' },
+          },
+        ],
+        log: { en: 'A log.', it: 'Un diario.' },
+        role: { en: 'Fighter', it: 'Combattente' },
+      }
+    },
+  }
+}
+
 /** An archive whose characters are all met at 10, all in the troupe. */
 function crowded(archive: SeriesArchive): SeriesArchive {
   return {
@@ -683,8 +793,8 @@ function crowded(archive: SeriesArchive): SeriesArchive {
   }
 }
 
-/** The fixture with one seat in all: its holder, told at 10, is met at 33. */
-function heirsSeat(): SeriesArchive {
+/** The fixture with one seat in all, told at 10, and who holds it from when. */
+function withOneSeat(value: string, episode: number): SeriesArchive {
   const body = ARCHIVE.features.power?.bodies[0]
   const told = body?.seats[0]?.told
   if (body === undefined || told === undefined) {
@@ -702,7 +812,7 @@ function heirsSeat(): SeriesArchive {
               {
                 told,
                 title: { en: 'Test Head', it: 'Capo di prova' },
-                holders: [{ chapter: 20, episode: 10, value: 'heir' }],
+                holders: [{ chapter: chapterOf(episode), episode, value }],
               },
             ],
           },

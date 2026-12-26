@@ -5,7 +5,8 @@ the saga's 41 characters read against every faction filed. It follows
 [the first inventory](one-piece-factions.md), whose rules hold here. Read
 through the One Piece MediaWiki API at the revisions linked below, on
 2026-12-26. No manga page, anime frame, subtitle or transcript was viewed, and
-no picture of the wiki: a synopsis seldom gives the exact words.
+no picture of the wiki but beside the drawings (below): a synopsis seldom gives
+the exact words.
 
 ## Decisions (orchestrator, 2026-12-26)
 
@@ -39,14 +40,15 @@ no picture of the wiki: a synopsis seldom gives the exact words.
 | Cipher Pol 8          |    1108 |    1068 | Lucci tells of its lost ship.                                       | [Chapter 1068](https://onepiece.fandom.com/index.php?oldid=2101271), [Episode 1108](https://onepiece.fandom.com/index.php?oldid=2011888), [CP8](https://onepiece.fandom.com/index.php?oldid=2114123)          |
 | NEO MADS              |       — |    1078 | The cover: its formation.                                           | [Chapter 1078](https://onepiece.fandom.com/index.php?oldid=2099464), [NEO MADS](https://onepiece.fandom.com/index.php?oldid=2127705)                                                                          |
 
-- **Special Science Group.** An open doubt for the anime: the group's page cites
-  episode 958 for the name, and the synopsis of neither 957 nor 958 has it
+- **Special Science Group.** The group's page cites episode 958 for its first
+  mention, and the synopsis of neither 957 nor 958 has it
   ([Episode 957](https://onepiece.fandom.com/index.php?oldid=2050518),
   [Episode 958](https://onepiece.fandom.com/index.php?oldid=2129156)). Episode
-  1096 is the first whose prose does.
-- **Cipher Pol 8.** An open doubt for the anime: no synopsis of an episode
-  prints the name. The group's page cites episode 1108. Its summary says only
-  that a ship of its agents is lost.
+  1096 is the first whose prose does. The gate waits for it, so the anime's
+  doubt is closed (#2008).
+- **Cipher Pol 8.** A doubt for the anime, closed by #2008: no synopsis of an
+  episode prints the name. The group's page cites episode 1108. Its summary says
+  only that a ship of its agents is lost.
 - **Sorbet Kingdom.** Its summary leaves out the queen dowager at the Reverie.
 
 ### Italian names
@@ -269,26 +271,23 @@ stands on Cipher Pol 8.
 - **Germa, World Economy News Paper**: #2420.
 - **No group**: Lili, Joy Boy, Emet.
 
-### Before the pages open (#2008)
+### Settled before the pages open (#2008)
 
-- Dragon and Ivankov in the Freedom Fighters: for chapter readers the tag could
-  open at 1066 and close at 1097. The anime's prose has the name in episode 1131
-  alone. Kuma and Ginny join and change name at one gate.
-- Vegapunk, Judge, Caesar and Queen in MADS: for chapter readers the tag could
-  open at the cover of 1068 and close at 1077. In the anime only Vegapunk, after
-  his death.
-- Miss Buckin and Stussy in MADS: one is former when told, the other was made
-  there.
-- Lili in the Nefertari family and Alabasta: `missing`, so she would stand among
-  the living. Ready at 1118 / 1084 once her status is `deceased` (#2019).
-- The Rocks Pirates at God Valley, chapter 1096: in
-  [the Elbaph saga](one-piece-factions-elbaf.md) (#2019).
-- York as a World Noble: promised to her, not told by chapter 1125 (#2019).
-- Sentomaru in the SSG: his page has him in the Science Unit
-  ([Sentomaru](https://onepiece.fandom.com/index.php?oldid=2134700)).
-- The five drawings, below. File names on the wiki to compare them with: "SSG
-  Manga Infobox.png", "Sorbet Original Castle.png", "Castle Town.png", "NEO
-  MADS.png".
+- **Dragon** in the Marines, **Miss Buckin**, **Streusen** and **Nyon** in the
+  Rocks Pirates: former members,
+  [in the list](one-piece-factions.md#who-had-already-left-2008).
+- **Freedom Fighters** (Dragon, Ivankov, Kuma, Ginny), left out: no record.
+- **MADS** (Vegapunk, Judge, Caesar, Queen, Miss Buckin, Stussy), left out by
+  #2018.
+- **Sentomaru** in the SSG, left out: his page has him in the Marines' Science
+  Unit, and the group's page does not list him
+  ([Sentomaru](https://onepiece.fandom.com/index.php?oldid=2134700),
+  [SSG](https://onepiece.fandom.com/index.php?oldid=2134712)).
+- **Lili** in the Nefertari family and Alabasta: still `missing` at chapter
+  1172, so she would stand among the living. She waits for a status that is
+  `deceased`.
+- **York** as a World Noble, left out: promised to her, not told by
+  chapter 1172.
 
 ## Texts changed
 
@@ -358,10 +357,14 @@ MADS has a chapter alone, and Sorbet's gate agrees with the pairs around it.
 
 ## Drawings
 
-In `src/data/series/one-piece/art/egghead.factions.ts`, from the wiki's text
-alone; no picture was looked at or copied. All are graded B: true to the text
-and apart from one another and from their members' own drawings, but never
-compared with a picture. That is due before #2008.
+In `src/data/series/one-piece/art/egghead.factions.ts`, from the wiki's text; no
+picture was copied. All are graded B: true to the text and apart from one
+another and from their members' own drawings.
+
+Compared with the wiki's picture by the orchestrator on 2026-12-26, for every
+drawing the wiki has a picture of: they hold. The pictures are "SSG Manga
+Infobox.png" and "Sorbet Original Castle.png"; the English wiki has no "Castle
+Town.png", "MADS.png" or "NEO MADS.png".
 
 | Faction               | Gate        | Object                                            | Stated by                                                                                                                                                                                         | The author's                      |
 | --------------------- | ----------- | ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------- |
@@ -384,4 +387,3 @@ compared with a picture. That is due before #2008.
   Bonney to him and his mother, and does not say who reigns.
 - The satellites' joining: no scene is told.
 - What the Italian dub says for the Knights of God.
-- The five drawings: none was compared with a picture.

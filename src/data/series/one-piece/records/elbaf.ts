@@ -1,4 +1,4 @@
-import { inFleet, reopened } from '~/data/series/one-piece/steps'
+import { inFleet, onceMercenary, reopened } from '~/data/series/one-piece/steps'
 import type { LocalizedText } from '~/data/types'
 
 import { elbafChronicles } from './elbaf.chronicle'
@@ -177,7 +177,7 @@ export const elbaf: OnePieceSaga = {
       revealedAtChapter: 1132,
       name: { it: 'Regno del Sole', en: 'Sun World' },
       summary: {
-        it: 'Il piano di mezzo di Erbaf, in alto sull’albero colossale dell’isola, dove vivono i giganti e sotto il quale si apre il Mondo Sotterraneo.',
+        it: 'Il piano di mezzo di Erbaf, in alto sull’albero colossale dell’isola, dove vivono i giganti e sotto il quale si aprono gli Inferi.',
         en: 'Elbaph’s middle layer, high up the island’s colossal tree, where the giants make their homes and beneath which the Underworld opens.',
       },
       visual: { art: 'sun-world', tint: 'yellow' },
@@ -384,7 +384,7 @@ export const elbaf: OnePieceSaga = {
       revealedAtChapter: 1142,
       name: { it: 'Blade', en: 'Blade' },
       summary: {
-        it: 'L’insegnante di matematica della Scuola del Tricheco, il gigante che corre in sala professori ad avvertire che un serpente del Mondo Sotterraneo è arrivato alla scuola.',
+        it: 'L’insegnante di matematica della Scuola del Tricheco, il gigante che corre in sala professori ad avvertire che un serpente degli Inferi è arrivato alla scuola.',
         en: 'The Walrus School’s maths teacher, the giant who runs into the staff room to warn that a serpent from the Underworld has reached the school.',
       },
       visual: { art: 'blade', tint: 'flamingo' },
@@ -427,7 +427,8 @@ export const elbaf: OnePieceSaga = {
         {
           episode: 1159,
           factions: ['new-giant-warrior-pirates', 'straw-hat-grand-fleet'],
-          value: inFleet(NEW_GIANTS('navigatore', 'navigator')),
+          formerFactions: ['buggys-delivery'],
+          value: onceMercenary(inFleet(NEW_GIANTS('navigatore', 'navigator'))),
         },
       ],
       origin: [
@@ -480,7 +481,8 @@ export const elbaf: OnePieceSaga = {
         {
           episode: 1161,
           factions: ['new-giant-warrior-pirates', 'straw-hat-grand-fleet'],
-          value: inFleet(NEW_GIANTS('cuoco', 'cook')),
+          formerFactions: ['buggys-delivery'],
+          value: onceMercenary(inFleet(NEW_GIANTS('cuoco', 'cook'))),
         },
       ],
       origin: [
@@ -539,10 +541,13 @@ export const elbaf: OnePieceSaga = {
         {
           episode: 1165,
           factions: ['new-giant-warrior-pirates', 'straw-hat-grand-fleet'],
-          value: inFleet({
-            it: 'Nuovi Pirati Giganti Guerrieri',
-            en: 'New Giant Warrior Pirates',
-          }),
+          formerFactions: ['buggys-delivery'],
+          value: onceMercenary(
+            inFleet({
+              it: 'Nuovi Pirati Giganti Guerrieri',
+              en: 'New Giant Warrior Pirates',
+            }),
+          ),
         },
       ],
       origin: [
@@ -608,7 +613,7 @@ export const elbaf: OnePieceSaga = {
       chronicle: elbafChronicles.gunko,
       role: KNIGHT_ROLE,
       log: {
-        it: 'Arriva su Erbaf dentro un cerchio magico, avvolta in un mantello col cappuccio calato sul viso, e mette fuori combattimento due guardie giganti del castello. Con le bende dei suoi vestiti solleva per il collo perfino un lupo del Mondo Sotterraneo. Dice di essere un Cavaliere divino, e di essere venuta a cercare Loki.',
+        it: 'Arriva su Erbaf dentro un cerchio magico, avvolta in un mantello col cappuccio calato sul viso, e mette fuori combattimento due guardie giganti del castello. Con le bende dei suoi vestiti solleva per il collo perfino un lupo degli Inferi. Dice di essere un Cavaliere divino, e di essere venuta a cercare Loki.',
         en: 'She arrives on Elbaph inside a magic circle, wrapped in a cloak with its hood pulled over her face, and puts two giant castle guards out of action. With the bandages of her clothes she hoists even an Underworld wolf by the neck. She says she is a Knight of God, and that she has come looking for Loki.',
       },
       status: [{ episode: 1166, value: 'alive' }],
@@ -754,7 +759,11 @@ export const elbaf: OnePieceSaga = {
         { episode: 1179, chapter: 1149, value: 'presumed-dead' },
       ],
       affiliation: [
-        { episode: 1169, value: GABAN_ONCE_WITH_ROGER },
+        {
+          episode: 1169,
+          formerFactions: ['roger-pirates'],
+          value: GABAN_ONCE_WITH_ROGER,
+        },
         // With Roger from chapter 1156; chapter 1167 moves on past the crew.
         ...reopened(GABAN_ONCE_WITH_ROGER, {
           group: 'roger-pirates',
@@ -831,11 +840,18 @@ export const elbaf: OnePieceSaga = {
       // Episode 1168 shows him asleep at his window. The record waits for 1172 /
       // 1142: his summary, his log and his hammer are all from there.
       status: [{ episode: 1172, chapter: 1142, value: 'alive' }],
-      affiliation: WALRUS_SCHOOL(
-        [1172, 1142],
-        'preside; un tempo dei Pirati Giganti Guerrieri',
-        'principal; once of the Giant Warrior Pirates',
-      ),
+      affiliation: [
+        {
+          episode: 1172,
+          chapter: 1142,
+          factions: ['walrus-school'],
+          formerFactions: ['giant-warrior-pirates'],
+          value: {
+            it: 'Scuola del Tricheco, preside; un tempo dei Pirati Giganti Guerrieri',
+            en: 'Walrus School, principal; once of the Giant Warrior Pirates',
+          },
+        },
+      ],
       origin: [
         { episode: 1172, chapter: 1142, place: 'elbaf-island', value: ELBAF },
       ],
@@ -866,7 +882,7 @@ export const elbaf: OnePieceSaga = {
         en: 'Walrus School maths teacher',
       },
       log: {
-        it: 'Insegna matematica alla Scuola del Tricheco, insieme agli altri insegnanti che la ciurma conosce tra i rami dell’albero. È lui a dare l’allarme in sala professori: un serpente gigante, che dovrebbe vivere nel Mondo Sotterraneo, sta distruggendo la scuola. I colleghi si chiedono chi proteggerà i bambini mentre si chiamano i capi.',
+        it: 'Insegna matematica alla Scuola del Tricheco, insieme agli altri insegnanti che la ciurma conosce tra i rami dell’albero. È lui a dare l’allarme in sala professori: un serpente gigante, che dovrebbe vivere negli Inferi, sta distruggendo la scuola. I colleghi si chiedono chi proteggerà i bambini mentre si chiamano i capi.',
         en: 'He teaches maths at the Walrus School, alongside the other teachers the crew meets among the tree’s branches. He is the one who raises the alarm in the staff room: a giant serpent that should live in the Underworld is tearing the school apart. His colleagues ask who will protect the children while the chiefs are called.',
       },
       status: [{ episode: 1172, chapter: 1142, value: 'alive' }],

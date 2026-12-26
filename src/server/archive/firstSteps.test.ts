@@ -38,9 +38,8 @@ const TOLD_LATER: Record<string, Told[]> = {
     ['baby-5', 692],
     ['momonosuke', 694],
     ['ideo', 799],
-    // In the Musketeers' ranks in the flashback of Jack's attack.
-    ['wanda', 809],
-    ['carrot', 809],
+    // The country is named a chapter after her.
+    ['wanda', 807],
     ['ashura-doji', 924],
     ['yamato', 985],
     // A voice on a call at 1062.

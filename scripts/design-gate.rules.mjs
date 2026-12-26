@@ -14,9 +14,9 @@ const EVERY_SERIES = new Set(['characters', 'places'])
  * @param {string[][]} own Its sitemap paths, split: slug, locale, kind, id.
  * @param {object} sample Its bookmark, the record to open of each kind, the
  *   `indexes` it must also list (kinds with one page and no record) and the
- *   `pages` past the bookmark the sitemap cannot list; empty for a series the
- *   gate has no sample for.
- * @returns {{pages: {path: string, id?: string}[], thin: string[]}} Pages,
+ *   `pages` past the bookmark the sitemap cannot list, `?ep=N` on one that
+ *   needs a bookmark of its own; empty for a series the gate has no sample for.
+ * @returns {{pages: {path: string, id?: string, ep?: number}[], thin: string[]}} Pages,
  *   the home first, a record page with its id; and one line for the series or
  *   each of its kinds scanned with no sample.
  * @throws {Error} When the sitemap lacks a page the sample asks for.
@@ -58,7 +58,10 @@ function seriesPages(slug, own, sample) {
       )
   })
   // Region pages (#1921) are scanned from here; `pagesOf` drops the sitemap's.
-  const more = extra.map((page) => ({ path: `${root}/${page}` }))
+  const more = extra.map((page) => {
+    const [path, at] = page.split('?ep=', 2)
+    return { path: `${root}/${path}`, ...(at && { ep: Number(at) }) }
+  })
   return { pages: [{ path: root }, ...pages, ...more], thin }
 }
 
@@ -117,7 +120,7 @@ export function pagesOf(sitemap, samples, locale) {
     bookmarked.push(
       ...(sample.ep === undefined ?
         []
-      : series.pages.map((page) => ({ ...page, slug, locale, ep: sample.ep }))),
+      : series.pages.map((page) => ({ ep: sample.ep, ...page, slug, locale }))),
     )
   }
   if (landing.length === 0 || bookmarked.length === 0) {

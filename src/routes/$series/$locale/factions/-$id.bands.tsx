@@ -9,10 +9,11 @@ import type { ReactElement } from 'react'
 import { CharacterBand } from '~/components/CountBand'
 import { FogRun } from '~/components/FogRun'
 import { useSeriesT, useT } from '~/i18n/LocaleContext'
-import { useSeriesParams } from '~/lib/progress/BookmarkContext'
+import { useBookmark, useSeriesParams } from '~/lib/progress/BookmarkContext'
 import type { FactionBands as Bands } from '~/lib/view/factions'
 import { powerAnchor } from '~/lib/view/power'
 import { recordStyles } from '~/routes/$series/$locale/-record.styles'
+import { color, leading, text } from '~/styles/tokens.stylex'
 
 /** The faction, and its members as the server split them at the bookmark. */
 export interface FactionBandsProps {
@@ -23,10 +24,15 @@ export interface FactionBandsProps {
 /**
  * The way to the faction's seats on the ranks page, its members, those who no
  * longer are, and one block of fog for the covered ones. A band with no one
- * in it is not drawn, so a faction with no members has its stage alone.
+ * in it is not drawn. With nobody at all, One Piece's page says so to a
+ * reader with a bookmark (#2008). With none the banner has said how far the
+ * page goes, and a series with no such words has its stage alone.
  */
 export function FactionBands({ bands, id }: FactionBandsProps): ReactElement {
   const t = useT()
+  const onePiece = useSeriesT('one-piece')
+  const { bookmark } = useBookmark()
+  const listed = [bands.current, bands.former, bands.covered].flat()
 
   return (
     <>
@@ -46,6 +52,9 @@ export function FactionBands({ bands, id }: FactionBandsProps): ReactElement {
         records={bands.former}
       />
       <FogRun covered={bands.covered} />
+      {onePiece !== undefined && bookmark !== null && listed.length === 0 ?
+        <p {...stylex.props(styles.nobody)}>{onePiece('faction.nobody')}</p>
+      : null}
     </>
   )
 }
@@ -72,3 +81,7 @@ function RanksLink({ id }: RanksLinkProps): ReactElement {
     </p>
   )
 }
+
+const styles = stylex.create({
+  nobody: { color: color.ink2, fontSize: text.base, lineHeight: leading.body },
+})

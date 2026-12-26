@@ -3,7 +3,8 @@
  * and fogged content together, and the record of each kind to open, which has
  * to be open at that bookmark. `indexes` are its kinds with one page and no
  * record, and `pages` further pages to scan with the bookmark, such as a
- * region's page, which the sitemap lists under the places. The sitemap has
+ * region's page, which the sitemap lists under the places, with `?ep=N` for
+ * one that needs a later bookmark. The sitemap has
  * to list every kind named here, so a page type that leaves it fails the
  * gate; add a kind here when a series gains one. A series
  * or a kind that is not listed is still scanned, the series with no bookmark
@@ -17,7 +18,15 @@ export const SAMPLES = {
     fruits: 'gum-gum-fruit',
     // Open at ep 500 with every band and the stories (#2000).
     arcs: 'enies-lobby-arc',
+    // Open at ep 500 with current and former members, and its ranks (#2008).
+    factions: 'warlords',
     indexes: ['filler', 'ranks'],
+    // One open at ep 500 with nobody to list, and the longest list of members,
+    // named at ep 772 (#2008).
+    pages: [
+      'factions/five-elders',
+      'factions/ninja-pirate-mink-samurai-alliance?ep=1000',
+    ],
   },
   'hunter-x-hunter': {
     ep: 75,
