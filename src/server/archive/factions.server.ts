@@ -10,7 +10,11 @@ import type {
 } from '~/lib/view/factions'
 import type { RecordLink } from '~/lib/view/facts'
 import type { SeatLink } from '~/lib/view/power'
-import type { CharacterView, WaypointView } from '~/lib/view/records'
+import type {
+  CharacterView,
+  CoveredRecord,
+  WaypointView,
+} from '~/lib/view/records'
 
 import type { HeadKeys } from './head.server'
 import { powerPage, seatsHeldBy } from './power.server'
@@ -110,7 +114,8 @@ export function factionBands(id: string, r: Reader): FactionBands | undefined {
   if (faction === undefined || !r.sees(faction)) {
     return undefined
   }
-  const { covered, current, former } = factionMembers(faction, r)
+  const members = factionMembers(faction, r)
+  const { current, former } = members
   const demo = atDemoEnd(faction, r)
   const asList = drawnAsList(faction, r)
   const ranks = asList && powerPage(r).bodies.some((body) => body.id === id)
@@ -119,12 +124,26 @@ export function factionBands(id: string, r: Reader): FactionBands | undefined {
     asList ? inlineFirst(list, first) : list
 
   return {
-    covered,
+    covered: coveredBeside(members),
     current: drawn(current, INLINE_MEMBERS),
     former: drawn(former, INLINE_FORMER),
     ...(demo && { demo }),
     ...(ranks && { ranks }),
   }
+}
+
+/**
+ * The covered members a page sends: all of them, but for one alone on it. Its
+ * threshold is among the characters' covered ones already, but as all a page
+ * holds it would tell that somebody of this very faction opens there (#2008).
+ */
+function coveredBeside({
+  covered,
+  current,
+  former,
+}: FactionMembers): CoveredRecord[] {
+  const isAlone = covered.length === 1 && current.length + former.length === 0
+  return isAlone ? [] : covered
 }
 
 /**

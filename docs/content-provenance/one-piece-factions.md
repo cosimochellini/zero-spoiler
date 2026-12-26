@@ -18,7 +18,7 @@ were every group of `src/i18n/dictionaries/one-piece/factions.ts` but
 `independent`. Read through the English One Piece MediaWiki API at the revisions
 linked below, on 2026-12-25. No manga page, anime frame, subtitle or transcript
 was viewed: a synopsis says what is told in a scene, seldom the exact words. The
-pages open in #2008.
+pages opened with #2008.
 
 ## Decisions (orchestrator, 2026-12-25)
 
@@ -27,7 +27,7 @@ pages open in #2008.
   id. The arcs and the places keep theirs. The id is in no address and in no
   stored value.
 - Between two gates in doubt, the later one.
-- `features.factionPages` stays off until #2008.
+- `features.factionPages` stayed off until #2008.
 - No member tag is added here, beyond the steps under "Texts changed": missing
   members and crews are #2009 to #2019.
 - The Kozuki alliance takes the story's own name, and its gate moves back to 772

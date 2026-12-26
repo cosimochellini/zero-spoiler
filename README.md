@@ -48,7 +48,8 @@ site.
   about fifteen groups, such as the Emperors and the Marines. When filler is
   close, the landing page warns you, and the Filler episodes page lists every
   one. Each arc has a page with the characters, places and devil fruits that
-  first appear in it.
+  first appear in it. More than a hundred factions, such as the Straw Hat
+  Pirates, have a page with their current and former members.
 - **Hunter x Hunter**, from the Hunter Exam to Kakin, up to its latest chapter:
   about 330 characters, 120 Nen abilities and 40 places. The abilities page
   groups the Nen abilities by Nen type. The Ranks page shows who holds the ranks

@@ -11,13 +11,17 @@
  */
 export const SAMPLES = {
   'one-piece': {
-    ep: 500,
+    ep: 800,
     characters: 'monkey-d-luffy',
     places: 'water-seven',
     fruits: 'gum-gum-fruit',
-    // Open at ep 500 with every band and the stories (#2000).
+    // Open at ep 800 with every band and the stories (#2000).
     arcs: 'enies-lobby-arc',
+    // Open from ep 772, with a long list of members (#2008).
+    factions: 'ninja-pirate-mink-samurai-alliance',
     indexes: ['filler', 'ranks'],
+    // Open at ep 800 with nobody to list (#2008).
+    pages: ['factions/five-elders'],
   },
   'hunter-x-hunter': {
     ep: 75,

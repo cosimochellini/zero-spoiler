@@ -4,12 +4,14 @@ import { describe, expect, it } from 'vitest'
 
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
+import { ONE_PIECE_SERIES } from '~/lib/progress/series'
 import { factionBands, factionPage } from '~/server/archive/factions.server'
 import { readerFor } from '~/server/archive/reader.server'
 import { FACTION_ARCHIVE, FAMILY, TROUPE } from '~/test/factions'
+import { coveredRecord } from '~/test/fixtures'
 import { ep, renderUnderSeries } from '~/test/providers'
 
-import { FactionBands } from './-$id.bands'
+import { FactionBands, type FactionBandsProps } from './-$id.bands'
 import { FactionStage } from './-$id.stage'
 
 /** A faction's page (#2005) drawn from the fixture, which shows every band. */
@@ -96,6 +98,43 @@ describe('a faction’s page', () => {
           'link',
         )[0],
       ).toHaveAttribute('href', `/hunter-x-hunter/${locale}/characters/joiner`)
+    },
+  )
+
+  it.each([
+    { locale: 'en', nobody: 'No members to show at this point of the story.' },
+    {
+      locale: 'it',
+      nobody: 'Nessun membro da mostrare a questo punto della storia.',
+    },
+  ] as const)(
+    'says a One Piece faction has nobody to list, and only then ($locale)',
+    async ({ locale, nobody }) => {
+      const covered = coveredRecord({ revealedAtEpisode: 310 })
+      const drawBands = async (
+        later: FactionBandsProps['bands']['covered'],
+      ): Promise<ReturnType<typeof renderUnderSeries>> =>
+        renderUnderSeries(
+          <FactionBands
+            bands={{ covered: later, current: [], former: [] }}
+            id="five-elders"
+          />,
+          {
+            bookmark: ep(300),
+            locale,
+            path: `/one-piece/${locale}/factions/five-elders`,
+            series: ONE_PIECE_SERIES,
+          },
+        )
+      const { unmount } = await drawBands([])
+
+      expect(screen.getByText(nobody)).toBeVisible()
+
+      unmount()
+      await drawBands([covered])
+
+      expect(screen.queryByText(nobody)).not.toBeInTheDocument()
+      expect(screen.getByText(FOG[locale])).toBeVisible()
     },
   )
 

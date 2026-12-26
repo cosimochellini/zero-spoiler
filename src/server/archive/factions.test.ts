@@ -449,11 +449,19 @@ describe('the fog of every series’ factions', () => {
     ({ covered, family, tags }) => {
       const archive = recruitedBy(tags, family)
 
+      // The members, not the page: it leaves out one alone (#2008).
       for (const unit of UNITS) {
-        const bookmark = readerAt(unit, 34).bookmark
+        const r = readerAt(unit, 34, archive)
+        const covering = factionsOf(archive).filter(
+          (faction) =>
+            r.sees(faction)
+            && liftedIds(factionMembers(faction, r).covered, r).includes(
+              'recruit',
+            ),
+        )
 
-        expect(pagesCovering(archive, bookmark).get('recruit')).toStrictEqual(
-          covered === undefined ? undefined : [covered],
+        expect(covering.map(({ id }) => id)).toStrictEqual(
+          covered === undefined ? [] : [covered],
         )
       }
     },
@@ -616,6 +624,24 @@ describe('a faction’s page', () => {
     })
   })
 
+  // One threshold as all a page holds says who opens there (#2008).
+  it.each(UNITS)(
+    'covers two later members, one beside an open one, and never one alone (%s)',
+    (unit) => {
+      const coveredWith = (members: Record<string, number>): unknown => {
+        const r = readerAt(unit, 42, familyOf(members))
+        return liftedIds(factionBands(FAMILY.id, r)?.covered ?? [], r)
+      }
+
+      expect(coveredWith({ joiner: 45, leaver: 46 })).toStrictEqual([
+        'joiner',
+        'leaver',
+      ])
+      expect(coveredWith({ joiner: 41, leaver: 46 })).toStrictEqual(['leaver'])
+      expect(coveredWith({ joiner: 45 })).toStrictEqual([])
+    },
+  )
+
   it.each(UNITS)(
     'links the ranks page once it lists the faction (%s)',
     (unit) => {
@@ -703,6 +729,34 @@ const charactersIn = (source: Source): string[] =>
   ARCHIVE.characters
     .filter((entity) => (entity.source ?? source) === source)
     .map(({ id }) => id)
+
+/** The fixture with only these characters, in the family from their gates. */
+function familyOf(members: Record<string, number>): SeriesArchive {
+  return {
+    ...ARCHIVE,
+    characters: ARCHIVE.characters.flatMap((entity) => {
+      const at = members[entity.id]
+      return at === undefined ?
+          []
+        : { ...entity, revealedAtChapter: chapterOf(at), revealedAtEpisode: at }
+    }),
+    dossierOf: ({ id }) => {
+      const at = members[id] ?? 0
+      return {
+        affiliation: [
+          {
+            chapter: chapterOf(at),
+            episode: at,
+            factions: [FAMILY.id],
+            value: { en: 'A line.', it: 'Una riga.' },
+          },
+        ],
+        log: { en: 'A log.', it: 'Un diario.' },
+        role: { en: 'Fighter', it: 'Combattente' },
+      }
+    },
+  }
+}
 
 /** An archive whose characters are all met at 10, all in the troupe. */
 function crowded(archive: SeriesArchive): SeriesArchive {

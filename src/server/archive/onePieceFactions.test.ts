@@ -35,8 +35,9 @@ import { WANO_FACTIONS } from '~/test/wanoFactions'
 import { WATER_SEVEN_FACTIONS } from '~/test/waterSevenFactions'
 import { WHOLE_CAKE_FACTIONS } from '~/test/wholeCakeFactions'
 
-import { factionIndex } from './factions.server'
-import { drawingsFor } from './pages.server'
+import { factionBands, factionIndex } from './factions.server'
+import { characterPage, drawingsFor } from './pages.server'
+import { pageReader } from './reader.server'
 
 /**
  * One Piece's factions and who is in each (#2006), against pins taken from
@@ -557,6 +558,53 @@ describe('the factions of One Piece', () => {
     }
   })
 
+  // Stelly at 883 / 906 and Kyoshiro at 921 / 933 are the only one to come on
+  // their page, which would tell whose they are; CP0 has two (#2008).
+  it.each([
+    { id: 'goa-kingdom', points: [496, 882, 584, 905], covered: 0 },
+    { id: 'kyoshiro-family', points: [920, 920, 927, 932], covered: 0 },
+    { id: 'cp0', points: [635, 745, 705, 800], covered: 2 },
+  ])(
+    'cover $covered on $id while it lists nobody',
+    ({ covered, id, points }) => {
+      const [first = 0, last = 0, ...chapters] = points
+      const bookmarks = [
+        null,
+        ...[first, last].map((at) => bookmarkAt('episode', at)),
+        ...chapters.map((at) => bookmarkAt('chapter', at)),
+      ]
+
+      for (const bookmark of bookmarks) {
+        const reader = pageReader(archive, bookmark, { id, locale: 'en' })
+        const bands = factionBands(id, reader)
+
+        expect(bands).toMatchObject({ current: [], former: [] })
+        expect(bands?.covered).toHaveLength(covered)
+      }
+    },
+  )
+
+  it.each([
+    { id: 'five-elders', unit: 'episode', first: 277, last: 1104 },
+    { id: 'five-elders', unit: 'chapter', first: 395, last: 1072 },
+    { id: 'cp8', unit: 'episode', first: 1108, last: 1134 },
+    { id: 'cp8', unit: 'chapter', first: 1068, last: 1100 },
+    { id: 'mt-atama-thieves', unit: 'chapter', first: 917, last: 923 },
+    { id: 'whale-forest-guardians', unit: 'chapter', first: 805, last: 809 },
+  ])(
+    'list nobody of $id from $unit $first to $last',
+    ({ first, id, last, unit }) => {
+      const bandsAt = (count: number): unknown =>
+        factionBands(id, readerOf(archive, unit, count))
+      const nobody = { covered: [], current: [], former: [] }
+
+      expect(bandsAt(first - 1)).toBeUndefined()
+      expect(bandsAt(first)).toStrictEqual(nobody)
+      expect(bandsAt(last)).toStrictEqual(nobody)
+      expect(bandsAt(last + 1)).not.toMatchObject(nobody)
+    },
+  )
+
   it('are all listed with their members', () => {
     expect(Object.keys(ALL_MEMBERS).toSorted(byString())).toStrictEqual(
       GATES.map(([id]) => id).toSorted(byString()),
@@ -569,5 +617,51 @@ describe('the factions of One Piece', () => {
         countsAt(archive, readerOf(archive, unit, LAST[unit])),
       ).toStrictEqual(pinnedCounts(ALL_MEMBERS, unit))
     }
+  })
+})
+
+/** The factions a character's own page links at a bookmark (#2008). */
+function linksAt(id: string, unit: string, count: number): string[] {
+  const { facts } =
+    characterPage(id, readerOf(archive, unit, count))?.detail ?? {}
+  return facts?.factions?.map((link) => link.id) ?? []
+}
+
+describe('a One Piece character’s links to their factions', () => {
+  const ALLIED = ['kozuki-family', 'ninja-pirate-mink-samurai-alliance']
+  const SWORN = ['kozuki-family', 'nine-red-scabbards']
+  const PIRATE = ['straw-hat-pirates']
+
+  it.each([
+    // The alliance is made at 772 / 820 and over at 1083 / 1056.
+    { id: 'kinemon', unit: 'episode', count: 766, links: [] },
+    { id: 'kinemon', unit: 'episode', count: 767, links: ['kozuki-family'] },
+    { id: 'kinemon', unit: 'episode', count: 771, links: ['kozuki-family'] },
+    { id: 'kinemon', unit: 'episode', count: 772, links: ALLIED },
+    { id: 'kinemon', unit: 'episode', count: 1083, links: SWORN },
+    { id: 'kinemon', unit: 'chapter', count: 819, links: ['kozuki-family'] },
+    { id: 'kinemon', unit: 'chapter', count: 820, links: ALLIED },
+    { id: 'kinemon', unit: 'chapter', count: 1056, links: SWORN },
+    // The Supernovas are named at 392 / 498.
+    { id: 'monkey-d-luffy', unit: 'episode', count: 2, links: [] },
+    { id: 'monkey-d-luffy', unit: 'episode', count: 391, links: PIRATE },
+    {
+      id: 'monkey-d-luffy',
+      unit: 'episode',
+      count: 392,
+      links: [...PIRATE, 'supernovae'],
+    },
+    { id: 'monkey-d-luffy', unit: 'chapter', count: 497, links: PIRATE },
+    {
+      id: 'monkey-d-luffy',
+      unit: 'chapter',
+      count: 498,
+      links: [...PIRATE, 'supernovae'],
+    },
+    // The dead have none: he dies at 1068.
+    { id: 'izo', unit: 'episode', count: 1067, links: ALLIED },
+    { id: 'izo', unit: 'episode', count: 1068, links: [] },
+  ])('link $id at $unit $count to $links', ({ count, id, links, unit }) => {
+    expect(linksAt(id, unit, count)).toStrictEqual(links)
   })
 })
