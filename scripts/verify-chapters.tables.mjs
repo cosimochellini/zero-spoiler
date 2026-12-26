@@ -63,6 +63,12 @@ export const TITLES = {
     // The Elbaph saga's (#2019). The royal family has no page of its own: the
     // prince's dates it.
     'elbaph-royal-family': 'Loki',
+    // The Whole Cake Island saga's (#2420). The Emperors of the Underworld have
+    // no page of their own: the Underworld's describes them.
+    'inuarashi-musketeers': 'Inuarashi Musketeer Squad',
+    'sheeps-house': "Sheep's House",
+    'underworld-emperors': 'Underworld',
+    'whale-forest-guardians': 'Guardians',
   },
   'hunter-x-hunter': {
     'beans': 'Mamen Beans',

@@ -1134,7 +1134,7 @@ export const wholeCake: OnePieceSaga = {
       // Not a musketeer role: she is first shown as a musketeer at 758.
       role: { it: 'Mink di Zo', en: 'Mink of Zou' },
       log: {
-        it: 'Indica agli sbarcati la strada per la Foresta del Fianco Destro e corre via in sella a Warney. Quando i Guardiani attaccano Rufy, che è entrato nella loro foresta, le ferma: il loro compito è cacciare gli invasori, e lei promette di portarlo fuori. Dice che il paese è stato distrutto, poi offre a Rufy un passaggio sulla sua cavalcatura.',
+        it: 'Indica agli sbarcati la strada per la Foresta del Fianco Destro e corre via in sella a Warney. Quando i Guardiani attaccano Rufy, che è entrato nella loro foresta, li ferma: il loro compito è cacciare gli invasori, e lei promette di portarlo fuori. Dice che il paese è stato distrutto, poi offre a Rufy un passaggio sulla sua cavalcatura.',
         en: 'She tells the new arrivals the way to the Rightflank Forest and rides off on Warney. When the Guardians attack Luffy for entering their forest, she stops them: their job is to throw invaders out, and she promises to take him away. She says that the country has been laid waste, then offers Luffy a ride on her mount.',
       },
       // Seen unnamed at 753, named at 754; she is first shown as one of the

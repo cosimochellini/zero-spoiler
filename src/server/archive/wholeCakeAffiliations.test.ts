@@ -884,7 +884,7 @@ const SUMMARIES = [
 const LOGS = [
   [
     'wanda',
-    'Indica agli sbarcati la strada per la Foresta del Fianco Destro e corre via in sella a Warney. Quando i Guardiani attaccano Rufy, che è entrato nella loro foresta, le ferma: il loro compito è cacciare gli invasori, e lei promette di portarlo fuori. Dice che il paese è stato distrutto, poi offre a Rufy un passaggio sulla sua cavalcatura.',
+    'Indica agli sbarcati la strada per la Foresta del Fianco Destro e corre via in sella a Warney. Quando i Guardiani attaccano Rufy, che è entrato nella loro foresta, li ferma: il loro compito è cacciare gli invasori, e lei promette di portarlo fuori. Dice che il paese è stato distrutto, poi offre a Rufy un passaggio sulla sua cavalcatura.',
     'She tells the new arrivals the way to the Rightflank Forest and rides off on Warney. When the Guardians attack Luffy for entering their forest, she stops them: their job is to throw invaders out, and she promises to take him away. She says that the country has been laid waste, then offers Luffy a ride on her mount.',
   ],
   [

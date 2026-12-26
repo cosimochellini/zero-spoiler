@@ -3308,7 +3308,7 @@ export const CHRONICLE_SOURCES = {
   'pedro': {
     757: {
       source: 'https://onepiece.fandom.com/wiki/Episode_757',
-      note: 'Threshold entry; the record opens at 757. Episode_754 Long Summary: the Guardians secretly surround Luffy in the Whale Forest while Roddy and Blackback fight him; Wanda and Carrot arrive, Wanda apologises to Pedro on a treetop and asks him to call the Guardians back, they disperse, Luffy had not known they were there, and Wanda tells him to be glad it is not a moonlit night. Pedro page: debut Qref chap=805 ep=754. Nothing in the story is later than 757. Second pass: Wanda says to be glad this was not a moonlit night (Episode_754); the scene is by day, so the line is past tense, and it says moonlit, not full moon.',
+      note: 'Threshold entry; the record opens at 757. Episode_754 Long Summary: the Guardians secretly surround Luffy in the Whale Forest while Roddy and Blackback fight him; Wanda and Carrot arrive, Wanda apologises to Pedro on a treetop and asks him to call the Guardians back, they disperse, and Luffy had not known they were there. Pedro page: debut Qref chap=805 ep=754. Nothing in the story is later than 757. The treetop, the apology and the moonlit night are the episode’s alone and left out (#2420).',
     },
     772: {
       source: 'https://onepiece.fandom.com/wiki/Episode_772',
