@@ -2340,7 +2340,7 @@ export const wanoRelationships = {
     },
   ],
   'toko': [
-    { episode: 921, chapter: 933, value: [links.tokoKomu] },
+    { episode: 921, chapter: 933, source: 'episode', value: [links.tokoKomu] },
     { episode: 928, chapter: 933, value: [links.tokoKomuFormer] },
     {
       episode: 939,
