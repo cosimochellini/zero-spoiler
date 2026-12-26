@@ -222,6 +222,14 @@ const retained = {
       it: 'Caesar svolge le sue ricerche sotto la protezione di Do Flamingo.',
     },
   },
+  caesarDoffyCaptured: {
+    character: 'donquixote-doflamingo',
+    type: { en: 'Employer', it: 'Datore di lavoro' },
+    summary: {
+      en: 'Caesar ran his research at Punk Hazard under Doflamingo’s protection.',
+      it: 'Caesar svolgeva le sue ricerche a Punk Hazard sotto la protezione di Do Flamingo.',
+    },
+  },
   caesarDoffyFormer: {
     character: 'donquixote-doflamingo',
     type: { en: 'Former employer', it: 'Ex datore di lavoro' },
@@ -236,6 +244,14 @@ const retained = {
     summary: {
       en: 'Law turns against Caesar and plans to capture him.',
       it: 'Law si rivolta contro Caesar e progetta di catturarlo.',
+    },
+  },
+  caesarLawFormer: {
+    character: 'trafalgar-law',
+    type: { en: 'Hostile guest', it: 'Ospite ostile' },
+    summary: {
+      en: 'Law turned against Caesar and planned to capture him.',
+      it: 'Law si è rivoltato contro Caesar e progettava di catturarlo.',
     },
   },
   caesarVergo: {
@@ -271,6 +287,17 @@ const retained = {
     summary: {
       en: 'Big Mom holds Caesar captive and demands the results of research he has failed to complete.',
       it: 'Big Mom tiene Caesar prigioniero e pretende i risultati di ricerche che non è riuscito a completare.',
+    },
+  },
+  caesarBigMomFormer: {
+    character: 'charlotte-linlin',
+    type: {
+      en: 'Former captor and deceived client',
+      it: 'Ex carceriera e cliente ingannata',
+    },
+    summary: {
+      en: 'Big Mom held Caesar captive and demanded the results of research he had failed to complete.',
+      it: 'Big Mom teneva Caesar prigioniero e pretendeva i risultati di ricerche che non era riuscito a completare.',
     },
   },
   caesarBege: {
@@ -330,6 +357,14 @@ const retained = {
     summary: {
       en: 'Monet knows Vergo’s true allegiance while he operates inside the Marines.',
       it: 'Monet conosce la vera fedeltà di Vergo mentre opera nella Marina.',
+    },
+  },
+  monetVergoFormer: {
+    character: 'vergo',
+    type: { en: 'Fellow agent she knew', it: 'Compagno agente che conosceva' },
+    summary: {
+      en: 'Monet knew Vergo’s true allegiance while he operated inside the Marines.',
+      it: 'Monet conosceva la vera fedeltà di Vergo mentre lui operava nella Marina.',
     },
   },
   monetZoro: {
@@ -549,6 +584,14 @@ const retained = {
     summary: {
       en: 'Rebecca is King Riku’s granddaughter and is hated for her family name.',
       it: 'Rebecca è la nipote di re Riku ed è odiata per il nome della sua famiglia.',
+    },
+  },
+  rebeccaRikuFormer: {
+    character: 'riku-doldo-iii',
+    type: { en: 'Grandfather', it: 'Nonno' },
+    summary: {
+      en: 'Rebecca is King Riku’s granddaughter and was hated for her family name.',
+      it: 'Rebecca è la nipote di re Riku ed era odiata per il nome della sua famiglia.',
     },
   },
   rebeccaKyros: {
@@ -1751,6 +1794,14 @@ const retained = {
       it: 'Leo segue Kyros nella ribellione contro Do Flamingo.',
     },
   },
+  leoKyrosFormer: {
+    character: 'kyros',
+    type: { en: 'Comrade in arms', it: 'Compagno d’armi' },
+    summary: {
+      en: 'Leo followed Kyros in the rebellion against Doflamingo.',
+      it: 'Leo ha seguito Kyros nella ribellione contro Do Flamingo.',
+    },
+  },
   leoMansherry: {
     character: 'mansherry',
     type: {
@@ -2058,8 +2109,8 @@ const retained = {
     character: 'sengoku',
     type: { en: 'Marine superior', it: 'Superiore nella Marina' },
     summary: {
-      en: 'Rosinante reports secretly to Sengoku while infiltrating his brother’s crew.',
-      it: 'Rosinante fa rapporto in segreto a Sengoku mentre si infiltra nella ciurma di suo fratello.',
+      en: 'Rosinante reported secretly to Sengoku while infiltrating his brother’s crew.',
+      it: 'Rosinante faceva rapporto in segreto a Sengoku mentre era infiltrato nella ciurma di suo fratello.',
     },
   },
   rosiHoming: {
@@ -2125,6 +2176,14 @@ const retained = {
     summary: {
       en: 'Yamato is Kaido’s son and opposes his rule over Wano.',
       it: 'Yamato è il figlio di Kaido e si oppone al suo dominio su Wano.',
+    },
+  },
+  kaidoYamatoFormer: {
+    character: 'yamato',
+    type: { en: 'Rebellious son', it: 'Figlio ribelle' },
+    summary: {
+      en: 'Yamato is Kaido’s son and opposed his rule over Wano.',
+      it: 'Yamato è il figlio di Kaido e si opponeva al suo dominio su Wano.',
     },
   },
   kaidoOrochi: {
@@ -2837,8 +2896,8 @@ export const dressrosaRelationships = {
       chapter: 695,
       value: [
         retained.caesarLuffy,
-        retained.caesarLaw,
-        retained.caesarDoffy,
+        retained.caesarLawFormer,
+        retained.caesarDoffyCaptured,
         retained.caesarMonetVictim,
         retained.caesarVergo,
       ],
@@ -2848,8 +2907,8 @@ export const dressrosaRelationships = {
       chapter: 698,
       value: [
         retained.caesarLuffy,
-        retained.caesarLaw,
-        retained.caesarDoffy,
+        retained.caesarLawFormer,
+        retained.caesarDoffyCaptured,
         retained.caesarMonetVictim,
         retained.caesarVergoFormer,
       ],
@@ -2859,7 +2918,7 @@ export const dressrosaRelationships = {
       chapter: 792,
       value: [
         retained.caesarLuffy,
-        retained.caesarLaw,
+        retained.caesarLawFormer,
         retained.caesarDoffyFormer,
         retained.caesarMonetVictim,
         retained.caesarVergoFormer,
@@ -2871,7 +2930,7 @@ export const dressrosaRelationships = {
       value: [
         retained.caesarBigMom,
         retained.caesarLuffy,
-        retained.caesarLaw,
+        retained.caesarLawFormer,
         retained.caesarDoffyFormer,
       ],
     },
@@ -2882,7 +2941,7 @@ export const dressrosaRelationships = {
         retained.caesarBege,
         retained.caesarBigMom,
         retained.caesarLuffy,
-        retained.caesarLaw,
+        retained.caesarLawFormer,
       ],
     },
     {
@@ -2890,9 +2949,9 @@ export const dressrosaRelationships = {
       chapter: 872,
       value: [
         retained.caesarBegeFree,
-        retained.caesarBigMom,
+        retained.caesarBigMomFormer,
         retained.caesarLuffyFormer,
-        retained.caesarLaw,
+        retained.caesarLawFormer,
       ],
     },
     {
@@ -2902,9 +2961,9 @@ export const dressrosaRelationships = {
       value: [
         retained.caesarJudge,
         retained.caesarBegeFree,
-        retained.caesarBigMom,
+        retained.caesarBigMomFormer,
         retained.caesarLuffyFormer,
-        retained.caesarLaw,
+        retained.caesarLawFormer,
       ],
     },
   ],
@@ -2933,7 +2992,7 @@ export const dressrosaRelationships = {
       value: [
         retained.monetDoffySacrifice,
         retained.monetCaesarKiller,
-        retained.monetVergo,
+        retained.monetVergoFormer,
         retained.monetZoro,
       ],
     },
@@ -2945,7 +3004,7 @@ export const dressrosaRelationships = {
         retained.monetSugar,
         retained.monetDoffySacrifice,
         retained.monetCaesarKiller,
-        retained.monetVergo,
+        retained.monetVergoFormer,
         retained.monetZoro,
       ],
     },
@@ -3180,12 +3239,23 @@ export const dressrosaRelationships = {
       ],
     },
     {
+      episode: 740,
+      chapter: 796,
+      value: [
+        retained.rebeccaKyros,
+        retained.rebeccaScarlett,
+        retained.rebeccaRikuFormer,
+        retained.rebeccaViola,
+        retained.rebeccaLuffy,
+      ],
+    },
+    {
       episode: 742,
       chapter: 797,
       value: [
         retained.rebeccaKyrosHome,
         retained.rebeccaScarlett,
-        retained.rebeccaRiku,
+        retained.rebeccaRikuFormer,
         retained.rebeccaViola,
         retained.rebeccaLuffyFriend,
       ],
@@ -4042,12 +4112,22 @@ export const dressrosaRelationships = {
       ],
     },
     {
+      episode: 736,
+      chapter: 793,
+      value: [
+        retained.leoMansherryFree,
+        retained.leoUsopp,
+        retained.leoKyrosFormer,
+        retained.leoJora,
+      ],
+    },
+    {
       episode: 745,
       chapter: 800,
       value: [
         retained.leoMansherryFree,
         retained.leoUsopp,
-        retained.leoKyros,
+        retained.leoKyrosFormer,
         retained.leoLuffy,
         retained.leoJora,
       ],
@@ -4058,7 +4138,7 @@ export const dressrosaRelationships = {
       value: [
         retained.leoMansherryFree,
         retained.leoUsopp,
-        retained.leoKyros,
+        retained.leoKyrosFormer,
         retained.leoLuffy,
         retained.leoSai,
       ],
@@ -4251,7 +4331,7 @@ export const dressrosaRelationships = {
       chapter: 1049,
       value: [
         retained.kaidoLuffyDefeat,
-        retained.kaidoYamato,
+        retained.kaidoYamatoFormer,
         retained.kaidoBigMom,
         retained.kaidoOden,
         retained.kaidoKing,

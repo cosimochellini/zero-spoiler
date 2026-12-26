@@ -42,6 +42,14 @@ const retained = {
       it: 'Mr. Nine e Miss Monday lavorano fra i cacciatori di taglie di Whisky Peak.',
     },
   },
+  mr9MondayFormer: {
+    character: 'miss-monday',
+    type: { en: 'Former colleague', it: 'Ex collega' },
+    summary: {
+      en: 'Mr. 9 and Miss Monday worked among the bounty hunters of Whisky Peak.',
+      it: 'Mr. Nine e Miss Monday lavoravano fra i cacciatori di taglie di Whisky Peak.',
+    },
+  },
   mr9Wife: {
     character: 'miss-monday',
     type: { en: 'Wife', it: 'Moglie' },
@@ -56,6 +64,14 @@ const retained = {
     summary: {
       en: 'As Mr. 8, Igaram works with Miss Monday at Whisky Peak.',
       it: 'Con il nome di Mr. Eight, Igaram lavora con Miss Monday a Whisky Peak.',
+    },
+  },
+  igaramMondayFormer: {
+    character: 'miss-monday',
+    type: { en: 'Former agent partner', it: 'Ex collega in missione' },
+    summary: {
+      en: 'As Mr. 8, Igaram worked with Miss Monday at Whisky Peak.',
+      it: 'Con il nome di Mr. Eight, Igaram lavorava con Miss Monday a Whisky Peak.',
     },
   },
   igaramVivi: {
@@ -90,12 +106,28 @@ const retained = {
       it: 'Miss Monday lavora con Mr. Eight fra i cacciatori di taglie di Whisky Peak.',
     },
   },
+  mondayIgaramFormer: {
+    character: 'igaram',
+    type: { en: 'Former agent partner', it: 'Ex collega in missione' },
+    summary: {
+      en: 'Miss Monday worked with Mr. 8 among the bounty hunters of Whisky Peak.',
+      it: 'Miss Monday lavorava con Mr. Eight fra i cacciatori di taglie di Whisky Peak.',
+    },
+  },
   mondayMr9: {
     character: 'mr-9',
     type: { en: 'Colleague', it: 'Collega' },
     summary: {
       en: 'Miss Monday and Mr. 9 work together at Whisky Peak.',
       it: 'Miss Monday e Mr. Nine lavorano insieme a Whisky Peak.',
+    },
+  },
+  mondayMr9Former: {
+    character: 'mr-9',
+    type: { en: 'Former colleague', it: 'Ex collega' },
+    summary: {
+      en: 'Miss Monday and Mr. 9 worked together at Whisky Peak.',
+      it: 'Miss Monday e Mr. Nine lavoravano insieme a Whisky Peak.',
     },
   },
   mondayVivi: {
@@ -138,12 +170,44 @@ const retained = {
       it: 'Mr. Five lavora con Miss Valentine per eliminare gli infiltrati a Whisky Peak.',
     },
   },
+  fiveValentineFormer: {
+    character: 'miss-valentine',
+    type: { en: 'Former agent partner', it: 'Ex collega in missione' },
+    summary: {
+      en: 'Mr. 5 worked with Miss Valentine to eliminate the infiltrators at Whisky Peak.',
+      it: 'Mr. Five ha lavorato con Miss Valentine per eliminare gli infiltrati a Whisky Peak.',
+    },
+  },
+  fiveValentineRescue: {
+    character: 'miss-valentine',
+    type: { en: 'Rescue companion', it: 'Compagna di soccorso' },
+    summary: {
+      en: 'Miss Valentine, once his partner in Baroque Works, leaves Little Garden with him to free their captured colleagues.',
+      it: 'Miss Valentine, un tempo sua collega nella Baroque Works, lascia Little Garden con lui per liberare i colleghi catturati.',
+    },
+  },
   valentineFive: {
     character: 'mr-5',
     type: { en: 'Agent partner', it: 'Collega in missione' },
     summary: {
       en: 'Miss Valentine carries out missions with Mr. 5.',
       it: 'Miss Valentine svolge le missioni con Mr. Five.',
+    },
+  },
+  valentineFiveFormer: {
+    character: 'mr-5',
+    type: { en: 'Former agent partner', it: 'Ex collega in missione' },
+    summary: {
+      en: 'Miss Valentine carried out Baroque Works missions with Mr. 5.',
+      it: 'Miss Valentine svolgeva le missioni della Baroque Works con Mr. Five.',
+    },
+  },
+  valentineFiveRescue: {
+    character: 'mr-5',
+    type: { en: 'Rescue companion', it: 'Compagno di soccorso' },
+    summary: {
+      en: 'Mr. 5, once her partner in Baroque Works, leaves Little Garden with her to free their captured colleagues.',
+      it: 'Mr. Five, un tempo suo collega nella Baroque Works, lascia Little Garden con lei per liberare i colleghi catturati.',
     },
   },
   fiveUsopp: {
@@ -168,6 +232,14 @@ const retained = {
     summary: {
       en: 'Miss Goldenweek works in a pair with Mr. 3.',
       it: 'Miss Golden Week lavora in coppia con Mr. Three.',
+    },
+  },
+  goldenweekThreeFormer: {
+    character: 'mr-3',
+    type: { en: 'Former agent partner', it: 'Ex collega in missione' },
+    summary: {
+      en: 'Miss Goldenweek worked in a pair with Mr. 3 for Baroque Works.',
+      it: 'Miss Golden Week lavorava in coppia con Mr. Three per la Baroque Works.',
     },
   },
   goldenweekLuffy: {
@@ -386,12 +458,28 @@ const retained = {
       it: 'Mr. Thirteen viaggia con Miss Friday per consegnare ordini e punire gli agenti che falliscono.',
     },
   },
+  thirteenFridayFormer: {
+    character: 'miss-friday',
+    type: { en: 'Former messenger partner', it: 'Ex collega messaggera' },
+    summary: {
+      en: 'Mr. 13 travelled with Miss Friday to deliver orders and punish agents who failed.',
+      it: 'Mr. Thirteen viaggiava con Miss Friday per consegnare ordini e punire gli agenti che fallivano.',
+    },
+  },
   fridayThirteen: {
     character: 'mr-13',
     type: { en: 'Messenger partner', it: 'Collega messaggero' },
     summary: {
       en: 'Miss Friday carries Mr. 13 while they carry out their orders.',
       it: 'Miss Friday trasporta Mr. Thirteen mentre eseguono gli ordini.',
+    },
+  },
+  fridayThirteenFormer: {
+    character: 'mr-13',
+    type: { en: 'Former messenger partner', it: 'Ex collega messaggero' },
+    summary: {
+      en: 'Miss Friday carried Mr. 13 while they carried out their orders.',
+      it: 'Miss Friday trasportava Mr. Thirteen mentre eseguivano gli ordini.',
     },
   },
   matsugeVivi: {
@@ -514,6 +602,14 @@ const retained = {
       it: 'Miss Double Finger svolge le missioni della Baroque Works con Mr. One.',
     },
   },
+  doublefingerOneFormer: {
+    character: 'mr-1',
+    type: { en: 'Former agent partner', it: 'Ex collega in missione' },
+    summary: {
+      en: 'Miss Doublefinger carried out Baroque Works missions with Mr. 1.',
+      it: 'Miss Double Finger svolgeva le missioni della Baroque Works con Mr. One.',
+    },
+  },
   doublefingerNami: {
     character: 'nami',
     type: { en: 'Opponent', it: 'Avversaria' },
@@ -530,6 +626,14 @@ const retained = {
       it: 'Mr. Four fa quello che gli dice Miss Merry Christmas.',
     },
   },
+  fourChristmasFormer: {
+    character: 'miss-merry-christmas',
+    type: { en: 'Former agent partner', it: 'Ex collega in missione' },
+    summary: {
+      en: 'Mr. 4 did what Miss Merry Christmas told him.',
+      it: 'Mr. Four faceva quello che gli diceva Miss Merry Christmas.',
+    },
+  },
   christmasFour: {
     character: 'mr-4',
     type: { en: 'Agent partner', it: 'Collega in missione' },
@@ -538,12 +642,28 @@ const retained = {
       it: 'Miss Merry Christmas dà ordini a Mr. Four e parla per tutti e due.',
     },
   },
+  christmasFourFormer: {
+    character: 'mr-4',
+    type: { en: 'Former agent partner', it: 'Ex collega in missione' },
+    summary: {
+      en: 'Miss Merry Christmas gave Mr. 4 his orders and spoke for them both.',
+      it: 'Miss Merry Christmas dava ordini a Mr. Four e parlava per tutti e due.',
+    },
+  },
   fourLassoo: {
     character: 'lassoo',
     type: { en: 'Weapon companion', it: 'Compagno d’armi' },
     summary: {
       en: 'Lassoo fires the exploding balls that Mr. 4 strikes with his bat.',
       it: 'Laassiù spara le palle esplosive che Mr. Four colpisce con la mazza.',
+    },
+  },
+  fourLassooFormer: {
+    character: 'lassoo',
+    type: { en: 'Weapon companion', it: 'Compagno d’armi' },
+    summary: {
+      en: 'Lassoo fired the exploding balls that Mr. 4 struck with his bat.',
+      it: 'Laassiù sparava le palle esplosive che Mr. Four colpiva con la mazza.',
     },
   },
   christmasUsopp: {
@@ -602,6 +722,14 @@ const retained = {
       it: 'Laassiù fornisce a Mr. Four le palle esplosive usate nei loro attacchi.',
     },
   },
+  lassooFourFormer: {
+    character: 'mr-4',
+    type: { en: 'Combat partner', it: 'Compagno di combattimento' },
+    summary: {
+      en: 'Lassoo supplied Mr. 4 with the exploding balls used in their attacks.',
+      it: 'Laassiù forniva a Mr. Four le palle esplosive usate nei loro attacchi.',
+    },
+  },
   guardsCobra: {
     character: 'nefertari-cobra',
     type: { en: 'King they defend', it: 'Re che difendono' },
@@ -626,12 +754,28 @@ const retained = {
       it: 'Mr. Seven sorveglia il cannone con Miss Father’s Day.',
     },
   },
+  sevenFatherFormer: {
+    character: 'miss-fathers-day',
+    type: { en: 'Former sniper partner', it: 'Ex collega tiratrice' },
+    summary: {
+      en: 'Mr. 7 guarded the cannon with Miss Father’s Day.',
+      it: 'Mr. Seven sorvegliava il cannone con Miss Father’s Day.',
+    },
+  },
   fatherSeven: {
     character: 'mr-7',
     type: { en: 'Sniper partner', it: 'Collega tiratore' },
     summary: {
       en: 'Miss Father’s Day guards the cannon with Mr. 7.',
       it: 'Miss Father’s Day sorveglia il cannone con Mr. Seven.',
+    },
+  },
+  fatherSevenFormer: {
+    character: 'mr-7',
+    type: { en: 'Former sniper partner', it: 'Ex collega tiratore' },
+    summary: {
+      en: 'Miss Father’s Day guarded the cannon with Mr. 7.',
+      it: 'Miss Father’s Day sorvegliava il cannone con Mr. Seven.',
     },
   },
   hinaSmoker: {
@@ -714,6 +858,14 @@ const retained = {
       it: 'Karl accompagna Bibi nella missione e resta al suo fianco.',
     },
   },
+  viviKarooFormer: {
+    character: 'karoo',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'Karoo is Vivi’s companion and accompanied her on her mission.',
+      it: 'Karl è il compagno di Bibi e l’ha accompagnata nella missione.',
+    },
+  },
   viviLuffyEscort: {
     character: 'monkey-d-luffy',
     type: { en: 'Escort', it: 'Accompagnatore' },
@@ -736,6 +888,14 @@ const retained = {
     summary: {
       en: 'Kohza was Vivi’s childhood friend and now leads the rebellion against her father.',
       it: 'Kosa era amico di Bibi da bambino e ora guida la ribellione contro suo padre.',
+    },
+  },
+  viviKohzaFormer: {
+    character: 'kohza',
+    type: { en: 'Childhood friend', it: 'Amico d’infanzia' },
+    summary: {
+      en: 'Kohza was Vivi’s childhood friend and led the rebellion against her father.',
+      it: 'Kosa era amico di Bibi da bambino e ha guidato la ribellione contro suo padre.',
     },
   },
   viviLuffyAlly: {
@@ -792,6 +952,14 @@ const retained = {
     summary: {
       en: 'Mr. 3 works in a pair with Miss Goldenweek.',
       it: 'Mr. Three lavora in coppia con Miss Golden Week.',
+    },
+  },
+  threeGoldenweekFormer: {
+    character: 'miss-goldenweek',
+    type: { en: 'Former agent partner', it: 'Ex collega in missione' },
+    summary: {
+      en: 'Mr. 3 worked in a pair with Miss Goldenweek for Baroque Works.',
+      it: 'Mr. Three lavorava in coppia con Miss Golden Week per la Baroque Works.',
     },
   },
   threeCrocodile: {
@@ -858,6 +1026,14 @@ const retained = {
       it: 'Dori e Brogi continuano da cent’anni il loro duello a Little Garden.',
     },
   },
+  dorryRivalFormer: {
+    character: 'brogy',
+    type: { en: 'Friend and duelling rival', it: 'Amico e rivale in duello' },
+    summary: {
+      en: 'Dorry and Brogy duelled on Little Garden for a hundred years.',
+      it: 'Dori e Brogi si sono sfidati in duello a Little Garden per cent’anni.',
+    },
+  },
   dorryLuffy: {
     character: 'monkey-d-luffy',
     type: { en: 'Ally', it: 'Alleato' },
@@ -896,6 +1072,14 @@ const retained = {
     summary: {
       en: 'Brogy and Dorry have continued their duel on Little Garden for a hundred years.',
       it: 'Brogi e Dori continuano da cent’anni il loro duello a Little Garden.',
+    },
+  },
+  brogyRivalFormer: {
+    character: 'dorry',
+    type: { en: 'Friend and duelling rival', it: 'Amico e rivale in duello' },
+    summary: {
+      en: 'Brogy and Dorry duelled on Little Garden for a hundred years.',
+      it: 'Brogi e Dori si sono sfidati in duello a Little Garden per cent’anni.',
     },
   },
   brogyLuffy: {
@@ -1098,6 +1282,17 @@ const retained = {
       it: 'Mr. One esegue gli ordini di Crocodile ad Alabasta.',
     },
   },
+  crocodileOneFormer: {
+    character: 'mr-1',
+    type: {
+      en: 'Officer in Baroque Works',
+      it: 'Agente ufficiale nella Baroque Works',
+    },
+    summary: {
+      en: 'Mr. 1 carried out Crocodile’s orders in Alabasta.',
+      it: 'Mr. One eseguiva gli ordini di Crocodile ad Alabasta.',
+    },
+  },
   crocodileLuffy: {
     character: 'monkey-d-luffy',
     type: { en: 'Enemy', it: 'Nemico' },
@@ -1166,8 +1361,8 @@ const retained = {
     character: 'nefertari-vivi',
     type: { en: 'Daughter', it: 'Figlia' },
     summary: {
-      en: 'Vivi is Cobra’s daughter and has infiltrated Baroque Works to protect Alabasta.',
-      it: 'Bibi è la figlia di Cobra e si è infiltrata nella Baroque Works per proteggere Alabasta.',
+      en: 'Vivi is Cobra’s daughter. She infiltrated Baroque Works to protect Alabasta.',
+      it: 'Bibi è la figlia di Cobra. Si era infiltrata nella Baroque Works per proteggere Alabasta.',
     },
   },
   cobraIgaram: {
@@ -1176,6 +1371,14 @@ const retained = {
     summary: {
       en: 'Igaram leads Cobra’s royal guard and protects Vivi on her mission.',
       it: 'Igaram guida la guardia reale di Cobra e protegge Bibi durante la missione.',
+    },
+  },
+  cobraIgaramMission: {
+    character: 'igaram',
+    type: { en: 'Guard captain', it: 'Capitano della guardia' },
+    summary: {
+      en: 'Igaram leads Cobra’s royal guard and protected Vivi on her mission.',
+      it: 'Igaram guida la guardia reale di Cobra e ha protetto Bibi durante la missione.',
     },
   },
   cobraIgaramFormer: {
@@ -1340,12 +1543,28 @@ const retained = {
       it: 'Mr. One esegue gli ordini di Crocodile come agente ufficiale della Baroque Works.',
     },
   },
+  oneCrocodileFormer: {
+    character: 'crocodile',
+    type: { en: 'Boss in Baroque Works', it: 'Capo nella Baroque Works' },
+    summary: {
+      en: 'Mr. 1 carried out Crocodile’s orders as a Baroque Works officer.',
+      it: 'Mr. One eseguiva gli ordini di Crocodile come agente ufficiale della Baroque Works.',
+    },
+  },
   oneDoublefinger: {
     character: 'miss-doublefinger',
     type: { en: 'Agent partner', it: 'Collega in missione' },
     summary: {
       en: 'Mr. 1 works with Miss Doublefinger on Baroque Works missions.',
       it: 'Mr. One lavora con Miss Double Finger nelle missioni della Baroque Works.',
+    },
+  },
+  oneDoublefingerFormer: {
+    character: 'miss-doublefinger',
+    type: { en: 'Former agent partner', it: 'Ex collega in missione' },
+    summary: {
+      en: 'Mr. 1 worked with Miss Doublefinger on Baroque Works missions.',
+      it: 'Mr. One lavorava con Miss Double Finger nelle missioni della Baroque Works.',
     },
   },
   oneZoro: {
@@ -1583,6 +1802,11 @@ export const alabastaRelationships = {
       value: [retained.mr9Vivi, retained.mr9Monday],
     },
     {
+      episode: 127,
+      chapter: 211,
+      value: [retained.mr9Vivi, retained.mr9MondayFormer],
+    },
+    {
       episode: 552,
       chapter: 632,
       source: 'chapter',
@@ -1600,7 +1824,11 @@ export const alabastaRelationships = {
     {
       episode: 67,
       chapter: 114,
-      value: [retained.igaramVivi, retained.igaramNami, retained.igaramMonday],
+      value: [
+        retained.igaramVivi,
+        retained.igaramNami,
+        retained.igaramMondayFormer,
+      ],
     },
     {
       episode: 128,
@@ -1609,7 +1837,7 @@ export const alabastaRelationships = {
         retained.igaramVivi,
         retained.igaramWife,
         retained.igaramNami,
-        retained.igaramMonday,
+        retained.igaramMondayFormer,
       ],
     },
   ],
@@ -1624,7 +1852,20 @@ export const alabastaRelationships = {
     {
       episode: 67,
       chapter: 114,
-      value: [retained.mondayVivi, retained.mondayIgaram, retained.mondayMr9],
+      value: [
+        retained.mondayVivi,
+        retained.mondayIgaramFormer,
+        retained.mondayMr9,
+      ],
+    },
+    {
+      episode: 127,
+      chapter: 211,
+      value: [
+        retained.mondayVivi,
+        retained.mondayIgaramFormer,
+        retained.mondayMr9Former,
+      ],
     },
     {
       episode: 552,
@@ -1633,7 +1874,7 @@ export const alabastaRelationships = {
       value: [
         retained.mondayHusband,
         retained.mondayVivi,
-        retained.mondayIgaram,
+        retained.mondayIgaramFormer,
       ],
     },
   ],
@@ -1652,11 +1893,16 @@ export const alabastaRelationships = {
       value: [retained.fiveValentine, retained.fiveUsopp],
     },
     {
+      episode: 127,
+      chapter: 211,
+      value: [retained.fiveValentineFormer, retained.fiveUsopp],
+    },
+    {
       episode: 253,
       chapter: 365,
       source: 'chapter',
       value: [
-        retained.fiveValentine,
+        retained.fiveValentineRescue,
         retained.fiveGoldenweek,
         retained.fiveUsopp,
       ],
@@ -1670,11 +1916,16 @@ export const alabastaRelationships = {
       value: [retained.valentineFive, retained.valentineNami],
     },
     {
+      episode: 127,
+      chapter: 211,
+      value: [retained.valentineFiveFormer, retained.valentineNami],
+    },
+    {
       episode: 253,
       chapter: 365,
       source: 'chapter',
       value: [
-        retained.valentineFive,
+        retained.valentineFiveRescue,
         retained.valentineGoldenweek,
         retained.valentineNami,
       ],
@@ -1688,11 +1939,16 @@ export const alabastaRelationships = {
       value: [retained.goldenweekThree, retained.goldenweekLuffy],
     },
     {
+      episode: 127,
+      chapter: 211,
+      value: [retained.goldenweekThreeFormer, retained.goldenweekLuffy],
+    },
+    {
       episode: 253,
       chapter: 365,
       source: 'chapter',
       value: [
-        retained.goldenweekThree,
+        retained.goldenweekThreeFormer,
         retained.goldenweekFive,
         retained.goldenweekValentine,
       ],
@@ -1796,9 +2052,13 @@ export const alabastaRelationships = {
       ],
     },
   ],
-  'mr-13': [{ episode: 91, chapter: 155, value: [retained.thirteenFriday] }],
+  'mr-13': [
+    { episode: 91, chapter: 155, value: [retained.thirteenFriday] },
+    { episode: 127, chapter: 211, value: [retained.thirteenFridayFormer] },
+  ],
   'miss-friday': [
     { episode: 91, chapter: 155, value: [retained.fridayThirteen] },
+    { episode: 127, chapter: 211, value: [retained.fridayThirteenFormer] },
   ],
   'matsuge': [
     { episode: 97, chapter: 162, value: [retained.matsugeVivi] },
@@ -1877,6 +2137,11 @@ export const alabastaRelationships = {
       chapter: 193,
       value: [retained.doublefingerOne, retained.doublefingerNami],
     },
+    {
+      episode: 127,
+      chapter: 211,
+      value: [retained.doublefingerOneFormer, retained.doublefingerNami],
+    },
   ],
   'mr-4': [
     { episode: 103, chapter: 170, value: [retained.fourChristmas] },
@@ -1885,6 +2150,11 @@ export const alabastaRelationships = {
       chapter: 186,
       value: [retained.fourChristmas, retained.fourLassoo],
     },
+    {
+      episode: 127,
+      chapter: 211,
+      value: [retained.fourChristmasFormer, retained.fourLassooFormer],
+    },
   ],
   'miss-merry-christmas': [
     { episode: 103, chapter: 170, value: [retained.christmasFour] },
@@ -1892,6 +2162,11 @@ export const alabastaRelationships = {
       episode: 115,
       chapter: 186,
       value: [retained.christmasFour, retained.christmasUsopp],
+    },
+    {
+      episode: 127,
+      chapter: 211,
+      value: [retained.christmasFourFormer, retained.christmasUsopp],
     },
   ],
   'toto': [
@@ -1914,7 +2189,10 @@ export const alabastaRelationships = {
       value: [retained.hasamiMatsuge, retained.hasamiChopper],
     },
   ],
-  'lassoo': [{ episode: 115, chapter: 184, value: [retained.lassooFour] }],
+  'lassoo': [
+    { episode: 115, chapter: 184, value: [retained.lassooFour] },
+    { episode: 127, chapter: 211, value: [retained.lassooFourFormer] },
+  ],
   'tsumegeri-guards': [
     {
       episode: 120,
@@ -1922,9 +2200,13 @@ export const alabastaRelationships = {
       value: [retained.guardsCobra, retained.guardsCrocodile],
     },
   ],
-  'mr-7': [{ episode: 125, chapter: 206, value: [retained.sevenFather] }],
+  'mr-7': [
+    { episode: 125, chapter: 206, value: [retained.sevenFather] },
+    { episode: 127, chapter: 211, value: [retained.sevenFatherFormer] },
+  ],
   'miss-fathers-day': [
     { episode: 125, chapter: 206, value: [retained.fatherSeven] },
+    { episode: 127, chapter: 211, value: [retained.fatherSevenFormer] },
   ],
   // Delayed to chapter 217.
   'hina': [
@@ -1985,11 +2267,22 @@ export const alabastaRelationships = {
       ],
     },
     {
+      episode: 127,
+      chapter: 211,
+      value: [
+        retained.viviCobra,
+        retained.viviKarooFormer,
+        retained.viviLuffyAlly,
+        retained.viviIgaram,
+        retained.viviKohzaFormer,
+      ],
+    },
+    {
       episode: 129,
       chapter: 216,
       value: [
         retained.viviCobra,
-        retained.viviKaroo,
+        retained.viviKarooFormer,
         retained.viviLuffyFriend,
         retained.viviIgaram,
         retained.viviKohzaReconciled,
@@ -2000,7 +2293,7 @@ export const alabastaRelationships = {
       chapter: 1054,
       value: [
         retained.viviCobraDead,
-        retained.viviKaroo,
+        retained.viviKarooFormer,
         retained.viviLuffyFriend,
         retained.viviIgaram,
         retained.viviKohzaReconciled,
@@ -2011,7 +2304,7 @@ export const alabastaRelationships = {
       chapter: 1074,
       value: [
         retained.viviCobraDead,
-        retained.viviKaroo,
+        retained.viviKarooFormer,
         retained.viviLuffyFriend,
         retained.viviWapol,
         retained.viviMorgans,
@@ -2023,7 +2316,7 @@ export const alabastaRelationships = {
       chapter: 1085,
       value: [
         retained.viviCobraDead,
-        retained.viviKaroo,
+        retained.viviKarooFormer,
         retained.viviLuffyFriend,
         retained.viviWapolEscape,
         retained.viviMorgans,
@@ -2037,13 +2330,18 @@ export const alabastaRelationships = {
       chapter: 166,
       value: [retained.threeGoldenweek, retained.threeCrocodile],
     },
+    {
+      episode: 127,
+      chapter: 211,
+      value: [retained.threeGoldenweekFormer, retained.threeCrocodile],
+    },
     // Prison partnership waits for the end of the adapted scene.
     {
       episode: 430,
       chapter: 529,
       value: [
         retained.threeBuggy,
-        retained.threeGoldenweek,
+        retained.threeGoldenweekFormer,
         retained.threeCrocodile,
       ],
     },
@@ -2054,7 +2352,7 @@ export const alabastaRelationships = {
       value: [
         retained.threeLuffy,
         retained.threeBuggy,
-        retained.threeGoldenweek,
+        retained.threeGoldenweekFormer,
         retained.threeCrocodile,
       ],
     },
@@ -2065,7 +2363,7 @@ export const alabastaRelationships = {
         retained.threeLuffy,
         retained.threeBonClay,
         retained.threeBuggy,
-        retained.threeGoldenweek,
+        retained.threeGoldenweekFormer,
         retained.threeCrocodile,
       ],
     },
@@ -2076,7 +2374,7 @@ export const alabastaRelationships = {
         retained.threeBuggyCrew,
         retained.threeLuffy,
         retained.threeBonClay,
-        retained.threeGoldenweek,
+        retained.threeGoldenweekFormer,
         retained.threeCrocodile,
       ],
     },
@@ -2086,7 +2384,7 @@ export const alabastaRelationships = {
       value: [
         retained.threeCrocodileGuild,
         retained.threeBuggyDiscarded,
-        retained.threeGoldenweek,
+        retained.threeGoldenweekFormer,
         retained.threeLuffy,
         retained.threeBonClay,
       ],
@@ -2100,15 +2398,24 @@ export const alabastaRelationships = {
       value: [retained.dorryRival, retained.dorryLuffy],
     },
     {
+      episode: 1109,
+      chapter: 1076,
+      value: [retained.dorryRivalFormer, retained.dorryLuffy],
+    },
+    {
       episode: 1112,
       chapter: 1079,
-      value: [retained.dorryRival, retained.dorryLuffy, retained.dorryShanks],
+      value: [
+        retained.dorryRivalFormer,
+        retained.dorryLuffy,
+        retained.dorryShanks,
+      ],
     },
     {
       episode: 1144,
       chapter: 1110,
       value: [
-        retained.dorryRival,
+        retained.dorryRivalFormer,
         retained.dorryLuffyRescue,
         retained.dorryShanks,
       ],
@@ -2141,10 +2448,19 @@ export const alabastaRelationships = {
       value: [retained.brogyRival, retained.brogyUsopp, retained.brogyLuffy],
     },
     {
+      episode: 1109,
+      chapter: 1076,
+      value: [
+        retained.brogyRivalFormer,
+        retained.brogyUsopp,
+        retained.brogyLuffy,
+      ],
+    },
+    {
       episode: 1112,
       chapter: 1079,
       value: [
-        retained.brogyRival,
+        retained.brogyRivalFormer,
         retained.brogyUsopp,
         retained.brogyLuffy,
         retained.brogyShanks,
@@ -2154,7 +2470,7 @@ export const alabastaRelationships = {
       episode: 1144,
       chapter: 1110,
       value: [
-        retained.brogyRival,
+        retained.brogyRivalFormer,
         retained.brogyUsopp,
         retained.brogyLuffyRescue,
         retained.brogyShanks,
@@ -2310,12 +2626,21 @@ export const alabastaRelationships = {
       ],
     },
     {
+      episode: 127,
+      chapter: 211,
+      value: [
+        retained.crocodileLuffyDefeat,
+        retained.crocodileVivi,
+        retained.crocodileOneFormer,
+      ],
+    },
+    {
       episode: 130,
       chapter: 218,
       value: [
         retained.crocodileLuffyDefeat,
         retained.crocodileRobin,
-        retained.crocodileOne,
+        retained.crocodileOneFormer,
         retained.crocodileVivi,
       ],
     },
@@ -2324,7 +2649,7 @@ export const alabastaRelationships = {
       chapter: 540,
       value: [
         retained.crocodileLuffyEscape,
-        retained.crocodileOne,
+        retained.crocodileOneFormer,
         retained.crocodileRobin,
         retained.crocodileVivi,
       ],
@@ -2334,7 +2659,7 @@ export const alabastaRelationships = {
       chapter: 578,
       value: [
         retained.crocodileLuffyRescue,
-        retained.crocodileOne,
+        retained.crocodileOneFormer,
         retained.crocodileRobin,
         retained.crocodileVivi,
       ],
@@ -2374,11 +2699,21 @@ export const alabastaRelationships = {
       ],
     },
     {
+      episode: 127,
+      chapter: 211,
+      value: [
+        retained.cobraVivi,
+        retained.cobraIgaramMission,
+        retained.cobraPell,
+        retained.cobraChaka,
+      ],
+    },
+    {
       episode: 128,
       chapter: 213,
       value: [
         retained.cobraVivi,
-        retained.cobraIgaram,
+        retained.cobraIgaramMission,
         retained.cobraPell,
         retained.cobraChaka,
         retained.cobraLuffy,
@@ -2513,11 +2848,20 @@ export const alabastaRelationships = {
       ],
     },
     {
+      episode: 127,
+      chapter: 211,
+      value: [
+        retained.oneCrocodileFormer,
+        retained.oneDoublefingerFormer,
+        retained.oneZoro,
+      ],
+    },
+    {
       episode: 444,
       chapter: 541,
       value: [
         retained.oneCrocodileEscape,
-        retained.oneDoublefinger,
+        retained.oneDoublefingerFormer,
         retained.oneZoro,
       ],
     },
@@ -2526,7 +2870,7 @@ export const alabastaRelationships = {
       chapter: 593,
       value: [
         retained.oneCrocodileNewWorld,
-        retained.oneDoublefinger,
+        retained.oneDoublefingerFormer,
         retained.oneZoro,
       ],
     },
@@ -2535,7 +2879,7 @@ export const alabastaRelationships = {
       chapter: 1058,
       value: [
         retained.oneCrocodileGuild,
-        retained.oneDoublefinger,
+        retained.oneDoublefingerFormer,
         retained.oneZoro,
       ],
     },

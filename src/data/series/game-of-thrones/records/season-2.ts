@@ -2522,6 +2522,7 @@ export const season2: ThronesSaga = {
     // Things" (episode 4) and in Jon IV of A Game of Thrones (site chapter
     // 27; Game of Thrones Wiki and A Wiki of Ice and Fire, Randyll Tarly).
     'randyll-tarly': {
+      relationships: season2Relationships['randyll-tarly'],
       role: [
         {
           episode: 56,

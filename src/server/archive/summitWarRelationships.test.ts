@@ -68,7 +68,13 @@ describe.each(LOCALES)('Summit War verified story events in %s', (locale) => {
     expect(pair('hannyabal', 'magellan', ep(1300))?.type).toBe(
       label('Superior', 'Superiore'),
     )
+    expect(pair('magellan', 'hannyabal', ch(660))?.type).toBe(
+      label('Deputy', 'Vice'),
+    )
     expect(pair('magellan', 'hannyabal', ch(664))?.type).toBe(
+      label('Former deputy', 'Ex vice'),
+    )
+    expect(pair('magellan', 'hannyabal', ep(1300))?.type).toBe(
       label('Deputy', 'Vice'),
     )
     expect(pair('magellan', 'hannyabal', ch(665))?.type).toBe(
