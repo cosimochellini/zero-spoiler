@@ -41,8 +41,8 @@ export interface StopNamesProps {
 
 /**
  * Reached names stay written at every zoom, with leaders when they need room.
- * A place's map keeps them inside its stretch (`bounds`) and sets its own
- * stop's name in gold (`marked`).
+ * A place's map keeps them inside its stretch (`bounds`), leaves out one that
+ * would cover another, and sets its own stop's name in gold (`marked`).
  */
 export function StopNames({
   bounds,

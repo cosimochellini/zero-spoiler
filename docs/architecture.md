@@ -1118,8 +1118,12 @@ the framed map to the whole one: all that shows is sent, and nothing the whole
 map lacks. That the rest is left out is checked by size alone, on `winterfell`
 and `pennytree`.
 
-**The names on a place's map.** On a world with a route every reached stop in
-the frame is named, by the places page's own layout (`StopNames`). On a
+**The names on a place's map.** On a world with a route the reached stops in the
+frame are named by the places page's own layout (`StopNames`), the page's own
+first. A name with no clear place left that would cover one before it is left
+out, and its place keeps its dot (#2408); the places page's chart, which zooms,
+writes every name. Only reached stops take part, so a name left out says nothing
+of what lies under fog. `PlaceMap.test.tsx` checks every open place. On a
 routeless world the server chooses the names that fit and sends them with the
 map (`names`, `fitNames` in `placeNames.server.ts`, #2402): the page's own place
 always, then the regions, then the other places nearest first, each right beside

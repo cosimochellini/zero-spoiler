@@ -44,6 +44,14 @@ export function labelsOverlap(a: LabelBox, b: LabelBox): boolean {
   )
 }
 
+/** Whether two boxes lie on one another, the reading gap aside. */
+function covers(a: LabelBox, b: LabelBox): boolean {
+  return (
+    Math.abs(a.x - b.x) < (a.width + b.width) / HALVES
+    && Math.abs(a.y - b.y) < (a.height + b.height) / HALVES
+  )
+}
+
 /** Clamp a box centre while leaving a reading margin at both edges. */
 function clamp(
   at: number,
@@ -90,7 +98,7 @@ function labelBoxIn(spot: NameSpot, frame: LabelFrame): LabelBox {
   )
 }
 
-/** A name may wrap, but never disappears because another name is nearby. */
+/** A name's box beside its point, wrapped where it is too long for one line. */
 function preferredBox(spot: NameSpot, frame: LabelFrame, room: Rect): LabelBox {
   const raw = labelBoxIn(spot, frame)
   const width = Math.min(raw.width, WIDTH, room.width - MARGIN * HALVES)
@@ -257,7 +265,10 @@ function firstClear(
   return undefined
 }
 
-/** Prefer short leaders; use the whole world if adjacent columns are full. */
+/**
+ * Prefer short leaders; use the whole world if adjacent columns are full. With
+ * no clear place left the name stands beside its point, whatever is there.
+ */
 function freeBox(wanted: LabelBox, obstacles: Obstacles, room: Rect): LabelBox {
   const rows: Rows = new Map()
   // Keep leaders near their island before looking across the whole world.
@@ -302,11 +313,16 @@ export interface LayoutOptions {
 /**
  * Every name's box, in order, each found room by the search after the
  * dots, the reader's own label and the names before it.
+ *
+ * With no clear place left, a name on the whole chart may cover another: a
+ * reader can zoom in. A place's stretch (`bounds`) does not zoom, so a name
+ * that would cover one before it gets `undefined` and its place keeps its dot
+ * alone (#2408). The first name, the page's own, is always written.
  */
 export function layoutWith(
   spots: NameSpot[],
   { frame, here, search }: LayoutOptions,
-): LabelBox[] {
+): (LabelBox | undefined)[] {
   const room = roomOf(frame)
   for (const { at } of spots) {
     const point = project(at, frame.orientation, frame.box)
@@ -320,9 +336,16 @@ export function layoutWith(
   if (here !== null) {
     search.add(currentBox(here, frame))
   }
-  const labels: LabelBox[] = []
+  const labels: (LabelBox | undefined)[] = []
   for (const spot of spots) {
     const label = search.place(preferredBox(spot, frame, room), room)
+    if (
+      frame.bounds !== undefined
+      && labels.some((other) => other !== undefined && covers(label, other))
+    ) {
+      labels.push(undefined)
+      continue
+    }
     labels.push(label)
     search.add(label)
   }
@@ -331,14 +354,15 @@ export function layoutWith(
 }
 
 /**
- * All reached names get a position, using reached points alone. Nearby labels
- * move with a leader to their island; covered stops cannot influence placement.
+ * Where each reached name goes, using reached points alone; `undefined` for one
+ * left out (`layoutWith`). Nearby labels move with a leader to their island;
+ * covered stops cannot influence placement.
  */
 export function layoutLabels(
   spots: NameSpot[],
   frame: LabelFrame,
   here: NameSpot | null = null,
-): LabelBox[] {
+): (LabelBox | undefined)[] {
   const obstacles = new Obstacles()
 
   return layoutWith(spots, {
