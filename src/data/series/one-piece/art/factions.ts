@@ -21,6 +21,10 @@ import {
   waterSevenFactionArt,
   waterSevenFactionRedrawn,
 } from './water-seven.factions'
+import {
+  wholeCakeFactionArt,
+  wholeCakeFactionRedrawn,
+} from './whole-cake.factions'
 
 /** The factions' drawings, one object or emblem each, with no lettering. */
 export const factionArt = {
@@ -1021,6 +1025,7 @@ export const factionArt = {
   ...wanoFactionArt,
   ...eggheadFactionArt,
   ...elbafFactionArt,
+  ...wholeCakeFactionArt,
   ...thrillerBarkFactionArt,
   ...fishManIslandFactionArt,
 } satisfies Drawings
@@ -1363,4 +1368,5 @@ export const factionRedrawn: Redrawings = {
   ...waterSevenFactionRedrawn,
   ...wanoFactionRedrawn,
   ...eggheadFactionRedrawn,
+  ...wholeCakeFactionRedrawn,
 }

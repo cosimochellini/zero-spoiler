@@ -1670,8 +1670,8 @@ export const eastBlueRelationships = {
     // Zeus is first selected at the permanent partnership; no earlier servant
     // state is authored.
     {
-      episode: 1038,
-      chapter: 1016,
+      episode: 1040,
+      chapter: 1018,
       value: [
         retained.namiMonkeyDLuffyCaptain,
         retained.namiBellMereAdoptiveMother,

@@ -2598,6 +2598,26 @@ export const eastBlue: OnePieceSaga = {
           factions: ['straw-hat-pirates'],
           value: STRAW_HATS,
         },
+        // Told as the family's third son; the tie of birth closes when his
+        // father cuts him off, in both media (#2420).
+        {
+          episode: 763,
+          chapter: 812,
+          factions: ['straw-hat-pirates', 'vinsmoke-family'],
+          value: {
+            it: 'Pirati di Cappello di Paglia; per nascita, terzo figlio della famiglia Vinsmoke',
+            en: 'Straw Hat Pirates; by birth, third son of the Vinsmoke family',
+          },
+        },
+        {
+          episode: 804,
+          chapter: 841,
+          factions: ['straw-hat-pirates'],
+          value: {
+            it: 'Pirati di Cappello di Paglia; nato Vinsmoke, rinnegato dal padre',
+            en: 'Straw Hat Pirates; born a Vinsmoke, disowned by his father',
+          },
+        },
       ],
       origin: [
         {

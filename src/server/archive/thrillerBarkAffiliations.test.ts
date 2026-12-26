@@ -95,29 +95,6 @@ const AFFILIATIONS: Step[] = [
     ],
   },
   {
-    id: 'lola',
-    episode: 375,
-    chapter: 483,
-    from: ['Pirati Rolling, capitano', 'Rolling Pirates, captain'],
-    to: [
-      `Pirati Rolling, capitano; ${ASSOCIATION[0]}`,
-      `Rolling Pirates, captain; ${ASSOCIATION[1]}`,
-    ],
-  },
-  {
-    id: 'lola',
-    episode: 797,
-    chapter: 835,
-    from: [
-      `Pirati Rolling, capitano; ${ASSOCIATION[0]}`,
-      `Rolling Pirates, captain; ${ASSOCIATION[1]}`,
-    ],
-    to: [
-      `Pirati Rolling, figlia di Big Mom; ${ASSOCIATION[0]}`,
-      `Rolling Pirates, daughter of Big Mom; ${ASSOCIATION[1]}`,
-    ],
-  },
-  {
     id: 'risky-brothers',
     episode: 370,
     chapter: 476,

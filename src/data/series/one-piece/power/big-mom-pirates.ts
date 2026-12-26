@@ -98,11 +98,11 @@ export const BIG_MOM_PIRATES: PowerBody<OnePieceVocabulary> = {
     // anime shows both arriving at the chateau earlier, in episodes 826 and
     // 827; their seats wait for the episode that adapts the chapter.
     minister(
-      { en: 'Minister of Beans', it: 'Ministro dei fagioli' },
+      { en: 'Minister of Beans', it: 'Ministro dei fagiolini' },
       { episode: 834, chapter: 864, value: 'charlotte-daifuku' },
     ),
     minister(
-      { en: 'Minister of Browning', it: 'Ministro della doratura' },
+      { en: 'Minister of Browning', it: 'Ministro della tostatura' },
       { episode: 834, chapter: 864, value: 'charlotte-oven' },
     ),
     // Ch. 877 p.14: Amande's post is told.

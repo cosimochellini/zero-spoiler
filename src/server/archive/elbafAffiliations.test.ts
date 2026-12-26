@@ -12,8 +12,10 @@ import {
   lineCases,
   linesOf,
   type LineTimeline,
-  pageText,
   textsOf,
+  type Untold,
+  untoldCases,
+  whoSays,
 } from '~/test/affiliationLines'
 import {
   coveredOn,
@@ -260,30 +262,6 @@ const TIMELINES: LineTimeline[] = [
     ],
   ],
   [
-    'charlotte-linlin',
-    'affiliation',
-    [
-      [
-        786,
-        831,
-        'Pirati di Big Mom, capitano; Imperatore',
-        'Big Mom Pirates, captain; Emperor',
-      ],
-      [
-        958,
-        957,
-        'Pirati di Big Mom, capitano; Imperatore; un tempo dei Pirati Rocks',
-        'Big Mom Pirates, captain; Emperor; once of the Rocks Pirates',
-      ],
-      [
-        1080,
-        1053,
-        'Pirati di Big Mom, capitano; caduta a Wano; un tempo dei Pirati Rocks',
-        'Big Mom Pirates, captain; fell at Wano; once of the Rocks Pirates',
-      ],
-    ],
-  ],
-  [
     'streusen',
     'affiliation',
     [
@@ -323,30 +301,6 @@ const TIMELINES: LineTimeline[] = [
         866,
         'Erbaf, anziano; un tempo uno dei due capitani dei Pirati Giganti Guerrieri',
         'Elbaph, elder; once co-captain of the Giant Warrior Pirates',
-      ],
-    ],
-  ],
-  [
-    'bakkin',
-    'affiliation',
-    [
-      [
-        752,
-        802,
-        'Al seguito del figlio, Edward Weeble',
-        'At the side of her son, Edward Weevil',
-      ],
-      [
-        890,
-        909,
-        'Al seguito del figlio; un tempo piratessa, sulla stessa nave di Barbabianca',
-        'At her son’s side; once a pirate, on the same ship as Whitebeard',
-      ],
-      [
-        1105,
-        1073,
-        'Al seguito del figlio; un tempo dei Pirati Rocks, sulla stessa nave di Barbabianca',
-        'At her son’s side; once of the Rocks Pirates, on the same ship as Whitebeard',
       ],
     ],
   ],
@@ -822,7 +776,7 @@ const ALBUM: {
 }[] = [
   {
     fruit: 'soul-soul-fruit',
-    keeps: ['big-mom-pirates', 'independent'],
+    keeps: ['big-mom-pirates', 'charlotte-family', 'sheeps-house'],
     gains: 'rocks-pirates',
     chapter: 1156,
     closes: 1165,
@@ -911,18 +865,8 @@ const HIDDEN: Hidden[] = [
 
 const ROYALS = ['loki', 'harald', 'hajrudin', 'jarul']
 
-/**
- * What nobody's page may hint at one step below its scene: facts, summary,
- * log, stories and relationship cards, in both languages. Someone's page must
- * say it at the gate, or the words are the wrong ones.
- */
-const UNTOLD: {
-  chapter: number
-  episode: null | number
-  on: string[]
-  said: RegExp
-  what: string
-}[] = [
+/** What nobody's page may hint at one step below its scene. */
+const UNTOLD: Untold[] = [
   {
     what: 'the twins',
     on: ['shanks', 'figarland-shamrock', 'figarland-garling'],
@@ -995,13 +939,6 @@ const UNTOLD: {
   },
 ]
 
-const UNTOLD_CASES = UNTOLD.flatMap(({ chapter, episode, ...row }) => [
-  ...(episode === null ?
-    []
-  : [{ ...row, gate: episode, unit: 'episode' as const }]),
-  { ...row, gate: chapter, unit: 'chapter' as const },
-])
-
 describe('the affiliations and roles of the characters Elbaph’s groups touch', () => {
   it.each(lineCases(TIMELINES))(
     'tell the $field of $id from $unit $gate to $until, not before',
@@ -1064,14 +1001,11 @@ describe('the affiliations and roles of the characters Elbaph’s groups touch',
     },
   )
 
-  it.each(UNTOLD_CASES)(
+  it.each(untoldCases(UNTOLD))(
     'hint at $what on no page before $unit $gate',
-    ({ gate, on, said, unit }) => {
-      const saying = (count: number): string[] =>
-        on.filter((id) => said.test(pageText(id, unit, count)))
-
-      expect(saying(gate - 1)).toStrictEqual([])
-      expect(saying(gate)).not.toStrictEqual([])
+    ({ gate, unit, ...untold }) => {
+      expect(whoSays(untold, unit, gate - 1)).toStrictEqual([])
+      expect(whoSays(untold, unit, gate)).not.toStrictEqual([])
     },
   )
 

@@ -1,7 +1,7 @@
 # One Piece's factions (#2006)
 
 The first 31 records of `src/data/series/one-piece/records/factions.ts`; each
-saga adds its own (#2009 to #2019),
+saga adds its own (#2009 to #2019, #2420),
 [the East Blue saga](one-piece-factions-east-blue.md),
 [the Alabasta saga](one-piece-factions-alabasta.md),
 [the Skypiea saga](one-piece-factions-skypiea.md),
@@ -11,13 +11,14 @@ saga adds its own (#2009 to #2019),
 [the Fish-Man Island saga](one-piece-factions-fish-man-island.md),
 [the Dressrosa saga](one-piece-factions-dressrosa.md),
 [the Wano saga](one-piece-factions-wano.md),
-[the Egghead saga](one-piece-factions-egghead.md) and
-[the Elbaph saga](one-piece-factions-elbaf.md) among them. They were every group
-of `src/i18n/dictionaries/one-piece/factions.ts` but `independent`. Read through
-the English One Piece MediaWiki API at the revisions linked below, on
-2026-12-25. No manga page, anime frame, subtitle or transcript was viewed: a
-synopsis says what is told in a scene, seldom the exact words. The pages open in
-#2008.
+[the Egghead saga](one-piece-factions-egghead.md),
+[the Elbaph saga](one-piece-factions-elbaf.md) and
+[the Whole Cake Island saga](one-piece-factions-whole-cake.md) among them. They
+were every group of `src/i18n/dictionaries/one-piece/factions.ts` but
+`independent`. Read through the English One Piece MediaWiki API at the revisions
+linked below, on 2026-12-25. No manga page, anime frame, subtitle or transcript
+was viewed: a synopsis says what is told in a scene, seldom the exact words. The
+pages open in #2008.
 
 ## Decisions (orchestrator, 2026-12-25)
 
@@ -189,9 +190,10 @@ both media 5 current and 0 former.
 With the members of [the East Blue saga](one-piece-factions-east-blue.md), T
 Bone, of [the Water Seven saga](one-piece-factions-water-seven.md), Sentomaru,
 of [the Summit War saga](one-piece-factions-summit-war.md), six members of
-[the Egghead saga](one-piece-factions-egghead.md) and Dragon, of
-[the Elbaph saga](one-piece-factions-elbaf.md), at the end of the anime 31
-current and 7 former; of the manga (chapter 1172) 31 and 8.
+[the Egghead saga](one-piece-factions-egghead.md), Dragon, of
+[the Elbaph saga](one-piece-factions-elbaf.md), and Gion and Tokikake, of
+[the Whole Cake Island saga](one-piece-factions-whole-cake.md), at the end of
+the anime 33 current and 7 former; of the manga (chapter 1172) 33 and 8.
 
 | Member               | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | -------------------- | -------------: | --------------: | -------------: | --------------: |
@@ -478,8 +480,10 @@ anime 9 current and 0 former; of the manga (chapter 1172) 8 and 1.
 ### Big Mom Pirates
 
 With Bobbin, of
-[the Fish-Man Island saga](one-piece-factions-fish-man-island.md), at the end of
-the anime 17 current and 1 former; of the manga (chapter 1172) 17 and 1.
+[the Fish-Man Island saga](one-piece-factions-fish-man-island.md), and six
+members of [the Whole Cake Island saga](one-piece-factions-whole-cake.md), at
+the end of the anime 22 current and 2 former; of the manga (chapter 1172) 22
+and 2.
 
 | Member              | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | ------------------- | -------------: | --------------: | -------------: | --------------: |
@@ -537,9 +541,10 @@ the anime 13 current and 7 former; of the manga (chapter 1172) 13 and 7.
 ### Cipher Pol 0
 
 With Spandam and Hattori, of
-[the Water Seven saga](one-piece-factions-water-seven.md), and Maha and
-Guernica, of [the Wano saga](one-piece-factions-wano.md), at the end of the
-anime 10 current and 1 former; of the manga (chapter 1172) 10 and 1.
+[the Water Seven saga](one-piece-factions-water-seven.md), Maha and Guernica, of
+[the Wano saga](one-piece-factions-wano.md), and Stussy, of
+[the Whole Cake Island saga](one-piece-factions-whole-cake.md), at the end of
+the anime 10 current and 2 former; of the manga (chapter 1172) 10 and 2.
 
 | Member   | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | -------- | -------------: | --------------: | -------------: | --------------: |
@@ -564,9 +569,10 @@ of the anime 3 current and 0 former; of the manga (chapter 1172) 3 and 0.
 ### Beasts Pirates
 
 With Scratchmen Apoo, of
-[the Summit War saga](one-piece-factions-summit-war.md), and fifteen members of
-[the Wano saga](one-piece-factions-wano.md), at the end of the anime 24 current
-and 3 former; of the manga (chapter 1172) 22 and 5.
+[the Summit War saga](one-piece-factions-summit-war.md), fifteen members of
+[the Wano saga](one-piece-factions-wano.md), and Sheepshead, of
+[the Whole Cake Island saga](one-piece-factions-whole-cake.md), at the end of
+the anime 25 current and 3 former; of the manga (chapter 1172) 23 and 5.
 
 | Member        | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | ------------- | -------------: | --------------: | -------------: | --------------: |
@@ -667,38 +673,46 @@ anime 4 current and 1 former; of the manga (chapter 1172) 4 and 2.
 
 ## Left out
 
-Tags were filed for fruit eaters only (#988), so the texts of many members name
-a faction and carry no tag. Tagging them is #2009 to #2019. Until then their
-faction's list is short, except where its saga's issue has landed:
+Every character is read against every group since #2420. Whoever carries no tag
+at any bookmark, by reason, each with the detail in their saga's inventory:
 
-| Faction                            | Named in the text, not tagged                                                                      |
-| ---------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Marines                            | Gion, Tokikake                                                                                     |
-| Straw Hat Pirates                  | Surume, Zeus                                                                                       |
-| World Government                   | Nefertari Lili                                                                                     |
-| Kingdom of Alabasta                | Nefertari Lili                                                                                     |
-| Whitebeard Pirates                 | Kozuki Oden                                                                                        |
-| Cipher Pol 0                       | Guernica, Maha, Stussy                                                                             |
-| Big Mom Pirates                    | Charlotte Flampe, Charlotte Nusstorte, Napoleon, Prometheus, Randolph, Zeus                        |
-| Beasts Pirates                     | Alpacaman, Babanuki, Bao Huang, Daifugo, Dobon, Fuga, Hatcha, Holdem, Sheepshead, Solitaire, Speed |
-| Kozuki family                      | Komurasaki, Kozuki Hiyori                                                                          |
-| Ninja-Pirate-Mink-Samurai Alliance | Hyogoro                                                                                            |
-| Nine Red Scabbards                 | Ashura Doji, Denjiro, Inuarashi, Kawamatsu, Kiku, Kyoshiro                                         |
-| Kurozumi family                    | Kazenbo                                                                                            |
+- **A shop, a house or a job, no group**: Makino, Zeff, Carne, Patty, Kaya,
+  Merry, Kureha, Hiluluk, Camie, Pappag, Disco, Haredas, Shyarly, Den, Gatz,
+  Chimney, Tsuru of the tea house.
+- **Residents, villagers and their officers**: Rika, Boodle, Nojiko, Genzo,
+  Toto, Conis, Pagaya, Tonjit, Heracles, Iscat, Colon.
+- **On their own or in a pair**: Gaimon, Johnny, Yosaku, Jean Ango, Spartan,
+  Rock and Scotch, Urashima, Biblo.
+- **Animals, weapons and other beings**: Chouchou, the Lord of the Coast,
+  Hasami, Pierre, Su, Nola, Surume, Ucy, Zunesha, Emet, Cerberus, Ragnir.
+- **A crew or a gang no synopsis names**: Higuma, Roshio, Doma, Whitey Bay,
+  Little Oars Jr., Demalo Black, Joy Boy.
+- **Kin or a pupil of someone, with no group of their own**: Kuina, Rouge, Lami,
+  Pound, Mocha, Toko.
+- **Already former when they are told**: Gan Fall, Gedatsu, Spandine, Jarul,
+  Jorul.
+- **A second record of someone who has the tag**: Komurasaki, Tenguyama Hitetsu.
+- **No group told**: Noland, whose kingdom has no page here; Im, on the Empty
+  Throne; Lili, still `missing` at chapter 1172.
+
+The Ninja-Pirate-Mink-Samurai Alliance has three members tagged out of some
+thirty-five:
+[the exact list](one-piece-factions-whole-cake.md#the-alliance-one-pass-before-2008)
+is due before #2008.
 
 ### Under fog in one faction alone
 
 Six people's records open in two factions at once. Each is covered on the page
 of the faction that opens last, and never counted on the other:
 
-| Character            | Opens     | Covered on            | Shown under fog       | Never counted on |
-| -------------------- | --------- | --------------------- | --------------------- | ---------------- |
-| Crocodile            | 92 / 155  | Baroque Works         | 64–91 / 107–154       | Warlords         |
-| Donquixote Rosinante | 704 / 768 | Donquixote Pirates    | 618–703 / 692–767     | Marines          |
-| Charlotte Linlin     | 786 / 831 | Big Mom Pirates       | 571–785 / 653–830     | Emperors         |
-| Gecko Moria          | 349 / 455 | Thriller Bark Pirates | never, same threshold | Warlords         |
-| Boa Hancock          | 410 / 516 | Kuja Pirates          | never, same threshold | Warlords         |
-| Kaido                | 739 / 795 | Beasts Pirates        | never, same threshold | Emperors         |
+| Character            | Opens     | Covered on            | Shown under fog       | Never counted on          |
+| -------------------- | --------- | --------------------- | --------------------- | ------------------------- |
+| Crocodile            | 92 / 155  | Baroque Works         | 64–91 / 107–154       | Warlords                  |
+| Donquixote Rosinante | 704 / 768 | Donquixote Pirates    | 618–703 / 692–767     | Marines                   |
+| Charlotte Linlin     | 786 / 831 | Charlotte family      | 763–785 / 812–830     | Emperors, Big Mom Pirates |
+| Gecko Moria          | 349 / 455 | Thriller Bark Pirates | never, same threshold | Warlords                  |
+| Boa Hancock          | 410 / 516 | Kuja Pirates          | never, same threshold | Warlords                  |
+| Kaido                | 739 / 795 | Beasts Pirates        | never, same threshold | Emperors                  |
 
 A tile prints a threshold and no name, so it says only that some member's record
 opens there. Crocodile's does not say that he is the head, or a Warlord: the

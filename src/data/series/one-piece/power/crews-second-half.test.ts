@@ -375,8 +375,8 @@ describe('the crews of the second half', () => {
         'Ministro della panna montata',
         'Ministro del formaggio',
         'Ministra della frutta',
-        'Ministro dei fagioli',
-        'Ministro della doratura',
+        'Ministro dei fagiolini',
+        'Ministro della tostatura',
         'Ministra di Nuts Island',
       ],
     ])

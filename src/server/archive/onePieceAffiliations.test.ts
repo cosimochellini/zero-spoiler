@@ -128,15 +128,6 @@ const MOVED: Moved[] = [
     'Franky Family, boss; once Tom’s apprentice',
     'Straw Hat Pirates',
   ],
-  ['lola', 370, 476, undefined, 'Rolling Pirates, captain'],
-  // #1109: ch 835 p. 19, which ep 797 adapts, shows she is Big Mom's daughter.
-  [
-    'lola',
-    797,
-    835,
-    'Rolling Pirates, captain; Thriller Bark Victims’ Association',
-    'Rolling Pirates, daughter of Big Mom; Thriller Bark Victims’ Association',
-  ],
   [
     'shiryu',
     452,
@@ -177,13 +168,6 @@ const MOVED: Moved[] = [
   ['jabra', 1117, 1083, 'Cipher Pol 9', 'Cipher Pol 0'],
   ['kumadori', 1117, 1083, 'Cipher Pol 9', 'Cipher Pol 0'],
   ['fukurou', 1117, 1083, 'Cipher Pol 9', 'Cipher Pol 0'],
-  [
-    'carrot',
-    1083,
-    1056,
-    'Mokomo Dukedom, Inuarashi Musketeers',
-    'Mokomo Dukedom, ruler',
-  ],
   // #1196: the rank of governor-general is told at ch 922 p.10, ep 913, not
   // at the crew's debut.
   [
@@ -239,49 +223,6 @@ const MOVED: Moved[] = [
     'Kuri, Wano, a child of Amigasa Village',
     'Kozuki retainers, apprentice',
   ],
-  [
-    'charlotte-linlin',
-    1080,
-    1053,
-    'Big Mom Pirates, captain; Emperor; once of the Rocks Pirates',
-    'Big Mom Pirates, captain; fell at Wano; once of the Rocks Pirates',
-  ],
-  [
-    'stussy',
-    841,
-    871,
-    'Underworld, queen of the pleasure district',
-    'Cipher Pol 0',
-  ],
-  [
-    'stussy',
-    1104,
-    1072,
-    'Cipher Pol 0',
-    'Cipher Pol 0, defector, a clone made by MADS',
-  ],
-  [
-    'sheepshead',
-    757,
-    808,
-    'Pirates, a party hunting a samurai',
-    'Beasts Pirates, headliner of the Gifters',
-  ],
-  [
-    'zeus',
-    865,
-    890,
-    'Big Mom Pirates, Big Mom’s homie',
-    'Straw Hat Pirates, Nami’s servant',
-  ],
-  ['zeus', 1033, 1013, 'Back under Big Mom’s command', 'Cast off by Big Mom'],
-  [
-    'zeus',
-    1040,
-    1018,
-    'Cast off by Big Mom',
-    'Straw Hat Pirates, Nami’s partner',
-  ],
   // #1091: the steps the crews' seats on the power page stand on.
   [
     'monkey-d-luffy',
@@ -297,7 +238,6 @@ const MOVED: Moved[] = [
     'Pirate hunter on his own account',
     'Straw Hat Pirates',
   ],
-  ['sanji', 30, 68, 'Baratie, sous-chef', 'Straw Hat Pirates'],
   ['nami', 44, 95, 'On her own, against Arlong', 'Straw Hat Pirates'],
   [
     'tony-tony-chopper',

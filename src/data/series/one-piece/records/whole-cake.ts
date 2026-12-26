@@ -1,6 +1,11 @@
 import { inFleet, reopened } from '~/data/series/one-piece/steps'
+import type { LocalizedText } from '~/data/types'
 
-import type { OnePieceSaga } from './saga'
+import type {
+  OnePieceAffiliation,
+  OnePieceFactions,
+  OnePieceSaga,
+} from './saga'
 import { wanoChronicles } from './wano.chronicle'
 import { wholeCakeChronicles } from './whole-cake.chronicle'
 import { wholeCakeRelationships } from './whole-cake.relationships'
@@ -34,6 +39,8 @@ const SWEET_COMMANDER_ROLE = {
   en: 'Big Mom’s Sweet Commander',
 }
 
+const MOKOMO = { it: 'Ducato di Mokomo', en: 'Mokomo Dukedom' }
+
 const MOKOMO_MUSKETEERS = {
   it: 'Ducato di Mokomo, Moschettieri di Cane-tempesta',
   en: 'Mokomo Dukedom, Inuarashi Musketeers',
@@ -51,9 +58,43 @@ const BIG_MOM_DAUGHTER = {
 
 const MARY_GEOISE = { it: 'Mary Geoise', en: 'Mary Geoise' }
 
+/** A line that closes on the family its owner is of. */
+const ofFamily = (
+  line: LocalizedText,
+  family: 'Charlotte' | 'Vinsmoke',
+): LocalizedText => ({
+  it: `${line.it}; famiglia ${family}`,
+  en: `${line.en}; ${family} family`,
+})
+
+/** The groups of Big Mom’s children who serve in her crew. */
+const CHARLOTTE_CREW: OnePieceFactions = ['big-mom-pirates', 'charlotte-family']
+
+/** The groups of Judge and the children who serve under him. */
+const VINSMOKE_ARMY: OnePieceFactions = ['germa-66', 'vinsmoke-family']
+
+const BIG_MOM_CREW = { it: 'Pirati di Big Mom', en: 'Big Mom Pirates' }
+
+const BIG_MOM_HOMIE = {
+  it: 'Pirati di Big Mom, homie di Big Mom',
+  en: 'Big Mom Pirates, Big Mom’s homie',
+}
+
+const FIRE_TANK = { it: 'Pirati Firetank', en: 'Fire Tank Pirates' }
+
+const MARINE_VICE_ADMIRAL = {
+  it: 'Marina, viceammiraglio',
+  en: 'Marines, vice admiral',
+}
+
+const BIG_MOM_RAISED = {
+  it: 'Pirati di Big Mom, capitano; Imperatore; a capo della famiglia Charlotte; un tempo tra i bambini della Casa delle Pecorelle',
+  en: 'Big Mom Pirates, captain; Emperor; head of the Charlotte family; once among the children of the Sheep’s House',
+}
+
 const BIG_MOM_FALLEN = {
-  it: 'Pirati di Big Mom, capitano; caduta a Wano; un tempo dei Pirati Rocks',
-  en: 'Big Mom Pirates, captain; fell at Wano; once of the Rocks Pirates',
+  it: 'Pirati di Big Mom, capitano; caduta a Wano; a capo della famiglia Charlotte; un tempo tra i bambini della Casa delle Pecorelle, poi dei Pirati Rocks',
+  en: 'Big Mom Pirates, captain; fell at Wano; head of the Charlotte family; once among the children of the Sheep’s House, then of the Rocks Pirates',
 }
 
 const STREUSEN_ONCE_OF_ROCKS = {
@@ -61,9 +102,119 @@ const STREUSEN_ONCE_OF_ROCKS = {
   en: 'Big Mom Pirates, head chef; once of the Rocks Pirates',
 }
 
+const ZEUS_SERVES_NAMI = {
+  it: 'Nuvola del tuono al servizio di Nami',
+  en: 'Thundercloud serving Nami',
+}
+
+const ZEUS_ONCE_OF_BIG_MOM = {
+  it: 'Al servizio di Nami; un tempo dei Pirati di Big Mom',
+  en: 'Nami’s servant; once of the Big Mom Pirates',
+}
+
 const BUCKIN_ONCE_OF_ROCKS = {
-  it: 'Al seguito del figlio; un tempo dei Pirati Rocks, sulla stessa nave di Barbabianca',
-  en: 'At her son’s side; once of the Rocks Pirates, on the same ship as Whitebeard',
+  it: 'Madre di Edward Weeble, prigioniero; un tempo dei Pirati Rocks, sulla stessa nave di Barbabianca, e del MADS',
+  en: 'Mother of the imprisoned Edward Weevil; once of the Rocks Pirates, on the same ship as Whitebeard, and of MADS',
+}
+
+interface DukeOfMokomo {
+  /** The force that serves him, and how his line names it. */
+  force: 'inuarashi-musketeers' | 'whale-forest-guardians'
+  opens: { chapter: number; episode: number }
+  title: LocalizedText
+}
+
+const ABOARD_BOTH_SHIPS = {
+  it: '; un tempo sulle navi di Barbabianca e di Roger',
+  en: '; once aboard Whitebeard’s and Roger’s ships',
+}
+
+const SCABBARDS: OnePieceFactions = ['nine-red-scabbards', 'kozuki-family']
+
+/**
+ * The dukes from the day the Scabbards are named: the flashback follows each
+ * aboard with Oden, from ship to ship and back to Wano. The line has told both
+ * ties, as past, since 772 / 820.
+ */
+function dukeAmongScabbards(
+  country: OnePieceFactions,
+  duke: LocalizedText,
+): OnePieceAffiliation[] {
+  const value = {
+    it: `${RED_SCABBARDS.it}; ${duke.it}${ABOARD_BOTH_SHIPS.it}`,
+    en: `${RED_SCABBARDS.en}; ${duke.en}${ABOARD_BOTH_SHIPS.en}`,
+  }
+  const factions: OnePieceFactions = [...SCABBARDS, ...country]
+
+  return [
+    { episode: 936, chapter: 939, factions, value },
+    {
+      episode: 964,
+      chapter: 964,
+      factions: [...factions, 'whitebeard-pirates'],
+      value,
+    },
+    {
+      episode: 966,
+      chapter: 966,
+      factions: [...factions, 'roger-pirates'],
+      value,
+    },
+    { episode: 968, chapter: 967, factions, value },
+    // He leaves the country to Carrot and stays in Wano to serve Momonosuke,
+    // ch 1056 / ep 1083.
+    {
+      episode: 1083,
+      chapter: 1056,
+      factions: SCABBARDS,
+      value: {
+        it: `${RED_SCABBARDS.it}; a Wano con Momonosuke${ABOARD_BOTH_SHIPS.it}`,
+        en: `${RED_SCABBARDS.en}; in Wano with Momonosuke${ABOARD_BOTH_SHIPS.en}`,
+      },
+    },
+  ]
+}
+
+/**
+ * The two dukes’ line, which differs by the title and the force alone: they
+ * serve Momonosuke, sailed with Oden and hand the country over together.
+ */
+function dukeOfMokomo({
+  force,
+  opens,
+  title,
+}: DukeOfMokomo): OnePieceAffiliation[] {
+  const country: OnePieceFactions = ['mokomo-dukedom', force]
+  const duke = {
+    it: `Ducato di Mokomo, ${title.it}`,
+    en: `Mokomo Dukedom, ${title.en}`,
+  }
+  const retainer = {
+    it: `${duke.it}; al servizio della famiglia Kozuki`,
+    en: `${duke.en}; retainer of the Kozuki family`,
+  }
+
+  return [
+    { ...opens, factions: country, value: duke },
+    // He serves Momonosuke, the heir of the Kozuki (#2017).
+    {
+      episode: 768,
+      chapter: 817,
+      factions: ['kozuki-family', ...country],
+      value: retainer,
+    },
+    // He tells of the two ships in chapter 820, episode 772 (#2017).
+    {
+      episode: 772,
+      chapter: 820,
+      factions: ['kozuki-family', ...country],
+      value: {
+        it: `${retainer.it}${ABOARD_BOTH_SHIPS.it}`,
+        en: `${retainer.en}${ABOARD_BOTH_SHIPS.en}`,
+      },
+    },
+    ...dukeAmongScabbards(country, duke),
+  ]
 }
 
 export const wholeCake: OnePieceSaga = {
@@ -100,7 +251,7 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 806,
       name: { it: 'Wanda', en: 'Wanda' },
       summary: {
-        it: 'Una mink cane che ferma le Guardie mentre attaccano Rufy, gli racconta come è stato distrutto il paese e gli offre un passaggio sulla sua cavalcatura.',
+        it: 'Una mink cane che ferma i Guardiani mentre attaccano Rufy, gli racconta come è stato distrutto il paese e gli offre un passaggio sulla sua cavalcatura.',
         en: 'A dog mink who stops the Guardians attacking Luffy, tells him how the country was ruined and offers him a ride on her mount.',
       },
       visual: { art: 'wanda', tint: 'red' },
@@ -138,8 +289,8 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 810,
       name: { it: 'Pedro', en: 'Pedro' },
       summary: {
-        it: 'Un mink giaguaro a capo dei Guardiani della foresta di Zo, che richiama i suoi uomini da Rufy quando Wanda garantisce per lui.',
-        en: 'A jaguar mink at the head of the Guardians of Zou’s forest, who calls his men off Luffy when Wanda vouches for him.',
+        it: 'Un mink giaguaro dei Guardiani della foresta di Zo, che li richiama da Rufy quando Wanda glielo chiede.',
+        en: 'A jaguar mink of the Guardians of Zou’s forest, who calls them off Luffy when Wanda asks him to.',
       },
       visual: { art: 'pedro', tint: 'green' },
     },
@@ -294,7 +445,7 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 860,
       name: { it: 'Stussy', en: 'Stussy' },
       summary: {
-        it: 'La regina del quartiere dei piaceri, invitata alle nozze tra i pezzi grossi della malavita, con un cappello da sole fiorito e una borsetta rosa.',
+        it: 'La regina dei quartieri del divertimento, invitata alle nozze tra i pezzi grossi della malavita, con un cappello da sole fiorito e una borsetta rosa.',
         en: 'The queen of the pleasure district, a guest at the wedding among the bosses of the underworld, in a sunhat with a flower and carrying a pink handbag.',
       },
       visual: { art: 'stussy', tint: 'lavender' },
@@ -420,7 +571,7 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 864,
       name: { it: 'Charlotte Oven', en: 'Charlotte Oven' },
       summary: {
-        it: 'Il ministro della doratura di Totto Land e il quarto figlio di Big Mom, che rende rovente tutto quello che tocca.',
+        it: 'Il ministro della tostatura di Totto Land e il quarto figlio di Big Mom, che rende rovente tutto quello che tocca.',
         en: 'The minister of browning of Totto Land and Big Mom’s fourth son, who makes whatever he touches burning hot.',
       },
       visual: { art: 'charlotte-oven', tint: 'vermilion' },
@@ -432,7 +583,7 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 864,
       name: { it: 'Charlotte Daifuku', en: 'Charlotte Daifuku' },
       summary: {
-        it: 'Il ministro dei fagioli di Totto Land e il terzo figlio di Big Mom, dal cui corpo esce un genio gigantesco.',
+        it: 'Il ministro dei fagiolini di Totto Land e il terzo figlio di Big Mom, dal cui corpo esce un genio gigantesco.',
         en: 'The minister of beans of Totto Land and Big Mom’s third son, out of whose body comes a giant genie.',
       },
       visual: { art: 'charlotte-daifuku', tint: 'teal' },
@@ -991,18 +1142,29 @@ export const wholeCake: OnePieceSaga = {
       relationships: wholeCakeRelationships.wanda,
       chronicle: wholeCakeChronicles.wanda,
       // Not a musketeer role: she is first shown as a musketeer at 758.
-      role: {
-        it: 'Mink del Ducato di Mokomo',
-        en: 'Mink of the Mokomo Dukedom',
-      },
+      role: { it: 'Mink di Zo', en: 'Mink of Zou' },
       log: {
-        it: 'Indica agli sbarcati la strada per la Foresta del Fianco Destro e corre via in sella a Warney. Quando le Guardie attaccano Rufy, che è entrato nella loro foresta, le ferma: il loro compito è cacciare gli invasori, e lei promette di portarlo fuori. Dice che il paese si chiama Ducato di Mokomo e che è stato distrutto, poi offre a Rufy un passaggio sulla sua cavalcatura.',
-        en: 'She tells the new arrivals the way to the Rightflank Forest and rides off on Warney. When the Guardians attack Luffy for entering their forest, she stops them: their job is to throw invaders out, and she promises to take him away. She says the country is the Mokomo Dukedom and that it has been laid waste, then offers Luffy a ride on her mount.',
+        it: 'Indica agli sbarcati la strada per la Foresta del Fianco Destro e corre via in sella a Warney. Quando i Guardiani attaccano Rufy, che è entrato nella loro foresta, li ferma: il loro compito è cacciare gli invasori, e lei promette di portarlo fuori. Dice che il paese è stato distrutto, poi offre a Rufy un passaggio sulla sua cavalcatura.',
+        en: 'She tells the new arrivals the way to the Rightflank Forest and rides off on Warney. When the Guardians attack Luffy for entering their forest, she stops them: their job is to throw invaders out, and she promises to take him away. She says that the country has been laid waste, then offers Luffy a ride on her mount.',
       },
       // Seen unnamed at 753, named at 754; she is first shown as one of the
       // duke's musketeers at 758.
       status: [{ episode: 754, chapter: 806, value: 'alive' }],
-      affiliation: [{ episode: 758, chapter: 809, value: MOKOMO_MUSKETEERS }],
+      affiliation: [
+        // The country is named in ch 807 / ep 753.
+        {
+          episode: 754,
+          chapter: 807,
+          factions: ['mokomo-dukedom'],
+          value: MOKOMO,
+        },
+        {
+          episode: 758,
+          chapter: 809,
+          factions: ['mokomo-dukedom', 'inuarashi-musketeers'],
+          value: MOKOMO_MUSKETEERS,
+        },
+      ],
       origin: [{ episode: 754, chapter: 806, place: 'zou', value: ZOU }],
     },
     'carrot': {
@@ -1045,15 +1207,27 @@ export const wholeCake: OnePieceSaga = {
         { episode: 996, chapter: 987, value: 'alive' },
       ],
       affiliation: [
+        {
+          episode: 753,
+          chapter: 807,
+          factions: ['mokomo-dukedom'],
+          value: MOKOMO,
+        },
         // Dated at 758, where the musketeers are first shown.
-        { episode: 758, chapter: 809, value: MOKOMO_MUSKETEERS },
+        {
+          episode: 758,
+          chapter: 809,
+          factions: ['mokomo-dukedom', 'inuarashi-musketeers'],
+          value: MOKOMO_MUSKETEERS,
+        },
         // Appointed in ch 1056 / ep 1083.
         {
           episode: 1083,
           chapter: 1056,
+          factions: ['mokomo-dukedom'],
           value: {
-            it: 'Ducato di Mokomo, sovrana',
-            en: 'Mokomo Dukedom, ruler',
+            it: 'Ducato di Mokomo, sovrana; un tempo dei Moschettieri di Cane-tempesta',
+            en: 'Mokomo Dukedom, ruler; once of the Inuarashi Musketeers',
           },
         },
       ],
@@ -1086,98 +1260,41 @@ export const wholeCake: OnePieceSaga = {
         en: 'He is the ruler of the day of the Mokomo Dukedom, and another ruler holds the night. He woke from a coma after the raid and receives the Straw Hats in his sickbed, bandaged and wrapped in a robe, to thank them for saving his country. Wanda calls him the strongest warrior in the country, and when Luffy says he looks very strong he answers that a man who was beaten has no right to the word.',
       },
       status: [{ episode: 758, chapter: 808, value: 'alive' }],
-      affiliation: [
-        {
-          episode: 758,
-          chapter: 808,
-          value: {
-            it: 'Ducato di Mokomo, sovrano del giorno',
-            en: 'Mokomo Dukedom, ruler of the day',
-          },
+      affiliation: dukeOfMokomo({
+        force: 'inuarashi-musketeers',
+        opens: { episode: 758, chapter: 808 },
+        title: {
+          it: 'sovrano del giorno, con i Moschettieri di Cane-tempesta',
+          en: 'ruler of the day, with the Inuarashi Musketeers',
         },
-        // He serves Momonosuke, the heir of the Kozuki (#2017).
-        {
-          episode: 768,
-          chapter: 817,
-          factions: ['kozuki-family'],
-          value: {
-            it: 'Ducato di Mokomo, sovrano del giorno; al servizio della famiglia Kozuki',
-            en: 'Mokomo Dukedom, ruler of the day; retainer of the Kozuki family',
-          },
-        },
-        // He tells of the two ships in chapter 820, episode 772 (#2017).
-        {
-          episode: 772,
-          chapter: 820,
-          factions: ['kozuki-family'],
-          value: {
-            it: 'Ducato di Mokomo, sovrano del giorno; al servizio della famiglia Kozuki; un tempo sulle navi di Barbabianca e di Roger',
-            en: 'Mokomo Dukedom, ruler of the day; retainer of the Kozuki family; once aboard Whitebeard’s and Roger’s ships',
-          },
-        },
-        // The Scabbards are named, ch 939 / ep 936.
-        {
-          episode: 936,
-          chapter: 939,
-          factions: ['nine-red-scabbards', 'kozuki-family'],
-          value: {
-            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano del giorno; un tempo sulle navi di Barbabianca e di Roger',
-            en: 'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the day; once aboard Whitebeard’s and Roger’s ships',
-          },
-        },
-        // The flashback follows him aboard with Oden, from ship to ship and back
-        // to Wano; the line has told both ties, as past, since 772 / 820.
-        {
-          episode: 964,
-          chapter: 964,
-          factions: [
-            'nine-red-scabbards',
-            'kozuki-family',
-            'whitebeard-pirates',
-          ],
-          value: {
-            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano del giorno; un tempo sulle navi di Barbabianca e di Roger',
-            en: 'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the day; once aboard Whitebeard’s and Roger’s ships',
-          },
-        },
-        {
-          episode: 966,
-          chapter: 966,
-          factions: ['nine-red-scabbards', 'kozuki-family', 'roger-pirates'],
-          value: {
-            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano del giorno; un tempo sulle navi di Barbabianca e di Roger',
-            en: 'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the day; once aboard Whitebeard’s and Roger’s ships',
-          },
-        },
-        {
-          episode: 968,
-          chapter: 967,
-          factions: ['nine-red-scabbards', 'kozuki-family'],
-          value: {
-            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano del giorno; un tempo sulle navi di Barbabianca e di Roger',
-            en: 'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the day; once aboard Whitebeard’s and Roger’s ships',
-          },
-        },
-        // He stays in Wano to serve Momonosuke, ch 1056 / ep 1083.
-        {
-          episode: 1083,
-          chapter: 1056,
-          factions: ['nine-red-scabbards', 'kozuki-family'],
-          value: {
-            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; a Wano con Momonosuke; un tempo sulle navi di Barbabianca e di Roger',
-            en: 'Nine Red Scabbards, retainer of the Kozuki family; in Wano with Momonosuke; once aboard Whitebeard’s and Roger’s ships',
-          },
-        },
-      ],
+      }),
       origin: [{ episode: 758, chapter: 808, place: 'zou', value: ZOU }],
     },
     'pedro': {
       relationships: wholeCakeRelationships.pedro,
       chronicle: wholeCakeChronicles.pedro,
-      role: { it: 'Capitano dei Guardiani', en: 'Captain of the Guardians' },
+      role: [
+        {
+          episode: 757,
+          chapter: 810,
+          value: {
+            it: 'Uno dei Guardiani di Zo',
+            en: 'One of Zou’s Guardians',
+          },
+        },
+        // His box tells his rank in chapter 814; episode 765 says it.
+        {
+          episode: 765,
+          chapter: 814,
+          value: {
+            it: 'Capitano dei Guardiani',
+            en: 'Captain of the Guardians',
+          },
+        },
+      ],
       log: {
-        it: 'I suoi Guardiani, che hanno il compito di cacciare gli intrusi dalla foresta, circondano Rufy. Quando arriva Wanda e garantisce per Rufy, lui dà l’ordine di ritirarsi e la squadra sparisce tra gli alberi. Rufy non si era accorto di nessuno di loro.',
-        en: 'His Guardians, whose job is to throw intruders out of the forest, surround Luffy there. When Wanda arrives and vouches for Luffy, he gives the order to retreat and the whole troop vanishes into the trees. Luffy had not sensed a single one of them.',
+        it: 'I Guardiani, che hanno il compito di cacciare gli intrusi dalla foresta, circondano Rufy. Quando arriva Wanda e gli chiede di richiamarli, lui dà l’ordine di ritirarsi. Rufy non si era accorto di essere circondato.',
+        en: 'The Guardians, whose job is to throw intruders out of the forest, surround Luffy there. When Wanda arrives and asks him to call them back, he gives the order to retreat. Luffy had not noticed that he was surrounded.',
       },
       status: [
         { episode: 757, value: 'alive' },
@@ -1189,9 +1306,30 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 757,
+          chapter: 810,
+          factions: ['mokomo-dukedom', 'whale-forest-guardians'],
+          value: {
+            it: 'Ducato di Mokomo, Guardiani',
+            en: 'Mokomo Dukedom, Guardians',
+          },
+        },
+        {
+          episode: 765,
+          chapter: 814,
+          factions: ['mokomo-dukedom', 'whale-forest-guardians'],
           value: {
             it: 'Ducato di Mokomo, capitano dei Guardiani',
             en: 'Mokomo Dukedom, Guardians captain',
+          },
+        },
+        // Tamago meets him again and names the old crew.
+        {
+          episode: 816,
+          chapter: 849,
+          factions: ['mokomo-dukedom', 'whale-forest-guardians'],
+          value: {
+            it: 'Ducato di Mokomo, capitano dei Guardiani; un tempo capitano dei Pirati Nox',
+            en: 'Mokomo Dukedom, Guardians captain; once captain of the Nox Pirates',
           },
         },
       ],
@@ -1225,89 +1363,14 @@ export const wholeCake: OnePieceSaga = {
         en: 'On Zou command is split in two: he rules from six in the evening to six in the morning, and the dog duke for the other twelve hours. The two cannot stand each other. During Jack’s raid he leads the Guardians of the forest and takes over from the duke when evening comes. After the gas he is put on a cross and tortured, and he goes on saying that he knows nothing.',
       },
       status: [{ episode: 761, value: 'alive' }],
-      affiliation: [
-        {
-          episode: 761,
-          chapter: 813,
-          value: {
-            it: 'Ducato di Mokomo, sovrano della notte',
-            en: 'Mokomo Dukedom, ruler of the night',
-          },
+      affiliation: dukeOfMokomo({
+        force: 'whale-forest-guardians',
+        opens: { episode: 761, chapter: 813 },
+        title: {
+          it: 'sovrano della notte, alla guida dei Guardiani',
+          en: 'ruler of the night, leading the Guardians',
         },
-        // He serves Momonosuke, the heir of the Kozuki (#2017).
-        {
-          episode: 768,
-          chapter: 817,
-          factions: ['kozuki-family'],
-          value: {
-            it: 'Ducato di Mokomo, sovrano della notte; al servizio della famiglia Kozuki',
-            en: 'Mokomo Dukedom, ruler of the night; retainer of the Kozuki family',
-          },
-        },
-        // He tells of the two ships in chapter 820, episode 772 (#2017).
-        {
-          episode: 772,
-          chapter: 820,
-          factions: ['kozuki-family'],
-          value: {
-            it: 'Ducato di Mokomo, sovrano della notte; al servizio della famiglia Kozuki; un tempo sulle navi di Barbabianca e di Roger',
-            en: 'Mokomo Dukedom, ruler of the night; retainer of the Kozuki family; once aboard Whitebeard’s and Roger’s ships',
-          },
-        },
-        // The Scabbards are named, ch 939 / ep 936.
-        {
-          episode: 936,
-          chapter: 939,
-          factions: ['nine-red-scabbards', 'kozuki-family'],
-          value: {
-            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano della notte; un tempo sulle navi di Barbabianca e di Roger',
-            en: 'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the night; once aboard Whitebeard’s and Roger’s ships',
-          },
-        },
-        // The flashback follows him aboard with Oden, from ship to ship and back
-        // to Wano; the line has told both ties, as past, since 772 / 820.
-        {
-          episode: 964,
-          chapter: 964,
-          factions: [
-            'nine-red-scabbards',
-            'kozuki-family',
-            'whitebeard-pirates',
-          ],
-          value: {
-            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano della notte; un tempo sulle navi di Barbabianca e di Roger',
-            en: 'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the night; once aboard Whitebeard’s and Roger’s ships',
-          },
-        },
-        {
-          episode: 966,
-          chapter: 966,
-          factions: ['nine-red-scabbards', 'kozuki-family', 'roger-pirates'],
-          value: {
-            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano della notte; un tempo sulle navi di Barbabianca e di Roger',
-            en: 'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the night; once aboard Whitebeard’s and Roger’s ships',
-          },
-        },
-        {
-          episode: 968,
-          chapter: 967,
-          factions: ['nine-red-scabbards', 'kozuki-family'],
-          value: {
-            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; Ducato di Mokomo, sovrano della notte; un tempo sulle navi di Barbabianca e di Roger',
-            en: 'Nine Red Scabbards, retainer of the Kozuki family; Mokomo Dukedom, ruler of the night; once aboard Whitebeard’s and Roger’s ships',
-          },
-        },
-        // He stays in Wano to serve Momonosuke, ch 1056 / ep 1083.
-        {
-          episode: 1083,
-          chapter: 1056,
-          factions: ['nine-red-scabbards', 'kozuki-family'],
-          value: {
-            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; a Wano con Momonosuke; un tempo sulle navi di Barbabianca e di Roger',
-            en: 'Nine Red Scabbards, retainer of the Kozuki family; in Wano with Momonosuke; once aboard Whitebeard’s and Roger’s ships',
-          },
-        },
-      ],
+      }),
       origin: [{ episode: 761, chapter: 813, place: 'zou', value: ZOU }],
     },
     'raizo': {
@@ -1386,12 +1449,17 @@ export const wholeCake: OnePieceSaga = {
         {
           episode: 784,
           chapter: 826,
-          value: { it: 'Germa 66', en: 'Germa 66' },
+          factions: VINSMOKE_ARMY,
+          value: ofFamily({ it: 'Germa 66', en: 'Germa 66' }, 'Vinsmoke'),
         },
         {
           episode: 785,
           chapter: 826,
-          value: { it: 'Germa 66, Poison Pink', en: 'Germa 66, Poison Pink' },
+          factions: VINSMOKE_ARMY,
+          value: ofFamily(
+            { it: 'Germa 66, Poison Pink', en: 'Germa 66, Poison Pink' },
+            'Vinsmoke',
+          ),
         },
       ],
       origin: [{ episode: 785, chapter: 826, value: GERMA_KINGDOM }],
@@ -1414,7 +1482,9 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 785,
-          value: { it: 'Pirati Firetank', en: 'Fire Tank Pirates' },
+          chapter: 830,
+          factions: ['fire-tank-pirates'],
+          value: FIRE_TANK,
         },
       ],
     },
@@ -1430,10 +1500,10 @@ export const wholeCake: OnePieceSaga = {
         {
           episode: 790,
           chapter: 830,
-          factions: ['sun-pirates'],
+          factions: ['sun-pirates', 'charlotte-family'],
           value: {
-            it: 'Pirati del Sole, moglie di Aladin; figlia di Big Mom',
-            en: 'Sun Pirates, Aladine’s wife; Big Mom’s daughter',
+            it: 'Pirati del Sole, moglie di Aladin; figlia di Big Mom, famiglia Charlotte',
+            en: 'Sun Pirates, Aladine’s wife; Big Mom’s daughter, Charlotte family',
           },
         },
       ],
@@ -1456,8 +1526,9 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 786,
-          factions: ['big-mom-pirates'],
-          value: { it: 'Famiglia Charlotte', en: 'Charlotte Family' },
+          chapter: 831,
+          factions: CHARLOTTE_CREW,
+          value: ofFamily(BIG_MOM_CREW, 'Charlotte'),
         },
       ],
       origin: [{ episode: 786, value: TOTTO_LAND }],
@@ -1502,34 +1573,49 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 786,
-          factions: ['big-mom-pirates', 'emperors'],
+          chapter: 831,
+          factions: [...CHARLOTTE_CREW, 'emperors'],
           value: {
-            it: 'Pirati di Big Mom, capitano; Imperatore',
-            en: 'Big Mom Pirates, captain; Emperor',
+            it: 'Pirati di Big Mom, capitano; Imperatore; a capo della famiglia Charlotte',
+            en: 'Big Mom Pirates, captain; Emperor; head of the Charlotte family',
           },
+        },
+        // The flashback brings her to the house as a child, and closes on the day
+        // everyone in it is gone, ch 867 / ep 837.
+        {
+          episode: 836,
+          chapter: 866,
+          factions: [...CHARLOTTE_CREW, 'emperors', 'sheeps-house'],
+          value: BIG_MOM_RAISED,
+        },
+        {
+          episode: 837,
+          chapter: 867,
+          factions: [...CHARLOTTE_CREW, 'emperors'],
+          value: BIG_MOM_RAISED,
         },
         // Sengoku counts her in the old crew; its tie is over (#2017).
         {
           episode: 958,
           chapter: 957,
-          factions: ['big-mom-pirates', 'emperors'],
+          factions: [...CHARLOTTE_CREW, 'emperors'],
           value: {
-            it: 'Pirati di Big Mom, capitano; Imperatore; un tempo dei Pirati Rocks',
-            en: 'Big Mom Pirates, captain; Emperor; once of the Rocks Pirates',
+            it: `${BIG_MOM_RAISED.it}, poi dei Pirati Rocks`,
+            en: `${BIG_MOM_RAISED.en}, then of the Rocks Pirates`,
           },
         },
         // The new Emperors are named in ch 1053 / ep 1080, as her role.
         {
           episode: 1080,
           chapter: 1053,
-          factions: ['big-mom-pirates'],
+          factions: CHARLOTTE_CREW,
           value: BIG_MOM_FALLEN,
         },
         // The crew counts her by chapter 1156 and ends in chapter 1165.
         ...reopened(BIG_MOM_FALLEN, {
           group: 'rocks-pirates',
           chapters: [1156, 1165],
-          kept: ['big-mom-pirates'],
+          kept: CHARLOTTE_CREW,
         }),
       ],
       origin: [{ episode: 786, value: TOTTO_LAND }],
@@ -1553,11 +1639,14 @@ export const wholeCake: OnePieceSaga = {
         {
           episode: 795,
           chapter: 834,
-          factions: ['big-mom-pirates'],
-          value: {
-            it: 'Pirati di Big Mom, ministro delle caramelle',
-            en: 'Big Mom Pirates, minister of candy',
-          },
+          factions: CHARLOTTE_CREW,
+          value: ofFamily(
+            {
+              it: 'Pirati di Big Mom, ministro delle caramelle',
+              en: 'Big Mom Pirates, minister of candy',
+            },
+            'Charlotte',
+          ),
         },
       ],
       origin: [{ episode: 795, value: TOTTO_LAND }],
@@ -1583,8 +1672,8 @@ export const wholeCake: OnePieceSaga = {
         {
           episode: 796,
           chapter: 835,
-          factions: ['big-mom-pirates'],
-          value: SWEET_COMMANDER,
+          factions: CHARLOTTE_CREW,
+          value: ofFamily(SWEET_COMMANDER, 'Charlotte'),
         },
       ],
       origin: [{ episode: 796, value: TOTTO_LAND }],
@@ -1625,8 +1714,9 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 792,
-          factions: ['big-mom-pirates'],
-          value: { it: 'Pirati di Big Mom', en: 'Big Mom Pirates' },
+          chapter: 834,
+          factions: CHARLOTTE_CREW,
+          value: ofFamily(BIG_MOM_CREW, 'Charlotte'),
         },
       ],
       origin: [{ episode: 792, value: TOTTO_LAND }],
@@ -1659,7 +1749,7 @@ export const wholeCake: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Nella malavita la chiamano la regina del quartiere dei piaceri, e il titolo le vale un invito al Tea Party insieme agli altri pezzi grossi della malavita. Arriva con un abito color salmone e un cappello da sole con un fiore, una borsetta rosa al braccio. Quando due degli altri ospiti cominciano a insultarsi davanti al castello, li zittisce dando loro dei meschini, e nel salotto accetta un bicchiere del succo che Smoothie spreme da una giraffa.',
+        it: 'Nella malavita la chiamano la regina dei quartieri del divertimento, e il titolo le vale un invito al Tea Party insieme agli altri pezzi grossi della malavita. Arriva con un abito color salmone e un cappello da sole con un fiore, una borsetta rosa al braccio. Quando due degli altri ospiti cominciano a insultarsi davanti al castello, li zittisce dando loro dei meschini, e nel salotto accetta un bicchiere del succo che Smoothie spreme da una giraffa.',
         en: 'In the underworld they call her the queen of the pleasure district, and the title gets her an invitation to the Tea Party with the other bosses of the underworld. She arrives in a salmon dress and a sunhat with a flower on it, a pink handbag on her arm. When two of the other guests start trading insults outside the chateau she tells them to stop being so small-minded, and in the lounge she takes a cup of the juice Smoothie squeezes out of a giraffe.',
       },
       status: [
@@ -1669,34 +1759,62 @@ export const wholeCake: OnePieceSaga = {
         { episode: 1155, chapter: 1125, value: 'unknown' },
       ],
       affiliation: [
+        // Chapter 860 has only guests of the underworld; ch 861 / ep 830 name
+        // the Emperors.
         {
           episode: 830,
           chapter: 860,
+          source: 'chapter',
           value: {
-            it: 'Malavita, regina del quartiere dei piaceri',
+            it: 'Malavita, regina dei quartieri del divertimento',
             en: 'Underworld, queen of the pleasure district',
+          },
+        },
+        {
+          episode: 830,
+          chapter: 861,
+          factions: ['underworld-emperors'],
+          value: {
+            it: 'Signori della malavita, regina dei quartieri del divertimento',
+            en: 'Emperors of the Underworld, queen of the pleasure district',
           },
         },
         {
           episode: 841,
           chapter: 871,
-          value: { it: 'Cipher Pol 0', en: 'Cipher Pol 0' },
+          factions: ['cp0', 'underworld-emperors'],
+          value: {
+            it: 'Cipher Pol 0, in incognito tra i Signori della malavita',
+            en: 'Cipher Pol 0, undercover among the Emperors of the Underworld',
+          },
         },
         // She bites Kaku and is revealed as a clone, ch 1072 p. 17 / ep 1104.
         {
           episode: 1104,
           chapter: 1072,
+          factions: ['underworld-emperors'],
           value: {
-            it: 'Cipher Pol 0, disertrice, clone creato dal MADS',
-            en: 'Cipher Pol 0, defector, a clone made by MADS',
+            it: 'Disertrice del Cipher Pol 0; Signori della malavita; clone creato dal MADS',
+            en: 'Defector from Cipher Pol 0; Emperors of the Underworld; a clone made by MADS',
+          },
+        },
+        // She tells whose side she is on, ch 1073 / ep 1105.
+        {
+          episode: 1105,
+          chapter: 1073,
+          factions: ['underworld-emperors'],
+          value: {
+            it: 'Alleata di Vegapunk, disertrice del Cipher Pol 0; Signori della malavita; clone creato dal MADS',
+            en: 'Vegapunk’s ally, defector from Cipher Pol 0; Emperors of the Underworld; a clone made by MADS',
           },
         },
       ],
       epithet: [
         {
           episode: 830,
+          chapter: 860,
           value: {
-            it: 'Regina del quartiere dei piaceri',
+            it: 'Regina dei quartieri del divertimento',
             en: 'Queen of the Pleasure District',
           },
         },
@@ -1705,7 +1823,7 @@ export const wholeCake: OnePieceSaga = {
     'morgans': {
       relationships: wholeCakeRelationships.morgans,
       role: {
-        it: 'Presidente del World Economy News Paper',
+        it: 'Presidente del Quotidiano dell’economia',
         en: 'World Economy News Paper president',
       },
       log: {
@@ -1714,13 +1832,24 @@ export const wholeCake: OnePieceSaga = {
       },
       status: [{ episode: 830, chapter: 860, value: 'alive' }],
       affiliation: [
+        // Named among the Emperors in ch 861 / ep 830, as Stussy.
         {
           episode: 830,
           chapter: 860,
+          source: 'chapter',
           factions: ['independent'],
           value: {
-            it: 'World Economy News Paper, presidente',
+            it: 'Quotidiano dell’economia, presidente',
             en: 'World Economy News Paper, president',
+          },
+        },
+        {
+          episode: 830,
+          chapter: 861,
+          factions: ['underworld-emperors'],
+          value: {
+            it: 'Signori della malavita; Quotidiano dell’economia, presidente',
+            en: 'Emperors of the Underworld; World Economy News Paper, president',
           },
         },
       ],
@@ -1752,9 +1881,11 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 793,
+          chapter: 837,
+          factions: VINSMOKE_ARMY,
           value: {
-            it: 'Regno di Germa, re; Germa 66, comandante',
-            en: 'Germa Kingdom, king; Germa 66, commander',
+            it: 'Regno di Germa, re; Germa 66, comandante; a capo della famiglia Vinsmoke',
+            en: 'Germa Kingdom, king; Germa 66, commander; head of the Vinsmoke family',
           },
         },
         // The cover of chapter 1078. No episode shows it.
@@ -1762,10 +1893,10 @@ export const wholeCake: OnePieceSaga = {
           episode: 1111,
           chapter: 1078,
           source: 'chapter',
-          factions: ['neo-mads'],
+          factions: [...VINSMOKE_ARMY, 'neo-mads'],
           value: {
-            it: 'Regno di Germa, re; Germa 66, comandante; NEO MADS, fondatore',
-            en: 'Germa Kingdom, king; Germa 66, commander; NEO MADS, founder',
+            it: 'Regno di Germa, re; Germa 66, comandante; a capo della famiglia Vinsmoke; NEO MADS, fondatore',
+            en: 'Germa Kingdom, king; Germa 66, commander; head of the Vinsmoke family; NEO MADS, founder',
           },
         },
       ],
@@ -1791,7 +1922,12 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 800,
-          value: { it: 'Germa 66, Sparking Red', en: 'Germa 66, Sparking Red' },
+          chapter: 839,
+          factions: VINSMOKE_ARMY,
+          value: ofFamily(
+            { it: 'Germa 66, Sparking Red', en: 'Germa 66, Sparking Red' },
+            'Vinsmoke',
+          ),
         },
       ],
       origin: [{ episode: 800, value: GERMA_KINGDOM }],
@@ -1816,10 +1952,12 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 800,
-          value: {
-            it: 'Germa 66, Electric Blue',
-            en: 'Germa 66, Electric Blue',
-          },
+          chapter: 839,
+          factions: VINSMOKE_ARMY,
+          value: ofFamily(
+            { it: 'Germa 66, Electric Blue', en: 'Germa 66, Electric Blue' },
+            'Vinsmoke',
+          ),
         },
       ],
       origin: [{ episode: 800, value: GERMA_KINGDOM }],
@@ -1850,7 +1988,11 @@ export const wholeCake: OnePieceSaga = {
         {
           episode: 784,
           chapter: 826,
-          value: { it: 'Germa 66, Winch Green', en: 'Germa 66, Winch Green' },
+          factions: VINSMOKE_ARMY,
+          value: ofFamily(
+            { it: 'Germa 66, Winch Green', en: 'Germa 66, Winch Green' },
+            'Vinsmoke',
+          ),
         },
       ],
       origin: [{ episode: 785, chapter: 826, value: GERMA_KINGDOM }],
@@ -1872,7 +2014,12 @@ export const wholeCake: OnePieceSaga = {
       },
       status: [{ episode: 825, value: 'alive' }],
       affiliation: [
-        { episode: 825, factions: ['big-mom-pirates'], value: SWEET_COMMANDER },
+        {
+          episode: 825,
+          chapter: 860,
+          factions: CHARLOTTE_CREW,
+          value: ofFamily(SWEET_COMMANDER, 'Charlotte'),
+        },
       ],
       origin: [{ episode: 825, value: TOTTO_LAND }],
       devilFruit: [
@@ -1895,7 +2042,11 @@ export const wholeCake: OnePieceSaga = {
         {
           episode: 819,
           chapter: 852,
-          value: { it: 'Regno di Germa, regina', en: 'Germa Kingdom, queen' },
+          factions: ['vinsmoke-family'],
+          value: ofFamily(
+            { it: 'Regno di Germa, regina', en: 'Germa Kingdom, queen' },
+            'Vinsmoke',
+          ),
         },
       ],
       origin: [{ episode: 819, value: GERMA_KINGDOM }],
@@ -1914,9 +2065,20 @@ export const wholeCake: OnePieceSaga = {
         {
           episode: 795,
           chapter: 834,
+          factions: ['fire-tank-pirates', 'charlotte-family'],
           value: {
-            it: 'Pirati Firetank, moglie di Bege; figlia di Big Mom',
-            en: 'Fire Tank Pirates, Bege’s wife; Big Mom’s daughter',
+            it: 'Pirati Firetank, moglie di Bege; figlia di Big Mom, famiglia Charlotte',
+            en: 'Fire Tank Pirates, Bege’s wife; Big Mom’s daughter, Charlotte family',
+          },
+        },
+        // She counts Big Mom as her mother no more, in both media.
+        {
+          episode: 827,
+          chapter: 858,
+          factions: ['fire-tank-pirates'],
+          value: {
+            it: 'Pirati Firetank, moglie di Bege; figlia di Big Mom, un tempo della famiglia Charlotte',
+            en: 'Fire Tank Pirates, Bege’s wife; Big Mom’s daughter, once of the Charlotte family',
           },
         },
       ],
@@ -1935,8 +2097,8 @@ export const wholeCake: OnePieceSaga = {
         {
           episode: 812,
           chapter: 854,
-          factions: ['big-mom-pirates'],
-          value: SWEET_COMMANDER,
+          factions: CHARLOTTE_CREW,
+          value: ofFamily(SWEET_COMMANDER, 'Charlotte'),
         },
       ],
       origin: [{ episode: 812, value: TOTTO_LAND }],
@@ -1946,20 +2108,24 @@ export const wholeCake: OnePieceSaga = {
     'charlotte-oven': {
       relationships: wholeCakeRelationships['charlotte-oven'],
       chronicle: wholeCakeChronicles['charlotte-oven'],
-      role: { it: 'Ministro della doratura', en: 'Minister of browning' },
+      role: { it: 'Ministro della tostatura', en: 'Minister of browning' },
       log: {
-        it: 'È il quarto figlio della famiglia Charlotte e il ministro della doratura di Totto Land. È enorme e porta un mantello arancione dal colletto alto, chiuso sul davanti da un grande fiocco giallo. Il calore viene dal suo corpo, e quello che tocca diventa rovente.',
+        it: 'È il quarto figlio della famiglia Charlotte e il ministro della tostatura di Totto Land. È enorme e porta un mantello arancione dal colletto alto, chiuso sul davanti da un grande fiocco giallo. Il calore viene dal suo corpo, e quello che tocca diventa rovente.',
         en: 'He is the fourth son of the Charlotte family and Totto Land’s minister of browning. He is huge, and wears a high-collared orange cape tied at the front with a big yellow bow. The heat comes from his own body, and whatever he touches turns burning hot.',
       },
       status: [{ episode: 827, value: 'alive' }],
       affiliation: [
         {
           episode: 827,
-          factions: ['big-mom-pirates'],
-          value: {
-            it: 'Pirati di Big Mom, ministro della doratura',
-            en: 'Big Mom Pirates, minister of browning',
-          },
+          chapter: 864,
+          factions: CHARLOTTE_CREW,
+          value: ofFamily(
+            {
+              it: 'Pirati di Big Mom, ministro della tostatura',
+              en: 'Big Mom Pirates, minister of browning',
+            },
+            'Charlotte',
+          ),
         },
       ],
       origin: [{ episode: 827, value: TOTTO_LAND }],
@@ -1968,20 +2134,24 @@ export const wholeCake: OnePieceSaga = {
     'charlotte-daifuku': {
       relationships: wholeCakeRelationships['charlotte-daifuku'],
       chronicle: wholeCakeChronicles['charlotte-daifuku'],
-      role: { it: 'Ministro dei fagioli', en: 'Minister of beans' },
+      role: { it: 'Ministro dei fagiolini', en: 'Minister of beans' },
       log: {
-        it: 'È il terzo figlio della famiglia Charlotte e il ministro dei fagioli di Totto Land. È altissimo e massiccio, con la testa rasata, dei baffetti e una lampada da genio sulla fibbia della cintura. Dal suo corpo esce un genio gigantesco che fa le cose al posto suo.',
+        it: 'È il terzo figlio della famiglia Charlotte e il ministro dei fagiolini di Totto Land. È altissimo e massiccio, con la testa rasata, dei baffetti e una lampada da genio sulla fibbia della cintura. Dal suo corpo esce un genio gigantesco che fa le cose al posto suo.',
         en: 'He is the third son of the Charlotte family and Totto Land’s minister of beans. He is very tall and broad, with a shaved head, a small moustache and a genie’s lamp on his belt buckle. A giant genie comes out of his body and does things for him.',
       },
       status: [{ episode: 826, value: 'alive' }],
       affiliation: [
         {
           episode: 826,
-          factions: ['big-mom-pirates'],
-          value: {
-            it: 'Pirati di Big Mom, ministro dei fagioli',
-            en: 'Big Mom Pirates, minister of beans',
-          },
+          chapter: 864,
+          factions: CHARLOTTE_CREW,
+          value: ofFamily(
+            {
+              it: 'Pirati di Big Mom, ministro dei fagiolini',
+              en: 'Big Mom Pirates, minister of beans',
+            },
+            'Charlotte',
+          ),
         },
       ],
       origin: [{ episode: 826, value: TOTTO_LAND }],
@@ -1999,11 +2169,15 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 811,
-          factions: ['big-mom-pirates'],
-          value: {
-            it: 'Pirati di Big Mom, ministro del formaggio',
-            en: 'Big Mom Pirates, minister of cheese',
-          },
+          chapter: 855,
+          factions: CHARLOTTE_CREW,
+          value: ofFamily(
+            {
+              it: 'Pirati di Big Mom, ministro del formaggio',
+              en: 'Big Mom Pirates, minister of cheese',
+            },
+            'Charlotte',
+          ),
         },
       ],
       origin: [{ episode: 811, value: TOTTO_LAND }],
@@ -2047,7 +2221,7 @@ export const wholeCake: OnePieceSaga = {
     'carmel': {
       relationships: wholeCakeRelationships.carmel,
       role: {
-        it: 'Madre della Casa delle Pecore',
+        it: 'Madre della Casa delle Pecorelle',
         en: 'Mother of the Sheep’s House',
       },
       log: {
@@ -2065,9 +2239,9 @@ export const wholeCake: OnePieceSaga = {
         {
           episode: 836,
           chapter: 866,
-          factions: ['independent'],
+          factions: ['sheeps-house'],
           value: {
-            it: 'Casa delle Pecore, Mamma Carmel',
+            it: 'Casa delle Pecorelle, Mamma Carmel',
             en: 'Sheep’s House, Mother Carmel',
           },
         },
@@ -2124,7 +2298,7 @@ export const wholeCake: OnePieceSaga = {
       relationships: wholeCakeRelationships.jarul,
       role: { it: 'Anziano di Erbaf', en: 'Elder of Elbaph' },
       log: {
-        it: 'Nel ricordo è uno dei due vecchi capitani che i giganti di Erbaf trattano da eroi, alto il doppio di chiunque altro e con una barba che gli copre quasi tutto il corpo. Ai giovani ricorda che il commercio al posto del saccheggio, come predica Carmel, va benissimo, ma i giganti non devono mai dimenticare di essere guerrieri. Poi viene con il vecchio compagno a prendere gli orfani della Casa delle Pecore per mangiare la semla prima del digiuno.',
+        it: 'Nel ricordo è uno dei due vecchi capitani che i giganti di Erbaf trattano da eroi, alto il doppio di chiunque altro e con una barba che gli copre quasi tutto il corpo. Ai giovani ricorda che il commercio al posto del saccheggio, come predica Carmel, va benissimo, ma i giganti non devono mai dimenticare di essere guerrieri. Poi viene con il vecchio compagno a prendere gli orfani della Casa delle Pecorelle per mangiare la semla prima del digiuno.',
         en: 'In the memory he is one of the two old captains the giants of Elbaph treat as heroes, twice as tall as anyone else, with a beard that covers nearly his whole body. He tells the young that trade over plunder, as Carmel preaches, is all very well, but giants must never forget they are warriors. Then he comes with his old comrade to fetch the Sheep’s House orphans for semla before the fast.',
       },
       status: [{ episode: 836, chapter: 866, value: 'alive' }],
@@ -2169,6 +2343,8 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 886,
+          chapter: 907,
+          factions: ['world-nobles'],
           value: {
             it: 'Nobili Mondiali, Draghi Celesti',
             en: 'World Nobles, Celestial Dragons',
@@ -2292,6 +2468,8 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 883,
+          chapter: 906,
+          factions: ['goa-kingdom'],
           value: { it: 'Regno di Goa, re', en: 'Goa Kingdom, king' },
         },
       ],
@@ -2399,6 +2577,7 @@ export const wholeCake: OnePieceSaga = {
         {
           episode: 757,
           chapter: 808,
+          factions: ['beasts-pirates'],
           value: {
             it: 'Pirati delle Cento Bestie, headliner dei Gifters',
             en: 'Beasts Pirates, headliner of the Gifters',
@@ -2441,6 +2620,8 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 751,
+          chapter: 802,
+          factions: ['warlords'],
           value: { it: 'Flotta dei Sette', en: 'Seven Warlords of the Sea' },
         },
         // The Warlord system is abolished at 957 (chapter 956).
@@ -2527,6 +2708,7 @@ export const wholeCake: OnePieceSaga = {
         {
           episode: 758,
           chapter: 808,
+          factions: ['mokomo-dukedom', 'inuarashi-musketeers'],
           value: {
             it: 'Ducato di Mokomo, capitano dei Moschettieri di Cane-tempesta',
             en: 'Mokomo Dukedom, Inuarashi Musketeers captain',
@@ -2557,7 +2739,9 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 783,
-          value: { it: 'Pirati Firetank', en: 'Fire Tank Pirates' },
+          chapter: 825,
+          factions: ['fire-tank-pirates'],
+          value: FIRE_TANK,
         },
       ],
       epithet: [
@@ -2611,11 +2795,14 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 809,
-          value: { it: 'Pirati di Big Mom', en: 'Big Mom Pirates' },
+          chapter: 845,
+          factions: ['big-mom-pirates'],
+          value: BIG_MOM_CREW,
         },
         {
           episode: 849,
           chapter: 877,
+          factions: ['big-mom-pirates'],
           value: {
             it: 'Pirati di Big Mom, ministra di Nuts Island',
             en: 'Big Mom Pirates, minister of Nuts Island',
@@ -2624,9 +2811,10 @@ export const wholeCake: OnePieceSaga = {
         {
           episode: 859,
           chapter: 885,
+          factions: CHARLOTTE_CREW,
           value: {
-            it: 'Pirati di Big Mom, ministra di Nuts Island; figlia di Big Mom',
-            en: 'Big Mom Pirates, minister of Nuts Island; Big Mom’s daughter',
+            it: 'Pirati di Big Mom, ministra di Nuts Island; figlia di Big Mom, famiglia Charlotte',
+            en: 'Big Mom Pirates, minister of Nuts Island; Big Mom’s daughter, Charlotte family',
           },
         },
       ],
@@ -2656,10 +2844,15 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 806,
-          value: {
-            it: 'Pirati di Big Mom, ministro della panna montata',
-            en: 'Big Mom Pirates, minister of cream',
-          },
+          chapter: 843,
+          factions: CHARLOTTE_CREW,
+          value: ofFamily(
+            {
+              it: 'Pirati di Big Mom, ministro della panna montata',
+              en: 'Big Mom Pirates, minister of cream',
+            },
+            'Charlotte',
+          ),
         },
       ],
       origin: [{ episode: 806, value: TOTTO_LAND }],
@@ -2677,10 +2870,14 @@ export const wholeCake: OnePieceSaga = {
         {
           episode: 831,
           chapter: 861,
-          value: {
-            it: 'Pirati di Big Mom, ministra della frutta',
-            en: 'Big Mom Pirates, minister of fruit',
-          },
+          factions: CHARLOTTE_CREW,
+          value: ofFamily(
+            {
+              it: 'Pirati di Big Mom, ministra della frutta',
+              en: 'Big Mom Pirates, minister of fruit',
+            },
+            'Charlotte',
+          ),
         },
       ],
       origin: [{ episode: 831, chapter: 861, value: TOTTO_LAND }],
@@ -2697,7 +2894,9 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 855,
-          value: { it: 'Pirati di Big Mom', en: 'Big Mom Pirates' },
+          chapter: 882,
+          factions: CHARLOTTE_CREW,
+          value: ofFamily(BIG_MOM_CREW, 'Charlotte'),
         },
       ],
       origin: [{ episode: 855, value: TOTTO_LAND }],
@@ -2717,9 +2916,11 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 867,
+          chapter: 892,
+          factions: CHARLOTTE_CREW,
           value: {
-            it: 'Pirati di Big Mom; fan club di Katakuri, presidente',
-            en: 'Big Mom Pirates; Katakuri’s fan club, president',
+            it: 'Pirati di Big Mom; famiglia Charlotte; fan club di Katakuri, presidente',
+            en: 'Big Mom Pirates; Charlotte family; Katakuri’s fan club, president',
           },
         },
       ],
@@ -2741,7 +2942,8 @@ export const wholeCake: OnePieceSaga = {
         {
           episode: 792,
           chapter: 832,
-          value: { it: 'Pirati di Big Mom', en: 'Big Mom Pirates' },
+          factions: ['big-mom-pirates'],
+          value: BIG_MOM_CREW,
         },
       ],
       epithet: [
@@ -2763,20 +2965,27 @@ export const wholeCake: OnePieceSaga = {
             en: 'Big Mom’s thundercloud homie',
           },
         },
-        // Nami captures him in chapter 890; episode 865 has him agree to serve
-        // her.
+        // Episode 865 has him agree to serve her. Chapter 890 ends on her threat,
+        // before his answer: chapter 903 is the first to show him in her
+        // Clima-Tact. One entry per source, so that chapters 890 to 902 are not
+        // held below episode 865.
         {
           episode: 865,
-          chapter: 890,
-          value: {
-            it: 'Nuvola del tuono al servizio di Nami',
-            en: 'Thundercloud serving Nami',
-          },
+          chapter: 903,
+          source: 'episode',
+          value: ZEUS_SERVES_NAMI,
         },
-        // Back in Big Mom’s hand in chapter 985, the pair of his affiliation.
         {
-          episode: 994,
-          chapter: 985,
+          episode: 878,
+          chapter: 903,
+          source: 'chapter',
+          value: ZEUS_SERVES_NAMI,
+        },
+        // Big Mom only catches him in chapter 985, episode 994. In chapter 988,
+        // episode 998, he is hers again and attacks Nami.
+        {
+          episode: 998,
+          chapter: 988,
           value: {
             it: 'Homie nuvola del tuono di Big Mom',
             en: 'Big Mom’s thundercloud homie',
@@ -2789,6 +2998,15 @@ export const wholeCake: OnePieceSaga = {
           value: {
             it: 'Nuvola del tuono scartata da Big Mom',
             en: 'Thundercloud cast off by Big Mom',
+          },
+        },
+        // In the Clima-Tact from chapter 1016, episode 1037; not forgiven yet.
+        {
+          episode: 1037,
+          chapter: 1016,
+          value: {
+            it: 'Nuvola del tuono nel Clima-Tact di Nami',
+            en: 'Thundercloud in Nami’s Clima-Tact',
           },
         },
         // Nami makes him her partner in chapter 1018, episode 1040.
@@ -2806,26 +3024,30 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 806,
-          value: {
-            it: 'Pirati di Big Mom, homie di Big Mom',
-            en: 'Big Mom Pirates, Big Mom’s homie',
-          },
+          chapter: 843,
+          factions: ['big-mom-pirates'],
+          value: BIG_MOM_HOMIE,
         },
-        // Ch 890 / ep 865, as his role.
+        // Ep 865 / ch 903, as his role. The Straw Hats never count him.
         {
           episode: 865,
-          chapter: 890,
-          value: {
-            it: 'Pirati di Cappello di Paglia, servitore di Nami',
-            en: 'Straw Hat Pirates, Nami’s servant',
-          },
+          chapter: 903,
+          source: 'episode',
+          value: ZEUS_ONCE_OF_BIG_MOM,
         },
         {
-          episode: 994,
-          chapter: 985,
+          episode: 878,
+          chapter: 903,
+          source: 'chapter',
+          value: ZEUS_ONCE_OF_BIG_MOM,
+        },
+        {
+          episode: 998,
+          chapter: 988,
+          factions: ['big-mom-pirates'],
           value: {
-            it: 'Di nuovo agli ordini di Big Mom',
-            en: 'Back under Big Mom’s command',
+            it: 'Di nuovo nei Pirati di Big Mom, homie di Big Mom',
+            en: 'Big Mom Pirates again, Big Mom’s homie',
           },
         },
         // Ch 1013 / ep 1033: no longer needed in her crew.
@@ -2835,11 +3057,19 @@ export const wholeCake: OnePieceSaga = {
           value: { it: 'Scartato da Big Mom', en: 'Cast off by Big Mom' },
         },
         {
+          episode: 1037,
+          chapter: 1016,
+          value: {
+            it: 'Nel Clima-Tact di Nami; un tempo dei Pirati di Big Mom',
+            en: 'In Nami’s Clima-Tact; once of the Big Mom Pirates',
+          },
+        },
+        {
           episode: 1040,
           chapter: 1018,
           value: {
-            it: 'Pirati di Cappello di Paglia, compagno di Nami',
-            en: 'Straw Hat Pirates, Nami’s partner',
+            it: 'Compagno di Nami; un tempo dei Pirati di Big Mom',
+            en: 'Nami’s partner; once of the Big Mom Pirates',
           },
         },
       ],
@@ -2860,10 +3090,9 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 806,
-          value: {
-            it: 'Pirati di Big Mom, homie di Big Mom',
-            en: 'Big Mom Pirates, Big Mom’s homie',
-          },
+          chapter: 843,
+          factions: ['big-mom-pirates'],
+          value: BIG_MOM_HOMIE,
         },
       ],
     },
@@ -2884,10 +3113,8 @@ export const wholeCake: OnePieceSaga = {
         {
           episode: 816,
           chapter: 853,
-          value: {
-            it: 'Pirati di Big Mom, homie di Big Mom',
-            en: 'Big Mom Pirates, Big Mom’s homie',
-          },
+          factions: ['big-mom-pirates'],
+          value: BIG_MOM_HOMIE,
         },
       ],
     },
@@ -2904,12 +3131,23 @@ export const wholeCake: OnePieceSaga = {
       },
       status: [{ episode: 830, chapter: 860, value: 'alive' }],
       affiliation: [
+        // Named among the Emperors in ch 861 / ep 830, as Stussy.
         {
           episode: 830,
           chapter: 860,
+          source: 'chapter',
           value: {
             it: 'Malavita, re degli strozzini; Conglomerato Du Feld',
             en: 'Underworld, Loan Shark King; Lu Feld Conglomerate',
+          },
+        },
+        {
+          episode: 830,
+          chapter: 861,
+          factions: ['underworld-emperors'],
+          value: {
+            it: 'Signori della malavita, re degli strozzini; Conglomerato Du Feld',
+            en: 'Emperors of the Underworld, Loan Shark King; Lu Feld Conglomerate',
           },
         },
       ],
@@ -2926,7 +3164,7 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles.jorul,
       role: { it: 'Eroe dei giganti', en: 'Hero of the giants' },
       log: {
-        it: 'Nel ricordo è uno dei due ex capitani dei Pirati Giganti Guerrieri, un eroe a cui ogni gigante guarda con rispetto, con una barba che cade fino a terra come l’acqua. Arriva al villaggio con il vecchio compagno per dividere la semla con i bambini della Casa delle Pecore prima del digiuno.',
+        it: 'Nel ricordo è uno dei due ex capitani dei Pirati Giganti Guerrieri, un eroe a cui ogni gigante guarda con rispetto, con una barba che cade fino a terra come l’acqua. Arriva al villaggio con il vecchio compagno per dividere la semla con i bambini della Casa delle Pecorelle prima del digiuno.',
         en: 'In the memory he is one of the two former captains of the Giant Warrior Pirates, a hero every giant looks up to, with a beard that falls to the ground like water. He comes into the village with his old comrade to share semla with the children of the Sheep’s House before the fast.',
       },
       status: [
@@ -2973,7 +3211,9 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 887,
-          value: { it: 'Marina, viceammiraglio', en: 'Marines, vice admiral' },
+          chapter: 907,
+          factions: ['marines'],
+          value: MARINE_VICE_ADMIRAL,
         },
       ],
       epithet: [{ episode: 887, value: { it: 'Momousagi', en: 'Momousagi' } }],
@@ -2990,7 +3230,9 @@ export const wholeCake: OnePieceSaga = {
       affiliation: [
         {
           episode: 887,
-          value: { it: 'Marina, viceammiraglio', en: 'Marines, vice admiral' },
+          chapter: 907,
+          factions: ['marines'],
+          value: MARINE_VICE_ADMIRAL,
         },
       ],
       epithet: [{ episode: 887, value: { it: 'Chaton', en: 'Chaton' } }],

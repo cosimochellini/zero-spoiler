@@ -61,6 +61,14 @@ const links = {
       it: 'Wanda difende il valore di Cane-tempesta dopo l’attacco a Zo.',
     },
   },
+  'wandaInuServed': {
+    character: 'inuarashi',
+    type: { en: 'Duke she served', it: 'Duca che serviva' },
+    summary: {
+      en: 'Wanda defends Inuarashi’s strength after the attack on Zou.',
+      it: 'Wanda difende il valore di Cane-tempesta dopo l’attacco a Zo.',
+    },
+  },
   'wandaNami': {
     character: 'nami',
     type: { en: 'Friend', it: 'Amica' },
@@ -853,8 +861,8 @@ const links = {
     character: 'lola',
     type: { en: 'Twin sister', it: 'Sorella gemella' },
     summary: {
-      en: 'Chiffon tells Nami that Lola is her twin and that she helped her leave Totto Land.',
-      it: 'Chiffon racconta a Nami che Laura è sua gemella e che l’ha aiutata a lasciare Totto Land.',
+      en: 'Chiffon is overjoyed to hear from Nami how Lola, her twin, is doing.',
+      it: 'Chiffon è felicissima quando Nami le racconta di Laura, la sua gemella.',
     },
   },
   'chiffonLinlin': {
@@ -1564,6 +1572,14 @@ const links = {
       it: 'Sicilian serve Cane-tempesta come capitano dei suoi moschettieri.',
     },
   },
+  'shishiInuServed': {
+    character: 'inuarashi',
+    type: { en: 'Former duke', it: 'Ex duca' },
+    summary: {
+      en: 'Shishilian served Inuarashi as captain of his musketeers.',
+      it: 'Sicilian serviva Cane-tempesta come capitano dei suoi moschettieri.',
+    },
+  },
   'shishiLuffy': {
     character: 'monkey-d-luffy',
     type: { en: 'Benefactor', it: 'Benefattore' },
@@ -1727,6 +1743,14 @@ const links = {
       it: 'Stussy morde Kaku e lo addormenta, rivoltandosi contro i compagni della CP0.',
     },
   },
+  'stussyLucciTurns': {
+    character: 'rob-lucci',
+    type: { en: 'Former CP0 colleague', it: 'Ex collega della CP0' },
+    summary: {
+      en: 'Stussy comes to Egghead with Lucci, then turns against CP0.',
+      it: 'Stussy arriva a Egghead con Lucci, poi si rivolta contro la CP0.',
+    },
+  },
   'stussyLucciBetray': {
     character: 'rob-lucci',
     type: { en: 'Colleague she incapacitates', it: 'Collega che neutralizza' },
@@ -1829,6 +1853,14 @@ const links = {
       it: 'Zeus è l’homie nuvola di Big Mom e combatte ai suoi ordini.',
     },
   },
+  'zeusLinlinLeft': {
+    character: 'charlotte-linlin',
+    type: { en: 'Creator and former mistress', it: 'Creatrice ed ex padrona' },
+    summary: {
+      en: 'Zeus is Big Mom’s thundercloud homie, but he serves Nami now.',
+      it: 'Zeus è l’homie nuvola di Big Mom, ma ora serve Nami.',
+    },
+  },
   'zeusNami': {
     character: 'nami',
     type: {
@@ -1840,12 +1872,55 @@ const links = {
       it: 'Nami attira Zeus lontano da Big Mom dandogli da mangiare nuvole temporalesche.',
     },
   },
+  'zeusNamiAgrees': {
+    character: 'nami',
+    type: { en: 'Mistress', it: 'Padrona' },
+    summary: {
+      en: 'Zeus agrees to serve Nami.',
+      it: 'Zeus accetta di servire Nami.',
+    },
+  },
   'zeusNamiServant': {
     character: 'nami',
     type: { en: 'Mistress', it: 'Padrona' },
     summary: {
       en: 'Zeus lives inside Nami’s Clima-Tact and accepts being her servant.',
       it: 'Zeus vive nel Clima-Tact di Nami e accetta di essere il suo servitore.',
+    },
+  },
+  'zeusNamiAttacked': {
+    character: 'nami',
+    type: { en: 'Former mistress', it: 'Ex padrona' },
+    summary: {
+      en: 'Back under Big Mom’s control, Zeus attacks Nami.',
+      it: 'Tornato sotto il controllo di Big Mom, Zeus attacca Nami.',
+    },
+  },
+  'zeusNamiAttackedBefore': {
+    character: 'nami',
+    type: { en: 'Former mistress', it: 'Ex padrona' },
+    summary: {
+      en: 'Zeus attacked Nami while he was back under Big Mom’s control.',
+      it: 'Zeus ha attaccato Nami quando era tornato sotto il controllo di Big Mom.',
+    },
+  },
+  'zeusNamiClimaTact': {
+    character: 'nami',
+    type: {
+      en: 'Owner of the weapon he lives in',
+      it: 'Proprietaria dell’arma in cui vive',
+    },
+    summary: {
+      en: 'Zeus is inside Nami’s Clima-Tact and helps her fight Ulti.',
+      it: 'Zeus è dentro il Clima-Tact di Nami e la aiuta a combattere Ulti.',
+    },
+  },
+  'zeusLinlinCastOff': {
+    character: 'charlotte-linlin',
+    type: { en: 'Creator who discards him', it: 'Creatrice che lo ripudia' },
+    summary: {
+      en: 'Big Mom tells Zeus that she no longer needs him.',
+      it: 'Big Mom dice a Zeus che non ha più bisogno di lui.',
     },
   },
   'zeusLinlinReject': {
@@ -1860,8 +1935,8 @@ const links = {
     character: 'nami',
     type: { en: 'Partner', it: 'Compagna' },
     summary: {
-      en: 'Zeus asks to be Nami’s partner and helps her defeat Ulti from inside the Clima-Tact.',
-      it: 'Zeus chiede di essere il compagno di Nami e la aiuta a sconfiggere Ulti dall’interno del Clima-Tact.',
+      en: 'Nami takes Zeus as her partner after he helps her defeat Ulti from inside the Clima-Tact.',
+      it: 'Nami prende Zeus come compagno dopo che lui l’ha aiutata a sconfiggere Ulti dall’interno del Clima-Tact.',
     },
   },
   'promLinlin': {
@@ -2184,7 +2259,7 @@ export const wholeCakeRelationships = {
       value: [
         links.wandaCarrotRuler,
         links.wandaNami,
-        links.wandaInu,
+        links.wandaInuServed,
         links.wandaPero,
       ],
     },
@@ -2664,7 +2739,7 @@ export const wholeCakeRelationships = {
       chapter: 1072,
       value: [
         links.stussyKakuBetray,
-        links.stussyLucci,
+        links.stussyLucciTurns,
         links.stussyLinlin,
         links.stussyFeld,
       ],
@@ -3280,6 +3355,12 @@ export const wholeCakeRelationships = {
   ],
   'shishilian': [
     { episode: 758, chapter: 809, value: [links.shishiInu, links.shishiLuffy] },
+    // The duke leaves Mokomo to Carrot.
+    {
+      episode: 1083,
+      chapter: 1056,
+      value: [links.shishiInuServed, links.shishiLuffy],
+    },
   ],
   'gotti': [
     { episode: 785, chapter: 830, source: 'chapter', value: [links.gottiVito] },
@@ -3330,19 +3411,38 @@ export const wholeCakeRelationships = {
   'zeus': [
     { episode: 806, chapter: 843, value: [links.zeusLinlin] },
     { episode: 846, chapter: 875, value: [links.zeusLinlin, links.zeusNami] },
+    // From here on every step stands at the pair of his role and his line.
+    {
+      episode: 865,
+      chapter: 903,
+      source: 'episode',
+      value: [links.zeusNamiAgrees, links.zeusLinlinLeft],
+    },
     {
       episode: 878,
       chapter: 903,
-      value: [links.zeusNamiServant, links.zeusLinlin],
+      value: [links.zeusNamiServant, links.zeusLinlinLeft],
     },
     {
-      episode: 1034,
+      episode: 998,
+      chapter: 988,
+      value: [links.zeusLinlin, links.zeusNamiAttacked],
+    },
+    {
+      episode: 1033,
       chapter: 1013,
-      value: [links.zeusLinlinReject, links.zeusNamiServant],
+      value: [links.zeusLinlinCastOff, links.zeusNamiAttackedBefore],
     },
+    // His page cites chapter 1016 and episode 1037 for him in the Clima-Tact.
     {
-      episode: 1038,
+      episode: 1037,
       chapter: 1016,
+      value: [links.zeusNamiClimaTact, links.zeusLinlinReject],
+    },
+    // The pair of his role: Nami makes him her partner after the blow at Ulti.
+    {
+      episode: 1040,
+      chapter: 1018,
       value: [links.zeusNamiPartner, links.zeusLinlinReject],
     },
   ],

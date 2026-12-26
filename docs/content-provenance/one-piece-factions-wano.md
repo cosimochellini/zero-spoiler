@@ -362,20 +362,8 @@ record opens is never covered there.
   no tag.
 - The end of the alliance and of the Beasts Pirates has no dated scene.
 - The seven drawings, below.
-- The other members of the alliance. Every gate is still to be confirmed:
-
-| Members                              | From                           |
-| ------------------------------------ | ------------------------------ |
-| Luffy and his crew, Law and his crew | 772 / 820                      |
-| Kin'emon, Momonosuke, Kiku           | 772 / 820                      |
-| Raizo, Inuarashi, Nekomamushi        | 772 / 820                      |
-| Kanjuro, until 977 / 974             | 772 / 820                      |
-| Kawamatsu                            | 948 / 948                      |
-| Ashura Doji                          | 950 / 950                      |
-| Denjiro                              | 979 / 975                      |
-| Marco, Izo                           | 992 / 984                      |
-| X Drake                              | 1002 / 991                     |
-| Speed, Babanuki, Daifugo             | with Tama’s call at Onigashima |
+- The other members of the alliance, with their gates:
+  [the Whole Cake Island saga's list](one-piece-factions-whole-cake.md#the-alliance-one-pass-before-2008).
 
 ## Texts changed
 

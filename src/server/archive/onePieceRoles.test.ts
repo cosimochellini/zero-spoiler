@@ -1160,7 +1160,7 @@ const ROLES: { changes: Change[]; id: string }[] = [
     changes: [
       {
         episode: 865,
-        chapter: 890,
+        chapter: 903,
         from: role(
           'Homie nuvola del tuono di Big Mom',
           'Big Mom’s thundercloud homie',
@@ -1171,8 +1171,8 @@ const ROLES: { changes: Change[]; id: string }[] = [
         ),
       },
       {
-        episode: 994,
-        chapter: 985,
+        episode: 998,
+        chapter: 988,
         from: role(
           'Nuvola del tuono al servizio di Nami',
           'Thundercloud serving Nami',
@@ -1195,11 +1195,23 @@ const ROLES: { changes: Change[]; id: string }[] = [
         ),
       },
       {
-        episode: 1040,
-        chapter: 1018,
+        episode: 1037,
+        chapter: 1016,
         from: role(
           'Nuvola del tuono scartata da Big Mom',
           'Thundercloud cast off by Big Mom',
+        ),
+        to: role(
+          'Nuvola del tuono nel Clima-Tact di Nami',
+          'Thundercloud in Nami’s Clima-Tact',
+        ),
+      },
+      {
+        episode: 1040,
+        chapter: 1018,
+        from: role(
+          'Nuvola del tuono nel Clima-Tact di Nami',
+          'Thundercloud in Nami’s Clima-Tact',
         ),
         to: role('Compagno di Nami', 'Nami’s partner'),
       },
