@@ -426,7 +426,7 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'L’esecuzione', en: 'The execution' },
         body: {
-          it: 'A Mary Geoise [[donquixote-mjosgard|Myosgard]] è stato giustiziato per aver difeso la famiglia reale del Regno di Ryugu contro un altro Nobile Mondiale. A eseguire la condanna è stato San Figarland Garling, comandante supremo dei Cavalieri di Dio. Intanto i Draghi Celesti si lamentano perché il cibo sta finendo.',
+          it: 'A Mary Geoise [[donquixote-mjosgard|Myosgard]] è stato giustiziato per aver difeso la famiglia reale del Regno di Ryugu contro un altro Nobile Mondiale. A eseguire la condanna è stato San Figarland Garling, comandante supremo dei Cavalieri divini. Intanto i Draghi Celesti si lamentano perché il cibo sta finendo.',
           en: 'At Mary Geoise, [[donquixote-mjosgard|Mjosgard]] has been executed for standing up for the royal family of the Ryugu Kingdom against another World Noble. The man who carried out the execution is Saint Figarland Garling, Supreme Commander of the Knights of God. Meanwhile the Celestial Dragons are complaining that their food is running out.',
         },
       },
@@ -436,7 +436,7 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Prima della caccia', en: 'Before the hunt' },
         body: {
-          it: 'Nel racconto del passato di [[bartholomew-kuma|Kuma]], trentotto anni fa, i Draghi Celesti portano i loro schiavi a God Valley per una gara di caccia. L’isola non fa parte del Governo Mondiale, e le prede sono i suoi abitanti. Prima ancora che la gara cominci, Garling, un Cavaliere di Dio, abbatte il re dell’isola.',
+          it: 'Nel racconto del passato di [[bartholomew-kuma|Kuma]], trentotto anni fa, i Draghi Celesti portano i loro schiavi a God Valley per una gara di caccia. L’isola non fa parte del Governo Mondiale, e le prede sono i suoi abitanti. Prima ancora che la gara cominci, Garling, un Cavaliere divino, abbatte il re dell’isola.',
           en: 'In the story of [[bartholomew-kuma|Kuma]]’s past, thirty-eight years ago, the Celestial Dragons bring their slaves to God Valley for a hunting competition. The island does not belong to the World Government, and its people are the prey. Before the competition even begins, Garling, a Knight of God, cuts down the island’s king.',
         },
       },
@@ -553,8 +553,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'Chi resta con Bonney', en: 'Who stays with Bonney' },
         body: {
-          it: 'Dopo la rivoluzione di un uomo solo, [[bartholomew-kuma|Kuma]] è il nuovo re di Sorbet, ma continua a vivere nella sua chiesa con [[jewelry-bonney|Bonney]], che ha sviluppato il potere di un frutto del diavolo. Conney arriva alla chiesa con [[bulldog|Bulldog]] per parlare del ritorno di [[bekori|Bekori]], e viene scambiata per Bonney, come se la bambina si fosse trasformata in una vecchia. Bekori vuole riprendersi il trono con l’aiuto della Marina. Kuma sa che fermandolo diventerà un criminale: perciò lascia Bonney a Bulldog e a Conney, due ex regnanti di Sorbet, e va a difendere il paese.',
-          en: 'After the Solo Revolution, [[bartholomew-kuma|Kuma]] is the new king of Sorbet, but he goes on living in his church with [[jewelry-bonney|Bonney]], who has developed a Devil Fruit power. Conney comes to the church with [[bulldog|Bulldog]] to talk about [[bekori|Bekori]]’s return, and she is taken for Bonney, as if the girl had made herself old. Bekori means to take the throne back with the Marines. Kuma knows that stopping him will make him a criminal, so he leaves Bonney with Bulldog and Conney, two former royals of Sorbet, and goes to defend the country.',
+          it: 'Dopo la rivoluzione di un uomo solo, [[bartholomew-kuma|Kuma]] è il nuovo re di Sorbet, ma continua a vivere nella sua chiesa con [[jewelry-bonney|Bonney]], che ha sviluppato il potere di un frutto del diavolo. Conney arriva alla chiesa con [[bulldog|Bulldog]] per parlare del ritorno di [[bekori|Bekori]], e viene scambiata per Bonney, come se la bambina si fosse trasformata in una vecchia. Bekori vuole riprendersi il trono con l’aiuto della Marina. Kuma sa che fermandolo diventerà un criminale: perciò lascia Bonney a Bulldog e a Conney e va a difendere il paese.',
+          en: 'After the Solo Revolution, [[bartholomew-kuma|Kuma]] is the new king of Sorbet, but he goes on living in his church with [[jewelry-bonney|Bonney]], who has developed a Devil Fruit power. Conney comes to the church with [[bulldog|Bulldog]] to talk about [[bekori|Bekori]]’s return, and she is taken for Bonney, as if the girl had made herself old. Bekori means to take the throne back with the Marines. Kuma knows that stopping him will make him a criminal, so he leaves Bonney with Bulldog and Conney and goes to defend the country.',
         },
       },
     },
@@ -588,8 +588,8 @@ export const eggheadChronicles = {
       value: {
         title: { it: 'L’arrivo di Alpha', en: 'Alpha arrives' },
         body: {
-          it: 'Dopo sei mesi nel laboratorio di [[vegapunk|Vegapunk]], la cura di [[jewelry-bonney|Bonney]] è conclusa, e su richiesta di [[bartholomew-kuma|Kuma]] la bambina torna alla chiesa di Sorbet per finire di guarire. Lì rimane un’infermiera, Alpha, a sorvegliarla. Le condizioni sono di San [[jaygarcia-saturn|Saturn]]: il Governo Mondiale tiene la bambina in suo potere, e se Kuma verrà meno ai patti lei diventerà una schiava.',
-          en: 'After six months in [[vegapunk|Vegapunk]]’s laboratory, [[jewelry-bonney|Bonney]]’s treatment is over, and at [[bartholomew-kuma|Kuma]]’s request she goes back to the church in Sorbet to finish recovering. A nurse, Alpha, stays there to watch over her. The terms are Saint [[jaygarcia-saturn|Saturn]]’s: the World Government keeps the girl in its hands, and if Kuma breaks his side of the deal, she will be made a slave.',
+          it: 'Dopo sei mesi nel laboratorio di [[vegapunk|Vegapunk]], la cura di [[jewelry-bonney|Bonney]] è conclusa, e su richiesta di [[bartholomew-kuma|Kuma]] la bambina torna alla chiesa di Sorbet per finire di guarire. Lì rimane un’infermiera, Alpha, a prendersi cura di lei. Le condizioni sono di San [[jaygarcia-saturn|Saturn]]: il Governo Mondiale tiene la bambina in suo potere, e se Kuma verrà meno ai patti lei diventerà una schiava.',
+          en: 'After six months in [[vegapunk|Vegapunk]]’s laboratory, [[jewelry-bonney|Bonney]]’s treatment is over, and at [[bartholomew-kuma|Kuma]]’s request she goes back to the church in Sorbet to finish recovering. A nurse, Alpha, stays there to look after her. The terms are Saint [[jaygarcia-saturn|Saturn]]’s: the World Government keeps the girl in its hands, and if Kuma breaks his side of the deal, she will be made a slave.',
         },
       },
     },

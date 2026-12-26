@@ -1460,12 +1460,22 @@ export const eastBlue: OnePieceSaga = {
             en: 'Marines, lieutenant commander',
           },
         },
-        // Chapter 1061 already says it, but episode 1090's synopsis does not, so
-        // the step waits for SWORD's landing on Hachinosu, chapter 1080 and
-        // episode 1114, as Hibari's and Prince Grus's do.
+        // Chapter 1061 calls him a member of SWORD; episode 1090 does not, and
+        // the anime waits for the landing on Hachinosu, episode 1114.
+        {
+          episode: 1090,
+          chapter: 1061,
+          source: 'chapter',
+          factions: ['marines', 'sword'],
+          value: {
+            it: 'Marina, capitano di corvetta, membro dello SWORD',
+            en: 'Marines, lieutenant commander, member of SWORD',
+          },
+        },
         {
           episode: 1114,
           chapter: 1080,
+          source: 'episode',
           factions: ['marines', 'sword'],
           value: {
             it: 'Marina, capitano di corvetta, membro dello SWORD',

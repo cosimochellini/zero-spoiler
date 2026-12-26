@@ -128,10 +128,11 @@ describe('a record lifted by hand', () => {
   })
 
   it('resolves every handle the archive can mint', () => {
-    for (const entity of entities) {
-      expect(peekRecord(handleOf(entity.id), 'en', null)?.id, entity.id).toBe(
-        entity.id,
-      )
+    for (const { id, source } of entities) {
+      const mark: Bookmark =
+        source === 'chapter' ? { mode: 'chapter', chapter: 1 } : null
+
+      expect(peekRecord(handleOf(id, mark), 'en', mark)?.id, id).toBe(id)
     }
   })
 })

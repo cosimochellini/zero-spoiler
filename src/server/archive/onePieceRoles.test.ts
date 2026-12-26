@@ -1307,7 +1307,7 @@ const ROLES: { changes: Change[]; id: string }[] = [
         episode: 1155,
         chapter: 1125,
         from: role(
-          'Comandante supremo dei Cavalieri di Dio',
+          'Comandante supremo dei Cavalieri divini',
           'Supreme Commander of the Knights of God',
         ),
         to: role('Uno dei Cinque Astri di Saggezza', 'One of the Five Elders'),

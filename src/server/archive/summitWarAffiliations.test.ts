@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 
 import type { LocalizedText } from '~/data/types'
+import { CORRECT, correctionIn, textsOf } from '~/test/affiliationLines'
 import {
   FACTION_UNITS,
   type FactionUnit,
@@ -171,6 +172,18 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
         'Pirati di Bonney, su Egghead',
         'Bonney Pirates, on Egghead',
       ],
+      [
+        1132,
+        1098,
+        'Pirati di Bonney, capitana; cresciuta nel Regno di Sorbet',
+        'Bonney Pirates, captain; raised in the Sorbet Kingdom',
+      ],
+      [
+        1155,
+        1124,
+        'Pirati di Bonney, capitana; partita da Egghead con i giganti; cresciuta nel Regno di Sorbet',
+        'Bonney Pirates, captain; left Egghead with the giants; raised in the Sorbet Kingdom',
+      ],
     ],
   ],
   [
@@ -194,6 +207,18 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
         1069,
         'Al comando dei serafini a Egghead, dalla parte del dottor Vegapunk',
         'In command of the Seraphim at Egghead, on Dr. Vegapunk’s side',
+      ],
+      [
+        1125,
+        1091,
+        'Dalla parte del dottor Vegapunk; un tempo nella Marina',
+        'On Dr. Vegapunk’s side; once of the Marines',
+      ],
+      [
+        1142,
+        1108,
+        'Un tempo guardia del corpo del dottor Vegapunk; un tempo nella Marina',
+        'Once Dr. Vegapunk’s bodyguard; once of the Marines',
       ],
     ],
   ],
@@ -745,7 +770,19 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
     ],
   ],
   ['saint-charloss', 'role', [[396, 502, 'Nobile Mondiale', 'World Noble']]],
-  ['sentomaru', 'role', [[403, 511, 'Guardia del corpo', 'Bodyguard']]],
+  [
+    'sentomaru',
+    'role',
+    [
+      [403, 511, 'Guardia del corpo', 'Bodyguard'],
+      [
+        1142,
+        1108,
+        'Un tempo guardia del corpo del dottor Vegapunk',
+        'Once Dr. Vegapunk’s bodyguard',
+      ],
+    ],
+  ],
   [
     'boa-sandersonia',
     'role',
@@ -1111,10 +1148,6 @@ describe('the affiliations and roles of the Summit War saga’s characters', () 
   )
 
   it.each(CORRECTED)('call %s’s group “%s”', (id, said, gone) => {
-    const record = recordIn(archive, id)
-    const texts = JSON.stringify([record.summary, archive.dossierOf(record)])
-
-    expect(texts).toContain(said)
-    expect(texts).not.toContain(gone)
+    expect(correctionIn(textsOf(id), said, gone)).toStrictEqual(CORRECT)
   })
 })

@@ -1,15 +1,20 @@
 import { describe, expect, it } from 'vitest'
 
-import type { LocalizedText } from '~/data/types'
 import {
-  FACTION_UNITS,
-  type FactionUnit,
-  readerOf,
-} from '~/test/factionMembers'
+  CORRECT,
+  correctionIn,
+  END,
+  type Hidden,
+  hiddenCases,
+  lineAt,
+  lineCases,
+  linesOf,
+  type LineTimeline,
+  textsOf,
+} from '~/test/affiliationLines'
+import { FACTION_UNITS } from '~/test/factionMembers'
 import { recordIn } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
-
-import { factionMembers } from './factions.server'
 
 /**
  * Every step of the affiliations, roles and epithets #2017 dates, corrects or
@@ -20,16 +25,7 @@ import { factionMembers } from './factions.server'
 
 const { archive } = loadedSeries('one-piece')
 
-/** Null in the medium that does not tell the step. */
-type Stage = [
-  episode: null | number,
-  chapter: null | number,
-  italian: string,
-  english: string,
-]
-type Field = 'affiliation' | 'epithet' | 'role'
-
-const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
+const TIMELINES: LineTimeline[] = [
   [
     'shanks',
     'affiliation',
@@ -1443,39 +1439,39 @@ const SUMMARIES = [
  * What a character's own texts and groups must not say before the scene that
  * reveals it, and do say from there on: a second name, a master, a family.
  */
-const HIDDEN: [id: string, episode: number, chapter: number, said: RegExp][] = [
-  ['kyoshiro', 976, 973, /Denjiro/u],
-  ['denjiro', 976, 973, /Kyoshiro/u],
-  ['komurasaki', 935, 938, /Hiyori|Kozuki/u],
-  ['kozuki-hiyori', 935, 938, /Komurasaki/u],
-  ['tenguyama-hitetsu', 1080, 1053, /Sukiyaki|Kozuki/u],
-  ['kozuki-sukiyaki', 1080, 1053, /Hitetsu|Amigasa/u],
-  ['kanjuro', 977, 974, /Orochi|Kurozumi/u],
-  ['x-drake', 957, 956, /SWORD/u],
-  ['momonosuke', 768, 817, /Kozuki/u],
-  ['yamato', 1007, 994, /Alliance|Alleanza/u],
-  ['kiku', 909, 919, /Kin’emon/u],
-  ['kiku', 910, 920, /Kozuki|Samurai/u],
-  ['kiku', 936, 939, /Scabbard|Foderi/u],
-  ['ashura-doji', 936, 939, /Scabbard|Foderi/u],
-  ['inuarashi', 768, 817, /Kozuki/u],
-  ['nekomamushi', 768, 817, /Kozuki/u],
-  ['nekomamushi', 936, 939, /Scabbard|Foderi/u],
-  ['shanks', 400, 506, /Roger/u],
-  ['buggy', 400, 506, /Roger/u],
-  ['inuarashi', 772, 820, /Roger|Whitebeard|Barbabianca/u],
-  ['nekomamushi', 772, 820, /Roger|Whitebeard|Barbabianca/u],
-  ['kaido', 958, 957, /Rocks/u],
-  ['charlotte-linlin', 958, 957, /Rocks/u],
-  ['shinobu', 931, 935, /Oniwabanshu|Guardiani/u],
-  ['shinobu', 975, 973, /retainer|service|al servizio/u],
-  ['shimotsuki-yasuie', 965, 953, /Shimotsuki/u],
-  ['ryuma', 1046, 1023, /Shimotsuki/u],
+const HIDDEN: Hidden[] = [
+  ['kyoshiro', 976, 973, /Denjiro/iu],
+  ['denjiro', 976, 973, /Kyoshiro/iu],
+  ['komurasaki', 935, 938, /Hiyori|Kozuki/iu],
+  ['kozuki-hiyori', 935, 938, /Komurasaki/iu],
+  ['tenguyama-hitetsu', 1080, 1053, /Sukiyaki|Kozuki/iu],
+  ['kozuki-sukiyaki', 1080, 1053, /Hitetsu|Amigasa/iu],
+  ['kanjuro', 977, 974, /Orochi|Kurozumi/iu],
+  ['x-drake', 957, 956, /SWORD/iu],
+  ['momonosuke', 768, 817, /Kozuki/iu],
+  ['yamato', 1007, 994, /Alliance|Alleanza/iu],
+  ['kiku', 909, 919, /Kin’emon/iu],
+  ['kiku', 910, 920, /Kozuki|Samurai/iu],
+  ['kiku', 936, 939, /Scabbard|Foderi/iu],
+  ['ashura-doji', 936, 939, /Scabbard|Foderi/iu],
+  ['inuarashi', 768, 817, /Kozuki/iu],
+  ['nekomamushi', 768, 817, /Kozuki/iu],
+  ['nekomamushi', 936, 939, /Scabbard|Foderi/iu],
+  ['shanks', 400, 506, /Roger/iu],
+  ['buggy', 400, 506, /Roger/iu],
+  ['inuarashi', 772, 820, /Roger|Whitebeard|Barbabianca/iu],
+  ['nekomamushi', 772, 820, /Roger|Whitebeard|Barbabianca/iu],
+  ['kaido', 958, 957, /Rocks/iu],
+  ['charlotte-linlin', 958, 957, /Rocks/iu],
+  ['shinobu', 931, 935, /Oniwabanshu|Guardiani/iu],
+  ['shinobu', 975, 973, /retainer|service|al servizio/iu],
+  ['shimotsuki-yasuie', 965, 953, /Shimotsuki/iu],
+  ['ryuma', 1046, 1023, /Shimotsuki/iu],
 ]
 
 /** The ties only the author's letters to readers tell: never here. */
 const NEVER = [
-  ['tama', 'kurozumi-family', /Kurozumi/u],
+  ['tama', 'kurozumi-family', /Kurozumi/iu],
   [
     'roronoa-zoro',
     'shimotsuki-family',
@@ -1484,91 +1480,18 @@ const NEVER = [
   ['kuina', 'shimotsuki-family', /Shimotsuki family|famiglia Shimotsuki/iu],
 ] as const
 
-interface ToldLine {
-  gate: number
-  text: LocalizedText
-}
-
-/** The last bookmark of each medium. */
-const END = { episode: 1180, chapter: 1172 }
-
-/** The stages one medium tells, the last of those that share a gate. */
-function told(stages: Stage[], unit: FactionUnit): ToldLine[] {
-  const lines = new Map<number, LocalizedText>()
-
-  for (const [episode, chapter, italian, english] of stages) {
-    const gate = unit === 'episode' ? episode : chapter
-
-    if (gate !== null) {
-      lines.set(gate, { it: italian, en: english })
-    }
-  }
-
-  return [...lines].map(([gate, text]) => ({ gate, text }))
-}
-
-/** A character's current lines and group names, as one reader reads them. */
-function linesOf(id: string, unit: FactionUnit, count: number): string {
-  const reader = readerOf(archive, unit, count)
-  const record = recordIn(archive, id)
-  const groups = archive.entities
-    .filter((entity) => entity.kind === 'faction' && reader.sees(entity))
-    .filter((faction) => {
-      const { current, former } = factionMembers(faction, reader)
-      return [...current, ...former].some((member) => member.id === id)
-    })
-    .map(({ name }) => name)
-
-  return JSON.stringify([
-    archive.roleOf(reader, record),
-    archive.latestOf(reader, record, 'affiliation'),
-    archive.latestOf(reader, record, 'epithet'),
-    groups,
-  ])
-}
-
-const CASES = TIMELINES.flatMap(([id, field, stages]) =>
-  FACTION_UNITS.flatMap((unit) =>
-    told(stages, unit).map(({ gate, text }, index, all) => ({
-      before: all.at(index - 1)?.text,
-      field,
-      first: index === 0,
-      gate,
-      id,
-      text,
-      unit,
-      until: (all.at(index + 1)?.gate ?? END[unit] + 1) - 1,
-    })),
-  ),
-)
-
 describe('the affiliations and roles of the characters Wano’s groups touch', () => {
-  it.each(CASES)(
+  it.each(lineCases(TIMELINES))(
     'tell the $field of $id from $unit $gate to $until, not before',
-    ({ before, field, first, gate, id, text, unit, until }) => {
-      const record = recordIn(archive, id)
-      const at = (count: number): unknown => {
-        const reader = readerOf(archive, unit, count)
-        if (field !== 'role') {
-          return archive.latestOf(reader, record, field)
-        }
-
-        // A single role carries no date: it opens with the record.
-        return reader.sees(record) ? archive.roleOf(reader, record) : undefined
-      }
-
-      expect(at(gate - 1)).toStrictEqual(first ? undefined : before)
-      expect(at(gate)).toStrictEqual(text)
-      expect(at(until)).toStrictEqual(text)
+    ({ before, gate, text, until, ...line }) => {
+      expect(lineAt(line, gate - 1)).toStrictEqual(before)
+      expect(lineAt(line, gate)).toStrictEqual(text)
+      expect(lineAt(line, until)).toStrictEqual(text)
     },
   )
 
   it.each(CORRECTED)('call %s’s group “%s”', (id, said, gone) => {
-    const record = recordIn(archive, id)
-    const texts = JSON.stringify([record.summary, archive.dossierOf(record)])
-
-    expect(texts).toContain(said)
-    expect(texts).not.toContain(gone)
+    expect(correctionIn(textsOf(id), said, gone)).toStrictEqual(CORRECT)
   })
 
   it.each(SUMMARIES)('say what %s is', (id, italian, english) => {
@@ -1578,12 +1501,7 @@ describe('the affiliations and roles of the characters Wano’s groups touch', (
     })
   })
 
-  it.each(
-    HIDDEN.flatMap(([id, episode, chapter, said]) => [
-      { gate: episode, id, said, unit: 'episode' as const },
-      { gate: chapter, id, said, unit: 'chapter' as const },
-    ]),
-  )(
+  it.each(hiddenCases(HIDDEN))(
     'keep $said out of $id’s lines and groups until $unit $gate',
     ({ gate, id, said, unit }) => {
       expect(linesOf(id, unit, gate - 1)).not.toMatch(said)

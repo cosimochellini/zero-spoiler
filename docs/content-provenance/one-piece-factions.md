@@ -9,10 +9,11 @@ saga adds its own (#2009 to #2019),
 [the Thriller Bark saga](one-piece-factions-thriller-bark.md),
 [the Summit War saga](one-piece-factions-summit-war.md),
 [the Fish-Man Island saga](one-piece-factions-fish-man-island.md),
-[the Dressrosa saga](one-piece-factions-dressrosa.md) and
-[the Wano saga](one-piece-factions-wano.md) among them. They were every group of
-`src/i18n/dictionaries/one-piece/factions.ts` but `independent`. Read through
-the English One Piece MediaWiki API at the revisions linked below, on
+[the Dressrosa saga](one-piece-factions-dressrosa.md),
+[the Wano saga](one-piece-factions-wano.md) and
+[the Egghead saga](one-piece-factions-egghead.md) among them. They were every
+group of `src/i18n/dictionaries/one-piece/factions.ts` but `independent`. Read
+through the English One Piece MediaWiki API at the revisions linked below, on
 2026-12-25. No manga page, anime frame, subtitle or transcript was viewed: a
 synopsis says what is told in a scene, seldom the exact words. The pages open in
 #2008.
@@ -185,9 +186,10 @@ both media 5 current and 0 former.
 ### Marines
 
 With the members of [the East Blue saga](one-piece-factions-east-blue.md), T
-Bone, of [the Water Seven saga](one-piece-factions-water-seven.md), and
-Sentomaru, of [the Summit War saga](one-piece-factions-summit-war.md), at the
-end of both media 25 current and 7 former.
+Bone, of [the Water Seven saga](one-piece-factions-water-seven.md), Sentomaru,
+of [the Summit War saga](one-piece-factions-summit-war.md), and six members of
+[the Egghead saga](one-piece-factions-egghead.md), at the end of both media 31
+current and 7 former.
 
 | Member               | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | -------------------- | -------------: | --------------: | -------------: | --------------: |
@@ -263,9 +265,10 @@ and 11.
 ### World Government
 
 With the members of [the Water Seven saga](one-piece-factions-water-seven.md)
-and the staff of Impel Down, of
-[the Summit War saga](one-piece-factions-summit-war.md), at the end of the anime
-16 current and 2 former; of the manga (chapter 1172) 16 and 2.
+the staff of Impel Down, of
+[the Summit War saga](one-piece-factions-summit-war.md), and York, of
+[the Egghead saga](one-piece-factions-egghead.md), at the end of both media 17
+current and 2 former.
 
 | Member   | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | -------- | -------------: | --------------: | -------------: | --------------: |
@@ -273,7 +276,7 @@ and the staff of Impel Down, of
 | Kong     |            511 |               — |            594 |               — |
 | Im       |            889 |               — |            908 |               — |
 | S-Shark  |           1095 |               — |           1065 |               — |
-| Vegapunk |           1096 |            1142 |           1066 |            1108 |
+| Vegapunk |           1096 |            1100 |           1066 |            1069 |
 | S-Bear   |           1098 |               — |           1068 |               — |
 | S-Snake  |           1099 |               — |           1069 |               — |
 | S-Hawk   |           1099 |               — |           1069 |               — |
@@ -406,8 +409,9 @@ and 3.
 
 ### Revolutionary Army
 
-With Hack, of [the Dressrosa saga](one-piece-factions-dressrosa.md), at the end
-of the anime 14 current and 1 former; of the manga (chapter 1172) 14 and 1.
+With Hack, of [the Dressrosa saga](one-piece-factions-dressrosa.md), and Ginny,
+of [the Egghead saga](one-piece-factions-egghead.md), at the end of both media
+14 current and 2 former.
 
 | Member           | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | ---------------- | -------------: | --------------: | -------------: | --------------: |
@@ -649,8 +653,8 @@ both media 9 current and 0 former.
 
 ### Knights of God
 
-At the end of the anime 3 current and 0 former; of the manga (chapter 1172) 3
-and 0.
+With Garling, of [the Egghead saga](one-piece-factions-egghead.md), at the end
+of both media 3 current and 1 former.
 
 | Member               | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | -------------------- | -------------: | --------------: | -------------: | --------------: |
@@ -666,20 +670,19 @@ faction's list is short, except where its saga's issue has landed:
 
 | Faction                            | Named in the text, not tagged                                                                      |
 | ---------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Marines                            | Gion, Guillotine, Hound, Pomsky, Red King, Tokikake, Tosa, Urban                                   |
+| Marines                            | Gion, Tokikake                                                                                     |
 | Straw Hat Pirates                  | Surume, Zeus                                                                                       |
-| World Government                   | Alpha, Nefertari Lili                                                                              |
+| World Government                   | Nefertari Lili                                                                                     |
 | Kingdom of Alabasta                | Nefertari Lili                                                                                     |
 | Whitebeard Pirates                 | Kozuki Oden                                                                                        |
 | Cipher Pol 0                       | Guernica, Maha, Stussy                                                                             |
-| Revolutionary Army                 | Ginny                                                                                              |
 | Big Mom Pirates                    | Charlotte Flampe, Charlotte Nusstorte, Napoleon, Prometheus, Randolph, Zeus                        |
 | Beasts Pirates                     | Alpacaman, Babanuki, Bao Huang, Daifugo, Dobon, Fuga, Hatcha, Holdem, Sheepshead, Solitaire, Speed |
 | Kozuki family                      | Komurasaki, Kozuki Hiyori                                                                          |
 | Ninja-Pirate-Mink-Samurai Alliance | Hyogoro                                                                                            |
 | Nine Red Scabbards                 | Ashura Doji, Denjiro, Inuarashi, Kawamatsu, Kiku, Kyoshiro                                         |
 | Kurozumi family                    | Kazenbo                                                                                            |
-| Knights of God                     | Figarland Garling, Figarland Shamrock                                                              |
+| Knights of God                     | Figarland Shamrock                                                                                 |
 
 ### Under fog in one faction alone
 

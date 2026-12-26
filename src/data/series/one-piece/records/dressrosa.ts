@@ -1278,6 +1278,14 @@ export const dressrosa: OnePieceSaga = {
             en: 'Free again, after his captivity under Big Mom',
           },
         },
+        // The cover of chapter 1078. No episode shows it.
+        {
+          episode: 1111,
+          chapter: 1078,
+          source: 'chapter',
+          factions: ['neo-mads'],
+          value: { it: 'NEO MADS, fondatore', en: 'NEO MADS, founder' },
+        },
       ],
       epithet: [
         { episode: 588, chapter: 663, value: { it: 'Maestro', en: 'Master' } },

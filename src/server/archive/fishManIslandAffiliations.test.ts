@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 
 import type { LocalizedText } from '~/data/types'
 import type { Reader } from '~/server/archive/reader.server'
+import { CORRECT, correctionIn } from '~/test/affiliationLines'
 import {
   FACTION_UNITS,
   type FactionUnit,
@@ -801,10 +802,10 @@ describe('the affiliations and roles of the Fish-Man Island saga’s characters'
       never: ['Nuovi Pirati', 'Neptune Army'],
     },
   ])('tell $of as its pages do', ({ never, says, text }) => {
-    expect(text?.it).toContain(says[0])
-    expect(text?.en).toContain(says[1])
-    expect(text?.it).not.toContain(never[0])
-    expect(text?.en).not.toContain(never[1])
+    expect([
+      correctionIn(text?.it, says[0], never[0]),
+      correctionIn(text?.en, says[1], never[1]),
+    ]).toStrictEqual([CORRECT, CORRECT])
   })
 
   it('name the crew of Hody Jones one way in Italian', () => {

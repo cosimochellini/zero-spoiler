@@ -1737,6 +1737,17 @@ export const wholeCake: OnePieceSaga = {
             en: 'Germa Kingdom, king; Germa 66, commander',
           },
         },
+        // The cover of chapter 1078. No episode shows it.
+        {
+          episode: 1111,
+          chapter: 1078,
+          source: 'chapter',
+          factions: ['neo-mads'],
+          value: {
+            it: 'Regno di Germa, re; Germa 66, comandante; NEO MADS, fondatore',
+            en: 'Germa Kingdom, king; Germa 66, commander; NEO MADS, founder',
+          },
+        },
       ],
       origin: [{ episode: 793, value: GERMA_KINGDOM }],
       // A soldier says it at 794 (chapter 833). Episode 793 has it only in
