@@ -332,7 +332,9 @@ export const GAME_OF_THRONES_STAGE_5_SOURCES = {
       source: KL5_256,
       note: 'Jaime IV (Chapter 30): Darry and Lancel’s marriage, Lady Amerei’s plea against Beric, the Hound and the outlaws, the cloaked and hooded woman they now follow and Beric unseen, Lancel’s confession in the sept (the wine, Cersei) and his plan to join the Warrior’s Sons, the Faith rearmed, Tyrion not lying about Cersei’s infidelity, and Jaime’s admission to Ilyn in the yard. No episode lists the chapter; 44, the episode of Cersei VII (258), orders it, as Lancel’s story at 44 / 256.',
     },
-    '57:259': {
+    // Split from the show’s story at the same pair, whose note is in
+    // chronicle-sources-got-6.mjs (#1979).
+    '57:chapter': {
       source: RIVER5_259,
       note: 'Jaime V (Chapter 33): Daven on the Freys (Emmon fearing for his seat, Ryman’s daily noose for Edmure, exposed by the Blackfish as empty), the tent in sight of Riverrun, Genna and Emmon’s visit, the lie about Cleos, Emmon a vassal of Petyr, Genna on Cersei’s rearming of the Faith and her councillors, beheading Edmure rather than parleying, and “Tyrion is Tywin’s son, not you”. No season-5 episode lists the chapter; “The Broken Man” (57) does, and orders it, as the records’ gates at 57 / 259.',
     },
@@ -340,7 +342,9 @@ export const GAME_OF_THRONES_STAGE_5_SOURCES = {
       source: RIVER5_264,
       note: 'Jaime VI (Chapter 38): the parley at the drawbridge, Edmure offered for Sybell Spicer and her children, freedom or the black for the garrison, the refusal and the duel of champions refused, the resolve to break his vow to Catelyn and the war council, Edmure cut loose by Ilyn, Ryman punched and sent back to the Twins, the terms, the trebuchet threat and The Rains of Castamere. “The Broken Man” (57) and “No One” (58) list the chapter; 58 orders it, as Edmure’s role step at 58 / 264.',
     },
-    '58:270': {
+    // Split from the show’s story at the same pair, whose note is in
+    // chronicle-sources-got-6.mjs (#1979).
+    '58:chapter': {
       source: RIVER5_270,
       note: 'Jaime VII (Chapter 44): Emmon demanding Edmure’s head after Edmure helped the Blackfish escape, Edmure sent to Casterly Rock with Sybell and Jeyne, Edwyn’s news of Ryman hanged by Lady Stoneheart near Fairmarket, Desmond Grell and Robin Ryger allowed to take the black, Tom of Sevenstreams revealed, and Cersei’s message written by Qyburn put in the fire. “No One” (58) lists the chapter, the pair of his role step (58 / 270).',
     },
@@ -2012,18 +2016,24 @@ export const GAME_OF_THRONES_STAGE_5_SOURCES = {
       source: RIVER5_264,
       note: 'Jaime VI (Chapter 38): Edmure cut loose by Ilyn, Ryman sent back to the Twins, the bath in Jaime’s pavilion, the return to Riverrun and the terms (the black for the Blackfish, Edmure and the pregnant Roslin prisoners at Casterly Rock), the trebuchet threat, The Rains of Castamere and Edmure’s plea. “No One” (58) lists the chapter, the pair of his role step (58 / 264).',
     },
-    '58:270': {
+    // Split from the show’s story at the same pair, whose note is in
+    // chronicle-sources-got-6.mjs (#1979).
+    '58:chapter': {
       source: RIVER5_270,
       note: 'Jaime VII (Chapter 44): Edmure’s help to the Blackfish when he turned the castle over, Emmon demanding his head, Jaime tempted but refusing, Edmure’s parting words before he is escorted west to Casterly Rock as a noble prisoner, and Forley Prester ordered to guard him and kill him if he slips away. “No One” (58) lists the chapter, the pair of his role step (58 / 270).',
     },
   },
   'brynden-tully': {
     // The Riverlands and the Iron Islands, the fifth stage (#1873).
-    '57:259': {
+    // Split from the show’s story at the same pair, whose note is in
+    // chronicle-sources-got-6.mjs (#1979).
+    '57:chapter': {
       source: RIVER5_259,
       note: 'Jaime V (Chapter 33): the Blackfish holding Riverrun, Gawen Westerling’s wife and children his captives, Ryman’s daily noose for Edmure long exposed as empty, Jaime considering a parley, and his memory of Riverrun as Sumner Crakehall’s squire, seated by Lysa but more taken with her uncle. His role step “holding Riverrun against a siege” is at 57 / 259; “The Broken Man” (57) lists the chapter.',
     },
-    '58:264': {
+    // Split from the show’s story at the same pair, whose note is in
+    // chronicle-sources-got-6.mjs (#1979).
+    '58:chapter': {
       source: RIVER5_264,
       note: 'Jaime VI (Chapter 38): the parley across the drawbridge, the oath to Catelyn and her daughters, Edmure offered for Sybell Spicer and her children and refused for the oath to his king, the black refused for death with swords in hand, the provisions, Tywin’s hand in the Red Wedding, and the champions’ duel and the goading. “No One” (58) lists the chapter and orders it, as Jaime’s and Edmure’s stories.',
     },

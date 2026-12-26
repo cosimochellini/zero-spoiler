@@ -1000,6 +1000,15 @@ export const season5Chronicles = {
         en: 'King Euron’s fleet takes the Shield Islands, and the men cheer Euron for the bold attack, though his brother [[victarion-greyjoy|Victarion]] commanded the battle. At the feast on Oakenshield, Euron raises four captains to be lords of the Shields, stealing away his rivals’ lieutenants. He announces that the fleet will sail to the Free Cities and on to find the dragons he promised, and stalks from the hall when many captains object. In private Euron tells Victarion that only the Iron Fleet can reach Slaver’s Bay, and promises Victarion the throne of the Iron Islands if Victarion brings back [[daenerys-targaryen|Daenerys]], whom Euron means to marry, and so take the Iron Throne.',
       },
     ),
+    // The sixth stage, the Riverlands and the Iron Islands (#1979).
+    onScreen(
+      [55, 298],
+      { it: 'Una sposa oltre il mare', en: 'A bride across the sea' },
+      {
+        it: 'Euron è il fratello minore che ha gettato [[balon-greyjoy|Balon]] giù da un ponte di corda a Pyke. Arriva all’acclamazione di re mentre gli uomini di ferro stanno per scegliere la nipote [[asha-greyjoy|Yara]], reclama il trono e deride il nipote [[theon-greyjoy|Theon]] per le sue sconfitte e la sua mutilazione. Quando Yara lo accusa di aver assassinato Balon, Euron lo ammette davanti ai capitani: Balon li ha trascinati in guerre che non potevano vincere, ed Euron rimpiange solo di non averlo ucciso prima. Promette di salpare per la Baia degli Schiavisti, sposare [[daenerys-targaryen|Daenerys]] e portare a Westeros il suo esercito e i suoi draghi, e gli uomini di ferro scelgono lui. Il fratello [[aeron-greyjoy|Aeron]] lo annega in mare e, quando Euron torna a respirare, lo incorona. Scoperto che Yara e Theon sono fuggiti con le navi migliori, Euron ordina di costruirne mille.',
+        en: 'Euron is the younger brother who has thrown [[balon-greyjoy|Balon]] off a rope bridge at Pyke. He arrives at the kingsmoot as the ironborn are about to choose his niece [[asha-greyjoy|Yara]], claims the throne and mocks his nephew [[theon-greyjoy|Theon]]’s defeats and maiming. When Yara accuses him of murdering Balon, Euron admits it before the captains: Balon led them into wars they could not win, and Euron regrets only not killing him sooner. He promises to sail to Slaver’s Bay, marry [[daenerys-targaryen|Daenerys]] and bring her army and dragons to Westeros, and the ironborn choose him. His brother [[aeron-greyjoy|Aeron]] drowns him in the sea, and once Euron revives, Aeron crowns him. Finding that Yara and Theon have fled with the best ships, Euron orders a thousand ships built.',
+      },
+    ),
   ],
   // Meereen (#1871). Hizdahr opens on screen at 44 and in the books at 274,
   // past the stage; every story is the show's, each ordered by a Meereen

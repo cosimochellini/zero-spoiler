@@ -4949,6 +4949,47 @@ export const season1Chronicles = {
         en: 'Jaime waits for Lord [[mace-tyrell|Mace Tyrell]], who leads the Tyrell army through the city with a pompous speech, and together they march on the Great Sept, with Lady [[olenna-tyrell|Olenna]] in a litter. Jaime demands that the [[high-sparrow|High Sparrow]] release [[margaery-tyrell|Margaery]] and [[loras-tyrell|Loras]]. The High Sparrow answers that there will be no walk of atonement: Margaery has atoned by bringing another into the Faith. King [[tommen-baratheon|Tommen]] comes out of the sept and proclaims the crown and the Faith united. In the throne room Tommen dismisses Jaime from the Kingsguard, and sends him to help [[walder-frey|Walder Frey]] retake Riverrun.',
       },
     ),
+    // The sixth stage, the Riverlands and the Iron Islands (#1979).
+    onScreen(
+      [57, 259],
+      { it: 'Al comando dell’assedio', en: 'Taking over the siege' },
+      {
+        it: 'Jaime e [[bronn|Bronn]] guidano l’esercito dei Lannister a Delta delle Acque, dove i Frey minacciano di impiccare [[edmure-tully|Edmure]] davanti alle mura se [[brynden-tully|il Pesce Nero]] non si arrende. Brynden smaschera il loro bluff. Jaime dice ai Frey che le minacce non messe in atto li fanno sembrare deboli, colpisce uno di loro che continua a ribattere, prende il comando dell’assedio e ordina che Edmure sia lavato e nutrito. Poi chiede a Brynden di parlamentare e lo avverte che i Lannister non avranno pietà dei Tully, ma che gli uomini di Brynden saranno risparmiati se si arrende. Brynden rifiuta: Delta delle Acque ha viveri per due anni, e per prenderla morirebbero migliaia di uomini dei Lannister.',
+        en: 'Jaime and [[bronn|Bronn]] lead the Lannister army to Riverrun, where the Freys are threatening to hang [[edmure-tully|Edmure]] before the walls unless [[brynden-tully|the Blackfish]] yields. Brynden calls their bluff. Jaime tells the Freys that threats they do not carry out make them look weak, strikes one of them who keeps talking back, takes command of the siege and orders Edmure washed and fed. Then he asks Brynden for a parley, and warns him that the Lannisters will show the Tullys no mercy, but that Brynden’s men will be spared if he surrenders. Brynden refuses: Riverrun has food for two years, and thousands of Lannister men would die taking it.',
+      },
+    ),
+    onScreen(
+      [58, 270],
+      { it: 'Tienila tu', en: 'Hers to keep' },
+      {
+        it: '[[brienne-of-tarth|Brienne]] arriva all’assedio con una lettera di [[sansa-stark|Sansa]] per il Pesce Nero. Nella tenda di Jaime gli chiede di lasciar andare a nord [[brynden-tully|Brynden]] e i suoi uomini, in aiuto di Sansa, e Jaime concede loro un salvacondotto se il castello si arrende entro sera. Quando lei fa per restituirgli Giuramento, Jaime le dice di tenerla, perché è sua. Brienne fallisce, e Jaime va da [[edmure-tully|Edmure]]: gli offre un esilio agiato con moglie e figlio, poi dice che ucciderebbe ogni Tully pur di tornare da [[cersei-lannister|Cersei]], e che se Delta delle Acque non si arrende lancerà il bambino oltre le mura con una catapulta. Edmure fa aprire le porte. Sulle mura Jaime viene a sapere che il Pesce Nero è stato ucciso, poi vede Brienne allontanarsi in barca con [[podrick-payne|Podrick]] e la saluta con la mano.',
+        en: '[[brienne-of-tarth|Brienne]] comes to the siege with a letter from [[sansa-stark|Sansa]] for the Blackfish. In Jaime’s tent she asks him to let [[brynden-tully|Brynden]] and his men ride north to help Sansa, and Jaime grants them safe passage if the castle yields by nightfall. When she offers Oathkeeper back, he tells her to keep it, since it is hers. Brienne fails, and Jaime visits [[edmure-tully|Edmure]]: he offers Edmure, his wife and their son a comfortable exile, then says that he would kill every Tully to get back to [[cersei-lannister|Cersei]], and will catapult Edmure’s son over the walls unless Riverrun yields. Edmure has the gates opened. On the walls Jaime is told that the Blackfish has been killed, then sees Brienne rowing away with [[podrick-payne|Podrick]], and waves to her.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Il banchetto alle Torri Gemelle', en: 'The feast at the Twins' },
+      {
+        it: 'Alle Torri Gemelle lord [[walder-frey|Walder Frey]] festeggia con i Lannister la presa di Delta delle Acque. Quando [[bronn|Bronn]] si lamenta che le serve hanno occhi solo per Jaime, Jaime ne chiama due per Bronn. Walder si vanta della vittoria e dice che lui e Jaime sono entrambi sterminatori di re. Irritato, Jaime risponde che la gente teme i Lannister, non i Frey, e chiede a che cosa servano i Frey ai Lannister se devono continuare a riconquistare per loro le Terre dei Fiumi; poi se ne va. Di ritorno ad Approdo del Re, lui e Bronn trovano il Grande Tempio di Baelor in rovina, e quella sera Jaime assiste all’incoronazione di [[cersei-lannister|Cersei]] a regina dei Sette Regni.',
+        en: 'At the Twins, Lord [[walder-frey|Walder Frey]] feasts the Lannisters for the taking of Riverrun. When [[bronn|Bronn]] complains that the serving girls only have eyes for Jaime, Jaime calls two of them over for Bronn. Walder gloats over the victory and calls himself and Jaime kingslayers alike. Irritated, Jaime answers that people fear the Lannisters, not the Freys, and asks why the Lannisters need the Freys if they must keep winning back the riverlands for them; then he leaves. Back in King’s Landing, he and Bronn find the Great Sept in ruins, and that evening Jaime watches [[cersei-lannister|Cersei]] crowned Queen of the Seven Kingdoms.',
+      },
+    ),
+    inBooks(
+      [58, 320],
+      { it: 'L’assedio di Raventree Hall', en: 'The siege of Raventree Hall' },
+      {
+        it: 'Jaime arriva a Raventree Hall, che lord Jonos Bracken assedia da sei mesi per prenderla per fame. Jonos vuole un quarto delle terre dei Blackwood, che secondo lui [[tywin-lannister|Tywin]] gli aveva promesso; Jaime risponde che conservare la testa è ricompensa sufficiente per uno che si è schierato con gli Stark. Dentro, sotto l’albero-diga nero e spoglio del castello, lord Tytos Blackwood si arrende a condizioni: una confessione, la fedeltà, il perdono, oro e terre. Tytos non vuole cedere come ostaggio la sua unica figlia, così con Jaime parte invece un figlio amante dei libri, e Jonos dovrà mandare una figlia alla regina. Nel villaggio di Pennytree [[brienne-of-tarth|Brienne]] trova Jaime, con il viso bendato e Giuramento con sé. Ha trovato [[sansa-stark|Sansa]], dice, e Jaime deve venire da solo, o [[sandor-clegane|il Mastino]] ucciderà la ragazza.',
+        en: 'Jaime comes to Raventree Hall, which Lord Jonos Bracken has besieged for six months to starve it out. Jonos wants a quarter of the Blackwood lands, which he says [[tywin-lannister|Tywin]] promised him; Jaime answers that keeping his head is reward enough for a man who sided with the Starks. Inside, beneath the castle’s black, leafless weirwood, Lord Tytos Blackwood yields on terms: a confession, fealty, a pardon, and gold and lands. Tytos will not give up his only daughter as a hostage, so his bookish son goes with Jaime instead, and Jonos must send a daughter to the queen. At the village of Pennytree [[brienne-of-tarth|Brienne]] finds Jaime, her face bandaged and Oathkeeper with her. She has found [[sansa-stark|Sansa]], she says, and Jaime must come alone, or [[sandor-clegane|the Hound]] will kill the girl.',
+      },
+    ),
+    inBooks(
+      [56, 326],
+      { it: 'Nessuna notizia di Jaime', en: 'No word of Jaime' },
+      {
+        it: 'Nella sua cella [[cersei-lannister|Cersei]] si chiede quando Jaime verrà a prenderla, e non vuole credere che l’abbia abbandonata. Quando lo zio [[kevan-lannister|Kevan]] va a trovarla, le dice che Jaime è scomparso. Dopo aver lasciato Raventree Hall è sparito con una donna, che credono sia [[brienne-of-tarth|Brienne]], e da allora nessuno lo ha più visto.',
+        en: 'In her cell, [[cersei-lannister|Cersei]] wonders when Jaime will come for her, and will not believe that he has abandoned her. When her uncle [[kevan-lannister|Kevan]] visits her, he tells her that Jaime is missing. Since leaving Raventree Hall he has vanished with a woman, whom they take to be [[brienne-of-tarth|Brienne]], and no one has seen him since.',
+      },
+    ),
   ],
   'tywin-lannister': [
     onScreen(
@@ -8134,6 +8175,23 @@ export const season1Chronicles = {
         en: 'Sandor brings [[arya-stark|Arya]] to the inn at the crossroads, where three of his brother [[gregor-clegane|Gregor]]’s men are drinking: [[polliver|Polliver]], the [[tickler|Tickler]] and a pimply squire. The Tickler says Gregor, who has taken Harrenhal, would rather have Sandor back there. Sandor refuses, and the Tickler throws a knife at him. Drunk, Sandor fights badly, but cuts down Polliver; Arya kills the Tickler and the squire. Sandor comes out of the fight badly wounded. The next day he is so weak that he falls from his saddle, and lies in a fever under a tree by the Trident. Arya thinks about killing him. Sandor wakes, sees what she is thinking, and urges her to give him the gift of mercy. She does not: she leaves him there and rides on alone.',
       },
     ),
+    // The sixth stage, the Riverlands and the Iron Islands (#1979).
+    onScreen(
+      [57, 344],
+      { it: 'Il villaggio del septon', en: 'The septon’s village' },
+      {
+        it: 'Sandor è vivo. Pochi giorni dopo il suo scontro con [[brienne-of-tarth|Brienne]], un septon che un tempo era stato soldato lo ha trovato, lo ha preso per un cadavere e poi lo ha curato fino a rimetterlo in salute. Ora Sandor vive tra la gente del septon, che sta costruendo un tempio. Quando il septon parla di giustizia, Sandor dice che, se ce ne fosse, lui sarebbe stato punito. Tre cavalieri della Fratellanza senza vessilli vengono a prendere quello che la gente del villaggio possiede, e se ne vanno a mani vuote. Sandor avverte che torneranno, ma il septon non vuole rispondere alla violenza con la violenza. Di ritorno dal taglio della legna, Sandor trova gli abitanti del villaggio massacrati e il septon impiccato a una trave del tempio. Prende un’ascia e si mette in cammino.',
+        en: 'Sandor is alive. A few days after his fight with [[brienne-of-tarth|Brienne]], a septon who was once a soldier has found him, taken him for a corpse and nursed him back to health. Now Sandor lives among the septon’s villagers, who are building a sept. When the septon speaks of justice, Sandor says that if there were any, he would have been punished. Three riders of the Brotherhood Without Banners come to take what the villagers have, and leave with nothing. Sandor warns that they will be back, but the septon will not meet violence with violence. Returning from chopping wood, Sandor finds the villagers slaughtered and the septon hanged from a beam of the sept. He takes up an axe and sets off.',
+      },
+    ),
+    onScreen(
+      [58, 344],
+      { it: 'Il mantello giallo', en: 'The yellow cloak' },
+      {
+        it: 'Sandor sorprende quattro uomini attorno a un fuoco, tra cui alcuni di quelli che hanno assalito il villaggio, e li uccide tutti, chiedendo all’ultimo dove sia quello con il mantello giallo. In una radura trova la Fratellanza, guidata da [[beric-dondarrion|Beric Dondarrion]] e [[thoros-of-myr|Thoros di Myr]], che sta per impiccare l’uomo dal mantello giallo e altri due per il massacro. Sandor vuole ucciderli con le sue mani. Beric gli concede di impiccarne due, ma Thoros non gli permette di farli a pezzi. Sandor fa saltare con un calcio i ceppi sotto i piedi di due di loro e prende gli stivali dell’uomo dal mantello giallo. Durante un pasto Beric gli chiede di unirsi alla Fratellanza, che combatte contro cose che vogliono distruggere ogni forma di vita, e gli dice che non è troppo tardi per aiutare.',
+        en: 'Sandor comes upon four men at a campfire, men from the raid on the village among them, and kills them all, asking the last where the one in the yellow cloak is. In a clearing he finds the Brotherhood, led by [[beric-dondarrion|Beric Dondarrion]] and [[thoros-of-myr|Thoros of Myr]], about to hang the man in the yellow cloak and two others for the massacre. Sandor wants to kill them himself. Beric lets him hang two of them, but Thoros will not let him butcher them. Sandor kicks the blocks from under two of the men and takes the boots of the yellow-cloaked one. Over a meal Beric asks him to join the Brotherhood, which is fighting things that would destroy all life, and tells him it is not too late to help.',
+      },
+    ),
   ],
   'janos-slynt': [
     inBoth(
@@ -9329,6 +9387,15 @@ export const season1Chronicles = {
         en: 'In a cave of the outlaws, [[thoros-of-myr|Thoros of Myr]], now a ghost of his former self, tells [[brienne-of-tarth|Brienne of Tarth]] that Lord Beric’s fire has gone out of this world, and that a grimmer shadow leads the Brotherhood in Beric’s place. Later the outlaws’ leader, Lady Stoneheart, lowers her hood before Brienne: she is [[catelyn-stark|Catelyn Stark]], risen from the grave. Thoros reveals that it was Beric himself who gave Catelyn the kiss of life, and that in doing so Beric gave up his own life.',
       },
     ),
+    // The sixth stage, the Riverlands and the Iron Islands (#1979).
+    onScreen(
+      [58, 344],
+      { it: 'Giustizia per il villaggio', en: 'Justice for the village' },
+      {
+        it: 'In una radura Beric e [[thoros-of-myr|Thoros]] stanno impiccando tre uomini della Fratellanza che hanno assalito un villaggio che costruiva un tempio e ne hanno ucciso gli abitanti, macchiando il buon nome della Fratellanza. [[sandor-clegane|Sandor Clegane]], che viveva in quel villaggio, arriva e pretende di ucciderli con le sue mani. Per rispetto della sua perdita, Beric gli concede di impiccarne due, ma non di farli a pezzi, e fa saltare lui stesso il ceppo sotto i piedi del terzo. Durante un pasto Beric ricorda il loro vecchio duello e chiede a Sandor di unirsi alla Fratellanza: hanno bisogno di uomini validi, al Nord si alzano venti gelidi, e non è troppo tardi perché Sandor dia una mano.',
+        en: 'In a clearing, Beric and [[thoros-of-myr|Thoros]] are hanging three men of the Brotherhood who have raided a village building a sept and killed its people, staining the Brotherhood’s good name. [[sandor-clegane|Sandor Clegane]], who lived in that village, arrives and demands to kill the men himself. Out of respect for his loss, Beric lets him hang two of them, though not butcher them, and kicks away the block of the third man himself. Over a meal Beric recalls their old fight and asks Sandor to join the Brotherhood: they need good men, cold winds are rising in the North, and it is not too late for Sandor to help.',
+      },
+    ),
   ],
   'thoros-of-myr': [
     inBooks(
@@ -9420,6 +9487,15 @@ export const season1Chronicles = {
         en: 'Thoros of Myr is a ghost of the red priest he was. When the badly hurt [[brienne-of-tarth|Brienne of Tarth]] wakes in the outlaws’ cave, Thoros tells her that [[beric-dondarrion|Lord Beric]]’s fire has gone out of this world, that a grimmer shadow leads them in Beric’s place, and that war makes monsters of them all. When Brienne is brought before Lady Stoneheart, Lady Stoneheart lowers her hood: she is [[catelyn-stark|Catelyn Stark]]. Thoros reveals that Lord Beric gave Catelyn the kiss of life, and gave up his own life to do it.',
       },
     ),
+    // The sixth stage, the Riverlands and the Iron Islands (#1979).
+    onScreen(
+      [58, 344],
+      { it: 'Impiccati, non macellati', en: 'Hanged, not butchered' },
+      {
+        it: 'Thoros aiuta [[beric-dondarrion|Beric]] a impiccare tre uomini della Fratellanza che hanno assalito una comunità che costruiva un tempio e ne hanno massacrato gli abitanti. Arriva [[sandor-clegane|Sandor Clegane]], che ha dato la caccia al loro capo, e Thoros gli chiede che cosa ci faccia lì, riprendendo le parole che Sandor aveva rivolto a lui. Quando a Sandor viene concesso di uccidere due degli uomini e lui mette mano all’ascia, Thoros lo ferma: la Fratellanza non è fatta di macellai, e quegli uomini saranno impiccati. Sandor ne impicca due. Più tardi Thoros dice a Sandor che lui e Beric sono sopravvissuti entrambi per una ragione.',
+        en: 'Thoros helps [[beric-dondarrion|Beric]] hang three men of the Brotherhood who have raided a community building a sept and slaughtered its people. [[sandor-clegane|Sandor Clegane]] arrives, having hunted their leader down, and Thoros asks him what he is doing there, echoing Sandor’s earlier words to him. When Sandor is allowed to kill two of the men and reaches for his axe, Thoros stops him: the Brotherhood are not butchers, and the men will hang. Sandor hangs two of them. Later Thoros tells Sandor that he and Beric have both survived for a reason.',
+      },
+    ),
   ],
   'walder-frey': [
     onScreen(
@@ -9468,6 +9544,23 @@ export const season1Chronicles = {
       {
         it: 'Per il massacro [[tywin-lannister|Tywin Lannister]] concede a lord Walder Delta delle Acque e la sua protezione contro la vendetta degli uomini del Nord. Il mattino dopo, mentre i servi lavano il sangue dalla sala grande, lord Walder si gode la vittoria con [[roose-bolton|Roose Bolton]]. I Frey prenderanno il posto dei Tully come vassalli dei Lannister nelle terre dei fiumi. Quando Roose si preoccupa che [[brynden-tully|Brynden Tully]] sia fuggito, lord Walder non si scompone. Brinda per scherno a [[robb-stark|Robb]], un ragazzo stupido, e osserva che [[edmure-tully|Edmure]] ha passato la notte di nozze in una segreta.',
         en: 'For the massacre, [[tywin-lannister|Tywin Lannister]] grants Lord Walder Riverrun and protection from the vengeful northmen. The next morning, as servants clean the blood from the great hall, Lord Walder gloats with [[roose-bolton|Roose Bolton]]. The Freys will replace the Tullys as the Lannisters’ vassals in the riverlands. When Roose worries that [[brynden-tully|Brynden Tully]] has escaped, Lord Walder is not disturbed. He drinks a mocking toast to [[robb-stark|Robb]], a stupid boy, and remarks that [[edmure-tully|Edmure]] spent his wedding night in a dungeon.',
+      },
+    ),
+    // The sixth stage, the Riverlands and the Iron Islands (#1979).
+    onScreen(
+      [56, 344],
+      { it: 'Notizie da Delta delle Acque', en: 'News from Riverrun' },
+      {
+        it: 'Alle Torri Gemelle due figli di Walder gli riferiscono che [[brynden-tully|Brynden Tully]] ha ripreso Delta delle Acque, che i Mallister e i Blackwood si sono sollevati contro i Frey e che la Fratellanza senza vessilli raduna il popolino e attacca i loro accampamenti e le loro linee di rifornimento. Walder è furioso perché si sono lasciati sfuggire il Pesce Nero alle Nozze Rosse. Non si farà umiliare perdendo un castello per mano dei ribelli, e ordina loro di riprendere Delta delle Acque. Per costringere il castello alla resa userà il genero, [[edmure-tully|Edmure]], prigioniero dalle nozze. Walder fa portare Edmure nella sua sala e, beffardo, gli dice di stare allegro, perché torna a casa.',
+        en: 'At the Twins two of Walder’s sons tell him that [[brynden-tully|Brynden Tully]] has retaken Riverrun, that the Mallisters and the Blackwoods have risen against the Freys, and that the Brotherhood Without Banners is rallying the smallfolk and raiding their camps and supply lines. Walder is furious that they have let the Blackfish escape the Red Wedding. He will not be humiliated by losing a castle to rebels, and orders them to take Riverrun back. To force a surrender, he will use his son-in-law, [[edmure-tully|Edmure]], a prisoner since the wedding. Walder has Edmure brought into his hall and mockingly tells him to cheer up, since he is going home.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Due sterminatori di re', en: 'Two kingslayers' },
+      {
+        it: 'Alle Torri Gemelle Walder festeggia con i Lannister la presa di Delta delle Acque. Si vanta della vittoria e cerca di ingraziarsi [[jaime-lannister|Jaime]] dicendo che sono entrambi sterminatori di re. Offeso, Jaime risponde che la gente teme i Lannister, non i Frey, e chiede a che cosa servano i Frey ai Lannister se devono continuare a riconquistare per loro le Terre dei Fiumi, e Walder resta senza parole. Più tardi, mentre mangia, Walder chiede a una serva che non conosce dove siano i suoi figli [[walder-rivers|Walder Rivers]] e [[lothar-frey|Lothar]]. Lei risponde che sono nel pasticcio che sta mangiando, si toglie il volto per mostrare di essere [[arya-stark|Arya Stark]] e gli taglia la gola.',
+        en: 'At the Twins, Walder feasts the Lannisters for the taking of Riverrun. He gloats over the victory and tries to win over [[jaime-lannister|Jaime]] by calling the two of them kingslayers. Insulted, Jaime answers that people fear the Lannisters, not the Freys, and asks why the Lannisters need the Freys if they must keep winning back the riverlands for them, and Walder is left speechless. Later, at his meal, Walder asks a serving girl he does not know where his sons [[walder-rivers|Walder Rivers]] and [[lothar-frey|Lothar]] are. She tells him that they are in the pie he is eating, takes off her face to show that she is [[arya-stark|Arya Stark]], and cuts his throat.',
       },
     ),
   ],
@@ -9654,6 +9747,31 @@ export const season1Chronicles = {
         en: 'Edmure has yielded Riverrun, but he has helped his uncle [[brynden-tully|Brynden]] escape the castle. [[emmon-frey|Emmon Frey]], now Lord of Riverrun, demands Edmure’s head, and Ser [[jaime-lannister|Jaime Lannister]], though tempted, refuses. Before he is escorted west to Casterly Rock as a noble prisoner, Edmure tells Jaime that Jaime will never know how sick it makes Edmure to see Jaime in that room, or how much Edmure despises him. Jaime warns Ser Forley Prester, who escorts the prisoners, to guard Edmure well and to kill Edmure if he tries to slip away.',
       },
     ),
+    // The sixth stage, the Riverlands and the Iron Islands (#1979).
+    onScreen(
+      [56, 344],
+      { it: 'Fuori dalle celle', en: 'Up from the cells' },
+      {
+        it: 'Edmure è ancora prigioniero alle Torri Gemelle, come lo è dalle Nozze Rosse. Quando lo zio [[brynden-tully|Brynden Tully]] riprende Delta delle Acque, lord [[walder-frey|Walder Frey]] fa portare Edmure, trasandato e in catene, dalle segrete alla sua sala. Walder intende servirsene per costringere il Pesce Nero a cedere il castello, e ordina a due dei suoi figli di condurlo a Delta delle Acque. Prendendosi gioco del genero, Walder dice a Edmure di stare allegro, perché torna a casa.',
+        en: 'Edmure is still a prisoner at the Twins, as he has been since the Red Wedding. When his uncle [[brynden-tully|Brynden Tully]] retakes Riverrun, Lord [[walder-frey|Walder Frey]] has the dishevelled Edmure brought up from the dungeons in chains and into his hall. Walder means to use him to make the Blackfish give up the castle, and orders two of his sons to take him to Riverrun. Mocking his son-in-law, Walder tells Edmure to cheer up, since he is going home.',
+      },
+    ),
+    onScreen(
+      [57, 259],
+      { it: 'Un cappio davanti alle mura', en: 'A noose before the walls' },
+      {
+        it: 'Davanti a Delta delle Acque i Frey mettono Edmure su un patibolo con un cappio al collo e minacciano di impiccarlo se lo zio [[brynden-tully|Brynden]] non cede il castello. Il Pesce Nero non dice nulla. Quando i Frey gli puntano invece un coltello alla gola, Brynden li sfida a farlo, sapendo che Edmure è troppo prezioso per essere ucciso. Poi arriva [[jaime-lannister|Jaime Lannister]] con un esercito dei Lannister, rimprovera i Frey per le minacce che non mettono in atto, prende il comando dell’assedio e ordina che Edmure sia lavato e nutrito.',
+        en: 'Outside Riverrun the Freys stand Edmure on a scaffold with a noose round his neck and threaten to hang him unless his uncle [[brynden-tully|Brynden]] yields the castle. The Blackfish says nothing. When they put a knife to Edmure’s throat instead, Brynden dares them to do it, knowing that Edmure is too valuable to kill. [[jaime-lannister|Jaime Lannister]] then arrives with a Lannister army, scolds the Freys for making threats they do not carry out, takes command of the siege and orders that Edmure be washed and fed.',
+      },
+    ),
+    onScreen(
+      [58, 270],
+      { it: 'Un figlio mai visto', en: 'A son he has never seen' },
+      {
+        it: 'Nella sua tenda [[jaime-lannister|Jaime]] dice a Edmure che [[roslin-frey|Roslin]] gli ha dato un figlio. Se Edmure farà arrendere Delta delle Acque, Jaime manderà lui, Roslin e il bambino a Castel Granito, prigionieri in condizioni agiate, e il ragazzo sarà addestrato e avrà una fortezza tutta sua. Edmure, che ha passato anni in una cella dei Frey senza mai vedere il figlio, disprezza l’offerta e gli chiede come faccia a vivere con sé stesso. Jaime risponde che ucciderebbe ogni Tully pur di tornare da [[cersei-lannister|Cersei]], e che se il castello resiste lancerà il bambino oltre le mura con una catapulta. Edmure si presenta alle porte e, come loro signore, si fa aprire dalla guarnigione contro gli ordini di [[brynden-tully|Brynden]]. Ordina ai suoi uomini di arrendersi, di aprire il castello ai Lannister e ai Frey e di catturare lo zio.',
+        en: 'In his tent [[jaime-lannister|Jaime]] tells Edmure that [[roslin-frey|Roslin]] has borne him a son. If Edmure makes Riverrun yield, Jaime will send him, Roslin and the boy to a comfortable captivity at Casterly Rock, and the boy will be trained and given a keep of his own. Edmure, who has spent years in a Frey cell and never seen his son, scorns the offer and asks how Jaime can live with himself. Jaime answers that he would kill every Tully to get back to [[cersei-lannister|Cersei]], and will catapult the baby over the walls if the castle holds out. Edmure goes to the gates and, as their lord, has the garrison let him in against [[brynden-tully|Brynden]]’s orders. He orders his men to surrender, the castle opened to the Lannisters and the Freys, and his uncle seized.',
+      },
+    ),
   ],
   'hoster-tully': [
     inBooks(
@@ -9801,6 +9919,23 @@ export const season1Chronicles = {
       {
         it: 'Quando [[edmure-tully|Edmure]] consegna Delta delle Acque ai Lannister, aiuta lo zio Brynden a fuggire dal castello. I Lannister cercano ovunque il fratello di lord Hoster, ma ser [[jaime-lannister|Jaime]] sa che il Pesce Nero non verrà trovato, né smetterà di combattere. Jaime teme che Brynden o [[beric-dondarrion|Beric Dondarrion]] tentino di liberare Edmure, e ordina al cavaliere che scorta Edmure a ovest di sorvegliare bene il prigioniero.',
         en: 'When [[edmure-tully|Edmure]] turns Riverrun over to the Lannisters, he helps his uncle Brynden escape the castle. The Lannisters search far and wide for Lord Hoster’s brother, but Ser [[jaime-lannister|Jaime]] knows that the Blackfish will not be found, nor will he give up the fight. Jaime fears that Brynden or [[beric-dondarrion|Beric Dondarrion]] may try to free Edmure, and orders the knight escorting Edmure west to guard the prisoner well.',
+      },
+    ),
+    // The sixth stage, the Riverlands and the Iron Islands (#1979).
+    onScreen(
+      [57, 259],
+      { it: 'Viveri per due anni', en: 'Food for two years' },
+      {
+        it: 'I Frey che assediano Delta delle Acque portano davanti alle mura il nipote di Brynden, [[edmure-tully|Edmure]], con un cappio al collo, e minacciano di impiccarlo se il castello non si arrende. Sapendo che Edmure è troppo prezioso per essere ucciso, Brynden smaschera il loro bluff. Arriva [[jaime-lannister|Jaime Lannister]] con un esercito dei Lannister, prende il comando dell’assedio e chiede di parlamentare. Brynden gli chiede se è venuto a mantenere il giuramento fatto a [[catelyn-stark|Catelyn]] e a restituirle le due figlie. Non cederà, ed è pronto a morire in casa sua: Delta delle Acque ha viveri per due anni, e per prenderla morirebbero migliaia di uomini dei Lannister. Chiede a Jaime se lui ha due anni.',
+        en: 'The Freys besieging Riverrun bring Brynden’s nephew [[edmure-tully|Edmure]] before the walls with a noose round his neck, and threaten to hang him unless the castle yields. Knowing that Edmure is too valuable to kill, Brynden calls their bluff. [[jaime-lannister|Jaime Lannister]] arrives with a Lannister army, takes over the siege and asks for a parley. Brynden asks whether Jaime has come to keep his vow to [[catelyn-stark|Catelyn]] and return her two daughters. He will not yield, and is ready to die in his home: Riverrun has food for two years, and thousands of Lannister men would die taking it. He asks Jaime whether he has two years.',
+      },
+    ),
+    onScreen(
+      [58, 264],
+      { it: 'La lettera di Sansa', en: 'Sansa’s letter' },
+      {
+        it: '[[brienne-of-tarth|Brienne]] e [[podrick-payne|Podrick]] entrano a Delta delle Acque con una lettera della pronipote di Brynden, [[sansa-stark|Sansa]], che gli chiede aiuto nel Nord. Brynden è vicino a Sansa, ma non vuole lasciare la sede della sua famiglia. Più tardi il nipote [[edmure-tully|Edmure]], mandato da [[jaime-lannister|Jaime]], si presenta alle porte e chiede di entrare come loro signore. Brynden ordina ai suoi uomini di non farlo entrare, ma loro obbediscono a Edmure, che fa arrendere il castello e ordina di mettere lo zio in catene. Brynden accompagna Brienne e Podrick a una barca, a una delle uscite del castello, e dice a Brienne che servirà Sansa meglio di quanto abbia fatto lui. Resta indietro a combattere contro i soldati venuti a prenderlo, e viene ucciso.',
+        en: '[[brienne-of-tarth|Brienne]] and [[podrick-payne|Podrick]] come into Riverrun with a letter from Brynden’s great-niece [[sansa-stark|Sansa]], who asks for his help in the North. Brynden feels for Sansa, but will not give up his family’s seat. Later his nephew [[edmure-tully|Edmure]], sent by [[jaime-lannister|Jaime]], comes to the gates and demands entry as their lord. Brynden orders his men not to let him in, but they obey Edmure, who has the castle surrendered and orders his uncle put in chains. Brynden leads Brienne and Podrick to a boat at one of the castle’s exits, and tells Brienne that she will serve Sansa better than he has. He stays behind to fight the soldiers who come for him, and is killed.',
       },
     ),
   ],
@@ -10041,6 +10176,31 @@ export const season1Chronicles = {
       {
         it: 'Le guardie vengono a liberare Bronn dalle celle, mentre due delle Serpi delle Sabbie si allenano a combattere e [[obara-sand|Obara]] cerca di dormire; la più giovane lo deride mentre se ne va. [[areo-hotah|Areo Hotah]] lo porta nel salotto dove lo aspettano il principe [[doran-martell|Doran]], [[jaime-lannister|Jaime]] e gli altri. Bronn chiede scusa a [[trystane-martell|Trystane]] per averlo colpito. Jaime gli dice che i Martell lo lasceranno partire con Jaime a una condizione, e Areo la mette in pratica senza dire una parola: una gomitata in faccia a Bronn, così forte da mandarlo a terra, per ripagarlo del colpo dato a Trystane.',
         en: 'The guards come to free Bronn from the cells, while two of the Sand Snakes spar and [[obara-sand|Obara]] tries to sleep; the youngest mocks him as he leaves. [[areo-hotah|Areo Hotah]] leads him to the solar where [[doran-martell|Prince Doran]], [[jaime-lannister|Jaime]] and the others are waiting. Bronn apologizes to [[trystane-martell|Trystane]] for hitting him. Jaime tells Bronn that the Martells will let him go with Jaime on one condition, and Areo delivers it without a word: an elbow to Bronn’s face, hard enough to knock him to the floor, as payback for striking Trystane.',
+      },
+    ),
+    // The sixth stage, the Riverlands and the Iron Islands (#1979).
+    onScreen(
+      [57, 259],
+      { it: 'Un castello promesso', en: 'A castle promised' },
+      {
+        it: 'Bronn cavalca con [[jaime-lannister|Jaime]] alla testa dell’esercito dei Lannister fino a Delta delle Acque, dove i Frey assediano [[brynden-tully|il Pesce Nero]]. I due sono disgustati quando i Frey non mettono in atto la minaccia di uccidere [[edmure-tully|Edmure]], e Jaime toglie loro il comando dell’assedio. Quando Jaime propone che sia Bronn a insegnare ai Frey come si conduce un assedio, Bronn gli ricorda che per essere andato a Dorne gli erano stati promessi un castello, delle terre e una moglie, e non ha avuto niente di tutto ciò. Jaime gli assicura che avrà tutti e tre se lo aiuta. Con l’autorità di Jaime, Bronn fa scavare trincee ai Frey e fa piazzare trabucchi attorno al castello. Dubita che parlamentare serva a qualcosa, e infatti Brynden rifiuta di arrendersi.',
+        en: 'Bronn rides with [[jaime-lannister|Jaime]] at the head of the Lannister army to Riverrun, where the Freys are besieging [[brynden-tully|the Blackfish]]. The two are disgusted when the Freys fail to carry out their threat to kill [[edmure-tully|Edmure]], and Jaime takes the siege out of their hands. When Jaime suggests that Bronn teach the Freys how to run a siege, Bronn reminds him that Jaime owes him a castle, lands and a wife for the Dorne journey, and he has received none of them. Jaime assures him that he will get all three if he helps. Acting on Jaime’s authority, Bronn has the Freys dig trenches and set up trebuchets around the castle. He doubts that a parley will work, and Brynden refuses to yield.',
+      },
+    ),
+    onScreen(
+      [58, 270],
+      { it: 'Una lezione di lotta sporca', en: 'A lesson in dirty fighting' },
+      {
+        it: 'Mentre [[brienne-of-tarth|Brienne]] parla con [[jaime-lannister|Jaime]] nella sua tenda all’assedio di Delta delle Acque, Bronn sorprende alle spalle [[podrick-payne|Podrick]] nell’accampamento e lo stringe per gioco con un braccio attorno al collo. Contento di trovarlo vivo, lo prende in giro perché è ancora uno scudiero e gli chiede se Brienne e Jaime vadano a letto insieme in quella tenda. Podrick dice che Brienne gli insegna a combattere, così Bronn lo mette alla prova, gli dà uno schiaffo, gli corregge la posizione e si offre di insegnargli a combattere sporco, come gli servirà davvero. L’assedio finisce quando [[edmure-tully|Edmure]] fa arrendere il castello.',
+        en: 'While [[brienne-of-tarth|Brienne]] talks with [[jaime-lannister|Jaime]] in his tent at the siege of Riverrun, Bronn sneaks up on [[podrick-payne|Podrick]] in the camp and grabs him in a playful choke-hold. Glad to see Podrick alive, he teases him for still being a squire and asks whether Brienne and Jaime are bedding each other in that tent. Podrick says that Brienne has been teaching him to fight, so Bronn tests him, slaps him and corrects his stance, and offers to teach him the dirty fighting he will really need. The siege ends when [[edmure-tully|Edmure]] has the castle yield.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Ritorno ad Approdo del Re', en: 'Back to King’s Landing' },
+      {
+        it: 'Alle Torri Gemelle Bronn siede accanto a [[jaime-lannister|Jaime]] al banchetto di [[walder-frey|Walder Frey]] per la presa di Delta delle Acque. Si lamenta che le serve hanno occhi solo per Jaime, e quando Jaime dice che non sono il suo tipo, Bronn gli chiede se non siano abbastanza bionde, lasciando intendere di sapere di Jaime e [[cersei-lannister|Cersei]]. Jaime chiama due delle ragazze e presenta loro Bronn come un eroe delle Acque Nere. Bronn dice di non essere dell’umore, poi lascia il banchetto con loro. Più tardi cavalca accanto a Jaime mentre l’esercito dei Lannister torna ad Approdo del Re, ed entrambi restano sconvolti nel vedere le rovine fumanti del Grande Tempio di Baelor.',
+        en: 'At the Twins, Bronn sits beside [[jaime-lannister|Jaime]] at [[walder-frey|Walder Frey]]’s feast for the taking of Riverrun. He complains that the serving girls only have eyes for Jaime, and when Jaime says they are not his type, Bronn asks whether they are not blonde enough, hinting that he knows about Jaime and [[cersei-lannister|Cersei]]. Jaime calls two of the girls over and introduces Bronn as a hero of the Blackwater. Bronn says he is not in the mood, then leaves the feast with them. Later he rides beside Jaime as the Lannister army returns to King’s Landing, and both are shocked to see the Great Sept in smoking ruins.',
       },
     ),
   ],
@@ -10393,6 +10553,15 @@ export const season1Chronicles = {
       {
         it: 'A Castello Nero Podrick partecipa al consiglio di guerra con [[brienne-of-tarth|Brienne]], [[sansa-stark|Sansa]], [[jon-snow|Jon]], [[davos-seaworth|Davos]], [[melisandre|Melisandre]], [[tormund|Tormund]] ed [[eddison-tollett|Edd]]. Poiché i Karstark e gli Umber si sono schierati con [[ramsay-snow|Ramsay]], servono altri uomini, e Jon elenca le casate minori che possono chiamare a raccolta. Sansa rivela che il prozio [[brynden-tully|Brynden Tully]] ha ripreso Delta delle Acque, e incarica Brienne e Podrick di ottenere l’aiuto di Brynden, mentre gli altri lasciano Castello Nero per radunare il loro esercito.',
         en: 'At Castle Black, Podrick attends the council of war with [[brienne-of-tarth|Brienne]], [[sansa-stark|Sansa]], [[jon-snow|Jon]], [[davos-seaworth|Davos]], [[melisandre|Melisandre]], [[tormund|Tormund]] and [[eddison-tollett|Edd]]. With the Karstarks and the Umbers sworn to [[ramsay-snow|Ramsay]], they need more men, and Jon names the smaller houses they can summon. Sansa reveals that her great-uncle [[brynden-tully|Brynden Tully]] has retaken Riverrun, and tasks Brienne and Podrick with securing Brynden’s help while the rest leave Castle Black to build their army.',
+      },
+    ),
+    // The sixth stage, the Riverlands and the Iron Islands (#1979).
+    onScreen(
+      [58, 344],
+      { it: 'Bronn all’accampamento', en: 'Bronn in the camp' },
+      {
+        it: 'Podrick arriva a Delta delle Acque con [[brienne-of-tarth|Brienne]], che porta la lettera di [[sansa-stark|Sansa]] per il Pesce Nero. Mentre Brienne parla con [[jaime-lannister|Jaime]] nella sua tenda, [[bronn|Bronn]] afferra Podrick alle spalle e lo stringe per gioco con un braccio attorno al collo, sorpreso di trovarlo vivo e ancora scudiero. Bronn lo prende in giro, poi lo mette alla prova: gli dà uno schiaffo, gli corregge la posizione e si offre di insegnargli a combattere sporco. Podrick entra nel castello con Brienne, e quando [[brynden-tully|Brynden]] rifiuta di aiutarli, Brienne fa mandare a Podrick un messaggio a Sansa. Mentre il castello cade, Brynden mette entrambi su una barca, e i due si allontanano remando.',
+        en: 'Podrick comes to Riverrun with [[brienne-of-tarth|Brienne]], who carries [[sansa-stark|Sansa]]’s letter for the Blackfish. While Brienne talks with [[jaime-lannister|Jaime]] in his tent, [[bronn|Bronn]] grabs Podrick from behind in a playful headlock, surprised to find him alive and still a squire. Bronn teases him, then tests him: he slaps him, corrects his stance and offers to teach him to fight dirty. Podrick goes into the castle with Brienne, and when [[brynden-tully|Brynden]] will not help, Brienne has Podrick send word to Sansa. As the castle falls, Brynden puts the two of them in a boat, and they row away.',
       },
     ),
   ],
@@ -13746,6 +13915,23 @@ export const season1Chronicles = {
       {
         it: 'Dei cavalieri raggiungono il campo di [[stannis-baratheon|Stannis]], bloccato dalla neve tra i laghi: l’inviato della Banca di Ferro, due uomini dei Guardiani della notte e sette uomini di ferro riscattati. Sono passati da Grande Inverno, e portano con sé Theon e [[jeyne-poole|Jeyne]]. Il naso di Jeyne è annerito dal gelo. Theon sembra più vecchio di decenni, e la sorella [[asha-greyjoy|Asha]], prigioniera al campo, non lo riconosce finché lui non le dice chi è.',
         en: 'Riders reach the snowbound camp of [[stannis-baratheon|Stannis]] between the lakes: the Iron Bank’s envoy, two men of the Night’s Watch and seven ransomed ironborn. They have come by way of Winterfell, and they bring Theon and [[jeyne-poole|Jeyne]] with them. Jeyne’s nose is black with frostbite. Theon looks decades older than his years, and his sister [[asha-greyjoy|Asha]], a prisoner in the camp, does not recognise him until he tells her who he is.',
+      },
+    ),
+    // The sixth stage, the Riverlands and the Iron Islands (#1979).
+    onScreen(
+      [54, 334],
+      { it: 'A casa, a Pyke', en: 'Home to Pyke' },
+      {
+        it: 'Theon arriva a Pyke e viene a sapere che il padre, [[balon-greyjoy|Balon]], è morto. La sorella [[asha-greyjoy|Yara]] è arrabbiata con lui: a Forte Terrore sono morti degli uomini quando lui non ha voluto andarsene con lei. Theon dice che [[ramsay-snow|Ramsay]] lo ha fatto a pezzi, e Yara risponde che Ramsay ne ha mandato loro uno. In lacrime, Theon le chiede scusa più volte. Quando Yara lo accusa di essere tornato per prendersi la corona, lui dice che non sapeva della morte di Balon finché non è arrivato. Non vuole regnare: è Yara che merita il trono, e lui la aiuterà a ottenerlo.',
+        en: 'Theon reaches Pyke and learns that his father, [[balon-greyjoy|Balon]], is dead. His sister [[asha-greyjoy|Yara]] is angry with him: men were lost at the Dreadfort when he would not leave with her. Theon says that [[ramsay-snow|Ramsay]] broke him into pieces, and Yara replies that Ramsay sent them one of those pieces. Weeping, Theon apologises again and again. When Yara accuses him of coming back to take the crown, he says that he did not know Balon was dead until he arrived. He does not want to rule: Yara deserves the throne, and he will help her claim it.',
+      },
+    ),
+    onScreen(
+      [55, 298],
+      { it: 'In difesa della sorella', en: 'Speaking for his sister' },
+      {
+        it: 'All’acclamazione di re un uomo si oppone alla pretesa di [[asha-greyjoy|Yara]] perché è una donna e perché Theon è tornato. Visibilmente nervoso, Theon si presenta davanti agli uomini di ferro e sostiene la sorella: è una guerriera, una razziatrice, una donna di ferro, e deve essere la loro regina. In molti acclamano Yara. Poi arriva [[euron-greyjoy|Euron]], reclama il trono e deride Theon per le sue sconfitte e la sua mutilazione. Quando Yara accusa Euron di aver ucciso [[balon-greyjoy|Balon]], lui lo ammette. Theon ricorda agli uomini di ferro che Euron era lontano, per mare, mentre Yara guidava le loro navi e i loro uomini, ma Euron li conquista con il suo piano di sposare [[daenerys-targaryen|Daenerys]]. Mentre Euron viene portato in mare per essere annegato, Theon fugge con Yara e i loro sostenitori sulle navi migliori della Flotta di Ferro.',
+        en: 'At the kingsmoot a man objects to [[asha-greyjoy|Yara]]’s claim because she is a woman and Theon has returned. Visibly nervous, Theon stands before the ironborn and backs his sister: she is a warrior, a reaver and ironborn, and she should be their queen. Many shout for Yara. Then [[euron-greyjoy|Euron]] arrives, claims the throne and mocks Theon’s defeats and maiming. When Yara accuses Euron of killing [[balon-greyjoy|Balon]], he admits it. Theon reminds the ironborn that Euron was away at sea while Yara led their ships and men, but Euron wins them over with his plan to marry [[daenerys-targaryen|Daenerys]]. While Euron is taken into the sea to be drowned, Theon flees with Yara and their supporters on the best ships of the Iron Fleet.',
       },
     ),
   ],
