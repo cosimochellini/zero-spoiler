@@ -441,11 +441,7 @@ export const elbaf: OnePieceSaga = {
         it: 'Da anni è incatenato ai piedi di un albero colossale, bendato, nel buio gelido sotto il villaggio. Lo chiamano il Principe Maledetto e la Vergogna di Erbaf, perché l’isola dice che ha ucciso il re suo padre per il frutto del diavolo della famiglia reale. A Rufy si presenta come il Dio del Sole che porterà la fine del mondo.',
         en: 'For years he has been chained, blindfolded, at the foot of a colossal tree in the cold dark below the village. They call him the Accursed Prince and the Shame of Elbaph, because the island says he killed the king his father for the royal family’s devil fruit. To Luffy he introduces himself as the Sun God who will bring the end of the world.',
       },
-      status: [
-        { episode: 1160, value: 'imprisoned' },
-        // Hajrudin takes his cuffs off in chapter 1171.
-        { episode: 1180, chapter: 1171, source: 'chapter', value: 'alive' },
-      ],
+      status: [{ episode: 1160, value: 'imprisoned' }],
       affiliation: [
         {
           episode: 1160,
@@ -729,11 +725,9 @@ export const elbaf: OnePieceSaga = {
       },
       // Gunko's arrows send him off the branch into the Underworld in chapter
       // 1149, which episode 1179 adapts, and episode 1180 leaves him there.
-      // Chopper catches him in chapter 1151, which no episode adapts yet.
       status: [
         { episode: 1169, value: 'alive' },
         { episode: 1179, chapter: 1149, value: 'presumed-dead' },
-        { episode: 1180, chapter: 1151, source: 'chapter', value: 'alive' },
       ],
       affiliation: [
         { episode: 1169, value: GABAN_ONCE_WITH_ROGER },

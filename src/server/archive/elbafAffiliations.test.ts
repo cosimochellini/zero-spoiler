@@ -793,18 +793,6 @@ const UNTOLD_CASES = UNTOLD.flatMap(({ chapter, episode, ...row }) => [
   { ...row, gate: chapter, unit: 'chapter' as const },
 ])
 
-/** Where each prisoner or missing man is told to be free or alive again. */
-const STATUSES = [
-  { id: 'loki', unit: 'chapter', gate: 1171, was: 'imprisoned', is: 'alive' },
-  {
-    id: 'scopper-gaban',
-    unit: 'chapter',
-    gate: 1151,
-    was: 'presumed-dead',
-    is: 'alive',
-  },
-] as const
-
 describe('the affiliations and roles of the characters Elbaph’s groups touch', () => {
   it.each(lineCases(TIMELINES))(
     'tell the $field of $id from $unit $gate to $until, not before',
@@ -853,21 +841,23 @@ describe('the affiliations and roles of the characters Elbaph’s groups touch',
     },
   )
 
-  // Hajrudin takes Loki's cuffs off; Chopper catches Gaban. No episode adapts
-  // either scene yet.
-  it.each(STATUSES)(
-    'say that $id is $is from $unit $gate, and never in episodes',
-    ({ gate, id, is, unit, was }) => {
-      const statusAt = (at: 'chapter' | 'episode', count: number): unknown =>
-        archive.latestOf(
-          readerOf(archive, at, count),
-          recordIn(archive, id),
-          'status',
-        )
-
-      expect(statusAt(unit, gate - 1)).toBe(was)
-      expect(statusAt(unit, gate)).toBe(is)
-      expect(statusAt('episode', END.episode)).toBe(was)
+  // The owner's ruling on #1554: a status stops where the anime does, at chapter
+  // 1150. Chapters 1151 and 1171 free Gaban and Loki; #1700 waits for them.
+  it.each([
+    { id: 'loki', is: 'imprisoned' },
+    { id: 'scopper-gaban', is: 'presumed-dead' },
+  ])(
+    'leave $id $is in both media until an episode tells more',
+    ({ id, is }) => {
+      expect(
+        FACTION_UNITS.map((unit) =>
+          archive.latestOf(
+            readerOf(archive, unit, END[unit]),
+            recordIn(archive, id),
+            'status',
+          ),
+        ),
+      ).toStrictEqual([is, is])
     },
   )
 

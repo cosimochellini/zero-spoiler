@@ -11,7 +11,7 @@
 // longer asked: a page no cached chapter links is unresolved, with the
 // reason in the page column. The Ice and Fire Wiki's `{{Ref}}` citations are
 // no longer read; the chapter pages' lists alone set the floor.
-import { BOOK_ALIASES, SHOW_TITLES } from './verify-chapters.tables.mjs'
+import { BOOK_ALIASES, SHOW_TITLES } from './verify-chapters.thrones-titles.mjs'
 import { fetchPage } from './wiki.mjs'
 
 /** @typedef {import('./wiki.mjs').Wiki} Wiki */
