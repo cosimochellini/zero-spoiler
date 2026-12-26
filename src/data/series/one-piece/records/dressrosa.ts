@@ -1437,7 +1437,7 @@ export const dressrosa: OnePieceSaga = {
       status: [
         { episode: 598, chapter: 672, value: 'alive' },
         // Episode 620 only has an explosion. Episode 624 adapts chapter 698,
-        // where the G-5 men say he died.
+        // where Doflamingo says he died (p. 9).
         { episode: 624, chapter: 698, value: 'deceased' },
       ],
       affiliation: [

@@ -1159,17 +1159,22 @@ const REPLACED: Record<string, typeof END> = {
   'momonosuke on monkey-d-luffy': { episode: 1084, chapter: 1056 },
 }
 
-/** The last bookmark of a turned card, and each later step of its owner's cards. */
-function heldAt({ card, gate, id, unit }: TurnedCase): number[] {
-  const until = (REPLACED[`${id} on ${card}`] ?? END)[unit]
+/** The last bookmark of a turned card. */
+function lastOf({ card, id, unit }: TurnedCase): number {
+  return (REPLACED[`${id} on ${card}`] ?? END)[unit]
+}
+
+/** Each step of the owner's cards past the turn, and the card's last bookmark. */
+function laterThan(turn: TurnedCase): number[] {
+  const { gate, id, unit } = turn
   const steps = archive.dossierOf(recordIn(archive, id))?.relationships ?? []
 
   return [
+    lastOf(turn),
     ...steps
       .map((step) => step[unit])
       .filter((count) => count !== undefined)
-      .filter((count) => count > gate && count < until),
-    until,
+      .filter((count) => count > gate && count <= END[unit]),
   ]
 }
 
@@ -1191,14 +1196,23 @@ describe('the ties #2008 and #2461 close', () => {
   it.each(turnedCases(CARDS))(
     'turn $id’s card on $card at $unit $gate',
     (turn) => {
-      const { after, before, gate } = turn
+      const { after, before, gate, unit } = turn
+      const later = laterThan(turn)
+      const kept = later.filter((step) => step <= lastOf(turn))
 
       expect(cardOn(turn, gate - 1)).toStrictEqual(before)
-      for (const count of [gate, ...heldAt(turn)]) {
+      expect(cardOn(turn, gate)).toStrictEqual(after)
+      for (const count of kept) {
+        expect(cardOn(turn, count), `${unit} ${String(count)}`).toStrictEqual(
+          after,
+        )
+      }
+      // Past its last bookmark another card may stand, never the old one.
+      for (const count of later) {
         expect(
-          cardOn(turn, count),
-          `${turn.unit} ${String(count)}`,
-        ).toStrictEqual(after)
+          cardOn(turn, count).filter((text) => before.includes(text)),
+          `${unit} ${String(count)}`,
+        ).toStrictEqual([])
       }
     },
   )
