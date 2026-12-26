@@ -11,6 +11,7 @@ import {
   sideOf,
 } from '~/components/chartGeometry'
 import { type LabelFrame, layoutLabels } from '~/components/chartLabelLayout'
+import { HALVES } from '~/components/chartLabelObstacles'
 import type { LabelBox } from '~/components/chartLabels'
 import { styles } from '~/components/SeaChart.styles'
 import { pointOf, type StopName } from '~/components/seaChartModel'
@@ -21,6 +22,8 @@ const CURRENT_LETTERS = 20
 
 interface PlacedName {
   at: Point
+  /** How many stops from the page's own, on a place's map. */
+  away: number
   box: LabelBox
   id: string
   marked: boolean
@@ -85,25 +88,92 @@ interface PlacedOfOptions extends LabelFrame {
   marked?: string | undefined
 }
 
+/** How far a name's edge is from a dot it reads as the name of, in pixels. */
+const NEAR = 24
+/** How far that dot is off the name's middle. */
+const CENTRED = 15
+/** A name this near its own dot is read as its own. */
+const BESIDE = 12
+/** The least width of a place's map with names to spare for it. */
+const SPARE = 340
+
+/** How far a point of the world is from a name's box, in pixels. */
+function farFrom({ box }: PlacedName, { x, y }: Point, scale: number): number {
+  return Math.hypot(
+    Math.max(0, Math.abs(x * scale - box.x) - box.width / HALVES),
+    Math.max(0, Math.abs(y * scale - box.y) - box.height / HALVES),
+  )
+}
+
+/** Whether a name moved off its own dot stands right over or under this one. */
+function readsAs(name: PlacedName, dot: Point, scale: number): boolean {
+  const own = farFrom(name, name.at, scale)
+  const far = farFrom(name, dot, scale)
+
+  return (
+    own > BESIDE
+    && far < own
+    && far <= NEAR
+    && Math.abs(dot.x * scale - name.box.x) <= CENTRED
+  )
+}
+
 /**
- * Every name with its box, in the order given. Where that leaves one out
- * (a place's map alone), they are laid again by how many stops away they are,
- * the earlier first, so the stops next to the page's own are not the ones lost.
+ * The names without those that read as the name of a dot left unnamed, never
+ * the page's own nor a neighbour's. Each one left out leaves a dot of its own
+ * unnamed, so the rest are looked at again.
+ */
+function withoutMisread(
+  placed: PlacedName[],
+  bare: Point[],
+  scale: number,
+): PlacedName[] {
+  const misread = placed.find(
+    (name) => name.away > 1 && bare.some((dot) => readsAs(name, dot, scale)),
+  )
+
+  return misread === undefined ? placed : (
+      withoutMisread(
+        placed.filter((name) => name !== misread),
+        [...bare, misread.at],
+        scale,
+      )
+    )
+}
+
+/**
+ * Every name with its box, in the order given. Where that leaves out the stop
+ * just before or after the page's own (a place's map alone), they are laid again
+ * by how many stops away they are, the earlier first. That names both at the
+ * last bookmark; on a screen under 350 px one can still find no room at another.
  */
 function placedOf(
   names: StopName[],
   here: null | StopView,
   options: PlacedOfOptions,
 ): PlacedName[] {
-  const placed = laidOf(names, here, options)
-
-  return placed.length === names.length ?
-      placed
+  const { bounds, box, orientation, scale } = options
+  const first = laidOf(names, here, options)
+  const written = new Set(first.map(({ id }) => id))
+  const placed =
+    names.every(({ away, port }) => away !== 1 || written.has(port.id)) ? first
     : laidOf(
         names.toSorted((a, b) => (a.away ?? 0) - (b.away ?? 0)),
         here,
         options,
       )
+  if (bounds === undefined || bounds.width * scale < SPARE) {
+    return placed
+  }
+  const named = new Set(placed.map(({ id }) => id))
+  const bare: Point[] = []
+  for (const { port } of names) {
+    if (!named.has(port.id)) {
+      bare.push(project(pointOf(port), orientation, box))
+    }
+  }
+
+  return withoutMisread(placed, bare, scale)
 }
 
 /** The names that find room, the reader's own label's room kept clear. */
@@ -129,13 +199,14 @@ function laidOf(
     )
   const boxes = layoutLabels(spots, frame, current)
 
-  return names.flatMap(({ port }, index): PlacedName[] => {
+  return names.flatMap(({ away = 0, port }, index): PlacedName[] => {
     const box = boxes[index]
     return box === undefined ?
         []
       : [
           {
             at: project(pointOf(port), orientation, world),
+            away,
             box,
             id: port.id,
             marked: port.id === marked,
