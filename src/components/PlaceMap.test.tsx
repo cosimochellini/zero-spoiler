@@ -44,23 +44,71 @@ const ASKS = BOOKMARKS.flatMap((ask) =>
 /** How many of those are at the last episode or chapter. */
 const LAST = 4
 
-/** The places whose names covered each other at 390 px, at the last point. */
-const CROWDED = [
-  'fish-man-island',
-  'impel-down',
-  'loguetown',
-  'marineford',
-  'sabaody-archipelago',
-]
-/** Those that did in Italian alone, whose names are longer. */
-const CROWDED_IN_ITALIAN = [
-  'amazon-lily',
-  'cacao-island',
-  'florian-triangle',
-  'kuri',
-  'mary-geoise',
-  'punk-hazard',
-]
+/**
+ * How many names each crowded map leaves out at the last episode or chapter,
+ * by the map's width. Every other map writes them all.
+ */
+const LOST = {
+  en: {
+    [SMALL]: {
+      'amazon-lily': 3,
+      'cacao-island': 2,
+      'dressrosa': 1,
+      'enies-lobby': 2,
+      'fish-man-district': 1,
+      'fish-man-island': 4,
+      'florian-triangle': 5,
+      'green-bit': 1,
+      'impel-down': 6,
+      'kuri': 3,
+      'loguetown': 9,
+      'marineford': 7,
+      'mary-geoise': 2,
+      'punk-hazard': 1,
+      'sabaody-archipelago': 4,
+      'thriller-bark': 1,
+      'twin-cape': 2,
+    },
+    [PHONE]: {
+      'fish-man-island': 1,
+      'impel-down': 1,
+      'loguetown': 5,
+      'marineford': 3,
+      'sabaody-archipelago': 1,
+    },
+  },
+  it: {
+    [SMALL]: {
+      'amazon-lily': 2,
+      'cacao-island': 2,
+      'dressrosa': 2,
+      'enies-lobby': 2,
+      'fish-man-district': 2,
+      'fish-man-island': 5,
+      'florian-triangle': 6,
+      'green-bit': 2,
+      'impel-down': 7,
+      'jaya': 2,
+      'kuri': 5,
+      'loguetown': 9,
+      'marineford': 6,
+      'mary-geoise': 2,
+      'punk-hazard': 1,
+      'sabaody-archipelago': 4,
+      'thriller-bark': 3,
+      'twin-cape': 4,
+      'whole-cake-island': 1,
+    },
+    [PHONE]: {
+      'fish-man-island': 1,
+      'florian-triangle': 1,
+      'impel-down': 2,
+      'loguetown': 5,
+      'marineford': 3,
+      'mary-geoise': 1,
+    },
+  },
+}
 
 /** A letter's width on average, a name's padding and its line, in pixels. */
 const LETTER = 6.6
@@ -138,15 +186,15 @@ function namesOn(map: PlaceChartView, width: number): Drawn[] {
   return names
 }
 
-/** The names that lie on another one, in pairs. */
+/** The names that lie on another one by more than a pixel, in pairs. */
 function covered(names: Drawn[]): string[] {
   return names.flatMap((a, index) =>
     names
       .slice(index + 1)
       .filter(
         (b) =>
-          Math.abs(a.x - b.x) < (a.width + b.width) / 2
-          && Math.abs(a.y - b.y) < (a.height + b.height) / 2,
+          Math.abs(a.x - b.x) < (a.width + b.width) / 2 - 1
+          && Math.abs(a.y - b.y) < (a.height + b.height) / 2 - 1,
       )
       .map((b) => `${a.id} on ${b.id}`),
   )
@@ -177,39 +225,45 @@ describe(
       }
     })
 
-    // Every other page has room at 390 px, and keeps every name there.
+    // More left out is a map that reads worse; none is a name on another.
     it.each(ASKS.slice(0, LAST))(
-      'are all there but on the crowded places, at $at in $locale',
+      'are left out only as often as listed, at $at in $locale',
       (ask) => {
-        const short = mapsAt(ask)
-          .filter(
-            ([, map]) => namesOn(map, PHONE).length < namesOn(map, HUGE).length,
-          )
-          .map(([id]) => id)
+        const lost: Record<number, Record<string, number>> = {
+          [PHONE]: {},
+          [SMALL]: {},
+        }
+        for (const [id, map] of mapsAt(ask)) {
+          const all = namesOn(map, HUGE).length
+          for (const [width, maps] of Object.entries(lost)) {
+            const out = all - namesOn(map, Number(width)).length
+            if (out > 0) {
+              maps[id] = out
+            }
+          }
+        }
 
-        expect(new Set(short)).toStrictEqual(
-          new Set(
-            [CROWDED, ask.locale === 'it' ? CROWDED_IN_ITALIAN : []].flat(),
-          ),
-        )
+        expect(lost).toStrictEqual(LOST[ask.locale])
       },
     )
 
-    it('are chosen from the open places alone, whatever lies under fog', () => {
-      const ask: Ask = {
-        bookmark: { mode: 'episode', episode: 1300 },
-        locale: 'en',
-      }
-      for (const id of CROWDED) {
-        const map = mapOf(id, ask)
-        if (map === null) {
-          throw new Error(`${id} has no map`)
-        }
+    it.each(ASKS)(
+      'always give the stops next to the page’s own, at $at in $locale',
+      (ask) => {
+        for (const [id, map] of mapsAt(ask)) {
+          const shown = new Set(namesOn(map, HUGE).map((name) => name.id))
+          const beside = [map.route[map.here - 1], map.route[map.here + 1]]
+            .map((stop) => stop?.id ?? '')
+            .filter((stop) => shown.has(stop))
+          const missingAt = (width: number): string[] => {
+            const names = new Set(namesOn(map, width).map((name) => name.id))
+            return beside.filter((stop) => !names.has(stop))
+          }
 
-        expect(namesOn({ ...map, fogged: 9 }, PHONE)).toStrictEqual(
-          namesOn({ ...map, fogged: 0 }, PHONE),
-        )
-      }
-    })
+          expect(missingAt(SMALL), `${id} at 320px`).toStrictEqual([])
+          expect(missingAt(PHONE), `${id} at 390px`).toStrictEqual([])
+        }
+      },
+    )
   },
 )

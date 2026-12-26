@@ -35,6 +35,8 @@ const MARGIN = 8
 const WIDTH = 144
 const STEP = 24
 const CURRENT_SHIFT = 30
+/** How far two names may run into each other and still read, in pixels. */
+const HAIRLINE = 1
 
 /** Whether two boxes touch, including a small reading gap. */
 export function labelsOverlap(a: LabelBox, b: LabelBox): boolean {
@@ -44,11 +46,11 @@ export function labelsOverlap(a: LabelBox, b: LabelBox): boolean {
   )
 }
 
-/** Whether two boxes lie on one another, the reading gap aside. */
+/** Whether two boxes lie on one another by more than a hairline. */
 function covers(a: LabelBox, b: LabelBox): boolean {
   return (
-    Math.abs(a.x - b.x) < (a.width + b.width) / HALVES
-    && Math.abs(a.y - b.y) < (a.height + b.height) / HALVES
+    Math.abs(a.x - b.x) < (a.width + b.width) / HALVES - HAIRLINE
+    && Math.abs(a.y - b.y) < (a.height + b.height) / HALVES - HAIRLINE
   )
 }
 
@@ -98,10 +100,20 @@ function labelBoxIn(spot: NameSpot, frame: LabelFrame): LabelBox {
   )
 }
 
+/** The room a name has, and the widest it may be set. */
+interface PreferredBoxOptions {
+  most: number
+  room: Rect
+}
+
 /** A name's box beside its point, wrapped where it is too long for one line. */
-function preferredBox(spot: NameSpot, frame: LabelFrame, room: Rect): LabelBox {
+function preferredBox(
+  spot: NameSpot,
+  frame: LabelFrame,
+  { most, room }: PreferredBoxOptions,
+): LabelBox {
   const raw = labelBoxIn(spot, frame)
-  const width = Math.min(raw.width, WIDTH, room.width - MARGIN * HALVES)
+  const width = Math.min(raw.width, most, room.width - MARGIN * HALVES)
 
   return { ...raw, width, height: Math.ceil(raw.width / width) * raw.height }
 }
@@ -310,14 +322,43 @@ export interface LayoutOptions {
   search: LabelSearch
 }
 
+/** The frame, the room it gives, and how a place in it is found. */
+interface LabelOfOptions {
+  frame: LabelFrame
+  room: Rect
+  search: LabelSearch
+}
+
+/**
+ * Where a name goes after those `before` it. With no clear place left, a name
+ * on the whole chart may cover another: a reader can zoom in. A place's stretch
+ * (`bounds`) does not zoom, so there a name that would cover one is tried again
+ * on one line, and then left out (`undefined`).
+ */
+function labelOf(
+  spot: NameSpot,
+  before: (LabelBox | undefined)[],
+  { frame, room, search }: LabelOfOptions,
+): LabelBox | undefined {
+  const isFree = (label: LabelBox): boolean =>
+    frame.bounds === undefined
+    || before.every((other) => other === undefined || !covers(label, other))
+  const place = (most: number): LabelBox =>
+    search.place(preferredBox(spot, frame, { most, room }), room)
+  const wrapped = place(WIDTH)
+  if (isFree(wrapped)) {
+    return wrapped
+  }
+  const line = place(room.width)
+
+  return isFree(line) ? line : undefined
+}
+
 /**
  * Every name's box, in order, each found room by the search after the
- * dots, the reader's own label and the names before it.
- *
- * With no clear place left, a name on the whole chart may cover another: a
- * reader can zoom in. A place's stretch (`bounds`) does not zoom, so a name
- * that would cover one before it gets `undefined` and its place keeps its dot
- * alone (#2408). The first name, the page's own, is always written.
+ * dots, the reader's own label and the names before it; `undefined` for a name
+ * left out, whose place keeps its dot alone (#2408). The first name, on a
+ * place's map the page's own, is always written.
  */
 export function layoutWith(
   spots: NameSpot[],
@@ -338,16 +379,11 @@ export function layoutWith(
   }
   const labels: (LabelBox | undefined)[] = []
   for (const spot of spots) {
-    const label = search.place(preferredBox(spot, frame, room), room)
-    if (
-      frame.bounds !== undefined
-      && labels.some((other) => other !== undefined && covers(label, other))
-    ) {
-      labels.push(undefined)
-      continue
-    }
+    const label = labelOf(spot, labels, { frame, room, search })
     labels.push(label)
-    search.add(label)
+    if (label !== undefined) {
+      search.add(label)
+    }
   }
 
   return labels

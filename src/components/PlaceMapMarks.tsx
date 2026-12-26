@@ -121,18 +121,18 @@ interface StopNamesOfOptions {
 
 /**
  * The reached stops inside the stretch, each named on its side: this one
- * first, so its name is the one set right beside its dot.
+ * first, so its name is the one set right beside its dot, then in the route's
+ * order.
  */
 function stopNamesOf(
   { here, route }: PlaceChartView,
   { box, crop }: StopNamesOfOptions,
 ): StopName[] {
   const names: StopName[] = []
-  const own = route[here]
-  const order = own === undefined ? route : [own, ...route.toSpliced(here, 1)]
-  for (const { at, id, name } of order) {
+  for (const [index, { at, id, name }] of route.entries()) {
     if (isIn(at, crop)) {
       names.push({
+        away: Math.abs(index - here),
         port: { chart: at, id, name },
         side: {
           across: nameSideOf(at, 'across', box),
@@ -142,7 +142,7 @@ function stopNamesOf(
     }
   }
 
-  return names
+  return names.toSorted((a, b) => Number(b.away === 0) - Number(a.away === 0))
 }
 
 interface StopsProps {

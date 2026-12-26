@@ -85,8 +85,29 @@ interface PlacedOfOptions extends LabelFrame {
   marked?: string | undefined
 }
 
-/** Every name with its box, the reader's own label's room kept clear. */
+/**
+ * Every name with its box, in the order given. Where that leaves one out
+ * (a place's map alone), they are laid again by how many stops away they are,
+ * the earlier first, so the stops next to the page's own are not the ones lost.
+ */
 function placedOf(
+  names: StopName[],
+  here: null | StopView,
+  options: PlacedOfOptions,
+): PlacedName[] {
+  const placed = laidOf(names, here, options)
+
+  return placed.length === names.length ?
+      placed
+    : laidOf(
+        names.toSorted((a, b) => (a.away ?? 0) - (b.away ?? 0)),
+        here,
+        options,
+      )
+}
+
+/** The names that find room, the reader's own label's room kept clear. */
+function laidOf(
   names: StopName[],
   here: null | StopView,
   { marked, ...frame }: PlacedOfOptions,
