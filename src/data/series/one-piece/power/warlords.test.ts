@@ -299,7 +299,8 @@ const MOVES = [
     chapter: 474,
     episode: 369,
     before: 'Blackbeard Pirates, captain; formerly of the Whitebeard Pirates',
-    after: 'Blackbeard Pirates, captain; Seven Warlords',
+    after:
+      'Blackbeard Pirates, captain; Seven Warlords; formerly of the Whitebeard Pirates',
   },
   {
     id: 'gecko-moria',
@@ -319,8 +320,10 @@ const MOVES = [
     id: 'donquixote-doflamingo',
     chapter: 801,
     episode: 746,
-    before: 'Donquixote Pirates, captain; Seven Warlords; king of Dressrosa',
-    after: 'Former Warlord, under arrest',
+    before:
+      'Seven Warlords; once captain of the Donquixote Pirates, king of Dressrosa and World Noble, under arrest',
+    after:
+      'Former Warlord; once captain of the Donquixote Pirates, king of Dressrosa and World Noble, under arrest',
   },
 ]
 

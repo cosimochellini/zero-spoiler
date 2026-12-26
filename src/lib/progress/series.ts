@@ -151,8 +151,7 @@ export const ONE_PIECE_SERIES: Series = {
   features: {
     arcPages: true,
     bounty: true,
-    // Filed (#2006); their pages open in #2008.
-    factionPages: false,
+    factionPages: true,
     factions: true,
     filler: true,
     fruits: true,

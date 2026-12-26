@@ -1,3 +1,5 @@
+import { inAlliance } from '~/data/series/one-piece/steps'
+
 import type { OnePieceSaga } from './saga'
 import { skypieaChronicles } from './skypiea.chronicle'
 import { skypieaRelationships } from './skypiea.relationships'
@@ -28,6 +30,13 @@ const OHMS_DOG = { it: 'Cane di Ohm', en: 'Ohm’s dog' }
 const FORMER_WARLORD_ROLE = {
   it: 'Ex membro della Flotta dei Sette',
   en: 'Former Warlord',
+}
+
+/** Kuma after his rescue, on three steps that differ by tag alone. */
+/** From the flashback that tells his birth and his years in Sorbet. */
+const KUMA_OF_SORBET = {
+  it: 'Ex membro della Flotta dei Sette; schiavo dei Nobili Mondiali, liberato; nato nel Regno di Sorbet, poi suo re; un tempo ufficiale dell’Armata Rivoluzionaria',
+  en: 'Former Warlord; slave of the World Nobles, freed; born in the Sorbet Kingdom, later its king; once a Revolutionary Army officer',
 }
 
 export const skypiea: OnePieceSaga = {
@@ -247,9 +256,7 @@ export const skypiea: OnePieceSaga = {
       kind: 'arc',
       revealedAtEpisode: 153,
       revealedAtChapter: 237,
-      name: { it: 'Saga di Skypiea', en: 'Skypiea Saga' },
-      // The island, without “Saga”.
-      shortNames: { add: ['Skypiea'] },
+      name: { it: 'Skypiea', en: 'Skypiea' },
       summary: {
         it: 'Un’isola sospesa sopra il mare, raggiunta da una corrente che spara le navi verso l’alto.',
         en: 'An island suspended above the sea, reached by a current that fires ships upward.',
@@ -765,6 +772,16 @@ export const skypiea: OnePieceSaga = {
             en: 'Donquixote Pirates; former captain of the Bellamy Pirates',
           },
         },
+        // The crew ends: ch 793 / ep 736 (#2008).
+        {
+          episode: 736,
+          chapter: 793,
+          factions: ['independent'],
+          value: {
+            it: 'Ex membro dei Pirati di Donquijote ed ex capitano dei Pirati di Bellamy',
+            en: 'Former member of the Donquixote Pirates and former captain of the Bellamy Pirates',
+          },
+        },
         // He takes a piece of Luffy’s Vivre Card and goes his own way.
         {
           episode: 746,
@@ -894,6 +911,7 @@ export const skypiea: OnePieceSaga = {
         {
           episode: 151,
           factions: ['blackbeard-pirates'],
+          formerFactions: ['whitebeard-pirates'],
           value: {
             it: 'Pirati di Barbanera, capitano; un tempo dei Pirati di Barbabianca',
             en: 'Blackbeard Pirates, captain; formerly of the Whitebeard Pirates',
@@ -906,8 +924,8 @@ export const skypiea: OnePieceSaga = {
           chapter: 474,
           factions: ['blackbeard-pirates', 'warlords'],
           value: {
-            it: 'Pirati di Barbanera, capitano; Flotta dei Sette',
-            en: 'Blackbeard Pirates, captain; Seven Warlords',
+            it: 'Pirati di Barbanera, capitano; Flotta dei Sette; un tempo dei Pirati di Barbabianca',
+            en: 'Blackbeard Pirates, captain; Seven Warlords; formerly of the Whitebeard Pirates',
           },
         },
         // Gives up the title at Marineford at 485 (chapter 576), and is
@@ -917,8 +935,8 @@ export const skypiea: OnePieceSaga = {
           chapter: 576,
           factions: ['blackbeard-pirates'],
           value: {
-            it: 'Pirati di Barbanera, capitano; ex membro della Flotta dei Sette',
-            en: 'Blackbeard Pirates, captain; former Warlord',
+            it: 'Pirati di Barbanera, capitano; ex membro della Flotta dei Sette; un tempo dei Pirati di Barbabianca',
+            en: 'Blackbeard Pirates, captain; former Warlord; formerly of the Whitebeard Pirates',
           },
         },
         {
@@ -926,8 +944,18 @@ export const skypiea: OnePieceSaga = {
           chapter: 650,
           factions: ['blackbeard-pirates', 'emperors'],
           value: {
-            it: 'Pirati di Barbanera, capitano; Imperatore',
-            en: 'Blackbeard Pirates, captain; Emperor',
+            it: 'Pirati di Barbanera, capitano; Imperatore; un tempo dei Pirati di Barbabianca',
+            en: 'Blackbeard Pirates, captain; Emperor; formerly of the Whitebeard Pirates',
+          },
+        },
+        {
+          episode: 1180,
+          chapter: 1159,
+          source: 'chapter',
+          factions: ['blackbeard-pirates', 'emperors', 'davy-family'],
+          value: {
+            it: 'Pirati di Barbanera, capitano; Imperatore; Famiglia Davy; un tempo dei Pirati di Barbabianca',
+            en: 'Blackbeard Pirates, captain; Emperor; Davy family; formerly of the Whitebeard Pirates',
           },
         },
       ],
@@ -995,6 +1023,7 @@ export const skypiea: OnePieceSaga = {
           episode: 888,
           chapter: 908,
           factions: ['warlords'],
+          formerFactions: ['sorbet-kingdom'],
           value: {
             it: 'Flotta dei Sette; schiavo dei Nobili Mondiali; un tempo ufficiale dell’Armata Rivoluzionaria e re di Sorbet',
             en: 'Seven Warlords; slave of the World Nobles; once a Revolutionary Army officer and king of Sorbet',
@@ -1019,6 +1048,20 @@ export const skypiea: OnePieceSaga = {
             it: 'Ex membro della Flotta dei Sette; schiavo dei Nobili Mondiali, liberato; un tempo ufficiale dell’Armata Rivoluzionaria e re di Sorbet',
             en: 'Former Warlord; slave of the World Nobles, freed; once a Revolutionary Army officer and king of Sorbet',
           },
+        },
+        // His years in Sorbet, told in a flashback: chapter 1096, episode 1130,
+        // to chapter 1099, episode 1133, where he leaves the throne.
+        {
+          episode: 1130,
+          chapter: 1096,
+          factions: ['sorbet-kingdom'],
+          value: KUMA_OF_SORBET,
+        },
+        {
+          episode: 1133,
+          chapter: 1099,
+          factions: ['independent'],
+          value: KUMA_OF_SORBET,
         },
       ],
       // Born under the 1129 caption "47 years ago, Sorbet Kingdom, South
@@ -1152,6 +1195,16 @@ export const skypiea: OnePieceSaga = {
             en: 'Whitebeard Pirates, captain; Emperor',
           },
         },
+        // Sengoku tells the Marines of the crew he was in (#2017).
+        {
+          episode: 958,
+          chapter: 957,
+          factions: ['whitebeard-pirates', 'emperors', 'rocks-pirates'],
+          value: {
+            it: 'Pirati di Barbabianca, capitano; Imperatore; un tempo dei Pirati Rocks',
+            en: 'Whitebeard Pirates, captain; Emperor; once of the Rocks Pirates',
+          },
+        },
       ],
       epithet: [
         { episode: 151, value: { it: 'Barbabianca', en: 'Whitebeard' } },
@@ -1208,22 +1261,54 @@ export const skypiea: OnePieceSaga = {
         {
           episode: 632,
           chapter: 702,
-          factions: ['donquixote-pirates', 'warlords'],
+          factions: ['donquixote-pirates', 'warlords', 'dressrosa-kingdom'],
           value: {
             it: 'Pirati di Donquijote, capitano; Flotta dei Sette; re di Dressrosa',
             en: 'Donquixote Pirates, captain; Seven Warlords; king of Dressrosa',
           },
         },
+        // He tells Law so at Green Bit, ch 723 / ep 654.
+        {
+          episode: 654,
+          chapter: 723,
+          factions: ['donquixote-pirates', 'warlords', 'dressrosa-kingdom'],
+          formerFactions: ['world-nobles'],
+          value: {
+            it: 'Pirati di Donquijote, capitano; Flotta dei Sette; re di Dressrosa; un tempo Nobile Mondiale',
+            en: 'Donquixote Pirates, captain; Seven Warlords; king of Dressrosa; once a World Noble',
+          },
+        },
+        // The people take Riku for their king again as he falls, 735 (chapter
+        // 792), so the kingdom goes. He is still a Warlord.
+        {
+          episode: 735,
+          chapter: 792,
+          factions: ['donquixote-pirates', 'warlords'],
+          value: {
+            it: 'Pirati di Donquijote, capitano; Flotta dei Sette; re di Dressrosa deposto, un tempo Nobile Mondiale',
+            en: 'Donquixote Pirates, captain; Seven Warlords; deposed king of Dressrosa, once a World Noble',
+          },
+        },
+        // The crew ends with his arrest and his officers’: ch 793 / ep 736.
+        {
+          episode: 736,
+          chapter: 793,
+          factions: ['warlords'],
+          value: {
+            it: 'Flotta dei Sette; un tempo capitano dei Pirati di Donquijote, re di Dressrosa e Nobile Mondiale, in arresto',
+            en: 'Seven Warlords; once captain of the Donquixote Pirates, king of Dressrosa and World Noble, under arrest',
+          },
+        },
         // Stripped of the title and chained in a Marine cell: 746 (chapter
-        // 801 p.6). The false news of his resignation (chapter 699, shown a
-        // lie at 711) is on the power page only.
+        // 801 p.6). The false news of his resignation (chapter 699, shown a lie
+        // at 711) is on the power page only.
         {
           episode: 746,
           chapter: 801,
           factions: ['independent'],
           value: {
-            it: 'Ex membro della Flotta dei Sette, in arresto',
-            en: 'Former Warlord, under arrest',
+            it: 'Ex membro della Flotta dei Sette; un tempo capitano dei Pirati di Donquijote, re di Dressrosa e Nobile Mondiale, in arresto',
+            en: 'Former Warlord; once captain of the Donquixote Pirates, king of Dressrosa and World Noble, under arrest',
           },
         },
       ],
@@ -1327,6 +1412,24 @@ export const skypiea: OnePieceSaga = {
         {
           episode: 890,
           chapter: 909,
+          factions: ['independent'],
+          value: {
+            it: 'Medico dell’isola natale di Barbabianca',
+            en: 'Doctor on Whitebeard’s home island',
+          },
+        },
+        // He lands on Onigashima with Izo and Nekomamushi: ch 984 / ep 992.
+        inAlliance({
+          episode: 992,
+          chapter: 984,
+          value: {
+            it: 'Medico dell’isola natale di Barbabianca',
+            en: 'Doctor on Whitebeard’s home island',
+          },
+        }),
+        {
+          episode: 1083,
+          chapter: 1056,
           factions: ['independent'],
           value: {
             it: 'Medico dell’isola natale di Barbabianca',
@@ -1774,13 +1877,22 @@ export const skypiea: OnePieceSaga = {
       ],
       affiliation: [
         { episode: 166, chapter: 254, value: ENEL_PRIESTS },
-        // He falls before the army's record opens, at 173 / 264: no tag.
         {
           episode: 172,
           chapter: 263,
           value: {
             it: 'Ex sacerdote di Ener, caduto nel Mare Blu',
             en: 'Former priest of Enel, fallen to the Blue Sea',
+          },
+        },
+        // The army is named once he has fallen from it.
+        {
+          episode: 173,
+          chapter: 264,
+          formerFactions: ['gods-army'],
+          value: {
+            it: 'Ex sacerdote dei Guerrieri di Ener, caduto nel Mare Blu',
+            en: 'Former priest of God’s Army, fallen to the Blue Sea',
           },
         },
         // The cover of chapter 319, which the anime does not adapt.

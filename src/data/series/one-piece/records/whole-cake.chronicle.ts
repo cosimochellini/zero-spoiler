@@ -16,7 +16,7 @@ export const NEVER_HANDED_OVER = {
   value: {
     title: { it: 'Mai consegnato', en: 'Never handed over' },
     body: {
-      it: 'Kin’emon mostra lo stemma sulla schiena, e quando i due duchi ricominciano a litigare Momonosuke grida di smetterla: suo padre ne sarebbe triste. Gatto-vipera e [[inuarashi|Cane-tempesta]] si inchinano al bambino, che non è il figlio di Kin’emon ma il figlio ed erede di un daimyo di Wano, e per lui si stringono la mano in una tregua. Poi guidano tutti su per l’Albero Balena fino a una porta nascosta sul retro. Dentro, incatenato a una grande pietra rossa, c’è il ninja che i Pirati delle Cento Bestie cercavano. Il ninja, in lacrime, chiede perché i mink che gli portano da mangiare siano tutti feriti.',
+      it: 'Kin’emon mostra lo stemma sulla schiena, e quando i due duchi ricominciano a litigare Momonosuke grida di smetterla: suo padre ne sarebbe triste. Gatto-vipera e [[inuarashi|Cane-tempesta]] si inchinano al bambino, che non è il figlio di Kin’emon ma il figlio ed erede di un daimyo di Wano, e per lui si stringono la mano in una tregua. Poi guidano tutti su per l’Albero Balena fino a una porta nascosta sul retro. Dentro, incatenato a una grande pietra rossa, c’è il ninja che i Pirati delle Cento Bestie cercavano. Il ninja, in lacrime, chiede perché i visoni che gli portano da mangiare siano tutti feriti.',
       en: 'Kin’emon bares the crest on his back, and when the two dukes start quarrelling again, Momonosuke shouts at them to stop: it would make his father sad. Nekomamushi and [[inuarashi|Inuarashi]] bow to the boy, who is not Kin’emon’s son but the son and heir of a daimyo of Wano, and for his sake they clasp hands in a truce. Then they lead everyone up the Whale Tree to a door hidden at its back. Inside, chained to a great red stone, is the ninja the Beasts Pirates came for. The ninja, in tears, asks why the minks who bring him food are all hurt.',
     },
   },
@@ -29,7 +29,7 @@ export const JUST_THIS_ONCE = {
   value: {
     title: { it: 'L’ordine di combattere', en: 'An order to fight' },
     body: {
-      it: 'Il paese dei mink trema, e solo [[monkey-d-luffy|Rufy]] e Momonosuke sentono una voce nella testa. Momonosuke vede che cosa succede: [[jack|Jack]] è tornato, e le sue navi cannoneggiano l’elefante. La voce è proprio dell’elefante. Tanto tempo fa, spiega a Momonosuke, è stato condannato a camminare per sempre nel mare, e senza un ordine non può fare altro: implora di ricevere l’ordine di combattere. Momonosuke glielo grida, e Zunisha capisce. Con la proboscide spazza via la flotta di Jack.',
+      it: 'Il paese dei visoni trema, e solo [[monkey-d-luffy|Rufy]] e Momonosuke sentono una voce nella testa. Momonosuke vede che cosa succede: [[jack|Jack]] è tornato, e le sue navi cannoneggiano l’elefante. La voce è proprio dell’elefante. Tanto tempo fa, spiega a Momonosuke, è stato condannato a camminare per sempre nel mare, e senza un ordine non può fare altro: implora di ricevere l’ordine di combattere. Momonosuke glielo grida, e Zunisha capisce. Con la proboscide spazza via la flotta di Jack.',
       en: 'The minks’ country shakes, and only [[monkey-d-luffy|Luffy]] and Momonosuke hear a voice in their heads. Momonosuke sees what is happening: [[jack|Jack]] is back, and his ships are firing on the elephant. The voice is the elephant’s own. Long ago, it tells Momonosuke, it was condemned to walk the sea for ever, and without an order it can do nothing else: it begs to be ordered to fight. Momonosuke shouts the order, and Zunesha understands. With its trunk it wipes out Jack’s fleet.',
     },
   },
@@ -42,7 +42,7 @@ const A_MANS_DUEL = {
   value: {
     title: { it: 'Un duello tra uomini', en: 'A man’s duel' },
     body: {
-      it: 'Quando [[monkey-d-luffy|Rufy]] si rialza ancora, Flambè gli spara un altro ago. Lui lo schiva ma cade, e le loro risate arrivano a Katakuri. Lei è sicura che stia venendo a lodarla. Lui invece si pianta l’arma nel fianco, nello stesso punto in cui ha colpito Rufy, si abbassa la sciarpa e le urla di non immischiarsi in un duello tra uomini. L’adorazione di lei si trasforma in disprezzo in un attimo: gli deride la bocca e ordina ai seguaci di scattare foto da diffondere in tutta Totto Land. Poi Rufy e Katakuri si trovano d’accordo sul fatto che il pubblico fa troppo rumore, e un’ondata di Haki del Re Conquistatore stende lei e i suoi seguaci.',
+      it: 'Quando [[monkey-d-luffy|Rufy]] si rialza ancora, Flambè gli spara un altro ago. Lui lo schiva ma cade, e le loro risate arrivano a Katakuri. Lei è sicura che stia venendo a lodarla. Lui invece si pianta l’arma nel fianco, nello stesso punto in cui ha colpito Rufy, si abbassa la sciarpa e le urla di non immischiarsi in un duello tra uomini. L’adorazione di lei si trasforma in disprezzo in un attimo: gli deride la bocca e ordina ai seguaci di scattare foto da diffondere in tutta Tottoland. Poi Rufy e Katakuri si trovano d’accordo sul fatto che il pubblico fa troppo rumore, e un’ondata di Haki del Re Conquistatore stende lei e i suoi seguaci.',
       en: 'When [[monkey-d-luffy|Luffy]] gets up yet again, Flampe fires another needle. He dodges it but falls anyway, and Katakuri hears them laughing. She is sure he is coming to praise her. Instead he drives his own weapon into his side, in the same place he struck Luffy, pulls down his scarf and shouts at her not to meddle in a man’s fight. Her adoration turns to contempt in an instant: she mocks his mouth and orders her followers to take photos to spread all over Totto Land. Then Luffy and Katakuri agree that the crowd is too loud, and a wave of Conqueror’s Haki knocks her and her followers out.',
     },
   },
@@ -145,7 +145,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Samurai o ninja', en: 'Samurai or ninja' },
         body: {
-          it: 'Nel racconto di [[wanda|Wanda]] gli invasori sfondano il portone del paese dei mink e si riversano in città. Sheepshead dice chi sono: i Pirati delle Cento Bestie, e il mammut è [[jack|Jack]], uno dei tre chiamati Calamità, il braccio destro dell’Imperatore [[kaido|Kaido]]. Sono venuti a cercare un guerriero di Wano, ma i mink rispondono di non saperne niente. Quando la sua compagna lo chiama samurai, Sheepshead la corregge: quell’uomo è un ninja. Lei lo rimbecca: samurai può voler dire chiunque venga da Wano.',
+          it: 'Nel racconto di [[wanda|Wanda]] gli invasori sfondano il portone del paese dei visoni e si riversano in città. Sheepshead dice chi sono: i Pirati delle Cento Bestie, e il mammut è [[jack|Jack]], uno dei tre chiamati Calamità, il braccio destro dell’Imperatore [[kaido|Kaido]]. Sono venuti a cercare un guerriero di Wano, ma i visoni rispondono di non saperne niente. Quando la sua compagna lo chiama samurai, Sheepshead la corregge: quell’uomo è un ninja. Lei lo rimbecca: samurai può voler dire chiunque venga da Wano.',
           en: 'In [[wanda|Wanda]]’s account the invaders break through the gate of the minks’ country and pour into the city. Sheepshead says who they are: the Beasts Pirates, and the mammoth is [[jack|Jack]], one of the three called the Disasters, Emperor [[kaido|Kaido]]’s right-hand man. They have come for a warrior from Wano, but the minks answer that they know nothing of him. When his companion calls the man a samurai, Sheepshead corrects her: he is a ninja. She snaps back that samurai can mean anyone from Wano.',
         },
       },
@@ -156,7 +156,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Soltanto un rapporto', en: 'Nothing but a report' },
         body: {
-          it: 'La flotta di [[jack|Jack]] torna per mare verso l’elefante, e Sheepshead è a bordo, ferito gravemente e appeso a testa in giù. Jack lo ha punito perché è tornato con il solo rapporto che [[raizo|Raizo]] non c’era. La compagna di Sheepshead tace su come sono andati via, e spera che neanche Sheepshead ne parli: se Jack sapesse che qualcuno li ha cacciati, sarebbe peggio. Jack vuole finire il lavoro con i mink, ma non tornerà a combatterli: stavolta ucciderà il grande elefante.',
+          it: 'La flotta di [[jack|Jack]] torna per mare verso l’elefante, e Sheepshead è a bordo, ferito gravemente e appeso a testa in giù. Jack lo ha punito perché è tornato con il solo rapporto che [[raizo|Raizo]] non c’era. La compagna di Sheepshead tace su come sono andati via, e spera che neanche Sheepshead ne parli: se Jack sapesse che qualcuno li ha cacciati, sarebbe peggio. Jack vuole finire il lavoro con i visoni, ma non tornerà a combatterli: stavolta ucciderà il grande elefante.',
           en: '[[jack|Jack]]’s fleet is at sea again, bound back for the elephant, and Sheepshead is aboard, badly hurt and hanging upside down. Jack has punished him for coming back with nothing but the report that [[raizo|Raizo]] was not there. Sheepshead’s companion says nothing about how they left, and hopes Sheepshead will not either: if Jack learned that someone had chased them off, it would be worse. Jack means to finish the job on the minks, but he will not fight them again: this time he will kill the great elephant.',
         },
       },
@@ -229,7 +229,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'La doccia dell’elefante', en: 'The elephant’s bath' },
         body: {
-          it: '[[monkey-d-luffy|Rufy]], in sella con [[wanda|Wanda]] e [[carrot|Carrot]], vede un’enorme massa d’acqua levarsi in aria e ricadere sul paese dei mink, allagando tutto. Non è davvero pioggia, spiega Wanda. Due volte al giorno Zunisha si lava spruzzandosi l’acqua sulla schiena. I mink la raccolgono negli acquedotti per bere, e i pesci che cadono insieme all’acqua sono una scorta di cibo sicura.',
+          it: '[[monkey-d-luffy|Rufy]], in sella con [[wanda|Wanda]] e [[carrot|Carrot]], vede un’enorme massa d’acqua levarsi in aria e ricadere sul paese dei visoni, allagando tutto. Non è davvero pioggia, spiega Wanda. Due volte al giorno Zunisha si lava spruzzandosi l’acqua sulla schiena. I visoni la raccolgono negli acquedotti per bere, e i pesci che cadono insieme all’acqua sono una scorta di cibo sicura.',
           en: '[[monkey-d-luffy|Luffy]], riding with [[wanda|Wanda]] and [[carrot|Carrot]], sees a huge mass of water fly up and come crashing down on the minks’ country, flooding everything. It is not really rain, Wanda explains. Twice a day Zunesha bathes by spraying water over its back. The minks collect it in aqueducts for drinking, and the fish that fall with the water give them a reliable supply of food.',
         },
       },
@@ -241,7 +241,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Le bende sulla zampa', en: 'Bandages for a foreleg' },
         body: {
-          it: '[[tony-tony-chopper|Chopper]] e i mink finiscono di fasciare la zampa anteriore ferita di Zunisha. Cambiare le bende sarà un lavoro faticoso, avverte Chopper, e i mink sono pronti a farlo. Uno di loro ammette di aver dato per scontata la sua terra, perché ci vive da quando è nato. Adesso che sa che l’elefante può parlare, vorrebbe chiedergli dove sta andando. [[momonosuke|Momonosuke]] dice a [[kinemon|Kin’emon]] che vuole restare a Zo per parlare con Zunisha.',
+          it: '[[tony-tony-chopper|Chopper]] e i visoni finiscono di fasciare la zampa anteriore ferita di Zunisha. Cambiare le bende sarà un lavoro faticoso, avverte Chopper, e i visoni sono pronti a farlo. Uno di loro ammette di aver dato per scontata la sua terra, perché ci vive da quando è nato. Adesso che sa che l’elefante può parlare, vorrebbe chiedergli dove sta andando. [[momonosuke|Momonosuke]] dice a [[kinemon|Kin’emon]] che vuole restare a Zo per parlare con Zunisha.',
           en: '[[tony-tony-chopper|Chopper]] and the minks finish bandaging Zunesha’s injured foreleg. Changing the bandages will be hard work, Chopper warns, and the minks are ready to do it. One of them admits that he had taken his land for granted, having lived on it all his life. Now that he knows the elephant can speak, he would like to ask it where it is going. [[momonosuke|Momonosuke]] tells [[kinemon|Kin’emon]] that he wants to stay behind on Zou to talk with Zunesha.',
         },
       },
@@ -257,7 +257,7 @@ export const wholeCakeChronicles = {
           en: 'Nothing sweet in his presence',
         },
         body: {
-          it: 'Davanti al sanatorio del duca, Sicilian sta buttando in un burrone i mink che hanno parlato di cose dolci in sua presenza. [[wanda|Wanda]] gli presenta la ciurma di Cappello di paglia, e il leone si inchina subito per ringraziarli di aver salvato il suo paese. Poi li fa entrare da [[inuarashi|Cane-tempesta]]. Alle sei di sera il duca si addormenta, e Sicilian con lui: nella sua parte del paese si vive di giorno.',
+          it: 'Davanti al sanatorio del duca, Sicilian sta buttando in un burrone i visoni che hanno parlato di cose dolci in sua presenza. [[wanda|Wanda]] gli presenta la ciurma di Cappello di paglia, e il leone si inchina subito per ringraziarli di aver salvato il suo paese. Poi li fa entrare da [[inuarashi|Cane-tempesta]]. Alle sei di sera il duca si addormenta, e Sicilian con lui: nella sua parte del paese si vive di giorno.',
           en: 'Outside the duke’s sanatorium, Shishilian is throwing into a ravine the minks who talked of sweet things in front of him. [[wanda|Wanda]] presents the Straw Hats, and the lion bows at once to thank them for saving his country. Then he shows them in to [[inuarashi|Inuarashi]]. At six in the evening the duke falls asleep, and Shishilian with him: in the duke’s part of the country, people live by day.',
         },
       },
@@ -268,7 +268,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Il posto tocca a Pedro', en: 'The place goes to Pedro' },
         body: {
-          it: '[[pedro|Pedro]] vuole partire con [[monkey-d-luffy|Rufy]] per riportare indietro [[sanji|Sanji]], e lo dice a [[nekomamushi|Gatto-vipera]]. Allora arriva Sicilian con gli altri due dei Tre Moschettieri di [[inuarashi|Cane-tempesta]]: salvare Sanji, dicono, è loro dovere. Anche [[wanda|Wanda]] e altri mink chiedono di andare. Gatto-vipera lascia il posto a Pedro, l’unico capace di tenere a bada [[pekoms|Pekoms]], e Sicilian deve restare a Zo.',
+          it: '[[pedro|Pedro]] vuole partire con [[monkey-d-luffy|Rufy]] per riportare indietro [[sanji|Sanji]], e lo dice a [[nekomamushi|Gatto-vipera]]. Allora arriva Sicilian con gli altri due dei Tre Moschettieri di [[inuarashi|Cane-tempesta]]: salvare Sanji, dicono, è loro dovere. Anche [[wanda|Wanda]] e altri visoni chiedono di andare. Gatto-vipera lascia il posto a Pedro, l’unico capace di tenere a bada [[pekoms|Pekoms]], e Sicilian deve restare a Zo.',
           en: '[[pedro|Pedro]] wants to go with [[monkey-d-luffy|Luffy]] to bring [[sanji|Sanji]] back, and tells [[nekomamushi|Nekomamushi]] so. Then Shishilian arrives with the rest of the Three [[inuarashi|Inuarashi]] Musketeers: rescuing Sanji, they say, is their duty. [[wanda|Wanda]] and other minks ask to go as well. Nekomamushi leaves the place to Pedro, the only one who can keep [[pekoms|Pekoms]] in line, and Shishilian has to stay on Zou.',
         },
       },
@@ -279,7 +279,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'La notizia su Pedro', en: 'News of Pedro' },
         body: {
-          it: 'Nel pieno della battaglia di Onigashima, Sicilian e il mink Bariete danno a [[nekomamushi|Gatto-vipera]] una notizia che ancora non aveva: [[pedro|Pedro]] è morto, sacrificandosi. Il responsabile della sua morte, [[charlotte-perospero|Perospero]], è qui sull’isola, e [[wanda|Wanda]] e [[carrot|Carrot]] l’hanno già combattuto. Gatto-vipera parte per vendicare Pedro.',
+          it: 'Nel pieno della battaglia di Onigashima, Sicilian e il visone Bariete danno a [[nekomamushi|Gatto-vipera]] una notizia che ancora non aveva: [[pedro|Pedro]] è morto, sacrificandosi. Il responsabile della sua morte, [[charlotte-perospero|Perospero]], è qui sull’isola, e [[wanda|Wanda]] e [[carrot|Carrot]] l’hanno già combattuto. Gatto-vipera parte per vendicare Pedro.',
           en: 'In the thick of the fighting on Onigashima, Shishilian and the mink Bariete bring [[nekomamushi|Nekomamushi]] news he has not had: [[pedro|Pedro]] is dead, having sacrificed himself. The one responsible for his death, [[charlotte-perospero|Perospero]], is here on the island, and [[wanda|Wanda]] and [[carrot|Carrot]] have already fought him. Nekomamushi sets off to avenge Pedro.',
         },
       },
@@ -291,8 +291,8 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'I Guardiani si ritirano', en: 'The Guardians fall back' },
         body: {
-          it: 'Nella Foresta della Balena [[monkey-d-luffy|Rufy]] si scontra con due mink che gli sbarrano la strada, e non sa che decine di altri lo hanno già circondato tra gli alberi. Sono i Guardiani, che hanno il compito di tenere gli intrusi fuori dalla foresta, e dalla cima di un albero li comanda Pedro, un mink giaguaro. Arrivano [[wanda|Wanda]] e [[carrot|Carrot]] a fermare lo scontro. Wanda si scusa con Pedro per l’intrusione e gli chiede di richiamare i suoi uomini. Pedro dà l’ordine, e i Guardiani spariscono tutti insieme. Rufy non si era accorto di nessuno di loro, e Wanda gli dice di ringraziare che non fosse una notte di luna.',
-          en: 'In the Whale Forest [[monkey-d-luffy|Luffy]] clashes with two minks who block his way, without knowing that dozens more have already surrounded him in the trees. They are the Guardians, whose job is to keep intruders out of the forest, and from a treetop Pedro, a jaguar mink, commands them. [[wanda|Wanda]] and [[carrot|Carrot]] ride in to stop the fight. Wanda apologises to Pedro for the intrusion and asks him to call his men back. Pedro gives the order, and the Guardians vanish all at once. Luffy had not sensed a single one of them, and Wanda tells him to be glad it was not a moonlit night.',
+          it: 'Nella Foresta della Balena [[monkey-d-luffy|Rufy]] si scontra con due visoni che gli sbarrano la strada, e non sa che molti altri lo hanno già circondato tra gli alberi. Sono i Guardiani, che hanno il compito di tenere gli intrusi fuori dalla foresta, e tra loro c’è Pedro, un visone giaguaro. Arrivano [[wanda|Wanda]] e [[carrot|Carrot]] a fermare lo scontro. Wanda chiede a Pedro di richiamare i Guardiani, e lui dà l’ordine di ritirarsi. Rufy non si era accorto di essere circondato.',
+          en: 'In the Whale Forest [[monkey-d-luffy|Luffy]] clashes with two minks who block his way, without knowing that many more have already surrounded him in the trees. They are the Guardians, whose job is to keep intruders out of the forest, and among them is Pedro, a jaguar mink. [[wanda|Wanda]] and [[carrot|Carrot]] ride in to stop the fight. Wanda asks Pedro to call the Guardians back, and he gives the order to retreat. Luffy had not noticed that he was surrounded.',
         },
       },
     },
@@ -302,7 +302,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Quando erano amici', en: 'When they were friends' },
         body: {
-          it: 'In città i mink festeggiano la tregua tra [[inuarashi|Cane-tempesta]] e [[nekomamushi|Gatto-vipera]]. Le loro giornate non dovranno più essere divise con tanta rigidità tra i due sovrani, e cominciano a preparare un banchetto. Pedro, con [[wanda|Wanda]] e [[carrot|Carrot]], ricorda il tempo in cui i due duchi erano amici. La loro rivalità, racconta, è cominciata dopo che i due sono tornati quasi morti dal loro viaggio per mare. Intanto i duchi sono ancora sull’Albero Balena con i loro ospiti, e giù in città tutto il ducato si prepara alla festa.',
+          it: 'In città i visoni festeggiano la tregua tra [[inuarashi|Cane-tempesta]] e [[nekomamushi|Gatto-vipera]]. Le loro giornate non dovranno più essere divise con tanta rigidità tra i due sovrani, e cominciano a preparare un banchetto. Pedro, con [[wanda|Wanda]] e [[carrot|Carrot]], ricorda il tempo in cui i due duchi erano amici. La loro rivalità, racconta, è cominciata dopo che i due sono tornati quasi morti dal loro viaggio per mare. Intanto i duchi sono ancora sull’Albero Balena con i loro ospiti, e giù in città tutto il ducato si prepara alla festa.',
           en: 'In the city the minks celebrate the truce between [[inuarashi|Inuarashi]] and [[nekomamushi|Nekomamushi]]. Their days need no longer be split so strictly between the two rulers, and they start preparing a banquet. Pedro, with [[wanda|Wanda]] and [[carrot|Carrot]], remembers a time when the two dukes were friends. Their feud, he says, began after the two of them came back from their voyage at sea barely alive. Up on the Whale Tree, meanwhile, the dukes are still with their guests, and down in the city the whole dukedom gets ready for the party.',
         },
       },
@@ -311,9 +311,12 @@ export const wholeCakeChronicles = {
       episode: 776,
       chapter: 822,
       value: {
-        title: { it: 'Un solo mink nella squadra', en: 'One mink on the team' },
+        title: {
+          it: 'Un solo visone nella squadra',
+          en: 'One mink on the team',
+        },
         body: {
-          it: 'Pedro va da [[nekomamushi|Gatto-vipera]]: sarebbe un disonore se nessun mink, a parte [[pekoms|Pekoms]], partisse per riportare indietro [[sanji|Sanji]]. Quando il duca gli chiede se vuole andare lui, risponde di sì, e dopo che mezzo ducato si è offerto a sua volta la scelta cade su di lui, perché è l’unico capace di tenere a bada Pekoms. Al portone Pekoms gli chiede che cosa ci faccia lì, e Pedro risponde che viene come uno che conosce le sue abitudini. Gli altri salutano la squadra. Poi [[monkey-d-luffy|Rufy]] afferra tutti i suoi compagni e salta giù dall’elefante, tra lo sgomento di chi resta.',
+          it: 'Pedro va da [[nekomamushi|Gatto-vipera]]: sarebbe un disonore se nessun visone, a parte [[pekoms|Pekoms]], partisse per riportare indietro [[sanji|Sanji]]. Quando il duca gli chiede se vuole andare lui, risponde di sì, e dopo che mezzo ducato si è offerto a sua volta la scelta cade su di lui, perché è l’unico capace di tenere a bada Pekoms. Al portone Pekoms gli chiede che cosa ci faccia lì, e Pedro risponde che viene come uno che conosce le sue abitudini. Gli altri salutano la squadra. Poi [[monkey-d-luffy|Rufy]] afferra tutti i suoi compagni e salta giù dall’elefante, tra lo sgomento di chi resta.',
           en: 'Pedro goes to [[nekomamushi|Nekomamushi]]: it would be a dishonour if no mink but [[pekoms|Pekoms]] went to bring [[sanji|Sanji]] back. When the duke asks whether he wants to go himself, he says yes, and after half the dukedom has volunteered too, the choice falls on him, because he is the only one who can keep Pekoms in line. At the gate Pekoms asks what he is doing there, and Pedro answers that he comes as someone who knows Pekoms’ habits. The others say goodbye to the team. Then [[monkey-d-luffy|Luffy]] grabs all his companions and leaps off the elephant, to the shock of everyone left behind.',
         },
       },
@@ -348,7 +351,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Un giorno in croce', en: 'A day on the cross' },
         body: {
-          it: 'La battaglia dura cinque giorni, i Moschettieri di giorno e i Guardiani di notte, e nessuna delle due parti abbatte il capo dell’altra. Poi [[jack|Jack]] perde la pazienza e libera un gas velenoso, una delle armi di [[caesar-clown|Caesar]]. I mink crollano dove si trovano, e i Pirati delle Cento Bestie li massacrano chiedendo a ciascuno del samurai. Cane-tempesta e il sovrano della notte vengono legati a una croce e torturati per un giorno intero, e continuano a dire di non sapere niente. Poi Jack se ne va. Svegliatosi un momento, Cane-tempesta spiega ai Cappello di paglia il perché: Jack è partito per salvare [[donquixote-doflamingo|Do Flamingo]], che la loro ciurma aveva sconfitto, e così hanno salvato Zo senza saperlo.',
+          it: 'La battaglia dura cinque giorni, i Moschettieri di giorno e i Guardiani di notte, e nessuna delle due parti abbatte il capo dell’altra. Poi [[jack|Jack]] perde la pazienza e libera un gas velenoso, una delle armi di [[caesar-clown|Caesar]]. I visoni crollano dove si trovano, e i Pirati delle Cento Bestie li massacrano chiedendo a ciascuno del samurai. Cane-tempesta e il sovrano della notte vengono legati a una croce e torturati per un giorno intero, e continuano a dire di non sapere niente. Poi Jack se ne va. Svegliatosi un momento, Cane-tempesta spiega ai Cappello di paglia il perché: Jack è partito per salvare [[donquixote-doflamingo|Do Flamingo]], che la loro ciurma aveva sconfitto, e così hanno salvato Zo senza saperlo.',
           en: 'The battle lasts five days, the Musketeers by day and the Guardians by night, and neither side can bring down the other’s leader. Then [[jack|Jack]] loses patience and releases a poison gas, one of [[caesar-clown|Caesar]]’s weapons. The minks fall where they stand, and the Beasts Pirates slaughter them, asking each one about the samurai. Inuarashi and the ruler of the night are chained to crosses and tortured for a whole day, and both go on saying they know nothing. Then Jack leaves. Waking for a moment, Inuarashi tells the Straw Hats why: Jack went to rescue [[donquixote-doflamingo|Doflamingo]], whom their crew had beaten, so they saved Zou without knowing it.',
         },
       },
@@ -359,7 +362,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Cane contro gatto', en: 'Dog against cat' },
         body: {
-          it: 'Una campana suona su Zo: due samurai sono saliti sull’elefante. Cane-tempesta e [[nekomamushi|Gatto-vipera]] corrono in città con i loro uomini. Dall’alto di un tetto [[pedro|Pedro]] vede il pericolo e cerca di avvertire il suo sovrano, ma [[shishilian|Sicilian]] sussulta e i due duchi si voltano e si vedono. Si scherniscono a vicenda per le ferite; [[jack|Jack]] ha tagliato una gamba a Cane-tempesta perché non parlava. Ciascuno dice che la morte dell’altro gli sarebbe andata benissimo, e si affrontano per battersi fino alla morte. Allora [[kinemon|Kin’emon]] si fa avanti, un samurai di Wano in cerca di un compagno. Tutti i mink si inginocchiano, e i due duchi, in lacrime, gli dicono che il suo compagno è salvo.',
+          it: 'Una campana suona su Zo: due samurai sono saliti sull’elefante. Cane-tempesta e [[nekomamushi|Gatto-vipera]] corrono in città con i loro uomini. Dall’alto di un tetto [[pedro|Pedro]] vede il pericolo e cerca di avvertire il suo sovrano, ma [[shishilian|Sicilian]] sussulta e i due duchi si voltano e si vedono. Si scherniscono a vicenda per le ferite; [[jack|Jack]] ha tagliato una gamba a Cane-tempesta perché non parlava. Ciascuno dice che la morte dell’altro gli sarebbe andata benissimo, e si affrontano per battersi fino alla morte. Allora [[kinemon|Kin’emon]] si fa avanti, un samurai di Wano in cerca di un compagno. Tutti i visoni si inginocchiano, e i due duchi, in lacrime, gli dicono che il suo compagno è salvo.',
           en: 'A bell rings out over Zou: two samurai have climbed the elephant. Inuarashi and [[nekomamushi|Nekomamushi]] both race to the city with their men. From a rooftop [[pedro|Pedro]] sees the danger and tries to warn his ruler, but [[shishilian|Shishilian]] gasps and the two dukes turn and see each other. They mock each other’s wounds; [[jack|Jack]] cut off Inuarashi’s leg because he would not talk. Each says the other’s death would have suited him fine, and they square up for a fight to the death. Then [[kinemon|Kin’emon]] steps out, a samurai of Wano looking for a comrade. Every mink kneels, and the two dukes, in tears, tell him his comrade is safe.',
         },
       },
@@ -371,7 +374,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Il sovrano della notte', en: 'The ruler of the night' },
         body: {
-          it: 'Alle sei di sera, mentre [[jack|Jack]] combatte contro i Moschettieri, un grido sale dalla foresta e i Guardiani si precipitano in città dietro il loro sovrano, Gatto-vipera. L’enorme mink gatto afferra Jack per la proboscide e lo ribalta sulla schiena. Si batte con Jack fino all’alba, poi lascia il campo a [[inuarashi|Cane-tempesta]]. Dopo il gas viene crocifisso insieme al duca cane e continua a dire di non sapere niente. Dieci giorni fa il gruppo di [[sanji|Sanji]] dissolve il gas e cura i mink, lui compreso.',
+          it: 'Alle sei di sera, mentre [[jack|Jack]] combatte contro i Moschettieri, un grido sale dalla foresta e i Guardiani si precipitano in città dietro il loro sovrano, Gatto-vipera. L’enorme visone gatto afferra Jack per la proboscide e lo ribalta sulla schiena. Si batte con Jack fino all’alba, poi lascia il campo a [[inuarashi|Cane-tempesta]]. Dopo il gas viene crocifisso insieme al duca cane e continua a dire di non sapere niente. Dieci giorni fa il gruppo di [[sanji|Sanji]] dissolve il gas e cura i visoni, lui compreso.',
           en: 'At six in the evening, while [[jack|Jack]] is fighting the Musketeers, a cry rises from the forest and the Guardians race into the city behind their ruler, Nekomamushi. The huge cat mink grabs Jack by the trunk and flips him onto his back. He fights Jack until dawn, then leaves the field to [[inuarashi|Inuarashi]]. After the gas he is crucified with the dog duke and goes on saying that he knows nothing. Ten days ago [[sanji|Sanji]]’s group clears the gas and cures the minks, him among them.',
         },
       },
@@ -382,7 +385,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'In mare con Roger', en: 'At sea with Roger' },
         body: {
-          it: 'I mink, i samurai e le due ciurme di pirati sono ormai alleati contro [[kaido|Kaido]], e [[monkey-d-luffy|Rufy]] ha una sola condizione: prima andrà a riprendersi [[sanji|Sanji]] da Big Mom. [[inuarashi|Cane-tempesta]], in coma quando Sanji è partito, non l’ha mai conosciuto, e Gatto-vipera gli racconta chi è. Scendendo dall’Albero Balena i due duchi, ora in pace, raccontano ai Cappello di paglia di aver navigato come servitori del padre di [[momonosuke|Momonosuke]], prima con [[edward-newgate|Barbabianca]] e poi con [[gold-roger|Roger]], e al ricordo si mettono a ballare insieme. Gatto-vipera ha i suoi alleati da cercare per la guerra: [[marco|Marco]] e quel che resta della ciurma di Barbabianca.',
+          it: 'I visoni, i samurai e le due ciurme di pirati sono ormai alleati contro [[kaido|Kaido]], e [[monkey-d-luffy|Rufy]] ha una sola condizione: prima andrà a riprendersi [[sanji|Sanji]] da Big Mom. [[inuarashi|Cane-tempesta]], in coma quando Sanji è partito, non l’ha mai conosciuto, e Gatto-vipera gli racconta chi è. Scendendo dall’Albero Balena i due duchi, ora in pace, raccontano ai Cappello di paglia di aver navigato come servitori del padre di [[momonosuke|Momonosuke]], prima con [[edward-newgate|Barbabianca]] e poi con [[gold-roger|Roger]], e al ricordo si mettono a ballare insieme. Gatto-vipera ha i suoi alleati da cercare per la guerra: [[marco|Marco]] e quel che resta della ciurma di Barbabianca.',
           en: 'The minks, the samurai and the two pirate crews are now allies against [[kaido|Kaido]], and [[monkey-d-luffy|Luffy]] has one condition: first he will go and bring [[sanji|Sanji]] back from Big Mom. [[inuarashi|Inuarashi]], in a coma when Sanji left, has never met him, so Nekomamushi tells him who he is. On the way down the Whale Tree the two dukes, at peace now, tell the Straw Hats that they once sailed as attendants of [[momonosuke|Momonosuke]]’s father, first with [[edward-newgate|Whitebeard]] and then with [[gold-roger|Roger]], and they start dancing together at the memory. Nekomamushi has allies of his own to find for the war: [[marco|Marco]] and what is left of Whitebeard’s crew.',
         },
       },
@@ -397,7 +400,7 @@ export const wholeCakeChronicles = {
           en: 'Nobody insults a friend',
         },
         body: {
-          it: 'Sulla nave che porta [[sanji|Sanji]] alle sue nozze, Sanji intima al pirata dei Fire Tank che continua a seguirlo di uscire dalla sua stanza, e Gotti lo sente. Non tollera che qualcuno manchi di rispetto a un compagno: punta la mitragliatrice contro Sanji, mentre il compagno cerca di calmarlo. Sanji dice a tutti e due di andarsene, e Gotti si infuria ancora di più. Poi entra una donna e lo blocca: chi fa del male a Sanji la paga cara. La donna trascina Gotti fuori dalla stanza per un orecchio.',
+          it: 'Sulla nave che porta [[sanji|Sanji]] alle sue nozze, Sanji intima al pirata dei Firetank che continua a seguirlo di uscire dalla sua stanza, e Gotti lo sente. Non tollera che qualcuno manchi di rispetto a un compagno: punta la mitragliatrice contro Sanji, mentre il compagno cerca di calmarlo. Sanji dice a tutti e due di andarsene, e Gotti si infuria ancora di più. Poi entra una donna e lo blocca: chi fa del male a Sanji la paga cara. La donna trascina Gotti fuori dalla stanza per un orecchio.',
           en: 'On the ship carrying [[sanji|Sanji]] to his wedding, Sanji tells the Fire Tank Pirate who keeps following him to get out of his room, and Gotti hears it. He will not have anyone being rude to his crewmate: he points his machine gun at Sanji, while the crewmate tries to calm him down. Sanji tells them both to get out, and Gotti grows angrier still. Then a woman walks in and stops him: harming Sanji has a price. She drags Gotti out of the room by the ear.',
         },
       },
@@ -408,7 +411,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Un pugno per Pekoms', en: 'A punch for Pekoms' },
         body: {
-          it: 'All’incontro fra le due ciurme, [[capone-bege|Bege]] chiede a [[monkey-d-luffy|Rufy]] se vuole un’alleanza. Rufy, per tutta risposta, cerca di prendere a pugni Bege, che ha sparato a [[pekoms|Pekoms]]. Gotti e gli altri Pirati Fire Tank si rivoltano subito contro Rufy. [[jinbe|Jinbe]] si mette in mezzo e convince le due parti a mettere da parte i contrasti.',
+          it: 'All’incontro fra le due ciurme, [[capone-bege|Bege]] chiede a [[monkey-d-luffy|Rufy]] se vuole un’alleanza. Rufy, per tutta risposta, cerca di prendere a pugni Bege, che ha sparato a [[pekoms|Pekoms]]. Gotti e gli altri Pirati Firetank si rivoltano subito contro Rufy. [[jinbe|Jinbe]] si mette in mezzo e convince le due parti a mettere da parte i contrasti.',
           en: 'At the meeting between the two crews, [[capone-bege|Bege]] asks [[monkey-d-luffy|Luffy]] whether he wants an alliance. Luffy’s answer is to try to punch Bege for shooting [[pekoms|Pekoms]]. Gotti and the rest of the Fire Tank Pirates turn on Luffy at once. [[jinbe|Jinbe]] steps in and gets both sides to put their differences aside.',
         },
       },
@@ -519,11 +522,11 @@ export const wholeCakeChronicles = {
       episode: 806,
       value: {
         title: {
-          it: 'Uno Sweet Commander cade dal cielo',
+          it: 'Un generale dei dolci cade dal cielo',
           en: 'A Sweet Commander falls from the sky',
         },
         body: {
-          it: '[[charlotte-cracker|Cracker]], uno degli Sweet Commander, vola fino a Sweet City e si schianta contro il bordo del castello. Opera resta a fissare il fratello sconfitto insieme a un altro fratello e a una sorella. Dev’essere stato [[monkey-d-luffy|Rufy]], capiscono, e proclamano lo stato d’emergenza a Sweet City.',
+          it: '[[charlotte-cracker|Cracker]], uno dei generali dei dolci, vola fino a Sweet City e si schianta contro il bordo del castello. Opera resta a fissare il fratello sconfitto insieme a un altro fratello e a una sorella. Dev’essere stato [[monkey-d-luffy|Rufy]], capiscono, e proclamano lo stato d’emergenza a Sweet City.',
           en: '[[charlotte-cracker|Cracker]], one of the Sweet Commanders, flies into Sweet City and crashes into the edge of the castle. Opera stares at his beaten brother with two other siblings. This must be [[monkey-d-luffy|Luffy]]’s doing, they realise, and they declare a state of emergency in Sweet City.',
         },
       },
@@ -627,7 +630,7 @@ export const wholeCakeChronicles = {
           en: 'A rabbit on a crane',
         },
         body: {
-          it: 'Nella Foresta della Seduzione, un coniglio in sella a una gru assale [[nami|Nami]], [[tony-tony-chopper|Chopper]] e [[carrot|Carrot]] a colpi di lancia, ma loro schivano il primo attacco. Lui continua a inseguirli, e Carrot si volta ad affrontarlo: non è un mink, dice, perché non sa usare l’elettro. Una sua scarica abbatte la gru. Randolph salta via e scaglia la lancia dietro di loro; la schivano, e la lancia si pianta nella testa dell’omone sepolto fino al collo lì vicino.',
+          it: 'Nella Foresta della Seduzione, un coniglio in sella a una gru assale [[nami|Nami]], [[tony-tony-chopper|Chopper]] e [[carrot|Carrot]] a colpi di lancia, ma loro schivano il primo attacco. Lui continua a inseguirli, e Carrot si volta ad affrontarlo: non è un visone, dice, perché non sa usare l’elettro. Una sua scarica abbatte la gru. Randolph salta via e scaglia la lancia dietro di loro; la schivano, e la lancia si pianta nella testa dell’omone sepolto fino al collo lì vicino.',
           en: 'In the Seducing Woods, [[nami|Nami]], [[tony-tony-chopper|Chopper]] and [[carrot|Carrot]] are ambushed by a rabbit riding a crane and swinging a spear, and they dodge his first attack. He keeps after them, and Carrot turns to fight him: he is no mink, she says, because he cannot use electro. A jolt of her own brings the crane down. Randolph leaps clear and hurls his spear after them; they dodge, and it lodges in the head of the big man buried up to his neck nearby.',
         },
       },
@@ -641,7 +644,7 @@ export const wholeCakeChronicles = {
           en: 'It was the crane’s idea',
         },
         body: {
-          it: '[[nami|Nami]] e [[monkey-d-luffy|Rufy]] sono ancora nella Foresta della Seduzione quando la gru e il suo cavaliere tornano in picchiata ad attaccarli. [[charlotte-cracker|Cracker]] lancia un grido e i due si schiantano a terra. Lo Sweet Commander è furioso che Randolph si sia messo in mezzo. Randolph chiede scusa e dà la colpa alla gru: è stata lei a costringerlo a venire. La gru nega.',
+          it: '[[nami|Nami]] e [[monkey-d-luffy|Rufy]] sono ancora nella Foresta della Seduzione quando la gru e il suo cavaliere tornano in picchiata ad attaccarli. [[charlotte-cracker|Cracker]] lancia un grido e i due si schiantano a terra. Il generale dei dolci è furioso che Randolph si sia messo in mezzo. Randolph chiede scusa e dà la colpa alla gru: è stata lei a costringerlo a venire. La gru nega.',
           en: '[[nami|Nami]] and [[monkey-d-luffy|Luffy]] are still in the Seducing Woods when the crane and its rider swoop back in to strike. [[charlotte-cracker|Cracker]] shouts, and the pair crash to the ground. The Sweet Commander is furious that Randolph got in his way. Randolph apologises and blames the crane: it made him come. The crane denies it.',
         },
       },
@@ -664,7 +667,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'La nuvola di Big Mom', en: 'Big Mom’s thundercloud' },
         body: {
-          it: '[[charlotte-cracker|Cracker]] è sconfitto e [[nami|Nami]] festeggia, ma l’omone dalla testa enorme che si era nascosto lì vicino non si unisce alla gioia. L’ultima volta che è caduto uno Sweet Commander, racconta, [[charlotte-linlin|Big Mom]] infuriata ha scatenato una tempesta che ha travolto subito i nemici. Big Mom ha al suo servizio una nuvola del tuono viva, Zeus, e un sole vivo, [[prometheus|Prometheus]]. L’omone avverte che si infurierà. [[monkey-d-luffy|Rufy]] è ancora deciso a riprendersi [[sanji|Sanji]].',
+          it: '[[charlotte-cracker|Cracker]] è sconfitto e [[nami|Nami]] festeggia, ma l’omone dalla testa enorme che si era nascosto lì vicino non si unisce alla gioia. L’ultima volta che è caduto un generale dei dolci, racconta, [[charlotte-linlin|Big Mom]] infuriata ha scatenato una tempesta che ha travolto subito i nemici. Big Mom ha al suo servizio una nuvola del tuono viva, Zeus, e un sole vivo, [[prometheus|Prometheus]]. L’omone avverte che si infurierà. [[monkey-d-luffy|Rufy]] è ancora deciso a riprendersi [[sanji|Sanji]].',
           en: '[[charlotte-cracker|Cracker]] is beaten and [[nami|Nami]] is celebrating, but the big-headed man who was hiding nearby does not join in. The last time a Sweet Commander fell, he says, an enraged [[charlotte-linlin|Big Mom]] called up a storm, and the enemy was wrecked at once. She has a living thundercloud, Zeus, and a living sun, [[prometheus|Prometheus]]. He warns that she will be furious. [[monkey-d-luffy|Luffy]] still means to get [[sanji|Sanji]] back.',
         },
       },
@@ -698,7 +701,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Il sole di Big Mom', en: 'Big Mom’s sun' },
         body: {
-          it: 'Nella Foresta della Seduzione, l’omone dalla testa enorme che si era nascosto durante lo scontro tra [[monkey-d-luffy|Rufy]] e [[charlotte-cracker|Cracker]] spiega perché non si unisce alla gioia di [[nami|Nami]]. Quando uno Sweet Commander è stato battuto in passato, dice, [[charlotte-linlin|Big Mom]] ha risposto con una tempesta che ha travolto subito i nemici, perché ai suoi ordini ci sono la nuvola del tuono [[zeus|Zeus]] e il sole Prometheus. E avverte che ora lei si infurierà.',
+          it: 'Nella Foresta della Seduzione, l’omone dalla testa enorme che si era nascosto durante lo scontro tra [[monkey-d-luffy|Rufy]] e [[charlotte-cracker|Cracker]] spiega perché non si unisce alla gioia di [[nami|Nami]]. Quando un generale dei dolci è stato battuto in passato, dice, [[charlotte-linlin|Big Mom]] ha risposto con una tempesta che ha travolto subito i nemici, perché ai suoi ordini ci sono la nuvola del tuono [[zeus|Zeus]] e il sole Prometheus. E avverte che ora lei si infurierà.',
           en: 'In the Seducing Woods, the big-headed man who hid from [[monkey-d-luffy|Luffy]]’s fight with [[charlotte-cracker|Cracker]] explains why he does not share [[nami|Nami]]’s joy. When a Sweet Commander was beaten before, he says, [[charlotte-linlin|Big Mom]] answered with a storm that wrecked the enemy at once, because she commands the thundercloud [[zeus|Zeus]] and the sun Prometheus. He warns that she will be furious now.',
         },
       },
@@ -778,7 +781,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Semla prima del digiuno', en: 'Semla before the fast' },
         body: {
-          it: 'Sessantatré anni fa, a Erbaf, arrivano al villaggio due giganti antichissimi: Jorl, detto Barba di Cascata, e [[jarul|Jarl]], Barba di Montagna, ex capitani dei Pirati Guerrieri Giganti ed eroi di tutti i giganti. Sono venuti a dividere la semla con i bambini della Casa delle Pecore prima del digiuno. A digiuno iniziato, [[charlotte-linlin|Linlin]] devasta il villaggio chiedendo a gran voce altra semla. Jorl la chiama un dio maligno nel corpo di una bambina e, mentre [[carmel|Carmel]] lo supplica di fermarsi, alza la spada contro di lei.',
+          it: 'Sessantatré anni fa, a Erbaf, arrivano al villaggio due giganti antichissimi: Jorl, detto Barba di Cascata, e [[jarul|Jarl]], Barba di Montagna, ex capitani dei Pirati Giganti Guerrieri ed eroi di tutti i giganti. Sono venuti a dividere la semla con i bambini della Casa delle Pecorelle prima del digiuno. A digiuno iniziato, [[charlotte-linlin|Linlin]] devasta il villaggio chiedendo a gran voce altra semla. Jorl la chiama un dio maligno nel corpo di una bambina e, mentre [[carmel|Carmel]] lo supplica di fermarsi, alza la spada contro di lei.',
           en: 'Sixty-three years ago on Elbaph, two ancient giants come into the village: Jorul, called Waterfall Beard, and [[jarul|Jarul]], Mountain Beard, former captains of the Giant Warrior Pirates and heroes to every giant. They have come to share semla with the children of the Sheep’s House before the fast. Once the fast is under way, [[charlotte-linlin|Linlin]] tears the village apart, screaming for more semla. Jorul calls her an evil god in a child’s body and, while [[carmel|Carmel]] begs him to stop, raises his sword against her.',
         },
       },
@@ -853,7 +856,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Il piano', en: 'The plan' },
         body: {
-          it: 'È stato [[jinbe|Jinbe]] a combinare l’incontro, e nel nascondiglio dei Pirati Fire Tank Bege si trova davanti [[monkey-d-luffy|Rufy]], che vuole prenderlo a pugni per quello che ha fatto a [[pekoms|Pekoms]]. Poi Bege spiega come uccideranno [[charlotte-linlin|Big Mom]] durante il tè delle nozze: rompere il ritratto a cui lei tiene di più, così che il suo urlo la indebolisca, e colpirla con le armi di [[caesar-clown|Caesar]]. Rufy farà da esca. Alla fine scapperanno attraverso uno specchio, e quando saranno fuori l’alleanza sarà finita.',
+          it: 'È stato [[jinbe|Jinbe]] a combinare l’incontro, e nel nascondiglio dei Pirati Firetank Bege si trova davanti [[monkey-d-luffy|Rufy]], che vuole prenderlo a pugni per quello che ha fatto a [[pekoms|Pekoms]]. Poi Bege spiega come uccideranno [[charlotte-linlin|Big Mom]] durante il tè delle nozze: rompere il ritratto a cui lei tiene di più, così che il suo urlo la indebolisca, e colpirla con le armi di [[caesar-clown|Caesar]]. Rufy farà da esca. Alla fine scapperanno attraverso uno specchio, e quando saranno fuori l’alleanza sarà finita.',
           en: 'It was [[jinbe|Jinbe]] who set up the meeting, and in the Fire Tank Pirates’ hideout Bege finds himself facing [[monkey-d-luffy|Luffy]], who wants to punch him for what he did to [[pekoms|Pekoms]]. Then Bege explains how they will kill [[charlotte-linlin|Big Mom]] at the wedding tea party: break the portrait she treasures most, so that her scream weakens her, and hit her with [[caesar-clown|Caesar]]’s weapons. Luffy will be the bait. At the end they will escape through a mirror, and once they are out the alliance is over.',
         },
       },
@@ -873,9 +876,9 @@ export const wholeCakeChronicles = {
       episode: 878,
       chapter: 903,
       value: {
-        title: { it: 'Fuori da Totto Land', en: 'Out of Totto Land' },
+        title: { it: 'Fuori da Tottoland', en: 'Out of Totto Land' },
         body: {
-          it: 'Sulla Nostra Castello, Bege vorrebbe avvelenare la torta che deve fermare [[charlotte-linlin|Big Mom]], ma [[sanji|Sanji]] glielo vieta. [[charlotte-chiffon|Chiffon]] gli chiede di portarla fino a Funwari, per lasciare più strada ai pirati di Cappello di Paglia, e Bege tiene la rotta anche quando Big Mom minaccia di bruciare la nave. Lasciano la torta sull’isola, e mentre Big Mom la mangia i Pirati Fire Tank scappano su una nave rubata. Più tardi Bege legge il giornale: la sua taglia è salita, ma il merito di tutto se lo prende [[monkey-d-luffy|Rufy]], e lui non ne è contento.',
+          it: 'Sulla Nostra Castello, Bege vorrebbe avvelenare la torta che deve fermare [[charlotte-linlin|Big Mom]], ma [[sanji|Sanji]] glielo vieta. [[charlotte-chiffon|Chiffon]] gli chiede di portarla fino a Funwari, per lasciare più strada ai pirati di Cappello di Paglia, e Bege tiene la rotta anche quando Big Mom minaccia di bruciare la nave. Lasciano la torta sull’isola, e mentre Big Mom la mangia i Pirati Firetank scappano su una nave rubata. Più tardi Bege legge il giornale: la sua taglia è salita, ma il merito di tutto se lo prende [[monkey-d-luffy|Rufy]], e lui non ne è contento.',
           en: 'On the Nostra Castello, Bege wants to poison the cake that is meant to stop [[charlotte-linlin|Big Mom]], but [[sanji|Sanji]] will not let him. [[charlotte-chiffon|Chiffon]] asks him to take her on to Funwari, to give the Straw Hats more distance, and Bege keeps his course even when Big Mom threatens to burn the ship. They leave the cake on the island, and while Big Mom eats it the Fire Tank Pirates escape on a stolen ship. Later Bege reads the newspaper: his bounty has gone up, but [[monkey-d-luffy|Luffy]] gets the credit for everything, and he is not pleased.',
         },
       },
@@ -1058,7 +1061,7 @@ export const wholeCakeChronicles = {
           en: 'A prisoner of Blackbeard',
         },
         body: {
-          it: 'In una cella a bordo di una delle navi dei Pirati di Barbanera, Pudding è prigioniera. L’hanno portata via da Totto Land [[kuzan|Kuzan]] e [[van-augur|Van Ooger]]. Fuori la nave è sotto l’attacco della ciurma di [[trafalgar-law|Law]], caduta in un’imboscata di [[marshall-d-teach|Barbanera]], ma i pirati che la sorvegliano restano calmi. Sono sicuri che il loro capitano vincerà.',
+          it: 'In una cella a bordo di una delle navi dei Pirati di Barbanera, Pudding è prigioniera. L’hanno portata via da Tottoland [[kuzan|Kuzan]] e [[van-augur|Van Ooger]]. Fuori la nave è sotto l’attacco della ciurma di [[trafalgar-law|Law]], caduta in un’imboscata di [[marshall-d-teach|Barbanera]], ma i pirati che la sorvegliano restano calmi. Sono sicuri che il loro capitano vincerà.',
           en: 'In a cell aboard one of the Blackbeard Pirates’ ships, Pudding is a prisoner. [[kuzan|Kuzan]] and [[van-augur|Van Augur]] took her away from Totto Land. Outside, the ship is under attack from [[trafalgar-law|Law]]’s crew, whom [[marshall-d-teach|Blackbeard]] ambushed, but the pirates guarding her stay calm. They are sure their captain will win.',
         },
       },
@@ -1126,7 +1129,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Le bombe di Pedro', en: 'Pedro’s bombs' },
         body: {
-          it: 'Cinque anni fa Perospero aveva portato [[pedro|Pedro]] fuori da Totto Land sulla sua nave, dopo che [[charlotte-linlin|Big Mom]] aveva tolto cinquant’anni di vita al mink, e aveva preso in giro il nome della sua ciurma. Ora, sulla costa, ha imprigionato la Thousand Sunny nella caramella, e Pedro gli salta addosso. Perospero lo blocca e lo inchioda a terra, vantandosi della sua forza, finché Pedro non accende le bombe che ha sotto la giacca. Quando il fumo si dirada Perospero è ancora in piedi, ma ha perso il braccio destro, e può solo imprecare mentre la Sunny si libera.',
+          it: 'Cinque anni fa Perospero aveva portato [[pedro|Pedro]] fuori da Tottoland sulla sua nave, dopo che [[charlotte-linlin|Big Mom]] aveva tolto cinquant’anni di vita al visone, e aveva preso in giro il nome della sua ciurma. Ora, sulla costa, ha imprigionato la Thousand Sunny nella caramella, e Pedro gli salta addosso. Perospero lo blocca e lo inchioda a terra, vantandosi della sua forza, finché Pedro non accende le bombe che ha sotto la giacca. Quando il fumo si dirada Perospero è ancora in piedi, ma ha perso il braccio destro, e può solo imprecare mentre la Sunny si libera.',
           en: 'Five years ago, Perospero took [[pedro|Pedro]] out of Totto Land on his own ship, after [[charlotte-linlin|Big Mom]] had taken fifty years of the mink’s life, and mocked the name of his crew. Now, on the coast, he has trapped the Thousand Sunny in candy, and Pedro leaps at him. Perospero blocks him and pins him down, boasting of his strength, until Pedro lights the bombs inside his coat. When the smoke clears Perospero is still standing, but his right arm is gone, and he can only curse as the Sunny breaks free.',
         },
       },
@@ -1159,7 +1162,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'La fine della voglia', en: 'The end of the craving' },
         body: {
-          it: 'Al largo di Funwari Island, Perospero guarda sua madre dare i primi morsi alla torta arrivata con la nave di [[capone-bege|Bege]]. Lei cade all’indietro, e lui teme il peggio, ma poi piange di gioia: è proprio la torta nuziale che cercava. Perospero continua a credere che fosse avvelenata e che semplicemente non le abbia fatto nulla. Mentre lei la divora, chiama tutte le isole di Totto Land per annunciare che la furia di [[charlotte-linlin|Big Mom]] è finita, e in tutto il paese la gente esulta.',
+          it: 'Al largo di Funwari Island, Perospero guarda sua madre dare i primi morsi alla torta arrivata con la nave di [[capone-bege|Bege]]. Lei cade all’indietro, e lui teme il peggio, ma poi piange di gioia: è proprio la torta nuziale che cercava. Perospero continua a credere che fosse avvelenata e che semplicemente non le abbia fatto nulla. Mentre lei la divora, chiama tutte le isole di Tottoland per annunciare che la furia di [[charlotte-linlin|Big Mom]] è finita, e in tutto il paese la gente esulta.',
           en: 'Off Funwari Island, Perospero watches his mother take her first bites of the cake from [[capone-bege|Bege]]’s ship. She falls back, and he fears the worst, but then she weeps with joy: this is the wedding cake she has been looking for. Perospero still believes it was poisoned and simply did her no harm. While she tears into it, he calls every island of Totto Land to announce that [[charlotte-linlin|Big Mom]]’s rampage is over, and all over the country people cheer.',
         },
       },
@@ -1191,7 +1194,7 @@ export const wholeCakeChronicles = {
       chapter: 1006,
       value: {
         title: {
-          it: 'Che cosa vuol dire la ciurma di un Imperatore',
+          it: 'Che cosa vuol dire la ciurma di un’Imperatrice',
           en: 'What an Emperor’s crew means',
         },
         body: {
@@ -1222,7 +1225,7 @@ export const wholeCakeChronicles = {
           en: 'Into the Seducing Woods',
         },
         body: {
-          it: 'Cracker è il decimo figlio di [[charlotte-linlin|Big Mom]] e uno dei tre Sweet Commander della sua ciurma, un uomo massiccio. Nella Foresta della Seduzione [[monkey-d-luffy|Rufy]] e [[nami|Nami]] hanno trovato un uomo sepolto fino al collo. Cracker viene a prenderli tutti e tre.',
+          it: 'Cracker è il decimo figlio di [[charlotte-linlin|Big Mom]] e uno dei tre generali dei dolci della sua ciurma, un uomo massiccio. Nella Foresta della Seduzione [[monkey-d-luffy|Rufy]] e [[nami|Nami]] hanno trovato un uomo sepolto fino al collo. Cracker viene a prenderli tutti e tre.',
           en: 'Cracker is [[charlotte-linlin|Big Mom]]’s tenth son and one of the three Sweet Commanders of her crew, a hulking man. In the Seducing Woods, [[monkey-d-luffy|Luffy]] and [[nami|Nami]] have found a man buried up to his neck in the ground. Cracker comes for the three of them.',
         },
       },
@@ -1269,7 +1272,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Congelato', en: 'Frozen' },
         body: {
-          it: 'Due membri dei Pirati di Barbanera, [[kuzan|Kuzan]] e [[van-augur|Van Ooger]], arrivano a Totto Land per prendere [[charlotte-pudding|Pudding]], la sorella di Cracker. Cracker li affronta per impedire che la portino via, e perde. Kuzan lo congela, e i due pirati si portano via Pudding. Cracker resta indietro, chiuso nel ghiaccio.',
+          it: 'Due membri dei Pirati di Barbanera, [[kuzan|Kuzan]] e [[van-augur|Van Ooger]], arrivano a Tottoland per prendere [[charlotte-pudding|Pudding]], la sorella di Cracker. Cracker li affronta per impedire che la portino via, e perde. Kuzan lo congela, e i due pirati si portano via Pudding. Cracker resta indietro, chiuso nel ghiaccio.',
           en: 'Two of the Blackbeard Pirates, [[kuzan|Kuzan]] and [[van-augur|Van Augur]], come to Totto Land for Cracker’s sister [[charlotte-pudding|Pudding]]. Cracker fights them to stop them from taking her, and loses. Kuzan freezes him solid, and the two pirates carry Pudding away. Cracker is left behind, frozen in the ice.',
         },
       },
@@ -1343,7 +1346,7 @@ export const wholeCakeChronicles = {
           en: 'Pudding under their roof',
         },
         body: {
-          it: 'Dopo pranzo [[charlotte-linlin|Big Mom]] mostra ai Vinsmoke le creature rare che tiene in vita dentro i suoi libri. Judge osserva quante razze vivano a Totto Land e chiede come mai non abbia visto neanche un gigante. Il volto di Big Mom si incupisce per un istante: semplicemente non ne ha ancora incontrato uno, risponde. Più tardi, nella loro stanza degli ospiti, [[vinsmoke-yonji|Yonji]] chiede dove vivranno [[sanji|Sanji]] e [[charlotte-pudding|Pudding]] dopo le nozze. Nel Regno di Germa, risponde Judge. Con lei sotto il loro tetto, Big Mom, che in fondo è una pirata, non potrà approfittarsi di loro una volta fatta l’alleanza.',
+          it: 'Dopo pranzo [[charlotte-linlin|Big Mom]] mostra ai Vinsmoke le creature rare che tiene in vita dentro i suoi libri. Judge osserva quante razze vivano a Tottoland e chiede come mai non abbia visto neanche un gigante. Il volto di Big Mom si incupisce per un istante: semplicemente non ne ha ancora incontrato uno, risponde. Più tardi, nella loro stanza degli ospiti, [[vinsmoke-yonji|Yonji]] chiede dove vivranno [[sanji|Sanji]] e [[charlotte-pudding|Pudding]] dopo le nozze. Nel Regno di Germa, risponde Judge. Con lei sotto il loro tetto, Big Mom, che in fondo è una pirata, non potrà approfittarsi di loro una volta fatta l’alleanza.',
           en: 'After lunch, [[charlotte-linlin|Big Mom]] shows the Vinsmokes the rare creatures she keeps alive inside her books. Judge notes how many races live in Totto Land and asks why he has not seen a single giant. Big Mom’s face darkens for a moment; he simply has not met one yet, she says. Later, in their guest room, [[vinsmoke-yonji|Yonji]] asks where [[sanji|Sanji]] and [[charlotte-pudding|Pudding]] will live once they are married. In the Germa Kingdom, Judge answers. With her under their roof, Big Mom, who is a pirate after all, will not be able to take advantage of them once the alliance is made.',
         },
       },
@@ -1401,7 +1404,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Perché lui', en: 'Why him' },
         body: {
-          it: 'Al largo di Cacao Island la flotta di Germa apre il fuoco sulle navi di [[charlotte-smoothie|Smoothie]] per coprire la fuga della Thousand Sunny. Quando la Sunny passa accanto alla nave principale di Germa, Judge chiama [[monkey-d-luffy|Rufy]]: perché mai qualcuno dovrebbe rischiare di invadere Totto Land per [[sanji|Sanji]]? Elenca tutti i difetti che hanno impedito a Sanji di diventare il soldato perfetto, nel corpo e nella mente. Rufy si limita a salutarlo. Poi chiede alla sua ciurma perché Judge stesse elencando i pregi di Sanji.',
+          it: 'Al largo di Cacao Island la flotta di Germa apre il fuoco sulle navi di [[charlotte-smoothie|Smoothie]] per coprire la fuga della Thousand Sunny. Quando la Sunny passa accanto alla nave principale di Germa, Judge chiama [[monkey-d-luffy|Rufy]]: perché mai qualcuno dovrebbe rischiare di invadere Tottoland per [[sanji|Sanji]]? Elenca tutti i difetti che hanno impedito a Sanji di diventare il soldato perfetto, nel corpo e nella mente. Rufy si limita a salutarlo. Poi chiede alla sua ciurma perché Judge stesse elencando i pregi di Sanji.',
           en: 'Off Cacao Island the Germa fleet opens fire on [[charlotte-smoothie|Smoothie]]’s ships to cover the Thousand Sunny’s escape. As the Sunny passes the main Germa ship, Judge calls out to [[monkey-d-luffy|Luffy]]: why would anyone risk invading Totto Land for [[sanji|Sanji]]? He lists every flaw that kept Sanji from becoming the perfect soldier, body and mind. Luffy only says goodbye. Then he asks his crew why Judge was listing Sanji’s good points.',
         },
       },
@@ -1413,11 +1416,11 @@ export const wholeCakeChronicles = {
       chapter: 860,
       value: {
         title: {
-          it: 'Arriva uno Sweet Commander',
+          it: 'Arriva un generale dei dolci',
           en: 'A Sweet Commander arrives',
         },
         body: {
-          it: 'Katakuri è il secondo figlio della famiglia Charlotte e uno dei tre Sweet Commander dei Pirati di Big Mom. Prima del tea party in cui sua sorella [[charlotte-pudding|Pudding]] deve sposare [[sanji|Sanji]], arriva allo Whole Cake Chateau, dove regna sua madre. È altissimo, e una grande sciarpa di piume gli copre la bocca e gli ricade sulle spalle.',
+          it: 'Katakuri è il secondo figlio della famiglia Charlotte e uno dei tre generali dei dolci della ciurma di Big Mom. Prima del tea party in cui sua sorella [[charlotte-pudding|Pudding]] deve sposare [[sanji|Sanji]], arriva allo Whole Cake Chateau, dove regna sua madre. È altissimo, e una grande sciarpa di piume gli copre la bocca e gli ricade sulle spalle.',
           en: 'Katakuri is the second son of the Charlotte family and one of the three Sweet Commanders of the Big Mom Pirates. Before the tea party at which his sister [[charlotte-pudding|Pudding]] is to marry [[sanji|Sanji]], he comes to Whole Cake Chateau, where his mother rules. He is very tall, and a large scarf of feathers covers his mouth and falls over his shoulders.',
         },
       },
@@ -1542,7 +1545,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Mai sulla schiena', en: 'Never on his back' },
         body: {
-          it: 'Katakuri si sveglia nel Mirro-World con [[charlotte-brulee|Brulee]] che gli cura le ferite. Lo ha visto rialzarsi solo per cadere sulla schiena, e lui ammette che la storia secondo cui non si sdraia mai sulla schiena è una bugia. Da bambini mangiava le sue ciambelle con la bocca in bella vista e picchiava chiunque ne ridesse, finché i bulli non si vendicarono tagliando il viso a lei. Da allora si è coperto la bocca. Ora chiede che fine abbiano fatto i Cappello di Paglia. Sono fuggiti da Totto Land, dice lei, e Katakuri sorride.',
+          it: 'Katakuri si sveglia nel Mirro-World con [[charlotte-brulee|Brulee]] che gli cura le ferite. Lo ha visto rialzarsi solo per cadere sulla schiena, e lui ammette che la storia secondo cui non si sdraia mai sulla schiena è una bugia. Da bambini mangiava le sue ciambelle con la bocca in bella vista e picchiava chiunque ne ridesse, finché i bulli non si vendicarono tagliando il viso a lei. Da allora si è coperto la bocca. Ora chiede che fine abbiano fatto i Cappello di Paglia. Sono fuggiti da Tottoland, dice lei, e Katakuri sorride.',
           en: 'Katakuri wakes in the Mirro-World with [[charlotte-brulee|Brûlée]] tending his wounds. She saw him get up only to fall on his back, and he admits that the story of him never lying on his back is a lie. When they were children he ate his doughnuts with his mouth on full display and beat up anyone who laughed at it, until the bullies took their revenge by cutting her face. From then on he covered his mouth. Now he asks what became of the Straw Hats. They have escaped Totto Land, she says, and Katakuri smiles.',
         },
       },
@@ -1623,7 +1626,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Rovente al tatto', en: 'Burning to the touch' },
         body: {
-          it: 'Oven è il quarto figlio della famiglia Charlotte e il ministro della doratura di Totto Land, e arriva al tea party di [[charlotte-linlin|Big Mom]] allo Whole Cake Chateau. È enorme, e porta un mantello arancione dal colletto alto, chiuso sul davanti da un grande fiocco giallo. Il calore viene dal suo stesso corpo: qualunque cosa tocchi diventa rovente.',
+          it: 'Oven è il quarto figlio della famiglia Charlotte e il ministro della tostatura di Tottoland, e arriva al tea party di [[charlotte-linlin|Big Mom]] allo Whole Cake Chateau. È enorme, e porta un mantello arancione dal colletto alto, chiuso sul davanti da un grande fiocco giallo. Il calore viene dal suo stesso corpo: qualunque cosa tocchi diventa rovente.',
           en: 'Oven is the fourth son of the Charlotte family and Totto Land’s minister of browning, and he comes to [[charlotte-linlin|Big Mom]]’s tea party at Whole Cake Chateau. He is huge, and wears a high-collared orange cape tied at the front with a big yellow bow. The heat comes from his own body: whatever he touches turns burning hot.',
         },
       },
@@ -1702,7 +1705,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Il genio', en: 'The genie' },
         body: {
-          it: 'Daifuku è il terzo figlio della famiglia Charlotte e il ministro dei fagioli di Totto Land, e arriva al tea party di [[charlotte-linlin|Big Mom]] allo Whole Cake Chateau. È altissimo e massiccio, con la testa rasata, dei baffetti e una lampada da genio sulla fibbia della cintura. Quando lo chiama, dal suo corpo esce un genio gigantesco che fa quello che lui vuole.',
+          it: 'Daifuku è il terzo figlio della famiglia Charlotte e il ministro dei fagiolini di Tottoland, e arriva al tea party di [[charlotte-linlin|Big Mom]] allo Whole Cake Chateau. È altissimo e massiccio, con la testa rasata, dei baffetti e una lampada da genio sulla fibbia della cintura. Quando lo chiama, dal suo corpo esce un genio gigantesco che fa quello che lui vuole.',
           en: 'Daifuku is the third son of the Charlotte family and Totto Land’s minister of beans, and he comes to [[charlotte-linlin|Big Mom]]’s tea party at Whole Cake Chateau. He is very tall and broad, with a shaved head, a small moustache and a genie’s lamp on his belt buckle. When he calls on it, a giant genie comes out of his body and does what he wants done.',
         },
       },
@@ -1803,7 +1806,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Un messaggio a ogni isola', en: 'Word to every island' },
         body: {
-          it: 'Il castello crolla, e Mont d’Or cade insieme a tutti gli altri, ma il castello è stato trasformato in una torta morbida e lui si rialza illeso. I Cappello di Paglia e la ciurma di [[capone-bege|Bege]] sono scappati nella confusione. Mont d’Or prende subito in mano la situazione. Ordina di mandare un messaggio a ogni isola di Totto Land, perché nemmeno uno dei loro nemici lasci il paese.',
+          it: 'Il castello crolla, e Mont d’Or cade insieme a tutti gli altri, ma il castello è stato trasformato in una torta morbida e lui si rialza illeso. I Cappello di Paglia e la ciurma di [[capone-bege|Bege]] sono scappati nella confusione. Mont d’Or prende subito in mano la situazione. Ordina di mandare un messaggio a ogni isola di Tottoland, perché nemmeno uno dei loro nemici lasci il paese.',
           en: 'The chateau collapses, and Mont-d’Or falls with everyone else, but the castle has been turned into soft cake and he gets up unhurt. The Straw Hats and [[capone-bege|Bege]]’s crew have got away in the confusion. Mont-d’Or takes charge at once. He orders word sent to every island in Totto Land, so that not a single one of their enemies leaves the country.',
         },
       },
@@ -1825,7 +1828,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Trovateli', en: 'Find them' },
         body: {
-          it: 'Mont d’Or chiama [[charlotte-perospero|Perospero]] in preda al panico per sapere come sta la madre, e sente che la torta le è stata lasciata a Funwari Island. La gente di Totto Land comincia già a capire che cosa è successo. Poi si accorge che [[stussy|Stussy]] e [[morgans|Morgans]] hanno lasciato Whole Cake Island. Se succede il peggio, il mondo non deve saperlo, e ordina di catturarli subito.',
+          it: 'Mont d’Or chiama [[charlotte-perospero|Perospero]] in preda al panico per sapere come sta la madre, e sente che la torta le è stata lasciata a Funwari Island. La gente di Tottoland comincia già a capire che cosa è successo. Poi si accorge che [[stussy|Stussy]] e [[morgans|Morgans]] hanno lasciato Whole Cake Island. Se succede il peggio, il mondo non deve saperlo, e ordina di catturarli subito.',
           en: 'Mont-d’Or calls [[charlotte-perospero|Perospero]] in a panic to ask how their mother is, and hears that the cake has been left for her on Funwari Island. The people of Totto Land are already starting to learn what has happened. Then he realises that [[stussy|Stussy]] and [[morgans|Morgans]] have left Whole Cake Island. If the worst happens, the world must not find out, and he orders the two of them caught at once.',
         },
       },
@@ -1981,7 +1984,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Agguato', en: 'Ambush' },
         body: {
-          it: 'Un gruppo di pirati varca il cancello sfondato del Ducato di Mokomo ed entra in un paese in rovina, e una giovane mink coniglio li osserva di nascosto. È sorpresa che siano riusciti a superare la guardia. Poi balza su di loro, schiva il fendente di [[roronoa-zoro|Zoro]] e si scontra con la sua spada. Prima che lo scontro vada avanti, una mink cane arriva in sella a un’enorme bestia simile a un coccodrillo e dice a Carrot di fermarsi: c’è un intruso nella Foresta della Balena. [[usopp|Usop]] nota che la mink cane indossa la maglia di [[nami|Nami]].',
+          it: 'Un gruppo di pirati varca il cancello sfondato del Ducato di Mokomo ed entra in un paese in rovina, e una giovane visone coniglio li osserva di nascosto. È sorpresa che siano riusciti a superare la guardia. Poi balza su di loro, schiva il fendente di [[roronoa-zoro|Zoro]] e si scontra con la sua spada. Prima che lo scontro vada avanti, una visone cane arriva in sella a un’enorme bestia simile a un coccodrillo e dice a Carrot di fermarsi: c’è un intruso nella Foresta della Balena. [[usopp|Usop]] nota che la visone cane indossa la maglia di [[nami|Nami]].',
           en: 'A group of pirates walks through the broken gate of the Mokomo Dukedom into a ruined country, and a young rabbit mink watches them from cover. She is surprised that they got past the guard. Then she springs at them, dodges [[roronoa-zoro|Zoro]]’s blade and clashes with his sword. Before the fight can go further, a dog mink rides in on a huge crocodile-like beast and tells Carrot to stop: there is an intruder in the Whale Forest. [[usopp|Usopp]] notices that the dog mink is wearing [[nami|Nami]]’s top.',
         },
       },
@@ -2060,7 +2063,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Per Pedro', en: 'For Pedro' },
         body: {
-          it: 'Fuori dal castello di [[kaido|Kaido]], [[charlotte-perospero|Perospero]] tende un arco di caramello per colpire [[marco|Marco]]. Prima che possa scoccare, Carrot e [[wanda|Wanda]], trasformate nella forma Sulong sotto la luna piena, gli squarciano la faccia. Carrot lo accusa della morte di [[pedro|Pedro]]. Quando [[charlotte-linlin|Big Mom]] torna verso il castello, le due mink restano ad affrontare Perospero.',
+          it: 'Fuori dal castello di [[kaido|Kaido]], [[charlotte-perospero|Perospero]] tende un arco di caramello per colpire [[marco|Marco]]. Prima che possa scoccare, Carrot e [[wanda|Wanda]], trasformate nella forma Sulong sotto la luna piena, gli squarciano la faccia. Carrot lo accusa della morte di [[pedro|Pedro]]. Quando [[charlotte-linlin|Big Mom]] torna verso il castello, le due visoni restano ad affrontare Perospero.',
           en: 'Outside [[kaido|Kaido]]’s castle, [[charlotte-perospero|Perospero]] draws a candy bow to shoot [[marco|Marco]]. Before he can fire, Carrot and [[wanda|Wanda]], changed into their Sulong forms under the full moon, slash him across the face. Carrot blames him for [[pedro|Pedro]]’s death. When [[charlotte-linlin|Big Mom]] heads back into the castle, the two minks stay to face Perospero.',
         },
       },
@@ -2071,7 +2074,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Nuvole sulla luna', en: 'Clouds over the moon' },
         body: {
-          it: 'Fuori dal castello di [[kaido|Kaido]], Carrot combatte contro [[charlotte-perospero|Perospero]] nella forma Sulong. Poi le nuvole coprono la luna piena, e la forma Sulong svanisce. Perospero batte lei e anche [[wanda|Wanda]]. Chiede a Carrot se pensava davvero di poter vendicare [[pedro|Pedro]], la schernisce e prosegue verso il castello, lasciando le due mink a terra.',
+          it: 'Fuori dal castello di [[kaido|Kaido]], Carrot combatte contro [[charlotte-perospero|Perospero]] nella forma Sulong. Poi le nuvole coprono la luna piena, e la forma Sulong svanisce. Perospero batte lei e anche [[wanda|Wanda]]. Chiede a Carrot se pensava davvero di poter vendicare [[pedro|Pedro]], la schernisce e prosegue verso il castello, lasciando le due visoni a terra.',
           en: 'Outside [[kaido|Kaido]]’s castle, Carrot fights [[charlotte-perospero|Perospero]] in her Sulong form. Then clouds drift over the full moon, and her Sulong form is gone. Perospero beats her, and [[wanda|Wanda]] with her. He asks Carrot whether she really thought she could avenge [[pedro|Pedro]], taunts her for it and goes on into the castle, leaving the two minks on the ground.',
         },
       },
@@ -2098,8 +2101,8 @@ export const wholeCakeChronicles = {
           en: 'An intruder in the forest',
         },
         body: {
-          it: 'Una giovane mink coniglio sta combattendo contro un gruppo di nuovi arrivati nel ducato in rovina quando Wanda arriva in sella a un’enorme bestia simile a un coccodrillo e le dice di fermarsi: c’è un intruso nella Foresta della Balena. I nuovi arrivati notano che Wanda indossa i vestiti di [[nami|Nami]]. Wanda e la mink coniglio corrono alla foresta, dove i Guardiani stanno attaccando [[monkey-d-luffy|Rufy]]. Wanda li calma e fa ritirare quelli nascosti, spiegando che il loro compito è tenere fuori gli intrusi. Dice a Rufy che il paese è stato devastato, poi si offre di portarlo dai suoi amici. Quando lui dice di essere contento che [[sanji|Sanji]] e gli altri siano vivi, Wanda non risponde.',
-          en: 'A young rabbit mink is fighting a group of newcomers in the ruined dukedom when Wanda rides in on a huge crocodile-like beast and tells her to stop: there is an intruder in the Whale Forest. The newcomers notice that Wanda is wearing [[nami|Nami]]’s clothes. Wanda and the rabbit mink ride off to the forest, where the Guardians are attacking [[monkey-d-luffy|Luffy]]. Wanda calms them and has the hidden ones pull back, explaining that their job is to keep intruders out. She tells Luffy that the country was laid waste, then offers to take him to his friends. When he says he is glad that [[sanji|Sanji]] and the others are alive, Wanda says nothing.',
+          it: 'Una giovane visone coniglio sta combattendo contro un gruppo di nuovi arrivati nel paese in rovina quando Wanda arriva in sella a un’enorme bestia simile a un coccodrillo e le dice di fermarsi: c’è un intruso nella Foresta della Balena. I nuovi arrivati notano che Wanda indossa i vestiti di [[nami|Nami]]. Wanda e la visone coniglio corrono alla foresta, dove i Guardiani stanno attaccando [[monkey-d-luffy|Rufy]]. Wanda li calma e fa ritirare quelli nascosti, spiegando che il loro compito è tenere fuori gli intrusi. Dice a Rufy che il paese è stato devastato, poi si offre di portarlo dai suoi amici. Quando lui dice di essere contento che [[sanji|Sanji]] e gli altri siano vivi, Wanda non risponde.',
+          en: 'A young rabbit mink is fighting a group of newcomers in the ruined country when Wanda rides in on a huge crocodile-like beast and tells her to stop: there is an intruder in the Whale Forest. The newcomers notice that Wanda is wearing [[nami|Nami]]’s clothes. Wanda and the rabbit mink ride off to the forest, where the Guardians are attacking [[monkey-d-luffy|Luffy]]. Wanda calms them and has the hidden ones pull back, explaining that their job is to keep intruders out. She tells Luffy that the country was laid waste, then offers to take him to his friends. When he says he is glad that [[sanji|Sanji]] and the others are alive, Wanda says nothing.',
         },
       },
     },
@@ -2109,7 +2112,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'La miccia', en: 'The fuse' },
         body: {
-          it: 'Dieci giorni prima, il gas velenoso si sta diradando dalla città quando degli stranieri camminano tra i mink a terra. Wanda, indebolita dal gas, li crede uomini di [[jack|Jack]] e si scaglia contro [[nami|Nami]]. Nami ha la meglio su di lei, e Wanda tira fuori un esplosivo acceso, pronta a farli saltare tutti in aria. Poi arriva di corsa una giovane mink che hanno salvato, e [[pedro|Pedro]] lo conferma: quegli stranieri non sono di Jack, e sono stati loro a dissolvere il gas. Wanda scoppia in lacrime. Gli stranieri si mettono al lavoro su una cura, e ogni mink avvelenato viene curato in tempo.',
+          it: 'Dieci giorni prima, il gas velenoso si sta diradando dalla città quando degli stranieri camminano tra i visoni a terra. Wanda, indebolita dal gas, li crede uomini di [[jack|Jack]] e si scaglia contro [[nami|Nami]]. Nami ha la meglio su di lei, e Wanda tira fuori un esplosivo acceso, pronta a farli saltare tutti in aria. Poi arriva di corsa una giovane visone che hanno salvato, e [[pedro|Pedro]] lo conferma: quegli stranieri non sono di Jack, e sono stati loro a dissolvere il gas. Wanda scoppia in lacrime. Gli stranieri si mettono al lavoro su una cura, e ogni visone avvelenato viene curato in tempo.',
           en: 'Ten days earlier, the poison gas is lifting from the city when strangers walk in among the fallen minks. Wanda, weak from the gas, thinks they are with [[jack|Jack]] and throws herself at [[nami|Nami]]. Nami overpowers her, and Wanda pulls out a lit explosive, ready to blow them all up. Then a young mink they saved comes running, and [[pedro|Pedro]] confirms it: these people are not Jack’s, and they are the ones who cleared the gas. Wanda bursts into tears. The strangers set to work on a cure, and every poisoned mink is treated in time.',
         },
       },
@@ -2120,7 +2123,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Fiducia in Rufy', en: 'Faith in Luffy' },
         body: {
-          it: 'Dopo che i Cappello di Paglia hanno lasciato Zo, il mink scimmia di guardia al cancello confessa a Wanda che [[carrot|Carrot]] si è imbarcata di nascosto sulla loro nave, e che lei lo ha corrotto perché stesse zitto. Wanda non è preoccupata: Carrot è con [[monkey-d-luffy|Rufy]] e la sua ciurma. Trova [[inuarashi|Cane-tempesta]] di vedetta e gli chiede di riposare, offrendosi di mettere delle guardie al suo posto. Il duca non smette di chiedersi come i Pirati delle Cento Bestie abbiano trovato Zo. Ora che la flotta di [[jack|Jack]] è affondata spera che abbiano perso la strada, ma teme che possano tornare.',
+          it: 'Dopo che i Cappello di Paglia hanno lasciato Zo, il visone scimmia di guardia al cancello confessa a Wanda che [[carrot|Carrot]] si è imbarcata di nascosto sulla loro nave, e che lei lo ha corrotto perché stesse zitto. Wanda non è preoccupata: Carrot è con [[monkey-d-luffy|Rufy]] e la sua ciurma. Trova [[inuarashi|Cane-tempesta]] di vedetta e gli chiede di riposare, offrendosi di mettere delle guardie al suo posto. Il duca non smette di chiedersi come i Pirati delle Cento Bestie abbiano trovato Zo. Ora che la flotta di [[jack|Jack]] è affondata spera che abbiano perso la strada, ma teme che possano tornare.',
           en: 'After the Straw Hats have left Zou, the monkey mink who keeps watch at the gate confesses to Wanda that [[carrot|Carrot]] slipped aboard their ship, and that she bribed him to keep quiet. Wanda is not worried: Carrot is with [[monkey-d-luffy|Luffy]] and his crew. She finds [[inuarashi|Inuarashi]] keeping watch and asks him to rest, offering to post guards instead. The duke cannot stop wondering how the Beasts Pirates found Zou at all. Now that [[jack|Jack]]’s fleet is sunk, he hopes they have lost the way, but he fears they may come back.',
         },
       },
@@ -2131,7 +2134,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Dietro a Carrot', en: 'After Carrot' },
         body: {
-          it: 'A Onigashima, sotto la luna piena, i mink combattono i Pirati delle Cento Bestie intorno al castello di [[kaido|Kaido]] e fermano i nemici che cercano di salire sul tetto. Poi [[carrot|Carrot]] corre via. Wanda non resta con gli altri: le va dietro. Carrot ha visto [[charlotte-perospero|Perospero]], e vuole vendicare [[pedro|Pedro]].',
+          it: 'A Onigashima, sotto la luna piena, i visoni combattono i Pirati delle Cento Bestie intorno al castello di [[kaido|Kaido]] e fermano i nemici che cercano di salire sul tetto. Poi [[carrot|Carrot]] corre via. Wanda non resta con gli altri: le va dietro. Carrot ha visto [[charlotte-perospero|Perospero]], e vuole vendicare [[pedro|Pedro]].',
           en: 'On Onigashima, under the full moon, the minks fight the Beasts Pirates around [[kaido|Kaido]]’s castle, holding back the enemies who try to reach the roof. Then [[carrot|Carrot]] runs off. Wanda does not stay with the others: she goes after her. Carrot has seen [[charlotte-perospero|Perospero]], and she means to avenge [[pedro|Pedro]].',
         },
       },
@@ -2166,7 +2169,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Oltre il cancello', en: 'Through the gate' },
         body: {
-          it: 'Diciassette giorni prima che i Cappello di Paglia arrivino a Zo, dei pirati sfondano il cancello del Ducato di Mokomo e irrompono in città dietro a un mammut. Il mammut è Jack, e i suoi uomini pretendono che i mink consegnino un ninja di Wano. I mink rispondono di non conoscere nessun ninja. Jack abbatte gli edifici a colpi di proboscide e manda avanti i suoi soldati. I mink, giovani e vecchi, li respingono con l’elettro. Quando i mink gli propongono di parlare con il duca, Jack rifiuta e manda all’attacco i Gifters.',
+          it: 'Diciassette giorni prima che i Cappello di Paglia arrivino a Zo, dei pirati sfondano il cancello del Ducato di Mokomo e irrompono in città dietro a un mammut. Il mammut è Jack, e i suoi uomini pretendono che i visoni consegnino un ninja di Wano. I visoni rispondono di non conoscere nessun ninja. Jack abbatte gli edifici a colpi di proboscide e manda avanti i suoi soldati. I visoni, giovani e vecchi, li respingono con l’elettro. Quando i visoni gli propongono di parlare con il duca, Jack rifiuta e manda all’attacco i Gifters.',
           en: 'Seventeen days before the Straw Hats reach Zou, pirates break down the gate of the Mokomo Dukedom and charge into the city behind a mammoth. The mammoth is Jack, and his men demand that the minks hand over a ninja from Wano. The minks answer that they know no such ninja. Jack smashes buildings with his trunk and sends his soldiers in. The minks, young and old, drive them back with electro. When the minks suggest that he talk to the duke, Jack refuses and sends in the Gifters.',
         },
       },
@@ -2177,7 +2180,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Cinque giorni', en: 'Five days' },
         body: {
-          it: 'Il duca [[inuarashi|Cane-tempesta]] getta a terra la spada e offre a Jack di perquisire l’intera isola, purché l’attacco finisca. Jack invece lo colpisce con la proboscide: smetterà quando il ninja sarà davanti a lui, e gli piace distruggere. Alle sei di sera arriva con i suoi uomini il duca che regna sulla notte, che rovescia il mammut sulla schiena, e Jack torna uomo per continuare a combattere. Per cinque giorni e cinque notti le truppe dei due duchi si danno il cambio contro di lui. I mink prendono il sopravvento, ma nessuno riesce ad abbattere Jack. Il quinto giorno lui libera un gas velenoso, e i mink crollano. I suoi uomini uccidono i guerrieri chiedendo del ninja, e Jack fa crocifiggere e torturare i più forti. Il giorno dopo lascia Zo per andare a salvare [[donquixote-doflamingo|Do Flamingo]].',
+          it: 'Il duca [[inuarashi|Cane-tempesta]] getta a terra la spada e offre a Jack di perquisire l’intera isola, purché l’attacco finisca. Jack invece lo colpisce con la proboscide: smetterà quando il ninja sarà davanti a lui, e gli piace distruggere. Alle sei di sera arriva con i suoi uomini il duca che regna sulla notte, che rovescia il mammut sulla schiena, e Jack torna uomo per continuare a combattere. Per cinque giorni e cinque notti le truppe dei due duchi si danno il cambio contro di lui. I visoni prendono il sopravvento, ma nessuno riesce ad abbattere Jack. Il quinto giorno lui libera un gas velenoso, e i visoni crollano. I suoi uomini uccidono i guerrieri chiedendo del ninja, e Jack fa crocifiggere e torturare i più forti. Il giorno dopo lascia Zo per andare a salvare [[donquixote-doflamingo|Do Flamingo]].',
           en: 'Duke [[inuarashi|Inuarashi]] throws down his sword and offers to let Jack search the whole island, if only the attack stops. Jack swings his trunk at him instead: he will stop when the ninja stands in front of him, and he likes destroying things. At six in the evening the duke who rules the night takes over with his men and flips the mammoth onto its back, and Jack turns back into a man to fight on. For five days and nights the two dukes’ forces take turns against him. The minks gain the upper hand, but nobody brings Jack down. On the fifth day he releases a poison gas, and the minks fall. His men kill warriors while asking about the ninja, and Jack has the strongest crucified and tortured. The next day he leaves Zou to rescue [[donquixote-doflamingo|Doflamingo]].',
         },
       },
@@ -2210,7 +2213,7 @@ export const wholeCakeChronicles = {
       value: {
         title: { it: 'Interviene Kaido', en: 'Kaido steps in' },
         body: {
-          it: 'Jack guida un plotone sul tetto del castello di [[kaido|Kaido]], a Onigashima, per dare man forte al suo capitano contro i samurai. C’è la luna piena, e i mink che li aspettano lassù assumono la forma Sulong. Lo scontro tra i mink e gli uomini di Jack è feroce, e nella forma di mammut Jack travolge i mink che lo attaccano. Poi anche [[inuarashi|Cane-tempesta]] e [[nekomamushi|Gatto-vipera]] si trasformano, lo affrontano insieme e lo battono. Prima che possano fargli di peggio, interviene Kaido, che lo manda a farsi curare le ferite.',
+          it: 'Jack guida un plotone sul tetto del castello di [[kaido|Kaido]], a Onigashima, per dare man forte al suo capitano contro i samurai. C’è la luna piena, e i visoni che li aspettano lassù assumono la forma Sulong. Lo scontro tra i visoni e gli uomini di Jack è feroce, e nella forma di mammut Jack travolge i visoni che lo attaccano. Poi anche [[inuarashi|Cane-tempesta]] e [[nekomamushi|Gatto-vipera]] si trasformano, lo affrontano insieme e lo battono. Prima che possano fargli di peggio, interviene Kaido, che lo manda a farsi curare le ferite.',
           en: 'Jack leads a platoon up to the roof of [[kaido|Kaido]]’s castle on Onigashima to back up his captain against the samurai. The full moon is out, and the minks waiting there change into their Sulong forms. The fight between the minks and Jack’s men is fierce, and in his mammoth form Jack overpowers the minks who come at him. Then [[inuarashi|Inuarashi]] and [[nekomamushi|Nekomamushi]] change too, take him on together and beat him. Before they can do worse, Kaido steps in and sends Jack off to have his wounds treated.',
         },
       },
@@ -2237,7 +2240,7 @@ export const wholeCakeChronicles = {
           en: 'Not what they pictured',
         },
         body: {
-          it: '[[inuarashi|Cane-tempesta]] e [[nekomamushi|Gatto-vipera]] guidano i loro ospiti su per l’Albero Balena fino a una porta nascosta sul retro. [[monkey-d-luffy|Rufy]], [[tony-tony-chopper|Chopper]], [[usopp|Usop]] e [[franky|Franky]] non vedono l’ora di conoscere un vero ninja. Nella grotta, incatenato a una grande pietra rossa, c’è un uomo in lacrime. Perché, chiede, i mink che gli portano da mangiare sono tutti feriti? I pirati lo fissano. È tarchiato, per niente simile al ninja che si erano immaginati.',
+          it: '[[inuarashi|Cane-tempesta]] e [[nekomamushi|Gatto-vipera]] guidano i loro ospiti su per l’Albero Balena fino a una porta nascosta sul retro. [[monkey-d-luffy|Rufy]], [[tony-tony-chopper|Chopper]], [[usopp|Usop]] e [[franky|Franky]] non vedono l’ora di conoscere un vero ninja. Nella grotta, incatenato a una grande pietra rossa, c’è un uomo in lacrime. Perché, chiede, i visoni che gli portano da mangiare sono tutti feriti? I pirati lo fissano. È tarchiato, per niente simile al ninja che si erano immaginati.',
           en: '[[inuarashi|Inuarashi]] and [[nekomamushi|Nekomamushi]] lead their guests up the Whale Tree to a door hidden at its back. [[monkey-d-luffy|Luffy]], [[tony-tony-chopper|Chopper]], [[usopp|Usopp]] and [[franky|Franky]] can hardly wait to meet a real ninja. In the cave below, chained to a great red stone, is a man in tears. Why, he asks, are the minks who bring him food all hurt? The pirates stare at him. He is stocky, nothing like the ninja they had pictured.',
         },
       },

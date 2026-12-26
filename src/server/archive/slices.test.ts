@@ -279,7 +279,7 @@ describe('the slice of the archive a page is given', () => {
     expect(next.revealedAtChapter).toBe(ONE_PIECE_BOOKMARK.demoLastChapter + 1)
   })
 
-  it('puts a reader at the first episode in the arc, not the saga', () => {
+  it('puts a reader at the first episode in Romance Dawn', () => {
     const home = homePage(ep(1), 'en')
 
     expect(home.saga.id).toBe('romance-dawn')
@@ -332,12 +332,13 @@ describe('the slice of the archive a page is given', () => {
   it('sends no fact or story of an unanchored record before its chapter', () => {
     // Its entries open by the table hundreds of chapters before it does, so
     // its own covered page is the one place they could still be read.
-    // The sweep reads character pages, so every unanchored record must be one.
-    expect(UNANCHORED.map((record) => record.kind)).toStrictEqual(
-      UNANCHORED.map(() => 'character'),
-    )
+    // The sweep reads character pages. A faction files no fact or story, so it
+    // has none to send early; any other kind would need a sweep of its own.
+    const people = UNANCHORED.filter(({ kind }) => kind === 'character')
+    const factions = UNANCHORED.filter(({ kind }) => kind === 'faction')
+    expect(people.length + factions.length).toBe(UNANCHORED.length)
 
-    const sent = UNANCHORED.flatMap((record) => sentEarly(record))
+    const sent = people.flatMap((record) => sentEarly(record))
 
     expect(sent).toStrictEqual([])
   })

@@ -864,14 +864,27 @@ const BOOKS_ONLY = [
   'osney-kettleblack',
 ]
 
+/**
+ * Steps another group’s table pins: Jaime’s show side from "The Broken Man"
+ * (57) and his book side are the Riverlands group’s (#1970,
+ * thronesSeason6RiverlandsRelationships.test.ts).
+ */
+const PINNED_ELSEWHERE: Record<string, string[]> = {
+  'jaime-lannister': ['episode 57', 'episode 58', 'episode 60', 'chapter 320'],
+}
+
 describe('Game of Thrones sixth-stage King’s Landing pin table', () => {
   it.each([...new Set(PINS.map(({ owner }) => owner))])(
     'lists a row for every stage-6 entry of %s',
     (owner) => {
+      const elsewhere = PINNED_ELSEWHERE[owner] ?? []
+
       expect(
         pinnedSteps(PINS, owner).toSorted((a, b) => a.localeCompare(b)),
       ).toStrictEqual(
-        stageSixSteps(owner).toSorted((a, b) => a.localeCompare(b)),
+        stageSixSteps(owner)
+          .filter((step) => !elsewhere.includes(step))
+          .toSorted((a, b) => a.localeCompare(b)),
       )
     },
   )

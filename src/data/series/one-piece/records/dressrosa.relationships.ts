@@ -42,6 +42,15 @@ const retained = {
       it: 'Koala e Hack si scambiano informazioni durante l’operazione a Dressrosa.',
     },
   },
+  // Before Sabo says whom Hack works for, 679/744.
+  koalaHackEarly: {
+    character: 'hack',
+    type: { en: 'Colleague', it: 'Collega' },
+    summary: {
+      en: 'Koala and Hack exchange information during the operation in Dressrosa.',
+      it: 'Koala e Hack si scambiano informazioni durante l’operazione a Dressrosa.',
+    },
+  },
   koalaRobin: {
     character: 'nico-robin',
     type: { en: 'Friend', it: 'Amica' },
@@ -84,10 +93,10 @@ const retained = {
   },
   kinMomoClaim: {
     character: 'momonosuke',
-    type: { en: 'Claimed son', it: 'Figlio dichiarato' },
+    type: { en: 'Son', it: 'Figlio' },
     summary: {
-      en: 'Kin’emon presents Momonosuke as his son and refuses to leave without him.',
-      it: 'Kin’emon presenta Momonosuke come suo figlio e si rifiuta di partire senza di lui.',
+      en: 'Kin’emon has come for his son Momonosuke and refuses to leave without him.',
+      it: 'Kin’emon è venuto a riprendere suo figlio Momonosuke e si rifiuta di partire senza di lui.',
     },
   },
   kinKanjuro: {
@@ -112,6 +121,14 @@ const retained = {
     summary: {
       en: 'Kin’emon asks Luffy to help defeat Kaido and free Wano.',
       it: 'Kin’emon chiede a Rufy di aiutarlo a sconfiggere Kaido e liberare Wano.',
+    },
+  },
+  kinLuffyFormer: {
+    character: 'monkey-d-luffy',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Kin’emon asked Luffy to help defeat Kaido and free Wano.',
+      it: 'Kin’emon ha chiesto a Rufy di aiutarlo a sconfiggere Kaido e liberare Wano.',
     },
   },
   kinTsuru: {
@@ -205,6 +222,14 @@ const retained = {
       it: 'Caesar svolge le sue ricerche sotto la protezione di Do Flamingo.',
     },
   },
+  caesarDoffyFormer: {
+    character: 'donquixote-doflamingo',
+    type: { en: 'Former employer', it: 'Ex datore di lavoro' },
+    summary: {
+      en: 'Caesar ran his research under Doflamingo’s protection.',
+      it: 'Caesar svolgeva le sue ricerche sotto la protezione di Do Flamingo.',
+    },
+  },
   caesarLaw: {
     character: 'trafalgar-law',
     type: { en: 'Hostile guest', it: 'Ospite ostile' },
@@ -219,6 +244,14 @@ const retained = {
     summary: {
       en: 'Caesar entrusts Law’s heart to Vergo to keep him under control.',
       it: 'Caesar affida a Vergo il cuore di Law per tenerlo sotto controllo.',
+    },
+  },
+  caesarVergoFormer: {
+    character: 'vergo',
+    type: { en: 'Accomplice', it: 'Complice' },
+    summary: {
+      en: 'Caesar entrusted Law’s heart to Vergo to keep him under control.',
+      it: 'Caesar ha affidato a Vergo il cuore di Law per tenerlo sotto controllo.',
     },
   },
   caesarLuffy: {
@@ -347,12 +380,28 @@ const retained = {
       it: 'Vergo si infiltra nella Marina mentre serve in segreto Do Flamingo.',
     },
   },
+  vergoDoffyFormer: {
+    character: 'donquixote-doflamingo',
+    type: { en: 'Captain he served', it: 'Capitano che serviva' },
+    summary: {
+      en: 'Vergo infiltrated the Marines while secretly serving Doflamingo.',
+      it: 'Vergo si era infiltrato nella Marina mentre serviva in segreto Do Flamingo.',
+    },
+  },
   vergoCaesar: {
     character: 'caesar-clown',
     type: { en: 'Accomplice', it: 'Complice' },
     summary: {
       en: 'Vergo helps Caesar conceal the kidnapping of children.',
       it: 'Vergo aiuta Caesar a nascondere i rapimenti dei bambini.',
+    },
+  },
+  vergoCaesarFormer: {
+    character: 'caesar-clown',
+    type: { en: 'Accomplice', it: 'Complice' },
+    summary: {
+      en: 'Vergo helped Caesar conceal the kidnapping of children.',
+      it: 'Vergo ha aiutato Caesar a nascondere i rapimenti dei bambini.',
     },
   },
   vergoSmoker: {
@@ -387,12 +436,28 @@ const retained = {
       it: 'Baby 5 attacca Do Flamingo ma continua ad accettare i suoi ordini.',
     },
   },
+  babyDoffyFormer: {
+    character: 'donquixote-doflamingo',
+    type: { en: 'Former captain', it: 'Ex capitano' },
+    summary: {
+      en: 'Baby 5 attacked Doflamingo but went on accepting his orders.',
+      it: 'Baby 5 ha attaccato Do Flamingo ma ha continuato ad accettare i suoi ordini.',
+    },
+  },
   babyBuffalo: {
     character: 'buffalo',
     type: { en: 'Mission partner', it: 'Compagno di missione' },
     summary: {
       en: 'Baby 5 travels and fights alongside Buffalo on Punk Hazard.',
       it: 'Baby 5 viaggia e combatte con Buffalo a Punk Hazard.',
+    },
+  },
+  babyBuffaloFormer: {
+    character: 'buffalo',
+    type: { en: 'Former mission partner', it: 'Ex compagno di missione' },
+    summary: {
+      en: 'Baby 5 travelled and fought alongside Buffalo on Punk Hazard.',
+      it: 'Baby 5 ha viaggiato e combattuto con Buffalo a Punk Hazard.',
     },
   },
   buffaloBaby: {
@@ -403,12 +468,28 @@ const retained = {
       it: 'Buffalo porta Baby 5 a Punk Hazard e combatte al suo fianco.',
     },
   },
+  buffaloBabyFormer: {
+    character: 'baby-5',
+    type: { en: 'Former mission partner', it: 'Ex compagna di missione' },
+    summary: {
+      en: 'Buffalo carried Baby 5 to Punk Hazard and fought alongside her.',
+      it: 'Buffalo ha portato Baby 5 a Punk Hazard e ha combattuto al suo fianco.',
+    },
+  },
   buffaloDoffy: {
     character: 'donquixote-doflamingo',
     type: { en: 'Captain', it: 'Capitano' },
     summary: {
       en: 'Buffalo goes to Punk Hazard on Doflamingo’s orders.',
       it: 'Buffalo va a Punk Hazard su ordine di Do Flamingo.',
+    },
+  },
+  buffaloDoffyFormer: {
+    character: 'donquixote-doflamingo',
+    type: { en: 'Former captain', it: 'Ex capitano' },
+    summary: {
+      en: 'Buffalo went to Punk Hazard on Doflamingo’s orders.',
+      it: 'Buffalo è andato a Punk Hazard su ordine di Do Flamingo.',
     },
   },
   babySai: {
@@ -421,10 +502,13 @@ const retained = {
   },
   babyLao: {
     character: 'lao-g',
-    type: { en: 'Exploitative crewmate', it: 'Compagno che la sfrutta' },
+    type: {
+      en: 'Former crewmate who exploited her',
+      it: 'Ex compagno che la sfruttava',
+    },
     summary: {
-      en: 'Lao G treats Baby 5’s willingness to obey as something useful to the crew.',
-      it: 'Lao G considera la disponibilità di Baby 5 a obbedire una comodità per la ciurma.',
+      en: 'Lao G treated Baby 5’s willingness to obey as something useful to the crew.',
+      it: 'Lao G considerava la disponibilità di Baby 5 a obbedire una comodità per la ciurma.',
     },
   },
   babySaiHusband: {
@@ -476,7 +560,7 @@ const retained = {
     },
   },
   rebeccaViola: {
-    character: 'viola',
+    character: 'violet',
     type: { en: 'Aunt', it: 'Zia' },
     summary: {
       en: 'Viola is Rebecca’s aunt and has watched over her during Doflamingo’s rule.',
@@ -524,6 +608,17 @@ const retained = {
     summary: {
       en: 'Issho cooperates with Doflamingo while prioritising the safety of Dressrosa’s people.',
       it: 'Issho collabora con Do Flamingo dando la precedenza alla sicurezza degli abitanti di Dressrosa.',
+    },
+  },
+  isshoDoffyFormer: {
+    character: 'donquixote-doflamingo',
+    type: {
+      en: 'Warlord he distrusted',
+      it: 'Membro della Flotta dei Sette di cui diffidava',
+    },
+    summary: {
+      en: 'Issho cooperated with Doflamingo while prioritising the safety of Dressrosa’s people.',
+      it: 'Issho ha collaborato con Do Flamingo dando la precedenza alla sicurezza degli abitanti di Dressrosa.',
     },
   },
   isshoRiku: {
@@ -637,7 +732,7 @@ const retained = {
     },
   },
   rikuViola: {
-    character: 'viola',
+    character: 'violet',
     type: { en: 'Daughter', it: 'Figlia' },
     summary: {
       en: 'Viola agrees to serve Doflamingo to save Riku’s life.',
@@ -714,6 +809,14 @@ const retained = {
       it: 'Trebol protegge Sugar perché il suo potere sostiene il controllo della famiglia su Dressrosa.',
     },
   },
+  trebolSugarFormer: {
+    character: 'sugar',
+    type: { en: 'Person he guarded', it: 'Persona che proteggeva' },
+    summary: {
+      en: 'Trebol guarded Sugar because her power sustained the family’s control over Dressrosa.',
+      it: 'Trebol proteggeva Sugar perché il suo potere sosteneva il controllo della famiglia su Dressrosa.',
+    },
+  },
   trebolUsopp: {
     character: 'usopp',
     type: { en: 'Opponent', it: 'Avversario' },
@@ -731,6 +834,14 @@ const retained = {
     summary: {
       en: 'Trebol gives the young Doflamingo a Devil Fruit and a pistol to pursue his ambitions.',
       it: 'Trebol dà al giovane Do Flamingo un Frutto del Diavolo e una pistola per realizzare le sue ambizioni.',
+    },
+  },
+  trebolDoffyFormer: {
+    character: 'donquixote-doflamingo',
+    type: { en: 'Former captain', it: 'Ex capitano' },
+    summary: {
+      en: 'Trebol gave the young Doflamingo a Devil Fruit and a pistol to pursue his ambitions.',
+      it: 'Trebol ha dato al giovane Do Flamingo un Frutto del Diavolo e una pistola per realizzare le sue ambizioni.',
     },
   },
   trebolLaw: {
@@ -837,7 +948,7 @@ const retained = {
     type: { en: 'Grandfather and predecessor', it: 'Nonno e predecessore' },
     summary: {
       en: 'Chinjao recognises Sai’s strength and entrusts the Happo Navy to him.',
-      it: 'Chinjao riconosce la forza di Sai e gli affida la Flotta Happo.',
+      it: 'Chinjao riconosce la forza di Sai e gli affida il Naviglio degli Otto Tesori.',
     },
   },
   saiLao: {
@@ -853,7 +964,7 @@ const retained = {
     type: { en: 'Captain he follows', it: 'Capitano che segue' },
     summary: {
       en: 'Sai pledges the Happo Navy to Luffy as part of the Straw Hat Grand Fleet.',
-      it: 'Sai mette la Flotta Happo al seguito di Rufy nella Grande Flotta di Cappello di Paglia.',
+      it: 'Sai mette il Naviglio degli Otto Tesori al seguito di Rufy nella Grande Flotta di Cappello di Paglia.',
     },
   },
   saiBabyWife: {
@@ -925,7 +1036,7 @@ const retained = {
     type: { en: 'Grandson and successor', it: 'Nipote e successore' },
     summary: {
       en: 'Chinjao celebrates Sai surpassing him and hands over leadership of the Happo Navy.',
-      it: 'Chinjao festeggia Sai che lo supera e gli affida il comando della Flotta Happo.',
+      it: 'Chinjao festeggia Sai che lo supera e gli affida il comando del Naviglio degli Otto Tesori.',
     },
   },
   chinjaoLao: {
@@ -1091,6 +1202,14 @@ const retained = {
       it: 'Hajrudin stringe amicizia con Lord da bambino e in seguito ne fa il navigatore della propria ciurma.',
     },
   },
+  hajLokiFreed: {
+    character: 'loki',
+    type: { en: 'Half-brother he frees', it: 'Fratellastro che libera' },
+    summary: {
+      en: 'Once he knows how their father died, Hajrudin undoes Loki’s last cuff and asks him to fight for Elbaph with him.',
+      it: 'Quando scopre com’è morto il loro padre, Hajrudin toglie a Loki l’ultima manetta e gli chiede di combattere con lui per Erbaf.',
+    },
+  },
   hajLokiHostile: {
     character: 'loki',
     type: {
@@ -1161,6 +1280,15 @@ const retained = {
       it: 'Hack conosce Jinbe e condivide il suo desiderio di amicizia tra umani e uomini-pesce.',
     },
   },
+  // Before Sabo says whom they both work for, 679/744.
+  hackKoalaEarly: {
+    character: 'koala',
+    type: { en: 'Colleague', it: 'Collega' },
+    summary: {
+      en: 'Hack tries to report to Koala after his defeat in the tournament.',
+      it: 'Hack cerca di fare rapporto a Koala dopo la sconfitta nel torneo.',
+    },
+  },
   hackKoala: {
     character: 'koala',
     type: { en: 'Revolutionary colleague', it: 'Compagna rivoluzionaria' },
@@ -1189,8 +1317,8 @@ const retained = {
     character: 'sanji',
     type: { en: 'Ally', it: 'Alleato' },
     summary: {
-      en: 'Viola reads Sanji’s intentions and decides to help him instead of handing him over.',
-      it: 'Viola legge le intenzioni di Sanji e decide di aiutarlo invece di consegnarlo.',
+      en: 'Violet reads Sanji’s intentions and decides to help him instead of handing him over.',
+      it: 'Violet legge le intenzioni di Sanji e decide di aiutarlo invece di consegnarlo.',
     },
   },
   violaRiku: {
@@ -1241,12 +1369,28 @@ const retained = {
       it: 'Sugar usa il proprio potere per sostenere il governo di Do Flamingo su Dressrosa.',
     },
   },
+  sugarDoffyFormer: {
+    character: 'donquixote-doflamingo',
+    type: { en: 'Former captain', it: 'Ex capitano' },
+    summary: {
+      en: 'Sugar used her power to sustain Doflamingo’s rule over Dressrosa.',
+      it: 'Sugar usava il proprio potere per sostenere il governo di Do Flamingo su Dressrosa.',
+    },
+  },
   sugarTrebol: {
     character: 'trebol',
     type: { en: 'Bodyguard', it: 'Guardia del corpo' },
     summary: {
       en: 'Trebol protects Sugar because the crew depends on her power.',
       it: 'Trebol protegge Sugar perché la ciurma dipende dal suo potere.',
+    },
+  },
+  sugarTrebolFormer: {
+    character: 'trebol',
+    type: { en: 'Former bodyguard', it: 'Ex guardia del corpo' },
+    summary: {
+      en: 'Trebol protected Sugar because the crew depended on her power.',
+      it: 'Trebol proteggeva Sugar perché la ciurma dipendeva dal suo potere.',
     },
   },
   sugarUsopp: {
@@ -1271,6 +1415,14 @@ const retained = {
     summary: {
       en: 'Doflamingo trusts Diamante to guard the tournament’s prize.',
       it: 'Do Flamingo affida a Diamante la custodia del premio del torneo.',
+    },
+  },
+  diamDoffyFormer: {
+    character: 'donquixote-doflamingo',
+    type: { en: 'Former captain', it: 'Ex capitano' },
+    summary: {
+      en: 'Doflamingo trusted Diamante to guard the tournament’s prize.',
+      it: 'Do Flamingo ha affidato a Diamante la custodia del premio del torneo.',
     },
   },
   diamRebecca: {
@@ -1305,6 +1457,14 @@ const retained = {
       it: 'Pica serve Do Flamingo come uno dei suoi ufficiali supremi.',
     },
   },
+  picaDoffyFormer: {
+    character: 'donquixote-doflamingo',
+    type: { en: 'Former captain', it: 'Ex capitano' },
+    summary: {
+      en: 'Pica served Doflamingo as one of his elite officers.',
+      it: 'Pica serviva Do Flamingo come uno dei suoi ufficiali supremi.',
+    },
+  },
   picaZoro: {
     character: 'roronoa-zoro',
     type: { en: 'Opponent', it: 'Avversario' },
@@ -1337,6 +1497,14 @@ const retained = {
       it: 'Senor Pink serve Do Flamingo come ufficiale della sua ciurma.',
     },
   },
+  pinkDoffyFormer: {
+    character: 'donquixote-doflamingo',
+    type: { en: 'Former captain', it: 'Ex capitano' },
+    summary: {
+      en: 'Señor Pink served Doflamingo as an officer of his crew.',
+      it: 'Senor Pink serviva Do Flamingo come ufficiale della sua ciurma.',
+    },
+  },
   pinkFranky: {
     character: 'franky',
     type: { en: 'Respected opponent', it: 'Avversario rispettato' },
@@ -1351,6 +1519,14 @@ const retained = {
     summary: {
       en: 'Dellinger fights for Doflamingo’s crew.',
       it: 'Dellinger combatte per la ciurma di Do Flamingo.',
+    },
+  },
+  dellDoffyFormer: {
+    character: 'donquixote-doflamingo',
+    type: { en: 'Former captain', it: 'Ex capitano' },
+    summary: {
+      en: 'Dellinger fought for Doflamingo’s crew.',
+      it: 'Dellinger combatteva per la ciurma di Do Flamingo.',
     },
   },
   dellBellamy: {
@@ -1393,12 +1569,23 @@ const retained = {
       it: 'Lao G considera le decisioni di Do Flamingo ordini che la famiglia deve seguire.',
     },
   },
+  laoDoffyFormer: {
+    character: 'donquixote-doflamingo',
+    type: { en: 'Former captain', it: 'Ex capitano' },
+    summary: {
+      en: 'Lao G treated Doflamingo’s decisions as orders the family had to follow.',
+      it: 'Lao G considerava le decisioni di Do Flamingo ordini che la famiglia doveva seguire.',
+    },
+  },
   laoBaby: {
     character: 'baby-5',
-    type: { en: 'Crewmate he exploits', it: 'Compagna che sfrutta' },
+    type: {
+      en: 'Former crewmate he exploited',
+      it: 'Ex compagna che sfruttava',
+    },
     summary: {
-      en: 'Lao G values Baby 5 because she obeys whatever the crew asks of her.',
-      it: 'Lao G apprezza Baby 5 perché obbedisce a qualunque richiesta della ciurma.',
+      en: 'Lao G valued Baby 5 because she obeyed whatever the crew asked of her.',
+      it: 'Lao G apprezzava Baby 5 perché obbediva a qualunque richiesta della ciurma.',
     },
   },
   laoChinjao: {
@@ -1425,6 +1612,14 @@ const retained = {
       it: 'Machvise combatte per la ciurma di Do Flamingo.',
     },
   },
+  machDoffyFormer: {
+    character: 'donquixote-doflamingo',
+    type: { en: 'Former captain', it: 'Ex capitano' },
+    summary: {
+      en: 'Machvise fought for Doflamingo’s crew.',
+      it: 'Machvise combatteva per la ciurma di Do Flamingo.',
+    },
+  },
   machHaj: {
     character: 'hajrudin',
     type: { en: 'Opponent who defeats him', it: 'Avversario che lo sconfigge' },
@@ -1439,6 +1634,14 @@ const retained = {
     summary: {
       en: 'Jora serves Doflamingo and asks him not to give in when she is taken hostage.',
       it: 'Jora serve Do Flamingo e gli chiede di non cedere quando viene presa in ostaggio.',
+    },
+  },
+  joraDoffyFormer: {
+    character: 'donquixote-doflamingo',
+    type: { en: 'Former captain', it: 'Ex capitano' },
+    summary: {
+      en: 'Jora served Doflamingo and asked him not to give in when she was taken hostage.',
+      it: 'Jora serviva Do Flamingo e gli ha chiesto di non cedere quando è stata presa in ostaggio.',
     },
   },
   joraBrook: {
@@ -1500,12 +1703,20 @@ const retained = {
       it: 'Gladius serve Do Flamingo e si infuria quando qualcuno lo tradisce.',
     },
   },
+  glaDoffyFormer: {
+    character: 'donquixote-doflamingo',
+    type: { en: 'Former captain', it: 'Ex capitano' },
+    summary: {
+      en: 'Gladius served Doflamingo and was furious when someone betrayed him.',
+      it: 'Gladius serviva Do Flamingo e si infuriava quando qualcuno lo tradiva.',
+    },
+  },
   glaViola: {
-    character: 'viola',
+    character: 'violet',
     type: { en: 'Defector he pursues', it: 'Disertrice che vuole punire' },
     summary: {
-      en: 'Gladius wants to punish Viola for turning against the crew.',
-      it: 'Gladius vuole punire Viola per essersi rivoltata contro la ciurma.',
+      en: 'Gladius wants to punish Violet for turning against the crew.',
+      it: 'Gladius vuole punire Violet per essersi rivoltata contro la ciurma.',
     },
   },
   glaBarto: {
@@ -1608,7 +1819,7 @@ const retained = {
     },
   },
   kyrosViola: {
-    character: 'viola',
+    character: 'violet',
     type: { en: 'Sister-in-law', it: 'Cognata' },
     summary: {
       en: 'Viola is the younger sister of Kyros’s wife and recognises his kindness.',
@@ -1657,10 +1868,10 @@ const retained = {
   },
   momoKinClaim: {
     character: 'kinemon',
-    type: { en: 'Claimed father', it: 'Padre dichiarato' },
+    type: { en: 'Father', it: 'Padre' },
     summary: {
-      en: 'Momonosuke calls Kin’emon his father when they are reunited on Punk Hazard.',
-      it: 'Momonosuke chiama Kin’emon suo padre quando si ritrovano a Punk Hazard.',
+      en: 'Momonosuke is reunited with his father Kin’emon on Punk Hazard.',
+      it: 'Momonosuke ritrova suo padre Kin’emon a Punk Hazard.',
     },
   },
   momoKin: {
@@ -1677,6 +1888,14 @@ const retained = {
     summary: {
       en: 'Momonosuke asks Luffy to help him defeat Kaido and avenge his family.',
       it: 'Momonosuke chiede a Rufy di aiutarlo a sconfiggere Kaido e vendicare la sua famiglia.',
+    },
+  },
+  momoLuffyAllyFormer: {
+    character: 'monkey-d-luffy',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Momonosuke asked Luffy to help him defeat Kaido and avenge his family.',
+      it: 'Momonosuke ha chiesto a Rufy di aiutarlo a sconfiggere Kaido e vendicare la sua famiglia.',
     },
   },
   momoKaido: {
@@ -1867,12 +2086,13 @@ const retained = {
       it: 'Sengoku accoglie Rosinante da bambino e arriva a considerarlo un figlio.',
     },
   },
+  // It opens after the arrest, 735/792, so the tie is already over.
   kaidoDoffy: {
     character: 'donquixote-doflamingo',
-    type: { en: 'Supplier', it: 'Fornitore' },
+    type: { en: 'Former supplier', it: 'Ex fornitore' },
     summary: {
-      en: 'Kaido relies on Doflamingo for the artificial fruits used to strengthen his army.',
-      it: 'Kaido si affida a Do Flamingo per i frutti artificiali con cui rafforza il proprio esercito.',
+      en: 'Kaido relied on Doflamingo for the artificial fruits used to strengthen his army.',
+      it: 'Kaido si affidava a Do Flamingo per i frutti artificiali con cui rafforzava il proprio esercito.',
     },
   },
   kaidoLuffy: {
@@ -2226,7 +2446,7 @@ const retained = {
     },
   },
   tankViola: {
-    character: 'viola',
+    character: 'violet',
     type: { en: 'Princess he protects', it: 'Principessa che protegge' },
     summary: {
       en: 'Tank has watched over Viola during the years after her father’s overthrow.',
@@ -2250,7 +2470,7 @@ const retained = {
     },
   },
   wiccaViola: {
-    character: 'viola',
+    character: 'violet',
     type: { en: 'Ally she trusts', it: 'Alleata di cui si fida' },
     summary: {
       en: 'Viola has watched over Wicca with her power, and thanks her for believing in her father.',
@@ -2306,7 +2526,7 @@ const retained = {
     },
   },
   scarViola: {
-    character: 'viola',
+    character: 'violet',
     type: { en: 'Younger sister', it: 'Sorella minore' },
     summary: {
       en: 'Viola visits Scarlett’s new family from time to time.',
@@ -2418,6 +2638,17 @@ export const dressrosaRelationships = {
     {
       episode: 678,
       chapter: 743,
+      value: [
+        retained.koalaSabo,
+        retained.koalaHackEarly,
+        retained.koalaTiger,
+        retained.koalaHachi,
+        retained.koalaArlong,
+      ],
+    },
+    {
+      episode: 679,
+      chapter: 744,
       value: [
         retained.koalaSabo,
         retained.koalaHack,
@@ -2543,6 +2774,17 @@ export const dressrosaRelationships = {
         retained.kinKanjuroDefeated,
       ],
     },
+    {
+      episode: 1083,
+      chapter: 1056,
+      value: [
+        retained.kinMomo,
+        retained.kinOden,
+        retained.kinTsuru,
+        retained.kinLuffyFormer,
+        retained.kinKanjuroDefeated,
+      ],
+    },
   ],
   'brownbeard': [
     {
@@ -2602,13 +2844,35 @@ export const dressrosaRelationships = {
       ],
     },
     {
+      episode: 624,
+      chapter: 698,
+      value: [
+        retained.caesarLuffy,
+        retained.caesarLaw,
+        retained.caesarDoffy,
+        retained.caesarMonetVictim,
+        retained.caesarVergoFormer,
+      ],
+    },
+    {
+      episode: 735,
+      chapter: 792,
+      value: [
+        retained.caesarLuffy,
+        retained.caesarLaw,
+        retained.caesarDoffyFormer,
+        retained.caesarMonetVictim,
+        retained.caesarVergoFormer,
+      ],
+    },
+    {
       episode: 795,
       chapter: 834,
       value: [
         retained.caesarBigMom,
         retained.caesarLuffy,
         retained.caesarLaw,
-        retained.caesarDoffy,
+        retained.caesarDoffyFormer,
       ],
     },
     {
@@ -2714,14 +2978,24 @@ export const dressrosaRelationships = {
       ],
     },
     {
+      episode: 624,
+      chapter: 698,
+      value: [
+        retained.vergoDoffyFormer,
+        retained.vergoLawDefeat,
+        retained.vergoSmoker,
+        retained.vergoCaesarFormer,
+      ],
+    },
+    {
       episode: 705,
       chapter: 768,
       value: [
-        retained.vergoDoffy,
+        retained.vergoDoffyFormer,
         retained.vergoLawDefeat,
         retained.vergoRosi,
         retained.vergoSmoker,
-        retained.vergoCaesar,
+        retained.vergoCaesarFormer,
       ],
     },
   ],
@@ -2788,6 +3062,17 @@ export const dressrosaRelationships = {
       ],
     },
     {
+      episode: 1083,
+      chapter: 1056,
+      value: [
+        retained.momoKin,
+        retained.momoLuffyAllyFormer,
+        retained.momoOden,
+        retained.momoHiyoriReunion,
+        retained.momoYamato,
+      ],
+    },
+    {
       episode: 1085,
       chapter: 1057,
       value: [
@@ -2813,9 +3098,9 @@ export const dressrosaRelationships = {
       chapter: 771,
       value: [
         retained.babySai,
-        retained.babyBuffalo,
+        retained.babyBuffaloFormer,
         retained.babyLao,
-        retained.babyDoffy,
+        retained.babyDoffyFormer,
       ],
     },
     {
@@ -2824,9 +3109,9 @@ export const dressrosaRelationships = {
       source: 'chapter',
       value: [
         retained.babySaiHusband,
-        retained.babyBuffalo,
+        retained.babyBuffaloFormer,
         retained.babyLao,
-        retained.babyDoffy,
+        retained.babyDoffyFormer,
       ],
     },
   ],
@@ -2835,6 +3120,16 @@ export const dressrosaRelationships = {
       episode: 618,
       chapter: 692,
       value: [retained.buffaloBaby, retained.buffaloDoffy],
+    },
+    {
+      episode: 710,
+      chapter: 771,
+      value: [retained.buffaloBabyFormer, retained.buffaloDoffy],
+    },
+    {
+      episode: 736,
+      chapter: 793,
+      value: [retained.buffaloBabyFormer, retained.buffaloDoffyFormer],
     },
   ],
   // Her mother is told at 651/721 but Scarlett's manga endpoint is 742:
@@ -2904,13 +3199,22 @@ export const dressrosaRelationships = {
       value: [retained.isshoLuffy, retained.isshoSakazuki, retained.isshoDoffy],
     },
     {
+      episode: 735,
+      chapter: 792,
+      value: [
+        retained.isshoLuffy,
+        retained.isshoSakazuki,
+        retained.isshoDoffyFormer,
+      ],
+    },
+    {
       episode: 736,
       chapter: 793,
       value: [
         retained.isshoRiku,
         retained.isshoLuffy,
         retained.isshoSakazukiDispute,
-        retained.isshoDoffy,
+        retained.isshoDoffyFormer,
       ],
     },
     {
@@ -2920,7 +3224,7 @@ export const dressrosaRelationships = {
         retained.isshoLuffyRespect,
         retained.isshoRiku,
         retained.isshoSakazukiDispute,
-        retained.isshoDoffy,
+        retained.isshoDoffyFormer,
       ],
     },
     {
@@ -2931,7 +3235,7 @@ export const dressrosaRelationships = {
         retained.isshoRiku,
         retained.isshoSakazukiDispute,
         retained.isshoAramaki,
-        retained.isshoDoffy,
+        retained.isshoDoffyFormer,
       ],
     },
   ],
@@ -3053,6 +3357,16 @@ export const dressrosaRelationships = {
       value: [
         retained.trebolDoffyMentor,
         retained.trebolSugar,
+        retained.trebolLaw,
+        retained.trebolUsopp,
+      ],
+    },
+    {
+      episode: 736,
+      chapter: 793,
+      value: [
+        retained.trebolDoffyFormer,
+        retained.trebolSugarFormer,
         retained.trebolLaw,
         retained.trebolUsopp,
       ],
@@ -3255,8 +3569,8 @@ export const dressrosaRelationships = {
     },
   ],
   // Family and Road's friendship are checked against 1160/1130 and
-  // 1167/1137, resentment updated at 1173/1143. Later reconciliation is out of
-  // the archive.
+  // 1167/1137, resentment updated at 1173/1143, and the
+  // reconciliation at chapter 1171, which no episode adapts yet.
   'hajrudin': [
     { episode: 644, chapter: 714, value: [retained.hajLuffyOpponent] },
     {
@@ -3305,6 +3619,18 @@ export const dressrosaRelationships = {
         retained.hajUsopp,
       ],
     },
+    {
+      episode: 1180,
+      chapter: 1171,
+      source: 'chapter',
+      value: [
+        retained.hajLuffy,
+        retained.hajHarald,
+        retained.hajLokiFreed,
+        retained.hajRoad,
+        retained.hajUsopp,
+      ],
+    },
   ],
   'bastille': [
     { episode: 647, chapter: 717, value: [retained.bastMaynard] },
@@ -3342,6 +3668,11 @@ export const dressrosaRelationships = {
     {
       episode: 669,
       chapter: 737,
+      value: [retained.hackKoalaEarly, retained.hackJinbe],
+    },
+    {
+      episode: 679,
+      chapter: 744,
       value: [retained.hackKoala, retained.hackJinbe],
     },
     {
@@ -3356,7 +3687,7 @@ export const dressrosaRelationships = {
     },
   ],
   // No romance with Sanji is inferred.
-  'viola': [
+  'violet': [
     { episode: 642, chapter: 712, value: [retained.violaSanji] },
     {
       episode: 660,
@@ -3409,6 +3740,27 @@ export const dressrosaRelationships = {
         retained.sugarMonet,
       ],
     },
+    {
+      episode: 736,
+      chapter: 793,
+      source: 'episode',
+      value: [
+        retained.sugarDoffyFormer,
+        retained.sugarTrebolFormer,
+        retained.sugarUsopp,
+      ],
+    },
+    {
+      episode: 736,
+      chapter: 793,
+      source: 'chapter',
+      value: [
+        retained.sugarDoffyFormer,
+        retained.sugarTrebolFormer,
+        retained.sugarUsopp,
+        retained.sugarMonet,
+      ],
+    },
   ],
   'diamante': [
     { episode: 632, chapter: 702, value: [retained.diamDoffy] },
@@ -3432,6 +3784,16 @@ export const dressrosaRelationships = {
         retained.diamScarlett,
       ],
     },
+    {
+      episode: 736,
+      chapter: 793,
+      value: [
+        retained.diamDoffyFormer,
+        retained.diamKyros,
+        retained.diamRebecca,
+        retained.diamScarlett,
+      ],
+    },
   ],
   'pica': [
     { episode: 652, chapter: 722, value: [retained.picaDoffy] },
@@ -3445,6 +3807,15 @@ export const dressrosaRelationships = {
       chapter: 778,
       value: [retained.picaDoffy, retained.picaZoroDefeat, retained.picaRiku],
     },
+    {
+      episode: 736,
+      chapter: 793,
+      value: [
+        retained.picaDoffyFormer,
+        retained.picaZoroDefeat,
+        retained.picaRiku,
+      ],
+    },
   ],
   // His wife Russian and son Gimlet are not records.
   'senor-pink': [
@@ -3453,6 +3824,11 @@ export const dressrosaRelationships = {
       episode: 716,
       chapter: 775,
       value: [retained.pinkFranky, retained.pinkDoffy],
+    },
+    {
+      episode: 736,
+      chapter: 793,
+      value: [retained.pinkFranky, retained.pinkDoffyFormer],
     },
   ],
   // Jora raising him comes from SBS volume 76 (gate 763, episode 702
@@ -3498,6 +3874,29 @@ export const dressrosaRelationships = {
         retained.dellCav,
       ],
     },
+    {
+      episode: 736,
+      chapter: 793,
+      source: 'episode',
+      value: [
+        retained.dellDoffyFormer,
+        retained.dellBellamy,
+        retained.dellBarto,
+        retained.dellCav,
+      ],
+    },
+    {
+      episode: 736,
+      chapter: 793,
+      source: 'chapter',
+      value: [
+        retained.dellDoffyFormer,
+        retained.dellJora,
+        retained.dellBellamy,
+        retained.dellBarto,
+        retained.dellCav,
+      ],
+    },
   ],
   'lao-g': [
     { episode: 635, chapter: 711, value: [retained.laoDoffy] },
@@ -3511,6 +3910,16 @@ export const dressrosaRelationships = {
         retained.laoChinjao,
       ],
     },
+    {
+      episode: 736,
+      chapter: 793,
+      value: [
+        retained.laoDoffyFormer,
+        retained.laoSai,
+        retained.laoBaby,
+        retained.laoChinjao,
+      ],
+    },
   ],
   'machvise': [
     { episode: 635, chapter: 711, value: [retained.machDoffy] },
@@ -3518,6 +3927,11 @@ export const dressrosaRelationships = {
       episode: 709,
       chapter: 770,
       value: [retained.machDoffy, retained.machHaj],
+    },
+    {
+      episode: 736,
+      chapter: 793,
+      value: [retained.machDoffyFormer, retained.machHaj],
     },
   ],
   // Raising Dellinger comes from SBS volume 76, which ends at 763: manga-only
@@ -3559,6 +3973,29 @@ export const dressrosaRelationships = {
         retained.joraBrook,
       ],
     },
+    {
+      episode: 736,
+      chapter: 793,
+      source: 'episode',
+      value: [
+        retained.joraDoffyFormer,
+        retained.joraMansherry,
+        retained.joraLeo,
+        retained.joraBrook,
+      ],
+    },
+    {
+      episode: 736,
+      chapter: 793,
+      source: 'chapter',
+      value: [
+        retained.joraDoffyFormer,
+        retained.joraDell,
+        retained.joraMansherry,
+        retained.joraLeo,
+        retained.joraBrook,
+      ],
+    },
   ],
   'orlumbus': [
     { episode: 719, chapter: 778, value: [retained.orZoro] },
@@ -3574,6 +4011,11 @@ export const dressrosaRelationships = {
       episode: 713,
       chapter: 773,
       value: [retained.glaDoffy, retained.glaViola, retained.glaBarto],
+    },
+    {
+      episode: 736,
+      chapter: 793,
+      value: [retained.glaDoffyFormer, retained.glaViola, retained.glaBarto],
     },
   ],
   // No romance with Mansherry is inferred.

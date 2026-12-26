@@ -288,8 +288,8 @@ export function SagaLine({ draft, id }: SagaLineProps): ReactElement {
   )
 }
 
-// Some names already carry the word ("Saga di Alabasta", "Alabasta Saga");
-// those are shown as they are rather than as "Saga · Saga di Alabasta".
+// Some names already carry the word ("Wano Country Saga");
+// those are shown as they are rather than as "Arc · Wano Country Saga".
 const NAMED_SAGA = /\b(?:arc|saga)\b/iu
 
 function sagaText(

@@ -19,7 +19,15 @@ describe('HomeWelcome', () => {
   it.each([
     {
       series: ONE_PIECE_SERIES,
-      pages: ['characters', 'places', 'arcs', 'fruits', 'ranks', 'filler'],
+      pages: [
+        'characters',
+        'places',
+        'arcs',
+        'factions',
+        'fruits',
+        'ranks',
+        'filler',
+      ],
     },
     {
       series: HUNTER_X_HUNTER_SERIES,

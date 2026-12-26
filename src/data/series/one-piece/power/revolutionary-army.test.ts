@@ -127,26 +127,29 @@ function affiliationAt(id: string, bookmark: Bookmark): unknown {
  * as chapter and episode, with the text just before and from there on.
  */
 const MOVES = [
-  // SWORD lands on Hachinosu in chapter 1080, which episode 1114 adapts.
+  // SWORD lands on Hachinosu in episode 1114; the manga has it from the start
+  // of their records, in chapter 1061.
   {
     id: 'hibari',
     chapter: 1080,
     episode: 1114,
+    source: 'episode',
     before: 'Marines, commander',
-    after: 'Marines, SWORD commander',
+    after: 'Marines, commander, member of SWORD',
   },
   {
     id: 'prince-grus',
     chapter: 1080,
     episode: 1114,
+    source: 'episode',
     before: 'Marines, rear admiral',
-    after: 'Marines, SWORD rear admiral',
+    after: 'Marines, rear admiral, member of SWORD',
   },
   {
     id: 'sabo',
     chapter: 731,
     episode: 663,
-    before: 'Dadan Family, sworn brother of Luffy and Ace',
+    before: 'Sworn brother of Luffy and Ace',
     after: 'Revolutionary Army',
   },
   {

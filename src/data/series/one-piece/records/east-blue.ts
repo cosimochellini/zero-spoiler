@@ -1,3 +1,6 @@
+import { allied, inAlliance, reopened } from '~/data/series/one-piece/steps'
+import type { LocalizedText } from '~/data/types'
+
 import { eastBlueChronicles } from './east-blue.chronicle'
 import { eastBlueRelationships } from './east-blue.relationships'
 import type { OnePieceAffiliation, OnePieceSaga } from './saga'
@@ -32,6 +35,12 @@ const BUGGY_CREW_LATER: OnePieceAffiliation[] = [
     },
   },
 ]
+
+/** Told in chapter 1097 and in episode 1131, where Dragon defects. */
+const DRAGON_ONCE_A_MARINE = {
+  it: 'Armata Rivoluzionaria, comandante supremo; un tempo nella Marina',
+  en: 'Revolutionary Army, supreme commander; once a Marine',
+}
 
 /** Arlong and his officers after chapter 492 and episode 387. */
 const ARRESTED = {
@@ -73,21 +82,39 @@ const ARLONG_OFFICER = {
   en: 'Arlong Pirates, officer',
 }
 
+const TAKOYAKI_SELLER = {
+  it: 'Venditore di takoyaki a Sabaody',
+  en: 'Takoyaki seller at Sabaody',
+}
+
+/**
+ * Jinbe's story, told with this line still true: Arlong and his men are in
+ * Fisher Tiger's crew in chapter 620, episode 540, and part with it in
+ * chapter 624, episode 544.
+ */
+const inTheSunPirates = (now: LocalizedText): OnePieceAffiliation[] => [
+  {
+    episode: 540,
+    chapter: 620,
+    factions: ['sun-pirates'],
+    value: {
+      it: `${now.it}; anni prima nei Pirati del Sole`,
+      en: `${now.en}; in the Sun Pirates years before`,
+    },
+  },
+  {
+    episode: 544,
+    chapter: 624,
+    value: {
+      it: `${now.it}; un tempo nei Pirati del Sole`,
+      en: `${now.en}; once of the Sun Pirates`,
+    },
+  },
+]
+
 export const eastBlue: OnePieceSaga = {
   name: { it: 'Saga del East Blue', en: 'East Blue Saga' },
   entries: [
-    {
-      id: 'east-blue',
-      kind: 'arc',
-      revealedAtEpisode: 1,
-      revealedAtChapter: 1,
-      name: { it: 'Saga del East Blue', en: 'East Blue Saga' },
-      summary: {
-        it: 'Il mare in cui Rufy salpa da solo su una barchetta, in cerca di una ciurma.',
-        en: 'The sea Luffy sets out on, alone in a small boat, to look for a crew.',
-      },
-      visual: { art: 'east-blue', tint: 'ivory' },
-    },
     {
       id: 'romance-dawn',
       kind: 'arc',
@@ -1083,16 +1110,25 @@ export const eastBlue: OnePieceSaga = {
           factions: ['straw-hat-pirates'],
           value: STRAW_HATS,
         },
-        // Named one of the new Four Emperors at 1080 (chapter 1053).
-        {
-          episode: 1080,
-          chapter: 1053,
-          factions: ['straw-hat-pirates', 'emperors'],
-          value: {
-            it: 'Pirati di Cappello di Paglia; Imperatore',
-            en: 'Straw Hat Pirates; Emperor',
+        // The alliance is made on Zou: ch 820 / ep 772. He is named one of the
+        // new Four Emperors at 1080 (chapter 1053).
+        ...allied(
+          {
+            episode: 772,
+            chapter: 820,
+            factions: ['straw-hat-pirates'],
+            value: STRAW_HATS,
           },
-        },
+          {
+            episode: 1080,
+            chapter: 1053,
+            factions: ['straw-hat-pirates', 'emperors'],
+            value: {
+              it: 'Pirati di Cappello di Paglia; Imperatore',
+              en: 'Straw Hat Pirates; Emperor',
+            },
+          },
+        ),
         // The bounty news names him senior captain of the Grand Fleet at 1086
         // (chapter 1058). "Capitano supremo" is an unofficial rendering of 大船長.
         {
@@ -1358,6 +1394,13 @@ export const eastBlue: OnePieceSaga = {
           factions: ['straw-hat-pirates'],
           value: STRAW_HATS,
         },
+        // The alliance is made on Zou: ch 820 / ep 772 (#2008).
+        ...allied({
+          episode: 772,
+          chapter: 820,
+          factions: ['straw-hat-pirates'],
+          value: STRAW_HATS,
+        }),
       ],
       origin: [{ episode: 2, value: { it: 'East Blue', en: 'East Blue' } }],
       epithet: [
@@ -1428,12 +1471,22 @@ export const eastBlue: OnePieceSaga = {
             en: 'Marines, lieutenant commander',
           },
         },
-        // Chapter 1061 already says it, but episode 1090's synopsis does not, so
-        // the step waits for SWORD's landing on Hachinosu, chapter 1080 and
-        // episode 1114, as Hibari's and Prince Grus's do.
+        // Chapter 1061 calls him a member of SWORD; episode 1090 does not, and
+        // the anime waits for the landing on Hachinosu, episode 1114.
+        {
+          episode: 1090,
+          chapter: 1061,
+          source: 'chapter',
+          factions: ['marines', 'sword'],
+          value: {
+            it: 'Marina, capitano di corvetta, membro dello SWORD',
+            en: 'Marines, lieutenant commander, member of SWORD',
+          },
+        },
         {
           episode: 1114,
           chapter: 1080,
+          source: 'episode',
           factions: ['marines', 'sword'],
           value: {
             it: 'Marina, capitano di corvetta, membro dello SWORD',
@@ -1560,6 +1613,57 @@ export const eastBlue: OnePieceSaga = {
           value: {
             it: 'Pirati del Rosso, capitano; Imperatore',
             en: 'Red Hair Pirates, captain; Emperor',
+          },
+        },
+        // Rayleigh tells of his apprenticeship in chapter 506, episode 400 (#2017).
+        {
+          episode: 400,
+          chapter: 506,
+          factions: ['red-hair-pirates', 'emperors'],
+          formerFactions: ['roger-pirates'],
+          value: {
+            it: 'Pirati del Rosso, capitano; Imperatore; un tempo apprendista dei Pirati di Roger',
+            en: 'Red Hair Pirates, captain; Emperor; once an apprentice of the Roger Pirates',
+          },
+        },
+        // The flashback has him in the crew until Roger disbands it (#2017).
+        {
+          episode: 964,
+          chapter: 964,
+          factions: ['red-hair-pirates', 'emperors', 'roger-pirates'],
+          value: {
+            it: 'Pirati del Rosso, capitano; Imperatore; un tempo apprendista dei Pirati di Roger',
+            en: 'Red Hair Pirates, captain; Emperor; once an apprentice of the Roger Pirates',
+          },
+        },
+        {
+          episode: 969,
+          chapter: 968,
+          factions: ['red-hair-pirates', 'emperors'],
+          value: {
+            it: 'Pirati del Rosso, capitano; Imperatore; un tempo apprendista dei Pirati di Roger',
+            en: 'Red Hair Pirates, captain; Emperor; once an apprentice of the Roger Pirates',
+          },
+        },
+        // Shamrock names him as his twin. Chapter 1138 has the family's name.
+        {
+          episode: 1168,
+          chapter: 1138,
+          factions: ['red-hair-pirates', 'emperors', 'figarland-family'],
+          value: {
+            it: 'Pirati del Rosso, capitano; Imperatore; nato nella famiglia Figarland; un tempo apprendista dei Pirati di Roger',
+            en: 'Red Hair Pirates, captain; Emperor; born into the Figarland family; once an apprentice of the Roger Pirates',
+          },
+        },
+        // A rank below the Knights of God, which he leaves before he is one.
+        {
+          episode: 1180,
+          chapter: 1167,
+          source: 'chapter',
+          factions: ['red-hair-pirates', 'emperors', 'figarland-family'],
+          value: {
+            it: 'Pirati del Rosso, capitano; Imperatore; nato nella famiglia Figarland; un tempo apprendista dei Pirati di Roger, poi Devota Lama Divina',
+            en: 'Red Hair Pirates, captain; Emperor; born into the Figarland family; once an apprentice of the Roger Pirates, then a Devoted Blade of God',
           },
         },
       ],
@@ -1719,14 +1823,25 @@ export const eastBlue: OnePieceSaga = {
             en: 'Buggy Pirates, captain',
           },
         },
+        // As Shanks: told by Rayleigh, in chapter 506 and episode 400 (#2017).
+        {
+          episode: 400,
+          chapter: 506,
+          factions: ['buggy-pirates'],
+          formerFactions: ['roger-pirates'],
+          value: {
+            it: 'Pirati di Bagy, capitano; un tempo apprendista dei Pirati di Roger',
+            en: 'Buggy Pirates, captain; once an apprentice of the Roger Pirates',
+          },
+        },
         // Named in Brannew's roll of the Warlords at 629 (chapter 700).
         {
           episode: 629,
           chapter: 700,
           factions: ['buggy-pirates', 'warlords'],
           value: {
-            it: 'Pirati di Bagy, capitano; Flotta dei Sette',
-            en: 'Buggy Pirates, captain; Seven Warlords',
+            it: 'Pirati di Bagy, capitano; Flotta dei Sette; un tempo apprendista dei Pirati di Roger',
+            en: 'Buggy Pirates, captain; Seven Warlords; once an apprentice of the Roger Pirates',
           },
         },
         // The feast of his company, in chapter 803 (p. 10-11) and episode 752.
@@ -1735,8 +1850,8 @@ export const eastBlue: OnePieceSaga = {
           chapter: 803,
           factions: ['buggy-pirates', 'warlords', 'buggys-delivery'],
           value: {
-            it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; Flotta dei Sette',
-            en: 'Buggy Pirates, captain; Buggy’s Delivery, chairman; Seven Warlords',
+            it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; Flotta dei Sette; un tempo apprendista dei Pirati di Roger',
+            en: 'Buggy Pirates, captain; Buggy’s Delivery, chairman; Seven Warlords; once an apprentice of the Roger Pirates',
           },
         },
         // The Warlord system is abolished at 957 (chapter 956).
@@ -1745,8 +1860,27 @@ export const eastBlue: OnePieceSaga = {
           chapter: 956,
           factions: ['buggy-pirates', 'buggys-delivery'],
           value: {
-            it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; ex membro della Flotta dei Sette',
-            en: 'Buggy Pirates, captain; Buggy’s Delivery, chairman; former Warlord',
+            it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; ex membro della Flotta dei Sette; un tempo apprendista dei Pirati di Roger',
+            en: 'Buggy Pirates, captain; Buggy’s Delivery, chairman; former Warlord; once an apprentice of the Roger Pirates',
+          },
+        },
+        // As Shanks: in Roger’s crew until it is disbanded (#2017).
+        {
+          episode: 964,
+          chapter: 964,
+          factions: ['buggy-pirates', 'buggys-delivery', 'roger-pirates'],
+          value: {
+            it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; ex membro della Flotta dei Sette; un tempo apprendista dei Pirati di Roger',
+            en: 'Buggy Pirates, captain; Buggy’s Delivery, chairman; former Warlord; once an apprentice of the Roger Pirates',
+          },
+        },
+        {
+          episode: 969,
+          chapter: 968,
+          factions: ['buggy-pirates', 'buggys-delivery'],
+          value: {
+            it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; ex membro della Flotta dei Sette; un tempo apprendista dei Pirati di Roger',
+            en: 'Buggy Pirates, captain; Buggy’s Delivery, chairman; former Warlord; once an apprentice of the Roger Pirates',
           },
         },
         // Named one of the new Four Emperors at 1080 (chapter 1053), and put
@@ -1756,8 +1890,8 @@ export const eastBlue: OnePieceSaga = {
           chapter: 1053,
           factions: ['buggy-pirates', 'buggys-delivery', 'emperors'],
           value: {
-            it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; Imperatore',
-            en: 'Buggy Pirates, captain; Buggy’s Delivery, chairman; Emperor',
+            it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; Imperatore; un tempo apprendista dei Pirati di Roger',
+            en: 'Buggy Pirates, captain; Buggy’s Delivery, chairman; Emperor; once an apprentice of the Roger Pirates',
           },
         },
         {
@@ -1770,8 +1904,8 @@ export const eastBlue: OnePieceSaga = {
             'emperors',
           ],
           value: {
-            it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; Cross Guild; Imperatore',
-            en: 'Buggy Pirates, captain; Buggy’s Delivery, chairman; Cross Guild; Emperor',
+            it: 'Pirati di Bagy, capitano; Bagy’s Delivery, presidente; Cross Guild; Imperatore; un tempo apprendista dei Pirati di Roger',
+            en: 'Buggy Pirates, captain; Buggy’s Delivery, chairman; Cross Guild; Emperor; once an apprentice of the Roger Pirates',
           },
         },
         // The Guild takes his company for his debts, in chapter 1058 and
@@ -1781,8 +1915,8 @@ export const eastBlue: OnePieceSaga = {
           chapter: 1058,
           factions: ['cross-guild', 'buggy-pirates', 'emperors'],
           value: {
-            it: 'Pirati di Bagy, capitano; Cross Guild; Imperatore',
-            en: 'Buggy Pirates, captain; Cross Guild; Emperor',
+            it: 'Pirati di Bagy, capitano; Cross Guild; Imperatore; un tempo apprendista dei Pirati di Roger',
+            en: 'Buggy Pirates, captain; Cross Guild; Emperor; once an apprentice of the Roger Pirates',
           },
         },
       ],
@@ -1893,6 +2027,12 @@ export const eastBlue: OnePieceSaga = {
           factions: ['straw-hat-pirates'],
           value: STRAW_HATS,
         },
+        ...allied({
+          episode: 772,
+          chapter: 820,
+          factions: ['straw-hat-pirates'],
+          value: STRAW_HATS,
+        }),
       ],
       origin: [
         // Nojiko tells Usopp that Nami grew up in her house in chapter 71,
@@ -2099,6 +2239,12 @@ export const eastBlue: OnePieceSaga = {
           factions: ['straw-hat-pirates'],
           value: STRAW_HATS,
         },
+        ...allied({
+          episode: 772,
+          chapter: 820,
+          factions: ['straw-hat-pirates'],
+          value: STRAW_HATS,
+        }),
       ],
       origin: [
         {
@@ -2482,6 +2628,49 @@ export const eastBlue: OnePieceSaga = {
           factions: ['straw-hat-pirates'],
           value: STRAW_HATS,
         },
+        // Told as the family's third son; the tie of birth closes when his
+        // father cuts him off, in both media (#2420).
+        {
+          episode: 763,
+          chapter: 812,
+          factions: ['straw-hat-pirates', 'vinsmoke-family'],
+          value: {
+            it: 'Pirati di Cappello di Paglia; per nascita, terzo figlio della famiglia Vinsmoke',
+            en: 'Straw Hat Pirates; by birth, third son of the Vinsmoke family',
+          },
+        },
+        {
+          episode: 804,
+          chapter: 841,
+          factions: ['straw-hat-pirates'],
+          value: {
+            it: 'Pirati di Cappello di Paglia; nato Vinsmoke, rinnegato dal padre',
+            en: 'Straw Hat Pirates; born a Vinsmoke, disowned by his father',
+          },
+        },
+        // Away on Whole Cake Island when it is made: he is in its plan in
+        // Wano, ch 921 / ep 911.
+        inAlliance(
+          {
+            episode: 911,
+            chapter: 921,
+            factions: ['straw-hat-pirates'],
+            value: STRAW_HATS,
+          },
+          {
+            it: 'nato Vinsmoke, rinnegato dal padre',
+            en: 'born a Vinsmoke, disowned by his father',
+          },
+        ),
+        {
+          episode: 1083,
+          chapter: 1056,
+          factions: ['straw-hat-pirates'],
+          value: {
+            it: 'Pirati di Cappello di Paglia; nato Vinsmoke, rinnegato dal padre',
+            en: 'Straw Hat Pirates; born a Vinsmoke, disowned by his father',
+          },
+        },
       ],
       origin: [
         {
@@ -2840,6 +3029,7 @@ export const eastBlue: OnePieceSaga = {
         // The anime never shows the arrest; Hatchan first tells it at 387,
         // the same scene as the status.
         { episode: 387, chapter: 492, value: ARRESTED },
+        ...inTheSunPirates(ARRESTED),
       ],
       // Told in Jinbe's flashback (ch 621, ep 540): nothing in the Arlong Park
       // arc ties him to the island.
@@ -2925,14 +3115,8 @@ export const eastBlue: OnePieceSaga = {
         },
         // No arrest entry: at 387 (chapter 492) he says the Marines took the
         // crew and he got away.
-        {
-          episode: 386,
-          chapter: 492,
-          value: {
-            it: 'Venditore di takoyaki a Sabaody',
-            en: 'Takoyaki seller at Sabaody',
-          },
-        },
+        { episode: 386, chapter: 492, value: TAKOYAKI_SELLER },
+        ...inTheSunPirates(TAKOYAKI_SELLER),
       ],
       // He calls himself the number-two swordsman on Fish-Man Island in ch 84,
       // ep 39.
@@ -2971,6 +3155,7 @@ export const eastBlue: OnePieceSaga = {
         },
         // Hatchan says that the Marines took Arlong and the rest of the crew.
         { episode: 387, chapter: 492, value: ARRESTED },
+        ...inTheSunPirates(ARRESTED),
       ],
     },
     'chew': {
@@ -3003,6 +3188,7 @@ export const eastBlue: OnePieceSaga = {
         },
         // Hatchan says that the Marines took Arlong and the rest of the crew.
         { episode: 387, chapter: 492, value: ARRESTED },
+        ...inTheSunPirates(ARRESTED),
       ],
     },
     'nojiko': {
@@ -3316,6 +3502,19 @@ export const eastBlue: OnePieceSaga = {
             en: 'Revolutionary Army, supreme commander',
           },
         },
+        {
+          episode: 1131,
+          chapter: 1097,
+          factions: ['revolutionary-army'],
+          formerFactions: ['marines'],
+          value: DRAGON_ONCE_A_MARINE,
+        },
+        // A recruit in chapter 1159; he quits in chapter 1166.
+        ...reopened(DRAGON_ONCE_A_MARINE, {
+          group: 'marines',
+          chapters: [1159, 1166],
+          kept: ['revolutionary-army'],
+        }),
       ],
       epithet: [
         {

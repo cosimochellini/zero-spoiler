@@ -871,7 +871,7 @@ describe('Scratchmen Apoo’s affiliation steps', () => {
       ])
     expect(pinned).toStrictEqual([
       ['On Air Pirates, captain', 392, 498],
-      ['Beasts Pirates', 774, 821],
+      ['Beasts Pirates; On Air Pirates, captain', 774, 821],
     ])
   })
 })

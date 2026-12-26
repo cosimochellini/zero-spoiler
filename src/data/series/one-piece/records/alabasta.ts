@@ -1,3 +1,4 @@
+import { allied } from '~/data/series/one-piece/steps'
 import type { Faction } from '~/lib/view/faction'
 
 import { alabastaChronicles } from './alabasta.chronicle'
@@ -532,17 +533,11 @@ export const alabasta: OnePieceSaga = {
       kind: 'arc',
       revealedAtEpisode: 92,
       revealedAtChapter: 155,
-      name: { it: 'Saga di Alabasta', en: 'Alabasta Saga' },
-      // The kingdom, named when Vivi is unmasked at Whisky Peak.
-      shortNames: {
-        add: [
-          {
-            episode: 65,
-            chapter: 110,
-            name: { it: 'Alabasta', en: 'Alabasta' },
-          },
-        ],
-      },
+      name: ALABASTA,
+      // The kingdom, named when Vivi is unmasked at Whisky Peak. The gated
+      // name repeats it to hold the chapter too, which `nameSaidAt` does not.
+      nameSaidAt: 65,
+      shortNames: { add: [{ episode: 65, chapter: 110, name: ALABASTA }] },
       summary: {
         it: 'Un regno del deserto sull’orlo della guerra civile, e la prima volta che la ciurma si oppone a un’organizzazione invece che a un pirata.',
         en: 'A desert kingdom on the edge of civil war, and the first time the crew stands against an organisation rather than a pirate.',
@@ -906,8 +901,29 @@ export const alabasta: OnePieceSaga = {
             en: 'Keeper of the Twin Cape lighthouse',
           },
         },
+        // Rayleigh tells it at 400 / 506.
         {
           episode: 400,
+          chapter: 506,
+          formerFactions: ['roger-pirates'],
+          value: {
+            it: 'Guardiano del faro dei Promontori Gemelli; un tempo medico di bordo dei Pirati di Roger',
+            en: 'Keeper of the Twin Cape lighthouse; once ship’s doctor of the Roger Pirates',
+          },
+        },
+        // The flashback has him in the crew until Roger disbands it (#2017).
+        {
+          episode: 966,
+          chapter: 966,
+          factions: ['roger-pirates'],
+          value: {
+            it: 'Guardiano del faro dei Promontori Gemelli; un tempo medico di bordo dei Pirati di Roger',
+            en: 'Keeper of the Twin Cape lighthouse; once ship’s doctor of the Roger Pirates',
+          },
+        },
+        {
+          episode: 969,
+          chapter: 968,
           value: {
             it: 'Guardiano del faro dei Promontori Gemelli; un tempo medico di bordo dei Pirati di Roger',
             en: 'Keeper of the Twin Cape lighthouse; once ship’s doctor of the Roger Pirates',
@@ -1115,9 +1131,10 @@ export const alabasta: OnePieceSaga = {
           episode: 67,
           chapter: 114,
           factions: ['alabasta-kingdom'],
+          formerFactions: ['baroque-works'],
           value: {
-            it: 'Regno di Alabasta, principessa',
-            en: 'Kingdom of Alabasta, princess',
+            it: 'Regno di Alabasta, principessa; un tempo infiltrata in Baroque Works',
+            en: 'Kingdom of Alabasta, princess; once undercover in Baroque Works',
           },
         },
         // Doflamingo names her family to Law: ch 722 / ep 653.
@@ -1126,8 +1143,8 @@ export const alabasta: OnePieceSaga = {
           chapter: 722,
           factions: ['alabasta-kingdom', 'nefertari-family'],
           value: {
-            it: 'Regno di Alabasta, principessa; famiglia Nefertari',
-            en: 'Kingdom of Alabasta, princess; Nefertari family',
+            it: 'Regno di Alabasta, principessa; famiglia Nefertari; un tempo infiltrata in Baroque Works',
+            en: 'Kingdom of Alabasta, princess; Nefertari family; once undercover in Baroque Works',
           },
         },
       ],
@@ -1594,6 +1611,12 @@ export const alabasta: OnePieceSaga = {
           factions: ['straw-hat-pirates'],
           value: STRAW_HATS,
         },
+        ...allied({
+          episode: 772,
+          chapter: 820,
+          factions: ['straw-hat-pirates'],
+          value: STRAW_HATS,
+        }),
       ],
       origin: [
         {
@@ -2051,6 +2074,26 @@ export const alabasta: OnePieceSaga = {
             en: 'Whitebeard Pirates, second division commander',
           },
         },
+        // Sengoku names his first crew from the scaffold (#2014).
+        {
+          episode: 460,
+          chapter: 551,
+          factions: ['whitebeard-pirates', 'spade-pirates'],
+          value: {
+            it: 'Pirati di Barbabianca, comandante della seconda divisione; un tempo capitano dei Pirati di Picche',
+            en: 'Whitebeard Pirates, second division commander; once captain of the Spade Pirates',
+          },
+        },
+        // The flashback ends with his crew aboard Whitebeard's ship.
+        {
+          episode: 461,
+          chapter: 552,
+          factions: ['whitebeard-pirates'],
+          value: {
+            it: 'Pirati di Barbabianca, comandante della seconda divisione; un tempo capitano dei Pirati di Picche',
+            en: 'Whitebeard Pirates, second division commander; once captain of the Spade Pirates',
+          },
+        },
       ],
       origin: [
         {
@@ -2420,7 +2463,16 @@ export const alabasta: OnePieceSaga = {
         { episode: 1178, chapter: 1148, value: 'captured' },
       ],
       affiliation: [
-        { episode: 130, factions: ['straw-hat-pirates'], value: STRAW_HATS },
+        // Vice-president until Alabasta: ch 114 / ep 67 has her say so.
+        {
+          episode: 130,
+          factions: ['straw-hat-pirates'],
+          formerFactions: ['baroque-works'],
+          value: {
+            it: 'Pirati di Cappello di Paglia; un tempo vicepresidente di Baroque Works',
+            en: 'Straw Hat Pirates; once vice-president of Baroque Works',
+          },
+        },
         // Ch 340 / ep 240: she tells Sanji and Chopper goodbye and walks away.
         {
           episode: 240,
@@ -2448,6 +2500,12 @@ export const alabasta: OnePieceSaga = {
           factions: ['straw-hat-pirates'],
           value: STRAW_HATS,
         },
+        ...allied({
+          episode: 772,
+          chapter: 820,
+          factions: ['straw-hat-pirates'],
+          value: STRAW_HATS,
+        }),
       ],
       origin: [
         { episode: 130, value: { it: 'West Blue', en: 'West Blue' } },

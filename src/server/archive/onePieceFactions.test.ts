@@ -6,7 +6,10 @@ import {
   factionRedrawn,
 } from '~/data/series/one-piece/art/factions'
 import { ALABASTA_FACTIONS } from '~/test/alabastaFactions'
+import { DRESSROSA_FACTIONS } from '~/test/dressrosaFactions'
 import { EAST_BLUE_FACTIONS } from '~/test/eastBlueFactions'
+import { EGGHEAD_FACTIONS } from '~/test/eggheadFactions'
+import { ELBAF_FACTIONS } from '~/test/elbafFactions'
 import {
   changesIn,
   countsAt,
@@ -22,13 +25,18 @@ import {
   readerOf,
   type SagaFactionPins,
 } from '~/test/factionMembers'
+import { FISH_MAN_ISLAND_FACTIONS } from '~/test/fishManIslandFactions'
 import { bookmarkAt } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 import { SKYPIEA_FACTIONS } from '~/test/skypieaFactions'
+import { SUMMIT_WAR_FACTIONS } from '~/test/summitWarFactions'
 import { THRILLER_BARK_FACTIONS } from '~/test/thrillerBarkFactions'
+import { WANO_FACTIONS } from '~/test/wanoFactions'
 import { WATER_SEVEN_FACTIONS } from '~/test/waterSevenFactions'
+import { WHOLE_CAKE_FACTIONS } from '~/test/wholeCakeFactions'
 
-import { factionIndex } from './factions.server'
+import { factionBands, factionIndex } from './factions.server'
+import { characterPage, drawingsFor } from './pages.server'
 
 /**
  * One Piece's factions and who is in each (#2006), against pins taken from
@@ -75,13 +83,20 @@ const FIRST_GATES: FactionGate[] = [
   ['knights-of-god', 1117, 1083],
 ]
 
-/** What each saga's characters add, in a table of its own (#2009 to #2019). */
+/** What each saga's characters add, in a table of its own (#2009 to #2019, #2420). */
 const SAGAS: SagaFactionPins[] = [
   EAST_BLUE_FACTIONS,
   ALABASTA_FACTIONS,
   SKYPIEA_FACTIONS,
   WATER_SEVEN_FACTIONS,
   THRILLER_BARK_FACTIONS,
+  SUMMIT_WAR_FACTIONS,
+  FISH_MAN_ISLAND_FACTIONS,
+  DRESSROSA_FACTIONS,
+  WANO_FACTIONS,
+  EGGHEAD_FACTIONS,
+  ELBAF_FACTIONS,
+  WHOLE_CAKE_FACTIONS,
 ]
 
 const GATES = [...FIRST_GATES, ...SAGAS.flatMap(({ gates }) => gates)]
@@ -113,7 +128,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['bastille', [647], [717]],
     ['donquixote-rosinante', [704, 704], [768, 768]],
     ['ryokugyu', [882], [905]],
-    ['x-drake', [957], [956]],
+    ['x-drake', [392, 392, 957], [498, 498, 956]],
     ['doll', [1090], [1061]],
     ['kujaku', [1113], [1080]],
     ['bluegrass', [1128], [1094]],
@@ -150,10 +165,10 @@ const MEMBERS: Record<string, FactionMember[]> = {
   ],
   'world-government': [
     ['magellan', [425], [530]],
-    ['kong', [889], [908]],
+    ['kong', [511], [594]],
     ['im', [889], [908]],
     ['s-shark', [1095], [1065]],
-    ['vegapunk', [1096, 1142], [1066, 1108]],
+    ['vegapunk', [1096, 1100], [1066, 1069]],
     ['s-bear', [1098], [1068]],
     ['s-snake', [1099], [1069]],
     ['s-hawk', [1099], [1069]],
@@ -179,7 +194,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['marco', [316, 890], [434, 909]],
     ['jozu', [463], [556]],
     ['atmos', [465], [556]],
-    ['vista', [], [561]],
+    ['vista', [462], [561]],
     ['blenheim', [482], [573]],
   ],
   'blackbeard-pirates': [
@@ -275,7 +290,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
   'big-mom-pirates': [
     ['pekoms', [571], [653]],
     ['baron-tamago', [571], [653]],
-    ['capone-bege', [762, 843], [812, 872]],
+    ['capone-bege', [756, 843], [807, 872]],
     ['charlotte-pudding', [786], [831]],
     ['charlotte-linlin', [786], [831]],
     ['charlotte-brulee', [792], [834]],
@@ -289,7 +304,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['charlotte-daifuku', [826], [864]],
     ['charlotte-oven', [827], [864]],
     ['streusen', [830], [867]],
-    ['amande', [849], [877]],
+    ['amande', [809], [845]],
   ],
   'punk-hazard-laboratory': [
     ['caesar-clown', [588, 623], [663, 697]],
@@ -297,17 +312,17 @@ const MEMBERS: Record<string, FactionMember[]> = {
   ],
   'donquixote-pirates': [
     ['baby-5', [618, 710], [692, 771]],
-    ['buffalo', [618], [692]],
-    ['trebol', [629], [700]],
-    ['donquixote-doflamingo', [618, 746], [692, 801]],
-    ['diamante', [632], [702]],
-    ['senor-pink', [635], [711]],
-    ['machvise', [635], [711]],
-    ['viola', [640, 660], [712, 728]],
-    ['jora', [644], [714]],
-    ['pica', [652], [722]],
-    ['gladius', [653], [723]],
-    ['sugar', [663], [731]],
+    ['buffalo', [618, 736], [692, 793]],
+    ['trebol', [629, 736], [700, 793]],
+    ['donquixote-doflamingo', [618, 736], [692, 793]],
+    ['diamante', [632, 736], [702, 793]],
+    ['senor-pink', [635, 736], [711, 793]],
+    ['machvise', [635, 736], [711, 793]],
+    ['violet', [640, 660], [712, 728]],
+    ['jora', [644, 736], [714, 793]],
+    ['pica', [652, 736], [722, 793]],
+    ['gladius', [653, 736], [723, 793]],
+    ['sugar', [663, 736], [731, 793]],
     ['donquixote-rosinante', [704, 704], [768, 768]],
   ],
   'cp0': [
@@ -328,10 +343,10 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['jack', [757], [809]],
     ['basil-hawkins', [894], [911]],
     ['x-drake', [894, 1001], [912, 990]],
-    ['page-one', [923], [929]],
+    ['page-one', [923], [929, 1148]],
     ['king', [923], [935]],
     ['queen', [930], [935]],
-    ['ulti', [982], [980]],
+    ['ulti', [982], [980, 1146]],
     ['whos-who', [982], [980]],
     ['black-maria', [982], [980]],
     ['sasaki', [982], [980]],
@@ -347,8 +362,8 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['kozuki-toki', [963, 963], [966, 966]],
   ],
   'ninja-pirate-mink-samurai-alliance': [
-    ['shinobu', [912], [930]],
-    ['yamato', [1007], [994]],
+    ['shinobu', [912, 1083], [930, 1056]],
+    ['yamato', [1007, 1083], [994, 1056]],
   ],
   'nine-red-scabbards': [
     ['raizo', [930], [935]],
@@ -366,7 +381,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['mr-1', [1086], [1058]],
   ],
   'knights-of-god': [
-    ['manmayer-gunko', [1166], [1137]],
+    ['gunko', [1166], [1137]],
     ['shepherd-sommers', [1170], [1143]],
     ['rimoshifu-killingham', [1170], [1143]],
   ],
@@ -423,6 +438,24 @@ describe('the factions of One Piece', () => {
       point.drawn === 'boat' ?
         factionArt.marines
       : factionRedrawn['marines']?.[0]?.value,
+    )
+  })
+
+  // Two stages, one for each medium: no reader gets both.
+  it.each([
+    { unit: 'episode', count: 912, drawn: 'symbol' },
+    { unit: 'chapter', count: 917, drawn: 'sack' },
+    { unit: 'chapter', count: 920, drawn: 'sack' },
+    { unit: 'chapter', count: 921, drawn: 'symbol' },
+  ])('draw the Mt. Atama Thieves at $unit $count as the $drawn', (point) => {
+    const reader = readerOf(archive, point.unit, point.count)
+
+    expect(
+      drawingsFor(['mt-atama-thieves'], reader)['mt-atama-thieves'],
+    ).toStrictEqual(
+      point.drawn === 'sack' ?
+        factionArt['mt-atama-thieves']
+      : factionRedrawn['mt-atama-thieves']?.[0]?.value,
     )
   })
 
@@ -484,6 +517,13 @@ describe('the factions of One Piece', () => {
       gates: [bookmarkAt('episode', 957), bookmarkAt('chapter', 956)],
       last: [bookmarkAt('episode', 1112), bookmarkAt('chapter', 1079)],
     },
+    {
+      id: 'boa-sandersonia',
+      on: 'kuja-pirates',
+      off: 'kuja-tribe',
+      gates: [bookmarkAt('episode', 410), bookmarkAt('chapter', 516)],
+      last: [bookmarkAt('episode', 411), bookmarkAt('chapter', 520)],
+    },
   ])('cover $id on $on, never on $off', ({ gates, id, last, off, on }) => {
     for (const bookmark of [null, ...gates, ...last]) {
       expect(coveredOn(archive, on, bookmark)).toContain(id)
@@ -517,6 +557,56 @@ describe('the factions of One Piece', () => {
     }
   })
 
+  // The last one covered before it opens: its page prints no threshold for it,
+  // which would date the next member: Robin, 130 / 218, on the Straw Hats'.
+  // Stelly and Kyoshiro are the only ones to come on their pages (#2008).
+  it.each([
+    { id: 'straw-hat-pirates', unit: 'episode', two: [], one: [3, 129] },
+    { id: 'straw-hat-pirates', unit: 'chapter', two: [], one: [6, 217] },
+    { id: 'goa-kingdom', unit: 'episode', two: [], one: [496, 882] },
+    { id: 'goa-kingdom', unit: 'chapter', two: [], one: [584, 905] },
+    { id: 'kyoshiro-family', unit: 'episode', two: [], one: [920, 920] },
+    { id: 'kyoshiro-family', unit: 'chapter', two: [], one: [927, 932] },
+    { id: 'cp0', unit: 'episode', two: [635, 1067], one: [1068, 1079] },
+    { id: 'cp0', unit: 'chapter', two: [705, 1040], one: [1041, 1052] },
+  ])(
+    'send two covered on $id at $two and never the one at $one ($unit)',
+    ({ id, one, two, unit }) => {
+      const sent = (count: number): number | undefined =>
+        factionBands(id, readerOf(archive, unit, count))?.covered.length
+      const covered = (count: number): number =>
+        coveredOn(archive, id, bookmarkAt(unit, count)).length
+
+      for (const count of two) {
+        expect([covered(count), sent(count)]).toStrictEqual([2, 2])
+      }
+      for (const count of one) {
+        expect([covered(count), sent(count)]).toStrictEqual([1, 0])
+      }
+    },
+  )
+
+  it.each([
+    { id: 'five-elders', unit: 'episode', first: 277, last: 1104 },
+    { id: 'five-elders', unit: 'chapter', first: 395, last: 1072 },
+    { id: 'cp8', unit: 'episode', first: 1108, last: 1134 },
+    { id: 'cp8', unit: 'chapter', first: 1068, last: 1100 },
+    { id: 'mt-atama-thieves', unit: 'chapter', first: 917, last: 923 },
+    { id: 'whale-forest-guardians', unit: 'chapter', first: 805, last: 809 },
+  ])(
+    'list nobody of $id from $unit $first to $last',
+    ({ first, id, last, unit }) => {
+      const bandsAt = (count: number): unknown =>
+        factionBands(id, readerOf(archive, unit, count))
+      const nobody = { covered: [], current: [], former: [] }
+
+      expect(bandsAt(first - 1)).toBeUndefined()
+      expect(bandsAt(first)).toStrictEqual(nobody)
+      expect(bandsAt(last)).toStrictEqual(nobody)
+      expect(bandsAt(last + 1)).not.toMatchObject(nobody)
+    },
+  )
+
   it('are all listed with their members', () => {
     expect(Object.keys(ALL_MEMBERS).toSorted(byString())).toStrictEqual(
       GATES.map(([id]) => id).toSorted(byString()),
@@ -529,5 +619,51 @@ describe('the factions of One Piece', () => {
         countsAt(archive, readerOf(archive, unit, LAST[unit])),
       ).toStrictEqual(pinnedCounts(ALL_MEMBERS, unit))
     }
+  })
+})
+
+/** The factions a character's own page links at a bookmark (#2008). */
+function linksAt(id: string, unit: string, count: number): string[] {
+  const { facts } =
+    characterPage(id, readerOf(archive, unit, count))?.detail ?? {}
+  return facts?.factions?.map((link) => link.id) ?? []
+}
+
+describe('a One Piece character’s links to their factions', () => {
+  const ALLIED = ['kozuki-family', 'ninja-pirate-mink-samurai-alliance']
+  const SWORN = ['kozuki-family', 'nine-red-scabbards']
+  const PIRATE = ['straw-hat-pirates']
+
+  it.each([
+    // The alliance is made at 772 / 820 and over at 1083 / 1056.
+    { id: 'kinemon', unit: 'episode', count: 766, links: [] },
+    { id: 'kinemon', unit: 'episode', count: 767, links: ['kozuki-family'] },
+    { id: 'kinemon', unit: 'episode', count: 771, links: ['kozuki-family'] },
+    { id: 'kinemon', unit: 'episode', count: 772, links: ALLIED },
+    { id: 'kinemon', unit: 'episode', count: 1083, links: SWORN },
+    { id: 'kinemon', unit: 'chapter', count: 819, links: ['kozuki-family'] },
+    { id: 'kinemon', unit: 'chapter', count: 820, links: ALLIED },
+    { id: 'kinemon', unit: 'chapter', count: 1056, links: SWORN },
+    // The Supernovas are named at 392 / 498.
+    { id: 'monkey-d-luffy', unit: 'episode', count: 2, links: [] },
+    { id: 'monkey-d-luffy', unit: 'episode', count: 391, links: PIRATE },
+    {
+      id: 'monkey-d-luffy',
+      unit: 'episode',
+      count: 392,
+      links: [...PIRATE, 'supernovae'],
+    },
+    { id: 'monkey-d-luffy', unit: 'chapter', count: 497, links: PIRATE },
+    {
+      id: 'monkey-d-luffy',
+      unit: 'chapter',
+      count: 498,
+      links: [...PIRATE, 'supernovae'],
+    },
+    // The dead have none: he dies at 1068.
+    { id: 'izo', unit: 'episode', count: 1067, links: ALLIED },
+    { id: 'izo', unit: 'episode', count: 1068, links: [] },
+  ])('link $id at $unit $count to $links', ({ count, id, links, unit }) => {
+    expect(linksAt(id, unit, count)).toStrictEqual(links)
   })
 })

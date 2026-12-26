@@ -145,11 +145,12 @@ export const skypieaChronicles = {
     },
     {
       episode: 1137,
+      chapter: 1104,
       value: {
         title: { it: 'Un pugno a un Anziano', en: 'A punch for an Elder' },
         body: {
-          it: 'Su Egghead, [[jewelry-bonney|Bonney]] ha appena saputo da [[jaygarcia-saturn|Saturn]] che è stato lui a darle il suo potere, e i Marine sono pronti a spararle. Allora Kuma compare in lontananza, a brandelli, e si scaglia contro i soldati; i loro colpi non lo abbattono. Strappa via Bonney e lascia che Saturn gli trafigga la schiena al posto di lei. Né il chip di autorità né l’interruttore di Saturn funzionano più su di lui. Kuma riveste il pugno di Haki e colpisce l’Anziano, buttandolo a terra.',
-          en: 'On Egghead, [[jewelry-bonney|Bonney]] has just learned from [[jaygarcia-saturn|Saturn]] that he is the one who gave her her power, and the Marines are ready to fire on her. Then Kuma appears in the distance, tattered, and charges into the soldiers; their shots do not bring him down. He pulls Bonney away and lets Saturn pierce his back instead of her. Neither the authority chip nor Saturn’s kill switch works on him any more. Kuma coats his fist in Haki and punches the Elder, knocking him down.',
+          it: 'Su Egghead, [[jewelry-bonney|Bonney]] ha appena saputo da [[jaygarcia-saturn|Saturn]] che è stato lui a darle il suo potere, e i Marine sono pronti a spararle. Allora Kuma compare in lontananza, a brandelli, e si scaglia contro i soldati; i loro colpi non lo abbattono. Si mette in mezzo e lascia che Saturn gli trafigga la schiena al posto di lei. Né il chip di autorità né l’interruttore di Saturn funzionano più su di lui. Kuma riveste il pugno di Haki e colpisce l’Anziano, buttandolo a terra.',
+          en: 'On Egghead, [[jewelry-bonney|Bonney]] has just learned from [[jaygarcia-saturn|Saturn]] that he is the one who gave her her power, and the Marines are ready to fire on her. Then Kuma appears in the distance, tattered, and charges into the soldiers; their shots do not bring him down. He puts himself between them and lets Saturn pierce his back instead of her. Neither the authority chip nor Saturn’s kill switch works on him any more. Kuma coats his fist in Haki and punches the Elder, knocking him down.',
         },
       },
     },
