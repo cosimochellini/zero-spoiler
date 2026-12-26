@@ -457,7 +457,7 @@ const riverlands = {
   },
   rayGreyWindPast: {
     character: 'grey-wind',
-    type: { en: 'Wolf in his keeping', it: 'Lupo affidato a lui' },
+    type: { en: 'Wolf left with him', it: 'Lupo lasciato con lui' },
     summary: {
       en: 'Robb’s direwolf, which would not go through the gatehouse of the Twins. Robb left Raynald outside with him.',
       it: 'Il metalupo di Robb, che non voleva passare dal corpo di guardia delle Torri Gemelle. Robb aveva lasciato Raynald fuori con lui.',
@@ -473,7 +473,7 @@ const riverlands = {
   },
   jeyRobbDead: {
     character: 'robb-stark',
-    type: { en: 'Husband', it: 'Marito' },
+    type: { en: 'Late husband', it: 'Marito defunto' },
     summary: {
       en: 'The king she married, who left her at Riverrun to ride to the Twins for Edmure’s wedding. He was killed at the wedding feast.',
       it: 'Il re che aveva sposato, che l’aveva lasciata a Delta delle Acque per andare alle nozze di Edmure alle Torri Gemelle. Alla festa nuziale è stato ucciso.',
@@ -507,10 +507,13 @@ const riverlands = {
   },
   rolGreyWind: {
     character: 'grey-wind',
-    type: { en: 'Wolf that growls at him', it: 'Lupo che gli ringhia contro' },
+    type: {
+      en: 'Wolf that growled at him',
+      it: 'Lupo che gli ringhiava contro',
+    },
     summary: {
-      en: 'Robb’s direwolf, which growls whenever Rolph comes near.',
-      it: 'Il metalupo di Robb, che ringhia ogni volta che Rolph gli si avvicina.',
+      en: 'Robb’s direwolf, which growled whenever Rolph came near.',
+      it: 'Il metalupo di Robb, che ringhiava ogni volta che Rolph gli si avvicinava.',
     },
   },
   rolCatelyn: {
@@ -531,7 +534,7 @@ const riverlands = {
   },
   rolRobbDead: {
     character: 'robb-stark',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'The king who married his niece and sent Rolph to the Golden Tooth with a Lannister prisoner. He was killed at the Twins.',
       it: 'Il re che aveva sposato sua nipote e mandato Rolph al Dente d’Oro con un prigioniero Lannister. È stato ucciso alle Torri Gemelle.',
@@ -597,7 +600,7 @@ const riverlands = {
   },
   rayRobbDead: {
     character: 'robb-stark',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'His sister’s husband, whose banner Raynald bore to the Twins. He was killed at the wedding feast.',
       it: 'Il marito di sua sorella, di cui Raynald aveva portato lo stendardo alle Torri Gemelle. È stato ucciso alla festa nuziale.',
@@ -840,7 +843,7 @@ const riverlands = {
   },
   lotEdmureFeast: {
     character: 'edmure-tully',
-    type: { en: 'Bridegroom', it: 'Sposo' },
+    type: { en: 'Sister’s husband', it: 'Marito della sorella' },
     summary: {
       en: 'Lord Hoster’s son, who married Roslin at the Twins and was carried off to the bedding.',
       it: 'Il figlio di lord Hoster, che ha sposato Roslin alle Torri Gemelle ed è stato portato via per la cerimonia della consumazione.',
@@ -885,10 +888,7 @@ const riverlands = {
   },
   wriRobbDead: {
     character: 'robb-stark',
-    type: {
-      en: 'King who broke his word',
-      it: 'Re che ha mancato alla parola',
-    },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'The king who broke his vow to marry a Frey and heard the envoys’ terms at Riverrun. He was killed at the Twins.',
       it: 'Il re che aveva mancato alla promessa di sposare una Frey e ascoltato le condizioni degli inviati a Delta delle Acque. È stato ucciso alle Torri Gemelle.',
@@ -930,10 +930,10 @@ const riverlands = {
   },
   rosRobbShow: {
     character: 'robb-stark',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
       en: 'The king who broke his promise to marry one of her sisters, and apologised to them at the Twins. He was killed there after the wedding.',
-      it: 'Il re che aveva mancato alla promessa di sposare una delle sue sorelle, e a loro si era scusato alle Torri Gemelle. È stato ucciso lì dopo le nozze.',
+      it: 'Il re che aveva mancato alla promessa di sposare una delle sorelle di Roslin, e a loro si era scusato alle Torri Gemelle. È stato ucciso lì dopo le nozze.',
     },
   },
   rosCatelynShow: {
@@ -946,7 +946,7 @@ const riverlands = {
   },
   rosTalisa: {
     character: 'talisa-maegyr',
-    type: { en: 'King’s wife', it: 'Moglie del re' },
+    type: { en: 'Late king’s wife', it: 'Moglie del re defunto' },
     summary: {
       en: 'The woman Robb married instead of a Frey. She was killed at the wedding feast.',
       it: 'La donna che Robb aveva sposato al posto di una Frey. È stata uccisa alla festa nuziale.',
@@ -978,10 +978,10 @@ const riverlands = {
   },
   rosRobbBook: {
     character: 'robb-stark',
-    type: { en: 'King', it: 'Re' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The king who broke his promise to marry a Frey, and came to the Twins to apologise. He was killed at her wedding feast.',
-      it: 'Il re che aveva mancato alla promessa di sposare una Frey ed era venuto alle Torri Gemelle a scusarsi. È stato ucciso al suo banchetto di nozze.',
+      en: 'The king who broke his promise to marry a Frey, and came to the Twins to apologise. He was killed at Roslin’s wedding feast.',
+      it: 'Il re che aveva mancato alla promessa di sposare una Frey ed era venuto alle Torri Gemelle a scusarsi. È stato ucciso al banchetto di nozze di Roslin.',
     },
   },
   rosCatelynBook: {
@@ -4432,10 +4432,10 @@ const riverlands5 = {
   // Lem, the books: Brienne VIII (268).
   lemBrienne268: {
     character: 'brienne-of-tarth',
-    type: { en: 'Prisoner', it: 'Prigioniera' },
+    type: { en: 'Accused', it: 'Accusata' },
     summary: {
-      en: 'The wounded woman the outlaws carry to Lady Stoneheart. Lem, now wearing Sandor Clegane’s helm, tells Brienne that Lady Stoneheart wants Brienne hanged.',
-      it: 'La donna ferita che i fuorilegge portano da Lady Stoneheart. Lem, che ora porta l’elmo di Sandor Clegane, dice a Brienne che Lady Stoneheart vuole Brienne impiccata.',
+      en: 'The wounded woman the outlaws carried to Lady Stoneheart. Lem, now wearing Sandor Clegane’s helm, told Brienne that Lady Stoneheart wanted Brienne hanged.',
+      it: 'La donna ferita che i fuorilegge hanno portato da Lady Stoneheart. Lem, che ora porta l’elmo di Sandor Clegane, ha detto a Brienne che Lady Stoneheart voleva Brienne impiccata.',
     },
   },
   lemCatelyn268: {
@@ -4476,13 +4476,13 @@ const riverlands5 = {
     character: 'jaime-lannister',
     type: { en: 'Captor', it: 'Carceriere' },
     summary: {
-      en: 'The Lord Commander who takes Riverrun. When Jeyne’s mother moves to slap Jeyne, Jaime steps in and gently sends Jeyne from the room, then sends Jeyne west under guard.',
-      it: 'Il Lord Comandante che prende Delta delle Acque. Quando la madre di Jeyne fa per schiaffeggiare Jeyne, Jaime interviene e fa uscire Jeyne con gentilezza, poi manda Jeyne a ovest sotto scorta.',
+      en: 'The Lord Commander who took Riverrun. When Jeyne’s mother moved to slap Jeyne, Jaime stepped in and gently sent Jeyne from the room, then sent Jeyne west under guard.',
+      it: 'Il Lord Comandante che ha preso Delta delle Acque. Quando la madre di Jeyne ha fatto per schiaffeggiare Jeyne, Jaime è intervenuto e ha fatto uscire Jeyne con gentilezza, poi ha mandato Jeyne a ovest sotto scorta.',
     },
   },
   jeyBrynden270: {
     character: 'brynden-tully',
-    type: { en: 'Protector', it: 'Protettore' },
+    type: { en: 'Robb’s great-uncle', it: 'Prozio di Robb' },
     summary: {
       en: 'Robb’s great-uncle, who escaped when Edmure yielded the castle.',
       it: 'Il prozio di Robb, fuggito quando Edmure ha ceduto il castello.',
@@ -4492,8 +4492,8 @@ const riverlands5 = {
     character: 'edmure-tully',
     type: { en: 'Fellow prisoner', it: 'Compagno di prigionia' },
     summary: {
-      en: 'Robb’s uncle, who yielded Riverrun to Jaime. Edmure is sent west as a prisoner with Jeyne.',
-      it: 'Lo zio di Robb, che ha ceduto Delta delle Acque a Jaime. Edmure viene mandato prigioniero a ovest insieme a Jeyne.',
+      en: 'Robb’s uncle, who yielded Riverrun to Jaime. Edmure was sent west as a prisoner with Jeyne.',
+      it: 'Lo zio di Robb, che ha ceduto Delta delle Acque a Jaime. Edmure è stato mandato prigioniero a ovest insieme a Jeyne.',
     },
   },
   // Ryman Frey, the books: Jaime VI (264). He is hanged by the outlaws
@@ -4526,7 +4526,7 @@ const riverlands5 = {
   },
   ghoBeric268: {
     character: 'beric-dondarrion',
-    type: { en: 'Lord back from death', it: 'Lord tornato dalla morte' },
+    type: { en: 'Late lord', it: 'Lord defunto' },
     summary: {
       en: 'The lord who led the outlaws, on whom she smelled the grave. Beric has died, giving Catelyn the kiss of life.',
       it: 'Il signore che guidava i fuorilegge, su cui sentiva l’odore della tomba. Beric è morto dando a Catelyn il bacio della vita.',
@@ -5061,6 +5061,100 @@ const kingsLanding6 = {
     summary: {
       en: 'Cersei’s uncle, the Lord Regent, whom Cersei asks to bring Qyburn a white cloak for Qyburn’s champion.',
       it: 'Lo zio di Cersei, lord reggente, a cui Cersei chiede di portare a Qyburn un mantello bianco per il campione di Qyburn.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+const riverlands6 = {
+  // Walder Rivers, the books: the embassy told in the past from Catelyn VII
+  // (195). The ghost of High Heart, the books: the wedding past at 268.
+  wriWalder195: {
+    character: 'walder-frey',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, the lord of the Twins, whose terms he and Lothar brought to Riverrun.',
+      it: 'Suo padre, il signore delle Torri Gemelle, di cui lui e Lothar hanno portato le condizioni a Delta delle Acque.',
+    },
+  },
+  wriLothar195: {
+    character: 'lothar-frey',
+    type: { en: 'Half-brother', it: 'Fratellastro' },
+    summary: {
+      en: 'His father’s son, who spoke for Lord Walder at Riverrun.',
+      it: 'Il figlio di suo padre, che ha parlato per lord Walder a Delta delle Acque.',
+    },
+  },
+  ghoArya268: {
+    character: 'arya-stark',
+    type: { en: 'Girl she sent away', it: 'Ragazza che ha scacciato' },
+    summary: {
+      en: 'A girl among the outlaws who frightened her. She bade the girl leave, then told Beric to seek the girl’s mother at the Twins, where a wedding was to be held.',
+      it: 'Una ragazza tra i fuorilegge che la spaventava. Le ha ordinato di andarsene, poi ha detto a Beric di cercare la madre di lei alle Torri Gemelle, dove ci sarebbe stato un matrimonio.',
+    },
+  },
+
+  lotWalder60: {
+    character: 'walder-frey',
+    type: { en: 'Late father', it: 'Padre defunto' },
+    summary: {
+      en: 'His father, who blamed Lothar and Walder Rivers for losing Riverrun. Arya Stark served Lord Walder a pie made from the two sons, then cut Lord Walder’s throat.',
+      it: 'Suo padre, che ha accusato Lothar e Walder Rivers di aver perso Delta delle Acque. Arya Stark ha servito a lord Walder un pasticcio fatto con i due figli, poi gli ha tagliato la gola.',
+    },
+  },
+  lotRivers60: {
+    character: 'walder-rivers',
+    type: { en: 'Late brother', it: 'Fratello defunto' },
+    summary: {
+      en: 'Lord Walder’s bastard son, who shared the blame for losing Riverrun with Lothar. Arya Stark killed them both.',
+      it: 'Il figlio bastardo di lord Walder, che con Lothar ha avuto la colpa della perdita di Delta delle Acque. Arya Stark li ha uccisi entrambi.',
+    },
+  },
+  lotArya60: {
+    character: 'arya-stark',
+    type: { en: 'Killer', it: 'Assassina' },
+    summary: {
+      en: 'Arya Stark, disguised as a serving girl at the Twins, who killed Lothar and baked him into a pie for Lord Walder.',
+      it: 'Arya Stark, travestita da serva alle Torri Gemelle, che ha ucciso Lothar e lo ha cotto in un pasticcio per lord Walder.',
+    },
+  },
+  wriWalder60: {
+    character: 'walder-frey',
+    type: { en: 'Late father', it: 'Padre defunto' },
+    summary: {
+      en: 'His father, who blamed Walder Rivers and Lothar for losing Riverrun. Arya Stark served Lord Walder a pie made from the two sons, then cut Lord Walder’s throat.',
+      it: 'Suo padre, che ha accusato Walder Rivers e Lothar di aver perso Delta delle Acque. Arya Stark ha servito a lord Walder un pasticcio fatto con i due figli, poi gli ha tagliato la gola.',
+    },
+  },
+  wriLothar60: {
+    character: 'lothar-frey',
+    type: { en: 'Late brother', it: 'Fratello defunto' },
+    summary: {
+      en: 'Lord Walder’s son, who shared the blame for losing Riverrun with Walder Rivers. Arya Stark killed them both.',
+      it: 'Il figlio di lord Walder, che con Walder Rivers ha avuto la colpa della perdita di Delta delle Acque. Arya Stark li ha uccisi entrambi.',
+    },
+  },
+  wriArya60: {
+    character: 'arya-stark',
+    type: { en: 'Killer', it: 'Assassina' },
+    summary: {
+      en: 'Arya Stark, disguised as a serving girl at the Twins, who killed Walder Rivers and baked him into a pie for Lord Walder.',
+      it: 'Arya Stark, travestita da serva alle Torri Gemelle, che ha ucciso Walder Rivers e lo ha cotto in un pasticcio per lord Walder.',
+    },
+  },
+  rosEdmure60: {
+    character: 'edmure-tully',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'The lord she married at the Twins, the father of her son. After yielding Riverrun, Edmure is back in the dungeons of the Twins.',
+      it: 'Il lord che ha sposato alle Torri Gemelle, padre di suo figlio. Dopo aver ceduto Delta delle Acque, Edmure è di nuovo nelle segrete delle Torri Gemelle.',
+    },
+  },
+  rosWalder60: {
+    character: 'walder-frey',
+    type: { en: 'Late father', it: 'Padre defunto' },
+    summary: {
+      en: 'Her father, who gave her to Edmure. Arya Stark cut Walder’s throat in the hall of the Twins.',
+      it: 'Suo padre, che l’ha data in sposa a Edmure. Arya Stark ha tagliato la gola a Walder nella sala delle Torri Gemelle.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -6225,6 +6319,18 @@ export const season3Relationships = {
         riverlands.lotGreyWindPast,
       ],
     },
+    // Stage 6 (#1970), the show: "The Winds of Winter" (60), his show gate,
+    // where he dies.
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        riverlands6.lotWalder60,
+        riverlands6.lotRivers60,
+        riverlands6.lotArya60,
+      ],
+    },
   ],
   // As Lothar: the books' Catelyn IV (179), and Robb's death in Catelyn
   // VII (195).
@@ -6240,9 +6346,21 @@ export const season3Relationships = {
       chapter: 195,
       source: 'chapter',
       value: [
-        riverlands.wriWalder,
-        riverlands.wriLothar,
+        riverlands6.wriWalder195,
+        riverlands6.wriLothar195,
         riverlands.wriRobbDead,
+      ],
+    },
+    // Stage 6 (#1970), the show: "The Winds of Winter" (60), his show gate,
+    // where he dies.
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        riverlands6.wriWalder60,
+        riverlands6.wriLothar60,
+        riverlands6.wriArya60,
       ],
     },
   ],
@@ -6277,6 +6395,20 @@ export const season3Relationships = {
         riverlands.rosLothar,
         riverlands.rosRobbBook,
         riverlands.rosCatelynBook,
+      ],
+    },
+    // Stage 6 (#1970), the show: "The Winds of Winter" (60), where her father
+    // dies.
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        riverlands6.rosEdmure60,
+        riverlands6.rosWalder60,
+        riverlands.rosRobbShow,
+        riverlands.rosCatelynShow,
+        riverlands.rosTalisa,
       ],
     },
   ],
@@ -8216,7 +8348,7 @@ export const season3Relationships = {
       source: 'chapter',
       value: [
         riverlands5.ghoBeric268,
-        brotherhood.ghoArya187,
+        riverlands6.ghoArya268,
         brotherhood.ghoTom187,
         brotherhood.ghoLem187,
         brotherhood.ghoGreenbeard187,

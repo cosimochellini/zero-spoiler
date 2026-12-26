@@ -1294,7 +1294,7 @@ const REFRESHED: Refreshed[] = [
     person: 'ramsay-snow',
     unit: 'episode',
     from: 52,
-    to: 60,
+    to: 53,
     fresh: {
       en: 'whose hunters Brienne and Podrick',
       it: 'i cui cacciatori Brienne e Podrick',
@@ -1402,7 +1402,7 @@ const REFRESHED: Refreshed[] = [
     person: 'brynden-tully',
     unit: 'episode',
     from: 55,
-    to: 60,
+    to: 57,
     fresh: {
       en: 'who took back Riverrun',
       it: 'che ha ripreso Delta delle Acque',
@@ -1414,7 +1414,7 @@ const REFRESHED: Refreshed[] = [
     person: 'brynden-tully',
     unit: 'episode',
     from: 55,
-    to: 60,
+    to: 57,
     fresh: {
       en: 'who took back Riverrun',
       it: 'che ha ripreso Delta delle Acque',
@@ -1483,7 +1483,7 @@ const REFRESHED: Refreshed[] = [
     person: 'theon-greyjoy',
     unit: 'episode',
     from: 51,
-    to: 60,
+    to: 57,
     fresh: {
       en: 'killed a hunter who had Pod down',
       it: 'ha ucciso un cacciatore che aveva atterrato Pod',
@@ -1507,7 +1507,7 @@ const REFRESHED: Refreshed[] = [
     person: 'ramsay-snow',
     unit: 'episode',
     from: 52,
-    to: 60,
+    to: 53,
     fresh: { en: 'His former master', it: 'Il suo ex padrone' },
     stale: { en: 'His master,', it: 'Il suo padrone,' },
   },
@@ -2250,6 +2250,18 @@ function countsOf(from: number, to: number): number[] {
  */
 const SPLIT: Partial<Record<string, Unit>> = { 'davos-seaworth': 'chapter' }
 
+/**
+ * Steps of this group's owners that the Riverlands and Iron Islands table
+ * pins (#1970, thronesSeason6RiverlandsRelationships.test.ts): Theon and
+ * Yara at Pyke and the kingsmoot, Brienne and Podrick at Riverrun.
+ */
+const PINNED_ELSEWHERE: Partial<Record<string, string[]>> = {
+  'asha-greyjoy': ['episode 52', 'episode 54', 'episode 55'],
+  'brienne-of-tarth': ['chapter 320', 'episode 58'],
+  'podrick-payne': ['episode 58'],
+  'theon-greyjoy': ['episode 54', 'episode 55'],
+}
+
 describe('Game of Thrones sixth-stage North pin table', () => {
   it.each([...new Set(PINS.map(({ owner }) => owner))])(
     'lists a row for every stage-6 entry of %s',
@@ -2261,7 +2273,10 @@ describe('Game of Thrones sixth-stage North pin table', () => {
           .filter((step) => {
             const unit = SPLIT[owner]
 
-            return unit === undefined || step.startsWith(unit)
+            return (
+              (unit === undefined || step.startsWith(unit))
+              && !(PINNED_ELSEWHERE[owner] ?? []).includes(step)
+            )
           })
           .toSorted((a, b) => a.localeCompare(b)),
       )

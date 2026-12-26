@@ -988,7 +988,31 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
   },
   { group: 'Meereen and the Dothraki', issue: '#1968', owners: [] },
   { group: 'Tyrion’s road and the Golden Company', issue: '#1969', owners: [] },
-  { group: 'The Riverlands and the Iron Islands', issue: '#1970', owners: [] },
+  {
+    group: 'The Riverlands and the Iron Islands',
+    issue: '#1970',
+    // Jaime’s show side from "The Broken Man" (57) and his book side are
+    // this group’s, but he stays in the King’s Landing row. Theon’s show steps
+    // at 54 and 55, Asha’s at 52, 54 and 55, and Brienne’s and Podrick’s
+    // Riverrun steps are this group’s too, with the owners in the North row
+    // (#1965); thronesSeason6RiverlandsRelationships.test.ts pins those steps.
+    owners: [
+      'aeron-greyjoy',
+      'balon-greyjoy',
+      'beric-dondarrion',
+      'bronn',
+      'brynden-tully',
+      'dagmer',
+      'edmure-tully',
+      'euron-greyjoy',
+      'lothar-frey',
+      'roslin-frey',
+      'sandor-clegane',
+      'thoros-of-myr',
+      'walder-frey',
+      'walder-rivers',
+    ],
+  },
   { group: 'Dorne and the Reach', issue: '#1971', owners: [] },
 ]
 
@@ -19202,8 +19226,8 @@ describe.each(LOCALES)(
         owner: 'hyle-hunt',
         at: 268,
         person: 'brienne-of-tarth',
-        en: 'Fellow captive',
-        it: 'Compagna di prigionia',
+        en: 'Woman taken with him',
+        it: 'Donna presa con lui',
       },
       {
         owner: 'nimble-dick',
@@ -19637,8 +19661,8 @@ describe.each(LOCALES)(
     })
 
     // The Reaver (255) tells that Asha has fled the Iron Islands: her own
-    // page turns the kingsmoot to the past there, at an episode (55) free
-    // of her show entries (30, 36).
+    // page turns the kingsmoot to the past there, at an episode (51) free
+    // of her show entries (30, 36, then 52 on, #1970).
     it('turns Asha’s kingsmoot to the past on her page at 255', () => {
       const fled = locale === 'it' ? /è fuggita/u : /has fled/u
 
@@ -19653,7 +19677,7 @@ describe.each(LOCALES)(
       expect(said('asha-greyjoy', 'balon-greyjoy', ch(255))).toMatch(
         locale === 'it' ? /ha reclamato/u : /\bclaimed\b/u,
       )
-      expect(projected('asha-greyjoy', ep(55), locale)).toStrictEqual(
+      expect(projected('asha-greyjoy', ep(51), locale)).toStrictEqual(
         projected('asha-greyjoy', ep(36), locale),
       )
     })
@@ -19775,7 +19799,8 @@ describe.each(LOCALES)(
         expect(projected(owner, ep(58), locale)).toStrictEqual([])
       }
 
-      expect(projected('euron-greyjoy', ep(55), locale)).toStrictEqual([])
+      // Euron's show page opens at his gate, "The Door" (55, #1970).
+      expect(projected('euron-greyjoy', ep(54), locale)).toStrictEqual([])
     })
   },
 )
