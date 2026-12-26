@@ -299,7 +299,8 @@ const MOVES = [
     chapter: 474,
     episode: 369,
     before: 'Blackbeard Pirates, captain; formerly of the Whitebeard Pirates',
-    after: 'Blackbeard Pirates, captain; Seven Warlords',
+    after:
+      'Blackbeard Pirates, captain; Seven Warlords; formerly of the Whitebeard Pirates',
   },
   {
     id: 'gecko-moria',
