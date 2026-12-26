@@ -1069,7 +1069,14 @@ export const wano: OnePieceSaga = {
         it: 'È uno dei Tobiroppo, i sei headliner più forti dei Pirati delle Cento Bestie, e viene mandato in missione insieme a X Drake, un altro dei sei. Quando Drake chiede perché per questo lavoro servano proprio loro due, Page One risponde che serve a dare una lezione esemplare: tutta Wano deve vedere che cosa succede a chi si mette contro la ciurma.',
         en: 'He is one of the Tobiroppo, the six strongest headliners of the Beasts Pirates, and he is sent out with X Drake, another of the six. When Drake asks why the job needs the two of them, Page One says it is to set an example: everyone in Wano should see what happens to anyone who crosses the crew.',
       },
-      status: [{ episode: 923, chapter: 929, value: 'alive' }],
+      status: [
+        { episode: 923, chapter: 929, value: 'alive' },
+        // Who’s-Who’s men hold him down on the cover of chapter 1140 (at 1139 the
+        // two are silhouettes); Yamato has freed them on that of 1145. No
+        // episode adapts it yet.
+        { episode: 1180, chapter: 1140, source: 'chapter', value: 'captured' },
+        { episode: 1180, chapter: 1145, source: 'chapter', value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 923,
@@ -2017,7 +2024,14 @@ export const wano: OnePieceSaga = {
         it: 'È una dei sei ufficiali di punta dell’Imperatore, e Page One, che la chiama sorella maggiore, è un altro. Mentre i sei aspettano di essere chiamati, litiga con il fratello e dice a Sasaki di smetterla di scherzare quando lui lo punzecchia. Quando chiede se Kaido sia stupido, gli altri la rimproverano.',
         en: 'She is one of the Emperor’s six leading officers, and Page One, who calls her his elder sister, is another. While the six wait to be called, she quarrels with her brother and tells Sasaki to stop messing around when he needles him. When she asks whether Kaido is stupid, the others turn on her.',
       },
-      status: [{ episode: 982, value: 'alive' }],
+      status: [
+        { episode: 982, value: 'alive' },
+        // Who’s-Who has her chained to a dartboard on the cover of chapter 1140
+        // (at 1139 the two are silhouettes); Yamato has freed her on that of
+        // 1145. No episode adapts it yet.
+        { episode: 1180, chapter: 1140, source: 'chapter', value: 'captured' },
+        { episode: 1180, chapter: 1145, source: 'chapter', value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 982,

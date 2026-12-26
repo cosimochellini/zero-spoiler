@@ -1159,6 +1159,14 @@ const retained = {
       it: 'Hajrudin stringe amicizia con Lord da bambino e in seguito ne fa il navigatore della propria ciurma.',
     },
   },
+  hajLokiFreed: {
+    character: 'loki',
+    type: { en: 'Half-brother he frees', it: 'Fratellastro che libera' },
+    summary: {
+      en: 'Once he knows how their father died, Hajrudin undoes Loki’s last cuff and asks him to fight for Elbaph with him.',
+      it: 'Quando sa come è morto il padre, Hajrudin toglie a Loki l’ultima manetta e gli chiede di combattere con lui per Erbaf.',
+    },
+  },
   hajLokiHostile: {
     character: 'loki',
     type: {
@@ -3476,8 +3484,8 @@ export const dressrosaRelationships = {
     },
   ],
   // Family and Road's friendship are checked against 1160/1130 and
-  // 1167/1137, resentment updated at 1173/1143. Later reconciliation is out of
-  // the archive.
+  // 1167/1137, resentment updated at 1173/1143, and the
+  // reconciliation at chapter 1171, which no episode adapts yet.
   'hajrudin': [
     { episode: 644, chapter: 714, value: [retained.hajLuffyOpponent] },
     {
@@ -3522,6 +3530,18 @@ export const dressrosaRelationships = {
         retained.hajLuffy,
         retained.hajHarald,
         retained.hajLokiHostile,
+        retained.hajRoad,
+        retained.hajUsopp,
+      ],
+    },
+    {
+      episode: 1180,
+      chapter: 1171,
+      source: 'chapter',
+      value: [
+        retained.hajLuffy,
+        retained.hajHarald,
+        retained.hajLokiFreed,
         retained.hajRoad,
         retained.hajUsopp,
       ],

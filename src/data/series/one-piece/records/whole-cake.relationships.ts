@@ -1110,6 +1110,41 @@ const links = {
       it: 'Jarl racconta che l’attacco di Loki gli ha conficcato una spada in testa quattordici anni prima.',
     },
   },
+  'jarulLokiHelped': {
+    character: 'loki',
+    type: { en: 'Prince he helps', it: 'Principe che aiuta' },
+    summary: {
+      en: 'Jarul sends Loki to the royal family’s devil fruit and stabs Harald to keep him from eating it.',
+      it: 'Jarl manda Loki a prendere il frutto del diavolo della famiglia reale e trafigge Harald per impedirgli di mangiarlo.',
+    },
+  },
+  'jarulLokiSecret': {
+    character: 'loki',
+    type: {
+      en: 'Prince whose secret he keeps',
+      it: 'Principe di cui mantiene il segreto',
+    },
+    summary: {
+      en: 'At Loki’s request Jarul hides how Harald died, and later protects him from those who want him executed.',
+      it: 'Su richiesta di Loki, Jarl nasconde come è morto Harald, e in seguito lo protegge da chi vuole la sua esecuzione.',
+    },
+  },
+  'jarulLokiCleared': {
+    character: 'loki',
+    type: { en: 'Prince he clears', it: 'Principe che scagiona' },
+    summary: {
+      en: 'Jarul tells all of Elbaph that Loki did not murder Harald and chose to take the blame.',
+      it: 'Jarl dice a tutta Erbaf che Loki non ha assassinato Harald e che ha scelto di prendersi la colpa.',
+    },
+  },
+  'jarulHarald': {
+    character: 'harald',
+    type: { en: 'King who wounds him', it: 'Re che lo ferisce' },
+    summary: {
+      en: 'Under Im’s control, Harald drives a sword into Jarul’s head. Jarul survives.',
+      it: 'Sotto il controllo di Im, Harald conficca una spada nella testa di Jarl. Jarl sopravvive.',
+    },
+  },
   'jorulJarul': {
     character: 'jarul',
     type: { en: 'Lifelong comrade', it: 'Compagno di una vita' },
@@ -3046,6 +3081,39 @@ export const wholeCakeRelationships = {
       episode: 1167,
       chapter: 1137,
       value: [links.jarulLoki, links.jarulJorulDead, links.jarulLinlin],
+    },
+    {
+      episode: 1180,
+      chapter: 1169,
+      source: 'chapter',
+      value: [
+        links.jarulLokiHelped,
+        links.jarulHarald,
+        links.jarulJorulDead,
+        links.jarulLinlin,
+      ],
+    },
+    {
+      episode: 1180,
+      chapter: 1171,
+      source: 'chapter',
+      value: [
+        links.jarulLokiSecret,
+        links.jarulHarald,
+        links.jarulJorulDead,
+        links.jarulLinlin,
+      ],
+    },
+    {
+      episode: 1180,
+      chapter: 1172,
+      source: 'chapter',
+      value: [
+        links.jarulLokiCleared,
+        links.jarulHarald,
+        links.jarulJorulDead,
+        links.jarulLinlin,
+      ],
     },
   ],
   'donquixote-mjosgard': [

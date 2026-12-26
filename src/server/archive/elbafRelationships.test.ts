@@ -21,6 +21,144 @@ function projected(
   return withoutDrawings(relationshipsPage(id, bookmark, locale))
 }
 
+/**
+ * The royal family's cards past the anime (#2446): owner, target, the chapter
+ * that tells the step, and its type before and from that chapter.
+ */
+const ROYAL_STEPS: {
+  at: Record<Locale, string>
+  before?: Record<Locale, string>
+  chapter: number
+  owner: string
+  target: string
+}[] = [
+  {
+    owner: 'loki',
+    target: 'harald',
+    chapter: 1169,
+    before: {
+      en: 'Father who comes to his aid',
+      it: 'Padre che corre in suo aiuto',
+    },
+    at: {
+      en: 'Father who begs him to kill him',
+      it: 'Padre che lo supplica di ucciderlo',
+    },
+  },
+  {
+    owner: 'loki',
+    target: 'harald',
+    chapter: 1170,
+    before: {
+      en: 'Father who begs him to kill him',
+      it: 'Padre che lo supplica di ucciderlo',
+    },
+    at: {
+      en: 'Father he is forced to kill',
+      it: 'Padre che è costretto a uccidere',
+    },
+  },
+  {
+    owner: 'loki',
+    target: 'harald',
+    chapter: 1172,
+    before: {
+      en: 'Father he is forced to kill',
+      it: 'Padre che è costretto a uccidere',
+    },
+    at: {
+      en: 'Father he is cleared of murdering',
+      it: 'Padre del cui omicidio viene scagionato',
+    },
+  },
+  {
+    owner: 'loki',
+    target: 'hajrudin',
+    chapter: 1171,
+    before: { en: 'Half-brother he bullies', it: 'Fratellastro che maltratta' },
+    at: { en: 'Half-brother who frees him', it: 'Fratellastro che lo libera' },
+  },
+  {
+    owner: 'harald',
+    target: 'loki',
+    chapter: 1169,
+    before: {
+      en: 'Son he asks to cooperate',
+      it: 'Figlio a cui chiede di collaborare',
+    },
+    at: {
+      en: 'Son he begs to kill him',
+      it: 'Figlio che supplica di ucciderlo',
+    },
+  },
+  {
+    owner: 'harald',
+    target: 'loki',
+    chapter: 1170,
+    before: {
+      en: 'Son he begs to kill him',
+      it: 'Figlio che supplica di ucciderlo',
+    },
+    at: {
+      en: 'Son who kills him at his request',
+      it: 'Figlio che lo uccide su sua richiesta',
+    },
+  },
+  {
+    owner: 'harald',
+    target: 'jarul',
+    chapter: 1169,
+    before: { en: 'Elder he consults', it: 'Anziano che consulta' },
+    at: { en: 'Elder he wounds', it: 'Anziano che ferisce' },
+  },
+  {
+    owner: 'hajrudin',
+    target: 'loki',
+    chapter: 1171,
+    before: {
+      en: 'Half-brother he resents',
+      it: 'Fratellastro verso cui prova rancore',
+    },
+    at: { en: 'Half-brother he frees', it: 'Fratellastro che libera' },
+  },
+  {
+    owner: 'jarul',
+    target: 'loki',
+    chapter: 1169,
+    before: {
+      en: 'Prince accused of attacking him',
+      it: 'Principe accusato di averlo aggredito',
+    },
+    at: { en: 'Prince he helps', it: 'Principe che aiuta' },
+  },
+  {
+    owner: 'jarul',
+    target: 'harald',
+    chapter: 1169,
+    at: { en: 'King who wounds him', it: 'Re che lo ferisce' },
+  },
+  {
+    owner: 'jarul',
+    target: 'loki',
+    chapter: 1171,
+    before: { en: 'Prince he helps', it: 'Principe che aiuta' },
+    at: {
+      en: 'Prince whose secret he keeps',
+      it: 'Principe di cui mantiene il segreto',
+    },
+  },
+  {
+    owner: 'jarul',
+    target: 'loki',
+    chapter: 1172,
+    before: {
+      en: 'Prince whose secret he keeps',
+      it: 'Principe di cui mantiene il segreto',
+    },
+    at: { en: 'Prince he clears', it: 'Principe che scagiona' },
+  },
+]
+
 /** All that Gunko's page sends, as one text. */
 function gunkoPage(bookmark: Bookmark, locale: Locale): string {
   return JSON.stringify(opCharacterPage('gunko', bookmark, locale))
@@ -168,6 +306,16 @@ describe.each(LOCALES)('Elbaf verified revelations in %s', (locale) => {
       expect(pair('shepherd-sommers', 'shakky', bookmark)).toBeUndefined()
     }
   })
+
+  it.each(ROYAL_STEPS)(
+    'moves $owner’s card on $target at chapter $chapter, never in the anime',
+    ({ at, before, chapter, owner, target }) => {
+      expect(pair(owner, target, ch(chapter - 1))?.type).toBe(before?.[locale])
+      expect(pair(owner, target, ch(chapter))?.type).toBe(at[locale])
+
+      expect(pair(owner, target, ep(1300))?.type).not.toBe(at[locale])
+    },
+  )
 
   it('keeps Ragnir’s later living identity outside the authored cutoff', () => {
     expect(projected('ragnir', ch(1140), locale)).toStrictEqual([])
