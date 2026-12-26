@@ -10694,6 +10694,54 @@ export const season1Chronicles = {
         en: '[[arya-stark|Arya]] comes back to the temple from the brothel and returns the face she wore to kill Ser [[meryn-trant|Meryn Trant]]. Jaqen and a girl of the temple are waiting: Meryn’s life was not Arya’s to take, and a debt must be paid. The girl holds Arya while Jaqen takes out a vial, but it is Jaqen who drinks the poison and falls. Arya cries out that Jaqen was her friend. Then she hears Jaqen’s voice behind her: the girl now wears Jaqen’s face, and says that the man on the floor was no one. Arya peels face after face from the body until she finds her own. Then she loses her sight.',
       },
     ),
+    // The sixth stage, Braavos (#1976). The show alone, as in the fifth
+    // stage: the stories of 52 and 53 sit at The Blind Girl (317), which
+    // those episode pages list for Braavos, and the rest at 344, since no
+    // Dance chapter tells them. The books' Jaqen is only mentioned in Arya's
+    // chapters of A Dance with Dragons, so he has no book story there.
+    onScreen(
+      [52, 317],
+      { it: 'Nessun nome da dare', en: 'No name to give' },
+      {
+        it: '[[arya-stark|Arya]], cieca, chiede l’elemosina per le strade di Braavos, dove una ragazza del tempio va ogni giorno a picchiarla con un bastone. Un giorno Arya prova a reagire, ma a fermare il colpo è Jaqen, che la stava osservando. Jaqen le promette che, se dirà il suo nome, dormirà sotto un tetto, mangerà e riavrà la vista. Ogni volta Arya risponde di non avere un nome. Soddisfatto, Jaqen le dice di seguirlo, perché non è più una mendicante.',
+        en: 'The blind [[arya-stark|Arya]] begs in the streets of Braavos, where a girl of the temple comes each day to beat her with a staff. One day Arya tries to strike back, and it is Jaqen, who has been watching her, who stops the blow. He promises that if she says her name, she will sleep under a roof, eat and have her sight back. Each time, Arya answers that she has no name. Satisfied, Jaqen tells her to follow him, since she is a beggar no more.',
+      },
+    ),
+    onScreen(
+      [53, 317],
+      { it: 'La vista in cambio di un nome', en: 'Sight for a name' },
+      {
+        it: 'Nella Casa del Bianco e del Nero, Jaqen guarda una ragazza del tempio combattere contro [[arya-stark|Arya]], ancora cieca, ed è contento di vedere che Arya sa difendersi senza gli occhi. Le offre di restituirle la vista se gli dirà il suo nome, e ancora una volta Arya risponde di non averne uno. Jaqen riempie una ciotola con l’acqua della fonte del tempio e gliela porge. Arya esita, perché quell’acqua ha ucciso altri, ma Jaqen le ricorda che chi è nessuno non ha niente da temere. Arya beve, e la vista le ritorna.',
+        en: 'In the House of Black and White, Jaqen watches a girl of the temple fight the still blind [[arya-stark|Arya]], and is pleased to see Arya defend herself without her eyes. He offers Arya her sight in return for her name, and once again she answers that she has none. Jaqen fills a bowl with water from the temple’s well and hands it to her. Arya hesitates, since that water has killed others, but Jaqen reminds her that someone who is no one has nothing to fear. She drinks, and her sight comes back.',
+      },
+    ),
+    onScreen(
+      [55, 344],
+      {
+        it: 'Le origini degli Uomini senza volto',
+        en: 'Where the Faceless Men began',
+      },
+      {
+        it: 'Jaqen racconta ad [[arya-stark|Arya]] che i primi Uomini senza volto erano schiavi di Valyria, e che furono loro a fondare Braavos e la Casa del Bianco e del Nero. Poi le consegna una fiala e le affida un nuovo compito: la prossima a ricevere il dono del dio sarà un’attrice, [[lady-crane|Lady Crane]]. Arya osserva Lady Crane allo spettacolo e torna con un piano: in tutta la compagnia solo Lady Crane beve rum, quindi Arya intende avvelenarlo. Quando Arya ipotizza che a pagare per quella morte sia stata un’attrice più giovane, Jaqen la interrompe, perché chi serve non fa domande.',
+        en: 'Jaqen tells [[arya-stark|Arya]] that the first Faceless Men were slaves of Valyria, and that they founded Braavos and the House of Black and White. Then he hands her a vial and gives her a new task: the next to receive the god’s gift is an actress, [[lady-crane|Lady Crane]]. Arya watches Lady Crane at the play and comes back with a plan: Lady Crane alone of the company drinks rum, so Arya means to poison it. When Arya guesses that a younger actress has paid for the death, Jaqen cuts her short, since a servant does not ask questions.',
+      },
+    ),
+    onScreen(
+      [56, 344],
+      { it: 'La richiesta della ragazza', en: 'The girl’s request' },
+      {
+        it: 'A un’altra replica dello spettacolo, [[arya-stark|Arya]] avvelena il rum di [[lady-crane|Lady Crane]], poi glielo fa cadere di mano prima che l’attrice possa berlo. Una ragazza del tempio assiste alla scena, ne riferisce a Jaqen e gli chiede il permesso di uccidere Arya. Jaqen acconsente a malincuore: è un peccato, dice, perché Arya ha molte doti. Dà il permesso alla ragazza, ma le proibisce di far soffrire Arya.',
+        en: 'At another showing of the play, [[arya-stark|Arya]] poisons the rum of [[lady-crane|Lady Crane]], then knocks it from the actress’s hand before Lady Crane can drink. A girl of the temple sees it happen, reports to Jaqen and asks his leave to kill Arya. Jaqen agrees reluctantly. It is a shame, he says, since Arya has many gifts. He gives the girl leave, but forbids her to make Arya suffer.',
+      },
+    ),
+    onScreen(
+      [58, 344],
+      { it: 'La scia di sangue', en: 'The trail of blood' },
+      {
+        it: 'Mentre cammina per la Casa del Bianco e del Nero, Jaqen vede del sangue sul pavimento e lo segue fino alla Sala dei Volti. La scia si ferma davanti a un volto appena appeso alla parete, il volto della ragazza del tempio che Jaqen aveva mandato a uccidere [[arya-stark|Arya]]. Arya arriva alle spalle di Jaqen e gli punta contro Ago. Jaqen non oppone resistenza, e le dice che finalmente è diventata nessuno. Arya risponde di essere Arya Stark di Grande Inverno, e che sta tornando a casa. Jaqen annuisce con un lieve sorriso e la lascia andare.',
+        en: 'Walking through the House of Black and White, Jaqen sees blood on the floor and follows it into the Hall of Faces. The trail stops at a face newly hung on the wall, the face of the girl of the temple he sent to kill [[arya-stark|Arya]]. Arya comes up behind Jaqen and points Needle at him. Jaqen does not resist, and tells her that she has finally become no one. Arya gives her own name, Arya Stark of Winterfell, and says she is going home. Jaqen nods with a faint smile and lets her go.',
+      },
+    ),
   ],
   'rorge': [
     inBooks(
@@ -12564,6 +12612,94 @@ export const season1Chronicles = {
       {
         it: 'Come Cat dei Canali, di giorno Arya vende vongole per [[brusco|Brusco]] e di notte dorme accanto alle figlie del pescivendolo. Ogni volta che viene mandata fuori deve imparare tre cose nuove, e a ogni luna nera passa tre giorni al tempio. Una di quelle notti incontra [[dareon|Dareon]], un cantore dei Guardiani della notte che ha abbandonato i voti, e la diserzione la fa infuriare. Arya porta a Brusco le monete e un paio di stivali nuovi, poi va al tempio, dove l’[[waif|Orfana]] le insegna i veleni. Arya dice al sacerdote le tre cose nuove: l’ultima è che Dareon è morto, con la gola tagliata. Quando il sacerdote chiede chi abbia ucciso Dareon, Arya risponde: Arya della Casa Stark. Il sacerdote fa portare ad Arya del latte caldo dall’Orfana. La mattina dopo Arya si sveglia cieca.',
         en: 'As Cat of the Canals, Arya sells clams for [[brusco|Brusco]] by day and sleeps beside the fishmonger’s daughters by night. Each time she is sent out she must learn three new things, and at each black moon she spends three days at the temple. One such night she meets [[dareon|Dareon]], a singer of the Night’s Watch who has abandoned his vows, and his desertion angers her. She brings Brusco his coin and a pair of new boots, then goes to the temple, where the [[waif|waif]] teaches her poisons. Arya tells the priest her three new things: the last is that Dareon is dead, his throat cut. Asked who killed Dareon, she answers Arya of House Stark. The priest has the waif bring Arya warm milk. In the morning Arya wakes blind.',
+      },
+    ),
+    // The sixth stage, Braavos (#1976). A show story sits at The Blind Girl
+    // (317) for 51 to 53, the episodes whose pages list it for Braavos, and
+    // at 344 for the rest, which no Dance chapter tells: the playhouse, the
+    // flight, the Twins. A book story sits at the episode its chapter's step
+    // takes: 53 for The Blind Girl, with her sight given back, and 49 for The
+    // Ugly Little Girl, which "The Dance of Dragons" lists, with her
+    // acolyte's robe. The show's girl of the temple stays unnamed, and the
+    // kindly man is "the old priest", as in the fifth stage.
+    onScreen(
+      [51, 317],
+      { it: 'Mendicante e cieca', en: 'Begging blind' },
+      {
+        it: 'Cieca da quando ha perso la vista nella Sala dei Volti, Arya chiede l’elemosina per le strade di Braavos. Una ragazza del tempio le si avvicina con due bastoni e gliene dà uno. Arya dice che non può combattere, perché non vede, ma la ragazza comincia comunque a colpirla. Arya prova a difendersi e non ci riesce mai. Alla fine la ragazza si ferma e le dice che si rivedranno il giorno dopo.',
+        en: 'Blind since the Hall of Faces, Arya begs in the streets of Braavos. A girl of the temple comes up to her with two sticks and gives her one. Arya says that she cannot fight, since she cannot see, but the girl starts beating her anyway. Arya tries to defend herself and fails every time. At last the girl stops, and says that they will meet again the next day.',
+      },
+    ),
+    onScreen(
+      [52, 317],
+      { it: 'Non più mendicante', en: 'A beggar no more' },
+      {
+        it: 'Arya chiede ancora l’elemosina, cieca, per le strade di Braavos, quando la ragazza del tempio torna e le chiede il suo nome. Arya risponde di essere nessuno, e la ragazza la colpisce e dice di non crederle. Arya prova a reagire, ma a fermare il colpo è [[jaqen-hghar|Jaqen]]. Se Arya dirà il suo nome, promette Jaqen, quella notte dormirà sotto un tetto, mangerà e lui le restituirà la vista. Ogni volta Arya risponde di non avere un nome. Soddisfatto, Jaqen le dice di seguirlo: non è più una mendicante.',
+        en: 'Arya is still begging blind in the streets of Braavos when the girl of the temple comes back and asks her name. Arya answers that she is no one, and the girl hits her and says that she does not believe it. Arya tries to strike back, but it is [[jaqen-hghar|Jaqen]] who stops the blow. If she says her name, Jaqen promises, Arya will sleep under a roof that night, she will eat, and he will give her back her eyes. Each time Arya answers that she has no name. Satisfied, Jaqen tells her to follow him: she is no longer a beggar.',
+      },
+    ),
+    onScreen(
+      [53, 317],
+      { it: 'L’acqua della fonte', en: 'Water from the well' },
+      {
+        it: 'Di nuovo nella Casa del Bianco e del Nero, Arya, ancora cieca, si allena a combattere con una ragazza del tempio, che la colpisce ogni volta che mente. La ragazza le chiede della sua famiglia, del [[sandor-clegane|Mastino]] e dei nomi della sua lista, e Arya ammette di aver lasciato morire il Mastino invece di ucciderlo. Quando Arya ripete di essere nessuno, la ragazza prova a colpirla, ma questa volta Arya para il colpo e salta di lato. [[jaqen-hghar|Jaqen]] le offre di restituirle la vista in cambio del suo nome, e Arya non glielo dice. Allora Jaqen le porge una ciotola d’acqua della fonte del tempio. Altri sono morti bevendo quell’acqua, ma se Arya è nessuno, dice Jaqen, non ha niente da temere. Arya beve e torna a vedere. Quando Jaqen le chiede chi sia, risponde nessuno.',
+        en: 'Back in the House of Black and White, the still blind Arya spars with a girl of the temple, who strikes her whenever she lies. The girl asks about Arya’s family, [[sandor-clegane|the Hound]] and the names on her list, and Arya admits that she left the Hound to die rather than kill him. When Arya says again that she is no one, the girl swings at her, but this time Arya blocks the blow and leaps aside. [[jaqen-hghar|Jaqen]] offers her sight back for her name, and Arya will not give it. Then Jaqen hands her a bowl of water from the temple’s well. Others have died of that water, but if Arya is no one, Jaqen says, she has nothing to fear. Arya drinks and can see again. Asked who she is, she answers no one.',
+      },
+    ),
+    onScreen(
+      [55, 344],
+      { it: 'Un incarico a teatro', en: 'A task at the playhouse' },
+      {
+        it: 'La ragazza del tempio continua ad allenare Arya, e la deride per le sue nobili origini. [[jaqen-hghar|Jaqen]] racconta ad Arya che gli Uomini senza volto erano schiavi a Valyria, e che poi fondarono Braavos e la Casa del Bianco e del Nero. Le consegna una fiala: la prossima a ricevere il dono del dio sarà un’attrice, [[lady-crane|Lady Crane]]. A uno spettacolo sulla guerra a Westeros, Arya si diverte finché la commedia non mette in ridicolo suo padre, [[eddard-stark|Ned]], e la sua esecuzione. Dietro le quinte osserva Lady Crane, che interpreta Cersei, e la trova intelligente e perbene. In tutta la compagnia solo Lady Crane beve rum, così Arya propone a Jaqen di avvelenarlo. Quando Arya ipotizza che a pagare per quella morte sia stata un’attrice più giovane, Jaqen la interrompe: chi serve non fa domande.',
+        en: 'The girl of the temple keeps training Arya, and mocks her highborn past. [[jaqen-hghar|Jaqen]] tells Arya that the Faceless Men were slaves in Valyria, and that they went on to found Braavos and the House of Black and White. He hands her a vial: the next to receive the god’s gift is an actress, [[lady-crane|Lady Crane]]. At a play about the war in Westeros, Arya enjoys the show until it mocks her father, [[eddard-stark|Ned]], and his execution. Backstage she watches Lady Crane, who plays Cersei, and finds her clever and decent. Lady Crane alone of the company drinks rum, so Arya tells Jaqen that she means to poison it. When Arya guesses that a younger actress has paid for the death, Jaqen cuts her short: a servant does not ask questions.',
+      },
+    ),
+    onScreen(
+      [56, 344],
+      { it: 'Di nuovo Ago', en: 'Needle again' },
+      {
+        it: 'Arya guarda il resto dello spettacolo, ride della morte di Joffrey sulla scena e si commuove per [[lady-crane|Lady Crane]] nei panni di Cersei. Dietro le quinte, dopo un attimo di esitazione, avvelena il rum di Lady Crane. Lady Crane la trova lì e le due parlano: secondo Arya, la vera Cersei non piangerebbe il figlio, ma vorrebbe vendetta. Quando Lady Crane le chiede se le piace fingere di essere un’altra, Arya se ne va. Proprio mentre Lady Crane sta per bere il rum, Arya torna, glielo fa cadere di mano, la mette in guardia da un’attrice più giovane e scappa. Una ragazza del tempio ha visto Arya salvare l’attrice, e [[jaqen-hghar|Jaqen]] le permette di uccidere Arya, purché Arya non soffra. Arya riprende Ago dal suo nascondiglio, si nasconde in una stanzetta e aspetta al buio.',
+        en: 'Arya watches the rest of the play, laughing at Joffrey’s death on stage and moved by [[lady-crane|Lady Crane]] as Cersei. Backstage, after a moment’s doubt, she poisons Lady Crane’s rum. Lady Crane finds her there and they talk: the real Cersei, Arya says, would not weep for her son but want revenge. When Lady Crane asks whether Arya likes pretending to be someone else, Arya leaves. Just as Lady Crane is about to drink the rum, Arya comes back, knocks it from Lady Crane’s hand, warns her about a younger actress and runs. A girl of the temple has seen Arya save the actress, and [[jaqen-hghar|Jaqen]] lets the girl kill Arya, as long as Arya does not suffer. Arya takes Needle back from its hiding place, hides in a small room and waits in the dark.',
+      },
+    ),
+    onScreen(
+      [57, 344],
+      { it: 'Un passaggio all’alba', en: 'Passage at dawn' },
+      {
+        it: 'Arya cammina per Braavos senza nascondersi, e senza Ago, fino a due mercanti di Westeros che bevono a un tavolo all’aperto. Con grosse borse di denaro si compra un passaggio per Westeros, con partenza all’alba. Più tardi, mentre su un ponte guarda il Titano di Braavos, le si avvicina una vecchia. La vecchia è la ragazza del tempio, che pugnala Arya al ventre più volte, rigirando il coltello. Arya si salva scavalcando il parapetto e gettandosi in acqua, poi si trascina per le strade lasciando una scia di sangue.',
+        en: 'Arya walks openly through Braavos, without Needle, to two traders from Westeros drinking at a table outside. With large bags of money she buys passage to Westeros, to leave at dawn. Later, as she stands on a bridge looking at the Titan of Braavos, an old woman comes up to her. The old woman is the girl of the temple, who stabs Arya in the belly again and again, twisting the knife. Arya escapes by leaping over the rail into the water, and stumbles through the streets, leaving a trail of blood.',
+      },
+    ),
+    onScreen(
+      [58, 344],
+      { it: 'La candela e Ago', en: 'The candle and Needle' },
+      {
+        it: 'Ferita, Arya trova rifugio da [[lady-crane|Lady Crane]], che le cura le ferite e le dà del latte di papavero. Il mattino dopo Arya si sveglia per un rumore: la ragazza del tempio ha ucciso Lady Crane, ed è venuta anche per Arya. Arya salta dalla finestra e fugge per la città, finché la ferita non si riapre. Lascia una scia di sangue fino a una stanza buia, illuminata da una sola candela, dove ha nascosto Ago. Quando la ragazza la raggiunge, Arya taglia la candela con Ago e la stanza piomba nel buio. Più tardi, nella Sala dei Volti, [[jaqen-hghar|Jaqen]] trova il volto della ragazza tra gli altri. Jaqen dice ad Arya che finalmente è nessuno. Arya risponde di essere Arya Stark di Grande Inverno, e che sta tornando a casa.',
+        en: 'Wounded, Arya finds shelter with [[lady-crane|Lady Crane]], who tends her and gives her milk of the poppy. The next morning Arya wakes at a crash: the girl of the temple has killed Lady Crane, and has come for Arya too. Arya leaps from the window and flees through the city, until her wound opens again. She leaves a trail of blood to a dark room lit by a single candle, where she has hidden Needle. When the girl catches up with her there, Arya cuts the candle with Needle, and the room goes dark. Later, in the Hall of Faces, [[jaqen-hghar|Jaqen]] finds the girl’s face among the others. Jaqen tells Arya that she is finally no one. Arya gives her own name, Arya Stark of Winterfell, and says she is going home.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Un pasticcio alle Torri Gemelle', en: 'A pie at the Twins' },
+      {
+        it: 'Alle Torri Gemelle, durante la cena, una serva che lord [[walder-frey|Walder Frey]] non conosce gli porta un pasticcio. Walder si lamenta che i figli [[walder-rivers|Walder Rivers]] e [[lothar-frey|Lothar]] siano in ritardo. La serva risponde che sono già lì, e indica il pasticcio: a Walder sono stati serviti i suoi stessi figli. Poi la serva si toglie il volto. È Arya, venuta a vendicare la madre, [[catelyn-stark|Catelyn]], e il fratello, [[robb-stark|Robb]], uccisi per ordine di lord Walder. Arya tiene fermo Walder e gli taglia la gola.',
+        en: 'At the Twins, at dinner, a serving girl whom Lord [[walder-frey|Walder Frey]] does not know brings him a pie. Walder complains that his sons [[walder-rivers|Walder Rivers]] and [[lothar-frey|Lothar]] are late. The girl answers that they are already there, and points to the pie: Walder has been served his own sons. Then the girl takes off her face. She is Arya, come to avenge her mother, [[catelyn-stark|Catelyn]], and her brother, [[robb-stark|Robb]], killed on Walder’s orders. Arya holds Walder down and cuts his throat.',
+      },
+    ),
+    inBooks(
+      [53, 317],
+      { it: 'Beth la cieca', en: 'Blind Beth' },
+      {
+        it: 'Arya è ancora cieca nella Casa del Bianco e del Nero, e ora si fa chiamare Beth. Impara a riconoscere una bugia dal tono della voce, a lavorare e a combattere senza gli occhi, e a parlare le lingue di Lys e di Pentos oltre all’alto valyriano. Ogni notte l’[[waif|Orfana]] le porta il latte che la tiene cieca. Di giorno Arya chiede l’elemosina per le strade di Braavos. Nei sogni è ancora un lupo, e ha imparato a entrare anche in un gatto. Quando qualcuno la colpisce con un bastone, Arya dice al vecchio sacerdote di sapere che è stato lui, senza dire come: lo ha visto con gli occhi di un gatto. Poco dopo, Arya torna a vedere.',
+        en: 'Arya is still blind in the House of Black and White, and now calls herself Beth. She learns to tell a lie by its tone, to work and fight without her eyes, and to speak the tongues of Lys and Pentos as well as High Valyrian. Each night the [[waif|waif]] brings her the milk that keeps her blind. By day Arya begs in the streets of Braavos. In her dreams she is still a wolf, and she has learned to slip into a cat too. When someone strikes her with a stick, she tells the old priest that she knows it was him, without saying how: she saw him through a cat’s eyes. Soon after, Arya can see again.',
+      },
+    ),
+    inBooks(
+      [49, 336],
+      { it: 'Di nuovo Cat dei Canali', en: 'Cat of the Canals again' },
+      {
+        it: 'Dopo un’adunanza degli Uomini senza volto, Arya viene giudicata pronta per la sua prima uccisione per il tempio. Il bersaglio è un vecchio che assicura capitani e armatori. Nei panni di Cat dei Canali, Arya torna da [[brusco|Brusco]] e vende i frutti di mare del pescivendolo al porto, mentre osserva il vecchio. Decide di usare il veleno, e l’[[waif|Orfana]] la aiuta a prepararlo. Per darle un volto nuovo, il vecchio sacerdote e l’Orfana la portano sotto il tempio, in una sala piena dei volti dei morti. Arya prende il volto di una ragazza brutta. Infila una moneta avvelenata nella borsa di un cliente del vecchio, sapendo che il vecchio morde ogni moneta. Il sacerdote la fa accolita. Il giorno dopo dovrà prendere un altro volto e lasciare il tempio.',
+        en: 'After a gathering of the Faceless Men, Arya is judged ready for her first killing for the temple. Her target is an old man who insures captains and shipowners. As Cat of the Canals she goes back to [[brusco|Brusco]] and sells his seafood at the harbour while she watches the old man. She decides to use poison, and the [[waif|waif]] helps her make it. The old priest and the waif take her below the temple for a new face, to a hall hung with the faces of the dead. Arya takes the face of an ugly girl. She slips a poisoned coin into the purse of one of the old man’s clients, knowing that the old man bites every coin. The priest makes her an acolyte. The next day she is to take another face and leave the temple.',
       },
     ),
   ],

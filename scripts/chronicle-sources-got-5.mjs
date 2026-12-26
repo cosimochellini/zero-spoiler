@@ -847,7 +847,9 @@ export const GAME_OF_THRONES_STAGE_5_SOURCES = {
       source: EPISODE_48,
       note: 'Show: the Braavos synopsis (GOT508): Arya as Lanna the clam-seller with an elaborate backstory, sent to the harbour, the thin man refusing to insure a man’s boat, Jaqen on the insurer who often does not pay the families of captains lost at sea, the order to kill him, the vial of poison as a gift, the girl of the temple sceptical. Cat of the Canals (site 260), which the episode adapts, orders it, as her relationships (#1860) do; her step for the new name is 48/248.',
     },
-    '49:336': {
+    // Split from the books' story of The Ugly Little Girl at the same
+    // pair, whose note is in chronicle-sources-got-6.mjs (#1976).
+    '49:episode': {
       source: EPISODE_49,
       note: 'Show: the Braavos synopsis (GOT509): Lanna’s cart and the poisoned oysters for the thin man, Mace and Ser Meryn stepping off the boat, Meryn one of the names on her list, the mission abandoned, Meryn followed to a brothel at night, the doorman Brusco and a regular customer letting her in, the shutters, the girls turned down as too old, a very young girl accepted; then the lie to Jaqen that the thin man did not want oysters, and the promise for tomorrow. The episode page lists The Ugly Little Girl of A Dance with Dragons (site 336) for Arya, which orders it (#852).',
     },
@@ -1699,7 +1701,9 @@ export const GAME_OF_THRONES_STAGE_5_SOURCES = {
       source: BRAAVOS5_260,
       note: 'Books only, his gate: Cat of the Canals (site 260), cached synopsis: Arya as Cat selling clams by day, sleeping in a bed with Brusco’s daughters by night, three days at each black moon at the House of Black and White, and the coin from his mollusks and a pair of new boots handed to Brusco as the black moon begins. Episode 49, his gate in the show, orders it; the record is unanchored.',
     },
-    '49:336': {
+    // Split from the books' story of The Ugly Little Girl at the same
+    // pair, whose note is in chronicle-sources-got-6.mjs (#1976).
+    '49:episode': {
       source: EPISODE_49,
       note: 'Show, his gate: the Braavos synopsis (GOT509): Meryn and a few Lannister guards at a brothel at night, Arya selling oysters and clams from a basket, the bouncer Brusco not wanting her in, the prostitute Lhara, a regular customer, telling him to let her stay as oysters are held an aphrodisiac, a few sold, the back chambers and the shutters, the madam shooing her out. Lhara stays unnamed: no spoken naming is confirmed. The episode page lists The Ugly Little Girl of A Dance with Dragons (site 336) for Arya, which orders it (#852).',
     },
