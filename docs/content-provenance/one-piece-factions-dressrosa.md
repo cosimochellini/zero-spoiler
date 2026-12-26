@@ -350,8 +350,7 @@ inventory. The factions filed before list only whom this issue adds.
   people call Riku king, at 735 / 792
   ([Chapter 792](https://onepiece.fandom.com/index.php?oldid=1947606),
   [Episode 735](https://onepiece.fandom.com/index.php?oldid=1999456)). In the
-  crew he ends at 736 / 793, where its page says that the arrests disband it
-  (#2008,
+  crew he ends at 736 / 793, where its page dates the disbanding (#2008,
   [Donquixote Pirates](https://onepiece.fandom.com/index.php?oldid=2132211)).
 - **Baby 5**: Sai promises to marry her at 710 / 771
   ([Chapter 771](https://onepiece.fandom.com/index.php?oldid=2021292),
