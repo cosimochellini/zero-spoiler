@@ -5,7 +5,8 @@ and the saga's 43 characters read against every faction filed. It follows
 [the first inventory](one-piece-factions.md), whose rules hold here. Read
 through the One Piece MediaWiki API at the revisions linked below, on
 2026-12-25. No manga page, anime frame, subtitle or transcript was viewed, and
-no picture of the wiki: a synopsis seldom gives the exact words.
+no picture of the wiki but beside the drawings (below): a synopsis seldom gives
+the exact words.
 
 ## Decisions (orchestrator, 2026-12-25)
 
@@ -251,23 +252,37 @@ are not covered there.
 
 ## Drawings
 
-In `src/data/series/one-piece/art/water-seven.factions.ts`, from the wiki's text
-alone; no picture was looked at or copied. "Seen" is episode / chapter.
+In `src/data/series/one-piece/art/water-seven.factions.ts`, from the wiki's
+text; no picture was copied. "Seen" is episode / chapter.
 
-| Faction                      | Object                                                |      Seen | Wiki file or section             |
-| ---------------------------- | ----------------------------------------------------- | --------: | -------------------------------- |
-| Foxy Pirates                 | The first flag: a skull with fox ears and Foxy's nose | 208 / 305 | Foxy Pirates, Jolly Rogers       |
-| Foxy Pirates, from 219 / 318 | The flag as Luffy paints it again, badly              | 219 / 318 | Foxy Pirates, Jolly Rogers       |
-| Franky Family                | The gang's goggles                                    | 231 / 325 | Zambai, Appearance               |
-| Tom's Workers                | A drafting table with a rolled plan                   | 248 / 352 | Episode 248, the drafting tables |
-| Scholars of Ohara            | The Tree of Knowledge, open on its bookcases          | 275 / 391 | Tree of Knowledge                |
+Compared with the wiki's picture by the orchestrator on 2026-12-26, for every
+drawing the wiki has a picture of: they hold, but for the two Foxy flags and the
+Franky Family's goggles. Redrawn from the orchestrator's description, in the
+site's own strokes; no picture was copied. The orchestrator looked at the new
+drawings beside the pictures the same day: they match. The first flag is an A,
+the second flag and the goggles a B.
+
+| Faction                      | Object                                                    |      Seen | Wiki file or section             |
+| ---------------------------- | --------------------------------------------------------- | --------: | -------------------------------- |
+| Foxy Pirates                 | The first flag: a flat head with fox ears and Foxy's nose | 208 / 305 | Foxy Pirates, Jolly Rogers       |
+| Foxy Pirates, from 219 / 318 | The flag as Luffy paints it again, badly                  | 219 / 318 | Foxy Pirates, Jolly Rogers       |
+| Franky Family                | The gang's goggles, round lenses in thick rims            | 231 / 325 | Zambai, Appearance               |
+| Tom's Workers                | A drafting table with a rolled plan                       | 248 / 352 | Episode 248, the drafting tables |
+| Scholars of Ohara            | The Tree of Knowledge, open on its bookcases              | 275 / 391 | Tree of Knowledge                |
 
 - The word on each of the two flags is left out.
-- What no page says is the author's: the shape of the goggles, the tip of the
-  nose on the flags, which parts of the second flag are off (the wiki says "very
-  badly drawn"), what the sheet on the table shows and that a plan is rolled
-  there, and the shape of the way into the tree. That people walk in, and that
-  it holds bookcases, is in
+- The first flag's picture shows a wide flat head with two short pointed ears,
+  two closed slit eyes, a very wide low nose shaped like a moustache with a
+  point in the middle, a narrow toothed jaw, and bones crossed behind.
+- The second's shows the same flag "very badly drawn": a round head with two
+  small round ears, two mismatched staring eyes, a thin line down to a ball
+  nose, scribbles under it, no jaw, and fat uneven bones.
+- The goggles' picture shows small round lenses in thick rims with side cups,
+  joined by a short bridge.
+- What no page says is the author's: the way the goggles lie and their band, the
+  exact scribbles on the second flag, what the sheet on the table shows and that
+  a plan is rolled there, and the shape of the way into the tree. That people
+  walk in, and that it holds bookcases, is in
   [Chapter 391](https://onepiece.fandom.com/index.php?oldid=2087573) and in
   chapter 394; the agents look for blueprints at the tables in
   [Episode 248](https://onepiece.fandom.com/index.php?oldid=2101317).
@@ -280,6 +295,3 @@ alone; no picture was looked at or copied. "Seen" is episode / chapter.
 - The spoken phrase "scholars of Ohara".
 - The covers of chapters 488, 654 and 657, beyond their titles.
 - The chapter that first shows the Foxy Pirates' flag.
-- The five drawings: none was compared with a picture. To check before #2008:
-  the shape of the goggles, the second Foxy flag, the way into the tree, the
-  plans on the drafting table.

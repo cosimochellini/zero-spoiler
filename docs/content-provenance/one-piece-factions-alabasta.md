@@ -251,6 +251,9 @@ One object each, in `src/data/series/one-piece/art/alabasta.factions.ts`, from
 the wiki's text and from descriptions of its pictures; no frame or page was
 copied. "Seen" is episode / chapter.
 
+Compared with the wiki's picture by the orchestrator on 2026-12-26, for every
+drawing the wiki has a picture of: they hold.
+
 | Faction                      | Object                                       |      Seen | Wiki file or section                                   | Grade |
 | ---------------------------- | -------------------------------------------- | --------: | ------------------------------------------------------ | ----- |
 | Giant Warrior Pirates        | Horned helmet over a sword and an axe        |  71 / 118 | Dorry vs. Brogy.png                                    | A     |

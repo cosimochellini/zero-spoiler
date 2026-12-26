@@ -254,8 +254,13 @@ it covers:
 ## Drawings
 
 In `src/data/series/one-piece/art/fish-man-island.factions.ts`, from the wiki's
-text alone. "Seen" is episode / chapter. No drawing has been compared with a
-picture yet: that is due before the pages open (#2008).
+text alone. "Seen" is episode / chapter.
+
+Compared with the wiki's picture by the orchestrator on 2026-12-26, for every
+drawing the wiki has a picture of: they hold, but for the Sun Pirates' flag.
+Redrawn from the orchestrator's description, in the site's own strokes; no
+picture was copied. The orchestrator looked at the new drawing beside the
+picture the same day: it matches.
 
 | Faction              | Object                                          |      Seen | Wiki text                       |
 | -------------------- | ----------------------------------------------- | --------: | ------------------------------- |
@@ -263,7 +268,7 @@ picture yet: that is due before the pages open (#2008).
 | New Fish-Man Pirates | The giraffe-like sea monster Hammond rides      | 527 / 607 | Chapter 607, Episode 527        |
 | Ryugu Kingdom        | The royal gondola, an oarfish with a carriage   | 528 / 609 | Chapter 609, Episode 528        |
 | Flying Pirates       | The flag's emblem: a fanged skull and cutlasses | 525 / 606 | Flying Pirates, Flying Dutchman |
-| Sun Pirates          | The flag: a plain sun                           | 540 / 620 | Sun Pirates                     |
+| Sun Pirates          | The flag: a disc in a ring of hooked flames     | 540 / 620 | Sun Pirates                     |
 
 - **Caribou Pirates**, a B: few would name the crew by the cross. Their flag, a
   thin skull with Caribou's hair, has no date. The cut of the cross and of the
@@ -272,22 +277,22 @@ picture yet: that is due before the pages open (#2008).
 - **New Fish-Man Pirates**, a B: the animal is clear, the crew less. Their flag
   has no date either. Chapter 607 has the giraffe; the page of episode 527 has
   only "one of the sea-beasts", so an anime reader may not see a giraffe there.
-  It is the first drawing to compare with pictures. The pages give no more, so
-  its pose, patches, horns, mane with its ticks, nostril and the five bubbles
-  round it are a choice.
+  The pages give no more, so its pose, patches, horns, mane with its ticks,
+  nostril and the five bubbles round it are a choice.
 - **Ryugu Kingdom**, a B: at tile size the fish reads as an animal that carries
   a small house. The pages give a large oarfish, a carriage built into it and
   oars sticking out. The crest on its head, the fin along its back, the
   carriage's roof, posts and windows, and the number of oars are a choice.
-- **Flying Pirates**, a B until it is compared with the picture. The ship has no
-  bubble round it: only the deck where Decken sits is coated. The ship is
-  already his own drawing, so this is the emblem on its top sail and figurehead.
-  The pages give the oval skull, the sharp teeth, the missing jaw and the two
-  cutlasses with their blades down. The shape of the eye sockets, the nose and
-  the hilts and the number of teeth are a choice. The date is the ship's first.
-- **Sun Pirates**, a B: a plain flag. The pages give a red sun. The number and
-  length of the rays, the pole and the folds of the cloth are a choice. Nothing
-  shows the brand the mark covers.
+- **Flying Pirates**, a B. The ship has no bubble round it: only the deck where
+  Decken sits is coated. The ship is already his own drawing, so this is the
+  emblem on its top sail and figurehead. The pages give the oval skull, the
+  sharp teeth, the missing jaw and the two cutlasses with their blades down. The
+  shape of the eye sockets, the nose and the hilts and the number of teeth are a
+  choice. The date is the ship's first.
+- **Sun Pirates**, a B: the picture shows a solid disc inside a thin ring, with
+  about ten flames round it that lean and hook, some large and some small. The
+  disc is hatched, as no drawing here is filled; the pole and the folds of the
+  cloth are a choice. Nothing shows the brand the mark covers.
 
 ## Unverified
 
@@ -295,4 +300,3 @@ picture yet: that is due before the pages open (#2008).
 - That episode 532, or any other, says "Flying Pirates" aloud.
 - That chapter 899 or episode 874 calls Jinbe the former captain in so many
   words.
-- Every picture: the flags, the cross, the sea monster and the gondola.
