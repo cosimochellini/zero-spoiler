@@ -327,27 +327,28 @@ describe(
     // jsdom applies no container query, so the classes say which one shows.
     it('shows the usual layout where the map is wide enough, else the large', () => {
       vi.stubGlobal('ResizeObserver', undefined)
-      const map = mapOf('loguetown', { ...BOOKMARKS[0], locale: 'en' })
-      const { container } = renderWithProviders(
-        <>
-          {map === null ? null : (
-            <PlaceMap
-              label="map"
-              map={map}
-            />
-          )}
-        </>,
-      )
-      const [usual, large] = Array.from(
-        container.querySelectorAll('[data-chart-name="loguetown"]'),
-        (name) => name.parentElement,
-      )
+      expect.assertions(3)
 
-      expect(usual).toHaveClass(namesOf(rules.usual))
-      expect(large).toHaveClass(namesOf(rules.large))
-      expect(container.querySelector('[role="img"]')).toHaveClass(
-        namesOf(rules.frame),
-      )
+      const maps = mapsAt({ ...BOOKMARKS[0], locale: 'en' })
+      for (const [id, map] of maps.slice(0, 1)) {
+        const { container } = renderWithProviders(
+          <PlaceMap
+            label="map"
+            map={map}
+          />,
+        )
+        const [usual, large] = [
+          ...container.querySelectorAll<HTMLElement>('[data-chart-name]'),
+        ]
+          .filter((name) => name.dataset['chartName'] === id)
+          .map((name) => name.parentElement)
+
+        expect(usual).toHaveClass(namesOf(rules.usual))
+        expect(large).toHaveClass(namesOf(rules.large))
+        expect(container.querySelector('[role="img"]')).toHaveClass(
+          namesOf(rules.frame),
+        )
+      }
     })
 
     // More left out is a map that reads worse; none is a name on another.
