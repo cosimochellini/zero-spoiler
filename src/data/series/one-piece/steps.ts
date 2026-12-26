@@ -15,7 +15,8 @@ export const inFleet = (crew: LocalizedText): LocalizedText => ({
   en: `${crew.en}; ${GRAND_FLEET.en}`,
 })
 
-type Faction = NonNullable<OnePieceAffiliation['factions']>[number]
+/** A group an affiliation can tag. */
+export type Faction = NonNullable<OnePieceAffiliation['factions']>[number]
 
 /** A group, the chapters that open and close it, and the groups kept beside. */
 export interface PastTie {
