@@ -27,7 +27,7 @@ is for chapter readers alone.
 - The ties the flashback shows from inside open and close at two chapters, and
   every line reads as past throughout.
 - The Italian names of the wiki for the school, the Blade, Gaban's epithet and
-  his place beside Roger. The Italian name of the Underworld is #2447.
+  his place beside Roger. The Underworld is "Inferi" in Italian (#2447).
 - The Shepherd, Rimoshifu and Manmayer families are not filed.
 - Miss Buckin's tie to the Rocks Pirates is told here; the rest is #2420.
 
