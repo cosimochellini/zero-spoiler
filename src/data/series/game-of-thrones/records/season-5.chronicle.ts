@@ -905,8 +905,8 @@ export const season5Chronicles = {
       [49, 336],
       { it: 'Il ritorno di Cat', en: 'Cat comes back' },
       {
-        it: 'Quando il tempio le affida la sua prima uccisione, [[arya-stark|Arya]] torna a essere Cat dei Canali e rientra nella casa di Brusco come se non se ne fosse mai andata. Vende i frutti di mare di Brusco al porto, e così può osservare il suo bersaglio, un vecchio che assicura capitani e armatori. Quando Arya sa come ucciderà il vecchio, lascia la casa di Brusco e torna alla Casa del Bianco e del Nero, dove le vengono preparati un veleno e un volto nuovo.',
-        en: 'When the temple gives her a first killing, [[arya-stark|Arya]] takes up the part of Cat of the Canals again and returns to Brusco’s household as if she had never been away. She sells Brusco’s seafood at the harbour, which lets her watch her target, an old man who insures captains and shipowners. Once Arya knows how she will kill the old man, she leaves Brusco’s house for the House of Black and White, where a poison and a new face are made ready for her.',
+        it: 'Quando il tempio affida ad [[arya-stark|Arya]] la sua prima uccisione, Arya torna a essere Cat dei Canali e rientra nella casa di Brusco come se non se ne fosse mai andata. Vende i frutti di mare di Brusco al porto, e così può osservare il suo bersaglio, un vecchio che assicura capitani e armatori. Quando Arya sa come ucciderà il vecchio, lascia la casa di Brusco e torna alla Casa del Bianco e del Nero, dove le vengono preparati un veleno e un volto nuovo.',
+        en: 'When the temple gives [[arya-stark|Arya]] her first killing, she takes up the part of Cat of the Canals again and returns to Brusco’s household as if she had never been away. She sells Brusco’s seafood at the harbour, which lets her watch her target, an old man who insures captains and shipowners. Once Arya knows how she will kill the old man, she leaves Brusco’s house for the House of Black and White, where a poison and a new face are made ready for her.',
       },
     ),
   ],
