@@ -77,8 +77,8 @@ export function Marks({ crop, map, tail, world }: MarksProps): ReactElement {
   )
 }
 
-/** How many times its usual size large text is assumed to be. */
-const LARGE_TEXT = 2
+/** A phone's map at 200% text, in text pixels: its margins grow too. */
+const LARGE_TEXT_PHONE = 160
 
 interface NamesProps {
   box: Box
@@ -92,8 +92,8 @@ interface NamesProps {
  * label speaks for the map.
  *
  * Laid out in text pixels, so large text is a narrower map. Until the browser
- * measures it, and with JavaScript off, a phone's map is laid out at the usual
- * text size and at twice that, and CSS shows the one for the room there is.
+ * measures it, and with JavaScript off, a phone's map is laid out for the usual
+ * text and for 200%, and CSS shows the one for the room there is.
  */
 function Names({ box, crop, map }: NamesProps): ReactElement {
   // The layer spans the whole chart, so its width over the chart's is the
@@ -112,7 +112,6 @@ function Names({ box, crop, map }: NamesProps): ReactElement {
       scale={scale}
     />
   )
-  const phone = ASSUMED_PHONE / crop.width
 
   return (
     <div
@@ -124,10 +123,10 @@ function Names({ box, crop, map }: NamesProps): ReactElement {
         namesAt(width / box.width)
       : <>
           <div {...stylex.props(chart.layer, styles.usual)}>
-            {namesAt(phone)}
+            {namesAt(ASSUMED_PHONE / crop.width)}
           </div>
           <div {...stylex.props(chart.layer, styles.large)}>
-            {namesAt(phone / LARGE_TEXT)}
+            {namesAt(LARGE_TEXT_PHONE / crop.width)}
           </div>
         </>
       }

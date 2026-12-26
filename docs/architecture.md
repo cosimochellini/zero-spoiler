@@ -1133,8 +1133,8 @@ reads the reached stops and the frame alone, never a dot under fog.
 
 Its boxes are in `rem`, and the browser measures the map in text pixels
 (`useFrameWidth`), so a map at 200% text is laid out as one half as wide
-(#2454). The server sends two layouts, a phone's at the usual text and at twice
-that, and a container query shows the one for the room there is until the
+(#2454). The server sends two layouts, a phone's for the usual text and for
+200%, and a container query shows the one for the room there is until the
 browser has measured the map, or for good with JavaScript off. Under 17.75rem
 the names are drawn over the dots, since few spots are clear of them.
 `PlaceMap.test.tsx` checks every open place and how many names each map leaves

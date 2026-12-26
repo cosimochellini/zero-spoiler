@@ -26,8 +26,9 @@ const PHONE = 356
 /** The same at 200% text, whose margins are wider. */
 const SMALL_LARGE = 254
 const PHONE_LARGE = 324
-/** The map the server assumes (`ASSUMED_PHONE`). */
+/** The maps the server assumes: `ASSUMED_PHONE`, and a phone's at 200% text. */
 const ASSUMED = 375
+const ASSUMED_LARGE = 320
 /** A map with room for every name. */
 const HUGE = 10_000
 
@@ -295,17 +296,16 @@ describe(
       (ask) => {
         vi.stubGlobal('ResizeObserver', undefined)
         for (const [id, map] of mapsAt(ask)) {
-          const world = worldOf(map, ASSUMED)
-          const usual = drawnIn(map, world, 1)
+          const usual = drawnIn(map, worldOf(map, ASSUMED), 1)
+          const both = drawnIn(map, worldOf(map, ASSUMED_LARGE), 2)
           const large = usual.findLastIndex((name) => name.id === id)
 
           expect(usual[0]?.id, id).toBe(id)
           expect(large, id).toBeGreaterThan(0)
           expect(covered(usual.slice(0, large)), id).toStrictEqual([])
-          expect(
-            covered(drawnIn(map, world, 2).slice(large), 2),
-            `${id} at 200%`,
-          ).toStrictEqual([])
+          expect(covered(both.slice(large), 2), `${id} at 200%`).toStrictEqual(
+            [],
+          )
         }
       },
     )
