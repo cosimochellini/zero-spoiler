@@ -101,6 +101,11 @@ const ELDER_ROLE = {
   en: 'One of the Five Elders',
 }
 
+const GARLING_OF_FIGARLAND = {
+  it: 'Cinque Astri di Saggezza, Dio Guerriero della Scienza e della Difesa; Nobili Mondiali; Famiglia Figarland; un tempo comandante supremo dei Cavalieri divini',
+  en: 'Five Elders, Warrior God of Science and Defence; World Nobles; Figarland family; once Supreme Commander of the Knights of God',
+}
+
 export const egghead: OnePieceSaga = {
   name: { it: 'Saga di Egghead', en: 'Egghead Saga' },
   entries: [
@@ -1654,6 +1659,21 @@ export const egghead: OnePieceSaga = {
             it: 'Cinque Astri di Saggezza, Dio Guerriero della Scienza e della Difesa; Nobili Mondiali; un tempo comandante supremo dei Cavalieri divini',
             en: 'Five Elders, Warrior God of Science and Defence; World Nobles; once Supreme Commander of the Knights of God',
           },
+        },
+        // Shamrock’s father. The family is named at 1167, and in chapter 1138.
+        {
+          episode: 1167,
+          chapter: 1137,
+          source: 'episode',
+          factions: ['five-elders', 'world-nobles', 'figarland-family'],
+          value: GARLING_OF_FIGARLAND,
+        },
+        {
+          episode: 1168,
+          chapter: 1138,
+          source: 'chapter',
+          factions: ['five-elders', 'world-nobles', 'figarland-family'],
+          value: GARLING_OF_FIGARLAND,
         },
       ],
       origin: [

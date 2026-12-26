@@ -52,7 +52,7 @@ const FACTS = [
     chapter: 1085,
   },
   {
-    owner: 'manmayer-gunko',
+    owner: 'gunko',
     field: 'epithet',
     shows: 'Manmayer Gunko',
     episode: 1167,

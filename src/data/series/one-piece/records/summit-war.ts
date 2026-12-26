@@ -1,3 +1,4 @@
+import { reopened } from '~/data/series/one-piece/steps'
 import type { Origin } from '~/data/types'
 
 import { dressrosaChronicles } from './dressrosa.chronicle'
@@ -54,6 +55,21 @@ const FOREST_WARRIOR: OnePieceAffiliation[] = [
     value: KUJA_CREW,
   },
 ]
+
+const SHIKI_ONCE_OF_ROCKS = {
+  it: 'Pirati Rocks, ex membro',
+  en: 'Rocks Pirates, former member',
+}
+
+const SHAKKY_ONCE_EMPRESS = {
+  it: 'Bar della Rapina, proprietaria; Tribù Kuja, un tempo sua imperatrice e capitana delle Pirate Kuja',
+  en: 'Shakky’s Rip-Off Bar, owner; Kuja tribe, once its empress and captain of the Kuja Pirates',
+}
+
+const NYON_ONCE_CAPTAIN = {
+  it: 'Amazon Lily, ex imperatrice e anziana; un tempo capitana delle Pirate Kuja, poi nei Pirati Rocks',
+  en: 'Amazon Lily, former empress and elder; once captain of the Kuja Pirates, then one of the Rocks Pirates',
+}
 
 export const summitWar: OnePieceSaga = {
   name: { it: 'Saga della guerra di Barbabianca', en: 'Summit War Saga' },
@@ -1580,6 +1596,19 @@ export const summitWar: OnePieceSaga = {
             en: 'Shakky’s Rip-Off Bar, owner',
           },
         },
+        // Told beside Hancock once Blackbeard has left Amazon Lily.
+        {
+          episode: 1088,
+          chapter: 1059,
+          factions: ['kuja-tribe'],
+          value: SHAKKY_ONCE_EMPRESS,
+        },
+        // First mate, then captain in chapter 1156; she leaves in chapter 1157.
+        ...reopened(SHAKKY_ONCE_EMPRESS, {
+          group: 'kuja-pirates',
+          chapters: [1156, 1157],
+          kept: ['kuja-tribe'],
+        }),
       ],
     },
     'silvers-rayleigh': {
@@ -2355,6 +2384,31 @@ export const summitWar: OnePieceSaga = {
             en: 'Amazon Lily, former empress and elder',
           },
         },
+        // Seen with the old crew at God Valley. The episode page only lists her.
+        {
+          episode: 1130,
+          chapter: 1096,
+          source: 'chapter',
+          factions: ['kuja-tribe'],
+          value: {
+            it: 'Amazon Lily, ex imperatrice e anziana; un tempo dei Pirati Rocks',
+            en: 'Amazon Lily, former empress and elder; once of the Rocks Pirates',
+          },
+        },
+        // She leads the Kuja Pirates and steps down within the chapter.
+        {
+          episode: 1180,
+          chapter: 1156,
+          source: 'chapter',
+          factions: ['kuja-tribe'],
+          value: NYON_ONCE_CAPTAIN,
+        },
+        // She has joined the old crew by chapter 1157; it ends in chapter 1165.
+        ...reopened(NYON_ONCE_CAPTAIN, {
+          group: 'rocks-pirates',
+          chapters: [1157, 1165],
+          kept: ['kuja-tribe'],
+        }),
       ],
       origin: [
         {
@@ -3960,13 +4014,12 @@ export const summitWar: OnePieceSaga = {
       },
       status: [{ episode: 425, value: 'alive' }],
       affiliation: [
-        {
-          episode: 958,
-          value: {
-            it: 'Pirati Rocks, ex membro',
-            en: 'Rocks Pirates, former member',
-          },
-        },
+        { episode: 958, value: SHIKI_ONCE_OF_ROCKS },
+        // He is in the first crew of chapter 1155; it ends in chapter 1165.
+        ...reopened(SHIKI_ONCE_OF_ROCKS, {
+          group: 'rocks-pirates',
+          chapters: [1155, 1165],
+        }),
       ],
       epithet: [
         { episode: 425, value: { it: 'Leone dorato', en: 'Golden Lion' } },

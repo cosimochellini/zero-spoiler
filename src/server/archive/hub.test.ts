@@ -107,15 +107,11 @@ describe('the count on the hub', () => {
 /**
  * The open count against what the listings send at the same bookmark: the
  * arcs and characters on the shelves, the places and ships on the places
- * page, the fruits' plates, the abilities' bands and the factions' index. Two known differences:
- * One Piece's first arc, East Blue, is an entry no shelf carries, and Game of
- * Thrones' shelves are headed by seasons that are not entries.
+ * page, the fruits' plates, the abilities' bands and the factions' index. One known
+ * difference: Game of Thrones' shelves are headed by seasons that are not
+ * entries.
  */
 describe('the open count on the hub', () => {
-  /** Arcs the hub counts that no shelf heads. */
-  const UNSHELVED: Partial<Record<string, string[]>> = {
-    'one-piece': ['east-blue'],
-  }
   const bookmarks: NonNullable<Bookmark>[] = [
     { mode: 'episode', episode: 20 },
     { mode: 'episode', episode: 60 },
@@ -127,7 +123,7 @@ describe('the open count on the hub', () => {
 
   it.each(cases)(
     'adds up the listings of $slug at $bookmark',
-    ({ slug, archive, bookmark }) => {
+    ({ archive, bookmark }) => {
       const r = readerFor(archive, bookmark, 'en')
       const shelves = shelvesPage(r)
       // Game of Thrones' season headings are not entries, so they are not counted.
@@ -135,14 +131,9 @@ describe('the open count on the hub', () => {
         ({ arc }) =>
           arc.open && r.archive.getEntity(arc.record.id) !== undefined,
       )
-      const unshelved = (UNSHELVED[slug] ?? []).filter((id) => {
-        const arc = r.archive.getEntity(id)
-        return arc !== undefined && r.sees(arc)
-      })
       const places = placesPage(r)
       const listed =
         shelvedArcs.length
-        + unshelved.length
         + shelves.reduce((sum, shelf) => sum + shelf.open.length, 0)
         + places.open.length
         + places.ships.length

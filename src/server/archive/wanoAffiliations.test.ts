@@ -27,37 +27,6 @@ const { archive } = loadedSeries('one-piece')
 
 const TIMELINES: LineTimeline[] = [
   [
-    'shanks',
-    'affiliation',
-    [
-      [4, 1, 'Pirati del Rosso, capitano', 'Red Hair Pirates, captain'],
-      [
-        314,
-        432,
-        'Pirati del Rosso, capitano; Imperatore',
-        'Red Hair Pirates, captain; Emperor',
-      ],
-      [
-        400,
-        506,
-        'Pirati del Rosso, capitano; Imperatore; un tempo apprendista dei Pirati di Roger',
-        'Red Hair Pirates, captain; Emperor; once an apprentice of the Roger Pirates',
-      ],
-      [
-        964,
-        964,
-        'Pirati del Rosso, capitano; Imperatore; un tempo apprendista dei Pirati di Roger',
-        'Red Hair Pirates, captain; Emperor; once an apprentice of the Roger Pirates',
-      ],
-      [
-        969,
-        968,
-        'Pirati del Rosso, capitano; Imperatore; un tempo apprendista dei Pirati di Roger',
-        'Red Hair Pirates, captain; Emperor; once an apprentice of the Roger Pirates',
-      ],
-    ],
-  ],
-  [
     'buggy',
     'affiliation',
     [
@@ -221,41 +190,6 @@ const TIMELINES: LineTimeline[] = [
     ],
   ],
   [
-    'shiki',
-    'affiliation',
-    [[958, 962, 'Pirati Rocks, ex membro', 'Rocks Pirates, former member']],
-  ],
-  [
-    'kaido',
-    'affiliation',
-    [
-      [
-        739,
-        795,
-        'Pirati delle Cento Bestie; Imperatore',
-        'Beasts Pirates; Emperor',
-      ],
-      [
-        913,
-        922,
-        'Pirati delle Cento Bestie, governatore generale; Imperatore',
-        'Beasts Pirates, governor-general; Emperor',
-      ],
-      [
-        958,
-        957,
-        'Pirati delle Cento Bestie, governatore generale; Imperatore; un tempo dei Pirati Rocks',
-        'Beasts Pirates, governor-general; Emperor; once of the Rocks Pirates',
-      ],
-      [
-        1080,
-        1053,
-        'Pirati delle Cento Bestie, governatore generale; caduto a Wano; un tempo dei Pirati Rocks',
-        'Beasts Pirates, governor-general; fell at Wano; once of the Rocks Pirates',
-      ],
-    ],
-  ],
-  [
     'inuarashi',
     'affiliation',
     [
@@ -378,30 +312,6 @@ const TIMELINES: LineTimeline[] = [
         935,
         'Nove Foderi Rossi, al servizio della famiglia Kozuki',
         'Nine Red Scabbards, retainer of the Kozuki family',
-      ],
-    ],
-  ],
-  [
-    'charlotte-linlin',
-    'affiliation',
-    [
-      [
-        786,
-        831,
-        'Pirati di Big Mom, capitano; Imperatore',
-        'Big Mom Pirates, captain; Emperor',
-      ],
-      [
-        958,
-        957,
-        'Pirati di Big Mom, capitano; Imperatore; un tempo dei Pirati Rocks',
-        'Big Mom Pirates, captain; Emperor; once of the Rocks Pirates',
-      ],
-      [
-        1080,
-        1053,
-        'Pirati di Big Mom, capitano; caduta a Wano; un tempo dei Pirati Rocks',
-        'Big Mom Pirates, captain; fell at Wano; once of the Rocks Pirates',
       ],
     ],
   ],
@@ -1086,11 +996,6 @@ const TIMELINES: LineTimeline[] = [
         'Ringo, daimyo; Shimotsuki family, descendant of Ryuma',
       ],
     ],
-  ],
-  [
-    'rocks-d-xebec',
-    'affiliation',
-    [[958, 957, 'Pirati Rocks, capitano', 'Rocks Pirates, captain']],
   ],
   [
     'rocks-d-xebec',

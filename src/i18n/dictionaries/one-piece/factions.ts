@@ -114,6 +114,10 @@ export const FACTION_LABELS: Record<Locale, Record<Faction, string>> = {
     'sorbet-kingdom': 'Sorbet Kingdom',
     'cp8': 'Cipher Pol 8',
     'neo-mads': 'NEO MADS',
+    'elbaph-royal-family': 'Elbaph royal family',
+    'walrus-school': 'Walrus School',
+    'figarland-family': 'Figarland family',
+    'davy-family': 'Davy family',
     'independent': 'Independent',
   },
   it: {
@@ -221,6 +225,10 @@ export const FACTION_LABELS: Record<Locale, Record<Faction, string>> = {
     'sorbet-kingdom': 'Regno di Sorbet',
     'cp8': 'Cipher Pol 8',
     'neo-mads': 'NEO MADS',
+    'elbaph-royal-family': 'Famiglia reale di Erbaf',
+    'walrus-school': 'Scuola del Tricheco',
+    'figarland-family': 'Famiglia Figarland',
+    'davy-family': 'Famiglia Davy',
     'independent': 'Indipendenti',
   },
 }

@@ -913,8 +913,8 @@ export const skypiea: OnePieceSaga = {
           chapter: 474,
           factions: ['blackbeard-pirates', 'warlords'],
           value: {
-            it: 'Pirati di Barbanera, capitano; Flotta dei Sette',
-            en: 'Blackbeard Pirates, captain; Seven Warlords',
+            it: 'Pirati di Barbanera, capitano; Flotta dei Sette; un tempo dei Pirati di Barbabianca',
+            en: 'Blackbeard Pirates, captain; Seven Warlords; formerly of the Whitebeard Pirates',
           },
         },
         // Gives up the title at Marineford at 485 (chapter 576), and is
@@ -924,8 +924,8 @@ export const skypiea: OnePieceSaga = {
           chapter: 576,
           factions: ['blackbeard-pirates'],
           value: {
-            it: 'Pirati di Barbanera, capitano; ex membro della Flotta dei Sette',
-            en: 'Blackbeard Pirates, captain; former Warlord',
+            it: 'Pirati di Barbanera, capitano; ex membro della Flotta dei Sette; un tempo dei Pirati di Barbabianca',
+            en: 'Blackbeard Pirates, captain; former Warlord; formerly of the Whitebeard Pirates',
           },
         },
         {
@@ -933,8 +933,18 @@ export const skypiea: OnePieceSaga = {
           chapter: 650,
           factions: ['blackbeard-pirates', 'emperors'],
           value: {
-            it: 'Pirati di Barbanera, capitano; Imperatore',
-            en: 'Blackbeard Pirates, captain; Emperor',
+            it: 'Pirati di Barbanera, capitano; Imperatore; un tempo dei Pirati di Barbabianca',
+            en: 'Blackbeard Pirates, captain; Emperor; formerly of the Whitebeard Pirates',
+          },
+        },
+        {
+          episode: 1180,
+          chapter: 1159,
+          source: 'chapter',
+          factions: ['blackbeard-pirates', 'emperors', 'davy-family'],
+          value: {
+            it: 'Pirati di Barbanera, capitano; Imperatore; Famiglia Davy; un tempo dei Pirati di Barbabianca',
+            en: 'Blackbeard Pirates, captain; Emperor; Davy family; formerly of the Whitebeard Pirates',
           },
         },
       ],

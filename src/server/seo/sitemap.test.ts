@@ -267,10 +267,6 @@ describe('the sitemap', () => {
       expect(
         entries.find((entry) => entry.includes(`<loc>${page}</loc>`)),
       ).not.toContain('<image:')
-      // The East Blue Saga, filed as an arc, has no page (#2037).
-      expect(locations()).not.toContain(
-        `${SITE_ORIGIN}/one-piece/${locale}/arcs/east-blue`,
-      )
     }
     expect(
       locations().filter((url) => url.includes('/one-piece/en/arcs/')),

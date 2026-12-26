@@ -117,7 +117,7 @@ const links = {
     type: { en: 'Teacher she assists', it: 'Insegnante che assiste' },
     summary: {
       en: 'Ange assists Saul at the Walrus School and helps arrange his reunion with Robin.',
-      it: 'Ange assiste Sauro alla Scuola Walrus e aiuta a organizzare il suo incontro con Robin.',
+      it: 'Ange assiste Sauro alla Scuola del Tricheco e aiuta a organizzare il suo incontro con Robin.',
     },
   },
   angeKiba: {
@@ -531,7 +531,7 @@ const links = {
     },
   },
   colonGunko: {
-    character: 'manmayer-gunko',
+    character: 'gunko',
     type: { en: 'Captor', it: 'Carceriera' },
     summary: {
       en: 'Gunko holds Colon hostage to force Gaban to surrender.',
@@ -567,7 +567,7 @@ const links = {
     type: { en: 'Former captain', it: 'Ex capitano' },
     summary: {
       en: 'Gaban sailed with Roger and was known as the Pirate King’s Left Hand.',
-      it: 'Gabin navigava con Roger ed era conosciuto come la Mano Sinistra del Re dei Pirati.',
+      it: 'Gabin navigava con Roger ed era conosciuto come il Braccio Sinistro del Re dei Pirati.',
     },
   },
   gabanRayleigh: {
@@ -684,7 +684,7 @@ const links = {
     },
   },
   shamrockGunko: {
-    character: 'manmayer-gunko',
+    character: 'gunko',
     type: { en: 'Subordinate', it: 'Subordinata' },
     summary: {
       en: 'Shamrock directs Gunko during their attempt to recruit Loki.',
@@ -754,7 +754,7 @@ const links = {
     },
   },
   sommersGunko: {
-    character: 'manmayer-gunko',
+    character: 'gunko',
     type: { en: 'Accomplice', it: 'Complice' },
     summary: {
       en: 'Sommers works with Gunko to take Elbaph’s children hostage.',
@@ -805,7 +805,7 @@ const links = {
     },
   },
   killinghamGunko: {
-    character: 'manmayer-gunko',
+    character: 'gunko',
     type: { en: 'Accomplice', it: 'Complice' },
     summary: {
       en: 'Killingham coordinates the children’s abduction with Gunko.',
@@ -825,7 +825,7 @@ const links = {
     type: { en: 'Principal he defeats', it: 'Preside che sconfigge' },
     summary: {
       en: 'Killingham knocks Kiba unconscious at the Walrus School.',
-      it: 'Killingham fa perdere i sensi a Kiba alla Scuola Walrus.',
+      it: 'Killingham fa perdere i sensi a Kiba alla Scuola del Tricheco.',
     },
   },
   killinghamAnge: {
@@ -1213,7 +1213,7 @@ export const elbafRelationships = {
       ],
     },
   ],
-  'manmayer-gunko': [
+  'gunko': [
     {
       episode: 1167,
       chapter: 1137,

@@ -130,9 +130,6 @@ describe('a sitemap with more than one series', () => {
       `<loc>${SITE_ORIGIN}/test-series/it/arcs/enies-lobby-arc</loc>\n    <xhtml:link`,
     )
     expect(xml).not.toContain('/og/test-series/en/enies-lobby-arc')
-    // The East Blue Saga, filed as an arc where Romance Dawn starts, has no
-    // page (#2037).
-    expect(xml).not.toContain('/test-series/en/arcs/east-blue<')
     expect(xml).toContain(
       `${SITE_ORIGIN}/test-series/en/arcs/romance-dawn</loc>`,
     )

@@ -281,7 +281,8 @@ stands on Cipher Pol 8.
   there.
 - Lili in the Nefertari family and Alabasta: `missing`, so she would stand among
   the living. Ready at 1118 / 1084 once her status is `deceased` (#2019).
-- The Rocks Pirates at God Valley, chapter 1096: #2019.
+- The Rocks Pirates at God Valley, chapter 1096: in
+  [the Elbaph saga](one-piece-factions-elbaf.md) (#2019).
 - York as a World Noble: promised to her, not told by chapter 1125 (#2019).
 - Sentomaru in the SSG: his page has him in the Science Unit
   ([Sentomaru](https://onepiece.fandom.com/index.php?oldid=2134700)).

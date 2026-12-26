@@ -9,6 +9,7 @@ import { ALABASTA_FACTIONS } from '~/test/alabastaFactions'
 import { DRESSROSA_FACTIONS } from '~/test/dressrosaFactions'
 import { EAST_BLUE_FACTIONS } from '~/test/eastBlueFactions'
 import { EGGHEAD_FACTIONS } from '~/test/eggheadFactions'
+import { ELBAF_FACTIONS } from '~/test/elbafFactions'
 import {
   changesIn,
   countsAt,
@@ -93,6 +94,7 @@ const SAGAS: SagaFactionPins[] = [
   DRESSROSA_FACTIONS,
   WANO_FACTIONS,
   EGGHEAD_FACTIONS,
+  ELBAF_FACTIONS,
 ]
 
 const GATES = [...FIRST_GATES, ...SAGAS.flatMap(({ gates }) => gates)]
@@ -377,7 +379,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['mr-1', [1086], [1058]],
   ],
   'knights-of-god': [
-    ['manmayer-gunko', [1166], [1137]],
+    ['gunko', [1166], [1137]],
     ['shepherd-sommers', [1170], [1143]],
     ['rimoshifu-killingham', [1170], [1143]],
   ],

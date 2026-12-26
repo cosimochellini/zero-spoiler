@@ -2114,10 +2114,9 @@ export const waterSeven: OnePieceSaga = {
             en: 'Giant castaway on Ohara',
           },
         },
-        // Elbaph’s history professor in chapter 1133; the episode is his
-        // affiliation’s, 1164, which shows the school.
+        // Elbaph’s history professor in chapter 1133, episode 1163.
         {
-          episode: 1164,
+          episode: 1163,
           chapter: 1133,
           value: {
             it: 'Insegnante di storia a Erbaf',
@@ -2146,11 +2145,22 @@ export const waterSeven: OnePieceSaga = {
             en: 'Marines, former vice admiral',
           },
         },
+        // He teaches history at 1163 / 1133; the school is named at 1164 / 1134.
+        {
+          episode: 1163,
+          chapter: 1133,
+          value: {
+            it: 'Erbaf, insegnante di storia; un tempo viceammiraglio della Marina',
+            en: 'Elbaph, history teacher; once a Marine vice admiral',
+          },
+        },
         {
           episode: 1164,
+          chapter: 1134,
+          factions: ['walrus-school'],
           value: {
-            it: 'Scuola Walrus, insegnante di storia',
-            en: 'Walrus School, history teacher',
+            it: 'Scuola del Tricheco, insegnante di storia; un tempo viceammiraglio della Marina',
+            en: 'Walrus School, history teacher; once a Marine vice admiral',
           },
         },
       ],

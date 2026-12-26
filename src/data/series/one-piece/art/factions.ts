@@ -11,6 +11,7 @@ import {
   eastBlueFactionRedrawn,
 } from './east-blue.factions'
 import { eggheadFactionArt, eggheadFactionRedrawn } from './egghead.factions'
+import { elbafFactionArt } from './elbaf.factions'
 import { fishManIslandFactionArt } from './fish-man-island.factions'
 import { skypieaFactionArt } from './skypiea.factions'
 import { summitWarFactionArt } from './summit-war.factions'
@@ -1019,6 +1020,7 @@ export const factionArt = {
   ...waterSevenFactionArt,
   ...wanoFactionArt,
   ...eggheadFactionArt,
+  ...elbafFactionArt,
   ...thrillerBarkFactionArt,
   ...fishManIslandFactionArt,
 } satisfies Drawings

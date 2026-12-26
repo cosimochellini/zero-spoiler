@@ -14,7 +14,7 @@ export const elbafChronicles = {
       value: {
         title: { it: 'Mr. Ya prende la chiave', en: 'Mr. Ya takes the key' },
         body: {
-          it: 'Nella sala del trono del castello una voce chiama [[monkey-d-luffy|Rufy]], e un’ascia lanciata contro [[road|Lord]] gli fa lasciar cadere tutti quelli che porta. Sul trono siede un uomo che i giganti chiamano Mr. Ya, un ex pirata umano, marito di [[ripley|Ripley]] e padre di [[colon|Collon]], che si definisce un “Predicatore dell’Amore”. Dice a Rufy che solo [[shanks|Shanks]] è riuscito a rinchiudere [[loki|Loki]], poi fa spingere via il trono a Lord. Dietro c’è una camera nascosta con la chiave delle manette di Loki, e Mr. Ya la prende e dice a Rufy di strapparla dalle sue mani con la forza. Al villaggio i giganti spiegano a [[usopp|Usop]] chi è davvero: Scopper Gabin, il Mangiamontagne, la Mano Sinistra del Re dei Pirati.',
+          it: 'Nella sala del trono del castello una voce chiama [[monkey-d-luffy|Rufy]], e un’ascia lanciata contro [[road|Lord]] gli fa lasciar cadere tutti quelli che porta. Sul trono siede un uomo che i giganti chiamano Mr. Ya, un ex pirata umano, marito di [[ripley|Ripley]] e padre di [[colon|Collon]], che si definisce un “Predicatore dell’Amore”. Dice a Rufy che solo [[shanks|Shanks]] è riuscito a rinchiudere [[loki|Loki]], poi fa spingere via il trono a Lord. Dietro c’è una camera nascosta con la chiave delle manette di Loki, e Mr. Ya la prende e dice a Rufy di strapparla dalle sue mani con la forza. Al villaggio i giganti spiegano a [[usopp|Usop]] chi è davvero: Scopper Gabin, il Divora Montagne, il Braccio Sinistro del Re dei Pirati.',
           en: 'In the castle’s throne room a voice calls out to [[monkey-d-luffy|Luffy]], and an axe thrown at [[road|Road]] makes him drop everyone he is carrying. On the throne sits a man the giants call Mr. Ya, a human former pirate who is [[ripley|Ripley]]’s husband and [[colon|Colon]]’s father, and who calls himself a Preacher of Love. He tells Luffy that only [[shanks|Shanks]] ever managed to lock [[loki|Loki]] up, then has Road push the throne aside. A hidden chamber behind it holds the key to Loki’s cuffs, and Mr. Ya takes it and tells Luffy to take it from him by force. In the village the giants tell [[usopp|Usopp]] who he really is: Scopper Gaban, the Mountain-Eater, the Left Hand of the Pirate King.',
         },
       },
@@ -50,8 +50,8 @@ export const elbafChronicles = {
       value: {
         title: { it: 'Gabin si arrende', en: 'Gaban gives up' },
         body: {
-          it: 'Dopo che Gabin ha abbattuto [[shepherd-sommers|Sommers]] con un solo fendente, la ferita non si richiude, e lui corre a salvare i bambini. [[manmayer-gunko|Gunko]] sente [[colon|Collon]] chiamarlo padre e prende Collon in ostaggio, con la punta di una freccia contro il collo. Gabin dice al figlio di resistere ancora un secondo, ma con l’Haki dell’osservazione vede che non riuscirà a salvarlo in tempo. Lascia cadere le asce e si arrende. Gunko lo riempie di frecce, lo chiama debole e lo getta giù dai rami. Lui cade chiedendo scusa al figlio e a Erbaf.',
-          en: 'After Gaban cuts [[shepherd-sommers|Sommers]] down with a single slash, the wound will not close, and he runs on to save the children. [[manmayer-gunko|Gunko]] hears [[colon|Colon]] call him father and takes Colon hostage with an arrow held to his neck. Gaban tells his son to hold on for one more second, but his Observation Haki shows him that he cannot save Colon in time. He drops his axes and gives up. Gunko fills him with arrows, calls him weak and throws him off the branches. He falls apologising to his son and to Elbaph.',
+          it: 'Dopo che Gabin ha abbattuto [[shepherd-sommers|Sommers]] con un solo fendente, la ferita non si richiude, e lui corre a salvare i bambini. [[gunko|Gunko]] sente [[colon|Collon]] chiamarlo padre e prende Collon in ostaggio, con la punta di una freccia contro il collo. Gabin dice al figlio di resistere ancora un secondo, ma con l’Haki dell’osservazione vede che non riuscirà a salvarlo in tempo. Lascia cadere le asce e si arrende. Gunko lo riempie di frecce, lo chiama debole e lo getta giù dai rami. Lui cade chiedendo scusa al figlio e a Erbaf.',
+          en: 'After Gaban cuts [[shepherd-sommers|Sommers]] down with a single slash, the wound will not close, and he runs on to save the children. [[gunko|Gunko]] hears [[colon|Colon]] call him father and takes Colon hostage with an arrow held to his neck. Gaban tells his son to hold on for one more second, but his Observation Haki shows him that he cannot save Colon in time. He drops his axes and gives up. Gunko fills him with arrows, calls him weak and throws him off the branches. He falls apologising to his son and to Elbaph.',
         },
       },
     },
@@ -63,7 +63,7 @@ export const elbafChronicles = {
       value: {
         title: { it: 'Il Principe Maledetto', en: 'The Accursed Prince' },
         body: {
-          it: 'Al largo, i giganti dei Pirati Guerrieri Giganti raccontano alla ciurma del Principe Maledetto di Erbaf. È incatenato da anni, dicono, e ha ucciso il re suo padre per ottenere il frutto del diavolo che la famiglia reale si tramanda. Se mai si libererà, sarà la fine di Erbaf. Intanto [[monkey-d-luffy|Rufy]] lascia il ponte per seguire una presenza potente e lo trova incatenato e bendato. Loki sente Rufy lo stesso e gli fa dire il suo nome. Dice che sono a Erbaf, la terra da cui nascono le guerre, e si definisce il Dio del Sole che porterà la fine del mondo.',
+          it: 'Al largo, i giganti dei Pirati Giganti Guerrieri raccontano alla ciurma del Principe Maledetto di Erbaf. È incatenato da anni, dicono, e ha ucciso il re suo padre per ottenere il frutto del diavolo che la famiglia reale si tramanda. Se mai si libererà, sarà la fine di Erbaf. Intanto [[monkey-d-luffy|Rufy]] lascia il ponte per seguire una presenza potente e lo trova incatenato e bendato. Loki sente Rufy lo stesso e gli fa dire il suo nome. Dice che sono a Erbaf, la terra da cui nascono le guerre, e si definisce il Dio del Sole che porterà la fine del mondo.',
           en: 'Out at sea, the giants of the Giant Warrior Pirates tell the crew about the Accursed Prince of Elbaph. He has been chained up for years, they say, and killed the king, his father, to get the devil fruit the royal family hands down. If he ever breaks free, it will be the end of Elbaph. Meanwhile [[monkey-d-luffy|Luffy]] leaves the bridge to follow a powerful presence and finds him chained and blindfolded. Loki senses Luffy anyway and has him give his name. He says they are in Elbaph, the land where wars come from, and calls himself the Sun God who will bring the end of the world.',
         },
       },
@@ -74,7 +74,7 @@ export const elbafChronicles = {
       value: {
         title: { it: 'Una sola manetta', en: 'One cuff left' },
         body: {
-          it: 'Nel Mondo Sotterraneo [[monkey-d-luffy|Rufy]] e [[roronoa-zoro|Zoro]] trovano Loki privo di sensi tra i suoi animali feriti. Rufy vuole liberarlo e farlo curare. Zoro non si fida ancora, e accetta di aprire le catene solo a una condizione: una manetta di agalmatolite resta chiusa, così Loki non potrà usare il suo frutto del diavolo se si sveglia. [[hajrudin|Hajrudin]] e i Nuovi Pirati Guerrieri Giganti arrivano per fermarli, ma Zoro ha già finito. Loki apre gli occhi, si rimette in piedi e afferra il suo martello, [[ragnir|Ragnir]].',
+          it: 'Nel Mondo Sotterraneo [[monkey-d-luffy|Rufy]] e [[roronoa-zoro|Zoro]] trovano Loki privo di sensi tra i suoi animali feriti. Rufy vuole liberarlo e farlo curare. Zoro non si fida ancora, e accetta di aprire le catene solo a una condizione: una manetta di agalmatolite resta chiusa, così Loki non potrà usare il suo frutto del diavolo se si sveglia. [[hajrudin|Hajrudin]] e i Nuovi Pirati Giganti Guerrieri arrivano per fermarli, ma Zoro ha già finito. Loki apre gli occhi, si rimette in piedi e afferra il suo martello, [[ragnir|Ragnir]].',
           en: 'In the Underworld [[monkey-d-luffy|Luffy]] and [[roronoa-zoro|Zoro]] find Loki unconscious among his beaten animals. Luffy wants to free him and have his wounds treated. Zoro does not trust him yet, so he agrees to unlock the chains on one condition: one Seastone cuff stays on, so Loki cannot use his devil fruit if he wakes. [[hajrudin|Hajrudin]] and the New Giant Warrior Pirates arrive to stop them, but Zoro has already finished. Loki opens his eyes, gets to his feet and takes hold of his hammer, [[ragnir|Ragnir]].',
         },
       },
@@ -126,7 +126,7 @@ export const elbafChronicles = {
       value: {
         title: { it: 'Il preside corre fuori', en: 'The principal runs out' },
         body: {
-          it: 'Alla Scuola Walrus un serpente gigante, che si dice venga dal Mondo Sotterraneo, sventra l’edificio. Il preside Kiba dice che bisogna chiamare i capi, ma [[ange|Ange]] chiede chi proteggerà i bambini nel frattempo. Lui esce di corsa con il martello e colpisce il serpente da solo, mentre [[jaguar-d-saul|Sauro]] corre su un ramo sopra la bestia e le dà il colpo di grazia. I bambini restano a bocca aperta: la voce che Kiba sia stato un guerriero è vera. Poco dopo si vedono i bambini camminare nel sonno verso la spiaggia, e Kiba fa suonare il corno per avvertire tutto il paese.',
+          it: 'Alla Scuola del Tricheco un serpente gigante, che si dice venga dal Mondo Sotterraneo, sventra l’edificio. Il preside Kiba dice che bisogna chiamare i capi, ma [[ange|Ange]] chiede chi proteggerà i bambini nel frattempo. Lui esce di corsa con il martello e colpisce il serpente da solo, mentre [[jaguar-d-saul|Sauro]] corre su un ramo sopra la bestia e le dà il colpo di grazia. I bambini restano a bocca aperta: la voce che Kiba sia stato un guerriero è vera. Poco dopo si vedono i bambini camminare nel sonno verso la spiaggia, e Kiba fa suonare il corno per avvertire tutto il paese.',
           en: 'At the Walrus School a giant snake, said to come from the Underworld, tears into the building. Principal Kiba says the chiefs must be called, but [[ange|Ange]] asks who will protect the children until then. He runs out with his hammer and hits the snake himself, and [[jaguar-d-saul|Saul]] runs along a branch above it to deal the final blow. The children are amazed that the rumour is true: Kiba was a warrior once. Soon after, the children are seen sleepwalking toward the beach, and Kiba has the horn blown to warn the whole country.',
         },
       },
@@ -143,7 +143,7 @@ export const elbafChronicles = {
       },
     },
   ],
-  'manmayer-gunko': [
+  'gunko': [
     {
       episode: 1166,
       chapter: 1137,
@@ -164,7 +164,7 @@ export const elbafChronicles = {
           en: 'Two knights instead of one',
         },
         body: {
-          it: 'Nel Regno del Sole, [[figarland-shamrock|Shamrock]] e Gunko atterrano tra i rami dell’albero su un uccello fatto di frecce, che alcuni bambini della Scuola Walrus vedono passare. Gunko apre un cerchio magico per chiamare un rinforzo, ma ne escono due altri Cavalieri divini. Nessuno dei due si aspettava di essere evocato. Dicono a Shamrock che lo vogliono di nuovo a Marijoa, dove da un po’ tutto va a rotoli. Shamrock dà ai tre i loro ordini: prendere i bambini dei giganti e trasformare tutto in un gioco.',
+          it: 'Nel Regno del Sole, [[figarland-shamrock|Shamrock]] e Gunko atterrano tra i rami dell’albero su un uccello fatto di frecce, che alcuni bambini della Scuola del Tricheco vedono passare. Gunko apre un cerchio magico per chiamare un rinforzo, ma ne escono due altri Cavalieri divini. Nessuno dei due si aspettava di essere evocato. Dicono a Shamrock che lo vogliono di nuovo a Marijoa, dove da un po’ tutto va a rotoli. Shamrock dà ai tre i loro ordini: prendere i bambini dei giganti e trasformare tutto in un gioco.',
           en: 'In the Sun World, [[figarland-shamrock|Shamrock]] and Gunko land on the tree’s branches on a bird made of arrows, which some of the Walrus School children see fly past. Gunko opens a magic circle to call in a reinforcement, but two other Knights of God come through it. Neither expected to be summoned. They tell Shamrock that he is wanted back at Mary Geoise, where everything has been falling apart. Shamrock gives the three of them their orders: take the giants’ children and make a game of it.',
         },
       },
