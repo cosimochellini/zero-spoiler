@@ -23,7 +23,7 @@ const RECORDS = [
   { id: 'stansen', episode: 1165, chapter: 1135 },
   { id: 'colon', episode: 1165, chapter: 1135 },
   { id: 'biblo', episode: 1165, chapter: 1135 },
-  { id: 'manmayer-gunko', episode: 1166, chapter: 1137 },
+  { id: 'gunko', episode: 1166, chapter: 1137 },
   { id: 'harald', episode: 1167, chapter: 1137 },
   { id: 'figarland-shamrock', episode: 1167, chapter: 1137 },
   { id: 'cerberus', episode: 1168, chapter: 1138 },

@@ -23,7 +23,7 @@ function projected(
 
 /** All that Gunko's page sends, as one text. */
 function gunkoPage(bookmark: Bookmark, locale: Locale): string {
-  return JSON.stringify(opCharacterPage('manmayer-gunko', bookmark, locale))
+  return JSON.stringify(opCharacterPage('gunko', bookmark, locale))
 }
 
 describe.each(LOCALES)('Elbaf verified revelations in %s', (locale) => {
@@ -88,7 +88,7 @@ describe.each(LOCALES)('Elbaf verified revelations in %s', (locale) => {
       expect(projected(id, ep(1169), locale)).toStrictEqual([])
       expect(
         projected(id, ep(1170), locale).map(({ person }) => person.id),
-      ).toStrictEqual(['figarland-shamrock', 'manmayer-gunko'])
+      ).toStrictEqual(['figarland-shamrock', 'gunko'])
       expect(projected(id, ch(1142), locale)).toStrictEqual([])
       expect(projected(id, ch(1143), locale)).toHaveLength(3)
     }
@@ -134,12 +134,12 @@ describe.each(LOCALES)('Elbaf verified revelations in %s', (locale) => {
       [ep(1174), ep(1177), ep(1178), ep(1179)],
       [ch(1144), ch(1147), ch(1148), ch(1149)],
     ] as const) {
-      expect(pair('manmayer-gunko', 'brook', fanAt)?.type).toBe(fan)
-      expect(pair('manmayer-gunko', 'brook', attackAt)?.type).toBe(attacker)
-      expect(pair('manmayer-gunko', 'im', before)).toBeUndefined()
-      expect(pair('manmayer-gunko', 'im', at)).toBeDefined()
-      expect(pair('manmayer-gunko', 'brook', at)?.history).toHaveLength(3)
-      expect(pair('manmayer-gunko', 'im', before)).toBeUndefined()
+      expect(pair('gunko', 'brook', fanAt)?.type).toBe(fan)
+      expect(pair('gunko', 'brook', attackAt)?.type).toBe(attacker)
+      expect(pair('gunko', 'im', before)).toBeUndefined()
+      expect(pair('gunko', 'im', at)).toBeDefined()
+      expect(pair('gunko', 'brook', at)?.history).toHaveLength(3)
+      expect(pair('gunko', 'im', before)).toBeUndefined()
     }
   })
 

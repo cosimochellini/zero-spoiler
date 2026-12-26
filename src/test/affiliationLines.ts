@@ -24,10 +24,13 @@ export type Stage = [
 export type LineField = 'affiliation' | 'epithet' | 'role'
 export type LineTimeline = [id: string, field: LineField, stages: Stage[]]
 
-/** A line kept out of a character's own until its pair of gates. */
+/**
+ * A line kept out of a character's own until its pair of gates; no episode
+ * where the manga alone tells it.
+ */
 export type Hidden = [
   id: string,
-  episode: number,
+  episode: null | number,
   chapter: number,
   said: RegExp,
 ]
@@ -88,10 +91,12 @@ export function lineCases(timelines: LineTimeline[]): LineCase[] {
   )
 }
 
-/** Each hidden line, once per medium. */
+/** Each hidden line, once in each medium that tells it. */
 export function hiddenCases(hidden: Hidden[]): HiddenCase[] {
   return hidden.flatMap(([id, episode, chapter, said]) => [
-    { gate: episode, id, said, unit: 'episode' as const },
+    ...(episode === null ?
+      []
+    : [{ gate: episode, id, said, unit: 'episode' as const }]),
     { gate: chapter, id, said, unit: 'chapter' as const },
   ])
 }

@@ -2146,11 +2146,24 @@ export const waterSeven: OnePieceSaga = {
             en: 'Marines, former vice admiral',
           },
         },
+        // Chapter 1133 has him teach history; 1134 and episode 1164 name the
+        // school.
         {
           episode: 1164,
+          chapter: 1133,
+          source: 'chapter',
           value: {
-            it: 'Scuola Walrus, insegnante di storia',
-            en: 'Walrus School, history teacher',
+            it: 'Erbaf, insegnante di storia; un tempo viceammiraglio della Marina',
+            en: 'Elbaph, history teacher; once a Marine vice admiral',
+          },
+        },
+        {
+          episode: 1164,
+          chapter: 1134,
+          factions: ['walrus-school'],
+          value: {
+            it: 'Scuola del Tricheco, insegnante di storia; un tempo viceammiraglio della Marina',
+            en: 'Walrus School, history teacher; once a Marine vice admiral',
           },
         },
       ],

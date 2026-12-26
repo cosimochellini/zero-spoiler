@@ -1,3 +1,4 @@
+import { reopened } from '~/data/series/one-piece/steps'
 import type { LocalizedText } from '~/data/types'
 
 import { eastBlueChronicles } from './east-blue.chronicle'
@@ -36,6 +37,11 @@ const BUGGY_CREW_LATER: OnePieceAffiliation[] = [
 ]
 
 /** Arlong and his officers after chapter 492 and episode 387. */
+const DRAGON_ONCE_A_MARINE = {
+  it: 'Armata Rivoluzionaria, comandante supremo; un tempo nella Marina',
+  en: 'Revolutionary Army, supreme commander; once a Marine',
+}
+
 const ARRESTED = {
   it: 'Sconfitto, in arresto dalla Marina',
   en: 'Defeated, under Marine arrest',
@@ -1631,6 +1637,27 @@ export const eastBlue: OnePieceSaga = {
           value: {
             it: 'Pirati del Rosso, capitano; Imperatore; un tempo apprendista dei Pirati di Roger',
             en: 'Red Hair Pirates, captain; Emperor; once an apprentice of the Roger Pirates',
+          },
+        },
+        // Shamrock names him as his twin. Chapter 1138 has the family's name.
+        {
+          episode: 1168,
+          chapter: 1138,
+          factions: ['red-hair-pirates', 'emperors', 'figarland-family'],
+          value: {
+            it: 'Pirati del Rosso, capitano; Imperatore; nato nella famiglia Figarland; un tempo apprendista dei Pirati di Roger',
+            en: 'Red Hair Pirates, captain; Emperor; born into the Figarland family; once an apprentice of the Roger Pirates',
+          },
+        },
+        // A rank below the Knights of God, which he leaves before he is one.
+        {
+          episode: 1180,
+          chapter: 1167,
+          source: 'chapter',
+          factions: ['red-hair-pirates', 'emperors', 'figarland-family'],
+          value: {
+            it: 'Pirati del Rosso, capitano; Imperatore; nato nella famiglia Figarland; un tempo apprendista dei Pirati di Roger, poi Devota Lama Divina',
+            en: 'Red Hair Pirates, captain; Emperor; born into the Figarland family; once an apprentice of the Roger Pirates, then a Devoted Blade of God',
           },
         },
       ],
@@ -3413,6 +3440,18 @@ export const eastBlue: OnePieceSaga = {
             en: 'Revolutionary Army, supreme commander',
           },
         },
+        {
+          episode: 1131,
+          chapter: 1097,
+          factions: ['revolutionary-army'],
+          value: DRAGON_ONCE_A_MARINE,
+        },
+        // A recruit in chapter 1159; he quits in chapter 1166.
+        ...reopened(DRAGON_ONCE_A_MARINE, {
+          group: 'marines',
+          chapters: [1159, 1166],
+          kept: ['revolutionary-army'],
+        }),
       ],
       epithet: [
         {

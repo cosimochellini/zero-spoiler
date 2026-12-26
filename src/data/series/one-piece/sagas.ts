@@ -5,6 +5,7 @@ import { dressrosa } from './records/dressrosa'
 import { eastBlue } from './records/east-blue'
 import { egghead } from './records/egghead'
 import { elbaf } from './records/elbaf'
+import { ELBAF_GROUPS } from './records/elbaf.factions'
 import {
   ALABASTA_FACTIONS,
   DRESSROSA_FACTIONS,
@@ -55,7 +56,7 @@ export const sagas: OnePieceSaga[] = [
   { ...wholeCake, entries: [...wholeCake.entries, ...WHOLE_CAKE_FACTIONS] },
   { ...wano, entries: [...wano.entries, ...WANO_FACTIONS] },
   { ...egghead, entries: [...egghead.entries, ...EGGHEAD_FACTIONS] },
-  elbaf,
+  { ...elbaf, entries: [...elbaf.entries, ...ELBAF_GROUPS] },
 ]
 
 /**

@@ -937,6 +937,16 @@ export const skypiea: OnePieceSaga = {
             en: 'Blackbeard Pirates, captain; Emperor',
           },
         },
+        {
+          episode: 1180,
+          chapter: 1159,
+          source: 'chapter',
+          factions: ['blackbeard-pirates', 'emperors', 'davy-family'],
+          value: {
+            it: 'Pirati di Barbanera, capitano; Imperatore; Famiglia Davy',
+            en: 'Blackbeard Pirates, captain; Emperor; Davy family',
+          },
+        },
       ],
       epithet: [{ episode: 151, value: { it: 'Barbanera', en: 'Blackbeard' } }],
       // He names the fruit and first turns to darkness at 325 (chapter 440),

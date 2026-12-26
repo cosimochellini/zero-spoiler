@@ -1660,7 +1660,7 @@ const GATED_NAMES: (GatedName & { id: string; slug: string })[] = [
   // Told in the volume print of chapter 1137; the magazine print lacks it.
   {
     slug: 'one-piece',
-    id: 'manmayer-gunko',
+    id: 'gunko',
     episode: 1167,
     chapter: 1137,
     name: { en: 'Manmayer', it: 'Manmayer' },

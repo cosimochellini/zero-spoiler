@@ -2074,7 +2074,7 @@ const links = {
     },
   },
   'imGunko': {
-    character: 'manmayer-gunko',
+    character: 'gunko',
     type: {
       en: 'Knight whose body Im possesses',
       it: 'Cavaliera di cui Im possiede il corpo',

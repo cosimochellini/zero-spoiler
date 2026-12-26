@@ -786,9 +786,10 @@ describe('a faction label', () => {
     // Sun Pirates, or the Dressrosa saga's Barrels Pirates, Beautiful Pirates,
     // Chinjao family, New Giant Warrior Pirates, Prodence, gym alliance and Yonta
     // Maria fleet, or the Wano saga's Mt. Atama Thieves, Orochi's ninja and
-    // Kyoshiro, Hyogoro and Shimotsuki families, or the Egghead saga's Cipher
-    // Pol 8, NEO MADS and Sorbet Kingdom, so the fruit album never groups them, and Apoo has no fruit
-    // filed. The Supernovas are a body no affiliation tags, being one is no
+    // Kyoshiro, Hyogoro and Shimotsuki families, the Egghead saga's Cipher
+    // Pol 8, NEO MADS and Sorbet Kingdom, or the Elbaph saga's royal family,
+    // Walrus School and Figarland and Davy families, so the fruit album never
+    // groups them, and Apoo has no fruit filed. The Supernovas are a body no affiliation tags, being one is no
     // allegiance. A faction added to this list needs a reason.
     expect(new Set(missed.map(({ faction }) => faction))).toStrictEqual(
       new Set([
@@ -804,8 +805,11 @@ describe('a faction label', () => {
         'chinjao-family',
         'cp8',
         'dadan-family',
+        'davy-family',
         'drake-pirates',
+        'elbaph-royal-family',
         'fallen-monk-pirates',
+        'figarland-family',
         'five-elders',
         'franky-family',
         'galley-la',
@@ -843,6 +847,7 @@ describe('a faction label', () => {
         'thriller-bark-victims-association',
         'toms-workers',
         'usopp-pirates',
+        'walrus-school',
         'white-berets',
         'world-nobles',
         'xxx-gym-alliance',
