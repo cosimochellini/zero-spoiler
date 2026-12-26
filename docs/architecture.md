@@ -1119,15 +1119,21 @@ the framed map to the whole one: all that shows is sent, and nothing the whole
 map lacks. That the rest is left out is checked by size alone, on `winterfell`
 and `pennytree`.
 
-**The names on a place's map.** On a world with a route every reached stop in
-the frame is named, by the places page's own layout (`StopNames`). On a
-routeless world the server chooses the names that fit and sends them with the
-map (`names`, `fitNames` in `placeNames.server.ts`, #2402): the page's own place
-always, then the regions, then the other places nearest first, each right beside
-its dot; a place with no room keeps its dot alone. A name is chosen when it
-stands clear of every other name and dot at every width the map is drawn at,
-worked out from the length of its letters, so nothing is measured or chosen in
-the browser, on hydration or with JavaScript off. The payload holds ids and
+**The names on a place's map.** On a world with a route the reached stops in the
+frame are named by the places page's own layout (`StopNames`), the page's own
+first. A name with no clear place left that would cover one before it is left
+out, and its place keeps its dot (#2408). A map that would leave out the stop
+just before or after the page's own is laid again by how many stops away each
+place is. The places page's chart, which zooms, writes every name. The layout
+reads the reached stops and the frame alone, never a dot under fog.
+`PlaceMap.test.tsx` checks every open place and how many names each map leaves
+out. On a routeless world the server chooses the names that fit and sends them
+with the map (`names`, `fitNames` in `placeNames.server.ts`, #2402): the page's
+own place always, then the regions, then the other places nearest first, each
+right beside its dot; a place with no room keeps its dot alone. A name is chosen
+when it stands clear of every other name and dot at every width the map is drawn
+at, worked out from the length of its letters, so nothing is measured or chosen
+in the browser, on hydration or with JavaScript off. The payload holds ids and
 offsets: the words stay on the sent places and regions. A page with no `names`,
 from an older server during a deploy, names every stop as a route's map does.
 

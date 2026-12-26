@@ -72,6 +72,6 @@ export function slowLayoutLabels(
   spots: NameSpot[],
   frame: LabelFrame,
   here: NameSpot | null = null,
-): LabelBox[] {
+): (LabelBox | undefined)[] {
   return layoutWith(spots, { frame, here, search: listSearch() })
 }

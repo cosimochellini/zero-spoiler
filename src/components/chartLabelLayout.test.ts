@@ -5,7 +5,12 @@ import { slowLayoutLabels } from '~/test/slowLabelLayout'
 
 import { boxOf } from './chartGeometry'
 import { labelsOverlap, layoutLabels } from './chartLabelLayout'
-import type { NameSpot } from './chartLabels'
+import type { LabelBox, NameSpot } from './chartLabels'
+
+/** The names a layout wrote, those it left out aside. */
+function written(labels: (LabelBox | undefined)[]): LabelBox[] {
+  return labels.filter((label) => label !== undefined)
+}
 
 describe('reached chart label placement', () => {
   it.each(['across', 'down'] as const)(
@@ -16,7 +21,7 @@ describe('reached chart label placement', () => {
         length: 20,
         side: 'right',
       }))
-      const labels = layoutLabels(spots, { orientation, scale: 0.4 })
+      const labels = written(layoutLabels(spots, { orientation, scale: 0.4 }))
       const world = boxOf(orientation)
 
       expect(labels).toHaveLength(spots.length)
@@ -32,6 +37,27 @@ describe('reached chart label placement', () => {
       }
     },
   )
+
+  it('leaves out a name that would cover another in a stretch alone', () => {
+    const spots: NameSpot[] = Array.from({ length: 40 }, (_, index) => ({
+      at: { x: 100 + index, y: 100 },
+      length: 20,
+      side: 'right',
+    }))
+    const whole = { height: 200, width: 200 }
+    const frame = { box: whole, orientation: 'across', scale: 1 } as const
+    const labels = layoutLabels(spots, {
+      ...frame,
+      bounds: { x: 0, y: 0, ...whole },
+    })
+
+    // The whole chart zooms, so it writes every name.
+    expect(written(layoutLabels(spots, frame))).toHaveLength(spots.length)
+    // The page's own name comes first, and is always there.
+    expect(labels[0]).toBeDefined()
+    expect(labels).toHaveLength(spots.length)
+    expect(written(labels).length).toBeLessThan(spots.length)
+  })
 
   it('wraps a long name at the world edge without discarding it', () => {
     const names: NameSpot[] = [
@@ -57,7 +83,11 @@ describe('reached chart label placement', () => {
       side: 'right',
     }))
     const scale = 2
-    const labels = layoutLabels(spots, { bounds, orientation: 'across', scale })
+    const labels = written(
+      layoutLabels(spots, { bounds, orientation: 'across', scale }),
+    )
+
+    expect(labels).toHaveLength(spots.length)
 
     for (const label of labels) {
       expect(label.x - label.width / 2).toBeGreaterThanOrEqual(bounds.x * scale)

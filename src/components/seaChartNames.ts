@@ -52,6 +52,8 @@ export type NamedStop = Pick<StopView, 'chart' | 'id' | 'name'>
 
 /** An open stop's name on the chart, and its preferred side. */
 export interface StopName {
+  /** On a place's map, how many stops along the route from the page's own. */
+  away?: number
   port: NamedStop
   side: Record<Orientation, Side>
 }

@@ -41,8 +41,8 @@ export interface StopNamesProps {
 
 /**
  * Reached names stay written at every zoom, with leaders when they need room.
- * A place's map keeps them inside its stretch (`bounds`) and sets its own
- * stop's name in gold (`marked`).
+ * A place's map keeps them inside its stretch (`bounds`), leaves out one that
+ * would cover another, and sets its own stop's name in gold (`marked`).
  */
 export function StopNames({
   bounds,
@@ -85,8 +85,32 @@ interface PlacedOfOptions extends LabelFrame {
   marked?: string | undefined
 }
 
-/** Every name with its box, the reader's own label's room kept clear. */
+/**
+ * Every name with its box, in the order given. Where that leaves out the stop
+ * just before or after the page's own (a place's map alone), they are laid again
+ * by how many stops away they are, the earlier first. That names both at the
+ * last bookmark; on a screen under 350 px one can still find no room at another.
+ */
 function placedOf(
+  names: StopName[],
+  here: null | StopView,
+  options: PlacedOfOptions,
+): PlacedName[] {
+  const placed = laidOf(names, here, options)
+  const written = new Set(placed.map(({ id }) => id))
+  if (names.every(({ away, port }) => away !== 1 || written.has(port.id))) {
+    return placed
+  }
+
+  return laidOf(
+    names.toSorted((a, b) => (a.away ?? 0) - (b.away ?? 0)),
+    here,
+    options,
+  )
+}
+
+/** The names that find room, the reader's own label's room kept clear. */
+function laidOf(
   names: StopName[],
   here: null | StopView,
   { marked, ...frame }: PlacedOfOptions,

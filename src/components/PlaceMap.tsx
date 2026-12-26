@@ -36,13 +36,13 @@ export interface PlaceMapProps {
  * the server sent with the page: those of the regions the reader has
  * reached, and no other.
  *
- * On a world with a route every reached stop in the stretch is named as on
- * the places page, this one in gold; on a world with none this one is, and
- * the others where they fit beside their dot (`map.names`, #2402). Past the
- * reader's last stop the route goes on dashed into fog, its dots spaced
- * evenly as on the places page, so the stop after the reader's is an
- * anonymous dot with no name. The drawing is one image with
- * one label: the names are for the eye.
+ * On a world with a route the reached stops in the stretch are named as on
+ * the places page, this one in gold, but for a name that would cover another
+ * (#2408); on a world with none this one is, and the others where they fit
+ * beside their dot (`map.names`, #2402). Past the reader's last stop the route
+ * goes on dashed into fog, its dots spaced evenly as on the places page, so the
+ * stop after the reader's is an anonymous dot with no name. The drawing is one
+ * image with one label: the names are for the eye.
  */
 export function PlaceMap({ label, map }: PlaceMapProps): ReactElement {
   const id = useId()
