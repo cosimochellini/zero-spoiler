@@ -322,6 +322,14 @@ const retained = {
       it: 'Scacco segue Wapol e combatte per riportarlo sul trono di Drum.',
     },
   },
+  chessWapolFormer: {
+    character: 'wapol',
+    type: { en: 'Ruler he served', it: 'Sovrano che serviva' },
+    summary: {
+      en: 'Chess followed Wapol and fought to restore his rule over Drum.',
+      it: 'Scacco seguiva Wapol e ha combattuto per riportarlo sul trono di Drum.',
+    },
+  },
   chessPartner: {
     character: 'kuromarimo',
     type: { en: 'Combat partner', it: 'Compagno di combattimento' },
@@ -344,6 +352,14 @@ const retained = {
     summary: {
       en: 'Kuromarimo follows Wapol and fights to restore his rule over Drum.',
       it: 'Kuromarino segue Wapol e combatte per riportarlo sul trono di Drum.',
+    },
+  },
+  kuromarimoWapolFormer: {
+    character: 'wapol',
+    type: { en: 'Ruler he served', it: 'Sovrano che serviva' },
+    summary: {
+      en: 'Kuromarimo followed Wapol and fought to restore his rule over Drum.',
+      it: 'Kuromarino seguiva Wapol e ha combattuto per riportarlo sul trono di Drum.',
     },
   },
   kuromarimoPartner: {
@@ -1705,6 +1721,15 @@ export const alabastaRelationships = {
         retained.chessChopper,
       ],
     },
+    {
+      episode: 89,
+      chapter: 151,
+      value: [
+        retained.chessWapolFormer,
+        retained.chessPartner,
+        retained.chessChopper,
+      ],
+    },
   ],
   'kuromarimo': [
     {
@@ -1717,6 +1742,15 @@ export const alabastaRelationships = {
       chapter: 149,
       value: [
         retained.kuromarimoWapol,
+        retained.kuromarimoPartner,
+        retained.kuromarimoChopper,
+      ],
+    },
+    {
+      episode: 89,
+      chapter: 151,
+      value: [
+        retained.kuromarimoWapolFormer,
         retained.kuromarimoPartner,
         retained.kuromarimoChopper,
       ],

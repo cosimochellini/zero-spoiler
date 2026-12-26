@@ -37,6 +37,14 @@ const retained = {
       it: 'Ener ha spodestato Gan Foll e si è impadronito di Skypiea. Gan Foll si oppone al suo dominio.',
     },
   },
+  ganEnelFormer: {
+    character: 'enel',
+    type: { en: 'Usurper', it: 'Usurpatore' },
+    summary: {
+      en: 'Enel overthrew Gan Fall and took control of Skypiea. Gan Fall opposed his rule.',
+      it: 'Ener ha spodestato Gan Foll e si è impadronito di Skypiea. Gan Foll si opponeva al suo dominio.',
+    },
+  },
   ganChief: {
     character: 'shandia-chief',
     type: { en: 'Partner in peace', it: 'Alleato nella pace' },
@@ -493,6 +501,14 @@ const retained = {
       it: 'Ener ha preso il posto di Gan Foll e governa Skypiea al suo posto.',
     },
   },
+  enelGanFormer: {
+    character: 'gan-fall',
+    type: { en: 'Deposed ruler', it: 'Governante spodestato' },
+    summary: {
+      en: 'Enel took Gan Fall’s position and ruled Skypiea in his place.',
+      it: 'Ener ha preso il posto di Gan Foll e ha governato Skypiea al suo posto.',
+    },
+  },
   enelWyper: {
     character: 'wyper',
     type: { en: 'Rebel opponent', it: 'Avversario ribelle' },
@@ -544,12 +560,28 @@ const retained = {
       it: 'Satori serve Ener e combatte gli intrusi a Upper Yard.',
     },
   },
+  satoriEnelFormer: {
+    character: 'enel',
+    type: { en: 'Ruler he served', it: 'Governante che serviva' },
+    summary: {
+      en: 'Satori served Enel and fought the intruders on Upper Yard.',
+      it: 'Satori serviva Ener e ha combattuto gli intrusi a Upper Yard.',
+    },
+  },
   shuraEnel: {
     character: 'enel',
     type: { en: 'Ruler he serves', it: 'Governante che serve' },
     summary: {
       en: 'Shura serves Enel and fights the intruders on Upper Yard.',
       it: 'Shura serve Ener e combatte gli intrusi a Upper Yard.',
+    },
+  },
+  shuraEnelFormer: {
+    character: 'enel',
+    type: { en: 'Ruler he served', it: 'Governante che serviva' },
+    summary: {
+      en: 'Shura served Enel and fought the intruders on Upper Yard.',
+      it: 'Shura serviva Ener e ha combattuto gli intrusi a Upper Yard.',
     },
   },
   gedatsuEnel: {
@@ -576,12 +608,28 @@ const retained = {
       it: 'Ohm serve Ener e combatte gli intrusi a Upper Yard.',
     },
   },
+  ohmEnelFormer: {
+    character: 'enel',
+    type: { en: 'Ruler he served', it: 'Governante che serviva' },
+    summary: {
+      en: 'Ohm served Enel and fought the intruders on Upper Yard.',
+      it: 'Ohm serviva Ener e ha combattuto gli intrusi a Upper Yard.',
+    },
+  },
   yamaEnel: {
     character: 'enel',
     type: { en: 'Ruler he serves', it: 'Governante che serve' },
     summary: {
       en: 'Yama serves Enel and fights the intruders on Upper Yard.',
       it: 'Yama serve Ener e combatte gli intrusi a Upper Yard.',
+    },
+  },
+  yamaEnelFormer: {
+    character: 'enel',
+    type: { en: 'Ruler he served', it: 'Governante che serviva' },
+    summary: {
+      en: 'Yama served Enel and fought the intruders on Upper Yard.',
+      it: 'Yama serviva Ener e ha combattuto gli intrusi a Upper Yard.',
     },
   },
   satoriLuffy: {
@@ -726,11 +774,21 @@ export const skyRelationships = {
       ],
     },
     {
+      episode: 193,
+      chapter: 300,
+      value: [
+        retained.ganPierre,
+        retained.ganEnelFormer,
+        retained.ganConis,
+        retained.ganChopper,
+      ],
+    },
+    {
       episode: 194,
       chapter: 301,
       value: [
         retained.ganPierre,
-        retained.ganEnel,
+        retained.ganEnelFormer,
         retained.ganRoger,
         retained.ganConis,
         retained.ganChopper,
@@ -743,7 +801,7 @@ export const skyRelationships = {
         retained.ganPierre,
         retained.ganChief,
         retained.ganRoger,
-        retained.ganEnel,
+        retained.ganEnelFormer,
         retained.ganConis,
       ],
     },
@@ -1217,7 +1275,7 @@ export const skyRelationships = {
         retained.enelLuffyDefeat,
         retained.enelNamiEscapes,
         retained.enelWyper,
-        retained.enelGan,
+        retained.enelGanFormer,
         retained.enelSatori,
       ],
     },
@@ -1227,6 +1285,15 @@ export const skyRelationships = {
       episode: 167,
       chapter: 256,
       value: [retained.satoriEnel, retained.satoriSanji, retained.satoriLuffy],
+    },
+    {
+      episode: 193,
+      chapter: 300,
+      value: [
+        retained.satoriEnelFormer,
+        retained.satoriSanji,
+        retained.satoriLuffy,
+      ],
     },
   ],
   'shura': [
@@ -1242,6 +1309,16 @@ export const skyRelationships = {
         retained.shuraFuza,
         retained.shuraWyper,
         retained.shuraEnel,
+        retained.shuraGan,
+      ],
+    },
+    {
+      episode: 193,
+      chapter: 300,
+      value: [
+        retained.shuraFuza,
+        retained.shuraWyper,
+        retained.shuraEnelFormer,
         retained.shuraGan,
       ],
     },
@@ -1268,6 +1345,11 @@ export const skyRelationships = {
       chapter: 272,
       value: [retained.ohmHoly, retained.ohmZoroDefeat, retained.ohmEnel],
     },
+    {
+      episode: 193,
+      chapter: 300,
+      value: [retained.ohmHoly, retained.ohmZoroDefeat, retained.ohmEnelFormer],
+    },
   ],
   'fuza': [{ episode: 169, chapter: 260, value: [retained.fuzaShura] }],
   'yama': [
@@ -1284,6 +1366,11 @@ export const skyRelationships = {
       episode: 174,
       chapter: 265,
       value: [retained.yamaRobinDefeat, retained.yamaEnel],
+    },
+    {
+      episode: 193,
+      chapter: 300,
+      value: [retained.yamaRobinDefeat, retained.yamaEnelFormer],
     },
   ],
   'holy': [

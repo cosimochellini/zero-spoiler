@@ -719,6 +719,14 @@ const retained = {
       it: 'Vergo serve Do Flamingo nascondendo la propria lealtà all’interno della Marina.',
     },
   },
+  doffyVergoFormer: {
+    character: 'vergo',
+    type: { en: 'Infiltrator', it: 'Infiltrato' },
+    summary: {
+      en: 'Vergo served Doflamingo while hiding his allegiance inside the Marines.',
+      it: 'Vergo serviva Do Flamingo nascondendo la propria lealtà all’interno della Marina.',
+    },
+  },
   doffyCaesar: {
     character: 'caesar-clown',
     type: { en: 'Supplier', it: 'Fornitore' },
@@ -799,10 +807,10 @@ const retained = {
   },
   doffyKaido: {
     character: 'kaido',
-    type: { en: 'Business partner', it: 'Socio in affari' },
+    type: { en: 'Former business partner', it: 'Ex socio in affari' },
     summary: {
-      en: 'Doflamingo supplies Kaido with SMILE fruits; his capture cuts off that supply.',
-      it: 'Do Flamingo fornisce a Kaido i frutti SMILE; la sua cattura interrompe le forniture.',
+      en: 'Doflamingo supplied Kaido with SMILE fruits until his capture cut off that supply.',
+      it: 'Do Flamingo ha fornito a Kaido i frutti SMILE finché la sua cattura non ha interrotto le forniture.',
     },
   },
   marcoWhitebeard: {
@@ -1489,11 +1497,22 @@ export const recurringRelationships = {
       ],
     },
     {
+      episode: 624,
+      chapter: 698,
+      value: [
+        retained.doffyLaw,
+        retained.doffyVergoFormer,
+        retained.doffyCaesar,
+        retained.doffyBellamy,
+        retained.doffyCrocodile,
+      ],
+    },
+    {
       episode: 661,
       chapter: 729,
       value: [
         retained.doffyLawEnemy,
-        retained.doffyVergo,
+        retained.doffyVergoFormer,
         retained.doffyCaesar,
         retained.doffyBellamy,
         retained.doffyCrocodile,
@@ -1507,7 +1526,7 @@ export const recurringRelationships = {
         retained.doffyHoming,
         retained.doffyLawEnemy,
         retained.doffyCaesar,
-        retained.doffyVergo,
+        retained.doffyVergoFormer,
       ],
     },
     {
