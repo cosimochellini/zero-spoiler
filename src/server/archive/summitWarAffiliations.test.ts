@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 
 import type { LocalizedText } from '~/data/types'
+import { CORRECT, correctionIn, textsOf } from '~/test/affiliationLines'
 import {
   FACTION_UNITS,
   type FactionUnit,
@@ -1147,10 +1148,6 @@ describe('the affiliations and roles of the Summit War saga’s characters', () 
   )
 
   it.each(CORRECTED)('call %s’s group “%s”', (id, said, gone) => {
-    const record = recordIn(archive, id)
-    const texts = JSON.stringify([record.summary, archive.dossierOf(record)])
-
-    expect(texts).toContain(said)
-    expect(texts).not.toContain(gone)
+    expect(correctionIn(textsOf(id), said, gone)).toStrictEqual(CORRECT)
   })
 })

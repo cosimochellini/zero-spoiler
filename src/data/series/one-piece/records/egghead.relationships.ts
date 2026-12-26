@@ -685,10 +685,10 @@ const links = {
   },
   'bulldogKuma': {
     character: 'bartholomew-kuma',
-    type: { en: 'King he assists', it: 'Re che assiste' },
+    type: { en: 'King he helped rule', it: 'Re che ha aiutato a governare' },
     summary: {
-      en: 'Bulldog, a former king of Sorbet, helps Kuma, the new king, run the country.',
-      it: 'Bulldog, ex re di Sorbet, aiuta il nuovo re Kuma a governare il paese.',
+      en: 'Bulldog, who reigned in Sorbet before Bekori, helped King Kuma run the country and took the throne back when Kuma became a fugitive.',
+      it: 'Bulldog, che regnava a Sorbet prima di Bekori, ha aiutato re Kuma a governare il paese e si è ripreso il trono quando Kuma è diventato un ricercato.',
     },
   },
   'conneyKuma': {

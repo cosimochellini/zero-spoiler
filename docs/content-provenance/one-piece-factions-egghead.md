@@ -300,7 +300,10 @@ stands on Cipher Pol 8.
 - York: traitor in her role too.
 - Sentomaru was in command of the Seraphim for good, and Vegapunk's bodyguard
   after his death.
-- Bulldog and Conney were "former" while they reign.
+- Bulldog and Conney were "former" while they reign, in Bulldog's card on Kuma
+  too. That card opens at 1133 / 1099, the gate where he is king again, so it
+  tells both: he helped Kuma rule, and he took the throne back.
+- Kujaku's role and summary: a Marine rear admiral, member of SWORD.
 - Bonney was on Egghead for good.
 - Hibari's, Prince Grus's and Kujaku's lines say "member of SWORD", as
   Helmeppo's does.
