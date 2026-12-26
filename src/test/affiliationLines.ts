@@ -1,6 +1,9 @@
+import { groupsOf } from '~/data/series'
 import type { LocalizedText } from '~/data/types'
+import { SEA_LABELS } from '~/i18n/dictionaries/one-piece/seas'
 import { LOCALES } from '~/i18n/locales'
 import { factionMembers } from '~/server/archive/factions.server'
+import { COPIES } from '~/server/copy.server'
 
 import { opCharacterPage, opRelationshipsPage } from './archive'
 import { FACTION_UNITS, type FactionUnit, readerOf } from './factionMembers'
@@ -176,6 +179,26 @@ export function textsOf(id: string): string {
     archive.dossierOf(record),
     archive.placeDossierOf(record),
   ])
+}
+
+/**
+ * Everything One Piece says in Italian, whatever the bookmark. The archive
+ * files the texts of a record, a ship and a fruit behind lookups, so they are
+ * read beside it, with the copy and the names of the groups and seas.
+ */
+export function italianTexts(): string {
+  const { fruits, ships } = archive.features
+  const filed = archive.entities.map((entity) => [
+    archive.dossierOf(entity),
+    archive.placeDossierOf(entity),
+    ships?.shipDossierOf(entity),
+    fruits?.fruitLogOf(entity),
+  ])
+
+  return JSON.stringify(
+    [archive, filed, COPIES['one-piece'], groupsOf('one-piece'), SEA_LABELS],
+    (key, value: unknown) => (key === 'en' ? undefined : value),
+  )
 }
 
 /**

@@ -23,7 +23,7 @@ import { wholeCakeRelationships } from './whole-cake.relationships'
 
 const ZOU = { it: 'Zo', en: 'Zou' }
 
-const TOTTO_LAND = { it: 'Totto Land', en: 'Totto Land' }
+const TOTTO_LAND = { it: 'Tottoland', en: 'Totto Land' }
 
 const GERMA_KINGDOM = {
   it: 'Regno di Germa, North Blue',
@@ -36,12 +36,12 @@ const GERMA_PRINCE = {
 }
 
 const SWEET_COMMANDER = {
-  it: 'Pirati di Big Mom, Sweet Commander',
+  it: 'Pirati di Big Mom, generale dei dolci',
   en: 'Big Mom Pirates, Sweet Commander',
 }
 
 const SWEET_COMMANDER_ROLE = {
-  it: 'Sweet Commander di Big Mom',
+  it: 'Generale dei dolci di Big Mom',
   en: 'Big Mom’s Sweet Commander',
 }
 
@@ -94,12 +94,12 @@ const MARINE_VICE_ADMIRAL = {
 }
 
 const BIG_MOM_RAISED = {
-  it: 'Pirati di Big Mom, capitano; Imperatore; a capo della famiglia Charlotte; un tempo tra i bambini della Casa delle Pecorelle',
+  it: 'Pirati di Big Mom, capitana; Imperatrice; a capo della famiglia Charlotte; un tempo tra i bambini della Casa delle Pecorelle',
   en: 'Big Mom Pirates, captain; Emperor; head of the Charlotte family; once among the children of the Sheep’s House',
 }
 
 const BIG_MOM_FALLEN = {
-  it: 'Pirati di Big Mom, capitano; caduta a Wano; a capo della famiglia Charlotte; un tempo tra i bambini della Casa delle Pecorelle, poi dei Pirati Rocks',
+  it: 'Pirati di Big Mom, capitana; caduta a Wano; a capo della famiglia Charlotte; un tempo tra i bambini della Casa delle Pecorelle, poi dei Pirati Rocks',
   en: 'Big Mom Pirates, captain; fell at Wano; head of the Charlotte family; once among the children of the Sheep’s House, then of the Rocks Pirates',
 }
 
@@ -262,7 +262,7 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 806,
       name: { it: 'Wanda', en: 'Wanda' },
       summary: {
-        it: 'Una mink cane che ferma i Guardiani mentre attaccano Rufy, gli racconta come è stato distrutto il paese e gli offre un passaggio sulla sua cavalcatura.',
+        it: 'Una visone cane che ferma i Guardiani mentre attaccano Rufy, gli racconta come è stato distrutto il paese e gli offre un passaggio sulla sua cavalcatura.',
         en: 'A dog mink who stops the Guardians attacking Luffy, tells him how the country was ruined and offers him a ride on her mount.',
       },
       visual: { art: 'wanda', tint: 'red' },
@@ -274,7 +274,7 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 807,
       name: { it: 'Carrot', en: 'Carrot' },
       summary: {
-        it: 'Una giovane mink coniglio con un guanto artigliato, che attacca un gruppo di pirati appena entrato nel Ducato di Mokomo.',
+        it: 'Una giovane visone coniglio con un guanto artigliato, che attacca un gruppo di pirati appena entrato nel Ducato di Mokomo.',
         en: 'A young rabbit mink with a clawed gauntlet, who attacks a group of pirates as they enter the Mokomo Dukedom.',
       },
       visual: { art: 'carrot', tint: 'orange' },
@@ -300,7 +300,7 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 810,
       name: { it: 'Pedro', en: 'Pedro' },
       summary: {
-        it: 'Un mink giaguaro dei Guardiani della foresta di Zo, che li richiama da Rufy quando Wanda glielo chiede.',
+        it: 'Un visone giaguaro dei Guardiani della foresta di Zo, che li richiama da Rufy quando Wanda glielo chiede.',
         en: 'A jaguar mink of the Guardians of Zou’s forest, who calls them off Luffy when Wanda asks him to.',
       },
       visual: { art: 'pedro', tint: 'green' },
@@ -314,7 +314,7 @@ export const wholeCake: OnePieceSaga = {
       // “Gatto” is the Italian word for cat (the Black Cat Pirates).
       shortNames: { drop: ['Gatto'] },
       summary: {
-        it: 'Il signore della notte di Zo, un enorme mink gatto che durante l’assalto afferra Jack per la proboscide e lo ribalta.',
+        it: 'Il signore della notte di Zo, un enorme visone gatto che durante l’assalto afferra Jack per la proboscide e lo ribalta.',
         en: 'The night lord of Zou, an enormous cat mink who grabs Jack by the trunk during the raid and flips him over.',
       },
       visual: { art: 'nekomamushi', tint: 'yellow' },
@@ -326,7 +326,7 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 817,
       name: { it: 'Raizo', en: 'Raizo' },
       summary: {
-        it: 'Il ninja di Wano nascosto in una grotta dentro l’Albero Balena, che in lacrime chiede perché i mink che gli portano da mangiare sono tutti feriti.',
+        it: 'Il ninja di Wano nascosto in una grotta dentro l’Albero Balena, che in lacrime chiede perché i visoni che gli portano da mangiare sono tutti feriti.',
         en: 'The ninja from Wano hidden in a cave inside the Whale Tree, who asks in tears why the minks who bring him food are all hurt.',
       },
       visual: { art: 'raizo', tint: 'violet' },
@@ -338,7 +338,7 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 825,
       name: { it: 'Whole Cake Island', en: 'Whole Cake Island' },
       summary: {
-        it: 'Un’isola fatta di dolci, con torte glassate lungo la riva e un castello a piani sopra una torta, dove regna un Imperatore.',
+        it: 'Un’isola fatta di dolci, con torte glassate lungo la riva e un castello a piani sopra una torta, dove regna un’Imperatrice.',
         en: 'An island built out of sweets, frosted cakes along its shore and a tiered cake with a castle on top, ruled by an Emperor.',
       },
       visual: { art: 'whole-cake-island-arc', tint: 'pink' },
@@ -408,7 +408,7 @@ export const wholeCake: OnePieceSaga = {
         ],
       },
       summary: {
-        it: 'L’Imperatore che regna su Totto Land, una donna alta come una casa che pretende dolci a ogni ora e travolge chi si mette in mezzo.',
+        it: 'L’Imperatrice che regna su Tottoland, una donna alta come una casa che pretende dolci a ogni ora e travolge chi si mette in mezzo.',
         en: 'The Emperor who rules Totto Land, a woman the height of a house who demands sweets at all hours and flattens whoever stands in the way.',
       },
       visual: { art: 'charlotte-linlin', tint: 'magenta' },
@@ -432,7 +432,7 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 835,
       name: { it: 'Charlotte Cracker', en: 'Charlotte Cracker' },
       summary: {
-        it: 'Il decimo figlio di Big Mom, ministro dei biscotti e uno dei suoi tre Sweet Commander, un uomo massiccio.',
+        it: 'Il decimo figlio di Big Mom, ministro dei biscotti e uno dei suoi tre generali dei dolci, un uomo massiccio.',
         en: 'Big Mom’s tenth son, her minister of biscuits and one of her three Sweet Commanders, a hulking man.',
       },
       visual: { art: 'charlotte-cracker', tint: 'ocher' },
@@ -532,7 +532,7 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 860,
       name: { it: 'Charlotte Katakuri', en: 'Charlotte Katakuri' },
       summary: {
-        it: 'Uno Sweet Commander di Big Mom e il suo secondo figlio, un uomo altissimo con una grande sciarpa che gli copre la bocca.',
+        it: 'Uno dei generali dei dolci di Big Mom e suo secondo figlio, un uomo altissimo con una grande sciarpa che gli copre la bocca.',
         en: 'A Sweet Commander of Big Mom’s and her second son, a very tall man with a large scarf that covers his mouth.',
       },
       visual: { art: 'charlotte-katakuri', tint: 'wine' },
@@ -568,7 +568,7 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 854,
       name: { it: 'Charlotte Smoothie', en: 'Charlotte Smoothie' },
       summary: {
-        it: 'Una Sweet Commander altissima di Totto Land, che strizza fino all’ultima goccia una donna che la implora di avere pietà.',
+        it: 'Un’altissima generale dei dolci di Tottoland, che strizza fino all’ultima goccia una donna che la implora di avere pietà.',
         en: 'A very tall Sweet Commander of Totto Land, who wrings dry a woman who begs her for mercy.',
       },
       visual: { art: 'charlotte-smoothie', tint: 'acid' },
@@ -582,7 +582,7 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 864,
       name: { it: 'Charlotte Oven', en: 'Charlotte Oven' },
       summary: {
-        it: 'Il ministro della tostatura di Totto Land e il quarto figlio di Big Mom, che rende rovente tutto quello che tocca.',
+        it: 'Il ministro della tostatura di Tottoland e il quarto figlio di Big Mom, che rende rovente tutto quello che tocca.',
         en: 'The minister of browning of Totto Land and Big Mom’s fourth son, who makes whatever he touches burning hot.',
       },
       visual: { art: 'charlotte-oven', tint: 'vermilion' },
@@ -594,7 +594,7 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 864,
       name: { it: 'Charlotte Daifuku', en: 'Charlotte Daifuku' },
       summary: {
-        it: 'Il ministro dei fagiolini di Totto Land e il terzo figlio di Big Mom, dal cui corpo esce un genio gigantesco.',
+        it: 'Il ministro dei fagiolini di Tottoland e il terzo figlio di Big Mom, dal cui corpo esce un genio gigantesco.',
         en: 'The minister of beans of Totto Land and Big Mom’s third son, out of whose body comes a giant genie.',
       },
       visual: { art: 'charlotte-daifuku', tint: 'teal' },
@@ -606,7 +606,7 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 855,
       name: { it: 'Charlotte Mont d’Or', en: 'Charlotte Mont-d’Or' },
       summary: {
-        it: 'Il ministro del formaggio di Totto Land, che si muove tra libri che gli volano attorno e spedisce Rufy dentro il mondo di un libro.',
+        it: 'Il ministro del formaggio di Tottoland, che si muove tra libri che gli volano attorno e spedisce Rufy dentro il mondo di un libro.',
         en: 'The minister of cheese of Totto Land, who moves among books flying around him and sends Luffy into the world of a book.',
       },
       visual: { art: 'charlotte-mont-dor', tint: 'sand' },
@@ -730,7 +730,7 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 905,
       name: { it: 'Lindbergh', en: 'Lindbergh' },
       summary: {
-        it: 'Il comandante dell’armata del Sud dei rivoluzionari, un mink gatto con gli occhialoni che si porta dietro gli arnesi che ha inventato.',
+        it: 'Il comandante dell’armata del Sud dei rivoluzionari, un visone gatto con gli occhialoni che si porta dietro gli arnesi che ha inventato.',
         en: 'The commander of the Revolutionary Army’s southern force, a cat mink in goggles who carries around the gadgets he invented himself.',
       },
       visual: { art: 'lindbergh', tint: 'acid' },
@@ -855,7 +855,7 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 808,
       name: { it: 'Sicilian', en: 'Shishilian' },
       summary: {
-        it: 'Un mink leone con il cappello piumato da moschettiere, di guardia al sanatorio del duca di Zo, che butta nel burrone chiunque parli di cose dolci.',
+        it: 'Un visone leone con il cappello piumato da moschettiere, di guardia al sanatorio del duca di Zo, che butta nel burrone chiunque parli di cose dolci.',
         en: 'A lion mink in a plumed musketeer’s hat, on guard at the duke’s sanatorium on Zou, who throws anyone who talks about sweet things into the ravine.',
       },
       visual: { art: 'shishilian', tint: 'red' },
@@ -879,7 +879,7 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 827,
       name: { it: 'Whole Cake Island', en: 'Whole Cake Island' },
       summary: {
-        it: 'L’isola da cui Big Mom governa Totto Land, circondata dalle isole dei suoi ministri, dove si contano i tre giorni che mancano al Tea Party di un matrimonio.',
+        it: 'L’isola da cui Big Mom governa Tottoland, circondata dalle isole dei suoi ministri, dove si contano i tre giorni che mancano al Tea Party di un matrimonio.',
         en: 'The island Big Mom rules Totto Land from, ringed by the islands of her ministers, where the days are being counted down to a wedding Tea Party.',
       },
       visual: { art: 'whole-cake-island', tint: 'lavender' },
@@ -891,7 +891,7 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 827,
       name: { it: 'Cacao Island', en: 'Cacao Island' },
       summary: {
-        it: 'Un’isola di Totto Land con una città di cioccolato fino ai tavoli, dove la legge vieta di mangiare le tegole.',
+        it: 'Un’isola di Tottoland con una città di cioccolato fino ai tavoli, dove la legge vieta di mangiare le tegole.',
         en: 'An island of Totto Land whose town is chocolate down to the tables and where the law forbids eating the roof tiles.',
       },
       visual: { art: 'cacao-island', tint: 'wine' },
@@ -917,7 +917,7 @@ export const wholeCake: OnePieceSaga = {
       commonWord: true,
       name: { it: 'Pound', en: 'Pound' },
       summary: {
-        it: 'Un uomo sepolto fino al collo nella Foresta della Seduzione perché gli piace, che un tempo sposò l’Imperatore di Totto Land e ora vuole soltanto rivedere le sue figlie.',
+        it: 'Un uomo sepolto fino al collo nella Foresta della Seduzione perché gli piace, che un tempo sposò l’Imperatrice di Tottoland e ora vuole soltanto rivedere le sue figlie.',
         en: 'A man buried up to his neck in the Seducing Woods because he likes it there, who was once married to the Emperor of Totto Land and wants only to see his daughters.',
       },
       visual: { art: 'pound', tint: 'yellow' },
@@ -929,7 +929,7 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 843,
       name: { it: 'Charlotte Opera', en: 'Charlotte Opera' },
       summary: {
-        it: 'Un enorme ministro di Totto Land con la barba di panna, che chiude ogni frase con un «fa» e dà l’allarme alla capitale quando un fratello sconfitto piomba dal cielo.',
+        it: 'Un enorme ministro di Tottoland con la barba di panna, che chiude ogni frase con un «fa» e dà l’allarme alla capitale quando un fratello sconfitto piomba dal cielo.',
         en: 'A huge minister of Totto Land with a beard of cream, who ends every sentence with a “fa” and alerts the capital when a beaten brother falls out of the sky.',
       },
       visual: { art: 'charlotte-opera', tint: 'ivory' },
@@ -1001,7 +1001,7 @@ export const wholeCake: OnePieceSaga = {
       revealedAtChapter: 861,
       name: { it: 'Charlotte Compote', en: 'Charlotte Compote' },
       summary: {
-        it: 'La figlia maggiore di Big Mom e ministra della frutta di Totto Land, seduta al tea party delle nozze di una sorella in mezzo a fratelli e sorelle senza numero.',
+        it: 'La figlia maggiore di Big Mom e ministra della frutta di Tottoland, seduta al tea party delle nozze di una sorella in mezzo a fratelli e sorelle senza numero.',
         en: 'Big Mom’s eldest daughter and minister of fruit of Totto Land, seated at the tea party of a sister’s wedding among brothers and sisters beyond counting.',
       },
       visual: { art: 'charlotte-compote', tint: 'orange' },
@@ -1109,7 +1109,7 @@ export const wholeCake: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Lui e i suoi uomini sfondano il cancello del ducato dei mink e pretendono la consegna di un ninja di Wano. I mink rispondono che non lo conoscono. Jack abbatte gli edifici a colpi di proboscide e manda avanti i suoi soldati. Quando i mink gli propongono di parlare con il duca, rifiuta e ordina un altro assalto.',
+        it: 'Lui e i suoi uomini sfondano il cancello del ducato dei visoni e pretendono la consegna di un ninja di Wano. I visoni rispondono che non lo conoscono. Jack abbatte gli edifici a colpi di proboscide e manda avanti i suoi soldati. Quando i visoni gli propongono di parlare con il duca, rifiuta e ordina un altro assalto.',
         en: 'He and his men break through the gate of the mink dukedom and demand that a ninja from Wano be handed over. The minks answer that they do not know him. Jack knocks buildings down with his trunk and sends his soldiers in. When the minks suggest that he talk to the duke, he refuses and orders another attack.',
       },
       status: [{ episode: 757, chapter: 809, value: 'alive' }],
@@ -1153,7 +1153,7 @@ export const wholeCake: OnePieceSaga = {
       relationships: wholeCakeRelationships.wanda,
       chronicle: wholeCakeChronicles.wanda,
       // Not a musketeer role: she is first shown as a musketeer at 758.
-      role: { it: 'Mink di Zo', en: 'Mink of Zou' },
+      role: { it: 'Visone di Zo', en: 'Mink of Zou' },
       log: {
         it: 'Indica agli sbarcati la strada per la Foresta del Fianco Destro e corre via in sella a Warney. Quando i Guardiani attaccano Rufy, che è entrato nella loro foresta, li ferma: il loro compito è cacciare gli invasori, e lei promette di portarlo fuori. Dice che il paese è stato distrutto, poi offre a Rufy un passaggio sulla sua cavalcatura.',
         en: 'She tells the new arrivals the way to the Rightflank Forest and rides off on Warney. When the Guardians attack Luffy for entering their forest, she stops them: their job is to throw invaders out, and she promises to take him away. She says that the country has been laid waste, then offers Luffy a ride on her mount.',
@@ -1192,7 +1192,7 @@ export const wholeCake: OnePieceSaga = {
         {
           episode: 753,
           chapter: 807,
-          value: { it: 'Mink di Zo', en: 'Mink of Zou' },
+          value: { it: 'Visone di Zo', en: 'Mink of Zou' },
         },
         // Inuarashi and Nekomamushi hand her the dukedom in chapter 1056,
         // episode 1083.
@@ -1206,7 +1206,7 @@ export const wholeCake: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Ha orecchie lunghe e un guanto artigliato su una mano. Tiene d’occhio i pirati che attraversano il ducato in rovina, poi li attacca. Schiva la lama di Zoro e si scontra con la sua spada, finché una mink cane le dice di smettere: c’è un intruso nella Foresta della Balena.',
+        it: 'Ha orecchie lunghe e un guanto artigliato su una mano. Tiene d’occhio i pirati che attraversano il ducato in rovina, poi li attacca. Schiva la lama di Zoro e si scontra con la sua spada, finché una visone cane le dice di smettere: c’è un intruso nella Foresta della Balena.',
         en: 'She has long ears and a clawed gauntlet on one hand. She keeps an eye on the pirates crossing the ruined dukedom, then attacks them. She dodges Zoro’s blade and clashes with his sword, until a dog mink tells her to stop: there is an intruder in the Whale Forest.',
       },
       status: [
@@ -1416,7 +1416,7 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles.raizo,
       role: { it: 'Ninja del Paese di Wano', en: 'Ninja of Wano Country' },
       log: {
-        it: 'I mink hanno lasciato distruggere la propria città piuttosto che dire dove fosse, e lui era in una grotta dentro l’Albero Balena, dietro una porta nascosta nella coda. Viene da Wano. Legato e in lacrime, chiede perché i mink che gli portano da mangiare sono tutti feriti. La ciurma se lo immaginava tutto diverso.',
+        it: 'I visoni hanno lasciato distruggere la propria città piuttosto che dire dove fosse, e lui era in una grotta dentro l’Albero Balena, dietro una porta nascosta nella coda. Viene da Wano. Legato e in lacrime, chiede perché i visoni che gli portano da mangiare sono tutti feriti. La ciurma se lo immaginava tutto diverso.',
         en: 'The minks let their own city be wrecked rather than say where he was, and he was in a cave inside the Whale Tree, behind a hidden door in its tail. He comes from Wano. Restrained and in tears, he asks why the minks who bring him food are all hurt. The crew had pictured him quite differently.',
       },
       status: [
@@ -1594,7 +1594,7 @@ export const wholeCake: OnePieceSaga = {
           episode: 786,
           chapter: 831,
           value: {
-            it: 'Imperatore di Totto Land',
+            it: 'Imperatrice di Tottoland',
             en: 'Emperor of Totto Land',
           },
         },
@@ -1602,7 +1602,7 @@ export const wholeCake: OnePieceSaga = {
         {
           episode: 1080,
           chapter: 1053,
-          value: { it: 'Ex Imperatore', en: 'Former Emperor' },
+          value: { it: 'Ex Imperatrice', en: 'Former Emperor' },
         },
       ],
       log: {
@@ -1625,7 +1625,7 @@ export const wholeCake: OnePieceSaga = {
           chapter: 831,
           factions: [...CHARLOTTE_CREW, 'emperors'],
           value: {
-            it: 'Pirati di Big Mom, capitano; Imperatore; a capo della famiglia Charlotte',
+            it: 'Pirati di Big Mom, capitana; Imperatrice; a capo della famiglia Charlotte',
             en: 'Big Mom Pirates, captain; Emperor; head of the Charlotte family',
           },
         },
@@ -1708,7 +1708,7 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles['charlotte-cracker'],
       role: SWEET_COMMANDER_ROLE,
       log: {
-        it: 'È il decimo figlio di Big Mom, uno dei tre Sweet Commander della sua ciurma e il suo ministro dei biscotti.',
+        it: 'È il decimo figlio di Big Mom, uno dei tre generali dei dolci della sua ciurma e il suo ministro dei biscotti.',
         en: 'He is Big Mom’s tenth son, one of the three Sweet Commanders of her crew and her minister of biscuits.',
       },
       status: [
@@ -2059,7 +2059,7 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles['charlotte-katakuri'],
       role: SWEET_COMMANDER_ROLE,
       log: {
-        it: 'È il secondo figlio della famiglia Charlotte e uno degli Sweet Commander dei Pirati di Big Mom. Arriva al castello per il tea party della madre, altissimo, con una sciarpa di piume che gli copre la bocca e gli scende sulle spalle.',
+        it: 'È il secondo figlio della famiglia Charlotte e uno dei generali dei dolci della ciurma di Big Mom. Arriva al castello per il tea party della madre, altissimo, con una sciarpa di piume che gli copre la bocca e gli scende sulle spalle.',
         en: 'He is the second son of the Charlotte family and one of the Big Mom Pirates’ Sweet Commanders. He comes to the chateau for his mother’s tea party, very tall, with a feathered scarf that covers his mouth and falls to his shoulders.',
       },
       status: [{ episode: 825, value: 'alive' }],
@@ -2139,7 +2139,7 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles['charlotte-smoothie'],
       role: SWEET_COMMANDER_ROLE,
       log: {
-        it: 'È una delle tre Sweet Commander, ministra dei succhi e quattordicesima figlia della famiglia Charlotte. Una donna la implora di avere pietà, e lei la strizza finché non resta più niente. Chiede perché serva proprio lei a sorvegliare i Poneglyph, ma è disposta a farlo lo stesso.',
+        it: 'È una dei tre generali dei dolci, ministra dei succhi e quattordicesima figlia della famiglia Charlotte. Una donna la implora di avere pietà, e lei la strizza finché non resta più niente. Chiede perché serva proprio lei a sorvegliare i Poneglyph, ma è disposta a farlo lo stesso.',
         en: 'She is one of the three Sweet Commanders, the minister of juice and the 14th daughter of the Charlotte family. When a woman begs for mercy, Smoothie wrings her until nothing is left. She asks why she is needed to guard the Poneglyphs, but she is willing to do it all the same.',
       },
       status: [{ episode: 812, chapter: 854, value: 'alive' }],
@@ -2160,7 +2160,7 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles['charlotte-oven'],
       role: { it: 'Ministro della tostatura', en: 'Minister of browning' },
       log: {
-        it: 'È il quarto figlio della famiglia Charlotte e il ministro della tostatura di Totto Land. È enorme e porta un mantello arancione dal colletto alto, chiuso sul davanti da un grande fiocco giallo. Il calore viene dal suo corpo, e quello che tocca diventa rovente.',
+        it: 'È il quarto figlio della famiglia Charlotte e il ministro della tostatura di Tottoland. È enorme e porta un mantello arancione dal colletto alto, chiuso sul davanti da un grande fiocco giallo. Il calore viene dal suo corpo, e quello che tocca diventa rovente.',
         en: 'He is the fourth son of the Charlotte family and Totto Land’s minister of browning. He is huge, and wears a high-collared orange cape tied at the front with a big yellow bow. The heat comes from his own body, and whatever he touches turns burning hot.',
       },
       status: [{ episode: 827, value: 'alive' }],
@@ -2186,7 +2186,7 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles['charlotte-daifuku'],
       role: { it: 'Ministro dei fagiolini', en: 'Minister of beans' },
       log: {
-        it: 'È il terzo figlio della famiglia Charlotte e il ministro dei fagiolini di Totto Land. È altissimo e massiccio, con la testa rasata, dei baffetti e una lampada da genio sulla fibbia della cintura. Dal suo corpo esce un genio gigantesco che fa le cose al posto suo.',
+        it: 'È il terzo figlio della famiglia Charlotte e il ministro dei fagiolini di Tottoland. È altissimo e massiccio, con la testa rasata, dei baffetti e una lampada da genio sulla fibbia della cintura. Dal suo corpo esce un genio gigantesco che fa le cose al posto suo.',
         en: 'He is the third son of the Charlotte family and Totto Land’s minister of beans. He is very tall and broad, with a shaved head, a small moustache and a genie’s lamp on his belt buckle. A giant genie comes out of his body and does things for him.',
       },
       status: [{ episode: 826, value: 'alive' }],
@@ -2235,7 +2235,7 @@ export const wholeCake: OnePieceSaga = {
     },
     'streusen': {
       relationships: wholeCakeRelationships.streusen,
-      role: { it: 'Capocuoco di Totto Land', en: 'Head chef of Totto Land' },
+      role: { it: 'Capocuoco di Tottoland', en: 'Head chef of Totto Land' },
       log: {
         it: 'Guida i cuochi che preparano la torta per il matrimonio di Sanji, e i cuochi lo chiamano capocuoco. Mentre si lavora canta che la vita è amara, fatta di tormenti e di lacrime, e che almeno il dolce dovrebbe essere una torta. Porta un cappello enorme con una grande piuma e un cronometro al fianco.',
         en: 'He leads the cooks making the cake for Sanji’s wedding, and they call him head chef. While they work he sings that life is bitter, all torment and tears, so the dessert at least should be sweet cake. He wears a huge hat with a big feather and a stopwatch at his side.',
@@ -2502,7 +2502,7 @@ export const wholeCake: OnePieceSaga = {
         en: 'Commander of the South Army',
       },
       log: {
-        it: 'È un mink dal muso di gatto, e nell’Armata Rivoluzionaria è insieme comandante e inventore. Non vede l’ora di provare la sua nuova arma, e quando finalmente può usarla il suo Cool Shooter congela i fucili dei pirati. Prima chiama Sabo per avvisarlo che lui e gli altri comandanti arriveranno un po’ in ritardo.',
+        it: 'È un visone dal muso di gatto, e nell’Armata Rivoluzionaria è insieme comandante e inventore. Non vede l’ora di provare la sua nuova arma, e quando finalmente può usarla il suo Cool Shooter congela i fucili dei pirati. Prima chiama Sabo per avvisarlo che lui e gli altri comandanti arriveranno un po’ in ritardo.',
         en: 'He is a mink with a cat’s face, and in the Revolutionary Army he is commander and inventor at once. He cannot wait to try out his new weapon, and when he finally gets to, his Cool Shooter freezes the pirates’ guns. Before that he phones Sabo to warn him that he and the other commanders will be a little late.',
       },
       status: [{ episode: 880, value: 'alive' }],
@@ -2751,7 +2751,7 @@ export const wholeCake: OnePieceSaga = {
         en: 'The elephant that carries Zou',
       },
       log: {
-        it: 'L’elefante cammina sul mare da mille anni e porta sulla schiena l’intero paese dei mink, foresta e città comprese. Due volte al giorno si spruzza l’acqua addosso, e l’ondata che si abbatte sul paese finisce negli acquedotti e diventa acqua da bere. I pesci che cadono con l’acqua sfamano i mink.',
+        it: 'L’elefante cammina sul mare da mille anni e porta sulla schiena l’intero paese dei visoni, foresta e città comprese. Due volte al giorno si spruzza l’acqua addosso, e l’ondata che si abbatte sul paese finisce negli acquedotti e diventa acqua da bere. I pesci che cadono con l’acqua sfamano i visoni.',
         en: 'The elephant has been walking the sea for a thousand years, with the whole country of the minks on its back, forest and city alike. Twice a day it sprays water over itself, and the flood that crashes down runs into aqueducts and becomes drinking water. The fish that fall with it keep the minks fed.',
       },
       status: [{ episode: 755, chapter: 806, value: 'alive' }],
@@ -2765,7 +2765,7 @@ export const wholeCake: OnePieceSaga = {
         en: 'Captain of the Musketeers',
       },
       log: {
-        it: 'È il capitano dei Moschettieri del duca e fa ogni cosa a tutta forza. Non sopporta niente di dolce, parole comprese: butta in un burrone i mink che ne parlano davanti a lui. Quando Wanda gli presenta i pirati che hanno salvato il suo paese, si inchina subito e li ringrazia. Poi li fa entrare dal duca.',
+        it: 'È il capitano dei Moschettieri del duca e fa ogni cosa a tutta forza. Non sopporta niente di dolce, parole comprese: butta in un burrone i visoni che ne parlano davanti a lui. Quando Wanda gli presenta i pirati che hanno salvato il suo paese, si inchina subito e li ringrazia. Poi li fa entrare dal duca.',
         en: 'He is captain of the duke’s Musketeers and does everything at full power. He cannot stand anything sweet, words included: he throws the minks who talk of it in front of him into a ravine. When Wanda presents the pirates who saved his country, he bows at once and thanks them. Then he shows them in to the duke.',
       },
       status: [{ episode: 758, chapter: 808, value: 'alive' }],
@@ -2827,7 +2827,7 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles.pound,
       role: { it: 'Ex marito di Big Mom', en: 'Big Mom’s ex-husband' },
       log: {
-        it: 'Si è sepolto fino al collo nella Foresta della Seduzione perché gli piace starci, e chiede succo di mela a chiunque gli passi davanti di corsa. Sa come funziona Totto Land perché un tempo è stato il marito di Linlin, che lo ha cacciato dopo che avevano avuto due figlie. Non vuole avere parte nella battaglia di nessuno: vuole soltanto rivedere le figlie e fare loro gli auguri.',
+        it: 'Si è sepolto fino al collo nella Foresta della Seduzione perché gli piace starci, e chiede succo di mela a chiunque gli passi davanti di corsa. Sa come funziona Tottoland perché un tempo è stato il marito di Linlin, che lo ha cacciato dopo che avevano avuto due figlie. Non vuole avere parte nella battaglia di nessuno: vuole soltanto rivedere le figlie e fare loro gli auguri.',
         en: 'He has buried himself up to the neck in the Seducing Woods because he likes it there, and asks everyone who runs past him for apple juice. He knows how Totto Land works because he was once married to Linlin, who cast him off after they had two daughters. He wants no part in anybody’s fight: all he wants is to see his daughters again and tell them congratulations.',
       },
       status: [
@@ -2907,7 +2907,7 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles['charlotte-opera'],
       role: { it: 'Ministro della panna montata', en: 'Minister of cream' },
       log: {
-        it: 'È il ministro della panna montata di Totto Land, un uomo enorme su due gambe cortissime, con la barba e le braccia coperte di panna, e chiude ogni frase con un «fa». Quando uno Sweet Commander piomba sconfitto contro il castello, capisce con un fratello e una sorella che dev’essere stato Cappello di Paglia e mette Sweet City in stato d’allarme.',
+        it: 'È il ministro della panna montata di Tottoland, un uomo enorme su due gambe cortissime, con la barba e le braccia coperte di panna, e chiude ogni frase con un «fa». Quando un generale dei dolci piomba sconfitto contro il castello, capisce con un fratello e una sorella che dev’essere stato Cappello di Paglia e mette Sweet City in stato d’allarme.',
         en: 'He is the minister of cream of Totto Land, a huge man on two tiny legs, beard and arms covered in cream, and he ends every sentence with a “fa”. When a Sweet Commander crashes beaten into the castle, he and two of his siblings work out that Straw Hat must be behind it and put Sweet City on alert.',
       },
       status: [
@@ -2936,7 +2936,7 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles['charlotte-compote'],
       role: { it: 'Ministra della frutta', en: 'Minister of fruit' },
       log: {
-        it: 'È la figlia maggiore di Big Mom e la ministra della frutta di Totto Land, e al tea party per le nozze di una sorella siede con il resto della famiglia. Dall’alto del muro, uno degli uomini di Bege la nomina tra gli invitati e avverte che gente così non è certo da avere come nemica.',
+        it: 'È la figlia maggiore di Big Mom e la ministra della frutta di Tottoland, e al tea party per le nozze di una sorella siede con il resto della famiglia. Dall’alto del muro, uno degli uomini di Bege la nomina tra gli invitati e avverte che gente così non è certo da avere come nemica.',
         en: 'She is Big Mom’s eldest daughter and the minister of fruit of Totto Land, and at the tea party for a sister’s wedding she sits with the rest of the family. From the top of the wall one of Bege’s men names her among the guests and warns that people like these are not enemies anyone would want.',
       },
       status: [{ episode: 831, chapter: 861, value: 'unknown' }],
@@ -3008,7 +3008,7 @@ export const wholeCake: OnePieceSaga = {
         en: 'Crane-riding spearman of the Big Mom Pirates',
       },
       log: {
-        it: 'È un coniglio con il mantello e un cappello piumato, e attraversa la Foresta della Seduzione in sella a una gru così in fretta da cogliere di sorpresa gli intrusi. Mena una lancia a doppia lama e, quando la sua cavalcatura viene abbattuta, la scaglia dietro a chi scappa. Carrot, che lo affronta corpo a corpo, si accorge che non è un mink: non sa usare l’elettro.',
+        it: 'È un coniglio con il mantello e un cappello piumato, e attraversa la Foresta della Seduzione in sella a una gru così in fretta da cogliere di sorpresa gli intrusi. Mena una lancia a doppia lama e, quando la sua cavalcatura viene abbattuta, la scaglia dietro a chi scappa. Carrot, che lo affronta corpo a corpo, si accorge che non è un visone: non sa usare l’elettro.',
         en: 'He is a rabbit in a cape and a feathered hat, and he rides a crane through the Seducing Woods fast enough to take intruders by surprise. He swings a double-bladed spear and, when his mount is brought down, throws it after whoever is running. Carrot, who fights him hand to hand, notices that he is no mink: he cannot use electro.',
       },
       status: [{ episode: 792, chapter: 832, value: 'alive' }],
@@ -3091,7 +3091,7 @@ export const wholeCake: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'È una nuvola temporalesca viva che fluttua accanto a Big Mom, una delle cose a cui lei ha dato voce e volto, e quando lei si infuria la tempesta è lui. Quando uno dei suoi Sweet Commander fu sconfitto, si racconta, la tempesta di Big Mom travolse subito i nemici, e a scatenarla c’erano lui e Prometheus, un sole vivo.',
+        it: 'È una nuvola temporalesca viva che fluttua accanto a Big Mom, una delle cose a cui lei ha dato voce e volto, e quando lei si infuria la tempesta è lui. Quando uno dei suoi generali dei dolci fu sconfitto, si racconta, la tempesta di Big Mom travolse subito i nemici, e a scatenarla c’erano lui e Prometheus, un sole vivo.',
         en: 'He is a living thundercloud who floats at Big Mom’s side, one of the things she has given a voice and a face to, and when she is angry he is the storm. When a Sweet Commander of hers was beaten, the story goes, her storm wrecked the enemy at once, with him and Prometheus, a living sun, behind it.',
       },
       status: [{ episode: 806, value: 'alive' }],
@@ -3153,7 +3153,7 @@ export const wholeCake: OnePieceSaga = {
       chronicle: wholeCakeChronicles.prometheus,
       role: { it: 'Homie sole di Big Mom', en: 'Big Mom’s sun homie' },
       log: {
-        it: 'È un sole vivo, una palla di fuoco con un volto, una delle cose a cui Big Mom ha dato voce. Quando uno dei suoi Sweet Commander fu sconfitto, si racconta, la tempesta di Big Mom travolse subito i nemici, e a scatenarla c’erano la nuvola del tuono Zeus e lui. Quando lei travolge la città in preda alla furia, lui cerca di fermarla.',
+        it: 'È un sole vivo, una palla di fuoco con un volto, una delle cose a cui Big Mom ha dato voce. Quando uno dei suoi generali dei dolci fu sconfitto, si racconta, la tempesta di Big Mom travolse subito i nemici, e a scatenarla c’erano la nuvola del tuono Zeus e lui. Quando lei travolge la città in preda alla furia, lui cerca di fermarla.',
         en: 'He is a living sun, a ball of fire with a face, one of the things Big Mom has given a voice to. When a Sweet Commander of hers was beaten, the story goes, her storm wrecked the enemy at once, with Zeus the thundercloud and him behind it. During her rampage through the city he tries to stop her.',
       },
       status: [
