@@ -193,11 +193,12 @@ only in an editor's bracket. None is on file under another id.
 28 owners get stage-6 snapshots: 65 show entries and 80 book entries, 300 new
 cards. Moro's, Quentyn's, the Tattered Prince's and Skahaz's are in
 `season-6.relationships.ts`; a returning owner's stay in the module that filed
-it, in a `meereen6` block. The Meereen row of `STAGE_6_GROUPS` lists them;
+it, in a `meereen6` block. The Meereen row of `STAGE_6_GROUPS` lists 25 of them:
+Theon and Asha are in the North row, Varys in King's Landing's;
 `thronesSeason6MeereenRelationships.test.ts` checks 237 steps, in both locales,
 at each pin and one before, and keeps each out of the other medium. Four entries
 only drop a card an earlier stage left in force (Hizdahr on the show's dragons,
-Mero on Missandei's show page, Prendahl on Daario's book page); 14 rows check
+Mero on Missandei's show page, Prendahl on Daario's book page); 18 rows check
 that a replaced card stays true, in text and type, while the page shows it.
 
 Ordering: a show entry carries the Dance chapter its episode lists for the scene
@@ -209,9 +210,10 @@ Prince 54).
 
 Left to other groups: Tyrion's and Jorah's book sides (#1969), Varys's book
 epilogue (#1963), Theon's and Yara's show sides to 56 (#1970) and Theon's books
-side (#1965). Theon and Asha sit in both this row and the North row of #2357:
-the branch that merges second drops them from its row. Moqorro and Yezzan stay
-pending to #1969.
+side (#1965). Theon and Asha were in both this row and the North row of #2357;
+the merge with #2357 dropped them from this row, and the test's `SHOW_FROM`
+filter leaves their earlier show steps to North and Riverlands. Moqorro and
+Yezzan stay pending to #1969.
 
 Sources: the ten episode pages and the show's character pages already pinned in
 `sources.json`; A Wiki of Ice and Fire's synopses of the Dance chapters, listed

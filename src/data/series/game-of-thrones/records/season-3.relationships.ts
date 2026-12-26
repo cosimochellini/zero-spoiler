@@ -5225,8 +5225,8 @@ const meereen6 = {
     character: 'jorah-mormont',
     type: { en: 'Teacher', it: 'Maestro' },
     summary: {
-      en: 'The knight who taught him words of the Common Tongue, banished by Daenerys. Jorah found the queen with Daario, then left to find a cure for his greyscale.',
-      it: 'Il cavaliere che gli ha insegnato parole della lingua comune, esiliato da Daenerys. Jorah ha ritrovato la regina con Daario, poi è partito a cercare una cura per il suo morbo grigio.',
+      en: 'The knight who taught him words of the Common Tongue. Jorah, once banished, found the queen with Daario, then left at her command to find a cure for his greyscale.',
+      it: 'Il cavaliere che gli ha insegnato parole della lingua comune. Jorah, un tempo esiliato, ha ritrovato la regina con Daario, poi è partito per ordine della regina a cercare una cura per il suo morbo grigio.',
     },
   },
   greJorah54: {
