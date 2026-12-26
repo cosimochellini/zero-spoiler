@@ -785,7 +785,8 @@ the Warlords' page does not count him. None of the three gives anyone away.
   ([Donquixote Pirates](https://onepiece.fandom.com/index.php?oldid=2132211)).
   Doflamingo, his officers, Buffalo, Kyuin and Bellamy are former members from
   there, and their roles say so. So do their relationship cards on him, and his
-  on Trebol; Baby 5's turn at her own gate, 710 / 771. #2016 had kept them.
+  on Trebol; Baby 5's, and Lao G's on her, turn at her own gate, 710 / 771.
+  #2016 had kept them.
 - **Beasts Pirates**: Kaido stays. The page says "largely defunct", and the
   members' own pages have them in it
   ([Beasts Pirates](https://onepiece.fandom.com/index.php?oldid=2139763)).

@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 
 import {
   cardOn,
+  END,
   lineAt,
   lineCases,
   type LineTimeline,
@@ -510,8 +511,8 @@ const CARDS: Turned[] = [
   [
     'gedatsu',
     'enel',
-    173,
-    264,
+    172,
+    263,
     [
       'Ruler he serves. Gedatsu serves Enel and fights the intruders on Upper Yard.',
       'Governante che serve. Gedatsu serve Ener e combatte gli intrusi a Upper Yard.',
@@ -825,6 +826,12 @@ const CARDS: Turned[] = [
   ],
 ]
 
+/** The last bookmark of a card that turns again, or that another replaces. */
+const REPLACED: Record<string, typeof END> = {
+  'donquixote-doflamingo on trebol': { episode: 759, chapter: 809 },
+  'momonosuke on monkey-d-luffy': { episode: 1084, chapter: 1056 },
+}
+
 /** The first line of each is there as what the next one replaces. */
 const TURNS = lineCases(LINES).filter(({ before }) => before !== undefined)
 
@@ -843,8 +850,11 @@ describe('the ties #2008 closes', () => {
   it.each(turnedCases(CARDS))(
     'turn $id’s card on $card at $unit $gate',
     ({ after, before, gate, ...turn }) => {
+      const until = (REPLACED[`${turn.id} on ${turn.card}`] ?? END)[turn.unit]
+
       expect(cardOn(turn, gate - 1)).toStrictEqual(before)
       expect(cardOn(turn, gate)).toStrictEqual(after)
+      expect(cardOn(turn, until)).toStrictEqual(after)
     },
   )
 })

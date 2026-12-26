@@ -1252,11 +1252,6 @@ export const skyRelationships = {
     {
       episode: 172,
       chapter: 263,
-      value: [retained.gedatsuChopper, retained.gedatsuEnel],
-    },
-    {
-      episode: 173,
-      chapter: 264,
       value: [retained.gedatsuChopper, retained.gedatsuEnelFormer],
     },
   ],
