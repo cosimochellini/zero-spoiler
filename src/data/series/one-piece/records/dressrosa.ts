@@ -1609,6 +1609,15 @@ export const dressrosa: OnePieceSaga = {
             en: 'Donquixote Pirates, combatant',
           },
         },
+        {
+          episode: 736,
+          chapter: 793,
+          factions: ['independent'],
+          value: {
+            it: 'Un tempo dei Pirati di Donquijote, in arresto',
+            en: 'Once of the Donquixote Pirates, under arrest',
+          },
+        },
       ],
       devilFruit: [{ episode: 618, value: ['spin-spin-fruit'] }],
     },
@@ -1870,6 +1879,16 @@ export const dressrosa: OnePieceSaga = {
           value: {
             it: 'Pirati di Donquijote, ufficiale supremo',
             en: 'Donquixote Pirates, elite officer',
+          },
+        },
+        // The crew ends with the arrests: ch 793 / ep 736 (#2008).
+        {
+          episode: 736,
+          chapter: 793,
+          factions: ['independent'],
+          value: {
+            it: 'Un tempo ufficiale supremo dei Pirati di Donquijote, in arresto',
+            en: 'Once an elite officer of the Donquixote Pirates, under arrest',
           },
         },
       ],
@@ -2507,6 +2526,15 @@ export const dressrosa: OnePieceSaga = {
           factions: ['donquixote-pirates'],
           value: TREBOL_ARMY,
         },
+        {
+          episode: 736,
+          chapter: 793,
+          factions: ['independent'],
+          value: {
+            it: 'Un tempo ufficiale dei Pirati di Donquijote, in arresto',
+            en: 'Once an officer of the Donquixote Pirates, under arrest',
+          },
+        },
       ],
       devilFruit: [
         { episode: 663, chapter: 731, value: ['hobby-hobby-fruit'] },
@@ -2545,6 +2573,15 @@ export const dressrosa: OnePieceSaga = {
             en: 'Donquixote Pirates, elite officer; colosseum hero',
           },
         },
+        {
+          episode: 736,
+          chapter: 793,
+          factions: ['independent'],
+          value: {
+            it: 'Un tempo ufficiale supremo dei Pirati di Donquijote, in arresto',
+            en: 'Once an elite officer of the Donquixote Pirates, under arrest',
+          },
+        },
       ],
       epithet: [
         {
@@ -2581,6 +2618,15 @@ export const dressrosa: OnePieceSaga = {
             en: 'Donquixote Pirates, elite officer',
           },
         },
+        {
+          episode: 736,
+          chapter: 793,
+          factions: ['independent'],
+          value: {
+            it: 'Un tempo ufficiale supremo dei Pirati di Donquijote, in arresto',
+            en: 'Once an elite officer of the Donquixote Pirates, under arrest',
+          },
+        },
       ],
       devilFruit: [
         { episode: 669, chapter: 737, value: ['stone-stone-fruit'] },
@@ -2614,6 +2660,15 @@ export const dressrosa: OnePieceSaga = {
           factions: ['donquixote-pirates'],
           value: DIAMANTE_ARMY,
         },
+        {
+          episode: 736,
+          chapter: 793,
+          factions: ['independent'],
+          value: {
+            it: 'Un tempo ufficiale dei Pirati di Donquijote, in arresto',
+            en: 'Once an officer of the Donquixote Pirates, under arrest',
+          },
+        },
       ],
       devilFruit: [{ episode: 667, chapter: 735, value: ['swim-swim-fruit'] }],
     },
@@ -2643,6 +2698,15 @@ export const dressrosa: OnePieceSaga = {
           factions: ['donquixote-pirates'],
           value: DIAMANTE_ARMY,
         },
+        {
+          episode: 736,
+          chapter: 793,
+          factions: ['independent'],
+          value: {
+            it: 'Un tempo ufficiale dei Pirati di Donquijote, in arresto',
+            en: 'Once an officer of the Donquixote Pirates, under arrest',
+          },
+        },
       ],
     },
     'lao-g': {
@@ -2671,6 +2735,15 @@ export const dressrosa: OnePieceSaga = {
           factions: ['donquixote-pirates'],
           value: DIAMANTE_ARMY,
         },
+        {
+          episode: 736,
+          chapter: 793,
+          factions: ['independent'],
+          value: {
+            it: 'Un tempo ufficiale dei Pirati di Donquijote, in arresto',
+            en: 'Once an officer of the Donquixote Pirates, under arrest',
+          },
+        },
       ],
     },
     'machvise': {
@@ -2697,6 +2770,15 @@ export const dressrosa: OnePieceSaga = {
           chapter: 732,
           factions: ['donquixote-pirates'],
           value: DIAMANTE_ARMY,
+        },
+        {
+          episode: 736,
+          chapter: 793,
+          factions: ['independent'],
+          value: {
+            it: 'Un tempo ufficiale dei Pirati di Donquijote, in arresto',
+            en: 'Once an officer of the Donquixote Pirates, under arrest',
+          },
         },
       ],
       devilFruit: [{ episode: 682, chapter: 747, value: ['ton-ton-fruit'] }],
@@ -2725,6 +2807,15 @@ export const dressrosa: OnePieceSaga = {
           chapter: 732,
           factions: ['donquixote-pirates'],
           value: TREBOL_ARMY,
+        },
+        {
+          episode: 736,
+          chapter: 793,
+          factions: ['independent'],
+          value: {
+            it: 'Un tempo ufficiale dei Pirati di Donquijote, in arresto',
+            en: 'Once an officer of the Donquixote Pirates, under arrest',
+          },
         },
       ],
       devilFruit: [{ episode: 648, chapter: 718, value: ['art-art-fruit'] }],
@@ -2813,6 +2904,15 @@ export const dressrosa: OnePieceSaga = {
           value: {
             it: 'Pirati di Donquijote, ufficiale dell’Armata Pica',
             en: 'Donquixote Pirates, Pica Army officer',
+          },
+        },
+        {
+          episode: 736,
+          chapter: 793,
+          factions: ['independent'],
+          value: {
+            it: 'Un tempo ufficiale dei Pirati di Donquijote, in arresto',
+            en: 'Once an officer of the Donquixote Pirates, under arrest',
           },
         },
       ],
@@ -3789,6 +3889,14 @@ export const dressrosa: OnePieceSaga = {
           value: {
             it: 'Pirati di Donquijote, direttrice della fabbrica di Smile',
             en: 'Donquixote Pirates, manager of the SMILE Factory',
+          },
+        },
+        {
+          episode: 736,
+          chapter: 793,
+          value: {
+            it: 'Un tempo direttrice della fabbrica di Smile per i Pirati di Donquijote',
+            en: 'Once manager of the SMILE Factory for the Donquixote Pirates',
           },
         },
       ],

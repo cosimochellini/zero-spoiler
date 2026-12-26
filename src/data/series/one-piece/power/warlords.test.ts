@@ -321,9 +321,9 @@ const MOVES = [
     chapter: 801,
     episode: 746,
     before:
-      'Donquixote Pirates, captain; Seven Warlords; deposed king of Dressrosa, once a World Noble',
+      'Seven Warlords; once captain of the Donquixote Pirates, king of Dressrosa and World Noble',
     after:
-      'Donquixote Pirates, captain; former Warlord, once a World Noble, under arrest',
+      'Former Warlord; once captain of the Donquixote Pirates, king of Dressrosa and World Noble, under arrest',
   },
 ]
 

@@ -105,9 +105,9 @@ export const DRESSROSA_FACTIONS: SagaFactionPins = {
     ],
     'straw-hat-grand-fleet': IN_THE_FLEET,
     'donquixote-pirates': [
-      ['dellinger', [635], [711]],
-      ['lao-g', [635], [711]],
-      ['kyuin', [692], [755]],
+      ['dellinger', [635, 736], [711, 793]],
+      ['lao-g', [635, 736], [711, 793]],
+      ['kyuin', [692, 736], [755, 793]],
       ['monet', [618, 620], [692, 694]],
       ['vergo', [618, 624], [692, 698]],
       // The boy of the flashback, from its first scene to its last.

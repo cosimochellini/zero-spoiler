@@ -1281,17 +1281,26 @@ export const skypiea: OnePieceSaga = {
             en: 'Donquixote Pirates, captain; Seven Warlords; deposed king of Dressrosa, once a World Noble',
           },
         },
+        // The crew ends with his arrest and his officers’: ch 793 / ep 736.
+        {
+          episode: 736,
+          chapter: 793,
+          factions: ['warlords'],
+          value: {
+            it: 'Flotta dei Sette; un tempo capitano dei Pirati di Donquijote, re di Dressrosa e Nobile Mondiale',
+            en: 'Seven Warlords; once captain of the Donquixote Pirates, king of Dressrosa and World Noble',
+          },
+        },
         // Stripped of the title and chained in a Marine cell: 746 (chapter
-        // 801 p.6). His officers are arrested with him and nobody leaves the
-        // crew, so he stays its captain. The false news of his resignation
-        // (chapter 699, shown a lie at 711) is on the power page only.
+        // 801 p.6). The false news of his resignation (chapter 699, shown a lie
+        // at 711) is on the power page only.
         {
           episode: 746,
           chapter: 801,
-          factions: ['donquixote-pirates'],
+          factions: ['independent'],
           value: {
-            it: 'Pirati di Donquijote, capitano; ex membro della Flotta dei Sette, un tempo Nobile Mondiale, in arresto',
-            en: 'Donquixote Pirates, captain; former Warlord, once a World Noble, under arrest',
+            it: 'Ex membro della Flotta dei Sette; un tempo capitano dei Pirati di Donquijote, re di Dressrosa e Nobile Mondiale, in arresto',
+            en: 'Former Warlord; once captain of the Donquixote Pirates, king of Dressrosa and World Noble, under arrest',
           },
         },
       ],
