@@ -901,6 +901,7 @@ export const skypiea: OnePieceSaga = {
         {
           episode: 151,
           factions: ['blackbeard-pirates'],
+          formerFactions: ['whitebeard-pirates'],
           value: {
             it: 'Pirati di Barbanera, capitano; un tempo dei Pirati di Barbabianca',
             en: 'Blackbeard Pirates, captain; formerly of the Whitebeard Pirates',
@@ -1012,6 +1013,7 @@ export const skypiea: OnePieceSaga = {
           episode: 888,
           chapter: 908,
           factions: ['warlords'],
+          formerFactions: ['sorbet-kingdom'],
           value: {
             it: 'Flotta dei Sette; schiavo dei Nobili Mondiali; un tempo ufficiale dell’Armata Rivoluzionaria e re di Sorbet',
             en: 'Seven Warlords; slave of the World Nobles; once a Revolutionary Army officer and king of Sorbet',
@@ -1255,6 +1257,17 @@ export const skypiea: OnePieceSaga = {
             en: 'Donquixote Pirates, captain; Seven Warlords; king of Dressrosa',
           },
         },
+        // He tells Law so at Green Bit, ch 723 / ep 654.
+        {
+          episode: 654,
+          chapter: 723,
+          factions: ['donquixote-pirates', 'warlords', 'dressrosa-kingdom'],
+          formerFactions: ['world-nobles'],
+          value: {
+            it: 'Pirati di Donquijote, capitano; Flotta dei Sette; re di Dressrosa; un tempo Nobile Mondiale',
+            en: 'Donquixote Pirates, captain; Seven Warlords; king of Dressrosa; once a World Noble',
+          },
+        },
         // The people take Riku for their king again as he falls, 735 (chapter
         // 792), so the kingdom goes. He is still a Warlord.
         {
@@ -1262,8 +1275,8 @@ export const skypiea: OnePieceSaga = {
           chapter: 792,
           factions: ['donquixote-pirates', 'warlords'],
           value: {
-            it: 'Pirati di Donquijote, capitano; Flotta dei Sette; re di Dressrosa deposto',
-            en: 'Donquixote Pirates, captain; Seven Warlords; deposed king of Dressrosa',
+            it: 'Pirati di Donquijote, capitano; Flotta dei Sette; re di Dressrosa deposto, un tempo Nobile Mondiale',
+            en: 'Donquixote Pirates, captain; Seven Warlords; deposed king of Dressrosa, once a World Noble',
           },
         },
         // Stripped of the title and chained in a Marine cell: 746 (chapter
@@ -1275,8 +1288,8 @@ export const skypiea: OnePieceSaga = {
           chapter: 801,
           factions: ['donquixote-pirates'],
           value: {
-            it: 'Pirati di Donquijote, capitano; ex membro della Flotta dei Sette, in arresto',
-            en: 'Donquixote Pirates, captain; former Warlord, under arrest',
+            it: 'Pirati di Donquijote, capitano; ex membro della Flotta dei Sette, un tempo Nobile Mondiale, in arresto',
+            en: 'Donquixote Pirates, captain; former Warlord, once a World Noble, under arrest',
           },
         },
       ],
@@ -1827,13 +1840,22 @@ export const skypiea: OnePieceSaga = {
       ],
       affiliation: [
         { episode: 166, chapter: 254, value: ENEL_PRIESTS },
-        // He falls before the army's record opens, at 173 / 264: no tag.
         {
           episode: 172,
           chapter: 263,
           value: {
             it: 'Ex sacerdote di Ener, caduto nel Mare Blu',
             en: 'Former priest of Enel, fallen to the Blue Sea',
+          },
+        },
+        // The army is named once he has fallen from it.
+        {
+          episode: 173,
+          chapter: 264,
+          formerFactions: ['gods-army'],
+          value: {
+            it: 'Ex sacerdote dei Guerrieri di Ener, caduto nel Mare Blu',
+            en: 'Former priest of God’s Army, fallen to the Blue Sea',
           },
         },
         // The cover of chapter 319, which the anime does not adapt.

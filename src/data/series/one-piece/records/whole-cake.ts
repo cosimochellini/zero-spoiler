@@ -208,6 +208,7 @@ function dukeOfMokomo({
       episode: 772,
       chapter: 820,
       factions: ['kozuki-family', ...country],
+      formerFactions: ['whitebeard-pirates', 'roger-pirates'],
       value: {
         it: `${retainer.it}${ABOARD_BOTH_SHIPS.it}`,
         en: `${retainer.en}${ABOARD_BOTH_SHIPS.en}`,
@@ -1599,6 +1600,7 @@ export const wholeCake: OnePieceSaga = {
           episode: 958,
           chapter: 957,
           factions: [...CHARLOTTE_CREW, 'emperors'],
+          formerFactions: ['rocks-pirates'],
           value: {
             it: `${BIG_MOM_RAISED.it}, poi dei Pirati Rocks`,
             en: `${BIG_MOM_RAISED.en}, then of the Rocks Pirates`,
@@ -2206,6 +2208,7 @@ export const wholeCake: OnePieceSaga = {
           chapter: 1096,
           source: 'chapter',
           factions: ['big-mom-pirates'],
+          formerFactions: ['rocks-pirates'],
           value: STREUSEN_ONCE_OF_ROCKS,
         },
         // As Big Mom.
@@ -2306,6 +2309,7 @@ export const wholeCake: OnePieceSaga = {
         {
           episode: 836,
           chapter: 866,
+          formerFactions: ['giant-warrior-pirates'],
           value: {
             it: 'Erbaf, anziano; un tempo uno dei due capitani dei Pirati Giganti Guerrieri',
             en: 'Elbaph, elder; once co-captain of the Giant Warrior Pirates',
@@ -2670,7 +2674,12 @@ export const wholeCake: OnePieceSaga = {
         },
         // Chapter 1072 tells it of the woman Stussy was cloned from alone. That
         // she is Weevil’s mother is told here, with her full name.
-        { episode: 1105, chapter: 1073, value: BUCKIN_ONCE_OF_ROCKS },
+        {
+          episode: 1105,
+          chapter: 1073,
+          formerFactions: ['rocks-pirates'],
+          value: BUCKIN_ONCE_OF_ROCKS,
+        },
         // She is in the first crew of chapter 1155; it ends in chapter 1165.
         ...reopened(BUCKIN_ONCE_OF_ROCKS, {
           group: 'rocks-pirates',
@@ -3177,6 +3186,7 @@ export const wholeCake: OnePieceSaga = {
         {
           episode: 836,
           chapter: 866,
+          formerFactions: ['giant-warrior-pirates'],
           value: {
             it: 'Pirati Giganti Guerrieri, ex capitano; Erbaf',
             en: 'Giant Warrior Pirates, former co-captain; Elbaph',

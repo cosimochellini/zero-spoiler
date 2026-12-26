@@ -34,6 +34,10 @@ const FALLEN: Line = [
   'Ex sacerdote di Ener, caduto nel Mare Blu',
   'Former priest of Enel, fallen to the Blue Sea',
 ]
+const FALLEN_FROM_THE_ARMY: Line = [
+  'Ex sacerdote dei Guerrieri di Ener, caduto nel Mare Blu',
+  'Former priest of God’s Army, fallen to the Blue Sea',
+]
 const COMMANDER: Line = [
   'Guerrieri di Ener, comandante dei guerrieri sacri',
   'God’s Army, commander of the Divine Soldiers',
@@ -148,10 +152,11 @@ const AFFILIATIONS: Step[] = [
     { id, ...BEATEN, from: ARMY_PRIEST, to: FORMER_PRIEST },
   ]),
   { id: 'gedatsu', episode: 172, chapter: 263, from: PRIESTS, to: FALLEN },
+  { id: 'gedatsu', ...NAMED, from: FALLEN, to: FALLEN_FROM_THE_ARMY },
   {
     id: 'gedatsu',
     chapter: 319,
-    from: FALLEN,
+    from: FALLEN_FROM_THE_ARMY,
     to: [
       'Ex sacerdote di Ener, si è stabilito nel Mare Blu',
       'Former priest of Enel, settled on the Blue Sea',
@@ -289,7 +294,7 @@ describe('the affiliations and roles of the Skypiea saga’s characters', () => 
       line(FORMER_CAPTAIN),
     )
     expect(latest('gedatsu', 'affiliation', ['episode', 1180])).toStrictEqual(
-      line(FALLEN),
+      line(FALLEN_FROM_THE_ARMY),
     )
     expect(latest('gedatsu', 'status', ['episode', 1180])).toBe('unknown')
   })

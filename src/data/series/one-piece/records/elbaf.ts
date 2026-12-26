@@ -754,7 +754,11 @@ export const elbaf: OnePieceSaga = {
         { episode: 1179, chapter: 1149, value: 'presumed-dead' },
       ],
       affiliation: [
-        { episode: 1169, value: GABAN_ONCE_WITH_ROGER },
+        {
+          episode: 1169,
+          formerFactions: ['roger-pirates'],
+          value: GABAN_ONCE_WITH_ROGER,
+        },
         // With Roger from chapter 1156; chapter 1167 moves on past the crew.
         ...reopened(GABAN_ONCE_WITH_ROGER, {
           group: 'roger-pirates',
@@ -831,11 +835,18 @@ export const elbaf: OnePieceSaga = {
       // Episode 1168 shows him asleep at his window. The record waits for 1172 /
       // 1142: his summary, his log and his hammer are all from there.
       status: [{ episode: 1172, chapter: 1142, value: 'alive' }],
-      affiliation: WALRUS_SCHOOL(
-        [1172, 1142],
-        'preside; un tempo dei Pirati Giganti Guerrieri',
-        'principal; once of the Giant Warrior Pirates',
-      ),
+      affiliation: [
+        {
+          episode: 1172,
+          chapter: 1142,
+          factions: ['walrus-school'],
+          formerFactions: ['giant-warrior-pirates'],
+          value: {
+            it: 'Scuola del Tricheco, preside; un tempo dei Pirati Giganti Guerrieri',
+            en: 'Walrus School, principal; once of the Giant Warrior Pirates',
+          },
+        },
+      ],
       origin: [
         { episode: 1172, chapter: 1142, place: 'elbaf-island', value: ELBAF },
       ],

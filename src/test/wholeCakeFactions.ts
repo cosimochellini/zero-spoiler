@@ -103,6 +103,10 @@ export const WHOLE_CAKE_FACTIONS: SagaFactionPins = {
       ['tokikake', [887], [907]],
     ],
     'cp0': [['stussy', [841, 1104], [871, 1072]]],
+    'giant-warrior-pirates': [
+      ['jarul', [836, 836], [866, 866]],
+      ['jorul', [836, 836], [866, 866]],
+    ],
   },
   redrawn: { 'germa-66': [[784, 826]] },
 }

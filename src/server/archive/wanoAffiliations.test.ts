@@ -985,8 +985,8 @@ const TIMELINES: LineTimeline[] = [
       [
         970,
         971,
-        'Pirati di Barbabianca; un tempo seguace di Oden',
-        'Whitebeard Pirates; once a follower of Oden',
+        'Pirati di Barbabianca; un tempo al servizio della famiglia Kozuki',
+        'Whitebeard Pirates; once a retainer of the Kozuki family',
       ],
     ],
   ],

@@ -83,7 +83,7 @@ export const SUMMIT_WAR_FACTIONS: SagaFactionPins = {
       // Aboard in the anime alone.
       ['kikyo', [518], []],
     ],
-    'roger-pirates': [['silvers-rayleigh', [398, 400], [504, 506]]],
+    'roger-pirates': [['silvers-rayleigh', [398, 398], [504, 504]]],
     'beasts-pirates': [['scratchmen-apoo', [774], [821]]],
   },
   redrawn: {},

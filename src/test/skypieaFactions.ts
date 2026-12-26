@@ -49,9 +49,16 @@ export const SKYPIEA_FACTIONS: SagaFactionPins = {
       ['yama', [173, 193], [264, 300]],
       ['fuza', [173, 193], [264, 300]],
       ['holy', [173, 193], [264, 300]],
+      // He has fallen before the army is named.
+      ['gedatsu', [173, 173], [264, 264]],
     ],
     'red-hair-pirates': [['rockstar', [151], [234]]],
     'donquixote-pirates': [['bellamy', [635, 746], [706, 801]]],
+    'whitebeard-pirates': [
+      // Told as over when his record opens.
+      ['marshall-d-teach', [151, 151], [234, 234]],
+    ],
+    'world-nobles': [['donquixote-doflamingo', [654, 654], [723, 723]]],
   },
   redrawn: {},
 }

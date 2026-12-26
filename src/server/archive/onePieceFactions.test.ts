@@ -128,7 +128,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['bastille', [647], [717]],
     ['donquixote-rosinante', [704, 704], [768, 768]],
     ['ryokugyu', [882], [905]],
-    ['x-drake', [957], [956]],
+    ['x-drake', [392, 392, 957], [498, 498, 956]],
     ['doll', [1090], [1061]],
     ['kujaku', [1113], [1080]],
     ['bluegrass', [1128], [1094]],

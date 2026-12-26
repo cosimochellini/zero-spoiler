@@ -2140,6 +2140,7 @@ export const waterSeven: OnePieceSaga = {
         {
           episode: 277,
           chapter: 396,
+          formerFactions: ['marines'],
           value: {
             it: 'Marina, ex viceammiraglio',
             en: 'Marines, former vice admiral',
@@ -2213,6 +2214,7 @@ export const waterSeven: OnePieceSaga = {
         {
           episode: 276,
           chapter: 394,
+          formerFactions: ['cp9'],
           value: {
             it: 'Cipher Pol 9, capo vent’anni prima',
             en: 'Cipher Pol 9, chief twenty years earlier',

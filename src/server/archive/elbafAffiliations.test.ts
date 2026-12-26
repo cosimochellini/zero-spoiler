@@ -206,6 +206,12 @@ const TIMELINES: LineTimeline[] = [
         'Straw Hat Grand Fleet, with four other giants',
       ],
       [
+        752,
+        803,
+        'Grande Flotta di Cappello di Paglia, con altri quattro giganti; un tempo mercenario della Bagy’s Delivery',
+        'Straw Hat Grand Fleet, with four other giants; once a mercenary of Buggy’s Delivery',
+      ],
+      [
         null,
         896,
         'Nuovi Pirati Giganti Guerrieri, capitano; Grande Flotta di Cappello di Paglia',

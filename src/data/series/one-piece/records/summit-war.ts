@@ -1601,6 +1601,7 @@ export const summitWar: OnePieceSaga = {
           episode: 1088,
           chapter: 1059,
           factions: ['kuja-tribe'],
+          formerFactions: ['kuja-pirates'],
           value: SHAKKY_ONCE_EMPRESS,
         },
         // First mate, then captain in chapter 1156; she leaves in chapter 1157.
@@ -1624,17 +1625,7 @@ export const summitWar: OnePieceSaga = {
         {
           episode: 398,
           chapter: 504,
-          factions: ['roger-pirates'],
-          value: {
-            it: 'Artigiano del rivestimento a Sabaody; un tempo secondo dei Pirati di Roger',
-            en: 'Coating craftsman of Sabaody; once first mate of the Roger Pirates',
-          },
-        },
-        // He tells the crew's story to its end: Roger disbands it. The line
-        // already gave the tie as past, so only the group goes (#2014).
-        {
-          episode: 400,
-          chapter: 506,
+          formerFactions: ['roger-pirates'],
           value: {
             it: 'Artigiano del rivestimento a Sabaody; un tempo secondo dei Pirati di Roger',
             en: 'Coating craftsman of Sabaody; once first mate of the Roger Pirates',
@@ -1879,6 +1870,7 @@ export const summitWar: OnePieceSaga = {
           episode: 392,
           chapter: 498,
           factions: ['drake-pirates'],
+          formerFactions: ['marines'],
           value: {
             it: 'Pirati di Drake, capitano, ex marine',
             en: 'Drake Pirates, captain, former Marine',
@@ -1893,6 +1885,17 @@ export const summitWar: OnePieceSaga = {
           value: {
             it: 'Pirati di Drake, capitano, ex contrammiraglio della Marina',
             en: 'Drake Pirates, captain, former Marine rear admiral',
+          },
+        },
+        // The flashback has him in Barrels’s crew as it falls: ch 767, ep 706.
+        {
+          episode: 706,
+          chapter: 767,
+          factions: ['drake-pirates'],
+          formerFactions: ['barrels-pirates'],
+          value: {
+            it: 'Pirati di Drake, capitano, ex contrammiraglio della Marina; un tempo nei Pirati Barrels',
+            en: 'Drake Pirates, captain, former Marine rear admiral; once of the Barrels Pirates',
           },
         },
         // Chapter 912 (p. 6), episode 894: how he destroyed Tama's village.
@@ -2390,6 +2393,7 @@ export const summitWar: OnePieceSaga = {
           chapter: 1096,
           source: 'chapter',
           factions: ['kuja-tribe'],
+          formerFactions: ['rocks-pirates'],
           value: {
             it: 'Amazon Lily, ex imperatrice e anziana; un tempo dei Pirati Rocks',
             en: 'Amazon Lily, former empress and elder; once of the Rocks Pirates',
@@ -2401,6 +2405,7 @@ export const summitWar: OnePieceSaga = {
           chapter: 1156,
           source: 'chapter',
           factions: ['kuja-tribe'],
+          formerFactions: ['kuja-pirates'],
           value: NYON_ONCE_CAPTAIN,
         },
         // She has joined the old crew by chapter 1157; it ends in chapter 1165.
@@ -4014,7 +4019,11 @@ export const summitWar: OnePieceSaga = {
       },
       status: [{ episode: 425, value: 'alive' }],
       affiliation: [
-        { episode: 958, value: SHIKI_ONCE_OF_ROCKS },
+        {
+          episode: 958,
+          formerFactions: ['rocks-pirates'],
+          value: SHIKI_ONCE_OF_ROCKS,
+        },
         // He is in the first crew of chapter 1155; it ends in chapter 1165.
         ...reopened(SHIKI_ONCE_OF_ROCKS, {
           group: 'rocks-pirates',

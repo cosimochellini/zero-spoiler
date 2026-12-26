@@ -1920,9 +1920,10 @@ export const wano: OnePieceSaga = {
           episode: 970,
           chapter: 971,
           factions: ['whitebeard-pirates'],
+          formerFactions: ['kozuki-family'],
           value: {
-            it: 'Pirati di Barbabianca; un tempo seguace di Oden',
-            en: 'Whitebeard Pirates; once a follower of Oden',
+            it: 'Pirati di Barbabianca; un tempo al servizio della famiglia Kozuki',
+            en: 'Whitebeard Pirates; once a retainer of the Kozuki family',
           },
         },
       ],
@@ -1989,6 +1990,7 @@ export const wano: OnePieceSaga = {
           episode: 1039,
           chapter: 1017,
           factions: ['beasts-pirates'],
+          formerFactions: ['cp9'],
           value: {
             it: 'Pirati delle Cento Bestie, Tobiroppo; un tempo Cipher Pol 9',
             en: 'Beasts Pirates, Tobiroppo; once Cipher Pol 9',

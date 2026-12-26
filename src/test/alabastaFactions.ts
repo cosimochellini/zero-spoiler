@@ -28,6 +28,9 @@ export const ALABASTA_FACTIONS: SagaFactionPins = {
       ['mr-4', [103, 127], [170, 211]],
       ['mr-7', [125, 127], [206, 211]],
       ['miss-fathers-day', [125, 127], [206, 211]],
+      // Told as already gone when their records open.
+      ['nefertari-vivi', [67, 67], [114, 114]],
+      ['nico-robin', [130, 130], [218, 218]],
     ],
     'alabasta-kingdom': [
       ['igaram', [67], [114]],

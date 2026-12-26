@@ -73,6 +73,7 @@ export const DRESSROSA_FACTIONS: SagaFactionPins = {
       ['sai', [645], [715]],
       ['boo', [645], [715]],
       ['baby-5', [745], [800]],
+      ['don-chinjao', [645, 645], [715, 715]],
     ],
     'riku-family': [
       ['rebecca', [658], [726]],
@@ -84,7 +85,10 @@ export const DRESSROSA_FACTIONS: SagaFactionPins = {
     ],
     'yonta-maria-grand-fleet': [['orlumbus', [665], [733]]],
     // The chapters name the crew where he dies.
-    'barrels-pirates': [['diez-barrels', [704, 706], [767, 767]]],
+    'barrels-pirates': [
+      ['diez-barrels', [704, 706], [767, 767]],
+      ['x-drake', [706, 706], [767, 767]],
+    ],
     'xxx-gym-alliance': [
       ['ideo', [744], [799]],
       ['abdullah', [744], [799]],
@@ -122,6 +126,8 @@ export const DRESSROSA_FACTIONS: SagaFactionPins = {
     ],
     'nine-red-scabbards': [['kinemon', [927], [932]]],
     'kurozumi-family': [['kanjuro', [977, 1055], [974, 1030]]],
+    'buggys-delivery': [['hajrudin', [752, 752], [803, 803]]],
+    'marines': [['diez-barrels', [704, 704], [765, 765]]],
   },
   redrawn: {
     'barto-club': [[650, 720]],

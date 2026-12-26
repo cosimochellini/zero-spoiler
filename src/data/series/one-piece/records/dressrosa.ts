@@ -1993,6 +1993,7 @@ export const dressrosa: OnePieceSaga = {
           episode: 645,
           chapter: 715,
           factions: ['chinjao-family'],
+          formerFactions: ['happo-navy'],
           value: {
             it: 'Famiglia Chinjao, capo; dodicesimo capo del Naviglio degli Otto Tesori, in pensione',
             en: 'Chinjao family, head; retired twelfth leader of the Happo Navy',
@@ -2197,6 +2198,17 @@ export const dressrosa: OnePieceSaga = {
           value: {
             it: 'Grande Flotta di Cappello di Paglia, con altri quattro giganti',
             en: 'Straw Hat Grand Fleet, with four other giants',
+          },
+        },
+        // Mohji tells Buggy that he has left, ch 803 / ep 752.
+        {
+          episode: 752,
+          chapter: 803,
+          factions: ['straw-hat-grand-fleet'],
+          formerFactions: ['buggys-delivery'],
+          value: {
+            it: 'Grande Flotta di Cappello di Paglia, con altri quattro giganti; un tempo mercenario della Bagy’s Delivery',
+            en: 'Straw Hat Grand Fleet, with four other giants; once a mercenary of Buggy’s Delivery',
           },
         },
         // The cover of chapter 896 prints the name. The anime does not adapt it;
@@ -3134,6 +3146,7 @@ export const dressrosa: OnePieceSaga = {
           episode: 958,
           chapter: 957,
           factions: ['beasts-pirates', 'emperors'],
+          formerFactions: ['rocks-pirates'],
           value: {
             it: 'Pirati delle Cento Bestie, governatore generale; Imperatore; un tempo dei Pirati Rocks',
             en: 'Beasts Pirates, governor-general; Emperor; once of the Rocks Pirates',
@@ -3860,6 +3873,7 @@ export const dressrosa: OnePieceSaga = {
           chapter: 765,
           source: 'episode',
           factions: ['barrels-pirates'],
+          formerFactions: ['marines'],
           value: {
             it: 'Pirati Barrels, capitano; ex ufficiale della Marina',
             en: 'Barrels Pirates, captain; former Marine officer',
@@ -3869,6 +3883,7 @@ export const dressrosa: OnePieceSaga = {
           episode: 704,
           chapter: 765,
           source: 'chapter',
+          formerFactions: ['marines'],
           value: {
             it: 'Ciurma di Barrels, capitano; ex ufficiale della Marina',
             en: 'Barrels’ crew, captain; former Marine officer',

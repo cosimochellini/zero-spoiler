@@ -1604,6 +1604,7 @@ export const eastBlue: OnePieceSaga = {
           episode: 400,
           chapter: 506,
           factions: ['red-hair-pirates', 'emperors'],
+          formerFactions: ['roger-pirates'],
           value: {
             it: 'Pirati del Rosso, capitano; Imperatore; un tempo apprendista dei Pirati di Roger',
             en: 'Red Hair Pirates, captain; Emperor; once an apprentice of the Roger Pirates',
@@ -1811,6 +1812,7 @@ export const eastBlue: OnePieceSaga = {
           episode: 400,
           chapter: 506,
           factions: ['buggy-pirates'],
+          formerFactions: ['roger-pirates'],
           value: {
             it: 'Pirati di Bagy, capitano; un tempo apprendista dei Pirati di Roger',
             en: 'Buggy Pirates, captain; once an apprentice of the Roger Pirates',
@@ -3453,6 +3455,7 @@ export const eastBlue: OnePieceSaga = {
           episode: 1131,
           chapter: 1097,
           factions: ['revolutionary-army'],
+          formerFactions: ['marines'],
           value: DRAGON_ONCE_A_MARINE,
         },
         // A recruit in chapter 1159; he quits in chapter 1166.

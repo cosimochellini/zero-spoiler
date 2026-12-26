@@ -38,11 +38,11 @@ export const WANO_FACTIONS: SagaFactionPins = {
       ['shimotsuki-kozaburo', [1060, 1060], [1033, 1033]],
     ],
     'roger-pirates': [
-      ['shanks', [964, 969], [964, 968]],
-      ['buggy', [964, 969], [964, 968]],
-      ['crocus', [966, 969], [966, 968]],
-      ['inuarashi', [966, 968], [966, 967]],
-      ['nekomamushi', [966, 968], [966, 967]],
+      ['shanks', [400, 400, 964, 969], [506, 506, 964, 968]],
+      ['buggy', [400, 400, 964, 969], [506, 506, 964, 968]],
+      ['crocus', [400, 400, 966, 969], [506, 506, 966, 968]],
+      ['inuarashi', [772, 772, 966, 968], [820, 820, 966, 967]],
+      ['nekomamushi', [772, 772, 966, 968], [820, 820, 966, 967]],
       ['kozuki-oden', [960, 960], [960, 960]],
       ['kozuki-toki', [966, 966], [966, 966]],
     ],
@@ -58,6 +58,7 @@ export const WANO_FACTIONS: SagaFactionPins = {
       ['kozuki-oden', [960, 960], [960, 960]],
       ['denjiro', [960], [960]],
       ['kozuki-sukiyaki', [960], [960]],
+      ['izo', [970, 970], [971, 971]],
     ],
     'nine-red-scabbards': [
       ['inuarashi', [936], [939]],
@@ -68,8 +69,8 @@ export const WANO_FACTIONS: SagaFactionPins = {
       ['denjiro', [960], [960]],
     ],
     'whitebeard-pirates': [
-      ['inuarashi', [964, 966], [964, 966]],
-      ['nekomamushi', [964, 966], [964, 966]],
+      ['inuarashi', [772, 772, 964, 966], [820, 820, 964, 966]],
+      ['nekomamushi', [772, 772, 964, 966], [820, 820, 964, 966]],
       ['kozuki-oden', [960, 960], [960, 960]],
       ['kozuki-toki', [964, 964], [966, 966]],
       ['izo', [970, 1068], [971, 1052]],
@@ -97,6 +98,7 @@ export const WANO_FACTIONS: SagaFactionPins = {
       ['maha', [1068], [1041]],
       ['guernica', [1080, 1080], [1053, 1053]],
     ],
+    'cp9': [['whos-who', [1039, 1039], [1017, 1017]]],
   },
   redrawn: {
     'mt-atama-thieves': [
