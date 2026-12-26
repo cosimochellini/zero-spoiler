@@ -10,7 +10,11 @@ import type {
 } from '~/lib/view/factions'
 import type { RecordLink } from '~/lib/view/facts'
 import type { SeatLink } from '~/lib/view/power'
-import type { CharacterView, WaypointView } from '~/lib/view/records'
+import type {
+  CharacterView,
+  CoveredRecord,
+  WaypointView,
+} from '~/lib/view/records'
 
 import type { HeadKeys } from './head.server'
 import { powerPage, seatsHeldBy } from './power.server'
@@ -119,12 +123,21 @@ export function factionBands(id: string, r: Reader): FactionBands | undefined {
     asList ? inlineFirst(list, first) : list
 
   return {
-    covered,
+    covered: coveredToSend(covered),
     current: drawn(current, INLINE_MEMBERS),
     former: drawn(former, INLINE_FORMER),
     ...(demo && { demo }),
     ...(ranks && { ranks }),
   }
+}
+
+/**
+ * The covered members a page sends: none where only one is left, whoever else
+ * is on it. One threshold under a faction's name dates its next member: the
+ * Straw Hats' would tell when Robin's record opens (#2008).
+ */
+function coveredToSend(covered: CoveredRecord[]): CoveredRecord[] {
+  return covered.length === 1 ? [] : covered
 }
 
 /**

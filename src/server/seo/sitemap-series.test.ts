@@ -139,7 +139,7 @@ describe('a sitemap with more than one series', () => {
     )
   })
 
-  it('lists the faction pages of a series that opens them, with no picture, and of no other', async () => {
+  it('lists the faction pages of a series that opens them, with no picture, and of no series that does not', async () => {
     const xml = await sitemapXml()
 
     expect(xml).toContain(`${SITE_ORIGIN}/test-series/en/factions</loc>`)
@@ -151,7 +151,8 @@ describe('a sitemap with more than one series', () => {
     expect(
       xml.match(/<loc>[^<]*\/test-series\/en\/factions\/[^<]*<\/loc>/gu),
     ).toHaveLength(1)
-    expect(xml).not.toContain(`${SITE_ORIGIN}/one-piece/en/factions`)
+    // One Piece opens its own (#2008); Game of Thrones has none yet.
+    expect(xml).toContain(`${SITE_ORIGIN}/one-piece/en/factions</loc>`)
     expect(xml).not.toContain(`${SITE_ORIGIN}/game-of-thrones/en/factions`)
   })
 

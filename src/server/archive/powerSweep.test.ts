@@ -466,11 +466,16 @@ function factsAt(id: string, at: number): CharacterFacts | undefined {
 
 describe('the character page', () => {
   it('sends a holder’s seats from the chapter they are reached', () => {
+    // The link to the faction beside the seat says the body's name (#2005).
+    const marines = [{ id: 'marines', name: 'Marines' }]
+
+    expect(factsAt('sakazuki', 649)?.factions).toStrictEqual(marines)
     expect(factsAt('sakazuki', 649)?.seats).toStrictEqual([
-      { id: 'marines', title: 'Admiral', body: 'Marines' },
+      { id: 'marines', title: 'Admiral' },
     ])
+    expect(factsAt('sakazuki', 1143)?.factions).toStrictEqual(marines)
     expect(factsAt('sakazuki', 1143)?.seats).toStrictEqual([
-      { id: 'marines', title: 'Fleet Admiral', body: 'Marines' },
+      { id: 'marines', title: 'Fleet Admiral' },
     ])
   })
 
