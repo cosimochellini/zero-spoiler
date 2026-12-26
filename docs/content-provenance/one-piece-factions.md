@@ -193,7 +193,7 @@ of [the Summit War saga](one-piece-factions-summit-war.md), six members of
 [the Egghead saga](one-piece-factions-egghead.md), Dragon, of
 [the Elbaph saga](one-piece-factions-elbaf.md), and Gion and Tokikake, of
 [the Whole Cake Island saga](one-piece-factions-whole-cake.md), at the end of
-the anime 33 current and 7 former; of the manga (chapter 1172) 33 and 8.
+the anime 33 current and 10 former; of the manga (chapter 1172) 33 and 10.
 
 | Member               | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | -------------------- | -------------: | --------------: | -------------: | --------------: |
@@ -287,8 +287,9 @@ current and 2 former.
 
 ### Baroque Works
 
-With the members of [the Alabasta saga](one-piece-factions-alabasta.md), at the
-end of both media 0 current and 19 former.
+With Robin and Vivi, [already out of it](#who-had-already-left-2008), and the
+members of [the Alabasta saga](one-piece-factions-alabasta.md), at the end of
+both media 0 current and 21 former.
 
 | Member               | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | -------------------- | -------------: | --------------: | -------------: | --------------: |
@@ -316,7 +317,7 @@ end of both media 7 current and 2 former.
 
 With Thatch, of [the Water Seven saga](one-piece-factions-water-seven.md), and
 five members of [the Wano saga](one-piece-factions-wano.md), at the end of the
-anime 4 current and 9 former; of the manga (chapter 1172) 4 and 9.
+anime 4 current and 10 former; of the manga (chapter 1172) 4 and 10.
 
 | Member         | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | -------------- | -------------: | --------------: | -------------: | --------------: |
@@ -366,8 +367,8 @@ manga (chapter 1172) 5 and 3.
 ### Cipher Pol 9
 
 With Hattori, of [the Water Seven saga](one-piece-factions-water-seven.md), at
-the end of the anime 1 current and 10 former; of the manga (chapter 1172) 1
-and 10.
+the end of the anime 1 current and 12 former; of the manga (chapter 1172) 1
+and 12.
 
 | Member    | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | --------- | -------------: | --------------: | -------------: | --------------: |
@@ -469,7 +470,7 @@ and 0.
 
 With six members of [the Summit War saga](one-piece-factions-summit-war.md) and
 Shakky, of [the Elbaph saga](one-piece-factions-elbaf.md), at the end of the
-anime 9 current and 0 former; of the manga (chapter 1172) 8 and 1.
+anime 9 current and 1 former; of the manga (chapter 1172) 8 and 2.
 
 | Member          | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | --------------- | -------------: | --------------: | -------------: | --------------: |
@@ -520,22 +521,22 @@ current and 4 former; of the manga (chapter 1172) 0 and 4.
 
 With Bellamy, of [the Skypiea saga](one-piece-factions-skypiea.md), and six
 members of [the Dressrosa saga](one-piece-factions-dressrosa.md), at the end of
-the anime 13 current and 7 former; of the manga (chapter 1172) 13 and 7.
+the anime 0 current and 20 former; of the manga (chapter 1172) 0 and 20.
 
 | Member                | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | --------------------- | -------------: | --------------: | -------------: | --------------: |
 | Baby 5                |            618 |             710 |            692 |             771 |
-| Buffalo               |            618 |               — |            692 |               — |
-| Donquixote Doflamingo |            618 |               — |            692 |               — |
-| Trebol                |            629 |               — |            700 |               — |
-| Diamante              |            632 |               — |            702 |               — |
-| Señor Pink            |            635 |               — |            711 |               — |
-| Machvise              |            635 |               — |            711 |               — |
+| Buffalo               |            618 |             736 |            692 |             793 |
+| Donquixote Doflamingo |            618 |             736 |            692 |             793 |
+| Trebol                |            629 |             736 |            700 |             793 |
+| Diamante              |            632 |             736 |            702 |             793 |
+| Señor Pink            |            635 |             736 |            711 |             793 |
+| Machvise              |            635 |             736 |            711 |             793 |
 | Violet                |            640 |             660 |            712 |             728 |
-| Jora                  |            644 |               — |            714 |               — |
-| Pica                  |            652 |               — |            722 |               — |
-| Gladius               |            653 |               — |            723 |               — |
-| Sugar                 |            663 |               — |            731 |               — |
+| Jora                  |            644 |             736 |            714 |             793 |
+| Pica                  |            652 |             736 |            722 |             793 |
+| Gladius               |            653 |             736 |            723 |             793 |
+| Sugar                 |            663 |             736 |            731 |             793 |
 | Donquixote Rosinante  |            704 |             704 |            768 |             768 |
 
 ### Cipher Pol 0
@@ -605,7 +606,7 @@ media 20 current and 0 former.
 With Kin’emon and Kanjuro, of
 [the Dressrosa saga](one-piece-factions-dressrosa.md), and eleven members of
 [the Wano saga](one-piece-factions-wano.md), at the end of the anime 12 current
-and 4 former; of the manga (chapter 1172) 12 and 4.
+and 5 former; of the manga (chapter 1172) 12 and 5.
 
 | Member      | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | ----------- | -------------: | --------------: | -------------: | --------------: |
@@ -615,13 +616,14 @@ and 4 former; of the manga (chapter 1172) 12 and 4.
 
 ### Ninja-Pirate-Mink-Samurai Alliance
 
-With Hyogoro, of [the Wano saga](one-piece-factions-wano.md), at the end of the
-anime 3 current and 0 former; of the manga (chapter 1172) 3 and 0.
+With the thirty-two of
+[the alliance's list](one-piece-factions-whole-cake.md#the-alliance-2008), at
+the end of both media 0 current and 34 former.
 
 | Member  | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter |
 | ------- | -------------: | --------------: | -------------: | --------------: |
-| Shinobu |            912 |               — |            930 |               — |
-| Yamato  |           1007 |               — |            994 |               — |
+| Shinobu |            912 |            1083 |            930 |            1056 |
+| Yamato  |           1007 |            1083 |            994 |            1056 |
 
 ### Nine Red Scabbards
 
@@ -671,6 +673,65 @@ anime 4 current and 1 former; of the manga (chapter 1172) 4 and 2.
 | Shepherd Sommers     |           1170 |               — |           1143 |               — |
 | Rimoshifu Killingham |           1170 |               — |           1143 |               — |
 
+## Who had already left (#2008)
+
+An entry can tag the groups its owner was already out of when it tells of them
+(`formerFactions`): from its gate they stand among the former members, and
+before it in no list and no count. Later entries do not end the tie; one that
+tags the group as current does, for as long as it lasts. The entry's own words
+tell the past tie. "—" is a tie the anime has not told.
+
+| Member                  | Former member of                  | Episode | Chapter | Told                                                                                                                                                                            | Pages                                                                                                                                                                                                                                                                                                                                            |
+| ----------------------- | --------------------------------- | ------- | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Shanks, Buggy           | Roger Pirates                     | 400     | 506     | Rayleigh: they "were once apprentices of the Roger Pirates"                                                                                                                     | [Chapter 506](https://onepiece.fandom.com/index.php?oldid=2121148), [Episode 400](https://onepiece.fandom.com/index.php?oldid=2007763)                                                                                                                                                                                                           |
+| Crocus                  | Roger Pirates                     | 400     | 506     | Roger asked him aboard for the last voyage, says Rayleigh                                                                                                                       | [Chapter 506](https://onepiece.fandom.com/index.php?oldid=2121148), [Episode 400](https://onepiece.fandom.com/index.php?oldid=2007763)                                                                                                                                                                                                           |
+| Silvers Rayleigh        | Roger Pirates                     | 398     | 504     | "the former first mate" as he is introduced at 394 / 500, and again at 400 / 506; the list waits for the crew’s own gate                                                        | [Chapter 500](https://onepiece.fandom.com/index.php?oldid=2136758), [Episode 394](https://onepiece.fandom.com/index.php?oldid=2005912), [Chapter 506](https://onepiece.fandom.com/index.php?oldid=2121148), [Episode 400](https://onepiece.fandom.com/index.php?oldid=2007763)                                                                   |
+| Scopper Gaban           | Roger Pirates                     | 1169    | 1139    | "a former member of the Roger Pirates"                                                                                                                                          | [Chapter 1139](https://onepiece.fandom.com/index.php?oldid=2052785), [Episode 1169](https://onepiece.fandom.com/index.php?oldid=2134879)                                                                                                                                                                                                         |
+| Inuarashi, Nekomamushi  | Whitebeard Pirates, Roger Pirates | 772     | 820     | They "sailed on both the Moby Dick and Oro Jackson" with Oden                                                                                                                   | [Chapter 820](https://onepiece.fandom.com/index.php?oldid=2123833), [Episode 772](https://onepiece.fandom.com/index.php?oldid=2132244)                                                                                                                                                                                                           |
+| Marshall D. Teach       | Whitebeard Pirates                | 151     | 234     | He killed a mate in the second division and fled, as his line has said since his record opens                                                                                   | [Chapter 234](https://onepiece.fandom.com/index.php?oldid=2123796), [Episode 151](https://onepiece.fandom.com/index.php?oldid=2123927), [Marshall D. Teach](https://onepiece.fandom.com/index.php?oldid=2140652)                                                                                                                                 |
+| Kaido, Charlotte Linlin | Rocks Pirates                     | 958     | 957     | Sengoku: three of the Four Emperors "have been members"                                                                                                                         | [Chapter 957](https://onepiece.fandom.com/index.php?oldid=2075183), [Episode 958](https://onepiece.fandom.com/index.php?oldid=2129156)                                                                                                                                                                                                           |
+| Shiki                   | Rocks Pirates                     | 958     | 962     | His infobox dates the former crew to Sengoku’s account; his record opens after it in the manga                                                                                  | [Episode 958](https://onepiece.fandom.com/index.php?oldid=2129156), [Shiki](https://onepiece.fandom.com/index.php?oldid=2134831)                                                                                                                                                                                                                 |
+| Miss Buckin             | Rocks Pirates                     | 1105    | 1073    | "a former Rocks Pirates"                                                                                                                                                        | [Chapter 1073](https://onepiece.fandom.com/index.php?oldid=2123789), [Episode 1105](https://onepiece.fandom.com/index.php?oldid=2123923)                                                                                                                                                                                                         |
+| Streusen                | Rocks Pirates                     | —       | 1096    | He and Gloriosa "are revealed to have been part of the Rocks Pirates". His infobox cites episode 1130 too, but its list of characters leaves him out: the later side of a doubt | [Chapter 1096](https://onepiece.fandom.com/index.php?oldid=2108843), [Episode 1130](https://onepiece.fandom.com/index.php?oldid=2097316), [Streusen](https://onepiece.fandom.com/index.php?oldid=2116847)                                                                                                                                        |
+| Nyon                    | Rocks Pirates                     | —       | 1096    | As Streusen. Episode 1130 only lists her                                                                                                                                        | [Chapter 1096](https://onepiece.fandom.com/index.php?oldid=2108843), [Episode 1130](https://onepiece.fandom.com/index.php?oldid=2097316)                                                                                                                                                                                                         |
+| Nyon                    | Kuja Pirates                      | —       | 1156    | Captain "at the time", then she steps down, in one chapter                                                                                                                      | [Chapter 1156](https://onepiece.fandom.com/index.php?oldid=2076395)                                                                                                                                                                                                                                                                              |
+| Shakky                  | Kuja Pirates                      | 1088    | 1059    | "the former captain of the Kuja Pirates"                                                                                                                                        | [Chapter 1059](https://onepiece.fandom.com/index.php?oldid=2123788), [Episode 1088](https://onepiece.fandom.com/index.php?oldid=2071360)                                                                                                                                                                                                         |
+| Jaguar D. Saul          | Marines                           | 277     | 396     | He protests and flees with Olvia; "former Vice Admiral" on his page, which cites both                                                                                           | [Chapter 396](https://onepiece.fandom.com/index.php?oldid=2087578), [Episode 277](https://onepiece.fandom.com/index.php?oldid=2036622), [Jaguar D. Saul](https://onepiece.fandom.com/index.php?oldid=2140954)                                                                                                                                    |
+| Monkey D. Dragon        | Marines                           | 1131    | 1097    | He "was once in the Marines", he tells Kuma                                                                                                                                     | [Chapter 1097](https://onepiece.fandom.com/index.php?oldid=2066567), [Episode 1131](https://onepiece.fandom.com/index.php?oldid=2097317), [Monkey D. Dragon](https://onepiece.fandom.com/index.php?oldid=2136961)                                                                                                                                |
+| X Drake                 | Marines                           | 392     | 498     | "former Marine turned pirate"                                                                                                                                                   | [Chapter 498](https://onepiece.fandom.com/index.php?oldid=2081702), [Episode 392](https://onepiece.fandom.com/index.php?oldid=2038733)                                                                                                                                                                                                           |
+| X Drake                 | Barrels Pirates                   | 706     | 767     | "revealed to have been part of Diez Barrels’ crew"; the episode lists him                                                                                                       | [Chapter 767](https://onepiece.fandom.com/index.php?oldid=1947578), [Episode 706](https://onepiece.fandom.com/index.php?oldid=2124787), [X Drake](https://onepiece.fandom.com/index.php?oldid=2136472)                                                                                                                                           |
+| Diez Barrels            | Marines                           | 704     | 765     | "a Marine turned pirate"                                                                                                                                                        | [Chapter 765](https://onepiece.fandom.com/index.php?oldid=1947576), [Episode 704](https://onepiece.fandom.com/index.php?oldid=2021372), [Diez Barrels](https://onepiece.fandom.com/index.php?oldid=2133714)                                                                                                                                      |
+| Spandine                | Cipher Pol 9                      | 276     | 394     | His infobox: chief of CP9, former                                                                                                                                               | [Chapter 394](https://onepiece.fandom.com/index.php?oldid=2097425), [Episode 276](https://onepiece.fandom.com/index.php?oldid=2102451), [Spandine](https://onepiece.fandom.com/index.php?oldid=2118402)                                                                                                                                          |
+| Who’s-Who               | Cipher Pol 9                      | 1039    | 1017    | Jinbe knows him as "a former CP9 agent"                                                                                                                                         | [Chapter 1017](https://onepiece.fandom.com/index.php?oldid=2112473), [Episode 1039](https://onepiece.fandom.com/index.php?oldid=2123907)                                                                                                                                                                                                         |
+| Don Chinjao             | Happo Navy                        | 645     | 715     | "the retired twelfth leader of the Happo Navy"                                                                                                                                  | [Chapter 715](https://onepiece.fandom.com/index.php?oldid=2051550), [Episode 645](https://onepiece.fandom.com/index.php?oldid=2021974)                                                                                                                                                                                                           |
+| Jarul, Jorul            | Giant Warrior Pirates             | 836     | 866     | "the two former co-captains"                                                                                                                                                    | [Chapter 866](https://onepiece.fandom.com/index.php?oldid=2100786), [Episode 836](https://onepiece.fandom.com/index.php?oldid=2134282)                                                                                                                                                                                                           |
+| Kiba                    | Giant Warrior Pirates             | 1172    | 1142    | "a former member" on his page, cited to his first scene                                                                                                                         | [Chapter 1142](https://onepiece.fandom.com/index.php?oldid=2128185), [Episode 1172](https://onepiece.fandom.com/index.php?oldid=2131209), [Kiba](https://onepiece.fandom.com/index.php?oldid=2135549)                                                                                                                                            |
+| Bartholomew Kuma        | Sorbet Kingdom                    | 888     | 908     | "the former king of the Sorbet Kingdom"                                                                                                                                         | [Chapter 908](https://onepiece.fandom.com/index.php?oldid=2132002), [Episode 888](https://onepiece.fandom.com/index.php?oldid=1977184)                                                                                                                                                                                                           |
+| Hajrudin                | Buggy’s Delivery                  | 752     | 803     | Mohji tells Buggy that he has quit                                                                                                                                              | [Chapter 803](https://onepiece.fandom.com/index.php?oldid=2099738), [Episode 752](https://onepiece.fandom.com/index.php?oldid=2123960)                                                                                                                                                                                                           |
+| Gerd                    | Buggy’s Delivery                  | 1161    | 901     | Told as gone with Hajrudin at 752 / 803; filed from the gate of their own record                                                                                                | [Chapter 803](https://onepiece.fandom.com/index.php?oldid=2099738), [New Giant Warrior Pirates](https://onepiece.fandom.com/index.php?oldid=2118281)                                                                                                                                                                                             |
+| Road                    | Buggy’s Delivery                  | 1159    | 1129    | Told as gone with Hajrudin at 752 / 803; filed from the gate of their own record                                                                                                | [Chapter 803](https://onepiece.fandom.com/index.php?oldid=2099738), [New Giant Warrior Pirates](https://onepiece.fandom.com/index.php?oldid=2118281)                                                                                                                                                                                             |
+| Goldberg                | Buggy’s Delivery                  | 1161    | 1131    | Told as gone with Hajrudin at 752 / 803; filed from the gate of their own record                                                                                                | [Chapter 803](https://onepiece.fandom.com/index.php?oldid=2099738), [New Giant Warrior Pirates](https://onepiece.fandom.com/index.php?oldid=2118281)                                                                                                                                                                                             |
+| Stansen                 | Buggy’s Delivery                  | 1165    | 1135    | Told as gone with Hajrudin at 752 / 803; filed from the gate of their own record                                                                                                | [Chapter 803](https://onepiece.fandom.com/index.php?oldid=2099738), [New Giant Warrior Pirates](https://onepiece.fandom.com/index.php?oldid=2118281)                                                                                                                                                                                             |
+| Nico Robin              | Baroque Works                     | 130     | 218     | Vivi has known her since 67 / 114 as its vice president; the record opens with the crew behind her                                                                              | [Chapter 218](https://onepiece.fandom.com/index.php?oldid=1988254), [Episode 130](https://onepiece.fandom.com/index.php?oldid=2061284), [Chapter 114](https://onepiece.fandom.com/index.php?oldid=2106687), [Episode 67](https://onepiece.fandom.com/index.php?oldid=2093597), [Nico Robin](https://onepiece.fandom.com/index.php?oldid=2134245) |
+| Nefertari Vivi          | Baroque Works                     | 67      | 114     | The agent Miss Wednesday, unmasked as the princess at 65 / 110; her record opens at 67 / 114                                                                                    | [Chapter 110](https://onepiece.fandom.com/index.php?oldid=2020719), [Episode 65](https://onepiece.fandom.com/index.php?oldid=2134719), [Nefertari Vivi](https://onepiece.fandom.com/index.php?oldid=2134448)                                                                                                                                     |
+| Izo                     | Kozuki family                     | 970     | 971     | Oden’s retainer, he "stayed with Whitebeard" at 966 / 966; former until he comes back to serve the family, 992 / 984                                                            | [Izou](https://onepiece.fandom.com/index.php?oldid=2129677), [Chapter 966](https://onepiece.fandom.com/index.php?oldid=2132005), [Episode 966](https://onepiece.fandom.com/index.php?oldid=2123971)                                                                                                                                              |
+| Donquixote Doflamingo   | World Nobles                      | 654     | 723     | He "confirms his status as a former World Noble"                                                                                                                                | [Chapter 723](https://onepiece.fandom.com/index.php?oldid=2018449), [Episode 654](https://onepiece.fandom.com/index.php?oldid=2018671)                                                                                                                                                                                                           |
+| Gedatsu                 | God’s Army                        | 173     | 264     | "God’s Army (former)": he falls at 172 / 263, and the army is named one step later                                                                                              | [Chapter 264](https://onepiece.fandom.com/index.php?oldid=2080059), [Episode 173](https://onepiece.fandom.com/index.php?oldid=1992711), [Gedatsu](https://onepiece.fandom.com/index.php?oldid=2121717)                                                                                                                                           |
+
+Where a flashback shows the tie from inside, its window stays as filed: the
+member is former, then current for its length, then former again (Shanks, Buggy,
+Crocus, the two dukes, Kuma, and in the manga the Rocks Pirates, Gaban, Shakky
+and Dragon).
+
+Read for the same list and left out:
+
+- **Lola** in the Big Mom Pirates: her page has the family, not the crew
+  ([Charlotte Lola](https://onepiece.fandom.com/index.php?oldid=2142439)).
+- **Rosinante** as a World Noble, and **Riku** as king before Doflamingo: on no
+  list, and not looked for here.
+- **Newgate** in the Rocks Pirates and **Ace** in the Spade Pirates were filed
+  before, with tags of their own.
+
 ## Left out
 
 Every character is read against every group since #2420. Whoever carries no tag
@@ -689,16 +750,13 @@ at any bookmark, by reason, each with the detail in their saga's inventory:
   Little Oars Jr., Demalo Black, Joy Boy.
 - **Kin or a pupil of someone, with no group of their own**: Kuina, Rouge, Lami,
   Pound, Mocha, Toko.
-- **Already former when they are told**: Gan Fall, Gedatsu, Spandine, Jarul,
-  Jorul.
+- **Already former when he is told**, with no group filed: Gan Fall.
 - **A second record of someone who has the tag**: Komurasaki, Tenguyama Hitetsu.
 - **No group told**: Noland, whose kingdom has no page here; Im, on the Empty
   Throne; Lili, still `missing` at chapter 1172.
 
-The Ninja-Pirate-Mink-Samurai Alliance has three members tagged out of some
-thirty-five:
-[the exact list](one-piece-factions-whole-cake.md#the-alliance-one-pass-before-2008)
-is due before #2008.
+The members of the Ninja-Pirate-Mink-Samurai Alliance are in
+[a list of their own](one-piece-factions-whole-cake.md#the-alliance-2008).
 
 ### Under fog in one faction alone
 
@@ -719,23 +777,36 @@ opens there. Crocodile's does not say that he is the head, or a Warlord: the
 ranks page prints a seat of an unmet holder with no threshold and no handle, and
 the Warlords' page does not count him. None of the three gives anyone away.
 
-### Lists that mislead as they stand
+### Lists that misled, settled (#2008)
 
-To settle before the pages open (#2008):
-
-- **Donquixote Pirates**: Doflamingo and his officers stay current after the
-  crew's fall and their arrest (746 / 801).
-- **Beasts Pirates** and **Big Mom Pirates**: Kaido and Linlin stay current
-  after "fell at Wano" (1080 / 1053).
-- **Ninja-Pirate-Mink-Samurai Alliance**: its members stay current after the
-  battle it was made for is won (chapter 1050), with no later text.
-- **World Government**: neither the Five Elders nor Cipher Pol is listed.
-- **Baroque Works**: Robin's and Vivi's past in it is not listed.
-- **Cipher Pol 9**: from 1117 / 1083 its one current member is Funkfreed,
-  Spandam's sword. The wiki's infobox puts him in CP0 with no scene, and dates
-  nothing of his after the time skip, so he has no later text.
-- **Beasts Pirates and Marines**: X Drake's seat keeps him in the first after
-  his text says SWORD, from 957 / 956 to 1001 / 990.
+- **Donquixote Pirates**: closed at 736 / 793. Chapter 792 and episode 735 tell
+  the arrests, 793 and 736 what follows them; only the crew's page dates the
+  disbanding, at 736 / 793
+  ([Donquixote Pirates](https://onepiece.fandom.com/index.php?oldid=2132211)).
+  Doflamingo, his officers, Buffalo, Kyuin and Bellamy are former members from
+  there, and their roles say so. So do their relationship cards on him, and his
+  on Trebol; Baby 5's, and Lao G's on her, turn at her own gate, 710 / 771.
+  #2016 had kept them.
+- **Beasts Pirates**: Kaido stays. The page says "largely defunct", and the
+  members' own pages have them in it
+  ([Beasts Pirates](https://onepiece.fandom.com/index.php?oldid=2139763)).
+- **Big Mom Pirates**: Linlin stays. No page says that the crew is over
+  ([Big Mom Pirates](https://onepiece.fandom.com/index.php?oldid=2141325)).
+- **Whitebeard Pirates**: Jozu, Vista, Atmos and Blenheim stay. The crew's page
+  has it disbanded after the Payback War, told at 773 / 820
+  ([Whitebeard Pirates](https://onepiece.fandom.com/index.php?oldid=2124196),
+  [Payback War](https://onepiece.fandom.com/index.php?oldid=2142177)), but three
+  of them hold seats on the ranks page in both media, and Vista for chapter
+  readers: its body has no end, since the story never says that the crew
+  disbanded (#1091). Ending the body there would close the list too.
+- **Ninja-Pirate-Mink-Samurai Alliance**: closed at 1083 / 1056.
+- **World Government**: neither the Five Elders nor Cipher Pol is listed. Their
+  lines name the Elders or Cipher Pol, never the World Government.
+- **Baroque Works**: Robin and Vivi are listed above.
+- **Cipher Pol 9**: Funkfreed stays its one current member from 1117 / 1083. The
+  wiki's infobox puts him in CP0 with no scene.
+- **Beasts Pirates and Marines**: X Drake is in both from 957 / 956 to 1001
+  / 990. He keeps his seat among the Tobiroppo until he is declared an enemy.
 
 ## Texts changed
 

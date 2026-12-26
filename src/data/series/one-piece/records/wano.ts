@@ -1,3 +1,5 @@
+import { allied, inAlliance } from '~/data/series/one-piece/steps'
+
 import type { OnePieceAffiliation, OnePieceSaga } from './saga'
 import { wanoChronicles } from './wano.chronicle'
 import { wanoRelationships } from './wano.relationships'
@@ -846,6 +848,15 @@ export const wano: OnePieceSaga = {
             en: 'Kuri, Wano, a child of Amigasa Village',
           },
         },
+        // Her plan turns Kaido’s Gifters to the raid’s side.
+        inAlliance({
+          episode: 1019,
+          chapter: 1004,
+          value: {
+            it: 'Kuri, Paese di Wano, bambina del villaggio di Amigasa',
+            en: 'Kuri, Wano, a child of Amigasa Village',
+          },
+        }),
         {
           episode: 1083,
           chapter: 1056,
@@ -929,12 +940,24 @@ export const wano: OnePieceSaga = {
             en: 'Samurai of Wano, retainer of the Kozuki family',
           },
         },
-        {
-          episode: 936,
-          chapter: 939,
-          factions: ['nine-red-scabbards', 'kozuki-family'],
-          value: RED_SCABBARDS,
-        },
+        // She gets her part in the alliance's plan: ch 921 / ep 911.
+        ...allied(
+          {
+            episode: 911,
+            chapter: 921,
+            factions: ['kozuki-family'],
+            value: {
+              it: 'Samurai di Wano al servizio della famiglia Kozuki',
+              en: 'Samurai of Wano, retainer of the Kozuki family',
+            },
+          },
+          {
+            episode: 936,
+            chapter: 939,
+            factions: ['nine-red-scabbards', 'kozuki-family'],
+            value: RED_SCABBARDS,
+          },
+        ),
       ],
       origin: [{ episode: 899, value: WANO }],
       epithet: [
@@ -1010,7 +1033,7 @@ export const wano: OnePieceSaga = {
         },
         // He has refused Kin’emon since 918 / 925. At the graves he joins, and
         // his gang with him.
-        {
+        inAlliance({
           episode: 950,
           chapter: 950,
           factions: ['nine-red-scabbards', 'kozuki-family', 'mt-atama-thieves'],
@@ -1018,7 +1041,7 @@ export const wano: OnePieceSaga = {
             it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; Briganti della Testa montuosa, capo',
             en: 'Nine Red Scabbards, retainer of the Kozuki family; Mt. Atama Thieves, boss',
           },
-        },
+        }),
       ],
       origin: [{ episode: 910, value: WANO }],
       epithet: [
@@ -1210,6 +1233,15 @@ export const wano: OnePieceSaga = {
             en: 'Ninja-Pirate-Mink-Samurai Alliance, kunoichi, retainer of the Kozuki family; once of the Oniwabanshu',
           },
         },
+        {
+          episode: 1083,
+          chapter: 1056,
+          factions: ['kozuki-family'],
+          value: {
+            it: 'Kunoichi al servizio della famiglia Kozuki; un tempo dei Guardiani del cortile',
+            en: 'Kunoichi, retainer of the Kozuki family; once of the Oniwabanshu',
+          },
+        },
       ],
       origin: [{ episode: 912, value: WANO }],
       devilFruit: [{ episode: 916, value: ['ripe-ripe-fruit'] }],
@@ -1265,6 +1297,14 @@ export const wano: OnePieceSaga = {
           value: {
             it: 'Alleanza ninja-pirati-visoni-samurai; un tempo capo della famiglia Hyogoro',
             en: 'Ninja-Pirate-Mink-Samurai Alliance; once head of the Hyogoro family',
+          },
+        },
+        {
+          episode: 1083,
+          chapter: 1056,
+          value: {
+            it: 'Un tempo capo della famiglia Hyogoro',
+            en: 'Once head of the Hyogoro family',
           },
         },
       ],
@@ -1716,12 +1756,12 @@ export const wano: OnePieceSaga = {
             en: 'Nine Red Scabbards, retainer of the Kozuki family; prisoner of the Udon labour camp',
           },
         },
-        {
+        ...allied({
           episode: 948,
           chapter: 948,
           factions: ['nine-red-scabbards', 'kozuki-family'],
           value: RED_SCABBARDS,
-        },
+        }),
       ],
       origin: [{ episode: 936, value: WANO }],
       epithet: [
@@ -1900,10 +1940,24 @@ export const wano: OnePieceSaga = {
     },
     'izo': {
       relationships: wanoRelationships.izo,
-      role: {
-        it: 'Pirata di Barbabianca nato a Wano',
-        en: 'Whitebeard Pirate from Wano',
-      },
+      role: [
+        {
+          episode: 970,
+          chapter: 971,
+          value: {
+            it: 'Pirata di Barbabianca nato a Wano',
+            en: 'Whitebeard Pirate from Wano',
+          },
+        },
+        {
+          episode: 992,
+          chapter: 984,
+          value: {
+            it: 'Al servizio della famiglia Kozuki',
+            en: 'Retainer of the Kozuki family',
+          },
+        },
+      ],
       log: {
         it: 'Da bambino balla per strada per qualche moneta, finché Oden non gli dà da mangiare e lui si unisce agli uomini che lo seguono. Più tardi, quando Oden sgattaiola via di notte dietro alla nave di Barbabianca, Izo gli corre dietro per riportarlo a casa e finisce a bordo anche lui. Da allora naviga con la ciurma di Barbabianca, e quando nasce Momonosuke insiste perché Oden torni a casa per il bene della sua famiglia. Quando Oden parte con Roger, Izo resta sulla nave di Barbabianca, perché, dice Oden, ormai è affiatato con la ciurma.',
         en: 'As a child he dances in the streets for a few coins, until Oden feeds him and he joins the men who follow him. Later, when Oden slips out at night after Whitebeard’s ship, Izo goes after him to bring him back and ends up on board himself. From then on he sails with Whitebeard’s crew, and after Momonosuke is born he urges Oden to go home for his family’s sake. When Oden leaves with Roger, Izo stays on Whitebeard’s ship, because, Oden says, he has meshed with the crew.',
@@ -1920,11 +1974,29 @@ export const wano: OnePieceSaga = {
           episode: 970,
           chapter: 971,
           factions: ['whitebeard-pirates'],
+          formerFactions: ['kozuki-family'],
           value: {
-            it: 'Pirati di Barbabianca; un tempo seguace di Oden',
-            en: 'Whitebeard Pirates; once a follower of Oden',
+            it: 'Pirati di Barbabianca; un tempo al servizio della famiglia Kozuki',
+            en: 'Whitebeard Pirates; once a retainer of the Kozuki family',
           },
         },
+        // He goes back to Wano to fight for the family. Dead before the alliance
+        // ends.
+        inAlliance(
+          {
+            episode: 992,
+            chapter: 984,
+            factions: ['kozuki-family'],
+            value: {
+              it: 'Al servizio della famiglia Kozuki',
+              en: 'Retainer of the Kozuki family',
+            },
+          },
+          {
+            it: 'un tempo dei Pirati di Barbabianca',
+            en: 'once of the Whitebeard Pirates',
+          },
+        ),
       ],
       origin: [{ episode: 970, value: WANO }],
     },
@@ -1989,6 +2061,7 @@ export const wano: OnePieceSaga = {
           episode: 1039,
           chapter: 1017,
           factions: ['beasts-pirates'],
+          formerFactions: ['cp9'],
           value: {
             it: 'Pirati delle Cento Bestie, Tobiroppo; un tempo Cipher Pol 9',
             en: 'Beasts Pirates, Tobiroppo; once Cipher Pol 9',
@@ -2085,6 +2158,15 @@ export const wano: OnePieceSaga = {
           value: {
             it: 'Alleanza ninja-pirati-visoni-samurai',
             en: 'Ninja-Pirate-Mink-Samurai Alliance',
+          },
+        },
+        {
+          episode: 1083,
+          chapter: 1056,
+          factions: ['independent'],
+          value: {
+            it: 'Nessuna: un tempo nell’Alleanza ninja-pirati-visoni-samurai',
+            en: 'None: once of the Ninja-Pirate-Mink-Samurai Alliance',
           },
         },
       ],
@@ -2766,6 +2848,16 @@ export const wano: OnePieceSaga = {
             en: 'Nine Red Scabbards, retainer of the Kozuki family; Kyoshiro family, boss',
           },
         },
+        // He tells the others who he is, and joins them.
+        ...allied({
+          episode: 979,
+          chapter: 975,
+          factions: ['nine-red-scabbards', 'kozuki-family'],
+          value: {
+            it: 'Nove Foderi Rossi, al servizio della famiglia Kozuki; famiglia Kyoshiro, boss',
+            en: 'Nine Red Scabbards, retainer of the Kozuki family; Kyoshiro family, boss',
+          },
+        }),
       ],
       origin: [{ episode: 960, chapter: 960, value: WANO }],
       epithet: [

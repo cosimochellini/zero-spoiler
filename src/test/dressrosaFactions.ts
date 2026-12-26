@@ -73,6 +73,7 @@ export const DRESSROSA_FACTIONS: SagaFactionPins = {
       ['sai', [645], [715]],
       ['boo', [645], [715]],
       ['baby-5', [745], [800]],
+      ['don-chinjao', [645, 645], [715, 715]],
     ],
     'riku-family': [
       ['rebecca', [658], [726]],
@@ -84,7 +85,10 @@ export const DRESSROSA_FACTIONS: SagaFactionPins = {
     ],
     'yonta-maria-grand-fleet': [['orlumbus', [665], [733]]],
     // The chapters name the crew where he dies.
-    'barrels-pirates': [['diez-barrels', [704, 706], [767, 767]]],
+    'barrels-pirates': [
+      ['diez-barrels', [704, 706], [767, 767]],
+      ['x-drake', [706, 706], [767, 767]],
+    ],
     'xxx-gym-alliance': [
       ['ideo', [744], [799]],
       ['abdullah', [744], [799]],
@@ -101,9 +105,9 @@ export const DRESSROSA_FACTIONS: SagaFactionPins = {
     ],
     'straw-hat-grand-fleet': IN_THE_FLEET,
     'donquixote-pirates': [
-      ['dellinger', [635], [711]],
-      ['lao-g', [635], [711]],
-      ['kyuin', [692], [755]],
+      ['dellinger', [635, 736], [711, 793]],
+      ['lao-g', [635, 736], [711, 793]],
+      ['kyuin', [692, 736], [755, 793]],
       ['monet', [618, 620], [692, 694]],
       ['vergo', [618, 624], [692, 698]],
       // The boy of the flashback, from its first scene to its last.
@@ -122,6 +126,14 @@ export const DRESSROSA_FACTIONS: SagaFactionPins = {
     ],
     'nine-red-scabbards': [['kinemon', [927], [932]]],
     'kurozumi-family': [['kanjuro', [977, 1055], [974, 1030]]],
+    'buggys-delivery': [
+      ['hajrudin', [752, 752], [803, 803]],
+      ['gerd', [1161, 1161], [901, 901]],
+      ['road', [1159, 1159], [1129, 1129]],
+      ['goldberg', [1161, 1161], [1131, 1131]],
+      ['stansen', [1165, 1165], [1135, 1135]],
+    ],
+    'marines': [['diez-barrels', [704, 704], [765, 765]]],
   },
   redrawn: {
     'barto-club': [[650, 720]],

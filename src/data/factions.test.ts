@@ -14,7 +14,9 @@ import { toldIn } from './reveal'
  * A faction record and the group it stands for are one thing (#2005): the
  * record's id is the group's, its name is the group's label, and nothing
  * prints that label before the record opens: neither a tag, whose label the
- * fruit album prints, nor the body on the ranks page and a seat link.
+ * fruit album prints, nor the body on the ranks page and a seat link. A group
+ * an entry says is already left (`formerFactions`) may come before the record:
+ * only the faction's own page reads it, and that opens with the record.
  */
 
 const UNITS: Source[] = ['episode', 'chapter']
@@ -49,6 +51,14 @@ function factionFaults(archive: SeriesArchive): string[] {
             tagGatesOf(character, id).some((gate) => isEarly(gate, faction)),
           )
           .map((character) => `${character.id} is tagged ${id} too early`),
+        ...characters
+          .filter((character) =>
+            (archive.dossierOf(character)?.affiliation ?? []).some(
+              ({ factions = [], formerFactions = [] }) =>
+                factions.includes(id) && formerFactions.includes(id),
+            ),
+          )
+          .map((character) => `${character.id} is in ${id} and out at once`),
         ...(body !== undefined && isEarly(body, faction) ?
           [`the body ${id} opens too early`]
         : []),
@@ -88,5 +98,28 @@ describe('a faction record', () => {
     expect(factionFaults(withTroupe({ source: 'chapter' }))).toContain(
       'the body phantom-troupe opens too early',
     )
+  })
+
+  it('is never tagged and already left in one entry', () => {
+    const { dossierOf } = FACTION_ARCHIVE
+    const both: SeriesArchive = {
+      ...FACTION_ARCHIVE,
+      dossierOf: (entity) => {
+        const dossier = dossierOf(entity)
+        return dossier === undefined || entity.id !== 'recruit' ?
+            dossier
+          : {
+              ...dossier,
+              affiliation: dossier.affiliation.map((entry) => ({
+                ...entry,
+                formerFactions: ['phantom-troupe'],
+              })),
+            }
+      },
+    }
+
+    expect(factionFaults(both)).toStrictEqual([
+      'recruit is in phantom-troupe and out at once',
+    ])
   })
 })

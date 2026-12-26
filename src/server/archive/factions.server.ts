@@ -160,7 +160,11 @@ export function factionLinks(
  *   hold a seat of it, by their own page's rule (`seatsHeldBy`: a body that
  *   has ended seats no one).
  * - Former: neither any more, or dead. `presumed-dead` moves nobody, and a
- *   later status that is not `deceased` moves them back.
+ *   later status that is not `deceased` moves them back. Former too:
+ *   whoever an entry tells had already left it (`formerFactions`), from that
+ *   entry's gate on. A tag or a seat of the faction makes them current again
+ *   for as long as it lasts. Before the gate they are in no list, and never
+ *   covered, whichever gate it is.
  * - Covered: a character not reached yet, only where the membership opens
  *   with the character's own record. One who joins, or is revealed, later is
  *   in no list and no count until then: a tile's threshold would tell which
@@ -205,7 +209,11 @@ function standingOf(
       && homeOf({ entity, gatesIn }, r) === group
     return covered ? 'covered' : null
   }
-  if (gatesIn(entity, group).some((gate) => r.sees(gate))) {
+  const told = [
+    ...gatesIn(entity, group),
+    ...r.archive.formerGatesOf(entity, group),
+  ]
+  if (told.some((gate) => r.sees(gate))) {
     return belongs({ entity, group }, r) ? 'current' : 'former'
   }
 

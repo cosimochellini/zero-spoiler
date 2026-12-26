@@ -26,12 +26,12 @@ const LAST = { chapter: 1172, episode: 1180 }
 /** A line in Italian and in English. */
 type Line = [italian: string, english: string]
 
-/** Where a line opens, what it says, its group and the one medium it has. */
+/** Where a line opens, what it says, its group or groups and the one medium it has. */
 type Step = [
   episode: number,
   chapter: number,
   line: Line,
-  group?: string | undefined,
+  group?: string | string[] | undefined,
   source?: FactionUnit,
 ]
 
@@ -97,7 +97,7 @@ function pinned(steps: Step[], unit: FactionUnit): Told[] {
       opened[count] = [
         count,
         { it: italian, en: english },
-        group === undefined ? [] : [group],
+        group === undefined ? [] : [group].flat(),
       ]
     }
   }
@@ -453,6 +453,15 @@ const AFFILIATIONS: Record<string, Step[]> = {
     [
       980,
       976,
+      [
+        'Pirati di Cappello di Paglia; Alleanza ninja-pirati-visoni-samurai',
+        'Straw Hat Pirates; Ninja-Pirate-Mink-Samurai Alliance',
+      ],
+      ['straw-hat-pirates', 'ninja-pirate-mink-samurai-alliance'],
+    ],
+    [
+      1083,
+      1056,
       ['Pirati di Cappello di Paglia', 'Straw Hat Pirates'],
       'straw-hat-pirates',
     ],

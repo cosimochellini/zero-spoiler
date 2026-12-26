@@ -200,8 +200,20 @@ const TIMELINES: LineTimeline[] = [
         'Ninja of Wano, retainer of the Kozuki family, in hiding on Zou',
       ],
       [
+        772,
+        820,
+        'Ninja di Wano al servizio della famiglia Kozuki; Alleanza ninja-pirati-visoni-samurai',
+        'Ninja of Wano, retainer of the Kozuki family; Ninja-Pirate-Mink-Samurai Alliance',
+      ],
+      [
         930,
         935,
+        'Nove Foderi Rossi, al servizio della famiglia Kozuki; Alleanza ninja-pirati-visoni-samurai',
+        'Nine Red Scabbards, retainer of the Kozuki family; Ninja-Pirate-Mink-Samurai Alliance',
+      ],
+      [
+        1083,
+        1056,
         'Nove Foderi Rossi, al servizio della famiglia Kozuki',
         'Nine Red Scabbards, retainer of the Kozuki family',
       ],
@@ -224,8 +236,20 @@ const TIMELINES: LineTimeline[] = [
         'Samurai of Wano, retainer of the Kozuki family',
       ],
       [
+        911,
+        921,
+        'Samurai di Wano al servizio della famiglia Kozuki; Alleanza ninja-pirati-visoni-samurai',
+        'Samurai of Wano, retainer of the Kozuki family; Ninja-Pirate-Mink-Samurai Alliance',
+      ],
+      [
         936,
         939,
+        'Nove Foderi Rossi, al servizio della famiglia Kozuki; Alleanza ninja-pirati-visoni-samurai',
+        'Nine Red Scabbards, retainer of the Kozuki family; Ninja-Pirate-Mink-Samurai Alliance',
+      ],
+      [
+        1083,
+        1056,
         'Nove Foderi Rossi, al servizio della famiglia Kozuki',
         'Nine Red Scabbards, retainer of the Kozuki family',
       ],
@@ -286,8 +310,8 @@ const TIMELINES: LineTimeline[] = [
       [
         950,
         950,
-        'Nove Foderi Rossi, al servizio della famiglia Kozuki; Briganti della Testa montuosa, capo',
-        'Nine Red Scabbards, retainer of the Kozuki family; Mt. Atama Thieves, boss',
+        'Nove Foderi Rossi, al servizio della famiglia Kozuki; Briganti della Testa montuosa, capo; Alleanza ninja-pirati-visoni-samurai',
+        'Nine Red Scabbards, retainer of the Kozuki family; Mt. Atama Thieves, boss; Ninja-Pirate-Mink-Samurai Alliance',
       ],
     ],
   ],
@@ -342,6 +366,12 @@ const TIMELINES: LineTimeline[] = [
         973,
         'Alleanza ninja-pirati-visoni-samurai, kunoichi, al servizio della famiglia Kozuki; un tempo dei Guardiani del cortile',
         'Ninja-Pirate-Mink-Samurai Alliance, kunoichi, retainer of the Kozuki family; once of the Oniwabanshu',
+      ],
+      [
+        1083,
+        1056,
+        'Kunoichi al servizio della famiglia Kozuki; un tempo dei Guardiani del cortile',
+        'Kunoichi, retainer of the Kozuki family; once of the Oniwabanshu',
       ],
     ],
   ],
@@ -761,6 +791,12 @@ const TIMELINES: LineTimeline[] = [
         'Alleanza ninja-pirati-visoni-samurai; un tempo capo della famiglia Hyogoro',
         'Ninja-Pirate-Mink-Samurai Alliance; once head of the Hyogoro family',
       ],
+      [
+        1083,
+        1056,
+        'Un tempo capo della famiglia Hyogoro',
+        'Once head of the Hyogoro family',
+      ],
     ],
   ],
   [
@@ -834,6 +870,12 @@ const TIMELINES: LineTimeline[] = [
       [
         948,
         948,
+        'Nove Foderi Rossi, al servizio della famiglia Kozuki; Alleanza ninja-pirati-visoni-samurai',
+        'Nine Red Scabbards, retainer of the Kozuki family; Ninja-Pirate-Mink-Samurai Alliance',
+      ],
+      [
+        1083,
+        1056,
         'Nove Foderi Rossi, al servizio della famiglia Kozuki',
         'Nine Red Scabbards, retainer of the Kozuki family',
       ],
@@ -922,6 +964,18 @@ const TIMELINES: LineTimeline[] = [
         'Nove Foderi Rossi, al servizio della famiglia Kozuki; famiglia Kyoshiro, boss',
         'Nine Red Scabbards, retainer of the Kozuki family; Kyoshiro family, boss',
       ],
+      [
+        979,
+        975,
+        'Nove Foderi Rossi, al servizio della famiglia Kozuki; famiglia Kyoshiro, boss; Alleanza ninja-pirati-visoni-samurai',
+        'Nine Red Scabbards, retainer of the Kozuki family; Kyoshiro family, boss; Ninja-Pirate-Mink-Samurai Alliance',
+      ],
+      [
+        1083,
+        1056,
+        'Nove Foderi Rossi, al servizio della famiglia Kozuki; famiglia Kyoshiro, boss',
+        'Nine Red Scabbards, retainer of the Kozuki family; Kyoshiro family, boss',
+      ],
     ],
   ],
   [
@@ -980,13 +1034,38 @@ const TIMELINES: LineTimeline[] = [
   ],
   [
     'izo',
+    'role',
+    [
+      [
+        970,
+        971,
+        'Pirata di Barbabianca nato a Wano',
+        'Whitebeard Pirate from Wano',
+      ],
+      // Dead at 1068 / 1052, he keeps it.
+      [
+        992,
+        984,
+        'Al servizio della famiglia Kozuki',
+        'Retainer of the Kozuki family',
+      ],
+    ],
+  ],
+  [
+    'izo',
     'affiliation',
     [
       [
         970,
         971,
-        'Pirati di Barbabianca; un tempo seguace di Oden',
-        'Whitebeard Pirates; once a follower of Oden',
+        'Pirati di Barbabianca; un tempo al servizio della famiglia Kozuki',
+        'Whitebeard Pirates; once a retainer of the Kozuki family',
+      ],
+      [
+        992,
+        984,
+        'Al servizio della famiglia Kozuki; Alleanza ninja-pirati-visoni-samurai; un tempo dei Pirati di Barbabianca',
+        'Retainer of the Kozuki family; Ninja-Pirate-Mink-Samurai Alliance; once of the Whitebeard Pirates',
       ],
     ],
   ],

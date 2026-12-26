@@ -1,4 +1,10 @@
-import { inFleet, reopened } from '~/data/series/one-piece/steps'
+import {
+  allied,
+  inAlliance,
+  inFleet,
+  onceMercenary,
+  reopened,
+} from '~/data/series/one-piece/steps'
 import type { LocalizedText } from '~/data/types'
 
 import type {
@@ -125,8 +131,8 @@ interface DukeOfMokomo {
 }
 
 const ABOARD_BOTH_SHIPS = {
-  it: '; un tempo sulle navi di Barbabianca e di Roger',
-  en: '; once aboard Whitebeard’s and Roger’s ships',
+  it: 'un tempo sulle navi di Barbabianca e di Roger',
+  en: 'once aboard Whitebeard’s and Roger’s ships',
 }
 
 const SCABBARDS: OnePieceFactions = ['nine-red-scabbards', 'kozuki-family']
@@ -141,12 +147,12 @@ function dukeAmongScabbards(
   duke: LocalizedText,
 ): OnePieceAffiliation[] {
   const value = {
-    it: `${RED_SCABBARDS.it}; ${duke.it}${ABOARD_BOTH_SHIPS.it}`,
-    en: `${RED_SCABBARDS.en}; ${duke.en}${ABOARD_BOTH_SHIPS.en}`,
+    it: `${RED_SCABBARDS.it}; ${duke.it}`,
+    en: `${RED_SCABBARDS.en}; ${duke.en}`,
   }
   const factions: OnePieceFactions = [...SCABBARDS, ...country]
 
-  return [
+  const within: OnePieceAffiliation[] = [
     { episode: 936, chapter: 939, factions, value },
     {
       episode: 964,
@@ -161,6 +167,10 @@ function dukeAmongScabbards(
       value,
     },
     { episode: 968, chapter: 967, factions, value },
+  ]
+
+  return [
+    ...within.map((step) => inAlliance(step, ABOARD_BOTH_SHIPS)),
     // He leaves the country to Carrot and stays in Wano to serve Momonosuke,
     // ch 1056 / ep 1083.
     {
@@ -168,8 +178,8 @@ function dukeAmongScabbards(
       chapter: 1056,
       factions: SCABBARDS,
       value: {
-        it: `${RED_SCABBARDS.it}; a Wano con Momonosuke${ABOARD_BOTH_SHIPS.it}`,
-        en: `${RED_SCABBARDS.en}; in Wano with Momonosuke${ABOARD_BOTH_SHIPS.en}`,
+        it: `${RED_SCABBARDS.it}; a Wano con Momonosuke; ${ABOARD_BOTH_SHIPS.it}`,
+        en: `${RED_SCABBARDS.en}; in Wano with Momonosuke; ${ABOARD_BOTH_SHIPS.en}`,
       },
     },
   ]
@@ -204,15 +214,16 @@ function dukeOfMokomo({
       value: retainer,
     },
     // He tells of the two ships in chapter 820, episode 772 (#2017).
-    {
-      episode: 772,
-      chapter: 820,
-      factions: ['kozuki-family', ...country],
-      value: {
-        it: `${retainer.it}${ABOARD_BOTH_SHIPS.it}`,
-        en: `${retainer.en}${ABOARD_BOTH_SHIPS.en}`,
+    inAlliance(
+      {
+        episode: 772,
+        chapter: 820,
+        factions: ['kozuki-family', ...country],
+        formerFactions: ['whitebeard-pirates', 'roger-pirates'],
+        value: retainer,
       },
-    },
+      ABOARD_BOTH_SHIPS,
+    ),
     ...dukeAmongScabbards(country, duke),
   ]
 }
@@ -1164,6 +1175,12 @@ export const wholeCake: OnePieceSaga = {
           factions: ['mokomo-dukedom', 'inuarashi-musketeers'],
           value: MOKOMO_MUSKETEERS,
         },
+        ...allied({
+          episode: 772,
+          chapter: 820,
+          factions: ['mokomo-dukedom', 'inuarashi-musketeers'],
+          value: MOKOMO_MUSKETEERS,
+        }),
       ],
       origin: [{ episode: 754, chapter: 806, place: 'zou', value: ZOU }],
     },
@@ -1220,6 +1237,12 @@ export const wholeCake: OnePieceSaga = {
           factions: ['mokomo-dukedom', 'inuarashi-musketeers'],
           value: MOKOMO_MUSKETEERS,
         },
+        inAlliance({
+          episode: 772,
+          chapter: 820,
+          factions: ['mokomo-dukedom', 'inuarashi-musketeers'],
+          value: MOKOMO_MUSKETEERS,
+        }),
         // Appointed in ch 1056 / ep 1083.
         {
           episode: 1083,
@@ -1322,16 +1345,31 @@ export const wholeCake: OnePieceSaga = {
             en: 'Mokomo Dukedom, Guardians captain',
           },
         },
-        // Tamago meets him again and names the old crew.
-        {
-          episode: 816,
-          chapter: 849,
+        inAlliance({
+          episode: 772,
+          chapter: 820,
           factions: ['mokomo-dukedom', 'whale-forest-guardians'],
           value: {
-            it: 'Ducato di Mokomo, capitano dei Guardiani; un tempo capitano dei Pirati Nox',
-            en: 'Mokomo Dukedom, Guardians captain; once captain of the Nox Pirates',
+            it: 'Ducato di Mokomo, capitano dei Guardiani',
+            en: 'Mokomo Dukedom, Guardians captain',
           },
-        },
+        }),
+        // Tamago meets him again and names the old crew.
+        inAlliance(
+          {
+            episode: 816,
+            chapter: 849,
+            factions: ['mokomo-dukedom', 'whale-forest-guardians'],
+            value: {
+              it: 'Ducato di Mokomo, capitano dei Guardiani',
+              en: 'Mokomo Dukedom, Guardians captain',
+            },
+          },
+          {
+            it: 'un tempo capitano dei Pirati Nox',
+            en: 'once captain of the Nox Pirates',
+          },
+        ),
       ],
       origin: [{ episode: 757, chapter: 810, place: 'zou', value: ZOU }],
       bounty: [{ episode: 816, value: 382_000_000 }],
@@ -1396,12 +1434,23 @@ export const wholeCake: OnePieceSaga = {
             en: 'Ninja of Wano, retainer of the Kozuki family, in hiding on Zou',
           },
         },
-        {
-          episode: 930,
-          chapter: 935,
-          factions: ['nine-red-scabbards', 'kozuki-family'],
-          value: RED_SCABBARDS,
-        },
+        ...allied(
+          {
+            episode: 772,
+            chapter: 820,
+            factions: ['kozuki-family'],
+            value: {
+              it: 'Ninja di Wano al servizio della famiglia Kozuki',
+              en: 'Ninja of Wano, retainer of the Kozuki family',
+            },
+          },
+          {
+            episode: 930,
+            chapter: 935,
+            factions: ['nine-red-scabbards', 'kozuki-family'],
+            value: RED_SCABBARDS,
+          },
+        ),
       ],
       origin: [
         { episode: 768, value: { it: 'Paese di Wano', en: 'Wano Country' } },
@@ -1599,6 +1648,7 @@ export const wholeCake: OnePieceSaga = {
           episode: 958,
           chapter: 957,
           factions: [...CHARLOTTE_CREW, 'emperors'],
+          formerFactions: ['rocks-pirates'],
           value: {
             it: `${BIG_MOM_RAISED.it}, poi dei Pirati Rocks`,
             en: `${BIG_MOM_RAISED.en}, then of the Rocks Pirates`,
@@ -2206,6 +2256,7 @@ export const wholeCake: OnePieceSaga = {
           chapter: 1096,
           source: 'chapter',
           factions: ['big-mom-pirates'],
+          formerFactions: ['rocks-pirates'],
           value: STREUSEN_ONCE_OF_ROCKS,
         },
         // As Big Mom.
@@ -2270,19 +2321,27 @@ export const wholeCake: OnePieceSaga = {
           chapter: 901,
           source: 'chapter',
           factions: ['new-giant-warrior-pirates', 'straw-hat-grand-fleet'],
-          value: inFleet({
-            it: 'Nuovi Pirati Giganti Guerrieri, medico',
-            en: 'New Giant Warrior Pirates, doctor',
-          }),
+          formerFactions: ['buggys-delivery'],
+          value: onceMercenary(
+            inFleet({
+              it: 'Nuovi Pirati Giganti Guerrieri, medico',
+              en: 'New Giant Warrior Pirates, doctor',
+            }),
+            'a',
+          ),
         },
         {
           episode: 1161,
           chapter: 1130,
           factions: ['new-giant-warrior-pirates', 'straw-hat-grand-fleet'],
-          value: inFleet({
-            it: 'Nuovi Pirati Giganti Guerrieri, medico',
-            en: 'New Giant Warrior Pirates, doctor',
-          }),
+          formerFactions: ['buggys-delivery'],
+          value: onceMercenary(
+            inFleet({
+              it: 'Nuovi Pirati Giganti Guerrieri, medico',
+              en: 'New Giant Warrior Pirates, doctor',
+            }),
+            'a',
+          ),
         },
       ],
       origin: [
@@ -2306,6 +2365,7 @@ export const wholeCake: OnePieceSaga = {
         {
           episode: 836,
           chapter: 866,
+          formerFactions: ['giant-warrior-pirates'],
           value: {
             it: 'Erbaf, anziano; un tempo uno dei due capitani dei Pirati Giganti Guerrieri',
             en: 'Elbaph, elder; once co-captain of the Giant Warrior Pirates',
@@ -2670,7 +2730,12 @@ export const wholeCake: OnePieceSaga = {
         },
         // Chapter 1072 tells it of the woman Stussy was cloned from alone. That
         // she is Weevil’s mother is told here, with her full name.
-        { episode: 1105, chapter: 1073, value: BUCKIN_ONCE_OF_ROCKS },
+        {
+          episode: 1105,
+          chapter: 1073,
+          formerFactions: ['rocks-pirates'],
+          value: BUCKIN_ONCE_OF_ROCKS,
+        },
         // She is in the first crew of chapter 1155; it ends in chapter 1165.
         ...reopened(BUCKIN_ONCE_OF_ROCKS, {
           group: 'rocks-pirates',
@@ -2714,6 +2779,15 @@ export const wholeCake: OnePieceSaga = {
             en: 'Mokomo Dukedom, Inuarashi Musketeers captain',
           },
         },
+        ...allied({
+          episode: 772,
+          chapter: 820,
+          factions: ['mokomo-dukedom', 'inuarashi-musketeers'],
+          value: {
+            it: 'Ducato di Mokomo, capitano dei Moschettieri di Cane-tempesta',
+            en: 'Mokomo Dukedom, Inuarashi Musketeers captain',
+          },
+        }),
       ],
       origin: [{ episode: 758, chapter: 808, place: 'zou', value: ZOU }],
       epithet: [
@@ -3177,6 +3251,7 @@ export const wholeCake: OnePieceSaga = {
         {
           episode: 836,
           chapter: 866,
+          formerFactions: ['giant-warrior-pirates'],
           value: {
             it: 'Pirati Giganti Guerrieri, ex capitano; Erbaf',
             en: 'Giant Warrior Pirates, former co-captain; Elbaph',

@@ -20,7 +20,7 @@ viewed. A synopsis seldom gives the exact words.
 - Hody Jones and his officers stay in their crew after 569 / 649, and so does
   Vander Decken IX in his. Role and affiliation both keep the crew and add the
   prison.
-- The Flying Pirates open at 532 / 615, a doubt for the anime.
+- The Flying Pirates open at 532 / 615.
 - Jinbe leaves the Sun Pirates at 874 / 899. Until 980 / 976 no line says where
   he goes.
 - Wadatsumi is one of the Flying Pirates until 790 / 830.
@@ -43,7 +43,7 @@ The dub evidence for the Italian names is in
 | Caribou Pirates      |     519 |     602 | The caption that introduces Caribou has his crew. Held to the brothers' own gate. | [Chapter 600](https://onepiece.fandom.com/index.php?oldid=2092535), [Episode 519](https://onepiece.fandom.com/index.php?oldid=2133318), [Caribou](https://onepiece.fandom.com/index.php?oldid=2122954), [Caribou Pirates](https://onepiece.fandom.com/index.php?oldid=2102874) |
 | New Fish-Man Pirates |     527 |     610 | Hammond tells the crew to join them or die. Held to his own gate.                 | [Chapter 607](https://onepiece.fandom.com/index.php?oldid=2110050), [Episode 527](https://onepiece.fandom.com/index.php?oldid=2109799), [New Fish-Man Pirates](https://onepiece.fandom.com/index.php?oldid=2138527)                                                            |
 | Ryugu Kingdom        |     529 |     611 | Trumpets announce its princes. Held to the first member's gate in each medium.    | [Chapter 609](https://onepiece.fandom.com/index.php?oldid=1947404), [Episode 528](https://onepiece.fandom.com/index.php?oldid=2043168), [Ryugu Kingdom](https://onepiece.fandom.com/index.php?oldid=2091939)                                                                   |
-| Flying Pirates       |     532 |     615 | Decken and Hody meet. In doubt for the anime, see below.                          | [Chapter 613](https://onepiece.fandom.com/index.php?oldid=2141405), [Episode 532](https://onepiece.fandom.com/index.php?oldid=2012370), [Flying Pirates](https://onepiece.fandom.com/index.php?oldid=2037935)                                                                  |
+| Flying Pirates       |     532 |     615 | Decken and Hody meet. See below.                                                  | [Chapter 613](https://onepiece.fandom.com/index.php?oldid=2141405), [Episode 532](https://onepiece.fandom.com/index.php?oldid=2012370), [Flying Pirates](https://onepiece.fandom.com/index.php?oldid=2037935)                                                                  |
 | Sun Pirates          |     540 |     620 | Jinbe tells how Fisher Tiger formed the crew.                                     | [Chapter 620](https://onepiece.fandom.com/index.php?oldid=2070819), [Episode 540](https://onepiece.fandom.com/index.php?oldid=2044858), [Sun Pirates](https://onepiece.fandom.com/index.php?oldid=2117556)                                                                     |
 
 - **Caribou Pirates.** Episode 519 rests on the caption that the wiki reports
@@ -58,7 +58,8 @@ The dub evidence for the Italian names is in
   heading in their lists of characters, from
   [Episodio 525](https://onepiece.fandom.com/it/index.php?oldid=327330) on,
   [Episodio 532](https://onepiece.fandom.com/it/index.php?oldid=328226) too.
-  Episode 532 adapts the scene of chapter 613, so the gate stands as a doubt.
+  Episode 532 adapts the scene of chapter 613, and the crew's own page cites it
+  for the captain's pact with Hody: the gate stands, and #2008 closed the doubt.
   The crew's lines said "Flying Dutchman", which is the ship
   ([Flying Dutchman](https://onepiece.fandom.com/index.php?oldid=2129423)); they
   still do before 532.

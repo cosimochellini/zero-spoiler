@@ -166,12 +166,14 @@ Nin and Bao there from chapter 455 to 485.
   wedding, her own crew beside theirs.
 - **Perona on Kuraigana** and **Brook's battle convoy**: no named group.
 
-### Before the pages open (#2008)
+### Settled before the pages open (#2008)
 
-- **Gecko Pirates.** Moria's lost crew, already over when it is told, at 971 /
-  969 ([Gecko Pirates](https://onepiece.fandom.com/index.php?oldid=2132991)).
-  Nobody else in it is filed.
-- **Big Mom Pirates, for Lola**, who had left before her tie is told.
+- **Gecko Pirates**, left out: Moria's lost crew has no record and nobody else
+  filed. Already over when it is told, at 971 / 969
+  ([Gecko Pirates](https://onepiece.fandom.com/index.php?oldid=2132991)).
+- **Lola** in the Big Mom Pirates, left out: her page has the Charlotte family
+  and not the crew
+  ([Charlotte Lola](https://onepiece.fandom.com/index.php?oldid=2142439)).
 
 ## Texts changed
 

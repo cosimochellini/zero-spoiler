@@ -101,7 +101,12 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
     'nico-robin',
     'affiliation',
     [
-      [130, 218, ...STRAW_HATS],
+      [
+        130,
+        218,
+        'Pirati di Cappello di Paglia; un tempo vicepresidente di Baroque Works',
+        'Straw Hat Pirates; once vice-president of Baroque Works',
+      ],
       [
         240,
         340,

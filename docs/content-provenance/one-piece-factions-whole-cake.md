@@ -27,7 +27,7 @@ It is the last saga. What stays without a tag in the whole archive is in
 - The Germa Kingdom is not a group: its members would be the family's, one by
   one.
 - The Ninja-Pirate-Mink-Samurai Alliance is one pass over the archive before
-  #2008. The exact list is below.
+  #2008: done, below.
 - Sanji has a window in the Vinsmoke family, 763 / 812 to 804 / 841, his crew
   first, in the words of a tie by birth.
 - Six Italian names are corrected here; four more are #2452.
@@ -336,94 +336,69 @@ record opens, so no tile covers them there.
 - **No group**: Zunesha, Im, Pound. Jarul and Jorul are former captains when
   told.
 
-### Before the pages open (#2008)
+### Settled before the pages open (#2008)
 
-- **The Nox Pirates**, with Pedro, Pekoms and Zepo: over when told, and the
-  flashback opens and closes them in one chapter
+- **The Nox Pirates**, with Pedro, Pekoms and Zepo, left out: no record. Over
+  when told, in chapter 849
   ([Chapter 849](https://onepiece.fandom.com/index.php?oldid=1947667),
-  [Nox Pirates](https://onepiece.fandom.com/index.php?oldid=2092641)). Possible
-  only if a window may open and close at one gate.
-- **MADS** from inside, in the cover stories of chapters 1068 to 1076: Vegapunk,
-  Judge, Caesar, Queen, Miss Buckin and Stussy, its clone. Ruled out in #2018.
+  [Nox Pirates](https://onepiece.fandom.com/index.php?oldid=2092641)).
+- **MADS** in the cover stories of chapters 1068 to 1076, left out by #2018.
 - **The count of covered tiles** on the Charlotte family's page tells a reader
-  at 763 / 812 that sixteen people are coming. "Eighty-five children" is told
-  later. A rule for the page, not a tag to drop.
-- **The Beasts and Big Mom Pirates** after their fall, as the first inventory
-  has it.
-- **Umit, Giberson, Drug Peclo, Galette, Snack, Moscato** are not filed.
+  at 763 / 812 that sixteen people are coming; "eighty-five children" is told
+  later. It stays: a rule for the page and not a tag, to look at when it opens.
+- **The Beasts and Big Mom Pirates** after their fall:
+  [settled](one-piece-factions.md#lists-that-misled-settled-2008).
+- **Umit, Giberson, Drug Peclo, Galette, Snack, Moscato**, left out: no records.
 
-### The alliance, one pass before #2008
+### The alliance (#2008)
 
-The group opens at 772 / 820
-([Chapter 820](https://onepiece.fandom.com/index.php?oldid=2123833),
-[Episode 772](https://onepiece.fandom.com/index.php?oldid=2132244)). Today
-Shinobu, Hyogoro and Yamato alone carry its tag. The table is who else belongs,
-from the group's own page and theirs
-([Ninja-Pirate-Mink-Samurai Alliance](https://onepiece.fandom.com/index.php?oldid=2129140)),
-the first bookmark in each medium and the line the step would extend. Each needs
-a step there with the tag of the alliance beside today's tags, and
-"Ninja-Pirate-Mink-Samurai Alliance" after today's words; every later step
-repeats both.
+The group opens at 772 / 820. A member's line gets its name after the groups
+they are in and before a clause on their past, in every step to the last
+([Ninja-Pirate-Mink-Samurai Alliance](https://onepiece.fandom.com/index.php?oldid=2129140)).
 
-| Member            | Episode | Chapter | Their line there                                                                                                                           |
-| ----------------- | ------: | ------: | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| Monkey D. Luffy   |     772 |     820 | Straw Hat Pirates                                                                                                                          |
-| Roronoa Zoro      |     772 |     820 | Straw Hat Pirates                                                                                                                          |
-| Nami              |     772 |     820 | Straw Hat Pirates                                                                                                                          |
-| Usopp             |     772 |     820 | Straw Hat Pirates                                                                                                                          |
-| Tony Tony Chopper |     772 |     820 | Straw Hat Pirates                                                                                                                          |
-| Nico Robin        |     772 |     820 | Straw Hat Pirates                                                                                                                          |
-| Franky            |     772 |     820 | Straw Hat Pirates                                                                                                                          |
-| Brook             |     772 |     820 | Straw Hat Pirates                                                                                                                          |
-| Trafalgar Law     |     772 |     820 | Former Warlord; Heart Pirates; as a boy he got away from the Donquixote Pirates                                                            |
-| Bepo              |     772 |     820 | Heart Pirates, member                                                                                                                      |
-| Jean Bart         |     772 |     820 | Heart Pirates, member                                                                                                                      |
-| Kin’emon          |     772 |     820 | Samurai of Wano, retainer of the Kozuki family                                                                                             |
-| Momonosuke        |     772 |     820 | Kozuki Momonosuke, heir of Wano                                                                                                            |
-| Raizo             |     772 |     820 | Ninja of Wano, retainer of the Kozuki family, in hiding on Zou                                                                             |
-| Kanjuro           |     772 |     820 | Samurai of Wano, retainer of the Kozuki family                                                                                             |
-| Inuarashi         |     772 |     820 | Mokomo Dukedom, ruler of the day, with the Inuarashi Musketeers; retainer of the Kozuki family; once aboard Whitebeard’s and Roger’s ships |
-| Nekomamushi       |     772 |     820 | Mokomo Dukedom, ruler of the night, leading the Guardians; retainer of the Kozuki family; once aboard Whitebeard’s and Roger’s ships       |
-| Pedro             |     772 |     820 | Mokomo Dukedom, Guardians captain                                                                                                          |
-| Carrot            |     772 |     820 | Mokomo Dukedom, Inuarashi Musketeers                                                                                                       |
-| Wanda             |     772 |     820 | Mokomo Dukedom, Inuarashi Musketeers                                                                                                       |
-| Shishilian        |     772 |     820 | Mokomo Dukedom, Inuarashi Musketeers captain                                                                                               |
-| Kiku              |     910 |     920 | Samurai of Wano, retainer of the Kozuki family                                                                                             |
-| Kawamatsu         |     948 |     948 | Nine Red Scabbards, retainer of the Kozuki family                                                                                          |
-| Ashura Doji       |     950 |     950 | Nine Red Scabbards, retainer of the Kozuki family; Mt. Atama Thieves, boss                                                                 |
-| Denjiro           |     979 |     975 | Nine Red Scabbards, retainer of the Kozuki family; Kyoshiro family, boss                                                                   |
-| Marco             |     992 |     984 | Doctor on Whitebeard’s home island                                                                                                         |
-| Izo               |     992 |     984 | Whitebeard Pirates; once a follower of Oden                                                                                                |
-| X Drake           |    1002 |     991 | Marines, SWORD captain                                                                                                                     |
+| Member                                                                                                                                                        | Episode | Chapter | Leaves                                  | Told                                                                                       | Pages                                                                                                                                    |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | ------- | --------------------------------------- | ------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Luffy, Zoro, Nami, Usopp, Chopper, Robin, Franky, Brook, Law, Bepo, Jean Bart, Kin’emon, Momonosuke, Raizo, Carrot, Wanda, Shishilian, Inuarashi, Nekomamushi | 772     | 820     | 1083 / 1056                             | "the members of the newly formed Ninja-Pirate-Mink-Samurai Alliance"                       | [Chapter 820](https://onepiece.fandom.com/index.php?oldid=2123833), [Episode 772](https://onepiece.fandom.com/index.php?oldid=2132244)   |
+| Pedro                                                                                                                                                         | 772     | 820     | 850 / 878, his death                    | One of the minks of Zou, as above                                                          | [Chapter 820](https://onepiece.fandom.com/index.php?oldid=2123833), [Episode 772](https://onepiece.fandom.com/index.php?oldid=2132244)   |
+| Kanjuro                                                                                                                                                       | 772     | 820     | 977 / 974, exposed                      | A retainer on Zou, as above                                                                | [Chapter 820](https://onepiece.fandom.com/index.php?oldid=2123833), [Episode 772](https://onepiece.fandom.com/index.php?oldid=2132244)   |
+| Kiku                                                                                                                                                          | 911     | 921     | 1083 / 1056                             | She has her part in the plan. At 910 / 920 she is one of Oden’s retainers and no more      | [Chapter 921](https://onepiece.fandom.com/index.php?oldid=2084468), [Episode 911](https://onepiece.fandom.com/index.php?oldid=2096841)   |
+| Shinobu                                                                                                                                                       | 912     | 930     | 1083 / 1056                             | As filed before                                                                            | —                                                                                                                                        |
+| Hyogoro                                                                                                                                                       | 937     | 940     | 1083 / 1056                             | As filed before                                                                            | —                                                                                                                                        |
+| Kawamatsu                                                                                                                                                     | 948     | 948     | 1083 / 1056                             | Freed, he stands with Raizo and Hyogoro against the jailers                                | [Chapter 948](https://onepiece.fandom.com/index.php?oldid=2141400), [Episode 948](https://onepiece.fandom.com/index.php?oldid=2110269)   |
+| Ashura Doji                                                                                                                                                   | 950     | 950     | 1025 / 1008, his death                  | He and his men "decide to join"                                                            | [Chapter 950](https://onepiece.fandom.com/index.php?oldid=2018502), [Episode 950](https://onepiece.fandom.com/index.php?oldid=2097301)   |
+| Denjiro                                                                                                                                                       | 979     | 975     | 1083 / 1056                             | He comes with the freed prisoners, "willing to join the alliance"                          | [Chapter 975](https://onepiece.fandom.com/index.php?oldid=2098331), [Episode 979](https://onepiece.fandom.com/index.php?oldid=2018765)   |
+| Jinbe                                                                                                                                                         | 980     | 976     | 1083 / 1056                             | With the crew, at the harbour                                                              | [Chapter 976](https://onepiece.fandom.com/index.php?oldid=2110892), [Episode 980](https://onepiece.fandom.com/index.php?oldid=2018766)   |
+| Marco, Izo                                                                                                                                                    | 992     | 984     | 1083 / 1056; Izo 1068 / 1052, his death | They land on Onigashima with Nekomamushi. Izo is one of the Kozuki family again from there | [Chapter 984](https://onepiece.fandom.com/index.php?oldid=2123845), [Episode 992](https://onepiece.fandom.com/index.php?oldid=2123976)   |
+| Sanji                                                                                                                                                         | 911     | 921     | 1083 / 1056                             | Away when it is made. In its plan for the raid he poses as a soba chef "to attract allies" | [Chapter 921](https://onepiece.fandom.com/index.php?oldid=2084468), [Episode 911](https://onepiece.fandom.com/index.php?oldid=2096841)   |
+| X Drake                                                                                                                                                       | 1002    | 991     | 1083 / 1056                             | "Luffy accepts him into the alliance"                                                      | [Chapter 991](https://onepiece.fandom.com/index.php?oldid=2017805), [Episode 1002](https://onepiece.fandom.com/index.php?oldid=2017861)  |
+| Yamato                                                                                                                                                        | 1007    | 994     | 1083 / 1056                             | As filed before                                                                            | —                                                                                                                                        |
+| Tama                                                                                                                                                          | 1019    | 1004    | 1083 / 1056                             | Her dango turns Kaido’s men to the raid’s side                                             | [Chapter 1004](https://onepiece.fandom.com/index.php?oldid=2026796), [Episode 1019](https://onepiece.fandom.com/index.php?oldid=2123898) |
 
-- The founders are the crews, the minks and the samurai who agree on it
-  ([Chapter 819](https://onepiece.fandom.com/index.php?oldid=2095519),
-  [Episode 771](https://onepiece.fandom.com/index.php?oldid=2132243)). Kiku's
-  record opens at 899 / 914 on the waitress; the samurai is told at 910 / 920.
-- Later comers: Kawamatsu
-  ([Chapter 948](https://onepiece.fandom.com/index.php?oldid=2141400),
-  [Episode 948](https://onepiece.fandom.com/index.php?oldid=2110269)), Ashura
-  Doji ([Chapter 950](https://onepiece.fandom.com/index.php?oldid=2018502),
-  [Episode 950](https://onepiece.fandom.com/index.php?oldid=2097301)), Denjiro
-  ([Chapter 975](https://onepiece.fandom.com/index.php?oldid=2098331),
-  [Episode 979](https://onepiece.fandom.com/index.php?oldid=2018765)), Marco and
-  Izo ([Chapter 984](https://onepiece.fandom.com/index.php?oldid=2123845),
-  [Episode 992](https://onepiece.fandom.com/index.php?oldid=2123976)), X Drake
-  ([Chapter 991](https://onepiece.fandom.com/index.php?oldid=2017805),
-  [Episode 1002](https://onepiece.fandom.com/index.php?oldid=2017861)), Jinbe
-  with the crew, 980 / 976
-  ([Chapter 976](https://onepiece.fandom.com/index.php?oldid=2110892),
-  [Episode 980](https://onepiece.fandom.com/index.php?oldid=2018766)).
-- Kanjuro's tie closes at 977 / 974, where he is exposed
-  ([Chapter 974](https://onepiece.fandom.com/index.php?oldid=2018523),
-  [Episode 977](https://onepiece.fandom.com/index.php?oldid=2135120)).
-- Pedro is a former member from his death, 850 / 878.
-- To decide there: Sanji, who is away when it is formed; Kid and Killer, who
-  "fought alongside them" and are "not strictly" of it; Caribou; Tama, Speed,
-  Babanuki and Daifugo; Hiyori, Sukiyaki, Tsuru, Toko and Yasuie, in the wiki's
-  category with no scene; Zeus and Fuga.
-- The page calls it dissolved and gives no scene for it. The victory is told at
-  1080 / 1053, and nobody can leave there without a page that says so.
+**Its end.** The group's page says that it "officially disbanded" and cites
+chapter 1056 and episode 1083: Law declares it over as the crews part. The
+chapter's summary has it too: the alliance has "come to an end"
+([Chapter 1056](https://onepiece.fandom.com/index.php?oldid=2083012)). The
+English summary of the episode does not say it
+([Episode 1083](https://onepiece.fandom.com/index.php?oldid=2018635)); the
+Italian wiki's does
+([Episodio 1083](https://onepiece.fandom.com/it/index.php?oldid=360272)).
+Shinobu, Hyogoro and Yamato leave there too, and Yamato's line then says that
+Yamato has no group.
+
+**Left out:**
+
+- **Kid and Killer**: the pages disagree. The Kid Pirates' has them join at 978
+  / 975 ([Kid Pirates](https://onepiece.fandom.com/index.php?oldid=2141357));
+  the group's has them "not strictly" part of it, "reluctant" allies
+  ([Ninja-Pirate-Mink-Samurai Alliance](https://onepiece.fandom.com/index.php?oldid=2129140)),
+  and Kid turns Luffy down at 950 / 950. Out, on the later side of the doubt.
+- **Speed, Babanuki, Daifugo, Caribou**: their infoboxes list it, but the
+  group's page has them as deserters of the Beasts Pirates or indirect allies.
+- **Fuga**: he follows Yamato, and no page read has him in the alliance.
+- **Hiyori, Sukiyaki**: no dated sentence has them join, and a tag on Hitetsu
+  would give away who he is.
+- **Tsuru, Toko, Yasuie, Zeus**: under the wiki's heading, with no scene to
+  date.
 
 ## Texts changed
 

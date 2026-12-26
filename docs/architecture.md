@@ -895,8 +895,12 @@ members at a bookmark. Current: the latest affiliation entry reached tags the
 group, or the character holds a seat of it by their own page's rule
 (`seatsHeldBy`: a body that has ended seats no one). Former: whoever was and no
 longer is, and the `deceased`; `presumed-dead` moves nobody, and a later status
-other than `deceased` moves the dead back. Covered: a character not reached yet
-whose membership opens with their own record. One who joins, or is revealed,
+other than `deceased` moves the dead back. Former too: whoever an entry tells
+had already left (`Affiliation.formerFactions`), from that entry's gate on and
+through the later ones. A tag or a seat of the group makes them current again
+for as long as it lasts. Before that gate they are in no list and under no tile,
+and the fruit album does not read the field. Covered: a character not reached
+yet whose membership opens with their own record. One who joins, or is revealed,
 later is absent from every list and count until then, since a covered tile's
 threshold would tell who it is about. One whose record opens in several factions
 at once is covered in one alone (`homeOf`), since the same handle and threshold
@@ -1289,8 +1293,8 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Saga modules              | 12, plus one for the devil fruits                       |
 | Line drawings             | 860, one per record, plus 462 redrawings of 262 records |
 | Chronicle stories         | 1924, for 353 characters                                |
-| Dated timelines           | 2994                                                    |
-| Affiliation steps         | 1133                                                    |
+| Dated timelines           | 3007                                                    |
+| Affiliation steps         | 1203                                                    |
 | Status steps              | 943                                                     |
 | Origins that link a place | 120                                                     |
 | Later visits to places    | 14                                                      |

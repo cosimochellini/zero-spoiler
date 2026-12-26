@@ -895,6 +895,14 @@ const links = {
       it: 'Izo resta sulla nave di Barbabianca quando Oden si unisce a Roger.',
     },
   },
+  izoWhitebeardFormer: {
+    character: 'edward-newgate',
+    type: { en: 'Former captain', it: 'Ex capitano' },
+    summary: {
+      en: 'Izo remained aboard Whitebeard’s ship when Oden joined Roger.',
+      it: 'Izo è rimasto sulla nave di Barbabianca quando Oden si è unito a Roger.',
+    },
+  },
   izoKikuReunion: {
     character: 'kiku',
     type: { en: 'Sister he reunites with', it: 'Sorella che ritrova' },
@@ -2491,7 +2499,7 @@ export const wanoRelationships = {
     {
       episode: 992,
       chapter: 984,
-      value: [links.izoKikuReunion, links.izoOden, links.izoWhitebeard],
+      value: [links.izoKikuReunion, links.izoOden, links.izoWhitebeardFormer],
     },
     {
       episode: 1068,
@@ -2499,7 +2507,7 @@ export const wanoRelationships = {
       value: [
         links.izoKikuReunion,
         links.izoOden,
-        links.izoWhitebeard,
+        links.izoWhitebeardFormer,
         links.izoMaha,
       ],
     },

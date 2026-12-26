@@ -1,3 +1,4 @@
+import { allied } from '~/data/series/one-piece/steps'
 import type { Faction } from '~/lib/view/faction'
 
 import { alabastaChronicles } from './alabasta.chronicle'
@@ -904,6 +905,7 @@ export const alabasta: OnePieceSaga = {
         {
           episode: 400,
           chapter: 506,
+          formerFactions: ['roger-pirates'],
           value: {
             it: 'Guardiano del faro dei Promontori Gemelli; un tempo medico di bordo dei Pirati di Roger',
             en: 'Keeper of the Twin Cape lighthouse; once ship’s doctor of the Roger Pirates',
@@ -1129,9 +1131,10 @@ export const alabasta: OnePieceSaga = {
           episode: 67,
           chapter: 114,
           factions: ['alabasta-kingdom'],
+          formerFactions: ['baroque-works'],
           value: {
-            it: 'Regno di Alabasta, principessa',
-            en: 'Kingdom of Alabasta, princess',
+            it: 'Regno di Alabasta, principessa; un tempo infiltrata in Baroque Works',
+            en: 'Kingdom of Alabasta, princess; once undercover in Baroque Works',
           },
         },
         // Doflamingo names her family to Law: ch 722 / ep 653.
@@ -1140,8 +1143,8 @@ export const alabasta: OnePieceSaga = {
           chapter: 722,
           factions: ['alabasta-kingdom', 'nefertari-family'],
           value: {
-            it: 'Regno di Alabasta, principessa; famiglia Nefertari',
-            en: 'Kingdom of Alabasta, princess; Nefertari family',
+            it: 'Regno di Alabasta, principessa; famiglia Nefertari; un tempo infiltrata in Baroque Works',
+            en: 'Kingdom of Alabasta, princess; Nefertari family; once undercover in Baroque Works',
           },
         },
       ],
@@ -1608,6 +1611,12 @@ export const alabasta: OnePieceSaga = {
           factions: ['straw-hat-pirates'],
           value: STRAW_HATS,
         },
+        ...allied({
+          episode: 772,
+          chapter: 820,
+          factions: ['straw-hat-pirates'],
+          value: STRAW_HATS,
+        }),
       ],
       origin: [
         {
@@ -2454,7 +2463,16 @@ export const alabasta: OnePieceSaga = {
         { episode: 1178, chapter: 1148, value: 'captured' },
       ],
       affiliation: [
-        { episode: 130, factions: ['straw-hat-pirates'], value: STRAW_HATS },
+        // Vice-president until Alabasta: ch 114 / ep 67 has her say so.
+        {
+          episode: 130,
+          factions: ['straw-hat-pirates'],
+          formerFactions: ['baroque-works'],
+          value: {
+            it: 'Pirati di Cappello di Paglia; un tempo vicepresidente di Baroque Works',
+            en: 'Straw Hat Pirates; once vice-president of Baroque Works',
+          },
+        },
         // Ch 340 / ep 240: she tells Sanji and Chopper goodbye and walks away.
         {
           episode: 240,
@@ -2482,6 +2500,12 @@ export const alabasta: OnePieceSaga = {
           factions: ['straw-hat-pirates'],
           value: STRAW_HATS,
         },
+        ...allied({
+          episode: 772,
+          chapter: 820,
+          factions: ['straw-hat-pirates'],
+          value: STRAW_HATS,
+        }),
       ],
       origin: [
         { episode: 130, value: { it: 'West Blue', en: 'West Blue' } },

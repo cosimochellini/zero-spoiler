@@ -26,7 +26,8 @@ type Moved = [
   onRecordChapter?: true,
 ]
 
-// The Dressrosa saga's own are in `./dressrosaAffiliations.test` (#2016).
+// The Dressrosa saga's own are in `./dressrosaAffiliations.test` (#2016), the
+// alliance of Wano's and Doflamingo's crew's in `./formerTies.test` (#2008).
 const MOVED: Moved[] = [
   // #2279: Spoil names the Victims’ Association; the two are pirates before.
   [
@@ -141,7 +142,7 @@ const MOVED: Moved[] = [
     980,
     976,
     'Former captain of the Sun Pirates; former Warlord',
-    'Straw Hat Pirates',
+    'Straw Hat Pirates; Ninja-Pirate-Mink-Samurai Alliance',
   ],
   [
     'wadatsumi',
@@ -220,7 +221,7 @@ const MOVED: Moved[] = [
     'tama',
     1083,
     1056,
-    'Kuri, Wano, a child of Amigasa Village',
+    'Kuri, Wano, a child of Amigasa Village; Ninja-Pirate-Mink-Samurai Alliance',
     'Kozuki retainers, apprentice',
   ],
   // #1091: the steps the crews' seats on the power page stand on.
@@ -248,7 +249,13 @@ const MOVED: Moved[] = [
   ],
   ['usopp', 17, 41, 'Usopp Pirates, captain', 'Straw Hat Pirates'],
   ['usopp', 235, 331, 'Straw Hat Pirates', 'Left the Straw Hat Pirates'],
-  ['nico-robin', 240, 340, 'Straw Hat Pirates', 'Left the Straw Hat Pirates'],
+  [
+    'nico-robin',
+    240,
+    340,
+    'Straw Hat Pirates; once vice-president of Baroque Works',
+    'Left the Straw Hat Pirates',
+  ],
   [
     'nico-robin',
     278,

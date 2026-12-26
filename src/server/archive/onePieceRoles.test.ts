@@ -55,6 +55,16 @@ const FORMER_BW_FRONTIER = role(
 )
 /** Baroque Works ends with its head's arrest (#2010). */
 const COMPANY_FALLS = { episode: 127, chapter: 211 }
+/** The arrests on Dressrosa end the crew (#2008). */
+const CREW_ENDS = { episode: 736, chapter: 793 }
+const DONQUIXOTE = role(
+  'Membro della famiglia Donquijote',
+  'Member of the Donquixote family',
+)
+const EX_DONQUIXOTE = role(
+  'Ex membro della famiglia Donquijote',
+  'Former member of the Donquixote family',
+)
 const CP9_AGENT = role('Agente del Cipher Pol 9', 'Cipher Pol 9 agent')
 const CP0_AGENT = role('Agente del Cipher Pol 0', 'Cipher Pol 0 agent')
 const BLACKBEARD = role('Pirata di Barbanera', 'Blackbeard pirate')
@@ -424,6 +434,69 @@ const ROLES: { changes: Change[]; id: string }[] = [
         chapter: 1058,
         from: FORMER_BW_OFFICER,
         to: CROSS_GUILD,
+      },
+    ],
+  },
+  // The Donquixote crew ends (#2008).
+  ...[
+    'trebol',
+    'diamante',
+    'pica',
+    'sugar',
+    'jora',
+    'dellinger',
+    'lao-g',
+    'machvise',
+    'gladius',
+  ].map((id) => ({
+    id,
+    changes: [{ ...CREW_ENDS, from: DONQUIXOTE, to: EX_DONQUIXOTE }],
+  })),
+  {
+    id: 'senor-pink',
+    changes: [
+      {
+        ...CREW_ENDS,
+        from: role(
+          'Gangster della famiglia Donquijote',
+          'Gangster of the Donquixote family',
+        ),
+        to: role(
+          'Ex gangster della famiglia Donquijote',
+          'Former gangster of the Donquixote family',
+        ),
+      },
+    ],
+  },
+  {
+    id: 'buffalo',
+    changes: [
+      {
+        ...CREW_ENDS,
+        from: role(
+          'Combattente dei Pirati di Donquijote',
+          'Donquixote Pirates combatant',
+        ),
+        to: role(
+          'Ex combattente dei Pirati di Donquijote',
+          'Former Donquixote Pirates combatant',
+        ),
+      },
+    ],
+  },
+  {
+    id: 'kyuin',
+    changes: [
+      {
+        ...CREW_ENDS,
+        from: role(
+          'Direttrice della fabbrica di Smile',
+          'SMILE Factory manager',
+        ),
+        to: role(
+          'Ex direttrice della fabbrica di Smile',
+          'Former SMILE Factory manager',
+        ),
       },
     ],
   },

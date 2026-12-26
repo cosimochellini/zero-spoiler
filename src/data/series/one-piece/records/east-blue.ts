@@ -1,4 +1,4 @@
-import { reopened } from '~/data/series/one-piece/steps'
+import { allied, inAlliance, reopened } from '~/data/series/one-piece/steps'
 import type { LocalizedText } from '~/data/types'
 
 import { eastBlueChronicles } from './east-blue.chronicle'
@@ -1110,16 +1110,25 @@ export const eastBlue: OnePieceSaga = {
           factions: ['straw-hat-pirates'],
           value: STRAW_HATS,
         },
-        // Named one of the new Four Emperors at 1080 (chapter 1053).
-        {
-          episode: 1080,
-          chapter: 1053,
-          factions: ['straw-hat-pirates', 'emperors'],
-          value: {
-            it: 'Pirati di Cappello di Paglia; Imperatore',
-            en: 'Straw Hat Pirates; Emperor',
+        // The alliance is made on Zou: ch 820 / ep 772. He is named one of the
+        // new Four Emperors at 1080 (chapter 1053).
+        ...allied(
+          {
+            episode: 772,
+            chapter: 820,
+            factions: ['straw-hat-pirates'],
+            value: STRAW_HATS,
           },
-        },
+          {
+            episode: 1080,
+            chapter: 1053,
+            factions: ['straw-hat-pirates', 'emperors'],
+            value: {
+              it: 'Pirati di Cappello di Paglia; Imperatore',
+              en: 'Straw Hat Pirates; Emperor',
+            },
+          },
+        ),
         // The bounty news names him senior captain of the Grand Fleet at 1086
         // (chapter 1058). "Capitano supremo" is an unofficial rendering of 大船長.
         {
@@ -1385,6 +1394,13 @@ export const eastBlue: OnePieceSaga = {
           factions: ['straw-hat-pirates'],
           value: STRAW_HATS,
         },
+        // The alliance is made on Zou: ch 820 / ep 772 (#2008).
+        ...allied({
+          episode: 772,
+          chapter: 820,
+          factions: ['straw-hat-pirates'],
+          value: STRAW_HATS,
+        }),
       ],
       origin: [{ episode: 2, value: { it: 'East Blue', en: 'East Blue' } }],
       epithet: [
@@ -1604,6 +1620,7 @@ export const eastBlue: OnePieceSaga = {
           episode: 400,
           chapter: 506,
           factions: ['red-hair-pirates', 'emperors'],
+          formerFactions: ['roger-pirates'],
           value: {
             it: 'Pirati del Rosso, capitano; Imperatore; un tempo apprendista dei Pirati di Roger',
             en: 'Red Hair Pirates, captain; Emperor; once an apprentice of the Roger Pirates',
@@ -1811,6 +1828,7 @@ export const eastBlue: OnePieceSaga = {
           episode: 400,
           chapter: 506,
           factions: ['buggy-pirates'],
+          formerFactions: ['roger-pirates'],
           value: {
             it: 'Pirati di Bagy, capitano; un tempo apprendista dei Pirati di Roger',
             en: 'Buggy Pirates, captain; once an apprentice of the Roger Pirates',
@@ -2009,6 +2027,12 @@ export const eastBlue: OnePieceSaga = {
           factions: ['straw-hat-pirates'],
           value: STRAW_HATS,
         },
+        ...allied({
+          episode: 772,
+          chapter: 820,
+          factions: ['straw-hat-pirates'],
+          value: STRAW_HATS,
+        }),
       ],
       origin: [
         // Nojiko tells Usopp that Nami grew up in her house in chapter 71,
@@ -2215,6 +2239,12 @@ export const eastBlue: OnePieceSaga = {
           factions: ['straw-hat-pirates'],
           value: STRAW_HATS,
         },
+        ...allied({
+          episode: 772,
+          chapter: 820,
+          factions: ['straw-hat-pirates'],
+          value: STRAW_HATS,
+        }),
       ],
       origin: [
         {
@@ -2612,6 +2642,29 @@ export const eastBlue: OnePieceSaga = {
         {
           episode: 804,
           chapter: 841,
+          factions: ['straw-hat-pirates'],
+          value: {
+            it: 'Pirati di Cappello di Paglia; nato Vinsmoke, rinnegato dal padre',
+            en: 'Straw Hat Pirates; born a Vinsmoke, disowned by his father',
+          },
+        },
+        // Away on Whole Cake Island when it is made: he is in its plan in
+        // Wano, ch 921 / ep 911.
+        inAlliance(
+          {
+            episode: 911,
+            chapter: 921,
+            factions: ['straw-hat-pirates'],
+            value: STRAW_HATS,
+          },
+          {
+            it: 'nato Vinsmoke, rinnegato dal padre',
+            en: 'born a Vinsmoke, disowned by his father',
+          },
+        ),
+        {
+          episode: 1083,
+          chapter: 1056,
           factions: ['straw-hat-pirates'],
           value: {
             it: 'Pirati di Cappello di Paglia; nato Vinsmoke, rinnegato dal padre',
@@ -3453,6 +3506,7 @@ export const eastBlue: OnePieceSaga = {
           episode: 1131,
           chapter: 1097,
           factions: ['revolutionary-army'],
+          formerFactions: ['marines'],
           value: DRAGON_ONCE_A_MARINE,
         },
         // A recruit in chapter 1159; he quits in chapter 1166.

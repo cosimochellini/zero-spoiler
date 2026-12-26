@@ -127,6 +127,12 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
         'Drake Pirates, captain, former Marine rear admiral',
       ],
       [
+        706,
+        767,
+        'Pirati di Drake, capitano, ex contrammiraglio della Marina; un tempo nei Pirati Barrels',
+        'Drake Pirates, captain, former Marine rear admiral; once of the Barrels Pirates',
+      ],
+      [
         894,
         912,
         'Pirati delle Cento Bestie, headliner; Pirati di Drake, capitano',

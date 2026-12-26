@@ -1,3 +1,5 @@
+import { allied } from '~/data/series/one-piece/steps'
+
 import type { OnePieceSaga } from './saga'
 import { thrillerBarkChronicles } from './thriller-bark.chronicle'
 import { thrillerBarkRelationships } from './thriller-bark.relationships'
@@ -366,6 +368,12 @@ export const thrillerBark: OnePieceSaga = {
           factions: ['straw-hat-pirates'],
           value: STRAW_HATS,
         },
+        ...allied({
+          episode: 772,
+          chapter: 820,
+          factions: ['straw-hat-pirates'],
+          value: STRAW_HATS,
+        }),
       ],
       // His infobox cites it to chapter 487 (page 9), episode 379. In chapter
       // 443 he only says that Thriller Bark is from there (#2329).

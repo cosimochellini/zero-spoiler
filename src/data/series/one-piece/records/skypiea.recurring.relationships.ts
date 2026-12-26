@@ -97,8 +97,8 @@ const retained = {
       it: 'Ex capitano che lo ha usato',
     },
     summary: {
-      en: 'Doflamingo turns Bellamy into a shield and an unwilling attacker despite Bellamy’s loyalty.',
-      it: 'Do Flamingo usa Bellamy come scudo e lo costringe ad attaccare nonostante la sua lealtà.',
+      en: 'Doflamingo turned Bellamy into a shield and an unwilling attacker despite Bellamy’s loyalty.',
+      it: 'Do Flamingo ha usato Bellamy come scudo e lo ha costretto ad attaccare nonostante la sua lealtà.',
     },
   },
   bellamyLuffyVivre: {
@@ -773,6 +773,14 @@ const retained = {
       it: 'Trebol dà al giovane Do Flamingo una pistola e un frutto del diavolo e lo aiuta a costruire il suo potere.',
     },
   },
+  doffyTrebolFormer: {
+    character: 'trebol',
+    type: { en: 'Former officer', it: 'Ex ufficiale' },
+    summary: {
+      en: 'Trebol gave the young Doflamingo a pistol and a Devil Fruit and helped him build his power.',
+      it: 'Trebol ha dato al giovane Do Flamingo una pistola e un frutto del diavolo e lo ha aiutato a costruire il suo potere.',
+    },
+  },
   doffyLuffy: {
     character: 'monkey-d-luffy',
     type: { en: 'Pirate who defeats him', it: 'Pirata che lo sconfigge' },
@@ -982,6 +990,16 @@ export const recurringRelationships = {
       chapter: 759,
       value: [
         retained.bellamyDoffyControl,
+        retained.bellamyLuffyFriend,
+        retained.bellamyBart,
+        retained.bellamyDellinger,
+      ],
+    },
+    {
+      episode: 736,
+      chapter: 793,
+      value: [
+        retained.bellamyDoffyFormer,
         retained.bellamyLuffyFriend,
         retained.bellamyBart,
         retained.bellamyDellinger,
@@ -1523,6 +1541,17 @@ export const recurringRelationships = {
         retained.doffyRosinante,
         retained.doffyIssho,
         retained.doffyTrebol,
+      ],
+    },
+    {
+      episode: 736,
+      chapter: 793,
+      value: [
+        retained.doffyLuffy,
+        retained.doffyLawEnemy,
+        retained.doffyRosinante,
+        retained.doffyIssho,
+        retained.doffyTrebolFormer,
       ],
     },
     {

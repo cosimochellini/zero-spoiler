@@ -246,14 +246,11 @@ SWORD's page alone, at 957–1112 / 956–1079, and never counted on the Marines
   Kuina, Johnny, Yosaku, Nojiko, Genzo, the Lord of the Coast, Zeff, Carne and
   Patty.
 
-### Before the pages open (#2008)
+### Settled before the pages open (#2008)
 
-- The Roger Pirates' page lists Gold Roger and, from 398 / 504 to 400 / 506,
-  Rayleigh ([the Summit War saga](one-piece-factions-summit-war.md)). Crocus
-  (#2010), Scopper Gaban and Oden, whose first step says "Roger Pirates" at 960
-  / 960 (#2017), are other sagas'.
-- Living members who left before the reader meets them need a way to be listed:
-  Rayleigh, Shanks and Buggy here.
+Rayleigh, Crocus, Shanks, Buggy and Scopper Gaban are former Roger Pirates from
+the gate that tells it:
+[the list](one-piece-factions.md#who-had-already-left-2008).
 
 ## Texts changed
 
