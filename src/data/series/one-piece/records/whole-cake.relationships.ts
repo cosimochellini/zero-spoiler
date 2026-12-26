@@ -873,6 +873,14 @@ const links = {
       it: 'Big Mom maltratta Chiffon perché somiglia a Laura, che ha rifiutato un matrimonio combinato.',
     },
   },
+  'chiffonLinlinFormer': {
+    character: 'charlotte-linlin',
+    type: { en: 'Abusive mother', it: 'Madre violenta' },
+    summary: {
+      en: 'Big Mom mistreated Chiffon because she resembled Lola, who had refused an arranged marriage.',
+      it: 'Big Mom maltrattava Chiffon perché somigliava a Laura, che aveva rifiutato un matrimonio combinato.',
+    },
+  },
   'chiffonPudding': {
     character: 'charlotte-pudding',
     type: { en: 'Sister and fellow baker', it: 'Sorella e compagna in cucina' },
@@ -1516,6 +1524,14 @@ const links = {
       it: 'Weeble segue gli ordini della madre e dà la caccia agli ex alleati di Barbabianca per l’eredità.',
     },
   },
+  'weevilBakkinFormer': {
+    character: 'bakkin',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'Weevil followed his mother’s orders to hunt Whitebeard’s former allies for an inheritance.',
+      it: 'Weeble seguiva gli ordini della madre e dava la caccia agli ex alleati di Barbabianca per l’eredità.',
+    },
+  },
   'weevilNewgate': {
     character: 'edward-newgate',
     type: { en: 'Claimed father', it: 'Padre dichiarato' },
@@ -1538,6 +1554,14 @@ const links = {
     summary: {
       en: 'Miss Buckin directs Weevil to pursue Whitebeard’s alleged fortune.',
       it: 'Miss Bakkin indirizza Weeble alla ricerca della presunta fortuna di Barbabianca.',
+    },
+  },
+  'bakkinWeevilFormer': {
+    character: 'edward-weevil',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'Miss Buckin directed Weevil to pursue Whitebeard’s alleged fortune.',
+      it: 'Miss Bakkin indirizzava Weeble alla ricerca della presunta fortuna di Barbabianca.',
     },
   },
   'bakkinNewgate': {
@@ -1719,6 +1743,14 @@ const links = {
       it: 'Pedro conosce Pekoms dai loro viaggi precedenti e viene scelto per tenerlo a bada.',
     },
   },
+  'pedroPekomsFormer': {
+    character: 'pekoms',
+    type: { en: 'Old companion', it: 'Vecchio compagno' },
+    summary: {
+      en: 'Pedro knew Pekoms from their earlier voyages and was chosen to keep him in check.',
+      it: 'Pedro conosceva Pekoms dai loro viaggi precedenti ed era stato scelto per tenerlo a bada.',
+    },
+  },
   'pedroCarrot': {
     character: 'carrot',
     type: { en: 'Young companion', it: 'Giovane compagna' },
@@ -1811,6 +1843,14 @@ const links = {
     summary: {
       en: 'Stussy reveals that she has been helping Vegapunk from inside CP0.',
       it: 'Stussy rivela di aver aiutato Vegapunk dall’interno della CP0.',
+    },
+  },
+  'stussyVegapunkFormer': {
+    character: 'vegapunk',
+    type: { en: 'Scientist she protected', it: 'Scienziato che proteggeva' },
+    summary: {
+      en: 'Stussy revealed that she had been helping Vegapunk from inside CP0.',
+      it: 'Stussy ha rivelato di aver aiutato Vegapunk dall’interno della CP0.',
     },
   },
   'stussyLucciAttack': {
@@ -2432,6 +2472,17 @@ export const wholeCakeRelationships = {
         links.pedroLinlin,
       ],
     },
+    {
+      episode: 850,
+      chapter: 878,
+      value: [
+        links.pedroPero,
+        links.pedroCarrot,
+        links.pedroPekomsFormer,
+        links.pedroTamago,
+        links.pedroLinlin,
+      ],
+    },
   ],
   'nekomamushi': [
     { episode: 761, chapter: 813, source: 'chapter', value: [links.nekoInu] },
@@ -2802,10 +2853,21 @@ export const wholeCakeRelationships = {
       ],
     },
     {
+      episode: 1142,
+      chapter: 1108,
+      value: [
+        links.stussyVegapunkFormer,
+        links.stussyLucciAttack,
+        links.stussyKakuBetray,
+        links.stussyBakkin,
+        links.stussyFeld,
+      ],
+    },
+    {
       episode: 1151,
       chapter: 1119,
       value: [
-        links.stussyVegapunk,
+        links.stussyVegapunkFormer,
         links.stussyLucciAttack,
         links.stussyKakuReleased,
         links.stussyBakkin,
@@ -2940,12 +3002,17 @@ export const wholeCakeRelationships = {
       value: [links.chiffonBege, links.chiffonLola, links.chiffonLinlin],
     },
     {
+      episode: 843,
+      chapter: 872,
+      value: [links.chiffonBege, links.chiffonLola, links.chiffonLinlinFormer],
+    },
+    {
       episode: 845,
       chapter: 874,
       value: [
         links.chiffonBege,
         links.chiffonLola,
-        links.chiffonLinlin,
+        links.chiffonLinlinFormer,
         links.chiffonPudding,
       ],
     },
@@ -2959,7 +3026,7 @@ export const wholeCakeRelationships = {
         links.chiffonLola,
         links.chiffonPound,
         links.chiffonPudding,
-        links.chiffonLinlin,
+        links.chiffonLinlinFormer,
       ],
     },
   ],
@@ -3379,7 +3446,7 @@ export const wholeCakeRelationships = {
     {
       episode: 1105,
       chapter: 1073,
-      value: [links.weevilBakkin, links.weevilNewgate, links.weevilRyo],
+      value: [links.weevilBakkinFormer, links.weevilNewgate, links.weevilRyo],
     },
   ],
   'bakkin': [
@@ -3392,7 +3459,7 @@ export const wholeCakeRelationships = {
       episode: 1105,
       chapter: 1073,
       value: [
-        links.bakkinWeevil,
+        links.bakkinWeevilFormer,
         links.bakkinMarco,
         links.bakkinStussy,
         links.bakkinNewgate,

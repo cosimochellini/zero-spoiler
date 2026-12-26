@@ -568,6 +568,14 @@ const links = {
       it: 'Hannyabal è il vice di Magellan ma dichiara apertamente di volerne il posto.',
     },
   },
+  magellanHannyabalFormer: {
+    character: 'hannyabal',
+    type: { en: 'Former deputy', it: 'Ex vice' },
+    summary: {
+      en: 'Hannyabal served under Magellan but openly wanted his job.',
+      it: 'Hannyabal era il vice di Magellan ma dichiarava apertamente di volerne il posto.',
+    },
+  },
   magellanMonkeyDLuffy: {
     character: 'monkey-d-luffy',
     type: { en: 'Intruder he defeats', it: 'Intruso che sconfigge' },
@@ -654,6 +662,14 @@ const links = {
     summary: {
       en: 'Inazuma works alongside Ivankov in Newkama Land.',
       it: 'Inazuma collabora con Ivankov a Newkama Land.',
+    },
+  },
+  inazumaEmporioIvankovFormer: {
+    character: 'emporio-ivankov',
+    type: { en: 'Leader', it: 'Capo' },
+    summary: {
+      en: 'Inazuma works alongside Ivankov, as in Newkama Land.',
+      it: 'Inazuma collabora con Ivankov, come a Newkama Land.',
     },
   },
   inazumaMonkeyDLuffy: {
@@ -1126,6 +1142,14 @@ const links = {
       it: 'Tsuru dà ripetutamente la caccia a Doflamingo e alla sua ciurma nel North Blue.',
     },
   },
+  tsuruDonquixoteDoflamingoFormer: {
+    character: 'donquixote-doflamingo',
+    type: { en: 'Pirate she pursued', it: 'Pirata a cui dava la caccia' },
+    summary: {
+      en: 'Tsuru repeatedly pursued Doflamingo and his crew in the North Blue.',
+      it: 'Tsuru ha dato ripetutamente la caccia a Doflamingo e alla sua ciurma nel North Blue.',
+    },
+  },
   tsuruDonquixoteDoflamingo2: {
     character: 'donquixote-doflamingo',
     type: { en: 'Prisoner she escorts', it: 'Prigioniero che scorta' },
@@ -1166,18 +1190,18 @@ const links = {
   },
   curlyDadanMonkeyDLuffy: {
     character: 'monkey-d-luffy',
-    type: { en: 'Child in her care', it: 'Bambino affidato a lei' },
+    type: { en: 'Child she raised', it: 'Bambino che ha cresciuto' },
     summary: {
-      en: 'Garp leaves Luffy with Dadan and her mountain bandits.',
-      it: 'Garp affida Rufy a Dadan e ai suoi briganti di montagna.',
+      en: 'Garp left Luffy with Dadan and her mountain bandits.',
+      it: 'Garp ha affidato Rufy a Dadan e ai suoi briganti di montagna.',
     },
   },
   curlyDadanPortgasDAce: {
     character: 'portgas-d-ace',
-    type: { en: 'Child in her care', it: 'Bambino affidato a lei' },
+    type: { en: 'Child she raised', it: 'Bambino che ha cresciuto' },
     summary: {
-      en: 'Dadan has been raising Ace when Garp brings Luffy to her home.',
-      it: 'Dadan sta già crescendo Ace quando Garp porta Rufy a casa sua.',
+      en: 'Dadan was already raising Ace when Garp brought Luffy to her home.',
+      it: 'Dadan stava già crescendo Ace quando Garp ha portato Rufy a casa sua.',
     },
   },
   curlyDadanMonkeyDGarp: {
@@ -1253,6 +1277,14 @@ const links = {
     summary: {
       en: 'Rosward uses Kuma as a slave at Mary Geoise.',
       it: 'Roswald usa Kuma come schiavo a Mary Geoise.',
+    },
+  },
+  roswardBartholomewKumaFormer: {
+    character: 'bartholomew-kuma',
+    type: { en: 'Man he enslaved', it: 'Uomo che teneva in schiavitù' },
+    summary: {
+      en: 'Rosward used Kuma as a slave at Mary Geoise.',
+      it: 'Roswald usava Kuma come schiavo a Mary Geoise.',
     },
   },
   shalriaRosward: {
@@ -1781,18 +1813,24 @@ const links = {
   },
   dograMonkeyDLuffy: {
     character: 'monkey-d-luffy',
-    type: { en: 'Boy he helps raise', it: 'Ragazzo che aiuta a crescere' },
+    type: {
+      en: 'Boy he helped raise',
+      it: 'Ragazzo che ha aiutato a crescere',
+    },
     summary: {
-      en: 'Dogra helps Dadan look after Luffy on Mount Colubo.',
-      it: 'Dogra aiuta Dadan a occuparsi di Rufy sul monte Colubo.',
+      en: 'Dogra helped Dadan look after Luffy on Mount Colubo.',
+      it: 'Dogra ha aiutato Dadan a occuparsi di Rufy sul monte Colubo.',
     },
   },
   dograPortgasDAce: {
     character: 'portgas-d-ace',
-    type: { en: 'Boy he helps raise', it: 'Ragazzo che aiuta a crescere' },
+    type: {
+      en: 'Boy he helped raise',
+      it: 'Ragazzo che ha aiutato a crescere',
+    },
     summary: {
-      en: 'Dogra helps look after Ace and brings him the news of Sabo’s ship being destroyed.',
-      it: 'Dogra aiuta a occuparsi di Ace e gli porta la notizia della distruzione della nave di Sabo.',
+      en: 'Dogra helped look after Ace and brought him the news of Sabo’s ship being destroyed.',
+      it: 'Dogra ha aiutato a occuparsi di Ace e gli ha portato la notizia della distruzione della nave di Sabo.',
     },
   },
   dograSabo: {
@@ -2184,6 +2222,17 @@ export const supportingRelationships = {
     },
     {
       episode: 490,
+      chapter: 661,
+      source: 'chapter',
+      value: [
+        links.magellanHannyabalFormer,
+        links.magellanMonkeyDLuffy,
+        links.magellanShiryu2,
+        links.magellanMarshallDTeach,
+      ],
+    },
+    {
+      episode: 490,
       chapter: 665,
       source: 'chapter',
       value: [
@@ -2234,10 +2283,19 @@ export const supportingRelationships = {
       ],
     },
     {
+      episode: 451,
+      chapter: 548,
+      value: [
+        links.inazumaEmporioIvankovFormer,
+        links.inazumaMonkeyDLuffy,
+        links.inazumaBonClay,
+      ],
+    },
+    {
       episode: 479,
       chapter: 571,
       value: [
-        links.inazumaEmporioIvankov,
+        links.inazumaEmporioIvankovFormer,
         links.inazumaMonkeyDLuffy2,
         links.inazumaBonClay,
       ],
@@ -2543,6 +2601,15 @@ export const supportingRelationships = {
       ],
     },
     {
+      episode: 735,
+      chapter: 792,
+      value: [
+        links.tsuruMonkeyDGarp,
+        links.tsuruSengoku,
+        links.tsuruDonquixoteDoflamingoFormer,
+      ],
+    },
+    {
       episode: 746,
       chapter: 801,
       value: [
@@ -2632,6 +2699,15 @@ export const supportingRelationships = {
         links.roswardShalria,
         links.roswardSaintCharloss,
         links.roswardBartholomewKuma,
+      ],
+    },
+    {
+      episode: 1081,
+      chapter: 1054,
+      value: [
+        links.roswardShalria,
+        links.roswardSaintCharloss,
+        links.roswardBartholomewKumaFormer,
       ],
     },
   ],
