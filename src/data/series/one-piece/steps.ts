@@ -15,6 +15,15 @@ export const inFleet = (crew: LocalizedText): LocalizedText => ({
   en: `${crew.en}; ${GRAND_FLEET.en}`,
 })
 
+/** The line of a giant who left Buggy’s Delivery before the reader met them. */
+export const onceMercenary = (
+  line: LocalizedText,
+  ending: 'a' | 'o' = 'o',
+): LocalizedText => ({
+  it: `${line.it}; un tempo mercenari${ending} della Bagy’s Delivery`,
+  en: `${line.en}; once a mercenary of Buggy’s Delivery`,
+})
+
 /** Law calls the alliance over as he and Luffy part: ch 1056 / ep 1083. */
 const ALLIANCE_ENDS = { episode: 1083, chapter: 1056 }
 

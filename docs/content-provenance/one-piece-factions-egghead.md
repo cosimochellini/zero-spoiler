@@ -281,7 +281,7 @@ stands on Cipher Pol 8.
   #2018.
 - **Sentomaru** in the SSG, left out: his page has him in the Marines' Science
   Unit, and the group's page does not list him
-  ([Sentomaru](https://onepiece.fandom.com/index.php?oldid=2140843),
+  ([Sentomaru](https://onepiece.fandom.com/index.php?oldid=2134700),
   [SSG](https://onepiece.fandom.com/index.php?oldid=2134712)).
 - **Lili** in the Nefertari family and Alabasta: still `missing` at chapter
   1172, so she would stand among the living. She waits for a status that is

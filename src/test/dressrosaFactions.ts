@@ -126,7 +126,13 @@ export const DRESSROSA_FACTIONS: SagaFactionPins = {
     ],
     'nine-red-scabbards': [['kinemon', [927], [932]]],
     'kurozumi-family': [['kanjuro', [977, 1055], [974, 1030]]],
-    'buggys-delivery': [['hajrudin', [752, 752], [803, 803]]],
+    'buggys-delivery': [
+      ['hajrudin', [752, 752], [803, 803]],
+      ['gerd', [1161, 1161], [901, 901]],
+      ['road', [1159, 1159], [1129, 1129]],
+      ['goldberg', [1161, 1161], [1131, 1131]],
+      ['stansen', [1165, 1165], [1135, 1135]],
+    ],
     'marines': [['diez-barrels', [704, 704], [765, 765]]],
   },
   redrawn: {

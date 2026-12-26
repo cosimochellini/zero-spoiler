@@ -1,4 +1,4 @@
-import { inFleet, reopened } from '~/data/series/one-piece/steps'
+import { inFleet, onceMercenary, reopened } from '~/data/series/one-piece/steps'
 import type { LocalizedText } from '~/data/types'
 
 import { elbafChronicles } from './elbaf.chronicle'
@@ -427,7 +427,8 @@ export const elbaf: OnePieceSaga = {
         {
           episode: 1159,
           factions: ['new-giant-warrior-pirates', 'straw-hat-grand-fleet'],
-          value: inFleet(NEW_GIANTS('navigatore', 'navigator')),
+          formerFactions: ['buggys-delivery'],
+          value: onceMercenary(inFleet(NEW_GIANTS('navigatore', 'navigator'))),
         },
       ],
       origin: [
@@ -480,7 +481,8 @@ export const elbaf: OnePieceSaga = {
         {
           episode: 1161,
           factions: ['new-giant-warrior-pirates', 'straw-hat-grand-fleet'],
-          value: inFleet(NEW_GIANTS('cuoco', 'cook')),
+          formerFactions: ['buggys-delivery'],
+          value: onceMercenary(inFleet(NEW_GIANTS('cuoco', 'cook'))),
         },
       ],
       origin: [
@@ -539,10 +541,13 @@ export const elbaf: OnePieceSaga = {
         {
           episode: 1165,
           factions: ['new-giant-warrior-pirates', 'straw-hat-grand-fleet'],
-          value: inFleet({
-            it: 'Nuovi Pirati Giganti Guerrieri',
-            en: 'New Giant Warrior Pirates',
-          }),
+          formerFactions: ['buggys-delivery'],
+          value: onceMercenary(
+            inFleet({
+              it: 'Nuovi Pirati Giganti Guerrieri',
+              en: 'New Giant Warrior Pirates',
+            }),
+          ),
         },
       ],
       origin: [

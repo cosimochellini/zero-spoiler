@@ -412,6 +412,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2135227",
       "contentSha256": "a16f3dcc5eb808a670f85fb62e3c1c8e2a19dd7c069beb164bc3d792f25e11e4"
     },
+    "en-Big_Mom_Pirates.json": {
+      "locale": "en",
+      "title": "Big Mom Pirates",
+      "revision": 2141325,
+      "revisionDate": "2026-12-15T05:51:42Z",
+      "url": "https://onepiece.fandom.com/wiki/Big_Mom_Pirates",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2141325",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2141325",
+      "contentSha256": "acac646fa5d9489ce5720a1b983ad9def2156e2109f3a62241f53182171fc3c0"
+    },
     "en-Black_Cat_Pirates.json": {
       "locale": "en",
       "title": "Black Cat Pirates",
@@ -19101,6 +19111,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&redirects=1&format=json&formatversion=2&titles=Pappag",
       "contentSha256": "ebcc052ffcc7011e52792b3620497cfcecb3078db892adf13644da3454284804",
       "locale": "en"
+    },
+    "en-Payback_War.json": {
+      "locale": "en",
+      "title": "Payback War",
+      "revision": 2142177,
+      "revisionDate": "2026-12-21T19:36:33Z",
+      "url": "https://onepiece.fandom.com/wiki/Payback_War",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2142177",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2142177",
+      "contentSha256": "78fbd4cead5dec045755385ceecb5b69c800fd0c302b049302bf0339e2c0dd9b"
     },
     "en-Pedro-821.json": {
       "locale": "en",

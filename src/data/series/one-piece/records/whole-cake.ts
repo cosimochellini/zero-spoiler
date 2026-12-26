@@ -2,6 +2,7 @@ import {
   allied,
   inAlliance,
   inFleet,
+  onceMercenary,
   reopened,
 } from '~/data/series/one-piece/steps'
 import type { LocalizedText } from '~/data/types'
@@ -2314,19 +2315,27 @@ export const wholeCake: OnePieceSaga = {
           chapter: 901,
           source: 'chapter',
           factions: ['new-giant-warrior-pirates', 'straw-hat-grand-fleet'],
-          value: inFleet({
-            it: 'Nuovi Pirati Giganti Guerrieri, medico',
-            en: 'New Giant Warrior Pirates, doctor',
-          }),
+          formerFactions: ['buggys-delivery'],
+          value: onceMercenary(
+            inFleet({
+              it: 'Nuovi Pirati Giganti Guerrieri, medico',
+              en: 'New Giant Warrior Pirates, doctor',
+            }),
+            'a',
+          ),
         },
         {
           episode: 1161,
           chapter: 1130,
           factions: ['new-giant-warrior-pirates', 'straw-hat-grand-fleet'],
-          value: inFleet({
-            it: 'Nuovi Pirati Giganti Guerrieri, medico',
-            en: 'New Giant Warrior Pirates, doctor',
-          }),
+          formerFactions: ['buggys-delivery'],
+          value: onceMercenary(
+            inFleet({
+              it: 'Nuovi Pirati Giganti Guerrieri, medico',
+              en: 'New Giant Warrior Pirates, doctor',
+            }),
+            'a',
+          ),
         },
       ],
       origin: [

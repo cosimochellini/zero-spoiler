@@ -457,7 +457,7 @@ Monet and Vergo in the crew.
   ([Episode 744](https://onepiece.fandom.com/index.php?oldid=1976164),
   [XXX Gym Martial Arts Alliance](https://onepiece.fandom.com/index.php?oldid=2102118)).
 - **Kanjuro**, retainer of the Kozuki at 768 / 817, stays: his page cites both
-  ([Kurozumi Kanjuro](https://onepiece.fandom.com/index.php?oldid=2137704)). So
+  ([Kurozumi Kanjuro](https://onepiece.fandom.com/index.php?oldid=2135795)). So
   does **Kin'emon**, one of the Nine Red Scabbards at 927 / 932
   ([Episode 927](https://onepiece.fandom.com/index.php?oldid=2053934)).
 
