@@ -19,8 +19,8 @@ export const WHOLE_CAKE_GROUPS: Record<
       revealedAtChapter: 584,
       name: { it: 'Regno di Goa', en: 'Goa Kingdom' },
       summary: {
-        it: 'Un regno dell’East Blue, con una discarica fuori dalle mura. Ace, Sabo e Rufy crescono lì intorno.',
-        en: 'A kingdom of the East Blue, with a rubbish tip outside its walls. Ace, Sabo and Luffy grow up around it.',
+        it: 'Un regno dell’East Blue, con una discarica fuori dalle mura. Ace e Rufy crescono lì intorno.',
+        en: 'A kingdom of the East Blue, with a rubbish tip outside its walls. Ace and Luffy grow up around it.',
       },
       visual: { art: 'goa-kingdom', tint: 'green' },
     },
@@ -46,6 +46,7 @@ export const WHOLE_CAKE_GROUPS: Record<
       revealedAtEpisode: 754,
       revealedAtChapter: 805,
       name: { it: 'Guardiani', en: 'Guardians' },
+      commonWord: true,
       summary: {
         it: 'Visoni che fanno la guardia alla Foresta della Balena, a Zo. Attaccano chiunque ci entri.',
         en: 'Minks who guard the Whale Forest on Zou. They attack anyone who enters it.',
@@ -74,8 +75,8 @@ export const WHOLE_CAKE_GROUPS: Record<
       revealedAtChapter: 812,
       name: { it: 'Famiglia Charlotte', en: 'Charlotte family' },
       summary: {
-        it: 'La famiglia di Pudding, promessa sposa di Sanji. L’invito alle nozze arriva da Big Mom.',
-        en: 'The family of Pudding, who is promised to Sanji. The invitation to the wedding comes from Big Mom.',
+        it: 'La famiglia della sposa promessa a Sanji. L’invito alle nozze arriva da Big Mom.',
+        en: 'The family of the bride promised to Sanji. The invitation to the wedding comes from Big Mom.',
       },
       visual: { art: 'charlotte-family', tint: 'pink' },
     },

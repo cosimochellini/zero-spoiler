@@ -421,17 +421,6 @@ const AFFILIATIONS: Record<string, Step[]> = {
       'sun-pirates',
     ],
   ],
-  'praline': [
-    [
-      790,
-      830,
-      [
-        'Pirati del Sole, moglie di Aladin; figlia di Big Mom',
-        'Sun Pirates, Aladine’s wife; Big Mom’s daughter',
-      ],
-      'sun-pirates',
-    ],
-  ],
   'jinbe': [
     [430, 528, ['Flotta dei Sette', 'Seven Warlords of the Sea'], 'warlords'],
     [466, 557, ['Ex membro della Flotta dei Sette', 'Former Warlord']],

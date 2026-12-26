@@ -33,6 +33,7 @@ import { SUMMIT_WAR_FACTIONS } from '~/test/summitWarFactions'
 import { THRILLER_BARK_FACTIONS } from '~/test/thrillerBarkFactions'
 import { WANO_FACTIONS } from '~/test/wanoFactions'
 import { WATER_SEVEN_FACTIONS } from '~/test/waterSevenFactions'
+import { WHOLE_CAKE_FACTIONS } from '~/test/wholeCakeFactions'
 
 import { factionIndex } from './factions.server'
 import { drawingsFor } from './pages.server'
@@ -82,7 +83,7 @@ const FIRST_GATES: FactionGate[] = [
   ['knights-of-god', 1117, 1083],
 ]
 
-/** What each saga's characters add, in a table of its own (#2009 to #2019). */
+/** What each saga's characters add, in a table of its own (#2009 to #2019, #2420). */
 const SAGAS: SagaFactionPins[] = [
   EAST_BLUE_FACTIONS,
   ALABASTA_FACTIONS,
@@ -95,6 +96,7 @@ const SAGAS: SagaFactionPins[] = [
   WANO_FACTIONS,
   EGGHEAD_FACTIONS,
   ELBAF_FACTIONS,
+  WHOLE_CAKE_FACTIONS,
 ]
 
 const GATES = [...FIRST_GATES, ...SAGAS.flatMap(({ gates }) => gates)]
@@ -302,7 +304,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['charlotte-daifuku', [826], [864]],
     ['charlotte-oven', [827], [864]],
     ['streusen', [830], [867]],
-    ['amande', [849], [877]],
+    ['amande', [809], [845]],
   ],
   'punk-hazard-laboratory': [
     ['caesar-clown', [588, 623], [663, 697]],

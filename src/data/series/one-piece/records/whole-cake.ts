@@ -1132,13 +1132,10 @@ export const wholeCake: OnePieceSaga = {
       relationships: wholeCakeRelationships.wanda,
       chronicle: wholeCakeChronicles.wanda,
       // Not a musketeer role: she is first shown as a musketeer at 758.
-      role: {
-        it: 'Mink del Ducato di Mokomo',
-        en: 'Mink of the Mokomo Dukedom',
-      },
+      role: { it: 'Mink di Zo', en: 'Mink of Zou' },
       log: {
-        it: 'Indica agli sbarcati la strada per la Foresta del Fianco Destro e corre via in sella a Warney. Quando i Guardiani attaccano Rufy, che è entrato nella loro foresta, le ferma: il loro compito è cacciare gli invasori, e lei promette di portarlo fuori. Dice che il paese si chiama Ducato di Mokomo e che è stato distrutto, poi offre a Rufy un passaggio sulla sua cavalcatura.',
-        en: 'She tells the new arrivals the way to the Rightflank Forest and rides off on Warney. When the Guardians attack Luffy for entering their forest, she stops them: their job is to throw invaders out, and she promises to take him away. She says the country is the Mokomo Dukedom and that it has been laid waste, then offers Luffy a ride on her mount.',
+        it: 'Indica agli sbarcati la strada per la Foresta del Fianco Destro e corre via in sella a Warney. Quando i Guardiani attaccano Rufy, che è entrato nella loro foresta, le ferma: il loro compito è cacciare gli invasori, e lei promette di portarlo fuori. Dice che il paese è stato distrutto, poi offre a Rufy un passaggio sulla sua cavalcatura.',
+        en: 'She tells the new arrivals the way to the Rightflank Forest and rides off on Warney. When the Guardians attack Luffy for entering their forest, she stops them: their job is to throw invaders out, and she promises to take him away. She says that the country has been laid waste, then offers Luffy a ride on her mount.',
       },
       // Seen unnamed at 753, named at 754; she is first shown as one of the
       // duke's musketeers at 758.
@@ -1805,6 +1802,7 @@ export const wholeCake: OnePieceSaga = {
       epithet: [
         {
           episode: 830,
+          chapter: 860,
           value: {
             it: 'Regina dei quartieri del divertimento',
             en: 'Queen of the Pleasure District',
@@ -1829,6 +1827,7 @@ export const wholeCake: OnePieceSaga = {
           episode: 830,
           chapter: 860,
           source: 'chapter',
+          factions: ['independent'],
           value: {
             it: 'Quotidiano dell’economia, presidente',
             en: 'World Economy News Paper, president',
@@ -2058,8 +2057,8 @@ export const wholeCake: OnePieceSaga = {
           chapter: 834,
           factions: ['fire-tank-pirates', 'charlotte-family'],
           value: {
-            it: 'Pirati Firetank, moglie di Bege; famiglia Charlotte',
-            en: 'Fire Tank Pirates, Bege’s wife; Charlotte family',
+            it: 'Pirati Firetank, moglie di Bege; figlia di Big Mom, famiglia Charlotte',
+            en: 'Fire Tank Pirates, Bege’s wife; Big Mom’s daughter, Charlotte family',
           },
         },
         // She counts Big Mom as her mother no more, in both media.
@@ -2068,8 +2067,8 @@ export const wholeCake: OnePieceSaga = {
           chapter: 858,
           factions: ['fire-tank-pirates'],
           value: {
-            it: 'Pirati Firetank, moglie di Bege; un tempo della famiglia Charlotte',
-            en: 'Fire Tank Pirates, Bege’s wife; once of the Charlotte family',
+            it: 'Pirati Firetank, moglie di Bege; figlia di Big Mom, un tempo della famiglia Charlotte',
+            en: 'Fire Tank Pirates, Bege’s wife; Big Mom’s daughter, once of the Charlotte family',
           },
         },
       ],

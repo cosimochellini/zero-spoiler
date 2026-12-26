@@ -957,24 +957,6 @@ const TIMELINES: [id: string, field: Field, stages: Stage[]][] = [
       ],
     ],
   ],
-  ['vito', 'affiliation', [[785, 830, 'Pirati Firetank', 'Fire Tank Pirates']]],
-  [
-    'gotti',
-    'affiliation',
-    [[783, 825, 'Pirati Firetank', 'Fire Tank Pirates']],
-  ],
-  [
-    'charlotte-chiffon',
-    'affiliation',
-    [
-      [
-        795,
-        834,
-        'Pirati Firetank, moglie di Bege; figlia di Big Mom',
-        'Fire Tank Pirates, Bege’s wife; Big Mom’s daughter',
-      ],
-    ],
-  ],
   [
     'momonga',
     'affiliation',

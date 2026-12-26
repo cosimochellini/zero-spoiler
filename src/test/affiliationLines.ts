@@ -188,3 +188,42 @@ export function pageText(id: string, unit: FactionUnit, count: number): string {
     ]),
   )
 }
+
+/**
+ * What nobody's page may hint at one step below its scene: facts, summary,
+ * log, stories and relationship cards, in both languages. Someone's page must
+ * say it at the gate, or the words are the wrong ones.
+ */
+export interface Untold {
+  chapter: number
+  /** Null where the manga alone tells it. */
+  episode: null | number
+  /** Whose pages are read. */
+  on: string[]
+  said: RegExp
+  what: string
+}
+
+export type UntoldCase = Pick<Untold, 'on' | 'said' | 'what'> & {
+  gate: number
+  unit: FactionUnit
+}
+
+/** Each untold matter, once in each medium that tells it. */
+export function untoldCases(untold: Untold[]): UntoldCase[] {
+  return untold.flatMap(({ chapter, episode, ...row }) => [
+    ...(episode === null ?
+      []
+    : [{ ...row, gate: episode, unit: 'episode' as const }]),
+    { ...row, gate: chapter, unit: 'chapter' as const },
+  ])
+}
+
+/** Whose page says it at a bookmark. */
+export function whoSays(
+  { on, said }: Pick<Untold, 'on' | 'said'>,
+  unit: FactionUnit,
+  count: number,
+): string[] {
+  return on.filter((id) => said.test(pageText(id, unit, count)))
+}

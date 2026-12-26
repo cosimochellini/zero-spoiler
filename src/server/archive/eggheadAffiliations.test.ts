@@ -99,24 +99,6 @@ const TIMELINES: LineTimeline[] = [
     ],
   ],
   [
-    'vinsmoke-judge',
-    'affiliation',
-    [
-      [
-        793,
-        837,
-        'Regno di Germa, re; Germa 66, comandante',
-        'Germa Kingdom, king; Germa 66, commander',
-      ],
-      [
-        null,
-        1078,
-        'Regno di Germa, re; Germa 66, comandante; NEO MADS, fondatore',
-        'Germa Kingdom, king; Germa 66, commander; NEO MADS, founder',
-      ],
-    ],
-  ],
-  [
     'vegapunk',
     'affiliation',
     [
