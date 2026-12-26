@@ -2452,6 +2452,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2126737",
       "contentSha256": "c18b9c555d77528f16ae4dd4c1b0d7e5ba7814c941272ca98b4bb9b059334cfe"
     },
+    "en-Chapter_1169.json": {
+      "locale": "en",
+      "title": "Chapter 1169",
+      "revision": 2110668,
+      "revisionDate": "2026-04-05T17:20:32Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_1169",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2110668",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2110668",
+      "contentSha256": "e013ffc3a6e7f6c48e893ee5da9c686ab24c0c5e6069e1b526b26e3ca3cba714"
+    },
     "en-Chapter_117.json": {
       "locale": "en",
       "title": "Chapter 117",
@@ -2461,6 +2471,36 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2034036",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2034036",
       "contentSha256": "25d41085f88f9a82456a7a84c68dd64b4e7764fe5d244bc3ec888c9e4eaf55ce"
+    },
+    "en-Chapter_1170.json": {
+      "locale": "en",
+      "title": "Chapter 1170",
+      "revision": 2105185,
+      "revisionDate": "2026-03-04T22:31:20Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_1170",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2105185",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2105185",
+      "contentSha256": "45b248e08c6d0d2c459f542301b979182146dcbd2c5b40d0888e944a29f423d2"
+    },
+    "en-Chapter_1171.json": {
+      "locale": "en",
+      "title": "Chapter 1171",
+      "revision": 2110672,
+      "revisionDate": "2026-04-05T17:23:34Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_1171",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2110672",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2110672",
+      "contentSha256": "7df9d34eefe4256077c98f87361b4f046b4897a184bfe286fe54495e6fbb2490"
+    },
+    "en-Chapter_1172.json": {
+      "locale": "en",
+      "title": "Chapter 1172",
+      "revision": 2130577,
+      "revisionDate": "2026-08-24T20:42:35Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_1172",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2130577",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2130577",
+      "contentSha256": "ad38e38e51f6db16575b70c8dfef10e8b8a05f316d502784daf687607b8a54d7"
     },
     "en-Chapter_118.json": {
       "locale": "en",
@@ -18322,6 +18362,16 @@
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2134209",
       "contentSha256": "d5501a4504599b5fead36904ee89dd18c5da5b664c9032c857ee74b4e5c5d3cc"
     },
+    "en-Loki-2140416.json": {
+      "locale": "en",
+      "title": "Loki",
+      "revision": 2140416,
+      "revisionDate": "2026-12-08T15:21:17Z",
+      "url": "https://onepiece.fandom.com/wiki/Loki",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2140416",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2140416",
+      "contentSha256": "a0bff3e75002bfd8626226ef1b31dde4a4f07ca879c27c7d544223a23b2ebb6c"
+    },
     "en-Lola_(Zombie).json": {
       "locale": "en",
       "title": "Lola (Zombie)",
@@ -19031,6 +19081,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2004947",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2004947",
       "contentSha256": "d2ec993e36c6a8804bf5bc5471eca092c21ad3d79ff0cb9a5311bd467a896b14"
+    },
+    "en-Oni_Child_Yamato's_Golden_Harvest_Surrogate_Pilgrimage.json": {
+      "locale": "en",
+      "title": "Oni Child Yamato's Golden Harvest Surrogate Pilgrimage",
+      "revision": 2141875,
+      "revisionDate": "2026-12-20T16:08:32Z",
+      "url": "https://onepiece.fandom.com/wiki/Oni_Child_Yamato's_Golden_Harvest_Surrogate_Pilgrimage",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2141875",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2141875",
+      "contentSha256": "d0e9096d1da182d568eb7c030bd7067680cc4d2df1990ccd7b4b17136402dce6"
     },
     "en-Onimaru.json": {
       "locale": "en",

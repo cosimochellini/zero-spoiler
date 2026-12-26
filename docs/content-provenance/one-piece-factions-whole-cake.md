@@ -319,6 +319,9 @@ Sanji, Lola, Amande in the family, Big Mom at the house, Stussy in Cipher Pol 0,
 Sheepshead and, in chapters, Wanda and the three Emperors join after their own
 record opens, so no tile covers them there.
 
+The Charlotte family's page counts sixteen at 763 / 812, and keeps the count
+([decided](#settled-before-the-pages-open-2008)).
+
 ## Left out
 
 - **Germa Kingdom, Totto Land**: above; everyone here would be in the second.
@@ -343,9 +346,10 @@ record opens, so no tile covers them there.
   ([Chapter 849](https://onepiece.fandom.com/index.php?oldid=1947667),
   [Nox Pirates](https://onepiece.fandom.com/index.php?oldid=2092641)).
 - **MADS** in the cover stories of chapters 1068 to 1076, left out by #2018.
-- **The count of covered tiles** on the Charlotte family's page tells a reader
-  at 763 / 812 that sixteen people are coming; "eighty-five children" is told
-  later. It stays: a rule for the page and not a tag, to look at when it opens.
+- **The count of covered entries** on the Charlotte family's page tells a reader
+  at 763 / 812 that sixteen are to come; "eighty-five children" is told later.
+  Decided: it stays. The site prints thresholds and counts under fog on every
+  page, and they name nobody.
 - **The Beasts and Big Mom Pirates** after their fall:
   [settled](one-piece-factions.md#lists-that-misled-settled-2008).
 - **Umit, Giberson, Drug Peclo, Galette, Snack, Moscato**, left out: no records.

@@ -7,11 +7,16 @@ import {
   lineCases,
   type LineTimeline,
   type Turned,
+  type TurnedCase,
   turnedCases,
 } from '~/test/affiliationLines'
+import { recordIn } from '~/test/gates'
+import { loadedSeries } from '~/test/series'
+
+const { archive } = loadedSeries('one-piece')
 
 /**
- * The ties #2008 closes, whole and in both languages: the lines of the alliance
+ * The ties #2008 and #2461 close, whole and in both languages: the lines of the alliance
  * of Wano and of Doflamingo's crew that no saga's own test holds, each from the
  * step before the first it changes, and the relationship cards that turn with
  * a tie.
@@ -824,18 +829,359 @@ const CARDS: Turned[] = [
       'Ex capitano. Izo è rimasto sulla nave di Barbabianca quando Oden si è unito a Roger.',
     ],
   ],
+  [
+    'page-one',
+    'x-drake',
+    1001,
+    990,
+    [
+      'Fellow officer. Page One accompanies Drake to punish the soba seller who opposed their crew.',
+      'Compagno ufficiale. Page One accompagna Drake per punire il venditore di soba che si è opposto alla ciurma.',
+    ],
+    [
+      'Former fellow officer. Page One accompanied Drake to punish the soba seller who had opposed their crew.',
+      'Ex compagno ufficiale. Page One ha accompagnato Drake per punire il venditore di soba che si era opposto alla ciurma.',
+    ],
+  ],
+  [
+    'kaido',
+    'donquixote-doflamingo',
+    739,
+    795,
+    [],
+    [
+      'Former supplier. Kaido relied on Doflamingo for the artificial fruits used to strengthen his army.',
+      'Ex fornitore. Kaido si affidava a Do Flamingo per i frutti artificiali con cui rafforzava il proprio esercito.',
+    ],
+  ],
+  [
+    'donquixote-doflamingo',
+    'kaido',
+    760,
+    810,
+    [],
+    [
+      'Former business partner. Doflamingo supplied Kaido with SMILE fruits until his capture cut off that supply.',
+      'Ex socio in affari. Do Flamingo ha fornito a Kaido i frutti SMILE finché la sua cattura non ha interrotto le forniture.',
+    ],
+  ],
+  [
+    'caesar-clown',
+    'donquixote-doflamingo',
+    735,
+    792,
+    [
+      'Employer. Caesar runs his research under Doflamingo’s protection.',
+      'Datore di lavoro. Caesar svolge le sue ricerche sotto la protezione di Do Flamingo.',
+    ],
+    [
+      'Former employer. Caesar ran his research under Doflamingo’s protection.',
+      'Ex datore di lavoro. Caesar svolgeva le sue ricerche sotto la protezione di Do Flamingo.',
+    ],
+  ],
+  [
+    'issho',
+    'donquixote-doflamingo',
+    735,
+    792,
+    [
+      'Warlord he distrusts. Issho cooperates with Doflamingo while prioritising the safety of Dressrosa’s people.',
+      'Membro della Flotta dei Sette di cui diffida. Issho collabora con Do Flamingo dando la precedenza alla sicurezza degli abitanti di Dressrosa.',
+    ],
+    [
+      'Warlord he distrusted. Issho cooperated with Doflamingo while prioritising the safety of Dressrosa’s people.',
+      'Membro della Flotta dei Sette di cui diffidava. Issho ha collaborato con Do Flamingo dando la precedenza alla sicurezza degli abitanti di Dressrosa.',
+    ],
+  ],
+  [
+    'vergo',
+    'donquixote-doflamingo',
+    624,
+    698,
+    [
+      'Captain. Vergo infiltrates the Marines while secretly serving Doflamingo.',
+      'Capitano. Vergo si infiltra nella Marina mentre serve in segreto Do Flamingo.',
+    ],
+    [
+      'Captain he served. Vergo infiltrated the Marines while secretly serving Doflamingo.',
+      'Capitano che serviva. Vergo si era infiltrato nella Marina mentre serviva in segreto Do Flamingo.',
+    ],
+  ],
+  [
+    'vergo',
+    'caesar-clown',
+    624,
+    698,
+    [
+      'Accomplice. Vergo helps Caesar conceal the kidnapping of children.',
+      'Complice. Vergo aiuta Caesar a nascondere i rapimenti dei bambini.',
+    ],
+    [
+      'Accomplice. Vergo helped Caesar conceal the kidnapping of children.',
+      'Complice. Vergo ha aiutato Caesar a nascondere i rapimenti dei bambini.',
+    ],
+  ],
+  [
+    'donquixote-doflamingo',
+    'vergo',
+    624,
+    698,
+    [
+      'Infiltrator. Vergo serves Doflamingo while hiding his allegiance inside the Marines.',
+      'Infiltrato. Vergo serve Do Flamingo nascondendo la propria lealtà all’interno della Marina.',
+    ],
+    [
+      'Former infiltrator. Vergo served Doflamingo while hiding his allegiance inside the Marines.',
+      'Ex infiltrato. Vergo serviva Do Flamingo nascondendo la propria lealtà all’interno della Marina.',
+    ],
+  ],
+  [
+    'satori',
+    'enel',
+    193,
+    300,
+    [
+      'Ruler he serves. Satori serves Enel and fights the intruders on Upper Yard.',
+      'Governante che serve. Satori serve Ener e combatte gli intrusi a Upper Yard.',
+    ],
+    [
+      'Ruler he served. Satori served Enel and fought the intruders on Upper Yard.',
+      'Governante che serviva. Satori serviva Ener e ha combattuto gli intrusi a Upper Yard.',
+    ],
+  ],
+  [
+    'shura',
+    'enel',
+    193,
+    300,
+    [
+      'Ruler he serves. Shura serves Enel and fights the intruders on Upper Yard.',
+      'Governante che serve. Shura serve Ener e combatte gli intrusi a Upper Yard.',
+    ],
+    [
+      'Ruler he served. Shura served Enel and fought the intruders on Upper Yard.',
+      'Governante che serviva. Shura serviva Ener e ha combattuto gli intrusi a Upper Yard.',
+    ],
+  ],
+  [
+    'ohm',
+    'enel',
+    193,
+    300,
+    [
+      'Ruler he serves. Ohm serves Enel and fights the intruders on Upper Yard.',
+      'Governante che serve. Ohm serve Ener e combatte gli intrusi a Upper Yard.',
+    ],
+    [
+      'Ruler he served. Ohm served Enel and fought the intruders on Upper Yard.',
+      'Governante che serviva. Ohm serviva Ener e ha combattuto gli intrusi a Upper Yard.',
+    ],
+  ],
+  [
+    'yama',
+    'enel',
+    193,
+    300,
+    [
+      'Ruler he serves. Yama serves Enel and fights the intruders on Upper Yard.',
+      'Governante che serve. Yama serve Ener e combatte gli intrusi a Upper Yard.',
+    ],
+    [
+      'Ruler he served. Yama served Enel and fought the intruders on Upper Yard.',
+      'Governante che serviva. Yama serviva Ener e ha combattuto gli intrusi a Upper Yard.',
+    ],
+  ],
+  [
+    'gan-fall',
+    'enel',
+    193,
+    299,
+    [
+      'Usurper. Enel overthrew Gan Fall and took control of Skypiea. Gan Fall opposes his rule.',
+      'Usurpatore. Ener ha spodestato Gan Foll e si è impadronito di Skypiea. Gan Foll si oppone al suo dominio.',
+    ],
+    [
+      'Usurper. Enel overthrew Gan Fall and took control of Skypiea. Gan Fall opposed his rule.',
+      'Usurpatore. Ener ha spodestato Gan Foll e si è impadronito di Skypiea. Gan Foll si opponeva al suo dominio.',
+    ],
+  ],
+  [
+    'enel',
+    'gan-fall',
+    193,
+    299,
+    [
+      'Deposed ruler. Enel took Gan Fall’s position and rules Skypiea in his place.',
+      'Governante spodestato. Ener ha preso il posto di Gan Foll e governa Skypiea al suo posto.',
+    ],
+    [
+      'Deposed ruler. Enel took Gan Fall’s position and ruled Skypiea in his place.',
+      'Governante spodestato. Ener ha preso il posto di Gan Foll e ha governato Skypiea al suo posto.',
+    ],
+  ],
+  [
+    'chess',
+    'wapol',
+    89,
+    151,
+    [
+      'Ruler he serves. Chess follows Wapol and fights to restore his rule over Drum.',
+      'Sovrano che serve. Scacco segue Wapol e combatte per riportarlo sul trono di Drum.',
+    ],
+    [
+      'Ruler he served. Chess followed Wapol and fought to restore his rule over Drum.',
+      'Sovrano che serviva. Scacco seguiva Wapol e ha combattuto per riportarlo sul trono di Drum.',
+    ],
+  ],
+  [
+    'kuromarimo',
+    'wapol',
+    89,
+    151,
+    [
+      'Ruler he serves. Kuromarimo follows Wapol and fights to restore his rule over Drum.',
+      'Sovrano che serve. Kuromarino segue Wapol e combatte per riportarlo sul trono di Drum.',
+    ],
+    [
+      'Ruler he served. Kuromarimo followed Wapol and fought to restore his rule over Drum.',
+      'Sovrano che serviva. Kuromarino seguiva Wapol e ha combattuto per riportarlo sul trono di Drum.',
+    ],
+  ],
+  [
+    'caesar-clown',
+    'vergo',
+    624,
+    698,
+    [
+      'Accomplice. Caesar entrusts Law’s heart to Vergo to keep him under control.',
+      'Complice. Caesar affida a Vergo il cuore di Law per tenerlo sotto controllo.',
+    ],
+    [
+      'Accomplice. Caesar entrusted Law’s heart to Vergo to keep him under control.',
+      'Complice. Caesar ha affidato a Vergo il cuore di Law per tenerlo sotto controllo.',
+    ],
+  ],
+  [
+    'wyper',
+    'enel',
+    193,
+    300,
+    [
+      'Enemy. Wyper fights to take Upper Yard back from Enel.',
+      'Nemico. Wiper combatte per strappare Upper Yard al dominio di Ener.',
+    ],
+    [
+      'Enemy. Wyper fought to take Upper Yard back from Enel.',
+      'Nemico. Wiper ha combattuto per strappare Upper Yard al dominio di Ener.',
+    ],
+  ],
+  [
+    'pell',
+    'nefertari-cobra',
+    1081,
+    1054,
+    [
+      'King he guards. Pell serves Cobra in Alabasta’s royal guard.',
+      'Re che protegge. Pell serve Cobra nella guardia reale di Alabasta.',
+    ],
+    [
+      'King he guarded. Pell served Cobra in Alabasta’s royal guard.',
+      'Re che proteggeva. Pell serviva Cobra nella guardia reale di Alabasta.',
+    ],
+  ],
+  [
+    'chaka',
+    'nefertari-cobra',
+    1081,
+    1054,
+    [
+      'King he guards. Chaka serves Cobra in Alabasta’s royal guard.',
+      'Re che protegge. Chaka serve Cobra nella guardia reale di Alabasta.',
+    ],
+    [
+      'King he guarded. Chaka served Cobra in Alabasta’s royal guard.',
+      'Re che proteggeva. Chaka serviva Cobra nella guardia reale di Alabasta.',
+    ],
+  ],
+  [
+    'nefertari-cobra',
+    'igaram',
+    1081,
+    1054,
+    [
+      'Guard captain. Igaram leads Cobra’s royal guard and protects Vivi on her mission.',
+      'Capitano della guardia. Igaram guida la guardia reale di Cobra e protegge Bibi durante la missione.',
+    ],
+    [
+      'Guard captain. Igaram led Cobra’s royal guard and protected Vivi on her mission.',
+      'Capitano della guardia. Igaram guidava la guardia reale di Cobra e ha protetto Bibi durante la missione.',
+    ],
+  ],
+  [
+    'nefertari-cobra',
+    'pell',
+    1081,
+    1054,
+    [
+      'Royal guard. Pell serves Cobra and protects the royal family.',
+      'Guardia reale. Pell serve Cobra e protegge la famiglia reale.',
+    ],
+    [
+      'Royal guard. Pell served Cobra and protected the royal family.',
+      'Guardia reale. Pell serviva Cobra e proteggeva la famiglia reale.',
+    ],
+  ],
+  [
+    'nefertari-cobra',
+    'chaka',
+    1081,
+    1054,
+    [
+      'Royal guard. Chaka serves Cobra and helps defend the palace.',
+      'Guardia reale. Chaka serve Cobra e contribuisce alla difesa del palazzo.',
+    ],
+    [
+      'Royal guard. Chaka served Cobra and helped defend the palace.',
+      'Guardia reale. Chaka serviva Cobra e ha contribuito alla difesa del palazzo.',
+    ],
+  ],
 ]
 
 /** The last bookmark of a card that turns again, or that another replaces. */
 const REPLACED: Record<string, typeof END> = {
+  'caesar-clown on donquixote-doflamingo': { episode: 827, chapter: 858 },
+  'caesar-clown on vergo': { episode: 794, chapter: 833 },
+  'nefertari-cobra on pell': { episode: 1118, chapter: 1084 },
+  'nefertari-cobra on chaka': { episode: 1118, chapter: 1084 },
   'donquixote-doflamingo on trebol': { episode: 759, chapter: 809 },
+  'donquixote-doflamingo on vergo': { episode: 723, chapter: 781 },
+  'kaido on donquixote-doflamingo': { episode: 994, chapter: 984 },
   'momonosuke on monkey-d-luffy': { episode: 1084, chapter: 1056 },
+}
+
+/** The last bookmark of a turned card. */
+function lastOf({ card, id, unit }: TurnedCase): number {
+  return (REPLACED[`${id} on ${card}`] ?? END)[unit]
+}
+
+/** Each step of the owner's cards past the turn, and the card's last bookmark. */
+function laterThan(turn: TurnedCase): number[] {
+  const { gate, id, unit } = turn
+  const steps = archive.dossierOf(recordIn(archive, id))?.relationships ?? []
+
+  return [
+    lastOf(turn),
+    ...steps
+      .map((step) => step[unit])
+      .filter((count) => count !== undefined)
+      .filter((count) => count > gate && count <= END[unit]),
+  ]
 }
 
 /** The first line of each is there as what the next one replaces. */
 const TURNS = lineCases(LINES).filter(({ before }) => before !== undefined)
 
-describe('the ties #2008 closes', () => {
+describe('the ties #2008 and #2461 close', () => {
   it.each(TURNS)(
     'turn $id’s $field at $unit $gate',
     ({ before, field, gate, id, text, unit, until }) => {
@@ -849,12 +1195,25 @@ describe('the ties #2008 closes', () => {
 
   it.each(turnedCases(CARDS))(
     'turn $id’s card on $card at $unit $gate',
-    ({ after, before, gate, ...turn }) => {
-      const until = (REPLACED[`${turn.id} on ${turn.card}`] ?? END)[turn.unit]
+    (turn) => {
+      const { after, before, gate, unit } = turn
+      const later = laterThan(turn)
+      const kept = later.filter((step) => step <= lastOf(turn))
 
       expect(cardOn(turn, gate - 1)).toStrictEqual(before)
       expect(cardOn(turn, gate)).toStrictEqual(after)
-      expect(cardOn(turn, until)).toStrictEqual(after)
+      for (const count of kept) {
+        expect(cardOn(turn, count), `${unit} ${String(count)}`).toStrictEqual(
+          after,
+        )
+      }
+      // Past its last bookmark another card may stand, never the old one.
+      for (const count of later) {
+        expect(
+          cardOn(turn, count).filter((text) => before.includes(text)),
+          `${unit} ${String(count)}`,
+        ).toStrictEqual([])
+      }
     },
   )
 })

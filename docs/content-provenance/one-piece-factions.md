@@ -18,7 +18,7 @@ were every group of `src/i18n/dictionaries/one-piece/factions.ts` but
 `independent`. Read through the English One Piece MediaWiki API at the revisions
 linked below, on 2026-12-25. No manga page, anime frame, subtitle or transcript
 was viewed: a synopsis says what is told in a scene, seldom the exact words. The
-pages open in #2008.
+pages opened with #2008.
 
 ## Decisions (orchestrator, 2026-12-25)
 
@@ -27,7 +27,7 @@ pages open in #2008.
   id. The arcs and the places keep theirs. The id is in no address and in no
   stored value.
 - Between two gates in doubt, the later one.
-- `features.factionPages` stays off until #2008.
+- `features.factionPages` stayed off until #2008.
 - No member tag is added here, beyond the steps under "Texts changed": missing
   members and crews are #2009 to #2019.
 - The Kozuki alliance takes the story's own name, and its gate moves back to 772
@@ -766,7 +766,7 @@ of the faction that opens last, and never counted on the other:
 | Character            | Opens     | Covered on            | Shown under fog       | Never counted on          |
 | -------------------- | --------- | --------------------- | --------------------- | ------------------------- |
 | Crocodile            | 92 / 155  | Baroque Works         | 64–91 / 107–154       | Warlords                  |
-| Donquixote Rosinante | 704 / 768 | Donquixote Pirates    | 618–703 / 692–767     | Marines                   |
+| Donquixote Rosinante | 704 / 768 | Donquixote Pirates    | 618–691 / 692–754     | Marines                   |
 | Charlotte Linlin     | 786 / 831 | Charlotte family      | 763–785 / 812–830     | Emperors, Big Mom Pirates |
 | Gecko Moria          | 349 / 455 | Thriller Bark Pirates | never, same threshold | Warlords                  |
 | Boa Hancock          | 410 / 516 | Kuja Pirates          | never, same threshold | Warlords                  |
@@ -776,6 +776,11 @@ A tile prints a threshold and no name, so it says only that some member's record
 opens there. Crocodile's does not say that he is the head, or a Warlord: the
 ranks page prints a seat of an unmet holder with no threshold and no handle, and
 the Warlords' page does not count him. None of the three gives anyone away.
+
+A page with only one left under fog prints neither the count nor the threshold,
+whoever else is listed (#2008): under a faction's name it would date the next
+member, as Robin's on the Straw Hats' page. So Rosinante's stops at 692 / 755,
+when he is the last, and every range in the sagas' tables stops there too.
 
 ### Lists that misled, settled (#2008)
 

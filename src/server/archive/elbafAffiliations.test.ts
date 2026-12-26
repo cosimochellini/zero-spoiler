@@ -704,7 +704,7 @@ const SUMMARIES = [
   ],
   [
     'blade',
-    'L’insegnante di matematica della Scuola del Tricheco, il gigante che corre in sala professori ad avvertire che un serpente del Mondo Sotterraneo è arrivato alla scuola.',
+    'L’insegnante di matematica della Scuola del Tricheco, il gigante che corre in sala professori ad avvertire che un serpente degli Inferi è arrivato alla scuola.',
     'The Walrus School’s maths teacher, the giant who runs into the staff room to warn that a serpent from the Underworld has reached the school.',
   ],
 ] as const
@@ -743,7 +743,7 @@ const LOGS = [
   ],
   [
     'blade',
-    'Insegna matematica alla Scuola del Tricheco, insieme agli altri insegnanti che la ciurma conosce tra i rami dell’albero. È lui a dare l’allarme in sala professori: un serpente gigante, che dovrebbe vivere nel Mondo Sotterraneo, sta distruggendo la scuola. I colleghi si chiedono chi proteggerà i bambini mentre si chiamano i capi.',
+    'Insegna matematica alla Scuola del Tricheco, insieme agli altri insegnanti che la ciurma conosce tra i rami dell’albero. È lui a dare l’allarme in sala professori: un serpente gigante, che dovrebbe vivere negli Inferi, sta distruggendo la scuola. I colleghi si chiedono chi proteggerà i bambini mentre si chiamano i capi.',
     'He teaches maths at the Walrus School, alongside the other teachers the crew meets among the tree’s branches. He is the one who raises the alarm in the staff room: a giant serpent that should live in the Underworld is tearing the school apart. His colleagues ask who will protect the children while the chiefs are called.',
   ],
 ] as const
@@ -757,6 +757,15 @@ const CORRECTED = [
   ['scopper-gaban', 'il Braccio Sinistro del Re dei Pirati', 'Mano Sinistra'],
   ['scopper-gaban', 'il Divora Montagne', 'Mangiamontagne'],
   ['jaygarcia-saturn', 'nominano Harald Devota Lama Divina', 'Lama Devota'],
+  // Elbaph's layers, by the Italian anime titles' word and the Italian wiki's.
+  ['sun-world', 'sotto il quale si aprono gli Inferi.', 'Mondo Sotterraneo'],
+  ['sun-world', 'Sotto ci sono gli Inferi, bui e freddi.', 'Mondo Sotterraneo'],
+  ['sun-world', 'sopra c’è il Regno del Paradiso.', 'Mondo del Cielo'],
+  ['gunko', 'un lupo degli Inferi.', 'Mondo Sotterraneo'],
+  ['blade', 'dovrebbe vivere negli Inferi,', 'Mondo Sotterraneo'],
+  ['kiba', 'si dice venga dagli Inferi,', 'Mondo Sotterraneo'],
+  ['loki', 'Negli Inferi [[monkey-d-luffy|Rufy]]', 'Mondo Sotterraneo'],
+  ['nico-robin', 'lasciata cadere negli Inferi.', 'Mondo Sotterraneo'],
 ] as const
 
 /** Words neither language of a text may use again. */
@@ -959,9 +968,12 @@ describe('the affiliations and roles of the characters Elbaph’s groups touch',
     expect(correctionIn(textsOf(id), said, gone)).toStrictEqual(CORRECT)
   })
 
-  it('call the school, the Blade and Gaban by the Italian names alone', () => {
-    expect(JSON.stringify(archive)).not.toMatch(
-      /Scuola Walrus|Lam[ae] Devot|Mangiamontagne|Mano Sinistra del Re|Pirati Guerrieri Giganti/iu,
+  it('call the school, the Blade, Gaban and the layers by the Italian names alone', () => {
+    // The archive files a place's texts behind a lookup, so they are added.
+    const places = archive.places.map((place) => archive.placeDossierOf(place))
+
+    expect(JSON.stringify([archive, places])).not.toMatch(
+      /Scuola Walrus|Lam[ae] Devot|Mangiamontagne|Mano Sinistra del Re|Pirati Guerrieri Giganti|Mondo Sotterraneo|Mondo del Cielo/iu,
     )
   })
 

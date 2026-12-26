@@ -4,12 +4,14 @@ import { describe, expect, it } from 'vitest'
 
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
+import { ONE_PIECE_SERIES } from '~/lib/progress/series'
 import { factionBands, factionPage } from '~/server/archive/factions.server'
 import { readerFor } from '~/server/archive/reader.server'
 import { FACTION_ARCHIVE, FAMILY, TROUPE } from '~/test/factions'
+import { character, coveredRecord } from '~/test/fixtures'
 import { ep, renderUnderSeries } from '~/test/providers'
 
-import { FactionBands } from './-$id.bands'
+import { FactionBands, type FactionBandsProps } from './-$id.bands'
 import { FactionStage } from './-$id.stage'
 
 /** A faction's page (#2005) drawn from the fixture, which shows every band. */
@@ -99,12 +101,55 @@ describe('a faction’s page', () => {
     },
   )
 
+  it.each([
+    { locale: 'en', nobody: 'No members to show at this point of the story.' },
+    {
+      locale: 'it',
+      nobody: 'Nessun membro da mostrare a questo punto della storia.',
+    },
+  ] as const)(
+    'says nobody is listed on One Piece’s page, to a bookmark alone ($locale)',
+    async ({ locale, nobody }) => {
+      const isSaid = async (
+        bands: Partial<FactionBandsProps['bands']>,
+        bookmark: Bookmark = ep(300),
+      ): Promise<boolean> => {
+        const { unmount } = await renderUnderSeries(
+          <FactionBands
+            bands={{ covered: [], current: [], former: [], ...bands }}
+            id="five-elders"
+          />,
+          {
+            bookmark,
+            locale,
+            path: `/one-piece/${locale}/factions/five-elders`,
+            series: ONE_PIECE_SERIES,
+          },
+        )
+        const said = screen.queryByText(nobody) !== null
+        unmount()
+        return said
+      }
+
+      await expect(isSaid({})).resolves.toBe(true)
+      // With no bookmark the banner is enough.
+      await expect(isSaid({}, null)).resolves.toBe(false)
+      await expect(isSaid({ current: [character()] })).resolves.toBe(false)
+      await expect(isSaid({ former: [character()] })).resolves.toBe(false)
+      await expect(
+        isSaid({ covered: [coveredRecord(), coveredRecord()] }),
+      ).resolves.toBe(false)
+    },
+  )
+
   it('draws no band, no heading and no fog for a faction with no member', async () => {
     await draw(FAMILY.id, 40)
 
     expect(headings()).toStrictEqual(['Zoldyck family'])
     expect(screen.queryByRole('link')).not.toBeInTheDocument()
     expect(screen.queryByText(/later in the story/u)).not.toBeInTheDocument()
+    // The line that says so is One Piece's alone (#2008).
+    expect(screen.queryByText(/No members/u)).not.toBeInTheDocument()
   })
 
   it.each(LOCALES)(

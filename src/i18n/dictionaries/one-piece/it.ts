@@ -38,6 +38,7 @@ export const onePieceIt: SeriesWords<'one-piece'> = {
   'faction.notFoundTitle': 'Fazione non trovata',
   'faction.notFoundBody':
     'A questo indirizzo non c’è nessuna fazione. Le trovi tutte nella pagina Fazioni.',
+  'faction.nobody': 'Nessun membro da mostrare a questo punto della storia.',
   'ranks.faction': 'Chi ricopre le sue cariche',
   // The arcs' index and an arc's own page (#1997), in the series' words.
   'arcs.title': 'Saghe',

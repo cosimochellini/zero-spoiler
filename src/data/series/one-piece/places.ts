@@ -1006,7 +1006,7 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
       en: 'The giants’ houses in the sunlight',
     },
     log: {
-      it: 'Lo strato di mezzo di Erbaf, in alto sull’albero colossale, dove i giganti vivono alla luce del sole; sopra c’è il Mondo del Cielo. Sotto c’è il Mondo Sotterraneo, buio e freddo.',
+      it: 'Lo strato di mezzo di Erbaf, in alto sull’albero colossale, dove i giganti vivono alla luce del sole; sopra c’è il Regno del Paradiso. Sotto ci sono gli Inferi, bui e freddi.',
       en: 'The middle layer of Elbaph, high up the colossal tree, where the giants live in the sunlight, with the Heaven World above. Below lies the Underworld, dark and cold.',
     },
     filedHere: [

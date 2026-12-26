@@ -859,10 +859,9 @@ Factions (#2005) are records of kind `faction`, whose id is the group's: the one
 its members' affiliation entries tag (`Affiliation.factions`) and its body of
 power has. `src/data/factions.test.ts` holds that the record's name is the
 group's label and that no tag and no body opens before it. Hunter x Hunter files
-eleven (#2020, `records/factions.ts`), five of them also bodies of power, and
-alone opens the pages (#2022); its rulings are in
-[the inventory](content-provenance/hunter-x-hunter-factions.md). One Piece files
-every group but `independent`: the first 31 (#2006), with
+eleven (#2020, `records/factions.ts`), five of them also bodies of power; its
+rulings are in [the inventory](content-provenance/hunter-x-hunter-factions.md).
+One Piece files every group but `independent`: the first 31 (#2006), with
 [an inventory](content-provenance/one-piece-factions.md) of their own, and each
 saga's in `<saga>.factions.ts`, as
 [the East Blue's](content-provenance/one-piece-factions-east-blue.md) (#2009),
@@ -883,45 +882,50 @@ saga's in `<saga>.factions.ts`, as
 (#2018), [the Elbaph saga's](content-provenance/one-piece-factions-elbaf.md)
 (#2019) and
 [the Whole Cake Island saga's](content-provenance/one-piece-factions-whole-cake.md)
-(#2420). It opens no page until #2008. Filing and opening are separate: a series
-lists `faction` in its `kinds` with its first record, and
-`features.factionPages` opens `/{series}/{locale}/factions` and
-`/{series}/{locale}/factions/{id}`, the link in the bar, the links from a
-character's facts and the sitemap entries. The index sends the open factions and
-one fog block, up to the end of the demo with no bookmark. (`features.factions`
-is something else, the fruit album's faction view.) `factionMembers`
-(`src/server/archive/factions.server.ts`) is the one reader of a faction's
-members at a bookmark. Current: the latest affiliation entry reached tags the
-group, or the character holds a seat of it by their own page's rule
-(`seatsHeldBy`: a body that has ended seats no one). Former: whoever was and no
-longer is, and the `deceased`; `presumed-dead` moves nobody, and a later status
-other than `deceased` moves the dead back. Former too: whoever an entry tells
-had already left (`Affiliation.formerFactions`), from that entry's gate on and
-through the later ones. A tag or a seat of the group makes them current again
-for as long as it lasts. Before that gate they are in no list and under no tile,
-and the fruit album does not read the field. Covered: a character not reached
-yet whose membership opens with their own record. One who joins, or is revealed,
-later is absent from every list and count until then, since a covered tile's
-threshold would tell who it is about. One whose record opens in several factions
-at once is covered in one alone (`homeOf`), since the same handle and threshold
-on two pages would tell that somebody is in both: the faction that opens last in
-the reader's medium, on a tie the first in the order of the tags. The archive
-fixes that choice, not the bookmark, so until that faction opens the character
-is on no page and in no count. With no bookmark the medium is the episode. A
-faction's page is built as an arc's: the stage, a generic page under fog whose
-"Show anyway" lifts the stage alone (`liftFaction`), and the members apart
-(`loadFactionBands`, `reads: 'band'`), drawn with no bookmark at the demo's end
-once the demo has reached the faction, else at the faction's own first
-appearance; the banner says how far (`visitor.faction`). It lists the current
-members, the former ones and one fog block, and draws no band for an empty list.
-It links the faction's section of the ranks page when that page lists it for the
-same reader (`powerPage`). The drawings past the first few of each band come
-through `loadDrawings`, except with no bookmark past the demo, where that call
-would not send the page's (#2385). A character's facts link the factions they
-belong to now that the reader has opened (`factionLinks`, the same rule): the
-affiliation line itself when it is a faction's name and nothing more, else a row
-of their own; a seat leaves out its body's name when that body is the one
-faction linked. Factions have no social pictures yet.
+(#2420). Both open the pages (#2022, #2008); Game of Thrones files no faction
+yet. Filing and opening are separate: a series lists `faction` in its `kinds`
+with its first record, and `features.factionPages` opens
+`/{series}/{locale}/factions` and `/{series}/{locale}/factions/{id}`, the link
+in the bar, the links from a character's facts and the sitemap entries. The
+index sends the open factions and one fog block, up to the end of the demo with
+no bookmark. (`features.factions` is something else, the fruit album's faction
+view.) `factionMembers` (`src/server/archive/factions.server.ts`) is the one
+reader of a faction's members at a bookmark. Current: the latest affiliation
+entry reached tags the group, or the character holds a seat of it by their own
+page's rule (`seatsHeldBy`: a body that has ended seats no one). Former: whoever
+was and no longer is, and the `deceased`; `presumed-dead` moves nobody, and a
+later status other than `deceased` moves the dead back. Former too: whoever an
+entry tells had already left (`Affiliation.formerFactions`), from that entry's
+gate on and through the later ones. A tag or a seat of the group makes them
+current again for as long as it lasts. Before that gate they are in no list and
+under no tile, and the fruit album does not read the field. Covered: a character
+not reached yet whose membership opens with their own record. One who joins, or
+is revealed, later is absent from every list and count until then, since a
+covered tile's threshold would tell who it is about. One whose record opens in
+several factions at once is covered in one alone (`homeOf`), since the same
+handle and threshold on two pages would tell that somebody is in both: the
+faction that opens last in the reader's medium, on a tie the first in the order
+of the tags. The archive fixes that choice, not the bookmark, so until that
+faction opens the character is on no page and in no count. With no bookmark the
+medium is the episode. A page sends its covered members only from two up,
+whoever else is listed (`factionBands`): a single threshold under a faction's
+name would date its next member. A faction's page is built as an arc's: the
+stage, a generic page under fog whose "Show anyway" lifts the stage alone
+(`liftFaction`), and the members apart (`loadFactionBands`, `reads: 'band'`),
+drawn with no bookmark at the demo's end once the demo has reached the faction,
+else at the faction's own first appearance; the banner says how far
+(`visitor.faction`). It lists the current members, the former ones and one fog
+block, and draws no band for an empty list. One Piece's page with nobody at all
+says so in a line to a reader with a bookmark (`faction.nobody`), the same
+whether or not a member is still to come. It links the faction's section of the
+ranks page when that page lists it for the same reader (`powerPage`). The
+drawings past the first few of each band come through `loadDrawings`, except
+with no bookmark past the demo, where that call would not send the page's
+(#2385). A character's facts link the factions they belong to now that the
+reader has opened (`factionLinks`, the same rule): the affiliation line itself
+when it is a faction's name and nothing more, else a row of their own; a seat
+leaves out its body's name when that body is the one faction linked. Factions
+have no social pictures yet.
 
 Content routes are `/<series>/<locale>/…`; `/<locale>` is the hub and hosts
 legal/privacy pages. Unknown series and locales return 404. A 404 without a
@@ -1024,14 +1028,15 @@ series. Shared dictionaries contain no series-specific prose. Series
 dictionaries stay server-side and reach only the relevant pages; Italian keys
 are typed against English. A series' copy goes to every page at every bookmark,
 so gated names do not belong in it: One Piece's faction labels live in
-`src/i18n/dictionaries/one-piece/factions.ts` and reach a page only with the
-fruit album group an open eater stands in, or, once a body of power is met and
-one of its seats is held or vacant, as that body's name on the ranks page and on
-the seat links of a character who holds one of its seats (`seatsHeldBy`). Hunter
-x Hunter's group names live in `src/i18n/dictionaries/hunter-x-hunter/groups.ts`
-and reach a page the second way, or as the name of an open faction record, on
-the faction pages and in a character's links to them. Both tables are a series'
-`groups` in the registry (`src/data/series/index.ts`), read through `groupLabel`
+`src/i18n/dictionaries/one-piece/factions.ts` and reach a page only as the name
+of an open faction record, on the faction pages and in a character's links to
+them, with the fruit album group an open eater stands in, or, once a body of
+power is met and one of its seats is held or vacant, as that body's name on the
+ranks page and on the seat links of a character who holds one of its seats
+(`seatsHeldBy`). Hunter x Hunter's group names live in
+`src/i18n/dictionaries/hunter-x-hunter/groups.ts` and reach a page the first way
+or the last. Both tables are a series' `groups` in the registry
+(`src/data/series/index.ts`), read through `groupLabel`
 (`src/server/archive/printed.server.ts`). One Piece's seas' names live in
 `src/i18n/dictionaries/one-piece/seas.ts` and reach the places page only for the
 regions its open stops open on the map ([Places map](#places-map)), and a
@@ -1302,7 +1307,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Chronicle stories         | 1924, for 353 characters                                |
 | Dated timelines           | 3007                                                    |
 | Affiliation steps         | 1203                                                    |
-| Status steps              | 943                                                     |
+| Status steps              | 947                                                     |
 | Origins that link a place | 120                                                     |
 | Later visits to places    | 14                                                      |
 

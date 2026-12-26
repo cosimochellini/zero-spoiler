@@ -222,6 +222,14 @@ const retained = {
       it: 'Caesar svolge le sue ricerche sotto la protezione di Do Flamingo.',
     },
   },
+  caesarDoffyFormer: {
+    character: 'donquixote-doflamingo',
+    type: { en: 'Former employer', it: 'Ex datore di lavoro' },
+    summary: {
+      en: 'Caesar ran his research under Doflamingo’s protection.',
+      it: 'Caesar svolgeva le sue ricerche sotto la protezione di Do Flamingo.',
+    },
+  },
   caesarLaw: {
     character: 'trafalgar-law',
     type: { en: 'Hostile guest', it: 'Ospite ostile' },
@@ -236,6 +244,14 @@ const retained = {
     summary: {
       en: 'Caesar entrusts Law’s heart to Vergo to keep him under control.',
       it: 'Caesar affida a Vergo il cuore di Law per tenerlo sotto controllo.',
+    },
+  },
+  caesarVergoFormer: {
+    character: 'vergo',
+    type: { en: 'Accomplice', it: 'Complice' },
+    summary: {
+      en: 'Caesar entrusted Law’s heart to Vergo to keep him under control.',
+      it: 'Caesar ha affidato a Vergo il cuore di Law per tenerlo sotto controllo.',
     },
   },
   caesarLuffy: {
@@ -364,12 +380,28 @@ const retained = {
       it: 'Vergo si infiltra nella Marina mentre serve in segreto Do Flamingo.',
     },
   },
+  vergoDoffyFormer: {
+    character: 'donquixote-doflamingo',
+    type: { en: 'Captain he served', it: 'Capitano che serviva' },
+    summary: {
+      en: 'Vergo infiltrated the Marines while secretly serving Doflamingo.',
+      it: 'Vergo si era infiltrato nella Marina mentre serviva in segreto Do Flamingo.',
+    },
+  },
   vergoCaesar: {
     character: 'caesar-clown',
     type: { en: 'Accomplice', it: 'Complice' },
     summary: {
       en: 'Vergo helps Caesar conceal the kidnapping of children.',
       it: 'Vergo aiuta Caesar a nascondere i rapimenti dei bambini.',
+    },
+  },
+  vergoCaesarFormer: {
+    character: 'caesar-clown',
+    type: { en: 'Accomplice', it: 'Complice' },
+    summary: {
+      en: 'Vergo helped Caesar conceal the kidnapping of children.',
+      it: 'Vergo ha aiutato Caesar a nascondere i rapimenti dei bambini.',
     },
   },
   vergoSmoker: {
@@ -576,6 +608,17 @@ const retained = {
     summary: {
       en: 'Issho cooperates with Doflamingo while prioritising the safety of Dressrosa’s people.',
       it: 'Issho collabora con Do Flamingo dando la precedenza alla sicurezza degli abitanti di Dressrosa.',
+    },
+  },
+  isshoDoffyFormer: {
+    character: 'donquixote-doflamingo',
+    type: {
+      en: 'Warlord he distrusted',
+      it: 'Membro della Flotta dei Sette di cui diffidava',
+    },
+    summary: {
+      en: 'Issho cooperated with Doflamingo while prioritising the safety of Dressrosa’s people.',
+      it: 'Issho ha collaborato con Do Flamingo dando la precedenza alla sicurezza degli abitanti di Dressrosa.',
     },
   },
   isshoRiku: {
@@ -1157,6 +1200,14 @@ const retained = {
     summary: {
       en: 'Hajrudin befriends Road as a child and later makes him his crew’s navigator.',
       it: 'Hajrudin stringe amicizia con Lord da bambino e in seguito ne fa il navigatore della propria ciurma.',
+    },
+  },
+  hajLokiFreed: {
+    character: 'loki',
+    type: { en: 'Half-brother he frees', it: 'Fratellastro che libera' },
+    summary: {
+      en: 'Once he knows how their father died, Hajrudin undoes Loki’s last cuff and asks him to fight for Elbaph with him.',
+      it: 'Quando scopre com’è morto il loro padre, Hajrudin toglie a Loki l’ultima manetta e gli chiede di combattere con lui per Erbaf.',
     },
   },
   hajLokiHostile: {
@@ -2035,12 +2086,13 @@ const retained = {
       it: 'Sengoku accoglie Rosinante da bambino e arriva a considerarlo un figlio.',
     },
   },
+  // It opens after the arrest, 735/792, so the tie is already over.
   kaidoDoffy: {
     character: 'donquixote-doflamingo',
-    type: { en: 'Supplier', it: 'Fornitore' },
+    type: { en: 'Former supplier', it: 'Ex fornitore' },
     summary: {
-      en: 'Kaido relies on Doflamingo for the artificial fruits used to strengthen his army.',
-      it: 'Kaido si affida a Do Flamingo per i frutti artificiali con cui rafforza il proprio esercito.',
+      en: 'Kaido relied on Doflamingo for the artificial fruits used to strengthen his army.',
+      it: 'Kaido si affidava a Do Flamingo per i frutti artificiali con cui rafforzava il proprio esercito.',
     },
   },
   kaidoLuffy: {
@@ -2792,13 +2844,35 @@ export const dressrosaRelationships = {
       ],
     },
     {
+      episode: 624,
+      chapter: 698,
+      value: [
+        retained.caesarLuffy,
+        retained.caesarLaw,
+        retained.caesarDoffy,
+        retained.caesarMonetVictim,
+        retained.caesarVergoFormer,
+      ],
+    },
+    {
+      episode: 735,
+      chapter: 792,
+      value: [
+        retained.caesarLuffy,
+        retained.caesarLaw,
+        retained.caesarDoffyFormer,
+        retained.caesarMonetVictim,
+        retained.caesarVergoFormer,
+      ],
+    },
+    {
       episode: 795,
       chapter: 834,
       value: [
         retained.caesarBigMom,
         retained.caesarLuffy,
         retained.caesarLaw,
-        retained.caesarDoffy,
+        retained.caesarDoffyFormer,
       ],
     },
     {
@@ -2904,14 +2978,24 @@ export const dressrosaRelationships = {
       ],
     },
     {
+      episode: 624,
+      chapter: 698,
+      value: [
+        retained.vergoDoffyFormer,
+        retained.vergoLawDefeat,
+        retained.vergoSmoker,
+        retained.vergoCaesarFormer,
+      ],
+    },
+    {
       episode: 705,
       chapter: 768,
       value: [
-        retained.vergoDoffy,
+        retained.vergoDoffyFormer,
         retained.vergoLawDefeat,
         retained.vergoRosi,
         retained.vergoSmoker,
-        retained.vergoCaesar,
+        retained.vergoCaesarFormer,
       ],
     },
   ],
@@ -3115,13 +3199,22 @@ export const dressrosaRelationships = {
       value: [retained.isshoLuffy, retained.isshoSakazuki, retained.isshoDoffy],
     },
     {
+      episode: 735,
+      chapter: 792,
+      value: [
+        retained.isshoLuffy,
+        retained.isshoSakazuki,
+        retained.isshoDoffyFormer,
+      ],
+    },
+    {
       episode: 736,
       chapter: 793,
       value: [
         retained.isshoRiku,
         retained.isshoLuffy,
         retained.isshoSakazukiDispute,
-        retained.isshoDoffy,
+        retained.isshoDoffyFormer,
       ],
     },
     {
@@ -3131,7 +3224,7 @@ export const dressrosaRelationships = {
         retained.isshoLuffyRespect,
         retained.isshoRiku,
         retained.isshoSakazukiDispute,
-        retained.isshoDoffy,
+        retained.isshoDoffyFormer,
       ],
     },
     {
@@ -3142,7 +3235,7 @@ export const dressrosaRelationships = {
         retained.isshoRiku,
         retained.isshoSakazukiDispute,
         retained.isshoAramaki,
-        retained.isshoDoffy,
+        retained.isshoDoffyFormer,
       ],
     },
   ],
@@ -3476,8 +3569,8 @@ export const dressrosaRelationships = {
     },
   ],
   // Family and Road's friendship are checked against 1160/1130 and
-  // 1167/1137, resentment updated at 1173/1143. Later reconciliation is out of
-  // the archive.
+  // 1167/1137, resentment updated at 1173/1143, and the
+  // reconciliation at chapter 1171, which no episode adapts yet.
   'hajrudin': [
     { episode: 644, chapter: 714, value: [retained.hajLuffyOpponent] },
     {
@@ -3522,6 +3615,18 @@ export const dressrosaRelationships = {
         retained.hajLuffy,
         retained.hajHarald,
         retained.hajLokiHostile,
+        retained.hajRoad,
+        retained.hajUsopp,
+      ],
+    },
+    {
+      episode: 1180,
+      chapter: 1171,
+      source: 'chapter',
+      value: [
+        retained.hajLuffy,
+        retained.hajHarald,
+        retained.hajLokiFreed,
         retained.hajRoad,
         retained.hajUsopp,
       ],

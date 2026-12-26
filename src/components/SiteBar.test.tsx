@@ -324,7 +324,7 @@ describe('SiteBar', () => {
   it.each([
     {
       series: ONE_PIECE_SERIES,
-      pages: ['Characters', 'Places', 'Arcs', 'Fruits', 'Ranks'],
+      pages: ['Characters', 'Places', 'Arcs', 'Factions', 'Fruits', 'Ranks'],
     },
     {
       series: HUNTER_X_HUNTER_SERIES,
@@ -349,13 +349,19 @@ describe('SiteBar', () => {
   )
 
   // Six pages at a five-page bar's spacing cut "HxH" off at 900px (#2022).
-  it('sets six pages closer together than five', async () => {
-    const [fiveBox, fiveLink] = await navStyles(ONE_PIECE_SERIES)
-    const [sixBox, sixLink] = await navStyles(HUNTER_X_HUNTER_SERIES)
+  it.each([ONE_PIECE_SERIES, HUNTER_X_HUNTER_SERIES])(
+    'sets six pages closer together than five ($slug)',
+    async (series) => {
+      const [fiveBox, fiveLink] = await navStyles({
+        ...series,
+        features: { ...series.features, factionPages: false },
+      })
+      const [sixBox, sixLink] = await navStyles(series)
 
-    expect(sixBox).not.toBe(fiveBox)
-    expect(sixLink).not.toBe(fiveLink)
-  })
+      expect(sixBox).not.toBe(fiveBox)
+      expect(sixLink).not.toBe(fiveLink)
+    },
+  )
 
   // Owner, 2026-12-14 (#2003): Game of Thrones' seasons are the show's, so
   // a reader of the books has no seasons link; every other reader has it.

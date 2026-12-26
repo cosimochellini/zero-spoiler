@@ -216,6 +216,14 @@ const links = {
       it: 'Page One accompagna Drake per punire il venditore di soba che si è opposto alla ciurma.',
     },
   },
+  pageDrakeFormer: {
+    character: 'x-drake',
+    type: { en: 'Former fellow officer', it: 'Ex compagno ufficiale' },
+    summary: {
+      en: 'Page One accompanied Drake to punish the soba seller who had opposed their crew.',
+      it: 'Page One ha accompagnato Drake per punire il venditore di soba che si era opposto alla ciurma.',
+    },
+  },
   pageSanji: {
     character: 'sanji',
     type: { en: 'Opponent', it: 'Avversario' },
@@ -1904,13 +1912,18 @@ export const wanoRelationships = {
       value: [links.pageUlti, links.pageSanji, links.pageDrake],
     },
     {
+      episode: 1001,
+      chapter: 990,
+      value: [links.pageUlti, links.pageSanji, links.pageDrakeFormer],
+    },
+    {
       episode: 1032,
       chapter: 1011,
       value: [
         links.pageUlti,
         links.pageLinlin,
         links.pageSanji,
-        links.pageDrake,
+        links.pageDrakeFormer,
       ],
     },
     {
@@ -1922,7 +1935,7 @@ export const wanoRelationships = {
         links.pageYamato,
         links.pageLinlin,
         links.pageSanji,
-        links.pageDrake,
+        links.pageDrakeFormer,
       ],
     },
   ],
