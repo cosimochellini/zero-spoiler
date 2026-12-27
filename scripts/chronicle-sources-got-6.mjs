@@ -367,7 +367,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     // Dorne and the Reach (#1980).
     '60:344': {
       source: EPISODE_60,
-      note: 'Show: the Water Gardens synopsis (GOT610): Olenna in mourning, her distrust over the deaths of Doran and Trystane as the scene opens, the Sand Snakes silenced, the call to work together against Cersei, her house’s lost future, survival refused, justice and vengeance, Varys with fire and blood. The episode lists The Princess in the Tower (266), but Olenna’s alliance step sits at 60 / 344, after her step at 57 / 344, so 344 orders it.',
+      note: 'Show: the Water Gardens synopsis (GOT610): Olenna in mourning, her distrust over the deaths of Doran and Trystane, the Sand Snakes silenced, the call to work together against Cersei, her house’s lost future, survival refused, justice and vengeance, Varys with fire and blood. The episode lists The Princess in the Tower (266), but Olenna’s alliance step sits at 60 / 344, after her step at 57 / 344, so 344 orders it. The order, with Olenna’s distrust raised as soon as they meet, rests on the Game of Thrones Wiki’s Ellaria Sand page (GOT610).',
     },
   },
   'qyburn': {
@@ -1613,7 +1613,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '60:344': {
       source: EPISODE_60,
-      note: 'Show: the Water Gardens synopsis (GOT610): Olenna in mourning, her distrust over the deaths of Doran and Trystane as the scene opens, the Sand Snakes silenced, the call to work together against Cersei, her house’s lost future, survival refused, justice and vengeance, Varys stepping out with fire and blood. The episode lists The Princess in the Tower (266), but Ellaria’s show stories and her alliance step sit at 344, so 344 orders it, as that step of 60 / 344 does.',
+      note: 'Show: the Water Gardens synopsis (GOT610): Olenna in mourning, her distrust over the deaths of Doran and Trystane, the Sand Snakes silenced, the call to work together against Cersei, her house’s lost future, survival refused, justice and vengeance, Varys stepping out with fire and blood. The episode lists The Princess in the Tower (266), but Ellaria’s show stories and her alliance step sit at 344, so 344 orders it, as that step of 60 / 344 does. The order, with Olenna’s distrust raised as soon as they meet, rests on the Game of Thrones Wiki’s Ellaria Sand page (GOT610).',
     },
     '51:310': {
       source: DORNE6_310,
@@ -1633,7 +1633,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '60:344': {
       source: EPISODE_60,
-      note: 'Show: the Water Gardens synopsis (GOT610): Olenna in mourning, Obara’s line that each side needs the other and Olenna’s mockery of her name and looks, the other Sand Snakes silenced, Ellaria’s call to work together against Cersei, survival refused, justice and vengeance, Varys with fire and blood. The episode lists The Princess in the Tower (266), but Obara’s show stories from 51 and her alliance step sit at 344, so 344 orders it, as that step of 60 / 344 does.',
+      note: 'Show: the Water Gardens synopsis (GOT610): Olenna in mourning, Obara shut down as she tries to speak, the other Sand Snakes silenced, Ellaria’s call to work together against Cersei, survival refused, justice and vengeance, Varys with fire and blood. The episode lists The Princess in the Tower (266), but Obara’s show stories from 51 and her alliance step sit at 344, so 344 orders it, as that step of 60 / 344 does. Olenna shutting Obara down and mocking her name rest on the Game of Thrones Wiki’s Obara Sand page (GOT610), and the remark on her looks on the episode page’s Behind the scenes.',
     },
     '51:chapter': {
       source: DORNE6_310,
