@@ -690,7 +690,7 @@ export const yorknewCityChronicles = {
       episode: 56,
       chapter: 112,
       value: {
-        event: 'squala',
+        event: 'squala-is-caught',
         title: { it: 'Squala', en: 'Squala' },
         body: {
           it: 'Quando le copie degli occhi scarlatti fatte da [[kortopi|Kortopi]] portano la Brigata all’albergo della famiglia Nostrad, Nobunaga vuole andarci subito. Va avanti con [[pakunoda|Pakunoda]] e Kortopi e blocca [[squala|Squala]] nella sua auto. Mentre Pakunoda lo interroga, Nobunaga gli taglia la testa. Poi Pakunoda spara a Nobunaga nella testa, con il suo Nen, l’immagine dell’utilizzatore di catene, e Nobunaga, vedendo la faccia di chi ha ucciso [[uvogin|Uborghin]], vuole vendetta.',
@@ -894,7 +894,7 @@ export const yorknewCityChronicles = {
       episode: 56,
       chapter: 112,
       value: {
-        event: 'squala',
+        event: 'squala-is-caught',
         title: { it: 'I ricordi di Squala', en: 'Squala’s memories' },
         body: {
           it: 'Pakunoda va avanti con [[nobunaga|Nobunaga]] e [[kortopi|Kortopi]] dietro a [[squala|Squala]]. Gli punta contro una pistola, gli rompe un braccio e gli chiede dell’utilizzatore di catene. Lui dice di non sapere niente, ma nei suoi ricordi lei trova il nome di [[eliza|Eliza]], la donna che ama, e Nobunaga lo uccide. Poi spara il suo Proiettile Mnemonico nella testa di Nobunaga e di Kortopi, e mostra loro quello che ha trovato: l’aspetto dell’utilizzatore di catene.',
