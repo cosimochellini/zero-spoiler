@@ -92,8 +92,8 @@ export function recordPage<
 }
 
 /**
- * The page of a kind with no social pictures yet, an arc (#2038) or a faction
- * (#2005): its head keeps the site's card. `undefined`, for an id that files
+ * The page of a kind with no social pictures yet, a faction (#2471): its head
+ * keeps the site's card. `undefined`, for an id that files
  * no such page, stays so: the route turns it into its 404.
  */
 export function cardlessPage<K extends keyof Extras, V>(

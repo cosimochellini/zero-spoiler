@@ -122,14 +122,16 @@ describe('a sitemap with more than one series', () => {
     expect(archiveOf).toHaveBeenCalledTimes(OPEN_SERIES.length * 2)
   })
 
-  it('lists the arc pages of a series that declares them, with no picture', async () => {
+  it('lists the arc pages of a series that declares them, each with its picture', async () => {
     const xml = await sitemapXml()
 
     expect(xml).toContain(`${SITE_ORIGIN}/test-series/en/arcs</loc>`)
     expect(xml).toContain(
-      `<loc>${SITE_ORIGIN}/test-series/it/arcs/enies-lobby-arc</loc>\n    <xhtml:link`,
+      `<loc>${SITE_ORIGIN}/test-series/it/arcs/enies-lobby-arc</loc>`,
     )
-    expect(xml).not.toContain('/og/test-series/en/enies-lobby-arc')
+    expect(xml).toContain(
+      `<image:loc>${SITE_ORIGIN}/og/test-series/enies-lobby-arc.png</image:loc>`,
+    )
     expect(xml).toContain(
       `${SITE_ORIGIN}/test-series/en/arcs/romance-dawn</loc>`,
     )

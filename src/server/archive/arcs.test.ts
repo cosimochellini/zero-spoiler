@@ -200,6 +200,10 @@ const eniesTitleIn = (locale: Locale): string | undefined =>
   arcPage('enies-lobby-arc', readerFor(ONE_PIECE, episode(400), locale))?.head
     .title
 
+/** The social pictures of Enies Lobby's page, or none under fog (#2038). */
+const eniesImageAt = (bookmark: Bookmark): unknown =>
+  arcPage('enies-lobby-arc', readerFor(ONE_PIECE, bookmark, 'en'))?.head.image
+
 /** Heavens Arena's page title for a reader at episode 40. */
 const heavensTitleIn = (locale: Locale): string | undefined =>
   arcPage('heavens-arena-arc', readerFor(HUNTER, episode(40), locale))?.head
@@ -235,8 +239,19 @@ describe('an arc page', () => {
       page?.detail.slot.open === true && page.detail.slot.record.saga,
     ).toBe('Saga di Water Seven')
     expect(page?.head.title).toContain('Enies Lobby')
-    // No social pictures for arcs yet (#2038): the page keeps the site's.
-    expect(page?.head.image).toBeUndefined()
+    // Its own social pictures, the card in the reader's language (#2038).
+    expect(page?.head.image).toStrictEqual({
+      card: '/og/one-piece/it/enies-lobby-arc.png',
+      square: '/og/one-piece/enies-lobby-arc.png',
+      alt: 'Enies Lobby',
+    })
+  })
+
+  it('keeps the site’s card one unit before the arc opens (#2038)', () => {
+    expect(eniesImageAt(episode(263))).toBeUndefined()
+    expect(eniesImageAt(episode(264))).toBeDefined()
+    expect(eniesImageAt(chapter(374))).toBeUndefined()
+    expect(eniesImageAt(chapter(375))).toBeDefined()
   })
 
   it.each(LOCALES)(
