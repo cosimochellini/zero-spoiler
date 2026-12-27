@@ -66,6 +66,8 @@ const styles = stylex.create({
     // sentence and the link stay together at its top, not spread over it.
     alignContent: 'start',
     display: 'grid',
+    // As a record's page: no band widens it past a phone (#2416).
+    gridTemplateColumns: 'minmax(0, 1fr)',
     // The whole page is not a control: no ring around it when it is focused.
     outlineStyle: 'none',
     paddingBlockEnd: space.xl3,

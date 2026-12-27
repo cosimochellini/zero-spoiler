@@ -124,7 +124,8 @@ const styles = stylex.create({
     textDecorationLine: 'underline',
     textUnderlineOffset: '3px',
   },
-  // A link that wraps reads as two links.
-  whole: { whiteSpace: 'nowrap' },
+  // A link that wraps reads as two links: whole on the next line, and wrapped
+  // only when it is wider than the page.
+  whole: { display: 'inline-block' },
   lead: { color: color.ink2, fontWeight: 700 },
 })

@@ -62,12 +62,13 @@ const styles = stylex.create({
   },
   link: {
     color: color.ink2,
+    // Whole on the next line, and wrapped only when wider than the page.
+    display: 'inline-block',
     outlineColor: { 'default': 'transparent', ':focus-visible': color.focus },
     outlineOffset: space.xs3,
     outlineStyle: 'solid',
     outlineWidth: rule.fine,
     textDecorationLine: 'underline',
     textUnderlineOffset: '3px',
-    whiteSpace: 'nowrap',
   },
 })

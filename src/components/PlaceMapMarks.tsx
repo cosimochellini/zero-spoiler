@@ -174,12 +174,33 @@ interface StopsProps {
 }
 
 /**
- * The origin, every stop the reader has reached in its saga's hue with
- * this one ringed in gold, and the dots under fog. The frame cuts off the
- * ones outside the stretch.
+ * The origin, every stop the reader has reached in its saga's hue, the dots
+ * under fog, and this one, ringed in gold: last, so that no neighbour covers
+ * it (#2416). The frame cuts off the ones outside the stretch.
  */
 function Stops({ map, tail, world }: StopsProps): ReactElement {
   const { box } = world
+  const others: ReactElement[] = []
+  let own: null | ReactElement = null
+  for (const [index, stop] of map.route.entries()) {
+    const isHere = index === map.here
+    const dot = (
+      <Dot
+        key={keyOf(stop.at)}
+        at={stop.at}
+        box={box}
+        sx={[
+          chart.dotOpen(tintOf(sagaTintOf(stop.saga, world.sagaTints))),
+          isHere && chart.dotHere,
+        ]}
+      />
+    )
+    if (isHere) {
+      own = dot
+    } else {
+      others.push(dot)
+    }
+  }
 
   return (
     <>
@@ -190,19 +211,7 @@ function Stops({ map, tail, world }: StopsProps): ReactElement {
           orientation="across"
         />
       )}
-      {map.route.map((stop, index) => {
-        return (
-          <Dot
-            key={keyOf(stop.at)}
-            at={stop.at}
-            box={box}
-            sx={[
-              chart.dotOpen(tintOf(sagaTintOf(stop.saga, world.sagaTints))),
-              index === map.here && chart.dotHere,
-            ]}
-          />
-        )
-      })}
+      {others}
       {tail.map((point) => {
         return (
           <Dot
@@ -213,6 +222,7 @@ function Stops({ map, tail, world }: StopsProps): ReactElement {
           />
         )
       })}
+      {own}
     </>
   )
 }

@@ -115,8 +115,11 @@ const styles = stylex.create({
     paddingInline: space.md,
     fontSize: text.base,
     letterSpacing: '0.02em',
-    // A button label that wraps reads as a styling error, never as intent.
-    whiteSpace: 'nowrap',
+    // A button label that wraps reads as a styling error, never as intent: a
+    // row never shrinks it below its one line, and it wraps only where that
+    // line is wider than the room there is, as large text's is on a phone.
+    overflowWrap: 'anywhere',
+    minWidth: 'fit-content',
   },
 
   quiet: {
