@@ -61,6 +61,19 @@ import { inBooks, onScreen } from './media'
  * 53, whose pages list it, and at 344 after; a book story at the episode
  * its chapter's step takes, 53 for The Blind Girl and 49 for The Ugly
  * Little Girl (336).
+ *
+ * Tyrion's road and the Golden Company (#1978) is the books' alone: the
+ * Tyrion chapters of the Dance, The Lost Lord (296), The Griffin Reborn (333)
+ * and the two Victarion chapters that find Moqorro (328, 335). Each story
+ * sits at the pair of its owner's relationship entries of the chapter
+ * (#1969): the first season-6 episode whose "In the books" list names the
+ * chapter (55 for Tyrion VII and VIII, 57 for The Iron Suitor), else
+ * 51 + ⌊10 × (chapter − 272) ÷ 73⌋. The ten new records (Griff, Haldon,
+ * Duck, Lemore, Young Griff, the widow of the waterfront, Moqorro, Yezzan,
+ * Ben Plumm and Harry Strickland) open their chronicles at their own gates;
+ * Tyrion's, Jorah's and Illyrio's book stories are in `season-1.chronicle.ts`.
+ * No story says who Griff or his son is before Tyrion V (290), and the dwarf
+ * girl, whose record is pending, stays unnamed.
  */
 export const season6Chronicles = {
   // King’s Landing (#1972).
@@ -388,6 +401,246 @@ export const season6Chronicles = {
       {
         it: 'Ora Lady Crane recita la scena come le ha suggerito [[arya-stark|Arya]]: davanti alla morte del figlio, Cersei giura vendetta invece di limitarsi a piangere. Uscita di scena, Lady Crane trova Arya gravemente ferita, venuta da lei in cerca di rifugio. Lady Crane le cura le ferite, la nutre, le propone di unirsi alla compagnia in partenza per Pentos e le dà del latte di papavero perché dorma e guarisca. Il mattino dopo Lady Crane vede qualcuno nella sua stanza. È la ragazza del tempio, venuta per Arya, e uccide Lady Crane. Il rumore sveglia Arya, che trova l’attrice morta.',
         en: 'Lady Crane now plays the scene as [[arya-stark|Arya]] suggested: faced with her son’s death, Cersei swears revenge instead of only weeping. Leaving the stage, Lady Crane finds Arya badly wounded, come to her for shelter. Lady Crane dresses Arya’s wounds, feeds her, asks her to join the company on its way to Pentos, and gives her milk of the poppy so that she can sleep and heal. The next morning Lady Crane sees someone in her room. It is the girl of the temple, come for Arya, and she kills Lady Crane. The noise wakes Arya, who finds the actress dead.',
+      },
+    ),
+  ],
+  // Tyrion’s road and the Golden Company (#1978).
+  'griff': [
+    inBooks(
+      [52, 280],
+      { it: 'Una lettera da Pentos', en: 'A letter from Pentos' },
+      {
+        it: 'Griff, un mercenario, attende con il figlio, su una barca a Ghoyan Drohe, l’arrivo di [[haldon|Haldon]] e [[duck|Duck]], che portano le provviste di [[illyrio-mopatis|Illyrio]] e un nano, [[tyrion-lannister|Tyrion]]. Griff legge la lettera di Illyrio, in cui si racconta come Tyrion abbia ucciso il proprio padre, e diffida del nano. Quando Tyrion promette di servire [[daenerys-targaryen|Daenerys]] e poi scherza sul fatto che i draghi della regina potrebbero essere una fantasia da marinai, Griff intima a Tyrion di tenere a freno la lingua, se non vuole perderla. Tyrion dubita che Griff sia un mercenario qualunque: Griff sa leggere, e ha nominato cavaliere Duck di persona.',
+        en: 'Griff, a sellsword, waits with his son on a poleboat at Ghoyan Drohe for [[haldon|Haldon]] and [[duck|Duck]], who bring supplies from [[illyrio-mopatis|Illyrio]] and a dwarf, [[tyrion-lannister|Tyrion]]. Griff reads Illyrio’s letter, which tells how Tyrion killed his own father, and distrusts the dwarf. When Tyrion promises to serve [[daenerys-targaryen|Daenerys]] and then jokes that her dragons may be a sailor’s tale, Griff tells Tyrion to guard his tongue or lose it. Tyrion doubts that Griff is a common sellsword: Griff can read, and knighted Duck himself.',
+      },
+    ),
+    inBooks(
+      [52, 286],
+      { it: 'Niente vino per il nano', en: 'No wine for the dwarf' },
+      {
+        it: 'Mentre la barca di Griff scende lungo il Rhoyne, Griff proibisce il vino al nano [[tyrion-lannister|Tyrion]] e gli ordina di mettere per iscritto tutto ciò che sa dei draghi, anche se Tyrion fa il buffone per l’equipaggio vestito da giullare. Mentre [[duck|Duck]] addestra con la spada il figlio di Griff, Griff butta Duck nel fiume con una spallata. Quando Tyrion ride, Griff getta in acqua anche Tyrion.',
+        en: 'As Griff’s boat goes down the Rhoyne, Griff forbids the dwarf [[tyrion-lannister|Tyrion]] wine and sets him to write down all he knows of dragons, though Tyrion plays the fool for the crew in motley. While [[duck|Duck]] trains Griff’s son with swords, Griff shoulders Duck into the river. When Tyrion laughs, Griff throws Tyrion overboard as well.',
+      },
+    ),
+    inBooks(
+      [53, 290],
+      { it: 'Uomini di pietra nella nebbia', en: 'Stone men in the fog' },
+      {
+        it: 'In una fitta nebbia sul fiume, oltre le rovine di Chroyane, Griff teme un attacco e ordina al figlio di scendere sottocoperta con la septa. Allora [[tyrion-lannister|Tyrion]] si lascia sfuggire che secondo lui il ragazzo è il principe Aegon, figlio di Rhaegar, e Griff è Jon Connington, un tempo Primo Cavaliere del Re Folle; Tyrion rivela anche di essere un Lannister. Non c’è tempo per parlarne: degli uomini di pietra saltano sulla barca, e uno di loro trascina Tyrion nel fiume.',
+        en: 'In a heavy fog on the river, past the ruins of Chroyane, Griff fears an attack and orders his son below deck with the septa. [[tyrion-lannister|Tyrion]] then lets slip that he takes the boy for Prince Aegon, Rhaegar’s son, and Griff for Jon Connington, once Hand to the Mad King; Tyrion also says that he is a Lannister. There is no time to talk it through: stone men leap onto the boat, and one of them drags Tyrion into the river.',
+      },
+    ),
+    inBooks(
+      [54, 294],
+      { it: 'In attesa a Selhorys', en: 'Waiting at Selhorys' },
+      {
+        it: 'Jon Connington, che si fa chiamare Griff, ha ripescato [[tyrion-lannister|Tyrion]] dal fiume dopo l’attacco degli uomini di pietra, e [[haldon|Haldon]] e [[lemore|Lemore]] hanno curato il nano contro il morbo grigio. A Selhorys, che teme l’arrivo di un’orda dothraki, Jon tiene a bordo il ragazzo che chiama figlio e manda Haldon in città a cercare notizie. Haldon porta con sé Tyrion, e lì uno sconosciuto cattura Tyrion.',
+        en: 'Jon Connington, who goes by Griff, has pulled [[tyrion-lannister|Tyrion]] out of the river after the stone men’s attack, and [[haldon|Haldon]] and [[lemore|Lemore]] have treated the dwarf against greyscale. At Selhorys, which fears a Dothraki host, Jon keeps the boy he calls his son on board and sends Haldon into the town for news. Haldon takes Tyrion along, and there a stranger seizes Tyrion.',
+      },
+    ),
+    inBooks(
+      [54, 296],
+      {
+        it: 'Il campo della Compagnia Dorata',
+        en: 'The Golden Company’s camp',
+      },
+      {
+        it: 'Dopo la scomparsa di [[tyrion-lannister|Tyrion]], Jon Connington, che sul fiume si faceva chiamare Griff, porta [[young-griff|Griff il Giovane]] e [[haldon|Haldon]] al campo della Compagnia Dorata vicino a Volon Therys. Contro il parere di [[lemore|Lemore]], Jon presenta Griff il Giovane agli ufficiali come il principe Aegon, figlio di Rhaegar. Gli ufficiali sono sgomenti perché [[daenerys-targaryen|Daenerys]] è rimasta a Meereen, e il loro comandante parla di altre offerte. Allora Griff il Giovane propone di salpare subito per Westeros, come gli aveva consigliato Tyrion; tutti gli ufficiali tranne il comandante accolgono il piano. Da solo nei suoi alloggi, Jon è soddisfatto del principe. Jon spera di vivere abbastanza da vedere Griff il Giovane sul Trono di Spade, ma il morbo grigio si sta diffondendo nella mano di Jon.',
+        en: 'After [[tyrion-lannister|Tyrion]] vanishes, Jon Connington, who went by Griff on the river, brings [[young-griff|Young Griff]] and [[haldon|Haldon]] to the Golden Company’s camp near Volon Therys. Against [[lemore|Lemore]]’s wishes, Jon presents Young Griff to the officers as Prince Aegon, Rhaegar’s son. The officers are dismayed that [[daenerys-targaryen|Daenerys]] has stayed in Meereen, and their commander speaks of other offers. Young Griff then proposes to sail for Westeros at once, as Tyrion had advised; every officer but the commander welcomes the plan. Alone in his quarters, Jon is pleased with the prince. Jon hopes to live to see Young Griff on the Iron Throne, but greyscale is spreading in Jon’s hand.',
+      },
+    ),
+    inBooks(
+      [59, 333],
+      { it: 'Di nuovo al Posatoio del Grifone', en: 'Back at Griffin’s Roost' },
+      {
+        it: 'Jon Connington e la Compagnia Dorata sono sbarcati nelle Terre della Tempesta e hanno preso di sorpresa il Posatoio del Grifone, perdendo quattro uomini. Lasciati gli ufficiali, Jon percorre i camminamenti e ricorda la propria sconfitta a Stoney Sept, che costò cara a Rhaegar; giura che non deluderà [[young-griff|il principe]] come allora. Quasi tutto il castello giura fedeltà a Jon. [[haldon|Haldon]], che ora svolge il lavoro del maestro ucciso, esorta Jon a conquistare il favore dei lord offrendo in matrimonio la propria mano e quella del principe, ma Jon rifiuta. In privato Jon cura il morbo grigio con il vino. Quattro giorni dopo arriva il principe, con [[duck|Duck]] come primo cavaliere della propria Guardia reale, una scelta che Jon aveva osteggiato. Jon intende prendere Capo Tempesta entro dieci giorni, e il principe dice che guiderà l’attacco di persona.',
+        en: 'Jon Connington and the Golden Company have landed in the stormlands and taken Griffin’s Roost by surprise, losing only four men. Leaving the officers, Jon walks the battlements and remembers his failure at Stoney Sept, which cost Rhaegar dearly; he vows not to fail [[young-griff|the prince]] in turn. Most of the castle’s people swear loyalty to Jon. [[haldon|Haldon]], who now does the dead maester’s work, urges Jon to win lords by offering his own hand and the prince’s in marriage, but Jon refuses. In private, Jon treats his greyscale with wine. Four days later the prince arrives with [[duck|Duck]], the first knight of his Kingsguard, a choice Jon opposed. Jon plans to take Storm’s End in ten days, and the prince says he will lead the attack himself.',
+      },
+    ),
+  ],
+  'young-griff': [
+    inBooks(
+      [54, 296],
+      { it: 'Salpare subito a ovest', en: 'Sail west at once' },
+      {
+        it: 'Griff il Giovane arriva al campo della Compagnia Dorata vicino a Volon Therys insieme a [[haldon|Haldon]] e a [[griff|Jon Connington]], che lo ha cresciuto come un figlio. Lì Jon presenta Griff il Giovane agli ufficiali come il principe Aegon, figlio di Rhaegar. Gli ufficiali sono turbati perché [[daenerys-targaryen|Daenerys]] è rimasta a Meereen. Griff il Giovane propone invece di salpare subito per Westeros e di cercare appoggio a Dorne, confidando che Daenerys si unirà alla guerra una volta cominciata. Il piano, che per primo gli aveva suggerito [[tyrion-lannister|Tyrion]], conquista tutti gli ufficiali tranne il comandante della compagnia. Poi Griff il Giovane viene accompagnato a visitare il campo.',
+        en: 'Young Griff comes with [[haldon|Haldon]] and [[griff|Jon Connington]], who raised the boy as his son, to the Golden Company’s camp near Volon Therys. There Jon presents Young Griff to the officers as Prince Aegon, Rhaegar’s son. The officers are troubled that [[daenerys-targaryen|Daenerys]] has stayed in Meereen. Young Griff proposes instead to sail for Westeros at once and seek support in Dorne, trusting that Daenerys will come to join the war once it has begun. The plan, first urged on Young Griff by [[tyrion-lannister|Tyrion]], wins over every officer but the company’s commander. Then Young Griff is taken on a tour of the camp.',
+      },
+    ),
+    inBooks(
+      [59, 333],
+      { it: 'La Guardia reale del principe', en: 'The prince’s Kingsguard' },
+      {
+        it: 'Quattro giorni dopo la presa del Posatoio del Grifone, Griff il Giovane, presentato come il principe Aegon, vi arriva con [[duck|Duck]], che il principe ha nominato primo cavaliere della propria Guardia reale. [[griff|Jon Connington]] avrebbe voluto lasciare posti per cavalieri famosi e per i figli dei grandi lord, ma al principe interessano solo uomini pronti a morire per lui. Jon intende prendere Capo Tempesta entro dieci giorni. Il principe è d’accordo, con un cambiamento: guiderà l’attacco di persona.',
+        en: 'Four days after the taking of Griffin’s Roost, Young Griff, presented as Prince Aegon, arrives there with [[duck|Duck]], whom the prince has named the first knight of his Kingsguard. [[griff|Jon Connington]] had argued for keeping places for famous knights and the sons of great lords, but the prince wants only men who will die for him. Jon plans to take Storm’s End within ten days. The prince agrees, with one change: he will lead the attack himself.',
+      },
+    ),
+  ],
+  'haldon': [
+    inBooks(
+      [52, 280],
+      { it: 'A prendere il nano', en: 'Fetching the dwarf' },
+      {
+        it: 'All’alba Haldon, un mezzo maestro, e [[duck|Duck]] raggiungono lungo la strada la lettiga di [[illyrio-mopatis|Illyrio]]. Prendono in consegna le provviste di Illyrio e un nano, [[tyrion-lannister|Tyrion]], che Illyrio chiama Yollo, e cavalcano con il nano fino al fiume. Lungo la strada Haldon e Tyrion mettono alla prova l’uno la cultura libresca dell’altro, e Tyrion capisce che con Haldon deve stare attento. A Ghoyan Drohe raggiungono la barca dove li aspetta il loro capo, [[griff|Griff]].',
+        en: 'At dawn Haldon, a halfmaester, and [[duck|Duck]] meet the litter of [[illyrio-mopatis|Illyrio]] on the road. They take on Illyrio’s supplies and a dwarf, [[tyrion-lannister|Tyrion]], whom Illyrio calls Yollo, and ride with the dwarf to the river. On the way Haldon and Tyrion test each other’s learning from books, and Tyrion sees that he must be careful around Haldon. At Ghoyan Drohe they reach the boat where their leader, [[griff|Griff]], waits.',
+      },
+    ),
+    inBooks(
+      [52, 286],
+      { it: 'Una scommessa di segreti', en: 'A wager of secrets' },
+      {
+        it: 'Sulla barca che scende lungo il Rhoyne, Haldon insegna geometria, lingue e storia al figlio di [[griff|Griff]], e il nano [[tyrion-lannister|Tyrion]] si unisce alla lezione. Poi Haldon e Tyrion giocano a cyvasse. Tyrion non ha mai battuto Haldon e, non avendo denaro, propone di giocarsi delle informazioni. Haldon, sicuro di vincere, accetta la scommessa, e Haldon perde.',
+        en: 'On the boat going down the Rhoyne, Haldon teaches [[griff|Griff]]’s son geometry, languages and history, and the dwarf [[tyrion-lannister|Tyrion]] joins the lesson. Afterwards Haldon and Tyrion play cyvasse. Tyrion has never beaten Haldon, and having no coin he proposes to play for information. Haldon, sure of winning, takes the bet, and Haldon loses.',
+      },
+    ),
+    inBooks(
+      [54, 294],
+      { it: 'Notizie da Selhorys', en: 'News from Selhorys' },
+      {
+        it: 'Dopo l’attacco degli uomini di pietra, Haldon punge le dita delle mani e dei piedi del nano [[tyrion-lannister|Tyrion]] per scoprire se ha il morbo grigio, e lava Tyrion con l’aceto, aiutato da [[lemore|Lemore]]. A Selhorys [[griff|Griff]] manda Haldon in città a cercare notizie, e Haldon porta con sé Tyrion. In una locanda corrompono un funzionario della dogana e scoprono che [[daenerys-targaryen|Daenerys]] è ancora a Meereen, che Yunkai cerca di schierare Volantis contro la regina, e che i sacerdoti rossi predicano a favore di Daenerys. Poi Haldon lascia andare Tyrion in un bordello, dove uno sconosciuto cattura Tyrion.',
+        en: 'After the stone men’s attack, Haldon pricks the toes and fingers of the dwarf [[tyrion-lannister|Tyrion]] to test for greyscale, and washes Tyrion with vinegar, helped by [[lemore|Lemore]]. At Selhorys, [[griff|Griff]] sends Haldon into the town for news, and Haldon takes Tyrion along. At an inn they bribe a customs officer and learn that [[daenerys-targaryen|Daenerys]] is still in Meereen, that Yunkai is courting Volantis against her, and that the red priests preach for her. Then Haldon lets Tyrion go off to a brothel, where a stranger seizes Tyrion.',
+      },
+    ),
+    inBooks(
+      [59, 333],
+      { it: 'Le lettere del castello', en: 'The castle’s letters' },
+      {
+        it: 'Al Posatoio del Grifone, preso dalla Compagnia Dorata, Haldon svolge il lavoro del maestro ucciso e legge le lettere del castello per [[griff|Jon Connington]], cercando di capire dove sia sbarcato il resto della compagnia dispersa. Haldon esorta Jon a conquistare i lord esitanti offrendo matrimoni, con la mano dello stesso Jon e quella del [[young-griff|principe]], ma Jon rifiuta.',
+        en: 'At Griffin’s Roost, taken by the Golden Company, Haldon does the work of the castle’s dead maester and reads its letters for [[griff|Jon Connington]], trying to learn where the rest of the scattered company has landed. Haldon urges Jon to win over wavering lords by offering marriages, with Jon’s own hand and that of [[young-griff|the prince]], but Jon refuses.',
+      },
+    ),
+  ],
+  'duck': [
+    inBooks(
+      [52, 280],
+      { it: 'Storie di pirati di fiume', en: 'Tales of river pirates' },
+      {
+        it: 'Duck, un cavaliere robusto, cavalca con [[haldon|Haldon]] incontro alla lettiga di [[illyrio-mopatis|Illyrio]] per prendere un nano, [[tyrion-lannister|Tyrion]], e portarlo al loro capo, [[griff|Griff]]. Sulla strada per il fiume Duck stuzzica Tyrion con storie di pirati di fiume, e racconta di come Griff lo abbia preso con sé e nominato cavaliere, e di come Duck abbia avuto il suo nome. A Ghoyan Drohe raggiungono la barca di Griff.',
+        en: 'Duck, a brawny knight, rides with [[haldon|Haldon]] to meet the litter of [[illyrio-mopatis|Illyrio]] and fetch a dwarf, [[tyrion-lannister|Tyrion]], for their leader, [[griff|Griff]]. On the road to the river Duck teases Tyrion with tales of river pirates, and tells how Griff took Duck on and knighted him, and how Duck came by his name. At Ghoyan Drohe they reach Griff’s boat.',
+      },
+    ),
+    inBooks(
+      [52, 286],
+      { it: 'Allenamento con la spada', en: 'Sword practice' },
+      {
+        it: 'Duck scende lungo il Rhoyne sulla barca di [[griff|Griff]] con il resto del gruppo e un nano, [[tyrion-lannister|Tyrion]]. Dopo la colazione, Duck addestra con la spada il figlio di Griff. Durante l’allenamento Griff butta Duck nel fiume con una spallata, e quando Tyrion ride, Griff getta in acqua anche Tyrion.',
+        en: 'Duck travels down the Rhoyne on [[griff|Griff]]’s boat with the rest of the party and a dwarf, [[tyrion-lannister|Tyrion]]. After the party breaks its fast, Duck trains Griff’s son with swords. During the practice Griff shoulders Duck into the river, and when Tyrion laughs, Griff throws Tyrion overboard as well.',
+      },
+    ),
+    inBooks(
+      [59, 333],
+      { it: 'Primo della Guardia reale', en: 'First of the Kingsguard' },
+      {
+        it: 'Duck è sbarcato nelle Terre della Tempesta con la Compagnia Dorata. [[young-griff|Griff il Giovane]], presentato come il principe Aegon, ha nominato Duck primo cavaliere della Guardia reale del principe, e quattro giorni dopo la presa del Posatoio del Grifone Duck vi arriva con il principe. [[griff|Jon Connington]], che anni fa ha nominato cavaliere Duck, ritiene Duck solido e leale, ma avrebbe voluto cavalieri di maggior fama; il principe vuole cavalieri pronti a morire per lui.',
+        en: 'Duck has landed in the stormlands with the Golden Company. [[young-griff|Young Griff]], presented as Prince Aegon, has named Duck the first knight of the prince’s Kingsguard, and four days after the taking of Griffin’s Roost Duck arrives there with the prince. [[griff|Jon Connington]], who knighted Duck years ago, thinks Duck solid and true, but argued for knights of greater renown; the prince wants knights who will die for him.',
+      },
+    ),
+  ],
+  'lemore': [
+    inBooks(
+      [54, 294],
+      { it: 'La figlia di un mercante', en: 'A merchant’s daughter' },
+      {
+        it: 'Lemore, la septa del gruppo di [[griff|Griff]], fa uscire l’acqua dai polmoni del nano [[tyrion-lannister|Tyrion]] dopo che è stato ripescato dal fiume, e aiuta [[haldon|Haldon]] a lavare il nano con l’aceto contro il morbo grigio. A Selhorys, dove si venera il dio rosso e una tunica da septa farebbe pensare a Westeros, Lemore si toglie la tunica bianca e si veste da figlia di un mercante. Tyrion ha capito chi siano Griff e il ragazzo, ma non riesce a capire chi sia Lemore.',
+        en: 'Lemore, the septa of [[griff|Griff]]’s party, forces the water from the lungs of the dwarf [[tyrion-lannister|Tyrion]] after he is pulled from the river, and helps [[haldon|Haldon]] wash the dwarf with vinegar against greyscale. At Selhorys, where the people worship the red god and a septa’s robes would make them think of Westeros, Lemore puts off her white robes and dresses as a merchant’s daughter. Tyrion has worked out who Griff and the boy are, but cannot work out who Lemore is.',
+      },
+    ),
+    inBooks(
+      [54, 296],
+      { it: 'Contro il suo parere', en: 'Against her wishes' },
+      {
+        it: 'Lemore arriva con [[griff|Jon Connington]], che sul fiume si faceva chiamare Griff, al campo della Compagnia Dorata vicino a Volon Therys. Jon la chiama Lady. Lemore è contraria a mostrare [[young-griff|Griff il Giovane]] alla compagnia come il principe Aegon. Jon si è affezionato a Lemore, ma non ha bisogno dell’approvazione di lei, e presenta comunque Griff il Giovane agli ufficiali.',
+        en: 'Lemore comes with [[griff|Jon Connington]], who went by Griff on the river, to the Golden Company’s camp near Volon Therys. Jon calls her Lady. Lemore is against showing [[young-griff|Young Griff]] to the company as Prince Aegon. Jon has grown fond of her, but does not need her approval, and presents Young Griff to the officers all the same.',
+      },
+    ),
+  ],
+  'widow-of-the-waterfront': [
+    inBooks(
+      [55, 299],
+      { it: 'Doni per la vedova', en: 'Gifts for the widow' },
+      {
+        it: 'La vedova del porto, un tempo schiava e ora una potente vedova di Volantis, riceve ser [[jorah-mormont|Jorah Mormont]] e il nano in catene di Jorah, [[tyrion-lannister|Tyrion]]. Jorah le regala un paio di guanti da poco e le chiede un passaggio rapido per raggiungere [[daenerys-targaryen|Daenerys]]. La vedova racconta ai due uomini che la Compagnia Dorata sta salpando verso ovest. Diffida delle intenzioni di Jorah, ma comincia a cedere quando Tyrion parla con sincerità. Dopo che una nana ha aggredito Tyrion, la vedova fa portare la ragazza nelle proprie stanze e le fa dare vino e abiti nuovi. Poiché Volantis non è un posto per i nani, manda i due uomini su una cocca diretta a Qarth, anche se il sommo sacerdote del tempio rosso ha previsto che non arriverà. Il suo messaggio per Daenerys: gli schiavi di Volantis aspettano.',
+        en: 'The widow of the waterfront, once a slave and now a powerful widow of Volantis, receives Ser [[jorah-mormont|Jorah Mormont]] and Jorah’s chained dwarf, [[tyrion-lannister|Tyrion]]. Jorah gives her a pair of cheap gloves and asks for swift passage to [[daenerys-targaryen|Daenerys]]. The widow tells the two men that the Golden Company is sailing west. She distrusts Jorah’s motives, but begins to relent when Tyrion speaks honestly. After a dwarf girl attacks Tyrion, the widow has the girl brought to her rooms and given wine and new clothes. Judging Volantis no place for dwarfs, she sends the two men to a cog bound for Qarth, though the high priest of the red temple has foreseen that it will not arrive. Her message for Daenerys: the slaves of Volantis are waiting.',
+      },
+    ),
+  ],
+  'moqorro': [
+    inBooks(
+      [55, 305],
+      { it: 'Le preghiere della sera', en: 'The evening prayers' },
+      {
+        it: 'Moqorro, un sacerdote rosso che il tempio di Volantis ha mandato a [[daenerys-targaryen|Daenerys]], viaggia sulla Selaesori Qhoran con cinque soldati del tempio. Sul ponte guida le preghiere della sera. Quando il nano [[tyrion-lannister|Tyrion]] chiede a Moqorro che cosa veda nelle fiamme, Moqorro risponde draghi, con Tyrion in mezzo a loro. Vicino alla costa di Valyria, Moqorro dice a Tyrion che altri cercano Daenerys, e che ne vede le ombre, soprattutto quella di una cosa alta e contorta con un solo occhio nero e dieci braccia, che naviga su un mare di sangue.',
+        en: 'Moqorro, a red priest whom the temple of Volantis has sent to [[daenerys-targaryen|Daenerys]], sails on the Selaesori Qhoran with five soldiers of the temple. He leads the evening prayers on deck. When the dwarf [[tyrion-lannister|Tyrion]] asks what Moqorro sees in the flames, Moqorro answers dragons, with Tyrion in their midst. Near the coast of Valyria, Moqorro tells Tyrion that others are seeking Daenerys, and that he sees their shadows, above all a tall, twisted thing with one black eye and ten arms, sailing on a sea of blood.',
+      },
+    ),
+    inBooks(
+      [56, 312],
+      { it: 'La tempesta prevista', en: 'The storm foreseen' },
+      {
+        it: 'Moqorro viaggia sulla Selaesori Qhoran, ferma in bonaccia, con il nano [[tyrion-lannister|Tyrion]] e il carceriere di Tyrion, [[jorah-mormont|Jorah]]. Quando la cocca finalmente riprende a muoversi, all’orizzonte si avvicina una tempesta, e Moqorro dichiara che è la tempesta delle sue visioni, il motivo per cui la cocca non arriverà mai a Qarth. La tempesta spezza l’albero maestro, e Moqorro è tra quelli che finiscono in mare.',
+        en: 'Moqorro sails on the becalmed Selaesori Qhoran with the dwarf [[tyrion-lannister|Tyrion]] and Tyrion’s captor, [[jorah-mormont|Jorah]]. When the cog at last starts to move, a storm looms on the horizon, and Moqorro declares that it is the storm of his visions, the reason the cog will never reach Qarth. The storm breaks the mast, and Moqorro is among those swept overboard.',
+      },
+    ),
+    inBooks(
+      [57, 328],
+      { it: 'Fuoco per una mano infetta', en: 'Fire for a festering hand' },
+      {
+        it: 'Dieci giorni dopo la tempesta, la Grief, una delle navi della Flotta di Ferro, trova Moqorro aggrappato a un relitto e lo porta da [[victarion-greyjoy|Victarion Greyjoy]], vicino all’Isola dei Cedri. Gli uomini di ferro vogliono mettere a morte il sacerdote, ma Moqorro resta calmo. Moqorro dice a Victarion di sapere che Victarion cerca [[daenerys-targaryen|Daenerys]], e che senza l’aiuto del sacerdote Victarion morirà per la mano ferita. Con il fuoco Moqorro guarisce la mano infetta, e Victarion fa uccidere il maestro della flotta.',
+        en: 'Ten days after the storm, the Grief, one of the Iron Fleet’s ships, finds Moqorro clinging to wreckage and brings him to [[victarion-greyjoy|Victarion Greyjoy]] near the Isle of Cedars. The ironborn want the priest put to death, but Moqorro stays calm. Moqorro tells Victarion that he knows Victarion is seeking [[daenerys-targaryen|Daenerys]], and that without the priest’s help Victarion will die of his wounded hand. With fire Moqorro heals the festering hand, and Victarion has the fleet’s maester killed.',
+      },
+    ),
+    inBooks(
+      [59, 335],
+      { it: 'I glifi sul corno', en: 'The glyphs on the horn' },
+      {
+        it: 'Moqorro prosegue il viaggio con la Flotta di Ferro di [[victarion-greyjoy|Victarion]], i cui equipaggi temono il sacerdote. Guidata dalle profezie di Moqorro, la flotta cattura una nave dopo l’altra fino a contarne sessanta, e Victarion brucia sette schiave da letto in onore del Dio Abissale e del dio rosso; poi si leva un vento favorevole. Quella notte Moqorro legge i glifi valyriani sul corno di drago che [[euron-greyjoy|Euron]] ha dato a Victarion: nessun mortale può suonarlo e vivere, ma i draghi verranno dal padrone del corno, e Victarion deve reclamarlo con il sangue.',
+        en: 'Moqorro sails on with the Iron Fleet of [[victarion-greyjoy|Victarion]], whose crews fear the priest. Guided by Moqorro’s prophecies, the fleet captures ship after ship until it numbers sixty, and Victarion burns seven bed slaves to the Drowned God and the red god; a favourable wind follows. That night Moqorro reads the Valyrian glyphs on the dragon horn [[euron-greyjoy|Euron]] gave Victarion: no mortal man can blow it and live, but the dragons will come to the horn’s master, and Victarion must claim it with blood.',
+      },
+    ),
+  ],
+  'yezzan-zo-qaggaz': [
+    inBooks(
+      [57, 319],
+      { it: 'Un’asta contesa', en: 'A bidding war' },
+      {
+        it: 'Al mercato degli schiavi davanti a Meereen, Yezzan zo Qaggaz, un Saggio Padrone di Yunkai enormemente grasso, batte gli altri offerenti, tra cui un capitano mercenario, e si aggiudica il nano [[tyrion-lannister|Tyrion]] e una nana. Su insistenza di Tyrion, il sorvegliante di Yezzan compra anche [[jorah-mormont|Jorah]]. Nel padiglione di Yezzan i due nani conoscono gli altri schiavi preziosi del padrone e ricevono il collare. Quella sera Yezzan fa giostrare i due nani per i suoi ospiti, tra cui il comandante yunkai, e vince dell’oro scommettendo su Tyrion a cyvasse. Soddisfatto, Yezzan annuncia che i nani giostreranno di nuovo nella Fossa di Daznak.',
+        en: 'At the slave market outside Meereen, Yezzan zo Qaggaz, an immensely fat Wise Master of Yunkai, outbids the others, a sellsword captain among them, for the dwarf [[tyrion-lannister|Tyrion]] and a dwarf girl. At Tyrion’s urging, Yezzan’s overseer buys [[jorah-mormont|Jorah]] too. In Yezzan’s pavilion the two dwarfs meet his other prized slaves and are fitted with collars. That evening Yezzan has the two dwarfs joust for his guests, the Yunkish commander among them, and wins gold betting on Tyrion at cyvasse. Pleased, Yezzan announces that the dwarfs will joust again in Daznak’s Pit.',
+      },
+    ),
+    inBooks(
+      [58, 329],
+      { it: 'Acqua pulita', en: 'Clean water' },
+      {
+        it: 'Yezzan è malato di dissenteria nel suo campo davanti a Meereen, e un guaritore dice che l’unico rimedio è l’acqua pulita. Il sorvegliante di Yezzan è morto di dissenteria la notte prima. Uno dei soldati schiavi di Yezzan manda il nano [[tyrion-lannister|Tyrion]], una nana e [[jorah-mormont|Jorah]] a prendere acqua da un pozzo. Mentre Yezzan sta morendo, i tre non tornano: Tyrion guida gli altri due alle tende dei Secondi Figli.',
+        en: 'Yezzan lies sick with the bloody flux in his camp outside Meereen, and a healer says that the only help for him is clean water. Yezzan’s overseer has died of the flux the night before. One of Yezzan’s soldier slaves sends the dwarf [[tyrion-lannister|Tyrion]], a dwarf girl and [[jorah-mormont|Jorah]] to fetch water from a well. While Yezzan lies dying, the three do not come back: Tyrion leads the other two to the tents of the Second Sons.',
+      },
+    ),
+  ],
+  'ben-plumm': [
+    inBooks(
+      [58, 329],
+      { it: 'Un nano tra le tende', en: 'A dwarf at the tents' },
+      {
+        it: 'Ben Plumm, detto Ben il Marrone, comanda i Secondi Figli, mercenari passati dalla parte di Yunkai. Quando il nano [[tyrion-lannister|Tyrion]] arriva alle tende della compagnia con [[jorah-mormont|Jorah]] e una nana, in fuga dal loro padrone morente, [[yezzan-zo-qaggaz|Yezzan]], i mercenari riconoscono in Tyrion il nano che Plumm aveva cercato di comprare al mercato degli schiavi e lo portano da Plumm. Tyrion fa capire di sapere che Plumm l’ha riconosciuto, e parla del sangue Targaryen nella famiglia di Plumm. Plumm riconosce Jorah a prima vista. Tyrion convince Plumm a non portare la testa di Tyrion a [[cersei-lannister|Cersei]] in cambio di un titolo di lord, ma a prendere Tyrion e Jorah nella compagnia; poi Tyrion propone una partita a cyvasse.',
+        en: 'Ben Plumm, called Brown Ben, commands the Second Sons, sellswords who have gone over to Yunkai. When the dwarf [[tyrion-lannister|Tyrion]] comes to the company’s tents with [[jorah-mormont|Jorah]] and a dwarf girl, fleeing their dying master [[yezzan-zo-qaggaz|Yezzan]], the sellswords know Tyrion as the dwarf Plumm tried to buy at the slave market and bring him to Plumm. Tyrion shows that he knows Plumm has recognised him, and speaks of the Targaryen blood in Plumm’s family. Plumm knows Jorah on sight. Tyrion talks Plumm out of taking Tyrion’s head to [[cersei-lannister|Cersei]] for a lordship, and into letting Tyrion and Jorah join the company; then Tyrion proposes a game of cyvasse.',
+      },
+    ),
+    inBooks(
+      [60, 338],
+      { it: 'Il registro della compagnia', en: 'The company’s register' },
+      {
+        it: 'Ben Plumm prende il nano [[tyrion-lannister|Tyrion]] e [[jorah-mormont|Jorah]] nei Secondi Figli. Tyrion firma promesse d’oro per gli ufficiali della compagnia, e per Plumm in persona la promessa di centomila dragoni d’oro, delle terre, un castello e un titolo di lord. Poi Tyrion firma il registro della compagnia col proprio sangue e viene mandato a cercarsi un’armatura.',
+        en: 'Ben Plumm takes the dwarf [[tyrion-lannister|Tyrion]] and [[jorah-mormont|Jorah]] into the Second Sons. Tyrion signs promises of gold to the company’s officers, and for Plumm himself a promise of a hundred thousand gold dragons, land, a castle and a lordship. Then Tyrion signs the company’s register in his own blood and is sent to find armour.',
+      },
+    ),
+  ],
+  'harry-strickland': [
+    inBooks(
+      [59, 333],
+      { it: 'Aspettare o marciare', en: 'Wait or march' },
+      {
+        it: 'Harry Strickland, capitano generale della Compagnia Dorata, è sbarcato con la compagnia nelle Terre della Tempesta, dispersa lungo la costa dalle navi che l’hanno portata dall’Essos. Dopo la presa del Posatoio del Grifone, [[griff|Jon Connington]] ritiene Harry stanco e codardo. Al consiglio di guerra nel castello, Harry consiglia di aspettare lì finché la compagnia dispersa non si sia riunita, ma Jon e il [[young-griff|principe]] decidono di marciare su Capo Tempesta.',
+        en: 'Harry Strickland, captain-general of the Golden Company, has landed with the company in the stormlands, scattered along the coast by the ships that carried it from Essos. After the taking of Griffin’s Roost, [[griff|Jon Connington]] thinks Harry weary and a coward. At the war council in the castle, Harry advises waiting there until the scattered company has gathered again, but Jon and [[young-griff|the prince]] decide to march on Storm’s End.',
       },
     ),
   ],

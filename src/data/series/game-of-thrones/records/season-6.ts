@@ -805,6 +805,7 @@ export const season6: ThronesSaga = {
     // greyscale he hides (296, 333) is his secret and changes no field. No
     // text before 290 says who he is, and the id and name stay "Griff".
     'griff': {
+      chronicle: season6Chronicles.griff, // #1978
       role: [
         {
           episode: 52,
@@ -877,6 +878,7 @@ export const season6: ThronesSaga = {
     // Books only. The log is Tyrion III's (280). In The Griffin Reborn (333)
     // the castle's maester is dead and he does a maester's work there.
     'haldon': {
+      chronicle: season6Chronicles.haldon, // #1978
       role: [
         {
           episode: 52,
@@ -917,6 +919,7 @@ export const season6: ThronesSaga = {
     // story; the boy stays unnamed. The Griffin Reborn (333) has him arrive as
     // the first of the prince's Kingsguard: the prince is told at 290.
     'duck': {
+      chronicle: season6Chronicles.duck, // #1978
       role: [
         {
           episode: 52,
@@ -966,6 +969,7 @@ export const season6: ThronesSaga = {
     // Griffin Reborn (333) has her in the stormlands. No chapter says who she
     // was before, so nothing here suggests an answer.
     'lemore': {
+      chronicle: season6Chronicles.lemore, // #1978
       role: [
         {
           episode: 54,
@@ -1008,6 +1012,7 @@ export const season6: ThronesSaga = {
     // chapter proves it. The Griffin Reborn (333) has him land in the
     // stormlands.
     'young-griff': {
+      chronicle: season6Chronicles['young-griff'], // #1978
       role: [
         {
           episode: 54,
@@ -1049,6 +1054,7 @@ export const season6: ThronesSaga = {
     },
     // Books only. The log is Tyrion VII's (299), her one scene.
     'widow-of-the-waterfront': {
+      chronicle: season6Chronicles['widow-of-the-waterfront'], // #1978
       role: {
         it: 'Donna d’affari di Volantis, un tempo schiava',
         en: 'Businesswoman of Volantis, once a slave',
@@ -1073,6 +1079,7 @@ export const season6: ThronesSaga = {
     // has him swept overboard, and The Iron Suitor (Chapter 56, 328) has the
     // Iron Fleet find him alive; its captain is not named here.
     'moqorro': {
+      chronicle: season6Chronicles.moqorro, // #1978
       role: [
         {
           episode: 55,
@@ -1130,6 +1137,7 @@ export const season6: ThronesSaga = {
     // Thrones Wiki, Yezzan zo Qaggaz, "In the books"; the German Ice and
     // Fire wiki's synopsis). The last role ends the illness.
     'yezzan-zo-qaggaz': {
+      chronicle: season6Chronicles['yezzan-zo-qaggaz'], // #1978
       role: [
         {
           episode: 57,
@@ -1179,6 +1187,7 @@ export const season6: ThronesSaga = {
     // Books only. The log holds what Daenerys V of A Storm of Swords (201),
     // Daenerys VI and VIII (308, 322) and Tyrion X and XI (319, 329) tell.
     'ben-plumm': {
+      chronicle: season6Chronicles['ben-plumm'], // #1978
       role: {
         it: 'Comandante dei Secondi Figli, al soldo di Yunkai',
         en: 'Commander of the Second Sons, in Yunkai’s pay',
@@ -1202,6 +1211,7 @@ export const season6: ThronesSaga = {
     // Books only. The log holds what The Lost Lord (296) and The Griffin
     // Reborn (333) tell.
     'harry-strickland': {
+      chronicle: season6Chronicles['harry-strickland'], // #1978
       role: {
         it: 'Capitano generale della Compagnia Dorata',
         en: 'Captain-general of the Golden Company',

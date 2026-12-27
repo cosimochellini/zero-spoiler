@@ -994,6 +994,47 @@ export const season1Chronicles = {
         en: 'With [[daenerys-targaryen|Daenerys]] gone, Jorah, [[tyrion-lannister|Tyrion]] and [[daario-naharis|Daario]] argue over Jorah’s betrayal, but agree to judge nothing without the queen. [[drogon|Drogon]] was seen carrying her north, and Jorah and Daario will go after her. Daario refuses to take Tyrion or [[grey-worm|Grey Worm]]: with [[missandei|Missandei]]’s help, those two are to keep Meereen under control. Jorah and Daario ride out of the city together, while Tyrion watches them go.',
       },
     ),
+    // The sixth stage, Tyrion’s road (#1978), the books’ alone.
+    inBooks(
+      [55, 299],
+      { it: 'Un passaggio per due', en: 'Passage for two' },
+      {
+        it: 'Jorah, che ha catturato [[tyrion-lannister|Tyrion]] in un bordello di Selhorys, porta il nano a Volantis in catene, per farlo passare per uno schiavo. Tyrion riconosce nel suo carceriere ser Jorah Mormont, un tempo informatore di [[varys|Varys]], e sostiene che sono alleati, ma Jorah resta impassibile. Per la notte Jorah incatena Tyrion al muro. La mattina dopo Jorah chiede alla [[widow-of-the-waterfront|vedova del porto]] un passaggio rapido per raggiungere [[daenerys-targaryen|Daenerys]], che intende servire. Quando una nana aggredisce Tyrion con un coltello, Jorah la ferma senza fatica. La vedova manda Jorah e Tyrion su una cocca diretta a Qarth.',
+        en: 'Jorah, who seized [[tyrion-lannister|Tyrion]] in a brothel in Selhorys, brings the dwarf to Volantis in chains, to pass him off as a slave. Tyrion names his captor as Ser Jorah Mormont, once [[varys|Varys]]’s informer, and claims that the two of them are allies, but Jorah is unmoved. Jorah chains Tyrion to the wall for the night. The next morning Jorah asks the [[widow-of-the-waterfront|widow of the waterfront]] for swift passage to [[daenerys-targaryen|Daenerys]], whom he means to serve. When a dwarf girl attacks Tyrion with a knife, Jorah stops her with ease. The widow sends Jorah and Tyrion to a cog bound for Qarth.',
+      },
+    ),
+    inBooks(
+      [56, 312],
+      { it: 'La vela di uno schiavista', en: 'A slaver’s sail' },
+      {
+        it: 'Jorah sta portando [[tyrion-lannister|Tyrion]] da [[daenerys-targaryen|Daenerys]] sulla Selaesori Qhoran quando, dopo giorni di bonaccia, una tempesta spezza l’albero maestro della cocca. Il sacerdote rosso [[moqorro|Moqorro]] e altri finiscono in mare, e il capitano muore. Per diciannove giorni la cocca, ormai inservibile, va alla deriva, mentre cibo e acqua scarseggiano. Quando all’orizzonte compare una vela e gli altri sperano nei soccorsi, è Jorah ad accorgersi che è quella di uno schiavista.',
+        en: 'Jorah is taking [[tyrion-lannister|Tyrion]] to [[daenerys-targaryen|Daenerys]] on the Selaesori Qhoran when, after days becalmed, a storm breaks the cog’s mast. The red priest [[moqorro|Moqorro]] and others are swept overboard, and the captain dies. For nineteen days the crippled cog drifts, with food and water running short. When a sail appears on the horizon and the others hope for rescue, Jorah is the one who sees that it belongs to a slaver.',
+      },
+    ),
+    inBooks(
+      [57, 319],
+      { it: 'All’asta', en: 'On the block' },
+      {
+        it: 'Jorah si è battuto contro gli schiavisti che hanno preso la cocca, ne ha uccisi tre ed è stato pestato fino a rendere il volto quasi irriconoscibile; la voglia di combattere lo ha abbandonato quando ha saputo che [[daenerys-targaryen|Daenerys]] ha sposato [[hizdahr-zo-loraq|Hizdahr zo Loraq]]. Al mercato degli schiavi davanti a Meereen viene portato all’asta dopo [[tyrion-lannister|Tyrion]] e una nana, appena comprati da [[yezzan-zo-qaggaz|Yezzan zo Qaggaz]]. Tyrion convince il sorvegliante di Yezzan a comprare anche Jorah, come parte dello spettacolo dei nani.',
+        en: 'Jorah fought the slavers who took the cog, killed three of them, and was beaten until his face could hardly be known; the fight went out of him once he heard that [[daenerys-targaryen|Daenerys]] has wed [[hizdahr-zo-loraq|Hizdahr zo Loraq]]. At the slave market outside Meereen he is brought up after [[tyrion-lannister|Tyrion]] and a dwarf girl, whom [[yezzan-zo-qaggaz|Yezzan zo Qaggaz]] has just bought. Tyrion talks Yezzan’s overseer into buying Jorah too, as part of the dwarfs’ show.',
+      },
+    ),
+    inBooks(
+      [58, 329],
+      { it: 'Fuori dal campo', en: 'Out of the camp' },
+      {
+        it: 'Jorah è uno schiavo di [[yezzan-zo-qaggaz|Yezzan]], malato di dissenteria. Uno dei soldati schiavi di Yezzan manda Jorah, [[tyrion-lannister|Tyrion]] e la nana a prendere acqua pulita da un pozzo. Invece di tornare indietro, Tyrion guida gli altri due alle tende dei Secondi Figli. Lì [[ben-plumm|Ben Plumm]] riconosce Jorah a prima vista, e Tyrion convince Plumm a prendere nella compagnia Jorah e Tyrion, invece di vendere la testa di Tyrion a [[cersei-lannister|Cersei]].',
+        en: 'Jorah is a slave of [[yezzan-zo-qaggaz|Yezzan]], who lies sick with the bloody flux. One of Yezzan’s soldier slaves sends Jorah with [[tyrion-lannister|Tyrion]] and the dwarf girl to fetch clean water from a well. Instead of going back, Tyrion leads them to the tents of the Second Sons. There [[ben-plumm|Ben Plumm]] knows Jorah on sight, and Tyrion talks Plumm into taking Jorah and Tyrion into the company instead of selling Tyrion’s head to [[cersei-lannister|Cersei]].',
+      },
+    ),
+    inBooks(
+      [60, 338],
+      { it: 'Un’armatura spaiata', en: 'A mismatch of armour' },
+      {
+        it: 'Jorah è entrato nei Secondi Figli insieme a [[tyrion-lannister|Tyrion]], agli ordini di [[ben-plumm|Ben Plumm]]. Dai magazzini della compagnia Jorah ha messo insieme un’armatura spaiata, che a suo dire è di discreta qualità, e Tyrion e la nana lo trovano così vestito mentre cercano un’armatura per sé. Jorah e Tyrion convengono che nella battaglia imminente la compagnia è dalla parte perdente.',
+        en: 'Jorah has joined the Second Sons with [[tyrion-lannister|Tyrion]], under [[ben-plumm|Ben Plumm]]. From the company’s stores Jorah has put together a mismatch of armour, which he says is of decent quality, and Tyrion and the dwarf girl find him in it while they look for armour of their own. Jorah and Tyrion agree that the company is on the losing side of the coming battle.',
+      },
+    ),
   ],
   'illyrio-mopatis': [
     inBoth(
@@ -1018,6 +1059,31 @@ export const season1Chronicles = {
       {
         it: 'Illyrio arriva in segreto ad Approdo del Re e incontra [[varys|Varys]] nei cunicoli sotto la Fortezza Rossa. Varys lo avverte che presto Lannister e Stark saranno in guerra, troppo presto per i loro piani. Illyrio risponde che [[drogo|khal Drogo]] non attraverserà il mare finché suo figlio non sarà nato, e mancano ancora mesi. Propone di eliminare [[eddard-stark|Eddard Stark]], ma Varys rifiuta. [[arya-stark|Arya]] li sente parlare senza sapere chi siano.',
         en: 'Illyrio comes to King’s Landing in secret and meets [[varys|Varys]] in the tunnels under the Red Keep. Varys warns him that the Lannisters and the Starks will soon be at war, too soon for their plans. Illyrio answers that [[drogo|Khal Drogo]] will not cross the sea until his son is born, months from now. He suggests getting rid of [[eddard-stark|Eddard Stark]], but Varys refuses. [[arya-stark|Arya]] overhears them without knowing who they are.',
+      },
+    ),
+    // The sixth stage, Tyrion’s road (#1978), the books’ alone.
+    inBooks(
+      [51, 273],
+      { it: 'Un piatto di funghi', en: 'A dish of mushrooms' },
+      {
+        it: 'Illyrio, un magistro di Pentos, accoglie [[tyrion-lannister|Tyrion]], che [[varys|Varys]] ha mandato al di là del Mare Stretto: il nano viene fatto scendere dalla nave e portato in casa di Illyrio dentro una botte. A cena Illyrio serve a Tyrion un piatto di funghi, lo provoca e ne mangia qualcuno anche lui. Poi Illyrio chiede a Tyrion che cosa intenda fare, e gli racconta che [[stannis-baratheon|Stannis]] è sulla Barriera, e che né Stannis né [[myrcella-baratheon|Myrcella]], a Dorne, meritano di essere sostenuti. Secondo Illyrio, Westeros ha bisogno di un salvatore che venga dall’altra parte del mare: un drago con tre teste.',
+        en: 'Illyrio, a magister of Pentos, takes in [[tyrion-lannister|Tyrion]], whom [[varys|Varys]] has sent across the narrow sea; the dwarf is smuggled off the ship and into Illyrio’s house in a barrel. At dinner Illyrio serves Tyrion a dish of mushrooms, goads him, and eats some of the mushrooms himself. Illyrio asks what Tyrion means to do, and tells Tyrion that [[stannis-baratheon|Stannis]] is at the Wall, and that neither Stannis nor [[myrcella-baratheon|Myrcella]] in Dorne is worth backing. Westeros, Illyrio says, needs a saviour from across the sea: a dragon with three heads.',
+      },
+    ),
+    inBooks(
+      [51, 277],
+      { it: 'La lettiga del magistro', en: 'The magister’s litter' },
+      {
+        it: 'Illyrio fa uscire di nascosto [[tyrion-lannister|Tyrion]] da Pentos nella propria lettiga, diretto verso il Rhoyne. Illyrio spiega che Tyrion e un mercenario dovranno incontrare [[daenerys-targaryen|Daenerys]] a Volantis, mentre Illyrio resterà indietro a preparare la strada. Quando Tyrion chiede perché un magistro dovrebbe aiutarla, Illyrio ricorda Daenerys come una ragazzina giovane e spaventata in casa sua, e racconta che [[viserys-targaryen|Viserys]] aveva promesso a Illyrio la carica di maestro del conio. Incalzato su [[varys|Varys]], Illyrio racconta a Tyrion che lui e Varys erano ladri insieme, a Pentos. Qualche giorno dopo Illyrio dice di aver convinto la Compagnia Dorata a rompere il contratto con Myr e a schierarsi con Daenerys.',
+        en: 'Illyrio smuggles [[tyrion-lannister|Tyrion]] out of Pentos in his litter, on the way to the Rhoyne. Illyrio explains that Tyrion and a sellsword are to meet [[daenerys-targaryen|Daenerys]] in Volantis, while Illyrio stays behind to smooth the way. When Tyrion asks why a magister would help her, Illyrio remembers Daenerys as a young and fearful girl in his house, and says that [[viserys-targaryen|Viserys]] once promised Illyrio the post of master of coin. Pressed about [[varys|Varys]], Illyrio tells Tyrion that he and Varys were thieves together in Pentos. Days later Illyrio says that he has persuaded the Golden Company to break its contract with Myr and take the side of Daenerys.',
+      },
+    ),
+    inBooks(
+      [52, 280],
+      { it: 'Consegnato all’alba', en: 'Handed over at dawn' },
+      {
+        it: 'All’alba la lettiga di Illyrio si ferma lungo la strada, dove la raggiungono due uomini del gruppo di un mercenario, [[haldon|Haldon]] e [[duck|Duck]]. Prendono in consegna le provviste di Illyrio e il nano [[tyrion-lannister|Tyrion]]. Illyrio dice ai due che il nano si chiama Yollo, un nome falso, e manda Tyrion con loro verso il fiume. Illyrio ha scritto del nano al loro capo, [[griff|Griff]], con il quale Tyrion dovrà proseguire fino a [[daenerys-targaryen|Daenerys]].',
+        en: 'At dawn Illyrio’s litter stops on the road, where two men of a sellsword’s party, [[haldon|Haldon]] and [[duck|Duck]], meet it. They take on Illyrio’s supplies and the dwarf [[tyrion-lannister|Tyrion]]. Illyrio tells them that the dwarf’s name is Yollo, a false name, and sends Tyrion on with them toward the river. Illyrio has written about the dwarf to their leader, [[griff|Griff]], with whom Tyrion is to go on to [[daenerys-targaryen|Daenerys]].',
       },
     ),
   ],
@@ -4457,6 +4523,103 @@ export const season1Chronicles = {
       {
         it: 'Ora che [[daenerys-targaryen|Daenerys]] è volata via su Drogon, Tyrion, [[jorah-mormont|Jorah]] e [[daario-naharis|Daario]] non sanno come andare avanti. Tyrion parla dei sentimenti che entrambi provano per la regina, e i tre discutono del tradimento di Jorah, ma decidono di non giudicare nulla senza di lei. Tyrion si offre di partecipare alla ricerca, ma Daario rifiuta: Tyrion è l’unico con esperienza politica, e con l’aiuto di [[missandei|Missandei]] dovrà tenere Meereen sotto controllo insieme a [[grey-worm|Verme Grigio]]. Mentre Tyrion guarda Daario e Jorah partire, [[varys|Varys]] gli si avvicina, lo prende in giro per aver abbandonato Varys a Volantis e gli fa capire che Varys e i suoi uccelletti sono lì per aiutarlo.',
         en: 'With [[daenerys-targaryen|Daenerys]] gone, Tyrion, [[jorah-mormont|Jorah]] and [[daario-naharis|Daario]] are unsure how to go on. Tyrion speaks of the feelings both men have for the queen, and the three argue over Jorah’s betrayal, but agree to judge nothing without her. Tyrion offers to join the search, but Daario refuses: Tyrion is the only one with political experience, and with [[missandei|Missandei]]’s help he is to keep Meereen under control together with [[grey-worm|Grey Worm]]. As Tyrion watches Daario and Jorah ride out, [[varys|Varys]] walks up, teases Tyrion about abandoning Varys in Volantis, and lets Tyrion know that Varys and his little birds are there to help.',
+      },
+    ),
+    // The sixth stage, Tyrion’s road (#1978), the books’ alone.
+    inBooks(
+      [51, 273],
+      { it: 'In una botte fino a Pentos', en: 'In a barrel to Pentos' },
+      {
+        it: 'Tyrion attraversa il Mare Stretto ubriaco nella cabina di una nave, divorato dal rimorso per aver ucciso il padre e tormentato dal ricordo di Tysha. Deve la fuga a [[varys|Varys]], e si chiede dove lo stiano mandando: preferirebbe andare a Dorne e mettere sul Trono di Spade la nipote [[myrcella-baratheon|Myrcella]]. In porto viene fatto sbarcare di nascosto dentro una botte e si ritrova a Pentos, nella casa di [[illyrio-mopatis|Illyrio Mopatis]]. Lì Tyrion raccoglie alcuni funghi velenosi. A cena Illyrio serve dei funghi e ne mangia qualcuno anche lui, poi dice a Tyrion che Westeros ha bisogno di un salvatore d’oltremare, un drago con tre teste.',
+        en: 'Tyrion crosses the narrow sea drunk in a ship’s cabin, sick with guilt for killing his father and haunted by the memory of Tysha. He owes his escape to [[varys|Varys]], and wonders where he is being sent; he would rather go to Dorne and put his niece [[myrcella-baratheon|Myrcella]] on the Iron Throne. In port he is smuggled ashore in a barrel and finds himself in Pentos, in the house of [[illyrio-mopatis|Illyrio Mopatis]]. Tyrion picks some poisonous mushrooms he finds there. At dinner Illyrio serves mushrooms and eats some himself, then tells Tyrion that Westeros needs a saviour from across the sea, a dragon with three heads.',
+      },
+    ),
+    inBooks(
+      [51, 277],
+      { it: 'Verso il Rhoyne', en: 'Toward the Rhoyne' },
+      {
+        it: '[[illyrio-mopatis|Illyrio]] fa uscire di nascosto Tyrion da Pentos nella lettiga del magistro, verso il Rhoyne. Illyrio dice che Tyrion e un mercenario dovranno incontrare [[daenerys-targaryen|Daenerys]] a Volantis. Tyrion chiede perché Illyrio voglia aiutarla. Illyrio risponde con i ricordi di Daenerys ragazzina spaventata in casa sua, e racconta che [[viserys-targaryen|Viserys]] aveva promesso a Illyrio la carica di maestro del conio. Tyrion scopre anche che Illyrio e [[varys|Varys]] un tempo erano ladri insieme. Qualche giorno dopo Illyrio dice di aver convinto la Compagnia Dorata a rompere il contratto con Myr e a schierarsi con Daenerys. Lungo la strada i pensieri di Tyrion vanno a [[shae|Shae]] e a Tysha.',
+        en: '[[illyrio-mopatis|Illyrio]] smuggles Tyrion out of Pentos in the magister’s litter, on the way to the Rhoyne. Illyrio says that Tyrion and a sellsword are to meet [[daenerys-targaryen|Daenerys]] in Volantis. Tyrion asks why Illyrio would help her. Illyrio answers with memories of Daenerys as a fearful girl in his house, and says that [[viserys-targaryen|Viserys]] promised Illyrio the post of master of coin. Tyrion also learns that Illyrio and [[varys|Varys]] were once thieves together. Days later Illyrio says that he has persuaded the Golden Company to break its contract with Myr and side with Daenerys. On the road, Tyrion’s thoughts turn to [[shae|Shae]] and to Tysha.',
+      },
+    ),
+    inBooks(
+      [52, 280],
+      { it: 'La barca a Ghoyan Drohe', en: 'The boat at Ghoyan Drohe' },
+      {
+        it: 'All’alba [[illyrio-mopatis|Illyrio]] affida Tyrion a [[haldon|Haldon]] e [[duck|Duck]] con il falso nome di Yollo. Lungo la strada Haldon e Tyrion mettono alla prova l’uno la cultura libresca dell’altro, e Duck racconta di come [[griff|Griff]] lo abbia nominato cavaliere. A Ghoyan Drohe li aspetta una barca, con a bordo Griff e il figlio di Griff. Griff legge la lettera di Illyrio sui delitti di Tyrion e diffida del nano. Tyrion promette di servire [[daenerys-targaryen|Daenerys]], poi scherza sul fatto che i draghi della regina potrebbero essere una fantasia da marinai, e Griff gli intima di tenere a freno la lingua, se non vuole perderla. Tyrion dubita che Griff sia un mercenario qualunque: sa leggere, e ha nominato cavaliere Duck di persona.',
+        en: 'At dawn [[illyrio-mopatis|Illyrio]] hands Tyrion over to [[haldon|Haldon]] and [[duck|Duck]] under the false name of Yollo. On the road Haldon and Tyrion test each other’s learning from books, and Duck tells how [[griff|Griff]] knighted Duck. At Ghoyan Drohe a poleboat waits, with Griff and Griff’s son aboard. Griff reads Illyrio’s letter about Tyrion’s crimes and distrusts the dwarf. Tyrion promises to serve [[daenerys-targaryen|Daenerys]], then jokes that her dragons may be a sailor’s tale, and Griff tells him to guard his tongue or lose it. Tyrion doubts that Griff is a common sellsword: Griff can read, and knighted Duck himself.',
+      },
+    ),
+    inBooks(
+      [52, 286],
+      { it: 'Lungo il Rhoyne', en: 'Down the Rhoyne' },
+      {
+        it: 'Sulla barca di [[griff|Griff]] Tyrion fa il buffone vestito da giullare, ma Griff gli ha proibito il vino e gli ha ordinato di mettere per iscritto tutto ciò che sa dei draghi. Tyrion osserva la septa della barca che fa il bagno nel fiume, e nota sul ventre di lei i segni di un parto. Quando Griff butta [[duck|Duck]] nel fiume con una spallata, durante l’addestramento con la spada del figlio di Griff, Tyrion ride, e Griff getta in acqua anche Tyrion. Tyrion si unisce alle lezioni che [[haldon|Haldon]] dà al ragazzo, poi scommette informazioni su una partita a cyvasse con Haldon, e Haldon perde. Più tardi Tyrion vede un’enorme tartaruga emergere dal fiume.',
+        en: 'On [[griff|Griff]]’s boat Tyrion plays the fool in motley, but Griff has forbidden him wine and set him to write down all he knows of dragons. Tyrion watches the boat’s septa bathe in the river, and notices marks on her belly that tell of childbirth. When Griff shoulders [[duck|Duck]] into the river during the sword training of Griff’s son, Tyrion laughs, and Griff throws Tyrion overboard too. Tyrion joins [[haldon|Haldon]]’s lessons for the boy, then wagers information on a game of cyvasse with Haldon, and Haldon loses. Later Tyrion sees a huge turtle rise from the river.',
+      },
+    ),
+    inBooks(
+      [53, 290],
+      { it: 'Nebbia sul fiume', en: 'Fog on the river' },
+      {
+        it: 'La barca entra in una fitta nebbia e passa accanto alle rovine di Chroyane, e le battute di Tyrion lasciano il posto all’inquietudine. Quando [[griff|Griff]] manda il figlio sottocoperta con la septa, Tyrion si lascia sfuggire ciò che ha capito: secondo lui il ragazzo è il principe Aegon, figlio di Rhaegar, e Griff è Jon Connington, un tempo Primo Cavaliere del Re Folle. Tyrion rivela anche di essere un Lannister. Non c’è tempo per parlarne, perché degli uomini di pietra saltano sulla barca. Tyrion aiuta a proteggere il ragazzo, ma uno degli uomini di pietra trascina Tyrion nel fiume.',
+        en: 'The boat drifts into a heavy fog and past the ruins of Chroyane, and Tyrion’s japes give way to unease. When [[griff|Griff]] sends Griff’s son below deck with the septa, Tyrion lets slip what he has worked out: he takes the boy for Prince Aegon, Rhaegar’s son, and Griff for Jon Connington, once Hand to the Mad King. Tyrion also says that he is a Lannister. There is no time to talk it through, as stone men leap onto the boat. Tyrion helps to keep the boy safe, but one of the stone men drags Tyrion into the river.',
+      },
+    ),
+    inBooks(
+      [54, 294],
+      { it: 'Catturato a Selhorys', en: 'Seized in Selhorys' },
+      {
+        it: 'Tyrion si sveglia sulla barca, a Selhorys. [[griff|Jon Connington]] l’ha ripescato dal fiume, il ragazzo ha impedito all’equipaggio di ributtarlo in acqua, [[lemore|Lemore]] gli ha fatto uscire l’acqua dai polmoni e [[haldon|Haldon]] l’ha lavato con l’aceto contro il morbo grigio. Durante una partita a cyvasse il ragazzo, che si dice il principe Aegon, racconta che il bambino ucciso nel sacco di Approdo del Re era il figlio di un conciatore, che [[varys|Varys]] aveva messo al posto del principe. Tyrion esorta il ragazzo a salpare per Westeros invece di cercare [[daenerys-targaryen|Daenerys]], e vince la partita. Quella sera Haldon porta Tyrion in città per avere notizie, poi lo lascia andare in un bordello. All’uscita, uno sconosciuto di Westeros cattura Tyrion.',
+        en: 'Tyrion wakes on the boat at Selhorys. [[griff|Jon Connington]] has pulled him from the river, the boy has stopped the crew from throwing him back, [[lemore|Lemore]] has forced the water from his lungs, and [[haldon|Haldon]] has washed him with vinegar against greyscale. Over cyvasse the boy, who calls himself Prince Aegon, says that the baby killed in the sack of King’s Landing was a tanner’s son [[varys|Varys]] put in the prince’s place. Tyrion urges the boy to sail for Westeros instead of seeking [[daenerys-targaryen|Daenerys]], and wins the game. That night Haldon takes Tyrion into Selhorys for news, then lets him go off to a brothel. On Tyrion’s way out, a Westerosi stranger seizes him.',
+      },
+    ),
+    inBooks(
+      [55, 299],
+      { it: 'Un passaggio da Volantis', en: 'Passage from Volantis' },
+      {
+        it: 'Il carceriere di Tyrion porta il nano a Volantis in catene, perché passi per uno schiavo. Tyrion dice chi è quell’uomo: ser [[jorah-mormont|Jorah Mormont]], un tempo informatore di [[varys|Varys]]. Tyrion sostiene di essere anche lui in missione per conto di Varys, ma Jorah resta impassibile. I due vengono a sapere che la Compagnia Dorata salpa verso ovest. Jorah chiede alla [[widow-of-the-waterfront|vedova del porto]] un passaggio per raggiungere [[daenerys-targaryen|Daenerys]]; la vedova diffida di Jorah, ma comincia a cedere quando Tyrion parla con sincerità. Poi una nana aggredisce Tyrion con un coltello, e Jorah la ferma. Dei marinai avevano scambiato il fratello della nana per Tyrion e l’avevano decapitato. La vedova manda Tyrion e Jorah su una cocca diretta a Qarth, con un messaggio per Daenerys da parte degli schiavi di Volantis.',
+        en: 'Tyrion’s captor brings him to Volantis in chains, so that he passes for a slave. Tyrion names the man: Ser [[jorah-mormont|Jorah Mormont]], once [[varys|Varys]]’s informer. Tyrion says that he too is on an errand of Varys’s, but Jorah is unmoved. They hear that the Golden Company is sailing west. Jorah asks the [[widow-of-the-waterfront|widow of the waterfront]] for passage to [[daenerys-targaryen|Daenerys]]; the widow distrusts Jorah, but begins to relent when Tyrion speaks honestly. Then a dwarf girl attacks Tyrion with a knife, and Jorah stops her. Sailors took her brother for Tyrion and beheaded him. The widow sends Tyrion and Jorah to a cog bound for Qarth, with a message for Daenerys from the slaves of Volantis.',
+      },
+    ),
+    inBooks(
+      [55, 305],
+      { it: 'Draghi nelle fiamme', en: 'Dragons in the flames' },
+      {
+        it: 'Sulla Selaesori Qhoran, una cocca diretta a Qarth, Tyrion assiste alle preghiere della sera guidate dal sacerdote rosso [[moqorro|Moqorro]]. Quando Tyrion chiede a Moqorro che cosa veda nelle fiamme, il sacerdote risponde draghi, con Tyrion in mezzo a loro. Tyrion cerca di fare pace con la nana, dicendole che a far uccidere il fratello di lei è stata [[cersei-lannister|Cersei]], la sorella di Tyrion, non lui; la nana se ne va furiosa. Dopo una tempesta la nana dice a Tyrion che in fondo non gliene fa una colpa, e i due diventano amici. Mentre la cocca passa davanti alla costa di Valyria, Moqorro dice a Tyrion che altri cercano [[daenerys-targaryen|Daenerys]], e che vede un’ombra più di tutte: una cosa alta e contorta con dieci braccia, che naviga su un mare di sangue.',
+        en: 'On the Selaesori Qhoran, a cog bound for Qarth, Tyrion watches the red priest [[moqorro|Moqorro]] lead the evening prayers. Asked what he sees in the flames, Moqorro answers dragons, with Tyrion in their midst. Tyrion tries to make peace with the dwarf girl, telling her that it was his sister [[cersei-lannister|Cersei]], not he, who had her brother killed; the girl storms off. After a storm she tells Tyrion that she does not truly blame him, and the two grow close. As the cog passes the coast of Valyria, Moqorro tells Tyrion that others seek [[daenerys-targaryen|Daenerys]], and that he sees one shadow above all: a tall, twisted thing with ten arms, sailing on a sea of blood.',
+      },
+    ),
+    inBooks(
+      [56, 312],
+      { it: 'Diciannove giorni alla deriva', en: 'Nineteen days adrift' },
+      {
+        it: 'La cocca resta ferma in bonaccia per giorni, e Tyrion giostra in groppa alla scrofa della nana per rallegrare l’equipaggio. Quando finalmente la cocca riprende a muoversi, si trova davanti una tempesta, quella che [[moqorro|Moqorro]] aveva previsto. L’albero maestro si spezza, Moqorro e altri finiscono in mare, il capitano e il cuoco muoiono, e una scheggia ferisce Tyrion. Per diciannove giorni la cocca, ormai inservibile, va alla deriva mentre cibo e acqua scarseggiano. Poi compare una vela, e [[jorah-mormont|Jorah]] si accorge che è quella di uno schiavista.',
+        en: 'The cog lies becalmed for days, and Tyrion jousts on the dwarf girl’s pig to cheer the crew. When the cog finally moves, a storm is upon it, the one [[moqorro|Moqorro]] has foreseen. The mast breaks, Moqorro and others are swept overboard, the captain and the cook die, and a splinter wounds Tyrion. For nineteen days the crippled cog drifts while food and water run short. Then a sail appears, and [[jorah-mormont|Jorah]] sees that it belongs to a slaver.',
+      },
+    ),
+    inBooks(
+      [57, 319],
+      { it: 'Venduto davanti a Meereen', en: 'Sold outside Meereen' },
+      {
+        it: 'I passeggeri della cocca vengono venduti a un mercato degli schiavi davanti a Meereen. Un capitano mercenario fa un’offerta per Tyrion, ma [[yezzan-zo-qaggaz|Yezzan zo Qaggaz]], un Saggio Padrone di Yunkai enormemente grasso, compra Tyrion e la nana. Quando viene portato all’asta [[jorah-mormont|Jorah]], pestato quasi a morte per essersi battuto contro gli schiavisti, Tyrion convince il sorvegliante di Yezzan a comprare anche Jorah, come parte dello spettacolo dei nani. Nel padiglione di Yezzan i due nani ricevono il collare. Quella sera Tyrion e la nana giostrano per gli ospiti di Yezzan, e Tyrion vince a cyvasse mentre Yezzan scommette su di lui. Yezzan annuncia che i nani giostreranno di nuovo nella Fossa di Daznak.',
+        en: 'The cog’s passengers are sold at a slave market outside Meereen. A sellsword captain bids for Tyrion, but [[yezzan-zo-qaggaz|Yezzan zo Qaggaz]], an immensely fat Wise Master of Yunkai, buys Tyrion and the dwarf girl. When [[jorah-mormont|Jorah]] is brought up, beaten half to death for fighting the slavers, Tyrion talks Yezzan’s overseer into buying Jorah too, as part of the dwarfs’ show. In Yezzan’s pavilion the two dwarfs are fitted with collars. That evening Tyrion and the girl joust for Yezzan’s guests, and Tyrion wins at cyvasse while Yezzan bets on him. Yezzan announces that the dwarfs will joust again in Daznak’s Pit.',
+      },
+    ),
+    inBooks(
+      [58, 329],
+      { it: 'Dai Secondi Figli', en: 'To the Second Sons' },
+      {
+        it: '[[yezzan-zo-qaggaz|Yezzan]] è malato di dissenteria, e un guaritore dice che solo dell’acqua pulita può aiutarlo. Mandato a prenderne con la nana e con [[jorah-mormont|Jorah]], Tyrion sente gli schiavi al pozzo discutere se [[daenerys-targaryen|Daenerys]] sia volata via sul suo drago o sia morta. Tyrion capisce che il momento di fuggire è adesso, mentre Yezzan sta morendo, e guida gli altri alle tende dei Secondi Figli. Portato davanti a [[ben-plumm|Ben Plumm]], il capitano che aveva cercato di comprarlo al mercato, Tyrion parla del sangue Targaryen nella famiglia di Plumm. Plumm riconosce Jorah a prima vista. Tyrion convince Plumm a prendere nella compagnia Tyrion e Jorah, invece di vendere la testa di Tyrion a [[cersei-lannister|Cersei]] in cambio di un titolo di lord.',
+        en: '[[yezzan-zo-qaggaz|Yezzan]] lies sick with the bloody flux, and a healer says that only clean water can help him. Sent to fetch water with the dwarf girl and [[jorah-mormont|Jorah]], Tyrion hears slaves at the well argue whether [[daenerys-targaryen|Daenerys]] flew off on her dragon or died. Tyrion sees that the time to flee is now, while Yezzan lies dying, and leads the others to the tents of the Second Sons. Brought before [[ben-plumm|Ben Plumm]], the captain who tried to buy Tyrion at the market, Tyrion speaks of the Targaryen blood in Plumm’s family. Plumm knows Jorah on sight. Tyrion talks Plumm into letting Tyrion and Jorah join the company instead of selling Tyrion’s head to [[cersei-lannister|Cersei]] for a lordship.',
+      },
+    ),
+    inBooks(
+      [60, 338],
+      { it: 'Firmato col sangue', en: 'Signed in blood' },
+      {
+        it: 'Tyrion entra nei Secondi Figli. Firma promesse d’oro per gli ufficiali della compagnia, e per [[ben-plumm|Ben Plumm]] la promessa di centomila dragoni d’oro, delle terre, un castello e un titolo di lord. Poi Tyrion firma il registro della compagnia col proprio sangue. Mandato a cercarsi un’armatura, trova la nana, che forse ha preso la dissenteria e piange gli animali del suo spettacolo; Tyrion le nasconde che probabilmente sono stati macellati. I due trovano [[jorah-mormont|Jorah]] con un’armatura spaiata. Quando la nana racconta di aver sognato di giostrare con il fratello, Tyrion le dà uno schiaffo. Tyrion e Jorah convengono che la compagnia è dalla parte perdente, e Tyrion dice che farà in modo che cambi di nuovo schieramento.',
+        en: 'Tyrion joins the Second Sons. He signs promises of gold to the company’s officers, and to [[ben-plumm|Ben Plumm]] a promise of a hundred thousand gold dragons, land, a castle and a lordship. Then Tyrion signs the company’s register in his own blood. Sent to find armour, he finds the dwarf girl, who may have the flux and grieves for the animals of her show; Tyrion hides from her that they have likely been slaughtered. The two find [[jorah-mormont|Jorah]] in a mismatch of armour. When the girl talks of a dream of jousting with her brother, Tyrion slaps her. Tyrion and Jorah agree that the company is on the losing side, and Tyrion says he will see it change sides again.',
       },
     ),
   ],
