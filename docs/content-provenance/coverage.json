@@ -25,7 +25,6 @@
   },
   "game-of-thrones": {
     "chronicle": {
-      "lady-crane": "#1944",
       "griff": "#1944",
       "haldon": "#1944",
       "duck": "#1944",
@@ -39,11 +38,7 @@
       "randyll-tarly": "#1944"
     },
     "deathDrawing": {},
-    "leadsNamed": {
-      "season-6:waif": "#1944",
-      "season-6:lady-crane": "#1944",
-      "season-6:doran-martell": "#1944"
-    },
+    "leadsNamed": { "season-6:doran-martell": "#1944" },
     "features": {
       "bounty": "ruling:src/lib/progress/series.ts",
       "factionPages": "#2032",
