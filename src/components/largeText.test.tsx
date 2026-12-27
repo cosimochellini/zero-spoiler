@@ -7,33 +7,29 @@ import { describe, expect, it, vi } from 'vitest'
 import { ArchivePage } from '~/components/ArchivePage'
 import { ArcIndex } from '~/components/ArcIndex'
 import { counterStyles } from '~/components/BookmarkCounter.styles'
-import { styles as dialogStyles } from '~/components/BookmarkDialog.styles'
+import { BookmarkSkeleton } from '~/components/BookmarkSkeleton'
 import { CharacterCard } from '~/components/CharacterCard'
 import { CharacterCardList } from '~/components/CharacterCardList'
-import { styles as shelfStyles } from '~/components/CharacterGrid.styles'
 import { CharacterTile } from '~/components/CharacterTile'
 import { ChoiceGroup } from '~/components/ChoiceGroup'
 import { ControlBar } from '~/components/ControlBar'
 import { EpisodeMark } from '~/components/EpisodeMark'
 import { FactionIndex } from '~/components/FactionIndex'
-import { styles as catalogueStyles } from '~/components/FillerCatalogue.styles'
-import { styles as countdownStyles } from '~/components/FillerCountdown.styles'
 import { FillerRanges } from '~/components/FillerRanges'
 import { FillerLegend } from '~/components/FillerStrip'
 import { FogRun } from '~/components/FogRun'
 import { FruitRail } from '~/components/FruitRail'
 import { FruitTile } from '~/components/FruitTile'
 import { HomeCast } from '~/components/HomeCast'
-import { styles as foldStyles } from '~/components/HomeFold.styles'
+import { HomeFillerAhead } from '~/components/HomeFillerAhead'
 import { HomeLanding } from '~/components/HomeLanding'
-import { styles as landingStyles } from '~/components/Onboarding.styles'
-import { styles as ranksStyles } from '~/components/PowerBoard.styles'
+import { HomeWelcome } from '~/components/HomeWelcome'
 import { ReportLink } from '~/components/ReportLink'
 import { styles as barStyles } from '~/components/SiteBar.styles'
 import { SiteFooter } from '~/components/SiteFooter'
-import { styles as albumStyles } from '~/components/SpecimenBands.styles'
 import { stripStyles } from '~/components/Strip.styles'
 import { Button } from '~/components/ui/Button'
+import { dismissWelcome, markWelcome } from '~/lib/progress/welcome'
 import { RecordBackLink } from '~/routes/$series/$locale/-back'
 import { recordStyles } from '~/routes/$series/$locale/-record.styles'
 import { RelationshipBand } from '~/routes/$series/$locale/characters/-$id.relationships'
@@ -302,6 +298,18 @@ describe('large text on a phone', () => {
   })
 })
 
+/** The classes of a style, named with the sheet it is in: `Onboarding grid`. */
+async function styled(name: string): Promise<string[]> {
+  const [file = '', style = ''] = name.split(' ', 2)
+  // Imported by name, the sheets' own `styles` read to fallow as duplicate
+  // exports.
+  const { styles } = await vi.importActual<{
+    styles: Record<string, stylex.StyleXStyles>
+  }>(`./${file}.styles.ts`)
+
+  return stylex.props(styles[style]).className?.split(' ') ?? []
+}
+
 /** What #2478 adds for the bookmark dialog, the listings and the homes. */
 const listing = stylex.create({
   // The dialog: one unit to a row, the marker as tall as its unit.
@@ -350,6 +358,10 @@ const listing = stylex.create({
       default: 'translateX(200%)',
     },
   },
+  besideClose: {
+    paddingInlineEnd: { [LARGE_TEXT.phone]: space.xl, default: 0 },
+  },
+  freeHead: { paddingInlineEnd: { [LARGE_TEXT.phone]: 0, default: space.xl } },
   ruler: { containerType: 'inline-size' },
   number: {
     fontSize: {
@@ -357,6 +369,7 @@ const listing = stylex.create({
       default: text.display,
     },
   },
+  standingTrack: { height: { [LARGE_TEXT.phone]: '142px', default: '50px' } },
   closeSteppers: { gap: { [LARGE_TEXT.phone]: space.xs2, default: space.md } },
 
   arc: {
@@ -431,6 +444,13 @@ const listing = stylex.create({
 
 /** The largest a line is set, so that its longest word fits a phone's line. */
 const sizes = stylex.create({
+  arc: {
+    fontSize: {
+      'default': `min(${text.lg}, 9.6vw)`,
+      '@media (min-width: 40rem)': text.xl,
+    },
+  },
+  saga: { fontSize: `min(${text.xl}, 13.5vw)` },
   ability: { fontSize: `min(${text.lg}, 9.6vw)` },
   card: { fontSize: `min(${text.lg}, 9.5vw)` },
   fold: {
@@ -468,64 +488,71 @@ const sizes = stylex.create({
 
 describe('large text on the dialog, the listings and the homes', () => {
   it.each([
-    ['the dialog’s column', dialogStyles.panel, rules.column],
-    ['the dialog’s words', dialogStyles.panel, rules.breaksLarge],
-    ['the dialog’s title', dialogStyles.title, sizes.shelf],
-    ['the units', dialogStyles.track, listing.units],
-    ['the units’ rows', dialogStyles.track, listing.evenRows],
-    ['two units', dialogStyles.trackWithoutSeasons, listing.twoUnits],
-    ['the marker', dialogStyles.marker, listing.marker],
+    ['the dialog’s column', 'BookmarkDialog panel', rules.column],
+    ['the title’s room', 'BookmarkDialog title', listing.besideClose],
+    ['the head’s room', 'BookmarkDialog head', listing.freeHead],
+    ['the dialog’s words', 'BookmarkDialog panel', rules.breaksLarge],
+    ['the dialog’s title', 'BookmarkDialog title', sizes.shelf],
+    ['the units', 'BookmarkDialog track', listing.units],
+    ['the units’ rows', 'BookmarkDialog track', listing.evenRows],
+    ['two units', 'BookmarkDialog trackWithoutSeasons', listing.twoUnits],
+    ['the marker', 'BookmarkDialog marker', listing.marker],
     [
       'the marker of two',
-      dialogStyles.markerWithoutSeasons,
+      'BookmarkDialog markerWithoutSeasons',
       listing.markerOfTwo,
     ],
-    ['the marker’s second place', dialogStyles.markerAt1, listing.second],
-    ['the marker’s third place', dialogStyles.markerAt2, listing.third],
+    ['the marker’s second place', 'BookmarkDialog markerAt1', listing.second],
+    ['the marker’s third place', 'BookmarkDialog markerAt2', listing.third],
+
+    ['the ranks’ words', 'PowerBoard page', rules.breaksLarge],
+    ['the ranks’ title', 'PowerBoard title', sizes.hero],
+    ['a group’s name', 'PowerBoard name', sizes.group],
+    ['a seat', 'PowerBoard seat', listing.seat],
+    ['a throne', 'PowerBoard figure', listing.throne],
+    ['a seat’s title', 'PowerBoard seatTitle', sizes.label],
+    ['a seat’s holder', 'PowerBoard holder', sizes.head],
+
+    ['the countdown’s sentence', 'FillerCountdown sentence', sizes.sentence],
+    ['the countdown’s row', 'FillerCountdown row', listing.wrapsRow],
+    ['the countdown’s cells', 'FillerCountdown day', listing.threeCells],
+    ['a filler saga’s head', 'FillerCatalogue arc', listing.wrapsRow],
+    ['a filler saga’s name', 'FillerCatalogue arcName', rules.wraps],
+    ['its room', 'FillerCatalogue arcName', listing.besideChevron],
+    ['its size', 'FillerCatalogue arcName', sizes.head],
+    ['a filler arc’s name', 'FillerCatalogue runName', sizes.label],
+    ['a filler entry’s place', 'FillerCatalogue place', rules.wraps],
+    ['a filler entry’s kind', 'FillerCatalogue kind', rules.wraps],
+    ['a filler entry’s title', 'FillerCatalogue title', sizes.row],
+
+    ['an album’s tiles', 'SpecimenBands grid', listing.album],
+    ['a plate’s label', 'SpecimenBands plateNumber', rules.wraps],
+    ['a plate’s name', 'SpecimenBands plateTitle', sizes.ability],
+    ['a character shelf’s count', 'CharacterGrid shelfMeta', rules.wraps],
+    ['its width', 'CharacterGrid shelfMeta', listing.shrinks],
+
+    ['the home’s arc', 'HomeFold headline', sizes.fold],
+    ['the landing’s words', 'Onboarding page', rules.breaksLarge],
+    ['the landing’s headline', 'Onboarding headline', sizes.hero],
+    ['the landing’s shelves', 'Onboarding shelfTitle', sizes.shelf],
+    ['the landing’s cards', 'Onboarding grid', listing.preview],
+    ['the landing’s arcs', 'Onboarding wideGrid', listing.arcPreview],
+    ['a landing drawing', 'Onboarding frame', listing.cardFrame],
+    ['a landing arc’s drawing', 'Onboarding arcFrame', listing.cardFrame],
+  ])('keeps %s inside the screen', async (_, style, rule) => {
+    await expect(styled(style)).resolves.toStrictEqual(
+      expect.arrayContaining(nameOf(rule).split(' ')),
+    )
+  })
+
+  it.each([
     ['the counter’s width', counterStyles.counter, listing.ruler],
     ['the number', counterStyles.number, listing.number],
     ['the steppers', counterStyles.stepper, listing.closeSteppers],
-
-    ['the ranks’ words', ranksStyles.page, rules.breaksLarge],
-    ['the ranks’ title', ranksStyles.title, sizes.hero],
-    ['a group’s name', ranksStyles.name, sizes.group],
-    ['a seat', ranksStyles.seat, listing.seat],
-    ['a throne', ranksStyles.figure, listing.throne],
-    ['a seat’s title', ranksStyles.seatTitle, sizes.label],
-    ['a seat’s holder', ranksStyles.holder, sizes.head],
-
-    ['the countdown’s sentence', countdownStyles.sentence, sizes.sentence],
-    ['the countdown’s row', countdownStyles.row, listing.wrapsRow],
-    ['the countdown’s cells', countdownStyles.day, listing.threeCells],
-    ['a filler saga’s head', catalogueStyles.arc, listing.wrapsRow],
-    ['a filler saga’s name', catalogueStyles.arcName, rules.wraps],
-    ['its room', catalogueStyles.arcName, listing.besideChevron],
-    ['its size', catalogueStyles.arcName, sizes.head],
-    ['a filler arc’s name', catalogueStyles.runName, sizes.label],
-    ['a filler entry’s place', catalogueStyles.place, rules.wraps],
-    ['a filler entry’s kind', catalogueStyles.kind, rules.wraps],
-    ['a filler entry’s title', catalogueStyles.title, sizes.row],
-
-    ['an album’s tiles', albumStyles.grid, listing.album],
-    ['a plate’s label', albumStyles.plateNumber, rules.wraps],
-    ['a plate’s name', albumStyles.plateTitle, sizes.ability],
-    ['a character shelf’s count', shelfStyles.shelfMeta, rules.wraps],
-    ['its width', shelfStyles.shelfMeta, listing.shrinks],
     ['a sticky head', stickyStyles.bar, listing.unpinned],
     ['an open saga’s head', stickyStyles.whileOpen, listing.unpinnedOpen],
-
-    ['the home’s arc', foldStyles.headline, sizes.fold],
-    ['the landing’s words', landingStyles.page, rules.breaksLarge],
-    ['the landing’s headline', landingStyles.headline, sizes.hero],
-    ['the landing’s shelves', landingStyles.shelfTitle, sizes.shelf],
-    ['the landing’s cards', landingStyles.grid, listing.preview],
-    ['the landing’s arcs', landingStyles.wideGrid, listing.arcPreview],
-    ['a landing drawing', landingStyles.frame, listing.cardFrame],
-    ['a landing arc’s drawing', landingStyles.arcFrame, listing.cardFrame],
   ])('keeps %s inside the screen', (_, style, rule) => {
-    const classes = stylex.props(style).className?.split(' ')
-
-    expect(classes).toStrictEqual(
+    expect(stylex.props(style).className?.split(' ')).toStrictEqual(
       expect.arrayContaining(nameOf(rule).split(' ')),
     )
   })
@@ -546,6 +573,8 @@ describe('large text on the dialog, the listings and the homes', () => {
 
     expect(link).toHaveClass(nameOf(listing.arc))
     expect(link.firstElementChild).toHaveClass(nameOf(listing.arcFrame))
+    expect(screen.getByText('Baratie')).toHaveClass(nameOf(sizes.arc))
+    expect(screen.getByText('East')).toHaveClass(nameOf(sizes.saga))
   })
 
   it('stands a faction’s drawing above its name, at its real height', () => {
@@ -638,6 +667,46 @@ describe('large text on the dialog, the listings and the homes', () => {
 
     expect(screen.getByText('Nami')).toHaveClass(nameOf(sizes.card))
     expect(screen.getByRole('main')).toHaveClass(nameOf(rules.breaksLarge))
+  })
+
+  it('wraps the link of the home’s filler warning and of its welcome', () => {
+    markWelcome()
+    renderWithProviders(
+      <>
+        <HomeWelcome />
+        <HomeFillerAhead
+          ahead={{ cells: [], here: 5, inRun: null, next: null }}
+          mode="episode"
+        />
+      </>,
+    )
+    dismissWelcome()
+
+    const links = screen.getAllByRole('link')
+
+    expect(links.length).toBeGreaterThan(1)
+
+    for (const link of links) {
+      expect(link).toHaveClass(nameOf(rules.wraps))
+    }
+  })
+
+  it('keeps the skeleton the shape of the form it stands for', () => {
+    const { container } = renderWithProviders(<BookmarkSkeleton />)
+    const shapes = [...container.querySelectorAll('span, div')].map(
+      (block) => ` ${block.className} `,
+    )
+
+    for (const rule of [
+      listing.ruler,
+      listing.number,
+      listing.closeSteppers,
+      listing.standingTrack,
+    ]) {
+      expect(
+        shapes.filter((shape) => shape.includes(` ${nameOf(rule)} `)),
+      ).toHaveLength(1)
+    }
   })
 
   it('puts a chip’s count under its label', () => {

@@ -95,8 +95,13 @@ export const styles = stylex.create({
   // keyboard and the accessibility tree, but still mounted, so its draft stays.
   away: { display: 'none' },
 
-  // The title clears the close button in the corner.
-  head: { gap: space.xs2, display: 'grid' },
+  // The head clears the close button in the corner. With large text on a phone
+  // only the title gives up that width, and the line under it takes it all.
+  head: {
+    gap: space.xs2,
+    display: 'grid',
+    paddingInlineEnd: { [LARGE_TEXT.phone]: 0, default: space.xl },
+  },
   title: {
     color: color.ink,
     fontFamily: font.display,
@@ -104,7 +109,7 @@ export const styles = stylex.create({
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,
-    paddingInlineEnd: space.xl,
+    paddingInlineEnd: { [LARGE_TEXT.phone]: space.xl, default: 0 },
   },
   lede: { color: color.muted, fontSize: text.base, lineHeight: leading.body },
   close: {

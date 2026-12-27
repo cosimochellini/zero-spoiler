@@ -281,12 +281,14 @@ ones (`FogLine` in `src/routes/$series/$locale/places/-index.tsx`), because one
 line suits a map's index (owner, 2026-12-16, #2077).
 
 Breakpoints are `min-width` queries in rem, written where they are used; there
-is no named scale. Three exceptions: `max-width: 39.99rem` for the bottom
-sheets, one `min-height: 32rem` paired with 40rem for a listing's controls, and
-the site bar's `max-width` queries (`BAR` in `tokens.stylex.ts`), where large
-text on a phone sets the wordmark on a row of its own and `pin.bar` grows with
-it (#1558). `.impeccable/design.json` lists each with its use. 40rem is the line
-between a phone and a wider window.
+is no named scale. Four exceptions: `max-width: 39.99rem` for the bottom sheets,
+one `min-height: 32rem` paired with 40rem for a listing's controls, and the site
+bar's `max-width` queries (`BAR` in `tokens.stylex.ts`), where large text on a
+phone sets the wordmark on a row of its own and `pin.bar` grows with it (#1558),
+and `LARGE_TEXT` in the same file, a phone whose text the reader has enlarged,
+where tiles stack and a size may be `min(<token>, <n>vw)` so that a long word
+stays whole (#2416, #2478). `.impeccable/design.json` lists each with its use.
+40rem is the line between a phone and a wider window.
 
 ## Elevation & Depth
 
