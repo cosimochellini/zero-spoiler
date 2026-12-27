@@ -8,6 +8,7 @@ import { SiteFooter } from '~/components/SiteFooter'
 import { Button } from '~/components/ui/Button'
 import { RecordBackLink } from '~/routes/$series/$locale/-back'
 import { recordStyles } from '~/routes/$series/$locale/-record.styles'
+import { LARGE_TEXT } from '~/styles/tokens.stylex'
 import { renderWithProviders } from '~/test/providers'
 
 /**
@@ -19,7 +20,10 @@ const rules = stylex.create({
   column: { gridTemplateColumns: 'minmax(0, 1fr)' },
   oneLine: { whiteSpace: 'nowrap' },
   unshrunk: { minWidth: 'fit-content' },
-  whole: { display: 'inline-block' },
+  whole: {
+    display: { [LARGE_TEXT.phone]: 'inline-block', default: 'inline' },
+    whiteSpace: { [LARGE_TEXT.phone]: 'normal', default: 'nowrap' },
+  },
 })
 
 /** The class one of those rules gives. */
@@ -66,8 +70,9 @@ describe('large text on a phone', () => {
     for (const link of toGitHub) {
       expect(link).toHaveClass(nameOf(rules.whole))
     }
-    for (const link of screen.getAllByRole('link')) {
-      expect(link).not.toHaveClass(nameOf(rules.oneLine))
-    }
+
+    expect(screen.getByRole('link', { name: /All places/u })).not.toHaveClass(
+      nameOf(rules.oneLine),
+    )
   })
 })

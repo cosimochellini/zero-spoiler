@@ -6,7 +6,15 @@ import { type PageEntry, usePageLinks } from '~/components/usePageLinks'
 import { useLocale, useSeriesT, useT } from '~/i18n/LocaleContext'
 import type { TranslationKey } from '~/i18n/types'
 import { useBookmark } from '~/lib/progress/BookmarkContext'
-import { color, font, leading, rule, space, text } from '~/styles/tokens.stylex'
+import {
+  color,
+  font,
+  LARGE_TEXT,
+  leading,
+  rule,
+  space,
+  text,
+} from '~/styles/tokens.stylex'
 
 export const REPOSITORY = 'https://github.com/cosimochellini/zero-spoiler'
 
@@ -124,8 +132,11 @@ const styles = stylex.create({
     textDecorationLine: 'underline',
     textUnderlineOffset: '3px',
   },
-  // A link that wraps reads as two links: whole on the next line, and wrapped
-  // only when it is wider than the page.
-  whole: { display: 'inline-block' },
+  // A link that wraps reads as two links. In large text on a phone it goes
+  // whole on the next line, and wraps only when it is wider than the page.
+  whole: {
+    display: { [LARGE_TEXT.phone]: 'inline-block', default: 'inline' },
+    whiteSpace: { [LARGE_TEXT.phone]: 'normal', default: 'nowrap' },
+  },
   lead: { color: color.ink2, fontWeight: 700 },
 })
