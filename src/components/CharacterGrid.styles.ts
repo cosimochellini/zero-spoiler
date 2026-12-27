@@ -2,6 +2,7 @@ import * as stylex from '@stylexjs/stylex'
 
 import {
   color,
+  FIT,
   font,
   LARGE_TEXT,
   leading,
@@ -35,7 +36,7 @@ export const styles = stylex.create({
   partTitle: {
     color: color.ink,
     fontFamily: font.display,
-    fontSize: text.xl,
+    fontSize: FIT.xl,
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,
@@ -81,7 +82,7 @@ export const styles = stylex.create({
     overflow: 'hidden',
     color: color.ink,
     fontFamily: font.display,
-    fontSize: text.lg,
+    fontSize: FIT.lg,
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,
@@ -91,12 +92,12 @@ export const styles = stylex.create({
   },
   shelfMeta: {
     color: color.muted,
-    flexShrink: 0,
+    flexShrink: { [LARGE_TEXT.phone]: 1, default: 0 },
     fontSize: text.xs,
     letterSpacing: '0.08em',
     lineHeight: leading.body,
     textTransform: 'uppercase',
-    whiteSpace: 'nowrap',
+    whiteSpace: { [LARGE_TEXT.phone]: 'normal', default: 'nowrap' },
   },
   shelfEpisode: {
     color: color.ink2,

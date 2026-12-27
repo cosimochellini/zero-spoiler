@@ -247,6 +247,11 @@ largest; the clamps are in `src/styles/tokens.stylex.ts` and
 - **Label** (600, uppercase, tracked): the word above or beside a value.
 - **Numeral** and **Micro** (mono, tabular figures): numbers.
 
+A heading or a name that takes the page's width is set in `FIT`, the same steps
+held to a share of the screen when large text would leave their longest words no
+room on a phone's line. No size goes under the one the usual text has, and at
+320px each still grows by half at 200% (WCAG 1.4.4, #2478).
+
 Headings balance their lines, and running text wraps `pretty`, so neither ends
 on one short word (`src/styles/global.css`, `src/routes/__root.tsx`).
 
@@ -281,12 +286,15 @@ ones (`FogLine` in `src/routes/$series/$locale/places/-index.tsx`), because one
 line suits a map's index (owner, 2026-12-16, #2077).
 
 Breakpoints are `min-width` queries in rem, written where they are used; there
-is no named scale. Three exceptions: `max-width: 39.99rem` for the bottom
-sheets, one `min-height: 32rem` paired with 40rem for a listing's controls, and
-the site bar's `max-width` queries (`BAR` in `tokens.stylex.ts`), where large
-text on a phone sets the wordmark on a row of its own and `pin.bar` grows with
-it (#1558). `.impeccable/design.json` lists each with its use. 40rem is the line
-between a phone and a wider window.
+is no named scale. Four exceptions: `max-width: 39.99rem` for the bottom sheets,
+one `min-height: 32rem` paired with 40rem for a listing's controls, and the site
+bar's `max-width` queries (`BAR` in `tokens.stylex.ts`), where large text on a
+phone sets the wordmark on a row of its own and `pin.bar` grows with it (#1558),
+and `LARGE_TEXT` in the same file, a phone whose text the reader has enlarged,
+where tiles stack (#2416, #2478). The bookmark form asks its own box instead
+(`ROOM`, container queries), because the dialog and the landing give it
+different widths. `.impeccable/design.json` lists each with its use. 40rem is
+the line between a phone and a wider window.
 
 ## Elevation & Depth
 
