@@ -70,8 +70,8 @@ function factionOf(id: string, r: Reader): Entity | undefined {
 
 /**
  * A faction's page, or `undefined` for an id that is no faction: the route
- * turns that into its 404. The head keeps the site's card, as an arc's does:
- * factions have no social pictures yet. Its bands come apart
+ * turns that into its 404. The head keeps the site's card: factions have no
+ * social pictures yet (#2471). Its bands come apart
  * (`factionBands`), as an arc page's do.
  */
 export function factionPage(id: string, r: Reader): FactionPage | undefined {

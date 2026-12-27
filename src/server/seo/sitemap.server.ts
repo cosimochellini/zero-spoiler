@@ -126,17 +126,15 @@ function suffixes(archive: ReaderArchive, regions: string[]): Suffix[] {
     ...(hasPage(series, 'abilities') ?
       pathsFor('/abilities', abilities, slug)
     : []),
-    // The arcs with a page (`arcTableOf`, #1997), with no picture yet
-    // (#2038).
+    // The arcs with a page (`arcTableOf`, #1997).
     ...(hasPage(series, 'arcs') ?
-      [
-        { path: '/arcs' },
-        ...arcTableOf(archive).arcs.map(({ arc }) => ({
-          path: `/arcs/${arc.id}`,
-        })),
-      ]
+      pathsFor(
+        '/arcs',
+        arcTableOf(archive).arcs.map(({ arc }) => arc),
+        slug,
+      )
     : []),
-    // The factions (#2005), with no picture yet either.
+    // The factions (#2005), with no picture yet (#2471).
     ...(hasPage(series, 'factions') ?
       [
         { path: '/factions' },

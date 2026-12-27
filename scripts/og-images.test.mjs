@@ -105,7 +105,7 @@ describe('the committed pictures', () => {
     const files = new Set(loaded.pictures.map((picture) => picture.file))
     const records = xml
       .matchAll(
-        /<loc>[^<]*\/(?<series>[^/]+)\/(?<locale>[a-z]{2})\/(?:abilities|characters|fruits|places)\/(?<id>[^/<]+)<\/loc>/gu,
+        /<loc>[^<]*\/(?<series>[^/]+)\/(?<locale>[a-z]{2})\/(?:abilities|arcs|characters|fruits|places)\/(?<id>[^/<]+)<\/loc>/gu,
       )
       .map((match) => match.groups)
       .toArray()
@@ -165,11 +165,27 @@ describe('what a card prints under the name', () => {
       'Village · East Blue',
     )
   })
+
+  it('is where an arc runs, in the unit of its page with no bookmark (#2038)', () => {
+    expect(lineOf('/og/one-piece/en/enies-lobby-arc.png')).toBe(
+      'Episodes 264–312',
+    )
+    expect(lineOf('/og/one-piece/it/sabaody.png')).toBe('Episodi 385–407')
+    expect(lineOf('/og/game-of-thrones/it/season-2.png')).toBe('Episodi 11–20')
+    // The anime's last arc runs on, and only the manga tells Kakin (#1431).
+    expect(lineOf('/og/hunter-x-hunter/en/election-arc.png')).toBe(
+      'From episode 137',
+    )
+    expect(lineOf('/og/hunter-x-hunter/it/kakin-arc.png')).toBe(
+      'Dal capitolo 340',
+    )
+  })
 })
 
 /** The page payload that draws a record of each kind. */
 const LOADERS = {
   ability: 'loadAbility',
+  arc: 'loadArc',
   character: 'loadCharacter',
   fruit: 'loadFruit',
   place: 'loadPlace',
@@ -232,6 +248,9 @@ describe('the name on a card', () => {
     )
     expect(cards.map(({ file }) => file)).toContain(
       '/og/game-of-thrones/en/ros.png',
+    )
+    expect(cards.map(({ file }) => file)).toContain(
+      '/og/hunter-x-hunter/it/kakin-arc.png',
     )
     expect(
       cards.filter(({ card, page, titled }) => card !== page || !titled),
@@ -356,6 +375,12 @@ describe('a card page', () => {
 
     expect(html).toContain('A &lt;b&gt; &amp; &quot;c&quot;')
     expect(html).not.toContain('class="line"')
+  })
+
+  it('keeps an arc’s name whole, a long word on one line (#2038)', () => {
+    expect(
+      pictureOf('/og/hunter-x-hunter/it/chimera-ant-arc.png').html,
+    ).toMatch(/\.name\{[^}]*overflow-wrap:normal\}/u)
   })
 
   it('hashes to a new value when anything it prints changes', () => {

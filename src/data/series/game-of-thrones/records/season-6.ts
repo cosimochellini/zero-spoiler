@@ -303,6 +303,7 @@ export const season6: ThronesSaga = {
           value: { it: 'Nessuna casata', en: 'No house' },
         },
       ],
+      chronicle: season6Chronicles['lady-crane'], // #1976
     },
     // #1949: Winterfell and the North. The show's records (Wolkan, Harald
     // Karstark, Lyanna Mormont) are the show's alone: no chapter tells them,
