@@ -1758,7 +1758,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '60:338': {
       source: ROAD6_338,
-      note: 'Books: the cached synopsis of Chapter 66 (Tyrion XII): Tyrion and Jorah in the Second Sons under Plumm, Jorah found in a random assortment of armour that he claims is of decent quality while Tyrion and Penny look for armour, and the two agreeing that they are on the losing side of the coming battle. The step rule gives 60, as Jorah’s sellsword role and relationships of 60 / 338 are.',
+      note: 'Books: the cached synopsis of Chapter 66 (Tyrion XII): Tyrion and Jorah in the Second Sons under Plumm, Jorah found in a random assortment of armour that he claims is of decent quality while Tyrion and Penny look for armour, and the two agreeing that the company will lose the coming battle. The step rule gives 60, as Jorah’s sellsword role and relationships of 60 / 338 are.',
     },
   },
   'illyrio-mopatis': {
