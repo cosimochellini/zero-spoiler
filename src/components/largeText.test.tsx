@@ -125,13 +125,18 @@ const { visual } = searchable({ id: 'test-person', name: 'Nami', ...at(5) })
 describe('large text on a phone', () => {
   // The compiler inlines the constant, so its value is only in the text: 390 px
   // at 200% is 12.2rem and 240 px at 100% is 15rem, on either side of it.
-  it('starts under 15 text widths', () => {
+  it('starts at the widths that were measured', () => {
     const tokens = readFileSync(
       path.join(import.meta.dirname, '../styles/tokens.stylex.ts'),
       'utf8',
     )
 
     expect(tokens).toContain("phone: '@media (max-width: 14.99rem)'")
+    expect(tokens).toContain("snug: '@container (max-width: 15.49rem)'")
+    expect(tokens).toContain(
+      "snugRow: '@container (min-width: 240px) and (max-width: 15.49rem)'",
+    )
+    expect(tokens).toContain("narrow: '@container (max-width: 239.99px)'")
   })
 
   it('stands a relationship’s drawing above its words', () => {
