@@ -84,6 +84,21 @@ describe('the stories a bookmark reaches', () => {
     expect(entry?.title).toBe(first?.value.title.it)
   })
 
+  it('never sends the key a story shares with other chronicles', () => {
+    // The key can tell what a scene is about; the page needs only its words.
+    const sanji = onFile('sanji')
+    const keys = (dossierOf(sanji)?.chronicle ?? []).flatMap(
+      ({ value }) => value.event ?? [],
+    )
+    const sent = JSON.stringify([
+      chronicleOf(sanji, ep(1200)),
+      chronicleRestOf('sanji', ep(1200)),
+    ])
+
+    expect(keys).toContain('stronger-than-light')
+    expect(keys.filter((key) => sent.includes(key))).toStrictEqual([])
+  })
+
   it('has nothing to say for a dossier with no chronicle', () => {
     const silent = characters.filter(
       (character) => dossierOf(character)?.chronicle === undefined,

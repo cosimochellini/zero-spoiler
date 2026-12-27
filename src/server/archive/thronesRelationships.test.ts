@@ -273,7 +273,15 @@ const STAGE_2_GROUPS: { group: string; issue: string; owners: string[] }[] = [
  * Season-1 owners with a stage-2 card filed before the stage-2 children, by
  * the issue that filed it: each leaves this list for its group's row.
  */
-const STAGE_2_EARLY: Record<string, string> = { 'dontos-hollard': '#1434' }
+/**
+ * Randyll Tarly, a stage-6 record whose book gate, Catelyn II (96), sits in
+ * stage 2, gets his book cards from the stage-6 Dorne and Reach child
+ * (#1971), as Mag the Mighty does in `STAGE_3_EARLY`.
+ */
+const STAGE_2_EARLY: Record<string, string> = {
+  'dontos-hollard': '#1434',
+  'randyll-tarly': '#1971',
+}
 
 /**
  * The owners each stage-3 relationships child authors (#1632), one row per
@@ -854,6 +862,12 @@ const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
 ]
 
 /**
+ * Owners with a stage-5 card filed outside the stage-5 relationships
+ * children, as `STAGE_2_EARLY`: Randyll Tarly's Brienne III (240).
+ */
+const STAGE_5_EARLY: Record<string, string> = { 'randyll-tarly': '#1971' }
+
+/**
  * The owners each stage-6 relationships child authors (#1943), one row per
  * cast group of #1937: its new characters and the earlier characters it
  * gives a stage-6 snapshot. Each child fills its own row's `owners`. An
@@ -986,7 +1000,41 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     // page is the Riverlands group's (#1970).
     owners: ['arya-stark', 'brusco', 'jaqen-hghar', 'lady-crane', 'waif'],
   },
-  { group: 'Meereen and the Dothraki', issue: '#1968', owners: [] },
+  {
+    group: 'Meereen and the Dothraki',
+    issue: '#1968',
+    // Tyrion's and Jorah's book sides are Tyrion's road's (#1969), Theon's
+    // and Asha's show sides to 56 the Iron Islands group's (#1970). Theon
+    // and Asha step here from "The Broken Man" (57), but are listed in the
+    // North row (#1965), which merged first.
+    owners: [
+      'aggo',
+      'barristan-selmy',
+      'daario-naharis',
+      'daenerys-targaryen',
+      'drogon',
+      'grazdan-mo-eraz',
+      'grey-worm',
+      'hizdahr-zo-loraq',
+      'irri',
+      'jhiqui',
+      'jhogo',
+      'jorah-mormont',
+      'missandei',
+      'moro',
+      'quaithe',
+      'quentyn-martell',
+      'rakharo',
+      'rhaegal',
+      'skahaz-mo-kandaq',
+      'strong-belwas',
+      'tattered-prince',
+      'tyrion-lannister',
+      'victarion-greyjoy',
+      'viserion',
+      'xaro-xhoan-daxos',
+    ],
+  },
   { group: 'Tyrion’s road and the Golden Company', issue: '#1969', owners: [] },
   {
     group: 'The Riverlands and the Iron Islands',
@@ -1013,7 +1061,28 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'walder-rivers',
     ],
   },
-  { group: 'Dorne and the Reach', issue: '#1971', owners: [] },
+  {
+    group: 'Dorne and the Reach',
+    issue: '#1971',
+    // Olenna's card on Ellaria at 60 is this group's, in her King's Landing
+    // entry; she stays in that row.
+    owners: [
+      'areo-hotah',
+      'arianne-martell',
+      'balon-swann',
+      'doran-martell',
+      'ellaria-sand',
+      'gerold-dayne',
+      'gilly',
+      'myrcella-baratheon',
+      'nymeria-sand',
+      'obara-sand',
+      'randyll-tarly',
+      'samwell-tarly',
+      'trystane-martell',
+      'tyene-sand',
+    ],
+  },
 ]
 
 /** Ids in alphabetical order. */
@@ -1142,7 +1211,7 @@ describe('Game of Thrones relationship stages', () => {
     { stage: 2, groups: STAGE_2_GROUPS, early: STAGE_2_EARLY },
     { stage: 3, groups: STAGE_3_GROUPS, early: STAGE_3_EARLY },
     { stage: 4, groups: STAGE_4_GROUPS, early: STAGE_4_EARLY },
-    { stage: 5, groups: STAGE_5_GROUPS, early: {} },
+    { stage: 5, groups: STAGE_5_GROUPS, early: STAGE_5_EARLY },
     { stage: 6, groups: STAGE_6_GROUPS, early: {} },
   ])(
     'files every stage-$stage owner in exactly one group row',
@@ -17020,8 +17089,9 @@ describe.each(LOCALES)(
       },
     )
 
-    it('keeps Hizdahr off book pages, past the stage too', () => {
-      for (const at of [271, 272, 274, archive.series.chapterCeiling]) {
+    // Stage 6 (#1968) opens his book page at Daenerys I (274), his gate.
+    it('keeps Hizdahr off book pages to his book gate', () => {
+      for (const at of [271, 272, 273]) {
         expect(projected('hizdahr-zo-loraq', ch(at), locale)).toStrictEqual([])
       }
     })
@@ -17033,22 +17103,15 @@ describe.each(LOCALES)(
       ])
     })
 
-    // A Feast for Crows tells nothing of Meereen, and the group's book pins
-    // are A Dance with Dragons' (272 on): a book reader keeps stage 4's
-    // pages through the stage and past it.
+    // A Feast for Crows tells nothing of Meereen: a book reader keeps stage
+    // 4's pages through the stage, to stage 6's first Dance pins (#1968,
+    // Daenerys I at 274).
     it.each(meereenOwners)(
       'keeps %s’s book page as stage 4 left it',
       (owner) => {
         const stage4 = projected(owner, ch(225), locale)
 
-        for (const at of [
-          271,
-          272,
-          283,
-          324,
-          343,
-          archive.series.chapterCeiling,
-        ]) {
+        for (const at of [271, 272, 273]) {
           expect(projected(owner, ch(at), locale)).toStrictEqual(stage4)
         }
         const cards = projected(owner, ch(271), locale)

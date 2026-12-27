@@ -101,8 +101,9 @@ export interface ArcBands {
 
 /**
  * One story told in an arc: a chronicle entry, and every character whose
- * chronicle tells it. A story several chronicles file at the same gate under
- * the same English title is one event, sent once with all of them.
+ * chronicle tells it. Stories several chronicles file at one gate under one
+ * event key, or one English title without a key, are one event: the first one
+ * filed is sent, with all of them. The key itself is never sent.
  */
 export interface ArcStory extends ChronicleEntry {
   subjects: StorySubject[]

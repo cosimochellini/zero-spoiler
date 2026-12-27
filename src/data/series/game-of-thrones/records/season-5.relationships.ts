@@ -1553,7 +1553,7 @@ const dorne = {
     character: 'areo-hotah',
     type: { en: 'Captain of the guards', it: 'Capitano delle guardie' },
     summary: {
-      en: 'Prince Doran’s captain. When Tyene reaches out to touch the prince, Areo brings the longaxe down: “My lady, you presume.”',
+      en: 'Prince Doran’s captain. When Tyene reaches out to touch the prince, Areo brings the longaxe down on the floor and orders Tyene off the dais.',
       it: 'Il capitano del principe Doran. Quando Tyene allunga la mano verso il principe, Areo batte l’ascia sul pavimento e le ordina di scendere dal palco.',
     },
   },
@@ -1650,7 +1650,7 @@ const dorne = {
   },
   ariArys247: {
     character: 'arys-oakheart',
-    type: { en: 'Lover', it: 'Amante' },
+    type: { en: 'Late lover', it: 'Defunto amante' },
     summary: {
       en: 'Her lover, who tells Arianne that Tywin is dead. When Areo springs the trap, Arys charges the barge to protect the two princesses, and Areo’s longaxe kills Arys.',
       it: 'L’amante, che dice ad Arianne che Tywin è morto. Quando Areo fa scattare la trappola, Arys carica la chiatta per difendere le due principesse, e l’ascia di Areo uccide Arys.',
@@ -1706,7 +1706,7 @@ const dorne = {
   },
   ariArys266: {
     character: 'arys-oakheart',
-    type: { en: 'Lover', it: 'Amante' },
+    type: { en: 'Late lover', it: 'Defunto amante' },
     summary: {
       en: 'Her lover, killed on the Greenblood. In the tower Arianne thinks of what she lost with Arys.',
       it: 'L’amante, ucciso sul Sangue Verde. Nella torre Arianne pensa a quello che ha perso con Arys.',
@@ -1740,10 +1740,10 @@ const dorne = {
   },
   gerArys247: {
     character: 'arys-oakheart',
-    type: { en: 'Rival knight', it: 'Cavaliere rivale' },
+    type: { en: 'Late rival knight', it: 'Defunto cavaliere rivale' },
     summary: {
-      en: 'Myrcella’s Kingsguard knight, wary of Gerold. Arys dies on the Greenblood, charging Areo’s barge.',
-      it: 'Il cavaliere della Guardia reale di Myrcella, che diffida di Gerold. Arys muore sul Sangue Verde caricando la chiatta di Areo.',
+      en: 'Myrcella’s Kingsguard knight, who was wary of Gerold. Arys died on the Greenblood, charging Areo’s barge.',
+      it: 'Il cavaliere della Guardia reale di Myrcella, che diffidava di Gerold. Arys è morto sul Sangue Verde caricando la chiatta di Areo.',
     },
   },
   gerAreo247: {
@@ -2787,6 +2787,115 @@ const kingsLanding6 = {
   },
 } satisfies Record<string, Relationship>
 
+// Stage 6, Meereen and the Dothraki (#1968): Hizdahr in the books. The show's
+// Hizdahr keeps the cards he died with.
+const meereen6 = {
+  hizDaenerys274: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen who rules Meereen, whom he asks for the sixth time to reopen the fighting pits. She refuses again.',
+      it: 'La regina che governa Meereen, a cui chiede per la sesta volta di riaprire le fosse da combattimento. Lei rifiuta di nuovo.',
+    },
+  },
+  hizDaenerys283: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen who rules Meereen. He asked her for the seventh time to reopen the fighting pits, bringing former fighters who asked to fight again, and she promised to think on it.',
+      it: 'La regina che governa Meereen. Per la settima volta le ha chiesto di riaprire le fosse da combattimento, portando ex combattenti che chiedevano di tornare a combattere, e lei ha promesso di pensarci.',
+    },
+  },
+  hizDaenerys295: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he would wed', it: 'Regina che vuole sposare' },
+    summary: {
+      en: 'The queen who rules Meereen, to whom a priestess of the Graces put him forward as a husband. Hizdahr promised to end the killings by the Sons of the Harpy; if Meereen has ninety days of peace, she will accept him.',
+      it: 'La regina che governa Meereen, a cui una sacerdotessa delle Grazie lo ha proposto come marito. Hizdahr ha promesso di fermare le uccisioni dei Figli dell’Arpia; se Meereen avrà novanta giorni di pace, lei lo accetterà.',
+    },
+  },
+  hizSkahaz295: {
+    character: 'skahaz-mo-kandaq',
+    type: { en: 'Commander of the watch', it: 'Comandante della guardia' },
+    summary: {
+      en: 'The shaven-headed noble who commands the queen’s city watch. Hizdahr told the queen that Skahaz would soon have Hizdahr confessing to anything.',
+      it: 'Il nobile dal capo rasato che comanda la guardia cittadina della regina. Hizdahr ha detto alla regina che Skahaz farebbe presto confessare qualunque cosa a Hizdahr.',
+    },
+  },
+  hizDaenerys308: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Betrothed', it: 'Promessa sposa' },
+    summary: {
+      en: 'The queen, who has agreed to marry him for the good of the city. Over dinner Hizdahr told her that Yunkai will make peace for a price and the freedom to go on trading slaves.',
+      it: 'La regina, che ha accettato di sposarlo per il bene della città. A cena Hizdahr le ha detto che Yunkai farà la pace in cambio di un prezzo e della libertà di continuare a commerciare schiavi.',
+    },
+  },
+  hizDaenerys315: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'The queen, whom he married for the peace of Meereen. The marriage made Hizdahr king.',
+      it: 'La regina, che ha sposato per la pace di Meereen. Il matrimonio ha fatto di Hizdahr un re.',
+    },
+  },
+  hizDaenerys322: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, the queen. At Hizdahr’s feast the peace with Yunkai was sealed, and she gave hostages for it.',
+      it: 'Sua moglie, la regina. Al banchetto di Hizdahr è stata suggellata la pace con Yunkai, e lei ha consegnato degli ostaggi per garantirla.',
+    },
+  },
+  hizSkahaz322: {
+    character: 'skahaz-mo-kandaq',
+    type: { en: 'Noble of Meereen', it: 'Nobile di Meereen' },
+    summary: {
+      en: 'The shaven-headed noble who commanded the queen’s city watch, until Hizdahr gave the command to a cousin of Hizdahr’s.',
+      it: 'Il nobile dal capo rasato che comandava la guardia cittadina della regina, finché Hizdahr non ha affidato il comando a un proprio cugino.',
+    },
+  },
+  hizDaenerys324: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, the queen, who sat beside him in the royal box at the reopening of the great pit. When Drogon came down into the pit, she climbed on the dragon’s back and flew away.',
+      it: 'Sua moglie, la regina, che sedeva accanto a lui nel palco reale alla riapertura della grande fossa. Quando Drogon è sceso nella fossa, lei è salita in groppa al drago ed è volata via.',
+    },
+  },
+  hizDrogon324: {
+    character: 'drogon',
+    type: { en: 'Queen’s dragon', it: 'Drago della regina' },
+    summary: {
+      en: 'The black dragon, who came down into the great pit drawn by the blood. Hizdahr called on the spearmen to kill Drogon.',
+      it: 'Il drago nero, sceso nella grande fossa attirato dal sangue. Hizdahr ha ordinato ai lancieri di uccidere Drogon.',
+    },
+  },
+  hizBelwas324: {
+    character: 'strong-belwas',
+    type: { en: 'Queen’s guard', it: 'Guardia della regina' },
+    summary: {
+      en: 'The queen’s eunuch guard, who ate the honeyed locusts offered in the royal box and fell sick.',
+      it: 'L’eunuco di guardia alla regina, che ha mangiato le locuste al miele offerte nel palco reale e si è sentito male.',
+    },
+  },
+  hizBarristan327: {
+    character: 'barristan-selmy',
+    type: { en: 'Queen’s knight', it: 'Cavaliere della regina' },
+    summary: {
+      en: 'The old knight of the queen’s guard, whom Hizdahr keeps away from the Yunkish guests while pit fighters guard the king.',
+      it: 'Il vecchio cavaliere della guardia della regina, che Hizdahr tiene lontano dagli ospiti di Yunkai mentre a fare la guardia al re sono i combattenti delle fosse.',
+    },
+  },
+  hizBarristan339: {
+    character: 'barristan-selmy',
+    type: { en: 'Queen’s knight', it: 'Cavaliere della regina' },
+    summary: {
+      en: 'The old knight of the queen’s guard, who came to the king’s chambers at night and accused Hizdahr of the poisoning. Barristan killed Hizdahr’s pit-fighter guard and said he would take Hizdahr to a cell until the queen returns.',
+      it: 'Il vecchio cavaliere della guardia della regina, venuto di notte nelle stanze del re ad accusare Hizdahr dell’avvelenamento. Barristan ha ucciso il combattente delle fosse che faceva la guardia a Hizdahr e ha detto che avrebbe portato Hizdahr in una cella fino al ritorno della regina.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 const riverlands6 = {
   // Genna, the books: Jaime VII (270), her talk with Jaime in the past.
   genCersei270: {
@@ -3091,6 +3200,418 @@ const wall6 = {
     summary: {
       en: 'The Lord Commander he served. Olly brings Jon out with word of Jon’s uncle, and is the last to stab him.',
       it: 'Il Lord Comandante che ha servito. Olly attira Jon fuori con una notizia sullo zio di Jon, ed è l’ultimo a pugnalarlo.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Stage 6, Dorne and the Reach (#1971): the stage-6 snapshots of Doran,
+ * Areo, Trystane, the Sand Snakes, Arianne and Gerold Dayne. The show:
+ * "The Red Woman" (51), where Ellaria's coup kills Doran, Areo and
+ * Trystane, and "The Winds of Winter" (60), the alliance in the Water
+ * Gardens (Game of Thrones Wiki, the episode pages and Ellaria Sand and
+ * Obara Sand). The books: The Watcher (310), Areo's chapter, where Doran
+ * frees the Sand Snakes and Arianne and sends them on their errands (A
+ * Wiki of Ice and Fire, Chapter 38 and each one's page); Balon hunts
+ * Darkstar in the epilogue (344), as his and Gerold's role steps hold.
+ */
+const dorne6 = {
+  // Doran, the show: "The Red Woman" (51), his death.
+  dorEllaria51: {
+    character: 'ellaria-sand',
+    type: { en: 'Killer', it: 'Assassina' },
+    summary: {
+      en: 'Oberyn’s paramour, whom Doran forgave. In the Water Gardens, as word comes that Myrcella is dead, Ellaria stabs Doran and leaves him to bleed to death. Doran begs her to spare his son, and Ellaria refuses.',
+      it: 'L’amante di Oberyn, che Doran aveva perdonato. Nei Giardini dell’Acqua, mentre arriva la notizia della morte di Myrcella, Ellaria pugnala Doran e lo lascia morire dissanguato. Doran la supplica di risparmiare il figlio, ed Ellaria rifiuta.',
+    },
+  },
+  dorAreo51: {
+    character: 'areo-hotah',
+    type: { en: 'Captain of his guards', it: 'Capitano delle guardie' },
+    summary: {
+      en: 'The captain of his guards, stabbed in the back and killed as Ellaria strikes at Doran. The other guards do nothing.',
+      it: 'Il capitano delle guardie del principe, pugnalato alle spalle e ucciso mentre Ellaria colpisce Doran. Le altre guardie non fanno nulla.',
+    },
+  },
+  dorTrystane51: {
+    character: 'trystane-martell',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son. Dying, Doran begs Ellaria to spare Trystane, but Ellaria has already sent Obara to kill Trystane aboard his ship.',
+      it: 'Il figlio. Morente, Doran supplica Ellaria di risparmiare Trystane, ma Ellaria ha già mandato Obara a uccidere Trystane sulla nave.',
+    },
+  },
+  dorMyrcella51: {
+    character: 'myrcella-baratheon',
+    type: {
+      en: 'Son’s late betrothed',
+      it: 'Defunta promessa sposa del figlio',
+    },
+    summary: {
+      en: 'Cersei’s daughter. Doran’s maester brings word that Myrcella has died of poison, just before Ellaria strikes.',
+      it: 'La figlia di Cersei. Il maestro di Doran porta la notizia che Myrcella è morta avvelenata, poco prima che Ellaria colpisca.',
+    },
+  },
+  // Doran, the books: The Watcher (310).
+  dorArianne310: {
+    character: 'arianne-martell',
+    type: { en: 'Daughter and heir', it: 'Figlia ed erede' },
+    summary: {
+      en: 'His daughter, free again and seated at his right at the feast for Ser Balon. Arianne stays with Doran after Doran sends the Sand Snakes on their tasks.',
+      it: 'La figlia, di nuovo libera e seduta alla destra del padre al banchetto per ser Balon. Arianne resta con Doran dopo che il principe ha affidato i loro compiti alle Serpi delle Sabbie.',
+    },
+  },
+  dorBalon310: {
+    character: 'balon-swann',
+    type: { en: 'Kingsguard guest', it: 'Ospite della Guardia reale' },
+    summary: {
+      en: 'The Kingsguard knight who brings the Mountain’s skull and asks Doran to take Dorne’s seat on the small council. Doran has word that the queen means to have his own son killed on the road, and Balon’s dislike of a sea voyage confirms it.',
+      it: 'Il cavaliere della Guardia reale che porta il teschio della Montagna e chiede a Doran di prendere il seggio di Dorne nel concilio ristretto. Doran ha saputo che la regina vuole far uccidere il figlio del principe lungo la strada, e la riluttanza di Balon a viaggiare per mare glielo conferma.',
+    },
+  },
+  dorObara310: {
+    character: 'obara-sand',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'Oberyn’s eldest daughter, freed from the Spear Tower. Once Obara swears loyalty, Doran sends her to lead Ser Balon to High Hermitage, to hunt Gerold Dayne.',
+      it: 'La figlia maggiore di Oberyn, liberata dalla torre. Dopo che Obara ha giurato fedeltà a Doran, il principe la manda a guidare ser Balon ad Alto Eremo, a caccia di Gerold Dayne.',
+    },
+  },
+  dorNymeria310: {
+    character: 'nymeria-sand',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'Lady Nym, freed from the Spear Tower. Doran sends Nym to King’s Landing with Myrcella, to take Dorne’s seat on the small council.',
+      it: 'Lady Nym, liberata dalla torre. Doran manda Nym ad Approdo del Re con Myrcella, a prendere il seggio di Dorne nel concilio ristretto.',
+    },
+  },
+  dorTyene310: {
+    character: 'tyene-sand',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'Oberyn’s daughter, freed from the Spear Tower. Doran sends Tyene to King’s Landing to get close to the new High Septon.',
+      it: 'La figlia di Oberyn, liberata dalla torre. Doran manda Tyene ad Approdo del Re ad avvicinare il nuovo Alto Septon.',
+    },
+  },
+  // Areo, the show: "The Red Woman" (51), his death.
+  areDoran51: {
+    character: 'doran-martell',
+    type: { en: 'Prince', it: 'Principe' },
+    summary: {
+      en: 'The Prince of Dorne, whom Areo guards in the Water Gardens. As Ellaria stabs Doran, Areo is stabbed in the back and killed.',
+      it: 'Il principe di Dorne, che Areo scorta nei Giardini dell’Acqua. Mentre Ellaria pugnala Doran, Areo viene pugnalato alle spalle e ucciso.',
+    },
+  },
+  areEllaria51: {
+    character: 'ellaria-sand',
+    type: { en: 'Prince’s killer', it: 'Assassina del principe' },
+    summary: {
+      en: 'Oberyn’s paramour, who once knelt to Doran. In the Water Gardens Ellaria kills the prince while one of the Sand Snakes kills Areo.',
+      it: 'L’amante di Oberyn, che un tempo si era inginocchiata davanti a Doran. Nei Giardini dell’Acqua Ellaria uccide il principe mentre una delle Serpi delle Sabbie uccide Areo.',
+    },
+  },
+  // Areo, the books: The Watcher (310), his own chapter.
+  areDoran310: {
+    character: 'doran-martell',
+    type: { en: 'Prince', it: 'Principe' },
+    summary: {
+      en: 'The Prince of Dorne, who feasts Ser Balon at Sunspear. Afterwards Doran shares his plans with Arianne and the Sand Snakes while Areo stands guard.',
+      it: 'Il principe di Dorne, che accoglie ser Balon con un banchetto a Lancia del Sole. Poi Doran rivela i propri piani ad Arianne e alle Serpi delle Sabbie, mentre Areo fa la guardia.',
+    },
+  },
+  areBalon310: {
+    character: 'balon-swann',
+    type: { en: 'Kingsguard guest', it: 'Ospite della Guardia reale' },
+    summary: {
+      en: 'The Kingsguard knight who brings the Mountain’s skull. Areo judges Balon a harder foe than Arys was, and wonders whether it will come to a fight.',
+      it: 'Il cavaliere della Guardia reale che porta il teschio della Montagna. Areo giudica Balon un avversario più duro di quanto fosse Arys, e si chiede se si arriverà a combattere.',
+    },
+  },
+  areObara310: {
+    character: 'obara-sand',
+    type: { en: 'Oberyn’s daughter', it: 'Figlia di Oberyn' },
+    summary: {
+      en: 'Oberyn’s eldest bastard daughter, freed from the Spear Tower. At the feast Obara pours out her wine rather than drink to King Tommen.',
+      it: 'La figlia bastarda maggiore di Oberyn, liberata dalla torre. Al banchetto Obara versa a terra il vino piuttosto che brindare a re Tommen.',
+    },
+  },
+  areArianne310: {
+    character: 'arianne-martell',
+    type: { en: 'Princess', it: 'Principessa' },
+    summary: {
+      en: 'Prince Doran’s daughter, free again, seated at her father’s right at the feast.',
+      it: 'La figlia del principe Doran, di nuovo libera, seduta alla destra del padre al banchetto.',
+    },
+  },
+  areEllaria310: {
+    character: 'ellaria-sand',
+    type: { en: 'Oberyn’s paramour', it: 'Amante di Oberyn' },
+    summary: {
+      en: 'Oberyn’s paramour, who begs that the Mountain’s death be an end to vengeance. Doran sends Ellaria to her daughters.',
+      it: 'L’amante di Oberyn, che chiede che la morte della Montagna metta fine alla vendetta. Doran manda Ellaria dalle figlie.',
+    },
+  },
+  // Trystane, the show: "The Red Woman" (51), his death.
+  tryObara51: {
+    character: 'obara-sand',
+    type: { en: 'Killer', it: 'Assassina' },
+    summary: {
+      en: 'Oberyn’s eldest daughter, who boards his ship with another Sand Snake to kill him. Trystane chooses to fight the other, and Obara drives a spear through the back of his head.',
+      it: 'La figlia maggiore di Oberyn, che sale sulla nave di Trystane con un’altra Serpe delle Sabbie per ucciderlo. Trystane sceglie di battersi con l’altra, e Obara gli trafigge la nuca con la lancia.',
+    },
+  },
+  tryMyrcella51: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Late betrothed', it: 'Defunta promessa sposa' },
+    summary: {
+      en: 'His betrothed, poisoned by Ellaria’s farewell kiss. Myrcella died on the voyage to King’s Landing.',
+      it: 'La promessa sposa, avvelenata dal bacio d’addio di Ellaria. Myrcella è morta durante il viaggio verso Approdo del Re.',
+    },
+  },
+  tryDoran51: {
+    character: 'doran-martell',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'The Prince of Dorne, killed by Ellaria in the Water Gardens.',
+      it: 'Il principe di Dorne, ucciso da Ellaria nei Giardini dell’Acqua.',
+    },
+  },
+  // Obara, the show: "The Red Woman" (51) and "The Winds of Winter" (60).
+  obaTrystane51: {
+    character: 'trystane-martell',
+    type: { en: 'Cousin she kills', it: 'Cugino che uccide' },
+    summary: {
+      en: 'Prince Doran’s son. Obara and a sister board Trystane’s ship to kill him. As Trystane faces the sister, Obara drives a spear through the back of his head.',
+      it: 'Il figlio del principe Doran. Obara e una sorella salgono sulla nave di Trystane per ucciderlo. Mentre Trystane affronta la sorella, Obara gli trafigge la nuca con la lancia.',
+    },
+  },
+  obaEllaria51: {
+    character: 'ellaria-sand',
+    type: { en: 'Father’s paramour', it: 'Amante del padre' },
+    summary: {
+      en: 'Oberyn’s paramour, who sends Obara to kill Trystane while Ellaria herself kills Prince Doran.',
+      it: 'L’amante di Oberyn, che manda Obara a uccidere Trystane mentre lei stessa uccide il principe Doran.',
+    },
+  },
+  obaDoran51: {
+    character: 'doran-martell',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, the Prince of Dorne, killed by Ellaria in the Water Gardens.',
+      it: 'Lo zio, il principe di Dorne, ucciso da Ellaria nei Giardini dell’Acqua.',
+    },
+  },
+  obaBronn51: {
+    character: 'bronn',
+    type: { en: 'Former fellow prisoner', it: 'Ex compagno di prigionia' },
+    summary: {
+      en: 'Jaime’s companion, who was released from the cells while Obara tried to sleep.',
+      it: 'Il compagno di Jaime, liberato dalle celle mentre Obara cercava di dormire.',
+    },
+  },
+  obaAreo51: {
+    character: 'areo-hotah',
+    type: { en: 'Prince’s late captain', it: 'Defunto capitano del principe' },
+    summary: {
+      en: 'Prince Doran’s captain, who once brought Obara from the cells. Areo is killed beside the prince.',
+      it: 'Il capitano del principe Doran, che un tempo ha portato Obara fuori dalle celle. Areo viene ucciso accanto al principe.',
+    },
+  },
+  obaOlenna60: {
+    character: 'olenna-tyrell',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'Olenna Tyrell, in mourning for her son and grandchildren. In the Water Gardens Olenna cuts Obara short when Obara tries to speak, and hears Ellaria’s offer of an alliance against Cersei.',
+      it: 'Olenna Tyrell, in lutto per il figlio e i nipoti. Nei Giardini dell’Acqua Olenna zittisce Obara quando Obara prova a parlare, e ascolta l’offerta di Ellaria: un’alleanza contro Cersei.',
+    },
+  },
+  obaVarys60: {
+    character: 'varys',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The former master of whisperers, who steps out in the Water Gardens and names the alliance’s aim: fire and blood.',
+      it: 'L’ex maestro dei sussurri, che nei Giardini dell’Acqua si fa avanti e dice lo scopo dell’alleanza: fuoco e sangue.',
+    },
+  },
+  obaEllaria60: {
+    character: 'ellaria-sand',
+    type: { en: 'Father’s paramour', it: 'Amante del padre' },
+    summary: {
+      en: 'Oberyn’s paramour, who holds Dorne with the Sand Snakes. Ellaria offers Olenna justice and vengeance against Cersei.',
+      it: 'L’amante di Oberyn, che tiene Dorne con le Serpi delle Sabbie. Ellaria offre a Olenna giustizia e vendetta contro Cersei.',
+    },
+  },
+  // Obara, the books: The Watcher (310).
+  obaDoran310: {
+    character: 'doran-martell',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, the Prince of Dorne, who frees her from the Spear Tower. After the feast for Ser Balon, Doran has Obara swear loyalty, then sends her to lead Balon to High Hermitage to hunt Gerold Dayne.',
+      it: 'Lo zio, il principe di Dorne, che la fa uscire dalla torre. Dopo il banchetto per ser Balon, Doran le fa giurare fedeltà, poi la manda a guidare Balon ad Alto Eremo, a caccia di Gerold Dayne.',
+    },
+  },
+  obaBalon310: {
+    character: 'balon-swann',
+    type: { en: 'Kingsguard knight', it: 'Cavaliere della Guardia reale' },
+    summary: {
+      en: 'The Kingsguard knight who brings the Mountain’s skull to Sunspear. At the feast Obara pours out her wine rather than drink to King Tommen. Obara is to lead Balon to High Hermitage.',
+      it: 'Il cavaliere della Guardia reale che porta a Lancia del Sole il teschio della Montagna. Al banchetto Obara versa a terra il vino piuttosto che brindare a re Tommen. Obara dovrà guidare Balon ad Alto Eremo.',
+    },
+  },
+  obaGerold310: {
+    character: 'gerold-dayne',
+    type: { en: 'Quarry', it: 'Preda' },
+    summary: {
+      en: 'The Darkstar, who maimed Myrcella. Obara is to lead Ser Balon to Gerold’s seat at High Hermitage to hunt Gerold down.',
+      it: 'Stella Nera, che ha sfregiato Myrcella. Obara dovrà guidare ser Balon ad Alto Eremo, la sede di Gerold, per dare la caccia a Gerold.',
+    },
+  },
+  obaNymeria310: {
+    character: 'nymeria-sand',
+    type: { en: 'Half-sister', it: 'Sorellastra' },
+    summary: {
+      en: 'Lady Nym, a half-sister, freed with Obara. Prince Doran sends Nym to King’s Landing to take Dorne’s seat on the small council.',
+      it: 'Lady Nym, una sorellastra, liberata insieme a Obara. Il principe Doran manda Nym ad Approdo del Re a prendere il seggio di Dorne nel concilio ristretto.',
+    },
+  },
+  obaTyene310: {
+    character: 'tyene-sand',
+    type: { en: 'Half-sister', it: 'Sorellastra' },
+    summary: {
+      en: 'A half-sister, freed with Obara. Prince Doran sends Tyene to King’s Landing to win the trust of the new High Septon.',
+      it: 'Una sorellastra, liberata insieme a Obara. Il principe Doran manda Tyene ad Approdo del Re a conquistare la fiducia del nuovo Alto Septon.',
+    },
+  },
+  // Nymeria, the books: The Watcher (310).
+  nymDoran310: {
+    character: 'doran-martell',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, who frees her from the Spear Tower. After the feast for Ser Balon, Doran sends Nym to King’s Landing with Myrcella, to take Dorne’s seat on the small council.',
+      it: 'Lo zio, che la fa uscire dalla torre. Dopo il banchetto per ser Balon, Doran manda Nym ad Approdo del Re con Myrcella, a prendere il seggio di Dorne nel concilio ristretto.',
+    },
+  },
+  nymMyrcella310: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Princess', it: 'Principessa' },
+    summary: {
+      en: 'Cersei’s daughter, whom Nym is to take back to King’s Landing.',
+      it: 'La figlia di Cersei, che Nym dovrà riportare ad Approdo del Re.',
+    },
+  },
+  nymObara310: {
+    character: 'obara-sand',
+    type: { en: 'Half-sister', it: 'Sorellastra' },
+    summary: {
+      en: 'Her elder half-sister, freed with Nym. Obara is to lead Ser Balon to High Hermitage.',
+      it: 'La sorellastra maggiore, liberata insieme a Nym. Obara dovrà guidare ser Balon ad Alto Eremo.',
+    },
+  },
+  nymTyene310: {
+    character: 'tyene-sand',
+    type: { en: 'Half-sister', it: 'Sorellastra' },
+    summary: {
+      en: 'A half-sister, freed with Nym, who is to go to King’s Landing too and win the trust of the new High Septon.',
+      it: 'Una sorellastra, liberata insieme a Nym, che dovrà andare anche lei ad Approdo del Re e conquistare la fiducia del nuovo Alto Septon.',
+    },
+  },
+  // Tyene, the books: The Watcher (310).
+  tyeDoran310: {
+    character: 'doran-martell',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, who frees her from the Spear Tower. After the feast for Ser Balon, Doran sends Tyene to King’s Landing to get close to the new High Septon.',
+      it: 'Lo zio, che la fa uscire dalla torre. Dopo il banchetto per ser Balon, Doran manda Tyene ad Approdo del Re ad avvicinare il nuovo Alto Septon.',
+    },
+  },
+  tyeMyrcella310: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Princess', it: 'Principessa' },
+    summary: {
+      en: 'Cersei’s daughter, whom Nym is to take back to King’s Landing.',
+      it: 'La figlia di Cersei, che Nym dovrà riportare ad Approdo del Re.',
+    },
+  },
+  tyeNymeria310: {
+    character: 'nymeria-sand',
+    type: { en: 'Half-sister', it: 'Sorellastra' },
+    summary: {
+      en: 'Lady Nym, a half-sister freed with Tyene. Nym is to take Dorne’s seat on the small council.',
+      it: 'Lady Nym, una sorellastra liberata insieme a Tyene. Nym dovrà prendere il seggio di Dorne nel concilio ristretto.',
+    },
+  },
+  tyeObara310: {
+    character: 'obara-sand',
+    type: { en: 'Half-sister', it: 'Sorellastra' },
+    summary: {
+      en: 'Her eldest half-sister, freed with Tyene. Obara is to lead Ser Balon to High Hermitage.',
+      it: 'La sorellastra maggiore, liberata insieme a Tyene. Obara dovrà guidare ser Balon ad Alto Eremo.',
+    },
+  },
+  // Arianne, the books: The Watcher (310).
+  ariDoran310: {
+    character: 'doran-martell',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Her father, who has freed her and seats her at his right at the feast for Ser Balon. After Doran sends the Sand Snakes on their tasks, Arianne stays with him.',
+      it: 'Il padre, che l’ha liberata e la fa sedere alla propria destra al banchetto per ser Balon. Dopo che Doran ha affidato i loro compiti alle Serpi delle Sabbie, Arianne resta con lui.',
+    },
+  },
+  ariBalon310: {
+    character: 'balon-swann',
+    type: { en: 'Kingsguard guest', it: 'Ospite della Guardia reale' },
+    summary: {
+      en: 'The Kingsguard knight who brings the Mountain’s skull to Sunspear. Arianne flirts with Balon, but he is harder to sway than Arys was.',
+      it: 'Il cavaliere della Guardia reale che porta a Lancia del Sole il teschio della Montagna. Arianne flirta con Balon, ma lui è più difficile da convincere di quanto fosse Arys.',
+    },
+  },
+  ariMyrcella310: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Princess', it: 'Principessa' },
+    summary: {
+      en: 'Cersei’s daughter, scarred on the Greenblood. Arianne has persuaded Myrcella to tell Ser Balon that Gerold Dayne killed Arys.',
+      it: 'La figlia di Cersei, sfregiata sul Sangue Verde. Arianne ha convinto Myrcella a dire a ser Balon che è stato Gerold Dayne a uccidere Arys.',
+    },
+  },
+  ariGerold310: {
+    character: 'gerold-dayne',
+    type: { en: 'Fugitive', it: 'Fuggitivo' },
+    summary: {
+      en: 'The Darkstar, who maimed Myrcella and escaped. Obara is to lead Ser Balon to High Hermitage to hunt Gerold.',
+      it: 'Stella Nera, che ha sfregiato Myrcella ed è fuggito. Obara dovrà guidare ser Balon ad Alto Eremo, a caccia di Gerold.',
+    },
+  },
+  ariArys310: {
+    character: 'arys-oakheart',
+    type: { en: 'Late lover', it: 'Defunto amante' },
+    summary: {
+      en: 'Her lover, killed on the Greenblood.',
+      it: 'L’amante, ucciso sul Sangue Verde.',
+    },
+  },
+  // Gerold, the books: The Watcher (310) and the epilogue (344).
+  gerArianne310: {
+    character: 'arianne-martell',
+    type: { en: 'Princess', it: 'Principessa' },
+    summary: {
+      en: 'Prince Doran’s daughter, freed from the Spear Tower.',
+      it: 'La figlia del principe Doran, uscita dalla torre.',
+    },
+  },
+  gerBalon310: {
+    character: 'balon-swann',
+    type: { en: 'Hunter', it: 'Cacciatore' },
+    summary: {
+      en: 'A knight of the Kingsguard, whom Obara is to lead to High Hermitage to hunt Gerold.',
+      it: 'Un cavaliere della Guardia reale, che Obara dovrà guidare ad Alto Eremo a caccia di Gerold.',
+    },
+  },
+  gerBalon344: {
+    character: 'balon-swann',
+    type: { en: 'Hunter', it: 'Cacciatore' },
+    summary: {
+      en: 'A knight of the Kingsguard, who blames Gerold for Arys’s death as well as for Myrcella’s wound. Balon is hunting Gerold in Dorne.',
+      it: 'Un cavaliere della Guardia reale, che attribuisce a Gerold la morte di Arys oltre alla ferita di Myrcella. Balon dà la caccia a Gerold a Dorne.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -3771,6 +4292,31 @@ export const season5Relationships = {
         dorne.dorAreo247,
       ],
     },
+    // Stage 6 (#1971). The show: "The Red Woman" (51), where he dies and
+    // keeps the cards he died with. The books: The Watcher (310).
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dorne6.dorEllaria51,
+        dorne6.dorAreo51,
+        dorne6.dorTrystane51,
+        dorne6.dorMyrcella51,
+      ],
+    },
+    {
+      episode: 51,
+      chapter: 310,
+      source: 'chapter',
+      value: [
+        dorne6.dorArianne310,
+        dorne6.dorBalon310,
+        dorne6.dorObara310,
+        dorne6.dorNymeria310,
+        dorne6.dorTyene310,
+      ],
+    },
   ],
   // The show: "Unbowed, Unbent, Unbroken" (46), his gate, and "The Dance
   // of Dragons" (49). The books: The Captain of Guards (228), his gate, and
@@ -3824,6 +4370,26 @@ export const season5Relationships = {
         dorne.areObara228,
       ],
     },
+    // Stage 6 (#1971). The show: "The Red Woman" (51), where he dies and
+    // keeps the cards he died with. The books: The Watcher (310).
+    {
+      episode: 51,
+      chapter: 344,
+      source: 'episode',
+      value: [dorne6.areDoran51, dorne6.areEllaria51, dorne.areObara49],
+    },
+    {
+      episode: 51,
+      chapter: 310,
+      source: 'chapter',
+      value: [
+        dorne6.areDoran310,
+        dorne6.areBalon310,
+        dorne6.areObara310,
+        dorne6.areArianne310,
+        dorne6.areEllaria310,
+      ],
+    },
   ],
   // Show only: "Unbowed, Unbent, Unbroken" (46), his gate, "The Dance of
   // Dragons" (49) and "Mother's Mercy" (50).
@@ -3860,6 +4426,14 @@ export const season5Relationships = {
         dorne.tryJaime49,
         dorne.tryBronn49,
       ],
+    },
+    // Stage 6 (#1971): "The Red Woman" (51), where he dies, ordered at
+    // The Watcher (310), as his status is.
+    {
+      episode: 51,
+      chapter: 310,
+      source: 'episode',
+      value: [dorne6.tryObara51, dorne6.tryMyrcella51, dorne6.tryDoran51],
     },
   ],
   // The show: "Sons of the Harpy" (44), her gate, to "The Dance of Dragons"
@@ -3926,6 +4500,45 @@ export const season5Relationships = {
         dorne.obaTyene228,
       ],
     },
+    // Stage 6 (#1971). The show: "The Red Woman" (51), ordered at The
+    // Watcher (310) as her role is, and "The Winds of Winter" (60). The
+    // books: The Watcher (310), where she is freed.
+    {
+      episode: 51,
+      chapter: 310,
+      source: 'episode',
+      value: [
+        dorne6.obaTrystane51,
+        dorne6.obaEllaria51,
+        dorne6.obaDoran51,
+        dorne6.obaAreo51,
+        dorne6.obaBronn51,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dorne6.obaOlenna60,
+        dorne6.obaVarys60,
+        dorne6.obaEllaria60,
+        dorne6.obaTrystane51,
+        dorne6.obaDoran51,
+      ],
+    },
+    {
+      episode: 51,
+      chapter: 310,
+      source: 'chapter',
+      value: [
+        dorne6.obaDoran310,
+        dorne6.obaBalon310,
+        dorne6.obaGerold310,
+        dorne6.obaNymeria310,
+        dorne6.obaTyene310,
+      ],
+    },
   ],
   // Books only: The Captain of Guards (228), her gate. The Spear Tower holds
   // her for the rest of the stage.
@@ -3942,6 +4555,19 @@ export const season5Relationships = {
         dorne.nymCersei228,
       ],
     },
+    // Stage 6 (#1971): The Watcher (310), where she is freed.
+    {
+      episode: 51,
+      chapter: 310,
+      source: 'chapter',
+      value: [
+        dorne6.nymDoran310,
+        dorne6.nymMyrcella310,
+        dorne6.nymObara310,
+        dorne6.nymTyene310,
+        dorne.nymCersei228,
+      ],
+    },
   ],
   // Books only: The Captain of Guards (228), her gate, as Nymeria's.
   'tyene-sand': [
@@ -3955,6 +4581,19 @@ export const season5Relationships = {
         dorne.tyeOberyn228,
         dorne.tyeMyrcella228,
         dorne.tyeNymeria228,
+      ],
+    },
+    // Stage 6 (#1971): The Watcher (310), where she is freed.
+    {
+      episode: 51,
+      chapter: 310,
+      source: 'chapter',
+      value: [
+        dorne6.tyeDoran310,
+        dorne6.tyeMyrcella310,
+        dorne6.tyeNymeria310,
+        dorne6.tyeObara310,
+        dorne.tyeOberyn228,
       ],
     },
   ],
@@ -4004,6 +4643,19 @@ export const season5Relationships = {
         dorne.ariBalon266,
       ],
     },
+    // Stage 6 (#1971): The Watcher (310), where she is free again.
+    {
+      episode: 51,
+      chapter: 310,
+      source: 'chapter',
+      value: [
+        dorne6.ariDoran310,
+        dorne6.ariBalon310,
+        dorne6.ariMyrcella310,
+        dorne6.ariGerold310,
+        dorne6.ariArys310,
+      ],
+    },
   ],
   // Books only: The Queenmaker (247), his gate, and The Princess in the
   // Tower (266), which tells his blow.
@@ -4026,6 +4678,32 @@ export const season5Relationships = {
       value: [
         dorne.gerMyrcella266,
         dorne.gerArianne266,
+        dorne.gerArys247,
+        dorne.gerAreo266,
+      ],
+    },
+    // Stage 6 (#1971): The Watcher (310), which sends Ser Balon after him,
+    // and the epilogue (344), where Balon is hunting him.
+    {
+      episode: 51,
+      chapter: 310,
+      source: 'chapter',
+      value: [
+        dorne6.gerArianne310,
+        dorne6.gerBalon310,
+        dorne.gerMyrcella266,
+        dorne.gerArys247,
+        dorne.gerAreo266,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'chapter',
+      value: [
+        dorne6.gerBalon344,
+        dorne6.gerArianne310,
+        dorne.gerMyrcella266,
         dorne.gerArys247,
         dorne.gerAreo266,
       ],
@@ -4513,6 +5191,79 @@ export const season5Relationships = {
         meereen.hizDaario49,
         meereen.hizBarristan49,
         meereen.hizRhaegal49,
+      ],
+    },
+    // Stage 6, the books (#1968), from Daenerys I (274), his book gate. The
+    // show’s Hizdahr keeps the cards he died with at 49.
+    {
+      episode: 51,
+      chapter: 274,
+      source: 'chapter',
+      value: [meereen6.hizDaenerys274],
+    },
+    {
+      episode: 52,
+      chapter: 283,
+      source: 'chapter',
+      value: [meereen6.hizDaenerys283],
+    },
+    {
+      episode: 58,
+      chapter: 295,
+      source: 'chapter',
+      value: [meereen6.hizDaenerys295, meereen6.hizSkahaz295],
+    },
+    {
+      episode: 54,
+      chapter: 308,
+      source: 'chapter',
+      value: [meereen6.hizDaenerys308, meereen6.hizSkahaz295],
+    },
+    {
+      episode: 56,
+      chapter: 315,
+      source: 'chapter',
+      value: [meereen6.hizDaenerys315, meereen6.hizSkahaz295],
+    },
+    {
+      episode: 54,
+      chapter: 322,
+      source: 'chapter',
+      value: [meereen6.hizDaenerys322, meereen6.hizSkahaz322],
+    },
+    {
+      episode: 58,
+      chapter: 324,
+      source: 'chapter',
+      value: [
+        meereen6.hizDaenerys324,
+        meereen6.hizDrogon324,
+        meereen6.hizBelwas324,
+        meereen6.hizSkahaz322,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 327,
+      source: 'chapter',
+      value: [
+        meereen6.hizBarristan327,
+        meereen6.hizDaenerys324,
+        meereen6.hizDrogon324,
+        meereen6.hizBelwas324,
+        meereen6.hizSkahaz322,
+      ],
+    },
+    {
+      episode: 60,
+      chapter: 339,
+      source: 'chapter',
+      value: [
+        meereen6.hizBarristan339,
+        meereen6.hizDaenerys324,
+        meereen6.hizDrogon324,
+        meereen6.hizBelwas324,
+        meereen6.hizSkahaz322,
       ],
     },
   ],

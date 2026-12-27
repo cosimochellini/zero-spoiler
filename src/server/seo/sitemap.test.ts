@@ -261,7 +261,7 @@ describe('the sitemap', () => {
     )
   })
 
-  it('lists One Piece’s arc pages with no picture (#2000)', () => {
+  it('lists One Piece’s arc pages, each with its square picture (#2000, #2038)', () => {
     const entries = document.split('<url>')
     for (const locale of ['en', 'it']) {
       expect(locations()).toContain(`${SITE_ORIGIN}/one-piece/${locale}/arcs`)
@@ -269,14 +269,16 @@ describe('the sitemap', () => {
       expect(locations()).toContain(page)
       expect(
         entries.find((entry) => entry.includes(`<loc>${page}</loc>`)),
-      ).not.toContain('<image:')
+      ).toContain(
+        `<image:loc>${SITE_ORIGIN}/og/one-piece/enies-lobby-arc.png</image:loc>`,
+      )
     }
     expect(
       locations().filter((url) => url.includes('/one-piece/en/arcs/')),
     ).toHaveLength(33)
   })
 
-  it('lists One Piece’s factions with no picture, the manga’s two too (#2008)', () => {
+  it('lists One Piece’s factions with their pictures, the manga’s two too (#2008, #2471)', () => {
     const entries = document.split('<url>')
     for (const locale of ['en', 'it']) {
       const root = `${SITE_ORIGIN}/one-piece/${locale}/factions`
@@ -291,12 +293,14 @@ describe('the sitemap', () => {
         const entry = entries.find((at) => at.includes(`<loc>${page}</loc>`))
 
         expect(entry, page).toContain('hreflang="x-default"')
-        expect(entry, page).not.toContain('<image:')
+        expect(entry, page).toContain(
+          `<image:loc>${SITE_ORIGIN}/og/one-piece/${page.split('/').at(-1) ?? ''}.png</image:loc>`,
+        )
       }
     }
   })
 
-  it('lists Game of Thrones’ six seasons with no picture, show material as it is (#2002)', () => {
+  it('lists Game of Thrones’ six seasons with their pictures, show material as it is (#2002, #2038)', () => {
     const entries = document.split('<url>')
     for (const locale of ['en', 'it']) {
       expect(locations()).toContain(
@@ -316,12 +320,14 @@ describe('the sitemap', () => {
         const entry = entries.find((at) => at.includes(`<loc>${page}</loc>`))
 
         expect(entry, page).toContain('hreflang="x-default"')
-        expect(entry, page).not.toContain('<image:')
+        expect(entry, page).toContain(
+          `<image:loc>${SITE_ORIGIN}/og/game-of-thrones/${page.split('/').at(-1) ?? ''}.png</image:loc>`,
+        )
       }
     }
   })
 
-  it('lists Hunter x Hunter’s arc pages with no picture, Kakin’s too (#2001)', () => {
+  it('lists Hunter x Hunter’s arc pages with their pictures, Kakin’s too (#2001, #2038)', () => {
     const entries = document.split('<url>')
     for (const locale of ['en', 'it']) {
       expect(locations()).toContain(
@@ -334,7 +340,9 @@ describe('the sitemap', () => {
         const entry = entries.find((at) => at.includes(`<loc>${page}</loc>`))
 
         expect(entry, page).toContain('hreflang="x-default"')
-        expect(entry, page).not.toContain('<image:')
+        expect(entry, page).toContain(
+          `<image:loc>${SITE_ORIGIN}/og/hunter-x-hunter/${id}.png</image:loc>`,
+        )
       }
       expect(
         locations().filter((url) =>
@@ -344,7 +352,7 @@ describe('the sitemap', () => {
     }
   })
 
-  it('lists Hunter x Hunter’s eleven factions with no picture, the manga’s three too (#2022)', () => {
+  it('lists Hunter x Hunter’s eleven factions with their pictures, the manga’s three too (#2022, #2471)', () => {
     const entries = document.split('<url>')
     for (const locale of ['en', 'it']) {
       const root = `${SITE_ORIGIN}/hunter-x-hunter/${locale}/factions`
@@ -370,7 +378,9 @@ describe('the sitemap', () => {
         const entry = entries.find((at) => at.includes(`<loc>${page}</loc>`))
 
         expect(entry, page).toContain('hreflang="x-default"')
-        expect(entry, page).not.toContain('<image:')
+        expect(entry, page).toContain(
+          `<image:loc>${SITE_ORIGIN}/og/hunter-x-hunter/${page.split('/').at(-1) ?? ''}.png</image:loc>`,
+        )
       }
     }
   })

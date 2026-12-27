@@ -110,6 +110,7 @@ export const skypieaChronicles = {
       episode: 377,
       chapter: 485,
       value: {
+        event: 'nothing-happened',
         title: {
           it: 'Un patto che nessuno ha chiesto',
           en: 'A bargain no one asked for',
@@ -308,6 +309,7 @@ export const skypieaChronicles = {
       episode: 207,
       chapter: 303,
       value: {
+        event: 'his-own-blade',
         title: { it: 'Punizione a Mock Town', en: 'Punishment in Mock Town' },
         body: {
           it: 'A Mock Town, Doflamingo si appollaia su una colonna e rivolge il suo potere contro [[bellamy|Bellamy]] e [[sarquiss|Cirkeys]], come punizione per la sconfitta contro [[monkey-d-luffy|Rufy]]. Bellamy implora un’altra possibilità; Doflamingo ha già deciso che è superato, e costringe la mano di Cirkeys a colpire il proprio capitano. È una crudeltà piccola e casuale, finita quasi prima di iniziare, che dice a chiunque guardi quanto poco un Corsaro valuti i pirati che lo deludono.',
@@ -332,6 +334,7 @@ export const skypieaChronicles = {
       episode: 470,
       chapter: 561,
       value: {
+        event: 'an-offer-to-crocodile',
         title: { it: 'Un’offerta a Crocodile', en: 'An offer to Crocodile' },
         body: {
           it: 'A Marineford, [[crocodile|Crocodile]] si fa strada tra i ranghi minori di Barbabianca per raggiungere il vecchio, e [[jozu|Jozu]] lo respinge con un colpo che lo ferisce. Prima che arrivi il secondo, Do Flamingo, in sella a Jozu, lo ferma. Do Flamingo propone a Crocodile di allearsi. Crocodile ride dell’offerta e spazza via tutti e due con una tempesta di sabbia.',
@@ -486,6 +489,7 @@ export const skypieaChronicles = {
       episode: 207,
       chapter: 303,
       value: {
+        event: 'his-own-blade',
         title: { it: 'La sua stessa lama', en: 'His own blade' },
         body: {
           it: 'Quando la ciurma di Cappello di paglia è ormai salita in cielo, [[donquixote-doflamingo|Do Flamingo]] si presenta a Mock Town e si appollaia su una colonna sopra i Pirati di Bellamy. Hanno perso contro [[monkey-d-luffy|Rufy]], ed è venuto per questo. [[bellamy|Bellamy]] implora un’altra possibilità. Do Flamingo decide che la ciurma non gli serve più e con un movimento delle dita muove il braccio di Cirkeys al posto suo: Cirkeys può solo guardare il proprio coltello abbattersi sul suo capitano.',

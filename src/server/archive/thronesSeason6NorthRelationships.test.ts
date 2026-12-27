@@ -2251,15 +2251,22 @@ function countsOf(from: number, to: number): number[] {
 const SPLIT: Partial<Record<string, Unit>> = { 'davos-seaworth': 'chapter' }
 
 /**
- * Steps of this group's owners that the Riverlands and Iron Islands table
- * pins (#1970, thronesSeason6RiverlandsRelationships.test.ts): Theon and
- * Yara at Pyke and the kingsmoot, Brienne and Podrick at Riverrun.
+ * Steps of this group's owners that another group's table pins: Theon and
+ * Yara at Pyke and the kingsmoot, Brienne and Podrick at Riverrun, are the
+ * Riverlands and Iron Islands group's (#1970); Theon's and Yara's from "The
+ * Broken Man" (57) are Meereen's (#1968).
  */
 const PINNED_ELSEWHERE: Partial<Record<string, string[]>> = {
-  'asha-greyjoy': ['episode 52', 'episode 54', 'episode 55'],
+  'asha-greyjoy': [
+    'episode 52',
+    'episode 54',
+    'episode 55',
+    'episode 57',
+    'episode 59',
+  ],
   'brienne-of-tarth': ['chapter 320', 'episode 58'],
   'podrick-payne': ['episode 58'],
-  'theon-greyjoy': ['episode 54', 'episode 55'],
+  'theon-greyjoy': ['episode 54', 'episode 55', 'episode 57', 'episode 59'],
 }
 
 describe('Game of Thrones sixth-stage North pin table', () => {

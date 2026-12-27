@@ -22,6 +22,7 @@ export const finalPhaseChronicles = {
       episode: 20,
       chapter: 36,
       value: {
+        event: 'the-older-brother',
         title: { it: 'Il fratello di Killua', en: 'Killua’s brother' },
         body: {
           it: '[[satotz|Satoshi]] racconta a [[gon-freecss|Gon]] l’incontro di [[killua|Killua]] con [[gittarackur|Ghitarakur]]. Killua scopre che è suo fratello maggiore, Illumi. Illumi gli dice che non è fatto per diventare Hunter ma per fare l’assassino, e che non può avere amici. Poi decide di uccidere Gon e va verso la sua stanza, ma [[hanzo|Hanzo]], [[kurapika|Kurapika]] e [[leorio-paradinight|Leorio]] gli sbarrano la porta. Illumi vuole prima superare l’esame. Killua, spaventato, si ritira. Illumi dice che la minaccia era falsa.',

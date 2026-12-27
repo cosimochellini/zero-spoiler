@@ -536,6 +536,7 @@ export const wanoChronicles = {
       episode: 914,
       chapter: 923,
       value: {
+        event: 'kaidos-blow',
         title: { it: 'Sulla via di casa', en: 'On the way home' },
         body: {
           it: 'Speed lascia Okobore per riportare a casa [[tama|O-Tama]], che ora considera la sua padrona, ma per strada le avvista [[kaido|Kaido]] e le colpisce tutte e due. Più tardi [[monkey-d-luffy|Rufy]] trova Speed gravemente ferita e le chiede di O-Tama, e lei gli racconta che cosa è successo: stava riportando a casa la bambina quando Kaido le ha attaccate.',
@@ -664,6 +665,7 @@ export const wanoChronicles = {
       episode: 949,
       chapter: 949,
       value: {
+        event: 'udon-falls',
         title: {
           it: 'Un proiettile carico di virus',
           en: 'A shell full of virus',
@@ -727,6 +729,7 @@ export const wanoChronicles = {
       episode: 928,
       chapter: 933,
       value: {
+        event: 'a-skeleton-in-the-castle',
         title: {
           it: 'Uno scheletro al castello',
           en: 'A skeleton in the castle',
@@ -754,6 +757,7 @@ export const wanoChronicles = {
       episode: 928,
       chapter: 933,
       value: {
+        event: 'a-skeleton-in-the-castle',
         title: { it: 'Paura di un fantasma', en: 'Afraid of a ghost' },
         body: {
           it: 'Fujin è tra i ninja che hanno attaccato la geisha in una stanza del castello di [[kurozumi-orochi|Orochi]] e l’hanno vista dissolversi: era solo un doppio di [[nico-robin|Robin]]. Mentre cercano quella vera, lui e [[raijin|Raijin]] si imbattono in uno scheletro fluttuante, l’anima di [[brook|Brook]], e lo scambiano per un fantasma. La loro fuga fa scappare anche gli altri ninja.',
@@ -882,6 +886,7 @@ export const wanoChronicles = {
       episode: 960,
       chapter: 960,
       value: {
+        event: 'the-terror-of-the-capital',
         title: { it: 'La pentola del bottegaio', en: 'The shopkeeper’s pot' },
         body: {
           it: 'Denjiro, un ragazzo della Capitale fiorita che si arrangia rubacchiando, imbroglia un bottegaio su una pentola. [[kinemon|Kin’emon]] ha messo le mani su un cucciolo di cinghiale bianco e l’ha portato nella capitale per ricavarne dei soldi. Il genitore del cucciolo, un gigante chiamato il dio della montagna, arriva in città a cercarlo e travolge le strade. Poi si fa avanti [[kozuki-oden|Kozuki Oden]] e chiede a Kin’emon di dargli il cinghialino.',
@@ -1180,6 +1185,7 @@ export const wanoChronicles = {
       episode: 914,
       chapter: 923,
       value: {
+        event: 'kaidos-blow',
         title: { it: 'Il colpo di Kaido', en: 'Kaido’s blow' },
         body: {
           it: '[[speed|Speed]] stava riportando O-Tama a casa quando [[kaido|Kaido]] le ha trovate, e le ha colpite entrambe. [[monkey-d-luffy|Rufy]] trova Speed gravemente ferita, sente che cosa è successo e teme per la vita di O-Tama. Allora si scaglia contro Kaido e lo tempesta di pugni giganti.',
@@ -1328,6 +1334,7 @@ export const wanoChronicles = {
       episode: 960,
       chapter: 960,
       value: {
+        event: 'the-terror-of-the-capital',
         title: {
           it: 'Il flagello della capitale',
           en: 'The terror of the capital',
