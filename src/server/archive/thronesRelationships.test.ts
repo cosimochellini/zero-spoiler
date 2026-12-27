@@ -1035,7 +1035,6 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'xaro-xhoan-daxos',
     ],
   },
-  { group: 'Tyrion’s road and the Golden Company', issue: '#1969', owners: [] },
   {
     group: 'Tyrion’s road and the Golden Company',
     issue: '#1969',

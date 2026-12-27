@@ -164,10 +164,11 @@ The books' alone. 13 owners get stage-6 snapshots: 46 book entries and 125 new
 cards, in English and Italian. The ten records this group filed get their first
 timelines in `records/season-6.relationships.ts`, in a `road` block; Tyrion's,
 Jorah's and Illyrio's book entries sit in a `road6` block of
-`season-1.relationships.ts`. The group's row of `STAGE_6_GROUPS` lists the 13;
-`thronesSeason6RoadRelationships.test.ts` pins every entry at its chapter and
-one before, and holds every card on the group's book pages to its type and words
-for as long as the page shows it.
+`season-1.relationships.ts`. The group's row of `STAGE_6_GROUPS` lists 11 of
+them: Tyrion and Jorah are in the Meereen row (#1968), but their book steps are
+pinned in this group's table; `thronesSeason6RoadRelationships.test.ts` pins
+every entry at its chapter and one before, and holds every card on the group's
+book pages to its type and words for as long as the page shows it.
 
 - **Tyrion**: the prologue (272), which restates his stage-4 cards in the past
   tense and types Varys "Former master of whisperers", as his role step has
@@ -186,7 +187,8 @@ for as long as the page shows it.
 Ordering: a book entry carries the episode at the same point of the stage, as
 the filing orders its steps above: 55 for Tyrion VII and VIII, which "The Door"
 lists. Tyrion's and Jorah's show sides in season 6 are the Meereen group's
-(#1968); both owners sit in both rows until one branch merges.
+(#1968), whose row lists both owners; the Meereen test leaves their book steps
+to this group's table.
 
 - No card names Griff's identity before Tyrion V (290), and none says who the
   boy is before then. From 290 the cards say what Tyrion has worked out, and

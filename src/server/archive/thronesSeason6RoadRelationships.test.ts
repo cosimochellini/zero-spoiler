@@ -1721,8 +1721,8 @@ const HELD: HeldRow[] = [
       it: 'Regina che volevano raggiungere',
     },
     words: {
-      en: 'trusting that she will follow',
-      it: 'confidando che la regina la seguirà',
+      en: 'trusting that she would follow',
+      it: 'confidando che la regina l’avrebbe seguita',
     },
   },
   {

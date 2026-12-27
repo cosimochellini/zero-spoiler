@@ -285,8 +285,8 @@ const road = {
       it: 'Regina che volevano raggiungere',
     },
     summary: {
-      en: 'Rhaegar’s sister, whom the party set out to join. Since she has stayed in Meereen, the Golden Company is to sail west without her, trusting that she will follow.',
-      it: 'La sorella di Rhaegar, che il gruppo era partito per raggiungere. Poiché lei è rimasta a Meereen, la Compagnia Dorata salperà verso ovest senza di lei, confidando che la regina la seguirà.',
+      en: 'Rhaegar’s sister, whom the party set out to join. Because she did not leave Meereen to meet them, the company chose to sail west without her, trusting that she would follow.',
+      it: 'La sorella di Rhaegar, che il gruppo era partito per raggiungere. Poiché lei non era partita da Meereen per raggiungerli, la Compagnia Dorata ha scelto di salpare verso ovest senza di lei, confidando che la regina l’avrebbe seguita.',
     },
   },
   grYoungGriff333: {
