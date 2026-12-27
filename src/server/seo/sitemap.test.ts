@@ -278,7 +278,7 @@ describe('the sitemap', () => {
     ).toHaveLength(33)
   })
 
-  it('lists One Piece’s factions with no picture, the manga’s two too (#2008)', () => {
+  it('lists One Piece’s factions with their pictures, the manga’s two too (#2008, #2471)', () => {
     const entries = document.split('<url>')
     for (const locale of ['en', 'it']) {
       const root = `${SITE_ORIGIN}/one-piece/${locale}/factions`
@@ -293,7 +293,9 @@ describe('the sitemap', () => {
         const entry = entries.find((at) => at.includes(`<loc>${page}</loc>`))
 
         expect(entry, page).toContain('hreflang="x-default"')
-        expect(entry, page).not.toContain('<image:')
+        expect(entry, page).toContain(
+          `<image:loc>${SITE_ORIGIN}/og/one-piece/${page.split('/').at(-1) ?? ''}.png</image:loc>`,
+        )
       }
     }
   })
@@ -350,7 +352,7 @@ describe('the sitemap', () => {
     }
   })
 
-  it('lists Hunter x Hunter’s eleven factions with no picture, the manga’s three too (#2022)', () => {
+  it('lists Hunter x Hunter’s eleven factions with their pictures, the manga’s three too (#2022, #2471)', () => {
     const entries = document.split('<url>')
     for (const locale of ['en', 'it']) {
       const root = `${SITE_ORIGIN}/hunter-x-hunter/${locale}/factions`
@@ -376,7 +378,9 @@ describe('the sitemap', () => {
         const entry = entries.find((at) => at.includes(`<loc>${page}</loc>`))
 
         expect(entry, page).toContain('hreflang="x-default"')
-        expect(entry, page).not.toContain('<image:')
+        expect(entry, page).toContain(
+          `<image:loc>${SITE_ORIGIN}/og/hunter-x-hunter/${page.split('/').at(-1) ?? ''}.png</image:loc>`,
+        )
       }
     }
   })
