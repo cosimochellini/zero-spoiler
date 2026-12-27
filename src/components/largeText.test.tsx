@@ -6,16 +6,15 @@ import { describe, expect, it, vi } from 'vitest'
 
 import { ArchivePage } from '~/components/ArchivePage'
 import { CharacterCardList } from '~/components/CharacterCardList'
-import { styles as gridStyles } from '~/components/CharacterGrid.styles'
 import { CharacterTile } from '~/components/CharacterTile'
 import { ChoiceGroup } from '~/components/ChoiceGroup'
 import { ControlBar } from '~/components/ControlBar'
 import { EpisodeMark } from '~/components/EpisodeMark'
+import { FruitRail } from '~/components/FruitRail'
 import { HomeCast } from '~/components/HomeCast'
 import { ReportLink } from '~/components/ReportLink'
 import { styles as barStyles } from '~/components/SiteBar.styles'
 import { SiteFooter } from '~/components/SiteFooter'
-import { styles as specimenStyles } from '~/components/SpecimenBands.styles'
 import { stripStyles } from '~/components/Strip.styles'
 import { Button } from '~/components/ui/Button'
 import { RecordBackLink } from '~/routes/$series/$locale/-back'
@@ -92,7 +91,6 @@ const rules = stylex.create({
   measured: {
     contentVisibility: { [LARGE_TEXT.phone]: 'visible', default: 'auto' },
   },
-  twoLines: { flexWrap: { [LARGE_TEXT.phone]: 'wrap', default: 'nowrap' } },
   wraps: { whiteSpace: { [LARGE_TEXT.phone]: 'normal', default: 'nowrap' } },
 })
 
@@ -159,26 +157,22 @@ describe('large text on a phone', () => {
 
   it('sets the home’s crests and a fruit’s neighbours one across', () => {
     renderWithProviders(
-      <HomeCast
-        band={1}
-        cast={[searchable({ id: 'test-person', name: 'Nami', ...at(5) })]}
-        row="met"
-      />,
+      <>
+        <HomeCast
+          band={1}
+          cast={[searchable({ id: 'test-person', name: 'Nami', ...at(5) })]}
+          row="met"
+        />
+        <FruitRail
+          fruits={[]}
+          peek={vi.fn<() => Promise<never>>()}
+        />
+      </>,
     )
+    const [crests, rail] = screen.getAllByRole('list')
 
-    expect(screen.getByRole('list')).toHaveClass(nameOf(rules.crests))
-    expect(stylex.props(specimenStyles.rail).className).toContain(
-      nameOf(rules.rail),
-    )
-  })
-
-  it('wraps an arc’s name, and puts its count on a line of its own', () => {
-    expect(stylex.props(gridStyles.shelfTitle).className).toContain(
-      nameOf(rules.wraps),
-    )
-    expect(stylex.props(gridStyles.shelfHead).className).toContain(
-      nameOf(rules.twoLines),
-    )
+    expect(crests).toHaveClass(nameOf(rules.crests))
+    expect(rail).toHaveClass(nameOf(rules.rail))
   })
 
   it('wraps an option that is wider than its page', () => {

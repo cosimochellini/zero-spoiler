@@ -1,3 +1,4 @@
+import * as stylex from '@stylexjs/stylex'
 import { screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { type ReactElement, useState } from 'react'
@@ -11,6 +12,7 @@ import type {
   SearchableCharacter,
   ShelfView,
 } from '~/lib/view/records'
+import { LARGE_TEXT } from '~/styles/tokens.stylex'
 import {
   shelf as aShelf,
   at,
@@ -222,6 +224,12 @@ function observeShelves(): (list: Element) => void {
     found.callback([{ isIntersecting: true }])
   }
 }
+
+/** The rules a shelf's head wears in large text on a phone. */
+const LARGE = stylex.create({
+  head: { flexWrap: { [LARGE_TEXT.phone]: 'wrap', default: 'nowrap' } },
+  name: { whiteSpace: { [LARGE_TEXT.phone]: 'normal', default: 'nowrap' } },
+})
 
 /** `LARGE_TEXT.phone`, as a query. */
 const LARGE_PHONE = '(max-width: 14.99rem)'
@@ -471,6 +479,16 @@ describe('CharacterGrid', () => {
     expect(within(shelf(/East Blue Saga/u)).getAllByRole('link')).toHaveLength(
       2,
     )
+  })
+
+  it('wraps an arc’s name in large text, its count on a line of its own', () => {
+    book()
+    const name = within(shelf(/East Blue Saga/u)).getByRole('heading')
+    const headRule = stylex.props(LARGE.head).className ?? ''
+    const head = name.closest(`.${headRule.replaceAll(' ', '.')}`)
+
+    expect(name).toHaveClass(stylex.props(LARGE.name).className ?? '')
+    expect(head).toHaveTextContent('East Blue Saga')
   })
 
   it('keeps the covered arc’s slug out of the shelf’s own id', () => {
