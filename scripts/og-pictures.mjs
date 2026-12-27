@@ -126,11 +126,16 @@ function squareHtml(strokes, tint, palette) {
 
 /**
  * The wide card: the drawing, the name, the line under it and the site's name.
- * @param {{ strokes: Stroke[], tint: string, name: string, line?: string, brand: string }} card What it prints.
+ * With `whole`, a word too wide for the card shrinks the name instead of
+ * breaking across two lines.
+ * @param {{ strokes: Stroke[], tint: string, name: string, line?: string, brand: string, whole?: boolean }} card What it prints.
  * @param {Palette} palette The series' colours.
  * @returns {string} The page.
  */
-export function cardHtml({ strokes, tint, name, line, brand }, palette) {
+export function cardHtml(
+  { strokes, tint, name, line, brand, whole = false },
+  palette,
+) {
   const lineHtml =
     line === undefined ? '' : `<p class="line">${escapeHtml(line)}</p>`
   return pageOf(
@@ -147,7 +152,7 @@ export function cardHtml({ strokes, tint, name, line, brand }, palette) {
       `.art{position:absolute;left:28px;top:${(CARD.height - CARD_ART.height) / 2}px;width:${CARD_ART.width}px;height:${CARD_ART.height}px}`,
       `.text{position:absolute;left:280px;right:32px;top:0;bottom:44px;display:flex;flex-direction:column;justify-content:center;gap:12px}`,
       `.rule{width:44px;height:4px;border-radius:2px;background:${palette.accent}}`,
-      `.name{margin:0;font:800 ${FIT.size}px/${FIT.leading} 'Bricolage Grotesque',sans-serif;letter-spacing:-0.02em;overflow-wrap:anywhere}`,
+      `.name{margin:0;font:800 ${FIT.size}px/${FIT.leading} 'Bricolage Grotesque',sans-serif;letter-spacing:-0.02em;overflow-wrap:${whole ? 'normal' : 'anywhere'}}`,
       `.line{margin:0;font:400 21px/1.3 'Instrument Sans',sans-serif;color:${palette.muted}}`,
       `.brand{position:absolute;left:280px;bottom:22px;margin:0;font:600 14px/1 'Bricolage Grotesque',sans-serif;letter-spacing:0.04em;color:${palette.accent}}`,
     ].join(''),
@@ -196,7 +201,13 @@ async function seriesPictures(slug) {
       return {
         file: recordImages(slug, locale, entity.id).card,
         ...CARD,
-        html: cardHtml({ strokes, tint, ...words, brand }, palette),
+        // ponytail: arcs alone keep a word whole ("Formichimere"); for the
+        // other kinds it would draw every card again to mend the few that
+        // break one ("Momonosuke").
+        html: cardHtml(
+          { strokes, tint, ...words, brand, whole: entity.kind === 'arc' },
+          palette,
+        ),
       }
     })
     return [

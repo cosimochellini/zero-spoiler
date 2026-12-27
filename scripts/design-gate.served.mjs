@@ -51,10 +51,10 @@ const SENT_ID = /[{,]id:"(?<id>[^"]+)"[,}]/gu
 
 /**
  * The record kinds, as their index's path names them, with no social card
- * of their own yet: arcs until #2038, and factions (#2005). Drop a kind here
- * once it has cards, so its pages are held to the card again.
+ * of their own yet: factions (#2471). Drop a kind here once it has cards, so
+ * its pages are held to the card again.
  */
-const NO_CARD = new Set(['arcs', 'factions'])
+const NO_CARD = new Set(['factions'])
 
 /**
  * A bookmarked page as the gate must find it. A record whose gate moved past
