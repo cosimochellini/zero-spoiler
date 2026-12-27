@@ -1,6 +1,110 @@
 import type { Relationship, Timeline } from '~/data/types'
 
 const links = {
+  ankoroWadatsumiKeeper: {
+    character: 'wadatsumi',
+    type: { en: 'Keeper', it: 'Custode' },
+    summary: {
+      en: 'Wadatsumi stops Ankoro from swallowing the Straw Hats’ ship.',
+      it: 'Wadatsumi impedisce a Lucetto di inghiottire la nave dei Cappello di Paglia.',
+    },
+  },
+  ankoroVanderDeckenIxCaptain: {
+    character: 'vander-decken-ix',
+    type: { en: 'Captain', it: 'Capitano' },
+    summary: {
+      en: 'Ankoro accompanies Vander Decken’s crew in the deep sea.',
+      it: 'Lucetto accompagna la ciurma di Van Der Decken nelle profondità marine.',
+    },
+  },
+  ankoroVanderDeckenIxCaptainFormer: {
+    character: 'vander-decken-ix',
+    type: { en: 'Captain', it: 'Capitano' },
+    summary: {
+      en: 'Ankoro accompanied Vander Decken’s crew in the deep sea.',
+      it: 'Lucetto accompagnava la ciurma di Van Der Decken nelle profondità marine.',
+    },
+  },
+  hyouzouRoronoaZoroOpponentWhoDefeatsHim: {
+    character: 'roronoa-zoro',
+    type: { en: 'Opponent who defeats him', it: 'Avversario che lo sconfigge' },
+    summary: {
+      en: 'Zoro defeats him during the battle in Gyoncorde Plaza.',
+      it: 'Zoro lo sconfigge durante la battaglia in Piazza Gyoncorde.',
+    },
+  },
+  ikarosMuchFrankyOpponentWhoDefeatsHim: {
+    character: 'franky',
+    type: { en: 'Opponent who defeats him', it: 'Avversario che lo sconfigge' },
+    summary: {
+      en: 'Franky defeats him during the battle in Gyoncorde Plaza.',
+      it: 'Franky lo sconfigge durante la battaglia in Piazza Gyoncorde.',
+    },
+  },
+  dosunTonyTonyChopperOpponentWhoDefeatsHim: {
+    character: 'tony-tony-chopper',
+    type: { en: 'Opponent who defeats him', it: 'Avversario che lo sconfigge' },
+    summary: {
+      en: 'Chopper defeats him during the battle in Gyoncorde Plaza.',
+      it: 'Chopper lo sconfigge durante la battaglia in Piazza Gyoncorde.',
+    },
+  },
+  zeoBrookOpponentWhoDefeatsHim: {
+    character: 'brook',
+    type: { en: 'Opponent who defeats him', it: 'Avversario che lo sconfigge' },
+    summary: {
+      en: 'Brook defeats him during the battle in Gyoncorde Plaza.',
+      it: 'Brook lo sconfigge durante la battaglia in Piazza Gyoncorde.',
+    },
+  },
+  darumaUsoppOpponentWhoDefeatsHim: {
+    character: 'usopp',
+    type: { en: 'Opponent who defeats him', it: 'Avversario che lo sconfigge' },
+    summary: {
+      en: 'Usopp defeats him during the battle in Gyoncorde Plaza.',
+      it: 'Usop lo sconfigge durante la battaglia in Piazza Gyoncorde.',
+    },
+  },
+  hammondNicoRobinOpponentWhoDefeatsHim: {
+    character: 'nico-robin',
+    type: { en: 'Opponent who defeats him', it: 'Avversaria che lo sconfigge' },
+    summary: {
+      en: 'Robin frees Hammond’s human captives and defeats him.',
+      it: 'Robin libera i prigionieri umani di Hammond e lo sconfigge.',
+    },
+  },
+  wadatsumiJinbeOpponentWhoDefeatsHim: {
+    character: 'jinbe',
+    type: { en: 'Opponent who defeats him', it: 'Avversario che lo sconfigge' },
+    summary: {
+      en: 'Jinbe and Sanji combine their attacks to defeat Wadatsumi.',
+      it: 'Jinbe e Sanji uniscono i loro attacchi per sconfiggere Wadatsumi.',
+    },
+  },
+  wadatsumiZeoPirateWhoManipulatesHim: {
+    character: 'zeo',
+    type: { en: 'Pirate who manipulates him', it: 'Pirata che lo manipola' },
+    summary: {
+      en: 'Zeo persuades Wadatsumi that Decken has not abandoned him and gives him an Energy Steroid.',
+      it: 'Zeo convince Wadatsumi che Decken non lo ha abbandonato e gli dà uno Steroide Energetico.',
+    },
+  },
+  vanderDeckenIxHodyJonesAllyWhoBetraysHim: {
+    character: 'hody-jones',
+    type: { en: 'Ally who betrays him', it: 'Alleato che lo tradisce' },
+    summary: {
+      en: 'Hody stabs Decken aboard Noah, ending their alliance.',
+      it: 'Hody trafigge Decken a bordo di Noah, ponendo fine alla loro alleanza.',
+    },
+  },
+  aladineJinbeFellowSunPirate: {
+    character: 'jinbe',
+    type: { en: 'Fellow Sun Pirate', it: 'Compagno dei Pirati del Sole' },
+    summary: {
+      en: 'Aladine sailed alongside Jinbe in Tiger’s crew.',
+      it: 'Aladin navigava al fianco di Jinbe nella ciurma di Tiger.',
+    },
+  },
   caribouCoribouYoungerBrother: {
     character: 'coribou',
     type: { en: 'Younger brother', it: 'Fratello minore' },
@@ -109,6 +213,14 @@ const links = {
       it: 'Hammond riferisce a Hody l’arrivo dei Cappello di Paglia e riceve l’ordine di condurli da lui.',
     },
   },
+  hammondHodyJonesCaptainFormer: {
+    character: 'hody-jones',
+    type: { en: 'Captain', it: 'Capitano' },
+    summary: {
+      en: 'Hammond reported the Straw Hats’ arrival to Hody and received orders to bring them to him.',
+      it: 'Hammond ha riferito a Hody l’arrivo dei Cappello di Paglia e ha ricevuto l’ordine di condurli da lui.',
+    },
+  },
   hammondMonkeyDLuffyOpponentWhoRepelsHim: {
     character: 'monkey-d-luffy',
     type: { en: 'Opponent who repels him', it: 'Avversario che lo respinge' },
@@ -171,6 +283,14 @@ const links = {
       it: 'Decken pretende che Shirahoshi lo sposi e minaccia di ucciderla se rifiuta.',
     },
   },
+  vanderDeckenIxShirahoshiTargetOfHisThreatsFormer: {
+    character: 'shirahoshi',
+    type: { en: 'Target of his threats', it: 'Bersaglio delle sue minacce' },
+    summary: {
+      en: 'Decken demanded that Shirahoshi marry him and threatened to kill her if she refused.',
+      it: 'Decken pretendeva che Shirahoshi lo sposasse e minacciava di ucciderla se avesse rifiutato.',
+    },
+  },
   vanderDeckenIxHodyJonesAlly: {
     character: 'hody-jones',
     type: { en: 'Ally', it: 'Alleato' },
@@ -185,6 +305,22 @@ const links = {
     summary: {
       en: 'Wadatsumi follows Decken’s orders during the attack on the Straw Hats’ ship.',
       it: 'Wadatsumi segue gli ordini di Decken durante l’attacco alla nave dei Cappello di Paglia.',
+    },
+  },
+  vanderDeckenIxWadatsumiSubordinateFormer: {
+    character: 'wadatsumi',
+    type: { en: 'Subordinate', it: 'Subordinato' },
+    summary: {
+      en: 'Wadatsumi followed Decken’s orders during the attack on the Straw Hats’ ship.',
+      it: 'Wadatsumi ha seguito gli ordini di Decken durante l’attacco alla nave dei Cappello di Paglia.',
+    },
+  },
+  vanderDeckenIxWadatsumiSubordinateLeft: {
+    character: 'wadatsumi',
+    type: { en: 'Former subordinate', it: 'Ex subordinato' },
+    summary: {
+      en: 'Wadatsumi followed Decken’s orders during the attack on the Straw Hats’ ship.',
+      it: 'Wadatsumi ha seguito gli ordini di Decken durante l’attacco alla nave dei Cappello di Paglia.',
     },
   },
   vanderDeckenIxMonkeyDLuffyOpponentProtectingShirahoshi: {
@@ -212,6 +348,14 @@ const links = {
     summary: {
       en: 'Wadatsumi obeys Decken and attacks ships at his command.',
       it: 'Wadatsumi obbedisce a Decken e attacca le navi al suo comando.',
+    },
+  },
+  wadatsumiVanderDeckenIxCaptainFormer: {
+    character: 'vander-decken-ix',
+    type: { en: 'Captain', it: 'Capitano' },
+    summary: {
+      en: 'Wadatsumi obeyed Decken and attacked ships at his command.',
+      it: 'Wadatsumi obbediva a Decken e attaccava le navi al suo comando.',
     },
   },
   wadatsumiSanjiOpponentWhoDefeatsHim: {
@@ -262,6 +406,14 @@ const links = {
       it: 'Hody progetta di impadronirsi del trono di Nettuno.',
     },
   },
+  hodyJonesNeptuneKingHeSeeksToOverthrowFormer: {
+    character: 'neptune',
+    type: { en: 'King he sought to overthrow', it: 'Re che voleva rovesciare' },
+    summary: {
+      en: 'Hody planned to seize Neptune’s throne.',
+      it: 'Hody progettava di impadronirsi del trono di Nettuno.',
+    },
+  },
   hodyJonesOtohimeQueenHeMurdered: {
     character: 'otohime',
     type: { en: 'Queen he murdered', it: 'Regina che ha assassinato' },
@@ -294,6 +446,14 @@ const links = {
       it: 'Nettuno fa sorvegliare Shirahoshi per proteggerla dagli attacchi di Decken.',
     },
   },
+  neptuneShirahoshiDaughterFormer: {
+    character: 'shirahoshi',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'Neptune kept Shirahoshi under guard to protect her from Decken’s attacks.',
+      it: 'Nettuno faceva sorvegliare Shirahoshi per proteggerla dagli attacchi di Decken.',
+    },
+  },
   neptuneFukaboshiEldestSon: {
     character: 'fukaboshi',
     type: { en: 'Eldest son', it: 'Figlio maggiore' },
@@ -322,8 +482,8 @@ const links = {
     character: 'otohime',
     type: { en: 'Late wife', it: 'Moglie defunta' },
     summary: {
-      en: 'Neptune supports Otohime’s efforts to bring fish-men and humans closer together.',
-      it: 'Nettuno sostiene gli sforzi di Otohime per avvicinare uomini-pesce e umani.',
+      en: 'Neptune supported Otohime’s efforts to bring fish-men and humans closer together.',
+      it: 'Nettuno sosteneva gli sforzi di Otohime per avvicinare uomini-pesce e umani.',
     },
   },
   neptuneMonkeyDLuffySaviourOfHisFamily: {
@@ -398,12 +558,28 @@ const links = {
       it: 'Nettuno è il padre di Shirahoshi e teme per la sua sicurezza fuori dalla torre.',
     },
   },
+  shirahoshiNeptuneFatherFormer: {
+    character: 'neptune',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Neptune is Shirahoshi’s father and feared for her safety outside the tower.',
+      it: 'Nettuno è il padre di Shirahoshi e temeva per la sua sicurezza fuori dalla torre.',
+    },
+  },
   shirahoshiMegaloTrustedCompanion: {
     character: 'megalo',
     type: { en: 'Trusted companion', it: 'Compagno fidato' },
     summary: {
       en: 'Megalo is Shirahoshi’s companion during her confinement in the tower.',
       it: 'Megalo tiene compagnia a Shirahoshi durante la sua reclusione nella torre.',
+    },
+  },
+  shirahoshiMegaloTrustedCompanionFormer: {
+    character: 'megalo',
+    type: { en: 'Trusted companion', it: 'Compagno fidato' },
+    summary: {
+      en: 'Megalo is Shirahoshi’s companion and stayed with her during her confinement in the tower.',
+      it: 'Megalo è il compagno di Shirahoshi ed è rimasto con lei durante la sua reclusione nella torre.',
     },
   },
   shirahoshiVanderDeckenIxPersecutor: {
@@ -438,12 +614,28 @@ const links = {
       it: 'Hyouzou combatte per Hody come spadaccino mercenario.',
     },
   },
+  hyouzouHodyJonesEmployerFormer: {
+    character: 'hody-jones',
+    type: { en: 'Employer', it: 'Datore di lavoro' },
+    summary: {
+      en: 'Hyouzou fought for Hody as a hired swordsman.',
+      it: 'Hyouzou ha combattuto per Hody come spadaccino mercenario.',
+    },
+  },
   zeoHodyJonesCaptain: {
     character: 'hody-jones',
     type: { en: 'Captain', it: 'Capitano' },
     summary: {
       en: 'He serves Hody during the rebellion against Ryugu Kingdom.',
       it: 'Serve Hody durante la ribellione contro il Regno di Ryugu.',
+    },
+  },
+  zeoHodyJonesCaptainFormer: {
+    character: 'hody-jones',
+    type: { en: 'Captain', it: 'Capitano' },
+    summary: {
+      en: 'He served Hody during the rebellion against Ryugu Kingdom.',
+      it: 'Ha servito Hody durante la ribellione contro il Regno di Ryugu.',
     },
   },
   megaloShirahoshiPrincessHeKeepsCompany: {
@@ -455,6 +647,17 @@ const links = {
     summary: {
       en: 'Megalo is Shirahoshi’s trusted companion in the tower.',
       it: 'Megalo è il compagno fidato di Shirahoshi nella torre.',
+    },
+  },
+  megaloShirahoshiPrincessHeKeepsCompanyFormer: {
+    character: 'shirahoshi',
+    type: {
+      en: 'Princess he keeps company',
+      it: 'Principessa a cui tiene compagnia',
+    },
+    summary: {
+      en: 'Megalo is Shirahoshi’s trusted companion and was with her in the tower.',
+      it: 'Megalo è il compagno fidato di Shirahoshi ed era con lei nella torre.',
     },
   },
   megaloMonkeyDLuffyRescuer: {
@@ -485,24 +688,24 @@ const links = {
     character: 'neptune',
     type: { en: 'King he advises', it: 'Re che consiglia' },
     summary: {
-      en: 'The minister advises Neptune and questions the risks Otohime takes by speaking directly to the public.',
-      it: 'Il ministro consiglia Nettuno e mette in dubbio i rischi corsi da Otohime parlando direttamente alla popolazione.',
+      en: 'The minister advises Neptune and questioned the risks Otohime took by speaking directly to the public.',
+      it: 'Il ministro consiglia Nettuno e metteva in dubbio i rischi corsi da Otohime parlando direttamente alla popolazione.',
     },
   },
   ministerOfTheLeftOtohimeQueenHeServes: {
     character: 'otohime',
-    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    type: { en: 'Queen he served', it: 'Regina che serviva' },
     summary: {
-      en: 'The minister wants Otohime to give her speeches from the safety of the palace.',
-      it: 'Il ministro vorrebbe che Otohime pronunciasse i suoi discorsi dalla sicurezza del palazzo.',
+      en: 'The minister wanted Otohime to give her speeches from the safety of the palace.',
+      it: 'Il ministro avrebbe voluto che Otohime pronunciasse i suoi discorsi dalla sicurezza del palazzo.',
     },
   },
   otohimeNeptuneHusband: {
     character: 'neptune',
     type: { en: 'Husband', it: 'Marito' },
     summary: {
-      en: 'Neptune supports Otohime’s efforts to improve relations with humans.',
-      it: 'Nettuno sostiene gli sforzi di Otohime per migliorare i rapporti con gli umani.',
+      en: 'Neptune supported Otohime’s efforts to improve relations with humans.',
+      it: 'Nettuno sosteneva gli sforzi di Otohime per migliorare i rapporti con gli umani.',
     },
   },
   otohimeShirahoshiDaughter: {
@@ -525,8 +728,8 @@ const links = {
     character: 'jinbe',
     type: { en: 'Trusted crewmate', it: 'Compagno fidato' },
     summary: {
-      en: 'Jinbe sails with Tiger and supports his command of the Sun Pirates.',
-      it: 'Jinbe naviga con Tiger e ne sostiene il comando dei Pirati del Sole.',
+      en: 'Jinbe sailed with Tiger and supported his command of the Sun Pirates.',
+      it: 'Jinbe navigava con Tiger e ne sosteneva il comando dei Pirati del Sole.',
     },
   },
   fisherTigerArlongCrewmateHeRestrains: {
@@ -1008,17 +1211,16 @@ export const fishManIslandRelationships = {
       value: [
         links.hammondHodyJonesCaptain,
         links.hammondMonkeyDLuffyOpponentWhoRepelsHim,
-        {
-          character: 'nico-robin',
-          type: {
-            en: 'Opponent who defeats him',
-            it: 'Avversaria che lo sconfigge',
-          },
-          summary: {
-            en: 'Robin frees Hammond’s human captives and defeats him.',
-            it: 'Robin libera i prigionieri umani di Hammond e lo sconfigge.',
-          },
-        },
+        links.hammondNicoRobinOpponentWhoDefeatsHim,
+      ],
+    },
+    {
+      episode: 569,
+      chapter: 649,
+      value: [
+        links.hammondHodyJonesCaptainFormer,
+        links.hammondMonkeyDLuffyOpponentWhoRepelsHim,
+        links.hammondNicoRobinOpponentWhoDefeatsHim,
       ],
     },
   ],
@@ -1077,23 +1279,14 @@ export const fishManIslandRelationships = {
     {
       episode: 529,
       chapter: 615,
+      value: [links.ankoroWadatsumiKeeper, links.ankoroVanderDeckenIxCaptain],
+    },
+    {
+      episode: 569,
+      chapter: 649,
       value: [
-        {
-          character: 'wadatsumi',
-          type: { en: 'Keeper', it: 'Custode' },
-          summary: {
-            en: 'Wadatsumi stops Ankoro from swallowing the Straw Hats’ ship.',
-            it: 'Wadatsumi impedisce a Lucetto di inghiottire la nave dei Cappello di Paglia.',
-          },
-        },
-        {
-          character: 'vander-decken-ix',
-          type: { en: 'Captain', it: 'Capitano' },
-          summary: {
-            en: 'Ankoro accompanies Vander Decken’s crew in the deep sea.',
-            it: 'Lucetto accompagna la ciurma di Van Der Decken nelle profondità marine.',
-          },
-        },
+        links.ankoroWadatsumiKeeper,
+        links.ankoroVanderDeckenIxCaptainFormer,
       ],
     },
   ],
@@ -1123,15 +1316,28 @@ export const fishManIslandRelationships = {
       chapter: 641,
       value: [
         links.vanderDeckenIxShirahoshiTargetOfHisThreats,
-        {
-          character: 'hody-jones',
-          type: { en: 'Ally who betrays him', it: 'Alleato che lo tradisce' },
-          summary: {
-            en: 'Hody stabs Decken aboard Noah, ending their alliance.',
-            it: 'Hody trafigge Decken a bordo di Noah, ponendo fine alla loro alleanza.',
-          },
-        },
+        links.vanderDeckenIxHodyJonesAllyWhoBetraysHim,
         links.vanderDeckenIxWadatsumiSubordinate,
+        links.vanderDeckenIxMonkeyDLuffyOpponentProtectingShirahoshi,
+      ],
+    },
+    {
+      episode: 569,
+      chapter: 649,
+      value: [
+        links.vanderDeckenIxShirahoshiTargetOfHisThreatsFormer,
+        links.vanderDeckenIxHodyJonesAllyWhoBetraysHim,
+        links.vanderDeckenIxWadatsumiSubordinateFormer,
+        links.vanderDeckenIxMonkeyDLuffyOpponentProtectingShirahoshi,
+      ],
+    },
+    {
+      episode: 790,
+      chapter: 785,
+      value: [
+        links.vanderDeckenIxShirahoshiTargetOfHisThreatsFormer,
+        links.vanderDeckenIxHodyJonesAllyWhoBetraysHim,
+        links.vanderDeckenIxWadatsumiSubordinateLeft,
         links.vanderDeckenIxMonkeyDLuffyOpponentProtectingShirahoshi,
       ],
     },
@@ -1193,29 +1399,19 @@ export const fishManIslandRelationships = {
       chapter: 646,
       value: [
         links.wadatsumiVanderDeckenIxCaptain,
-        {
-          character: 'jinbe',
-          type: {
-            en: 'Opponent who defeats him',
-            it: 'Avversario che lo sconfigge',
-          },
-          summary: {
-            en: 'Jinbe and Sanji combine their attacks to defeat Wadatsumi.',
-            it: 'Jinbe e Sanji uniscono i loro attacchi per sconfiggere Wadatsumi.',
-          },
-        },
+        links.wadatsumiJinbeOpponentWhoDefeatsHim,
         links.wadatsumiSanjiOpponentWhoDefeatsHim,
-        {
-          character: 'zeo',
-          type: {
-            en: 'Pirate who manipulates him',
-            it: 'Pirata che lo manipola',
-          },
-          summary: {
-            en: 'Zeo persuades Wadatsumi that Decken has not abandoned him and gives him an Energy Steroid.',
-            it: 'Zeo convince Wadatsumi che Decken non lo ha abbandonato e gli dà uno Steroide Energetico.',
-          },
-        },
+        links.wadatsumiZeoPirateWhoManipulatesHim,
+      ],
+    },
+    {
+      episode: 569,
+      chapter: 649,
+      value: [
+        links.wadatsumiVanderDeckenIxCaptainFormer,
+        links.wadatsumiJinbeOpponentWhoDefeatsHim,
+        links.wadatsumiSanjiOpponentWhoDefeatsHim,
+        links.wadatsumiZeoPirateWhoManipulatesHim,
       ],
     },
     {
@@ -1325,6 +1521,27 @@ export const fishManIslandRelationships = {
         links.hodyJonesArlongIdeologicalModel,
       ],
     },
+    {
+      episode: 569,
+      chapter: 649,
+      value: [
+        links.hodyJonesOtohimeQueenHeMurdered,
+        links.hodyJonesNeptuneKingHeSeeksToOverthrowFormer,
+        links.hodyJonesVanderDeckenIxAllyHeAttacks,
+        {
+          character: 'monkey-d-luffy',
+          type: {
+            en: 'Opponent who defeats him',
+            it: 'Avversario che lo sconfigge',
+          },
+          summary: {
+            en: 'Luffy defeats Hody despite his repeated use of Energy Steroids.',
+            it: 'Rufy sconfigge Hody nonostante il suo ripetuto uso di Steroidi Energetici.',
+          },
+        },
+        links.hodyJonesArlongIdeologicalModel,
+      ],
+    },
   ],
   'neptune': [
     {
@@ -1361,11 +1578,22 @@ export const fishManIslandRelationships = {
       ],
     },
     {
+      episode: 569,
+      chapter: 649,
+      value: [
+        links.neptuneOtohimeLateWife,
+        links.neptuneShirahoshiDaughterFormer,
+        links.neptuneFukaboshiEldestSon,
+        links.neptuneRyuboshiSon,
+        links.neptuneManboshiSon,
+      ],
+    },
+    {
       episode: 574,
       chapter: 653,
       value: [
         links.neptuneOtohimeLateWife,
-        links.neptuneShirahoshiDaughter,
+        links.neptuneShirahoshiDaughterFormer,
         links.neptuneFukaboshiEldestSon,
         links.neptuneMonkeyDLuffySaviourOfHisFamily,
         links.neptuneJinbeTrustedFriend,
@@ -1376,7 +1604,7 @@ export const fishManIslandRelationships = {
       chapter: 1167,
       value: [
         links.neptuneOtohimeLateWife,
-        links.neptuneShirahoshiDaughter,
+        links.neptuneShirahoshiDaughterFormer,
         {
           character: 'harald',
           type: { en: 'Fellow king and friend', it: 'Re e amico' },
@@ -1560,11 +1788,29 @@ export const fishManIslandRelationships = {
       ],
     },
     {
+      episode: 569,
+      chapter: 649,
+      value: [
+        links.shirahoshiNeptuneFatherFormer,
+        links.shirahoshiMegaloTrustedCompanionFormer,
+        links.shirahoshiMonkeyDLuffyFriendAndProtector,
+        links.shirahoshiOtohimeMother,
+        {
+          character: 'hody-jones',
+          type: { en: 'Her mother’s killer', it: 'Assassino di sua madre' },
+          summary: {
+            en: 'Megalo told Shirahoshi that Hody killed Otohime. She kept silent to honour her mother’s wish.',
+            it: 'Megalo ha detto a Shirahoshi che Hody ha ucciso Otohime. Lei ha taciuto per rispettare il desiderio della madre.',
+          },
+        },
+      ],
+    },
+    {
       episode: 886,
       chapter: 907,
       value: [
-        links.shirahoshiNeptuneFather,
-        links.shirahoshiMegaloTrustedCompanion,
+        links.shirahoshiNeptuneFatherFormer,
+        links.shirahoshiMegaloTrustedCompanionFormer,
         links.shirahoshiMonkeyDLuffyFriendAndProtector,
         links.shirahoshiOtohimeMother,
         {
@@ -1582,7 +1828,7 @@ export const fishManIslandRelationships = {
       chapter: 1084,
       value: [
         links.shirahoshiMonkeyDLuffyFriendAndProtector,
-        links.shirahoshiNeptuneFather,
+        links.shirahoshiNeptuneFatherFormer,
         links.shirahoshiOtohimeMother,
         {
           character: 'sai',
@@ -1610,17 +1856,15 @@ export const fishManIslandRelationships = {
       chapter: 646,
       value: [
         links.hyouzouHodyJonesEmployer,
-        {
-          character: 'roronoa-zoro',
-          type: {
-            en: 'Opponent who defeats him',
-            it: 'Avversario che lo sconfigge',
-          },
-          summary: {
-            en: 'Zoro defeats him during the battle in Gyoncorde Plaza.',
-            it: 'Zoro lo sconfigge durante la battaglia in Piazza Gyoncorde.',
-          },
-        },
+        links.hyouzouRoronoaZoroOpponentWhoDefeatsHim,
+      ],
+    },
+    {
+      episode: 569,
+      chapter: 649,
+      value: [
+        links.hyouzouHodyJonesEmployerFormer,
+        links.hyouzouRoronoaZoroOpponentWhoDefeatsHim,
       ],
     },
   ],
@@ -1629,19 +1873,14 @@ export const fishManIslandRelationships = {
     {
       episode: 566,
       chapter: 646,
+      value: [links.zeoHodyJonesCaptain, links.zeoBrookOpponentWhoDefeatsHim],
+    },
+    {
+      episode: 569,
+      chapter: 649,
       value: [
-        links.zeoHodyJonesCaptain,
-        {
-          character: 'brook',
-          type: {
-            en: 'Opponent who defeats him',
-            it: 'Avversario che lo sconfigge',
-          },
-          summary: {
-            en: 'Brook defeats him during the battle in Gyoncorde Plaza.',
-            it: 'Brook lo sconfigge durante la battaglia in Piazza Gyoncorde.',
-          },
-        },
+        links.zeoHodyJonesCaptainFormer,
+        links.zeoBrookOpponentWhoDefeatsHim,
       ],
     },
   ],
@@ -1652,17 +1891,15 @@ export const fishManIslandRelationships = {
       chapter: 646,
       value: [
         links.zeoHodyJonesCaptain,
-        {
-          character: 'usopp',
-          type: {
-            en: 'Opponent who defeats him',
-            it: 'Avversario che lo sconfigge',
-          },
-          summary: {
-            en: 'Usopp defeats him during the battle in Gyoncorde Plaza.',
-            it: 'Usop lo sconfigge durante la battaglia in Piazza Gyoncorde.',
-          },
-        },
+        links.darumaUsoppOpponentWhoDefeatsHim,
+      ],
+    },
+    {
+      episode: 569,
+      chapter: 649,
+      value: [
+        links.zeoHodyJonesCaptainFormer,
+        links.darumaUsoppOpponentWhoDefeatsHim,
       ],
     },
   ],
@@ -1673,17 +1910,15 @@ export const fishManIslandRelationships = {
       chapter: 646,
       value: [
         links.zeoHodyJonesCaptain,
-        {
-          character: 'franky',
-          type: {
-            en: 'Opponent who defeats him',
-            it: 'Avversario che lo sconfigge',
-          },
-          summary: {
-            en: 'Franky defeats him during the battle in Gyoncorde Plaza.',
-            it: 'Franky lo sconfigge durante la battaglia in Piazza Gyoncorde.',
-          },
-        },
+        links.ikarosMuchFrankyOpponentWhoDefeatsHim,
+      ],
+    },
+    {
+      episode: 569,
+      chapter: 649,
+      value: [
+        links.zeoHodyJonesCaptainFormer,
+        links.ikarosMuchFrankyOpponentWhoDefeatsHim,
       ],
     },
   ],
@@ -1694,17 +1929,15 @@ export const fishManIslandRelationships = {
       chapter: 646,
       value: [
         links.zeoHodyJonesCaptain,
-        {
-          character: 'tony-tony-chopper',
-          type: {
-            en: 'Opponent who defeats him',
-            it: 'Avversario che lo sconfigge',
-          },
-          summary: {
-            en: 'Chopper defeats him during the battle in Gyoncorde Plaza.',
-            it: 'Chopper lo sconfigge durante la battaglia in Piazza Gyoncorde.',
-          },
-        },
+        links.dosunTonyTonyChopperOpponentWhoDefeatsHim,
+      ],
+    },
+    {
+      episode: 569,
+      chapter: 649,
+      value: [
+        links.zeoHodyJonesCaptainFormer,
+        links.dosunTonyTonyChopperOpponentWhoDefeatsHim,
       ],
     },
   ],
@@ -1729,6 +1962,25 @@ export const fishManIslandRelationships = {
       chapter: 633,
       value: [
         links.megaloShirahoshiPrincessHeKeepsCompany,
+        links.megaloMonkeyDLuffyRescuer,
+        {
+          character: 'hody-jones',
+          type: {
+            en: 'Killer he witnessed',
+            it: 'Assassino di cui è testimone',
+          },
+          summary: {
+            en: 'Megalo saw Hody murder Otohime and told Shirahoshi in secret.',
+            it: 'Megalo ha visto Hody uccidere Otohime e lo ha raccontato a Shirahoshi in segreto.',
+          },
+        },
+      ],
+    },
+    {
+      episode: 569,
+      chapter: 649,
+      value: [
+        links.megaloShirahoshiPrincessHeKeepsCompanyFormer,
         links.megaloMonkeyDLuffyRescuer,
         {
           character: 'hody-jones',
@@ -1947,14 +2199,7 @@ export const fishManIslandRelationships = {
       chapter: 628,
       value: [
         links.aladineFisherTigerCaptainHeTriesToSave,
-        {
-          character: 'jinbe',
-          type: { en: 'Fellow Sun Pirate', it: 'Compagno dei Pirati del Sole' },
-          summary: {
-            en: 'Aladine sails alongside Jinbe in Tiger’s crew.',
-            it: 'Aladin naviga al fianco di Jinbe nella ciurma di Tiger.',
-          },
-        },
+        links.aladineJinbeFellowSunPirate,
       ],
     },
     {
