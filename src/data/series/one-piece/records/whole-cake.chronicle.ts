@@ -177,6 +177,7 @@ export const wholeCakeChronicles = {
       episode: 752,
       chapter: 802,
       value: {
+        event: 'revenge-or-inheritance',
         title: { it: 'Vendetta o eredità', en: 'Revenge or inheritance' },
         body: {
           it: 'Su un’isola, davanti alla ciurma di A O che ha sconfitto, Weeble sbuffa: quelli non potevano certo dirsi figli di [[edward-newgate|Barbabianca]]. L’unico vero figlio è lui. [[bakkin|Miss Bakkin]], sua madre, è d’accordo, e gli indica il prossimo lavoro: dare la caccia a quel che resta della ciurma di Barbabianca, perché il vecchio deve aver lasciato una fortuna e l’erede è Weeble. Weeble però vuole vendicarsi di [[marshall-d-teach|Barbanera]], che gli ha ucciso il padre; con la vendetta non si guadagna niente, taglia corto la madre. Poi arriva il giornale: [[donquixote-doflamingo|Do Flamingo]] è stato sconfitto da [[monkey-d-luffy|Rufy]], il ragazzo che la ciurma di Barbabianca aveva protetto in guerra. Madre e figlio decidono di cercare Rufy, che potrebbe portarli da [[marco|Marco]].',
@@ -201,6 +202,7 @@ export const wholeCakeChronicles = {
       episode: 752,
       chapter: 802,
       value: {
+        event: 'revenge-or-inheritance',
         title: {
           it: 'La donna amata da Barbabianca',
           en: 'The woman Whitebeard loved',
@@ -349,6 +351,7 @@ export const wholeCakeChronicles = {
       episode: 760,
       chapter: 810,
       value: {
+        event: 'five-days',
         title: { it: 'Un giorno in croce', en: 'A day on the cross' },
         body: {
           it: 'La battaglia dura cinque giorni, i Moschettieri di giorno e i Guardiani di notte, e nessuna delle due parti abbatte il capo dell’altra. Poi [[jack|Jack]] perde la pazienza e libera un gas velenoso, una delle armi di [[caesar-clown|Caesar]]. I visoni crollano dove si trovano, e i Pirati delle Cento Bestie li massacrano chiedendo a ciascuno del samurai. Cane-tempesta e il sovrano della notte vengono legati a una croce e torturati per un giorno intero, e continuano a dire di non sapere niente. Poi Jack se ne va. Svegliatosi un momento, Cane-tempesta spiega ai Cappello di paglia il perché: Jack è partito per salvare [[donquixote-doflamingo|Do Flamingo]], che la loro ciurma aveva sconfitto, e così hanno salvato Zo senza saperlo.',
@@ -535,6 +538,7 @@ export const wholeCakeChronicles = {
       episode: 811,
       chapter: 846,
       value: {
+        event: 'taken-by-the-army',
         title: { it: 'Crema che brucia', en: 'Burning cream' },
         body: {
           it: 'Alle porte di Sweet City, Opera si unisce alla battaglia contro [[monkey-d-luffy|Rufy]]. Lo attacca con un’ondata di panna e la rende più dolce, così che bruci. Rufy prova a colpirlo, ma un fratello di Opera intrappola Rufy nel mondo di un libro, e altri due lo prendono a pugni da due lati. Alla fine Rufy crolla, e l’esercito porta via come prigionieri lui e [[nami|Nami]].',
@@ -653,6 +657,7 @@ export const wholeCakeChronicles = {
       episode: 815,
       chapter: 849,
       value: {
+        event: 'prisoners-in-the-mirro-world',
         title: { it: 'La Carrot sbagliata', en: 'The wrong Carrot' },
         body: {
           it: 'Nella casa di [[charlotte-brulee|Brulee]], dentro il mondo degli specchi, una “Carrot” penzola sopra una pentola bollente, e Randolph si prepara a tagliare la corda. Un sasso lo colpisce: l’ha lanciato dalla soffitta la vera [[carrot|Carrot]], e quella appesa alla corda è una rana. Carrot scende e con un calcio rovescia la pentola addosso a Brulee. Quando Randolph e gli altri accorrono, Carrot sbatte a terra una palla di elettro e la scarica li mette al tappeto.',
@@ -665,6 +670,7 @@ export const wholeCakeChronicles = {
     {
       episode: 806,
       value: {
+        event: 'big-moms-thundercloud',
         title: { it: 'La nuvola di Big Mom', en: 'Big Mom’s thundercloud' },
         body: {
           it: '[[charlotte-cracker|Cracker]] è sconfitto e [[nami|Nami]] festeggia, ma l’omone dalla testa enorme che si era nascosto lì vicino non si unisce alla gioia. L’ultima volta che è caduto un generale dei dolci, racconta, [[charlotte-linlin|Big Mom]] infuriata ha scatenato una tempesta che ha travolto subito i nemici. Big Mom ha al suo servizio una nuvola del tuono viva, Zeus, e un sole vivo, [[prometheus|Prometheus]]. L’omone avverte che si infurierà. [[monkey-d-luffy|Rufy]] è ancora deciso a riprendersi [[sanji|Sanji]].',
@@ -699,6 +705,7 @@ export const wholeCakeChronicles = {
     {
       episode: 806,
       value: {
+        event: 'big-moms-thundercloud',
         title: { it: 'Il sole di Big Mom', en: 'Big Mom’s sun' },
         body: {
           it: 'Nella Foresta della Seduzione, l’omone dalla testa enorme che si era nascosto durante lo scontro tra [[monkey-d-luffy|Rufy]] e [[charlotte-cracker|Cracker]] spiega perché non si unisce alla gioia di [[nami|Nami]]. Quando un generale dei dolci è stato battuto in passato, dice, [[charlotte-linlin|Big Mom]] ha risposto con una tempesta che ha travolto subito i nemici, perché ai suoi ordini ci sono la nuvola del tuono [[zeus|Zeus]] e il sole Prometheus. E avverte che ora lei si infurierà.',
@@ -1498,6 +1505,7 @@ export const wholeCakeChronicles = {
       episode: 850,
       chapter: 878,
       value: {
+        event: 'her-turn',
         title: { it: 'Uno contro uno', en: 'One on one' },
         body: {
           it: 'Sul ponte della Thousand Sunny, Katakuri vede [[pedro|Pedro]] farsi saltare in aria per abbattere [[charlotte-perospero|Perospero]], e non riesce a crederci. Mentre i Cappello di Paglia preparano la nave alla fuga, lui si muove per fermarli. [[carrot|Carrot]] gli si scaglia contro, e lui la inchioda a terra sotto il piede. Poi [[monkey-d-luffy|Rufy]] lo stringe in una mano gigante e, afferrando con l’altra [[charlotte-brulee|Brulee]] in uno specchio, trascina entrambi nel Mirro-World. Rufy manda in frantumi lo specchio che porta alla Sunny. Ora è uno contro uno.',
@@ -2015,6 +2023,7 @@ export const wholeCakeChronicles = {
       episode: 815,
       chapter: 849,
       value: {
+        event: 'prisoners-in-the-mirro-world',
         title: { it: 'La rana sulla corda', en: 'The frog on the rope' },
         body: {
           it: 'Nel mondo degli specchi [[charlotte-brulee|Brulee]] ha catturato Carrot e [[tony-tony-chopper|Chopper]], e i suoi ospiti aspettano di mangiare Carrot in una zuppa. Ma la Carrot appesa sopra la pentola bollente è una rana che Brulee stessa ha trasformato nel suo doppio. La vera Carrot è nascosta in soffitta e grida aiuto per reggere la finzione. Quando [[randolph|Randolph]] sta per tagliare la corda, lei lo abbatte con un sasso, scende con un salto e rovescia la pentola addosso a Brulee. Poi sbatte sul pavimento una palla di elettro e stende tutti quelli che le corrono contro. L’ultimo scappa ad avvisare [[charlotte-linlin|Big Mom]], ma Carrot lo raggiunge e gli copre gli occhi, e lui si schianta contro un muro.',
@@ -2026,6 +2035,7 @@ export const wholeCakeChronicles = {
       episode: 850,
       chapter: 878,
       value: {
+        event: 'her-turn',
         title: { it: 'Il suo turno', en: 'Her turn' },
         body: {
           it: '[[pedro|Pedro]] fa esplodere le bombe che ha nella giacca accanto a [[charlotte-perospero|Perospero]], e l’esplosione libera la Thousand Sunny dalle caramelle di Perospero. Carrot cerca di correre a riva a cercarlo, ma [[nami|Nami]] la trattiene: Pedro ha dato la vita perché loro potessero fuggire. Quando [[charlotte-katakuri|Katakuri]] sbarra loro la strada, Carrot gli si scaglia contro furiosa. Ricorda come Pedro l’aveva tolta dalla spada, le aveva dato gli artigli che porta alle mani e le aveva detto di tenersi pronta, perché per ognuno arriva il proprio turno. Katakuri schiva ogni colpo e la blocca sotto il piede. Poi [[monkey-d-luffy|Rufy]] trascina Katakuri dentro uno specchio, e la Sunny vola via.',
@@ -2061,6 +2071,7 @@ export const wholeCakeChronicles = {
       episode: 1009,
       chapter: 995,
       value: {
+        event: 'for-pedro',
         title: { it: 'Per Pedro', en: 'For Pedro' },
         body: {
           it: 'Fuori dal castello di [[kaido|Kaido]], [[charlotte-perospero|Perospero]] tende un arco di caramello per colpire [[marco|Marco]]. Prima che possa scoccare, Carrot e [[wanda|Wanda]], trasformate nella forma Sulong sotto la luna piena, gli squarciano la faccia. Carrot lo accusa della morte di [[pedro|Pedro]]. Quando [[charlotte-linlin|Big Mom]] torna verso il castello, le due visoni restano ad affrontare Perospero.',
@@ -2072,6 +2083,7 @@ export const wholeCakeChronicles = {
       episode: 1021,
       chapter: 1006,
       value: {
+        event: 'clouds-over-the-moon',
         title: { it: 'Nuvole sulla luna', en: 'Clouds over the moon' },
         body: {
           it: 'Fuori dal castello di [[kaido|Kaido]], Carrot combatte contro [[charlotte-perospero|Perospero]] nella forma Sulong. Poi le nuvole coprono la luna piena, e la forma Sulong svanisce. Perospero batte lei e anche [[wanda|Wanda]]. Chiede a Carrot se pensava davvero di poter vendicare [[pedro|Pedro]], la schernisce e prosegue verso il castello, lasciando le due visoni a terra.',
@@ -2143,6 +2155,7 @@ export const wholeCakeChronicles = {
       episode: 1009,
       chapter: 995,
       value: {
+        event: 'for-pedro',
         title: { it: 'Sotto la luna piena', en: 'Under the full moon' },
         body: {
           it: 'Fuori dal castello di [[kaido|Kaido]], [[charlotte-perospero|Perospero]] tende un arco di caramello per colpire [[marco|Marco]]. Wanda ha seguito [[carrot|Carrot]] fin lì, e sotto la luna piena le due assumono la forma Sulong. Prima che Perospero possa scoccare, gli squarciano la faccia. Poi, mentre [[charlotte-linlin|Big Mom]] torna verso il castello, Wanda e Carrot restano ad affrontare Perospero.',
@@ -2154,6 +2167,7 @@ export const wholeCakeChronicles = {
       episode: 1021,
       chapter: 1006,
       value: {
+        event: 'clouds-over-the-moon',
         title: { it: 'Sconfitte', en: 'Beaten' },
         body: {
           it: 'Wanda e [[carrot|Carrot]] combattono contro [[charlotte-perospero|Perospero]] davanti al castello di [[kaido|Kaido]] nella forma Sulong, la forza che dà loro la luna piena. Non dura. Le nuvole coprono la luna, Carrot perde la forma Sulong, e Perospero le batte entrambe. Le schernisce per [[pedro|Pedro]] e prosegue verso il castello, lasciando Wanda e Carrot a terra.',
@@ -2178,6 +2192,7 @@ export const wholeCakeChronicles = {
       episode: 760,
       chapter: 810,
       value: {
+        event: 'five-days',
         title: { it: 'Cinque giorni', en: 'Five days' },
         body: {
           it: 'Il duca [[inuarashi|Cane-tempesta]] getta a terra la spada e offre a Jack di perquisire l’intera isola, purché l’attacco finisca. Jack invece lo colpisce con la proboscide: smetterà quando il ninja sarà davanti a lui, e gli piace distruggere. Alle sei di sera arriva con i suoi uomini il duca che regna sulla notte, che rovescia il mammut sulla schiena, e Jack torna uomo per continuare a combattere. Per cinque giorni e cinque notti le truppe dei due duchi si danno il cambio contro di lui. I visoni prendono il sopravvento, ma nessuno riesce ad abbattere Jack. Il quinto giorno lui libera un gas velenoso, e i visoni crollano. I suoi uomini uccidono i guerrieri chiedendo del ninja, e Jack fa crocifiggere e torturare i più forti. Il giorno dopo lascia Zo per andare a salvare [[donquixote-doflamingo|Do Flamingo]].',
@@ -2396,6 +2411,7 @@ export const wholeCakeChronicles = {
       episode: 1117,
       chapter: 1083,
       value: {
+        event: 'the-fight-in-mary-geoise',
         title: {
           it: 'Lo scontro a Mary Geoise',
           en: 'The fight in Mary Geoise',
@@ -2410,6 +2426,7 @@ export const wholeCakeChronicles = {
       episode: 1118,
       chapter: 1084,
       value: {
+        event: 'morley-takes-kuma',
         title: { it: 'Morley prende Orso', en: 'Morley takes Kuma' },
         body: {
           it: 'Nella piazza di Mary Geoise, [[sai|Sai]] e [[leo|Leo]] hanno appiattito [[saint-charloss|Charloss]], e [[bartholomew-kuma|Orso]], il suo schiavo, sta per colpirli. Morley esce dal terreno e afferra Orso. Poi arriva [[karasu|Karasu]] con le chiavi dei collari degli schiavi, trovate da [[sabo|Sabo]] nel castello di Pangea. La missione è riuscita, e Morley porta via Orso.',
@@ -2434,6 +2451,7 @@ export const wholeCakeChronicles = {
       episode: 888,
       chapter: 908,
       value: {
+        event: 'success-or-death',
         title: { it: 'Trattenuto', en: 'Held back' },
         body: {
           it: 'A Mary Geoise, [[rosward|Sant Roswald]] cavalca [[bartholomew-kuma|Orso]] come un animale e lo colpisce quando gli pare, e [[sabo|Sabo]] non si dà pace per quello che è successo al loro vecchio compagno. In una cavità che [[morley|Morley]] ha scavato sotto il dominio dei nobili, Karasu e gli altri comandanti cercano di calmarlo. Karasu dice a Sabo quello che sanno tutti: anche se liberassero Orso, non tornerebbe mai più quello di prima.',
@@ -2456,6 +2474,7 @@ export const wholeCakeChronicles = {
       episode: 1118,
       chapter: 1084,
       value: {
+        event: 'morley-takes-kuma',
         title: { it: 'Le chiavi', en: 'The keys' },
         body: {
           it: 'Nel castello di Pangea, [[sabo|Sabo]] si impadronisce delle chiavi dei collari degli schiavi. Le consegna a uno dei corvi di Karasu, che le porta fino alla piazza, dove [[morley|Morley]], sbucando dal terreno, ha appena afferrato [[bartholomew-kuma|Orso]]. Con le chiavi in mano a Karasu la missione è compiuta, e i rivoluzionari fuggono con Orso.',
@@ -2540,6 +2559,7 @@ export const wholeCakeChronicles = {
       episode: 1117,
       chapter: 1083,
       value: {
+        event: 'the-fight-in-mary-geoise',
         title: { it: 'Attento ai nobili', en: 'Careful with the nobles' },
         body: {
           it: 'Il giorno in cui i rivoluzionari attaccano Mary Geoise durante la Reverie, i due ammiragli presenti nella Terra Santa li affrontano. Ryokugyu se la vede con [[morley|Morley]], mentre [[issho|Fujitora]] combatte con [[karasu|Karasu]]. Ma si combatte nella dimora dei Nobili Mondiali, e Ryokugyu deve trattenersi per non ferirne nessuno. Alla fine i rivoluzionari riescono a fuggire.',
@@ -2575,6 +2595,7 @@ export const wholeCakeChronicles = {
       episode: 1118,
       chapter: 1084,
       value: {
+        event: 'overheard',
         title: { it: 'Ogni parola', en: 'Overheard' },
         body: {
           it: 'Davanti al Trono Vuoto, [[nefertari-cobra|Cobra]] interroga i Cinque Astri di Saggezza su [[nefertari-lili|Lili]], la regina del suo paese che ottocento anni fa non fece mai ritorno a casa, e chiede che cosa significhi la D. Gli Astri dicono di non saperne nulla. Im ha sentito ogni parola. Poi, tra lo sgomento di Cobra e degli stessi Astri, Im entra nella sala e si siede sul Trono Vuoto davanti a loro.',
@@ -2586,6 +2607,7 @@ export const wholeCakeChronicles = {
       episode: 1119,
       chapter: 1085,
       value: {
+        event: 'cobras-last-message',
         title: { it: 'Il nome che Im pretende', en: 'The name Im asks for' },
         body: {
           it: 'Im dice a [[nefertari-cobra|Cobra]] che D. è il nome di chi si oppone a loro, e che se i Poneglyph sono sparsi per il mondo è opera della regina [[nefertari-lili|Lili]]. I Cinque Astri di Saggezza mettono mano alle armi. Im chiede a Cobra il nome completo della regina, e Cobra, sapendo che non uscirà vivo da quella stanza, lo pronuncia: Nefertari D. Lili. All’istante Im lo trafigge. [[sabo|Sabo]], che stava ascoltando, attacca con le sue fiamme e cerca di portare via Cobra, ma Im trafigge anche Sabo.',
@@ -2608,6 +2630,7 @@ export const wholeCakeChronicles = {
       episode: 1155,
       chapter: 1125,
       value: {
+        event: 'stripped-of-immortality',
         title: { it: 'Senza più immortalità', en: 'Stripped of immortality' },
         body: {
           it: 'Quando i Cappello di Paglia sono ormai fuggiti da Egghead, [[figarland-garling|Garling]] si presenta ai Cinque Astri di Saggezza a Mary Geoise e annuncia di essere ora uno di loro, nell’incarico che era di [[jaygarcia-saturn|Saturn]]. Saturn, a bordo di una nave della Marina, non è riuscito a fermare i pirati. Per questo Im lo priva dell’immortalità. Il suo corpo avvizzisce, e in pochi istanti di lui non resta che uno scheletro.',

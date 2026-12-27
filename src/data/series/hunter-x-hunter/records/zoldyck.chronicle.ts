@@ -89,6 +89,7 @@ export const zoldyckChronicles = {
     {
       episode: 24,
       value: {
+        event: 'the-more-talented-brother',
         title: {
           it: 'Il fratello più capace',
           en: 'The more talented brother',
@@ -116,6 +117,7 @@ export const zoldyckChronicles = {
     {
       episode: 24,
       value: {
+        event: 'the-more-talented-brother',
         title: {
           it: 'La fine della punizione',
           en: 'The end of the punishment',
@@ -131,6 +133,7 @@ export const zoldyckChronicles = {
       episode: 52,
       chapter: 99,
       value: {
+        event: 'two-against-one',
         title: { it: 'Due contro uno', en: 'Two against one' },
         body: {
           it: 'Zeno e suo figlio [[silva|Silva]] avvertono gli uomini della mafia, nel panico, che dentro il Cemetery Building c’è un membro della Brigata Fantasma e che è molto pericoloso. Trovano il capo della Brigata e lo affrontano insieme. Silva avverte Zeno che il capo può rubare le abilità, e Zeno capisce che lo fa con un libro, a condizioni che non può soddisfare mentre combatte contro entrambi. Lo tiene a distanza con la sua aura, poi lo cattura, lo blocca e dice a Silva di colpire. Silva lancia due grandi sfere di aura contro il capo e contro Zeno stesso.',
@@ -143,6 +146,7 @@ export const zoldyckChronicles = {
       episode: 53,
       chapter: 100,
       value: {
+        event: 'who-would-have-won',
         title: { it: 'Chi avrebbe vinto', en: 'Who would have won' },
         body: {
           it: 'Zeno e il capo della Brigata escono dalle macerie dopo il colpo di [[silva|Silva]]. Una chiamata di [[illumi|Illumi]] fa sapere che i Dieci Anziani, i clienti degli Zoldick, sono morti, così Zeno chiude lo scontro: gli Zoldick non uccidono per piacere. Il capo chiede chi avrebbe vinto. Zeno risponde che avrebbe vinto lui, a meno che il capo non avesse davvero cercato di ucciderlo, e se ne va con Silva. Rimasto solo, il capo crolla.',
@@ -170,6 +174,7 @@ export const zoldyckChronicles = {
       episode: 52,
       chapter: 99,
       value: {
+        event: 'two-against-one',
         title: {
           it: 'Contro il capo della Brigata',
           en: 'Against the Troupe’s leader',
@@ -185,6 +190,7 @@ export const zoldyckChronicles = {
       episode: 53,
       chapter: 100,
       value: {
+        event: 'who-would-have-won',
         title: { it: 'Fine del contratto', en: 'The contract ends' },
         body: {
           it: 'Dopo il colpo di Silva, [[illumi|Illumi]] lo chiama con il trasmettitore della famiglia: ha ucciso i Dieci Anziani, che avevano ingaggiato gli Zoldick, e il suo cliente, il capo della Brigata, deve pagarlo. Morti i clienti, [[zeno|Zeno]] dice al capo che il lavoro è finito, perché gli Zoldick non uccidono per piacere. Il capo chiede chi avrebbe vinto; Zeno risponde che avrebbe vinto lui, a meno che il capo non avesse davvero cercato di ucciderlo. Silva e Zeno se ne vanno.',

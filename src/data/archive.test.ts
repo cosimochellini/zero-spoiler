@@ -10,6 +10,7 @@ import type {
   Dated,
   Entity,
   Field,
+  FiledStory,
   LocalizedText,
   SeriesArchive,
   Timeline,
@@ -785,6 +786,23 @@ const contentWords = (title: string, locale: 'en' | 'it'): string => {
     .join(' ')
 }
 
+/** A story's whole gate, its source included. */
+const gateOf = ({ gate }: FiledStory): string =>
+  `${String(gate.revealedAtEpisode)}:${String(gate.revealedAtChapter)}:${gate.source ?? ''}`
+
+/** Adds a value to the set kept under a key. */
+function addTo(
+  sets: Map<string, Set<string>>,
+  key: string,
+  value: string,
+): void {
+  sets.set(key, (sets.get(key) ?? new Set()).add(value))
+}
+
+/** The keys that hold more than one value. */
+const severalOf = (sets: Map<string, Set<string>>): string[] =>
+  [...sets].filter(([, { size }]) => size > 1).map(([key]) => key)
+
 describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
   const STORIES = archive.characters.flatMap((character) =>
     archive
@@ -848,18 +866,41 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
     expect(differing).toStrictEqual(SAME_SCENE_GROUPS[slug] ?? {})
   })
 
+  it('files every telling of a keyed event at one gate', () => {
+    // `eventsOf` keeps the gate in its key, so a telling at another gate, or a
+    // same-title one without the key, would quietly stand as a second event.
+    const gates = new Map<string, Set<string>>()
+    const tellers = new Map<string, Set<string>>()
+    const keysByTitle = new Map<string, Set<string>>()
+    for (const filed of archive.stories) {
+      const { event, title } = filed.story
+      const gate = gateOf(filed)
+      addTo(keysByTitle, `${gate}:${title.en}`, event ?? 'no key')
+      if (event === undefined) {
+        continue
+      }
+      addTo(gates, event, gate)
+      addTo(tellers, event, filed.character.id)
+    }
+
+    expect(severalOf(gates)).toStrictEqual([])
+    expect(severalOf(keysByTitle)).toStrictEqual([])
+    const toldOnce = [...tellers].filter(([, { size }]) => size === 1)
+    expect(toldOnce).toStrictEqual([])
+  })
+
   it.each(LOCALES)(
     'gives each event of an arc a %s title of its own',
     (locale) => {
       // The home page and the arc pages list events by title, so two events of
       // one arc under one title read as a duplicate (#2284), also when only
       // the order or the linking words differ. An event is what `eventsOf`
-      // gathers: one gate, source and English title.
+      // gathers: one gate, source and event key, or English title without one.
       const { at } = arcTableOf(archive)
       const eventsByTitle = new Map<string, Set<string>>()
       for (const { gate, story } of archive.stories) {
         const { revealedAtChapter, revealedAtEpisode, source } = gate
-        const event = `${String(revealedAtEpisode)}:${String(revealedAtChapter)}:${source ?? ''}:${story.title.en}`
+        const event = `${String(revealedAtEpisode)}:${String(revealedAtChapter)}:${source ?? ''}:${story.event ?? story.title.en}`
         const units = (['episode', 'chapter'] as const).filter((unit) =>
           toldIn(gate, unit),
         )

@@ -69,6 +69,7 @@ export const chimeraAntPhase3Chronicles = {
       episode: 102,
       chapter: 242,
       value: {
+        event: 'the-new-ally',
         title: {
           it: 'Un’alleanza contro il re',
           en: 'An alliance against the King',
@@ -180,6 +181,7 @@ export const chimeraAntPhase3Chronicles = {
       episode: 107,
       chapter: 255,
       value: {
+        event: 'the-friend-at-the-clinic',
         title: { it: 'L’invito di un amico', en: 'A friend’s invitation' },
         body: {
           it: 'Calamaro veglia [[killua|Killua]] nella clinica segreta dove lo ha portato. Dopo due giorni il ragazzo si sveglia e si prepara a raggiungere gli altri Hunter. Invita Calamaro a seguirlo, perché lo considera già un amico. La formichimera si commuove e accetta di lasciare la clinica insieme a lui.',
@@ -229,6 +231,7 @@ export const chimeraAntPhase3Chronicles = {
       episode: 104,
       chapter: 246,
       value: {
+        event: 'the-palace-assignment',
         title: { it: 'Il compito al palazzo', en: 'The palace assignment' },
         body: {
           it: 'Welfang cammina nel giardino del palazzo insieme a [[bloster|Bloburda]], sotto gli alberi carichi di bozzoli. I due discutono del potere del re e delle guardie reali. Mandati ad aiutare il gruppo che insegue gli Hunter, sanno di non poter disobbedire senza rischiare la vita. Welfang resta diffidente anche verso gli alleati.',
@@ -242,6 +245,7 @@ export const chimeraAntPhase3Chronicles = {
       episode: 104,
       chapter: 246,
       value: {
+        event: 'the-palace-assignment',
         title: { it: 'Gli alberi di bozzoli', en: 'The cocoon trees' },
         body: {
           it: 'Bloburda attraversa il giardino del palazzo con [[welfin|Welfang]] e osserva gli alberi coperti di bozzoli. Parla del re, delle sue partite e del cibo che viene trascurato. Welfang gli ricorda il pericolo di appropriarsene. I due riconoscono che il sovrano e le guardie reali possiedono una forza molto superiore alla loro.',
@@ -286,6 +290,7 @@ export const chimeraAntPhase3Chronicles = {
       episode: 97,
       chapter: 229,
       value: {
+        event: 'heat-from-pain',
         title: { it: 'Lo scontro con Feitan', en: 'The fight with Feitan' },
         body: {
           it: 'Zazan affronta [[feitan|Feitan]] e rinuncia al pungiglione per assumere una forma più resistente. La sua pelle spezza la lama dell’avversario, che viene ferito. Feitan trasforma il dolore subito in un attacco di calore. Gli altri membri della Brigata si allontanano e Zazan muore nel palazzo, esposta alla sua abilità.',
@@ -407,6 +412,7 @@ export const chimeraAntPhase3Chronicles = {
       episode: 97,
       chapter: 229,
       value: {
+        event: 'heat-from-pain',
         title: { it: 'Il calore del dolore', en: 'Heat from pain' },
         body: {
           it: 'Feitan affronta [[zazan|Zazan]], ma la trasformazione della regina rende inefficace la sua spada. Ferito e con un braccio rotto, usa il dolore per alimentare il proprio Nen. Indossa una protezione e genera un sole che brucia l’area. I compagni fuggono dal calore e Zazan muore senza poter sfuggire all’attacco.',
@@ -431,6 +437,7 @@ export const chimeraAntPhase3Chronicles = {
       episode: 98,
       chapter: 230,
       value: {
+        event: 'separating-inside-the-country',
         title: {
           it: 'La separazione nel paese',
           en: 'Separating inside the country',
@@ -459,6 +466,7 @@ export const chimeraAntPhase3Chronicles = {
       episode: 102,
       chapter: 242,
       value: {
+        event: 'the-new-ally',
         title: { it: 'Il nuovo alleato', en: 'The new ally' },
         body: {
           it: 'Gon ascolta [[meleoron|Meleolon]], che propone di collaborare contro il re. La formichimera gli mostra come nascondere completamente la propria presenza trattenendo il respiro. Gon decide di credergli senza pretendere una dimostrazione ostile. Dopo aver sentito il suo motivo per combattere, gli stringe la mano e accetta di formare una squadra.',
@@ -483,6 +491,7 @@ export const chimeraAntPhase3Chronicles = {
       episode: 104,
       chapter: 248,
       value: {
+        event: 'the-trap-without-a-chase',
         title: { it: 'Aspettare Jeedo', en: 'Waiting for Cheetu' },
         body: {
           it: '[[cheetu|Jeedo]] trasporta Morau in uno spazio di Nen e lo sfida a prenderlo entro il tempo stabilito. Morau si sdraia invece di inseguirlo e prepara una corda di fumo. Quando Jeedo abbassa la guardia davanti a una copia, Morau lo tocca alle spalle. La trappola scompare e l’Hunter torna alla missione.',
@@ -507,6 +516,7 @@ export const chimeraAntPhase3Chronicles = {
       episode: 98,
       chapter: 230,
       value: {
+        event: 'separating-inside-the-country',
         title: { it: 'Fermare la selezione', en: 'Stopping the selection' },
         body: {
           it: 'Killua capisce che le formichimere hanno già iniziato a selezionare gli abitanti del paese. [[gon-freecss|Gon]] vuole intervenire, ma un’azione di entrambi rischierebbe di compromettere l’assalto al palazzo. Killua decide di allontanarsi da solo e avvertire i villaggi. Chiede all’amico di restare nascosto e di non perdere di vista la loro missione.',
@@ -529,6 +539,7 @@ export const chimeraAntPhase3Chronicles = {
       episode: 107,
       chapter: 255,
       value: {
+        event: 'the-friend-at-the-clinic',
         title: { it: 'L’amico nella clinica', en: 'The friend at the clinic' },
         body: {
           it: 'Killua si sveglia nella clinica dove [[ikalgo|Calamaro]] lo ha portato dopo lo scontro. Sono passati due giorni e il ragazzo vuole raggiungere gli altri Hunter. Chiede alla formichimera di venire con lui e spiega che la considera già un amico. Calamaro accetta, commosso dalla possibilità di una vita diversa.',
@@ -542,6 +553,7 @@ export const chimeraAntPhase3Chronicles = {
       episode: 104,
       chapter: 248,
       value: {
+        event: 'the-trap-without-a-chase',
         title: {
           it: 'La trappola senza inseguimento',
           en: 'The trap without a chase',

@@ -24,6 +24,7 @@ export const yorknewCityChronicles = {
       episode: 40,
       chapter: 68,
       value: {
+        event: 'the-dowsing-chain',
         title: { it: 'Il battito di chi mente', en: 'The heartbeat of a liar' },
         body: {
           it: 'Melody è tra i candidati per un lavoro presso un collezionista, chiusi in una stanza e attaccati da figure vestite di nero. Dopo che [[kurapika|Kurapika]] ha smascherato [[shachmono-tocino|Shachmono Tocino]], che le controlla, passa la sua catena davanti agli altri, e la catena reagisce davanti a [[squala|Squala]]. Squala dice che non prova niente. Melody risponde che il suo cuore ha accelerato nel momento in cui la catena lo ha indicato: ha il ritmo di chi mente. Squala dice che non può fidarsi né di Kurapika né di lei. L’haiku di [[basho|Basho]] chiude la questione, e Squala confessa.',
@@ -48,6 +49,7 @@ export const yorknewCityChronicles = {
       episode: 44,
       chapter: 77,
       value: {
+        event: 'chain-jail',
         title: { it: 'Il flauto', en: 'The flute' },
         body: {
           it: 'Dopo lo scontro di [[uvogin|Uborghin]] con le Bestie dell’Ombra, [[kurapika|Kurapika]] vuole andargli contro, e [[dalzollene|Dalzorne]] prova a fermarlo. Melody suona un brano con il suo flauto, e chi le sta intorno si calma. Kurapika è più calmo, ma vuole ancora catturare Uborghin. Lo lega con la sua catena e lo trascina via dagli altri membri della Brigata, e le guardie del corpo partono in auto con il prigioniero.',
@@ -77,6 +79,7 @@ export const yorknewCityChronicles = {
       episode: 40,
       chapter: 68,
       value: {
+        event: 'the-dowsing-chain',
         title: { it: 'L’haiku', en: 'The haiku' },
         body: {
           it: 'Quando le figure vestite di nero attaccano i candidati, Basho ne colpisce una con un pugno e capisce che è fatta di aura. Scoperto l’infiltrato [[shachmono-tocino|Shachmono Tocino]], [[squala|Squala]] nega di essere il secondo. Basho scrive un haiku e mostra cosa fanno le sue poesie: appena la sua mano tocca una sedia, la sedia prende fuoco. Ne scrive un altro, che dice che chi mente alla sua domanda brucerà, e chiede a ogni candidato se è un infiltrato. Squala cede e confessa.',
@@ -103,6 +106,7 @@ export const yorknewCityChronicles = {
       episode: 40,
       chapter: 68,
       value: {
+        event: 'the-dowsing-chain',
         title: { it: 'Il bacio', en: 'The kiss' },
         body: {
           it: 'Versé è tra i candidati a un lavoro da guardia del corpo, chiusi in una stanza con [[kurapika|Kurapika]] mentre figure vestite di nero li attaccano. Kurapika passa la sua catena davanti a ciascuno per scoprire chi è un infiltrato: davanti a lei resta ferma, ma davanti a [[squala|Squala]] reagisce. [[basho|Basho]] scrive un haiku che brucerà chi mente, poi chiede a ognuno se è un infiltrato, e Versé supera la prova. Squala ammette di esserlo. Dice di aver già dato i suoi ordini e che non li rivelerà, nemmeno sotto tortura. Versé gli si avvicina e lo bacia. Il suo Nen rende suo servitore chiunque lei baci, e Squala parla.',
@@ -115,6 +119,7 @@ export const yorknewCityChronicles = {
       episode: 43,
       chapter: 73,
       value: {
+        event: 'outside-the-hall',
         title: { it: 'Fuori dalla sala', en: 'Outside the hall' },
         body: {
           it: 'Versé entra all’asta sotterranea con [[ivlenkov|Ivlenkov]] e [[shachmono-tocino|Shachmono Tocino]]. Due membri della Brigata Fantasma salgono sul palco: uno saluta gli ospiti e l’altro spara proiettili di aura che uccidono quasi tutti i presenti. Tocino prova a proteggere i tre con il suo Nen, senza riuscirci. Versé e Ivlenkov scappano dalla sala, ma fuori li aspetta [[shizuku|Shizuku]], che li uccide con il suo aspirapolvere, Deme.',
@@ -129,6 +134,7 @@ export const yorknewCityChronicles = {
       episode: 40,
       chapter: 68,
       value: {
+        event: 'the-dowsing-chain',
         title: { it: 'Scoperto', en: 'Found out' },
         body: {
           it: 'Squala è uno dei candidati, e il secondo infiltrato tra loro. La catena di [[kurapika|Kurapika]] reagisce davanti a lui e [[melody|Melody]] sente il suo cuore accelerare, ma lui nega e dice di non potersi fidare di loro. Quando [[basho|Basho]] scrive un haiku che brucerà chi mente alla sua domanda, Squala cede e si presenta. Dice di aver già dato i suoi ordini e che non li rivelerà, nemmeno sotto tortura. Poi [[baise|Versé]] lo bacia, e lui parla.',
@@ -167,6 +173,7 @@ export const yorknewCityChronicles = {
       episode: 40,
       chapter: 68,
       value: {
+        event: 'the-dowsing-chain',
         title: { it: 'Le figure vestite di nero', en: 'The figures in black' },
         body: {
           it: 'Shachmono Tocino aspetta con i candidati nella villa del collezionista, e quando la porta resta chiusa figure vestite di nero armate di spade li attaccano. Sono sue: le controlla con il Nen. [[kurapika|Kurapika]] nota che è l’unico che non attaccano mai, gli punta contro un pugnale e gli dà tempo fino a tre, e Tocino le richiama. Dice di lavorare per il loro datore di lavoro e di avere il compito di metterli alla prova, e che ora quattro di loro possono uscire. Kurapika cerca un secondo infiltrato.',
@@ -179,6 +186,7 @@ export const yorknewCityChronicles = {
       episode: 43,
       chapter: 73,
       value: {
+        event: 'outside-the-hall',
         title: { it: 'I proiettili di aura', en: 'Bullets of aura' },
         body: {
           it: 'Tocino entra all’asta sotterranea con [[baise|Versé]] e [[ivlenkov|Ivlenkov]]. Due membri della Brigata Fantasma salgono sul palco, e uno di loro comincia a sparare sulla folla. Tocino usa il suo Nen per proteggere sé stesso e gli altri due, ma i proiettili passano. Prima di morire capisce che sono fatti di aura. Versé e Ivlenkov scappano, e fuori dalla sala [[shizuku|Shizuku]] li uccide.',
@@ -275,6 +283,7 @@ export const yorknewCityChronicles = {
       episode: 41,
       chapter: 71,
       value: {
+        event: 'on-the-way-to-the-gathering',
         title: { it: 'In quattro sulla strada', en: 'Four on the road' },
         body: {
           it: 'Machi è la donna che, dopo l’incontro con [[kastro|Kastro]], ha ricucito le braccia di [[hisoka|Hisoka]] con fili di Nen e gli ha detto di trovarsi a York Shin City entro mezzogiorno del 30 agosto. Ora cammina verso la città con altri tre membri della Brigata Fantasma: è la prima volta in più di tre anni che i membri si riuniscono tutti. Parlano di Hisoka e dei membri cambiati da allora. Quando sono tutti riuniti, il loro capo dà l’ordine: ruberanno tutto all’asta sotterranea, e possono uccidere chiunque si metta in mezzo.',
@@ -340,6 +349,7 @@ export const yorknewCityChronicles = {
       episode: 43,
       chapter: 73,
       value: {
+        event: 'outside-the-hall',
         title: { it: 'L’aspirapolvere', en: 'The vacuum cleaner' },
         body: {
           it: 'Nel Cemetery Building, Ivlenkov è all’asta sotterranea con [[baise|Versé]] e [[shachmono-tocino|Shachmono Tocino]]. Due membri della Brigata Fantasma salgono sul palco, e uno di loro apre il fuoco con proiettili fatti di aura, uccidendo quasi tutti i presenti. Il Nen di Tocino non riesce a fermarli. Ivlenkov e Versé escono dalla sala, ma fuori [[shizuku|Shizuku]] li ferma con il suo aspirapolvere, Deme, e li uccide entrambi.',
@@ -492,6 +502,7 @@ export const yorknewCityChronicles = {
       episode: 47,
       chapter: 84,
       value: {
+        event: 'uvogin',
         title: { it: 'La Catena del Giudizio', en: 'The Judgment Chain' },
         body: {
           it: 'Uborghin segue [[kurapika|Kurapika]] in un luogo deserto per combattere. Kurapika gli chiede se ricorda il clan Kurta, sterminato cinque anni prima per i suoi occhi scarlatti: Uborghin non lo ricorda, anche se allora era già nella Brigata, e dice di non provare niente quando uccide. Il Colpo del Big Bang di Uborghin spezza il braccio sinistro di Kurapika, ma poi Kurapika lo cattura con una catena nascosta con l’In. Con gli occhi diventati scarlatti, Kurapika si guarisce il braccio e spiega che la catena costringe Uborghin nello Zetsu: senza aura gli resta solo la forza fisica, e non basta a spezzarla. Uborghin non dice dove sono gli altri. Kurapika gli stringe la Catena del Giudizio attorno al cuore con una regola: rispondere alle sue domande. Quando Uborghin si rifiuta ancora, la catena lo uccide.',
@@ -506,6 +517,7 @@ export const yorknewCityChronicles = {
       episode: 43,
       chapter: 75,
       value: {
+        event: 'out-of-the-ground',
         title: { it: 'Da sotto terra', en: 'Out of the ground' },
         body: {
           it: 'Lombrico è una delle Bestie dell’Ombra, i combattenti che i capi della mafia chiamano contro la Brigata Fantasma dopo l’attacco all’asta. Mentre [[uvogin|Uborghin]] uccide gli uomini della mafia, [[melody|Melody]] sente qualcuno avvicinarsi sotto terra alle guardie del corpo dei Nostrad. Lombrico sbuca accanto a loro e si presenta. Con [[rabid-dog|Cane selvatico]] e altre due Bestie dell’Ombra dice alle guardie di restare fuori dallo scontro, e vanno ad affrontare Uborghin.',
@@ -532,6 +544,7 @@ export const yorknewCityChronicles = {
       episode: 43,
       chapter: 75,
       value: {
+        event: 'out-of-the-ground',
         title: { it: 'La squadra dei Dieci Anziani', en: 'The Ten Dons’ team' },
         body: {
           it: 'Cane selvatico è una delle Bestie dell’Ombra, la squadra scelta dei Dieci Anziani della mafia. Dopo l’attacco della Brigata Fantasma all’asta sotterranea, la mafia le chiama in campo; una di loro aveva già svuotato il caveau prima dell’attacco. Cane selvatico arriva con [[worm|Lombrico]] e altre due Bestie dell’Ombra mentre [[uvogin|Uborghin]] sta uccidendo da solo gli uomini della mafia. Dicono alle guardie del corpo dei Nostrad di restare fuori dallo scontro e vanno ad affrontarlo.',
@@ -544,6 +557,7 @@ export const yorknewCityChronicles = {
       episode: 44,
       chapter: 76,
       value: {
+        event: 'poison-in-the-bite',
         title: { it: 'Il veleno nel morso', en: 'Poison in the bite' },
         body: {
           it: 'Cane selvatico attacca [[uvogin|Uborghin]] insieme alle altre Bestie dell’Ombra. Mentre i peli di [[porcupine|Porcospino]] trattengono il pugno di Uborghin, Cane selvatico gli strappa pezzi di carne a morsi, e il veleno delle sue zanne lo fa crollare. [[leech|Sanguisuga]] gli riempie il corpo di sanguisughe, e Uborghin gli affonda i denti nella testa. Poi Uborghin sputa contro Cane selvatico un pezzo del cranio di Sanguisuga, che gli trapassa la testa e lo uccide.',
@@ -572,6 +586,7 @@ export const yorknewCityChronicles = {
       episode: 44,
       chapter: 76,
       value: {
+        event: 'poison-in-the-bite',
         title: { it: 'Le sanguisughe', en: 'Leeches' },
         body: {
           it: 'Sanguisuga è una delle Bestie dell’Ombra, scelte dai Dieci Anziani, i capi della mafia. Quando [[uvogin|Uborghin]] affronta la mafia da solo, le Bestie dell’Ombra scendono a combatterlo. I peli di [[porcupine|Porcospino]] trattengono il pugno di Uborghin, e i morsi di [[rabid-dog|Cane selvatico]] portano un veleno che lo fa crollare. Sanguisuga si avvicina e gli riempie il corpo di sanguisughe. Uborghin si gira e gli affonda i denti nella testa, uccidendolo. Poi sputa un pezzo del cranio di Sanguisuga contro Cane selvatico, trapassandogli la testa. Dopo, [[shizuku|Shizuku]] riesce ad aspirare il veleno dal corpo di Uborghin con il suo aspirapolvere, ma non le sanguisughe, perché sono vive.',
@@ -625,6 +640,7 @@ export const yorknewCityChronicles = {
       episode: 45,
       chapter: 77,
       value: {
+        event: 'trapped-in-the-cloth',
         title: { it: 'Intrappolato nel telo', en: 'Trapped in the cloth' },
         body: {
           it: 'Nobunaga e altri membri della Brigata inseguono l’auto che porta via [[uvogin|Uborghin]], seguendo il filo che [[machi|Machi]] gli ha attaccato. [[owl|Civetta]] atterra sulla loro auto e la avvolge nel suo telo. Gli altri riescono a uscire, ma Nobunaga, per il posto in cui è seduto, resta intrappolato. Poi arrivano altre Bestie dell’Ombra.',
@@ -649,6 +665,7 @@ export const yorknewCityChronicles = {
       episode: 50,
       chapter: 94,
       value: {
+        event: 'gons-anger',
         title: { it: 'Di guardia', en: 'On guard' },
         body: {
           it: 'Al covo Nobunaga sfida [[gon-freecss|Gon]] a braccio di ferro e gli sbatte giù la mano più volte mentre parla di [[uvogin|Uborghin]]: lo conosceva meglio di chiunque altro, e piange mentre giura di trovare l’utilizzatore di catene. Quando Gon, arrabbiato, gli sbatte giù la mano a sua volta, Nobunaga gli chiede di entrare nella Brigata; Gon preferirebbe morire. Nobunaga intuisce che appartiene al Potenziamento e resta con la sua spada a sorvegliare i ragazzi finché non torna il capo: se il capo non li vuole, potranno andarsene. Invece Gon e [[killua|Killua]] scappano entrambi attraverso i muri. Nobunaga insegue Gon e usa l’En, ma i ragazzi sono già lontani.',
@@ -673,6 +690,7 @@ export const yorknewCityChronicles = {
       episode: 56,
       chapter: 112,
       value: {
+        event: 'squala',
         title: { it: 'Squala', en: 'Squala' },
         body: {
           it: 'Quando le copie degli occhi scarlatti fatte da [[kortopi|Kortopi]] portano la Brigata all’albergo della famiglia Nostrad, Nobunaga vuole andarci subito. Va avanti con [[pakunoda|Pakunoda]] e Kortopi e blocca [[squala|Squala]] nella sua auto. Mentre Pakunoda lo interroga, Nobunaga gli taglia la testa. Poi Pakunoda spara a Nobunaga nella testa, con il suo Nen, l’immagine dell’utilizzatore di catene, e Nobunaga, vedendo la faccia di chi ha ucciso [[uvogin|Uborghin]], vuole vendetta.',
@@ -690,6 +708,7 @@ export const yorknewCityChronicles = {
       episode: 45,
       chapter: 77,
       value: {
+        event: 'trapped-in-the-cloth',
         title: { it: 'Il telo', en: 'The cloth' },
         body: {
           it: 'Civetta è una delle Bestie dell’Ombra. Quando alcuni membri della Brigata Fantasma inseguono l’auto che porta via [[uvogin|Uborghin]], salta sulla loro auto e la avvolge nel suo telo. Escono tutti tranne [[nobunaga|Nobunaga]], che resta intrappolato. Poi arrivano altre Bestie dell’Ombra ad affrontare la Brigata.',
@@ -836,6 +855,7 @@ export const yorknewCityChronicles = {
       episode: 53,
       chapter: 101,
       value: {
+        event: 'drinks-with-zepile',
         title: { it: 'A bere con Leorio', en: 'Drinks with Leorio' },
         body: {
           it: 'Quando sono partiti dietro alla Brigata, i ragazzi hanno lasciato a Sepail la vendita del loro forziere. [[leorio-paradinight|Leorio]] lo aiuta all’asta mentre [[gon-freecss|Gon]] e [[killua|Killua]] pedinano la Brigata. Quando i ragazzi tornano, trovano i due che bevono insieme. Gon dice a Sepail che quello che ha insegnato loro sui trucchi dei falsari li ha aiutati a scappare dalla Brigata.',
@@ -874,6 +894,7 @@ export const yorknewCityChronicles = {
       episode: 56,
       chapter: 112,
       value: {
+        event: 'squala',
         title: { it: 'I ricordi di Squala', en: 'Squala’s memories' },
         body: {
           it: 'Pakunoda va avanti con [[nobunaga|Nobunaga]] e [[kortopi|Kortopi]] dietro a [[squala|Squala]]. Gli punta contro una pistola, gli rompe un braccio e gli chiede dell’utilizzatore di catene. Lui dice di non sapere niente, ma nei suoi ricordi lei trova il nome di [[eliza|Eliza]], la donna che ama, e Nobunaga lo uccide. Poi spara il suo Proiettile Mnemonico nella testa di Nobunaga e di Kortopi, e mostra loro quello che ha trovato: l’aspetto dell’utilizzatore di catene.',
@@ -927,6 +948,7 @@ export const yorknewCityChronicles = {
       episode: 53,
       chapter: 101,
       value: {
+        event: 'the-scarlet-eyes',
         title: { it: 'Paralizzato', en: 'Frozen' },
         body: {
           it: 'Quando [[kurapika|Kurapika]] viene a sapere che il capo della Brigata è morto, Zenji lo deride, e Kurapika gli dà un pugno. Quando all’asta compaiono gli occhi scarlatti, Zenji rilancia a 1 miliardo di Jenny e fa salire il prezzo; Kurapika se li aggiudica a 2,9 miliardi. Più tardi Zenji lo incontra per strada e lo minaccia con una pistola. Gli occhi di Kurapika diventano scarlatti mentre gli dice di farsi da parte, e Zenji, paralizzato dalla paura, lo lascia passare.',

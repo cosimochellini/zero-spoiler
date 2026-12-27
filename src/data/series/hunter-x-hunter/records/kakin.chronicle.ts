@@ -1,15 +1,27 @@
 import type { Dated, LocalizedText, Story, Timeline } from '~/data/types'
 
+/** The chapter of a story that shares its scene's key (`Story.event`). */
+interface KeyedPoint {
+  chapter: number
+  event: string
+}
+
 /**
  * A Kakin story: the manga's alone, filed at the chapter by whose end the
  * reader knows all of it. The anime ends at episode 148, which only orders it.
  */
 function told(
-  chapter: number,
+  at: KeyedPoint | number,
   title: LocalizedText,
   body: LocalizedText,
 ): Dated<Story> {
-  return { episode: 148, chapter, source: 'chapter', value: { title, body } }
+  const { chapter, ...key } = typeof at === 'number' ? { chapter: at } : at
+  return {
+    episode: 148,
+    chapter,
+    source: 'chapter',
+    value: { ...key, title, body },
+  }
 }
 
 /**
@@ -61,7 +73,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      415,
+      { chapter: 415, event: 'furykovs-father' },
       { it: 'Il padre di Furykov', en: 'Furykov’s father' },
       {
         it: 'Due mesi prima della partenza, [[furykov|Furykov]] chiama Beyond e gli chiede se c’è lui dietro la maledizione che ha addosso. Beyond ride e lo ammette: attaccata subito dopo la nascita di Furykov, da oltre vent’anni gli prende l’aura, e alla sua morte maledirà a morte un principe, dando anche la sua abilità a [[benjamin-hui-guo-rou|Benjamin]]. Beyond non rivelerà altro, si vanta di scontare gli arresti domiciliari in una villa di lusso e, per rispetto del loro legame di padre e figlio, gli consiglia: solo una successione con un unico superstite porta al successore la benedizione della bestia.',
@@ -81,7 +93,7 @@ export const kakinChronicles = {
   ],
   'tserriednich-hui-guo-rou': [
     told(
-      343,
+      { chapter: 343, event: 'an-offer-from-the-zodiacs' },
       { it: 'Il proprietario degli occhi', en: 'The owner of the eyes' },
       {
         it: '[[mizaistom-nana|Mizaistom]] trova [[kurapika|Kurapika]] e gli dice che gli Hunter sanno chi possiede molte paia di occhi scarlatti, una persona che Kurapika non è riuscito a rintracciare. Kurapika valuta l’offerta e riceve la fotografia del proprietario: Tserriednich, il quarto principe dell’impero di Cakin. Il principe è uno dei passeggeri del viaggio verso il Continente Oscuro.',
@@ -89,7 +101,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      345,
+      { chapter: 345, event: 'guests-at-the-hotel' },
       { it: 'Ospiti in hotel', en: 'Guests at the hotel' },
       {
         it: 'Due ragazze conosciute in un locale vengono invitate nell’hotel di Tserriednich. Quando gli chiedono se vive lì da solo, il principe risponde che non si sente mai solo e chiede di parlargli di loro. Più tardi, nella vasca, telefona a [[mark|Mark]]: si lamenta che le ragazze pensavano solo alla moda e gli chiede di mandargliene altre due. Il bagno è coperto di sangue. Le ha uccise, e con ogni probabilità non sono le prime.',
@@ -124,7 +136,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      376,
+      { chapter: 376, event: 'a-specialist' },
       { it: 'Uno Specializzatore', en: 'A Specialist' },
       {
         it: 'Tserriednich impara il Nen dalla sua guardia del corpo [[theta|Teta]]. Quando [[danjin|Danjin]] gli riferisce la morte di [[myuhan|Myuhan]], il principe ipotizza che [[kurapika|Kurapika]] sia un Manipolatore che deve insegnare il Nen per attivare la sua abilità, e la rapidità del suo ragionamento sbalordisce Teta. Poi vuole fare l’esame dell’acqua: l’acqua bolle, diventa sporca e manda un odore putrido. È uno Specializzatore, e Teta ne è inorridita.',
@@ -140,7 +152,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      404,
+      { chapter: 404, event: 'zetsu-in-seconds' },
       { it: 'Lo Zetsu in pochi secondi', en: 'Zetsu in seconds' },
       {
         it: 'Tserriednich si allena nello Zetsu con [[salkov|Salkov]], un’altra guardia del corpo, correndo sul tapis roulant e giocando al telefono. Scende sotto i dieci secondi e, in tre giorni, sotto i tre e mezzo: impara in un giorno ciò che al suo istruttore richiede sei mesi. L’istruttore, che usa lo Zetsu dalla nascita, sospetta che il principe attivi un’abilità mentre è in Zetsu. Tserriednich giura di scendere sotto il secondo anche a costo di metterci due settimane, e tra le sue mani si forma una grande sfera d’aura. Ordina anche a uno dei suoi uomini di continuare a incontrare [[melody|Melody]] per conquistarla prima di [[benjamin-hui-guo-rou|Benjamin]].',
@@ -174,7 +186,7 @@ export const kakinChronicles = {
   ],
   'mark': [
     told(
-      345,
+      { chapter: 345, event: 'guests-at-the-hotel' },
       { it: 'Le chiamate del principe', en: 'The prince’s calls' },
       {
         it: 'Mark lavora per [[tserriednich-hui-guo-rou|Tserriednich]]. Due ragazze conosciute in un locale vengono invitate nell’hotel del principe. Più tardi Tserriednich chiama Mark dalla vasca da bagno, si lamenta che le ragazze non sapevano nulla del mondo oltre alla moda e gli ordina di trovarne altre due. Il bagno intorno al principe è coperto di sangue: le ha uccise.',
@@ -359,7 +371,7 @@ export const kakinChronicles = {
   ],
   'sevanti-hui-guo-rou': [
     told(
-      361,
+      { chapter: 361, event: 'momozes-guards' },
       { it: 'Le guardie di Momoze', en: 'Momoze’s guards' },
       {
         it: 'Negli alloggi di [[momoze-hui-guo-rou|Momoze]], la regina Sevanchi dice alle guardie che con Momoze ne bastano sei, perché il figlio [[marayam-hui-guo-rou|Marayam]] ha bisogno di più protezione per sentirsi al sicuro. [[vergei|Vergei]] le ricorda che il contratto è con Momoze. [[hanzo|Hanzo]] guarda la scena e si dispiace che Momoze debba sentire tutto questo. Sevanchi chiede a Momoze se sa badare a sé stessa, e Momoze risponde di non preoccuparsi per lei.',
@@ -388,7 +400,7 @@ export const kakinChronicles = {
   ],
   'tuffdy': [
     told(
-      372,
+      { chapter: 372, event: 'hanzos-double' },
       { it: 'Il doppio di Hanzo', en: 'Hanzo’s double' },
       {
         it: 'Alle dieci, [[hanzo|Hanzo]] va a dormire e manda il suo doppio a indagare. Sveglia Tuffdy, una delle guardie di [[momoze-hui-guo-rou|Momoze]], e gli racconta che [[benjamin-hui-guo-rou|Benjamin]] vuole assumerlo e che faranno ricadere l’omicidio su [[nagmum|Nagmum]] con prove false. Tuffdy chiede come abbia fatto a scoprirlo, e così confessa. Hanzo gli rivela che aveva ristretto i sospettati a lui e a Nagmum, poi lo uccide e simula un suicidio.',
@@ -398,7 +410,7 @@ export const kakinChronicles = {
   ],
   'nagmum': [
     told(
-      372,
+      { chapter: 372, event: 'hanzos-double' },
       { it: 'Un nome come esca', en: 'A name as bait' },
       {
         it: 'Nagmum è una delle guardie di [[momoze-hui-guo-rou|Momoze]]. Dopo la morte di Momoze, [[hanzo|Hanzo]] restringe i sospettati a due: Nagmum e [[tuffdy|Tuffdy]], le due guardie che erano in pausa. Con il suo doppio, Hanzo racconta a Tuffdy che le prove false faranno ricadere la colpa su Nagmum. Tuffdy ci crede e si tradisce. Nagmum non è presente nella scena.',
@@ -408,7 +420,7 @@ export const kakinChronicles = {
   ],
   'giuliano': [
     told(
-      372,
+      { chapter: 372, event: 'the-creatures-on-their-shoulders' },
       {
         it: 'Le creature sulle spalle',
         en: 'The creatures on their shoulders',
@@ -429,7 +441,7 @@ export const kakinChronicles = {
   ],
   'orau': [
     told(
-      372,
+      { chapter: 372, event: 'the-creatures-on-their-shoulders' },
       { it: 'Nessuna creatura', en: 'No creature' },
       {
         it: 'Orau è uno dei soldati che [[benjamin-hui-guo-rou|Benjamin]] ha mandato presso gli altri principi, come guardie e come spie; lui sta con [[tyson-hui-guo-rou|Tyson]]. Le guardie di Tyson hanno sulle spalle delle piccole creature, nate dalla bestia di Nen della principessa. [[giuliano|Giuliano]] fa notare a [[izunavi|Izunabi]] che sulla spalla di Orau non ce n’è nessuna, e ne deduce che le creature facciano una distinzione.',
@@ -439,7 +451,7 @@ export const kakinChronicles = {
   ],
   'theta': [
     told(
-      376,
+      { chapter: 376, event: 'a-specialist' },
       { it: 'L’acqua bolle', en: 'The water boils' },
       {
         it: '[[danjin|Danjin]] riferisce a [[tserriednich-hui-guo-rou|Tserriednich]] la morte di [[myuhan|Myuhan]]. Il principe ipotizza che [[kurapika|Kurapika]] sia un manipolatore che deve insegnare il Nen per attivare la sua capacità. Teta resta colpita dalla rapidità del suo ragionamento e ripensa alla ferita che la bestia del principe le ha lasciato. Poi Tserriednich vuole fare la prova dell’acqua: è uno specialista, e l’acqua bolle, si sporca e manda un odore putrido, con orrore di Teta.',
@@ -545,7 +557,7 @@ export const kakinChronicles = {
   ],
   'gantai': [
     told(
-      383,
+      { chapter: 383, event: 'the-first-banquet' },
       { it: 'Il primo banchetto', en: 'The first banquet' },
       {
         it: 'Gantai e [[tamazo|Tamazo]], i presentatori che avevano aperto la cerimonia di partenza, conducono il primo banchetto della domenica. Accolgono gli ospiti e annunciano un concerto della famiglia reale, a cui [[sale-sale-hui-guo-rou|Saresare]] non parteciperà perché malato. Presentano ogni esibizione e la lodano alla fine, e dopo l’intervallo tengono un talk show. Dopo l’assolo di pianoforte di [[keeney|Keeney]] presentano [[melody|Melody]], Hunter musicista, per il suo assolo di flauto.',
@@ -555,7 +567,7 @@ export const kakinChronicles = {
   ],
   'tamazo': [
     told(
-      383,
+      { chapter: 383, event: 'the-first-banquet' },
       { it: 'I presentatori del concerto', en: 'Hosting the concert' },
       {
         it: 'Tamazo conduce con [[gantai|Gantai]] il primo banchetto della domenica, come aveva fatto con la cerimonia di partenza. Annunciano che la famiglia reale ha organizzato un concerto e che [[sale-sale-hui-guo-rou|Saresare]] non potrà esibirsi per una malattia, ma promettono molte esibizioni. Presentano [[melody|Melody]] come una Hunter musicista che suona molti strumenti, il flauto più di tutti. Il suo assolo incanta chiunque lo senta.',
@@ -610,7 +622,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      389,
+      { chapter: 389, event: 'cut-off-from-his-men' },
       { it: 'Separarlo dai suoi uomini', en: 'Cut off from his men' },
       {
         it: 'Dopo che [[sumidori|Sumidori]] ha sparato al corpo di [[shikaku|Shikaku]] mentre lo controllava davanti agli alloggi di [[luzurus-hui-guo-rou|Loozlus]], Benjamin sente un nuovo tremito d’aura e un altro soldato, mandato da [[halkenburg-hui-guo-rou|Harkenburg]], urla alla radio, e Benjamin spegne il ricevitore. Capisce di aver sottovalutato il fratello. Su consiglio del capitano delle sue guardie fa arrestare Harkenburg per omicidio premeditato, separandolo dagli uomini di cui la sua abilità ha bisogno. Una squadra speciale prende il principe in custodia, e Benjamin decide di colpire al processo.',
@@ -645,7 +657,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      416,
+      { chapter: 416, event: 'camillas-curse' },
       { it: 'La maledizione di Camilla', en: 'Camilla’s curse' },
       {
         it: 'Sotto la legge marziale speciale, Benjamin irrompe nella stanza di [[camilla-hui-guo-rou|Camilla]] con [[furykov|Furykov]]. Quando lei gli spara, i proiettili rimbalzano sulla sua aura, e lui uccide le sue due domestiche, tra cui [[fukataki|Fukataki]]. Sa che l’abilità di Camilla colpisce chi la uccide, quindi non le spara. Colpito dalla maledizione che una soldatessa di Camilla scatena morendo, contagia Camilla in silenzio con l’arma biologica e le chiede chi potrebbe uccidere la sua abilità per riportarla in vita. Nella stanza 1004 nota l’aura di [[danjin|Danjin]] e lo fa portare via per interrogarlo.',
@@ -743,7 +755,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      412,
+      { chapter: 412, event: 'the-baby-in-room-1014' },
       { it: 'Il bambino della stanza 1014', en: 'The baby in Room 1014' },
       {
         it: 'Il neonato che [[kurapika|Kurapika]] protegge nella stanza 1014 non è Woble. Interrogata con la catena di Kurapika dopo che [[bill|Bill]] l’ha sentita alternare la pronuncia maschile e quella femminile del nome, [[oito-hui-guo-rou|Oito]] ammette che il bambino è il figlio di sua sorella minore. Woble, sua figlia, ha partecipato alla cerimonia dell’urna ma è con la sorella, e Oito non sa dove; alla cerimonia di partenza c’era invece il nipote. Così nessuno dei due può partecipare alla successione. Oito ha finto che Woble partecipasse per paura di essere uccisa.',
@@ -933,7 +945,7 @@ export const kakinChronicles = {
   ],
   'kurapika': [
     told(
-      343,
+      { chapter: 343, event: 'an-offer-from-the-zodiacs' },
       { it: 'Un’offerta dello Zodiaco', en: 'An offer from the Zodiacs' },
       {
         it: 'Su richiesta di [[leorio-paradinight|Leorio]], [[mizaistom-nana|Mizaistom]] trova Kurapika e lo invita a entrare nello Zodiaco. Kurapika rifiuta, finché Mizaistom non nomina gli occhi scarlatti: gli Hunter possono individuare una persona che ne possiede molti. Kurapika valuta l’offerta e riceve la fotografia del proprietario, [[tserriednich-hui-guo-rou|Tserriednich]], quarto principe di Cakin. Entra nello Zodiaco.',
@@ -1074,7 +1086,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      375,
+      { chapter: 375, event: 'her-true-form' },
       { it: 'Il vero aspetto', en: 'Her true form' },
       {
         it: 'Nella copia nascosta degli alloggi di [[marayam-hui-guo-rou|Marayam]], Biscuit riporta [[hanzo|Hanzo]] nel suo corpo, arrabbiata per la notte in bianco. Per convincere lo scettico [[vergei|Vergei]] torna al suo vero aspetto, muscoloso, e promette di raddoppiare in un mese la forza fisica del personale. Vergei le chiede di insegnargli. Quando [[belerainte|Belerainte]] esce e non riesce a rientrare, Biscuit spiega che si trovano in uno spazio di Nen a senso unico, probabilmente creato dalla bestia di Marayam, e comincia ad allenare il personale.',
@@ -1172,7 +1184,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      356,
+      { chapter: 356, event: 'surrounded-by-bombs' },
       { it: 'Circondato dalle bombe', en: 'Surrounded by bombs' },
       {
         it: 'Hisoka si apre la strada tra le marionette di [[chrollo|Quoll]] usando come armi delle teste mozzate, ma perde quattro dita quando la testa che stringe esplode. Centinaia di marionette segnate gli corrono contro, e Quoll gli scaglia addosso degli spettatori. Un’altra esplosione gli porta via parte di una gamba, e quando la folla lo circonda Hisoka viene travolto da un’enorme deflagrazione.',
@@ -1214,7 +1226,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      356,
+      { chapter: 356, event: 'surrounded-by-bombs' },
       { it: 'Bombe tra il pubblico', en: 'Bombs in the crowd' },
       {
         it: 'Quoll riempie l’arena di copie degli spettatori, le segna come bombe e ordina loro di distruggere [[hisoka|Hisoka]]. Trasforma in una potente bomba il corpo di una marionetta decapitata da Hisoka e, con il telefono di [[shalnark|Shalnark]], la fa innescare da uno spettatore, così esplode anche la testa che Hisoka tiene in mano. Manda le marionette a farsi esplodere accanto a Hisoka e gli lancia contro i presenti per bloccarlo. Quando la folla lo circonda, un’enorme esplosione lo avvolge.',
@@ -1222,7 +1234,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      357,
+      { chapter: 357, event: 'the-last-call' },
       { it: 'Il tesoro della nave', en: 'The treasure on the ship' },
       {
         it: 'Dopo l’incontro, Quoll telefona a [[shalnark|Shalnark]]: la famiglia reale di Cakin invita passeggeri comuni sul suo viaggio verso il Nuovo Continente. Progetta che la Brigata rubi il tesoro a bordo e promette di restituire a Shalnark il telefono quando saliranno sulla nave. Shalnark è contento che la Brigata si riunisca al completo. Mentre parlano, [[hisoka|Hisoka]] ha già ucciso [[kortopi|Kortopi]], e subito dopo la telefonata uccide anche Shalnark.',
@@ -1283,7 +1295,7 @@ export const kakinChronicles = {
   ],
   'shalnark': [
     told(
-      357,
+      { chapter: 357, event: 'the-last-call' },
       { it: 'L’ultima telefonata', en: 'The last call' },
       {
         it: 'Shalnark trova [[hisoka|Hisoka]] morto insieme a [[kortopi|Kortopi]] e [[machi|Machi]], spiega che è morto soffocato e se ne va. Al telefono [[chrollo|Quoll]] gli parla del tesoro da rubare sulla nave di Cakin e gli promette di restituirgli il telefono. Shalnark è contento che la Brigata si riunisca. Poi vede Hisoka uscire dal bagno, afferra al volo la testa mozzata di Kortopi e viene ucciso con un solo colpo.',
@@ -1301,7 +1313,7 @@ export const kakinChronicles = {
   ],
   'kortopi': [
     told(
-      357,
+      { chapter: 357, event: 'the-last-call' },
       { it: 'Ucciso da Hisoka', en: 'Killed by Hisoka' },
       {
         it: 'Dopo lo scontro con [[chrollo|Quoll]], che durante l’incontro ha usato la sua abilità di copia, Kortopi è con [[shalnark|Shalnark]] e [[machi|Machi]] accanto al corpo di [[hisoka|Hisoka]]. Chiede a Machi se viene con loro e ricorda che lei ha rifiutato il denaro mentre Hisoka combatteva. Più tardi Hisoka, tornato in vita, uccide Kortopi in un bagno e lancia la sua testa mozzata a Shalnark.',
@@ -1352,7 +1364,7 @@ export const kakinChronicles = {
   ],
   'kacho-hui-guo-rou': [
     told(
-      359,
+      { chapter: 359, event: 'the-twins-pact' },
       { it: 'Il patto delle gemelle', en: 'The twins’ pact' },
       {
         it: 'Dopo il banchetto Kachow e la gemella [[fugetsu-hui-guo-rou|Fugetsu]] cercano di uscire insieme, ma devono andarsene una alla volta. Quando Fugetsu le chiede della successione, Kachow le dice di non abituarsi troppo: lavoreranno insieme per uccidere gli altri, e quando saranno rimaste solo loro convincerà il padre a risparmiare la sorella. Le ricorda di sorridere alle telecamere. Con le sue guardie è molto esigente, e [[melody|Melody]] si chiede se il principe stia ingannando se stessa.',
@@ -1360,7 +1372,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      383,
+      { chapter: 383, event: 'the-escape' },
       { it: 'La fuga', en: 'The escape' },
       {
         it: 'Kachow prepara la fuga con [[melody|Melody]] fingendo di odiare le sue guardie, e una volta sola chiama sua madre vecchia strega. Al banchetto lei e [[fugetsu-hui-guo-rou|Fugetsu]] escono durante l’esibizione di Melody e salgono su una scialuppa. Vicino al mare aperto delle mani si stringono intorno a loro, e Kachow capisce che un principe che lascia la nave muore. Fa aprire a Fugetsu una porta verso la nave. Più tardi le gemelle sono a letto, una accanto all’altra, ma Kachow giace morta sulla scialuppa: la sua bestia ha preso il suo aspetto per proteggere la sorella.',
@@ -1386,7 +1398,7 @@ export const kakinChronicles = {
   ],
   'fugetsu-hui-guo-rou': [
     told(
-      359,
+      { chapter: 359, event: 'the-twins-pact' },
       { it: 'Il piano della sorella', en: 'Her sister’s plan' },
       {
         it: 'Fugetsu, l’undicesimo principe, va molto d’accordo con la gemella [[kacho-hui-guo-rou|Kachow]]. Uscendo dal banchetto prova a chiederle della guerra di successione. Kachow le risponde che lavoreranno insieme per uccidere gli altri principi e che, quando saranno rimaste solo loro due, convincerà il padre a risparmiarla. Le chiede anche di far collaborare le sue guardie con le proprie.',
@@ -1410,7 +1422,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      383,
+      { chapter: 383, event: 'the-escape' },
       { it: 'La porta verso la nave', en: 'The door back to the ship' },
       {
         it: 'Al banchetto Fugetsu e [[kacho-hui-guo-rou|Kachow]] escono durante l’esibizione di [[melody|Melody]], e [[keeney|Keeney]] le guida fino a una scialuppa. Vicino al mare aperto delle mani si stringono intorno a loro, e Kachow le dice di aprire una porta verso la nave. La porta si chiude lasciando Fugetsu sola nel tunnel, finché non arriva Kachow. Le gemelle sono a letto una accanto all’altra, sorridenti, ma Kachow giace morta sulla scialuppa: la sua bestia ne ha preso l’aspetto.',
@@ -1521,7 +1533,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      389,
+      { chapter: 389, event: 'cut-off-from-his-men' },
       { it: 'In custodia', en: 'In custody' },
       {
         it: 'L’abilità di Harkenburg fa tremare l’aura una quarta volta, e un soldato che [[benjamin-hui-guo-rou|Benjamin]] gli aveva mandato grida alla radio che non funziona e che Harkenburg con il suo arco è invincibile. Benjamin, convinto che ogni freccia costi uno degli uomini di Harkenburg, lo fa arrestare con l’accusa di omicidio premeditato per separarlo dalle sue guardie. Cinque uomini di una squadra speciale lo prendono in custodia, e fino al processo non potrà mettersi in contatto con i suoi uomini.',
@@ -1600,7 +1612,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      417,
+      { chapter: 417, event: 'in-room-1001' },
       { it: 'Nella stanza 1001', en: 'In Room 1001' },
       {
         it: 'Sotto la legge marziale speciale, Tsubeppa va nella stanza 1001 solo con guardie dell’esercito reale, lasciando ai suoi scienziati dei test da fare. Lì lei e [[tyson-hui-guo-rou|Tyson]] sentono [[benjamin-hui-guo-rou|Benjamin]] incolpare un soldato che ha rubato un’arma, e citare l’ipotesi di [[kurapika|Kurapika]] secondo cui la monarchia potrebbe cadere senza che nessuno di loro muoia. Intanto lui libera di nascosto l’arma biologica nell’aria. Quando sente che non potranno lasciare i propri alloggi, Tsubeppa sospetta che Benjamin colpirà durante le ispezioni e che nasconda qualcos’altro, e non si fiderà delle sue parole finché lui e [[camilla-hui-guo-rou|Camilla]] saranno vivi.',
@@ -1618,7 +1630,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      366,
+      { chapter: 366, event: 'a-plan-against-two-brothers' },
       { it: 'Un piano contro due fratelli', en: 'A plan against two brothers' },
       {
         it: 'Camilla ha già avvertito le sue guardie che gli uomini di [[benjamin-hui-guo-rou|Benjamin]] moriranno se entreranno nel suo salotto. Ordina poi a sua madre, [[duazul-hui-guo-rou|Duazul]], di avvicinarsi a [[halkenburg-hui-guo-rou|Harkenburg]] perché lei possa ucciderlo, e di fare lo stesso con Benjamin. [[musse|Musse]], una delle guardie di Benjamin, ascolta di nascosto la conversazione e usa la sua abilità di Nen per raccogliere prove del complotto.',
@@ -1642,7 +1654,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      416,
+      { chapter: 416, event: 'camillas-curse' },
       { it: 'La maledizione su Benjamin', en: 'The curse on Benjamin' },
       {
         it: 'Quando [[benjamin-hui-guo-rou|Benjamin]] irrompe nella sua stanza durante un massaggio, Camilla gli spara; i proiettili rimbalzano sulla sua aura, e lui uccide le sue due domestiche, tra cui [[fukataki|Fukataki]]. Sapendo che la sua abilità colpisce chi la uccide, non le spara. Una delle sue soldatesse emarginate entra barcollando con un coltello nella gola, lo estrae e muore, e la sua morte libera una maledizione che annerisce il corpo di Benjamin. Camilla dice che la maledizione è compiuta dopo dieci anni di piani, e pensa di rallentare il metabolismo per sopravvivergli. Prima di andarsene, Benjamin le chiede cosa succederebbe se prendesse una malattia incurabile, e la contagia in silenzio.',
@@ -1736,7 +1748,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      400,
+      { chapter: 400, event: 'the-power-of-love' },
       { it: 'Il potere dell’amore', en: 'The power of love' },
       {
         it: 'Tyson fa presentare i suoi dipendenti a una guardia del corpo, ognuno in uno dei suoi ruoli preferiti: [[madwig|Madwig]] l’assassino senza memoria, [[himonce|Himoncé]] la star, [[anzel|Anzel]] il fratello segreto e [[hyuga|Hyuga]] il tutor. Dice che sono rinati, e che lo sarà anche lui. A [[izunavi|Izunabi]] racconta che sua madre, [[katrono-hui-guo-rou|Katrono]], vuole vendicarsi delle regine che la compativano, mentre lei combatte solo con l’amore, e promette di chiederle di far leggere il suo libro al re.',
@@ -1744,7 +1756,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      417,
+      { chapter: 417, event: 'in-room-1001' },
       { it: 'Contagiata senza saperlo', en: 'Infected unawares' },
       {
         it: 'Alla dichiarazione della legge marziale speciale, Tyson saltella allegra lungo i corridoi verso la stanza 1001, scortata dalle sue guardie. Lì [[benjamin-hui-guo-rou|Benjamin]] ringrazia lei e [[tubeppa-hui-guo-rou|Tsubeppa]] per la collaborazione e spiega che un traditore ha rubato un’arma portata a bordo contro le creature del Nuovo Continente. Mentre parla, libera di nascosto l’arma biologica nell’aria. Dice loro che non potranno lasciare i propri alloggi finché la legge marziale non sarà revocata. Secondo i suoi calcoli, entrambe moriranno più o meno insieme a [[camilla-hui-guo-rou|Camilla]].',
@@ -1780,7 +1792,7 @@ export const kakinChronicles = {
   ],
   'sale-sale-hui-guo-rou': [
     told(
-      366,
+      { chapter: 366, event: 'promises-for-the-banquet' },
       { it: 'Promesse per il banchetto', en: 'Promises for the banquet' },
       {
         it: 'Saresare, l’ottavo principe di Cakin, è figlio di [[swinko-swinko-hui-guo-rou|Swinko-swinko]], una delle mogli legittime del re. A bordo della Black Whale prende alla leggera la guerra di successione, e sua madre ne è in ansia. Lui le assicura che le cose cambieranno al prossimo banchetto.',
@@ -1798,7 +1810,7 @@ export const kakinChronicles = {
   ],
   'swinko-swinko-hui-guo-rou': [
     told(
-      366,
+      { chapter: 366, event: 'promises-for-the-banquet' },
       { it: 'In attesa del banchetto', en: 'Waiting for the banquet' },
       {
         it: 'Swinko-swinko è una delle otto mogli legittime del re e la madre di [[sale-sale-hui-guo-rou|Saresare]], l’ottavo principe. A bordo della Black Whale è in ansia perché il figlio prende alla leggera la guerra di successione. Lui le assicura che le cose cambieranno al prossimo banchetto.',
@@ -1808,7 +1820,7 @@ export const kakinChronicles = {
   ],
   'duazul-hui-guo-rou': [
     told(
-      366,
+      { chapter: 366, event: 'a-plan-against-two-brothers' },
       { it: 'L’ordine di Camilla', en: 'Camilla’s order' },
       {
         it: 'Duazul, la seconda regina, ha quattro figli tra i principi: [[camilla-hui-guo-rou|Camilla]], [[tubeppa-hui-guo-rou|Tsubeppa]], [[luzurus-hui-guo-rou|Loozlus]] e [[halkenburg-hui-guo-rou|Harkenburg]]. A bordo della Black Whale, Camilla le ordina di avvicinarsi ad Harkenburg perché lei possa ucciderlo, e di fare lo stesso con [[benjamin-hui-guo-rou|Benjamin]]. [[musse|Musse]], una guardia di Benjamin, ascolta di nascosto e raccoglie prove del complotto con il Nen.',
@@ -1875,7 +1887,7 @@ export const kakinChronicles = {
   ],
   'danjin': [
     told(
-      370,
+      { chapter: 370, event: 'holding-his-colleague-back' },
       { it: 'Trattenere il collega', en: 'Holding his colleague back' },
       {
         it: 'Danjin segue il corso di Nen con [[myuhan|Myuhan]], un’altra guardia di [[tserriednich-hui-guo-rou|Tserriednich]]. Il principe ha ordinato di uccidere tutti i presenti se non impareranno il Nen in due settimane, e Danjin avverte Myuhan che non può evitare di imparare apposta. Quando Myuhan oltrepassa la linea sul pavimento e poi si scaglia contro [[kurapika|Kurapika]], Danjin lo fa rispondere, lo trattiene e si scusa a nome suo.',
@@ -1925,7 +1937,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      415,
+      { chapter: 415, event: 'furykovs-father' },
       { it: 'La telefonata con Beyond', en: 'The call with Beyond' },
       {
         it: 'Due mesi prima della partenza, il portatile evocato dall’abilità di Furykov lo avverte di una maledizione su di lui. Capisce che a innescarla è stata la cerimonia dell’urna di quel giorno, e che solo [[beyond-netero|Beyond]] poteva nascondere chi altri la condivide. Al telefono Beyond lo ammette: la maledizione, attaccata a lui subito dopo la nascita, colpirà un principe quando Furykov morirà, e darà anche la sua abilità a [[benjamin-hui-guo-rou|Benjamin]]. Il portatile calcola 365 giorni per decifrarla e circa 700 per un antidoto. Beyond gli consiglia, da padre, che solo una successione con un unico superstite porta la benedizione della bestia al successore.',
@@ -1935,7 +1947,7 @@ export const kakinChronicles = {
   ],
   'illardia': [
     told(
-      370,
+      { chapter: 370, event: 'at-the-class-for-fugetsu' },
       { it: 'Al corso per Fugetsu', en: 'At the class for Fugetsu' },
       {
         it: 'Illardia è una delle due domestiche di [[fugetsu-hui-guo-rou|Fugetsu]] mandate al corso di Nen di [[kurapika|Kurapika]], insieme a [[ladiolus|Ladiolus]]. Le due si chiedono perché si trovino lì. Si presentano con gli altri partecipanti, dopo che Kurapika ha segnato sul pavimento una linea da non oltrepassare. Durante la lezione [[loberry|Loberry]] grida di vedere una donna che nessuno vede, e subito dopo [[barrigen|Barrigen]] viene ucciso dai serpenti davanti a tutti.',
@@ -1945,7 +1957,7 @@ export const kakinChronicles = {
   ],
   'ladiolus': [
     told(
-      370,
+      { chapter: 370, event: 'at-the-class-for-fugetsu' },
       { it: 'Una lezione interrotta', en: 'An interrupted lesson' },
       {
         it: 'Ladiolus serve [[fugetsu-hui-guo-rou|Fugetsu]] e viene mandata con [[illardia|Illardia]] al corso di Nen negli alloggi di [[woble-hui-guo-rou|Woble]]. Nessuna delle due sa bene perché sia lì. Dopo le presentazioni [[kurapika|Kurapika]] chiede chi sappia già usare il Nen. Poco dopo [[loberry|Loberry]] indica una donna invisibile agli altri, e mentre tutti guardano da quella parte [[barrigen|Barrigen]] cade a terra e muore, avvolto dai serpenti.',
@@ -1963,7 +1975,7 @@ export const kakinChronicles = {
   ],
   'loberry': [
     told(
-      370,
+      { chapter: 370, event: 'the-woman-at-the-back' },
       { it: 'La donna in fondo alla stanza', en: 'The woman at the back' },
       {
         it: 'Loberry, domestica di [[kacho-hui-guo-rou|Kachow]], è contenta di stare lontana dal suo principe per il corso di Nen di [[kurapika|Kurapika]]. Dopo le presentazioni, mentre [[kurapika|Kurapika]] chiede chi sappia già usare il Nen, vede in fondo alla stanza una donna che [[yuri|Yuri]] non riesce a vedere, e la indica gridando. Mentre tutti guardano da quella parte, [[barrigen|Barrigen]] crolla, strangolato dai serpenti. Più tardi Loberry si guarda intorno e la donna non c’è più.',
@@ -1981,7 +1993,7 @@ export const kakinChronicles = {
   ],
   'yuri': [
     told(
-      370,
+      { chapter: 370, event: 'the-woman-at-the-back' },
       { it: 'Nessuna donna', en: 'No woman there' },
       {
         it: 'Anche Yuri serve [[kacho-hui-guo-rou|Kachow]] ed è contenta di allontanarsi dal principe per seguire il corso di Nen. Durante la lezione [[loberry|Loberry]] le chiede chi sia la donna in fondo alla stanza, ma Yuri non vede nessuno. Loberry grida e tutti si voltano, e in quel momento [[barrigen|Barrigen]] muore, strangolato dai serpenti. Dopo, Yuri chiede a Loberry della donna, ma Loberry non la vede più.',
@@ -1999,7 +2011,7 @@ export const kakinChronicles = {
   ],
   'longhi': [
     told(
-      370,
+      { chapter: 370, event: 'a-private-message' },
       { it: 'Un messaggio riservato', en: 'A private message' },
       {
         it: 'Longhi segue il corso di Nen con [[maor|Maor]]: [[tubeppa-hui-guo-rou|Tsubeppa]] li ha mandati a reclutare [[kurapika|Kurapika]] e, se possibile, l’intera scorta di [[woble-hui-guo-rou|Woble]]. I due ne discutono e concludono che una lettera è il modo migliore per trattare in segreto. Si presentano con gli altri partecipanti e assistono alla morte di [[barrigen|Barrigen]], ucciso dai serpenti durante la lezione.',
@@ -2025,7 +2037,7 @@ export const kakinChronicles = {
   ],
   'maor': [
     told(
-      370,
+      { chapter: 370, event: 'a-private-message' },
       { it: 'L’inviato di Tsubeppa', en: 'Tubeppa’s envoy' },
       {
         it: 'Per conto di [[tubeppa-hui-guo-rou|Tsubeppa]], Maor aveva già offerto a [[kurapika|Kurapika]] una tregua in cambio di informazioni sulle bestie guardiane, e aveva ascoltato la sua spiegazione. Ora segue il corso di Nen con [[longhi|Longhi]], con l’incarico di reclutare Kurapika. I due concludono che una lettera è il modo migliore per trattare in segreto. Durante la lezione [[barrigen|Barrigen]] viene ucciso dai serpenti.',
@@ -2053,7 +2065,7 @@ export const kakinChronicles = {
   ],
   'myuhan': [
     told(
-      370,
+      { chapter: 370, event: 'holding-his-colleague-back' },
       { it: 'Oltre la linea', en: 'Over the line' },
       {
         it: 'Myuhan, guardia di [[tserriednich-hui-guo-rou|Tserriednich]], è eccitato dall’ordine del principe di uccidere tutti se non impareranno il Nen in due settimane. All’inizio del corso oltrepassa apposta il nastro sul pavimento. [[kurapika|Kurapika]] gli chiede nome e incarico e lo avverte, e Myuhan torna indietro promettendo di non farlo più. Quando Kurapika definisce la sua ostilità un riflesso del suo capo, Myuhan scatta in avanti e [[danjin|Danjin]] lo ferma. Kurapika, pistola in mano, conclude che era un complimento.',
@@ -2089,7 +2101,7 @@ export const kakinChronicles = {
   ],
   'shedule': [
     told(
-      370,
+      { chapter: 370, event: 'the-feather-mark' },
       { it: 'Il segno della piuma', en: 'The feather mark' },
       {
         it: 'Shedule e [[yuhirai|Yuhirai]] sono guardie di [[halkenburg-hui-guo-rou|Harkenburg]], mandate dal principe al corso di Nen per capire cosa siano le bestie di Nen. Guardano i segni a forma di piuma che hanno sulle mani e pensano che vengano dalla bestia del principe e mostrino la sua determinazione. Quando [[barrigen|Barrigen]] viene ucciso dai serpenti restano sconvolti, e si chiedono se l’attacco servisse a impedire loro di imparare il Nen.',
@@ -2107,7 +2119,7 @@ export const kakinChronicles = {
   ],
   'yuhirai': [
     told(
-      370,
+      { chapter: 370, event: 'the-feather-mark' },
       { it: 'La bestia di un altro principe', en: 'Another prince’s beast' },
       {
         it: 'Yuhirai segue il corso di Nen con [[shedule|Shedule]]: [[halkenburg-hui-guo-rou|Harkenburg]] vuole sapere cosa siano le bestie di Nen. Sulle mani hanno un segno a forma di piuma, che attribuiscono alla bestia del principe. Dopo che [[barrigen|Barrigen]] muore, strangolato dai serpenti, i due si chiedono se a ucciderlo sia stata la bestia di un principe che non ha mandato nessuno al corso.',
@@ -2152,7 +2164,7 @@ export const kakinChronicles = {
   // New in phases 3 and 4 (chapters 371–400).
   'vergei': [
     told(
-      361,
+      { chapter: 361, event: 'momozes-guards' },
       { it: 'Un contratto con Momoze', en: 'A contract with Momoze' },
       {
         it: 'La regina [[sevanti-hui-guo-rou|Sevanchi]] trasferisce la maggior parte delle guardie di [[momoze-hui-guo-rou|Momoze]] a [[marayam-hui-guo-rou|Marayam]], fratello di Momoze. Vergei, una delle guardie di Momoze, le fa notare che il loro contratto è con Momoze. Obbedisce quando Momoze stessa gli dice di non preoccuparsi per lei. A Momoze restano soprattutto le guardie reali scelte dalle regine di rango più alto.',
@@ -2168,7 +2180,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      375,
+      { chapter: 375, event: 'her-true-form' },
       { it: 'La prova di Biscuit', en: 'Biscuit’s demonstration' },
       {
         it: 'Vergei non vuole rimandare [[belerainte|Belerainte]] al corso di Nen dopo la morte di [[barrigen|Barrigen]], e definisce il Nen un superpotere assurdo. [[biscuit-krueger|Biscuit]] allora torna al suo vero aspetto per mostrargli quanto il Nen sia versatile, e promette che in un mese il personale raddoppierà le proprie capacità fisiche. Sbalordito dai suoi muscoli, Vergei le chiede di insegnargli e lascia andare Belerainte. Quando Belerainte esce e prova a rientrare, il suo braccio scompare: gli alloggi sono uno spazio di Nen a senso unico.',
@@ -2296,7 +2308,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      393,
+      { chapter: 393, event: 'an-invitation-to-the-cinema' },
       { it: 'Un invito al cinema', en: 'An invitation to the cinema' },
       {
         it: 'Le gocce di sangue di Zakuro individuano tra la folla del terzo livello un uomo alto, con i capelli sciolti e senza trucco. Quando [[lynch-fullbokko|Lynch]] lo colpisce, è lei a crollare, e l’uomo dice che il suo è stato un riflesso. Dalla sua aura un tremante Zakuro si convince che sia [[hisoka|Hisoka]] e gli dice che la mafia lo sta cercando. Più tardi si risveglia accanto a un mucchio di rifiuti: l’uomo lo aveva invitato al cinema e gli aveva chiesto quale film volesse vedere, e Zakuro ha perso i sensi appena ha distolto lo sguardo. Riferiscono tutto al sottocapo, e Zakuro riparte con Lynch per cercare il capo della Brigata.',
@@ -2304,7 +2316,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      406,
+      { chapter: 406, event: 'avenging-lynch' },
       { it: 'La Lynch che lo ha svegliato', en: 'The Lynch who woke him' },
       {
         it: 'Zakuro e [[hinrigh|Hinrigh]] vedono il corpo di [[lynch-fullbokko|Lynch]], con il collo torto e spezzato. Zakuro obietta prima che [[hisoka|Hisoka]] avrebbe ucciso anche lui, poi ricorda che la Lynch che lo ha svegliato era stranamente calma e si preoccupava per lui, cosa che non era da lei. Dubita che qualcuno possa cambiare altezza per sembrare lei e pensa a una manipolazione, ma ricorda che lei insisteva che fosse sicuramente Hisoka. Hinrigh conclude che il colpevole voleva farglielo credere. Con l’aura che gli cresce intorno, Zakuro dice che, se l’assassino è un Ragno, dovranno scontrarsi con i Cha-R, e chiede a Hinrigh se la vendicheranno. Hinrigh risponde che lo faranno di sicuro.',
@@ -2322,7 +2334,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      393,
+      { chapter: 393, event: 'an-invitation-to-the-cinema' },
       { it: 'Il pugno che non funziona', en: 'A punch that fails' },
       {
         it: 'Sul terzo livello le gocce di sangue di [[zakuro-custard|Zakuro]] indicano uomini alti, e Lynch colpisce ciascuno perché la sua voce interiore dica se è [[hisoka|Hisoka]]. Uno di loro è un uomo alto con i capelli sciolti. Quando Lynch lo colpisce è lei a crollare, e l’uomo dice che il suo contrattacco è stato un riflesso. Al risveglio l’uomo non c’è più, e anche Zakuro ha perso i sensi. Sicura che fosse lui, Lynch propone di riferire tutto al sottocapo, perché sono chiaramente in svantaggio.',
@@ -2481,7 +2493,7 @@ export const kakinChronicles = {
   ],
   'chiffon-toto': [
     told(
-      394,
+      { chapter: 394, event: 'the-dead-mans-clothes' },
       { it: 'I vestiti del morto', en: 'The dead man’s clothes' },
       {
         it: 'Chiffon Toto, sarta e operaia in una fabbrica di ornamenti, è una Materializzatrice degli Heil-Ly al livello 6. In una stanza piena di vestiti riceve il corpo di [[tassi|Tassi]], che [[terebellum|Terebellum]] porta dalla trappola. Lui dice a lei e a [[montblanc-toto|Montblanc Toto]] che la stanza ora è collegata direttamente alla lavorazione, e che presto raggiungeranno tutti il livello 21. Chiffon comincia allegra a togliere i vestiti al morto, mentre Montblanc si prepara a smembrarlo.',
@@ -2491,7 +2503,7 @@ export const kakinChronicles = {
   ],
   'montblanc-toto': [
     told(
-      394,
+      { chapter: 394, event: 'the-dead-mans-clothes' },
       { it: 'Lo smaltimento', en: 'Disposal' },
       {
         it: 'Montblanc Toto lavora in una fabbrica di mangimi e si occupa di far sparire i corpi per gli Heil-Ly. È una Materializzatrice, ancora al livello 3. Quando [[terebellum|Terebellum]] lascia il corpo di [[tassi|Tassi]] in una stanza piena di vestiti, dice a lei e a [[chiffon-toto|Chiffon Toto]] che presto raggiungeranno tutti il livello 21. Mentre Chiffon spoglia allegramente il corpo, Montblanc si prepara a farlo a pezzi.',
@@ -2527,7 +2539,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      410,
+      { chapter: 410, event: 'the-three-conditions' },
       { it: 'Costretta a dire sì', en: 'Forced to say yes' },
       {
         it: 'Quando viene dichiarata la legge marziale speciale, Borksen continua a giocare per andarsene con la X. Usa la carta dell’accordo per riprenderla, al prezzo di un bacio di [[morena|Morena]], una delle tre condizioni per entrare negli Heil-Ly, ma la X viene scartata di nuovo. Con le sue domande scopre che il covo è tra il secondo e il terzo livello, ha cinque porte e ventuno membri. Le resta la R, ma poi sceglie il Sì. Morena rivela che Borksen ha barato segnando la R, e che la sua abilità, attivata dall’imbroglio, l’ha costretta a scegliere. Borksen entra negli Heil-Ly al livello 0, viene liberata e torna dai suoi, non prima di chiedere a Morena di mostrarle il covo.',
@@ -2649,7 +2661,7 @@ export const kakinChronicles = {
   ],
   'madwig': [
     told(
-      400,
+      { chapter: 400, event: 'the-power-of-love' },
       { it: 'L’assassino senza memoria', en: 'The hitman without a memory' },
       {
         it: 'Negli alloggi di [[tyson-hui-guo-rou|Tyson]] i dipendenti del principe si presentano a una delle sue guardie del corpo, ognuno in un ruolo. Madwig interpreta un bell’assassino che ha perso la memoria: ricorda solo come si usa una pistola, eppure Tyson lo ha assunto lo stesso. La guardia capisce che ognuno di loro recita uno dei personaggi preferiti del principe. Tyson risponde che sono tutti rinati, e che succederà anche a lui.',
@@ -2659,7 +2671,7 @@ export const kakinChronicles = {
   ],
   'himonce': [
     told(
-      400,
+      { chapter: 400, event: 'the-power-of-love' },
       { it: 'La stella più grande', en: 'The biggest star' },
       {
         it: 'Himoncé è uno dei dipendenti di [[tyson-hui-guo-rou|Tyson]]. Quando il personale si presenta a una delle guardie del corpo del principe, ognuno in un ruolo, lui si dice la più grande star del mondo e racconta che Tyson è la prima ragazza ad avergli detto che non è il suo tipo. Dopo di lui si presentano [[anzel|Anzel]] e [[hyuga|Hyuga]]. Tyson dice alla guardia che sono tutti rinati, e dà un ruolo anche a lui: una guardia che sembra un seduttore ma ha il cuore puro.',
@@ -2669,7 +2681,7 @@ export const kakinChronicles = {
   ],
   'anzel': [
     told(
-      400,
+      { chapter: 400, event: 'the-power-of-love' },
       { it: 'Il fratello minore', en: 'The little brother' },
       {
         it: 'Anzel lavora per [[tyson-hui-guo-rou|Tyson]]. Quando i dipendenti del principe si presentano a una delle sue guardie del corpo, lui dice di essere il fratello minore di Tyson, e che lo sanno solo loro due. Gli altri interpretano un assassino senza memoria, la più grande star del mondo e un tutor leggendario. La guardia capisce che stanno recitando i ruoli preferiti del principe. Tyson dice che sono rinati e gli chiede di stare al gioco, e lui accetta.',
@@ -2679,7 +2691,7 @@ export const kakinChronicles = {
   ],
   'hyuga': [
     told(
-      400,
+      { chapter: 400, event: 'the-power-of-love' },
       { it: 'Il tutor leggendario', en: 'The legendary tutor' },
       {
         it: 'Hyuga è uno dei dipendenti di [[tyson-hui-guo-rou|Tyson]]. Si presenta a una guardia del corpo del principe come un tutor leggendario, capace di far entrare chiunque nella scuola dei suoi sogni, per quanto negato sia. Dopo di lui l’ultimo dipendente dice di essere un principe di un altro pianeta in cerca di una sposa. [[izunavi|Izunabi]] osserva la scena e sospetta che il libro di Tyson, legato alla sua bestia, abbia reso la guardia fin troppo calma.',
@@ -2913,7 +2925,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      412,
+      { chapter: 412, event: 'the-baby-in-room-1014' },
       { it: 'La catena non si muove', en: 'The chain does not move' },
       {
         it: 'Interrogata con la catena di [[kurapika|Kurapika]], dopo che [[bill|Bill]] ha notato che pronuncia il nome di [[woble-hui-guo-rou|Woble]] in due modi, Oito ammette che il bambino è il figlio di sua sorella minore. Sua figlia Woble, che ha partecipato alla cerimonia dell’urna, è con la sorella, e lei non sa dove. Nessuno dei due può partecipare; ha finto per paura di essere uccisa. La catena non si muove.',
@@ -2951,7 +2963,7 @@ export const kakinChronicles = {
   ],
   'musse': [
     told(
-      366,
+      { chapter: 366, event: 'a-plan-against-two-brothers' },
       { it: 'Una conversazione ascoltata', en: 'Listening in' },
       {
         it: 'Musse, soldato di [[benjamin-hui-guo-rou|Benjamin]] assegnato a [[camilla-hui-guo-rou|Camilla]], la sente ordinare a sua madre di avvicinarsi a Harkenburg. La conversazione da sola non gli basta. Vuole raccogliere prove del piano e pensa di usare la propria abilità per continuare ad ascoltare Camilla.',
@@ -3023,7 +3035,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      404,
+      { chapter: 404, event: 'the-test-with-sumidori' },
       { it: 'La prova con Sumidori', en: 'The test with Sumidori' },
       {
         it: 'Shikaku è il soldato che [[benjamin-hui-guo-rou|Benjamin]] ha assegnato a [[halkenburg-hui-guo-rou|Harkenburg]] con l’ordine di ucciderlo. La freccia del principe lo ha colpito, e da allora il suo corpo è stato mosso dalla mente di [[sumidori|Sumidori]], uno degli uomini di Harkenburg, finché si è sparato davanti agli alloggi di [[luzurus-hui-guo-rou|Loozlus]]. Ora Harkenburg spiega cosa ha dimostrato quella prova. Dopo lo sparo il corpo di Sumidori si è svegliato e ha recitato il numero di matricola di Shikaku: dentro c’era la mente di Shikaku, rimasta addormentata. Solo una delle due menti scambiate può essere sveglia alla volta, e di solito ha la precedenza quella dei suoi.',
@@ -3041,7 +3053,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      404,
+      { chapter: 404, event: 'the-test-with-sumidori' },
       { it: 'Nel corpo di Shikaku', en: 'In Shikaku’s body' },
       {
         it: 'Sumidori è uno degli uomini di [[halkenburg-hui-guo-rou|Harkenburg]]. Quando la freccia del principe ha colpito [[shikaku|Shikaku]], la mente di Sumidori ha preso il controllo del corpo del soldato, mentre il suo corpo sembrava addormentato. Ora Harkenburg dice che l’esperimento con Shikaku e Sumidori ha confermato la sua ipotesi: dopo lo sparo il corpo di Sumidori si è svegliato e ha recitato il numero di matricola di Shikaku, perché dentro c’era la mente di Shikaku, rimasta addormentata. Solo una delle due menti scambiate può essere sveglia alla volta: finché la mente di Sumidori è cosciente, quella di Shikaku non può svegliarsi.',
@@ -3085,7 +3097,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      406,
+      { chapter: 406, event: 'avenging-lynch' },
       { it: 'Vendicare Lynch', en: 'Avenging Lynch' },
       {
         it: 'Hinrigh, il vicecapo degli Xi-Yu, guida la ricerca di [[hisoka|Hisoka]] per la sua famiglia. Tra la folla del funerale di [[halkenburg-hui-guo-rou|Harkenburg]], dei soldati mostrano a lui e a [[zakuro-custard|Zakuro]] il corpo di [[lynch-fullbokko|Lynch]], con il collo spezzato da un professionista. Hinrigh dà del denaro al soldato e porta via il corpo. Interrogando Zakuro capisce che la vera Lynch era già morta e che la Lynch che lo ha svegliato era qualcun altro: lei aveva scoperto che quell’Hisoka era falso, e Zakuro è stato risparmiato perché riferisse che Hisoka era lì. Giurano di vendicarla, chiunque sia il colpevole. Intanto il trasmettitore che Hinrigh ha nascosto come ostrica nel covo degli Heil-Ly torna a essere un trasmettitore.',
@@ -3119,7 +3131,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      410,
+      { chapter: 410, event: 'the-three-conditions' },
       { it: 'Le tre condizioni', en: 'The three conditions' },
       {
         it: 'Morena spiega a [[borksen|Borksen]] le tre condizioni per entrare: la partita deve finire con il Sì, un bacio che le trasmette la sua abilità e assistere a un omicidio commesso da un membro degli Heil-Ly. Rispondendo alle sue domande ammette che il covo è tra il secondo e il terzo livello e che la famiglia conta ventuno membri. Quando Borksen segna una carta per vincere, l’abilità di Morena, attivata dall’imbroglio, le lascia solo il Sì o il No; Borksen sceglie il Sì ed entra negli Heil-Ly al livello 0. Da quel momento Morena conosce sempre il suo livello, i suoi punti e dove si trova.',
@@ -3292,7 +3304,7 @@ export const kakinChronicles = {
       },
     ),
     told(
-      404,
+      { chapter: 404, event: 'zetsu-in-seconds' },
       {
         it: 'Sotto i tre secondi e mezzo',
         en: 'Under three and a half seconds',
@@ -3342,7 +3354,7 @@ export const kakinChronicles = {
   ],
   'rice': [
     told(
-      389,
+      { chapter: 389, event: 'the-shot-at-the-door' },
       { it: 'Lo sparo alla porta', en: 'The shot at the door' },
       {
         it: 'Rice è uno dei soldati della regina [[duazul-hui-guo-rou|Duazul]] assegnati a [[luzurus-hui-guo-rou|Loozlus]]. Il nono giorno risponde al campanello dal citofono e chiede a [[shikaku|Shikaku]], un soldato di [[benjamin-hui-guo-rou|Benjamin]], che cosa voglia. Shikaku fa il saluto, grida la sua fedeltà a Benjamin e si spara alla testa. Rice è sconvolto, e quando [[javietti|Javietti]] accorre armato gli dice che Shikaku si è semplicemente sparato. Quando più tardi [[kanjidol|Kanjidol]] gli chiede di ripetere il racconto, Rice si è calmato, ma non sa spiegare perché Shikaku si sia ucciso davanti alla stanza 1007.',
@@ -3360,7 +3372,7 @@ export const kakinChronicles = {
   ],
   'javietti': [
     told(
-      389,
+      { chapter: 389, event: 'the-shot-at-the-door' },
       { it: 'Di guardia nel soggiorno', en: 'On guard in the living room' },
       {
         it: 'Javietti è uno dei soldati della regina [[duazul-hui-guo-rou|Duazul]] assegnati a [[luzurus-hui-guo-rou|Loozlus]]. Il nono giorno, dopo uno sparo davanti alla porta, corre armato da [[rice|Rice]] e pretende di sapere cosa sia successo; Rice gli risponde che [[shikaku|Shikaku]] si è semplicemente sparato alla testa. Javietti e le altre guardie esaminano il luogo. Più tardi [[kanjidol|Kanjidol]], un soldato di [[benjamin-hui-guo-rou|Benjamin]], lo nomina nel suo resoconto: al momento dello sparo lui e Rice erano di guardia nel soggiorno.',
@@ -3388,7 +3400,7 @@ export const kakinChronicles = {
   ],
   'gadeau': [
     told(
-      389,
+      { chapter: 389, event: 'kanjidols-suspicion' },
       { it: 'Il sospetto di Kanjidol', en: 'Kanjidol’s suspicion' },
       {
         it: 'Gadeau è uno dei soldati della regina [[duazul-hui-guo-rou|Duazul]] assegnati a [[luzurus-hui-guo-rou|Loozlus]]. [[kanjidol|Kanjidol]], un soldato di [[benjamin-hui-guo-rou|Benjamin]], pensa che la morte di [[shikaku|Shikaku]] davanti alla porta possa essere stata un diversivo. Gadeau e [[odessa|Odessa]] dormivano nella sala di riposo con [[macne|Macne]] e [[scairt|Scairt]], e Kanjidol sospetta che i due abbiano approfittato della confusione per manipolare Macne e fargli uccidere Loozlus. Decide di aspettare e osservare invece di interrogarli. [[basho|Basho]] propone di sorvegliare Macne e Scairt, ma Loozlus è contrario.',
@@ -3406,7 +3418,7 @@ export const kakinChronicles = {
   ],
   'macne': [
     told(
-      389,
+      { chapter: 389, event: 'kanjidols-suspicion' },
       { it: 'Sotto osservazione', en: 'Under watch' },
       {
         it: 'Macne è una delle guardie di [[luzurus-hui-guo-rou|Loozlus]]. Quando [[shikaku|Shikaku]] si spara davanti alla porta, Macne dorme nella sala di riposo con [[scairt|Scairt]] e due soldati della regina [[duazul-hui-guo-rou|Duazul]], [[odessa|Odessa]] e [[gadeau|Gadeau]]. [[kanjidol|Kanjidol]], un soldato di [[benjamin-hui-guo-rou|Benjamin]], sospetta che i due lo abbiano manipolato per fargli uccidere il principe, visto che quel pomeriggio Macne sarà di guardia da lui, e decide di non intervenire. [[basho|Basho]] dice a Kanjidol che Macne e Scairt andrebbero tenuti sotto osservazione, ma Loozlus non è d’accordo.',
@@ -3436,7 +3448,7 @@ export const kakinChronicles = {
   ],
   'nukuocon': [
     told(
-      389,
+      { chapter: 389, event: 'a-new-task' },
       { it: 'Un nuovo compito', en: 'A new task' },
       {
         it: 'Nukuocon fa parte dei soldati di [[camilla-hui-guo-rou|Camilla]]. Il principe ha accolto nel suo esercito i reietti di Cakin, che la servono come assassini capaci di uccidere con le maledizioni, ciascuno assegnato a un principe rivale. Il bersaglio di Nukuocon era [[sale-sale-hui-guo-rou|Saresare]], che è già morto. In una riunione sul suicidio di [[shikaku|Shikaku]], la capitana delle guardie di Camilla affida a Nukuocon e a [[cavic|Cavic]], il cui bersaglio è stato a sua volta ucciso, un nuovo compito: scoprire se gli altri schieramenti hanno degli esorcisti. Il compito non deve creare problemi a Camilla.',
@@ -3446,7 +3458,7 @@ export const kakinChronicles = {
   ],
   'cavic': [
     told(
-      389,
+      { chapter: 389, event: 'a-new-task' },
       { it: 'In cerca di esorcisti', en: 'Looking for exorcists' },
       {
         it: 'Cavic fa parte dei soldati di [[camilla-hui-guo-rou|Camilla]], i reietti che il principe ha preso nel suo esercito come assassini che uccidono con le maledizioni. Il bersaglio di Cavic era [[momoze-hui-guo-rou|Momoze]], che è già stata uccisa. In una riunione sul suicidio di [[shikaku|Shikaku]], la capitana delle guardie di Camilla manda Cavic e [[nukuocon|Nukuocon]], il cui bersaglio è a sua volta morto, a scoprire se gli altri schieramenti hanno degli esorcisti.',

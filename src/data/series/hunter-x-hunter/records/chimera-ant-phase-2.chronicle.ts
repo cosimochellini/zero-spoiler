@@ -18,6 +18,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 88,
       chapter: 205,
       value: {
+        event: 'one-opponent-at-a-time',
         title: { it: 'Separare le divisioni', en: 'Separating the squads' },
         body: {
           it: 'Morau avvolge le formichimere nel fumo e rende confusi i contatti fra le divisioni. [[knov|Nobu]] usa i portali per trasferire i soldati da [[netero|Netero]], che li elimina. I due Hunter controllano l’operazione da lontano. Netero chiede altri avversari, mentre nel nido gli insetti contano le divisioni che non fanno ritorno.',
@@ -56,6 +57,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 88,
       chapter: 205,
       value: {
+        event: 'one-opponent-at-a-time',
         title: {
           it: 'I portali nella nebbia di fumo',
           en: 'Portals in the smoke',
@@ -70,6 +72,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 94,
       chapter: 220,
       value: {
+        event: 'the-date-and-the-crystal-ball',
         title: {
           it: 'Il potere usato senza permesso',
           en: 'Power used without permission',
@@ -86,6 +89,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 86,
       chapter: 200,
       value: {
+        event: 'the-condition-for-entering-ngl',
         title: {
           it: 'La condizione per entrare in NGL',
           en: 'The condition for entering NGL',
@@ -114,6 +118,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 94,
       chapter: 220,
       value: {
+        event: 'the-date-and-the-crystal-ball',
         title: {
           it: 'L’appuntamento e la sfera',
           en: 'The date and the crystal ball',
@@ -130,6 +135,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 86,
       chapter: 200,
       value: {
+        event: 'the-condition-for-entering-ngl',
         title: { it: 'Uno dei due avversari', en: 'One of the two opponents' },
         body: {
           it: 'Nackul è un allievo di [[morel-mackernasey|Morau]] e uno dei candidati alla missione in NGL. [[palm-siberia|Pahm]] spiega a [[gon-freecss|Gon]] e [[killua|Killua]] che dovranno battere lui e [[shoot-mcmahon|Schult]]. I due gruppi si contendono i gettoni ricevuti. La scadenza è un mese: chi vince potrà raggiungere la squadra già nel paese.',
@@ -141,6 +147,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 87,
       chapter: 203,
       value: {
+        event: 'winning-without-stealing',
         title: { it: 'Il pugno e il gettone', en: 'The punch and the token' },
         body: {
           it: 'Nackul sfida [[gon-freecss|Gon]] a colpirlo per dimostrare la differenza fra loro. Il pugno carico di aura lo manda invece a terra privo di sensi. Quando si risveglia, scopre che Gon non gli ha preso il gettone: vuole vincere onestamente. Nackul accetta altre sfide durante i giorni rimasti per la selezione.',
@@ -152,6 +159,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 89,
       chapter: 209,
       value: {
+        event: 'the-feint-and-exhausted-aura',
         title: { it: 'I limiti del Jajanken', en: 'The limits of Jajanken' },
         body: {
           it: 'Nackul spiega a [[gon-freecss|Gon]] che il Jajanken richiede tempo per caricarsi e lascia il corpo meno protetto. Gon usa queste debolezze per creare finte, poi combina Carta con Sasso. Il piano sorprende Nackul, ma il ragazzo esaurisce l’aura prima dell’ultimo colpo. Nackul promette che nella sfida successiva combatterà davvero al massimo.',
@@ -163,6 +171,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 91,
       chapter: 214,
       value: {
+        event: 'thirty-days-without-nen',
         title: { it: 'La vittoria e la promessa', en: 'Victory and a promise' },
         body: {
           it: 'Nackul usa Hakoware contro [[gon-freecss|Gon]], prestandogli aura che accumula interessi. Quando il debito supera le riserve del ragazzo, la tecnica gli impedisce di usare il Nen per trenta giorni. Nackul e [[shoot-mcmahon|Schult]] vincono la selezione. Al confine di NGL, Nackul promette a Gon che riporteranno indietro [[kite|Kaito]].',
@@ -174,6 +183,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 95,
       chapter: 221,
       value: {
+        event: 'speed-is-not-enough',
         title: {
           it: 'Il debito assegnato a Jeedo',
           en: 'Putting Cheetu in debt',
@@ -190,6 +200,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 86,
       chapter: 200,
       value: {
+        event: 'the-condition-for-entering-ngl',
         title: {
           it: 'La selezione per la missione',
           en: 'The mission selection',
@@ -215,6 +226,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 91,
       chapter: 214,
       value: {
+        event: 'defeat-and-protecting-gon',
         title: { it: 'La vittoria su Killua', en: 'Defeating Killua' },
         body: {
           it: 'Schult affronta [[killua|Killua]] usando tre mani fluttuanti e una gabbia. Gli attacchi e il timore di una tecnica sconosciuta mettono in difficoltà il ragazzo. Schult vince e si unisce a [[knuckle-bine|Nackul]] per entrare in NGL. I due lasciano [[gon-freecss|Gon]] e Killua al confine, pronti a raggiungere la squadra contro le formichimere.',
@@ -242,6 +254,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 86,
       chapter: 202,
       value: {
+        event: 'a-second-royal-guard',
         title: { it: 'Una seconda guardia reale', en: 'A second Royal Guard' },
         body: {
           it: 'Shawapf raggiunge [[neferpitou|Neferpito]] mentre la guardia osserva i conigli di fumo che si avvicinano al nido. Suggerisce di aspettare prima di attaccarli, perché potrebbero essere esche. Poi si presenta come un’altra guardia reale della regina. Annuncia che [[menthuthuyoupi|Montowtoyupih]] si risveglierà presto e risponde ai pensieri di Neferpito come se fossero parole.',
@@ -277,6 +290,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 86,
       chapter: 202,
       value: {
+        event: 'a-second-royal-guard',
         title: {
           it: 'La guardia ancora nel bozzolo',
           en: 'The guard still in the cocoon',
@@ -291,6 +305,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 88,
       chapter: 206,
       value: {
+        event: 'the-body-used-for-training',
         title: { it: 'L’uscita dal bozzolo', en: 'Emerging from the cocoon' },
         body: {
           it: 'Montowtoyupih si risveglia e raggiunge le altre guardie reali. [[neferpitou|Neferpito]] lo accoglie, mentre [[shaiapouf|Shawapf]] suona il violino. Nel nido si trova anche il corpo di [[kite|Kaito]], controllato dal potere di Neferpito. Con l’arrivo della terza guardia, tutte le guardie reali sono ora sveglie e aspettano la nascita del re.',
@@ -403,6 +418,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 93,
       chapter: 217,
       value: {
+        event: 'the-dictators-corpse',
         title: { it: 'La conquista del palazzo', en: 'Taking the palace' },
         body: {
           it: 'Meruem raggiunge il palazzo del Golt Orientale con le guardie reali. Uccide i soldati e mangia il cervello di un utilizzatore del Nen, assorbendone la forza. Non capisce perché gli umani seguano un sovrano tanto debole e uccide il dittatore. [[neferpitou|Neferpito]] propone di usare il cadavere per controllare la popolazione, mentre il re sceglie il palazzo come residenza.',
@@ -461,6 +477,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 85,
       chapter: 199,
       value: {
+        event: 'the-fight-with-the-royal-guard',
         title: {
           it: 'Lo scontro con la guardia reale',
           en: 'The fight with the Royal Guard',
@@ -488,6 +505,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 85,
       chapter: 199,
       value: {
+        event: 'the-fight-with-the-royal-guard',
         title: {
           it: 'La prova della propria forza',
           en: 'Testing their strength',
@@ -502,6 +520,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 88,
       chapter: 206,
       value: {
+        event: 'the-body-used-for-training',
         title: {
           it: 'Il corpo usato per allenarsi',
           en: 'The body used for training',
@@ -527,6 +546,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 93,
       chapter: 217,
       value: {
+        event: 'the-dictators-corpse',
         title: { it: 'Il cadavere del dittatore', en: 'The dictator’s corpse' },
         body: {
           it: 'Neferpito accompagna [[meruem|Meruem]] nel palazzo del Golt Orientale e osserva che mangiare un utilizzatore del Nen rende più forte il re. Quando il sovrano uccide il dittatore, la guardia propone di conservarne il cadavere per controllare gli umani. Meruem lascia che se ne occupi e decide di usare il palazzo come propria residenza.',
@@ -551,6 +571,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 86,
       chapter: 201,
       value: {
+        event: 'three-hours-of-ren',
         title: { it: 'Tre ore di Ren', en: 'Three hours of Ren' },
         body: {
           it: '[[palm-siberia|Pahm]] chiama [[biscuit-krueger|Biscuit]] perché alleni Gon e [[killua|Killua]]. Gon vuole tornare presto a salvare Kaito, ma l’insegnante gli impone di migliorare le basi. Devono mantenere il Ren per tre ore. All’inizio crollano molto prima del limite e recuperano con i massaggi di Cookie, per riprendere subito l’allenamento.',
@@ -562,6 +583,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 87,
       chapter: 203,
       value: {
+        event: 'winning-without-stealing',
         title: {
           it: 'Una vittoria senza rubare',
           en: 'Winning without stealing',
@@ -576,6 +598,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 89,
       chapter: 209,
       value: {
+        event: 'the-feint-and-exhausted-aura',
         title: {
           it: 'La finta e l’aura esaurita',
           en: 'The feint and exhausted aura',
@@ -590,6 +613,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 91,
       chapter: 214,
       value: {
+        event: 'thirty-days-without-nen',
         title: { it: 'Trenta giorni senza Nen', en: 'Thirty days without Nen' },
         body: {
           it: 'Gon perde contro [[knuckle-bine|Nackul]] quando il debito di aura accumulato con Hakoware supera le sue riserve. La tecnica lo costringe a restare senza Nen per trenta giorni. Al confine di NGL chiede al vincitore di salvare [[kite|Kaito]]. Poi scoppia a piangere per la propria debolezza, mentre [[killua|Killua]] rimane al suo fianco.',
@@ -625,6 +649,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 86,
       chapter: 201,
       value: {
+        event: 'three-hours-of-ren',
         title: {
           it: 'Ripartire dalle basi',
           en: 'Starting again with the basics',
@@ -639,6 +664,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 89,
       chapter: 210,
       value: {
+        event: 'biscuits-ultimatum',
         title: { it: 'L’ultimatum di Biscuit', en: 'Biscuit’s ultimatum' },
         body: {
           it: 'Killua si allena contro [[biscuit-krueger|Biscuit]], che riconosce il suo modo di cercare sempre una via di fuga. Lei gli spiega che uno scontro non dipende soltanto dalla forza apparente dei contendenti. Se continua così, potrebbe abbandonare [[gon-freecss|Gon]] nel momento sbagliato. Killua deve battere [[shoot-mcmahon|Schult]] oppure allontanarsi dal suo amico.',
@@ -650,6 +676,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 91,
       chapter: 214,
       value: {
+        event: 'defeat-and-protecting-gon',
         title: {
           it: 'La sconfitta e la protezione di Gon',
           en: 'Defeat and protecting Gon',
@@ -664,6 +691,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 94,
       chapter: 219,
       value: {
+        event: 'illumis-needle',
         title: { it: 'L’ago di Illumi', en: 'Illumi’s needle' },
         body: {
           it: 'Killua porta [[rammot|Lamot]] lontano da [[gon-freecss|Gon]], ancora incapace di usare il Nen. La voce di [[illumi|Illumi]] gli ordina di fuggire e la paura lo paralizza. Per proteggere l’amico, Killua si ferisce alla fronte ed estrae l’ago che il fratello ha nascosto nel suo cervello. Libero dal controllo, uccide Lamot e ne distrugge la testa.',
@@ -702,6 +730,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 88,
       chapter: 205,
       value: {
+        event: 'one-opponent-at-a-time',
         title: { it: 'Un avversario alla volta', en: 'One opponent at a time' },
         body: {
           it: 'Netero aspetta gli insetti che [[knov|Nobu]] gli manda attraverso i portali. Il fumo di [[morel-mackernasey|Morau]] separa i nemici e impedisce alle divisioni di reagire come un gruppo unico. Il presidente li elimina e chiede che ne arrivino altri. La strategia continua a ridurre le forze che proteggono la regina nel nido.',
@@ -729,6 +758,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 86,
       chapter: 201,
       value: {
+        event: 'three-hours-of-ren',
         title: { it: 'Il nuovo allenamento', en: 'Training again' },
         body: {
           it: 'Chiamata da [[palm-siberia|Pahm]], Biscuit raggiunge [[gon-freecss|Gon]] e [[killua|Killua]] per prepararli alla prova. Impone di mantenere il Ren per tre ore, molto più di quanto riescano a fare. Quando i due crollano per la fatica, usa Cookie per ridurre il tempo necessario al riposo. Li avverte che la fretta non li aiuterà a salvare Kaito.',
@@ -740,6 +770,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 89,
       chapter: 210,
       value: {
+        event: 'biscuits-ultimatum',
         title: { it: 'Il difetto di Killua', en: 'Killua’s weakness' },
         body: {
           it: 'Biscuit affronta [[killua|Killua]] e gli mostra quanto sia abituato a pensare prima alla fuga. Il ragazzo valuta sempre gli avversari come se fossero al massimo della forza e teme di perdere. Lei avverte che questa abitudine potrebbe mettere in pericolo [[gon-freecss|Gon]]. Se non riuscirà a battere [[shoot-mcmahon|Schult]], dovrà lasciare il suo amico.',
@@ -842,6 +873,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 95,
       chapter: 221,
       value: {
+        event: 'speed-is-not-enough',
         title: { it: 'La velocità non basta', en: 'Speed is not enough' },
         body: {
           it: 'Jeedo affronta [[knuckle-bine|Nackul]] e [[morel-mackernasey|Morau]], convinto che non possano raggiungerlo. I due si abituano alla sua velocità e usano il fumo per sorprenderlo. Un pugno di Nackul gli assegna un debito di aura. Jeedo corre via, ma la creatura che annuncia gli interessi continua a seguirlo: essere più veloce non basta a liberarsene.',
@@ -855,6 +887,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 94,
       chapter: 219,
       value: {
+        event: 'illumis-needle',
         title: {
           it: 'L’ago rimosso da Killua',
           en: 'The needle Killua removes',
@@ -871,6 +904,7 @@ export const chimeraAntPhase2Chronicles = {
       episode: 94,
       chapter: 219,
       value: {
+        event: 'illumis-needle',
         title: { it: 'La vendetta fallita', en: 'The failed revenge' },
         body: {
           it: 'Lamot ritrova [[killua|Killua]] e vuole vendicarsi di lui e di [[gon-freecss|Gon]]. La paura blocca inizialmente il ragazzo, permettendo alla formica di colpirlo più volte. Killua estrae però un ago dalla fronte e cambia atteggiamento. Lamot prova ancora ad attaccarlo, ma viene decapitato. Killua ne schiaccia la testa prima che il corpo cada.',

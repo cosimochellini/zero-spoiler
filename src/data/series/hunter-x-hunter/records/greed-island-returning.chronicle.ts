@@ -18,6 +18,7 @@ export const greedIslandReturningChronicles = {
       episode: 60,
       chapter: 127,
       value: {
+        event: 'gings-message',
         title: { it: 'Il messaggio di Ging', en: 'Ging’s message' },
         body: {
           it: 'Gon supera la selezione di [[tsezguerra|Tsezgerah]] e raggiunge la villa di [[battera|Battera]] con [[killua|Killua]]. Vince a morra cinese ed entra per primo a Greed Island con la scheda e l’anello lasciati da [[ging-freecss|Ging]]. All’ingresso ascolta un messaggio di suo padre: ha creato il gioco con i suoi amici e vuole che Gon si diverta. Gon scende verso l’isola.',
@@ -43,6 +44,7 @@ export const greedIslandReturningChronicles = {
       episode: 63,
       chapter: 140,
       value: {
+        event: 'biscuits-exercises',
         title: { it: 'Gli esercizi di Biscuit', en: 'Biscuit’s exercises' },
         body: {
           it: '[[biscuit-krueger|Biscuit]] offre a Gon e [[killua|Killua]] un allenamento nel Nen. Dopo aver sconfitto [[binolt|Binolt]], lo usa come avversario per i ragazzi. Gon vuole continuare a esercitarsi anche quando potrebbero già fermarlo. Dopo la resa di Binolt, Biscuit li manda a scavare una strada tra le rocce. Gon fa scorrere l’aura nella pala e impara a rinforzare gli oggetti con lo Shu.',
@@ -65,6 +67,7 @@ export const greedIslandReturningChronicles = {
       episode: 71,
       chapter: 169,
       value: {
+        event: 'winning-at-dodgeball',
         title: {
           it: 'La vittoria a palla avvelenata',
           en: 'Winning at dodgeball',
@@ -93,6 +96,7 @@ export const greedIslandReturningChronicles = {
       episode: 75,
       chapter: 185,
       value: {
+        event: 'the-three-cards',
         title: { it: 'Le tre carte', en: 'The three cards' },
         body: {
           it: 'Gon vince il quiz finale di Greed Island e riceve l’ultima carta. Al castello incontra gli amici di [[ging-freecss|Ging]] e completa il gioco. Con [[killua|Killua]] e [[biscuit-krueger|Biscuit]] sceglie tre carte da portare fuori. Nasconde una carta di viaggio sotto l’aspetto di un’altra e la ripristina con la collana. Salutata Biscuit, usa quella carta con Killua per raggiungere un giocatore che spera sia suo padre.',
@@ -117,6 +121,7 @@ export const greedIslandReturningChronicles = {
       episode: 63,
       chapter: 140,
       value: {
+        event: 'biscuits-exercises',
         title: { it: 'Un nuovo allenamento', en: 'A new training program' },
         body: {
           it: 'Killua dubita che [[biscuit-krueger|Biscuit]] possa insegnargli qualcosa, ma la vede battere [[binolt|Binolt]] senza difficoltà. Si allena contro Binolt insieme a [[gon-freecss|Gon]], cercando di superare le sue forbici con attacchi coordinati. Quando l’avversario si arrende, Biscuit fa scavare ai ragazzi un passaggio tra le rocce. Killua segue l’esempio di Gon e rinforza la pala con l’aura.',
@@ -128,6 +133,7 @@ export const greedIslandReturningChronicles = {
       episode: 66,
       chapter: 148,
       value: {
+        event: 'the-only-successful-applicant',
         title: { it: 'Un solo promosso', en: 'The only successful applicant' },
         body: {
           it: 'Killua lascia Greed Island per ripetere l’esame da Hunter. Ritrova [[tonpa|Tonpa]] e i tre fratelli [[amori|Amori]], [[umori|Umori]] e [[imori|Imori]], ma nessuno riesce a fermarlo. La prima prova richiede di raccogliere cinque targhette. Killua mette fuori combattimento tutti gli altri aspiranti, compreso [[zepile|Zepile]], e raccoglie ogni targhetta. [[netero|Netero]] autorizza la sua promozione senza altre prove.',
@@ -150,6 +156,7 @@ export const greedIslandReturningChronicles = {
       episode: 71,
       chapter: 169,
       value: {
+        event: 'winning-at-dodgeball',
         title: { it: 'Reggere il pallone', en: 'Holding the ball' },
         body: {
           it: 'Contro [[razor|Razer]], Killua regge il pallone per il pugno di [[gon-freecss|Gon]]. Per non ridurre la forza del tiro protegge poco le mani e si ferisce. Rifiuta di essere sostituito: Gon dice che solo lui può reggere il pallone nel modo giusto. Con Gon e [[hisoka|Hisoka]] ferma il tiro di Razer e contribuisce alla vittoria della squadra.',
@@ -172,6 +179,7 @@ export const greedIslandReturningChronicles = {
       episode: 75,
       chapter: 185,
       value: {
+        event: 'the-three-cards',
         title: { it: 'La gemma di Biscuit', en: 'Biscuit’s jewel' },
         body: {
           it: 'Dopo la vittoria al quiz di [[gon-freecss|Gon]], Killua usa una carta per raggiungere la città del castello e permettere agli altri di seguirlo. Quando il gioco è completo, aiuta Gon a scegliere le tre carte da portare fuori. [[biscuit-krueger|Biscuit]] prende la gemma che cercava. Killua saluta la maestra e accompagna Gon verso il giocatore che potrebbe essere [[ging-freecss|Ging]].',
@@ -185,6 +193,7 @@ export const greedIslandReturningChronicles = {
       episode: 60,
       chapter: 127,
       value: {
+        event: 'gings-message',
         title: { it: 'Un gioco per Gon', en: 'A game for Gon' },
         body: {
           it: 'All’ingresso di Greed Island [[gon-freecss|Gon]] ascolta un messaggio registrato da Ging e conservato nel suo anello. Ging dice di aver creato il gioco con i suoi amici. Avverte Gon che non troverà indizi sulla sua posizione e gli chiede di divertirsi. Il messaggio termina e Gon entra sull’isola, seguendo il percorso che suo padre ha preparato.',
@@ -234,6 +243,7 @@ export const greedIslandReturningChronicles = {
       episode: 71,
       chapter: 169,
       value: {
+        event: 'winning-at-dodgeball',
         title: {
           it: 'Il pallone che non cade',
           en: 'The ball that stays in play',
@@ -248,6 +258,7 @@ export const greedIslandReturningChronicles = {
       episode: 72,
       chapter: 170,
       value: {
+        event: 'contact-with-the-troupe',
         title: {
           it: 'Il contatto con la Brigata',
           en: 'Contact with the Troupe',
@@ -341,6 +352,7 @@ export const greedIslandReturningChronicles = {
       episode: 66,
       chapter: 148,
       value: {
+        event: 'the-only-successful-applicant',
         title: { it: 'Di nuovo con Killua', en: 'Meeting Killua again' },
         body: {
           it: 'Zepile si presenta all’esame da Hunter dopo aver visto quanto vale la licenza di [[gon-freecss|Gon]]. La prima prova richiede di sconfiggere cinque aspiranti e raccoglierne le targhette. Tra i partecipanti c’è [[killua|Killua]], che lo riconosce e lo saluta prima di metterlo fuori combattimento. Zepile perde la sua occasione: Killua sconfigge tutti e diventa l’unico promosso.',
@@ -367,6 +379,7 @@ export const greedIslandReturningChronicles = {
       episode: 66,
       chapter: 148,
       value: {
+        event: 'the-only-successful-applicant',
         title: { it: 'La promozione di Killua', en: 'Passing Killua' },
         body: {
           it: 'Alla nuova edizione dell’esame da Hunter, [[killua|Killua]] mette fuori combattimento tutti gli altri aspiranti durante la prima prova. L’esaminatore chiama Netero per sapere se servono altre prove. Netero autorizza la promozione: Killua ha già mostrato le sue capacità. L’esame si conclude e Killua può tornare a Greed Island da [[gon-freecss|Gon]].',
@@ -525,6 +538,7 @@ export const greedIslandReturningChronicles = {
       episode: 62,
       chapter: 134,
       value: {
+        event: 'the-games-objects',
         title: { it: 'Un’isola reale', en: 'A real island' },
         body: {
           it: 'Shalnark studia le regole di Greed Island con [[shizuku|Shizuku]] e [[kortopi|Kortopi]]. Le copie delle carte non funzionano e l’aspirapolvere di Shizuku non può raccogliere alcuni oggetti. Shalnark considera anche la scomparsa dei corpi dei giocatori e conclude che il gioco potrebbe svolgersi nel mondo reale. Propone di trovare l’isola e prendere gli oggetti senza completare il gioco.',
@@ -563,6 +577,7 @@ export const greedIslandReturningChronicles = {
       episode: 62,
       chapter: 134,
       value: {
+        event: 'the-games-objects',
         title: { it: 'Le copie delle carte', en: 'Copies of cards' },
         body: {
           it: 'Kortopi entra a Greed Island e collabora con [[shalnark|Shalnark]] e [[shizuku|Shizuku]] per capirne le regole. Una carta copiata con il suo Nen non si trasforma nell’oggetto originale. Shalnark usa questo risultato e le prove di Shizuku per ipotizzare che il gioco si svolga nel mondo reale. La Brigata vuole trovare un modo per prendere gli oggetti senza completarlo.',
@@ -587,6 +602,7 @@ export const greedIslandReturningChronicles = {
       episode: 62,
       chapter: 134,
       value: {
+        event: 'the-games-objects',
         title: { it: 'Gli oggetti del gioco', en: 'The game’s objects' },
         body: {
           it: 'Shizuku prova il suo aspirapolvere sugli oggetti di Greed Island. Alcuni possono essere raccolti, altri resistono al suo Nen. Con [[kortopi|Kortopi]] ascolta [[shalnark|Shalnark]], che confronta queste prove con le carte copiate e la scomparsa dei giocatori. Shalnark pensa che l’isola esista nel mondo reale e che si possano prendere gli oggetti senza vincere il gioco.',
@@ -652,6 +668,7 @@ export const greedIslandReturningChronicles = {
       episode: 66,
       chapter: 149,
       value: {
+        event: 'the-lost-ability',
         title: { it: 'Senza le profezie', en: 'Without the fortunes' },
         body: {
           it: 'Light non riesce a far tornare il potere di [[neon-nostrade|Neon]]. Senza le sue profezie teme di perdere l’influenza ottenuta tra le famiglie della mafia. [[kurapika|Kurapika]] entra nella stanza dove Light è in preda alla disperazione. Il potere che sosteneva la famiglia Nostrad non è tornato dopo gli eventi dell’asta.',
@@ -665,6 +682,7 @@ export const greedIslandReturningChronicles = {
       episode: 66,
       chapter: 149,
       value: {
+        event: 'the-lost-ability',
         title: { it: 'Il potere perduto', en: 'The lost ability' },
         body: {
           it: 'Neon non riesce più a predire il futuro dopo gli eventi dell’asta. Suo padre [[light-nostrade|Light]] cerca di far tornare il suo potere, da cui dipende la posizione della famiglia tra i capi della mafia. [[kurapika|Kurapika]] trova Light disperato per la perdita delle profezie. Il vantaggio che Neon offriva alla famiglia non è più disponibile.',
@@ -678,6 +696,7 @@ export const greedIslandReturningChronicles = {
       episode: 72,
       chapter: 170,
       value: {
+        event: 'contact-with-the-troupe',
         title: {
           it: 'Sorvegliare l’uomo trovato',
           en: 'Watching the man they found',
@@ -694,6 +713,7 @@ export const greedIslandReturningChronicles = {
       episode: 72,
       chapter: 170,
       value: {
+        event: 'contact-with-the-troupe',
         title: { it: 'Il nuovo membro', en: 'The new member' },
         body: {
           it: 'Nobunaga e [[machi|Machi]] sorvegliano un uomo capace di rimuovere il Nen. Quando [[hisoka|Hisoka]] li raggiunge, gli presentano [[kalluto|Kalluto]], che ha trovato l’uomo con la sua tecnica e ha preso il suo posto nella Brigata. Nobunaga non rivela come funziona quel potere. Invita Hisoka a concludere la trattativa necessaria per aiutare [[chrollo|Quoll]].',
@@ -707,6 +727,7 @@ export const greedIslandReturningChronicles = {
       episode: 72,
       chapter: 170,
       value: {
+        event: 'contact-with-the-troupe',
         title: {
           it: 'Nella Brigata Fantasma',
           en: 'Joining the Phantom Troupe',

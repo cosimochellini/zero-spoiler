@@ -218,6 +218,7 @@ export const alabastaChronicles = {
       episode: 815,
       chapter: 849,
       value: {
+        event: 'prisoners-in-the-mirro-world',
         title: {
           it: 'Prigionieri nel Mirro-World',
           en: 'Prisoners in the Mirro-World',
@@ -313,6 +314,7 @@ export const alabastaChronicles = {
       episode: 378,
       chapter: 486,
       value: {
+        event: 'a-new-name-among-the-seven',
         title: {
           it: 'Un nome nuovo tra i Sette',
           en: 'A new name among the Seven',
@@ -371,6 +373,7 @@ export const alabastaChronicles = {
     {
       episode: 483,
       value: {
+        event: 'ace-dies-in-his-arms',
         title: { it: 'Grazie per avermi amato', en: 'Thank you for loving me' },
         body: {
           it: 'Durante la fuga l’ammiraglio Akainu provoca Ace insultando Barbabianca. Ace si volta; [[monkey-d-luffy|Rufy]], sfinito, cade davanti a lui. Il pugno di magma punta al fratello minore, e Ace gli si mette davanti. Ferito mortalmente, resta nelle braccia di Rufy abbastanza a lungo da dire quello che non aveva mai saputo chiedere: grazie a tutti per averlo amato. Poi il fuoco si spegne. La vivre card di Rufy diventa cenere.',
@@ -392,6 +395,7 @@ export const alabastaChronicles = {
       episode: 505,
       chapter: 590,
       value: {
+        event: 'the-last-farewell-to-whitebeard-and-ace',
         title: { it: 'Quel che resta di lui', en: "What's left of him" },
         body: {
           it: "Su un'isola del New World, i Pirati di Barbabianca e la ciurma di [[shanks|Shanks]] seppelliscono i due capitani fianco a fianco. Il cappello di Ace, il suo coltello e la collana che portava sempre diventano il suo segno di tomba, piantati nella terra accanto alla lapide del vecchio e coperti di fiori e delle spade che i compagni lasciano lì. Marco ringrazia Shanks per la tregua che ha reso possibile il funerale. Prima che le navi si separino, Shanks pensa a [[monkey-d-luffy|Rufy]], lontano e in lutto, e spera che si conceda di piangere adesso, per poi trovare il modo di andare avanti.",
@@ -402,6 +406,7 @@ export const alabastaChronicles = {
     {
       episode: 678,
       value: {
+        event: 'the-flame-changes-hands',
         title: { it: 'La fiamma cambia mano', en: 'The flame changes hands' },
         body: {
           it: 'Il suo frutto non è morto con lui. È riaffiorato come premio di un torneo a Dressrosa, e il fratello minore si è iscritto per riprenderselo. Quando [[monkey-d-luffy|Rufy]] ha dovuto lasciare il torneo per correre da un amico, ha ceduto il posto e il travestimento a [[sabo|Sabo]], che ha sbriciolato l’arena, ha attraversato l’acqua saltando di pesce in pesce fino al forziere, l’ha aperto e ha mangiato quel che c’era dentro sul posto. Poi si è tolto il travestimento, si è trovato il fuoco attorno al pugno e l’ha lanciato: la mossa di Ace, con il nome che Ace le aveva dato.',
@@ -488,6 +493,7 @@ export const alabastaChronicles = {
     {
       episode: 278,
       value: {
+        event: 'war-on-the-world-government',
         title: { it: 'Voglio vivere', en: 'I want to live' },
         body: {
           it: 'A Enies Lobby Robin spiega che il Governo la insegue da quando era bambina e che ha sempre lasciato gli altri prima che potessero tradirla. [[monkey-d-luffy|Rufy]] non accetta questa resa: fa bruciare la bandiera del Governo e le chiede soltanto cosa desideri. Robin guarda la ciurma che è venuta a prenderla e grida che vuole vivere, che vuole andare in mare con loro. Da quel momento non fugge più da sola.',
@@ -629,6 +635,7 @@ export const alabastaChronicles = {
       episode: 1168,
       chapter: 1138,
       value: {
+        event: 'the-three-worlds',
         title: { it: 'I tre mondi', en: 'The three worlds' },
         body: {
           it: 'In biblioteca, [[jaguar-d-saul|Sauro]] mostra a Robin l’Harley, il testo da cui nascono le leggende di Erbaf. Ciascuno lo interpreta a modo suo, spiega Sauro, e si fa un’idea diversa del dio del sole. Sauro racconta che le leggende su Nika si tramandano in tutto il mondo e hanno un tratto in comune: Nika appare ridendo a un ritmo preciso. Robin legge i tre capitoli. Secondo Sauro, il terzo parla del mondo in cui vivono e di ciò che deve ancora accadere.',
@@ -715,6 +722,7 @@ export const alabastaChronicles = {
       episode: 108,
       chapter: 174,
       value: {
+        event: 'a-call-from-mr-prince',
         title: {
           it: 'Fuori dalla stanza che si allaga',
           en: 'Out of the flooding room',
@@ -752,6 +760,7 @@ export const alabastaChronicles = {
       episode: 885,
       chapter: 906,
       value: {
+        event: 'old-friends-from-drum',
         title: { it: 'Vecchi amici di Drum', en: 'Old friends from Drum' },
         body: {
           it: 'Nella sala dove i reali si incontrano prima della Reverie, Bibi parla di [[monkey-d-luffy|Rufy]] con [[rebecca|Rebecca]] e [[shirahoshi|Shirahoshi]], altre due principesse i cui paesi sono stati aiutati dalla sua ciurma. Poi arriva [[wapol|Wapol]], ora re di un altro paese, e la tratta con arroganza. Da Drum arrivano [[dalton|Dolton]] e [[kureha|Kureha]]. Dolton, che ora è re anche lui, tiene testa al suo vecchio padrone. Bibi è felice di rivederli tutti e due.',
@@ -827,6 +836,7 @@ export const alabastaChronicles = {
       episode: 126,
       chapter: 210,
       value: {
+        event: 'rain-over-alubarna',
         title: {
           it: 'Attraverso il soffitto, nella pioggia',
           en: 'Through the ceiling, into the rain',
@@ -853,6 +863,7 @@ export const alabastaChronicles = {
     {
       episode: 1086,
       value: {
+        event: 'the-wrong-name-on-the-door',
         title: {
           it: 'Capo Ufficiale della gilda di un pagliaccio',
           en: "Chief Officer of a clown's guild",
@@ -1232,6 +1243,7 @@ export const alabastaChronicles = {
       episode: 89,
       chapter: 151,
       value: {
+        event: 'a-flag-wapol-may-not-touch',
         title: { it: 'Fuori dal regno', en: 'Out of the kingdom' },
         body: {
           it: 'Mentre [[tony-tony-chopper|Chopper]] combatte, Wapol sparisce nel castello. Attacca [[nami|Nami]], che lo ha urtato poco prima, e [[monkey-d-luffy|Rufy]] la salva. Il suo piano è mangiare tutte le armi dell’armeria e diventare un’arma vivente, ma la chiave non c’è più: Nami gliel’ha rubata nell’urto, convinta che aprisse il tesoro. In cima al castello la sua ultima carta, un cannone gigante, è piena degli uccelli amici di Chopper. Afferrato da Rufy, Wapol minaccia l’ira del Governo Mondiale e gli spara con un cannone uscito dalla bocca. Rufy lo scaglia sul tetto, accanto alla bandiera pirata, e quando Wapol allunga la mano per tirarla giù lo spedisce lontano con un pugno.',
@@ -1243,6 +1255,7 @@ export const alabastaChronicles = {
       episode: 885,
       chapter: 906,
       value: {
+        event: 'old-friends-from-drum',
         title: { it: 'Un re alla Reverie', en: 'A king at the Reverie' },
         body: {
           it: 'Wapol arriva a Mary Geoise per la Reverie da re di un paese tutto suo, il Regno di Black Drum, con la regina al suo fianco. Va dritto da [[nefertari-vivi|Bibi]] per prenderla in giro. Intervengono [[dalton|Dolton]], ora re dell’isola di Drum, e [[kureha|Kureha]], che salutano Bibi come una vecchia amica. Wapol prova a rimettere Dolton al suo posto chiamandolo servo, ma Dolton si trasforma in bisonte e gli torreggia sopra: qui sono tutti e due re. Poi gli volta le spalle e parla con Bibi.',
@@ -1426,6 +1439,7 @@ export const alabastaChronicles = {
       episode: 1119,
       chapter: 1085,
       value: {
+        event: 'cobras-last-message',
         title: {
           it: 'L’ultimo messaggio di Cobra',
           en: 'Cobra’s last message',

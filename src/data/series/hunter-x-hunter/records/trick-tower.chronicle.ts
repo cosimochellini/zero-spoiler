@@ -20,6 +20,7 @@ export const trickTowerChronicles = {
       episode: 8,
       chapter: 17,
       value: {
+        event: 'the-fifth-in-the-group',
         title: { it: 'La resa di Tonpa', en: 'Tonpa gives up' },
         body: {
           it: 'Bendot è il primo dei cinque prigionieri a sfidare il gruppo di [[gon-freecss|Gon]]. Deve scontare centonovantanove anni per rapina e omicidio. [[tonpa|Tonpa]] si offre di affrontarlo e la sfida è un combattimento, ma si arrende subito. Poi dichiara di non voler diventare Hunter: gli interessa solo mettere nei guai gli altri aspiranti. [[leorio-paradinight|Leorio]] si infuria con lui.',
@@ -68,6 +69,7 @@ export const trickTowerChronicles = {
       episode: 10,
       chapter: 20,
       value: {
+        event: 'the-bet-on-majtani',
         title: { it: 'Svenuto per finta', en: 'Out cold, supposedly' },
         body: {
           it: 'Il suo incontro con [[kurapika|Kurapika]] non è chiuso: [[leroute|Leroute]] sostiene che Majtani è solo svenuto e che non si è arreso. Sta fingendo, perché un biglietto gli ha detto di restare a terra. Quando [[leorio-paradinight|Leorio]] lo trascina fino al bordo della piattaforma e minaccia di buttarlo di sotto, cede. Comincia a cadere, Leorio lo riprende e Majtani dichiara che accetta la sconfitta: in prigione sta più al sicuro.',
@@ -81,6 +83,7 @@ export const trickTowerChronicles = {
       episode: 10,
       chapter: 20,
       value: {
+        event: 'the-bet-on-majtani',
         title: { it: 'Scommettere il tempo', en: 'Wagering time' },
         body: {
           it: 'Leroute si oppone alla richiesta di [[leorio-paradinight|Leorio]] di portare via [[majtani|Majtani]]: era un incontro all’ultimo sangue, e Majtani è ancora vivo. Lei propone a Leorio di scommettere le ore a disposizione del gruppo. Il direttore [[lippo|Rippo]] ricorda che deve scontare centododici anni per traffico di animali rari e gioco d’azzardo illegale. Leorio punta dieci ore sul fatto che Majtani sia vivo, gli sente il polso e vince. Poi scommette sul fatto che Majtani sia davvero svenuto. Leroute punta venti ore che lo sia, poi, quando Leorio minaccia di spingerlo giù dalla piattaforma, quaranta che sia sveglio. Majtani smette di fingere. Leorio, studente di medicina, lo aveva capito dai suoi occhi, ma ora Leroute ha ottanta ore contro le sue venti. Con la resa di Majtani la squadra ottiene la seconda vittoria e ora conduce per due a uno.',
@@ -105,6 +108,7 @@ export const trickTowerChronicles = {
       episode: 11,
       chapter: 21,
       value: {
+        event: 'johnesss-heart',
         title: { it: 'L’ultimo incontro', en: 'The last match' },
         body: {
           it: 'Quando [[lippo|Rippo]] gli toglie le manette, gli altri prigionieri arretrano. Johnes si scopre il viso e [[leorio-paradinight|Leorio]] lo riconosce e invita [[killua|Killua]] a lasciar perdere. Killua sale lo stesso sulla piattaforma. Johnes dice di non curarsi dell’esame e di voler solo uccidere. Killua risponde che chi perde muore e gli strappa il cuore prima che si muova. Johnes lo supplica di restituirglielo e in pochi secondi muore. Il punteggio è tre a due.',

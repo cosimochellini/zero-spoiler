@@ -174,6 +174,7 @@ The verifiers found these in PR after PR. In a text or record with a `source`, o
 - **A relationship card carried past its truth.** A snapshot is the whole page, so each card stays until the owner's next snapshot in that medium, and longer when that one repeats it. `npm run --silent archive:cards -- --series <slug> <owner id>...` prints every card with its counts and the snapshots it is carried into: read each to the last count it shows. In a Game of Thrones relationship test, a `HeldRow` (`src/test/thronesRelationships.ts`), run by `checkHeld`, pins what a card says and no longer says from a count on. Its words and counts come from the scene, never from the listing. A misspelt old text passes for ever: when the old words are on the card before the row's count, assert them one count before, as `ENDED` does in `thronesRelationships.test.ts`.
 - **A note that rests on a transcript or subtitles** (#725). Cite the source as `CONTRIBUTING.md` (Sources and rights) says; a fact only a transcript gives is cut.
 - **Two texts under one title at one gate.** Share one text, or change a title. Two sides of one scene are pinned in `SAME_SCENE_GROUPS` (`src/data/archive.test.ts`).
+- **One scene under two titles at one gate.** Give every telling the same `event` key (`Story`), when it is the same moment with the same outcome and the first one filed leaves out no event another tells. The arc and home pages then show it once. In doubt, no key.
 
 ## Game of Thrones research
 

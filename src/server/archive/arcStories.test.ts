@@ -117,6 +117,14 @@ function hagyaNamed(bookmark: Bookmark, locale: Locale): string[] {
   return [...new Set(names.map(({ name }) => name))]
 }
 
+/** The Hunter Exam's stories at a bookmark. */
+const examAt = (bookmark: Bookmark): ArcStory[] =>
+  storiesAt(HUNTER, 'hunter-exam-arc', { bookmark })
+
+/** The subjects of each Hunter Exam story Johness is in, at a bookmark. */
+const johnessAt = (bookmark: Bookmark): string[][] =>
+  subjectsOf(toldBy(examAt(bookmark), 'johness'))
+
 /** The words a story's paragraph opens on, up to its first link. */
 function openingOf(story: ArcStory | undefined): string {
   const [first] = story?.body ?? []
@@ -226,6 +234,47 @@ describe('an arc page’s stories', () => {
       bookmark: episode(315),
     })
     expect(toldBy(before, 'edward-newgate')).toStrictEqual([])
+  })
+
+  it.each([
+    ['en', 'Stronger than light', 'The beam kicked apart'],
+    ['it', 'Più forte della luce', 'Il raggio spezzato da un calcio'],
+  ] as const)(
+    'tells an event filed under two titles once, by its key (%s)',
+    (locale, shown, other) => {
+      // Episode 1141 and chapter 1107 (One Piece Wiki): on Egghead, Sanji
+      // kicks Kizaru's beam apart. Sanji's telling is the first filed.
+      const eggheadAt = (bookmark: Bookmark): ArcStory[] =>
+        storiesAt(ONE_PIECE, 'egghead', { bookmark, locale })
+      for (const bookmark of [episode(1141), chapter(1107)]) {
+        const stories = eggheadAt(bookmark)
+
+        expect(subjectsOf(titled(stories, shown))).toStrictEqual([
+          ['sanji', 'borsalino'],
+        ])
+        expect(titled(stories, other)).toStrictEqual([])
+        // The key can say what a scene is about, so it is never sent.
+        expect(JSON.stringify(stories)).not.toContain('stronger-than-light')
+      }
+      for (const bookmark of [episode(1140), chapter(1106)]) {
+        const stories = eggheadAt(bookmark)
+
+        expect(stories).not.toStrictEqual([])
+        expect(titled(stories, shown)).toStrictEqual([])
+        expect(titled(stories, other)).toStrictEqual([])
+      }
+    },
+  )
+
+  it('keeps a keyed event and its new face covered until its gate', () => {
+    // Episode 11 and chapter 21 (Hunter x Hunter Wiki, Johness): Killua takes
+    // his heart. Killua's telling is shown; Johness first appears there.
+    for (const before of [examAt(episode(10)), examAt(chapter(20))]) {
+      expect(before).not.toStrictEqual([])
+      expect(JSON.stringify(before)).not.toMatch(/johness/iu)
+    }
+    expect(johnessAt(episode(11))).toStrictEqual([['killua', 'johness']])
+    expect(johnessAt(chapter(21))).toStrictEqual([['killua', 'johness']])
   })
 
   it('tells the stories in story order, the first few whole', () => {

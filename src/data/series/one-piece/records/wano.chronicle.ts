@@ -11,6 +11,7 @@ const TOBIROPPO_ARRIVE = {
   episode: 982,
   chapter: 980,
   value: {
+    event: 'the-six-arrive',
     title: { it: 'Arrivano i sei', en: 'The six arrive' },
     body: {
       it: 'A Onigashima il banchetto della Festa del Fuoco è in pieno svolgimento, e [[kaido|Kaido]] vuole sapere dove sia finito suo figlio. Al suo posto sono arrivati i Tobiroppo. [[queen|Queen]] chiama a gran voce uno dopo l’altro tutti i gradi della ciurma, ma quando tocca ai Tobiroppo nessuno risponde, e lui passa oltre. I sei guardano da un posto tutto loro: X Drake, Sasaki, Page One, Ulti, [[whos-who|Who’s Who]] e Black Maria. Parlano del caratteraccio di Ulti, e si chiedono perché siano stati convocati tutti e sei.',
@@ -488,6 +489,7 @@ export const wanoChronicles = {
       episode: 905,
       chapter: 917,
       value: {
+        event: 'in-the-lions-jaws',
         title: { it: 'Un colpo solo', en: 'One blow' },
         body: {
           it: '[[urashima|Urashima]], scagliato fuori da un ring di sumo, ha distrutto la casa di Holdem, e Holdem compare su un tetto con [[tama|O-Tama]] tra le fauci del suo leone. Scambia [[monkey-d-luffy|Rufy]] e i suoi amici per ladri al servizio di un certo Shutenmaru. [[kiku|Kiku]] avverte che attaccarlo farà piombare [[jack|Jack]] sulla città. Quando arriva [[speed|Speed]] con il cibo, Rufy strappa la bambina dalla bocca del leone. Holdem mette mano alla spada e fa sputare fuoco al leone, ma un solo Red Hawk lo mette al tappeto.',
@@ -536,6 +538,7 @@ export const wanoChronicles = {
       episode: 914,
       chapter: 923,
       value: {
+        event: 'kaidos-blow',
         title: { it: 'Sulla via di casa', en: 'On the way home' },
         body: {
           it: 'Speed lascia Okobore per riportare a casa [[tama|O-Tama]], che ora considera la sua padrona, ma per strada le avvista [[kaido|Kaido]] e le colpisce tutte e due. Più tardi [[monkey-d-luffy|Rufy]] trova Speed gravemente ferita e le chiede di O-Tama, e lei gli racconta che cosa è successo: stava riportando a casa la bambina quando Kaido le ha attaccate.',
@@ -664,6 +667,7 @@ export const wanoChronicles = {
       episode: 949,
       chapter: 949,
       value: {
+        event: 'udon-falls',
         title: {
           it: 'Un proiettile carico di virus',
           en: 'A shell full of virus',
@@ -727,6 +731,7 @@ export const wanoChronicles = {
       episode: 928,
       chapter: 933,
       value: {
+        event: 'a-skeleton-in-the-castle',
         title: {
           it: 'Uno scheletro al castello',
           en: 'A skeleton in the castle',
@@ -741,6 +746,7 @@ export const wanoChronicles = {
       episode: 943,
       chapter: 945,
       value: {
+        event: 'her-scream',
         title: { it: 'Il suo grido', en: 'Her scream' },
         body: {
           it: 'Dopo l’esecuzione di [[shimotsuki-yasuie|Yasuie]] i Cappello di Paglia combattono contro gli uomini di [[kurozumi-orochi|Orochi]], e nella lotta entrano anche i Guardiani del cortile. Raijin e [[fujin|Fujin]] si avventano su [[kozuki-hiyori|Hiyori]], e il grido di lei si sente in mezzo allo scontro. [[roronoa-zoro|Zoro]] la raggiunge per primo: allontana Raijin e la porta al sicuro.',
@@ -754,6 +760,7 @@ export const wanoChronicles = {
       episode: 928,
       chapter: 933,
       value: {
+        event: 'a-skeleton-in-the-castle',
         title: { it: 'Paura di un fantasma', en: 'Afraid of a ghost' },
         body: {
           it: 'Fujin è tra i ninja che hanno attaccato la geisha in una stanza del castello di [[kurozumi-orochi|Orochi]] e l’hanno vista dissolversi: era solo un doppio di [[nico-robin|Robin]]. Mentre cercano quella vera, lui e [[raijin|Raijin]] si imbattono in uno scheletro fluttuante, l’anima di [[brook|Brook]], e lo scambiano per un fantasma. La loro fuga fa scappare anche gli altri ninja.',
@@ -765,6 +772,7 @@ export const wanoChronicles = {
       episode: 943,
       chapter: 945,
       value: {
+        event: 'her-scream',
         title: { it: 'In due su Hiyori', en: 'Two after Hiyori' },
         body: {
           it: 'I Guardiani del cortile arrivano nello scontro scoppiato dopo l’esecuzione di [[shimotsuki-yasuie|Yasuie]] e, grazie a [[basil-hawkins|Hawkins]], riconoscono i Pirati di Cappello di Paglia. Fujin e [[raijin|Raijin]] attaccano [[kozuki-hiyori|Hiyori]], che grida. Prima che i due possano fare altro, [[roronoa-zoro|Zoro]] la raggiunge e la porta al sicuro.',
@@ -882,6 +890,7 @@ export const wanoChronicles = {
       episode: 960,
       chapter: 960,
       value: {
+        event: 'the-terror-of-the-capital',
         title: { it: 'La pentola del bottegaio', en: 'The shopkeeper’s pot' },
         body: {
           it: 'Denjiro, un ragazzo della Capitale fiorita che si arrangia rubacchiando, imbroglia un bottegaio su una pentola. [[kinemon|Kin’emon]] ha messo le mani su un cucciolo di cinghiale bianco e l’ha portato nella capitale per ricavarne dei soldi. Il genitore del cucciolo, un gigante chiamato il dio della montagna, arriva in città a cercarlo e travolge le strade. Poi si fa avanti [[kozuki-oden|Kozuki Oden]] e chiede a Kin’emon di dargli il cinghialino.',
@@ -1106,6 +1115,7 @@ export const wanoChronicles = {
       episode: 982,
       chapter: 980,
       value: {
+        event: 'the-six-arrive',
         title: {
           it: 'I sei che non hanno risposto',
           en: 'Six who did not answer',
@@ -1155,6 +1165,7 @@ export const wanoChronicles = {
       episode: 905,
       chapter: 917,
       value: {
+        event: 'in-the-lions-jaws',
         title: { it: 'Nelle fauci del leone', en: 'In the lion’s jaws' },
         body: {
           it: 'A Bakura [[monkey-d-luffy|Rufy]] scaraventa [[urashima|Urashima]] fuori dal ring, dritto contro la casa di [[holdem|Holdem]]. Holdem sale su un tetto con O-Tama stretta tra le fauci del leone che ha sulla pancia. Crede che Rufy, [[roronoa-zoro|Zoro]] e [[kiku|Kiku]] lavorino per un ladro di nome Shutenmaru, e se qualcuno si muove il leone la stritolerà. Poi Rufy balza in alto, colpisce il leone sul muso e ha già O-Tama tra le braccia prima che possa morderla. Vede la sua guancia ferita, lì dove Holdem ha cercato di strapparle il cibo, e lo colpisce con un Red Hawk.',
@@ -1180,6 +1191,7 @@ export const wanoChronicles = {
       episode: 914,
       chapter: 923,
       value: {
+        event: 'kaidos-blow',
         title: { it: 'Il colpo di Kaido', en: 'Kaido’s blow' },
         body: {
           it: '[[speed|Speed]] stava riportando O-Tama a casa quando [[kaido|Kaido]] le ha trovate, e le ha colpite entrambe. [[monkey-d-luffy|Rufy]] trova Speed gravemente ferita, sente che cosa è successo e teme per la vita di O-Tama. Allora si scaglia contro Kaido e lo tempesta di pugni giganti.',
@@ -1328,6 +1340,7 @@ export const wanoChronicles = {
       episode: 960,
       chapter: 960,
       value: {
+        event: 'the-terror-of-the-capital',
         title: {
           it: 'Il flagello della capitale',
           en: 'The terror of the capital',

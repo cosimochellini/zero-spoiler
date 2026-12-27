@@ -846,14 +846,17 @@ appearance (owner, 2026-12-13, #2043). The banner then says how far the bands
 open (`visitor.arc`). Under the bands come the chronicle stories told in the arc
 (#1999): every story the reader has reached whose gate lies in the stretch, in
 the reader's unit, in story order. Stories several chronicles file at the same
-gate under the same English title are one event, sent once with every character
-whose chronicle tells it, so stories that share such a key must be one scene:
-one shared text, or a group pinned in `SAME_SCENE_GROUPS` in
-`src/data/archive.test.ts` (#2136). The home page gathers its stories, and ranks
-its cast, by the same rule (`eventsOf`, #2244, #2245). Markers resolve as on a
-character's chronicle. The first five come with the page and the rest through
-`loadArcStories` on the reader's click. A covered story is in no list and no
-count, as on a character's page, so the fog block counts the bands alone.
+gate under the same `event` key (#2046), or without one the same English title,
+are one event, sent once with every character whose chronicle tells it: the
+first story filed is the one shown, and the subjects stand in the order filed.
+So stories that share a title and gate must be one scene, with one shared text
+or a group pinned in `SAME_SCENE_GROUPS` in `src/data/archive.test.ts` (#2136),
+and stories that share a key must be one scene at one gate. The key never leaves
+the server. The home page gathers its stories, and ranks its cast, by the same
+rule (`eventsOf`, #2244, #2245). Markers resolve as on a character's chronicle.
+The first five come with the page and the rest through `loadArcStories` on the
+reader's click. A covered story is in no list and no count, as on a character's
+page, so the fog block counts the bands alone.
 
 Factions (#2005) are records of kind `faction`, whose id is the group's: the one
 its members' affiliation entries tag (`Affiliation.factions`) and its body of

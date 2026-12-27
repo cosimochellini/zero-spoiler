@@ -210,6 +210,7 @@ const KAIDO_FALLS: Dated<Story> = {
   episode: 739,
   chapter: 795,
   value: {
+    event: 'a-man-falls-from-the-sky',
     title: { it: 'Un uomo cade dal cielo', en: 'A man falls from the sky' },
     body: {
       it: 'A tavola nel loro nascondiglio, Kidd, Killer, Apoo e Hawkins parlano della notizia della caduta di [[donquixote-doflamingo|Do Flamingo]]. Kidd pensa che [[monkey-d-luffy|Rufy]] e [[trafalgar-law|Law]] puntino a [[kaido|Kaido]], e Killer ne è contento: l’obiettivo della loro alleanza è [[shanks|Shanks]]. Intanto, su un’isola del cielo, Urouge si sta riprendendo dalle ferite quando arriva un uomo gigantesco in cerca di un posto dove morire. Urouge non lo ferma e prega mentre l’uomo si getta nel vuoto. Più in basso l’impatto scuote la base dell’alleanza, apre nel terreno una fossa a forma di uomo e affonda una nave di Kidd. Dalla fossa si alza Kaido, uno dei Quattro Imperatori, che si lamenta del mal di testa e grida a Do Flamingo di sbrigarsi: vuole cominciare una grande guerra.',
@@ -256,6 +257,7 @@ export const dressrosaChronicles = {
     {
       episode: 739,
       value: {
+        event: 'a-man-falls-from-the-sky',
         title: { it: 'Ogni arma ha fallito', en: 'Every weapon failed' },
         body: {
           it: 'Si getta da un’isola del cielo senza nave e senza altro scopo che vedere se la caduta lo ucciderà; [[urouge|Urouge]] lo guarda superare il bordo e si mette a pregare. Diecimila metri più in basso sfonda il covo della ciurma di [[eustass-kid|Kidd]] e rovescia una delle loro navi, poi esce dal cratere lamentandosi soltanto del mal di testa. Sconfitto sette volte, catturato diciotto, condannato a morte quaranta: ogni arma ha fallito. È Kaido, uno dei quattro Imperatori, e vuole che [[donquixote-doflamingo|Do Flamingo]] si sbrighi a procurargli una guerra.',
@@ -388,6 +390,7 @@ export const dressrosaChronicles = {
     {
       episode: 592,
       value: {
+        event: 'taken-in-frankys-body',
         title: {
           it: 'Nessuno li ha mai visti in faccia',
           en: 'Nobody has seen their faces',
@@ -402,6 +405,7 @@ export const dressrosaChronicles = {
       episode: 593,
       chapter: 667,
       value: {
+        event: 'law-in-the-way',
         title: {
           it: 'Punte di ghiaccio e una vetta che crolla',
           en: 'Ice spikes and a falling peak',
@@ -566,6 +570,7 @@ export const dressrosaChronicles = {
       episode: 633,
       chapter: 704,
       value: {
+        event: 'a-quarrel-over-bribes',
         title: { it: 'Una lite sulle mazzette', en: 'A quarrel over bribes' },
         body: {
           it: 'Nella sala d’attesa del colosseo Kelly Funk se la prende con [[dagama|Dagama]], un gladiatore del Regno di Prodence: la smetta di accordarsi con i più forti del suo blocco, gli intima, e lo accusa di farsi strada a forza di mazzette. Il fratello minore [[bobby-funk|Bobby]] aggiunge che un combattimento è una faccenda personale. Dagama non si scompone. Anche loro due, ribatte, devono essere lì per ordine del proprio paese, perché avere il Frutto Foco Foco darebbe a una nazione un gran peso nella diplomazia e in guerra, e stanno tramando come tutti gli altri nella sala. Poi chiede se i due fratelli abbiano pagato qualcuno per finire nello stesso blocco. È solo una coincidenza, risponde Bobby.',
@@ -577,6 +582,7 @@ export const dressrosaChronicles = {
       episode: 645,
       chapter: 715,
       value: {
+        event: 'nobody-calls-him-short',
         title: {
           it: 'Nessuno gli dia del basso',
           en: 'Nobody calls him short',
@@ -591,6 +597,7 @@ export const dressrosaChronicles = {
       episode: 646,
       chapter: 716,
       value: {
+        event: 'a-jacket-that-fights',
         title: { it: 'Una giacca che combatte', en: 'A jacket that fights' },
         body: {
           it: 'I combattenti volano fuori dal ring sotto una raffica di pugni, e a tirarli è un Kelly molto più grosso e più forte. Uno degli sconfitti ha visto che cosa è successo: Kelly è diventato una giacca e [[bobby-funk|Bobby]] se l’è messa addosso. Kelly lo spiega di persona. Ha mangiato il Frutto Giacca Giacca, che gli permette di farsi indossare e di prendere il controllo di chi lo indossa, e il corpo robusto di Bobby, sprecato per un uomo senza grinta, diventa suo per combattere. Allora [[sai|Sai]] si fa avanti per vendicare [[boo|Boo]], il suo sottoposto. Kelly lo deride e scatena un’altra raffica; Sai supera tutti i pugni e lo mette fuori combattimento con un solo calcio del Pugno degli Otto Impatti.',
@@ -602,6 +609,7 @@ export const dressrosaChronicles = {
       episode: 689,
       chapter: 752,
       value: {
+        event: 'the-shortcut-that-was-not',
         title: {
           it: 'La scorciatoia che non c’era',
           en: 'The shortcut that was not',
@@ -618,6 +626,7 @@ export const dressrosaChronicles = {
       episode: 633,
       chapter: 704,
       value: {
+        event: 'a-quarrel-over-bribes',
         title: { it: 'È una coincidenza', en: 'It’s a coincidence' },
         body: {
           it: 'Bobby Funk e il fratello maggiore [[kelly-funk|Kelly]], due assassini, aspettano nella sala d’attesa del colosseo di battersi per il Frutto Foco Foco. Quando Kelly accusa [[dagama|Dagama]] di tramare con altri combattenti e di corromperli, Bobby ci mette del suo: un combattimento è una faccenda personale. Dagama risponde che anche i due fratelli devono essere lì per ordine del proprio paese, e che stanno tramando come tutti gli altri. Poi chiede se abbiano pagato qualcuno per finire nello stesso blocco. È solo una coincidenza, dice Bobby.',
@@ -628,6 +637,7 @@ export const dressrosaChronicles = {
     {
       episode: 645,
       value: {
+        event: 'nobody-calls-him-short',
         title: {
           it: 'La schiena che spezza un’ascia',
           en: 'The back that breaks an axe',
@@ -642,6 +652,7 @@ export const dressrosaChronicles = {
       episode: 646,
       chapter: 716,
       value: {
+        event: 'a-jacket-that-fights',
         title: { it: 'Indossare il fratello', en: 'Wearing his brother' },
         body: {
           it: 'Sul ring sembra essere rimasto solo un [[kelly-funk|Kelly]] molto più grosso e più forte, che scaraventa fuori i combattenti. Uno degli sconfitti ha visto dove è finito Bobby: Kelly è diventato una giacca e Bobby se l’è messa addosso. Kelly spiega di aver mangiato il Frutto Giacca Giacca. Bobby è nato con un corpo robusto ma non ha nessuna voglia di battersi, così, quando lo indossa, è Kelly a prendere il controllo e a combattere con quel corpo. Insieme i fratelli Funk lottano come un uomo solo, finché [[sai|Sai]] non li abbatte tutti e due con un solo calcio.',
@@ -655,6 +666,7 @@ export const dressrosaChronicles = {
       episode: 633,
       chapter: 706,
       value: {
+        event: 'plots-in-the-waiting-room',
         title: {
           it: 'Trame nella sala d’attesa',
           en: 'Plots in the waiting room',
@@ -759,6 +771,7 @@ export const dressrosaChronicles = {
       episode: 633,
       chapter: 706,
       value: {
+        event: 'plots-in-the-waiting-room',
         title: { it: 'Ex cacciatori di taglie', en: 'Former bounty hunters' },
         body: {
           it: 'Nella sala d’attesa del colosseo [[dagama|Dagama]] sta litigando con [[kelly-funk|Kelly]] e [[bobby-funk|Bobby Funk]] su chi stia tramando per il Frutto Foco Foco, e per dimostrare che lo fanno tutti indica i nomi famigerati presenti. Ci sono [[suleiman|Suleiman]] il tagliatore di teste, e Abdullah con il suo compagno [[jeet|Jeet]]: ex cacciatori di taglie, dice Dagama, che hanno fatto saltare in aria un’istituzione governativa. Ci sono anche [[bellamy|Bellamy]] e Bartolomeo. Gente così, sostiene Dagama, ha di sicuro un piano.',
@@ -770,6 +783,7 @@ export const dressrosaChronicles = {
       episode: 637,
       chapter: 708,
       value: {
+        event: 'from-the-front-and-from-behind',
         title: {
           it: 'Di fronte e alle spalle',
           en: 'From the front and from behind',
@@ -784,6 +798,7 @@ export const dressrosaChronicles = {
       episode: 689,
       chapter: 752,
       value: {
+        event: 'the-shortcut-that-was-not',
         title: { it: 'Fuori dal pozzo', en: 'Out of the well' },
         body: {
           it: 'Abdullah e [[jeet|Jeet]] cadono da [[ucy|Ucy]] all’imbocco della scorciatoia che [[kelly-funk|Kelly Funk]] indica a [[monkey-d-luffy|Rufy]]. Il tunnel è un pozzo senza uscita; quando dentro compare [[donquixote-doflamingo|Do Flamingo]] e spara al toro, i due lo colpiscono alle spalle con lama e punta, e lui si rivela fatto di fili. Tirano fuori dall’acqua Rufy, [[trafalgar-law|Law]] e il toro, e spiegano che Kelly li ha traditi e che poi un Do Flamingo di fili lo ha abbattuto. Abdullah riferisce anche che i combattenti del colosseo hanno già raggiunto il secondo livello.',
@@ -808,6 +823,7 @@ export const dressrosaChronicles = {
       episode: 633,
       chapter: 706,
       value: {
+        event: 'plots-in-the-waiting-room',
         title: { it: 'Nominati in un fiato', en: 'Named in one breath' },
         body: {
           it: 'Accusato da [[kelly-funk|Kelly]] e [[bobby-funk|Bobby Funk]] di comprarsi gli alleati, [[dagama|Dagama]] ribatte che nella sala d’attesa del colosseo tutti vogliono il Frutto Foco Foco e tutti stanno tramando qualcosa, e passa in rassegna i nomi famigerati presenti. C’è [[suleiman|Suleiman]] il tagliatore di teste, criminale di guerra della battaglia navale di Dias. Ci sono Jeet e il suo compagno [[abdullah|Abdullah]], ex cacciatori di taglie che hanno fatto saltare in aria un’istituzione governativa. E ci sono [[bellamy|Bellamy]] e Bartolomeo. Gente così, sostiene Dagama, ha di sicuro un piano.',
@@ -819,6 +835,7 @@ export const dressrosaChronicles = {
       episode: 637,
       chapter: 708,
       value: {
+        event: 'from-the-front-and-from-behind',
         title: { it: 'Quei due giocano sporco', en: 'Those two play dirty' },
         body: {
           it: 'Nella battaglia reale del blocco B [[abdullah|Abdullah]] tiene impegnati gli avversari di fronte, e Jeet li colpisce alle spalle. Una delle vittime protesta che così è barare, ma i due continuano e con gli stessi trucchi sporchi eliminano perfino [[tank-lepanto|Tank Lepanto]], comandante dell’Esercito di autodifesa di Dressrosa. Il pubblico dice che quei due giocano sempre sporco. Poi compare [[bellamy|Bellamy]], che li mette al tappeto tutti e due, e il pubblico grida alla sua crudeltà.',
@@ -841,6 +858,7 @@ export const dressrosaChronicles = {
       episode: 689,
       chapter: 752,
       value: {
+        event: 'the-shortcut-that-was-not',
         title: {
           it: 'Il Do Flamingo di fili',
           en: 'The Doflamingo made of string',
@@ -870,6 +888,7 @@ export const dressrosaChronicles = {
       episode: 645,
       chapter: 715,
       value: {
+        event: 'nobody-calls-him-short',
         title: { it: 'Secoli di storia', en: 'Centuries of history' },
         body: {
           it: 'Nel blocco C il cronista esalta il Naviglio degli Otto Tesori e i suoi secoli di esperienza nelle arti marziali. Boo scaraventa via [[kelly-funk|Kelly Funk]] con un solo pugno, e gli dà del tappo. Poi se la prende con il fratello minore dell’assassino, che gli volta le spalle e dice di non aver mai fatto a botte, e Boo gli cala addosso un’ascia rinforzata con l’Haki dell’Armatura. L’ascia si spezza. Mentre Boo si chiede quanto sia duro quel corpo, quello che sembra un Kelly molto più grosso gli si rivolta contro e lo tempesta di pugni finché non perde i sensi.',
@@ -1590,6 +1609,7 @@ export const dressrosaChronicles = {
       episode: 717,
       chapter: 777,
       value: {
+        event: 'scarletts-grave',
         title: { it: 'La tomba di Scarlet', en: 'Scarlett’s grave' },
         body: {
           it: 'Sul campo di fiori Diamante e [[kyros|Kyros]] continuano a battersi sotto una pioggia di sfere d’acciaio chiodate. Diamante si vanta di come ha ucciso [[scarlett|Scarlet]] e promette a Kyros la stessa fine. Kyros non cede. Con un colpo solo lo abbatte, e Diamante cade all’indietro sulla croce della tomba di Scarlet e resta a terra. Mentre [[rebecca|Rebecca]] corre dal padre, la notizia arriva in città, e la gente di Dressrosa esulta.',
@@ -1918,6 +1938,7 @@ export const dressrosaChronicles = {
       episode: 732,
       chapter: 789,
       value: {
+        event: 'made-to-strike',
         title: { it: 'Costretta a colpire', en: 'Made to strike' },
         body: {
           it: 'Rebecca corre a cercare [[donquixote-doflamingo|Do Flamingo]], perché finché lui resta in piedi la gabbia non si fermerà. Lo trova già davanti a sua zia [[violet|Viola]]. Do Flamingo immobilizza Viola con i fili, prende il controllo del corpo di Rebecca e la fa avanzare verso la zia con la spada alzata. Rebecca piange, impotente, e colpisce, e la lama si spezza sulla fronte di [[monkey-d-luffy|Rufy]]: [[trafalgar-law|Law]] lo ha scambiato di posto con Viola.',
@@ -1997,6 +2018,7 @@ export const dressrosaChronicles = {
       episode: 717,
       chapter: 777,
       value: {
+        event: 'scarletts-grave',
         title: { it: 'Mani pulite', en: 'Clean hands' },
         body: {
           it: 'Sul campo di fiori [[diamante|Diamante]] fa piovere su Kyros sfere di ferro chiodate e gli spara nell’unica gamba con la pistola che ha ucciso [[scarlett|Scarlet]]. Quando [[rebecca|Rebecca]] fa per affrontarlo, Kyros si rialza sotto la pioggia di ferro e le dice di lasciare la spada: non permetterà che si sporchi le mani di sangue. Diamante non ha mai conosciuto il vero dolore, gli dice, e lui porta sulle spalle la rabbia di un intero paese. Con il Trueno Bastardo spezza la spada di Diamante e lo abbatte. Poi si siede davanti alla tomba di Scarlet, e Rebecca corre da lui.',
@@ -2099,6 +2121,7 @@ export const dressrosaChronicles = {
       episode: 697,
       chapter: 758,
       value: {
+        event: 'a-shot-into-the-palace',
         title: { it: 'Gli occhi di Usop', en: 'Usopp’s eyes' },
         body: {
           it: 'Sul vecchio altopiano del palazzo [[usopp|Usop]] vuole colpire [[sugar|Sugar]] dall’altra parte della città prima che trasformi [[monkey-d-luffy|Rufy]] e [[trafalgar-law|Law]] in giocattoli. Viola gli presta la sua vista e gli guida la mira verso il palazzo, mentre suo padre e gli altri trattengono la folla che sale sull’altopiano. Il colpo va a segno, e Sugar sviene di nuovo. Viola si congratula con Usop, legato e pestato, e gli dice che Rufy e Law hanno raggiunto Do Flamingo.',
@@ -2121,6 +2144,7 @@ export const dressrosaChronicles = {
       episode: 732,
       chapter: 789,
       value: {
+        event: 'made-to-strike',
         title: { it: 'Chiudi gli occhi', en: 'Close your eyes' },
         body: {
           it: 'Appesa ai fili di [[donquixote-doflamingo|Do Flamingo]], Viola guarda sua nipote, [[rebecca|Rebecca]], avanzare verso di lei con la spada alzata, costretta dai fili. Le dice di chiudere gli occhi e di pensare che sia un brutto sogno. Il colpo non la raggiunge mai. [[trafalgar-law|Law]] la scambia di posto con [[monkey-d-luffy|Rufy]], e Viola si ritrova libera mentre Rufy prende la lama sulla fronte.',
@@ -2192,6 +2216,7 @@ export const dressrosaChronicles = {
       episode: 719,
       chapter: 778,
       value: {
+        event: 'the-stone-giant',
         title: { it: 'Nessun ritorno al trono', en: 'No return to the throne' },
         body: {
           it: 'Quando il gigante di pietra di [[pica|Pica]] avanza verso il vecchio altopiano del palazzo, Riku manda via i cittadini e resta. Pica lo deride: non è degno di essere re. Riku ammette di non aver saputo proteggere il suo paese e dice che non ha alcuna intenzione di tornare sul trono: un paese la cui storia è piena di massacri non può avere un futuro. Prima che Pica possa colpire, [[roronoa-zoro|Zoro]] taglia il gigante in pezzi, e il pugno di [[elizabello-ii|Elizabello II]] frantuma le macerie che stanno per cadere sull’altopiano.',
@@ -2495,6 +2520,7 @@ export const dressrosaChronicles = {
       episode: 682,
       chapter: 747,
       value: {
+        event: 'playing-god',
         title: { it: 'Fare la parte di Dio', en: 'Playing God' },
         body: {
           it: 'Quando i fili di [[donquixote-doflamingo|Do Flamingo]] costringono marine e cittadini ad attaccarsi a vicenda, Fujitora blocca a terra con il suo potere i marine controllati. Ordina a [[bastille|Bastille]] di non dare la caccia a Do Flamingo ma di impedire che la gente si faccia del male: gli obiettivi restano i Pirati di Cappello di Paglia e [[trafalgar-law|Law]]. Quando [[maynard|Maynard]] esce dal colosseo e chiede perché non arrestano Do Flamingo adesso, Fujitora gli chiede se in tutto questo tempo abbia ascoltato le grida di rabbia della gente, e se il Governo Mondiale si creda Dio.',
@@ -2557,6 +2583,7 @@ export const dressrosaChronicles = {
       episode: 647,
       chapter: 717,
       value: {
+        event: 'no-answer',
         title: { it: 'Nessuna risposta', en: 'No answer' },
         body: {
           it: 'Sotto copertura come combattente, Maynard ha passato il blocco A ad annotare i nomi famosi e a riferirli ai colleghi fuori dal colosseo. Poco prima del blocco B, però, [[bartolomeo|Bartolomeo]] lo ha messo fuori combattimento. Ora, fuori, [[bastille|Bastille]] e i suoi marine aspettano che escano gli sconfitti, e non esce nessuno. Provano a contattare Maynard, che è entrato di sua iniziativa. Non risponde.',
@@ -2568,6 +2595,7 @@ export const dressrosaChronicles = {
       episode: 682,
       chapter: 747,
       value: {
+        event: 'playing-god',
         title: { it: 'Il rapporto di Maynard', en: 'Maynard’s report' },
         body: {
           it: 'Quando la gabbia di fili si chiude su Dressrosa, Maynard esce finalmente dal colosseo e fa rapporto ai colleghi. [[bastille|Bastille]] lo rimprovera per aver agito da solo. Maynard spiega che cosa ha scoperto là dentro: i legami di [[donquixote-doflamingo|Do Flamingo]] con la malavita. Questo è il momento di arrestarlo, dice a [[issho|Fujitora]]. Fujitora gli chiede se il Governo Mondiale si creda Dio, e gli dice di continuare a eseguire i suoi ordini.',
@@ -2614,6 +2642,7 @@ export const dressrosaChronicles = {
       episode: 647,
       chapter: 717,
       value: {
+        event: 'no-answer',
         title: { it: 'Non esce nessuno', en: 'Nobody comes out' },
         body: {
           it: 'Bastille aspetta fuori dal Colosseo Corrida con una folla di marine, pronto ad arrestare i criminali man mano che escono. Ma centinaia di combattenti hanno perso nei blocchi A e B, e non ne è uscito nemmeno uno. Quando viene a sapere che il viceammiraglio [[maynard|Maynard]] è entrato sotto copertura come combattente di sua iniziativa e non risponde, Bastille lo critica per aver agito da solo e conclude che dentro sta succedendo qualcosa di strano.',

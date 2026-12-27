@@ -68,6 +68,7 @@ export const fishManIslandChronicles = {
       episode: 557,
       chapter: 636,
       value: {
+        event: 'brothers-at-the-north-pole',
         title: {
           it: 'I fratelli al Polo Nord',
           en: 'Brothers at the North Pole',
@@ -175,6 +176,7 @@ export const fishManIslandChronicles = {
       episode: 553,
       chapter: 633,
       value: {
+        event: 'who-killed-the-queen',
         title: { it: 'L’unico testimone', en: 'The only witness' },
         body: {
           it: '[[hody-jones|Hody Jones]] si vanta davanti alla famiglia reale di essere stato lui a uccidere la regina, [[otohime|Otohime]], e [[shirahoshi|Shirahoshi]] risponde che lo ha sempre saputo: Megalo, che un tempo apparteneva all’Armata di Nettuno, quel giorno aveva visto tutto, e più tardi glielo aveva detto in segreto. Lei ha taciuto, e Hody la deride per questo. [[jinbe|Jinbe]] sta dalla sua parte. Poi [[monkey-d-luffy|Rufy]], rimasto nascosto dentro Megalo per tutto il tempo, esce dallo squalo e scaraventa via Hody.',
@@ -390,6 +392,7 @@ export const fishManIslandChronicles = {
       episode: 524,
       chapter: 605,
       value: {
+        event: 'those-three-again',
         title: { it: 'Rimasto solo', en: 'Left behind' },
         body: {
           it: 'In fondo al mare i Pirati di Caribou raggiungono la Thousand Sunny, con la nave trainata da un bue marino, e Caribou ordina l’abbordaggio. Passa solo lui: il bue marino, [[momoo|Momu]], riconosce [[nami|Nami]], [[sanji|Sanji]] e [[monkey-d-luffy|Rufy]] e scappa terrorizzato, trascinandosi dietro la nave e il resto della ciurma. Solo in mezzo alla ciurma di Cappello di Paglia, Caribou li supplica di non gettarlo in mare e cerca scuse per salvarsi la vita. Poi una corrente trascina la Sunny verso un kraken, e quando la ciurma di Caribou torna a salvare il suo capitano, il kraken stritola la loro nave.',
@@ -516,6 +519,7 @@ export const fishManIslandChronicles = {
       episode: 534,
       chapter: 615,
       value: {
+        event: 'marked',
         title: { it: 'Il bersaglio', en: 'Marked' },
         body: {
           it: 'Qualche ora prima, nel Quartiere degli Uomini-Pesce, Decken sta per mostrare ai pirati umani costretti a servire [[hody-jones|Hody]] che cosa sa fare la sua maledizione, quando arriva [[hatchan|Octy]] a supplicarli tutti di fermarsi. Decken dice che non prende ordini da nessuno, e sta con Hody solo perché Hody non cerca di farne un sottoposto. Tocca Octy, che diventa il suo bersaglio, e un coltello lanciato lo raggiunge. Poi scaglia in aria una raffica di frecce; Octy corre verso l’acqua, e le frecce lo inseguono fin lì e lo colpiscono alla schiena. Hody spiega il piano, e Decken lancia i pirati umani contro la torre della principessa, perché entrino a palazzo e ne aprano il portone.',
@@ -527,6 +531,7 @@ export const fishManIslandChronicles = {
       episode: 537,
       chapter: 618,
       value: {
+        event: 'not-her-type',
         title: { it: 'Non è il suo tipo', en: 'Not her type' },
         body: {
           it: 'Sopra Coral Hill, Decken trova finalmente la principessa fuori dalla sua torre e pretende una risposta: se fugge con lui e lo sposa, avrà salva la vita. [[shirahoshi|Shirahoshi]] gli chiede scusa: lui non è il suo tipo. Distrutto, Decken le dice che dovrebbe vergognarsi, dopo dieci anni di sentimenti, e che ormai la sua esistenza gli dà fastidio. Le lancia un’altra ascia con la rosa dipinta. [[monkey-d-luffy|Rufy]], ancora legato, fa crollare il corallo su cui Decken sta in piedi, poi lo pianta a testa in giù nel terreno. Decken si libera e chiama [[wadatsumi|Wadatsumi]] perché li schiacci, ma Rufy colpisce il gigante in faccia e tutti riescono a fuggire.',
@@ -585,6 +590,7 @@ export const fishManIslandChronicles = {
       episode: 569,
       chapter: 649,
       value: {
+        event: 'in-chains',
         title: { it: 'In catene', en: 'In chains' },
         body: {
           it: 'Quando i Re del Mare hanno fermato Noah, i tre principi portano Decken e [[hody-jones|Hody]], entrambi svenuti, in Piazza Gyoncorde e li legano in catene: [[fukaboshi|Fukaboshi]] annuncia che non saranno mai più liberi. Più tardi Decken viene rinchiuso nella prigione del palazzo, insieme a Hody e ai suoi ufficiali.',
@@ -609,6 +615,7 @@ export const fishManIslandChronicles = {
       episode: 534,
       chapter: 615,
       value: {
+        event: 'marked',
         title: { it: 'La nuova generazione', en: 'The next generation' },
         body: {
           it: 'Nel Quartiere degli Uomini-Pesce, [[hatchan|Octy]], un tempo ufficiale della ciurma di [[arlong|Arlong]], viene a dissuadere Hody: gli Steroidi Energetici distruggono soltanto il corpo, e [[neptune|Nettuno]] non va preso alla leggera. Hody non lo ascolta. Octy si è rammollito, dice, ed è ora che comandi la nuova generazione. Octy gli ricorda che Arlong ha perso. Hody lascia che [[vander-decken-ix|Decken]] lo prenda di mira e gli dia la caccia con un coltello e una raffica di frecce. Poi spiega ai pirati umani la loro parte: Decken li lancerà contro la torre della principessa, e chi sopravvive aprirà agli uomini-pesce il portone del palazzo.',
@@ -667,6 +674,7 @@ export const fishManIslandChronicles = {
       episode: 553,
       chapter: 633,
       value: {
+        event: 'who-killed-the-queen',
         title: { it: 'Chi ha ucciso la regina', en: 'Who killed the queen' },
         body: {
           it: 'Con i principi, [[jinbe|Jinbe]] e [[shirahoshi|Shirahoshi]] in catene e un esercito di centomila tra pirati e schiavi alle spalle, Hody sente [[shyarly|Shirley]] predire che non sarà lui a distruggere l’isola, ma [[monkey-d-luffy|Rufy]]. La colpisce con un colpo d’acqua. Poi dice alla folla la verità: è stato lui a uccidere [[otohime|Otohime]]. Ha pagato un pirata umano perché desse fuoco alle firme, ha sparato alla regina nella confusione, poi ha ucciso il pirata e ha dato la colpa a lui. Quando [[neptune|Nettuno]] si infuria, Hody ferisce anche lui. Shirahoshi risponde che lo sapeva da sempre: [[megalo|Megalo]] ha visto tutto. Hody chiama stupidità la sua gentilezza. Mentre i cittadini invocano Rufy e Hody si prepara a decapitare Nettuno, Rufy salta fuori dalla bocca di Megalo e lo spedisce dall’altra parte della piazza con un calcio.',
@@ -722,6 +730,7 @@ export const fishManIslandChronicles = {
       episode: 569,
       chapter: 649,
       value: {
+        event: 'in-chains',
         title: { it: 'La prigione del palazzo', en: 'The palace prison' },
         body: {
           it: 'Quando i Re del Mare hanno fermato Noah, i tre principi portano Hody e [[vander-decken-ix|Decken]], entrambi svenuti, in Piazza Gyoncorde e li legano in catene: [[fukaboshi|Fukaboshi]] annuncia che non saranno mai più liberi. Più tardi Hody giace in una cella della prigione del palazzo con i suoi ufficiali e con Decken, ancora privo di sensi.',
@@ -845,6 +854,7 @@ export const fishManIslandChronicles = {
       episode: 878,
       chapter: 903,
       value: {
+        event: 'bound-for-the-reverie',
         title: { it: 'Verso il Reverie', en: 'Bound for the Reverie' },
         body: {
           it: 'Le firme per il sogno di sua moglie sono finalmente abbastanza, e la famiglia reale si prepara al Reverie. [[shirahoshi|Shirahoshi]] ha paura di salire in superficie, ma Nettuno le dice che lasciarla a casa li farebbe sembrare diffidenti verso gli umani. Quando i giornali riportano le imprese di [[monkey-d-luffy|Rufy]] e [[jinbe|Jinbe]] contro Big Mom, Nettuno decide di mettere l’Isola degli Uomini-Pesce sotto la protezione di Cappello di Paglia. Alla fine Shirahoshi decide di partire con loro.',
@@ -902,6 +912,7 @@ export const fishManIslandChronicles = {
       episode: 537,
       chapter: 618,
       value: {
+        event: 'not-her-type',
         title: { it: 'A casa per cena', en: 'Home by dinner' },
         body: {
           it: 'Sopra Coral Hill, [[megalo|Megalo]] non ce la fa più e la sputa fuori, e la folla lo prende come la prova che [[monkey-d-luffy|Rufy]] l’ha rapita. Lei cerca di spiegare che Rufy la stava solo aiutando, ma lo legano insieme a [[sanji|Sanji]], [[hatchan|Octy]] e [[tony-tony-chopper|Chopper]]. Poi compare [[vander-decken-ix|Decken]] e pretende una risposta alla sua proposta; Shirahoshi gli chiede scusa: non è il suo tipo. Quando lui attacca, Rufy le dice di non scappare, o non potrà proteggerla, e lei resta. Rufy sconfigge Decken, e Shirahoshi slega Rufy, chiede scusa alla folla, promette di tornare a casa per cena e riparte con la ciurma in groppa a Megalo.',
@@ -968,6 +979,7 @@ export const fishManIslandChronicles = {
       episode: 557,
       chapter: 636,
       value: {
+        event: 'brothers-at-the-north-pole',
         title: { it: 'Nella stretta del kraken', en: 'In the kraken’s grip' },
         body: {
           it: 'In Piazza Gyoncorde Shirahoshi è tra i tentacoli del kraken [[surume|Seppy]], ormai dalla parte della ciurma di Cappello di Paglia, quando [[hody-jones|Hody]] gli ordina di stritolarla: sa dove vivono i fratelli di Seppy, al Polo Nord, e può farli uccidere quando vuole. Seppy comincia a stringere, e le fa male. Poi [[monkey-d-luffy|Rufy]] dice a Seppy che proteggerà anche i suoi fratelli, perché sono amici, e Seppy allenta la presa.',
@@ -1040,6 +1052,7 @@ export const fishManIslandChronicles = {
       episode: 878,
       chapter: 903,
       value: {
+        event: 'bound-for-the-reverie',
         title: {
           it: 'La promessa di portarla fuori',
           en: 'The promise to take her outside',

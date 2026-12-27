@@ -7,6 +7,7 @@ export const chimeraAntPhase5Chronicles = {
       episode: 127,
       chapter: 300,
       value: {
+        event: 'leaving-for-peijin',
         title: { it: 'La partenza per Peijin', en: 'Leaving for Peijin' },
         body: {
           it: 'Gon si accorge che [[neferpitou|Neferpito]] ha finito di curare [[komugi|Komugi]] e gli ordina di accompagnarlo da [[kite|Kaito]]. Quando la guardia cerca di parlare, minaccia di uccidere la ragazza. Rifiuta l’aiuto di [[knuckle-bine|Nackul]] e lascia Komugi agli altri come ostaggio. Promette di liberarla quando Kaito sarà guarito, poi parte di corsa con Neferpito.',
@@ -18,6 +19,7 @@ export const chimeraAntPhase5Chronicles = {
       episode: 131,
       chapter: 307,
       value: {
+        event: 'the-price-of-power',
         title: { it: 'Il prezzo della forza', en: 'The price of power' },
         body: {
           it: '[[neferpitou|Neferpito]] ammette di non poter riportare in vita [[kite|Kaito]]. Gon sacrifica il proprio futuro per ottenere subito la forza necessaria a sconfiggerlo. Il suo corpo cresce e i suoi colpi distruggono la testa della guardia. Il corpo di Neferpito continua ad attaccare dopo la morte e gli recide un braccio. Gon lo abbatte con un ultimo attacco mentre [[killua|Killua]] cerca di fermarlo.',
@@ -29,6 +31,7 @@ export const chimeraAntPhase5Chronicles = {
       episode: 136,
       chapter: 316,
       value: {
+        event: 'in-critical-condition',
         title: { it: 'In condizioni critiche', en: 'In critical condition' },
         body: {
           it: 'Gon viene ricoverato dopo lo scontro con [[neferpitou|Neferpito]]. Le sue condizioni sono ancora critiche e il medico spiega che non può essere spostato né separato dalle apparecchiature che lo tengono in vita. [[knov|Nobu]] decide di portare gli specialisti in ospedale. [[killua|Killua]] lo osserva attraverso il vetro e poi parte, deciso a trovare un modo per salvarlo.',
@@ -64,6 +67,7 @@ export const chimeraAntPhase5Chronicles = {
       episode: 136,
       chapter: 316,
       value: {
+        event: 'in-critical-condition',
         title: {
           it: 'Una promessa in ospedale',
           en: 'A promise at the hospital',
@@ -91,6 +95,7 @@ export const chimeraAntPhase5Chronicles = {
       episode: 131,
       chapter: 307,
       value: {
+        event: 'the-price-of-power',
         title: { it: 'Il Nen dopo la morte', en: 'Nen after death' },
         body: {
           it: 'Neferpito cura il proprio braccio e annuncia a [[gon-freecss|Gon]] che deve ucciderlo per proteggere il re. Il ragazzo si trasforma e lo colpisce con una forza che la guardia non riesce a fermare. Gon gli distrugge la testa. Il Nen di Neferpito continua a muovere il corpo e recide un braccio al ragazzo, che risponde con un ultimo attacco.',
@@ -104,6 +109,7 @@ export const chimeraAntPhase5Chronicles = {
       episode: 128,
       chapter: 299,
       value: {
+        event: 'feeding-the-king',
         title: { it: 'Le cellule delle guardie', en: 'The guards’ cells' },
         body: {
           it: 'Meruem sopravvive all’esplosione, ma il suo corpo è gravemente mutilato. [[menthuthuyoupi|Montowtoyupih]] lo trova e lo porta fuori dal cratere. [[shaiapouf|Shawapf]] gli offre le proprie cellule e l’altra guardia fa lo stesso, liquefacendo parte del corpo. Il re si nutre di entrambi e riprende forza. Dice loro di chiamarlo Meruem, il nome scelto da sua madre.',
@@ -126,6 +132,7 @@ export const chimeraAntPhase5Chronicles = {
       episode: 134,
       chapter: 313,
       value: {
+        event: 'the-name-he-remembers',
         title: { it: 'Il nome che ricorda', en: 'The name he remembers' },
         body: {
           it: 'Meruem affronta [[welfin|Welfang]] e cerca di capire il segreto che [[shaiapouf|Shawapf]] gli nasconde. Terrorizzato, Welfang pronuncia il nome di [[komugi|Komugi]]. Il re ricorda le partite giocate con lei e smette di minacciarlo. Gli permette di andarsene e gli augura di ritrovare [[gyro|Giairo]]. Poi si dirige verso il luogo dove la ragazza è nascosta.',
@@ -137,6 +144,7 @@ export const chimeraAntPhase5Chronicles = {
       episode: 135,
       chapter: 318,
       value: {
+        event: 'the-final-game',
         title: { it: 'L’ultima partita', en: 'The final game' },
         body: {
           it: 'Meruem chiede a [[palm-siberia|Pahm]] di poter rivedere [[komugi|Komugi]] e accetta che lei li osservi. Ritrova la ragazza e torna a giocare a gungi. Le rivela il proprio nome e la avverte che il veleno che lo sta uccidendo è contagioso. Komugi sceglie di restare. Meruem non riesce a batterla e muore tenendole la mano.',
@@ -185,6 +193,7 @@ export const chimeraAntPhase5Chronicles = {
       episode: 128,
       chapter: 299,
       value: {
+        event: 'feeding-the-king',
         title: { it: 'Nutrire il re', en: 'Feeding the King' },
         body: {
           it: 'Montowtoyupih cerca il re dentro il cratere e lo porta fuori, gravemente ferito. Quando [[shaiapouf|Shawapf]] riesce a nutrirlo con le proprie cellule, decide di fare lo stesso. Liquefa parte del suo corpo e la offre a [[meruem|Meruem]]. Il re riprende forza e permette alle due guardie di chiamarlo con il nome scelto da sua madre.',
@@ -282,6 +291,7 @@ export const chimeraAntPhase5Chronicles = {
       episode: 132,
       chapter: 308,
       value: {
+        event: 'captured-by-the-king',
         title: { it: 'Catturato dal re', en: 'Captured by the King' },
         body: {
           it: 'Nackul cerca di tenere attiva la propria capacità su [[shaiapouf|Shawapf]], ma l’aura di [[meruem|Meruem]] gli fa capire quanto sia diventato pericoloso lo scontro. Vorrebbe allontanarsi con [[meleoron|Meleolon]]. Il re li trova con il proprio En prima che riescano a nascondersi e li mette fuori combattimento. Li porta dalle guardie, dicendo di volerli interrogare in seguito.',
@@ -293,6 +303,7 @@ export const chimeraAntPhase5Chronicles = {
       episode: 136,
       chapter: 316,
       value: {
+        event: 'in-critical-condition',
         title: {
           it: 'Aspettare notizie di Gon',
           en: 'Waiting for news of Gon',
@@ -309,6 +320,7 @@ export const chimeraAntPhase5Chronicles = {
       episode: 132,
       chapter: 308,
       value: {
+        event: 'captured-by-the-king',
         title: { it: 'Prima di potersi nascondere', en: 'Before he can hide' },
         body: {
           it: 'Meleolon aiuta [[knuckle-bine|Nackul]] a colpire una copia di [[shaiapouf|Shawapf]] senza essere visto. I due cercano poi di agire tra la folla, ma il ritorno del re cambia la situazione. [[meruem|Meruem]] li trova con il proprio En e mette fuori combattimento Nackul. Colpisce anche Meleolon prima che possa attivare la propria capacità e nascondersi.',
@@ -320,6 +332,7 @@ export const chimeraAntPhase5Chronicles = {
       episode: 136,
       chapter: 316,
       value: {
+        event: 'treatment-after-the-assault',
         title: { it: 'Accanto al letto di Schult', en: 'Beside Shoot’s bed' },
         body: {
           it: 'Dopo la battaglia, Meleolon si trova nell’ospedale dove vengono curati gli Hunter feriti. Resta seduto accanto al letto di [[shoot-mcmahon|Schult]]. Nelle altre stanze i compagni aspettano notizie di [[gon-freecss|Gon]], ancora in condizioni critiche. La lotta al palazzo è terminata, ma chi è sopravvissuto allo scontro ha ancora bisogno di cure.',
@@ -333,6 +346,7 @@ export const chimeraAntPhase5Chronicles = {
       episode: 136,
       chapter: 316,
       value: {
+        event: 'treatment-after-the-assault',
         title: {
           it: 'Le cure dopo l’assalto',
           en: 'Treatment after the assault',
@@ -363,6 +377,7 @@ export const chimeraAntPhase5Chronicles = {
       episode: 134,
       chapter: 313,
       value: {
+        event: 'the-name-he-remembers',
         title: { it: 'Una parola per sopravvivere', en: 'A word to survive' },
         body: {
           it: '[[meruem|Meruem]] affronta Welfang dopo la morte di [[menthuthuyoupi|Montowtoyupih]]. La paura lo fa invecchiare e perdere il pelo mentre cerca una parola che possa salvarlo. Pronuncia il nome di [[komugi|Komugi]] e il re recupera i propri ricordi. Meruem lo lascia andare. Welfang gli dice che [[gyro|Giairo]] è il suo unico re e riceve l’augurio di ritrovarlo.',
@@ -374,6 +389,7 @@ export const chimeraAntPhase5Chronicles = {
       episode: 136,
       chapter: 315,
       value: {
+        event: 'looking-for-gyro',
         title: { it: 'In cerca di Giairo', en: 'Looking for Gyro' },
         body: {
           it: 'Welfang saluta [[bloster|Bloburda]], che ha deciso di rimanere nell’NGL. Lui vuole invece ritrovare [[gyro|Giairo]] e parte con [[bizeff|Bizeff]] e una compagna. Bizeff guida verso la Città delle Stelle Cadenti, l’unico luogo dove pensa di potersi rifugiare. Welfang spera che Giairo sia andato nella stessa direzione e stia già preparando un nuovo paese.',
@@ -387,6 +403,7 @@ export const chimeraAntPhase5Chronicles = {
       episode: 127,
       chapter: 300,
       value: {
+        event: 'leaving-for-peijin',
         title: { it: 'Dopo l’operazione', en: 'After the operation' },
         body: {
           it: 'Komugi si sveglia dopo che [[neferpitou|Neferpito]] ha terminato di curarla. Non capisce perché si trovi con persone che non conosce. [[gon-freecss|Gon]] minaccia di ucciderla se la guardia non lo accompagna da [[kite|Kaito]] e la lascia agli altri come ostaggio. La ragazza resta al palazzo mentre lui e Neferpito partono verso Peijin.',
@@ -398,6 +415,7 @@ export const chimeraAntPhase5Chronicles = {
       episode: 135,
       chapter: 318,
       value: {
+        event: 'the-final-game',
         title: { it: 'Restare a giocare', en: 'Staying to play' },
         body: {
           it: '[[meruem|Meruem]] sveglia Komugi e le propone di giocare ancora a gungi. Le dice finalmente il proprio nome e le spiega che sta morendo a causa di un veleno contagioso. Komugi sceglie di restare con lui e continua a vincere le partite. Quando il re non riesce più a giocare, gli tiene la mano e promette di non lasciarlo solo.',
@@ -423,6 +441,7 @@ export const chimeraAntPhase5Chronicles = {
       episode: 136,
       chapter: 315,
       value: {
+        event: 'looking-for-gyro',
         title: { it: 'La fuga dal paese', en: 'Leaving the country' },
         body: {
           it: 'Bizeff è vivo e guida il veicolo con cui [[welfin|Welfang]] e una compagna lasciano il paese. Non può più tornare al governo e pensa che la Città delle Stelle Cadenti sia l’unico rifugio possibile. Welfang spera di trovarvi [[gyro|Giairo]]. Dopo aver ascoltato il suo compagno di viaggio, Bizeff decide di godersi la vita finché può.',
@@ -452,6 +471,7 @@ export const chimeraAntPhase5Chronicles = {
       episode: 136,
       chapter: 315,
       value: {
+        event: 'returning-to-the-village',
         title: { it: 'Accompagnare Reina a casa', en: 'Taking Reina home' },
         body: {
           it: 'Bloburda sceglie di restare nell’NGL e accompagna una giovane formichimera al villaggio che cerca. Gli abitanti si spaventano, ma lui assicura di non volerli ferire. Una madre riconosce nella ragazza sua figlia [[reina|Reina]]. Bloburda vuole andarsene: considera il viaggio un modo per ripagare [[ikalgo|Calamaro]], che gli ha risparmiato la vita. Reina lo invita a restare e lui si commuove.',
@@ -465,6 +485,7 @@ export const chimeraAntPhase5Chronicles = {
       episode: 136,
       chapter: 315,
       value: {
+        event: 'returning-to-the-village',
         title: {
           it: 'Il ritorno al villaggio',
           en: 'Returning to the village',
@@ -495,6 +516,7 @@ export const chimeraAntPhase5Chronicles = {
       episode: 136,
       chapter: 316,
       value: {
+        event: 'news-after-the-battle',
         title: { it: 'Il nome della bambina', en: 'The child’s name' },
         body: {
           it: 'Coluto telefona a [[morel-mackernasey|Morau]], che gli spiega come le formichimere sopravvissute saranno trattate come una nuova specie. Gli parla poi della bambina di cui si prende cura. Continua a chiamarla Reina, ma lei insiste che quello non è il suo nome. La bambina dice di chiamarsi [[kite|Kaito]]. Morau corre a cercare [[gon-freecss|Gon]] e [[killua|Killua]] per avvertirli.',
@@ -521,6 +543,7 @@ export const chimeraAntPhase5Chronicles = {
       episode: 136,
       chapter: 316,
       value: {
+        event: 'news-after-the-battle',
         title: {
           it: 'Le notizie dopo la battaglia',
           en: 'News after the battle',
@@ -537,6 +560,7 @@ export const chimeraAntPhase5Chronicles = {
       episode: 136,
       chapter: 316,
       value: {
+        event: 'in-critical-condition',
         title: { it: 'Portare i medici da Gon', en: 'Bringing doctors to Gon' },
         body: {
           it: 'Nobu ascolta il medico che descrive le condizioni critiche di [[gon-freecss|Gon]]. Spostarlo sarebbe troppo pericoloso, così decide di portare gli specialisti nell’ospedale. È disposto a cambiare la struttura se necessario: considera Gon un eroe e non vuole lasciarlo morire. Propone a [[killua|Killua]] di accompagnarlo, ma il ragazzo parte per cercare un altro modo di salvare l’amico.',

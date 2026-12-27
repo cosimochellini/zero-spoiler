@@ -101,6 +101,7 @@ export const zevilChronicles = {
       episode: 17,
       chapter: 30,
       value: {
+        event: 'the-trap',
         title: { it: 'La grotta dei serpenti', en: 'The cave of snakes' },
         body: {
           it: '[[leorio-paradinight|Leorio]] cerca la candidata numero 246, Ponzu. [[gon-freecss|Gon]] segue l’odore delle sue sostanze fino a una grotta, dove Leorio entra da solo. [[kurapika|Kurapika]] e Gon lo sentono gridare e corrono dentro: Leorio è a terra con i morsi dei serpenti. Ponzu spiega che nessuno può uscire, perché [[bourbon|Burbon]] ha preparato una trappola e i suoi serpenti attaccano chi ci prova. Aggiunge di averlo già ucciso.',
@@ -136,6 +137,7 @@ export const zevilChronicles = {
       episode: 17,
       chapter: 30,
       value: {
+        event: 'the-trap',
         title: { it: 'La trappola', en: 'The trap' },
         body: {
           it: 'Nella grotta Burbon ha preparato una trappola: i suoi serpenti attaccano chiunque provi a uscire. [[leorio-paradinight|Leorio]] entra e viene morso. [[gon-freecss|Gon]] e [[kurapika|Kurapika]] accorrono e trovano [[ponzu|Ponzu]]. Lei dice di aver già ucciso Burbon, ma la trappola resta in funzione e nessuno può lasciare la grotta.',
@@ -160,6 +162,7 @@ export const zevilChronicles = {
       episode: 20,
       chapter: 36,
       value: {
+        event: 'the-older-brother',
         title: { it: 'Il fratello maggiore', en: 'The older brother' },
         body: {
           it: 'Nell’ultima prova Ghitarakur affronta [[killua|Killua]] e si rivela: è [[illumi|Illumi]], suo fratello maggiore. Dice che Killua non è degno di diventare Hunter e deve vivere da assassino. Killua risponde che vuole solo essere amico di [[gon-freecss|Gon]]. Illumi decide di uccidere Gon, ma [[hanzo|Hanzo]], [[kurapika|Kurapika]] e [[leorio-paradinight|Leorio]] gli sbarrano la porta. Allora vuole prima superare l’esame. Killua si arrende e lui ammette di aver mentito sull’uccisione.',
