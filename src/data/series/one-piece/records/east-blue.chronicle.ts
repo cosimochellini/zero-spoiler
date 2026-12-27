@@ -283,6 +283,7 @@ export const UDON_FALLS = {
   episode: 949,
   chapter: 949,
   value: {
+    event: 'udon-falls',
     title: { it: 'Udon cade', en: 'Udon falls' },
     body: {
       it: 'Le guardie di Udon sparano sui prigionieri proiettili carichi di un virus che brucia il corpo e si trasmette al tatto, e i contagiati si rivoltano contro il gruppo di Rufy: senza la loro ribellione non sarebbe successo niente. Allora Rufy abbraccia i malati e prende il virus su di sé. Ha fatto una promessa, dice: un Paese di Wano dove nessuno patisca più la fame. Ognuno scelga da che parte stare. Quando Rufy annoda la proboscide dell’elefante di [[babanuki|Babanuki]], la granata del direttore gli esplode dentro, e i prigionieri insorgono e travolgono [[daifugo|Daifugo]]. Udon è loro.',
@@ -491,6 +492,7 @@ export const eastBlueChronicles = {
       episode: 52,
       chapter: 100,
       value: {
+        event: 'lightning-on-the-scaffold',
         title: {
           it: 'Un fulmine sul patibolo',
           en: 'Lightning on the scaffold',
@@ -549,6 +551,7 @@ export const eastBlueChronicles = {
       episode: 89,
       chapter: 151,
       value: {
+        event: 'a-flag-wapol-may-not-touch',
         title: {
           it: 'Una bandiera che Wapol non può toccare',
           en: 'A flag Wapol may not touch',
@@ -563,6 +566,7 @@ export const eastBlueChronicles = {
       episode: 106,
       chapter: 169,
       value: {
+        event: 'the-vip-room-is-a-trap',
         title: {
           it: 'La sala VIP è una trappola',
           en: 'The VIP room is a trap',
@@ -590,6 +594,7 @@ export const eastBlueChronicles = {
       episode: 126,
       chapter: 210,
       value: {
+        event: 'rain-over-alubarna',
         title: { it: 'Pioggia su Alubarna', en: 'Rain over Alubarna' },
         body: {
           it: 'Due volte [[crocodile|Crocodile]] lo ha battuto: nel deserto fuori Rainbase, dove la sabbia gli ha succhiato l’acqua dal braccio e un uncino lo ha inchiodato a terra, e di nuovo davanti al palazzo di Alubarna. Rufy si rialza una terza volta, con il veleno nel sangue, e segue il membro della Flotta dei Sette giù nella tomba reale. Lì, mentre la città si dilania sopra di loro, sfonda la sabbia di Crocodile a pugni bagnati e lo scaglia oltre il soffitto, verso il cielo. [[nefertari-vivi|Bibi]] vede il corpo cadere, e su Alubarna comincia la prima pioggia in tre anni.',
@@ -639,6 +644,7 @@ export const eastBlueChronicles = {
     {
       episode: 228,
       value: {
+        event: 'frozen-for-his-crew',
         title: { it: 'Congelato per la sua ciurma', en: 'Frozen for his crew' },
         body: {
           it: '[[kuzan|Aokiji]] ha già congelato [[nico-robin|Robin]] da capo a piedi, e quando alza il piede per frantumarla Rufy la fa scivolare via verso [[usopp|Usop]] e [[tony-tony-chopper|Chopper]], perché la riportino sulla nave a scongelarla. Poi chiede all’Ammiraglio di battersi da solo con lui. Lo colpisce con un calcio e tenta un Gomu Gomu no Storm, ma Aokiji si scompone e si ricompone attorno a lui, lo congela e ne adagia il corpo a terra. Se ne va lasciandolo lì: dice di dovergli qualcosa per [[crocodile|Crocodile]]. Più tardi Chopper risale in lacrime: il cuore di Robin e quello di Rufy battono di nuovo. Una settimana dopo, Rufy ci scherza già sopra.',
@@ -664,6 +670,7 @@ export const eastBlueChronicles = {
       episode: 273,
       chapter: 388,
       value: {
+        event: 'one-step-higher',
         title: { it: 'Un passo più in alto', en: 'One step higher' },
         body: {
           it: 'Sul tetto del tribunale di Enies Lobby, [[blueno|Blueno]] del CP9 ha trasformato il viso di Rufy in una porta e gli tiene testa colpo su colpo con le Sei Tecniche. Aveva bisogno di diventare più forte per proteggere i suoi amici, e si è inventato un modo per spingere il corpo un passo più in alto: il Gear Second. Dalla pelle gli sale vapore, e il suo Jet Pistol arriva prima che Blueno lo veda partire. L’agente capisce che Rufy ha copiato il Soru calciando il suolo decine di volte in un istante. Si blinda con il suo Tekkai più duro e crolla lo stesso sotto un Jet Bazooka.',
@@ -674,6 +681,7 @@ export const eastBlueChronicles = {
     {
       episode: 278,
       value: {
+        event: 'war-on-the-world-government',
         title: {
           it: 'Guerra al Governo Mondiale',
           en: 'War on the World Government',
@@ -895,6 +903,7 @@ export const eastBlueChronicles = {
     {
       episode: 594,
       value: {
+        event: 'a-deal-with-law',
         title: { it: 'Un patto con Law', en: 'A deal with Law' },
         body: {
           it: '[[trafalgar-law|Law]] dice di aver trovato il modo di abbattere uno dei quattro Imperatori, e che gli serve un socio. Rufy chiede quale Imperatore, sente la risposta e accetta seduta stante. La ciurma protesta; solo [[nico-robin|Robin]] lo appoggia, e lo avverte che le alleanze fra pirati finiscono con un tradimento. Rufy chiede a Law senza giri se li tradirà, si accontenta del no e dice alla ciurma, nonostante le proteste di [[usopp|Usop]], che due anni di allenamento gli hanno dato persone di cui può fidarsi. Il primo lavoro è prendere vivo [[caesar-clown|Caesar Clown]].',
@@ -1020,6 +1029,7 @@ export const eastBlueChronicles = {
     {
       episode: 1127,
       value: {
+        event: 'out-of-the-labophase',
         title: { it: 'Fuori dal Labophase', en: 'Out of the Labophase' },
         body: {
           it: 'Dentro il Labophase, [[borsalino|Kizaru]] insiste che [[vegapunk|Vegapunk]] deve morire. Rufy, nella forma del Gear 5, non glielo permette: solleva l’ammiraglio e lo scaglia altissimo nel cielo, fuori dal Labophase e lontano dall’isola. Kizaru evita di finire in mare, si divide in tanti raggi di luce e torna a colpire. Quando Rufy centra quello vero, finisce solo per spedirlo nell’ufficio di Vegapunk, dove Kizaru afferra [[usopp|Usop]] e pretende di sapere dov’è lo scienziato. Poi l’ammiraglio fa fuoco sul carro armato su cui fuggono Vegapunk e [[atlas|Atlas]], e Rufy inghiotte la luce.',
@@ -1179,6 +1189,7 @@ export const eastBlueChronicles = {
       episode: 300,
       chapter: 418,
       value: {
+        event: 'asura',
         title: { it: 'Asura', en: 'Asura' },
         body: {
           it: 'Nella Torre della Giustizia, finalmente libero dalle manette, Zoro affronta [[kaku|Kaku]]. L’uomo giraffa mescola le spade ai poteri del suo frutto e ha la meglio, ma quando insulta [[nico-robin|Robin]] Zoro smette di trattenersi. Per sola forza di volontà gli spuntano due teste e quattro braccia in più, nove lame in tutto, e Kaku riconosce in quella visione lo spirito stesso dello spadaccino. Asura taglia il Rankyaku più potente di Kaku e lo abbatte. Zoro gli riferisce un messaggio di [[paulie|Pauly]]: il CP9 è licenziato. Kaku ammette che fare il carpentiere gli piaceva; Zoro gli dice che può sempre provare con lo zoo. Kaku ride e gli consegna la chiave.',
@@ -1216,6 +1227,7 @@ export const eastBlueChronicles = {
       episode: 377,
       chapter: 485,
       value: {
+        event: 'nothing-happened',
         title: { it: 'Non è successo niente', en: 'Nothing happened' },
         body: {
           it: 'Thriller Bark è finita e la ciurma giace priva di sensi tra le rovine quando un membro della Flotta dei Sette, [[bartholomew-kuma|Orso Bartholomew]], viene a prendere la testa di [[monkey-d-luffy|Rufy]]. Zoro, che a stento sta in piedi, gli ferisce una spalla e sotto trova il metallo, ma non riesce a fermarlo. Allora offre la propria testa al posto di quella e chiede che il capitano sia risparmiato. Orso risponde con un patto: estrae tutto il dolore dal corpo di Rufy in un’unica bolla tremolante, e Zoro ci entra. Quando [[sanji|Sanji]] lo trova all’alba, è in una radura, inzuppato del proprio sangue, ancora in piedi. Gli chiede che cosa è successo. Zoro risponde: niente. Non è successo niente.',
@@ -1343,6 +1355,7 @@ export const eastBlueChronicles = {
       episode: 45,
       chapter: 96,
       value: {
+        event: 'a-toast-for-the-boy-in-the-hat',
         title: {
           it: 'Un brindisi per il ragazzo col cappello',
           en: 'A toast for the boy in the hat',
@@ -1407,6 +1420,7 @@ export const eastBlueChronicles = {
       episode: 505,
       chapter: 590,
       value: {
+        event: 'the-last-farewell-to-whitebeard-and-ace',
         title: {
           it: 'L’ultimo saluto a Barbabianca e Ace',
           en: 'The last farewell to Whitebeard and Ace',
@@ -1810,6 +1824,7 @@ export const eastBlueChronicles = {
       episode: 261,
       chapter: 372,
       value: {
+        event: 'a-cooks-three-sins',
         title: { it: 'I tre peccati di un cuoco', en: 'A cook’s three sins' },
         body: {
           it: 'Ha seguito [[nico-robin|Robin]] da solo sul treno marino e si è aperto la strada fino a [[usopp|Usop]] e [[franky|Franky]], legati tra i prigionieri. Quando si presenta un cecchino mascherato di nome Sogeking, Sanji riconosce Usop e sta al gioco. Nel quarto vagone lo aspetta [[wanze|Wanze]], un cuoco del Governo che combatte con il Ramen Kenpo: spaghetti tirati fuori dal naso e una tuta fatta di spaghetti. Sanji gliela fa a fette con i coltelli da cucina. Poi Wanze insulta Robin. Sanji gli rimodella la faccia a calci e gli elenca tre peccati: dirsi cuoco, mancare di rispetto al cibo, offendere un’amica. L’ultimo calcio lo scaraventa nel vagone del CP9.',
@@ -2043,6 +2058,7 @@ export const eastBlueChronicles = {
     {
       episode: 1141,
       value: {
+        event: 'stronger-than-light',
         title: { it: 'Più forte della luce', en: 'Stronger than light' },
         body: {
           it: '[[monkey-d-luffy|Rufy]] ha appena scagliato [[jaygarcia-saturn|Saturn]] contro gli edifici, e [[jewelry-bonney|Bonney]], [[atlas|Atlas]] e [[bartholomew-kuma|Kuma]] si mettono in fuga. [[vegapunk|Vegapunk]] resta indietro: ferito com’è, se si muovesse morirebbe. [[borsalino|Kizaru]] torna e spara un raggio di luce. Sanji arriva prima e manda in pezzi il laser con un calcio. [[franky|Franky]] non crede ai propri occhi, e Sanji spiega che è il potere dell’amore, una risposta che lascia l’ammiraglio altrettanto sbalordito. Poi Sanji e Rufy restano lì, pronti ad affrontare Kizaru.',
@@ -2363,6 +2379,7 @@ export const eastBlueChronicles = {
     {
       episode: 653,
       value: {
+        event: 'the-painted-ship',
         title: { it: 'La nave dipinta', en: 'The painted ship' },
         body: {
           it: '[[jora|Jora]] sale a bordo della Thousand Sunny e trasforma la nave e chi c’è rimasto sopra in arte astratta: il bastone del tempo di Nami diventa una forma inutile, e lei non può combattere in un corpo che non ha più i bordi giusti. [[brook|Brook]] finge di passare dalla sua parte, la lusinga finché non gli rimette a posto la spada, e la abbatte, il che annulla tutto in un colpo solo. Quando lei torna all’attacco come un quadro di se stessa, Nami la butta giù con il cannone della nave.',
@@ -2521,6 +2538,7 @@ export const eastBlueChronicles = {
       episode: 52,
       chapter: 100,
       value: {
+        event: 'lightning-on-the-scaffold',
         title: {
           it: 'Il fulmine sul palco delle esecuzioni',
           en: 'Lightning on the execution platform',
@@ -2558,6 +2576,7 @@ export const eastBlueChronicles = {
     {
       episode: 1086,
       value: {
+        event: 'the-wrong-name-on-the-door',
         title: {
           it: 'Il nome sbagliato sulla porta',
           en: 'The wrong name on the door',
@@ -2587,6 +2606,7 @@ export const eastBlueChronicles = {
       episode: 45,
       chapter: 96,
       value: {
+        event: 'a-toast-for-the-boy-in-the-hat',
         title: {
           it: 'La notizia portata da Mihawk',
           en: 'The news Mihawk brings',
@@ -2674,6 +2694,7 @@ export const eastBlueChronicles = {
       episode: 106,
       chapter: 169,
       value: {
+        event: 'the-vip-room-is-a-trap',
         title: {
           it: 'In gabbia con i pirati',
           en: 'In the cage with the pirates',
@@ -2776,6 +2797,7 @@ export const eastBlueChronicles = {
     {
       episode: 1120,
       value: {
+        event: 'that-name-beyond-the-empty-throne',
         title: {
           it: 'Quel nome oltre il Trono Vuoto',
           en: 'That name beyond the Empty Throne',
@@ -2827,6 +2849,7 @@ export const eastBlueChronicles = {
       episode: 6,
       chapter: 21,
       value: {
+        event: 'the-last-box-of-dog-food',
         title: { it: 'L’ultimo pacco di cibo', en: 'The last box of dog food' },
         body: {
           it: '[[monkey-d-luffy|Rufy]], chiuso in una gabbia, stuzzica il cane davanti al negozio di cibo per animali e si fa mordere; quando [[nami|Nami]] gli lancia la chiave, Shushu la inghiotte. Il sindaco spiega che il cane fa la guardia al negozio da quando il suo padrone è morto. Poi arriva [[mohji|Moji]] in groppa a [[richie|Richi]], e Shushu morde anche lui. Il leone spezza la gabbia, scaraventa Rufy dentro una casa e si getta sul cibo del negozio; Shushu lo affronta con tutte le sue forze e perde, mentre il negozio va a fuoco. Rufy torna, batte il leone e il suo domatore, e posa davanti al cane l’unico pacco di cibo salvato dalle macerie. Shushu lo prende e se ne va.',
@@ -2850,6 +2873,7 @@ export const eastBlueChronicles = {
     {
       episode: 6,
       value: {
+        event: 'the-last-box-of-dog-food',
         title: { it: 'La gabbia e il negozio', en: 'The cage and the shop' },
         body: {
           it: '[[mohji|Moji]] lo porta fino al negozio di animali dove [[monkey-d-luffy|Rufy]] è chiuso in una gabbia, e gli ordina di attaccare. Il balzo di Richi spacca la gabbia, liberando Rufy, e una zampata lo manda dentro una casa. Credendo il ragazzo morto, Moji gli permette di prendersi il cibo del negozio. [[chouchou|Shushu]] glielo contende e perde, e il negozio va a fuoco. Poi Rufy esce dalle macerie. Quando Moji gli lancia contro Richi, Rufy ferma il leone con un solo colpo, e poi si occupa del suo domatore.',

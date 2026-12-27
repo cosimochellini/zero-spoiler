@@ -285,17 +285,17 @@ export interface ArcEvent {
  * event once. A story's date is its gate, the later of its own and its
  * subject's, so it opens here no sooner than on the character's page.
  *
- * Stories several chronicles file at the same gate under the same English
- * title are one event (owner, #1999): the first in the archive's order is
- * shown, with every subject. The English title, so both locales merge the
- * same stories; the whole gate, so an event opens all at once. Covered
- * stories are left out, count and all, as on a character's page.
+ * Stories several chronicles file at the same gate under the same event key
+ * (`Story.event`, #2046), or without one the same English title, are one event
+ * (owner, #1999): the first in the archive's order is shown, with every
+ * subject. The English title, so both locales merge the same stories; the
+ * whole gate, so an event opens all at once. Covered stories are left out,
+ * count and all, as on a character's page.
  *
  * ponytail: the copy's stories are filtered afresh on every request, under
  * 0.1 ms for the largest copy; only the stories sent are cut into links. A
  * per-copy table of each arc's events is the upgrade if a killed-request
- * report (#1887) names the page. Two tellings of one scene under different
- * titles stay apart until stories carry an explicit shared key.
+ * report (#1887) names the page.
  */
 function eventsIn(paged: PagedArc, r: Reader): ArcEvent[] {
   const span = paged.stretch[r.unit]
@@ -312,16 +312,17 @@ function eventsIn(paged: PagedArc, r: Reader): ArcEvent[] {
 
 /**
  * Stories gathered into events, in the order given: one per gate (source
- * included) and English title, shown as the first one filed. The one rule for
- * what counts as one scene (#2244): the home page gathers its stories and
- * ranks its cast with it too (`./home.server`).
+ * included) and event key, or English title where a story has none, shown as
+ * the first one filed, its subjects in the order filed. The one rule for what
+ * counts as one scene (#2244): the home page gathers its stories and ranks its
+ * cast with it too (`./home.server`).
  */
 export function eventsOf(stories: FiledStory[]): ArcEvent[] {
   const events: ArcEvent[] = []
   const byKey = new Map<string, ArcEvent>()
   for (const filed of stories) {
     const { revealedAtChapter, revealedAtEpisode, source } = filed.gate
-    const key = `${String(revealedAtEpisode)}:${String(revealedAtChapter)}:${source ?? ''}:${filed.story.title.en}`
+    const key = `${String(revealedAtEpisode)}:${String(revealedAtChapter)}:${source ?? ''}:${filed.story.event ?? filed.story.title.en}`
     const event = byKey.get(key)
     if (event === undefined) {
       const first = { subjects: [filed.character], told: filed }

@@ -297,6 +297,7 @@ export const electionChronicles = {
       episode: 142,
       chapter: 328,
       value: {
+        event: 'searching-for-the-hunter',
         title: { it: 'La ricerca dell’Hunter', en: 'Searching for the Hunter' },
         body: {
           it: '[[morel-mackernasey|Morau]] avverte Bushidora del pericolo rappresentato da [[illumi|Illumi]] e dalle persone che controlla con gli aghi. Bushidora si accorda con [[teradein-neutral|Teradain]] e [[loupe-highland|Lupe]] per cercarlo e recuperare le vittime. I tre affidano agli Hunter il controllo dei dirigibili e sostengono che l’esame debba impedire l’ingresso di persone come Illumi.',
@@ -355,6 +356,7 @@ export const electionChronicles = {
       episode: 142,
       chapter: 328,
       value: {
+        event: 'searching-for-the-hunter',
         title: { it: 'Organizzare la ricerca', en: 'Organizing the search' },
         body: {
           it: 'Lupe si unisce a [[teradein-neutral|Teradain]] e [[bushidora-ambitious|Bushidora]] dopo l’avvertimento di [[morel-mackernasey|Morau]]. Devono cercare [[illumi|Illumi]] e recuperare le persone controllate dai suoi aghi. Il gruppo manda altri Hunter presso i dirigibili e discute la necessità di rendere più severo l’esame, per evitare che simili aggressori ottengano la licenza.',
@@ -381,6 +383,7 @@ export const electionChronicles = {
       episode: 142,
       chapter: 328,
       value: {
+        event: 'searching-for-the-hunter',
         title: {
           it: 'Fermare chi usa gli aghi',
           en: 'Stopping the needle user',
@@ -468,6 +471,7 @@ export const electionChronicles = {
       episode: 145,
       chapter: 333,
       value: {
+        event: 'asking-for-gon-to-be-healed',
         title: { it: 'La guarigione di Gon', en: 'Healing Gon' },
         body: {
           it: '[[killua|Killua]] porta [[alluka-zoldyck|Alluka]] nella stanza di [[gon-freecss|Gon]] e chiede a Cosa di guarirlo. Lei vuole toccargli la mano. Killua solleva il braccio dell’amico e vede quanto sia ridotto male. Cosa comincia la cura e una grande quantità di aura si diffonde dall’ospedale, facendosi sentire anche dagli Hunter riuniti per l’elezione.',
@@ -582,6 +586,7 @@ export const electionChronicles = {
       episode: 140,
       chapter: 324,
       value: {
+        event: 'accompanying-the-siblings',
         title: { it: 'L’incarico di scorta', en: 'The escort assignment' },
         body: {
           it: 'Amane si presenta a [[canary|Canaria]] prima della partenza. [[silva|Silva]] incarica lei e [[tsubone|Tsubone]] di accompagnare [[killua|Killua]] e [[alluka-zoldyck|Alluka]]. La scorta deve rispettare le restrizioni imposte dalla famiglia e riportare Killua a casa se le viola. Anche [[gotoh|Goto]] e Canaria partecipano al viaggio verso l’ospedale.',
@@ -607,6 +612,7 @@ export const electionChronicles = {
       episode: 148,
       chapter: 339,
       value: {
+        event: 'taking-gotohs-appearance',
         title: { it: 'Davanti alla tomba', en: 'At the graveside' },
         body: {
           it: 'Amane si trova con [[canary|Canaria]] alla tomba di [[gotoh|Goto]]. Vede poi il maggiordomo comparire vivo davanti a loro e non capisce come sia possibile. L’uomo rivela di essere il figlio dei [[kiriko|Kiriko]], che ne ha assunto l’aspetto. La morte di Goto può così restare nascosta a [[killua|Killua]] e [[alluka-zoldyck|Alluka]].',
@@ -647,6 +653,7 @@ export const electionChronicles = {
       episode: 140,
       chapter: 325,
       value: {
+        event: 'punching-ging',
         title: { it: 'Il pugno di Leorio', en: 'Leorio’s punch' },
         body: {
           it: 'Ging assiste alla riunione elettorale quando [[leorio-paradinight|Leorio]] gli chiede perché non sia andato a trovare [[gon-freecss|Gon]]. Non offre la risposta che Leorio si aspetta. Il giovane colpisce il podio con il Nen e il pugno raggiunge Ging al volto. Ging riceve il colpo mentre gli Hunter presenti applaudono Leorio.',
@@ -669,6 +676,7 @@ export const electionChronicles = {
       episode: 148,
       chapter: 339,
       value: {
+        event: 'at-the-top-of-the-world-tree',
         title: {
           it: 'Il racconto della spedizione',
           en: 'The story of the expedition',
@@ -738,6 +746,7 @@ export const electionChronicles = {
       episode: 145,
       chapter: 333,
       value: {
+        event: 'asking-for-gon-to-be-healed',
         title: {
           it: 'Chiedere la guarigione di Gon',
           en: 'Asking for Gon to be healed',
@@ -857,6 +866,7 @@ export const electionChronicles = {
       episode: 142,
       chapter: 327,
       value: {
+        event: 'the-ambush-on-gotoh',
         title: { it: 'L’agguato a Goto', en: 'The ambush on Gotoh' },
         body: {
           it: 'Hisoka attacca [[gotoh|Goto]] e le altre persone della scorta nel bosco. Goto manda avanti le compagne e lo affronta con monete lanciate come proiettili. Hisoka sfrutta la propria aura elastica per sottrarsi ai colpi e restituire le monete da più direzioni. Durante quella distrazione, raggiunge Goto e gli taglia la gola.',
@@ -870,6 +880,7 @@ export const electionChronicles = {
       episode: 140,
       chapter: 325,
       value: {
+        event: 'punching-ging',
         title: { it: 'Il pugno contro Ging', en: 'Punching Ging' },
         body: {
           it: 'Leorio cerca notizie di [[gon-freecss|Gon]] e parla con [[gotoh|Goto]] delle condizioni per le cure. Poi raggiunge la riunione degli Hunter e chiede a [[ging-freecss|Ging]] perché non abbia visitato suo figlio. Le risposte lo fanno arrabbiare: colpisce il podio e il pugno attraversa la distanza fino al volto di Ging. I presenti applaudono.',
@@ -931,6 +942,7 @@ export const electionChronicles = {
       episode: 140,
       chapter: 325,
       value: {
+        event: 'a-room-for-treatment',
         title: { it: 'Una stanza per le cure', en: 'A room for treatment' },
         body: {
           it: '[[gotoh|Goto]] chiede di svuotare l’ospedale per mantenere segreto il potere di [[alluka-zoldyck|Alluka]]. Morau interviene nella telefonata e propone una stanza separata nel parcheggio per [[gon-freecss|Gon]]. Chiama [[knov|Nobu]] per organizzare lo spazio. I due non conoscono ancora il funzionamento del potere, ma decidono di fidarsi di [[killua|Killua]].',
@@ -942,6 +954,7 @@ export const electionChronicles = {
       episode: 148,
       chapter: 339,
       value: {
+        event: 'a-toast-to-netero',
         title: { it: 'Il brindisi per Netero', en: 'A toast to Netero' },
         body: {
           it: 'Dopo la guarigione di [[gon-freecss|Gon]], Morau ritrova [[knov|Nobu]] nella sede dell’Associazione. Riprendono la questione della scommessa fatta prima dell’ingresso nell’NGL e usano il denaro per comprare una bottiglia di champagne. Insieme brindano davanti all’immagine di [[netero|Netero]], ricordando il presidente che hanno accompagnato nella missione contro le formichimere.',
@@ -955,6 +968,7 @@ export const electionChronicles = {
       episode: 140,
       chapter: 325,
       value: {
+        event: 'a-room-for-treatment',
         title: {
           it: 'Preparare lo spazio per Gon',
           en: 'Preparing space for Gon',
@@ -969,6 +983,7 @@ export const electionChronicles = {
       episode: 148,
       chapter: 339,
       value: {
+        event: 'a-toast-to-netero',
         title: {
           it: 'La bottiglia per il presidente',
           en: 'A bottle for the chairman',
@@ -985,6 +1000,7 @@ export const electionChronicles = {
       episode: 140,
       chapter: 324,
       value: {
+        event: 'accompanying-the-siblings',
         title: {
           it: 'Accompagnare i due fratelli',
           en: 'Accompanying the siblings',
@@ -999,6 +1015,7 @@ export const electionChronicles = {
       episode: 148,
       chapter: 339,
       value: {
+        event: 'taking-gotohs-appearance',
         title: { it: 'La tomba di Goto', en: 'Gotoh’s grave' },
         body: {
           it: 'Canaria e [[amane|Amane]] si recano alla tomba di [[gotoh|Goto]] nella tenuta degli Zoldick. Quando un uomo con il suo aspetto compare davanti a loro, Amane rimane sorpresa. Si tratta del figlio dei [[kiriko|Kiriko]], capace di cambiare forma. La sostituzione permette di non rivelare la morte del maggiordomo a [[killua|Killua]] e [[alluka-zoldyck|Alluka]].',
@@ -1026,6 +1043,7 @@ export const electionChronicles = {
       episode: 142,
       chapter: 327,
       value: {
+        event: 'the-ambush-on-gotoh',
         title: { it: 'Lo scontro nel bosco', en: 'The fight in the forest' },
         body: {
           it: 'Goto affronta [[hisoka|Hisoka]] con le monete, aggiungendo rotazione ai colpi per torcergli le braccia. L’avversario usa la propria aura elastica per liberarsi e spostarsi tra gli alberi. Rimanda indietro le monete da più direzioni. Mentre Goto le respinge, Hisoka gli appare sopra la testa e lo uccide tagliandogli la gola.',
@@ -1072,6 +1090,7 @@ export const electionChronicles = {
       episode: 148,
       chapter: 339,
       value: {
+        event: 'at-the-top-of-the-world-tree',
         title: {
           it: 'In cima all’Albero del Mondo',
           en: 'At the top of the World Tree',
@@ -1104,6 +1123,7 @@ export const electionChronicles = {
       episode: 148,
       chapter: 339,
       value: {
+        event: 'taking-gotohs-appearance',
         title: { it: 'L’aspetto di Goto', en: 'Taking Gotoh’s appearance' },
         body: {
           it: 'Alla tenuta degli Zoldick, [[canary|Canaria]] e [[amane|Amane]] si trovano davanti alla tomba di [[gotoh|Goto]]. Amane resta sorpresa quando lo vede comparire vivo. È invece il figlio dei Kiriko, che ne assume l’aspetto. La sua presenza permette di mantenere nascosta la morte del maggiordomo a [[killua|Killua]] e [[alluka-zoldyck|Alluka]].',

@@ -141,15 +141,17 @@ describe('a sitemap with more than one series', () => {
     )
   })
 
-  it('lists the faction pages of a series that opens them, with no picture, and of no series that does not', async () => {
+  it('lists the faction pages of a series that opens them, each with its picture, and of no series that does not', async () => {
     const xml = await sitemapXml()
 
     expect(xml).toContain(`${SITE_ORIGIN}/test-series/en/factions</loc>`)
     expect(xml).toContain(`${SITE_ORIGIN}/test-series/it/factions</loc>`)
     expect(xml).toContain(
-      `<loc>${SITE_ORIGIN}/test-series/it/factions/test-faction</loc>\n    <xhtml:link`,
+      `<loc>${SITE_ORIGIN}/test-series/it/factions/test-faction</loc>`,
     )
-    expect(xml).not.toContain('/og/test-series/en/test-faction')
+    expect(xml).toContain(
+      `<image:loc>${SITE_ORIGIN}/og/test-series/test-faction.png</image:loc>`,
+    )
     expect(
       xml.match(/<loc>[^<]*\/test-series\/en\/factions\/[^<]*<\/loc>/gu),
     ).toHaveLength(1)

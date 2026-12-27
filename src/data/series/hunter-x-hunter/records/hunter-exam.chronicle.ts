@@ -32,6 +32,7 @@ export const hunterExamChronicles = {
       episode: 16,
       chapter: 28,
       value: {
+        event: 'hisokas-badge',
         title: { it: 'La targhetta di Hisoka', en: 'Hisoka’s badge' },
         body: {
           it: 'Nella quarta prova Gon pesca il numero di [[hisoka|Hisoka]] e passa due giorni ad allenare la canna da pesca su mele e uccelli. Aspetta che Hisoka si lanci contro un altro aspirante e gli aggancia la targhetta da lontano. Subito dopo un aspirante lo paralizza con un dardo e prende entrambe le targhette. Hisoka uccide quell’uomo, che era il suo bersaglio, e restituisce le due targhette a Gon. Gon non vuole la sua in regalo. Hisoka lo lascia vivo per poterlo uccidere quando sarà più forte, lo colpisce con un pugno in faccia e gli dice di riprendersela quando riuscirà a fare lo stesso.',
@@ -43,6 +44,7 @@ export const hunterExamChronicles = {
       episode: 19,
       chapter: 34,
       value: {
+        event: 'the-fight-with-hanzo',
         title: { it: 'Il combattimento con Hanzo', en: 'The fight with Hanzo' },
         body: {
           it: 'Il primo incontro della prova finale oppone Gon a [[hanzo|Hanzo]]. Hanzo gli chiede più volte di arrendersi e intanto lo colpisce, fino a rompergli un braccio, mentre [[leorio-paradinight|Leorio]] e [[kurapika|Kurapika]] guardano senza poter intervenire. Poi minaccia di tagliargli le gambe e di ucciderlo, e aggiunge che può sempre ripresentarsi all’esame l’anno dopo. Gon non cede e dice che se si arrende rischia di non ritrovare mai suo padre. Hanzo si arrende. Gon rifiuta di vincere così e continua a protestare, finché Hanzo lo stende con un pugno. È il primo a superare l’esame.',
@@ -80,6 +82,7 @@ export const hunterExamChronicles = {
       episode: 30,
       chapter: 51,
       value: {
+        event: 'the-thread-on-his-finger',
         title: { it: 'Il filo al dito', en: 'The thread on his finger' },
         body: {
           it: 'Il primo incontro di Gon al 200º piano è già il giorno dopo, contro [[gido|Ghido]], anche se [[wing|Wing]] aveva detto loro di aspettare. Le trottole di Ghido rimbalzano per il ring e lo colpiscono più volte. Gon capisce che colpiscono qualunque cosa incontrino, non lui in particolare, ma quando attacca Ghido si mette a girare su sé stesso e lo respinge. Senza saperlo passa allo Zetsu e comincia a schivare tutte le trottole. Alla fine una lo coglie senza via di scampo e gli rompe il braccio, e Gon perde. Wing gli proibisce di allenarsi nel Nen e di studiarlo per il momento, e gli lega un filo al dito perché si ricordi la promessa.',
@@ -129,6 +132,7 @@ export const hunterExamChronicles = {
       episode: 42,
       chapter: 72,
       value: {
+        event: 'arm-wrestling',
         title: { it: 'Braccio di ferro', en: 'Arm wrestling' },
         body: {
           it: 'Sul sito degli Hunter Gon e [[killua|Killua]] scoprono che sette copie del gioco della scheda di memoria di Ging andranno all’asta a York Shin City, con offerte a partire da 8,9 miliardi di Jenny. Provano a comprare e rivendere su internet, senza successo. A un mercato, mentre Gon compra un telefono, incontrano [[leorio-paradinight|Leorio]]. Leorio trova un modo per fare soldi: chi batte Gon a braccio di ferro vince un diamante da 3 milioni di Jenny. Gon batte uno sfidante dopo l’altro, finché [[shizuku|Shizuku]], un membro della Brigata Fantasma, non lo costringe a impegnarsi davvero per vincere.',
@@ -274,6 +278,7 @@ export const hunterExamChronicles = {
       episode: 42,
       chapter: 72,
       value: {
+        event: 'arm-wrestling',
         title: {
           it: 'Di nuovo con Gon e Killua',
           en: 'Back with Gon and Killua',
@@ -386,6 +391,7 @@ export const hunterExamChronicles = {
       episode: 40,
       chapter: 68,
       value: {
+        event: 'the-dowsing-chain',
         title: { it: 'La Catena della Pressione', en: 'The Dowsing Chain' },
         body: {
           it: 'Quando le figure vestite di nero attaccano, Kurapika osserva dal lampadario e nota che c’è un candidato, [[shachmono-tocino|Shachmono Tocino]], che non viene mai preso di mira. Salta giù, gli punta contro un pugnale e gli dà tempo fino a tre per richiamarle, e Tocino obbedisce. Tocino ammette di avere il compito di metterli alla prova e dice che possono uscire in quattro, così Kurapika cerca un secondo infiltrato. Passa la sua Catena della Pressione davanti a ogni candidato, e la catena reagisce davanti a [[squala|Squala]]. [[melody|Melody]] sente cambiare il battito di Squala, l’haiku di [[basho|Basho]] lo costringe a confessare e dopo il bacio di [[baise|Versé]] parla.',
@@ -398,6 +404,7 @@ export const hunterExamChronicles = {
       episode: 44,
       chapter: 77,
       value: {
+        event: 'uvogin-in-chains',
         title: { it: 'La Catena della Prigionia', en: 'Chain Jail' },
         body: {
           it: 'Dopo aver visto [[uvogin|Uborghin]] battere le Bestie dell’Ombra, Kurapika vuole andargli subito contro, e [[dalzollene|Dalzorne]] cerca di trattenerlo. Il flauto di [[melody|Melody]] li calma, ma Kurapika vuole ancora catturare Uborghin. Con la Catena della Prigionia lo lega e lo trascina via dagli altri membri della Brigata, poi parte in auto con lui. Quando Uborghin prova a parlare, Kurapika lo zittisce. Mentre guida, ripensa ai limiti che ha imposto al proprio potere.',
@@ -434,6 +441,7 @@ export const hunterExamChronicles = {
       episode: 53,
       chapter: 101,
       value: {
+        event: 'the-scarlet-eyes',
         title: { it: 'Gli occhi scarlatti', en: 'The Scarlet Eyes' },
         body: {
           it: 'Kurapika viene a sapere che il capo della Brigata è morto. Quando [[zenji|Zenji]] lo deride, Kurapika gli dà un pugno, dicendosi che non ci crederà finché non vedrà il corpo. La mafia annuncia di aver trovato i corpi del capo e di altri cinque membri. Poi all’asta compaiono gli occhi scarlatti, e su ordine di [[light-nostrade|Light]] Kurapika fa le sue offerte; Zenji fa salire il prezzo, e gli occhi costano 2,9 miliardi di Jenny. Quando più tardi Zenji gli punta contro una pistola, gli occhi di Kurapika diventano scarlatti e Zenji resta immobile. Kurapika chiama [[gon-freecss|Gon]] per dirgli che, a quanto sa, i membri della Brigata sono morti.',
@@ -500,6 +508,7 @@ export const hunterExamChronicles = {
       episode: 3,
       chapter: 6,
       value: {
+        event: 'tonpas-juice',
         title: { it: 'Il succo di Tonpa', en: 'Tonpa’s juice' },
         body: {
           it: 'Nel tunnel dell’esame Tonpa si avvicina a [[gon-freecss|Gon]], [[kurapika|Kurapika]] e [[leorio-paradinight|Leorio]] e dice di voler aiutare i nuovi. Indica gli aspiranti più pericolosi, soprattutto [[hisoka|Hisoka]], che l’anno prima ha quasi ucciso un esaminatore. Poi offre ai tre del succo con un lassativo. Gon e Leorio sentono che qualcosa non va e Kurapika versa la bevanda. Tonpa se ne va e ricorda che [[hanzo|Hanzo]] e [[nicholas|Nicole]] non hanno abboccato alla sua trappola.',
@@ -511,6 +520,7 @@ export const hunterExamChronicles = {
       episode: 8,
       chapter: 17,
       value: {
+        event: 'the-fifth-in-the-group',
         title: { it: 'Il quinto del gruppo', en: 'The fifth in the group' },
         body: {
           it: 'Nella terza prova Tonpa è l’ultimo a unirsi al gruppo di [[gon-freecss|Gon]], [[kurapika|Kurapika]] e [[leorio-paradinight|Leorio]]. Alla prima porta è l’unico a votare contro, e quando tocca a lui affrontare [[bendot|Bendot]] si arrende prima ancora di essere colpito. A Leorio, furioso, spiega che non gli importa di diventare Hunter: vuole solo rovinare i novellini come loro.',
@@ -572,6 +582,7 @@ export const hunterExamChronicles = {
       episode: 16,
       chapter: 28,
       value: {
+        event: 'hisokas-badge',
         title: { it: 'La targhetta restituita', en: 'The badge returned' },
         body: {
           it: 'Nella quarta prova Hisoka è il bersaglio di [[gon-freecss|Gon]]. Mentre si getta su un altro aspirante, Gon gli aggancia la targhetta con la canna da pesca. Hisoka sorride invece di arrabbiarsi. Poco dopo uccide l’uomo che ha paralizzato Gon, perché era il suo bersaglio, e gli restituisce le due targhette. Gon si rifiuta di riprendere la sua così, e Hisoka gli dice che la riprenderà quando Gon sarà più forte. Intanto lo colpisce con un pugno in faccia e lo lascia vivo.',
@@ -637,6 +648,7 @@ export const hunterExamChronicles = {
       episode: 41,
       chapter: 71,
       value: {
+        event: 'on-the-way-to-the-gathering',
         title: { it: 'Verso il raduno', en: 'On the way to the gathering' },
         body: {
           it: 'Hisoka porta un falso tatuaggio della Brigata Fantasma e intende darle la caccia. [[machi|Machi]] gli ha detto di trovarsi a York Shin City entro mezzogiorno del 30 agosto, per il raduno di tutti i membri. Per strada, quattro membri diretti in città, riuniti tutti per la prima volta in più di tre anni, parlano di lui e dei membri cambiati da allora. Quando il capo dà l’ordine, Hisoka c’è: la Brigata ruberà tutto all’asta sotterranea, e i suoi membri possono uccidere chiunque si metta in mezzo.',
@@ -712,6 +724,7 @@ export const hunterExamChronicles = {
       episode: 19,
       chapter: 34,
       value: {
+        event: 'the-fight-with-hanzo',
         title: {
           it: 'Contro Gon nella finale',
           en: 'Against Gon in the final',
@@ -728,6 +741,7 @@ export const hunterExamChronicles = {
       episode: 3,
       chapter: 6,
       value: {
+        event: 'tonpas-juice',
         title: {
           it: 'Un altro che non abbocca',
           en: 'Another who does not take the bait',
