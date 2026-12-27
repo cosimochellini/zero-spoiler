@@ -121,6 +121,7 @@ export const thrillerBarkChronicles = {
     {
       episode: 653,
       value: {
+        event: 'the-painted-ship',
         title: {
           it: 'Il quadro che aveva una spada',
           en: 'The painting with a sword',

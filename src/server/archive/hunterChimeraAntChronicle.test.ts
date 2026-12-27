@@ -261,14 +261,20 @@ describe.each(LOCALES)('the Chimera Ant stories in %s', (locale) => {
     'includes $character.id in the reached home feed at $mode $date',
     (row) => {
       const home = homePage(readerAt(row.mode, row.date, locale))
+      // A keyed scene shows the title of its first telling (`eventsOf`).
+      const { event } = row.story
+      const shown =
+        event === undefined ?
+          row.story
+        : archive.stories.find(({ story }) => story.event === event)?.story
+      const title = shown?.title[locale]
 
       expect(home.saga.id).toBe('chimera-ant-arc')
       expect(home.before).toBe(false)
       expect(
         home.stories.some(
           (entry) =>
-            ownerIds(entry).includes(row.character.id)
-            && entry.title === row.story.title[locale],
+            ownerIds(entry).includes(row.character.id) && entry.title === title,
         ),
       ).toBe(true)
 
@@ -277,8 +283,7 @@ describe.each(LOCALES)('the Chimera Ant stories in %s', (locale) => {
       expect(
         before.stories.some(
           (entry) =>
-            ownerIds(entry).includes(row.character.id)
-            && entry.title === row.story.title[locale],
+            ownerIds(entry).includes(row.character.id) && entry.title === title,
         ),
       ).toBe(false)
     },

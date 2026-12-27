@@ -845,14 +845,18 @@ arc's own first appearance (owner, 2026-12-13, #2043). The banner then says how
 far the bands open (`visitor.arc`). Under the bands come the chronicle stories
 told in the arc (#1999): every story the reader has reached whose gate lies in
 the stretch, in the reader's unit, in story order. Stories several chronicles
-file at the same gate under the same English title are one event, sent once with
-every character whose chronicle tells it, so stories that share such a key must
-be one scene: one shared text, or a group pinned in `SAME_SCENE_GROUPS` in
-`src/data/archive.test.ts` (#2136). The home page gathers its stories, and ranks
-its cast, by the same rule (`eventsOf`, #2244, #2245). Markers resolve as on a
-character's chronicle. The first five come with the page and the rest through
-`loadArcStories` on the reader's click. A covered story is in no list and no
-count, as on a character's page, so the fog block counts the bands alone.
+file at the same gate under the same `event` key (#2046), or without one the
+same English title, are one event, sent once with every character whose
+chronicle tells it: the first story filed is the one shown, and the subjects
+stand in the order filed. So stories that share a title and gate must be one
+scene, with one shared text or a group pinned in `SAME_SCENE_GROUPS` in
+`src/data/archive.test.ts` (#2136), and stories that share a key must be one
+scene at one gate. The key never leaves the server. The home page gathers its
+stories, and ranks its cast, by the same rule (`eventsOf`, #2244, #2245).
+Markers resolve as on a character's chronicle. The first five come with the page
+and the rest through `loadArcStories` on the reader's click. A covered story is
+in no list and no count, as on a character's page, so the fog block counts the
+bands alone.
 
 Factions (#2005) are records of kind `faction`, whose id is the group's: the one
 its members' affiliation entries tag (`Affiliation.factions`) and its body of
@@ -923,8 +927,7 @@ with no bookmark past the demo, where that call would not send the page's
 (#2385). A character's facts link the factions they belong to now that the
 reader has opened (`factionLinks`, the same rule): the affiliation line itself
 when it is a faction's name and nothing more, else a row of their own; a seat
-leaves out its body's name when that body is the one faction linked. Factions
-have no social pictures yet.
+leaves out its body's name when that body is the one faction linked.
 
 Content routes are `/<series>/<locale>/…`; `/<locale>` is the hub and hosts
 legal/privacy pages. Unknown series and locales return 404. A 404 without a
@@ -1008,16 +1011,17 @@ record's first drawing, never a redrawing, and prints the name and one line of
 the page a link preview fetches with no bookmark (`pageReader`, drawn at the
 record's first appearance in both media): a character's epithet, else its role;
 a fruit's type; an ability's Nen type, else its kind; a place's form and region;
-a ship's kind; where an arc or a season runs (#2038), not its saga, whose name
-can tell what a later arc holds. Factions have none yet (#2471). So a card says
-what the page's title says, the record's own name where the anime names it
-otherwise (Hagya, not Leol, which the manga gives only at chapter 240), and
-`scripts/og-images.test.mjs` holds the two equal for every such record and every
-record of one source only, whose page and card are its source's reader's at the
-record's threshold. Re-run the script after changing a record, a first drawing,
-a layout, a hub emblem, a theme, a series' name, the site cards' words or a
-font. It draws only what changed. `scripts/og-images.test.mjs` fails while a
-picture is missing, stale or orphaned.
+a ship's or a faction's kind; where an arc or a season runs (#2038), not its
+saga, whose name can tell what a later arc holds. No word of a name is ever
+broken in two, except a compound at its hyphen: a long one shrinks the name. So
+a card says what the page's title says, the record's own name where the anime
+names it otherwise (Hagya, not Leol, which the manga gives only at chapter 240),
+and `scripts/og-images.test.mjs` holds the two equal for every such record and
+every record of one source only, whose page and card are its source's reader's
+at the record's threshold. Re-run the script after changing a record, a first
+drawing, a layout, a hub emblem, a theme, a series' name, the site cards' words
+or a font. It draws only what changed. `scripts/og-images.test.mjs` fails while
+a picture is missing, stale or orphaned.
 
 ## Localization
 
@@ -1340,7 +1344,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Saga modules           | 6                                                                                       |
 | Line drawings          | 478, one per record and 6 for the seasons' headings, plus 304 redrawings of 216 records |
 | Chronicle stories      | 2873, for 321 characters                                                                |
-| Dated timelines        | 1683                                                                                    |
+| Dated timelines        | 1687                                                                                    |
 | Affiliation steps      | 407                                                                                     |
 | Status steps           | 649                                                                                     |
 | Later visits to places | 50                                                                                      |

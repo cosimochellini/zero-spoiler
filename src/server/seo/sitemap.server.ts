@@ -134,14 +134,12 @@ function suffixes(archive: ReaderArchive, regions: string[]): Suffix[] {
         slug,
       )
     : []),
-    // The factions (#2005), with no picture yet (#2471).
     ...(hasPage(series, 'factions') ?
-      [
-        { path: '/factions' },
-        ...entities.flatMap(({ id, kind }) =>
-          kind === 'faction' ? { path: `/factions/${id}` } : [],
-        ),
-      ]
+      pathsFor(
+        '/factions',
+        entities.filter(({ kind }) => kind === 'faction'),
+        slug,
+      )
     : []),
   ]
 }

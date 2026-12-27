@@ -25,7 +25,7 @@ import {
   waypointOf,
 } from './project.server'
 import { atDemoEnd, coveredOf, drawnAsList, type Reader } from './reader.server'
-import { cardlessPage, type RecordPageOptions } from './recordPage.server'
+import { recordPage, type RecordPageOptions } from './recordPage.server'
 
 /**
  * What the factions' index, a faction's own page and a character's links to
@@ -70,12 +70,12 @@ function factionOf(id: string, r: Reader): Entity | undefined {
 
 /**
  * A faction's page, or `undefined` for an id that is no faction: the route
- * turns that into its 404. The head keeps the site's card: factions have no
- * social pictures yet (#2471). Its bands come apart
- * (`factionBands`), as an arc page's do.
+ * turns that into its 404. Its bands come apart (`factionBands`), as an arc
+ * page's do.
  */
 export function factionPage(id: string, r: Reader): FactionPage | undefined {
-  return cardlessPage(factionRecord(id, r), r)
+  const page = factionRecord(id, r)
+  return page === undefined ? undefined : recordPage(page, r)
 }
 
 /**

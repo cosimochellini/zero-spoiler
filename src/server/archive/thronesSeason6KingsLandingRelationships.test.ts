@@ -865,12 +865,21 @@ const BOOKS_ONLY = [
 ]
 
 /**
- * Steps another group’s table pins: Jaime’s show side from "The Broken Man"
+ * Steps another group’s table pins: Varys’s show side is the Meereen
+ * group’s (#1968, thronesSeason6MeereenRelationships.test.ts). Jaime’s show side from "The Broken Man"
  * (57) and his book side are the Riverlands group’s (#1970,
  * thronesSeason6RiverlandsRelationships.test.ts).
  */
 const PINNED_ELSEWHERE: Record<string, string[]> = {
   'jaime-lannister': ['episode 57', 'episode 58', 'episode 60', 'chapter 320'],
+  'varys': [
+    'episode 51',
+    'episode 52',
+    'episode 53',
+    'episode 55',
+    'episode 58',
+    'episode 60',
+  ],
 }
 
 describe('Game of Thrones sixth-stage King’s Landing pin table', () => {
