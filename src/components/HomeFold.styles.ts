@@ -4,8 +4,8 @@ import {
   color,
   dur,
   ease,
+  FIT,
   font,
-  LARGE_TEXT,
   leading,
   radius,
   rule,
@@ -106,8 +106,7 @@ export const styles = stylex.create({
     color: color.ink,
     fontFamily: font.display,
     fontSize: {
-      'default': text.display,
-      [LARGE_TEXT.phone]: `min(${text.display}, 14vw)`,
+      'default': FIT.display,
       '@media (min-width: 40rem)': text.hero,
     },
     fontStretch: {

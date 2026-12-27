@@ -4,6 +4,7 @@ import type { ReactElement, ReactNode } from 'react'
 import { settleStyles } from '~/styles/settle'
 import {
   color,
+  FIT,
   font,
   LARGE_TEXT,
   leading,
@@ -88,7 +89,7 @@ const styles = stylex.create({
   title: {
     color: color.ink,
     fontFamily: font.display,
-    fontSize: `min(${text.xl}, 14vw)`,
+    fontSize: FIT.xl,
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,

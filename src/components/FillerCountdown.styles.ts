@@ -3,6 +3,7 @@ import * as stylex from '@stylexjs/stylex'
 import type { FillerKind } from '~/lib/view/filler'
 import {
   color,
+  FIT,
   font,
   LARGE_TEXT,
   leading,
@@ -28,10 +29,7 @@ export const styles = stylex.create({
   sentence: {
     color: color.ink,
     fontFamily: font.display,
-    fontSize: {
-      'default': `min(${text.xl}, 14vw)`,
-      '@media (min-width: 40rem)': text.display,
-    },
+    fontSize: { 'default': FIT.xl, '@media (min-width: 40rem)': text.display },
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,

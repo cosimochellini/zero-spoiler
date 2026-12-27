@@ -34,7 +34,7 @@ import { RecordBackLink } from '~/routes/$series/$locale/-back'
 import { recordStyles } from '~/routes/$series/$locale/-record.styles'
 import { RelationshipBand } from '~/routes/$series/$locale/characters/-$id.relationships'
 import { stickyStyles } from '~/styles/sticky'
-import { LARGE_TEXT, space, text } from '~/styles/tokens.stylex'
+import { FIT, LARGE_TEXT, space, text } from '~/styles/tokens.stylex'
 import {
   at,
   fruit,
@@ -310,6 +310,8 @@ async function styled(name: string): Promise<string[]> {
   return stylex.props(styles[style]).className?.split(' ') ?? []
 }
 
+const NARROW = '@container (max-width: 239.99px)'
+
 /** What #2478 adds for the bookmark dialog, the listings and the homes. */
 const listing = stylex.create({
   // The dialog: one unit to a row, the marker as tall as its unit.
@@ -366,10 +368,21 @@ const listing = stylex.create({
   number: {
     fontSize: {
       [LARGE_TEXT.phone]: `min(${text.display}, (100cqi - 112px - 2 * ${space.xs2}) / 2.8)`,
+      [NARROW]: `min(${text.display}, 100cqi / 2.8)`,
       default: text.display,
     },
   },
   standingTrack: { height: { [LARGE_TEXT.phone]: '142px', default: '50px' } },
+  // Below 240px a row would leave the number under 40px.
+  ownRow: {
+    flexBasis: { [NARROW]: '100%', default: 'auto' },
+    order: { [NARROW]: -1, default: 0 },
+  },
+  standsOver: { order: { [NARROW]: -1, default: 0 } },
+  twoRows: {
+    flexWrap: { [NARROW]: 'wrap', default: 'nowrap' },
+    width: { [NARROW]: '100%', default: 'auto' },
+  },
   closeSteppers: { gap: { [LARGE_TEXT.phone]: space.xs2, default: space.md } },
 
   arc: {
@@ -437,53 +450,39 @@ const listing = stylex.create({
   },
   chip: {
     display: { [LARGE_TEXT.phone]: 'inline-grid', default: 'inline-flex' },
-    fontSize: `min(${text.base}, 7.8vw)`,
+    fontSize: FIT.base,
   },
   underLabel: { gridColumnStart: '2' },
 })
 
 /** The largest a line is set, so that its longest word fits a phone's line. */
 const sizes = stylex.create({
+  unit: { fontSize: FIT.base },
   arc: {
-    fontSize: {
-      'default': `min(${text.lg}, 9.6vw)`,
-      '@media (min-width: 40rem)': text.xl,
-    },
+    fontSize: { 'default': FIT.lg, '@media (min-width: 40rem)': text.xl },
   },
-  saga: { fontSize: `min(${text.xl}, 13.5vw)` },
-  ability: { fontSize: `min(${text.lg}, 9.6vw)` },
-  card: { fontSize: `min(${text.lg}, 9.5vw)` },
+  saga: { fontSize: FIT.xl },
+  ability: { fontSize: FIT.lg },
+  card: { fontSize: FIT.lg },
   fold: {
     fontSize: {
-      'default': text.display,
-      [LARGE_TEXT.phone]: `min(${text.display}, 14vw)`,
+      'default': FIT.display,
       '@media (min-width: 40rem)': text.hero,
     },
   },
   group: {
-    fontSize: {
-      'default': `min(${text.xl}, 12vw)`,
-      '@media (min-width: 40rem)': text.display,
-    },
+    fontSize: { 'default': FIT.xl, '@media (min-width: 40rem)': text.display },
   },
-  head: { fontSize: `min(${text.lg}, 10vw)` },
-  hero: {
-    fontSize: {
-      [LARGE_TEXT.phone]: `min(${text.hero}, 14vw)`,
-      default: text.hero,
-    },
-  },
-  label: { fontSize: `min(${text.xs}, 6.8vw)` },
-  page: { fontSize: `min(${text.xl}, 14vw)` },
-  record: { fontSize: `min(${text.lg}, 9.4vw)` },
-  row: { fontSize: `min(${text.base}, 9.2vw)` },
+  head: { fontSize: FIT.lg },
+  hero: { fontSize: FIT.hero },
+  label: { fontSize: FIT.xs },
+  page: { fontSize: FIT.xl },
+  record: { fontSize: FIT.lg },
+  row: { fontSize: FIT.base },
   sentence: {
-    fontSize: {
-      'default': `min(${text.xl}, 14vw)`,
-      '@media (min-width: 40rem)': text.display,
-    },
+    fontSize: { 'default': FIT.xl, '@media (min-width: 40rem)': text.display },
   },
-  shelf: { fontSize: `min(${text.xl}, 13vw)` },
+  shelf: { fontSize: FIT.xl },
 })
 
 describe('large text on the dialog, the listings and the homes', () => {
@@ -493,6 +492,7 @@ describe('large text on the dialog, the listings and the homes', () => {
     ['the head’s room', 'BookmarkDialog head', listing.freeHead],
     ['the dialog’s words', 'BookmarkDialog panel', rules.breaksLarge],
     ['the dialog’s title', 'BookmarkDialog title', sizes.shelf],
+    ['a unit’s name', 'BookmarkDialog modeLabel', sizes.unit],
     ['the units', 'BookmarkDialog track', listing.units],
     ['the units’ rows', 'BookmarkDialog track', listing.evenRows],
     ['two units', 'BookmarkDialog trackWithoutSeasons', listing.twoUnits],
@@ -549,6 +549,9 @@ describe('large text on the dialog, the listings and the homes', () => {
     ['the counter’s width', counterStyles.counter, listing.ruler],
     ['the number', counterStyles.number, listing.number],
     ['the steppers', counterStyles.stepper, listing.closeSteppers],
+    ['the steppers’ rows', counterStyles.stepper, listing.twoRows],
+    ['the number’s row', counterStyles.roll, listing.ownRow],
+    ['the counter’s column', counterStyles.counter, rules.column],
     ['a sticky head', stickyStyles.bar, listing.unpinned],
     ['an open saga’s head', stickyStyles.whileOpen, listing.unpinnedOpen],
   ])('keeps %s inside the screen', (_, style, rule) => {
@@ -702,11 +705,18 @@ describe('large text on the dialog, the listings and the homes', () => {
       listing.number,
       listing.closeSteppers,
       listing.standingTrack,
+      listing.standsOver,
     ]) {
       expect(
         shapes.filter((shape) => shape.includes(` ${nameOf(rule)} `)),
       ).toHaveLength(1)
     }
+
+    // The skeleton, its blocks, the counter and the actions: none grows past
+    // the dialog with its widest line.
+    expect(
+      shapes.filter((shape) => shape.includes(` ${nameOf(rules.column)} `)),
+    ).toHaveLength(4)
   })
 
   it('puts a chip’s count under its label', () => {

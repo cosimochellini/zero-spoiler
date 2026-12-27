@@ -100,8 +100,14 @@ const breathe = stylex.keyframes({
   to: { opacity: 0.45 },
 })
 
+// Never wider than the dialog, whatever the text's size.
+const ONE_COLUMN = 'minmax(0, 1fr)'
+
+// As the counter's (BookmarkCounter.styles.ts).
+const NARROW = '@container (max-width: 239.99px)'
+
 const styles = stylex.create({
-  skeleton: { display: 'grid' },
+  skeleton: { display: 'grid', gridTemplateColumns: ONE_COLUMN },
   // Out of sight and still read: the one line a screen reader gets.
   hidden: {
     overflow: 'hidden',
@@ -111,7 +117,7 @@ const styles = stylex.create({
     height: '1px',
     width: '1px',
   },
-  blocks: { gap: space.lg, display: 'grid' },
+  blocks: { gap: space.lg, display: 'grid', gridTemplateColumns: ONE_COLUMN },
   block: {
     borderRadius: radius.input,
     animationDirection: 'alternate',
@@ -124,6 +130,7 @@ const styles = stylex.create({
     animationTimingFunction: 'ease-in-out',
     backgroundColor: color.rule,
     display: 'block',
+    maxWidth: '100%',
   },
   // Each block is sized to the control it stands for: the line of a label,
   // the 44px segments plus their track, the 56px steppers, the numeral at
@@ -138,6 +145,7 @@ const styles = stylex.create({
     gap: space.xs,
     containerType: 'inline-size',
     display: 'grid',
+    gridTemplateColumns: ONE_COLUMN,
     justifyItems: 'center',
   },
   label: { height: '1.25rem', maxWidth: '80%', width: '14rem' },
@@ -145,19 +153,30 @@ const styles = stylex.create({
     gap: { [LARGE_TEXT.phone]: space.xs2, default: space.md },
     alignItems: 'center',
     display: 'flex',
+    flexWrap: { [NARROW]: 'wrap', default: 'nowrap' },
+    justifyContent: 'center',
+    width: { [NARROW]: '100%', default: 'auto' },
   },
   step: { borderRadius: radius.pill, height: '56px', width: '56px' },
   number: {
+    marginInline: { [NARROW]: `calc((100% - 2.6em) / 2)`, default: 0 },
     fontSize: {
       [LARGE_TEXT.phone]: `min(${text.display}, (100cqi - 112px - 2 * ${space.xs2}) / 2.8)`,
+      [NARROW]: `min(${text.display}, 100cqi / 2.8)`,
       default: text.display,
     },
+    order: { [NARROW]: -1, default: 0 },
     height: '1.1em',
     width: '2.6em',
   },
   saga: { marginBlock: space.xs2, height: text.xs, width: '10rem' },
   hint: { marginBlock: space.xs2, height: text.base, width: '6rem' },
-  actions: { gap: space.xs, display: 'grid', justifyItems: 'center' },
+  actions: {
+    gap: space.xs,
+    display: 'grid',
+    gridTemplateColumns: ONE_COLUMN,
+    justifyItems: 'center',
+  },
   // The forget line is there only when there is a bookmark to forget.
   forget: { marginBlock: space.sm, height: text.base, width: '10rem' },
   save: { borderRadius: radius.input, height: '52px', width: '100%' },

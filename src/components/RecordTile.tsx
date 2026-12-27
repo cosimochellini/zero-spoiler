@@ -14,13 +14,13 @@ import {
   color,
   dur,
   ease,
+  FIT,
   font,
   LARGE_TEXT,
   leading,
   radius,
   rule,
   space,
-  text,
 } from '~/styles/tokens.stylex'
 
 /** The slot to file, and how to ask for what fills it. */
@@ -208,7 +208,7 @@ const styles = stylex.create({
   name: {
     color: color.ink,
     fontFamily: font.display,
-    fontSize: `min(${text.lg}, 9.4vw)`,
+    fontSize: FIT.lg,
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,

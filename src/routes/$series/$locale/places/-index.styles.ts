@@ -4,6 +4,7 @@ import {
   color,
   dur,
   ease,
+  FIT,
   font,
   leading,
   radius,
@@ -96,7 +97,7 @@ export const styles = stylex.create({
   name: {
     color: { 'default': color.ink, ':is(a:hover *)': color.accent },
     fontFamily: font.display,
-    fontSize: `min(${text.lg}, 10vw)`,
+    fontSize: FIT.lg,
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,

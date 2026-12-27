@@ -4,6 +4,7 @@ import {
   color,
   dur,
   ease,
+  FIT,
   font,
   LARGE_TEXT,
   leading,
@@ -61,10 +62,7 @@ export const styles = stylex.create({
   headline: {
     color: color.ink,
     fontFamily: font.display,
-    fontSize: {
-      [LARGE_TEXT.phone]: `min(${text.hero}, 14vw)`,
-      default: text.hero,
-    },
+    fontSize: FIT.hero,
     fontWeight: 800,
     letterSpacing: '-0.035em',
     lineHeight: leading.display,
@@ -240,7 +238,7 @@ export const styles = stylex.create({
   shelfTitle: {
     color: color.ink,
     fontFamily: font.display,
-    fontSize: `min(${text.xl}, 13vw)`,
+    fontSize: FIT.xl,
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,

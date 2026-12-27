@@ -5,6 +5,7 @@ import {
   color,
   dur,
   ease,
+  FIT,
   font,
   LARGE_TEXT,
   radius,
@@ -215,7 +216,7 @@ const styles = stylex.create({
     // the longest Nen type, "Materializzazione", in one piece.
     columnGap: { [LARGE_TEXT.phone]: space.xs2, default: space.xs },
     display: { [LARGE_TEXT.phone]: 'inline-grid', default: IN_A_ROW },
-    fontSize: `min(${text.base}, 7.8vw)`,
+    fontSize: FIT.base,
     gridTemplateColumns: 'auto minmax(0, 1fr)',
     rowGap: 0,
   },

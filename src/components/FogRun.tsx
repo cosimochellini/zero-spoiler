@@ -9,13 +9,13 @@ import type { BookmarkMode } from '~/lib/progress/episode'
 import { type Gated, thresholdIn } from '~/lib/progress/spoiler'
 import {
   color,
+  FIT,
   font,
   LARGE_TEXT,
   leading,
   radius,
   rule,
   space,
-  text,
 } from '~/styles/tokens.stylex'
 
 /** A run of covered entries: their thresholds, or the numbers themselves. */
@@ -109,7 +109,7 @@ const styles = stylex.create({
   line: {
     color: color.ink2,
     fontFamily: font.display,
-    fontSize: `min(${text.lg}, 10vw)`,
+    fontSize: FIT.lg,
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,

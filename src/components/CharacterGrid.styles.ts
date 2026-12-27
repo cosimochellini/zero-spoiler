@@ -2,6 +2,7 @@ import * as stylex from '@stylexjs/stylex'
 
 import {
   color,
+  FIT,
   font,
   LARGE_TEXT,
   leading,
@@ -35,7 +36,7 @@ export const styles = stylex.create({
   partTitle: {
     color: color.ink,
     fontFamily: font.display,
-    fontSize: `min(${text.xl}, 12vw)`,
+    fontSize: FIT.xl,
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,
@@ -81,7 +82,7 @@ export const styles = stylex.create({
     overflow: 'hidden',
     color: color.ink,
     fontFamily: font.display,
-    fontSize: `min(${text.lg}, 10vw)`,
+    fontSize: FIT.lg,
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,

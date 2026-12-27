@@ -10,6 +10,7 @@ import { dossierStyles as styles } from '~/routes/$series/$locale/-record.parts.
 import { settleStyles } from '~/styles/settle'
 import {
   color,
+  FIT,
   font,
   LARGE_TEXT,
   leading,
@@ -131,7 +132,7 @@ function RelationshipCard({ relation }: RelationshipCardProps): ReactElement {
 const relations = stylex.create({
   // One long word in English: large text scales it down, to keep it whole on a
   // 320 px phone. At 240 px it still breaks.
-  title: { fontSize: `min(${text.xl}, 11.7vw)` },
+  title: { fontSize: FIT.xl },
   list: {
     margin: 0,
     padding: 0,

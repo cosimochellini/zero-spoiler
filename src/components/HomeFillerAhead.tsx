@@ -20,6 +20,7 @@ import {
   color,
   dur,
   ease,
+  FIT,
   font,
   LARGE_TEXT,
   leading,
@@ -158,7 +159,7 @@ const styles = stylex.create({
   title: {
     color: color.accent,
     fontFamily: font.display,
-    fontSize: `min(${text.xl}, 13vw)`,
+    fontSize: FIT.xl,
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,

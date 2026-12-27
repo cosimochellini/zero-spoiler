@@ -247,6 +247,11 @@ largest; the clamps are in `src/styles/tokens.stylex.ts` and
 - **Label** (600, uppercase, tracked): the word above or beside a value.
 - **Numeral** and **Micro** (mono, tabular figures): numbers.
 
+A heading or a name that takes the page's width is set in `FIT`, the same steps
+held to a share of the screen when large text would leave their longest words no
+room on a phone's line. No size goes under the one the usual text has, and at
+320px each still grows by half at 200% (WCAG 1.4.4, #2478).
+
 Headings balance their lines, and running text wraps `pretty`, so neither ends
 on one short word (`src/styles/global.css`, `src/routes/__root.tsx`).
 
@@ -286,9 +291,8 @@ one `min-height: 32rem` paired with 40rem for a listing's controls, and the site
 bar's `max-width` queries (`BAR` in `tokens.stylex.ts`), where large text on a
 phone sets the wordmark on a row of its own and `pin.bar` grows with it (#1558),
 and `LARGE_TEXT` in the same file, a phone whose text the reader has enlarged,
-where tiles stack and a size may be `min(<token>, <n>vw)` so that a long word
-stays whole (#2416, #2478). `.impeccable/design.json` lists each with its use.
-40rem is the line between a phone and a wider window.
+where tiles stack (#2416, #2478). `.impeccable/design.json` lists each with its
+use. 40rem is the line between a phone and a wider window.
 
 ## Elevation & Depth
 

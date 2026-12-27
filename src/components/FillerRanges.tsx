@@ -9,6 +9,7 @@ import type { SkipGroup } from '~/lib/view/filler'
 import { stickyStyles } from '~/styles/sticky'
 import {
   color,
+  FIT,
   font,
   LARGE_TEXT,
   leading,
@@ -96,7 +97,7 @@ const styles = stylex.create({
     overflow: 'hidden',
     color: color.ink,
     fontFamily: font.display,
-    fontSize: `min(${text.lg}, 10vw)`,
+    fontSize: FIT.lg,
     fontWeight: 800,
     letterSpacing: '-0.01em',
     lineHeight: leading.heading,

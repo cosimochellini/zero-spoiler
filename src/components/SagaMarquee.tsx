@@ -13,8 +13,8 @@ import { useDrawing } from '~/lib/view/drawings'
 import type { FruitMarqueeView, FruitView } from '~/lib/view/records'
 import {
   color,
+  FIT,
   font,
-  LARGE_TEXT,
   leading,
   radius,
   rule,
@@ -218,10 +218,7 @@ const styles = stylex.create({
   title: {
     color: color.ink,
     fontFamily: font.display,
-    fontSize: {
-      [LARGE_TEXT.phone]: `min(${text.display}, 14vw)`,
-      default: text.display,
-    },
+    fontSize: FIT.display,
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.display,

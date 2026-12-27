@@ -17,6 +17,7 @@ import {
   color,
   dur,
   ease,
+  FIT,
   font,
   LARGE_TEXT,
   leading,
@@ -189,7 +190,7 @@ const styles = stylex.create({
   sagaName: {
     color: color.ink,
     fontFamily: font.display,
-    fontSize: `min(${text.xl}, 13.5vw)`,
+    fontSize: FIT.xl,
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,
@@ -272,10 +273,7 @@ const styles = stylex.create({
   name: {
     color: { 'default': color.ink, ':is(a:hover *)': color.accent },
     fontFamily: font.display,
-    fontSize: {
-      'default': `min(${text.lg}, 9.6vw)`,
-      '@media (min-width: 40rem)': text.xl,
-    },
+    fontSize: { 'default': FIT.lg, '@media (min-width: 40rem)': text.xl },
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,
@@ -289,7 +287,7 @@ const styles = stylex.create({
   spanLabel: {
     color: color.muted,
     fontFamily: font.body,
-    fontSize: `min(${text.xs}, 6.8vw)`,
+    fontSize: FIT.xs,
     fontWeight: 600,
     letterSpacing: '0.08em',
     lineHeight: leading.body,
