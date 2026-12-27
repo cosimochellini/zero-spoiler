@@ -26,11 +26,10 @@ export interface CharacterCardListProps {
 }
 
 /**
- * The grid the cards sit on: two across on a phone, one in
- * large text, up to five on a wide
- * page, every column the same width. `minmax(0, 1fr)` rather than `1fr`
- * because each cell holds a drawing, and a bare `1fr` track lets a long name
- * push the row past the viewport.
+ * The grid the cards sit on: two across on a phone, one with large text, up
+ * to five on a wide page, every column the same width. `minmax(0, 1fr)`
+ * rather than `1fr` because each cell holds a drawing, and a bare `1fr`
+ * track lets a long name push the row past the viewport.
  *
  * A module of its own, not part of `CharacterGrid`: a fruit's eaters and an
  * ability's holders sit on this grid and import nothing else of the
