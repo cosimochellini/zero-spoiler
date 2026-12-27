@@ -923,8 +923,7 @@ with no bookmark past the demo, where that call would not send the page's
 (#2385). A character's facts link the factions they belong to now that the
 reader has opened (`factionLinks`, the same rule): the affiliation line itself
 when it is a faction's name and nothing more, else a row of their own; a seat
-leaves out its body's name when that body is the one faction linked. Factions
-have no social pictures yet.
+leaves out its body's name when that body is the one faction linked.
 
 Content routes are `/<series>/<locale>/…`; `/<locale>` is the hub and hosts
 legal/privacy pages. Unknown series and locales return 404. A 404 without a
@@ -1008,16 +1007,17 @@ record's first drawing, never a redrawing, and prints the name and one line of
 the page a link preview fetches with no bookmark (`pageReader`, drawn at the
 record's first appearance in both media): a character's epithet, else its role;
 a fruit's type; an ability's Nen type, else its kind; a place's form and region;
-a ship's kind; where an arc or a season runs (#2038), not its saga, whose name
-can tell what a later arc holds. Factions have none yet (#2471). So a card says
-what the page's title says, the record's own name where the anime names it
-otherwise (Hagya, not Leol, which the manga gives only at chapter 240), and
-`scripts/og-images.test.mjs` holds the two equal for every such record and every
-record of one source only, whose page and card are its source's reader's at the
-record's threshold. Re-run the script after changing a record, a first drawing,
-a layout, a hub emblem, a theme, a series' name, the site cards' words or a
-font. It draws only what changed. `scripts/og-images.test.mjs` fails while a
-picture is missing, stale or orphaned.
+a ship's or a faction's kind; where an arc or a season runs (#2038), not its
+saga, whose name can tell what a later arc holds. No word of a name is ever
+broken in two, except a compound at its hyphen: a long one shrinks the name. So
+a card says what the page's title says, the record's own name where the anime
+names it otherwise (Hagya, not Leol, which the manga gives only at chapter 240),
+and `scripts/og-images.test.mjs` holds the two equal for every such record and
+every record of one source only, whose page and card are its source's reader's
+at the record's threshold. Re-run the script after changing a record, a first
+drawing, a layout, a hub emblem, a theme, a series' name, the site cards' words
+or a font. It draws only what changed. `scripts/og-images.test.mjs` fails while
+a picture is missing, stale or orphaned.
 
 ## Localization
 
