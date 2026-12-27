@@ -38,15 +38,13 @@
       "moqorro": "#1944",
       "yezzan-zo-qaggaz": "#1944",
       "ben-plumm": "#1944",
-      "harry-strickland": "#1944",
-      "randyll-tarly": "#1944"
+      "harry-strickland": "#1944"
     },
     "deathDrawing": {},
     "leadsNamed": {
       "season-6:euron-greyjoy": "#1944",
       "season-6:moro": "#1944",
-      "season-6:quentyn-martell": "#1944",
-      "season-6:doran-martell": "#1944"
+      "season-6:quentyn-martell": "#1944"
     },
     "features": {
       "bounty": "ruling:src/lib/progress/series.ts",
