@@ -5,7 +5,14 @@ import { CharacterCard } from '~/components/CharacterCard'
 import { useT } from '~/i18n/LocaleContext'
 import type { CharacterView } from '~/lib/view/records'
 import { settleStyles } from '~/styles/settle'
-import { color, font, leading, space, text } from '~/styles/tokens.stylex'
+import {
+  color,
+  font,
+  LARGE_TEXT,
+  leading,
+  space,
+  text,
+} from '~/styles/tokens.stylex'
 
 /** A row of crests under one of the home's two character headings. */
 export interface HomeCastProps {
@@ -117,6 +124,7 @@ const styles = stylex.create({
     display: 'grid',
     gridTemplateColumns: {
       'default': 'repeat(2, minmax(0, 1fr))',
+      [LARGE_TEXT.phone]: 'minmax(0, 1fr)',
       '@media (min-width: 40rem)': 'repeat(3, minmax(0, 1fr))',
       '@media (min-width: 60rem)': 'repeat(6, minmax(0, 1fr))',
     },

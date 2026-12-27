@@ -2,6 +2,7 @@ import * as stylex from '@stylexjs/stylex'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 
 import type { Bookmark } from '~/lib/progress/episode'
+import { GAME_OF_THRONES_SERIES, ONE_PIECE_SERIES } from '~/lib/progress/series'
 import type { PlaceChartView } from '~/lib/view/places'
 import { placePage } from '~/server/archive/placePage.server'
 import { placesPage } from '~/server/archive/places.server'
@@ -13,14 +14,13 @@ import { loadedSeries } from '~/test/series'
 import { MAP } from './maps/one-piece'
 import { PlaceMap } from './PlaceMap'
 import { stretchOf } from './placeMapStretch'
+import { styles as chart } from './SeaChart.styles'
 
 /**
  * The names on a One Piece place's map on a phone (#2408): none on another,
  * and the page's own always there. Read from what the map draws, not from the
  * rule that leaves a name out.
  */
-
-const { archive } = loadedSeries('one-piece')
 
 /** The map's width, inside its border, on screens of 320 and 390 px. */
 const SMALL = 286
@@ -144,21 +144,29 @@ interface Drawn extends Size {
   y: number
 }
 
-/** A place's map as its page sends it; `null` under fog. */
-function mapOf(id: string, { bookmark, locale }: Ask): null | PlaceChartView {
-  const page = placePage(id, readerFor(archive, bookmark, locale))
-
-  return page !== undefined && 'detail' in page ? page.detail.chart : null
+/** The series with a world map: one with a route, one without. */
+const SERIES = {
+  'game-of-thrones': GAME_OF_THRONES_SERIES,
+  'one-piece': ONE_PIECE_SERIES,
 }
+type Mapped = keyof typeof SERIES
 
-/** Every place with a map there, by id. */
-function mapsAt(ask: Ask): [string, PlaceChartView][] {
-  const { open } = placesPage(readerFor(archive, ask.bookmark, ask.locale))
+/** Every place with a map there, by id, as its page sends it: none under fog. */
+function mapsAt(
+  { bookmark, locale }: Ask,
+  slug: Mapped = 'one-piece',
+): [string, PlaceChartView][] {
+  const reader = readerFor(loadedSeries(slug).archive, bookmark, locale)
 
-  return open.flatMap(({ id }): [string, PlaceChartView][] => {
-    const map = mapOf(id, ask)
-    return map === null ? [] : [[id, map]]
-  })
+  return placesPage(reader).open.flatMap(
+    ({ id }): [string, PlaceChartView][] => {
+      const page = placePage(id, reader)
+      const map =
+        page !== undefined && 'detail' in page ? page.detail.chart : null
+
+      return map === null ? [] : [[id, map]]
+    },
+  )
 }
 
 /** The whole world's size round a map this wide. */
@@ -252,6 +260,56 @@ function covered(names: Drawn[], text = 1): string[] {
       .map((b) => `${a.id} on ${b.id}`),
   )
 }
+
+/** The points the own dot is read at: at the middle ones the fog has dots too. */
+const POINTS: { at: string; bookmark: Bookmark; slug: Mapped }[] = [
+  ...BOOKMARKS.map((ask) => ({ ...ask, slug: 'one-piece' as const })),
+  {
+    at: 'episode 73',
+    bookmark: { mode: 'episode', episode: 73 },
+    slug: 'game-of-thrones',
+  },
+  {
+    at: 'chapter 344',
+    bookmark: { mode: 'chapter', chapter: 344 },
+    slug: 'game-of-thrones',
+  },
+]
+
+// Nothing on the map has a level of its own, so the last drawn is on top.
+describe('the page’s own dot on a place’s map', { timeout: 60_000 }, () => {
+  it.each(POINTS)(
+    'is drawn over every other, in $slug at $at',
+    ({ bookmark, slug }) => {
+      const maps = mapsAt({ bookmark, locale: 'en' }, slug)
+
+      expect(maps.length).toBeGreaterThan(20)
+
+      const own = namesOf(chart.dotHere)
+      for (const [id, map] of maps) {
+        const { container, unmount } = renderWithProviders(
+          <PlaceMap
+            label="map"
+            map={map}
+          />,
+          { path: `/${slug}/en/places/${id}`, series: SERIES[slug] },
+        )
+        const dots = [
+          ...container.querySelectorAll(':scope [role="img"] > div > span'),
+        ]
+
+        expect(dots.length, id).toBeGreaterThanOrEqual(map.route.length)
+        expect(dots.at(-1), id).toHaveClass(own)
+        expect(
+          container.querySelectorAll(`.${own.replaceAll(' ', '.')}`),
+          id,
+        ).toHaveLength(1)
+
+        unmount()
+      }
+    },
+  )
+})
 
 describe(
   'the names on a One Piece place’s map on a phone',

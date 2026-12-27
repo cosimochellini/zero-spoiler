@@ -6,6 +6,7 @@ import {
   dur,
   ease,
   font,
+  LARGE_TEXT,
   radius,
   rule,
   space,
@@ -190,7 +191,7 @@ const styles = stylex.create({
     transitionDuration: dur.micro,
     transitionProperty: 'color, border-color, background-color, transform',
     transitionTimingFunction: ease.out,
-    whiteSpace: 'nowrap',
+    whiteSpace: { [LARGE_TEXT.phone]: 'normal', default: 'nowrap' },
     minHeight: TAP.target,
   },
   chip: {

@@ -280,6 +280,15 @@ export const pin = stylex.defineVars({
 })
 
 /**
+ * A phone with large text: under 15 text widths across, a 390 px screen at 200%
+ * included and one of 240 px at the usual size not. The longest link kept on
+ * one line, the footer's in Italian, is wider than the page there (#2416).
+ */
+export const LARGE_TEXT = stylex.defineConsts({
+  phone: '@media (max-width: 14.99rem)',
+})
+
+/**
  * The window in which a listing's control bar pins whole: wide and tall
  * enough to spare it. In a narrower or shorter one it pins only its folded
  * row (`ControlBar`), and a places index's group heads do not pin at all,

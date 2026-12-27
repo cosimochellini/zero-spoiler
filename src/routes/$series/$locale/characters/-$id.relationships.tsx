@@ -11,6 +11,7 @@ import { settleStyles } from '~/styles/settle'
 import {
   color,
   font,
+  LARGE_TEXT,
   leading,
   radius,
   rule,
@@ -48,7 +49,7 @@ export function RelationshipBand({
       <div {...stylex.props(styles.bandHead)}>
         <h2
           id="relationships"
-          {...stylex.props(styles.sectionTitle)}
+          {...stylex.props(styles.sectionTitle, relations.title)}
         >
           {t('character.relationshipsTitle')}
         </h2>
@@ -128,9 +129,14 @@ function RelationshipCard({ relation }: RelationshipCardProps): ReactElement {
 }
 
 const relations = stylex.create({
+  // One long word in English: large text scales it down, to keep it whole on a
+  // 320 px phone. At 240 px it still breaks.
+  title: { fontSize: `min(${text.xl}, 11.7vw)` },
   list: {
     margin: 0,
     padding: 0,
+    // Half the page's gutter goes to the cards there, so long words fit.
+    marginInline: { [LARGE_TEXT.phone]: `calc(-1 * ${space.xs})`, default: 0 },
     alignItems: 'start',
     columnGap: space.lg,
     display: 'grid',
@@ -142,7 +148,7 @@ const relations = stylex.create({
     rowGap: space.md,
   },
   card: {
-    padding: space.md,
+    padding: { [LARGE_TEXT.phone]: space.xs, default: space.md },
     borderColor: color.rule,
     borderRadius: radius.card,
     borderStyle: 'solid',
@@ -150,7 +156,12 @@ const relations = stylex.create({
     backgroundColor: color.paper2,
     columnGap: space.md,
     display: 'grid',
-    gridTemplateColumns: '4.5rem minmax(0, 1fr)',
+    // The words need the card's whole width in large text on a phone, so the
+    // drawing stands above them.
+    gridTemplateColumns: {
+      [LARGE_TEXT.phone]: 'minmax(0, 1fr)',
+      default: '4.5rem minmax(0, 1fr)',
+    },
     rowGap: space.xs,
     minWidth: 0,
   },
@@ -167,6 +178,7 @@ const relations = stylex.create({
     // rings, from the browser's link blue.
     color: color.ink,
     display: 'block',
+    width: { [LARGE_TEXT.phone]: 'min(4.5rem, 100%)', default: 'auto' },
   },
   body: { gap: space.xs, display: 'grid', minWidth: 0 },
   history: { gridColumnEnd: '-1', gridColumnStart: '1', minWidth: 0 },
@@ -188,7 +200,7 @@ const relations = stylex.create({
     borderInlineStartWidth: rule.hair,
     display: 'grid',
     listStyleType: 'none',
-    paddingInlineStart: space.lg,
+    paddingInlineStart: { [LARGE_TEXT.phone]: space.xs2, default: space.lg },
   },
   step: { gap: space.xs2, display: 'grid', minWidth: 0 },
   date: {
