@@ -13,6 +13,7 @@ import {
   dur,
   ease,
   font,
+  LARGE_TEXT,
   leading,
   radius,
   rule,
@@ -102,7 +103,7 @@ function MoreEaters({ more, said }: MoreEatersProps): ReactElement {
 const styles = stylex.create({
   eaters: {
     alignItems: 'center',
-    columnGap: space.xs,
+    columnGap: { [LARGE_TEXT.phone]: space.xs2, default: space.xs },
     display: 'flex',
     minWidth: 0,
   },
@@ -111,7 +112,7 @@ const styles = stylex.create({
     borderRadius: radius.card,
     alignItems: 'center',
     color: { 'default': color.ink2, ':hover': color.accent },
-    columnGap: space.xs,
+    columnGap: { [LARGE_TEXT.phone]: space.xs2, default: space.xs },
     display: 'flex',
     outlineColor: { 'default': 'transparent', ':focus-visible': color.focus },
     outlineOffset: space.xs3,

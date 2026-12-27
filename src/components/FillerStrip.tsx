@@ -3,7 +3,7 @@ import type { ReactElement } from 'react'
 
 import { useSeriesOnlyT } from '~/i18n/LocaleContext'
 import type { FillerKind, FillerMark } from '~/lib/view/filler'
-import { color, font, space, text } from '~/styles/tokens.stylex'
+import { color, font, LARGE_TEXT, space, text } from '~/styles/tokens.stylex'
 
 /** A hundred episodes to a row: the row labels count in hundreds. */
 const PER_ROW = 100
@@ -201,7 +201,7 @@ const styles = stylex.create({
     color: color.ink2,
     display: 'flex',
     fontSize: text.xs,
-    whiteSpace: 'nowrap',
+    whiteSpace: { [LARGE_TEXT.phone]: 'normal', default: 'nowrap' },
   },
   swatch: { display: 'block', height: '0.75rem', width: '0.75rem' },
   swatchFiller: { backgroundColor: color.accent },

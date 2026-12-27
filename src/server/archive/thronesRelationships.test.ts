@@ -1000,7 +1000,41 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     // page is the Riverlands group's (#1970).
     owners: ['arya-stark', 'brusco', 'jaqen-hghar', 'lady-crane', 'waif'],
   },
-  { group: 'Meereen and the Dothraki', issue: '#1968', owners: [] },
+  {
+    group: 'Meereen and the Dothraki',
+    issue: '#1968',
+    // Tyrion's and Jorah's book sides are Tyrion's road's (#1969), Theon's
+    // and Asha's show sides to 56 the Iron Islands group's (#1970). Theon
+    // and Asha step here from "The Broken Man" (57), but are listed in the
+    // North row (#1965), which merged first.
+    owners: [
+      'aggo',
+      'barristan-selmy',
+      'daario-naharis',
+      'daenerys-targaryen',
+      'drogon',
+      'grazdan-mo-eraz',
+      'grey-worm',
+      'hizdahr-zo-loraq',
+      'irri',
+      'jhiqui',
+      'jhogo',
+      'jorah-mormont',
+      'missandei',
+      'moro',
+      'quaithe',
+      'quentyn-martell',
+      'rakharo',
+      'rhaegal',
+      'skahaz-mo-kandaq',
+      'strong-belwas',
+      'tattered-prince',
+      'tyrion-lannister',
+      'victarion-greyjoy',
+      'viserion',
+      'xaro-xhoan-daxos',
+    ],
+  },
   { group: 'Tyrion’s road and the Golden Company', issue: '#1969', owners: [] },
   {
     group: 'The Riverlands and the Iron Islands',
@@ -17055,8 +17089,9 @@ describe.each(LOCALES)(
       },
     )
 
-    it('keeps Hizdahr off book pages, past the stage too', () => {
-      for (const at of [271, 272, 274, archive.series.chapterCeiling]) {
+    // Stage 6 (#1968) opens his book page at Daenerys I (274), his gate.
+    it('keeps Hizdahr off book pages to his book gate', () => {
+      for (const at of [271, 272, 273]) {
         expect(projected('hizdahr-zo-loraq', ch(at), locale)).toStrictEqual([])
       }
     })
@@ -17068,22 +17103,15 @@ describe.each(LOCALES)(
       ])
     })
 
-    // A Feast for Crows tells nothing of Meereen, and the group's book pins
-    // are A Dance with Dragons' (272 on): a book reader keeps stage 4's
-    // pages through the stage and past it.
+    // A Feast for Crows tells nothing of Meereen: a book reader keeps stage
+    // 4's pages through the stage, to stage 6's first Dance pins (#1968,
+    // Daenerys I at 274).
     it.each(meereenOwners)(
       'keeps %s’s book page as stage 4 left it',
       (owner) => {
         const stage4 = projected(owner, ch(225), locale)
 
-        for (const at of [
-          271,
-          272,
-          283,
-          324,
-          343,
-          archive.series.chapterCeiling,
-        ]) {
+        for (const at of [271, 272, 273]) {
           expect(projected(owner, ch(at), locale)).toStrictEqual(stage4)
         }
         const cards = projected(owner, ch(271), locale)
