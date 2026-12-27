@@ -277,25 +277,8 @@ describe('the state a page is served in', () => {
     ).toContain('answered 500')
   })
 
-  it('takes a faction sent whole as open, with no card (#2005)', () => {
+  it('takes a faction sent whole in its loader data as open, with no card (#2005)', () => {
     const faction = { ...bookmarked, path: '/saga/en/factions/harbour' }
-
-    expect(
-      bookmarkedPageProblem(faction, {
-        status: 200,
-        html: '<script>{id:"harbour",kind:"faction"}</script>',
-      }),
-    ).toBeNull()
-    expect(
-      bookmarkedPageProblem(faction, {
-        status: 200,
-        html: '<script>{open:!1,covered:{handle:"h-1f3a",kind:"faction"}}</script>',
-      }),
-    ).toContain('under fog at episode 40')
-  })
-
-  it('takes an arc sent whole in its loader data as open, with no card (#2000)', () => {
-    const arc = { ...bookmarked, path: '/saga/en/arcs/harbour' }
     const site =
       '<meta property="og:image" content="https://x.test/og/saga/en/saga.png">'
     const served = (data) => ({
@@ -303,31 +286,36 @@ describe('the state a page is served in', () => {
       html: `${site}<script>${data}</script>`,
     })
     const fogged = 'under fog at episode 40'
-    const whole = '$R[57]={open:!0,record:$R[58]={id:"harbour",kind:"arc"}}'
+    const whole = '$R[57]={open:!0,record:$R[58]={id:"harbour",kind:"faction"}}'
 
-    expect(bookmarkedPageProblem(arc, served(whole))).toBeNull()
+    expect(bookmarkedPageProblem(faction, served(whole))).toBeNull()
     expect(
-      bookmarkedPageProblem(arc, served('{kind:"arc",id:"harbour"}')),
+      bookmarkedPageProblem(faction, served('{kind:"faction",id:"harbour"}')),
     ).toBeNull()
     // Covered: the page's own address is there, the record a handle only.
     expect(
       bookmarkedPageProblem(
-        arc,
+        faction,
         served(
-          '$R[53]={i:"#saga#en#arcs#harbour"},$R[57]={open:!1,covered:{handle:"h-1f3a",kind:"arc"}}',
+          '$R[53]={i:"#saga#en#factions#harbour"},$R[57]={open:!1,covered:{handle:"h-1f3a",kind:"faction"}}',
         ),
       ),
     ).toContain(fogged)
     // An id that holds this one, at either end, is another record.
     for (const other of [
-      '{id:"harbour-town",kind:"arc"}',
-      '{id:"old-harbour",kind:"arc"}',
-      '{uuid:"harbour",kind:"arc"}',
+      '{id:"harbour-town",kind:"faction"}',
+      '{id:"old-harbour",kind:"faction"}',
+      '{uuid:"harbour",kind:"faction"}',
     ]) {
-      expect(bookmarkedPageProblem(arc, served(other)), other).toContain(fogged)
+      expect(bookmarkedPageProblem(faction, served(other)), other).toContain(
+        fogged,
+      )
     }
-    // A kind with cards is held to its card, its id in the data or not.
+    // A kind with cards is held to its card, its id in the data or not: an
+    // arc too since #2038.
+    const arc = { ...bookmarked, path: '/saga/en/arcs/harbour' }
     expect(bookmarkedPageProblem(bookmarked, served(whole))).toContain(fogged)
+    expect(bookmarkedPageProblem(arc, served(whole))).toContain(fogged)
   })
 
   it('asks an index page only to be served', () => {
