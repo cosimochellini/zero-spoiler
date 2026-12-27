@@ -112,7 +112,6 @@ export const chimeraAntPhase4Chronicles = {
       episode: 112,
       chapter: 268,
       value: {
-        event: 'the-order-to-heal',
         title: { it: 'L’ordine di curare', en: 'The order to heal' },
         body: {
           it: 'Neferpito torna nel palazzo e trova il re con [[komugi|Komugi]] ferita fra le braccia. Il sovrano gli affida la ragazza e chiede di salvarla. La fiducia ricevuta commuove la guardia reale, che comincia a curarla. Il re può così allontanarsi con gli intrusi, lasciando Neferpito al lavoro accanto a lei.',
@@ -138,7 +137,6 @@ export const chimeraAntPhase4Chronicles = {
       episode: 112,
       chapter: 268,
       value: {
-        event: 'the-order-to-heal',
         title: {
           it: 'La ferita nell’assalto',
           en: 'Wounded during the assault',

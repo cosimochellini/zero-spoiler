@@ -425,7 +425,6 @@ export const electionChronicles = {
       episode: 139,
       chapter: 324,
       value: {
-        event: 'a-wish-with-two-outcomes',
         title: { it: 'Uscire dalla tenuta', en: 'Leaving the estate' },
         body: {
           it: 'Alluka ritrova [[killua|Killua]] e gioca con lui nella stanza sorvegliata dalla famiglia. Quando [[silva|Silva]] rifiuta di lasciarli uscire, Killua formula un desiderio con due possibili esiti, mettendo in pericolo la madre se non partono in tempo. Il padre apre la porta e Alluka lascia la tenuta con il fratello.',
@@ -437,7 +436,6 @@ export const electionChronicles = {
       episode: 146,
       chapter: 336,
       value: {
-        event: 'a-promise-to-both',
         title: { it: 'Proteggere anche Cosa', en: 'Protecting Nanika too' },
         body: {
           it: 'Quando [[killua|Killua]] ordina a [[nanika|Cosa]] di non mostrarsi più, Alluka si arrabbia con lui. Gli dice che Cosa sta piangendo e pretende che si scusi. Se vuole proteggerla, deve proteggere anche Cosa. Killua riconosce l’errore e Alluka lascia che l’altra presenza torni per ascoltare le sue scuse.',
@@ -485,7 +483,6 @@ export const electionChronicles = {
       episode: 146,
       chapter: 336,
       value: {
-        event: 'a-promise-to-both',
         title: { it: 'Le scuse di Killua', en: 'Killua’s apology' },
         body: {
           it: 'Su ordine di [[killua|Killua]], Cosa rimanda [[illumi|Illumi]] alla tenuta. Killua le dice poi di non mostrarsi mai più e lei accetta piangendo. [[alluka-zoldyck|Alluka]] interviene e chiede al fratello di scusarsi. Quando Cosa torna, Killua promette di proteggerla e di restare con lei. Lei lo perdona e lo abbraccia.',
@@ -707,7 +704,6 @@ export const electionChronicles = {
       episode: 139,
       chapter: 324,
       value: {
-        event: 'a-wish-with-two-outcomes',
         title: {
           it: 'Il desiderio con due esiti',
           en: 'A wish with two outcomes',
@@ -765,7 +761,6 @@ export const electionChronicles = {
       episode: 146,
       chapter: 336,
       value: {
-        event: 'a-promise-to-both',
         title: { it: 'La promessa a entrambe', en: 'A promise to both' },
         body: {
           it: 'Killua ordina a [[nanika|Cosa]] di rimandare [[illumi|Illumi]] a casa. Poi cerca di impedirle di mostrarsi ancora, pensando di liberare [[alluka-zoldyck|Alluka]]. Sua sorella protesta e gli impone di proteggere entrambe. Killua capisce di aver sbagliato, richiama Cosa e si scusa. Promette che resteranno insieme e che non dovrà più esaudire i desideri degli altri.',

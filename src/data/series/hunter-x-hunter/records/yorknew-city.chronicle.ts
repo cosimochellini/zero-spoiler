@@ -183,7 +183,6 @@ export const yorknewCityChronicles = {
       episode: 43,
       chapter: 73,
       value: {
-        event: 'outside-the-hall',
         title: { it: 'I proiettili di aura', en: 'Bullets of aura' },
         body: {
           it: 'Tocino entra all’asta sotterranea con [[baise|Versé]] e [[ivlenkov|Ivlenkov]]. Due membri della Brigata Fantasma salgono sul palco, e uno di loro comincia a sparare sulla folla. Tocino usa il suo Nen per proteggere sé stesso e gli altri due, ma i proiettili passano. Prima di morire capisce che sono fatti di aura. Versé e Ivlenkov scappano, e fuori dalla sala [[shizuku|Shizuku]] li uccide.',
