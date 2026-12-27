@@ -1,5 +1,5 @@
 import * as stylex from '@stylexjs/stylex'
-import { screen, waitFor, within } from '@testing-library/react'
+import { act, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { type ReactElement, useState } from 'react'
 import { afterEach, describe, expect, it, vi } from 'vitest'
@@ -479,6 +479,23 @@ describe('CharacterGrid', () => {
     expect(within(shelf(/East Blue Saga/u)).getAllByRole('link')).toHaveLength(
       2,
     )
+  })
+
+  it('mounts all tiles when the text grows with the page open', () => {
+    observeShelves()
+    const query = Object.assign(matchMedia(LARGE_PHONE), { matches: false })
+    vi.stubGlobal('matchMedia', () => query)
+    book()
+    const open = shelf(/East Blue Saga/u)
+
+    expect(within(open).queryByRole('link')).not.toBeInTheDocument()
+
+    act(() => {
+      query.matches = true
+      query.dispatchEvent(new Event('change'))
+    })
+
+    expect(within(open).getAllByRole('link')).toHaveLength(2)
   })
 
   it('wraps an arc’s name in large text, its count on a line of its own', () => {
