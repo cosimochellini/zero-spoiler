@@ -213,7 +213,9 @@ export const styles = stylex.create({
     color: color.ink,
     display: 'flex',
     fontFamily: font.display,
-    fontSize: { [WIDE]: text.lg, default: text.base },
+    // On one line, so on the narrowest phone at 200% text it is set a little
+    // smaller, to end with the page's column (#2416).
+    fontSize: { [WIDE]: text.lg, default: `min(${text.base}, 11.3vw)` },
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,
