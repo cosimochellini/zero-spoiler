@@ -236,6 +236,55 @@ export const season2Chronicles = {
         en: 'Drogon has carried [[daenerys-targaryen|Daenerys]] to a hill in the Dothraki Sea, far from Meereen. Still recovering from the wounds he took in the arena, Drogon will not fly her back, and when Daenerys tries to climb onto his back he shakes her off. Nor does Drogon find any food for either of them, so Daenerys wanders off alone to look for some, and a Dothraki khalasar soon surrounds her.',
       },
     ),
+    // The sixth stage, Meereen and the Dothraki (#1977).
+    onScreen(
+      [56, 343],
+      { it: 'Sopra il khalasar', en: 'Over the khalasar' },
+      {
+        it: '[[daenerys-targaryen|Daenerys]] ferma il suo nuovo khalasar nel Mare Dothraki e prosegue da sola. Mentre [[daario-naharis|Daario]] sta per andarla a cercare, l’ombra di Drogon passa sopra i dothraki. Drogon gira lentamente in cerchio sopra il khalasar e atterra, con Daenerys in groppa. Da lassù Daenerys chiede ai dothraki di attraversare con lei il Mare Stretto, e li nomina tutti suoi cavalieri di sangue.',
+        en: '[[daenerys-targaryen|Daenerys]] halts her new khalasar in the Dothraki Sea and rides on alone. As [[daario-naharis|Daario]] is about to go after her, Drogon’s shadow passes over the Dothraki. Drogon slowly circles the khalasar and lands, with Daenerys on his back. From there she asks the Dothraki to cross the Narrow Sea with her, and makes every one of them her bloodrider.',
+      },
+    ),
+    onScreen(
+      [58, 342],
+      { it: 'Sul tetto', en: 'On the rooftop' },
+      {
+        it: 'La flotta degli schiavisti bombarda Meereen con i suoi trabucchi, e [[tyrion-lannister|Tyrion]] affida a [[grey-worm|Verme Grigio]] il comando della difesa. Poi Tyrion, Verme Grigio e [[missandei|Missandei]] sentono un rumore sul tetto della Grande Piramide. Usciti sul balcone trovano Drogon, e con lui [[daenerys-targaryen|Daenerys]], di nuovo in città.',
+        en: 'The slavers’ fleet bombards Meereen with its trebuchets, and [[tyrion-lannister|Tyrion]] gives [[grey-worm|Grey Worm]] command of the defence. Then Tyrion, Grey Worm and [[missandei|Missandei]] hear movement on the roof of the Great Pyramid. Out on the balcony they find Drogon, and [[daenerys-targaryen|Daenerys]] with him, back in the city.',
+      },
+    ),
+    onScreen(
+      [59, 344],
+      { it: 'Sopra la baia', en: 'Over the bay' },
+      {
+        it: 'Quando tre padroni chiedono gli Immacolati, [[missandei|Missandei]] e la morte dei draghi come prezzo della pace, Drogon arriva in volo da [[daenerys-targaryen|Daenerys]]. Lei lo cavalca sopra la baia, [[rhaegal|Rhaegal]] e [[viserion|Viserion]] si liberano da sotto la Grande Piramide per raggiungerli, e i tre draghi danno fuoco ad alcune navi della flotta degli schiavisti.',
+        en: 'When three masters demand the Unsullied, [[missandei|Missandei]] and the death of the dragons as the price of peace, Drogon flies in to meet [[daenerys-targaryen|Daenerys]]. She rides him out over the bay, [[rhaegal|Rhaegal]] and [[viserion|Viserion]] break free from beneath the Great Pyramid to join them, and the three dragons set ships of the slavers’ fleet on fire.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Sopra la flotta', en: 'Over the fleet' },
+      {
+        it: 'Drogon, [[rhaegal|Rhaegal]] e [[viserion|Viserion]] sorvolano la flotta di [[daenerys-targaryen|Daenerys]] che salpa per Westeros, con a bordo i dothraki, gli uomini di ferro, i dorniani, gli uomini dell’Altopiano e gli Immacolati. Daenerys è sul ponte della sua nave ammiraglia con [[tyrion-lannister|Tyrion]], [[missandei|Missandei]] e [[varys|Varys]].',
+        en: 'Drogon, [[rhaegal|Rhaegal]] and [[viserion|Viserion]] fly over the fleet of [[daenerys-targaryen|Daenerys]] as it sails for Westeros, carrying the Dothraki, the ironborn, Dornishmen, men of the Reach and the Unsullied. Daenerys stands on the deck of her flagship with [[tyrion-lannister|Tyrion]], [[missandei|Missandei]] and [[varys|Varys]].',
+      },
+    ),
+    inBooks(
+      [58, 324],
+      { it: 'Nella fossa', en: 'Into the pit' },
+      {
+        it: 'Attirato dal sangue e dalle urla, Drogon scende nella grande fossa mentre un cinghiale uccide una combattente. Brucia il cinghiale e lo divora, poi divora la donna. Un uomo gli pianta una lancia nel collo, e Drogon lo uccide. Quando [[hizdahr-zo-loraq|Hizdahr]] manda contro di lui i suoi lancieri, Drogon ne arrostisce due, spezza in due con la coda il maestro dell’arena e ne sventra un altro. [[daenerys-targaryen|Daenerys]] corre nell’arena; Drogon le sputa contro il fuoco, ma lei ci rotola sotto e lo frusta finché lui non la lascia salire in groppa. Lei estrae la lancia, e Drogon vola via con lei.',
+        en: 'Drawn by the blood and the screams, Drogon comes down into the great pit as a boar kills a woman fighter. He burns the boar and devours it, then the woman. A man drives a spear into his neck, and Drogon kills him. When [[hizdahr-zo-loraq|Hizdahr]] sends his spearmen against him, Drogon burns two of them, breaks the pitmaster in two with his tail and guts another. [[daenerys-targaryen|Daenerys]] runs into the pit; Drogon breathes fire at her, but she rolls under it and whips him until he lets her climb onto his back. She pulls out the spear, and Drogon flies off with her.',
+      },
+    ),
+    inBooks(
+      [56, 343],
+      { it: 'Una collina nell’erba', en: 'A hill in the grass' },
+      {
+        it: 'Drogon si è fatto la tana in una piccola grotta su una collina del Mare Dothraki, a cui [[daenerys-targaryen|Daenerys]] ha dato il nome di Roccia del Drago. Lei lo ha cavalcato in volo, ma non riesce a farsi riportare a Meereen, e si incammina a piedi verso sud. Un esploratore dothraki le si avvicina, si immobilizza quando arriva Drogon, e fugge. Daenerys chiama Drogon mentre la sorvola, e gli monta in groppa. Drogon cattura e divora un cavallo, e Daenerys mangia con lui. È così che li trova un khal con cinquanta dei suoi cavalieri.',
+        en: 'Drogon has made his lair in a small cave on a hill in the Dothraki Sea, which [[daenerys-targaryen|Daenerys]] has named Dragonstone. She has flown him, but cannot make him carry her back to Meereen, and sets out south on foot. A Dothraki scout comes close to her, freezes as Drogon approaches, and flees. Daenerys calls Drogon as he flies over, and mounts him. Drogon catches and devours a horse, and Daenerys eats with him. That is how a khal and fifty of his riders find them.',
+      },
+    ),
   ],
   'rhaegal': [
     inBooks(
@@ -275,6 +324,55 @@ export const season2Chronicles = {
         en: 'After [[barristan-selmy|Ser Barristan]]’s death, [[daenerys-targaryen|Daenerys]] has the heads of the great families of Meereen, [[hizdahr-zo-loraq|Hizdahr]] among them, brought down to the catacombs where Rhaegal and [[viserion|Viserion]] are chained. The two dragons growl from the darkness as the Unsullied push the captives toward them. When one of the leaders is pushed further forward, Rhaegal sets him on fire, and the two dragons tear that man apart and eat him. Daenerys spares the rest, saying that she does not want to overfeed her dragons.',
       },
     ),
+    // The sixth stage, Meereen and the Dothraki (#1977).
+    onScreen(
+      [52, 277],
+      { it: 'Liberati dalle catene', en: 'Unchained' },
+      {
+        it: 'Rhaegal e [[viserion|Viserion]] non mangiano da quando [[daenerys-targaryen|Daenerys]] ha lasciato Meereen. [[tyrion-lannister|Tyrion]] scende da loro sotto la piramide, lascia indietro [[varys|Varys]] e prosegue da solo. I draghi escono dal buio uno dopo l’altro. Tyrion posa la torcia e parla loro con dolcezza, poi sgancia il perno del collare del primo drago. L’altro si avvicina e gira la testa di lato, perché Tyrion liberi anche lui. I due draghi si ritirano, e Tyrion se ne va in fretta.',
+        en: 'Rhaegal and [[viserion|Viserion]] have not eaten since [[daenerys-targaryen|Daenerys]] left Meereen. [[tyrion-lannister|Tyrion]] goes down beneath the pyramid to them, leaves [[varys|Varys]] behind and walks on alone. The dragons come out of the darkness one after the other. Tyrion puts down his torch and talks to them gently, then releases the pin on the first dragon’s collar. The other comes close and turns his head aside so that Tyrion can free him too. The two dragons draw back, and Tyrion hurries away.',
+      },
+    ),
+    onScreen(
+      [59, 344],
+      { it: 'Fuori da sotto la piramide', en: 'Out from under the pyramid' },
+      {
+        it: 'Mentre [[daenerys-targaryen|Daenerys]] vola su [[drogon|Drogon]] sopra la baia contro la flotta degli schiavisti, Rhaegal e [[viserion|Viserion]] si liberano dalla loro prigione sotto la Grande Piramide e volano a raggiungerli. Insieme i tre draghi danno fuoco ad alcune navi della flotta.',
+        en: 'As [[daenerys-targaryen|Daenerys]] rides [[drogon|Drogon]] out over the bay against the slavers’ fleet, Rhaegal and [[viserion|Viserion]] break free from their captivity beneath the Great Pyramid and fly to join them. Together the three dragons set ships of the fleet on fire.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Sopra la flotta', en: 'Over the fleet' },
+      {
+        it: '[[drogon|Drogon]], Rhaegal e [[viserion|Viserion]] sorvolano la flotta di [[daenerys-targaryen|Daenerys]] che salpa per Westeros, con a bordo i dothraki, gli uomini di ferro, i dorniani, gli uomini dell’Altopiano e gli Immacolati. Daenerys è sul ponte della sua nave ammiraglia con [[tyrion-lannister|Tyrion]], [[missandei|Missandei]] e [[varys|Varys]].',
+        en: '[[drogon|Drogon]], Rhaegal and [[viserion|Viserion]] fly over the fleet of [[daenerys-targaryen|Daenerys]] as it sails for Westeros, carrying the Dothraki, the ironborn, Dornishmen, men of the Reach and the Unsullied. Daenerys stands on the deck of her flagship with [[tyrion-lannister|Tyrion]], [[missandei|Missandei]] and [[varys|Varys]].',
+      },
+    ),
+    inBooks(
+      [52, 283],
+      { it: 'Incatenati nella fossa', en: 'Chained in the pit' },
+      {
+        it: 'Dopo una giornata a corte, [[daenerys-targaryen|Daenerys]] chiede di vedere i suoi draghi. Da quando è stata uccisa una bambina, Rhaegal e [[viserion|Viserion]] sono incatenati in una fossa. [[drogon|Drogon]] non si è lasciato prendere, ed è stato visto l’ultima volta volare verso nord, verso il Mare Dothraki. Le ossa della bambina erano state portate davanti a Daenerys a corte.',
+        en: 'After a day at court, [[daenerys-targaryen|Daenerys]] asks to see her dragons. Since a little girl was killed, Rhaegal and [[viserion|Viserion]] have been chained in a pit. [[drogon|Drogon]] could not be taken, and was last seen flying north, toward the Dothraki Sea. The bones of the child were brought before Daenerys at court.',
+      },
+    ),
+    inBooks(
+      [54, 322],
+      { it: 'I figli della regina', en: 'The queen’s children' },
+      {
+        it: 'Dopo il banchetto della pace, [[daenerys-targaryen|Daenerys]] porta [[quentyn-martell|Quentyn Martell]] nella fossa a vedere i suoi figli, Rhaegal e [[viserion|Viserion]], e glieli presenta. [[drogon|Drogon]], dice a Quentyn, è lontano a caccia, e lei stessa è un drago. Poi consiglia al principe dorniano di lasciare Meereen, dove non è al sicuro.',
+        en: 'After the peace feast, [[daenerys-targaryen|Daenerys]] brings [[quentyn-martell|Quentyn Martell]] down to the pit to see her children, Rhaegal and [[viserion|Viserion]], and introduces them to him. [[drogon|Drogon]], she tells Quentyn, is away hunting, and she is a dragon herself. Then she advises the Dornish prince to leave Meereen, where he is not safe.',
+      },
+    ),
+    inBooks(
+      [52, 340],
+      { it: 'La frusta', en: 'The whip' },
+      {
+        it: '[[quentyn-martell|Quentyn Martell]] e i suoi compagni si aprono a forza la strada nella fossa dove sono tenuti Rhaegal e [[viserion|Viserion]]. Rhaegal ha spezzato le catene, e Viserion si è fatto una tana nel soffitto. Viserion è attirato prima da una donna della Compagnia del Vento, come se cercasse [[daenerys-targaryen|Daenerys]], poi cerca di uscire dalla fossa. Quentyn prova a dominare i draghi con una frusta, come ha visto fare a Daenerys con [[drogon|Drogon]]. Quando colpisce Viserion, Rhaegal gli sputa addosso il fuoco e lo incendia.',
+        en: '[[quentyn-martell|Quentyn Martell]] and his companions fight their way into the pit where Rhaegal and [[viserion|Viserion]] are kept. Rhaegal has broken his chains, and Viserion has made himself a lair in the ceiling. Viserion is drawn first to a woman of the Windblown, as he looks for [[daenerys-targaryen|Daenerys]], then tries to leave the pit. Quentyn tries to master the dragons with a whip, as he saw Daenerys master [[drogon|Drogon]]. When he strikes Viserion, Rhaegal breathes fire on him and sets him alight.',
+      },
+    ),
   ],
   'viserion': [
     inBooks(
@@ -312,6 +410,55 @@ export const season2Chronicles = {
       {
         it: 'Dopo la morte di [[barristan-selmy|ser Barristan]], [[daenerys-targaryen|Daenerys]] fa portare nelle catacombe dove sono incatenati Viserion e [[rhaegal|Rhaegal]] i capi delle grandi famiglie di Meereen, tra cui [[hizdahr-zo-loraq|Hizdahr]]. I due draghi ringhiano nel buio mentre gli Immacolati spingono avanti i prigionieri. Quando uno dei capi viene spinto più avanti, Rhaegal gli dà fuoco, e Viserion divide il pasto con Rhaegal: i due draghi fanno a pezzi quell’uomo e lo divorano. Daenerys risparmia gli altri: non vuole, dice, nutrire troppo i suoi draghi.',
         en: 'After [[barristan-selmy|Ser Barristan]]’s death, [[daenerys-targaryen|Daenerys]] has the heads of the great families of Meereen, [[hizdahr-zo-loraq|Hizdahr]] among them, brought down to the catacombs where Viserion and [[rhaegal|Rhaegal]] are chained. The two dragons growl from the darkness as the Unsullied push the captives toward them. When one of the leaders is pushed further forward, Rhaegal sets him on fire, and Viserion shares the meal: the two dragons tear that man apart and eat him. Daenerys spares the rest, saying that she does not want to overfeed her dragons.',
+      },
+    ),
+    // The sixth stage, Meereen and the Dothraki (#1977).
+    onScreen(
+      [52, 277],
+      { it: 'Liberati dalle catene', en: 'Unchained' },
+      {
+        it: '[[rhaegal|Rhaegal]] e Viserion non mangiano da quando [[daenerys-targaryen|Daenerys]] ha lasciato Meereen. [[tyrion-lannister|Tyrion]] scende da loro sotto la piramide, lascia indietro [[varys|Varys]] e prosegue da solo. I draghi escono dal buio uno dopo l’altro. Tyrion posa la torcia e parla loro con dolcezza, poi sgancia il perno del collare del primo drago. L’altro si avvicina e gira la testa di lato, perché Tyrion liberi anche lui. I due draghi si ritirano, e Tyrion se ne va in fretta.',
+        en: '[[rhaegal|Rhaegal]] and Viserion have not eaten since [[daenerys-targaryen|Daenerys]] left Meereen. [[tyrion-lannister|Tyrion]] goes down beneath the pyramid to them, leaves [[varys|Varys]] behind and walks on alone. The dragons come out of the darkness one after the other. Tyrion puts down his torch and talks to them gently, then releases the pin on the first dragon’s collar. The other comes close and turns his head aside so that Tyrion can free him too. The two dragons draw back, and Tyrion hurries away.',
+      },
+    ),
+    onScreen(
+      [59, 344],
+      { it: 'Fuori da sotto la piramide', en: 'Out from under the pyramid' },
+      {
+        it: 'Mentre [[daenerys-targaryen|Daenerys]] vola su [[drogon|Drogon]] sopra la baia contro la flotta degli schiavisti, [[rhaegal|Rhaegal]] e Viserion si liberano dalla loro prigione sotto la Grande Piramide e volano a raggiungerli. Insieme i tre draghi danno fuoco ad alcune navi della flotta.',
+        en: 'As [[daenerys-targaryen|Daenerys]] rides [[drogon|Drogon]] out over the bay against the slavers’ fleet, [[rhaegal|Rhaegal]] and Viserion break free from their captivity beneath the Great Pyramid and fly to join them. Together the three dragons set ships of the fleet on fire.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Sopra la flotta', en: 'Over the fleet' },
+      {
+        it: '[[drogon|Drogon]], [[rhaegal|Rhaegal]] e Viserion sorvolano la flotta di [[daenerys-targaryen|Daenerys]] che salpa per Westeros, con a bordo i dothraki, gli uomini di ferro, i dorniani, gli uomini dell’Altopiano e gli Immacolati. Daenerys è sul ponte della sua nave ammiraglia con [[tyrion-lannister|Tyrion]], [[missandei|Missandei]] e [[varys|Varys]].',
+        en: '[[drogon|Drogon]], [[rhaegal|Rhaegal]] and Viserion fly over the fleet of [[daenerys-targaryen|Daenerys]] as it sails for Westeros, carrying the Dothraki, the ironborn, Dornishmen, men of the Reach and the Unsullied. Daenerys stands on the deck of her flagship with [[tyrion-lannister|Tyrion]], [[missandei|Missandei]] and [[varys|Varys]].',
+      },
+    ),
+    inBooks(
+      [52, 283],
+      { it: 'Incatenati nella fossa', en: 'Chained in the pit' },
+      {
+        it: 'Dopo una giornata a corte, [[daenerys-targaryen|Daenerys]] chiede di vedere i suoi draghi. Da quando è stata uccisa una bambina, [[rhaegal|Rhaegal]] e Viserion sono incatenati in una fossa. [[drogon|Drogon]] non si è lasciato prendere, ed è stato visto l’ultima volta volare verso nord, verso il Mare Dothraki. Le ossa della bambina erano state portate davanti a Daenerys a corte.',
+        en: 'After a day at court, [[daenerys-targaryen|Daenerys]] asks to see her dragons. Since a little girl was killed, [[rhaegal|Rhaegal]] and Viserion have been chained in a pit. [[drogon|Drogon]] could not be taken, and was last seen flying north, toward the Dothraki Sea. The bones of the child were brought before Daenerys at court.',
+      },
+    ),
+    inBooks(
+      [54, 322],
+      { it: 'I figli della regina', en: 'The queen’s children' },
+      {
+        it: 'Dopo il banchetto della pace, [[daenerys-targaryen|Daenerys]] porta [[quentyn-martell|Quentyn Martell]] nella fossa a vedere i suoi figli, [[rhaegal|Rhaegal]] e Viserion, e glieli presenta. [[drogon|Drogon]], dice a Quentyn, è lontano a caccia, e lei stessa è un drago. Poi consiglia al principe dorniano di lasciare Meereen, dove non è al sicuro.',
+        en: 'After the peace feast, [[daenerys-targaryen|Daenerys]] brings [[quentyn-martell|Quentyn Martell]] down to the pit to see her children, [[rhaegal|Rhaegal]] and Viserion, and introduces them to him. [[drogon|Drogon]], she tells Quentyn, is away hunting, and she is a dragon herself. Then she advises the Dornish prince to leave Meereen, where he is not safe.',
+      },
+    ),
+    inBooks(
+      [52, 340],
+      { it: 'La frusta', en: 'The whip' },
+      {
+        it: '[[quentyn-martell|Quentyn Martell]] e i suoi compagni si aprono a forza la strada nella fossa dove sono tenuti [[rhaegal|Rhaegal]] e Viserion. Rhaegal ha spezzato le catene, e Viserion si è fatto una tana nel soffitto. Viserion è attirato prima da una donna della Compagnia del Vento, come se cercasse [[daenerys-targaryen|Daenerys]], poi cerca di uscire dalla fossa. Quentyn prova a dominare i draghi con una frusta, come ha visto fare a Daenerys con [[drogon|Drogon]]. Quando colpisce Viserion, Rhaegal gli sputa addosso il fuoco e lo incendia.',
+        en: '[[quentyn-martell|Quentyn Martell]] and his companions fight their way into the pit where [[rhaegal|Rhaegal]] and Viserion are kept. Rhaegal has broken his chains, and Viserion has made himself a lair in the ceiling. Viserion is drawn first to a woman of the Windblown, as he looks for [[daenerys-targaryen|Daenerys]], then tries to leave the pit. Quentyn tries to master the dragons with a whip, as he saw Daenerys master [[drogon|Drogon]]. When he strikes Viserion, Rhaegal breathes fire on him and sets him alight.',
       },
     ),
   ],
@@ -3073,6 +3220,23 @@ export const season2Chronicles = {
         en: 'Asha is still a prisoner in the snowbound camp of [[stannis-baratheon|Stannis]] between the lakes. After nineteen days of snow the men are starving, and four of them are caught eating a dead man. The queen’s men mean to burn the four as a sacrifice to the Lord of Light, and Stannis allows it. [[arnolf-karstark|Arnolf Karstark]] has joined the camp with his men. Then riders arrive from Winterfell, bringing a broken, aged man whom Asha fails to recognise, until he reveals that he is her brother [[theon-greyjoy|Theon]].',
       },
     ),
+    // The sixth stage, Meereen and the Dothraki (#1977).
+    onScreen(
+      [57, 328],
+      { it: 'Prima di Euron', en: 'Before Euron does' },
+      {
+        it: 'Con la Flotta di Ferro all’ancora a Volantis, Yara fa baldoria in un bordello mentre [[theon-greyjoy|Theon]] resta in disparte e rifiuta la birra che lei continua a offrirgli. Yara dice a Theon che le serve il suo aiuto per ottenere giustizia e riprendersi le Isole di Ferro dal loro zio [[euron-greyjoy|Euron]]. Quando Theon dice che la giustizia lo vorrebbe bruciato, Yara lo convince a mettere da parte la colpa perché ha bisogno di lui. Alla fine Theon beve. Yara gli spiega il suo piano: portare la flotta a Meereen e allearsi con Daenerys prima che possa farlo Euron. Poi si allontana con una delle donne.',
+        en: 'With the Iron Fleet resting in Volantis, Yara carouses in a brothel while [[theon-greyjoy|Theon]] sits apart, refusing the ale she keeps offering him. She tells Theon that she needs his help to win justice and take the Iron Islands back from their uncle [[euron-greyjoy|Euron]]. When Theon says that justice would see him burned, Yara persuades him to set his guilt aside because she needs him. Theon drinks at last. Yara tells him her plan: to take the fleet to Meereen and ally with Daenerys before Euron can. Then she goes off with one of the women.',
+      },
+    ),
+    onScreen(
+      [59, 344],
+      { it: 'Un patto con la regina', en: 'A pact with the queen' },
+      {
+        it: 'Yara e [[theon-greyjoy|Theon]] arrivano a Meereen e offrono a [[daenerys-targaryen|Daenerys]] cento navi, se lei li aiuterà contro il loro zio [[euron-greyjoy|Euron]] e sosterrà la pretesa di Yara sulle Isole di Ferro. Daenerys accetta, a patto che gli uomini di ferro smettano di razziare, saccheggiare e stuprare. Yara esita; Daenerys risponde che i loro padri hanno lasciato il mondo peggiore di come l’avevano trovato, e che insieme possono lasciarlo migliore. Yara accetta, e le due suggellano il patto.',
+        en: 'Yara and [[theon-greyjoy|Theon]] reach Meereen and offer [[daenerys-targaryen|Daenerys]] a hundred ships, if she helps them deal with their uncle [[euron-greyjoy|Euron]] and backs Yara’s claim to the Iron Islands. Daenerys agrees, if the ironborn stop raiding, reaving, pillaging and raping. Yara balks; Daenerys answers that their fathers left the world worse than they found it, and that together they can leave it better. Yara agrees, and the two seal their pact.',
+      },
+    ),
   ],
   'aeron-greyjoy': [
     inBooks(
@@ -3163,6 +3327,23 @@ export const season2Chronicles = {
       {
         it: 'Victarion comanda la flotta degli uomini di ferro che prende le Isole Scudo, alla foce del Mander, ma gli uomini acclamano re [[euron-greyjoy|Euron]] per l’attacco. Victarion viene ferito a una mano nei combattimenti, e una donna che Euron ha dato a Victarion cura la mano ferita. Victarion ricorda la promessa di [[aeron-greyjoy|Aeron]] di trovare un modo per togliere il trono a Euron, e lord Baelor Blacktyde, che Victarion ha aiutato a catturare e che ha pagato con la vita il rifiuto di riconoscere Euron. In privato Euron promette a Victarion il trono delle Isole di Ferro se Victarion porterà la Flotta di Ferro nella Baia degli Schiavisti e tornerà con [[daenerys-targaryen|Daenerys]], che Euron vuole sposare. Victarion accetta, pensando che prenderà la sposa di Euron come Euron ha preso la moglie di Victarion.',
         en: 'Victarion commands the ironborn fleet that takes the Shield Islands, at the mouth of the Mander, but the men cheer King [[euron-greyjoy|Euron]] for the attack. Victarion’s hand is wounded in the fighting, and a woman Euron gave Victarion tends it. Victarion remembers [[aeron-greyjoy|Aeron]]’s promise to find a way to remove Euron from the throne, and Lord Baelor Blacktyde, whom Victarion helped capture and who paid with his life for refusing Euron. In private, Euron promises Victarion the throne of the Iron Islands if Victarion sails the Iron Fleet to Slaver’s Bay and brings back [[daenerys-targaryen|Daenerys]], whom Euron means to marry. Victarion agrees, thinking that he will take Euron’s bride as Euron took Victarion’s wife.',
+      },
+    ),
+    // The sixth stage, Meereen and the Dothraki (#1977).
+    inBooks(
+      [57, 328],
+      { it: 'Un sacerdote dal mare', en: 'A priest from the sea' },
+      {
+        it: 'Victarion è all’ancora al largo dell’Isola dei Cedri, fuori dalla Baia degli Schiavisti. Re [[euron-greyjoy|Euron]] lo ha mandato con la Flotta di Ferro a portargli [[daenerys-targaryen|Daenerys]], ma Victarion intende prenderla in moglie lui stesso. La mano dello scudo, ferita nella presa delle Isole Scudo, va in suppurazione, e il suo maestro non riesce a guarirla. Viene a sapere che una grande flotta di Volantis naviga verso Meereen, mentre della sua si è ricongiunta solo la metà. Una delle sue navi porta a bordo [[moqorro|Moqorro]], un sacerdote rosso caduto in mare da un’altra nave, che dice che senza il suo aiuto Victarion morirà. Moqorro lo guarisce, e Victarion fa uccidere il maestro e fa rotta su Meereen.',
+        en: 'Victarion has anchored off the Isle of Cedars, outside Slaver’s Bay. King [[euron-greyjoy|Euron]] sent him with the Iron Fleet to bring [[daenerys-targaryen|Daenerys]] to him, but Victarion means to take her to wife himself. His shield hand, wounded in the taking of the Shield Islands, is festering, and his maester cannot heal it. He learns that a great fleet from Volantis is sailing for Meereen, while only half of his own has come back together. One of his ships brings in [[moqorro|Moqorro]], a red priest swept overboard from another ship, who says that without his help Victarion will die. Moqorro heals him, and Victarion has the maester killed and makes for Meereen.',
+      },
+    ),
+    inBooks(
+      [59, 335],
+      { it: 'Il corno di drago', en: 'The dragon horn' },
+      {
+        it: 'Il braccio di Victarion, bruciato dalla cura di [[moqorro|Moqorro]], ora è più forte che mai, e lui insiste, nonostante l’inquietudine della ciurma, che il dio rosso li aiuterà. Guidata dalle profezie di Moqorro, la Flotta di Ferro cattura lungo la rotta una serie di navi, fino a contarne sessanta. Victarion brucia sette schiave da letto come offerta al Dio Abissale e al dio rosso, e si leva un vento favorevole. Quella notte Moqorro legge i glifi sul corno che [[euron-greyjoy|Euron]] gli ha dato: nessun mortale può suonarlo e vivere, ma i draghi verranno dal padrone del corno, che deve reclamarlo con il sangue.',
+        en: 'Victarion’s arm, burned by [[moqorro|Moqorro]]’s cure, is now stronger than ever, and he insists, against his crew’s unease, that the red god will help them. Guided by Moqorro’s prophecies, the Iron Fleet takes a string of ships on its way, until it numbers sixty. Victarion burns seven bed slaves as an offering to the Drowned God and to the red god, and a fair wind rises. That night Moqorro reads the glyphs on the horn [[euron-greyjoy|Euron]] gave him: no mortal can blow it and live, but the dragons will come to the horn’s master, who must claim it with blood.',
       },
     ),
   ],

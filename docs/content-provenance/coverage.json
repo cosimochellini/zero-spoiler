@@ -26,10 +26,6 @@
   "game-of-thrones": {
     "chronicle": {
       "lady-crane": "#1944",
-      "moro": "#1944",
-      "quentyn-martell": "#1944",
-      "tattered-prince": "#1944",
-      "skahaz-mo-kandaq": "#1944",
       "griff": "#1944",
       "haldon": "#1944",
       "duck": "#1944",
@@ -46,9 +42,6 @@
     "leadsNamed": {
       "season-6:waif": "#1944",
       "season-6:lady-crane": "#1944",
-      "season-6:euron-greyjoy": "#1944",
-      "season-6:moro": "#1944",
-      "season-6:quentyn-martell": "#1944",
       "season-6:doran-martell": "#1944"
     },
     "features": {
