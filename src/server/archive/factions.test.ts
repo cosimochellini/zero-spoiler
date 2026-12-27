@@ -542,6 +542,11 @@ describe('a faction’s page', () => {
       },
       head: {
         description: 'Filed for the tests.',
+        image: {
+          alt: 'Zoldyck family',
+          card: `/og/${ARCHIVE.series.slug}/en/${FAMILY.id}.png`,
+          square: `/og/${ARCHIVE.series.slug}/${FAMILY.id}.png`,
+        },
         title: 'Zoldyck family | Factions | Hunter x Hunter | Zero Spoiler',
       },
     })

@@ -271,6 +271,13 @@ export interface Origin extends Dated<LocalizedText> {
  */
 export interface Story {
   body: LocalizedText
+  /**
+   * The key of the scene, on every telling of it that several chronicles file
+   * under different titles (#2046): the arc and home pages show the first one
+   * filed, once (`eventsOf`). So all share one gate, and the first leaves out
+   * no event another tells. It can say what the scene is about: server only.
+   */
+  event?: string
   title: LocalizedText
 }
 

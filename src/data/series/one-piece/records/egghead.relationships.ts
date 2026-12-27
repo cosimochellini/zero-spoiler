@@ -445,6 +445,14 @@ const links = {
       it: 'York mangia per Edison mentre lui lavora a nuove idee.',
     },
   },
+  'yorkEdisonFormer': {
+    character: 'edison',
+    type: { en: 'Fellow satellite', it: 'Altro satellite' },
+    summary: {
+      en: 'York ate for Edison while he worked on new ideas.',
+      it: 'York mangiava per Edison mentre lui lavorava a nuove idee.',
+    },
+  },
   'yorkStellaTraitor': {
     character: 'vegapunk',
     type: { en: 'Original she betrays', it: 'Originale che tradisce' },
@@ -888,6 +896,14 @@ const links = {
     summary: {
       en: 'Saturn travels to Egghead aboard Kizaru’s ship and discusses Vegapunk with him.',
       it: 'Saturn viaggia verso Egghead sulla nave di Kizaru e discute con lui di Vegapunk.',
+    },
+  },
+  'saturnKizaruFormer': {
+    character: 'borsalino',
+    type: { en: 'Former subordinate', it: 'Ex subordinato' },
+    summary: {
+      en: 'Saturn travelled to Egghead aboard Kizaru’s ship and discussed Vegapunk with him.',
+      it: 'Saturn ha viaggiato verso Egghead sulla nave di Kizaru e ha discusso con lui di Vegapunk.',
     },
   },
   'saturnIm': {
@@ -1705,7 +1721,7 @@ export const eggheadRelationships = {
     {
       episode: 1111,
       chapter: 1078,
-      value: [links.yorkStellaTraitor, links.yorkShaka, links.yorkEdison],
+      value: [links.yorkStellaTraitor, links.yorkShaka, links.yorkEdisonFormer],
     },
     {
       episode: 1112,
@@ -1714,7 +1730,7 @@ export const eggheadRelationships = {
         links.yorkStellaTraitor,
         links.yorkShaka,
         links.yorkSnake,
-        links.yorkEdison,
+        links.yorkEdisonFormer,
       ],
     },
     {
@@ -1725,7 +1741,7 @@ export const eggheadRelationships = {
         links.yorkShaka,
         links.yorkSnake,
         links.yorkMars,
-        links.yorkEdison,
+        links.yorkEdisonFormer,
       ],
     },
     {
@@ -2009,7 +2025,7 @@ export const eggheadRelationships = {
         links.saturnKuma,
         links.saturnBonney,
         links.saturnGinny,
-        links.saturnKizaru,
+        links.saturnKizaruFormer,
       ],
     },
     // Manga-only revelation; the episode number only orders this source-specific snapshot.

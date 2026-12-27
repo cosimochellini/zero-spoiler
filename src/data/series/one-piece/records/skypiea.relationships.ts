@@ -104,6 +104,14 @@ const links = {
       it: 'Cricket cerca la città d’oro descritta dal suo antenato Noland, la cui fama ha segnato la sua famiglia.',
     },
   },
+  cricketNolandFormer: {
+    character: 'montblanc-noland',
+    type: { en: 'Ancestor', it: 'Antenato' },
+    summary: {
+      en: 'Cricket searched for the city of gold described by his ancestor Noland, whose reputation had burdened his family.',
+      it: 'Cricket ha cercato la città d’oro descritta dal suo antenato Noland, la cui fama aveva segnato la sua famiglia.',
+    },
+  },
   cricketBellamy: {
     character: 'bellamy',
     type: { en: 'Attacker', it: 'Aggressore' },
@@ -452,6 +460,16 @@ export const skypieaRelationships = {
       chapter: 299,
       value: [
         links.cricketNoland,
+        links.cricketLuffyBell,
+        links.cricketMasira,
+        links.cricketShoujou,
+      ],
+    },
+    {
+      episode: 195,
+      chapter: 303,
+      value: [
+        links.cricketNolandFormer,
         links.cricketLuffyBell,
         links.cricketMasira,
         links.cricketShoujou,

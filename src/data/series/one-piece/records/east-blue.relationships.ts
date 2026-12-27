@@ -2,6 +2,102 @@ import type { Relationship, Timeline } from '~/data/types'
 
 /** Identical reached states stay identical when retained by a later selection. */
 const retained = {
+  genzoBellMere: {
+    character: 'bell-mere',
+    type: { en: 'Fellow villager', it: 'Compagna di villaggio' },
+    summary: {
+      en: 'Genzo knew Bell-mère and tried to hide her daughters from Arlong.',
+      it: 'Genzo conosceva Bellmer e ha cercato di nascondere le sue figlie ad Arlong.',
+    },
+  },
+  kuroKaya: {
+    character: 'kaya',
+    type: { en: 'Intended victim', it: 'Vittima designata' },
+    summary: {
+      en: 'Kuro works as Kaya’s butler while planning to steal her inheritance.',
+      it: 'Kuro lavora come maggiordomo di Kaya mentre progetta di rubarle l’eredità.',
+    },
+  },
+  kuroKayaFormer: {
+    character: 'kaya',
+    type: { en: 'Intended victim', it: 'Vittima designata' },
+    summary: {
+      en: 'Kuro worked as Kaya’s butler while planning to steal her inheritance.',
+      it: 'Kuro lavorava come maggiordomo di Kaya mentre progettava di rubarle l’eredità.',
+    },
+  },
+  nojikoNami: {
+    character: 'nami',
+    type: { en: 'Adoptive sister', it: 'Sorella adottiva' },
+    summary: {
+      en: 'Nojiko grows up with Nami and knows why she works for Arlong.',
+      it: 'Nojiko cresce con Nami e sa perché lavora per Arlong.',
+    },
+  },
+  nojikoNamiFormer: {
+    character: 'nami',
+    type: { en: 'Adoptive sister', it: 'Sorella adottiva' },
+    summary: {
+      en: 'Nojiko grew up with Nami and knew why she worked for Arlong.',
+      it: 'Nojiko è cresciuta con Nami e sapeva perché lavorava per Arlong.',
+    },
+  },
+  genzoNami: {
+    character: 'nami',
+    type: { en: 'Girl he protects', it: 'Ragazza che protegge' },
+    summary: {
+      en: 'Genzo watches over Nami and tries to protect her family from Arlong.',
+      it: 'Genzo veglia su Nami e cerca di proteggere la sua famiglia da Arlong.',
+    },
+  },
+  genzoNamiFormer: {
+    character: 'nami',
+    type: { en: 'Girl he cares about', it: 'Ragazza a cui vuole bene' },
+    summary: {
+      en: 'Genzo watched over Nami and tried to protect her family from Arlong.',
+      it: 'Genzo ha vegliato su Nami e ha cercato di proteggere la sua famiglia da Arlong.',
+    },
+  },
+  hatchanRoronoaZoroOpponent: {
+    character: 'roronoa-zoro',
+    type: { en: 'Opponent', it: 'Avversario' },
+    summary: {
+      en: 'Hatchan loses his six-sword duel against Zoro.',
+      it: 'Octy perde contro Zoro il duello con le sei spade.',
+    },
+  },
+  nezumiArlongCorruptPartner: {
+    character: 'arlong',
+    type: { en: 'Corrupt partner', it: 'Complice corrotto' },
+    summary: {
+      en: 'Nezumi helps Arlong by seizing Nami’s savings.',
+      it: 'Nezumi aiuta Arlong confiscando i risparmi di Nami.',
+    },
+  },
+  nezumiArlongCorruptPartnerFormer: {
+    character: 'arlong',
+    type: { en: 'Former corrupt partner', it: 'Ex complice corrotto' },
+    summary: {
+      en: 'Nezumi helped Arlong by seizing Nami’s savings.',
+      it: 'Nezumi ha aiutato Arlong confiscando i risparmi di Nami.',
+    },
+  },
+  nezumiNamiVictimOfExtortion: {
+    character: 'nami',
+    type: { en: 'Victim of extortion', it: 'Vittima di estorsione' },
+    summary: {
+      en: 'Nezumi confiscates Nami’s treasure under the pretext that it was stolen.',
+      it: 'Nezumi confisca il tesoro di Nami con il pretesto che sia stato rubato.',
+    },
+  },
+  arlongJinbeFellowOfficer: {
+    character: 'jinbe',
+    type: { en: 'Former fellow officer', it: 'Ex compagno ufficiale' },
+    summary: {
+      en: 'Arlong and Jinbe served together under Fisher Tiger.',
+      it: 'Arlong e Jinbe servivano insieme sotto Fisher Tiger.',
+    },
+  },
   monkeyDLuffyShanksInspiration: {
     character: 'shanks',
     type: { en: 'Inspiration', it: 'Modello' },
@@ -355,6 +451,14 @@ const retained = {
       it: 'I tre bambini seguono Usop come capitano della loro ciurma per gioco.',
     },
   },
+  usoppNinjinPiimanAndTamanegiYoungFollowersFormer: {
+    character: 'ninjin-piiman-and-tamanegi',
+    type: { en: 'Young friends he led', it: 'Giovani amici che guidava' },
+    summary: {
+      en: 'The three children followed Usopp as their pretend pirate captain.',
+      it: 'I tre bambini seguivano Usop come capitano della loro ciurma per gioco.',
+    },
+  },
   usoppMonkeyDLuffyCaptain: {
     character: 'monkey-d-luffy',
     type: { en: 'Captain', it: 'Capitano' },
@@ -551,8 +655,8 @@ const retained = {
     character: 'fisher-tiger',
     type: { en: 'Former captain', it: 'Ex capitano' },
     summary: {
-      en: 'Arlong serves under Fisher Tiger but argues against his refusal to kill humans.',
-      it: 'Arlong serve sotto Fisher Tiger ma contesta il suo rifiuto di uccidere gli umani.',
+      en: 'Arlong served under Fisher Tiger but argued against his refusal to kill humans.',
+      it: 'Arlong serviva sotto Fisher Tiger ma contestava il suo rifiuto di uccidere gli umani.',
     },
   },
   hatchanArlongCaptain: {
@@ -561,6 +665,14 @@ const retained = {
     summary: {
       en: 'Hatchan serves as one of Arlong’s officers.',
       it: 'Octy serve come ufficiale di Arlong.',
+    },
+  },
+  hatchanArlongCaptainFormer: {
+    character: 'arlong',
+    type: { en: 'Former captain', it: 'Ex capitano' },
+    summary: {
+      en: 'Hatchan served as one of Arlong’s officers.',
+      it: 'Octy serviva come ufficiale di Arlong.',
     },
   },
   hatchanCamieFriendAndEmployee: {
@@ -595,6 +707,14 @@ const retained = {
       it: 'Kuroobi serve come ufficiale di Arlong.',
     },
   },
+  kuroobiArlongCaptainFormer: {
+    character: 'arlong',
+    type: { en: 'Captain he served', it: 'Capitano che serviva' },
+    summary: {
+      en: 'Kuroobi served as one of Arlong’s officers.',
+      it: 'Kuroobi serviva come ufficiale di Arlong.',
+    },
+  },
   kuroobiSanjiOpponent: {
     character: 'sanji',
     type: { en: 'Opponent', it: 'Avversario' },
@@ -617,6 +737,14 @@ const retained = {
     summary: {
       en: 'Chew serves as one of Arlong’s officers.',
       it: 'Pciù serve come ufficiale di Arlong.',
+    },
+  },
+  chewArlongCaptainFormer: {
+    character: 'arlong',
+    type: { en: 'Captain he served', it: 'Capitano che serviva' },
+    summary: {
+      en: 'Chew served as one of Arlong’s officers.',
+      it: 'Pciù serviva come ufficiale di Arlong.',
     },
   },
   chewUsoppOpponent: {
@@ -738,8 +866,8 @@ const retained = {
     character: 'silvers-rayleigh',
     type: { en: 'First mate', it: 'Vicecapitano' },
     summary: {
-      en: 'Rayleigh serves as Roger’s first mate until Roger disbands the crew before turning himself in.',
-      it: 'Rayleigh è il vicecapitano di Roger fino a quando Roger scioglie la ciurma prima di consegnarsi.',
+      en: 'Rayleigh served as Roger’s first mate until Roger disbanded the crew before turning himself in.',
+      it: 'Rayleigh è stato il vicecapitano di Roger fino a quando Roger ha sciolto la ciurma prima di consegnarsi.',
     },
   },
   goldRogerShanksFormerApprentice: {
@@ -762,8 +890,8 @@ const retained = {
     character: 'crocus',
     type: { en: 'Ship’s doctor', it: 'Medico di bordo' },
     summary: {
-      en: 'Crocus accompanies Roger on his final voyage as the crew’s doctor.',
-      it: 'Crocus accompagna Roger nell’ultimo viaggio come medico della ciurma.',
+      en: 'Crocus accompanied Roger on his final voyage as the crew’s doctor.',
+      it: 'Crocus ha accompagnato Roger nell’ultimo viaggio come medico della ciurma.',
     },
   },
   goldRogerPortgasDAceSon: {
@@ -1823,12 +1951,22 @@ export const eastBlueRelationships = {
     },
     {
       episode: 17,
+      chapter: 40,
+      source: 'chapter',
+      value: [
+        retained.usoppKayaFriend,
+        retained.usoppYasoppFather,
+        retained.usoppNinjinPiimanAndTamanegiYoungFollowersFormer,
+      ],
+    },
+    {
+      episode: 17,
       chapter: 41,
       value: [
         retained.usoppMonkeyDLuffyCaptain,
         retained.usoppKayaFriend,
         retained.usoppYasoppFather,
-        retained.usoppNinjinPiimanAndTamanegiYoungFollowers,
+        retained.usoppNinjinPiimanAndTamanegiYoungFollowersFormer,
       ],
     },
     {
@@ -1935,14 +2073,22 @@ export const eastBlueRelationships = {
       episode: 13,
       chapter: 31,
       value: [
+        retained.kuroKaya,
         {
-          character: 'kaya',
-          type: { en: 'Intended victim', it: 'Vittima designata' },
+          character: 'jango',
+          type: { en: 'Accomplice', it: 'Complice' },
           summary: {
-            en: 'Kuro works as Kaya’s butler while planning to steal her inheritance.',
-            it: 'Kuro lavora come maggiordomo di Kaya mentre progetta di rubarle l’eredità.',
+            en: 'Kuro orders Jango to use hypnosis to make Kaya sign a will.',
+            it: 'Kuro ordina a Jango di usare l’ipnosi per far firmare un testamento a Kaya.',
           },
         },
+      ],
+    },
+    {
+      episode: 17,
+      chapter: 40,
+      value: [
+        retained.kuroKayaFormer,
         {
           character: 'jango',
           type: { en: 'Accomplice', it: 'Complice' },
@@ -2024,7 +2170,7 @@ export const eastBlueRelationships = {
       value: [
         {
           character: 'usopp',
-          type: { en: 'Captain and friend', it: 'Capitano e amico' },
+          type: { en: 'Friend and former captain', it: 'Amico ed ex capitano' },
           summary: {
             en: 'The children help Usopp protect Kaya and say goodbye when he leaves to become a pirate.',
             it: 'I bambini aiutano Usop a proteggere Kaya e lo salutano quando parte per diventare un pirata.',
@@ -2544,14 +2690,7 @@ export const eastBlueRelationships = {
         retained.arlongNamiFormerCartographer,
         retained.arlongMonkeyDLuffyDefeatingOpponent,
         retained.arlongFisherTigerFormerCaptain,
-        {
-          character: 'jinbe',
-          type: { en: 'Fellow officer', it: 'Compagno ufficiale' },
-          summary: {
-            en: 'Arlong and Jinbe serve together under Fisher Tiger.',
-            it: 'Arlong e Jinbe servono insieme sotto Fisher Tiger.',
-          },
-        },
+        retained.arlongJinbeFellowOfficer,
       ],
     },
     {
@@ -2578,14 +2717,26 @@ export const eastBlueRelationships = {
       chapter: 85,
       value: [
         retained.hatchanArlongCaptain,
-        {
-          character: 'roronoa-zoro',
-          type: { en: 'Opponent', it: 'Avversario' },
-          summary: {
-            en: 'Hatchan loses his six-sword duel against Zoro.',
-            it: 'Octy perde contro Zoro il duello con le sei spade.',
-          },
-        },
+        retained.hatchanRoronoaZoroOpponent,
+      ],
+    },
+    // The cover of chapter 183 shows him past the pirate life; episode 386, as
+    // his line does, shows the takoyaki seller.
+    {
+      episode: 111,
+      chapter: 183,
+      source: 'chapter',
+      value: [
+        retained.hatchanArlongCaptainFormer,
+        retained.hatchanRoronoaZoroOpponent,
+      ],
+    },
+    {
+      episode: 386,
+      chapter: 492,
+      value: [
+        retained.hatchanArlongCaptainFormer,
+        retained.hatchanRoronoaZoroOpponent,
       ],
     },
     // Hatchan's liberation needs episode 387, not 386; Camie and Pappag are
@@ -2596,7 +2747,7 @@ export const eastBlueRelationships = {
       value: [
         retained.hatchanCamieFriendAndEmployee,
         retained.hatchanPappagFriend,
-        retained.hatchanArlongCaptain,
+        retained.hatchanArlongCaptainFormer,
         retained.hatchanMonkeyDLuffyRescuer,
       ],
     },
@@ -2633,10 +2784,18 @@ export const eastBlueRelationships = {
       value: [retained.kuroobiArlongCaptain, retained.kuroobiSanjiOpponent],
     },
     {
+      episode: 387,
+      chapter: 492,
+      value: [
+        retained.kuroobiArlongCaptainFormer,
+        retained.kuroobiSanjiOpponent,
+      ],
+    },
+    {
       episode: 541,
       chapter: 622,
       value: [
-        retained.kuroobiArlongCaptain,
+        retained.kuroobiArlongCaptainFormer,
         retained.kuroobiSanjiOpponent,
         retained.kuroobiFisherTigerFormerCaptain,
       ],
@@ -2650,10 +2809,15 @@ export const eastBlueRelationships = {
       value: [retained.chewArlongCaptain, retained.chewUsoppOpponent],
     },
     {
+      episode: 387,
+      chapter: 492,
+      value: [retained.chewArlongCaptainFormer, retained.chewUsoppOpponent],
+    },
+    {
       episode: 541,
       chapter: 622,
       value: [
-        retained.chewArlongCaptain,
+        retained.chewArlongCaptainFormer,
         retained.chewUsoppOpponent,
         retained.kuroobiFisherTigerFormerCaptain,
       ],
@@ -2664,14 +2828,22 @@ export const eastBlueRelationships = {
       episode: 36,
       chapter: 81,
       value: [
+        retained.nojikoNami,
         {
-          character: 'nami',
-          type: { en: 'Adoptive sister', it: 'Sorella adottiva' },
+          character: 'bell-mere',
+          type: { en: 'Adoptive mother', it: 'Madre adottiva' },
           summary: {
-            en: 'Nojiko grows up with Nami and knows why she works for Arlong.',
-            it: 'Nojiko cresce con Nami e sa perché lavora per Arlong.',
+            en: 'Bell-mère adopts Nojiko and Nami and dies protecting them.',
+            it: 'Bellmer adotta Nojiko e Nami e muore per proteggerle.',
           },
         },
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 94,
+      value: [
+        retained.nojikoNamiFormer,
         {
           character: 'bell-mere',
           type: { en: 'Adoptive mother', it: 'Madre adottiva' },
@@ -2687,24 +2859,12 @@ export const eastBlueRelationships = {
     {
       episode: 36,
       chapter: 81,
-      value: [
-        {
-          character: 'nami',
-          type: { en: 'Girl he protects', it: 'Ragazza che protegge' },
-          summary: {
-            en: 'Genzo watches over Nami and tries to protect her family from Arlong.',
-            it: 'Genzo veglia su Nami e cerca di proteggere la sua famiglia da Arlong.',
-          },
-        },
-        {
-          character: 'bell-mere',
-          type: { en: 'Fellow villager', it: 'Compagna di villaggio' },
-          summary: {
-            en: 'Genzo knows Bell-mère and tries to hide her daughters from Arlong.',
-            it: 'Genzo conosce Bellmer e cerca di nascondere le sue figlie ad Arlong.',
-          },
-        },
-      ],
+      value: [retained.genzoNami, retained.genzoBellMere],
+    },
+    {
+      episode: 43,
+      chapter: 94,
+      value: [retained.genzoNamiFormer, retained.genzoBellMere],
     },
   ],
   'bell-mere': [
@@ -2744,22 +2904,16 @@ export const eastBlueRelationships = {
       episode: 37,
       chapter: 84,
       value: [
-        {
-          character: 'arlong',
-          type: { en: 'Corrupt partner', it: 'Complice corrotto' },
-          summary: {
-            en: 'Nezumi helps Arlong by seizing Nami’s savings.',
-            it: 'Nezumi aiuta Arlong confiscando i risparmi di Nami.',
-          },
-        },
-        {
-          character: 'nami',
-          type: { en: 'Victim of extortion', it: 'Vittima di estorsione' },
-          summary: {
-            en: 'Nezumi confiscates Nami’s treasure under the pretext that it was stolen.',
-            it: 'Nezumi confisca il tesoro di Nami con il pretesto che sia stato rubato.',
-          },
-        },
+        retained.nezumiArlongCorruptPartner,
+        retained.nezumiNamiVictimOfExtortion,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 94,
+      value: [
+        retained.nezumiArlongCorruptPartnerFormer,
+        retained.nezumiNamiVictimOfExtortion,
       ],
     },
   ],

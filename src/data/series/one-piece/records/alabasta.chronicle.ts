@@ -392,6 +392,7 @@ export const alabastaChronicles = {
       episode: 505,
       chapter: 590,
       value: {
+        event: 'the-last-farewell-to-whitebeard-and-ace',
         title: { it: 'Quel che resta di lui', en: "What's left of him" },
         body: {
           it: "Su un'isola del New World, i Pirati di Barbabianca e la ciurma di [[shanks|Shanks]] seppelliscono i due capitani fianco a fianco. Il cappello di Ace, il suo coltello e la collana che portava sempre diventano il suo segno di tomba, piantati nella terra accanto alla lapide del vecchio e coperti di fiori e delle spade che i compagni lasciano lì. Marco ringrazia Shanks per la tregua che ha reso possibile il funerale. Prima che le navi si separino, Shanks pensa a [[monkey-d-luffy|Rufy]], lontano e in lutto, e spera che si conceda di piangere adesso, per poi trovare il modo di andare avanti.",
@@ -488,6 +489,7 @@ export const alabastaChronicles = {
     {
       episode: 278,
       value: {
+        event: 'war-on-the-world-government',
         title: { it: 'Voglio vivere', en: 'I want to live' },
         body: {
           it: 'A Enies Lobby Robin spiega che il Governo la insegue da quando era bambina e che ha sempre lasciato gli altri prima che potessero tradirla. [[monkey-d-luffy|Rufy]] non accetta questa resa: fa bruciare la bandiera del Governo e le chiede soltanto cosa desideri. Robin guarda la ciurma che è venuta a prenderla e grida che vuole vivere, che vuole andare in mare con loro. Da quel momento non fugge più da sola.',
@@ -629,6 +631,7 @@ export const alabastaChronicles = {
       episode: 1168,
       chapter: 1138,
       value: {
+        event: 'the-three-worlds',
         title: { it: 'I tre mondi', en: 'The three worlds' },
         body: {
           it: 'In biblioteca, [[jaguar-d-saul|Sauro]] mostra a Robin l’Harley, il testo da cui nascono le leggende di Erbaf. Ciascuno lo interpreta a modo suo, spiega Sauro, e si fa un’idea diversa del dio del sole. Sauro racconta che le leggende su Nika si tramandano in tutto il mondo e hanno un tratto in comune: Nika appare ridendo a un ritmo preciso. Robin legge i tre capitoli. Secondo Sauro, il terzo parla del mondo in cui vivono e di ciò che deve ancora accadere.',
@@ -827,6 +830,7 @@ export const alabastaChronicles = {
       episode: 126,
       chapter: 210,
       value: {
+        event: 'rain-over-alubarna',
         title: {
           it: 'Attraverso il soffitto, nella pioggia',
           en: 'Through the ceiling, into the rain',
@@ -853,6 +857,7 @@ export const alabastaChronicles = {
     {
       episode: 1086,
       value: {
+        event: 'the-wrong-name-on-the-door',
         title: {
           it: 'Capo Ufficiale della gilda di un pagliaccio',
           en: "Chief Officer of a clown's guild",
@@ -1232,6 +1237,7 @@ export const alabastaChronicles = {
       episode: 89,
       chapter: 151,
       value: {
+        event: 'a-flag-wapol-may-not-touch',
         title: { it: 'Fuori dal regno', en: 'Out of the kingdom' },
         body: {
           it: 'Mentre [[tony-tony-chopper|Chopper]] combatte, Wapol sparisce nel castello. Attacca [[nami|Nami]], che lo ha urtato poco prima, e [[monkey-d-luffy|Rufy]] la salva. Il suo piano è mangiare tutte le armi dell’armeria e diventare un’arma vivente, ma la chiave non c’è più: Nami gliel’ha rubata nell’urto, convinta che aprisse il tesoro. In cima al castello la sua ultima carta, un cannone gigante, è piena degli uccelli amici di Chopper. Afferrato da Rufy, Wapol minaccia l’ira del Governo Mondiale e gli spara con un cannone uscito dalla bocca. Rufy lo scaglia sul tetto, accanto alla bandiera pirata, e quando Wapol allunga la mano per tirarla giù lo spedisce lontano con un pugno.',

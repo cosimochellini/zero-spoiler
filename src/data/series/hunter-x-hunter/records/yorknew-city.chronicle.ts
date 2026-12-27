@@ -24,6 +24,7 @@ export const yorknewCityChronicles = {
       episode: 40,
       chapter: 68,
       value: {
+        event: 'the-dowsing-chain',
         title: { it: 'Il battito di chi mente', en: 'The heartbeat of a liar' },
         body: {
           it: 'Melody è tra i candidati per un lavoro presso un collezionista, chiusi in una stanza e attaccati da figure vestite di nero. Dopo che [[kurapika|Kurapika]] ha smascherato [[shachmono-tocino|Shachmono Tocino]], che le controlla, passa la sua catena davanti agli altri, e la catena reagisce davanti a [[squala|Squala]]. Squala dice che non prova niente. Melody risponde che il suo cuore ha accelerato nel momento in cui la catena lo ha indicato: ha il ritmo di chi mente. Squala dice che non può fidarsi né di Kurapika né di lei. L’haiku di [[basho|Basho]] chiude la questione, e Squala confessa.',
@@ -48,6 +49,7 @@ export const yorknewCityChronicles = {
       episode: 44,
       chapter: 77,
       value: {
+        event: 'uvogin-in-chains',
         title: { it: 'Il flauto', en: 'The flute' },
         body: {
           it: 'Dopo lo scontro di [[uvogin|Uborghin]] con le Bestie dell’Ombra, [[kurapika|Kurapika]] vuole andargli contro, e [[dalzollene|Dalzorne]] prova a fermarlo. Melody suona un brano con il suo flauto, e chi le sta intorno si calma. Kurapika è più calmo, ma vuole ancora catturare Uborghin. Lo lega con la sua catena e lo trascina via dagli altri membri della Brigata, e le guardie del corpo partono in auto con il prigioniero.',
@@ -115,6 +117,7 @@ export const yorknewCityChronicles = {
       episode: 43,
       chapter: 73,
       value: {
+        event: 'outside-the-hall',
         title: { it: 'Fuori dalla sala', en: 'Outside the hall' },
         body: {
           it: 'Versé entra all’asta sotterranea con [[ivlenkov|Ivlenkov]] e [[shachmono-tocino|Shachmono Tocino]]. Due membri della Brigata Fantasma salgono sul palco: uno saluta gli ospiti e l’altro spara proiettili di aura che uccidono quasi tutti i presenti. Tocino prova a proteggere i tre con il suo Nen, senza riuscirci. Versé e Ivlenkov scappano dalla sala, ma fuori li aspetta [[shizuku|Shizuku]], che li uccide con il suo aspirapolvere, Deme.',
@@ -167,6 +170,7 @@ export const yorknewCityChronicles = {
       episode: 40,
       chapter: 68,
       value: {
+        event: 'the-dowsing-chain',
         title: { it: 'Le figure vestite di nero', en: 'The figures in black' },
         body: {
           it: 'Shachmono Tocino aspetta con i candidati nella villa del collezionista, e quando la porta resta chiusa figure vestite di nero armate di spade li attaccano. Sono sue: le controlla con il Nen. [[kurapika|Kurapika]] nota che è l’unico che non attaccano mai, gli punta contro un pugnale e gli dà tempo fino a tre, e Tocino le richiama. Dice di lavorare per il loro datore di lavoro e di avere il compito di metterli alla prova, e che ora quattro di loro possono uscire. Kurapika cerca un secondo infiltrato.',
@@ -275,6 +279,7 @@ export const yorknewCityChronicles = {
       episode: 41,
       chapter: 71,
       value: {
+        event: 'on-the-way-to-the-gathering',
         title: { it: 'In quattro sulla strada', en: 'Four on the road' },
         body: {
           it: 'Machi è la donna che, dopo l’incontro con [[kastro|Kastro]], ha ricucito le braccia di [[hisoka|Hisoka]] con fili di Nen e gli ha detto di trovarsi a York Shin City entro mezzogiorno del 30 agosto. Ora cammina verso la città con altri tre membri della Brigata Fantasma: è la prima volta in più di tre anni che i membri si riuniscono tutti. Parlano di Hisoka e dei membri cambiati da allora. Quando sono tutti riuniti, il loro capo dà l’ordine: ruberanno tutto all’asta sotterranea, e possono uccidere chiunque si metta in mezzo.',
@@ -340,6 +345,7 @@ export const yorknewCityChronicles = {
       episode: 43,
       chapter: 73,
       value: {
+        event: 'outside-the-hall',
         title: { it: 'L’aspirapolvere', en: 'The vacuum cleaner' },
         body: {
           it: 'Nel Cemetery Building, Ivlenkov è all’asta sotterranea con [[baise|Versé]] e [[shachmono-tocino|Shachmono Tocino]]. Due membri della Brigata Fantasma salgono sul palco, e uno di loro apre il fuoco con proiettili fatti di aura, uccidendo quasi tutti i presenti. Il Nen di Tocino non riesce a fermarli. Ivlenkov e Versé escono dalla sala, ma fuori [[shizuku|Shizuku]] li ferma con il suo aspirapolvere, Deme, e li uccide entrambi.',
@@ -625,6 +631,7 @@ export const yorknewCityChronicles = {
       episode: 45,
       chapter: 77,
       value: {
+        event: 'trapped-in-the-cloth',
         title: { it: 'Intrappolato nel telo', en: 'Trapped in the cloth' },
         body: {
           it: 'Nobunaga e altri membri della Brigata inseguono l’auto che porta via [[uvogin|Uborghin]], seguendo il filo che [[machi|Machi]] gli ha attaccato. [[owl|Civetta]] atterra sulla loro auto e la avvolge nel suo telo. Gli altri riescono a uscire, ma Nobunaga, per il posto in cui è seduto, resta intrappolato. Poi arrivano altre Bestie dell’Ombra.',
@@ -690,6 +697,7 @@ export const yorknewCityChronicles = {
       episode: 45,
       chapter: 77,
       value: {
+        event: 'trapped-in-the-cloth',
         title: { it: 'Il telo', en: 'The cloth' },
         body: {
           it: 'Civetta è una delle Bestie dell’Ombra. Quando alcuni membri della Brigata Fantasma inseguono l’auto che porta via [[uvogin|Uborghin]], salta sulla loro auto e la avvolge nel suo telo. Escono tutti tranne [[nobunaga|Nobunaga]], che resta intrappolato. Poi arrivano altre Bestie dell’Ombra ad affrontare la Brigata.',
@@ -927,6 +935,7 @@ export const yorknewCityChronicles = {
       episode: 53,
       chapter: 101,
       value: {
+        event: 'the-scarlet-eyes',
         title: { it: 'Paralizzato', en: 'Frozen' },
         body: {
           it: 'Quando [[kurapika|Kurapika]] viene a sapere che il capo della Brigata è morto, Zenji lo deride, e Kurapika gli dà un pugno. Quando all’asta compaiono gli occhi scarlatti, Zenji rilancia a 1 miliardo di Jenny e fa salire il prezzo; Kurapika se li aggiudica a 2,9 miliardi. Più tardi Zenji lo incontra per strada e lo minaccia con una pistola. Gli occhi di Kurapika diventano scarlatti mentre gli dice di farsi da parte, e Zenji, paralizzato dalla paura, lo lascia passare.',
