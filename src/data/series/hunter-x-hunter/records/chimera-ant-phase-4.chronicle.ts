@@ -233,7 +233,6 @@ export const chimeraAntPhase4Chronicles = {
       episode: 121,
       chapter: 289,
       value: {
-        event: 'the-cancelled-debt',
         title: { it: 'Il debito cancellato', en: 'The cancelled debt' },
         body: {
           it: '[[menthuthuyoupi|Montowtoyupih]] ha [[morel-mackernasey|Morau]] alla propria mercé e sta per ucciderlo. Nackul esce allo scoperto e offre di cancellare il debito di aura in cambio della sua vita. La guardia reale accetta. Riconoscendo il valore degli avversari, risparmia anche Nackul e [[meleoron|Meleolon]], poi parte alla ricerca del re.',
@@ -433,7 +432,6 @@ export const chimeraAntPhase4Chronicles = {
       episode: 121,
       chapter: 289,
       value: {
-        event: 'the-cancelled-debt',
         title: { it: 'Gli avversari risparmiati', en: 'The spared opponents' },
         body: {
           it: 'Montowtoyupih impara a separare e controllare la rabbia invece di esserne travolto. Raggiunge [[morel-mackernasey|Morau]], ormai esausto, ma [[knuckle-bine|Nackul]] offre di cancellare il debito di aura per salvarlo. Montowtoyupih accetta e risparmia tutti gli avversari presenti. Il rispetto nato durante lo scontro gli impedisce di trattarli soltanto come nemici da eliminare.',
@@ -475,7 +473,6 @@ export const chimeraAntPhase4Chronicles = {
       episode: 123,
       chapter: 296,
       value: {
-        event: 'resisting-the-missiles',
         title: { it: 'Resistere ai missili', en: 'Resisting the missiles' },
         body: {
           it: '[[welfin|Welfang]] sorprende Calamaro nella sala di controllo e usa i missili per interrogarlo. Calamaro gli spara invece di consegnare informazioni sugli amici. I parassiti che gli crescono nel corpo gli provocano dolore, ma capisce che può costringere Welfang a parlare sinceramente. Alla fine ottiene indicazioni sul luogo in cui è stata rinchiusa [[palm-siberia|Pahm]].',
@@ -511,7 +508,6 @@ export const chimeraAntPhase4Chronicles = {
       episode: 123,
       chapter: 296,
       value: {
-        event: 'resisting-the-missiles',
         title: { it: 'Le risposte senza menzogne', en: 'Answers without lies' },
         body: {
           it: 'Welfang trova [[ikalgo|Calamaro]] nella sala di controllo e lo minaccia con i propri missili. Il prigioniero lo colpisce e accetta il dolore pur di non tradire gli amici. Sotto pressione, Welfang parla della vita umana e di [[gyro|Giairo]]. Dicendo la verità, perde il controllo della minaccia e rivela dove è stata portata [[palm-siberia|Pahm]].',
@@ -556,7 +552,6 @@ export const chimeraAntPhase4Chronicles = {
       episode: 117,
       chapter: 278,
       value: {
-        event: 'leaving-with-silva',
         title: { it: 'Il colpo dall’alto', en: 'The strike from above' },
         body: {
           it: 'Silva raggiunge [[zeno|Zeno]] fuori dal palazzo mentre [[cheetu|Jeedo]] cerca di provocarlo. Piomba dall’alto e uccide la formichimera con un solo colpo. Riparte poi con il padre sul drago di aura. Durante il viaggio parlano di [[killua|Killua]] e Zeno ritiene che il ragazzo si sia liberato dell’ago di [[illumi|Illumi]].',

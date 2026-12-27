@@ -193,7 +193,6 @@ export const greedIslandChronicles = {
       episode: 63,
       chapter: 140,
       value: {
-        event: 'biscuits-exercises',
         title: { it: 'Il primo allenamento', en: 'The first training' },
         body: {
           it: 'Biscuit attira in trappola [[binolt|Binolt]], che segue il gruppo, e lo sconfigge senza usare il Nen. [[gon-freecss|Gon]] le chiede di rimandare la ricerca della gemma che desidera per allenare lui e [[killua|Killua]]. Biscuit usa il prigioniero come avversario dei ragazzi. Poi compra degli attrezzi e fa scavare loro un passaggio tra le rocce, insegnandogli a estendere l’aura agli oggetti.',
@@ -345,7 +344,6 @@ export const greedIslandChronicles = {
       chapter: 144,
       source: 'chapter',
       value: {
-        event: 'the-bombers-blackmail',
         title: { it: 'Il ricatto del Boomer', en: 'The Bomber’s blackmail' },
         body: {
           it: 'Gensul rivela ai membri dell’alleanza di essere il Boomer. Ha piazzato bombe Nen su di loro mentre si fingeva un compagno e ora pretende tutte le carte rare del gruppo. [[jispa|Jispa]] prova ad attaccarlo e viene ferito mortalmente. [[puhat|Puhat]] cerca una trattativa fuori dal gioco, ma Gensul lo uccide. Dopo aver ottenuto le carte, il Boomer fa esplodere le altre vittime.',
@@ -426,7 +424,6 @@ export const greedIslandChronicles = {
       chapter: 144,
       source: 'chapter',
       value: {
-        event: 'the-bombers-blackmail',
         title: { it: 'L’attacco al Boomer', en: 'Attacking the Bomber' },
         body: {
           it: 'Jispa accompagna le nuove reclute dell’alleanza al nascondiglio e spiega come funzionano le carte di viaggio. Quando [[genthru|Gensul]] rivela di essere il Boomer, Jispa cerca di attaccarlo alle spalle. Il Boomer lo colpisce con un’esplosione al volto. Prima che il gruppo consegni le carte richieste, i compagni annunciano che Jispa è morto.',

@@ -44,7 +44,6 @@ export const thrillerBarkChronicles = {
       episode: 362,
       chapter: 467,
       value: {
-        event: 'ryuma-falls-shusui-begins',
         title: { it: 'L’ombra che torna a casa', en: 'The shadow comes home' },
         body: {
           it: 'Nel laboratorio di [[hogback|Hogback]], Brook sfida [[ryuma|Ryuma]], lo zombie samurai che porta la sua stessa ombra rubata, e perde di nuovo: Ryuma conosce ogni suo trucco, lo umilia colpo su colpo e sta per tagliargli via l’afro come trofeo finale quando un tremore della nave gli fa perdere la presa. [[roronoa-zoro|Zoro]] arriva, blocca il colpo diretto a Brook e prende il suo posto nel duello promettendo di riprendersi la spada del morto. Quando Zoro lo sconfigge sul tetto, Ryuma lascia che l’ombra se ne vada: torna a incastrarsi in Brook mentre il corpo che l’aveva portata brucia in cenere.',
@@ -503,7 +502,6 @@ export const thrillerBarkChronicles = {
       episode: 363,
       chapter: 468,
       value: {
-        event: 'no-real-doctor',
         title: { it: 'Salta dalla finestra', en: 'Jump out of the window' },
         body: {
           it: 'Per ordine di [[hogback|Hogback]], Jigoro e uno zombie con la faccia da pinguino intervengono a difendere il dottore: portano le ombre di [[roronoa-zoro|Zoro]] e [[sanji|Sanji]], e [[tony-tony-chopper|Chopper]] e [[nico-robin|Robin]] lo sanno bene. Insieme gli zombie hanno la meglio su di loro, e della ciurma non ricordano più nulla. Ma quando Hogback ordina di fermare i due che stanno per far mangiare il sale a [[victoria-cindry|Cindry]], i due zombie si mettono a litigare tra loro. Robin ne approfitta: con un trucco fa sì che Hogback ordini di buttarsi dalla torre, ed entrambi gli zombie si lanciano giù.',
@@ -647,7 +645,6 @@ export const thrillerBarkChronicles = {
       episode: 359,
       chapter: 464,
       value: {
-        event: 'in-sanjis-arms',
         title: { it: 'Il sogno rubato', en: 'The stolen dream' },
         body: {
           it: '[[sanji|Sanji]] dice ad Absalom che gli ha rubato un sogno. Riconosce il Frutto Suke Suke: il potere di diventare invisibili, che Sanji ha sempre desiderato per spiare le donne. Absalom gli dà del pervertito e si prende un altro calcio. Si toglie il cappotto, diventa invisibile e picchia Sanji, che non vuole mettere giù [[nami|Nami]], finché un colpo a tradimento lo costringe a lasciarla. Sanji lo afferra e lo scaraventa a calci contro il muro.',
@@ -659,7 +656,6 @@ export const thrillerBarkChronicles = {
       episode: 366,
       chapter: 471,
       value: {
-        event: 'the-wedding-lola-interrupts',
         title: { it: 'Le nozze interrotte', en: 'The wedding crashed' },
         body: {
           it: 'Mentre il gigante zombie, nella sua furia, distrae [[sanji|Sanji]], Absalom, invisibile, gli porta via di nuovo [[nami|Nami]] per finire la cerimonia. Questa volta Nami si sveglia e schiva ogni bacio. Poi irrompe [[lola|Laura]], furiosa con Nami, e la attacca senza mai colpirla. Absalom perde la pazienza e abbatte Laura con un colpo. Nami si rivolta contro di lui e lo mette fuori combattimento con una scarica del suo Clima-Tact.',
@@ -671,7 +667,6 @@ export const thrillerBarkChronicles = {
       episode: 378,
       chapter: 486,
       value: {
-        event: 'a-new-name-among-the-seven',
         title: { it: 'Via da Thriller Bark', en: 'Away from Thriller Bark' },
         body: {
           it: 'Dopo la sconfitta di [[gecko-moria|Moria]], Hogback trova Absalom e lo sveglia con la notizia che il loro padrone ha perso. I due lasciano Thriller Bark portando con sé Moria, ancora privo di sensi. Lungo la strada parlano delle ultime notizie: un pirata chiamato [[marshall-d-teach|Barbanera]] ha sconfitto [[portgas-d-ace|Ace]] ed è entrato nella Flotta dei Sette.',
@@ -719,7 +714,6 @@ export const thrillerBarkChronicles = {
       episode: 363,
       chapter: 468,
       value: {
-        event: 'no-real-doctor',
         title: { it: 'Nessun vero medico', en: 'No real doctor' },
         body: {
           it: 'Hogback e [[victoria-cindry|Cindry]] si trovano davanti [[monkey-d-luffy|Rufy]], [[tony-tony-chopper|Chopper]] e [[nico-robin|Robin]]. Chopper manda avanti Rufy e resta con Robin ad affrontare Hogback. Hogback chiama [[jigoro|Jigoro]] e uno zombie pinguino, che portano le ombre di [[roronoa-zoro|Zoro]] e di [[sanji|Sanji]], e ride perché non ricordano più chi erano. Chopper capisce che Hogback non ha mai fatto niente per il bene degli altri. Hogback butta a terra Cindry con un calcio e le fa leccare il pavimento, poi racconta la sua storia: era fidanzata con un altro, e quando morì in un incidente [[gecko-moria|Moria]] gli offrì di riportarla in vita. Chopper gli dice che crea soltanto mostri. Hogback scatena Cindry e i due zombie, ma Robin lo inganna finché lui non ordina agli zombie di buttarsi dalla torre. Poi Cindry smette di muoversi, e piange.',
@@ -742,7 +736,6 @@ export const thrillerBarkChronicles = {
       episode: 378,
       chapter: 486,
       value: {
-        event: 'a-new-name-among-the-seven',
         title: { it: 'Via da Thriller Bark', en: 'Away from Thriller Bark' },
         body: {
           it: 'Dopo la sconfitta di [[gecko-moria|Moria]], Hogback trova Absalom e lo sveglia con la notizia che il loro padrone ha perso. I due lasciano Thriller Bark portando con sé Moria, ancora privo di sensi. Lungo la strada parlano delle ultime notizie: un pirata chiamato [[marshall-d-teach|Barbanera]] ha sconfitto [[portgas-d-ace|Ace]] ed è entrato nella Flotta dei Sette.',

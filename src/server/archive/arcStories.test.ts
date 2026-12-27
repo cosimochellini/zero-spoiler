@@ -121,9 +121,9 @@ function hagyaNamed(bookmark: Bookmark, locale: Locale): string[] {
 const examAt = (bookmark: Bookmark): ArcStory[] =>
   storiesAt(HUNTER, 'hunter-exam-arc', { bookmark })
 
-/** The subjects of each Hunter Exam story Johness is in, at a bookmark. */
-const johnessAt = (bookmark: Bookmark): string[][] =>
-  subjectsOf(toldBy(examAt(bookmark), 'johness'))
+/** The subjects of each Hunter Exam story Bendot is in, at a bookmark. */
+const bendotAt = (bookmark: Bookmark): string[][] =>
+  subjectsOf(toldBy(examAt(bookmark), 'bendot'))
 
 /** The words a story's paragraph opens on, up to its first link. */
 function openingOf(story: ArcStory | undefined): string {
@@ -267,14 +267,14 @@ describe('an arc page’s stories', () => {
   )
 
   it('keeps a keyed event and its new face covered until its gate', () => {
-    // Episode 11 and chapter 21 (Hunter x Hunter Wiki, Johness): Killua takes
-    // his heart. Killua's telling is shown; Johness first appears there.
-    for (const before of [examAt(episode(10)), examAt(chapter(20))]) {
+    // Episode 8 and chapter 17 (Hunter x Hunter Wiki, Bendot): Tonpa gives up
+    // against him. Tonpa's telling is shown; Bendot first appears there.
+    for (const before of [examAt(episode(7)), examAt(chapter(16))]) {
       expect(before).not.toStrictEqual([])
-      expect(JSON.stringify(before)).not.toMatch(/johness/iu)
+      expect(JSON.stringify(before)).not.toMatch(/bendot/iu)
     }
-    expect(johnessAt(episode(11))).toStrictEqual([['killua', 'johness']])
-    expect(johnessAt(chapter(21))).toStrictEqual([['killua', 'johness']])
+    expect(bendotAt(episode(8))).toStrictEqual([['tonpa', 'bendot']])
+    expect(bendotAt(chapter(17))).toStrictEqual([['tonpa', 'bendot']])
   })
 
   it('tells the stories in story order, the first few whole', () => {

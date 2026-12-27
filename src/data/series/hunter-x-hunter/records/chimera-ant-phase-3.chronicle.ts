@@ -69,7 +69,6 @@ export const chimeraAntPhase3Chronicles = {
       episode: 102,
       chapter: 242,
       value: {
-        event: 'the-new-ally',
         title: {
           it: 'Un’alleanza contro il re',
           en: 'An alliance against the King',
@@ -466,7 +465,6 @@ export const chimeraAntPhase3Chronicles = {
       episode: 102,
       chapter: 242,
       value: {
-        event: 'the-new-ally',
         title: { it: 'Il nuovo alleato', en: 'The new ally' },
         body: {
           it: 'Gon ascolta [[meleoron|Meleolon]], che propone di collaborare contro il re. La formichimera gli mostra come nascondere completamente la propria presenza trattenendo il respiro. Gon decide di credergli senza pretendere una dimostrazione ostile. Dopo aver sentito il suo motivo per combattere, gli stringe la mano e accetta di formare una squadra.',

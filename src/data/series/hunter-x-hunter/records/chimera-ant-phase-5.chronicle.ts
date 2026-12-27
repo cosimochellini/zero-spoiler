@@ -7,7 +7,6 @@ export const chimeraAntPhase5Chronicles = {
       episode: 127,
       chapter: 300,
       value: {
-        event: 'leaving-for-peijin',
         title: { it: 'La partenza per Peijin', en: 'Leaving for Peijin' },
         body: {
           it: 'Gon si accorge che [[neferpitou|Neferpito]] ha finito di curare [[komugi|Komugi]] e gli ordina di accompagnarlo da [[kite|Kaito]]. Quando la guardia cerca di parlare, minaccia di uccidere la ragazza. Rifiuta l’aiuto di [[knuckle-bine|Nackul]] e lascia Komugi agli altri come ostaggio. Promette di liberarla quando Kaito sarà guarito, poi parte di corsa con Neferpito.',
@@ -19,7 +18,6 @@ export const chimeraAntPhase5Chronicles = {
       episode: 131,
       chapter: 307,
       value: {
-        event: 'the-price-of-power',
         title: { it: 'Il prezzo della forza', en: 'The price of power' },
         body: {
           it: '[[neferpitou|Neferpito]] ammette di non poter riportare in vita [[kite|Kaito]]. Gon sacrifica il proprio futuro per ottenere subito la forza necessaria a sconfiggerlo. Il suo corpo cresce e i suoi colpi distruggono la testa della guardia. Il corpo di Neferpito continua ad attaccare dopo la morte e gli recide un braccio. Gon lo abbatte con un ultimo attacco mentre [[killua|Killua]] cerca di fermarlo.',
@@ -31,7 +29,6 @@ export const chimeraAntPhase5Chronicles = {
       episode: 136,
       chapter: 316,
       value: {
-        event: 'in-critical-condition',
         title: { it: 'In condizioni critiche', en: 'In critical condition' },
         body: {
           it: 'Gon viene ricoverato dopo lo scontro con [[neferpitou|Neferpito]]. Le sue condizioni sono ancora critiche e il medico spiega che non può essere spostato né separato dalle apparecchiature che lo tengono in vita. [[knov|Nobu]] decide di portare gli specialisti in ospedale. [[killua|Killua]] lo osserva attraverso il vetro e poi parte, deciso a trovare un modo per salvarlo.',
@@ -67,7 +64,6 @@ export const chimeraAntPhase5Chronicles = {
       episode: 136,
       chapter: 316,
       value: {
-        event: 'in-critical-condition',
         title: {
           it: 'Una promessa in ospedale',
           en: 'A promise at the hospital',
@@ -95,7 +91,6 @@ export const chimeraAntPhase5Chronicles = {
       episode: 131,
       chapter: 307,
       value: {
-        event: 'the-price-of-power',
         title: { it: 'Il Nen dopo la morte', en: 'Nen after death' },
         body: {
           it: 'Neferpito cura il proprio braccio e annuncia a [[gon-freecss|Gon]] che deve ucciderlo per proteggere il re. Il ragazzo si trasforma e lo colpisce con una forza che la guardia non riesce a fermare. Gon gli distrugge la testa. Il Nen di Neferpito continua a muovere il corpo e recide un braccio al ragazzo, che risponde con un ultimo attacco.',
@@ -132,7 +127,6 @@ export const chimeraAntPhase5Chronicles = {
       episode: 134,
       chapter: 313,
       value: {
-        event: 'the-name-he-remembers',
         title: { it: 'Il nome che ricorda', en: 'The name he remembers' },
         body: {
           it: 'Meruem affronta [[welfin|Welfang]] e cerca di capire il segreto che [[shaiapouf|Shawapf]] gli nasconde. Terrorizzato, Welfang pronuncia il nome di [[komugi|Komugi]]. Il re ricorda le partite giocate con lei e smette di minacciarlo. Gli permette di andarsene e gli augura di ritrovare [[gyro|Giairo]]. Poi si dirige verso il luogo dove la ragazza è nascosta.',
@@ -303,7 +297,6 @@ export const chimeraAntPhase5Chronicles = {
       episode: 136,
       chapter: 316,
       value: {
-        event: 'in-critical-condition',
         title: {
           it: 'Aspettare notizie di Gon',
           en: 'Waiting for news of Gon',
@@ -377,7 +370,6 @@ export const chimeraAntPhase5Chronicles = {
       episode: 134,
       chapter: 313,
       value: {
-        event: 'the-name-he-remembers',
         title: { it: 'Una parola per sopravvivere', en: 'A word to survive' },
         body: {
           it: '[[meruem|Meruem]] affronta Welfang dopo la morte di [[menthuthuyoupi|Montowtoyupih]]. La paura lo fa invecchiare e perdere il pelo mentre cerca una parola che possa salvarlo. Pronuncia il nome di [[komugi|Komugi]] e il re recupera i propri ricordi. Meruem lo lascia andare. Welfang gli dice che [[gyro|Giairo]] è il suo unico re e riceve l’augurio di ritrovarlo.',
@@ -403,7 +395,6 @@ export const chimeraAntPhase5Chronicles = {
       episode: 127,
       chapter: 300,
       value: {
-        event: 'leaving-for-peijin',
         title: { it: 'Dopo l’operazione', en: 'After the operation' },
         body: {
           it: 'Komugi si sveglia dopo che [[neferpitou|Neferpito]] ha terminato di curarla. Non capisce perché si trovi con persone che non conosce. [[gon-freecss|Gon]] minaccia di ucciderla se la guardia non lo accompagna da [[kite|Kaito]] e la lascia agli altri come ostaggio. La ragazza resta al palazzo mentre lui e Neferpito partono verso Peijin.',
@@ -560,7 +551,6 @@ export const chimeraAntPhase5Chronicles = {
       episode: 136,
       chapter: 316,
       value: {
-        event: 'in-critical-condition',
         title: { it: 'Portare i medici da Gon', en: 'Bringing doctors to Gon' },
         body: {
           it: 'Nobu ascolta il medico che descrive le condizioni critiche di [[gon-freecss|Gon]]. Spostarlo sarebbe troppo pericoloso, così decide di portare gli specialisti nell’ospedale. È disposto a cambiare la struttura se necessario: considera Gon un eroe e non vuole lasciarlo morire. Propone a [[killua|Killua]] di accompagnarlo, ma il ragazzo parte per cercare un altro modo di salvare l’amico.',

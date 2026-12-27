@@ -272,7 +272,6 @@ export const eggheadChronicles = {
       episode: 1121,
       chapter: 1087,
       value: {
-        event: 'thawed-out',
         title: { it: 'Il disgelo', en: 'Thawed out' },
         body: {
           it: 'Sulla nave di [[monkey-d-garp|Garp]], tornata al largo, Hibari è stata scongelata e [[tashigi|Tashigi]] veglia su di lei. Hibari chiede di [[koby|Kobi]] e si scusa per essere stata d’intralcio. [[kujaku|Kujaku]] la rassicura, dicendole che Kobi e gli altri torneranno, ed è sollevata nel vedere che sta bene.',
@@ -389,7 +388,6 @@ export const eggheadChronicles = {
       episode: 1121,
       chapter: 1087,
       value: {
-        event: 'thawed-out',
         title: { it: 'In attesa degli altri', en: 'Waiting for the others' },
         body: {
           it: 'Dalla nave di [[monkey-d-garp|Garp]], tornata al largo, Kujaku lo chiama per sapere come va. I civili che erano prigionieri e i marine feriti sono partiti tutti, gli riferisce, quindi possono andarsene quando vogliono. [[hibari|Hibari]], scongelata, chiede di [[koby|Kobi]] e si scusa per essere stata d’intralcio, e Kujaku la rassicura: Kobi e gli altri torneranno.',
@@ -402,7 +400,6 @@ export const eggheadChronicles = {
     {
       episode: 1118,
       value: {
-        event: 'overheard',
         title: {
           it: 'La regina mai tornata',
           en: 'The queen who never returned',
@@ -417,7 +414,6 @@ export const eggheadChronicles = {
       episode: 1119,
       chapter: 1085,
       value: {
-        event: 'cobras-last-message',
         title: { it: 'Il nome completo', en: 'The full name' },
         body: {
           it: '[[im|Im]] dice a [[nefertari-cobra|Cobra]] che D. è il nome di chi un tempo si oppose a loro, e dà la colpa alla regina Lili: è per ciò che fece ottocento anni fa che i Poneglyph sono sparsi per il mondo. Se fu un errore o un piano, Im non sa dirlo. I Cinque Astri di Saggezza mettono mano alle armi, e Cobra, sapendo che morirà comunque, rivela il nome completo della regina: Nefertari D. Lili. [[sabo|Sabo]], che stava ascoltando, cerca di portarlo via. Prima di morire, Cobra gli chiede di dire a [[monkey-d-luffy|Rufy]] e [[nefertari-vivi|Bibi]] che tutta la famiglia Nefertari porta la D.',
@@ -559,7 +555,6 @@ export const eggheadChronicles = {
     {
       episode: 1133,
       value: {
-        event: 'who-stays-with-bonney',
         title: { it: 'Chi resta con Bonney', en: 'Who stays with Bonney' },
         body: {
           it: 'Dopo la rivoluzione di un uomo solo, [[bartholomew-kuma|Kuma]] è il nuovo re di Sorbet, ma continua a vivere nella sua chiesa con [[jewelry-bonney|Bonney]], che ha sviluppato il potere di un frutto del diavolo. Conney arriva alla chiesa con [[bulldog|Bulldog]] per parlare del ritorno di [[bekori|Bekori]], e viene scambiata per Bonney, come se la bambina si fosse trasformata in una vecchia. Bekori vuole riprendersi il trono con l’aiuto della Marina. Kuma sa che fermandolo diventerà un criminale: perciò lascia Bonney a Bulldog e a Conney e va a difendere il paese.',
@@ -583,7 +578,6 @@ export const eggheadChronicles = {
     {
       episode: 1133,
       value: {
-        event: 'who-stays-with-bonney',
         title: { it: 'Al fianco di re Kuma', en: 'At King Kuma’s side' },
         body: {
           it: '[[bartholomew-kuma|Kuma]] ora è re di Sorbet, e Bulldog, che regnava prima di [[bekori|Bekori]], lo aiuta a svolgere il suo compito. Ma Bekori non si è arreso. Forte dell’appoggio del Governo Mondiale, progetta di tornare con la Marina, mentre Kuma viene dipinto come un tiranno che ha preso il trono con la forza. Kuma va a fermare Bekori e affida [[jewelry-bonney|Bonney]] a Bulldog e a [[conney|Conney]].',
@@ -778,7 +772,6 @@ export const eggheadChronicles = {
     {
       episode: 1151,
       value: {
-        event: 'a-broken-tusk',
         title: { it: 'Fuori dal mare', en: 'Out of the sea' },
         body: {
           it: 'Scaraventato in mare da [[topman-warcury|Warcury]], il Gigante di Ferro affonda fino al fondale davanti a Egghead, e continua a cercare [[joy-boy|Joy Boy]]. Sopra l’acqua [[monkey-d-luffy|Rufy]] torna nel Gear 5, e il robot se ne accorge. Intanto Warcury si lancia contro la nave dei giganti per distruggerla. Prima che la raggiunga, Emet esce dal mare e lo colpisce.',
@@ -790,7 +783,6 @@ export const eggheadChronicles = {
       episode: 1152,
       chapter: 1120,
       value: {
-        event: 'an-arm-bitten-off',
         title: { it: 'Al fianco di Rufy', en: 'At Luffy’s side' },
         body: {
           it: 'Riemerso dal mare, il Gigante di Ferro, Emet, parla a [[monkey-d-luffy|Rufy]], che scambia per [[joy-boy|Joy Boy]], e si schiera con lui contro i Cinque Astri di Saggezza. Il messaggio di [[vegapunk|Vegapunk]] continua a essere trasmesso dall’interno del robot, così gli Astri lo attaccano, e [[shepherd-ju-peter|Ju Peter]] gli stacca un braccio a morsi.',
@@ -967,7 +959,6 @@ export const eggheadChronicles = {
       episode: 1142,
       chapter: 1108,
       value: {
-        event: 'the-last-heartbeat',
         title: { it: 'L’ultimo battito', en: 'The last heartbeat' },
         body: {
           it: 'Ferito da [[jaygarcia-saturn|Saturn]], Vegapunk dice a [[jewelry-bonney|Bonney]] che non può essere spostato senza peggiorare, e [[sanji|Sanji]] respinge con un calcio il raggio che [[borsalino|Kizaru]] spara contro di loro. [[monkey-d-luffy|Rufy]] dice a Sanji di portare via Vegapunk mentre Saturn torna nella sua forma completa di bestia. Kizaru allontana Sanji con un calcio e colpisce Vegapunk a morte. Quando il suo cuore si ferma, parte un messaggio registrato, e la voce di Vegapunk annuncia al mondo intero che ha una verità da rivelare.',
@@ -1067,7 +1058,6 @@ export const eggheadChronicles = {
       episode: 1142,
       chapter: 1108,
       value: {
-        event: 'the-last-heartbeat',
         title: { it: 'Comincia la trasmissione', en: 'The broadcast begins' },
         body: {
           it: 'Saturn torna nella sua forma completa di bestia e trova ancora lì [[vegapunk|Vegapunk]], [[monkey-d-luffy|Rufy]] e [[sanji|Sanji]]. Le sue zampe colpiscono tutti e tre insieme, e nella confusione [[borsalino|Kizaru]] finisce Vegapunk. Rufy si fa gigante e trattiene sia Saturn sia Kizaru perché Sanji possa portare via Vegapunk. In quel momento un messaggio registrato di Vegapunk comincia a risuonare in tutto il mondo.',
@@ -1173,7 +1163,6 @@ export const eggheadChronicles = {
       episode: 1151,
       chapter: 1119,
       value: {
-        event: 'a-broken-tusk',
         title: { it: 'Una zanna spezzata', en: 'A broken tusk' },
         body: {
           it: '[[shepherd-ju-peter|Ju Peter]] cerca di risucchiare la nave dei giganti, e [[monkey-d-luffy|Rufy]] scende ad abbatterlo. Allora Warcury carica la nave e le salta addosso per travolgerla. Dal mare emerge il Gigante di Ferro, [[emet|Emet]], che lo allontana con un pugno e gli spezza una zanna, e con lui riprende anche la trasmissione di [[vegapunk|Vegapunk]].',
@@ -1266,7 +1255,6 @@ export const eggheadChronicles = {
       episode: 1152,
       chapter: 1120,
       value: {
-        event: 'an-arm-bitten-off',
         title: { it: 'Un braccio staccato a morsi', en: 'An arm bitten off' },
         body: {
           it: 'Gli Astri di Saggezza continuano ad attaccare [[emet|Emet]], il Gigante di Ferro, e i satelliti rimasti di [[vegapunk|Vegapunk]]. Emet si schiera con [[monkey-d-luffy|Rufy]] e prende la mira, ma la sua arma, vecchia di novecento anni, non spara. Ju Peter ne approfitta e gli stacca un braccio a morsi.',

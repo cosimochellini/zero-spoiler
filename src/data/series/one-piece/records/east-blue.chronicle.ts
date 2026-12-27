@@ -183,7 +183,6 @@ export const STONE_GIANT = {
   episode: 719,
   chapter: 778,
   value: {
-    event: 'the-stone-giant',
     title: { it: 'Il gigante di pietra', en: 'The stone giant' },
     body: {
       it: 'Il gigante di pietra di Pica avanza verso l’altopiano dove il re [[riku-doldo-iii|Riku]] ha ordinato a tutti gli altri di mettersi in salvo, perché il bersaglio sia soltanto lui. Quando Pica lo deride, Riku risponde che non toglierà una vita per salvare la propria. [[orlumbus|Orlumbus]] scaglia Zoro contro il gigante. Con le lame coperte di haki, Zoro taglia in due il corpo di pietra, poi la metà in cui Pica si è rifugiato, e continua a tagliare finché Pica non è costretto a uscire. Pica si ricopre di haki e giura che Zoro non può tagliarlo; Zoro risponde che conta solo quale haki è più forte, e lo abbatte in volo. Il pugno di [[elizabello-ii|Elizabello]] spazza via quello che resta della pietra.',
@@ -213,7 +212,6 @@ export const PALACE_SHOT = {
   episode: 697,
   chapter: 758,
   value: {
-    event: 'a-shot-into-the-palace',
     title: { it: 'Un tiro verso il palazzo', en: 'A shot into the palace' },
     body: {
       it: 'Con [[violet|Viola]] a guidare la mira, Usop punta contro Sugar attraverso una finestra del palazzo. Lei sta per raggiungere [[monkey-d-luffy|Rufy]] e [[trafalgar-law|Law]]. Poco prima di tirare, Usop percepisce dove si trovano tutti e tre. Il suo tiro porta il disegno di [[kanjuro|Kanjuro]] che riproduce la faccia che ha già spaventato Sugar. Lei lo vede e perde di nuovo i sensi.',
@@ -312,7 +310,6 @@ const TAKEN_BY_THE_ARMY = {
   episode: 811,
   chapter: 846,
   value: {
-    event: 'taken-by-the-army',
     title: { it: 'Presi dall’esercito', en: 'Taken by the army' },
     body: {
       it: 'Alle porte di Sweet City Rufy non lascia il posto dove ha promesso di aspettare [[sanji|Sanji]], nemmeno con l’esercito di [[charlotte-linlin|Big Mom]] addosso. Il potere di Galette tiene ferma Nami. Rufy si lancia contro [[charlotte-opera|Opera]], ma uno dei figli di Big Mom lo intrappola nel mondo di un libro, e altri due lo prendono a pugni dai due lati. Rufy crolla. Quando l’esercito se ne va con i due prigionieri, Rufy si aggrappa al terreno per non farsi spostare, e uno dei pirati di Big Mom deve pestarlo per portarlo via.',
@@ -398,7 +395,6 @@ export const eastBlueChronicles = {
     {
       episode: 1,
       value: {
-        event: 'a-boy-in-a-barrel',
         title: { it: 'Un ragazzo in una botte', en: 'A boy in a barrel' },
         body: {
           it: 'Un ragazzo esce da una botte, affamato e allegro, e chiede dove si trova. È Rufy, solo, con un cappello di paglia e una barca perduta in un vortice. Incontra [[koby|Kobi]], il mozzo che lucida il ponte per [[alvida|Alvida]] e non ha mai osato andarsene, e gli chiede che cosa vorrebbe fare davvero della sua vita. Quando Alvida cala la mazza di ferro su di loro, il corpo di Rufy si allunga come gomma e lui la stende con un solo pugno. Poi dice a Kobi, con semplicità, che diventerà il Re dei Pirati.',
@@ -448,7 +444,6 @@ export const eastBlueChronicles = {
       episode: 17,
       chapter: 40,
       value: {
-        event: 'kuro-goes-down',
         title: { it: 'Kuro va al tappeto', en: 'Kuro goes down' },
         body: {
           it: 'Sul pendio sopra la costa nord, [[kuro|Kuro]], il maggiordomo che voleva il patrimonio di [[kaya|Kaya]], affronta Rufy con i suoi artigli, muovendosi troppo in fretta per essere visto e colpendo anche la propria ciurma quando gli sta tra i piedi. Rufy si prende un’artigliata sul petto, ma afferra Kuro e lo stringe con braccia e gambe così che non possa muoversi. Poi tira indietro la testa e la sbatte contro quella di Kuro. Kuro va al tappeto. Rufy lo rilancia ai Pirati del Gatto Nero, che portano via il loro capitano dal villaggio.',
@@ -636,7 +631,6 @@ export const eastBlueChronicles = {
     {
       episode: 193,
       value: {
-        event: 'the-bell-that-ends-a-war',
         title: {
           it: 'La campana che chiude una guerra',
           en: 'The bell that ends a war',
@@ -755,7 +749,6 @@ export const eastBlueChronicles = {
     {
       episode: 396,
       value: {
-        event: 'a-punch-for-a-world-noble',
         title: {
           it: 'Un pugno a un Nobile Mondiale',
           en: 'A punch for a World Noble',
@@ -769,7 +762,6 @@ export const eastBlueChronicles = {
     {
       episode: 405,
       value: {
-        event: 'one-by-one-they-vanish',
         title: {
           it: 'Uno a uno, spariscono tutti',
           en: 'One by one, they vanish',
@@ -832,7 +824,6 @@ export const eastBlueChronicles = {
     {
       episode: 483,
       value: {
-        event: 'ace-dies-in-his-arms',
         title: {
           it: 'Ace muore tra le sue braccia',
           en: 'Ace dies in his arms',
@@ -1076,7 +1067,6 @@ export const eastBlueChronicles = {
     {
       episode: 7,
       value: {
-        event: 'scars-only-on-the-front',
         title: {
           it: 'Cicatrici solo sul petto',
           en: 'Scars only on the front',
@@ -1100,7 +1090,6 @@ export const eastBlueChronicles = {
     {
       episode: 24,
       value: {
-        event: 'defeat-at-the-baratie',
         title: { it: 'Sconfitta al Baratie', en: 'Defeat at the Baratie' },
         body: {
           it: 'Il più grande spadaccino del mondo arriva al ristorante galleggiante su una barchetta a forma di bara, e Zoro, che ha preso il mare per trovarlo, lo sfida sul posto. [[dracule-mihawk|Mihawk]] estrae un coltellino grande come un tagliacarte e con quello ferma tutte e tre le spade. Zoro non indietreggia: una ferita sulla schiena, dice, è la vergogna di uno spadaccino. Così si volta e prende la lama nera in pieno petto, e cade in mare. Mihawk gli lascia la vita e gli dice di superarlo. Tirato fuori dall’acqua, Zoro alza la spada verso [[monkey-d-luffy|Rufy]] e giura che non perderà mai più.',
@@ -1163,7 +1152,6 @@ export const eastBlueChronicles = {
       episode: 106,
       chapter: 169,
       value: {
-        event: 'the-vip-room-is-a-trap',
         title: { it: 'In gabbia con un marine', en: 'Locked in with a Marine' },
         body: {
           it: 'Per le strade di Rainbase Zoro scappa da [[tashigi|Tashigi]] invece di affrontarla, e finisce al casinò di [[crocodile|Crocodile]]. Entra con [[monkey-d-luffy|Rufy]], [[nami|Nami]] e [[usopp|Usop]], e [[smoker|Smoker]] li segue. Il personale li accompagna in una sala VIP, ed è una trappola: cadono tutti in una gabbia, capitano della Marina compreso. Smoker spiega che le sbarre sono di agalmatolite, la pietra con cui la Marina costruisce le sue prigioni. Crocodile li saluta dall’altra parte.',
@@ -1225,7 +1213,6 @@ export const eastBlueChronicles = {
       episode: 362,
       chapter: 467,
       value: {
-        event: 'ryuma-falls-shusui-begins',
         title: {
           it: 'Ryuma cade, nasce Shusui',
           en: 'Ryuma falls, Shusui begins',
@@ -1261,7 +1248,6 @@ export const eastBlueChronicles = {
     {
       episode: 515,
       value: {
-        event: 'on-his-knees-before-mihawk',
         title: {
           it: 'In ginocchio davanti a Mihawk',
           en: 'On his knees before Mihawk',
@@ -1508,7 +1494,6 @@ export const eastBlueChronicles = {
       episode: 106,
       chapter: 169,
       value: {
-        event: 'the-vip-room-is-a-trap',
         title: { it: 'Prima l’acqua, poi la gabbia', en: 'Water, then a cage' },
         body: {
           it: 'Mandato con [[monkey-d-luffy|Rufy]] a prendere acqua a Rainbase, Usop entra in un bar e ci trova seduti [[smoker|Smoker]] e [[tashigi|Tashigi]]. La fuga dalla Marina divide la ciurma. Usop arriva al casinò di [[crocodile|Crocodile]] con [[nami|Nami]], e una volta dentro lui, Rufy, [[roronoa-zoro|Zoro]] e Nami vengono accompagnati in una sala VIP che si rivela una trappola: cadono in una gabbia, e Smoker con loro. Le sbarre sono di agalmatolite, dice Smoker. Crocodile li saluta da fuori.',
@@ -1801,7 +1786,6 @@ export const eastBlueChronicles = {
       episode: 108,
       chapter: 174,
       value: {
-        event: 'a-call-from-mr-prince',
         title: {
           it: 'Una chiamata da Mr. Prince',
           en: 'A call from Mr. Prince',
@@ -1877,7 +1861,6 @@ export const eastBlueChronicles = {
       episode: 359,
       chapter: 464,
       value: {
-        event: 'in-sanjis-arms',
         title: {
           it: 'Il frutto che Sanji voleva',
           en: 'The fruit Sanji always wanted',
@@ -2195,7 +2178,6 @@ export const eastBlueChronicles = {
       episode: 106,
       chapter: 169,
       value: {
-        event: 'the-vip-room-is-a-trap',
         title: {
           it: 'L’ospite che Crocodile aspetta',
           en: 'The guest Crocodile is waiting for',
@@ -2236,7 +2218,6 @@ export const eastBlueChronicles = {
       episode: 296,
       chapter: 412,
       value: {
-        event: 'rain-against-soap',
         title: { it: 'Pioggia sul sapone', en: 'Rain against soap' },
         body: {
           it: 'Nella Torre della Giustizia, [[kalifa|Califa]] ha già trasformato [[sanji|Sanji]] in una bambola di sapone, e le sue bolle lasciano Nami scivolosa e senza forze, incapace perfino di stringere il bastone. È Nami a scoprire da sola il punto debole: l’acqua. Con il Perfect Clima-Tact chiama nuvole e pioggia, lava via il sapone e contrattacca con i miraggi, una folla di false Nami che Califa colpisce una dopo l’altra. L’agente risponde inondando la stanza di bolle; Nami ci sguscia in mezzo per un soffio e scatena un fulmine orizzontale, il Thunder Lance Tempo. Poi strappa i vestiti di Califa finché non trova la chiave delle manette di [[roronoa-zoro|Zoro]].',
@@ -2278,7 +2259,6 @@ export const eastBlueChronicles = {
       episode: 359,
       chapter: 464,
       value: {
-        event: 'in-sanjis-arms',
         title: { it: 'Tra le braccia di Sanji', en: 'In Sanji’s arms' },
         body: {
           it: '[[sanji|Sanji]] ha interrotto le nozze e tiene in braccio Nami, vestita da sposa e ancora priva di sensi. [[absalom|Absalom]] diventa invisibile e lo riempie di colpi, e Sanji li incassa pur di non metterla giù. Un attacco alle spalle lo costringe a lasciarla. Allora Sanji afferra Absalom e lo scaraventa a calci contro il muro.',
@@ -2301,7 +2281,6 @@ export const eastBlueChronicles = {
       episode: 366,
       chapter: 471,
       value: {
-        event: 'the-wedding-lola-interrupts',
         title: {
           it: 'Laura irrompe alle nozze',
           en: 'The wedding Lola interrupts',
@@ -2376,7 +2355,6 @@ export const eastBlueChronicles = {
       episode: 592,
       chapter: 666,
       value: {
-        event: 'taken-in-frankys-body',
         title: {
           it: 'Presa nel corpo di Franky',
           en: 'Taken in Franky’s body',
@@ -2391,7 +2369,6 @@ export const eastBlueChronicles = {
       episode: 593,
       chapter: 667,
       value: {
-        event: 'law-in-the-way',
         title: { it: 'Law sbarra la strada', en: 'Law in the way' },
         body: {
           it: 'Prigioniera di [[rock-and-scotch|Rock e Scotch]] sulla montagna, Nami li sente lamentarsi del freddo e ribatte che si mettano dei vestiti. [[monkey-d-luffy|Rufy]] arriva a riprenderla, con [[franky|Franky]] fuori controllo alle calcagna. Batte Rock, poi deve mettere al tappeto Franky. Scotch afferra Nami e scappa, ma si trova davanti [[trafalgar-law|Law]], che lo taglia in due e lo abbatte con una scarica. Nami è salva. A Rufy, Law propone un’alleanza per far cadere uno dei Quattro Imperatori.',
@@ -2441,7 +2418,6 @@ export const eastBlueChronicles = {
     {
       episode: 1,
       value: {
-        event: 'a-boy-in-a-barrel',
         title: {
           it: 'Il mozzo che non è mai scappato',
           en: 'The chore boy who never ran',
@@ -2616,7 +2592,6 @@ export const eastBlueChronicles = {
     {
       episode: 24,
       value: {
-        event: 'defeat-at-the-baratie',
         title: {
           it: 'Un coltellino contro tre spade',
           en: 'A knife against three swords',
@@ -2669,7 +2644,6 @@ export const eastBlueChronicles = {
     {
       episode: 515,
       value: {
-        event: 'on-his-knees-before-mihawk',
         title: {
           it: 'Uno studente in ginocchio',
           en: 'A student on his knees',
@@ -2921,7 +2895,6 @@ export const eastBlueChronicles = {
       episode: 53,
       chapter: 100,
       value: {
-        event: 'fire-in-the-rain',
         title: {
           it: 'Una torcia per la Going Merry',
           en: 'A torch for the Going Merry',
@@ -3008,7 +2981,6 @@ export const eastBlueChronicles = {
     {
       episode: 13,
       value: {
-        event: 'down-from-the-ship',
         title: { it: 'Giù dalla nave', en: 'Down from the ship' },
         body: {
           it: 'Buchi e [[sham|Sham]] guardano dal ponte la ciurma battuta sul pendio, e quando [[jango|Jango]] li chiama saltano giù, con Buchi che giura di non voler partecipare a quella battaglia. È una recita. Mentre Sham tiene fermo [[roronoa-zoro|Zoro]], Buchi salta altissimo per schiacciarlo; Zoro si libera e il terreno si spacca sotto il pestone. Con lo spadaccino rimasto con una spada sola, i fratelli attaccano insieme, finché un colpo sbagliato di [[usopp|Usop]] non centra Zoro e loro gli squarciano il petto. Poi arriva [[kuro|Kuro]], e Buchi si immobilizza.',
@@ -3043,7 +3015,6 @@ export const eastBlueChronicles = {
     {
       episode: 13,
       value: {
-        event: 'down-from-the-ship',
         title: { it: 'La finta paura', en: 'The coward act' },
         body: {
           it: 'Quando la ciurma è stata battuta sul pendio, [[jango|Jango]] chiama i fratelli Nyaban, e Sham e [[buchi|Buchi]] saltano giù dalla nave lamentandosi che il nemico è troppo forte per loro. Sham corre verso [[roronoa-zoro|Zoro]] con tanta debolezza che lo spadaccino si trattiene, e in quell’istante gli strappa due delle tre spade e le getta giù per il pendio. Il colpo di Zoro non riesce a prenderlo. Sham lo tiene a terra per Buchi, e quando un colpo sbagliato di [[usopp|Usop]] centra Zoro, i fratelli gli squarciano il petto. Poi arriva [[kuro|Kuro]], e tutti e due si pietrificano.',
@@ -3165,7 +3136,6 @@ export const eastBlueChronicles = {
       episode: 22,
       chapter: 50,
       value: {
-        event: 'a-cannon-shaped-like-a-lobster',
         title: {
           it: 'Un cannone a forma di aragosta',
           en: 'A cannon shaped like a lobster',
@@ -3203,7 +3173,6 @@ export const eastBlueChronicles = {
       episode: 524,
       chapter: 605,
       value: {
-        event: 'those-three-again',
         title: { it: 'Di nuovo quei tre', en: 'Those three again' },
         body: {
           it: 'Due anni dopo, il bestione porta un collare e traina sott’acqua una nave pirata per la ciurma di [[caribou|Caribou]], che lo ha catturato nelle acque di Sabaody. Mentre si avvicinano alla Thousand Sunny riconosce [[nami|Nami]], [[sanji|Sanji]] e [[monkey-d-luffy|Rufy]] e scappa terrorizzato, trascinandosi dietro la nave e tutto l’equipaggio e lasciando Caribou da solo sul ponte dei Cappello di Paglia. Torna più tardi a tutta velocità, con un bernoccolo nuovo sulla testa. Quando il Kraken distrugge la nave di Caribou, i finimenti se ne vanno con lei e lui si allontana a nuoto, libero.',
@@ -3248,7 +3217,6 @@ export const eastBlueChronicles = {
       episode: 1,
       chapter: 2,
       value: {
-        event: 'a-boy-in-a-barrel',
         title: { it: 'La più bella dei mari', en: 'The loveliest on the seas' },
         body: {
           it: 'Alvida chiede al suo mozzo, [[koby|Kobi]], chi sia la donna più bella di tutti i mari, e lui risponde che è lei. Poi lo sconosciuto che Kobi ha trovato in un barile, [[monkey-d-luffy|Rufy]], la guarda e chiede chi sia quella vecchia befana. Rufy si fa beffe della sua vanità, e Kobi trova il coraggio di sfidarla insieme a lui. Furiosa, Alvida cala la sua mazza di ferro sulla testa di Rufy. Non gli fa niente: il suo corpo è di gomma. Rufy carica il braccio e la stende con un solo pugno, un Gom Gom Pistol.',
@@ -3484,7 +3452,6 @@ export const eastBlueChronicles = {
       episode: 6,
       chapter: 21,
       value: {
-        event: 'the-last-box-of-dog-food',
         title: { it: 'Il domatore', en: 'The beast tamer' },
         body: {
           it: '[[buggy|Bagy]] manda Moji, il domatore della sua ciurma, a catturare [[roronoa-zoro|Zoro]]. Lungo la strada Moji trova [[monkey-d-luffy|Rufy]] chiuso in una gabbia e gli scatena contro il suo leone, [[richie|Richi]]: la carica spacca la gabbia e scaraventa Rufy attraverso una casa, senza fargli niente. Il negozio di cibo per animali che il cane [[chouchou|Shushu]] difende va a fuoco. Rufy torna e sconfigge il leone e Moji, e Moji torna da Bagy a riferire la sconfitta.',
@@ -3496,7 +3463,6 @@ export const eastBlueChronicles = {
       episode: 53,
       chapter: 100,
       value: {
-        event: 'fire-in-the-rain',
         title: { it: 'Il fuoco sotto la pioggia', en: 'Fire in the rain' },
         body: {
           it: 'A Rogue Town, mentre [[buggy|Bagy]] si prepara a giustiziare [[monkey-d-luffy|Rufy]] in piazza, Moji e [[richie|Richi]] scendono al porto per dare fuoco alla Going Merry e togliergli ogni via di fuga. La pioggia arriva prima, e del fuoco non resta nulla. [[usopp|Usop]] li trova lì, e Moji non riesce a combinare niente. Quando i Cappello di Paglia sono fuggiti, si riunisce alla sua ciurma.',
@@ -3510,7 +3476,6 @@ export const eastBlueChronicles = {
       episode: 7,
       chapter: 21,
       value: {
-        event: 'scars-only-on-the-front',
         title: { it: 'Lo spadaccino acrobata', en: 'The acrobat swordsman' },
         body: {
           it: 'Quando [[monkey-d-luffy|Rufy]] rimanda una Palla di Bagy contro i pirati di [[buggy|Bagy]], Kabaji si salva usando come scudo il leone [[richie|Richi]]. Poi va a prendersi Rufy, e [[roronoa-zoro|Zoro]] si mette in mezzo. Kabaji combatte su un monociclo, gli sputa fuoco in faccia e colpisce di continuo la sua ferita. Zoro si taglia da solo il fianco, per dimostrare che la ferita non conta. Quando Bagy manda una mano volante a tenere fermo Zoro, Rufy lo impedisce, e Zoro abbatte Kabaji con l’Oni Giri. A terra, Kabaji dice di essere stato battuto da ladruncoli; Zoro risponde che sono pirati.',
@@ -3581,7 +3546,6 @@ export const eastBlueChronicles = {
       episode: 17,
       chapter: 40,
       value: {
-        event: 'kuro-goes-down',
         title: { it: 'Il capitano che non c’è più', en: 'No longer a captain' },
         body: {
           it: 'Sul pendio a nord, Kuro combatte contro [[monkey-d-luffy|Rufy]] con le sue lame e la sua velocità; Rufy gli spezza le lame di un guanto con un sasso. La sua ciurma lo incita come capitano, e lui risponde che ha smesso di essere un pirata e che, finito il piano, ucciderà tutti, [[jango|Jango]] compreso. Rivolge gli artigli contro i suoi stessi uomini, finché Rufy non lo avvolge con braccia e gambe allungate e lo abbatte con una testata. Poi lo scaglia contro la sua ciurma, che lo porta via e lascia il Villaggio di Shirop per sempre.',
@@ -3734,7 +3698,6 @@ export const eastBlueChronicles = {
       episode: 22,
       chapter: 50,
       value: {
-        event: 'a-cannon-shaped-like-a-lobster',
         title: { it: 'Una ciotola di riso', en: 'A bowl of rice' },
         body: {
           it: 'Don Creek entra al Baratie sorretto da [[gin|Gin]], affamato, e implora da mangiare, promettendo di non attaccare se verrà sfamato. I cuochi rifiutano; [[sanji|Sanji]] gli dà comunque una ciotola di riso. Appena finito di mangiare, Creek colpisce Sanji e pretende cibo per i suoi cento uomini affamati, e poi il ristorante stesso. [[patty|Paty]] gli spara contro un colpo esplosivo, ma la sua armatura d’oro non si scalfisce; dall’armatura spuntano canne di fucile, e Creek apre il fuoco sui cuochi. [[zeff|Zef]] gli dà il cibo.',
@@ -3817,7 +3780,6 @@ export const eastBlueChronicles = {
       episode: 396,
       chapter: 502,
       value: {
-        event: 'a-punch-for-a-world-noble',
         title: { it: 'Uno sparo all’asta', en: 'A shot at the auction' },
         body: {
           it: 'All’asta di Sabaody, [[camie|Kayme]], l’amica di Octy, viene venduta come schiava a [[saint-charloss|Sant Charloss]] per cinquecento milioni di berry. Quando [[monkey-d-luffy|Rufy]] irrompe nella sala e corre verso la sua vasca, Octy lo trattiene con tutte e sei le braccia, e la folla capisce che è un uomo-pesce. Charloss gli spara. A terra, Octy impedisce a Rufy di reagire e chiede scusa: un tempo ha fatto cose terribili, e voleva solo rimediare con [[nami|Nami]]. Rufy gli passa accanto e prende a pugni Charloss.',

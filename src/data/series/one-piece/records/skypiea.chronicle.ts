@@ -124,7 +124,6 @@ export const skypieaChronicles = {
     {
       episode: 405,
       value: {
-        event: 'one-by-one-they-vanish',
         title: { it: 'Una parola con Rayleigh', en: 'A word with Rayleigh' },
         body: {
           it: 'A Sabaody, il vero Kuma raggiunge finalmente i Cappelli di Paglia, e la loro fuga finisce prima ancora di cominciare. Uno dopo l’altro li tocca con una zampa e li scaglia nel cielo verso luoghi che nessuno di loro ha scelto: prima [[roronoa-zoro|Zoro]], poi tutti gli altri, ciascuno sparisce a metà di una parola, a metà di un grido, più in fretta di quanto [[monkey-d-luffy|Rufy]] riesca ad afferrarli. Dice a [[silvers-rayleigh|Rayleigh]] qualcosa che il vecchio fatica a credere, poi si volta per ultimo verso Rufy, promettendogli che non si rivedranno mai più prima di sparire a sua volta nella luce.',
@@ -426,7 +425,6 @@ export const skypieaChronicles = {
     {
       episode: 193,
       value: {
-        event: 'the-bell-that-ends-a-war',
         title: {
           it: 'Duecento milioni di volt contro un pugno',
           en: 'Two hundred million volts against a fist',

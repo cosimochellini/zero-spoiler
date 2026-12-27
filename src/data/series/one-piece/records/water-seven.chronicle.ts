@@ -1625,7 +1625,6 @@ export const waterSevenChronicles = {
       episode: 296,
       chapter: 412,
       value: {
-        event: 'rain-against-soap',
         title: { it: 'Bolle di sapone', en: 'Soap bubbles' },
         body: {
           it: 'Nella Torre della Giustizia Califa offre il tè a [[sanji|Sanji]] e, quando lui le chiede la chiave, si domanda dove se la sia nascosta addosso, poi lo stende con un calcio. Sanji non colpisce una donna, e lei lo riduce a terra, liscio e senza forze. Poi tocca a [[nami|Nami]]: le bolle sul pavimento della stanza di Califa le tolgono le forze, e Califa le spiega il suo potere, bolle che lavano via qualsiasi cosa, forza compresa. Nami risponde con i miraggi e i fulmini del suo Clima-Tact. Quando irrompe [[tony-tony-chopper|Chopper]] trasformato in un mostro, Califa lo scambia per Nami. Nami fa piovere per lavarsi via il sapone, e alla fine un fulmine da una nuvola preparata prima mette Califa fuori combattimento. La sua chiave, la numero due, è quella che libera [[roronoa-zoro|Zoro]] e Sogeking dalle manette.',

@@ -18,7 +18,6 @@ export const greedIslandReturningChronicles = {
       episode: 60,
       chapter: 127,
       value: {
-        event: 'gings-message',
         title: { it: 'Il messaggio di Ging', en: 'Ging’s message' },
         body: {
           it: 'Gon supera la selezione di [[tsezguerra|Tsezgerah]] e raggiunge la villa di [[battera|Battera]] con [[killua|Killua]]. Vince a morra cinese ed entra per primo a Greed Island con la scheda e l’anello lasciati da [[ging-freecss|Ging]]. All’ingresso ascolta un messaggio di suo padre: ha creato il gioco con i suoi amici e vuole che Gon si diverta. Gon scende verso l’isola.',
@@ -67,7 +66,6 @@ export const greedIslandReturningChronicles = {
       episode: 71,
       chapter: 169,
       value: {
-        event: 'winning-at-dodgeball',
         title: {
           it: 'La vittoria a palla avvelenata',
           en: 'Winning at dodgeball',
@@ -96,7 +94,6 @@ export const greedIslandReturningChronicles = {
       episode: 75,
       chapter: 185,
       value: {
-        event: 'the-three-cards',
         title: { it: 'Le tre carte', en: 'The three cards' },
         body: {
           it: 'Gon vince il quiz finale di Greed Island e riceve l’ultima carta. Al castello incontra gli amici di [[ging-freecss|Ging]] e completa il gioco. Con [[killua|Killua]] e [[biscuit-krueger|Biscuit]] sceglie tre carte da portare fuori. Nasconde una carta di viaggio sotto l’aspetto di un’altra e la ripristina con la collana. Salutata Biscuit, usa quella carta con Killua per raggiungere un giocatore che spera sia suo padre.',
@@ -156,7 +153,6 @@ export const greedIslandReturningChronicles = {
       episode: 71,
       chapter: 169,
       value: {
-        event: 'winning-at-dodgeball',
         title: { it: 'Reggere il pallone', en: 'Holding the ball' },
         body: {
           it: 'Contro [[razor|Razer]], Killua regge il pallone per il pugno di [[gon-freecss|Gon]]. Per non ridurre la forza del tiro protegge poco le mani e si ferisce. Rifiuta di essere sostituito: Gon dice che solo lui può reggere il pallone nel modo giusto. Con Gon e [[hisoka|Hisoka]] ferma il tiro di Razer e contribuisce alla vittoria della squadra.',
@@ -179,7 +175,6 @@ export const greedIslandReturningChronicles = {
       episode: 75,
       chapter: 185,
       value: {
-        event: 'the-three-cards',
         title: { it: 'La gemma di Biscuit', en: 'Biscuit’s jewel' },
         body: {
           it: 'Dopo la vittoria al quiz di [[gon-freecss|Gon]], Killua usa una carta per raggiungere la città del castello e permettere agli altri di seguirlo. Quando il gioco è completo, aiuta Gon a scegliere le tre carte da portare fuori. [[biscuit-krueger|Biscuit]] prende la gemma che cercava. Killua saluta la maestra e accompagna Gon verso il giocatore che potrebbe essere [[ging-freecss|Ging]].',
@@ -193,7 +188,6 @@ export const greedIslandReturningChronicles = {
       episode: 60,
       chapter: 127,
       value: {
-        event: 'gings-message',
         title: { it: 'Un gioco per Gon', en: 'A game for Gon' },
         body: {
           it: 'All’ingresso di Greed Island [[gon-freecss|Gon]] ascolta un messaggio registrato da Ging e conservato nel suo anello. Ging dice di aver creato il gioco con i suoi amici. Avverte Gon che non troverà indizi sulla sua posizione e gli chiede di divertirsi. Il messaggio termina e Gon entra sull’isola, seguendo il percorso che suo padre ha preparato.',
@@ -243,7 +237,6 @@ export const greedIslandReturningChronicles = {
       episode: 71,
       chapter: 169,
       value: {
-        event: 'winning-at-dodgeball',
         title: {
           it: 'Il pallone che non cade',
           en: 'The ball that stays in play',
@@ -696,7 +689,6 @@ export const greedIslandReturningChronicles = {
       episode: 72,
       chapter: 170,
       value: {
-        event: 'contact-with-the-troupe',
         title: {
           it: 'Sorvegliare l’uomo trovato',
           en: 'Watching the man they found',
@@ -727,7 +719,6 @@ export const greedIslandReturningChronicles = {
       episode: 72,
       chapter: 170,
       value: {
-        event: 'contact-with-the-troupe',
         title: {
           it: 'Nella Brigata Fantasma',
           en: 'Joining the Phantom Troupe',

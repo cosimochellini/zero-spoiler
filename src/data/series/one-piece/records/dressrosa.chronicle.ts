@@ -390,7 +390,6 @@ export const dressrosaChronicles = {
     {
       episode: 592,
       value: {
-        event: 'taken-in-frankys-body',
         title: {
           it: 'Nessuno li ha mai visti in faccia',
           en: 'Nobody has seen their faces',
@@ -405,7 +404,6 @@ export const dressrosaChronicles = {
       episode: 593,
       chapter: 667,
       value: {
-        event: 'law-in-the-way',
         title: {
           it: 'Punte di ghiaccio e una vetta che crolla',
           en: 'Ice spikes and a falling peak',
@@ -582,7 +580,6 @@ export const dressrosaChronicles = {
       episode: 645,
       chapter: 715,
       value: {
-        event: 'nobody-calls-him-short',
         title: {
           it: 'Nessuno gli dia del basso',
           en: 'Nobody calls him short',
@@ -637,7 +634,7 @@ export const dressrosaChronicles = {
     {
       episode: 645,
       value: {
-        event: 'nobody-calls-him-short',
+        event: 'the-back-that-breaks-an-axe',
         title: {
           it: 'La schiena che spezza un’ascia',
           en: 'The back that breaks an axe',
@@ -798,7 +795,6 @@ export const dressrosaChronicles = {
       episode: 689,
       chapter: 752,
       value: {
-        event: 'the-shortcut-that-was-not',
         title: { it: 'Fuori dal pozzo', en: 'Out of the well' },
         body: {
           it: 'Abdullah e [[jeet|Jeet]] cadono da [[ucy|Ucy]] all’imbocco della scorciatoia che [[kelly-funk|Kelly Funk]] indica a [[monkey-d-luffy|Rufy]]. Il tunnel è un pozzo senza uscita; quando dentro compare [[donquixote-doflamingo|Do Flamingo]] e spara al toro, i due lo colpiscono alle spalle con lama e punta, e lui si rivela fatto di fili. Tirano fuori dall’acqua Rufy, [[trafalgar-law|Law]] e il toro, e spiegano che Kelly li ha traditi e che poi un Do Flamingo di fili lo ha abbattuto. Abdullah riferisce anche che i combattenti del colosseo hanno già raggiunto il secondo livello.',
@@ -888,7 +884,7 @@ export const dressrosaChronicles = {
       episode: 645,
       chapter: 715,
       value: {
-        event: 'nobody-calls-him-short',
+        event: 'the-back-that-breaks-an-axe',
         title: { it: 'Secoli di storia', en: 'Centuries of history' },
         body: {
           it: 'Nel blocco C il cronista esalta il Naviglio degli Otto Tesori e i suoi secoli di esperienza nelle arti marziali. Boo scaraventa via [[kelly-funk|Kelly Funk]] con un solo pugno, e gli dà del tappo. Poi se la prende con il fratello minore dell’assassino, che gli volta le spalle e dice di non aver mai fatto a botte, e Boo gli cala addosso un’ascia rinforzata con l’Haki dell’Armatura. L’ascia si spezza. Mentre Boo si chiede quanto sia duro quel corpo, quello che sembra un Kelly molto più grosso gli si rivolta contro e lo tempesta di pugni finché non perde i sensi.',
@@ -1609,7 +1605,6 @@ export const dressrosaChronicles = {
       episode: 717,
       chapter: 777,
       value: {
-        event: 'scarletts-grave',
         title: { it: 'La tomba di Scarlet', en: 'Scarlett’s grave' },
         body: {
           it: 'Sul campo di fiori Diamante e [[kyros|Kyros]] continuano a battersi sotto una pioggia di sfere d’acciaio chiodate. Diamante si vanta di come ha ucciso [[scarlett|Scarlet]] e promette a Kyros la stessa fine. Kyros non cede. Con un colpo solo lo abbatte, e Diamante cade all’indietro sulla croce della tomba di Scarlet e resta a terra. Mentre [[rebecca|Rebecca]] corre dal padre, la notizia arriva in città, e la gente di Dressrosa esulta.',
@@ -2018,7 +2013,6 @@ export const dressrosaChronicles = {
       episode: 717,
       chapter: 777,
       value: {
-        event: 'scarletts-grave',
         title: { it: 'Mani pulite', en: 'Clean hands' },
         body: {
           it: 'Sul campo di fiori [[diamante|Diamante]] fa piovere su Kyros sfere di ferro chiodate e gli spara nell’unica gamba con la pistola che ha ucciso [[scarlett|Scarlet]]. Quando [[rebecca|Rebecca]] fa per affrontarlo, Kyros si rialza sotto la pioggia di ferro e le dice di lasciare la spada: non permetterà che si sporchi le mani di sangue. Diamante non ha mai conosciuto il vero dolore, gli dice, e lui porta sulle spalle la rabbia di un intero paese. Con il Trueno Bastardo spezza la spada di Diamante e lo abbatte. Poi si siede davanti alla tomba di Scarlet, e Rebecca corre da lui.',
@@ -2121,7 +2115,6 @@ export const dressrosaChronicles = {
       episode: 697,
       chapter: 758,
       value: {
-        event: 'a-shot-into-the-palace',
         title: { it: 'Gli occhi di Usop', en: 'Usopp’s eyes' },
         body: {
           it: 'Sul vecchio altopiano del palazzo [[usopp|Usop]] vuole colpire [[sugar|Sugar]] dall’altra parte della città prima che trasformi [[monkey-d-luffy|Rufy]] e [[trafalgar-law|Law]] in giocattoli. Viola gli presta la sua vista e gli guida la mira verso il palazzo, mentre suo padre e gli altri trattengono la folla che sale sull’altopiano. Il colpo va a segno, e Sugar sviene di nuovo. Viola si congratula con Usop, legato e pestato, e gli dice che Rufy e Law hanno raggiunto Do Flamingo.',
@@ -2216,7 +2209,6 @@ export const dressrosaChronicles = {
       episode: 719,
       chapter: 778,
       value: {
-        event: 'the-stone-giant',
         title: { it: 'Nessun ritorno al trono', en: 'No return to the throne' },
         body: {
           it: 'Quando il gigante di pietra di [[pica|Pica]] avanza verso il vecchio altopiano del palazzo, Riku manda via i cittadini e resta. Pica lo deride: non è degno di essere re. Riku ammette di non aver saputo proteggere il suo paese e dice che non ha alcuna intenzione di tornare sul trono: un paese la cui storia è piena di massacri non può avere un futuro. Prima che Pica possa colpire, [[roronoa-zoro|Zoro]] taglia il gigante in pezzi, e il pugno di [[elizabello-ii|Elizabello II]] frantuma le macerie che stanno per cadere sull’altopiano.',
@@ -2520,7 +2512,6 @@ export const dressrosaChronicles = {
       episode: 682,
       chapter: 747,
       value: {
-        event: 'playing-god',
         title: { it: 'Fare la parte di Dio', en: 'Playing God' },
         body: {
           it: 'Quando i fili di [[donquixote-doflamingo|Do Flamingo]] costringono marine e cittadini ad attaccarsi a vicenda, Fujitora blocca a terra con il suo potere i marine controllati. Ordina a [[bastille|Bastille]] di non dare la caccia a Do Flamingo ma di impedire che la gente si faccia del male: gli obiettivi restano i Pirati di Cappello di Paglia e [[trafalgar-law|Law]]. Quando [[maynard|Maynard]] esce dal colosseo e chiede perché non arrestano Do Flamingo adesso, Fujitora gli chiede se in tutto questo tempo abbia ascoltato le grida di rabbia della gente, e se il Governo Mondiale si creda Dio.',
@@ -2595,7 +2586,6 @@ export const dressrosaChronicles = {
       episode: 682,
       chapter: 747,
       value: {
-        event: 'playing-god',
         title: { it: 'Il rapporto di Maynard', en: 'Maynard’s report' },
         body: {
           it: 'Quando la gabbia di fili si chiude su Dressrosa, Maynard esce finalmente dal colosseo e fa rapporto ai colleghi. [[bastille|Bastille]] lo rimprovera per aver agito da solo. Maynard spiega che cosa ha scoperto là dentro: i legami di [[donquixote-doflamingo|Do Flamingo]] con la malavita. Questo è il momento di arrestarlo, dice a [[issho|Fujitora]]. Fujitora gli chiede se il Governo Mondiale si creda Dio, e gli dice di continuare a eseguire i suoi ordini.',

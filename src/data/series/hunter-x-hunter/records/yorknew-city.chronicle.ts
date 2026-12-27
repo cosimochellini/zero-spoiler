@@ -79,7 +79,6 @@ export const yorknewCityChronicles = {
       episode: 40,
       chapter: 68,
       value: {
-        event: 'the-dowsing-chain',
         title: { it: 'L’haiku', en: 'The haiku' },
         body: {
           it: 'Quando le figure vestite di nero attaccano i candidati, Basho ne colpisce una con un pugno e capisce che è fatta di aura. Scoperto l’infiltrato [[shachmono-tocino|Shachmono Tocino]], [[squala|Squala]] nega di essere il secondo. Basho scrive un haiku e mostra cosa fanno le sue poesie: appena la sua mano tocca una sedia, la sedia prende fuoco. Ne scrive un altro, che dice che chi mente alla sua domanda brucerà, e chiede a ogni candidato se è un infiltrato. Squala cede e confessa.',
@@ -106,7 +105,6 @@ export const yorknewCityChronicles = {
       episode: 40,
       chapter: 68,
       value: {
-        event: 'the-dowsing-chain',
         title: { it: 'Il bacio', en: 'The kiss' },
         body: {
           it: 'Versé è tra i candidati a un lavoro da guardia del corpo, chiusi in una stanza con [[kurapika|Kurapika]] mentre figure vestite di nero li attaccano. Kurapika passa la sua catena davanti a ciascuno per scoprire chi è un infiltrato: davanti a lei resta ferma, ma davanti a [[squala|Squala]] reagisce. [[basho|Basho]] scrive un haiku che brucerà chi mente, poi chiede a ognuno se è un infiltrato, e Versé supera la prova. Squala ammette di esserlo. Dice di aver già dato i suoi ordini e che non li rivelerà, nemmeno sotto tortura. Versé gli si avvicina e lo bacia. Il suo Nen rende suo servitore chiunque lei baci, e Squala parla.',
@@ -134,7 +132,6 @@ export const yorknewCityChronicles = {
       episode: 40,
       chapter: 68,
       value: {
-        event: 'the-dowsing-chain',
         title: { it: 'Scoperto', en: 'Found out' },
         body: {
           it: 'Squala è uno dei candidati, e il secondo infiltrato tra loro. La catena di [[kurapika|Kurapika]] reagisce davanti a lui e [[melody|Melody]] sente il suo cuore accelerare, ma lui nega e dice di non potersi fidare di loro. Quando [[basho|Basho]] scrive un haiku che brucerà chi mente alla sua domanda, Squala cede e si presenta. Dice di aver già dato i suoi ordini e che non li rivelerà, nemmeno sotto tortura. Poi [[baise|Versé]] lo bacia, e lui parla.',
@@ -502,7 +499,6 @@ export const yorknewCityChronicles = {
       episode: 47,
       chapter: 84,
       value: {
-        event: 'the-duel-with-uvogin',
         title: { it: 'La Catena del Giudizio', en: 'The Judgment Chain' },
         body: {
           it: 'Uborghin segue [[kurapika|Kurapika]] in un luogo deserto per combattere. Kurapika gli chiede se ricorda il clan Kurta, sterminato cinque anni prima per i suoi occhi scarlatti: Uborghin non lo ricorda, anche se allora era già nella Brigata, e dice di non provare niente quando uccide. Il Colpo del Big Bang di Uborghin spezza il braccio sinistro di Kurapika, ma poi Kurapika lo cattura con una catena nascosta con l’In. Con gli occhi diventati scarlatti, Kurapika si guarisce il braccio e spiega che la catena costringe Uborghin nello Zetsu: senza aura gli resta solo la forza fisica, e non basta a spezzarla. Uborghin non dice dove sono gli altri. Kurapika gli stringe la Catena del Giudizio attorno al cuore con una regola: rispondere alle sue domande. Quando Uborghin si rifiuta ancora, la catena lo uccide.',
@@ -517,7 +513,6 @@ export const yorknewCityChronicles = {
       episode: 43,
       chapter: 75,
       value: {
-        event: 'out-of-the-ground',
         title: { it: 'Da sotto terra', en: 'Out of the ground' },
         body: {
           it: 'Lombrico è una delle Bestie dell’Ombra, i combattenti che i capi della mafia chiamano contro la Brigata Fantasma dopo l’attacco all’asta. Mentre [[uvogin|Uborghin]] uccide gli uomini della mafia, [[melody|Melody]] sente qualcuno avvicinarsi sotto terra alle guardie del corpo dei Nostrad. Lombrico sbuca accanto a loro e si presenta. Con [[rabid-dog|Cane selvatico]] e altre due Bestie dell’Ombra dice alle guardie di restare fuori dallo scontro, e vanno ad affrontare Uborghin.',
@@ -544,7 +539,6 @@ export const yorknewCityChronicles = {
       episode: 43,
       chapter: 75,
       value: {
-        event: 'out-of-the-ground',
         title: { it: 'La squadra dei Dieci Anziani', en: 'The Ten Dons’ team' },
         body: {
           it: 'Cane selvatico è una delle Bestie dell’Ombra, la squadra scelta dei Dieci Anziani della mafia. Dopo l’attacco della Brigata Fantasma all’asta sotterranea, la mafia le chiama in campo; una di loro aveva già svuotato il caveau prima dell’attacco. Cane selvatico arriva con [[worm|Lombrico]] e altre due Bestie dell’Ombra mentre [[uvogin|Uborghin]] sta uccidendo da solo gli uomini della mafia. Dicono alle guardie del corpo dei Nostrad di restare fuori dallo scontro e vanno ad affrontarlo.',
@@ -557,7 +551,6 @@ export const yorknewCityChronicles = {
       episode: 44,
       chapter: 76,
       value: {
-        event: 'poison-in-the-bite',
         title: { it: 'Il veleno nel morso', en: 'Poison in the bite' },
         body: {
           it: 'Cane selvatico attacca [[uvogin|Uborghin]] insieme alle altre Bestie dell’Ombra. Mentre i peli di [[porcupine|Porcospino]] trattengono il pugno di Uborghin, Cane selvatico gli strappa pezzi di carne a morsi, e il veleno delle sue zanne lo fa crollare. [[leech|Sanguisuga]] gli riempie il corpo di sanguisughe, e Uborghin gli affonda i denti nella testa. Poi Uborghin sputa contro Cane selvatico un pezzo del cranio di Sanguisuga, che gli trapassa la testa e lo uccide.',
@@ -586,7 +579,6 @@ export const yorknewCityChronicles = {
       episode: 44,
       chapter: 76,
       value: {
-        event: 'poison-in-the-bite',
         title: { it: 'Le sanguisughe', en: 'Leeches' },
         body: {
           it: 'Sanguisuga è una delle Bestie dell’Ombra, scelte dai Dieci Anziani, i capi della mafia. Quando [[uvogin|Uborghin]] affronta la mafia da solo, le Bestie dell’Ombra scendono a combatterlo. I peli di [[porcupine|Porcospino]] trattengono il pugno di Uborghin, e i morsi di [[rabid-dog|Cane selvatico]] portano un veleno che lo fa crollare. Sanguisuga si avvicina e gli riempie il corpo di sanguisughe. Uborghin si gira e gli affonda i denti nella testa, uccidendolo. Poi sputa un pezzo del cranio di Sanguisuga contro Cane selvatico, trapassandogli la testa. Dopo, [[shizuku|Shizuku]] riesce ad aspirare il veleno dal corpo di Uborghin con il suo aspirapolvere, ma non le sanguisughe, perché sono vive.',
@@ -665,7 +657,6 @@ export const yorknewCityChronicles = {
       episode: 50,
       chapter: 94,
       value: {
-        event: 'gons-anger',
         title: { it: 'Di guardia', en: 'On guard' },
         body: {
           it: 'Al covo Nobunaga sfida [[gon-freecss|Gon]] a braccio di ferro e gli sbatte giù la mano più volte mentre parla di [[uvogin|Uborghin]]: lo conosceva meglio di chiunque altro, e piange mentre giura di trovare l’utilizzatore di catene. Quando Gon, arrabbiato, gli sbatte giù la mano a sua volta, Nobunaga gli chiede di entrare nella Brigata; Gon preferirebbe morire. Nobunaga intuisce che appartiene al Potenziamento e resta con la sua spada a sorvegliare i ragazzi finché non torna il capo: se il capo non li vuole, potranno andarsene. Invece Gon e [[killua|Killua]] scappano entrambi attraverso i muri. Nobunaga insegue Gon e usa l’En, ma i ragazzi sono già lontani.',
@@ -690,7 +681,6 @@ export const yorknewCityChronicles = {
       episode: 56,
       chapter: 112,
       value: {
-        event: 'squala-is-caught',
         title: { it: 'Squala', en: 'Squala' },
         body: {
           it: 'Quando le copie degli occhi scarlatti fatte da [[kortopi|Kortopi]] portano la Brigata all’albergo della famiglia Nostrad, Nobunaga vuole andarci subito. Va avanti con [[pakunoda|Pakunoda]] e Kortopi e blocca [[squala|Squala]] nella sua auto. Mentre Pakunoda lo interroga, Nobunaga gli taglia la testa. Poi Pakunoda spara a Nobunaga nella testa, con il suo Nen, l’immagine dell’utilizzatore di catene, e Nobunaga, vedendo la faccia di chi ha ucciso [[uvogin|Uborghin]], vuole vendetta.',
@@ -855,7 +845,6 @@ export const yorknewCityChronicles = {
       episode: 53,
       chapter: 101,
       value: {
-        event: 'drinks-with-zepile',
         title: { it: 'A bere con Leorio', en: 'Drinks with Leorio' },
         body: {
           it: 'Quando sono partiti dietro alla Brigata, i ragazzi hanno lasciato a Sepail la vendita del loro forziere. [[leorio-paradinight|Leorio]] lo aiuta all’asta mentre [[gon-freecss|Gon]] e [[killua|Killua]] pedinano la Brigata. Quando i ragazzi tornano, trovano i due che bevono insieme. Gon dice a Sepail che quello che ha insegnato loro sui trucchi dei falsari li ha aiutati a scappare dalla Brigata.',
@@ -894,7 +883,6 @@ export const yorknewCityChronicles = {
       episode: 56,
       chapter: 112,
       value: {
-        event: 'squala-is-caught',
         title: { it: 'I ricordi di Squala', en: 'Squala’s memories' },
         body: {
           it: 'Pakunoda va avanti con [[nobunaga|Nobunaga]] e [[kortopi|Kortopi]] dietro a [[squala|Squala]]. Gli punta contro una pistola, gli rompe un braccio e gli chiede dell’utilizzatore di catene. Lui dice di non sapere niente, ma nei suoi ricordi lei trova il nome di [[eliza|Eliza]], la donna che ama, e Nobunaga lo uccide. Poi spara il suo Proiettile Mnemonico nella testa di Nobunaga e di Kortopi, e mostra loro quello che ha trovato: l’aspetto dell’utilizzatore di catene.',

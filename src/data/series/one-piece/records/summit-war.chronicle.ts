@@ -49,7 +49,6 @@ const NO_MERCY_NEXT_TIME: Dated<Story> = {
   episode: 399,
   chapter: 505,
   value: {
-    event: 'the-promise-in-the-new-world',
     title: { it: 'La prossima volta niente pietà', en: 'No mercy next time' },
     body: {
       it: 'Fuori dalla casa d’aste Kidd, [[monkey-d-luffy|Rufy]] e [[trafalgar-law|Law]] ripuliscono insieme la strada dai Marine. Kidd avverte Rufy che la prossima volta che si incontreranno non avrà pietà. Rufy risponde che sarà lui a trovare lo One Piece. Mentre Kidd lo fissa, Killer abbatte un Marine che stava per colpirlo. Nel Nuovo Mondo, dice Kidd, chi non ha il coraggio di dire una cosa del genere è già morto. Le ciurme corrono verso le loro navi. Lungo la strada un raggio colpisce Kidd: a sparare è qualcuno identico al membro della Flotta dei Sette [[bartholomew-kuma|Orso]], e Kidd vuole sapere che ci fa uno di loro sull’isola.',
@@ -160,7 +159,6 @@ const TWO_GRAVES: Dated<Story> = {
   episode: 505,
   chapter: 590,
   value: {
-    event: 'the-last-farewell-to-whitebeard-and-ace',
     title: {
       it: 'Due tombe nel Nuovo Mondo',
       en: 'Two graves in the New World',
@@ -406,7 +404,6 @@ export const summitWarChronicles = {
     {
       episode: 399,
       value: {
-        event: 'the-promise-in-the-new-world',
         title: {
           it: 'La promessa nel Nuovo Mondo',
           en: 'The promise in the New World',
@@ -691,7 +688,6 @@ export const summitWarChronicles = {
     {
       episode: 483,
       value: {
-        event: 'ace-dies-in-his-arms',
         title: { it: 'Il pugno che uccide Ace', en: 'The fist that kills Ace' },
         body: {
           it: 'Il pugno dell’ammiraglio attraversa la schiena di [[portgas-d-ace|Ace]] come se fosse fatto di lava, e il ragazzo cade fra le braccia di [[monkey-d-luffy|Rufy]] senza più forza per restare in piedi. [[marco|Marco]] e [[vista|Vista]] lo colpiscono con attacchi rivestiti di Haki, ma i loro colpi non lasciano nemmeno un segno. Quando tutti capiscono che gli organi di Ace sono bruciati oltre ogni cura, l’ammiraglio si è già fatto indietro, e si vanta che la Marina ha vinto.',
@@ -780,7 +776,6 @@ export const summitWarChronicles = {
     {
       episode: 678,
       value: {
-        event: 'the-flame-changes-hands',
         title: {
           it: 'Il fuoco di Ace torna a bruciare',
           en: 'Ace’s fire burns again',

@@ -83,7 +83,6 @@ export const electionChronicles = {
       episode: 146,
       chapter: 335,
       value: {
-        event: 'the-appointment-and-resignation',
         title: {
           it: 'La nomina e le dimissioni',
           en: 'The appointment and resignation',
@@ -228,7 +227,6 @@ export const electionChronicles = {
       episode: 146,
       chapter: 335,
       value: {
-        event: 'the-appointment-and-resignation',
         title: { it: 'Vincere e dimettersi', en: 'Winning and resigning' },
         body: {
           it: 'Pariston riceve il voto di [[gon-freecss|Gon]] e vince contro [[leorio-paradinight|Leorio]]. Durante il discorso nomina [[cheadle-yorkshire|Cheadle]] vicepresidente e si dimette immediatamente. Quando lei lo affronta, parla di [[netero|Netero]] e del piacere di contrastarlo. Le dice che potrà cambiare le regole, ma la ostacolerà se l’Associazione diventerà noiosa.',
@@ -451,7 +449,6 @@ export const electionChronicles = {
       episode: 147,
       chapter: 338,
       value: {
-        event: 'traveling-with-his-sister',
         title: { it: 'Il viaggio con Killua', en: 'Traveling with Killua' },
         body: {
           it: 'Alluka accompagna [[killua|Killua]] e [[gon-freecss|Gon]] fino alla città vicina all’Albero del Mondo. I tre fanno una foto insieme. Killua spiega all’amico chi lo ha guarito e dice che vuole viaggiare con sua sorella. Alluka saluta Gon e parte con il fratello, che promette di restare in contatto con lui.',
@@ -579,7 +576,6 @@ export const electionChronicles = {
       episode: 143,
       chapter: 330,
       value: {
-        event: 'healing-tsubones-hand',
         title: { it: 'Le altre due unghie', en: 'Two more fingernails' },
         body: {
           it: 'Tsubone scopre che [[illumi|Illumi]] ha usato le immagini del suo monocolo per seguire [[killua|Killua]]. Quando [[alluka-zoldyck|Alluka]] le chiede altre due unghie, gliele consegna e completa le tre richieste. Killua usa il desiderio per farle guarire la mano. La bambina si addormenta per la stanchezza dopo averla curata.',
@@ -700,7 +696,6 @@ export const electionChronicles = {
       episode: 138,
       chapter: 322,
       value: {
-        event: 'returning-for-his-sister',
         title: { it: 'Tornare da sua sorella', en: 'Returning for his sister' },
         body: {
           it: 'Killua torna alla tenuta e chiede a [[silva|Silva]] di vedere [[alluka-zoldyck|Alluka]]. Crede che il suo potere possa salvare [[gon-freecss|Gon]]. Il padre gli ricorda i rischi, ma Killua insiste. Davanti alla stanza ripercorre gli esperimenti della famiglia: tre richieste esaudite permettono un desiderio, mentre quattro rifiuti consecutivi provocano delle morti.',
@@ -741,7 +736,6 @@ export const electionChronicles = {
       episode: 143,
       chapter: 330,
       value: {
-        event: 'healing-tsubones-hand',
         title: {
           it: 'Guarire la mano di Tsubone',
           en: 'Healing Tsubone’s hand',
@@ -783,7 +777,6 @@ export const electionChronicles = {
       episode: 147,
       chapter: 338,
       value: {
-        event: 'traveling-with-his-sister',
         title: {
           it: 'Viaggiare con sua sorella',
           en: 'Traveling with his sister',
@@ -800,7 +793,6 @@ export const electionChronicles = {
       episode: 138,
       chapter: 322,
       value: {
-        event: 'returning-for-his-sister',
         title: { it: 'L’accesso alla stanza', en: 'Access to the room' },
         body: {
           it: '[[killua|Killua]] chiede a Silva di raggiungere [[alluka-zoldyck|Alluka]] per salvare [[gon-freecss|Gon]]. Silva sostiene che il suo potere non possa essere controllato. Il figlio gli ricorda la promessa di non tradire gli amici e insiste nel considerarla parte della famiglia. Silva lo accompagna alla stanza e gli chiede di ripetere le regole note.',
@@ -841,7 +833,6 @@ export const electionChronicles = {
       episode: 143,
       chapter: 330,
       value: {
-        event: 'healing-tsubones-hand',
         title: { it: 'La regola della guarigione', en: 'The healing rule' },
         body: {
           it: 'Illumi raggiunge [[killua|Killua]] grazie alle immagini trasmesse dal monocolo di [[tsubone|Tsubone]]. Lo circonda con le persone controllate dagli aghi e lo avverte delle possibili vittime del desiderio. Killua fa guarire la mano di Tsubone e rivela che le richieste successive a una guarigione non sono crudeli. Illumi lo lascia proseguire, pur sospettando altri segreti.',
@@ -917,7 +908,6 @@ export const electionChronicles = {
       episode: 145,
       chapter: 334,
       value: {
-        event: 'back-among-his-friends',
         title: { it: 'Il ritorno di Gon', en: 'Gon returns' },
         body: {
           it: 'Leorio resta in corsa contro [[pariston-hill|Pariston]] e ribadisce che vuole salvare [[gon-freecss|Gon]]. [[morel-mackernasey|Morau]] entra nella sala e Gon appare guarito insieme agli amici. Leorio corre ad abbracciarlo. La ragione che lo aveva spinto a candidarsi viene meno, mentre gli Hunter applaudono il ragazzo e festeggiano il suo ritorno.',
@@ -1072,7 +1062,6 @@ export const electionChronicles = {
       episode: 145,
       chapter: 334,
       value: {
-        event: 'back-among-his-friends',
         title: { it: 'Di nuovo tra gli amici', en: 'Back among his friends' },
         body: {
           it: '[[nanika|Cosa]] guarisce Gon su richiesta di [[killua|Killua]]. Tornato in forze, Gon raggiunge la sala dell’elezione insieme agli amici che erano in ospedale. [[leorio-paradinight|Leorio]] corre ad abbracciarlo e il pubblico applaude. Tra i presenti Gon riconosce finalmente [[ging-freecss|Ging]], seduto accanto ad altri Hunter.',

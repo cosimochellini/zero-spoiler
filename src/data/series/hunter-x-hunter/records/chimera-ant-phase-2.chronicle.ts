@@ -135,7 +135,6 @@ export const chimeraAntPhase2Chronicles = {
       episode: 86,
       chapter: 200,
       value: {
-        event: 'the-condition-for-entering-ngl',
         title: { it: 'Uno dei due avversari', en: 'One of the two opponents' },
         body: {
           it: 'Nackul è un allievo di [[morel-mackernasey|Morau]] e uno dei candidati alla missione in NGL. [[palm-siberia|Pahm]] spiega a [[gon-freecss|Gon]] e [[killua|Killua]] che dovranno battere lui e [[shoot-mcmahon|Schult]]. I due gruppi si contendono i gettoni ricevuti. La scadenza è un mese: chi vince potrà raggiungere la squadra già nel paese.',
@@ -159,7 +158,6 @@ export const chimeraAntPhase2Chronicles = {
       episode: 89,
       chapter: 209,
       value: {
-        event: 'the-feint-and-exhausted-aura',
         title: { it: 'I limiti del Jajanken', en: 'The limits of Jajanken' },
         body: {
           it: 'Nackul spiega a [[gon-freecss|Gon]] che il Jajanken richiede tempo per caricarsi e lascia il corpo meno protetto. Gon usa queste debolezze per creare finte, poi combina Carta con Sasso. Il piano sorprende Nackul, ma il ragazzo esaurisce l’aura prima dell’ultimo colpo. Nackul promette che nella sfida successiva combatterà davvero al massimo.',
@@ -171,7 +169,6 @@ export const chimeraAntPhase2Chronicles = {
       episode: 91,
       chapter: 214,
       value: {
-        event: 'thirty-days-without-nen',
         title: { it: 'La vittoria e la promessa', en: 'Victory and a promise' },
         body: {
           it: 'Nackul usa Hakoware contro [[gon-freecss|Gon]], prestandogli aura che accumula interessi. Quando il debito supera le riserve del ragazzo, la tecnica gli impedisce di usare il Nen per trenta giorni. Nackul e [[shoot-mcmahon|Schult]] vincono la selezione. Al confine di NGL, Nackul promette a Gon che riporteranno indietro [[kite|Kaito]].',
@@ -226,7 +223,6 @@ export const chimeraAntPhase2Chronicles = {
       episode: 91,
       chapter: 214,
       value: {
-        event: 'defeat-and-protecting-gon',
         title: { it: 'La vittoria su Killua', en: 'Defeating Killua' },
         body: {
           it: 'Schult affronta [[killua|Killua]] usando tre mani fluttuanti e una gabbia. Gli attacchi e il timore di una tecnica sconosciuta mettono in difficoltà il ragazzo. Schult vince e si unisce a [[knuckle-bine|Nackul]] per entrare in NGL. I due lasciano [[gon-freecss|Gon]] e Killua al confine, pronti a raggiungere la squadra contro le formichimere.',
@@ -418,7 +414,6 @@ export const chimeraAntPhase2Chronicles = {
       episode: 93,
       chapter: 217,
       value: {
-        event: 'the-dictators-corpse',
         title: { it: 'La conquista del palazzo', en: 'Taking the palace' },
         body: {
           it: 'Meruem raggiunge il palazzo del Golt Orientale con le guardie reali. Uccide i soldati e mangia il cervello di un utilizzatore del Nen, assorbendone la forza. Non capisce perché gli umani seguano un sovrano tanto debole e uccide il dittatore. [[neferpitou|Neferpito]] propone di usare il cadavere per controllare la popolazione, mentre il re sceglie il palazzo come residenza.',
@@ -546,7 +541,6 @@ export const chimeraAntPhase2Chronicles = {
       episode: 93,
       chapter: 217,
       value: {
-        event: 'the-dictators-corpse',
         title: { it: 'Il cadavere del dittatore', en: 'The dictator’s corpse' },
         body: {
           it: 'Neferpito accompagna [[meruem|Meruem]] nel palazzo del Golt Orientale e osserva che mangiare un utilizzatore del Nen rende più forte il re. Quando il sovrano uccide il dittatore, la guardia propone di conservarne il cadavere per controllare gli umani. Meruem lascia che se ne occupi e decide di usare il palazzo come propria residenza.',
@@ -598,7 +592,6 @@ export const chimeraAntPhase2Chronicles = {
       episode: 89,
       chapter: 209,
       value: {
-        event: 'the-feint-and-exhausted-aura',
         title: {
           it: 'La finta e l’aura esaurita',
           en: 'The feint and exhausted aura',
@@ -613,7 +606,6 @@ export const chimeraAntPhase2Chronicles = {
       episode: 91,
       chapter: 214,
       value: {
-        event: 'thirty-days-without-nen',
         title: { it: 'Trenta giorni senza Nen', en: 'Thirty days without Nen' },
         body: {
           it: 'Gon perde contro [[knuckle-bine|Nackul]] quando il debito di aura accumulato con Hakoware supera le sue riserve. La tecnica lo costringe a restare senza Nen per trenta giorni. Al confine di NGL chiede al vincitore di salvare [[kite|Kaito]]. Poi scoppia a piangere per la propria debolezza, mentre [[killua|Killua]] rimane al suo fianco.',
@@ -676,7 +668,6 @@ export const chimeraAntPhase2Chronicles = {
       episode: 91,
       chapter: 214,
       value: {
-        event: 'defeat-and-protecting-gon',
         title: {
           it: 'La sconfitta e la protezione di Gon',
           en: 'Defeat and protecting Gon',

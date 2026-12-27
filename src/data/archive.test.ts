@@ -19,6 +19,7 @@ import type {
 import { type Locale, LOCALES } from '~/i18n/locales'
 import { type Gated, type Source, thresholdIn } from '~/lib/progress/spoiler'
 import { markedIds, tokenize } from '~/lib/prose/markers'
+import { KEYED_SCENES } from '~/test/keyedScenes'
 import { expectedOf, LOADED_SERIES } from '~/test/series'
 
 /**
@@ -869,8 +870,10 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
   it('files every telling of a keyed event at one gate', () => {
     // `eventsOf` keeps the gate in its key, so a telling at another gate, or a
     // same-title one without the key, would quietly stand as a second event.
+    // A key pasted from another scene would merge the two: KEYED_SCENES pins
+    // who tells each.
     const gates = new Map<string, Set<string>>()
-    const tellers = new Map<string, Set<string>>()
+    const tellers: Record<string, string> = {}
     const keysByTitle = new Map<string, Set<string>>()
     for (const filed of archive.stories) {
       const { event, title } = filed.story
@@ -880,13 +883,17 @@ describe.each(LOADED_SERIES)('the chronicles of $slug', ({ archive, slug }) => {
         continue
       }
       addTo(gates, event, gate)
-      addTo(tellers, event, filed.character.id)
+      const told = tellers[event]
+      const { id } = filed.character
+      tellers[event] = told === undefined ? id : `${told} ${id}`
     }
 
     expect(severalOf(gates)).toStrictEqual([])
     expect(severalOf(keysByTitle)).toStrictEqual([])
-    const toldOnce = [...tellers].filter(([, { size }]) => size === 1)
-    expect(toldOnce).toStrictEqual([])
+    expect(tellers).toStrictEqual(KEYED_SCENES[slug] ?? {})
+    expect(
+      Object.entries(tellers).filter(([, who]) => !who.includes(' ')),
+    ).toStrictEqual([])
   })
 
   it.each(LOCALES)(

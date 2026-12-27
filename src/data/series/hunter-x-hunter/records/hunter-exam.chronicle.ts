@@ -21,7 +21,6 @@ export const hunterExamChronicles = {
       episode: 4,
       chapter: 8,
       value: {
-        event: 'a-friend-in-the-tunnel',
         title: { it: 'Un amico nel tunnel', en: 'A friend in the tunnel' },
         body: {
           it: 'Durante la corsa Gon non lascia indietro [[leorio-paradinight|Leorio]], sfinito: lo aspetta fermo anche quando [[killua|Killua]] gli dice di andare avanti, finché Leorio riparte da solo. Killua è il ragazzo con lo skateboard e si avvicina a Gon quando scopre che hanno la stessa età. Si raccontano perché fanno l’esame: Killua per divertimento, Gon per diventare Hunter come suo padre, che conosce poco perché lo ha cresciuto la zia. Poi gareggiano fino all’uscita e arrivano insieme, e [[satotz|Satoshi]] dichiara il pareggio.',
@@ -97,7 +96,6 @@ export const hunterExamChronicles = {
       episode: 36,
       chapter: 63,
       value: {
-        event: 'the-match-with-hisoka',
         title: { it: 'L’incontro con Hisoka', en: 'The match with Hisoka' },
         body: {
           it: 'Con il Test dell’Acqua di [[wing|Wing]], Gon fa traboccare il bicchiere e scopre di essere del Potenziamento, poi fissa l’incontro con [[hisoka|Hisoka]] per il 10 luglio. Hisoka schiva ogni pugno senza muoversi dal suo posto, finché Gon strappa una lastra del pavimento, la fa a pezzi davanti a lui e, nascosto dai frammenti, lo colpisce in faccia. Poi gli restituisce la targhetta dell’esame. Con il Gyo vede l’Ipergomma che Hisoka gli ha attaccato alla guancia, ma non riesce a liberarsene e viene tirato contro un pugno dopo l’altro. Continua ad attaccare, finché Hisoka lo fa guardare dalla parte sbagliata e un sasso lo colpisce, chiudendo l’incontro. Hisoka gli dice che il loro prossimo scontro sarà fuori dall’arena, all’ultimo sangue. Gon decide di diventare abbastanza forte da batterlo.',
@@ -159,7 +157,6 @@ export const hunterExamChronicles = {
       episode: 50,
       chapter: 94,
       value: {
-        event: 'gons-anger',
         title: { it: 'La rabbia di Gon', en: 'Gon’s anger' },
         body: {
           it: 'Al covo della Brigata [[nobunaga|Nobunaga]] batte Gon a braccio di ferro più volte, mentre piange per [[uvogin|Uborghin]] e giura di trovare l’utilizzatore di catene. Gon si rifiuta di dire loro qualcosa e, arrabbiato, chiede come possano piangere un amico e uccidere tante altre persone; poi sbatte giù la mano di Nobunaga. Preferirebbe morire piuttosto che entrare nella Brigata. Mentre Nobunaga li sorveglia, a Gon e [[killua|Killua]] viene un’idea da quello che ha insegnato loro [[zepile|Sepail]]. Scappano attraverso i muri, e Killua dice a Gon che l’utilizzatore di catene è [[kurapika|Kurapika]].',
@@ -247,7 +244,6 @@ export const hunterExamChronicles = {
       episode: 5,
       chapter: 10,
       value: {
-        event: 'against-hisoka',
         title: { it: 'Contro Hisoka', en: 'Against Hisoka' },
         body: {
           it: 'Nella palude Leorio e [[kurapika|Kurapika]] vedono [[hisoka|Hisoka]] eliminare quasi tutti gli aspiranti che volevano fermarlo. Fuggono in direzioni opposte, ma Leorio torna indietro perché non sopporta di scappare davanti a tanta crudeltà. Attacca Hisoka e, quando arriva [[gon-freecss|Gon]], prova ancora a colpirlo, ma un montante lo mette fuori combattimento. Hisoka dice che né Leorio né Gon devono temere per la loro vita, perché li ritiene degni di proseguire, e se lo porta via sulle spalle fino alla tappa successiva.',
@@ -259,7 +255,6 @@ export const hunterExamChronicles = {
       episode: 10,
       chapter: 20,
       value: {
-        event: 'the-bet-on-majtani',
         title: { it: 'La scommessa su Majtani', en: 'The bet on Majtani' },
         body: {
           it: 'Nella terza prova [[kurapika|Kurapika]] ha lasciato [[majtani|Majtani]] svenuto sul ring, e Leorio vuole sapere se è ancora vivo. [[leroute|Leroute]] gli propone una scommessa a ore e lui accetta. Alla prima basta sentire il battito di Majtani. Alla seconda lo trascina fino al bordo del ring e minaccia di buttarlo di sotto, e Majtani, che fingeva di essere svenuto, si sveglia di colpo. Leorio aveva capito il trucco dai movimenti degli occhi, che riconosce perché studia da medico. La squadra perde quaranta ore, ma ora è in vantaggio per due a uno.',
@@ -311,7 +306,6 @@ export const hunterExamChronicles = {
       episode: 53,
       chapter: 101,
       value: {
-        event: 'drinks-with-zepile',
         title: { it: 'Un brindisi con Sepail', en: 'Drinks with Zepile' },
         body: {
           it: 'Mentre [[gon-freecss|Gon]] e [[killua|Killua]] sono prigionieri della Brigata, Leorio va ad aiutare [[zepile|Sepail]] all’asta. Quando i ragazzi tornano, trovano i due che bevono insieme nella loro stanza. I ragazzi raccontano di essere stati catturati e di essere scappati. Leorio chiede se il giorno dopo verranno all’asta, ma Gon dice che impareranno il Nen da [[kurapika|Kurapika]]. Leorio fa notare che hanno imparato il Nen più o meno insieme, e Gon risponde che Kurapika ha già sconfitto da solo un membro della Brigata.',
@@ -435,7 +429,6 @@ export const hunterExamChronicles = {
       episode: 47,
       chapter: 84,
       value: {
-        event: 'the-duel-with-uvogin',
         title: { it: 'Uborghin', en: 'Uvogin' },
         body: {
           it: 'Un maestro di Nen gli aveva fatto fare il Test dell’Acqua: Kurapika appartiene alla Materializzazione. Ha scelto le catene, ha posto loro una condizione legata alla Brigata Fantasma e ci ha scommesso la vita. Quando i suoi occhi diventano scarlatti, passa alla Specializzazione e può usare appieno ogni tipo di Nen. Ora affronta da solo [[uvogin|Uborghin]] in un luogo deserto. Uborghin gli spezza il braccio sinistro, ma Kurapika lo cattura con una catena nascosta con l’In, si guarisce il braccio e, visto che la catena costringe Uborghin nello Zetsu, lo colpisce a pugni. Uborghin non gli dice dove sono gli altri membri. Kurapika gli stringe la Catena del Giudizio attorno al cuore con una regola: rispondere alle sue domande. Uborghin si rifiuta e muore. Kurapika lo seppellisce.',
@@ -563,7 +556,6 @@ export const hunterExamChronicles = {
       episode: 5,
       chapter: 10,
       value: {
-        event: 'against-hisoka',
         title: { it: 'Hisoka fa l’esaminatore', en: 'Hisoka plays examiner' },
         body: {
           it: 'Nella palude un gruppo di aspiranti vuole fermare Hisoka perché lo giudica troppo pericoloso per l’esame. Lui dice che farà l’esaminatore al posto loro e li elimina quasi tutti con un solo colpo di carte. Poi tocca a [[leorio-paradinight|Leorio]] e [[kurapika|Kurapika]]. [[gon-freecss|Gon]] lo colpisce con la canna da pesca e Hisoka lo solleva per il collo, ma lo lascia andare quando sta per svenire. Dice che né lui né Leorio devono temere per la vita, perché li ritiene degni di proseguire, e porta via Leorio svenuto.',
@@ -644,7 +636,6 @@ export const hunterExamChronicles = {
       episode: 36,
       chapter: 63,
       value: {
-        event: 'the-match-with-hisoka',
         title: { it: 'L’incontro con Gon', en: 'The match with Gon' },
         body: {
           it: 'Nell’incontro con [[gon-freecss|Gon]], Hisoka schiva ogni attacco senza muoversi dal suo posto, finché Gon si nasconde dietro i frammenti di una lastra del pavimento e lo colpisce in faccia. Intuisce che Gon è del Potenziamento e spiega il suo modo di leggere le categorie dell’aura attraverso il carattere: chi è del Potenziamento è semplice, mentre lui, della Trasformazione, è volubile e bugiardo. Intanto attacca l’Ipergomma alla guancia di Gon, e poi la usa per tirarlo contro i suoi pugni. Quando Gon continua a colpirlo, Hisoka si eccita al pensiero di quanto diventerà forte. Vince facendolo guardare dalla parte sbagliata proprio mentre un sasso lo colpisce. Andandosene, gli dice che il loro prossimo scontro non sarà nell’arena, ma uno in cui rischieranno la vita.',
@@ -722,7 +713,6 @@ export const hunterExamChronicles = {
       episode: 3,
       chapter: 6,
       value: {
-        event: 'tonpas-juice',
         title: { it: 'Non abbocca al succo', en: 'He does not take the bait' },
         body: {
           it: 'Centinaia di aspiranti aspettano nel tunnel sotto Zapan l’inizio dell’Esame Hunter. [[tonpa|Tonpa]], un veterano noto per mettere in difficoltà i nuovi arrivati, offre una lattina di succo a [[gon-freecss|Gon]], [[kurapika|Kurapika]] e [[leorio-paradinight|Leorio]]. Gon si accorge che c’è qualcosa che non va e Kurapika versa via il suo. Tonpa si scusa e se ne va in fretta: il succo era corretto con un lassativo. Mentre si allontana ricorda gli altri aspiranti che non hanno abboccato alla sua esca, come Hanzo e [[nicholas|Nicole]]. Poco dopo l’esaminatore della prima prova, [[satotz|Satoshi]], dice a tutti di seguirlo lungo il tunnel, e l’esame comincia.',
@@ -803,7 +793,6 @@ export const hunterExamChronicles = {
       episode: 4,
       chapter: 8,
       value: {
-        event: 'a-friend-in-the-tunnel',
         title: {
           it: 'Il ragazzo con lo skateboard',
           en: 'The boy with the skateboard',
@@ -829,7 +818,6 @@ export const hunterExamChronicles = {
       episode: 11,
       chapter: 21,
       value: {
-        event: 'johnesss-heart',
         title: { it: 'Il cuore di Johnes', en: 'Johness’s heart' },
         body: {
           it: 'Nell’ultimo incontro della terza prova Killua affronta [[johness|Johnes]], un detenuto che gli altri evitano e che [[leorio-paradinight|Leorio]] riconosce con allarme. Johnes dice di volerlo solo uccidere, e Killua risponde che chi perde muore. Prima che l’altro si muova gli strappa il cuore, e Johnes muore in pochi secondi. Il punteggio per la squadra è tre a due, e si apre un sentiero.',

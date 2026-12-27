@@ -218,7 +218,6 @@ export const alabastaChronicles = {
       episode: 815,
       chapter: 849,
       value: {
-        event: 'prisoners-in-the-mirro-world',
         title: {
           it: 'Prigionieri nel Mirro-World',
           en: 'Prisoners in the Mirro-World',
@@ -314,7 +313,6 @@ export const alabastaChronicles = {
       episode: 378,
       chapter: 486,
       value: {
-        event: 'a-new-name-among-the-seven',
         title: {
           it: 'Un nome nuovo tra i Sette',
           en: 'A new name among the Seven',
@@ -373,7 +371,6 @@ export const alabastaChronicles = {
     {
       episode: 483,
       value: {
-        event: 'ace-dies-in-his-arms',
         title: { it: 'Grazie per avermi amato', en: 'Thank you for loving me' },
         body: {
           it: 'Durante la fuga l’ammiraglio Akainu provoca Ace insultando Barbabianca. Ace si volta; [[monkey-d-luffy|Rufy]], sfinito, cade davanti a lui. Il pugno di magma punta al fratello minore, e Ace gli si mette davanti. Ferito mortalmente, resta nelle braccia di Rufy abbastanza a lungo da dire quello che non aveva mai saputo chiedere: grazie a tutti per averlo amato. Poi il fuoco si spegne. La vivre card di Rufy diventa cenere.',
@@ -406,7 +403,6 @@ export const alabastaChronicles = {
     {
       episode: 678,
       value: {
-        event: 'the-flame-changes-hands',
         title: { it: 'La fiamma cambia mano', en: 'The flame changes hands' },
         body: {
           it: 'Il suo frutto non è morto con lui. È riaffiorato come premio di un torneo a Dressrosa, e il fratello minore si è iscritto per riprenderselo. Quando [[monkey-d-luffy|Rufy]] ha dovuto lasciare il torneo per correre da un amico, ha ceduto il posto e il travestimento a [[sabo|Sabo]], che ha sbriciolato l’arena, ha attraversato l’acqua saltando di pesce in pesce fino al forziere, l’ha aperto e ha mangiato quel che c’era dentro sul posto. Poi si è tolto il travestimento, si è trovato il fuoco attorno al pugno e l’ha lanciato: la mossa di Ace, con il nome che Ace le aveva dato.',
@@ -722,7 +718,6 @@ export const alabastaChronicles = {
       episode: 108,
       chapter: 174,
       value: {
-        event: 'a-call-from-mr-prince',
         title: {
           it: 'Fuori dalla stanza che si allaga',
           en: 'Out of the flooding room',
@@ -760,7 +755,6 @@ export const alabastaChronicles = {
       episode: 885,
       chapter: 906,
       value: {
-        event: 'old-friends-from-drum',
         title: { it: 'Vecchi amici di Drum', en: 'Old friends from Drum' },
         body: {
           it: 'Nella sala dove i reali si incontrano prima della Reverie, Bibi parla di [[monkey-d-luffy|Rufy]] con [[rebecca|Rebecca]] e [[shirahoshi|Shirahoshi]], altre due principesse i cui paesi sono stati aiutati dalla sua ciurma. Poi arriva [[wapol|Wapol]], ora re di un altro paese, e la tratta con arroganza. Da Drum arrivano [[dalton|Dolton]] e [[kureha|Kureha]]. Dolton, che ora è re anche lui, tiene testa al suo vecchio padrone. Bibi è felice di rivederli tutti e due.',
@@ -1255,7 +1249,6 @@ export const alabastaChronicles = {
       episode: 885,
       chapter: 906,
       value: {
-        event: 'old-friends-from-drum',
         title: { it: 'Un re alla Reverie', en: 'A king at the Reverie' },
         body: {
           it: 'Wapol arriva a Mary Geoise per la Reverie da re di un paese tutto suo, il Regno di Black Drum, con la regina al suo fianco. Va dritto da [[nefertari-vivi|Bibi]] per prenderla in giro. Intervengono [[dalton|Dolton]], ora re dell’isola di Drum, e [[kureha|Kureha]], che salutano Bibi come una vecchia amica. Wapol prova a rimettere Dolton al suo posto chiamandolo servo, ma Dolton si trasforma in bisonte e gli torreggia sopra: qui sono tutti e due re. Poi gli volta le spalle e parla con Bibi.',
@@ -1439,7 +1432,6 @@ export const alabastaChronicles = {
       episode: 1119,
       chapter: 1085,
       value: {
-        event: 'cobras-last-message',
         title: {
           it: 'L’ultimo messaggio di Cobra',
           en: 'Cobra’s last message',
