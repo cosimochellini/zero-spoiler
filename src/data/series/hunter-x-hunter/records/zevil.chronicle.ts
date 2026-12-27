@@ -160,6 +160,7 @@ export const zevilChronicles = {
       episode: 20,
       chapter: 36,
       value: {
+        event: 'the-older-brother',
         title: { it: 'Il fratello maggiore', en: 'The older brother' },
         body: {
           it: 'Nell’ultima prova Ghitarakur affronta [[killua|Killua]] e si rivela: è [[illumi|Illumi]], suo fratello maggiore. Dice che Killua non è degno di diventare Hunter e deve vivere da assassino. Killua risponde che vuole solo essere amico di [[gon-freecss|Gon]]. Illumi decide di uccidere Gon, ma [[hanzo|Hanzo]], [[kurapika|Kurapika]] e [[leorio-paradinight|Leorio]] gli sbarrano la porta. Allora vuole prima superare l’esame. Killua si arrende e lui ammette di aver mentito sull’uccisione.',

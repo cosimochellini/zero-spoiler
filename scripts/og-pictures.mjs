@@ -61,10 +61,12 @@ export const FONT_RULES = (
 ).join('\n')
 
 /**
- * Shrinks the name until it fits its lines, run in the page once the fonts
- * have loaded so it measures the type that is drawn. Kept as text rather
- * than a function: it is digested with the page (`hashOf`), and a function's
- * own source is not the same under Vitest's transform as under Node.
+ * Shrinks the name until it fits its lines, a word too wide for the card
+ * included: no word is broken in two ("Momonosuke"). Run in the page once
+ * the fonts have loaded so it measures the type that is drawn. Kept as text
+ * rather than a function: it is digested with the page (`hashOf`), and a
+ * function's own source is not the same under Vitest's transform as under
+ * Node.
  */
 export const FIT_NAME = `(() => {
   const name = document.querySelector('.name')
@@ -86,6 +88,16 @@ const ESCAPES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }
  */
 function escapeHtml(text) {
   return text.replaceAll(/["&<>]/gu, (char) => ESCAPES[char])
+}
+
+/**
+ * A name as the card sets it: a hyphen before one or two last letters never
+ * ends a line ("Cha-R"), while a longer compound may still break at its own.
+ * @param {string} name The name.
+ * @returns {string} The name, escaped.
+ */
+function nameHtml(name) {
+  return escapeHtml(name).replaceAll(/-(?=\p{L}{1,2}(?!\p{L}))/gu, '&#8209;')
 }
 
 /**
@@ -139,7 +151,7 @@ export function cardHtml({ strokes, tint, name, line, brand }, palette) {
     [
       `<div class="art">${drawingSvg({ strokes, tint }, palette, CARD_ART)}</div>`,
       '<div class="text"><div class="rule"></div>',
-      `<h1 class="name">${escapeHtml(name)}</h1>`,
+      `<h1 class="name">${nameHtml(name)}</h1>`,
       lineHtml,
       `</div><p class="brand">${escapeHtml(brand)}</p>`,
     ].join(''),
@@ -147,7 +159,7 @@ export function cardHtml({ strokes, tint, name, line, brand }, palette) {
       `.art{position:absolute;left:28px;top:${(CARD.height - CARD_ART.height) / 2}px;width:${CARD_ART.width}px;height:${CARD_ART.height}px}`,
       `.text{position:absolute;left:280px;right:32px;top:0;bottom:44px;display:flex;flex-direction:column;justify-content:center;gap:12px}`,
       `.rule{width:44px;height:4px;border-radius:2px;background:${palette.accent}}`,
-      `.name{margin:0;font:800 ${FIT.size}px/${FIT.leading} 'Bricolage Grotesque',sans-serif;letter-spacing:-0.02em;overflow-wrap:anywhere}`,
+      `.name{margin:0;font:800 ${FIT.size}px/${FIT.leading} 'Bricolage Grotesque',sans-serif;letter-spacing:-0.02em}`,
       `.line{margin:0;font:400 21px/1.3 'Instrument Sans',sans-serif;color:${palette.muted}}`,
       `.brand{position:absolute;left:280px;bottom:22px;margin:0;font:600 14px/1 'Bricolage Grotesque',sans-serif;letter-spacing:0.04em;color:${palette.accent}}`,
     ].join(''),

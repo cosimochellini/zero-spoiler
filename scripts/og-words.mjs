@@ -13,11 +13,21 @@ import { importArchive } from './archive-loader.mjs'
 /** @typedef {{ name: string, line?: string, epithet?: string, role?: string }} Seen */
 /** @typedef {(entity: Entity, r: Reader) => Seen} Reading */
 
-const [{ characterPage }, { portOf }, { translatorOf }] = await Promise.all(
+const [
+  { characterPage },
+  { portOf },
+  { translatorOf },
+  { arcPage },
+  { arcTableOf },
+  { spanWords },
+] = await Promise.all(
   [
     'server/archive/pages.server.ts',
     'server/archive/places.server.ts',
     'server/copy.server.ts',
+    'server/archive/arcs.server.ts',
+    'data/arcs.ts',
+    'components/arcSpan.ts',
   ].map((module) => importArchive(module)),
 )
 
@@ -96,12 +106,41 @@ function ship(entity, r) {
 }
 
 /**
+ * Where the arc runs, not its saga, which can name what a later arc tells
+ * ("Summit War Saga" under Sabaody).
+ * @type {Reading}
+ */
+function arc(entity, r) {
+  const slot = arcPage(entity.id, r)?.detail.slot
+  if (slot?.open !== true) {
+    throw new Error(`${entity.id} is not open at its own threshold`)
+  }
+  const { name, span } = slot.record
+  if (span === undefined) {
+    return { name }
+  }
+  const { series } = r.archive
+  const t = translatorOf(series, r.locale)
+  const { label, value } = spanWords(t, span, { mode: r.mode, series })
+  return { name, line: `${label} ${value}` }
+}
+
+/**
+ * Its kind, which the page prints even under fog: its summary is too long, and
+ * a member or their count can tell something.
+ * @type {Reading}
+ */
+function faction(entity, r) {
+  return worded(entity, r, 'kind.faction')
+}
+
+/**
  * How each kind of record is read: a character's epithet, else its role; a
  * fruit's type; an ability's Nen type, else its kind; a place's form and
- * region; a ship's kind.
+ * region; a ship's or a faction's kind; where an arc runs.
  * @type {Record<string, Reading>}
  */
-const READINGS = { ability, character, fruit, place, ship }
+const READINGS = { ability, arc, character, faction, fruit, place, ship }
 
 /**
  * What one record's card prints in one locale: the name and the line its
@@ -137,5 +176,12 @@ export function pagedRecords(archive, hasPage) {
     ...(hasPage(series, 'fruits') ? archive.fruits : []),
     ...(hasPage(series, 'places') ? [...archive.places, ...archive.ships] : []),
     ...(hasPage(series, 'abilities') ? archive.abilities : []),
+    // Game of Thrones' seasons too, which are no arc record (#2002).
+    ...(hasPage(series, 'arcs') ?
+      arcTableOf(archive).arcs.map((paged) => paged.arc)
+    : []),
+    ...(hasPage(series, 'factions') ?
+      archive.entities.filter(({ kind }) => kind === 'faction')
+    : []),
   ]
 }

@@ -68,6 +68,7 @@ export const fishManIslandChronicles = {
       episode: 557,
       chapter: 636,
       value: {
+        event: 'brothers-at-the-north-pole',
         title: {
           it: 'I fratelli al Polo Nord',
           en: 'Brothers at the North Pole',
@@ -175,6 +176,7 @@ export const fishManIslandChronicles = {
       episode: 553,
       chapter: 633,
       value: {
+        event: 'who-killed-the-queen',
         title: { it: 'L’unico testimone', en: 'The only witness' },
         body: {
           it: '[[hody-jones|Hody Jones]] si vanta davanti alla famiglia reale di essere stato lui a uccidere la regina, [[otohime|Otohime]], e [[shirahoshi|Shirahoshi]] risponde che lo ha sempre saputo: Megalo, che un tempo apparteneva all’Armata di Nettuno, quel giorno aveva visto tutto, e più tardi glielo aveva detto in segreto. Lei ha taciuto, e Hody la deride per questo. [[jinbe|Jinbe]] sta dalla sua parte. Poi [[monkey-d-luffy|Rufy]], rimasto nascosto dentro Megalo per tutto il tempo, esce dallo squalo e scaraventa via Hody.',
@@ -585,6 +587,7 @@ export const fishManIslandChronicles = {
       episode: 569,
       chapter: 649,
       value: {
+        event: 'in-chains',
         title: { it: 'In catene', en: 'In chains' },
         body: {
           it: 'Quando i Re del Mare hanno fermato Noah, i tre principi portano Decken e [[hody-jones|Hody]], entrambi svenuti, in Piazza Gyoncorde e li legano in catene: [[fukaboshi|Fukaboshi]] annuncia che non saranno mai più liberi. Più tardi Decken viene rinchiuso nella prigione del palazzo, insieme a Hody e ai suoi ufficiali.',
@@ -667,6 +670,7 @@ export const fishManIslandChronicles = {
       episode: 553,
       chapter: 633,
       value: {
+        event: 'who-killed-the-queen',
         title: { it: 'Chi ha ucciso la regina', en: 'Who killed the queen' },
         body: {
           it: 'Con i principi, [[jinbe|Jinbe]] e [[shirahoshi|Shirahoshi]] in catene e un esercito di centomila tra pirati e schiavi alle spalle, Hody sente [[shyarly|Shirley]] predire che non sarà lui a distruggere l’isola, ma [[monkey-d-luffy|Rufy]]. La colpisce con un colpo d’acqua. Poi dice alla folla la verità: è stato lui a uccidere [[otohime|Otohime]]. Ha pagato un pirata umano perché desse fuoco alle firme, ha sparato alla regina nella confusione, poi ha ucciso il pirata e ha dato la colpa a lui. Quando [[neptune|Nettuno]] si infuria, Hody ferisce anche lui. Shirahoshi risponde che lo sapeva da sempre: [[megalo|Megalo]] ha visto tutto. Hody chiama stupidità la sua gentilezza. Mentre i cittadini invocano Rufy e Hody si prepara a decapitare Nettuno, Rufy salta fuori dalla bocca di Megalo e lo spedisce dall’altra parte della piazza con un calcio.',
@@ -722,6 +726,7 @@ export const fishManIslandChronicles = {
       episode: 569,
       chapter: 649,
       value: {
+        event: 'in-chains',
         title: { it: 'La prigione del palazzo', en: 'The palace prison' },
         body: {
           it: 'Quando i Re del Mare hanno fermato Noah, i tre principi portano Hody e [[vander-decken-ix|Decken]], entrambi svenuti, in Piazza Gyoncorde e li legano in catene: [[fukaboshi|Fukaboshi]] annuncia che non saranno mai più liberi. Più tardi Hody giace in una cella della prigione del palazzo con i suoi ufficiali e con Decken, ancora privo di sensi.',
@@ -968,6 +973,7 @@ export const fishManIslandChronicles = {
       episode: 557,
       chapter: 636,
       value: {
+        event: 'brothers-at-the-north-pole',
         title: { it: 'Nella stretta del kraken', en: 'In the kraken’s grip' },
         body: {
           it: 'In Piazza Gyoncorde Shirahoshi è tra i tentacoli del kraken [[surume|Seppy]], ormai dalla parte della ciurma di Cappello di Paglia, quando [[hody-jones|Hody]] gli ordina di stritolarla: sa dove vivono i fratelli di Seppy, al Polo Nord, e può farli uccidere quando vuole. Seppy comincia a stringere, e le fa male. Poi [[monkey-d-luffy|Rufy]] dice a Seppy che proteggerà anche i suoi fratelli, perché sono amici, e Seppy allenta la presa.',

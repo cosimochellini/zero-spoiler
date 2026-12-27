@@ -87,6 +87,7 @@ export const chimeraAntPhase4Chronicles = {
       episode: 117,
       chapter: 278,
       value: {
+        event: 'leaving-with-silva',
         title: { it: 'La partenza con Silva', en: 'Leaving with Silva' },
         body: {
           it: 'Zeno non vuole combattere contro [[cheetu|Jeedo]], che insiste per mostrargli una nuova abilità. Lo avverte di fare attenzione alle spalle, ma la formichimera non ascolta. [[silva|Silva]] arriva e la uccide. I due assassini lasciano il palazzo insieme e discutono della crescita di [[killua|Killua]] durante il viaggio sul drago di aura.',
@@ -122,6 +123,7 @@ export const chimeraAntPhase4Chronicles = {
       episode: 116,
       chapter: 275,
       value: {
+        event: 'an-hour-before-the-guard',
         title: { it: 'L’ora concessa da Gon', en: 'The hour Gon allows' },
         body: {
           it: '[[gon-freecss|Gon]] arriva mentre Neferpito cura [[komugi|Komugi]] e pretende che salvi [[kite|Kaito]]. La guardia reale non può interrompere il trattamento. Si spezza un braccio per dimostrare di non volerlo attaccare e chiede tempo. Gon concede un’ora per stabilizzare la ragazza, con la promessa che poi Neferpito andrà con lui.',
@@ -192,6 +194,7 @@ export const chimeraAntPhase4Chronicles = {
       episode: 112,
       chapter: 267,
       value: {
+        event: 'the-first-unseen-blow',
         title: { it: 'Il primo colpo invisibile', en: 'The first unseen blow' },
         body: {
           it: 'Nackul entra nel palazzo insieme a [[meleoron|Meleolon]], che lo nasconde con la propria abilità. Riesce a colpire [[menthuthuyoupi|Montowtoyupih]] e a far comparire il contatore del debito di aura. L’avversario non comprende l’attacco. Mentre gli altri Hunter superano la scala, Nackul cerca altre aperture per aumentare il prestito senza esporsi.',
@@ -241,6 +244,7 @@ export const chimeraAntPhase4Chronicles = {
       episode: 112,
       chapter: 267,
       value: {
+        event: 'the-first-unseen-blow',
         title: {
           it: 'L’ingresso senza presenza',
           en: 'Entering without a presence',
@@ -307,6 +311,7 @@ export const chimeraAntPhase4Chronicles = {
       episode: 124,
       chapter: 294,
       value: {
+        event: 'the-plea-to-palm',
         title: { it: 'La richiesta a Pahm', en: 'The plea to Palm' },
         body: {
           it: 'Killua incontra [[palm-siberia|Pahm]], trasformata in formichimera, e cerca di impedirle di raggiungere [[gon-freecss|Gon]]. Non riesce a fermarla con la forza. Alla fine le chiede in lacrime di aiutare l’amico, convinto di non poterlo fare lui. Pahm recupera i ricordi e gli dice che Gon ha bisogno proprio della sua presenza.',
@@ -382,6 +387,7 @@ export const chimeraAntPhase4Chronicles = {
       episode: 114,
       chapter: 272,
       value: {
+        event: 'fighting-beyond-fear',
         title: {
           it: 'Il combattimento oltre la paura',
           en: 'Fighting beyond fear',
@@ -398,6 +404,7 @@ export const chimeraAntPhase4Chronicles = {
       episode: 114,
       chapter: 272,
       value: {
+        event: 'fighting-beyond-fear',
         title: {
           it: 'La guardia sulla scala',
           en: 'The guard on the staircase',
@@ -512,6 +519,7 @@ export const chimeraAntPhase4Chronicles = {
       episode: 116,
       chapter: 275,
       value: {
+        event: 'an-hour-before-the-guard',
         title: {
           it: 'Un’ora davanti alla guardia',
           en: 'An hour before the guard',
@@ -528,6 +536,7 @@ export const chimeraAntPhase4Chronicles = {
       episode: 117,
       chapter: 278,
       value: {
+        event: 'leaving-with-silva',
         title: { it: 'La sfida interrotta', en: 'The interrupted challenge' },
         body: {
           it: 'Jeedo incontra [[zeno|Zeno]] fuori dal palazzo e insiste per mostrargli la propria nuova abilità. L’assassino non vuole combattere e lo avverte di guardarsi alle spalle. Jeedo continua a vantarsi senza ascoltarlo. [[silva|Silva]] arriva dall’alto e lo uccide con un colpo, prima che possa mettere alla prova il nuovo potere.',
@@ -583,6 +592,7 @@ export const chimeraAntPhase4Chronicles = {
       episode: 124,
       chapter: 294,
       value: {
+        event: 'the-plea-to-palm',
         title: { it: 'Il ritorno dei ricordi', en: 'Memories return' },
         body: {
           it: 'Pahm esce dal bozzolo trasformata in formichimera e affronta [[killua|Killua]] cercando [[gon-freecss|Gon]]. La sua nuova abilità le copre il corpo con i capelli. Killua le chiede aiuto per l’amico e scoppia a piangere. I ricordi di Pahm riemergono: rifiuta il controllo nemico e rassicura il ragazzo sul legame che lo unisce a Gon.',

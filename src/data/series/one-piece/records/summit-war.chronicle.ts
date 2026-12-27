@@ -430,6 +430,7 @@ export const summitWarChronicles = {
     {
       episode: 594,
       value: {
+        event: 'a-deal-with-law',
         title: {
           it: 'L’alleanza di Punk Hazard',
           en: 'The Punk Hazard alliance',
@@ -632,6 +633,7 @@ export const summitWarChronicles = {
     {
       episode: 1127,
       value: {
+        event: 'out-of-the-labophase',
         title: {
           it: 'Scagliato lontano dal Labophase',
           en: 'Thrown far from the Labophase',
@@ -646,6 +648,7 @@ export const summitWarChronicles = {
       episode: 1141,
       chapter: 1107,
       value: {
+        event: 'stronger-than-light',
         title: {
           it: 'Il raggio spezzato da un calcio',
           en: 'The beam kicked apart',
@@ -798,6 +801,7 @@ export const summitWarChronicles = {
       episode: 888,
       chapter: 908,
       value: {
+        event: 'success-or-death',
         title: { it: 'Riuscire o morire', en: 'Success or death' },
         body: {
           it: 'Sabo entra a Mary Geoise travestito da guardia. Nel territorio dei Nobili Mondiali [[bartholomew-kuma|Orso Bartholomew]] è ormai uno schiavo: [[rosward|Sant Roswald]] gli va in groppa e lo colpisce quando gli pare. Sabo vuole lanciarsi contro di loro. In una cavità che [[morley|Morley]] ha scavato sotto il territorio, Morley, [[karasu|Karasu]] e [[lindbergh|Lindbergh]] lo trattengono. Anche liberandolo, dicono, Orso non tornerebbe mai più quello di prima, e il Governo ne ha fatto un esempio. Sabo risponde che se proveranno a salvarlo ci sono solo due possibilità: riuscire o morire.',
@@ -809,6 +813,7 @@ export const summitWarChronicles = {
       episode: 1120,
       chapter: 1086,
       value: {
+        event: 'that-name-beyond-the-empty-throne',
         title: { it: 'Quel nome, Im', en: 'That name, Im' },
         body: {
           it: 'A Momoiro Island, l’uomo dal cilindro chiude il proprio rapporto raccontando a [[monkey-d-dragon|Dragon]] e a [[emporio-ivankov|Ivankov]] come ha visto sparire il Regno di Lulusia in un lampo, cancellato da un’arma di prova. Quando arriva a parlare di [[im|Im]], la figura incontrata oltre il Trono Vuoto, la sua stessa voce si incrina. Ivankov rompe il silenzio sussurrando che potrebbe trattarsi di uno dei Venti iniziali, vivo da secoli. L’uomo dal cilindro non ha più la forza di aggiungere altro: ha già dato tutto quello che sapeva.',
@@ -1462,6 +1467,7 @@ export const summitWarChronicles = {
       episode: 470,
       chapter: 561,
       value: {
+        event: 'an-offer-to-crocodile',
         title: {
           it: 'Un pugno di diamante per Crocodile',
           en: 'A diamond fist for Crocodile',

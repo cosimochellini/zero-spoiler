@@ -106,6 +106,7 @@ export const heavensArenaChronicles = {
       episode: 30,
       chapter: 51,
       value: {
+        event: 'the-thread-on-his-finger',
         title: { it: 'Il braccio rotto', en: 'The broken arm' },
         body: {
           it: 'Nell’incontro con [[gon-freecss|Gon]], le trottole di Ghido continuano a colpirlo, e una volta lo mandano fuori dal ring. Gon nota una trottola che gira fuori dal ring senza attaccarlo, capisce che le trottole colpiscono qualsiasi cosa incontrino e corre dritto verso Ghido. Ghido lo ferma facendo girare tutto il corpo con la Trottola Tornado. Allora Gon, senza saperlo, entra nello Zetsu e comincia a schivare le trottole. Alla fine [[killua|Killua]] gli grida un avvertimento, ma Gon resta senza via di fuga e ne esce con un braccio rotto. Ghido vince l’incontro.',
