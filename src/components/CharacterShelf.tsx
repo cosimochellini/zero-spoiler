@@ -183,9 +183,18 @@ function ShelfTiles({
   )
 }
 
+/**
+ * `LARGE_TEXT.phone`: tiles stacked there are each as tall as their words, so
+ * no placeholder has their height and Back would land on another tile. The
+ * shelves are never in the served page, so the first render may measure.
+ */
+const STACKED = '(max-width: 14.99rem)'
+
 function useNearViewport(target: HTMLUListElement | null): boolean {
   const [near, setNear] = useState(
-    () => typeof IntersectionObserver === 'undefined',
+    () =>
+      typeof IntersectionObserver === 'undefined'
+      || matchMedia(STACKED).matches,
   )
 
   // eslint-disable-next-line no-restricted-syntax -- an IntersectionObserver on the shelf

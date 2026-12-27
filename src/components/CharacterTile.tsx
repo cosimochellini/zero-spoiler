@@ -118,7 +118,7 @@ const styles = stylex.create({
   // Hundreds of tiles below the fold are most of the signal book's layout
   // and paint, so the browser skips each one until it nears the screen
   // (#621). The size it stands in for is the tile's own, which is the same at
-  // every width and in both locales: a 3.5rem plate at 4:5 sets the row, and
+  // every width and in both locales, stacked tiles apart: a 3.5rem plate at 4:5 sets the row, and
   // the episode is one line under it. An exact size keeps the page's height,
   // so Back restores the scroll position to the same tile. Paint containment
   // clips at the tile's edge, so the tile carries a padding as wide as the
@@ -130,7 +130,9 @@ const styles = stylex.create({
     padding: space.xs,
     containIntrinsicSize: 'auto 5.825rem',
     gap: space.xs2,
-    contentVisibility: 'auto',
+    // Stacked in large text, a tile is as tall as its words, so none is
+    // skipped there: Back needs every height above the clicked tile.
+    contentVisibility: { [LARGE_TEXT.phone]: 'visible', default: 'auto' },
     display: 'grid',
     gridTemplateColumns: 'minmax(0, 1fr)',
     minWidth: 0,

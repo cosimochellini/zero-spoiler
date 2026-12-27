@@ -129,7 +129,8 @@ function RelationshipCard({ relation }: RelationshipCardProps): ReactElement {
 }
 
 const relations = stylex.create({
-  // One long word in English: large text scales it down rather than break it.
+  // One long word in English: large text scales it down, to keep it whole on a
+  // 320 px phone. At 240 px it still breaks.
   title: { fontSize: `min(${text.xl}, 11.7vw)` },
   list: {
     margin: 0,

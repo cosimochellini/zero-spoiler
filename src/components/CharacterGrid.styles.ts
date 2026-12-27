@@ -86,7 +86,7 @@ export const styles = stylex.create({
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,
     textOverflow: 'ellipsis',
-    whiteSpace: 'nowrap',
+    whiteSpace: { [LARGE_TEXT.phone]: 'normal', default: 'nowrap' },
     minWidth: 0,
   },
   shelfMeta: {

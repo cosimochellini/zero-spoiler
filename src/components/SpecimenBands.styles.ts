@@ -5,6 +5,7 @@ import {
   dur,
   ease,
   font,
+  LARGE_TEXT,
   leading,
   rule,
   space,
@@ -164,6 +165,7 @@ export const styles = stylex.create({
     display: 'grid',
     gridTemplateColumns: {
       'default': 'repeat(2, minmax(0, 1fr))',
+      [LARGE_TEXT.phone]: ONE_COLUMN,
       '@media (min-width: 60rem)': 'repeat(4, minmax(0, 1fr))',
     },
     listStyleType: 'none',

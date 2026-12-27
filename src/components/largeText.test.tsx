@@ -6,13 +6,16 @@ import { describe, expect, it, vi } from 'vitest'
 
 import { ArchivePage } from '~/components/ArchivePage'
 import { CharacterCardList } from '~/components/CharacterCardList'
+import { styles as gridStyles } from '~/components/CharacterGrid.styles'
 import { CharacterTile } from '~/components/CharacterTile'
 import { ChoiceGroup } from '~/components/ChoiceGroup'
 import { ControlBar } from '~/components/ControlBar'
 import { EpisodeMark } from '~/components/EpisodeMark'
+import { HomeCast } from '~/components/HomeCast'
 import { ReportLink } from '~/components/ReportLink'
 import { styles as barStyles } from '~/components/SiteBar.styles'
 import { SiteFooter } from '~/components/SiteFooter'
+import { styles as specimenStyles } from '~/components/SpecimenBands.styles'
 import { stripStyles } from '~/components/Strip.styles'
 import { Button } from '~/components/ui/Button'
 import { RecordBackLink } from '~/routes/$series/$locale/-back'
@@ -42,6 +45,21 @@ const rules = stylex.create({
       '@media (min-width: 76rem)': 'repeat(5, minmax(0, 1fr))',
     },
   },
+  crests: {
+    gridTemplateColumns: {
+      'default': 'repeat(2, minmax(0, 1fr))',
+      [LARGE_TEXT.phone]: 'minmax(0, 1fr)',
+      '@media (min-width: 40rem)': 'repeat(3, minmax(0, 1fr))',
+      '@media (min-width: 60rem)': 'repeat(6, minmax(0, 1fr))',
+    },
+  },
+  rail: {
+    gridTemplateColumns: {
+      'default': 'repeat(2, minmax(0, 1fr))',
+      [LARGE_TEXT.phone]: 'minmax(0, 1fr)',
+      '@media (min-width: 60rem)': 'repeat(4, minmax(0, 1fr))',
+    },
+  },
   oneLine: { whiteSpace: 'nowrap' },
   stacked: {
     gridTemplateColumns: {
@@ -67,6 +85,14 @@ const rules = stylex.create({
       '@media (min-width: 40rem)': text.lg,
     },
   },
+  wideFrame: {
+    width: { [LARGE_TEXT.phone]: 'min(4.5rem, 100%)', default: 'auto' },
+  },
+  plateFrame: { width: { [LARGE_TEXT.phone]: '3.5rem', default: 'auto' } },
+  measured: {
+    contentVisibility: { [LARGE_TEXT.phone]: 'visible', default: 'auto' },
+  },
+  twoLines: { flexWrap: { [LARGE_TEXT.phone]: 'wrap', default: 'nowrap' } },
   wraps: { whiteSpace: { [LARGE_TEXT.phone]: 'normal', default: 'nowrap' } },
 })
 
@@ -104,7 +130,10 @@ describe('large text on a phone', () => {
       />,
     )
 
-    expect(screen.getByRole('listitem')).toHaveClass(nameOf(rules.stacked))
+    const card = screen.getByRole('listitem')
+
+    expect(card).toHaveClass(nameOf(rules.stacked))
+    expect(card.firstElementChild).toHaveClass(nameOf(rules.wideFrame))
   })
 
   it('stands a character’s drawing above the name, one card across', () => {
@@ -117,8 +146,39 @@ describe('large text on a phone', () => {
     )
 
     expect(screen.getByRole('list')).toHaveClass(nameOf(rules.oneAcross))
-    expect(screen.getByRole('listitem')).toHaveClass(nameOf(rules.column))
-    expect(screen.getByRole('link')).toHaveClass(nameOf(rules.stackedTile))
+    expect(screen.getByRole('listitem')).toHaveClass(
+      nameOf(rules.column),
+      nameOf(rules.measured),
+    )
+
+    const link = screen.getByRole('link')
+
+    expect(link).toHaveClass(nameOf(rules.stackedTile))
+    expect(link.firstElementChild).toHaveClass(nameOf(rules.plateFrame))
+  })
+
+  it('sets the home’s crests and a fruit’s neighbours one across', () => {
+    renderWithProviders(
+      <HomeCast
+        band={1}
+        cast={[searchable({ id: 'test-person', name: 'Nami', ...at(5) })]}
+        row="met"
+      />,
+    )
+
+    expect(screen.getByRole('list')).toHaveClass(nameOf(rules.crests))
+    expect(stylex.props(specimenStyles.rail).className).toContain(
+      nameOf(rules.rail),
+    )
+  })
+
+  it('wraps an arc’s name, and puts its count on a line of its own', () => {
+    expect(stylex.props(gridStyles.shelfTitle).className).toContain(
+      nameOf(rules.wraps),
+    )
+    expect(stylex.props(gridStyles.shelfHead).className).toContain(
+      nameOf(rules.twoLines),
+    )
   })
 
   it('wraps an option that is wider than its page', () => {
@@ -137,7 +197,7 @@ describe('large text on a phone', () => {
   })
 
   it('keeps a folded bar’s picks on one line, cut short', () => {
-    renderWithProviders(
+    const { container } = renderWithProviders(
       <ControlBar
         searchLabel="Search"
         summary="All characters"
@@ -150,6 +210,7 @@ describe('large text on a phone', () => {
     expect(screen.getByText('All characters')).toHaveClass(
       nameOf(rules.oneLine),
     )
+    expect(container.firstElementChild).toHaveClass(nameOf(rules.column))
   })
 
   it('gives up edges and size before the longest words break', () => {

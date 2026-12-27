@@ -223,6 +223,9 @@ function observeShelves(): (list: Element) => void {
   }
 }
 
+/** `LARGE_TEXT.phone`, as a query. */
+const LARGE_PHONE = '(max-width: 14.99rem)'
+
 describe('CharacterGrid', () => {
   afterEach(() => vi.unstubAllGlobals())
 
@@ -454,6 +457,20 @@ describe('CharacterGrid', () => {
       2,
     )
     expect(within(shelf(/Arc under fog/u)).getByText(ONE_AT_130)).toBeVisible()
+  })
+
+  // Stacked tiles are as tall as their words, so Back needs them all (#2416).
+  it('mounts all tiles immediately in large text on a phone', () => {
+    observeShelves()
+    const real = matchMedia
+    vi.stubGlobal('matchMedia', (media: string) =>
+      Object.assign(real(media), { matches: media === LARGE_PHONE }),
+    )
+    book()
+
+    expect(within(shelf(/East Blue Saga/u)).getAllByRole('link')).toHaveLength(
+      2,
+    )
   })
 
   it('keeps the covered arc’s slug out of the shelf’s own id', () => {
