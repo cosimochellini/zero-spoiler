@@ -5,6 +5,7 @@ import {
   dur,
   ease,
   font,
+  LARGE_TEXT,
   leading,
   radius,
   rule,
@@ -106,6 +107,7 @@ export const styles = stylex.create({
     fontFamily: font.display,
     fontSize: {
       'default': text.display,
+      [LARGE_TEXT.phone]: `min(${text.display}, 14vw)`,
       '@media (min-width: 40rem)': text.hero,
     },
     fontStretch: {

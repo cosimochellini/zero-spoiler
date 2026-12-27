@@ -14,6 +14,7 @@ import type { FruitMarqueeView, FruitView } from '~/lib/view/records'
 import {
   color,
   font,
+  LARGE_TEXT,
   leading,
   radius,
   rule,
@@ -217,7 +218,10 @@ const styles = stylex.create({
   title: {
     color: color.ink,
     fontFamily: font.display,
-    fontSize: text.display,
+    fontSize: {
+      [LARGE_TEXT.phone]: `min(${text.display}, 14vw)`,
+      default: text.display,
+    },
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.display,
@@ -270,6 +274,7 @@ const styles = stylex.create({
     flexGrow: 0,
     flexShrink: 0,
     scrollSnapAlign: 'start',
+    maxWidth: '100%',
     width: 'clamp(8.5rem, 36vw, 11rem)',
   },
   leadTile: { width: 'clamp(12rem, 58vw, 18rem)' },

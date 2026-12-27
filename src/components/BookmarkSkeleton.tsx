@@ -8,6 +8,7 @@ import { useBookmark } from '~/lib/progress/BookmarkContext'
 import {
   color,
   font,
+  LARGE_TEXT,
   leading,
   radius,
   space,
@@ -129,14 +130,30 @@ const styles = stylex.create({
   // its display size, the saga line, the 52px Save.
   group: { gap: space.xs, display: 'grid' },
   legend: { height: '1.25rem', width: '6rem' },
-  track: { borderRadius: radius.card, height: '50px' },
-  counter: { gap: space.xs, display: 'grid', justifyItems: 'center' },
+  track: {
+    borderRadius: radius.card,
+    height: { [LARGE_TEXT.phone]: '142px', default: '50px' },
+  },
+  counter: {
+    gap: space.xs,
+    containerType: 'inline-size',
+    display: 'grid',
+    justifyItems: 'center',
+  },
   label: { height: '1.25rem', maxWidth: '80%', width: '14rem' },
-  stepper: { gap: space.md, alignItems: 'center', display: 'flex' },
+  stepper: {
+    gap: { [LARGE_TEXT.phone]: space.xs2, default: space.md },
+    alignItems: 'center',
+    display: 'flex',
+  },
   step: { borderRadius: radius.pill, height: '56px', width: '56px' },
   number: {
-    height: `calc(${text.display} * 1.1)`,
-    width: `calc(${text.display} * 2.6)`,
+    fontSize: {
+      [LARGE_TEXT.phone]: `min(${text.display}, (100cqi - 112px - 2 * ${space.xs2}) / 2.8)`,
+      default: text.display,
+    },
+    height: '1.1em',
+    width: '2.6em',
   },
   saga: { marginBlock: space.xs2, height: text.xs, width: '10rem' },
   hint: { marginBlock: space.xs2, height: text.base, width: '6rem' },

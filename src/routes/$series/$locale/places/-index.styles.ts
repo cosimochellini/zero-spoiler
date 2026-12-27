@@ -96,7 +96,7 @@ export const styles = stylex.create({
   name: {
     color: { 'default': color.ink, ':is(a:hover *)': color.accent },
     fontFamily: font.display,
-    fontSize: text.lg,
+    fontSize: `min(${text.lg}, 10vw)`,
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,

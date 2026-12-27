@@ -226,7 +226,7 @@ const styles = stylex.create({
     },
     display: 'block',
     fontFamily: font.display,
-    fontSize: text.lg,
+    fontSize: `min(${text.lg}, 9.5vw)`,
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,
@@ -239,7 +239,7 @@ const styles = stylex.create({
   role: {
     color: color.muted,
     display: 'block',
-    fontSize: text.base,
+    fontSize: `min(${text.base}, 9.5vw)`,
     lineHeight: leading.body,
   },
   episode: {

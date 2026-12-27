@@ -21,6 +21,7 @@ import {
   dur,
   ease,
   font,
+  LARGE_TEXT,
   leading,
   radius,
   rule,
@@ -139,7 +140,11 @@ function Row({ ahead, mode }: HomeFillerAheadProps): ReactElement {
 
 const styles = stylex.create({
   notice: {
-    padding: { 'default': space.md, '@media (min-width: 40rem)': space.lg },
+    padding: {
+      'default': space.md,
+      [LARGE_TEXT.phone]: space.xs,
+      '@media (min-width: 40rem)': space.lg,
+    },
     borderColor: color.accent,
     borderRadius: radius.card,
     borderStyle: 'solid',
@@ -153,7 +158,7 @@ const styles = stylex.create({
   title: {
     color: color.accent,
     fontFamily: font.display,
-    fontSize: text.xl,
+    fontSize: `min(${text.xl}, 13vw)`,
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,
@@ -187,7 +192,7 @@ const styles = stylex.create({
     transitionDuration: dur.micro,
     transitionProperty: 'text-decoration-color',
     transitionTimingFunction: ease.out,
-    whiteSpace: 'nowrap',
+    whiteSpace: { [LARGE_TEXT.phone]: 'normal', default: 'nowrap' },
     minHeight: TAP.target,
   },
 })

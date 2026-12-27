@@ -140,6 +140,9 @@ function Option<V extends string>({
   )
 }
 
+// How an option sets its dot, its label and its count.
+const IN_A_ROW = 'inline-flex'
+
 const styles = stylex.create({
   group: { padding: 0, borderStyle: 'none', minWidth: 0 },
   // Visually hidden, still the group's accessible name.
@@ -159,7 +162,7 @@ const styles = stylex.create({
     borderStyle: 'solid',
     borderWidth: rule.fine,
     gap: 0,
-    display: 'inline-flex',
+    display: IN_A_ROW,
   },
   option: {
     gap: space.xs,
@@ -171,7 +174,7 @@ const styles = stylex.create({
       ':hover:not(:has(:disabled))': color.accent,
     },
     cursor: 'pointer',
-    display: 'inline-flex',
+    display: IN_A_ROW,
     fontFamily: font.body,
     fontSize: text.base,
     fontWeight: 600,
@@ -203,10 +206,18 @@ const styles = stylex.create({
     borderStyle: 'solid',
     // Constant in every state; a pick changes colour, never width.
     borderWidth: rule.fine,
+    paddingInline: { [LARGE_TEXT.phone]: space.xs2, default: space.sm },
     backgroundColor: {
       'default': 'transparent',
       ':active:not(:has(:disabled))': color.paper3,
     },
+    // With large text on a phone the count goes under the label, which keeps
+    // the longest Nen type, "Materializzazione", in one piece.
+    columnGap: { [LARGE_TEXT.phone]: space.xs2, default: space.xs },
+    display: { [LARGE_TEXT.phone]: 'inline-grid', default: IN_A_ROW },
+    fontSize: `min(${text.base}, 7.8vw)`,
+    gridTemplateColumns: 'auto minmax(0, 1fr)',
+    rowGap: 0,
   },
   chipPicked: {
     borderColor: color.accent,
@@ -255,6 +266,7 @@ const styles = stylex.create({
     fontFamily: font.mono,
     fontSize: text.xs,
     fontVariantNumeric: 'tabular-nums',
+    gridColumnStart: 2,
   },
 })
 

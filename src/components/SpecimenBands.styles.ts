@@ -87,13 +87,13 @@ export const styles = stylex.create({
     letterSpacing: LABEL_TRACKING,
     lineHeight: leading.body,
     textTransform: 'uppercase',
-    whiteSpace: 'nowrap',
+    whiteSpace: { [LARGE_TEXT.phone]: 'normal', default: 'nowrap' },
   },
   plateTitle: {
     overflow: 'hidden',
     color: color.ink,
     fontFamily: font.display,
-    fontSize: text.lg,
+    fontSize: `min(${text.lg}, 9.6vw)`,
     fontWeight: 800,
     letterSpacing: NAME_TRACKING,
     lineHeight: leading.heading,
@@ -114,6 +114,7 @@ export const styles = stylex.create({
     display: 'grid',
     gridTemplateColumns: {
       'default': `repeat(${String(FIRST_ROW.narrow)}, ${ONE_COLUMN})`,
+      [LARGE_TEXT.phone]: ONE_COLUMN,
       '@media (min-width: 37.5rem)': `repeat(${String(FIRST_ROW.wide)}, ${ONE_COLUMN})`,
       '@media (min-width: 50rem)': `repeat(4, ${ONE_COLUMN})`,
       '@media (min-width: 64rem)': `repeat(5, ${ONE_COLUMN})`,

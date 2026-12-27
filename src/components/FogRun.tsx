@@ -10,6 +10,7 @@ import { type Gated, thresholdIn } from '~/lib/progress/spoiler'
 import {
   color,
   font,
+  LARGE_TEXT,
   leading,
   radius,
   rule,
@@ -90,7 +91,7 @@ const styles = stylex.create({
     borderWidth: rule.hair,
     overflow: 'hidden',
     paddingBlock: space.lg,
-    paddingInline: space.md,
+    paddingInline: { [LARGE_TEXT.phone]: space.xs, default: space.md },
     backgroundColor: color.paper2,
     isolation: 'isolate',
     position: 'relative',
@@ -108,7 +109,7 @@ const styles = stylex.create({
   line: {
     color: color.ink2,
     fontFamily: font.display,
-    fontSize: text.lg,
+    fontSize: `min(${text.lg}, 10vw)`,
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,

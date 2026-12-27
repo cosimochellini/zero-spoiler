@@ -5,23 +5,48 @@ import path from 'node:path'
 import { describe, expect, it, vi } from 'vitest'
 
 import { ArchivePage } from '~/components/ArchivePage'
+import { ArcIndex } from '~/components/ArcIndex'
+import { counterStyles } from '~/components/BookmarkCounter.styles'
+import { styles as dialogStyles } from '~/components/BookmarkDialog.styles'
+import { CharacterCard } from '~/components/CharacterCard'
 import { CharacterCardList } from '~/components/CharacterCardList'
+import { styles as shelfStyles } from '~/components/CharacterGrid.styles'
 import { CharacterTile } from '~/components/CharacterTile'
 import { ChoiceGroup } from '~/components/ChoiceGroup'
 import { ControlBar } from '~/components/ControlBar'
 import { EpisodeMark } from '~/components/EpisodeMark'
+import { FactionIndex } from '~/components/FactionIndex'
+import { styles as catalogueStyles } from '~/components/FillerCatalogue.styles'
+import { styles as countdownStyles } from '~/components/FillerCountdown.styles'
+import { FillerRanges } from '~/components/FillerRanges'
+import { FillerLegend } from '~/components/FillerStrip'
+import { FogRun } from '~/components/FogRun'
 import { FruitRail } from '~/components/FruitRail'
+import { FruitTile } from '~/components/FruitTile'
 import { HomeCast } from '~/components/HomeCast'
+import { styles as foldStyles } from '~/components/HomeFold.styles'
+import { HomeLanding } from '~/components/HomeLanding'
+import { styles as landingStyles } from '~/components/Onboarding.styles'
+import { styles as ranksStyles } from '~/components/PowerBoard.styles'
 import { ReportLink } from '~/components/ReportLink'
 import { styles as barStyles } from '~/components/SiteBar.styles'
 import { SiteFooter } from '~/components/SiteFooter'
+import { styles as albumStyles } from '~/components/SpecimenBands.styles'
 import { stripStyles } from '~/components/Strip.styles'
 import { Button } from '~/components/ui/Button'
 import { RecordBackLink } from '~/routes/$series/$locale/-back'
 import { recordStyles } from '~/routes/$series/$locale/-record.styles'
 import { RelationshipBand } from '~/routes/$series/$locale/characters/-$id.relationships'
+import { stickyStyles } from '~/styles/sticky'
 import { LARGE_TEXT, space, text } from '~/styles/tokens.stylex'
-import { at, searchable } from '~/test/fixtures'
+import {
+  at,
+  fruit,
+  openSlot,
+  record,
+  searchable,
+  waypoint,
+} from '~/test/fixtures'
 import { renderWithProviders } from '~/test/providers'
 
 /**
@@ -274,5 +299,362 @@ describe('large text on a phone', () => {
     expect(screen.getByRole('link', { name: /All places/u })).not.toHaveClass(
       nameOf(rules.oneLine),
     )
+  })
+})
+
+/** What #2478 adds for the bookmark dialog, the listings and the homes. */
+const listing = stylex.create({
+  // The dialog: one unit to a row, the marker as tall as its unit.
+  units: {
+    gridTemplateColumns: {
+      [LARGE_TEXT.phone]: 'minmax(0, 1fr)',
+      default: 'repeat(3, minmax(0, 1fr))',
+    },
+  },
+  twoUnits: {
+    gridTemplateColumns: {
+      [LARGE_TEXT.phone]: 'minmax(0, 1fr)',
+      default: 'repeat(2, minmax(0, 1fr))',
+    },
+  },
+  evenRows: { gridAutoRows: '1fr' },
+  marker: {
+    height: {
+      [LARGE_TEXT.phone]: `calc((100% - 2 * ${space.xs3}) / 3)`,
+      default: 'auto',
+    },
+    width: {
+      [LARGE_TEXT.phone]: `calc(100% - 2 * ${space.xs3})`,
+      default: `calc((100% - 2 * ${space.xs3}) / 3)`,
+    },
+  },
+  markerOfTwo: {
+    height: {
+      [LARGE_TEXT.phone]: `calc((100% - 2 * ${space.xs3}) / 2)`,
+      default: 'auto',
+    },
+    width: {
+      [LARGE_TEXT.phone]: `calc(100% - 2 * ${space.xs3})`,
+      default: `calc((100% - 2 * ${space.xs3}) / 2)`,
+    },
+  },
+  second: {
+    transform: {
+      [LARGE_TEXT.phone]: 'translateY(100%)',
+      default: 'translateX(100%)',
+    },
+  },
+  third: {
+    transform: {
+      [LARGE_TEXT.phone]: 'translateY(200%)',
+      default: 'translateX(200%)',
+    },
+  },
+  ruler: { containerType: 'inline-size' },
+  number: {
+    fontSize: {
+      [LARGE_TEXT.phone]: `min(${text.display}, (100cqi - 112px - 2 * ${space.xs2}) / 2.8)`,
+      default: text.display,
+    },
+  },
+  closeSteppers: { gap: { [LARGE_TEXT.phone]: space.xs2, default: space.md } },
+
+  arc: {
+    gridTemplateColumns: {
+      'default': '4rem minmax(0, 1fr)',
+      [LARGE_TEXT.phone]: 'minmax(0, 1fr)',
+      '@media (min-width: 40rem)': '5.5rem minmax(0, 1fr)',
+    },
+  },
+  arcFrame: { width: { [LARGE_TEXT.phone]: '4rem', default: 'auto' } },
+  fruitFrame: {
+    width: { [LARGE_TEXT.phone]: 'min(6rem, 100%)', default: 'auto' },
+  },
+  cardFrame: {
+    width: { [LARGE_TEXT.phone]: 'min(6rem, 100%)', default: '100%' },
+  },
+
+  seat: {
+    width: {
+      [LARGE_TEXT.phone]: '100%',
+      default: `min(10rem, calc(50% - ${space.sm} / 2))`,
+    },
+  },
+  throne: { width: { [LARGE_TEXT.phone]: '5.5rem', default: '100%' } },
+
+  wrapsRow: { flexWrap: { [LARGE_TEXT.phone]: 'wrap', default: 'nowrap' } },
+  threeCells: { flexBasis: { [LARGE_TEXT.phone]: '2.5rem', default: 0 } },
+  besideChevron: {
+    flexBasis: { [LARGE_TEXT.phone]: 'calc(100% - 3rem)', default: 'auto' },
+  },
+  unpinned: { position: { [LARGE_TEXT.phone]: 'static', default: 'sticky' } },
+  unpinnedOpen: {
+    position: {
+      'default': 'static',
+      ':is([open] > *)': 'sticky',
+      [LARGE_TEXT.phone]: { 'default': 'static', ':is([open] > *)': 'static' },
+    },
+  },
+  shrinks: { flexShrink: { [LARGE_TEXT.phone]: 1, default: 0 } },
+  album: {
+    gridTemplateColumns: {
+      'default': 'repeat(2, minmax(0, 1fr))',
+      [LARGE_TEXT.phone]: 'minmax(0, 1fr)',
+      '@media (min-width: 37.5rem)': 'repeat(3, minmax(0, 1fr))',
+      '@media (min-width: 50rem)': 'repeat(4, minmax(0, 1fr))',
+      '@media (min-width: 64rem)': 'repeat(5, minmax(0, 1fr))',
+      '@media (min-width: 80rem)': 'repeat(6, minmax(0, 1fr))',
+    },
+  },
+  preview: {
+    gridTemplateColumns: {
+      'default': 'repeat(2, minmax(0, 1fr))',
+      [LARGE_TEXT.phone]: 'minmax(0, 1fr)',
+      '@media (min-width: 40rem)': 'repeat(4, minmax(0, 1fr))',
+      '@media (min-width: 64rem)': 'repeat(6, minmax(0, 1fr))',
+    },
+  },
+  arcPreview: {
+    gridTemplateColumns: {
+      'default': 'repeat(2, minmax(0, 1fr))',
+      [LARGE_TEXT.phone]: 'minmax(0, 1fr)',
+      '@media (min-width: 40rem)': 'repeat(3, minmax(0, 1fr))',
+      '@media (min-width: 64rem)': 'repeat(6, minmax(0, 1fr))',
+    },
+  },
+  chip: {
+    display: { [LARGE_TEXT.phone]: 'inline-grid', default: 'inline-flex' },
+    fontSize: `min(${text.base}, 7.8vw)`,
+  },
+  underLabel: { gridColumnStart: '2' },
+})
+
+/** The largest a line is set, so that its longest word fits a phone's line. */
+const sizes = stylex.create({
+  ability: { fontSize: `min(${text.lg}, 9.6vw)` },
+  card: { fontSize: `min(${text.lg}, 9.5vw)` },
+  fold: {
+    fontSize: {
+      'default': text.display,
+      [LARGE_TEXT.phone]: `min(${text.display}, 14vw)`,
+      '@media (min-width: 40rem)': text.hero,
+    },
+  },
+  group: {
+    fontSize: {
+      'default': `min(${text.xl}, 12vw)`,
+      '@media (min-width: 40rem)': text.display,
+    },
+  },
+  head: { fontSize: `min(${text.lg}, 10vw)` },
+  hero: {
+    fontSize: {
+      [LARGE_TEXT.phone]: `min(${text.hero}, 14vw)`,
+      default: text.hero,
+    },
+  },
+  label: { fontSize: `min(${text.xs}, 6.8vw)` },
+  page: { fontSize: `min(${text.xl}, 14vw)` },
+  record: { fontSize: `min(${text.lg}, 9.4vw)` },
+  row: { fontSize: `min(${text.base}, 9.2vw)` },
+  sentence: {
+    fontSize: {
+      'default': `min(${text.xl}, 14vw)`,
+      '@media (min-width: 40rem)': text.display,
+    },
+  },
+  shelf: { fontSize: `min(${text.xl}, 13vw)` },
+})
+
+describe('large text on the dialog, the listings and the homes', () => {
+  it.each([
+    ['the dialog’s column', dialogStyles.panel, rules.column],
+    ['the dialog’s words', dialogStyles.panel, rules.breaksLarge],
+    ['the dialog’s title', dialogStyles.title, sizes.shelf],
+    ['the units', dialogStyles.track, listing.units],
+    ['the units’ rows', dialogStyles.track, listing.evenRows],
+    ['two units', dialogStyles.trackWithoutSeasons, listing.twoUnits],
+    ['the marker', dialogStyles.marker, listing.marker],
+    [
+      'the marker of two',
+      dialogStyles.markerWithoutSeasons,
+      listing.markerOfTwo,
+    ],
+    ['the marker’s second place', dialogStyles.markerAt1, listing.second],
+    ['the marker’s third place', dialogStyles.markerAt2, listing.third],
+    ['the counter’s width', counterStyles.counter, listing.ruler],
+    ['the number', counterStyles.number, listing.number],
+    ['the steppers', counterStyles.stepper, listing.closeSteppers],
+
+    ['the ranks’ words', ranksStyles.page, rules.breaksLarge],
+    ['the ranks’ title', ranksStyles.title, sizes.hero],
+    ['a group’s name', ranksStyles.name, sizes.group],
+    ['a seat', ranksStyles.seat, listing.seat],
+    ['a throne', ranksStyles.figure, listing.throne],
+    ['a seat’s title', ranksStyles.seatTitle, sizes.label],
+    ['a seat’s holder', ranksStyles.holder, sizes.head],
+
+    ['the countdown’s sentence', countdownStyles.sentence, sizes.sentence],
+    ['the countdown’s row', countdownStyles.row, listing.wrapsRow],
+    ['the countdown’s cells', countdownStyles.day, listing.threeCells],
+    ['a filler saga’s head', catalogueStyles.arc, listing.wrapsRow],
+    ['a filler saga’s name', catalogueStyles.arcName, rules.wraps],
+    ['its room', catalogueStyles.arcName, listing.besideChevron],
+    ['its size', catalogueStyles.arcName, sizes.head],
+    ['a filler arc’s name', catalogueStyles.runName, sizes.label],
+    ['a filler entry’s place', catalogueStyles.place, rules.wraps],
+    ['a filler entry’s kind', catalogueStyles.kind, rules.wraps],
+    ['a filler entry’s title', catalogueStyles.title, sizes.row],
+
+    ['an album’s tiles', albumStyles.grid, listing.album],
+    ['a plate’s label', albumStyles.plateNumber, rules.wraps],
+    ['a plate’s name', albumStyles.plateTitle, sizes.ability],
+    ['a character shelf’s count', shelfStyles.shelfMeta, rules.wraps],
+    ['its width', shelfStyles.shelfMeta, listing.shrinks],
+    ['a sticky head', stickyStyles.bar, listing.unpinned],
+    ['an open saga’s head', stickyStyles.whileOpen, listing.unpinnedOpen],
+
+    ['the home’s arc', foldStyles.headline, sizes.fold],
+    ['the landing’s words', landingStyles.page, rules.breaksLarge],
+    ['the landing’s headline', landingStyles.headline, sizes.hero],
+    ['the landing’s shelves', landingStyles.shelfTitle, sizes.shelf],
+    ['the landing’s cards', landingStyles.grid, listing.preview],
+    ['the landing’s arcs', landingStyles.wideGrid, listing.arcPreview],
+    ['a landing drawing', landingStyles.frame, listing.cardFrame],
+    ['a landing arc’s drawing', landingStyles.arcFrame, listing.cardFrame],
+  ])('keeps %s inside the screen', (_, style, rule) => {
+    const classes = stylex.props(style).className?.split(' ')
+
+    expect(classes).toStrictEqual(
+      expect.arrayContaining(nameOf(rule).split(' ')),
+    )
+  })
+
+  it('stands an arc’s drawing above its name', () => {
+    renderWithProviders(
+      <ArcIndex
+        index={{
+          covered: [],
+          filed: 1,
+          sagas: [
+            { arcs: [record({ kind: 'arc', name: 'Baratie' })], title: 'East' },
+          ],
+        }}
+      />,
+    )
+    const link = screen.getByRole('link')
+
+    expect(link).toHaveClass(nameOf(listing.arc))
+    expect(link.firstElementChild).toHaveClass(nameOf(listing.arcFrame))
+  })
+
+  it('stands a faction’s drawing above its name, at its real height', () => {
+    renderWithProviders(
+      <FactionIndex
+        index={{
+          covered: [],
+          filed: 1,
+          open: [record({ id: 'marines', kind: 'faction', name: 'Marines' })],
+        }}
+      />,
+    )
+    const link = screen.getByRole('link')
+
+    expect(link).toHaveClass(nameOf(rules.stackedTile))
+    expect(link.parentElement).toHaveClass(nameOf(rules.measured))
+    expect(link.firstElementChild).toHaveClass(nameOf(rules.plateFrame))
+    expect(screen.getByText('Marines')).toHaveClass(nameOf(sizes.record))
+  })
+
+  it('keeps an album’s drawing smaller than the page', () => {
+    renderWithProviders(
+      <FruitTile
+        form="paramecia"
+        record={fruit({ id: 'gum-gum-fruit' })}
+      />,
+    )
+
+    expect(screen.getByRole('link').firstElementChild).toHaveClass(
+      nameOf(listing.fruitFrame),
+    )
+  })
+
+  it('keeps every listing’s words in the page’s width', () => {
+    renderWithProviders(<ArchivePage title="Characters">list</ArchivePage>)
+
+    expect(screen.getByRole('main')).toHaveClass(nameOf(rules.breaksLarge))
+    expect(screen.getByRole('heading')).toHaveClass(nameOf(sizes.page))
+  })
+
+  it('wraps the skip ranges, the key and the fog', () => {
+    renderWithProviders(
+      <>
+        <FillerRanges
+          groups={[
+            { name: 'Alabasta', ranges: [{ first: 98, last: 99 }], ...at(98) },
+          ]}
+          mode="episode"
+        />
+        <FillerLegend hasBookmark={false} />
+        <FogRun
+          count={2}
+          thresholds={[5, 6]}
+        />
+      </>,
+    )
+    const saga = screen.getByRole('heading', { name: 'Alabasta' })
+
+    expect(saga).toHaveClass(nameOf(rules.wraps), nameOf(sizes.head))
+    expect(screen.getByText(/98/u)).toHaveClass(nameOf(rules.wraps))
+    expect(screen.getAllByRole('listitem').at(-1)).toHaveClass(
+      nameOf(rules.wraps),
+    )
+    expect(screen.getByText(/2 more entries/u).parentElement).toHaveClass(
+      nameOf(sizes.head),
+    )
+  })
+
+  it('keeps a featured character’s name whole, and the home’s words in', () => {
+    renderWithProviders(
+      <>
+        <CharacterCard
+          peek={vi.fn<() => Promise<never>>()}
+          slot={openSlot(
+            searchable({ id: 'test-person', name: 'Nami', ...at(5) }),
+          )}
+        />
+        <HomeLanding
+          before={false}
+          cast={[]}
+          filler={null}
+          met={[]}
+          metBefore={false}
+          point={{ episode: 5, mode: 'episode' }}
+          saga={waypoint()}
+          stories={[]}
+        />
+      </>,
+    )
+
+    expect(screen.getByText('Nami')).toHaveClass(nameOf(sizes.card))
+    expect(screen.getByRole('main')).toHaveClass(nameOf(rules.breaksLarge))
+  })
+
+  it('puts a chip’s count under its label', () => {
+    renderWithProviders(
+      <ChoiceGroup
+        choices={[{ count: 9, label: 'Materialization', value: 'nen' }]}
+        legend="Type"
+        look="chips"
+        name="type"
+        onChoose={vi.fn<() => void>()}
+        value="nen"
+      />,
+    )
+
+    const count = screen.getByText('9')
+
+    expect(count).toHaveClass(nameOf(listing.underLabel))
+    expect(count.parentElement).toHaveClass(...nameOf(listing.chip).split(' '))
   })
 })

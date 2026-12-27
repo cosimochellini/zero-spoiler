@@ -15,6 +15,7 @@ import {
 import {
   color,
   font,
+  LARGE_TEXT,
   leading,
   radius,
   rule,
@@ -114,7 +115,7 @@ export function HomeWelcome(): null | ReactElement {
 
 const styles = stylex.create({
   welcome: {
-    padding: space.lg,
+    padding: { [LARGE_TEXT.phone]: space.xs, default: space.lg },
     borderColor: color.accent,
     borderRadius: radius.card,
     borderStyle: 'solid',
@@ -162,7 +163,7 @@ const styles = stylex.create({
     outlineOffset: space.xs3,
     outlineStyle: 'solid',
     outlineWidth: rule.fine,
-    whiteSpace: 'nowrap',
+    whiteSpace: { [LARGE_TEXT.phone]: 'normal', default: 'nowrap' },
     minHeight: TAP.target,
   },
   dismiss: { color: color.muted },

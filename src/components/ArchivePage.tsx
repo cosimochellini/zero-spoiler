@@ -2,7 +2,14 @@ import * as stylex from '@stylexjs/stylex'
 import type { ReactElement, ReactNode } from 'react'
 
 import { settleStyles } from '~/styles/settle'
-import { color, font, leading, space, text } from '~/styles/tokens.stylex'
+import {
+  color,
+  font,
+  LARGE_TEXT,
+  leading,
+  space,
+  text,
+} from '~/styles/tokens.stylex'
 
 /**
  * The heading and the count are already translated strings rather than
@@ -70,6 +77,7 @@ const styles = stylex.create({
     gridTemplateColumns: 'minmax(0, 1fr)',
     // The whole page is not a control: no ring around it when it is focused.
     outlineStyle: 'none',
+    overflowWrap: { [LARGE_TEXT.phone]: 'anywhere', default: 'normal' },
     paddingBlockEnd: space.xl3,
     paddingBlockStart: space.lg,
   },
@@ -80,7 +88,7 @@ const styles = stylex.create({
   title: {
     color: color.ink,
     fontFamily: font.display,
-    fontSize: text.xl,
+    fontSize: `min(${text.xl}, 14vw)`,
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,

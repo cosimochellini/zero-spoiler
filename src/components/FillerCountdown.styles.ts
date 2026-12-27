@@ -4,6 +4,7 @@ import type { FillerKind } from '~/lib/view/filler'
 import {
   color,
   font,
+  LARGE_TEXT,
   leading,
   radius,
   rule,
@@ -27,7 +28,10 @@ export const styles = stylex.create({
   sentence: {
     color: color.ink,
     fontFamily: font.display,
-    fontSize: { 'default': text.xl, '@media (min-width: 40rem)': text.display },
+    fontSize: {
+      'default': `min(${text.xl}, 14vw)`,
+      '@media (min-width: 40rem)': text.display,
+    },
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,
@@ -44,16 +48,21 @@ export const styles = stylex.create({
 
   row: {
     margin: 0,
-    gap: { 'default': space.xs2, '@media (min-width: 40rem)': space.xs },
     alignItems: 'stretch',
+    columnGap: { 'default': space.xs2, '@media (min-width: 40rem)': space.xs },
     display: 'flex',
+    flexWrap: { [LARGE_TEXT.phone]: 'wrap', default: 'nowrap' },
     listStyleType: 'none',
     marginBlockStart: space.lg,
     paddingInlineStart: 0,
+    // The room a film's mark takes above a cell.
+    rowGap: space.lg,
   },
   day: {
     display: 'flex',
-    flexBasis: 0,
+    // Three to a row with large text on a phone, two where three are too narrow
+    // for a number of four digits.
+    flexBasis: { [LARGE_TEXT.phone]: '2.5rem', default: 0 },
     flexGrow: 1,
     position: 'relative',
     minWidth: 0,

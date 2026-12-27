@@ -5,6 +5,7 @@ import {
   dur,
   ease,
   font,
+  LARGE_TEXT,
   leading,
   pin,
   radius,
@@ -20,6 +21,9 @@ import {
 // narrow phone with large text, makes its line taller: the dial then keeps a
 // little more on screen when pinned, and nothing overprints.
 const FOLD_LINE = '1rem'
+
+// Never wider than the box it is in, whatever stands in it.
+const ONE_COLUMN = 'minmax(0, 1fr)'
 
 // Where the numeral, a range of at least 9rem and the button fit on one
 // line: about 3rem of numeral, 6.5rem of button and two gaps. The page is
@@ -38,7 +42,8 @@ export const styles = stylex.create({
     paddingInline: space.md,
     containerType: 'inline-size',
     display: 'grid',
-    gridTemplateColumns: 'minmax(0, 1fr)',
+    gridTemplateColumns: ONE_COLUMN,
+    overflowWrap: { [LARGE_TEXT.phone]: 'anywhere', default: 'normal' },
   },
 
   // The promise, then the dial. No drawing above them: what moves under the
@@ -56,7 +61,10 @@ export const styles = stylex.create({
   headline: {
     color: color.ink,
     fontFamily: font.display,
-    fontSize: text.hero,
+    fontSize: {
+      [LARGE_TEXT.phone]: `min(${text.hero}, 14vw)`,
+      default: text.hero,
+    },
     fontWeight: 800,
     letterSpacing: '-0.035em',
     lineHeight: leading.display,
@@ -209,7 +217,7 @@ export const styles = stylex.create({
     maxWidth: '52ch',
   },
   form: {
-    padding: space.md,
+    padding: { [LARGE_TEXT.phone]: space.xs, default: space.md },
     borderColor: color.rule,
     borderRadius: radius.card,
     borderStyle: 'solid',
@@ -232,7 +240,7 @@ export const styles = stylex.create({
   shelfTitle: {
     color: color.ink,
     fontFamily: font.display,
-    fontSize: text.xl,
+    fontSize: `min(${text.xl}, 13vw)`,
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,
@@ -245,6 +253,7 @@ export const styles = stylex.create({
     display: 'grid',
     gridTemplateColumns: {
       'default': 'repeat(2, minmax(0, 1fr))',
+      [LARGE_TEXT.phone]: ONE_COLUMN,
       '@media (min-width: 40rem)': 'repeat(4, minmax(0, 1fr))',
       '@media (min-width: 64rem)': 'repeat(6, minmax(0, 1fr))',
     },
@@ -253,6 +262,7 @@ export const styles = stylex.create({
   wideGrid: {
     gridTemplateColumns: {
       'default': 'repeat(2, minmax(0, 1fr))',
+      [LARGE_TEXT.phone]: ONE_COLUMN,
       '@media (min-width: 40rem)': 'repeat(3, minmax(0, 1fr))',
       '@media (min-width: 64rem)': 'repeat(6, minmax(0, 1fr))',
     },
@@ -285,8 +295,14 @@ export const styles = stylex.create({
     transitionTimingFunction: ease.out,
   },
   here: { borderColor: color.accent, borderWidth: rule.fine },
-  frame: { aspectRatio: '1', width: '100%' },
-  arcFrame: { aspectRatio: '4 / 5', width: '100%' },
+  frame: {
+    aspectRatio: '1',
+    width: { [LARGE_TEXT.phone]: 'min(6rem, 100%)', default: '100%' },
+  },
+  arcFrame: {
+    aspectRatio: '4 / 5',
+    width: { [LARGE_TEXT.phone]: 'min(6rem, 100%)', default: '100%' },
+  },
   name: {
     color: color.ink,
     fontFamily: font.display,

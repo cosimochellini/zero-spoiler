@@ -5,6 +5,7 @@ import {
   dur,
   ease,
   font,
+  LARGE_TEXT,
   leading,
   radius,
   rule,
@@ -28,10 +29,15 @@ const rollDown = stylex.keyframes({
 /** The number, centred between the two round steppers, and its saga. */
 export const counterStyles = stylex.create({
   // The number, centred, between the two round steppers.
-  counter: { gap: space.xs2, display: 'grid', justifyItems: 'center' },
+  counter: {
+    gap: space.xs2,
+    containerType: 'inline-size',
+    display: 'grid',
+    justifyItems: 'center',
+  },
   counterLabel: { textAlign: 'center' },
   stepper: {
-    gap: space.md,
+    gap: { [LARGE_TEXT.phone]: space.xs2, default: space.md },
     alignItems: 'center',
     display: 'flex',
     justifyContent: 'center',
@@ -78,7 +84,13 @@ export const counterStyles = stylex.create({
     color: { 'default': color.ink, ':disabled': color.muted },
     cursor: { 'default': 'text', ':disabled': 'not-allowed' },
     fontFamily: font.mono,
-    fontSize: text.display,
+    // With large text on a phone, as large as the row leaves it: the steppers
+    // and the gaps out, over the 4.6ch the field is wide. `cqi`
+    // is the counter's width, in the dialog and in the landing's form.
+    fontSize: {
+      [LARGE_TEXT.phone]: `min(${text.display}, (100cqi - 112px - 2 * ${space.xs2}) / 2.8)`,
+      default: text.display,
+    },
     fontVariantNumeric: 'tabular-nums',
     fontWeight: 700,
     letterSpacing: '-0.03em',

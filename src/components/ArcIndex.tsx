@@ -18,6 +18,7 @@ import {
   dur,
   ease,
   font,
+  LARGE_TEXT,
   leading,
   radius,
   rule,
@@ -188,7 +189,7 @@ const styles = stylex.create({
   sagaName: {
     color: color.ink,
     fontFamily: font.display,
-    fontSize: text.xl,
+    fontSize: `min(${text.xl}, 13.5vw)`,
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,
@@ -203,8 +204,8 @@ const styles = stylex.create({
     borderInlineStartWidth: rule.hair,
     display: 'grid',
     listStyleType: 'none',
-    marginInlineStart: LINE_INSET,
-    paddingInlineStart: space.lg,
+    marginInlineStart: { [LARGE_TEXT.phone]: space.xs, default: LINE_INSET },
+    paddingInlineStart: { [LARGE_TEXT.phone]: space.sm, default: space.lg },
   },
   station: { position: 'relative' },
   dot: {
@@ -214,7 +215,10 @@ const styles = stylex.create({
     borderWidth: rule.fine,
     backgroundColor: color.paper,
     insetBlockStart: '50%',
-    insetInlineStart: `calc(-1 * ${space.lg} - ${DOT} / 2 - ${rule.hair} / 2)`,
+    insetInlineStart: {
+      [LARGE_TEXT.phone]: `calc(-1 * ${space.sm} - ${DOT} / 2 - ${rule.hair} / 2)`,
+      default: `calc(-1 * ${space.lg} - ${DOT} / 2 - ${rule.hair} / 2)`,
+    },
     position: 'absolute',
     transform: 'translateY(-50%)',
     height: DOT,
@@ -222,18 +226,21 @@ const styles = stylex.create({
   },
   dotHere: { borderColor: color.accent, backgroundColor: color.accent },
   tile: {
-    padding: space.sm,
     borderColor: 'transparent',
     borderRadius: radius.card,
     borderStyle: 'solid',
     borderWidth: rule.hair,
     gap: { 'default': space.md, '@media (min-width: 40rem)': space.lg },
+    paddingBlock: space.sm,
+    paddingInline: { [LARGE_TEXT.phone]: space.xs3, default: space.sm },
     alignItems: 'center',
     backgroundColor: { 'default': 'transparent', ':hover': color.paper2 },
     color: color.ink,
     display: 'grid',
     gridTemplateColumns: {
       'default': '4rem minmax(0, 1fr)',
+      // The drawing above, the words across the whole tile.
+      [LARGE_TEXT.phone]: 'minmax(0, 1fr)',
       '@media (min-width: 40rem)': '5.5rem minmax(0, 1fr)',
     },
     outlineColor: { 'default': 'transparent', ':focus-visible': color.focus },
@@ -247,7 +254,11 @@ const styles = stylex.create({
   },
   tileHere: { borderColor: color.accent, backgroundColor: color.paper2 },
   // A 4:5 frame at every width, so a deferred drawing keeps its box.
-  art: { aspectRatio: '4 / 5', contentVisibility: 'auto' },
+  art: {
+    aspectRatio: '4 / 5',
+    contentVisibility: 'auto',
+    width: { [LARGE_TEXT.phone]: '4rem', default: 'auto' },
+  },
   words: { gap: space.xs2, display: 'grid', minWidth: 0 },
   here: {
     color: color.accent,
@@ -261,7 +272,10 @@ const styles = stylex.create({
   name: {
     color: { 'default': color.ink, ':is(a:hover *)': color.accent },
     fontFamily: font.display,
-    fontSize: { 'default': text.lg, '@media (min-width: 40rem)': text.xl },
+    fontSize: {
+      'default': `min(${text.lg}, 9.6vw)`,
+      '@media (min-width: 40rem)': text.xl,
+    },
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,
@@ -275,7 +289,7 @@ const styles = stylex.create({
   spanLabel: {
     color: color.muted,
     fontFamily: font.body,
-    fontSize: text.xs,
+    fontSize: `min(${text.xs}, 6.8vw)`,
     fontWeight: 600,
     letterSpacing: '0.08em',
     lineHeight: leading.body,
