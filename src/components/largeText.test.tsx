@@ -17,6 +17,9 @@ import { renderWithProviders } from '~/test/providers'
  */
 const rules = stylex.create({
   breaks: { overflowWrap: 'anywhere' },
+  breaksLarge: {
+    overflowWrap: { [LARGE_TEXT.phone]: 'anywhere', default: 'normal' },
+  },
   column: { gridTemplateColumns: 'minmax(0, 1fr)' },
   oneLine: { whiteSpace: 'nowrap' },
   unshrunk: { minWidth: 'fit-content' },
@@ -36,7 +39,9 @@ describe('large text on a phone', () => {
     const page = stylex.props(recordStyles.page).className?.split(' ')
 
     expect(page).toContain(nameOf(rules.column))
-    expect(page).toContain(nameOf(rules.breaks))
+    expect(page).toStrictEqual(
+      expect.arrayContaining(nameOf(rules.breaksLarge).split(' ')),
+    )
   })
 
   it('keeps every listing in the page’s width', () => {

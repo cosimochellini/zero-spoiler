@@ -13,6 +13,7 @@ import {
   color,
   dur,
   ease,
+  LARGE_TEXT,
   rule,
   space,
   TAP,
@@ -29,7 +30,7 @@ export const recordStyles = stylex.create({
     // that is breaks. The implicit column's floor is its widest child's
     // min-content, which took every band and the map past the edge (#2416).
     gridTemplateColumns: 'minmax(0, 1fr)',
-    overflowWrap: 'anywhere',
+    overflowWrap: { [LARGE_TEXT.phone]: 'anywhere', default: 'normal' },
     paddingBlockEnd: space.xl3,
     paddingBlockStart: space.lg,
   },
