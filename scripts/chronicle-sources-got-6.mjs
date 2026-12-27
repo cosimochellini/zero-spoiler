@@ -107,6 +107,15 @@ const WYLLA_AWOIAF = `${AWOIAF}Wylla_Manderly`
 const SHOW_HARALD = `${SHOW}Harald_Karstark`
 const SHOW_YOHN = `${SHOW}Yohn_Royce`
 
+// Braavos (#1976): Arya's two chapters of A Dance with Dragons, by site
+// chapter, and the character pages read.
+const BRAAVOS6_317 = `${ADWD_AWOIAF}45`
+const BRAAVOS6_336 = `${ADWD_AWOIAF}64`
+const WAIF_AWOIAF = `${AWOIAF}Waif`
+const BRUSCO_AWOIAF = `${AWOIAF}Brusco`
+const SHOW_JAQEN = `${SHOW}Jaqen_H'ghar`
+const SHOW_LADY_CRANE = `${SHOW}Lady_Crane`
+
 /** The sixth stage's notes, by character; its chronicle children fill it. */
 export const GAME_OF_THRONES_STAGE_6_SOURCES = {
   // King’s Landing (#1972).
@@ -1101,6 +1110,101 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     '55:344': {
       source: SHOW_NIGHT_KING,
       note: 'Show: the Game of Thrones Wiki’s Night King page, citing The Door (GOT605), and the episode synopsis: the army and three other White Walkers in Bran’s vision, the grip and the mark, the cave found and its magic no longer a bar, the march with three White Walkers, the Children overrun, the Raven killed with his blade, Meera and Hodor getting Bran away. The captive made into the first White Walker is not called the Night King: the episode leaves it open. No Dance chapter is listed, so 344 orders it, at his gate.',
+    },
+  },
+  // Braavos (#1976).
+  'arya-stark': {
+    '51:317': {
+      source: EPISODE_51,
+      note: 'Show: the Braavos synopsis (GOT601): Arya blind and begging, the girl with two fighting sticks giving her one, Arya saying she cannot fight blind, the beating, the failed defence, the promise to meet again the next day; the Jaqen page for her blindness since the Hall of Faces. The girl of the temple is unnamed: no line names the waif on screen (the "No One" notes), and the waif is the books’ record. The episode page lists The Blind Girl (317) for Braavos, which orders it.',
+    },
+    '52:317': {
+      source: EPISODE_52,
+      note: 'Show: the Braavos synopsis (GOT602): still begging, the girl asking her name, the blow at "no one" and the girl’s disbelief, Jaqen in the girl’s place as Arya fights back, the roof, food and eyes promised for her name, no name each time, a beggar no more. The Jaqen page has him catch her rod, so the story says only that he stops the blow. The girl of the temple is unnamed: no line names the waif on screen (the "No One" notes), and the waif is the books’ record. The episode page lists The Blind Girl (317) for Braavos, which orders it.',
+    },
+    '53:episode': {
+      source: EPISODE_53,
+      note: 'Show: the Braavos synopsis (GOT603): training with the girl, who beats her at each lie, the questions on her family and the Hound, the Hound left to die, the list and its doubted length, the blocked blow and the leap, sight offered for her name and refused, the bowl from the well, the others who died of it, nothing to fear for no one, sight restored, no one again. The list’s names and the potions are left out. The girl of the temple is unnamed: no line names the waif on screen (the "No One" notes), and the waif is the books’ record. The episode page lists The Blind Girl (317) for Braavos, which orders it.',
+    },
+    '55:344': {
+      source: EPISODE_55,
+      note: 'Show: the Braavos synopsis (GOT605): the girl mocking her highborn origins, Jaqen on the Faceless Men as slaves of Valyria who founded Braavos and the House, the vial, Lady Crane named as the next to receive the gift, the play of the war, Ned and his execution caricatured, the dressing room, the clever and decent woman, the rum no one else drinks, the younger actress suspected, a servant does not question. The younger actress and the company’s head stay unnamed, pending. No Dance chapter tells the Braavos scenes of 55 to 58, so 344 orders it, as Arya’s show steps there do.',
+    },
+    '56:344': {
+      source: EPISODE_56,
+      note: 'Show: the Braavos synopsis (GOT606): the second half of the play, Joffrey’s death laughed at, Lady Crane’s Cersei, the rum poisoned after a hesitation, the talk backstage, Cersei out for vengeance rather than grieving, pretending to be someone else, Arya leaving, the rum knocked away, the warning, the girl’s report and Jaqen’s leave on condition she not suffer, Needle retrieved, the small room, the candle blown out. The younger actress stays unnamed. No Dance chapter tells the Braavos scenes of 55 to 58, so 344 orders it, as Arya’s show steps there do.',
+    },
+    '57:344': {
+      source: EPISODE_57,
+      note: 'Show: the Free Cities synopsis (GOT607): Arya walking openly without Needle, two Westerosi traders at an outdoor table, passage to Westeros at dawn bought with large bags of money, the bridge and the Titan, the old woman revealed as the girl, the repeated stabbing in the gut with the knife twisted, the leap over the rail, the trail of blood. No Dance chapter tells the Braavos scenes of 55 to 58, so 344 orders it, as Arya’s show steps there do.',
+    },
+    '58:344': {
+      source: EPISODE_58,
+      note: 'Show: the Braavos synopsis (GOT608): Arya seeking refuge with Lady Crane, the wounds treated, milk of the poppy; the next morning the crash, Lady Crane murdered, the girl come to kill Arya, the window, the chase, the wound reopened, the bloody trail to a dark room lit by a candle, Needle under a blanket, the candle cut, darkness; Jaqen finding the girl’s face in the Hall of Faces, no one at last, Arya Stark of Winterfell going home. The fight in the dark is not told: the girl’s face on the wall shows how it ended. No Dance chapter tells the Braavos scenes of 55 to 58, so 344 orders it, as Arya’s show steps there do.',
+    },
+    '60:344': {
+      source: EPISODE_60,
+      note: 'Show: the Twins synopsis (GOT610): the serving girl Walder does not recognise, the pie, his sons Black Walder and Lothar late, the answer that they are already there, the flesh of his sons in the pie, the face removed, Arya come for revenge on the man who murdered her mother and brother, Walder held down, his throat slit. Walder Rivers is the record of the show’s Black Walder. Her role step and Walder’s death are filed at 60 / 344, which orders it; no Dance chapter tells the Twins in this episode.',
+    },
+    '53:chapter': {
+      source: BRAAVOS6_317,
+      note: 'Books: the cached synopsis of The Blind Girl (Chapter 45): blind in the House, Blind Beth, lies told by the tone of voice, working and fighting without sight, High Valyrian and the tongues of Lys and Pentos, begging in the city, the wolf dreams and the cat, the blows and the kindly man told she knows it was him, without the cat; the Waif page, citing Chapter 45, for the nightly milk that keeps her blind. The sources differ on how her sight comes back (a candle flame, a dinner, a cup and the next morning), so the story says only that she sees again soon after. The kindly man is “the old priest”: narration alone names him. Episodes 51 to 53 list the chapter; 53 orders it, as her sight step of 53 / 317 and her relationships (#1967) do.',
+    },
+    '49:chapter': {
+      source: BRAAVOS6_336,
+      note: 'Books: the cached synopsis of The Ugly Little Girl (Chapter 64): the gathering of the Faceless Men, Arya judged ready, Cat of the Canals again at Brusco’s, selling seafood while watching the old man who insures captains and shipowners, the poison the waif helps prepare, the new face, the hidden chamber hung with faces of the dead, the ugly girl’s face, the poisoned coin slipped into a client’s purse and bitten, the acolyte, a new face and a departure the next day. Izembaro and the apprenticeship are left out, and the harbour is not named. The Dance of Dragons (49) lists the chapter and orders it, as her acolyte step of 49 / 336 does.',
+    },
+  },
+  'jaqen-hghar': {
+    '52:317': {
+      source: SHOW_JAQEN,
+      note: 'Show: the Game of Thrones Wiki’s Jaqen page, citing Home (GOT602), and the episode synopsis: the girl beating the blind Arya daily with a staff, Arya striking back, Jaqen, who has been watching, stopping it, shelter, food and sight promised for her name, no name each time, a beggar no more. The girl of the temple is unnamed: no line names the waif on screen (the "No One" notes), and the waif is the books’ record. The episode page lists The Blind Girl (317) for Braavos, which orders it.',
+    },
+    '53:317': {
+      source: SHOW_JAQEN,
+      note: 'Show: the Jaqen page, citing Oathbreaker (GOT603), and the episode synopsis: Jaqen watching the girl fight Arya and pleased at her blind defence, sight offered for her name, no name again, the water from the well in a bowl, the hesitation over water that killed others, no fear for someone with no identity, the sight restored. The page has a cup from the pool, the episode a bowl from the well; the story takes the episode’s. The girl of the temple is unnamed: no line names the waif on screen (the "No One" notes), and the waif is the books’ record. The episode page lists The Blind Girl (317) for Braavos, which orders it.',
+    },
+    '55:344': {
+      source: SHOW_JAQEN,
+      note: 'Show: the Jaqen page, citing The Door (GOT605), and the episode synopsis: the Faceless Men as Valyrian slaves who founded Braavos and the House, the vial, Lady Crane as the next to receive the gift, the rum only she drinks, the younger actress suspected, a servant does not question. The younger actress stays unnamed. No Dance chapter tells the Braavos scenes of 55 to 58, so 344 orders it, as Arya’s show steps there do.',
+    },
+    '56:344': {
+      source: SHOW_JAQEN,
+      note: 'Show: the Jaqen page, citing Blood of My Blood (GOT606), and the episode synopsis: the rum poisoned at another showing, the assassination prevented, the girl reporting and asking leave to kill Arya, Jaqen’s reluctance, a shame given Arya’s gifts, leave given but no suffering allowed. No Dance chapter tells the Braavos scenes of 55 to 58, so 344 orders it, as Arya’s show steps there do.',
+    },
+    '58:344': {
+      source: SHOW_JAQEN,
+      note: 'Show: the Jaqen page, citing No One (GOT608), and the episode synopsis: blood in the atrium, the trail to the Hall of Faces, the girl’s face new on the wall, Needle pointed at him, no resistance, the girl sent to kill Arya, no one at last, Arya Stark of Winterfell going home, the nod and the faint smile. No Dance chapter tells the Braavos scenes of 55 to 58, so 344 orders it, as Arya’s show steps there do.',
+    },
+  },
+  'waif': {
+    '53:317': {
+      source: WAIF_AWOIAF,
+      note: 'Books: A Wiki of Ice and Fire’s cached Waif page, citing Chapter 45: the nightly cup of poisoned milk, Arya drinking it without complaint lest she be sent away, the staff, the lying game by tone of voice and face muscles, coins told apart by touch, the beggar’s make-up for Beth, sight back after her last test of blindness; the chapter synopsis for the make-up. The cup of fire is left out, as the sources differ on how her sight comes back. Episodes 51 to 53 list The Blind Girl (317); 53 orders it, as Arya’s sight step does.',
+    },
+    '49:336': {
+      source: WAIF_AWOIAF,
+      note: 'Books: the Waif page, citing Chapter 64, and the chapter synopsis: the gathering of the servants of the Many-Faced God, the old man who sells insurance, the poison she helps with, the new face, the sanctum deep under the temple and its faces of the dead, the ugly girl’s face she helps the kindly man apply, the poisoned coin, Arya back at the temple and made an acolyte. The Dance of Dragons (49) lists The Ugly Little Girl and orders it, as Arya’s acolyte step does.',
+    },
+  },
+  'brusco': {
+    '49:chapter': {
+      source: BRUSCO_AWOIAF,
+      note: 'Books: A Wiki of Ice and Fire’s cached Brusco page, citing Chapter 64, for Arya back at work for Brusco as if she had never been away, and the chapter synopsis: Cat of the Canals again, seafood sold at the harbour while she watches the old man who insures captains and shipowners, the poison and the new face made at the temple. Brea and Talea stay “his daughters”, and are not in the story. The Dance of Dragons (49) lists the chapter and orders it, as his relationships (#1967) do.',
+    },
+  },
+  'lady-crane': {
+    '55:344': {
+      source: SHOW_LADY_CRANE,
+      note: 'Show: the Game of Thrones Wiki’s Lady Crane page, citing The Door (GOT605), and the episode synopsis: the actress playing Cersei, Jaqen’s task for Arya, the play watched, backstage, clever and decent, the only one in the troupe who drinks rum, the poison planned, the younger actress suspected. The younger actress and the dwarf actor stay unnamed, pending. Her gate; no Dance chapter tells it, so 344 orders it.',
+    },
+    '56:344': {
+      source: SHOW_LADY_CRANE,
+      note: 'Show: the Lady Crane page, citing Blood of My Blood (GOT606), and the episode synopsis: Arya backstage after the rum is poisoned, recognised from the audience, the theatre life and the poor home she ran from, Cersei out for vengeance, pretending to be someone else, Arya leaving, Lady Crane arguing about improving the script, the rum knocked away, the warning about the younger actress. The company’s head stays unnamed. No Dance chapter tells it, so 344 orders it.',
+    },
+    '58:344': {
+      source: SHOW_LADY_CRANE,
+      note: 'Show: the Lady Crane page, citing No One (GOT608), and the episode synopsis: Cersei angry at Joffrey’s death as Arya advised, Arya found badly injured and seeking refuge, wounds dressed, food, the offer to join the company going to Pentos, milk of the poppy to sleep and heal; the next morning a man in her room who is the girl, Lady Crane killed, Arya woken by the crash and finding her dead. The pages differ on the wound (stabbed, a slit throat), so the story says only that the girl kills her. Her death step is 58 / 344; no Dance chapter tells it.',
     },
   },
   // Winterfell and the North (#1974).
