@@ -9,7 +9,7 @@ import { HomeWelcome } from '~/components/HomeWelcome'
 import { modeOf } from '~/lib/progress/episode'
 import type { HomeView } from '~/lib/view/records'
 import { settleStyles } from '~/styles/settle'
-import { color, rule, space } from '~/styles/tokens.stylex'
+import { color, LARGE_TEXT, rule, space } from '~/styles/tokens.stylex'
 
 // The bands in DOM order. The fold is there from the first frame but for its
 // control, which takes the first step. The filler warning, when there is one,
@@ -103,7 +103,12 @@ function Band({ children, index }: BandProps): ReactElement {
 }
 
 const styles = stylex.create({
-  page: { paddingInline: space.md, display: 'grid', rowGap: space.xl2 },
+  page: {
+    paddingInline: space.md,
+    display: 'grid',
+    overflowWrap: { [LARGE_TEXT.phone]: 'anywhere', default: 'normal' },
+    rowGap: space.xl2,
+  },
   // The thick rule that ends the fold, as the macrostructure asks: below it
   // the page is something else.
   below: {

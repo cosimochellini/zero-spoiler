@@ -9,7 +9,9 @@ import type { SkipGroup } from '~/lib/view/filler'
 import { stickyStyles } from '~/styles/sticky'
 import {
   color,
+  FIT,
   font,
+  LARGE_TEXT,
   leading,
   radius,
   rule,
@@ -95,12 +97,12 @@ const styles = stylex.create({
     overflow: 'hidden',
     color: color.ink,
     fontFamily: font.display,
-    fontSize: text.lg,
+    fontSize: FIT.lg,
     fontWeight: 800,
     letterSpacing: '-0.01em',
     lineHeight: leading.heading,
     textOverflow: 'ellipsis',
-    whiteSpace: 'nowrap',
+    whiteSpace: { [LARGE_TEXT.phone]: 'normal', default: 'nowrap' },
   },
   ranges: {
     margin: 0,
@@ -134,7 +136,7 @@ const styles = stylex.create({
     fontSize: text.base,
     fontVariantNumeric: 'tabular-nums',
     fontWeight: 700,
-    whiteSpace: 'nowrap',
+    whiteSpace: { [LARGE_TEXT.phone]: 'normal', default: 'nowrap' },
   },
   count: { color: color.muted, fontSize: text.xs },
 })

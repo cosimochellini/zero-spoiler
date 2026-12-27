@@ -7,7 +7,15 @@ import { useT } from '~/i18n/LocaleContext'
 import { useBookmark } from '~/lib/progress/BookmarkContext'
 import { describeBookmark } from '~/lib/progress/threshold'
 import { absoluteUrl } from '~/lib/seo/site'
-import { color, font, leading, rule, space, text } from '~/styles/tokens.stylex'
+import {
+  color,
+  font,
+  LARGE_TEXT,
+  leading,
+  rule,
+  space,
+  text,
+} from '~/styles/tokens.stylex'
 
 /**
  * The way to report a wrong page, below the content of every series page but
@@ -62,12 +70,14 @@ const styles = stylex.create({
   },
   link: {
     color: color.ink2,
+    // Whole, as the footer's link to GitHub.
+    display: { [LARGE_TEXT.phone]: 'inline-block', default: 'inline' },
     outlineColor: { 'default': 'transparent', ':focus-visible': color.focus },
     outlineOffset: space.xs3,
     outlineStyle: 'solid',
     outlineWidth: rule.fine,
     textDecorationLine: 'underline',
     textUnderlineOffset: '3px',
-    whiteSpace: 'nowrap',
+    whiteSpace: { [LARGE_TEXT.phone]: 'normal', default: 'nowrap' },
   },
 })

@@ -1,6 +1,15 @@
 import * as stylex from '@stylexjs/stylex'
 
-import { color, font, leading, rule, space, text } from '~/styles/tokens.stylex'
+import {
+  color,
+  FIT,
+  font,
+  LARGE_TEXT,
+  leading,
+  rule,
+  space,
+  text,
+} from '~/styles/tokens.stylex'
 
 /**
  * Every declaration the signal book paints with, kept beside the component
@@ -27,7 +36,7 @@ export const styles = stylex.create({
   partTitle: {
     color: color.ink,
     fontFamily: font.display,
-    fontSize: text.xl,
+    fontSize: FIT.xl,
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,
@@ -64,6 +73,8 @@ export const styles = stylex.create({
     alignItems: 'baseline',
     columnGap: space.sm,
     display: 'flex',
+    // The count takes a line of its own rather than lie over the name.
+    flexWrap: { [LARGE_TEXT.phone]: 'wrap', default: 'nowrap' },
     minWidth: 0,
   },
   shelfName: { flexGrow: 1, minWidth: 0 },
@@ -71,22 +82,22 @@ export const styles = stylex.create({
     overflow: 'hidden',
     color: color.ink,
     fontFamily: font.display,
-    fontSize: text.lg,
+    fontSize: FIT.lg,
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,
     textOverflow: 'ellipsis',
-    whiteSpace: 'nowrap',
+    whiteSpace: { [LARGE_TEXT.phone]: 'normal', default: 'nowrap' },
     minWidth: 0,
   },
   shelfMeta: {
     color: color.muted,
-    flexShrink: 0,
+    flexShrink: { [LARGE_TEXT.phone]: 1, default: 0 },
     fontSize: text.xs,
     letterSpacing: '0.08em',
     lineHeight: leading.body,
     textTransform: 'uppercase',
-    whiteSpace: 'nowrap',
+    whiteSpace: { [LARGE_TEXT.phone]: 'normal', default: 'nowrap' },
   },
   shelfEpisode: {
     color: color.ink2,

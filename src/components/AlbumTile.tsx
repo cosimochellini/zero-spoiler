@@ -13,7 +13,9 @@ import {
   color,
   dur,
   ease,
+  FIT,
   font,
+  LARGE_TEXT,
   leading,
   radius,
   rule,
@@ -169,7 +171,11 @@ const styles = stylex.create({
   // until it nears the screen (#621). Its size is exact without its strokes:
   // the column sets the width and the frame is 4:5 at every width, so the
   // album keeps its height and Back lands on the same tile.
-  art: { aspectRatio: '4 / 5', contentVisibility: 'auto' },
+  art: {
+    aspectRatio: '4 / 5',
+    contentVisibility: 'auto',
+    width: { [LARGE_TEXT.phone]: 'min(6rem, 100%)', default: 'auto' },
+  },
   name: {
     // Hover and focus skip a pressed link: StyleX orders `:is()` keys by
     // value, not as written, so the pressed colour would lose (#1547).
@@ -181,7 +187,7 @@ const styles = stylex.create({
     },
     display: 'block',
     fontFamily: font.display,
-    fontSize: { 'default': text.base, '@media (min-width: 40rem)': text.lg },
+    fontSize: { 'default': FIT.base, '@media (min-width: 40rem)': text.lg },
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,
@@ -195,7 +201,7 @@ const styles = stylex.create({
     color: color.muted,
     display: 'block',
     fontFamily: font.mono,
-    fontSize: text.xs,
+    fontSize: FIT.xs,
     fontVariantNumeric: 'tabular-nums',
     fontWeight: 600,
     letterSpacing: META_TRACKING,

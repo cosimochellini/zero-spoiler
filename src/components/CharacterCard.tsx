@@ -13,6 +13,7 @@ import {
   color,
   dur,
   ease,
+  FIT,
   font,
   leading,
   radius,
@@ -226,7 +227,7 @@ const styles = stylex.create({
     },
     display: 'block',
     fontFamily: font.display,
-    fontSize: text.lg,
+    fontSize: FIT.lg,
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,
@@ -239,7 +240,7 @@ const styles = stylex.create({
   role: {
     color: color.muted,
     display: 'block',
-    fontSize: text.base,
+    fontSize: FIT.base,
     lineHeight: leading.body,
   },
   episode: {
