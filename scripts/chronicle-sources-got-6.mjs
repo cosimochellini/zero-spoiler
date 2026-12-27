@@ -1414,7 +1414,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     // The Riverlands and the Iron Islands (#1979).
     '52:227': {
       source: EPISODE_52,
-      note: 'Show: the Iron Islands synopsis (GOT602) and the Game of Thrones Wiki’s Yara Greyjoy page: the letter on Deepwood Motte retaken and its ironborn killed, the castles taken only while the northmen fought in the south, the two older brothers lost in the earlier rebellion, the men wasted on Theon, the threat of another heir, Balon thrown from the bridge, the funeral, the vow to feed the killer to the sharks alive, the claim, the priest (Aeron, named only at 55) on the kingsmoot. The episode page lists The Prophet (227) for the kingsmoot the priest announces, The Drowned Man (245) for Yara’s case against the war and The Wayward Bride (298) for Deepwood Motte retaken; The Prophet (227) orders it, with Yara’s show role of 52 / 227 and the group’s show cards of 52 (#2436).',
+      note: 'Show: the Iron Islands synopsis (GOT602) and the Game of Thrones Wiki’s Yara Greyjoy page: the letter on Deepwood Motte retaken and its ironborn killed, the two older brothers lost in the earlier rebellion, the men wasted on Theon, the threat of another heir, Balon thrown from the bridge, the funeral, the vow on her father’s throne to feed the killer to the sharks alive, the priest (Aeron, named only at 55) telling her the throne is not hers yet and the kingsmoot chooses, Balon’s wish that she rule, the law that is not his to make. The episode page lists The Prophet (227) for the kingsmoot the priest announces, The Drowned Man (245) for Yara’s case against the war and The Wayward Bride (298) for Deepwood Motte retaken; The Prophet (227) orders it, with Yara’s show role of 52 / 227 and the group’s show cards of 52 (#2436).',
     },
     '54:episode': {
       source: EPISODE_54,
@@ -1505,7 +1505,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     // The Riverlands and the Iron Islands (#1979).
     '58:344': {
       source: EPISODE_58,
-      note: 'Show: the Riverlands synopsis (GOT608) and the Game of Thrones Wiki’s Brienne of Tarth page: Sansa’s letter for Brynden, Riverrun besieged, the Lannister riders, Jaime in the tent, safe passage if the castle yields by nightfall, Oathkeeper offered back and hers to keep, her oath to fight him if she fails, Brynden’s refusal, word sent to Sansa through Podrick, Edmure yielding, the boat, the waves. The episode page lists Jaime VI (264) for the terms put to Edmure, Jaime VII (270) for the surrender and Jaime I of A Dance with Dragons (320) for Brienne and Jaime together. Brienne’s show role of 58 / 344 (leaving Riverrun without the Tullys) orders it.',
+      note: 'Show: the Riverlands synopsis (GOT608) and the Game of Thrones Wiki’s Brienne of Tarth page: Sansa’s letter for Brynden, Riverrun besieged, the Lannister riders, Jaime in the tent, safe passage if the castle yields by nightfall, Oathkeeper offered back and hers to keep, her oath to fight him if she fails, Brynden’s refusal, word sent to Sansa through Podrick, Edmure yielding, the boat, her plea that Brynden come with them, his staying behind, the waves. The episode page lists Jaime VI (264) for the terms put to Edmure, Jaime VII (270) for the surrender and Jaime I of A Dance with Dragons (320) for Brienne and Jaime together. Brienne’s show role of 58 / 344 (leaving Riverrun without the Tullys) orders it.',
     },
     '58:320': {
       source: RIVER6_320,
@@ -1524,7 +1524,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     // The Riverlands and the Iron Islands (#1979).
     '58:344': {
       source: EPISODE_58,
-      note: 'Show: the Riverlands synopsis (GOT608) and the Game of Thrones Wiki’s Podrick Payne page: with Brienne and Sansa’s letter, the headlock from behind, Bronn surprised he is alive and still a squire, the teasing, the test, the slap and the correction, the dirty-fighting lesson, into the castle with Brienne, word to Sansa, the boat. The episode page lists Jaime VI (264) for the terms put to Edmure, Jaime VII (270) for the surrender and Jaime I of A Dance with Dragons (320) for Brienne and Jaime together. Brienne’s show role of 58 / 344 orders it, as for her own story.',
+      note: 'Show: the Riverlands synopsis (GOT608) and the Game of Thrones Wiki’s Podrick Payne page: with Brienne and Sansa’s letter, the headlock from behind, Bronn surprised he is alive and still a squire, the teasing, Podrick saying that Brienne has been teaching him to fight, the test, the slap and the correction, the dirty-fighting lesson, into the castle with Brienne, word to Sansa, the boat. The episode page lists Jaime VI (264) for the terms put to Edmure, Jaime VII (270) for the surrender and Jaime I of A Dance with Dragons (320) for Brienne and Jaime together. Brienne’s show role of 58 / 344 orders it, as for her own story.',
     },
   },
   'wolkan': {
@@ -1676,13 +1676,13 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '58:episode': {
       source: EPISODE_58,
-      note: 'Show: the Riverlands synopsis (GOT608) and the Brynden Tully page: Brienne and Podrick with Sansa’s letter, his sympathy and refusal, Edmure sent by Jaime at the gates, Brynden’s order to keep him out, the men obeying Edmure, the surrender and the order to put him in chains, the boat at one of the castle’s exits, Brienne to serve Sansa better than he has, his stand, his death reported. The episode page lists Jaime VI (264) for the terms put to Edmure, Jaime VII (270) for the surrender and Jaime I of A Dance with Dragons (320) for Brienne and Jaime together. Brynden’s show role and status of 58 / 264 order it.',
+      note: 'Show: the Riverlands synopsis (GOT608) and the Brynden Tully page: Brienne and Podrick with Sansa’s letter, his sympathy and refusal, Edmure sent by Jaime at the gates demanding entry as Lord of Riverrun, Brynden’s order to keep him out, the men obeying Edmure, the surrender and the order to put him in chains, the boat at one of the castle’s exits, Brienne to serve Sansa better than he has, his stand, his death reported. The episode page lists Jaime VI (264) for the terms put to Edmure, Jaime VII (270) for the surrender and Jaime I of A Dance with Dragons (320) for Brienne and Jaime together. Brynden’s show role and status of 58 / 264 order it.',
     },
   },
   'bronn': {
     '57:259': {
       source: EPISODE_57,
-      note: 'Show: the Riverlands synopsis (GOT607) and the Game of Thrones Wiki’s Bronn page: riding with Jaime and the Lannister army to Riverrun, disgust at the Freys’ failure to carry out their threat on Edmure, Jaime taking command, the suggestion that Bronn teach the Freys, the castle, lands and wife promised for Dorne and not yet given, all three if he helps, the trenches and trebuchets on Jaime’s authority, his doubt about the parley, Brynden’s refusal. The episode page lists Jaime V of A Feast for Crows (259) for Jaime’s arrival at the noose and Jaime VI (264) for the parley; Jaime V (259) orders it, with the show roles and cards of 57 / 259 (#1990, #2436).',
+      note: 'Show: the Riverlands synopsis (GOT607) and the Game of Thrones Wiki’s Bronn page: riding with Jaime and the Lannister army to Riverrun, disgust at the Freys’ failure to carry out their threat on Edmure, Jaime taking command, the suggestion that Bronn teach the Freys, the castle, lands and wife promised for Dorne and not yet given, Jaime starting to promise all three if he helps, the trenches and trebuchets on Jaime’s authority, his doubt about the parley, Brynden’s refusal. The episode page lists Jaime V of A Feast for Crows (259) for Jaime’s arrival at the noose and Jaime VI (264) for the parley; Jaime V (259) orders it, with the show roles and cards of 57 / 259 (#1990, #2436).',
     },
     '58:270': {
       source: EPISODE_58,
