@@ -1748,7 +1748,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '55:344': {
       source: EPISODE_55,
-      note: 'Show: the Vaes Dothrak synopsis (GOT605): banished twice, returned twice, twice saving her life, the confession of love, the spreading greyscale, leaving for good, the tearful command to find a cure and return when she conquers Westeros, Daario and the horde led back toward Meereen. No chapter of A Dance with Dragons is listed for it, so 344 orders it, as Jorah’s show role of 55 is.',
+      note: 'Show: the Vaes Dothrak synopsis (GOT605): banished twice, returned twice, twice saving her life, the spreading greyscale, leaving for good, then the confession of love, the tearful command to find a cure and return when she conquers Westeros, Daario and the horde led back toward Meereen. No chapter of A Dance with Dragons is listed for it, so 344 orders it, as Jorah’s show role of 55 is.',
     },
     '56:episode': {
       source: EPISODE_56,
@@ -1772,7 +1772,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '52:283': {
       source: ME6_283,
-      note: 'Books: Daenerys II (site 283), cached synopsis: the nine Unsullied killed, Mossador one of Missandei’s brothers, the Unsullied restricted to the walls, the blood tax for a mixed watch of freedmen and shavepates, Quaithe’s voice on the terrace (the glass candles, trust none of them, beware the perfumed seneschal), Hizdahr’s seventh plea with former pit fighters, her promise to consider, Rhaegal and Viserion chained in a pit, Drogon last seen flying north. Skahaz, named here only in narration, opens at 295 and is left out. No season-6 episode lists Daenerys II, so the step rule 51 + ⌊10 × (283 − 272) ÷ 73⌋ = 52 orders it.',
+      note: 'Books: Daenerys II (site 283), cached synopsis: the nine killed, Unsullied among them and three freedmen, Mossador one of Missandei’s brothers, the Unsullied restricted to the walls, the blood tax for a mixed watch of freedmen and shavepates, Quaithe’s voice on the terrace (the glass candles, trust none of them, beware the perfumed seneschal), Hizdahr’s seventh plea with former pit fighters, her promise to consider, Rhaegal and Viserion chained in a pit, Drogon last seen flying north. Skahaz, named here only in narration, opens at 295 and is left out. No season-6 episode lists Daenerys II, so the step rule 51 + ⌊10 × (283 − 272) ÷ 73⌋ = 52 orders it.',
     },
     '52:288': {
       source: ME6_288,
@@ -1788,7 +1788,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '54:308': {
       source: ME6_308,
-      note: 'Books: Daenerys VI (site 308), cached synopsis: the Astapori camp and the bloody flux, Aggo sent for Grey Worm and fifty Unsullied to wash, feed and burn, the dinner with Hizdahr, Yunkai’s peace for a fee and the freedom to resume slaving, Barristan’s news of the Yunkai’i on the march and Daario’s return, the Second Sons gone over to Yunkai, the gates closed with the Astapori outside, Daario bedded. Book of the Stranger (54) lists Daenerys VI for the Yunkai terms and orders it.',
+      note: 'Books: Daenerys VI (site 308), cached synopsis: the Astapori camp and the bloody flux, Aggo sent for Grey Worm and fifty Unsullied to wash, feed and burn, Hizdahr’s word as she waits to dine with him, Yunkai’s peace for a fee and the freedom to resume slaving, Barristan’s news of the Yunkai’i on the march and Daario’s return, the Second Sons gone over to Yunkai, the gates closed with the Astapori outside, Daario bedded. Book of the Stranger (54) lists Daenerys VI for the Yunkai terms and orders it.',
     },
     '56:315': {
       source: ME6_315,
@@ -1814,35 +1814,35 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '54:344': {
       source: EPISODE_54,
-      note: 'Show: the Vaes Dothrak synopsis (GOT604) and the Game of Thrones Wiki’s Moro page: the Khalar Vezhven, the argument over the two dead riders, Aggo of his khalasar (the show’s rider, not the books’ Aggo) and the man stupid enough to be killed, Daenerys brought in, Moro for the dosh khaleen, another khal wanting her as khaleesi, another for ten thousand horses, the laughter, the decree, the braziers, the barred door, Moro engulfed by the flames. No chapter of A Dance with Dragons is listed for it, so 344 orders it, as his deceased status of 54 is.',
+      note: 'Show: the Vaes Dothrak synopsis (GOT604) and the Game of Thrones Wiki’s Moro page: the Khalar Vezhven, the argument over the two dead riders, Aggo of his khalasar (the show’s rider, not the books’ Aggo) and the man stupid enough to be killed, Daenerys brought in, Moro for the dosh khaleen, another khal wanting her as khaleesi, another for ten thousand horses, the laughter, the decree, the braziers, the barred door, Moro burning to death with the other khals. No chapter of A Dance with Dragons is listed for it, so 344 orders it, as his deceased status of 54 is.',
     },
   },
   'jorah-mormont': {
     '51:344': {
       source: EPISODE_51,
-      note: 'Show: the Dothraki Sea synopsis (GOT601): the search with Daario, the ram charred by Drogon’s fire, the right track, the hoof prints, Jorah realising that Dothraki have been there, the ring Daenerys dropped. No chapter of A Dance with Dragons is listed for it, so 344 orders it.',
+      note: 'Show: the Dothraki Sea synopsis (GOT601): the search with Daario, Daario getting Jorah to admit that he loves Daenerys, the ram charred by Drogon’s fire, the right track, the hoof prints, Jorah realising that Dothraki have been there, the ring Daenerys dropped, the greyscale on his arm checked while Daario is not looking. No chapter of A Dance with Dragons is listed for it, so 344 orders it.',
     },
     '54:344': {
       source: EPISODE_54,
-      note: 'Show: the Vaes Dothrak synopsis (GOT604): the weapons discarded, drawing a blade as sacrilege, the wine merchant, two of Moro’s riders, the knight nearly undone, Daario’s smuggled stiletto, meeting Daenerys and her own plan, the burning temple, Daenerys untouched, the crowd bowing, Jorah and Daario moving to the front and bowing. No chapter of A Dance with Dragons is listed for it, so 344 orders it, as his show role of 54 is.',
+      note: 'Show: the Vaes Dothrak synopsis (GOT604): the weapons discarded, drawing a blade as sacrilege, the wine merchant, two Dothraki riders (not Moro’s: Iggo served another khal), the knight nearly undone, Daario’s smuggled stiletto, meeting Daenerys and her own plan, the guards of the khals’ temple killed and its door barred, the burning temple, Daenerys untouched, the crowd bowing, Jorah and Daario moving to the front and bowing. No chapter of A Dance with Dragons is listed for it, so 344 orders it, as his show role of 54 is.',
     },
     '55:344': {
       source: EPISODE_55,
-      note: 'Show: the Vaes Dothrak synopsis (GOT605): the two banishments and returns, the confession of love, the greyscale, his plan to take his own life well before it envelops him, the command to find a cure and return when she conquers Westeros, Daenerys and Daario leading the horde back to Meereen. No chapter of A Dance with Dragons is listed for it, so 344 orders it, as his show role of 55 is.',
+      note: 'Show: the Vaes Dothrak synopsis (GOT605): the two banishments and returns, the greyscale, his plan to take his own life well before it envelops him, then the confession of love, the command to find a cure and return when she conquers Westeros, Daenerys and Daario leading the horde back to Meereen. No chapter of A Dance with Dragons is listed for it, so 344 orders it, as his show role of 55 is.',
     },
   },
   'daario-naharis': {
     '51:344': {
       source: EPISODE_51,
-      note: 'Show: the Dothraki Sea synopsis (GOT601): Daario and Jorah looking for Daenerys, the ram charred by Drogon’s fire, the right track, the hoof prints, Jorah realising that Dothraki have been there and finding the ring. No chapter of A Dance with Dragons is listed for it, so 344 orders it.',
+      note: 'Show: the Dothraki Sea synopsis (GOT601): Daario and Jorah looking for Daenerys, Daario getting Jorah to admit that he loves her, the ram charred by Drogon’s fire, the right track, the hoof prints, Jorah realising that Dothraki have been there and finding the ring. No chapter of A Dance with Dragons is listed for it, so 344 orders it.',
     },
     '54:344': {
       source: EPISODE_54,
-      note: 'Show: the Vaes Dothrak synopsis (GOT604): the discarded weapons, the smuggled stiletto, Daario taking care of one rider and saving Jorah from the other, the rock to disguise the blade, the escape cancelled and Daenerys’s plan, the bow, the unflappable Daario awestruck. No chapter of A Dance with Dragons is listed for it, so 344 orders it, as his show role of 54 is.',
+      note: 'Show: the Vaes Dothrak synopsis (GOT604): the discarded weapons, the smuggled stiletto, Daario seeing Jorah’s greyscale before they go in, Daario taking care of one of two Dothraki riders and saving Jorah from the other, the rock to disguise the blade, the escape cancelled and Daenerys’s plan, the temple’s guards killed and its door barred, the bow, the unflappable Daario awestruck. No chapter of A Dance with Dragons is listed for it, so 344 orders it, as his show role of 54 is.',
     },
     '56:343': {
       source: EPISODE_56,
-      note: 'Show: the Dothraki Sea synopsis (GOT606): the ride with Daenerys, a week to Meereen and at least 1,000 ships, the halt, Daario announcing that he will look for her, the dragon’s shadow, Drogon landing with Daenerys on his back. The episode page lists Daenerys X (343), which orders it.',
+      note: 'Show: the Dothraki Sea synopsis (GOT606): the ride with Daenerys, a week to Meereen and at least 1,000 ships, Daario telling her that she is not a ruler but a conqueror, the halt, Daario about to go after her, the dragon’s shadow, Drogon landing with Daenerys on his back. The episode page lists Daenerys X (343), which orders it.',
     },
     '59:344': {
       source: EPISODE_59,
@@ -1928,6 +1928,10 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
       source: ME6_340,
       note: 'Books: The Dragontamer (site 340), cached synopsis: the fight into the pit, Rhaegal’s broken chains since he was last seen there, Viserion’s cave in the ceiling, Viserion drawn first to Pretty Meris as he looks for Daenerys, then trying to leave, the whip, Rhaegal’s fire. Home (52) lists The Dragontamer and orders it.',
     },
+    '60:342': {
+      source: ME6_342,
+      note: 'Books: The Queen’s Hand (site 342), cached synopsis: the rain and the fires of Viserion’s and Rhaegal’s rampage, the pits filled with livestock where the dragons feed, Yunkai’s demand that both dragons die before the hostages are freed. No One (58) lists The Queen’s Hand for the council, a scene this story does not tell; the step rule 51 + ⌊10 × (342 − 272) ÷ 73⌋ = 60 orders it.',
+    },
   },
   'viserion': {
     '52:277': {
@@ -1953,6 +1957,10 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     '52:340': {
       source: ME6_340,
       note: 'Books: The Dragontamer (site 340), cached synopsis, as for Rhaegal. Home (52) lists The Dragontamer and orders it.',
+    },
+    '60:342': {
+      source: ME6_342,
+      note: 'Books: The Queen’s Hand (site 342), cached synopsis: the rain and the fires of Viserion’s and Rhaegal’s rampage, the pits filled with livestock where the dragons feed, Yunkai’s demand that both dragons die before the hostages are freed. No One (58) lists The Queen’s Hand for the council, a scene this story does not tell; the step rule 51 + ⌊10 × (342 − 272) ÷ 73⌋ = 60 orders it.',
     },
   },
   'missandei': {
@@ -1982,7 +1990,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '52:283': {
       source: ME6_283,
-      note: 'Books: Daenerys II (site 283), cached synopsis: the nine Unsullied killed, Mossador one of Missandei’s brothers, the offer to return to Naath, Missandei feeling safer with Daenerys. No season-6 episode lists Daenerys II, so the step rule orders it at 52.',
+      note: 'Books: Daenerys II (site 283), cached synopsis: the nine killed, Unsullied among them and three freedmen, Mossador one of Missandei’s brothers, the offer to return to Naath, Missandei feeling safer with Daenerys. No season-6 episode lists Daenerys II, so the step rule orders it at 52.',
     },
     '54:chapter': {
       source: ME6_322,
@@ -2120,7 +2128,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '54:308': {
       source: ME6_308,
-      note: 'Books: Daenerys VI (site 308), cached synopsis: the inspection by the man’s house before the wedding, her refusal then consent, the pits refused as a wedding gift, the dinner with Hizdahr and Yunkai’s peace for a fee and the freedom to resume slaving, Barristan’s news, her leaving the dinner. Book of the Stranger (54) lists Daenerys VI and orders it.',
+      note: 'Books: Daenerys VI (site 308), cached synopsis: the inspection by the man’s house before the wedding, her refusal then consent, the pits refused as a wedding gift, Hizdahr’s word before dinner of Yunkai’s peace for a fee and the freedom to resume slaving, Barristan’s news, her leaving before the dinner. Book of the Stranger (54) lists Daenerys VI and orders it.',
     },
     '56:315': {
       source: ME6_315,
@@ -2184,11 +2192,11 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '59:331': {
       source: ME6_331,
-      note: 'Books: Chapter 59 (site 331), cached synopsis: the Dornishmen at court, Barristan’s companionship with Prince Lewyn Martell, his Kingsguard colleague (Lewyn is left unlinked, and his kinship to Quentyn unstated), the suspicion about the locusts and a Dornish marriage, the counsel to return to Dorne, the king’s notice, the coin for the trip, the poisoning revealed, Quentyn’s shocked reaction. The step rule orders it at 59.',
+      note: 'Books: Chapter 59 (site 331), cached synopsis: Barristan seeing the Dornishmen at court, his companionship with Prince Lewyn Martell, his Kingsguard colleague (Lewyn is left unlinked, and his kinship to Quentyn unstated), the suspicion about the locusts and a Dornish marriage, then the envoys and Groleo’s head, the counsel to return to Dorne, the king’s notice, the coin for the trip, the poisoning revealed, Quentyn’s shocked reaction. The step rule orders it at 59.',
     },
     '59:332': {
       source: ME6_332,
-      note: 'Books: The Spurned Suitor (site 332), cached synopsis: Gerris urging them to heed Barristan, Quentyn’s fear of returning empty-handed, the friends staying, the dragons as the reason they came, his Targaryen blood, the three Windblown and Denzo D’han arranging the meeting, the door with a purple lotus, the cellar, double Yunkai’s pay once in Dorne, the Prince unmoved, the plan to steal one of the two dragons, Pentos as the price. The step rule 51 + ⌊10 × (332 − 272) ÷ 73⌋ = 59 orders it.',
+      note: 'Books: The Spurned Suitor (site 332), cached synopsis: Gerris, who has paid three Windblown to arrange the meeting with the Tattered Prince, urging Quentyn to heed Barristan, Quentyn’s fear of returning empty-handed, his friends free to go and staying, the door with a purple lotus, on the way the dragons as the reason they came and his Targaryen blood, the cellar, double Yunkai’s pay once in Dorne, the Prince unmoved, the plan to steal one of the two dragons, Pentos as the price. The step rule 51 + ⌊10 × (332 − 272) ÷ 73⌋ = 59 orders it.',
     },
     '52:340': {
       source: ME6_340,
@@ -2196,7 +2204,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '58:342': {
       source: ME6_342,
-      note: 'Books: The Queen’s Hand (site 342), cached synopsis: three days to die, the queen’s bed, Missandei the only help, the plan to send him back to Dorne, the council’s contempt for the prince’s actions, his imprisoned companions and the call for their execution, the ship and the bones in exchange for the message to the Tattered Prince. No One (58) lists The Queen’s Hand and orders it, as his deceased status of 342 is.',
+      note: 'Books: The Queen’s Hand (site 342), cached synopsis: three days to die after Rhaegal’s fire (The Dragontamer, 340), the queen’s bed, Missandei the only help, the plan to send him back to Dorne, the council’s contempt for the prince’s actions, his imprisoned companions and the call for their execution, the ship and the bones in exchange for the message to the Tattered Prince. No One (58) lists The Queen’s Hand and orders it, as his deceased status of 342 is.',
     },
   },
   'tattered-prince': {
@@ -2220,7 +2228,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '59:335': {
       source: ME6_335,
-      note: 'Books: Chapter 63 of A Dance with Dragons (site 335), cached synopsis: the burned arm stronger than ever, the crew’s unease, the red god’s help, the captured ships and the prophecies, the seven Lysene bed slaves burned for the Drowned God and R’hllor, the favourable wind, sixty ships, the glyphs on Euron’s horn, no mortal man can blow it and live, the dragons come to the horn’s master, claimed with blood. The horn’s name and the two-gods quote are left out. No season-6 episode lists the chapter, so the step rule 51 + ⌊10 × (335 − 272) ÷ 73⌋ = 59 orders it.',
+      note: 'Books: Chapter 63 of A Dance with Dragons (site 335), cached synopsis: the burned arm stronger than ever, the crew’s unease, the red god’s help, the captured ships and the prophecies, the seven Lysene bed slaves burned for the Drowned God and R’hllor, the favourable wind, sixty ships, the glyphs on Euron’s horn, no mortal man can blow it and live. The horn’s name, what it does to dragons and the two-gods quote are left out, as only quotations give them. No season-6 episode lists the chapter, so the step rule 51 + ⌊10 × (335 − 272) ÷ 73⌋ = 59 orders it.',
     },
   },
 }

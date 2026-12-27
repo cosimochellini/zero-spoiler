@@ -240,8 +240,8 @@ export const season3Chronicles = {
       [52, 283],
       { it: 'Più al sicuro con la regina', en: 'Safer with the queen' },
       {
-        it: 'I Figli dell’Arpia uccidono nove Immacolati per le strade di Meereen, e uno di loro è un fratello di Missandei. Quella notte [[daenerys-targaryen|Daenerys]] offre a Missandei la possibilità di tornare a casa, a Naath, ma Missandei risponde che si sente più al sicuro con la regina, e resta.',
-        en: 'The Sons of the Harpy kill nine Unsullied in the streets of Meereen, and one of them is a brother of Missandei’s. That night [[daenerys-targaryen|Daenerys]] offers Missandei the chance to go home to Naath, but Missandei answers that she feels safer with the queen, and stays.',
+        it: 'I Figli dell’Arpia uccidono nove persone, tra cui degli Immacolati, per le strade di Meereen, e uno dei morti è un fratello di Missandei. Quella notte [[daenerys-targaryen|Daenerys]] offre a Missandei la possibilità di tornare a casa, a Naath, ma Missandei risponde che si sente più al sicuro con la regina, e resta.',
+        en: 'The Sons of the Harpy kill nine people, Unsullied among them, in the streets of Meereen, and one of the dead is a brother of Missandei’s. That night [[daenerys-targaryen|Daenerys]] offers Missandei the chance to go home to Naath, but Missandei answers that she feels safer with the queen, and stays.',
       },
     ),
     inBooks(
@@ -425,8 +425,8 @@ export const season3Chronicles = {
       [59, 344],
       { it: 'Due gole', en: 'Two throats' },
       {
-        it: 'Verme Grigio è al fianco di [[daenerys-targaryen|Daenerys]] quando tre padroni chiedono gli Immacolati, [[missandei|Missandei]] e i draghi. Dopo che i draghi hanno bruciato la loro flotta, i soldati dei padroni li abbandonano su invito di Verme Grigio. [[tyrion-lannister|Tyrion]] dice che uno dei tre deve morire. Gli altri due indicano quello di nascita più umile, che si inginocchia e implora Verme Grigio di risparmiarlo; Verme Grigio invece taglia la gola agli altri due, tra cui [[grazdan-mo-eraz|Razdal mo Eraz]], con un solo colpo di pugnale.',
-        en: 'Grey Worm stands with [[daenerys-targaryen|Daenerys]] when three masters demand the Unsullied, [[missandei|Missandei]] and the dragons. After the dragons burn their fleet, the masters’ soldiers abandon them at Grey Worm’s invitation. [[tyrion-lannister|Tyrion]] says that one of the three must die. The other two offer up the lowest-born of them, who kneels and begs Grey Worm for his life; Grey Worm instead cuts the throats of the other two, [[grazdan-mo-eraz|Razdal mo Eraz]] among them, with one stroke of his dagger.',
+        it: 'Verme Grigio è al fianco di [[daenerys-targaryen|Daenerys]] quando tre padroni chiedono gli Immacolati, [[missandei|Missandei]] e i draghi. Dopo che i draghi hanno bruciato alcune delle loro navi, i soldati dei padroni li abbandonano su invito di Verme Grigio. [[tyrion-lannister|Tyrion]] dice che uno dei tre deve morire. Gli altri due indicano quello di nascita più umile, che si inginocchia e implora Verme Grigio di risparmiarlo; Verme Grigio invece taglia la gola agli altri due, tra cui [[grazdan-mo-eraz|Razdal mo Eraz]], con un solo colpo di pugnale.',
+        en: 'Grey Worm stands with [[daenerys-targaryen|Daenerys]] when three masters demand the Unsullied, [[missandei|Missandei]] and the dragons. After the dragons burn some of their ships, the masters’ soldiers abandon them at Grey Worm’s invitation. [[tyrion-lannister|Tyrion]] says that one of the three must die. The other two offer up the lowest-born of them, who kneels and begs Grey Worm for his life; Grey Worm instead cuts the throats of the other two, [[grazdan-mo-eraz|Razdal mo Eraz]] among them, with one stroke of his dagger.',
       },
     ),
     inBooks(
@@ -653,24 +653,24 @@ export const season3Chronicles = {
       [51, 344],
       { it: 'Impronte di zoccoli', en: 'Hoof prints' },
       {
-        it: 'Daario e [[jorah-mormont|Jorah]] cercano [[daenerys-targaryen|Daenerys]] nel Mare Dothraki. Trovano i resti di un montone carbonizzato dal fuoco di [[drogon|Drogon]], e così sanno di essere sulla pista giusta. Lì vicino il terreno è segnato da molte impronte di zoccoli, e Jorah capisce che di lì sono passati dei dothraki. Poi Jorah trova l’anello che Daenerys ha lasciato cadere a terra.',
-        en: 'Daario and [[jorah-mormont|Jorah]] search the Dothraki Sea for [[daenerys-targaryen|Daenerys]]. They find the remains of a ram charred by [[drogon|Drogon]]’s fire, so they know that they are on the right track. Numerous hoof prints mark the ground nearby, and Jorah realises that Dothraki have passed that way. Jorah then finds the ring that Daenerys dropped on the ground.',
+        it: 'Daario e [[jorah-mormont|Jorah]] cercano [[daenerys-targaryen|Daenerys]] nel Mare Dothraki. Lungo la strada Daario fa ammettere a Jorah di amare Daenerys. Trovano i resti di un montone carbonizzato dal fuoco di [[drogon|Drogon]], e così sanno di essere sulla pista giusta. Lì vicino il terreno è segnato da molte impronte di zoccoli, e Jorah capisce che di lì sono passati dei dothraki. Poi Jorah trova l’anello che Daenerys ha lasciato cadere a terra.',
+        en: 'Daario and [[jorah-mormont|Jorah]] search the Dothraki Sea for [[daenerys-targaryen|Daenerys]]. On the way Daario gets Jorah to admit that he loves Daenerys. They find the remains of a ram charred by [[drogon|Drogon]]’s fire, so they know that they are on the right track. Numerous hoof prints mark the ground nearby, and Jorah realises that Dothraki have passed that way. Jorah then finds the ring that Daenerys dropped on the ground.',
       },
     ),
     onScreen(
       [54, 344],
       { it: 'Lo stiletto', en: 'The stiletto' },
       {
-        it: 'Daario e [[jorah-mormont|Jorah]] lasciano le armi fuori da Vaes Dothrak, ma Daario ha portato con sé di nascosto uno stiletto. Quando due cavalieri di Moro non credono alla storia di Jorah, Daario si occupa di uno, poi salva Jorah dall’altro con lo stiletto, e spacca la testa dell’uomo con una pietra per nascondere la ferita della lama. I due trovano [[daenerys-targaryen|Daenerys]], che annulla la loro fuga e dice di avere un piano. Quando Daenerys esce illesa dal tempio dei khal in fiamme, Daario si inchina con la folla, sbalordito.',
-        en: 'Daario and [[jorah-mormont|Jorah]] discard their weapons outside Vaes Dothrak, but Daario has smuggled in a stiletto. When two of Moro’s riders see through Jorah’s story, Daario deals with one, then saves Jorah from the other with the stiletto, and smashes the man’s skull with a rock to hide the blade. They find [[daenerys-targaryen|Daenerys]], who cancels their escape and tells them she has a plan. When she walks unharmed out of the burning temple of the khals, Daario bows with the crowd, awestruck.',
+        it: 'Daario e [[jorah-mormont|Jorah]] lasciano le armi fuori da Vaes Dothrak, ma Daario ha portato con sé di nascosto uno stiletto. Prima di entrare, Daario vede il morbo grigio di Jorah. Quando due cavalieri dothraki non credono alla storia di Jorah, Daario si occupa di uno, poi salva Jorah dall’altro con lo stiletto, e spacca la testa dell’uomo con una pietra per nascondere la ferita della lama. I due trovano [[daenerys-targaryen|Daenerys]], che annulla la loro fuga e dice di avere un piano. Daario e Jorah uccidono le guardie del tempio e ne sbarrano la porta. Quando Daenerys esce illesa dal tempio dei khal in fiamme, Daario si inchina con la folla, sbalordito.',
+        en: 'Daario and [[jorah-mormont|Jorah]] discard their weapons outside Vaes Dothrak, but Daario has smuggled in a stiletto. Before they go in, Daario sees Jorah’s greyscale. When two Dothraki riders see through Jorah’s story, Daario deals with one, then saves Jorah from the other with the stiletto, and smashes the man’s skull with a rock to hide the blade. They find [[daenerys-targaryen|Daenerys]], who cancels their escape and tells them she has a plan. Daario and Jorah kill the temple’s guards and bar its door. When she walks unharmed out of the burning temple of the khals, Daario bows with the crowd, awestruck.',
       },
     ),
     onScreen(
       [56, 343],
       { it: 'Mille navi', en: 'A thousand ships' },
       {
-        it: '[[daenerys-targaryen|Daenerys]] cavalca con Daario alla testa del suo nuovo khalasar e chiede quanto ci vorrà per arrivare a Meereen e quante navi servano per portare il suo esercito oltre il Mare Stretto. Una settimana, risponde Daario, e almeno mille navi. Daenerys ferma il khalasar e va avanti da sola. Quando Daario sta per andarla a cercare, sopra di loro passa l’ombra di un drago, e [[drogon|Drogon]] atterra davanti ai dothraki con Daenerys in groppa.',
-        en: '[[daenerys-targaryen|Daenerys]] rides with Daario at the head of her new khalasar and asks how long it will take to reach Meereen and how many ships would carry her army across the Narrow Sea. A week, Daario answers, and at least a thousand ships. Daenerys halts the khalasar and rides ahead alone. When Daario sets out to look for her, a dragon’s shadow passes overhead, and [[drogon|Drogon]] lands before the Dothraki with Daenerys on his back.',
+        it: '[[daenerys-targaryen|Daenerys]] cavalca con Daario alla testa del suo nuovo khalasar e chiede quanto ci vorrà per arrivare a Meereen e quante navi servano per portare il suo esercito oltre il Mare Stretto. Una settimana, risponde Daario, e almeno mille navi. Daario le dice che non è una sovrana, ma una conquistatrice. Daenerys ferma il khalasar e va avanti da sola. Quando Daario sta per andarla a cercare, sopra di loro passa l’ombra di un drago, e [[drogon|Drogon]] atterra davanti ai dothraki con Daenerys in groppa.',
+        en: '[[daenerys-targaryen|Daenerys]] rides with Daario at the head of her new khalasar and asks how long it will take to reach Meereen and how many ships would carry her army across the Narrow Sea. A week, Daario answers, and at least a thousand ships. Daario tells her that she is not a ruler but a conqueror. Daenerys halts the khalasar and rides ahead alone. When Daario is about to go after her, a dragon’s shadow passes overhead, and [[drogon|Drogon]] lands before the Dothraki with Daenerys on his back.',
       },
     ),
     onScreen(

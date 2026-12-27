@@ -353,8 +353,8 @@ export const season2Chronicles = {
       [52, 283],
       { it: 'Incatenati nella fossa', en: 'Chained in the pit' },
       {
-        it: 'Dopo una giornata a corte, [[daenerys-targaryen|Daenerys]] chiede di vedere i suoi draghi. Da quando è stata uccisa una bambina, Rhaegal e [[viserion|Viserion]] sono incatenati in una fossa. [[drogon|Drogon]] non si è lasciato prendere, ed è stato visto l’ultima volta volare verso nord, verso il Mare Dothraki. Le ossa della bambina erano state portate davanti a Daenerys a corte.',
-        en: 'After a day at court, [[daenerys-targaryen|Daenerys]] asks to see her dragons. Since a little girl was killed, Rhaegal and [[viserion|Viserion]] have been chained in a pit. [[drogon|Drogon]] could not be taken, and was last seen flying north, toward the Dothraki Sea. The bones of the child were brought before Daenerys at court.',
+        it: 'Dopo una giornata a corte, [[daenerys-targaryen|Daenerys]] chiede di vedere i suoi draghi. Da quando è stata uccisa una bambina, le cui ossa sono state portate davanti a Daenerys a corte, Rhaegal e [[viserion|Viserion]] sono incatenati in una fossa. [[drogon|Drogon]] non si è lasciato prendere, ed è stato visto l’ultima volta volare verso nord, verso il Mare Dothraki.',
+        en: 'After a day at court, [[daenerys-targaryen|Daenerys]] asks to see her dragons. Since a little girl was killed, her bones brought before Daenerys at court, Rhaegal and [[viserion|Viserion]] have been chained in a pit. [[drogon|Drogon]] could not be taken, and was last seen flying north, toward the Dothraki Sea.',
       },
     ),
     inBooks(
@@ -369,8 +369,16 @@ export const season2Chronicles = {
       [52, 340],
       { it: 'La frusta', en: 'The whip' },
       {
-        it: '[[quentyn-martell|Quentyn Martell]] e i suoi compagni si aprono a forza la strada nella fossa dove sono tenuti Rhaegal e [[viserion|Viserion]]. Rhaegal ha spezzato le catene, e Viserion si è fatto una tana nel soffitto. Viserion è attirato prima da una donna della Compagnia del Vento, come se cercasse [[daenerys-targaryen|Daenerys]], poi cerca di uscire dalla fossa. Quentyn prova a dominare i draghi con una frusta, come ha visto fare a Daenerys con [[drogon|Drogon]]. Quando colpisce Viserion, Rhaegal gli sputa addosso il fuoco e lo incendia.',
-        en: '[[quentyn-martell|Quentyn Martell]] and his companions fight their way into the pit where Rhaegal and [[viserion|Viserion]] are kept. Rhaegal has broken his chains, and Viserion has made himself a lair in the ceiling. Viserion is drawn first to a woman of the Windblown, as he looks for [[daenerys-targaryen|Daenerys]], then tries to leave the pit. Quentyn tries to master the dragons with a whip, as he saw Daenerys master [[drogon|Drogon]]. When he strikes Viserion, Rhaegal breathes fire on him and sets him alight.',
+        it: '[[quentyn-martell|Quentyn Martell]] e i suoi compagni si aprono a forza la strada nella fossa dove sono tenuti Rhaegal e [[viserion|Viserion]]. Rhaegal ha spezzato le catene, e Viserion si è fatto una tana nel soffitto. Viserion è attirato prima da una donna della Compagnia del Vento, perché cerca [[daenerys-targaryen|Daenerys]], poi cerca di uscire dalla fossa. Quentyn prova a dominare i draghi con una frusta, come ha visto fare a Daenerys con [[drogon|Drogon]]. Quando Quentyn colpisce Viserion, Rhaegal sputa il fuoco su Quentyn e lo incendia.',
+        en: '[[quentyn-martell|Quentyn Martell]] and his companions fight their way into the pit where Rhaegal and [[viserion|Viserion]] are kept. Rhaegal has broken his chains, and Viserion has made himself a lair in the ceiling. Viserion is drawn first to a woman of the Windblown, as he looks for [[daenerys-targaryen|Daenerys]], then tries to leave the pit. Quentyn tries to master the dragons with a whip, as he saw Daenerys master [[drogon|Drogon]]. When Quentyn strikes Viserion, Rhaegal breathes fire on Quentyn and sets him alight.',
+      },
+    ),
+    inBooks(
+      [60, 342],
+      { it: 'Liberi in città', en: 'Loose in the city' },
+      {
+        it: 'Rhaegal e [[viserion|Viserion]] sono liberi per Meereen, e solo la pioggia impedisce che gli incendi della loro furia divorino la città. Le arene vengono riempite di bestiame, e i draghi si nutrono lì; quelli di Yunkai libereranno gli ostaggi solo se entrambi i draghi moriranno.',
+        en: 'Rhaegal and [[viserion|Viserion]] are loose in Meereen, and only the rain keeps the fires of their rampage from consuming the city. The pits are filled with livestock, and the dragons feed there; the Yunkai’i will free the hostages only if both dragons die.',
       },
     ),
   ],
@@ -441,8 +449,8 @@ export const season2Chronicles = {
       [52, 283],
       { it: 'Incatenati nella fossa', en: 'Chained in the pit' },
       {
-        it: 'Dopo una giornata a corte, [[daenerys-targaryen|Daenerys]] chiede di vedere i suoi draghi. Da quando è stata uccisa una bambina, [[rhaegal|Rhaegal]] e Viserion sono incatenati in una fossa. [[drogon|Drogon]] non si è lasciato prendere, ed è stato visto l’ultima volta volare verso nord, verso il Mare Dothraki. Le ossa della bambina erano state portate davanti a Daenerys a corte.',
-        en: 'After a day at court, [[daenerys-targaryen|Daenerys]] asks to see her dragons. Since a little girl was killed, [[rhaegal|Rhaegal]] and Viserion have been chained in a pit. [[drogon|Drogon]] could not be taken, and was last seen flying north, toward the Dothraki Sea. The bones of the child were brought before Daenerys at court.',
+        it: 'Dopo una giornata a corte, [[daenerys-targaryen|Daenerys]] chiede di vedere i suoi draghi. Da quando è stata uccisa una bambina, le cui ossa sono state portate davanti a Daenerys a corte, [[rhaegal|Rhaegal]] e Viserion sono incatenati in una fossa. [[drogon|Drogon]] non si è lasciato prendere, ed è stato visto l’ultima volta volare verso nord, verso il Mare Dothraki.',
+        en: 'After a day at court, [[daenerys-targaryen|Daenerys]] asks to see her dragons. Since a little girl was killed, her bones brought before Daenerys at court, [[rhaegal|Rhaegal]] and Viserion have been chained in a pit. [[drogon|Drogon]] could not be taken, and was last seen flying north, toward the Dothraki Sea.',
       },
     ),
     inBooks(
@@ -457,8 +465,16 @@ export const season2Chronicles = {
       [52, 340],
       { it: 'La frusta', en: 'The whip' },
       {
-        it: '[[quentyn-martell|Quentyn Martell]] e i suoi compagni si aprono a forza la strada nella fossa dove sono tenuti [[rhaegal|Rhaegal]] e Viserion. Rhaegal ha spezzato le catene, e Viserion si è fatto una tana nel soffitto. Viserion è attirato prima da una donna della Compagnia del Vento, come se cercasse [[daenerys-targaryen|Daenerys]], poi cerca di uscire dalla fossa. Quentyn prova a dominare i draghi con una frusta, come ha visto fare a Daenerys con [[drogon|Drogon]]. Quando colpisce Viserion, Rhaegal gli sputa addosso il fuoco e lo incendia.',
-        en: '[[quentyn-martell|Quentyn Martell]] and his companions fight their way into the pit where [[rhaegal|Rhaegal]] and Viserion are kept. Rhaegal has broken his chains, and Viserion has made himself a lair in the ceiling. Viserion is drawn first to a woman of the Windblown, as he looks for [[daenerys-targaryen|Daenerys]], then tries to leave the pit. Quentyn tries to master the dragons with a whip, as he saw Daenerys master [[drogon|Drogon]]. When he strikes Viserion, Rhaegal breathes fire on him and sets him alight.',
+        it: '[[quentyn-martell|Quentyn Martell]] e i suoi compagni si aprono a forza la strada nella fossa dove sono tenuti [[rhaegal|Rhaegal]] e Viserion. Rhaegal ha spezzato le catene, e Viserion si è fatto una tana nel soffitto. Viserion è attirato prima da una donna della Compagnia del Vento, perché cerca [[daenerys-targaryen|Daenerys]], poi cerca di uscire dalla fossa. Quentyn prova a dominare i draghi con una frusta, come ha visto fare a Daenerys con [[drogon|Drogon]]. Quando Quentyn colpisce Viserion, Rhaegal sputa il fuoco su Quentyn e lo incendia.',
+        en: '[[quentyn-martell|Quentyn Martell]] and his companions fight their way into the pit where [[rhaegal|Rhaegal]] and Viserion are kept. Rhaegal has broken his chains, and Viserion has made himself a lair in the ceiling. Viserion is drawn first to a woman of the Windblown, as he looks for [[daenerys-targaryen|Daenerys]], then tries to leave the pit. Quentyn tries to master the dragons with a whip, as he saw Daenerys master [[drogon|Drogon]]. When Quentyn strikes Viserion, Rhaegal breathes fire on Quentyn and sets him alight.',
+      },
+    ),
+    inBooks(
+      [60, 342],
+      { it: 'Liberi in città', en: 'Loose in the city' },
+      {
+        it: '[[rhaegal|Rhaegal]] e Viserion sono liberi per Meereen, e solo la pioggia impedisce che gli incendi della loro furia divorino la città. Le arene vengono riempite di bestiame, e i draghi si nutrono lì; quelli di Yunkai libereranno gli ostaggi solo se entrambi i draghi moriranno.',
+        en: '[[rhaegal|Rhaegal]] and Viserion are loose in Meereen, and only the rain keeps the fires of their rampage from consuming the city. The pits are filled with livestock, and the dragons feed there; the Yunkai’i will free the hostages only if both dragons die.',
       },
     ),
   ],
@@ -3233,7 +3249,7 @@ export const season2Chronicles = {
       [59, 344],
       { it: 'Un patto con la regina', en: 'A pact with the queen' },
       {
-        it: 'Yara e [[theon-greyjoy|Theon]] arrivano a Meereen e offrono a [[daenerys-targaryen|Daenerys]] cento navi, se lei li aiuterà contro il loro zio [[euron-greyjoy|Euron]] e sosterrà la pretesa di Yara sulle Isole di Ferro. Daenerys accetta, a patto che gli uomini di ferro smettano di razziare, saccheggiare e stuprare. Yara esita; Daenerys risponde che i loro padri hanno lasciato il mondo peggiore di come l’avevano trovato, e che insieme possono lasciarlo migliore. Yara accetta, e le due suggellano il patto.',
+        it: 'Yara e [[theon-greyjoy|Theon]] arrivano a Meereen e offrono a [[daenerys-targaryen|Daenerys]] cento navi, se lei li aiuterà contro il loro zio [[euron-greyjoy|Euron]] e sosterrà la pretesa di Yara sulle Isole di Ferro. Daenerys accetta, a patto che gli uomini di ferro smettano di razziare, depredare, saccheggiare e stuprare. Yara esita; Daenerys risponde che i loro padri hanno lasciato il mondo peggiore di come l’avevano trovato, e che insieme possono lasciarlo migliore. Yara accetta, e le due suggellano il patto.',
         en: 'Yara and [[theon-greyjoy|Theon]] reach Meereen and offer [[daenerys-targaryen|Daenerys]] a hundred ships, if she helps them deal with their uncle [[euron-greyjoy|Euron]] and backs Yara’s claim to the Iron Islands. Daenerys agrees, if the ironborn stop raiding, reaving, pillaging and raping. Yara balks; Daenerys answers that their fathers left the world worse than they found it, and that together they can leave it better. Yara agrees, and the two seal their pact.',
       },
     ),
@@ -3334,7 +3350,7 @@ export const season2Chronicles = {
       [57, 328],
       { it: 'Un sacerdote dal mare', en: 'A priest from the sea' },
       {
-        it: 'Victarion è all’ancora al largo dell’Isola dei Cedri, fuori dalla Baia degli Schiavisti. Re [[euron-greyjoy|Euron]] lo ha mandato con la Flotta di Ferro a portargli [[daenerys-targaryen|Daenerys]], ma Victarion intende prenderla in moglie lui stesso. La mano dello scudo, ferita nella presa delle Isole Scudo, va in suppurazione, e il suo maestro non riesce a guarirla. Viene a sapere che una grande flotta di Volantis naviga verso Meereen, mentre della sua si è ricongiunta solo la metà. Una delle sue navi porta a bordo [[moqorro|Moqorro]], un sacerdote rosso caduto in mare da un’altra nave, che dice che senza il suo aiuto Victarion morirà. Moqorro lo guarisce, e Victarion fa uccidere il maestro e fa rotta su Meereen.',
+        it: 'Victarion è all’ancora al largo dell’Isola dei Cedri, fuori dalla Baia degli Schiavisti. Re [[euron-greyjoy|Euron]] lo ha mandato con la Flotta di Ferro a portargli [[daenerys-targaryen|Daenerys]], ma Victarion intende prenderla in moglie lui stesso. La mano dello scudo, ferita nella presa delle Isole Scudo, suppura, e il suo maestro non riesce a guarirla. Viene a sapere che una grande flotta di Volantis naviga verso Meereen, mentre della sua si è ricongiunta solo la metà. Una delle sue navi porta a bordo [[moqorro|Moqorro]], un sacerdote rosso caduto in mare da un’altra nave, che dice che senza il suo aiuto Victarion morirà. Moqorro lo guarisce, e Victarion fa uccidere il maestro e fa rotta su Meereen.',
         en: 'Victarion has anchored off the Isle of Cedars, outside Slaver’s Bay. King [[euron-greyjoy|Euron]] sent him with the Iron Fleet to bring [[daenerys-targaryen|Daenerys]] to him, but Victarion means to take her to wife himself. His shield hand, wounded in the taking of the Shield Islands, is festering, and his maester cannot heal it. He learns that a great fleet from Volantis is sailing for Meereen, while only half of his own has come back together. One of his ships brings in [[moqorro|Moqorro]], a red priest swept overboard from another ship, who says that without his help Victarion will die. Moqorro heals him, and Victarion has the maester killed and makes for Meereen.',
       },
     ),
@@ -3342,8 +3358,8 @@ export const season2Chronicles = {
       [59, 335],
       { it: 'Il corno di drago', en: 'The dragon horn' },
       {
-        it: 'Il braccio di Victarion, bruciato dalla cura di [[moqorro|Moqorro]], ora è più forte che mai, e lui insiste, nonostante l’inquietudine della ciurma, che il dio rosso li aiuterà. Guidata dalle profezie di Moqorro, la Flotta di Ferro cattura lungo la rotta una serie di navi, fino a contarne sessanta. Victarion brucia sette schiave da letto come offerta al Dio Abissale e al dio rosso, e si leva un vento favorevole. Quella notte Moqorro legge i glifi sul corno che [[euron-greyjoy|Euron]] gli ha dato: nessun mortale può suonarlo e vivere, ma i draghi verranno dal padrone del corno, che deve reclamarlo con il sangue.',
-        en: 'Victarion’s arm, burned by [[moqorro|Moqorro]]’s cure, is now stronger than ever, and he insists, against his crew’s unease, that the red god will help them. Guided by Moqorro’s prophecies, the Iron Fleet takes a string of ships on its way, until it numbers sixty. Victarion burns seven bed slaves as an offering to the Drowned God and to the red god, and a fair wind rises. That night Moqorro reads the glyphs on the horn [[euron-greyjoy|Euron]] gave him: no mortal can blow it and live, but the dragons will come to the horn’s master, who must claim it with blood.',
+        it: 'Il braccio di Victarion, bruciato dalla cura di [[moqorro|Moqorro]], ora è più forte che mai, e lui insiste, nonostante l’inquietudine della ciurma, che il dio rosso li aiuterà. Guidata dalle profezie di Moqorro, la Flotta di Ferro cattura lungo la rotta una serie di navi, fino a contarne sessanta. Victarion brucia sette schiave da letto come offerta al Dio Abissale e al dio rosso, e si leva un vento favorevole. Quella notte Moqorro legge i glifi sul corno che [[euron-greyjoy|Euron]] ha dato a Victarion: nessun mortale può suonarlo e vivere.',
+        en: 'Victarion’s arm, burned by [[moqorro|Moqorro]]’s cure, is now stronger than ever, and he insists, against his crew’s unease, that the red god will help them. Guided by Moqorro’s prophecies, the Iron Fleet takes a string of ships on its way, until it numbers sixty. Victarion burns seven bed slaves as an offering to the Drowned God and to the red god, and a fair wind rises. That night Moqorro reads the glyphs on the horn that [[euron-greyjoy|Euron]] gave Victarion: no mortal can blow it and live.',
       },
     ),
   ],

@@ -2817,6 +2817,13 @@ const STORIES: Row[] = [
     title: 'The whip',
   },
   {
+    id: 'rhaegal',
+    medium: 'books',
+    episode: 60,
+    chapter: 342,
+    title: 'Loose in the city',
+  },
+  {
     id: 'viserion',
     medium: 'show',
     episode: 52,
@@ -2857,6 +2864,13 @@ const STORIES: Row[] = [
     episode: 52,
     chapter: 340,
     title: 'The whip',
+  },
+  {
+    id: 'viserion',
+    medium: 'books',
+    episode: 60,
+    chapter: 342,
+    title: 'Loose in the city',
   },
   {
     id: 'missandei',

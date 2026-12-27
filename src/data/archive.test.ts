@@ -760,6 +760,7 @@ const SAME_SCENE_GROUPS: Record<string, Record<string, string[]>> = {
     '52:283:chapter:Chained in the pit': ['rhaegal', 'viserion'],
     '54:322:chapter:The queen’s children': ['rhaegal', 'viserion'],
     '52:340:chapter:The whip': ['rhaegal', 'viserion'],
+    '60:342:chapter:Loose in the city': ['rhaegal', 'viserion'],
   },
 }
 
