@@ -822,41 +822,41 @@ bookmark (`readsPage` in `src/lib/progress/series.ts`, read through
 `useReadsPage`): Game of Thrones declares `arcPages: 'show'`, so a book reader
 gets no link, the debut keeps the season's shelf on the characters page, and an
 arc address is the plain 404. `src/server/archive/arcLinks.test.ts` holds that
-answer to the server's copy. Arcs have no social pictures yet (#2038). An arc
-page's title names the index too (`arc.pageTitle`, "Enies Lobby | Arcs | One
-Piece"), because most arcs share their name with a place, whose page the name
-alone titles (#2000). A saga that holds one arc under its own name (each of
-Hunter x Hunter's, and One Piece's Wano) is named neither on the index nor on
-that arc's page (#2001). An arc one source alone tells (Hunter x Hunter's Kakin,
-manga only) is absent for a reader of the other, as any record of one source:
-the index does not count it and its address is the arc's not-found page. With no
-bookmark its page is drawn in chapters at its own first appearance, and the
-sitemap lists it. An open arc's page also lists what first appears in it
-(#1998): the characters whose threshold lies in its stretch (`debutsIn`, the
-query a record page's debut asks too, with no cap), the places filed under it,
-and the devil fruits or Nen abilities first named or shown in the stretch, each
-counted in the reader's unit. Each list is split at the bookmark and every
-covered entry of all three is one fog block. A covered arc's page has no bands,
-and "Show anyway" lifts its header alone. The bands come apart from the page
-(`loadArcBands`, awaited beside `loadArc`): with no bookmark the header stands
-at the arc's own first appearance, and the bands, the stories below them
-included, at the demo's end once the demo has reached the arc in both units;
-past the demo, and for an arc one source alone tells, at the arc's own first
-appearance (owner, 2026-12-13, #2043). The banner then says how far the bands
-open (`visitor.arc`). Under the bands come the chronicle stories told in the arc
-(#1999): every story the reader has reached whose gate lies in the stretch, in
-the reader's unit, in story order. Stories several chronicles file at the same
-gate under the same `event` key (#2046), or without one the same English title,
-are one event, sent once with every character whose chronicle tells it: the
-first story filed is the one shown, and the subjects stand in the order filed.
-So stories that share a title and gate must be one scene, with one shared text
-or a group pinned in `SAME_SCENE_GROUPS` in `src/data/archive.test.ts` (#2136),
-and stories that share a key must be one scene at one gate. The key never leaves
-the server. The home page gathers its stories, and ranks its cast, by the same
-rule (`eventsOf`, #2244, #2245). Markers resolve as on a character's chronicle.
-The first five come with the page and the rest through `loadArcStories` on the
-reader's click. A covered story is in no list and no count, as on a character's
-page, so the fog block counts the bands alone.
+answer to the server's copy. An arc page's title names the index too
+(`arc.pageTitle`, "Enies Lobby | Arcs | One Piece"), because most arcs share
+their name with a place, whose page the name alone titles (#2000). A saga that
+holds one arc under its own name (each of Hunter x Hunter's, and One Piece's
+Wano) is named neither on the index nor on that arc's page (#2001). An arc one
+source alone tells (Hunter x Hunter's Kakin, manga only) is absent for a reader
+of the other, as any record of one source: the index does not count it and its
+address is the arc's not-found page. With no bookmark its page is drawn in
+chapters at its own first appearance, and the sitemap lists it. An open arc's
+page also lists what first appears in it (#1998): the characters whose threshold
+lies in its stretch (`debutsIn`, the query a record page's debut asks too, with
+no cap), the places filed under it, and the devil fruits or Nen abilities first
+named or shown in the stretch, each counted in the reader's unit. Each list is
+split at the bookmark and every covered entry of all three is one fog block. A
+covered arc's page has no bands, and "Show anyway" lifts its header alone. The
+bands come apart from the page (`loadArcBands`, awaited beside `loadArc`): with
+no bookmark the header stands at the arc's own first appearance, and the bands,
+the stories below them included, at the demo's end once the demo has reached the
+arc in both units; past the demo, and for an arc one source alone tells, at the
+arc's own first appearance (owner, 2026-12-13, #2043). The banner then says how
+far the bands open (`visitor.arc`). Under the bands come the chronicle stories
+told in the arc (#1999): every story the reader has reached whose gate lies in
+the stretch, in the reader's unit, in story order. Stories several chronicles
+file at the same gate under the same `event` key (#2046), or without one the
+same English title, are one event, sent once with every character whose
+chronicle tells it: the first story filed is the one shown, and the subjects
+stand in the order filed. So stories that share a title and gate must be one
+scene, with one shared text or a group pinned in `SAME_SCENE_GROUPS` in
+`src/data/archive.test.ts` (#2136), and stories that share a key must be one
+scene at one gate. The key never leaves the server. The home page gathers its
+stories, and ranks its cast, by the same rule (`eventsOf`, #2244, #2245).
+Markers resolve as on a character's chronicle. The first five come with the page
+and the rest through `loadArcStories` on the reader's click. A covered story is
+in no list and no count, as on a character's page, so the fog block counts the
+bands alone.
 
 Factions (#2005) are records of kind `faction`, whose id is the group's: the one
 its members' affiliation entries tag (`Affiliation.factions`) and its body of
@@ -1012,15 +1012,16 @@ record's first drawing, never a redrawing, and prints the name and one line of
 the page a link preview fetches with no bookmark (`pageReader`, drawn at the
 record's first appearance in both media): a character's epithet, else its role;
 a fruit's type; an ability's Nen type, else its kind; a place's form and region;
-a ship's kind. So a card says what the page's title says, the record's own name
-where the anime names it otherwise (Hagya, not Leol, which the manga gives only
-at chapter 240), and `scripts/og-images.test.mjs` holds the two equal for every
-such record and every record of one source only, whose page and card are its
-source's reader's at the record's threshold. Re-run the script after changing a
-record, a first drawing, a layout, a hub emblem, a theme, a series' name, the
-site cards' words or a font. It draws only what changed.
-`scripts/og-images.test.mjs` fails while a picture is missing, stale or
-orphaned.
+a ship's kind; where an arc or a season runs (#2038), not its saga, whose name
+can tell what a later arc holds. Factions have none yet (#2471). So a card says
+what the page's title says, the record's own name where the anime names it
+otherwise (Hagya, not Leol, which the manga gives only at chapter 240), and
+`scripts/og-images.test.mjs` holds the two equal for every such record and every
+record of one source only, whose page and card are its source's reader's at the
+record's threshold. Re-run the script after changing a record, a first drawing,
+a layout, a hub emblem, a theme, a series' name, the site cards' words or a
+font. It draws only what changed. `scripts/og-images.test.mjs` fails while a
+picture is missing, stale or orphaned.
 
 ## Localization
 

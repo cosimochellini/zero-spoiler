@@ -29,7 +29,7 @@ import {
   drawnAsList,
   type Reader,
 } from './reader.server'
-import { cardlessPage, type RecordPageOptions } from './recordPage.server'
+import { recordPage, type RecordPageOptions } from './recordPage.server'
 
 /**
  * What the arcs' index and an arc's own page are allowed to know (#1997).
@@ -154,12 +154,12 @@ function titleOf(paged: PagedArc, r: Reader): null | string {
 
 /**
  * An arc's page, or `undefined` for an id that is no arc with a page: the
- * route turns that into its 404. The head keeps the site's card: arcs have
- * no social pictures yet (#2038). Its bands come apart (`arcBands`): with no
+ * route turns that into its 404. Its bands come apart (`arcBands`): with no
  * bookmark they are drawn at another point than the header (#2043).
  */
 export function arcPage(id: string, r: Reader): ArcPage | undefined {
-  return cardlessPage(arcRecord(id, r), r)
+  const page = arcRecord(id, r)
+  return page === undefined ? undefined : recordPage(page, r)
 }
 
 /**
