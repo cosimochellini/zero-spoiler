@@ -410,7 +410,7 @@ export const hunterExamChronicles = {
       episode: 44,
       chapter: 77,
       value: {
-        event: 'chain-jail',
+        event: 'uvogin-in-chains',
         title: { it: 'La Catena della Prigionia', en: 'Chain Jail' },
         body: {
           it: 'Dopo aver visto [[uvogin|Uborghin]] battere le Bestie dell’Ombra, Kurapika vuole andargli subito contro, e [[dalzollene|Dalzorne]] cerca di trattenerlo. Il flauto di [[melody|Melody]] li calma, ma Kurapika vuole ancora catturare Uborghin. Con la Catena della Prigionia lo lega e lo trascina via dagli altri membri della Brigata, poi parte in auto con lui. Quando Uborghin prova a parlare, Kurapika lo zittisce. Mentre guida, ripensa ai limiti che ha imposto al proprio potere.',
@@ -435,7 +435,7 @@ export const hunterExamChronicles = {
       episode: 47,
       chapter: 84,
       value: {
-        event: 'uvogin',
+        event: 'the-duel-with-uvogin',
         title: { it: 'Uborghin', en: 'Uvogin' },
         body: {
           it: 'Un maestro di Nen gli aveva fatto fare il Test dell’Acqua: Kurapika appartiene alla Materializzazione. Ha scelto le catene, ha posto loro una condizione legata alla Brigata Fantasma e ci ha scommesso la vita. Quando i suoi occhi diventano scarlatti, passa alla Specializzazione e può usare appieno ogni tipo di Nen. Ora affronta da solo [[uvogin|Uborghin]] in un luogo deserto. Uborghin gli spezza il braccio sinistro, ma Kurapika lo cattura con una catena nascosta con l’In, si guarisce il braccio e, visto che la catena costringe Uborghin nello Zetsu, lo colpisce a pugni. Uborghin non gli dice dove sono gli altri membri. Kurapika gli stringe la Catena del Giudizio attorno al cuore con una regola: rispondere alle sue domande. Uborghin si rifiuta e muore. Kurapika lo seppellisce.',

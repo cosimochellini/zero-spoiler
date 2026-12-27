@@ -49,7 +49,7 @@ export const yorknewCityChronicles = {
       episode: 44,
       chapter: 77,
       value: {
-        event: 'chain-jail',
+        event: 'uvogin-in-chains',
         title: { it: 'Il flauto', en: 'The flute' },
         body: {
           it: 'Dopo lo scontro di [[uvogin|Uborghin]] con le Bestie dell’Ombra, [[kurapika|Kurapika]] vuole andargli contro, e [[dalzollene|Dalzorne]] prova a fermarlo. Melody suona un brano con il suo flauto, e chi le sta intorno si calma. Kurapika è più calmo, ma vuole ancora catturare Uborghin. Lo lega con la sua catena e lo trascina via dagli altri membri della Brigata, e le guardie del corpo partono in auto con il prigioniero.',
@@ -502,7 +502,7 @@ export const yorknewCityChronicles = {
       episode: 47,
       chapter: 84,
       value: {
-        event: 'uvogin',
+        event: 'the-duel-with-uvogin',
         title: { it: 'La Catena del Giudizio', en: 'The Judgment Chain' },
         body: {
           it: 'Uborghin segue [[kurapika|Kurapika]] in un luogo deserto per combattere. Kurapika gli chiede se ricorda il clan Kurta, sterminato cinque anni prima per i suoi occhi scarlatti: Uborghin non lo ricorda, anche se allora era già nella Brigata, e dice di non provare niente quando uccide. Il Colpo del Big Bang di Uborghin spezza il braccio sinistro di Kurapika, ma poi Kurapika lo cattura con una catena nascosta con l’In. Con gli occhi diventati scarlatti, Kurapika si guarisce il braccio e spiega che la catena costringe Uborghin nello Zetsu: senza aura gli resta solo la forza fisica, e non basta a spezzarla. Uborghin non dice dove sono gli altri. Kurapika gli stringe la Catena del Giudizio attorno al cuore con una regola: rispondere alle sue domande. Quando Uborghin si rifiuta ancora, la catena lo uccide.',
