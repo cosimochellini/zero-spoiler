@@ -27,6 +27,31 @@ function usual(size: string): number {
   return Number(size.replace('clamp(', '').split('rem', 1)[0]) * 16
 }
 
+/** A length of the window or of a container, in any of their units. */
+const FLUID = /[\d.](?:[dls]?v(?:[bhiw]|max|min)|cq(?:[bhiw]|max|min))\b/u
+
+/** How deep each bracket goes. */
+const DEPTH: Record<string, number> = { '(': 1, '{': 1, ')': -1, '}': -1 }
+
+/** What follows each `fontSize:`, to the comma or the brace that ends it. */
+function fontSizes(source: string): string[] {
+  return source
+    .split(/\bfontSize: /u)
+    .slice(1)
+    .map((rest) => {
+      let depth = 0
+      let end = 0
+      while (
+        end < rest.length
+        && (depth !== 0 || !',}'.includes(rest[end] ?? ''))
+      ) {
+        depth += DEPTH[rest[end] ?? ''] ?? 0
+        end += 1
+      }
+      return rest.slice(0, end)
+    })
+}
+
 describe('FIT', () => {
   // Larger text may not end up smaller (#2478), and on the narrowest common
   // phone, 320px, it grows by half at the least.
@@ -44,12 +69,30 @@ describe('FIT', () => {
     },
   )
 
-  it('is the only cap a text size takes from the screen’s width', () => {
-    const capped = globSync('**/*.{ts,tsx}', { cwd: SOURCE })
+  it('is the only size taken from the width of the screen or of a box', () => {
+    const sized = globSync('**/*.{ts,tsx}', { cwd: SOURCE })
       .filter((file) => !file.includes('.test.'))
-      .filter((file) => /min\(\$\{text\.\w+\}, [\d.]+vw\)/u.test(read(file)))
+      .filter((file) => FLUID.test(fontSizes(read(file)).join('\n')))
+      .toSorted((a, b) => a.localeCompare(b))
 
-    // The wordmark's own: 27px at 240px, over its usual 16px.
-    expect(capped).toStrictEqual(['components/SiteBar.styles.ts'])
+    // The counter's number and its skeleton stay at 40px or over, and the
+    // wordmark's is 27px at 240px, over its usual 16px.
+    expect(sized).toStrictEqual([
+      'components/BookmarkCounter.styles.ts',
+      'components/BookmarkSkeleton.tsx',
+      'components/SiteBar.styles.ts',
+    ])
+  })
+
+  it('knows a fluid size however it is written', () => {
+    const [one, two, three] = fontSizes(`
+      a: { fontSize: 'min(1.5625rem, 12vw)' },
+      b: { fontSize: { default: text.lg, [X]: \`calc(\${text.xs} + 2cqi)\` } },
+      c: { fontSize: text.lg, width: '12vw' },
+    `)
+
+    expect(one).toMatch(FLUID)
+    expect(two).toMatch(FLUID)
+    expect(three).not.toMatch(FLUID)
   })
 })

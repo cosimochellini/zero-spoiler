@@ -34,7 +34,7 @@ import { RecordBackLink } from '~/routes/$series/$locale/-back'
 import { recordStyles } from '~/routes/$series/$locale/-record.styles'
 import { RelationshipBand } from '~/routes/$series/$locale/characters/-$id.relationships'
 import { stickyStyles } from '~/styles/sticky'
-import { FIT, LARGE_TEXT, space, text } from '~/styles/tokens.stylex'
+import { FIT, LARGE_TEXT, ROOM, space, text } from '~/styles/tokens.stylex'
 import {
   at,
   fruit,
@@ -310,80 +310,74 @@ async function styled(name: string): Promise<string[]> {
   return stylex.props(styles[style]).className?.split(' ') ?? []
 }
 
-const NARROW = '@container (max-width: 239.99px)'
-
 /** What #2478 adds for the bookmark dialog, the listings and the homes. */
 const listing = stylex.create({
   // The dialog: one unit to a row, the marker as tall as its unit.
   units: {
     gridTemplateColumns: {
-      [LARGE_TEXT.phone]: 'minmax(0, 1fr)',
+      [ROOM.snug]: 'minmax(0, 1fr)',
       default: 'repeat(3, minmax(0, 1fr))',
     },
   },
   twoUnits: {
     gridTemplateColumns: {
-      [LARGE_TEXT.phone]: 'minmax(0, 1fr)',
+      [ROOM.snug]: 'minmax(0, 1fr)',
       default: 'repeat(2, minmax(0, 1fr))',
     },
   },
   evenRows: { gridAutoRows: '1fr' },
   marker: {
     height: {
-      [LARGE_TEXT.phone]: `calc((100% - 2 * ${space.xs3}) / 3)`,
+      [ROOM.snug]: `calc((100% - 2 * ${space.xs3}) / 3)`,
       default: 'auto',
     },
     width: {
-      [LARGE_TEXT.phone]: `calc(100% - 2 * ${space.xs3})`,
+      [ROOM.snug]: `calc(100% - 2 * ${space.xs3})`,
       default: `calc((100% - 2 * ${space.xs3}) / 3)`,
     },
   },
   markerOfTwo: {
     height: {
-      [LARGE_TEXT.phone]: `calc((100% - 2 * ${space.xs3}) / 2)`,
+      [ROOM.snug]: `calc((100% - 2 * ${space.xs3}) / 2)`,
       default: 'auto',
     },
     width: {
-      [LARGE_TEXT.phone]: `calc(100% - 2 * ${space.xs3})`,
+      [ROOM.snug]: `calc(100% - 2 * ${space.xs3})`,
       default: `calc((100% - 2 * ${space.xs3}) / 2)`,
     },
   },
   second: {
-    transform: {
-      [LARGE_TEXT.phone]: 'translateY(100%)',
-      default: 'translateX(100%)',
-    },
+    transform: { [ROOM.snug]: 'translateY(100%)', default: 'translateX(100%)' },
   },
   third: {
-    transform: {
-      [LARGE_TEXT.phone]: 'translateY(200%)',
-      default: 'translateX(200%)',
-    },
+    transform: { [ROOM.snug]: 'translateY(200%)', default: 'translateX(200%)' },
   },
   besideClose: {
     paddingInlineEnd: { [LARGE_TEXT.phone]: space.xl, default: 0 },
   },
   freeHead: { paddingInlineEnd: { [LARGE_TEXT.phone]: 0, default: space.xl } },
+  atMostFull: { maxWidth: '100%' },
+  shortOfFull: { maxWidth: '80%' },
   ruler: { containerType: 'inline-size' },
   number: {
     fontSize: {
-      [LARGE_TEXT.phone]: `min(${text.display}, (100cqi - 112px - 2 * ${space.xs2}) / 2.8)`,
-      [NARROW]: `min(${text.display}, 100cqi / 2.8)`,
+      [ROOM.snugRow]: `min(${text.display}, (100cqi - 112px - 2 * ${space.xs2}) / 2.8)`,
+      [ROOM.narrow]: `min(${text.display}, 100cqi / 2.8)`,
       default: text.display,
     },
   },
-  standingTrack: { height: { [LARGE_TEXT.phone]: '142px', default: '50px' } },
+  standingTrack: { height: { [ROOM.snug]: '142px', default: '50px' } },
   // Below 240px a row would leave the number under 40px.
   ownRow: {
-    flexBasis: { [NARROW]: '100%', default: 'auto' },
-    order: { [NARROW]: -1, default: 0 },
+    flexBasis: { [ROOM.narrow]: '100%', default: 'auto' },
+    order: { [ROOM.narrow]: -1, default: 0 },
   },
-  standsOver: { order: { [NARROW]: -1, default: 0 } },
+  standsOver: { order: { [ROOM.narrow]: -1, default: 0 } },
   twoRows: {
-    flexWrap: { [NARROW]: 'wrap', default: 'nowrap' },
-    width: { [NARROW]: '100%', default: 'auto' },
+    flexWrap: { [ROOM.narrow]: 'wrap', default: 'nowrap' },
+    width: { [ROOM.narrow]: '100%', default: 'auto' },
   },
-  closeSteppers: { gap: { [LARGE_TEXT.phone]: space.xs2, default: space.md } },
+  closeSteppers: { gap: { [ROOM.snug]: space.xs2, default: space.md } },
 
   arc: {
     gridTemplateColumns: {
@@ -493,6 +487,8 @@ describe('large text on the dialog, the listings and the homes', () => {
     ['the dialog’s words', 'BookmarkDialog panel', rules.breaksLarge],
     ['the dialog’s title', 'BookmarkDialog title', sizes.shelf],
     ['a unit’s name', 'BookmarkDialog modeLabel', sizes.unit],
+    ['the dialog’s form', 'BookmarkDialog body', listing.ruler],
+    ['the landing’s form', 'Onboarding form', listing.ruler],
     ['the units', 'BookmarkDialog track', listing.units],
     ['the units’ rows', 'BookmarkDialog track', listing.evenRows],
     ['two units', 'BookmarkDialog trackWithoutSeasons', listing.twoUnits],
@@ -546,12 +542,10 @@ describe('large text on the dialog, the listings and the homes', () => {
   })
 
   it.each([
-    ['the counter’s width', counterStyles.counter, listing.ruler],
     ['the number', counterStyles.number, listing.number],
     ['the steppers', counterStyles.stepper, listing.closeSteppers],
     ['the steppers’ rows', counterStyles.stepper, listing.twoRows],
     ['the number’s row', counterStyles.roll, listing.ownRow],
-    ['the counter’s column', counterStyles.counter, rules.column],
     ['a sticky head', stickyStyles.bar, listing.unpinned],
     ['an open saga’s head', stickyStyles.whileOpen, listing.unpinnedOpen],
   ])('keeps %s inside the screen', (_, style, rule) => {
@@ -701,7 +695,6 @@ describe('large text on the dialog, the listings and the homes', () => {
     )
 
     for (const rule of [
-      listing.ruler,
       listing.number,
       listing.closeSteppers,
       listing.standingTrack,
@@ -711,6 +704,23 @@ describe('large text on the dialog, the listings and the homes', () => {
         shapes.filter((shape) => shape.includes(` ${nameOf(rule)} `)),
       ).toHaveLength(1)
     }
+
+    // The skeleton measures its own room, as the form does, and no block is
+    // wider than the dialog: the label stops short of it.
+    expect(
+      shapes.filter((shape) => shape.includes(` ${nameOf(listing.ruler)} `)),
+    ).toHaveLength(1)
+
+    const blocks = [...container.querySelectorAll(':scope [aria-hidden] span')]
+    const capped = blocks.filter((block) =>
+      block.classList.contains(nameOf(listing.atMostFull)),
+    )
+
+    expect(blocks.length).toBeGreaterThan(7)
+    expect(capped).toHaveLength(blocks.length - 1)
+    expect(blocks.find((block) => !capped.includes(block))).toHaveClass(
+      nameOf(listing.shortOfFull),
+    )
 
     // The skeleton, its blocks, the counter and the actions: none grows past
     // the dialog with its widest line.

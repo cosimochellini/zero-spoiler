@@ -800,6 +800,11 @@
         "purpose": "Below it (max-width: 14.99rem, a phone whose text the reader has enlarged) tiles and controls stack, labels wrap and a listing's sticky heads scroll with their rows (LARGE_TEXT.phone in tokens.stylex.ts)."
       },
       {
+        "name": "bookmarkRoom",
+        "value": "15.5rem (container)",
+        "purpose": "Below it, on the bookmark form's own box and not the window, the unit names stack and the number takes what the steppers leave; below 240px the number stands over the steppers (ROOM in tokens.stylex.ts)."
+      },
+      {
         "name": "seriesCrowded",
         "value": "20rem",
         "purpose": "Below it (max-width: 19.99rem, from 12rem) a series page's site bar sets the wordmark on a row of its own, then the bookmark and the language, then the series' row, and pins at 8.75rem (BAR.threeRows; the query is BAR.seriesCrowded). At the default text size it is below every phone; at 125% and up it is where a phone's bar no longer fits the wordmark beside the widest bookmark."

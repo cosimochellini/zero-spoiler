@@ -306,6 +306,22 @@ export const FIT = stylex.defineConsts({
 })
 
 /**
+ * The room the bookmark form has, on its own box and not on the window: the
+ * dialog and the landing's card give it different widths, and `rem` follows
+ * the reader's text (#2478).
+ */
+export const ROOM = stylex.defineConsts({
+  // Under three unit names in a row, the longest in Italian: they stack. The
+  // landing's card at 320px and the usual text, 15.9rem, still holds them.
+  snug: '@container (max-width: 15.49rem)',
+  // As snug, and the number, still between its steppers, takes what they leave.
+  snugRow: '@container (min-width: 240px) and (max-width: 15.49rem)',
+  // Between the steppers the number would be under 40px, its usual size: it
+  // stands over them.
+  narrow: '@container (max-width: 239.99px)',
+})
+
+/**
  * The window in which a listing's control bar pins whole: wide and tall
  * enough to spare it. In a narrower or shorter one it pins only its folded
  * row (`ControlBar`), and a places index's group heads do not pin at all,

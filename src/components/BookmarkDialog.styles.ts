@@ -9,6 +9,7 @@ import {
   LARGE_TEXT,
   leading,
   radius,
+  ROOM,
   rule,
   space,
   TAP,
@@ -91,7 +92,8 @@ export const styles = stylex.create({
     position: 'relative',
   },
 
-  body: { gap: space.lg, display: 'grid' },
+  // The form's fields answer to its width (`ROOM`).
+  body: { gap: space.lg, containerType: 'inline-size', display: 'grid' },
   // The form while the QR code view is on show: out of the layout, the
   // keyboard and the accessibility tree, but still mounted, so its draft stays.
   away: { display: 'none' },
@@ -149,7 +151,7 @@ export const styles = stylex.create({
     display: 'grid',
     gridAutoRows: '1fr',
     gridTemplateColumns: {
-      [LARGE_TEXT.phone]: ONE_COLUMN,
+      [ROOM.snug]: ONE_COLUMN,
       default: 'repeat(3, minmax(0, 1fr))',
     },
     position: 'relative',
@@ -161,7 +163,7 @@ export const styles = stylex.create({
     borderBlockEndColor: color.accent,
     borderBlockEndStyle: 'solid',
     borderBlockEndWidth: rule.fine,
-    insetBlockEnd: { [LARGE_TEXT.phone]: 'auto', default: space.xs3 },
+    insetBlockEnd: { [ROOM.snug]: 'auto', default: space.xs3 },
     insetBlockStart: space.xs3,
     insetInlineStart: space.xs3,
     pointerEvents: 'none',
@@ -170,42 +172,36 @@ export const styles = stylex.create({
     transitionProperty: 'transform',
     transitionTimingFunction: ease.out,
     height: {
-      [LARGE_TEXT.phone]: `calc((100% - 2 * ${space.xs3}) / 3)`,
+      [ROOM.snug]: `calc((100% - 2 * ${space.xs3}) / 3)`,
       default: 'auto',
     },
     width: {
-      [LARGE_TEXT.phone]: `calc(100% - 2 * ${space.xs3})`,
+      [ROOM.snug]: `calc(100% - 2 * ${space.xs3})`,
       default: `calc((100% - 2 * ${space.xs3}) / 3)`,
     },
   },
   trackWithoutSeasons: {
     gridTemplateColumns: {
-      [LARGE_TEXT.phone]: ONE_COLUMN,
+      [ROOM.snug]: ONE_COLUMN,
       default: 'repeat(2, minmax(0, 1fr))',
     },
   },
   markerWithoutSeasons: {
     height: {
-      [LARGE_TEXT.phone]: `calc((100% - 2 * ${space.xs3}) / 2)`,
+      [ROOM.snug]: `calc((100% - 2 * ${space.xs3}) / 2)`,
       default: 'auto',
     },
     width: {
-      [LARGE_TEXT.phone]: `calc(100% - 2 * ${space.xs3})`,
+      [ROOM.snug]: `calc(100% - 2 * ${space.xs3})`,
       default: `calc((100% - 2 * ${space.xs3}) / 2)`,
     },
   },
   markerAt0: { transform: 'none' },
   markerAt1: {
-    transform: {
-      [LARGE_TEXT.phone]: 'translateY(100%)',
-      default: 'translateX(100%)',
-    },
+    transform: { [ROOM.snug]: 'translateY(100%)', default: 'translateX(100%)' },
   },
   markerAt2: {
-    transform: {
-      [LARGE_TEXT.phone]: 'translateY(200%)',
-      default: 'translateX(200%)',
-    },
+    transform: { [ROOM.snug]: 'translateY(200%)', default: 'translateX(200%)' },
   },
   // The segment's states are read off the radio inside it with `:has()`. A
   // sibling selector written `:is(input:checked + &)` compiles to a `:scope`
@@ -243,7 +239,7 @@ export const styles = stylex.create({
     width: '1px',
   },
   modeLabel: {
-    paddingInline: { [LARGE_TEXT.phone]: space.xs3, default: space.xs },
+    paddingInline: { [ROOM.snug]: space.xs3, default: space.xs },
     alignItems: 'center',
     cursor: 'pointer',
     display: 'flex',

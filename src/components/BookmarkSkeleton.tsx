@@ -8,9 +8,9 @@ import { useBookmark } from '~/lib/progress/BookmarkContext'
 import {
   color,
   font,
-  LARGE_TEXT,
   leading,
   radius,
+  ROOM,
   space,
   text,
 } from '~/styles/tokens.stylex'
@@ -103,11 +103,12 @@ const breathe = stylex.keyframes({
 // Never wider than the dialog, whatever the text's size.
 const ONE_COLUMN = 'minmax(0, 1fr)'
 
-// As the counter's (BookmarkCounter.styles.ts).
-const NARROW = '@container (max-width: 239.99px)'
-
 const styles = stylex.create({
-  skeleton: { display: 'grid', gridTemplateColumns: ONE_COLUMN },
+  skeleton: {
+    containerType: 'inline-size',
+    display: 'grid',
+    gridTemplateColumns: ONE_COLUMN,
+  },
   // Out of sight and still read: the one line a screen reader gets.
   hidden: {
     overflow: 'hidden',
@@ -139,33 +140,32 @@ const styles = stylex.create({
   legend: { height: '1.25rem', width: '6rem' },
   track: {
     borderRadius: radius.card,
-    height: { [LARGE_TEXT.phone]: '142px', default: '50px' },
+    height: { [ROOM.snug]: '142px', default: '50px' },
   },
   counter: {
     gap: space.xs,
-    containerType: 'inline-size',
     display: 'grid',
     gridTemplateColumns: ONE_COLUMN,
     justifyItems: 'center',
   },
   label: { height: '1.25rem', maxWidth: '80%', width: '14rem' },
   stepper: {
-    gap: { [LARGE_TEXT.phone]: space.xs2, default: space.md },
+    gap: { [ROOM.snug]: space.xs2, default: space.md },
     alignItems: 'center',
     display: 'flex',
-    flexWrap: { [NARROW]: 'wrap', default: 'nowrap' },
+    flexWrap: { [ROOM.narrow]: 'wrap', default: 'nowrap' },
     justifyContent: 'center',
-    width: { [NARROW]: '100%', default: 'auto' },
+    width: { [ROOM.narrow]: '100%', default: 'auto' },
   },
   step: { borderRadius: radius.pill, height: '56px', width: '56px' },
   number: {
-    marginInline: { [NARROW]: `calc((100% - 2.6em) / 2)`, default: 0 },
+    marginInline: { [ROOM.narrow]: `calc((100% - 2.6em) / 2)`, default: 0 },
     fontSize: {
-      [LARGE_TEXT.phone]: `min(${text.display}, (100cqi - 112px - 2 * ${space.xs2}) / 2.8)`,
-      [NARROW]: `min(${text.display}, 100cqi / 2.8)`,
+      [ROOM.snugRow]: `min(${text.display}, (100cqi - 112px - 2 * ${space.xs2}) / 2.8)`,
+      [ROOM.narrow]: `min(${text.display}, 100cqi / 2.8)`,
       default: text.display,
     },
-    order: { [NARROW]: -1, default: 0 },
+    order: { [ROOM.narrow]: -1, default: 0 },
     height: '1.1em',
     width: '2.6em',
   },

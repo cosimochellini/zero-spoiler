@@ -5,9 +5,9 @@ import {
   dur,
   ease,
   font,
-  LARGE_TEXT,
   leading,
   radius,
+  ROOM,
   rule,
   space,
   text,
@@ -26,28 +26,18 @@ const rollDown = stylex.keyframes({
   to: { opacity: 1, transform: 'none' },
 })
 
-// A counter whose row, with the steppers in it, would leave the number under
-// 40px, its size with the usual text: the number then stands over them.
-const NARROW = '@container (max-width: 239.99px)'
-
 /** The number, centred between the two round steppers, and its saga. */
 export const counterStyles = stylex.create({
   // The number, centred, between the two round steppers.
-  counter: {
-    gap: space.xs2,
-    containerType: 'inline-size',
-    display: 'grid',
-    gridTemplateColumns: 'minmax(0, 1fr)',
-    justifyItems: 'center',
-  },
+  counter: { gap: space.xs2, display: 'grid', justifyItems: 'center' },
   counterLabel: { textAlign: 'center' },
   stepper: {
-    gap: { [LARGE_TEXT.phone]: space.xs2, default: space.md },
+    gap: { [ROOM.snug]: space.xs2, default: space.md },
     alignItems: 'center',
     display: 'flex',
-    flexWrap: { [NARROW]: 'wrap', default: 'nowrap' },
+    flexWrap: { [ROOM.narrow]: 'wrap', default: 'nowrap' },
     justifyContent: 'center',
-    width: { [NARROW]: '100%', default: 'auto' },
+    width: { [ROOM.narrow]: '100%', default: 'auto' },
   },
   step: {
     padding: 0,
@@ -64,8 +54,8 @@ export const counterStyles = stylex.create({
   // steppers.
   roll: {
     display: 'block',
-    flexBasis: { [NARROW]: '100%', default: 'auto' },
-    order: { [NARROW]: -1, default: 0 },
+    flexBasis: { [ROOM.narrow]: '100%', default: 'auto' },
+    order: { [ROOM.narrow]: -1, default: 0 },
     textAlign: 'center',
   },
   rollUp: { animationName: { [MOTION]: rollUp, default: 'none' } },
@@ -98,12 +88,11 @@ export const counterStyles = stylex.create({
     color: { 'default': color.ink, ':disabled': color.muted },
     cursor: { 'default': 'text', ':disabled': 'not-allowed' },
     fontFamily: font.mono,
-    // With large text on a phone, as large as the row leaves it: the steppers
-    // and the gaps out, over the 4.6ch the field is wide. `cqi` is the
-    // counter's width.
+    // Where the row is snug, as large as the steppers and the gaps leave it,
+    // over the 4.6ch the field is wide. `cqi` is the form's width.
     fontSize: {
-      [LARGE_TEXT.phone]: `min(${text.display}, (100cqi - 112px - 2 * ${space.xs2}) / 2.8)`,
-      [NARROW]: `min(${text.display}, 100cqi / 2.8)`,
+      [ROOM.snugRow]: `min(${text.display}, (100cqi - 112px - 2 * ${space.xs2}) / 2.8)`,
+      [ROOM.narrow]: `min(${text.display}, 100cqi / 2.8)`,
       default: text.display,
     },
     fontVariantNumeric: 'tabular-nums',

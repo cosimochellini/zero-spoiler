@@ -222,6 +222,8 @@ export const styles = stylex.create({
     borderWidth: rule.hair,
     gap: space.md,
     backgroundColor: color.paper2,
+    // Its fields answer to this width (`ROOM`).
+    containerType: 'inline-size',
     display: 'grid',
     maxWidth: '28rem',
     width: '100%',

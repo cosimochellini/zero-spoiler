@@ -291,8 +291,10 @@ one `min-height: 32rem` paired with 40rem for a listing's controls, and the site
 bar's `max-width` queries (`BAR` in `tokens.stylex.ts`), where large text on a
 phone sets the wordmark on a row of its own and `pin.bar` grows with it (#1558),
 and `LARGE_TEXT` in the same file, a phone whose text the reader has enlarged,
-where tiles stack (#2416, #2478). `.impeccable/design.json` lists each with its
-use. 40rem is the line between a phone and a wider window.
+where tiles stack (#2416, #2478). The bookmark form asks its own box instead
+(`ROOM`, container queries), because the dialog and the landing give it
+different widths. `.impeccable/design.json` lists each with its use. 40rem is
+the line between a phone and a wider window.
 
 ## Elevation & Depth
 
