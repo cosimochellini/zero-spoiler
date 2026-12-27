@@ -364,6 +364,7 @@ export const waterSevenChronicles = {
     {
       episode: 228,
       value: {
+        event: 'frozen-for-his-crew',
         title: { it: 'Un debito per Crocodile', en: 'A debt for Crocodile' },
         body: {
           it: 'Prova a schiacciare [[nico-robin|Robin]] congelata, ma [[monkey-d-luffy|Rufy]] la fa scivolare verso [[usopp|Usop]] e [[tony-tony-chopper|Chopper]] e li rimanda alla nave: questo scontro è uno contro uno. Rufy lo calcia in aria e tenta il Gomu Gomu no Storm; l’ammiraglio si scompone, si richiude attorno a lui e lo lascia a terra, un blocco di ghiaccio. Solo allora capisce il trucco: affrontandolo da solo, il ragazzo ha dato tempo ai compagni. Lo risparmia, per il debito della sconfitta di [[crocodile|Crocodile]], borbotta che il messaggio di [[smoker|Smoker]] era una stupidaggine e se ne va in bicicletta, notando che i pirati puntano verso Water Seven.',
@@ -667,6 +668,7 @@ export const waterSevenChronicles = {
     {
       episode: 210,
       value: {
+        event: 'three-against-two',
         title: { it: 'Tre contro due', en: 'Three against two' },
         body: {
           it: 'La prima prova finisce con [[foxy|Foxy]] che rallenta la barca di [[nami|Nami]] con il suo frutto del diavolo perché vinca [[porche|Polluce]], e il premio è [[tony-tony-chopper|Chopper]]. Siccome i Cappello di Paglia non possono cambiare l’ordine dei concorrenti, per la seconda prova restano solo [[roronoa-zoro|Zoro]] e [[sanji|Sanji]]. Nel Groggy Ring ogni squadra sceglie un giocatore che fa da pallone, e segna chi lo fa passare nell’anello avversario. Foxy chiama in campo la sua squadra, i Groggy Monsters: [[hamburg|Hamburg]], Pickles e [[big-pan|Big Pan]]. Tre colossi contro due che non si sopportano.',
@@ -704,6 +706,7 @@ export const waterSevenChronicles = {
     {
       episode: 210,
       value: {
+        event: 'three-against-two',
         title: { it: 'Il più grosso di tutti', en: 'The biggest of them all' },
         body: {
           it: 'Con il suo frutto del diavolo [[foxy|Foxy]] rallenta la barca di [[nami|Nami]] a un passo dal traguardo, [[porche|Polluce]] vince la prima prova e i Pirati di Foxy si prendono [[tony-tony-chopper|Chopper]]. Per la seconda, il Groggy Ring, ai Cappello di Paglia restano solo [[roronoa-zoro|Zoro]] e [[sanji|Sanji]], perché l’ordine dei concorrenti non si può cambiare. Ogni squadra ha un giocatore che fa da pallone, da spingere nell’anello avversario, e in campo entrano i Groggy Monsters: [[hamburg|Hamburg]], [[pickles|Pickles]] e Big Pan, il più grande dei tre, che sovrasta perfino i compagni.',
@@ -951,6 +954,7 @@ export const waterSevenChronicles = {
       episode: 261,
       chapter: 372,
       value: {
+        event: 'a-cooks-three-sins',
         title: { it: 'Coltelli da cucina', en: 'Kitchen knives' },
         body: {
           it: 'Wanze spara noodle induriti, poi mangia altra farina e si avvolge in una tuta da combattimento fatta di ramen; [[sanji|Sanji]], furioso che il cibo diventi un’arma, ci resta impigliato e viene sbattuto da una parete all’altra della carrozza. Allora afferra due coltelli da cucina e fa a pezzi la tuta: dopotutto sono in una cucina. Sulle persone, però, non li usa. Quando Wanze gli lancia dei coltelli alle spalle e dice che [[nico-robin|Robin]] farebbe meglio a morire, Sanji gli rimodella la faccia a calci, e l’ultimo colpo, che gliela rimette a posto, lo spedisce attraverso due carrozze, dritto in quella dove aspettano [[rob-lucci|Lucci]] e i suoi agenti.',
@@ -1526,6 +1530,7 @@ export const waterSevenChronicles = {
       episode: 300,
       chapter: 418,
       value: {
+        event: 'asura',
         title: { it: 'Licenziato', en: 'Fired' },
         body: {
           it: 'Con la forma di giraffa e il suo stile a quattro spade Kaku mette in difficoltà [[roronoa-zoro|Zoro]], finché Zoro non scatena una tecnica nuova, Asura, e lo abbatte. Zoro gli riferisce un messaggio di [[paulie|Pauly]]: Kaku e tutto il CP9 sono licenziati. Kaku dice che gli dispiace non poter più fare il carpentiere, perché quel lavoro gli piaceva davvero. Zoro gli risponde che c’è sempre lo zoo. Kaku ride, gli consegna la sua chiave e sviene.',
@@ -1659,6 +1664,7 @@ export const waterSevenChronicles = {
       episode: 273,
       chapter: 388,
       value: {
+        event: 'one-step-higher',
         title: { it: 'Tekkai Gou', en: 'Tekkai Gou' },
         body: {
           it: 'Blueno affronta [[monkey-d-luffy|Rufy]] sul tetto del tribunale. Rufy tiene il passo della sua velocità e devia il suo Rankyaku. Poi dal suo corpo esce vapore, e i suoi colpi arrivano più veloci di quanto Blueno riesca a seguire: Blueno capisce che Rufy ha imparato il Soru. Si nasconde dietro una porta nell’aria e attacca dall’alto, ma Rufy gli è già alle spalle. Blueno incassa in pieno un Jet Bazooka con il suo Tekkai più duro, il Tekkai Gou, e resta in piedi; poi crolla.',
@@ -1908,6 +1914,7 @@ export const waterSevenChronicles = {
       episode: 1168,
       chapter: 1138,
       value: {
+        event: 'the-three-worlds',
         title: { it: 'L’Harley', en: 'The Harley' },
         body: {
           it: 'Sauro mostra a [[nico-robin|Nico Robin]] e [[tony-tony-chopper|Chopper]] l’Harley, un libro di miti e leggende di Erbaf. Spiega che la storia è divisa in tre capitoli, e che il terzo racconta il mondo di oggi e quello che deve ancora accadere. Le leggende di Nika, aggiunge, sono sparse in tutto il mondo, e hanno una sola cosa in comune: lui compare sempre ridendo a un certo ritmo, che Sauro si mette a imitare. Poi lascia che Robin lo legga.',

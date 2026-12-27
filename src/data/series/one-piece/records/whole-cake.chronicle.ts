@@ -653,6 +653,7 @@ export const wholeCakeChronicles = {
       episode: 815,
       chapter: 849,
       value: {
+        event: 'the-frog-on-the-rope',
         title: { it: 'La Carrot sbagliata', en: 'The wrong Carrot' },
         body: {
           it: 'Nella casa di [[charlotte-brulee|Brulee]], dentro il mondo degli specchi, una “Carrot” penzola sopra una pentola bollente, e Randolph si prepara a tagliare la corda. Un sasso lo colpisce: l’ha lanciato dalla soffitta la vera [[carrot|Carrot]], e quella appesa alla corda è una rana. Carrot scende e con un calcio rovescia la pentola addosso a Brulee. Quando Randolph e gli altri accorrono, Carrot sbatte a terra una palla di elettro e la scarica li mette al tappeto.',
@@ -665,6 +666,7 @@ export const wholeCakeChronicles = {
     {
       episode: 806,
       value: {
+        event: 'big-moms-thundercloud',
         title: { it: 'La nuvola di Big Mom', en: 'Big Mom’s thundercloud' },
         body: {
           it: '[[charlotte-cracker|Cracker]] è sconfitto e [[nami|Nami]] festeggia, ma l’omone dalla testa enorme che si era nascosto lì vicino non si unisce alla gioia. L’ultima volta che è caduto un generale dei dolci, racconta, [[charlotte-linlin|Big Mom]] infuriata ha scatenato una tempesta che ha travolto subito i nemici. Big Mom ha al suo servizio una nuvola del tuono viva, Zeus, e un sole vivo, [[prometheus|Prometheus]]. L’omone avverte che si infurierà. [[monkey-d-luffy|Rufy]] è ancora deciso a riprendersi [[sanji|Sanji]].',
@@ -699,6 +701,7 @@ export const wholeCakeChronicles = {
     {
       episode: 806,
       value: {
+        event: 'big-moms-thundercloud',
         title: { it: 'Il sole di Big Mom', en: 'Big Mom’s sun' },
         body: {
           it: 'Nella Foresta della Seduzione, l’omone dalla testa enorme che si era nascosto durante lo scontro tra [[monkey-d-luffy|Rufy]] e [[charlotte-cracker|Cracker]] spiega perché non si unisce alla gioia di [[nami|Nami]]. Quando un generale dei dolci è stato battuto in passato, dice, [[charlotte-linlin|Big Mom]] ha risposto con una tempesta che ha travolto subito i nemici, perché ai suoi ordini ci sono la nuvola del tuono [[zeus|Zeus]] e il sole Prometheus. E avverte che ora lei si infurierà.',
@@ -2015,6 +2018,7 @@ export const wholeCakeChronicles = {
       episode: 815,
       chapter: 849,
       value: {
+        event: 'the-frog-on-the-rope',
         title: { it: 'La rana sulla corda', en: 'The frog on the rope' },
         body: {
           it: 'Nel mondo degli specchi [[charlotte-brulee|Brulee]] ha catturato Carrot e [[tony-tony-chopper|Chopper]], e i suoi ospiti aspettano di mangiare Carrot in una zuppa. Ma la Carrot appesa sopra la pentola bollente è una rana che Brulee stessa ha trasformato nel suo doppio. La vera Carrot è nascosta in soffitta e grida aiuto per reggere la finzione. Quando [[randolph|Randolph]] sta per tagliare la corda, lei lo abbatte con un sasso, scende con un salto e rovescia la pentola addosso a Brulee. Poi sbatte sul pavimento una palla di elettro e stende tutti quelli che le corrono contro. L’ultimo scappa ad avvisare [[charlotte-linlin|Big Mom]], ma Carrot lo raggiunge e gli copre gli occhi, e lui si schianta contro un muro.',
@@ -2061,6 +2065,7 @@ export const wholeCakeChronicles = {
       episode: 1009,
       chapter: 995,
       value: {
+        event: 'for-pedro',
         title: { it: 'Per Pedro', en: 'For Pedro' },
         body: {
           it: 'Fuori dal castello di [[kaido|Kaido]], [[charlotte-perospero|Perospero]] tende un arco di caramello per colpire [[marco|Marco]]. Prima che possa scoccare, Carrot e [[wanda|Wanda]], trasformate nella forma Sulong sotto la luna piena, gli squarciano la faccia. Carrot lo accusa della morte di [[pedro|Pedro]]. Quando [[charlotte-linlin|Big Mom]] torna verso il castello, le due visoni restano ad affrontare Perospero.',
@@ -2072,6 +2077,7 @@ export const wholeCakeChronicles = {
       episode: 1021,
       chapter: 1006,
       value: {
+        event: 'clouds-over-the-moon',
         title: { it: 'Nuvole sulla luna', en: 'Clouds over the moon' },
         body: {
           it: 'Fuori dal castello di [[kaido|Kaido]], Carrot combatte contro [[charlotte-perospero|Perospero]] nella forma Sulong. Poi le nuvole coprono la luna piena, e la forma Sulong svanisce. Perospero batte lei e anche [[wanda|Wanda]]. Chiede a Carrot se pensava davvero di poter vendicare [[pedro|Pedro]], la schernisce e prosegue verso il castello, lasciando le due visoni a terra.',
@@ -2143,6 +2149,7 @@ export const wholeCakeChronicles = {
       episode: 1009,
       chapter: 995,
       value: {
+        event: 'for-pedro',
         title: { it: 'Sotto la luna piena', en: 'Under the full moon' },
         body: {
           it: 'Fuori dal castello di [[kaido|Kaido]], [[charlotte-perospero|Perospero]] tende un arco di caramello per colpire [[marco|Marco]]. Wanda ha seguito [[carrot|Carrot]] fin lì, e sotto la luna piena le due assumono la forma Sulong. Prima che Perospero possa scoccare, gli squarciano la faccia. Poi, mentre [[charlotte-linlin|Big Mom]] torna verso il castello, Wanda e Carrot restano ad affrontare Perospero.',
@@ -2154,6 +2161,7 @@ export const wholeCakeChronicles = {
       episode: 1021,
       chapter: 1006,
       value: {
+        event: 'clouds-over-the-moon',
         title: { it: 'Sconfitte', en: 'Beaten' },
         body: {
           it: 'Wanda e [[carrot|Carrot]] combattono contro [[charlotte-perospero|Perospero]] davanti al castello di [[kaido|Kaido]] nella forma Sulong, la forza che dà loro la luna piena. Non dura. Le nuvole coprono la luna, Carrot perde la forma Sulong, e Perospero le batte entrambe. Le schernisce per [[pedro|Pedro]] e prosegue verso il castello, lasciando Wanda e Carrot a terra.',
@@ -2434,6 +2442,7 @@ export const wholeCakeChronicles = {
       episode: 888,
       chapter: 908,
       value: {
+        event: 'success-or-death',
         title: { it: 'Trattenuto', en: 'Held back' },
         body: {
           it: 'A Mary Geoise, [[rosward|Sant Roswald]] cavalca [[bartholomew-kuma|Orso]] come un animale e lo colpisce quando gli pare, e [[sabo|Sabo]] non si dà pace per quello che è successo al loro vecchio compagno. In una cavità che [[morley|Morley]] ha scavato sotto il dominio dei nobili, Karasu e gli altri comandanti cercano di calmarlo. Karasu dice a Sabo quello che sanno tutti: anche se liberassero Orso, non tornerebbe mai più quello di prima.',
@@ -2608,6 +2617,7 @@ export const wholeCakeChronicles = {
       episode: 1155,
       chapter: 1125,
       value: {
+        event: 'stripped-of-immortality',
         title: { it: 'Senza più immortalità', en: 'Stripped of immortality' },
         body: {
           it: 'Quando i Cappello di Paglia sono ormai fuggiti da Egghead, [[figarland-garling|Garling]] si presenta ai Cinque Astri di Saggezza a Mary Geoise e annuncia di essere ora uno di loro, nell’incarico che era di [[jaygarcia-saturn|Saturn]]. Saturn, a bordo di una nave della Marina, non è riuscito a fermare i pirati. Per questo Im lo priva dell’immortalità. Il suo corpo avvizzisce, e in pochi istanti di lui non resta che uno scheletro.',

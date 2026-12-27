@@ -108,6 +108,7 @@ const SCIENCE_AND_DEFENCE: Timeline<Story> = [
     episode: 1155,
     chapter: 1125,
     value: {
+      event: 'stripped-of-immortality',
       title: { it: 'Scienza e Difesa', en: 'Science and Defence' },
       body: {
         it: 'A Mary Geoise Garling si presenta agli Astri di Saggezza e annuncia di essere diventato uno di loro. I quattro restano sconvolti. Ora Garling è il Dio Guerriero della Scienza e della Difesa, e prende il posto che era di [[jaygarcia-saturn|Saturn]]. Saturn ha fallito su Egghead, e per questo [[im|Im]] lo uccide: il suo corpo avvizzisce finché non ne resta che uno scheletro.',
@@ -341,6 +342,7 @@ export const eggheadChronicles = {
       episode: 1142,
       chapter: 1108,
       value: {
+        event: 'a-giant-for-a-boss',
         title: { it: 'Un gigante per capo', en: 'A giant for a boss' },
         body: {
           it: 'I viceammiragli danno la caccia a [[jewelry-bonney|Bonney]], ma i giganti intervengono a difenderla. [[bluegrass|Bluegrass]], che comanda le bestie marine meccaniche, dice a Doll di salire su una di loro per attaccare dal mare, e le chiede se ha mai combattuto un gigante. Doll risponde che più di vent’anni fa aveva per superiore proprio un gigante: [[jaguar-d-saul|Sauro]].',
@@ -458,6 +460,7 @@ export const eggheadChronicles = {
       episode: 1142,
       chapter: 1108,
       value: {
+        event: 'a-giant-for-a-boss',
         title: { it: 'Per mare', en: 'By sea' },
         body: {
           it: 'I Pacifista si sono rivoltati contro la flotta, e a Bluegrass non va giù di doverli combattere: sono forza militare della Marina. Mentre gli altri viceammiragli discutono su chi debba occuparsi di [[jewelry-bonney|Bonney]], lei prende il comando di una delle bestie marine meccaniche e ci sale con [[doll|Doll]], per affrontare i giganti dal mare. Durante la traversata le chiede se ha mai combattuto un gigante. Doll risponde che più di vent’anni fa ha prestato servizio agli ordini di uno, [[jaguar-d-saul|Sauro]], e Bluegrass osserva che a quei tempi era davvero forte.',
@@ -502,6 +505,7 @@ export const eggheadChronicles = {
       episode: 1146,
       chapter: 1112,
       value: {
+        event: 'beaten-by-his-quarry',
         title: { it: 'Battuto dalla preda', en: 'Beaten by his quarry' },
         body: {
           it: '[[guillotine|Guillotine]], [[red-king|Red King]] e Pomsky intercettano [[jewelry-bonney|Bonney]] e i suoi prima che salgano sulla nave dei giganti. Pomsky punta sulla ragazza, ma questa volta la preda si rivela troppo forte per lui: Bonney lo sconfigge, mentre [[franky|Franky]] sconfigge Red King.',
@@ -620,6 +624,7 @@ export const eggheadChronicles = {
       episode: 1146,
       chapter: 1112,
       value: {
+        event: 'beaten-by-his-quarry',
         title: { it: 'Sulla strada di Franky', en: 'In Franky’s way' },
         body: {
           it: 'Mentre il gruppo di [[jewelry-bonney|Bonney]] va verso la nave dei giganti, Red King lo intercetta con [[guillotine|Guillotine]] e [[pomsky|Pomsky]] per impedire alla ragazza di fuggire. I viceammiragli attaccano Bonney, [[franky|Franky]] e [[bartholomew-kuma|Kuma]], ma Franky sconfigge Red King, e Bonney sconfigge Pomsky.',
@@ -632,6 +637,7 @@ export const eggheadChronicles = {
     {
       episode: 1142,
       value: {
+        event: 'calling-it-off',
         title: { it: 'Annullare il Buster Call', en: 'Calling it off' },
         body: {
           it: 'Con i Pacifista rivoltati contro la flotta, Hound chiede se non si possa ancora annullare il Buster Call. [[guillotine|Guillotine]] non ne vuole sapere: è stato lo stesso [[vegapunk|Vegapunk]] a lasciare che una pirata prendesse il controllo di quelle macchine. Poco dopo ai viceammiragli viene ordinato di puntare su [[jewelry-bonney|Bonney]], per riportare i Pacifista agli ordini della Marina.',
@@ -672,6 +678,7 @@ export const eggheadChronicles = {
     {
       episode: 1142,
       value: {
+        event: 'calling-it-off',
         title: { it: 'Il comando a una pirata', en: 'A pirate in command' },
         body: {
           it: '[[hound|Hound]] chiede se il Buster Call si possa ancora annullare, ora che i Pacifista si sono rivoltati contro la flotta. Guillotine risponde di no: è stato lo stesso [[vegapunk|Vegapunk]] a lasciare che una pirata prendesse il controllo delle macchine. Ai viceammiragli viene quindi ordinato di dare la caccia a quella pirata, [[jewelry-bonney|Bonney]], per riprendersele.',
@@ -683,6 +690,7 @@ export const eggheadChronicles = {
       episode: 1146,
       chapter: 1112,
       value: {
+        event: 'beaten-by-his-quarry',
         title: { it: 'Strada sbarrata', en: 'The way is blocked' },
         body: {
           it: '[[franky|Franky]], [[jewelry-bonney|Bonney]] e [[bartholomew-kuma|Kuma]] stanno andando verso la nave dei giganti quando Guillotine sbarra loro la strada con [[red-king|Red King]] e [[pomsky|Pomsky]]. I viceammiragli attaccano il gruppo per impedirgli di lasciare Egghead, ma Franky sconfigge Red King, e Bonney sconfigge Pomsky.',

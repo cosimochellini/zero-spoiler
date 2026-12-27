@@ -7,6 +7,7 @@ export const chimeraAntPhase1Chronicles = {
       episode: 77,
       chapter: 186,
       value: {
+        event: 'with-kites-survey-team',
         title: { it: 'La ricerca delle specie', en: 'The species survey' },
         body: {
           it: 'Kaito ritrova [[gon-freecss|Gon]] e conosce [[killua|Killua]]. Spiega che il suo lavoro consiste nello studiare gli animali e trovare nuove specie. Presenta ai ragazzi i suoi collaboratori, Hunter dilettanti che riconoscono i loro cognomi. Mentre prosegue la ricerca con i due giovani Hunter, pensa che Gon riuscirà a trovare suo padre.',
@@ -18,6 +19,7 @@ export const chimeraAntPhase1Chronicles = {
       episode: 80,
       chapter: 190,
       value: {
+        event: 'the-bees-message',
         title: { it: 'Il messaggio dell’ape', en: 'The bee’s message' },
         body: {
           it: 'Kaito riceve il messaggio di aiuto inviato da [[ponzu|Ponzu]]. Avverte [[gon-freecss|Gon]] e [[killua|Killua]] che proseguire sarà pericoloso, ma entrambi scelgono di seguirlo. Manda [[stick-dinner|Stick Dinner]] e [[podungo-lapoy|Podungo Lapoy]] al confine per informare l’Associazione Hunter. Poi lascia i cavalli e corre con i ragazzi verso il luogo dell’attacco.',
@@ -40,6 +42,7 @@ export const chimeraAntPhase1Chronicles = {
       episode: 83,
       chapter: 196,
       value: {
+        event: 'the-second-duel',
         title: {
           it: 'La falce e i soldati',
           en: 'The scythe and the soldiers',
@@ -56,6 +59,7 @@ export const chimeraAntPhase1Chronicles = {
       episode: 77,
       chapter: 186,
       value: {
+        event: 'with-kites-survey-team',
         title: { it: 'Con la squadra di Kaito', en: 'With Kite’s survey team' },
         body: {
           it: 'Gon ritrova [[kite|Kaito]] e conosce i suoi collaboratori insieme a [[killua|Killua]]. Gli Hunter dilettanti cercano nuove specie animali e riconoscono il cognome di Gon. Scoprono che anche i due ragazzi sono Hunter professionisti. Gon accompagna Kaito nella ricerca, mentre continua a cercare suo padre e a seguire gli indizi che gli ha lasciato.',
@@ -67,6 +71,7 @@ export const chimeraAntPhase1Chronicles = {
       episode: 81,
       chapter: 191,
       value: {
+        event: 'the-first-fight-with-the-rabbit-like-ant',
         title: {
           it: 'Il primo scontro con la formica coniglio',
           en: 'The first fight with the rabbit-like ant',
@@ -111,6 +116,7 @@ export const chimeraAntPhase1Chronicles = {
       episode: 77,
       chapter: 186,
       value: {
+        event: 'with-kites-survey-team',
         title: { it: 'La ricerca sul campo', en: 'Field research' },
         body: {
           it: 'Killua accompagna [[gon-freecss|Gon]] nella ricerca di [[kite|Kaito]]. L’Hunter spiega che studia gli animali e cerca nuove specie. I suoi collaboratori si presentano e riconoscono i cognomi dei ragazzi: quello del padre di Gon e quello della famiglia di assassini. Scoprono inoltre che entrambi i ragazzi hanno già superato l’esame per diventare Hunter.',
@@ -122,6 +128,7 @@ export const chimeraAntPhase1Chronicles = {
       episode: 81,
       chapter: 191,
       value: {
+        event: 'the-first-fight-with-the-rabbit-like-ant',
         title: {
           it: 'L’elettricità contro la formica',
           en: 'Electricity against the ant',
@@ -147,6 +154,7 @@ export const chimeraAntPhase1Chronicles = {
       episode: 83,
       chapter: 196,
       value: {
+        event: 'the-second-duel',
         title: { it: 'Il secondo duello', en: 'The second duel' },
         body: {
           it: 'Dopo il combattimento di [[gon-freecss|Gon]], Killua affronta una formica che si dichiara molto più forte del compagno appena ucciso. La sua sicurezza non ferma il ragazzo, che la elimina. [[kite|Kaito]] usa poi la falce per abbattere gli altri soldati e ricorda ai due Hunter di restare attenti anche ai corpi mutilati.',
@@ -160,6 +168,7 @@ export const chimeraAntPhase1Chronicles = {
       episode: 77,
       chapter: 186,
       value: {
+        event: 'with-kites-survey-team',
         title: { it: 'Il gruppo di ricerca', en: 'The research group' },
         body: {
           it: 'Spinner Clow fa parte della squadra di [[kite|Kaito]], impegnata a cercare nuove specie animali. Conosce [[gon-freecss|Gon]] e [[killua|Killua]] e riconosce il cognome di Gon. I collaboratori dell’Hunter si presentano ai ragazzi, che sono Hunter professionisti. La squadra studia gli animali e individua specie che non sono ancora state registrate.',
@@ -173,6 +182,7 @@ export const chimeraAntPhase1Chronicles = {
       episode: 77,
       chapter: 186,
       value: {
+        event: 'with-kites-survey-team',
         title: { it: 'Le nuove specie', en: 'New species' },
         body: {
           it: 'Banana Kavaro lavora con [[kite|Kaito]] alla ricerca di nuove specie animali. Fa parte del gruppo di Hunter dilettanti che [[gon-freecss|Gon]] e [[killua|Killua]] conoscono durante il viaggio. I ricercatori si presentano ai ragazzi. Dopo aver riconosciuto i loro cognomi, vengono a sapere che anche loro sono Hunter professionisti.',
@@ -186,6 +196,7 @@ export const chimeraAntPhase1Chronicles = {
       episode: 77,
       chapter: 186,
       value: {
+        event: 'with-kites-survey-team',
         title: {
           it: 'Un collaboratore di Kaito',
           en: 'One of Kite’s researchers',
@@ -202,6 +213,7 @@ export const chimeraAntPhase1Chronicles = {
       episode: 77,
       chapter: 186,
       value: {
+        event: 'with-kites-survey-team',
         title: {
           it: 'La squadra e i due Hunter',
           en: 'The team and the two Hunters',
@@ -216,6 +228,7 @@ export const chimeraAntPhase1Chronicles = {
       episode: 80,
       chapter: 190,
       value: {
+        event: 'the-bees-message',
         title: {
           it: 'L’avvertimento all’Associazione',
           en: 'Warning the Association',
@@ -232,6 +245,7 @@ export const chimeraAntPhase1Chronicles = {
       episode: 77,
       chapter: 186,
       value: {
+        event: 'with-kites-survey-team',
         title: { it: 'Nella squadra di ricerca', en: 'On the survey team' },
         body: {
           it: 'Lin Koshi è uno dei sei Hunter dilettanti della squadra di [[kite|Kaito]]. Il gruppo svolge ricerche sulle specie animali e ne cerca di nuove. [[gon-freecss|Gon]] e [[killua|Killua]] vengono a sapere chi sono i collaboratori dell’Hunter. Lin e gli altri ricercatori lavorano nello stesso campo di Kaito. I due ragazzi hanno già una licenza.',
@@ -245,6 +259,7 @@ export const chimeraAntPhase1Chronicles = {
       episode: 77,
       chapter: 186,
       value: {
+        event: 'with-kites-survey-team',
         title: { it: 'La ricerca con Kaito', en: 'Research with Kite' },
         body: {
           it: 'Podungo Lapoy fa parte del gruppo di sei Hunter dilettanti che collaborano con [[kite|Kaito]]. Il loro lavoro consiste nello studiare gli animali e individuare nuove specie. [[gon-freecss|Gon]] e [[killua|Killua]] vengono a sapere chi sono i componenti della squadra. I collaboratori dell’Hunter svolgono ricerca biologica, mentre i due ragazzi sono già Hunter professionisti.',
@@ -256,6 +271,7 @@ export const chimeraAntPhase1Chronicles = {
       episode: 80,
       chapter: 190,
       value: {
+        event: 'the-bees-message',
         title: { it: 'Il ritorno al confine', en: 'Back to the border' },
         body: {
           it: 'Podungo Lapoy supera i controlli e accompagna [[kite|Kaito]] all’interno di NGL. Il messaggio di un gruppo attaccato dalle formichimere cambia la spedizione. Kaito le ordina di tornare al confine insieme a [[stick-dinner|Stick Dinner]]. I due devono riunirsi agli altri collaboratori e chiedere l’intervento dell’Associazione Hunter contro gli insetti giganti.',
@@ -283,6 +299,7 @@ export const chimeraAntPhase1Chronicles = {
       episode: 77,
       chapter: 187,
       value: {
+        event: 'the-promise-to-his-family',
         title: {
           it: 'La promessa alla famiglia',
           en: 'The promise to his family',
@@ -300,6 +317,7 @@ export const chimeraAntPhase1Chronicles = {
       episode: 77,
       chapter: 187,
       value: {
+        event: 'the-promise-to-his-family',
         title: {
           it: 'I figli usciti a pescare',
           en: 'The children’s fishing trip',

@@ -20,6 +20,7 @@ export const trickTowerChronicles = {
       episode: 8,
       chapter: 17,
       value: {
+        event: 'the-fifth-in-the-group',
         title: { it: 'La resa di Tonpa', en: 'Tonpa gives up' },
         body: {
           it: 'Bendot è il primo dei cinque prigionieri a sfidare il gruppo di [[gon-freecss|Gon]]. Deve scontare centonovantanove anni per rapina e omicidio. [[tonpa|Tonpa]] si offre di affrontarlo e la sfida è un combattimento, ma si arrende subito. Poi dichiara di non voler diventare Hunter: gli interessa solo mettere nei guai gli altri aspiranti. [[leorio-paradinight|Leorio]] si infuria con lui.',
