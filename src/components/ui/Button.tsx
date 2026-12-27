@@ -6,6 +6,7 @@ import {
   dur,
   ease,
   font,
+  LARGE_TEXT,
   radius,
   rule,
   space,
@@ -112,7 +113,7 @@ const styles = stylex.create({
 
   chip: {
     paddingBlock: space.xs,
-    paddingInline: space.md,
+    paddingInline: { [LARGE_TEXT.phone]: space.xs, default: space.md },
     fontSize: text.base,
     letterSpacing: '0.02em',
     // A button label that wraps reads as a styling error, never as intent: a

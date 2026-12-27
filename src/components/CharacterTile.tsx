@@ -13,6 +13,7 @@ import {
   dur,
   ease,
   font,
+  LARGE_TEXT,
   leading,
   radius,
   rule,
@@ -131,13 +132,19 @@ const styles = stylex.create({
     gap: space.xs2,
     contentVisibility: 'auto',
     display: 'grid',
+    gridTemplateColumns: 'minmax(0, 1fr)',
     minWidth: 0,
   },
   row: {
     alignItems: 'center',
     columnGap: space.sm,
     display: 'grid',
-    gridTemplateColumns: '3.5rem minmax(0, 1fr)',
+    // In large text on a phone the words need the whole width.
+    gridTemplateColumns: {
+      [LARGE_TEXT.phone]: 'minmax(0, 1fr)',
+      default: '3.5rem minmax(0, 1fr)',
+    },
+    rowGap: space.xs,
   },
   link: {
     borderRadius: radius.card,
@@ -165,6 +172,7 @@ const styles = stylex.create({
     transitionDuration: dur.micro,
     transitionProperty: 'border-color',
     transitionTimingFunction: ease.out,
+    width: { [LARGE_TEXT.phone]: '3.5rem', default: 'auto' },
   },
   words: { gap: space.xs3, display: 'grid', minWidth: 0 },
   name: {
@@ -206,7 +214,10 @@ const styles = stylex.create({
     lineHeight: leading.body,
     // Under the plate, so the fact sits beside the frame rather than under
     // the words.
-    paddingInlineStart: `calc(3.5rem + ${space.sm})`,
+    paddingInlineStart: {
+      [LARGE_TEXT.phone]: 0,
+      default: `calc(3.5rem + ${space.sm})`,
+    },
     textTransform: 'uppercase',
   },
 })

@@ -1,6 +1,14 @@
 import * as stylex from '@stylexjs/stylex'
 
-import { color, font, leading, rule, space, text } from '~/styles/tokens.stylex'
+import {
+  color,
+  font,
+  LARGE_TEXT,
+  leading,
+  rule,
+  space,
+  text,
+} from '~/styles/tokens.stylex'
 
 /**
  * Every declaration the signal book paints with, kept beside the component
@@ -64,6 +72,8 @@ export const styles = stylex.create({
     alignItems: 'baseline',
     columnGap: space.sm,
     display: 'flex',
+    // The count takes a line of its own rather than lie over the name.
+    flexWrap: { [LARGE_TEXT.phone]: 'wrap', default: 'nowrap' },
     minWidth: 0,
   },
   shelfName: { flexGrow: 1, minWidth: 0 },
