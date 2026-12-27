@@ -852,6 +852,18 @@ export const season3Chronicles = {
         en: 'Olenna meets her granddaughter [[margaery-tyrell|Margaery]] under the eyes of Septa [[unella|Unella]], whom Olenna insults. Margaery defends the septa, speaks of the gods’ mercy and refuses to leave King [[tommen-baratheon|Tommen]]’s side for Highgarden. She urges Olenna to go home instead, and slips a paper into her hand. Alone, Olenna finds a rose drawn on it. Later [[cersei-lannister|Cersei]] asks Olenna to stay and save their alliance. Olenna blames Cersei for arming the Faith, tells her that she has no friends left, and says she will leave the city as soon as she can.',
       },
     ),
+    // The sixth stage, Dorne and the Reach (#1980).
+    onScreen(
+      [60, 344],
+      {
+        it: 'Un’offerta nei Giardini dell’Acqua',
+        en: 'An offer in the Water Gardens',
+      },
+      {
+        it: 'Nei Giardini dell’Acqua Olenna, in lutto per il figlio e per i nipoti, incontra [[ellaria-sand|Ellaria]] e le Serpi delle Sabbie. Dice di non fidarsi di Ellaria, per la morte di [[doran-martell|Doran]] e del figlio di Doran, [[trystane-martell|Trystane]], e zittisce le Serpi delle Sabbie quando cercano di parlare. Ellaria sostiene che devono collaborare per sopravvivere, perché [[cersei-lannister|Cersei]] ha mosso guerra a entrambe. Olenna risponde che, ora che alla sua casata è stato tolto il futuro, la sopravvivenza non le interessa più. Ellaria offre a Olenna giustizia e vendetta. Allora [[varys|Varys]] si fa avanti e dà un nome allo scopo dell’alleanza: fuoco e sangue.',
+        en: 'In the Water Gardens, Olenna, in mourning for her son and her grandchildren, meets [[ellaria-sand|Ellaria]] and the Sand Snakes. Olenna says she distrusts Ellaria for the deaths of [[doran-martell|Doran]] and of Doran’s son, [[trystane-martell|Trystane]], and silences the Sand Snakes when they try to speak. Ellaria argues that the two of them must work together to survive, since [[cersei-lannister|Cersei]] has made war on them both. Olenna answers that with her house’s future taken from her, survival is not what she wants. Ellaria offers Olenna justice and vengeance. Then [[varys|Varys]] steps out and names the aim of the alliance: fire and blood.',
+      },
+    ),
   ],
   'megga-tyrell': [
     inBooks(
@@ -1081,6 +1093,31 @@ export const season3Chronicles = {
       {
         it: 'A un molo di Dorne, Ellaria e i Martell salutano [[jaime-lannister|Jaime Lannister]], [[bronn|Bronn]], [[myrcella-baratheon|Myrcella]] e [[trystane-martell|Trystane]], in partenza per Approdo del Re. Salutandola, Ellaria bacia Myrcella sulle labbra. In mare, a bordo della nave, a Myrcella esce sangue dal naso e la ragazza si accascia tra le braccia di Jaime. A riva, Ellaria si asciuga il sangue dal proprio naso e prende l’antidoto del veleno che le ricopriva le labbra.',
         en: 'At a dock in Dorne, Ellaria and the Martells see off [[jaime-lannister|Jaime Lannister]], [[bronn|Bronn]], [[myrcella-baratheon|Myrcella]] and [[trystane-martell|Trystane]], who sail for King’s Landing. Saying goodbye, Ellaria kisses Myrcella on the lips. Out at sea, aboard the ship, Myrcella’s nose starts to bleed and she collapses in Jaime’s arms. Back on shore, Ellaria wipes the blood from her own nose and takes the antidote to the poison that coated her lips.',
+      },
+    ),
+    // The sixth stage, Dorne and the Reach (#1980).
+    onScreen(
+      [51, 344],
+      { it: 'Il popolo di Dorne', en: 'The people of Dorne' },
+      {
+        it: 'Nei Giardini dell’Acqua Ellaria aiuta il principe [[doran-martell|Doran]] a sedersi sulla sedia a rotelle, e i due ricordano [[oberyn-martell|Oberyn]]. Ellaria dice che Doran sarebbe stato un pessimo avventuriero, e Oberyn un pessimo sovrano. Quando il maestro di Doran porta la notizia che [[myrcella-baratheon|Myrcella]] è morta, una delle Serpi delle Sabbie pugnala alla schiena [[areo-hotah|Areo Hotah]], ed Ellaria pugnala Doran al petto. Le altre guardie non fanno nulla. Rigirando il pugnale, Ellaria rinfaccia a Doran di non aver fatto niente quando sono stati uccisi la sorella e il fratello del principe, e gli dice che ora il popolo di Dorne sta con lei. Doran la supplica di risparmiare il figlio, [[trystane-martell|Trystane]]. Ellaria lo deride, e Doran muore.',
+        en: 'In the Water Gardens, Ellaria helps Prince [[doran-martell|Doran]] into his wheelchair, and the two remember [[oberyn-martell|Oberyn]]. Ellaria says that Doran would have made a bad adventurer, and Oberyn a bad ruler. When Doran’s maester brings word that [[myrcella-baratheon|Myrcella]] is dead, one of the Sand Snakes stabs [[areo-hotah|Areo Hotah]] in the back, and Ellaria stabs Doran in the chest. The other guards do nothing. Twisting the knife, Ellaria tells Doran that he did nothing when his sister and his brother were killed, and that Dorne’s people now stand with her. Doran begs Ellaria to spare his son, [[trystane-martell|Trystane]]. Ellaria scoffs, and Doran dies.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Giustizia e vendetta', en: 'Justice and vengeance' },
+      {
+        it: 'Nei Giardini dell’Acqua Ellaria e le Serpi delle Sabbie ricevono [[olenna-tyrell|Olenna Tyrell]], in lutto per il figlio e per i nipoti. Olenna dice di non fidarsi di Ellaria, per la morte del fratello di [[oberyn-martell|Oberyn]], [[doran-martell|Doran]], e del figlio di Doran, [[trystane-martell|Trystane]], e zittisce le Serpi delle Sabbie quando cercano di parlare. Ellaria dice che devono collaborare per sopravvivere, perché [[cersei-lannister|Cersei]] ha mosso guerra a entrambe. Olenna risponde che, ora che alla sua casata è stato tolto il futuro, la sopravvivenza non le interessa più. Ellaria promette allora a Olenna ciò che Olenna desidera ora: giustizia e vendetta. In quel momento [[varys|Varys]] si fa avanti e lo dice con altre parole: fuoco e sangue.',
+        en: 'In the Water Gardens, Ellaria and the Sand Snakes receive [[olenna-tyrell|Olenna Tyrell]], who is in mourning for her son and grandchildren. Olenna says she distrusts Ellaria for the deaths of [[oberyn-martell|Oberyn]]’s brother, [[doran-martell|Doran]], and of Doran’s son, [[trystane-martell|Trystane]], and cuts the Sand Snakes short when they try to speak. Ellaria says that they must work together to survive, since [[cersei-lannister|Cersei]] has made war on both of them. Olenna answers that with her house’s future taken from her, survival is not what she wants. Ellaria promises Olenna what Olenna now wants: justice and vengeance. Then [[varys|Varys]] steps out and puts it in other words: fire and blood.',
+      },
+    ),
+    inBooks(
+      [51, 310],
+      { it: 'La fine della vendetta', en: 'An end to vengeance' },
+      {
+        it: 'Al banchetto di Lancia del Sole per ser [[balon-swann|Balon Swann]], Ellaria mormora una preghiera quando viene aperta la scatola con il teschio di ser [[gregor-clegane|Gregor Clegane]], e beve per cortesia alla salute di re [[tommen-baratheon|Tommen]]. Più tardi Ellaria raggiunge nel solario il principe [[doran-martell|Doran]], la figlia di Doran, [[arianne-martell|Arianne]], e le Serpi delle Sabbie. Quando [[obara-sand|Obara]] definisce la morte della Montagna un inizio, Ellaria è sconvolta. Ora che sono morti tutti gli uomini responsabili della morte di Elia e dei suoi bambini, Ellaria vuole che sia la fine, e ha paura di dove la vendetta porterà le sue figlie, che ammirano Obara, [[nymeria-sand|lady Nym]] e [[tyene-sand|Tyene]]. Doran la conforta e la rimanda dalle figlie di lei, promettendo che non verrà fatto loro alcun male.',
+        en: 'At the feast in Sunspear for Ser [[balon-swann|Balon Swann]], Ellaria murmurs a prayer when the box holding the skull of Ser [[gregor-clegane|Gregor Clegane]] is opened, and she courteously drinks to King [[tommen-baratheon|Tommen]]. Afterwards Ellaria joins Prince [[doran-martell|Doran]], his daughter [[arianne-martell|Arianne]] and the Sand Snakes in his solar. When [[obara-sand|Obara]] calls the Mountain’s death a start, Ellaria is distraught. With every man behind the deaths of Elia and her children now dead, Ellaria wants it to be an end, and she fears where vengeance will lead her own daughters, who admire Obara, [[nymeria-sand|Lady Nym]] and [[tyene-sand|Tyene]]. Doran comforts Ellaria and sends her to her girls, promising that they will come to no harm.',
       },
     ),
   ],

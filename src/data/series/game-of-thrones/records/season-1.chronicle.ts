@@ -3025,6 +3025,34 @@ export const season1Chronicles = {
         en: 'The ship reaches Oldtown, evading the ironborn’s longships on the way, and [[gilly|Gilly]] stays aboard while Sam goes to the Citadel. Kept waiting to see the Seneschal, Sam meets [[alleras|Alleras]], called the Sphinx, and tells him his story. Alleras says that only one archmaester will believe it, and takes Sam to [[marwyn|Marwyn]]. Sam tells Marwyn that Maester [[aemon|Aemon]] believed [[daenerys-targaryen|Daenerys]] to be the one the prophecy promised. Marwyn says the archmaesters might have killed Aemon for that. Then Marwyn leaves for Slaver’s Bay to find Daenerys, telling Sam to forge his chain quickly and say nothing of dragons. A novice shows Sam to his rooms.',
       },
     ),
+    // The sixth stage, Dorne and the Reach (#1980).
+    onScreen(
+      [53, 271],
+      { it: 'Il mal di mare', en: 'Seasick' },
+      {
+        it: 'Sam, [[gilly|Gilly]] e il figlio di lei sono su una nave diretta a Vecchia Città, e Sam ha il mal di mare e vomita in un vaso. Gilly gli dice che manca poco, e che non vede l’ora di vedere Vecchia Città, che il capitano le ha descritto come la città più bella di Westeros. Ma nella Cittadella entrano solo uomini, così Sam ha cambiato programma: porterà Gilly e il bambino dalla sua famiglia, a Collina del Corno, dove saranno al sicuro. Sam non va d’accordo con il padre, ma assicura a Gilly che la madre e la sorella sono molto gentili. Gilly accetta di lasciar decidere a Sam che cosa sia meglio.',
+        en: 'Sam, [[gilly|Gilly]] and her son are on a ship bound for Oldtown, and Sam is seasick, throwing up into a pot. Gilly tells him it will not be long, and that she cannot wait to see Oldtown, which the captain calls the finest city in Westeros. But the Citadel lets in only men, so Sam has changed his plan: he will take Gilly and the boy to his family at Horn Hill, where they will be safe. Sam does not get on with his father, but he promises Gilly that she will find his mother and sister very kind. Gilly agrees to let Sam decide what is best.',
+      },
+    ),
+    onScreen(
+      [56, 344],
+      { it: 'La spada del padre', en: 'His father’s sword' },
+      {
+        it: 'Sam porta [[gilly|Gilly]] e il figlio di lei a Collina del Corno, raccomandandole di presentare il bambino come figlio di Sam e di nascondere di essere una bruta, perché il padre di Sam odia i bruti. La madre e la sorella di Sam li accolgono. A cena il padre di Sam, [[randyll-tarly|Randyll Tarly]], lo deride per il suo peso, e Sam ammette che le sue imprese di caccia e di combattimento erano di Gilly e di [[jon-snow|Jon]]. Per difendere Sam, Gilly si lascia sfuggire di essere una bruta. Randyll permette a Gilly e al bambino di restare, ma per Sam quella sarà l’ultima notte a Collina del Corno. Sam vuole partire da solo all’alba, poi cambia idea e se ne va quella notte stessa con Gilly e il bambino, portando con sé la spada d’acciaio di Valyria del padre.',
+        en: 'Sam brings [[gilly|Gilly]] and her son to Horn Hill, warning her to say the boy is his and to hide that she is a wildling, since his father hates wildlings. Sam’s mother and sister welcome them. At dinner Sam’s father, [[randyll-tarly|Randyll Tarly]], mocks Sam’s weight, and Sam admits that his feats of hunting and fighting were Gilly’s and [[jon-snow|Jon]]’s. Defending Sam, Gilly lets slip that she is a wildling. Randyll lets Gilly and the boy stay, but this is to be Sam’s last night at Horn Hill. Sam means to leave alone at first light, then changes his mind, and leaves that night with Gilly and her son, taking his father’s Valyrian steel sword.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      {
+        it: 'La biblioteca della Cittadella',
+        en: 'The library of the Citadel',
+      },
+      {
+        it: 'Sam, [[gilly|Gilly]] e il figlio di lei arrivano a Vecchia Città mentre decine di corvi bianchi vengono liberati sulla città. A un banco della Cittadella, Sam dice a un maestro che [[jon-snow|Jon Snow]], da Lord Comandante dei Guardiani della notte, lo ha mandato a diventare maestro. Nei registri del maestro risultano ancora [[jeor-mormont|Jeor Mormont]] come Lord Comandante e [[aemon|Aemon]] come maestro di Castello Nero, e Sam spiega, impacciato, che sono morti entrambi. Il maestro organizza per Sam un incontro con un arcimaestro e lo lascia entrare nella biblioteca, ma impedisce a Gilly e al bambino di seguirlo. Rimasto solo, Sam si guarda intorno, ammirato.',
+        en: 'Sam, [[gilly|Gilly]] and her son reach Oldtown as dozens of white ravens are released over the city. At a desk in the Citadel, Sam tells a maester that [[jon-snow|Jon Snow]], as Lord Commander of the Night’s Watch, sent him to train as a maester. The maester’s records still list [[jeor-mormont|Jeor Mormont]] as Lord Commander and [[aemon|Aemon]] as maester of Castle Black, and Sam awkwardly explains that both have died. The maester arranges for Sam to meet an Archmaester and lets him into the library, but bars Gilly and the boy from following. Alone, Sam looks around the library in awe.',
+      },
+    ),
   ],
   'alliser-thorne': [
     inBoth(
@@ -9117,6 +9145,15 @@ export const season1Chronicles = {
       {
         it: 'Ogni mattina Balon sorveglia il giovane re [[tommen-baratheon|Tommen]], per ordine di [[jaime-lannister|Jaime Lannister]], Lord Comandante della Guardia reale. Ora [[cersei-lannister|Cersei]] affida a Balon un altro incarico. Annuncia al concilio ristretto che Balon andrà a Dorne con la testa di [[gregor-clegane|Gregor Clegane]], come la Corona ha promesso al principe Doran Martell. Non dice al concilio che Balon avrà anche un secondo compito.',
         en: 'Balon has been guarding the young King [[tommen-baratheon|Tommen]] every morning, by order of [[jaime-lannister|Jaime Lannister]], the Lord Commander of the Kingsguard. Now [[cersei-lannister|Cersei]] gives Balon another duty. She tells the small council that Balon will travel to Dorne with the head of [[gregor-clegane|Gregor Clegane]], as the crown has promised Prince Doran Martell. She does not tell the council that Balon will have a second task as well.',
+      },
+    ),
+    // The sixth stage, Dorne and the Reach (#1980).
+    inBooks(
+      [51, 310],
+      { it: 'Il teschio della Montagna', en: 'The Mountain’s skull' },
+      {
+        it: 'Ser Balon Swann della Guardia reale arriva finalmente a Lancia del Sole, portando il teschio di ser [[gregor-clegane|Gregor Clegane]], la Montagna. Al banchetto in suo onore, Balon presenta il teschio al principe [[doran-martell|Doran]] e chiede che Doran occupi il seggio di Dorne nel concilio ristretto e che [[myrcella-baratheon|Myrcella]] e il figlio più piccolo di Doran lo accompagnino ad Approdo del Re, Myrcella per far visita al fratello, re [[tommen-baratheon|Tommen]]. Quando Doran propone di viaggiare per mare, Balon obietta che il mare è troppo pericoloso, e Doran conviene che probabilmente ha ragione. Osservando Balon, [[areo-hotah|Areo Hotah]] lo giudica un avversario più duro di quanto fosse [[arys-oakheart|Arys]].',
+        en: 'Ser Balon Swann of the Kingsguard reaches Sunspear at last, bringing the skull of Ser [[gregor-clegane|Gregor Clegane]], the Mountain. At the feast in Balon’s honour, he presents the skull to Prince [[doran-martell|Doran]], and asks that Doran take Dorne’s seat on the small council and that [[myrcella-baratheon|Myrcella]] and Doran’s youngest son come with him to King’s Landing, Myrcella to visit her brother, King [[tommen-baratheon|Tommen]]. When Doran suggests going by ship, Balon argues that the sea is too dangerous, and Doran agrees that he is probably right. Watching Balon, [[areo-hotah|Areo Hotah]] judges him a harder foe than [[arys-oakheart|Arys]] was.',
       },
     ),
   ],

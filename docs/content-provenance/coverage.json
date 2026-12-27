@@ -34,11 +34,10 @@
       "moqorro": "#1944",
       "yezzan-zo-qaggaz": "#1944",
       "ben-plumm": "#1944",
-      "harry-strickland": "#1944",
-      "randyll-tarly": "#1944"
+      "harry-strickland": "#1944"
     },
     "deathDrawing": {},
-    "leadsNamed": { "season-6:doran-martell": "#1944" },
+    "leadsNamed": {},
     "features": {
       "bounty": "ruling:src/lib/progress/series.ts",
       "factionPages": "#2032",
