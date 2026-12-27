@@ -61,7 +61,13 @@ function nameOf(file) {
 }
 
 /** The characters a card page escapes, by their entity (`cardHtml`). */
-const ENTITIES = { '&amp;': '&', '&gt;': '>', '&lt;': '<', '&quot;': '"' }
+const ENTITIES = {
+  '&#8209;': '-',
+  '&amp;': '&',
+  '&gt;': '>',
+  '&lt;': '<',
+  '&quot;': '"',
+}
 
 /**
  * Text a card page printed, as it was before it was escaped.
@@ -69,7 +75,10 @@ const ENTITIES = { '&amp;': '&', '&gt;': '>', '&lt;': '<', '&quot;': '"' }
  * @returns {string} The text.
  */
 function unescaped(html) {
-  return html.replaceAll(/&(?:amp|gt|lt|quot);/gu, (entity) => ENTITIES[entity])
+  return html.replaceAll(
+    /&(?:#8209|amp|gt|lt|quot);/gu,
+    (entity) => ENTITIES[entity],
+  )
 }
 
 // The first `picturesOf` imports every series' archive through the one Vite
@@ -105,7 +114,7 @@ describe('the committed pictures', () => {
     const files = new Set(loaded.pictures.map((picture) => picture.file))
     const records = xml
       .matchAll(
-        /<loc>[^<]*\/(?<series>[^/]+)\/(?<locale>[a-z]{2})\/(?:abilities|arcs|characters|fruits|places)\/(?<id>[^/<]+)<\/loc>/gu,
+        /<loc>[^<]*\/(?<series>[^/]+)\/(?<locale>[a-z]{2})\/(?:abilities|arcs|characters|factions|fruits|places)\/(?<id>[^/<]+)<\/loc>/gu,
       )
       .map((match) => match.groups)
       .toArray()
@@ -180,6 +189,21 @@ describe('what a card prints under the name', () => {
       'Dal capitolo 340',
     )
   })
+
+  it('is the kind alone for a faction, never a member or a count (#2471)', () => {
+    const lines = new Set(
+      loaded.pictures
+        .filter(({ file }) =>
+          /^\/og\/one-piece\/(?:en|it)\/.*-pirates\.png$/u.test(file),
+        )
+        .map(({ file }) => lineOf(file)),
+    )
+
+    expect(lines).toStrictEqual(new Set(['Faction', 'Fazione']))
+    // The manga alone tells these two (#1431).
+    expect(lineOf('/og/one-piece/en/neo-mads.png')).toBe('Faction')
+    expect(lineOf('/og/one-piece/it/davy-family.png')).toBe('Fazione')
+  })
 })
 
 /** The page payload that draws a record of each kind. */
@@ -187,6 +211,7 @@ const LOADERS = {
   ability: 'loadAbility',
   arc: 'loadArc',
   character: 'loadCharacter',
+  faction: 'loadFaction',
   fruit: 'loadFruit',
   place: 'loadPlace',
   ship: 'loadPlace',
@@ -251,6 +276,9 @@ describe('the name on a card', () => {
     )
     expect(cards.map(({ file }) => file)).toContain(
       '/og/hunter-x-hunter/it/kakin-arc.png',
+    )
+    expect(cards.map(({ file }) => file)).toContain(
+      '/og/one-piece/it/neo-mads.png',
     )
     expect(
       cards.filter(({ card, page, titled }) => card !== page || !titled),
@@ -377,10 +405,25 @@ describe('a card page', () => {
     expect(html).not.toContain('class="line"')
   })
 
-  it('keeps an arc’s name whole, a long word on one line (#2038)', () => {
+  it('keeps one or two last letters with their hyphen, and lets a compound break', () => {
+    const card = { strokes: [], tint: 'ivory', brand: 'Z' }
+
+    expect(cardHtml({ ...card, name: 'Famiglia Cha-R' }, PALETTE)).toContain(
+      'Famiglia Cha&#8209;R<',
+    )
     expect(
-      pictureOf('/og/hunter-x-hunter/it/chimera-ant-arc.png').html,
-    ).toMatch(/\.name\{[^}]*overflow-wrap:normal\}/u)
+      cardHtml({ ...card, name: 'Dragon-Dragon Fruit' }, PALETTE),
+    ).toContain('Dragon-Dragon Fruit<')
+  })
+
+  it('lets no name break inside a word (#2038, #2471)', () => {
+    expect(
+      loaded.pictures
+        .filter(({ html }) =>
+          /overflow-wrap|word-break|word-wrap|hyphens/u.test(html),
+        )
+        .map(({ file }) => file),
+    ).toStrictEqual([])
   })
 
   it('hashes to a new value when anything it prints changes', () => {

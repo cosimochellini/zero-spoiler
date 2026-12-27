@@ -126,12 +126,21 @@ function arc(entity, r) {
 }
 
 /**
+ * Its kind, which the page prints even under fog: its summary is too long, and
+ * a member or their count can tell something.
+ * @type {Reading}
+ */
+function faction(entity, r) {
+  return worded(entity, r, 'kind.faction')
+}
+
+/**
  * How each kind of record is read: a character's epithet, else its role; a
  * fruit's type; an ability's Nen type, else its kind; a place's form and
- * region; a ship's kind; where an arc runs.
+ * region; a ship's or a faction's kind; where an arc runs.
  * @type {Record<string, Reading>}
  */
-const READINGS = { ability, arc, character, fruit, place, ship }
+const READINGS = { ability, arc, character, faction, fruit, place, ship }
 
 /**
  * What one record's card prints in one locale: the name and the line its
@@ -170,6 +179,9 @@ export function pagedRecords(archive, hasPage) {
     // Game of Thrones' seasons too, which are no arc record (#2002).
     ...(hasPage(series, 'arcs') ?
       arcTableOf(archive).arcs.map((paged) => paged.arc)
+    : []),
+    ...(hasPage(series, 'factions') ?
+      archive.entities.filter(({ kind }) => kind === 'faction')
     : []),
   ]
 }
