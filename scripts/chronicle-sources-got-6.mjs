@@ -1998,7 +1998,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '59:335': {
       source: ROAD6_335,
-      note: 'Books: the cached synopsis of Chapter 63 (Victarion’s Chapter 63): the crew’s unease at Moqorro, the captured ships and his prophecies, sixty ships, the seven Lysene bed slaves burned for the Drowned God and R’hllor, the favourable wind, the glyphs on the horn Euron gave him, no mortal man can blow it and live; the Moqorro page, citing Chapter 63, for the claim with blood that binds dragons to the horn’s master’s will. The horn’s name and the new robes are left out (the robes’ chapter is an owner check of #1958). The step rule gives 59, as his relationships of 59 / 335 (#1969) are.',
+      note: 'Books: the cached synopsis of Chapter 63 (Victarion’s Chapter 63): the crew’s unease at Moqorro, the captured ships and his prophecies, sixty ships, the seven Lysene bed slaves burned for the Drowned God and R’hllor, the favourable wind, the glyphs on the horn Euron gave him, no mortal man can blow it and live, the claim with blood; the Moqorro page, in its account of the same voyage, for binding dragons to his will. The horn’s name and the new robes are left out (the robes’ chapter is an owner check of #1958). The step rule gives 59, as his relationships of 59 / 335 (#1969) are.',
     },
   },
   'yezzan-zo-qaggaz': {
