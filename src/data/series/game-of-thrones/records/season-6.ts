@@ -806,6 +806,7 @@ export const season6: ThronesSaga = {
     // text before 290 says who he is, and the id and name stay "Griff".
     'griff': {
       chronicle: season6Chronicles.griff, // #1978
+      relationships: season6Relationships.griff, // #1969
       role: [
         {
           episode: 52,
@@ -879,6 +880,7 @@ export const season6: ThronesSaga = {
     // the castle's maester is dead and he does a maester's work there.
     'haldon': {
       chronicle: season6Chronicles.haldon, // #1978
+      relationships: season6Relationships.haldon, // #1969
       role: [
         {
           episode: 52,
@@ -920,6 +922,7 @@ export const season6: ThronesSaga = {
     // the first of the prince's Kingsguard: the prince is told at 290.
     'duck': {
       chronicle: season6Chronicles.duck, // #1978
+      relationships: season6Relationships.duck, // #1969
       role: [
         {
           episode: 52,
@@ -970,6 +973,7 @@ export const season6: ThronesSaga = {
     // was before, so nothing here suggests an answer.
     'lemore': {
       chronicle: season6Chronicles.lemore, // #1978
+      relationships: season6Relationships.lemore, // #1969
       role: [
         {
           episode: 54,
@@ -1013,6 +1017,7 @@ export const season6: ThronesSaga = {
     // stormlands.
     'young-griff': {
       chronicle: season6Chronicles['young-griff'], // #1978
+      relationships: season6Relationships['young-griff'], // #1969
       role: [
         {
           episode: 54,
@@ -1055,6 +1060,7 @@ export const season6: ThronesSaga = {
     // Books only. The log is Tyrion VII's (299), her one scene.
     'widow-of-the-waterfront': {
       chronicle: season6Chronicles['widow-of-the-waterfront'], // #1978
+      relationships: season6Relationships['widow-of-the-waterfront'], // #1969
       role: {
         it: 'Donna d’affari di Volantis, un tempo schiava',
         en: 'Businesswoman of Volantis, once a slave',
@@ -1080,6 +1086,7 @@ export const season6: ThronesSaga = {
     // Iron Fleet find him alive; its captain is not named here.
     'moqorro': {
       chronicle: season6Chronicles.moqorro, // #1978
+      relationships: season6Relationships.moqorro, // #1969
       role: [
         {
           episode: 55,
@@ -1138,6 +1145,7 @@ export const season6: ThronesSaga = {
     // Fire wiki's synopsis). The last role ends the illness.
     'yezzan-zo-qaggaz': {
       chronicle: season6Chronicles['yezzan-zo-qaggaz'], // #1978
+      relationships: season6Relationships['yezzan-zo-qaggaz'], // #1969
       role: [
         {
           episode: 57,
@@ -1188,6 +1196,7 @@ export const season6: ThronesSaga = {
     // Daenerys VI and VIII (308, 322) and Tyrion X and XI (319, 329) tell.
     'ben-plumm': {
       chronicle: season6Chronicles['ben-plumm'], // #1978
+      relationships: season6Relationships['ben-plumm'], // #1969
       role: {
         it: 'Comandante dei Secondi Figli, al soldo di Yunkai',
         en: 'Commander of the Second Sons, in Yunkai’s pay',
@@ -1212,6 +1221,7 @@ export const season6: ThronesSaga = {
     // Reborn (333) tell.
     'harry-strickland': {
       chronicle: season6Chronicles['harry-strickland'], // #1978
+      relationships: season6Relationships['harry-strickland'], // #1969
       role: {
         it: 'Capitano generale della Compagnia Dorata',
         en: 'Captain-general of the Golden Company',

@@ -144,41 +144,6 @@ const KUMA_BIBLE_PAGES: Stroke = {
 }
 
 /**
- * Whitebeard's bisento stood upright: the shaft with its wrapping hatched,
- * the guard, and the blade as the accent. He dies holding it at 485, and it
- * stands over his grave from 505.
- */
-const WHITEBEARD_BISENTO: Stroke[] = [
-  { d: 'M80 164 V38' },
-  { d: 'M80 38 C100 32 110 18 104 2 C100 18 92 26 80 28z', role: 'accent' },
-  { d: 'M72 44 h16 M74 50 h12' },
-  {
-    d: 'M76 76 l8 -4 M76 94 l8 -4 M76 112 l8 -4 M76 130 l8 -4',
-    role: 'ambient',
-  },
-]
-
-/**
- * Whitebeard's coat hung over the bisento below the guard, blowing out to
- * one side, its sleeves hanging empty and the far side hatched: it stands
- * over his grave with the bisento from 505.
- */
-const WHITEBEARD_COAT: Stroke[] = [
-  {
-    d: 'M80 56 C66 56 54 60 48 66 C40 84 34 108 20 132 C34 130 42 136 52 132 C60 136 68 134 76 132 H86 C94 134 100 134 108 128 C104 104 104 80 110 66 C104 60 94 56 80 56 Z',
-  },
-  { d: 'M48 66 C38 72 28 80 14 88 C16 94 22 96 28 92 C34 88 40 84 46 82' },
-  {
-    d: 'M80 56 L72 72 M80 56 L88 72 M60 70 C54 92 46 110 36 126',
-    role: 'soft',
-  },
-  {
-    d: 'M96 78 l8 -5 M95 94 l9 -5 M95 110 l9 -5 M96 126 l8 -5',
-    role: 'ambient',
-  },
-]
-
-/**
  * Pagaya's Waver without the water under it: the hull, its deck line and
  * hatched underside, the handlebars, the dial shell at the stern (the
  * accent) and the box amidships.
@@ -303,6 +268,26 @@ const GAN_FALL_LANCE_AND_HELMET: Stroke[] = [
     d: 'M88 122 l4 -4 M88 132 l12 -12 M94 138 l18 -18 M104 140 l18 -18 M116 140 l10 -10',
     role: 'ambient',
   },
+]
+
+const WHITEBEARD: Stroke[] = [
+  { d: 'M32 89Q29 28 80 28Q131 28 128 89Q80 66 32 89Z' },
+  { d: 'M34 79Q80 59 126 79M40 65L66 59M120 65L94 59', role: 'soft' },
+  { d: 'M38 90L41 109M122 90L119 109' },
+  {
+    d: 'M6 80Q19 130 80 111Q141 130 154 80C148 143 98 151 80 129C62 151 12 143 6 80Z',
+    role: 'accent',
+  },
+  { d: 'M48 143L62 159H98L112 143' },
+  { d: 'M98 40l20 23M108 45l10 11', role: 'ambient' },
+]
+
+const WHITEBEARD_RELIC: Stroke[] = [
+  {
+    d: 'M8 36Q21 64 80 48Q139 64 152 36Q136 82 80 64Q24 82 8 36Z',
+    role: 'accent',
+  },
+  { d: 'M77 47Q60 28 96 7Q80 27 84 47M77 66V161H84V66M64 76H97' },
 ]
 
 /** The drawings of the records filed in the skypiea stretch of the route. */
@@ -533,38 +518,8 @@ export const skypieaArt = {
   // His gull cap, round spectacles and braided goatee at the meeting (151).
   'sengoku': [...SENGOKU_CAP, ...SENGOKU_GLASSES],
 
-  // The small sake barrel he drinks from, its far side hatched, and the drip
-  // stand beside his chair with its line running down as the accent: the
-  // nurses keep him on IVs while he tears up Shanks's letter (151). The air
-  // cracks beside them from 461, his bisento stands on the broken plaza
-  // where he dies at 485, and over his grave from 505, in `skypieaRedrawn`.
-  'edward-newgate': [
-    { d: ellipse(60, 112, 34, 10) },
-    {
-      d: 'M26 112 C22 132 24 156 30 170 C40 180 80 180 90 170 C96 156 98 132 94 112',
-    },
-    { d: ellipse(60, 112, 28, 7), role: 'soft' },
-    { d: 'M26 126 C40 134 80 134 94 126 M28 156 C40 164 80 164 92 156' },
-    {
-      d: 'M42 121 C40 140 42 158 46 176 M60 122 V178 M78 121 C80 140 78 158 74 176',
-      role: 'soft',
-    },
-    {
-      d: 'M84 134 l6 -4 M84 146 l8 -4 M84 164 l6 -4 M80 174 l6 -4',
-      role: 'ambient',
-    },
-    { d: 'M126 184 V20 M126 20 H144 M116 184 H136' },
-    {
-      d: 'M138 20 V30 M132 30 H146 V58 C146 66 132 66 132 58 Z',
-      role: 'accent',
-    },
-    {
-      d: 'M139 64 V74 C139 96 112 96 110 120 C108 138 118 146 108 160',
-      role: 'accent',
-    },
-    { d: 'M134 40 H144', role: 'soft' },
-    shadow(70, 186, 46),
-  ],
+  // Episode 151. A close headscarf above the broad crescent moustache.
+  'edward-newgate': WHITEBEARD,
 
   // Swept glasses above the flared feather collar at the meeting (151).
   'donquixote-doflamingo': [
@@ -774,35 +729,24 @@ export const skypieaArt = {
   // `skypieaRedrawn`.
   'pagaya': [...PAGAYA_WAVER, ...PAGAYA_SEA],
 
-  // His gold staff standing in front of the ring of four drums he wears on his
-  // back, the drums side on with their lacing and no marks on their skins, as
-  // he appears to his priests at his shrine (167). The ring's underside is
-  // hatched.
+  // Upper Yard (167). The skullcap and long earlobes framed by four drums.
   'enel': [
-    { d: ellipse(80, 84, 58, 42) },
+    { d: 'M38 90Q31 34 80 34Q129 34 122 90Q80 78 38 90Z' },
+    { d: 'M40 77Q80 65 120 77M68 39Q53 51 53 69', role: 'soft' },
+    { d: 'M45 95L56 129L80 146L104 129L115 95' },
     {
-      d: `${ellipse(10, 86, 5, 14)} M10 72 C20 70 30 70 40 72 M10 100 C20 102 30 102 40 100 M40 72 a5 14 0 0 1 0 28`,
+      d: 'M38 89C14 79 38 140 31 164Q42 178 46 163L38 89ZM122 89C146 79 122 140 129 164Q118 178 114 163L122 89Z',
+      role: 'accent',
+    },
+    { d: `${circle(38, 171, 10)} ${circle(122, 171, 10)}` },
+    {
+      d: `${circle(23, 51, 17)} ${circle(137, 51, 17)} ${circle(53, 21, 15)} ${circle(107, 21, 15)}`,
     },
     {
-      d: `${ellipse(30, 36, 5, 14)} M30 22 C40 20 50 20 60 22 M30 50 C40 52 50 52 60 50 M60 22 a5 14 0 0 1 0 28`,
-    },
-    {
-      d: `${ellipse(130, 36, 5, 14)} M130 22 C120 20 110 20 100 22 M130 50 C120 52 110 52 100 50 M100 22 a5 14 0 0 0 0 28`,
-    },
-    {
-      d: `${ellipse(150, 86, 5, 14)} M150 72 C140 70 130 70 120 72 M150 100 C140 102 130 102 120 100 M120 72 a5 14 0 0 0 0 28`,
-    },
-    {
-      d: 'M18 74 l6 24 M28 72 l6 28 M38 24 l6 24 M48 22 l6 28 M110 22 l6 28 M120 24 l6 24 M128 72 l6 28 M138 72 l6 26',
+      d: `${circle(23, 51, 12)} ${circle(137, 51, 12)} ${circle(53, 21, 10)} ${circle(107, 21, 10)}`,
       role: 'soft',
     },
-    { d: 'M76 186 V34 H84 V186 Z', role: 'accent' },
-    { d: 'M76 34 C76 26 84 26 84 34 M76 176 h8', role: 'accent' },
-    {
-      d: 'M30 114 l6 6 M44 122 l6 6 M110 122 l6 6 M124 114 l6 6',
-      role: 'ambient',
-    },
-    shadow(80, 192, 30),
+    { d: 'M33 37L41 31M68 21H92M119 31L127 37M23 68L25 84M137 68L135 84' },
   ],
 
   // A beach made of cloud, two palm trees on it and a house on the rise behind.
@@ -1659,62 +1603,47 @@ export const skypieaRedrawn: Redrawings = {
       ],
     },
   ],
-  // The barrel and the drip stand, the drip soft, with the air beside them
-  // cracked like glass as the accent: he first uses his quakes at
-  // Marineford, raising two tidal waves, at 461 (ch. 552). Then his bisento
-  // standing upright on a slab of Marineford's plaza, cracked
-  // open from its foot, with broken stone lying on it: he dies on his feet
-  // with the bisento in his hand at 485 (ch. 576), after the quakes have
-  // split the square. The slab's front edge is hatched, never filled. Then
-  // the bisento planted upright in a mound of earth, his coat hung over it
-  // below the guard and the bottle at its foot: it stands over his grave on
-  // a New World island, where Shanks and his crew bury him at 505 (ch. 590),
-  // the coat blowing out from the shaft. The mound's far side and the coat's
-  // are hatched, never filled.
   'edward-newgate': [
+    // The air fractures at Marineford.
     {
       episode: 461,
       chapter: 552,
       value: [
-        ...softened(skypieaArt['edward-newgate']),
-        ...moved(QUAKE, 'translate(-76 8)'),
+        ...WHITEBEARD,
+        {
+          d: 'M8 19L25 36L12 54L30 48L42 34L32 10M25 36L9 38M42 34L56 16M12 54L19 73',
+        },
       ],
     },
+    // The bisento on the broken plaza.
     {
       episode: 485,
       chapter: 576,
       value: [
-        ...WHITEBEARD_BISENTO,
-        { d: 'M12 172 L34 156 H126 L148 172 Z M12 172 V180 H148 V172' },
-        { d: 'M58 156 L50 172 M102 156 L110 172', role: 'soft' },
+        ...WHITEBEARD_RELIC,
         {
-          d: 'M80 164 L70 160 L62 161 M80 164 L72 168 L60 169 L54 172 M80 164 L92 168 L100 167 L106 172 M80 164 L90 159 L98 157',
+          d: 'M33 154L72 149M89 149L127 154L147 173H12L33 154M12 173V181H147V173',
         },
         {
-          d: 'M20 180 l4 -8 M36 180 l4 -8 M52 180 l4 -8 M68 180 l4 -8 M84 180 l4 -8 M100 180 l4 -8 M116 180 l4 -8 M132 180 l4 -8',
-          role: 'ambient',
-        },
-        {
-          d: 'M114 168 l3 -7 h9 l3 7 z M117 161 l2 -3 h6 l2 3 M36 166 l2 -5 h7 l2 5 z',
+          d: 'M70 159L54 164L61 169L43 173M94 160L115 166L108 171',
           role: 'soft',
         },
-        shadow(80, 188, 64),
       ],
     },
+    // His coat hangs from the bisento over the grave.
     {
       episode: 505,
       chapter: 590,
       value: [
-        ...WHITEBEARD_BISENTO.slice(1, 3),
-        { d: 'M80 56 V38 M80 164 V132' },
-        ...WHITEBEARD_COAT,
-        { d: 'M44 180 Q80 148 112 180' },
+        ...WHITEBEARD_RELIC,
         {
-          d: 'M52 175 l-4 5 M59 170 l-6 9 M66 167 l-6 11 M73 165 l-6 12',
-          role: 'ambient',
+          d: 'M76 83L45 92Q42 124 12 141Q28 134 54 144L74 136M85 83L118 92L144 134L115 127L86 142',
         },
-        { d: 'M116 180 V152 q0 -6 4 -8 V132 h10 V144 q4 2 4 8 V180z' },
-        shadow(84, 184, 52),
+        {
+          d: 'M61 96L43 127M96 98L115 120M32 179Q80 140 128 179Z',
+          role: 'soft',
+        },
+        { d: 'M91 166l9 10M104 170l5 6', role: 'ambient' },
       ],
     },
   ],

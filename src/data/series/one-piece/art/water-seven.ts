@@ -17,52 +17,6 @@ import {
 import { fruitArt } from './fruits'
 
 /**
- * Franky's wrench and star-headed bolt, lying under the forearm of both his
- * drawings, so the arm is the one thing that changes at 517.
- */
-const FRANKY_TOOLS: Stroke[] = [
-  { d: 'M22 168 H80 M22 176 H80 M22 168 a4 4 0 0 0 0 8' },
-  { d: 'M80 168 C82 156 100 154 106 162 l-9 4 v6 l9 4 C100 186 82 186 80 176' },
-  { d: star(128, 172, 10, 4.5), role: 'accent' },
-  { d: circle(128, 172, 3), role: 'accent' },
-  shadow(78, 190, 54),
-]
-
-/**
- * Kuzan's bicycle in 3/4, the back wheel nearer and larger, and the sheet of
- * ice frozen on the sea under it, in both his drawings, so the flag is the
- * one thing that changes at 736.
- */
-const KUZAN_BICYCLE: Stroke[] = [
-  { d: ellipse(42, 110, 20, 26) },
-  { d: ellipse(122, 102, 16, 22) },
-  {
-    d: `${ellipse(42, 110, 3, 4)} ${ellipse(122, 102, 2.5, 3.5)}`,
-    role: 'soft',
-  },
-  {
-    d: 'M42 110 L66 110 L56 70 L104 66 L66 110 M42 110 L56 70 M104 66 L122 102',
-  },
-  { d: 'M48 104 Q60 100 72 106 Q62 116 48 114', role: 'soft' },
-  { d: 'M46 64 Q54 60 64 64 Q56 68 46 66 Z M55 68 V70' },
-  { d: 'M104 66 L100 54 M88 56 Q100 48 110 52 Q118 54 120 60' },
-]
-
-const KUZAN_ICE: Stroke[] = [
-  { d: 'M2 134 L118 152 L160 126 L48 112 Z', role: 'accent' },
-  { d: 'M2 134 V142 L118 160 L160 134 V126 M118 152 V160' },
-  {
-    d: 'M14 137 l4 5 M30 140 l4 5 M46 142 l4 5 M62 145 l4 5 M78 147 l4 5 M94 150 l4 5 M126 154 l5 -4 M138 146 l5 -4 M150 139 l5 -4',
-    role: 'ambient',
-  },
-  {
-    d: 'M42 136 l-12 6 M42 136 l6 8 M122 124 l16 4 M122 124 l4 -6',
-    role: 'soft',
-  },
-  ...SEA.slice(2),
-]
-
-/**
  * One of Sodom and Gomorrah, the Franky Family's King Bulls: a neck rising
  * out of the water, a horse's head with its snout forward, no eye. The two
  * are the same animal set side by side.
@@ -121,6 +75,67 @@ export const SUNNY_SHIP: Stroke[] = [
     d: 'M51 96 Q60.8 105 48 107.4 Q51.6 120.2 39.9 115.1 Q36.3 127.7 29.3 116.8 Q19.5 125.1 19.6 111.9 Q6.8 113.3 13.8 101.9 Q2 96 13.8 90.1 Q6.8 78.7 19.6 80.1 Q19.5 66.9 29.3 75.2 Q36.3 64.3 39.9 76.9 Q51.6 71.8 48 84.6 Q60.8 87 51 96',
     role: 'accent',
   },
+]
+
+const FRANKY: Stroke[] = [
+  { d: 'M28 75L72 84L60 100L41 95ZM132 75L88 84L100 100L119 95ZM72 84H88' },
+  { d: 'M40 82L50 93M51 85L59 94M101 93L110 84M111 93L121 82', role: 'soft' },
+  { d: 'M73 94L65 115L86 119L95 112L86 94M65 115L77 109L95 112M77 109L80 96' },
+  { d: `${circle(73, 112, 1)} ${circle(87, 114, 1)}` },
+  { d: 'M33 87L29 111L40 106L52 136L80 145L108 136L120 106L131 111L127 87' },
+]
+
+const FRANKY_BUZZ: Stroke[] = [
+  {
+    d: 'M34 69L31 52L44 36L64 30L80 34L96 30L116 36L129 52L126 69Q80 49 34 69Z',
+  },
+  {
+    d: 'M46 47l3 9M58 42l3 10M70 41l2 10M83 42l2 10M96 42l2 11M109 46l3 11',
+    role: 'ambient',
+  },
+  ...FRANKY,
+]
+
+const FRANKY_CUFF: Stroke[] = [
+  { d: 'M33 157L96 151L126 158V185L96 193L33 187ZM96 151V193' },
+  { d: 'M103 157l17 14M102 167l18 14M102 177l10 9', role: 'ambient' },
+]
+
+const FRANKY_STAR_ARM: Stroke[] = [
+  ...FRANKY_BUZZ,
+  ...FRANKY_CUFF,
+  { d: star(65, 172, 17, 7), role: 'accent' },
+]
+
+const GARP: Stroke[] = [
+  {
+    d: 'M29 87L21 48L35 53L28 30L48 38L52 20L71 31L83 15L99 31L121 24L118 41L139 38L128 86L116 59L95 66L81 56L64 66L44 58Z',
+  },
+  {
+    d: 'M32 89Q14 71 22 101L34 109M128 89Q146 71 138 101L126 109',
+    role: 'soft',
+  },
+  {
+    d: 'M33 92L52 115L67 105H93L108 115L127 92L118 125L109 121L105 135L94 130L87 140L78 132L68 140L61 129L48 134L46 121L38 125Z',
+  },
+  { d: 'M111 66L94 100M98 77L110 83M93 85L105 91' },
+  {
+    d: 'M50 116l5 8M60 115l5 8M73 119l4 7M88 118l4 7M100 115l4 7',
+    role: 'ambient',
+  },
+  {
+    d: 'M39 180V157Q42 145 56 151Q65 141 77 150Q89 142 98 152Q116 145 116 161V178L102 190H54Z',
+    role: 'accent',
+  },
+  { d: 'M56 151V165M77 150V166M98 152V166M116 169H79Q68 173 81 183H99' },
+]
+
+const KUZAN_CURLS: Stroke[] = [
+  {
+    d: 'M33 71C10 63 13 96 23 98C0 115 24 141 35 127Q42 145 57 128M127 71C150 63 147 96 137 98C160 115 136 141 125 127Q118 145 103 128',
+  },
+  { d: 'M26 114Q39 122 34 106M134 114Q121 122 126 106', role: 'soft' },
+  { d: 'M43 85L49 117L70 145H90L111 117L117 85' },
 ]
 
 /** The drawings of the records filed in the water seven stretch of the route. */
@@ -272,10 +287,22 @@ export const waterSevenArt = {
     shadow(80, 190, 58),
   ],
 
-  // His bicycle in 3/4 on a sheet of ice frozen on the sea, the ice's edges
-  // hatched and cracked under the wheels (227). It leans against
-  // Blackbeard's flag from 736, in `waterSevenRedrawn`.
-  'kuzan': [...KUZAN_BICYCLE, ...KUZAN_ICE],
+  // Long Ring Long Land (227). Sleep mask, chin-length curls and a loose
+  // tie.
+  'kuzan': [
+    ...KUZAN_CURLS,
+    {
+      d: 'M29 70Q9 40 39 40Q35 15 62 25Q80 3 98 25Q125 15 121 40Q151 40 131 70',
+    },
+    {
+      d: 'M80 53C11 29 27 106 64 80L80 69L96 80C133 106 149 29 80 53Z',
+      role: 'accent',
+    },
+    { d: 'M44 60Q43 79 60 70M100 70Q117 79 116 60', role: 'soft' },
+    {
+      d: 'M40 143L59 168L70 155L90 155L104 168L120 143M70 155L77 168L66 187L83 192L88 168L90 155',
+    },
+  ],
 
   // A saddled yagara in the canal below the bridge (229, chapter 323).
   'water-seven-arc': [
@@ -572,32 +599,23 @@ export const waterSevenArt = {
     shadow(80, 164, 58),
   ],
 
-  // Strong Right in the fight with Luffy (238, ch. 336): the steel fist
-  // leaves the wrist on its chain. The star tattoo and his tools stay.
+  // Water Seven. Pompadour, angular shades and riveted nose above the chain
+  // of Strong Right.
   'franky': [
+    { d: 'M33 74L19 44C4 11 123 10 137 34L127 72Q113 57 84 61L46 66Z' },
     {
-      d: 'M109 12 Q113 7 118 11 Q123 6 128 11 Q133 8 138 13 Q143 12 146 17 L143 36 Q138 45 126 47 L107 44 L100 33 Q97 27 103 24 L106 25 Z',
-    },
-    {
-      d: 'M118 11 l-2 9 M128 11 l-2 10 M138 13 l-2 9 M103 25 Q112 21 118 29 L126 30 M111 41 q11 4 23 0',
+      d: 'M23 45C27 20 73 25 61 46C52 59 34 44 47 39M74 32Q102 27 123 39M73 44Q101 38 116 48',
       role: 'soft',
     },
+    ...FRANKY,
     {
-      d: 'M115 48 c0 5 -3 9 -7 8 c-5 -1 -3 -8 0 -10 M107 53 c4 2 2 9 -3 12 c-4 2 -7 -4 -3 -8 M101 62 c3 4 -2 9 -7 10 c-5 0 -5 -6 0 -8 M93 70 c0 5 -5 8 -10 7 c-4 -1 -2 -7 3 -7 M85 76 c-2 5 -7 7 -11 4',
+      d: 'M19 163L30 153H54V184H29L19 175ZM23 164H40M21 174H38M107 154H144V187H107Z',
+    },
+    {
+      d: `${ellipse(64, 169, 10, 5)} ${ellipse(96, 169, 10, 5)} M70 169H90`,
       role: 'soft',
     },
-    { d: 'M42 81 C33 98 44 127 60 147 Q73 155 87 148 C103 130 109 101 99 81' },
-    { d: ellipse(70.5, 81, 28.5, 9) },
-    {
-      d: 'M47 81 Q71 69 94 81 M60 84 l5 -7 M82 84 l4 -6 M63 151 l-2 5 M85 151 l2 5',
-      role: 'soft',
-    },
-    { d: star(71, 112, 17, 7.5), role: 'accent' },
-    {
-      d: 'M94 94 l7 -4 M95 106 l8 -5 M93 118 l7 -5 M90 128 l6 -4 M131 40 l7 -6',
-      role: 'ambient',
-    },
-    ...FRANKY_TOOLS,
+    { d: star(126, 171, 15, 7), role: 'accent' },
   ],
 
   // A rolled blueprint lying along the two rails of the sea train's track
@@ -807,36 +825,9 @@ export const waterSevenArt = {
     ...SEA.slice(2),
   ],
 
-  // His fist come through a brick wall: the wall in 3/4 with its courses and
-  // the top of it showing, broken open in a ragged hole, the cuff in the hole
-  // and the fist side on beyond it, the folded fingers to the front and the
-  // thumb laid across them; bricks knocked loose on the ground. He punches his
-  // way through the wall of the Galley-La house to wake Luffy (313, ch. 431,
-  // "Fist of Love"). No cannonball: he throws those from 323.
-  'monkey-d-garp': [
-    {
-      d: 'M6 158 V34 H96 V60 L90 66 L98 74 L92 84 L100 92 L92 102 L98 110 L90 118 L96 124 V158',
-    },
-    { d: 'M6 34 L18 26 H108 L96 34', role: 'soft' },
-    {
-      d: 'M6 50 H96 M6 66 H84 M6 82 H82 M6 98 H82 M6 114 H84 M6 130 H96 M6 146 H96 M30 34 V50 M62 34 V50 M18 50 V66 M50 50 V66 M30 66 V82 M62 66 V82 M18 82 V98 M50 82 V98 M30 98 V114 M62 98 V114 M18 114 V130 M50 114 V130 M80 114 V130 M30 130 V146 M62 130 V146 M18 146 V158 M50 146 V158 M80 146 V158',
-      role: 'soft',
-    },
-    { d: 'M84 70 C80 80 80 106 84 114 M90 68 C86 80 86 106 90 116' },
-    {
-      d: 'M90 70 C100 64 112 62 122 64 C132 62 142 66 144 74 C150 76 152 86 146 90 C152 92 152 102 146 106 C150 110 148 120 138 120 H100 C94 120 90 118 88 114',
-      role: 'accent',
-    },
-    {
-      d: 'M144 74 H128 M146 90 H126 M146 106 H126 M100 96 C110 86 122 82 130 84',
-      role: 'soft',
-    },
-    { d: 'M112 136 l14 -4 l2 8 l-14 4 z M126 132 l4 -3 l2 8 l-4 3' },
-    { d: 'M138 148 l12 2 l-1 7 l-12 -2 z' },
-    { d: 'M150 70 h10 M152 92 h8 M150 112 l8 4', role: 'ambient' },
-    { d: 'M-4 158 H164', role: 'ambient' },
-    shadow(110, 170, 40),
-  ],
+  // Water Seven, episode 313. Cropped hair, scar and square beard over the
+  // Fist of Love.
+  'monkey-d-garp': GARP,
 
   // The brigantine side on, bow to the left: the round hull rising to the
   // high stern, a square sail bellied on the foremast and a fore-and-aft sail
@@ -1420,51 +1411,6 @@ const HAT_ASIDE = 'translate(-8 34) scale(0.72)'
 /** The CP0 mask, drawn level and stood on its edge against the hat's brim. */
 const MASK_LEAN = 'translate(130 149) rotate(-10) scale(1)'
 
-/** Franky's fist on the forearm of the two years, from 517. */
-const FRANKY_FIST: Stroke[] = [
-  { d: 'M60 54 V24 Q60 14 70 14 H98 Q108 14 108 24 V54' },
-  {
-    d: 'M72 15 V34 M84 15 V34 M96 15 V34 M60 34 q6 6 12 0 q6 6 12 0 q6 6 12 0 q6 6 12 0',
-    role: 'soft',
-  },
-  { d: 'M60 46 H92 q6 0 6 -6', role: 'soft' },
-]
-
-/** That forearm's box, seen from its corner, without the star. */
-const FRANKY_BOX: Stroke[] = [
-  { d: 'M44 58 H98 V124 H44 Z' },
-  { d: 'M44 58 L58 49.6 M104 46 H118 L98 58 M118 46 V112 L98 124' },
-]
-
-/** The elbow hinge under the box, and its bolt. */
-const FRANKY_HINGE: Stroke[] = [
-  { d: 'M52 124 V144 Q52 150 58 150 H86 Q92 150 92 144 V124' },
-  { d: `${circle(72, 137, 8)} M67 142 l10 -10`, role: 'soft' },
-]
-
-/**
- * The forearm of the two years: a great box seen from its corner, the star
- * split by the edge and folded onto the far face, which is hatched; the
- * studded fist on top and the elbow hinge with its bolt below. The wrench
- * and the star-headed bolt lie beneath it. The opening shows it from 517,
- * the cover of ch. 598 in the manga, and it is back after the raid on
- * Onigashima.
- */
-const FRANKY_BOX_ARM: Stroke[] = [
-  ...FRANKY_FIST,
-  ...FRANKY_BOX,
-  {
-    d: 'M98 70 L100.6 82 L108.5 77.5 L102.2 90 L104.5 102.3 L98 98 L86.2 106.2 L90.4 92.5 L79 83.8 L93.3 83.5 Z',
-    role: 'accent',
-  },
-  {
-    d: 'M102 64 l12 -7 M104 70 l12 -7 M110 84 l6 -4 M110 92 l6 -4 M106 104 l10 -6 M102 112 l14 -8 M104 118 l12 -7',
-    role: 'ambient',
-  },
-  ...FRANKY_HINGE,
-  ...FRANKY_TOOLS,
-]
-
 /** Kaku's roof without the cap: the house, its tiles, the wind, the shadow. */
 const KAKU_ROOF: Stroke[] = [
   ...waterSevenArt.kaku.slice(0, 5),
@@ -1702,20 +1648,20 @@ export const waterSevenRedrawn: Redrawings = {
     },
   ],
   'monkey-d-garp': [
+    // Armament Haki at Hachinosu.
     {
-      // Galaxy Impact on Hachinosu (1114, ch. 1080): the same fist darkened
-      // to mark his Armament Haki.
       episode: 1114,
       chapter: 1080,
       value: [
-        ...waterSevenArt['monkey-d-garp'],
+        ...GARP,
         {
-          d: 'M103 69 l-9 15 M111 67 L92 95 M122 67 L94 105 M132 69 L99 115 M141 76 L111 116 M144 87 L122 116 M145 100 L134 116',
+          d: 'M41 163l18 25M49 156l23 32M62 155l11 15M81 154l9 12M101 155l9 11M48 180l5 6M97 173l6 7',
           role: 'ambient',
         },
       ],
     },
   ],
+
   'thousand-sunny': [
     {
       // Franky inflates the coating before the descent (522, ch. 602).
@@ -1841,85 +1787,43 @@ export const waterSevenRedrawn: Redrawings = {
       ],
     },
   ],
-  // The forearm of the two years: a great box seen from its corner, the star
-  // split by the edge and folded onto the far face, which is hatched; the
-  // studded fist on top and the elbow hinge with its bolt below. The wrench
-  // and the star-headed bolt lie beneath it. The opening shows it from 517,
-  // the cover of ch. 598 in the manga.
   'franky': [
-    { episode: 517, chapter: 598, value: FRANKY_BOX_ARM },
-    // The same box painted for the raid on Onigashima: both faces black,
-    // hatched, but for one broad white band across the middle, and no star.
-    // The fist, the elbow hinge and the tools are the same. He wears it from
-    // 978 (ch. 975); the box with the star is back from 1086 (ch. 1058).
+    // Box forearm.
+    { episode: 517, chapter: 598, value: FRANKY_STAR_ARM },
+    // The raid stripe.
     {
       episode: 978,
       chapter: 975,
       value: [
-        ...FRANKY_FIST,
-        ...FRANKY_BOX,
-        { d: 'M44 80 H98 L118 68 M44 102 H98 L118 90', role: 'accent' },
+        ...FRANKY_BUZZ,
+        ...FRANKY_CUFF,
+        { d: 'M33 167L96 161L126 168M33 178L96 183L126 176', role: 'accent' },
         {
-          d: 'M48 78 L66 60 M64 78 L82 60 M80 78 L96 62 M100 67.8 L116 58.2',
+          d: 'M38 161l5 4M50 160l5 4M62 159l5 4M74 158l5 4M86 157l5 4M40 181l5 5M54 182l5 5M68 183l5 5M82 184l5 5',
           role: 'ambient',
         },
-        {
-          d: 'M48 122 L66 104 M64 122 L82 104 M80 122 L96 106 M100 111.8 L116 102.2',
-          role: 'ambient',
-        },
-        ...FRANKY_HINGE,
-        ...FRANKY_TOOLS,
       ],
     },
-    { episode: 1086, chapter: 1058, value: FRANKY_BOX_ARM },
-    // The forearm Gerd makes him on Elbaf: a wide barrel standing upright in
-    // 3/4, ringed by two broad studded hoops, the section under the fist dark
-    // and hatched, the same fist on top. No star on it. The wrench and the
-    // star-headed bolt lie beneath it. He first wears it in 1165 (ch. 1135).
+    // Star restored.
+    { episode: 1086, chapter: 1058, value: FRANKY_STAR_ARM },
+    // Gerd’s studded barrel forearm.
     {
       episode: 1165,
       chapter: 1135,
       value: [
-        ...FRANKY_FIST,
+        ...FRANKY_BUZZ,
+        { d: 'M38 157Q80 143 122 157L125 184Q80 201 35 184Z' },
         {
-          d: 'M52 60 A32 9 0 0 1 60 54 M108 54 A32 9 0 0 1 116 60 M52 60 A32 9 0 0 0 116 60',
-        },
-        {
-          d: 'M58 75.8 L64 69 M74 78.6 L80 70.9 M90 78.9 L96 70.3 M106 76.9 L112 66.4',
-          role: 'ambient',
-        },
-        {
-          d: 'M52 60 V72 M52 84 V106 M52 118 V138 M116 60 V72 M116 84 V106 M116 118 V138',
-        },
-        {
-          d: 'M50 72 V84 M118 72 V84 M50 72 A34 9 0 0 0 118 72 M50 84 A34 9 0 0 0 118 84 M50 106 V118 M118 106 V118 M50 106 A34 9 0 0 0 118 106 M50 118 A34 9 0 0 0 118 118',
+          d: 'M38 157Q80 170 122 157M37 166Q80 179 123 166M36 176Q80 189 124 176',
           role: 'accent',
         },
         {
-          d: dots([
-            [56, 83.1],
-            [70, 86.2],
-            [84, 87],
-            [98, 86.2],
-            [112, 83.1],
-            [56, 117.1],
-            [70, 120.2],
-            [84, 121],
-            [98, 120.2],
-            [112, 117.1],
-          ]),
-          role: 'accent',
+          d: `${circle(52, 165, 2)} ${circle(79, 168, 2)} ${circle(106, 165, 2)} ${circle(52, 185, 2)} ${circle(79, 188, 2)} ${circle(106, 185, 2)}`,
         },
-        { d: 'M52 138 A32 9 0 0 0 116 138' },
-        { d: 'M60 90 V100 M60 124 V134', role: 'soft' },
-        {
-          d: 'M110 92 l4 -3 M110 100 l4 -3 M110 126 l4 -3 M110 134 l4 -3',
-          role: 'ambient',
-        },
-        ...FRANKY_TOOLS,
       ],
     },
   ],
+
   'rob-lucci': [
     {
       // His bull mask from the raid, laid beside the hat once he unmasks
@@ -1985,29 +1889,28 @@ export const waterSevenRedrawn: Redrawings = {
       ],
     },
   ],
-  // The same bicycle in 3/4 on the same sheet of ice, its back wheel resting
-  // against a pole planted at the ice's near corner. The pole flies a black flag with a ragged edge, hatched,
-  // never filled, and with no mark on it. At 736 (ch. 793) the Five Elders
-  // tell Sakazuki that Kuzan joining the Blackbeard Pirates is a stain on
-  // the Marines.
   'kuzan': [
+    // Bandanna, sunglasses and the dark flag of his new crew.
     {
       episode: 736,
       chapter: 793,
       value: [
-        ...KUZAN_BICYCLE,
-        { d: `${circle(16, 9, 3)} M16 12 V138` },
+        ...KUZAN_CURLS,
+        { d: 'M29 72Q23 19 80 19Q137 19 131 72Q80 56 29 72Z' },
+        { d: 'M42 56Q79 43 118 56M45 45Q60 39 87 39', role: 'soft' },
+        { d: `${circle(59, 89, 16)} ${circle(101, 89, 16)} M75 89H85` },
         {
-          d: 'M16 14 C37 8 63 22 89 14 L83 24 L91 32 L83 41 L91 48 L85 56 C63 64 39 50 16 56',
-        },
-        {
-          d: 'M25 50 l7 -28 M37 52 l8 -32 M49 54 l8 -32 M61 54 l8 -32 M73 52 l7 -28',
+          d: 'M51 83l13 13M58 81l10 10M93 83l13 13M100 81l10 10',
           role: 'ambient',
         },
-        ...KUZAN_ICE,
+        {
+          d: 'M31 192V146Q52 143 78 157Q98 166 130 149L118 168L128 177Q107 191 76 181Q50 168 31 175M65 136L80 149L96 136',
+          role: 'accent',
+        },
       ],
     },
   ],
+
   'kaku': [
     { episode: 243, chapter: 345, value: KAKU_CP9 },
     {
