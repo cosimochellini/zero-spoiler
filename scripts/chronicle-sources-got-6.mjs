@@ -1944,7 +1944,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
   'jorah-mormont': {
     '51:344': {
       source: EPISODE_51,
-      note: 'Show: the Dothraki Sea synopsis (GOT601): the search with Daario, Daario getting Jorah to admit that he loves Daenerys, the ram charred by Drogon’s fire, the right track, the hoof prints, Jorah realising that Dothraki have been there, the ring Daenerys dropped, the greyscale on his arm checked while Daario is not looking. No chapter of A Dance with Dragons is listed for it, so 344 orders it.',
+      note: 'Show: the Dothraki Sea synopsis (GOT601): the search with Daario, the ram charred by Drogon’s fire, the right track, the hoof prints, Jorah realising that Dothraki have been there, the ring Daenerys dropped; the Game of Thrones Wiki’s Jorah Mormont page for what comes first on the way: Daario getting Jorah to admit that he loves Daenerys, and the greyscale on his arm checked while Daario is not looking. No chapter of A Dance with Dragons is listed for it, so 344 orders it.',
     },
     '54:344': {
       source: EPISODE_54,
@@ -1958,7 +1958,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
   'daario-naharis': {
     '51:344': {
       source: EPISODE_51,
-      note: 'Show: the Dothraki Sea synopsis (GOT601): Daario and Jorah looking for Daenerys, Daario getting Jorah to admit that he loves her, the ram charred by Drogon’s fire, the right track, the hoof prints, Jorah realising that Dothraki have been there and finding the ring. No chapter of A Dance with Dragons is listed for it, so 344 orders it.',
+      note: 'Show: the Dothraki Sea synopsis (GOT601) and the Game of Thrones Wiki’s Jorah Mormont page (for the admission on the way): Daario and Jorah looking for Daenerys, Daario getting Jorah to admit that he loves her, the ram charred by Drogon’s fire, the right track, the hoof prints, Jorah realising that Dothraki have been there and finding the ring. No chapter of A Dance with Dragons is listed for it, so 344 orders it.',
     },
     '54:344': {
       source: EPISODE_54,

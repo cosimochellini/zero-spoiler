@@ -224,8 +224,8 @@ export const season3Chronicles = {
       [59, 344],
       { it: 'Non in vendita', en: 'Not for sale' },
       {
-        it: 'Missandei accompagna [[daenerys-targaryen|Daenerys]], [[tyrion-lannister|Tyrion]] e [[grey-worm|Verme Grigio]] all’incontro con tre padroni delle città schiaviste. Le loro condizioni sono che Daenerys e Tyrion potranno lasciare Meereen se gli Immacolati e Missandei saranno consegnati per essere rivenduti come schiavi, e se i draghi saranno uccisi. Daenerys risponde di essere venuta a offrire loro la resa, e [[drogon|Drogon]] arriva in volo da lei.',
-        en: 'Missandei goes with [[daenerys-targaryen|Daenerys]], [[tyrion-lannister|Tyrion]] and [[grey-worm|Grey Worm]] to meet three masters of the slaving cities. Their terms are that Daenerys and Tyrion may leave Meereen if the Unsullied and Missandei are handed over to be sold into slavery again, and the dragons are killed. Daenerys answers that she came to offer them their surrender, and [[drogon|Drogon]] flies in to meet her.',
+        it: 'Missandei accompagna [[daenerys-targaryen|Daenerys]], [[tyrion-lannister|Tyrion]] e [[grey-worm|Verme Grigio]] all’incontro con tre padroni delle città schiaviste. Le loro condizioni sono che Daenerys e Tyrion potranno lasciare Meereen se gli Immacolati e Missandei saranno consegnati per essere rivenduti come schiavi, e se i draghi saranno uccisi. Daenerys risponde di essere venuta a offrire loro la possibilità di arrendersi, e [[drogon|Drogon]] arriva in volo da lei.',
+        en: 'Missandei goes with [[daenerys-targaryen|Daenerys]], [[tyrion-lannister|Tyrion]] and [[grey-worm|Grey Worm]] to meet three masters of the slaving cities. Their terms are that Daenerys and Tyrion may leave Meereen if the Unsullied and Missandei are handed over to be sold into slavery again, and the dragons are killed. Daenerys answers that she came to offer them a chance to surrender, and [[drogon|Drogon]] flies in to meet her.',
       },
     ),
     onScreen(
