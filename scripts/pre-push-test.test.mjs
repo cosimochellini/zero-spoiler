@@ -6,7 +6,12 @@ import path from 'node:path'
 import process from 'node:process'
 import { describe, expect, it } from 'vitest'
 
-import { failureLines } from './pre-push-test.mjs'
+import {
+  failureLines,
+  GUARDS,
+  isContent,
+  selectTests,
+} from './pre-push-test.mjs'
 
 /**
  * Errors as Vitest reports them.
@@ -77,6 +82,70 @@ describe('failureLines', () => {
       'src/d.test.ts: beforeAll threw',
       'src/e.test.ts: Parse failure',
     ])
+  })
+})
+
+/**
+ * Every file is still there.
+ * @returns {boolean} Yes.
+ */
+const all = () => true
+
+describe('selectTests', () => {
+  it('runs the changed tests and the guards for a content-only diff', () => {
+    expect(
+      selectTests(
+        [
+          'src/data/series/game-of-thrones/records/season-6.chronicle.ts',
+          'scripts/chronicle-sources-got-6.mjs',
+          'docs/content-provenance/game-of-thrones.json',
+          'docs/chronicle-verification.md',
+          'src/i18n/dictionaries/game-of-thrones/en.ts',
+          'public/og/game-of-thrones/en/winterfell.png',
+          'scripts/og-images.manifest.json',
+          'src/server/archive/chronicle.test.ts',
+          'src/data/archive.test.ts',
+        ],
+        all,
+      ),
+    ).toEqual({
+      mode: 'content',
+      tests: ['src/server/archive/chronicle.test.ts', ...GUARDS],
+    })
+  })
+
+  it('keeps --changed when one file is code', () => {
+    expect(
+      selectTests(
+        [
+          'src/data/series/one-piece/records/wano.chronicle.ts',
+          'src/lib/view/arcs.ts',
+        ],
+        all,
+      ),
+    ).toEqual({ mode: 'changed' })
+  })
+
+  it('keeps --changed for an empty diff', () => {
+    expect(selectTests([], all)).toEqual({ mode: 'changed' })
+  })
+
+  it('does not ask for a deleted test', () => {
+    expect(
+      selectTests(
+        ['src/server/archive/gone.test.ts'],
+        (file) => file !== 'src/server/archive/gone.test.ts',
+      ),
+    ).toEqual({ mode: 'content', tests: GUARDS })
+  })
+
+  it('counts only the content folders as content', () => {
+    expect(isContent('src/data/series/one-piece/art/wano.ts')).toBe(false)
+    expect(isContent('src/data/series/one-piece/places.ts')).toBe(false)
+    expect(isContent('scripts/chronicle-verification.mjs')).toBe(false)
+    expect(isContent('src/i18n/translate.ts')).toBe(false)
+    expect(isContent('lefthook.yml')).toBe(false)
+    expect(isContent('scripts/pre-push-test.test.mjs')).toBe(true)
   })
 })
 
