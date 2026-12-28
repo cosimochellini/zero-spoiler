@@ -28,14 +28,12 @@
       "moro": "#1944",
       "quentyn-martell": "#1944",
       "tattered-prince": "#1944",
-      "skahaz-mo-kandaq": "#1944",
-      "randyll-tarly": "#1944"
+      "skahaz-mo-kandaq": "#1944"
     },
     "deathDrawing": {},
     "leadsNamed": {
       "season-6:moro": "#1944",
-      "season-6:quentyn-martell": "#1944",
-      "season-6:doran-martell": "#1944"
+      "season-6:quentyn-martell": "#1944"
     },
     "features": {
       "bounty": "ruling:src/lib/progress/series.ts",

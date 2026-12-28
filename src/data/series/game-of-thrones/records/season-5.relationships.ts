@@ -3421,8 +3421,8 @@ const dorne6 = {
     character: 'olenna-tyrell',
     type: { en: 'Ally', it: 'Alleata' },
     summary: {
-      en: 'Olenna Tyrell, in mourning for her son and grandchildren. In the Water Gardens Olenna cuts Obara short when Obara tries to speak, and hears Ellaria’s offer of an alliance against Cersei.',
-      it: 'Olenna Tyrell, in lutto per il figlio e i nipoti. Nei Giardini dell’Acqua Olenna zittisce Obara quando Obara prova a parlare, e ascolta l’offerta di Ellaria: un’alleanza contro Cersei.',
+      en: 'Olenna Tyrell, in mourning for her son and grandchildren. In the Water Gardens, when Obara tries to speak, Olenna mocks Obara’s name and looks, then hears Ellaria’s offer of an alliance against Cersei.',
+      it: 'Olenna Tyrell, in lutto per il figlio e i nipoti. Nei Giardini dell’Acqua, quando Obara prova a parlare, Olenna la deride per il nome e per l’aspetto, poi ascolta l’offerta di Ellaria: un’alleanza contro Cersei.',
     },
   },
   obaVarys60: {
