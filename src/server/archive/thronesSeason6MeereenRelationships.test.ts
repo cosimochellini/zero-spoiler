@@ -2627,8 +2627,16 @@ function listedSteps(owner: string): string[] {
   return [...steps].toSorted((a, b) => a.localeCompare(b))
 }
 
-/** Owners whose other medium another group's table pins. */
-const ONLY: Record<string, Unit> = { varys: 'episode' }
+/**
+ * Owners whose other medium another group's table pins: Varys's book
+ * epilogue is King's Landing's (#1963), Tyrion's and Jorah's book sides are
+ * Tyrion's road's (#1969).
+ */
+const ONLY: Record<string, Unit> = {
+  'jorah-mormont': 'episode',
+  'tyrion-lannister': 'episode',
+  'varys': 'episode',
+}
 
 /**
  * Owners whose show steps this group pins only from "The Broken Man" (57):
