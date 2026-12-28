@@ -333,8 +333,7 @@ jobs:
           Two pull requests that each pass alone can break main together, and every pull request opened after that inherits the failure (#1408).
 
           ## How to verify
-          - The CI run on the push that merges the fix is green on main.
-          - \`npm run check\` passes on main."
+          - The CI run on the push that merges the fix is green on main."
 
   # Cuts the release for every push to main, which in practice means every
   # squashed pull request. It does not wait for the gate, which runs beside it

@@ -45,13 +45,12 @@ Read only what the change needs:
 
 ## Checks
 
-CI's run on the ready pull request is the gate (owner, 2026-12-28). Before it,
-each push runs the pre-push hook in `lefthook.yml`: format and lint on the
-pushed files, and the tests the branch's changes need. CI skips a draft, so a
-draft's body lists the tests its last push ran. When the hook's test selection
-fans out to most of the suite, run the branch's changed test files and the
-spoiler guards yourself, then push with `LEFTHOOK_EXCLUDE=test git push`, which
-skips only the hook's test job:
+CI's run on the ready pull request is the gate (owner, 2026-12-28). Each push
+runs the **targeted tests**: the branch's changed test files plus the spoiler
+guards. Run them, then push with `LEFTHOOK_EXCLUDE=test git push`, which skips
+only the hook's test job; the hook's format and lint jobs still run. A plain
+`git push` does both once the hook's selection is exactly these tests (#2487).
+CI skips a draft, so a draft's body lists the tests its last push ran.
 
 ```sh
 npx vitest run <changed test files> src/data/leaks.test.ts \

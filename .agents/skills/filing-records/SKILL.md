@@ -118,9 +118,9 @@ Done when the test passes, and moving one gate or pin down by one makes it fail.
 - Update the Hunter x Hunter coverage paragraph under `## Series and routing` in `docs/architecture.md`.
 - Update the Hunter x Hunter line under "What's inside" in `README.md` when its coverage or a rounded number changes.
 
-**Push** as `CONTRIBUTING.md`, Checks says: the pre-push hook runs the targeted tests, and CI's run on the ready PR is the gate. List the tests the push ran in the PR body.
+**Test and push** as `CONTRIBUTING.md`, Checks says, and list the tests you ran in the PR body.
 
-Done when the targeted tests pass locally and the PR body lists them; the PR is ready to land once CI passes on it.
+Done when the targeted tests pass and the PR body lists them.
 
 ## 9. Probe a built page
 

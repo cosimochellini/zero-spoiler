@@ -13,7 +13,7 @@ A pull request lands in two parts: review rounds until no P0–P2 is left, then 
 - The prompt names the PR, lists the owner's decisions so the reviewer does not re-flag them, authorizes the Measure commands of `pr-reviewer.md` for this review, and asks for the full P0–P3 report as the reviewer's **final message**.
 - A P0, P1 or P2 finding is fixed without asking the owner. Push the fix, then start a new fresh round.
 - A finding marked `Structural: yes` gets one extra review with `pr-reviewer-structural` before the merge.
-- Each push runs the targeted tests of `CONTRIBUTING.md`, Checks; CI's run on the ready PR is the gate. CI skips a draft, so the reviewer reads no CI result: the PR body lists the tests the last push ran, and the reviewer builds only as Measure in `pr-reviewer.md` describes.
+- Push as `CONTRIBUTING.md`, Checks says. CI skips a draft, so the reviewer reads no CI result: the PR body lists the tests the last push ran, and the reviewer builds only as Measure in `pr-reviewer.md` describes.
 - When a round reports **no P0–P2**, the rounds are over. Fixing its P3 findings is your call; a P3 fix, whatever it touches, goes straight to the merge with no further round.
 
 Done when the last round reported no P0–P2 and every fix after it is pushed.

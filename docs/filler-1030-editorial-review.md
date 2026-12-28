@@ -89,9 +89,9 @@ does not clear the other entries.
    byte-identical to the baseline. Episode/chapter gates, kinds, titles, dates
    and every other entry must stay unchanged. Compare base/head `archive:table`
    output and `--dated-only` output separately, retaining order and duplicates.
-5. Run `npm run verify:filler` and `npm run check`. The filler verifier checks
-   classifications, titles and mappings, not these summaries' wording; its wiki
-   cache does not expire. Do not interpret a passing run as a fresh
+5. Run `npm run verify:filler`; CI passes on the ready PR. The filler verifier
+   checks classifications, titles and mappings, not these summaries' wording;
+   its wiki cache does not expire. Do not interpret a passing run as a fresh
    content-rights audit.
 
 The historical findings in the [#719 audit](content-provenance-audit.md) and the

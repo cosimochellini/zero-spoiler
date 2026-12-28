@@ -32,4 +32,4 @@ Everything below is for reviewers only: the squashed commit body is left blank.
 ## How to verify
 
 - [ ] The tests the last push ran pass:
-      <!-- the test files, or the hook's selection -->
+      <!-- the test files and the passed count -->
