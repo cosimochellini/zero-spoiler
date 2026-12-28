@@ -280,6 +280,48 @@ export const pin = stylex.defineVars({
 })
 
 /**
+ * A phone with large text: under 15 text widths across, a 390 px screen at 200%
+ * included and one of 240 px at the usual size not. The longest link kept on
+ * one line, the footer's in Italian, is wider than the page there (#2416).
+ */
+export const LARGE_TEXT = stylex.defineConsts({
+  phone: '@media (max-width: 14.99rem)',
+})
+
+/**
+ * The type scale for a heading or a name that takes the page's width: each
+ * step is `text`'s, until large text on a phone would leave its longest words
+ * no room on a line. It then stops at a share of the screen, which at 320 px
+ * is still over one and a half times the usual size, and never goes under the
+ * usual size, the `px` of each line: larger text may not end up smaller
+ * (WCAG 1.4.4, #2478). A word that is longer yet breaks.
+ */
+export const FIT = stylex.defineConsts({
+  xs: 'min(0.75rem, max(12px, 6.9vw))',
+  base: 'min(1rem, max(16px, 9.6vw))',
+  lg: 'min(1.25rem, max(20px, 9.6vw))',
+  xl: 'min(1.5625rem, max(25px, 12vw))',
+  display: 'min(clamp(2.5rem, 1.6vw + 1.6rem, 4rem), max(40px, 20vw))',
+  hero: 'min(clamp(3rem, 4.2vw + 1.2rem, 5.5rem), max(48px, 22.7vw))',
+})
+
+/**
+ * The room the bookmark form has, on its own box and not on the window: the
+ * dialog and the landing's card give it different widths, and `rem` follows
+ * the reader's text (#2478).
+ */
+export const ROOM = stylex.defineConsts({
+  // Under three unit names in a row, the longest in Italian: they stack. The
+  // landing's card at 320px and the usual text, 15.9rem, still holds them.
+  snug: '@container (max-width: 15.49rem)',
+  // As snug, and the number, still between its steppers, takes what they leave.
+  snugRow: '@container (min-width: 240px) and (max-width: 15.49rem)',
+  // Between the steppers the number would be under 40px, its usual size: it
+  // stands over them.
+  narrow: '@container (max-width: 239.99px)',
+})
+
+/**
  * The window in which a listing's control bar pins whole: wide and tall
  * enough to spare it. In a narrower or shorter one it pins only its folded
  * row (`ControlBar`), and a places index's group heads do not pin at all,

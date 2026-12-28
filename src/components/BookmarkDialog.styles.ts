@@ -4,15 +4,20 @@ import {
   color,
   dur,
   ease,
+  FIT,
   font,
+  LARGE_TEXT,
   leading,
   radius,
+  ROOM,
   rule,
   space,
   TAP,
   text,
 } from '~/styles/tokens.stylex'
 
+// Never wider than the box it is in, whatever stands in it.
+const ONE_COLUMN = 'minmax(0, 1fr)'
 const SHEET = '@media (max-width: 39.99rem)'
 const MOTION = '@media (prefers-reduced-motion: no-preference)'
 const SHEET_MOTION =
@@ -73,8 +78,12 @@ export const styles = stylex.create({
   // the close button pinned in the corner.
   panel: {
     gap: space.lg,
-    paddingInline: { [SHEET]: space.md, default: space.xl },
+    paddingInline: { [SHEET]: `min(${space.md}, 5vw)`, default: space.xl },
     display: 'grid',
+    // The implicit column grew to its widest line, and with large text took
+    // the number and Save past a phone's edge (#2478).
+    gridTemplateColumns: ONE_COLUMN,
+    overflowWrap: { [LARGE_TEXT.phone]: 'anywhere', default: 'normal' },
     paddingBlockEnd: {
       [SHEET]: `calc(${space.lg} + env(safe-area-inset-bottom))`,
       default: space.xl,
@@ -83,20 +92,27 @@ export const styles = stylex.create({
     position: 'relative',
   },
 
-  body: { gap: space.lg, display: 'grid' },
+  // The form's fields answer to its width (`ROOM`).
+  body: { gap: space.lg, containerType: 'inline-size', display: 'grid' },
   // The form while the QR code view is on show: out of the layout, the
   // keyboard and the accessibility tree, but still mounted, so its draft stays.
   away: { display: 'none' },
 
-  // The title clears the close button in the corner.
-  head: { gap: space.xs2, display: 'grid', paddingInlineEnd: space.xl },
+  // The head clears the close button in the corner. With large text on a phone
+  // only the title gives up that width, and the line under it takes it all.
+  head: {
+    gap: space.xs2,
+    display: 'grid',
+    paddingInlineEnd: { [LARGE_TEXT.phone]: 0, default: space.xl },
+  },
   title: {
     color: color.ink,
     fontFamily: font.display,
-    fontSize: text.xl,
+    fontSize: FIT.xl,
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,
+    paddingInlineEnd: { [LARGE_TEXT.phone]: space.xl, default: 0 },
   },
   lede: { color: color.muted, fontSize: text.base, lineHeight: leading.body },
   close: {
@@ -133,30 +149,60 @@ export const styles = stylex.create({
     borderWidth: rule.hair,
     backgroundColor: color.paper,
     display: 'grid',
-    gridTemplateColumns: 'repeat(3, minmax(0, 1fr))',
+    gridAutoRows: '1fr',
+    gridTemplateColumns: {
+      [ROOM.snug]: ONE_COLUMN,
+      default: 'repeat(3, minmax(0, 1fr))',
+    },
     position: 'relative',
   },
   // No fill, as ChoiceGroup's segments: the underline and the ink mark the
   // chosen unit (#1591).
   marker: {
     borderRadius: radius.input,
-    insetBlock: space.xs3,
     borderBlockEndColor: color.accent,
     borderBlockEndStyle: 'solid',
     borderBlockEndWidth: rule.fine,
+    insetBlockEnd: { [ROOM.snug]: 'auto', default: space.xs3 },
+    insetBlockStart: space.xs3,
     insetInlineStart: space.xs3,
     pointerEvents: 'none',
     position: 'absolute',
     transitionDuration: dur.short,
     transitionProperty: 'transform',
     transitionTimingFunction: ease.out,
-    width: `calc((100% - 2 * ${space.xs3}) / 3)`,
+    height: {
+      [ROOM.snug]: `calc((100% - 2 * ${space.xs3}) / 3)`,
+      default: 'auto',
+    },
+    width: {
+      [ROOM.snug]: `calc(100% - 2 * ${space.xs3})`,
+      default: `calc((100% - 2 * ${space.xs3}) / 3)`,
+    },
   },
-  trackWithoutSeasons: { gridTemplateColumns: 'repeat(2, minmax(0, 1fr))' },
-  markerWithoutSeasons: { width: `calc((100% - 2 * ${space.xs3}) / 2)` },
+  trackWithoutSeasons: {
+    gridTemplateColumns: {
+      [ROOM.snug]: ONE_COLUMN,
+      default: 'repeat(2, minmax(0, 1fr))',
+    },
+  },
+  markerWithoutSeasons: {
+    height: {
+      [ROOM.snug]: `calc((100% - 2 * ${space.xs3}) / 2)`,
+      default: 'auto',
+    },
+    width: {
+      [ROOM.snug]: `calc(100% - 2 * ${space.xs3})`,
+      default: `calc((100% - 2 * ${space.xs3}) / 2)`,
+    },
+  },
   markerAt0: { transform: 'none' },
-  markerAt1: { transform: 'translateX(100%)' },
-  markerAt2: { transform: 'translateX(200%)' },
+  markerAt1: {
+    transform: { [ROOM.snug]: 'translateY(100%)', default: 'translateX(100%)' },
+  },
+  markerAt2: {
+    transform: { [ROOM.snug]: 'translateY(200%)', default: 'translateX(200%)' },
+  },
   // The segment's states are read off the radio inside it with `:has()`. A
   // sibling selector written `:is(input:checked + &)` compiles to a `:scope`
   // that only ever matches the root, so the chosen unit and the keyboard
@@ -193,11 +239,11 @@ export const styles = stylex.create({
     width: '1px',
   },
   modeLabel: {
-    paddingInline: space.xs,
+    paddingInline: { [ROOM.snug]: space.xs3, default: space.xs },
     alignItems: 'center',
     cursor: 'pointer',
     display: 'flex',
-    fontSize: text.base,
+    fontSize: FIT.base,
     fontWeight: 600,
     justifyContent: 'center',
     lineHeight: leading.heading,

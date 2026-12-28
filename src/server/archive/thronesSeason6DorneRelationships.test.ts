@@ -318,7 +318,10 @@ const PINS: RelationshipPin[] = [
     unit: 'episode',
     at: 60,
     order: 344,
-    words: { en: 'cuts Obara short', it: 'zittisce Obara' },
+    words: {
+      en: 'mocks Obara’s name and looks',
+      it: 'la deride per il nome e per l’aspetto',
+    },
   },
   {
     owner: 'obara-sand',

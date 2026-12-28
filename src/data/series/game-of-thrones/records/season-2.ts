@@ -2523,6 +2523,7 @@ export const season2: ThronesSaga = {
     // 27; Game of Thrones Wiki and A Wiki of Ice and Fire, Randyll Tarly).
     'randyll-tarly': {
       relationships: season2Relationships['randyll-tarly'],
+      chronicle: season2Chronicles['randyll-tarly'], // #1980
       role: [
         {
           episode: 56,

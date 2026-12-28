@@ -18,7 +18,8 @@ export const stripStyles = stylex.create({
     borderBlockStyle: 'solid',
     gap: space.sm,
     paddingBlock: space.sm,
-    paddingInline: space.md,
+    // Large text on a phone needs the room more than the edges do.
+    paddingInline: `min(${space.md}, 6.7vw)`,
     alignItems: 'center',
     backgroundColor: color.paper2,
     borderBlockColor: color.accent,

@@ -13,6 +13,7 @@ import {
   color,
   dur,
   ease,
+  LARGE_TEXT,
   rule,
   space,
   TAP,
@@ -25,6 +26,11 @@ export const recordStyles = stylex.create({
     gap: space.xl2,
     paddingInline: space.md,
     display: 'grid',
+    // Large text on a phone: a line wider than the screen wraps, and a word
+    // that is breaks. The implicit column's floor is its widest child's
+    // min-content, which took every band and the map past the edge (#2416).
+    gridTemplateColumns: 'minmax(0, 1fr)',
+    overflowWrap: { [LARGE_TEXT.phone]: 'anywhere', default: 'normal' },
     paddingBlockEnd: space.xl3,
     paddingBlockStart: space.lg,
   },
@@ -54,7 +60,6 @@ export const recordStyles = stylex.create({
     transitionDuration: dur.micro,
     transitionProperty: 'color, text-decoration-color',
     transitionTimingFunction: ease.out,
-    whiteSpace: 'nowrap',
     minHeight: TAP.target,
   },
 })

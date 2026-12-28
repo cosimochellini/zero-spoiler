@@ -216,11 +216,10 @@ const styles = stylex.create({
     paddingBlock: space.sm,
     // The label carries the threshold, so the longest of them — `Change your
     // bookmark · CH 1044` — is what has to fit. At 320px it only does with the
-    // narrower padding: a chip label that wraps reads as a styling error, and
-    // `overflow-x: clip` on the document hides an overflow rather than letting
-    // the reader scroll to it.
+    // narrower padding: a chip label that wraps reads as a styling error. At
+    // 200% text it has to wrap, and the padding gives way first.
     paddingInline: {
-      'default': space.md,
+      'default': `min(${space.md}, 6.7vw)`,
       '@media (min-width: 40rem)': space.lg,
     },
     color: { 'default': color.accent, ':hover:not(:disabled)': color.ink },

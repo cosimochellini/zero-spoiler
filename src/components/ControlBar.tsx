@@ -124,6 +124,7 @@ function FoldedRow({
       <Button
         aria-label={searchLabel}
         onClick={onSearch}
+        sx={styles.search}
         variant="quiet"
       >
         <svg
@@ -202,6 +203,7 @@ const styles = stylex.create({
     backgroundColor: color.paper,
     boxShadow: GUTTERS,
     display: 'grid',
+    gridTemplateColumns: 'minmax(0, 1fr)',
     position: 'sticky',
     // Where it pins, under the site bar, as a length the script can read
     // back in pixels (`controlBarFold`); scrolled to, it also lands there.
@@ -240,5 +242,11 @@ const styles = stylex.create({
     justifyContent: 'space-between',
     minWidth: 0,
   },
-  summary: { overflow: 'hidden', textOverflow: 'ellipsis', minWidth: 0 },
+  search: { flexShrink: 0 },
+  summary: {
+    overflow: 'hidden',
+    textOverflow: 'ellipsis',
+    whiteSpace: 'nowrap',
+    minWidth: 0,
+  },
 })
