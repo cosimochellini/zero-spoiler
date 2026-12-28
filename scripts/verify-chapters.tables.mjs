@@ -283,6 +283,15 @@ export const ABILITY_SCENES = {
  * @type {Record<string, number>}
  */
 export const CHAPTER_KEPT = {
+  // #2024: Game of Thrones' bodies the chapter pages list only among their
+  // terms, which the check does not read. The City Watch opens where
+  // Catelyn's and Littlefinger's stories print it (Catelyn IV, chapter 19;
+  // owner, 2026-12-28); Littlefinger counts the Iron Bank among the crown's
+  // creditors in Eddard IV (chapter 21), and Cersei promises to restore the
+  // Faith Militant in Cersei VI of A Feast for Crows (chapter 254).
+  'city-watch': 19,
+  'iron-bank': 21,
+  'faith-militant': 254,
   // #2006: Zoro joins in chapter 6. The wiki's page gives no first chapter; it
   // says that the crew is first called so in chapter 212.
   'straw-hat-pirates': 6,
@@ -303,6 +312,25 @@ export const CHAPTER_KEPT = {
  * @type {Record<string, number>}
  */
 export const CHAPTER_LATE = {
+  // #2024: Game of Thrones' factions. The chapter pages list the Night's Watch
+  // and the Kingsguard among their terms, which the check does not read, and
+  // list Houses Frey, Bolton and Martell later than their synopses name them.
+  // The Watch's rangers argue in the prologue (chapter 1); the Kingsguard and
+  // House Bolton open at the gates of Jaime (Eddard I, chapter 5) and Roose
+  // Bolton (Bran VI, chapter 54), whose records print their names there.
+  // Tywin tells Tyrion that only the Freys and the Mallisters still stand
+  // against him (Tyrion VII, chapter 57), and Varys tells Eddard that the
+  // Martells lust for vengeance (Eddard XV, chapter 59).
+  'nights-watch': 1,
+  'kingsguard': 5,
+  'house-frey': 57,
+  'house-bolton': 54,
+  'house-martell': 59,
+  // #2024: the wiki dates both from A Dance with Dragons; the synopses name
+  // the Sand Snakes in The Captain of the Guards (chapter 228) and the Golden
+  // Company in The Soiled Knight (chapter 239) of A Feast for Crows.
+  'sand-snakes': 228,
+  'golden-company': 239,
   // #2006: Koby tells Luffy that he wants to join the Marines in chapter 2;
   // the wiki dates the first sight of them, chapter 3.
   'marines': 2,
@@ -348,6 +376,21 @@ export const CHAPTER_LATE = {
  * @type {Record<string, number>}
  */
 export const EPISODE_KEPT = {
+  // #2024: Game of Thrones' factions. Each house page's first citation dates
+  // a later scene. Lysa's letter accuses the Lannisters in episode 1; the
+  // rest open at the gates of the records that print their names: Jaime's
+  // (the Kingsguard) and Theon's (episode 1), Lysa's and Loras's (episode
+  // 5), Walder Frey's (episode 9) and Roose Bolton's (episode 14).
+  'house-lannister': 1,
+  'kingsguard': 1,
+  'house-greyjoy': 1,
+  'house-arryn': 5,
+  'house-tyrell': 5,
+  'house-frey': 9,
+  'house-bolton': 14,
+  // #2024: the Watch brings Catelyn to Littlefinger in episode 3, where his
+  // story prints its name (owner, 2026-12-28); the wiki dates a later scene.
+  'city-watch': 3,
   // #2006: the same scenes as in `CHAPTER_LATE`; the wiki gives episodes 78
   // and 91.
   'alabasta-kingdom': 65,

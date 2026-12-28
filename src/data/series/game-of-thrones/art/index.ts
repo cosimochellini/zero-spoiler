@@ -12,6 +12,7 @@ import { BROTHERHOOD_DRAWINGS, brotherhoodRedrawn } from './brotherhood'
 import { COURT_DRAWINGS, courtRedrawn } from './court'
 import { DORNE_DRAWINGS, dorneRedrawn } from './dorne'
 import { DRAGON_SIGIL, ESSOS_DRAWINGS, essosRedrawn } from './essos'
+import { FACTION_DRAWINGS } from './factions'
 import { IRONBORN_DRAWINGS, ironbornRedrawn } from './ironborn'
 import { NORTH_DRAWINGS, northRedrawn } from './north'
 import { OLDTOWN_DRAWINGS, oldtownRedrawn } from './oldtown'
@@ -227,7 +228,8 @@ const GOBLET: Stroke[] = [
  * Balon's, the Hound's, the Blackfish's and the three Freys', are drawn
  * already, in the files of the casts that first filed them (checked by
  * #1960). So every sixth-stage record has its own drawing and the
- * placeholder bust is gone.
+ * placeholder bust is gone. The houses and sworn bodies filed as factions
+ * (#2024) are drawn in `factions.ts`.
  * `satisfies` rather than an annotation, so `ArtId` below stays the literal
  * keys.
  */
@@ -250,6 +252,7 @@ export const DRAWINGS = {
   ...BRAAVOS_DRAWINGS,
   ...OLDTOWN_DRAWINGS,
   ...ROAD_DRAWINGS,
+  ...FACTION_DRAWINGS,
   'eddard-stark': ICE_STANDING,
   'jon-snow': RUNT,
   'tyrion-lannister': GOBLET,

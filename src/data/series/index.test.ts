@@ -473,6 +473,13 @@ function isArc(entity: Entity): boolean {
   return entity.kind === 'arc'
 }
 
+/**
+ * The series whose factions are filed and whose members are not tagged yet:
+ * Game of Thrones files its houses (#2024) before each stage tags their
+ * members (#2026 to #2031). The first tag fails the test until it leaves.
+ */
+const UNTAGGED = new Set(['game-of-thrones'])
+
 describe.each(LOADED_SERIES)(
   'the archive of $slug',
   ({ archive, description, folder, lastAdaptedChapter, open }) => {
@@ -704,7 +711,8 @@ describe.each(LOADED_SERIES)(
       const nenUsers = dossiers.filter(({ nen }) => nen !== undefined)
       // A series tags its affiliations for its fruit album's groups or for
       // its faction records (#2005); until then its groups are the ranks
-      // page's alone (Hunter x Hunter, #1441) and it tags none.
+      // page's alone (Hunter x Hunter, #1441) and it tags none. A series in
+      // `UNTAGGED` files its factions before it tags them.
       const tagged = dossiers
         .flatMap(({ affiliation }) => affiliation)
         .filter(({ factions }) => (factions?.length ?? 0) > 0)
@@ -722,7 +730,8 @@ describe.each(LOADED_SERIES)(
       expect(eaters.length > 0).toBe(features.fruits)
       expect(nenUsers.length > 0).toBe(features.nen)
       expect(tagged.length > 0).toBe(
-        features.factions || kinds.includes('faction'),
+        (features.factions || kinds.includes('faction'))
+          && !UNTAGGED.has(folder),
       )
     })
 

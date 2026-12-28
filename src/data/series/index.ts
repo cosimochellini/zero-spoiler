@@ -1,4 +1,5 @@
 import type { PlaceWords, SeriesArchive } from '~/data/types'
+import { GAME_OF_THRONES_GROUPS } from '~/i18n/dictionaries/game-of-thrones/groups'
 import { HUNTER_X_HUNTER_GROUPS } from '~/i18n/dictionaries/hunter-x-hunter/groups'
 import { FACTION_LABELS } from '~/i18n/dictionaries/one-piece/factions'
 import type { Locale } from '~/i18n/locales'
@@ -116,6 +117,7 @@ const GAME_OF_THRONES: ListedSeries = {
   slug: GAME_OF_THRONES_SERIES.slug,
   folder: 'game-of-thrones',
   open: true,
+  groups: GAME_OF_THRONES_GROUPS,
   placeWords: GAME_OF_THRONES_PLACE_WORDS,
   wiki: {
     en: 'https://iceandfire.fandom.com/api.php',
