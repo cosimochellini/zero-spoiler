@@ -187,6 +187,87 @@ export const season3Chronicles = {
         en: 'With [[daenerys-targaryen|Daenerys]] gone, Missandei brings [[grey-worm|Grey Worm]] to [[tyrion-lannister|Tyrion]], [[jorah-mormont|Jorah]] and [[daario-naharis|Daario]], who are arguing. Missandei tries to explain how Tyrion saved her without using the High Valyrian word for “dwarf”, and Tyrion corrects her. Jorah and Daario decide to go after the queen, and Daario tells the others to stay: Missandei, as Daenerys’s closest confidante, is needed to help Grey Worm and Tyrion run Meereen while the queen is away.',
       },
     ),
+    // The sixth stage, Meereen and the Dothraki (#1977).
+    onScreen(
+      [52, 277],
+      { it: 'Draghi che non mangiano', en: 'Dragons that will not eat' },
+      {
+        it: 'Missandei e [[grey-worm|Verme Grigio]] dicono a [[tyrion-lannister|Tyrion]] che [[rhaegal|Rhaegal]] e [[viserion|Viserion]] non mangiano da quando [[daenerys-targaryen|Daenerys]] è partita. Tyrion spiega che i draghi in cattività deperiscono e che probabilmente torneranno a mangiare se verranno liberati dalle catene. Aggiunge che i draghi sono abbastanza intelligenti da ricordare gli amici, e che probabilmente non faranno del male a Missandei, che ha passato tanto tempo con loro quando erano piccoli. Poi Tyrion scende sotto la piramide per liberarli.',
+        en: 'Missandei and [[grey-worm|Grey Worm]] tell [[tyrion-lannister|Tyrion]] that [[rhaegal|Rhaegal]] and [[viserion|Viserion]] have not been eating since [[daenerys-targaryen|Daenerys]] left. Tyrion explains that dragons do not do well in captivity and will probably eat again if they are unchained. He adds that dragons are clever enough to remember their friends, and that they will probably not harm Missandei, who spent so much time with them when they were small. Then Tyrion goes down beneath the pyramid to free them.',
+      },
+    ),
+    onScreen(
+      [53, 344],
+      { it: 'Chi paga l’Arpia', en: 'Who pays the Harpy' },
+      {
+        it: 'Missandei e [[grey-worm|Verme Grigio]] non sono interessati quando [[tyrion-lannister|Tyrion]] cerca di passare il tempo con chiacchiere e giochi. [[varys|Varys]] porta la notizia che i padroni di Yunkai e di Astapor e la città di Volantis finanziano in segreto i Figli dell’Arpia. Verme Grigio vuole attaccarli, ma Missandei lo sconsiglia, perché Meereen resterebbe senza protezione. Tyrion chiede invece a Varys di mandare un messaggio a tutti e tre tramite i suoi uccelletti.',
+        en: 'Missandei and [[grey-worm|Grey Worm]] are not interested when [[tyrion-lannister|Tyrion]] tries to pass the time with small talk and games. [[varys|Varys]] brings word that the masters of Yunkai and Astapor and the city of Volantis are secretly funding the Sons of the Harpy. Grey Worm wants to attack them, but Missandei advises against it, since it would leave Meereen unprotected. Tyrion instead asks Varys to send the three a message through his little birds.',
+      },
+    ),
+    onScreen(
+      [54, 322],
+      { it: 'Schiavo per un giorno', en: 'One day a slave' },
+      {
+        it: 'Mentre gli inviati delle città schiaviste entrano nel porto di Meereen, [[tyrion-lannister|Tyrion]] dice di capire gli schiavi perché lo è stato per un giorno; Missandei risponde che lui non ha conosciuto la schiavitù. Quando Missandei difende la regina per aver liberato gli schiavi, i padroni rispondono che la schiavitù esiste da secoli. Tyrion offre loro sette anni per abolirla. Missandei e [[grey-worm|Verme Grigio]] chiedono che venga abolita subito, ma quando alcuni liberti protestano nella sala del trono, i due sostengono Tyrion davanti a loro, e solo in privato lo avvertono che i padroni lo raggireranno.',
+        en: 'As envoys of the slaving cities sail into Meereen, [[tyrion-lannister|Tyrion]] says that he can understand slaves because he was one for a day; Missandei answers that he has not known slavery. When Missandei defends the queen for freeing the slaves, the masters answer that slavery has existed for centuries. Tyrion offers them seven years to end it. Missandei and [[grey-worm|Grey Worm]] insist on abolition, but when freedmen in the throne room protest, the two back Tyrion in front of them, and only in private warn him that the masters will outmanoeuvre him.',
+      },
+    ),
+    onScreen(
+      [58, 342],
+      { it: 'La flotta degli schiavisti', en: 'The slavers’ fleet' },
+      {
+        it: 'Nella Grande Piramide [[tyrion-lannister|Tyrion]] convince Missandei e [[grey-worm|Verme Grigio]] a bere del vino in onore della regina. Missandei, che lo trova buono, racconta una barzelletta su due interpreti, e ride quando Verme Grigio ne fa una tutta sua. Poi comincia il bombardamento. È arrivata una grande flotta di Astapor, di Yunkai e di Volantis, e Missandei dice a Tyrion che gli schiavisti sono venuti a riprendersi ciò che considerano loro. Tyrion affida il comando a Verme Grigio, e i tre scoprono che [[daenerys-targaryen|Daenerys]] è tornata in groppa a [[drogon|Drogon]].',
+        en: 'In the Great Pyramid, [[tyrion-lannister|Tyrion]] talks Missandei and [[grey-worm|Grey Worm]] into drinking wine in the queen’s honour. Enjoying it, Missandei tells a joke about two translators, and laughs when Grey Worm makes one of his own. Then the bombardment starts. A great fleet from Astapor, Yunkai and Volantis has come, and Missandei tells Tyrion that the slavers have come to take back their property. Tyrion hands command to Grey Worm, and they find that [[daenerys-targaryen|Daenerys]] has returned on [[drogon|Drogon]].',
+      },
+    ),
+    onScreen(
+      [59, 344],
+      { it: 'Non in vendita', en: 'Not for sale' },
+      {
+        it: 'Missandei accompagna [[daenerys-targaryen|Daenerys]], [[tyrion-lannister|Tyrion]] e [[grey-worm|Verme Grigio]] all’incontro con tre padroni delle città schiaviste. Le loro condizioni sono che Daenerys e Tyrion potranno lasciare Meereen se gli Immacolati e Missandei saranno consegnati per essere rivenduti come schiavi, e se i draghi saranno uccisi. Daenerys risponde di essere venuta a offrire loro la possibilità di arrendersi, e [[drogon|Drogon]] arriva in volo da lei.',
+        en: 'Missandei goes with [[daenerys-targaryen|Daenerys]], [[tyrion-lannister|Tyrion]] and [[grey-worm|Grey Worm]] to meet three masters of the slaving cities. Their terms are that Daenerys and Tyrion may leave Meereen if the Unsullied and Missandei are handed over to be sold into slavery again, and the dragons are killed. Daenerys answers that she came to offer them a chance to surrender, and [[drogon|Drogon]] flies in to meet her.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Verso ovest', en: 'Sailing west' },
+      {
+        it: 'Missandei è sul ponte della nave ammiraglia con [[daenerys-targaryen|Daenerys]], [[tyrion-lannister|Tyrion]] e [[varys|Varys]]; Varys sta subito dietro la regina, accanto a Missandei. Daenerys veste il nero di Casa Targaryen. [[drogon|Drogon]], [[rhaegal|Rhaegal]] e [[viserion|Viserion]] sorvolano la flotta che porta verso Westeros i dothraki, gli uomini di ferro, i dorniani, gli uomini dell’Altopiano e gli Immacolati.',
+        en: 'Missandei stands on the deck of the flagship with [[daenerys-targaryen|Daenerys]], [[tyrion-lannister|Tyrion]] and [[varys|Varys]]; Varys is just behind the queen, beside Missandei. Daenerys wears the black of House Targaryen. [[drogon|Drogon]], [[rhaegal|Rhaegal]] and [[viserion|Viserion]] fly over the fleet, which carries the Dothraki, the ironborn, Dornishmen, men of the Reach and the Unsullied toward Westeros.',
+      },
+    ),
+    inBooks(
+      [52, 283],
+      { it: 'Più al sicuro con la regina', en: 'Safer with the queen' },
+      {
+        it: 'I Figli dell’Arpia uccidono nove persone, tra cui degli Immacolati, per le strade di Meereen, e uno dei morti è un fratello di Missandei. Quella notte [[daenerys-targaryen|Daenerys]] offre a Missandei la possibilità di tornare a casa, a Naath, ma Missandei risponde che si sente più al sicuro con la regina, e resta.',
+        en: 'The Sons of the Harpy kill nine people, Unsullied among them, in the streets of Meereen, and one of the dead is a brother of Missandei’s. That night [[daenerys-targaryen|Daenerys]] offers Missandei the chance to go home to Naath, but Missandei answers that she feels safer with the queen, and stays.',
+      },
+    ),
+    inBooks(
+      [54, 322],
+      { it: 'Racconti di Naath', en: 'Talk of Naath' },
+      {
+        it: 'Dopo il banchetto della pace, [[hizdahr-zo-loraq|Hizdahr]] arriva ubriaco nel letto di [[daenerys-targaryen|Daenerys]] e si addormenta. Missandei entra, trova la regina infelice e la consola, parlandole della sua terra, Naath. Alla fine Daenerys si addormenta, temendo il mattino, quando le arene riapriranno e scorrerà il sangue.',
+        en: 'After the peace feast, [[hizdahr-zo-loraq|Hizdahr]] comes drunk to [[daenerys-targaryen|Daenerys]]’s bed and falls asleep. Missandei comes in, finds the queen unhappy and comforts her, talking of her home, Naath. At last Daenerys falls asleep, dreading the morning, when the fighting pits will reopen and blood will be spilled.',
+      },
+    ),
+    inBooks(
+      [58, 327],
+      { it: 'Non ci lascerebbe', en: 'She would not leave us' },
+      {
+        it: 'Partita la regina in groppa a [[drogon|Drogon]], Missandei è l’unica dei suoi servitori rimasta negli appartamenti reali. Trova [[barristan-selmy|ser Barristan]] immerso nei suoi pensieri, e gli dice che la regina non se ne andrebbe senza di loro. Poi gli riferisce un messaggio: [[skahaz-mo-kandaq|Skahaz]] desidera incontrarlo in segreto.',
+        en: 'With the queen gone on [[drogon|Drogon]]’s back, Missandei is the only one of her servants left in the royal apartments. She finds [[barristan-selmy|Ser Barristan]] brooding, and tells him that the queen would not leave without them. Then she gives him a message: [[skahaz-mo-kandaq|Skahaz]] wishes to meet with him in secret.',
+      },
+    ),
+    inBooks(
+      [58, 342],
+      { it: 'Tre giorni', en: 'Three days' },
+      {
+        it: 'Missandei è l’unica che aiuta [[barristan-selmy|ser Barristan]] a curare [[quentyn-martell|Quentyn Martell]], ustionato dai draghi, nel letto della regina; nessuno dei coppieri è disposto a farlo, e i guaritori non vengono mai. Dopo tre giorni Quentyn muore. Missandei chiede che cosa si farà del suo corpo, e Barristan risponde che troveranno un modo per rimandarlo a casa, a Dorne. Lei gli dice di dormire un po’, perché dorme molto poco.',
+        en: 'Missandei is the only one who helps [[barristan-selmy|Ser Barristan]] tend [[quentyn-martell|Quentyn Martell]], burned by the dragons, in the queen’s bed; none of the cupbearers is willing, and the healers never come. After three days Quentyn dies. Missandei asks what is to be done with his body, and Barristan answers that they will find a way to send him home to Dorne. She tells him to get some sleep, as he sleeps very little.',
+      },
+    ),
   ],
   'kraznys-mo-nakloz': [
     inBooks(
@@ -307,6 +388,71 @@ export const season3Chronicles = {
         en: 'With [[daenerys-targaryen|Daenerys]] flown away on [[drogon|Drogon]], [[missandei|Missandei]] brings Grey Worm, still recovering from his wounds, to the queen’s advisers, where [[tyrion-lannister|Tyrion]], [[jorah-mormont|Jorah]] and [[daario-naharis|Daario]] are arguing. Drogon was seen carrying Daenerys north, and Jorah and Daario will go in search of her. Grey Worm offers to go with them, but Daario refuses: Grey Worm is needed to command the Unsullied and keep the city under control. With Missandei’s help, Grey Worm and Tyrion are to hold Meereen until Daenerys returns.',
       },
     ),
+    // The sixth stage, Meereen and the Dothraki (#1977).
+    onScreen(
+      [52, 277],
+      { it: 'Il digiuno dei draghi', en: 'Not eating' },
+      {
+        it: 'Verme Grigio e [[missandei|Missandei]] dicono a [[tyrion-lannister|Tyrion]] che [[rhaegal|Rhaegal]] e [[viserion|Viserion]] non mangiano nulla da quando [[daenerys-targaryen|Daenerys]] è partita. Tyrion risponde che i draghi in cattività deperiscono, e che probabilmente torneranno a mangiare se verranno liberati dalle catene. Dice anche che i draghi ricordano gli amici, quindi probabilmente non faranno del male a Missandei, che ha passato tanto tempo con loro quando erano piccoli. Poi Tyrion scende sotto la piramide per liberarli.',
+        en: 'Grey Worm and [[missandei|Missandei]] tell [[tyrion-lannister|Tyrion]] that [[rhaegal|Rhaegal]] and [[viserion|Viserion]] have eaten nothing since [[daenerys-targaryen|Daenerys]] left. Tyrion answers that dragons do not do well in captivity, and that they will probably start eating again if they are unchained. He also says that dragons remember their friends, so they will probably not hurt Missandei, who spent so much time with them when they were young. Tyrion then goes down beneath the pyramid to unchain them.',
+      },
+    ),
+    onScreen(
+      [53, 344],
+      { it: 'Attaccare le città', en: 'Attack the cities' },
+      {
+        it: 'Verme Grigio e [[missandei|Missandei]] rifiutano le chiacchiere e i giochi di [[tyrion-lannister|Tyrion]]. [[varys|Varys]] torna con i nomi di chi finanzia in segreto i Figli dell’Arpia: i padroni di Yunkai e di Astapor e la città di Volantis. Verme Grigio vuole attaccare quelle città, ma Missandei avverte che Meereen resterebbe senza protezione. Tyrion chiede invece a Varys di mandare loro un messaggio tramite i suoi uccelletti.',
+        en: 'Grey Worm and [[missandei|Missandei]] turn down [[tyrion-lannister|Tyrion]]’s small talk and games. [[varys|Varys]] returns with the names of those secretly funding the Sons of the Harpy: the masters of Yunkai and Astapor and the city of Volantis. Grey Worm wants to attack those cities, but Missandei warns that it would leave Meereen unprotected. Tyrion asks Varys to send them a message through his little birds instead.',
+      },
+    ),
+    onScreen(
+      [54, 322],
+      { it: 'Trattative con i padroni', en: 'Talks with the masters' },
+      {
+        it: 'Mentre gli inviati di Astapor, di Yunkai e di Volantis entrano nel porto, Verme Grigio vorrebbe usare la forza. All’incontro [[tyrion-lannister|Tyrion]] offre ai padroni sette anni per abolire la schiavitù, con un compenso per le perdite, se smetteranno di sostenere i Figli dell’Arpia. Verme Grigio e [[missandei|Missandei]] insistono perché la schiavitù finisca. Nella sala del trono alcuni liberti diffidano di Tyrion e si rivolgono a Verme Grigio e a Missandei, che lo sostengono entrambi in pubblico. In privato avvertono Tyrion che i padroni lo raggireranno.',
+        en: 'As the envoys of Astapor, Yunkai and Volantis enter the harbour, Grey Worm argues for using force. At the meeting [[tyrion-lannister|Tyrion]] offers the masters seven years to end slavery, with payment for their losses, if they stop backing the Sons of the Harpy. Grey Worm and [[missandei|Missandei]] insist that slavery must end. Freedmen in the throne room distrust Tyrion and look to Grey Worm and Missandei, who both back him in public. In private they warn Tyrion that the masters will outmanoeuvre him.',
+      },
+    ),
+    onScreen(
+      [58, 342],
+      { it: 'La barzelletta peggiore', en: 'The worst joke' },
+      {
+        it: '[[tyrion-lannister|Tyrion]] convince Verme Grigio e [[missandei|Missandei]] a bere con lui nella Grande Piramide. Verme Grigio si lamenta del sapore, e non capisce che cosa sia una barzelletta. Quando Missandei ne racconta una, lui dice che è la peggiore che abbia mai sentito, poi rivela che stava scherzando, e sorride. Poi una flotta di Astapor, di Yunkai e di Volantis comincia a bombardare la città. Tyrion ammette che la diplomazia ha fallito e lascia il comando a Verme Grigio; Verme Grigio vuole difendere la piramide invece di combattere sulla spiaggia. Allora [[daenerys-targaryen|Daenerys]] atterra in groppa a [[drogon|Drogon]].',
+        en: '[[tyrion-lannister|Tyrion]] gets Grey Worm and [[missandei|Missandei]] to drink with him in the Great Pyramid. Grey Worm complains of the taste, and does not understand what a joke is. When Missandei tells one, he says it is the worst he has ever heard, then reveals that he was joking, and smiles. Then a fleet from Astapor, Yunkai and Volantis begins to bombard the city. Tyrion admits that diplomacy has failed and lets Grey Worm take command; Grey Worm means to defend the pyramid rather than fight on the beach. Then [[daenerys-targaryen|Daenerys]] lands on [[drogon|Drogon]].',
+      },
+    ),
+    onScreen(
+      [59, 344],
+      { it: 'Due gole', en: 'Two throats' },
+      {
+        it: 'Verme Grigio è al fianco di [[daenerys-targaryen|Daenerys]] quando tre padroni chiedono gli Immacolati, [[missandei|Missandei]] e i draghi. Dopo che i draghi hanno bruciato alcune delle loro navi, i soldati dei padroni li abbandonano su invito di Verme Grigio. [[tyrion-lannister|Tyrion]] dice che uno dei tre deve morire. Gli altri due indicano quello di nascita più umile, che si inginocchia e implora Verme Grigio di risparmiarlo; Verme Grigio invece taglia la gola agli altri due, tra cui [[grazdan-mo-eraz|Razdal mo Eraz]], con un solo colpo di pugnale.',
+        en: 'Grey Worm stands with [[daenerys-targaryen|Daenerys]] when three masters demand the Unsullied, [[missandei|Missandei]] and the dragons. After the dragons burn some of their ships, the masters’ soldiers abandon them at Grey Worm’s invitation. [[tyrion-lannister|Tyrion]] says that one of the three must die. The other two offer up the lowest-born of them, who kneels and begs Grey Worm for his life; Grey Worm instead cuts the throats of the other two, [[grazdan-mo-eraz|Razdal mo Eraz]] among them, with one stroke of his dagger.',
+      },
+    ),
+    inBooks(
+      [55, 302],
+      { it: 'Astapor in fiamme', en: 'Astapor burning' },
+      {
+        it: 'Verme Grigio porta una notizia a [[daenerys-targaryen|Daenerys]]: i primi profughi di Astapor stanno arrivando a Meereen, e Astapor brucia. Molti superstiti si sono ammalati di dissenteria durante l’assedio, e dicono di aver aspettato ogni giorno che la regina venisse a salvarli. Daenerys non vuole farli entrare in città, e li fa tenere in un campo fuori dalle mura finché la malattia non sarà passata.',
+        en: 'Grey Worm comes to [[daenerys-targaryen|Daenerys]] with news: the first refugees from Astapor are reaching Meereen, and Astapor is burning. Many of the survivors caught the bloody flux during the siege, and they say that they waited every day for the queen to come and save them. Daenerys will not let them into the city, and has them kept in a camp outside the walls until the flux passes.',
+      },
+    ),
+    inBooks(
+      [54, 308],
+      { it: 'Lavati nel mare', en: 'Washed in the sea' },
+      {
+        it: '[[daenerys-targaryen|Daenerys]] manda a chiamare Verme Grigio e cinquanta Immacolati perché la aiutino tra gli astapori che muoiono di dissenteria fuori da Meereen: devono lavare e sfamare i vivi e bruciare i morti. Verme Grigio le chiede il permesso di lasciare che alcuni Immacolati si bagnino poi nel mare, per essere purificati dalla loro dea.',
+        en: '[[daenerys-targaryen|Daenerys]] sends for Grey Worm and fifty Unsullied to help her among the Astapori dying of the flux outside Meereen: to wash and feed the living and burn the dead. Grey Worm asks her leave to let some of the Unsullied bathe in the sea afterwards, to be purified by their goddess.',
+      },
+    ),
+    inBooks(
+      [58, 342],
+      { it: 'Nel consiglio', en: 'On the council' },
+      {
+        it: 'Verme Grigio siede nel consiglio che governa Meereen in assenza della regina, sotto [[barristan-selmy|ser Barristan]], con i capitani delle compagnie di liberti e [[strong-belwas|Belwas il Forte]]. Vengono a sapere che [[quentyn-martell|Quentyn Martell]] è morto, e tengono chiuse le arene perché il rumore e il sangue non attirino i draghi. Poiché Yunkai non accetterà altro che la morte dei draghi, preparano la battaglia: dove schierare gli uomini, che cosa colpire e come usare al meglio gli Immacolati.',
+        en: 'Grey Worm sits on the council that rules Meereen in the queen’s absence, under [[barristan-selmy|Ser Barristan]], with the captains of the freedmen’s companies and [[strong-belwas|Strong Belwas]]. They learn that [[quentyn-martell|Quentyn Martell]] has died, and keep the fighting pits closed so that the noise and the blood do not draw the dragons. Since Yunkai will accept nothing but the dragons’ deaths, they plan battle: where to send their men, what to strike, and how best to use the Unsullied.',
+      },
+    ),
   ],
   'grazdan-mo-eraz': [
     onScreen(
@@ -323,6 +469,23 @@ export const season3Chronicles = {
       {
         it: 'L’inviato dei Saggi Padroni arriva all’accampamento di [[daenerys-targaryen|Daenerys]] fuori Yunkai con uno scrigno d’oro, perché lei lasci in pace la città. Minaccia che Yunkai ridurrà in schiavitù i sopravvissuti, e che lei renderebbe bene come schiava di piacere in una delle Città Libere. A un ordine di Daenerys, Drogon dà fuoco al tokar dell’inviato, che protesta: gli era stato promesso un salvacondotto. Yunkai riempirà il cielo di frecce, dice: non è difficile uccidere un drago. Più difficile che uccidere uno schiavista, risponde Daenerys, e lo rimanda indietro con il suo oro.',
         en: 'The envoy of the Wise Masters comes to [[daenerys-targaryen|Daenerys]]’s camp outside Yunkai with a chest of gold, to make her leave the city alone. He warns that Yunkai will enslave the survivors, and that she would fetch a good price as a bedslave in one of the Free Cities. At her word, Drogon sets his tokar alight, and he protests that he was promised safe conduct. Yunkai will fill the air with arrows, he says: it is not so hard to kill a dragon. Harder than to kill a slaver, Daenerys answers, and sends him away with his gold.',
+      },
+    ),
+    // The sixth stage, Meereen and the Dothraki (#1977).
+    onScreen(
+      [54, 322],
+      { it: 'Un’offerta per la regina', en: 'An offer for the queen' },
+      {
+        it: 'Razdal mo Eraz arriva a Meereen dal mare con gli inviati di Astapor e di Volantis, per incontrare [[tyrion-lannister|Tyrion]], [[grey-worm|Verme Grigio]], [[missandei|Missandei]] e [[varys|Varys]]. I padroni offrono di pagare la regina perché lasci la Baia degli Schiavisti. Quando Missandei difende la regina per aver liberato gli schiavi, Razdal risponde che la schiavitù esiste da secoli. Tyrion offre sette anni per abolirla, con un compenso ai padroni per le perdite, se smetteranno di sostenere i Figli dell’Arpia, e lascia loro il tempo di pensarci.',
+        en: 'Razdal mo Eraz comes to Meereen by sea with envoys of Astapor and Volantis to meet [[tyrion-lannister|Tyrion]], [[grey-worm|Grey Worm]], [[missandei|Missandei]] and [[varys|Varys]]. The masters offer to pay the queen to sail away from Slaver’s Bay. When Missandei defends the queen for freeing the slaves, Razdal answers that slavery has existed for centuries. Tyrion offers seven years to end it, with payment for the owners’ losses, if the masters stop backing the Sons of the Harpy, and gives them time to consider.',
+      },
+    ),
+    onScreen(
+      [59, 344],
+      { it: 'Le condizioni dei padroni', en: 'The masters’ terms' },
+      {
+        it: 'Mentre la loro flotta bombarda Meereen, Razdal mo Eraz e altri due padroni incontrano [[daenerys-targaryen|Daenerys]]. Lasceranno andare lei e [[tyrion-lannister|Tyrion]] se consegnerà gli Immacolati e [[missandei|Missandei]] per essere rivenduti e lascerà uccidere i suoi draghi. Daenerys risponde di essere venuta a offrire loro la possibilità di arrendersi, e i suoi draghi bruciano alcune navi della loro flotta. I loro soldati li abbandonano, e Tyrion dice che uno dei padroni deve morire. Razdal e l’altro padrone di alto lignaggio accusano il terzo per la sua nascita umile, ma [[grey-worm|Verme Grigio]] taglia la gola a entrambi.',
+        en: 'While their fleet bombards Meereen, Razdal mo Eraz and two other masters meet [[daenerys-targaryen|Daenerys]]. They will let her and [[tyrion-lannister|Tyrion]] leave if she hands over the Unsullied and [[missandei|Missandei]] to be sold again and lets her dragons be killed. Daenerys answers that she came to offer them a chance to surrender, and her dragons burn ships of their fleet. Their soldiers abandon them, and Tyrion says that one master must die. Razdal and the other highborn master blame the third for his low birth, but [[grey-worm|Grey Worm]] cuts both their throats.',
       },
     ),
   ],
@@ -483,6 +646,79 @@ export const season3Chronicles = {
       {
         it: 'Ora che [[daenerys-targaryen|Daenerys]] è volata via su [[drogon|Drogon]], Daario discute nella sala del trono con [[tyrion-lannister|Tyrion]] e [[jorah-mormont|Jorah]] del tradimento di Jorah, ma decidono di non giudicare nulla senza la regina. Drogon è stato visto portarla verso nord, e Daario e Jorah andranno a cercarla. Daario rifiuta di portare con sé Tyrion o [[grey-worm|Verme Grigio]], ancora convalescente: Verme Grigio deve comandare gli Immacolati e tenere la città sotto controllo, e Tyrion è l’unico con esperienza politica. Con l’aiuto di [[missandei|Missandei]], dice Daario, i due terranno Meereen. Poi Daario e Jorah partono a cavallo.',
         en: 'With [[daenerys-targaryen|Daenerys]] gone, Daario argues in the throne room with [[tyrion-lannister|Tyrion]] and [[jorah-mormont|Jorah]] over Jorah’s betrayal, but they agree to judge nothing without the queen. [[drogon|Drogon]] was seen carrying her north, and Daario and Jorah will go after her. Daario refuses to take Tyrion or [[grey-worm|Grey Worm]], who is still recovering: Grey Worm must command the Unsullied and keep the city under control, while Tyrion is the only one with political experience. With [[missandei|Missandei]]’s help, Daario says, the two can hold Meereen. Then Daario and Jorah ride out.',
+      },
+    ),
+    // The sixth stage, Meereen and the Dothraki (#1977).
+    onScreen(
+      [51, 344],
+      { it: 'Impronte di zoccoli', en: 'Hoof prints' },
+      {
+        it: 'Daario e [[jorah-mormont|Jorah]] cercano [[daenerys-targaryen|Daenerys]] nel Mare Dothraki. Lungo la strada Daario fa ammettere a Jorah di amare Daenerys. Trovano i resti di un montone carbonizzato dal fuoco di [[drogon|Drogon]], e così sanno di essere sulla pista giusta. Lì vicino il terreno è segnato da molte impronte di zoccoli, e Jorah capisce che di lì sono passati dei dothraki. Poi Jorah trova l’anello che Daenerys ha lasciato cadere a terra.',
+        en: 'Daario and [[jorah-mormont|Jorah]] search the Dothraki Sea for [[daenerys-targaryen|Daenerys]]. On the way Daario gets Jorah to admit that he loves Daenerys. They find the remains of a ram charred by [[drogon|Drogon]]’s fire, so they know that they are on the right track. Numerous hoof prints mark the ground nearby, and Jorah realises that Dothraki have passed that way. Jorah then finds the ring that Daenerys dropped on the ground.',
+      },
+    ),
+    onScreen(
+      [54, 344],
+      { it: 'Lo stiletto', en: 'The stiletto' },
+      {
+        it: 'Daario e [[jorah-mormont|Jorah]] lasciano le armi fuori da Vaes Dothrak, ma Daario ha portato con sé di nascosto uno stiletto. Prima di entrare, Daario vede il morbo grigio di Jorah. Quando due cavalieri dothraki non credono alla storia di Jorah, Daario si occupa di uno, poi salva Jorah dall’altro con lo stiletto, e spacca la testa dell’uomo con una pietra per nascondere la ferita della lama. I due trovano [[daenerys-targaryen|Daenerys]], che annulla la loro fuga e dice di avere un piano. Daario e Jorah uccidono le guardie del tempio e ne sbarrano la porta. Quando Daenerys esce illesa dal tempio dei khal in fiamme, Daario si inchina con la folla, sbalordito.',
+        en: 'Daario and [[jorah-mormont|Jorah]] discard their weapons outside Vaes Dothrak, but Daario has smuggled in a stiletto. Before they go in, Daario sees Jorah’s greyscale. When two Dothraki riders see through Jorah’s story, Daario deals with one, then saves Jorah from the other with the stiletto, and smashes the man’s skull with a rock to hide the blade. They find [[daenerys-targaryen|Daenerys]], who cancels their escape and tells them she has a plan. Daario and Jorah kill the temple’s guards and bar its door. When she walks unharmed out of the burning temple of the khals, Daario bows with the crowd, awestruck.',
+      },
+    ),
+    onScreen(
+      [56, 343],
+      { it: 'Mille navi', en: 'A thousand ships' },
+      {
+        it: '[[daenerys-targaryen|Daenerys]] cavalca con Daario alla testa del suo nuovo khalasar e chiede quanto ci vorrà per arrivare a Meereen e quante navi servano per portare il suo esercito oltre il Mare Stretto. Una settimana, risponde Daario, e almeno mille navi. Daario le dice che non è una sovrana, ma una conquistatrice. Daenerys ferma il khalasar e va avanti da sola. Quando Daario sta per andarla a cercare, sopra di loro passa l’ombra di un drago, e [[drogon|Drogon]] atterra davanti ai dothraki con Daenerys in groppa.',
+        en: '[[daenerys-targaryen|Daenerys]] rides with Daario at the head of her new khalasar and asks how long it will take to reach Meereen and how many ships would carry her army across the Narrow Sea. A week, Daario answers, and at least a thousand ships. Daario tells her that she is not a ruler but a conqueror. Daenerys halts the khalasar and rides ahead alone. When Daario is about to go after her, a dragon’s shadow passes overhead, and [[drogon|Drogon]] lands before the Dothraki with Daenerys on his back.',
+      },
+    ),
+    onScreen(
+      [59, 344],
+      { it: 'I dothraki alle porte', en: 'The Dothraki at the gates' },
+      {
+        it: 'Mentre [[daenerys-targaryen|Daenerys]] vola su [[drogon|Drogon]] sopra la baia, e [[rhaegal|Rhaegal]] e [[viserion|Viserion]] si liberano per bruciare con loro le navi degli schiavisti, Daario arriva a Meereen alla testa dell’orda dothraki della regina. Alle porte della città Daario e i dothraki piombano sui Figli dell’Arpia e li mettono in rotta.',
+        en: 'While [[daenerys-targaryen|Daenerys]] rides [[drogon|Drogon]] out over the bay, and [[rhaegal|Rhaegal]] and [[viserion|Viserion]] break free to burn the slavers’ ships with them, Daario arrives at Meereen at the head of the queen’s Dothraki horde. At the city gates Daario and the Dothraki fall on the Sons of the Harpy and rout them.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Lasciato indietro', en: 'Left behind' },
+      {
+        it: 'Daario dice a [[daenerys-targaryen|Daenerys]] che la flotta è quasi pronta. Lei gli dice che non salperà con lei: resterà a Meereen con i Secondi Figli per mantenere la pace finché la città non potrà scegliersi da sola chi la governa, e lei non può portare il suo amante a Westeros finché il matrimonio è il suo modo migliore per trovare alleati. Daario la supplica di portarlo con sé, poi capisce che è stato [[tyrion-lannister|Tyrion]] a consigliarla e ammette che è una mossa saggia. Daenerys gli promette istruzioni per governare quella che ora si chiama Baia dei Draghi, e Daario prende congedo.',
+        en: 'Daario tells [[daenerys-targaryen|Daenerys]] that the fleet is nearly ready. She tells him that he will not sail with her: he will stay in Meereen with the Second Sons to keep the peace until the city can choose its own ruler, and she cannot bring her lover to Westeros while marriage is her best way to win allies. Daario begs her to take him, then sees that [[tyrion-lannister|Tyrion]] has advised her and admits that it is a sound move. Daenerys promises him instructions for governing what is now called the Bay of Dragons, and Daario takes his leave.',
+      },
+    ),
+    inBooks(
+      [58, 295],
+      { it: 'Di ritorno dal passo', en: 'Back from the pass' },
+      {
+        it: 'Daario è tornato a Meereen dopo aver portato i suoi Corvi della Tempesta a Lhazar e aver combattuto una compagnia rivale al passo di Khyzai. [[daenerys-targaryen|Daenerys]] lo fa chiamare subito, ma quando lui le suggerisce di fare strage dei padroni che si raduneranno per il suo banchetto di nozze, lei si arrabbia e lo manda via. Ordina ai Corvi della Tempesta di sorvegliare le campagne e il passo, e dice a [[barristan-selmy|ser Barristan]] che Daario dovrà riferire a lui e non incontrarla mai più di persona.',
+        en: 'Daario has come back to Meereen after taking his Stormcrows to Lhazar and fighting a rival company at the Khyzai Pass. [[daenerys-targaryen|Daenerys]] sends for him at once, but when he suggests that she slaughter the masters who will gather for her wedding feast, she is angered and sends him away. She orders the Stormcrows out to guard the hinterlands and the pass, and tells [[barristan-selmy|Ser Barristan]] that Daario must report to him and never meet with her directly again.',
+      },
+    ),
+    inBooks(
+      [54, 308],
+      { it: 'Voltagabbana', en: 'Turncloaks' },
+      {
+        it: 'Daario rientra a Meereen con una ferita di balestra alla tempia. Dice a [[daenerys-targaryen|Daenerys]] che diversi mercenari di Yunkai sono passati dalla sua parte, ma che i Secondi Figli sono passati dalla parte di Yunkai; dice di aver ucciso uno dei suoi sergenti che voleva disertare. Quelli di Yunkai marciano sulla città. Daenerys fa chiudere le porte, e alla fine porta Daario nel suo letto.',
+        en: 'Daario rides back into Meereen with a crossbow wound at his temple. He tells [[daenerys-targaryen|Daenerys]] that several of Yunkai’s sellswords have come over to him, but that the Second Sons have gone over to Yunkai; he says that he killed one of his own serjeants who wanted to defect. The Yunkai’i are marching on the city. Daenerys orders the gates closed, and at last takes Daario to her bed.',
+      },
+    ),
+    inBooks(
+      [56, 315],
+      { it: 'Tre dorniani', en: 'Three Dornishmen' },
+      {
+        it: 'Daario si sveglia accanto a [[daenerys-targaryen|Daenerys]] e le chiede di sposare lui invece di [[hizdahr-zo-loraq|Hizdahr]], anche se sa che lei non può. Le porta tre dorniani che hanno lasciato la loro compagnia per i suoi Corvi della Tempesta, e che rivelano che uno di loro è [[quentyn-martell|Quentyn Martell]], venuto con un patto di nozze. Daario non si fida di loro. Bacia la regina in pubblico, facendo infuriare [[barristan-selmy|ser Barristan]], e non va alle sue nozze con Hizdahr.',
+        en: 'Daario wakes beside [[daenerys-targaryen|Daenerys]] and asks her to marry him instead of [[hizdahr-zo-loraq|Hizdahr]], though he knows that she cannot. He brings her three Dornishmen who have deserted their company for his Stormcrows, and who reveal that one of them is [[quentyn-martell|Quentyn Martell]], come with a marriage pact. Daario distrusts them. He kisses the queen in public, angering [[barristan-selmy|Ser Barristan]], and stays away from her wedding to Hizdahr.',
+      },
+    ),
+    inBooks(
+      [54, 322],
+      { it: 'Ostaggio di Yunkai', en: 'A hostage of Yunkai' },
+      {
+        it: 'Daario è scontento del matrimonio della regina. Quando [[quentyn-martell|Quentyn]] ha rivelato che il suo gruppo della Compagnia del Vento aveva l’ordine di disertare, Daario stava per ucciderli tutti nella sua furia, finché [[grey-worm|Verme Grigio]] non lo ha fermato e ha fatto imprigionare il gruppo. Ora Daario è uno dei sette ostaggi che [[daenerys-targaryen|Daenerys]] consegna al campo di Yunkai per la pace, insieme a [[jhogo|Jhogo]] e al suo ammiraglio. Daenerys è sollevata che lui non sia al banchetto, dove tra i suoi ospiti siede il capitano dei Secondi Figli.',
+        en: 'Daario is unhappy with the queen’s marriage. When [[quentyn-martell|Quentyn]] revealed that his band of Windblown had been ordered to defect, Daario nearly killed them all in his rage, until [[grey-worm|Grey Worm]] stopped him and had the band imprisoned. Now Daario is one of seven hostages [[daenerys-targaryen|Daenerys]] gives to the Yunkish camp for the peace, with [[jhogo|Jhogo]] and her admiral. Daenerys is relieved that he is not at the feast, where the captain of the Second Sons sits among her guests.',
       },
     ),
   ],
@@ -1042,6 +1278,18 @@ export const season3Chronicles = {
         en: 'When [[robb-stark|Robb]]’s host reaches the Twins for [[edmure-tully|Edmure]]’s wedding, Lothar meets the king at the gatehouse. There [[grey-wind|Grey Wind]] will not go through, and howls. Lothar says that the direwolf must fear the water, and offers to hand him to the master of hounds, but Robb leaves Grey Wind outside with [[raynald-westerling|Ser Raynald]]. Lothar is courteous to Robb and to [[catelyn-stark|Catelyn]]. Inside, his father receives Robb in his great hall with veiled insults, accepts his apology and offers his guests bread and salt.',
       },
     ),
+    // The sixth stage, the Riverlands and the Iron Islands (#1979).
+    onScreen(
+      [60, 344],
+      {
+        it: 'Mandato a riprendere Delta delle Acque',
+        en: 'Sent to retake Riverrun',
+      },
+      {
+        it: 'Lothar è uno dei figli di [[walder-frey|Walder Frey]]. Con il fratellastro [[walder-rivers|Walder Rivers]] ha riferito al padre che [[brynden-tully|Brynden Tully]] ha ripreso Delta delle Acque, e lord Walder ha mandato i due a riconquistarla, con [[edmure-tully|Edmure]] come ostaggio. Davanti alle mura hanno minacciato invano di impiccare Edmure. Il loro assedio è andato male, [[jaime-lannister|Jaime]] ne ha preso il comando, e Lothar si è lamentato che, lasciando andare Edmure verso il castello, hanno perso il loro ostaggio migliore. Ora, dopo il banchetto per la presa di Delta delle Acque, lord Walder si lamenta che Lothar e Walder Rivers sono in ritardo. La serva che gli porta il pasticcio, [[arya-stark|Arya Stark]], gli dice che sono lì dentro: li ha uccisi e cotti nel pasticcio.',
+        en: 'Lothar is one of [[walder-frey|Walder Frey]]’s sons. With his half-brother [[walder-rivers|Walder Rivers]] he has told his father that [[brynden-tully|Brynden Tully]] has retaken Riverrun, and Lord Walder has sent the two of them to win it back, with [[edmure-tully|Edmure]] as their hostage. Before the walls they have threatened to hang Edmure, in vain. Their siege has gone badly, [[jaime-lannister|Jaime]] has taken it out of their hands, and Lothar has complained that letting Edmure walk to the castle has cost them their best hostage. Now, after the feast for the taking of Riverrun, Lord Walder complains that Lothar and Walder Rivers are late. The serving girl who brings his pie, [[arya-stark|Arya Stark]], tells him that they are in it: she has killed them and baked them into it.',
+      },
+    ),
   ],
   'walder-rivers': [
     inBooks(
@@ -1050,6 +1298,15 @@ export const season3Chronicles = {
       {
         it: 'Walder Rivers, figlio bastardo di lord [[walder-frey|Walder Frey]], guida la scorta di quaranta uomini che accompagna a Delta delle Acque il fratellastro [[lothar-frey|Lothar]], latore delle condizioni del padre per [[robb-stark|Robb]]. A cena Walder è un uomo duro e scontroso, che parla poco e bada soprattutto a carne e idromele. Quando [[edmure-tully|Edmure]] chiede di vedere [[roslin-frey|Roslin]] prima di accettare di sposarla, Walder risponde che Edmure deve accettarla subito, altrimenti l’offerta è ritirata. Robb ascolta le condizioni e congeda i due inviati.',
         en: 'Walder Rivers, Lord [[walder-frey|Walder Frey]]’s bastard son, commands the escort of forty that rides to Riverrun with his half-brother [[lothar-frey|Lothar]], who carries their father’s terms to [[robb-stark|Robb]]. At supper Walder is a harsh, sour man who speaks seldom and gives most of his attention to the meat and mead. When [[edmure-tully|Edmure]] asks to see [[roslin-frey|Roslin]] before he agrees to marry her, Walder answers that Edmure must accept her now, or the offer is withdrawn. Robb hears the terms and dismisses the two envoys.',
+      },
+    ),
+    // The sixth stage, the Riverlands and the Iron Islands (#1979).
+    onScreen(
+      [60, 344],
+      { it: 'Un cappio per Edmure', en: 'A noose for Edmure' },
+      {
+        it: 'Walder Rivers è il figlio bastardo di [[walder-frey|Walder Frey]]. Con il fratellastro [[lothar-frey|Lothar]] ha riferito al padre che [[brynden-tully|Brynden Tully]] ha ripreso Delta delle Acque, e i due sono stati mandati a riconquistarla. Davanti alle mura Walder Rivers ha minacciato di impiccare [[edmure-tully|Edmure]], poi di tagliargli la gola, e Brynden ha smascherato il suo bluff. Walder Rivers ha risposto con insolenza a [[jaime-lannister|Jaime]], che ha tolto l’assedio dalle mani dei Frey, e Jaime lo ha colpito. Ora, dopo il banchetto per la presa di Delta delle Acque, lord Walder si lamenta che i suoi due figli sono in ritardo. La serva che gli porta il pasticcio, [[arya-stark|Arya Stark]], gli dice che sono lì dentro: li ha uccisi e cotti nel pasticcio.',
+        en: 'Walder Rivers is [[walder-frey|Walder Frey]]’s bastard son. With his half-brother [[lothar-frey|Lothar]] he has told his father that [[brynden-tully|Brynden Tully]] has retaken Riverrun, and the two have been sent to win it back. Before the walls Walder Rivers has threatened to hang [[edmure-tully|Edmure]], then to cut his throat, and Brynden has called his bluff. Walder Rivers has talked back to [[jaime-lannister|Jaime]], who has taken the siege out of the Freys’ hands, and Jaime has struck him. Now, after the feast for the taking of Riverrun, Lord Walder complains that his two sons are late. The serving girl who brings his pie, [[arya-stark|Arya Stark]], tells him that they are in it: she has killed them and baked them into it.',
       },
     ),
   ],

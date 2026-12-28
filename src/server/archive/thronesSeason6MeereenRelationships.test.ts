@@ -1651,14 +1651,25 @@ const PINS: RelationshipPin[] = [
     },
   },
   {
+    owner: 'grey-worm',
+    person: 'daenerys-targaryen',
+    unit: 'episode',
+    at: 59,
+    order: 342,
+    words: {
+      en: 'she burned some of their ships',
+      it: 'lei ha bruciato alcune delle loro navi',
+    },
+  },
+  {
     owner: 'missandei',
     person: 'daenerys-targaryen',
     unit: 'episode',
     at: 59,
     order: 342,
     words: {
-      en: 'the queen burned their fleet',
-      it: 'ha bruciato la loro flotta',
+      en: 'the queen burned some of their ships',
+      it: 'ha bruciato alcune delle loro navi',
     },
   },
   {

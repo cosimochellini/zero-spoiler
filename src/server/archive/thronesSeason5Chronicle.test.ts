@@ -3277,9 +3277,13 @@ const STORIES: Row[] = [
 /**
  * Owners whose first book story is a later stage's and opens before the
  * chapter that orders their first stage-5 story: Walda's Reek III (304), from
- * the sixth stage (#1974), opens at her chapter gate.
+ * the sixth stage (#1974), and Hizdahr's Daenerys I (274), from the sixth
+ * stage's Meereen (#1977), open at their chapter gates.
  */
-const TOLD_FROM: Partial<Record<string, number>> = { 'walda-frey': 304 }
+const TOLD_FROM: Partial<Record<string, number>> = {
+  'walda-frey': 304,
+  'hizdahr-zo-loraq': 274,
+}
 
 const FIRST: { chapter: number; episode: number; id: string }[] = [
   // King’s Landing (#1866).

@@ -24,17 +24,9 @@
     }
   },
   "game-of-thrones": {
-    "chronicle": {
-      "moro": "#1944",
-      "quentyn-martell": "#1944",
-      "tattered-prince": "#1944",
-      "skahaz-mo-kandaq": "#1944"
-    },
+    "chronicle": {},
     "deathDrawing": {},
-    "leadsNamed": {
-      "season-6:moro": "#1944",
-      "season-6:quentyn-martell": "#1944"
-    },
+    "leadsNamed": {},
     "features": {
       "bounty": "ruling:src/lib/progress/series.ts",
       "factionPages": "#2032",

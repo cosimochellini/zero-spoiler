@@ -62,6 +62,18 @@ import { inBooks, onScreen } from './media'
  * its chapter's step takes, 53 for The Blind Girl and 49 for The Ugly
  * Little Girl (336).
  *
+ * Meereen and the Dothraki (#1977) close the module: Moro, the show's alone,
+ * and Quentyn Martell, the Tattered Prince and Skahaz mo Kandaq, the books'.
+ * A show story sits at the Dance chapter its episode's page lists for the
+ * scene (Chapter 5, 277, for the dragons unchained in 52; Daenerys VIII,
+ * 322, for 54; Chapter 27, 299, for 55; Daenerys X, 343, for Drogon's
+ * return in 56; The Iron Suitor, 328, for the Greyjoys in 57; The Queen's
+ * Hand, 342, for 58), and at 344 when no chapter is listed. A book story
+ * sits at the first episode whose page lists its chapter, otherwise at
+ * 51 + ⌊10 × (chapter − 272) ÷ 73⌋, and never before an episode at which a
+ * record it links, or its own, is still closed: Skahaz's stories, and the
+ * two of Daenerys V (302) that link him, sit at 58.
+ *
  * Tyrion's road and the Golden Company (#1978) is the books' alone: the
  * Tyrion chapters of the Dance, The Lost Lord (296), The Griffin Reborn (333)
  * and the two Victarion chapters that find Moqorro (328, 335). Each story
@@ -401,6 +413,151 @@ export const season6Chronicles = {
       {
         it: 'Ora Lady Crane recita la scena come le ha suggerito [[arya-stark|Arya]]: davanti alla morte del figlio, Cersei giura vendetta invece di limitarsi a piangere. Uscita di scena, Lady Crane trova Arya gravemente ferita, venuta da lei in cerca di rifugio. Lady Crane le cura le ferite, la nutre, le propone di unirsi alla compagnia in partenza per Pentos e le dà del latte di papavero perché dorma e guarisca. Il mattino dopo Lady Crane vede qualcuno nella sua stanza. È la ragazza del tempio, venuta per Arya, e uccide Lady Crane. Il rumore sveglia Arya, che trova l’attrice morta.',
         en: 'Lady Crane now plays the scene as [[arya-stark|Arya]] suggested: faced with her son’s death, Cersei swears revenge instead of only weeping. Leaving the stage, Lady Crane finds Arya badly wounded, come to her for shelter. Lady Crane dresses Arya’s wounds, feeds her, asks her to join the company on its way to Pentos, and gives her milk of the poppy so that she can sleep and heal. The next morning Lady Crane sees someone in her room. It is the girl of the temple, come for Arya, and she kills Lady Crane. The noise wakes Arya, who finds the actress dead.',
+      },
+    ),
+  ],
+  // Meereen and the Dothraki (#1977).
+  'moro': [
+    onScreen(
+      [51, 344],
+      { it: 'Un dono per il khal', en: 'A gift for the khal' },
+      {
+        it: 'Due dothraki portano in dono a khal Moro una donna con le mani legate: [[daenerys-targaryen|Daenerys]]. Moro vuole violentarla, ma Daenerys gli dice di essere la vedova di khal Drogo. Moro la slega e le promette che non le sarà fatto alcun male. Quando Daenerys chiede a Moro di riaccompagnarla a Meereen, in cambio di mille cavalli, la moglie di Moro le dice che dovrà passare il resto dei suoi giorni tra le dosh khaleen, le vedove dei khal, nel tempio di Vaes Dothrak.',
+        en: 'Two Dothraki bring Khal Moro a woman with her hands bound as a gift: [[daenerys-targaryen|Daenerys]]. Moro means to rape her, but Daenerys tells him that she is the widow of Khal Drogo. Moro unbinds her and promises that she will not be harmed. When Daenerys asks Moro to escort her back to Meereen, in exchange for a thousand horses, Moro’s wife tells her that she must spend the rest of her days among the dosh khaleen, the khals’ widows, in the temple of Vaes Dothrak.',
+      },
+    ),
+    onScreen(
+      [54, 344],
+      { it: 'Il khalar vezhven', en: 'The khalar vezhven' },
+      {
+        it: 'I khal si riuniscono nel loro tempio a Vaes Dothrak. Quando discutono di due cavalieri morti, Moro dice che uno era del suo khalasar e che non gli importa chi abbia ucciso un uomo tanto stupido da farsi uccidere. Viene portata dentro [[daenerys-targaryen|Daenerys]]. Moro vuole che entri tra le dosh khaleen; un altro khal la vuole in moglie, e un altro ancora la darebbe ai Saggi Padroni in cambio di diecimila cavalli. Quando Daenerys dice che guiderà lei i dothraki, Moro e i khal ridono, e Moro stabilisce che la violenteranno i khal, poi i loro cavalieri di sangue e poi i loro cavalli. Daenerys rovescia i bracieri. La porta è sbarrata, e Moro muore tra le fiamme con gli altri khal.',
+        en: 'The khals meet in their temple in Vaes Dothrak. When they argue over two dead riders, Moro says that one was of his khalasar and that he does not care who killed a man stupid enough to get himself killed. [[daenerys-targaryen|Daenerys]] is brought in. Moro wants her to join the dosh khaleen; another khal wants her as his wife, and another would give her to the Wise Masters for ten thousand horses. When Daenerys says she will lead the Dothraki herself, Moro and the khals laugh, and Moro decrees that the khals, their bloodriders and their horses will rape her. Daenerys tips over the braziers. The door is barred, and Moro burns to death with the other khals.',
+      },
+    ),
+  ],
+  'quentyn-martell': [
+    inBooks(
+      [51, 278],
+      { it: 'Nessuna nave per Meereen', en: 'No ship for Meereen' },
+      {
+        it: 'Quentyn Martell, figlio del principe di Dorne, è a Volantis, travestito da servitore di un mercante di vino. Suo padre lo ha mandato a Meereen da [[daenerys-targaryen|Daenerys]], che lui intende sposare. Durante il viaggio i corsari hanno ucciso tre dei suoi compagni. Con la guerra alle porte, nessuna nave vuole rischiare la Baia degli Schiavisti, tranne una nave di contrabbandieri il cui capitano chiede il triplo del prezzo; Quentyn è sicuro che voglia ucciderli o renderli schiavi. Quentyn non vuole tornare indietro. Mentre va a incontrare uno dei suoi due compagni, incrocia dei mercenari della Compagnia del Vento che reclutano uomini per Yunkai, e quando si incontrano il compagno dice che c’è un’altra strada per Meereen.',
+        en: 'Quentyn Martell, son of the Prince of Dorne, is in Volantis, disguised as a wine merchant’s servant. His father has sent him to [[daenerys-targaryen|Daenerys]] in Meereen, whom he means to marry. Corsairs killed three of his companions on the voyage. With war brewing, no ship will risk Slaver’s Bay, save a smugglers’ ship whose captain asks three times the fare; Quentyn is sure that he means to kill or enslave them. Quentyn will not turn back. On the way to meet one of his two companions, he passes sellswords of the Windblown who are recruiting for Yunkai, and when they meet, his companion says there is another way to Meereen.',
+      },
+    ),
+    inBooks(
+      [54, 297],
+      { it: 'Sotto falso nome', en: 'Under a false name' },
+      {
+        it: 'Quentyn e i suoi due compagni si sono uniti sotto falso nome alla Compagnia del Vento, una compagnia di mercenari guidata dal [[tattered-prince|Principe Straccione]], per raggiungere [[daenerys-targaryen|Daenerys]] a Meereen. Yunkai ha pagato la compagnia per combattere Astapor, e dal campo davanti alla città Quentyn sente voci su Daenerys, alcune più vere di altre. La Compagnia del Vento marcerà su Meereen, ma il suo capitano vuole tenere il piede in due staffe. Sceglie un gruppo di uomini di Westeros, tra cui Quentyn e i suoi compagni, perché vadano avanti a Meereen e offrano alla regina di passare dalla sua parte.',
+        en: 'Quentyn and his two companions have joined the Windblown, a sellsword company led by the [[tattered-prince|Tattered Prince]], under false names, to reach [[daenerys-targaryen|Daenerys]] in Meereen. Yunkai has paid the company to fight Astapor, and from its camp before the city Quentyn hears rumours about Daenerys, some truer than others. The Windblown are to march on Meereen, but their captain means to play both sides. He picks a band of men from Westeros, Quentyn and his companions among them, to go ahead to Meereen and offer to defect to the queen.',
+      },
+    ),
+    inBooks(
+      [56, 315],
+      { it: 'Un patto stretto a Braavos', en: 'A pact made in Braavos' },
+      {
+        it: 'Lasciata la Compagnia del Vento per la compagnia di [[daario-naharis|Daario]], Quentyn e i suoi due compagni vengono portati davanti a [[daenerys-targaryen|Daenerys]] e rivelano chi sono. Quentyn le mostra un patto segreto, firmato molto tempo prima, per suggellare un’alleanza tra Dorne e la sua casa con le nozze di suo fratello Viserys e di una principessa di Dorne. Daenerys ride quando scopre chi è Quentyn. Si rifiuta di sposarlo, e quando i dorniani le rivolgono un’ultima supplica prima delle sue nozze, lei la respinge e sposa [[hizdahr-zo-loraq|Hizdahr]].',
+        en: 'Having left the Windblown for [[daario-naharis|Daario]]’s company, Quentyn and his two companions are brought before [[daenerys-targaryen|Daenerys]] and reveal who they are. Quentyn shows her a secret pact, signed long ago, to seal an alliance between Dorne and her house by wedding her brother Viserys to a princess of Dorne. Daenerys laughs when she learns who Quentyn is. She refuses to marry him, and when the Dornishmen make one last plea before her wedding, she denies it and marries [[hizdahr-zo-loraq|Hizdahr]].',
+      },
+    ),
+    inBooks(
+      [54, 322],
+      { it: 'Davanti ai draghi', en: 'Shown the dragons' },
+      {
+        it: 'Quentyn ha rivelato che il suo gruppo della Compagnia del Vento aveva l’ordine di disertare, e [[daario-naharis|Daario]] stava per ucciderli tutti nella sua furia prima che [[grey-worm|Verme Grigio]] lo fermasse. Dopo il banchetto della pace, su consiglio di [[barristan-selmy|ser Barristan]], [[daenerys-targaryen|Daenerys]] fa chiamare Quentyn e lo porta nella fossa a vedere i suoi figli, [[rhaegal|Rhaegal]] e [[viserion|Viserion]]; gli dice che anche lei è un drago. Consiglia a Quentyn di lasciare Meereen, dove uomini come Daario o [[hizdahr-zo-loraq|Hizdahr]] potrebbero vederlo come una minaccia. Quentyn rifiuta.',
+        en: 'Quentyn revealed that his band of Windblown was ordered to defect, and [[daario-naharis|Daario]] nearly killed them all in his rage before [[grey-worm|Grey Worm]] stopped him. After the peace feast, at [[barristan-selmy|Ser Barristan]]’s suggestion, [[daenerys-targaryen|Daenerys]] sends for Quentyn and takes him to the pit to see her children, [[rhaegal|Rhaegal]] and [[viserion|Viserion]]; she tells him that she is a dragon too. She advises Quentyn to leave Meereen, where men like Daario or [[hizdahr-zo-loraq|Hizdahr]] could see him as a threat. Quentyn declines.',
+      },
+    ),
+    inBooks(
+      [59, 331],
+      { it: 'Torna a Dorne', en: 'Go home to Dorne' },
+      {
+        it: 'Alla corte di re [[hizdahr-zo-loraq|Hizdahr]], [[barristan-selmy|ser Barristan]], che un tempo ha servito nella Guardia reale con il principe Lewyn Martell di Dorne, vede Quentyn e i suoi compagni e si chiede se le locuste avvelenate dovessero aprire la strada a un matrimonio dorniano. Poi gli inviati di Yunkai mostrano la testa dell’ammiraglio della regina. In seguito Barristan esorta i dorniani a tornare subito a casa, perché il re ha notato Quentyn, e si offre di pagare il loro viaggio. Quando Barristan racconta loro del tentativo di avvelenare la regina o il suo consorte, lo sgomento di Quentyn convince Barristan che i dorniani non c’entrano.',
+        en: 'At King [[hizdahr-zo-loraq|Hizdahr]]’s court, [[barristan-selmy|Ser Barristan]], who once served in the Kingsguard with Prince Lewyn Martell of Dorne, sees Quentyn and his companions and wonders whether the poisoned locusts were meant to clear the way for a Dornish match. Then envoys of Yunkai show the head of the queen’s admiral. Afterwards Barristan urges the Dornishmen to go home at once, since the king has taken notice of Quentyn, and offers to pay their passage. When Barristan tells them of the attempt to poison the queen or her consort, Quentyn’s shock convinces Barristan that the Dornishmen had no part in it.',
+      },
+    ),
+    inBooks(
+      [59, 332],
+      { it: 'Il loto viola', en: 'The purple lotus' },
+      {
+        it: 'Uno dei compagni di Quentyn ha pagato tre uomini della Compagnia del Vento perché chiedano un incontro al [[tattered-prince|Principe Straccione]], e esorta Quentyn a dare retta a [[barristan-selmy|ser Barristan]] e tornare a casa. Quentyn teme di tornare a Dorne a mani vuote; dice agli amici che possono partire senza di lui, e loro restano. L’incontro è fissato dietro una porta segnata da un loto viola. Lungo la strada Quentyn ricorda loro che sono venuti per i draghi della regina: lui ha sangue Targaryen, e intende domarne uno. Nella cantina Quentyn offre il doppio di quanto paga Yunkai, ma il Principe Straccione resta impassibile, finché Quentyn non rivela il suo piano di rubare un drago. Il Principe Straccione indica il suo prezzo: Pentos.',
+        en: 'One of Quentyn’s companions has paid three men of the Windblown to ask the [[tattered-prince|Tattered Prince]] for a meeting, and urges Quentyn to heed [[barristan-selmy|Ser Barristan]] and go home. Quentyn fears returning to Dorne empty-handed; he tells his friends they may go without him, and they stay. The meeting is set behind a door marked with a purple lotus. On the way there, Quentyn reminds them that they came for the queen’s dragons: he has Targaryen blood, and means to tame one. In the cellar Quentyn offers twice what Yunkai pays, but the Tattered Prince is unmoved, until Quentyn reveals his plan to steal a dragon. The Tattered Prince names his price: Pentos.',
+      },
+    ),
+    inBooks(
+      [52, 340],
+      { it: 'Il domatore di draghi', en: 'The dragontamer' },
+      {
+        it: 'Con l’aiuto di alcuni uomini della Compagnia del Vento, Quentyn e i suoi compagni raggiungono la fossa dove sono tenuti [[rhaegal|Rhaegal]] e [[viserion|Viserion]]. Combattono contro le quattro guardie alla porta e le uccidono, e Quentyn per poco non viene trafitto da una lancia. Dentro, Rhaegal ha spezzato le catene, e Viserion si è fatto una tana nel soffitto della fossa. Quentyn cerca di dominare i draghi come ha visto fare a [[daenerys-targaryen|Daenerys]] con [[drogon|Drogon]], ma quando colpisce Viserion con una frusta, Rhaegal sputa il fuoco addosso a Quentyn e lo incendia.',
+        en: 'With the help of men of the Windblown, Quentyn and his companions make their way to the pit where [[rhaegal|Rhaegal]] and [[viserion|Viserion]] are kept. They fight the four guards at the door and kill them, and Quentyn is nearly speared. Inside, Rhaegal has broken his chains, and Viserion has made himself a lair in the ceiling of the pit. Quentyn tries to master the dragons as he saw [[daenerys-targaryen|Daenerys]] master [[drogon|Drogon]], but when he strikes Viserion with a whip, Rhaegal breathes fire on Quentyn and sets him alight.',
+      },
+    ),
+    inBooks(
+      [58, 342],
+      { it: 'Ossa per Dorne', en: 'Bones for Dorne' },
+      {
+        it: 'Tre giorni dopo essere stato ustionato da [[rhaegal|Rhaegal]], Quentyn muore nel letto della regina, dove [[barristan-selmy|ser Barristan]] lo ha fatto adagiare; solo [[missandei|Missandei]] ha aiutato a curarlo. Barristan intende rimandarlo a Dorne. Quasi tutto il consiglio che ora governa Meereen disprezza ciò che Quentyn ha fatto, e molti vogliono che i suoi compagni, chiusi in una cella, siano messi a morte per aver scatenato i draghi sulla città. Barristan offre invece ai due una nave per tornare a casa e le ossa di Quentyn per suo padre, se porteranno un’offerta al [[tattered-prince|Principe Straccione]].',
+        en: 'Three days after [[rhaegal|Rhaegal]] burned him, Quentyn dies in the queen’s bed, where [[barristan-selmy|Ser Barristan]] had him laid; only [[missandei|Missandei]] helped to tend him. Barristan means to send him back to Dorne. Most of the council that now rules Meereen scorns what Quentyn did, and many want his companions, held in a cell, put to death for loosing the dragons on the city. Instead Barristan offers the two a ship home and Quentyn’s bones for his father, if they carry an offer to the [[tattered-prince|Tattered Prince]].',
+      },
+    ),
+  ],
+  'tattered-prince': [
+    inBooks(
+      [54, 297],
+      { it: 'Il piede in due staffe', en: 'Playing both sides' },
+      {
+        it: 'Il Principe Straccione, un nobile di Pentos, guida la Compagnia del Vento, duemila mercenari pagati da Yunkai per combattere Astapor. Durante la marcia verso Meereen, Yunkai gli ordina di scacciare lontano da Yunkai i superstiti di Astapor. Intanto lui decide di tenere il piede in due staffe. Sceglie un gruppo di uomini di Westeros, tra cui [[quentyn-martell|Quentyn]] e i suoi due compagni, senza sapere chi siano, e li manda a Meereen, guidati da uno dei suoi, perché offrano di passare ai mercenari di [[daenerys-targaryen|Daenerys]] con ragioni credibili per il loro tradimento.',
+        en: 'The Tattered Prince, a nobleman of Pentos, leads the Windblown, two thousand sellswords paid by Yunkai to fight Astapor. On the march toward Meereen, Yunkai orders him to drive the survivors of Astapor away from Yunkai. Meanwhile he decides to play both sides. He picks a band of Westerosi men, [[quentyn-martell|Quentyn]] and his two companions among them, unaware of who they are, and sends them to Meereen, led by one of his own, to offer to defect to [[daenerys-targaryen|Daenerys]]’s sellswords with believable reasons for turning their cloaks.',
+      },
+    ),
+    inBooks(
+      [54, 322],
+      { it: 'Ostaggio al banchetto', en: 'A hostage at the feast' },
+      {
+        it: 'Il Principe Straccione partecipa al banchetto della pace di [[hizdahr-zo-loraq|Hizdahr]] a Meereen come uno dei quattro capitani mercenari al servizio di Yunkai, che restano in città come ostaggi mentre sette ostaggi della regina sono trattenuti nel campo di Yunkai. [[daenerys-targaryen|Daenerys]] spera di portare la Compagnia del Vento via da Yunkai. Tramite [[barristan-selmy|ser Barristan]] libera una donna della Compagnia del Vento, una del gruppo che ha disertato per Meereen, e la rimanda al Principe Straccione in segno di stima, sapendo che lui capirà il messaggio.',
+        en: 'The Tattered Prince comes to [[hizdahr-zo-loraq|Hizdahr]]’s peace feast in Meereen as one of the four sellsword captains in Yunkai’s service, who stay in the city as hostages while seven hostages of the queen’s are held in the Yunkish camp. [[daenerys-targaryen|Daenerys]] hopes to win the Windblown away from Yunkai. Through [[barristan-selmy|Ser Barristan]] she frees a woman of the Windblown, one of the band that defected to Meereen, and sends her back to the Tattered Prince as a token of her regard, knowing that he will understand the message.',
+      },
+    ),
+    inBooks(
+      [59, 332],
+      { it: 'Il prezzo è Pentos', en: 'The price is Pentos' },
+      {
+        it: 'Il Principe Straccione accetta di incontrare [[quentyn-martell|Quentyn]] nella cantina di una casa segnata da un loto viola. Arriva con la cotta di maglia, con un accompagnatore in più del previsto, ed è ancora risentito: il tradimento dei dorniani gli è costato alcuni dei suoi uomini migliori, ora prigionieri a Meereen. Racconta a Quentyn di aver visto morire un signore di Yunkai nella grande fossa. Quentyn gli offre il doppio di quanto paga Yunkai, e il Principe Straccione resta impassibile. Poi Quentyn rivela di voler rubare uno dei due draghi della regina, e il Principe Straccione indica il prezzo del suo aiuto: Pentos.',
+        en: 'The Tattered Prince agrees to meet [[quentyn-martell|Quentyn]] in the cellar of a house marked with a purple lotus. He comes in mail, with one more companion than agreed, and is still resentful: the Dornishmen’s betrayal cost him several of his best men, now imprisoned in Meereen. He tells Quentyn that he saw a Yunkish lord die at the great pit. Quentyn offers him twice what Yunkai pays, and the Tattered Prince is unmoved. Then Quentyn reveals that he means to steal one of the queen’s two dragons, and the Tattered Prince names the price of his help: Pentos.',
+      },
+    ),
+  ],
+  'skahaz-mo-kandaq': [
+    inBooks(
+      [58, 302],
+      { it: 'Undici piramidi', en: 'Eleven pyramids' },
+      {
+        it: 'Per ordine della regina, Skahaz mo Kandaq ha fatto seguire [[hizdahr-zo-loraq|Hizdahr]]. Riferisce a [[daenerys-targaryen|Daenerys]] che Hizdahr ha visitato undici piramidi e che da ventisei giorni nessuno ha tentato un omicidio, quindi Hizdahr deve essere uno dei Figli dell’Arpia, altrimenti gli altri non gli obbedirebbero. Skahaz chiede di interrogare Hizdahr; Daenerys rifiuta. Le consiglia anche di prendere in ostaggio i parenti dei capitani della flotta che blocca il porto, che vivono a Meereen, e lei rifiuta anche questo.',
+        en: 'At the queen’s order Skahaz mo Kandaq has had [[hizdahr-zo-loraq|Hizdahr]] followed. He reports to [[daenerys-targaryen|Daenerys]] that Hizdahr has visited eleven pyramids and that no killing has been tried for twenty-six days, so Hizdahr must be one of the Sons of the Harpy, or the others would not obey him. Skahaz asks to question Hizdahr; Daenerys refuses. He also advises her to take as hostages the kin of the blockading captains who live in Meereen, and she refuses that too.',
+      },
+    ),
+    inBooks(
+      [58, 327],
+      { it: 'Veleno nelle locuste', en: 'Poison in the locusts' },
+      {
+        it: 'Skahaz, che non comanda più la guardia cittadina, fa sapere tramite [[missandei|Missandei]] che desidera incontrare in segreto [[barristan-selmy|ser Barristan]]. Nelle stalle, al tramonto, dice a Barristan che i Figli dell’Arpia hanno avvelenato le locuste mangiate da [[strong-belwas|Belwas il Forte]] per uccidere la regina; che Volantis ha mandato la sua flotta; e che [[hizdahr-zo-loraq|Hizdahr]] intende aprirle le porte. Skahaz chiede a Barristan di convincere [[grey-worm|Verme Grigio]]. Barristan accetta di agire contro Hizdahr, se la sua colpa potrà essere provata.',
+        en: 'Skahaz, no longer in command of the city watch, sends word through [[missandei|Missandei]] that he wishes to meet [[barristan-selmy|Ser Barristan]] in secret. At the stables at sunset he tells Barristan that the Sons of the Harpy poisoned the locusts [[strong-belwas|Strong Belwas]] ate, meaning to kill the queen; that Volantis has sent its fleet; and that [[hizdahr-zo-loraq|Hizdahr]] means to open the gates to it. Skahaz asks Barristan to win over [[grey-worm|Grey Worm]]. Barristan agrees to act against Hizdahr, if his guilt can be proven.',
+      },
+    ),
+    inBooks(
+      [60, 339],
+      { it: 'Che il capitano muoia', en: 'Let the captain die' },
+      {
+        it: 'Skahaz e [[barristan-selmy|ser Barristan]] mettono a punto il piano per catturare [[hizdahr-zo-loraq|Hizdahr]] e governare con un consiglio fino al ritorno della regina. Skahaz dice di essere stato nella sala del trono quando quelli di Yunkai hanno mostrato la testa dell’ammiraglio, che i suoi uomini li avrebbero abbattuti a un solo cenno, e che l’orrore di Hizdahr era una finzione, per avere un pretesto per uccidere i draghi. Vuole lasciare gli ostaggi al loro destino, [[daario-naharis|Daario]] più di tutti, e ripagare ogni torto fatto a loro sui bambini che Meereen tiene in ostaggio, ma Barristan rifiuta. Skahaz promette che tutto sarà pronto per il calar della notte.',
+        en: 'Skahaz and [[barristan-selmy|Ser Barristan]] settle their plan to seize [[hizdahr-zo-loraq|Hizdahr]] and rule through a council until the queen returns. Skahaz says that he was in the throne room when the Yunkai’i showed the admiral’s head, that his men would have cut them down at a word, and that Hizdahr’s horror was a sham, meant to give him a pretext to kill the dragons. He wants to leave the hostages to their fate, [[daario-naharis|Daario]] most of all, and to repay any harm done to them on the children Meereen holds as hostages, but Barristan refuses. Skahaz promises that all will be ready by nightfall.',
+      },
+    ),
+    inBooks(
+      [58, 342],
+      { it: 'Cadaveri oltre le mura', en: 'Bodies over the walls' },
+      {
+        it: 'All’alba Skahaz dice a [[barristan-selmy|ser Barristan]] che la somma sacerdotessa mandata a trattare con Yunkai non è tornata, che una folla davanti alla piramide chiede la liberazione di [[hizdahr-zo-loraq|Hizdahr]], e che nella notte i Figli dell’Arpia hanno ucciso ventinove persone. Insiste di nuovo con Barristan perché uccida gli ostaggi, e di nuovo Barristan rifiuta. Dopo il consiglio, mentre la somma sacerdotessa torna con il rifiuto di Yunkai, Skahaz arriva di corsa: i sei trabucchi hanno cominciato a scagliare cadaveri in città.',
+        en: 'At dawn Skahaz tells [[barristan-selmy|Ser Barristan]] that the high priestess sent to treat with Yunkai has not returned, that a crowd outside the pyramid demands [[hizdahr-zo-loraq|Hizdahr]]’s release, and that the Sons of the Harpy killed twenty-nine people in the night. He urges Barristan again to kill the hostages, and again Barristan refuses. After the council, as the high priestess comes back with Yunkai’s refusal, Skahaz runs in: the six trebuchets have begun to hurl corpses into the city.',
       },
     ),
   ],

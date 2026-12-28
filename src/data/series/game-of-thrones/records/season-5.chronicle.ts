@@ -1124,6 +1124,15 @@ export const season5Chronicles = {
         en: 'King Euron’s fleet takes the Shield Islands, and the men cheer Euron for the bold attack, though his brother [[victarion-greyjoy|Victarion]] commanded the battle. At the feast on Oakenshield, Euron raises four captains to be lords of the Shields, stealing away his rivals’ lieutenants. He announces that the fleet will sail to the Free Cities and on to find the dragons he promised, and stalks from the hall when many captains object. In private Euron tells Victarion that only the Iron Fleet can reach Slaver’s Bay, and promises Victarion the throne of the Iron Islands if Victarion brings back [[daenerys-targaryen|Daenerys]], whom Euron means to marry, and so take the Iron Throne.',
       },
     ),
+    // The sixth stage, the Riverlands and the Iron Islands (#1979).
+    onScreen(
+      [55, 298],
+      { it: 'Una sposa oltre il mare', en: 'A bride across the sea' },
+      {
+        it: 'Euron è il fratello minore che ha gettato [[balon-greyjoy|Balon]] giù da un ponte di corda a Pyke. Arriva all’acclamazione di re mentre gli uomini di ferro stanno per scegliere la nipote [[asha-greyjoy|Yara]], reclama il trono e deride il nipote [[theon-greyjoy|Theon]] per le sue sconfitte e la sua mutilazione. Quando Yara lo accusa di aver assassinato Balon, Euron lo ammette davanti ai capitani: Balon li ha trascinati in guerre che non potevano vincere, ed Euron rimpiange solo di non averlo ucciso prima. Promette di salpare per la Baia degli Schiavisti, sposare [[daenerys-targaryen|Daenerys]] e portare a Westeros il suo esercito e i suoi draghi, e gli uomini di ferro scelgono lui. Il fratello [[aeron-greyjoy|Aeron]] lo annega in mare e, quando Euron torna a respirare, lo incorona. Scoperto che Yara e Theon sono fuggiti con le navi migliori, Euron ordina di costruirne mille.',
+        en: 'Euron is the younger brother who has thrown [[balon-greyjoy|Balon]] off a rope bridge at Pyke. He arrives at the kingsmoot as the ironborn are about to choose his niece [[asha-greyjoy|Yara]], claims the throne and mocks his nephew [[theon-greyjoy|Theon]]’s defeats and maiming. When Yara accuses him of murdering Balon, Euron admits it before the captains: Balon led them into wars they could not win, and Euron regrets only not killing him sooner. He promises to sail to Slaver’s Bay, marry [[daenerys-targaryen|Daenerys]] and bring her army and dragons to Westeros, and the ironborn choose him. His brother [[aeron-greyjoy|Aeron]] drowns him in the sea, and once Euron revives, Aeron crowns him. Finding that Yara and Theon have fled with the best ships, Euron orders a thousand ships built.',
+      },
+    ),
   ],
   // Meereen (#1871). Hizdahr opens on screen at 44 and in the books at 274,
   // past the stage; every story is the show's, each ordered by a Meereen
@@ -1159,6 +1168,87 @@ export const season5Chronicles = {
       {
         it: 'Hizdahr arriva in ritardo alla grande fossa, dove [[daenerys-targaryen|Daenerys]] aspetta nel palco reale con [[tyrion-lannister|Tyrion]], [[missandei|Missandei]] e [[daario-naharis|Daario]], e le fa dare inizio ai giochi con un battito di mani. Daario punzecchia Hizdahr per tutto il primo scontro, che finisce come Hizdahr aveva previsto. Daenerys e Tyrion sminuiscono le lodi di Hizdahr alle fosse. Quando attaccano i Figli dell’Arpia, Hizdahr cerca di portare Daenerys in salvo, ma quattro di loro lo afferrano e lo uccidono a pugnalate nel petto.',
         en: 'Hizdahr arrives late at the great pit, where [[daenerys-targaryen|Daenerys]] waits in the royal box with [[tyrion-lannister|Tyrion]], [[missandei|Missandei]] and [[daario-naharis|Daario]], and has her start the games with a clap of her hands. Daario taunts Hizdahr through the first fight, which ends as Hizdahr predicted. Daenerys and Tyrion belittle Hizdahr’s praise of the pits. When the Sons of the Harpy attack, Hizdahr tries to lead Daenerys to safety, but four of them seize him and stab him to death in the chest.',
+      },
+    ),
+    // The sixth stage, Meereen and the Dothraki (#1977).
+    inBooks(
+      [51, 274],
+      { it: 'La sesta supplica', en: 'The sixth petition' },
+      {
+        it: 'Hizdahr zo Loraq, un ricco nobile di Meereen che ha comprato le arene della città, si presenta a corte davanti a [[daenerys-targaryen|Daenerys]] e le chiede, per la sesta volta, di riaprirle. Per la sesta volta lei rifiuta. Daenerys ricorda che il suo siniscalco e la somma sacerdotessa della città la esortano a prendere come marito un nobile di Meereen, per riconciliare la città con il suo governo, e pensa che Hizdahr potrebbe essere uno da considerare.',
+        en: 'Hizdahr zo Loraq, a wealthy nobleman of Meereen who has bought the city’s fighting pits, comes before [[daenerys-targaryen|Daenerys]] at court and asks her, for the sixth time, to reopen them. For the sixth time she refuses. Daenerys recalls that her seneschal and the high priestess of the city urge her to take a Meereenese nobleman as her husband, to reconcile the city to her rule, and she thinks that Hizdahr might be one to consider.',
+      },
+    ),
+    inBooks(
+      [52, 283],
+      { it: 'La supplica dei combattenti', en: 'The pit fighters’ plea' },
+      {
+        it: 'Per la sua settima supplica Hizdahr si presenta a corte con i capelli corti e la barba rasata, con una semplice veste al posto del tokar. Porta con sé degli ex combattenti delle arene, che chiedono loro stessi a [[daenerys-targaryen|Daenerys]] di poter tornare a combattere nelle arene riaperte. Davanti a ciò che chiede la sua stessa gente, Daenerys promette di riflettere su tutto ciò che hanno detto, e chiude l’udienza.',
+        en: 'For his seventh petition Hizdahr comes to court with his hair cut and his beard shaved, in a simple robe instead of a tokar. He brings former pit fighters, who themselves ask [[daenerys-targaryen|Daenerys]] to let them fight again in the reopened pits. Faced with what her own people ask, Daenerys promises to consider everything they have said, and ends the session.',
+      },
+    ),
+    inBooks(
+      [58, 295],
+      { it: 'La promessa di un pretendente', en: 'A suitor’s promise' },
+      {
+        it: 'La somma sacerdotessa di Meereen propone Hizdahr come marito a [[daenerys-targaryen|Daenerys]], e lui aspetta di essere convocato. Nessuno dei due mostra per l’altro molto amore o desiderio, ma Hizdahr promette di porre fine agli attacchi dei Figli dell’Arpia. Daenerys gli concede novanta giorni senza un solo omicidio; se ci riuscirà, potrà accettare la sua proposta. Quando Hizdahr se ne va, [[barristan-selmy|ser Barristan]] dice di disapprovare.',
+        en: 'The high priestess of Meereen puts Hizdahr forward to [[daenerys-targaryen|Daenerys]] as a husband, and he waits to be summoned. Neither shows the other much love or desire, but Hizdahr promises to put an end to the attacks of the Sons of the Harpy. Daenerys gives him ninety days without a single killing; if he succeeds, she may accept his proposal. [[barristan-selmy|Ser Barristan]] disapproves once he has gone.',
+      },
+    ),
+    inBooks(
+      [54, 308],
+      { it: 'Il prezzo di Yunkai', en: 'Yunkai’s price' },
+      {
+        it: 'Prima delle nozze, a [[daenerys-targaryen|Daenerys]] viene detto che la casa di Hizdahr deve esaminare il suo corpo, come vuole la tradizione, e lei cede. Si rifiuta di riaprire le arene come dono di nozze. Mentre aspettano di cenare, Hizdahr le dice che Yunkai farà la pace in cambio di un compenso e della libertà di tornare a commerciare schiavi. Poi [[barristan-selmy|ser Barristan]] annuncia che quelli di Yunkai sono in marcia e che [[daario-naharis|Daario]] è tornato, e Daenerys se ne va prima di cena.',
+        en: 'Before their wedding, [[daenerys-targaryen|Daenerys]] is told that Hizdahr’s house must inspect her body, as tradition demands, and she gives in. She refuses to reopen the fighting pits as a wedding gift. As they wait to dine, Hizdahr tells her that Yunkai will make peace for a fee and the freedom to trade in slaves again. Then [[barristan-selmy|Ser Barristan]] brings word that the Yunkai’i are on the march and that [[daario-naharis|Daario]] is back, and Daenerys leaves before dinner.',
+      },
+    ),
+    inBooks(
+      [56, 315],
+      { it: 'Le nozze', en: 'The wedding' },
+      {
+        it: 'Il giorno delle nozze [[daenerys-targaryen|Daenerys]] esita ancora. Fuori dalle mura quelli di Yunkai radunano navi e costruiscono macchine per lanciare pietre sulla città. Daenerys ascolta tre dorniani, tra cui [[quentyn-martell|Quentyn Martell]], che le mostrano un vecchio patto di nozze tra Dorne e la sua casa, e respinge Quentyn. Poi sposa Hizdahr come stabilito. Non prova alcun desiderio per lui; lo sposa per la pace di Meereen.',
+        en: 'On the day of her wedding, [[daenerys-targaryen|Daenerys]] still hesitates. Outside the walls the Yunkai’i mass ships and build engines to throw stones at the city. She hears out three Dornishmen, among them [[quentyn-martell|Quentyn Martell]], who show her an old marriage pact between Dorne and her house, and she refuses Quentyn. Then she goes through with her marriage to Hizdahr. She has no desire for him; she marries him for peace in Meereen.',
+      },
+    ),
+    inBooks(
+      [54, 322],
+      { it: 'Il banchetto di re Hizdahr', en: 'King Hizdahr’s feast' },
+      {
+        it: 'Hizdahr, ora re, dà un banchetto con i signori di Yunkai e i capitani dei loro mercenari per firmare la pace e festeggiare l’imminente riapertura delle arene. Quando [[daenerys-targaryen|Daenerys]] protesta per il mercato di schiavi che quelli di Yunkai tengono fuori dalle mura, lui le dice di lasciarglielo per un po’, e avranno la pace. Sua sorella e due suoi cugini sono tra gli ostaggi che la regina consegna a Yunkai, e lui ha messo un altro cugino al comando della guardia cittadina al posto del comandante della regina. Quella notte aspetta Daenerys nel letto di lei, ubriaco.',
+        en: 'Hizdahr, now king, holds a feast with the lords of Yunkai and their sellsword captains to sign the peace and celebrate the coming reopening of the fighting pits. When [[daenerys-targaryen|Daenerys]] objects to the slave market the Yunkai’i hold outside the walls, he tells her to let them have it for a time, and they will have their peace. His sister and two of his cousins are among the queen’s hostages to Yunkai, and he has put another cousin at the head of the city watch in place of the queen’s commander. That night he waits for Daenerys in her bed, drunk.',
+      },
+    ),
+    inBooks(
+      [58, 324],
+      { it: 'Locuste speziate', en: 'Spiced locusts' },
+      {
+        it: 'Hizdahr porta [[daenerys-targaryen|Daenerys]] alla grande fossa per la riapertura dei combattimenti. Le offre delle locuste speziate, che lei rifiuta, e [[strong-belwas|Belwas il Forte]] le mangia. Hizdahr annuncia i combattimenti e vuole liberare dei leoni contro due nani che giostrano, finché Daenerys non lo vieta. Quando [[drogon|Drogon]] scende nell’arena e un uomo lo colpisce con una lancia, Hizdahr ordina ai suoi lancieri di uccidere il drago. Daenerys salta nell’arena e vola via in groppa a Drogon, e Hizdahr resta un re senza la sua regina.',
+        en: 'Hizdahr takes [[daenerys-targaryen|Daenerys]] to the great pit for the reopening of the fights. He offers her spiced locusts, which she declines, and [[strong-belwas|Strong Belwas]] eats them. Hizdahr announces the fights and wants lions loosed on two jousting dwarfs, until Daenerys forbids it. When [[drogon|Drogon]] comes down into the pit and a man spears him, Hizdahr orders his spearmen to kill the dragon. Daenerys leaps into the pit and flies away on Drogon’s back, and Hizdahr is left a king without his queen.',
+      },
+    ),
+    inBooks(
+      [59, 331],
+      { it: 'Deve rifletterci', en: 'He must ponder' },
+      {
+        it: 'Senza la sua regina, re Hizdahr tiene corte con suo cugino a capo della guardia cittadina e il suo siniscalco al fianco. Arrivano gli inviati di Yunkai con uno dei loro capitani mercenari e gli mostrano la testa dell’ammiraglio della regina, uno degli ostaggi, per vendicare un signore di Yunkai morto nella grande fossa. Chiedono che i draghi siano uccisi prima di liberare gli ultimi ostaggi. Hizdahr dice che deve riflettere sulla loro richiesta, e [[barristan-selmy|ser Barristan]] trova sospetta la sua calma.',
+        en: 'Without his queen, King Hizdahr holds court with his cousin at the head of the city watch and his seneschal at his side. Envoys of Yunkai arrive with one of their sellsword captains and show him the head of the queen’s admiral, one of the hostages, in revenge for a Yunkish lord who died at the great pit. They demand that the dragons be killed before they free the last hostages. Hizdahr says that he must ponder their request, and [[barristan-selmy|Ser Barristan]] finds his calm suspicious.',
+      },
+    ),
+    inBooks(
+      [60, 339],
+      { it: 'Un cavaliere alla porta', en: 'A knight at the door' },
+      {
+        it: 'Di notte [[barristan-selmy|ser Barristan]] arriva negli appartamenti di Hizdahr in armatura, con la scusa di un messaggio, e gli chiede se sia in combutta con i Figli dell’Arpia e se abbia avuto parte nell’attentato alla regina. Hizdahr nega. Quando Barristan sguaina la spada, Hizdahr chiama in sua difesa uno dei suoi combattenti delle arene, e Barristan uccide l’uomo. Hizdahr implora di avere salva la vita; Barristan gli dice che intende portarlo in una cella fino al ritorno della regina. Poi arriva un coppiere con la notizia che i draghi sono liberi in città.',
+        en: 'At night [[barristan-selmy|Ser Barristan]] comes to Hizdahr’s chambers in armour, on the pretext of a message, and asks whether he is in league with the Sons of the Harpy and whether he had a hand in the attempt on the queen. Hizdahr denies it. When Barristan draws his sword, Hizdahr calls one of his pit fighters to defend him, and Barristan kills the man. Hizdahr begs for his life; Barristan tells him that he means to take him to a cell until the queen returns. Then a cupbearer arrives with word that the dragons are loose in the city.',
+      },
+    ),
+    inBooks(
+      [58, 342],
+      { it: 'Una folla davanti alla piramide', en: 'A crowd at the pyramid' },
+      {
+        it: 'Hizdahr è prigioniero da quando [[barristan-selmy|ser Barristan]] e [[skahaz-mo-kandaq|Skahaz]] hanno preso la città, e ora un consiglio guidato da Barristan governa Meereen fino al ritorno della regina. Una folla inferocita si raduna davanti alla piramide per chiedere la liberazione di Hizdahr e la morte dei draghi. Da quando è stato catturato, i Figli dell’Arpia hanno ripreso a uccidere, ogni notte di più. Il consiglio si riunisce senza di lui e si prepara alla guerra contro Yunkai.',
+        en: 'Hizdahr has been a prisoner since [[barristan-selmy|Ser Barristan]] and [[skahaz-mo-kandaq|Skahaz]] seized the city, and a council under Barristan now rules Meereen until the queen returns. An angry crowd gathers outside the pyramid to demand Hizdahr’s release and the death of the dragons. Since his capture the Sons of the Harpy have taken up their killings again, more each night. The council meets without him and prepares to go to war against Yunkai.',
       },
     ),
   ],
