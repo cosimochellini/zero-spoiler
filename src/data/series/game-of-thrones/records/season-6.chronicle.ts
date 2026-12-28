@@ -628,8 +628,8 @@ export const season6Chronicles = {
       [59, 333],
       { it: 'La Guardia reale del principe', en: 'The prince’s Kingsguard' },
       {
-        it: 'Quattro giorni dopo la presa del Posatoio del Grifone, Griff il Giovane, presentato come il principe Aegon, vi arriva con [[duck|Duck]], che il principe ha nominato primo cavaliere della propria Guardia reale. [[griff|Jon Connington]] avrebbe voluto lasciare posti per cavalieri famosi e per i figli dei grandi lord, ma al principe interessano solo uomini pronti a morire per lui. Jon intende prendere Capo Tempesta entro dieci giorni. Il principe è d’accordo, con un cambiamento: guiderà l’attacco di persona.',
-        en: 'Four days after the taking of Griffin’s Roost, Young Griff, presented as Prince Aegon, arrives there with [[duck|Duck]], whom the prince has named the first knight of his Kingsguard. [[griff|Jon Connington]] had argued for keeping places for famous knights and the sons of great lords, but the prince wants only men who will die for him. Jon plans to take Storm’s End within ten days. The prince agrees, with one change: he will lead the attack himself.',
+        it: 'Quattro giorni dopo la presa del Posatoio del Grifone, Griff il Giovane, presentato come il principe Aegon, vi arriva con [[duck|Duck]], che il principe ha nominato primo cavaliere della propria Guardia reale. [[griff|Jon Connington]] avrebbe voluto lasciare posti per cavalieri famosi e per i figli cadetti dei grandi lord, ma al principe interessano solo uomini pronti a morire per lui. Jon intende prendere Capo Tempesta entro dieci giorni. Il principe è d’accordo, con un cambiamento: guiderà l’attacco di persona.',
+        en: 'Four days after the taking of Griffin’s Roost, Young Griff, presented as Prince Aegon, arrives there with [[duck|Duck]], whom the prince has named the first knight of his Kingsguard. [[griff|Jon Connington]] had argued for keeping places for famous knights and the younger sons of great lords, but the prince wants only men who will die for him. Jon plans to take Storm’s End within ten days. The prince agrees, with one change: he will lead the attack himself.',
       },
     ),
   ],
@@ -796,8 +796,8 @@ export const season6Chronicles = {
       [59, 333],
       { it: 'Aspettare o marciare', en: 'Wait or march' },
       {
-        it: 'Harry Strickland, capitano generale della Compagnia Dorata, è sbarcato con la compagnia nelle Terre della Tempesta, dispersa lungo la costa dalle navi che l’hanno portata da Essos. Dopo la presa del Posatoio del Grifone, [[griff|Jon Connington]] ritiene Harry stanco e codardo. Al consiglio di guerra nel castello, Harry consiglia di aspettare lì finché la compagnia dispersa non si sia riunita, ma Jon e il [[young-griff|principe]] decidono di marciare su Capo Tempesta.',
-        en: 'Harry Strickland, captain-general of the Golden Company, has landed with the company in the stormlands, scattered along the coast by the ships that carried it from Essos. After the taking of Griffin’s Roost, [[griff|Jon Connington]] thinks Harry weary and a coward. At the war council in the castle, Harry advises waiting there until the scattered company has gathered again, but Jon and [[young-griff|the prince]] decide to march on Storm’s End.',
+        it: 'Harry Strickland, capitano generale della Compagnia Dorata, è sbarcato con la compagnia nelle Terre della Tempesta, dispersa lungo la costa dalle navi che l’hanno portata da Essos. Harry è sbarcato stanco e restio a combattere, e [[griff|Jon Connington]] lo considera un codardo. Al consiglio di guerra nel castello, Harry consiglia di aspettare lì finché la compagnia dispersa non si sia riunita, ma Jon e il [[young-griff|principe]] decidono di marciare su Capo Tempesta.',
+        en: 'Harry Strickland, captain-general of the Golden Company, has landed with the company in the stormlands, scattered along the coast by the ships that carried it from Essos. Harry has come ashore weary and unwilling to fight, and [[griff|Jon Connington]] thinks him a coward. At the war council in the castle, Harry advises waiting there until the scattered company has gathered again, but Jon and [[young-griff|the prince]] decide to march on Storm’s End.',
       },
     ),
   ],

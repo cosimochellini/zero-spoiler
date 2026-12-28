@@ -2237,7 +2237,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '51:277': {
       source: ROAD6_277,
-      note: 'Books: the cached synopsis of Chapter 5 (Tyrion II): the litter out of Pentos, the meeting with Daenerys in Volantis, Tyrion’s question, Daenerys young and fearful, the master of coin, the thieves of Pentos, the Golden Company persuaded days later, and his thoughts of Shae and Tysha at the end. The sellsword stays unnamed: Griff’s book record opens at 280. Hugor of the Hill and the High Septon are left out. The step rule gives 51, as Tyrion’s relationships of 51 / 277 (#1969) are; the show’s Tyrion stories at 41, 42 and 52 / 277 are other pairs.',
+      note: 'Books: the cached synopsis of Chapter 5 (Tyrion II): the litter out of Pentos, the meeting with Daenerys in Volantis, Tyrion’s question, which Illyrio does not answer, Daenerys young and fearful, the master of coin, the thieves of Pentos, the Golden Company persuaded days later, and his thoughts of Shae and Tysha at the end. The sellsword stays unnamed: Griff’s book record opens at 280. Hugor of the Hill and the High Septon are left out. The step rule gives 51, as Tyrion’s relationships of 51 / 277 (#1969) are; the show’s Tyrion stories at 41, 42 and 52 / 277 are other pairs.',
     },
     '52:280': {
       source: ROAD6_280,
@@ -2748,7 +2748,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
   'harry-strickland': {
     '59:333': {
       source: ROAD6_333,
-      note: 'Books: the cached synopsis of Chapter 61 (The Griffin Reborn): the company landed and scattered along the coast by the ships from Essos, Griffin’s Roost, Storm’s End; the Harry Strickland page, citing Chapter 61, for his weariness, Jon thinking him a coward, and the war council where Harry advises waiting for the company to regroup while Jon and Aegon decide to advance. It is his gate; the step rule gives 59, as his relationships of 59 / 333 (#1969) are.',
+      note: 'Books: the cached synopsis of Chapter 61 (The Griffin Reborn): the company landed and scattered along the coast by the ships from Essos, Griffin’s Roost, Storm’s End; the Harry Strickland page, citing Chapter 61, for his weariness and reluctance to fight, Jon thinking him a coward, and the war council where Harry advises waiting for the company to regroup while Jon and Aegon decide to advance. It is his gate; the step rule gives 59, as his relationships of 59 / 333 (#1969) are.',
     },
   },
 }
