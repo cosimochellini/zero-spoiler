@@ -23,13 +23,10 @@ beside this one; read it before you draw, review or audit that series:
   the world map):
   [`game-of-thrones.md`](game-of-thrones.md).
 
-The worked example for the pen, the volume and the shared geometry is One
-Piece's Franky, both stages, in `src/data/series/one-piece/art/water-seven.ts`:
-the forearm of the first years (ep 235) and the forearm of the two years
-(ep 517, PR #192), drawn over the same wrench and bolt. Render them with
-`npm run art:sheet -- franky` and keep the sheet open while you draw. The
-first forearm predates [Recognisable first](#recognisable-first): under it, the
-weapon his arc shows belongs in that first drawing.
+For shared geometry, see Franky in `src/data/series/one-piece/art/water-seven.ts`.
+His angular glasses and riveted nose stay in `FRANKY` while the hair and
+forearm change. Render the stages with `npm run art:sheet -- franky`.
+For the original full-size forearms with the wrench and bolt, see PR #192.
 
 ## Recognisable first
 
@@ -128,7 +125,7 @@ Grade every drawing you make or review. A is the target. A true, recognisable
 B may ship when the pull request says it is a B, and review rates it P3 at most
 (owner rulings, #457, #593, #761). A C never ships.
 
-- **A, the standard.** Franky's two forearms are the model of the craft:
+- **A, the standard.** Franky's original forearms (PR #192) are the model of the craft:
   - **One hero object, with volume.** A 3/4 view, a second face, a cuff seen
     from below: something that says the object is solid. A flat outline is B.
   - **The accent on the identity mark only.**
@@ -147,7 +144,7 @@ B may ship when the pull request says it is a B, and review rates it P3 at most
   the geometry. Break hidden contours where one object passes behind another.
   - **True to the source**, with every reveal at its stage.
   - **Shared geometry is shared**: two stages that keep the same object reuse
-    one `const` (`FRANKY_TOOLS`), so the only thing that changes is what the
+    one `const` (`FRANKY_CUFF`), so the only thing that changes is what the
     story changed. The fallow duplicate gate fails on repeated blocks anyway.
 - **B, correct but poor.** True, recognisable and on style, but flat, sparse
   (often 5–7 strokes) or off the set: no volume, the accent smeared over

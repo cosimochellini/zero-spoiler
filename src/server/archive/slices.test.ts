@@ -828,10 +828,8 @@ describe('a record drawn again later in the story', () => {
     // The jitte mended under the smoke, and broken the same way twice.
     ['smoker', 3, 1],
     ['smoker', 4, 2],
-    // The chart once Arlong's mark is gone, the first Sorcery model, and the
-    // staff with and without Zeus.
+    // The chart once Arlong's mark is gone and the staff with and without Zeus.
     ['nami', 1, 'first'],
-    ['nami', 4, 2],
     ['nami', 7, 5],
     ['nami', 8, 6],
     // The Merry out of her Flying Model.
@@ -860,6 +858,14 @@ describe('a record drawn again later in the story', () => {
       expect(stages[stage]?.value).toBe(earlier)
     },
   )
+
+  it('keeps Nami’s three staff sections but changes her hair after the two years', () => {
+    const stages = REDRAWINGS['nami'] ?? []
+    const before = stages[2]?.value
+    const after = stages[4]?.value
+    expect(after).not.toStrictEqual(before)
+    expect(after?.slice(-2)).toStrictEqual(before?.slice(-2))
+  })
 
   it('shows the real Gum-Gum Fruit from episode 1, with no redrawing', () => {
     const fruit = filed('gum-gum-fruit')

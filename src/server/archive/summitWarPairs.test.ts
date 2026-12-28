@@ -306,13 +306,14 @@ describe('the drawings of Ivankov', () => {
   it.each([
     {
       shows: 'the needle',
-      stroke: 'M131 90 V62 h8 V90 M135 62 V38 M131 82 h4 M131 74 h4 M131 66 h4',
+      stroke:
+        'M10 192L16 164L26 161L39 174L30 192ZM25 162L30 157L42 169L39 174M36 162L58 140',
       episode: 439,
       chapter: 537,
     },
     {
       shows: 'the pennant',
-      stroke: 'M22 28 L54 38 L22 48',
+      stroke: 'M116 192V162L154 170L116 183Z',
       episode: 441,
       chapter: 539,
     },
