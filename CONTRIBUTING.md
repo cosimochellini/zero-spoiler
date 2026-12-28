@@ -51,13 +51,14 @@ guards. The hook's test job (`scripts/pre-push-test.mjs`) fetches `origin/main`
 and reads the branch's own diff, `origin/main...HEAD`. When every changed file
 is content (records and chronicle notes, `scripts/chronicle-sources*.mjs`,
 `docs/`, the dictionaries, the share images and their manifest) or a test file,
-a plain `git push` runs exactly the targeted tests and prints them. Any other
-diff makes the job run `vitest run --changed origin/main`, the tests the changes
-reach through imports, which can be most of the suite. For such a push you can
-still run the targeted tests yourself and push with
-`LEFTHOOK_EXCLUDE=test git push`, which skips only the hook's test job; the
-hook's format and lint jobs still run. CI skips a draft, so a draft's body lists
-the tests its last push ran.
+a plain `git push` runs exactly the targeted tests, with
+`src/i18n/translate.test.ts` when a dictionary changed, and prints them. Any
+other diff makes the job run `vitest run --changed origin/main`, the tests the
+changes reach through imports, which can be most of the suite and need not
+include the guards. For such a push you can still run the targeted tests
+yourself and push with `LEFTHOOK_EXCLUDE=test git push`, which skips only the
+hook's test job; the hook's format and lint jobs still run. CI skips a draft, so
+a draft's body lists the tests its last push ran.
 
 ```sh
 npx vitest run <changed test files> src/data/leaks.test.ts \

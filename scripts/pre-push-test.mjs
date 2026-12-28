@@ -2,7 +2,8 @@
  * The pre-push test job (#1902, #2487). It fetches `origin/main`, then reads
  * the branch's own diff, `origin/main...HEAD`:
  * - when every changed file is content or a test (`isContent`), it runs the
- *   changed test files and the spoiler guards (`GUARDS`). The records modules
+ *   changed test files and the spoiler guards (`GUARDS`), with the dictionary
+ *   check (`TRANSLATE`) when a dictionary changed. The records modules
  *   are imported by almost every server test, so `--changed` would run nearly
  *   the whole suite for a chronicle note;
  * - any other diff runs `vitest run --changed origin/main`, the tests the
@@ -87,6 +88,12 @@ export const GUARDS = [
   'scripts/chronicle-verification',
 ]
 
+/**
+ * The tone-of-voice and placeholder check of the dictionaries, added when one
+ * of them changes.
+ */
+export const TRANSLATE = 'src/i18n/translate.test.ts'
+
 /** A test file, by its name. */
 const TEST_FILE = /\.test\.[cm]?[jt]sx?$/u
 
@@ -127,30 +134,52 @@ export function selectTests(files, exists = existsSync) {
   if (files.length === 0 || files.some((file) => !isContent(file))) {
     return { mode: 'changed' }
   }
+  const copy =
+    files.some((file) => file.startsWith('src/i18n/dictionaries/')) ?
+      [TRANSLATE]
+    : []
   const changed = files.filter(
-    (file) => TEST_FILE.test(file) && exists(file) && !GUARDS.includes(file),
+    (file) =>
+      TEST_FILE.test(file)
+      && exists(file)
+      && !GUARDS.includes(file)
+      && !copy.includes(file),
   )
-  return { mode: 'content', tests: [...changed, ...GUARDS] }
+  return { mode: 'content', tests: [...changed, ...copy, ...GUARDS] }
 }
 
 /**
  * The branch's own changed files, against a freshly fetched `origin/main`.
- * Offline, the fetch fails and the local ref stands.
+ * Offline, the fetch fails and the local ref stands. Renames count as a
+ * deletion and an addition, so a code file moved into a content folder keeps
+ * its old path in the list.
  * @returns {string[] | undefined} The files, or nothing when Git cannot diff,
  *   which leaves the push on `--changed`.
  */
 function branchFiles() {
-  spawnSync('git', ['fetch', '--quiet', 'origin', 'main'], {
+  const fetch = spawnSync('git', ['fetch', '--quiet', 'origin', 'main'], {
     stdio: 'ignore',
     timeout: 30_000,
   })
-  const diff = spawnSync('git', ['diff', '--name-only', 'origin/main...HEAD'], {
-    encoding: 'utf8',
-  })
+  if (fetch.status !== 0) {
+    process.stdout.write(
+      'pre-push test: fetch failed, using the local origin/main\n',
+    )
+  }
+  const diff = spawnSync(
+    'git',
+    ['diff', '--name-only', '--no-renames', 'origin/main...HEAD'],
+    { encoding: 'utf8' },
+  )
   if (diff.status !== 0) {
+    process.stdout.write('pre-push test: could not diff against origin/main\n')
     return undefined
   }
-  return diff.stdout.split('\n').filter(Boolean)
+  const files = diff.stdout.split('\n').filter(Boolean)
+  if (files.length === 0) {
+    process.stdout.write('pre-push test: empty diff against origin/main\n')
+  }
+  return files
 }
 
 function main() {

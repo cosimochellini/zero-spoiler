@@ -1,6 +1,13 @@
 // @vitest-environment node
 import { spawnSync } from 'node:child_process'
-import { mkdtempSync, rmSync } from 'node:fs'
+import {
+  chmodSync,
+  mkdirSync,
+  mkdtempSync,
+  readFileSync,
+  rmSync,
+  writeFileSync,
+} from 'node:fs'
 import { tmpdir } from 'node:os'
 import path from 'node:path'
 import process from 'node:process'
@@ -11,6 +18,7 @@ import {
   GUARDS,
   isContent,
   selectTests,
+  TRANSLATE,
 } from './pre-push-test.mjs'
 
 /**
@@ -110,8 +118,17 @@ describe('selectTests', () => {
       ),
     ).toEqual({
       mode: 'content',
-      tests: ['src/server/archive/chronicle.test.ts', ...GUARDS],
+      tests: ['src/server/archive/chronicle.test.ts', TRANSLATE, ...GUARDS],
     })
+  })
+
+  it('adds the dictionary check only when a dictionary changed', () => {
+    expect(
+      selectTests(['src/i18n/dictionaries/one-piece/it.ts', TRANSLATE], all),
+    ).toEqual({ mode: 'content', tests: [TRANSLATE, ...GUARDS] })
+    expect(
+      selectTests(['src/data/series/one-piece/records/wano.ts'], all),
+    ).toEqual({ mode: 'content', tests: GUARDS })
   })
 
   it('keeps --changed when one file is code', () => {
@@ -150,17 +167,98 @@ describe('selectTests', () => {
 })
 
 describe('the pre-push job', () => {
+  const script = path.join(import.meta.dirname, 'pre-push-test.mjs')
+  // A Git hook (this very push) exports GIT_DIR, and the script's Git calls
+  // would then reach the checkout and the network instead of the folder below.
+  const env = Object.fromEntries(
+    Object.entries(process.env).filter(([name]) => !name.startsWith('GIT_')),
+  )
+
+  /**
+   * Runs the job in a folder.
+   * @param {string} folder Its working directory.
+   * @returns {{ status: number | null, stdout: string, stderr: string }} The run.
+   */
+  const run = (folder) =>
+    spawnSync(process.execPath, [script], {
+      cwd: folder,
+      encoding: 'utf8',
+      env: { ...env, GIT_CEILING_DIRECTORIES: path.dirname(folder) },
+    })
+
   it('says how to fix a Vitest that cannot start', () => {
     const folder = mkdtempSync(path.join(tmpdir(), 'pre-push-test-'))
     try {
-      const run = spawnSync(
-        process.execPath,
-        [path.join(import.meta.dirname, 'pre-push-test.mjs')],
-        { cwd: folder, encoding: 'utf8' },
+      const result = run(folder)
+      expect(result.status).toBe(1)
+      expect(result.stdout).toContain('could not diff against origin/main')
+      expect(result.stderr).toContain('pre-push test: could not start Vitest')
+      expect(result.stderr).toContain('run npm ci')
+    } finally {
+      rmSync(folder, { recursive: true, force: true })
+    }
+  })
+
+  it('hands Vitest the short list for content and --changed for code', () => {
+    const folder = mkdtempSync(path.join(tmpdir(), 'pre-push-test-'))
+    /**
+     * Runs Git in the folder.
+     * @param {string[]} args Its arguments.
+     */
+    const git = (args) => {
+      const result = spawnSync('git', args, { cwd: folder, env })
+      expect(result.status).toBe(0)
+    }
+    /**
+     * Writes a file in the folder.
+     * @param {string} file Its path.
+     * @param {string} text Its text.
+     */
+    const write = (file, text) => {
+      mkdirSync(path.dirname(path.join(folder, file)), { recursive: true })
+      writeFileSync(path.join(folder, file), text)
+    }
+    /**
+     * The arguments the stub Vitest got.
+     * @returns {string[]} One per line, the reporters left out.
+     */
+    const handed = () =>
+      readFileSync(path.join(folder, 'args.txt'), 'utf8')
+        .split('\n')
+        .filter((line) => line !== '' && !line.startsWith('--reporter'))
+    try {
+      git(['init', '--quiet', '--initial-branch=main'])
+      git(['config', 'user.email', 'test@example.com'])
+      git(['config', 'user.name', 'Test'])
+      write('.gitignore', 'node_modules\nargs.txt\n')
+      write('src/lib/a.ts', 'export {}\n')
+      git(['add', '.'])
+      git(['commit', '--quiet', '-m', 'base'])
+      git(['update-ref', 'refs/remotes/origin/main', 'HEAD'])
+      write(
+        'node_modules/.bin/vitest',
+        '#!/bin/sh\nprintf \'%s\\n\' "$@" > args.txt\n',
       )
-      expect(run.status).toBe(1)
-      expect(run.stderr).toContain('pre-push test: could not start Vitest')
-      expect(run.stderr).toContain('run npm ci')
+      chmodSync(path.join(folder, 'node_modules/.bin/vitest'), 0o755)
+
+      write('docs/a.md', 'text\n')
+      write('src/server/b.test.ts', 'export {}\n')
+      git(['add', '.'])
+      git(['commit', '--quiet', '-m', 'content'])
+      const content = run(folder)
+      expect(content.status).toBe(0)
+      expect(content.stdout).toContain(
+        'fetch failed, using the local origin/main',
+      )
+      expect(content.stdout).toContain('content-only diff')
+      expect(handed()).toEqual(['run', 'src/server/b.test.ts', ...GUARDS])
+
+      write('src/lib/a.ts', 'export const a = 1\n')
+      git(['commit', '--quiet', '-am', 'code'])
+      const code = run(folder)
+      expect(code.status).toBe(0)
+      expect(code.stdout).toContain('not content-only')
+      expect(handed()).toEqual(['run', '--changed', 'origin/main'])
     } finally {
       rmSync(folder, { recursive: true, force: true })
     }
