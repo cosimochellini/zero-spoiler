@@ -7,7 +7,7 @@ description:
   and the owner's rulings.
 tools: Read, Glob, Grep, Bash
 disallowedTools: Edit, Write, NotebookEdit, Agent
-model: opus
+model: claude-opus-5-6
 permissionMode: plan
 ---
 

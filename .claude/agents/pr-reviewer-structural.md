@@ -5,7 +5,7 @@ description:
   with Opus, without changing it, and return the full P0–P3 report.
 tools: Read, Glob, Grep, Bash, Skill, WebFetch, WebSearch
 disallowedTools: Edit, Write, NotebookEdit, Agent
-model: opus
+model: claude-opus-5-6
 ---
 
 Read `.claude/agents/pr-reviewer.md` beside this file and follow its complete
