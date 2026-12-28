@@ -485,162 +485,133 @@ const LOGUETOWN_DECK: Stroke[] = [
   },
 ]
 
-// Three pendants on the left ear. Leave the jaw open for Wado.
-const ZORO_JAW: Stroke[] = [
+// Wado Ichimonji. The round guard seen edge on, the white grip and the curved tip.
+const WADO_GRIP: Stroke[] = [
+  { d: 'M61 136Q80 131 99 136V142Q80 147 61 142Z' },
+  { d: 'M74 145H86V189Q80 192 74 189ZM74 182H86' },
+  { d: 'M74 151L86 161L74 171L86 181', role: 'soft' },
+]
+
+// The other two handles fan out below the crossing.
+const ZORO_PAIR: Stroke[] = [
+  { d: 'M48 143L22 177L12 169L39 135ZM20 160L30 167' },
+  { d: 'M112 143L138 177L148 169L121 135ZM140 160L130 167' },
+  { d: 'M35 141L36 158L25 154M125 141L124 158L135 154', role: 'soft' },
+]
+const ZORO_GUARDS: Stroke[] = [
+  { d: 'M27 130L32 124L59 145L54 151ZM133 130L128 124L101 145L106 151Z' },
+]
+
+// The loose ends of the knotted bandana turn in opposite directions.
+const ZORO_KNOT: Stroke[] = [
+  { d: 'M70 86Q81 80 91 87L88 103L73 105Z' },
   {
-    d: 'M39 78Q23 64 28 87L37 98L45 99L48 105M114 81Q136 62 131 85L123 98L109 100L105 106',
-  },
-  { d: 'M34 83L39 89M122 82L116 91', role: 'soft' },
-  {
-    d: 'M112 100L110 113Q103 131 110 133Q117 131 110 113M123 98L122 112Q115 130 122 132Q129 130 122 112M133 94L135 108Q129 126 136 128Q143 125 135 108',
+    d: 'M71 88C54 70 30 88 8 68Q17 100 48 98L72 96Q48 102 20 112Q47 116 76 103M88 100Q121 108 143 83Q117 91 91 89',
     role: 'accent',
   },
-  { d: 'M51 121L67 135L81 137L96 124' },
-  { d: 'M45 79L59 86M103 77L84 86M73 87L68 95', role: 'soft' },
+  { d: 'M32 87L58 91M103 96L118 94', role: 'soft' },
 ]
 
-// Short jagged crop, cropped close at the temples.
-const ZORO_CROP: Stroke[] = [
+// The pendants stand beside the swords, as on his left ear.
+const ZORO_DROPS: Stroke[] = [
   {
-    d: 'M35 76L27 54L34 55L24 36L40 40L33 24L52 29L50 15L66 22L74 10L84 21L99 12L98 26L118 19L114 34L132 31L121 49L131 49L117 80L108 54L98 61L94 48L84 57L77 47L66 59L59 48L48 63L42 55Z',
+    d: 'M67 149V161C54 187 80 187 67 161M80 149V161C67 187 93 187 80 161M93 149V161C80 187 106 187 93 161',
     role: 'accent',
   },
-  { d: 'M48 38L53 43M69 30L73 37M104 35L99 41', role: 'soft' },
-  ...softened(ZORO_JAW),
 ]
 
-// The fighting bandana, tied behind the right temple.
-const ZORO_BANDANA: Stroke[] = [
-  { d: 'M36 81L32 55C31 5 105 0 119 47L122 72Q78 58 36 81Z' },
-  { d: 'M34 65Q74 42 119 56M49 47Q67 27 94 32' },
-  { d: 'M38 52L57 43M96 45L116 51', role: 'soft' },
-  { d: 'M62 49L73 40M75 47L84 39', role: 'ambient' },
+// Two bare blades and their grips. The gap leaves the cloth clear.
+const ZORO_CROSSED: Stroke[] = [
+  { d: 'M110 135L86 111M119 128L94 102M64 83Q26 46 15 13Q39 44 72 69' },
+  { d: 'M50 135L74 111M41 128L61 108M96 90Q134 48 145 13Q118 46 85 69' },
+  ...ZORO_PAIR,
+]
+
+// Wado is held horizontally across the other two swords.
+const WADO_ACROSS: Stroke[] = [
+  { d: 'M51 78L8 76L7 88L51 90ZM15 77L14 88' },
+  { d: 'M19 77L29 89L40 78L47 88', role: 'soft' },
+  { d: 'M51 67Q56 63 60 68L58 101Q53 105 49 100Z' },
+  { d: 'M60 78Q117 80 155 69Q143 91 59 90ZM67 78V90' },
+]
+
+// Wado by itself after Baratie.
+const ZORO_SINGLE: Stroke[] = [
+  ...moved(
+    [{ d: 'M73 135Q77 53 89 9Q84 73 85 135Z' }, ...WADO_GRIP],
+    'rotate(31 80 100)',
+  ),
+  ...moved(ZORO_DROPS, 'translate(32 -15)'),
   {
-    d: 'M32 55L22 48L14 56L21 66L33 65M20 50Q1 37 10 8Q16 25 36 27L29 44M17 60Q2 65 6 93L23 73',
+    d: 'M50 74L59 60L75 66L73 82L58 87ZM53 69Q20 62 14 26Q33 41 51 41L45 26Q69 41 66 62M54 82Q25 76 9 98Q30 91 45 100L61 86',
   },
-  ...ZORO_JAW,
+  { d: 'M32 48Q40 57 52 59M26 90L46 90', role: 'soft' },
+  { d: 'M41 49L45 53M51 47L55 52', role: 'ambient' },
 ]
 
-// White handle across the jaw, with the blade projecting past the left ear.
-const ZORO_WADO: Stroke[] = [
-  { d: 'M7 95L83 107L81 121L5 109Z' },
-  { d: 'M17 97L25 112L39 101L48 115L60 104L69 118L79 107' },
+// The scabbards at his hip, cut off where they enter the sash.
+const ZORO_BELT: Stroke[] = [
+  { d: 'M22 116Q74 99 137 118L133 146Q74 130 26 146Z', role: 'accent' },
+  { d: 'M25 128Q72 114 136 128M29 135L52 129M108 132L132 138', role: 'soft' },
+  { d: 'M72 107L72 58H86L86 107M73 137Q73 163 78 184L90 182L86 137' },
+  { d: 'M60 52Q79 47 98 52V58Q78 62 60 58Z' },
+  { d: 'M73 49V9Q79 6 85 9V49M73 16H85M74 22L85 31L74 40L84 48' },
+  { d: 'M40 70L56 108M29 75L44 110M55 139L71 176L61 180L43 141' },
+  { d: 'M17 72L50 58L53 65L20 79ZM27 67L11 29L22 24L39 62Z' },
+  { d: 'M15 37L26 33M19 45L33 48L25 57M46 96L55 93', role: 'soft' },
+]
+const ZORO_THIRD: Stroke[] = [
+  { d: 'M116 69L102 108M129 74L115 111M106 139L96 173L107 176L119 141' },
+  { d: 'M121 49L136 19L148 25L131 59M132 27L144 33M130 34L136 46L124 45' },
+]
+const YUBASHIRI: Stroke[] = [
+  ...ZORO_THIRD,
+  { d: 'M108 49L142 63L139 74L104 60ZM121 49L119 54' },
+  { d: 'M109 88L122 92M106 97L118 101', role: 'soft' },
+]
+const SHUSUI: Stroke[] = [
+  ...ZORO_THIRD,
   {
-    d: 'M84 101Q88 98 92 103L88 128Q83 131 79 127ZM92 108L105 110L103 122L90 121M142 116L158 118L142 124',
+    d: 'M108 59Q99 49 114 49Q119 42 125 55Q134 50 135 60Q150 60 141 70Q145 83 131 77Q124 84 120 71Q108 78 109 66Q98 67 108 59Z',
   },
-  { d: 'M12 97L10 109', role: 'soft' },
+  { d: 'M108 90L123 87M105 100L120 97', role: 'ambient' },
 ]
-
-// Bandages across the chest after the duel at Baratie.
-const ZORO_SHOULDERS: Stroke[] = [
-  { d: 'M54 126L51 143L16 154L7 177M96 124L101 143L142 155L153 177' },
+const ENMA: Stroke[] = [
+  ...ZORO_THIRD,
   {
-    d: 'M45 146Q74 179 110 146M37 149Q74 191 119 149M30 154L18 174H35L52 163M40 172L51 177L60 168',
+    d: 'M119 56C105 29 92 69 114 66C98 87 139 90 130 69C154 79 151 43 127 58Z',
   },
-  { d: 'M60 139L69 149M93 138L86 148', role: 'soft' },
+  { d: 'M137 72C154 81 130 100 149 116M142 71Q156 80 150 97', role: 'soft' },
 ]
 
-// A second katana drawn across the chest from the left.
-const ZORO_LEFT_BLADE: Stroke[] = [
-  { d: 'M5 122Q19 147 49 159L54 153Q29 140 5 122Z' },
-  { d: 'M43 168L60 145L67 149L49 173Z' },
-  { d: 'M59 161L77 184L68 192L52 169ZM61 165L60 178L71 176' },
-]
-
-// The opposite blade and its wrapped hilt, with room for the guard.
-const ZORO_RIGHT_BLADE: Stroke[] = [
-  { d: 'M156 127Q135 141 110 150L116 157Q145 145 156 127Z' },
-  { d: 'M98 156L80 179L89 187L105 164ZM94 162L97 174L86 172' },
-]
-
-// The plain guard of the first three-sword stance.
-const ZORO_HILT: Stroke[] = [{ d: 'M93 144L101 141L119 163L113 169Z' }]
-
-// The lobes around Shusui’s guard.
-const ZORO_SHUSUI: Stroke[] = [
-  {
-    d: 'M94 150C82 142 96 132 102 142Q114 135 114 149Q130 148 121 159Q126 172 112 168Q103 177 100 164Q86 165 94 150Z',
-  },
-]
-
-// Enma’s trefoil guard and two trailing cords.
-const ZORO_ENMA: Stroke[] = [
-  {
-    d: 'M94 154C70 142 100 125 105 145C120 128 137 158 113 158C128 182 92 179 94 154Z',
-  },
-  { d: 'M98 167Q71 174 89 214M93 169Q78 176 98 197', role: 'soft' },
-]
-
-// The left eye scar on his return to Sabaody.
-const ZORO_SCAR: Stroke[] = [...ZORO_JAW, { d: 'M97 48L94 71L93 84L90 98' }]
-
-// The swept crop, close at the sides, after two years away.
-const ZORO_RETURN: Stroke[] = [
-  {
-    d: 'M34 79L27 48L34 51L16 27L42 37L33 13L60 27L57 5L79 21L92 4L94 26L123 12L116 34L143 26L126 47L135 45L117 81L111 54L103 62L100 44L85 59L81 43L65 60L64 44L48 62L45 51Z',
-    role: 'accent',
-  },
-  { d: 'M44 43L50 48M61 32L71 38M82 34L89 26M113 37L108 43', role: 'soft' },
-  ...softened(ZORO_SCAR),
-]
-
-// The high chonmage and shaved temples at the start of Wano.
-const ZOROJURO: Stroke[] = [
-  {
-    d: 'M33 78L23 57L32 58L23 40L42 45L46 31L65 37L79 30L97 37L113 29L113 43L137 35L124 55L137 51L117 80L107 58L99 65L97 48L84 60L75 46L58 61L56 49L43 65Z',
-  },
-  { d: 'M63 34L62 23L87 18L96 35M65 23Q29 19 36 6Q65 1 82 18' },
-  { d: 'M45 45L55 50M105 44L112 38M72 23L74 30', role: 'soft' },
-  ...ZORO_SCAR,
-]
-
-// Open lapels and the diagonal chest scar.
-const ZORO_COAT: Stroke[] = [
-  { d: 'M65 112L63 133L55 140L79 187L109 135L103 115M65 128L82 166L103 128' },
-  {
-    d: 'M56 147L53 157L61 161L54 169L70 185M110 135L133 146L122 153L132 160L92 184M132 145L149 153L156 179',
-  },
-  { d: 'M98 130L75 150M91 130L96 137M82 138L87 145', role: 'soft' },
-]
-
-// Overlapping lapels of the yukata.
-const ZORO_KIMONO: Stroke[] = [
-  {
-    d: 'M64 114L60 135L86 160L110 134L105 111M63 131L53 144L79 177L121 141L111 133',
-  },
-  { d: 'M77 155L57 177M92 166L85 186M120 140L151 151L156 178M135 148L121 177' },
-  { d: 'M65 145L59 151M104 158L100 152', role: 'soft' },
-]
-
-// The two hilts rise at different angles beside his shoulder.
-const ZORO_SHORT_HILT: Stroke[] = [
-  { d: 'M33 152L30 109L41 108L45 151ZM31 118L42 125L32 132L43 139L33 146' },
-  { d: 'M27 153L49 150L50 157L28 160ZM34 160L36 186L47 185L45 158' },
-]
-
-// The second hilt, beside the ear, clears the blade of Wado.
-const ZORO_UPRIGHT: Stroke[] = [
-  { d: 'M11 127L4 79L15 77L23 124ZM6 89L17 94L9 102L20 109L11 118' },
-  { d: 'M14 139L20 177L28 176L23 137' },
-]
-
-// The same knot, sword and collar throughout the early Wano stages.
+// The knot and loose ends at the side of the Wano sash.
 const ZORO_WANO: Stroke[] = [
-  ...moved([...ZOROJURO, ...ZORO_WADO], 'translate(25 4) scale(0.82)'),
-  ...ZORO_KIMONO,
-  ...ZORO_SHORT_HILT,
+  ...ZORO_BELT,
+  {
+    d: 'M22 116L8 119L6 138L26 146ZM9 138Q14 160 4 179L22 168L25 147M25 145L29 175L40 182L36 145',
+  },
 ]
 
-// The same coat on Sabaody and at the start of the raid.
-const ZORO_OPEN_COAT: Stroke[] = [
-  ...moved([...ZORO_RETURN, ...ZORO_WADO], 'translate(25 4) scale(0.82)'),
-  ...ZORO_COAT,
-  ...ZORO_SHORT_HILT,
+// Black blade and lobed guard on the right, with Wado across the centre.
+const ZORO_SABAODY: Stroke[] = [
+  ...WADO_ACROSS,
+  ...ZORO_PAIR,
+  ...softened(ZORO_DROPS),
+  {
+    d: 'M68 28L75 15L88 17L92 31L78 39ZM70 23Q44 28 31 6Q41 35 71 32M90 23Q105 6 133 8Q117 25 92 31M84 37Q100 43 114 30L96 30',
+    role: 'accent',
+  },
+  { d: 'M28 129L33 123L59 145L54 151Z' },
+  {
+    d: 'M106 143Q95 140 104 133Q100 121 112 125Q120 113 124 126Q139 122 132 134Q140 145 126 143Q123 157 115 148Q102 158 106 143Z',
+  },
+  { d: 'M39 128L76 90M49 134L91 90M108 128L80 102M119 124L89 92' },
+  { d: 'M65 78Q27 40 14 9L94 78M104 77Q132 40 145 9L83 69' },
+  {
+    d: 'M102 60L113 57M94 69L104 67M91 109L99 106M100 117L109 114',
+    role: 'ambient',
+  },
 ]
-
-const ZORO_SIDE_GUARD = 'translate(-50 31) scale(0.65)'
-const SHUSUI_AT_SIDE = [...ZORO_UPRIGHT, ...moved(ZORO_SHUSUI, ZORO_SIDE_GUARD)]
-const ENMA_AT_SIDE = [...ZORO_UPRIGHT, ...moved(ZORO_ENMA, ZORO_SIDE_GUARD)]
 
 const NAMI_BOB: Stroke[] = [
   {
@@ -1031,13 +1002,13 @@ export const eastBlueArt = {
     },
   ],
 
-  // Three-sword style at Shells Town (episode 3).
+  // The three blades and the bandana at Shells Town (episode 3).
   'roronoa-zoro': [
-    ...ZORO_CROP,
-    ...ZORO_WADO,
-    ...ZORO_LEFT_BLADE,
-    ...ZORO_RIGHT_BLADE,
-    ...ZORO_HILT,
+    ...ZORO_CROSSED,
+    ...ZORO_GUARDS,
+    ...ZORO_KNOT,
+    { d: 'M72 86L78 11Q87 28 85 85M74 105V134H86V103' },
+    ...WADO_GRIP,
   ],
 
   // A Marine base: a crenellated tower with its pennant, and the post in the
@@ -2743,46 +2714,31 @@ export const eastBlueRedrawn: Redrawings = {
   ],
 
   'roronoa-zoro': [
-    // Only Wado remains after the duel at Baratie.
-    {
-      episode: 24,
-      chapter: 51,
-      value: [...ZORO_BANDANA, ...ZORO_WADO, ...ZORO_SHOULDERS],
-    },
-    // Three again at Loguetown.
-    { episode: 49, chapter: 97, value: eastBlueArt['roronoa-zoro'] },
+    // Mihawk leaves only Wado intact.
+    { episode: 24, chapter: 51, value: ZORO_SINGLE },
+    // Sandai Kitetsu and Yubashiri at Loguetown.
+    { episode: 49, chapter: 97, value: [...ZORO_BELT, ...YUBASHIRI] },
     // Yubashiri rusts away at Enies Lobby.
-    {
-      episode: 309,
-      chapter: 426,
-      value: [...ZORO_BANDANA, ...ZORO_WADO, ...ZORO_LEFT_BLADE],
-    },
-    // Shusui joins the pair on Thriller Bark.
+    { episode: 309, chapter: 426, value: ZORO_BELT },
+    // Shusui replaces it on Thriller Bark.
     {
       episode: 362,
       chapter: 467,
-      value: [
-        ...ZORO_BANDANA,
-        ...ZORO_WADO,
-        ...ZORO_LEFT_BLADE,
-        ...ZORO_RIGHT_BLADE,
-        ...ZORO_SHUSUI,
-      ],
+      value: moved(
+        [...ZORO_BELT, ...SHUSUI],
+        'rotate(-16 80 100) translate(9 11) scale(0.88)',
+      ),
     },
-    // Back on Sabaody, stepping off the wrong ship.
-    {
-      episode: 518,
-      chapter: 599,
-      value: [...ZORO_OPEN_COAT, ...SHUSUI_AT_SIDE],
-    },
-    // The ronin in Wano.
-    { episode: 892, chapter: 909, value: [...ZORO_WANO, ...SHUSUI_AT_SIDE] },
+    // The three blades drawn on his return to Sabaody.
+    { episode: 518, chapter: 599, value: ZORO_SABAODY },
+    // The ronin's sash in Wano.
+    { episode: 892, chapter: 909, value: [...ZORO_WANO, ...SHUSUI] },
     // Shusui is taken.
     { episode: 932, chapter: 936, value: ZORO_WANO },
-    // Enma replaces Shusui.
-    { episode: 956, chapter: 955, value: [...ZORO_WANO, ...ENMA_AT_SIDE] },
-    // The topknot is gone when the crew sails for Onigashima.
-    { episode: 978, chapter: 975, value: [...ZORO_OPEN_COAT, ...ENMA_AT_SIDE] },
+    // Enma's trefoil guard and cords.
+    { episode: 956, chapter: 955, value: [...ZORO_WANO, ...ENMA] },
+    // Back in his usual coat for the raid.
+    { episode: 978, chapter: 975, value: [...ZORO_BELT, ...ENMA] },
   ],
 
   // The crown tips over the ball, hiding part of the bore.
