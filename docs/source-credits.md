@@ -89,11 +89,12 @@ licensed.
 
 ## Verification
 
-Run `npm run check`. The credits payload participates in the ordinary payload
-spoiler sweep. Dedicated tests cover no bookmark, both locales, record and story
-boundaries in episodes and chapters, season equivalence, numeric addresses, and
-the separate title/summary references around episode 1030. Component tests cover
-the public notice, footer link and source attribution rendering.
+CI passes on the ready PR. The credits payload participates in the ordinary
+payload spoiler sweep. Dedicated tests cover no bookmark, both locales, record
+and story boundaries in episodes and chapters, season equivalence, numeric
+addresses, and the separate title/summary references around episode 1030.
+Component tests cover the public notice, footer link and source attribution
+rendering.
 
 The archive gate also scans client scripts for all 32 source revision URLs and
 the official synopsis URL. Its tests exercise a leaked source-link build and

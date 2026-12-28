@@ -144,6 +144,6 @@ This is a source inventory with explicit deferrals. It records neither a clean
 test run nor grade-A visual approval. The implementation PR must separately
 report any accepted stage's exact frame evidence, before/after episode and
 chapter checks, no-bookmark behavior, rendered crest/tile review, archive
-mapping diff, duplicate-aware dated-entry counts and the completed
-`npm run check` result. Scratch caches and reference images are not
+mapping diff, duplicate-aware dated-entry counts and the targeted tests' result
+(`CONTRIBUTING.md`, Checks). Scratch caches and reference images are not
 deliverables.

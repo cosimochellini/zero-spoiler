@@ -34,7 +34,8 @@ in Codex or through Claude's `issue-implementer` subagent.
 4. Implement the smallest complete change, including affected callers, fixtures,
    exports and tests. Hidden ids, names, prose and drawings stay server-side
    until their episode/chapter gates; preserve source/series isolation.
-5. Run `npm run check`; fix introduced failures and report baseline failures.
+5. Run the targeted tests of `CONTRIBUTING.md`, Checks; fix introduced
+   failures and report baseline failures.
    When the change adds or moves a gate or a dated step (defined in
    `filing-records`, section "Chronicles") or a chronicle `chapter:`, move its
    episode, then its chapter, one earlier, each in its own scratch edit, and
@@ -42,7 +43,7 @@ in Codex or through Claude's `issue-implementer` subagent.
    records PR. One that stays green gets an independent pin, which counts once
    the same mutation turns it red (what a pin is: `CODING_STANDARDS.md` Review
    rules; shift-by-one for an arc: `filing-records` §7). Revert, confirm
-   `git diff` is unchanged from before, rerun `npm run check`, and list each
+   `git diff` is unchanged from before, rerun the targeted tests, and list each
    mutation with its red test under "How to verify" in the PR body. Verify
    mappings for data changes, payload parity (`npm run archive:parity`) for
    behavior-preserving archive/server refactors

@@ -31,4 +31,5 @@ Everything below is for reviewers only: the squashed commit body is left blank.
 
 ## How to verify
 
-- [ ] `npm run check` passes locally
+- [ ] The tests the last push ran pass:
+      <!-- the test files and the passed count -->

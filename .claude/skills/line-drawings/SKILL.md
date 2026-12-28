@@ -273,9 +273,9 @@ medium's units (below), as many per record as the story has.
    comment above it. Run `npm run art:sheet -- <id>` again. A changed first
    drawing changes the record's OG picture: run `npm run og:images`.
 6. **Verify the stage gates** as the series' file sets out.
-7. **Run `npm run check`.** The PR body states What (where the entry goes,
+7. **Test and push** as `CONTRIBUTING.md`, Checks says. The PR body states What (where the entry goes,
    what each stroke is), Why (a table of sources with supporting quotations),
-   the grade of each drawing, and How to verify (check, tests and the
+   the grade of each drawing, and How to verify (tests and the
    generated stage grid).
 
 ## Auditing the archive
@@ -295,7 +295,7 @@ To bring a whole arc or kind up to the bar:
    `area:art`. Each child says "Part of #<epic>" and lists, C first:
    `- [ ] \`<id>\` · C — <current object> → <proposed object> (<why>)`, then
    the missing stages, the rules (this skill) and How to verify (`art:sheet`
-   before and after, `npm run check`, crest and tile screenshots).
+   before and after, crest and tile screenshots).
 4. One PR per child issue.
 
 ## Pitfalls
