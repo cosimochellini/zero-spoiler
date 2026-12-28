@@ -502,7 +502,7 @@ again, with that change only.
 | House Bolton    | Roose Bolton       |             14 |               — |              — |               — | His show gate, now inside the bound; the books' at 54, in stage 1                              |
 | House Bolton    | Ramsay Snow        |              — |               — |            140 |               — | Gate: names himself at Winterfell; the show's opens at 30 (owner check)                        |
 | City Watch      | Jacelyn Bywater    |              — |               — |             82 |               — | Gate, books only: Tyrion gives him the Watch                                                   |
-| City Watch      | Janos Slynt        |              — |              12 |              — |              82 | New entry: "Exiled to the Wall", untagged; Night's Watch only from 31 / 213                    |
+| City Watch      | Janos Slynt        |              — |              12 |              — |              82 | New entry: "Formerly of the City Watch" (`formerFactions`); Night's Watch from 31 / 213        |
 | City Watch      | Bronn              |             12 |              20 |              — |               — | New entries, show only: "House Lannister, commander of the City Watch", then "House Lannister" |
 
 At episode 20 the factions hold, current / former / covered: Night's Watch
@@ -564,9 +564,10 @@ Ramsay, Mace and Aeron open in the show only in later seasons.
 The verifier found all 34 tags correct, and two gaps in the City Watch:
 
 - **Janos Slynt left the City Watch at 12 / 82** with no entry to say so. His
-  role already read "Exiled to the Wall" there. An untagged affiliation entry
-  with the same text now ends his membership. He joins the Night's Watch only on
-  arrival, at 31 / 213, a stage 4 row.
+  role already read "Exiled to the Wall" there. A new affiliation entry,
+  "Formerly of the City Watch", now ends his membership with `formerFactions`,
+  as Barristan's "Formerly of the Kingsguard" does. He joins the Night's Watch
+  only on arrival, at 31 / 213, a stage 4 row.
 - **Bronn commands the City Watch in the show**, from "The Night Lands"
   (episode 12) to "Valar Morghulis" (episode 20), as his role steps already
   said. Two show-only entries now tell it: "House Lannister, commander of the

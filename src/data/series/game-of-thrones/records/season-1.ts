@@ -6925,14 +6925,19 @@ export const season1: ThronesSaga = {
           factions: ['city-watch'],
           value: { it: 'Guardia cittadina', en: 'City Watch' },
         },
-        // Stage 2 (#2027): out of the City Watch, as his role step: Tyrion
-        // has him arrested and shipped to the Wall in "The Night Lands"
-        // (episode 12) and Tyrion II of A Clash of Kings (Chapter 8, site
-        // 82). He is of the Night's Watch only from his arrival, below.
+        // Stage 2 (#2027): out of the City Watch, at his role step's pin
+        // ("Exiled to the Wall"): Tyrion has him arrested and shipped to the
+        // Wall in "The Night Lands" (episode 12) and Tyrion II of A Clash of
+        // Kings (Chapter 8, site 82). A former member, as Barristan is of the
+        // Kingsguard; of the Night's Watch only from his arrival, below.
         {
           episode: 12,
           chapter: 82,
-          value: { it: 'Esiliato alla Barriera', en: 'Exiled to the Wall' },
+          formerFactions: ['city-watch'],
+          value: {
+            it: 'Ex Guardia cittadina',
+            en: 'Formerly of the City Watch',
+          },
         },
         // Stage 4 (#1752): a sworn brother of the Watch, as the role step
         // above.

@@ -45,7 +45,8 @@ const JOINS: TagPin[] = [
     chapter: 82,
     source: 'chapter',
   },
-  // Two white cloaks for the two Joffrey dismissed (deferred from stage 1).
+  // Named to the Kingsguard in Tyrion XI, in Preston Greenfield's and Boros
+  // Blount's places. Balon's row was deferred from stage 1.
   {
     id: 'balon-swann',
     faction: 'kingsguard',
