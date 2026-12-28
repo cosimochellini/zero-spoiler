@@ -776,8 +776,8 @@ const road = {
     character: 'jorah-mormont',
     type: { en: 'Recruit', it: 'Recluta' },
     summary: {
-      en: 'The exiled knight who joined the Second Sons with Tyrion and found himself a mismatch of armour in the company’s stores.',
-      it: 'Il cavaliere in esilio che si è unito ai Secondi Figli con Tyrion e si è procurato un’armatura spaiata tra le scorte della compagnia.',
+      en: 'The exiled knight who joined the Second Sons with Tyrion and found himself a mismatch of armour.',
+      it: 'Il cavaliere in esilio che si è unito ai Secondi Figli con Tyrion e si è procurato un’armatura spaiata.',
     },
   },
   // Harry Strickland, books only: The Griffin Reborn (333), his gate (A

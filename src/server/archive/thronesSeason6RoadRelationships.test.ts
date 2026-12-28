@@ -908,8 +908,8 @@ const PINS: RelationshipPin[] = [
     at: 338,
     order: 60,
     words: {
-      en: 'a mismatch of armour in the company’s stores',
-      it: 'un’armatura spaiata tra le scorte della compagnia',
+      en: 'found himself a mismatch of armour',
+      it: 'si è procurato un’armatura spaiata',
     },
   },
   {
