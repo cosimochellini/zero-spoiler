@@ -84,6 +84,22 @@ const LEAVES: TagPin[] = [
     chapter: 162,
     source: 'chapter',
   },
+  // Mutiny ends membership, as desertion does (owner, 2026-12-28): the show's
+  // mutineer at Craster's Keep, and the books' own.
+  {
+    id: 'rast',
+    faction: 'nights-watch',
+    episode: 24,
+    chapter: 177,
+    source: 'episode',
+  },
+  {
+    id: 'dirk',
+    faction: 'nights-watch',
+    episode: 24,
+    chapter: 177,
+    source: 'chapter',
+  },
   // Of the Brotherhood Without Banners, in the books alone.
   {
     id: 'harwin',

@@ -10307,6 +10307,20 @@ export const season1: ThronesSaga = {
           factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
+        // Mutiny ends his membership (owner, 2026-12-28, #2028), at his role
+        // step: he stabs the Lord Commander at Craster's Keep in "And Now His
+        // Watch Is Ended" (episode 24). The books' Rast is not at the keep;
+        // chapter 177 only orders it.
+        {
+          episode: 24,
+          chapter: 177,
+          source: 'episode',
+          formerFactions: ['nights-watch'],
+          value: {
+            it: 'Ammutinato, ex Guardiani della notte',
+            en: 'Mutineer, formerly of the Night’s Watch',
+          },
+        },
       ],
     },
     'dareon': {

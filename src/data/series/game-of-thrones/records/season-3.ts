@@ -1351,6 +1351,19 @@ export const season3: ThronesSaga = {
           factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
+        // Mutiny ends his membership (owner, 2026-12-28, #2028), at his role
+        // step: he slits Craster's throat in Samwell II (chapter 177). Episode
+        // 24 only orders it.
+        {
+          episode: 24,
+          chapter: 177,
+          source: 'chapter',
+          formerFactions: ['nights-watch'],
+          value: {
+            it: 'Ammutinato, ex Guardiani della notte',
+            en: 'Mutineer, formerly of the Night’s Watch',
+          },
+        },
       ],
       chronicle: season3Chronicles.dirk,
     },
@@ -1399,6 +1412,19 @@ export const season3: ThronesSaga = {
           factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
+        // Mutiny ends his membership (owner, 2026-12-28, #2028), at his role
+        // step: he stabs the Lord Commander in Samwell II (chapter 177).
+        // Episode 24 only orders it.
+        {
+          episode: 24,
+          chapter: 177,
+          source: 'chapter',
+          formerFactions: ['nights-watch'],
+          value: {
+            it: 'Ammutinato, ex Guardiani della notte',
+            en: 'Mutineer, formerly of the Night’s Watch',
+          },
+        },
       ],
       chronicle: season3Chronicles['ollo-lophand'],
     },
@@ -1440,6 +1466,19 @@ export const season3: ThronesSaga = {
           source: 'chapter',
           factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
+        },
+        // Mutiny ends his membership (owner, 2026-12-28, #2028), at his role
+        // step: Craster goes for him first in Samwell II (chapter 177). Episode
+        // 24 only orders it.
+        {
+          episode: 24,
+          chapter: 177,
+          source: 'chapter',
+          formerFactions: ['nights-watch'],
+          value: {
+            it: 'Ammutinato, ex Guardiani della notte',
+            en: 'Mutineer, formerly of the Night’s Watch',
+          },
         },
       ],
       chronicle: season3Chronicles['clubfoot-karl'],
