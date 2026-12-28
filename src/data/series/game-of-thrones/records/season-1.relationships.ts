@@ -26688,8 +26688,8 @@ const road6 = {
     character: 'griff',
     type: { en: 'Exiled lord', it: 'Lord in esilio' },
     summary: {
-      en: 'The man leading the boat down the Rhoyne. Tyrion has worked out that Griff is Jon Connington, once Hand to the Mad King, and takes the boy Griff calls his son for Prince Aegon, Rhaegar’s son. In the fog Tyrion lets slip what he knows of the boy and says that he himself is a Lannister, before stone men attack the boat and one drags Tyrion into the river.',
-      it: 'L’uomo che guida la barca lungo il Rhoyne. Tyrion ha capito che Griff è Jon Connington, un tempo Primo Cavaliere del Re Folle, e che il ragazzo che Griff chiama figlio sarebbe il principe Aegon, figlio di Rhaegar. Nella nebbia Tyrion lascia capire ciò che sa del ragazzo e dice di essere un Lannister, poco prima che degli uomini di pietra assaltino la barca e uno di loro trascini Tyrion nel fiume.',
+      en: 'The man leading the boat down the Rhoyne. Tyrion has worked out that Griff is Jon Connington, once Hand to the Mad King, and takes the boy Griff calls his son for Prince Aegon, Rhaegar’s son. In the fog Tyrion reveals what he knows of the boy and says that he himself is a Lannister, before stone men attack the boat and one drags Tyrion into the river.',
+      it: 'L’uomo che guida la barca lungo il Rhoyne. Tyrion ha capito che Griff è Jon Connington, un tempo Primo Cavaliere del Re Folle, e che il ragazzo che Griff chiama figlio sarebbe il principe Aegon, figlio di Rhaegar. Nella nebbia Tyrion rivela ciò che sa del ragazzo e dice di essere un Lannister, poco prima che degli uomini di pietra assaltino la barca e uno di loro trascini Tyrion nel fiume.',
     },
   },
   // Tyrion VI (294): Selhorys.
@@ -26832,8 +26832,8 @@ const road6 = {
     character: 'ben-plumm',
     type: { en: 'Commander', it: 'Comandante' },
     summary: {
-      en: 'Brown Ben, commander of the Second Sons, who took Tyrion into the company. Tyrion signed its register in blood and wrote Plumm a promise of a hundred thousand gold dragons, land, a castle and a lordship.',
-      it: 'Ben il Marrone, comandante dei Secondi Figli, che ha preso Tyrion nella compagnia. Tyrion ne ha firmato il registro col sangue e ha promesso per iscritto a Plumm centomila dragoni d’oro, delle terre, un castello e un titolo di lord.',
+      en: 'Brown Ben, commander of the Second Sons, who took Tyrion into the company. Tyrion signed its register in blood and wrote Plumm a promise of a hundred thousand gold dragons, land and a lordship.',
+      it: 'Ben il Marrone, comandante dei Secondi Figli, che ha preso Tyrion nella compagnia. Tyrion ne ha firmato il registro col sangue e ha promesso per iscritto a Plumm centomila dragoni d’oro, delle terre e un titolo di lord.',
     },
   },
   tyJorah338: {

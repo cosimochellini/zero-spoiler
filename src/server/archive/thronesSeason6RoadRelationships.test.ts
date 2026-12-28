@@ -634,8 +634,8 @@ const PINS: RelationshipPin[] = [
     at: 296,
     order: 54,
     words: {
-      en: 'went by Griff on the river and knighted Duck years ago',
-      it: 'sul fiume si faceva chiamare Griff e anni fa ha nominato cavaliere Duck',
+      en: 'went by Griff on the river and knighted Duck',
+      it: 'sul fiume si faceva chiamare Griff e ha nominato cavaliere Duck',
     },
   },
   {
@@ -1271,10 +1271,7 @@ const HELD: HeldRow[] = [
     unit: 'chapter',
     at: 338,
     type: { en: 'Commander', it: 'Comandante' },
-    words: {
-      en: 'a castle and a lordship',
-      it: 'un castello e un titolo di lord',
-    },
+    words: { en: 'land and a lordship', it: 'delle terre e un titolo di lord' },
   },
   {
     owner: 'tyrion-lannister',
@@ -1945,8 +1942,8 @@ const HELD: HeldRow[] = [
       it: 'Uomo che lo ha nominato cavaliere',
     },
     words: {
-      en: 'knighted Duck years ago',
-      it: 'anni fa ha nominato cavaliere Duck',
+      en: 'knighted Duck after taking him on',
+      it: 'ha nominato cavaliere Duck, dopo averlo preso con sé',
     },
   },
   {

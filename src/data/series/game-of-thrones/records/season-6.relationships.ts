@@ -242,8 +242,8 @@ const road = {
     character: 'tyrion-lannister',
     type: { en: 'Passenger he distrusts', it: 'Passeggero di cui diffida' },
     summary: {
-      en: 'The dwarf on Griff’s boat. In the fog Tyrion lets slip what he has guessed of the boy and says that he himself is a Lannister. Then stone men attack the boat, and one drags Tyrion into the river.',
-      it: 'Il nano sulla barca di Griff. Nella nebbia Tyrion lascia capire ciò che ha intuito sul ragazzo e dice di essere un Lannister. Poi degli uomini di pietra assaltano la barca, e uno di loro trascina Tyrion nel fiume.',
+      en: 'The dwarf on Griff’s boat. In the fog Tyrion reveals what he has guessed of the boy and says that he himself is a Lannister. Then stone men attack the boat, and one drags Tyrion into the river.',
+      it: 'Il nano sulla barca di Griff. Nella nebbia Tyrion rivela ciò che ha intuito sul ragazzo e dice di essere un Lannister. Poi degli uomini di pietra assaltano la barca, e uno di loro trascina Tyrion nel fiume.',
     },
   },
   grTyrion294: {
@@ -468,8 +468,8 @@ const road = {
       it: 'Uomo che lo ha nominato cavaliere',
     },
     summary: {
-      en: 'Jon Connington, who went by Griff on the river and knighted Duck years ago, after taking him on to teach a boy to fight.',
-      it: 'Jon Connington, che sul fiume si faceva chiamare Griff e anni fa ha nominato cavaliere Duck, dopo averlo preso con sé per insegnare a un ragazzo a combattere.',
+      en: 'Jon Connington, who went by Griff on the river and knighted Duck after taking him on to teach a boy to fight.',
+      it: 'Jon Connington, che sul fiume si faceva chiamare Griff e ha nominato cavaliere Duck, dopo averlo preso con sé per insegnare a un ragazzo a combattere.',
     },
   },
   duYoungGriff296: {
@@ -492,8 +492,8 @@ const road = {
     character: 'griff',
     type: { en: 'Lord', it: 'Lord' },
     summary: {
-      en: 'Jon Connington, master of Griffin’s Roost again, who knighted Duck years ago. Jon thinks Duck solid and true, but not the knight he wanted in the Kingsguard.',
-      it: 'Jon Connington, di nuovo padrone del Posatoio del Grifone, che anni fa ha nominato cavaliere Duck. Jon ritiene Duck solido e leale, ma non il cavaliere che voleva nella Guardia reale.',
+      en: 'Jon Connington, master of Griffin’s Roost again, who knighted Duck. Jon thinks Duck solid and true, but not the knight he wanted in the Kingsguard.',
+      it: 'Jon Connington, di nuovo padrone del Posatoio del Grifone, che ha nominato cavaliere Duck. Jon ritiene Duck solido e leale, ma non il cavaliere che voleva nella Guardia reale.',
     },
   },
   // Lemore, books only: Tyrion VI (294), her gate, and The Lost Lord (296)
@@ -768,8 +768,8 @@ const road = {
     character: 'tyrion-lannister',
     type: { en: 'Recruit', it: 'Recluta' },
     summary: {
-      en: 'The dwarf who has joined the Second Sons. Tyrion signed the company’s register in blood and wrote Plumm a promise of a hundred thousand gold dragons, land, a castle and a lordship.',
-      it: 'Il nano che si è unito ai Secondi Figli. Tyrion ha firmato il registro della compagnia col sangue e ha promesso per iscritto a Plumm centomila dragoni d’oro, delle terre, un castello e un titolo di lord.',
+      en: 'The dwarf who has joined the Second Sons. Tyrion signed the company’s register in blood and wrote Plumm a promise of a hundred thousand gold dragons, land and a lordship.',
+      it: 'Il nano che si è unito ai Secondi Figli. Tyrion ha firmato il registro della compagnia col sangue e ha promesso per iscritto a Plumm centomila dragoni d’oro, delle terre e un titolo di lord.',
     },
   },
   bpJorah338: {
