@@ -5034,8 +5034,50 @@ export const season2Chronicles = {
       },
     ),
   ],
-  // The sixth stage, Dorne and the Reach (#1980).
+  // His book chapters before the sixth stage (#2498): the books' alone, each
+  // at his show gate, 56, or at the later episode that lists its chapter.
   'randyll-tarly': [
+    inBooks(
+      [56, 96],
+      { it: 'Nella tribuna di Renly', en: 'In Renly’s gallery' },
+      {
+        it: 'A Ponte Amaro lord Randyll Tarly siede nella tribuna di re [[renly-baratheon|Renly]], tra i lord che guardano una grande mischia, vinta da [[brienne-of-tarth|Brienne di Tarth]]. Poi arriva [[catelyn-stark|Catelyn Stark]], inviata dal figlio [[robb-stark|Robb]], e non si inginocchia davanti a Renly. Randyll dice che Robb avrebbe dovuto venire di persona a rendere omaggio al re. Catelyn risponde che suo figlio combatte una guerra, non ci gioca, e Renly, ridendo, dice a Randyll che ha trovato chi gli tiene testa.',
+        en: 'At Bitterbridge Lord Randyll Tarly sits in King [[renly-baratheon|Renly]]’s gallery among the lords watching a great melee, which [[brienne-of-tarth|Brienne of Tarth]] wins. Then [[catelyn-stark|Catelyn Stark]] arrives as the envoy of her son [[robb-stark|Robb]], and does not kneel to Renly. Randyll says that Robb should have come to pay homage to the king in person. Catelyn answers that her son is fighting a war, not playing at one, and Renly, laughing, tells Randyll that he is outmatched.',
+      },
+    ),
+    inBooks(
+      [56, 105],
+      { it: 'Il consiglio di guerra', en: 'The council of war' },
+      {
+        it: 'Dopo il colloquio fallito con [[stannis-baratheon|Stannis]] sotto Capo Tempesta, re [[renly-baratheon|Renly]] riunisce i suoi lord nel padiglione. Lord Mathis Rowan consiglia di lasciare a Stannis un assedio senza frutto contro il castello, ben fornito e ben difeso. Randyll Tarly sostiene invece che non possono lasciare Stannis senza averlo fatto sanguinare, perché potrebbe diventare più forte di Renly, e gli altri sembrano d’accordo. Renly decide di combattere all’alba. Quando i lord si contendono l’avanguardia, Randyll ricorda di guidare l’avanguardia dei Tyrell da prima che la maggior parte dei presenti fosse nata, ma Renly la affida a ser [[loras-tyrell|Loras Tyrell]].',
+        en: 'After the failed parley with [[stannis-baratheon|Stannis]] below Storm’s End, King [[renly-baratheon|Renly]] gathers his lords in his pavilion. Lord Mathis Rowan advises leaving Stannis to a profitless siege of the castle, which is well provisioned and strongly held. Randyll Tarly argues instead that they cannot leave Stannis unblooded, since he may grow stronger than Renly, and the others seem to agree. Renly decides to fight at dawn. When the lords contend for the van, Randyll says he has led the Tyrells’ van since before most of those present were born, but Renly gives it to Ser [[loras-tyrell|Loras Tyrell]].',
+      },
+    ),
+    inBooks(
+      [56, 107],
+      { it: 'Prima dell’alba', en: 'Before dawn' },
+      {
+        it: 'Nel padiglione di re [[renly-baratheon|Renly]], mentre [[brienne-of-tarth|Brienne]] arma il re, Randyll Tarly e lord Mathis Rowan discutono di schieramenti e tattiche. Rowan propone di avanzare prima dell’alba, con i soldati già in posizione, e Randyll è d’accordo: aspettando l’alba caricherebbero contro il sole nascente, come probabilmente vuole [[stannis-baratheon|Stannis]], che ha scelto l’ora della battaglia. Renly non vuole che si dica che ha vinto a tradimento. Quando Randyll chiede che cosa fare se Stannis si arrende, Renly e Rowan si divertono all’idea. Poi i lord se ne vanno, e Renly riceve [[catelyn-stark|Catelyn]].',
+        en: 'In King [[renly-baratheon|Renly]]’s pavilion, as [[brienne-of-tarth|Brienne]] arms the king, Randyll Tarly and Lord Mathis Rowan talk over dispositions and tactics. Rowan urges an advance before dawn, with the soldiers already in position, and Randyll agrees: if they wait for dawn they will charge into the rising sun, as [[stannis-baratheon|Stannis]], who chose the hour of battle, most likely intends. Renly will not have it said that he won by treachery. When Randyll asks what to do if Stannis yields, Renly and Rowan are amused. Then the lords leave, and Renly hears [[catelyn-stark|Catelyn]].',
+      },
+    ),
+    inBooks(
+      [56, 240],
+      { it: 'La giustizia di Maidenpool', en: 'Justice at Maidenpool' },
+      {
+        it: 'Lord Randyll Tarly comanda a Maidenpool, che sotto la sua mano dura è stata quasi tutta ricostruita. [[hyle-hunt|Ser Hyle Hunt]] gli porta [[brienne-of-tarth|Brienne di Tarth]] al mercato del pesce, dove Randyll amministra la sua dura giustizia. Randyll le chiede se ha ucciso [[renly-baratheon|Renly]] e dice che dovrebbe rimandarla a Tarth. Brienne gli mostra il mandato del re che le ha dato [[jaime-lannister|Jaime]] e dice che cerca [[sansa-stark|Sansa]]. Randyll risponde che Sansa non è a Maidenpool, né nella Valle, perché lady [[lysa-arryn|Lysa Arryn]] è morta. Più tardi Brienne ricorda Alto Giardino: Randyll seppe dal figlio della scommessa che alcuni giovani cavalieri avevano fatto su di lei, e vi mise fine, ma le disse che la colpa era di Brienne, perché un esercito in guerra non è posto per una fanciulla.',
+        en: 'Lord Randyll Tarly is in command at Maidenpool, which has been mostly rebuilt under his hard hand. [[hyle-hunt|Ser Hyle Hunt]] brings him [[brienne-of-tarth|Brienne of Tarth]] at the fishmarket, where Randyll is dispensing his harsh justice. Randyll asks her whether she killed [[renly-baratheon|Renly]] and says he should ship her back to Tarth. Brienne shows him the king’s writ [[jaime-lannister|Jaime]] gave her and says she is seeking [[sansa-stark|Sansa]]. Randyll answers that Sansa is not in Maidenpool, nor in the Vale, since Lady [[lysa-arryn|Lysa Arryn]] is dead. Later Brienne remembers Highgarden: Randyll learned from his son of the wager some young knights had made on her, and ended it, but told her that the fault was hers, since a war host is no place for a maiden.',
+      },
+    ),
+    inBooks(
+      [57, 251],
+      { it: 'Un nuovo avvertimento', en: 'A second warning' },
+      {
+        it: 'Tornato a Maidenpool, [[hyle-hunt|Hyle Hunt]] riferisce a lord Randyll Tarly che [[brienne-of-tarth|Brienne]] ha ucciso tre dei Bravi Camerati. Randyll avverte ancora una volta Brienne di smettere di giocare al cavaliere, ma Brienne non rinuncia a cercare [[sansa-stark|Sansa]]. Il mattino dopo Hyle rivela a Brienne che la parte della banda di [[beric-dondarrion|Beric Dondarrion]] nella scorreria a Saltpans è una voce messa in giro da Randyll per mettere il popolo contro Beric, e che Hyle non è più al servizio di lord Tarly.',
+        en: 'Back in Maidenpool, [[hyle-hunt|Hyle Hunt]] tells Lord Randyll Tarly that [[brienne-of-tarth|Brienne]] has killed three of the Brave Companions. Randyll warns Brienne once more against playing at knighthood, but she will not give up her search for [[sansa-stark|Sansa]]. The next morning Hyle tells Brienne that the part of [[beric-dondarrion|Beric Dondarrion]]’s band in the raid on the Saltpans is a rumour Randyll spread to turn the smallfolk against Beric, and that Hyle is no longer in Lord Tarly’s service.',
+      },
+    ),
+    // The sixth stage, Dorne and the Reach (#1980).
     onScreen(
       [56, 344],
       { it: 'Cena a Collina del Corno', en: 'Dinner at Horn Hill' },

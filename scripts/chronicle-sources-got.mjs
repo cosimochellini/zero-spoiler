@@ -7541,6 +7541,22 @@ export const GAME_OF_THRONES_SOURCES = {
       note: 'Tyrion IX and X (sites 210 and 214), cached synopses: Mace one of the three judges with Tywin and Oberyn; the trial by battle demanded, Cersei insisting it be granted, Mace asking Tyrion who his champion is, Oberyn named to the court’s consternation, and Tywin, angry, granting it. Site 214, the later chapter, holds it all; episode 36 adapts it.',
     },
   },
+  // Randyll Tarly's stage-2 book chapters (#2498); his later notes are in
+  // chronicle-sources-got-5.mjs and chronicle-sources-got-6.mjs.
+  'randyll-tarly': {
+    '56:96': {
+      source: ST_96,
+      note: 'Catelyn II (site 96), cached synopsis: Randyll among the lords in Renly’s gallery at Bitterbridge, the melee Brienne wins, Catelyn arriving as Robb’s envoy without kneeling, Randyll’s remark that Robb should have come to pay homage in person, Catelyn’s answer that her son is fighting a war, not playing at one, and Renly telling Randyll he is outmatched. Episode 13 adapts the chapter; Randyll’s show gate, 56, is later, so it orders it.',
+    },
+    '56:105': {
+      source: ST_105,
+      note: 'Catelyn III (site 105), cached synopsis: the parley failed, Renly’s lords in his pavilion, Mathis Rowan’s advice to leave Stannis a profitless siege of a well-provisioned, strongly held castle, Randyll’s view that Stannis cannot be left unblooded or he may grow stronger than Renly, the others agreeing, the battle set for dawn, Randyll’s claim to have led the Tyrells’ van since before most of those present were born, and the van given to Loras. Episode 14 adapts the chapter; Randyll’s show gate, 56, orders it. Mace is left unnamed, as his record opens at 139.',
+    },
+    '56:107': {
+      source: ST_107,
+      note: 'Catelyn IV (site 107), cached synopsis: Brienne arming Renly in his pavilion while Randyll and Mathis Rowan speak of dispositions and tactics, Rowan’s advance before dawn with the soldiers in position, Randyll agreeing since a dawn charge would ride into the rising sun as Stannis likely intended, Renly refusing a victory won by treachery, Randyll asking what to do if Stannis yields and the amusement of Renly and Rowan, and the lords departing before Renly hears Catelyn. Episode 15 adapts the chapter; Randyll’s show gate, 56, orders it.',
+    },
+  },
   'cortnay-penrose': {
     '14:116': {
       source: ST_116,

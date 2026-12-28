@@ -2502,6 +2502,21 @@ const STORIES: Row[] = [
     chapter: 251,
     title: 'A septon who knows the way',
   },
+  // Randyll Tarly’s earlier book chapters (#2498).
+  {
+    id: 'randyll-tarly',
+    medium: 'books',
+    episode: 56,
+    chapter: 240,
+    title: 'Justice at Maidenpool',
+  },
+  {
+    id: 'randyll-tarly',
+    medium: 'books',
+    episode: 57,
+    chapter: 251,
+    title: 'A second warning',
+  },
   {
     id: 'hyle-hunt',
     medium: 'books',

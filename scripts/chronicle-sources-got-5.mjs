@@ -2148,6 +2148,19 @@ export const GAME_OF_THRONES_STAGE_5_SOURCES = {
       note: 'Jaime VII (Chapter 44): Edwyn’s news that Ryman and his whole retinue were hanged by Lady Stoneheart near Fairmarket, Edwyn blaming Jaime though he cares nothing for his father’s death, Edwyn now heir to the Twins, and Jaime’s concern that the outlaws grow bolder to kill Lord Walder’s heir a day’s ride from the Twins. The story tells the death of his `deceased` step at 58 / 270, at its pair.',
     },
   },
+  // Randyll Tarly's stage-5 book chapters (#2498); his stage-2 notes are in
+  // chronicle-sources-got.mjs and his sixth-stage ones in
+  // chronicle-sources-got-6.mjs.
+  'randyll-tarly': {
+    '56:240': {
+      source: RIVER5_240,
+      note: 'Brienne III (Chapter 14), cached synopsis: Maidenpool mostly rebuilt under Randyll’s hard hand, Hyle bringing Brienne before him at the fishmarket while he dispenses his harsh justice, his question whether she killed Renly and his wish to ship her back to Tarth, the king’s writ from Jaime and the search for Sansa, his answer that Sansa is neither in Maidenpool nor in the Vale since Lysa Arryn is dead, and Brienne’s memory of Highgarden: Randyll learning of the wager through his son, ending it, and telling her the fault was hers, since a war host is no place for a maiden. The command matches his role step at 56 / 240. Randyll’s show gate, 56, is later than every episode that lists the chapter, so it orders it. The son is left unnamed, as he has no record.',
+    },
+    '57:251': {
+      source: RIVER5_251,
+      note: 'Brienne V (Chapter 25), cached synopsis: Hyle telling Randyll that Brienne has killed three of the Bloody Mummers (the Brave Companions), Randyll warning her once more against playing at knighthood, her refusal to give up the search for Sansa, and Hyle’s word the next morning that Beric’s band had no part in the raid on the Saltpans, a rumour Randyll spread to turn the smallfolk against Beric, and that Hyle has left Tarly’s service. “The Broken Man” (57) lists the chapter and orders it, as it does Hyle’s and Brienne’s stories at 57 / 251.',
+    },
+  },
   'hyle-hunt': {
     '42:240': {
       source: RIVER5_240,
