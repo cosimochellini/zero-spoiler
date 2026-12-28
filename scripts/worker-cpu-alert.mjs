@@ -97,7 +97,7 @@ Every killed request is a page a reader did not get. Cloudflare enforces the lim
 
 ## How to verify
 - The Worker CPU workflow (\`.github/workflows/worker-cpu.yml\`) finds no killed request on the days after the upgrade; run it for one day with \`gh workflow run worker-cpu.yml -f day=YYYY-MM-DD\`.
-- \`npm run check\` passes.
+- CI passes on the ready PR.
 `
 }
 
