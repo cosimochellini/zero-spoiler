@@ -1278,6 +1278,18 @@ export const season3Chronicles = {
         en: 'When [[robb-stark|Robb]]’s host reaches the Twins for [[edmure-tully|Edmure]]’s wedding, Lothar meets the king at the gatehouse. There [[grey-wind|Grey Wind]] will not go through, and howls. Lothar says that the direwolf must fear the water, and offers to hand him to the master of hounds, but Robb leaves Grey Wind outside with [[raynald-westerling|Ser Raynald]]. Lothar is courteous to Robb and to [[catelyn-stark|Catelyn]]. Inside, his father receives Robb in his great hall with veiled insults, accepts his apology and offers his guests bread and salt.',
       },
     ),
+    // The sixth stage, the Riverlands and the Iron Islands (#1979).
+    onScreen(
+      [60, 344],
+      {
+        it: 'Mandato a riprendere Delta delle Acque',
+        en: 'Sent to retake Riverrun',
+      },
+      {
+        it: 'Lothar è uno dei figli di [[walder-frey|Walder Frey]]. Con il fratellastro [[walder-rivers|Walder Rivers]] ha riferito al padre che [[brynden-tully|Brynden Tully]] ha ripreso Delta delle Acque, e lord Walder ha mandato i due a riconquistarla, con [[edmure-tully|Edmure]] come ostaggio. Davanti alle mura hanno minacciato invano di impiccare Edmure. Il loro assedio è andato male, [[jaime-lannister|Jaime]] ne ha preso il comando, e Lothar si è lamentato che, lasciando andare Edmure verso il castello, hanno perso il loro ostaggio migliore. Ora, dopo il banchetto per la presa di Delta delle Acque, lord Walder si lamenta che Lothar e Walder Rivers sono in ritardo. La serva che gli porta il pasticcio, [[arya-stark|Arya Stark]], gli dice che sono lì dentro: li ha uccisi e cotti nel pasticcio.',
+        en: 'Lothar is one of [[walder-frey|Walder Frey]]’s sons. With his half-brother [[walder-rivers|Walder Rivers]] he has told his father that [[brynden-tully|Brynden Tully]] has retaken Riverrun, and Lord Walder has sent the two of them to win it back, with [[edmure-tully|Edmure]] as their hostage. Before the walls they have threatened to hang Edmure, in vain. Their siege has gone badly, [[jaime-lannister|Jaime]] has taken it out of their hands, and Lothar has complained that letting Edmure walk to the castle has cost them their best hostage. Now, after the feast for the taking of Riverrun, Lord Walder complains that Lothar and Walder Rivers are late. The serving girl who brings his pie, [[arya-stark|Arya Stark]], tells him that they are in it: she has killed them and baked them into it.',
+      },
+    ),
   ],
   'walder-rivers': [
     inBooks(
@@ -1286,6 +1298,15 @@ export const season3Chronicles = {
       {
         it: 'Walder Rivers, figlio bastardo di lord [[walder-frey|Walder Frey]], guida la scorta di quaranta uomini che accompagna a Delta delle Acque il fratellastro [[lothar-frey|Lothar]], latore delle condizioni del padre per [[robb-stark|Robb]]. A cena Walder è un uomo duro e scontroso, che parla poco e bada soprattutto a carne e idromele. Quando [[edmure-tully|Edmure]] chiede di vedere [[roslin-frey|Roslin]] prima di accettare di sposarla, Walder risponde che Edmure deve accettarla subito, altrimenti l’offerta è ritirata. Robb ascolta le condizioni e congeda i due inviati.',
         en: 'Walder Rivers, Lord [[walder-frey|Walder Frey]]’s bastard son, commands the escort of forty that rides to Riverrun with his half-brother [[lothar-frey|Lothar]], who carries their father’s terms to [[robb-stark|Robb]]. At supper Walder is a harsh, sour man who speaks seldom and gives most of his attention to the meat and mead. When [[edmure-tully|Edmure]] asks to see [[roslin-frey|Roslin]] before he agrees to marry her, Walder answers that Edmure must accept her now, or the offer is withdrawn. Robb hears the terms and dismisses the two envoys.',
+      },
+    ),
+    // The sixth stage, the Riverlands and the Iron Islands (#1979).
+    onScreen(
+      [60, 344],
+      { it: 'Un cappio per Edmure', en: 'A noose for Edmure' },
+      {
+        it: 'Walder Rivers è il figlio bastardo di [[walder-frey|Walder Frey]]. Con il fratellastro [[lothar-frey|Lothar]] ha riferito al padre che [[brynden-tully|Brynden Tully]] ha ripreso Delta delle Acque, e i due sono stati mandati a riconquistarla. Davanti alle mura Walder Rivers ha minacciato di impiccare [[edmure-tully|Edmure]], poi di tagliargli la gola, e Brynden ha smascherato il suo bluff. Walder Rivers ha risposto con insolenza a [[jaime-lannister|Jaime]], che ha tolto l’assedio dalle mani dei Frey, e Jaime lo ha colpito. Ora, dopo il banchetto per la presa di Delta delle Acque, lord Walder si lamenta che i suoi due figli sono in ritardo. La serva che gli porta il pasticcio, [[arya-stark|Arya Stark]], gli dice che sono lì dentro: li ha uccisi e cotti nel pasticcio.',
+        en: 'Walder Rivers is [[walder-frey|Walder Frey]]’s bastard son. With his half-brother [[lothar-frey|Lothar]] he has told his father that [[brynden-tully|Brynden Tully]] has retaken Riverrun, and the two have been sent to win it back. Before the walls Walder Rivers has threatened to hang [[edmure-tully|Edmure]], then to cut his throat, and Brynden has called his bluff. Walder Rivers has talked back to [[jaime-lannister|Jaime]], who has taken the siege out of the Freys’ hands, and Jaime has struck him. Now, after the feast for the taking of Riverrun, Lord Walder complains that his two sons are late. The serving girl who brings his pie, [[arya-stark|Arya Stark]], tells him that they are in it: she has killed them and baked them into it.',
       },
     ),
   ],

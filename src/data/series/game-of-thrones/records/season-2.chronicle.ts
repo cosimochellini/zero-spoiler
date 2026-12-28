@@ -2100,6 +2100,26 @@ export const season2Chronicles = {
         en: 'Brienne accompanies [[sansa-stark|Sansa]] to Mole’s Town, where Sansa confronts [[petyr-baelish|Littlefinger]] and threatens to have Brienne kill him. Back at Castle Black, Brienne attends the council of war with Sansa, [[podrick-payne|Podrick]], [[jon-snow|Jon]], [[davos-seaworth|Davos]], [[melisandre|Melisandre]], [[tormund|Tormund]] and [[eddison-tollett|Edd]]. Sansa reveals that her great-uncle [[brynden-tully|Brynden Tully]] has retaken Riverrun, and tasks Brienne and Podrick with winning Brynden’s help, while the others leave to build an army.',
       },
     ),
+    // The sixth stage, the Riverlands and the Iron Islands (#1979).
+    onScreen(
+      [58, 344],
+      {
+        it: 'All’assedio di Delta delle Acque',
+        en: 'At the siege of Riverrun',
+      },
+      {
+        it: 'Portando a [[brynden-tully|Brynden Tully]] la lettera di [[sansa-stark|Sansa]], Brienne e [[podrick-payne|Podrick]] trovano Delta delle Acque assediata dai Lannister e dai Frey. Circondata da soldati dei Lannister a cavallo, chiede di vedere [[jaime-lannister|Jaime]]. Nella tenda gli chiede di lasciar partire il Pesce Nero e i suoi uomini in aiuto di Sansa, e Jaime concede loro un salvacondotto se il castello si arrende entro sera. Brienne vuole restituirgli Giuramento, ma Jaime le dice di tenerla, e lei lo avverte che, se fallirà, il suo giuramento la costringerà a combatterlo. Entrata nel castello, Brienne non convince Brynden e fa mandare un messaggio a Sansa da Podrick. Quando [[edmure-tully|Edmure]] fa arrendere il castello, Brynden mette Brienne e Podrick su una barca; lei gli chiede di venire con loro, ma lui resta indietro. Mentre si allontanano remando, Brienne e Jaime si salutano con la mano.',
+        en: 'Bringing [[sansa-stark|Sansa]]’s letter to [[brynden-tully|Brynden Tully]], Brienne and [[podrick-payne|Podrick]] find Riverrun besieged by the Lannisters and the Freys. Surrounded by Lannister riders, Brienne asks to see [[jaime-lannister|Jaime]]. In his tent she asks him to let the Blackfish and his men ride north to help Sansa, and Jaime grants them safe passage if the castle yields by nightfall. She offers Oathkeeper back, but Jaime tells her to keep it, and she warns him that if she fails, her oath will make her fight him. Inside the castle Brienne fails to sway Brynden, and has Podrick send word to Sansa. When [[edmure-tully|Edmure]] yields the castle, Brynden puts Brienne and Podrick in a boat; she asks him to come with them, but he stays behind. As they row away, Brienne and Jaime wave to each other.',
+      },
+    ),
+    inBooks(
+      [58, 320],
+      { it: 'A Pennytree', en: 'At Pennytree' },
+      {
+        it: 'Lasciata Raventree Hall con un giovane Blackwood come ostaggio, [[jaime-lannister|Jaime]] cavalca fino a Pennytree, un villaggio che prende il nome da un’antica quercia con delle monete inchiodate al tronco. Lì Brienne lo trova. Ha il viso bendato, e con sé ha Giuramento, la spada che Jaime le ha dato. Dice a Jaime di aver trovato [[sansa-stark|Sansa]], e che deve venire con lei da solo, o [[sandor-clegane|il Mastino]] ucciderà la ragazza.',
+        en: '[[jaime-lannister|Jaime]] leaves Raventree Hall with a young Blackwood as his hostage and rides to Pennytree, a village named for an ancient oak with pennies nailed to it. There Brienne finds him. Her face is bandaged, and she has Oathkeeper, the sword Jaime gave her. She tells Jaime that she has found [[sansa-stark|Sansa]], and that he must come with her alone, or [[sandor-clegane|the Hound]] will kill the girl.',
+      },
+    ),
   ],
   'margaery-tyrell': [
     onScreen(
@@ -3108,6 +3128,15 @@ export const season2Chronicles = {
         en: 'Balon Greyjoy, who had crowned himself King of the Iron Islands, is dead. The news reaches [[robb-stark|Robb Stark]]’s host from the captain of a ship: Balon fell to his death at Pyke, blown by the wind off one of the bridges between the castle’s towers. No sooner was he dead than another of his brothers came back to claim his seat, and a lord who objected was drowned. Robb is sure that [[victarion-greyjoy|Victarion]] and [[asha-greyjoy|Asha]], Balon’s brother and daughter, will not stand for it.',
       },
     ),
+    // The sixth stage, the Riverlands and the Iron Islands (#1979).
+    onScreen(
+      [52, 227],
+      { it: 'Un uomo sul ponte', en: 'A man on the bridge' },
+      {
+        it: 'A Pyke, in una notte di tempesta, [[asha-greyjoy|Yara]] legge a Balon una lettera: i Glover hanno ripreso Deepwood Motte, l’ultima roccaforte che gli uomini di ferro tenevano nel Nord. Yara lo esorta a porre fine alla guerra, perché gli uomini di ferro non possono difendere castelli così lontani dal mare dagli eserciti della terraferma. Balon le rimprovera gli uomini sprecati per cercare di liberare [[theon-greyjoy|Theon]] e la avverte: se non gli obbedisce, si farà un altro erede. Mentre attraversa un ponte di corda tra due torri, Balon trova la strada sbarrata da un uomo: il fratello minore, che credeva morto. L’uomo dice che Balon è vecchio e ha regnato abbastanza. Balon lo attacca con un coltello, ma l’uomo lo getta giù dal ponte.',
+        en: 'At Pyke, on a stormy night, [[asha-greyjoy|Yara]] reads Balon a letter: the Glovers have retaken Deepwood Motte, the last stronghold the ironborn held in the North. Yara urges him to end the war, since the ironborn cannot hold castles against the mainland’s armies so far from the sea. Balon blames her for the men she wasted trying to free [[theon-greyjoy|Theon]], and warns her to obey him or he will make another heir. Crossing a rope bridge between two towers, Balon finds a man in his way: his younger brother, whom he believed dead. The man says that Balon is old and has ruled long enough. Balon attacks him with a knife, but the man throws him off the bridge.',
+      },
+    ),
   ],
   'asha-greyjoy': [
     onScreen(
@@ -3236,6 +3265,31 @@ export const season2Chronicles = {
         en: 'Asha is still a prisoner in the snowbound camp of [[stannis-baratheon|Stannis]] between the lakes. After nineteen days of snow the men are starving, and four of them are caught eating a dead man. The queen’s men mean to burn the four as a sacrifice to the Lord of Light, and Stannis allows it. [[arnolf-karstark|Arnolf Karstark]] has joined the camp with his men. Then riders arrive from Winterfell, bringing a broken, aged man whom Asha fails to recognise, until he reveals that he is her brother [[theon-greyjoy|Theon]].',
       },
     ),
+    // The sixth stage, the Riverlands and the Iron Islands (#1979).
+    onScreen(
+      [52, 227],
+      { it: 'Un altro erede', en: 'Another heir' },
+      {
+        it: 'A Pyke Yara legge a [[balon-greyjoy|Balon]] una lettera: i Glover hanno ripreso Deepwood Motte e ucciso gli uomini di ferro del presidio. Lo esorta a chiudere la guerra persa. L’ultima volta che gli uomini di ferro hanno sfidato troppo la terraferma, Yara ha perso i due fratelli maggiori. Balon le rimprovera gli uomini sprecati per liberare [[theon-greyjoy|Theon]] e le ordina di obbedirgli, o si farà un altro erede. Quella notte, nella tempesta, un uomo getta Balon da un ponte di corda. Al funerale Yara giura sul trono del padre di dare in pasto agli squali, vivo, chi lo ha fatto. Il sacerdote del Dio Abissale ribatte che il trono non è ancora suo: il nuovo sovrano lo sceglie l’acclamazione di re. Yara dice che Balon voleva che regnasse lei; il sacerdote replica che la legge non la fa Balon.',
+        en: 'At Pyke, Yara reads [[balon-greyjoy|Balon]] a letter: the Glovers have retaken Deepwood Motte and killed the ironborn who held it. She urges him to end the lost war. The last time the ironborn pushed the mainland too far, Yara lost her two older brothers. Balon blames her for the men she wasted to free [[theon-greyjoy|Theon]], and tells her to obey him, or he will make another heir. That night a man throws Balon off a rope bridge in the storm. At the funeral Yara swears on her father’s throne to feed whoever did it to the sharks alive. The priest of the Drowned God tells her that the throne is not hers yet: the kingsmoot chooses the next ruler. Yara answers that Balon wanted her to rule; the priest says that Balon does not make the law.',
+      },
+    ),
+    onScreen(
+      [54, 334],
+      { it: 'Un fratello a Pyke', en: 'A brother at Pyke' },
+      {
+        it: '[[theon-greyjoy|Theon]] arriva a Pyke, dove viene a sapere che il padre, [[balon-greyjoy|Balon]], è morto. Yara lo accoglie con durezza: a Forte Terrore sono morti dei bravi uomini quando lui si è rifiutato di andarsene con lei. Theon dice che [[ramsay-snow|Ramsay]] lo ha fatto a pezzi, e Yara risponde che Ramsay ne ha mandato uno a lei e a Balon. In lacrime, Theon le chiede scusa più volte, ma Yara non vuole sentirlo, e lo accusa di essere tornato per prendersi la corona ora che Balon è morto. Theon dice di non volerla. È Yara che merita di regnare, dice, e lui la aiuterà a conquistare il trono.',
+        en: '[[theon-greyjoy|Theon]] arrives at Pyke, where he learns that his father, [[balon-greyjoy|Balon]], is dead. Yara receives him harshly: good men were lost at the Dreadfort when he refused to leave with her. Theon says that [[ramsay-snow|Ramsay]] broke him into pieces, and Yara answers that Ramsay sent one of those pieces to her and Balon. Weeping, Theon apologises again and again, but she does not want to hear it, and accuses him of coming home to claim the crown now that Balon is dead. Theon says that he does not want it. Yara deserves to rule, he says, and he will help her win the throne.',
+      },
+    ),
+    onScreen(
+      [55, 298],
+      { it: 'La pretesa di Yara', en: 'Yara’s claim' },
+      {
+        it: 'All’acclamazione di re Yara è la prima a reclamare il trono: razziare la terraferma non basta, gli uomini di ferro devono darle una lezione con la forza. Un uomo obietta che è una donna e che suo fratello è tornato, e [[theon-greyjoy|Theon]] parla in suo favore: è una guerriera, ed è una donna di ferro. Molti acclamano Yara, finché [[euron-greyjoy|Euron]] arriva e reclama a sua volta il trono. Yara lo accusa di aver ucciso [[balon-greyjoy|Balon]], ed Euron lo ammette. Theon ricorda alla folla che Euron era lontano mentre Yara guidava navi e uomini, e lei propone di costruire una grande flotta. Anche Euron vuole una flotta, per salpare e sposare [[daenerys-targaryen|Daenerys]], e gli uomini di ferro scelgono lui. Yara, Theon e i loro fedeli sanno che Euron li ucciderà, e fuggono con gran parte della Flotta di Ferro.',
+        en: 'At the kingsmoot Yara is the first to claim the throne: raiding the mainland is not enough, and the ironborn must teach it a lesson by force. A man objects that she is a woman and that her brother is back, and [[theon-greyjoy|Theon]] speaks for her: she is a warrior and ironborn. Many shout for Yara, until [[euron-greyjoy|Euron]] arrives and claims the throne too. Yara accuses him of killing [[balon-greyjoy|Balon]], and Euron admits it. Theon reminds the crowd that Euron was away while Yara led their ships and men, and Yara proposes building a great fleet. Euron wants a fleet as well, to sail and marry [[daenerys-targaryen|Daenerys]], and the ironborn choose him. Yara, Theon and their loyalists know that Euron will kill them, and flee with much of the Iron Fleet.',
+      },
+    ),
     // The sixth stage, Meereen and the Dothraki (#1977).
     onScreen(
       [57, 328],
@@ -3305,6 +3359,15 @@ export const season2Chronicles = {
       {
         it: 'Pentito di essere fuggito davanti a [[euron-greyjoy|Euron]], all’alba Aeron fa suonare tamburi e corni ai suoi annegati per aprire l’acclamazione di re su Vecchia Wyk. Tre pretendenti parlano per primi e non convincono. [[victarion-greyjoy|Victarion]] chiede la benedizione di Aeron, e molti capitani gridano il nome di Victarion, finché [[asha-greyjoy|Asha]] offre pace con il Nord e terre, e riceve un grande sostegno. Mentre teme che vinca una donna, Aeron sente un enorme corno: uno degli uomini di Euron suona un corno del drago trovato tra le rovine di Valyria. Euron promette agli uomini di ferro tutto Westeros, conquistato con i draghi legati al corno, e dice di sapere dove trovarne tre. I capitani acclamano re Euron.',
         en: 'Berating himself for running from [[euron-greyjoy|Euron]], Aeron has his drowned men sound the drums and horns at dawn to open the kingsmoot on Old Wyk. Three claimants speak first and fail to win the captains. [[victarion-greyjoy|Victarion]] asks for Aeron’s blessing, and many captains shout Victarion’s name, until [[asha-greyjoy|Asha]] offers peace with the north and land, and wins great support. Fearing that a woman will win, Aeron hears a great horn: one of Euron’s men is sounding a dragon horn found in the ruins of Valyria. Euron promises the ironborn all of Westeros, won with dragons bound by the horn, and says he knows where three dragons are. The captains acclaim Euron king.',
+      },
+    ),
+    // The sixth stage, the Riverlands and the Iron Islands (#1979).
+    onScreen(
+      [55, 298],
+      { it: 'Una corona di legno', en: 'A driftwood crown' },
+      {
+        it: 'Aeron è il sacerdote del Dio Abissale che ha guidato il funerale di [[balon-greyjoy|Balon]], dove ha ricordato alla nipote [[asha-greyjoy|Yara]] che a scegliere il nuovo sovrano è l’acclamazione di re, non la volontà di Balon. Presiede l’acclamazione di re, ma non avanza pretese. Quando gli uomini di ferro scelgono suo fratello [[euron-greyjoy|Euron]], Aeron lo conduce in mare e lo annega recitando una preghiera, come vuole l’usanza. Euron viene trascinato a riva e, dopo qualche istante di tensione, torna a respirare, e Aeron gli posa sul capo una corona di legno portato dal mare. Andando con Euron e i capitani a cercare Yara e [[theon-greyjoy|Theon]], Aeron è il primo a far notare che sono fuggiti con le navi migliori delle Isole di Ferro.',
+        en: 'Aeron is the priest of the Drowned God who has led [[balon-greyjoy|Balon]]’s funeral and told his niece [[asha-greyjoy|Yara]] there that the kingsmoot, not Balon’s wishes, chooses the next ruler. He hosts the kingsmoot but makes no claim. When the ironborn choose his brother [[euron-greyjoy|Euron]], Aeron leads him into the sea and drowns him, reciting a prayer, as custom demands. Euron is dragged ashore and, after a few tense moments, revives, and Aeron places a driftwood crown on his head. Going with Euron and the captains to find Yara and [[theon-greyjoy|Theon]], Aeron is the first to point out that they have fled on the best ships of the Iron Islands.',
       },
     ),
   ],
