@@ -4411,6 +4411,7 @@ export const season1: ThronesSaga = {
         {
           episode: 13,
           chapter: 98,
+          factions: ['house-greyjoy'],
           value: { it: 'Casa Greyjoy', en: 'House Greyjoy' },
         },
       ],
@@ -4655,6 +4656,7 @@ export const season1: ThronesSaga = {
         {
           episode: 16,
           chapter: 124,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -9332,6 +9334,7 @@ export const season1: ThronesSaga = {
           episode: 18,
           chapter: 123,
           source: 'chapter',
+          factions: ['kingsguard'],
           value: { it: 'Guardia reale', en: 'Kingsguard' },
         },
       ],
