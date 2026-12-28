@@ -6420,13 +6420,13 @@ export const season1: ThronesSaga = {
           episode: 3,
           chapter: 16,
           factions: ['kingsguard'],
-          value: { it: 'Guardia Reale', en: 'Kingsguard' },
+          value: { it: 'Guardia reale', en: 'Kingsguard' },
         },
         {
           episode: 8,
           chapter: 58,
           formerFactions: ['kingsguard'],
-          value: { it: 'Ex Guardia Reale', en: 'Formerly of the Kingsguard' },
+          value: { it: 'Ex Guardia reale', en: 'Formerly of the Kingsguard' },
         },
         // #1639: the show's alone, as his role step above.
         {
@@ -6835,7 +6835,7 @@ export const season1: ThronesSaga = {
           episode: 8,
           chapter: 58,
           factions: ['kingsguard'],
-          value: { it: 'Guardia Reale', en: 'Kingsguard' },
+          value: { it: 'Guardia reale', en: 'Kingsguard' },
         },
         {
           episode: 19,
