@@ -37,15 +37,15 @@ const GATES: FactionGate[] = [
   ['kingsguard', 1, 5],
   ['house-tyrell', 5, 4],
   ['house-arryn', 5, 5],
-  ['house-tully', 9, 8],
-  ['house-frey', 9, 60],
+  ['house-tully', 6, 8],
+  ['house-frey', 9, 57],
   ['house-bolton', 14, 54],
-  ['house-martell', 13, 94],
+  ['house-martell', 5, 59],
   ['city-watch', 3, 19],
-  ['iron-bank', 23, 243],
+  ['iron-bank', 23, 21],
   ['sand-snakes', 42, 228],
   ['faith-militant', 44, 254],
-  ['golden-company', 64, 239],
+  ['golden-company', 33, 239],
 ]
 
 /**
@@ -73,7 +73,12 @@ const MEMBERS: Record<string, FactionMember[]> = {
   'golden-company': [],
 }
 
-/** The last episode and the last chapter the pins cover. */
+/**
+ * The last episode and the last chapter the pins cover: the ceilings of the
+ * series' form (`src/lib/progress/series.ts`), the show's 73 episodes and the
+ * five books' 344 chapters. The archive files seasons 7 and 8 too, so the
+ * pins run past stage 6 to the end of each medium.
+ */
 const LAST = { chapter: 344, episode: 73 }
 
 describe('the factions of Game of Thrones', () => {

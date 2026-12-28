@@ -286,11 +286,11 @@ export const CHAPTER_KEPT = {
   // #2024: Game of Thrones' bodies the chapter pages list only among their
   // terms, which the check does not read. The City Watch opens where
   // Catelyn's and Littlefinger's stories print it (Catelyn IV, chapter 19;
-  // owner, 2026-12-28); Pycelle warns Cersei of the Iron Bank in Cersei IV of
-  // A Feast for Crows (chapter 243), and she promises to restore the Faith
-  // Militant in Cersei VI (chapter 254).
+  // owner, 2026-12-28); Littlefinger counts the Iron Bank among the crown's
+  // creditors in Eddard IV (chapter 21), and Cersei promises to restore the
+  // Faith Militant in Cersei VI of A Feast for Crows (chapter 254).
   'city-watch': 19,
-  'iron-bank': 243,
+  'iron-bank': 21,
   'faith-militant': 254,
   // #2006: Zoro joins in chapter 6. The wiki's page gives no first chapter; it
   // says that the crew is first called so in chapter 212.
@@ -314,15 +314,18 @@ export const CHAPTER_KEPT = {
 export const CHAPTER_LATE = {
   // #2024: Game of Thrones' factions. The chapter pages list the Night's Watch
   // and the Kingsguard among their terms, which the check does not read, and
-  // list House Frey and House Bolton later than their synopses name them.
-  // The Watch's rangers argue in the prologue (chapter 1); the other three
-  // open at the gates of Jaime (Eddard I, chapter 5), Walder Frey (Catelyn
-  // IX, chapter 60) and Roose Bolton (Bran VI, chapter 54), whose records
-  // print their names there.
+  // list Houses Frey, Bolton and Martell later than their synopses name them.
+  // The Watch's rangers argue in the prologue (chapter 1); the Kingsguard and
+  // House Bolton open at the gates of Jaime (Eddard I, chapter 5) and Roose
+  // Bolton (Bran VI, chapter 54), whose records print their names there.
+  // Tywin tells Tyrion that only the Freys and the Mallisters still stand
+  // against him (Tyrion VII, chapter 57), and Varys tells Eddard that the
+  // Martells lust for vengeance (Eddard XV, chapter 59).
   'nights-watch': 1,
   'kingsguard': 5,
-  'house-frey': 60,
+  'house-frey': 57,
   'house-bolton': 54,
+  'house-martell': 59,
   // #2024: the wiki dates both from A Dance with Dragons; the synopses name
   // the Sand Snakes in The Captain of the Guards (chapter 228) and the Golden
   // Company in The Soiled Knight (chapter 239) of A Feast for Crows.

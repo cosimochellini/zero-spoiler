@@ -11259,24 +11259,26 @@
   "house-tully": {
     "sources": [
       "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_7",
-      "https://gameofthrones.fandom.com/wiki/Baelor",
+      "https://gameofthrones.fandom.com/wiki/A_Golden_Crown",
       "https://gameofthrones.fandom.com/wiki/House_Tully",
       "https://it.wikipedia.org/wiki/Casa_Tully"
     ],
     "unverified": [
       "#2024: the gate is the first scene the wikis’ synopses report the name in speech; the quoted line was not viewed in the book or the episode.",
+      "#2024: show gate moved from episode 9 to 6 by the independent verifier: the house page’s lead cites GOT106 for the name, and the episode synopsis only narrates the Tully lands, so the line in speech is unconfirmed. Episode 5’s lesson with Luwin, which the page cites for the house words, may name it sooner. Owner check.",
       "#2024: the sigil is drawn by eye from the wikis’ descriptions; no frame was viewed."
     ]
   },
   "house-frey": {
     "sources": [
-      "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_59",
+      "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_56",
       "https://gameofthrones.fandom.com/wiki/Baelor",
       "https://gameofthrones.fandom.com/wiki/House_Frey",
       "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco"
     ],
     "unverified": [
       "#2024: the gate is the first scene the wikis’ synopses report the name in speech; the quoted line was not viewed in the book or the episode.",
+      "#2024: book gate moved from chapter 60 to 57 by the independent verifier: the synopsis of Tyrion VII has Tywin tell Tyrion that only the Freys and the Mallisters still oppose him.",
       "#2024: Italian Wikipedia has no page for House Frey; “Casa Frey” is the form its character list and the site’s affiliations use.",
       "#2024: the sigil is drawn by eye from the wikis’ descriptions; no frame was viewed."
     ]
@@ -11297,13 +11299,14 @@
   },
   "house-martell": {
     "sources": [
-      "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_20",
-      "https://gameofthrones.fandom.com/wiki/What_Is_Dead_May_Never_Die",
+      "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_58",
+      "https://gameofthrones.fandom.com/wiki/The_Wolf_and_the_Lion",
       "https://gameofthrones.fandom.com/wiki/House_Martell",
       "https://it.wikipedia.org/wiki/Casa_Martell"
     ],
     "unverified": [
       "#2024: the gate is the first scene the wikis’ synopses report the name in speech; the quoted line was not viewed in the book or the episode.",
+      "#2024: gates moved from 13/94 to 5/59 by the independent verifier. Books: the synopsis of Eddard XV has Varys tell Eddard that the Martells lust for vengeance. Show: Bran recites the house’s words to Luwin, which the episode page notes as the first mention and the house page’s lead cites (GOT105); the episode synopsis does not quote the line. Owner check.",
       "#2024: the sigil is drawn by eye from the wikis’ descriptions; no frame was viewed."
     ]
   },
@@ -11325,13 +11328,14 @@
   },
   "iron-bank": {
     "sources": [
-      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_17",
+      "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_20",
       "https://gameofthrones.fandom.com/wiki/Walk_of_Punishment",
       "https://gameofthrones.fandom.com/wiki/Iron_Bank_of_Braavos",
       "https://it.wikipedia.org/wiki/Episodi_de_Il_Trono_di_Spade_(quarta_stagione)"
     ],
     "unverified": [
       "#2024: the gate is the first scene the wikis’ synopses report the name in speech; the quoted line was not viewed in the book or the episode.",
+      "#2024: book gate moved from chapter 243 to 21 by the independent verifier: Eddard IV lists the Iron Bank of Braavos among its terms, and its synopsis has Littlefinger reveal the crown’s debts to the small council, but does not quote the bank’s name. Read from the cached chapter page only. Owner check.",
       "#2024: no Italian Wikipedia page of its own; “Banca di Ferro” is the form its season 4 episode list uses.",
       "#2024: drawn by eye from the wikis’ descriptions; no frame was viewed."
     ]
@@ -11345,6 +11349,7 @@
     ],
     "unverified": [
       "#2024: the gate is the first scene the wikis’ synopses report the name in speech; the quoted line was not viewed in the book or the episode.",
+      "#2024: A Storm of Swords Chapter 38 (Tyrion V, site chapter 182) and Chapter 62 (Jaime VII, site chapter 206) list the Sand Snakes among their terms, while their synopses do not name them; if either has the name in speech, the book gate falls from 228. Owner check.",
       "#2024: “Serpi delle Sabbie” is the form Italian Wikipedia’s Casa Martell page and season 5 episode list use.",
       "#2024: drawn by eye from the wikis’ descriptions; no frame was viewed."
     ]
@@ -11365,13 +11370,13 @@
   "golden-company": {
     "sources": [
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_13",
-      "https://gameofthrones.fandom.com/wiki/The_Spoils_of_War",
+      "https://gameofthrones.fandom.com/wiki/Breaker_of_Chains",
       "https://gameofthrones.fandom.com/wiki/Golden_Company",
       "https://it.wikipedia.org/wiki/Una_danza_con_i_draghi"
     ],
     "unverified": [
       "#2024: the gate is the first scene the wikis’ synopses report the name in speech; the quoted line was not viewed in the book or the episode.",
-      "#2024: the books name it in A Feast for Crows (chapter 239) and the show in season 7 (episode 64), past the books: one record of both media, unanchored.",
+      "#2024: show gate moved from episode 64 to 33 by the independent verifier: Davos urges Stannis to hire the company in “Breaker of Chains”, as the notes of “Mockingbird” and “The Spoils of War” confirm; the episode synopsis does not quote the line. The books name it in A Feast for Crows (chapter 239): one record of both media, unanchored. Owner check.",
       "#2024: “Compagnia Dorata” is the form Italian Wikipedia’s Una danza con i draghi page and Secondi Figli page use.",
       "#2024: the gilded skull on a spear is the books’ (the company carries its dead captains’ skulls); whether the show shows it was not checked.",
       "#2024: drawn by eye from the wikis’ descriptions; no frame was viewed."

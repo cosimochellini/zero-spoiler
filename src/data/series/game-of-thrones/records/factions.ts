@@ -74,8 +74,8 @@ export const SEASON_1_FACTIONS: ThronesEntity[] = [
     revealedAtChapter: 4,
     name: { it: 'Casa Targaryen', en: 'House Targaryen' },
     summary: {
-      it: 'La casata reale che regnava prima dell’attuale re. I suoi ultimi eredi, Viserys e Daenerys, vivono in esilio oltre il mare.',
-      en: 'The royal house that ruled before the present king. Its last heirs, Viserys and Daenerys, live in exile across the sea.',
+      it: 'La casata reale che regnava prima dell’attuale re. I figli dell’ultimo re, Viserys e Daenerys, vivono in esilio oltre il mare.',
+      en: 'The royal house that ruled before the present king. The last king’s children, Viserys and Daenerys, live in exile across the sea.',
     },
     visual: { art: 'house-targaryen', tint: 'red' },
   },
@@ -141,12 +141,12 @@ export const SEASON_1_FACTIONS: ThronesEntity[] = [
   },
   {
     // Books: Jon jokes about a sigil for the Starks and the Tullys. Show:
-    // Walder Frey bargains with Catelyn.
+    // Eddard sends men against the raiders of the Tully lands.
     id: 'house-tully',
     kind: 'faction',
-    revealedAtEpisode: 9,
+    revealedAtEpisode: 6,
     revealedAtChapter: 8,
-    // Episode 9 adapts chapters from about 56 on; chapter 8 is in episode 2.
+    // Episode 6 adapts chapters from about 40 on; chapter 8 is in episode 2.
     unanchored: true,
     name: { it: 'Casa Tully', en: 'House Tully' },
     summary: {
@@ -156,15 +156,17 @@ export const SEASON_1_FACTIONS: ThronesEntity[] = [
     visual: { art: 'house-tully', tint: 'azure' },
   },
   {
-    // Catelyn and Robb weigh what the Freys will ask for the crossing.
+    // Books: Tywin tells Tyrion that only the Freys and the Mallisters still
+    // stand against him. Show: Catelyn and Robb weigh what the Freys will
+    // ask for the crossing.
     id: 'house-frey',
     kind: 'faction',
     revealedAtEpisode: 9,
-    revealedAtChapter: 60,
+    revealedAtChapter: 57,
     name: { it: 'Casa Frey', en: 'House Frey' },
     summary: {
-      it: 'La casata di lord Walder Frey, che controlla il guado delle Torri Gemelle.',
-      en: 'The house of Lord Walder Frey, who holds the crossing at the Twins.',
+      it: 'Una casata delle Terre dei Fiumi, vassalla di Casa Tully.',
+      en: 'A house of the riverlands, sworn to House Tully.',
     },
     visual: { art: 'house-frey', tint: 'lavender' },
   },
@@ -197,43 +199,57 @@ export const SEASON_1_FACTIONS: ThronesEntity[] = [
     },
     visual: { art: 'city-watch', tint: 'yellow' },
   },
-]
-
-/** Named in season 2 or in A Clash of Kings. */
-export const SEASON_2_FACTIONS: ThronesEntity[] = [
   {
-    // Tyrion's plan to send Myrcella to Dorne, and his quarrel with Cersei
-    // over it.
+    // Books: Varys tells Eddard that the Martells lust for vengeance for
+    // Elia. Show: Luwin hears Bran recite the house's words.
     id: 'house-martell',
     kind: 'faction',
-    revealedAtEpisode: 13,
-    revealedAtChapter: 94,
+    revealedAtEpisode: 5,
+    revealedAtChapter: 59,
+    // Episode 5 adapts chapters from about 30 on; chapter 59 is in episode 9.
+    unanchored: true,
     name: { it: 'Casa Martell', en: 'House Martell' },
     summary: {
-      it: 'La casata che governa Dorne. Tyrion offre la mano di Myrcella per legarla alla corona.',
-      en: 'The ruling house of Dorne. Tyrion offers Myrcella’s hand to bind it to the crown.',
+      it: 'Una delle grandi casate dei Sette Regni.',
+      en: 'One of the great houses of the Seven Kingdoms.',
     },
     visual: { art: 'house-martell', tint: 'orange' },
   },
-]
-
-/** Named in season 3 or in A Storm of Swords. */
-export const SEASON_3_FACTIONS: ThronesEntity[] = [
   {
-    // Books: Pycelle warns Cersei against angering the bank. Show: Tyrion
-    // tells Bronn what the bank does to a king who cannot pay.
+    // Books: Littlefinger lists the crown's creditors to the small council.
+    // Show: Tyrion tells Bronn what the bank does to a king who cannot pay.
     id: 'iron-bank',
     kind: 'faction',
     revealedAtEpisode: 23,
-    revealedAtChapter: 243,
-    // Episode 23 adapts the third book; chapter 243 is in the fourth.
+    revealedAtChapter: 21,
+    // Episode 23 adapts the third book; chapter 21 is in episode 3.
     unanchored: true,
     name: { it: 'Banca di Ferro', en: 'Iron Bank' },
     summary: {
-      it: 'La banca di Braavos. La corona le deve una somma enorme.',
-      en: 'The bank of Braavos. The crown owes it a great sum.',
+      it: 'La banca di Braavos. La corona ha preso denaro in prestito da lei.',
+      en: 'The bank of Braavos. The crown has borrowed from it.',
     },
     visual: { art: 'iron-bank', tint: 'azure' },
+  },
+]
+
+/** Named in season 4 or in A Storm of Swords. */
+export const SEASON_4_FACTIONS: ThronesEntity[] = [
+  {
+    // Books: Arianne hears that Quentyn is hiring the company. Show: Davos
+    // urges Stannis to hire it.
+    id: 'golden-company',
+    kind: 'faction',
+    revealedAtEpisode: 33,
+    revealedAtChapter: 239,
+    // Episode 33 adapts the third book; chapter 239 is in the fourth.
+    unanchored: true,
+    name: { it: 'Compagnia Dorata', en: 'Golden Company' },
+    summary: {
+      it: 'Una compagnia di mercenari al di là del Mare Stretto.',
+      en: 'A company of sellswords across the narrow sea.',
+    },
+    visual: { art: 'golden-company', tint: 'ocher' },
   },
 ]
 
@@ -264,22 +280,5 @@ export const SEASON_5_FACTIONS: ThronesEntity[] = [
       en: 'The armed orders of the Faith of the Seven, disbanded centuries ago. Cersei offers to restore them.',
     },
     visual: { art: 'faith-militant', tint: 'ivory' },
-  },
-  {
-    // Books: Arianne hears that Quentyn is hiring the company. Show: Cersei
-    // tells Tycho Nestoris that she means to hire it.
-    id: 'golden-company',
-    kind: 'faction',
-    revealedAtEpisode: 64,
-    revealedAtChapter: 239,
-    // Episode 64 tells what the books never reach; chapter 239 is in the
-    // fourth book.
-    unanchored: true,
-    name: { it: 'Compagnia Dorata', en: 'Golden Company' },
-    summary: {
-      it: 'Una compagnia di mercenari delle Città Libere.',
-      en: 'A company of sellswords in the Free Cities.',
-    },
-    visual: { art: 'golden-company', tint: 'ocher' },
   },
 ]

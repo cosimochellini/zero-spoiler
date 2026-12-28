@@ -148,7 +148,7 @@ export const FACTION_DRAWINGS = {
     { d: 'M64 86 Q42 92 44 112 M88 86 Q110 92 108 112', role: 'soft' },
   ],
   // The trout leaping over the waves of the field, the fish in tint: the
-  // sigil of Catelyn's own family, from episode 9 / chapter 8.
+  // sigil of Catelyn's own family, from episode 6 / chapter 8.
   'house-tully': [
     ...SHIELD,
     {
@@ -187,7 +187,7 @@ export const FACTION_DRAWINGS = {
     },
   ],
   // The sun and its rays, pierced by a spear in tint: the sigil of the house
-  // that rules Dorne, from episode 13 / chapter 94.
+  // that rules Dorne, from episode 5 / chapter 59.
   'house-martell': [
     ...SHIELD,
     { d: circle(75, 86, 16) },
@@ -210,7 +210,7 @@ export const FACTION_DRAWINGS = {
   ],
   // The two towers and the bridge between them, the bridge in tint: the
   // Twins, the castle that gives Walder Frey's house its sigil, from episode
-  // 9 / chapter 60.
+  // 9 / chapter 57.
   'house-frey': [
     ...SHIELD,
     {
@@ -243,7 +243,7 @@ export const FACTION_DRAWINGS = {
     shadow(80, 170, 50),
   ],
   // A stack of coins and one more stood on its edge, its rim in tint: the
-  // debt the crown owes the bank of Braavos, episode 23 / chapter 243.
+  // crown's debt to the bank of Braavos, episode 23 / chapter 21.
   'iron-bank': [
     { d: `${ellipse(70, 140, 34, 10)} M36 140 V150 Q70 166 104 150 V140` },
     {
@@ -287,7 +287,7 @@ export const FACTION_DRAWINGS = {
     { d: 'M75 56 V80 M75 100 V124', role: 'ambient' },
   ],
   // A gilded skull on a spear, the skull in tint, as the books' company
-  // carries its captains': named from episode 64 / chapter 239.
+  // carries its captains': named from episode 33 / chapter 239.
   'golden-company': [
     { d: 'M80 70 V170' },
     {

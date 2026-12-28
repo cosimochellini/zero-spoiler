@@ -35,31 +35,31 @@ Nostrade family opens at Neon's gate in Hunter x Hunter
 fail the leak scan. Those gates are marked "lowered" below, with the first
 naming in speech the synopses report; the owner approved the rule.
 
-| Faction         | Episode | Chapter | Scene                                                                                                    | Pages read                                                                                                                 |
-| --------------- | ------: | ------: | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| Night's Watch   |       1 |       1 | The three rangers argue about turning back, in the prologue of both media.                               | _A Game of Thrones_ Prologue; "Winter Is Coming"                                                                           |
-| House Stark     |       1 |       2 | Eddard sentences the deserter "of the House Stark".                                                      | _A Game of Thrones_ Chapter 1 (Bran I); "Winter Is Coming"                                                                 |
-| House Baratheon |       1 |       2 | The same sentence, passed in the name of King Robert "of the House Baratheon".                           | _A Game of Thrones_ Chapter 1 (Bran I); "Winter Is Coming"                                                                 |
-| House Greyjoy   |       1 |       2 | Lowered: Theon Greyjoy at the beheading, his own gate.                                                   | _A Game of Thrones_ Chapter 1 (Bran I), Chapter 3 (Daenerys I); "Winter Is Coming", "What Is Dead May Never Die"           |
-| House Lannister |       1 |       3 | Lowered: Casterly Rock's gate. Books: Catelyn tells Eddard the queen and her brothers are coming.        | _A Game of Thrones_ Chapter 2 (Catelyn I), Chapter 6 (Catelyn II); "Winter Is Coming"                                      |
-| House Targaryen |       1 |       4 | Books: Viserys tells Daenerys who will rise for their house. Show: Eddard reminds Robert the house fell. | _A Game of Thrones_ Chapter 3 (Daenerys I); "Winter Is Coming"                                                             |
-| Kingsguard      |       1 |       5 | Lowered: Jaime's own gate, as the king's party reaches Winterfell.                                       | _A Game of Thrones_ Chapter 4 (Eddard I), Chapter 15 (Sansa I); "Winter Is Coming", "Lord Snow"                            |
-| House Tyrell    |       5 |       4 | Books: the same speech of Viserys's. Show, lowered: Loras rides in the Hand's tourney, his own gate.     | _A Game of Thrones_ Chapter 3 (Daenerys I); "The Wolf and the Lion", "Garden of Bones"                                     |
-| House Arryn     |       5 |       5 | Books: Eddard tells Robert the title has always gone with the house. Show, lowered: Lysa's own gate.     | _A Game of Thrones_ Chapter 4 (Eddard I); "The Wolf and the Lion", "A Golden Crown"                                        |
-| House Tully     |       9 |       8 | Books: Jon jokes about a sigil for the Starks and the Tullys. Show: Walder Frey bargains with Catelyn.   | _A Game of Thrones_ Chapter 7 (Arya I); "Baelor"                                                                           |
-| House Frey      |       9 |      60 | Catelyn and Robb weigh what the Freys will ask for the crossing; Walder's own gate.                      | _A Game of Thrones_ Chapter 59 (Catelyn IX); "Baelor"                                                                      |
-| House Bolton    |      14 |      54 | Lowered: Roose's own gate, as he leads his men for Robb.                                                 | _A Game of Thrones_ Chapter 53 (Bran VI); _A Clash of Kings_ Chapter 16 (Bran II); "Garden of Bones", "Walk of Punishment" |
-| House Martell   |      13 |      94 | Tyrion's plan to send Myrcella to Dorne, and his quarrel with Cersei over it.                            | _A Clash of Kings_ Chapter 17 (Tyrion IV), Chapter 20 (Tyrion V); "What Is Dead May Never Die"                             |
-| City Watch      |       3 |      19 | Lowered: the Watch brings Catelyn to Littlefinger, whose story prints its name.                          | _A Game of Thrones_ Chapter 18 (Catelyn IV), Chapter 47; "Lord Snow", "You Win or You Die"                                 |
-| Iron Bank       |      23 |     243 | Books: Pycelle warns Cersei against angering the bank. Show: Tyrion tells Bronn what it does to debtors. | _A Feast for Crows_ Chapter 17 (Cersei IV); "Walk of Punishment"                                                           |
-| Sand Snakes     |      42 |     228 | Books: Doran fears a rising in Sunspear the Sand Snakes stir. Show: Doran speaks of them to Ellaria.     | _A Feast for Crows_ Chapter 2 (The Captain of the Guards); "The House of Black and White"                                  |
-| Faith Militant  |      44 |     254 | Cersei offers the High Septon to restore the Faith's armed orders.                                       | _A Feast for Crows_ Chapter 28 (Cersei VI); "Sons of the Harpy"                                                            |
-| Golden Company  |      64 |     239 | Books: Arianne hears Quentyn is hiring the company. Show: Cersei tells Tycho she means to hire it.       | _A Feast for Crows_ Chapter 13 (The Soiled Knight); "The Spoils of War"                                                    |
+| Faction         | Episode | Chapter | Scene                                                                                                                                                            | Pages read                                                                                                                 |
+| --------------- | ------: | ------: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Night's Watch   |       1 |       1 | The three rangers argue about turning back, in the prologue of both media.                                                                                       | _A Game of Thrones_ Prologue; "Winter Is Coming"                                                                           |
+| House Stark     |       1 |       2 | Eddard sentences the deserter "of the House Stark".                                                                                                              | _A Game of Thrones_ Chapter 1 (Bran I); "Winter Is Coming"                                                                 |
+| House Baratheon |       1 |       2 | The same sentence, passed in the name of King Robert "of the House Baratheon".                                                                                   | _A Game of Thrones_ Chapter 1 (Bran I); "Winter Is Coming"                                                                 |
+| House Greyjoy   |       1 |       2 | Lowered: Theon Greyjoy at the beheading, his own gate.                                                                                                           | _A Game of Thrones_ Chapter 1 (Bran I), Chapter 3 (Daenerys I); "Winter Is Coming", "What Is Dead May Never Die"           |
+| House Lannister |       1 |       3 | Lowered: Casterly Rock's gate. Books: Catelyn tells Eddard the queen and her brothers are coming.                                                                | _A Game of Thrones_ Chapter 2 (Catelyn I), Chapter 6 (Catelyn II); "Winter Is Coming"                                      |
+| House Targaryen |       1 |       4 | Books: Viserys tells Daenerys who will rise for their house. Show: Eddard reminds Robert the house fell.                                                         | _A Game of Thrones_ Chapter 3 (Daenerys I); "Winter Is Coming"                                                             |
+| Kingsguard      |       1 |       5 | Lowered: Jaime's own gate, as the king's party reaches Winterfell.                                                                                               | _A Game of Thrones_ Chapter 4 (Eddard I), Chapter 15 (Sansa I); "Winter Is Coming", "Lord Snow"                            |
+| House Tyrell    |       5 |       4 | Books: the same speech of Viserys's. Show, lowered: Loras rides in the Hand's tourney, his own gate.                                                             | _A Game of Thrones_ Chapter 3 (Daenerys I); "The Wolf and the Lion", "Garden of Bones"                                     |
+| House Arryn     |       5 |       5 | Books: Eddard tells Robert the title has always gone with the house. Show, lowered: Lysa's own gate.                                                             | _A Game of Thrones_ Chapter 4 (Eddard I); "The Wolf and the Lion", "A Golden Crown"                                        |
+| House Tully     |       6 |       8 | Books: Jon jokes about a sigil for the Starks and the Tullys. Show: Eddard sends men against the raiders of the Tully lands.                                     | _A Game of Thrones_ Chapter 7 (Arya I); "A Golden Crown"                                                                   |
+| House Frey      |       9 |      57 | Books: Tywin tells Tyrion that only the Freys and the Mallisters still stand against him. Show: Catelyn and Robb weigh what the Freys will ask for the crossing. | _A Game of Thrones_ Chapter 56 (Tyrion VII); "Baelor"                                                                      |
+| House Bolton    |      14 |      54 | Lowered: Roose's own gate, as he leads his men for Robb.                                                                                                         | _A Game of Thrones_ Chapter 53 (Bran VI); _A Clash of Kings_ Chapter 16 (Bran II); "Garden of Bones", "Walk of Punishment" |
+| House Martell   |       5 |      59 | Books: Varys tells Eddard that the Martells lust for vengeance for Elia. Show: Bran recites the house's words to Luwin.                                          | _A Game of Thrones_ Chapter 58 (Eddard XV); "The Wolf and the Lion"                                                        |
+| City Watch      |       3 |      19 | Lowered: the Watch brings Catelyn to Littlefinger, whose story prints its name.                                                                                  | _A Game of Thrones_ Chapter 18 (Catelyn IV), Chapter 47; "Lord Snow", "You Win or You Die"                                 |
+| Iron Bank       |      23 |      21 | Books: Littlefinger lists the crown's creditors to the small council. Show: Tyrion tells Bronn what the bank does to debtors.                                    | _A Game of Thrones_ Chapter 20 (Eddard IV); "Walk of Punishment"                                                           |
+| Sand Snakes     |      42 |     228 | Books: Doran fears a rising in Sunspear the Sand Snakes stir. Show: Doran speaks of them to Ellaria.                                                             | _A Feast for Crows_ Chapter 2 (The Captain of the Guards); "The House of Black and White"                                  |
+| Faith Militant  |      44 |     254 | Cersei offers the High Septon to restore the Faith's armed orders.                                                                                               | _A Feast for Crows_ Chapter 28 (Cersei VI); "Sons of the Harpy"                                                            |
+| Golden Company  |      33 |     239 | Books: Arianne hears Quentyn is hiring the company. Show: Davos urges Stannis to hire it.                                                                        | _A Feast for Crows_ Chapter 13 (The Soiled Knight); "Breaker of Chains"                                                    |
 
-Six pairs are far out of step and carry `unanchored: true`: Tyrell (5 / 4),
-Arryn (5 / 5), Tully (9 / 8), Bolton (14 / 54), the Iron Bank (23 / 243) and the
-Golden Company (64 / 239, an episode past the books). Each episode adapts
-chapters far from its record's.
+Seven pairs are far out of step and carry `unanchored: true`: Tyrell (5 / 4),
+Arryn (5 / 5), Tully (6 / 8), Martell (5 / 59), Bolton (14 / 54), the Iron Bank
+(23 / 21) and the Golden Company (33 / 239). Each episode adapts chapters far
+from its record's.
 
 ### The lowered gates
 
@@ -83,6 +83,54 @@ chapters far from its record's.
 - **City Watch, 3 / 19.** Catelyn's and Littlefinger's stories print it there.
   The synopses report it in speech from episode 7 and chapter 48, when Eddard
   asks Littlefinger to buy him the Watch.
+
+## Independent verifier corrections (on 02d26e08)
+
+Two independent verifiers re-read every gate and summary. Their corrections:
+
+- **Golden Company:** show gate 64 → 33 ("Breaker of Chains", Davos urges
+  Stannis to hire it). Still unanchored; it moves to season 4. New summary: a
+  company of sellswords across the narrow sea.
+- **Iron Bank:** book gate 243 → 21 (Eddard IV, Littlefinger lists the crown's
+  creditors). Still unanchored; it moves to season 1. New summary: the crown has
+  borrowed from it, which is true at chapter 21 and episode 23.
+- **House Martell:** 13 / 94 → 5 / 59. The cached synopsis of Eddard XV has
+  Varys speak of "the Martells", so the gate is 59 and not 91. It becomes
+  unanchored, moves to season 1, and its summary no longer names Tyrion's offer.
+- **House Tully:** show gate 9 → 6. The ruling is that the name counts, and the
+  house words do not.
+- **House Frey:** book gate 60 → 57 (Tyrion VII, Tywin speaks of "the Freys").
+  It stays anchored. New summary: a house of the riverlands sworn to House
+  Tully.
+- **House Targaryen:** the summary calls Viserys and Daenerys the last king's
+  children, not the house's last heirs.
+- **`LAST` in `thronesFactions.test.ts`:** it stays at episode 73. That is the
+  series' episode ceiling: the archive files seasons 7 and 8, so the pins run to
+  the end of the show. Chapter 344 is the books' ceiling in the same way.
+
+## Owner checks
+
+Each of these gates rests on a wiki's lead, its notes or a chapter page's list
+of terms. None rests on a quoted line:
+
+- **Golden Company, episode 33:** "Breaker of Chains"' synopsis does not quote
+  Davos's line. The notes of "Mockingbird" and "The Spoils of War" say the
+  company is first mentioned there.
+- **House Martell, episode 5:** the episode page notes the first mention of the
+  house, and the house page's lead cites GOT105. The synopsis does not quote
+  Bran's lesson.
+- **House Tully, episode 6:** the house page's lead cites GOT106. The episode's
+  synopsis only narrates "the Riverlands, held by House Tully". If no one says
+  the name in episode 6, the gate is the next episode where someone does. The
+  house page also cites episode 5's lesson for the house words, so episode 5 may
+  name it sooner.
+- **Iron Bank, chapter 21:** Eddard IV lists the Iron Bank of Braavos among its
+  terms, and its synopsis has Littlefinger tell of the crown's debts. The
+  synopsis does not quote the bank's name.
+- **Sand Snakes, chapter 228:** _A Storm of Swords_ Chapter 38 (Tyrion V, site
+  chapter 182) and Chapter 62 (Jaime VII, site chapter 206) list the Sand Snakes
+  among their terms, and their synopses do not name them. If either has the name
+  in speech, the book gate falls from 228.
 
 ## Left out
 
