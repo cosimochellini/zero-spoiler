@@ -192,11 +192,14 @@ its scene in the comment above it. For those, the Game of Thrones Wiki's
 VIII, site 61) from the shared cache.
 
 `src/server/archive/thronesFactions.test.ts` pins every member's changes through
-stage 1 (`TAGGED`), the counts at episode 10 and chapter 73, and every text that
-names a faction without its tag (`NAMED_ONLY`).
-`src/server/archive/thronesSeason1Factions.test.ts` pins a sample of joins,
-leaves and deserters on both sides, in each medium that tells them. It also
-checks that the sweep asks both sides, and scans every count before each pin.
+stage 1 (`TAGGED`) and the counts at episode 10 and chapter 73. It checks the
+tags both ways: no entry, at any count, tags a faction its text does not name,
+and every text told by `TAGGED` that names one without its tag is listed in
+`NAMED_ONLY`. `src/server/archive/thronesSeason1Factions.test.ts` pins a sample
+of joins, leaves and deserters on both sides, in each medium that tells them. It
+holds only the tables: the checks are shared with the later stages
+(`describeStageTags` in `src/test/thronesTags.ts`). They also check that the
+sweep asks both sides, and scan every count before each pin.
 
 ### Owner rulings (2026-12-28, on #2495)
 
@@ -220,7 +223,9 @@ Stages 2 to 6 follow these rules.
    the birth house gets an entry of its own at the faction's gate or at the
    first point the story tells it, whichever is later (Catelyn and Lysa at House
    Tully's gate, Aemon at his reveal). A birth house told only past the stage
-   waits, as any other tag does.
+   waits, as any other tag does. Once a character carries a birth house, it
+   stays: every later affiliation entry keeps naming it, "Faith Militant, born
+   into House Lannister" for example (owner, 2026-12-28, after review round 1).
 4. **Sworn members count, recruits from their arrival.** Members of the Night's
    Watch, the Kingsguard and the City Watch are tagged with the body their text
    names. A Night's Watch recruit is a member from his arrival at Castle Black
@@ -386,23 +391,29 @@ waits for its stage's issue. Until then a member leaves the faction's page at
 such an entry, because its text carries no tag. That is past `TAGGED`, so no
 test pins it. An entry past the stage that names no faction ("No allegiance",
 "House Stokeworth") is no deferred tag: it ends the membership, as it should.
+The exception is a member's birth house, which stays (ruling 3): each row marked
+"reword to keep the birth house" is rewritten by its stage to name the house,
+and tagged with it.
 
-| Who                | Entry           | Text                                            | Stage |
-| ------------------ | --------------- | ----------------------------------------------- | ----- |
-| Theon Greyjoy      | 13 / 98         | House Greyjoy                                   | 2     |
-| Osha               | 16 / 124        | House Stark                                     | 2     |
-| Boros Blount       | 21 / 156, books | Kingsguard (back in it)                         | 3     |
-| Balon Swann        | 18 / 123, books | Kingsguard                                      | 2     |
-| Daenerys Targaryen | 24 / 171        | House Targaryen, her khalasar and the Unsullied | 3     |
-| Walder Frey        | 29 / 195        | House Frey, allied with House Lannister         | 3     |
-| Roose Bolton       | 29 / 195        | House Bolton, allied with House Lannister       | 3     |
-| Brynden Tully      | 29 / 195, books | House Tully                                     | 3     |
-| Janos Slynt        | 31 / 213        | Night’s Watch                                   | 4     |
-| Lancel Lannister   | 44 / 262        | Faith Militant                                  | 5     |
-| Varys              | 41 / 233, show  | Supporter of House Targaryen                    | 5     |
-| Jon Snow           | 53 / 344, show  | House Stark                                     | 6     |
-| Jaime Lannister    | 56 / 344, show  | House Lannister                                 | 6     |
-| Varys              | 60 / 344, books | Supporter of House Targaryen                    | 6     |
+| Who                | Entry           | Text                                                         | Stage |
+| ------------------ | --------------- | ------------------------------------------------------------ | ----- |
+| Theon Greyjoy      | 13 / 98         | House Greyjoy                                                | 2     |
+| Osha               | 16 / 124        | House Stark                                                  | 2     |
+| Boros Blount       | 21 / 156, books | Kingsguard (back in it)                                      | 3     |
+| Balon Swann        | 18 / 123, books | Kingsguard                                                   | 2     |
+| Daenerys Targaryen | 24 / 171        | House Targaryen, her khalasar and the Unsullied              | 3     |
+| Walder Frey        | 29 / 195        | House Frey, allied with House Lannister                      | 3     |
+| Roose Bolton       | 29 / 195        | House Bolton, allied with House Lannister                    | 3     |
+| Brynden Tully      | 29 / 195, books | House Tully                                                  | 3     |
+| Janos Slynt        | 31 / 213        | Night’s Watch                                                | 4     |
+| Lancel Lannister   | 44 / 262        | Faith Militant; reword to keep the birth house               | 5     |
+| Catelyn Stark      | 30 / 225, books | Brotherhood Without Banners; reword to keep the birth house  | 5     |
+| Tyrion Lannister   | 48 / 338, show  | Daenerys Targaryen’s service; reword to keep the birth house | 5     |
+| Tyrion Lannister   | 60 / 338, books | Second Sons; reword to keep the birth house                  | 6     |
+| Varys              | 41 / 233, show  | Supporter of House Targaryen                                 | 5     |
+| Jon Snow           | 53 / 344, show  | House Stark                                                  | 6     |
+| Jaime Lannister    | 56 / 344, show  | House Lannister                                              | 6     |
+| Varys              | 60 / 344, books | Supporter of House Targaryen                                 | 6     |
 
 ### Owner checks
 

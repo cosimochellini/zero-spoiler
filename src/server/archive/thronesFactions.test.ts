@@ -172,9 +172,11 @@ const MEMBERS: Record<string, FactionMember[]> = {
 /**
  * The last episode and the last chapter of the last stage tagged: stage 1,
  * season 1 and _A Game of Thrones_. The member pins, the texts checked and
- * the counts run to them. A later stage raises them as it tags its own
- * members, until the last reaches the series' ceilings, episode 73 and
- * chapter 344 (`src/lib/progress/series.ts`).
+ * the counts run to them. The stages land in stage order, each raising the
+ * bound to its own last episode and chapter; a stage built on a parallel
+ * branch merges its predecessor before it raises it. Stage 6 (#2031) sets
+ * `{ episode: 73, chapter: 344 }`, the series' ceilings
+ * (`src/lib/progress/series.ts`).
  */
 const TAGGED = { chapter: 73, episode: 10 }
 
@@ -220,24 +222,48 @@ const NAMED_ONLY = [
   'podrick-payne: House Payne, in House Lannister’s service',
 ]
 
-/**
- * A character's texts told by `TAGGED` whose tags are not the factions they
- * name, as `id: text`.
- */
-function namedOnly(character: Entity): string[] {
-  const texts = archive.dossierOf(character)?.affiliation ?? []
-  const faults: string[] = []
-  for (const text of texts) {
-    const { factions = [], formerFactions = [], value } = text
-    const named = NAMES.filter(({ name }) => value.en.includes(name))
-    const ids = named.map(({ id }) => id).toSorted(byString())
-    const tags = [...factions, ...formerFactions].toSorted(byString())
-    if (isTagged(text) && ids.join(' ') !== tags.join(' ')) {
-      faults.push(`${character.id}: ${value.en}`)
-    }
-  }
+/** The factions a text names, and the ones its entry tags, each sorted. */
+function namedAndTagged({
+  factions = [],
+  formerFactions = [],
+  value,
+}: Affiliation): [named: string[], tagged: string[]] {
+  const named = NAMES.filter(({ name }) => value.en.includes(name))
 
-  return faults
+  return [
+    named.map(({ id }) => id).toSorted(byString()),
+    [...factions, ...formerFactions].toSorted(byString()),
+  ]
+}
+
+/**
+ * A character's texts, at every entry, that carry a tag they do not name, as
+ * `id: text`.
+ */
+function taggedUnnamed(character: Entity): string[] {
+  const texts = archive.dossierOf(character)?.affiliation ?? []
+
+  return texts
+    .filter((text) => {
+      const [named, tagged] = namedAndTagged(text)
+      return tagged.some((id) => !named.includes(id))
+    })
+    .map(({ value }) => `${character.id}: ${value.en}`)
+}
+
+/**
+ * A character's texts told by `TAGGED` that name a faction they do not tag,
+ * as `id: text`.
+ */
+function namedUntagged(character: Entity): string[] {
+  const texts = archive.dossierOf(character)?.affiliation ?? []
+
+  return texts
+    .filter((text) => {
+      const [named, tagged] = namedAndTagged(text)
+      return isTagged(text) && named.some((id) => !tagged.includes(id))
+    })
+    .map(({ value }) => `${character.id}: ${value.en}`)
 }
 
 describe('the factions of Game of Thrones', () => {
@@ -282,11 +308,17 @@ describe('the factions of Game of Thrones', () => {
     )
   })
 
-  // A tag lost, or one the text does not name, shows up here: the tables
-  // above count only who is tagged.
-  it('are tagged on every text that names them, and on no other', () => {
+  // A tag says no more than its text, at every entry, past `TAGGED` too.
+  it('tag no faction a text does not name', () => {
     expect(
-      archive.characters.flatMap((character) => namedOnly(character)),
+      archive.characters.flatMap((character) => taggedUnnamed(character)),
+    ).toStrictEqual([])
+  })
+
+  // A tag lost shows up here: the tables above count only who is tagged.
+  it('are tagged on every text told by `TAGGED` that names them', () => {
+    expect(
+      archive.characters.flatMap((character) => namedUntagged(character)),
     ).toStrictEqual(NAMED_ONLY)
   })
 
