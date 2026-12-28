@@ -586,18 +586,19 @@ The members tagged in stage 3: season 3 and _A Storm of Swords_ through Arya XI
 `src/data/series/game-of-thrones/records/season-3.ts`, plus the rows "Stage 1
 tags" deferred to this stage, in `season-1.ts`. Stage 2 (#2027) defers none from
 `season-2.ts`: no entry there is told first in stage 3. Each tag sits on an
-affiliation entry the file already held, so the tag opens with the entry's own
-episode and chapter, at the scene the record sets gave it (#1635, #1639, #1667
-and the stage 3 record sets). That scene is in the comment above the record or
-the step, and the pages read for it are in `game-of-thrones.json` under the
-character's key. No gate moved and no text was reworded. No character of
-`season-3.ts` was born into a faction its text does not already name, and no
-member with a birth house has an entry in the stage. Ruling 9 added four
-entries, one for each Craster's Keep mutineer, dated at his existing "Mutineer
-at Craster’s Keep" role step (24 / 177) in the medium that tells it: Dirk, Ollo
-Lophand and Clubfoot Karl in the books (Samwell II), and Rast, of `season-1.ts`,
-in the show ("And Now His Watch Is Ended"), whose Rast is not at the keep in the
-books. None of them dies in the mutiny.
+affiliation entry the file already held, except the four mutineer entries ruling
+9 added (below), so the tag opens with the entry's own episode and chapter, at
+the scene the record sets gave it (#1635, #1639, #1667 and the stage 3 record
+sets). That scene is in the comment above the record or the step, and the pages
+read for it are in `game-of-thrones.json` under the character's key. No gate
+moved, and no existing text was reworded. No character of `season-3.ts` was born
+into a faction its text does not already name, and no member with a birth house
+has an entry in the stage. Ruling 9 added four entries, one for each Craster's
+Keep mutineer, dated at his existing "Mutineer at Craster’s Keep" role step (24
+/ 177) in the medium that tells it: Dirk, Ollo Lophand and Clubfoot Karl in the
+books (Samwell II), and Rast, of `season-1.ts`, in the show ("And Now His Watch
+Is Ended"), whose Rast is not at the keep in the books. None of them dies in the
+mutiny.
 
 `src/server/archive/thronesSeason3Factions.test.ts` pins a sample of joins,
 leaves and members met dead, on both sides, in each medium that tells them, with
