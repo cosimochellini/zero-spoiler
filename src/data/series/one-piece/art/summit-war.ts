@@ -595,29 +595,46 @@ const KID_EMPTY: Stroke[] = [
 ]
 
 const BONNEY_PORTRAIT: Stroke[] = [
-  { d: 'M33 79L35 35L97 13L121 25L130 70L113 77L105 59Q69 55 45 82Z' },
-  { d: 'M36 47Q80 25 120 33M43 68Q78 41 125 50' },
-  { d: 'M98 14L105 30M112 59L118 68', role: 'soft' },
   {
-    d: 'M34 79Q18 98 23 127L13 159L34 149L40 171L52 136M128 70Q142 85 134 117L149 151L126 144L121 166L108 136',
+    d: 'M24 74Q16 62 19 49L30 26Q57 7 110 13Q121 16 132 39L134 64L117 59Q96 44 58 63L36 81Z',
+  },
+  { d: 'M20 50Q64 18 116 25L131 41Q79 28 30 69Z' },
+  {
+    d: 'M32 27L39 37M105 15L114 25M109 38L116 57M27 51L33 59M84 18L96 19M33 72L41 66',
+    role: 'soft',
   },
   {
-    d: 'M45 83Q58 95 55 117L44 130Q67 128 65 96M103 64Q88 83 105 106L115 131Q126 95 111 76',
+    d: 'M32 79Q14 91 19 120L8 158L29 147L20 169L48 152M129 62Q149 98 139 121L153 152L126 145L137 165L108 155',
   },
-  { d: 'M55 126Q82 151 105 118M65 136L62 145M95 130L100 145' },
-  { d: 'M35 102L32 134M125 82L126 106', role: 'soft' },
-  { d: `${circle(67, 107, 2)} ${circle(72, 113, 2)}` },
+  {
+    d: 'M49 70C34 93 47 128 21 144Q49 139 54 105L57 92M80 57Q62 75 50 78Q65 80 81 70',
+  },
+  {
+    d: 'M87 52C95 62 96 80 119 87L110 70Q137 92 122 131L113 139Q117 112 102 85',
+  },
+  { d: 'M119 62Q140 83 133 110M30 92L28 117M112 92L118 112', role: 'soft' },
+  { d: 'M54 103Q58 119 76 129Q94 122 105 106' },
+  { d: 'M59 94L68 99' },
+  { d: `${circle(58, 93, 2.4)} ${circle(69, 100, 2.4)}` },
+  { d: 'M73 92L72 101L78 102M80 89L94 81M52 90L61 86', role: 'soft' },
+  { d: 'M60 119L59 134L49 143M94 118L96 128M60 136L70 145M54 141L60 148' },
+  {
+    d: 'M46 133L34 137L39 142L25 151L38 153L30 163L47 158L42 173L55 162M121 135L131 130L128 143L144 147L134 154L147 163L130 162L134 174L117 169',
+  },
 ]
 
 const BONNEY_BITE: Stroke[] = [
   {
-    d: 'M53 164L100 144Q112 147 112 173ZM93 148Q103 154 102 171M86 160h1M96 166h1',
+    d: 'M54 172L100 132Q115 136 119 161L91 167L87 178Q83 184 80 178L79 169Z',
     role: 'accent',
+  },
+  {
+    d: 'M94 138Q106 147 109 163M75 155Q84 152 83 165M90 148A4 4 0 1 0 97 153A4 4 0 1 0 90 148',
   },
 ]
 
 const BONNEY_CHILD: Stroke[] = [
-  ...moved(BONNEY_PORTRAIT, 'translate(20 6) scale(0.74)'),
+  ...moved(BONNEY_PORTRAIT, 'translate(20 3) scale(0.74)'),
   { d: 'M14 79L24 88L12 92M146 79L136 88L148 92' },
 ]
 
@@ -3045,7 +3062,7 @@ export const summitWarRedrawn: Redrawings = {
       chapter: 499,
       value: [
         ...BONNEY_CHILD,
-        ...moved(BONNEY_BITE, 'translate(29 44) scale(0.64)'),
+        ...moved(BONNEY_BITE, 'translate(27 49) scale(0.68)'),
         shadow(80, 188, 47),
       ],
     },
@@ -3055,7 +3072,7 @@ export const summitWarRedrawn: Redrawings = {
       chapter: 1063,
       value: [
         ...BONNEY_CHILD,
-        ...moved(softened(BONNEY_BITE), 'translate(-3 52) scale(0.64)'),
+        ...moved(softened(BONNEY_BITE), 'translate(-3 58) scale(0.56)'),
         ...moved([KUMA_PAW_BUBBLE], 'translate(-20 104)'),
         shadow(80, 188, 47),
       ],
@@ -3066,10 +3083,10 @@ export const summitWarRedrawn: Redrawings = {
       chapter: 1098,
       value: [
         ...BONNEY_CHILD,
-        ...moved(softened(BONNEY_BITE), 'translate(-3 52) scale(0.64)'),
+        ...moved(softened(BONNEY_BITE), 'translate(-3 58) scale(0.56)'),
         ...moved(softened([KUMA_PAW_BUBBLE]), 'translate(-20 104)'),
         {
-          d: 'M17 158Q14 177 43 177Q79 177 72 157Q65 147 54 149M18 158Q24 152 34 151',
+          d: 'M26 148C5 152 13 175 43 175S82 155 66 148M18 163Q44 175 71 161',
           role: 'accent',
         },
         shadow(80, 188, 47),
