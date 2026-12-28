@@ -303,6 +303,17 @@ export const CHAPTER_KEPT = {
  * @type {Record<string, number>}
  */
 export const CHAPTER_LATE = {
+  // #2024: Game of Thrones' factions. The chapter pages list the Night's Watch
+  // and the Kingsguard among their terms, which the check does not read, and
+  // list House Frey and House Bolton later than their synopses name them.
+  // The Watch's rangers argue in the prologue (chapter 1); the other three
+  // open at the gates of Jaime (Eddard I, chapter 5), Walder Frey (Catelyn
+  // IX, chapter 60) and Roose Bolton (Bran VI, chapter 54), whose records
+  // print their names there.
+  'nights-watch': 1,
+  'kingsguard': 5,
+  'house-frey': 60,
+  'house-bolton': 54,
   // #2006: Koby tells Luffy that he wants to join the Marines in chapter 2;
   // the wiki dates the first sight of them, chapter 3.
   'marines': 2,
@@ -348,6 +359,18 @@ export const CHAPTER_LATE = {
  * @type {Record<string, number>}
  */
 export const EPISODE_KEPT = {
+  // #2024: Game of Thrones' factions. Each house page's first citation dates
+  // a later scene. Lysa's letter accuses the Lannisters in episode 1; the
+  // rest open at the gates of the records that print their names: Jaime's
+  // (the Kingsguard) and Theon's (episode 1), Lysa's and Loras's (episode
+  // 5), Walder Frey's (episode 9) and Roose Bolton's (episode 14).
+  'house-lannister': 1,
+  'kingsguard': 1,
+  'house-greyjoy': 1,
+  'house-arryn': 5,
+  'house-tyrell': 5,
+  'house-frey': 9,
+  'house-bolton': 14,
   // #2006: the same scenes as in `CHAPTER_LATE`; the wiki gives episodes 78
   // and 91.
   'alabasta-kingdom': 65,
