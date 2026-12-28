@@ -45,6 +45,14 @@ const JOINS: TagPin[] = [
     chapter: 4,
   },
   { id: 'jaime-lannister', faction: 'kingsguard', episode: 1, chapter: 5 },
+  // Birth houses (owner, 2026-12-28): Jaime's from his gate, Benjen's too.
+  { id: 'jaime-lannister', faction: 'house-lannister', episode: 1, chapter: 5 },
+  { id: 'benjen-stark', faction: 'house-stark', episode: 1, chapter: 6 },
+  // Born Tullies, from House Tully's gate: an entry of its own for each.
+  { id: 'catelyn-stark', faction: 'house-tully', episode: 6, chapter: 8 },
+  { id: 'lysa-arryn', faction: 'house-tully', episode: 6, chapter: 35 },
+  // Born a Targaryen, once he tells Jon so.
+  { id: 'aemon', faction: 'house-targaryen', episode: 9, chapter: 61 },
   // Sworn at the Wall: he leaves House Stark at the same pin.
   { id: 'jon-snow', faction: 'nights-watch', episode: 3, chapter: 20 },
   { id: 'janos-slynt', faction: 'city-watch', episode: 4, chapter: 28 },

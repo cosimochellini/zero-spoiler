@@ -180,12 +180,16 @@ rest B (flat, true and recognisable). Render them with
 The members tagged in stage 1: season 1 and _A Game of Thrones_ (episodes 1–10,
 chapters 1–73). The scope is every character filed in
 `src/data/series/game-of-thrones/records/season-1.ts`. Each tag sits on an
-affiliation entry that file already holds, so the tag opens with the entry's own
-episode and chapter. No text, pin or gate moved, and no entry was added. Each
-pin is the scene its record set gave the entry (#852, #1006, #1007, #1008). That
-scene is in the comment above the record or the step, and the pages read for it
-are in `game-of-thrones.json` under the character's key. No page was read again
-for this stage.
+affiliation entry in that file, so the tag opens with the entry's own episode
+and chapter. No gate moved. Most tags sit on entries the file already held, and
+their pins are the scenes the record sets gave those entries (#852, #1006,
+#1007, #1008). That scene is in the comment above the record or the step, and
+the pages read for it are in `game-of-thrones.json` under the character's key.
+The birth houses of ruling 3 reworded two texts (Jaime, Benjen) and added three
+entries (Catelyn and Lysa at House Tully's gate, Aemon at his reveal), each with
+its scene in the comment above it. For those, the Game of Thrones Wiki's
+"Baelor" was read through its API and A Wiki of Ice and Fire's Chapter 60 (Jon
+VIII, site 61) from the shared cache.
 
 `src/server/archive/thronesFactions.test.ts` pins every member's changes through
 stage 1 (`TAGGED`), the counts at episode 10 and chapter 73, and every text that
@@ -194,7 +198,9 @@ names a faction without its tag (`NAMED_ONLY`).
 leaves and deserters on both sides, in each medium that tells them. It also
 checks that the sweep asks both sides, and scans every count before each pin.
 
-### Tagging rule, proposed
+### Owner rulings (2026-12-28, on #2495)
+
+Stages 2 to 6 follow these rules.
 
 1. **A tag follows its text.** An entry is tagged with each faction its English
    text names by its full name ("House Stark", "Night’s Watch") as the
@@ -205,22 +211,36 @@ checks that the sweep asks both sides, and scans every count before each pin.
    entry's pair and leaves at the next entry without the tag, or at their death.
    An entry whose text says they had already left ("Formerly of the Kingsguard",
    "Deserters of the Night’s Watch") carries `formerFactions` instead.
-3. **Born and sworn members count.** Members of the Night's Watch, the
-   Kingsguard and the City Watch are tagged with the body their text names.
-4. **A wife takes the house the story calls her by.** Catelyn Stark is House
-   Stark and Lysa Arryn House Arryn. Cersei Lannister keeps House Lannister.
-5. **A household follows Hunter x Hunter's Zoldyck ruling** (owner, 2026-12-24,
+3. **Birth houses.** A character also carries the house they were born into,
+   when it is one of the eighteen factions, and their text names it:
+   "Kingsguard, born into House Lannister". The birth house is only what the
+   reader knows at that entry, in that medium. A parentage the story reveals
+   later is never tagged: Jon Snow is House Stark alone. No text names a house
+   before that faction's gate in its medium. Where the character opens earlier,
+   the birth house gets an entry of its own at the faction's gate or at the
+   first point the story tells it, whichever is later (Catelyn and Lysa at House
+   Tully's gate, Aemon at his reveal). A birth house told only past the stage
+   waits, as any other tag does.
+4. **Sworn members count, recruits from their arrival.** Members of the Night's
+   Watch, the Kingsguard and the City Watch are tagged with the body their text
+   names. A Night's Watch recruit is a member from his arrival at Castle Black
+   (3 / 20), not from the vows (7 / 49).
+5. **A wife takes the house the story calls her by**, beside her birth house.
+   Catelyn Stark is House Stark, and House Tully by birth. Lysa Arryn is House
+   Arryn, and House Tully by birth. Cersei Lannister keeps House Lannister.
+6. **A household follows Hunter x Hunter's Zoldyck ruling** (owner, 2026-12-24,
    `hunter-x-hunter-factions.md`). There the butlers are members, and the
    gatekeeper, the groundskeeper and the guard dog are not. Here a retainer
    whose text says "House Stark" or "House Arryn" is a member. A teacher or a
-   squire "in" a house's service is not, just as Zeno's job for the Ten Dons is
-   no membership. The direwolves are not members, as the Zoldycks' guard dog is
-   not.
-6. **Bannermen and wards keep their own house.** The liege a text names after
+   squire "in" a house's service is not (Syrio, Podrick), just as Zeno's job for
+   the Ten Dons is no membership. The direwolves are not members, as the
+   Zoldycks' guard dog is not. Bronn, a sellsword in Tyrion's pay whose text
+   says "House Lannister", is a member, like the Nostrades' hired bodyguards.
+7. **Bannermen and wards keep their own house.** The liege a text names after
    "sworn to" or "ward of" is not tagged. Roose Bolton is House Bolton alone,
    and Theon House Greyjoy alone. The Umbers, Karstarks, Glovers and Mormonts
    have no faction (see "Left out").
-7. **The stage bound.** An entry told in stage 1 in either medium, by its
+8. **The stage bound.** An entry told in stage 1 in either medium, by its
    `source`, is tagged whole, and the other medium's number is the entry's own.
    Edmure's entry, 23 / 72, is tagged because chapter 72 is in stage 1, and the
    show tells it at episode 23. An entry told past stage 1 in both media waits
@@ -233,97 +253,102 @@ checks that the sweep asks both sides, and scans every count before each pin.
 dash means none in that medium by the end of the stage. "Gate" means the entry
 is the record's first, at the gate scene the record's comment cites.
 
-| Faction         | Member             | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter | Evidence                                                                          |
-| --------------- | ------------------ | -------------: | --------------: | -------------: | --------------: | --------------------------------------------------------------------------------- |
-| Night's Watch   | Will               |              1 |               1 |              1 |               1 | Gate: the prologue's patrol; dead in the scene that opens him                     |
-| Night's Watch   | Gared              |              1 |               1 |              1 |               2 | Gate: the same patrol; the books behead him as a deserter in Bran I               |
-| Night's Watch   | Waymar Royce       |              1 |               1 |              1 |               1 | Gate: the same patrol                                                             |
-| Night's Watch   | Benjen Stark       |              1 |               — |              6 |               — | Gate: a ranger at the Winterfell feast                                            |
-| Night's Watch   | Yoren              |              3 |               — |             14 |               — | Gate: recruiting for the Wall                                                     |
-| Night's Watch   | Jeor Mormont       |              3 |               — |             20 |               — | Gate: Lord Commander at Castle Black                                              |
-| Night's Watch   | Alliser Thorne     |              3 |               — |             20 |               — | Gate: master-at-arms in the yard                                                  |
-| Night's Watch   | Grenn              |              3 |               — |             20 |               — | Gate: a recruit in the yard (owner check)                                         |
-| Night's Watch   | Pypar              |              3 |               — |             20 |               — | Gate: a recruit in the yard (owner check)                                         |
-| Night's Watch   | Jon Snow           |              3 |               — |             20 |               — | Arrives at Castle Black as a recruit (owner check); leaves House Stark here       |
-| Night's Watch   | Aemon              |              3 |               — |             22 |               — | Gate: the Watch's maester                                                         |
-| Night's Watch   | Rast               |              3 |               — |             27 |               — | Gate: a recruit in the yard (owner check)                                         |
-| Night's Watch   | Samwell Tarly      |              4 |               — |             27 |               — | Gate: arrives as a recruit (owner check)                                          |
-| Night's Watch   | Dareon             |              7 |               — |             20 |               — | Gate: the books' recruit (owner check), sworn at his show gate                    |
-| Night's Watch   | Halder             |              7 |               — |             20 |               — | Gate: the same                                                                    |
-| Night's Watch   | Jaremy Rykker      |              7 |               — |             22 |              61 | Gate: an officer at Castle Black; only the books kill him in the stage            |
-| Night's Watch   | Othell Yarwyck     |              7 |               — |             49 |               — | Gate: First Builder at the swearing                                               |
-| Night's Watch   | Othor              |              8 |               8 |             53 |              53 | Gate: his body is found beyond the Wall                                           |
-| Night's Watch   | Jafer Flowers      |              8 |               8 |             53 |              53 | Gate: the same                                                                    |
-| Night's Watch   | Donal Noye         |              — |               — |             20 |               — | Gate, books only: the armorer                                                     |
-| Night's Watch   | Todder             |              — |               — |             20 |               — | Gate: the books' recruit (owner check); the show's opens at 30                    |
-| Night's Watch   | Bowen Marsh        |              — |               — |             22 |               — | Gate: at the Lord Commander's table; the show's opens at 41                       |
-| Night's Watch   | Chett              |              — |               — |             42 |               — | Gate, books only: Aemon's steward                                                 |
-| Night's Watch   | Stiv               |      6, former |               — |     38, former |               — | Gate: a deserter who waylays Bran (`formerFactions`)                              |
-| Night's Watch   | Wallen             |      6, former |               — |     38, former |               — | Gate: the same                                                                    |
-| House Stark     | Eddard Stark       |              1 |               9 |              2 |              66 | Gate: the beheading; dies at 9 / 66                                               |
-| House Stark     | Catelyn Stark      |              1 |               — |              3 |               — | Gate: Lady of Winterfell, by marriage                                             |
-| House Stark     | Robb Stark         |              1 |               — |              2 |               — | Gate                                                                              |
-| House Stark     | Sansa Stark        |              1 |               — |              5 |               — | Gate                                                                              |
-| House Stark     | Arya Stark         |              1 |               — |              5 |               — | Gate                                                                              |
-| House Stark     | Bran Stark         |              1 |               — |              2 |               — | Gate                                                                              |
-| House Stark     | Rickon Stark       |              1 |               — |              5 |               — | Gate                                                                              |
-| House Stark     | Jon Snow           |              1 |               3 |              2 |              20 | Gate: Eddard's bastard son; leaves for the Watch                                  |
-| House Stark     | Jory Cassel        |              1 |               5 |              2 |              36 | Gate: captain of Eddard's guard; dies at 5 / 36                                   |
-| House Stark     | Luwin              |              1 |               — |              7 |               — | Gate: Winterfell's maester                                                        |
-| House Stark     | Rodrik Cassel      |              1 |               — |              8 |               — | Gate: master-at-arms                                                              |
-| House Stark     | Mordane            |              1 |              10 |              8 |              68 | Gate: the girls' septa; dies at 10 / 68                                           |
-| House Stark     | Mikken             |              2 |               — |             54 |               — | Gate: Winterfell's smith                                                          |
-| House Stark     | Old Nan            |              3 |               — |             15 |               — | Gate: Bran's nurse                                                                |
-| House Stark     | Hodor              |              4 |               — |             25 |               — | Gate: carries Bran                                                                |
-| House Stark     | Tomard             |              7 |               — |             23 |              50 | Gate: one of Eddard's guards; only the books kill him in the stage                |
-| House Stark     | Vayon Poole        |              8 |               8 |             17 |              52 | Gate: Eddard's steward; dies in the purge                                         |
-| House Stark     | Harwin             |              — |               — |              2 |               — | Gate, books only: in Eddard's party                                               |
-| House Stark     | Hullen             |              — |               — |              2 |              51 | Gate, books only: master of horse; dies in the purge                              |
-| House Stark     | Jeyne Poole        |              — |               — |              8 |               — | Gate, books only: at Mordane's lesson                                             |
-| House Stark     | Alyn               |              — |               — |             13 |               — | Gate, books only: one of Eddard's guards                                          |
-| House Stark     | Hallis Mollen      |              — |               — |             15 |               — | Gate, books only: captain of the guard                                            |
-| House Baratheon | Robert Baratheon   |              1 |               7 |              5 |              50 | Gate: the king; dies at 7 / 50                                                    |
-| House Baratheon | Joffrey Baratheon  |              1 |               — |              5 |               — | Gate                                                                              |
-| House Baratheon | Myrcella Baratheon |              1 |               — |              6 |               — | Gate                                                                              |
-| House Baratheon | Tommen Baratheon   |              1 |               — |              6 |               — | Gate                                                                              |
-| House Baratheon | Renly Baratheon    |              3 |               — |             16 |               — | Gate: the king's youngest brother                                                 |
-| House Greyjoy   | Theon Greyjoy      |              1 |               — |              2 |               — | Gate: "House Greyjoy, ward of House Stark"                                        |
-| House Lannister | Cersei Lannister   |              1 |               — |              5 |               — | Gate: the queen keeps her house                                                   |
-| House Lannister | Tyrion Lannister   |              1 |               — |              5 |               — | Gate                                                                              |
-| House Lannister | Lancel Lannister   |              3 |               — |             31 |               — | Gate: Robert's squire                                                             |
-| House Lannister | Sandor Clegane     |              4 |               8 |              5 |              58 | Gate: Joffrey's sworn shield; leaves for the Kingsguard                           |
-| House Lannister | Bronn              |              6 |               — |             41 |               — | Tyrion's sellsword after the trial by combat ("No house" before)                  |
-| House Lannister | Tywin Lannister    |              7 |               — |             57 |               — | Gate                                                                              |
-| House Lannister | Kevan Lannister    |              8 |               — |             57 |               — | Gate                                                                              |
-| House Targaryen | Daenerys Targaryen |              1 |               — |              4 |               — | Gate; her entries at 2 / 12 and 10 / 73 keep the tag                              |
-| House Targaryen | Viserys Targaryen  |              1 |               6 |              4 |              47 | Gate; dies at 6 / 47                                                              |
-| Kingsguard      | Jaime Lannister    |              1 |               — |              5 |               — | Gate (owner check: House Lannister)                                               |
-| Kingsguard      | Barristan Selmy    |              3 |               8 |             16 |              58 | Gate: Lord Commander; dismissed at 8 / 58 (`formerFactions`)                      |
-| Kingsguard      | Meryn Trant        |              8 |               — |             30 |               — | Gate                                                                              |
-| Kingsguard      | Sandor Clegane     |              8 |               — |             58 |               — | Takes Barristan's place: his role step at 8 / 58                                  |
-| Kingsguard      | Boros Blount       |              — |               — |             34 |               — | Gate: at the small council in his white cloak; the show's opens at 19             |
-| Kingsguard      | Mandon Moore       |              — |               — |             52 |               — | Gate: at the council chamber doors; the show's opens at 19                        |
-| Kingsguard      | Arys Oakheart      |              — |               — |             58 |               — | Gate, books only: in the throne room at Barristan's dismissal                     |
-| House Tyrell    | Loras Tyrell       |              5 |               — |             30 |               — | Gate: the Hand's tourney                                                          |
-| House Arryn     | Lysa Arryn         |              5 |               — |             35 |               — | Gate: Lady of the Eyrie, by marriage                                              |
-| House Arryn     | Robin Arryn        |              5 |               — |             35 |               — | Gate                                                                              |
-| House Arryn     | Vardis Egen        |              6 |               6 |             35 |              41 | Gate: Lysa's champion; dies in the trial by combat                                |
-| House Arryn     | Mord               |              6 |               — |             39 |               — | Gate: gaoler of the sky cells                                                     |
-| House Tully     | Brynden Tully      |              — |               — |             35 |               — | Gate: at the Bloody Gate; the show's opens at 23. His 23 / 56 entry keeps the tag |
-| House Tully     | Edmure Tully       |              — |               — |             72 |               — | Gate: Robb's council at Riverrun; the show's opens at 23                          |
-| House Tully     | Hoster Tully       |              — |               — |             72 |               — | Gate: on his sickbed at Riverrun; the show's opens at 23                          |
-| House Frey      | Walder Frey        |              9 |               — |             60 |               — | Gate: bargains with Catelyn at the Twins                                          |
-| House Frey      | Stevron Frey       |              9 |               — |             60 |               — | Gate: Walder's heir                                                               |
-| House Bolton    | Roose Bolton       |              — |               — |             54 |               — | Gate: among Robb's bannermen; the show's opens at 14                              |
-| City Watch      | Janos Slynt        |              4 |               — |             28 |               — | Gate: reports to the small council                                                |
+| Faction         | Member             | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter | Evidence                                                                              |
+| --------------- | ------------------ | -------------: | --------------: | -------------: | --------------: | ------------------------------------------------------------------------------------- |
+| Night's Watch   | Will               |              1 |               1 |              1 |               1 | Gate: the prologue's patrol; dead in the scene that opens him                         |
+| Night's Watch   | Gared              |              1 |               1 |              1 |               2 | Gate: the same patrol; the books behead him as a deserter in Bran I                   |
+| Night's Watch   | Waymar Royce       |              1 |               1 |              1 |               1 | Gate: the same patrol                                                                 |
+| Night's Watch   | Benjen Stark       |              1 |               — |              6 |               — | Gate: a ranger at the Winterfell feast                                                |
+| Night's Watch   | Yoren              |              3 |               — |             14 |               — | Gate: recruiting for the Wall                                                         |
+| Night's Watch   | Jeor Mormont       |              3 |               — |             20 |               — | Gate: Lord Commander at Castle Black                                                  |
+| Night's Watch   | Alliser Thorne     |              3 |               — |             20 |               — | Gate: master-at-arms in the yard                                                      |
+| Night's Watch   | Grenn              |              3 |               — |             20 |               — | Gate: a recruit in the yard (owner check)                                             |
+| Night's Watch   | Pypar              |              3 |               — |             20 |               — | Gate: a recruit in the yard (owner check)                                             |
+| Night's Watch   | Jon Snow           |              3 |               — |             20 |               — | Arrives at Castle Black as a recruit (owner check); leaves House Stark here           |
+| Night's Watch   | Aemon              |              3 |               — |             22 |               — | Gate: the Watch's maester                                                             |
+| Night's Watch   | Rast               |              3 |               — |             27 |               — | Gate: a recruit in the yard (owner check)                                             |
+| Night's Watch   | Samwell Tarly      |              4 |               — |             27 |               — | Gate: arrives as a recruit (owner check)                                              |
+| Night's Watch   | Dareon             |              7 |               — |             20 |               — | Gate: the books' recruit (owner check), sworn at his show gate                        |
+| Night's Watch   | Halder             |              7 |               — |             20 |               — | Gate: the same                                                                        |
+| Night's Watch   | Jaremy Rykker      |              7 |               — |             22 |              61 | Gate: an officer at Castle Black; only the books kill him in the stage                |
+| Night's Watch   | Othell Yarwyck     |              7 |               — |             49 |               — | Gate: First Builder at the swearing                                                   |
+| Night's Watch   | Othor              |              8 |               8 |             53 |              53 | Gate: his body is found beyond the Wall                                               |
+| Night's Watch   | Jafer Flowers      |              8 |               8 |             53 |              53 | Gate: the same                                                                        |
+| Night's Watch   | Donal Noye         |              — |               — |             20 |               — | Gate, books only: the armorer                                                         |
+| Night's Watch   | Todder             |              — |               — |             20 |               — | Gate: the books' recruit (owner check); the show's opens at 30                        |
+| Night's Watch   | Bowen Marsh        |              — |               — |             22 |               — | Gate: at the Lord Commander's table; the show's opens at 41                           |
+| Night's Watch   | Chett              |              — |               — |             42 |               — | Gate, books only: Aemon's steward                                                     |
+| Night's Watch   | Stiv               |      6, former |               — |     38, former |               — | Gate: a deserter who waylays Bran (`formerFactions`)                                  |
+| Night's Watch   | Wallen             |      6, former |               — |     38, former |               — | Gate: the same                                                                        |
+| House Stark     | Eddard Stark       |              1 |               9 |              2 |              66 | Gate: the beheading; dies at 9 / 66                                                   |
+| House Stark     | Catelyn Stark      |              1 |               — |              3 |               — | Gate: Lady of Winterfell, by marriage                                                 |
+| House Stark     | Robb Stark         |              1 |               — |              2 |               — | Gate                                                                                  |
+| House Stark     | Sansa Stark        |              1 |               — |              5 |               — | Gate                                                                                  |
+| House Stark     | Arya Stark         |              1 |               — |              5 |               — | Gate                                                                                  |
+| House Stark     | Bran Stark         |              1 |               — |              2 |               — | Gate                                                                                  |
+| House Stark     | Rickon Stark       |              1 |               — |              5 |               — | Gate                                                                                  |
+| House Stark     | Jon Snow           |              1 |               3 |              2 |              20 | Gate: Eddard's bastard son; leaves for the Watch                                      |
+| House Stark     | Benjen Stark       |              1 |               — |              6 |               — | Gate: "Night’s Watch, born into House Stark", Eddard's brother                        |
+| House Stark     | Jory Cassel        |              1 |               5 |              2 |              36 | Gate: captain of Eddard's guard; dies at 5 / 36                                       |
+| House Stark     | Luwin              |              1 |               — |              7 |               — | Gate: Winterfell's maester                                                            |
+| House Stark     | Rodrik Cassel      |              1 |               — |              8 |               — | Gate: master-at-arms                                                                  |
+| House Stark     | Mordane            |              1 |              10 |              8 |              68 | Gate: the girls' septa; dies at 10 / 68                                               |
+| House Stark     | Mikken             |              2 |               — |             54 |               — | Gate: Winterfell's smith                                                              |
+| House Stark     | Old Nan            |              3 |               — |             15 |               — | Gate: Bran's nurse                                                                    |
+| House Stark     | Hodor              |              4 |               — |             25 |               — | Gate: carries Bran                                                                    |
+| House Stark     | Tomard             |              7 |               — |             23 |              50 | Gate: one of Eddard's guards; only the books kill him in the stage                    |
+| House Stark     | Vayon Poole        |              8 |               8 |             17 |              52 | Gate: Eddard's steward; dies in the purge                                             |
+| House Stark     | Harwin             |              — |               — |              2 |               — | Gate, books only: in Eddard's party                                                   |
+| House Stark     | Hullen             |              — |               — |              2 |              51 | Gate, books only: master of horse; dies in the purge                                  |
+| House Stark     | Jeyne Poole        |              — |               — |              8 |               — | Gate, books only: at Mordane's lesson                                                 |
+| House Stark     | Alyn               |              — |               — |             13 |               — | Gate, books only: one of Eddard's guards                                              |
+| House Stark     | Hallis Mollen      |              — |               — |             15 |               — | Gate, books only: captain of the guard                                                |
+| House Baratheon | Robert Baratheon   |              1 |               7 |              5 |              50 | Gate: the king; dies at 7 / 50                                                        |
+| House Baratheon | Joffrey Baratheon  |              1 |               — |              5 |               — | Gate                                                                                  |
+| House Baratheon | Myrcella Baratheon |              1 |               — |              6 |               — | Gate                                                                                  |
+| House Baratheon | Tommen Baratheon   |              1 |               — |              6 |               — | Gate                                                                                  |
+| House Baratheon | Renly Baratheon    |              3 |               — |             16 |               — | Gate: the king's youngest brother                                                     |
+| House Greyjoy   | Theon Greyjoy      |              1 |               — |              2 |               — | Gate: "House Greyjoy, ward of House Stark"                                            |
+| House Lannister | Cersei Lannister   |              1 |               — |              5 |               — | Gate: the queen keeps her house                                                       |
+| House Lannister | Tyrion Lannister   |              1 |               — |              5 |               — | Gate                                                                                  |
+| House Lannister | Jaime Lannister    |              1 |               — |              5 |               — | Gate: born into the house, the queen's brother                                        |
+| House Lannister | Lancel Lannister   |              3 |               — |             31 |               — | Gate: Robert's squire                                                                 |
+| House Lannister | Sandor Clegane     |              4 |               8 |              5 |              58 | Gate: Joffrey's sworn shield; leaves for the Kingsguard                               |
+| House Lannister | Bronn              |              6 |               — |             41 |               — | Tyrion's sellsword after the trial by combat ("No house" before)                      |
+| House Lannister | Tywin Lannister    |              7 |               — |             57 |               — | Gate                                                                                  |
+| House Lannister | Kevan Lannister    |              8 |               — |             57 |               — | Gate                                                                                  |
+| House Targaryen | Daenerys Targaryen |              1 |               — |              4 |               — | Gate; her entries at 2 / 12 and 10 / 73 keep the tag                                  |
+| House Targaryen | Viserys Targaryen  |              1 |               6 |              4 |              47 | Gate; dies at 6 / 47                                                                  |
+| House Targaryen | Aemon              |              9 |               — |             61 |               — | New entry: he tells Jon he is Aemon Targaryen, in "Baelor" and Jon VIII               |
+| Kingsguard      | Jaime Lannister    |              1 |               — |              5 |               — | Gate: "Kingsguard, born into House Lannister"                                         |
+| Kingsguard      | Barristan Selmy    |              3 |               8 |             16 |              58 | Gate: Lord Commander; dismissed at 8 / 58 (`formerFactions`)                          |
+| Kingsguard      | Meryn Trant        |              8 |               — |             30 |               — | Gate                                                                                  |
+| Kingsguard      | Sandor Clegane     |              8 |               — |             58 |               — | Takes Barristan's place: his role step at 8 / 58                                      |
+| Kingsguard      | Boros Blount       |              — |               — |             34 |               — | Gate: at the small council in his white cloak; the show's opens at 19                 |
+| Kingsguard      | Mandon Moore       |              — |               — |             52 |               — | Gate: at the council chamber doors; the show's opens at 19                            |
+| Kingsguard      | Arys Oakheart      |              — |               — |             58 |               — | Gate, books only: in the throne room at Barristan's dismissal                         |
+| House Tyrell    | Loras Tyrell       |              5 |               — |             30 |               — | Gate: the Hand's tourney                                                              |
+| House Arryn     | Lysa Arryn         |              5 |               — |             35 |               — | Gate: Lady of the Eyrie, by marriage                                                  |
+| House Arryn     | Robin Arryn        |              5 |               — |             35 |               — | Gate                                                                                  |
+| House Arryn     | Vardis Egen        |              6 |               6 |             35 |              41 | Gate: Lysa's champion; dies in the trial by combat                                    |
+| House Arryn     | Mord               |              6 |               — |             39 |               — | Gate: gaoler of the sky cells                                                         |
+| House Tully     | Catelyn Stark      |              6 |               — |              8 |               — | New entry at House Tully's gate, which opens as her family before her marriage        |
+| House Tully     | Lysa Arryn         |              6 |               — |             35 |               — | New entry: Catelyn's sister, from House Tully's show gate; the books' at her own gate |
+| House Tully     | Brynden Tully      |              — |               — |             35 |               — | Gate: at the Bloody Gate; the show's opens at 23. His 23 / 56 entry keeps the tag     |
+| House Tully     | Edmure Tully       |              — |               — |             72 |               — | Gate: Robb's council at Riverrun; the show's opens at 23                              |
+| House Tully     | Hoster Tully       |              — |               — |             72 |               — | Gate: on his sickbed at Riverrun; the show's opens at 23                              |
+| House Frey      | Walder Frey        |              9 |               — |             60 |               — | Gate: bargains with Catelyn at the Twins                                              |
+| House Frey      | Stevron Frey       |              9 |               — |             60 |               — | Gate: Walder's heir                                                                   |
+| House Bolton    | Roose Bolton       |              — |               — |             54 |               — | Gate: among Robb's bannermen; the show's opens at 14                                  |
+| City Watch      | Janos Slynt        |              4 |               — |             28 |               — | Gate: reports to the small council                                                    |
 
 At episode 10 the factions hold, current / former / covered: Night's Watch
-14/7/2, House Stark 12/5/0, House Baratheon 4/1/0, House Lannister 6/1/0, House
-Targaryen 1/1/0, Kingsguard 3/1/2, House Arryn 3/1/0, House Greyjoy, House
-Tyrell and the City Watch 1/0/0 each, House Tully 0/0/3, House Frey 2/0/0. At
-chapter 73: Night's Watch 17/8/0, House Stark 15/7/0, House Baratheon 4/1/0,
-House Lannister 6/1/0, House Targaryen 1/1/0, Kingsguard 6/1/0, House Arryn
-3/1/0, House Tully 3/0/0, House Frey 2/0/0, and House Greyjoy, House Tyrell,
+14/7/2, House Stark 13/5/0, House Baratheon 4/1/0, House Lannister 7/1/0, House
+Targaryen 2/1/0, Kingsguard 3/1/2, House Arryn 3/1/0, House Greyjoy, House
+Tyrell and the City Watch 1/0/0 each, House Tully 2/0/3, House Frey 2/0/0. At
+chapter 73: Night's Watch 17/8/0, House Stark 16/7/0, House Baratheon 4/1/0,
+House Lannister 7/1/0, House Targaryen 2/1/0, Kingsguard 6/1/0, House Arryn
+3/1/0, House Tully 5/0/0, House Frey 2/0/0, and House Greyjoy, House Tyrell,
 House Bolton and the City Watch 1/0/0 each. The covered are members whose
 records open later in that medium, tagged from their first entry.
 
@@ -381,22 +406,14 @@ test pins it. An entry past the stage that names no faction ("No allegiance",
 
 ### Owner checks
 
-- **Recruits.** Jon, Grenn, Pypar, Rast and Samwell are tagged from their
-  arrival at Castle Black (3 / 20, 3 / 27, 4 / 27), where their affiliation
-  already reads "Night’s Watch". Dareon, Halder and Todder are tagged the same
-  way at chapter 20. Their role says "Recruit" until the vows at 7 / 49. If only
-  sworn brothers count, each needs a new entry at 7 / 49, and the earlier text
-  becomes "Night’s Watch recruits", as Gendry's reads. Jon would then stay in
-  House Stark until 7 / 49.
-- **Jaime Lannister** is tagged with the Kingsguard alone, as his text reads. He
-  is born a Lannister. To make him a member of House Lannister too, his text
-  would need to name the house, "Kingsguard, House Lannister" for example.
-- **Catelyn and Lysa** are tagged with their houses by marriage. Neither is
-  tagged with House Tully, the house she was born to, because neither text names
-  it.
-- **The direwolves** are left out, by the Zoldycks' guard-dog ruling.
-- **Bronn** is tagged House Lannister, as his text says. He is a sellsword in
-  Tyrion's pay, like the Nostrades' hired bodyguards, who are members.
-- **The households.** Winterfell's maester, septa, guards, steward, smith and
-  nurse, and Lysa's champion and gaoler, are tagged by the butler ruling. Syrio
-  and Podrick are not, because their text says "in … service".
+- **Lysa's House Tully in the show, episode 6.** The show names the house at
+  episode 6 as Catelyn's family, and Lysa is Catelyn's sister from the first
+  episode on. No synopsis of episode 6 calls Lysa a Tully in so many words, so
+  the pin rests on that inference. It also inherits House Tully's own owner
+  check: the show may name the house sooner, at episode 5.
+- **Catelyn's House Tully, 6 / 8,** rests on House Tully's gate and its owner
+  check, above.
+- **Bastards get no birth house.** Jon Snow is House Stark, as his text says,
+  and nothing more. Mya Stone and Gendry, Robert's bastards, are not House
+  Baratheon: a bastard is not born into his father's house. The owner may rule
+  otherwise for a bastard the story acknowledges.

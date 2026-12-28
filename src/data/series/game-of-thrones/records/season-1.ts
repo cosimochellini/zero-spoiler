@@ -3286,6 +3286,18 @@ export const season1: ThronesSaga = {
           factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
+        // Her birth house (owner, 2026-12-28, #2495), from House Tully's own
+        // gate: "A Golden Crown" (episode 6) and Arya I (chapter 8), where the
+        // faction opens as her family before her marriage.
+        {
+          episode: 6,
+          chapter: 8,
+          factions: ['house-stark', 'house-tully'],
+          value: {
+            it: 'Casa Stark, nata in Casa Tully',
+            en: 'House Stark, born into House Tully',
+          },
+        },
         // Stage 5 (#1849), the books' alone: with the Brotherhood from the
         // epilogue (chapter 225), as her role.
         {
@@ -4058,8 +4070,11 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 6,
-          factions: ['nights-watch'],
-          value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
+          factions: ['nights-watch', 'house-stark'],
+          value: {
+            it: 'Guardiani della notte, nato in Casa Stark',
+            en: 'Night’s Watch, born into House Stark',
+          },
         },
       ],
     },
@@ -4767,6 +4782,19 @@ export const season1: ThronesSaga = {
           factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
+        // His birth house (owner, 2026-12-28, #2495), once he tells Jon who
+        // he is: "Baelor" (episode 9) and Jon VIII (chapter 61), where he
+        // reveals he is Aemon Targaryen, son of King Maekar (Game of Thrones
+        // Wiki, "Baelor"; A Wiki of Ice and Fire, Chapter 60).
+        {
+          episode: 9,
+          chapter: 61,
+          factions: ['nights-watch', 'house-targaryen'],
+          value: {
+            it: 'Guardiani della notte, nato in Casa Targaryen',
+            en: 'Night’s Watch, born into House Targaryen',
+          },
+        },
       ],
     },
     'samwell-tarly': {
@@ -5119,8 +5147,11 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 5,
-          factions: ['kingsguard'],
-          value: { it: 'Guardia reale', en: 'Kingsguard' },
+          factions: ['kingsguard', 'house-lannister'],
+          value: {
+            it: 'Guardia reale, nato in Casa Lannister',
+            en: 'Kingsguard, born into House Lannister',
+          },
         },
         // Stage 6 (#1983), the show's alone: out of the Kingsguard, he
         // serves his house and his king away from the capital, "Blood of My
@@ -5835,6 +5866,18 @@ export const season1: ThronesSaga = {
           chapter: 35,
           factions: ['house-arryn'],
           value: { it: 'Casa Arryn', en: 'House Arryn' },
+        },
+        // Her birth house (owner, 2026-12-28, #2495). Catelyn's sister, so a
+        // Tully, from House Tully's show gate, "A Golden Crown" (episode 6).
+        // The books can name it at her own gate, Catelyn VI (chapter 35).
+        {
+          episode: 6,
+          chapter: 35,
+          factions: ['house-arryn', 'house-tully'],
+          value: {
+            it: 'Casa Arryn, nata in Casa Tully',
+            en: 'House Arryn, born into House Tully',
+          },
         },
       ],
       log: {
