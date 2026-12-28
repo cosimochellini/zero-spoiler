@@ -3191,11 +3191,13 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 2,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
         {
           episode: 3,
           chapter: 21,
+          factions: ['house-stark'],
           value: {
             it: 'Casa Stark, Concilio ristretto',
             en: 'House Stark, small council',
@@ -3281,6 +3283,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 3,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
         // Stage 5 (#1849), the books' alone: with the Brotherhood from the
@@ -3323,6 +3326,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 2,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -3498,6 +3502,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 5,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -3665,6 +3670,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 5,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -3804,6 +3810,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 2,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -3837,6 +3844,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 5,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -3987,11 +3995,13 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 2,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
         {
           episode: 3,
           chapter: 20,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
         // Stage 6 (#1947), the show's alone: he leaves the Watch in
@@ -4048,6 +4058,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 6,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -4373,6 +4384,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 2,
+          factions: ['house-greyjoy'],
           value: {
             it: 'Casa Greyjoy, pupillo di Casa Stark',
             en: 'House Greyjoy, ward of House Stark',
@@ -4404,6 +4416,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 7,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -4442,6 +4455,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 8,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -4459,6 +4473,7 @@ export const season1: ThronesSaga = {
         {
           episode: 3,
           chapter: 15,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -4538,6 +4553,7 @@ export const season1: ThronesSaga = {
         {
           episode: 4,
           chapter: 25,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -4647,6 +4663,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 8,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -4670,6 +4687,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 2,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -4702,6 +4720,7 @@ export const season1: ThronesSaga = {
         {
           episode: 3,
           chapter: 20,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -4745,6 +4764,7 @@ export const season1: ThronesSaga = {
         {
           episode: 3,
           chapter: 22,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -4856,6 +4876,7 @@ export const season1: ThronesSaga = {
         {
           episode: 4,
           chapter: 27,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -4961,6 +4982,7 @@ export const season1: ThronesSaga = {
         {
           episode: 3,
           chapter: 20,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -4988,6 +5010,7 @@ export const season1: ThronesSaga = {
         {
           episode: 3,
           chapter: 14,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -4999,6 +5022,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 5,
+          factions: ['house-lannister'],
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
       ],
@@ -5095,6 +5119,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 5,
+          factions: ['kingsguard'],
           value: { it: 'Guardia reale', en: 'Kingsguard' },
         },
         // Stage 6 (#1983), the show's alone: out of the Kingsguard, he
@@ -5257,6 +5282,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 5,
+          factions: ['house-lannister'],
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
         // #1848, the show's alone: in Daenerys's service from "Hardhome"
@@ -5537,6 +5563,7 @@ export const season1: ThronesSaga = {
         {
           episode: 7,
           chapter: 57,
+          factions: ['house-lannister'],
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
       ],
@@ -5585,6 +5612,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 5,
+          factions: ['house-baratheon'],
           value: { it: 'Casa Baratheon', en: 'House Baratheon' },
         },
       ],
@@ -5616,6 +5644,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 6,
+          factions: ['house-baratheon'],
           value: { it: 'Casa Baratheon', en: 'House Baratheon' },
         },
       ],
@@ -5691,6 +5720,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 6,
+          factions: ['house-baratheon'],
           value: { it: 'Casa Baratheon', en: 'House Baratheon' },
         },
       ],
@@ -5736,6 +5766,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 5,
+          factions: ['house-baratheon'],
           value: { it: 'Casa Baratheon', en: 'House Baratheon' },
         },
       ],
@@ -5756,6 +5787,7 @@ export const season1: ThronesSaga = {
         {
           episode: 3,
           chapter: 16,
+          factions: ['house-baratheon'],
           value: { it: 'Casa Baratheon', en: 'House Baratheon' },
         },
       ],
@@ -5801,6 +5833,7 @@ export const season1: ThronesSaga = {
         {
           episode: 5,
           chapter: 35,
+          factions: ['house-arryn'],
           value: { it: 'Casa Arryn', en: 'House Arryn' },
         },
       ],
@@ -5838,6 +5871,7 @@ export const season1: ThronesSaga = {
         {
           episode: 5,
           chapter: 35,
+          factions: ['house-arryn'],
           value: { it: 'Casa Arryn', en: 'House Arryn' },
         },
       ],
@@ -5880,6 +5914,7 @@ export const season1: ThronesSaga = {
         {
           episode: 6,
           chapter: 41,
+          factions: ['house-lannister'],
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
         // The books' alone (#1990), at the pin of his lordship below.
@@ -6108,6 +6143,7 @@ export const season1: ThronesSaga = {
         {
           episode: 9,
           chapter: 60,
+          factions: ['house-frey'],
           value: { it: 'Casa Frey', en: 'House Frey' },
         },
         // He betrays Robb Stark at the wedding he hosts, and Roose Bolton
@@ -6340,11 +6376,13 @@ export const season1: ThronesSaga = {
         {
           episode: 3,
           chapter: 16,
+          factions: ['kingsguard'],
           value: { it: 'Guardia Reale', en: 'Kingsguard' },
         },
         {
           episode: 8,
           chapter: 58,
+          formerFactions: ['kingsguard'],
           value: { it: 'Ex Guardia Reale', en: 'Formerly of the Kingsguard' },
         },
         // #1639: the show's alone, as his role step above.
@@ -6747,11 +6785,13 @@ export const season1: ThronesSaga = {
         {
           episode: 4,
           chapter: 5,
+          factions: ['house-lannister'],
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
         {
           episode: 8,
           chapter: 58,
+          factions: ['kingsguard'],
           value: { it: 'Guardia Reale', en: 'Kingsguard' },
         },
         {
@@ -6815,6 +6855,7 @@ export const season1: ThronesSaga = {
         {
           episode: 4,
           chapter: 28,
+          factions: ['city-watch'],
           value: { it: 'Guardia cittadina', en: 'City Watch' },
         },
         // Stage 4 (#1752): a sworn brother of the Watch, as the role step
@@ -7062,6 +7103,7 @@ export const season1: ThronesSaga = {
         {
           episode: 5,
           chapter: 30,
+          factions: ['house-tyrell'],
           value: { it: 'Casa Tyrell', en: 'House Tyrell' },
         },
       ],
@@ -7240,11 +7282,13 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 4,
+          factions: ['house-targaryen'],
           value: { it: 'Casa Targaryen', en: 'House Targaryen' },
         },
         {
           episode: 2,
           chapter: 12,
+          factions: ['house-targaryen'],
           value: {
             it: 'Casa Targaryen, khalasar di Drogo',
             en: 'House Targaryen, Drogo’s khalasar',
@@ -7253,6 +7297,7 @@ export const season1: ThronesSaga = {
         {
           episode: 10,
           chapter: 73,
+          factions: ['house-targaryen'],
           value: {
             it: 'Casa Targaryen, il suo khalasar',
             en: 'House Targaryen, her own khalasar',
@@ -7288,6 +7333,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 4,
+          factions: ['house-targaryen'],
           value: { it: 'Casa Targaryen', en: 'House Targaryen' },
         },
       ],
@@ -7656,6 +7702,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 2,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -7737,6 +7784,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 8,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -7759,6 +7807,7 @@ export const season1: ThronesSaga = {
         {
           episode: 2,
           chapter: 54,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -7779,6 +7828,7 @@ export const season1: ThronesSaga = {
         {
           episode: 2,
           chapter: 15,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -7822,6 +7872,7 @@ export const season1: ThronesSaga = {
         {
           episode: 6,
           chapter: 38,
+          formerFactions: ['nights-watch'],
           value: {
             it: 'Disertori dei Guardiani della notte',
             en: 'Deserters of the Night’s Watch',
@@ -7845,6 +7896,7 @@ export const season1: ThronesSaga = {
         {
           episode: 6,
           chapter: 38,
+          formerFactions: ['nights-watch'],
           value: {
             it: 'Disertori dei Guardiani della notte',
             en: 'Deserters of the Night’s Watch',
@@ -8019,6 +8071,7 @@ export const season1: ThronesSaga = {
         {
           episode: 14,
           chapter: 54,
+          factions: ['house-bolton'],
           value: {
             it: 'Casa Bolton, vassalla di Casa Stark',
             en: 'House Bolton, sworn to House Stark',
@@ -8391,6 +8444,7 @@ export const season1: ThronesSaga = {
         {
           episode: 6,
           chapter: 35,
+          factions: ['house-arryn'],
           value: { it: 'Casa Arryn', en: 'House Arryn' },
         },
       ],
@@ -8411,6 +8465,7 @@ export const season1: ThronesSaga = {
         {
           episode: 6,
           chapter: 39,
+          factions: ['house-arryn'],
           value: { it: 'Casa Arryn', en: 'House Arryn' },
         },
       ],
@@ -8595,6 +8650,7 @@ export const season1: ThronesSaga = {
         {
           episode: 8,
           chapter: 30,
+          factions: ['kingsguard'],
           value: { it: 'Guardia reale', en: 'Kingsguard' },
         },
       ],
@@ -8652,6 +8708,7 @@ export const season1: ThronesSaga = {
         {
           episode: 19,
           chapter: 34,
+          factions: ['kingsguard'],
           value: { it: 'Guardia reale', en: 'Kingsguard' },
         },
         // Out of the Kingsguard and back, the books' alone, as his role.
@@ -8691,6 +8748,7 @@ export const season1: ThronesSaga = {
         {
           episode: 19,
           chapter: 52,
+          factions: ['kingsguard'],
           value: { it: 'Guardia reale', en: 'Kingsguard' },
         },
       ],
@@ -8734,6 +8792,7 @@ export const season1: ThronesSaga = {
         {
           episode: 8,
           chapter: 58,
+          factions: ['kingsguard'],
           value: { it: 'Guardia reale', en: 'Kingsguard' },
         },
       ],
@@ -8799,6 +8858,7 @@ export const season1: ThronesSaga = {
         {
           episode: 3,
           chapter: 31,
+          factions: ['house-lannister'],
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
         // Stage 5 (#1842): with his role step above, 44 / 262.
@@ -8920,6 +8980,7 @@ export const season1: ThronesSaga = {
         {
           episode: 8,
           chapter: 17,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -8940,6 +9001,7 @@ export const season1: ThronesSaga = {
         {
           episode: 7,
           chapter: 23,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -8973,6 +9035,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 2,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
         // Eddard XI, the dispatch that sends Alyn's twenty (#1355, #1361).
@@ -8980,6 +9043,7 @@ export const season1: ThronesSaga = {
           episode: 6,
           chapter: 44,
           source: 'chapter',
+          factions: ['house-stark'],
           value: {
             it: 'Casa Stark, uomini di Beric Dondarrion',
             en: 'House Stark, Beric Dondarrion’s company',
@@ -9036,12 +9100,14 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 13,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
         {
           episode: 6,
           chapter: 44,
           source: 'chapter',
+          factions: ['house-stark'],
           value: {
             it: 'Casa Stark, uomini di Beric Dondarrion',
             en: 'House Stark, Beric Dondarrion’s company',
@@ -9414,6 +9480,7 @@ export const season1: ThronesSaga = {
         {
           episode: 8,
           chapter: 57,
+          factions: ['house-lannister'],
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
       ],
@@ -9544,6 +9611,7 @@ export const season1: ThronesSaga = {
         {
           episode: 9,
           chapter: 60,
+          factions: ['house-frey'],
           value: { it: 'Casa Frey', en: 'House Frey' },
         },
       ],
@@ -9652,6 +9720,7 @@ export const season1: ThronesSaga = {
         {
           episode: 23,
           chapter: 72,
+          factions: ['house-tully'],
           value: { it: 'Casa Tully', en: 'House Tully' },
         },
       ],
@@ -9674,6 +9743,7 @@ export const season1: ThronesSaga = {
         {
           episode: 23,
           chapter: 72,
+          factions: ['house-tully'],
           value: { it: 'Casa Tully', en: 'House Tully' },
         },
       ],
@@ -9751,12 +9821,14 @@ export const season1: ThronesSaga = {
         {
           episode: 23,
           chapter: 35,
+          factions: ['house-tully'],
           value: { it: 'Casa Tully', en: 'House Tully' },
         },
         {
           episode: 23,
           chapter: 56,
           source: 'chapter',
+          factions: ['house-tully'],
           value: {
             it: 'Casa Tully, esercito di Robb Stark',
             en: 'House Tully, Robb Stark’s host',
@@ -10011,6 +10083,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 1,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -10034,6 +10107,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 1,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -10054,6 +10128,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 1,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -10091,6 +10166,7 @@ export const season1: ThronesSaga = {
         {
           episode: 3,
           chapter: 20,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -10128,6 +10204,7 @@ export const season1: ThronesSaga = {
         {
           episode: 3,
           chapter: 20,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -10179,6 +10256,7 @@ export const season1: ThronesSaga = {
         {
           episode: 3,
           chapter: 27,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -10243,6 +10321,7 @@ export const season1: ThronesSaga = {
         {
           episode: 7,
           chapter: 20,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
         // Stage 5 (#1845), the books' alone: he forsakes the black in
@@ -10285,6 +10364,7 @@ export const season1: ThronesSaga = {
         {
           episode: 7,
           chapter: 20,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -10319,6 +10399,7 @@ export const season1: ThronesSaga = {
         {
           episode: 30,
           chapter: 20,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -10346,6 +10427,7 @@ export const season1: ThronesSaga = {
         {
           episode: 7,
           chapter: 49,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -10391,6 +10473,7 @@ export const season1: ThronesSaga = {
         {
           episode: 41,
           chapter: 22,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -10414,6 +10497,7 @@ export const season1: ThronesSaga = {
         {
           episode: 7,
           chapter: 22,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -10434,6 +10518,7 @@ export const season1: ThronesSaga = {
         {
           episode: 8,
           chapter: 53,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -10454,6 +10539,7 @@ export const season1: ThronesSaga = {
         {
           episode: 8,
           chapter: 53,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -10477,6 +10563,7 @@ export const season1: ThronesSaga = {
         {
           episode: 3,
           chapter: 20,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -10531,6 +10618,7 @@ export const season1: ThronesSaga = {
         {
           episode: 5,
           chapter: 42,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
