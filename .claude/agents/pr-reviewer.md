@@ -42,10 +42,10 @@ elsewhere.
    prose or drawings; episode and chapter thresholds must both hold. Check the
    final CI state and distinguish unexecuted checks from passing ones. CI does
    not run on a draft PR (`landing-prs`), so skipped checks there are expected:
-   on a draft, name them once under Residual risk as unexecuted, with the
-   author's unverified local `npm run check`; skipped CI alone is not a risk to
-   measure. Let Scope, Verification and the verdict speak only of what you read
-   and measured.
+   on a draft, name them once under Residual risk as unexecuted, with the tests
+   the body says the last push ran; skipped CI alone is not a risk to measure.
+   Let Scope, Verification and the verdict speak only of what you read and
+   measured.
 
 ## Measure
 

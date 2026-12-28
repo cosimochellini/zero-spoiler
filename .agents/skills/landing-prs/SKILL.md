@@ -13,7 +13,7 @@ A pull request lands in two parts: review rounds until no P0–P2 is left, then 
 - The prompt names the PR, lists the owner's decisions so the reviewer does not re-flag them, authorizes the Measure commands of `pr-reviewer.md` for this review, and asks for the full P0–P3 report as the reviewer's **final message**.
 - A P0, P1 or P2 finding is fixed without asking the owner. Push the fix, then start a new fresh round.
 - A finding marked `Structural: yes` gets one extra review with `pr-reviewer-structural` before the merge.
-- CI does not run on a draft, so check locally before each round; the reviewer sees no CI result and builds only as Measure in `pr-reviewer.md` describes. A pure content PR runs `npm run check:auto` (`filing-records` §8); any other PR runs `npm run check`. Both wait their turn on the check lock, so parallel sessions need no lock of their own.
+- Each push runs the targeted tests of `CONTRIBUTING.md`, Checks; CI's run on the ready PR is the gate. CI skips a draft, so the reviewer reads no CI result: the PR body lists the tests the last push ran, and the reviewer builds only as Measure in `pr-reviewer.md` describes.
 - When a round reports **no P0–P2**, the rounds are over. Fixing its P3 findings is your call; a P3 fix, whatever it touches, goes straight to the merge with no further round.
 
 Done when the last round reported no P0–P2 and every fix after it is pushed.
@@ -25,8 +25,8 @@ Merge only when the owner, or the orchestrator running your loop, told you to la
 1. Put `Closes #N` and any `client-budget:` line in the body before you run the script: CI reads the body from the event that starts its run, marking the PR ready or a later push.
 2. `scripts/land-pr.sh <pr> <head-sha>`. It marks the PR ready, which starts its first CI run, waits for the CI workflow run on that head and squash-merges it.
 3. **Main moving on is fine.** The script merges whenever GitHub reports no conflict, however far main has moved. Sync with main only on a conflict (exit 2, the conflicting files printed):
-   - `git merge origin/main` in the branch, resolve the files, `npm run check`;
-   - push, and run the script again with the new head: it waits for CI itself.
+   - `git merge origin/main` in the branch, resolve the files;
+   - push, as `CONTRIBUTING.md`, Checks says, and run the script again with the new head: it waits for CI itself.
 
    A merge that keeps both sides as they were needs no new review round. One that needed new code to fit them together gets one fresh round on the new head.
 

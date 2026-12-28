@@ -118,13 +118,9 @@ Done when the test passes, and moving one gate or pin down by one makes it fail.
 - Update the Hunter x Hunter coverage paragraph under `## Series and routing` in `docs/architecture.md`.
 - Update the Hunter x Hunter line under "What's inside" in `README.md` when its coverage or a rounded number changes.
 
-**Check**: a pure content PR runs `npm run check:auto`; any other PR runs `npm run check`. When the one-minute load average is below the core count it runs `npm run check`; otherwise `npm run check:content` with two Vitest workers. It waits while another check holds the lock (`CONTRIBUTING.md`, Checks) and ends on a line naming the check, the load and the cores; paste that line in the PR body.
+**Push** as `CONTRIBUTING.md`, Checks says: the pre-push hook runs the targeted tests, and CI's run on the ready PR is the gate. List the tests the push ran in the PR body.
 
-- **Pure content PR**: every PR this skill describes, unless it changes code in `src/components`, `src/routes`, `src/lib`, `src/server` (outside the archive tests) or `scripts/` (beyond the `verify-*.tables.mjs` tables).
-- **After `check:content`**, push with `LEFTHOOK_EXCLUDE=test git push`. That skips only the pre-push Vitest job; the other hooks still run.
-- **Skipped** by `check:content`: the build, coverage, `gate:archive`, react-doctor, fallow and the route and component tests outside the selection. The ready PR's CI run is the full gate.
-
-Done when the check passes and the PR body names it: `check:auto`'s last line, or `npm run check`.
+Done when the targeted tests pass locally and the PR body lists them; the PR is ready to land once CI passes on it.
 
 ## 9. Probe a built page
 
@@ -154,7 +150,7 @@ Every PR that adds or changes a chronicle story, a record's gate, summary or log
 1. **Write** the dated steps as in §2, and the stories in `src/data/series/<series>/records/<arc>.chronicle.ts`, in the `tone-of-voice` voice, each with its note in `scripts/chronicle-sources*.mjs` (`chronicle-sources.mjs` for One Piece, a character with no key there in `chronicle-sources-2.mjs`, since the first file is at react-doctor’s source-length limit (a character keyed in the first keeps its notes there), `chronicle-sources-hxh.mjs` for Hunter x Hunter, `chronicle-sources-got-N.mjs` for Game of Thrones' stage N from the fifth on (`chronicle-sources-got.mjs` holds the first four, and no two files may share a key), researched as in [Game of Thrones research](#game-of-thrones-research)), and **assemble** them: wiring, tests, `npm run docs:chronicle`. Reread every text and step against the [recurring findings](#recurring-findings).
 2. **Push** the branch, with no PR yet: an open PR reads as finished and can merge before the corrections.
 3. **Verify** the pushed SHA: one or more `chronicle-verifier` subagents (`.claude/agents/chronicle-verifier.md`), split by record, each given the branch and its base, the SHA, its record ids and the owner's rulings from the issue. Its checks and severities live in that file. An implementer that cannot launch subagents stops here and returns the branch, the SHA, the record ids (with every id whose derived pair moved in the `archive:table` comparison, old and new pair), the worktree path and a drafted PR body (mutations, checks, sources); its orchestrator runs the verifiers, and the issue stays `status:in-progress` meanwhile. A contributor who cannot run one opens no PR and asks the maintainer, on the issue, to run it on the pushed branch.
-4. **Correct**: apply every finding, or state the reason it stands, and draft an "Independent verifier corrections" section listing each one. Then regenerate the docs, rerun the check and the mutations of any moved gate, update the drafted body, and push. Whoever applies the corrections opens the PR.
+4. **Correct**: apply every finding, or state the reason it stands, and draft an "Independent verifier corrections" section listing each one. Then regenerate the docs, rerun the targeted tests and the mutations of any moved gate, update the drafted body, and push. Whoever applies the corrections opens the PR.
 5. **Open the draft PR** against `main`, with `Closes #N` and that section in the body (the template lacks it), leave it unmerged, then run the review rounds of `landing-prs`.
 
 An orchestrator's brief gives the issue, the scratch folder, whether a plan comes first and, for records work, the record ids. The implementer creates the branch unless one is given. A brief carries no lessons and no owner decisions: a lesson belongs in this section and a decision in the issue, where the next session finds them.
