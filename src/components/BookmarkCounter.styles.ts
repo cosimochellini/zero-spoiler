@@ -7,6 +7,7 @@ import {
   font,
   leading,
   radius,
+  ROOM,
   rule,
   space,
   text,
@@ -31,10 +32,12 @@ export const counterStyles = stylex.create({
   counter: { gap: space.xs2, display: 'grid', justifyItems: 'center' },
   counterLabel: { textAlign: 'center' },
   stepper: {
-    gap: space.md,
+    gap: { [ROOM.snug]: space.xs2, default: space.md },
     alignItems: 'center',
     display: 'flex',
+    flexWrap: { [ROOM.narrow]: 'wrap', default: 'nowrap' },
     justifyContent: 'center',
+    width: { [ROOM.narrow]: '100%', default: 'auto' },
   },
   step: {
     padding: 0,
@@ -47,7 +50,14 @@ export const counterStyles = stylex.create({
     height: '56px',
     width: '56px',
   },
-  roll: { display: 'block' },
+  // The field's box. In a narrow counter it is a row of its own, over the
+  // steppers.
+  roll: {
+    display: 'block',
+    flexBasis: { [ROOM.narrow]: '100%', default: 'auto' },
+    order: { [ROOM.narrow]: -1, default: 0 },
+    textAlign: 'center',
+  },
   rollUp: { animationName: { [MOTION]: rollUp, default: 'none' } },
   rollDown: { animationName: { [MOTION]: rollDown, default: 'none' } },
   rollTiming: {
@@ -78,7 +88,13 @@ export const counterStyles = stylex.create({
     color: { 'default': color.ink, ':disabled': color.muted },
     cursor: { 'default': 'text', ':disabled': 'not-allowed' },
     fontFamily: font.mono,
-    fontSize: text.display,
+    // Where the row is snug, as large as the steppers and the gaps leave it,
+    // over the 4.6ch the field is wide. `cqi` is the form's width.
+    fontSize: {
+      [ROOM.snugRow]: `min(${text.display}, (100cqi - 112px - 2 * ${space.xs2}) / 2.8)`,
+      [ROOM.narrow]: `min(${text.display}, 100cqi / 2.8)`,
+      default: text.display,
+    },
     fontVariantNumeric: 'tabular-nums',
     fontWeight: 700,
     letterSpacing: '-0.03em',

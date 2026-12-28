@@ -4,6 +4,7 @@ import {
   BAR,
   color,
   CONTROLS,
+  LARGE_TEXT,
   pin,
   rule,
   space,
@@ -47,7 +48,9 @@ export const stickyStyles = stylex.create({
     borderBlockEndStyle: 'solid',
     borderBlockEndWidth: rule.hair,
     insetBlockStart: pin.bar,
-    position: 'sticky',
+    // With large text on a phone a head takes several lines, and pinned under
+    // the site's bar would leave little of the screen to its rows.
+    position: { [LARGE_TEXT.phone]: 'static', default: 'sticky' },
     zIndex: z.sticky,
     minHeight: '2.75rem',
   },
@@ -55,7 +58,13 @@ export const stickyStyles = stylex.create({
   underBar: {
     insetBlockStart: `calc(${pin.bar} + var(${STACK_PROPERTY}, 0px))`,
   },
-  whileOpen: { position: { 'default': 'static', ':is([open] > *)': 'sticky' } },
+  whileOpen: {
+    position: {
+      'default': 'static',
+      ':is([open] > *)': 'sticky',
+      [LARGE_TEXT.phone]: { 'default': 'static', ':is([open] > *)': 'static' },
+    },
+  },
   // A head that pins only where the whole control bar does. On a phone the
   // bar keeps its folded row pinned, which names the group in view, so the
   // head scrolls away with its group (#1380).

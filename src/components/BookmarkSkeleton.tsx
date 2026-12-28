@@ -10,6 +10,7 @@ import {
   font,
   leading,
   radius,
+  ROOM,
   space,
   text,
 } from '~/styles/tokens.stylex'
@@ -99,8 +100,15 @@ const breathe = stylex.keyframes({
   to: { opacity: 0.45 },
 })
 
+// Never wider than the dialog, whatever the text's size.
+const ONE_COLUMN = 'minmax(0, 1fr)'
+
 const styles = stylex.create({
-  skeleton: { display: 'grid' },
+  skeleton: {
+    containerType: 'inline-size',
+    display: 'grid',
+    gridTemplateColumns: ONE_COLUMN,
+  },
   // Out of sight and still read: the one line a screen reader gets.
   hidden: {
     overflow: 'hidden',
@@ -110,7 +118,7 @@ const styles = stylex.create({
     height: '1px',
     width: '1px',
   },
-  blocks: { gap: space.lg, display: 'grid' },
+  blocks: { gap: space.lg, display: 'grid', gridTemplateColumns: ONE_COLUMN },
   block: {
     borderRadius: radius.input,
     animationDirection: 'alternate',
@@ -123,24 +131,52 @@ const styles = stylex.create({
     animationTimingFunction: 'ease-in-out',
     backgroundColor: color.rule,
     display: 'block',
+    maxWidth: '100%',
   },
   // Each block is sized to the control it stands for: the line of a label,
   // the 44px segments plus their track, the 56px steppers, the numeral at
   // its display size, the saga line, the 52px Save.
   group: { gap: space.xs, display: 'grid' },
   legend: { height: '1.25rem', width: '6rem' },
-  track: { borderRadius: radius.card, height: '50px' },
-  counter: { gap: space.xs, display: 'grid', justifyItems: 'center' },
+  track: {
+    borderRadius: radius.card,
+    height: { [ROOM.snug]: '142px', default: '50px' },
+  },
+  counter: {
+    gap: space.xs,
+    display: 'grid',
+    gridTemplateColumns: ONE_COLUMN,
+    justifyItems: 'center',
+  },
   label: { height: '1.25rem', maxWidth: '80%', width: '14rem' },
-  stepper: { gap: space.md, alignItems: 'center', display: 'flex' },
+  stepper: {
+    gap: { [ROOM.snug]: space.xs2, default: space.md },
+    alignItems: 'center',
+    display: 'flex',
+    flexWrap: { [ROOM.narrow]: 'wrap', default: 'nowrap' },
+    justifyContent: 'center',
+    width: { [ROOM.narrow]: '100%', default: 'auto' },
+  },
   step: { borderRadius: radius.pill, height: '56px', width: '56px' },
   number: {
-    height: `calc(${text.display} * 1.1)`,
-    width: `calc(${text.display} * 2.6)`,
+    marginInline: { [ROOM.narrow]: `calc((100% - 2.6em) / 2)`, default: 0 },
+    fontSize: {
+      [ROOM.snugRow]: `min(${text.display}, (100cqi - 112px - 2 * ${space.xs2}) / 2.8)`,
+      [ROOM.narrow]: `min(${text.display}, 100cqi / 2.8)`,
+      default: text.display,
+    },
+    order: { [ROOM.narrow]: -1, default: 0 },
+    height: '1.1em',
+    width: '2.6em',
   },
   saga: { marginBlock: space.xs2, height: text.xs, width: '10rem' },
   hint: { marginBlock: space.xs2, height: text.base, width: '6rem' },
-  actions: { gap: space.xs, display: 'grid', justifyItems: 'center' },
+  actions: {
+    gap: space.xs,
+    display: 'grid',
+    gridTemplateColumns: ONE_COLUMN,
+    justifyItems: 'center',
+  },
   // The forget line is there only when there is a bookmark to forget.
   forget: { marginBlock: space.sm, height: text.base, width: '10rem' },
   save: { borderRadius: radius.input, height: '52px', width: '100%' },

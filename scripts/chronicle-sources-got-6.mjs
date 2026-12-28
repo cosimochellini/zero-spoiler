@@ -79,6 +79,9 @@ const SHOW_MEERA = `${SHOW}Meera_Reed`
 const SHOW_BENJEN = `${SHOW}Benjen_Stark`
 const SHOW_SUMMER = `${SHOW}Summer`
 const SHOW_NIGHT_KING = `${SHOW}Night_King`
+// Dorne and the Reach in the sixth stage (#1980): The Watcher, the one
+// Dornish chapter of A Dance with Dragons, by site chapter.
+const DORNE6_310 = `${ADWD_AWOIAF}38`
 // Winterfell and the North in the sixth stage (#1974): the North's chapters
 // of A Dance with Dragons, by site chapter, and the character pages read.
 const NORTH6_275 = `${ADWD_AWOIAF}3`
@@ -394,6 +397,11 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     '57:344': {
       source: EPISODE_57,
       note: 'Show: the King’s Landing synopsis (GOT607): Olenna’s meeting with Margaery under Unella’s supervision and her insults, Margaery defending the septa, the gods’ mercy, her duty at Tommen’s side, her plea that Olenna return to Highgarden, the paper with the rose, Cersei’s plea for the alliance and Olenna’s refusal, blame, and plan to leave as soon as possible. No book chapter adapts the scenes, so 344 orders it. Olenna’s alliance of episode 60 is the Dorne and the Reach group’s (#1980).',
+    },
+    // Dorne and the Reach (#1980).
+    '60:344': {
+      source: EPISODE_60,
+      note: 'Show: the Water Gardens synopsis (GOT610): Olenna in mourning, her distrust over the deaths of Doran and Trystane, the Sand Snakes silenced, the call to work together against Cersei, her house’s lost future, survival refused, justice and vengeance, Varys with fire and blood. The episode lists The Princess in the Tower (266), but Olenna’s alliance step sits at 60 / 344, after her step at 57 / 344, so 344 orders it. The order, with Olenna’s distrust raised as soon as they meet, rests on the Game of Thrones Wiki’s Ellaria Sand page (GOT610).',
     },
   },
   'qyburn': {
@@ -823,6 +831,19 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     '51:279': {
       source: WALL6_279,
       note: 'Books: Jon II (site 279), cached synopsis: Gilly forced to give up her child and take Mance’s as her own; the blood of kings and Melisandre’s fire; Jon’s warning that her own son would die too; her silent going; the departure for Eastwatch with Sam and Aemon. No season-6 episode lists Jon II, so the step rule 51 + ⌊10 × (279 − 272) ÷ 73⌋ = 51 orders it.',
+    },
+    // Dorne and the Reach (#1980).
+    '53:271': {
+      source: EPISODE_53,
+      note: 'Show: the Narrow Sea synopsis (GOT603): the seasick Sam, Gilly’s wish to see Oldtown and the captain’s praise, the Citadel’s rule, Horn Hill for their safety, Sam’s father, his kind mother and sister, Gilly’s unease and consent. The episode lists Samwell V (271) for Horn Hill, which orders it, as Gilly’s show step of 53 / 271 does.',
+    },
+    '56:344': {
+      source: EPISODE_56,
+      note: 'Show: the Horn Hill synopsis (GOT606): Sam’s request, the welcome and Gilly’s beauty, the dress and the room, the dinner, Gilly’s defence of Sam’s courage and her slip, Randyll’s scorn, Sam’s mother storming out with Gilly, the kitchens and the bastard, Sam’s return that night and the departure. No book chapter adapts Horn Hill, so 344 orders it, as Gilly’s show step of 56 / 344 does.',
+    },
+    '60:344': {
+      source: EPISODE_60,
+      note: 'Show: the Oldtown synopsis (GOT610): the arrival with the white ravens, Sam’s request at the desk, the deaths at Castle Black explained, the library opened to Sam, Gilly and her son barred from following. The episode lists Samwell V (271), but Gilly’s Oldtown step sits at 60 / 344, after her step at 56, so 344 orders it.',
     },
   },
   'mance-rayder': {
@@ -1829,6 +1850,109 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     '60:344': {
       source: EPISODE_60,
       note: 'Show, his first show story at his show gate: the Twins synopses of GOT606, GOT607 and GOT610 and the Game of Thrones Wiki’s Walder Rivers page: the news of Riverrun with Lothar, sent to retake it, the threat to hang Edmure and then to cut his throat, the bluff called, talking back to Jaime and struck, Walder complaining that his sons are late, the pie, the serving girl who is Arya. He is named only at 60, so his earlier scenes are told here. The page lists the Epilogue (344), which orders it, with his show status of 60 / 344.',
+    },
+  },
+  // Dorne and the Reach (#1980).
+  'doran-martell': {
+    '51:344': {
+      source: EPISODE_51,
+      note: 'Show: the Water Gardens synopsis (GOT601): Ellaria helping Doran to his wheelchair, the talk of Oberyn and Doran’s envy, the maester’s message of Myrcella’s death, a Sand Snake stabbing Areo in the back and Ellaria stabbing Doran, the passive guards, Ellaria’s reproach and the people of Dorne, Doran’s plea for Trystane, her scorn and his death. The episode lists no Dance chapter for the Water Gardens, so 344 orders it, as Doran’s show status of 51 / 344 does. The maester is left unnamed, and the Sand Snake who stabs Areo is the show’s unnamed one.',
+    },
+    '51:310': {
+      source: DORNE6_310,
+      note: 'Books: The Watcher (site 310), cached synopsis and the Doran Martell page, citing Chapter 38: the feast for Balon with Arianne at Doran’s right, the skull, the council seat, Myrcella and Doran’s son invited to King’s Landing, Balon against the sea, the solar, Cersei’s plot told by a friend at court and confirmed by Balon’s objection, guest right, Obara, Nym and Tyene sent on their tasks. The Red Woman (51) is the first season-6 episode to list The Watcher, and every record the story links is open there, so it orders it. Doran’s son is not named, as his record is the show’s alone.',
+    },
+  },
+  'areo-hotah': {
+    '51:344': {
+      source: EPISODE_51,
+      note: 'Show: the Water Gardens synopsis (GOT601): Areo present with Doran and Ellaria, the talk of Oberyn, the message of Myrcella’s death, Areo stabbed in the back and killed by a Sand Snake as Ellaria stabs Doran, the passive guards, the twisted knife and the people of Dorne. No Dance chapter is listed for the Water Gardens, so 344 orders it, as Areo’s show status of 51 / 344 does.',
+    },
+    '51:310': {
+      source: DORNE6_310,
+      note: 'Books: The Watcher (site 310), cached synopsis and the Areo Hotah page, citing Chapter 38: Areo at the feast, the skull, Balon judged a harder foe than Arys and the thought of a fight, Oberyn’s daughters and the toast to Tommen, Areo present in the solar, the story Myrcella is to tell Balon. The Red Woman (51) is the first season-6 episode to list The Watcher, and every record the story links is open there, so it orders it.',
+    },
+  },
+  'ellaria-sand': {
+    '51:344': {
+      source: EPISODE_51,
+      note: 'Show: the Water Gardens synopsis (GOT601): the wheelchair, the talk of Oberyn and who would have made a bad adventurer or ruler, the message of Myrcella’s death, Areo stabbed by a Sand Snake as Ellaria stabs Doran, the passive guards, the twisted knife, her reproach and the people of Dorne, Doran’s plea for Trystane, her scorn and his death. No Dance chapter is listed for the Water Gardens, so 344 orders it, as Ellaria’s show step of 51 / 344 does.',
+    },
+    '60:344': {
+      source: EPISODE_60,
+      note: 'Show: the Water Gardens synopsis (GOT610): Olenna in mourning, her distrust over the deaths of Doran and Trystane, the Sand Snakes silenced, the call to work together against Cersei, her house’s lost future, survival refused, justice and vengeance, Varys stepping out with fire and blood. The episode lists The Princess in the Tower (266), but Ellaria’s show stories and her alliance step sit at 344, so 344 orders it, as that step of 60 / 344 does. The order, with Olenna’s distrust raised as soon as they meet, rests on the Game of Thrones Wiki’s Ellaria Sand page (GOT610).',
+    },
+    '51:310': {
+      source: DORNE6_310,
+      note: 'Books: The Watcher (site 310), cached synopsis and the Ellaria Sand page, citing Chapter 38: the prayer as the skull is shown, the courteous toast, the solar, Obara’s “start”, Ellaria’s distress, the men behind Elia’s death all dead, her fear for her daughters who admire the elder Sand Snakes, Doran’s comfort and promise. The Red Woman (51) is the first season-6 episode to list The Watcher, and every record the story links is open there, so it orders it.',
+    },
+  },
+  'trystane-martell': {
+    '51:310': {
+      source: EPISODE_51,
+      note: 'Show: the King’s Landing synopsis (GOT601): Obara and her sister boarding Trystane’s ship and announcing they will kill him, the choice of opponent, Trystane’s choice and the spear through the back of his head. The episode lists The Watcher (310) for the plot on Trystane’s life, which orders it, as his show status of 51 / 310 does. The other sister is the show’s unnamed Sand Snake.',
+    },
+  },
+  'obara-sand': {
+    '51:episode': {
+      source: EPISODE_51,
+      note: 'Show: the King’s Landing synopsis (GOT601): Obara and her sister boarding Trystane’s ship and announcing they will kill him, the choice of opponent, Trystane’s choice and Obara’s spear through the back of his head. The episode lists The Watcher (310) for the plot on Trystane’s life, which orders it, as Obara’s show step of 51 / 310 does. The other sister is the show’s unnamed Sand Snake.',
+    },
+    '60:344': {
+      source: EPISODE_60,
+      note: 'Show: the Water Gardens synopsis (GOT610): Olenna in mourning, Obara shut down as she tries to speak, the other Sand Snakes silenced, Ellaria’s call to work together against Cersei, survival refused, justice and vengeance, Varys with fire and blood. The episode lists The Princess in the Tower (266), but Obara’s show stories from 51 and her alliance step sit at 344, so 344 orders it, as that step of 60 / 344 does. Olenna shutting Obara down and mocking her name rest on the Game of Thrones Wiki’s Obara Sand page (GOT610), and the remark on her looks on the episode page’s Behind the scenes.',
+    },
+    '51:chapter': {
+      source: DORNE6_310,
+      note: 'Books: The Watcher (site 310), cached synopsis and the Obara Sand and Ellaria Sand pages, citing Chapter 38: Obara freed, the skull, the refused toast, the rough wheeling to the solar, the mocking kiss, the Mountain’s death as a start and the call for war, Ellaria’s alarm, the oath, Cersei’s plot against Doran’s son, High Hermitage and Gerold Dayne. The Red Woman (51) is the first season-6 episode to list The Watcher, and every record the story links is open there, so it orders it.',
+    },
+  },
+  'samwell-tarly': {
+    '53:271': {
+      source: EPISODE_53,
+      note: 'Show: the Narrow Sea synopsis (GOT603): Sam, Gilly and her son on the ship, Sam’s seasickness, Gilly’s wish to see Oldtown and the captain’s praise of it, the Citadel’s rule, Horn Hill instead, Sam’s father, his kind mother and sister, Gilly’s consent. The episode lists Samwell V (271) for Horn Hill, which orders it, as Gilly’s show step of 53 / 271 does. Sam’s father is not yet named here, as his record opens at 56.',
+    },
+    '56:344': {
+      source: EPISODE_56,
+      note: 'Show: the Horn Hill synopsis (GOT606): Sam’s warning to Gilly about the boy and her origins, his father’s hatred of wildlings, the welcome of his mother and sister, the dinner, the mockery of his weight, the feats owed to Gilly and Jon, Gilly’s slip, Randyll’s terms and Sam’s last night, the first plan to leave at dawn, the change of mind and the Valyrian steel sword. No book chapter adapts Horn Hill, so 344 orders it, as Sam’s show step of 56 / 344 does. Sam’s mother, sister and brother are left unnamed.',
+    },
+    '60:344': {
+      source: EPISODE_60,
+      note: 'Show: the Oldtown synopsis (GOT610): the arrival with the white ravens, the desk, Jon’s orders as Lord Commander, the records naming Jeor Mormont and Aemon, Sam’s awkward answer, the meeting with an Archmaester arranged, the library opened to Sam and barred to Gilly and her son, Sam’s awe. The episode lists Samwell V (271), but Sam’s Citadel step sits at 60 / 344, after his step at 56, so 344 orders it. The maester at the desk is left unnamed.',
+    },
+  },
+  'randyll-tarly': {
+    '56:344': {
+      source: EPISODE_56,
+      note: 'Show: the Horn Hill synopsis (GOT606): the dinner, Sam’s plan to become a maester, the mockery of his weight and his claims, Gilly’s slip, Randyll’s scorn for wildlings and for Sam, Sam’s mother storming out with Gilly, Randyll’s terms and Sam’s last night, the departure and the Valyrian steel sword. No book chapter adapts Horn Hill, so 344 orders it, at Randyll’s episode gate. His wife, daughter and younger son are left unnamed.',
+    },
+    '60:344': {
+      source: ADWD_EPILOGUE,
+      note: 'Books: the Epilogue (site 344), cached synopsis: Randyll on Kevan’s small council with Mace as Hand, the two lords’ armies in King’s Landing, the sellswords marching on Storm’s End, their reluctance until Margaery’s trial and Kevan’s rebuke, Cersei’s trial by combat with Robert Strong as champion and the lords’ misgivings, the adjournment for five days. The Epilogue is listed by Oathbreaker (53) and The Winds of Winter (60); 60 is the first of them at or after Randyll’s episode gate, 56, so it orders it.',
+    },
+  },
+  'arianne-martell': {
+    '51:310': {
+      source: DORNE6_310,
+      note: 'Books: The Watcher (site 310), cached synopsis and the Arianne Martell, Obara Sand and Tyene Sand pages, citing Chapter 38: Arianne freed and aware of the plans, her seat at Doran’s right, the skull, her flirting with Balon, harder to sway than Arys, the solar, the story she has persuaded Myrcella to tell Balon, Obara and High Hermitage, Cersei’s plot against Doran’s son. The Red Woman (51) is the first season-6 episode to list The Watcher, and every record the story links is open there, so it orders it. Arianne’s brother is not named, as his record is the show’s alone.',
+    },
+  },
+  'nymeria-sand': {
+    '51:310': {
+      source: DORNE6_310,
+      note: 'Books: The Watcher (site 310), cached synopsis and the Nymeria Sand, Tyene Sand and Doran Martell pages, citing Chapter 38: Nym released, the skull, the refused toast, the oath in the solar, Cersei’s plot against Doran’s son, the sisters’ rage and guest right, Myrcella and the council seat. The Red Woman (51) is the first season-6 episode to list The Watcher, and every record the story links is open there, so it orders it.',
+    },
+  },
+  'tyene-sand': {
+    '51:310': {
+      source: DORNE6_310,
+      note: 'Books: The Watcher (site 310), cached synopsis and the Tyene Sand page, citing Chapter 38: Tyene freed, the skull, her pleasure at the Mountain’s slow death by poison, the murmured refusal of the toast, the oath in the solar, King’s Landing in a septa’s guise and the new High Septon. The Red Woman (51) is the first season-6 episode to list The Watcher, and every record the story links is open there, so it orders it.',
+    },
+  },
+  'balon-swann': {
+    '51:310': {
+      source: DORNE6_310,
+      note: 'Books: The Watcher (site 310), cached synopsis and the Doran Martell and Areo Hotah pages, citing Chapter 38: Balon’s delayed arrival, the skull, the feast, the council seat, Myrcella and Doran’s son invited to King’s Landing to see Tommen, the sea refused and Doran’s assent, Areo’s judgement. The Red Woman (51) is the first season-6 episode to list The Watcher, and every record the story links is open there, so it orders it. Doran’s son is not named, as his record is the show’s alone.',
     },
   },
 }

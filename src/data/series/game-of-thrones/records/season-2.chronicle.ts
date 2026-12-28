@@ -4482,6 +4482,31 @@ export const season2Chronicles = {
         en: 'Lord Commander [[jon-snow|Jon Snow]] forces Gilly to give up her own son and take [[mance-rayder|Mance Rayder]]’s baby away with her, as if it were hers. [[melisandre|Melisandre]] would burn the son of a King-Beyond-the-Wall for the power in his blood, Jon tells her, and if that child burns, Gilly’s son will die too. Gilly is distraught, but leaves without a word. The next morning she sets out for Eastwatch with [[samwell-tarly|Sam]] and Maester [[aemon|Aemon]].',
       },
     ),
+    // The sixth stage, Dorne and the Reach (#1980).
+    onScreen(
+      [53, 271],
+      { it: 'Un cambio di programma', en: 'A change of plan' },
+      {
+        it: 'Sulla nave per Vecchia Città, Gilly dice a [[samwell-tarly|Sam]], che ha il mal di mare, che manca poco, e che non vede l’ora di vedere la città: il capitano le ha detto che è la più bella di Westeros. Ma nella Cittadella entrano solo uomini, così Sam vuole portare Gilly e il figlio di lei a casa della propria famiglia, a Collina del Corno, per tenerli al sicuro. Sam ammette di non andare d’accordo con il padre, ma promette che la madre e la sorella sono molto gentili. Pur con qualche timore, Gilly accetta di andare dove Sam ritiene meglio.',
+        en: 'On the ship to Oldtown, Gilly tells the seasick [[samwell-tarly|Sam]] that it will not be long, and that she cannot wait to see the city: the captain has told her it is the finest in Westeros. But the Citadel lets in only men, so Sam means to take Gilly and her son to his family’s home at Horn Hill instead, to keep them safe. Sam admits that he does not get on with his father, but promises that his mother and sister are very kind. Despite some unease, Gilly agrees to go where Sam thinks best.',
+      },
+    ),
+    onScreen(
+      [56, 344],
+      { it: 'Una bruta a tavola', en: 'A wildling at the table' },
+      {
+        it: 'Gilly arriva a Collina del Corno con [[samwell-tarly|Sam]] e con il proprio figlio, e Sam le chiede di nascondere di essere una bruta e di dire che il bambino è di Sam. La madre e la sorella di Sam notano la bellezza di Gilly, e la sorella le offre un abito e una stanza. A cena, quando il padre di Sam, [[randyll-tarly|Randyll]], deride Sam, Gilly difende Sam raccontando il suo coraggio, e si lascia sfuggire di venire da oltre la Barriera. Randyll mostra il proprio disprezzo per i bruti e per Sam, e la madre di Sam esce furiosa, portando Gilly con sé. Randyll stabilisce che Gilly potrà lavorare nelle cucine e il bambino crescere come bastardo di Sam. Quella notte Sam torna a prenderla, e i tre partono insieme.',
+        en: 'Gilly arrives at Horn Hill with [[samwell-tarly|Sam]] and her son, and Sam asks her to hide that she is a wildling and to say that the boy is his. Sam’s mother and sister notice Gilly’s beauty, and his sister gives her a dress and a room. At dinner, when Sam’s father, [[randyll-tarly|Randyll]], mocks Sam, Gilly defends Sam with the brave things he has done, and lets slip that she comes from north of the Wall. Randyll shows his scorn for wildlings and for Sam, and Sam’s mother storms out, taking Gilly with her. Randyll decides that Gilly may work in the kitchens and the boy be raised as Sam’s bastard. That night Sam comes back for her, and the three leave together.',
+      },
+    ),
+    onScreen(
+      [60, 344],
+      { it: 'Lasciata fuori', en: 'Left outside' },
+      {
+        it: 'Gilly, il figlio e [[samwell-tarly|Sam]] arrivano a Vecchia Città mentre decine di corvi bianchi vengono liberati sulla città. A un banco della Cittadella Sam chiede di diventare maestro e, dopo aver spiegato le morti a Castello Nero, viene ammesso nella biblioteca. Ma quando Gilly e il bambino cercano di seguire Sam, il maestro al banco sbarra loro la strada, e Sam entra da solo nella biblioteca.',
+        en: 'Gilly, her son and [[samwell-tarly|Sam]] reach Oldtown as dozens of white ravens are released over the city. At a desk in the Citadel, Sam asks to train as a maester, and after explaining the deaths at Castle Black, he is let into the library. But when Gilly and the boy try to follow Sam, the maester at the desk bars their way, and Sam goes into the library alone.',
+      },
+    ),
   ],
   'qhorin-halfhand': [
     inBooks(
@@ -4809,6 +4834,25 @@ export const season2Chronicles = {
       {
         it: 'L’uomo bruciato nella gabbia a Castello Nero non è [[mance-rayder|Mance Rayder]] ma il Lord delle Ossa. Con un incantesimo [[melisandre|Melisandre]] ha fatto sembrare ciascuno dei due l’altro. Da allora l’uomo con l’armatura di ossa e il rubino al polso è Mance: è Mance che ha provocato [[jon-snow|Jon]] davanti a [[stannis-baratheon|Stannis]] e che lo ha battuto nel cortile. Nelle sue stanze Melisandre scioglie l’incantesimo e mostra a Jon la verità.',
         en: 'The man burned in the cage at Castle Black is not [[mance-rayder|Mance Rayder]] but the Lord of Bones. [[melisandre|Melisandre]] has glamoured the two men so that each looks like the other. Since the burning, the man in the Lord of Bones’s armour of bones, with a ruby on his wrist, has been Mance: it was Mance who taunted [[jon-snow|Jon]] before [[stannis-baratheon|Stannis]] and bested Jon in the yard. In her chambers Melisandre lifts the glamour and shows Jon the truth.',
+      },
+    ),
+  ],
+  // The sixth stage, Dorne and the Reach (#1980).
+  'randyll-tarly': [
+    onScreen(
+      [56, 344],
+      { it: 'Cena a Collina del Corno', en: 'Dinner at Horn Hill' },
+      {
+        it: 'Lord Randyll Tarly si siede a cena a Collina del Corno con la famiglia, con il figlio [[samwell-tarly|Sam]], tornato a casa dalla Barriera, e con [[gilly|Gilly]], venuta con Sam e con il proprio bambino. Sam dice di voler diventare maestro. Randyll deride il peso di Sam e i suoi racconti di caccia e di battaglia. Quando Gilly, per difendere Sam, si lascia sfuggire di essere una bruta, Randyll mostra il proprio disprezzo per i bruti e per il figlio, e la madre di Sam esce furiosa, portando Gilly con sé. Randyll accetta che Gilly lavori nelle cucine e che il bambino cresca come bastardo di Sam, ma per Sam quella sarà l’ultima notte a Collina del Corno. Quella notte Sam se ne va con Gilly e il bambino, portando via la spada d’acciaio di Valyria di Randyll.',
+        en: 'Lord Randyll Tarly sits down to dinner at Horn Hill with his family, his son [[samwell-tarly|Sam]], home from the Wall, and [[gilly|Gilly]], who has come with Sam and her son. Sam says he means to become a maester. Randyll mocks Sam’s weight and his claims to have hunted and fought. When Gilly, defending Sam, lets slip that she is a wildling, Randyll shows his scorn for wildlings and for his son, and Sam’s mother storms out, taking Gilly with her. Randyll agrees that Gilly may work in the kitchens and the boy be raised as Sam’s bastard, but this is to be Sam’s last night at Horn Hill. That night Sam leaves with Gilly and the boy, taking Randyll’s Valyrian steel sword.',
+      },
+    ),
+    inBooks(
+      [60, 344],
+      { it: 'Il maestro delle leggi', en: 'The master of laws' },
+      {
+        it: 'Come maestro delle leggi, lord Randyll Tarly siede nel concilio ristretto del lord reggente, [[kevan-lannister|Kevan Lannister]], accanto a [[mace-tyrell|Mace Tyrell]], ora Primo Cavaliere del re. Mace e Randyll hanno entrambi portato i loro eserciti ad Approdo del Re. Mentre un esercito di mercenari marcia su Capo Tempesta, i due lord sono riluttanti ad affrontare i mercenari prima del processo di [[margaery-tyrell|Margaery]], e Kevan li rimprovera entrambi. Quando Kevan annuncia che [[cersei-lannister|Cersei]] ha scelto il processo per combattimento, con ser [[robert-strong|Robert Strong]] come campione, Randyll esprime con Mace profondi dubbi su quel cavaliere. Poi il concilio si aggiorna a cinque giorni dopo.',
+        en: 'As master of laws, Lord Randyll Tarly sits on the small council of the Lord Regent, [[kevan-lannister|Kevan Lannister]], beside [[mace-tyrell|Mace Tyrell]], now Hand of the King. Mace and Randyll have both brought armies to King’s Landing. With a host of sellswords marching on Storm’s End, the two lords are reluctant to move against the sellswords before [[margaery-tyrell|Margaery]]’s trial, and Kevan chides them both. When Kevan announces that [[cersei-lannister|Cersei]] has chosen trial by combat, with Ser [[robert-strong|Robert Strong]] as her champion, Randyll joins Mace in voicing deep misgivings about the knight. The council then adjourns for five days.',
       },
     ),
   ],
