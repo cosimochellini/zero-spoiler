@@ -2698,7 +2698,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '54:296': {
       source: ROAD6_296,
-      note: 'Books: the cached synopsis of Chapter 24 (The Lost Lord), whose list has her appearing, for the camp and the presentation; the Lemore page, citing Chapter 24, for the title Lady, her displeasure at the reveal, and Jon fond of her but not needing her approval. Her septa’s robes and the stormlands are left for later chapters. The step rule gives 54, as her relationships of 54 / 296 (#1969) are.',
+      note: 'Books: the cached synopsis of Chapter 24 (The Lost Lord) for the camp and the presentation; the Lemore page, citing Chapter 24, for the title Lady, her displeasure at the reveal, and Jon fond of her but not needing her approval. Her septa’s robes and the stormlands are left for later chapters. The step rule gives 54, as her relationships of 54 / 296 (#1969) are.',
     },
   },
   'widow-of-the-waterfront': {
