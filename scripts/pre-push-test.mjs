@@ -149,77 +149,113 @@ export function selectTests(files, exists = existsSync) {
 }
 
 /**
+ * The branch's changed files from Git's results, and a line for each thing
+ * that went wrong: a failed fetch leaves the local `origin/main` standing, a
+ * failed diff leaves the push on `--changed`, and so does an empty one.
+ * @param {{ status: number | null }} fetch The `git fetch` run.
+ * @param {{ status: number | null, stdout: string }} diff The `git diff` run.
+ * @returns {{ files: string[], notes: string[] }} The files, none when Git
+ *   could not diff, and the lines to print.
+ */
+export function readDiff(fetch, diff) {
+  const notes =
+    fetch.status === 0 ?
+      []
+    : ['pre-push test: fetch failed, using the local origin/main\n']
+  if (diff.status !== 0) {
+    return {
+      files: [],
+      notes: [...notes, 'pre-push test: could not diff against origin/main\n'],
+    }
+  }
+  const files = diff.stdout.split('\n').filter(Boolean)
+  const empty =
+    files.length === 0 ?
+      ['pre-push test: empty diff against origin/main\n']
+    : []
+  return { files, notes: [...notes, ...empty] }
+}
+
+/**
  * The branch's own changed files, against a freshly fetched `origin/main`.
- * Offline, the fetch fails and the local ref stands. Renames count as a
- * deletion and an addition, so a code file moved into a content folder keeps
- * its old path in the list.
- * @returns {string[] | undefined} The files, or nothing when Git cannot diff,
- *   which leaves the push on `--changed`.
+ * Renames count as a deletion and an addition, so a code file moved into a
+ * content folder keeps its old path in the list.
+ * @returns {{ files: string[], notes: string[] }} What `readDiff` makes of it.
  */
 function branchFiles() {
   const fetch = spawnSync('git', ['fetch', '--quiet', 'origin', 'main'], {
     stdio: 'ignore',
     timeout: 30_000,
   })
-  if (fetch.status !== 0) {
-    process.stdout.write(
-      'pre-push test: fetch failed, using the local origin/main\n',
-    )
-  }
   const diff = spawnSync(
     'git',
     ['diff', '--name-only', '--no-renames', 'origin/main...HEAD'],
     { encoding: 'utf8' },
   )
-  if (diff.status !== 0) {
-    process.stdout.write('pre-push test: could not diff against origin/main\n')
-    return undefined
+  return readDiff(fetch, diff)
+}
+
+/**
+ * What the job hands Vitest, and what it prints first.
+ * @param {ReturnType<typeof selectTests>} selection The tests to run.
+ * @param {{ VITEST_MAX_WORKERS?: string }} env The workers `pickCheck` set.
+ * @param {string} reporter The path of this module, Vitest's second reporter.
+ * @returns {{ args: string[], lines: string[] }} Vitest's arguments, and a
+ *   line for the worker cap and for the mode, with the list for content.
+ */
+export function plan(selection, env, reporter) {
+  const workers =
+    env.VITEST_MAX_WORKERS ?
+      [
+        `pre-push test: ${env.VITEST_MAX_WORKERS} Vitest workers, the machine is loaded\n`,
+      ]
+    : []
+  const tail = ['--reporter=minimal', `--reporter=${reporter}`]
+  if (selection.mode === 'content') {
+    const list = selection.tests.map((test) => `  ${test}\n`).join('')
+    return {
+      args: ['run', ...selection.tests, ...tail],
+      lines: [
+        ...workers,
+        `pre-push test: content-only diff, running the changed tests and the guards:\n${list}`,
+      ],
+    }
   }
-  const files = diff.stdout.split('\n').filter(Boolean)
-  if (files.length === 0) {
-    process.stdout.write('pre-push test: empty diff against origin/main\n')
+  return {
+    args: ['run', '--changed', 'origin/main', ...tail],
+    lines: [
+      ...workers,
+      'pre-push test: not content-only, running the tests the diff reaches (--changed origin/main)\n',
+    ],
   }
-  return files
+}
+
+/**
+ * How the job ends after Vitest.
+ * @param {{ status: number | null, error?: Error }} result The Vitest run.
+ * @returns {{ code: number, stderr: string }} The exit code, Vitest's own or
+ *   1, and a hint to run `npm ci` when Vitest could not start.
+ */
+export function outcome(result) {
+  const stderr =
+    result.error ?
+      `pre-push test: could not start Vitest (${result.error.message}); run npm ci\n`
+    : ''
+  return { code: result.status ?? 1, stderr }
 }
 
 function main() {
   const { env } = pickCheck(os.loadavg()[0], os.availableParallelism())
-  if (env.VITEST_MAX_WORKERS) {
-    process.stdout.write(
-      `pre-push test: ${env.VITEST_MAX_WORKERS} Vitest workers, the machine is loaded\n`,
-    )
-  }
-  const selection = selectTests(branchFiles() ?? [])
-  if (selection.mode === 'content') {
-    const list = selection.tests.map((test) => `  ${test}\n`).join('')
-    process.stdout.write(
-      `pre-push test: content-only diff, running the changed tests and the guards:\n${list}`,
-    )
-  } else {
-    process.stdout.write(
-      'pre-push test: not content-only, running the tests the diff reaches (--changed origin/main)\n',
-    )
-  }
-  const pick =
-    selection.mode === 'content' ?
-      selection.tests
-    : ['--changed', 'origin/main']
-  const result = spawnSync(
-    './node_modules/.bin/vitest',
-    [
-      'run',
-      ...pick,
-      '--reporter=minimal',
-      `--reporter=${import.meta.filename}`,
-    ],
-    { stdio: 'inherit', env: { ...process.env, ...env } },
-  )
-  if (result.error) {
-    process.stderr.write(
-      `pre-push test: could not start Vitest (${result.error.message}); run npm ci\n`,
-    )
-  }
-  process.exit(result.status ?? 1)
+  const { files, notes } = branchFiles()
+  const { args, lines } = plan(selectTests(files), env, import.meta.filename)
+  process.stdout.write([...notes, ...lines].join(''))
+  const result = spawnSync('./node_modules/.bin/vitest', args, {
+    stdio: 'inherit',
+    env: { ...process.env, ...env },
+  })
+  const { code, stderr } = outcome(result)
+  process.stderr.write(stderr)
+  process.exit(code)
 }
 
 if (isMain(import.meta)) {

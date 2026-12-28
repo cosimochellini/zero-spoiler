@@ -17,6 +17,9 @@ import {
   failureLines,
   GUARDS,
   isContent,
+  outcome,
+  plan,
+  readDiff,
   selectTests,
   TRANSLATE,
 } from './pre-push-test.mjs'
@@ -163,6 +166,83 @@ describe('selectTests', () => {
     expect(isContent('src/i18n/translate.ts')).toBe(false)
     expect(isContent('lefthook.yml')).toBe(false)
     expect(isContent('scripts/pre-push-test.test.mjs')).toBe(true)
+  })
+})
+
+describe('readDiff', () => {
+  it('lists the files and prints nothing when fetch and diff work', () => {
+    expect(
+      readDiff({ status: 0 }, { status: 0, stdout: 'docs/a.md\nsrc/b.ts\n' }),
+    ).toEqual({ files: ['docs/a.md', 'src/b.ts'], notes: [] })
+  })
+
+  it('says when the fetch failed and the diff is empty', () => {
+    expect(readDiff({ status: 1 }, { status: 0, stdout: '' })).toEqual({
+      files: [],
+      notes: [
+        'pre-push test: fetch failed, using the local origin/main\n',
+        'pre-push test: empty diff against origin/main\n',
+      ],
+    })
+  })
+
+  it('says when Git could not diff, and lists no file', () => {
+    expect(readDiff({ status: 0 }, { status: 128, stdout: '' })).toEqual({
+      files: [],
+      notes: ['pre-push test: could not diff against origin/main\n'],
+    })
+  })
+})
+
+describe('plan', () => {
+  const tail = ['--reporter=minimal', '--reporter=/r.mjs']
+
+  it('hands Vitest the short list and prints it', () => {
+    expect(
+      plan(
+        { mode: 'content', tests: ['src/a.test.ts', ...GUARDS] },
+        {},
+        '/r.mjs',
+      ),
+    ).toEqual({
+      args: ['run', 'src/a.test.ts', ...GUARDS, ...tail],
+      lines: [
+        `pre-push test: content-only diff, running the changed tests and the guards:\n${[
+          'src/a.test.ts',
+          ...GUARDS,
+        ]
+          .map((test) => `  ${test}\n`)
+          .join('')}`,
+      ],
+    })
+  })
+
+  it('hands Vitest --changed for code, and names the worker cap', () => {
+    expect(
+      plan({ mode: 'changed' }, { VITEST_MAX_WORKERS: '2' }, '/r.mjs'),
+    ).toEqual({
+      args: ['run', '--changed', 'origin/main', ...tail],
+      lines: [
+        'pre-push test: 2 Vitest workers, the machine is loaded\n',
+        'pre-push test: not content-only, running the tests the diff reaches (--changed origin/main)\n',
+      ],
+    })
+  })
+})
+
+describe('outcome', () => {
+  it("keeps Vitest's exit code and prints nothing", () => {
+    expect(outcome({ status: 3 })).toEqual({ code: 3, stderr: '' })
+  })
+
+  it('fails with a hint when Vitest could not start', () => {
+    expect(outcome({ status: null, error: new Error('spawn ENOENT') })).toEqual(
+      {
+        code: 1,
+        stderr:
+          'pre-push test: could not start Vitest (spawn ENOENT); run npm ci\n',
+      },
+    )
   })
 })
 
