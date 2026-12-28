@@ -146,6 +146,26 @@ const ME6_340 = `${ADWD_AWOIAF}68`
 const ME6_342 = `${ADWD_AWOIAF}70`
 const ME6_343 = `${ADWD_AWOIAF}71`
 
+// Tyrion’s road and the Golden Company in the sixth stage (#1978): the
+// Tyrion, Lost Lord, Griffin Reborn and Victarion chapters of A Dance with
+// Dragons, by site chapter.
+const ROAD6_273 = `${ADWD_AWOIAF}1`
+const ROAD6_277 = `${ADWD_AWOIAF}5`
+const ROAD6_280 = `${ADWD_AWOIAF}8`
+const ROAD6_286 = `${ADWD_AWOIAF}14`
+const ROAD6_290 = `${ADWD_AWOIAF}18`
+const ROAD6_294 = `${ADWD_AWOIAF}22`
+const ROAD6_296 = `${ADWD_AWOIAF}24`
+const ROAD6_299 = `${ADWD_AWOIAF}27`
+const ROAD6_305 = `${ADWD_AWOIAF}33`
+const ROAD6_312 = `${ADWD_AWOIAF}40`
+const ROAD6_319 = `${ADWD_AWOIAF}47`
+const ROAD6_328 = `${ADWD_AWOIAF}56`
+const ROAD6_329 = `${ADWD_AWOIAF}57`
+const ROAD6_333 = `${ADWD_AWOIAF}61`
+const ROAD6_335 = `${ADWD_AWOIAF}63`
+const ROAD6_338 = `${ADWD_AWOIAF}66`
+
 /** The sixth stage's notes, by character; its chronicle children fill it. */
 export const GAME_OF_THRONES_STAGE_6_SOURCES = {
   // King’s Landing (#1972).
@@ -2117,6 +2137,27 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
       source: EPISODE_55,
       note: 'Show: the Vaes Dothrak synopsis (GOT605): the two banishments and returns, the greyscale, his plan to take his own life well before it envelops him, then the confession of love, the command to find a cure and return when she conquers Westeros, Daenerys and Daario leading the horde back to Meereen. No chapter of A Dance with Dragons is listed for it, so 344 orders it, as his show role of 55 is.',
     },
+    // Tyrion’s road and the Golden Company (#1978).
+    '55:299': {
+      source: ROAD6_299,
+      note: 'Books: the cached synopsis of Chapter 27 (Tyrion VII): the arrival in Volantis, Tyrion in chains to pass as a slave, Tyrion naming Jorah and his work for Varys, the claim that they are allies, Jorah unmoved, Tyrion chained to the wall for the night, the swift passage to Meereen and Daenerys, his wish to serve her, his correcting the widow’s rumours of her, the knife-wielding dwarf stopped with ease, the cog for Qarth; the Tyrion VI synopsis (Chapter 22) for the Selhorys brothel. The inn and the gloves are left out. The Door (55) lists the chapter and orders it, as Jorah’s relationships of 55 / 299 (#1969) are.',
+    },
+    '56:312': {
+      source: ROAD6_312,
+      note: 'Books: the cached synopsis of Chapter 40 (Tyrion IX): the becalmed cog, the storm and the broken mast, Moqorro and others swept overboard, the captain dead, nineteen days adrift, the sail and the hope it brings, Jorah realising it is a slaver. The step rule gives 56, as Jorah’s relationships of 56 / 312 (#1969) are.',
+    },
+    '57:319': {
+      source: ROAD6_319,
+      note: 'Books: the cached synopsis of Chapter 47 (Tyrion X): Jorah brought to the block behind the dwarfs, his fight against the slavers, three of them killed, the beating that left his face almost unrecognisable, the fight going out of him at the news of Daenerys’s wedding to Hizdahr (the page cites Daenerys VII, Chapter 43, site 315, for the wedding), Tyrion talking the overseer into buying him for the show. The step rule gives 57, as Jorah’s relationships of 57 / 319 (#1969) are.',
+    },
+    '58:329': {
+      source: ROAD6_329,
+      note: 'Books: the cached synopsis of Chapter 57 (Tyrion XI): Yezzan dying of the bloody flux, Scar (unfiled) giving them Jorah to help fetch water, the well, Tyrion leading them to the Second Sons instead of back, Plumm recognising Jorah, and Tyrion persuading Plumm to let both join instead of killing him for a lordship from Cersei. The step rule gives 58, as Jorah’s runaway role and relationships of 58 / 329 are.',
+    },
+    '60:338': {
+      source: ROAD6_338,
+      note: 'Books: the cached synopsis of Chapter 66 (Tyrion XII): Tyrion and Jorah in the Second Sons under Plumm, Jorah found in a random assortment of armour that he claims is of decent quality while Tyrion and Penny look for armour, and the two agreeing that the company will lose the coming battle. The step rule gives 60, as Jorah’s sellsword role and relationships of 60 / 338 are.',
+    },
   },
   'daario-naharis': {
     '51:344': {
@@ -2173,7 +2214,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
       source: EPISODE_54,
       note: 'Show: the Meereen synopsis (GOT604): the envoys by sea, Tyrion’s former slave master (Yezzan, whose show name is pending), Razdal mo Eraz and a triarch of Volantis, the money to leave Slaver’s Bay, the seven-year grace period with compensation in exchange for ending support for the Sons of the Harpy, Grey Worm and Missandei insisting on abolition, the freedmen in the throne room, the public backing, the private warning. The episode page lists Daenerys VIII (322) for the peace with Yunkai, which orders it, as the Meereen show cards of 54 are.',
     },
-    '55:299': {
+    '55:episode': {
       source: EPISODE_55,
       note: 'Show: the Meereen synopsis (GOT605): the tenuous peace, convincing the Meereenese that all is done with Daenerys’s blessing, the masters and Tyrion’s and Varys’s foreign status, the invitation to the High Priestess of the Red Temple of Volantis (her name is pending), Daenerys as the Prince That Was Promised, Varys’s scepticism, the second-rate sorcerer and the voice in the flames, Varys shaken, the preachers and priests best suited to the task. The episode page lists Tyrion VII (299) for the red priest of Volantis who preaches about Daenerys, which orders it, as the Meereen show cards of 55 are.',
     },
@@ -2188,6 +2229,55 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     '60:344': {
       source: EPISODE_60,
       note: 'Show: the Meereen synopsis (GOT610): the failed consolation, how easily she dismissed someone who loves her, not the first man to love her and not the last, his rule of Meereen defended, his belief in her, the Hand of the Queen brooch, the kneeling, the flagship. No chapter of A Dance with Dragons is listed for it, so 344 orders it, as his show role of 60 is.',
+    },
+    // Tyrion’s road and the Golden Company (#1978).
+    '51:273': {
+      source: ROAD6_273,
+      note: 'Books: the cached synopsis of Chapter 1 (Tyrion I): drunk in the cabin, the guilt over his father’s murder, Tysha, the passage owed to Varys, his wish to go to Dorne and raise Myrcella to the Iron Throne, the barrel, Illyrio’s house in Pentos, the poisonous mushrooms he picks, the dinner of mushrooms, Illyrio eating some, the saviour from across the sea and the dragon with three heads. The courtesan, the servants and Stannis are left out. No season-6 episode lists the chapter, so the step rule gives 51, as Tyrion’s relationships of 51 / 273 (#1969) are.',
+    },
+    '51:277': {
+      source: ROAD6_277,
+      note: 'Books: the cached synopsis of Chapter 5 (Tyrion II): the litter out of Pentos, the meeting with Daenerys in Volantis, Tyrion’s question, which Illyrio does not answer, Daenerys young and fearful, the master of coin, the thieves of Pentos, the Golden Company persuaded days later, and his thoughts of Shae and Tysha at the end. The sellsword stays unnamed: Griff’s book record opens at 280. Hugor of the Hill and the High Septon are left out. The step rule gives 51, as Tyrion’s relationships of 51 / 277 (#1969) are; the show’s Tyrion stories at 41, 42 and 52 / 277 are other pairs.',
+    },
+    '52:280': {
+      source: ROAD6_280,
+      note: 'Books: the cached synopsis of Chapter 8 (Tyrion III): the hand-off at dawn, the name Yollo, the test of book learning with Haldon, Duck’s tale of his knighting by Griff, the poleboat at Ghoyan Drohe with the boy and his father Griff, the letter of Tyrion’s crimes, Griff’s mistrust, the promise to serve Daenerys, the question whether the dragons are a sailor’s tale, the threat to his tongue, and the doubt that Griff is a common sellsword because he reads and knighted Duck. The boy is only “Griff’s son”: Young Griff opens at 296, and no story says who either is before 290. The false name Hugor Hill and the river pirates are left out. The step rule gives 52, as Tyrion’s relationships of 52 / 280 (#1969) are.',
+    },
+    '52:286': {
+      source: ROAD6_286,
+      note: 'Books: the cached synopsis of Chapter 14 (Tyrion IV): Tyrion in motley as the fool, no wine, the task of writing down his dragonlore, the septa bathing and the marks of childbirth, Duck shouldered into the river during the boy’s sword training, Tyrion thrown overboard for laughing, Haldon’s lessons, the cyvasse wager of information that Haldon loses, and the giant turtle. The septa is unnamed, as Lemore opens at 294; the boy is only Griff’s son. Yandry, Ysilla and the ruins of Ny Sar are left out. No season-6 episode lists the chapter, so the step rule 51 + ⌊10 × (286 − 272) ÷ 73⌋ = 52 orders it; Tyrion’s relationships have no snapshot here (#1969).',
+    },
+    '53:290': {
+      source: ROAD6_290,
+      note: 'Books: the cached synopsis of Chapter 18 (Tyrion V): the fog, the ruins of Chroyane, the japes turning to unease, Griff ordering the boy below with the septa, Tyrion revealing what he has deduced of the boy and of Griff, his Lannister roots, no time to discuss it, the stone men, Tyrion helping to protect the prince and dragged into the water. The boy is hedged as Tyrion’s guess, as #1969’s cards are (“takes the boy … for Prince Aegon”); Griff’s name opens here (`shortNames` at 290). The septa is unnamed, as Lemore opens at 294. The step rule gives 53, as Tyrion’s relationships of 53 / 290 (#1969) are.',
+    },
+    '54:294': {
+      source: ROAD6_294,
+      note: 'Books: the cached synopsis of Chapter 22 (Tyrion VI): Tyrion waking at Selhorys, rescued by Jon Connington, the prince forbidding the crew to throw him overboard, the vinegar against greyscale, the cyvasse game, the tanner’s son Varys substituted in the cradle, the advice to sail for Westeros instead of going east, the game won, Haldon and the news in town, the brothel and the Westerosi man who takes him prisoner; the Lemore page, citing Chapter 22, for the water forced from his lungs and Haldon’s washing. The boy is hedged (“calls himself”), as he opens at 296; his captor stays a stranger until Tyrion names Jorah at 299. The step rule gives 54, as Tyrion’s captive role and relationships of 54 / 294 are.',
+    },
+    '55:chapter': {
+      source: ROAD6_299,
+      note: 'Books: the cached synopsis of Chapter 27 (Tyrion VII): the chains to pass as a slave, Tyrion naming Jorah and his work for Varys, his own errand for Varys, Jorah unmoved, the news of the Golden Company heading west, the widow, the request for passage, the knife-wielding dwarf stopped by Jorah, her brother beheaded in Tyrion’s place, the cog for Qarth and the message from the slaves; the widow’s page for her distrust and her relenting when Tyrion speaks honestly, before the attack. The girl is unnamed: Penny stays pending, as in #1957. The inn and the gloves are left out. The Door (55) lists the chapter and orders it, as Tyrion’s relationships of 55 / 299 (#1969) are. Keyed 55:chapter: the Meereen group’s show story of 55 shares the pair.',
+    },
+    '55:305': {
+      source: ROAD6_305,
+      note: 'Books: the cached synopsis of Chapter 33 (Tyrion VIII): the Selaesori Qhoran bound for Qarth, Moqorro’s evening prayer, dragons in the flames with Tyrion in the middle, the apology over her brother and the blame put on Cersei, the girl storming off, the storm, her saying she does not truly blame him, the time they spend together, the coast of Valyria, the others seeking Daenerys and the tall twisted thing with ten arms on a sea of blood. The girl is unnamed (Penny pending). The Door (55) lists the chapter and orders it, as Tyrion’s relationships of 55 / 305 (#1969) are.',
+    },
+    '56:312': {
+      source: ROAD6_312,
+      note: 'Books: the cached synopsis of Chapter 40 (Tyrion IX): becalmed, Tyrion jousting on the girl’s pig for the crew, the ship moving at last into the storm Moqorro had foreseen, the broken mast, Moqorro and others swept overboard, the captain and the cook dead, Tyrion’s splinter wound, nineteen days adrift, the sail and Jorah realising it is a slaver. The Gulf of Grief is left unnamed. The step rule gives 56, as Tyrion’s relationships of 56 / 312 (#1969) are.',
+    },
+    '57:319': {
+      source: ROAD6_319,
+      note: 'Books: the cached synopsis of Chapter 47 (Tyrion X): the sale in the Yunkish camp near Meereen, the Westerosi sellsword who tries to buy them, Yezzan buying Tyrion and the girl, Jorah beaten for fighting the slavers, the overseer talked into buying him for the show, the collars in the pavilion, the joust for the guests, the cyvasse wins with Yezzan betting, and the joust to be repeated in Daznak’s Pit. The sellsword stays unnamed: Ben Plumm opens at 329. The overseer (Nurse) and Sweets are unfiled. The step rule gives 57, as Tyrion’s relationships of 57 / 319 (#1969) are.',
+    },
+    '58:329': {
+      source: ROAD6_329,
+      note: 'Books: the cached synopsis of Chapter 57 (Tyrion XI): Yezzan dying of the bloody flux, the healer and the clean water, the errand to the well with Penny and Jorah, the slaves’ rumours of Daenerys flying off or dying at Daznak’s Pit, the escape while Yezzan is dying, the Second Sons’ tents, the dwarf Plumm wished to buy, Plumm’s house and Targaryen blood, Plumm recognising Jorah, and the persuasion to let them join instead of taking Tyrion’s head to Cersei for a lordship. The overseer stays unnamed (Nurse is unfiled), and Scar is left out. The step rule gives 58, as Tyrion’s runaway role and relationships of 58 / 329 are.',
+    },
+    '60:338': {
+      source: ROAD6_338,
+      note: 'Books: the cached synopsis of Chapter 66 (Tyrion XII): the agreement to join, the promises of gold to the officers and to Plumm the hundred thousand dragons, land and a lordship, the register signed in blood, the armour, the girl’s signs of the flux, her grief for the hog and the dog and Tyrion hiding their likely slaughter, Jorah in a mismatch of armour, the dream of jousting with her brother and the slap, the losing side and the company to turn again. The number of notes is left out, as the chapter page and the Ben Plumm page differ. The step rule gives 60, as Tyrion’s sellsword role and relationships of 60 / 338 are.',
     },
   },
   'rhaegal': {
@@ -2516,6 +2606,149 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     '59:335': {
       source: ME6_335,
       note: 'Books: Chapter 63 of A Dance with Dragons (site 335), cached synopsis: the burned arm stronger than ever, the crew’s unease, the red god’s help, the captured ships and the prophecies, the seven Lysene bed slaves burned for the Drowned God and R’hllor, the favourable wind, sixty ships, the glyphs on Euron’s horn, no mortal man can blow it and live. The horn’s name, what it does to dragons and the two-gods quote are left out, as only quotations give them. No season-6 episode lists the chapter, so the step rule 51 + ⌊10 × (335 − 272) ÷ 73⌋ = 59 orders it.',
+    },
+  },
+  // Tyrion’s road and the Golden Company (#1978).
+  'illyrio-mopatis': {
+    '51:273': {
+      source: ROAD6_273,
+      note: 'Books: the cached synopsis of Chapter 1 (Tyrion I): Tyrion carried off the ship in a barrel to Illyrio’s house in Pentos, his passage owed to Varys, the dish of mushrooms, the goading, Illyrio eating some himself, the question of Tyrion’s intentions, Stannis at the Wall, Myrcella in Dorne, a saviour from across the sea, the dragon with three heads. Illyrio’s courtesan is left out. No season-6 episode lists the chapter, so the step rule 51 + ⌊10 × (273 − 272) ÷ 73⌋ = 51 orders it, as Illyrio’s relationships of 51 / 273 (#1969) are.',
+    },
+    '51:277': {
+      source: ROAD6_277,
+      note: 'Books: the cached synopsis of Chapter 5 (Tyrion II): the litter out of Pentos toward the Rhoyne, Tyrion and a sellsword to meet Daenerys in Volantis while Illyrio smooths the way, Tyrion’s suspicion, Daenerys young and fearful in Illyrio’s house, the post of master of coin Viserys promised, the two thieves of Pentos, and, days later, the Golden Company persuaded to break its contract with Myr. The sellsword stays unnamed: Griff’s book record opens at 280. The guards on her door and Illyrio’s second wife are left out. No season-6 episode lists the chapter, so the step rule gives 51, as Illyrio’s relationships of 51 / 277 (#1969) are.',
+    },
+    '52:280': {
+      source: ROAD6_280,
+      note: 'Books: the cached synopsis of Chapter 8 (Tyrion III): the litter stopped at dawn, Haldon and Duck taking on Illyrio’s supplies and the dwarf, Illyrio giving his name as Yollo, the ride to the river, the letter from Illyrio that Griff reads on the boat; Illyrio’s card on Tyrion (#1969) for the hand-off to go on with Griff to Daenerys. Haldon and Duck are not called halfmaester and knight here, as only the book’s later scenes show them so to Illyrio’s side. The step rule gives 52, as Illyrio’s relationships of 52 / 280 (#1969) are.',
+    },
+  },
+  'griff': {
+    '52:280': {
+      source: ROAD6_280,
+      note: 'Books: the cached synopsis of Chapter 8 (Tyrion III): the poleboat at Ghoyan Drohe, the boy and his father Griff aboard, Haldon and Duck bringing Illyrio’s supplies and the dwarf, the letter telling of Tyrion’s murder of his father, Griff’s mistrust, the promise to serve Daenerys, the question whether the dragons are a sailor’s tale, the threat to his tongue, and Tyrion’s doubt that Griff is an ordinary sellsword, as he reads and knighted Duck himself. Nothing says who Griff or his son is before 290. The step rule gives 52, Griff’s gate, as his relationships of 52 / 280 (#1969) are.',
+    },
+    '52:286': {
+      source: ROAD6_286,
+      note: 'Books: the cached synopsis of Chapter 14 (Tyrion IV): the ban on wine, the dragonlore Tyrion must write down for Griff, the motley and the fool’s role, Duck training the boy, Griff shoulder-charging Duck into the river and throwing the laughing Tyrion overboard. The boy is only Griff’s son. No season-6 episode lists the chapter, so the step rule 51 + ⌊10 × (286 − 272) ÷ 73⌋ = 52 orders it; Griff’s relationships have no snapshot here (#1969).',
+    },
+    '53:290': {
+      source: ROAD6_290,
+      note: 'Books: the cached synopsis of Chapter 18 (Tyrion V): the fog, the ruins of Chroyane, Griff fearing an attack and ordering the boy below with the septa, Tyrion revealing what he has deduced of the boy and of Griff as Jon Connington, the former Hand, his own Lannister roots, no time to discuss it, the stone men and Tyrion dragged into the water. Tyrion’s guess is hedged, as #1969’s cards are; the septa is unnamed, as Lemore opens at 294. The step rule gives 53, as Griff’s identity step and relationships of 53 / 290 are.',
+    },
+    '54:294': {
+      source: ROAD6_294,
+      note: 'Books: the cached synopsis of Chapter 22 (Tyrion VI): Tyrion rescued by Jon Connington, the vinegar against greyscale, the boat docked at Selhorys under threat of a khalasar, the prince kept aboard, Haldon sent into the town for information with Tyrion, the Westerosi stranger who takes Tyrion prisoner; the Haldon page, citing Chapter 22, for Griff sending Haldon, and the Lemore page for her part in the treatment. The step rule gives 54, as Griff’s relationships of 54 / 294 (#1969) are.',
+    },
+    '54:296': {
+      source: ROAD6_296,
+      note: 'Books: the cached synopsis of Chapter 24 (The Lost Lord): Connington going on to Volon Therys after Tyrion’s disappearance with Haldon and the prince, the camp of the Golden Company, the prince presented as Rhaegar’s son, the officers’ dismay that Daenerys stays in Meereen, the commander’s other offers, Aegon’s proposal, first Tyrion’s, to sail for Westeros, every officer but the commander enthusiastic, Connington satisfied in his quarters, his hope to see his ward on the Iron Throne and the greyscale spreading in his hand; the Lemore page, citing Chapter 24, for her displeasure. The commander stays unnamed: Harry Strickland opens at 333. The step rule gives 54, as Griff’s affiliation step and relationships of 54 / 296 are.',
+    },
+    '59:333': {
+      source: ROAD6_333,
+      note: 'Books: the cached synopsis of Chapter 61 (The Griffin Reborn): the landing at Cape Wrath, Griffin’s Roost taken unawares with four men lost, the maester thrown from his tower, Jon leaving the officers for the battlements, Stoney Sept and its cost to Rhaegar, the vow not to fail Aegon as he failed his father, the staff swearing loyalty, Haldon’s marriage proposal refused, the greyscale treated with wine in private, the prince arriving four days later with Duck as first of his Kingsguard against Jon’s advice, Storm’s End in ten days, and the prince to lead the attack. Ronnet’s kin and Stannis are left out. The step rule gives 59, as Griff’s lordship step and relationships of 59 / 333 are.',
+    },
+  },
+  'young-griff': {
+    '54:296': {
+      source: ROAD6_296,
+      note: 'Books: the cached synopsis of Chapter 24 (The Lost Lord): the camp near Volon Therys, the young man presented as Prince Aegon, son of Rhaegar, the officers’ dismay at Daenerys staying in Meereen, his proposal, earlier Tyrion’s, to sail for Westeros with hope of support from Dorne and Daenerys crossing to join him, every officer enthusiastic but the commander, the tour of the camp. He is “presented as”, as his record’s summary says. The commander stays unnamed (Harry Strickland opens at 333). The Lost Lord is his gate; the step rule gives 54, as his relationships of 54 / 296 (#1969) are.',
+    },
+    '59:333': {
+      source: ROAD6_333,
+      note: 'Books: the cached synopsis of Chapter 61 (The Griffin Reborn): the prince arriving four days later with Duck, the first of his Kingsguard, Jon’s argument for men of renown or younger sons of great lords, the prince wanting men willing to die for him, the plan to take Storm’s End in ten days, the prince agreeing and leading the attack himself. The Kingslayer comparison is left out. The step rule gives 59, as his landing step and relationships of 59 / 333 are.',
+    },
+  },
+  'haldon': {
+    '52:280': {
+      source: ROAD6_280,
+      note: 'Books: the cached synopsis of Chapter 8 (Tyrion III): Haldon Halfmaester and Duck taking on Illyrio’s supplies and the dwarf called Yollo, the ride, the test of book knowledge, the boat at Ghoyan Drohe; the Haldon page, citing Chapter 8, for Tyrion’s caution around him. The step rule gives 52, Haldon’s gate, as his relationships of 52 / 280 (#1969) are.',
+    },
+    '52:286': {
+      source: ROAD6_286,
+      note: 'Books: the cached synopsis of Chapter 14 (Tyrion IV): Haldon educating the boy in geometry, languages and history with Tyrion joining, the cyvasse game, Tyrion never having beaten him, the wager of information for want of coin, Haldon taking the bet and losing; the Haldon page, citing Chapter 14, for his confidence. The boy is only Griff’s son. No season-6 episode lists the chapter, so the step rule 51 + ⌊10 × (286 − 272) ÷ 73⌋ = 52 orders it; Haldon’s relationships have no snapshot here (#1969).',
+    },
+    '54:294': {
+      source: ROAD6_294,
+      note: 'Books: the cached synopsis of Chapter 22 (Tyrion VI): Haldon taking Tyrion into Selhorys, the inn and the bribed customs officer, Daenerys still in Meereen, the Yunkish propaganda and bribes to Volantis, the red priests supporting her, the brothel and the stranger; the Haldon page, citing Chapter 22, for the pricked toes and fingers and for Griff sending him, and the Lemore page for her help with the vinegar. Qavo Nogarys and Benerro are unfiled. The step rule gives 54, as Haldon’s relationships of 54 / 294 (#1969) are.',
+    },
+    '59:333': {
+      source: ROAD6_333,
+      note: 'Books: the cached synopsis of Chapter 61 (The Griffin Reborn): Haldon interpreting the letters to learn where the scattered company is, his suggestion to offer the hands of the prince and of Jon in marriage, Jon’s refusal; the Haldon page, citing Chapter 61, for the castle maester’s duties after the maester was killed. The step rule gives 59, as Haldon’s acting maester step and relationships of 59 / 333 are.',
+    },
+  },
+  'duck': {
+    '52:280': {
+      source: ROAD6_280,
+      note: 'Books: the cached synopsis of Chapter 8 (Tyrion III): Rolly Duckfield with Haldon at the litter, the dwarf, the tales of river pirates and the Shrouded Lord, the story of his knighting by Griff and of his unusual name, Ghoyan Drohe; Griff’s card on Duck (#1969) for Griff taking him on. His full name is left out, as the record is Duck. The step rule gives 52, Duck’s gate, as his relationships of 52 / 280 (#1969) are.',
+    },
+    '52:286': {
+      source: ROAD6_286,
+      note: 'Books: the cached synopsis of Chapter 14 (Tyrion IV): breaking their fast, Duck training the boy with swords, Griff shoulder-charging Duck into the river, Tyrion laughing and thrown overboard. The boy is only Griff’s son. No season-6 episode lists the chapter, so the step rule 51 + ⌊10 × (286 − 272) ÷ 73⌋ = 52 orders it; Duck’s relationships have no snapshot here (#1969).',
+    },
+    '59:333': {
+      source: ROAD6_333,
+      note: 'Books: the cached synopsis of Chapter 61 (The Griffin Reborn): the prince arriving four days later with Duck, the first member of his Kingsguard, Jon’s disapproval, men of renown, knights willing to die for the prince; the Rolly Duckfield page, citing Chapter 61, for his part in the landing and Jon thinking him solid and true. The step rule gives 59, as Duck’s Kingsguard step and relationships of 59 / 333 are.',
+    },
+  },
+  'lemore': {
+    '54:294': {
+      source: ROAD6_294,
+      note: 'Books: the cached synopsis of Chapter 22 (Tyrion VI) for the rescue, the vinegar and Selhorys; the Lemore page, citing Chapter 22, for the water forced from his lungs, the help with the vinegar, the white septa’s robes put off for a merchant’s daughter’s dress because the city worships R’hllor, and Tyrion unable to work out who she is. Tyrion IV and V (286, 290) show her unnamed, before her gate. The step rule gives 54, Lemore’s gate, as her relationships of 54 / 294 (#1969) are.',
+    },
+    '54:296': {
+      source: ROAD6_296,
+      note: 'Books: the cached synopsis of Chapter 24 (The Lost Lord) for the camp and the presentation; the Lemore page, citing Chapter 24, for the title Lady, her displeasure at the reveal, and Jon fond of her but not needing her approval. Her septa’s robes and the stormlands are left for later chapters. The step rule gives 54, as her relationships of 54 / 296 (#1969) are.',
+    },
+  },
+  'widow-of-the-waterfront': {
+    '55:299': {
+      source: ROAD6_299,
+      note: 'Books: the cached synopsis of Chapter 27 (Tyrion VII): the widow, a former slave and widow of a triarch, sympathetic to Daenerys, Jorah’s request for passage, her distrust, the attack of the dwarf girl, the cog for Qarth and Benerro’s vision, the message from the slaves; her page, citing Chapter 27, for the gloves, the news of the Golden Company, her relenting when Tyrion speaks honestly, the girl given wine and new clothes, and Volantis being unsafe for dwarfs. Benerro is unfiled and stays “the high priest”. The Door (55) lists the chapter and orders it; it is her gate, as her relationships of 55 / 299 (#1969) are.',
+    },
+  },
+  'moqorro': {
+    '55:305': {
+      source: ROAD6_305,
+      note: 'Books: the cached synopsis of Chapter 33 (Tyrion VIII): the evening prayer Moqorro leads, dragons in the flames with Tyrion in the middle, the coast of Valyria, the others seeking Daenerys, the shadows and the tall twisted thing with one black eye and ten arms on a sea of blood; the Moqorro page, citing Chapter 33, for Benerro sending him to Daenerys and the five soldiers of the Fiery Hand, here “soldiers of the temple”. The Door (55) lists the chapter and orders it; it is his gate, as his relationships of 55 / 305 (#1969) are.',
+    },
+    '56:312': {
+      source: ROAD6_312,
+      note: 'Books: the cached synopsis of Chapter 40 (Tyrion IX): the becalmed cog, the ship moving, the storm front, Moqorro declaring it the storm of his visions and the reason the ship will not reach Qarth, the broken mast, Moqorro and others swept overboard. The step rule gives 56, as his missing step and relationships of 56 / 312 are.',
+    },
+    '57:328': {
+      source: ROAD6_328,
+      note: 'Books: the cached synopsis of Chapter 56 (The Iron Suitor): the Grief happening upon Moqorro, swept overboard from the Selaesori Qhoran, the claim that Victarion will die unless the priest helps him, the healing, the maester killed; the Moqorro page, citing Chapter 56, for the ten days, the wreckage, the ironborn wanting him dead and his calm. The page also has Moqorro ask for the maester’s death; the story keeps the synopsis, where Victarion has him killed, as the Meereen group’s Victarion story and #1969’s card do. The Broken Man (57) lists the chapter and orders it, as his alive step and relationships of 57 / 328 are.',
+    },
+    '59:335': {
+      source: ROAD6_335,
+      note: 'Books: the cached synopsis of Chapter 63 (Victarion’s Chapter 63): the crew’s unease at Moqorro, the captured ships and his prophecies, sixty ships, the seven Lysene bed slaves burned for the Drowned God and R’hllor, the favourable wind, the glyphs on the horn Euron gave him, no mortal man can blow it and live, the claim with blood; the Moqorro page, in its account of the same voyage, for binding dragons to his will. The horn’s name and the new robes are left out (the robes’ chapter is an owner check of #1958). The step rule gives 59, as his relationships of 59 / 335 (#1969) are.',
+    },
+  },
+  'yezzan-zo-qaggaz': {
+    '57:319': {
+      source: ROAD6_319,
+      note: 'Books: the cached synopsis of Chapter 47 (Tyrion X): Tyrion and Penny sold to Yezzan, immensely fat, the Westerosi sellsword who tries to buy them, Jorah bought at Tyrion’s urging through Nurse, the pavilion and his other treasures, the collars, the joust for the guests including Yurkhaz zo Yunzak, the cyvasse bets and the joust to be repeated in Daznak’s Pit; the Yezzan page, citing Chapter 47, for the bidding war. The sellsword captain stays unnamed (Ben Plumm opens at 329); Nurse, Sweets and Yurkhaz are unfiled. It is his gate; the step rule gives 57, as his relationships of 57 / 319 (#1969) are.',
+    },
+    '58:329': {
+      source: ROAD6_329,
+      note: 'Books: the cached synopsis of Chapter 57 (Tyrion XI): Yezzan dying of the bloody flux, the healer and the clean water, Nurse dead of the flux the night before, Scar sending Tyrion and Penny with Jorah, the well, and the escape to the Second Sons while Yezzan is on the verge of death. Nurse and Scar are unfiled. His death is told at 332 and stays out. The step rule gives 58, as his ill step and relationships of 58 / 329 are.',
+    },
+  },
+  'ben-plumm': {
+    '58:329': {
+      source: ROAD6_329,
+      note: 'Books: the cached synopsis of Chapter 57 (Tyrion XI): the Second Sons’ tents, the dwarf Plumm wished to buy brought to the captain, Tyrion revealing he knows that Plumm knows who he is, House Plumm and its Targaryen blood, Plumm recognising Jorah, the lordship from Cersei refused for a place in the company, the game of cyvasse; the Ben Plumm page for his going over to Yunkai. It is his gate; the step rule gives 58, as his relationships of 58 / 329 (#1969) are.',
+    },
+    '60:338': {
+      source: ROAD6_338,
+      note: 'Books: the cached synopsis of Chapter 66 (Tyrion XII): the agreement to join, the promises to the officers, the hundred thousand dragons with land and a lordship for Plumm, the register signed in blood, the armour; the Ben Plumm page, citing Chapter 66, for the same terms. The number of notes is left out, as the two pages differ. The step rule gives 60, as his relationships of 60 / 338 (#1969) are.',
+    },
+  },
+  'harry-strickland': {
+    '59:333': {
+      source: ROAD6_333,
+      note: 'Books: the cached synopsis of Chapter 61 (The Griffin Reborn): the company landed and scattered along the coast by the ships from Essos, Griffin’s Roost, Storm’s End; the Harry Strickland page, citing Chapter 61, for his weariness and reluctance to fight, Jon thinking him a coward, and the war council where Harry advises waiting for the company to regroup while Jon and Aegon decide to advance. It is his gate; the step rule gives 59, as his relationships of 59 / 333 (#1969) are.',
     },
   },
 }
