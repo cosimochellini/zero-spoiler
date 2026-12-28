@@ -428,3 +428,148 @@ and tagged with it.
   and nothing more. Mya Stone and Gendry, Robert's bastards, are not House
   Baratheon: a bastard is not born into his father's house. The owner may rule
   otherwise for a bastard the story acknowledges.
+
+## Stage 2 tags (#2027)
+
+The members tagged in stage 2: season 2 and _A Clash of Kings_ (episodes 11–20,
+chapters 74–143). The scope is every character filed in
+`src/data/series/game-of-thrones/records/season-2.ts`, plus the three rows of
+stage 1's "Deferred" table that fall in this stage (Theon, Osha, Balon Swann).
+The rulings of [stage 1](#owner-rulings-2026-12-28-on-2495) hold unchanged. As
+in stage 1, each tag sits on an affiliation entry, so it opens with the entry's
+own episode and chapter. No gate moved and no text was reworded. The entries
+were all there already, except three that the independent verifier's corrections
+added in `season-1.ts` (Janos Slynt, Bronn; see the last section). No character
+of `season-2.ts` was born into a faction other than the one their text names,
+and no member who carries a birth house has an entry in this stage. The scene of
+each entry is in the comment above its record or step, and its pages are in
+`game-of-thrones.json` under the character's key.
+
+`TAGGED` in `src/server/archive/thronesFactions.test.ts` rises to episode 20 and
+chapter 143. Its member pins, `NAMED_ONLY` and the counts now run to them.
+`src/server/archive/thronesSeason2Factions.test.ts` pins a sample of joins,
+leaves and one member met as he leaves, through `describeStageTags`.
+
+### Tagged
+
+The columns are those of stage 1's table. A dash means none in that medium by
+the end of stage 2. A member of stage 1 whose side changes in stage 2 is listed
+again, with that change only.
+
+| Faction         | Member             | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter | Evidence                                                                                       |
+| --------------- | ------------------ | -------------: | --------------: | -------------: | --------------: | ---------------------------------------------------------------------------------------------- |
+| Night's Watch   | Yoren              |              — |              13 |              — |              93 | Dies on the kingsroad                                                                          |
+| Night's Watch   | Qhorin Halfhand    |             15 |              20 |            117 |             142 | Gate: the ranger of the Shadow Tower; dies at Jon's hand                                       |
+| Night's Watch   | Eddison Tollett    |             20 |               — |             87 |               — | Gate: on the great ranging                                                                     |
+| Night's Watch   | Thoren Smallwood   |              — |               — |             80 |               — | Gate, books only: at the Lord Commander's council                                              |
+| Night's Watch   | Jarman Buckwell    |              — |               — |             87 |               — | Gate, books only: leads the scouts of the ranging                                              |
+| Night's Watch   | Mallador Locke     |              — |               — |             87 |               — | Gate, books only: on the ranging                                                               |
+| Night's Watch   | Stonesnake         |              — |               — |            125 |               — | Gate, books only: Qhorin's climber                                                             |
+| Night's Watch   | Ebben              |              — |               — |            127 |             142 | Gate, books only: with Qhorin; dies in the mountains                                           |
+| Night's Watch   | Dalbridge          |              — |               — |            127 |               — | Gate, books only: with Qhorin, left to hold the pass                                           |
+| House Stark     | Luwin              |              — |              20 |              — |             143 | Dies after the sack of Winterfell                                                              |
+| House Stark     | Rodrik Cassel      |              — |              16 |              — |             140 | Dies at Winterfell                                                                             |
+| House Stark     | Mikken             |              — |               — |              — |             120 | Only the books kill him in the stage                                                           |
+| House Stark     | Osha               |             16 |               — |            124 |               — | Deferred from stage 1: no longer a captive, she keeps the Stark boys                           |
+| House Stark     | Farlen             |              — |               — |            124 |             130 | Gate, books only: Winterfell's kennelmaster; dies under Theon                                  |
+| House Baratheon | Renly Baratheon    |              — |              15 |              — |             107 | Dies in his tent                                                                               |
+| House Baratheon | Stannis Baratheon  |             11 |               — |             74 |               — | Gate: Dragonstone                                                                              |
+| House Baratheon | Cressen            |             11 |              11 |             74 |              74 | Gate: Dragonstone's maester, dead in the scene that opens him                                  |
+| House Baratheon | Selyse Baratheon   |              — |               — |             74 |               — | Gate: Stannis's wife; the show's opens at 25                                                   |
+| House Baratheon | Shireen Baratheon  |              — |               — |             74 |               — | Gate: Stannis's daughter; the show's opens at 25                                               |
+| House Baratheon | Cortnay Penrose    |              — |               — |            116 |             118 | Gate, books only: castellan of Storm's End (owner check); dies at 118                          |
+| House Lannister | Alton Lannister    |             11 |              17 |              — |               — | Gate, show only: Robb's envoy; killed by Jaime                                                 |
+| Kingsguard      | Sandor Clegane     |              — |              19 |              — |             136 | Walks away from the Blackwater: "No allegiance"                                                |
+| Kingsguard      | Boros Blount       |             19 |               — |              — |             123 | Show gate at 19; the books alone dismiss him: "House Blount"                                   |
+| Kingsguard      | Mandon Moore       |             19 |              19 |              — |             141 | Show gate at 19, where he dies; the books kill him at 141 (joined at 52)                       |
+| Kingsguard      | Balon Swann        |              — |               — |            123 |               — | Deferred from stage 1, books only: named to the Kingsguard                                     |
+| Kingsguard      | Osmund Kettleblack |              — |               — |            123 |               — | Gate, books only: named to the Kingsguard with Balon Swann                                     |
+| House Greyjoy   | Theon Greyjoy      |              — |               — |              — |               — | Deferred from stage 1: 13 / 98, "House Greyjoy" alone; no change of side                       |
+| House Greyjoy   | Balon Greyjoy      |             12 |               — |             85 |               — | Gate: Pyke                                                                                     |
+| House Greyjoy   | Asha Greyjoy       |             12 |               — |             98 |               — | Gate: Balon's daughter (Yara in the show)                                                      |
+| House Greyjoy   | Dagmer             |             15 |               — |            111 |               — | Gate: Theon's first mate (owner check)                                                         |
+| House Greyjoy   | Aeron Greyjoy      |              — |               — |             85 |               — | Gate: Balon's brother; the show's opens at 55                                                  |
+| House Greyjoy   | Victarion Greyjoy  |              — |               — |             98 |               — | Gate, books only: Balon's brother                                                              |
+| House Greyjoy   | Wex                |              — |               — |             98 |               — | Gate, books only: Theon's squire (owner check)                                                 |
+| House Greyjoy   | Black Lorren       |              — |               — |            124 |             143 | Gate, books only: one of Theon's ironborn at Winterfell (owner check)                          |
+| House Tyrell    | Margaery Tyrell    |             13 |               — |             96 |               — | Gate: Renly's camp                                                                             |
+| House Tyrell    | Garlan Tyrell      |              — |               — |            139 |               — | Gate, books only: after the Blackwater                                                         |
+| House Tyrell    | Mace Tyrell        |              — |               — |            139 |               — | Gate: after the Blackwater; the show's opens at 32                                             |
+| House Frey      | Stevron Frey       |              — |               — |              — |             109 | Only the books kill him in the stage                                                           |
+| House Frey      | Cleos Frey         |              — |               — |             81 |               — | Gate, books only: brings Robb's terms to King's Landing                                        |
+| House Frey      | Big Walder Frey    |              — |               — |             90 |               — | Gate, books only: a ward at Winterfell                                                         |
+| House Frey      | Little Walder Frey |              — |               — |             90 |               — | Gate, books only: the same                                                                     |
+| House Bolton    | Roose Bolton       |             14 |               — |              — |               — | His show gate, now inside the bound; the books' at 54, in stage 1                              |
+| House Bolton    | Ramsay Snow        |              — |               — |            140 |               — | Gate: names himself at Winterfell; the show's opens at 30 (owner check)                        |
+| City Watch      | Jacelyn Bywater    |              — |               — |             82 |               — | Gate, books only: Tyrion gives him the Watch                                                   |
+| City Watch      | Janos Slynt        |              — |              12 |              — |              82 | New entry: "Formerly of the City Watch" (`formerFactions`); Night's Watch from 31 / 213        |
+| City Watch      | Bronn              |             12 |              20 |              — |               — | New entries, show only: "House Lannister, commander of the City Watch", then "House Lannister" |
+
+At episode 20 the factions hold, current / former / covered: Night's Watch
+14/9/2, House Stark 12/7/0, House Baratheon 4/3/2, House Lannister 7/2/0, House
+Targaryen 2/1/0, Kingsguard 3/3/0, House Arryn 3/1/0, House Greyjoy 4/0/1, House
+Tyrell 2/0/1, House Tully 2/0/3, House Frey 2/0/0, House Bolton 1/0/1 and the
+City Watch 0/2/0. At chapter 143: Night's Watch 22/11/0, House Stark 14/11/0,
+House Baratheon 6/4/0, House Lannister 7/1/0, House Targaryen 2/1/0, Kingsguard
+5/4/0, House Arryn 3/1/0, House Greyjoy 7/1/0, House Tyrell 4/0/0, House Tully
+5/0/0, House Frey 4/1/0, House Bolton 2/0/0 and the City Watch 1/1/0.
+
+### Named, not tagged
+
+| Who                       | Text            | Reason                                              |
+| ------------------------- | --------------- | --------------------------------------------------- |
+| Drogon, Rhaegal, Viserion | House Targaryen | Daenerys's dragons, as the direwolves (owner check) |
+
+Stage 1's rows still stand.
+
+### Not tagged
+
+Every other character of `season-2.ts` has no entry that names a faction:
+Melisandre (red priests), Davos and Matthos Seaworth, Salladhor Saan ("Stannis
+Baratheon’s fleet"), Brienne (House Tarth), Donella Hornwood, Lollys Stokeworth,
+Meera and Jojen Reed, Randyll Tarly, Wyman Manderly, Craster, Gilly, Ygritte and
+the Lord of Bones (wildlings), Kovarro and Malakho (Daenerys's khalasar),
+Quaithe, Pyat Pree, Xaro Xhoan Daxos, Strong Belwas and Arstan Whitebeard,
+Talisa, Hallyne, the brothels (Daisy, Alayaya), Harrenhal's people (Weese, Vargo
+Hoat, Gregor Clegane's men), and the Lannister soldiers (Amory Lorch, Polliver):
+"Lannister army" names a surname, not the house. The stage-2 entries of earlier
+characters that name none (Jaqen H'ghar, Rorge, Biter and Lommy among Yoren's
+recruits and the Lannister men) are left as they are.
+
+### Deferred
+
+None. Every affiliation entry of `season-2.ts` is told in stage 2 in at least
+one medium, so each is tagged here whole (stage 1's ruling 8): Selyse, Shireen,
+Ramsay, Mace and Aeron open in the show only in later seasons.
+
+### Owner checks
+
+- **The dragons are not members**, as the direwolves are not (ruling 6). Their
+  text says "House Targaryen"; `NAMED_ONLY` lists them.
+- **Cortnay Penrose** is of House Penrose, castellan of Storm's End for the
+  Baratheons. His text says "House Baratheon", so he is tagged as a retainer of
+  the household, as Luwin is of House Stark.
+- **Wex, Dagmer and Black Lorren** are ironborn in Theon's service whose text
+  says "House Greyjoy", so they are tagged as the household. Podrick is not,
+  because his own text says "House Payne, in House Lannister’s service". Wex,
+  Theon's squire, is the nearest to Podrick.
+- **Ramsay Snow** is a bastard, so he gets no birth house (ruling 6). His text
+  names House Bolton as his own side, as Jon Snow's names House Stark, so he is
+  tagged with it.
+- **Osha** is a wildling who serves the Starks from 16 / 124. Her text says
+  "House Stark", so she is tagged as the household, like Old Nan.
+
+### Independent verifier corrections
+
+The verifier found all 34 tags correct, and two gaps in the City Watch:
+
+- **Janos Slynt left the City Watch at 12 / 82** with no entry to say so. His
+  role already read "Exiled to the Wall" there. A new affiliation entry,
+  "Formerly of the City Watch", now ends his membership with `formerFactions`,
+  as Barristan's "Formerly of the Kingsguard" does. He joins the Night's Watch
+  only on arrival, at 31 / 213, a stage 4 row.
+- **Bronn commands the City Watch in the show**, from "The Night Lands"
+  (episode 12) to "Valar Morghulis" (episode 20), as his role steps already
+  said. Two show-only entries now tell it: "House Lannister, commander of the
+  City Watch" at 12 and "House Lannister" at 20. Chapters 82 and 141 only order
+  them. He stays House Lannister throughout.
