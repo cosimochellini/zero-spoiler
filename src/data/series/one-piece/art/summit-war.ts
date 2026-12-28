@@ -10,7 +10,6 @@ import {
   dot,
   dots,
   ellipse,
-  polygon,
   SEA,
   shadow,
   star,
@@ -154,14 +153,6 @@ const JINBE_HELM: Stroke[] = [
     role: 'ambient',
   },
   { d: `${circle(68, 56, 7)} ${dot(68, 56)}` },
-]
-
-/** Kid's horseshoe magnet, drawn beside his metal arm from 603. */
-const MAGNET: Stroke[] = [
-  { d: 'M46 60 V126 a34 34 0 0 0 68 0 V60', role: 'accent' },
-  { d: 'M66 60 V126 a14 14 0 0 0 28 0 V60', role: 'accent' },
-  { d: 'M46 52 h20 v8 M94 52 h20 v8 M46 52 v8 M94 52 v8' },
-  { d: 'M56 44 q24 -12 48 0', role: 'ambient', dashed: true },
 ]
 
 /** Senriku's slant, the muzzle up to the right. */
@@ -390,61 +381,6 @@ function beads(points: [number, number][], r: number): string {
   return points.map(([x, y]) => circle(x, y, r)).join(' ')
 }
 
-/** Bonney's pizza without the pulled slice: the gap is left in it. */
-const BONNEY_PIZZA: Stroke[] = [
-  {
-    d: 'M14 136 C14 118 46 108 80 108 C114 108 146 118 146 136 C146 154 114 164 80 164 C46 164 14 154 14 136 Z',
-  },
-  {
-    d: 'M24 136 C24 122 50 116 80 116 C110 116 136 122 136 136 C136 150 110 156 80 156 C50 156 24 150 24 136 Z',
-    role: 'soft',
-  },
-  { d: 'M14 136 v6 C14 160 146 160 146 142 v-6', role: 'soft' },
-  { d: 'M80 136 L136 136 L120 120 Z' },
-]
-
-/**
- * The same pizza, smaller and to the left with its toppings, so the slice
- * her power shrinks can lie on the table beside it.
- */
-const BONNEY_PIZZA_LEFT: Stroke[] = moved(
-  [
-    ...BONNEY_PIZZA,
-    {
-      d: `${circle(46, 136, 4)} ${circle(60, 148, 4)} ${circle(84, 148, 4)} ${circle(66, 126, 4)}`,
-      role: 'soft',
-    },
-  ],
-  'translate(-6 34) scale(0.78)',
-)
-
-/** The pulled slice shrunk to a child's size, lying flat on the table. */
-const BONNEY_SMALL_SLICE: Stroke[] = [
-  { d: 'M112 160 L144 148 C149 153 149 160 145 165 Z', role: 'accent' },
-  {
-    d: `M146 150 C152 155 152 162 147 167 ${circle(134, 158, 1.6)}`,
-    role: 'soft',
-  },
-]
-
-/** The ticks round the small slice, pointing in as it shrinks. */
-const BONNEY_SHRINK: Stroke = {
-  d: 'M106 146 l5 4 M150 138 l-3 5 M158 168 l-5 -2 M120 176 l3 -4',
-  role: 'soft',
-}
-
-/** Kuma's paw-shaped bubble, above Bonney's pizza. */
-const BONNEY_KUMA_PAW: Stroke[] = moved([KUMA_PAW_BUBBLE], 'translate(-48 8)')
-
-/** The shadow under the smaller pizza, in all three of Bonney's stages. */
-const BONNEY_PIZZA_SHADOW: Stroke = shadow(54, 182, 48)
-
-/** The shadow under the small slice on the bare table. */
-const BONNEY_SLICE_SHADOW: Stroke = shadow(130, 174, 20)
-
-/** The wider shadow under the child's plate the slice lies on at 1132. */
-const BONNEY_PLATE_SHADOW: Stroke = shadow(130, 178, 24)
-
 /** Doc Q's basket of apples in 3/4, its handle over it, the wicker hatched. */
 const DOC_Q_BASKET: Stroke[] = [
   { d: 'M24 112 C24 50 104 50 104 112 M30 112 C30 58 98 58 98 112' },
@@ -609,6 +545,82 @@ const IVANKOV: Stroke[] = [
   { d: 'M50 136L29 155L57 153L80 182L103 153L131 155L110 136' },
 ]
 
+const KID_PORTRAIT: Stroke[] = [
+  {
+    d: 'M32 79L10 56L31 57L13 34L43 44L33 13L62 32L61 6L84 26L102 8L101 33L130 16L119 46L150 35L131 59L151 58L128 80',
+  },
+  { d: 'M50 49L45 40M75 41L71 28M93 39L98 26M111 50L120 38', role: 'soft' },
+  {
+    d: 'M28 66L70 56L76 81L34 91ZM90 56L132 66L126 91L84 81ZM73 68H87',
+    role: 'accent',
+  },
+  { d: 'M44 80L56 67M97 74L108 65M115 80L121 73', role: 'soft' },
+  { d: 'M38 91L44 124L70 146H90L115 124L122 91' },
+  {
+    d: 'M43 116L16 104L24 126L7 121L17 146L9 163L34 158L32 175L64 162L48 149L61 139M117 116L144 104L136 126L153 121L143 146L151 163L126 158L128 175L96 162L112 149L99 139',
+  },
+  { d: 'M27 137L39 143M133 137L121 143', role: 'soft' },
+]
+
+const KID_SCAR: Stroke[] = [
+  {
+    d: 'M122 47V69A14 14 0 0 0 150 69V47H142V69A6 6 0 0 1 130 69V47ZM122 56H130M142 56H150',
+  },
+  ...moved(softened(KID_PORTRAIT), 'translate(-2 21) scale(0.77)'),
+  { d: 'M78 56L74 66M77 91L74 105L81 112L71 125' },
+  { d: 'M116 112L136 109L153 114L151 124L118 128Z' },
+  { d: 'M127 109L122 96M137 108L141 97', role: 'soft' },
+]
+
+const KID_METAL: Stroke[] = [
+  ...KID_SCAR,
+  {
+    d: 'M122 128L124 149L116 156L119 166L126 162L129 177L137 173L142 178L149 173L152 154L146 148L147 126Z',
+    role: 'accent',
+  },
+  {
+    d: 'M124 149L146 148M131 133L140 137L131 142M139 159L137 173M147 158L144 170',
+    role: 'soft',
+  },
+  shadow(80, 188, 47),
+]
+
+const KID_EMPTY: Stroke[] = [
+  ...KID_SCAR,
+  {
+    d: 'M125 128L127 146L119 157M137 127L134 143L143 151M146 126L148 139',
+    role: 'accent',
+  },
+  shadow(80, 188, 47),
+]
+
+const BONNEY_PORTRAIT: Stroke[] = [
+  { d: 'M33 79L35 35L97 13L121 25L130 70L113 77L105 59Q69 55 45 82Z' },
+  { d: 'M36 47Q80 25 120 33M43 68Q78 41 125 50' },
+  { d: 'M98 14L105 30M112 59L118 68', role: 'soft' },
+  {
+    d: 'M34 79Q18 98 23 127L13 159L34 149L40 171L52 136M128 70Q142 85 134 117L149 151L126 144L121 166L108 136',
+  },
+  {
+    d: 'M45 83Q58 95 55 117L44 130Q67 128 65 96M103 64Q88 83 105 106L115 131Q126 95 111 76',
+  },
+  { d: 'M55 126Q82 151 105 118M65 136L62 145M95 130L100 145' },
+  { d: 'M35 102L32 134M125 82L126 106', role: 'soft' },
+  { d: `${circle(67, 107, 2)} ${circle(72, 113, 2)}` },
+]
+
+const BONNEY_BITE: Stroke[] = [
+  {
+    d: 'M53 164L100 144Q112 147 112 173ZM93 148Q103 154 102 171M86 160h1M96 166h1',
+    role: 'accent',
+  },
+]
+
+const BONNEY_CHILD: Stroke[] = [
+  ...moved(BONNEY_PORTRAIT, 'translate(20 6) scale(0.74)'),
+  { d: 'M14 79L24 88L12 92M146 79L136 88L148 92' },
+]
+
 /** The drawings of the records filed in the summit war stretch of the route. */
 export const summitWarArt = {
   // Sabaody, episode 392. Spotted fur hat, paired earrings and a short goatee.
@@ -626,50 +638,8 @@ export const summitWarArt = {
     ...LAW,
   ],
 
-  // His long fur coat hung on a peg by its collar, the collar flared and
-  // ragged, studs on the shoulders, the far side of the coat hatched; the
-  // studded square goggles slipping off the peg on their strap. Both are what
-  // he wears into Sabaody in episode 392. The magnet and the metal arm are
-  // drawn from 603, in `summitWarRedrawn`.
-  'eustass-kid': [
-    { d: 'M70 22 h20 M80 22 v10', role: 'ambient' },
-    {
-      d: 'M44 80 L30 74 L38 66 L24 58 L36 52 L30 40 L44 42 L46 30 L58 36 L64 24 L72 32 L80 26 L88 32 L96 24 L102 36 L114 30 L116 42 L130 40 L124 52 L136 58 L122 66 L130 74 L116 80',
-    },
-    {
-      d: 'M44 50 l8 4 M40 64 l8 2 M116 50 l-8 4 M120 64 l-8 2 M66 40 l4 6 M94 40 l-4 6',
-      role: 'soft',
-    },
-    {
-      d: 'M44 80 C36 90 32 110 30 130 L26 178 M116 80 C124 90 128 110 130 130 L134 178',
-    },
-    {
-      d: 'M26 178 Q50 172 64 180 Q80 186 98 178 Q116 172 134 178',
-      role: 'soft',
-    },
-    { d: 'M62 76 L58 180 M98 76 L102 178' },
-    { d: 'M70 90 Q66 130 72 176 M88 90 Q94 130 88 176', role: 'soft' },
-    {
-      d: 'M36 94 l4 -10 l4 8 M46 86 l4 -10 l4 8 M124 94 l-4 -10 l-4 8 M114 86 l-4 -10 l-4 8',
-      role: 'soft',
-    },
-    {
-      d: 'M106 96 l-6 4 M107 110 l-6 4 M108 124 l-6 4 M109 138 l-6 4 M110 152 l-6 4 M111 166 l-6 4',
-      role: 'ambient',
-    },
-    { d: 'M80 32 C92 46 100 70 102 94' },
-    // The goggles, tilted as they slide.
-    {
-      d: 'M56 92 h18 q4 0 4 4 v12 q0 4 -4 4 h-18 q-4 0 -4 -4 v-12 q0 -4 4 -4z M90 92 h18 q4 0 4 4 v12 q0 4 -4 4 h-18 q-4 0 -4 -4 v-12 q0 -4 4 -4z M78 100 h8',
-      role: 'accent',
-      transform: 'translate(26 30) rotate(-20 82 102) scale(0.96)',
-    },
-    {
-      d: 'M58 104 l8 -8 M92 104 l8 -8',
-      role: 'soft',
-      transform: 'translate(26 30) rotate(-20 82 102) scale(0.96)',
-    },
-  ],
+  // The flame-shaped crop, square goggles and ragged coat at Sabaody (392).
+  'eustass-kid': [...KID_PORTRAIT, shadow(80, 188, 47)],
 
   // The empress's hair and snake earrings above her cape and the heart
   // she sends towards Momonga's crew on deck (410).
@@ -898,26 +868,28 @@ export const summitWarArt = {
     shadow(80, 176, 74),
   ],
 
-  // Round spectacles above the straight sword he draws at Sabaody (398, 404).
+  // The scar across the right lens, the long mane and stepped beard at
+  // Sabaody (398).
   'silvers-rayleigh': [
-    { d: `${circle(43, 65, 30)} ${circle(117, 65, 30)}`, role: 'accent' },
-    { d: 'M72 58 Q80 51 88 58 M13 60 H6 V69 H13 M147 60 H154 V69 H147' },
     {
-      d: 'M7 60 L32 22 Q39 14 47 23 M153 60 L128 22 Q121 14 113 23',
+      d: 'M80 40C57 1 17 38 26 81Q24 113 8 138L26 130L18 158L40 146L33 172L62 155M80 40C110 2 142 44 133 85Q132 110 152 142L134 132L143 158L121 147L127 172L98 155',
+    },
+    { d: 'M80 40Q73 62 45 68L36 89M80 40Q91 62 116 66L124 87' },
+    {
+      d: 'M63 33Q59 48 37 58M100 36Q107 50 123 54M32 102L26 119M126 104L132 121',
       role: 'soft',
     },
     {
-      d: 'M24 64 l15 -17 M31 70 l19 -22 M98 64 l15 -17 M105 70 l19 -22',
-      role: 'ambient',
+      d: 'M38 94A17 17 0 1 0 72 94A17 17 0 1 0 38 94M88 94A17 17 0 1 0 122 94A17 17 0 1 0 88 94M72 92Q80 85 88 92',
     },
-    { d: 'M99 132 L23 134 L5 143 L23 152 L99 154 Z' },
-    { d: 'M6 143 H99 M23 134 L31 143 L23 152', role: 'soft' },
-    { d: 'M99 111 Q104 106 109 111 V175 Q104 180 99 175Z' },
-    { d: 'M109 135 H138 V151 H109' },
-    { d: 'M113 135 l6 16 M122 135 l6 16 M131 135 l6 16', role: 'soft' },
-    { d: circle(148, 143, 10) },
-    { d: 'M143 147 l8 -9 M149 149 l5 -6', role: 'ambient' },
-    shadow(81, 185, 63),
+    { d: 'M53 62L55 77M56 111L59 128', role: 'accent' },
+    { d: 'M44 94L53 85M95 95L105 85', role: 'soft' },
+    { d: 'M42 111L46 137L61 156L78 165L97 157L115 137L119 111' },
+    {
+      d: 'M46 129L55 134L60 128L68 138L76 133L84 141L93 132L100 136L104 128L114 127',
+    },
+    { d: 'M70 144L76 154M88 146L85 154', role: 'soft' },
+    shadow(80, 188, 47),
   ],
 
   // One of his gauntlets lying on its side, the cuff flaring open towards the
@@ -1046,24 +1018,8 @@ export const summitWarArt = {
     shadow(64, 172, 48),
   ],
 
-  // A pizza in three-quarters with one slice pulled out of it, in her colour,
-  // the gap left behind and the cheese still trailing. She is eating
-  // everything in sight at a Sabaody restaurant in episode 392. Her power
-  // shrinks the slice at 393, Kuma's paw comes at 1092 and the child's plate
-  // at 1132, in `summitWarRedrawn`.
-  'jewelry-bonney': [
-    ...BONNEY_PIZZA,
-    { d: 'M86 128 L144 102 C136 92 120 90 108 92 Z', role: 'accent' },
-    {
-      d: 'M108 92 C122 88 138 92 144 102 M118 122 C112 116 104 112 100 118 M126 128 C118 124 112 120 108 124',
-      role: 'soft',
-    },
-    {
-      d: `${circle(46, 136, 4)} ${circle(60, 148, 4)} ${circle(84, 148, 4)} ${circle(66, 126, 4)} ${circle(116, 104, 3)}`,
-      role: 'soft',
-    },
-    shadow(80, 176, 66),
-  ],
+  // The folded cap, cheek piercing and slice of pizza at Sabaody (392).
+  'jewelry-bonney': [...BONNEY_PORTRAIT, ...BONNEY_BITE, shadow(80, 188, 47)],
 
   // His gold pistol on its side: the round barrel in his colour, the muzzle
   // to the left with the smoke still curling off it, the frame in
@@ -1088,31 +1044,31 @@ export const summitWarArt = {
     shadow(82, 166, 58),
   ],
 
-  // His amber shades, striped lapels and a flash of light at Sabaody (401).
+  // At Sabaody (401), amber shades, short curls, a thin beard and
+  // pinstriped lapels.
   'borsalino': [
-    { d: 'M12 56 Q80 41 148 56 M8 58 H18 M142 58 H152 M66 68 Q80 54 94 68' },
     {
-      d: 'M16 57 C28 53 60 52 68 62 C75 73 59 100 36 100 C18 100 11 76 16 57Z M144 57 C132 53 100 52 92 62 C85 73 101 100 124 100 C142 100 149 76 144 57Z',
+      d: 'M37 81Q24 77 30 65Q21 53 33 46Q29 31 44 32Q49 15 64 23Q78 10 91 22Q109 13 114 31Q133 30 128 49Q140 57 128 70L121 83L115 54Q104 46 94 55Q77 46 64 55Q50 44 42 62Z',
+    },
+    { d: 'M41 44Q46 35 54 40M73 33Q83 25 90 34M110 39L117 45', role: 'soft' },
+    {
+      d: 'M32 77Q52 70 75 80Q74 105 52 106Q36 105 32 77ZM85 80Q105 70 128 77Q123 105 108 106Q88 106 85 80ZM75 81H85',
       role: 'accent',
     },
-    { d: 'M25 79 l15 -16 M33 85 l19 -21 M108 84 l16 -18', role: 'soft' },
+    { d: 'M44 91L54 81M52 96L64 84M96 93L108 81', role: 'soft' },
     {
-      d: 'M128 9 L132 36 L155 40 L132 44 L128 72 L124 44 L101 40 L124 36Z',
-      role: 'accent',
+      d: 'M32 86Q18 79 30 105L41 109L52 133L71 146H88L108 134L119 109Q135 103 129 91',
+    },
+    { d: 'M43 110L59 131L75 138H87L104 130L116 110' },
+    {
+      d: 'M52 132L29 123L13 148L34 151L24 162L68 179M108 132L131 123L147 148L126 151L136 162L92 179',
     },
     {
-      d: 'M9 141 L33 110 L77 177 L22 141 L37 136 L19 130 M151 141 L127 110 L83 177 L138 141 L123 136 L141 130',
+      d: 'M40 131L68 179L74 158L67 145M120 131L92 179L86 158L93 145M74 158H86',
     },
-    { d: 'M60 108 H100 L90 125 H70 Z M70 125 L64 143 M90 125 L96 143' },
-    {
-      d: 'M48 112 L66 139 M112 112 L94 139 M76 126 L73 155 M84 126 L87 155',
-      role: 'soft',
-    },
-    {
-      d: 'M34 121 l8 12 M44 141 l10 11 M126 121 l-8 12 M116 141 l-10 11',
-      role: 'ambient',
-    },
-    shadow(80, 187, 48),
+    { d: 'M44 154L51 166M116 154L109 166', role: 'soft' },
+    { d: 'M131 16L135 33L151 37L135 41L131 57L127 41L113 37L127 33Z' },
+    shadow(80, 188, 47),
   ],
 
   // His great two-bladed axe standing on its butt: the socket block in
@@ -2545,72 +2501,6 @@ export const summitWarArt = {
   ],
 } satisfies Drawings
 
-/**
- * Kid's magnet beside the metal arm he wears after the timeskip, first drawn
- * at 603 and drawn again whenever the arm comes back.
- */
-const KID_ARM: Stroke[] = [
-  ...MAGNET.map((stroke) => ({
-    // Smaller and to the left, to leave the right half to the arm.
-    ...stroke,
-    transform: 'translate(-10 22) scale(0.75)',
-  })),
-  {
-    d: `${ellipse(122, 40, 18, 6)} M104 40 V52 M140 40 V52 M104 52 q18 8 36 0`,
-  },
-  {
-    d: 'M114 35 c-6 -6 4 -10 -2 -18 M130 35 c6 -6 -4 -10 2 -18',
-    role: 'ambient',
-  },
-  { d: 'M110 57 V114 M134 57 V114' },
-  {
-    d: 'M118 60 l8 4 l-8 4 l8 4 l-8 4 l8 4 l-8 4 l8 4 l-8 4 l8 4 l-8 4 l8 4 l-8 4 V114 M126 108 V114',
-  },
-  {
-    d: 'M127 62 l6 -3 M127 74 l6 -3 M127 86 l6 -3 M127 98 l6 -3 M127 110 l6 -3',
-    role: 'ambient',
-  },
-  { d: 'M100 114 h44 v24 h-44z' },
-  { d: 'M100 128 h44', role: 'ambient' },
-  {
-    d: dots([
-      [105, 119],
-      [139, 119],
-      [105, 133],
-      [139, 133],
-    ]),
-  },
-  { d: 'M100 124 l-10 8 l3 7 l9 -5' },
-  // Four fingers, each in two joints, fanned a little from the wrist.
-  ...[
-    [104, 14],
-    [116, 5],
-    [128, -5],
-    [140, -14],
-  ].map(([x = 0, angle = 0]): Stroke => {
-    return {
-      d: `M${String(x - 4)} 141 h8 v14 h-8z M${String(x - 4)} 158 h8 v11 l-4 5 l-4 -5z`,
-      transform: `rotate(${String(angle)} ${String(x)} 138)`,
-    }
-  }),
-  { d: polygon(34, 172, 7, 6) },
-  { d: polygon(66, 180, 7, 6) },
-  { d: polygon(84, 160, 6, 6) },
-]
-
-/**
- * The same magnet beside the empty socket: the arm is gone, its cut wires
- * hanging where the forearm was, the scraps still on the ground.
- */
-const KID_SOCKET: Stroke[] = [
-  ...KID_ARM.slice(0, 6),
-  {
-    d: 'M112 56 c-3 6 2 10 -1 16 l2 4 M122 58 c3 7 -2 12 1 18 l-3 3 M132 56 c-2 6 2 9 0 14 l3 3',
-    role: 'soft',
-  },
-  ...KID_ARM.slice(-3),
-]
-
 /** Drake's allosaurus foreleg, scaly, standing on three hooked claws. */
 const ALLOSAURUS_FORELEG: Stroke[] = [
   {
@@ -2840,21 +2730,17 @@ export const summitWarRedrawn: Redrawings = {
     },
   ],
 
-  // A horseshoe magnet, beside the metal arm Kid wears after the timeskip:
-  // wires out of the socket, two rods and a spring piston down the forearm,
-  // hatched on its shaded side, a riveted wrist block and jointed fingers.
-  // First seen clearly at 603 (ch. 677); a silhouette only at 600.
   'eustass-kid': [
-    { episode: 603, chapter: 677, value: KID_ARM },
-    // The arm is stripped from him as a prisoner of the Beasts Pirates, and
-    // he comes to Udon without it at 919 (ch. 926).
-    { episode: 919, chapter: 926, value: KID_SOCKET },
-    // A new metal arm, put together for the raid on Onigashima: 977 (ch. 974).
-    { episode: 977, chapter: 974, value: KID_ARM },
-    // Cut off again when Hawkins turns his own wounds on Kid: 1054 (ch. 1029).
-    { episode: 1054, chapter: 1029, value: KID_SOCKET },
-    // Mended, and on again as he sails for Elbaph: 1109 (ch. 1076).
-    { episode: 1109, chapter: 1076, value: KID_ARM },
+    // The new arm after the time skip.
+    { episode: 603, chapter: 677, value: KID_METAL },
+    // The bare socket at Udon.
+    { episode: 919, chapter: 926, value: KID_EMPTY },
+    // A rebuilt arm for the raid.
+    { episode: 977, chapter: 974, value: KID_METAL },
+    // The arm breaks away again.
+    { episode: 1054, chapter: 1029, value: KID_EMPTY },
+    // Reassembled for Elbaph.
+    { episode: 1109, chapter: 1076, value: KID_METAL },
   ],
 
   'trafalgar-law': [
@@ -3153,50 +3039,40 @@ export const summitWarRedrawn: Redrawings = {
   ],
 
   'jewelry-bonney': [
-    // The pizza smaller to the left, and the pulled slice shrunk to a
-    // child's size on the table beside it, the ticks pointing in: she turns
-    // herself into a little girl to pass Zoro off as her brother at 393
-    // (ch. 499 p. 15-17), the first time the Age-Age power is shown.
+    // A smaller silhouette and slice as she changes age.
     {
       episode: 393,
       chapter: 499,
       value: [
-        ...BONNEY_PIZZA_LEFT,
-        ...BONNEY_SMALL_SLICE,
-        BONNEY_SHRINK,
-        BONNEY_PIZZA_SHADOW,
-        BONNEY_SLICE_SHADOW,
+        ...BONNEY_CHILD,
+        ...moved(BONNEY_BITE, 'translate(29 44) scale(0.64)'),
+        shadow(80, 188, 47),
       ],
     },
-    // The same, the slice now plain, and Kuma's paw-shaped bubble above it
-    // in her colour: she tells Luffy's group that Kuma is her father when a
-    // Pacifista in his likeness attacks them, at 1092 (ch. 1063 p. 2-9).
+    // The link to Kuma, shown by his paw bubble.
     {
       episode: 1092,
       chapter: 1063,
       value: [
-        ...BONNEY_PIZZA_LEFT,
-        ...softened(BONNEY_SMALL_SLICE),
-        BONNEY_SHRINK,
-        ...BONNEY_KUMA_PAW,
-        BONNEY_PIZZA_SHADOW,
-        BONNEY_SLICE_SHADOW,
+        ...BONNEY_CHILD,
+        ...moved(softened(BONNEY_BITE), 'translate(-3 52) scale(0.64)'),
+        ...moved([KUMA_PAW_BUBBLE], 'translate(-20 104)'),
+        shadow(80, 188, 47),
       ],
     },
-    // The same with the paw plain, and the small slice on a child's plate in
-    // her colour: Kuma's past shows her born twelve years ago, the little
-    // girl her power hides, at 1132 (ch. 1098).
+    // The little plate in Kuma’s memories.
     {
       episode: 1132,
       chapter: 1098,
       value: [
-        ...BONNEY_PIZZA_LEFT,
-        ...softened(BONNEY_SMALL_SLICE),
-        { d: ellipse(130, 164, 27, 8), role: 'accent' },
-        { d: 'M103 164 v2 C106 172 154 172 157 166 v-2', role: 'soft' },
-        ...softened(BONNEY_KUMA_PAW),
-        BONNEY_PIZZA_SHADOW,
-        BONNEY_PLATE_SHADOW,
+        ...BONNEY_CHILD,
+        ...moved(softened(BONNEY_BITE), 'translate(-3 52) scale(0.64)'),
+        ...moved(softened([KUMA_PAW_BUBBLE]), 'translate(-20 104)'),
+        {
+          d: 'M17 158Q14 177 43 177Q79 177 72 157Q65 147 54 149M18 158Q24 152 34 151',
+          role: 'accent',
+        },
+        shadow(80, 188, 47),
       ],
     },
   ],

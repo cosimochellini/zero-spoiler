@@ -110,35 +110,6 @@ const LUFFY_BAND_EDGE: Stroke = {
 const LUFFY_HAT_ALONE: Stroke[] = [...LUFFY_BRIM, ...LUFFY_CROWN, LUFFY_BAND]
 const LUFFY_HAT: Stroke[] = [...LUFFY_HAT_ALONE, shadow(80, 172, 56)]
 
-/** The drawings of the records filed in the east blue stretch of the route. */
-// Buggy's cannon at Orange Town (ch. 10, ep. 5). The stepped muzzle
-// sits between the two wheels, behind the Buggy Ball.
-const BUGGY_CANNON: Stroke[] = [
-  { d: 'M49 105 A53 53 0 1 1 111 105' },
-  { d: 'M36 49 A46 46 0 0 1 75 16 M94 18 A46 46 0 0 1 121 41', role: 'soft' },
-  { d: 'M42 99 L35 157 H45.5 M118 99 L125 157 H114.5' },
-  { d: `${ellipse(16, 136, 9, 29)} ${ellipse(144, 136, 9, 29)}` },
-  {
-    d: 'M16 107 H24 C37 107 37 165 24 165 H16 M144 107 H136 C123 107 123 165 136 165 H144',
-  },
-  {
-    d: `${ellipse(16, 136, 3, 7)} ${ellipse(144, 136, 3, 7)} M34 136 H38 M126 136 H122`,
-    role: 'soft',
-  },
-  { d: 'M43 62 A37 37 0 0 1 117 62' },
-  { d: 'M48 54 A33 33 0 0 1 106 42', role: 'soft' },
-  {
-    d: 'M58 38 L70 50 M69 31 L88 50 M82 29 L109 56 M100 36 L116 52',
-    role: 'ambient',
-  },
-  { d: 'M44 130 Q45 123 49 117', role: 'soft' },
-  {
-    d: 'M119 143 l-4 -4 M116 151 l-4 -4 M100 167 l-4 -4 M90 172 l-4 -4',
-    role: 'ambient',
-  },
-  shadow(80, 185, 68),
-]
-
 /** Jango's heart-shaped lens, drawn once and set down twice. */
 const HEART =
   'M0 11 C-13 3 -16 -6 -11 -10.5 C-6.5 -14 -1.5 -11.5 0 -6.5 C1.5 -11.5 6.5 -14 11 -10.5 C16 -6 13 3 0 11 Z'
@@ -226,32 +197,6 @@ const GIN_TONFA: Stroke[] = [
     d: 'M141.3 161.9 L145.4 156.6 M147 163.5 L152 157 M152.8 161.4 L156 157.1 M119.3 185.9 L123.4 180.6 M125 187.5 L130 181 M130.8 185.4 L134 181.1',
     role: 'ambient',
   },
-]
-
-/**
- * Arlong's ushanka in 3/4: the crown with its seams, the fur front flap
- * turned up as the accent, an ear flap folded up at each side, the far flap
- * and the far side of the crown hatched.
- */
-const ARLONG_USHANKA: Stroke[] = [
-  { d: 'M50 102 C46 72 62 54 84 54 C106 54 120 70 116 102' },
-  {
-    d: 'M84 54 C78 68 76 84 78 96 M104 60 C110 72 112 86 110 98',
-    role: 'soft',
-  },
-  {
-    d: 'M40 112 q0 -9 9 -10 q2 -9 11 -9 q4 -8 12 -6 q6 -6 13 -2 q7 -4 13 1 q7 -1 10 6 q7 1 8 8 q8 4 6 12 q6 6 0 14 Q80 150 42 140 q-6 -4 -4 -12 q-6 -6 2 -16 Z',
-    role: 'accent',
-  },
-  {
-    d: 'M52 116 l3 7 M64 112 l2 7 M78 110 l1 7 M92 110 v7 M106 112 l-1 7 M58 128 l2 6 M72 126 l1 6 M86 126 v6 M100 126 l-1 6',
-    role: 'soft',
-  },
-  { d: 'M42 116 q-8 -2 -12 4 q-8 4 -6 12 q-6 8 0 14 q4 8 14 6 l6 -6' },
-  { d: 'M30 132 l5 1 M30 142 l5 0', role: 'soft' },
-  { d: 'M122 108 q8 0 10 8 q6 6 2 14 q2 8 -6 12' },
-  { d: 'M124 116 l7 -3 M125 126 l7 -3 M125 136 l5 -2', role: 'ambient' },
-  { d: 'M108 66 l7 -4 M112 78 l7 -4 M114 90 l6 -3', role: 'ambient' },
 ]
 
 /** Hatchan's six swords held out, one for each hand. */
@@ -815,6 +760,25 @@ const KOBY_BANDANNA: Stroke[] = [
   { d: 'M23 121L32 134M132 123L118 134', role: 'soft' },
 ]
 
+const BUGGY_CLOWN: Stroke[] = [
+  {
+    d: 'M15 76L8 43Q34 61 49 36Q79 4 111 36Q126 61 152 43L145 76Q80 53 15 76Z',
+  },
+  { d: 'M15 56L21 66Q80 49 139 66L145 56', role: 'soft' },
+  {
+    d: 'M68 46A12 11 0 1 1 92 46L86 50V55H74V50ZM54 38L67 45M93 45L108 38M58 53L68 48M92 48L103 53',
+  },
+  { d: 'M32 72L36 91L22 94L19 77ZM128 72L124 91L138 94L141 77Z' },
+  {
+    d: 'M23 94Q1 105 13 158L23 144L28 167Q46 134 32 92M137 94Q159 105 147 158L137 144L132 167Q114 134 128 92',
+  },
+  { d: 'M25 106L21 133M135 106L139 133', role: 'soft' },
+  { d: 'M43 71L45 119Q48 140 80 150Q112 140 115 119L117 71' },
+  { d: 'M53 81L68 97M107 81L92 97M53 131L67 117M107 131L93 117' },
+  { d: circle(80, 107, 16), role: 'accent' },
+  { d: 'M73 103Q75 98 82 98', role: 'soft' },
+]
+
 export const eastBlueArt = {
   // The drifting barrel (episode 1, chapter 2), caught in a breaking swell.
   'romance-dawn': [
@@ -1221,17 +1185,9 @@ export const eastBlueArt = {
     },
     ...moved(PUB_FLAG, 'translate(47 17)'),
   ],
-  // The Buggy Ball carries his crew's Jolly Roger (ch. 10, ep. 5).
-  'buggy': [
-    ...BUGGY_CANNON,
-    { d: 'M43 62 A37 37 0 0 0 63 94.9 M117 62 A37 37 0 0 1 97 94.9' },
-    {
-      d: 'M70 50 L105 85 M88 50 L113 75 M109 56 L116 63 M51 46 L94 89 M44 54 L80 90 M44 69 L66 91',
-      role: 'ambient',
-    },
-    { d: circle(80, 133, 42) },
-    ...moved(BUGGY_JOLLY_ROGER, 'translate(80 133) scale(1.15)'),
-  ],
+  // Twin bunches through the sides of the pirate hat and the round nose at
+  // Orange Town (5).
+  'buggy': [...BUGGY_CLOWN, shadow(80, 188, 47)],
 
   // Orange Town (episode 5). A windswept bob above the rolled edge of the
   // stolen chart.
@@ -2016,35 +1972,25 @@ export const eastBlueArt = {
     ...ARLONG_PARK_SHORE,
   ],
 
-  // His ushanka in 3/4 with the Kiribachi laid in front of it: the long
-  // black blade, six shark's teeth along one side, flat towards the grip,
-  // hatched dark with their edges drawn in; a katana's grip with its wrap
-  // and no guard. He wears the hat from his first scene at Arlong Park in
-  // episode 31, and takes the sword out of his armoury against Luffy in 42
-  // (ch. 92), in the same arc.
+  // Arlong Park (31). The cap, long hair, gills and saw nose in profile.
   'arlong': [
-    ...ARLONG_USHANKA,
-    { d: 'M35.8 157.3 L159.6 150.8 Q161.8 153.7 159.9 156.8 L36.1 163.3' },
+    { d: 'M28 76Q17 33 61 23Q104 13 114 67L97 61L82 70L65 62L50 73Z' },
+    { d: 'M42 60Q36 37 57 32M72 29Q88 35 93 53', role: 'soft' },
+    { d: 'M29 77Q33 115 8 142L27 134L18 161L45 146L40 158L61 138' },
+    { d: 'M37 78L74 91L61 96L43 94L55 103L36 111' },
+    { d: 'M80 72L92 87L92 95' },
     {
-      d: 'M41.1 163.1 L42.3 185 Q48.8 171.5 59.1 162.1 M60.7 162 L61.8 184 Q68.3 170.4 78.7 161.1 M80.3 161 L81.4 183 Q87.9 169.4 98.2 160.1 M99.8 160 L101 182 Q107.5 168.4 117.8 159 M119.4 159 L120.6 180.9 Q127 167.4 137.4 158 M139 157.9 L140.1 179.9 Q146.6 166.3 156.9 157',
+      d: 'M92 95L107 82L106 94L125 80L123 94L141 81L139 94L156 92L141 111L140 103L122 114L123 104L105 115L106 105L92 112Z',
+      role: 'accent',
     },
     {
-      d: 'M45.2 179.4 Q50.4 169.2 55.1 162.9 M64.7 178.3 Q70 168.2 74.7 161.9 M84.3 177.3 Q89.6 167.1 94.3 160.9 M103.9 176.3 Q109.2 166.1 113.8 159.8 M123.5 175.3 Q128.7 165.1 133.4 158.8 M143 174.2 Q148.3 164.1 153 157.8',
-      role: 'soft',
+      d: 'M92 112L99 124L92 139L65 131L52 117M92 139L90 149L124 169L93 166L80 179L57 159L43 169L49 147',
     },
-    {
-      d: 'M45.3 165.8 L45.8 175.8 M64.8 164.8 L65.4 174.8 M84.4 163.8 L84.9 173.8 M104 162.8 L104.5 172.8 M123.6 161.7 L124.1 171.7 M143.1 160.7 L143.6 170.7',
-      role: 'ambient',
-    },
-    {
-      d: 'M35.7 156.3 L8.8 157.7 Q3.8 158 4 162 Q4.2 166 9.2 165.7 L36.2 164.3 Z',
-    },
-    {
-      d: 'M10.8 157.6 L15.8 165.4 L20 157.2 L25 164.9 L29.2 156.7 L34.2 164.4 M11.2 165.6 L15.4 157.4 L20.4 165.1 L24.6 156.9 L29.6 164.7 L33.7 156.4',
-      role: 'soft',
-    },
-    shadow(82, 190, 70),
+    { d: 'M63 141L56 148M72 144L65 152M80 148L74 156' },
+    { d: 'M32 116L25 128M41 121L33 136', role: 'soft' },
+    shadow(80, 188, 47),
   ],
+
   // His six swords, one for each hand, stacked as he holds them out: curved
   // blades with their bevels, the round guards in 3/4 as the accent, the
   // wrapped grips. He arrives at Arlong Park in episode 31 (ch. 69) and
@@ -2372,9 +2318,6 @@ export const eastBlueArt = {
   ],
 } satisfies Drawings
 
-/** Buggy's crown, drawn upright and tipped onto the cannonball as one piece. */
-const CROWN_TILT = 'translate(6 5) rotate(-7 70 91.5)'
-
 /** Luffy's hat, smaller, hung by its string from the haft of the Elbaf axe. */
 const LUFFY_HUNG = 'translate(72 92) scale(0.46) rotate(-8 80 110)'
 
@@ -2670,41 +2613,20 @@ export const eastBlueRedrawn: Redrawings = {
     },
   ],
 
-  // The crown tips over the ball, hiding part of the bore.
-  // The world names him one of the new Four Emperors in 1080 (ch. 1053).
   'buggy': [
+    // The crown above the hat marks the new Emperor.
     {
       episode: 1080,
       chapter: 1053,
       value: [
-        ...BUGGY_CANNON,
-        { d: 'M43 62 A37 37 0 0 0 52.2 86.4 M117 62 A37 37 0 0 1 97 94.9' },
-        {
-          d: 'M109 56 L116 63 M102 64 L113 75 M98 78 L105 85',
-          role: 'ambient',
-        },
-        { d: 'M55.7 99 A42 42 0 1 0 96.3 94.3', role: 'accent' },
-        {
-          d: 'M49.5 91.5 Q70 97 90.5 91.5 V81.5 Q70 87 49.5 81.5 Z',
-          transform: CROWN_TILT,
-        },
-        {
-          d: 'M49.5 81.5 L46 64 L54.5 77 L58 59 L64.5 78 L70 54 L75.5 78 L82 59 L85.5 77 L94 64 L90.5 81.5',
-          transform: CROWN_TILT,
-        },
-        {
-          d: `${circle(46, 61, 2.5)} ${circle(58, 56, 2.5)} ${circle(70, 51, 2.5)} ${circle(82, 56, 2.5)} ${circle(94, 61, 2.5)}`,
-          role: 'soft',
-          transform: CROWN_TILT,
-        },
-        {
-          d: 'M78 85.8 l-4 7.6 M83 84.8 l-4 7.6 M88 83.2 l-3.4 6.8',
-          role: 'ambient',
-          transform: CROWN_TILT,
-        },
+        ...moved(BUGGY_CLOWN, 'translate(9 30) scale(0.88)'),
+        { d: 'M56 56L49 16L69 31L80 7L92 31L112 16L104 56Q81 42 56 56Z' },
+        { d: 'M57 44Q82 33 104 44', role: 'soft' },
+        shadow(80, 188, 47),
       ],
     },
   ],
+
   'nami': [
     // The sawfish mark replaces the chart.
     {

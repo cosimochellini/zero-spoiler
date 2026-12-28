@@ -269,44 +269,6 @@ const KYOSHIRO_SWORD: Stroke[] = [
 ]
 
 /**
- * One of Oden's two swords in its sheath, level, the guard at (0, 0) and
- * the hilt to the left: the lacquered sheath with its round far edge, the
- * cap past its knobbed ring, three of the flowers on it, the lacquered hilt
- * with its bands and the trefoil cap at its end. Enma and Ame no Habakiri
- * are made alike, so one shape serves both.
- */
-const ODEN_SWORD: Stroke[] = [
-  { d: 'M6 -4.5 C40 -6 80 -8 104 -11 L106 -2 C82 1 42 3 6 4.5 Z' },
-  {
-    d: 'M104 -11 C110 -12 114 -10 114 -6.5 C114 -3 110 -2 106 -2 M101 -10.5 L103 -1.5',
-    role: 'soft',
-  },
-  { d: 'M10 1.5 C44 0 80 -2 104 -5', role: 'soft' },
-  {
-    d: `${circle(60, -2, 2)} ${circle(76, -3, 2)} ${circle(92, -5, 2)}`,
-    role: 'soft',
-  },
-  {
-    d: 'M-5 -4 H-38 Q-44 0 -38 4 H-5 M-38 -4 C-46 -8 -50 -2 -46 0 C-50 2 -46 8 -38 4',
-  },
-  { d: 'M-14 -4 V4 M-17 -4 V4 M-28 -4 V4', role: 'soft' },
-]
-
-/**
- * The trefoil guard of one of Oden's swords about (x, 128), where both of
- * his drawing's guards sit, turned by `angle` degrees: three round lobes,
- * each holed in the middle as the wiki has it.
- */
-function trefoil(x: number, angle: number): string {
-  return [0, 120, 240]
-    .map((turn) => {
-      const a = ((angle + turn) * Math.PI) / 180
-      return circle(x + 5.5 * Math.cos(a), 128 + 5.5 * Math.sin(a), 5.2)
-    })
-    .join(' ')
-}
-
-/**
  * Higurashi's headband ring seen from a little above: the front of the band
  * with its depth, which turns accent when the candles go out.
  */
@@ -549,6 +511,28 @@ const KANJURO_BRUSH: Stroke[] = [
   { d: 'M22 118 l6 -6 M34 130 l6 -6', role: 'soft' },
   { d: 'M48 150 L54 145 C62 150 70 160 74 172 C62 168 52 160 48 150 Z' },
   { d: 'M56 154 l4 -3 M60 160 l5 -3', role: 'ambient' },
+]
+
+const YAMATO_HORNS: Stroke[] = [
+  {
+    d: 'M45 73Q12 60 17 10Q30 41 59 46ZM101 46Q130 41 143 10Q148 60 115 73Z',
+    role: 'accent',
+  },
+  { d: 'M28 52L38 39M132 52L122 39', role: 'soft' },
+  { d: 'M44 76L57 47Q80 28 103 47L116 76M53 45Q79 5 107 45' },
+  {
+    d: 'M43 69Q6 106 18 153L30 133L26 172L51 154L65 129M117 69Q140 94 133 129L123 113L126 145L106 128',
+  },
+  { d: 'M37 91L26 115M117 92L121 102', role: 'soft' },
+]
+
+const YAMATO_CLUB: Stroke[] = [
+  {
+    d: 'M45 174L135 130L143 147L53 187ZM52 172L57 183M134 131L142 126L151 140L142 146',
+  },
+  {
+    d: 'M63 171L65 175M78 164L80 168M93 156L95 160M108 149L110 153M123 141L125 145',
+  },
 ]
 
 /** The drawings of the records filed in the wano stretch of the route. */
@@ -1102,17 +1086,27 @@ export const wanoArt = {
     ...SEA.slice(1),
   ],
 
-  // His two swords, Enma and Ame no Habakiri, crossed in their sheaths, the
-  // hilts down: the lacquered sheaths with their flowers, the caps past the
-  // knobbed rings, the trefoil caps on the hilts, and the two trefoil guards
-  // in his colour. He wears both at his hip through his story; they are
-  // named at 955 (ch. 954) and he cuts the Mountain God with them at 961
-  // (ch. 961). His death is told before his record opens, so no stage.
+  // The wide flat topknot, pointed sideburns and heavy rope at the
+  // shoulders in Wano (960).
   'kozuki-oden': [
-    ...placed(ODEN_SWORD, 'translate(56 128) rotate(-38)'),
-    ...placed(ODEN_SWORD, 'translate(104 128) scale(-1 1) rotate(-38)'),
-    { d: `${trefoil(56, -38)} ${trefoil(104, 218)}`, role: 'accent' },
-    shadow(80, 186, 60),
+    { d: 'M16 36C16 9 144 9 144 36S16 63 16 36Z' },
+    { d: 'M16 36Q26 69 61 74M144 36Q134 69 99 74' },
+    { d: 'M30 40Q49 27 80 34T132 34M41 57L52 68M118 57L108 68', role: 'soft' },
+    {
+      d: 'M49 70L29 102L39 99L22 132L43 120L33 143L57 128M111 70L131 102L121 99L138 132L117 120L127 143L103 128',
+    },
+    { d: 'M48 91L62 72L80 88L98 72L112 91L102 117L98 94M48 91L58 117L62 94' },
+    { d: 'M54 111L60 136L74 146H86L100 136L106 111' },
+    {
+      d: 'M41 126Q3 110 9 151L32 177L51 150Q20 135 41 126ZM119 126Q157 110 151 151L128 177L109 150Q140 135 119 126Z',
+      role: 'accent',
+    },
+    { d: 'M48 154L83 178L114 155M55 147L81 164L104 147' },
+    {
+      d: 'M12 134L29 139M18 160L36 147M148 134L131 139M142 160L124 147',
+      role: 'soft',
+    },
+    shadow(80, 188, 47),
   ],
 
   // An hourglass with cherry petals falling through it.
@@ -1277,23 +1271,17 @@ export const wanoArt = {
     shadow(80, 172, 64),
   ],
 
-  // The studded kanabo he carries when he first fights at 990 (ch. 983),
-  // leaning on its grip, its far face dark. His wolf's tail waits for 1041,
-  // in `wanoRedrawn`.
+  // The horns and flowing mane of the hannya disguise above the studded
+  // kanabo at Onigashima (990).
   'yamato': [
-    { d: 'M26 182 L50 150 M34 188 L58 156 M26 182 L34 188' },
-    { d: 'M30 176 l7 5 M36 168 l7 5 M42 160 l7 5', role: 'soft' },
-    { d: 'M46 148 L104 36 L122 30 L138 42 L62 160 Z' },
-    { d: 'M104 36 L120 46 L138 42 M120 46 L58 156', role: 'soft' },
+    ...YAMATO_HORNS,
+    { d: 'M47 74L44 101L62 127L80 138L99 126L115 102L112 74' },
     {
-      d: 'M114.1 60.2 L127.4 53.2 M105.4 75.6 L116.7 69.7 M96.7 91 L106.1 86.2 M88 106.4 L95.5 102.7 M79.3 121.8 L84.8 119.2',
-      role: 'ambient',
+      d: 'M51 78L68 88L58 94M109 78L92 88L102 94M73 87L69 105L80 110L91 105L87 87',
     },
-    {
-      d: `${circle(108, 50, 2.5)} ${circle(98, 68, 2.5)} ${circle(88, 86, 2.5)} ${circle(78, 104, 2.5)} ${circle(68, 122, 2.5)} ${circle(114, 62, 2.5)} ${circle(104, 80, 2.5)} ${circle(94, 98, 2.5)} ${circle(84, 116, 2.5)} ${circle(74, 134, 2.5)}`,
-      role: 'accent',
-    },
-    shadow(70, 194, 56),
+    { d: 'M65 129L62 154L73 146L80 156L94 132' },
+    ...YAMATO_CLUB,
+    shadow(80, 188, 47),
   ],
 
   // Her big long-handled fan, the paper on its ribs left blank, and the
@@ -2427,27 +2415,28 @@ export const wanoRedrawn: Redrawings = {
       ],
     },
   ],
-  // The same kanabo, set aside, and the great tail of his wolf form rising
-  // behind it, its edge in tongues like the cold flame of his mane, the side
-  // that turns away hatched. He fights Kaido in the form at 1041 (ch. 1019).
   'yamato': [
+    // The wolf form against Kaido.
     {
       episode: 1041,
       chapter: 1019,
       value: [
+        ...softened(YAMATO_HORNS),
+        { d: 'M56 68L46 37L67 51M105 68L114 37L93 51' },
         {
-          d: 'M93 92 C88 82 88 70 92 60 Q98 54 106 50 Q98 48 95 44 C94 36 96 28 100 20 Q102.9 23.4 90.7 24.1 Q78.1 20.5 58.7 25.8 Q67.9 31.6 63.7 41.6 Q44.7 39.4 30.5 53.4 Q39 53.5 38.8 64.9 Q24.2 73 18.4 93.1 Q27.5 89.2 33.1 100 Q21.6 113.9 25.2 134.9 Q28.1 129.4 36.4 138.2 Q37.8 152.6 54 169',
+          d: 'M47 79L39 108L56 103L48 122L68 119L80 132L92 119L112 122L104 103L119 108L113 79',
         },
+        { d: 'M72 99H88L80 107Z' },
         {
-          d: 'M66 140 C52 124 48 104 52 84 M80 104 C72 90 70 74 74 58 M48 150 C36 136 32 120 34 104',
-          role: 'soft',
+          d: 'M20 171Q6 135 45 138Q18 120 33 94Q31 114 60 124L54 134Q75 141 67 152ZM100 142Q149 116 147 84Q163 119 144 129L153 127L148 140',
+          role: 'accent',
         },
-        { d: 'M82 66 l6 -3 M82 78 l7 -3 M84 90 l6 -3', role: 'ambient' },
-        ...moved(wanoArt.yamato.slice(0, 6), 'translate(18 0)'),
-        shadow(84, 192, 64),
+        ...YAMATO_CLUB,
+        shadow(80, 188, 47),
       ],
     },
   ],
+
   'kurozumi-orochi': [
     // The same paper door with no shadow behind it, and his small spiked
     // crown fallen on its side in front of it. Kaido cuts off his head at

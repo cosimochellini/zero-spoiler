@@ -450,26 +450,6 @@ const YONJI_ASCOT: Stroke = {
 }
 
 /**
- * The feathered scarf Katakuri wears over his mouth, without the cloak: its
- * ragged lower edge in long tufts (the accent), the neck slit hatched.
- */
-const KATAKURI_SCARF: Stroke[] = [
-  {
-    d: 'M44 62 C30 66 22 78 20 92 C26 98 30 104 28 112 C36 106 40 102 44 104 C46 110 46 116 42 122 C52 116 58 112 62 112 C64 118 64 124 62 130 C70 124 76 118 82 118 C86 124 88 128 90 134 C94 126 98 120 104 118 C106 122 108 126 110 130 C112 122 116 116 122 112 C124 116 128 120 132 122 C132 114 134 108 138 104 C140 106 142 108 144 110 C142 104 142 98 144 92 C142 78 134 66 120 62 C104 56 60 56 44 62 Z',
-    role: 'accent',
-  },
-  { d: 'M52 62 C66 68 98 68 112 62', role: 'soft' },
-  {
-    d: 'M60 62 l4 3 M70 60 l6 5 M82 60 l6 5 M94 60 l6 4 M104 61 l4 3',
-    role: 'ambient',
-  },
-  {
-    d: 'M36 92 C40 98 40 104 38 110 M60 100 C64 106 64 112 60 120 M104 100 C100 106 100 112 104 120 M128 92 C124 98 124 104 126 110',
-    role: 'soft',
-  },
-]
-
-/**
  * Ryokugyu from behind, so nothing of his face shows: the wild hair, its
  * dark mass hatched, and the admiral's coat worn as a cape over his
  * shoulders, its empty sleeves hanging, folds down the back, no lettering;
@@ -618,6 +598,70 @@ const CHATEAU_CANDLE_FLAMES: Stroke = {
   d: 'M34 74 q-4 -6 0 -13 q4 7 0 13 M40 78 q-4 -6 0 -13 q4 7 0 13 M120 78 q-4 -6 0 -13 q4 7 0 13 M126 74 q-4 -6 0 -13 q4 7 0 13',
   role: 'accent',
 }
+
+const LINLIN_BICORNE: Stroke[] = [
+  { d: 'M9 74C39 76 34 17 80 17S120 76 151 74Q83 102 9 74Z' },
+  { d: 'M22 73C48 64 44 27 80 27S112 64 138 73', role: 'accent' },
+  {
+    d: 'M66 59C65 39 95 39 94 59L88 65V72H72V65ZM52 50L65 57M94 58L108 50M56 69L66 62M94 62L104 69',
+  },
+  {
+    d: 'M26 81Q5 85 17 103Q-1 116 17 128Q0 157 32 156Q35 168 48 159M134 81Q155 85 143 103Q161 116 143 128Q160 157 128 156Q125 168 112 159',
+  },
+  {
+    d: 'M37 85Q25 101 41 102Q50 102 44 93M123 85Q135 101 119 102Q110 102 116 93',
+  },
+  { d: 'M37 105Q30 134 56 141Q81 161 104 141Q130 134 123 105' },
+  { d: 'M54 132Q59 138 67 138M93 138Q101 138 106 132', role: 'soft' },
+  { d: 'M34 113C9 102 17 145 42 134M126 113C151 102 143 145 118 134' },
+  { d: 'M54 141Q33 154 36 175Q80 181 124 175Q127 154 106 141' },
+  {
+    d: `${circle(52, 163, 6)} ${circle(80, 168, 6)} ${circle(108, 163, 6)}`,
+    role: 'soft',
+  },
+]
+
+const KATAKURI_CROP: Stroke[] = [
+  {
+    d: 'M34 94L17 69L32 72L14 47L38 53L29 27L52 38L51 16L70 30L80 7L91 29L114 13L109 36L137 25L123 49L149 45L130 67L144 68L126 94L115 65L102 72L95 54L81 69L69 53L57 72L44 64Z',
+  },
+  { d: 'M45 50L54 57M78 32L83 43M111 51L121 41', role: 'soft' },
+]
+
+const KATAKURI_WRAP: Stroke[] = [
+  {
+    d: 'M22 94Q80 112 138 94L134 111L151 117L136 126L147 148L121 142L115 166L98 155L82 177L69 156L48 169L42 148L17 151L24 128L8 118L26 110Z',
+    role: 'accent',
+  },
+  { d: 'M26 112Q69 136 130 111M34 132Q76 156 125 130' },
+  {
+    d: 'M34 117L47 126M108 128L125 123M62 147L72 153M97 146L89 155',
+    role: 'soft',
+  },
+]
+
+const KATAKURI_HEAD: Stroke[] = [...KATAKURI_CROP, ...KATAKURI_WRAP]
+
+const KATAKURI_TRIDENT: Stroke[] = [
+  {
+    d: 'M128 169L135 59L124 53L120 24L130 39L139 9L144 40L154 28L149 56L142 60L135 170Z',
+  },
+  { d: 'M135 59L142 60M139 34V51', role: 'soft' },
+]
+
+const KATAKURI_COIL: Stroke[] = [
+  {
+    d: 'M74 174C98 162 71 135 94 121C119 106 135 150 110 154Q88 156 99 134Q111 126 116 139L110 142',
+    role: 'accent',
+  },
+]
+
+const KATAKURI_DUEL: Stroke[] = [
+  ...moved(softened(KATAKURI_HEAD), 'translate(0 13) scale(0.69)'),
+  ...KATAKURI_TRIDENT,
+  ...KATAKURI_COIL,
+  shadow(80, 188, 47),
+]
 
 /** The drawings of the records filed in the whole cake stretch of the route. */
 export const wholeCakeArt = {
@@ -953,22 +997,9 @@ export const wholeCakeArt = {
   // 786.
   'charlotte-pudding': [...PUDDING_TEA, shadow(80, 176, 70)],
 
-  // Her tribute of sweets (571) as a dripping cake crowned by the bicorne she wears at 786.
-  'charlotte-linlin': [
-    ...moved(BIG_MOM_BICORNE, 'translate(0 -35)'),
-    {
-      d: 'M80 68 C90 64 84 54 76 58 C64 64 73 81 86 76 C104 69 92 44 74 50 C52 57 59 87 81 86',
-    },
-    { d: 'M23 104 V154 C23 177 137 177 137 154 V104' },
-    {
-      d: 'M23 115 C23 127 39 118 39 136 C39 148 53 148 53 135 C53 124 64 125 64 134 C64 142 76 142 76 134 C76 124 91 124 91 141 C91 157 106 157 106 138 C106 119 117 137 122 123 Q137 123 137 114',
-      role: 'soft',
-    },
-    { d: 'M23 148 C40 162 120 162 137 148', role: 'soft' },
-    { d: 'M30 133 v11 M129 130 v14', role: 'ambient' },
-    { d: 'M23 149 C-41 188 201 188 137 149' },
-    shadow(80, 188, 60),
-  ],
+  // Napoleon over the broad curls, hoop earrings and dotted dress at Whole
+  // Cake Island (786).
+  'charlotte-linlin': [...LINLIN_BICORNE, shadow(80, 188, 47)],
 
   // His candy cane, the top a flat spiral like a lollipop, in three
   // quarters with the edge of the disc showing; the stripes run round the
@@ -1104,27 +1135,8 @@ export const wholeCakeArt = {
     shadow(86, 184, 62),
   ],
 
-  // The feathered scarf he wears over his mouth, draped over the shoulders
-  // of the dark cloak he arrives at the chateau in at 825: its lower edge
-  // hangs in long tufts, the opening at the neck is a dark hatched slit, and
-  // the cloak below is hatched to its ragged hem. No trident: he first draws
-  // it at 832. Stages: Mogura at 832, the mochi at 833, the scarf off at
-  // 868, and back at 1151.
-  'charlotte-katakuri': [
-    {
-      d: 'M34 104 C28 128 20 150 12 172 C26 166 36 176 50 168 C62 176 72 166 82 174 C94 166 104 176 114 168 C126 176 138 166 150 172 C142 150 134 128 128 104',
-    },
-    {
-      d: 'M54 116 C50 136 46 154 44 170 M82 124 V172 M110 116 C114 136 118 154 120 170',
-      role: 'soft',
-    },
-    {
-      d: 'M30 132 l10 -8 M24 156 l14 -12 M58 140 l12 -10 M56 160 l16 -14 M88 140 l12 -10 M88 160 l16 -14 M116 132 l10 -8 M120 156 l12 -10',
-      role: 'ambient',
-    },
-    ...KATAKURI_SCARF,
-    shadow(81, 186, 66),
-  ],
+  // The high feather scarf and spiky hair in the chateau (825).
+  'charlotte-katakuri': [...KATAKURI_HEAD, shadow(80, 188, 47)],
 
   // A hospital bed with a packed lunch left on the sheet.
   'vinsmoke-sora': [
@@ -2148,57 +2160,6 @@ export const wholeCakeArt = {
   ],
 } satisfies Drawings
 
-/**
- * Mogura, Katakuri's trident: its head drawn point up with the tip at 0 0, a
- * long diamond spearhead between two side prongs bent back like barbs, and
- * the socket the shaft runs down from at y 50.
- */
-const MOGURA: Stroke[] = [
-  { d: 'M0 0 L7 22 L0 40 L-7 22 Z' },
-  { d: 'M0 6 V34', role: 'soft' },
-  { d: 'M3 44 L12 12 L13 34 L19 44 Z M-3 44 L-12 12 L-13 34 L-19 44 Z' },
-  { d: 'M-4 44 H4 V50 H-4 Z' },
-]
-
-/** Where Mogura leans behind the scarf in Katakuri's 832 drawing. */
-const MOGURA_LEANING = 'translate(136 4) rotate(30) scale(1.2)'
-
-/** Where Mogura stands planted beside the scarf he has taken off. */
-const MOGURA_PLANTED = 'translate(126 6) scale(1.2)'
-
-/** Mogura crossed behind Katakuri's scarf, its shaft capped at the butt. */
-const MOGURA_CROSSED: Stroke[] = [
-  ...moved(MOGURA, MOGURA_LEANING),
-  {
-    d: 'M-2 50 V69 M2 50 V68 M-2 128 V164 M2 128 V164 M-3 164 H3 V171 H-3 Z',
-    transform: MOGURA_LEANING,
-  },
-]
-
-/** The scarf with Mogura crossed behind it, at 832. */
-const KATAKURI_MOGURA: Stroke[] = [
-  ...MOGURA_CROSSED,
-  ...moved(KATAKURI_SCARF, 'translate(0 14)'),
-  shadow(80, 188, 52),
-]
-
-/**
- * A thick coil of mochi (the accent), curling down out of the scarf's tufts
- * and round and up, its end rolled in: the tendril he grows from his body.
- */
-const MOCHI_COIL: Stroke = {
-  d: 'M94 146 C96 172 108 186 126 186 C142 186 156 174 156 154 C156 140 146 132 136 134 C128 136 124 144 128 152 C130 156 135 155 134 150 M106 146 C108 168 116 176 126 176 C138 176 146 166 146 154 C146 146 142 142 137 143 C133 144 133 148 134 150',
-  role: 'accent',
-}
-
-/** The scarf, plain, with Mogura behind it and the mochi, from 833 and 1151. */
-const KATAKURI_MOCHI: Stroke[] = [
-  ...MOGURA_CROSSED,
-  ...moved(softened(KATAKURI_SCARF), 'translate(0 14)'),
-  MOCHI_COIL,
-  shadow(80, 188, 52),
-]
-
 /** Zeus's cloud with its hatched underside, without the bolt and the rain. */
 const ZEUS_CLOUD = wholeCakeArt.zeus.slice(0, 6)
 
@@ -2841,36 +2802,34 @@ export const wholeCakeRedrawn: Redrawings = {
     },
   ],
 
-  // The scarf without the cloak, and Mogura crossed behind it: a shaft
-  // longer than he is tall, capped at the butt, a diamond head between two
-  // barbed prongs. He first fights with it at 832 (ch. 862). Then the same,
-  // the scarf plain, and a thick coil of mochi curling out from under it (the
-  // accent): at 833 (ch. 863 p. 12-15) his leg turns into a sticky tendril
-  // that traps Luffy, and Jinbe names the Mochi-Mochi Fruit. Then the scarf
-  // taken off and lying slack beside Mogura planted upright, the mochi rising
-  // behind it: he takes it off to fight Luffy at 868 (ch. 893). It is back
-  // on his shoulders at 1151 (ch. 1119), the first time he is seen after the
-  // duel whose scarf can be told: at 877 (ch. 902) Brulee tends him and the
-  // wiki does not say whether he wears it, not viewed; at 929 (ch. 934 p. 3)
-  // Daifuku only names him.
   'charlotte-katakuri': [
-    { episode: 832, chapter: 862, value: KATAKURI_MOGURA },
-    { episode: 833, chapter: 863, value: KATAKURI_MOCHI },
+    // Mogura at the tea party.
+    {
+      episode: 832,
+      chapter: 862,
+      value: [
+        ...moved(KATAKURI_HEAD, 'translate(0 24) scale(0.81)'),
+        ...KATAKURI_TRIDENT,
+        shadow(80, 188, 47),
+      ],
+    },
+    // The first mochi tendril.
+    { episode: 833, chapter: 863, value: KATAKURI_DUEL },
+    // Scarf lowered during the duel.
     {
       episode: 868,
       chapter: 893,
       value: [
-        ...moved(MOGURA, MOGURA_PLANTED),
-        { d: 'M-2 50 V146 M2 50 V146', transform: MOGURA_PLANTED },
-        ...moved([MOCHI_COIL], 'translate(-40 4) rotate(180 100 146)'),
-        ...moved(
-          softened(KATAKURI_SCARF),
-          'rotate(-6 60 160) translate(-13.8 97.3) scale(0.9 0.66)',
-        ),
-        shadow(74, 188, 64),
+        ...moved(KATAKURI_CROP, 'translate(0 10) scale(0.72)'),
+        { d: 'M24 77L32 110L49 122H66L83 110L91 77M26 89L41 103M89 89L74 103' },
+        ...moved(softened(KATAKURI_WRAP), 'translate(1 76) scale(0.56)'),
+        ...KATAKURI_TRIDENT,
+        ...KATAKURI_COIL,
+        shadow(80, 188, 47),
       ],
     },
-    { episode: 1151, chapter: 1119, value: KATAKURI_MOCHI },
+    // Scarf back in place after the duel.
+    { episode: 1151, chapter: 1119, value: KATAKURI_DUEL },
   ],
 
   // The same helmet set down beside the feather coat, a sword run down
@@ -3172,19 +3131,18 @@ export const wholeCakeRedrawn: Redrawings = {
     },
   ],
 
-  // Soul Pocus takes Moscato's lifespan at 789 (ch. 829 p. 13-14).
-  // Pinned to her record's first chapter, 831.
   'charlotte-linlin': [
+    // Soul Pocus takes Moscato’s lifespan.
     {
       episode: 789,
       chapter: 831,
       value: [
-        ...softened(wholeCakeArt['charlotte-linlin']),
+        ...softened(LINLIN_BICORNE),
         {
-          d: 'M19 63 C-10 48 27 32 12 9 C44 29 22 37 29 45 Q35 40 34 32 Q43 54 19 63 Z',
+          d: 'M26 59C-6 44 24 31 12 11Q29 15 30 33L40 25Q44 43 26 59Z',
           role: 'accent',
         },
-        { d: 'M18 52 Q14 46 21 38', role: 'soft' },
+        shadow(80, 188, 47),
       ],
     },
   ],

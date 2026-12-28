@@ -61,43 +61,6 @@ const SENGOKU_PALM: Stroke[] = [
   { d: 'M8 60 C2 44 4 24 14 10 M80 62 C88 46 88 26 78 10', role: 'ambient' },
 ]
 
-/**
- * The bar Doflamingo's strings hang from, and its hook, drawn only from 733
- * with the strings cut short: the strings are not named or explained before
- * chapter 724 (ep. 655), so the first drawing has none.
- */
-const DOFLAMINGO_BAR: Stroke[] = [
-  { d: 'M44 42 L116 32' },
-  { d: 'M80 37 V26', role: 'ambient' },
-]
-
-/**
- * Doflamingo's sunglasses from the front: thin white rims round lenses that
- * sweep out and up into points at the temples, the bridge, the temples
- * folded back behind them, the red lenses hatched. Worn over the coat's
- * collar in the first drawing, tipped onto the ground by `fallenOff()` and
- * cracked from 733, and stood upright and whole from 746.
- */
-const DOFLAMINGO_GLASSES: Stroke[] = [
-  {
-    d: 'M70 118 C58 130 26 124 6 74 C30 86 54 90 68 94 C78 98 78 114 70 118 Z M90 118 C102 130 134 124 154 74 C130 86 106 90 92 94 C82 98 82 114 90 118 Z',
-  },
-  {
-    d: 'M67 113 C56 122 32 118 13 83 C32 92 52 96 65 99 C71 101 71 110 67 113 Z',
-    role: 'accent',
-  },
-  {
-    d: 'M93 113 C104 122 128 118 147 83 C128 92 108 96 95 99 C89 101 89 110 93 113 Z',
-    role: 'accent',
-  },
-  { d: 'M70 100 C76 95 84 95 90 100' },
-  { d: 'M154 74 L158 92 L152 112 M6 74 L2 92 L8 112', role: 'soft' },
-  {
-    d: 'M60 109 l-5 -6 M49 111 l-7 -8 M36 108 l-6 -7 M100 109 l5 -6 M111 111 l7 -8 M124 108 l6 -7',
-    role: 'ambient',
-  },
-]
-
 /** The barrels and hammer of Braham's flash gun, drawn twice. */
 const BRAHAM_BARRELS: Stroke[] = [
   { d: 'M34 96 H112 L118 100 V124 L112 128 H66' },
@@ -115,33 +78,6 @@ function behindTheOther(strokes: Stroke[]): Stroke[] {
 
 /** The Going Merry's tilt as the Knock Up Stream lifts her bow first. */
 const MERRY_TILT = 'rotate(-12 80 81)'
-
-/**
- * Kuma's Bible, closed and stood on end, without the rays on its cover: the
- * book of the first drawing, and the one stood beside the steel plate from
- * 469.
- */
-const KUMA_BIBLE_BODY: Stroke[] = [
-  { d: 'M40 62 L104 54 V162 L40 170 Z' },
-  { d: 'M40 62 L54 52 L118 44 L104 54 M118 44 V152 L104 162' },
-  {
-    d: 'M40 62 Q28 60 31 74 L32 161 Q32 174 40 170 M32 65 L46 54 Q49 52 54 52 M32 80 L39 82 M32 148 L39 150',
-  },
-  {
-    d: 'M50 61 V168 M55 76 L99 70 V146 L55 152 Z M60 80 L94 75 M60 146 L94 141',
-    role: 'soft',
-  },
-  {
-    d: 'M47 57 L111 49 M107 58 L115 52 V150 L107 156 M38 72 L38 157',
-    role: 'soft',
-  },
-]
-
-/** The hatching on the Bible's page block, left off the small one at 469. */
-const KUMA_BIBLE_PAGES: Stroke = {
-  d: 'M108 64 l7 -5 M108 84 l7 -5 M108 104 l7 -5 M108 124 l7 -5 M108 144 l7 -5',
-  role: 'ambient',
-}
 
 /**
  * Pagaya's Waver without the water under it: the hull, its deck line and
@@ -174,45 +110,6 @@ const PAGAYA_SEA: Stroke[] = [
   },
   ...SEA.slice(1),
 ]
-
-/**
- * Marco's open jacket with the sash knotted at the waist, the inside of the
- * back hatched: the first drawing, and the jacket the phoenix wing rises
- * behind from 463.
- */
-const MARCO_JACKET: Stroke[] = [
-  { d: 'M56 40 L30 70 L22 112 L36 116 L44 84 L48 168 H74 L70 54 Z' },
-  { d: 'M96 44 L120 64 L132 108 L120 112 L110 84 L108 164 H84 L88 52 Z' },
-  { d: 'M56 40 Q76 52 96 44 L88 52 Q78 58 70 54 Z', role: 'soft' },
-  { d: 'M70 54 L74 168 M88 52 L84 164' },
-  {
-    d: 'M74 70 l10 -4 M74 86 l10 -4 M74 102 l10 -4 M75 118 l9 -4 M75 134 l9 -4 M75 150 l9 -4',
-    role: 'ambient',
-  },
-  { d: 'M48 124 Q78 132 108 122 V136 Q78 146 48 138 Z', role: 'accent' },
-  { d: `${circle(96, 132, 6)} M93 138 l-6 26 M99 138 l5 24`, role: 'accent' },
-  { d: 'M30 70 L40 74 L44 84 M120 64 L114 72 L110 84', role: 'soft' },
-  shadow(78, 182, 46),
-]
-
-/**
- * The phoenix wing rising behind Marco's right shoulder, its trailing edge
- * breaking into tongues of flame: the Zoan form he first shows at Marineford
- * (463), behind the jacket or the doctor's shirt.
- */
-const MARCO_WING: Stroke[] = [
-  {
-    d: 'M100 48 C108 30 124 14 152 6 C150 16 154 24 158 32 C150 28 146 32 144 36 C148 40 150 46 150 50 C142 46 138 48 136 52 C138 56 138 60 138 66 C132 60 128 60 126 62 C126 66 126 70 126 76 C120 68 114 62 108 56',
-  },
-  { d: 'M106 50 C116 34 130 22 148 12', role: 'soft' },
-  { d: 'M140 18 L144 36 M130 28 L136 52 M120 38 L126 62', role: 'soft' },
-  {
-    d: 'M110 36 C104 28 108 20 114 16 C112 22 114 26 118 28 M124 24 C120 16 124 10 130 6 C128 12 130 16 134 17 M138 14 C136 8 140 4 146 2 C144 6 146 8 148 9',
-  },
-]
-
-/** Marco as a phoenix: the jacket and the wing, from 463 and again from 988. */
-const MARCO_PHOENIX: Stroke[] = [...MARCO_JACKET, ...MARCO_WING]
 
 /** The St. Briss tipped bow-first, as she falls out of the sky at 143. */
 const FALLING = 'rotate(-29 89 53)'
@@ -288,6 +185,148 @@ const WHITEBEARD_RELIC: Stroke[] = [
     role: 'accent',
   },
   { d: 'M77 47Q60 28 96 7Q80 27 84 47M77 66V161H84V66M64 76H97' },
+]
+
+const DOFLAMINGO_CROP: Stroke[] = [
+  {
+    d: 'M41 78L32 59L39 59L31 42L45 46L42 30L55 36L58 21L71 30L79 14L86 27L101 19L102 34L116 28L114 41L130 38L122 54L129 53L118 78L110 52L97 57L91 48L78 56L67 49L57 57L49 53Z',
+  },
+  { d: 'M42 92L51 122L73 141H87L109 122L118 92' },
+  { d: 'M43 107L35 101M117 107L125 101', role: 'soft' },
+]
+
+const FLAMINGO_SHADES: Stroke[] = [
+  {
+    d: 'M37 71L78 84Q64 111 45 90ZM123 71L82 84Q96 111 115 90ZM78 84H82',
+    role: 'accent',
+  },
+  { d: 'M52 87L59 82M101 90L109 81', role: 'soft' },
+]
+
+const CUT_THREADS: Stroke[] = [
+  {
+    d: 'M34 30L122 13M44 28V46L39 51M69 23V39L73 44M96 18V34L90 39M115 15V31L120 36',
+  },
+]
+
+const KUMA_PORTRAIT: Stroke[] = [
+  { d: 'M33 69Q33 24 80 24Q127 24 127 69Q79 57 33 69Z' },
+  { d: 'M40 43C15 36 35 5 53 30M120 43C145 36 125 5 107 30' },
+  { d: 'M45 61Q82 47 116 61', role: 'soft' },
+  { d: `${circle(61, 41, 6)} ${circle(91, 37, 5)} ${circle(110, 48, 4)}` },
+  {
+    d: 'M33 69Q13 68 20 85Q5 97 20 108Q7 128 31 130L53 120M127 69Q147 68 140 85Q155 97 140 108Q153 128 129 130L107 120',
+  },
+  { d: 'M42 69L47 109L62 128H98L113 109L118 69' },
+  { d: 'M43 80L75 83L72 94L48 92ZM117 80L85 83L88 94L112 92ZM75 83H85' },
+  { d: 'M24 94L31 100M136 94L129 100', role: 'soft' },
+]
+
+const KUMA_BOOK: Stroke[] = [
+  {
+    d: 'M19 140L55 131V172L19 179ZM19 140L10 135V173L19 179M10 135L45 127L55 131',
+  },
+  {
+    d: 'M36 143V165M26 155L46 151M29 147L43 160M29 163L43 144',
+    role: 'accent',
+  },
+]
+
+const KUMA_STEEL: Stroke[] = [
+  { d: 'M63 139H116L123 146V174L116 180H63Z' },
+  { d: 'M70 145H74M70 173H74M113 145H116M113 173H116', role: 'soft' },
+]
+
+const KUMA_PAD: Stroke[] = [
+  {
+    d: `M80 167Q93 145 106 167Q108 174 94 171Q78 175 80 167Z ${circle(78, 155, 3)} ${circle(88, 148, 3)} ${circle(99, 148, 3)} ${circle(109, 155, 3)}`,
+    role: 'accent',
+  },
+]
+
+const TEACH_CURLS: Stroke[] = [
+  {
+    d: 'M36 81Q13 75 20 94Q1 103 18 115Q5 136 30 134L43 123M124 81Q147 75 140 94Q159 103 142 115Q155 136 130 134L117 123',
+  },
+  { d: 'M25 96L31 102M135 96L129 102', role: 'soft' },
+  {
+    d: 'M77 88L64 105L77 111L88 105M36 82L42 117L58 133L81 139L103 132L118 115L124 82',
+  },
+]
+
+const TEACH_HEADSCARF: Stroke[] = [
+  ...TEACH_CURLS,
+  { d: 'M33 87Q23 29 78 28Q134 28 127 87Q81 69 33 87Z' },
+  { d: 'M33 69Q79 47 127 69L147 56L142 74L128 79', role: 'accent' },
+  { d: 'M54 55L74 43M83 47L100 53M44 70L52 67', role: 'soft' },
+]
+
+const TEACH_BEARD: Stroke[] = [
+  {
+    d: 'M52 136L57 144M67 143L73 150M87 143L92 147M102 137L107 141M36 110L40 141L51 137L59 155L68 149L80 163L91 149L102 155L110 137L121 141L124 109',
+  },
+  { d: 'M38 139L19 157L51 155L70 176M122 139L141 157L109 155L90 176' },
+]
+
+const TEACH_HAT: Stroke[] = [
+  ...TEACH_CURLS,
+  { d: 'M11 40L38 53Q77 -13 122 53L149 40L136 82Q82 59 24 82Z' },
+  { d: 'M21 54L29 72Q81 50 131 72L139 54', role: 'soft' },
+  { d: 'M41 81Q80 66 119 81' },
+]
+
+const TEACH_COAT: Stroke = {
+  d: 'M42 119L52 152L64 148L80 171L97 148L107 152L118 119M112 149L141 166L116 165',
+}
+
+const TEACH_VORTEX: Stroke[] = [
+  {
+    d: 'M40 166C35 142 7 147 9 166C10 183 34 182 32 166Q30 155 21 161L20 168M12 149L5 142M42 174L49 179',
+    role: 'accent',
+  },
+]
+
+const TEACH_FRACTURE: Stroke[] = [
+  {
+    d: 'M134 154L121 146L122 136M134 154L145 142L154 143M134 154L130 169L118 177M134 154L146 164L148 176',
+    role: 'accent',
+  },
+]
+
+const MARCO_PORTRAIT: Stroke[] = [
+  {
+    d: 'M52 68Q60 47 39 28L64 39L57 9Q76 18 80 37Q83 14 104 8L96 37L122 22Q105 41 106 66L94 53L86 62L77 50L68 62L61 53Z',
+  },
+  { d: 'M72 39L77 46M92 42L88 49', role: 'soft' },
+  {
+    d: 'M51 64Q34 71 42 100Q29 88 34 107L44 114L52 132L72 143H88L108 132L116 114Q131 110 126 95L118 100Q126 73 105 63',
+  },
+  { d: 'M62 129L65 132M74 133V136M85 132V135M98 128L96 131' },
+]
+
+const MARCO_LAPELS: Stroke[] = [
+  {
+    d: 'M54 132L21 146L35 155L23 166L69 179L56 150ZM106 132L139 146L125 155L137 166L91 179L104 150Z',
+    role: 'accent',
+  },
+  { d: 'M54 138L78 178M106 138L82 178' },
+]
+
+const MARCO_FLAMES: Stroke[] = [
+  {
+    d: 'M105 127C97 98 105 64 149 34L143 55L154 51L145 75L154 71L141 99L151 95L130 133L128 114L114 140Z',
+  },
+  { d: 'M112 115Q109 88 136 62Q121 94 123 104L137 86L128 101', role: 'accent' },
+  { d: 'M114 81L139 49M136 114L141 104', role: 'soft' },
+]
+
+const MARCO_IN_FLIGHT: Stroke[] = [
+  ...moved(
+    [...MARCO_PORTRAIT, ...MARCO_LAPELS],
+    'translate(-8 19) scale(0.82)',
+  ),
+  ...softened(MARCO_FLAMES),
+  shadow(80, 188, 47),
 ]
 
 /** The drawings of the records filed in the skypiea stretch of the route. */
@@ -469,50 +508,17 @@ export const skypieaArt = {
     ...SEA.slice(1),
   ],
 
-  // A cherry pie with one slice gone, and the bottle that went with it.
-  'marshall-d-teach': [
-    {
-      d: 'M9 115 C6 89 74 80 99 100 L77 114 L102 124 Q88 135 61 135 Q14 136 9 115 Z',
-    },
-    {
-      d: 'M9 115 L15 138 C23 160 94 160 104 136 L102 124 M14 133 Q53 161 103 130 M99 100 L99 123 M77 114 V133',
-    },
-    {
-      d: 'M16 111 Q21 101 29 107 Q34 112 39 107 M76 99 Q80 95 86 99 M19 118 Q27 128 46 127',
-      role: 'soft',
-    },
-    {
-      d: 'M22 133 l3 -6 M32 137 l3 -6 M44 140 l3 -6 M56 142 l3 -6 M69 141 l3 -6 M82 138 l3 -6 M94 133 l3 -6',
-      role: 'ambient',
-    },
-    {
-      d: `${circle(49, 109, 8)} ${circle(68, 111, 8)} ${circle(59, 121, 6)} M48 104 Q50 89 65 85 Q58 94 68 106 M58 116 L61 94`,
-      role: 'accent',
-    },
-    {
-      d: 'M115 153 V105 Q115 96 124 90 V62 H137 V90 Q146 96 146 105 V153 Q131 161 115 153 Z',
-    },
-    {
-      d: 'M122 62 V55 H139 V62 Z M115 108 Q130 114 146 108 M115 134 Q130 141 146 134 M121 102 L126 96 M131 68 V86',
-      role: 'soft',
-    },
-    { d: 'M138 103 l5 -3 M139 144 l6 -4 M136 151 l9 -6', role: 'ambient' },
-    shadow(78, 168, 67),
-  ],
+  // Bandana, thick curls and a short beard at Mock Town (151). The tricorne
+  // waits for Impel Down.
+  'marshall-d-teach': [...TEACH_HEADSCARF, ...TEACH_BEARD, shadow(80, 188, 47)],
 
-  // The Bible he holds through the Warlords' meeting (151), closed and stood
-  // on end: the rays on its cover, the page block on the far side hatched.
-  // His palm and a paw-shaped bubble of air beside it from 368, the paw
-  // pressed into a steel plate beside it from 469, a Revolutionary pennant
-  // by them from 510, and the plate alone from 888, in `skypieaRedrawn`.
+  // Spotted cap, bear ears, curls and the Bible at the meeting (151).
   'bartholomew-kuma': [
-    ...KUMA_BIBLE_BODY,
-    KUMA_BIBLE_PAGES,
-    {
-      d: 'M77 101 A7 7 0 1 0 77 115 A7 7 0 1 0 77 101 L77 86 M81.1 102.3 L89.9 90.2 M83.7 105.8 L97.9 101.2 M83.7 110.2 L97.9 114.8 M81.1 113.7 L89.9 125.8 M77 115 L77 130 M72.9 113.7 L64.1 125.8 M70.3 110.2 L56.1 114.8 M70.3 105.8 L56.1 101.2 M72.9 102.3 L64.1 90.2',
-      role: 'accent',
-    },
-    shadow(80, 182, 48),
+    ...KUMA_PORTRAIT,
+    ...KUMA_BOOK,
+    { d: 'M61 132L79 159L104 131L142 151L147 173H63' },
+    { d: 'M81 160L81 172', role: 'soft' },
+    shadow(80, 188, 47),
   ],
 
   // His gull cap, round spectacles and braided goatee at the meeting (151).
@@ -521,30 +527,21 @@ export const skypieaArt = {
   // Episode 151. A close headscarf above the broad crescent moustache.
   'edward-newgate': WHITEBEARD,
 
-  // Swept glasses above the flared feather collar at the meeting (151).
+  // Close crop, pointed sunglasses and a mantle of long feathers at the
+  // meeting (151).
   'donquixote-doflamingo': [
-    ...moved(DOFLAMINGO_GLASSES, 'translate(4 -46) scale(0.95)'),
+    ...DOFLAMINGO_CROP,
+    ...FLAMINGO_SHADES,
     {
-      d: 'M80 163 Q54 141 49 90 L40 100 Q37 82 12 70 Q10 91 22 104 L3 96 Q4 120 25 131 L9 129 Q16 154 47 157 L33 165 Q49 177 80 163 Z',
+      d: 'M69 173Q25 169 10 126L31 139Q8 109 14 77Q35 94 39 124L44 116Q62 135 69 173ZM91 173Q135 169 150 126L129 139Q152 109 146 77Q125 94 121 124L116 116Q98 135 91 173Z',
     },
-    {
-      d: 'M80 163 Q106 141 111 90 L120 100 Q123 82 148 70 Q150 91 138 104 L157 96 Q156 120 135 131 L151 129 Q144 154 113 157 L127 165 Q111 177 80 163 Z',
-    },
-    {
-      d: 'M23 86 Q46 135 80 163 Q114 135 137 86 M17 112 Q36 140 65 155 M143 112 Q124 140 95 155',
-      role: 'soft',
-    },
-    {
-      d: 'M29 142 l15 7 M131 142 l-15 7 M60 89 l21 -7 M65 103 l30 -11 M70 117 l20 -8 M76 131 l9 -4',
-      role: 'ambient',
-    },
-    shadow(80, 185, 54),
+    { d: 'M30 117L53 154M130 117L107 154', role: 'soft' },
+    { d: 'M65 136L80 167L95 136' },
+    shadow(80, 188, 47),
   ],
 
-  // His open jacket with the sash knotted at the waist, the way he stands on
-  // Whitebeard's deck when Shanks comes aboard (316). The inside of the back is
-  // hatched. The phoenix wing rises behind it from 463, in `skypieaRedrawn`.
-  'marco': MARCO_JACKET,
+  // The high tuft, stubble and open jacket on Whitebeard’s ship (316).
+  'marco': [...MARCO_PORTRAIT, ...MARCO_LAPELS, shadow(80, 188, 47)],
 
   // His helmet in 3/4 with the visor raised and a spike on the crown, the dark
   // inside hatched, beside the lance he jousts with when he rides in to save
@@ -1280,150 +1277,6 @@ export const skypieaArt = {
 } satisfies Drawings
 
 /**
- * Teach's knotted bandana and the hatched shade under the brim, kept under
- * both his tricornes (16 lower under the bigger one), so the hat is the one
- * thing that changes at 917.
- */
-const TEACH_BANDANA: Stroke[] = [
-  { d: 'M30 134 Q80 148 130 134', role: 'accent' },
-  { d: 'M34 142 Q80 157 126 142', role: 'accent' },
-  {
-    d: `${circle(134, 139, 4)} M137 142 q10 4 12 16 M138 137 q12 -2 16 8`,
-    role: 'accent',
-  },
-  {
-    d: 'M94 133 l-5 9 M104 133 l-5 9 M114 131 l-5 9 M124 128 l-5 9',
-    role: 'ambient',
-  },
-]
-
-/** Teach's bandana, set 16 lower under the bigger tricorne. */
-function underTheBiggerHat(strokes: Stroke[]): Stroke[] {
-  const lower = 'translate(0 16)'
-
-  return strokes.map((stroke) => ({ ...stroke, transform: lower }))
-}
-
-/** The strings cut short under Doflamingo's bar, frayed at the ends, from 733. */
-const DOFLAMINGO_STRINGS_CUT: Stroke[] = [
-  { d: 'M50 41 L44 60 M110 33 L115 52 M62 40 L67 59 M98 35 L97 54' },
-  {
-    d: 'M44 60 l-5 2 M44 60 l0 6 M44 60 l4 4 M115 52 l5 2 M115 52 l0 6 M115 52 l-4 4 M67 59 l-4 4 M67 59 l4 3 M97 54 l-4 4 M97 54 l4 3',
-    role: 'soft',
-  },
-]
-
-/** Doflamingo's glasses, fallen to the ground and tipped onto one lens. */
-const FALLEN = 'translate(0 40) rotate(-7 80 115)'
-
-/**
- * Doflamingo's glasses, fallen to the ground under the cut strings: the
- * upright `DOFLAMINGO_GLASSES` laid down, as they appear from 733.
- */
-function fallenOff(strokes: Stroke[]): Stroke[] {
-  return strokes.map((stroke) => ({ ...stroke, transform: FALLEN }))
-}
-
-/**
- * The riveted steel plate Kuma's paw is pressed into, its edge hatched: the
- * weapon he is made into, beside the small Bible from 469 and alone from
- * 888.
- */
-const KUMA_PLATE: Stroke[] = [
-  {
-    d: 'M14 80 L24 70 H90 L100 80 V156 L90 166 H24 L14 156 Z M20 91 V145 M94 91 V145 M34 76 H80 M34 160 H80',
-  },
-  {
-    d: 'M90 70 L96 73 L106 83 V159 L96 171 H30 L24 166 M100 156 L106 159 M90 166 L96 171',
-  },
-  {
-    d: 'M101 92 l4 4 M101 112 l4 4 M101 132 l4 4 M101 152 l4 4',
-    role: 'ambient',
-  },
-  {
-    d: `${circle(22, 78, 3)} ${circle(92, 78, 3)} ${circle(22, 158, 3)} ${circle(92, 158, 3)}`,
-  },
-  { d: 'M36 145 Q57 164 78 145 M31 121 l5 4 M83 121 l-5 4', role: 'ambient' },
-  {
-    d: `M35 136 C35 126 47 116 57 116 S79 126 79 136 C79 155 63 146 57 146 S35 155 35 136 Z ${circle(35, 110, 7)} ${circle(49, 100, 7)} ${circle(67, 100, 7)} ${circle(81, 110, 7)}`,
-    role: 'accent',
-  },
-]
-
-/** Kuma's Bible, smaller, stood on the same ground as the steel plate. */
-const KUMA_SMALL_BIBLE: Stroke[] = KUMA_BIBLE_BODY.map((stroke) => {
-  return { ...stroke, transform: 'translate(92 89) scale(0.5)' }
-})
-
-/**
- * Teach's darkness: a spiral widening out round (30, 46), its two wisps
- * hatched, as it swallows whatever it touches. From 325 (ch. 440), moved to
- * where each stage has room for it.
- */
-const TEACH_DARKNESS: Stroke[] = [
-  {
-    d: 'M30 46 c0 -5.6 7 -5.6 7 0 c0 8.4 -14 8.4 -14 0 c0 -12.6 22.4 -12.6 22.4 0 c0 18.2 -30.8 18.2 -30.8 0 c0 -23.8 42 -23.8 42 0',
-    role: 'accent',
-  },
-  {
-    d: 'M56.6 46 Q68 58 47 74 Q52 65 50 57 M14.6 46 Q2 35 19 17 Q15 27 21 29 M37 21 Q57 17 63 39',
-    role: 'ambient',
-  },
-]
-
-/**
- * The air cracked like glass round (130, 44), the broken ring round the
- * point soft: the quake power, Whitebeard's from 461 (ch. 552) and Teach's
- * once he takes it at 486 (ch. 577), moved to where each stage has room.
- */
-const QUAKE: Stroke[] = [
-  {
-    d: 'M130 44 l-14 -18 l-4 -10 M130 44 l16 -14 l6 -12 M130 44 l-20 4 l-10 -2 M130 44 l18 10 l12 2 M130 44 l-4 20 l2 8',
-    role: 'accent',
-  },
-  { d: 'M120 32 L138 36 L142 50 L128 56 L118 46 Z', role: 'soft' },
-]
-
-/**
- * The tricorne over the knotted bandana that Teach wears from the Warlords'
- * table on (ch. 524, ep. 421), the bandana soft now that his darkness is
- * drawn beside it: the shade under the brim and down the crown's far side
- * is hatched, never filled.
- */
-const TEACH_TRICORNE: Stroke[] = [
-  {
-    d: 'M45 96 Q80 33 115 96 M22 87 Q15 102 17 118 Q40 126 61 122 M138 87 Q145 102 143 118 Q120 126 99 122',
-  },
-  { d: 'M10 124 C6 104 14 84 30 74 C38 72 42 76 42 82 C44 94 48 104 52 110' },
-  {
-    d: 'M150 124 C154 104 146 84 130 74 C122 72 118 76 118 82 C116 94 112 104 108 110',
-  },
-  { d: 'M52 110 Q80 118 108 110 M48 104 Q80 111 112 104', role: 'soft' },
-  { d: 'M10 124 C30 132 56 134 80 126 C104 134 130 132 150 124' },
-  ...softened(TEACH_BANDANA),
-  {
-    d: 'M98 82 l-5 8 M103 90 l-5 8 M106 99 l-4 6 M136 96 l-5 8 M141 106 l-5 8',
-    role: 'ambient',
-  },
-  shadow(80, 178, 50),
-]
-
-/**
- * The three skulls of Teach's Jolly Roger, side by side over two pairs of
- * crossed bones, on the front of the bigger tricorne from 917.
- */
-const TEACH_JOLLY_ROGER: Stroke[] = [
-  {
-    d: 'M64 108 C62 104 64 99 68 99 C72 99 74 104 72 108 V111 H64 Z M75 106 C73 102 75 97 79 97 C83 97 85 102 83 106 V109 H75 Z M86 108 C84 104 86 99 90 99 C94 99 96 104 94 108 V111 H86 Z',
-    role: 'accent',
-  },
-  {
-    d: 'M56 104 L64 111 L58 117 M102 104 L94 111 L100 117 M66 114 L92 123 M92 114 L66 123 M66 104 h1 M70 104 h1 M77 102 h1 M81 102 h1 M88 104 h1 M92 104 h1',
-    role: 'soft',
-  },
-]
-
-/**
  * The paw-shaped bubble of air itself, its pad and four toes: Bonney's
  * drawing borrows it for her father in `summit-war.ts`.
  */
@@ -1431,23 +1284,6 @@ export const KUMA_PAW_BUBBLE: Stroke = {
   d: `${ellipse(128, 62, 16, 12)} ${circle(108, 42, 5)} ${circle(121, 34, 5)} ${circle(136, 34, 5)} ${circle(149, 42, 5)}`,
   role: 'accent',
 }
-
-/**
- * The paw-shaped bubble of air Kuma's palm pushes away, flying off up and
- * to the right, and the open palm with its pads that sent it: from 368
- * (ch. 473).
- */
-const KUMA_PAW: Stroke[] = [
-  {
-    d: 'M107 176 Q89 152 98 139 Q103 135 108 146 L105 131 Q105 119 116 124 L117 133 L117 120 Q122 111 128 120 V131 L130 120 Q138 114 141 124 L139 135 Q143 121 150 127 Q155 149 144 176 M108 171 Q126 177 144 171',
-  },
-  {
-    d: `${ellipse(126, 154, 10, 8)} ${circle(113, 137, 3)} ${circle(122, 132, 3)} ${circle(132, 132, 3)} ${circle(141, 137, 3)}`,
-    role: 'soft',
-  },
-  KUMA_PAW_BUBBLE,
-  { d: 'M110 108 l-4 -10 M124 104 v-12 M138 108 l4 -10', role: 'soft' },
-]
 
 /**
  * The God's mantle folded under Gan Fall's helmet, white and gold, its
@@ -1526,83 +1362,57 @@ export const skypieaRedrawn: Redrawings = {
       ],
     },
   ],
-  // The pie, its cherries soft, swallowed at its left edge by a spiral of
-  // darkness: he first turns to darkness against Ace on Banaro at 325
-  // (ch. 440). Then the tricorne over the knotted bandana he wears from the
-  // Warlords' table on (ch. 524, ep. 421), never at Mock Town, with the same
-  // darkness beside it as the accent. Then the air cracked like glass beside
-  // the darkness, the accent moving to the cracks: he takes Whitebeard's
-  // quake power at Marineford at 486 (ch. 577). After the timeskip, the
-  // bigger plumed tricorne with his Jolly Roger on the front.
   'marshall-d-teach': [
+    // Darkness at Banaro Island.
     {
       episode: 325,
       chapter: 440,
       value: [
-        ...softened(skypieaArt['marshall-d-teach']),
-        ...moved(TEACH_DARKNESS, 'translate(25 0)'),
+        ...softened(TEACH_HEADSCARF),
+        ...TEACH_VORTEX,
+        TEACH_COAT,
+        shadow(80, 188, 47),
       ],
     },
+    // The tricorne at Impel Down.
     {
       episode: 421,
       chapter: 524,
-      value: [...TEACH_TRICORNE, ...TEACH_DARKNESS],
+      value: [...TEACH_HAT, ...TEACH_VORTEX, TEACH_COAT, shadow(80, 188, 47)],
     },
+    // The air cracks at Marineford.
     {
       episode: 486,
       chapter: 577,
-      value: [...TEACH_TRICORNE, ...softened(TEACH_DARKNESS), ...QUAKE],
+      value: [
+        ...TEACH_HAT,
+        ...softened(TEACH_VORTEX),
+        ...TEACH_FRACTURE,
+        { d: 'M42 119L52 152L64 148L80 171L97 148L107 152L118 119' },
+        shadow(80, 188, 47),
+      ],
     },
-    // The bigger tricorne of the two years, two plumes standing out of a
-    // flower at its side and the three skulls of his Jolly Roger on its
-    // front as the accent, over the same bandana, the darkness and the
-    // cracks soft beside it: first seen clearly on Hachinosu at 917
-    // (ch. 925). The plumes' dark tips are hatched. The bandana is kept from
-    // 421 on purpose, though the wiki has it yellow with red dots by now.
+    // Three skulls, plumes and the longer beard on Hachinosu.
     {
       episode: 917,
       chapter: 925,
       value: [
+        ...TEACH_HAT,
+        ...softened(TEACH_VORTEX),
+        ...softened(TEACH_FRACTURE),
         {
-          d: 'M47 115 Q77 34 105 103 M16 133 Q15 110 33 92 Q36 114 43 128 M144 133 Q145 110 128 92 Q124 114 116 128',
+          d: 'M42 119L51 150L65 167L64 150L80 181L96 150L96 167L110 150L118 119',
         },
         {
-          d: 'M8 140 C4 118 12 96 28 84 C36 80 42 84 42 90 C44 104 46 116 50 128',
+          d: 'M57 54A7 7 0 1 1 67 54V58H57ZM74 49A8 8 0 1 1 86 49V54H74ZM93 54A7 7 0 1 1 103 54V58H93Z',
+          role: 'accent',
         },
-        {
-          d: 'M152 140 C156 118 148 96 132 84 C124 80 118 84 118 90 C116 104 112 116 108 128',
-        },
-        { d: 'M50 128 Q79 136 108 128', role: 'soft' },
-        { d: 'M8 140 C30 148 56 150 80 142 C104 150 130 148 152 140' },
-        ...underTheBiggerHat(softened(TEACH_BANDANA)),
-        {
-          d: 'M112 100 C108 80 112 62 124 48 C134 38 144 32 154 30 C148 42 138 52 130 60 C122 70 118 84 118 100',
-        },
-        {
-          d: 'M108 98 C102 74 104 50 116 30 C120 22 126 16 134 12 C132 26 126 36 122 46 C116 60 114 80 114 98',
-        },
-        {
-          d: 'M115 96 C116 76 124 60 140 44 M111 94 C110 70 116 46 128 24',
-          role: 'soft',
-        },
-        {
-          d: `${circle(113, 104, 3)} ${circle(113, 97, 4)} ${circle(119.7, 101.8, 4)} ${circle(117.1, 109.7, 4)} ${circle(108.9, 109.7, 4)} ${circle(106.3, 101.8, 4)}`,
-        },
-        {
-          d: 'M140 48 l5 5 M145 42 l4 5 M150 36 l3 4 M124 26 l6 3 M127 20 l5 3 M130 15 l4 2',
-          role: 'ambient',
-        },
-        {
-          d: 'M94 84 l-5 8 M100 92 l-4 7 M138 98 l-5 8 M143 108 l-5 8',
-          role: 'ambient',
-        },
-        ...TEACH_JOLLY_ROGER,
-        ...moved(softened(TEACH_DARKNESS), 'translate(-8 8)'),
-        ...moved(softened(QUAKE), 'translate(-54 -6)'),
-        shadow(80, 186, 50),
+        { d: 'M121 49Q100 19 120 7L129 40Q135 15 154 16L132 48' },
+        shadow(80, 188, 47),
       ],
     },
   ],
+
   'edward-newgate': [
     // The air fractures at Marineford.
     {
@@ -1648,46 +1458,28 @@ export const skypieaRedrawn: Redrawings = {
     },
   ],
 
-  // The strings cut short under the bar, and his glasses fallen beneath them
-  // with both lenses cracked: Luffy's King Kong Gun shatters them and they
-  // fall away from him at 733 (ch. 790). The first drawing, his feather coat,
-  // has no strings, which are named only from chapter 724 (ep. 655).
   'donquixote-doflamingo': [
+    // Broken lenses below the severed strings at Dressrosa.
     {
       episode: 733,
       chapter: 790,
       value: [
-        ...DOFLAMINGO_BAR,
-        ...DOFLAMINGO_STRINGS_CUT,
-        ...fallenOff(DOFLAMINGO_GLASSES),
-        {
-          d: 'M44 106 l-6 -8 M44 106 l10 2 M44 106 l-2 9 M44 106 l-11 3 M118 106 l6 -8 M118 106 l-10 2 M118 106 l2 9 M118 106 l11 2',
-          role: 'soft',
-          transform: FALLEN,
-        },
-        {
-          d: dots([
-            [150, 168],
-            [144, 176],
-            [154, 178],
-            [12, 176],
-          ]),
-          role: 'ambient',
-        },
-        shadow(80, 182, 64),
+        ...CUT_THREADS,
+        ...moved(FLAMINGO_SHADES, 'translate(-24 21) scale(1.3)'),
+        { d: 'M45 126L55 137L49 142L62 145M120 123L108 132L113 141L99 143' },
+        { d: 'M23 156L29 149L32 158ZM131 161L140 149L143 158Z', role: 'soft' },
+        shadow(80, 188, 47),
       ],
     },
-    // The same cut strings over a new pair of glasses, whole and stood
-    // upright on the ground: he is given new sunglasses in his cell on the
-    // Marine ship at 746 (ch. 801), and wears them from then on.
+    // A new pair in the prison cell aboard the ship.
     {
       episode: 746,
       chapter: 801,
       value: [
-        ...DOFLAMINGO_BAR,
-        ...DOFLAMINGO_STRINGS_CUT,
-        ...moved(DOFLAMINGO_GLASSES, 'translate(0 40)'),
-        shadow(80, 182, 64),
+        ...CUT_THREADS,
+        ...moved([...DOFLAMINGO_CROP, ...FLAMINGO_SHADES], 'translate(0 36)'),
+        { d: 'M33 60V163M127 60V163M21 57V167M139 57V167' },
+        shadow(80, 188, 47),
       ],
     },
   ],
@@ -1716,98 +1508,74 @@ export const skypieaRedrawn: Redrawings = {
     },
   ],
 
-  // The Bible stood to one side, its rays soft, and his open palm with its
-  // paw pads beside it, a paw-shaped bubble of air flying off it as the
-  // accent: he sends Perona away at 368 (ch. 473). Then the paw pressed into
-  // a riveted steel plate standing on the ground, the
-  // Bible stood beside it on the same ground: Vegapunk has finished him, a
-  // weapon with his past erased, as Doflamingo tells Ivankov at Marineford at
-  // 469 (ch. 560). The plate's edge is hatched, never filled; the small
-  // book's page block is left open so the tile stays clear.
   'bartholomew-kuma': [
+    // The paw bubble at Thriller Bark.
     {
       episode: 368,
       chapter: 473,
       value: [
-        ...moved(softened(skypieaArt['bartholomew-kuma']), 'translate(-26 0)'),
-        ...KUMA_PAW,
+        ...KUMA_PORTRAIT,
+        ...softened(KUMA_BOOK),
+        ...moved(KUMA_PAD, 'translate(-35 -88) scale(1.6)'),
+        shadow(80, 188, 47),
       ],
     },
+    // Steel beneath the paw at Marineford.
     {
       episode: 469,
       chapter: 560,
-      value: [...KUMA_PLATE, ...KUMA_SMALL_BIBLE, shadow(82, 180, 72)],
+      value: [
+        ...KUMA_PORTRAIT,
+        ...softened(KUMA_BOOK),
+        ...KUMA_STEEL,
+        ...KUMA_PAD,
+        shadow(80, 188, 47),
+      ],
     },
-    // The same plate and small Bible, the paw now soft, with a small
-    // triangular pennant planted beside them as the accent, the plain flag
-    // the Revolutionaries fly on their carriage: Rayleigh relays "I work for
-    // the Revolutionary Army" at 507 (ch. 591), but the story shows no sign
-    // of the army before that flag at 510 (ch. 593 p. 4), so the stage waits
-    // for it.
+    // A Revolutionary pennant by the plate.
     {
       episode: 510,
       chapter: 593,
       value: [
-        ...softened(KUMA_PLATE),
-        ...KUMA_SMALL_BIBLE,
-        { d: 'M156 178 V54' },
-        { d: 'M156 56 L118 68 L156 80', role: 'accent' },
-        shadow(82, 180, 72),
+        ...KUMA_PORTRAIT,
+        ...softened(KUMA_BOOK),
+        ...KUMA_STEEL,
+        ...softened(KUMA_PAD),
+        { d: 'M132 177V121L155 132L132 143', role: 'accent' },
+        shadow(80, 188, 47),
       ],
     },
-    // The same plate on its own, stood in the middle, and no Bible or
-    // pennant: he is led through Mary Geoise as a rented slave at 888
-    // (ch. 908), his mind gone, and he no longer holds his Bible. It does not
-    // come back on Egghead.
+    // Without the book at Mary Geoise.
     {
       episode: 888,
       chapter: 908,
-      value: [...moved(KUMA_PLATE, 'translate(20 0)'), shadow(80, 180, 56)],
+      value: [
+        ...KUMA_PORTRAIT,
+        ...moved([...KUMA_STEEL, ...KUMA_PAD], 'translate(-13 0)'),
+        shadow(80, 188, 47),
+      ],
     },
   ],
 
-  // The jacket with the phoenix wing rising behind it: he first shows the
-  // Zoan at Marineford, the blue flames taking an admiral's kick at 463
-  // (ch. 554, the chapter his fruit is pinned at). Then the doctor's shirt
-  // under the same wing, sleeves down and open at the neck, no sash, the
-  // flame taking his colour in its place: he patches up the villagers of
-  // Sphinx at 890 (ch. 909). And the jacket again, sash and wing, when he
-  // flies in to Onigashima at 988 (ch. 981).
   'marco': [
-    { episode: 463, chapter: 554, value: MARCO_PHOENIX },
+    // The phoenix wing at Marineford.
+    { episode: 463, chapter: 554, value: MARCO_IN_FLIGHT },
+    // Glasses and a doctor’s coat on Sphinx.
     {
       episode: 890,
       chapter: 909,
       value: [
-        {
-          d: 'M62 42 L36 60 L24 118 L38 122 L46 82 L46 150 H108 L108 82 L116 122 L130 118 L118 60 L92 42',
-        },
-        { d: 'M62 42 L70 40 L77 60 L84 40 L92 42' },
-        { d: 'M62 42 L68 56 L77 60 L86 56 L92 42', role: 'soft' },
-        { d: 'M77 60 V150 M26 110 L39 114 M115 114 L128 110', role: 'soft' },
-        {
-          d: dots([
-            [80, 76],
-            [80, 94],
-            [80, 112],
-            [80, 130],
-          ]),
-        },
-        { d: 'M46 96 l6 4 M108 96 l-6 4', role: 'soft' },
-        {
-          d: 'M96 78 l8 -5 M96 98 l8 -5 M96 118 l8 -5 M96 138 l8 -5',
-          role: 'ambient',
-        },
-        ...MARCO_WING.map((stroke, index): Stroke => {
-          return index === 0 || index === 3 ?
-              { ...stroke, role: 'accent' }
-            : stroke
-        }),
-        shadow(78, 170, 46),
+        ...moved(MARCO_PORTRAIT, 'translate(-8 19) scale(0.82)'),
+        { d: 'M30 90H52V105H35ZM63 90H85L80 105H63ZM52 94H63' },
+        { d: 'M34 128L11 146L15 174H100L99 148L80 128L60 161ZM59 161V174' },
+        ...MARCO_FLAMES,
+        shadow(80, 188, 47),
       ],
     },
-    { episode: 988, chapter: 981, value: MARCO_PHOENIX },
+    // Back in the open jacket.
+    { episode: 988, chapter: 981, value: MARCO_IN_FLIGHT },
   ],
+
   // A hole in the White Sea where the island was, its near lip a row of
   // cloud puffs, the void hatched, the beach left only at its two ends and
   // Enel's lightning still falling. His Raigo wipes out the island and the
