@@ -1824,7 +1824,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '52:280': {
       source: ROAD6_280,
-      note: 'Books: the cached synopsis of Chapter 8 (Tyrion III): the hand-off at dawn, the name Yollo, the test of book learning with Haldon, Duck’s tale of his knighting by Griff, the poleboat at Ghoyan Drohe with the boy and his father Griff, the letter of Tyrion’s crimes, Griff’s mistrust, the promise to serve Daenerys, the jest about dragons, the threat to his tongue, and the doubt that Griff is a common sellsword because he reads and knighted Duck. The boy is only “Griff’s son”: Young Griff opens at 296, and no story says who either is before 290. The false name Hugor Hill and the river pirates are left out. The step rule gives 52, as Tyrion’s relationships of 52 / 280 (#1969) are.',
+      note: 'Books: the cached synopsis of Chapter 8 (Tyrion III): the hand-off at dawn, the name Yollo, the test of book learning with Haldon, Duck’s tale of his knighting by Griff, the poleboat at Ghoyan Drohe with the boy and his father Griff, the letter of Tyrion’s crimes, Griff’s mistrust, the promise to serve Daenerys, the question whether the dragons are a sailor’s tale, the threat to his tongue, and the doubt that Griff is a common sellsword because he reads and knighted Duck. The boy is only “Griff’s son”: Young Griff opens at 296, and no story says who either is before 290. The false name Hugor Hill and the river pirates are left out. The step rule gives 52, as Tyrion’s relationships of 52 / 280 (#1969) are.',
     },
     '52:286': {
       source: ROAD6_286,
@@ -1856,17 +1856,17 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '58:329': {
       source: ROAD6_329,
-      note: 'Books: the cached synopsis of Chapter 57 (Tyrion XI): Yezzan dying of the bloody flux, the healer and the clean water, the errand to the well with Penny and Jorah, the slaves’ rumours of Daenerys flying off or dying at Daznak’s Pit, the escape while Yezzan is dying, the Second Sons’ tents, the dwarf Plumm wished to buy, Plumm’s house and Targaryen blood, Plumm recognising Jorah, and the persuasion to let them join instead of taking Tyrion’s head to Cersei for a lordship. Scar and the soup are left out. The step rule gives 58, as Tyrion’s runaway role and relationships of 58 / 329 are.',
+      note: 'Books: the cached synopsis of Chapter 57 (Tyrion XI): Yezzan dying of the bloody flux, the healer and the clean water, the errand to the well with Penny and Jorah, the slaves’ rumours of Daenerys flying off or dying at Daznak’s Pit, the escape while Yezzan is dying, the Second Sons’ tents, the dwarf Plumm wished to buy, Plumm’s house and Targaryen blood, Plumm recognising Jorah, and the persuasion to let them join instead of taking Tyrion’s head to Cersei for a lordship. The overseer stays unnamed (Nurse is unfiled), and Scar is left out. The step rule gives 58, as Tyrion’s runaway role and relationships of 58 / 329 are.',
     },
     '60:338': {
       source: ROAD6_338,
-      note: 'Books: the cached synopsis of Chapter 66 (Tyrion XII): the agreement to join, the promises of gold to the officers and to Plumm the hundred thousand dragons, land, a castle and a lordship, the register signed in blood, the armour, the girl’s signs of the flux, her grief for the hog and the dog and Tyrion hiding their likely slaughter, Jorah in a mismatch of armour, the dream of jousting with her brother and the slap, the losing side and the company to turn again. The number of notes is left out, as the chapter page and the Ben Plumm page differ. The step rule gives 60, as Tyrion’s sellsword role and relationships of 60 / 338 are.',
+      note: 'Books: the cached synopsis of Chapter 66 (Tyrion XII): the agreement to join, the promises of gold to the officers and to Plumm the hundred thousand dragons, land and a lordship, the register signed in blood, the armour, the girl’s signs of the flux, her grief for the hog and the dog and Tyrion hiding their likely slaughter, Jorah in a mismatch of armour, the dream of jousting with her brother and the slap, the losing side and the company to turn again. The number of notes is left out, as the chapter page and the Ben Plumm page differ. The step rule gives 60, as Tyrion’s sellsword role and relationships of 60 / 338 are.',
     },
   },
   'jorah-mormont': {
     '55:299': {
       source: ROAD6_299,
-      note: 'Books: the cached synopsis of Chapter 27 (Tyrion VII): the arrival in Volantis, Tyrion in chains to pass as a slave, Tyrion naming Jorah and his work for Varys, the claim that they are allies, Jorah unmoved, Tyrion chained to the wall for the night, the swift passage to Meereen and Daenerys, his wish to serve her, the knife-wielding dwarf stopped with ease, the cog for Qarth; the Tyrion VI synopsis (Chapter 22) for the Selhorys brothel. The inn and the gloves are left out. The Door (55) lists the chapter and orders it, as Jorah’s relationships of 55 / 299 (#1969) are.',
+      note: 'Books: the cached synopsis of Chapter 27 (Tyrion VII): the arrival in Volantis, Tyrion in chains to pass as a slave, Tyrion naming Jorah and his work for Varys, the claim that they are allies, Jorah unmoved, Tyrion chained to the wall for the night, the swift passage to Meereen and Daenerys, his wish to serve her, his correcting the widow’s rumours of her, the knife-wielding dwarf stopped with ease, the cog for Qarth; the Tyrion VI synopsis (Chapter 22) for the Selhorys brothel. The inn and the gloves are left out. The Door (55) lists the chapter and orders it, as Jorah’s relationships of 55 / 299 (#1969) are.',
     },
     '56:312': {
       source: ROAD6_312,
@@ -1902,7 +1902,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
   'griff': {
     '52:280': {
       source: ROAD6_280,
-      note: 'Books: the cached synopsis of Chapter 8 (Tyrion III): the poleboat at Ghoyan Drohe, the boy and his father Griff aboard, Haldon and Duck bringing Illyrio’s supplies and the dwarf, the letter telling of Tyrion’s murder of his father, Griff’s mistrust, the promise to serve Daenerys, the jest about dragons, the threat to his tongue, and Tyrion’s doubt that Griff is an ordinary sellsword, as he reads and knighted Duck himself. Nothing says who Griff or his son is before 290. The step rule gives 52, Griff’s gate, as his relationships of 52 / 280 (#1969) are.',
+      note: 'Books: the cached synopsis of Chapter 8 (Tyrion III): the poleboat at Ghoyan Drohe, the boy and his father Griff aboard, Haldon and Duck bringing Illyrio’s supplies and the dwarf, the letter telling of Tyrion’s murder of his father, Griff’s mistrust, the promise to serve Daenerys, the question whether the dragons are a sailor’s tale, the threat to his tongue, and Tyrion’s doubt that Griff is an ordinary sellsword, as he reads and knighted Duck himself. Nothing says who Griff or his son is before 290. The step rule gives 52, Griff’s gate, as his relationships of 52 / 280 (#1969) are.',
     },
     '52:286': {
       source: ROAD6_286,
@@ -1998,7 +1998,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '59:335': {
       source: ROAD6_335,
-      note: 'Books: the cached synopsis of Chapter 63 (Victarion’s Chapter 63): the crew’s unease at Moqorro, the captured ships and his prophecies, sixty ships, the seven Lysene bed slaves burned for the Drowned God and R’hllor, the favourable wind, the glyphs on the horn Euron gave him, no mortal man can blow it and live, the dragons coming to the master, the claim with blood. The horn’s name and the new robes are left out (the robes’ chapter is an owner check of #1958). The step rule gives 59, as his relationships of 59 / 335 (#1969) are.',
+      note: 'Books: the cached synopsis of Chapter 63 (Victarion’s Chapter 63): the crew’s unease at Moqorro, the captured ships and his prophecies, sixty ships, the seven Lysene bed slaves burned for the Drowned God and R’hllor, the favourable wind, the glyphs on the horn Euron gave him, no mortal man can blow it and live; the Moqorro page, citing Chapter 63, for the claim with blood that binds dragons to the horn’s master’s will. The horn’s name and the new robes are left out (the robes’ chapter is an owner check of #1958). The step rule gives 59, as his relationships of 59 / 335 (#1969) are.',
     },
   },
   'yezzan-zo-qaggaz': {
@@ -2018,7 +2018,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '60:338': {
       source: ROAD6_338,
-      note: 'Books: the cached synopsis of Chapter 66 (Tyrion XII): the agreement to join, the promises to the officers, the hundred thousand dragons with land, a castle and a lordship for Plumm, the register signed in blood, the armour; the Ben Plumm page, citing Chapter 66, for the same terms. The number of notes is left out, as the two pages differ. The step rule gives 60, as his relationships of 60 / 338 (#1969) are.',
+      note: 'Books: the cached synopsis of Chapter 66 (Tyrion XII): the agreement to join, the promises to the officers, the hundred thousand dragons with land and a lordship for Plumm, the register signed in blood, the armour; the Ben Plumm page, citing Chapter 66, for the same terms. The number of notes is left out, as the two pages differ. The step rule gives 60, as his relationships of 60 / 338 (#1969) are.',
     },
   },
   'harry-strickland': {
