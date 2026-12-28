@@ -210,9 +210,10 @@ const MEMBERS: Record<string, FactionMember[]> = {
   ],
   'house-martell': [],
   'city-watch': [
-    ['janos-slynt', [4], [28]],
+    ['janos-slynt', [4, 12], [28, 82]],
     // Stage 2 (#2027).
     ['jacelyn-bywater', [], [82]],
+    ['bronn', [12, 20], []],
   ],
   'iron-bank': [],
   'sand-snakes': [],
@@ -395,7 +396,7 @@ describe('the factions of Game of Thrones', () => {
       'house-tully': '2/0/3',
       'house-frey': '2/0/0',
       'house-bolton': '1/0/1',
-      'city-watch': '1/0/0',
+      'city-watch': '0/2/0',
       'house-martell': '0/0/0',
     })
     expect(
@@ -413,7 +414,7 @@ describe('the factions of Game of Thrones', () => {
       'house-tully': '5/0/0',
       'house-frey': '4/1/0',
       'house-bolton': '2/0/0',
-      'city-watch': '2/0/0',
+      'city-watch': '1/1/0',
       'house-martell': '0/0/0',
       'iron-bank': '0/0/0',
     })

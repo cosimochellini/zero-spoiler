@@ -67,10 +67,28 @@ const JOINS: TagPin[] = [
     chapter: 139,
     source: 'chapter',
   },
+  // Only the show gives him the Watch; chapter 82 only orders it.
+  {
+    id: 'bronn',
+    faction: 'city-watch',
+    episode: 12,
+    chapter: 82,
+    source: 'episode',
+  },
 ]
 
 /** Where a member leaves: current one count before, former from the pin. */
 const LEAVES: TagPin[] = [
+  // Exiled to the Wall, a black brother only from his arrival (stage 4).
+  { id: 'janos-slynt', faction: 'city-watch', episode: 12, chapter: 82 },
+  // Tywin takes the Watch back from him, the show's alone.
+  {
+    id: 'bronn',
+    faction: 'city-watch',
+    episode: 20,
+    chapter: 141,
+    source: 'episode',
+  },
   // Deaths.
   { id: 'yoren', faction: 'nights-watch', episode: 13, chapter: 93 },
   {

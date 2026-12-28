@@ -5962,6 +5962,28 @@ export const season1: ThronesSaga = {
           factions: ['house-lannister'],
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
+        // Stage 2 (#2027), the show's alone, as his role steps: Tyrion gives
+        // him the City Watch in "The Night Lands" (episode 12), and Tywin
+        // takes it back in "Valar Morghulis" (episode 20). The books give
+        // the command to Jacelyn Bywater; chapters 82 and 141 only order
+        // the steps.
+        {
+          episode: 12,
+          chapter: 82,
+          source: 'episode',
+          factions: ['house-lannister', 'city-watch'],
+          value: {
+            it: 'Casa Lannister, comandante della Guardia cittadina',
+            en: 'House Lannister, commander of the City Watch',
+          },
+        },
+        {
+          episode: 20,
+          chapter: 141,
+          source: 'episode',
+          factions: ['house-lannister'],
+          value: { it: 'Casa Lannister', en: 'House Lannister' },
+        },
         // The books' alone (#1990), at the pin of his lordship below.
         {
           episode: 44,
@@ -6902,6 +6924,15 @@ export const season1: ThronesSaga = {
           chapter: 28,
           factions: ['city-watch'],
           value: { it: 'Guardia cittadina', en: 'City Watch' },
+        },
+        // Stage 2 (#2027): out of the City Watch, as his role step: Tyrion
+        // has him arrested and shipped to the Wall in "The Night Lands"
+        // (episode 12) and Tyrion II of A Clash of Kings (Chapter 8, site
+        // 82). He is of the Night's Watch only from his arrival, below.
+        {
+          episode: 12,
+          chapter: 82,
+          value: { it: 'Esiliato alla Barriera', en: 'Exiled to the Wall' },
         },
         // Stage 4 (#1752): a sworn brother of the Watch, as the role step
         // above.
