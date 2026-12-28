@@ -611,6 +611,7 @@ export const season6: ThronesSaga = {
     // Dance chapter tells it, so chapter 344 orders every entry.
     'moro': {
       relationships: season6Relationships.moro, // #1968
+      chronicle: season6Chronicles.moro, // #1977
       role: {
         it: 'Khal a capo di un khalasar dothraki',
         en: 'Khal at the head of a Dothraki khalasar',
@@ -644,6 +645,7 @@ export const season6: ThronesSaga = {
     // Chapter 6).
     'quentyn-martell': {
       relationships: season6Relationships['quentyn-martell'], // #1968
+      chronicle: season6Chronicles['quentyn-martell'], // #1977
       role: [
         {
           episode: 51,
@@ -709,6 +711,7 @@ export const season6: ThronesSaga = {
     // of Ice and Fire, Chapter 25 and Tattered Prince).
     'tattered-prince': {
       relationships: season6Relationships['tattered-prince'], // #1968
+      chronicle: season6Chronicles['tattered-prince'], // #1977
       role: {
         it: 'Capitano della Compagnia del Vento',
         en: 'Captain of the Windblown',
@@ -737,6 +740,7 @@ export const season6: ThronesSaga = {
     // Wiki of Ice and Fire, Chapters 2, 11, 16 and 23, and Skahaz mo Kandaq).
     'skahaz-mo-kandaq': {
       relationships: season6Relationships['skahaz-mo-kandaq'], // #1968
+      chronicle: season6Chronicles['skahaz-mo-kandaq'], // #1977
       role: [
         {
           episode: 58,

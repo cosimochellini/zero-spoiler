@@ -5258,8 +5258,8 @@ const meereen6 = {
     character: 'daenerys-targaryen',
     type: { en: 'Queen', it: 'Regina' },
     summary: {
-      en: 'The queen he serves. When the masters demanded Grey Worm and Missandei back to be sold, she burned their fleet, and Grey Worm cut the throats of two of the masters.',
-      it: 'La regina che serve. Quando i padroni hanno preteso di riavere Verme Grigio e Missandei per venderli, lei ha bruciato la loro flotta, e Verme Grigio ha tagliato la gola a due dei padroni.',
+      en: 'The queen he serves. When the masters demanded Grey Worm and Missandei back to be sold, she burned some of their ships, and Grey Worm cut the throats of two of the masters.',
+      it: 'La regina che serve. Quando i padroni hanno preteso di riavere Verme Grigio e Missandei per venderli, lei ha bruciato alcune delle loro navi, e Verme Grigio ha tagliato la gola a due dei padroni.',
     },
   },
   greGrazdan59: {
@@ -5354,8 +5354,8 @@ const meereen6 = {
     character: 'daenerys-targaryen',
     type: { en: 'Queen', it: 'Regina' },
     summary: {
-      en: 'The queen she serves. When the masters demanded Missandei and Grey Worm back to be sold, the queen burned their fleet.',
-      it: 'La regina che serve. Quando i padroni hanno preteso di riavere Missandei e Verme Grigio per venderli, la regina ha bruciato la loro flotta.',
+      en: 'The queen she serves. When the masters demanded Missandei and Grey Worm back to be sold, the queen burned some of their ships.',
+      it: 'La regina che serve. Quando i padroni hanno preteso di riavere Missandei e Verme Grigio per venderli, la regina ha bruciato alcune delle loro navi.',
     },
   },
   misGrazdan59: {

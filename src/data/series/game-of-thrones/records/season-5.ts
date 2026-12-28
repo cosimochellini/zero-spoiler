@@ -1078,7 +1078,8 @@ export const season5: ThronesSaga = {
         // Ser Barristan seizes him in his chambers to hold him until the
         // queen returns; The Queen's Hand (Chapter 70, site 342) first has
         // him held, with a mob demanding his release (A Wiki of Ice and
-        // Fire, Chapters 67 and 70), so the step takes the later chapter.
+        // Fire, Chapters 67 and 70), so the step takes the later chapter:
+        // 339 ends before he is taken; 342 first has him in a cell (#1977).
         // "No One" (58), the first season-6 episode that lists Chapter 70,
         // only orders it.
         { episode: 58, chapter: 342, source: 'chapter', value: 'captured' },

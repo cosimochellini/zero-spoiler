@@ -753,6 +753,14 @@ const SAME_SCENE_GROUPS: Record<string, Record<string, string[]>> = {
     '4:25::Tyrion’s saddle': ['bran-stark', 'robb-stark'],
     '41:283:episode:In chains': ['rhaegal', 'viserion'],
     '45:295:episode:Out of the dark': ['rhaegal', 'viserion'],
+    // Meereen and the Dothraki in the sixth stage (#1977).
+    '52:277:episode:Unchained': ['rhaegal', 'viserion'],
+    '59:344:episode:Out from under the pyramid': ['rhaegal', 'viserion'],
+    '60:344:episode:Over the fleet': ['drogon', 'rhaegal', 'viserion'],
+    '52:283:chapter:Chained in the pit': ['rhaegal', 'viserion'],
+    '54:322:chapter:The queen’s children': ['rhaegal', 'viserion'],
+    '52:340:chapter:The whip': ['rhaegal', 'viserion'],
+    '60:342:chapter:Loose in the city': ['rhaegal', 'viserion'],
   },
 }
 

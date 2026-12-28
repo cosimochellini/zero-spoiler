@@ -122,6 +122,30 @@ const BRUSCO_AWOIAF = `${AWOIAF}Brusco`
 const SHOW_JAQEN = `${SHOW}Jaqen_H'ghar`
 const SHOW_LADY_CRANE = `${SHOW}Lady_Crane`
 
+// Meereen and the Dothraki in the sixth stage (#1977): the Daenerys,
+// Quentyn, Barristan and Victarion chapters of A Dance with Dragons, by site
+// chapter.
+const ME6_274 = `${ADWD_AWOIAF}2`
+const ME6_278 = `${ADWD_AWOIAF}6`
+const ME6_283 = `${ADWD_AWOIAF}11`
+const ME6_288 = `${ADWD_AWOIAF}16`
+const ME6_295 = `${ADWD_AWOIAF}23`
+const ME6_297 = `${ADWD_AWOIAF}25`
+const ME6_302 = `${ADWD_AWOIAF}30`
+const ME6_308 = `${ADWD_AWOIAF}36`
+const ME6_315 = `${ADWD_AWOIAF}43`
+const ME6_322 = `${ADWD_AWOIAF}50`
+const ME6_324 = `${ADWD_AWOIAF}52`
+const ME6_327 = `${ADWD_AWOIAF}55`
+const ME6_328 = `${ADWD_AWOIAF}56`
+const ME6_331 = `${ADWD_AWOIAF}59`
+const ME6_332 = `${ADWD_AWOIAF}60`
+const ME6_335 = `${ADWD_AWOIAF}63`
+const ME6_339 = `${ADWD_AWOIAF}67`
+const ME6_340 = `${ADWD_AWOIAF}68`
+const ME6_342 = `${ADWD_AWOIAF}70`
+const ME6_343 = `${ADWD_AWOIAF}71`
+
 /** The sixth stage's notes, by character; its chronicle children fill it. */
 export const GAME_OF_THRONES_STAGE_6_SOURCES = {
   // King’s Landing (#1972).
@@ -335,6 +359,30 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     '60:chapter': {
       source: ADWD_EPILOGUE,
       note: 'Books: the Epilogue (site 344), cached synopsis: Varys back in King’s Landing, the crossbow bolt in Kevan’s chest in Pycelle’s chambers with Pycelle already dead, Varys bearing him no ill will, Kevan too successful at undoing Cersei’s damage and uniting the realm behind Tommen, the Tyrells and Cersei to blame each other, Aegon said to have survived the Sack and raised to see rule as a duty, the little birds called to finish Kevan. The Winds of Winter (60) lists the Epilogue and orders it, as Varys’s book role and affiliation steps of 344 are; keyed 60:chapter, since the show’s Varys of episode 60 is another group’s.',
+    },
+    '51:344': {
+      source: EPISODE_51,
+      note: 'Show: the Meereen synopsis (GOT601): the merchants’ clothes, the starving woman, Varys explaining the coin, the leader of the Sons of the Harpy, the spies sent all over the city, the screaming crowd, every ship in the harbour aflame. No chapter of A Dance with Dragons is listed for it, so 344 orders it.',
+    },
+    '53:344': {
+      source: EPISODE_53,
+      note: 'Show: the Meereen synopsis (GOT603): the woman brought in by the Unsullied, the Second Sons and Unsullied she seduced and murdered, her defiance against the new regime, no interest in torture, the deal (who funds the Sons of the Harpy for passage to Pentos for her and her son with a bag of silver), execution and the orphaned son, the report to Tyrion naming the Wise Masters of Yunkai, the Good Masters of Astapor and Volantis. Her name is pending, so she is unnamed. No chapter of A Dance with Dragons is listed for it, so 344 orders it.',
+    },
+    '54:322': {
+      source: EPISODE_54,
+      note: 'Show: the Meereen synopsis (GOT604) and its image caption of Varys, Tyrion and Missandei preparing for the meeting: the envoys of Astapor, Yunkai and Volantis by sea, the money to leave Slaver’s Bay, the seven-year offer, the time to consider it. The episode page lists Daenerys VIII (322), which orders it.',
+    },
+    '55:299': {
+      source: EPISODE_55,
+      note: 'Show: the Meereen synopsis (GOT605): Tyrion’s invitation, the Prince That Was Promised, Varys suspicious of magic, Melisandre and Stannis defeated twice, the Lord of Light’s plan and his followers’ errors, the second-rate sorcerer, the offer to repeat the words he heard in the flames and say who spoke, Varys unsettled. Melisandre and Stannis are both open at 55. The episode page lists Tyrion VII (299), which orders it.',
+    },
+    '58:342': {
+      source: EPISODE_58,
+      note: 'Show: the Meereen synopsis (GOT608): the red priestesses preaching, the market place, the fanatics hired to keep order, the secret expedition because Daenerys needs friends in Westeros, the parting before the docks, the most famous dwarf in the city and in the world. The episode page lists The Queen’s Hand (342) for the council and the trebuchets, which orders it, as the Meereen show cards of 58 are; Varys’s show role of 58 sits at 344 and is already open at 342’s episode.',
+    },
+    '60:episode': {
+      source: EPISODE_60,
+      note: 'Show: the Water Gardens and Meereen synopses (GOT610): Ellaria and the Sand Snakes with Olenna, Cersei’s war on both, justice and vengeance, Varys revealing himself and rephrasing it as fire and blood, then the flagship with Daenerys, Tyrion and Missandei and the dragons over the fleet. The Dorne scene is the Dorne group’s (#1980) on Olenna’s and Ellaria’s pages; this is Varys’s side. No chapter of A Dance with Dragons is listed for these scenes, so 344 orders it, as his show role of 60 is; keyed 60:episode, since Varys’s book story at 60 / 344 holds 60:chapter.',
     },
   },
   'margaery-tyrell': {
@@ -1305,6 +1353,14 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
       source: EPISODE_55,
       note: 'Show: the Iron Islands synopsis (GOT605) and the Theon Greyjoy page: the objection to a woman and to Theon’s return, Theon visibly nervous, warrior, reaver and ironborn, their queen, the cheers, Euron’s claim and his mockery of Theon’s defeats and maiming, the accusation and the admission, Euron away at sea while Yara led ships and men, Euron’s plan to marry Daenerys, the flight on the best ships while Euron is taken into the sea. The episode page lists The Drowned Man (245) for the kingsmoot, The Reaver (255) for Euron’s plan to marry Daenerys and The Wayward Bride (298) for Asha’s flight; the latest, The Wayward Bride (298), orders every kingsmoot story, as Theon’s and Yara’s show roles of 55 / 298 do.',
     },
+    '57:328': {
+      source: EPISODE_57,
+      note: 'Show: the Free Cities synopsis (GOT607): the Iron Fleet in Volantis to hide and rest, the brothel, Theon despondent, the ale refused again and again, regaining his identity, justice against Euron, burned for his crimes, guilt put aside because she needs him, the ale drunk, the plan to sail the Iron Fleet to Meereen and ally with Daenerys before Euron. No transcript line is used. The episode page lists The Iron Suitor (328) for a Greyjoy stopping at Volantis, which orders it, as Theon’s show role of 57 is.',
+    },
+    '59:344': {
+      source: EPISODE_59,
+      note: 'Show: the Meereen synopsis (GOT609): Theon and Yara in the city, the fleet of a hundred manned ships for help against Euron and her claim, Tyrion wary of Theon for Winterfell and his crimes against the Starks, Theon having paid for what he has done, the condition of no more raiding, reaving, pillaging and rape, the pact sealed with Yara. No chapter of A Dance with Dragons is listed for 59, so 344 orders it, as Theon’s show role of 59 is.',
+    },
   },
   'ramsay-snow': {
     '51:318': {
@@ -1548,6 +1604,14 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     '55:298': {
       source: EPISODE_55,
       note: 'Show: the Iron Islands synopsis (GOT605) and the Yara Greyjoy page: Yara first to claim, the lesson for the mainland, the man objecting to a woman and to Theon’s return, Theon’s speech, the cheers, Euron’s arrival and claim, the accusation and his admission, Theon on Euron’s absence, Yara’s great fleet, Euron’s fleet to marry Daenerys, his election, the flight with much of the Iron Fleet. The kingsmoot names no place in the show, so the story names none. The episode page lists The Drowned Man (245) for the kingsmoot, The Reaver (255) for Euron’s plan to marry Daenerys and The Wayward Bride (298) for Asha’s flight; the latest, The Wayward Bride (298), orders every kingsmoot story, as Theon’s and Yara’s show roles of 55 / 298 do.',
+    },
+    '57:328': {
+      source: EPISODE_57,
+      note: 'Show: the Free Cities synopsis (GOT607): the Iron Fleet in Volantis, the brothel, Theon refusing the ale, justice and the Iron Islands retaken from Euron, burned for his crimes, guilt set aside, the ale drunk, Meereen and the alliance before Euron, the prostitute she leaves with. The episode page lists The Iron Suitor (328), which orders it, as her show role of 57 is.',
+    },
+    '59:344': {
+      source: EPISODE_59,
+      note: 'Show: the Meereen synopsis (GOT609): the hundred manned ships, help against Euron and support for her claim, the condition, Yara balking, Aerys, Tywin and Balon leaving the world worse than they found it, an alliance to leave it better, Yara swayed, the pact sealed. No chapter of A Dance with Dragons is listed for 59, so 344 orders it, as her show role of 59 is.',
     },
   },
   'stannis-baratheon': {
@@ -1953,6 +2017,505 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     '51:310': {
       source: DORNE6_310,
       note: 'Books: The Watcher (site 310), cached synopsis and the Doran Martell and Areo Hotah pages, citing Chapter 38: Balon’s delayed arrival, the skull, the feast, the council seat, Myrcella and Doran’s son invited to King’s Landing to see Tommen, the sea refused and Doran’s assent, Areo’s judgement. The Red Woman (51) is the first season-6 episode to list The Watcher, and every record the story links is open there, so it orders it. Doran’s son is not named, as his record is the show’s alone.',
+    },
+  },
+  // Meereen and the Dothraki (#1977).
+  'daenerys-targaryen': {
+    '51:344': {
+      source: EPISODE_51,
+      note: 'Show: the Dothraki Sea synopsis (GOT601): the bound hands, the two Dothraki and the gift to Khal Moro, his intent to rape her, Drogo’s widow, the unbinding and the promise, the thousand horses for an escort back to Meereen, Moro’s wife on the temple of Vaes Dothrak and the dosh khaleen for the rest of her days. No chapter of A Dance with Dragons is listed for it, so 344 orders it, as her captive status and role of 51 are.',
+    },
+    '53:344': {
+      source: EPISODE_53,
+      note: 'Show: the Vaes Dothrak synopsis (GOT603): Moro’s bloodriders, the temple, the high priestess sending them away, the robe, the warning (wife of a great khal, Queen of Meereen, Mother of Dragons), the priestess once wife of a great khal and now content, khaleesi returning at once after their khal dies, the khalasars gathered to decide, joining the dosh khaleen the best outcome. Moro is not in the scene. No chapter of A Dance with Dragons is listed for it, so 344 orders it.',
+    },
+    '54:344': {
+      source: EPISODE_54,
+      note: 'Show: the Vaes Dothrak synopsis (GOT604): the Lhazareen girl taken at twelve (her name is not filed), Jorah and Daario, the escape cancelled, her help, the khals, none fit to lead so she will, the laughter, Moro’s decree (khals, bloodriders, horses), the braziers, the barred door, Moro engulfed, Daenerys emerging unburnt, the crowd bowing. No chapter of A Dance with Dragons is listed for it, so 344 orders it, as her show status and role of 54 are.',
+    },
+    '55:344': {
+      source: EPISODE_55,
+      note: 'Show: the Vaes Dothrak synopsis (GOT605): banished twice, returned twice, twice saving her life, the spreading greyscale, leaving for good, then the confession of love, the tearful command to find a cure and return when she conquers Westeros, Daario and the horde led back toward Meereen. No chapter of A Dance with Dragons is listed for it, so 344 orders it, as Jorah’s show role of 55 is.',
+    },
+    '56:episode': {
+      source: EPISODE_56,
+      note: 'Show: the Dothraki Sea synopsis (GOT606): the new khalasar, a week to Meereen and a thousand ships, the halt, the ride ahead, Drogon circling and landing with Daenerys on his back, crossing the Narrow Sea and ripping down the keeps of its lords as Drogo had promised, the shouted affirmation, three bloodriders for a khal, the whole khalasar her bloodriders. The episode page lists Daenerys X (343) for her decision to follow fire and blood to Westeros, which orders it, as the show cards of 56 are.',
+    },
+    '58:342': {
+      source: EPISODE_58,
+      note: 'Show: the Meereen synopsis (GOT608): the slavers’ fleet and the trebuchets, diplomacy failed, Grey Worm in command, the movement on the roofs, the balcony, Daenerys back with Drogon. The episode page lists The Queen’s Hand (342), which orders it, as the show cards of 58 that bring her back are.',
+    },
+    '59:344': {
+      source: EPISODE_59,
+      note: 'Show: the Meereen synopsis (GOT609): the bombardment, slaughter against talks, the Mad King’s wildfire plan, the three masters (Razdal, a Volantene and one whose show name is pending), the Unsullied, Missandei and the dragons as the price, the offer to surrender, Drogon over the bay, Rhaegal and Viserion breaking free, ships burned, the ironborn alliance on the condition of no more reaving, raiding and rape, the pact sealed with Yara. No chapter of A Dance with Dragons is listed for 59, so 344 orders it.',
+    },
+    '60:344': {
+      source: EPISODE_60,
+      note: 'Show: the Meereen synopsis (GOT610): Daario to stay with the Second Sons to keep the peace, no lover to Westeros with marriage her bargaining chip, his begging and leave-taking, frightened at how easily she dismissed someone who loves her, Tyrion believing in her, the Hand of the Queen pin, the kneeling, the flagship with Tyrion, Missandei and Varys, the dragons over the fleet. No chapter of A Dance with Dragons is listed for it, so 344 orders it, as her show role of 60 is.',
+    },
+    '51:274': {
+      source: ME6_274,
+      note: 'Books: Daenerys I (site 274), cached synopsis: Stalwart Shield killed in a brothel by the Sons of the Harpy, the first of her soldiers, Barristan’s warning, the Astapori envoy’s alliance against Yunkai, Hizdahr refused for the sixth time, the shepherds with burned bones paid for their animals, the last man and the bones of a child. The synopsis calls them a child’s; the Ice and Fire pages call her a girl (Hazzea, Daenerys II), so the Italian says “bambina”. No season-6 episode lists Daenerys I, so the step rule 51 + ⌊10 × (274 − 272) ÷ 73⌋ = 51 orders it.',
+    },
+    '52:283': {
+      source: ME6_283,
+      note: 'Books: Daenerys II (site 283), cached synopsis: the nine killed, Unsullied among them and three freedmen, Mossador one of Missandei’s brothers, the Unsullied restricted to the walls, the blood tax for a mixed watch of freedmen and shavepates, Quaithe’s voice on the terrace (the glass candles, trust none of them, beware the perfumed seneschal), Hizdahr’s seventh plea with former pit fighters, her promise to consider, Rhaegal and Viserion chained in a pit, Drogon last seen flying north. Skahaz, named here only in narration, opens at 295 and is left out. No season-6 episode lists Daenerys II, so the step rule 51 + ⌊10 × (283 − 272) ÷ 73⌋ = 52 orders it.',
+    },
+    '52:288': {
+      source: ME6_288,
+      note: 'Books: Daenerys III (site 288), cached synopsis: Xaro hosted, his scorn for her abolition, the thirteen galleys if she leaves for Westeros, Lord Ghael’s plea for Astapor refused, the spitting and Belwas throwing him out, the council and Groleo’s report, Meereen not abandoned to Yunkai, Xaro’s threat that she will die screaming, the bloody glove, the Qartheen declaration of war. Home (52) lists Daenerys III for the envoys from Astapor and orders it.',
+    },
+    '58:295': {
+      source: ME6_295,
+      note: 'Books: Daenerys IV (site 295), cached synopsis: the Green Grace (Galazza Galare, unfiled) urging marriage and proposing Hizdahr, his promise to end the Harpy’s attacks, the ninety days without an attack, the possible acceptance, Barristan’s disapproval, Daario’s return, the barbaric suggestions, the order through Barristan to forbid him to meet her, the regret. No One (58) is the first season-6 episode to list Daenerys IV and orders it.',
+    },
+    '58:302': {
+      source: ME6_302,
+      note: 'Books: Daenerys V (site 302), cached synopsis: the ships counted each morning, Skahaz’s report of twenty-six days without a murder, Hizdahr surmised to be one of the Sons of the Harpy, the questioning refused, Grey Worm’s news of the Astapori refugees, the fall of Astapor and the bloody flux, the dragons not unleashed, the separate camp outside the city, the Unsullied needed against the Sons of the Harpy, the decision to marry Hizdahr. No season-6 episode lists Daenerys V, so the step rule would give 51 + ⌊10 × (302 − 272) ÷ 73⌋ = 55; the story links Skahaz, whose record opens at 58, so 58 orders it.',
+    },
+    '54:308': {
+      source: ME6_308,
+      note: 'Books: Daenerys VI (site 308), cached synopsis: the Astapori camp and the bloody flux, Aggo sent for Grey Worm and fifty Unsullied to wash, feed and burn, Hizdahr’s word as she waits to dine with him, Yunkai’s peace for a fee and the freedom to resume slaving, Barristan’s news of the Yunkai’i on the march and Daario’s return, the Second Sons gone over to Yunkai, the gates closed with the Astapori outside, Daario bedded. Book of the Stranger (54) lists Daenerys VI for the Yunkai terms and orders it.',
+    },
+    '56:315': {
+      source: ME6_315,
+      note: 'Books: Daenerys VII (site 315), cached synopsis: waking beside Daario, his proposal, the Yunkish ships and siege engines to throw rocks, famine and disease, the three Dornishmen who defected to Daario, Quentyn’s identity and the secret marriage pact for Viserys and Arianne, her laughter, Quaithe’s prophecy and the sun’s son, the refusal, the last plea, the wedding to Hizdahr. Viserys and Arianne are named in the pact but left unlinked. No season-6 episode lists Daenerys VII, so the step rule 51 + ⌊10 × (315 − 272) ÷ 73⌋ = 56 orders it, as Hizdahr’s and Quentyn’s book role steps of 315 are.',
+    },
+    '54:322': {
+      source: ME6_322,
+      note: 'Books: Daenerys VIII (site 322), cached synopsis: the feast for the peace with the Yunkish lords and sellsword captains, the slave market outside the city, the seven hostages each way (Daario and Jhogo among hers), Brown Ben Plumm’s account of the defection (unnamed: he opens at 329), Meris sent back to the Tattered Prince through Barristan, Quentyn shown Viserion and Rhaegal and warned, his refusal, Hizdahr in her bed, Missandei’s comfort. Book of the Stranger (54) lists Daenerys VIII for the peace and orders it, as Daario’s captured step of 322 is.',
+    },
+    '58:324': {
+      source: ME6_324,
+      note: 'Books: Daenerys IX (site 324), cached synopsis: Meris’s message that the Windblown would join for Pentos, refused for Illyrio’s sake, the pits with Hizdahr, Belwas’s fried locusts, the lions forbidden against the dwarfs, Barsena Blackhair and the boar, the wish to leave, Drogon drawn by blood and screams, the spear in his neck, Hizdahr’s order to the spearmen, the run into the pit, the roll under the flames, the whip, the spear pulled out, the flight. No season-6 episode lists Daenerys IX, so the step rule 51 + ⌊10 × (324 − 272) ÷ 73⌋ = 58 orders it.',
+    },
+    '56:chapter': {
+      source: ME6_343,
+      note: 'Books: Daenerys X (site 343), cached synopsis (a stub): the walk south following a rivulet, flying Drogon without making him take her back, his lair on the hill she named Dragonstone, the sickness, the visions of Quaithe, Viserys and Jorah, the scout who freezes and flees, Drogon called and mounted, the horse devoured and shared, Khal Jhaqo (unfiled) and fifty warriors. Viserys is left unlinked. Blood of My Blood (56) lists Daenerys X and orders it, as her book step of 343 does; keyed 56:chapter, since her show story of 56 sits at the same pair.',
+    },
+  },
+  'moro': {
+    '51:344': {
+      source: EPISODE_51,
+      note: 'Show: the Dothraki Sea synopsis (GOT601) and the Game of Thrones Wiki’s Moro page: the two Dothraki and the gift, the intended rape, Drogo’s widow, the unbinding and the promise, the thousand horses, his wife on the dosh khaleen of Vaes Dothrak. No chapter of A Dance with Dragons is listed for it, so 344 orders it, as his record is.',
+    },
+    '54:344': {
+      source: EPISODE_54,
+      note: 'Show: the Vaes Dothrak synopsis (GOT604) and the Game of Thrones Wiki’s Moro page: the Khalar Vezhven, the argument over the two dead riders, Aggo of his khalasar (the show’s rider, not the books’ Aggo) and the man stupid enough to be killed, Daenerys brought in, Moro for the dosh khaleen, another khal wanting her as khaleesi, another for ten thousand horses, the laughter, the decree, the braziers, the barred door, Moro burning to death with the other khals. No chapter of A Dance with Dragons is listed for it, so 344 orders it, as his deceased status of 54 is.',
+    },
+  },
+  'jorah-mormont': {
+    '51:344': {
+      source: EPISODE_51,
+      note: 'Show: the Dothraki Sea synopsis (GOT601): the search with Daario, the ram charred by Drogon’s fire, the right track, the hoof prints, Jorah realising that Dothraki have been there, the ring Daenerys dropped; the Game of Thrones Wiki’s Jorah Mormont page for what comes first on the way: Daario getting Jorah to admit that he loves Daenerys, and the greyscale on his arm checked while Daario is not looking. No chapter of A Dance with Dragons is listed for it, so 344 orders it.',
+    },
+    '54:344': {
+      source: EPISODE_54,
+      note: 'Show: the Vaes Dothrak synopsis (GOT604): the weapons discarded, drawing a blade as sacrilege, the wine merchant, two Dothraki riders (not Moro’s: Iggo served another khal), the knight nearly undone, Daario’s smuggled stiletto, meeting Daenerys and her own plan, the guards of the khals’ temple killed and its door barred (the Game of Thrones Wiki’s Jorah Mormont page), the burning temple, Daenerys untouched, the crowd bowing, Jorah and Daario moving to the front and bowing. No chapter of A Dance with Dragons is listed for it, so 344 orders it, as his show role of 54 is.',
+    },
+    '55:344': {
+      source: EPISODE_55,
+      note: 'Show: the Vaes Dothrak synopsis (GOT605): the two banishments and returns, the greyscale, his plan to take his own life well before it envelops him, then the confession of love, the command to find a cure and return when she conquers Westeros, Daenerys and Daario leading the horde back to Meereen. No chapter of A Dance with Dragons is listed for it, so 344 orders it, as his show role of 55 is.',
+    },
+  },
+  'daario-naharis': {
+    '51:344': {
+      source: EPISODE_51,
+      note: 'Show: the Dothraki Sea synopsis (GOT601) and the Game of Thrones Wiki’s Jorah Mormont page (for the admission on the way): Daario and Jorah looking for Daenerys, Daario getting Jorah to admit that he loves her, the ram charred by Drogon’s fire, the right track, the hoof prints, Jorah realising that Dothraki have been there and finding the ring. No chapter of A Dance with Dragons is listed for it, so 344 orders it.',
+    },
+    '54:344': {
+      source: EPISODE_54,
+      note: 'Show: the Vaes Dothrak synopsis (GOT604): the discarded weapons, the smuggled stiletto, Daario seeing Jorah’s greyscale before they go in (the Game of Thrones Wiki’s Jorah Mormont page), Daario taking care of one of two Dothraki riders and saving Jorah from the other, the rock to disguise the blade, the escape cancelled and Daenerys’s plan, the temple’s guards killed and its door barred (the same page), the bow, the unflappable Daario awestruck. No chapter of A Dance with Dragons is listed for it, so 344 orders it, as his show role of 54 is.',
+    },
+    '56:343': {
+      source: EPISODE_56,
+      note: 'Show: the Dothraki Sea synopsis (GOT606): the ride with Daenerys, a week to Meereen and at least 1,000 ships, Daario telling her that she is not a ruler but a conqueror, the halt, Daario about to go after her, the dragon’s shadow, Drogon landing with Daenerys on his back. The episode page lists Daenerys X (343), which orders it.',
+    },
+    '59:344': {
+      source: EPISODE_59,
+      note: 'Show: the Meereen synopsis (GOT609): Daario arriving with Daenerys’s Dothraki horde and routing the Sons of the Harpy at the city gates, during the attack on the fleet. No chapter of A Dance with Dragons is listed for 59, so 344 orders it.',
+    },
+    '60:344': {
+      source: EPISODE_60,
+      note: 'Show: the Meereen synopsis (GOT610): the fleet nearly ready, Daario to stay with the Second Sons until the city can choose its own ruler, no lover to Westeros with marriage her bargaining chip, the begging, Tyrion behind the decision and a politically good move, the specific instructions for the renamed Bay of Dragons, his leave. No chapter of A Dance with Dragons is listed for it, so 344 orders it, as his show role of 60 is.',
+    },
+    '58:295': {
+      source: ME6_295,
+      note: 'Books: Daenerys IV (site 295), cached synopsis: Daario’s return, the summons, the barbaric suggestions, the order through Barristan never to meet her directly; A Wiki of Ice and Fire’s Daario Naharis page (cached), citing Chapters 2 and 23: the embassy to the Lhazareen, the Stormcrows fighting the Long Lances on the Khyzai Pass, the slaughter of the Great Masters at the wedding feast, the patrols of the Yunkish hinterlands and the pass, Daario reporting to Barristan. No One (58) lists Daenerys IV and orders it.',
+    },
+    '54:308': {
+      source: ME6_308,
+      note: 'Books: Daenerys VI (site 308), cached synopsis: Daario’s return, the Yunkish sellswords who defected to him, the Second Sons gone over to Yunkai, the gates closed, the night together; A Wiki of Ice and Fire’s Daario page (cached), citing Chapter 36: the crossbow cut at his temple and the serjeant he says he killed. Book of the Stranger (54) lists Daenerys VI and orders it.',
+    },
+    '56:315': {
+      source: ME6_315,
+      note: 'Books: Daenerys VII (site 315), cached synopsis: waking beside Daenerys, his proposal, his knowing she cannot, the three Dornishmen who defected to him, Quentyn and the pact; A Wiki of Ice and Fire’s Daario page (cached), citing Chapter 43: Daario’s distrust, the public kiss that angers Barristan, his absence from the wedding. The step rule orders it at 56.',
+    },
+    '54:322': {
+      source: ME6_322,
+      note: 'Books: Daenerys VIII (site 322), cached synopsis: Daario unhappy about the wedding, his fury when Quentyn revealed the Windblown band’s orders, Grey Worm intervening and imprisoning the group, the seven hostages (Jhogo and Groleo among them), Daenerys relieved by his absence as he would be furious with Plumm (unnamed until 329). Book of the Stranger (54) lists Daenerys VIII and orders it, as his captured step and role of 322 are.',
+    },
+  },
+  'tyrion-lannister': {
+    '51:344': {
+      source: EPISODE_51,
+      note: 'Show: the Meereen synopsis (GOT601): the merchants’ clothes, the starving woman and her baby, the poor Valyrian and her fear, Varys’s explanation, the leader of the Sons of the Harpy, the crowd and the smoke, every ship in the harbour aflame, no sailing to Westeros soon. No chapter of A Dance with Dragons is listed for it, so 344 orders it.',
+    },
+    '52:277': {
+      source: EPISODE_52,
+      note: 'Show: the Meereen synopsis (GOT602): Missandei and Grey Worm on the dragons not eating since Daenerys left, dragons in captivity, going below the pyramid with Varys and on alone, the nameday dragon, his father saying dragons were extinct, crying himself to sleep, the locking pins on both collars, the punch in the face. The episode page lists Tyrion II (277) for the nameday memory, which orders it, as Tyrion’s and the dragons’ show cards of 52 are.',
+    },
+    '53:344': {
+      source: EPISODE_53,
+      note: 'Show: the Meereen synopsis (GOT603): the small talk, the games refused, the drinking game cut short, Varys’s news of the Wise Masters, the Good Masters and Volantis, Grey Worm for attacking, Missandei against, the little birds and the message. No chapter of A Dance with Dragons is listed for it, so 344 orders it.',
+    },
+    '54:322': {
+      source: EPISODE_54,
+      note: 'Show: the Meereen synopsis (GOT604): the envoys by sea, Tyrion’s former slave master (Yezzan, whose show name is pending), Razdal mo Eraz and a triarch of Volantis, the money to leave Slaver’s Bay, the seven-year grace period with compensation in exchange for ending support for the Sons of the Harpy, Grey Worm and Missandei insisting on abolition, the freedmen in the throne room, the public backing, the private warning. The episode page lists Daenerys VIII (322) for the peace with Yunkai, which orders it, as the Meereen show cards of 54 are.',
+    },
+    '55:299': {
+      source: EPISODE_55,
+      note: 'Show: the Meereen synopsis (GOT605): the tenuous peace, convincing the Meereenese that all is done with Daenerys’s blessing, the masters and Tyrion’s and Varys’s foreign status, the invitation to the High Priestess of the Red Temple of Volantis (her name is pending), Daenerys as the Prince That Was Promised, Varys’s scepticism, the second-rate sorcerer and the voice in the flames, Varys shaken, the preachers and priests best suited to the task. The episode page lists Tyrion VII (299) for the red priest of Volantis who preaches about Daenerys, which orders it, as the Meereen show cards of 55 are.',
+    },
+    '58:342': {
+      source: EPISODE_58,
+      note: 'Show: the Meereen synopsis (GOT608): the drinks to celebrate the resurgence of the city and in honour of the queen, the jokes, Missandei’s joke about two translators, Grey Worm’s worst joke and his own joke, the bombardment, the fleet from Astapor, Yunkai and Volantis, the trebuchets by evening, diplomacy failed, Grey Worm in command, the balcony, Daenerys back with Drogon. The episode page lists The Queen’s Hand (342), which orders it.',
+    },
+    '59:344': {
+      source: EPISODE_59,
+      note: 'Show: the Meereen synopsis (GOT609): the plan against the slaver fleet, the Mad King’s wildfire, the masters’ demands, Drogon and the dragons burning ships, the soldiers abandoning their masters at Grey Worm’s invitation, the ultimatum that one of three must die, the lowborn master scapegoated, Grey Worm slitting the throats of the other two, the survivor told to share what he has seen, Tyrion wary of Theon for what he did at Winterfell and to the Starks, Theon having paid. No chapter of A Dance with Dragons is listed for 59, so 344 orders it.',
+    },
+    '60:344': {
+      source: EPISODE_60,
+      note: 'Show: the Meereen synopsis (GOT610): the failed consolation, how easily she dismissed someone who loves her, not the first man to love her and not the last, his rule of Meereen defended, his belief in her, the Hand of the Queen brooch, the kneeling, the flagship. No chapter of A Dance with Dragons is listed for it, so 344 orders it, as his show role of 60 is.',
+    },
+  },
+  'rhaegal': {
+    '52:277': {
+      source: EPISODE_52,
+      note: 'Show: the Meereen synopsis (GOT602): the dragons not eating since Daenerys left, Tyrion going below the pyramid with Varys and advancing alone, one dragon then the other emerging, the torch put down, the gentle talk, the locking pin of the first collar, the other turning his head aside to be freed, the dragons retreating. The episode page lists Tyrion II (277) and The Dragontamer (340); the first orders it, as the dragons’ show cards of 52 are.',
+    },
+    '59:344': {
+      source: EPISODE_59,
+      note: 'Show: the Meereen synopsis (GOT609): Daenerys riding Drogon into the bay, Rhaegal and Viserion breaking free from captivity beneath the Great Pyramid to join them, a few ships of the fleet burned. No chapter of A Dance with Dragons is listed for 59, so 344 orders it.',
+    },
+    '60:344': {
+      source: EPISODE_60,
+      note: 'Show: the Meereen synopsis (GOT610), as for Drogon. No chapter of A Dance with Dragons is listed for it, so 344 orders it.',
+    },
+    '52:283': {
+      source: ME6_283,
+      note: 'Books: Daenerys II (site 283), cached synopsis: the dragons she asks to see, Rhaegal and Viserion chained in a pit since the killing of the little girl Hazzea, Drogon not taken and last seen flying north to the Dothraki Sea; Daenerys I (274) for the bones brought to court. The step rule orders it at 52.',
+    },
+    '54:322': {
+      source: ME6_322,
+      note: 'Books: Daenerys VIII (site 322), cached synopsis: Quentyn brought to the dragon pit to see her children, Viserion and Rhaegal introduced, Drogon away hunting, she a dragon as well, the advice to leave since he is not safe. Book of the Stranger (54) lists Daenerys VIII and orders it.',
+    },
+    '52:340': {
+      source: ME6_340,
+      note: 'Books: The Dragontamer (site 340), cached synopsis: the fight into the pit, Rhaegal’s broken chains since he was last seen there, Viserion’s cave in the ceiling, Viserion drawn first to Pretty Meris as he looks for Daenerys, then trying to leave, the whip, Rhaegal’s fire. Home (52) lists The Dragontamer and orders it.',
+    },
+    '60:342': {
+      source: ME6_342,
+      note: 'Books: The Queen’s Hand (site 342), cached synopsis: the rain and the fires of Viserion’s and Rhaegal’s rampage, the pits filled with livestock where the dragons feed, Yunkai’s demand that both dragons die before the hostages are freed. No One (58) lists The Queen’s Hand for the council, a scene this story does not tell; the step rule 51 + ⌊10 × (342 − 272) ÷ 73⌋ = 60 orders it.',
+    },
+  },
+  'viserion': {
+    '52:277': {
+      source: EPISODE_52,
+      note: 'Show: the Meereen synopsis (GOT602), as for Rhaegal: the same scene, told the same way. The episode page lists Tyrion II (277), which orders it.',
+    },
+    '59:344': {
+      source: EPISODE_59,
+      note: 'Show: the Meereen synopsis (GOT609), as for Rhaegal. No chapter of A Dance with Dragons is listed for 59, so 344 orders it.',
+    },
+    '60:344': {
+      source: EPISODE_60,
+      note: 'Show: the Meereen synopsis (GOT610), as for Drogon. No chapter of A Dance with Dragons is listed for it, so 344 orders it.',
+    },
+    '52:283': {
+      source: ME6_283,
+      note: 'Books: Daenerys II (site 283), cached synopsis, as for Rhaegal. The step rule orders it at 52.',
+    },
+    '54:322': {
+      source: ME6_322,
+      note: 'Books: Daenerys VIII (site 322), cached synopsis, as for Rhaegal. Book of the Stranger (54) lists Daenerys VIII and orders it.',
+    },
+    '52:340': {
+      source: ME6_340,
+      note: 'Books: The Dragontamer (site 340), cached synopsis, as for Rhaegal. Home (52) lists The Dragontamer and orders it.',
+    },
+    '60:342': {
+      source: ME6_342,
+      note: 'Books: The Queen’s Hand (site 342), cached synopsis: the rain and the fires of Viserion’s and Rhaegal’s rampage, the pits filled with livestock where the dragons feed, Yunkai’s demand that both dragons die before the hostages are freed. No One (58) lists The Queen’s Hand for the council, a scene this story does not tell; the step rule 51 + ⌊10 × (342 − 272) ÷ 73⌋ = 60 orders it.',
+    },
+  },
+  'missandei': {
+    '52:277': {
+      source: EPISODE_52,
+      note: 'Show: the Meereen synopsis (GOT602): Missandei and Grey Worm on the dragons not eating since Daenerys left, Tyrion on captivity and unchaining, dragons remembering their friends, Missandei who spent time with them when they were little, Tyrion going below the pyramid. The episode page lists Tyrion II (277), which orders it.',
+    },
+    '53:344': {
+      source: EPISODE_53,
+      note: 'Show: the Meereen synopsis (GOT603), as for Tyrion: the small talk and games, Varys’s news, Grey Worm for attacking, Missandei advising against it as it would leave Meereen unprotected, the message. No chapter of A Dance with Dragons is listed for it, so 344 orders it.',
+    },
+    '54:episode': {
+      source: EPISODE_54,
+      note: 'Show: the Meereen synopsis (GOT604): the one day as a slave and Missandei’s answer, her defence of Daenerys against Razdal’s centuries of slavery, the seven years, the insistence on abolition, the freedmen, the public backing and the private warning. The episode page lists Daenerys VIII (322), which orders it.',
+    },
+    '58:episode': {
+      source: EPISODE_58,
+      note: 'Show: the Meereen synopsis (GOT608): the wine in the queen’s honour, Missandei enjoying it and telling a joke about two translators, Grey Worm’s joke and her laughter, the bombardment, the fleet, the slavers come to reclaim their property, Grey Worm in command, Daenerys back with Drogon. The episode page lists The Queen’s Hand (342), which orders it.',
+    },
+    '59:344': {
+      source: EPISODE_59,
+      note: 'Show: the Meereen synopsis (GOT609): Daenerys, Tyrion, Missandei and Grey Worm meeting the masters, the terms (leave the city, the Unsullied and Missandei resold into slavery, the dragons slaughtered), the chance to surrender, Drogon flying in. No chapter of A Dance with Dragons is listed for 59, so 344 orders it.',
+    },
+    '60:344': {
+      source: EPISODE_60,
+      note: 'Show: the Meereen synopsis (GOT610): Drogon, Rhaegal and Viserion flying over the assembled Dothraki, Ironborn, Dornishmen, men of the Reach and Unsullied, the flagship with Daenerys, in Targaryen black, Tyrion and Varys; the page’s notes place Varys immediately behind Daenerys, next to Missandei. No chapter of A Dance with Dragons is listed for it, so 344 orders it.',
+    },
+    '52:283': {
+      source: ME6_283,
+      note: 'Books: Daenerys II (site 283), cached synopsis: the nine killed, Unsullied among them and three freedmen, Mossador one of Missandei’s brothers, the offer to return to Naath, Missandei feeling safer with Daenerys. No season-6 episode lists Daenerys II, so the step rule orders it at 52.',
+    },
+    '54:chapter': {
+      source: ME6_322,
+      note: 'Books: Daenerys VIII (site 322), cached synopsis: Hizdahr drunk in her bed and passed out, Missandei hearing that the queen is unhappy and comforting her with talk of Naath, Daenerys falling asleep dreading the reopening of the pits. Book of the Stranger (54) lists Daenerys VIII and orders it; keyed 54:chapter, since her show story of 54 sits at the same pair.',
+    },
+    '58:327': {
+      source: ME6_327,
+      note: 'Books: The Discarded Knight (site 327), cached synopsis: only Missandei left in the royal apartments, Barristan’s reflection, Missandei behind him, Daenerys who would not leave without them, the secret meeting Skahaz wishes. The step rule orders it at 58.',
+    },
+    '58:chapter': {
+      source: ME6_342,
+      note: 'Books: The Queen’s Hand (site 342), cached synopsis: Missandei the only help in tending Quentyn, the unwilling cupbearers, the Blue Graces who never answered, three days to die, the queen’s bed, the question about the body, sending him back to Dorne, her urging that he sleep since he sleeps very little. No One (58) lists The Queen’s Hand and orders it; keyed 58:chapter, since her show story of 58 sits at the same pair.',
+    },
+  },
+  'grey-worm': {
+    '52:277': {
+      source: EPISODE_52,
+      note: 'Show: the Meereen synopsis (GOT602), as for Missandei: the report, Tyrion’s answer on captivity and on friends, his going below the pyramid. The episode page lists Tyrion II (277), which orders it.',
+    },
+    '53:344': {
+      source: EPISODE_53,
+      note: 'Show: the Meereen synopsis (GOT603), as for Tyrion and Missandei. No chapter of A Dance with Dragons is listed for it, so 344 orders it.',
+    },
+    '54:322': {
+      source: EPISODE_54,
+      note: 'Show: the Meereen synopsis (GOT604): Grey Worm advocating military force as the envoys enter the harbour, the seven-year offer, the insistence on abolition, the freedmen looking to Grey Worm and Missandei, the public backing and the private warning. The episode page lists Daenerys VIII (322), which orders it.',
+    },
+    '58:episode': {
+      source: EPISODE_58,
+      note: 'Show: the Meereen synopsis (GOT608): the drinks, Grey Worm complaining of the taste, not knowing what a joke is, the worst joke he has ever heard and his own joke, his smile, the bombardment, diplomacy failed, Grey Worm’s command and his plan to defend the pyramid instead of fighting on the beach, Daenerys back with Drogon. The episode page lists The Queen’s Hand (342), which orders it, as his show role of 58 is.',
+    },
+    '59:344': {
+      source: EPISODE_59,
+      note: 'Show: the Meereen synopsis (GOT609): the meeting with the masters, their demands, the dragons burning ships, the soldiers abandoning their masters at Grey Worm’s invitation, one of three to die, the lowest of the three scapegoated, kneeling and begging Grey Worm, the throats of Razdal and Belicho slit with one slash of his dagger. No chapter of A Dance with Dragons is listed for 59, so 344 orders it.',
+    },
+    '55:302': {
+      source: ME6_302,
+      note: 'Books: Daenerys V (site 302), cached synopsis: Grey Worm’s news of the first Astapori refugees and of Astapor burning, the bloody flux contracted under siege, the survivors who waited every day for Daenerys, the separate camp outside the city until the flux passes. The step rule orders it at 55.',
+    },
+    '54:308': {
+      source: ME6_308,
+      note: 'Books: Daenerys VI (site 308), cached synopsis: Aggo sent back for Grey Worm and fifty Unsullied, washing and feeding the living, burning the dead, the request that some Unsullied bathe in the sea to be purified by their goddess. Book of the Stranger (54) lists Daenerys VI and orders it.',
+    },
+    '58:chapter': {
+      source: ME6_342,
+      note: 'Books: The Queen’s Hand (site 342), cached synopsis: Grey Worm and the captains of the Stalwart Shields, Mother’s Men and Free Brothers with Strong Belwas on the council, Quentyn’s death, the pits closed so as not to attract the dragons, the dragons’ deaths as Yunkai’s only price, the deployment, the targets, the use of the Unsullied; A Wiki of Ice and Fire’s Grey Worm page (cached): a member of the ruling council. No One (58) lists The Queen’s Hand and orders it, as his book role step of 342 is; keyed 58:chapter, since his show story of 58 sits at the same pair.',
+    },
+  },
+  'grazdan-mo-eraz': {
+    '54:322': {
+      source: EPISODE_54,
+      note: 'Show: the Meereen synopsis (GOT604): Razdal with the envoys of Astapor and Volantis, the money for the queen to sail away, Missandei’s defence and Razdal’s centuries of slavery, the seven years with compensation, the end of support for the Sons of the Harpy, the time to consider. The episode page lists Daenerys VIII (322), which orders it.',
+    },
+    '59:344': {
+      source: EPISODE_59,
+      note: 'Show: the Meereen synopsis (GOT609) and the episode’s Deaths: Razdal mo Eraz of Yunkai with two other masters, the terms, the surrender, the ships burned, the soldiers’ desertion, one master to die, the lowest of the three scapegoated for not being highborn, Grey Worm slitting the throats of Razdal and Belicho. No chapter of A Dance with Dragons is listed for 59, so 344 orders it, as his deceased status of 59 is.',
+    },
+  },
+  'drogon': {
+    '56:episode': {
+      source: EPISODE_56,
+      note: 'Show: the Dothraki Sea synopsis (GOT606): the halt, Daario about to look for her, the shadow of a dragon, Drogon circling the khalasar and landing with Daenerys on his back, the call to cross the Narrow Sea, every rider her bloodrider. The episode page lists Daenerys X (343), which orders it.',
+    },
+    '58:342': {
+      source: EPISODE_58,
+      note: 'Show: the Meereen synopsis (GOT608): the bombardment, the movement on the roofs, the balcony, Daenerys returned with her dragon Drogon. The episode page lists The Queen’s Hand (342), which orders it.',
+    },
+    '59:344': {
+      source: EPISODE_59,
+      note: 'Show: the Meereen synopsis (GOT609): the masters’ terms, Drogon flying in, Daenerys riding him into the bay, Rhaegal and Viserion breaking free from captivity beneath the Great Pyramid to join them, a few ships burned. No chapter of A Dance with Dragons is listed for 59, so 344 orders it.',
+    },
+    '60:344': {
+      source: EPISODE_60,
+      note: 'Show: the Meereen synopsis (GOT610): the three dragons over the assembled fleet and its peoples, Daenerys on the flagship with Tyrion, Missandei and Varys. No chapter of A Dance with Dragons is listed for it, so 344 orders it.',
+    },
+    '58:324': {
+      source: ME6_324,
+      note: 'Books: Daenerys IX (site 324), cached synopsis: Drogon drawn by the blood and screams, the boar seared and eaten, then Barsena, the spear in his neck and the man killed, Hizdahr’s command, two spearmen roasted, the pitmaster broken in two by his tail, another spearman’s innards torn out, the fire at Daenerys, the roll, the whip, the mount, the spear pulled out, the flight. The step rule orders it at 58.',
+    },
+    '56:chapter': {
+      source: ME6_343,
+      note: 'Books: Daenerys X (site 343), cached synopsis (a stub): the lair in a small cave on the hill she named Dragonstone, the flights, no way to make him take her back, the walk south, the scout who freezes as Drogon approaches and flees, the call, the mount, the horse devoured and shared, Khal Jhaqo (unfiled) and fifty warriors. Blood of My Blood (56) lists Daenerys X and orders it; keyed 56:chapter, since his show story of 56 sits at the same pair.',
+    },
+  },
+  'barristan-selmy': {
+    '51:274': {
+      source: ME6_274,
+      note: 'Books: Daenerys I (site 274), cached synopsis: Barristan, Lord Commander of her Queensguard, the dead Unsullied, his warning, the Unsullied ill-suited to find the murderers, the Dothraki and the sellsword companies away, the last petitioner’s sack of bones, Barristan speaking up as Daenerys realises they belong to a child. His book role of 274 opens here. No season-6 episode lists Daenerys I, so the step rule orders it at 51.',
+    },
+    '52:283': {
+      source: ME6_283,
+      note: 'Books: Daenerys II (site 283), cached synopsis: Barristan’s escape from King’s Landing and Joffrey’s guards, Daenerys denouncing Eddard Stark as a traitor, Stark having argued against killing her in the small council, the dragons in the pit and Drogon flown north. Eddard and Joffrey are left unlinked. No season-6 episode lists Daenerys II, so the step rule orders it at 52.',
+    },
+    '58:295': {
+      source: ME6_295,
+      note: 'Books: Daenerys IV (site 295), cached synopsis: the ninety days, Barristan’s disapproval after Hizdahr leaves, his news of Daario’s return, the order to forbid Daario from meeting her directly ever again. No One (58) lists Daenerys IV and orders it.',
+    },
+    '58:302': {
+      source: ME6_302,
+      note: 'Books: Daenerys V (site 302), cached synopsis: Skahaz’s requests refused, Barristan advising that she has done a wise thing, the Astapori and the flux, the appeals to use the dragons, Barristan’s appeal to take the battle to the enemy, the Unsullied needed against the Sons of the Harpy, the marriage. No season-6 episode lists Daenerys V; the step rule would give 55, but the story links Skahaz, whose record opens at 58, so 58 orders it.',
+    },
+    '54:322': {
+      source: ME6_322,
+      note: 'Books: Daenerys VIII (site 322), cached synopsis: Brown Ben’s explanation (unnamed until 329), Barristan hiding and listening, Plumm truthful, a sellsword not to be trusted, the offer to arrange a meeting with Gylo Rhegan or the Tattered Prince, the warning against Bloodbeard, Meris sent back at the queen’s command, Quentyn summoned at Barristan’s suggestion. Book of the Stranger (54) lists Daenerys VIII and orders it.',
+    },
+    '58:327': {
+      source: ME6_327,
+      note: 'Books: The Discarded Knight (site 327), cached synopsis: Daenerys feared dead, Barristan kept from the Yunkish guests through Reznak, Hizdahr guarded by pit fighters, running too slowly after her, Missandei with Skahaz’s message, the stables at sunset, the poisoned locusts meant for Daenerys, the Volantene fleet, the gates to be opened, the conspiracy on condition of proof, the talk with Grey Worm. No season-6 episode lists The Discarded Knight, so the step rule 51 + ⌊10 × (327 − 272) ÷ 73⌋ = 58 orders it.',
+    },
+    '59:331': {
+      source: ME6_331,
+      note: 'Books: Chapter 59 of A Dance with Dragons (site 331), cached synopsis: Hizdahr’s court, the Yunkish envoys with Bloodbeard, Groleo’s severed head as payback for Yurkhaz trampled in the panic, three hostages freed, the dragons’ deaths demanded for the rest, Barristan’s reminder that it was an accident, his suspicion at Hizdahr’s lack of reaction, the counsel to the Dornishmen, the coin for the trip, the attempted poisoning revealed, Quentyn’s shocked reaction. No season-6 episode lists the chapter, so the step rule 51 + ⌊10 × (331 − 272) ÷ 73⌋ = 59 orders it.',
+    },
+    '60:339': {
+      source: ME6_339,
+      note: 'Books: The Kingbreaker (site 339), cached synopsis: the plan to seize Hizdahr and rule by council until Daenerys returns, “Groleo” as the word, the demand that the Yunkai’i withdraw before battle, the cupbearers spared, Missandei warned, the confrontation in Hizdahr’s chambers, Khrazz (unfiled) killed, Hizdahr begging, the cell until Daenerys returns, the cupbearer’s news that the dragons are loose. Hizdahr’s captured step stays at 342, where the books first tell him held. No season-6 episode lists the chapter, so the step rule 51 + ⌊10 × (339 − 272) ÷ 73⌋ = 60 orders it.',
+    },
+    '58:342': {
+      source: ME6_342,
+      note: 'Books: The Queen’s Hand (site 342), cached synopsis: the rain and the fires of Viserion’s and Rhaegal’s rampage, Quentyn burned by Rhaegal (The Dragontamer, 340) and dead after three days in the queen’s bed, Missandei helping to tend him, Barristan reluctantly the Queen’s Hand at the head of the council, the Sons of the Harpy’s nightly murders, the mob demanding Hizdahr’s release, the dragons’ deaths as the only price, “Fire and Blood”, the battle plan, the two Dornishmen sent to the Tattered Prince with Pentos for the hostages. No One (58) lists The Queen’s Hand and orders it, as his book role step of 342 is.',
+    },
+  },
+  'hizdahr-zo-loraq': {
+    '51:274': {
+      source: ME6_274,
+      note: 'Books: Daenerys I (site 274), cached synopsis: Hizdahr, a wealthy Meereenese noble, refused for the sixth time over the fighting pits, Reznak and the Green Grace urging a Meereenese husband, Hizdahr as an option; A Wiki of Ice and Fire’s Hizdahr zo Loraq page (cached), citing Chapter 2: he bought the pits at a reduced price. No season-6 episode lists Daenerys I, so the step rule orders it at 51, as his book record is.',
+    },
+    '52:283': {
+      source: ME6_283,
+      note: 'Books: Daenerys II (site 283), cached synopsis: Hizdahr’s seventh plea with former fighters who ask to return to combat, the promise to consider all they have said, the session ended; A Wiki of Ice and Fire’s Hizdahr page (cached), citing Chapter 11: cut hair, shaved beard, a simple robe rather than a tokar. No season-6 episode lists Daenerys II, so the step rule orders it at 52.',
+    },
+    '58:295': {
+      source: ME6_295,
+      note: 'Books: Daenerys IV (site 295), cached synopsis: the Green Grace suggesting Hizdahr, his waiting for the summons, no love nor much physical attraction, the promise to end the attacks, the ninety days, the possible acceptance, Barristan’s disapproval after he leaves. No One (58) lists Daenerys IV and orders it.',
+    },
+    '54:308': {
+      source: ME6_308,
+      note: 'Books: Daenerys VI (site 308), cached synopsis: the inspection by the man’s house before the wedding, her refusal then consent, the pits refused as a wedding gift, Hizdahr’s word before dinner of Yunkai’s peace for a fee and the freedom to resume slaving, Barristan’s news, her leaving before the dinner. Book of the Stranger (54) lists Daenerys VI and orders it.',
+    },
+    '56:315': {
+      source: ME6_315,
+      note: 'Books: Daenerys VII (site 315), cached synopsis: her hesitation about the wedding, the Yunkish ships and siege engines, the Dornishmen and the pact, Quentyn refused, the marriage to Hizdahr; A Wiki of Ice and Fire’s Hizdahr page (cached), citing Chapters 30 and 43: no desire for him, desperate for peace. The step rule orders it at 56, as his husband role step of 315 is.',
+    },
+    '54:322': {
+      source: ME6_322,
+      note: 'Books: Daenerys VIII (site 322), cached synopsis: the feast to sign the peace and celebrate the coming reopening of the pits, the slave market outside the city and his answer, his sister and two cousins among the hostages, Skahaz replaced by Marghaz zo Loraq (unfiled) as commander of the Brazen Beasts (Skahaz is left unnamed: his record opens at episode 58), Hizdahr waiting drunk in her bed. Book of the Stranger (54) lists Daenerys VIII and orders it, as his king and Skahaz’s dismissal steps of 322 are.',
+    },
+    '58:324': {
+      source: ME6_324,
+      note: 'Books: Daenerys IX (site 324), cached synopsis: the visit with her husband to the pits, the locusts and Belwas, the fights announced, the lions against the dwarfs forbidden, Drogon, the spear, Hizdahr’s command to his spearmen, the flight; A Wiki of Ice and Fire’s Hizdahr page (cached), citing Chapter 52: the spiced locusts offered and declined, a king without his queen. The step rule orders it at 58.',
+    },
+    '59:331': {
+      source: ME6_331,
+      note: 'Books: Chapter 59 (site 331), cached synopsis: Marghaz at the head of the Brazen Beasts, Reznak’s strong voice, the envoys with Bloodbeard, Groleo’s head, Yurkhaz’s death, the dragons’ deaths demanded for the last hostages, Barristan’s suspicion at his lack of reaction; A Wiki of Ice and Fire’s Hizdahr page (cached), citing Chapter 59: he states that he must ponder their request. The step rule orders it at 59.',
+    },
+    '60:339': {
+      source: ME6_339,
+      note: 'Books: The Kingbreaker (site 339), cached synopsis: the pretext of a message, the questions about the Sons of the Harpy and the attempt on Daenerys, the denials, the sword, Khrazz called and killed, the begging, the cell until Daenerys returns, the cupbearer and the dragons loosed on the city. His captured step stays at 342. The step rule orders it at 60.',
+    },
+    '58:342': {
+      source: ME6_342,
+      note: 'Books: The Queen’s Hand (site 342), cached synopsis: the mob outside the pyramid demanding Hizdahr’s release and the dragons destroyed, the Sons of the Harpy’s murders resumed since his arrest (three, then nine, then twenty-nine a night), the council and its battle plan. No One (58) lists The Queen’s Hand and orders it, as his captured step of 342 is.',
+    },
+  },
+  'skahaz-mo-kandaq': {
+    '58:302': {
+      source: ME6_302,
+      note: 'Books: Daenerys V (site 302), cached synopsis: Hizdahr followed at her order, the eleven pyramids, twenty-six days without an attempted murder, the surmise that he is one of the Sons of the Harpy, the questioning refused, the blockading fleets’ family members in Meereen as hostages, rejected. His first scene after his gate (295, where he is only named). The step rule would give 55; a later step never takes an episode before his record’s, so 58 orders it, as his record is.',
+    },
+    '58:327': {
+      source: ME6_327,
+      note: 'Books: The Discarded Knight (site 327), cached synopsis: the message through Missandei, the stables at sunset, the locusts Belwas ate poisoned by the Sons of the Harpy to kill Daenerys, the Volantene fleet, Hizdahr opening the gates, Grey Worm to be spoken to, the conspiracy on condition of proof. The step rule gives 58, his record’s episode, which orders it.',
+    },
+    '60:339': {
+      source: ME6_339,
+      note: 'Books: The Kingbreaker (site 339), cached synopsis: the plan to seize Hizdahr and rule by council, the word, Skahaz present in the throne room with the Brazen Beasts ready to kill the delegation at a command, Hizdahr’s horrified reaction a sham and a pretext to kill the dragons before the Volantene fleet, the rescue of Jhogo, Hero and Daario too dangerous, better for Daenerys if Daario died, retaliation in kind on their own hostages, the cupbearers refused, everything ready by nightfall. The step rule orders it at 60.',
+    },
+    '58:342': {
+      source: ME6_342,
+      note: 'Books: The Queen’s Hand (site 342), cached synopsis: Skahaz at dawn, the Green Grace not returned, the angry mob demanding Hizdahr’s release, twenty-nine killed in the night, the hostages refused again, the council, the Green Grace’s return with the refusal, the six trebuchets flinging corpses. No One (58) lists The Queen’s Hand and orders it, as his book role step of 342 is.',
+    },
+  },
+  'quentyn-martell': {
+    '51:278': {
+      source: ME6_278,
+      note: 'Books: The Merchant’s Man (site 278), cached synopsis: the Prince of Dorne’s son disguised as a wineseller’s servant, sent by his father to marry Daenerys, the corsairs and the three dead (Kedry, Willam Wells, Cletus Yronwood, unfiled), no ship willing to risk Slaver’s Bay, the Adventure’s captain at three times the fare, the fear of murder or slavery, the duty that keeps him from turning back, the Windblown recruiting on their way to Yunkai, Archibald’s other way. Gerris and Archibald are pending, so they are unnamed. No season-6 episode lists the chapter, so the step rule 51 + ⌊10 × (278 − 272) ÷ 73⌋ = 51 orders it, as his record is.',
+    },
+    '54:297': {
+      source: ME6_297,
+      note: 'Books: The Windblown (site 297), cached synopsis: the false names, the goal of reaching Daenerys in Meereen, the company paid by Yunkai against Astapor and camped three miles from its gates, the rumours about Daenerys, the march toward Meereen, the Tattered Prince playing both sides, the Westerosi men chosen (Quentyn and his companions among them) under Pretty Meris to defect. No season-6 episode lists the chapter, so the step rule 51 + ⌊10 × (297 − 272) ÷ 73⌋ = 54 orders it, as his role step of 297 is.',
+    },
+    '56:315': {
+      source: ME6_315,
+      note: 'Books: Daenerys VII (site 315), cached synopsis: the three Dornishmen who defected to Daario, their identities revealed, the secret marriage pact made in Braavos between Dorne and the Targaryens for Viserys and Arianne, her laughter, the refusal, the last plea before the wedding, the marriage to Hizdahr. Viserys and Arianne are left unlinked. The step rule orders it at 56, as his role step of 315 is.',
+    },
+    '54:322': {
+      source: ME6_322,
+      note: 'Books: Daenerys VIII (site 322), cached synopsis: Quentyn’s revelation of the Windblown orders, Daario’s rage, Grey Worm’s intervention, Quentyn summoned at Barristan’s suggestion, the dragon pit and her children Viserion and Rhaegal, she a dragon as well, the advice to leave since Daario and Hizdahr could see him as a threat, his refusal. Book of the Stranger (54) lists Daenerys VIII and orders it.',
+    },
+    '59:331': {
+      source: ME6_331,
+      note: 'Books: Chapter 59 (site 331), cached synopsis: Barristan seeing the Dornishmen at court, his companionship with Prince Lewyn Martell, his Kingsguard colleague (Lewyn is left unlinked, and his kinship to Quentyn unstated), the suspicion about the locusts and a Dornish marriage, then the envoys and Groleo’s head, the counsel to return to Dorne, the king’s notice, the coin for the trip, the poisoning revealed, Quentyn’s shocked reaction. The step rule orders it at 59.',
+    },
+    '59:332': {
+      source: ME6_332,
+      note: 'Books: The Spurned Suitor (site 332), cached synopsis: Gerris, who has paid three Windblown to arrange the meeting with the Tattered Prince, urging Quentyn to heed Barristan, Quentyn’s fear of returning empty-handed, his friends free to go and staying, the door with a purple lotus, on the way the dragons as the reason they came and his Targaryen blood, the cellar, double Yunkai’s pay once in Dorne, the Prince unmoved, the plan to steal one of the two dragons, Pentos as the price. The step rule 51 + ⌊10 × (332 − 272) ÷ 73⌋ = 59 orders it.',
+    },
+    '52:340': {
+      source: ME6_340,
+      note: 'Books: The Dragontamer (site 340), cached synopsis: the Windblown’s help, the pit of Rhaegal and Viserion, the fight with the four guards, slain, Quentyn almost slain by a spear, Rhaegal free of his chains, Viserion’s cave in the ceiling, the attempt to dominate them as he had seen Daenerys do with Drogon, the whip on Viserion, Rhaegal’s fire. His deceased status waits for 342. Home (52) lists The Dragontamer and orders it, as his relationship snapshot of 340 is.',
+    },
+    '58:342': {
+      source: ME6_342,
+      note: 'Books: The Queen’s Hand (site 342), cached synopsis: three days to die after Rhaegal’s fire (The Dragontamer, 340), the queen’s bed, Missandei the only help, the plan to send him back to Dorne, the council’s contempt for the prince’s actions, his imprisoned companions and the call for their execution, the ship and the bones in exchange for the message to the Tattered Prince. No One (58) lists The Queen’s Hand and orders it, as his deceased status of 342 is.',
+    },
+  },
+  'tattered-prince': {
+    '54:297': {
+      source: ME6_297,
+      note: 'Books: The Windblown (site 297), cached synopsis: the company of two thousand led by a Pentoshi noble, paid by Yunkai against Astapor, the orders to hunt the Astapori survivors and drive them away from Yunkai, playing both sides, the Westerosi men chosen, Pretty Meris to command them, defecting to the Second Sons or the Stormcrows with believable justifications; A Wiki of Ice and Fire’s Tattered Prince page (cached), citing Chapter 25: he is unaware of Quentyn’s identity or goals. No season-6 episode lists the chapter, so the step rule orders it at 54, as his record is.',
+    },
+    '54:322': {
+      source: ME6_322,
+      note: 'Books: Daenerys VIII (site 322), cached synopsis: the four sellsword captains (the Tattered Prince for the Windblown) among the seven hostages held by Daenerys, her own seven in the Yunkish camp, her hope to sway the Windblown, Meris sent back through Barristan as a gesture of her regard, knowing their captain will get the message. Book of the Stranger (54) lists Daenerys VIII and orders it.',
+    },
+    '59:332': {
+      source: ME6_332,
+      note: 'Books: The Spurned Suitor (site 332), cached synopsis: the meeting behind the purple lotus door, the cellar, the mail, one man more than agreed, his resentment over the imprisonment of several of his best men, double the Yunkai pay, unmoved, the plan to steal one of the two dragons, Pentos named; A Wiki of Ice and Fire’s Tattered Prince page (cached), citing Chapter 60: he saw Yurkhaz zo Yunzak die. The step rule orders it at 59.',
+    },
+  },
+  'victarion-greyjoy': {
+    '57:328': {
+      source: ME6_328,
+      note: 'Books: The Iron Suitor (site 328), cached synopsis: anchored near the Isle of Cedars outside Slaver’s Bay, sent by King Euron to bring Daenerys to him, his plan to wed her himself, the festering shield hand from the taking of the Shields (Talbert Serry, unfiled), Maester Kerwin (unfiled), the Volantene fleet, half his fleet regathered, the Grief and Moqorro swept overboard from the Selaesori Qhoran, the prophecy, the healing, the maester killed, Meereen. The ship’s passenger is left out, since Tyrion’s road is #1978’s. The Broken Man (57) lists The Iron Suitor and orders it.',
+    },
+    '59:335': {
+      source: ME6_335,
+      note: 'Books: Chapter 63 of A Dance with Dragons (site 335), cached synopsis: the burned arm stronger than ever, the crew’s unease, the red god’s help, the captured ships and the prophecies, the seven Lysene bed slaves burned for the Drowned God and R’hllor, the favourable wind, sixty ships, the glyphs on Euron’s horn, no mortal man can blow it and live. The horn’s name, what it does to dragons and the two-gods quote are left out, as only quotations give them. No season-6 episode lists the chapter, so the step rule 51 + ⌊10 × (335 − 272) ÷ 73⌋ = 59 orders it.',
     },
   },
 }
