@@ -267,68 +267,6 @@ const CARIBOU_SWAMP: Stroke[] = [
 ]
 
 /**
- * The iron double door of the Hard-Shell Tower, which Luffy opens on her in
- * ch. 612: the two leaves, ring knockers high up and handles near the
- * floor, three swords and a double-bladed axe stuck in it, the far edge
- * hatched.
- */
-const SHIRAHOSHI_DOOR: Stroke[] = [
-  { d: 'M22 160 V16 H138 V160 M80 16 V88 M80 148 V160' },
-  {
-    d: `${circle(72, 44, 5)} ${circle(88, 44, 5)} M72 150 v8 M88 150 v8`,
-    role: 'soft',
-  },
-  {
-    d: 'M30 24 L50 44 M28 30 l8 -8 M24 20 l4 4 M106 30 L128 50 M104 36 l8 -8 M100 26 l4 4 M30 130 L50 150 M28 136 l8 -8 M24 126 l4 4',
-  },
-  {
-    d: 'M100 98 L132 86 M124 76 C134 74 140 80 138 92 C134 90 130 92 128 94 Z M106 88 C96 86 92 94 96 104 C98 100 102 100 104 100 Z',
-  },
-  { d: 'M130 26 l8 -5 M130 64 l8 -5 M130 112 l8 -5', role: 'ambient' },
-  { d: 'M-4 160 H164', role: 'ambient', dashed: true },
-]
-
-/** A long lock of her hair falling across the door, behind the grip. */
-const SHIRAHOSHI_LOCK: Stroke[] = [
-  {
-    d: 'M-4 34 C20 46 36 62 46 80 M86 126 C100 146 114 172 124 200 M-4 54 C18 66 30 80 38 94 M76 136 C88 156 98 178 106 200',
-  },
-  {
-    d: 'M2 46 C22 58 34 70 42 86 M84 146 C96 164 106 182 112 198',
-    role: 'soft',
-  },
-]
-
-/**
- * The taiyaki grip itself in 3/4, clipped onto the lock: the fish-shaped cake
- * and its fin in her colour, the crust in short staggered lines, its edge
- * showing the cake is thick, and the pin through the hair. No eye on the fish.
- */
-const SHIRAHOSHI_GRIP: Stroke[] = moved(
-  [
-    {
-      d: 'M40 132 C40 116 58 108 80 109 C94 110 104 116 108 122 L126 110 C122 122 122 134 126 146 L108 138 C104 146 92 154 80 154 C58 154 40 148 40 132 Z',
-      role: 'accent',
-    },
-    { d: 'M62 110 L72 100 L86 110', role: 'accent' },
-    {
-      d: 'M44 142 C48 152 62 158 80 158 C94 158 104 152 108 146',
-      role: 'soft',
-    },
-    {
-      d: 'M54 116 C48 126 48 140 54 150 M110 130 L120 122 M110 134 L120 140',
-      role: 'soft',
-    },
-    {
-      d: 'M66 117 l7 7 M86 115 l7 7 M56 129 l7 7 M96 128 l6 6 M68 141 l7 7 M86 141 l7 7',
-      role: 'soft',
-    },
-    { d: 'M42 148 H18 Q14 151 18 154 H40' },
-  ],
-  'translate(70 108) rotate(30) scale(0.86) translate(-82 -132)',
-)
-
-/**
  * Caribou's long-sleeved shirt without his coat, as he wears it in the Udon
  * mine: the body and collar, the very long sleeves brought round to the
  * front, the far side hatched.
@@ -350,6 +288,31 @@ const CARIBOU_PRISON_SHIRT: Stroke[] = [
 
 /** The cross on the chest of Caribou's shirt. */
 const CARIBOU_CROSS = 'M76 74 h8 v6 h6 v8 h-6 v12 h-8 v-12 h-6 v-8 h6 Z'
+
+const SHIRAHOSHI_LOCKS: Stroke[] = [
+  {
+    d: 'M33 95Q13 85 19 65M16 45Q8 17 35 17Q63 9 74 40M84 33Q108 3 133 26Q157 42 138 76Q159 105 136 128Q149 150 157 143Q146 176 115 158',
+  },
+  {
+    d: 'M27 46Q16 24 39 29M109 26Q134 28 128 53M134 86Q145 106 127 119',
+    role: 'soft',
+  },
+  {
+    d: 'M57 48Q82 20 116 61L126 84Q100 86 83 63Q81 85 60 90L68 75Q46 85 53 114Q63 165 17 165Q42 145 29 126Q13 106 36 83',
+  },
+  {
+    d: 'M113 84Q100 102 112 129Q116 158 93 161Q103 142 96 128M53 106Q64 129 82 131L99 121',
+  },
+  { d: 'M38 104Q32 119 41 129L39 146M123 90Q115 108 124 132', role: 'soft' },
+  {
+    d: 'M12 69L12 42L27 51Q48 32 64 55Q50 79 27 60ZM46 44Q39 56 48 67M29 52L36 59',
+    role: 'accent',
+  },
+  { d: 'M61 123L59 141L42 161M94 128L95 146' },
+  {
+    d: `${circle(57, 149, 5)} ${circle(68, 157, 5)} ${circle(80, 160, 5)} ${circle(91, 153, 5)}`,
+  },
+]
 
 /** The drawings of the records filed in the fish man island stretch of the route. */
 export const fishManIslandArt = {
@@ -658,12 +621,10 @@ export const fishManIslandArt = {
     shadow(80, 180, 54),
   ],
 
-  // Her hairgrip, a taiyaki filled with red bean paste, caught in a long
-  // lock of her pink hair, in front of the iron door of the Hard-Shell
-  // Tower with the blades stuck in it: a grip that size against that door
-  // can only be a giant's. Luffy opens the door on her at 531 (ch. 612). The
-  // stage at 569, in `fishManIslandRedrawn`, brings in the Sea Kings.
-  'shirahoshi': [...SHIRAHOSHI_DOOR, ...SHIRAHOSHI_LOCK, ...SHIRAHOSHI_GRIP],
+  // The taiyaki clip in Shirahoshi’s long locks and the pearls at her neck
+  // in the tower (531).
+  'shirahoshi': [...SHIRAHOSHI_LOCKS, shadow(80, 188, 47)],
+
   // The one sword he is first seen with, a katana with no guard in a sheath
   // covered in long spots, and the gourd he drinks from leaning beside it,
   // a cord tied round its waist. The eight swords come out much later.
@@ -1535,37 +1496,23 @@ export const fishManIslandRedrawn: Redrawings = {
     // nothing.
     { episode: 1088, chapter: 1060, value: CARIBOU_SWAMP },
   ],
-  // The door, the lock and the hairgrip smaller, the grip plain now, and
-  // below them the arched backs of Sea Kings breaking the water, their
-  // spined ridges in her colour: a sign of the power, not a scene from the
-  // story. Robin tells
-  // Neptune that she is Poseidon, the ancient weapon who can speak to the
-  // Sea Kings, at 569 (ch. 649).
   'shirahoshi': [
+    // Sea Kings surface below her at Fish-Man Island.
     {
       episode: 569,
       chapter: 649,
       value: [
-        ...moved(
-          [
-            ...SHIRAHOSHI_DOOR,
-            ...SHIRAHOSHI_LOCK,
-            ...softened(SHIRAHOSHI_GRIP),
-          ],
-          'translate(80 18) scale(0.7) translate(-80 0)',
-        ),
+        ...moved(softened(SHIRAHOSHI_LOCKS), 'translate(13 1) scale(0.84)'),
         {
-          d: 'M4 178 C8 150 34 146 42 176 M10 160 l2 -7 l4 5 M20 152 l3 -7 l3 6 M30 152 l4 -6 l1 7 M118 176 C124 146 152 148 158 176 M126 156 l1 -7 l4 6 M136 150 l3 -7 l3 7 M147 154 l4 -6 l1 7 M58 172 C62 158 76 158 80 172 M66 162 l2 -6 l3 5 M100 172 C104 160 116 160 118 172',
+          d: 'M5 177Q8 155 18 157L19 148L26 155L33 148L35 158Q44 159 47 177M54 179Q72 156 88 178M102 177Q109 153 118 156L121 143L128 153L138 146L137 157Q150 156 155 177',
           role: 'accent',
         },
-        {
-          d: 'M-4 172 H44 M56 172 H82 M98 172 H120 M154 172 H164',
-          role: 'ambient',
-        },
-        { d: wave(186), role: 'ambient' },
+        { d: wave(181), role: 'ambient' },
+        shadow(80, 188, 47),
       ],
     },
   ],
+
   // His sword fallen flat on the wet street, and his hat knocked off and
   // tipped over against it, the tuft still in his colour, in the rain.
   // Hunting Sanji through Sweet City at night, he is shot and collapses at

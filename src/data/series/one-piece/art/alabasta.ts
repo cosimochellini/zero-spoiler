@@ -16,37 +16,6 @@ import {
   wave,
 } from '~/lib/svg/primitives'
 
-/** One of Vivi's Peacock Slashers, a pointed jewel, drawn about its centre. */
-const PEACOCK_SLASHER =
-  'M0 -30 C12 -30 18 -16 14 -2 L0 34 L-14 -2 C-18 -16 -12 -30 0 -30 Z'
-const VIVI_SLASHER: Stroke[] = [
-  { d: PEACOCK_SLASHER },
-  {
-    d: 'M0 -21 C9 -21 11 -9 7 0 L0 15 L-7 0 C-11 -9 -9 -21 0 -21Z',
-    role: 'accent',
-  },
-  { d: 'M0 -30 V-21 M-14 -2 L-7 0 M14 -2 L7 0 M0 15 V34', role: 'soft' },
-  { d: 'M8 7 l4 -3 M6 13 l4 -3 M4 19 l4 -3', role: 'ambient' },
-]
-
-/**
- * Bon Clay's ballet shoe and its ribbons, in his first drawing and, smaller,
- * on the sill of the Gate of Justice from 451.
- */
-const BON_CLAY_SHOE: Stroke[] = [
-  {
-    d: 'M34 128 C20 128 14 150 22 166 C50 172 96 170 118 160 C124 157 125 150 120 146 C110 142 96 136 84 134',
-  },
-  { d: 'M84 134 C70 148 46 146 34 128 C48 122 72 124 84 134 Z' },
-  { d: 'M120 146 L118 160 M122 151 h4 M121 156 h4', role: 'soft' },
-  { d: 'M28 160 Q70 172 116 156 M98 138 q5 10 2 26', role: 'soft' },
-  { d: 'M30 138 l-6 4 M28 150 l-6 3', role: 'ambient' },
-  {
-    d: 'M40 136 C22 112 26 88 42 88 C54 88 54 104 44 104 M78 136 C90 110 72 94 58 86 C50 82 50 72 60 72',
-    role: 'accent',
-  },
-]
-
 // Chopper's antlers at Drum (83). The helmets sit at different heights.
 const CHOPPER_ANTLER =
   'M36 93 C27 90 23 84 23 77 Q24 71 30 63 C34 57 28 53 24 58 L20 63 Q18 57 22 47 C25 39 17 37 14 44 Q11 51 12 59 L8 55 C4 51 0 57 4 62 L13 73 Q14 80 17 86 L10 84 C3 82 2 89 8 92 L25 98 Q30 102 36 103'
@@ -354,6 +323,30 @@ const ROBIN_FLOWER: Stroke[] = [
 const ROBIN_JAW: Stroke[] = [
   { d: 'M47 91L54 117Q59 129 80 140Q105 127 108 114L113 91' },
   { d: 'M61 132L59 145M99 132L101 145', role: 'soft' },
+]
+
+const BENTHAM: Stroke[] = [
+  { d: 'M37 82Q29 22 80 20Q131 22 123 82L106 70H54Z' },
+  {
+    d: 'M50 64L55 43M64 61L67 37M79 61V33M94 61L92 37M109 63L105 42',
+    role: 'soft',
+  },
+  { d: 'M43 81Q49 119 80 138Q111 119 117 81' },
+  {
+    d: 'M51 79L68 90L56 86L64 105L49 94M109 79L92 90L104 86L96 105L111 94',
+    role: 'accent',
+  },
+  {
+    d: 'M34 159C10 141 12 109 23 98Q31 88 40 104L29 106Q20 118 46 145M126 159C150 141 148 109 137 98Q129 88 120 104L131 106Q140 118 114 145',
+  },
+  {
+    d: 'M37 150L49 133L63 150L80 140L96 150L111 133L123 150L103 159L111 173L84 165L71 178L54 162L38 169Z',
+  },
+]
+
+const BENTHAM_SLIPPER: Stroke[] = [
+  { d: 'M37 152Q52 127 93 145L117 156Q134 170 100 173H39Q22 172 37 152Z' },
+  { d: 'M38 153Q62 166 119 162M52 144L79 161L95 146' },
 ]
 
 /** The drawings of the records filed in the alabasta stretch of the route. */
@@ -676,27 +669,26 @@ export const alabastaArt = {
     shadow(80, 184, 30),
   ],
 
-  // Her paired Peacock Slashers swinging out from their finger rings (65).
+  // At Whiskey Peak (67), the high ponytail and two loose curls above her
+  // Peacock Slashers.
   'nefertari-vivi': [
-    { d: ellipse(52, 30, 14, 7) },
-    { d: ellipse(108, 30, 14, 7) },
+    { d: 'M64 46Q48 17 76 10Q104 3 114 28Q137 55 145 26Q159 63 126 78L115 62' },
+    { d: 'M76 34Q90 12 105 36T138 53', role: 'soft' },
+    { d: 'M60 42Q77 29 95 43L97 51H61Z' },
+    { d: 'M41 113Q22 90 38 63Q52 42 79 48Q103 43 118 63Q136 91 114 119' },
     {
-      d: 'M38 30 v5 a14 7 0 0 0 28 0 v-5 M94 30 v5 a14 7 0 0 0 28 0 v-5',
-      role: 'soft',
+      d: 'M61 72Q44 77 48 104Q54 132 28 128Q45 125 36 96M97 71Q115 80 110 107Q104 138 132 125Q115 128 121 97',
     },
+    { d: 'M60 66Q79 80 99 64M51 108Q62 135 80 137Q97 133 108 109' },
+    { d: 'M43 77Q47 64 66 57M90 56Q104 57 112 72', role: 'soft' },
+    { d: 'M69 133L68 147L42 156M91 132L93 147L118 156' },
+    { d: 'M60 152Q80 166 100 152' },
+    { d: 'M9 102Q10 136 30 147M151 102Q150 136 130 147' },
     {
-      d: 'M54 42 C56 65 96 58 110 86 M106 42 Q101 54 84 60 M76 64 Q56 73 50 86',
+      d: 'M30 146Q12 166 43 178Q30 164 30 146ZM130 146Q148 166 117 178Q130 164 130 146Z',
+      role: 'accent',
     },
-    ...moved(
-      softened(VIVI_SLASHER),
-      'translate(40 122) rotate(15) scale(1.25)',
-    ),
-    ...moved(VIVI_SLASHER, 'translate(120 122) rotate(-15) scale(1.25)'),
-    {
-      d: 'M6 138 Q11 184 80 184 Q149 184 154 138',
-      role: 'ambient',
-      dashed: true,
-    },
+    shadow(80, 188, 47),
   ],
 
   // The smoking volcano above a Sea King skull and the jungle (70).
@@ -926,20 +918,9 @@ export const alabastaArt = {
     shadow(70, 194, 52),
   ],
 
-  // A ballet shoe on its side, its ribbons curling loose, and the neck of one
-  // of the swans on his coat rising beside it. He is first seen at 78. The
-  // shoe alone is set down at the Gate of Justice from 451, in
-  // `alabastaRedrawn`.
-  'bon-clay': [
-    ...BON_CLAY_SHOE,
-    {
-      d: 'M146 176 C130 140 154 120 148 84 C144 60 116 52 108 70 L94 72 L106 78 C120 78 134 80 140 88',
-      role: 'soft',
-    },
-    { d: 'M138 176 C124 142 146 122 140 88', role: 'soft' },
-    { d: 'M126 120 l6 -4 M128 132 l6 -4 M130 144 l6 -4', role: 'ambient' },
-    shadow(72, 184, 54),
-  ],
+  // The bowl cut, stage makeup and twin swans on the coat at the first
+  // encounter (78).
+  'bon-clay': [...BENTHAM, shadow(80, 188, 47)],
 
   // His spade in its sheath, slung by its strap: the long round-tipped blade
   // he carries on his back when he turns the ship away at 80. The beast he
@@ -1266,45 +1247,30 @@ export const alabastaArt = {
     ...SEA.slice(1),
   ],
 
-  // His golden hook upright in its banded cuff, smoking cigar and sand at Nanohana (92).
+  // Slicked hair, stitched scar, cigar and the hook on his left hand at
+  // Nanohana (92).
   'crocodile': [
     {
-      d: 'M48 113 C47 91 19 86 19 57 C19 7 101 0 113 53 Q92 31 68 42 C45 52 57 73 72 86 Q83 96 82 113',
+      d: 'M35 89L19 67L25 68L11 37L24 42L18 23Q47 29 65 19Q110 4 131 42L123 77L116 86L112 55Q94 39 73 54Q46 42 37 63Z',
+    },
+    { d: 'M29 36Q43 40 77 28M76 43Q104 24 118 42M27 50L33 56', role: 'soft' },
+    {
+      d: 'M35 86Q19 70 27 96L43 107L54 132L80 146L99 133M116 82Q133 69 123 95',
+    },
+    { d: 'M39 89Q77 98 115 85' },
+    { d: 'M49 85L47 97M63 87L62 99M78 88L79 99M93 86L96 97M106 82L110 94' },
+    { d: 'M68 113L22 123L25 132L70 119Z' },
+    { d: 'M32 121L35 130M17 116C1 108 23 98 10 87', role: 'soft' },
+    {
+      d: 'M117 147C76 112 116 84 150 102C117 102 110 122 134 136Z',
       role: 'accent',
     },
-    { d: 'M29 63 C22 36 57 16 84 28 M61 83 Q77 98 75 110', role: 'soft' },
+    { d: 'M110 150L138 134L145 145L117 161ZM119 160L127 174L153 159L145 145' },
     {
-      d: 'M48 107 C12 113 26 127 66 127 C107 127 114 113 82 107 M48 107 V114 Q64 121 82 114 V107',
+      d: 'M49 131Q24 129 28 144Q8 141 17 157Q4 166 19 175L49 168L72 179L94 156L106 159',
     },
-    { d: 'M29 116 L34 158 C35 171 96 171 97 158 L102 116' },
-    {
-      d: 'M31 134 C38 146 92 146 100 134 M33 151 C44 162 89 162 98 151',
-      role: 'soft',
-    },
-    {
-      d: 'M78 138 l7 -9 M88 136 l7 -9 M76 154 l6 -8 M86 152 l6 -8',
-      role: 'ambient',
-    },
-    { d: 'M87 170 L142 141 Q151 142 148 153 L93 182 Q86 181 87 170Z' },
-    { d: 'M130 148 Q137 150 136 159 M97 165 Q104 167 103 177', role: 'soft' },
-    {
-      d: 'M143 133 C159 111 111 107 134 76 C102 100 140 114 133 127',
-      role: 'ambient',
-    },
-    {
-      d: dots([
-        [11, 174],
-        [18, 167],
-        [20, 179],
-        [26, 172],
-        [34, 176],
-        [43, 180],
-        [53, 174],
-        [61, 178],
-      ]),
-      role: 'soft',
-    },
-    shadow(78, 189, 62),
+    { d: 'M39 146L57 163L55 152', role: 'soft' },
+    shadow(80, 188, 47),
   ],
 
   // A royal palace with a great dome between two towers, the desert below.
@@ -1871,9 +1837,6 @@ const MR3_WAXED_CUP: Stroke[] = [
   MR3_WAX,
 ]
 
-/** Where Bon Clay's raised hand is drawn, above the shoe. */
-const BON_CLAY_HAND_AT = 'translate(30 40) rotate(-12)'
-
 /** The records of this stretch drawn again, from the episode the story changes them. */
 export const alabastaRedrawn: Redrawings = {
   // The cap of the two years, worn over the old hat: a round crown ringed
@@ -2185,84 +2148,40 @@ export const alabastaRedrawn: Redrawings = {
     },
   ],
 
-  // The shoe and the swan of the first drawing, the ribbons gone quiet, and
-  // above them his right hand raised, fingers spread, in its cuff of
-  // feathers: the hand that copies any face it touches. He shows the crew
-  // the Clone-Clone Fruit aboard the Merry at 92 (ch. 156); no face is drawn.
-  // The same shoe, without the swan, set down on the threshold of the Gate of
-  // Justice: the two riveted leaves of its arch rise out of the sea and all
-  // but meet, the far edge of the gap hatched. He stays behind to open it at
-  // 451 (ch. 548).
   'bon-clay': [
+    // The hand that copies a face aboard the Merry.
     {
       episode: 92,
       chapter: 156,
       value: [
-        ...alabastaArt['bon-clay'].map((stroke): Stroke =>
-          stroke.role === 'accent' ? { ...stroke, role: 'soft' } : stroke,
-        ),
+        ...moved(softened(BENTHAM), 'translate(-6 15) scale(0.78)'),
         {
-          d: 'M-8 30 C-10 22 -12 14 -14 10 L-22 2 C-25 -1 -22 -6 -18 -3 L-10 4 V-18 C-10 -22 -4 -22 -4 -18 V0 V-24 C-4 -28 2 -28 2 -24 V0 V-22 C2 -26 8 -26 8 -22 V2 V-14 C8 -18 14 -18 14 -14 V12 C14 22 12 26 12 30',
+          d: 'M119 150L104 126Q97 107 112 118L118 125L113 94Q118 85 123 100L127 110L125 82Q132 76 134 90L136 108L139 88Q146 83 145 101L144 114Q157 94 154 116L146 147Z',
           role: 'accent',
-          transform: BON_CLAY_HAND_AT,
         },
-        {
-          d: 'M-9 4 l4 -1 M-3 1 l4 -1 M3 2 l4 -1',
-          role: 'soft',
-          transform: BON_CLAY_HAND_AT,
-        },
-        {
-          d: 'M-12 30 q4 -4 8 0 q4 -4 8 0 q4 -4 8 0 q4 4 0 8 h-24 q-4 -4 0 -8',
-          transform: BON_CLAY_HAND_AT,
-        },
-        {
-          d: 'M-12 -30 l-2 -5 M-2 -34 V-39 M8 -32 l2 -5',
-          role: 'ambient',
-          transform: BON_CLAY_HAND_AT,
-        },
+        { d: 'M117 150L148 146L150 161L121 165Z' },
+        shadow(80, 188, 47),
       ],
     },
+    // The slipper at the Gate of Justice.
     {
       episode: 451,
       chapter: 548,
       value: [
         {
-          d: 'M16 150 V70 A64 62 0 0 1 77 8.1 V74 M144 150 V70 A64 62 0 0 0 83 8.1 V74',
+          d: 'M19 143V76A61 61 0 0 1 141 76V143M30 138V77A50 50 0 0 1 130 77V143M76 28V133M85 28V133',
         },
         {
-          d: 'M24 150 V70 A56 54 0 0 1 77 16.1 M136 150 V70 A56 54 0 0 0 83 16.1',
+          d: 'M33 68H43M117 68H127M33 100H43M117 100H127M44 43L53 52M116 43L107 52',
           role: 'soft',
         },
+        ...BENTHAM_SLIPPER,
         {
-          d: dots([
-            [23.6, 50.2],
-            [34, 32.7],
-            [50, 19.8],
-            [66.5, 13.5],
-            [93.5, 13.5],
-            [110, 19.8],
-            [126, 32.7],
-            [136.4, 50.2],
-            [20, 86],
-            [140, 86],
-            [20, 102],
-            [140, 102],
-            [20, 118],
-            [140, 118],
-            [20, 134],
-            [140, 134],
-          ]),
-          role: 'ambient',
+          d: 'M53 142C23 120 58 89 71 109Q91 132 58 127Q42 126 50 113M65 139L87 119Q106 95 120 121',
+          role: 'accent',
         },
-        { d: 'M84 28 h6 M84 40 h6 M84 52 h6 M84 64 h6', role: 'ambient' },
-        { d: 'M6 150 H154' },
-        { d: wave(164), role: 'ambient' },
-        { d: wave(178), role: 'ambient' },
-        ...BON_CLAY_SHOE.map((stroke) => ({
-          // The shoe of the first drawing, smaller, standing on the sill.
-          ...stroke,
-          transform: 'translate(30 30) scale(0.7)',
-        })),
+        { d: wave(181), role: 'ambient' },
+        shadow(80, 188, 47),
       ],
     },
   ],

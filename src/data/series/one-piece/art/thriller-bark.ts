@@ -9,29 +9,6 @@ import { circle, dots, ellipse, SEA, shadow } from '~/lib/svg/primitives'
 /** Perona's parasol, tipped as if over her shoulder. */
 const PARASOL_TILT = 'rotate(-24 80 112)'
 
-/** Brook's violin, with the C-bouts cut deep enough to read on a tile. */
-const BROOK_VIOLIN: Stroke[] = [
-  {
-    d: 'M74 70 C54 66 40 83 48 101 L54 101 Q67 114 44 123 L49 127 C28 155 52 172 78 172 C104 172 128 155 107 127 L112 123 Q89 114 102 101 L108 101 C116 83 102 66 82 70',
-  },
-  {
-    d: 'M99 73 Q122 81 114 105 L108 105 Q102 113 115 119 M114 130 C132 156 111 178 79 178',
-    role: 'soft',
-  },
-  {
-    d: 'M110 88 l6 2 M109 98 l6 2 M116 143 l6 2 M114 154 l5 3 M107 163 l5 4',
-    role: 'ambient',
-  },
-  { d: 'M72 96 L74 33 Q68 16 80 15 C94 15 88 32 80 24 M82 34 L84 96 H72' },
-  { d: 'M73 40 h-9 M83 40 h9 M73 51 h-9 M83 51 h9' },
-  { d: 'M78 40 V144', role: 'ambient' },
-  { d: 'M68 134 Q78 130 88 134 M71 144 H85 L81 166 H75 Z', role: 'soft' },
-  {
-    d: 'M65 108 C55 104 70 137 55 134 M91 108 C101 104 86 137 101 134 M58 120 h7 M91 120 h7',
-    role: 'accent',
-  },
-]
-
 /** The plate flying off the top of the stack. */
 const PLATE_FALL = 'rotate(-30 118 76)'
 
@@ -158,6 +135,33 @@ const MORIA_PORTRAIT: Stroke[] = [
   },
 ]
 
+const BROOK_AFRO: Stroke[] = [
+  {
+    d: 'M47 148Q22 157 22 135Q3 129 15 110Q0 94 16 81Q9 63 28 59Q24 43 46 42M112 44Q135 41 133 63Q151 64 144 84Q161 96 146 110Q156 133 136 136Q136 155 112 149',
+  },
+  {
+    d: 'M26 96Q25 82 37 81M121 79Q134 80 132 95M26 116Q22 124 35 127M132 118Q132 126 124 127',
+    role: 'soft',
+  },
+  {
+    d: 'M45 115Q32 61 80 61Q128 61 115 115L101 123L98 140Q82 150 62 140L59 123Z',
+  },
+  { d: 'M64 65L74 76L69 85L83 89L89 79L97 83' },
+  { d: 'M72 145V159M88 145V159M72 154H88' },
+]
+
+const BROOK_FORMAL: Stroke[] = [
+  ...BROOK_AFRO,
+  {
+    d: 'M47 49L45 14Q67 5 96 10L104 41M34 52Q64 36 115 40Q121 51 84 54Q46 60 34 52Z',
+  },
+  { d: 'M48 33Q70 25 100 26M57 18L59 26', role: 'soft' },
+  {
+    d: 'M71 160L44 149L46 177L71 168H89L114 177L116 149L89 160ZM71 160V168M89 160V168',
+    role: 'accent',
+  },
+]
+
 /** The drawings of the records filed in the thriller bark stretch of the route. */
 export const thrillerBarkArt = {
   // The fog hides the hull until 343 (ch. 449).
@@ -205,22 +209,9 @@ export const thrillerBarkArt = {
     ...SEA.slice(1),
   ],
 
-  // His top hat and violin from 338 (ch. 443). No shadow until
-  // he gets it back at 362 (ch. 467).
-  'brook': [
-    ...moved(BROOK_VIOLIN, 'translate(-8 0) rotate(16 78 100)'),
-    ...moved(
-      [
-        { d: ellipse(36, 34, 20, 6) },
-        { d: 'M16 34 L20 61 Q36 68 52 61 L56 34 M19 52 Q36 59 53 52' },
-        { d: 'M19 57 C-8 59 17 75 36 73 C55 75 80 59 53 57' },
-        { d: 'M23 41 l1 7 M30 43 l1 7', role: 'ambient' },
-      ],
-      'translate(-3 -10) rotate(-18 36 50)',
-    ),
-    { d: 'M104 174 Q125 98 149 37 L154 44 L146 46' },
-    { d: 'M154 44 L114 161 L108 159 M115 157 L110 172 L105 170', role: 'soft' },
-  ],
+  // The tilted hat, afro, skull crack and cravat on Thriller Bark (339). No
+  // shadow yet.
+  'brook': BROOK_FORMAL,
 
   // Her parasol, open and tilted in 3/4: the dome with two small devil
   // horns, its far side hatched, the band of square teeth round the rim and
@@ -892,62 +883,32 @@ export const thrillerBarkRedrawn: Redrawings = {
     },
   ],
 
-  // The shadow returns after Ryuma's defeat. At his farewell concert
-  // (517, ch. 598) he wears heart shades and plays his shark guitar.
   'brook': [
+    // His shadow comes back after the duel with Ryuma.
     {
       episode: 362,
       chapter: 467,
-      value: [...thrillerBarkArt.brook, shadow(70, 185, 48)],
+      value: [...BROOK_FORMAL, shadow(80, 188, 47)],
     },
+    // The Soul King crown and heart shades at the farewell concert.
     {
       episode: 517,
       chapter: 598,
       value: [
-        ...moved(
-          [
-            {
-              d: 'M46 47 C20 15 1 36 17 47 C1 58 20 79 46 47 Z M46 47 C72 15 91 36 75 47 C91 58 72 79 46 47 Z',
-              role: 'accent',
-            },
-            {
-              d: 'M39 47 Q25 31 19 39 M53 47 Q67 31 73 39 M17 47 H6 L9 42 M75 47 H86 L83 42',
-              role: 'soft',
-            },
-          ],
-          'rotate(-12 46 47)',
-        ),
-        ...moved(
-          [
-            {
-              d: 'M-5 -80 L-7 -91 Q-3 -102 12 -106 Q19 -107 21 -101 Q12 -100 5 -80 Z',
-            },
-            {
-              d: 'M-6 -94 l-3 -3 M-2 -98 l-3 -4 M2 -101 l-2 -4 M7 -104 l-2 -4 M12 -106 l-1 -4 M17 -105 v-4',
-            },
-            { d: 'M-5 -80 L-6 2 H6 L5 -80' },
-            {
-              d: 'M-5 -70 h10 M-5 -59 h10 M-5 -48 h10 M-6 -38 h12 M-6 -29 h12 M-6 -21 h12 M-6 -13 h12 M-6 -6 h12',
-              role: 'ambient',
-            },
-            {
-              d: 'M-6 0 Q-13 -6 -15 -23 C-24 0 -12 8 -16 19 Q-23 32 -22 45 Q-24 70 -13 86 L-13 100 Q-7 99 -2 89 L0 61 L11 80 Q18 72 21 51 M22 41 Q22 31 16 19 C12 8 24 0 15 -23 Q13 -6 6 0',
-            },
-            {
-              d: 'M-21 36 Q-27 42 -35 42 Q-31 50 -22 51 M16 43 Q25 42 32 35 Q31 48 18 53',
-            },
-            { d: 'M-7 8 H7 M-8 15 H8' },
-            { d: circle(0, 29, 7) },
-            { d: 'M0 -79 V35', role: 'ambient' },
-            {
-              d: 'M-10 45 Q0 37 10 45 M-10 52 Q0 44 10 52 M-10 59 Q0 51 10 59',
-            },
-            { d: circle(-9, 67, 3) },
-            { d: 'M0 66 L5 71 L0 76 L10 79 L-1 84', role: 'soft' },
-          ],
-          'translate(78 98) rotate(36)',
-        ),
-        shadow(65, 186, 49),
+        ...BROOK_AFRO,
+        {
+          d: 'M45 53L32 18L61 32L79 6L99 31L129 16L114 53Q79 43 45 53ZM43 43Q80 33 117 43',
+        },
+        { d: 'M74 29L80 20L86 29L80 36Z', role: 'soft' },
+        {
+          d: 'M79 101Q62 83 48 94Q35 105 59 115Q71 117 79 101Q96 83 112 94Q124 106 101 115Q89 117 79 101Z',
+          role: 'accent',
+        },
+        {
+          d: 'M68 153Q49 145 48 157Q30 155 36 170Q47 165 51 177Q67 166 81 177Q96 165 110 175Q112 164 129 170Q133 155 115 158Q110 144 92 155',
+        },
+        { d: 'M58 159L64 165M99 164L105 157', role: 'soft' },
+        shadow(80, 188, 47),
       ],
     },
   ],

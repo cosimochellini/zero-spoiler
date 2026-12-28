@@ -2,6 +2,7 @@ import {
   type Drawings,
   moved,
   type Redrawings,
+  softened,
   type Stroke,
 } from '~/data/art/stroke'
 import {
@@ -136,6 +137,29 @@ const KUZAN_CURLS: Stroke[] = [
   },
   { d: 'M26 114Q39 122 34 106M134 114Q121 122 126 106', role: 'soft' },
   { d: 'M43 85L49 117L70 145H90L111 117L117 85' },
+]
+
+const LUCCI_PORTRAIT: Stroke[] = [
+  { d: 'M38 79L32 24Q69 6 107 21L104 77' },
+  { d: 'M19 85Q21 68 111 74Q132 75 136 81Q147 95 73 93Q24 93 19 85Z' },
+  { d: 'M37 60Q70 51 105 59M42 31Q68 23 98 28', role: 'soft' },
+  { d: 'M43 93Q34 116 48 128L61 145L73 151L86 144L98 126L103 93' },
+  {
+    d: 'M35 92C14 109 41 125 20 145L40 139L39 151L54 140M110 94C130 109 103 128 121 144L102 137L103 148L91 141',
+  },
+  { d: 'M62 145L67 164L74 171L81 163L85 145L75 138L70 144Z' },
+  { d: 'M70 151L74 161', role: 'soft' },
+]
+
+const LUCCI_SPOTS: Stroke[] = [
+  {
+    d: 'M116 132Q118 107 141 109Q157 119 145 142L135 157L117 152Z',
+    role: 'accent',
+  },
+  {
+    d: `${circle(126, 125, 4)} ${circle(141, 119, 3)} ${circle(134, 138, 4)}`,
+    role: 'soft',
+  },
 ]
 
 /** The drawings of the records filed in the water seven stretch of the route. */
@@ -444,27 +468,16 @@ export const waterSevenArt = {
     shadow(82, 170, 72),
   ],
 
-  // Hattori in his little tie perched on the crown of the top hat (230).
+  // The top hat, waved hair and goatee at Water Seven (230). Hattori
+  // perches on the brim.
   'rob-lucci': [
-    { d: 'M31 82 L39 148 Q74 160 109 148 L117 82' },
-    { d: ellipse(74, 82, 43, 9) },
-    { d: 'M38 137 C-8 143 4 169 74 169 C144 169 156 143 110 137' },
-    { d: 'M37 126 Q74 139 111 126 M38 137 Q74 150 110 137', role: 'soft' },
+    ...LUCCI_PORTRAIT,
     {
-      d: 'M45 97 l-5 9 M58 99 l-12 21 M72 101 l-12 22 M86 101 l-12 22 M100 99 l-12 22 M109 107 l-7 12',
-      role: 'ambient',
-    },
-    {
-      d: 'M27 53 L48 50 Q58 32 80 32 C82 6 109 6 114 23 L127 29 L114 33 C112 45 119 62 100 69 Q79 77 56 60 L25 64 L38 57 Z',
+      d: 'M110 63Q122 61 123 44Q122 28 136 28Q144 28 146 37L155 41L144 45Q147 72 128 73L111 69ZM123 73V81M133 73V81',
       role: 'accent',
     },
-    { d: 'M48 55 Q76 26 94 48 Q86 69 48 55 Z' },
-    {
-      d: 'M59 54 l13 -7 M70 56 l12 -7 M81 56 l6 -5 M77 71 v8 h8 M92 72 v8 h8',
-      role: 'soft',
-    },
-    { d: 'M99 37 L113 40 L106 46 L111 57 L104 64 L100 49 L103 45 Z' },
-    shadow(74, 182, 61),
+    { d: 'M120 63L135 54M134 46L139 56', role: 'soft' },
+    shadow(80, 188, 47),
   ],
 
   // Kalifa's rimless glasses on a half-open binder, the paperwork she
@@ -1405,12 +1418,6 @@ export const waterSevenArt = {
   ],
 } satisfies Drawings
 
-/** Lucci's hat and pigeon, moved aside and made smaller for the mask. */
-const HAT_ASIDE = 'translate(-8 34) scale(0.72)'
-
-/** The CP0 mask, drawn level and stood on its edge against the hat's brim. */
-const MASK_LEAN = 'translate(130 149) rotate(-10) scale(1)'
-
 /** Kaku's roof without the cap: the house, its tiles, the wind, the shadow. */
 const KAKU_ROOF: Stroke[] = [
   ...waterSevenArt.kaku.slice(0, 5),
@@ -1499,37 +1506,6 @@ const KAKU_CP9: Stroke[] = [
     d: 'M75 67 l8 -5.3 M87 66 l8 -5.3 M99 65 l8 -5.3 M75 57 l8 -5.3 M87 57 l8 -5.3 M80 48 l8 -5.3 M92 46 l6 -4 M114 68.5 l3 -5 M120 68.5 l3 -5',
     role: 'ambient',
   },
-]
-
-/** The Lucci hat and Hattori moved aside for the mask compositions. */
-const LUCCI_HAT_ASIDE = moved(
-  waterSevenArt['rob-lucci'].slice(0, -1),
-  HAT_ASIDE,
-)
-
-/** Lucci's leopard forepaw, the spotted wrist descending to the hat brim. */
-const LUCCI_PAW: Stroke[] = [
-  {
-    d: 'M49 36 Q50 25 60 21 Q79 17 97 27 Q110 34 109 43 C107 56 97 65 96 81 L97 108 Q102 114 99 121 Q97 126 91 126 Q87 132 81 127 Q76 132 70 127 Q63 130 58 124 Q52 123 51 117 Q51 111 58 107 L61 83 Q62 68 54 59 Q45 48 49 36 Z',
-  },
-  {
-    d: 'M58 123 q-2 7 -7 9 q1 -6 3 -10 M71 127 q-1 7 -6 9 q0 -6 2 -9 M82 128 q2 6 -3 10 q-1 -5 -1 -9 M93 126 q4 4 0 10 q-2 -5 -4 -8',
-    role: 'soft',
-  },
-  {
-    d: 'M56 41 q2 -6 8 -4 q4 5 -2 9 q-5 1 -6 -5 Z M76 29 q7 -2 9 3 q-1 5 -8 5 q-4 -2 -1 -8 Z M89 47 q4 -6 9 -1 q2 5 -4 8 q-6 0 -5 -7 Z M68 58 q3 -5 8 -3 q4 5 -1 9 q-7 2 -7 -6 Z M81 75 q4 -6 8 -1 q2 6 -4 8 q-5 0 -4 -7 Z M67 94 q4 -6 8 -2 q2 6 -3 8 q-5 0 -5 -6 Z',
-    role: 'accent',
-  },
-  {
-    d: 'M92 85 l-4 16 M65 111 q-5 3 -5 9 M77 113 q-4 3 -3 9 M88 112 q-3 4 -2 9',
-    role: 'ambient',
-  },
-]
-
-/** The lower hat and spotted forepaw from Lucci's first transformation. */
-const LUCCI_LEOPARD = [
-  ...LUCCI_HAT_ASIDE.slice(0, 5),
-  ...moved(LUCCI_PAW, 'translate(39 45) scale(0.68)'),
 ]
 
 /** Hattori's top hat, drawn about its brim's centre, perched on his head. */
@@ -1825,70 +1801,63 @@ export const waterSevenRedrawn: Redrawings = {
   ],
 
   'rob-lucci': [
+    // The bull mask after the raid.
     {
-      // His bull mask from the raid, laid beside the hat once he unmasks
-      // in Iceburg's room (243, ch. 345).
       episode: 243,
       chapter: 345,
       value: [
-        ...plainInk(LUCCI_HAT_ASIDE),
+        ...moved(LUCCI_PORTRAIT, 'scale(0.8) translate(0 20)'),
         {
-          d: 'M111 131 C102 124 98 111 101 102 Q106 113 118 116 Q127 111 137 116 Q149 113 155 102 Q158 123 144 131 L138 151 Q127 162 116 151 Z',
+          d: 'M99 117Q92 107 94 95L112 110L132 110L152 92Q153 114 142 119L135 151Q121 163 109 151Z',
           role: 'accent',
         },
-        { d: 'M116 132 L121 144 M139 132 L134 145', role: 'soft' },
-        shadow(80, 166, 70),
+        { d: 'M111 126L117 139M134 126L128 139', role: 'soft' },
+        shadow(80, 188, 47),
       ],
     },
+    // The leopard transformation.
     {
-      // The silhouette of his leopard transformation (245, ch. 348).
       episode: 245,
       chapter: 348,
-      value: [...LUCCI_LEOPARD, shadow(80, 166, 70)],
+      value: [
+        ...moved(LUCCI_PORTRAIT, 'scale(0.88) translate(0 12)'),
+        ...LUCCI_SPOTS,
+        shadow(80, 188, 47),
+      ],
     },
+    // The CP0 mask above the spotted paw.
     {
-      // His white CP0 half-mask beside the hat and leopard paw, first
-      // worn on Dressrosa after Doflamingo falls (746, ch. 801).
       episode: 746,
       chapter: 801,
       value: [
-        ...plainInk(LUCCI_LEOPARD),
+        ...moved(LUCCI_PORTRAIT, 'scale(0.83) translate(0 21)'),
+        ...softened(LUCCI_SPOTS),
         {
-          d: 'M-24 -8 Q0 -17 24 -8 L22 6 Q14 12 6 8 L0 2 L-6 8 Q-14 12 -22 6 Z',
-          transform: MASK_LEAN,
-        },
-        {
-          d: 'M-17 -1 Q-11 -6 -5 -1 Q-11 3 -17 -1 Z M17 -1 Q11 -6 5 -1 Q11 3 17 -1 Z',
+          d: 'M105 75Q130 63 154 75L148 95L137 97L129 91L118 97L108 94ZM111 79L121 85M146 79L137 85',
           role: 'accent',
-          transform: MASK_LEAN,
         },
-        {
-          d: 'M-16 4 q4 4 9 1 M16 4 q-4 4 -9 1',
-          role: 'accent',
-          transform: MASK_LEAN,
-        },
-        shadow(80, 166, 70),
+        shadow(80, 188, 47),
       ],
     },
+    // The dark cloud of the awakened leopard.
     {
-      // Dark awakening clouds curl off the leopard arm on Egghead
-      // (1100, ch. 1069).
       episode: 1100,
       chapter: 1069,
       value: [
-        ...plainInk(LUCCI_LEOPARD),
+        ...moved(LUCCI_PORTRAIT, 'scale(0.83) translate(0 21)'),
+        ...softened(LUCCI_SPOTS),
         {
-          d: 'M78 56 C57 53 52 40 62 34 C68 31 72 38 68 41 C77 43 78 27 89 23 C100 19 112 26 119 31 C128 37 134 31 131 25 C146 28 146 42 136 49 C126 56 117 47 107 48 C102 49 99 54 101 60',
+          d: 'M105 75Q130 63 154 75L148 95L137 97L129 91L118 97L108 94ZM111 79L121 85M146 79L137 85',
+        },
+        {
+          d: 'M96 38Q104 19 121 28C143 42 152 14 140 9Q163 11 151 35Q138 53 118 42Q106 36 99 55Q94 64 84 54Q94 54 96 38Z',
           role: 'accent',
         },
-        {
-          d: 'M60 42 q2 7 10 9 M90 29 q7 -2 13 0 M128 43 q5 -1 7 -5',
-          role: 'ambient',
-        },
-        shadow(80, 166, 70),
+        shadow(80, 188, 47),
       ],
     },
   ],
+
   'kuzan': [
     // Bandanna, sunglasses and the dark flag of his new crew.
     {
