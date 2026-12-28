@@ -1948,7 +1948,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '54:344': {
       source: EPISODE_54,
-      note: 'Show: the Vaes Dothrak synopsis (GOT604): the weapons discarded, drawing a blade as sacrilege, the wine merchant, two Dothraki riders (not Moro’s: Iggo served another khal), the knight nearly undone, Daario’s smuggled stiletto, meeting Daenerys and her own plan, the guards of the khals’ temple killed and its door barred, the burning temple, Daenerys untouched, the crowd bowing, Jorah and Daario moving to the front and bowing. No chapter of A Dance with Dragons is listed for it, so 344 orders it, as his show role of 54 is.',
+      note: 'Show: the Vaes Dothrak synopsis (GOT604): the weapons discarded, drawing a blade as sacrilege, the wine merchant, two Dothraki riders (not Moro’s: Iggo served another khal), the knight nearly undone, Daario’s smuggled stiletto, meeting Daenerys and her own plan, the guards of the khals’ temple killed and its door barred (the Game of Thrones Wiki’s Jorah Mormont page), the burning temple, Daenerys untouched, the crowd bowing, Jorah and Daario moving to the front and bowing. No chapter of A Dance with Dragons is listed for it, so 344 orders it, as his show role of 54 is.',
     },
     '55:344': {
       source: EPISODE_55,
@@ -1962,7 +1962,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '54:344': {
       source: EPISODE_54,
-      note: 'Show: the Vaes Dothrak synopsis (GOT604): the discarded weapons, the smuggled stiletto, Daario seeing Jorah’s greyscale before they go in, Daario taking care of one of two Dothraki riders and saving Jorah from the other, the rock to disguise the blade, the escape cancelled and Daenerys’s plan, the temple’s guards killed and its door barred, the bow, the unflappable Daario awestruck. No chapter of A Dance with Dragons is listed for it, so 344 orders it, as his show role of 54 is.',
+      note: 'Show: the Vaes Dothrak synopsis (GOT604): the discarded weapons, the smuggled stiletto, Daario seeing Jorah’s greyscale before they go in (the Game of Thrones Wiki’s Jorah Mormont page), Daario taking care of one of two Dothraki riders and saving Jorah from the other, the rock to disguise the blade, the escape cancelled and Daenerys’s plan, the temple’s guards killed and its door barred (the same page), the bow, the unflappable Daario awestruck. No chapter of A Dance with Dragons is listed for it, so 344 orders it, as his show role of 54 is.',
     },
     '56:343': {
       source: EPISODE_56,
@@ -2012,7 +2012,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '55:299': {
       source: EPISODE_55,
-      note: 'Show: the Meereen synopsis (GOT605): the tenuous peace, convincing the Meereenese that all is done with Daenerys’s blessing, the masters and Tyrion’s and Varys’s foreign status, the invitation to the High Priestess of the Red Temple of Volantis (her name is pending), Daenerys as the Prince That Was Promised, Varys’s scepticism, the second-rate sorcerer and the voice in the flames, the preachers and priests best suited to the task. The episode page lists Tyrion VII (299) for the red priest of Volantis who preaches about Daenerys, which orders it, as the Meereen show cards of 55 are.',
+      note: 'Show: the Meereen synopsis (GOT605): the tenuous peace, convincing the Meereenese that all is done with Daenerys’s blessing, the masters and Tyrion’s and Varys’s foreign status, the invitation to the High Priestess of the Red Temple of Volantis (her name is pending), Daenerys as the Prince That Was Promised, Varys’s scepticism, the second-rate sorcerer and the voice in the flames, Varys shaken, the preachers and priests best suited to the task. The episode page lists Tyrion VII (299) for the red priest of Volantis who preaches about Daenerys, which orders it, as the Meereen show cards of 55 are.',
     },
     '58:342': {
       source: EPISODE_58,
@@ -2234,7 +2234,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '58:342': {
       source: ME6_342,
-      note: 'Books: The Queen’s Hand (site 342), cached synopsis: the rain and the fires of Viserion’s and Rhaegal’s rampage, Quentyn dead after three days in the queen’s bed, Missandei helping to tend him, Barristan reluctantly the Queen’s Hand at the head of the council, the Sons of the Harpy’s nightly murders, the mob demanding Hizdahr’s release, the dragons’ deaths as the only price, “Fire and Blood”, the battle plan, the two Dornishmen sent to the Tattered Prince with Pentos for the hostages. No One (58) lists The Queen’s Hand and orders it, as his book role step of 342 is.',
+      note: 'Books: The Queen’s Hand (site 342), cached synopsis: the rain and the fires of Viserion’s and Rhaegal’s rampage, Quentyn burned by Rhaegal (The Dragontamer, 340) and dead after three days in the queen’s bed, Missandei helping to tend him, Barristan reluctantly the Queen’s Hand at the head of the council, the Sons of the Harpy’s nightly murders, the mob demanding Hizdahr’s release, the dragons’ deaths as the only price, “Fire and Blood”, the battle plan, the two Dornishmen sent to the Tattered Prince with Pentos for the hostages. No One (58) lists The Queen’s Hand and orders it, as his book role step of 342 is.',
     },
   },
   'hizdahr-zo-loraq': {
