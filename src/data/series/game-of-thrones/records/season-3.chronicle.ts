@@ -256,8 +256,8 @@ export const season3Chronicles = {
       [58, 327],
       { it: 'Non ci lascerebbe', en: 'She would not leave us' },
       {
-        it: 'Partita la regina in groppa a [[drogon|Drogon]], Missandei è l’unica dei suoi servitori rimasta negli appartamenti reali, e anche lei è stata sostituita. Trova [[barristan-selmy|ser Barristan]] immerso nei suoi pensieri, e gli dice che la regina non se ne andrebbe senza di loro. Poi gli riferisce un messaggio: [[skahaz-mo-kandaq|Skahaz]] desidera incontrarlo in segreto.',
-        en: 'With the queen gone on [[drogon|Drogon]]’s back, Missandei is the only one of her servants left in the royal apartments, and she too has been replaced. She finds [[barristan-selmy|Ser Barristan]] brooding, and tells him that the queen would not leave without them. Then she gives him a message: [[skahaz-mo-kandaq|Skahaz]] wishes to meet with him in secret.',
+        it: 'Partita la regina in groppa a [[drogon|Drogon]], Missandei è l’unica dei suoi servitori rimasta negli appartamenti reali. Trova [[barristan-selmy|ser Barristan]] immerso nei suoi pensieri, e gli dice che la regina non se ne andrebbe senza di loro. Poi gli riferisce un messaggio: [[skahaz-mo-kandaq|Skahaz]] desidera incontrarlo in segreto.',
+        en: 'With the queen gone on [[drogon|Drogon]]’s back, Missandei is the only one of her servants left in the royal apartments. She finds [[barristan-selmy|Ser Barristan]] brooding, and tells him that the queen would not leave without them. Then she gives him a message: [[skahaz-mo-kandaq|Skahaz]] wishes to meet with him in secret.',
       },
     ),
     inBooks(

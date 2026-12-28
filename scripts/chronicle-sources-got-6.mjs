@@ -2122,7 +2122,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '58:327': {
       source: ME6_327,
-      note: 'Books: The Discarded Knight (site 327), cached synopsis: only Missandei left in the royal apartments though replaced too, Barristan’s reflection, Missandei behind him, Daenerys who would not leave without them, the secret meeting Skahaz wishes. The step rule orders it at 58.',
+      note: 'Books: The Discarded Knight (site 327), cached synopsis: only Missandei left in the royal apartments, Barristan’s reflection, Missandei behind him, Daenerys who would not leave without them, the secret meeting Skahaz wishes. The step rule orders it at 58.',
     },
     '58:chapter': {
       source: ME6_342,
@@ -2260,7 +2260,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '54:322': {
       source: ME6_322,
-      note: 'Books: Daenerys VIII (site 322), cached synopsis: the feast to sign the peace and celebrate the reopening of the pits, the slave market outside the city and his answer, his sister and two cousins among the hostages, Skahaz replaced by Marghaz zo Loraq (unfiled) as commander of the Brazen Beasts (Skahaz is left unnamed: his record opens at episode 58), Hizdahr waiting drunk in her bed. Book of the Stranger (54) lists Daenerys VIII and orders it, as his king and Skahaz’s dismissal steps of 322 are.',
+      note: 'Books: Daenerys VIII (site 322), cached synopsis: the feast to sign the peace and celebrate the coming reopening of the pits, the slave market outside the city and his answer, his sister and two cousins among the hostages, Skahaz replaced by Marghaz zo Loraq (unfiled) as commander of the Brazen Beasts (Skahaz is left unnamed: his record opens at episode 58), Hizdahr waiting drunk in her bed. Book of the Stranger (54) lists Daenerys VIII and orders it, as his king and Skahaz’s dismissal steps of 322 are.',
     },
     '58:324': {
       source: ME6_324,
