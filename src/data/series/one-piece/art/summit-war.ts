@@ -156,59 +156,6 @@ const JINBE_HELM: Stroke[] = [
   { d: `${circle(68, 56, 7)} ${dot(68, 56)}` },
 ]
 
-/** Sabo's top hat with goggles on the brim, worn before the flame and after. */
-const TOP_HAT: Stroke[] = [
-  { d: 'M54 106 V52 h46 v54' },
-  { d: ellipse(77, 106, 38, 10) },
-  { d: 'M54 52 q23 -8 46 0' },
-  { d: circle(64, 94, 11), role: 'accent' },
-  { d: circle(90, 94, 11), role: 'accent' },
-  { d: 'M75 94 h4 M53 92 q-6 2 -8 6 M101 92 q6 2 8 6', role: 'accent' },
-]
-
-/** Sabo's iron pipe, standing beside the hat. */
-const PIPE: Stroke[] = [
-  { d: 'M124 44 V172 M134 44 V172' },
-  { d: 'M124 44 q5 -4 10 0 M124 172 q5 4 10 0' },
-]
-
-/** A shallow sake cup on its foot, seen a little from above. */
-const SAKE_CUP = 'M0 0 q14 12 28 0 M10 7.5 l-2 4 h12 l-2 -4'
-
-/**
- * Sakazuki's Marine cap in three-quarters, set on his folded crimson suit,
- * one sleeve folded across the front, plain first and braided later.
- */
-const CAP_ON_SUIT: Stroke[] = [
-  { d: 'M40 96 C38 64 104 60 108 94' },
-  { d: 'M40 96 C56 106 92 106 108 94' },
-  { d: 'M40 96 C28 100 28 112 44 112 C62 112 76 108 82 104', role: 'soft' },
-  { d: 'M74 66 C74 76 76 88 78 103', role: 'soft' },
-  { d: 'M96 72 l-5 7 M102 80 l-5 7 M106 88 l-5 6', role: 'ambient' },
-  { d: 'M20 128 L34 114 H126 L140 128' },
-  { d: 'M20 128 H140 V172 H20 Z' },
-  {
-    d: 'M64 128 L80 156 L96 128 M64 128 L56 140 L66 142 M96 128 L104 140 L94 142',
-    role: 'soft',
-  },
-  { d: 'M20 156 L70 152 L72 166 L20 170' },
-  {
-    d: `M62 153 L64 167 ${dots([
-      [67, 157],
-      [68, 163],
-      [100, 152],
-      [100, 164],
-    ])}`,
-    role: 'soft',
-  },
-  { d: 'M124 132 l8 -8 M124 146 l12 -12 M124 160 l14 -14', role: 'ambient' },
-  shadow(80, 182, 64),
-]
-
-/** The pink rose in his lapel: the cupped bloom, its petals and a leaf. */
-const SAKAZUKI_ROSE =
-  'M102 140 C100 152 120 152 118 140 M102 140 C100 132 108 128 110 134 C112 128 120 132 118 140 M106 140 C106 136 114 136 114 140 C114 143 108 144 108 141 M104 150 C98 154 94 152 92 148 C96 146 100 146 104 150'
-
 /** Kid's horseshoe magnet, drawn beside his metal arm from 603. */
 const MAGNET: Stroke[] = [
   { d: 'M46 60 V126 a34 34 0 0 0 68 0 V60', role: 'accent' },
@@ -498,40 +445,6 @@ const BONNEY_SLICE_SHADOW: Stroke = shadow(130, 174, 20)
 /** The wider shadow under the child's plate the slice lies on at 1132. */
 const BONNEY_PLATE_SHADOW: Stroke = shadow(130, 178, 24)
 
-/** Ivankov's stage: the spotlight's dashed beam and the boards. */
-const IVANKOV_STAGE: Stroke[] = [
-  { d: 'M66 6 L38 136 M94 6 L122 136', role: 'ambient', dashed: true },
-  { d: 'M2 144 L20 128 H158 M2 144 H156 V162 H2 Z' },
-  { d: 'M30 144 V162 M60 144 V162 M90 144 V162 M120 144 V162', role: 'soft' },
-]
-
-/**
- * His queen's crown with the king's crown standing up out of it: the queen's
- * points are the one accent, the band's far side hatched.
- */
-const IVANKOV_CROWNS: Stroke[] = [
-  {
-    d: 'M46 112 L48 74 L62 96 L70 84 M90 84 L98 96 L112 74 L114 112',
-    role: 'accent',
-  },
-  { d: 'M46 112 C46 120 114 120 114 112 V124 C114 132 46 132 46 124 Z' },
-  { d: 'M46 112 C48 106 112 106 114 112', role: 'soft' },
-  {
-    d: dots([
-      [62, 124],
-      [80, 126],
-      [98, 124],
-    ]),
-    role: 'soft',
-  },
-  { d: 'M104 120 l6 -6 M104 130 l8 -8', role: 'ambient' },
-  {
-    d: 'M66 104 V70 L73 58 L80 70 L87 58 L94 70 V104 M66 70 C66 74 94 74 94 70',
-    role: 'soft',
-  },
-  { d: 'M80 58 v-8 M76 54 h8', role: 'soft' },
-]
-
 /** Doc Q's basket of apples in 3/4, its handle over it, the wicker hatched. */
 const DOC_Q_BASKET: Stroke[] = [
   { d: 'M24 112 C24 50 104 50 104 112 M30 112 C30 58 98 58 98 112' },
@@ -597,48 +510,120 @@ const LAFFITTE_CANE: Stroke[] = [
  */
 export const WORLD_GOVERNMENT_EMBLEM = `${circle(120, 40, 3.5)} ${circle(120, 26, 3.5)} ${circle(120, 54, 3.5)} ${circle(106, 40, 3.5)} ${circle(134, 40, 3.5)} M120 29.5 V36.5 M120 43.5 V50.5 M109.5 40 H116.5 M123.5 40 H130.5`
 
+const LAW: Stroke[] = [
+  { d: 'M38 99L41 117L54 138L65 143M85 144L97 139L113 121L118 105' },
+  {
+    d: 'M32 99L33 113L38 108L39 122L46 127L46 114M117 105L109 115L110 128L117 120L120 123L127 104',
+  },
+  { d: 'M32 100Q14 94 25 111L32 113M124 105Q141 96 131 112L123 115' },
+  {
+    d: 'M25 110Q19 124 29 121M31 111Q27 127 36 122M125 113Q120 127 129 124M131 110Q128 124 136 120',
+  },
+  { d: 'M49 105L62 110M84 111L101 107M71 105L68 122L75 123', role: 'soft' },
+  {
+    d: 'M64 145L65 136L70 138L74 134L78 138L83 136L86 145L81 151L77 149L74 154L69 150L65 151Z',
+  },
+  { d: 'M69 141L70 148M77 141L78 148', role: 'ambient' },
+  {
+    d: 'M54 141L53 157L27 150L10 163L29 168L24 180L48 177L58 187L66 174M99 142L101 158L128 146L149 158L131 166L139 179L112 175L98 187L90 175',
+  },
+  { d: 'M55 158L77 175L101 158', role: 'soft' },
+]
+
+const LAW_SPOTS: Stroke[] = [
+  {
+    d: 'M23 70Q20 61 32 57Q42 55 38 68L31 74ZM48 62Q41 55 50 49L60 48Q71 58 60 65L51 66ZM74 57Q69 44 82 44Q94 41 96 55L91 63L78 64ZM105 66L103 55Q114 48 120 59Q124 68 115 73ZM125 77Q131 62 137 77L134 85L126 84ZM65 39L60 34L66 29L72 33L71 39ZM97 40L103 35L108 41L103 46Z',
+    role: 'accent',
+  },
+]
+
+const AKAINU: Stroke[] = [
+  { d: 'M35 76L36 41Q38 24 56 21Q76 15 106 23Q122 28 122 42L125 76' },
+  { d: 'M35 71Q82 42 125 71L131 82Q120 84 98 73Q80 65 62 73Q36 85 25 81Z' },
+  { d: 'M70 18L72 13H85L88 18M79 19V36' },
+  { d: 'M45 37L43 54M111 37L115 55M40 77Q80 52 119 77', role: 'soft' },
+  { d: 'M37 83L52 76M44 86L67 74M97 75L116 85M107 75L123 82', role: 'ambient' },
+  {
+    d: 'M38 85Q19 72 30 96L40 100L45 119L62 141H96L114 120L120 100Q137 92 126 83L119 86',
+  },
+  {
+    d: 'M75 79L68 102L78 106L89 102L83 79M61 94L50 110L53 122M96 94L108 110L105 124',
+  },
+  {
+    d: 'M40 90L49 101M119 89L112 100M66 125L75 122L90 125M60 133L68 136M97 133L91 136',
+    role: 'soft',
+  },
+  {
+    d: 'M30 100L8 114L4 161L18 144L38 139L51 167L64 155L79 190L94 155L107 166L121 138L143 147L156 162L151 113L129 100',
+  },
+  {
+    d: 'M39 112L19 158L42 155L68 188L38 175L13 184M121 113L134 138M106 173L85 191',
+  },
+  { d: 'M46 133L57 144L56 158M112 132L102 144L102 153', role: 'soft' },
+]
+
+const AKAINU_LAPEL: Stroke[] = [
+  {
+    d: 'M110 148Q114 136 126 142Q140 140 141 153Q150 165 136 173Q127 186 115 176Q98 173 104 158Z',
+  },
+  { d: 'M111 154Q123 144 134 156Q134 167 119 166Q108 156 124 156L127 160' },
+  { d: 'M105 162Q114 175 126 171Q140 168 140 156' },
+]
+
+const SABO_HAT: Stroke[] = [
+  { d: 'M40 82L31 21Q80 6 129 21L120 82M31 21Q80 36 129 21' },
+  { d: 'M39 74Q5 78 14 90Q80 108 146 90Q155 78 121 74' },
+  {
+    d: `${circle(58, 70, 17)} ${circle(102, 70, 17)} M75 68H85M40 64L37 64M120 64L123 64`,
+    role: 'accent',
+  },
+  { d: `${circle(58, 70, 11)} ${circle(102, 70, 11)}`, role: 'soft' },
+  { d: 'M106 34l14 14M98 37l12 12', role: 'ambient' },
+]
+
+const SABO: Stroke[] = [
+  ...SABO_HAT,
+  {
+    d: 'M36 96Q10 116 35 120Q25 146 51 130L44 111M124 96Q150 116 125 120Q135 146 109 130L116 111M51 126Q80 163 109 126',
+  },
+  { d: 'M61 99L55 113L73 100M87 100L105 114L99 100', role: 'soft' },
+]
+
+const SABO_SCAR: Stroke[] = [{ d: 'M90 100L98 108L92 116L101 121L104 132' }]
+
+const IVANKOV: Stroke[] = [
+  {
+    d: 'M44 60C25 45 14 69 22 80C1 79 2 108 15 110Q2 137 28 136Q31 156 53 141M116 60C135 45 146 69 138 80C159 79 158 108 145 110Q158 137 132 136Q129 156 107 141',
+  },
+  {
+    d: 'M46 69L55 132L80 150L105 132L114 69M48 93Q60 84 66 74Q80 90 97 74L111 92',
+  },
+  {
+    d: 'M50 71L39 26L63 47L80 24L97 47L121 26L110 71Q80 60 50 71ZM68 34L61 8L75 18L80 5L86 18L99 8L92 34',
+    role: 'accent',
+  },
+  {
+    d: 'M49 58Q80 49 111 58M24 92Q42 77 36 102M124 102Q118 77 136 92M23 119Q33 129 39 115M137 119Q127 129 121 115',
+    role: 'soft',
+  },
+  { d: 'M50 136L29 155L57 153L80 182L103 153L131 155L110 136' },
+]
+
 /** The drawings of the records filed in the summit war stretch of the route. */
 export const summitWarArt = {
-  // His white fur hat seen from the front and a little above, the fur rim
-  // ragged, the spots along the rim and the bottom of the crown in his colour,
-  // the side turning away hatched; in front of it on the ground, Kikoku in its
-  // black sheath, the red cord loose, the fur guard and the wrapped hilt. He
-  // arrives at Sabaody with both in episode 392.
+  // Sabaody, episode 392. Spotted fur hat, paired earrings and a short goatee.
   'trafalgar-law': [
-    { d: 'M40 120 C38 86 54 64 80 64 C106 64 122 86 120 120' },
+    { d: 'M16 82C3 45 45 16 77 19Q115 18 135 52Q145 69 141 88' },
     {
-      d: 'M36 122 Q80 138 124 122 M36 122 V140 c4 4 8 2 10 6 c4 0 6 4 10 3 c4 2 8 1 12 4 c4 -1 8 1 12 0 c4 1 8 -1 12 -1 c4 -3 8 -2 12 -4 c4 -1 6 -5 10 -5 c2 -4 6 -2 10 -6 V122',
+      d: 'M16 82Q17 76 25 77Q35 68 45 71Q61 63 71 68Q92 63 104 73Q121 71 129 83Q147 83 141 98Q137 105 128 101Q117 108 107 99Q96 100 87 94Q75 97 64 91Q52 96 44 93Q34 101 27 96Q13 102 16 82Z',
     },
+    { d: 'M36 53Q40 39 57 32', role: 'soft' },
+    { d: 'M20 68L25 57M43 49L49 43M121 46L127 55', role: 'ambient' },
+    ...moved(LAW_SPOTS, 'translate(12 4) scale(.85 .86)'),
     {
-      d: 'M36 122 c2 -4 6 -4 8 -1 c2 -3 6 -3 8 0 M108 121 c2 -3 6 -3 8 0 c2 -3 6 -3 8 1',
-      role: 'soft',
+      d: `${circle(27, 87, 3)} ${circle(47, 81, 3)} ${circle(66, 78, 3)} ${circle(87, 82, 3)} ${circle(107, 89, 3)} ${circle(128, 93, 3)}`,
     },
-    {
-      d: `${circle(45, 136, 2.6)} ${circle(60, 142, 2.6)} ${circle(75, 145, 2.6)} ${circle(90, 145, 2.6)} ${circle(105, 142, 2.6)} ${circle(118, 136, 2.6)} ${circle(50, 112, 2)} ${circle(65, 117, 2)} ${circle(80, 119, 2)} ${circle(95, 117, 2)} ${circle(110, 112, 2)}`,
-      role: 'accent',
-    },
-    {
-      d: 'M108 76 l-6 5 M114 88 l-6 5 M118 100 l-6 5 M119 111 l-5 4',
-      role: 'ambient',
-    },
-    { d: 'M6 170 L104 158 M6 177 L104 165 M6 170 V177 M14 169 V176' },
-    {
-      d: 'M20 175 l6 -7 M34 173 l6 -7 M48 172 l6 -7 M62 170 l6 -7 M76 168 l6 -7 M90 166 l6 -7',
-      role: 'ambient',
-    },
-    {
-      d: 'M86 160 L88 167 M94 159 L96 166 M88 167 C84 178 70 182 60 182 M94 166 C92 176 84 184 74 188',
-      role: 'soft',
-    },
-    {
-      d: 'M104 158 C101 152 104 147 108 148 C109 143 115 143 116 147 C121 147 123 153 120 158 C123 163 123 170 119 174 C119 179 113 180 111 176 C106 177 103 171 104 165',
-    },
-    { d: 'M120 157.6 L156 153 V160 L120 164.6' },
-    {
-      d: 'M124 157 l3 7 l3 -7.4 l3 7 l3 -7.4 l3 7 l3 -7.4 l3 7 l3 -7.4 l3 7',
-      role: 'soft',
-    },
-    shadow(80, 190, 70),
+    ...LAW,
   ],
 
   // His long fur coat hung on a peg by its collar, the collar flared and
@@ -1330,12 +1315,8 @@ export const summitWarArt = {
     { d: 'M114 158 l8 -7 M114 148 l8 -7', role: 'ambient' },
     shadow(80, 176, 58),
   ],
-  // His two crowns set down on his stage in the spotlight: the queen's crown,
-  // its points in his colour, the far rim seen and the side going away
-  // hatched, and the king's crown standing up out of it. He takes that stage
-  // wearing them in episode 438. His needle finger comes at 439 and the
-  // Revolutionary pennant at 441 (ch. 541), in `summitWarRedrawn`.
-  'emporio-ivankov': [...IVANKOV_STAGE, ...IVANKOV_CROWNS, shadow(80, 136, 40)],
+  // Newkama Land (438). A double crown over a vast afro and a high collar.
+  'emporio-ivankov': IVANKOV,
 
   // His wine glass, the left half of the rim, bowl, stem and foot in his
   // colour and the right half plain, the way his hair and clothes are split;
@@ -1640,11 +1621,15 @@ export const summitWarArt = {
     shadow(80, 190, 60),
   ],
 
-  // His Marine cap set on his folded crimson suit, the rose in the lapel's
-  // buttonhole in his colour. He sits under the scaffold in that suit from
-  // episode 459. The fleet admiral's braid is added from 570, in
-  // `summitWarRedrawn`.
-  'sakazuki': [...CAP_ON_SUIT, { d: SAKAZUKI_ROSE, role: 'accent' }],
+  // Marineford (459). Low cap, square jaw and a rose on his left lapel.
+  'sakazuki': [
+    ...AKAINU,
+    ...AKAINU_LAPEL,
+    {
+      d: 'M108 153Q111 143 126 146Q141 148 136 164Q128 179 112 166Z',
+      role: 'accent',
+    },
+  ],
 
   // A diamond the size of a shoulder plate. The same diamond with one side
   // broken off is drawn from 478, in `summitWarRedrawn`.
@@ -1813,10 +1798,13 @@ export const summitWarArt = {
     shadow(80, 182, 58),
   ],
 
-  // A top hat with goggles on the brim, and a pipe beside it. The hat floats
-  // by his sunk boat from 503, stands behind three sake cups from 663, and
-  // the pipe burns with Ace's flame from 678, all in `summitWarRedrawn`.
-  'sabo': [...TOP_HAT, ...PIPE, shadow(78, 170, 42)],
+  // The childhood flashback at Grey Terminal. Curled hair and goggles
+  // around a stovepipe hat.
+  'sabo': [
+    ...SABO,
+    { d: 'M32 163L72 153L80 165L88 153L128 163L102 185L80 173L58 185Z' },
+    { d: 'M54 166L71 165M106 166L89 165', role: 'soft' },
+  ],
 
   // A hibiscus in three-quarters, five petals opening round the long stamen
   // in her colour, a leaf on the stem. She wears one in her hair when she
@@ -2755,110 +2743,77 @@ export const summitWarRedrawn: Redrawings = {
   ],
 
   'sabo': [
-    // The same top hat afloat, tipped on its side with the goggles still on
-    // the brim, in front of his boat going down: the broken hull and its
-    // smoke. Jalmack's ship sinks the boat at 503 (ch. 588), and Dogra
-    // brings the news up the mountain.
+    // Hat afloat beside the sinking hull.
     {
       episode: 503,
       chapter: 588,
       value: [
-        ...moved(
-          TOP_HAT,
-          'translate(58 150) scale(0.9) rotate(-28) translate(-77 -106)',
-        ),
-        { d: 'M98 164 L104 146 Q126 138 152 132 L150 156' },
-        { d: 'M118 150 L140 146 M126 158 l20 -4', role: 'soft' },
+        ...moved(SABO_HAT, 'translate(-11 40) rotate(-23 80 80) scale(.9)'),
         {
-          d: 'M128 136 c-8 -8 4 -14 -2 -24 c-6 -10 6 -16 0 -28 c-4 -8 4 -14 0 -22',
-          role: 'ambient',
+          d: 'M94 146L147 120L138 150L100 156ZM118 132L111 102L128 111L116 120',
         },
-        { d: 'M94 168 l10 -2 M12 166 l9 1', role: 'ambient' },
-        ...SEA.slice(1),
+        {
+          d: 'M9 160q12-9 24 0t24 0t24 0t24 0t24 0t24 0M19 178q12-9 24 0t24 0t24 0t24 0t24 0',
+          role: 'soft',
+        },
       ],
     },
-    // The same top hat, up out of the sea and dry, set behind three
-    // shallow sake cups: the three cups at Ace's grave, shown in the
-    // flashback on ch. 731 p19. The masked man at the Colosseum turns out
-    // to be Sabo, alive, at 663 (ch. 731).
+    // The scar and three sake cups.
     {
       episode: 663,
       chapter: 731,
       value: [
-        ...moved(TOP_HAT, 'translate(0 22)'),
-        ...[30, 66, 102].flatMap((x): Stroke[] => {
-          return [
-            { d: ellipse(x + 14, 154, 14, 4) },
-            { d: SAKE_CUP, transform: `translate(${String(x)} 154)` },
-          ]
-        }),
-        shadow(80, 176, 56),
+        ...SABO,
+        ...SABO_SCAR,
+        {
+          d: 'M12 161H52Q32 191 12 161ZM60 161H100Q80 191 60 161ZM108 161H148Q128 191 108 161ZM23 180H41M71 180H89M119 180H137',
+        },
       ],
     },
-    // Lucy's gold helmet and red cape, the ones Luffy hands on to him, in
-    // place of the top hat, his pipe stood beside them. Sabo fights the
-    // Colosseum final as Lucy from 667 (ch. 735), and the helmet comes off
-    // when he eats the fruit at 678.
+    // Lucy’s helmet and cape over the curls.
     {
       episode: 667,
       chapter: 735,
-      value: [...moved(LUCY_HELMET, 'translate(-14 0)'), ...PIPE],
+      value: [
+        ...LUCY_HELMET,
+        {
+          d: 'M54 119Q38 135 56 133M106 119Q122 135 104 133M66 130Q80 149 98 130',
+        },
+        { d: 'M70 120L77 128L82 121', role: 'soft' },
+      ],
     },
-    // The same top hat and slanted pipe, Ace's flame running up its top
-    // third. Sabo eats the Flame-Flame Fruit at 678 (ch. 744).
+    // Flame runs up the pipe.
     {
       episode: 678,
       chapter: 744,
       value: [
-        ...TOP_HAT,
-        ...moved(PIPE, 'translate(-14 0) rotate(22 129 108)'),
-        // Ace's flame, copied from his first drawing in `alabasta.ts`, and
-        // lit three times along the pipe, smaller each time down.
-        ...[
-          'translate(57 -12)',
-          'translate(129 77) scale(0.7) translate(-80 -70)',
-          'translate(122 94) scale(0.5) translate(-80 -70)',
-        ].flatMap((transform): Stroke[] => {
-          return [
-            {
-              d: 'M80 70 C64 54 76 40 78 22 C82 36 96 40 96 56 C96 66 88 72 80 70z',
-              role: 'accent',
-              transform,
-            },
-            {
-              d: 'M82 60 c-6 -8 0 -14 2 -22 c2 8 8 10 6 18',
-              role: 'accent',
-              transform,
-            },
-          ]
-        }),
-        shadow(78, 170, 42),
+        ...SABO,
+        ...SABO_SCAR,
+        { d: 'M18 176L125 153L128 163L21 186ZM18 176L17 168L32 165L33 173' },
+        {
+          d: 'M114 154Q95 144 106 134Q109 145 123 139Q143 137 141 111Q161 146 127 158Z',
+        },
       ],
     },
   ],
 
-  // The same cap on the same suit, its band now the fleet admiral's braid in
-  // his colour: a twisted cord along the front and a short looped cord hung
-  // from its side, the rank Sengoku wore handed down. The rose stays, plain.
-  // Jinbe tells the crew he won the seat at 570 (ch. 650).
   'sakazuki': [
+    // Fleet admiral braid above the visor.
     {
       episode: 570,
       chapter: 650,
       value: [
-        ...CAP_ON_SUIT,
-        { d: SAKAZUKI_ROSE, role: 'soft' },
+        ...AKAINU,
+        ...AKAINU_LAPEL,
         {
-          d: 'M43.2 89.8 c2.4 1.2 -0.3 6.6 2.1 7.8 M47.1 91.9 c2.8 1 0.8 6.7 3.7 7.6 M52.1 93.6 c3.1 0.7 1.8 6.6 4.9 7.3 M57.7 95 c3.4 0.5 2.5 6.4 5.9 6.9 M63.9 95.9 c3.5 0.2 3.2 6.2 6.6 6.4 M70.3 96.3 c3.5 -0.1 3.7 5.9 7.2 5.9 M76.9 96.1 c3.5 -0.3 4.1 5.6 7.6 5.3 M83.3 95.5 c3.4 -0.6 4.5 5.3 7.8 4.7 M89.3 94.5 c3.1 -0.9 4.8 4.9 7.9 4 M94.8 92.9 c2.8 -1.2 5.2 4.3 8 3.1 M99.5 91 c2.4 -1.5 5.6 3.6 8 2.1',
+          d: 'M36 54Q79 31 123 54M46 50L53 60M60 45L67 57M75 43L82 56M90 44L97 57M105 48L112 61M122 53Q145 80 128 79',
           role: 'accent',
         },
-        {
-          d: 'M108 94 C116 96 118 104 113 108 C109 110 106 106 109 103 M113 108 v4 M111 108 l-2 4 M115 107 l2 4',
-          role: 'accent',
-        },
+        { d: 'M63 135L68 143L75 140L82 145L89 140L96 142L99 134' },
       ],
     },
   ],
+
   // The same diamond with his right side, on the viewer's left, broken off
   // along a jagged edge in his colour, and the piece lying on the ground beside
   // it: Aokiji freezes him whole, he falls, and his right arm breaks off at
@@ -2902,28 +2857,19 @@ export const summitWarRedrawn: Redrawings = {
     { episode: 1109, chapter: 1076, value: KID_ARM },
   ],
 
-  // The same white hat after the timeskip: the fur rim gone and a thick bill
-  // in its place, the dome rounder, the spots along its bottom and across the
-  // bill; Kikoku unchanged in front. Back from the timeskip at 584 (ch. 659).
   'trafalgar-law': [
+    // A curved bill replaces the fur rim.
     {
       episode: 584,
       chapter: 659,
       value: [
-        { d: 'M40 120 C36 80 56 58 80 58 C104 58 124 80 120 120' },
+        { d: 'M18 82C11 37 50 12 85 17C131 20 153 64 136 95L113 96' },
         {
-          d: 'M40 120 Q80 132 120 120 C122 130 112 142 80 146 C48 142 38 130 40 120 Z',
+          d: 'M19 82Q62 55 116 86L123 103Q110 111 92 101Q62 88 28 100Q3 110 9 95Z',
         },
-        { d: 'M46 128 Q80 138 114 128', role: 'soft' },
-        {
-          d: `${circle(48, 106, 2.3)} ${circle(63, 112, 2.3)} ${circle(80, 114, 2.3)} ${circle(97, 112, 2.3)} ${circle(112, 106, 2.3)} ${circle(56, 134, 2.6)} ${circle(72, 138, 2.6)} ${circle(88, 138, 2.6)} ${circle(104, 134, 2.6)}`,
-          role: 'accent',
-        },
-        {
-          d: 'M106 72 l-6 5 M113 84 l-6 5 M117 96 l-6 5 M119 107 l-5 4',
-          role: 'ambient',
-        },
-        ...summitWarArt['trafalgar-law'].slice(5),
+        { d: 'M14 99Q56 74 111 100M28 53Q36 34 56 29', role: 'soft' },
+        ...LAW_SPOTS,
+        ...LAW,
       ],
     },
   ],
@@ -3256,44 +3202,23 @@ export const summitWarRedrawn: Redrawings = {
   ],
 
   'emporio-ivankov': [
-    // The crowns plain, and beside them a gloved fist from the right whose
-    // finger has become a syringe needle, in his colour: he injects Bellett
-    // with hormones and turns him into a woman at 439 (ch. 537 p. 16-17).
+    // The syringe finger.
     {
       episode: 439,
       chapter: 537,
       value: [
-        ...IVANKOV_STAGE,
-        ...softened(IVANKOV_CROWNS),
+        ...IVANKOV,
         {
-          d: 'M164 112 H156 C154 116 150 118 144 118 H136 C130 118 128 114 128 108 V98 C128 93 131 90 136 90 H150 C155 90 158 94 158 100 H164',
+          d: 'M10 192L16 164L26 161L39 174L30 192ZM25 162L30 157L42 169L39 174M36 162L58 140',
         },
-        {
-          d: 'M128 100 H148 M128 109 H148 M148 92 C152 96 152 106 148 110',
-          role: 'soft',
-        },
-        {
-          d: 'M131 90 V62 h8 V90 M135 62 V38 M131 82 h4 M131 74 h4 M131 66 h4',
-          role: 'accent',
-        },
-        shadow(80, 136, 40),
+        { d: 'M13 180L24 184M16 172L26 176', role: 'soft' },
       ],
     },
-    // The crowns plain on the stage, and the Revolutionaries' plain
-    // triangular pennant on a pole beside them, in his colour, with no
-    // letters: he tells Luffy he is one of the army's leaders at 441
-    // (ch. 539 p. 13). The needle hand is left out so the stage stays
-    // readable at tile size.
+    // The Revolutionary pennant.
     {
       episode: 441,
       chapter: 539,
-      value: [
-        ...IVANKOV_STAGE,
-        ...softened(IVANKOV_CROWNS),
-        { d: 'M22 128 V26' },
-        { d: 'M22 28 L54 38 L22 48', role: 'accent' },
-        shadow(80, 136, 40),
-      ],
+      value: [...IVANKOV, { d: 'M116 192V162L154 170L116 183Z' }],
     },
   ],
 
