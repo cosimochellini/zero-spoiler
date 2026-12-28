@@ -89,8 +89,8 @@ there is no Italian Hunter x Hunter wiki (owner, 2026-10-24).
 Its two media are the HBO show and the five books, and a reader counts in
 one of them (owner, #844). Its copy is `src/i18n/dictionaries/game-of-thrones/`
 and its records `src/data/series/game-of-thrones/records/season-N.ts`;
-`npx vitest run src/i18n/translate.test.ts` checks the dictionaries, and
-`npm run check` everything.
+`npx vitest run src/i18n/translate.test.ts` checks the dictionaries, and CI
+everything.
 
 - **Names.** "Game of Thrones" in English, "Il Trono di Spade" in Italian.
   Italian names follow the Italian TV dub, as Italian Wikipedia gives them.
