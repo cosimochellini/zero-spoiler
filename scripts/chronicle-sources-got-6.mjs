@@ -109,6 +109,9 @@ const WALDA_IAF =
 const WYLLA_AWOIAF = `${AWOIAF}Wylla_Manderly`
 const SHOW_HARALD = `${SHOW}Harald_Karstark`
 const SHOW_YOHN = `${SHOW}Yohn_Royce`
+// The Riverlands and the Iron Islands in the sixth stage (#1979): Jaime I of
+// A Dance with Dragons, by site chapter (Cersei I is KL6_326 above).
+const RIVER6_320 = `${ADWD_AWOIAF}48`
 
 // Braavos (#1976): Arya's two chapters of A Dance with Dragons, by site
 // chapter, and the character pages read.
@@ -185,9 +188,31 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
       source: EPISODE_54,
       note: 'Show: the King’s Landing synopsis (GOT604): Cersei’s news of Margaery’s planned walk, Jaime’s plan (Tommen forbade the Lannister army only, so Kevan’s men may stand down while the Tyrell army surrounds the sept and frightens the sparrows into releasing Margaery and Loras without bloodshed, Tommen pleased by the outcome), Kevan won over by the reminder of Lancel. No book chapter adapts the scene, so 344 orders it.',
     },
-    '56:326': {
+    // Split from the books’ story at the same pair (#1979).
+    '56:episode': {
       source: EPISODE_56,
       note: 'Show: the King’s Landing synopsis (GOT606): Mace’s army and pompous speech, the march with Jaime and Olenna in her litter, Jaime’s demand, the High Sparrow’s answer that Margaery has atoned by bringing another into the Faith, Tommen’s appearance and speech, Jaime stripped of the Kingsguard in the throne room and ordered to help Walder Frey at Riverrun. Cersei I (326), which the episode page lists for the Tyrell army, orders it; Jaime’s show role step is pinned at 56.',
+    },
+    // The Riverlands and the Iron Islands (#1979).
+    '57:episode': {
+      source: EPISODE_57,
+      note: 'Show: the Riverlands synopsis (GOT607) and the Game of Thrones Wiki’s Jaime Lannister page: the army led to Riverrun with Bronn, the noose and the bluff called, threats not carried out making the Freys look weak, the Frey who keeps talking back struck (Walder Rivers, named only at 60), the command taken, Edmure washed and fed, the parley, no mercy for the Tullys and the men spared if he yields, two years of food and thousands of Lannister dead. The episode page lists Jaime V of A Feast for Crows (259) for Jaime’s arrival at the noose and Jaime VI (264) for the parley; Jaime V (259) orders it, with the show roles and cards of 57 / 259 (#1990, #2436).',
+    },
+    '58:episode': {
+      source: EPISODE_58,
+      note: 'Show: the Riverlands synopsis (GOT608) and the Jaime Lannister page: Brienne with Sansa’s letter, the safe passage if the castle yields by nightfall, Oathkeeper hers to keep, Brienne failing, the comfortable exile offered to Edmure with wife and son, every Tully for Cersei, the catapult, the gates opened, the Blackfish’s death reported on the walls, Brienne and Podrick rowing away, the wave. The episode page lists Jaime VI (264) for the terms put to Edmure, Jaime VII (270) for the surrender and Jaime I of A Dance with Dragons (320) for Brienne and Jaime together. Jaime’s show role of 58 / 270 orders it.',
+    },
+    '60:344': {
+      source: EPISODE_60,
+      note: 'Show: the Twins and King’s Landing synopses (GOT610) and the Jaime Lannister page: Walder’s feast for Riverrun, Bronn’s complaint about the serving girls and the two girls called over, the two kingslayers, the Lannisters feared and not the Freys, why the Lannisters need them, Jaime leaving, the Great Sept in ruins on the return, Cersei crowned Queen of the Seven Kingdoms. The page lists the Epilogue (344), which orders it, with Jaime’s show role of 60 / 344.',
+    },
+    '58:320': {
+      source: RIVER6_320,
+      note: 'Books: Jaime I (site 320), cached synopsis: Raventree Hall besieged by Jonos Bracken for six months to starve it out, Jonos and the quarter of the Blackwood lands Tywin promised, his head reward enough after siding with the Starks, the black, leafless weirwood, Tytos Blackwood’s terms (confession, fealty, pardon, a sum and lands), his only daughter refused, the bookish son sent instead (Hoster, pending, so unnamed), a daughter of Jonos’s for the queen, Pennytree, Brienne bandaged with Oathkeeper, Sansa found, come alone or the Hound kills the girl. Jonos and Tytos have no record and are named without a link. No One (58) is the first season-6 episode to list Jaime I, and every record the story links is open there, so it orders it, as Jaime’s books role of 58 / 320 does.',
+    },
+    '56:chapter': {
+      source: KL6_326,
+      note: 'Books: Cersei I (site 326), cached synopsis: Cersei a prisoner wondering when Jaime will come and refusing to believe he has abandoned her, Kevan’s visit, Jaime missing after Raventree Hall, gone with a woman they take to be Brienne. It tells Jaime’s books status and role of 56 / 326 (missing). Blood of My Blood (56) is the first season-6 episode to list Cersei I, and every record the story links is open there, so it orders it.',
     },
   },
   'tommen-baratheon': {
@@ -1266,9 +1291,19 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
       source: NORTH6_323,
       note: 'Books: Theon I (site 323), cached synopsis: Theon calling the escape madness and begging not to be taken alive, Hosteen announcing Little Walder’s death, the fight with the Manderly men, Abel playing for Roose, the bride fetched and disguised, Holly and Frenya killing the guards, Jeyne’s scream, Holly shot, the leap. The Red Woman (51) is the first season-6 episode to list Theon I, and every record the story links is open there, so it orders it.',
     },
-    '54:334': {
+    // Split from the show’s story at the same pair (#1979).
+    '54:chapter': {
       source: NORTH6_334,
       note: 'Books: The Sacrifice (site 334), cached synopsis: the riders at the crofters’ village, Tycho Nestoris of the Iron Bank, two men of the Night’s Watch and seven ransomed ironmen, the road by Winterfell, Theon and Jeyne brought along, her frostbitten nose, Theon looking decades older, Asha failing to recognise him until he names himself. Book of the Stranger (54) is the first season-6 episode to list The Sacrifice, and every record the story links is open there, so it orders it.',
+    },
+    // The Riverlands and the Iron Islands (#1979).
+    '54:episode': {
+      source: EPISODE_54,
+      note: 'Show: the Pyke synopsis (GOT604) and the Game of Thrones Wiki’s Theon Greyjoy page: home at Pyke, Balon’s death learned on arrival, Yara’s harsh welcome over the Dreadfort, Ramsay breaking him and the piece in the box, the weeping apologies, the accusation that he wants the crown, not knowing Balon was dead until he arrived, Yara deserving to rule and his help. The episode page lists The Sacrifice (334) for Theon back with his sister, which orders it, as Theon’s show role of 54 / 334 does.',
+    },
+    '55:298': {
+      source: EPISODE_55,
+      note: 'Show: the Iron Islands synopsis (GOT605) and the Theon Greyjoy page: the objection to a woman and to Theon’s return, Theon visibly nervous, warrior, reaver and ironborn, their queen, the cheers, Euron’s claim and his mockery of Theon’s defeats and maiming, the accusation and the admission, Euron away at sea while Yara led ships and men, Euron’s plan to marry Daenerys, the flight on the best ships while Euron is taken into the sea. The episode page lists The Drowned Man (245) for the kingsmoot, The Reaver (255) for Euron’s plan to marry Daenerys and The Wayward Bride (298) for Asha’s flight; the latest, The Wayward Bride (298), orders every kingsmoot story, as Theon’s and Yara’s show roles of 55 / 298 do.',
     },
   },
   'ramsay-snow': {
@@ -1496,9 +1531,23 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
       source: NORTH6_314,
       note: 'Books: The King’s Prize (site 314), cached synopsis: the knee bent at Deepwood Motte, the ironborn spared and imprisoned there, the chains at the back of the baggage train, the march on Winterfell, Robert’s name angering Stannis, the snowstorms, thirty days and Winterfell not reached, the crofters’ village, the starvation, Stannis gaunt. Asha’s books capture and role sit at this pin. The Broken Man (57) is the first season-6 episode to list The King’s Prize, and every record the story links is open there, so it orders it.',
     },
-    '54:334': {
+    // Split from the show’s story at the same pair (#1979).
+    '54:chapter': {
       source: NORTH6_334,
       note: 'Books: The Sacrifice (site 334), cached synopsis: the camp between the lakes, the nineteen days of snow, the four Peasebury men eating a dead man, the queen’s men’s sacrifice authorised by Stannis, Arnolf’s men in the camp, the riders from Winterfell, the aged man Asha fails to recognise until Theon reveals himself. Book of the Stranger (54) is the first season-6 episode to list The Sacrifice, and every record the story links is open there, so it orders it.',
+    },
+    // The Riverlands and the Iron Islands (#1979).
+    '52:227': {
+      source: EPISODE_52,
+      note: 'Show: the Iron Islands synopsis (GOT602) and the Game of Thrones Wiki’s Yara Greyjoy page: the letter on Deepwood Motte retaken and its ironborn killed, the two older brothers lost in the earlier rebellion, the men wasted on Theon, the threat of another heir, Balon thrown from the bridge, the funeral, the vow on her father’s throne to feed the killer to the sharks alive, the priest (Aeron, named only at 55) telling her the throne is not hers yet and the kingsmoot chooses, Balon’s wish that she rule, the law that is not his to make. The episode page lists The Prophet (227) for the kingsmoot the priest announces, The Drowned Man (245) for Yara’s case against the war and The Wayward Bride (298) for Deepwood Motte retaken; The Prophet (227) orders it, with Yara’s show role of 52 / 227 and the group’s show cards of 52 (#2436).',
+    },
+    '54:episode': {
+      source: EPISODE_54,
+      note: 'Show: the Pyke synopsis (GOT604) and the Yara Greyjoy page: Theon home and learning of Balon’s death, Yara angry that he would not leave the Dreadfort with her and the men lost, Ramsay breaking him and the piece sent in a box, the tearful apologies she will not hear, the suspicion that he wants the crown, his support for her claim. The episode page lists The Sacrifice (334) for Theon back with his sister, which orders it, as Theon’s show role of 54 / 334 does.',
+    },
+    '55:298': {
+      source: EPISODE_55,
+      note: 'Show: the Iron Islands synopsis (GOT605) and the Yara Greyjoy page: Yara first to claim, the lesson for the mainland, the man objecting to a woman and to Theon’s return, Theon’s speech, the cheers, Euron’s arrival and claim, the accusation and his admission, Theon on Euron’s absence, Yara’s great fleet, Euron’s fleet to marry Daenerys, his election, the flight with much of the Iron Fleet. The kingsmoot names no place in the show, so the story names none. The episode page lists The Drowned Man (245) for the kingsmoot, The Reaver (255) for Euron’s plan to marry Daenerys and The Wayward Bride (298) for Asha’s flight; the latest, The Wayward Bride (298), orders every kingsmoot story, as Theon’s and Yara’s show roles of 55 / 298 do.',
     },
   },
   'stannis-baratheon': {
@@ -1578,6 +1627,15 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
       source: EPISODE_55,
       note: 'Show: the Wall synopsis (GOT605): Mole’s Town with Sansa and the threat, the war council and who attends, Brynden at Riverrun, Brienne and Podrick sent for his help. The episode page lists Jon VII (307) for the council, which orders it. Brienne’s show role “sent to Riverrun” moves to the same pair, 55 / 307.',
     },
+    // The Riverlands and the Iron Islands (#1979).
+    '58:344': {
+      source: EPISODE_58,
+      note: 'Show: the Riverlands synopsis (GOT608) and the Game of Thrones Wiki’s Brienne of Tarth page: Sansa’s letter for Brynden, Riverrun besieged, the Lannister riders, Jaime in the tent, safe passage if the castle yields by nightfall, Oathkeeper offered back and hers to keep, her oath to fight him if she fails, Brynden’s refusal, word sent to Sansa through Podrick, Edmure yielding, the boat, her plea that Brynden come with them, his staying behind, the waves. The episode page lists Jaime VI (264) for the terms put to Edmure, Jaime VII (270) for the surrender and Jaime I of A Dance with Dragons (320) for Brienne and Jaime together. Brienne’s show role of 58 / 344 (leaving Riverrun without the Tullys) orders it.',
+    },
+    '58:320': {
+      source: RIVER6_320,
+      note: 'Books: Jaime I (site 320), cached synopsis: Jaime riding from Raventree Hall with the Blackwood hostage (Hoster, pending, so unnamed) to Pennytree and its ancient oak with pennies nailed to it, Brienne finding them, her face bandaged, with Oathkeeper, Sansa found, Jaime to come alone or the Hound will kill the girl. How Brienne left the outlaws of 268 is not told, and the story says nothing of it. No One (58) is the first season-6 episode to list Jaime I, so it orders it, as Brienne’s books role and status of 58 / 320 do.',
+    },
   },
   'podrick-payne': {
     '51:323': {
@@ -1587,6 +1645,11 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     '55:307': {
       source: EPISODE_55,
       note: 'Show: the Wall synopsis (GOT605): the war council and who attends, the Karstarks and Umbers for Ramsay, the minor houses, Brynden at Riverrun, Brienne and Podrick tasked. The episode page lists Jon VII (307) for the council, which orders it.',
+    },
+    // The Riverlands and the Iron Islands (#1979).
+    '58:344': {
+      source: EPISODE_58,
+      note: 'Show: the Riverlands synopsis (GOT608) and the Game of Thrones Wiki’s Podrick Payne page: with Brienne and Sansa’s letter, the headlock from behind, Bronn surprised he is alive and still a squire, the teasing, Podrick saying that Brienne has been teaching him to fight, the test, the slap and the correction, the dirty-fighting lesson, into the castle with Brienne, word to Sansa, the boat. The episode page lists Jaime VI (264) for the terms put to Edmure, Jaime VII (270) for the surrender and Jaime I of A Dance with Dragons (320) for Brienne and Jaime together. Brienne’s show role of 58 / 344 orders it, as for her own story.',
     },
   },
   'wolkan': {
@@ -1687,6 +1750,106 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     '60:344': {
       source: EPISODE_60,
       note: 'Show: the Winterfell synopsis (GOT610) and the Game of Thrones Wiki’s Lyanna Mormont page: the bickering, Lyanna calling out the Manderlys, the Glovers and the Cerwyns, no king but the King in the North whose name is Stark, Ned’s blood, the first to proclaim Jon, her cheer. Her record opens at 344, so 344 orders it.',
+    },
+  },
+  'balon-greyjoy': {
+    '52:227': {
+      source: EPISODE_52,
+      note: 'Show: the Iron Islands synopsis (GOT602) and the Game of Thrones Wiki’s Euron Greyjoy page: the stormy night, the letter on Deepwood Motte as the last stronghold, Yara’s case that the ironborn cannot hold castles so far from the sea against the mainland, Balon blaming her for the men lost to free Theon and threatening another heir, the rope bridge between two towers, the younger brother Balon thought dead (named only at 55, so unnamed here), Balon old and ruling too long, Balon’s knife and the fall. The episode page lists The Prophet (227) for the kingsmoot the priest announces, The Drowned Man (245) for Yara’s case against the war and The Wayward Bride (298) for Deepwood Motte retaken; The Prophet (227) orders it, with Yara’s show role of 52 / 227 and the group’s show cards of 52 (#2436).',
+    },
+  },
+  'euron-greyjoy': {
+    '55:298': {
+      source: EPISODE_55,
+      note: 'Show, his first show story at his show gate: the Iron Islands synopsis (GOT605) and the Game of Thrones Wiki’s Euron Greyjoy page: the rope bridge of 52 (told here, where his name is first said), the arrival as Yara is about to be chosen, the mockery of Theon’s defeats and castration, the murder admitted before the captains, Balon’s unwinnable wars, the regret at not killing him sooner, Slaver’s Bay, Daenerys, her army and dragons, his election, Aeron drowning him and crowning him once revived, the flight discovered, the thousand ships. The crown is the driftwood one of the page. The episode page lists The Drowned Man (245) for the kingsmoot, The Reaver (255) for Euron’s plan to marry Daenerys and The Wayward Bride (298) for Asha’s flight; the latest, The Wayward Bride (298), orders every kingsmoot story, as Theon’s and Yara’s show roles of 55 / 298 do. His show cards of 55 are ordered at 245 (#2436); a show story’s chapter only orders it.',
+    },
+  },
+  'aeron-greyjoy': {
+    '55:298': {
+      source: EPISODE_55,
+      note: 'Show, his first show story at his show gate: the Iron Islands synopsis (GOT605) and the Game of Thrones Wiki’s Aeron Greyjoy page: the funeral of 52 and his answer to Yara (told here, where his name is first said), the kingsmoot he hosts without a claim, Euron chosen, the drowning with a prayer, the revival, the driftwood crown, Aeron the first to point out that Yara and Theon have fled in the islands’ best ships. The episode page lists The Drowned Man (245) for the kingsmoot, The Reaver (255) for Euron’s plan to marry Daenerys and The Wayward Bride (298) for Asha’s flight; the latest, The Wayward Bride (298), orders every kingsmoot story, as Theon’s and Yara’s show roles of 55 / 298 do. His show cards of 55 are ordered at 245 (#2436); a show story’s chapter only orders it.',
+    },
+  },
+  'walder-frey': {
+    '56:344': {
+      source: EPISODE_56,
+      note: 'Show: the Twins synopsis (GOT606) and the Game of Thrones Wiki’s Walder Frey page: Riverrun retaken by Brynden, the Mallisters and the Blackwoods risen, the Brotherhood rallying the smallfolk and raiding supply lines and camps, the sons blamed for the Blackfish’s escape from the Red Wedding, the refusal to be humiliated, Edmure the trump card, brought into the hall, cheer up, going home. Lothar and Walder Rivers open at 60, so they are “two of his sons” here. The episode page lists only Tyrion VIII and Jaime III of earlier books for the Freys marching on Riverrun and Jaime sent there, not for the hall of the Twins, so 344 orders it, as the show cards of 56 / 344 do.',
+    },
+    '60:344': {
+      source: EPISODE_60,
+      note: 'Show: the Twins synopsis (GOT610) and the Walder Frey page: the feast for Riverrun, the gloating, the two kingslayers, Jaime insulted, the Lannisters feared and the Freys not, why the Lannisters need the Freys, Walder speechless, the unknown serving girl, the sons late, the pie, the face removed, Arya, the throat cut. The page lists the Epilogue (344) for the Freys killed by a vengeful Stark, which orders it, with Walder’s show status of 60 / 344.',
+    },
+  },
+  'edmure-tully': {
+    '56:344': {
+      source: EPISODE_56,
+      note: 'Show: the Twins synopsis (GOT606) and the Game of Thrones Wiki’s Edmure Tully page: a prisoner since the Red Wedding, the dishevelled Edmure brought up from the dungeons in chains into the hall, to be used against the Blackfish, handed to the sons (unnamed until 60), the jibe that he is going home. The episode page lists only Tyrion VIII and Jaime III of earlier books for the Freys marching on Riverrun and Jaime sent there, not for the hall of the Twins, so 344 orders it, as the show cards of 56 / 344 do.',
+    },
+    '57:259': {
+      source: EPISODE_57,
+      note: 'Show: the Riverlands synopsis (GOT607) and the Edmure Tully page: the scaffold and the noose, the Blackfish silent, the knife at his throat, Brynden daring them as Edmure is too valuable, Jaime’s arrival with a Lannister host, the rebuke for threats not carried out, Jaime in command, Edmure to be bathed and fed. The episode page lists Jaime V of A Feast for Crows (259) for Jaime’s arrival at the noose and Jaime VI (264) for the parley; Jaime V (259) orders it, with the show roles and cards of 57 / 259 (#1990, #2436).',
+    },
+    '58:episode': {
+      source: EPISODE_58,
+      note: 'Show: the Riverlands synopsis (GOT608) and the Edmure Tully page: Jaime and his captive, the son Roslin has borne, the comfortable captivity at Casterly Rock, the boy trained and given a keep, years in a Frey cell and the son never seen, Edmure’s scorn and how Jaime lives with himself, every Tully for Cersei, the catapult, Edmure at the gates as their lord against Brynden’s orders, the surrender, the gates lowered and the uncle to be seized. The episode page lists Jaime VI (264) for the terms put to Edmure, Jaime VII (270) for the surrender and Jaime I of A Dance with Dragons (320) for Brienne and Jaime together. Edmure’s show role of 58 / 270 (has yielded Riverrun) orders it.',
+    },
+  },
+  'brynden-tully': {
+    '57:episode': {
+      source: EPISODE_57,
+      note: 'Show: the Riverlands synopsis (GOT607) and the Game of Thrones Wiki’s Brynden Tully and Jaime Lannister pages: Edmure with a noose before the walls, the bluff called, Jaime’s arrival and command, the parley, the vow to Catelyn and her two daughters, the home he will die in, two years of food, thousands of Lannister dead, whether Jaime has two years. The episode page lists Jaime V of A Feast for Crows (259) for Jaime’s arrival at the noose and Jaime VI (264) for the parley; Jaime V (259) orders it, with the show roles and cards of 57 / 259 (#1990, #2436).',
+    },
+    '58:episode': {
+      source: EPISODE_58,
+      note: 'Show: the Riverlands synopsis (GOT608) and the Brynden Tully page: Brienne and Podrick with Sansa’s letter, his sympathy and refusal, Edmure sent by Jaime at the gates demanding entry as Lord of Riverrun, Brynden’s order to keep him out, the men obeying Edmure, the surrender and the order to put him in chains, the boat at one of the castle’s exits, Brienne to serve Sansa better than he has, his stand, his death reported. The episode page lists Jaime VI (264) for the terms put to Edmure, Jaime VII (270) for the surrender and Jaime I of A Dance with Dragons (320) for Brienne and Jaime together. Brynden’s show role and status of 58 / 264 order it.',
+    },
+  },
+  'bronn': {
+    '57:259': {
+      source: EPISODE_57,
+      note: 'Show: the Riverlands synopsis (GOT607) and the Game of Thrones Wiki’s Bronn page: riding with Jaime and the Lannister army to Riverrun, disgust at the Freys’ failure to carry out their threat on Edmure, Jaime taking command, the suggestion that Bronn teach the Freys, the castle, lands and wife promised for Dorne and not yet given, Jaime starting to promise all three if he helps, the trenches and trebuchets on Jaime’s authority, his doubt about the parley, Brynden’s refusal. The episode page lists Jaime V of A Feast for Crows (259) for Jaime’s arrival at the noose and Jaime VI (264) for the parley; Jaime V (259) orders it, with the show roles and cards of 57 / 259 (#1990, #2436).',
+    },
+    '58:270': {
+      source: EPISODE_58,
+      note: 'Show: the Riverlands synopsis (GOT608) and the Bronn page: Brienne with Jaime in the tent, the playful choke-hold on Podrick, glad he is alive, the teasing about the squire and the tent, Brienne teaching him, the stance tested, the slap and the correction, the dirty fighting he will need, the siege ended by Edmure. The episode page lists Jaime VI (264) for the terms put to Edmure, Jaime VII (270) for the surrender and Jaime I of A Dance with Dragons (320) for Brienne and Jaime together. Bronn’s show card of 58 / 270 orders it.',
+    },
+    '60:344': {
+      source: EPISODE_60,
+      note: 'Show: the Twins and King’s Landing synopses (GOT610) and the Bronn page: beside Jaime at Walder’s feast, the serving girls’ looks, not his type, not blonde enough and the hint about Cersei, the two girls and the hero of the Blackwater, not in the mood, leaving with them, the ride back to King’s Landing and the Great Sept in smoking ruins. The page lists the Epilogue (344), which orders it.',
+    },
+  },
+  'sandor-clegane': {
+    '57:344': {
+      source: EPISODE_57,
+      note: 'Show: the Riverlands synopsis (GOT607) and the Game of Thrones Wiki’s Sandor Clegane page: alive, found a few days after the fight with Brienne by a septon and former soldier who took him for a corpse and nursed him, the villagers building a sept, justice and punishment, three Brotherhood riders leaving with nothing, the warning, violence not cured by violence, the wood chopped, the villagers massacred, the septon hanged from a beam, the axe. The septon (Ray) is named only in the synopsis, the cast list and quote labels, so he stays pending and unnamed. No chapter the page lists adapts the Hound’s scenes, so 344 orders it, with Sandor’s show steps.',
+    },
+    '58:344': {
+      source: EPISODE_58,
+      note: 'Show: the Riverlands synopsis (GOT608) and the Sandor Clegane page: the four men at the campfire (the episode page calls them raiders; the Sandor page says two of them were innocent, so the story says only that raiders are among them), the axe, the question about the yellow cloak, the clearing, Beric and Thoros hanging the man in the yellow cloak and two others, Beric letting him hang two, Thoros forbidding butchery, the blocks kicked, the boots, the meal, the offer to join and the fight against things that would destroy all life. Lem, Gatins and Morgan are not filed. The page lists the Epilogue (344) for the hanging, which orders it, with Sandor’s show role of 58 / 344.',
+    },
+  },
+  'beric-dondarrion': {
+    '58:344': {
+      source: EPISODE_58,
+      note: 'Show: the Riverlands synopsis (GOT608) and the Game of Thrones Wiki’s Beric Dondarrion page: the three men hanged for raiding a community building a sept and staining the Brotherhood’s name, the Hound who lived with that community, his demand, respect for his loss, two to hang and no butchery, Beric kicking away the third block, the meal, the old fight recalled, good men needed, cold winds rising in the North, not too late to help. The page lists the Epilogue (344) for the hanging, which orders it.',
+    },
+  },
+  'thoros-of-myr': {
+    '58:344': {
+      source: EPISODE_58,
+      note: 'Show: the Riverlands synopsis (GOT608) and the Game of Thrones Wiki’s Thoros page: helping Beric hang three rogue Brotherhood men for slaughtering a community building a sept, Sandor hunting their leader, the question, the axe stopped, not butchers, the men hanged, Beric and Sandor surviving for a reason. The page lists the Epilogue (344) for the hanging, which orders it.',
+    },
+  },
+  'lothar-frey': {
+    '60:344': {
+      source: EPISODE_60,
+      note: 'Show, his first show story at his show gate: the Twins synopses of GOT606, GOT607, GOT608 and GOT610 and the Game of Thrones Wiki’s Lothar Frey page: the news of Riverrun brought with Black Walder, sent to retake it with Edmure as hostage, the vain threat to hang Edmure before the walls, the poor siege, Jaime taking command, Lothar criticising Jaime for losing the best hostage, Walder complaining that his sons are late, the pie, the serving girl who is Arya. He is named only at 60, so his earlier scenes are told here. The page lists the Epilogue (344), which orders it, with Lothar’s show status of 60 / 344.',
+    },
+  },
+  'walder-rivers': {
+    '60:344': {
+      source: EPISODE_60,
+      note: 'Show, his first show story at his show gate: the Twins synopses of GOT606, GOT607 and GOT610 and the Game of Thrones Wiki’s Walder Rivers page: the news of Riverrun with Lothar, sent to retake it, the threat to hang Edmure and then to cut his throat, the bluff called, talking back to Jaime and struck, Walder complaining that his sons are late, the pie, the serving girl who is Arya. He is named only at 60, so his earlier scenes are told here. The page lists the Epilogue (344), which orders it, with his show status of 60 / 344.',
     },
   },
   // Dorne and the Reach (#1980).
