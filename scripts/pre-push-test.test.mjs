@@ -250,9 +250,14 @@ describe('the pre-push job', () => {
   const script = path.join(import.meta.dirname, 'pre-push-test.mjs')
   // A Git hook (this very push) exports GIT_DIR, and the script's Git calls
   // would then reach the checkout and the network instead of the folder below.
-  const env = Object.fromEntries(
-    Object.entries(process.env).filter(([name]) => !name.startsWith('GIT_')),
-  )
+  // No global or system config, so a user's settings cannot change the run.
+  const env = {
+    ...Object.fromEntries(
+      Object.entries(process.env).filter(([name]) => !name.startsWith('GIT_')),
+    ),
+    GIT_CONFIG_GLOBAL: '/dev/null',
+    GIT_CONFIG_NOSYSTEM: '1',
+  }
 
   /**
    * Runs the job in a folder.
@@ -279,15 +284,24 @@ describe('the pre-push job', () => {
     }
   })
 
-  it('hands Vitest the short list for content and --changed for code', () => {
-    const folder = mkdtempSync(path.join(tmpdir(), 'pre-push-test-'))
+  it('fetches a stale origin/main, and counts a rename out of code as code', () => {
+    const base = mkdtempSync(path.join(tmpdir(), 'pre-push-test-'))
+    const folder = path.join(base, 'work')
+    const origin = path.join(base, 'origin.git')
+    mkdirSync(folder)
     /**
      * Runs Git in the folder.
      * @param {string[]} args Its arguments.
+     * @returns {string} What it printed.
      */
     const git = (args) => {
-      const result = spawnSync('git', args, { cwd: folder, env })
+      const result = spawnSync('git', args, {
+        cwd: folder,
+        encoding: 'utf8',
+        env: { ...env, GIT_CEILING_DIRECTORIES: base },
+      })
       expect(result.status).toBe(0)
+      return result.stdout.trim()
     }
     /**
      * Writes a file in the folder.
@@ -307,40 +321,51 @@ describe('the pre-push job', () => {
         .split('\n')
         .filter((line) => line !== '' && !line.startsWith('--reporter'))
     try {
+      spawnSync('git', ['init', '--quiet', '--bare', origin], { env })
       git(['init', '--quiet', '--initial-branch=main'])
       git(['config', 'user.email', 'test@example.com'])
       git(['config', 'user.name', 'Test'])
+      git(['remote', 'add', 'origin', origin])
       write('.gitignore', 'node_modules\nargs.txt\n')
       write('src/lib/a.ts', 'export {}\n')
-      git(['add', '.'])
-      git(['commit', '--quiet', '-m', 'base'])
-      git(['update-ref', 'refs/remotes/origin/main', 'HEAD'])
       write(
         'node_modules/.bin/vitest',
         '#!/bin/sh\nprintf \'%s\\n\' "$@" > args.txt\n',
       )
       chmodSync(path.join(folder, 'node_modules/.bin/vitest'), 0o755)
+      git(['add', '.'])
+      git(['commit', '--quiet', '-m', 'base'])
+      const stale = git(['rev-parse', 'HEAD'])
 
+      // The branch adds content; main moves on with code, and the branch
+      // merges it, while the local origin/main stays at the base.
+      git(['switch', '--quiet', '-c', 'branch'])
       write('docs/a.md', 'text\n')
       write('src/server/b.test.ts', 'export {}\n')
       git(['add', '.'])
       git(['commit', '--quiet', '-m', 'content'])
+      git(['switch', '--quiet', 'main'])
+      write('src/lib/a.ts', 'export const a = 1\n')
+      git(['commit', '--quiet', '-am', 'code on main'])
+      git(['push', '--quiet', 'origin', 'main'])
+      git(['update-ref', 'refs/remotes/origin/main', stale])
+      git(['switch', '--quiet', 'branch'])
+      git(['merge', '--quiet', '--no-edit', 'main'])
+
       const content = run(folder)
       expect(content.status).toBe(0)
-      expect(content.stdout).toContain(
-        'fetch failed, using the local origin/main',
-      )
+      expect(content.stdout).not.toContain('fetch failed')
       expect(content.stdout).toContain('content-only diff')
       expect(handed()).toEqual(['run', 'src/server/b.test.ts', ...GUARDS])
 
-      write('src/lib/a.ts', 'export const a = 1\n')
-      git(['commit', '--quiet', '-am', 'code'])
-      const code = run(folder)
-      expect(code.status).toBe(0)
-      expect(code.stdout).toContain('not content-only')
+      git(['mv', 'src/lib/a.ts', 'docs/a-moved.ts'])
+      git(['commit', '--quiet', '-m', 'move code into docs'])
+      const moved = run(folder)
+      expect(moved.status).toBe(0)
+      expect(moved.stdout).toContain('not content-only')
       expect(handed()).toEqual(['run', '--changed', 'origin/main'])
     } finally {
-      rmSync(folder, { recursive: true, force: true })
+      rmSync(base, { recursive: true, force: true })
     }
   })
 })

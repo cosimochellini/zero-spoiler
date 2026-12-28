@@ -52,25 +52,9 @@ commit-msg:
 pre-push:
   jobs:
     - name: test
-      # The script fetches origin/main and reads the branch's own diff,
-      # origin/main...HEAD, so a merge from a stale origin/main counts only
-      # the branch's files; offline, the local ref stands.
-      # A content-only diff (records and chronicle notes, the chronicle source
-      # tables, docs, the dictionaries, share images, test files) runs the
-      # changed test files and the spoiler guards: leaks, archive and
-      # chronicle-verification. The records reach almost every server test,
-      # so --changed would run nearly all of them.
-      # Any other diff runs the tests its changes reach through imports
-      # (--changed origin/main). All of them run when a forceRerunTriggers file
-      # in vitest.config.ts changes (package.json, the lockfile, tsconfig.json,
-      # the Vite or Vitest config), and when a change reaches the setup file,
-      # an .env file or a config dependency. A test that reads a file with fs,
-      # not an import, is not picked up. CI runs the full suite on a ready PR,
-      # and that is the gate.
-      # The script prints the mode and the selected files, runs on two workers
-      # when the one-minute load reaches the core count, as `check:auto` does,
-      # and lists the failed tests last. It does not take the check lock: a
-      # push would wait out a whole check.
+      # What this job runs, and when to skip it, is in CONTRIBUTING.md,
+      # Checks; the script's header says how it selects. It does not take the
+      # check lock: a push would wait out a whole check.
       run: node scripts/pre-push-test.mjs
 
     - name: prettier
