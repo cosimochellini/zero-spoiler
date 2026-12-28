@@ -226,7 +226,7 @@ export const SEASON_1_FACTIONS: ThronesEntity[] = [
     unanchored: true,
     name: { it: 'Banca di Ferro', en: 'Iron Bank' },
     summary: {
-      it: 'La banca di Braavos. La corona ha preso denaro in prestito da lei.',
+      it: 'La banca di Braavos. La corona è in debito con lei.',
       en: 'The bank of Braavos. The crown has borrowed from it.',
     },
     visual: { art: 'iron-bank', tint: 'azure' },
@@ -256,7 +256,8 @@ export const SEASON_4_FACTIONS: ThronesEntity[] = [
 /** Named in season 5 or in A Feast for Crows. */
 export const SEASON_5_FACTIONS: ThronesEntity[] = [
   {
-    // Doran and his captain of guards speak of Oberyn's daughters.
+    // Books: Doran and Areo Hotah speak of Oberyn's daughters. Show: Ellaria
+    // tells Doran the Sand Snakes are with her.
     id: 'sand-snakes',
     kind: 'faction',
     revealedAtEpisode: 42,

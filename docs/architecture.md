@@ -1043,8 +1043,10 @@ power is met and one of its seats is held or vacant, as that body's name on the
 ranks page and on the seat links of a character who holds one of its seats
 (`seatsHeldBy`). Hunter x Hunter's group names live in
 `src/i18n/dictionaries/hunter-x-hunter/groups.ts` and reach a page the first way
-or the last. Both tables are a series' `groups` in the registry
-(`src/data/series/index.ts`), read through `groupLabel`
+or the last. Game of Thrones' house and body names live in
+`src/i18n/dictionaries/game-of-thrones/groups.ts`, reaching a page only once
+#2032 opens its faction pages. These tables are a series' `groups` in the
+registry (`src/data/series/index.ts`), read through `groupLabel`
 (`src/server/archive/printed.server.ts`). One Piece's seas' names live in
 `src/i18n/dictionaries/one-piece/seas.ts` and reach the places page only for the
 regions its open stops open on the map ([Places map](#places-map)), and a
