@@ -23492,16 +23492,6 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=719654",
       "contentSha256": "0b4e4abcee66f1997a6b9782d1fcccd253ed5285ac6d99b1c633c8b10c772dcd"
     },
-    "got-en-Kingsmoot_on_Old_Wyk-709885.json": {
-      "locale": "en",
-      "title": "Kingsmoot on Old Wyk",
-      "revision": 709885,
-      "revisionDate": "2025-03-27T13:19:41Z",
-      "url": "https://gameofthrones.fandom.com/wiki/Kingsmoot_on_Old_Wyk",
-      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=709885",
-      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=709885",
-      "contentSha256": "1f4ab951e9c67eaa7ba5d586477954553e9da75425064fe521a6c802bee5f5dc"
-    },
     "got-en-Kinvara-728215.json": {
       "locale": "en",
       "title": "Kinvara",
@@ -25401,16 +25391,6 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=749731",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749731",
       "contentSha256": "82da7c20de2f09f9af251eba0c2925fe7f429c07fdab2968d11044f91933f439"
-    },
-    "got-en-Second_siege_of_Riverrun-749433.json": {
-      "locale": "en",
-      "title": "Second siege of Riverrun",
-      "revision": 749433,
-      "revisionDate": "2026-11-20T13:37:22Z",
-      "url": "https://gameofthrones.fandom.com/wiki/Second_siege_of_Riverrun",
-      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=749433",
-      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749433",
-      "contentSha256": "90d6a23de53851b72b4f1c231f3e4ce779f8a14205323546bfffa209b0e47ae4"
     },
     "got-en-Selhorys-717807.json": {
       "locale": "en",

@@ -1770,7 +1770,7 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     },
     '58:episode': {
       source: EPISODE_58,
-      note: 'Show: the Riverlands synopsis (GOT608) and the Edmure Tully page: Jaime in the tent, the son Roslin has borne, the comfortable captivity at Casterly Rock, the boy trained and given a keep, years in a Frey cell and the son never seen, Edmure’s scorn and how Jaime lives with himself, every Tully for Cersei, the catapult, Edmure at the gates as their lord against Brynden’s orders, the surrender, the gates lowered and the uncle to be seized. The episode page lists Jaime VI (264) for the terms put to Edmure, Jaime VII (270) for the surrender and Jaime I of A Dance with Dragons (320) for Brienne and Jaime together. Edmure’s show role of 58 / 270 (has yielded Riverrun) orders it.',
+      note: 'Show: the Riverlands synopsis (GOT608) and the Edmure Tully page: Jaime and his captive, the son Roslin has borne, the comfortable captivity at Casterly Rock, the boy trained and given a keep, years in a Frey cell and the son never seen, Edmure’s scorn and how Jaime lives with himself, every Tully for Cersei, the catapult, Edmure at the gates as their lord against Brynden’s orders, the surrender, the gates lowered and the uncle to be seized. The episode page lists Jaime VI (264) for the terms put to Edmure, Jaime VII (270) for the surrender and Jaime I of A Dance with Dragons (320) for Brienne and Jaime together. Edmure’s show role of 58 / 270 (has yielded Riverrun) orders it.',
     },
   },
   'brynden-tully': {
@@ -1816,13 +1816,13 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
   'thoros-of-myr': {
     '58:344': {
       source: EPISODE_58,
-      note: 'Show: the Riverlands synopsis (GOT608) and the Game of Thrones Wiki’s Thoros page: helping Beric hang three rogue Brotherhood men for slaughtering a community building a sept, Sandor hunting their leader, the question echoing Sandor’s earlier words, the axe stopped, not butchers, the men hanged, Beric and Sandor surviving for a reason. The page lists the Epilogue (344) for the hanging, which orders it.',
+      note: 'Show: the Riverlands synopsis (GOT608) and the Game of Thrones Wiki’s Thoros page: helping Beric hang three rogue Brotherhood men for slaughtering a community building a sept, Sandor hunting their leader, the question, the axe stopped, not butchers, the men hanged, Beric and Sandor surviving for a reason. The page lists the Epilogue (344) for the hanging, which orders it.',
     },
   },
   'lothar-frey': {
     '60:344': {
       source: EPISODE_60,
-      note: 'Show, his first show story at his show gate: the Twins synopses of GOT606, GOT607, GOT608 and GOT610 and the Game of Thrones Wiki’s Lothar Frey page: the news of Riverrun brought with Black Walder, sent to retake it with Edmure as hostage, the poor siege, Jaime taking command, Lothar criticising Jaime for losing the best hostage, Walder complaining that his sons are late, the pie, the serving girl who is Arya. He is named only at 60, so his earlier scenes are told here. The page lists the Epilogue (344), which orders it, with Lothar’s show status of 60 / 344.',
+      note: 'Show, his first show story at his show gate: the Twins synopses of GOT606, GOT607, GOT608 and GOT610 and the Game of Thrones Wiki’s Lothar Frey page: the news of Riverrun brought with Black Walder, sent to retake it with Edmure as hostage, the vain threat to hang Edmure before the walls, the poor siege, Jaime taking command, Lothar criticising Jaime for losing the best hostage, Walder complaining that his sons are late, the pie, the serving girl who is Arya. He is named only at 60, so his earlier scenes are told here. The page lists the Epilogue (344), which orders it, with Lothar’s show status of 60 / 344.',
     },
   },
   'walder-rivers': {
