@@ -41,6 +41,11 @@ const GATES: FactionGate[] = [
   ['house-frey', 9, 60],
   ['house-bolton', 14, 54],
   ['house-martell', 13, 94],
+  ['city-watch', 3, 19],
+  ['iron-bank', 23, 243],
+  ['sand-snakes', 42, 228],
+  ['faith-militant', 44, 254],
+  ['golden-company', 64, 239],
 ]
 
 /**
@@ -61,10 +66,15 @@ const MEMBERS: Record<string, FactionMember[]> = {
   'house-frey': [],
   'house-bolton': [],
   'house-martell': [],
+  'city-watch': [],
+  'iron-bank': [],
+  'sand-snakes': [],
+  'faith-militant': [],
+  'golden-company': [],
 }
 
 /** The last episode and the last chapter the pins cover. */
-const LAST = { chapter: 344, episode: 60 }
+const LAST = { chapter: 344, episode: 73 }
 
 describe('the factions of Game of Thrones', () => {
   it.each(['episode', 'chapter'])(

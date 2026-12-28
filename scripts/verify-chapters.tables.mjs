@@ -283,6 +283,15 @@ export const ABILITY_SCENES = {
  * @type {Record<string, number>}
  */
 export const CHAPTER_KEPT = {
+  // #2024: Game of Thrones' bodies the chapter pages list only among their
+  // terms, which the check does not read. The City Watch opens where
+  // Catelyn's and Littlefinger's stories print it (Catelyn IV, chapter 19;
+  // owner, 2026-12-28); Pycelle warns Cersei of the Iron Bank in Cersei IV of
+  // A Feast for Crows (chapter 243), and she promises to restore the Faith
+  // Militant in Cersei VI (chapter 254).
+  'city-watch': 19,
+  'iron-bank': 243,
+  'faith-militant': 254,
   // #2006: Zoro joins in chapter 6. The wiki's page gives no first chapter; it
   // says that the crew is first called so in chapter 212.
   'straw-hat-pirates': 6,
@@ -314,6 +323,11 @@ export const CHAPTER_LATE = {
   'kingsguard': 5,
   'house-frey': 60,
   'house-bolton': 54,
+  // #2024: the wiki dates both from A Dance with Dragons; the synopses name
+  // the Sand Snakes in The Captain of the Guards (chapter 228) and the Golden
+  // Company in The Soiled Knight (chapter 239) of A Feast for Crows.
+  'sand-snakes': 228,
+  'golden-company': 239,
   // #2006: Koby tells Luffy that he wants to join the Marines in chapter 2;
   // the wiki dates the first sight of them, chapter 3.
   'marines': 2,
@@ -371,6 +385,9 @@ export const EPISODE_KEPT = {
   'house-tyrell': 5,
   'house-frey': 9,
   'house-bolton': 14,
+  // #2024: the Watch brings Catelyn to Littlefinger in episode 3, where his
+  // story prints its name (owner, 2026-12-28); the wiki dates a later scene.
+  'city-watch': 3,
   // #2006: the same scenes as in `CHAPTER_LATE`; the wiki gives episodes 78
   // and 91.
   'alabasta-kingdom': 65,

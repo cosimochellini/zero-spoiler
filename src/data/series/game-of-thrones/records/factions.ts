@@ -183,6 +183,20 @@ export const SEASON_1_FACTIONS: ThronesEntity[] = [
     },
     visual: { art: 'house-bolton', tint: 'wine' },
   },
+  {
+    // Lowered (owner, 2026-12-28): Catelyn reaches the city in secret and
+    // the Watch brings her to Littlefinger, whose story prints the name.
+    id: 'city-watch',
+    kind: 'faction',
+    revealedAtEpisode: 3,
+    revealedAtChapter: 19,
+    name: { it: 'Guardia cittadina', en: 'City Watch' },
+    summary: {
+      it: 'La guardia di Approdo del Re, i cui uomini portano cappe dorate.',
+      en: 'The watch of King’s Landing, whose men wear gold cloaks.',
+    },
+    visual: { art: 'city-watch', tint: 'yellow' },
+  },
 ]
 
 /** Named in season 2 or in A Clash of Kings. */
@@ -200,5 +214,72 @@ export const SEASON_2_FACTIONS: ThronesEntity[] = [
       en: 'The ruling house of Dorne. Tyrion offers Myrcella’s hand to bind it to the crown.',
     },
     visual: { art: 'house-martell', tint: 'orange' },
+  },
+]
+
+/** Named in season 3 or in A Storm of Swords. */
+export const SEASON_3_FACTIONS: ThronesEntity[] = [
+  {
+    // Books: Pycelle warns Cersei against angering the bank. Show: Tyrion
+    // tells Bronn what the bank does to a king who cannot pay.
+    id: 'iron-bank',
+    kind: 'faction',
+    revealedAtEpisode: 23,
+    revealedAtChapter: 243,
+    // Episode 23 adapts the third book; chapter 243 is in the fourth.
+    unanchored: true,
+    name: { it: 'Banca di Ferro', en: 'Iron Bank' },
+    summary: {
+      it: 'La banca di Braavos. La corona le deve una somma enorme.',
+      en: 'The bank of Braavos. The crown owes it a great sum.',
+    },
+    visual: { art: 'iron-bank', tint: 'azure' },
+  },
+]
+
+/** Named in season 5 or in A Feast for Crows. */
+export const SEASON_5_FACTIONS: ThronesEntity[] = [
+  {
+    // Doran and his captain of guards speak of Oberyn's daughters.
+    id: 'sand-snakes',
+    kind: 'faction',
+    revealedAtEpisode: 42,
+    revealedAtChapter: 228,
+    name: { it: 'Serpi delle Sabbie', en: 'Sand Snakes' },
+    summary: {
+      it: 'Le figlie bastarde di Oberyn Martell. A Dorne vogliono vendicare il padre.',
+      en: 'Oberyn Martell’s bastard daughters. In Dorne they want vengeance for their father.',
+    },
+    visual: { art: 'sand-snakes', tint: 'sand' },
+  },
+  {
+    // Cersei offers to restore the Faith's armed orders.
+    id: 'faith-militant',
+    kind: 'faction',
+    revealedAtEpisode: 44,
+    revealedAtChapter: 254,
+    name: { it: 'Credo Militante', en: 'Faith Militant' },
+    summary: {
+      it: 'Gli ordini armati della Fede dei Sette, sciolti da secoli. Cersei si offre di ripristinarli.',
+      en: 'The armed orders of the Faith of the Seven, disbanded centuries ago. Cersei offers to restore them.',
+    },
+    visual: { art: 'faith-militant', tint: 'ivory' },
+  },
+  {
+    // Books: Arianne hears that Quentyn is hiring the company. Show: Cersei
+    // tells Tycho Nestoris that she means to hire it.
+    id: 'golden-company',
+    kind: 'faction',
+    revealedAtEpisode: 64,
+    revealedAtChapter: 239,
+    // Episode 64 tells what the books never reach; chapter 239 is in the
+    // fourth book.
+    unanchored: true,
+    name: { it: 'Compagnia Dorata', en: 'Golden Company' },
+    summary: {
+      it: 'Una compagnia di mercenari delle Città Libere.',
+      en: 'A company of sellswords in the Free Cities.',
+    },
+    visual: { art: 'golden-company', tint: 'ocher' },
   },
 ]

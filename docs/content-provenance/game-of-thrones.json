@@ -11306,5 +11306,75 @@
       "#2024: the gate is the first scene the wikis’ synopses report the name in speech; the quoted line was not viewed in the book or the episode.",
       "#2024: the sigil is drawn by eye from the wikis’ descriptions; no frame was viewed."
     ]
+  },
+  "city-watch": {
+    "sources": [
+      "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_18",
+      "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_47",
+      "https://gameofthrones.fandom.com/wiki/Lord_Snow",
+      "https://gameofthrones.fandom.com/wiki/You_Win_or_You_Die",
+      "https://gameofthrones.fandom.com/wiki/City_Watch_of_King%27s_Landing",
+      "https://it.wikipedia.org/wiki/Episodi_de_Il_Trono_di_Spade_(prima_stagione)"
+    ],
+    "unverified": [
+      "#2024: the gate is the first scene the wikis’ synopses report the name in speech; the quoted line was not viewed in the book or the episode.",
+      "#2024: lowered (owner, 2026-12-28) to 3/19, where Catelyn’s and Littlefinger’s stories already print the name; the synopses report it in speech from episode 7 and chapter 48 (Eddard asks Littlefinger for the Watch). Owner check.",
+      "#2024: “Guardia cittadina” is the form Italian Wikipedia’s season 1 and 2 episode lists use; it calls the men “cappe dorate”.",
+      "#2024: drawn by eye from the wikis’ descriptions; no frame was viewed."
+    ]
+  },
+  "iron-bank": {
+    "sources": [
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_17",
+      "https://gameofthrones.fandom.com/wiki/Walk_of_Punishment",
+      "https://gameofthrones.fandom.com/wiki/Iron_Bank_of_Braavos",
+      "https://it.wikipedia.org/wiki/Episodi_de_Il_Trono_di_Spade_(quarta_stagione)"
+    ],
+    "unverified": [
+      "#2024: the gate is the first scene the wikis’ synopses report the name in speech; the quoted line was not viewed in the book or the episode.",
+      "#2024: no Italian Wikipedia page of its own; “Banca di Ferro” is the form its season 4 episode list uses.",
+      "#2024: drawn by eye from the wikis’ descriptions; no frame was viewed."
+    ]
+  },
+  "sand-snakes": {
+    "sources": [
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_2",
+      "https://gameofthrones.fandom.com/wiki/The_House_of_Black_and_White",
+      "https://gameofthrones.fandom.com/wiki/Sand_Snakes",
+      "https://it.wikipedia.org/wiki/Casa_Martell"
+    ],
+    "unverified": [
+      "#2024: the gate is the first scene the wikis’ synopses report the name in speech; the quoted line was not viewed in the book or the episode.",
+      "#2024: “Serpi delle Sabbie” is the form Italian Wikipedia’s Casa Martell page and season 5 episode list use.",
+      "#2024: drawn by eye from the wikis’ descriptions; no frame was viewed."
+    ]
+  },
+  "faith-militant": {
+    "sources": [
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_28",
+      "https://gameofthrones.fandom.com/wiki/Sons_of_the_Harpy_(episode)",
+      "https://gameofthrones.fandom.com/wiki/Faith_Militant",
+      "https://it.wikipedia.org/wiki/Episodi_de_Il_Trono_di_Spade_(quinta_stagione)"
+    ],
+    "unverified": [
+      "#2024: the gate is the first scene the wikis’ synopses report the name in speech; the quoted line was not viewed in the book or the episode.",
+      "#2024: “Credo Militante” is the form Italian Wikipedia’s season 5 episode list and Cersei Lannister page use.",
+      "#2024: drawn by eye from the wikis’ descriptions; no frame was viewed."
+    ]
+  },
+  "golden-company": {
+    "sources": [
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_13",
+      "https://gameofthrones.fandom.com/wiki/The_Spoils_of_War",
+      "https://gameofthrones.fandom.com/wiki/Golden_Company",
+      "https://it.wikipedia.org/wiki/Una_danza_con_i_draghi"
+    ],
+    "unverified": [
+      "#2024: the gate is the first scene the wikis’ synopses report the name in speech; the quoted line was not viewed in the book or the episode.",
+      "#2024: the books name it in A Feast for Crows (chapter 239) and the show in season 7 (episode 64), past the books: one record of both media, unanchored.",
+      "#2024: “Compagnia Dorata” is the form Italian Wikipedia’s Una danza con i draghi page and Secondi Figli page use.",
+      "#2024: the gilded skull on a spear is the books’ (the company carries its dead captains’ skulls); whether the show shows it was not checked.",
+      "#2024: drawn by eye from the wikis’ descriptions; no frame was viewed."
+    ]
   }
 }

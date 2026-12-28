@@ -1,13 +1,14 @@
-import { circle, shadow } from '~/lib/svg/primitives'
+import { circle, ellipse, shadow } from '~/lib/svg/primitives'
 import type { Stroke } from '~/lib/view/records'
 
 /**
  * The factions' drawings (#2024). A house is drawn by its sigil, on a heater
  * shield seen a little from the side, its far edge hatched; the show's sigil
  * where it differs from the books'. A sworn body is drawn by the cloak its
- * brothers take: the black and the white. Each was drawn by eye from the Game
- * of Thrones Wiki's and the Ice and Fire Wiki's descriptions; no frame was
- * viewed. No face and no lettering.
+ * brothers take: the black, the white and the gold. The other bodies are
+ * drawn by the object the story knows them by. Each was drawn by eye from
+ * the Game of Thrones Wiki's and the Ice and Fire Wiki's descriptions; no
+ * frame was viewed. No face and no lettering.
  */
 
 /** The shield every house's sigil is drawn on, and its shadow. */
@@ -221,5 +222,81 @@ export const FACTION_DRAWINGS = {
     },
     { d: 'M66 96 Q75 84 84 96 M66 104 H84', role: 'accent' },
     { d: 'M50 80 h10 M90 80 h10 M52 112 v8 M94 112 v8', role: 'ambient' },
+  ],
+  // The gold cloak of the City Watch, its collar in tint, beside the spear
+  // its men carry, from episode 3 / chapter 19. The far side of the cloth is
+  // hatched.
+  'city-watch': [
+    {
+      d: 'M56 36 Q72 44 88 36 Q102 40 108 52 Q112 100 118 150 Q96 158 72 152 Q50 158 30 150 Q36 100 40 52 Q46 40 56 36 Z',
+    },
+    { d: 'M40 52 Q46 60 56 58 Q72 66 88 58 Q100 60 108 52', role: 'accent' },
+    {
+      d: 'M58 64 Q54 110 50 154 M72 66 Q72 110 70 154 M88 64 Q92 110 96 154',
+      role: 'soft',
+    },
+    { d: 'M130 24 V166 M130 24 L125 34 L130 44 L135 34 Z' },
+    {
+      d: 'M102 70 l6 -4 M104 90 l7 -5 M106 110 l7 -5 M108 130 l7 -5',
+      role: 'ambient',
+    },
+    shadow(80, 170, 50),
+  ],
+  // A stack of coins and one more stood on its edge, its rim in tint: the
+  // debt the crown owes the bank of Braavos, episode 23 / chapter 243.
+  'iron-bank': [
+    { d: `${ellipse(70, 140, 34, 10)} M36 140 V150 Q70 166 104 150 V140` },
+    {
+      d: `${ellipse(70, 126, 34, 10)} M36 126 V136 M104 126 V136`,
+      role: 'soft',
+    },
+    { d: `${ellipse(70, 112, 34, 10)} M36 112 V122 M104 112 V122` },
+    {
+      d: 'M96 40 a30 34 0 1 0 0.1 0 M96 52 a18 22 0 1 0 0.1 0',
+      role: 'accent',
+    },
+    { d: 'M118 46 a30 34 0 0 1 4 44 Q118 106 96 108' },
+    { d: 'M120 56 l4 2 M122 70 l4 1 M120 86 l4 0', role: 'ambient' },
+    shadow(72, 170, 42),
+  ],
+  // The weapons of Oberyn's daughters as the show arms them: Obara's spear,
+  // Nymeria's whip in tint and Tyene's dagger, from episode 42 / chapter
+  // 228. No snake: the drawing is no pun on the name.
+  'sand-snakes': [
+    { d: 'M30 156 L120 32 M120 32 L110 34 L116 40 Z M120 32 L118 44' },
+    {
+      d: 'M44 40 Q70 50 64 80 Q58 110 88 120 Q118 128 112 152',
+      role: 'accent',
+    },
+    { d: 'M38 36 L50 44 M40 46 L48 34', role: 'soft' },
+    { d: 'M78 150 L120 108 M116 104 L124 112 M82 146 l-6 6' },
+    shadow(80, 170, 46),
+  ],
+  // The seven-pointed star of the Faith on a shield, the star in tint: the
+  // armed orders Cersei offers to restore, episode 44 / chapter 254.
+  'faith-militant': [
+    ...SHIELD,
+    {
+      d: 'M75 56 L81.9 75.6 L101.6 68.8 L90.6 86.4 L108.1 97.6 L87.5 100 L89.8 120.6 L75 106 L60.2 120.6 L62.5 100 L41.9 97.6 L59.4 86.4 L48.4 68.8 L68.1 75.6 Z',
+      role: 'accent',
+    },
+    {
+      d: 'M75 80 L77.2 85.5 L82.8 83.8 L79.9 88.9 L84.7 92.2 L78.9 93.1 L79.3 99 L75 95 L70.7 99 L71.1 93.1 L65.3 92.2 L70.1 88.9 L67.2 83.8 L72.8 85.5 Z',
+      role: 'soft',
+    },
+    { d: 'M75 56 V80 M75 100 V124', role: 'ambient' },
+  ],
+  // A gilded skull on a spear, the skull in tint, as the books' company
+  // carries its captains': named from episode 64 / chapter 239.
+  'golden-company': [
+    { d: 'M80 70 V170' },
+    {
+      d: 'M62 46 Q62 24 80 22 Q98 24 98 46 Q98 58 92 62 V70 H68 V62 Q62 58 62 46 Z',
+      role: 'accent',
+    },
+    { d: `${circle(72, 44, 5)} ${circle(88, 44, 5)}`, role: 'soft' },
+    { d: 'M74 62 V70 M80 62 V70 M86 62 V70', role: 'soft' },
+    { d: 'M70 170 H90' },
+    shadow(80, 176, 24),
   ],
 } satisfies Record<string, Stroke[]>
