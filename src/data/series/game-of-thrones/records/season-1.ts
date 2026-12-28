@@ -6195,6 +6195,7 @@ export const season1: ThronesSaga = {
         {
           episode: 29,
           chapter: 195,
+          factions: ['house-frey'],
           value: {
             it: 'Casa Frey, alleata di Casa Lannister',
             en: 'House Frey, allied with House Lannister',
@@ -7350,6 +7351,7 @@ export const season1: ThronesSaga = {
         {
           episode: 24,
           chapter: 171,
+          factions: ['house-targaryen'],
           value: {
             it: 'Casa Targaryen, il suo khalasar e gli Immacolati',
             en: 'House Targaryen, her khalasar and the Unsullied',
@@ -8126,6 +8128,7 @@ export const season1: ThronesSaga = {
         {
           episode: 29,
           chapter: 195,
+          factions: ['house-bolton'],
           value: {
             it: 'Casa Bolton, alleata di Casa Lannister',
             en: 'House Bolton, allied with House Lannister',
@@ -8765,6 +8768,7 @@ export const season1: ThronesSaga = {
           episode: 21,
           chapter: 156,
           source: 'chapter',
+          factions: ['kingsguard'],
           value: { it: 'Guardia reale', en: 'Kingsguard' },
         },
       ],
@@ -9884,6 +9888,7 @@ export const season1: ThronesSaga = {
           episode: 29,
           chapter: 195,
           source: 'chapter',
+          factions: ['house-tully'],
           value: { it: 'Casa Tully', en: 'House Tully' },
         },
       ],

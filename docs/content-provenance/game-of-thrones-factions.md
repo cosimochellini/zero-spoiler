@@ -428,3 +428,104 @@ and tagged with it.
   and nothing more. Mya Stone and Gendry, Robert's bastards, are not House
   Baratheon: a bastard is not born into his father's house. The owner may rule
   otherwise for a bastard the story acknowledges.
+
+## Stage 3 tags (#2028)
+
+The members tagged in stage 3: season 3 and _A Storm of Swords_ through Arya XI
+(episodes 21–30, chapters 144–196). The scope is every character filed in
+`src/data/series/game-of-thrones/records/season-3.ts`, plus the rows "Stage 1
+tags" deferred to this stage, in `season-1.ts`. Stage 2 (#2027) defers none from
+`season-2.ts`: no entry there is told first in stage 3. Each tag sits on an
+affiliation entry the file already held, so the tag opens with the entry's own
+episode and chapter, at the scene the record sets gave it (#1635, #1639, #1667
+and the stage 3 record sets). That scene is in the comment above the record or
+the step, and the pages read for it are in `game-of-thrones.json` under the
+character's key. No gate moved, no text was reworded and no entry was added: no
+character of `season-3.ts` was born into a faction its text does not already
+name, and no member with a birth house has an entry in the stage.
+
+`src/server/archive/thronesSeason3Factions.test.ts` pins a sample of joins,
+leaves and members met dead, on both sides, in each medium that tells them, with
+the checks shared by every stage (`describeStageTags`).
+
+### Tagged
+
+"Joins" and "Leaves" are each medium's counts through stage 3, as
+`factionMembers` reads them: never before the record or the faction opens. A
+dash means none in that medium by the end of the stage. "Gate" means the entry
+is the record's first, at the gate scene the record's comment cites.
+
+| Faction         | Member             | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter | Evidence                                                                                    |
+| --------------- | ------------------ | -------------: | --------------: | -------------: | --------------: | ------------------------------------------------------------------------------------------- |
+| Night's Watch   | Small Paul         |              — |               — |            144 |             162 | Gate, books only: at the Fist of the First Men; killed by a wight                           |
+| Night's Watch   | Dirk               |              — |               — |            144 |               — | Gate, books only: at the Fist of the First Men                                              |
+| Night's Watch   | Ollo Lophand       |              — |               — |            144 |               — | Gate, books only: the same                                                                  |
+| Night's Watch   | Clubfoot Karl      |              — |               — |            144 |               — | Gate, books only: the same                                                                  |
+| House Baratheon | Edric Storm        |              — |               — |            180 |               — | Gate, books only: Robert's bastard at Dragonstone, whose text names the house (owner check) |
+| House Lannister | Willem Lannister   |             23 |              25 |  164, met dead |             164 | Gate: Robb's captive; the books name him at his death                                       |
+| House Lannister | Martyn Lannister   |             23 |              25 |              — |               — | Gate, show only: Robb's captive; killed by Rickard Karstark                                 |
+| House Targaryen | Daenerys Targaryen |              1 |               — |              4 |               — | Her entry at 24 / 171, with the Unsullied, keeps the tag (deferred by stage 1)              |
+| Kingsguard      | Boros Blount       |             19 |               — |        34, 156 |             123 | Back in the white cloak at 21 / 156, books only (deferred by stage 1)                       |
+| House Tyrell    | Olenna Tyrell      |             22 |               — |            150 |               — | Gate: Lady Olenna, by marriage                                                              |
+| House Tyrell    | Megga Tyrell       |              — |               — |            150 |               — | Gate, books only: Margaery's cousin                                                         |
+| House Tyrell    | Alla Tyrell        |              — |               — |            150 |               — | Gate, books only: the same                                                                  |
+| House Tyrell    | Elinor Tyrell      |              — |               — |            150 |               — | Gate, books only: the same                                                                  |
+| House Tully     | Brynden Tully      |             23 |               — |             35 |               — | His entry at 29 / 195, books only, keeps the tag (deferred by stage 1)                      |
+| House Tully     | Catelyn Stark      |              6 |              29 |              8 |             195 | Her death at the Twins, as for House Stark                                                  |
+| House Stark     | Robb Stark         |              1 |              29 |              2 |             195 | His death at the Twins                                                                      |
+| House Stark     | Harwin             |              — |               — |              2 |             161 | Of the Brotherhood Without Banners, books only: a text that names no faction                |
+| House Frey      | Walder Frey        |              9 |               — |             60 |               — | His entry at 29 / 195, the Red Wedding, keeps the tag (deferred by stage 1)                 |
+| House Frey      | Roslin Frey        |             26 |               — |            179 |               — | Gate: the bride the Freys offer Edmure                                                      |
+| House Frey      | Lothar Frey        |              — |               — |            179 |               — | Gate: brings his father's terms to Riverrun; the show's opens at 60                         |
+| House Frey      | Walder Rivers      |              — |               — |            179 |               — | Gate: the same; a bastard whose text names the house (owner check)                          |
+| House Frey      | Ryman Frey         |              — |               — |            193 |               — | Gate, books only: at the Twins                                                              |
+| House Frey      | Aegon Frey         |              — |               — |  195, met dead |             195 | Gate, books only: Catelyn's hostage, dead in the scene that opens him                       |
+| House Bolton    | Roose Bolton       |             14 |               — |             54 |               — | His entry at 29 / 195 keeps the tag (deferred by stage 1)                                   |
+| House Bolton    | Steelshanks Walton |              — |               — |            181 |               — | Gate, books only: a captain of Roose's men, whose text names the house                      |
+| House Martell   | Oberyn Martell     |              — |               — |            182 |               — | Gate: Tyrion meets him; the show's opens at 31                                              |
+| House Martell   | Ellaria Sand       |              — |               — |            182 |               — | Gate: Oberyn's paramour, whose text names the house (owner check); the show's at 32         |
+
+Members tagged in stages 1 and 2 also leave in this stage, at their deaths or at
+an entry that names no faction; the counts below hold them all.
+
+### Named, not tagged
+
+These texts, told in stage 3, name a faction without making a member of it.
+`NAMED_ONLY` lists them.
+
+| Who                       | Text                                 | Reason                                                 |
+| ------------------------- | ------------------------------------ | ------------------------------------------------------ |
+| Walder Frey, Roose Bolton | House …, allied with House Lannister | An ally, as a bannerman's liege: their own house alone |
+
+### Not tagged
+
+Every other character of `season-3.ts` has no entry told in stage 3 that names a
+faction: Daenerys's people in Slaver's Bay (Missandei, Grey Worm, Kraznys,
+Grazdan, the Second Sons and the Stormcrows), the wildlings (Mance Rayder,
+Tormund, Orell, Styr, Dalla, Val, Jarl, Mag the Mighty), the Brotherhood Without
+Banners and those it shelters (Anguy, Tom of Sevenstreams, Lem, Jack-Be-Lucky,
+Greenbeard, the Mad Huntsman, Edric Dayne, the Ghost of High Heart), the lesser
+houses (Westerling, Spicer, Florent), Qyburn ("In Roose Bolton’s service") and
+Myranda (no allegiance in the stage).
+
+### Deferred
+
+| Who     | Entry          | Text         | Stage |
+| ------- | -------------- | ------------ | ----- |
+| Myranda | 32 / 284, show | House Bolton | 4     |
+
+### Owner checks
+
+- **Edric Storm, House Baratheon.** A bastard gets no birth house (ruling 6),
+  but his own text names the house, as Jon Snow's names House Stark, so he is
+  tagged by ruling 1. Mya Stone and Gendry, whose texts do not, stay untagged.
+- **Walder Rivers, House Frey,** on the same ground: a bastard whose text names
+  his father's house.
+- **Ellaria Sand, House Martell.** Neither born into the house nor married into
+  it: Oberyn's paramour, whose text names it as her side.
+- **Steelshanks Walton, House Bolton.** His summary puts him "in Roose Bolton’s
+  service", which ruling 6 does not tag, but his affiliation names the house,
+  and he is a captain of the household's men, as Jory Cassel is of Eddard's.
+- **Harwin** leaves House Stark in the books at 22 / 161, when his entry names
+  the Brotherhood alone. He was Eddard's man, not born into the house, so no
+  birth house keeps him.
