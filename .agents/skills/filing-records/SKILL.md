@@ -118,7 +118,7 @@ Done when the test passes, and moving one gate or pin down by one makes it fail.
 - Update the Hunter x Hunter coverage paragraph under `## Series and routing` in `docs/architecture.md`.
 - Update the Hunter x Hunter line under "What's inside" in `README.md` when its coverage or a rounded number changes.
 
-**Test and push** as `CONTRIBUTING.md`, Checks says, and list the tests you ran in the PR body.
+**Test and push** as `CONTRIBUTING.md`, Checks says.
 
 Done when the targeted tests pass and the PR body lists them.
 

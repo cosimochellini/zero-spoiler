@@ -48,31 +48,36 @@ Read only what the change needs:
 CI's run on the ready pull request is the gate (owner, 2026-12-28). Each push
 runs the **targeted tests**: the branch's changed test files plus the spoiler
 guards. Run them, then push with `LEFTHOOK_EXCLUDE=test git push`, which skips
-only the hook's test job; the hook's format and lint jobs still run. A plain
-`git push` does both once the hook's selection is exactly these tests (#2487).
-CI skips a draft, so a draft's body lists the tests its last push ran.
+only the hook's test job; the hook's format and lint jobs still run. The hook's
+test job selects by imports and can run most of the suite. #2487 narrows it and
+rewrites this paragraph. CI skips a draft, so a draft's body lists the tests its
+last push ran.
 
 ```sh
 npx vitest run <changed test files> src/data/leaks.test.ts \
   src/data/archive.test.ts scripts/chronicle-verification
 ```
 
+When the one-minute load is at or above the core count, prefix
+`VITEST_MAX_WORKERS=2`.
+
 Report failed or unexecuted checks. For changed content, run the relevant
 `verify:*` scripts in `package.json`; network checks are outside CI.
 `npm run check` runs CI's steps locally: typecheck, lint, format, generated
 counts, tests, build and quality gates. One check runs at a time across every
-worktree of the clone: `npm run check` and `npm run check:auto` hold
-`check.lock` in the shared Git directory (`git rev-parse --git-common-dir`), and
-a second one prints `check lock: waiting for …/check.lock, held by …` and starts
-when the first ends; remove that file by hand only if no check is running. The
-check runs in a process group of its own. The wrapper releases the lock once
-that group has ended, or 10 s after the check exits; when the wrapper is killed,
-the lock stays until the group ends, and then the next check takes it over.
-Outside a Git checkout the check runs without it. `npm run check:unlocked` runs
-the same steps without the lock; CI runs its steps on their own and never takes
-it. Regenerate counts with `docs:counts` and chronicle evidence with
-`docs:chronicle` when their inputs change. CI measures the client JavaScript the
-entry loads: the build's entry and what it imports statically, from
+worktree of the clone: `npm run check` and `npm run check:auto` (which picks the
+full or content check by load, `scripts/check-auto.mjs`) hold `check.lock` in
+the shared Git directory (`git rev-parse --git-common-dir`), and a second one
+prints `check lock: waiting for …/check.lock, held by …` and starts when the
+first ends; remove that file by hand only if no check is running. The check runs
+in a process group of its own. The wrapper releases the lock once that group has
+ended, or 10 s after the check exits; when the wrapper is killed, the lock stays
+until the group ends, and then the next check takes it over. Outside a Git
+checkout the check runs without it. `npm run check:unlocked` runs the same steps
+without the lock; CI runs its steps on their own and never takes it. Regenerate
+counts with `docs:counts` and chronicle evidence with `docs:chronicle` when
+their inputs change. CI measures the client JavaScript the entry loads: the
+build's entry and what it imports statically, from
 `.cloudflare/output/v1/workers/default/assets/.vite/manifest.json`. A chunk
 reached only through a dynamic `import()` does not count. Growth over 2,048
 bytes needs a standalone `client-budget: <reason>` in the PR body; leak checks
