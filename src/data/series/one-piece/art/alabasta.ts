@@ -7,7 +7,6 @@ import {
 } from '~/data/art/stroke'
 import {
   circle,
-  dot,
   dots,
   ellipse,
   house,
@@ -343,6 +342,18 @@ const HINA_SMOKE_AND_FLEET: Stroke[] = [
     role: 'ambient',
   },
   ...SEA.slice(1),
+]
+
+const ROBIN_FLOWER: Stroke[] = [
+  {
+    d: 'M80 161C52 149 79 133 80 154C85 131 107 150 87 159C112 158 101 184 84 167C95 189 67 194 76 168C56 187 45 159 73 161Z',
+    role: 'accent',
+  },
+]
+
+const ROBIN_JAW: Stroke[] = [
+  { d: 'M47 91L54 117Q59 129 80 140Q105 127 108 114L113 91' },
+  { d: 'M61 132L59 145M99 132L101 145', role: 'soft' },
 ]
 
 /** The drawings of the records filed in the alabasta stretch of the route. */
@@ -1797,26 +1808,23 @@ export const alabastaArt = {
     shadow(84, 188, 60),
   ],
 
-  // A flower whose five petals are open hands, on a stem with two leaves:
-  // she sprouts arms out of anything she likes, Pell's back among them (106).
-  // The near leaf turns its underside to us and is hatched. From 524 two
-  // giant hands hold it up, in `alabastaRedrawn`.
+  // Robin’s Alabasta look (episode 130). Turned-up cowboy hat and straight
+  // fringe above a flower.
   'nico-robin': [
-    ...[0, 72, 144, 216, 288].map((angle): Stroke => {
-      return {
-        d: 'M74 63 C72 55 70 49 70 43 L70 33 q2 -3 4 0 L74 41 L76 29 q2 -3 4 0 L80 41 L82 30 q2 -3 4 0 L86 41 L88 35 q2 -3 4 0 L92 45 C92 51 88 57 86 63',
-        role: 'accent',
-        transform: `rotate(${String(angle)} 80 70)`,
-      }
-    }),
-    { d: circle(80, 70, 7) },
-    { d: dot(80, 70), role: 'soft' },
-    { d: 'M80 77 C82 100 78 124 80 150' },
-    { d: 'M80 124 C70 112 56 114 50 122 C60 128 72 128 80 124' },
-    { d: 'M80 108 C90 96 104 98 110 106 C100 112 88 112 80 108' },
-    { d: 'M56 122 l4 3 M62 120 l4 4 M68 120 l4 4', role: 'ambient' },
-    { d: 'M40 150 H120', role: 'ambient' },
-    shadow(80, 162, 34),
+    { d: 'M34 60L47 20Q51 11 77 22Q109 8 114 23L126 60M32 50Q79 40 123 50' },
+    {
+      d: 'M9 40Q26 65 42 58Q80 49 118 58Q141 63 152 39C152 92 115 66 80 70C40 68 9 89 9 40Z',
+    },
+    { d: 'M52 27Q83 40 106 25', role: 'soft' },
+    {
+      d: 'M38 74L28 154L49 149L47 90H70L75 78L76 90H113L111 150L133 155L122 74',
+    },
+    ...ROBIN_JAW,
+    ...ROBIN_FLOWER,
+    {
+      d: 'M116 95L124 103M116 107L126 117M115 120L127 132M115 133L127 145',
+      role: 'ambient',
+    },
   ],
 } satisfies Drawings
 
@@ -2789,32 +2797,24 @@ export const alabastaRedrawn: Redrawings = {
     },
   ],
 
-  // The same flower held up in two huge cupped hands, each one a thousand
-  // hands melded together, sprouted out of the rock; the leaves are inside
-  // the cup and out of sight. Back from the two years, she sprouts them from
-  // a seamount to push the Sunny off it on the way down to Fish-Man Island
-  // at 524 (ch. 605). A later technique of a power already drawn would keep
-  // the drawing; owner ruling: kept as her return after the two years
-  // (2026-11-14, #1105).
   'nico-robin': [
+    // Swept-back hair, sunglasses and two cupped hands.
     {
       episode: 524,
       chapter: 605,
       value: [
-        ...alabastaArt['nico-robin'].slice(0, 7),
-        { d: 'M80 77 C82 92 78 104 80 118' },
-        { d: 'M24 112 C24 142 48 160 80 160 C112 160 136 142 136 112' },
         {
-          d: 'M24 112 q3 -7 7 -2 q3 -7 7 -2 q3 -7 7 -2 q3 -7 7 -1 C60 112 70 116 80 120 C90 116 100 112 108 107 q4 -6 7 1 q4 -5 7 2 q4 -5 7 2 q4 -5 7 2',
+          d: 'M80 48Q24 38 31 96L20 148L43 139L47 91Q60 64 80 61Q102 65 113 91L117 139L140 148L129 96Q136 37 80 48Z',
         },
         {
-          d: 'M31 110 C34 128 44 140 56 146 M38 108 C42 124 50 134 60 140 M122 110 C118 126 110 138 98 146 M115 109 C112 122 104 132 94 140',
-          role: 'soft',
+          d: 'M59 33Q80 19 101 33M43 40Q48 74 75 49L72 34Q54 30 43 40ZM117 40Q112 74 85 49L88 34Q106 30 117 40ZM74 40H86',
         },
-        { d: 'M80 120 V186', role: 'soft' },
-        { d: 'M58 157 C61 168 62 178 62 186 M102 157 C99 168 98 178 98 186' },
-        { d: 'M120 140 l6 -4 M114 150 l6 -4 M124 128 l6 -4', role: 'ambient' },
-        { d: 'M40 186 H120', role: 'ambient' },
+        ...ROBIN_JAW,
+        ...ROBIN_FLOWER,
+        {
+          d: 'M62 184Q19 182 12 145Q20 137 31 162L48 168L36 155Q38 146 55 158M98 184Q141 182 148 145Q140 137 129 162L112 168L124 155Q122 146 105 158',
+        },
+        { d: 'M33 87Q42 63 57 60M127 87Q118 63 103 60', role: 'soft' },
       ],
     },
   ],

@@ -13,82 +13,7 @@ import {
   house,
   SEA,
   shadow,
-  sheath,
-  star,
 } from '~/lib/svg/primitives'
-
-/**
- * Sanji's chef's knife, point up and to the right: the blade with its spine
- * seen edge on and the bevel along its edge, the bolster, and the handle with
- * three rivets and its underside hatched. Every drawing of his holds it, so
- * the only thing that changes is what is behind it and the flame.
- */
-const SANJI_KNIFE: Stroke[] = [
-  {
-    d: 'M58.5 129.5 L114.3 79.4 Q123.2 71.3 129.6 69.5 C129.4 87.2 121.9 108.8 105.6 123.5 L76.6 149.6 L72.6 145.1',
-  },
-  { d: 'M58.5 129.5 L56.2 126.9 L111.9 76.8 Q122.3 67.4 129.6 69.5' },
-  {
-    d: 'M74.1 142.4 L100.9 118.3 C114.3 106.3 122.1 91.1 125.8 75.7',
-    role: 'soft',
-  },
-  { d: 'M53.3 134.2 L58.5 129.5 L72.6 145.1 L67.4 149.8 Z' },
-  {
-    d: 'M56 137.2 L30 160.6 C25.5 164.6 26 168.2 28.4 170.8 C30.7 173.4 34.2 174.3 38.7 170.3 L64.7 146.9',
-  },
-  {
-    d: `${circle(37.3, 162.8, 1.6)} ${circle(45.5, 155.4, 1.6)} ${circle(53.7, 148, 1.6)}`,
-    role: 'soft',
-  },
-  {
-    d: 'M36.5 172.3 L36.7 168 M45 164.6 L45.2 160.4 M53.2 157.2 L53.4 153 M61 150.2 L61.2 146',
-    role: 'ambient',
-  },
-]
-
-/**
- * The flame off the point of Sanji's knife: Diable Jambe, lit from 298 and
- * burning until Onigashima.
- */
-const SANJI_FLAME: Stroke[] = [
-  {
-    d: 'M114 66 c-14 -16 2 -30 6 -44 c2 12 12 16 12 30 c0 10 -8 16 -18 14z',
-    role: 'accent',
-  },
-  { d: 'M118 58 c-4 -8 2 -12 4 -18 c2 8 6 10 4 18', role: 'accent' },
-]
-
-/** The coastline and island drawn on Nami's chart. */
-const NAMI_COAST =
-  'M22 140 C36 128 48 144 64 132 C80 120 92 136 112 124 C122 118 130 122 136 128 M104 150 q-2 -7 6 -9 q6 -4 12 1 q6 4 2 9 q-10 4 -20 -1 Z'
-
-/**
- * Nami's stolen chart, half unrolled towards the reader: the tied roll with
- * the paper spiralling at its right end, the string trailing across the
- * sheet, the sheet's edges and curling front. The small copy at 878 is this
- * alone.
- */
-const NAMI_CHART_BODY: Stroke[] = [
-  { d: 'M28 84 H130 M28 104 H130' },
-  { d: `${ellipse(28, 94, 5, 10)} ${ellipse(130, 94, 5, 10)}` },
-  {
-    d: 'M130.5 94 a1 2 0 1 0 -1.5 -1 a2.4 4.4 0 1 1 -1 4.6 a3.6 6.8 0 1 0 1.6 -9.6',
-    role: 'soft',
-  },
-  { d: 'M74 84 Q71 94 74 104 M80 84 Q77 94 80 104', role: 'soft' },
-  { d: 'M77 104 C70 116 86 122 80 138', role: 'soft' },
-  { d: 'M30 104 L14 158 M128 104 L146 158' },
-  { d: 'M14 158 Q12 166 20 166 H140 Q148 166 146 158', role: 'soft' },
-]
-
-/** The chart's finer lines: the roll's hatched underside, two meridians. */
-const NAMI_CHART_DETAIL: Stroke[] = [
-  {
-    d: 'M40 101 l2 3 M54 101 l2 3 M94 101 l2 3 M108 101 l2 3 M122 101 l2 3',
-    role: 'ambient',
-  },
-  { d: 'M60 104 L56 158 M98 104 L102 158', role: 'soft', dashed: true },
-]
 
 /**
  * Chew's vest, open down the front: two horizontally striped panels, the dark
@@ -135,26 +60,6 @@ const CHEW_BEADS = (
 )
   .map(([x, y]) => circle(x, y, 2.2))
   .join(' ')
-
-/**
- * Koby's wooden bucket: the body, the rim seen round, the water, the far
- * wall hatched, two staves and two hoops, and the handle. The same bucket
- * stands beside the mop at 1 and under the bandanna at 314.
- */
-const KOBY_BUCKET: Stroke[] = [
-  { d: 'M88 132 L93 172 A21 5.5 0 0 0 135 172 L140 132' },
-  { d: ellipse(114, 132, 26, 7) },
-  { d: 'M92 138 A22 5 0 0 1 136 138', role: 'soft' },
-  {
-    d: 'M96.6 128.6 l2 5 M105 126.6 l2 5.6 M114 126 l2 6 M123 126.6 l2 5.6 M131.4 128.6 l2 5',
-    role: 'ambient',
-  },
-  { d: 'M105 138.8 L107 177 M123 138.8 L121 177', role: 'soft' },
-  {
-    d: 'M89.4 143 A24.6 6.6 0 0 0 138.6 143 M91.6 162 A22.4 6 0 0 0 136.4 162',
-  },
-  { d: 'M88 132 C88 112 140 112 140 132' },
-]
 
 /**
  * One of Rika's rice balls: the front in her colour, its side, the shade on
@@ -257,59 +162,6 @@ const SWORD_LAID = 'translate(24 162) rotate(84)'
 /** The outline of Bell-mère's mandarin, the accent until her cigarette is. */
 const BELL_MERE_MANDARIN =
   'M22 118 C22 92 44 80 72 80 C100 80 122 92 122 118 C122 142 100 156 72 156 C44 156 22 142 22 118 Z'
-
-/**
- * Zoro's third sword as each redrawing starts it: the sheath without its plain
- * guard (`sheath`'s fourth stroke), which each new sword draws its own.
- */
-const THIRD_SHEATH = sheath(22, 'soft').filter((_, index) => index !== 3)
-
-/** Wado Ichimonji in the middle, the one sword Zoro never loses. */
-const WADO = sheath(0, 'accent')
-
-/** The ground under Zoro's swords, however many of them there are. */
-const ZORO_SHADOW = shadow(80, 176, 40)
-
-/** His three swords, from episode 3 and again whenever he is three again. */
-const ZORO_THREE: Stroke[] = [
-  ...sheath(-22, 'soft'),
-  ...WADO,
-  ...sheath(22, 'soft'),
-  ZORO_SHADOW,
-]
-
-/** Wado and the sword on its left, when the third has gone. */
-const ZORO_TWO: Stroke[] = [...sheath(-22, 'soft'), ...WADO, ZORO_SHADOW]
-
-/**
- * Usopp's slingshot, the band drawn back around its ball: his first drawing,
- * and the slingshot set down beside Sogeking's mask.
- */
-const USOPP_SLINGSHOT: Stroke[] = [
-  {
-    d: 'M76.5 134 C68 114 50 100 47 66 A5 5 0 0 1 57 66 C59 92 72 106 80 118 C88 106 101 92 103 66 A5 5 0 0 1 113 66 C110 100 92 114 83.5 134',
-  },
-  {
-    d: 'M113 66 L118.5 67.5 C115.5 101 97.5 115 89 135 V172 Q87 175.5 83.5 175 M76.5 134 V172 Q80 176 83.5 172 V134',
-  },
-  {
-    d: 'M112.1 75.7 L116.3 73.3 M109.6 82.9 L114 80.4 M106.3 90.6 L111.1 87.8 M102.1 98.8 L107.3 95.8 M97.6 107.1 L102.9 104.1 M93.2 115.5 L98.5 112.4 M89.2 123.6 L94.3 120.6 M85.9 131.3 L90.5 128.6 M84.7 137.7 L88.2 135.7 M84.8 143.4 L88.1 141.5 M84.7 149.2 L88.3 147.2 M84.8 155 L88.2 153 M84.7 160.8 L88.3 158.7 M84.8 166.5 L88.2 164.6',
-    role: 'ambient',
-  },
-  {
-    d: 'M76.5 140 L83.5 144 M76.5 147 L83.5 151 M76.5 154 L83.5 158 M76.5 161 L83.5 165',
-    role: 'soft',
-  },
-  {
-    d: 'M54 70 C60 82 66 92 73 99 M106 70 C100 82 94 92 87 99 M73 99 C71 110 89 110 87 99',
-    role: 'accent',
-  },
-  { d: circle(80, 102, 6) },
-  { d: 'M108.5 181.2 L114.2 175.6 M112.2 181 L113.9 179.2', role: 'ambient' },
-  { d: circle(110, 177, 6) },
-  { d: 'M106.4 174.4 q1.4 -2 4 -2.2', role: 'soft' },
-  shadow(88, 188, 32),
-]
 
 /**
  * The plate of rice Sanji brings Gin outside at 21 (a pilaf in the manga, a
@@ -592,30 +444,6 @@ const MERRY_TAIL: Stroke = {
   d: 'M142 104 C152 100 158 92 156 80 c-1 -5 -6 -4 -5 0 M143 107 C154 106 160 98 159 88',
 }
 
-/**
- * The Arlong Pirates' Jolly Roger, drawn about the origin and placed with a
- * `transform`: a saw-nosed shark turned to the left, its tail curling in under
- * it, the half oval round it with three curls off its rim, and the ends of the
- * crossed bones behind. It is painted at the top of Arlong Park's tower and
- * inked on Nami's shoulder.
- */
-const ARLONG_JOLLY_ROGER =
-  'M-10 -4 C-2 -13 14 -12 18 -2 C21 6 16 13 8 14 L1 19 L3 11 C-2 9 -6 5 -10 2 M1 -10.5 L5 -20 L9 -10 M-10 -4 L-29 -2 V0 L-10 2 M-14 -3.6 l-1 -2.6 M-19 -3.1 l-1 -2.6 M-24 -2.6 l-1 -2.6 M-14 1.6 l-1 2.6 M-19 1.1 l-1 2.6 M-24 0.6 l-1 2.6'
-const ARLONG_JOLLY_ROGER_RIM =
-  'M-24 -8 C-22 -21 -8 -27 4 -26 C22 -25 31 -9 25 14 M-23 6 Q-24 10 -21 15 M-14 -23 c-3 -3 -3 -8 1 -10 M4 -26 c1 -4 5 -7 9 -6 M21 -19 c4 -2 9 0 9 5'
-const ARLONG_JOLLY_ROGER_BONES = `M-18 15 L-26 21.5 M21 15 L29 21.5 ${circle(-28.4, 20.4, 2)} ${circle(-25.4, 23.8, 2)} ${circle(31.4, 20.4, 2)} ${circle(28.4, 23.8, 2)}`
-
-/** The Jolly Roger as three strokes in the record's colour, set by `by`. */
-const arlongJollyRoger = (by: string): Stroke[] =>
-  moved(
-    [
-      { d: ARLONG_JOLLY_ROGER, role: 'accent' },
-      { d: ARLONG_JOLLY_ROGER_RIM, role: 'accent' },
-      { d: ARLONG_JOLLY_ROGER_BONES, role: 'accent' },
-    ],
-    by,
-  )
-
 // The sweeping eaves and saw shark stay together when the tower falls.
 const ARLONG_TOWER_TOP: Stroke[] = [
   {
@@ -656,6 +484,337 @@ const LOGUETOWN_DECK: Stroke[] = [
   },
 ]
 
+// Bandanna knotted behind the head, with three drops on the left ear.
+const ZORO: Stroke[] = [
+  {
+    d: 'M118 47Q121 44 127 48L130 59L119 68L110 62M123 45C133 24 149 39 157 17Q156 46 131 53M130 57Q144 49 156 66Q141 61 128 69L120 67',
+  },
+  { d: 'M132 44L145 37M132 60L144 58', role: 'soft' },
+  { d: 'M32 64Q30 27 61 17C86 8 115 24 118 51L113 72L102 81Q77 57 32 64Z' },
+  {
+    d: 'M33 53Q74 45 110 72M40 43Q59 22 86 27M96 42L114 54M92 52L109 60',
+    role: 'soft',
+  },
+  { d: 'M51 45L61 37M62 44L72 36M73 44L83 36', role: 'ambient' },
+  {
+    d: 'M35 64L38 79M102 80L99 97L109 84C124 74 126 95 112 102L100 105L91 111',
+  },
+  { d: 'M107 96Q116 81 116 92L112 97M45 64L49 69M92 74L97 83', role: 'soft' },
+  { d: 'M42 73L56 81M63 84L91 78L79 84L65 86' },
+  { d: 'M56 85L52 90M75 96L85 92', role: 'soft' },
+  {
+    d: 'M104 104L102 114Q96 126 102 130Q108 126 102 114M113 102L111 112Q105 124 111 128Q117 124 111 112M121 98L120 108Q114 120 120 124Q126 120 120 108',
+    role: 'accent',
+  },
+  {
+    d: 'M39 104L55 125L65 129L79 120M45 114L36 129L28 132M87 124L92 134L107 138',
+  },
+  { d: 'M45 131L65 146L77 147L85 139', role: 'soft' },
+]
+
+// Wado held across the jaw. The wrapped hilt ends below the earrings.
+const WADO_GRIP: Stroke[] = [
+  { d: 'M2 75L30 86L26 95Q9 86 2 75Z' },
+
+  { d: 'M20 106Q22 88 35 78L40 81Q28 94 25 108Z' },
+
+  { d: 'M35 88L94 111L89 124L29 99Z' },
+  { d: 'M38 90L44 105L57 97L63 113L76 105L81 120' },
+]
+
+const ZORO_TWO: Stroke[] = [
+  ...ZORO,
+  ...WADO_GRIP,
+  { d: 'M5 111Q25 134 50 152L43 160Q14 137 5 111Z' },
+
+  { d: 'M35 168Q39 153 56 145L60 149Q46 158 40 172Z' },
+  { d: 'M52 156L76 180L68 189L43 165ZM57 162L56 177L69 173' },
+]
+
+const ZORO_TRIO: Stroke[] = [
+  ...ZORO_TWO,
+  { d: 'M157 109Q148 133 115 158L107 150Q135 132 157 109Z' },
+
+  { d: 'M99 157L82 178L91 186L108 165ZM96 162L96 178L87 173' },
+]
+
+const NAMI_BOB: Stroke[] = [
+  {
+    d: 'M83 23C67 14 35 25 26 55Q19 81 27 102Q29 115 15 125L28 123L21 136Q41 131 46 115L44 133L58 115',
+  },
+  {
+    d: 'M82 23Q116 15 129 56Q131 83 145 99L131 92Q135 115 145 119Q134 120 125 112L133 131L107 120',
+  },
+  {
+    d: 'M30 92Q39 85 51 49Q47 67 46 83Q63 70 68 42Q69 57 62 72Q76 64 79 36Q88 54 79 71Q97 61 92 42Q100 56 98 70Q106 61 102 49Q117 66 119 95',
+    role: 'accent',
+  },
+  {
+    d: 'M32 72Q34 42 57 32M55 47L66 31M96 35Q120 44 124 78M116 47Q127 58 128 79',
+    role: 'soft',
+  },
+  { d: 'M45 85Q31 75 38 96L48 102Q55 119 86 132Q94 133 111 110L116 88' },
+  {
+    d: 'M43 89L47 97M89 87L95 99L90 100M62 80Q68 76 74 79M99 77L108 76',
+    role: 'soft',
+  },
+  { d: 'M64 121Q66 136 50 140L30 146M98 126L102 137L126 145' },
+  { d: 'M41 101L32 118M48 109Q56 123 48 134M118 90Q115 112 123 118' },
+  { d: 'M108 119l-6 10M113 120l-6 11M118 125l-5 8', role: 'ambient' },
+]
+
+const NAMI_CHART: Stroke[] = [
+  {
+    d: 'M36 149H111C126 149 126 165 117 165H49C35 165 35 151 44 154Q51 157 45 162M36 149Q27 151 29 163L35 180H130L122 161',
+  },
+  { d: 'M51 174L66 169L82 175L93 170M110 154Q117 157 112 164', role: 'soft' },
+]
+
+const NAMI_LONG: Stroke[] = [
+  {
+    d: 'M82 22C49 13 25 43 23 72C22 105 3 109 14 140Q22 157 13 164Q35 162 25 132Q23 118 36 107',
+  },
+  {
+    d: 'M80 22Q117 10 131 55C137 81 150 100 141 120Q134 133 149 140Q123 143 129 120Q134 110 126 86',
+  },
+  {
+    d: 'M37 83Q51 76 68 41Q67 64 58 74Q83 56 81 33Q101 48 109 73L108 53Q124 74 119 101',
+    role: 'accent',
+  },
+  { d: 'M32 78Q32 47 59 33M49 53L39 74M94 30Q121 39 130 80', role: 'soft' },
+  { d: 'M45 85Q31 75 38 96L48 102Q55 119 86 132Q94 133 111 110L116 88' },
+  {
+    d: 'M43 89L47 97M89 87L95 99L90 100M62 80Q68 76 74 79M99 77L108 76',
+    role: 'soft',
+  },
+  { d: 'M64 121Q66 136 50 140L32 152M98 126L102 137L126 149' },
+  {
+    d: 'M37 99Q43 109 34 125Q30 135 36 141M47 102C42 121 66 119 53 154M117 95Q109 111 119 126L122 142',
+  },
+  { d: 'M108 116Q106 128 113 133M38 150L42 160M104 145L108 156', role: 'soft' },
+  { d: circle(42, 101, 3) },
+]
+
+const CLIMA_POLES: Stroke[] = [
+  { d: 'M18 178L140 162L141 171L19 187ZM58 173L59 182M99 168L100 177' },
+  { d: 'M23 179L24 185M135 164L136 171', role: 'soft' },
+]
+
+const GROW_STAFF: Stroke[] = [
+  ...NAMI_LONG,
+  { d: 'M34 176L122 165L123 175L35 186Z' },
+  { d: `${circle(24, 182, 10)} ${circle(134, 169, 11)}` },
+  { d: 'M62 173L69 181L75 171L83 180L89 169L96 177', role: 'soft' },
+]
+
+const ZEUS_STAFF: Stroke[] = [
+  ...NAMI_LONG,
+  { d: 'M24 176L100 167L101 177L25 186Z' },
+  {
+    d: `${circle(16, 182, 8)} M102 174C91 169 94 155 108 155C109 141 131 138 134 152C154 146 159 173 141 175Q122 185 102 174Z`,
+  },
+  { d: 'M116 158Q127 164 138 157', role: 'soft' },
+]
+
+const SANJI_FRINGE: Stroke[] = [
+  {
+    d: 'M35 105C7 44 61 12 96 30C129 27 143 67 120 118L114 95L103 122L99 97L82 114Q105 67 87 49Q77 68 42 79L48 62Q35 75 35 105Z',
+  },
+  {
+    d: 'M76 37Q48 38 38 62M98 42Q117 66 108 95M111 45Q127 65 121 84',
+    role: 'soft',
+  },
+  { d: 'M71 91Q36 72 46 94C50 103 61 97 55 91', role: 'accent' },
+  { d: 'M35 103Q21 92 32 114L44 121L45 128M50 137L77 154L98 141L110 122' },
+]
+
+const SANJI_SMOKE: Stroke[] = [
+  { d: 'M62 125L17 135L19 142L64 130Z' },
+  { d: 'M27 133L29 139M14 128C1 115 24 107 12 92', role: 'soft' },
+]
+
+const SANJI_LATER: Stroke[] = [
+  ...moved(SANJI_FRINGE, 'translate(160 0) scale(-1 1)'),
+  { d: 'M101 127L140 137L139 143L99 133Z' },
+  { d: 'M130 135L129 140M143 131C156 113 132 108 148 89', role: 'soft' },
+  { d: 'M73 144L71 155M80 146L80 158M87 145L89 155' },
+]
+
+const IFRIT: Stroke[] = [
+  {
+    d: 'M42 183C26 173 34 161 38 154Q39 168 54 168L51 157Q73 180 92 161L89 172Q116 171 119 151Q136 173 113 184Z',
+  },
+  { d: 'M59 181Q71 171 80 181L101 176', role: 'soft' },
+]
+
+const USOPP: Stroke[] = [
+  { d: 'M48 77Q54 24 108 36Q135 40 139 77L101 85L91 74Z' },
+  {
+    d: 'M60 59Q96 51 130 66M74 43l6 8M97 42l8 11M115 49l7 10M64 67l6 6M87 62l7 8',
+    role: 'soft',
+  },
+  { d: 'M137 72Q156 45 154 86L141 81Q161 97 146 112L137 86' },
+  {
+    d: 'M52 76L49 94L9 99Q1 104 9 110L48 109L52 126Q54 142 83 137L98 125',
+    role: 'accent',
+  },
+  {
+    d: 'M98 88Q114 76 112 94Q109 106 98 105M120 82Q149 90 132 111Q144 131 119 130Q114 149 98 131',
+  },
+  { d: 'M122 95Q133 103 121 108M112 115Q122 117 114 126', role: 'soft' },
+]
+
+const USOPP_FORK: Stroke[] = [
+  {
+    d: 'M20 154L56 163L87 149L91 155L63 170L87 188L80 193L54 173L19 163ZM88 157L84 185',
+  },
+]
+
+const KABUTO_FORK: Stroke[] = [
+  {
+    d: 'M16 167H99L125 144M99 167L138 157M99 167L139 177M99 167L124 191M99 167H118',
+  },
+  {
+    d: 'M126 145L138 157L139 177L124 191M28 161V173M40 161V173M52 161V173',
+    role: 'soft',
+  },
+]
+
+const SOGEKING_PLATE: Stroke[] = [
+  {
+    d: 'M59 55L74 10L78 50Q98 52 105 70L148 45L108 92Q98 127 77 138Q51 132 40 96L8 62L42 73Q47 61 59 55Z',
+    role: 'accent',
+  },
+  { d: 'M42 79L102 77M44 91L103 89M72 86L15 108L73 98' },
+  { d: 'M54 68Q78 48 94 71M62 113L77 127L91 108', role: 'soft' },
+  { d: 'M95 95l5 4M91 102l5 4M86 109l5 4', role: 'ambient' },
+]
+
+const USOPP_WATER: Stroke[] = [
+  {
+    d: 'M8 152q12-9 24 0t24 0t24 0t24 0t24 0t24 0M11 174q12-8 24 0t24 0t24 0t24 0t24 0t24 0',
+    role: 'soft',
+  },
+]
+
+const SHANKS: Stroke[] = [
+  {
+    d: 'M83 25C55 3 21 29 20 64Q18 89 9 99L24 96L19 112L36 100M82 25C106 4 142 30 134 79Q132 101 148 109L132 105L139 121L113 110',
+  },
+  {
+    d: 'M79 33Q63 43 37 93L43 68L24 87Q32 46 65 30M80 33Q89 51 115 66L105 48Q134 63 120 108L112 89',
+  },
+  {
+    d: 'M35 48Q49 21 71 28M91 30Q120 17 128 57M93 37L109 49M58 48Q41 78 56 101M46 46L34 68',
+    role: 'soft',
+  },
+  { d: 'M38 91L43 113L68 139L80 140L105 122L113 97Q126 91 119 80L111 87' },
+  { d: 'M54 76L65 78M78 77L101 70' },
+  { d: 'M69 81L61 101L70 104M110 110L105 115', role: 'soft' },
+  {
+    d: 'M85 47L84 66L79 97M95 53L93 71L87 105M105 59L101 82L97 96',
+    role: 'accent',
+  },
+  {
+    d: 'M49 109l3 9M55 113l4 10M62 118l4 10M70 125l2 9M78 124v10M85 121l-1 10M93 115l-2 10M101 110l-2 9',
+    role: 'ambient',
+  },
+  {
+    d: 'M45 118L21 136L9 154L37 143L47 151L51 125M104 125L108 144L125 132L148 135L117 115',
+  },
+  { d: 'M40 130L33 137M119 124L132 130', role: 'soft' },
+]
+
+const SHANKS_SWORD: Stroke[] = [
+  {
+    d: 'M13 172L51 164L54 174L16 181ZM51 156L58 181M56 163Q106 155 150 142Q141 162 57 174Z',
+  },
+  { d: 'M23 170L29 177L34 168L41 175L45 166M67 168L119 156', role: 'soft' },
+]
+
+const SMOKER_HEAD: Stroke[] = [
+  {
+    d: 'M28 77L19 51L25 53L17 39L25 39Q14 29 24 20L40 27L36 16L53 24Q52 10 69 14L67 21Q84 7 97 14L90 19Q108 14 112 26L107 27L118 34L113 43L121 48L115 76L106 73L100 50L87 53L82 45L74 51L65 44L57 51L51 45L39 49L34 76Z',
+  },
+  {
+    d: 'M29 30L36 42M45 25L54 40M63 21L68 37M84 21Q76 26 79 38M100 25L90 39M109 35L99 43',
+    role: 'soft',
+  },
+  { d: 'M105 55l9-5M107 61l7-4M108 68l6-4', role: 'ambient' },
+  {
+    d: 'M29 76Q10 55 18 86L31 98L38 116L49 126L81 133L98 120M108 101L111 92Q125 83 117 70',
+  },
+  { d: 'M37 62L63 75L59 76L42 70M76 74L100 61L95 68L81 76' },
+  {
+    d: 'M68 76L71 98L62 99M47 86L41 95L44 105M87 85L96 93L95 100',
+    role: 'soft',
+  },
+  {
+    d: 'M71 103L146 95L148 106L73 110ZM71 115L145 114L144 126L71 121Z',
+    role: 'accent',
+  },
+  {
+    d: 'M121 98L123 108M127 98L129 107M119 115V124M125 115V124M139 96L141 106M137 115V125',
+    role: 'soft',
+  },
+  {
+    d: 'M26 96L14 93L17 104L5 110L14 118L4 131L19 132L13 147L30 142L35 157L45 146L63 156L42 123M103 126L83 155L103 149L113 157L121 144L141 148L135 135L151 132',
+  },
+  { d: 'M23 113L30 131L36 127M110 139L117 133L128 139', role: 'soft' },
+]
+
+const SMOKE_PLUME: Stroke[] = [
+  {
+    d: 'M137 91Q126 80 136 62Q143 49 129 40L121 28L120 16Q124 9 131 14Q135 5 141 12Q148 7 150 16Q157 13 157 21V34L148 45Q160 62 149 77Q142 84 152 92M131 14V22M141 12V21M150 16V22M156 24H136Q130 30 142 33H148',
+  },
+]
+
+const JITTE_ROD: Stroke[] = [
+  { d: 'M14 174H145V183H14ZM51 174V160H88V166H59V174' },
+  { d: 'M22 175l6 7M32 175l6 7M42 175l6 7', role: 'soft' },
+]
+
+const JITTE_BREAK: Stroke[] = [
+  {
+    d: 'M14 174H95L89 179L95 183H14ZM51 174V160H88V166H59V174M111 177L105 182L111 187L149 177L147 168Z',
+  },
+  { d: 'M22 175l6 7M32 175l6 7M42 175l6 7', role: 'soft' },
+]
+
+const SMOKER_POWER: Stroke[] = [...SMOKER_HEAD, ...SMOKE_PLUME, ...JITTE_ROD]
+
+const SMOKER_SNAPPED: Stroke[] = [
+  ...SMOKER_HEAD,
+  ...SMOKE_PLUME,
+  ...JITTE_BREAK,
+]
+
+const KOBY_GLASSES: Stroke[] = [
+  {
+    d: `${circle(54, 91, 23)} ${circle(106, 91, 23)} M77 90Q80 87 83 90M31 87L21 80M129 87L139 80`,
+  },
+  { d: 'M37 89Q38 79 48 76M89 89Q90 79 100 76', role: 'soft' },
+]
+
+const KOBY_BANDANNA: Stroke[] = [
+  ...moved(KOBY_GLASSES, 'translate(12 -27) scale(.8)'),
+  {
+    d: 'M25 67Q22 27 61 20Q80 15 98 21L92 9L111 21L129 17L121 27Q139 36 137 69L146 80L132 78L141 92L123 87',
+  },
+  {
+    d: 'M25 50L36 45M51 28Q76 21 98 28M116 44L133 51M24 68Q78 62 134 72M26 54L22 77L40 67M115 69L120 56L133 62',
+    role: 'accent',
+  },
+  { d: 'M43 32l4 5M72 31l5 4M82 34l4-5M31 58l6 2M124 66l-4 1', role: 'soft' },
+  {
+    d: 'M34 67L40 82L44 70L55 74L66 66M94 69L103 81L107 71L116 86M37 76L36 103L44 123L60 137L79 139L111 117L118 98C135 98 136 68 119 83',
+  },
+  { d: 'M45 78L61 83M76 83L99 74M65 85L59 102L66 104' },
+  { d: 'M121 90L126 84M103 118L99 133', role: 'soft' },
+  { d: 'M34 108L14 119L31 148L48 132M111 111L144 119L126 143L97 149L110 124' },
+  { d: 'M23 121L32 134M132 123L118 134', role: 'soft' },
+]
+
 export const eastBlueArt = {
   // The drifting barrel (episode 1, chapter 2), caught in a breaking swell.
   'romance-dawn': [
@@ -689,20 +848,33 @@ export const eastBlueArt = {
   // it, in `eastBlueRedrawn`.
   'monkey-d-luffy': LUFFY_HAT,
 
-  // A mop leaning by a wooden bucket: the strands of the mop head in pink,
-  // the bucket's rim seen round with the water inside and its far wall
-  // hatched, two staves and two hoops. The chore boy cleans Alvida's ship in
-  // episode 1. The mop gives way to his bandanna from 314, in `eastBlueRedrawn`.
+  // Alvida’s ship (episode 1). Round glasses under a pink fringe.
   'koby': [
-    { d: 'M106 22 L67.4 119.6 M109.6 23.4 L71 121' },
-    { d: 'M60 116 L76 123.6 L73 130.6 L57 123 Z' },
+    { d: 'M29 105Q17 96 24 85' },
     {
-      d: 'M59 125 C52 142 50 158 44 172 M63 127 C59 144 60 160 56 174 M67 129 C66 146 70 160 68 174 M71 130 C73 146 80 158 82 170',
+      d: 'M29 105C16 58 41 22 72 26Q57 39 61 63L53 50L50 60L41 54L36 68M72 26C121 11 143 66 129 111L116 86L112 52L104 62L101 46L93 57Q97 40 72 26Z',
       role: 'accent',
     },
-    ...KOBY_BUCKET,
-    shadow(92, 182, 52),
+    {
+      d: 'M47 42L43 53M56 35L51 48M103 35L111 48M117 53Q124 66 124 86',
+      role: 'soft',
+    },
+    { d: 'M66 27Q54 9 44 17Q58 16 63 29M73 24Q80 8 91 14L82 23' },
+    ...moved(KOBY_GLASSES, 'translate(11 -2) scale(.8 .9)'),
+    {
+      d: 'M26 70L28 104Q18 120 31 130Q67 157 105 137L117 125Q131 128 133 114Q131 103 120 112L114 96L111 86',
+    },
+    { d: 'M114 72L127 107M109 80L121 110' },
+    {
+      d: 'M63 91L57 101L66 102M40 107L34 111M95 105L103 109M124 114L121 120M62 64L68 58M73 59L80 64',
+      role: 'soft',
+    },
+    { d: 'M61 145L60 155L21 171L12 184M96 141L97 152L137 167L149 183' },
+    {
+      d: 'M60 155L72 181L97 152M18 178L54 162L71 189L102 159L141 175M72 181V193',
+    },
   ],
+
   // Her iron mace on its side: the long grip with the ring at its end, the
   // head swelling into a studded barrel with its collar and end seen round,
   // spikes along both edges and off the end, the studs facing the reader as
@@ -737,35 +909,30 @@ export const eastBlueArt = {
     },
     shadow(104, 178, 44),
   ],
-  // The deck of the execution platform in 3/4, its planks and its far side
-  // hatched, and the executioners' two blades crossed above it, their shafts in
-  // red. He dies on it at the start of episode 1 and chapter 1.
+  // Loguetown scaffold, episode 1. Tousled hair, sweeping moustache and the
+  // execution blades.
   'gold-roger': [
     {
-      d: 'M14 124 H120 L146 104 H40 Z M14 124 V142 H120 V124 M120 142 L146 122 V104',
+      d: 'M34 97L12 87L23 73L9 55L34 53L27 29L49 37L60 13L78 25L95 10L105 33L130 26L126 48L149 52L137 74L151 91L126 98L113 69L104 83L88 59L67 79L59 61L42 84L36 72Z',
     },
+    { d: 'M32 64L46 47M75 41L84 33M112 44L119 55', role: 'soft' },
     {
-      d: 'M41 124 L67 104 M67 124 L93 104 M93 124 L119 104 M14 133 H120',
-      role: 'soft',
+      d: 'M80 110C57 84 19 143 8 100C4 158 63 126 80 119C97 126 156 158 152 100C141 143 103 84 80 110Z',
+      role: 'accent',
     },
+    { d: 'M48 132L71 146H89L112 132' },
+    { d: 'M60 130l4 5M73 130l3 8M86 130l-2 8M99 130l-4 5', role: 'ambient' },
     {
-      d: 'M124 134.8 l18 -13.8 M124 128 l18 -13.8 M124 121.2 l18 -13.8',
-      role: 'ambient',
+      d: 'M17 139L109 185L104 192L27 151ZM143 139L86 173M133 151L95 178M82 181L55 193L51 187L73 176',
     },
-    shadow(80, 152, 66),
-    { d: 'M10 12 L44 44 M152 22 L116 50', role: 'accent' },
-    { d: 'M39.9 48.4 L48.1 39.6 M112.3 45.3 L119.7 54.7' },
-    {
-      d: 'M42.9 47.4 L86.8 94.5 L100 104 L91.2 89.9 L47.3 42.7 M112.9 48.4 L67.4 94.1 L58 108 L71.3 99.1 L116.8 53.4',
-    },
-    { d: 'M45.1 45 L89 92.2 M114.8 50.9 L69.4 96.6', role: 'soft' },
   ],
-  // His three swords in their sheaths, the middle one in green, each guard
-  // seen as an oval across its sheath and each grip wrapped in diamonds.
-  // He is tied to a post at the Shells Town base in episode 2; Luffy brings
-  // all three from the base, and Zoro says he uses three, on the last page
-  // of chapter 5 (episode 3). Mihawk breaks two at 24, in `eastBlueRedrawn`.
-  'roronoa-zoro': ZORO_THREE,
+
+  // Three-sword style at Shells Town (episode 3). The two drawn blades
+  // flank Wado, with the third sword’s guard changing as he trades it.
+  'roronoa-zoro': [
+    ...ZORO_TRIO,
+    { d: 'M96 144Q112 148 122 165L117 169Q110 156 92 149Z' },
+  ],
 
   // A Marine base: a crenellated tower with its pennant, and the post in the
   // yard that a pirate hunter was tied to.
@@ -887,39 +1054,8 @@ export const eastBlueArt = {
     },
     { d: 'M-4 156 H164', role: 'ambient', dashed: true },
   ],
-  // The sword he wore in Foosha, sheathed on the tavern counter, its round
-  // guard in red and its wrapped grip towards the reader, the sheath's
-  // underside hatched; a tankard of grog with its head of foam at the back. His
-  // crew drinks at Makino's bar in episode 4. Gryphon takes the sword's place
-  // from 151, in `eastBlueRedrawn`.
-  'shanks': [
-    { d: 'M2 92 H56 M96 92 H158', role: 'ambient' },
-    { d: 'M2 162 H158' },
-    { d: 'M2 176 H158', role: 'ambient' },
-    { d: 'M60 96 V56 M92 56 V96 M60 96 Q76 102 92 96' },
-    { d: ellipse(76, 56, 16, 4.5) },
-    { d: 'M60 70 Q76 76 92 70 M60 86 Q76 92 92 86', role: 'soft' },
-    { d: 'M60 64 C46 64 44 88 60 90' },
-    { d: 'M59 54 q2 -8 9 -6 q4 -6 11 -2 q6 -4 10 2 q4 3 2 7', role: 'soft' },
-    shadow(78, 101, 20),
-    {
-      d: 'M45 135.9 Q95.6 111.7 143.1 95.7 Q152 96.5 147.8 104.6 Q100.1 122.8 49.1 146.1',
-    },
-    {
-      d: 'M59.7 140.2 L60.6 134.5 M76.4 133.5 L77.3 127.7 M93.1 126.7 L94 121 M109.8 120 L110.7 114.2 M126.5 113.3 L127.4 107.5 M141.3 107.3 L142.2 101.5',
-      role: 'ambient',
-    },
-    { d: 'M52.1 137.4 Q97.5 116.3 139.1 101.7', role: 'soft' },
-    {
-      d: 'M46.6 141.2 C49.3 147.9 50 153.8 48.2 154.6 C46.5 155.3 42.8 150.5 40.1 143.8 C37.4 137.2 36.7 131.2 38.5 130.5 C40.3 129.7 43.9 134.5 46.6 141.2 Z',
-      role: 'accent',
-    },
-    { d: 'M38.4 139.7 L10.4 151.5 Q6.3 157.5 13.4 159 L41.8 148' },
-    {
-      d: 'M36.3 141.1 L35.6 150 L28.9 144 L28.2 153 L21.5 147 L20.8 156 L14.1 150',
-      role: 'soft',
-    },
-  ],
+  // Foosha, episode 4. Loose centre part and three scars above his sword.
+  'shanks': [...SHANKS, ...SHANKS_SWORD],
 
   // A windmill on a hill, a house beside it, a fence along the road.
   'foosha-village': [
@@ -1097,16 +1233,9 @@ export const eastBlueArt = {
     ...moved(BUGGY_JOLLY_ROGER, 'translate(80 133) scale(1.15)'),
   ],
 
-  // The sea chart she ran off with, half unrolled towards the reader, its
-  // coastline and island in orange. She has just stolen it from Buggy in
-  // episode 5. Each Clima-Tact she carries stands over a small copy of the
-  // chart from 117, in `eastBlueRedrawn`.
-  'nami': [
-    ...NAMI_CHART_BODY,
-    ...NAMI_CHART_DETAIL,
-    { d: NAMI_COAST, role: 'accent' },
-    shadow(80, 176, 62),
-  ],
+  // Orange Town (episode 5). A windswept bob above the rolled edge of the
+  // stolen chart.
+  'nami': [...NAMI_BOB, ...NAMI_CHART],
 
   // A row of house fronts by the sea, the middle roof broken open by a Buggy
   // Ball, the end house turning its side away, and the Buggy Pirates' Jolly
@@ -1288,14 +1417,9 @@ export const eastBlueArt = {
       role: 'ambient',
     },
   ],
-  // His slingshot, the band drawn straight back with a lead ball in its
-  // pouch and a second ball on the ground, its far side in shade: the fork
-  // with the thickness of its arms, the far face of the arm and the grip
-  // hatched, the grip wrapped. Episode 9 shows it on him, and he knocks out
-  // the mansion's guards with it in chapter 27 (episode 11), in the same
-  // arc. Into the sea at 33 and back out of it at 34, then Sogeking's mask
-  // from 258, Kabuto from 274 and Kuro Kabuto from 517, in `eastBlueRedrawn`.
-  'usopp': USOPP_SLINGSHOT,
+  // Syrup Village. Long nose in profile, patterned headscarf, curls and the
+  // fork of his slingshot.
+  'usopp': [...USOPP, ...USOPP_FORK],
 
   // A mansion on a hill, its gate at the foot, a path down to the shore.
   'syrup-village': [
@@ -1648,26 +1772,11 @@ export const eastBlueArt = {
     { d: circle(30, 122, 5) },
     ...SEA.slice(1),
   ],
-  // A chef's knife, and a lit cigarette left on the table in front of it, its
-  // smoke curling up past the blade in his colour. He is the Baratie's sous
-  // chef in episode 20, never without a cigarette. The flame lights on the
-  // point from 298, the Raid Suit's cape goes behind it from 925 and the
-  // flame burns taller from 1061, in `eastBlueRedrawn`.
+  // Baratie, episode 20. Side-swept fringe, spiral brow and cigarette.
   'sanji': [
-    ...SANJI_KNIFE,
-    {
-      d: 'M85.5 174.1 L115.5 166.1 M86.5 177.9 L116.5 169.9 M85.5 174.1 Q83.6 176.6 86.5 177.9',
-    },
-    {
-      d: 'M93.3 172 L94.3 175.8 M115.5 166.1 Q118.4 167.4 116.5 169.9',
-      role: 'soft',
-    },
-    {
-      d: 'M119 166 C132 156 120 144 134 132 C146 122 136 110 148 98',
-      role: 'accent',
-    },
-    { d: 'M128 154 C138 146 132 138 140 130', role: 'accent' },
-    shadow(80, 186, 44),
+    ...SANJI_FRINGE,
+    ...SANJI_SMOKE,
+    { d: 'M42 150L65 174L78 163L91 174L114 145M69 171L75 182H84L89 172' },
   ],
 
   // A restaurant that is also a ship: a hull with portholes, the dining
@@ -1882,30 +1991,22 @@ export const eastBlueArt = {
     { d: 'M131 131 Q136 134 137 140', role: 'soft' },
     shadow(84, 192, 52),
   ],
-  // Yoru on the diagonal: the curved black blade hatched along its length,
-  // the long crossguard forked at both ends in his colour, the wrapped grip and
-  // the stone of the pommel. He draws it on Zoro in episode 24.
+  // Baratie, episode 24. Plumed hat, pointed sideburns and the crucifix
+  // pendant.
   'dracule-mihawk': [
+    { d: 'M38 68L51 27Q81 13 109 27L119 63M44 52Q80 41 117 52' },
+    { d: 'M7 56Q69 88 153 48Q133 106 7 76ZM7 56V76' },
     {
-      d: 'M50.8 134 L129.4 68.1 Q142.6 55.8 146.2 43.3 Q149.7 61.5 138.6 79.1 L57.1 141.6 Z',
-    },
-    { d: 'M55.3 133.8 L131.1 70.1 Q141.6 60.2 144.4 49.6', role: 'soft' },
-    {
-      d: 'M63.5 135.1 L64.1 127.5 M72 128.5 L72.4 120.6 M80.6 121.9 L80.7 113.6 M89.1 115.3 L88.9 106.7 M97.7 108.7 L97.2 99.7 M106.3 102.1 L105.5 92.8 M114.8 95.5 L113.8 85.9 M123.4 88.9 L122 78.9 M132 82.3 L130.3 72 M139.9 75.1 L138.3 64.7 M145.4 67.5 L143.6 58.4',
-      role: 'ambient',
-    },
-    {
-      d: 'M32.8 112.6 L74.5 162.3 M28.7 116.1 L70.4 165.7 M32.8 112.6 Q32.1 106.2 33.7 102.5 M28.7 116.1 Q22.5 114.3 18.6 115.2 M74.5 162.3 Q80.7 164.1 84.6 163.2 M70.4 165.7 Q71.1 172.2 69.5 175.9 M32.8 112.6 L28.7 116.1 M74.5 162.3 L70.4 165.7',
+      d: 'M107 64C107 18 143 2 153 14L140 19L148 23L130 28L138 30Q119 40 107 64Z',
       role: 'accent',
     },
-    { d: 'M47.2 138.2 L16.9 163.6 M51.8 143.7 L21.5 169.1' },
+    { d: 'M107 65Q117 26 141 17M25 72Q76 86 122 70', role: 'soft' },
     {
-      d: 'M44.5 140.5 L44.9 149.5 L36.2 147.4 L36.7 156.4 L27.9 154.4 L28.4 163.4 L19.6 161.3 M49.1 146 L40.3 144 L40.8 152.9 L32 150.9 L32.5 159.9 L23.8 157.8 L24.3 166.8',
-      role: 'soft',
+      d: 'M42 84L51 121L54 92M118 82L109 121L106 92M61 113L77 107M83 107L99 113M67 124L80 147L93 124L80 130Z',
     },
-    { d: 'M9.5 174.5 A6.3 6.3 -40 1 0 19.2 166.4 A6.3 6.3 -40 1 0 9.5 174.5' },
-    { d: 'M11.1 170.8 Q11.4 168.3 13.7 166.9', role: 'soft' },
-    shadow(84, 184, 54),
+    { d: 'M44 116L72 152M116 116L88 152' },
+    { d: 'M76 149H84V157H97V165H84V188H76V165H63V157H76Z' },
+    { d: 'M55 35l5 10M64 32l5 11M73 30l5 12', role: 'ambient' },
   ],
 
   // Arlong Park from the sea (episode 31, chapter 69).
@@ -2172,43 +2273,12 @@ export const eastBlueArt = {
     { d: 'M4 151 H156', role: 'ambient' },
     ...SEA.slice(1),
   ],
-  // His two cigars lit together, laid crossed in 3/4: banded at the head,
-  // hatched underneath, burning to ash at the other end, with smoke curling
-  // off both. He has them in his mouth when he is introduced in episode 49.
-  // His jitte joins them from 52 (ch. 98), in `eastBlueRedrawn`.
+  // Loguetown (49). Two cigars, a swept-back crop and a fleece collar.
   'smoker': [
-    {
-      d: 'M42.8 163 L127.3 111.9 M33 146.7 L117.5 95.7 M42.8 163 A9.5 7.6 58.9 0 1 33 146.7',
-    },
-    {
-      d: 'M129 148.7 L98.9 130.5 M78.2 118 L44.5 97.7 M119.2 165 L80.5 141.6 M59.8 129.1 L34.7 113.9 M129 148.7 A9.5 7.6 -58.9 0 1 119.2 165',
-    },
-    {
-      d: 'M53.4 156.6 A9.5 3.8 58.9 0 0 43.6 140.3 M61.1 152 A9.5 3.8 58.9 0 0 51.2 135.7 M118.4 142.3 A9.5 3.8 -58.9 0 1 108.6 158.6 M110.8 137.7 A9.5 3.8 -58.9 0 1 100.9 154',
-      role: 'soft',
-    },
-    {
-      d: 'M73.3 144 L75.2 137.3 M83.4 137.9 L85.3 131.2 M93.5 131.8 L95.3 125.1 M103.5 125.7 L105.4 119.1 M113.6 119.6 L115.5 113 M92.5 148.3 L90.7 141.6 M54.1 125.1 L52.3 118.4 M46.5 120.5 L44.6 113.8',
-      role: 'ambient',
-    },
-    {
-      d: 'M127.3 111.9 L135.5 105.9 L136.4 100.9 L132.5 98.8 L132.7 93.7 L127.1 91 L117.5 95.7 M127.3 111.9 A9.5 3.8 58.9 0 0 117.5 95.7',
-      role: 'accent',
-    },
-    {
-      d: 'M44.5 97.7 L35.4 93.3 L30.5 94.8 L30.5 99.2 L25.9 101.4 L26.1 107.6 L34.7 113.9 M44.5 97.7 A9.5 3.8 -58.9 0 1 34.7 113.9',
-      role: 'accent',
-    },
-    {
-      d: 'M135.9 90.3 C146.9 78.3 128.9 68.3 137.9 55.3 C144.9 45.3 133.9 36.3 139.9 30.3',
-      role: 'soft',
-    },
-    {
-      d: 'M26.1 92.3 C15.1 80.3 33.1 70.3 24.1 57.3 C17.1 47.3 28.1 38.3 22.1 32.3',
-      role: 'soft',
-    },
-    shadow(80, 174, 52),
+    ...SMOKER_HEAD,
+    { d: 'M145 90C157 72 123 71 139 51Q151 37 135 28', role: 'soft' },
   ],
+
   // Shigure in its sheath, laid on the diagonal: the wrapped grip, the
   // four-petalled guard in 3/4, the sheath's dark upper half hatched and its
   // pale lower half plain. Below it on the table lie her glasses, folded, in
@@ -2305,205 +2375,11 @@ export const eastBlueArt = {
 /** Buggy's crown, drawn upright and tipped onto the cannonball as one piece. */
 const CROWN_TILT = 'translate(6 5) rotate(-7 70 91.5)'
 
-/** Koby's bandanna, drawn at ground size and lifted, larger, over the bucket. */
-const BANDANNA_LIFT = 'translate(-1 -120) scale(1.35)'
-
-/** His bucket, moved aside from where the mop stood to sit under the bandanna. */
-const ASIDE = 'translate(10 0)'
-const MOVED_BUCKET = KOBY_BUCKET.map((s) => ({ ...s, transform: ASIDE }))
-
-/** Nami's chart, drawn at full size and set down, smaller, at the staff's foot. */
-const CHART_AT_FOOT = 'translate(90 113) scale(0.42)'
-const SMALL_CHART: Stroke[] = [
-  ...NAMI_CHART_BODY,
-  { d: NAMI_COAST, role: 'soft' } satisfies Stroke,
-].map((s) => ({ ...s, transform: CHART_AT_FOOT }))
-
-/**
- * The Grow Up Sorcery Clima-Tact leant across the box, without its knobs:
- * the shafts, the wider grip, collars at the grip and both necks, the grip's
- * seam and the far side hatched. 776 and 878 hold it; only the knobs' ink
- * and Zeus change.
- */
-const SORCERY_STAFF: Stroke[] = [
-  {
-    d: 'M35.3 159.6 L61.1 130.1 M42.1 165.5 L67.9 136 M82.1 106 L107.9 76.5 M88.9 111.9 L114.7 82.4',
-  },
-  { d: 'M61.6 126.5 L78.6 107 M71.4 135 L88.4 115.5' },
-  {
-    d: 'M58.5 127.8 Q61.1 137 70.5 138.3 M60.4 125.5 Q63.1 134.7 72.5 136 M77.5 106 Q80.1 115.1 89.6 116.5 M79.5 103.7 Q82.1 112.9 91.5 114.2',
-  },
-  {
-    d: 'M37.3 154.3 Q38.8 162.5 47.1 162.9 M102.9 79.1 Q104.4 87.3 112.7 87.7',
-  },
-  { d: 'M67.8 129.3 L82.2 112.7', role: 'soft' },
-  {
-    d: 'M46.7 159.8 L46.2 156 M53.9 151.5 L53.5 147.7 M61.2 143.3 L60.7 139.4 M90.6 109.5 L90.2 105.6 M97.9 101.2 L97.4 97.3 M105.1 92.9 L104.6 89 M41.8 166.1 L38.4 166.9 M41.7 170.2 L38.3 169.2 M39.5 173.8 L37.1 171.2 M123.8 72.1 L120.4 72.9 M123.7 76.2 L120.3 75.2 M121.5 79.8 L119.1 77.2',
-    role: 'ambient',
-  },
-]
-
-/** The Sorcery Clima-Tact's two round knobs, the ends that grow. */
-const SORCERY_KNOBS = `${circle(34, 168, 8.5)} ${circle(116, 74, 8.5)}`
-
-/**
- * The first Clima-Tact on the same line as the later staff: three hollow
- * poles pushed end to end, the open mouth of the top one, the bottom rim,
- * a highlight down each pole and the far side hatched, with the two sleeves
- * where the pieces join as its mark. The first Sorcery model of 517 looks
- * the same, three plain parts and no dials, so it returns there.
- */
-const CLIMA_TACT: Stroke[] = [
-  {
-    d: 'M30.6 165 L56.1 135.8 M59.7 131.6 L83.5 104.4 M87.1 100.3 L112.6 71 M37.4 171 L62.9 141.7 M66.5 137.6 L90.3 110.4 M93.9 106.2 L119.4 77',
-  },
-  { d: 'M112.6 71 Q118.3 71.4 119.4 77 Q113.7 76.6 112.6 71' },
-  { d: 'M30.6 165 Q30.6 171.9 37.4 171' },
-  {
-    d: 'M36.7 162.1 L57.2 138.6 M63 132 L84.3 107.6 M90 101 L110.5 77.5',
-    role: 'soft',
-  },
-  {
-    d: 'M43.5 163 L43 159.1 M50.1 155.5 L49.6 151.6 M56.6 148 L56.1 144.1 M71.4 131.1 L70.9 127.2 M77.9 123.6 L77.4 119.7 M84.5 116 L84 112.1 M98.4 100.1 L97.9 96.2 M105 92.5 L104.5 88.6 M111.6 85 L111.1 81.1',
-    role: 'ambient',
-  },
-  {
-    d: 'M55 134.8 Q55.8 143 64.1 142.7 M58.6 130.7 Q59.4 138.9 67.7 138.5 M55 134.8 L58.6 130.7 M64.1 142.7 L67.7 138.5 M82.3 103.5 Q83.1 111.7 91.4 111.3 M85.9 99.3 Q86.7 107.5 95 107.2 M82.3 103.5 L85.9 99.3 M91.4 111.3 L95 107.2',
-    role: 'accent',
-  },
-  ...SMALL_CHART,
-  shadow(80, 188, 56),
-]
-
-/** The Grow Up staff with its knobs in her colour, and no Zeus. */
-const GROW_UP: Stroke[] = [
-  ...SORCERY_STAFF,
-  { d: SORCERY_KNOBS, role: 'accent' },
-  ...SMALL_CHART,
-  shadow(80, 188, 56),
-]
-
-/**
- * The Grow Up staff with Zeus over its top knob, his bolt in her colour:
- * from 878, and again once he is back in the staff.
- */
-const SORCERY_WITH_ZEUS: Stroke[] = [
-  ...SORCERY_STAFF,
-  { d: SORCERY_KNOBS },
-  {
-    d: 'M69 52.5 C59.7 52.5 58.6 38.6 69 36.3 C67.8 23.5 84.1 20 88.7 28.1 C92.2 14.2 114.2 14.2 116.6 29.3 C128.2 25.8 137.4 37.4 129.3 47.9 C134 57.1 120 60.6 115.4 54.8 C108.4 61.8 94.5 61.8 88.7 56 C81.8 60.6 71.3 59.5 69 52.5 Z',
-  },
-  {
-    d: 'M72.5 47.9 C81.8 52.5 92.2 50.2 98 45.5 C105 51.3 116.6 51.3 125.8 44.4',
-    role: 'soft',
-  },
-  { d: 'M70 58 L58 76 H68 L54 98', role: 'accent' },
-  ...SMALL_CHART,
-  shadow(80, 188, 56),
-]
-
 /** Luffy's hat, smaller, hung by its string from the haft of the Elbaf axe. */
 const LUFFY_HUNG = 'translate(72 92) scale(0.46) rotate(-8 80 110)'
 
-/** The grog on the counter, kept behind whichever sword Shanks wears. */
-const SHANKS_GROG: Stroke[] = eastBlueArt.shanks.slice(0, 9)
-
-/** Smoker's two lit cigars, crossed, with their smoke, without their shadow. */
-const SMOKER_CIGARS: Stroke[] = eastBlueArt.smoker.slice(0, -1)
-
-/**
- * The near end of Smoker's jitte, lying under the cigars: the wrapped grip
- * with its rounded butt, and the hook, from its knob on the shaft out towards
- * the reader and along the shaft. Whole or broken, this end stays.
- */
-const JITTE_GRIP: Stroke[] = [
-  { d: 'M42 170.5 L10 170.5 Q5 170.5 5 175.5 Q5 180.5 10 180.5 L42 180.5 Z' },
-  {
-    d: 'M11 170.5 L15.8 180.5 L20.6 170.5 L25.4 180.5 L30.2 170.5 L35 180.5 L39.8 170.5',
-    role: 'soft',
-  },
-  {
-    d: 'M42.6 175.5 A4.4 4.4 0 1 1 51.4 175.5 A4.4 4.4 0 1 1 42.6 175.5 M45 179.7 L45 185 Q45 189 49 189 L84 189 Q87.5 189 87.5 186 M49 179.7 L49 182.5 Q49 185 52 185 L84 185',
-  },
-]
-
-/** The jitte whole, its tip hatched dark, under the cigars. */
-const SMOKER_JITTE: Stroke[] = [
-  ...SMOKER_CIGARS,
-  ...JITTE_GRIP,
-  {
-    d: 'M51.4 171.7 L152 171.7 M51.4 179.3 L152 179.3 M150.2 175.5 A1.8 3.8 0 1 1 153.8 175.5 A1.8 3.8 0 1 1 150.2 175.5',
-  },
-  { d: 'M130 171.7 L130 179.3', role: 'soft' },
-  {
-    d: 'M134 179.3 L136.5 171.7 M139 179.3 L141.5 171.7 M144 179.3 L146.5 171.7 M149 179.3 L151.5 171.7',
-    role: 'ambient',
-  },
-  shadow(80, 195, 64),
-]
-
-/** The jitte snapped in two, the tip half fallen askew, crumbs at the break. */
-const SMOKER_JITTE_BROKEN: Stroke[] = [
-  ...SMOKER_CIGARS,
-  ...JITTE_GRIP,
-  {
-    d: 'M51.4 171.7 L94 171.7 L91.5 174.1 L95.2 175.9 L92.2 177.5 L94.6 179.3 L51.4 179.3',
-  },
-  {
-    d: 'M155.3 167.3 L104.6 172.6 L107.3 174.7 L103.8 176.9 L107 178.2 L104.8 180.2 L156.1 174.8 M153.9 171.2 A1.8 3.8 -6 1 1 157.5 170.9 A1.8 3.8 -6 1 1 153.9 171.2',
-  },
-  { d: 'M133.4 169.6 L134.2 177.1', role: 'soft' },
-  {
-    d: 'M138.2 176.7 L139.9 168.9 M143.2 176.2 L144.9 168.4 M148.1 175.7 L149.8 167.8 M153.1 175.1 L154.8 167.3',
-    role: 'ambient',
-  },
-  {
-    d: 'M97 182.5 h0.01 M101.5 185 h0.01 M105 182 h0.01 M99 188.5 h0.01',
-    role: 'soft',
-  },
-  shadow(80, 195, 64),
-]
-
-// Smoker's two cigars without their thin curls: the smoke takes their place.
-const SMOKER_CIGAR_PAIR: Stroke[] = SMOKER_CIGARS.slice(0, -2)
-
-/**
- * The cigars' smoke thickened into a fist: a bank of cloud rising off both
- * ash ends and closing into a hand, knuckles up, the thumb across.
- */
-const SMOKER_SMOKE: Stroke[] = [
-  {
-    d: 'M60 74 C55 64 55 50 60 42 C62 34 70 32 74 38 C76 30 86 30 88 37 C90 31 99 31 101 38 C104 34 111 36 110 44 C112 54 108 66 102 74',
-  },
-  {
-    d: 'M74 38 Q72 45 74 50 M88 37 Q86 44 88 49 M101 38 Q99 45 100 50 M58 58 C68 52 84 52 94 56 C96 61 91 64 86 62',
-    role: 'soft',
-  },
-  {
-    d: 'M60 74 q-6 6 -14 3 q-4 8 -12 5 q-6 6 -8 10 M102 74 q6 6 14 3 q4 8 12 5 q6 6 6 8',
-  },
-  {
-    d: 'M38 98 C48 88 64 86 72 80 M88 80 C96 86 112 88 122 96 M42 84 q2 -6 8 -4 q4 2 2 6 M118 84 q-2 -6 -8 -4 q-4 2 -2 6',
-    role: 'soft',
-  },
-]
-
 /** Loguetown's houses, arcade, quay and sea, under the scaffold or its wreck. */
 const LOGUETOWN_TOWN: Stroke[] = eastBlueArt['loguetown-arc'].slice(4)
-
-/** The cigars and the smoke grown into a fist, over the whole jitte. */
-const SMOKER_SMOKE_JITTE: Stroke[] = [
-  ...SMOKER_CIGAR_PAIR,
-  ...SMOKER_SMOKE,
-  ...SMOKER_JITTE.slice(SMOKER_CIGARS.length),
-]
-
-/** The cigars and the fist of smoke, over the jitte broken in two. */
-const SMOKER_SMOKE_BROKEN: Stroke[] = [
-  ...SMOKER_CIGAR_PAIR,
-  ...SMOKER_SMOKE,
-  ...SMOKER_JITTE_BROKEN.slice(SMOKER_CIGARS.length),
-]
 
 /** The drops of blood he coughs up on the Baratie's deck, and where they land. */
 const GIN_BLOOD: Stroke[] = [
@@ -2532,128 +2408,6 @@ function leftHand(stroke: Stroke): Stroke {
 /** The left hand's knuckle, behind the right's. */
 const LEFT_KNUCKLE: Stroke[] = FULLBODY_KNUCKLE.slice(0, 4).map((stroke) =>
   leftHand(stroke),
-)
-
-/**
- * The trained Koby: the bandanna knotted into a ring with the glasses pushed
- * up on it, lifted over the bucket. From 314, and again once he is free of
- * Hachinosu.
- */
-const KOBY_TRAINED: Stroke[] = [
-  { d: ellipse(54, 140, 40, 13), role: 'accent', transform: BANDANNA_LIFT },
-  {
-    d: 'M14 140 V160 A40 13 0 0 0 94 160 V140',
-    role: 'accent',
-    transform: BANDANNA_LIFT,
-  },
-  {
-    d: 'M14 143 q-7 3 -2 8 q5 -1 2 -8 M12 150 C5 158 5 170 9 178 M14 151 C11 162 15 172 19 178',
-    role: 'accent',
-    transform: BANDANNA_LIFT,
-  },
-  {
-    d: `${circle(40, 153, 11)} ${circle(68, 153, 11)}`,
-    transform: BANDANNA_LIFT,
-  },
-  {
-    d: 'M51 151 q3 -3 6 0 M29 151 L16 142 M79 151 L92 142',
-    transform: BANDANNA_LIFT,
-  },
-  {
-    d: dots([
-      [21, 162],
-      [27, 166],
-      [54, 169],
-      [81, 166],
-      [87, 162],
-    ]),
-    role: 'soft',
-    transform: BANDANNA_LIFT,
-  },
-  ...MOVED_BUCKET,
-  shadow(86, 182, 56),
-]
-
-/** Sanji's knife with Ifrit Jambe's taller flame, from 1061. */
-const SANJI_IFRIT: Stroke[] = [
-  ...SANJI_KNIFE,
-  {
-    d: 'M114 68 C98 58 98 44 102 30 C104 38 108 42 111 44 C108 30 112 14 122 0 C122 16 130 24 132 36 C134 30 134 26 136 18 C146 34 144 52 136 62 C130 68 120 70 114 68 Z',
-    role: 'accent',
-  },
-  { d: 'M118 60 C112 52 114 44 118 32 C120 42 128 46 127 56', role: 'accent' },
-  shadow(80, 186, 44),
-]
-
-/** A stroke out of the accent: the same line, in plain ink. */
-function plain(stroke: Stroke): Stroke {
-  const { role, ...line } = stroke
-
-  return role === undefined || role === 'accent' ? line : { ...line, role }
-}
-
-/** The slingshot set down smaller beside Sogeking's mask, its band plain. */
-const SLINGSHOT_ASIDE: Stroke[] = moved(
-  USOPP_SLINGSHOT.slice(0, -1).map((stroke) => plain(stroke)),
-  'translate(54 34) scale(0.8)',
-)
-
-/**
- * Sogeking's sun mask stood on its chin: the egg of the plate in his colour
- * with its three wavy blades standing out behind it, a soft edge down each
- * blade, the band across the brow, the far cheek hatched, and no eye holes,
- * so no face.
- */
-const SOGEKING_MASK: Stroke[] = [
-  {
-    d: 'M50 92 C63 92 71 101 71 114 C71 132 61 148 50 148 C39 148 29 132 29 114 C29 101 37 92 50 92 Z',
-    role: 'accent',
-    transform: 'translate(2 54) scale(0.8)',
-  },
-  {
-    d: 'M41 94.5 C36 80 46 70 42 56 C40 48 44 40 54 34 C49 44 54 52 56 62 C58 74 54 84 59 94.5 M31.5 103 C24 94 14 98 6 94 C2 92 0 88 0 84 C6 98 12 106 20 112 C24 115 27 117 29.5 120 M68.5 103 C76 94 86 98 94 94 C98 92 100 88 100 84 C94 98 88 106 80 112 C76 115 73 117 70.5 120',
-    role: 'accent',
-    transform: 'translate(2 54) scale(0.8)',
-  },
-  {
-    d: 'M49 90 C50 82 49 74 48.5 66 M10 100 C17 102 23 106 29 111 M90 100 C83 102 77 106 71 111',
-    role: 'soft',
-    transform: 'translate(2 54) scale(0.8)',
-  },
-  {
-    d: 'M36.4 97.5 L70.4 120 M31.4 104.5 L69.4 129.6',
-    role: 'soft',
-    transform: 'translate(2 54) scale(0.8)',
-  },
-  {
-    d: 'M31 126 l4.4 -1.8 M33.2 133.5 l4.6 -1.9 M36.4 140.5 l4.4 -1.8',
-    role: 'ambient',
-    transform: 'translate(2 54) scale(0.8)',
-  },
-]
-
-/**
- * Kabuto: a staff with a five-prong fork, the band pulled back from the two
- * outer prongs around a star pellet, the dial housed where the fork meets
- * the shaft.
- */
-const USOPP_KABUTO: Stroke[] = [
-  { d: 'M80 186 V104' },
-  { d: 'M80 104 C74 84 50 70 40 42 M80 104 C86 84 110 70 120 42' },
-  { d: 'M36 40 l8 4 M124 40 l-8 4' },
-  { d: 'M80 104 C74 90 62 80 56 64 M80 104 V62 M80 104 C86 90 98 80 104 64' },
-  { d: 'M52 66 l8 -4 M76 62 h8 M100 62 l8 4', role: 'soft' },
-  { d: circle(80, 116, 7) },
-  { d: 'M74 142 h12 M74 150 h12 M74 158 h12 M74 166 h12', role: 'ambient' },
-  { d: 'M40 42 Q80 118 120 42', role: 'accent' },
-  { d: star(80, 82, 8, 3.5), role: 'accent' },
-  shadow(80, 190, 40),
-]
-
-/** Kabuto set down smaller beside Sogeking's mask, its band and star plain. */
-const KABUTO_ASIDE: Stroke[] = moved(
-  USOPP_KABUTO.slice(0, -1).map((stroke) => plain(stroke)),
-  'translate(52 40) scale(0.72)',
 )
 
 /** Yasopp's smoke, his ball on the ground and their shadow, from the pistol. */
@@ -2863,100 +2617,59 @@ export const eastBlueRedrawn: Redrawings = {
     // the town is next seen in 777 (ch. 823 p. 6).
     { episode: 777, chapter: 823, value: eastBlueArt.loguetown },
   ],
-  // The mop gone, the bucket still there: a patterned bandanna knotted into a
-  // ring, its tails hanging from the knot, and the round glasses pushed up on
-  // its front, the way Garp's trainee wears them, lifted and enlarged over
-  // the bucket. He comes back trained at Water 7 in 314 (ch. 432).
   'koby': [
-    { episode: 314, chapter: 432, value: KOBY_TRAINED },
-    // The trained Koby's bandanna and bucket, and beside them the iron ball he
-    // is chained to, dark and hatched, its chain run out to an open cuff on
-    // the ground. Blackbeard holds him on Hachinosu in 1113 (ch. 1080).
+    // The glasses sit on his bandanna.
+    { episode: 314, chapter: 432, value: KOBY_BANDANNA },
+    // The iron ball and chain.
     {
       episode: 1113,
       chapter: 1080,
       value: [
-        ...KOBY_TRAINED,
+        ...KOBY_BANDANNA,
         {
-          d: 'M18 152 a22 22 0 1 0 44 0 a22 22 0 1 0 -44 0 M26.4 145.7 A15 15 0 0 1 34.9 137.9',
+          d: `${circle(45, 170, 21)} ${ellipse(73, 170, 7, 5)} ${ellipse(98, 170, 8, 6)} M77 170H92M106 170L120 170Q121 151 141 160M120 170Q122 190 144 178`,
         },
-        {
-          d: 'M35.4 172.6 L60.6 147.4 M40.7 173.3 L61.3 152.7 M47.9 172.1 L60.1 159.9',
-          role: 'ambient',
-        },
-        {
-          d: 'M58 134 A5.5 4.2 11.7 1 0 68.8 136.2 A5.5 4.2 11.7 1 0 58 134 M77.7 142.6 A5.5 4.2 66.9 1 0 82 152.6 A5.5 4.2 66.9 1 0 77.7 142.6 M67.1 135.1 L79.3 143.8 M81.9 150.6 L82.3 165.6',
-        },
-        {
-          d: 'M95.5 170.1 A11 6.5 0 1 0 95.5 178.9 M75 175.5 A11 6.5 0 0 0 95.5 181.9',
-        },
+        { d: 'M29 168l19 19M33 161l22 24M42 157l18 19', role: 'ambient' },
       ],
     },
-    // The ball gone: he is out of the shackle by 1121 (ch. 1087).
-    { episode: 1121, chapter: 1087, value: KOBY_TRAINED },
+    // Free of the chain.
+    { episode: 1121, chapter: 1087, value: KOBY_BANDANNA },
   ],
+
   'roronoa-zoro': [
-    // Wado alone: Mihawk breaks the other two at the Baratie in 24 (ch. 51),
-    // and Zoro sheathes the one sword he has left.
-    { episode: 24, chapter: 51, value: [...WADO, ZORO_SHADOW] },
-    // Three again, his first drawing: the Loguetown sword shop gives him
-    // Kitetsu and Yubashiri in 49 (ch. 97).
-    { episode: 49, chapter: 97, value: ZORO_THREE },
-    // Two: Shu rusts Yubashiri to nothing on Enies Lobby in 309 (ch. 426),
-    // and the third place stays empty until Thriller Bark.
+    // Wado alone after the duel.
+    { episode: 24, chapter: 51, value: [...ZORO, ...WADO_GRIP] },
+    // Three again at Loguetown.
+    { episode: 49, chapter: 97, value: eastBlueArt['roronoa-zoro'] },
+    // Yubashiri rusts away.
     { episode: 309, chapter: 426, value: ZORO_TWO },
-    // Shusui: the third sword now Ryuma's black blade, its guard an octofoil
-    // and its lacquered sheath hatched dark. Ryuma throws it to Zoro at the
-    // end of 362 (ch. 467).
+    // Shusui’s lobed guard.
     {
       episode: 362,
       chapter: 467,
       value: [
-        ...sheath(-22, 'soft'),
-        ...sheath(0, 'accent'),
-        ...THIRD_SHEATH,
+        ...ZORO_TRIO,
         {
-          d: 'M98.4 129.6 Q103.1 128.4 97.3 124.8 Q97.6 120.9 91.5 120.4 Q87.2 116 84.5 118.9 Q78 116.7 80.2 121.2 Q75.5 122.4 81.3 126 Q81 129.9 87.1 130.4 Q91.4 134.8 94.1 131.9 Q100.6 134.1 98.4 129.6 Z',
+          d: 'M95 153Q86 146 96 143Q101 136 107 146Q113 142 116 153Q126 154 122 162Q127 171 116 170Q110 176 106 165Q97 167 99 159Q89 160 95 153Z',
         },
-        {
-          d: 'M92 113.2 L98.4 111.3 M95.8 104.8 L102.1 102.9 M99.5 96.4 L105.9 94.5 M103.3 88 L109.6 86.1 M107 79.6 L113.4 77.7 M110.8 71.2 L117.1 69.3 M114.5 62.8 L120.9 60.9',
-          role: 'ambient',
-        },
-        shadow(80, 176, 40),
       ],
     },
-    // Two again: Gyukimaru steals Shusui and takes it back to Ryuma's grave
-    // in 932 (ch. 936), and Zoro goes without until Enma.
+    // Shusui is taken.
     { episode: 932, chapter: 936, value: ZORO_TWO },
-    // Enma: the third sword now Oden's, Shusui left at Ryuma's grave; a
-    // trefoil guard and a trefoil cap past a ring at the sheath's end, the
-    // sageo tied at the mouth with its two tufted cords hanging free.
-    // Hitetsu hands it to Zoro in 956 (ch. 955).
+    // Enma’s trefoil guard and cords.
     {
       episode: 956,
       chapter: 955,
       value: [
-        ...sheath(-22, 'soft'),
-        ...sheath(0, 'accent'),
-        ...THIRD_SHEATH,
+        ...ZORO_TRIO,
         {
-          d: 'M91 121.6 C91.3 109.7 73.9 122.1 85.2 125.8 C74.9 131.4 94.3 140.5 91.7 128.8 C101.8 135.1 99.6 113.6 91 121.6 Z',
+          d: 'M99 156C78 151 92 135 104 146C118 132 132 160 113 160C129 178 101 179 99 156Z',
         },
-        {
-          d: 'M125.6 44.1 C125.5 49.2 132.9 43.9 128 42.4 C132.5 40 124.2 36.1 125.3 41.1 C121 38.4 121.9 47.6 125.6 44.1 Z M118.5 51.2 L125.1 54',
-        },
-        { d: 'M90 115.4 l6.6 2.6 M102 88.6 l6.6 2.6', role: 'soft' },
-        {
-          d: 'M96.6 118.9 C106.6 120.9 116.6 130.9 118.6 144.9 M96.6 118.9 C102.6 124.9 106.6 136.9 108.6 152.9',
-        },
-        {
-          d: 'M118.6 144.9 l-2.4 7 M118.6 144.9 l0.6 7.6 M118.6 144.9 l3.2 6.8 M108.6 152.9 l-2.4 7 M108.6 152.9 l0.6 7.6 M108.6 152.9 l3.2 6.8',
-          role: 'soft',
-        },
-        shadow(80, 176, 40),
+        { d: 'M114 166Q129 159 141 183M115 171Q130 171 128 193', role: 'soft' },
       ],
     },
   ],
+
   // The crown tips over the ball, hiding part of the bore.
   // The world names him one of the new Four Emperors in 1080 (ch. 1053).
   'buggy': [
@@ -2993,250 +2706,135 @@ export const eastBlueRedrawn: Redrawings = {
     },
   ],
   'nami': [
-    // Her chart, its coastline now plain, under the Arlong Pirates' Jolly Roger
-    // she wears on her shoulder: from episode 31 (ch. 69) the reader knows she
-    // is one of Arlong's crew.
+    // The sawfish mark replaces the chart.
     {
       episode: 31,
       chapter: 69,
       value: [
-        ...NAMI_CHART_BODY,
-        ...NAMI_CHART_DETAIL,
-        { d: NAMI_COAST, role: 'soft' },
-        shadow(80, 176, 62),
-        ...arlongJollyRoger('translate(80 46) scale(1.1)'),
+        ...NAMI_BOB,
+        {
+          d: 'M27 169L44 160L39 151L57 156Q77 143 93 158L107 158L111 151L116 158L124 152L128 159L144 164L93 168Q76 187 56 172L44 180L45 170ZM66 175L61 186L77 178',
+        },
+        { d: 'M72 159L78 163M84 167L89 164', role: 'soft' },
       ],
     },
-    // The chart alone again, her first drawing: Arlong's mark is gone, and
-    // she has her own tattoo over the scar, from the party after Arlong
-    // Park falls, in 44 (ch. 95).
+    // The crew mark is gone.
     { episode: 44, chapter: 95, value: eastBlueArt.nami },
-    // The first Clima-Tact, leant across the box on the line the later staff
-    // keeps: three hollow poles of blue steel pushed end to end, the two
-    // sleeves where they join in her colour, and the chart at its foot. Usopp
-    // hands it over and she first fights with it against Miss Doublefinger in
-    // 117 (ch. 190).
-    { episode: 117, chapter: 190, value: CLIMA_TACT },
-    // The Perfect Clima-Tact: the same three poles, each now ending in a ball
-    // that holds a dial, the balls at both joints and the top in her colour,
-    // a glint on each. She shows it off chasing the Puffing Tom on the
-    // Rocketman in 258 (ch. 368).
+    // Three sections of the first Clima-Tact.
+    { episode: 117, chapter: 190, value: [...NAMI_BOB, ...CLIMA_POLES] },
+    // The three dial balls.
     {
       episode: 258,
       chapter: 368,
       value: [
+        ...NAMI_BOB,
         {
-          d: 'M30.6 165 L53 139.4 M37.4 171 L59.8 145.3 M62.9 128.1 L80.3 108 M69.7 134 L87.1 113.9 M90.2 96.7 L107.7 76.7 M97 102.6 L114.5 82.6',
-        },
-        { d: 'M30.6 165 Q30.6 171.9 37.4 171' },
-        {
-          d: 'M36.7 162.1 L52 144.5 M66.5 127.9 L79.6 112.9 M93.9 96.5 L107 81.5',
-          role: 'soft',
+          d: 'M16 178L48 174M17 186L49 182M67 172L88 169M68 180L89 177M107 167L129 164M108 175L130 172',
         },
         {
-          d: 'M43.5 163 L43 159.1 M50.1 155.5 L49.6 151.6 M72.2 130.1 L71.7 126.2 M79.6 121.7 L79.1 117.8 M99.3 99.1 L98.8 95.2 M105.8 91.6 L105.3 87.7',
-          role: 'ambient',
+          d: `${circle(58, 177, 9)} ${circle(98, 173, 9)} ${circle(139, 167, 10)}`,
         },
-        {
-          d: `${circle(61.3, 136.7, 7.5)} ${circle(88.7, 105.3, 7.5)} ${circle(116, 74, 7.5)}`,
-          role: 'accent',
-        },
-        {
-          d: 'M56.5 133.5 Q57.5 131.2 60 130.8 M83.9 102.1 Q84.9 99.8 87.4 99.4 M111.2 70.8 Q112.2 68.5 114.7 68.1',
-          role: 'soft',
-        },
-        ...SMALL_CHART,
-        shadow(80, 188, 56),
       ],
     },
-    // The first Sorcery Clima-Tact of the two years: three plain parts again,
-    // no dials, so the drawing is the first Clima-Tact's. She brings it back
-    // from Weatheria and first shows it on Sabaody in 517 (ch. 598).
-    { episode: 517, chapter: 598, value: CLIMA_TACT },
-    // The Grow Up Sorcery Clima-Tact as Usopp hands it over at Zou: the staff
-    // Zeus will sit on, its two round knobs (the ends that make it grow) in
-    // her colour. First shown in 776 (ch. 822).
-    { episode: 776, chapter: 822, value: GROW_UP },
-    // The Sorcery Clima-Tact leant across the box from the ground, its round
-    // knobs at both ends, collars banding the grip and both necks, the far side
-    // hatched; Zeus heaped above the top knob as a cloud with no face, his bolt
-    // the one mark in her colour, and a small copy of her first drawing's chart
-    // at the foot. The chart is not a prop of the scene: it is her emblem as
-    // navigator and cartographer, whose dream is to draw a map of the world,
-    // carried over as Sengoku's cap and Sakazuki's braid are (#203, #207). Zeus
-    // comes out of the staff as her servant aboard the Sunny in 878 (ch. 903).
-    { episode: 878, chapter: 903, value: SORCERY_WITH_ZEUS },
-    // The staff alone again: Big Mom grabs Zeus back in 993 (ch. 985).
-    { episode: 993, chapter: 985, value: GROW_UP },
-    // Zeus back in the staff, a Homie of hers now, from 1037 (ch. 1015).
-    { episode: 1037, chapter: 1015, value: SORCERY_WITH_ZEUS },
+    // Long hair and the Sorcery Clima-Tact.
+    { episode: 517, chapter: 598, value: [...NAMI_LONG, ...CLIMA_POLES] },
+    // The extendable staff.
+    { episode: 776, chapter: 822, value: GROW_STAFF },
+    // Zeus joins her.
+    { episode: 878, chapter: 903, value: ZEUS_STAFF },
+    // Zeus leaves.
+    { episode: 993, chapter: 985, value: GROW_STAFF },
+    // Zeus settles in the staff.
+    { episode: 1037, chapter: 1015, value: ZEUS_STAFF },
   ],
+
   'usopp': [
-    // The slingshot going under in the splash, tipped over, its band slack
-    // with nothing in the pouch. Nami stabs him in Arlong Park and he is
-    // thrown into the sea to die, in 33 (ch. 74 p. 13–15).
+    // Thrown into the sea.
     {
       episode: 33,
       chapter: 74,
       value: [
-        ...moved(
-          [
-            ...USOPP_SLINGSHOT.slice(0, 1),
-            { d: 'M54 70 Q80 116 106 70', role: 'accent' },
-          ],
-          'translate(4 23) rotate(-16 80 134)',
-        ),
-        {
-          d: 'M58 158 C52 146 46 140 36 138 M64 156 C62 144 60 136 56 128 M106 156 C112 146 118 142 128 140 M100 156 C104 146 108 140 114 132',
-        },
-        {
-          d: dots([
-            [30, 132],
-            [50, 120],
-            [120, 124],
-            [136, 134],
-          ]),
-          role: 'soft',
-        },
-        ...SEA,
+        ...moved(USOPP, 'rotate(-24 80 95) translate(0 6)'),
+        ...USOPP_WATER,
       ],
     },
-    // The slingshot standing again, still dripping, a puddle
-    // spreading round its foot. He walks back into Cocoyasi soaked through,
-    // and the blood was from the hand she stabbed instead, in 34 (ch. 76
-    // p. 10).
+    // Soaked on his return.
     {
       episode: 34,
       chapter: 76,
       value: [
-        ...USOPP_SLINGSHOT.slice(0, -1),
+        ...USOPP,
+        ...USOPP_FORK,
         {
-          d: 'M48 80 q-2.6 4.7 0 5.7 q2.6 -1 0 -5.7 M46 96 q-2.2 4 0 4.8 q2.2 -0.9 0 -4.8 M115 82 q-2.6 4.7 0 5.7 q2.6 -1 0 -5.7 M117 98 q-2.2 4 0 4.8 q2.2 -0.9 0 -4.8 M80 182 q-2.4 4.3 0 5.3 q2.4 -1 0 -5.3',
-        },
-        {
-          d: 'M44 188 q36 8 72 0 q-36 -7 -72 0',
-          role: 'ambient',
-          dashed: true,
+          d: 'M29 122q-9 15 0 15t0-15M139 136q-10 18 0 18t0-18M110 165q-9 16 0 16t0-16',
+          role: 'soft',
         },
       ],
     },
-    // The slingshot dry, his first drawing again: it lights a Kaen Boshi, his
-    // fire shot, at Chew outside Arlong Park, in 38 (ch. 83).
-    { episode: 38, chapter: 83, value: USOPP_SLINGSHOT },
-    // Sogeking's sun mask stood on its chin beside the slingshot: the egg of
-    // the plate in his colour with its three wavy blades standing out behind
-    // it, a soft edge down each blade, the band across the brow, the far
-    // cheek hatched, and no eye holes, so no face. The slingshot is his first
-    // drawing, set down smaller. A stranger in the mask helps Sanji and Franky on
-    // the Sea Train in 257 (ch. 367); they see it is Usopp in 258 (ch. 368), so
-    // it opens there. Kabuto takes over at 274.
-    {
-      episode: 258,
-      chapter: 368,
-      value: [...SLINGSHOT_ASIDE, ...SOGEKING_MASK, shadow(80, 186, 64)],
-    },
-    // Kabuto set down smaller beside the mask in place of the slingshot,
-    // plain, the mask still in his colour: Sogeking carries it onto the Tower
-    // of Justice roof at the end of 274 (ch. 390), and keeps the mask on until
-    // Enies Lobby is behind him.
-    {
-      episode: 274,
-      chapter: 390,
-      value: [...KABUTO_ASIDE, ...SOGEKING_MASK, shadow(80, 186, 64)],
-    },
-    // Kabuto alone, the mask put away: he is back at Water 7 as Usopp, on
-    // Kashii's shoulder, in 313 (ch. 431).
-    { episode: 313, chapter: 431, value: USOPP_KABUTO },
-    // Kuro Kabuto: the compact slingshot of the two years, a Pop Green
-    // sprouting from the seed held in its band, the dark fork hatched down
-    // its far side. First fired at the impostor crew at 517 (ch. 598).
+    // Dry again.
+    { episode: 38, chapter: 83, value: eastBlueArt.usopp },
+    // Sogeking on the train.
+    { episode: 258, chapter: 368, value: [...SOGEKING_PLATE, ...USOPP_FORK] },
+    // Kabuto on the tower.
+    { episode: 274, chapter: 390, value: [...SOGEKING_PLATE, ...KABUTO_FORK] },
+    // The mask comes off.
+    { episode: 313, chapter: 431, value: [...USOPP, ...KABUTO_FORK] },
+    // Kuro Kabuto sprouts leaves.
     {
       episode: 517,
       chapter: 598,
       value: [
-        { d: 'M80 172 V118' },
-        { d: 'M80 118 C78 98 60 90 54 66 M80 118 C82 98 100 90 106 66' },
-        { d: 'M50 64 l8 4 M110 64 l-8 4' },
+        ...USOPP,
+        ...KABUTO_FORK,
         {
-          d: 'M66 86 l-6 6 M70 96 l-6 6 M74 106 l-6 6 M78 116 l-6 6',
-          role: 'ambient',
+          d: 'M70 166Q43 165 44 141Q66 145 70 166Q76 145 98 147Q94 162 70 166Z',
         },
-        { d: 'M74 150 h12 M74 158 h12 M74 166 h12', role: 'ambient' },
-        { d: 'M54 66 C60 94 100 94 106 66', role: 'accent' },
-        { d: circle(80, 87, 5), role: 'accent' },
-        { d: 'M80 82 C82 66 76 54 80 34', role: 'accent' },
-        { d: 'M80 64 C66 62 60 50 64 40 C72 44 78 54 80 64 Z', role: 'accent' },
-        {
-          d: 'M80 52 C92 50 100 40 98 30 C90 32 84 42 80 52 Z',
-          role: 'accent',
-        },
-        shadow(80, 178, 36),
       ],
     },
   ],
+
   'sanji': [
-    // The knife with the flame off its point: Diable Jambe, his leg set alight
-    // by spinning, first lit against Jabra in 298 (ch. 415).
+    // Diable Jambe.
     {
       episode: 298,
       chapter: 415,
-      value: [...SANJI_KNIFE, ...SANJI_FLAME, shadow(80, 186, 44)],
+      value: [
+        ...SANJI_FRINGE,
+        ...SANJI_SMOKE,
+        {
+          d: 'M46 183Q28 179 36 157Q47 173 64 169L60 160Q93 180 116 156Q125 175 106 183Z',
+        },
+      ],
     },
-    // The Raid Suit's black cape hung behind the knife: the stand-up collar,
-    // the shoulders, the scalloped hem, folds down its length and its far
-    // side hatched, the knife and the flame in front of it. No number, no
-    // mark. He first puts the suit on to fight Page One in 925 (ch. 931).
+    // The high cape collar of the Raid Suit.
     {
       episode: 925,
       chapter: 931,
       value: [
+        ...SANJI_LATER,
         {
-          d: 'M56 42 C54 34 50 28 46 22 C62.7 27.3 79.3 27.3 96 22 C92 28 88 34 86 42',
+          d: 'M15 111L7 80L22 89M134 83L154 76L152 94M21 136L33 158L16 168L68 184L45 148M136 151L143 163L98 183L115 151',
         },
-        { d: 'M56 42 Q71 48 86 42', role: 'soft' },
-        {
-          d: 'M56 42 C44 44 30 50 26 60 C22 92 14 124 6 150 C16.2 144.9 25.3 145.9 33 153.1 M61.7 154.3 C63.2 155.4 64.6 156.6 66 158 C79.3 150 90.7 149.3 100 156 C112 145.3 124.7 140 138 140 C132.9 129.8 128.3 117.5 124.5 103.7 M105.1 48.6 C99.4 45.3 92.4 43.1 86 42',
-        },
-        {
-          d: 'M42 62 C38.1 95.2 34.2 124.6 34 152.1 M70 50 C70 71.8 69.4 91.8 68.5 111 M98 60 C98.4 68.1 98.8 75.9 99.1 83.5 M100 133.4 V156',
-          role: 'soft',
-        },
-        {
-          d: 'M24 80 L36 72 M21 98 L35 89 M17 116 L33 106 M13 134 L31 122',
-          role: 'ambient',
-        },
-        ...SANJI_KNIFE,
-        ...SANJI_FLAME,
-        shadow(80, 186, 44),
+        { d: 'M37 166L54 176M115 171L130 162', role: 'soft' },
       ],
     },
-    // The cape gone and the knife alone again, its flame now Ifrit Jambe's:
-    // taller, with a tongue either side. He stamps the suit's canister to
-    // pieces in 1057 (ch. 1031) and first lights the hotter flame on Queen in
-    // 1061 (ch. 1034).
-    { episode: 1061, chapter: 1034, value: SANJI_IFRIT },
-    // The knife and its flame, and crossed behind them the katana he carries
-    // in the Land of Gods: the wrapped grip, a square guard, the long sheath
-    // with its leather sling hanging off two bands and a buckle at the bottom
-    // of the loop. Road dresses him for Elbaf in 1157 (ch. 1127).
+    // Ifrit Jambe.
+    { episode: 1061, chapter: 1034, value: [...SANJI_LATER, ...IFRIT] },
+    // Elbaf katana under the flames.
     {
       episode: 1157,
       chapter: 1127,
       value: [
-        ...SANJI_IFRIT,
-        { d: 'M38.7 47.4 L18.6 29.3 Q13.3 29.3 13.8 34.7 L33.9 52.7' },
-        { d: 'M23.8 34 L23.5 43.4 M29.8 39.4 L29.4 48.7', role: 'soft' },
-        { d: 'M41.6 44.1 L44.6 46.8 L33.9 58.7 L30.9 56 Z' },
+        ...SANJI_LATER,
+        ...IFRIT,
         {
-          d: 'M42.3 49.3 L92.4 94.4 M113.2 113.1 L153.8 149.7 M36.2 56.2 L85.5 100.6 M107.7 120.6 L147.7 156.5 M153.8 149.7 Q155.9 157.8 147.7 156.5',
+          d: 'M9 188H43V196H9ZM43 184V199M44 188Q114 192 151 182Q141 197 44 196Z',
         },
-        {
-          d: 'M128.5 127 L122.4 133.8 M146.4 143 L140.2 149.8 M122.4 133.8 C120 148 120.5 158 123.8 163.8 M132.8 163.8 C136.8 161 139.6 157 140.2 149.8',
-        },
-        { d: 'M123.8 159.3 H132.8 V168.3 H123.8 Z M128.3 159.3 V168.3' },
+        { d: 'M15 189L23 195L30 189L37 195', role: 'soft' },
       ],
     },
   ],
+
   'hatchan': [
     // The same six hilts with every blade snapped off short at a ragged
     // break, and the pieces on the ground beneath them, the longest still
@@ -3592,42 +3190,18 @@ export const eastBlueRedrawn: Redrawings = {
     { episode: 1170, chapter: 1140, value: LUFFY_HAT },
   ],
   'shanks': [
-    // Gryphon, laid where the Foosha sword lay and the grog still behind it: a
-    // long saber in its curved sheath, throat and chape banded, the underside
-    // hatched, the long wrapped hilt ending in a pommel cap, and the guard in
-    // red, a round disc in 3/4 with the thin bow that sweeps from it down to
-    // the pommel. It hangs at his hip when he sits drinking with Ace in 151
-    // (ch. 234).
+    // Gryphon’s knuckle bow.
     {
       episode: 151,
       chapter: 234,
       value: [
-        ...SHANKS_GROG,
-        {
-          d: 'M52.5 137.7 L49.1 128.3 Q94 105.5 143.1 94.1 Q150.4 96.7 146.5 103.5 Q97.5 114.9 52.5 137.7 Z',
-        },
-        {
-          d: 'M64.9 127.9 L67 130.8 M77.8 122.2 L79.9 125.1 M90.8 117 L92.9 119.9 M103.9 112.2 L106 115.1 M117.2 107.9 L119.3 110.7 M130.7 104 L132.8 106.8',
-          role: 'ambient',
-        },
-        {
-          d: 'M58.3 127.1 Q95.2 108.7 135.3 99 M54.5 125.6 L57.9 135 M136.2 95.7 L139.7 105.1',
-          role: 'soft',
-        },
-        {
-          d: 'M45.6 134.9 A2.6 9.5 -20 1 1 50.4 133.1 A2.6 9.5 -20 1 1 45.6 134.9 M51.2 142.9 C44.1 152.5 21.2 159.7 8.8 152.1',
-          role: 'accent',
-        },
-        {
-          d: 'M44.3 131.5 L9.2 144.3 Q5 145.8 6.2 149.2 Q7.4 152.6 11.6 151.1 L46.8 138.3',
-        },
-        {
-          d: 'M42.1 132.3 L40.8 140.5 L34.6 135.1 L33.3 143.2 L27 137.8 L25.7 145.9 L19.5 140.5 L18.2 148.7 L12 143.3 M9.2 144.3 L11.6 151.1',
-          role: 'soft',
-        },
+        ...SHANKS,
+        ...SHANKS_SWORD,
+        { d: 'M14 179Q17 201 49 188Q61 183 58 175M11 170L13 185' },
       ],
     },
   ],
+
   'helmeppo': [
     // His pair of kukri crossed, as the reformed trainee wears them at the
     // back of his belt: each blade bent forward from the handle and swelling
@@ -3709,24 +3283,18 @@ export const eastBlueRedrawn: Redrawings = {
     },
   ],
   'smoker': [
-    // The cigars over his jitte: a long rod with the hook beside its grip,
-    // the knob where the two meet, the grip wrapped, and the tip hatched
-    // dark. He carries it from his first scene at the Loguetown base, in 52
-    // (ch. 98).
-    { episode: 52, chapter: 98, value: SMOKER_JITTE },
-    // The cigars over the jitte, their smoke grown into a fist: he first shows
-    // the Smoke-Smoke Fruit catching Luffy in episode 53 (ch. 100).
-    { episode: 53, chapter: 100, value: SMOKER_SMOKE_JITTE },
-    // The jitte snapped in two at a jagged break, the tip half lying apart,
-    // crumbs where it gave, under the same smoke. Hancock's kick breaks it at
-    // Marineford in 469 (ch. 560).
-    { episode: 469, chapter: 560, value: SMOKER_SMOKE_BROKEN },
-    // Whole again after the two years, as it is when he is next seen in 572
-    // (ch. 652).
-    { episode: 572, chapter: 652, value: SMOKER_SMOKE_JITTE },
-    // Broken a second time, against Vergo on Punk Hazard in 616 (ch. 690).
-    { episode: 616, chapter: 690, value: SMOKER_SMOKE_BROKEN },
+    // The jitte.
+    { episode: 52, chapter: 98, value: [...SMOKER_HEAD, ...JITTE_ROD] },
+    // Smoke curls above the cigars.
+    { episode: 53, chapter: 100, value: SMOKER_POWER },
+    // The jitte breaks.
+    { episode: 469, chapter: 560, value: SMOKER_SNAPPED },
+    // Whole again.
+    { episode: 572, chapter: 652, value: SMOKER_POWER },
+    // Broken on Punk Hazard.
+    { episode: 616, chapter: 690, value: SMOKER_SNAPPED },
   ],
+
   'genzo': [
     // The cap without its pinwheel, and the pinwheel standing on its stick
     // in a mound of earth in front of it. He leaves it at Bell-mère's grave

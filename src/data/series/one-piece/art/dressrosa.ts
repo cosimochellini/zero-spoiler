@@ -360,6 +360,35 @@ const MOMONOSUKE_DRAGON: Stroke[] = [
   shadow(80, 188, 54),
 ]
 
+const KINEMON: Stroke[] = [
+  { d: 'M73 33L69 16C65 2 89 2 87 16L84 33M70 25L88 23' },
+  {
+    d: 'M47 61Q33 60 26 45L41 49Q30 41 33 28L48 39L44 24L61 37L60 23L72 34L88 30L86 39L102 25L99 41L117 30Q119 40 109 48L128 45Q121 59 106 60',
+  },
+  {
+    d: 'M47 57C30 66 8 103 32 119L55 128L45 96L43 72L55 55Q65 59 78 48L74 57Q89 55 96 47L111 69L106 101L99 123Q146 116 127 80L109 55',
+  },
+  {
+    d: 'M37 77Q21 101 40 116M35 94L46 120M117 77Q132 99 114 114M115 95L108 116',
+    role: 'ambient',
+  },
+  {
+    d: 'M44 85Q30 72 39 98L48 102L52 114L65 134H90L102 115L108 99Q123 94 115 81L109 84',
+  },
+  { d: 'M49 66L56 75L72 81L60 71L54 64M83 81L101 68L100 76L90 81' },
+  {
+    d: 'M75 77L70 99L79 101L84 98M64 93L54 106L55 114M91 93L99 105L98 113',
+    role: 'soft',
+  },
+  { d: 'M59 122Q77 97 96 122L89 134L85 130L79 137L73 131L67 135Z' },
+  { d: 'M69 120L72 127M76 116L78 126M83 118L85 125', role: 'ambient' },
+  {
+    d: 'M46 125L19 144L7 165M106 122L127 136M46 127L70 158M107 123L83 158M114 130L95 158M122 136L108 151',
+  },
+  { d: 'M15 179L52 174L53 184L16 189ZM51 165L55 192' },
+  { d: 'M24 178L30 186L36 177L42 184', role: 'soft' },
+]
+
 /** The drawings of the records filed in the dressrosa stretch of the route. */
 export const dressrosaArt = {
   // A strip torn from a pair of overalls, bunched on the deck of the Sun
@@ -415,32 +444,15 @@ export const dressrosaArt = {
     ...SEA.slice(2),
   ],
 
-  // His katana drawn, the flame he cuts split in two along the blade, one
-  // half each side of it: the wrapped hilt, the round guard in 3/4, and the
-  // empty scabbard on the ground with its flame pattern. He cuts Smiley's
-  // fire with it in episode 598.
+  // Punk Hazard (598). The topknot, broad goatee and a blade cutting
+  // flame.
   'kinemon': [
+    ...KINEMON,
+    { d: 'M53 174Q109 170 150 148Q139 173 54 184Z' },
     {
-      d: 'M12 170 L144 156 M13 177 L145 163 M12 170 q-3 3 1 7 M144 156 q4 3 1 7',
-    },
-    {
-      d: 'M44 172 c-1 -5 3 -7 5 -5 c0 -3 4 -5 6 -2 M84 168 c-1 -5 3 -7 5 -5 c0 -3 4 -5 6 -2 M120 164 c-1 -5 3 -7 5 -5 c0 -3 4 -5 6 -2',
-      role: 'soft',
-    },
-    { d: 'M20 148 L40 126 M28 155 L48 133 M20 148 L28 155' },
-    { d: 'M25 145 l7 7 M31 138 l7 7 M37 131 l7 7', role: 'soft' },
-    { d: 'M36 124 C42 112 58 118 56 128 C54 140 34 138 36 124 Z' },
-    { d: 'M42 126 L50 133', role: 'soft' },
-    { d: 'M49 122 C84 90 112 60 136 16 C126 52 98 90 56 130' },
-    {
-      d: 'M76 104 c-14 -6 -20 -22 -12 -38 c2 8 8 10 10 7 c-3 -12 3 -24 12 -30',
+      d: 'M116 162Q105 156 112 149Q116 155 122 150L133 132Q148 141 134 156M103 178Q117 196 127 173',
       role: 'accent',
     },
-    {
-      d: 'M100 70 c5 -8 3 -18 -2 -26 c11 6 18 20 15 32 c-3 11 -11 19 -20 24',
-      role: 'accent',
-    },
-    shadow(78, 186, 64),
   ],
 
   // The island from the sea at 579: on the burning side the World
@@ -2992,36 +3004,23 @@ export const dressrosaRedrawn: Redrawings = {
       ],
     },
   ],
-  // His katana snapped by Kaido's club: the hilt and the guard as first
-  // drawn, the blade cut short in a jagged break with chips flying off it,
-  // the rest of it lying on the ground in front of the empty scabbard, and
-  // no flame. Kaido breaks it at 1035 (ch. 1014); he has a sword in his
-  // sash again at the graveyard at 1079 (ch. 1052).
   'kinemon': [
+    // The broken blade.
     {
       episode: 1035,
       chapter: 1014,
       value: [
-        ...dressrosaArt.kinemon.slice(0, 6),
+        ...KINEMON,
         {
-          d: 'M49 122 C63 109.2 75.9 96.7 87.8 83.5 M56 130 C72.8 114 87.4 98.3 99.4 83',
+          d: 'M54 174L78 171L73 177L80 181L54 184ZM89 180L97 175L91 171L150 158Q144 177 89 180Z',
         },
-        { d: 'M53 125.5 C66 113 78 101 91.6 86.6', role: 'soft' },
-        {
-          d: 'M87.8 83.5 L93.4 77.8 L96.6 77.7 L94.8 81.7 L97.1 81.6 L101.9 76.7 L99.4 83 M104 70 l3 -3 M96.6 70 l0 -4.5 M108.6 78 l4.5 -0.5',
-          role: 'accent',
-        },
-        {
-          d: 'M70 188.3 C99.3 187.3 124.4 182.5 144.8 173.2 M62.1 179.7 C88.8 180.8 115.3 179.2 144.8 173.2',
-        },
-        {
-          d: 'M62.1 179.7 L70 180.3 L72.2 182.7 L68 183.9 L69.6 185.6 L76.4 186.1 L70 188.3',
-        },
-        shadow(78, 194, 66),
+        { d: 'M73 165L68 156M88 164L94 153M84 186V194', role: 'accent' },
       ],
     },
+    // A sword back in his sash.
     { episode: 1079, chapter: 1052, value: dressrosaArt.kinemon },
   ],
+
   // Her cap as she is now, grown: a soft newsboy crown turned three-quarters,
   // its short brim down at the front, the panels meeting at a button, and
   // round goggles strapped across the front, rivets round their rims and the
