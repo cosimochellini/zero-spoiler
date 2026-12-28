@@ -91,6 +91,7 @@ const EXPECTED: Record<string, Expected> = {
       'chronicle',
       'copy',
       'epithet',
+      'faction',
       'form',
       'landmark',
       'log',

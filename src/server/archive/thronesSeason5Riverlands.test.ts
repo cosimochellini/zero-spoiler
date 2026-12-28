@@ -374,12 +374,19 @@ const AFFILIATION_STEPS: {
   // A Storm of Swords' epilogue: with the outlaws who hang Merrett Frey.
   {
     id: 'catelyn-stark',
-    before: { en: 'House Stark', it: 'Casa Stark' },
+    // Her birth house since 6 / 8 (#2026).
+    before: {
+      en: 'House Stark, born into House Tully',
+      it: 'Casa Stark, nata in Casa Tully',
+    },
     value: {
       en: 'Brotherhood Without Banners',
       it: 'Fratellanza senza vessilli',
     },
-    other: { en: 'House Stark', it: 'Casa Stark' },
+    other: {
+      en: 'House Stark, born into House Tully',
+      it: 'Casa Stark, nata in Casa Tully',
+    },
     episode: 30,
     chapter: 225,
     source: 'chapter',
