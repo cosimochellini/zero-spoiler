@@ -759,6 +759,17 @@ describe('a record drawn again later in the story', () => {
   const first = DRAWINGS['marshall-d-teach']
   const redrawn = REDRAWINGS['marshall-d-teach']?.[0]
 
+  it('keeps Zoro’s new scar at Sabaody and distinguishes his two-sword poses', () => {
+    const zoro = filed('roronoa-zoro')
+    const portrait = (mark: Bookmark): Stroke[] =>
+      characterOf(zoro, readerFor(mark, 'en')).visual.strokes
+    expect(portrait(ep(517))).not.toStrictEqual(portrait(ep(518)))
+    expect(portrait(bookmarkIn('chapter', 598))).toBe(portrait(ep(517)))
+    expect(portrait(bookmarkIn('chapter', 599))).toBe(portrait(ep(518)))
+    expect(portrait(ep(791))).toBe(portrait(ep(518)))
+    expect(portrait(ep(932))).not.toStrictEqual(portrait(ep(309)))
+  })
+
   it('keeps the first drawing for a reader the timelines cannot place', () => {
     expect(characterOf(teach, readerFor(null, 'en')).visual.strokes).toBe(first)
   })
@@ -794,9 +805,8 @@ describe('a record drawn again later in the story', () => {
     ['tony-tony-chopper', 5, 0],
     ['tony-tony-chopper', 8, 0],
     ['tony-tony-chopper', 10, 0],
-    // Three swords again at Loguetown, and one sword missing twice.
+    // Three swords again at Loguetown.
     ['roronoa-zoro', 1, 'first'],
-    ['roronoa-zoro', 4, 2],
     // The slingshot dry again after the sea.
     ['usopp', 2, 'first'],
     // The box back after the raid.
