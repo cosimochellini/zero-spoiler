@@ -440,8 +440,8 @@ export const season4: ThronesSaga = {
       revealedAtChapter: 276,
       name: { it: 'Karl Tanner', en: 'Karl Tanner' },
       summary: {
-        it: 'Un confratello dei Guardiani della notte venuto dai bassifondi di Approdo del Re, a capo degli ammutinati che tengono la Fortezza di Craster.',
-        en: 'A brother of the Night’s Watch from the slums of King’s Landing, at the head of the mutineers who hold Craster’s Keep.',
+        it: 'Un ex confratello dei Guardiani della notte venuto dai bassifondi di Approdo del Re, a capo degli ammutinati che tengono la Fortezza di Craster.',
+        en: 'A former brother of the Night’s Watch from the slums of King’s Landing, at the head of the mutineers who hold Craster’s Keep.',
       },
       visual: { art: 'karl-tanner', tint: 'red' },
     },

@@ -174,6 +174,8 @@ const MEMBERS: Record<string, FactionMember[]> = {
     // Stage 2 (#2027).
     ['balon-swann', [], [123]],
     ['osmund-kettleblack', [], [123]],
+    // Stage 2, corrected in #2029: named to the Kingsguard, books only.
+    ['loras-tyrell', [], [139]],
   ],
   'house-tyrell': [
     ['loras-tyrell', [5], [30]],
@@ -407,7 +409,7 @@ describe('the factions of Game of Thrones', () => {
       'house-baratheon': '6/4/0',
       'house-lannister': '7/1/0',
       'house-targaryen': '2/1/0',
-      'kingsguard': '5/4/0',
+      'kingsguard': '6/4/0',
       'house-arryn': '3/1/0',
       'house-greyjoy': '7/1/0',
       'house-tyrell': '4/0/0',

@@ -395,25 +395,25 @@ The exception is a member's birth house, which stays (ruling 3): each row marked
 "reword to keep the birth house" is rewritten by its stage to name the house,
 and tagged with it.
 
-| Who                | Entry           | Text                                                         | Stage |
-| ------------------ | --------------- | ------------------------------------------------------------ | ----- |
-| Theon Greyjoy      | 13 / 98         | House Greyjoy                                                | 2     |
-| Osha               | 16 / 124        | House Stark                                                  | 2     |
-| Boros Blount       | 21 / 156, books | Kingsguard (back in it)                                      | 3     |
-| Balon Swann        | 18 / 123, books | Kingsguard                                                   | 2     |
-| Daenerys Targaryen | 24 / 171        | House Targaryen, her khalasar and the Unsullied              | 3     |
-| Walder Frey        | 29 / 195        | House Frey, allied with House Lannister                      | 3     |
-| Roose Bolton       | 29 / 195        | House Bolton, allied with House Lannister                    | 3     |
-| Brynden Tully      | 29 / 195, books | House Tully                                                  | 3     |
-| Janos Slynt        | 31 / 213        | Night’s Watch                                                | 4     |
-| Lancel Lannister   | 44 / 262        | Faith Militant; reword to keep the birth house               | 5     |
-| Catelyn Stark      | 30 / 225, books | Brotherhood Without Banners; reword to keep the birth house  | 5     |
-| Tyrion Lannister   | 48 / 338, show  | Daenerys Targaryen’s service; reword to keep the birth house | 5     |
-| Tyrion Lannister   | 60 / 338, books | Second Sons; reword to keep the birth house                  | 6     |
-| Varys              | 41 / 233, show  | Supporter of House Targaryen                                 | 5     |
-| Jon Snow           | 53 / 344, show  | House Stark                                                  | 6     |
-| Jaime Lannister    | 56 / 344, show  | House Lannister                                              | 6     |
-| Varys              | 60 / 344, books | Supporter of House Targaryen                                 | 6     |
+| Who                | Entry           | Text                                                         | Stage             |
+| ------------------ | --------------- | ------------------------------------------------------------ | ----------------- |
+| Theon Greyjoy      | 13 / 98         | House Greyjoy                                                | 2                 |
+| Osha               | 16 / 124        | House Stark                                                  | 2                 |
+| Boros Blount       | 21 / 156, books | Kingsguard (back in it)                                      | 3                 |
+| Balon Swann        | 18 / 123, books | Kingsguard                                                   | 2                 |
+| Daenerys Targaryen | 24 / 171        | House Targaryen, her khalasar and the Unsullied              | 3                 |
+| Walder Frey        | 29 / 195        | House Frey, allied with House Lannister                      | 3                 |
+| Roose Bolton       | 29 / 195        | House Bolton, allied with House Lannister                    | 3                 |
+| Brynden Tully      | 29 / 195, books | House Tully                                                  | 3                 |
+| Janos Slynt        | 31 / 213        | Night’s Watch                                                | 4                 |
+| Lancel Lannister   | 44 / 262        | Faith Militant; reword to keep the birth house               | 5                 |
+| Catelyn Stark      | 30 / 225, books | Brotherhood Without Banners; reword to keep the birth house  | 4 (done in #2029) |
+| Tyrion Lannister   | 48 / 338, show  | Daenerys Targaryen’s service; reword to keep the birth house | 5                 |
+| Tyrion Lannister   | 60 / 338, books | Second Sons; reword to keep the birth house                  | 6                 |
+| Varys              | 41 / 233, show  | Supporter of House Targaryen                                 | 5                 |
+| Jon Snow           | 53 / 344, show  | House Stark                                                  | 6                 |
+| Jaime Lannister    | 56 / 344, show  | House Lannister                                              | 6                 |
+| Varys              | 60 / 344, books | Supporter of House Targaryen                                 | 6                 |
 
 ### Owner checks
 
@@ -585,7 +585,8 @@ on an affiliation entry the file already held, so it opens with the entry's own
 episode and chapter, at the scene the record sets gave it (#1747, #1752, #1753).
 That scene is in the comment above the record or the step, and the pages read
 for it are in `game-of-thrones.json` under the character's key. No gate moved
-and no entry was added. Two texts were reworded:
+and the stage itself adds no entry (one is added for stage 2, below). Two texts
+were reworded:
 
 - **Karl Tanner**, 34 / 276, the show's alone: "Night’s Watch" becomes
   "Mutineer, formerly of the Night’s Watch", with `formerFactions` (ruling 9,
@@ -670,6 +671,18 @@ one medium, so each is tagged here whole (ruling 8).
   keeps a birth house on every later entry; this is the first case where the
   member had died in between. House Stark, hers by marriage, is not kept: her
   text names only the Brotherhood.
-- **Karl Tanner's summary** still calls him "A brother of the Night’s Watch … at
-  the head of the mutineers". Ruling 9 governs the affiliation alone, so the
-  summary is left as it is.
+
+### Independent verifier corrections
+
+The verifier found every tag, rewording and leave of the stage correct, and the
+move of Catelyn's row to stage 4 right. Its corrections:
+
+- **Karl Tanner's summary** now calls him "A former brother of the Night’s
+  Watch", to match his affiliation.
+- **Stage 1's "Deferred" table** marks Catelyn's row as stage 4, done here.
+- **A stage 2 correction: Loras Tyrell joins the Kingsguard** in the books at 20
+  / 139 (Sansa VIII), where his role step already read "Knight of the
+  Kingsguard" and his affiliation stayed "House Tyrell". A new books-only entry
+  at that pin, "Kingsguard, born into House Tyrell", tags both (rulings 3 and
+  4). The show never names him to the Kingsguard, so it has no entry. At chapter
+  143 the Kingsguard holds 6/4/0, not 5/4/0.

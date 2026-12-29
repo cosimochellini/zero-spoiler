@@ -7191,6 +7191,20 @@ export const season1: ThronesSaga = {
           factions: ['house-tyrell'],
           value: { it: 'Casa Tyrell', en: 'House Tyrell' },
         },
+        // Stage 2 correction (#2029, independent verifier): the books name
+        // him to Joffrey's Kingsguard in Sansa VIII (chapter 139), as his
+        // role step above; his birth house stays (owner, 2026-12-28, #2495).
+        // The show never makes him a knight of the Kingsguard.
+        {
+          episode: 20,
+          chapter: 139,
+          source: 'chapter',
+          factions: ['kingsguard', 'house-tyrell'],
+          value: {
+            it: 'Guardia reale, nato in Casa Tyrell',
+            en: 'Kingsguard, born into House Tyrell',
+          },
+        },
       ],
     },
     'daenerys-targaryen': {

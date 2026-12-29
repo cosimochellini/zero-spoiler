@@ -28,6 +28,15 @@ const JOINS: TagPin[] = [
     chapter: 222,
     source: 'chapter',
   },
+  // A stage 2 correction (independent verifier): named to Joffrey's
+  // Kingsguard in the books alone, keeping his birth house.
+  {
+    id: 'loras-tyrell',
+    faction: 'kingsguard',
+    episode: 20,
+    chapter: 139,
+    source: 'chapter',
+  },
 ]
 
 /** Where a member leaves: current one count before, former from the pin. */
