@@ -207,8 +207,8 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['robert-strong', [], [337]],
     ['gregor-clegane', [58, 72], []],
     // Filed with the ranks page's Kingsguard (#2507), books only: in the
-    // throne room at Barristan's dismissal, killed in the riot.
-    ['preston-greenfield', [], [58, 115]],
+    // drawbridge in Sansa II of A Clash of Kings, killed in the riot.
+    ['preston-greenfield', [], [92, 115]],
   ],
   'house-tyrell': [
     ['loras-tyrell', [5, 60], [30]],

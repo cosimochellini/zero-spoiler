@@ -9303,25 +9303,6 @@ export const season1Chronicles = {
       },
     ),
   ],
-  // Book only (#2507): filed for his Kingsguard seat.
-  'preston-greenfield': [
-    inBooks(
-      [8, 58],
-      { it: 'Un mantello a terra', en: 'A cloak on the floor' },
-      {
-        it: 'Ser Preston Greenfield è un cavaliere della Guardia reale, ora al servizio di re [[joffrey-baratheon|Joffrey]]. È nella sala del trono quando [[barristan-selmy|Barristan Selmy]] viene sollevato dal comando della Guardia reale e al suo posto viene nominato [[jaime-lannister|Jaime Lannister]]. Barristan si toglie il mantello bianco e l’armatura e li lascia cadere sul pavimento. A una battuta di [[petyr-baelish|Petyr Baelish]] ride tutta la sala, e Preston ride con gli altri.',
-        en: 'Ser Preston Greenfield is a knight of the Kingsguard, now in King [[joffrey-baratheon|Joffrey]]’s service. He is in the throne room when [[barristan-selmy|Barristan Selmy]] is relieved of the Kingsguard’s command and [[jaime-lannister|Jaime Lannister]] is named in his place. Barristan strips off his white cloak and armour and drops them on the floor. At a jest from [[petyr-baelish|Petyr Baelish]] the whole hall laughs, and Preston laughs with them.',
-      },
-    ),
-    inBooks(
-      [16, 115],
-      { it: 'La sommossa', en: 'The riot' },
-      {
-        it: 'Ser Preston Greenfield accompagna il corteo reale al porto, dove la principessa [[myrcella-baratheon|Myrcella]] salpa per Dorne. Al ritorno verso la Fortezza Rossa la folla affamata si rivolta contro re [[joffrey-baratheon|Joffrey]] e travolge il corteo, e [[tyrion-lannister|Tyrion]] grida a tutti di galoppare fino alle porte del castello. Quando la lettiga dell’Alto Septon viene rovesciata, Preston torna indietro per aiutarlo e si apre la strada con la spada, ma la folla lo uccide.',
-        en: 'Ser Preston Greenfield rides with the royal party to the harbour, where Princess [[myrcella-baratheon|Myrcella]] sails for Dorne. On the way back to the Red Keep the starving crowd turns on King [[joffrey-baratheon|Joffrey]] and tramples the procession, and [[tyrion-lannister|Tyrion]] shouts for everyone to ride hard for the castle gates. When the High Septon’s litter is overturned, Preston turns back to help him and cuts his way into the crowd, but the mob kills him.',
-      },
-    ),
-  ],
   // Book only in stage 1: the show names him at episode 11.
   'dontos-hollard': [
     inBooks(

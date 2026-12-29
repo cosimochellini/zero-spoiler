@@ -117,9 +117,10 @@ const LEAF_CLOAK: Stroke[] = [
 const WHITE_SHIELD = 'M48 46 H112 V86 Q112 128 80 152 Q48 128 48 86 Z'
 /**
  * Preston Greenfield: the plain white shield of the Kingsguard with a
- * longsword held behind it, for the knight in the throne room when Barristan
- * is dismissed in Sansa V (chapter 58). The book's alone. White, so only the
- * far edge is hatched; the accent is the sword's hilt.
+ * longsword held behind it, for the knight on guard at the drawbridge of
+ * Maegor's Holdfast in Sansa II of A Clash of Kings (chapter 92). The book's
+ * alone. White, so only the far edge is hatched; the accent is the sword's
+ * hilt.
  */
 const PLAIN_SHIELD: Stroke[] = [
   { d: WHITE_SHIELD },

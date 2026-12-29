@@ -3691,13 +3691,13 @@ export const GAME_OF_THRONES_SOURCES = {
     },
   },
   'preston-greenfield': {
-    '8:58': {
-      source: `${AWOIAF}Preston_Greenfield`,
-      note: 'Book only (#2507). A Wiki of Ice and Fire’s Preston Greenfield page, citing Sansa V (site 58): present in the throne room when Barristan is dismissed, laughing at his sworn brother’s shame. The cached Sansa V synopsis: Barristan relieved of command, Jaime named Lord Commander in his place, the cloak and armour dropped on the floor, and Littlefinger’s quip that sets the whole hall laughing, the Kingsguard too. The chapter’s text was not read.',
+    '12:92': {
+      source: `${AWOIAF}A_Clash_of_Kings-Chapter_18`,
+      note: 'Book only (#2507), his gate. Sansa II (site 92), cached synopsis: from her window Sansa sees Ser Preston pacing the drawbridge of Maegor’s Holdfast, free to roam the Red Keep but sure he would ask where she is going at night; at the shouting, armed men run to the wall, Preston is gone from the drawbridge, and she crosses it. Episode 12 only orders it.',
     },
     '16:115': {
       source: `${AWOIAF}A_Clash_of_Kings-Chapter_41`,
-      note: 'Book only (#2507). Tyrion IX (site 115), cached synopsis: Myrcella sails for Dorne, the starving crowd turns on Joffrey on the way back, Tyrion shouts for the party to ride for the gates, and Preston is among the dead. A Wiki of Ice and Fire’s Preston Greenfield page, citing the same chapter: the High Septon’s litter overturned, Preston turning back to cut his way to him, and the mob killing him. Episode 16, the riot’s, orders it.',
+      note: 'Book only (#2507); his record opens at Sansa II (site 92), so Sansa I (76), where he beats Sansa on Joffrey’s orders, gets no story. Tyrion IX (site 115), cached synopsis: Myrcella sails for Dorne, the starving crowd turns on Joffrey on the way back, Tyrion shouts for the party to ride for the gates, and Preston is among the dead. A Wiki of Ice and Fire’s Preston Greenfield page, citing the same chapter: the High Septon’s litter overturned, Preston turning back to cut his way to him, and the mob killing him. Episode 16, the riot’s, orders it.',
     },
   },
   'dontos-hollard': {

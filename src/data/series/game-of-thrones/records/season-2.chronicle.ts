@@ -2986,6 +2986,26 @@ export const season2Chronicles = {
       },
     ),
   ],
+  // Book only (#2507): filed for his Kingsguard seat. Sansa I (76) has him
+  // beat Sansa on Joffrey's orders, but his record opens at 92.
+  'preston-greenfield': [
+    inBooks(
+      [12, 92],
+      { it: 'Guardia notturna', en: 'The night watch on the bridge' },
+      {
+        it: 'Ser Preston Greenfield, della Guardia reale, fa la guardia di notte al ponte levatoio della Fortezza di Maegor. Dalla finestra [[sansa-stark|Sansa Stark]] lo vede camminare avanti e indietro. Può girare per la Fortezza Rossa come vuole, ma a quell’ora lui le chiederebbe dove sta andando. Quando dalle mura arrivano delle grida, Preston lascia il ponte, e Sansa lo attraversa senza che nessuno la fermi.',
+        en: 'Ser Preston Greenfield of the Kingsguard keeps the night watch on the drawbridge of Maegor’s Holdfast. From her window [[sansa-stark|Sansa Stark]] watches him pace. She may go where she likes in the Red Keep, but at this hour he would ask her where she was going. When shouting comes from the walls, Preston leaves the bridge, and Sansa crosses it with no one to stop her.',
+      },
+    ),
+    inBooks(
+      [16, 115],
+      { it: 'La sommossa', en: 'The riot' },
+      {
+        it: 'Ser Preston Greenfield accompagna il corteo reale al porto, dove la principessa [[myrcella-baratheon|Myrcella]] salpa per Dorne. Al ritorno verso la Fortezza Rossa la folla affamata si rivolta contro re [[joffrey-baratheon|Joffrey]] e travolge il corteo, e [[tyrion-lannister|Tyrion]] grida a tutti di galoppare fino alle porte del castello. Quando la lettiga dell’Alto Septon viene rovesciata, Preston torna indietro e cerca di aprirsi un varco fino a lui, ma la folla lo uccide.',
+        en: 'Ser Preston Greenfield rides with the royal party to the harbour, where Princess [[myrcella-baratheon|Myrcella]] sails for Dorne. On the way back to the Red Keep the starving crowd turns on King [[joffrey-baratheon|Joffrey]] and tramples the procession, and [[tyrion-lannister|Tyrion]] shouts for everyone to ride hard for the castle gates. When the High Septon’s litter is overturned, Preston turns back and tries to cut his way through to him, but the mob kills him.',
+      },
+    ),
+  ],
   'osmund-kettleblack': [
     inBooks(
       [18, 123],

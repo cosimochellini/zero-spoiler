@@ -28,10 +28,10 @@ function brother(told: Gated, ...holders: Holding[]): Seat {
  * are told one by one, each with the first knight the story names in it: no
  * count of seven is filed. A brother who is dismissed or deserts leaves his
  * seat, and one who dies empties it, as the Zoldyck butler's does (#1444);
- * a captive or a knight sent away keeps it. The show and the books part
- * after the Blackwater: the books refill every seat by name, the show names
- * only Gregor Clegane, in Meryn Trant's, and dismisses Jaime with no one
- * named after him. Nothing is filed past episode 60 or chapter 344 (epic
+ * a captive, a knight sent away or one missing keeps it, and an acting
+ * commander takes none. The show and the books part after the Blackwater:
+ * the books refill every seat by name, the show names only Gregor Clegane,
+ * in Meryn Trant's, and dismisses Jaime with no one named after him. Nothing is filed past episode 60 or chapter 344 (epic
  * #2504). The scenes behind every pin are in
  * `docs/content-provenance/game-of-thrones-ranks-kingsguard.md`.
  */
@@ -44,15 +44,15 @@ export const KINGSGUARD: PowerBody<ThronesVocabulary> = {
       episode: 1,
       chapter: 5,
       value: {
-        en: 'Knights sworn to protect the king, who wear white cloaks. One of them, the queen’s brother, rides north with the royal party on the king’s journey.',
-        it: 'Cavalieri giurati a proteggere il re, con il mantello bianco. Uno di loro, il fratello della regina, viaggia verso nord con il corteo reale al seguito del re.',
+        en: 'Knights sworn to protect the king, who wear white cloaks. One of them, the queen’s brother, rides north with the king’s party.',
+        it: 'Cavalieri giurati a proteggere il re, con il mantello bianco. Uno di loro, il fratello della regina, viaggia verso nord con il corteo del re.',
       },
     },
     {
       ...DISMISSAL,
       value: {
-        en: 'Knights sworn to protect the king, in white cloaks. The new king has dismissed their old commander and named the queen’s brother to lead them.',
-        it: 'Cavalieri giurati a proteggere il re, con il mantello bianco. Il nuovo re ha congedato il loro vecchio comandante e ha messo a capo il fratello della regina.',
+        en: 'Knights sworn to protect the king, in white cloaks. They serve for life, but the new king has dismissed their old commander, calling him too old.',
+        it: 'Cavalieri giurati a proteggere il re, con il mantello bianco. Servono a vita, ma il nuovo re ha congedato il loro vecchio comandante, dicendolo troppo vecchio.',
       },
     },
   ],
@@ -79,10 +79,12 @@ export const KINGSGUARD: PowerBody<ThronesVocabulary> = {
       // Named to the Kingsguard in Barristan's place as Jaime is raised.
       { ...DISMISSAL, value: 'sandor-clegane' },
       // He leaves the battle and the city, his white cloak left behind in
-      // Sansa VII (136): "Blackwater" (19).
+      // Sansa VII (136): "Blackwater" (19). The show refills the seat with a
+      // knight it never names, so it stays vacant there (owner, 2026-12-29).
       { episode: 19, chapter: 136, value: null },
-      // The books alone: Joffrey gives Loras Tyrell a white cloak at the
-      // feast after the battle, Sansa VIII (139). Episode 20 only orders it.
+      // The books alone: Joffrey names Loras Tyrell to the Kingsguard as the
+      // heroes of the Blackwater are presented, Sansa VIII (139). Episode 20
+      // only orders it.
       { episode: 20, chapter: 139, source: 'chapter', value: 'loras-tyrell' },
     ),
     brother(
@@ -111,7 +113,8 @@ export const KINGSGUARD: PowerBody<ThronesVocabulary> = {
     brother(
       { revealedAtEpisode: 19, revealedAtChapter: 52 },
       // Podrick kills him in "Blackwater" (19), the episode that names him,
-      // so the show never seats him: the seat opens there vacant. In the
+      // so the show never seats him: the seat opens there vacant, and stays
+      // so, refilled by a knight the show never names. In the
       // books he holds it from Sansa IV (52) until he is told drowned in
       // Tyrion XV (141), after Sansa VIII.
       { episode: 19, chapter: 52, source: 'chapter', value: 'mandon-moore' },
@@ -126,7 +129,8 @@ export const KINGSGUARD: PowerBody<ThronesVocabulary> = {
     // seat stands there with no one named (as the Ten Dons', #1446). In the
     // books he is at Barristan's dismissal, Sansa V (58), and holds the seat
     // until the riot kills him, Tyrion IX of A Clash of Kings (115); Balon
-    // Swann replaces him in Tyrion XI (123).
+    // Swann replaces him in Tyrion XI (123). His record opens only at Sansa
+    // II (92), so the seat waits unnamed until then.
     brother(
       { revealedAtEpisode: 31, revealedAtChapter: 58 },
       {

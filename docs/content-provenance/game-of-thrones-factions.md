@@ -1194,8 +1194,8 @@ Snakes (episodes 42 and 43) and the Faith Militant (chapters 254 to 261).
 ## A member filed with the ranks page (#2507)
 
 The Kingsguard's body on the ranks page seats Ser Preston Greenfield, whom no
-stage had filed. His record (`records/season-1.ts`, books only) opens at Sansa V
-(58), and its one affiliation entry, "Kingsguard", tags the body. His death in
+stage had filed. His record (`records/season-2.ts`, books only) opens at Sansa II
+of A Clash of Kings (92), and its one affiliation entry, "Kingsguard", tags the body. His death in
 the riot at 115 ends the membership through his status step, so at chapter 344
 the Kingsguard holds 7/5/0, not 7/4/0. The show names a Ser Preston once and
 never shows which knight he is, so the episode counts are unchanged. His seat

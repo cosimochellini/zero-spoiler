@@ -1102,7 +1102,14 @@ const STORIES: Row[] = [
     chapter: 100,
     title: 'The sword at his hip',
   },
-  // Filed with the ranks page's Kingsguard (#2507), in `season-1.chronicle.ts`.
+  // Filed with the ranks page's Kingsguard (#2507).
+  {
+    id: 'preston-greenfield',
+    medium: 'books',
+    episode: 12,
+    chapter: 92,
+    title: 'The night watch on the bridge',
+  },
   {
     id: 'preston-greenfield',
     medium: 'books',
@@ -4500,6 +4507,7 @@ const FIRST: { chapter: number; episode: number; id: string }[] = [
   { id: 'hallyne', episode: 15, chapter: 94 },
   { id: 'lollys-stokeworth', episode: 13, chapter: 118 },
   { id: 'osmund-kettleblack', episode: 18, chapter: 123 },
+  { id: 'preston-greenfield', episode: 12, chapter: 92 },
   { id: 'alayaya', episode: 18, chapter: 128 },
   { id: 'garlan-tyrell', episode: 20, chapter: 139 },
   // Winterfell and the Iron Islands (#1487).

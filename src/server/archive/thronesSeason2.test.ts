@@ -35,6 +35,8 @@ const RECORDS: {
   { id: 'hallyne', episode: 15, chapter: 94, source: 'chapter' },
   { id: 'lollys-stokeworth', episode: 13, chapter: 118, source: 'chapter' },
   { id: 'osmund-kettleblack', episode: 18, chapter: 123, source: 'chapter' },
+  // Filed with the ranks page's Kingsguard (#2507).
+  { id: 'preston-greenfield', episode: 12, chapter: 92, source: 'chapter' },
   { id: 'alayaya', episode: 18, chapter: 128, source: 'chapter' },
   { id: 'garlan-tyrell', episode: 20, chapter: 139, source: 'chapter' },
 ]
@@ -85,6 +87,14 @@ const CHANGES: {
     id: 'jacelyn-bywater',
     episode: 20,
     chapter: 148,
+    source: 'chapter',
+    value: 'deceased',
+  },
+  // Killed in the riot (#2507).
+  {
+    id: 'preston-greenfield',
+    episode: 16,
+    chapter: 115,
     source: 'chapter',
     value: 'deceased',
   },
@@ -195,6 +205,7 @@ const STAGES: {
   { id: 'jacelyn-bywater', episode: 20, chapter: 148, source: 'chapter' },
   { id: 'garlan-tyrell', episode: 36, chapter: 211, source: 'chapter' },
   { id: 'osmund-kettleblack', episode: 35, chapter: 212, source: 'chapter' },
+  { id: 'preston-greenfield', episode: 16, chapter: 115, source: 'chapter' },
 ]
 
 const UNITS: Unit[] = ['episode', 'chapter']

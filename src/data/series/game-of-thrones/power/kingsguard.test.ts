@@ -35,15 +35,17 @@ const BARRISTAN = ['barristan-selmy', 'jaime-lannister']
 const MERYN = [...BARRISTAN, 'meryn-trant']
 const BOROS = [...MERYN, 'boros-blount']
 const MANDON = [...BOROS, 'mandon-moore']
+// Preston Greenfield's record opens at 92: the seat waits unnamed for it.
 const DISMISSED = [
   'jaime-lannister',
   'sandor-clegane',
   'meryn-trant',
   'boros-blount',
   'mandon-moore',
-  'preston-greenfield',
+  U,
   'arys-oakheart',
 ]
+const DRAWBRIDGE = DISMISSED.with(5, 'preston-greenfield')
 const RIOT = DISMISSED.with(5, V)
 const SWORN_IN = RIOT.with(3, 'osmund-kettleblack').with(5, 'balon-swann')
 const DESERTED = SWORN_IN.with(1, V)
@@ -75,7 +77,9 @@ describe('the Kingsguard', () => {
     [52, MANDON],
     [57, MANDON],
     [58, DISMISSED],
-    [114, DISMISSED],
+    [91, DISMISSED],
+    [92, DRAWBRIDGE],
+    [114, DRAWBRIDGE],
     [115, RIOT],
     [122, RIOT],
     [123, SWORN_IN],
