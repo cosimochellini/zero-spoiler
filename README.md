@@ -60,7 +60,9 @@ site.
 - **Game of Thrones**, the first five seasons and the first four books, with the
   sixth season and the fifth book being filed: about 300 characters and 140
   places. Each season of the show has a page with the characters and places that
-  first appear in it.
+  first appear in it. Eighteen factions, the great houses and groups such as the
+  Night's Watch, have a page with their current and former members, in the show
+  or in the books.
 
 Every entry has its own line drawing, made for this project, except the newest
 Game of Thrones characters, which show a placeholder until theirs is drawn;

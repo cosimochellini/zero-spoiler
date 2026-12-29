@@ -264,8 +264,16 @@ function character(id: string): Entity {
 }
 
 /** The character's page as text, for a reader at this count. */
+/**
+ * A page's text without its faction links (#2032): a link names the faction,
+ * so a character tagged with House Greyjoy from the start would print the
+ * house's name before the affiliation that names it.
+ */
 function pageText(id: string, view: Reader): string {
-  return JSON.stringify(characterPage(id, view) ?? null)
+  return JSON.stringify(
+    characterPage(id, view) ?? null,
+    (key, value: unknown) => (key === 'factions' ? undefined : value),
+  )
 }
 
 describe('the second season’s Winterfell and Iron Islands cast', () => {

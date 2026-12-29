@@ -889,9 +889,10 @@ saga's in `<saga>.factions.ts`, as
 eleven houses, two sworn bodies and five other bodies, with gates and drawings
 and the tags of all six stages
 ([its inventory](content-provenance/game-of-thrones-factions.md), #2024); each
-stage tags their members (#2026 to #2031) and #2032 opens the pages. Filing and
-opening are separate: a series lists `faction` in its `kinds` with its first
-record, and `features.factionPages` opens `/{series}/{locale}/factions` and
+stage tags their members (#2026 to #2031), and its pages are open (#2032),
+worded "factions" because seven of the eighteen are no house. Filing and opening
+are separate: a series lists `faction` in its `kinds` with its first record, and
+`features.factionPages` opens `/{series}/{locale}/factions` and
 `/{series}/{locale}/factions/{id}`, the link in the bar, the links from a
 character's facts and the sitemap entries. The index sends the open factions and
 one fog block, up to the end of the demo with no bookmark. (`features.factions`
@@ -922,16 +923,17 @@ apart (`loadFactionBands`, `reads: 'band'`), drawn with no bookmark at the
 demo's end once the demo has reached the faction, else at the faction's own
 first appearance; the banner says how far (`visitor.faction`). It lists the
 current members, the former ones and one fog block, and draws no band for an
-empty list. One Piece's page with nobody at all says so in a line to a reader
-with a bookmark (`faction.nobody`), the same whether or not a member is still to
-come. It links the faction's section of the ranks page when that page lists it
-for the same reader (`powerPage`). The drawings past the first few of each band
-come through `loadDrawings`, except with no bookmark past the demo, where that
-call would not send the page's (#2385). A character's facts link the factions
-they belong to now that the reader has opened (`factionLinks`, the same rule):
-the affiliation line itself when it is a faction's name and nothing more, else a
-row of their own; a seat leaves out its body's name when that body is the one
-faction linked.
+empty list. One Piece's and Game of Thrones' pages with nobody at all say so in
+a line to a reader with a bookmark (`faction.nobody`), the same whether or not a
+member is still to come: Game of Thrones' Iron Bank lists nobody at any point.
+It links the faction's section of the ranks page when the series has one and it
+lists the faction for the same reader (`powerPage`); Game of Thrones has none.
+The drawings past the first few of each band come through `loadDrawings`, except
+with no bookmark past the demo, where that call would not send the page's
+(#2385). A character's facts link the factions they belong to now that the
+reader has opened (`factionLinks`, the same rule): the affiliation line itself
+when it is a faction's name and nothing more, else a row of their own; a seat
+leaves out its body's name when that body is the one faction linked.
 
 Content routes are `/<series>/<locale>/…`; `/<locale>` is the hub and hosts
 legal/privacy pages. Unknown series and locales return 404. A 404 without a
@@ -1044,9 +1046,9 @@ ranks page and on the seat links of a character who holds one of its seats
 (`seatsHeldBy`). Hunter x Hunter's group names live in
 `src/i18n/dictionaries/hunter-x-hunter/groups.ts` and reach a page the first way
 or the last. Game of Thrones' house and body names live in
-`src/i18n/dictionaries/game-of-thrones/groups.ts`, reaching a page only once
-#2032 opens its faction pages. These tables are a series' `groups` in the
-registry (`src/data/series/index.ts`), read through `groupLabel`
+`src/i18n/dictionaries/game-of-thrones/groups.ts` and reach a page the first way
+(#2032). These tables are a series' `groups` in the registry
+(`src/data/series/index.ts`), read through `groupLabel`
 (`src/server/archive/printed.server.ts`). One Piece's seas' names live in
 `src/i18n/dictionaries/one-piece/seas.ts` and reach the places page only for the
 regions its open stops open on the map ([Places map](#places-map)), and a

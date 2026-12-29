@@ -257,8 +257,8 @@ const GAME_OF_THRONES_BOOKMARK: BookmarkSeries = {
 
 /**
  * Game of Thrones' public description, filed in #849 and open since #856.
- * It files characters, places and its houses as factions (#2024), and no
- * arcs. Of One Piece's features it has
+ * It files characters, places and its houses as factions (#2024), whose
+ * pages are open (#2032), and no arcs. Of One Piece's features it has
  * the world map (#1732, on since #1736), with no route and no ship, and the
  * arc pages, one per season for the show's reader (#2002).
  */
@@ -272,8 +272,7 @@ export const GAME_OF_THRONES_SERIES: Series = {
   features: {
     arcPages: 'show',
     bounty: false,
-    // Its factions are filed (#2024); the pages open with #2032.
-    factionPages: false,
+    factionPages: true,
     factions: false,
     filler: false,
     fruits: false,

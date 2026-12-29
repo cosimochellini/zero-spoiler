@@ -203,6 +203,9 @@ describe('what a card prints under the name', () => {
     // The manga alone tells these two (#1431).
     expect(lineOf('/og/one-piece/en/neo-mads.png')).toBe('Faction')
     expect(lineOf('/og/one-piece/it/davy-family.png')).toBe('Fazione')
+    // Game of Thrones' bodies are no house, so the line is not "House" (#2032).
+    expect(lineOf('/og/game-of-thrones/en/iron-bank.png')).toBe('Faction')
+    expect(lineOf('/og/game-of-thrones/it/house-stark.png')).toBe('Fazione')
   })
 })
 

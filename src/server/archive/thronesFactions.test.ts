@@ -2,6 +2,7 @@ import { byString } from 'sort-es'
 import { describe, expect, it } from 'vitest'
 
 import type { Affiliation, Entity } from '~/data/types'
+import type { FactionBands } from '~/lib/view/factions'
 import {
   changesIn,
   countsAt,
@@ -15,6 +16,7 @@ import {
 } from '~/test/factionMembers'
 import { loadedSeries } from '~/test/series'
 
+import { factionBands } from './factions.server'
 import type { Reader } from './reader.server'
 
 /**
@@ -510,6 +512,53 @@ describe('the factions of Game of Thrones', () => {
       'golden-company': '1/0/0',
       'sand-snakes': '3/0/0',
       'faith-militant': '1/0/0',
+    })
+  })
+})
+
+/** The bands a faction's page sends at a count, `undefined` under fog. */
+const bandsAt = (
+  id: string,
+  unit: string,
+  count: number,
+): FactionBands | undefined => factionBands(id, readerAt(unit, count))
+
+describe('the faction pages of Game of Thrones (#2032)', () => {
+  // A page opens at its gate in each medium, and is under fog one before.
+  it.each(
+    GATES.flatMap(([id, episode, chapter]) => [
+      { id, unit: 'episode', gate: episode ?? 0 },
+      { id, unit: 'chapter', gate: chapter },
+    ]),
+  )('open $id at $unit $gate', ({ gate, id, unit }) => {
+    expect(bandsAt(id, unit, gate - 1)).toBeUndefined()
+    expect(bandsAt(id, unit, gate)).toBeDefined()
+  })
+
+  // The series has no ranks page (#2072): no page may link one.
+  it.each(FACTION_UNITS)('link no ranks page at any count (%s)', (unit) => {
+    const last = unit === 'episode' ? TAGGED.episode : TAGGED.chapter
+    for (const [id] of GATES) {
+      for (let count = 1; count <= last; count += 1) {
+        expect(
+          bandsAt(id, unit, count)?.ranks,
+          `${id} ${String(count)}`,
+        ).toBeUndefined()
+      }
+    }
+  })
+
+  // The Iron Bank lists nobody, so its page says so; the Golden Company
+  // lists nobody to a reader of the show.
+  it.each([
+    { id: 'iron-bank', unit: 'episode', count: TAGGED.episode },
+    { id: 'iron-bank', unit: 'chapter', count: TAGGED.chapter },
+    { id: 'golden-company', unit: 'episode', count: TAGGED.episode },
+  ])('list nobody on $id at $unit $count', ({ count, id, unit }) => {
+    expect(bandsAt(id, unit, count)).toStrictEqual({
+      covered: [],
+      current: [],
+      former: [],
     })
   })
 })

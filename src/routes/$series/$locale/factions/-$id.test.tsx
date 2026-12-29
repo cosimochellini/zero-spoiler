@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest'
 
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
-import { ONE_PIECE_SERIES } from '~/lib/progress/series'
+import { GAME_OF_THRONES_SERIES, ONE_PIECE_SERIES } from '~/lib/progress/series'
 import { factionBands, factionPage } from '~/server/archive/factions.server'
 import { readerFor } from '~/server/archive/reader.server'
 import { FACTION_ARCHIVE, FAMILY, TROUPE } from '~/test/factions'
@@ -101,15 +101,29 @@ describe('a faction’s page', () => {
     },
   )
 
-  it.each([
-    { locale: 'en', nobody: 'No members to show at this point of the story.' },
-    {
-      locale: 'it',
-      nobody: 'Nessun membro da mostrare a questo punto della storia.',
-    },
-  ] as const)(
-    'says nobody is listed on One Piece’s page, to a bookmark alone ($locale)',
-    async ({ locale, nobody }) => {
+  // One Piece's (#2008) and Game of Thrones' (#2032): the Iron Bank lists
+  // nobody at any point.
+  it.each(
+    [
+      { series: ONE_PIECE_SERIES, id: 'five-elders' },
+      { series: GAME_OF_THRONES_SERIES, id: 'iron-bank' },
+    ].flatMap(({ id, series }) =>
+      (
+        [
+          {
+            locale: 'en',
+            nobody: 'No members to show at this point of the story.',
+          },
+          {
+            locale: 'it',
+            nobody: 'Nessun membro da mostrare a questo punto della storia.',
+          },
+        ] as const
+      ).map((words) => ({ ...words, id, series, slug: series.slug })),
+    ),
+  )(
+    'says nobody is listed on $slug’s page, to a bookmark alone ($locale)',
+    async ({ id, locale, nobody, series }) => {
       const isSaid = async (
         bands: Partial<FactionBandsProps['bands']>,
         bookmark: Bookmark = ep(300),
@@ -117,13 +131,13 @@ describe('a faction’s page', () => {
         const { unmount } = await renderUnderSeries(
           <FactionBands
             bands={{ covered: [], current: [], former: [], ...bands }}
-            id="five-elders"
+            id={id}
           />,
           {
             bookmark,
             locale,
-            path: `/one-piece/${locale}/factions/five-elders`,
-            series: ONE_PIECE_SERIES,
+            path: `/${series.slug}/${locale}/factions/${id}`,
+            series,
           },
         )
         const said = screen.queryByText(nobody) !== null
@@ -148,7 +162,7 @@ describe('a faction’s page', () => {
     expect(headings()).toStrictEqual(['Zoldyck family'])
     expect(screen.queryByRole('link')).not.toBeInTheDocument()
     expect(screen.queryByText(/later in the story/u)).not.toBeInTheDocument()
-    // The line that says so is One Piece's alone (#2008).
+    // The line that says so is One Piece's and Game of Thrones' (#2008, #2032).
     expect(screen.queryByText(/No members/u)).not.toBeInTheDocument()
   })
 

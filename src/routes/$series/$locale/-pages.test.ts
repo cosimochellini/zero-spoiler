@@ -252,8 +252,8 @@ describe('the pages a series declares', () => {
     })
   })
 
-  it.each([HUNTER_X_HUNTER_SERIES, ONE_PIECE_SERIES])(
-    'gives the faction pages to $slug (#2008, #2022)',
+  it.each([HUNTER_X_HUNTER_SERIES, ONE_PIECE_SERIES, GAME_OF_THRONES_SERIES])(
+    'gives the faction pages to $slug (#2008, #2022, #2032)',
     async (opened) => {
       vi.mocked(seriesDescription).mockResolvedValue(opened)
       vi.mocked(seriesCopy).mockResolvedValue(copyOf(opened, 'en'))
@@ -272,7 +272,7 @@ describe('the pages a series declares', () => {
       SERIES.map(({ description }) => description)
         .filter((description) => hasPage(description, 'factions'))
         .map(({ slug }) => slug),
-    ).toStrictEqual(['one-piece', 'hunter-x-hunter'])
+    ).toStrictEqual(['one-piece', 'hunter-x-hunter', 'game-of-thrones'])
   })
 
   it('gives the abilities page to a series that files the kind', () => {
