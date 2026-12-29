@@ -251,42 +251,6 @@ const BEPO: Stroke[] = [
   shadow(80, 182, 64),
 ]
 
-/**
- * Apoo's headphones lying in three-quarters, the band doubled, one cup
- * turned to the reader in his colour and the other on its edge, its side
- * hatched.
- */
-const APOO_HEADPHONES: Stroke[] = [
-  { d: 'M42 124 C36 70 60 36 96 38 C126 40 138 70 128 120' },
-  { d: 'M50 122 C46 76 66 48 96 48 C120 50 130 74 122 118', role: 'soft' },
-  { d: ellipse(42, 140, 20, 24), role: 'accent' },
-  { d: ellipse(42, 140, 12, 15), role: 'soft' },
-  {
-    d: 'M22 140 C22 160 30 168 40 170 M62 140 C64 156 58 166 48 168',
-    role: 'soft',
-  },
-  {
-    d: 'M122 116 L138 116 C144 130 144 150 138 162 L122 162 C116 150 116 130 122 116 Z',
-    role: 'soft',
-  },
-  {
-    d: 'M138 116 C146 118 148 160 138 162 M126 124 l8 -4 M124 138 l10 -5 M124 152 l10 -5',
-    role: 'ambient',
-  },
-]
-
-/**
- * The same headphones, smaller and plain, with three rings of sound coming
- * off the far cup in his colour: the music he plays on his own body.
- */
-const APOO_SOUND: Stroke[] = [
-  ...moved(softened(APOO_HEADPHONES), 'translate(0 26) scale(0.8)'),
-  {
-    d: 'M122 112 C130 120 130 136 122 144 M132 104 C144 116 144 140 132 152 M142 96 C158 112 158 144 142 160',
-    role: 'accent',
-  },
-]
-
 /** Pappag the starfish in three-quarters, his tam tilted on the top arm. */
 const PAPPAG_STAR: Stroke[] = [
   {
@@ -634,6 +598,60 @@ const MAGELLAN_HEAD: Stroke[] = [
   },
 ]
 
+// Peaked cap, ear flaps and the square jaw. Cell bars stay until Marineford.
+const SHIRYU_HEAD: Stroke[] = [
+  {
+    d: 'M35 64L9 39Q8 23 43 22Q84 1 124 23Q162 25 143 47L125 64M29 52Q80 32 131 52L121 72H39Z',
+  },
+  {
+    d: 'M39 72Q80 56 121 72L137 83Q81 96 23 83ZM65 49L52 45L61 56L75 60L80 65L86 60L99 56L108 45L95 49M74 54V43L80 48L86 43V54Z',
+  },
+  {
+    d: 'M34 87L40 133L57 168L102 168L122 133L127 87M34 91Q7 82 14 116Q18 133 39 127M126 91Q154 82 146 116Q142 133 122 127',
+  },
+  {
+    d: 'M45 93L65 97L57 100ZM115 93L95 97L103 100ZM72 93L63 115Q81 122 96 115L88 93M50 124Q77 136 111 123M62 135Q77 140 92 135M71 154H92',
+  },
+  {
+    d: 'M95 128L141 141Q151 150 140 155L93 136ZM133 140L130 150',
+    role: 'accent',
+  },
+  {
+    d: 'M28 34L43 29M38 40L55 32M117 34L128 39M45 79L59 75M59 81L71 76M73 81L84 76M87 81L98 77',
+    role: 'ambient',
+  },
+]
+
+// Headphones, lightning hairline and piano-key grin.
+const SCRATCHMEN_APOO_HEAD: Stroke[] = [
+  { d: 'M19 84Q6 12 80 13Q154 12 141 84M28 79Q18 23 80 23Q142 23 132 79' },
+  {
+    d: 'M31 87Q29 36 80 34Q131 36 129 87L114 65L110 77L94 55V68H66V55L50 77L46 65Z',
+  },
+  {
+    d: 'M33 82Q7 71 8 103Q9 130 35 116ZM127 82Q153 71 152 103Q151 130 125 116ZM20 85V113M140 85V113',
+    role: 'accent',
+  },
+  {
+    d: 'M32 113L23 143Q80 192 137 143L128 113M44 83L70 93L52 95ZM90 93L116 83L108 95ZM80 91L73 104H87',
+  },
+  {
+    d: 'M39 102Q80 132 121 102L127 137Q80 168 33 137ZM38 119Q80 145 122 119M47 109L43 142M59 114L56 147M73 117L72 151M87 117L88 151M101 114L104 147M113 109L117 142',
+  },
+  {
+    d: 'M51 114L50 125M64 119V130M94 119V130M108 114L109 125',
+    role: 'ambient',
+  },
+]
+
+const APOO_SOUND: Stroke[] = [
+  ...moved(softened(SCRATCHMEN_APOO_HEAD), 'translate(2 38) scale(0.73)'),
+  {
+    d: 'M121 98Q135 112 121 126M130 90Q153 112 130 134M139 82Q168 112 139 142',
+    role: 'accent',
+  },
+]
+
 /** The drawings of the records filed in the summit war stretch of the route. */
 export const summitWarArt = {
   // Sabaody, episode 392. Spotted fur hat, paired earrings and a short goatee.
@@ -914,32 +932,31 @@ export const summitWarArt = {
   // grows his fur from 1009 to 1021; both in `summitWarRedrawn`.
   'bepo': BEPO,
 
-  // His headphones lying in three-quarters, the band doubled, the cup turned
-  // to the reader in his colour and the other on its edge with its side
-  // hatched. He wears them into Sabaody in episode 392. Their sound shows
-  // from 402 and the Beasts Pirates' flag from 774, in `summitWarRedrawn`.
-  'scratchmen-apoo': [...APOO_HEADPHONES, shadow(84, 180, 60)],
+  'scratchmen-apoo': [...SCRATCHMEN_APOO_HEAD, shadow(80, 188, 47)],
 
-  // A tarot card stood on its edge at an angle, so its thickness shows, its
-  // face left blank; three more lying face down in front of it, their dark
-  // backs hatched. He reads his tarot cards at a Sabaody restaurant table in
-  // episode 392.
+  // Six triangles above the eyes, long hair and the cross at his throat.
   'basil-hawkins': [
-    { d: 'M58 44 L100 38 L104 118 L62 124 Z', role: 'accent' },
-    { d: 'M100 38 L103 40 L107 119 L104 118', role: 'accent' },
-    { d: 'M65 52 L95 48 L98 111 L68 115 Z', role: 'soft' },
-    shadow(84, 128, 28),
     {
-      d: 'M10 152 L42 144 L52 160 L20 168 Z M108 160 L140 152 L150 168 L118 176 Z M50 174 L82 166 L92 182 L60 190 Z',
+      d: 'M80 21C51 4 26 31 25 73L8 167L25 153L25 174L49 142L45 163L62 139M80 21C119 4 136 42 134 87L153 171L133 151L137 177L108 145L115 170L98 139',
     },
     {
-      d: 'M18 156 L44 150 M22 162 L48 156 M116 164 L142 158 M120 170 L146 164 M58 178 L84 172 M62 184 L88 178',
+      d: 'M80 22Q46 42 43 90L38 124M80 22Q112 41 117 88L125 128M45 87L51 116L75 141H86L110 116L116 86',
+    },
+    {
+      d: 'M50 71L51 54L56 70ZM60 72L63 52L67 73ZM70 74L74 57L75 75ZM85 75L86 57L90 74ZM93 73L97 52L100 72ZM104 70L109 54L110 71Z',
+      role: 'accent',
+    },
+    {
+      d: 'M50 81L71 85Q58 92 50 81M89 85L110 81Q102 92 89 85M61 84V87M99 84V87M80 86L76 105L82 107M69 118Q80 115 91 118',
+    },
+    {
+      d: 'M73 149H87L84 156L93 153V167L84 164L87 172H73L76 164L67 167V153L76 156Z',
+    },
+    {
+      d: 'M56 31Q33 49 32 91L23 133M106 35Q126 58 125 93L135 130M64 125L55 148M97 125L104 148',
       role: 'ambient',
     },
-    {
-      d: 'M10 152 v3 L20 171 L52 163 v-3 M108 160 v3 L118 179 L150 171 v-3',
-      role: 'soft',
-    },
+    shadow(80, 188, 47),
   ],
 
   // Drake. Feathered bicorne, long sideburns and the X on his chin.
@@ -1266,31 +1283,13 @@ export const summitWarArt = {
     shadow(80, 184, 38),
   ],
 
-  // Raiu leaning on the bars of his level-six cell: the diamond-wrapped
-  // handle on the floor, the square guard at a slant, the long blade up to
-  // its tip with the edge in his colour, and his cigar on the floor, not yet
-  // lit. He gets the sword back and asks for a light in episode 444.
   'shiryu': [
+    ...moved(SHIRYU_HEAD, 'translate(14 16) scale(0.83)'),
     {
-      d: 'M30 14 V162 M58 14 V162 M86 14 V162 M114 14 V162 M142 14 V162 M8 162 H156',
+      d: 'M8 16V171M152 16V171M34 12V32M126 12V32M34 144V171M126 148V171',
       role: 'ambient',
     },
-    {
-      d: 'M28.3 161.9 L47.2 138.6 M23.7 158.1 L42.6 134.8 M23.7 158.1 L28.3 161.9',
-    },
-    {
-      d: 'M26 152 l10 -4 M30 146 l10 -4 M34 141 l9 -4 M26 152 l6 3 M30 146 l8 4 M34 141 l8 4',
-      role: 'soft',
-    },
-    { d: 'M54.6 140.7 L50.8 145.3 L35.3 132.7 L39 128.1 Z' },
-    { d: 'M44.5 132.5 L138 22' },
-    { d: 'M49.1 136.3 C90 92 120 50 138 22', role: 'accent' },
-    { d: 'M62 108 l3 3 M80 87 l3 3 M98 66 l3 3', role: 'ambient' },
-    {
-      d: 'M100 154 L132 148 M101 160 L133 154 M100 154 C97 155 98 160 101 160',
-    },
-    { d: 'M132 148 C135 148 136 153 133 154 M108 153 l1 6', role: 'soft' },
-    shadow(80, 172, 60),
+    shadow(80, 188, 47),
   ],
 
   // His championship belt lying in a loop: the strap with its gold ribs, the
@@ -2857,15 +2856,9 @@ export const summitWarRedrawn: Redrawings = {
     { episode: 1021, chapter: 1006, value: BEPO },
   ],
 
+  // Sound waves at Sabaody, then the Beasts Pirates flag.
   'scratchmen-apoo': [
-    // His power, first shown when he saves Hawkins from Kizaru: the same
-    // headphones, smaller and plain, with three rings of sound coming off the
-    // far cup in his colour, at 402 (ch. 509 p. 17-19).
-    { episode: 402, chapter: 509, value: [...APOO_SOUND, shadow(70, 180, 50)] },
-    // His secret tie to Kaido: he reports to Kaido after Jack's defeat at 774
-    // (ch. 821 p. 19). The same headphones and sound, plain, with the Beasts
-    // Pirates' Jolly Roger on a small flag above them in his colour: the
-    // horned skull over four crossed bones.
+    { episode: 402, chapter: 509, value: [...APOO_SOUND, shadow(80, 188, 47)] },
     {
       episode: 774,
       chapter: 821,
@@ -2877,21 +2870,20 @@ export const summitWarRedrawn: Redrawings = {
           role: 'accent',
           transform: 'translate(129 29) scale(0.62) translate(-127 -40)',
         },
-        shadow(70, 180, 50),
+        shadow(80, 188, 47),
       ],
     },
   ],
 
-  // Raiu on its own, the cell bars gone and the floor kept, his cigar on the
-  // floor beside it: out of Impel Down with Blackbeard, he is on the
-  // Marineford scaffold at 484 (ch. 575).
+  // On the scaffold at Marineford the prison bars are gone.
   'shiryu': [
     {
       episode: 484,
       chapter: 575,
       value: [
-        { d: 'M8 162 H156', role: 'ambient' },
-        ...summitWarArt.shiryu.slice(1),
+        ...SHIRYU_HEAD,
+        { d: 'M143 131C161 113 132 108 148 89', role: 'ambient' },
+        shadow(80, 188, 47),
       ],
     },
   ],

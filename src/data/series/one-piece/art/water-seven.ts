@@ -358,27 +358,29 @@ export const waterSevenArt = {
     ...SEA.slice(1),
   ],
 
-  // Iceburg's striped jacket at Dock One (230, ch. 325), cropped at the
-  // breast pocket with Tyrannosaurus leaning out and his tail over the seam.
+  // Swept hair, wide striped lapels and Tyrannosaurus in the breast pocket.
   'iceburg': [
-    { d: 'M5 192 L8 46 Q22 25 60 12 Q99 12 133 30 Q152 40 158 61 L158 192' },
     {
-      d: 'M60 12 L24 70 L47 80 L22 101 L40 192 M60 12 Q92 23 104 39 L62 60 L47 80',
-      role: 'soft',
+      d: 'M36 89L21 48L37 51L24 29L47 34Q90 2 129 31L143 55L130 54L121 91L112 57L85 48L95 61L72 52L54 59L45 77',
     },
     {
-      d: 'M10 76 V180 M17 111 V186 M51 152 l6 34 M73 152 v36 M97 155 v33 M123 151 v37 M145 70 v112',
-      role: 'soft',
+      d: 'M43 69L44 107L64 137L90 143L115 121L119 76M41 84Q22 73 32 102L45 112M120 82Q141 68 128 102L118 110',
     },
-    { d: 'M31 106 l10 47 M34 104 l12 44 M38 101 l8 28', role: 'ambient' },
-    { d: 'M52 111 Q90 116 132 105 L130 140 Q94 158 53 141 Z' },
-    { d: 'M53 119 Q89 124 132 113 M56 136 Q90 151 126 137', role: 'soft' },
-    { d: 'M56 111 L68 106 M119 106 L130 105', role: 'soft' },
     {
-      d: 'M75 114 C69 108 68 101 68 93 L49 88 Q44 86 49 82 L71 69 C73 58 86 56 89 68 C106 69 119 87 117 110 M80 114 q-3 -7 -9 -6 M100 114 q-2 -8 -9 -7 M117 108 C145 114 145 144 132 157',
+      d: 'M51 76L71 82L58 85M92 81L110 74L103 84M81 78L73 100H85M60 111Q79 105 98 110Q80 124 60 111Z',
+    },
+    {
+      d: 'M51 119L10 132L31 145L21 151L57 177L39 132L78 172L100 139M128 123L151 131L142 141M99 155Q125 163 151 151L146 175H103Z',
+    },
+    {
+      d: 'M106 155L94 149L110 137Q104 117 120 130Q146 124 139 155M111 143h1M129 154Q156 142 154 168',
       role: 'accent',
     },
-    { d: 'M77 67 q3 -7 7 -2 M105 92 q6 7 6 13', role: 'soft' },
+    {
+      d: 'M49 43L68 30M65 41L82 26M82 38L97 27M35 153L46 164',
+      role: 'ambient',
+    },
+    shadow(80, 188, 47),
   ],
 
   // A coil of his rope in 3/4, the turns laid one inside the other, the lay

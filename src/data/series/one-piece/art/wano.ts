@@ -671,41 +671,28 @@ export const wanoArt = {
     { d: 'M112 92 L136 104 L134 108 L110 96 Z' },
   ],
 
-  // A bowl of red bean soup, its far side hatched, and three of the dango
-  // she makes from her cheek set down beside it in her colour: loose and
-  // round, no skewer. She tames Hihimaru with one at 893 (ch. 911), and
-  // Tsuru gives her the oshiruko at 900 (ch. 914), after her record opens,
-  // in the same arc: arc latitude.
+  // Shimada bun, comb and paired flower ornaments.
   'tama': [
-    { d: 'M18 106 C22 142 40 160 62 160 C84 160 102 142 106 106' },
-    { d: ellipse(62, 106, 44, 10) },
-    { d: ellipse(62, 108, 36, 7), role: 'soft' },
     {
-      d: dots([
-        [48, 107],
-        [62, 112],
-        [76, 106],
-        [56, 103],
-        [70, 101],
-      ]),
-      role: 'soft',
+      d: 'M49 49Q19 9 79 9Q143 8 110 50M27 86Q20 36 80 36Q140 36 133 86L116 100L107 74L100 88L74 67L53 90L52 78L41 99Z',
     },
-    { d: 'M48 160 Q62 166 76 160 M50 160 V166 Q62 171 74 166 V160' },
     {
-      d: 'M84 146 l8 -8 M92 150 l9 -10 M96 130 l7 -7 M100 120 l5 -5',
-      role: 'ambient',
-    },
-    { d: 'M26 122 C30 140 42 152 56 156', role: 'soft' },
-    shadow(62, 176, 46),
-    {
-      d: `${circle(117, 170, 10)} ${circle(139, 170, 10)} M120.4 160.6 A10 10 0 1 1 135.6 160.6`,
+      d: 'M57 48L51 27Q80 18 109 27L103 48Q80 42 57 48ZM65 29L67 41M79 28V40M94 29L92 41',
       role: 'accent',
     },
     {
-      d: 'M110 166 q2 -5 7 -5 M132 166 q2 -5 7 -5 M122 148 q2 -4 6 -4',
-      role: 'soft',
+      d: 'M36 94Q25 157 80 160Q135 157 124 94M49 105Q57 96 66 105M94 105Q103 96 111 105M68 135Q80 141 92 135Q81 159 68 135Z',
     },
-    shadow(128, 186, 24),
+    {
+      d: `${ellipse(58, 113, 8, 11)} ${ellipse(102, 113, 8, 11)} ${circle(60, 111, 3)} ${circle(104, 111, 3)}`,
+    },
+    {
+      d: 'M20 69C5 58 2 82 13 83C-1 94 18 105 21 93C29 108 44 89 30 83C45 70 29 62 25 70Q25 58 20 69ZM20 98V160L14 150L20 141L26 150L20 160M20 108L13 116L20 125L27 116Z',
+    },
+    {
+      d: 'M140 69C155 58 158 82 147 83C161 94 142 105 139 93C131 108 116 89 130 83C115 70 131 62 135 70Q135 58 140 69ZM140 98V160L134 150L140 141L146 150L140 160M140 108L133 116L140 125L147 116Z',
+    },
+    shadow(80, 188, 47),
   ],
 
   // His red tengu mask laid flat on its back and seen from the side: the

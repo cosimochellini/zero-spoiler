@@ -188,77 +188,6 @@ const DUTCHMAN_RIG: Stroke[] = [
   { d: 'M16 48 H54 M82 58 H142', role: 'soft' },
 ]
 
-/** The fur along the collar of Caribou's coat. */
-const CARIBOU_COLLAR: Stroke = {
-  d: 'M56 44 c-4 -6 2 -12 7 -9 c1 -6 9 -7 11 -2 c3 -5 11 -5 12 0 c3 -5 11 -4 11 2 c6 -2 9 5 5 9 c-2 6 -40 8 -46 0 Z',
-  role: 'soft',
-}
-
-/** The very long sleeves of Caribou's shirt inside the coat, his arms hidden in them. */
-const CARIBOU_SLEEVES: Stroke = {
-  d: 'M70 58 C68 80 66 110 68 140 H78 C77 110 78 82 80 60 M90 58 C92 80 94 110 92 140 H82 C83 110 82 82 80 60',
-  role: 'soft',
-}
-
-/** The far side of Caribou's dark coat, hatched. */
-const CARIBOU_HATCHING: Stroke = {
-  d: 'M124 78 l8 -4 M126 100 l9 -4 M128 122 l9 -4 M130 146 l9 -4 M132 168 l8 -4 M28 150 l8 -4 M30 128 l8 -4',
-  role: 'ambient',
-}
-
-/**
- * Caribou's coat sinking into a swamp of himself: the panels end in a
- * ragged hem that runs into a mud pool, bubbles rising off it in his
- * colour, the spots and sleeves above it plain.
- */
-const CARIBOU_SWAMP: Stroke[] = [
-  {
-    d: 'M58 42 C50 46 42 52 38 64 L28 140 C30 146 34 138 38 146 C42 152 48 142 52 148 C56 152 60 144 60 140 L70 56',
-  },
-  {
-    d: 'M102 42 C110 46 118 52 122 64 L132 140 C130 146 126 138 122 146 C118 152 112 142 108 148 C104 152 100 144 100 140 L90 56',
-  },
-  CARIBOU_COLLAR,
-  { d: 'M70 56 L62 72 L56 140 M90 56 L98 72 L104 140', role: 'soft' },
-  {
-    d: 'M58 92 c2 -3 5 -2 4 1 M55 118 c2 -3 5 -2 4 1 M98 86 c2 -3 5 -2 4 1 M101 110 c2 -3 5 -2 4 1 M97 130 c2 -3 5 -2 4 1',
-    role: 'soft',
-  },
-  CARIBOU_SLEEVES,
-  {
-    d: 'M124 78 l8 -4 M126 100 l9 -4 M128 122 l9 -4 M30 128 l8 -4',
-    role: 'ambient',
-  },
-  {
-    d: `M8 166 C20 150 52 148 80 152 C108 148 140 150 152 166 C140 182 20 182 8 166 Z M40 152 C38 158 40 162 44 164 M118 152 C120 158 118 162 114 164 ${circle(70, 168, 4)} ${circle(96, 164, 3)} ${circle(30, 168, 2.5)} ${circle(132, 170, 3)}`,
-    role: 'accent',
-  },
-  { d: 'M24 174 C50 180 110 180 136 174', role: 'soft' },
-]
-
-/**
- * Caribou's long-sleeved shirt without his coat, as he wears it in the Udon
- * mine: the body and collar, the very long sleeves brought round to the
- * front, the far side hatched.
- */
-const CARIBOU_PRISON_SHIRT: Stroke[] = [
-  {
-    d: 'M56 40 C66 46 94 46 104 40 L124 52 C130 72 132 100 128 128 L112 122 L110 150 H50 L48 122 L32 128 C28 100 30 72 36 52 Z',
-  },
-  { d: 'M66 44 L80 58 L94 44', role: 'soft' },
-  {
-    d: 'M32 128 C38 146 52 160 72 166 M48 122 C52 138 62 150 74 156 M128 128 C122 146 108 160 88 166 M112 122 C108 138 98 150 86 156',
-  },
-  {
-    d: 'M116 60 l8 -4 M120 80 l8 -4 M120 100 l8 -4 M114 136 l8 -4',
-    role: 'ambient',
-  },
-  shadow(80, 186, 46),
-]
-
-/** The cross on the chest of Caribou's shirt. */
-const CARIBOU_CROSS = 'M76 74 h8 v6 h6 v8 h-6 v12 h-8 v-12 h-6 v-8 h6 Z'
-
 const SHIRAHOSHI_LOCKS: Stroke[] = [
   {
     d: 'M33 95Q13 85 19 65M16 45Q8 17 35 17Q63 9 74 40M84 33Q108 3 133 26Q157 42 138 76Q159 105 136 128Q149 150 157 143Q146 176 115 158',
@@ -312,6 +241,36 @@ const HODY_UNCAPPED: Stroke[] = [
   ...HODY_MANE,
 ]
 
+// Drooping forelock, ringed eyes and a whirl of beard.
+const CARIBOU_HEAD: Stroke[] = [
+  {
+    d: 'M33 116L8 156L24 100L11 111Q24 85 23 57Q31 10 84 26Q144 8 140 79L151 108L136 99L151 155L117 127',
+  },
+  {
+    d: 'M85 26Q63 43 82 59Q101 76 74 87Q82 76 66 64Q44 43 72 23Q74 9 96 10Q85 15 85 26Z',
+    role: 'accent',
+  },
+  {
+    d: 'M35 90L11 73L22 104L38 110L49 136L80 151L111 136L122 110L138 104L149 73L125 90M36 83L48 54L59 59M94 55L109 47L124 81',
+  },
+  {
+    d: `${circle(55, 81, 14)} ${circle(55, 81, 7)} ${circle(105, 81, 14)} ${circle(105, 81, 7)} M55 81h0M105 81h0M81 90L73 102H88`,
+  },
+  {
+    d: 'M43 101Q75 127 119 100Q84 175 43 101ZM66 125Q95 120 65 150Q51 158 45 147Q65 144 66 125',
+  },
+  { d: 'M89 146Q65 153 85 171Q111 184 111 151Q107 162 95 158Q86 155 104 144' },
+]
+
+const CARIBOU_SWAMP: Stroke[] = [
+  ...moved(softened(CARIBOU_HEAD), 'translate(19 0) scale(0.76)'),
+  {
+    d: 'M7 162Q32 132 81 140Q139 134 153 162Q80 184 7 162ZM32 157Q53 167 78 158M98 154Q109 149 126 158',
+    role: 'accent',
+  },
+  shadow(80, 188, 47),
+]
+
 /** The drawings of the records filed in the fish man island stretch of the route. */
 export const fishManIslandArt = {
   // The crew meets again among the mangrove stilt roots and resin bubbles (517).
@@ -344,32 +303,7 @@ export const fishManIslandArt = {
     },
   ],
 
-  // His fur coat, worn draped over the shoulders like a cape and hanging
-  // open: dark outside, hatched, the front edges turned back on the spotted
-  // lining, whose spots are in his colour, and the fur of the collar along
-  // the top. Inside it, his arms hidden in the long sleeves of his shirt; across
-  // the hem lies the flintlock he shoots the Marine with. He wears the coat
-  // at Grove 46 from 519 and fires the gun at 521 (ch. 601), still in the
-  // Return to Sabaody arc. The stages are in `fishManIslandRedrawn`: the
-  // swamp at 523, the Udon prison at 919, the cuffs off at 937 and the coat
-  // back at 1088.
-  'caribou': [
-    { d: 'M58 42 C50 46 42 52 38 64 L22 178 Q40 184 58 180 L70 56' },
-    { d: 'M102 42 C110 46 118 52 122 64 L138 178 Q120 184 102 180 L90 56' },
-    CARIBOU_COLLAR,
-    { d: 'M70 56 L62 72 L50 180 M90 56 L98 72 L110 180', role: 'soft' },
-    {
-      d: 'M58 92 c2 -3 5 -2 4 1 M55 118 c2 -3 5 -2 4 1 M59 140 c2 -3 5 -2 4 1 M53 160 c2 -3 5 -2 4 1 M98 86 c2 -3 5 -2 4 1 M101 110 c2 -3 5 -2 4 1 M97 130 c2 -3 5 -2 4 1 M103 152 c2 -3 5 -2 4 1 M99 170 c2 -3 5 -2 4 1 M57 172 c2 -3 5 -2 4 1',
-      role: 'accent',
-    },
-    CARIBOU_SLEEVES,
-    CARIBOU_HATCHING,
-    {
-      d: 'M36 176 C32 170 36 164 44 164 L54 165 L60 160 H124 V166 H64 L58 172 H52 C46 174 42 178 36 176 Z',
-    },
-    { d: 'M56 172 C56 178 62 179 65 176 V172 M60 160 l-3 -6 h6', role: 'soft' },
-    shadow(80, 190, 58),
-  ],
+  'caribou': [...CARIBOU_HEAD, shadow(80, 188, 47)],
   // His shovel stood upright with its blade in the ground: the grip, the long
   // wooden handle, the collar and the pointed blade in his colour, its tread
   // seen from above and the half that turns away hatched. He carries it
@@ -1385,46 +1319,35 @@ export const fishManIslandRedrawn: Redrawings = {
       ],
     },
   ],
-  // His coat sinking into a swamp of his own: the hem runs into a mud pool
-  // and bubbles rise off it in his colour. He smothers the fake Straw Hats
-  // in it at 523 (ch. 603).
+  // Swamp, Udon cuffs, freedom and the return of his swamp.
   'caribou': [
     { episode: 523, chapter: 603, value: CARIBOU_SWAMP },
-    // No coat in the Udon mine: his long-sleeved shirt, the long sleeves
-    // brought together at the front and shut in handcuffs, the cuffs in his
-    // colour. He is a prisoner there from 919
-    // (ch. 926).
     {
       episode: 919,
       chapter: 926,
       value: [
-        ...CARIBOU_PRISON_SHIRT,
-        { d: CARIBOU_CROSS, role: 'soft' },
+        ...moved(softened(CARIBOU_HEAD), 'translate(19 0) scale(0.76)'),
         {
-          d: `${circle(70, 162, 9)} ${circle(90, 162, 9)} M79 162 h2`,
+          d: `${circle(65, 155, 14)} ${circle(95, 155, 14)} M75 156H85`,
           role: 'accent',
         },
+        { d: 'M31 132L51 150M129 132L109 150' },
+        shadow(80, 188, 47),
       ],
     },
-    // The same shirt with the cuffs gone, the ends of the long sleeves apart
-    // and the cross on its chest now in his colour. Raizo stole the key to his
-    // cuffs by mistake, and he comes to the sumo ring free of them at 937
-    // (ch. 940).
     {
       episode: 937,
       chapter: 940,
       value: [
-        ...CARIBOU_PRISON_SHIRT,
-        { d: CARIBOU_CROSS, role: 'accent' },
-        { d: 'M72 166 L74 156 M88 166 L86 156' },
+        ...moved(softened(CARIBOU_HEAD), 'translate(19 0) scale(0.76)'),
+        { d: 'M74 139H86V149H98V159H86V177H74V159H62V149H74Z', role: 'accent' },
+        { d: 'M31 132L51 150M129 132L109 150' },
+        shadow(80, 188, 47),
       ],
     },
-    // The coat again, sinking into the swamp as before. He rides off Wano
-    // on the Sunny in it, found in a barrel at 1088 (ch. 1060). Inferred,
-    // not viewed: frame-check the outfit. A return to the coat reveals
-    // nothing.
     { episode: 1088, chapter: 1060, value: CARIBOU_SWAMP },
   ],
+
   'shirahoshi': [
     // Sea Kings surface below her at Fish-Man Island.
     {

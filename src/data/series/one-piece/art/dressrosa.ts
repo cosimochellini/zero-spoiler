@@ -86,9 +86,6 @@ const LEO_FERN: Stroke[] = moved(
   'translate(-8.5 47) scale(0.5)',
 )
 
-/** Kanjuro's brush, drawn level and turned to lie across the ground. */
-const KANJURO_BRUSH = 'rotate(-14 80 150)'
-
 /** One of Mocha's wrapped candies, with its shadow; the back two are smaller. */
 const MOCHA_CANDY: Stroke[] = [
   { d: ellipse(78, 150, 26, 17), role: 'accent' },
@@ -472,6 +469,44 @@ const DONQUIXOTE_ROSINANTE_HEAD: Stroke[] = [
   },
 ]
 
+// Kabuki cheeks and lips framed by the flaring locks.
+const KANJURO_HEAD: Stroke[] = [
+  {
+    d: 'M39 105L9 119L24 85L5 92L20 59L9 57Q31 5 82 19Q131 7 151 56L140 56L156 93L136 85L151 120L121 105',
+  },
+  {
+    d: 'M80 44Q60 68 40 63L42 112Q50 141 80 148Q110 141 118 112L120 63Q100 68 80 44ZM42 109L15 166L41 155L38 178L65 143M118 109L145 166L119 155L122 178L95 143',
+  },
+  {
+    d: 'M49 72Q62 65 71 82M89 82Q98 65 111 72M48 83L71 90L58 91ZM89 90L112 83L102 91ZM80 89L74 108H86',
+  },
+  {
+    d: 'M49 98L62 101L56 112ZM111 98L98 101L104 112ZM61 122L75 115L81 119L87 115L99 122Q81 142 61 122ZM70 123H90',
+    role: 'accent',
+  },
+  {
+    d: 'M23 63L47 36M29 81L39 70M55 50L71 30M94 34L109 51M116 37L136 63M123 76L132 92M31 149L42 129M119 129L129 149',
+    role: 'ambient',
+  },
+]
+
+// Plumed tricorne, long locks and wide eyes before Hakuba.
+const CAVENDISH_HAT: Stroke[] = [
+  {
+    d: 'M9 55L37 62Q78 8 123 61L151 51L128 90Q81 71 31 90ZM19 65L37 78Q83 59 123 78L143 62',
+  },
+  {
+    d: 'M95 68Q97 7 151 8L137 20L153 19Q146 36 126 36L133 43L112 46L100 68ZM99 55Q112 27 136 17',
+    role: 'accent',
+  },
+  {
+    d: 'M38 88Q18 100 28 127Q32 153 9 161Q37 168 46 145L38 174Q65 161 61 138M121 88Q140 103 130 132Q124 151 151 160Q132 166 115 147L123 174Q99 165 99 138',
+  },
+  {
+    d: 'M43 87L49 128L78 154L85 153L112 127L118 88M70 82Q61 102 42 110M81 81Q90 95 116 97M80 104L76 119L82 120',
+  },
+]
+
 /** The drawings of the records filed in the dressrosa stretch of the route. */
 export const dressrosaArt = {
   // A strip torn from a pair of overalls, bunched on the deck of the Sun
@@ -828,33 +863,12 @@ export const dressrosaArt = {
     shadow(80, 192, 62),
   ],
 
-  // His black tricorne set down on the ground, the brims turned up and
-  // hatched, the big plume sweeping back over the crown; and Durandal
-  // standing beside it in its scabbard, the swept hilt with its knuckle bow
-  // and ring. He walks into the colosseum with both at the end of 633.
   'cavendish': [
-    { d: 'M118 74 L128 184 M124 73 L134 183 M128 184 Q131 188 134 183' },
-    { d: 'M114 70 L128 69 L128 75 L114 76 Z' },
-    { d: 'M116 68 L112 34 M122 67 L118 33', role: 'soft' },
-    { d: ellipse(115, 28, 5, 4.5) },
+    ...CAVENDISH_HAT,
     {
-      d: 'M128 70 C144 62 144 40 130 32 C126 30 122 30 120 32 M114 72 C100 76 98 90 106 96 C112 100 120 94 120 84',
+      d: 'M53 109Q60 98 71 106Q64 118 53 109M89 106Q99 98 108 109Q96 118 89 106M62 105V110M98 105V110M68 131Q81 135 93 128',
     },
-    { d: 'M30 150 C28 120 74 120 72 150' },
-    { d: 'M8 142 C14 140 22 140 30 142 M72 142 C80 140 88 140 94 142' },
-    { d: 'M8 142 C18 160 36 170 51 176 C66 170 84 160 94 142' },
-    { d: 'M8 142 C24 148 40 154 51 160 C62 154 78 148 94 142' },
-    { d: 'M51 160 V176', role: 'soft' },
-    {
-      d: 'M14 150 l4 6 M22 156 l4 6 M32 161 l3 6 M60 162 l3 6 M70 158 l3 6 M80 152 l3 6 M36 136 l5 -5 M46 132 l5 -5 M58 132 l5 -5',
-      role: 'ambient',
-    },
-    {
-      d: 'M30 138 C16 112 28 76 60 66 C80 60 98 70 102 88 C92 82 80 82 72 88 C82 90 88 98 88 108 C78 100 66 100 58 106 C64 110 66 116 64 122 C56 116 44 118 38 128 Z',
-      role: 'accent',
-    },
-    { d: 'M32 132 C30 104 46 82 78 76', role: 'accent' },
-    shadow(70, 186, 66),
+    shadow(80, 188, 47),
   ],
 
   // His dark cape standing on its hem under its great frilled ruff, the
@@ -1637,58 +1651,7 @@ export const dressrosaArt = {
     shadow(80, 160, 54),
   ],
 
-  // His brush lying on the ground, the size of an oar: bristles with a dark
-  // tip, a ferrule and a sword guard, a wrapped grip and a tassel off the
-  // pommel, ink pooled under the tip. Behind it stands the sparrow he has
-  // just drawn and brought to life, lumpy and lopsided, one wing up, about
-  // to try to fly. Kin’emon finds him in the wall of the scrap heap in
-  // episode 691, and this is the bird he draws to get them out.
-  'kanjuro': [
-    {
-      d: 'M52 141 C38 139 22 142 12 151 C22 158 38 161 52 159',
-      transform: KANJURO_BRUSH,
-    },
-    {
-      d: 'M16 148 l5 7 M23 145 l5 10 M30 143 l4 11',
-      role: 'ambient',
-      transform: KANJURO_BRUSH,
-    },
-    { d: 'M52 140 H63 V160 H52', transform: KANJURO_BRUSH },
-    { d: ellipse(67, 150, 4, 16), transform: KANJURO_BRUSH },
-    {
-      d: 'M69 134.3 C73 136 73 164 69 165.7',
-      role: 'soft',
-      transform: KANJURO_BRUSH,
-    },
-    {
-      d: 'M71 143 H142 M71 157 H142 C150 157 150 143 142 143',
-      transform: KANJURO_BRUSH,
-    },
-    {
-      d: 'M76 143 L83 157 L90 143 L97 157 L104 143 L111 157 L118 143 L125 157 L132 143 L139 157',
-      role: 'soft',
-      transform: KANJURO_BRUSH,
-    },
-    {
-      d: 'M150 132 C156 136 156 144 152 150 M152 150 l-5 9 M152 150 l1 10 M152 150 l6 8',
-      role: 'soft',
-    },
-    { d: 'M4 178 C10 174 24 174 28 178 C24 182 8 182 4 178', role: 'ambient' },
-    { d: 'M18 182 C60 172 110 156 150 146', role: 'ambient', dashed: true },
-    {
-      d: 'M36 116 C28 100 38 84 56 84 C76 84 86 100 78 116 C72 126 44 128 36 116 Z',
-      role: 'accent',
-    },
-    {
-      d: 'M40 92 C32 88 30 76 40 72 C50 68 56 78 52 86 M33 78 l-9 2 l8 4',
-      role: 'accent',
-    },
-    { d: 'M58 92 C62 72 76 56 98 48 C96 64 90 82 74 98', role: 'accent' },
-    { d: 'M66 90 l10 -10 M70 94 l14 -14', role: 'soft' },
-    { d: 'M78 110 L96 104 L92 114 Z', role: 'accent' },
-    { d: 'M52 123 v10 l-4 2 M52 133 l4 2 M64 123 v10 l-4 2 M64 133 l4 2' },
-    shadow(58, 138, 22),
-  ],
+  'kanjuro': [...KANJURO_HEAD, shadow(80, 188, 47)],
 
   'donquixote-rosinante': [...DONQUIXOTE_ROSINANTE_HEAD, shadow(80, 188, 47)],
 
@@ -2490,9 +2453,6 @@ export const KOZUKI_CREST: Stroke[] = [
   shadow(33, 182, 20),
 ]
 
-/** Durandal's hilt drawn out of the scabbard and swung flat over the hat. */
-const DURANDAL_DRAWN = 'translate(110 56) rotate(105) translate(-121 -72)'
-
 /**
  * The grown dragon wound twice round his father's sword, as Momonosuke is
  * from 1047, its head hidden behind the hilt.
@@ -2543,15 +2503,6 @@ const VERGO_STICK: Stroke[] = dressrosaArt.vergo.slice(0, 5)
 /** The half-eaten patty, its side, the bites and its shadow. */
 const VERGO_PATTY: Stroke[] = dressrosaArt.vergo.slice(5, 9)
 
-/** Kanjuro's brush lying on the ground, with its tassel and the ink under its tip. */
-const KANJURO_LAID: Stroke[] = dressrosaArt.kanjuro.slice(0, 9)
-
-/** The straw kasa Kin'emon lays over him, on its side in the snow. */
-const KANJURO_KASA: Stroke[] = [
-  { d: 'M14 128 L46 106 L78 128 C66 136 26 136 14 128 Z', role: 'soft' },
-  { d: 'M46 106 L30 132 M46 106 L46 135 M46 106 L62 132', role: 'soft' },
-]
-
 /** Snow coming down. */
 const SNOWFALL: Stroke = {
   d: dots([
@@ -2571,19 +2522,13 @@ const SNOWFALL: Stroke = {
  * the pentagon pointing down with a drop of ink running off its point, and a
  * three-pronged mark standing out from each of its five sides.
  */
-const KUROZUMI_CREST: Stroke[] = [
+const KUROZUMI_MARK: Stroke[] = [
   {
-    d: 'M0 10 L-9.5 3.1 L-5.9 -8.1 L5.9 -8.1 L9.5 3.1 Z V20 q-3 6 0 8 q3 -2 0 -8',
-    role: 'accent',
-  },
-  {
-    d: 'M-2 -8.6 L-2 -13.5 L-5.5 -15 L-7 -21 L-3.8 -17.6 L-1.4 -17.4 L0 -24 L1.4 -17.4 L3.8 -17.6 L7 -21 L5.5 -15 L2 -13.5 L2 -8.6 M7.6 -4.6 L12.2 -6.1 L12.6 -9.9 L17.8 -13.1 L15.6 -9.1 L16.1 -6.7 L22.8 -7.4 L17 -4 L17.9 -1.8 L22.1 0.2 L16 0.6 L13.5 -2.3 L8.8 -0.8 M6.7 5.8 L9.6 9.7 L13.3 8.9 L18 12.9 L13.4 12 L11.4 13.3 L14.1 19.4 L9.1 14.9 L7.3 16.5 L6.7 21.1 L4.4 15.4 L6.3 12.1 L3.4 8.1 M-3.4 8.1 L-6.3 12.1 L-4.4 15.4 L-6.7 21.1 L-7.3 16.5 L-9.1 14.9 L-14.1 19.4 L-11.4 13.3 L-13.4 12 L-18 12.9 L-13.3 8.9 L-9.6 9.7 L-6.7 5.8 M-8.8 -0.8 L-13.5 -2.3 L-16 0.6 L-22.1 0.2 L-17.9 -1.8 L-17 -4 L-22.8 -7.4 L-16.1 -6.7 L-15.6 -9.1 L-17.8 -13.1 L-12.6 -9.9 L-12.2 -6.1 L-7.6 -4.6',
+    d: 'M0 10 L-9.5 3.1 L-5.9 -8.1 L5.9 -8.1 L9.5 3.1 Z V20 q-3 6 0 8 q3 -2 0 -8 M-2 -8.6 L-2 -13.5 L-5.5 -15 L-7 -21 L-3.8 -17.6 L-1.4 -17.4 L0 -24 L1.4 -17.4 L3.8 -17.6 L7 -21 L5.5 -15 L2 -13.5 L2 -8.6 M7.6 -4.6 L12.2 -6.1 L12.6 -9.9 L17.8 -13.1 L15.6 -9.1 L16.1 -6.7 L22.8 -7.4 L17 -4 L17.9 -1.8 L22.1 0.2 L16 0.6 L13.5 -2.3 L8.8 -0.8 M6.7 5.8 L9.6 9.7 L13.3 8.9 L18 12.9 L13.4 12 L11.4 13.3 L14.1 19.4 L9.1 14.9 L7.3 16.5 L6.7 21.1 L4.4 15.4 L6.3 12.1 L3.4 8.1 M-3.4 8.1 L-6.3 12.1 L-4.4 15.4 L-6.7 21.1 L-7.3 16.5 L-9.1 14.9 L-14.1 19.4 L-11.4 13.3 L-13.4 12 L-18 12.9 L-13.3 8.9 L-9.6 9.7 L-6.7 5.8 M-8.8 -0.8 L-13.5 -2.3 L-16 0.6 L-22.1 0.2 L-17.9 -1.8 L-17 -4 L-22.8 -7.4 L-16.1 -6.7 L-15.6 -9.1 L-17.8 -13.1 L-12.6 -9.9 L-12.2 -6.1 L-7.6 -4.6',
     role: 'accent',
   },
 ]
-
-/** The crest in plain ink, for the stages whose accent is their own reveal. */
-const KUROZUMI_INK: Stroke[] = withoutAccent(KUROZUMI_CREST)
+const KUROZUMI_INK = withoutAccent(KUROZUMI_MARK)
 
 /**
  * Leo's pirate hat: the crown, the brim turned up into two wide wings curling
@@ -2835,33 +2780,26 @@ export const dressrosaRedrawn: Redrawings = {
       ],
     },
   ],
-  // The same black tricorne, the plume giving up the accent, and Durandal out
-  // of its scabbard, swung flat over it: the swept hilt with its knuckle bow
-  // and ring at the right, the long thin blade and the arcs its point leaves
-  // behind. Cavendish falls asleep in the D Block and Hakuba wakes and cuts
-  // the fighters down faster than they can see at 666 (ch. 734).
+  // Hakuba wakes in the colosseum.
   'cavendish': [
     {
       episode: 666,
       chapter: 734,
       value: [
-        ...withoutAccent(dressrosaArt.cavendish.slice(5, 13)),
-        ...moved(dressrosaArt.cavendish.slice(1, 5), DURANDAL_DRAWN),
-        ...moved(
-          [
-            { d: 'M118.5 76 L121 172 L123.5 76' },
-            { d: 'M121 82 V150', role: 'soft' },
-          ],
-          DURANDAL_DRAWN,
-        ),
+        ...softened(CAVENDISH_HAT),
         {
-          d: 'M21.7 23.9 A94 94 0 0 1 33 2 M39 28.8 A76 76 0 0 1 50.1 9.2 M56.6 33.3 A58 58 0 0 1 61.9 23.6',
+          d: 'M50 97L73 109L61 112ZM87 109L110 97L99 112ZM55 117Q80 139 105 117Q80 171 55 117ZM64 131Q80 142 96 131',
           role: 'accent',
         },
-        ...dressrosaArt.cavendish.slice(13),
+        {
+          d: 'M47 97L58 87M54 98L65 88M63 101L73 91M94 97L99 93M102 96L110 92',
+          role: 'ambient',
+        },
+        shadow(80, 188, 47),
       ],
     },
   ],
+
   // The same chest with its lid thrown back, open and empty, the hasp hanging
   // loose and the bottle on its side. Doflamingo shoots him in the hideout
   // and his family hauls the crew's treasure out at 706 (ch. 767).
@@ -2923,78 +2861,59 @@ export const dressrosaRedrawn: Redrawings = {
       ],
     },
   ],
-  // The brush as first drawn, and where the sparrow stood the Kurozumi
-  // family's crest painted in ink, the accent, a drop running off its point:
-  // he reveals himself as Orochi's spy, a Kurozumi, at 977 (ch. 974). The
-  // crest stays, in plain ink, in every stage after it. His brush in the
-  // snow, the tip of the bristles taking the accent, and the straw kasa
-  // Kin'emon lays over him dropped by it: Kikunojo cuts him down at the back
-  // gate at 994 (ch. 986). At 1024 (ch. 1008) the Oden who walks in is his
-  // drawing, and he says he is deeply wounded: the brush is up off the snow
-  // again, ink running off its tip, and the kasa lies empty. At 1055 (ch.
-  // 1030) he paints Kazenbo with the last of his strength and collapses
-  // dead: the brush lies on broken floorboards and a tongue of flame rises
-  // off its bristles.
+  // The Kurozumi crest stays through the fallen hat, renewed ink and Kazenbo.
   'kanjuro': [
     {
       episode: 977,
       chapter: 974,
       value: [
-        ...KANJURO_LAID,
-        ...dressrosaArt.kanjuro.slice(9, 10),
-        ...moved(KUROZUMI_CREST, 'translate(64 88) scale(1.5)'),
+        ...moved(softened(KANJURO_HEAD), 'translate(19 0) scale(0.76)'),
+        ...moved(KUROZUMI_MARK, 'translate(80 155) scale(0.94)'),
+        shadow(80, 188, 47),
       ],
     },
     {
       episode: 994,
       chapter: 986,
       value: [
-        // The bristles, taking the accent from the sparrow.
-        {
-          d: 'M52 141 C38 139 22 142 12 151 C22 158 38 161 52 159',
-          role: 'accent',
-          transform: KANJURO_BRUSH,
-        },
-        ...KANJURO_LAID.slice(1),
-        ...moved(KANJURO_KASA, 'translate(4 14)'),
         SNOWFALL,
-        ...dressrosaArt.kanjuro.slice(9, 10),
-        ...moved(KUROZUMI_INK, 'translate(90 108)'),
+        ...moved(softened(KANJURO_HEAD), 'translate(22 0) scale(0.72)'),
+        {
+          d: 'M58 163L102 137L149 163Q106 175 58 163ZM102 137L83 165M102 137L120 165',
+          role: 'accent',
+        },
+        ...moved(KUROZUMI_INK, 'translate(29 155) scale(0.94)'),
+        shadow(80, 188, 47),
       ],
     },
     {
       episode: 1024,
       chapter: 1008,
       value: [
-        ...moved(KANJURO_LAID.slice(0, 8), 'rotate(28 142 150)'),
+        ...moved(softened(KANJURO_HEAD), 'translate(22 0) scale(0.72)'),
         {
-          d: 'M20 114 q-3 6 0 8 q3 -2 0 -8 M23 130 q-3 6 0 8 q3 -2 0 -8 M18 148 q-3 6 0 8 q3 -2 0 -8 M12 174 C16 170 28 170 32 174 C28 178 16 178 12 174',
+          d: 'M60 167Q75 162 89 144L115 137Q103 170 60 167ZM115 137L145 123L149 132L109 149M82 170V178M100 165V173',
           role: 'accent',
         },
-        ...moved(KANJURO_KASA, 'translate(60 46)'),
-        SNOWFALL,
-        ...dressrosaArt.kanjuro.slice(9, 10),
-        ...moved(KUROZUMI_INK, 'translate(72 58)'),
+        ...moved(KUROZUMI_INK, 'translate(29 155) scale(0.94)'),
+        shadow(80, 188, 47),
       ],
     },
     {
       episode: 1055,
       chapter: 1030,
       value: [
-        ...KANJURO_LAID,
+        ...moved(softened(KANJURO_HEAD), 'translate(25 0) scale(0.69)'),
         {
-          d: 'M20 146 C8 128 22 116 16 98 C28 106 34 96 32 80 C46 96 50 112 44 126 C50 120 54 114 54 106 C62 120 58 138 46 148',
+          d: 'M68 173Q48 158 71 138Q66 155 80 152Q99 142 91 127Q128 147 104 174Q104 155 91 160L82 175Z',
           role: 'accent',
         },
-        { d: 'M28 140 C24 130 32 122 30 112', role: 'soft' },
-        {
-          d: 'M4 172 H60 L66 166 L70 174 H156 M10 184 H96 L100 178 L106 186 H156',
-          role: 'ambient',
-        },
-        ...moved(KUROZUMI_INK, 'translate(98 106)'),
+        ...moved(KUROZUMI_INK, 'translate(29 155) scale(0.94)'),
+        shadow(80, 188, 47),
       ],
     },
   ],
+
   'kinemon': [
     // The broken blade.
     {

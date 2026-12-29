@@ -361,6 +361,25 @@ const NEFERTARI_COBRA_HEAD: Stroke[] = [
   },
 ]
 
+// Number three topknot, combed hair and narrow glasses.
+const MR_3_HEAD: Stroke[] = [
+  {
+    d: 'M74 69Q103 49 77 44Q47 39 64 29Q88 34 85 21Q81 10 60 22Q65 1 87 10Q105 18 89 34Q116 52 84 70Z',
+    role: 'accent',
+  },
+  {
+    d: 'M42 117Q15 68 76 68Q145 61 117 118L108 87Q78 98 50 86ZM42 117L54 150L80 170L107 149L118 114',
+  },
+  {
+    d: 'M42 106L74 110Q73 129 51 121ZM86 110L118 106L109 121Q86 129 86 110ZM74 112H86M56 112L63 117M102 112L96 117',
+  },
+  { d: 'M78 118L69 133L84 130M58 139Q81 148 103 135Q88 162 58 139Z' },
+  {
+    d: 'M43 90L60 76M52 80L64 74M63 84L75 75M81 85L91 74M98 82L106 77',
+    role: 'ambient',
+  },
+]
+
 /** The drawings of the records filed in the alabasta stretch of the route. */
 export const alabastaArt = {
   // The current climbs through the gate to the saddle above Twin Cape (62).
@@ -726,28 +745,7 @@ export const alabastaArt = {
     ...SEA.slice(1),
   ],
 
-  // A cup of Earl Grey in 3/4 on its saucer, still steaming, and beside it
-  // the sheet of orders he finds his partner has sat on for days (70).
-  'mr-3': [
-    { d: ellipse(66, 98, 24, 6) },
-    { d: 'M46 100 Q66 106 86 100', role: 'accent' },
-    { d: 'M42 98 C42 120 50 134 66 134 C82 134 90 120 90 98' },
-    { d: 'M89 106 q16 -2 15 10 q-1 10 -18 10' },
-    { d: 'M82 112 l6 -4 M80 122 l6 -4', role: 'ambient' },
-    { d: ellipse(66, 136, 40, 10) },
-    { d: 'M44 138 Q66 146 88 138', role: 'soft' },
-    {
-      d: 'M58 88 c-6 -10 4 -14 -2 -26 M74 88 c-6 -10 4 -14 -2 -26',
-      role: 'ambient',
-    },
-    { d: 'M104 150 L136 136 L154 170 L122 184 Z' },
-    { d: 'M113 167 L145 153', role: 'soft' },
-    {
-      d: 'M112 152 l22 -10 M116 159 l18 -8 M121 174 l22 -10 M125 181 l14 -6',
-      role: 'ambient',
-    },
-    shadow(66, 186, 46),
-  ],
+  'mr-3': [...MR_3_HEAD, shadow(80, 188, 47)],
 
   // Her wide-brimmed hat in 3/4, the crown standing on the brim and the
   // checked band round it: what she wears when she is first seen, on
@@ -873,41 +871,25 @@ export const alabastaArt = {
     ...SEA.slice(1),
   ],
 
-  // A hunk of meat skewered on a plain blade, its grip wrapped and no guard,
-  // the blade's tip bitten clean off: aboard the Merry he eats the meat, then
-  // the blade it was on (79). The manga has a knife, the anime a sword.
+  // Fur hood around the cylindrical tin jaw.
   'wapol': [
     {
-      d: 'M17 182.4 L34.7 156.4 M27.5 191.6 L45.3 165.6 M17 182.4 Q18 192 27.5 191.6',
-    },
-    { d: 'M22 177 l8 4.5 M27 170 l8 4.5 M32 163 l8 4.5', role: 'soft' },
-    { d: 'M34.7 156.4 L45.3 165.6' },
-    {
-      d: 'M34.7 156.4 L51.8 136.8 M45.3 165.6 L62.4 146 M84.7 99.2 L97.9 84.1 M95.3 108.4 L125.5 73.7',
+      d: 'M18 127Q-2 118 12 94Q-2 70 19 63Q9 41 36 36Q37 12 63 22Q78 1 98 21Q123 11 126 36Q150 37 142 63Q162 73 148 97Q162 114 142 126',
     },
     {
-      d: 'M50 130 C42 116 50 98 68 96 C76 90 92 92 98 104 C106 116 100 132 92 138 C84 150 64 150 56 142 C52 138 50 134 50 130 Z',
+      d: 'M30 99Q20 42 78 40Q137 39 130 101M31 76L51 51L55 70L81 47L101 68L108 53L131 77',
     },
     {
-      d: 'M54 118 C54 106 62 99 72 98 M58 128 C64 116 74 108 88 104 M62 138 C72 130 82 122 96 118',
-      role: 'soft',
+      d: 'M45 77L68 85Q50 96 45 77M92 85L116 77Q111 96 92 85M69 94Q80 78 91 94Q79 102 69 94Z',
     },
-    { d: 'M90 134 l6 -5 M82 142 l6 -5 M98 124 l4 -3.5', role: 'ambient' },
-    { d: 'M91 102 L108 83', role: 'soft' },
     {
-      d: 'M97.9 84.1 A6 6 0 0 1 104.5 88 A6 6 0 0 1 112 88.5 A6 6 0 0 1 119 84.5 A7 7 0 0 1 125.5 73.7',
+      d: 'M19 91Q78 121 141 91V143Q80 184 19 143ZM19 119Q80 152 141 119M36 99V127M55 104V132M80 107V135M105 104V132M124 99V127',
+    },
+    {
+      d: 'M20 134Q80 168 140 134M39 129V153M80 136V162M121 129V153',
       role: 'accent',
     },
-    {
-      d: dots([
-        [128, 66],
-        [134, 74],
-        [120, 58],
-        [138, 62],
-      ]),
-      role: 'soft',
-    },
-    shadow(70, 194, 52),
+    shadow(80, 188, 47),
   ],
 
   // The bowl cut, stage makeup and twin swans on the coat at the first
@@ -1008,32 +990,27 @@ export const alabastaArt = {
     ...SEA.slice(1),
   ],
 
-  // Her small sunglasses, the lenses dark and hatched, resting on top of a
-  // bottle of plum wine as she wears them on her forehead; the bottle in
-  // 3/4 with its label, the far side hatched, and a plum beside it (82).
+  // Small sunglasses high on her forehead, long hair and laughter lines.
   'kureha': [
-    { d: 'M54 82 V150 M98 82 V150 M54 150 Q76 158 98 150' },
-    { d: 'M54 82 C54 70 66 66 68 58 V40 M98 82 C98 70 86 66 84 58 V40' },
-    { d: ellipse(76, 40, 8, 2.5) },
-    { d: 'M70 40 V32 M82 40 V32' },
-    { d: 'M54 104 Q76 110 98 104 M54 132 Q76 138 98 132', role: 'soft' },
     {
-      d: 'M90 112 l6 -4 M90 122 l6 -4 M90 142 l6 -4 M92 90 l5 -3',
-      role: 'ambient',
+      d: 'M81 28Q46 1 24 48Q10 78 18 115L7 172L34 151L29 175L63 133M81 28Q118 4 137 51Q151 88 139 120L153 172L127 150L133 175L102 134',
     },
-    { d: 'M56 92 Q76 97 96 92', role: 'soft' },
+    { d: 'M80 31L41 65L46 109L65 140L86 154L112 126L122 70L95 43' },
     {
-      d: `${ellipse(64, 30, 9, 5.5)} ${ellipse(88, 30, 9, 5.5)} M73 29 Q76 26 79 29`,
+      d: 'M38 53L73 60Q58 92 38 53ZM87 60L122 53Q105 92 87 60ZM73 60L87 60',
       role: 'accent',
     },
     {
-      d: 'M58 32 l6 -5 M61 34 l6 -5 M82 32 l6 -5 M85 34 l6 -5',
+      d: 'M49 80L69 87L57 89M95 85L114 77L106 86M75 85L61 111L86 105M48 93L57 96M103 91L114 88M50 99L56 102M104 97L111 94',
+    },
+    {
+      d: 'M58 115Q92 122 109 99Q89 151 58 115ZM70 123Q88 127 102 112M73 136L88 139',
+    },
+    {
+      d: 'M33 71L27 125M39 119L35 137M131 77L133 111M124 115L130 137M53 60L58 65M99 62L104 57',
       role: 'ambient',
     },
-    { d: 'M55 29 L62 16 M97 29 L104 16' },
-    { d: circle(124, 140, 10) },
-    { d: 'M124 130 q1 -6 4 -8 M128 124 q8 -4 12 2 q-6 4 -12 -2', role: 'soft' },
-    shadow(90, 186, 54),
+    shadow(80, 188, 47),
   ],
 
   // His fuzzy top hat at Drum (83), with the medical cross on its side.
@@ -1054,55 +1031,26 @@ export const alabastaArt = {
     shadow(80, 170, 45),
   ],
 
-  // His own Jolly Roger on its pole in the snow, the flag turning away at
-  // its far end, that end hatched: the skull and crossbones with cherry
-  // petals between the bones. He shows it to Chopper as the flag that
-  // rejects the impossible (85, ch 142).
+  // Cross-shaped hair beneath the top hat, moustache and goatee.
   'hiluluk': [
-    { d: 'M36 158 V22 M41 158 V22' },
-    { d: circle(38.5, 18, 3.5) },
     {
-      d: 'M41 28 C62 20 82 36 106 28 C120 24 132 26 146 32 L144 100 C132 94 120 94 108 100 C84 110 62 94 41 102',
+      d: 'M48 62L41 18Q81 6 119 18L112 62M41 18Q79 32 119 18M12 55Q80 67 147 55Q120 84 12 55Z',
     },
-    { d: 'M118 26 C116 50 118 76 116 98', role: 'soft' },
+    { d: 'M47 48Q81 54 114 48L112 59Q79 65 48 59Z', role: 'accent' },
     {
-      d: 'M124 34 l-4 6 M130 46 l-5 7 M136 58 l-5 7 M138 72 l-5 7 M138 86 l-4 6',
+      d: 'M49 70L7 65L15 79L5 86L19 92L8 104L49 98M111 70L153 65L145 79L155 86L141 92L152 104L111 98',
+    },
+    {
+      d: 'M47 72L55 128L80 156L107 128L113 72M51 83L71 91L59 94M109 83L89 91L101 94M78 90L66 112L86 110',
+    },
+    {
+      d: 'M79 115Q60 105 35 130L68 125L79 117L91 126L127 130Q104 111 79 115ZM67 134H94M69 142L77 173L82 160L87 173L93 141',
+    },
+    {
+      d: 'M96 35L107 29M97 44L108 38M27 77L40 81M125 86L141 80',
       role: 'ambient',
     },
-    {
-      d: 'M73 66 C66 60 68 49 80 49 C92 49 94 60 87 66 V72 H73 Z M77 72 V68 M83 72 V68',
-    },
-    {
-      d: dots([
-        [76, 58],
-        [84, 58],
-      ]),
-      role: 'soft',
-    },
-    { d: 'M65 46 L71 52 M95 46 L89 52 M65 78 L71 72 M95 78 L89 72' },
-    {
-      d: `${circle(62.4, 44.6, 1.8)} ${circle(65.6, 41.4, 1.8)} ${circle(94.4, 41.4, 1.8)} ${circle(97.6, 44.6, 1.8)} ${circle(65.6, 82.6, 1.8)} ${circle(62.4, 79.4, 1.8)} ${circle(97.6, 79.4, 1.8)} ${circle(94.4, 82.6, 1.8)}`,
-      role: 'soft',
-    },
-    {
-      d: 'M80 43 Q74 38.6 76.4 32 L80 34.4 L83.6 32 Q86 38.6 80 43 M99 62 Q103.4 56 110 58.4 L107.6 62 L110 65.6 Q103.4 68 99 62 M80 81 Q86 85.4 83.6 92 L80 89.6 L76.4 92 Q74 85.4 80 81 M61 62 Q56.6 68 50 65.6 L52.4 62 L50 58.4 Q56.6 56 61 62',
-      role: 'accent',
-    },
-    { d: 'M8 158 C18 154 28 151 38 152 C54 153 78 156 104 158' },
-    { d: 'M4 158 H156', role: 'ambient', dashed: true },
-    {
-      d: dots([
-        [16, 40],
-        [22, 120],
-        [152, 18],
-        [150, 120],
-        [70, 130],
-        [110, 140],
-        [128, 122],
-      ]),
-      role: 'ambient',
-    },
-    shadow(40, 172, 30),
+    shadow(80, 188, 47),
   ],
 
   // His longbow in 3/4, the limbs turned to show their thickness, an arrow
@@ -1774,23 +1722,6 @@ const PELL_SCARF: Stroke[] = [
   },
 ]
 
-/**
- * Mr. 3's wax, running down the side of his cup and over the front edge of
- * the saucer in drips, sealing the one to the other: on his cup from 73.
- */
-const MR3_WAX: Stroke = {
-  d: 'M89 103 C92 112 86 118 89 126 C90 131 87 134 88 138 M44 132 C38 136 34 142 38 146 C42 150 46 146 48 147 C49 154 55 154 55 148 C64 150 74 150 80 148 C81 156 88 156 88 147 C94 146 100 142 96 136',
-  role: 'accent',
-}
-
-/** His steaming cup sealed by the wax, the tea a plain line under it. */
-const MR3_WAXED_CUP: Stroke[] = [
-  ...alabastaArt['mr-3'].slice(0, 1),
-  { d: 'M46 100 Q66 106 86 100', role: 'soft' },
-  ...alabastaArt['mr-3'].slice(2, 8),
-  MR3_WAX,
-]
-
 /** The records of this stretch drawn again, from the episode the story changes them. */
 export const alabastaRedrawn: Redrawings = {
   // The cap of the two years, worn over the old hat: a round crown ringed
@@ -2255,49 +2186,20 @@ export const alabastaRedrawn: Redrawings = {
     },
   ],
 
-  // His top hat, all the blast leaves of him, landed upright in the snow,
-  // its far side hatched, the band in his colour. He drinks his own
-  // explosive medicine at 86 (ch. 145).
+  // The top hat alone in the snow after the blast.
   'hiluluk': [
     {
       episode: 86,
       chapter: 145,
       value: [
+        { d: 'M36 131L26 40Q74 19 127 37L119 128M26 40Q78 64 127 37' },
+        { d: 'M34 104Q78 118 121 102L119 127Q78 143 36 130Z', role: 'accent' },
+        { d: 'M35 119Q-9 125 13 144Q77 173 148 142Q163 125 120 118' },
         {
-          d: 'M4 150 C12 149 18 148 24 148 M138 142 C146 141 152 141 158 140',
+          d: 'M92 66L115 55M94 79L113 68M96 92L111 82M8 172Q38 162 57 173M105 168Q123 161 150 172',
           role: 'ambient',
         },
-        {
-          d: 'M26 146 C40 132 120 126 136 138 C140 150 118 158 82 158 C46 158 22 154 26 146 Z',
-        },
-        { d: 'M48 140 C46 110 50 84 54 64' },
-        { d: 'M112 134 C114 104 112 80 108 60' },
-        { d: ellipse(81, 62, 27, 7) },
-        {
-          d: 'M50 120 C66 128 98 126 112 118 M50 128 C66 136 98 134 112 126',
-          role: 'accent',
-        },
-        {
-          d: 'M96 74 l10 -5 M96 88 l11 -5 M96 102 l12 -5 M98 114 l11 -4',
-          role: 'ambient',
-        },
-        { d: 'M58 74 C56 96 56 110 56 120', role: 'soft' },
-        {
-          d: 'M20 166 q14 -6 28 0 M104 166 q16 -6 32 0',
-          role: 'ambient',
-          dashed: true,
-        },
-        {
-          d: dots([
-            [24, 40],
-            [44, 24],
-            [128, 30],
-            [146, 52],
-            [140, 92],
-            [16, 90],
-          ]),
-          role: 'ambient',
-        },
+        shadow(80, 188, 47),
       ],
     },
   ],
@@ -2347,47 +2249,45 @@ export const alabastaRedrawn: Redrawings = {
     },
   ],
 
-  // The same cup, his wax now running down it and over the saucer's edge:
-  // he holds Brogy's feet in wax and Vivi names the Wax-Wax Fruit at 73
-  // (ch. 120; the wax figures that take Zoro and Nami are in ch. 119, below
-  // his record's chapter, so pinned at 120 with it).
-  // The same cup, dried out, the wax still on it: no steam, and a dry ring on
-  // its bottom where the tea was. Crocodile dries him up and feeds him to the
-  // Bananawani at 104 (ch. 166).
-  // At 109 (ch. 176) a Bananawani spits out the wax ball he sealed himself
-  // in: the waxed cup steams again beside the two halves of the shell.
+  // Wax at Little Garden, then dehydration and the broken wax shell.
   'mr-3': [
     {
       episode: 73,
       chapter: 120,
-      value: [...MR3_WAXED_CUP, ...alabastaArt['mr-3'].slice(8)],
+      value: [
+        ...moved(softened(MR_3_HEAD), 'translate(19 0) scale(0.76)'),
+        {
+          d: 'M22 146Q79 130 138 146L130 158Q120 152 119 167Q110 183 103 154L69 155Q64 172 58 157L45 154Q41 188 33 162Z',
+          role: 'accent',
+        },
+        shadow(80, 188, 47),
+      ],
     },
     {
       episode: 104,
       chapter: 166,
       value: [
-        ...alabastaArt['mr-3'].slice(0, 1),
-        { d: ellipse(66, 124, 12, 3), role: 'soft' },
-        ...alabastaArt['mr-3'].slice(2, 7),
-        MR3_WAX,
-        ...alabastaArt['mr-3'].slice(8),
+        ...moved(softened(MR_3_HEAD), 'translate(39 6) scale(0.51 0.75)'),
+        {
+          d: 'M55 99L62 103L59 108M105 99L98 103L101 108M65 118L69 122M95 118L91 122',
+        },
+        {
+          d: 'M17 145L53 139L45 151L54 157L36 162L22 158ZM64 143L92 140L85 153L94 160L67 168L72 154ZM106 139L146 145L135 162L105 157L114 151Z',
+          role: 'accent',
+        },
+        shadow(80, 188, 47),
       ],
     },
     {
       episode: 109,
       chapter: 176,
       value: [
-        ...moved(MR3_WAXED_CUP, 'translate(-16 0)'),
-        shadow(50, 186, 42),
+        ...moved(softened(MR_3_HEAD), 'translate(16 0) scale(0.8)'),
         {
-          d: 'M100 150 C100 176 150 176 150 150 L144 146 L138 152 L130 144 L122 151 L114 145 L106 152 Z',
+          d: 'M7 119L29 137L23 149L48 145L47 159L73 158L65 177Q11 175 7 119ZM153 119L131 137L137 149L112 145L113 159L87 158L95 177Q149 175 153 119Z',
+          role: 'accent',
         },
-        { d: 'M104 158 C112 168 138 168 146 158', role: 'soft' },
-        {
-          d: 'M114 136 C108 116 124 100 140 104 C154 108 158 124 152 134 L146 130 L140 136 L132 128 L124 134 L118 128 Z',
-        },
-        { d: 'M138 152 l6 -4 M140 162 l6 -4', role: 'ambient' },
-        shadow(126, 186, 30),
+        shadow(80, 188, 47),
       ],
     },
   ],
