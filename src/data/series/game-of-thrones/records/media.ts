@@ -28,30 +28,29 @@ export function inBoth(
   return { episode, chapter, value: storyOf(title, body, event) }
 }
 
+/** A story one medium alone tells, or tells its own way. */
+function toldBy(
+  source: 'chapter' | 'episode',
+  [episode, chapter, event]: At,
+  { body, title }: Pick<Story, 'body' | 'title'>,
+): Dated<Story> {
+  return { episode, chapter, source, value: storyOf(title, body, event) }
+}
+
 /** A story the show alone tells, or tells its own way; the chapter only orders it. */
 export function onScreen(
-  [episode, chapter, event]: At,
+  at: At,
   title: LocalizedText,
   body: LocalizedText,
 ): Dated<Story> {
-  return {
-    episode,
-    chapter,
-    source: 'episode',
-    value: storyOf(title, body, event),
-  }
+  return toldBy('episode', at, { title, body })
 }
 
 /** A story the books alone tell, or tell their own way; the episode only orders it. */
 export function inBooks(
-  [episode, chapter, event]: At,
+  at: At,
   title: LocalizedText,
   body: LocalizedText,
 ): Dated<Story> {
-  return {
-    episode,
-    chapter,
-    source: 'chapter',
-    value: storyOf(title, body, event),
-  }
+  return toldBy('chapter', at, { title, body })
 }
