@@ -414,39 +414,44 @@ describe('the factions of Game of Thrones', () => {
     expect(
       countsAt(archive, readerAt('episode', TAGGED.episode)),
     ).toStrictEqual({
-      'nights-watch': '13/11/1',
+      // Stage 5 (#2030) covers Olly and Denys Mallister, Euron and Walda, and
+      // Doran, Areo and Trystane: show records opening past `TAGGED`.
+      'nights-watch': '13/11/3',
       'house-stark': '10/9/0',
       'house-baratheon': '6/3/0',
       'house-lannister': '7/4/0',
       'house-targaryen': '2/1/0',
       'kingsguard': '3/3/0',
       'house-arryn': '3/1/0',
-      'house-greyjoy': '3/1/1',
+      'house-greyjoy': '3/1/2',
       'house-tyrell': '3/0/1',
       'house-tully': '3/2/0',
       'house-frey': '3/0/2',
-      'house-bolton': '2/0/0',
+      'house-bolton': '2/0/1',
       'city-watch': '0/2/0',
-      'house-martell': '0/0/2',
+      'house-martell': '0/0/5',
       'iron-bank': '0/0/0',
     })
     expect(
       countsAt(archive, readerAt('chapter', TAGGED.chapter)),
     ).toStrictEqual({
+      // Stage 5 (#2030) covers Genna and Daven Lannister, Emmon and Walda
+      // Frey, Euron, and Doran, Areo and Arianne: book records opening past
+      // `TAGGED`.
       'nights-watch': '19/18/0',
       'house-stark': '10/15/0',
       'house-baratheon': '7/4/0',
-      'house-lannister': '7/2/0',
+      'house-lannister': '7/2/2',
       'house-targaryen': '2/1/0',
       'kingsguard': '6/3/0',
       'house-arryn': '3/1/0',
-      'house-greyjoy': '6/2/0',
+      'house-greyjoy': '6/2/1',
       'house-tyrell': '8/0/0',
       'house-tully': '3/2/0',
-      'house-frey': '7/3/0',
+      'house-frey': '7/3/2',
       'house-bolton': '3/0/0',
       'city-watch': '0/2/0',
-      'house-martell': '2/0/0',
+      'house-martell': '2/0/3',
       'iron-bank': '0/0/0',
     })
   })

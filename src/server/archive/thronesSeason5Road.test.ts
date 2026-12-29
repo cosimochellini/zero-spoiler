@@ -196,9 +196,10 @@ const AFFILIATIONS: {
     episode: 48,
     chapter: 338,
     source: 'episode',
+    // Reworded to keep his birth house (#2030).
     value: {
-      en: 'Daenerys Targaryen’s service',
-      it: 'Al servizio di Daenerys Targaryen',
+      en: 'Daenerys Targaryen’s service, born into House Lannister',
+      it: 'Al servizio di Daenerys Targaryen, nato in Casa Lannister',
     },
   },
   {

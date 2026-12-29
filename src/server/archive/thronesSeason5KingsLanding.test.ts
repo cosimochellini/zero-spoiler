@@ -397,7 +397,11 @@ describe('Lancel’s Faith Militant', () => {
   // Both media: the show's Faith Militant in "Sons of the Harpy" (44), the
   // books' Warrior's Sons by Cersei VIII (262).
   const PIN = { episode: 44, chapter: 262 }
-  const AFFILIATION = { en: 'Faith Militant', it: 'Credo Militante' }
+  // Reworded to keep his birth house (#2030).
+  const AFFILIATION = {
+    en: 'Faith Militant, born into House Lannister',
+    it: 'Credo Militante, nato in Casa Lannister',
+  }
 
   it.each(UNITS.flatMap((unit) => LOCALES.map((locale) => ({ unit, locale }))))(
     'joins it by $unit at its pin, not one before, in $locale',

@@ -46,7 +46,11 @@ const OPENINGS: { affiliation: Text; id: string; role: Text }[] = [
   {
     id: 'walda-frey',
     role: { en: 'Roose Bolton’s wife', it: 'Moglie di Roose Bolton' },
-    affiliation: { en: 'House Bolton', it: 'Casa Bolton' },
+    // Her birth house beside her husband's (#2030).
+    affiliation: {
+      en: 'House Bolton, born into House Frey',
+      it: 'Casa Bolton, nata in Casa Frey',
+    },
   },
   {
     id: 'lothor-brune',
