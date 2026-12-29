@@ -731,7 +731,7 @@ sits on an affiliation entry the files already held, so it opens with the
 entry's own episode and chapter, at the scene the record sets gave it (#1842 to
 #1849, #1874, #1990). That scene is in the comment above the record or the step,
 and the pages read for it are in `game-of-thrones.json` under the character's
-key. No gate moved and no entry was added. Six texts were reworded:
+key. No gate moved and no entry was added. Seven texts were reworded:
 
 - **Lancel Lannister**, 44 / 262: "Faith Militant" becomes "Faith Militant, born
   into House Lannister" (ruling 3, the birth house stays), tagged with both.
@@ -746,9 +746,9 @@ key. No gate moved and no entry was added. Six texts were reworded:
   granddaughter there, in both media.
 - **Obara, Nymeria and Tyene Sand**, at their gates: "House Martell" becomes
   "Sand Snakes, House Martell", tagged with both, so that the Sand Snakes have
-  their members (owner check). Their logs call Oberyn's bastard daughters the
-  Sand Snakes at those gates. A shared builder, `sandSnake` in `season-5.ts`,
-  files the three entries.
+  their members (owner ruling, below). Their logs call Oberyn's bastard
+  daughters the Sand Snakes at those gates. A shared builder, `sandSnake` in
+  `season-5.ts`, files the three entries.
 
 **The Castle Black mutineers stay brothers** (owner, 2026-12-29): Alliser
 Thorne, Olly, Bowen Marsh and the others who stab Jon in "Mother's Mercy"
@@ -785,9 +785,9 @@ is listed again, with that change only.
 | House Martell   | Obara Sand        |             44 |               — |            228 |               — | Gate: "Sand Snakes, House Martell" (reworded)                                                |
 | House Martell   | Nymeria Sand      |              — |               — |            228 |               — | Gate, books only: the same                                                                   |
 | House Martell   | Tyene Sand        |              — |               — |            228 |               — | Gate, books only: the same                                                                   |
-| Sand Snakes     | Obara Sand        |             44 |               — |            228 |               — | Gate: the same entry (owner check)                                                           |
-| Sand Snakes     | Nymeria Sand      |              — |               — |            228 |               — | Gate, books only: the same (owner check)                                                     |
-| Sand Snakes     | Tyene Sand        |              — |               — |            228 |               — | Gate, books only: the same (owner check)                                                     |
+| Sand Snakes     | Obara Sand        |             44 |               — |            228 |               — | Gate: the same entry (owner ruling)                                                          |
+| Sand Snakes     | Nymeria Sand      |              — |               — |            228 |               — | Gate, books only: the same (owner ruling)                                                    |
+| Sand Snakes     | Tyene Sand        |              — |               — |            228 |               — | Gate, books only: the same (owner ruling)                                                    |
 | Faith Militant  | Lancel Lannister  |             44 |               — |            262 |               — | Sworn to the Faith Militant, deferred by stage 1; keeps House Lannister (reworded)           |
 | Night's Watch   | Aemon             |              — |              47 |              — |             261 | His death: at Castle Black in the show, at sea for Oldtown in the books                      |
 | House Targaryen | Aemon             |              — |              47 |              — |             261 | The same                                                                                     |
@@ -845,20 +845,20 @@ member of the small council", books only.
 
 ### Deferred
 
-| Who        | Entry          | Text                                                | Stage |
-| ---------- | -------------- | --------------------------------------------------- | ----- |
-| Obara Sand | 53 / 344, show | Dorne; reword to keep the Sand Snakes (owner check) | 6     |
+| Who        | Entry          | Text                                                 | Stage |
+| ---------- | -------------- | ---------------------------------------------------- | ----- |
+| Obara Sand | 53 / 344, show | Dorne; reword to keep the Sand Snakes (owner ruling) | 6     |
 
 Her role there still reads "Sand Snake, in control of Dorne". Stage 1's rows for
 stage 6 still stand.
 
-### Owner checks
+### Owner rulings (2026-12-29, on #2501)
 
-- **The Sand Snakes' texts were reworded** to "Sand Snakes, House Martell", so
-  that the faction has members: no text named it before. The alternative is to
-  keep "House Martell" alone, by ruling 1, and leave the Sand Snakes' page
-  empty. Their logs name the Sand Snakes at each gate. Nymeria's and Tyene's
-  records are the books' alone.
+The owner approved every check the stage raised, as applied here:
+
+- **The Sand Snakes' texts are reworded** to "Sand Snakes, House Martell", so
+  that the faction has members: no text named it before. Their logs name the
+  Sand Snakes at each gate. Nymeria's and Tyene's records are the books' alone.
 - **Varys and Doran, supporters of House Targaryen,** are not tagged with it, as
   Walder Frey and Roose Bolton, allied with House Lannister, are not.
 - **Areo Hotah** is captain of Prince Doran's guards. His text says "House

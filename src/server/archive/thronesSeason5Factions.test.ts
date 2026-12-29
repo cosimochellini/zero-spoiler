@@ -19,7 +19,7 @@ const JOINS: TagPin[] = [
   { id: 'doran-martell', faction: 'house-martell', episode: 44, chapter: 228 },
   { id: 'areo-hotah', faction: 'house-martell', episode: 46, chapter: 228 },
   // Oberyn's eldest bastard daughter, whose text names the Sand Snakes
-  // beside the house (owner check).
+  // beside the house (owner, 2026-12-29).
   { id: 'obara-sand', faction: 'sand-snakes', episode: 44, chapter: 228 },
   // A wife, with her husband's house and her own by birth.
   { id: 'walda-frey', faction: 'house-bolton', episode: 45, chapter: 304 },
