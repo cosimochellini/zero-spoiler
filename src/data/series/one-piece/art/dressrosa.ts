@@ -1593,36 +1593,24 @@ export const dressrosaArt = {
     shadow(80, 182, 66),
   ],
 
-  // The toy soldier's one roller skate in three-quarters: the black shoe
-  // in profile on its plate, hatched where it turns away, two wheels near
-  // and two far, and his toy rifle lying in front of it. He has stood on
-  // that one leg since episode 631. No drum: he has never carried one.
+  // Kyros as the toy soldier. Tall shako, cylindrical head, hinged jaw and a single roller skate.
   'kyros': [
+    { d: 'M40 71L29 24Q78 6 131 24L120 71ZM35 48H125M40 61H120' },
     {
-      d: 'M26 134 C24 122 34 116 48 114 L74 110 C80 94 90 86 104 86 L126 88 C130 102 132 118 132 134 Z',
-    },
-    {
-      d: 'M104 86 C108 92 120 94 126 88 M74 110 C82 112 92 108 98 100 M82 106 l6 -8 M90 104 l6 -8',
-      role: 'soft',
-    },
-    { d: 'M112 98 l8 -8 M110 114 l14 -14 M112 128 l16 -16', role: 'ambient' },
-    {
-      d: 'M20 134 H136 L144 128 M20 134 V140 H136 L144 134 V128 H134',
-      role: 'accent',
-    },
-    { d: `${circle(38, 150, 9)} ${circle(116, 150, 9)}`, role: 'accent' },
-    {
-      d: 'M52 141 A9 9 0 0 1 56 146 M130 141 A9 9 0 0 1 134 146',
+      d: 'M80 23L86 33L99 34L89 42L92 55L80 48L68 55L71 42L61 34L74 33ZM27 70H133Q84 92 27 70Z',
       role: 'accent',
     },
     {
-      d: 'M12 184 L16 168 C30 170 42 170 54 168 L140 164 L140 169 L58 174 C46 178 32 182 12 184 Z',
+      d: 'M44 78L48 119L58 130H102L112 119L116 78M48 110H112M58 111V128M102 111V128M76 87L65 98L83 101',
     },
     {
-      d: 'M54 168 L58 174 M110 165 V171 M70 174 C70 182 80 182 80 173',
+      d: 'M69 130V147H48Q36 147 37 160H96V130M35 165H100M45 174A6 6 0 1 0 57 174A6 6 0 1 0 45 174M78 174A6 6 0 1 0 90 174A6 6 0 1 0 78 174',
+    },
+    {
+      d: 'M42 30L50 26M44 37L59 28M52 88L60 83M53 96L61 91M77 139L88 134M77 146L87 141',
       role: 'soft',
     },
-    shadow(80, 192, 64),
+    shadow(80, 188, 49),
   ],
 
   // A small crown in three-quarters: the rim an ellipse with the backs of
@@ -2638,22 +2626,6 @@ const LEO_NEEDLE_SHANK: Stroke = {
   d: 'M38.1 132.5 L116.1 134 M37.9 140.5 L115.9 142',
 }
 
-/**
- * Kyros's gladiator sword lying in the grass: a plain broad blade with its
- * ridge, the cross guard, the grip and a round pommel.
- */
-const KYROS_SWORD: Stroke[] = [
-  {
-    d: 'M47.3 163.6 L132.8 147.5 L151.6 150.1 L135 159.3 L49.5 175.4',
-    role: 'accent',
-  },
-  { d: 'M49.4 169.3 L145.7 151.2', role: 'soft' },
-  { d: 'M41.1 157.7 L46 156.7 L50.8 182.3 L45.9 183.3 Z' },
-  {
-    d: `M42.9 167.6 L18.5 172.2 M44.1 173.5 L19.6 178.1 ${circle(14.6, 175.8, 4.5)}`,
-  },
-]
-
 /** Pica's spade chair, smaller and to the left, sunk to its seat. */
 const PICA_SUNK = 'translate(-10 46) scale(0.74)'
 
@@ -3103,24 +3075,30 @@ export const dressrosaRedrawn: Redrawings = {
       ],
     },
   ],
-  // The same skate empty, turned over on its collar with its wheels up, and
-  // in front of it the plain broad sword of the gladiator, the accent. Sugar
-  // faints, the toys turn back into people, and he is a man again, cutting
-  // Doflamingo's double down, at 677 (ch. 743).
+  // When the spell breaks the soldier becomes the scarred gladiator with his broad sword.
   'kyros': [
     {
       episode: 677,
       chapter: 743,
       value: [
-        ...moved(
-          withoutAccent([
-            ...dressrosaArt.kyros.slice(0, 1),
-            ...dressrosaArt.kyros.slice(2, 6),
-          ]),
-          'translate(4 12.7) scale(0.9) rotate(205 80 118)',
-        ),
-        shadow(80, 141, 46),
-        ...moved(KYROS_SWORD, 'translate(0 4)'),
+        {
+          d: 'M23 130L9 115L21 109L7 89L19 85L12 59L25 61L24 37L40 40L46 17L61 23L76 9L90 20L112 14L115 30L135 30L131 49L148 54L139 71L152 88L137 94L145 118L122 110',
+        },
+        {
+          d: 'M38 85L49 61L58 70L75 44L84 64L97 48L115 72L126 65L117 110L93 134H69L44 108ZM74 77L66 98L83 101',
+        },
+        {
+          d: 'M95 58L114 112M94 78L110 70M100 91L115 84M105 103L118 96',
+          role: 'accent',
+        },
+        {
+          d: 'M36 115L8 142L38 178L80 142L121 176L149 141L126 113M11 165L129 116L151 117L136 132L17 179ZM35 145L51 182',
+        },
+        {
+          d: 'M29 70L38 49M32 84L40 64M51 47L60 32M66 43L74 27M117 48L129 63M127 72L133 91M62 154L121 131',
+          role: 'soft',
+        },
+        shadow(80, 188, 49),
       ],
     },
   ],

@@ -60,8 +60,6 @@ const WHEAT_AWNS = 'M76 36 l-8 -8 M84 36 l8 -8 M75 46 l-8 -8 M85 46 l8 -8'
 /** The two side ears, fanned out from the binding. */
 const WHEAT_LEFT = 'rotate(-36 80 118)'
 const WHEAT_RIGHT = 'rotate(36 80 118)'
-/** The slant Garling's sword lies at, the pommel up and to the right. */
-const GARLING_SWORD = 'rotate(-50 80 100)'
 /** The lunarian flame on a Seraphim's back, as S-Bear's first drawing has it. */
 const LUNARIAN_FLAME =
   'M116 106 C134 108 148 96 150 76 C145 84 140 86 136 86 C142 72 140 58 132 46 C132 60 126 68 120 70 C122 62 120 56 116 52 C118 66 116 76 114 84'
@@ -974,44 +972,24 @@ export const eggheadArt = {
     { d: 'M126 144 l7 -6 M132 160 l7 -6 M136 176 l7 -6', role: 'ambient' },
     shadow(80, 194, 60),
   ],
-  // His saber in its black sheath, laid at a slant, as he carries it from
-  // his debut at 1120 (ch. 1086): the sheath and its lower face showing its
-  // thickness, hatched because it is black, its two gold bands near the
-  // mouth in soft, the round golden knuckle-bow guard as the accent with its
-  // inner edge in soft, the wrapped grip and the buttoned gold pommel. No
-  // glasses. No stages: he still carries it in his left hand as an Elder.
+  // Garling in profile. The swept hair and pointed beard make one crescent around his round glasses.
   'figarland-garling': [
-    { d: 'M2 95 H100 V105 H2 Q-4 100 2 95 Z', transform: GARLING_SWORD },
-    { d: 'M2 105 L5 109 H100 V105', transform: GARLING_SWORD },
     {
-      d: 'M8 95 l8 10 M24 95 l8 10 M40 95 l8 10 M56 95 l8 10 M72 95 l8 10',
-      role: 'ambient',
-      transform: GARLING_SWORD,
-    },
-    { d: 'M88 95 V109 M94 95 V109', role: 'soft', transform: GARLING_SWORD },
-    {
-      d: 'M100 90 h5 v20 h-5 z M105 90 l2 -2 v20 l-2 2',
-      transform: GARLING_SWORD,
+      d: 'M124 10Q18 7 21 93Q24 172 130 179Q77 155 94 119L85 109L102 105L96 85Q80 47 124 10Z',
     },
     {
-      d: 'M105 106 C116 126 140 128 150 104',
+      d: 'M93 58Q53 76 31 69M77 67L71 88Q53 72 51 98Q53 113 69 110L62 127L82 117',
+    },
+    {
+      d: 'M69 89L86 85A12 12 0 1 0 110 81A12 12 0 1 0 86 85M110 81L117 80',
       role: 'accent',
-      transform: GARLING_SWORD,
     },
+    { d: 'M55 124L51 116L39 132L10 143L47 178L70 161' },
     {
-      d: 'M107 109 C118 132 144 132 153 106',
+      d: 'M91 23Q47 31 36 58M73 40L49 59M32 98L38 110M41 109L48 119M64 138L79 154M75 132L84 148M23 145L45 166',
       role: 'soft',
-      transform: GARLING_SWORD,
     },
-    { d: 'M105 97 H146 M105 103 H146', transform: GARLING_SWORD },
-    {
-      d: 'M112 97 l4 6 M121 97 l4 6 M130 97 l4 6 M139 97 l4 6',
-      role: 'soft',
-      transform: GARLING_SWORD,
-    },
-    { d: circle(151, 100, 5), transform: GARLING_SWORD },
-    { d: dots([[156, 100]]), transform: GARLING_SWORD },
-    shadow(80, 184, 44),
+    shadow(80, 188, 49),
   ],
 
   // Her headphones in 3/4, as she wears them at 1128 (ch. 1094 pp. 7-9): the
