@@ -179,53 +179,6 @@ const BRULEE_MIRROR: Stroke[] = [
   },
 ]
 
-/** The duke's robe hung open, its fur trim the accent, without its shadow. */
-const INUARASHI_ROBE: Stroke[] = [
-  {
-    d: 'M58 48 C40 52 26 62 22 82 L12 140 C14 148 26 150 32 144 L38 112 L36 172 H124 L122 112 L128 144 C134 150 146 148 148 140 L138 82 C134 62 120 52 102 48',
-  },
-  {
-    d: 'M60 52 A4.5 4.5 0 0 1 60.2 59.5 A4.5 4.5 0 0 1 60.5 67 A4.5 4.5 0 0 1 60.8 74.5 A4.5 4.5 0 0 1 61 82 A4.5 4.5 0 0 1 61.2 89.5 A4.5 4.5 0 0 1 61.5 97 A4.5 4.5 0 0 1 61.8 104.5 A4.5 4.5 0 0 1 62 112 A4.5 4.5 0 0 1 62.2 119.5 A4.5 4.5 0 0 1 62.5 127 A4.5 4.5 0 0 1 62.8 134.5 A4.5 4.5 0 0 1 63 142 A4.5 4.5 0 0 1 63.2 149.5 A4.5 4.5 0 0 1 63.5 157 A4.5 4.5 0 0 1 63.8 164.5 A4.5 4.5 0 0 1 64 172',
-    role: 'accent',
-  },
-  {
-    d: 'M96 172 A4.5 4.5 0 0 1 96.2 164.5 A4.5 4.5 0 0 1 96.5 157 A4.5 4.5 0 0 1 96.8 149.5 A4.5 4.5 0 0 1 97 142 A4.5 4.5 0 0 1 97.2 134.5 A4.5 4.5 0 0 1 97.5 127 A4.5 4.5 0 0 1 97.8 119.5 A4.5 4.5 0 0 1 98 112 A4.5 4.5 0 0 1 98.2 104.5 A4.5 4.5 0 0 1 98.5 97 A4.5 4.5 0 0 1 98.8 89.5 A4.5 4.5 0 0 1 99 82 A4.5 4.5 0 0 1 99.2 74.5 A4.5 4.5 0 0 1 99.5 67 A4.5 4.5 0 0 1 99.8 59.5 A4.5 4.5 0 0 1 100 52',
-    role: 'accent',
-  },
-  {
-    d: 'M56 50 A5 5 0 0 1 60 42 A5 5 0 0 1 68 36 A5 5 0 0 1 80 34 A5 5 0 0 1 92 36 A5 5 0 0 1 100 42 A5 5 0 0 1 104 50',
-    role: 'accent',
-  },
-  { d: 'M64 50 C70 44 90 44 96 50', role: 'soft' },
-  {
-    d: 'M72 62 l10 -6 M72 78 l14 -8 M72 94 l14 -8 M72 110 l14 -8 M72 126 l14 -8 M72 142 l14 -8 M72 158 l14 -8',
-    role: 'ambient',
-  },
-  {
-    d: 'M44 92 C46 120 46 150 48 170 M116 92 C114 120 114 150 112 170',
-    role: 'soft',
-  },
-  {
-    d: 'M12 140 A3.5 3.5 0 0 1 18 146 A3.5 3.5 0 0 1 26 147 A3.5 3.5 0 0 1 32 144 M128 144 A3.5 3.5 0 0 1 134 147 A3.5 3.5 0 0 1 142 146 A3.5 3.5 0 0 1 148 140',
-    role: 'soft',
-  },
-  { d: 'M128 88 l8 -4 M130 104 l8 -4 M132 120 l8 -4', role: 'ambient' },
-]
-
-/** Nekomamushi's kiseru, the bowl and its smoke the accent, without its shadow. */
-const NEKOMAMUSHI_KISERU: Stroke[] = [
-  { d: 'M38 150 L14 166 a4 4 0 0 0 5 6 L44 158' },
-  { d: 'M32 154 l6 8', role: 'soft' },
-  { d: 'M38 150 L104 104 M44 158 L110 112' },
-  { d: 'M60 135 l6 8 M82 120 l6 8', role: 'soft' },
-  { d: 'M104 104 C112 98 118 90 120 80 M110 112 C120 106 130 96 134 82' },
-  { d: 'M104 104 l6 8', role: 'soft' },
-  { d: ellipse(127, 79, 8, 3.5), role: 'accent' },
-  { d: 'M114 106 l7 -3 M121 101 l7 -4 M127 95 l6 -5', role: 'ambient' },
-  { d: 'M126 72 C114 62 136 54 124 42 C114 32 130 24 120 12', role: 'accent' },
-  { d: 'M132 66 c10 -6 0 -14 10 -22 c6 -4 4 -10 8 -14', role: 'soft' },
-]
-
 /** Stussy's sunhat with its rose, the accent, and her handbag, without their shadow. */
 const STUSSY_HAT_AND_BAG: Stroke[] = [
   { d: ellipse(70, 118, 54, 15) },
@@ -597,6 +550,58 @@ const CHARLOTTE_PUDDING_HEAD: Stroke[] = [
   },
 ]
 
+// Long ears, small sunglasses and a broad bearded muzzle.
+const INUARASHI_HEAD: Stroke[] = [
+  {
+    d: 'M36 58Q18 41 12 70L6 134Q19 153 38 123M125 58Q146 42 148 77L154 131Q145 155 122 123',
+  },
+  {
+    d: 'M30 92Q24 35 59 37L53 25L73 29L84 13L90 29L106 23L103 37Q136 40 129 92',
+  },
+  {
+    d: 'M39 72Q52 65 71 74Q68 101 46 89ZM89 74Q108 65 121 72L114 89Q92 101 89 74ZM71 77Q80 73 89 77',
+    role: 'accent',
+  },
+  {
+    d: 'M64 100Q80 92 96 100Q94 110 80 116Q66 110 64 100ZM80 116V122Q57 141 36 110Q28 95 51 91M80 122Q103 141 124 110Q132 95 109 91',
+  },
+  {
+    d: 'M35 113L28 137L44 133L41 153L56 146L63 168L79 157L91 174L102 149L118 155L114 135L134 140L125 112',
+  },
+  {
+    d: 'M20 70L14 111M26 84L22 123M140 70L146 115M134 83L139 123M48 81L55 75M98 82L106 75',
+    role: 'ambient',
+  },
+]
+
+const INUARASHI_HEAD_SMALL = moved(
+  softened(INUARASHI_HEAD),
+  'translate(30 0) scale(0.66)',
+)
+// A striped feline brow, scar, fangs and a shaggy mane.
+const NEKOMAMUSHI_HEAD: Stroke[] = [
+  {
+    d: 'M29 70L8 64L28 48L19 31L46 36L40 15L67 29L80 8L90 28L121 12L114 35L143 28L135 51L153 63L136 73L155 96L137 100L150 129L130 126L131 152L109 144L101 172L81 157L61 174L53 147L31 156L34 133L8 140L22 112L4 100Z',
+  },
+  {
+    d: 'M37 85L31 53L54 68M106 68L129 53L123 85M65 39L72 61L78 37L85 60L94 39',
+  },
+  { d: 'M111 45L101 71L109 66L96 106', role: 'accent' },
+  {
+    d: 'M71 96Q80 92 89 96L80 104ZM51 108L62 131L65 111M95 111L98 131L109 108',
+  },
+  { d: 'M42 93L17 83M40 100L14 104M118 93L143 83M120 100L146 104' },
+  {
+    d: 'M42 117L28 126M51 130L42 143M109 130L119 141M119 118L133 122',
+    role: 'ambient',
+  },
+]
+
+const NEKOMAMUSHI_HEAD_SMALL = moved(
+  softened(NEKOMAMUSHI_HEAD),
+  'translate(30 0) scale(0.66)',
+)
+
 /** The drawings of the records filed in the whole cake stretch of the route. */
 export const wholeCakeArt = {
   // The yellow checked kerchief she wears over her braids as a child, off
@@ -727,11 +732,8 @@ export const wholeCakeArt = {
 
   'carrot': [...CARROT_HEAD, shadow(80, 188, 47)],
 
-  // The duke's robe, hung open from the shoulders: the thick fur down both
-  // edges and round the collar, the fur at the cuffs, the dark inside showing
-  // between the edges. He wears it in his sickbed when the crew are let in
-  // to see him, at 758.
-  'inuarashi': [...INUARASHI_ROBE, shadow(80, 184, 52)],
+  // Long ears and sunglasses (ep. 758).
+  'inuarashi': [...INUARASHI_HEAD, shadow(80, 188, 47)],
 
   // Pedro. Rounded ears, swept fringe, spotted fur and the high collar of the Guardians.
   'pedro': [
@@ -758,9 +760,8 @@ export const wholeCakeArt = {
     shadow(80, 188, 49),
   ],
 
-  // His kiseru, the long pipe he is never without, the brass bowl still
-  // smoking. He has it from the night he is first found, at 759.
-  'nekomamushi': [...NEKOMAMUSHI_KISERU, shadow(74, 182, 54)],
+  // Scar, fangs and striped mane (ep. 761).
+  'nekomamushi': [...NEKOMAMUSHI_HEAD, shadow(80, 188, 47)],
 
   // The two diamond-shaped panels he wears on his back, quartered, the
   // far halves hatched for the dark blue they alternate with, the right one
@@ -892,28 +893,26 @@ export const wholeCakeArt = {
   // Cake Island (786).
   'charlotte-linlin': [...LINLIN_BICORNE, shadow(80, 188, 47)],
 
-  // His candy cane, the top a flat spiral like a lollipop, in three
-  // quarters with the edge of the disc showing; the stripes run round the
-  // spiral and up the shaft. He licks it as he shows Caesar his new
-  // laboratory at 795.
+  // Striped hat and candy cane (ep. 795).
   'charlotte-perospero': [
-    { d: ellipse(80, 58, 38, 32) },
-    { d: 'M42 58 v8 a38 32 0 0 0 76 0 v-8', role: 'soft' },
     {
-      d: 'M46 76 l2 7 M56 88 l2 7 M68 95 l1 7 M80 98 v7 M92 95 l-1 7 M104 88 l-2 7 M114 76 l-2 7',
-      role: 'ambient',
+      d: 'M45 65L37 19Q76 4 120 19L114 65M45 44L76 13M67 52L103 16M92 54L117 30',
     },
     {
-      d: 'M80 58 a5 4.2 0 0 1 10 0 a10 8.4 0 0 1 -20 0 a15 12.6 0 0 1 30 0 a20 16.8 0 0 1 -40 0 a25 21 0 0 1 50 0 a30 25.2 0 0 1 -60 0',
+      d: 'M39 69Q6 73 10 42Q-3 100 48 109M120 69Q154 73 150 42Q164 100 111 109',
+    },
+    {
+      d: 'M31 69Q80 48 129 69Q80 83 31 69ZM55 75L47 109L62 142L86 153L106 123L113 74',
+    },
+    { d: 'M81 85L63 107L85 103' },
+    {
+      d: 'M110 169L119 128C82 107 141 82 150 111C158 142 110 147 113 121C114 101 145 108 139 123Q134 132 126 122M120 171L128 141',
       role: 'accent',
     },
-    { d: 'M75 98 L70 184 M85 98 L80 184 M70 184 H80' },
     {
-      d: 'M74 110 l10 -7 M73 126 l10 -7 M72 142 l10 -7 M71 158 l10 -7 M70 174 l10 -7',
-      role: 'accent',
+      d: `${circle(39, 57, 9)} ${circle(65, 53, 9)} ${circle(92, 53, 9)} ${circle(119, 57, 9)} ${circle(25, 81, 4)} ${circle(135, 81, 4)}`,
     },
-    { d: 'M52 40 C58 32 66 28 74 28', role: 'soft' },
-    shadow(76, 190, 24),
+    shadow(80, 188, 47),
   ],
 
   // The great biscuit shield his armour carries, thick in three quarters
@@ -2147,15 +2146,9 @@ export const KOZUKI_CREST_LIT: Stroke[] = KOZUKI_CREST.map((stroke) => {
   return stroke.role === undefined ? { ...stroke, role: 'accent' } : stroke
 })
 
-/** Inuarashi's robe made smaller, standing above the crest. */
-const INUARASHI_ROBE_SMALL = moved(
-  softened(INUARASHI_ROBE),
-  'translate(18 -4) scale(0.72)',
-)
-
 /**
  * The sword that stands in for Inuarashi's left leg, growing out of a pale
- * round socket under the robe's hem and curving down like a sabre.
+ * round socket and curving down like a sabre.
  */
 const INUARASHI_SWORD_LEG: Stroke[] = [
   { d: 'M82 119 V128 C82 136 98 136 98 128 V119' },
@@ -2167,19 +2160,13 @@ const INUARASHI_SWORD_LEG: Stroke[] = [
   },
 ]
 
-/** The robe, the sword leg and the crest, from 993 and again after Sulong. */
+/** Inuarashi, the sword leg and the crest, from 993 and again after Sulong. */
 const INUARASHI_ON_THE_SWORD: Stroke[] = [
-  ...INUARASHI_ROBE_SMALL,
+  ...INUARASHI_HEAD_SMALL,
   ...INUARASHI_SWORD_LEG,
   ...KOZUKI_CREST_LIT,
   shadow(100, 190, 48),
 ]
-
-/** Nekomamushi's kiseru made smaller, above the gun forearm. */
-const NEKOMAMUSHI_KISERU_SMALL = moved(
-  softened(NEKOMAMUSHI_KISERU),
-  'translate(2 -6) scale(0.72)',
-)
 
 /**
  * What replaces Nekomamushi's left forearm: a ringed, banded cuff ending in
@@ -2204,9 +2191,9 @@ const NEKOMAMUSHI_GUN_ARM: Stroke[] = [
   { d: 'M100 168 L98 176 M92 176 H104 V188 H92 Z' },
 ]
 
-/** The kiseru, the gun forearm and the crest, from 992 and again after Sulong. */
+/** Nekomamushi, the gun forearm and the crest, from 992 and again after Sulong. */
 const NEKOMAMUSHI_ARMED: Stroke[] = [
-  ...NEKOMAMUSHI_KISERU_SMALL,
+  ...NEKOMAMUSHI_HEAD_SMALL,
   ...NEKOMAMUSHI_GUN_ARM,
   ...KOZUKI_CREST_LIT,
   shadow(104, 192, 40),
@@ -2505,26 +2492,15 @@ export const wholeCakeRedrawn: Redrawings = {
       ],
     },
   ],
-  // The robe smaller and plain, and the Kozuki crest standing beside it as a
-  // medallion, its ring the accent: Shishilian notes he bears the crest on
-  // his body and Kin'emon names Momonosuke his master at 768 (ch. 817 p. 4-9).
-  // Then the long blade that stands in for his left leg under the hem,
-  // growing out of a pale round socket and curving down like a sabre, the
-  // crest still beside it: he fights on it in the raid on Onigashima at 993
-  // (ch. 985). Then Sulong: the same robe, leg and crest, the crest plain,
-  // with the full moon above (the accent) and Electro crackling round him;
-  // he and Nekomamushi transform at 1000 (ch. 990 p. 5). The robe is cloth,
-  // so it does not whiten. Sulong over at 1021 (ch. 1006 p. 6), when clouds
-  // cover the moon and Carrot and Wanda lose the form: inferred for him, not
-  // viewed. Only his first Sulong counts.
+  // Kozuki crest, prosthesis, Sulong and its inferred end under cloud cover.
   'inuarashi': [
     {
       episode: 768,
       chapter: 817,
       value: [
-        ...INUARASHI_ROBE_SMALL,
+        ...INUARASHI_HEAD_SMALL,
         ...KOZUKI_CREST_LIT,
-        shadow(80, 132, 44),
+        shadow(80, 188, 47),
       ],
     },
     { episode: 993, chapter: 985, value: INUARASHI_ON_THE_SWORD },
@@ -2532,12 +2508,12 @@ export const wholeCakeRedrawn: Redrawings = {
       episode: 1000,
       chapter: 990,
       value: [
-        ...INUARASHI_ROBE_SMALL,
+        ...INUARASHI_HEAD_SMALL,
         ...INUARASHI_SWORD_LEG,
         ...KOZUKI_CREST,
         SULONG_MOON,
         SULONG_ELECTRO,
-        shadow(100, 190, 48),
+        shadow(80, 188, 47),
       ],
     },
     { episode: 1021, chapter: 1006, value: INUARASHI_ON_THE_SWORD },
@@ -2587,25 +2563,15 @@ export const wholeCakeRedrawn: Redrawings = {
     },
   ],
 
-  // The kiseru, bowl and smoke now plain, and the Kozuki crest standing
-  // above it as a medallion, its ring the accent: he bears the crest on his
-  // body and bows to Momonosuke as his master at 768 (ch. 817 p. 5-9). Then
-  // the kiseru smaller and, beside it, what replaces his left forearm: a
-  // ringed, banded cuff ending in two short barrels, a small blank tag
-  // hanging from it, the crest still beside them. He fights with it in the
-  // raid on Onigashima at 992 (ch. 984). Then Sulong: the same kiseru, gun
-  // and crest, the crest plain, the full moon above (the accent) and Electro
-  // crackling round him; the smoke stays smoke. He and Inuarashi transform
-  // at 1000 (ch. 990 p. 5). Sulong over at 1021 (ch. 1006 p. 6), when clouds
-  // cover the moon over Onigashima: inferred for him, not viewed.
+  // Kozuki crest, prosthesis, Sulong and its inferred end under cloud cover.
   'nekomamushi': [
     {
       episode: 768,
       chapter: 817,
       value: [
-        ...softened(NEKOMAMUSHI_KISERU),
-        ...moved(KOZUKI_CREST_LIT, 'translate(0 -116)'),
-        shadow(74, 182, 54),
+        ...NEKOMAMUSHI_HEAD_SMALL,
+        ...KOZUKI_CREST_LIT,
+        shadow(80, 188, 47),
       ],
     },
     { episode: 992, chapter: 984, value: NEKOMAMUSHI_ARMED },
@@ -2613,12 +2579,12 @@ export const wholeCakeRedrawn: Redrawings = {
       episode: 1000,
       chapter: 990,
       value: [
-        ...NEKOMAMUSHI_KISERU_SMALL,
+        ...NEKOMAMUSHI_HEAD_SMALL,
         ...NEKOMAMUSHI_GUN_ARM,
         ...KOZUKI_CREST,
-        { d: circle(138, 30, 14), role: 'accent' },
+        SULONG_MOON,
         SULONG_ELECTRO,
-        shadow(104, 192, 40),
+        shadow(80, 188, 47),
       ],
     },
     { episode: 1021, chapter: 1006, value: NEKOMAMUSHI_ARMED },
