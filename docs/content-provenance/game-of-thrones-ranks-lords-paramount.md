@@ -10,8 +10,8 @@ Wiki of Ice and Fire chapter pages in the shared Firecrawl cache
 "Chapter N" is site N+1 in book 1, 74+N in book 2, 144+N in book 3, 226+N in
 book 4 and 272+N in book 5. Nothing past episode 60 or site chapter 344 is
 filed, save a holder's filed death: the death empties the seat wherever the
-record files it (Olenna at 63). No record is added: every holder the story names
-in a seat has one.
+record files it (Olenna at 63, Euron at 72). No record is added: every holder
+the story names in a seat has one.
 
 ## How the seats are told
 
@@ -76,6 +76,7 @@ in a seat has one.
 | Pyke          | Balon Greyjoy     |      12 |      85 | both   | Lord of the Iron Islands at Pyke (Theon I; "The Night Lands"), his gate and role step                                                                                                                  | A Clash of Kings Chapter 11 (cache), his `role` step                                                                                                                                                      |
 | Pyke          | vacant            |      52 |     189 | both   | Fallen from a bridge at Pyke                                                                                                                                                                           | his `status` step, A Storm of Swords Chapter 45 (cache)                                                                                                                                                   |
 | Pyke          | Euron Greyjoy     |      55 |     245 | both   | The kingsmoot shouts him king (The Drowned Man; "The Door")                                                                                                                                            | A Feast for Crows Chapter 19 (cache), his `role` steps                                                                                                                                                    |
+| Pyke          | vacant            |      72 |     344 | show   | Killed by Jaime below the Red Keep ("The Bells"), past the stage: a filed death empties the seat                                                                                                       | his `status` step (#2524), Game of Thrones Wiki, The Bells                                                                                                                                                |
 | Storm's End   | Renly Baratheon   |      18 |     105 | books  | Lord of Storm's End since Sansa I (16); the seat waits for the castle's record, Catelyn III, where his host camps below it                                                                             | A Game of Thrones Chapter 15 and A Clash of Kings Chapter 31 (cache), the `storms-end` place record                                                                                                       |
 | Storm's End   | vacant            |      18 |     107 | books  | Killed by the shadow                                                                                                                                                                                   | his `status` step                                                                                                                                                                                         |
 | Storm's End   | Stannis Baratheon |      18 |     105 | show   | Renly's stormlords swear to him in "The Ghost of Harrenhal" (15) and he takes the castle as his own; the seat opens with the castle's record                                                           | [Stannis Baratheon](https://gameofthrones.fandom.com/index.php?oldid=745076) (its infobox cites GOT205), [Lord of Storm's End](https://gameofthrones.fandom.com/index.php?oldid=726972), his gate (11)    |
@@ -105,6 +106,7 @@ no change of holder.
 | Euron in the Seastone Chair before the kingsmoot, 244           | books  | He seizes it the day after Balon's death; Aeron calls the kingsmoot against him. A claimant until 245                                                                                         |
 | Asha, Victarion and the other claimants at the kingsmoot        | books  | Claimants                                                                                                                                                                                     |
 | Yara, claimant at the kingsmoot, 55                             | show   | Claimant                                                                                                                                                                                      |
+| Yara, back in the Iron Islands in season 8                      | show   | Past the stage, her role steps file no title; the seat stays vacant from Euron's death                                                                                                        |
 | Joffrey and Tommen as Lords of Storm's End                      | show   | The Game of Thrones Wiki says "presumably", from a map; no episode tells it                                                                                                                   |
 
 ## Owner checks

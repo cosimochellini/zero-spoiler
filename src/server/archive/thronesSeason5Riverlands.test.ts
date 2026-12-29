@@ -356,6 +356,16 @@ const STATUS_STEPS: {
     chapter: 270,
     source: 'chapter',
   },
+  // #2524: Jaime kills him in "The Bells", the show's alone; the books
+  // leave him alive, so chapter 344 only orders it.
+  {
+    id: 'euron-greyjoy',
+    before: 'alive',
+    value: 'deceased',
+    episode: 72,
+    chapter: 344,
+    source: 'episode',
+  },
 ]
 
 /**
@@ -705,6 +715,15 @@ describe.each(byUnit(AFFILIATION_STEPS))(
   },
 )
 
+/** Euron's status for a reader at this count. */
+function euronStatus(unit: Unit, count: number): unknown {
+  return archive.latestOf(
+    reader(unit, count),
+    character('euron-greyjoy'),
+    'status',
+  )
+}
+
 describe('the stage’s edge', () => {
   it('holds brienne-of-tarth’s show role at episode 50, until the next stage’s first step', () => {
     // Season 6 swears her to Sansa in its first episode (#1949), so episode
@@ -786,6 +805,30 @@ describe('the stage’s edge', () => {
           'status',
         ),
       ).toBe('captured')
+    },
+  )
+
+  it('kills Euron in the show at episode 72 and keeps him alive in the books', () => {
+    expect(euronStatus('episode', 71)).toBe('alive')
+    expect(euronStatus('episode', 72)).toBe('deceased')
+    expect(euronStatus('episode', 73)).toBe('deceased')
+    expect(euronStatus('chapter', 344)).toBe('alive')
+  })
+
+  it.each(LOCALES)(
+    'burns Euron’s ship at his show death and keeps his sails in the books, in %s',
+    (locale) => {
+      const euron = character('euron-greyjoy')
+      const drawn = (unit: Unit, count: number): Stroke[] =>
+        drawingOf(euron, reader(unit, count, locale)).strokes
+      const [crowned, burning] = REDRAWINGS['euron-greyjoy'] ?? []
+
+      expect(burning?.episode).toBe(72)
+      expect(burning?.source).toBe('episode')
+      expect(drawn('episode', 71)).toStrictEqual(crowned?.value)
+      expect(drawn('episode', 72)).toStrictEqual(burning?.value)
+      expect(drawn('episode', 73)).toStrictEqual(burning?.value)
+      expect(drawn('chapter', 344)).toStrictEqual(DRAWINGS['euron-greyjoy'])
     },
   )
 
@@ -1044,8 +1087,12 @@ describe.each(
  * - the deaths of Rorge, Biter, Beric and Ryman Frey are drawn already.
  */
 const GROUP_STAGES: Record<string, [number, number][]> = {
-  // The show's driftwood crown at his gate, added by #1981.
-  'euron-greyjoy': [[55, 245]],
+  // The show's driftwood crown at his gate, added by #1981, and his ship
+  // on fire at his show death (#2524).
+  'euron-greyjoy': [
+    [55, 245],
+    [72, 344],
+  ],
   'hyle-hunt': [],
   'nimble-dick': [[43, 246]],
   'genna-lannister': [],

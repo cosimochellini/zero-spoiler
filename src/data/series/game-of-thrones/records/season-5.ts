@@ -1514,7 +1514,13 @@ export const season5: ThronesSaga = {
         it: 'Dopo anni passati per mare è tornato alle Isole di Ferro per reclamare il trono del defunto fratello Balon.',
         en: 'After years at sea, he is back in the Iron Islands to claim the throne of his late brother Balon.',
       },
-      status: [{ episode: 55, chapter: 244, value: 'alive' }],
+      status: [
+        { episode: 55, chapter: 244, value: 'alive' },
+        // Jaime runs him through below the Red Keep and he dies of the
+        // wound in "The Bells" (episode 72, #2524). The show's alone: the
+        // books leave him alive, so chapter 344, their last, only orders it.
+        { episode: 72, chapter: 344, source: 'episode', value: 'deceased' },
+      ],
       affiliation: [
         {
           episode: 55,

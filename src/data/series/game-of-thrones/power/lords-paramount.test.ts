@@ -79,8 +79,8 @@ const CHAPTERS: Steps = [
  * The show's: Storm's End opens with its castle's record (18), held by
  * Stannis until his death (50), Edmure is lord at Hoster's funeral (23),
  * Walder holds Riverrun from 30 save between 55 and 58, the season's end
- * hands Winterfell to Jon and Highgarden to Olenna, and Highgarden is
- * vacant from her death (63).
+ * hands Winterfell to Jon and Highgarden to Olenna, Highgarden is vacant
+ * from her death (63), and Pyke from Euron's (72).
  */
 const EP_ROBIN = [...NED, 'robin-arryn']
 const EP_TYWIN = EP_ROBIN.toSpliced(1, 0, 'tywin-lannister')
@@ -103,6 +103,8 @@ const EP_NO_RAMSAY = EP_RETAKEN.with(0, V)
 const EP_END = EP_NO_RAMSAY.with(0, 'jon-snow')
   .with(2, V)
   .with(4, 'olenna-tyrell')
+const EP_NO_OLENNA = EP_END.with(4, V)
+const EP_NO_EURON = EP_NO_OLENNA.with(6, V)
 
 const EPISODES: Steps = [
   [5, EP_ROBIN],
@@ -124,7 +126,8 @@ const EPISODES: Steps = [
   [58, EP_RETAKEN],
   [59, EP_NO_RAMSAY],
   [60, EP_END],
-  [63, EP_END.with(4, V)],
+  [63, EP_NO_OLENNA],
+  [72, EP_NO_EURON],
 ]
 
 /** The seats a character's page links at a bookmark, in English. */
@@ -165,7 +168,7 @@ describe('the Lords Paramount', () => {
   // stage, the show to its last episode.
   it.each([
     [chapter(344), EMMON],
-    [episode(73), EP_END.with(4, V)],
+    [episode(73), EP_NO_EURON],
   ] as const)('holds its seats at %o', (at, seats) => {
     expect(seatsAt(at)).toStrictEqual(seats)
   })
@@ -234,6 +237,15 @@ describe('the Lords Paramount', () => {
     expect(seatLinksAt('olenna-tyrell', episode(60))).toStrictEqual(seat)
     expect(seatLinksAt('olenna-tyrell', episode(62))).toStrictEqual(seat)
     expect(seatLinksAt('olenna-tyrell', episode(63))).toBeUndefined()
+  })
+
+  it('unlinks Euron’s page from Pyke at his death in the show alone', () => {
+    const seat = [{ id: 'lords-paramount', title: 'Pyke' }]
+
+    expect(seatLinksAt('euron-greyjoy', episode(55))).toStrictEqual(seat)
+    expect(seatLinksAt('euron-greyjoy', episode(71))).toStrictEqual(seat)
+    expect(seatLinksAt('euron-greyjoy', episode(72))).toBeUndefined()
+    expect(seatLinksAt('euron-greyjoy', chapter(344))).toStrictEqual(seat)
   })
 
   it('links Cersei’s page to Casterly Rock in the books alone', () => {

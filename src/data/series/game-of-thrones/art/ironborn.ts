@@ -195,7 +195,7 @@ const SMILER: Stroke[] = [
   { d: 'M30 150 H124', role: 'ambient', dashed: true },
 ]
 
-/** Euron's ship's hull, mast and yard, under both his drawings. */
+/** Euron's ship's hull, mast and yard, under all his drawings. */
 const SILENCE_HULL: Stroke[] = [
   { d: 'M36 124 Q84 140 136 120 L132 132 Q86 152 40 136 Z' },
   { d: 'M36 124 Q28 112 30 98 Q31 90 38 92' },
@@ -208,7 +208,7 @@ const SILENCE_HULL: Stroke[] = [
 /** The full sail, bellied in the wind. */
 const SILENCE_SAIL = 'M50 40 L126 30 Q140 68 124 106 L62 114 Q44 80 50 40 Z'
 
-/** The sail's seams and the rigging, under both his drawings. */
+/** The sail's seams and the rigging, under both his living drawings. */
 const SILENCE_RIGGING: Stroke[] = [
   { d: 'M74 37 Q86 74 78 112 M102 34 Q116 70 104 109', role: 'soft' },
   { d: 'M88 24 L32 94 M62 114 L58 126 M124 106 L130 122', role: 'soft' },
@@ -266,6 +266,41 @@ export const ironbornRedrawn: Redrawings = {
         {
           d: 'M56 128 Q54 120 52 112 Q58 116 60 121 Q60 112 63 105 Q67 112 68 120 Q70 110 74 104 Q76 112 76 120 Q80 114 84 109 Q84 117 83 123 Q86 119 91 116 Q89 122 88 128 Q72 134 56 128 Z',
           role: 'accent',
+        },
+        ...SEA,
+      ],
+    },
+    // The same ship on fire, its mast and sail standing, flames along both
+    // sides of the deck as the accent and smoke above the yard. In "The
+    // Bells" (episode 72) Drogon all but destroys the Iron Fleet with his
+    // fire, the Silence included, and Euron jumps into the sea and dies of
+    // Jaime's sword the same day (Game of Thrones Wiki, The Bells). The fire
+    // and the smoke rest on that; the shapes of the flames are drawn by eye.
+    // The sail, its seams and the stay are the earlier stages' lines, broken
+    // where they pass behind the flames. The show's alone (#2524): the books
+    // leave him alive, so chapter 344, their last, only orders it. How he
+    // dies is not drawn.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        ...SILENCE_HULL,
+        {
+          d: 'M51.1 84.5 Q46.5 63.3 50 40 L126 30 Q138.4 63.7 127.2 97.4 M92.6 110 L78.8 111.8',
+        },
+        {
+          d: 'M74 37 Q86 74 78 112 M102 34 Q115.7 69.2 104.5 107.2',
+          role: 'soft',
+        },
+        { d: 'M88 24 L32 94', role: 'soft' },
+        {
+          d: 'M40 130 Q30 110 42 94 Q42 108 50 110 Q46 88 60 72 Q60 94 68 100 Q70 86 78 80 Q82 104 72 132 M98 136 Q88 112 100 96 Q102 110 108 112 Q106 88 120 74 Q120 96 128 100 Q132 90 138 86 Q140 110 130 128',
+          role: 'accent',
+        },
+        {
+          d: 'M62 32 Q56 25 62 18 Q68 11 62 4 M118 20 Q124 14 118 9 Q112 4 118 0',
+          role: 'ambient',
         },
         ...SEA,
       ],
