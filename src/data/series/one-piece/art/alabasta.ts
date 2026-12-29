@@ -1666,30 +1666,6 @@ export const alabastaArt = {
   ],
 } satisfies Drawings
 
-const KAROO_SIDE: Stroke[] = [
-  {
-    d: 'M36 120 C36 98 58 90 82 94 C98 96 106 104 108 112 C112 134 94 148 70 148 C48 148 36 138 36 120 Z',
-  },
-  { d: 'M38 112 L16 98 L24 112 L12 114 L36 124' },
-  {
-    d: 'M94 97 C100 86 100 74 99 64 C96 58 96 54 99 50 M124 46 L148 50 C153 54 151 59 144 61 L122 61 C116 78 118 98 108 114',
-  },
-  { d: 'M99 50 C99 30 125 28 124 46' },
-  { d: 'M99 50 Q112 45 124 46 M100 53 L97 66', role: 'soft' },
-  { d: 'M128 49 Q131 55 127 60', role: 'soft' },
-  { d: 'M52 96 C54 84 80 82 86 94 L94 88', role: 'accent' },
-  { d: 'M50 104 h20 v16 q-10 5 -20 0z', role: 'soft' },
-  {
-    d: 'M103 80 L114 104 M110 104 h16 q3 8 0 16 h-16 q-3 -8 0 -16z M122 104 L128 90',
-  },
-  { d: 'M52 114 C66 106 86 110 94 122', role: 'soft' },
-  { d: 'M98 130 l6 -4 M92 140 l6 -4', role: 'ambient' },
-  {
-    d: 'M64 148 L60 174 M84 148 L88 174 M52 176 l8 -2 l8 2 M80 176 l8 -2 l8 2',
-  },
-  shadow(74, 186, 42),
-]
-
 const PELL_ROBE_AND_SWORD: Stroke[] = [
   { d: 'M14 150 L104 136 L148 156 L58 172 Z' },
   {
@@ -2300,7 +2276,7 @@ export const alabastaRedrawn: Redrawings = {
     },
   ],
 
-  // The same duck, a white band now tied round his near wing and knotted on
+  // Karoo in profile, a white band now tied round his near wing and knotted on
   // top: the crew's arm bands, tied on at 92 (ch. 157). The X they hide is
   // not drawn. The bands are off at the farewell, when the crew bare the
   // mark, at 129 (ch. 216).
@@ -2309,16 +2285,34 @@ export const alabastaRedrawn: Redrawings = {
       episode: 92,
       chapter: 157,
       value: [
-        ...KAROO_SIDE.slice(0, 9),
+        {
+          d: 'M36 120 C36 98 58 90 82 94 C98 96 106 104 108 112 C112 134 94 148 70 148 C48 148 36 138 36 120 Z',
+        },
+        { d: 'M38 112 L16 98 L24 112 L12 114 L36 124' },
+        {
+          d: 'M94 97 C100 86 100 74 99 64 C96 58 96 54 99 50 M124 46 L148 50 C153 54 151 59 144 61 L122 61 C116 78 118 98 108 114',
+        },
+        { d: 'M99 50 C99 30 125 28 124 46' },
+        { d: 'M99 50 Q112 45 124 46 M100 53 L97 66', role: 'soft' },
+        { d: 'M128 49 Q131 55 127 60', role: 'soft' },
+        { d: 'M52 96 C54 84 80 82 86 94 L94 88', role: 'accent' },
+        { d: 'M50 104 h20 v16 q-10 5 -20 0z', role: 'soft' },
+        {
+          d: 'M103 80 L114 104 M110 104 h16 q3 8 0 16 h-16 q-3 -8 0 -16z M122 104 L128 90',
+        },
         {
           d: 'M70 112 C78 107 90 103 98 106 C103 110 102 120 96 123 C86 127 74 128 64 124',
         },
         { d: 'M78 108.8 Q81.5 118 79.5 127.6 M87 106.4 Q90.5 116 88.5 126.4' },
         { d: 'M82 107.6 L76 101 M83.6 107.2 L86 99', role: 'soft' },
-        ...KAROO_SIDE.slice(10),
+        { d: 'M98 130 l6 -4 M92 140 l6 -4', role: 'ambient' },
+        {
+          d: 'M64 148 L60 174 M84 148 L88 174 M52 176 l8 -2 l8 2 M80 176 l8 -2 l8 2',
+        },
+        shadow(74, 186, 42),
       ],
     },
-    { episode: 129, chapter: 216, value: KAROO_SIDE },
+    { episode: 129, chapter: 216, value: alabastaArt.karoo },
   ],
 
   // Her new beret in 3/4, puffed out into an apple: two round lobes with a
