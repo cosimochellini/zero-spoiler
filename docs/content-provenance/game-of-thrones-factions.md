@@ -1003,8 +1003,9 @@ it. Each tag sits on an affiliation entry the files already held, so it opens
 with the entry's own episode and chapter, at the scene the record sets gave it
 (#1937 and its record sets, #1947, #1957, #1961, #1983). That scene is in the
 comment above the record or the step, and the pages read for it are in
-`game-of-thrones.json` under the character's key. No gate moved and no entry was
-added. Two texts were reworded:
+`game-of-thrones.json` under the character's key. No gate moved. The independent
+verifier added one entry: Gregor Clegane's show-only "Kingsguard" at 58 (see
+"Owner checks"). Two texts were reworded:
 
 - **Tyrion Lannister**, 60 / 338, the books' alone: "Second Sons" becomes
   "Second Sons, born into House Lannister" (ruling 3, the birth house stays). He
@@ -1063,6 +1064,7 @@ stage 5 (#2030) added.
 | Faith Militant  | Lancel Lannister   |              — |              60 |              — |               — | The same                                                                                |
 | House Lannister | Kevan Lannister    |              — |              60 |              — |             344 | His death, in both media                                                                |
 | Kingsguard      | Jaime Lannister    |              — |              56 |              — |               — | Out of the Kingsguard, show only: his text names House Lannister alone                  |
+| Kingsguard      | Gregor Clegane     |             58 |               — |              — |               — | New entry, show only: first called the Kingsguard in "No One" (verifier)                |
 | Kingsguard      | Robert Strong      |              — |               — |            337 |               — | Gate, books only: Qyburn presents him as the newest knight of the Kingsguard            |
 | House Greyjoy   | Balon Greyjoy      |              — |              52 |              — |               — | His death, show only; the books' at 189, in stage 3                                     |
 | House Greyjoy   | Aeron Greyjoy      |             55 |               — |              — |               — | His show record opens; tagged in stage 2                                                |
@@ -1092,13 +1094,13 @@ stage 5 (#2030) added.
 Past the books, the show's deaths in seasons 7 and 8 end these memberships
 through their status steps, and `MEMBERS` pins them: Olenna Tyrell (63), Benjen
 Stark (66), Theon Greyjoy and Eddison Tollett (70), Cersei and Jaime Lannister
-(72) and Daenerys Targaryen (73).
+and Gregor Clegane (72) and Daenerys Targaryen (73).
 
 `TAGGED` in `src/server/archive/thronesFactions.test.ts` rises to episode 73 and
 chapter 344, and its member pins, `NAMED_ONLY` and the counts run to them. At
 episode 73 the factions hold, current / former / covered: Night's Watch 6/23/0,
 House Stark 7/12/0, House Baratheon 0/9/0, House Lannister 2/9/0, House
-Targaryen 0/3/0, Kingsguard 1/5/0, House Arryn 2/2/0, House Greyjoy 3/3/0, House
+Targaryen 0/3/0, Kingsguard 1/6/0, House Arryn 2/2/0, House Greyjoy 3/3/0, House
 Tyrell 0/4/0, House Tully 1/4/0, House Frey 2/4/0, House Bolton 0/5/0, the City
 Watch 0/2/0, House Martell 0/6/0, the Iron Bank and the Golden Company 0/0/0,
 the Sand Snakes 1/0/0 and the Faith Militant 0/1/0. At chapter 344: Night's
@@ -1152,9 +1154,19 @@ whole (ruling 8). Stage 5's row (Obara, 53 / 344) is done here.
   is the household's maester, as Luwin is of House Stark.
 - **Robert Strong, Kingsguard.** His text says "Kingsguard", and nothing on his
   page says who he might be. No birth house is tagged.
-- **Leathers** joins at his record's gate, 311, where he swears his vows. He
-  comes to Castle Black with the wildlings of Mole's Town before it, but no tag
-  opens before its record.
+- **Leathers** joins at his record's gate, 311, where Jon makes him
+  master-at-arms. He swore his vows at 307 (Jon VII), but no tag opens before
+  its record.
+- **Gregor Clegane, Kingsguard from 58, show only.** Qyburn presents an unnamed
+  giant as the newest Kingsguard in "Mother's Mercy" (50). The episode pages of
+  "Home" (52) and "Oathbreaker" (53) name Ser Gregor at Cersei's side, and in
+  "Blood of My Blood" (56) Cersei says she has the Mountain, but none calls him
+  the Kingsguard. "No One" (58) is the first: the Kingsguard who beheads one of
+  the Faith Militant is Gregor. The pin keeps the later point; the owner may
+  lower it to 52.
+- **Jeyne Poole keeps House Stark** after her marriage to Ramsay at 309, books
+  only, with no new entry: a wife takes the house the story calls her by (ruling
+  5), and the story calls her Arya Stark.
 - **Duck's "Prince Aegon’s Kingsguard"** names the Kingsguard of a claimant, not
   the body sworn to the Iron Throne. It is not tagged; the owner may rule it a
   membership.

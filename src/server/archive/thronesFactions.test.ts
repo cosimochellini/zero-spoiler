@@ -202,6 +202,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['loras-tyrell', [], [139]],
     // Stage 6 (#2031).
     ['robert-strong', [], [337]],
+    ['gregor-clegane', [58, 72], []],
   ],
   'house-tyrell': [
     ['loras-tyrell', [5, 60], [30]],
@@ -474,7 +475,7 @@ describe('the factions of Game of Thrones', () => {
       'house-baratheon': '0/9/0',
       'house-lannister': '2/9/0',
       'house-targaryen': '0/3/0',
-      'kingsguard': '1/5/0',
+      'kingsguard': '1/6/0',
       'house-arryn': '2/2/0',
       'house-greyjoy': '3/3/0',
       'house-tyrell': '0/4/0',

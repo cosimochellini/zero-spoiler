@@ -7136,6 +7136,19 @@ export const season1: ThronesSaga = {
           chapter: 30,
           value: { it: 'Casa Clegane', en: 'House Clegane' },
         },
+        // #2031, the show's alone: Qyburn presents an unnamed giant as the
+        // newest Kingsguard in "Mother's Mercy" (50). "No One" (58) is the
+        // first episode page that calls Gregor the Kingsguard, when he
+        // beheads one of the Faith Militant at Cersei's side (Game of Thrones
+        // Wiki, "No One"); 52 and 56 name him without the white cloak.
+        // Chapter 344 orders it: the books' giant is Robert Strong.
+        {
+          episode: 58,
+          chapter: 344,
+          source: 'episode',
+          factions: ['kingsguard'],
+          value: { it: 'Guardia reale', en: 'Kingsguard' },
+        },
       ],
     },
     'loras-tyrell': {

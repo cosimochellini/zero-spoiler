@@ -39,6 +39,15 @@ const JOINS: TagPin[] = [
     chapter: 333,
     source: 'chapter',
   },
+  // Only the show has him: the giant Qyburn presents at 50, first called
+  // Gregor in the white cloak at 58 (independent verifier).
+  {
+    id: 'gregor-clegane',
+    faction: 'kingsguard',
+    episode: 58,
+    chapter: 344,
+    source: 'episode',
+  },
   // Only the show has him: the Boltons' maester, whose text names the house.
   {
     id: 'wolkan',
