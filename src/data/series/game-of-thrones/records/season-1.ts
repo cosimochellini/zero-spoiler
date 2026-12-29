@@ -1,6 +1,6 @@
 import type { PlaceDossier } from '~/data/types'
 
-import type { ThronesSaga, ThronesVocabulary } from './saga'
+import { mutineer, type ThronesSaga, type ThronesVocabulary } from './saga'
 import { season1Chronicles } from './season-1.chronicle'
 import { season1Relationships } from './season-1.relationships'
 
@@ -10350,16 +10350,7 @@ export const season1: ThronesSaga = {
         // step: he stabs the Lord Commander at Craster's Keep in "And Now His
         // Watch Is Ended" (episode 24). The books' Rast is not at the keep;
         // chapter 177 only orders it.
-        {
-          episode: 24,
-          chapter: 177,
-          source: 'episode',
-          formerFactions: ['nights-watch'],
-          value: {
-            it: 'Ammutinato, ex Guardiani della notte',
-            en: 'Mutineer, formerly of the Night’s Watch',
-          },
-        },
+        mutineer({ episode: 24, chapter: 177 }, 'episode'),
       ],
     },
     'dareon': {

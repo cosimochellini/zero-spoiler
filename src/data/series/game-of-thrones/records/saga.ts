@@ -1,6 +1,13 @@
 import type { ArtId } from '~/data/series/game-of-thrones/art'
-import type { Entity, Saga, Visual, Vocabulary } from '~/data/types'
+import type {
+  Affiliation,
+  Entity,
+  Saga,
+  Visual,
+  Vocabulary,
+} from '~/data/types'
 import type { ThronesGroup } from '~/i18n/dictionaries/game-of-thrones/groups'
+import type { Source } from '~/lib/progress/spoiler'
 
 /**
  * A Game of Thrones record, drawn by one of its own drawings: `art` is the
@@ -71,4 +78,32 @@ export interface ThronesVocabulary extends Vocabulary {
  */
 export interface ThronesSaga extends Saga<ThronesVocabulary> {
   entries: ThronesEntity[]
+}
+
+/** The pair of a mutineer's role step (`mutineer`). */
+export interface MutineerOptions {
+  chapter: number
+  episode: number
+}
+
+/**
+ * A Craster's Keep mutineer's affiliation from the mutiny on: mutiny ends his
+ * membership of the Night's Watch, as desertion does (owner, 2026-12-28,
+ * #2028). Dated at his "Mutineer at Craster’s Keep" role step, in the one
+ * medium that tells it.
+ */
+export function mutineer(
+  { chapter, episode }: MutineerOptions,
+  source: Source,
+): Affiliation<ThronesVocabulary> {
+  return {
+    episode,
+    chapter,
+    source,
+    formerFactions: ['nights-watch'],
+    value: {
+      it: 'Ammutinato, ex Guardiani della notte',
+      en: 'Mutineer, formerly of the Night’s Watch',
+    },
+  }
 }
