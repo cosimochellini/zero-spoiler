@@ -11,6 +11,10 @@ the compiler, ESLint, Prettier, tests and quality gates (`npm run check`).
   epic child is not missing work. Report new correctness or spoiler bugs on
   impact.
 - Keep docs, counts and PR claims consistent with the actual change.
+- A fix that corrects a fact in a story or card covers its siblings: another
+  owner's story or a relationship card at the same chapter or episode that still
+  tells the corrected claim is a finding at the severity of the corrected error
+  (the scale in `.claude/agents/chronicle-verifier.md`, Checks).
 - A spoiler test checks against **pins**: a table written in the test, one row
   per record or stage, with the episode, chapter and medium it opens at.
   - The expected gate, medium and drawing come from the pins. Report a P2 when a
