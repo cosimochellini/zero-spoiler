@@ -248,30 +248,29 @@ export const waterSevenArt = {
     ...SEA.slice(1),
   ],
 
-  // The bow of the Sexy Foxy side on: the hull with its rail and planking,
-  // the turn of the bow hatched and a wave under it, a mast with its sail
-  // behind, and the fox's head at the prow as figurehead, ears up, the line
-  // of the brow running down the long snout to its nose, out over the water.
-  // The mast flies the original Foxy Pirates flag (Long Ring Long Land).
+  // The split hair and pointed nose at Long Ring Long Land.
   'foxy': [
-    { d: 'M-4 104 H78 C88 116 92 134 88 152 C62 160 22 160 -4 156' },
-    { d: 'M-4 96 H78 M-4 104 V96 M16 96 v8 M36 96 v8 M56 96 v8', role: 'soft' },
-    { d: 'M-4 122 H84 M-4 138 C36 142 64 142 86 138', role: 'soft' },
+    { d: 'M32 88L22 48L8 9Q56 25 79 58Q101 23 149 8L132 51L122 86' },
     {
-      d: 'M78 104 C74 86 80 70 90 62 L86 28 L102 50 L114 26 L120 58 C128 60 134 64 138 70 L154 82 Q158 86 154 89 L136 92 C126 96 118 106 112 118 C106 124 96 128 90 130 C86 120 82 112 78 104 Z',
-      role: 'accent',
+      d: 'M32 88Q15 92 20 109L33 119Q41 155 79 161Q122 154 125 117Q151 90 122 86',
     },
-    { d: 'M92 40 l4 10 M110 40 l-2 10 M104 62 Q124 64 140 74', role: 'soft' },
-    { d: dot(154, 85) },
-    { d: 'M24 96 V10 M24 42 Q53 51 50 77 Q36 70 24 75', role: 'soft' },
-    { d: 'M24 12 Q49 7 77 16 V39 Q50 31 24 36' },
+    { d: 'M33 74L72 94L38 85Z M89 92L116 69L120 81Z' },
     {
-      d: 'M44 24 l-2 -8 l7 5 q4 -1 8 1 l7 -5 l-2 9 q0 4 -6 4 l-2 4 h-5 l-1 -4 q-5 -1 -4 -6 M49 25 h1 M57 25 h1 M52 28 h2 M37 29 l6 4 M63 32 l6 -3',
+      d: 'M43 91Q49 106 64 96 M98 94Q109 102 115 88 M52 96h2 M105 94h2',
       role: 'soft',
     },
-    { d: 'M70 124 l10 -6 M72 136 l12 -7 M60 146 l14 -8', role: 'ambient' },
-    { d: 'M70 156 Q84 150 96 154 Q104 156 112 152', role: 'soft' },
-    ...SEA.slice(1),
+    {
+      d: 'M76 99L151 100Q157 102 150 107L81 117Q73 116 76 99Z',
+      role: 'accent',
+    },
+    { d: 'M37 115Q52 127 79 119Q101 127 122 116Q81 181 37 115Z' },
+    {
+      d: 'M51 130Q80 139 110 129M78 120V134M60 125V132M98 125V132',
+      role: 'soft',
+    },
+    { d: 'M25 29L36 51M37 39L45 54M134 30L123 51', role: 'ambient' },
+    { d: 'M51 152L28 166L64 174L79 161L95 175L134 166L110 149' },
+    shadow(80, 188, 51),
   ],
 
   // Porche's Cutie Baton from the Davy Back Fight: the striped shaft
@@ -381,32 +380,34 @@ export const waterSevenArt = {
     shadow(80, 188, 47),
   ],
 
-  // A coil of his rope in 3/4, the turns laid one inside the other, the lay
-  // of the strands across them and the far side hatched; the end runs out
-  // and is tied off in a loop. His cigar smokes on the ground beside it.
-  // The rope comes out of his sleeves against the Franky Family (232).
+  // Goggles over slicked hair and a cigar at Dock One.
   'paulie': [
-    { d: ellipse(70, 116, 52, 18) },
-    { d: 'M18 116 V124 C18 140 122 140 122 124 V116' },
     {
-      d: `${ellipse(70, 115, 40, 13)} ${ellipse(70, 114, 28, 9)}`,
-      role: 'soft',
+      d: 'M26 76L15 34L34 44L24 15L56 30L53 8L77 28L93 10L97 30L131 15L121 42L146 30L130 77',
     },
-    { d: ellipse(70, 113, 16, 5) },
     {
-      d: 'M26 106 l6 4 M40 100 l5 4 M56 98 l5 4 M74 97 l5 4 M92 98 l5 4 M106 102 l5 4 M24 128 l6 4 M42 133 l6 3 M62 136 l6 2 M84 135 l6 3 M104 131 l6 3',
-      role: 'soft',
-    },
-    { d: 'M112 108 l8 -4 M116 120 l6 -3', role: 'ambient' },
-    {
-      d: 'M122 122 C136 128 142 140 134 148 C126 156 112 152 114 144 C116 136 130 138 132 146 C134 156 146 162 158 158',
+      d: `${circle(54, 56, 19)} ${circle(104, 56, 19)} M73 55H85 M35 54L24 51M123 54L137 50`,
       role: 'accent',
     },
     {
-      d: 'M20 172 L56 168 Q62 168 62 172 Q62 176 56 176 L20 178 Q16 176 20 172 Z M28 171 v6',
+      d: `${circle(54, 56, 13)} ${circle(104, 56, 13)} M47 56L54 49M97 56L104 49`,
+      role: 'soft',
     },
-    { d: 'M64 170 q8 -8 4 -18 q-4 -10 4 -18', role: 'ambient', dashed: true },
-    shadow(76, 186, 64),
+    {
+      d: 'M34 66L41 118L63 142L93 147L113 131M120 111L125 65M34 79Q10 73 25 99L39 108',
+    },
+    {
+      d: 'M43 81L71 91L55 92M88 91L117 80L108 90M79 88L72 107L85 108M61 122L98 117',
+    },
+    { d: 'M91 118L146 106L149 116L94 127ZM134 109L137 118' },
+    {
+      d: 'M149 99C129 83 158 78 148 61M62 130L64 134M71 133L72 137M82 134V138M94 133L93 137',
+      role: 'soft',
+    },
+    {
+      d: 'M50 132L18 121L27 159L71 176L48 150M113 136L139 132L132 162L89 176L111 151',
+    },
+    shadow(80, 188, 51),
   ],
 
   // Kokoro's dark bottle at the station (ch. 325), with the far glass
@@ -611,36 +612,32 @@ export const waterSevenArt = {
     { d: star(126, 171, 15, 7), role: 'accent' },
   ],
 
-  // A rolled blueprint lying along the two rails of the sea train's track
-  // out over the water, its spiral end to the left and the sheet unrolled
-  // at the right, hanging over the rail with a grid ruled on it; the rails
-  // on their sleepers, the roll's underside hatched. He draws the train and
-  // builds its track with his apprentices (248).
+  // The cowfish horns and lower tusks in the Water Seven flashback.
   'tom': [
-    { d: 'M-4 152 L164 126 M-4 136 L164 112' },
     {
-      d: 'M8 136 l6 14 M32 132 l6 14 M56 128 l6 15 M80 125 l6 14 M104 121 l6 14 M128 117 l6 14 M152 114 l6 13',
-      role: 'soft',
+      d: 'M32 60Q36 20 78 19Q118 15 128 58M29 81Q20 118 48 137L59 150L67 143L81 160L92 143L102 151L116 135Q139 112 131 80',
     },
-    { d: 'M-4 156 L164 130', role: 'ambient' },
-    { d: 'M30 110 L120 96 M32 130 L122 116' },
     {
-      d: `${ellipse(31, 120, 6, 10)} M31 120 c0 -3 3 -3 3 0 c0 5 -6 5 -6 0 c0 -8 9 -8 9 0`,
+      d: 'M48 65Q23 57 8 34Q7 73 37 81ZM112 65Q136 55 151 33Q152 72 123 81Z',
       role: 'accent',
     },
+    { d: 'M28 57Q68 40 127 53M50 72Q61 66 70 76M88 75Q98 62 108 70' },
     {
-      d: 'M120 96 C130 98 132 108 126 116 L132 148 L156 144 L150 112 C146 104 134 96 120 96',
-      role: 'accent',
-    },
-    {
-      d: 'M131 128 L153 124 M133 138 L155 134 M139 114 L142 147 M146 113 L149 145',
+      d: 'M48 83L57 89M56 80L64 85M96 84L105 78M103 89L112 82M71 86Q80 96 89 86',
       role: 'soft',
     },
     {
-      d: 'M48 128 l8 -14 M68 125 l8 -14 M88 122 l8 -14 M108 119 l6 -11',
-      role: 'ambient',
+      d: 'M37 97L50 104L54 91L64 107Q80 110 95 106L104 92L109 103L122 96Q83 169 37 97Z',
     },
-    ...SEA.slice(1),
+    {
+      d: 'M53 119Q80 128 107 118M65 108V121M81 110V122M96 107V120',
+      role: 'soft',
+    },
+    {
+      d: 'M27 88Q5 84 14 106Q3 122 24 126Q13 140 34 144L9 163L55 176L41 136M132 91Q154 88 146 108Q159 124 136 131L151 163L104 175L119 135',
+    },
+    { d: 'M57 32L67 27M76 31L86 26M96 33L105 29', role: 'ambient' },
+    shadow(80, 188, 54),
   ],
 
   // Spandam. Leather mask with riveted straps, a metal nose guard and long parted hair.
@@ -1250,35 +1247,25 @@ export const waterSevenArt = {
     { d: 'M144 100 l6 -4 M145 110 l6 -4', role: 'ambient' },
     shadow(80, 188, 70),
   ],
-  // The great armillary globe of the library in the Tree of Knowledge,
-  // standing on its crescent: the globe with its far side hatched, two rings
-  // round it, the accent, and a small sphere on each, the pedestal, and books
-  // stacked at its foot. He celebrates Robin's exam under it (275, ch. 391).
+  // The leaves of his hair and beard at the library on Ohara.
   'clover': [
     {
-      d: 'M104 158 C52 156 24 112 34 66 C40 38 60 20 86 14 M98 150 C58 146 36 110 44 70 C48 46 64 30 84 24',
+      d: 'M42 92C-2 86 0 42 21 51C9 9 44 14 55 41M104 41C119 11 153 14 139 51C164 41 163 88 119 92M58 103Q28 130 45 159Q60 181 81 158Q103 180 119 153Q131 132 103 102',
+      role: 'accent',
     },
-    { d: 'M86 14 L84 24', role: 'soft' },
-    { d: circle(84, 86, 28) },
-    { d: 'M84 58 C72 70 72 102 84 114 M58 80 Q84 90 110 80', role: 'soft' },
+    { d: 'M41 85Q38 25 80 25Q120 28 118 87L106 104M40 82L58 103' },
+    { d: 'M46 64L70 72L55 76M90 72L114 63L104 76M80 68L68 95Q83 101 92 93' },
     {
-      d: 'M96 62 l6 6 M104 72 l6 6 M108 86 l4 4 M104 100 l4 4',
+      d: 'M60 46Q80 41 99 46M58 54H102M50 83L58 86M103 84L112 80',
+      role: 'soft',
+    },
+    { d: 'M79 104Q56 94 49 116Q67 115 80 109Q91 116 112 115Q104 95 79 104Z' },
+    { d: 'M66 122L95 121M80 135V148', role: 'soft' },
+    {
+      d: 'M18 61L33 73M26 50L34 60M128 72L145 59M127 58L136 47M54 132L65 148M106 131L96 147',
       role: 'ambient',
     },
-    {
-      d: ellipse(84, 86, 46, 14),
-      role: 'accent',
-      transform: 'rotate(-24 84 86)',
-    },
-    {
-      d: ellipse(84, 86, 44, 12),
-      role: 'accent',
-      transform: 'rotate(40 84 86)',
-    },
-    { d: `${circle(126, 60, 5)} ${circle(50, 126, 4)}`, role: 'soft' },
-    { d: `M80 150 V138 M90 150 V138 ${ellipse(86, 160, 30, 8)}` },
-    { d: 'M122 166 h34 v-10 h-34 z M126 156 h28 v-10 h-28 z' },
-    shadow(96, 182, 60),
+    shadow(80, 188, 48),
   ],
   // A snail phone ringing on its foot, the receiver left on its shell and
   // the cord hanging: the call from headquarters he tells his agents to
@@ -1307,31 +1294,29 @@ export const waterSevenArt = {
     { d: 'M96 132 l8 -6 M104 128 l6 -5', role: 'ambient' },
     shadow(80, 172, 60),
   ],
-  // The rifle she takes from the rack in the Tree of Knowledge, lying across
-  // a stack of the library's books in 3/4: the stock with its far side
-  // hatched, the lock and the trigger guard, the long barrel, the accent
-  // (276, ch. 393).
+  // Waves of pale hair above the fur collar on her return to Ohara.
   'nico-olvia': [
     {
-      d: 'M24 158 L104 164 L134 150 L56 144 Z M24 158 V168 L104 174 L134 160 V150 M104 164 V174',
+      d: 'M23 148Q4 135 20 107T23 68Q22 12 78 11Q141 12 137 79Q151 121 132 141',
+    },
+    { d: 'M35 105Q29 76 49 58L62 37L62 56L85 31Q102 51 115 55Q133 64 123 104' },
+    { d: 'M41 76L49 110Q61 130 83 136Q102 130 114 108L120 74' },
+    {
+      d: 'M46 70Q55 62 71 71M92 70Q103 61 116 67M48 80Q62 75 71 84Q57 94 48 80M92 82Q101 74 115 78Q105 92 92 82',
     },
     {
-      d: 'M30 144 L102 150 L128 138 L58 132 Z M30 144 V156 M102 150 V162 M128 138 V149',
+      d: 'M59 80V87M103 78V85M82 77L75 101L84 103M70 115Q82 111 96 114M78 120H86',
+      role: 'soft',
     },
     {
-      d: 'M38 130 L98 136 L120 126 L62 120 Z M38 130 V142 M98 136 V148 M120 126 V137',
-    },
-    {
-      d: 'M108 166 l4 4 M116 162 l4 4 M124 158 l4 4 M104 154 l4 4 M112 150 l4 4',
-      role: 'ambient',
-    },
-    {
-      d: 'M4 150 L10 124 L52 114 L62 108 L150 70 L152 74 L66 114 L60 122 L34 130 Z',
+      d: 'M64 132L49 119L50 135L29 124L34 143L10 141L26 163L65 175L49 153L79 169L112 151L98 175L135 162L150 138L128 145L131 123L111 135L111 117L98 132',
       role: 'accent',
     },
-    { d: 'M54 118 C52 128 60 130 62 122 M66 104 l4 -4 h6 l-2 6', role: 'soft' },
-    { d: 'M18 134 l6 -10 M26 132 l6 -10', role: 'ambient' },
-    shadow(78, 186, 62),
+    {
+      d: 'M33 53Q41 25 61 23M114 38Q135 56 128 85M31 89Q18 104 31 116M127 99Q133 109 121 120',
+      role: 'soft',
+    },
+    shadow(80, 188, 51),
   ],
   // The elephant himself, side on and facing left, trunk hanging with a curl
   // at the tip, as he keeps Spandam company at dinner from 254 (ch. 365):
@@ -1530,6 +1515,85 @@ const OHARA_FIRE: Stroke[] = [
   },
 ]
 
+const FOXY_SHIP: Stroke[] = [
+  { d: 'M-4 104 H78 C88 116 92 134 88 152 C62 160 22 160 -4 156' },
+  { d: 'M-4 96 H78 M-4 104 V96 M16 96 v8 M36 96 v8 M56 96 v8', role: 'soft' },
+  { d: 'M-4 122 H84 M-4 138 C36 142 64 142 86 138', role: 'soft' },
+  {
+    d: 'M78 104 C74 86 80 70 90 62 L86 28 L102 50 L114 26 L120 58 C128 60 134 64 138 70 L154 82 Q158 86 154 89 L136 92 C126 96 118 106 112 118 C106 124 96 128 90 130 C86 120 82 112 78 104 Z',
+    role: 'accent',
+  },
+  { d: 'M92 40 l4 10 M110 40 l-2 10 M104 62 Q124 64 140 74', role: 'soft' },
+  { d: dot(154, 85) },
+  { d: 'M24 96 V10 M24 42 Q53 51 50 77 Q36 70 24 75', role: 'soft' },
+  { d: 'M24 12 Q49 7 77 16 V39 Q50 31 24 36' },
+  {
+    d: 'M44 24 l-2 -8 l7 5 q4 -1 8 1 l7 -5 l-2 9 q0 4 -6 4 l-2 4 h-5 l-1 -4 q-5 -1 -4 -6 M49 25 h1 M57 25 h1 M52 28 h2 M37 29 l6 4 M63 32 l6 -3',
+    role: 'soft',
+  },
+  { d: 'M70 124 l10 -6 M72 136 l12 -7 M60 146 l14 -8', role: 'ambient' },
+  { d: 'M70 156 Q84 150 96 154 Q104 156 112 152', role: 'soft' },
+  ...SEA.slice(1),
+]
+
+const TOM_TRACK: Stroke[] = [
+  { d: 'M-4 152 L164 126 M-4 136 L164 112' },
+  {
+    d: 'M8 136 l6 14 M32 132 l6 14 M56 128 l6 15 M80 125 l6 14 M104 121 l6 14 M128 117 l6 14 M152 114 l6 13',
+    role: 'soft',
+  },
+  { d: 'M-4 156 L164 130', role: 'ambient' },
+  { d: 'M30 110 L120 96 M32 130 L122 116' },
+  {
+    d: 'M48 128 l8 -14 M68 125 l8 -14 M88 122 l8 -14 M108 119 l6 -11',
+    role: 'ambient',
+  },
+  ...SEA.slice(1),
+]
+
+const CLOVER_GLOBE: Stroke[] = [
+  {
+    d: 'M104 158 C52 156 24 112 34 66 C40 38 60 20 86 14 M98 150 C58 146 36 110 44 70 C48 46 64 30 84 24',
+  },
+  { d: 'M86 14 L84 24', role: 'soft' },
+  { d: circle(84, 86, 28) },
+  { d: 'M84 58 C72 70 72 102 84 114 M58 80 Q84 90 110 80', role: 'soft' },
+  { d: 'M96 62 l6 6 M104 72 l6 6 M108 86 l4 4 M104 100 l4 4', role: 'ambient' },
+  {
+    d: ellipse(84, 86, 46, 14),
+    role: 'accent',
+    transform: 'rotate(-24 84 86)',
+  },
+  { d: ellipse(84, 86, 44, 12), role: 'accent', transform: 'rotate(40 84 86)' },
+  { d: `${circle(126, 60, 5)} ${circle(50, 126, 4)}`, role: 'soft' },
+  { d: `M80 150 V138 M90 150 V138 ${ellipse(86, 160, 30, 8)}` },
+]
+
+const PAULIE_COIL: Stroke[] = [
+  { d: ellipse(70, 116, 52, 18) },
+  { d: 'M18 116 V124 C18 140 122 140 122 124 V116' },
+  { d: `${ellipse(70, 115, 40, 13)} ${ellipse(70, 114, 28, 9)}`, role: 'soft' },
+  { d: ellipse(70, 113, 16, 5) },
+  {
+    d: 'M26 106 l6 4 M40 100 l5 4 M56 98 l5 4 M74 97 l5 4 M92 98 l5 4 M106 102 l5 4 M24 128 l6 4 M42 133 l6 3 M62 136 l6 2 M84 135 l6 3 M104 131 l6 3',
+    role: 'soft',
+  },
+  { d: 'M112 108 l8 -4 M116 120 l6 -3', role: 'ambient' },
+  {
+    d: 'M122 122 C136 128 142 140 134 148 C126 156 112 152 114 144 C116 136 130 138 132 146 C134 156 146 162 158 158',
+    role: 'accent',
+  },
+]
+
+const OLVIA_RIFLE: Stroke[] = [
+  {
+    d: 'M4 150 L10 124 L52 114 L62 108 L150 70 L152 74 L66 114 L60 122 L34 130 Z',
+    role: 'accent',
+  },
+  { d: 'M54 118 C52 128 60 130 62 122 M66 104 l4 -4 h6 l-2 6', role: 'soft' },
+  { d: 'M18 134 l6 -10 M26 132 l6 -10', role: 'ambient' },
+]
+
 /** The records of this stretch drawn again, from the episode the story changes them. */
 export const waterSevenRedrawn: Redrawings = {
   'jabra': [
@@ -1593,7 +1657,7 @@ export const waterSevenRedrawn: Redrawings = {
       episode: 210,
       chapter: 308,
       value: [
-        ...plainInk(waterSevenArt.foxy),
+        ...plainInk(FOXY_SHIP),
         {
           d: dots([
             [137, 96],
@@ -1940,14 +2004,14 @@ export const waterSevenRedrawn: Redrawings = {
     {
       episode: 307,
       chapter: 425,
-      value: overTheEdge(waterSevenArt.paulie.slice(0, 7), [90, 125], 30),
+      value: overTheEdge(PAULIE_COIL, [90, 125], 30),
     },
     {
       episode: 310,
       chapter: 428,
       value: [
         ...moved(
-          waterSevenArt.paulie.slice(0, 6),
+          PAULIE_COIL.slice(0, 6),
           placed([46, 22], [70, 120], [0, 0.42]),
         ),
         ...NET_EDGE,
@@ -2103,13 +2167,13 @@ export const waterSevenRedrawn: Redrawings = {
       episode: 267,
       chapter: 379,
       value: [
-        ...waterSevenArt.tom.slice(0, 4),
+        ...TOM_TRACK.slice(0, 4),
         { d: `${ellipse(31, 120, 6, 10)} ${ellipse(121, 106, 6, 10)}` },
         {
           d: 'M72 103.5 C68 110 68 118 74 123.5 M80 102.3 C76 108 76 117 82 122.3 M78 122.8 l-4 12 M78 122.8 l6 11',
           role: 'accent',
         },
-        ...waterSevenArt.tom.slice(7),
+        ...TOM_TRACK.slice(4),
         {
           d: 'M164 60 C150 52 140 62 130 56 C120 50 110 58 100 54 C92 50 84 56 76 54',
           role: 'ambient',
@@ -2148,14 +2212,14 @@ export const waterSevenRedrawn: Redrawings = {
       episode: 278,
       chapter: 397,
       value: [
-        ...waterSevenArt.clover.slice(0, 9),
+        ...CLOVER_GLOBE,
         ...OHARA_FIRE,
         {
           d: 'M130 44 C122 34 134 26 126 14 C120 6 128 0 124 -6',
           role: 'ambient',
           dashed: true,
         },
-        ...waterSevenArt.clover.slice(10),
+        shadow(96, 182, 60),
       ],
     },
   ],
@@ -2170,10 +2234,7 @@ export const waterSevenRedrawn: Redrawings = {
       chapter: 398,
       value: [
         ...moved(OHARA_FIRE, 'translate(0 12)'),
-        ...moved(
-          waterSevenArt['nico-olvia'].slice(4, 7),
-          placed([80, 150], [78, 110], [14, 0.82]),
-        ),
+        ...moved(OLVIA_RIFLE, placed([80, 150], [78, 110], [14, 0.82])),
         { d: 'M-4 172 C40 168 120 168 164 172', role: 'ambient' },
         {
           d: 'M112 112 C108 104 114 98 110 90 M130 120 C124 110 134 102 128 90 C124 80 132 74 128 64',

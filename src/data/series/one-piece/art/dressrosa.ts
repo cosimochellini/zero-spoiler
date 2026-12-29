@@ -676,33 +676,23 @@ export const dressrosaArt = {
     },
   ],
 
-  // His bamboo stick, leaning, gone black with Haki and hatched all along,
-  // its cut top seen in 3/4 and its nodes, and beside it on the floor a
-  // half-eaten hamburger patty, the bites out of its edge, like the one stuck
-  // to his cheek when he walks in at 598.
+  // The patty on his cheek at Punk Hazard (598). The stick falls at 624.
   'vergo': [
-    { d: 'M28 184 L112 24 M42 190 L126 30' },
-    { d: 'M112 24 C114 18 126 22 126 30 C124 36 112 32 112 24 Z' },
-    { d: 'M28 184 Q34 192 42 190', role: 'soft' },
     {
-      d: 'M48 146 Q55 152 62 151 M68 108 Q75 114 82 113 M88 70 Q95 76 102 75',
+      d: 'M33 87L31 45L47 20H112L128 43L126 89L109 134L81 151L50 135Z M35 58L51 42H107L126 59M35 88L53 119L65 136H96L111 117L124 87',
+    },
+    {
+      d: 'M36 68L72 74L65 91L43 87ZM88 74L123 68L115 87L94 91ZM72 76H88M78 83L71 106H86M64 119H92',
+    },
+    {
+      d: 'M96 98Q111 89 129 97Q126 104 136 106L129 116Q109 123 94 111Z M95 105Q112 112 131 103',
+      role: 'accent',
+    },
+    {
+      d: 'M48 76L53 82M99 77L105 83M47 132L13 149L38 171L60 163L46 143M111 134L148 151L123 173L101 162L114 143M68 158L80 173L92 158Z',
       role: 'soft',
     },
-    {
-      d: 'M36 176 l8 -4 M42 164 l8 -4 M54 140 l8 -4 M60 128 l8 -4 M74 102 l8 -4 M80 90 l8 -4 M94 64 l8 -4 M100 52 l8 -4 M106 40 l8 -4',
-      role: 'ambient',
-    },
-    {
-      d: 'M90 152 C90 144 104 140 118 140 Q124 146 132 142 Q134 150 142 148 Q140 156 148 158 C146 164 134 168 118 168 C102 168 90 162 90 152 Z',
-      role: 'accent',
-    },
-    {
-      d: 'M90 152 V158 C90 168 102 174 118 174 C134 174 146 170 148 164 V158',
-      role: 'accent',
-    },
-    { d: 'M100 148 l8 6 M110 145 l10 8 M122 150 l8 7', role: 'soft' },
-    shadow(119, 182, 32),
-    shadow(36, 194, 14),
+    shadow(80, 188, 46),
   ],
 
   // The small dragon he turns into, curled in two coils (`MOMONOSUKE_DRAGON`),
@@ -1244,46 +1234,23 @@ export const dressrosaArt = {
     shadow(84, 192, 62),
   ],
 
-  // A bunch of grapes stood on its tip, the grapes on the far side
-  // hatched, the stalk above picked bare at two twigs and one grape rolled
-  // off beside it. Sugar is eating grapes the first time she is seen, at
-  // Doflamingo's side in episode 608.
+  // Her little crown and left monocle in Dressrosa (663).
   'sugar': [
     {
-      d: (
-        [
-          [62, 86],
-          [80, 86],
-          [98, 86],
-          [53, 101.6],
-          [71, 101.6],
-          [89, 101.6],
-          [107, 101.6],
-          [62, 117.2],
-          [80, 117.2],
-          [98, 117.2],
-          [71, 132.8],
-          [89, 132.8],
-          [80, 148.4],
-        ] satisfies [number, number][]
-      )
-        .map(([x, y]) => circle(x, y, 9))
-        .join(' '),
+      d: 'M23 154Q11 106 23 65Q27 39 61 35M101 35Q139 42 138 88L137 152L111 145L113 121Q81 151 47 121L50 147L23 154 M47 121L39 84L58 61L56 77L76 54L92 76L93 59L124 79L113 121',
+    },
+    {
+      d: 'M46 88Q58 76 72 88Q60 104 46 88ZM58 83V93M95 88Q103 81 111 88Q103 98 95 88M75 112Q80 108 86 112',
+    },
+    {
+      d: 'M61 39L51 11L71 25L81 5L92 25L110 11L100 39Z M85 89a18 18 0 1 0 36 0a18 18 0 1 0 -36 0M117 77L130 65',
       role: 'accent',
     },
     {
-      d: 'M99 92 l6 -6 M108 107.6 l6 -6 M99 123.2 l6 -6 M90 138.8 l6 -6 M81 154.4 l6 -6',
-      role: 'ambient',
-    },
-    { d: 'M80 77 C80 64 84 54 92 48 C98 44 102 36 100 28' },
-    {
-      d: 'M84 62 C76 60 68 62 62 68 M62 68 l-5 4 M62 68 l1 6 M70 62 l-2 -6 M90 52 C98 54 106 58 110 66 M110 66 l5 4 M110 66 l-2 6',
+      d: 'M21 137Q2 118 16 75Q-2 53 18 44Q31 39 35 53M137 139Q157 102 143 71Q161 51 143 42Q130 40 127 51M54 142L79 165L105 141M64 161L45 176M97 161L120 176',
       role: 'soft',
     },
-    { d: 'M100 28 C110 22 122 26 126 34 C116 40 106 36 100 28', role: 'soft' },
-    { d: circle(124, 156, 8) },
-    shadow(80, 166, 36),
-    shadow(124, 172, 12),
+    shadow(80, 188, 46),
   ],
 
   // His hat set down on the stone rail of the colosseum: a small crown with
@@ -2502,11 +2469,34 @@ const MOMONOSUKE_GROWN: Stroke[] = [
   shadow(80, 190, 30),
 ]
 
-/** Vergo's bamboo stick as first drawn, with its cut top, nodes and hatching. */
-const VERGO_STICK: Stroke[] = dressrosaArt.vergo.slice(0, 5)
+/** Vergo's bamboo stick, with its cut top, nodes and hatching. */
+const VERGO_STICK: Stroke[] = [
+  { d: 'M28 184 L112 24 M42 190 L126 30' },
+  { d: 'M112 24 C114 18 126 22 126 30 C124 36 112 32 112 24 Z' },
+  { d: 'M28 184 Q34 192 42 190', role: 'soft' },
+  {
+    d: 'M48 146 Q55 152 62 151 M68 108 Q75 114 82 113 M88 70 Q95 76 102 75',
+    role: 'soft',
+  },
+  {
+    d: 'M36 176 l8 -4 M42 164 l8 -4 M54 140 l8 -4 M60 128 l8 -4 M74 102 l8 -4 M80 90 l8 -4 M94 64 l8 -4 M100 52 l8 -4 M106 40 l8 -4',
+    role: 'ambient',
+  },
+]
 
 /** The half-eaten patty, its side, the bites and its shadow. */
-const VERGO_PATTY: Stroke[] = dressrosaArt.vergo.slice(5, 9)
+const VERGO_PATTY: Stroke[] = [
+  {
+    d: 'M90 152 C90 144 104 140 118 140 Q124 146 132 142 Q134 150 142 148 Q140 156 148 158 C146 164 134 168 118 168 C102 168 90 162 90 152 Z',
+    role: 'accent',
+  },
+  {
+    d: 'M90 152 V158 C90 168 102 174 118 174 C134 174 146 170 148 164 V158',
+    role: 'accent',
+  },
+  { d: 'M100 148 l8 6 M110 145 l10 8 M122 150 l8 7', role: 'soft' },
+  shadow(119, 182, 32),
+]
 
 /** Snow coming down. */
 const SNOWFALL: Stroke = {

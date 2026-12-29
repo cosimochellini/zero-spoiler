@@ -468,34 +468,30 @@ export const alabastaArt = {
     ...SEA,
   ],
 
-  // The Twin Cape lighthouse he keeps, in 3/4: the tapering tower with its
-  // bands and the far side hatched, the gallery round the lamp room, the
-  // light going out from it and the door at its foot standing open, and his
-  // deckchair on the cape beside it (62).
+  // Petals and a forked beard at Twin Cape.
   'crocus': [
-    { d: 'M60 150 L68 52 M100 150 L92 52' },
-    { d: ellipse(80, 52, 16, 4) },
     {
-      d: 'M70 50 V32 M90 50 V32 M67 32 H93 M68 32 Q80 14 92 32 M80 23 V16',
+      d: 'M43 101Q3 105 6 76Q15 69 34 80Q3 60 15 33Q31 34 47 58Q23 15 51 9Q66 19 65 41M94 41Q92 20 109 9Q136 15 113 58Q129 34 145 33Q156 60 126 80Q145 69 154 76Q157 105 118 101',
       role: 'accent',
     },
-    { d: 'M75 48 V34 M85 48 V34', role: 'soft' },
-    { d: 'M64 112 Q80 117 96 112 M66 82 Q80 87 94 82', role: 'soft' },
     {
-      d: 'M92 70 l5 -3 M94 96 l5 -3 M96 124 l5 -3 M98 142 l4 -2.5',
+      d: 'M37 81Q42 35 80 37Q120 34 123 81M39 92L46 120L35 155L54 148L57 177L80 141L103 177L106 148L125 155L115 120L121 93',
+    },
+    {
+      d: `${circle(57, 85, 17)} ${circle(103, 85, 17)} M74 84H86M41 81L30 78M119 81L129 78`,
+    },
+    {
+      d: 'M47 82L66 86M94 86L113 82M80 87L70 107H90M59 117L102 116Q81 139 59 117Z',
+    },
+    {
+      d: 'M60 57Q80 52 102 57M58 129L48 141M103 130L112 141M69 134L62 157M91 134L99 157',
+      role: 'soft',
+    },
+    {
+      d: 'M18 85L28 91M23 51L32 64M45 24L53 39M115 23L107 39M135 51L128 64M142 85L132 91',
       role: 'ambient',
     },
-    { d: 'M72 150 V134 Q78 126 84 134 V150' },
-    { d: 'M84 150 L94 146 V130 L84 134', role: 'soft' },
-    {
-      d: 'M98 36 h18 M98 44 l16 6 M62 36 h-18 M62 44 l-16 6',
-      role: 'ambient',
-      dashed: true,
-    },
-    { d: 'M14 116 L26 142 H50 L56 150 M26 142 L22 150 M50 142 L48 150' },
-    { d: 'M19 119 L30 140 H48', role: 'soft' },
-    { d: 'M4 150 H156', role: 'ambient' },
-    ...SEA.slice(1),
+    shadow(80, 188, 48),
   ],
 
   // His crown in 3/4, its points rising off the band, and the bazooka he
