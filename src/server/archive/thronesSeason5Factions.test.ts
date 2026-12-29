@@ -94,6 +94,23 @@ const LEAVES: TagPin[] = [
     chapter: 341,
     source: 'episode',
   },
+  // Beheaded by Jon, the show's alone; the books' Janos dies in the next
+  // stage.
+  {
+    id: 'janos-slynt',
+    faction: 'nights-watch',
+    episode: 43,
+    chapter: 279,
+    source: 'episode',
+  },
+  // Her death at Winterfell, the show's alone, whose record she is.
+  {
+    id: 'myranda',
+    faction: 'house-bolton',
+    episode: 50,
+    chapter: 323,
+    source: 'episode',
+  },
   // Their deaths, in the show alone.
   {
     id: 'shireen-baratheon',

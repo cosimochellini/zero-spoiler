@@ -379,9 +379,10 @@ const AFFILIATION_STEPS: {
       en: 'House Stark, born into House Tully',
       it: 'Casa Stark, nata in Casa Tully',
     },
+    // The birth house stays (#2029).
     value: {
-      en: 'Brotherhood Without Banners',
-      it: 'Fratellanza senza vessilli',
+      en: 'Brotherhood Without Banners, born into House Tully',
+      it: 'Fratellanza senza vessilli, nata in Casa Tully',
     },
     other: {
       en: 'House Stark, born into House Tully',

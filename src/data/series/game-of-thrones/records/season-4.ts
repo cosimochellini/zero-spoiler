@@ -1,6 +1,6 @@
 import type { PlaceDossier } from '~/data/types'
 
-import type { ThronesSaga, ThronesVocabulary } from './saga'
+import { mutineer, type ThronesSaga, type ThronesVocabulary } from './saga'
 import { season4Chronicles } from './season-4.chronicle'
 import { season4Relationships } from './season-4.relationships'
 
@@ -168,14 +168,10 @@ export const season4: ThronesSaga = {
         // stabs him in the back.
         { episode: 35, chapter: 276, source: 'episode', value: 'deceased' },
       ],
-      affiliation: [
-        {
-          episode: 34,
-          chapter: 276,
-          source: 'episode',
-          value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
-        },
-      ],
+      // Mutiny ends membership, as desertion does (owner, 2026-12-28,
+      // #2028): he opens as the mutineers' leader, so his one entry is a
+      // former brother's, as the deserters Stiv and Wallen are.
+      affiliation: [mutineer({ episode: 34, chapter: 276 }, 'episode')],
     },
     // Books only: his log is Bran IV's (chapter 200), where Gilly and Sam
     // tell Bran's party of the rider who saved them; Samwell III (chapter
@@ -296,6 +292,7 @@ export const season4: ThronesSaga = {
           episode: 40,
           chapter: 222,
           source: 'chapter',
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -432,8 +429,8 @@ export const season4: ThronesSaga = {
       revealedAtChapter: 276,
       name: { it: 'Karl Tanner', en: 'Karl Tanner' },
       summary: {
-        it: 'Un confratello dei Guardiani della notte venuto dai bassifondi di Approdo del Re, a capo degli ammutinati che tengono la Fortezza di Craster.',
-        en: 'A brother of the Night’s Watch from the slums of King’s Landing, at the head of the mutineers who hold Craster’s Keep.',
+        it: 'Un ex confratello dei Guardiani della notte venuto dai bassifondi di Approdo del Re, a capo degli ammutinati che tengono la Fortezza di Craster.',
+        en: 'A former brother of the Night’s Watch from the slums of King’s Landing, at the head of the mutineers who hold Craster’s Keep.',
       },
       visual: { art: 'karl-tanner', tint: 'red' },
     },

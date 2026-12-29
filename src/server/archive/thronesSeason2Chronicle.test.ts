@@ -862,6 +862,28 @@ const STORIES: Row[] = [
     chapter: 139,
     title: 'Among the heroes of the Blackwater',
   },
+  // Randyll Tarly’s earlier book chapters (#2498).
+  {
+    id: 'randyll-tarly',
+    medium: 'books',
+    episode: 56,
+    chapter: 96,
+    title: 'In Renly’s gallery',
+  },
+  {
+    id: 'randyll-tarly',
+    medium: 'books',
+    episode: 56,
+    chapter: 105,
+    title: 'The council of war',
+  },
+  {
+    id: 'randyll-tarly',
+    medium: 'books',
+    episode: 56,
+    chapter: 107,
+    title: 'Before dawn',
+  },
   {
     id: 'cortnay-penrose',
     medium: 'books',
@@ -4447,6 +4469,8 @@ const FIRST: { chapter: number; episode: number; id: string }[] = [
   { id: 'margaery-tyrell', episode: 13, chapter: 96 },
   { id: 'mace-tyrell', episode: 32, chapter: 139 },
   { id: 'cortnay-penrose', episode: 14, chapter: 116 },
+  // His earlier book chapters (#2498).
+  { id: 'randyll-tarly', episode: 56, chapter: 96 },
   // Robb’s war, the riverlands and Harrenhal (#1486). Jaqen H'ghar, Rorge,
   // Biter and Lommy were filed in the first stage's module, and open here.
   { id: 'alton-lannister', episode: 11, chapter: 81 },

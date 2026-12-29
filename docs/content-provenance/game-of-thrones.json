@@ -81,7 +81,8 @@
       "Drawing (#1857): no stage at 268. Her return as Lady Stoneheart is drawn already, the cord taken up as a noose over the dropped letter, from the epilogue of A Storm of Swords (225, the books’ alone; owner, 2026-11-15). Brienne VIII (268) names her Lady Stoneheart and shows her leading the outlaws, a role step (#1849), and puts nothing new on her object. Owner check: whether 268 should draw her again; if so, it would be a books-only stage at 58 / 268, and it would draw nothing of her face or body.",
       "Chronicles (#1873): the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Feast for Crows chapters 42 (Brienne VIII); the chapters’ own text was not read.",
       "Chronicles (#2083): the book story rests on A Wiki of Ice and Fire’s chapter synopses and character page; the chapters’ own text was not read.",
-      "Birth house (#2026, owner 2026-12-28): House Tully at 6 / 8, House Tully's own gate, which opens as her family before her marriage. It shares that gate's owner check on episode 6."
+      "Birth house (#2026, owner 2026-12-28): House Tully at 6 / 8, House Tully's own gate, which opens as her family before her marriage. It shares that gate's owner check on episode 6.",
+      "Birth house (#2029, owner ruling 2026-12-28: the birth house stays): “Brotherhood Without Banners, born into House Tully” at 30 / 225, the books’ alone, the existing entry reworded. She is alive again there (status step at 225), so she rejoins House Tully, which her death at 29 / 195 had ended. The date and sources are the entry’s own; nothing new was read."
     ]
   },
   "robb-stark": {
@@ -2341,7 +2342,8 @@
       "Stage 5 (#1842), show only: captured at 44 (\"Sons of the Harpy\"), ordered at 258, Cersei VII, the chapter the episode adapts for him. The books send him to Dragonstone, where he is badly wounded (Cersei VII and VIII, Chapters 32 and 36); a wound is no status, so no step tells it.",
       "First-appearance text (#1831): the show half rests on the Game of Thrones Wiki’s episode synopses and character pages, the book half on the Ice and Fire Wiki’s chapter and character pages and A Wiki of Ice and Fire’s cached chapters 1, 2, 4, 5 and 62; the episodes were not viewed and the chapters’ own text was not read.",
       "Chronicles (#1866): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses and “In the books” lists; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses of A Feast for Crows (Cersei I to X, Jaime I to IV); the chapters’ own text was not read. Show stories past site 271 (Cersei I and II of A Dance with Dragons, 326 and 337, and Mace’s 344) only order the stories (#852).",
-      "Chronicles (#1972): 2 show stories rest on the Game of Thrones Wiki’s synopses of “Book of the Stranger” and “The Winds of Winter”; the episodes were not viewed. A show story’s chapter only orders it (#852)."
+      "Chronicles (#1972): 2 show stories rest on the Game of Thrones Wiki’s synopses of “Book of the Stranger” and “The Winds of Winter”; the episodes were not viewed. A show story’s chapter only orders it (#852).",
+      "Affiliation (#2029, independent verifier, a stage 2 correction): “Kingsguard, born into House Tyrell” at 20 / 139, the books’ alone, the pin of his existing role step “Knight of the Kingsguard” (Sansa VIII, Chapter 65 of A Clash of Kings, site 139). The show never names him to the Kingsguard. The date and sources are the role step’s own; nothing new was read."
     ]
   },
   "daenerys-targaryen": {
@@ -9203,7 +9205,9 @@
       "Italian: no Italian Wikipedia entry (its \"Karl Piededuro\" is the books' Clubfoot Karl); \"Karl Tanner\" as on the Italian Game of Thrones Wiki.",
       "Drawing (#1760): Jeor Mormont's skull made a cup and filled with wine, with a dagger beside it. In \"Oathkeeper\" (34) he drinks wine from the Lord Commander's skull; in \"First of His Name\" (35) he fights Jon with daggers (Game of Thrones Wiki, Karl Tanner, GOT404 and GOT405). The wine is the accent, the reason for his red tint. The bowl is drawn as the top of a skull with its sutures, seen from above, so no face shows; whether the show's prop is a whole skull or only its top was not checked against a frame. Stage at 35 / 276 (show only, as the record): the cup on its side and the wine spilled, for his death that night. Episode not viewed.",
       "Drawing (#1779, owner ruling): the cup is now drawn plainly as a skull, face on with its crown cut away, the brow ridge and the two eye sockets hatched as empty hollows, with no nose, teeth or jaw (Q1: a skull may show its sockets, as a Jolly Roger's does), the wine at the cut rim as the accent and the dagger beside it, because the bare cranium read as a bowl at 56 px. The death stage lays the same skull on its side, the wine spilled. The skull's shape is drawn by eye; the episodes were not viewed.",
-      "Chronicles (#1776): the show stories (34 / 276, 35 / 276) rest on the Game of Thrones Wiki’s season-4 episode synopses; the episodes were not viewed."
+      "Chronicles (#1776): the show stories (34 / 276, 35 / 276) rest on the Game of Thrones Wiki’s season-4 episode synopses; the episodes were not viewed.",
+      "Affiliation (#2029, owner ruling 2026-12-28: mutiny ends Night’s Watch membership): his one entry, at 34 / 276, the show’s alone, reworded from “Night’s Watch” to “Mutineer, formerly of the Night’s Watch”, with `formerFactions`, since his record opens as the mutineers’ leader. The date and sources are the entry’s own; nothing new was read.",
+      "Summary (#2029, independent verifier): “A former brother of the Night’s Watch”, to match his affiliation under the owner’s mutiny ruling; nothing new was read."
     ]
   },
   "coldhands": {

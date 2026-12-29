@@ -4086,8 +4086,8 @@ const FIRST: { chapter: number; episode: number; id: string }[] = [
   { id: 'wylla-manderly', episode: 60, chapter: 301 },
   // Braavos (#1976).
   { id: 'lady-crane', episode: 55, chapter: 344 },
-  // Dorne and the Reach (#1980).
-  { id: 'randyll-tarly', episode: 56, chapter: 344 },
+  // Dorne and the Reach (#1980). Randyll Tarly's chronicle now opens in the
+  // second stage (#2498), and `thronesSeason2Chronicle.test.ts` holds it.
   // Meereen and the Dothraki (#1977).
   { id: 'moro', episode: 51, chapter: 344 },
   { id: 'quentyn-martell', episode: 51, chapter: 278 },

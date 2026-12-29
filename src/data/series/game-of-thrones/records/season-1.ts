@@ -3299,14 +3299,17 @@ export const season1: ThronesSaga = {
           },
         },
         // Stage 5 (#1849), the books' alone: with the Brotherhood from the
-        // epilogue (chapter 225), as her role.
+        // epilogue (chapter 225), as her role. Her birth house stays (owner,
+        // 2026-12-28, #2495): she is back among the living there, so she
+        // rejoins House Tully, which her death at the Twins had ended.
         {
           episode: 30,
           chapter: 225,
           source: 'chapter',
+          factions: ['house-tully'],
           value: {
-            it: 'Fratellanza senza vessilli',
-            en: 'Brotherhood Without Banners',
+            it: 'Fratellanza senza vessilli, nata in Casa Tully',
+            en: 'Brotherhood Without Banners, born into House Tully',
           },
         },
       ],
@@ -6947,6 +6950,7 @@ export const season1: ThronesSaga = {
         {
           episode: 31,
           chapter: 213,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -7189,6 +7193,20 @@ export const season1: ThronesSaga = {
           chapter: 30,
           factions: ['house-tyrell'],
           value: { it: 'Casa Tyrell', en: 'House Tyrell' },
+        },
+        // Stage 2 correction (#2029, independent verifier): the books name
+        // him to Joffrey's Kingsguard in Sansa VIII (chapter 139), as his
+        // role step above; his birth house stays (owner, 2026-12-28, #2495).
+        // The show never makes him a knight of the Kingsguard.
+        {
+          episode: 20,
+          chapter: 139,
+          source: 'chapter',
+          factions: ['kingsguard', 'house-tyrell'],
+          value: {
+            it: 'Guardia reale, nato in Casa Tyrell',
+            en: 'Kingsguard, born into House Tyrell',
+          },
         },
       ],
     },
