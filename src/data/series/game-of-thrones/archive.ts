@@ -9,6 +9,7 @@ import {
   thronesRegionsFor,
   thronesRegionShapesFor,
 } from './map'
+import { BODIES } from './power'
 import { SEASON_1_PLACES } from './records/season-1'
 import { SEASON_2_PLACES } from './records/season-2'
 import { SEASON_3_PLACES } from './records/season-3'
@@ -317,6 +318,8 @@ export const GAME_OF_THRONES_ARCHIVE: SeriesArchive = {
   ]),
   drawings,
   ...core,
+  // The ranks page's bodies, filed by #2506 to #2509 (#2505).
+  features: { ...core.features, power: { bodies: BODIES } },
   // The map's regions (#1734): each dossier's region opens itself, and its
   // outline stays here until then. The map is on since #1736
   // (`features.worldMap`); the places page names each region it sends.

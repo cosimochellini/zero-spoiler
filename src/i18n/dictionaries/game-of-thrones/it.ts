@@ -85,6 +85,24 @@ export const gameOfThronesIt: SeriesWords<'game-of-thrones'> = {
   'region.pageTitle': '{name} | {series} | Zero Spoiler',
   'region.pageDescription':
     '{name}: la mappa della regione e i luoghi fino al tuo segnalibro.',
+  // La pagina delle cariche (#2505), con le parole di One Piece e di Hunter
+  // x Hunter, prima l'episodio come nel resto di questo testo.
+  'nav.ranks': 'Cariche',
+  'character.ranks': 'Cariche',
+  'ranks.title': 'Le cariche del mondo',
+  'ranks.lede':
+    'Le cariche di ogni gruppo che hai raggiunto e chi le ricopre al punto del tuo segnalibro.',
+  'ranks.pageTitle': 'Le cariche del mondo | {series} | Zero Spoiler',
+  'ranks.pageDescription':
+    'Chi ricopre ogni carica nel mondo del Trono di Spade, ognuno nascosto fino all’episodio o al capitolo che lo nomina.',
+  'ranks.none':
+    'Niente di questa pagina è visibile al punto del tuo segnalibro.',
+  'ranks.vacant': 'Vacante',
+  'ranks.unknown': 'Nella nebbia',
+  'ranks.ended': 'Questo gruppo è stato sciolto.',
+  'ranks.fogged': 'Altri gruppi nella nebbia',
+  'ranks.allFogged': 'Ogni gruppo che hai raggiunto è nella nebbia.',
+  'ranks.faction': 'Chi ricopre le sue cariche',
   'characters.count':
     '{count} personaggi, nell’ordine in cui compaiono nella serie. Quelli nella nebbia non compaiono nei risultati della ricerca.',
   'characters.featuredLede': 'I personaggi chiave della storia.',

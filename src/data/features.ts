@@ -19,8 +19,8 @@ import type {
 /**
  * The features only some series have, as optional slices of their archive
  * (`SeriesArchive.features`): One Piece's devil fruits, ships and filler
- * guide, Hunter x Hunter's Nen abilities, and both series' bodies of
- * power. A series' description says which it has
+ * guide, Hunter x Hunter's Nen abilities, and the bodies of power of all
+ * three. A series' description says which it has
  * (`Series.features`, and the `fruit` and `ship` kinds), and a data test
  * holds the two together.
  *

@@ -116,7 +116,7 @@ function SeriesCrumb({ slug }: SeriesCrumbProps): ReactElement {
  * The bar's pages, in its order; the filler guide is reached from the footer.
  * Labelled by the page's own copy: the arcs in each series' words (Game of
  * Thrones' seasons), the fruits and the filler guide One Piece's, the
- * abilities Hunter x Hunter's, the ranks page both's. Only a page the reader
+ * abilities Hunter x Hunter's, the ranks page each one's. Only a page the reader
  * gets is linked: a reader of Game of Thrones' books has no seasons (#2003).
  */
 const NAV: PageEntry<CommonKey | TranslationKey>[] = [
@@ -134,10 +134,17 @@ const NAV: PageEntry<CommonKey | TranslationKey>[] = [
   },
 ]
 
+/** The ranks page in the bar, in the words of each series that has it. */
+const RANKS_NAV = {
+  page: 'ranks',
+  to: '/$series/$locale/ranks',
+  label: 'nav.ranks',
+} as const
+
 /** One Piece's own pages in the bar, in its words. */
 const ONE_PIECE_NAV: PageEntry<TranslationKey<'one-piece'>>[] = [
   { page: 'fruits', to: '/$series/$locale/fruits', label: 'nav.fruits' },
-  { page: 'ranks', to: '/$series/$locale/ranks', label: 'nav.ranks' },
+  RANKS_NAV,
 ]
 
 /** Hunter x Hunter's own pages in the bar, in its words. */
@@ -147,8 +154,11 @@ const HUNTER_NAV: PageEntry<TranslationKey<'hunter-x-hunter'>>[] = [
     to: '/$series/$locale/abilities',
     label: 'nav.abilities',
   },
-  { page: 'ranks', to: '/$series/$locale/ranks', label: 'nav.ranks' },
+  RANKS_NAV,
 ]
+
+/** Game of Thrones' own pages in the bar, in its words (#2505). */
+const THRONES_NAV: PageEntry<TranslationKey<'game-of-thrones'>>[] = [RANKS_NAV]
 
 /** With more pages than these, the bar sets them closer together. */
 const FEW_PAGES = 5
@@ -160,7 +170,11 @@ const FEW_PAGES = 5
 function SeriesNavigation(): ReactElement {
   const t = useT()
   const params = useSeriesParams()
-  const links = usePageLinks(NAV, ONE_PIECE_NAV, HUNTER_NAV)
+  const links = usePageLinks(NAV, {
+    hunter: HUNTER_NAV,
+    onePiece: ONE_PIECE_NAV,
+    thrones: THRONES_NAV,
+  })
   const boxRef = useRef<HTMLElement>(null)
   useRevealedPage(boxRef, useRouter())
   const closer = links.length > FEW_PAGES

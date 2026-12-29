@@ -70,6 +70,8 @@ describe('HomeWelcome', () => {
         ...(seasons ? ['/game-of-thrones/en/arcs'] : []),
         // Both media read the factions (#2032).
         '/game-of-thrones/en/factions',
+        // The ranks page, in both media (#2505).
+        '/game-of-thrones/en/ranks',
       ])
     },
   )

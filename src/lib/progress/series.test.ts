@@ -120,13 +120,14 @@ describe('the series a link parameter sets the bookmark of', () => {
     expect(linkedSeries(path, filed)).toBe(HUNTER_X_HUNTER_SERIES)
   })
 
-  // Its seasons' pages, open since #2002.
-  it.each(['/game-of-thrones/en/arcs', '/game-of-thrones/it/arcs/season-2'])(
-    'is Game of Thrones on %s, a page it declares',
-    (path) => {
-      expect(linkedSeries(path, filed)).toBe(GAME_OF_THRONES_SERIES)
-    },
-  )
+  // Its seasons' pages, open since #2002, and its ranks page (#2505).
+  it.each([
+    '/game-of-thrones/en/arcs',
+    '/game-of-thrones/it/arcs/season-2',
+    '/game-of-thrones/it/ranks',
+  ])('is Game of Thrones on %s, a page it declares', (path) => {
+    expect(linkedSeries(path, filed)).toBe(GAME_OF_THRONES_SERIES)
+  })
 
   it.each([
     '/hunter-x-hunter/en/fruits',

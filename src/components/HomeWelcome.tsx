@@ -40,10 +40,17 @@ const PAGES: PageEntry<CommonKey | TranslationKey>[] = [
   },
 ]
 
+/** The ranks page, in the words of each series that has it. */
+const RANKS_PAGE = {
+  page: 'ranks',
+  to: '/$series/$locale/ranks',
+  label: 'ranks.title',
+} as const
+
 /** One Piece's own pages, in its words. */
 const ONE_PIECE_PAGES: PageEntry<TranslationKey<'one-piece'>>[] = [
   { page: 'fruits', to: '/$series/$locale/fruits', label: 'fruits.title' },
-  { page: 'ranks', to: '/$series/$locale/ranks', label: 'ranks.title' },
+  RANKS_PAGE,
   { page: 'filler', to: '/$series/$locale/filler', label: 'filler.title' },
 ]
 
@@ -54,7 +61,12 @@ const HUNTER_PAGES: PageEntry<TranslationKey<'hunter-x-hunter'>>[] = [
     to: '/$series/$locale/abilities',
     label: 'abilities.title',
   },
-  { page: 'ranks', to: '/$series/$locale/ranks', label: 'ranks.title' },
+  RANKS_PAGE,
+]
+
+/** Game of Thrones' own pages, in its words (#2505). */
+const THRONES_PAGES: PageEntry<TranslationKey<'game-of-thrones'>>[] = [
+  RANKS_PAGE,
 ]
 
 /**
@@ -69,7 +81,11 @@ export function HomeWelcome(): null | ReactElement {
   const { locale } = useLocale()
   const t = useT()
   const { series } = useSeriesParams()
-  const pages = usePageLinks(PAGES, ONE_PIECE_PAGES, HUNTER_PAGES)
+  const pages = usePageLinks(PAGES, {
+    hunter: HUNTER_PAGES,
+    onePiece: ONE_PIECE_PAGES,
+    thrones: THRONES_PAGES,
+  })
   const shown = useSyncExternalStore(subscribeWelcome, welcomeOwed, () => false)
 
   if (!shown) {

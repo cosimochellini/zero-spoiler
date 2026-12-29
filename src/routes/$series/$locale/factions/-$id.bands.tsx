@@ -70,6 +70,9 @@ function RanksLink({ id }: RanksLinkProps): ReactElement {
   const params = useSeriesParams()
   const onePiece = useSeriesT('one-piece')
   const hunter = useSeriesT('hunter-x-hunter')
+  const thrones = useSeriesT('game-of-thrones')
+  // Each series with the ranks page words the link in its own copy (#2505).
+  const words = onePiece ?? hunter ?? thrones
 
   return (
     <p>
@@ -79,7 +82,7 @@ function RanksLink({ id }: RanksLinkProps): ReactElement {
         to="/$series/$locale/ranks"
         {...stylex.props(recordStyles.backLink)}
       >
-        {onePiece?.('ranks.faction') ?? hunter?.('ranks.faction')} →
+        {words?.('ranks.faction')} →
       </Link>
     </p>
   )

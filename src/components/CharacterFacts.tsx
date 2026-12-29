@@ -52,8 +52,9 @@ export function CharacterFacts({
   // another series' page there is no such row.
   const onePiece = useSeriesT('one-piece')
   // So are the Nen type and the abilities Hunter x Hunter's; the seats of
-  // power are both series' rows, in each one's words.
+  // power are each ranks series' row, in each one's words.
   const hunter = useSeriesT('hunter-x-hunter')
+  const thrones = useSeriesT('game-of-thrones')
 
   const rows: [string, ReactNode][] = [
     [t('character.status'), statusRow(facts.status, t)],
@@ -62,6 +63,7 @@ export function CharacterFacts({
     [t('character.origin'), facts.origin],
     ...(onePiece === undefined ? [] : onePieceRows(facts, locale, onePiece)),
     ...(hunter === undefined ? [] : hunterRows(facts, hunter)),
+    ...(thrones === undefined ? [] : thronesRows(facts, thrones)),
   ]
   return (
     <FactLedger
@@ -141,7 +143,7 @@ function onePieceRows(
   t: SeriesTranslate<'one-piece'>,
 ): [string, ReactNode][] {
   return [
-    [t('character.ranks'), seatRow(facts.seats)],
+    seatsRow(facts, t),
     [t('character.devilFruit'), linkRow(facts.devilFruit, FRUIT_PAGE)],
     [t('character.bounty'), formatBounty(facts.bounty, locale, t)],
   ]
@@ -157,13 +159,32 @@ function hunterRows(
   t: SeriesTranslate<'hunter-x-hunter'>,
 ): [string, ReactNode][] {
   return [
-    [t('character.ranks'), seatRow(facts.seats)],
+    seatsRow(facts, t),
     [
       t('character.nen'),
       facts.nen === undefined ? undefined : t(`nen.${facts.nen}`),
     ],
     [t('character.abilities'), linkRow(facts.abilities, ABILITY_PAGE)],
   ]
+}
+
+/** Game of Thrones' rows: seats of power, after the origin (#2505). */
+function thronesRows(
+  facts: Facts,
+  t: SeriesTranslate<'game-of-thrones'>,
+): [string, ReactNode][] {
+  return [seatsRow(facts, t)]
+}
+
+/** The copy of a series with the ranks page, any of the three. */
+type RanksTranslate =
+  | SeriesTranslate<'game-of-thrones'>
+  | SeriesTranslate<'hunter-x-hunter'>
+  | SeriesTranslate<'one-piece'>
+
+/** The seats of power row, in the words of the series whose page it is. */
+function seatsRow(facts: Facts, t: RanksTranslate): [string, ReactNode] {
+  return [t('character.ranks'), seatRow(facts.seats)]
 }
 
 /**

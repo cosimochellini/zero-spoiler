@@ -109,7 +109,7 @@ export function factionRecord(
  * Only bands that stand where a list does (`drawnAsList`) leave drawings
  * behind, and link the ranks page when it lists the faction (`powerPage`):
  * from a faction past the demo, its section would not be there. A series with
- * no ranks page (Game of Thrones', #2032) links none.
+ * no ranks page links none.
  */
 export function factionBands(id: string, r: Reader): FactionBands | undefined {
   const faction = factionOf(id, r)

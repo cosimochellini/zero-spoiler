@@ -927,13 +927,14 @@ empty list. One Piece's and Game of Thrones' pages with nobody at all say so in
 a line to a reader with a bookmark (`faction.nobody`), the same whether or not a
 member is still to come: Game of Thrones' Iron Bank lists nobody at any point.
 It links the faction's section of the ranks page when the series has one and it
-lists the faction for the same reader (`powerPage`); Game of Thrones has none.
-The drawings past the first few of each band come through `loadDrawings`, except
-with no bookmark past the demo, where that call would not send the page's
-(#2385). A character's facts link the factions they belong to now that the
-reader has opened (`factionLinks`, the same rule): the affiliation line itself
-when it is a faction's name and nothing more, else a row of their own; a seat
-leaves out its body's name when that body is the one faction linked.
+lists the faction for the same reader (`powerPage`); Game of Thrones' factions
+link theirs once their body is filed (#2506–#2509). The drawings past the first
+few of each band come through `loadDrawings`, except with no bookmark past the
+demo, where that call would not send the page's (#2385). A character's facts
+link the factions they belong to now that the reader has opened (`factionLinks`,
+the same rule): the affiliation line itself when it is a faction's name and
+nothing more, else a row of their own; a seat leaves out its body's name when
+that body is the one faction linked.
 
 Content routes are `/<series>/<locale>/…`; `/<locale>` is the hub and hosts
 legal/privacy pages. Unknown series and locales return 404. A 404 without a
@@ -1047,7 +1048,7 @@ ranks page and on the seat links of a character who holds one of its seats
 `src/i18n/dictionaries/hunter-x-hunter/groups.ts` and reach a page the first way
 or the last. Game of Thrones' house and body names live in
 `src/i18n/dictionaries/game-of-thrones/groups.ts` and reach a page the first way
-(#2032). These tables are a series' `groups` in the registry
+or the last (#2032, #2505). These tables are a series' `groups` in the registry
 (`src/data/series/index.ts`), read through `groupLabel`
 (`src/server/archive/printed.server.ts`). One Piece's seas' names live in
 `src/i18n/dictionaries/one-piece/seas.ts` and reach the places page only for the
@@ -1245,18 +1246,27 @@ sent. Only `game-of-thrones/archive.ts` imports the geometry
 - The ranks page (`/{series}/{locale}/ranks`, `/power` until #1194, which
   `movedPageRedirect` in `src/lib/legacyRedirect.ts` answers with a 301 that
   keeps the query for every series with the page) draws the bodies of power. One
-  Piece and Hunter x Hunter have it (`Series.features.power`). Hunter x Hunter's
-  opened before its first body was filed (owner, #1442), and #1443 to #1447 file
-  its bodies one by one: a reader sees a body once a seat of it is held or
-  vacant, so with no bookmark the demo's end shows the Hunter Association's
-  Chairman (#1443), and before a body opens the page says nothing is open. The
-  bodies live one per module in `src/data/series/<folder>/power/`, listed in the
-  order of the page in `src/data/series/<folder>/power.ts`. Seat titles are a
-  word or two, so `scripts/archive-gate.power.mjs` looks for each module by its
-  longest hyphenated holder id of 9 or more characters, or, when it seats none,
-  by its longest English seat title of 12 or more, or, when no `value: '`
-  appears anywhere in it (the Ten Dons, #1446), by its longest description, the
-  same string as its description canary; a module with none of these is refused.
+  Piece, Hunter x Hunter and Game of Thrones have it (`Series.features.power`).
+  Hunter x Hunter's opened before its first body was filed (owner, #1442), and
+  #1443 to #1447 file its bodies one by one: a reader sees a body once a seat of
+  it is held or vacant, so with no bookmark the demo's end shows the Hunter
+  Association's Chairman (#1443), and before a body opens the page says nothing
+  is open. Game of Thrones' opened the same way, with no body (#2505); #2506 to
+  #2509 file its four. A holding, a seat's `told` or a body one medium alone
+  tells carries `source` (`Dated.source`), as an affiliation step does: its gate
+  carries it (`withFeatures`), so a reader of the other medium never reaches it
+  and the holder before it stays, on the ranks page and on the holder's own
+  page. A holding's source may only agree with its seat's and its body's
+  (`soleSource`). `bodyFaults` in `src/test/power.ts` holds each medium's
+  holders in their own order, so the show and the books may change a seat at
+  different points; `powerMedia.test.ts` pins both sides. The bodies live one
+  per module in `src/data/series/<folder>/power/`, listed in the order of the
+  page in `src/data/series/<folder>/power.ts`. Seat titles are a word or two, so
+  `scripts/archive-gate.power.mjs` looks for each module by its longest
+  hyphenated holder id of 9 or more characters, or, when it seats none, by its
+  longest English seat title of 12 or more, or, when no `value: '` appears
+  anywhere in it (the Ten Dons, #1446), by its longest description, the same
+  string as its description canary; a module with none of these is refused.
   `descriptionCanaries` adds a second canary per module, its longest quoted
   sentence of 60 or more characters, so every body needs a description of that
   length; `power/` is therefore left out of the prose-module test in
@@ -1350,6 +1360,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Records                | 490                                                                                     |
 | Characters             | 335                                                                                     |
 | Factions               | 18                                                                                      |
+| Bodies of power        | 0, with 0 seats                                                                         |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
 | Line drawings          | 496, one per record and 6 for the seasons' headings, plus 304 redrawings of 216 records |

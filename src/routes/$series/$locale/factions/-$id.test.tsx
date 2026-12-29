@@ -2,6 +2,8 @@ import { screen, within } from '@testing-library/react'
 import type { ReactElement } from 'react'
 import { describe, expect, it } from 'vitest'
 
+import type { PowerBody } from '~/data/features'
+import type { SeriesArchive } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import { GAME_OF_THRONES_SERIES, ONE_PIECE_SERIES } from '~/lib/progress/series'
@@ -10,6 +12,7 @@ import { readerFor } from '~/server/archive/reader.server'
 import { FACTION_ARCHIVE, FAMILY, TROUPE } from '~/test/factions'
 import { character, coveredRecord } from '~/test/fixtures'
 import { ep, renderUnderSeries } from '~/test/providers'
+import { loadedSeries } from '~/test/series'
 
 import { FactionBands, type FactionBandsProps } from './-$id.bands'
 import { FactionStage } from './-$id.stage'
@@ -174,6 +177,82 @@ describe('a faction’s page', () => {
       expect(container.outerHTML).not.toContain(FAMILY.name[locale])
       expect(container.outerHTML).not.toContain(FAMILY.id)
       expect(screen.getByRole('button')).toBeVisible()
+    },
+  )
+})
+
+/**
+ * A fixture Kingsguard body on Game of Thrones' own archive (#2505): Jaime
+ * Lannister holds its one seat from the Kingsguard's gate, in both media.
+ */
+const KINGSGUARD: PowerBody = {
+  id: 'kingsguard',
+  kind: 'council',
+  revealedAtEpisode: 1,
+  revealedAtChapter: 5,
+  description: [
+    {
+      episode: 1,
+      chapter: 5,
+      value: {
+        en: 'Fixture body of the Kingsguard. A fixture text long enough to pass the floor on length.',
+        it: 'Gruppo di prova della Guardia reale. Un testo di prova abbastanza lungo da superare il minimo.',
+      },
+    },
+  ],
+  seats: [
+    {
+      told: { revealedAtEpisode: 1, revealedAtChapter: 5 },
+      title: { en: 'Fixture Sword', it: 'Spada di prova' },
+      holders: [{ episode: 1, chapter: 5, value: 'jaime-lannister' }],
+    },
+  ],
+}
+
+const THRONES_ARCHIVE: SeriesArchive = (() => {
+  const { archive } = loadedSeries('game-of-thrones')
+
+  return {
+    ...archive,
+    features: { ...archive.features, power: { bodies: [KINGSGUARD] } },
+  }
+})()
+
+describe('a Game of Thrones faction’s page', () => {
+  it.each([
+    { locale: 'en', bookmark: ep(25), ranks: 'Who holds its ranks →' },
+    {
+      locale: 'it',
+      bookmark: { mode: 'chapter', chapter: 100 },
+      ranks: 'Chi ricopre le sue cariche →',
+    },
+  ] as const)(
+    'links its body on the ranks page in its own words ($locale, $bookmark.mode)',
+    async ({ bookmark, locale, ranks }) => {
+      const bands = factionBands(
+        'kingsguard',
+        readerFor(THRONES_ARCHIVE, bookmark, locale),
+      )
+
+      expect(bands?.ranks).toBe(true)
+
+      await renderUnderSeries(
+        <FactionBands
+          bands={bands ?? { covered: [], current: [], former: [] }}
+          id="kingsguard"
+        />,
+        {
+          bookmark,
+          locale,
+          path: `/game-of-thrones/${locale}/factions/kingsguard`,
+          series: GAME_OF_THRONES_SERIES,
+        },
+      )
+
+      expect(screen.getByRole('link', { name: ranks })).toHaveAttribute(
+        'href',
+        `/game-of-thrones/${locale}/ranks#ranks-kingsguard`,
+      )
     },
   )
 })
