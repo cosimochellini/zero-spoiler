@@ -4,7 +4,7 @@ import type { Holding, PowerBody, Seat } from '~/data/features'
 import type { SeriesArchive } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
-import type { Gated } from '~/lib/progress/spoiler'
+import type { Gated, Source } from '~/lib/progress/spoiler'
 import type { PowerPageView } from '~/lib/view/power'
 import { leaksOf } from '~/test/fog'
 import { bodyFaults } from '~/test/power'
@@ -179,17 +179,6 @@ describe('a seat the show and the books change apart', () => {
     )
   })
 
-  it('sends a show reader no seat the books alone tell, not even its count', () => {
-    for (const at of [1, SHOW_ONLY.episode, 73]) {
-      for (const locale of LOCALES) {
-        const served = JSON.stringify(pageOf(episode(at), { locale }))
-
-        expect(served).not.toContain(BOOKS_SEAT.title[locale])
-        expect(served).not.toContain('vacant')
-      }
-    }
-  })
-
   it('leaks nothing on either side of each change, in either medium', () => {
     const leaks = leaksOf(THRONES, LOADED_SERIES)
     const points = [
@@ -255,40 +244,114 @@ describe('a seat the show and the books change apart', () => {
   })
 })
 
-describe('a body one medium alone tells', () => {
-  const SHOW_BODY: PowerBody = {
-    ...BODY,
+/**
+ * Each medium, with a bookmark of its reader and one of the other's, and the
+ * holding of the split seat that this medium alone tells.
+ */
+const MEDIA = [
+  {
     source: 'episode',
-    seats: [{ ...SPLIT, holders: SPLIT.holders.slice(0, 2) }],
-  }
-  const archive = withBodies(SHOW_BODY)
+    own: (at: number): Bookmark => episode(at),
+    other: (at: number): Bookmark => chapter(at),
+    holding: SHOW_ONLY,
+    at: SHOW_ONLY.episode,
+    otherHolding: BOOKS_ONLY,
+  },
+  {
+    source: 'chapter',
+    own: (at: number): Bookmark => chapter(at),
+    other: (at: number): Bookmark => episode(at),
+    holding: BOOKS_ONLY,
+    at: BOOKS_ONLY.chapter,
+    otherHolding: SHOW_ONLY,
+  },
+] as const
 
-  it('is listed for its own medium’s reader', () => {
-    expect(seatsAt(episode(SHOW_ONLY.episode), archive)).toStrictEqual([
-      'barristan-selmy',
-    ])
+/** The counts at which a reader of the other medium is asked. */
+const OTHER_COUNTS = [1, 5, 25, 60, 140, 344]
+
+/** A body both media tell, with a seat this medium alone tells, vacant. */
+function withLoneSeat(source: Source): SeriesArchive {
+  const [eddard = SHOW_ONLY] = SPLIT.holders
+
+  return withBodies({
+    ...BODY,
+    seats: [
+      { ...SPLIT, holders: [eddard] },
+      { ...BOOKS_SEAT, told: { ...BOTH, source } },
+    ],
   })
+}
 
-  it('is no body at all for the other medium’s reader, not even a fogged one', () => {
-    for (const at of [1, BOOKS_ONLY.chapter, 344]) {
-      expect(pageOf(chapter(at), { archive })).toStrictEqual({ bodies: [] })
-    }
-  })
+/** A body this medium alone tells, its seat changed by this medium's holding. */
+function loneBody(source: Source, holding: Holding): PowerBody {
+  const [eddard = holding] = SPLIT.holders
 
-  // The faction page links the body's section only where the ranks page
-  // lists it (#2032): for the show's reader, never the books'.
-  it('links the faction page to the ranks for its own medium’s reader alone', () => {
-    expect(ranksAt(episode(SHOW_ONLY.episode), archive)).toBe(true)
-    expect(ranksAt(chapter(BOOKS_ONLY.chapter), archive)).toBeUndefined()
-    // A body both media tell: linked for the books' reader too.
+  return { ...BODY, source, seats: [{ ...SPLIT, holders: [eddard, holding] }] }
+}
+
+describe.each(MEDIA)(
+  'a seat the $source alone tells',
+  ({ source, own, other }) => {
+    const archive = withLoneSeat(source)
+
+    it('is counted for its own medium’s reader', () => {
+      expect(seatsAt(own(5), archive)).toStrictEqual(['eddard-stark', 'vacant'])
+    })
+
+    it('never reaches the other medium’s reader, not even its count', () => {
+      // From the gate both seats share: the other reader meets the body then.
+      for (const at of OTHER_COUNTS.slice(1)) {
+        for (const locale of LOCALES) {
+          const served = JSON.stringify(pageOf(other(at), { archive, locale }))
+
+          expect(served, String(at)).not.toContain(BOOKS_SEAT.title[locale])
+          expect(served, String(at)).not.toContain('vacant')
+        }
+      }
+    })
+  },
+)
+
+describe.each(MEDIA)(
+  'a body the $source alone tells',
+  ({ source, own, other, holding, at, otherHolding }) => {
+    const archive = withBodies(loneBody(source, holding))
+
+    it('is listed for its own medium’s reader, with its holder', () => {
+      expect(seatsAt(own(at), archive)).toStrictEqual([holding.value])
+    })
+
+    it('is no body at all for the other medium’s reader, not even a fogged one', () => {
+      for (const count of OTHER_COUNTS) {
+        expect(pageOf(other(count), { archive }), String(count)).toStrictEqual({
+          bodies: [],
+        })
+      }
+    })
+
+    // The faction page links the body's section only where the ranks page
+    // lists it (#2032): for this medium's reader, never the other's.
+    it('links the faction page to the ranks for its own medium’s reader alone', () => {
+      expect(ranksAt(own(at), archive)).toBe(true)
+      for (const count of OTHER_COUNTS) {
+        expect(ranksAt(other(count), archive), String(count)).toBeUndefined()
+      }
+    })
+
+    it('may not seat a holding only the other medium tells', () => {
+      const mixed = withBodies(loneBody(source, otherHolding))
+
+      expect(() => pageOf(own(1), { archive: mixed })).toThrow(
+        'two different sources',
+      )
+    })
+  },
+)
+
+describe('a body both media tell', () => {
+  it('links the faction page to the ranks for either medium’s reader', () => {
+    expect(ranksAt(episode(SHOW_ONLY.episode), ARCHIVE)).toBe(true)
     expect(ranksAt(chapter(100), ARCHIVE)).toBe(true)
-  })
-
-  it('may not seat a holding only the other medium tells', () => {
-    const mixed = withBodies({ ...SHOW_BODY, seats: [SPLIT] })
-
-    expect(() => pageOf(episode(1), { archive: mixed })).toThrow(
-      'two different sources',
-    )
   })
 })

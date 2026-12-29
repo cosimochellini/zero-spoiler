@@ -82,8 +82,9 @@ const SHARED_BY_SOME = new Set(['faction.nobody'])
 describe('each series’ own copy', () => {
   it('shares no key with another series but the common ones and the ranks page', () => {
     // A later copy spread over an earlier one would silently change a key
-    // for the first series. The ranks page's keys are One Piece's and Hunter
-    // x Hunter's, each in its own copy (#1442), and so is `SHARED_BY_SOME`.
+    // for the first series. The ranks page's keys are One Piece's, Hunter x
+    // Hunter's and Game of Thrones', each in its own copy (#1442, #2505), and
+    // so is `SHARED_BY_SOME`.
     const owners = new Map<string, string>()
     for (const [slug, copy] of Object.entries(COPIES)) {
       for (const key of Object.keys(copy.en)) {

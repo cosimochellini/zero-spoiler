@@ -927,13 +927,14 @@ empty list. One Piece's and Game of Thrones' pages with nobody at all say so in
 a line to a reader with a bookmark (`faction.nobody`), the same whether or not a
 member is still to come: Game of Thrones' Iron Bank lists nobody at any point.
 It links the faction's section of the ranks page when the series has one and it
-lists the faction for the same reader (`powerPage`); Game of Thrones has none.
-The drawings past the first few of each band come through `loadDrawings`, except
-with no bookmark past the demo, where that call would not send the page's
-(#2385). A character's facts link the factions they belong to now that the
-reader has opened (`factionLinks`, the same rule): the affiliation line itself
-when it is a faction's name and nothing more, else a row of their own; a seat
-leaves out its body's name when that body is the one faction linked.
+lists the faction for the same reader (`powerPage`); Game of Thrones' factions
+link theirs once their body is filed (#2506–#2509). The drawings past the first
+few of each band come through `loadDrawings`, except with no bookmark past the
+demo, where that call would not send the page's (#2385). A character's facts
+link the factions they belong to now that the reader has opened (`factionLinks`,
+the same rule): the affiliation line itself when it is a faction's name and
+nothing more, else a row of their own; a seat leaves out its body's name when
+that body is the one faction linked.
 
 Content routes are `/<series>/<locale>/…`; `/<locale>` is the hub and hosts
 legal/privacy pages. Unknown series and locales return 404. A 404 without a
@@ -1047,7 +1048,7 @@ ranks page and on the seat links of a character who holds one of its seats
 `src/i18n/dictionaries/hunter-x-hunter/groups.ts` and reach a page the first way
 or the last. Game of Thrones' house and body names live in
 `src/i18n/dictionaries/game-of-thrones/groups.ts` and reach a page the first way
-(#2032). These tables are a series' `groups` in the registry
+or the last (#2032, #2505). These tables are a series' `groups` in the registry
 (`src/data/series/index.ts`), read through `groupLabel`
 (`src/server/archive/printed.server.ts`). One Piece's seas' names live in
 `src/i18n/dictionaries/one-piece/seas.ts` and reach the places page only for the

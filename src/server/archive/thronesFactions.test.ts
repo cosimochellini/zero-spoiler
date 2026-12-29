@@ -17,6 +17,7 @@ import {
 import { loadedSeries } from '~/test/series'
 
 import { factionBands } from './factions.server'
+import { powerPage } from './power.server'
 import type { Reader } from './reader.server'
 
 /**
@@ -523,6 +524,22 @@ const bandsAt = (
   count: number,
 ): FactionBands | undefined => factionBands(id, readerAt(unit, count))
 
+/**
+ * The factions whose page links the ranks page where that page does not list
+ * them, or does not link it where it does, at one reader.
+ */
+function linkFaults(r: Reader): string[] {
+  const listed = new Set(powerPage(r).bodies.map(({ id }) => id))
+
+  const wrong = GATES.filter(([id]) => {
+    const bands = factionBands(id, r)
+
+    return (bands?.ranks === true) !== (bands !== undefined && listed.has(id))
+  })
+
+  return wrong.map(([id]) => `${id} links the ranks page wrongly`)
+}
+
 describe('the faction pages of Game of Thrones (#2032)', () => {
   // A page opens at its gate in each medium, and is under fog one before.
   it.each(
@@ -535,18 +552,19 @@ describe('the faction pages of Game of Thrones (#2032)', () => {
     expect(bandsAt(id, unit, gate)).toBeDefined()
   })
 
-  // The series has no ranks page (#2072): no page may link one.
-  it.each(FACTION_UNITS)('link no ranks page at any count (%s)', (unit) => {
-    const last = unit === 'episode' ? TAGGED.episode : TAGGED.chapter
-    for (const [id] of GATES) {
+  // A page links the ranks page exactly where that page lists the faction's
+  // body (#2505), at every count: none until #2506 to #2509 file a body.
+  it.each(FACTION_UNITS)(
+    'link the ranks page only where it lists them (%s)',
+    (unit) => {
+      const last = unit === 'episode' ? TAGGED.episode : TAGGED.chapter
       for (let count = 1; count <= last; count += 1) {
-        expect(
-          bandsAt(id, unit, count)?.ranks,
-          `${id} ${String(count)}`,
-        ).toBeUndefined()
+        const faults = linkFaults(readerAt(unit, count))
+
+        expect(faults, String(count)).toStrictEqual([])
       }
-    }
-  })
+    },
+  )
 
   // The Iron Bank lists nobody, so its page says so; the Golden Company
   // lists nobody to a reader of the show.

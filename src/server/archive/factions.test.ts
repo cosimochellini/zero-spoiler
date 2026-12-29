@@ -675,7 +675,8 @@ describe('a faction’s page', () => {
     },
   )
 
-  // Game of Thrones has no ranks page (#2032): a body would link nowhere.
+  // A series with no ranks page (`features.power` off): a body would link
+  // nowhere.
   it.each(UNITS)(
     'links no ranks page in a series that has none (%s)',
     (unit) => {
