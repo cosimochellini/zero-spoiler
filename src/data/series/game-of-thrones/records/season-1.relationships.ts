@@ -33852,8 +33852,8 @@ const meereen6 = {
     character: 'hizdahr-zo-loraq',
     type: { en: 'Betrothed', it: 'Promesso sposo' },
     summary: {
-      en: 'Her betrothed. Over dinner Hizdahr tells her that Yunkai will make peace for a price and the freedom to go on trading slaves.',
-      it: 'Il suo promesso sposo. A cena Hizdahr le dice che Yunkai farà la pace in cambio di un compenso e della libertà di continuare a commerciare schiavi.',
+      en: 'Her betrothed. While they wait to dine, Hizdahr tells her that Yunkai will make peace for a price and the freedom to trade in slaves again.',
+      it: 'Il suo promesso sposo. Mentre aspettano la cena, Hizdahr le dice che Yunkai farà la pace in cambio di un compenso e della libertà di tornare a commerciare schiavi.',
     },
   },
   daeQuentyn315: {
