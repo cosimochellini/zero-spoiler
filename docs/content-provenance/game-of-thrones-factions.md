@@ -1179,8 +1179,9 @@ whole (ruling 8). Stage 5's row (Obara, 53 / 344) is done here.
 
 The pages open to readers of both media: `features.factionPages` in
 `src/lib/progress/series.ts`. The copy calls them "Factions" / "Fazioni", not
-"Houses": seven of the eighteen are bodies, and a member's row, a page's kind
-and a social card would otherwise call the Iron Bank a house. The index's lede
+"Houses", in the bar, the index and on each page (owner, 2026-12-29, on #2510):
+seven of the eighteen are bodies, and a member's row, a page's kind and a social
+card would otherwise call the Iron Bank a house. The index's meta description
 names the Night's Watch alone, the one faction open at episode 1 and chapter 1,
 since a series' copy reaches every page at every bookmark. Each page has its
 social card (`npm run og:images`), the line under the name being the kind. A
