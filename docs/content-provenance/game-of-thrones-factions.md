@@ -845,7 +845,7 @@ The members tagged in stage 5: season 5 and _A Feast for Crows_ (episodes 41–5
 chapters 226–271). The scope is every character filed in
 `src/data/series/game-of-thrones/records/season-5.ts`, plus the rows of stage
 1's "Deferred" table that fall in this stage (Lancel, Tyrion's show entry,
-Varys's show entry), in `season-1.ts`. Stages 2 and 3 defer none to it. Each tag
+Varys's show entry), in `season-1.ts`. Stages 2 to 4 defer none to it. Each tag
 sits on an affiliation entry the files already held, so it opens with the
 entry's own episode and chapter, at the scene the record sets gave it (#1842 to
 #1849, #1874, #1990). That scene is in the comment above the record or the step,
