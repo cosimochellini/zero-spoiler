@@ -97,7 +97,8 @@ export const LOAD_FONTS = `(async () => {
     if (text === '') continue
     const style = getComputedStyle(element)
     const font = [style.fontStyle, style.fontWeight, style.fontSize, style.fontFamily].join(' ')
-    const faces = await document.fonts.load(font, text)
+    // A face that fails to load rejects: it is as missing as one that never came.
+    const faces = await document.fonts.load(font, text).catch(() => [])
     if (faces.length === 0 || !document.fonts.check(font, text)) {
       missing.push(font + ': ' + text)
     }
@@ -123,6 +124,31 @@ export async function loadFonts(page, file) {
 }
 
 /**
+ * Draws one picture in the tab: its page, then its fonts, then its name
+ * fitted to them, then the file.
+ * @param {{ setViewport: (viewport: object) => Promise<unknown>, setContent: (html: string) => Promise<unknown>, evaluate: (script: string) => Promise<unknown>, screenshot: (options: { path: string, type: 'png' }) => Promise<unknown> }} page The tab.
+ * @param {Picture} picture What to draw.
+ * @param {string} fonts The fonts' rules, as a style element.
+ * @param {string} folder Where the site's files are (`public/`).
+ * @returns {Promise<void>} Once the file is written.
+ */
+export async function drawPicture(page, picture, fonts, folder = PUBLIC) {
+  await page.setViewport({
+    width: picture.width,
+    height: picture.height,
+    deviceScaleFactor: SCALE,
+  })
+  await page.setContent(
+    picture.html.replace('<style>', () => `${fonts}<style>`),
+  )
+  await loadFonts(page, picture.file)
+  await page.evaluate(FIT_NAME)
+  const file = path.join(folder, picture.file)
+  mkdirSync(path.dirname(file), { recursive: true })
+  await page.screenshot({ path: file, type: 'png' })
+}
+
+/**
  * Draws the pictures with one Chrome tab.
  * @param {Picture[]} pictures What to draw.
  * @returns {Promise<void>} Once every file is written.
@@ -133,19 +159,7 @@ async function draw(pictures) {
   await using browser = await launch({ executablePath: chromePath() })
   const page = await browser.newPage()
   for (const [index, picture] of pictures.entries()) {
-    await page.setViewport({
-      width: picture.width,
-      height: picture.height,
-      deviceScaleFactor: SCALE,
-    })
-    await page.setContent(
-      picture.html.replace('<style>', () => `${fonts}<style>`),
-    )
-    await loadFonts(page, picture.file)
-    await page.evaluate(FIT_NAME)
-    const file = path.join(PUBLIC, picture.file)
-    mkdirSync(path.dirname(file), { recursive: true })
-    await page.screenshot({ path: file, type: 'png' })
+    await drawPicture(page, picture, fonts)
     if ((index + 1) % 100 === 0) {
       process.stdout.write(`${index + 1}/${pictures.length}\n`)
     }

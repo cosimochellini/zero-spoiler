@@ -4,11 +4,15 @@
 // `test.globals`: this file is linted as plain JavaScript, where ESLint's
 // `no-undef` has no TypeScript program to learn the Vitest globals from.
 import { createHash } from 'node:crypto'
+import { mkdtempSync, rmSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import path from 'node:path'
 import { runInNewContext } from 'node:vm'
 import { beforeAll, describe, expect, it } from 'vitest'
 
 import { importArchive } from './archive-loader.mjs'
 import {
+  drawPicture,
   LOAD_FONTS,
   loadFonts,
   publishedPictures,
@@ -500,12 +504,14 @@ describe('a run’s work', () => {
 const COLUMN = 288
 
 /**
- * A card's name as `FIT_NAME` measures it: one line as wide as its size, at
- * `width` pixels when set at 46px, wrapped in the text column.
+ * A card's name as `FIT_NAME` measures it: as wide as its size, at `width`
+ * pixels when set at 46px, wrapped in the text column; on `lines` lines at a
+ * given size.
  * @param {number} width The name's width at 46px.
+ * @param {(size: number) => number} lines How many lines it takes at a size.
  * @returns {{ style: { fontSize: string }, size: () => number, scrollWidth: number, clientWidth: number, getBoundingClientRect: () => { height: number } }} The element.
  */
-function nameElement(width) {
+function nameElement(width, lines = () => 1) {
   const name = {
     style: { fontSize: '' },
     size: () =>
@@ -516,7 +522,9 @@ function nameElement(width) {
       return Math.max(COLUMN, (width * name.size()) / 46)
     },
     clientWidth: COLUMN,
-    getBoundingClientRect: () => ({ height: name.size() * 1.04 }),
+    getBoundingClientRect: () => ({
+      height: name.size() * 1.04 * lines(name.size()),
+    }),
   }
   return name
 }
@@ -555,30 +563,77 @@ describe('a long name', () => {
     expect(fitted(nameElement(200))).toBe(46)
     expect(fitted(nameElement(4000))).toBe(24)
   })
+
+  it('shrinks while it takes three lines, though every line fits the column', () => {
+    const name = nameElement(COLUMN, (size) => (size > 40 ? 3 : 2))
+
+    expect(name.scrollWidth).toBe(name.clientWidth)
+    expect(fitted(name)).toBe(40)
+  })
 })
 
+/** Two pieces of text on a page, each with its own computed font. */
+const TEXTS = [
+  {
+    element: { childNodes: [{ nodeType: 3, data: ' Gerrick ' }] },
+    style: {
+      fontStyle: 'normal',
+      fontWeight: '800',
+      fontSize: '46px',
+      fontFamily: '"Bricolage Grotesque", sans-serif',
+    },
+    font: 'normal 800 46px "Bricolage Grotesque", sans-serif',
+    text: 'Gerrick',
+  },
+  {
+    element: {
+      childNodes: [
+        { nodeType: 3, data: 'Wildling' },
+        { nodeType: 1 },
+        { nodeType: 3, data: ' king' },
+      ],
+    },
+    style: {
+      fontStyle: 'normal',
+      fontWeight: '400',
+      fontSize: '21px',
+      fontFamily: '"Instrument Sans", sans-serif',
+    },
+    font: 'normal 400 21px "Instrument Sans", sans-serif',
+    text: 'Wildling king',
+  },
+]
+
 /**
- * Runs `LOAD_FONTS` on a page of one line of text.
- * @param {boolean} loads Whether its face loads.
- * @returns {Promise<string[]>} What is still missing.
+ * Runs `LOAD_FONTS` on a page of the two pieces of text (`TEXTS`).
+ * @param {'loads' | 'never comes' | 'fails'} face What loading a face does.
+ * @returns {Promise<{ missing: string[], selectors: string[], loads: string[][] }>} What is still missing, and what the script asked the page.
  */
-async function missingOn(loads) {
-  const element = { childNodes: [{ nodeType: 3, data: 'Wildling' }] }
-  const style = {
-    fontStyle: 'normal',
-    fontWeight: '400',
-    fontSize: '21px',
-    fontFamily: '"Instrument Sans", sans-serif',
-  }
+async function fontsOn(face) {
+  const selectors = []
+  const loads = []
   const missing = await runInTab(LOAD_FONTS, {
     document: {
-      querySelectorAll: () => [element],
-      fonts: { load: async () => (loads ? [{}] : []), check: () => loads },
+      querySelectorAll: (selector) => {
+        selectors.push(selector)
+        return TEXTS.map(({ element }) => element)
+      },
+      fonts: {
+        load: async (font, text) => {
+          loads.push([font, text])
+          if (face === 'fails') {
+            throw new Error('NetworkError')
+          }
+          return face === 'loads' ? [{}] : []
+        },
+        check: () => face === 'loads',
+      },
     },
-    getComputedStyle: () => style,
+    getComputedStyle: (element) =>
+      TEXTS.find((piece) => piece.element === element)?.style,
   })
   // Copied out of the script's own realm, whose arrays are not this one's.
-  return [.../** @type {string[]} */ (missing)]
+  return { missing: [.../** @type {string[]} */ (missing)], selectors, loads }
 }
 
 /**
@@ -590,12 +645,52 @@ function tabMissing(missing) {
   return { evaluate: async () => missing }
 }
 
+/**
+ * A tab that logs each step it is asked for, and whose fonts script answers
+ * with what is missing.
+ * @param {string[]} missing What the fonts script answers.
+ * @returns {{ steps: string[], setViewport: () => Promise<void>, setContent: (html: string) => Promise<void>, evaluate: (script: string) => Promise<unknown>, screenshot: (options: { path: string }) => Promise<void> }} The tab.
+ */
+function loggingTab(missing) {
+  const steps = []
+  return {
+    steps,
+    setViewport: async () => {
+      steps.push('viewport')
+    },
+    setContent: async (html) => {
+      steps.push(`content ${html}`)
+    },
+    evaluate: async (script) => {
+      if (script === LOAD_FONTS) {
+        steps.push('fonts')
+        return missing
+      }
+      steps.push(script === FIT_NAME ? 'fit' : 'other script')
+      return undefined
+    },
+    screenshot: async ({ path: file }) => {
+      steps.push(`shot ${file}`)
+    },
+  }
+}
+
 describe('a picture’s fonts', () => {
-  it('are loaded for every piece of text before it is drawn', async () => {
-    await expect(missingOn(true)).resolves.toStrictEqual([])
-    await expect(missingOn(false)).resolves.toStrictEqual([
-      'normal 400 21px "Instrument Sans", sans-serif: Wildling',
-    ])
+  it('are loaded for every piece of text, each in its own computed font, before it is drawn', async () => {
+    const { missing, selectors, loads } = await fontsOn('loads')
+
+    expect(missing).toStrictEqual([])
+    expect(selectors).toStrictEqual(['body *'])
+    expect(loads).toStrictEqual(TEXTS.map(({ font, text }) => [font, text]))
+  })
+
+  it('are missing when a face never comes, or fails to load', async () => {
+    const expected = TEXTS.map(({ font, text }) => `${font}: ${text}`)
+
+    await expect(fontsOn('never comes')).resolves.toMatchObject({
+      missing: expected,
+    })
+    await expect(fontsOn('fails')).resolves.toMatchObject({ missing: expected })
   })
 
   it('stop the draw when one has not loaded (#2476)', async () => {
@@ -605,5 +700,42 @@ describe('a picture’s fonts', () => {
     await expect(
       loadFonts(tabMissing(['400 21px Instrument Sans: A']), '/og/a.png'),
     ).rejects.toThrow(/\/og\/a\.png: a font did not load/u)
+  })
+})
+
+describe('drawing a picture', () => {
+  const picture = {
+    file: '/og/x/a.png',
+    hash: 'h',
+    width: 600,
+    height: 315,
+    html: '<html><head><style>p{}</style></head></html>',
+  }
+
+  it('sets the page with its fonts, loads them, fits the name, then writes the file', async () => {
+    const folder = mkdtempSync(path.join(tmpdir(), 'og-'))
+    const tab = loggingTab([])
+    try {
+      await drawPicture(tab, picture, '<style>@font-face{}</style>', folder)
+    } finally {
+      rmSync(folder, { recursive: true })
+    }
+
+    expect(tab.steps).toStrictEqual([
+      'viewport',
+      'content <html><head><style>@font-face{}</style><style>p{}</style></head></html>',
+      'fonts',
+      'fit',
+      `shot ${path.join(folder, 'og', 'x', 'a.png')}`,
+    ])
+  })
+
+  it('writes no file when a font has not loaded', async () => {
+    const tab = loggingTab(['400 21px Instrument Sans: A'])
+
+    await expect(drawPicture(tab, picture, '', tmpdir())).rejects.toThrow(
+      /a font did not load/u,
+    )
+    expect(tab.steps.at(-1)).toBe('fonts')
   })
 })
