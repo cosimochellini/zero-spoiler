@@ -2148,6 +2148,19 @@ export const GAME_OF_THRONES_STAGE_5_SOURCES = {
       note: 'Jaime VII (Chapter 44): Edwyn’s news that Ryman and his whole retinue were hanged by Lady Stoneheart near Fairmarket, Edwyn blaming Jaime though he cares nothing for his father’s death, Edwyn now heir to the Twins, and Jaime’s concern that the outlaws grow bolder to kill Lord Walder’s heir a day’s ride from the Twins. The story tells the death of his `deceased` step at 58 / 270, at its pair.',
     },
   },
+  // Randyll Tarly's stage-5 book chapters (#2498); his stage-2 notes are in
+  // chronicle-sources-got.mjs and his sixth-stage ones in
+  // chronicle-sources-got-6.mjs.
+  'randyll-tarly': {
+    '56:240': {
+      source: RIVER5_240,
+      note: 'Brienne III (Chapter 14), cached synopsis: Maidenpool largely rebuilt under Randyll’s stern rule, Hyle taking Brienne to him at the fishmarket as he passes sentence, his question about Renly’s death and his wish to send her home to Tarth, Jaime’s writ in the king’s name and the search for Sansa, his reply that Sansa is in neither Maidenpool nor the Vale with Lysa Arryn dead, and Brienne’s memory of Highgarden: Randyll hearing of the wager from his son, stopping it, and telling her she was to blame, as a young woman does not belong among soldiers. The command matches his role step at 56 / 240. Randyll’s show gate, 56, is later than every episode that lists the chapter, so it orders it. The son is left unnamed, as he has no record.',
+    },
+    '57:251': {
+      source: RIVER5_251,
+      note: 'Brienne V (Chapter 25), cached synopsis: Hyle reporting to Randyll that Brienne has slain three of the Brave Companions, Randyll again telling her to give up acting the knight, her refusal to stop looking for Sansa, Hyle’s word the next morning that Beric’s men did not raid the Saltpans, and that Randyll put that tale about to set the common people against Beric, and Hyle’s leaving Tarly’s service. “The Broken Man” (57) lists the chapter and orders it, as it does Hyle’s and Brienne’s stories at 57 / 251.',
+    },
+  },
   'hyle-hunt': {
     '42:240': {
       source: RIVER5_240,
