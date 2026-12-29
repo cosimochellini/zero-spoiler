@@ -1,5 +1,6 @@
 import type { PowerBody } from '~/data/features'
 
+import { NIGHTS_WATCH } from './power/nights-watch'
 import type { ThronesVocabulary } from './records/saga'
 
 /**
@@ -14,4 +15,4 @@ import type { ThronesVocabulary } from './records/saga'
  * medium tells carries its `source`, and a reader of the other never reaches
  * it (`withFeatures`, `Reveal.sees`), so the holder before it stays.
  */
-export const BODIES: PowerBody<ThronesVocabulary>[] = []
+export const BODIES: PowerBody<ThronesVocabulary>[] = [NIGHTS_WATCH]
