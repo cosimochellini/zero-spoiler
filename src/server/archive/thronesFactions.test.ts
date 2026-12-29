@@ -167,7 +167,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['wex-pyke', [], [98]],
     ['black-lorren', [], [124, 143]],
     // Stage 5 (#2030).
-    ['euron-greyjoy', [55], [244]],
+    ['euron-greyjoy', [55, 72], [244]],
   ],
   'house-lannister': [
     ['cersei-lannister', [1, 72], [5]],
@@ -485,7 +485,7 @@ describe('the factions of Game of Thrones', () => {
       'house-targaryen': '0/3/0',
       'kingsguard': '1/6/0',
       'house-arryn': '2/2/0',
-      'house-greyjoy': '3/3/0',
+      'house-greyjoy': '2/4/0',
       'house-tyrell': '0/4/0',
       'house-tully': '1/4/0',
       'house-frey': '2/4/0',
