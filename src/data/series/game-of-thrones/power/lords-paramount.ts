@@ -167,6 +167,9 @@ export const LORDS_PARAMOUNT: PowerBody<ThronesVocabulary> = {
           source: 'episode',
           value: 'olenna-tyrell',
         },
+        // Dead at Highgarden: "The Queen's Justice" (episode 63), the show's
+        // alone, her status step in `records/season-3.ts`.
+        { episode: 63, chapter: 344, source: 'episode', value: null },
       ],
     },
     {
