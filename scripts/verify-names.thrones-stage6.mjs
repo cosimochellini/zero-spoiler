@@ -47,6 +47,8 @@ export const THRONES_STAGE_6_KEPT = {
   // 2026-12-25), not checked against a printed Mondadori edition.
   'wun-weg-wun-dar-wun': 'Wun Weg Wun Dar Wun',
   'leathers': 'Leathers',
+  // #2508: no Italian Wikipedia section; the name is kept (owner check).
+  'jack-bulwer': 'Jack Bulwer',
   'alys-karstark': 'Alys Karstark',
   'sigorn': 'Sigorn',
   'patrek-of-kings-mountain': 'Patrek della Montagna del Re',

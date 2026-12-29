@@ -11410,5 +11410,24 @@
       "#2024: the gilded skull on a spear is the books’ (the company carries its dead captains’ skulls); whether the show shows it was not checked.",
       "#2024: drawn by eye from the wikis’ descriptions; no frame was viewed."
     ]
+  },
+  "jack-bulwer": {
+    "sources": [
+      "https://awoiaf.westeros.org/index.php/Jack_Bulwer",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_28",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_31",
+      "https://iceandfire.fandom.com/wiki/Jack_Bulwer",
+      "https://gameofthrones.fandom.com/wiki/Jack_Bulwer",
+      "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper"
+    ],
+    "unverified": [
+      "Book gate 300 (#2508): Jon VI (Chapter 28), where Jon sends out three rangings and one is Black Jack Bulwer's (cached synopsis). No page read quotes his name in dialogue, so the record takes the safe later chapter, the one his First Ranger holding opens at. Owner check: he is seen earlier, named in the synopses' narration, in A Storm of Swords Chapter 64 (site 208), A Feast for Crows Chapter 5 (site 231) and A Dance with Dragons Chapter 7 (site 279).",
+      "First Ranger: A Wiki of Ice and Fire's Jack Bulwer page cites only A Dance with Dragons' appendix for the title; no chapter read names him First Ranger. The role and the seat open at his gate (#2508, coordinator ruling).",
+      "Books only: the show has him in \"The Mountain and the Viper\" (episode 38), where he dies at Mole's Town, and names him only in dialogue no synopsis gives (Grenn's \"Black Jack\", in the Game of Thrones Wiki's Jack Bulwer page's quote; the page's prose and the episode's synopsis never name him, and the wiki marks \"Bulwer\" as the books' conjecture); pending. The episode only orders the record, by the step rule 51 + ⌊10 × (300 − 272) ÷ 73⌋ = 54, since no season-6 episode lists Jon VI.",
+      "Death 303: Melisandre I (Chapter 31), cached synopsis: Jon with his head and two others' impaled on spears. Episode 55 orders it by the same step rule.",
+      "Italian: the Italian Game of Thrones Wiki's page is titled Jack Bulwer; not checked against a printed Mondadori edition.",
+      "Drawing (#2508): a ranger's hooded black cloak with the hood empty, then three spears stood up at night from 303 (art/wall.ts). The books give him no object of his own; the shapes are drawn by eye, and no page or frame was viewed. Grade B: flat, a stand-in for the Watch's black.",
+      "Chronicles (#2508): 2 book stories rest on A Wiki of Ice and Fire's cached synopses of Jon VI (Chapter 28) and Melisandre I (Chapter 31), and its Jack Bulwer page; the chapters' own text was not read."
+    ]
   }
 }

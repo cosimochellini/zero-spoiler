@@ -1688,6 +1688,22 @@ const wall = {
       it: 'La sorella di Dalla, tornata a Castello Nero, di cui si è invaghito.',
     },
   },
+  jbJon300: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who sends him beyond the Wall at the head of one of three rangings.',
+      it: 'Il Lord Comandante, che lo manda oltre la Barriera a capo di una delle tre perlustrazioni.',
+    },
+  },
+  jbSam300: {
+    character: 'samwell-tarly',
+    type: { en: 'Brother he escorted', it: 'Confratello scortato' },
+    summary: {
+      en: 'The brother he and his rangers escorted from Castle Black toward Eastwatch, with Maester Aemon.',
+      it: 'Il confratello che lui e i suoi ranger hanno scortato da Castello Nero verso Forte Orientale, con maestro Aemon.',
+    },
+  },
 } satisfies Record<string, Relationship>
 
 /**
@@ -2484,6 +2500,15 @@ export const season6Relationships = {
       chapter: 311,
       source: 'chapter',
       value: [wall.leJon311, wall.leBowen311, wall.leWunWun311],
+    },
+  ],
+  // Books only: Jon VI (300), his gate.
+  'jack-bulwer': [
+    {
+      episode: 54,
+      chapter: 300,
+      source: 'chapter',
+      value: [wall.jbJon300, wall.jbSam300],
     },
   ],
   // Books only: Jon X (321), her gate.

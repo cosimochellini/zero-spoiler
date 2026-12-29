@@ -923,6 +923,7 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'eddison-tollett',
       'gerrick-kingsblood',
       'ghost-direwolf',
+      'jack-bulwer',
       'janos-slynt',
       'jon-snow',
       'leathers',

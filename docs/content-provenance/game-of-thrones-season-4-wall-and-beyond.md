@@ -217,9 +217,10 @@ Checked, not stepped:
 - **Named in battle lists only (Appearing):** Big Boil, Cellador, Clydas,
   Dornish Dilly, Easy, Dick Follard, Hairy Hal, Kegs, Meliana, Mully, Old and
   Young Henly, Owen the Oaf, Quort, Red Alyn of the Rosewood, Sky Blue Su, Spare
-  Boot, Spotted Pate of Maidenpool, Arron, Jack Bulwer, Emrick, Hareth, Zei,
-  Glendon Hewett, Wynton Stout, Tim Tangletongue, Quenn, Torwynd, Donnel Hill,
-  Ulmer of the Kingswood.
+  Boot, Spotted Pate of Maidenpool, Arron, Jack Bulwer (filed in the books at
+  300 with #2508; see the season-6 Wall inventory), Emrick, Hareth, Zei, Glendon
+  Hewett, Wynton Stout, Tim Tangletongue, Quenn, Torwynd, Donnel Hill, Ulmer of
+  the Kingswood.
 - **Collectives and descriptors:** the Thenns, the giants and mammoths, the
   mutineers, Craster's wives, Gilly's son and Mance's son (unnamed in the
   stage), Stannis's knights and riders.

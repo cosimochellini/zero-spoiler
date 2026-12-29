@@ -86,6 +86,7 @@ const EXPECTED: Record<string, Expected> = {
   },
   'game-of-thrones': {
     kinds: [
+      'about',
       'affiliation',
       'allRegions',
       'chronicle',
@@ -99,6 +100,7 @@ const EXPECTED: Record<string, Expected> = {
       'relationships[].summary',
       'relationships[].type',
       'role',
+      'seat',
       'summary',
       'visit',
     ],

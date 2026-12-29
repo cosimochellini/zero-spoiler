@@ -942,6 +942,21 @@ const STORIES: Row[] = [
     chapter: 311,
     title: 'Master-at-arms',
   },
+  // #2508: the books' First Ranger, filed with the Night's Watch officers.
+  {
+    id: 'jack-bulwer',
+    medium: 'books',
+    episode: 54,
+    chapter: 300,
+    title: 'Three rangings',
+  },
+  {
+    id: 'jack-bulwer',
+    medium: 'books',
+    episode: 55,
+    chapter: 303,
+    title: 'North of Castle Black',
+  },
   {
     id: 'alys-karstark',
     medium: 'books',
@@ -4071,6 +4086,7 @@ const FIRST: { chapter: number; episode: number; id: string }[] = [
   // The Wall (#1973).
   { id: 'wun-weg-wun-dar-wun', episode: 56, chapter: 311 },
   { id: 'leathers', episode: 56, chapter: 311 },
+  { id: 'jack-bulwer', episode: 54, chapter: 300 },
   { id: 'alys-karstark', episode: 57, chapter: 321 },
   { id: 'sigorn', episode: 57, chapter: 321 },
   { id: 'patrek-of-kings-mountain', episode: 57, chapter: 321 },
