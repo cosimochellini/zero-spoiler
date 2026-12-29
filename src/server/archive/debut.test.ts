@@ -296,7 +296,7 @@ describe('a Game of Thrones character’s page', () => {
       ],
       more: 0,
       places: ['winterfell'],
-      seats: [],
+      seats: ['lords-paramount Winterfell'],
       unit: 'episode',
     })
   })
