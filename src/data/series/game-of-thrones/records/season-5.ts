@@ -607,12 +607,15 @@ export const season5: ThronesSaga = {
         },
         // Stage 6 (#1961), the show's alone, with the role of the same scene:
         // Jaime tells the small council that the women have overthrown House
-        // Martell, "Oathbreaker" (episode 53; Game of Thrones Wiki).
+        // Martell, "Oathbreaker" (episode 53; Game of Thrones Wiki). She
+        // stays a Sand Snake, as her role says there (owner, 2026-12-29,
+        // #2501; #2031); House Martell ends here.
         {
           episode: 53,
           chapter: 344,
           source: 'episode',
-          value: { it: 'Dorne', en: 'Dorne' },
+          factions: ['sand-snakes'],
+          value: { it: 'Serpi delle Sabbie, Dorne', en: 'Sand Snakes, Dorne' },
         },
       ],
     },

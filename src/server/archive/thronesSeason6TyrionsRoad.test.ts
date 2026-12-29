@@ -135,7 +135,13 @@ const RECORDS: {
 ]
 
 /** A dated text, pinned in both units; the chapter alone opens it. */
-type Step = Text & { chapter: number; episode: number; id: string }
+/** `factions`: the houses an affiliation step is tagged with (#2031). */
+type Step = Text & {
+  chapter: number
+  episode: number
+  factions?: string[]
+  id: string
+}
 
 /** Every later role, the two earlier records' included. */
 const ROLE_STEPS: Step[] = [
@@ -271,10 +277,12 @@ const AFFILIATION_STEPS: Step[] = [
   },
   {
     id: 'tyrion-lannister',
-    en: 'Second Sons',
-    it: 'Secondi Figli',
+    // Reworded to keep his birth house (#2031).
+    en: 'Second Sons, born into House Lannister',
+    it: 'Secondi Figli, nato in Casa Lannister',
     episode: 60,
     chapter: 338,
+    factions: ['house-lannister'],
   },
   {
     id: 'jorah-mormont',
@@ -450,7 +458,7 @@ describe.each([
   })),
 ])(
   '$id: $field “$en” at chapter $chapter',
-  ({ id, en, it: italian, field, chapter, episode }) => {
+  ({ id, en, it: italian, field, chapter, episode, factions }) => {
     it('at its pin, not one before', () => {
       expect(heldAt(id, field, chapter - 1)).not.toMatchObject({ en })
       expect(heldAt(id, field, chapter)).toStrictEqual({ en, it: italian })
@@ -467,6 +475,7 @@ describe.each([
         episode,
         chapter,
         source: 'chapter',
+        ...(factions !== undefined && { factions }),
         value: { en, it: italian },
       })
     })

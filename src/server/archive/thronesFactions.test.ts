@@ -433,7 +433,8 @@ describe('the factions of Game of Thrones', () => {
       'house-tyrell': '4/0/0',
       'house-tully': '2/3/0',
       'house-frey': '3/0/2',
-      'house-bolton': '3/0/0',
+      // Stage 6 (#2031) covers Wolkan, a show record opening past `TAGGED`.
+      'house-bolton': '3/0/1',
       'city-watch': '0/2/0',
       'house-martell': '1/1/0',
       'iron-bank': '0/0/0',
@@ -442,12 +443,14 @@ describe('the factions of Game of Thrones', () => {
     expect(
       countsAt(archive, readerAt('chapter', TAGGED.chapter)),
     ).toStrictEqual({
-      'nights-watch': '19/20/0',
+      // Stage 6 (#2031) covers Leathers, Robert Strong and Quentyn Martell:
+      // book records opening past `TAGGED`.
+      'nights-watch': '19/20/1',
       'house-stark': '10/15/0',
       'house-baratheon': '6/5/0',
       'house-lannister': '6/3/0',
       'house-targaryen': '2/1/0',
-      'kingsguard': '7/3/0',
+      'kingsguard': '7/3/1',
       'house-arryn': '2/2/0',
       'house-greyjoy': '6/2/0',
       'house-tyrell': '8/0/0',
@@ -455,7 +458,7 @@ describe('the factions of Game of Thrones', () => {
       'house-frey': '7/3/0',
       'house-bolton': '3/0/0',
       'city-watch': '0/2/0',
-      'house-martell': '1/1/0',
+      'house-martell': '1/1/1',
       'iron-bank': '0/0/0',
     })
   })

@@ -36,6 +36,11 @@ export interface StageTags {
   leaves: TagPin[]
   /** Met as former members: on no list before, former from the pin. */
   metAsFormer: TagPin[]
+  /**
+   * Where a former member comes back: former one count before, current from
+   * the pin.
+   */
+  rejoins?: TagPin[]
 }
 
 /** Where a member stands on a faction at a bookmark, if anywhere. */
@@ -84,7 +89,7 @@ const SWEPT = new Set(
 /** Each check of a stage's tags, on its own pins. */
 export function describeStageTags(
   title: string,
-  { joins, leaves, metAsFormer }: StageTags,
+  { joins, leaves, metAsFormer, rejoins = [] }: StageTags,
 ): void {
   describe(title, () => {
     it.each(casesOf(joins))(
@@ -111,6 +116,14 @@ export function describeStageTags(
       },
     )
 
+    it.each(casesOf(rejoins))(
+      'bring $id back to $faction at $unit $gate, and not one before',
+      ({ before, faction, id, reached }) => {
+        expect(standing({ faction, id }, before)).toBe('former')
+        expect(standing({ faction, id }, reached)).toBe('current')
+      },
+    )
+
     // The entry itself, read off the data: a tag on a record's first entry
     // shows on no page before the record opens, wherever the entry is dated.
     it.each([...joins, ...metAsFormer])(
@@ -133,7 +146,7 @@ export function describeStageTags(
     )
 
     // The payload sweep asks every page on both sides of each pin.
-    it.each(casesOf([...joins, ...leaves, ...metAsFormer]))(
+    it.each(casesOf([...joins, ...leaves, ...metAsFormer, ...rejoins]))(
       'sweep both sides of $id on $faction at $unit $gate',
       ({ before, reached }) => {
         expect(SWEPT.has(JSON.stringify(reached))).toBe(true)
