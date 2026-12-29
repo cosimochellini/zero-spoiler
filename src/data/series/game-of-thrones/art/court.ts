@@ -1329,20 +1329,23 @@ export const courtRedrawn: Redrawings = {
   ],
   'preston-greenfield': [
     // The white shield fallen on its side and hacked, the sword lying broken
-    // beside it: the mob kills him in the riot, told in Tyrion IX of A Clash
+    // in two beside it: the mob kills him in the riot, told in Tyrion IX of A Clash
     // of Kings (chapter 115). The book's alone; episode 16 orders it.
     {
       episode: 16,
       chapter: 115,
       source: 'chapter',
       value: [
-        { d: WHITE_SHIELD, transform: 'translate(-14 18) rotate(-90 80 100)' },
-        { d: 'M40 118 l10 8 M62 104 l8 10 M84 116 l10 6', role: 'soft' },
-        { d: 'M28 130 l4 -2.4 M52 140 l4 -2.4', role: 'ambient' },
+        { d: WHITE_SHIELD, transform: 'translate(-24 18) rotate(-90 80 100)' },
+        { d: 'M30 118 l10 8 M52 104 l8 10 M74 116 l10 6', role: 'soft' },
+        { d: 'M18 130 l4 -2.4 M42 140 l4 -2.4', role: 'ambient' },
+        // The hilt with a jagged stub of blade, and apart from it the
+        // broken-off length ending in its point.
         {
-          d: `M124 136 V152 M124 144 H140 ${circle(145, 144, 5)} M124 144 H114 L108 138`,
+          d: `M128 133 V151 M128 142 H140 ${circle(145, 142, 5)} M128 139 H117 L120 142 L116 145 H128`,
           role: 'accent',
         },
+        { d: 'M121 122 H148 L158 125 L148 128 H121 L124 125 Z' },
         GROUND,
       ],
     },

@@ -30,8 +30,11 @@ book 5.
   the books takes chapter 344. A books-only change's episode is the earliest the
   seat allows (the seat's own `told`), since no holding both media tell follows
   it in that seat.
-- **Scope.** Nothing past episode 60 or chapter 344 is filed. The deaths of
-  seasons 7 and 8 (Jaime, Sandor and Gregor Clegane at 72) end no holding.
+- **Scope.** Nothing past episode 60 or chapter 344 is filed, except a death
+  through its status step, which ends a holding (epic #2504). Of the holders
+  still seated past 60, only Gregor Clegane dies, at 72 in the show; Jaime's and
+  Sandor's deaths at 72 come after they left their seats, and Boros Blount has
+  no death step.
 
 ## Seats and holdings
 
@@ -48,6 +51,7 @@ book 5.
 | Brother 2      | Meryn Trant        |       8 |      30 | both   | His gate: the Hand's tourney (Sansa II); "The Pointy End"                                                                                                                                                                 | his record                                                                                                                                                                                                                                                  |
 | Brother 2      | vacant             |      50 |     344 | show   | Arya kills him in Braavos, "Mother's Mercy"                                                                                                                                                                               | his `status` step                                                                                                                                                                                                                                           |
 | Brother 2      | Gregor Clegane     |      58 |     344 | show   | First called a knight of the Kingsguard, "No One" (owner ruling, #2502)                                                                                                                                                   | his `affiliation` step, [Kingsguard](https://gameofthrones.fandom.com/wiki/Kingsguard) ("Replaced by Ser Gregor Clegane")                                                                                                                                   |
+| Brother 2      | vacant             |      72 |     344 | show   | Sandor throws him into the fire, "The Bells"; past episode 60, filed as his death ends the holding                                                                                                                        | [The Bells](https://gameofthrones.fandom.com/wiki/The_Bells), his `status` step                                                                                                                                                                             |
 | Brother 3      | Boros Blount       |      19 |      34 | both   | His gate: at the small council in his white cloak (Eddard VIII); "Blackwater"                                                                                                                                             | his record                                                                                                                                                                                                                                                  |
 | Brother 3      | Osmund Kettleblack |      19 |     123 | books  | Boros stripped of his cloak for yielding Tommen; Joffrey gives the cloaks to Balon Swann and Osmund (Tyrion XI); the Ice and Fire Wiki pairs them the other way; seated here in the order the reader learns the vacancies | [ACOK Chapter 49](https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_49)                                                                                                                                                                        |
 | Brother 4      | Mandon Moore       |      19 |      52 | both   | His gate: at the council chamber doors (Sansa IV); "Blackwater"                                                                                                                                                           | his record                                                                                                                                                                                                                                                  |
@@ -63,9 +67,8 @@ book 5.
 | Brother 6      | Robert Strong      |      50 |     337 | books  | Tommen names Qyburn's champion to the Kingsguard in Arys's place (Cersei II)                                                                                                                                              | [Robert Strong](https://awoiaf.westeros.org/index.php/Robert_Strong), [ADWD Chapter 65](https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_65)                                                                                              |
 
 The description has two versions: at the body's gate (1 / 5), and at Barristan's
-dismissal (8 / 58), when the new king dismisses their old commander as too old.
-The second names no change of holder, which the seats show, and neither names
-anyone.
+dismissal (8 / 58), when a Lord Commander is dismissed as too old. The second
+names no change of holder, which the seats show, and neither names anyone.
 
 ## Holders filed in this PR
 

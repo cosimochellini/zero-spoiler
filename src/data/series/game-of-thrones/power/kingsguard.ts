@@ -32,7 +32,8 @@ function brother(told: Gated, ...holders: Holding[]): Seat {
  * commander takes none. The show and the books part after the Blackwater:
  * the books refill every seat by name, the show names only Gregor Clegane,
  * in Meryn Trant's, and dismisses Jaime with no one named after him. Nothing is filed past episode 60 or chapter 344 (epic
- * #2504). The scenes behind every pin are in
+ * #2504), except a death through its status step, which ends a holding
+ * (Gregor's, at 72). The scenes behind every pin are in
  * `docs/content-provenance/game-of-thrones-ranks-kingsguard.md`.
  */
 export const KINGSGUARD: PowerBody<ThronesVocabulary> = {
@@ -44,15 +45,15 @@ export const KINGSGUARD: PowerBody<ThronesVocabulary> = {
       episode: 1,
       chapter: 5,
       value: {
-        en: 'Knights sworn to protect the king, who wear white cloaks. One of them, the queen’s brother, rides north with the king’s party.',
-        it: 'Cavalieri giurati a proteggere il re, con il mantello bianco. Uno di loro, il fratello della regina, viaggia verso nord con il corteo del re.',
+        en: 'Knights sworn to protect the king, who wear white cloaks. One of them is the queen’s brother.',
+        it: 'Cavalieri giurati a proteggere il re, con il mantello bianco. Uno di loro è il fratello della regina.',
       },
     },
     {
       ...DISMISSAL,
       value: {
-        en: 'Knights sworn to protect the king, in white cloaks. They serve for life, but the new king has dismissed their old commander, calling him too old.',
-        it: 'Cavalieri giurati a proteggere il re, con il mantello bianco. Servono a vita, ma il nuovo re ha congedato il loro vecchio comandante, dicendolo troppo vecchio.',
+        en: 'Knights sworn to protect the king, in white cloaks. They serve for life, yet one Lord Commander was dismissed as too old.',
+        it: 'Cavalieri giurati a proteggere il re, con il mantello bianco. Servono a vita, eppure un Lord Comandante è stato congedato perché ritenuto troppo vecchio.',
       },
     },
   ],
@@ -96,6 +97,9 @@ export const KINGSGUARD: PowerBody<ThronesVocabulary> = {
       // The show alone: the giant in white first called a knight of the
       // Kingsguard, "No One" (58; owner ruling, #2502).
       { episode: 58, chapter: 344, source: 'episode', value: 'gregor-clegane' },
+      // His death ends the holding past episode 60 too (epic #2504): Sandor
+      // throws him into the fire in "The Bells" (72), his status step.
+      { episode: 72, chapter: 344, source: 'episode', value: null },
     ),
     brother(
       { revealedAtEpisode: 19, revealedAtChapter: 34 },

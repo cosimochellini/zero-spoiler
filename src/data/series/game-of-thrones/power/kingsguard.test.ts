@@ -62,6 +62,7 @@ const WEDDING = [...BLACKWATER, U]
 const BRAAVOS = WEDDING.with(2, V)
 const GREAT_SEPT = BRAAVOS.with(0, V)
 const NO_ONE = GREAT_SEPT.with(2, 'gregor-clegane')
+const FALLEN = NO_ONE.with(2, V)
 
 describe('the Kingsguard', () => {
   it.each([
@@ -120,7 +121,10 @@ describe('the Kingsguard', () => {
     [56, GREAT_SEPT],
     [57, GREAT_SEPT],
     [58, NO_ONE],
-    [73, NO_ONE],
+    [71, NO_ONE],
+    // Past episode 60, only a death changes a seat: Gregor's at 72.
+    [72, FALLEN],
+    [73, FALLEN],
   ])('seat at episode %i what the show has told', (episode, seats) => {
     expect(guardAt({ mode: 'episode', episode })).toStrictEqual(seats)
   })
