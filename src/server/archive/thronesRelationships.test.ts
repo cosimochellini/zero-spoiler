@@ -1802,9 +1802,13 @@ describe.each(LOCALES)(
       ).not.toContain('jaremy-rykker')
     })
 
-    it('keeps the show’s escort at the oath out of the books', () => {
-      expect(projected('othell-yarwyck', ep(6), locale)).toStrictEqual([])
-      expect(people('othell-yarwyck', ep(7))).toContain('jon-snow')
+    it('opens Othell’s show cards where the show names him', () => {
+      // "Mockingbird" (37), #2514: the show's season 1 officer is unnamed.
+      expect(projected('othell-yarwyck', ep(36), locale)).toStrictEqual([])
+      expect(people('othell-yarwyck', ep(37))).toContain('jon-snow')
+      // The choosing (42): Othell counts the votes, and Sam's card opens.
+      expect(people('othell-yarwyck', ep(41))).not.toContain('samwell-tarly')
+      expect(people('othell-yarwyck', ep(42))).toContain('samwell-tarly')
       // Othell's first book cards are the choosing of Jon XII (223, #1768),
       // none of them the oath.
       expect(projected('othell-yarwyck', ch(222), locale)).toStrictEqual([])
@@ -1812,7 +1816,7 @@ describe.each(LOCALES)(
       expect(
         wordsOf(['othell-yarwyck', 'jon-snow'], ch(223), locale)?.summary,
       ).not.toBe(
-        wordsOf(['othell-yarwyck', 'jon-snow'], ep(7), locale)?.summary,
+        wordsOf(['othell-yarwyck', 'jon-snow'], ep(37), locale)?.summary,
       )
       expect(people('jaremy-rykker', ep(6))).not.toContain('jon-snow')
       expect(people('jaremy-rykker', ep(7))).toContain('jon-snow')
@@ -8875,10 +8879,11 @@ describe.each(LOCALES)(
         at: 222,
         person: 'stannis-baratheon',
       },
+      // His show gate, "Mockingbird" (#2514).
       {
         owner: 'othell-yarwyck',
         unit: 'episode',
-        at: 31,
+        at: 37,
         person: 'alliser-thorne',
       },
       { owner: 'othell-yarwyck', unit: 'chapter', at: 223, person: 'jon-snow' },
@@ -9875,6 +9880,53 @@ const FORMER_HAND: { at: number; owner: string; through: number }[] = [
 ]
 
 /**
+ * Othell's show cards (#2514, review round 1), held in the past tense for
+ * as long as they stay: the tunnel card from the attack on Castle Black
+ * (39) to the eve of the choosing, and Alliser's rival card past it.
+ */
+const OTHELL_HELD: HeldRow[] = [
+  {
+    owner: 'othell-yarwyck',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 39,
+    through: 41,
+    type: { en: 'Steward', it: 'Attendente' },
+    words: {
+      en: 'proposed sealing the tunnel',
+      it: 'ha proposto di sigillare il tunnel',
+    },
+  },
+  {
+    owner: 'othell-yarwyck',
+    person: 'alliser-thorne',
+    unit: 'episode',
+    at: 39,
+    through: 41,
+    type: {
+      en: 'Acting Lord Commander',
+      it: 'Lord Comandante facente funzione',
+    },
+    words: {
+      en: 'who asked Othell’s view on sealing the tunnel',
+      it: 'che ha chiesto a Othell il suo parere',
+    },
+  },
+  {
+    owner: 'othell-yarwyck',
+    person: 'alliser-thorne',
+    unit: 'episode',
+    at: 43,
+    through: 49,
+    type: { en: 'Rival at the choosing', it: 'Rivale alla scelta' },
+    words: {
+      en: 'He was level with Jon when Othell counted the votes',
+      it: 'Era alla pari con Jon quando Othell ha contato i voti',
+    },
+  },
+]
+
+/**
  * Words a snapshot ends: on the card one count before `at`, and on none of
  * the owner's cards on that person from `at` to the end of the show.
  */
@@ -9984,6 +10036,7 @@ describe.each(LOCALES)(
     )
 
     checkHeld(ENDED, locale)
+    checkHeld(OTHELL_HELD, locale)
   },
 )
 

@@ -1196,7 +1196,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '31:213': {
       source: EPISODE_31,
-      note: 'Show: the Wall synopsis (GOT401): Jon recovered, his envy of Robb told to Sam, the panel of five with Aemon, Alliser as acting Lord Commander, Othell and Janos, Qhorin’s death at Qhorin’s wish, living and lying with the wildlings, Janos calling for his execution, Alliser’s disbelief, the hundred thousand wildlings, Aemon believing him. No transcript is used. Jon IX (site 213), which the episode adapts for the hearing, orders it.',
+      note: 'Show: the Wall synopsis (GOT401): Jon recovered, his envy of Robb told to Sam, the panel of five with Aemon, Alliser as acting Lord Commander and Janos (the synopsis names Othell too, but the show names him only from episode 37, #2514, so the story leaves him out), Qhorin’s death at Qhorin’s wish, living and lying with the wildlings, Janos calling for his execution, Alliser’s disbelief, the hundred thousand wildlings, Aemon believing him. No transcript is used. Jon IX (site 213), which the episode adapts for the hearing, orders it.',
     },
     '35:276': {
       source: EPISODE_35,
@@ -1744,13 +1744,13 @@ export const GAME_OF_THRONES_SOURCES = {
     },
   },
   'othell-yarwyck': {
-    '7:49': {
-      source: `${SHOW}Othell_Yarwyck`,
-      note: 'Both media: the First Builder, among the officers at the induction (GOT107; the Ice and Fire Wiki’s Othell page for Jon VI, site 49). Halder to the builders in both (GOT107; Jon VI). Corrected after review: the vows are left out, since the Jon VI synopsis on A Wiki of Ice and Fire sends Bowen Marsh, not Othell, to the grove; the show’s Othell at the heart tree is in his 8/53 story.',
+    '37:49': {
+      source: WALL_AGOT_48,
+      note: 'Book only since #2514, at the show gate (episode 37): the First Builder, among the officers at the induction (the Ice and Fire Wiki’s Othell page for Jon VI, site 49), and Halder sent to the builders (Jon VI). The show’s season 1 officer is never named on screen (Mockingbird, Behind the scenes), so the story no longer reads in the show. Corrected after review: the vows are left out, since the Jon VI synopsis on A Wiki of Ice and Fire sends Bowen Marsh, not Othell, to the grove.',
     },
-    '8:53': {
-      source: `${SHOW}Othell_Yarwyck`,
-      note: 'Show only, citing GOT107 and GOT108: witnessing the vows at the heart tree, congratulating Jon and Sam, his party bringing back the bodies, confirming they do not smell, and wanting them burned before Mormont overrules him. The book does not send him to the grove.',
+    '37:223': {
+      source: EPISODE_37,
+      note: 'Show only (#2514), his show gate: the Wall synopsis of Mockingbird (GOT407) and the Othell Yarwyck page: Jon proposing to seal the tunnel with ice and rock before Mance arrives, Alliser reminding him that he is a steward and that the builders keep the tunnel, Alliser asking Othell, and Othell reluctantly siding with him that the Watch can defend it. The episode’s Behind the scenes says Alliser introduces him by name there, his first naming on screen. No transcript is used. Jon XII (site 223) only orders it.',
     },
   },
   'bowen-marsh': {
@@ -1790,7 +1790,7 @@ export const GAME_OF_THRONES_SOURCES = {
   'jafer-flowers': {
     '8:episode': {
       source: `${SHOW}Jafer_Flowers`,
-      note: 'Show only, citing GOT107 and GOT108: Ghost finding his severed hand, the bodies found by Othell’s party and brought back, Mormont wanting Aemon to examine them, the corpses rising and Jafer causing trouble elsewhere before he is put down and burned.',
+      note: 'Show only, citing GOT107 and GOT108: Ghost finding his severed hand, the bodies found by a party of brothers and brought back (Othell’s, whom the show names only from episode 37, #2514), Mormont wanting Aemon to examine them, the corpses rising and Jafer causing trouble elsewhere before he is put down and burned.',
     },
     '8:chapter': {
       source: WALL_AGOT_52,

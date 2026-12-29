@@ -2027,11 +2027,11 @@ export const season1: ThronesSaga = {
       },
       visual: { art: 'todder', tint: 'green' },
     },
-    // Show: “You Win or You Die” (episode 7), at the swearing of the new brothers. Books: Jon VI (site chapter 49), on the Appearing list at the same ceremony.
+    // Show: “Mockingbird” (episode 37), where Alliser Thorne asks the First Builder's view by name (#2514). The show's officer at the swearing in “You Win or You Die” (episode 7) and on the panel in “Two Swords” (episode 31) is never named on screen. Books: Jon VI (site chapter 49), on the Appearing list at the swearing.
     {
       id: 'othell-yarwyck',
       kind: 'character',
-      revealedAtEpisode: 7,
+      revealedAtEpisode: 37,
       revealedAtChapter: 49,
       name: { it: 'Othell Yarwyck', en: 'Othell Yarwyck' },
       summary: {
@@ -2040,7 +2040,7 @@ export const season1: ThronesSaga = {
       },
       visual: { art: 'othell-yarwyck', tint: 'ivory' },
     },
-    // Show: “The Wars To Come” (episode 41), his first time on screen; episode 7 only names him. Books: Tyrion III (site chapter 22), at the Lord Commander’s table. The book calls him Lord Steward and the show First Steward, so his texts say neither.
+    // Show: “The Wars To Come” (episode 41), his first time on screen; episode 7 only names him. Books: Tyrion III (site chapter 22), at the Lord Commander’s table. The book calls him Lord Steward and the show First Steward, so his texts say neither. At 41 he is a silent figure, so the summary and log keep to what both gates tell, and his office is a dated role step (#2514).
     {
       id: 'bowen-marsh',
       kind: 'character',
@@ -2050,8 +2050,8 @@ export const season1: ThronesSaga = {
       // An ordinary word (a marsh).
       shortNames: { drop: ['Marsh'] },
       summary: {
-        it: 'Il capo degli attendenti dei Guardiani della notte.',
-        en: 'The head of the stewards of the Night’s Watch.',
+        it: 'Un confratello dei Guardiani della notte a Castello Nero.',
+        en: 'A brother of the Night’s Watch at Castle Black.',
       },
       visual: { art: 'bowen-marsh', tint: 'blue' },
     },
@@ -10551,11 +10551,11 @@ export const season1: ThronesSaga = {
         en: 'First Builder of the Night’s Watch',
       },
       log: {
-        it: 'Comanda i costruttori, che tengono in piedi la Barriera e i suoi castelli. È presente quando i nuovi confratelli pronunciano il giuramento.',
-        en: 'He commands the builders, who maintain the Wall and its castles. He is present when the new brothers swear their oath.',
+        it: 'Comanda i costruttori, che tengono in piedi la Barriera e i suoi castelli.',
+        en: 'He commands the builders, who maintain the Wall and its castles.',
       },
       status: [
-        { episode: 7, chapter: 49, value: 'alive' },
+        { episode: 37, chapter: 49, value: 'alive' },
         // #1984, the show's alone: held in the ice cells from "Home"
         // (episode 52) until the hanging, as Alliser Thorne is: captured,
         // held without a sentence, and ordered at 341 (#1973).
@@ -10564,7 +10564,7 @@ export const season1: ThronesSaga = {
       ],
       affiliation: [
         {
-          episode: 7,
+          episode: 37,
           chapter: 49,
           factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
@@ -10574,10 +10574,34 @@ export const season1: ThronesSaga = {
     'bowen-marsh': {
       relationships: season1Relationships['bowen-marsh'],
       chronicle: season1Chronicles['bowen-marsh'],
+      // #2514: the gate's text holds what both media tell there. The books
+      // give his office at once, at the Lord Commander's table in Tyrion III
+      // (site chapter 22). The show's 41 has him silent in the background;
+      // "Kill the Boy" (episode 45) seats him among the command officers,
+      // with his first lines, as the ranks body does. Chapter 22 only orders
+      // the show's step.
       role: [
         {
           episode: 41,
           chapter: 22,
+          value: {
+            it: 'Confratello dei Guardiani della notte',
+            en: 'Brother of the Night’s Watch',
+          },
+        },
+        {
+          episode: 41,
+          chapter: 22,
+          source: 'chapter',
+          value: {
+            it: 'Capo degli attendenti dei Guardiani della notte',
+            en: 'Head of the stewards of the Night’s Watch',
+          },
+        },
+        {
+          episode: 45,
+          chapter: 22,
+          source: 'episode',
           value: {
             it: 'Capo degli attendenti dei Guardiani della notte',
             en: 'Head of the stewards of the Night’s Watch',
@@ -10597,8 +10621,8 @@ export const season1: ThronesSaga = {
         },
       ],
       log: {
-        it: 'Comanda gli attendenti dei Guardiani della notte a Castello Nero.',
-        en: 'He commands the stewards of the Night’s Watch at Castle Black.',
+        it: 'Serve nei Guardiani della notte a Castello Nero.',
+        en: 'He serves in the Night’s Watch at Castle Black.',
       },
       status: [
         { episode: 41, chapter: 22, value: 'alive' },

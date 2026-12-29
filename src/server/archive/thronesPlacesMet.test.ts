@@ -184,7 +184,7 @@ const MET: Record<string, string> = {
     halder 7/20
     todder 30/20
     chett 5/42 book
-    othell-yarwyck 7/49
+    othell-yarwyck 37/49
     othor 8/53
     thoren-smallwood 11/80 book
   `,

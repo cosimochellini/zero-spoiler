@@ -557,9 +557,10 @@ const MUTINY_DAGGER: Stroke[] = [
 ]
 /**
  * Othell Yarwyck: a mason's hammer leaning on a block of the Wall, for the
- * First Builder at the swearing of the new brothers in episode 7 and in
- * Jon VI (chapter 49). The show never puts the tool in his hand: it is his
- * trade, a declared B. The accent is the hammer's head.
+ * First Builder, named with his office in "Mockingbird" (episode 37) and at
+ * the swearing of the new brothers in Jon VI (chapter 49). The show never
+ * puts the tool in his hand: it is his trade, a declared B. The accent is
+ * the hammer's head.
  */
 const MASON_HAMMER: Stroke[] = [
   ...ICE_BLOCK,
@@ -592,7 +593,8 @@ const QUILL = {
  * the stewards who counts the Watch's stores, at Castle Black from "The
  * Wars to Come" (episode 41) and at the Lord Commander's table in Tyrion
  * III (chapter 22). Neither medium shows him with a ledger: it is the
- * steward's work, a declared B. The accent is the quill.
+ * steward's work, a declared B. The show tells his office from “Kill the
+ * Boy” (episode 45). The accent is the quill.
  */
 const LEDGER: Stroke[] = [
   ...OPEN_LEDGER,

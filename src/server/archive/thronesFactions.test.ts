@@ -80,7 +80,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['dareon', [7], [20, 252]],
     ['halder', [7], [20]],
     ['jaremy-rykker', [7], [22, 61]],
-    ['othell-yarwyck', [7, 53], [49]],
+    ['othell-yarwyck', [37, 53], [49]],
     ['othor', [8, 8], [53, 53]],
     ['jafer-flowers', [8, 8], [53, 53]],
     ['donal-noye', [], [20, 208]],

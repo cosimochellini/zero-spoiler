@@ -2442,21 +2442,14 @@ const links = {
     },
   },
 
-  // Othell Yarwyck (show only within the stage)
-  othlJon: {
-    character: 'jon-snow',
-    type: { en: 'New brother', it: 'Nuovo confratello' },
-    summary: {
-      en: 'Eddard Stark’s bastard son. Othell goes with him beyond the Wall to witness his vow at a heart tree.',
-      it: 'Il figlio bastardo di Eddard Stark. Othell lo accompagna oltre la Barriera come testimone del suo giuramento davanti a un albero del cuore.',
-    },
-  },
+  // Othell Yarwyck, the show: the choosing in "The House of Black and
+  // White" (episode 42), carried into "Mother's Mercy" (episode 50).
   othlSamwell: {
     character: 'samwell-tarly',
-    type: { en: 'New brother', it: 'Nuovo confratello' },
+    type: { en: 'Brother', it: 'Confratello' },
     summary: {
-      en: 'The new brother who swears his vow beside Jon at the heart tree. Othell is there as a witness.',
-      it: 'Il compagno che pronuncia il giuramento accanto a Jon davanti all’albero del cuore. Othell è presente come testimone.',
+      en: 'The brother who puts Jon’s name forward at the choosing, where Othell counts the votes.',
+      it: 'Il confratello che propone il nome di Jon alla scelta, in cui Othell conta i voti.',
     },
   },
 
@@ -25568,24 +25561,25 @@ const wall4 = {
       it: 'Il bastardo di Eddard Stark, tornato dai bruti, che difende Castello Nero con i pochi confratelli rimasti.',
     },
   },
-  // Othell Yarwyck
-  otJon31: {
+  // Othell Yarwyck. The show's: the meeting on the tunnel in "Mockingbird"
+  // (37), where the show first names him (#2514).
+  otJon37: {
     character: 'jon-snow',
-    type: { en: 'Brother on trial', it: 'Confratello sotto accusa' },
+    type: { en: 'Steward', it: 'Attendente' },
     summary: {
-      en: 'Eddard Stark’s bastard, questioned by the panel Othell sits on. Jon admits killing Qhorin and warns of Mance’s army.',
-      it: 'Il bastardo di Eddard Stark, interrogato dalla commissione di cui Othell fa parte. Jon ammette di aver ucciso Qhorin e avverte dell’esercito di Mance.',
+      en: 'Eddard Stark’s bastard, a steward who proposed sealing the tunnel against Mance’s army. Othell sided with Alliser against him.',
+      it: 'Il bastardo di Eddard Stark, un attendente che ha proposto di sigillare il tunnel contro l’esercito di Mance. Othell si è schierato con Alliser contro di lui.',
     },
   },
-  otAlliser31: {
+  otAlliser37: {
     character: 'alliser-thorne',
     type: {
       en: 'Acting Lord Commander',
       it: 'Lord Comandante facente funzione',
     },
     summary: {
-      en: 'The acting Lord Commander, who presides over Jon’s hearing.',
-      it: 'Il Lord Comandante facente funzione, che presiede l’udienza di Jon.',
+      en: 'The acting Lord Commander, who asked Othell’s view on sealing the tunnel. Othell reluctantly sided with him.',
+      it: 'Il Lord Comandante facente funzione, che ha chiesto a Othell il suo parere sulla proposta di sigillare il tunnel. Othell si è schierato con lui a malincuore.',
     },
   },
   otJon223: {
@@ -30754,6 +30748,23 @@ const wall5 = {
     summary: {
       en: 'A girl selling clams on the canals, who meets him outside a brothel and is angry that he deserted. He is found in a canal with his throat cut, and Arya says she killed him.',
       it: 'Una ragazza che vende vongole sui canali, arrabbiata con Dareon perché ha disertato, che lo incontra fuori da un bordello. Dareon viene trovato in un canale con la gola tagliata, e Arya dice di averlo ucciso.',
+    },
+  },
+  // The choosing in "The House of Black and White" (42), the show's.
+  otJon42: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The steward chosen Lord Commander. Othell counts the votes and tells Aemon of the tie, which Aemon breaks for Jon.',
+      it: 'L’attendente eletto Lord Comandante. Othell conta i voti e annuncia la parità ad Aemon, che la rompe in favore di Jon.',
+    },
+  },
+  otAlliser42: {
+    character: 'alliser-thorne',
+    type: { en: 'Rival at the choosing', it: 'Rivale alla scelta' },
+    summary: {
+      en: 'He was level with Jon when Othell counted the votes, until Aemon voted for Jon.',
+      it: 'Era alla pari con Jon quando Othell ha contato i voti, finché Aemon non ha votato per Jon.',
     },
   },
   otJon50: {
@@ -37151,8 +37162,8 @@ const wall6 = {
     character: 'samwell-tarly',
     type: { en: 'Brother', it: 'Confratello' },
     summary: {
-      en: 'The brother who swore his vow beside Jon at the heart tree, with Othell as a witness. Jon has sent Sam south to the Citadel.',
-      it: 'Il confratello che ha pronunciato i voti accanto a Jon davanti all’albero del cuore, con Othell come testimone. Jon lo ha mandato a sud, alla Cittadella.',
+      en: 'The brother who put Jon’s name forward at the choosing, where Othell counted the votes. Jon has sent Sam south to the Citadel.',
+      it: 'Il confratello che ha proposto il nome di Jon alla scelta, in cui Othell ha contato i voti. Jon lo ha mandato a sud, alla Cittadella.',
     },
   },
   alJon272: {
@@ -48027,21 +48038,24 @@ export const season1Relationships = {
       value: [links.todJonDesert, links.todSamwell],
     },
   ],
-  // Show only: the book has him at the oath but tells no tie of his.
+  // The book has him at the oath but tells no tie of his before Jon XII.
   'othell-yarwyck': [
+    // Stage 4 (#1768). The show: the meeting on the tunnel in "Mockingbird"
+    // (37), his show gate (#2514). The books: Jon XII (223), where he
+    // withdraws in Jon's favor.
     {
-      episode: 7,
-      chapter: 49,
-      source: 'episode',
-      value: [links.othlJon, links.othlSamwell],
-    },
-    // Stage 4 (#1768). The show: the hearing (31). The books: Jon XII (223),
-    // where he withdraws in Jon's favor.
-    {
-      episode: 31,
+      episode: 37,
       chapter: 223,
       source: 'episode',
-      value: [wall4.otJon31, wall4.otAlliser31, links.othlSamwell],
+      value: [wall4.otJon37, wall4.otAlliser37],
+    },
+    // Stage 5, the show: the choosing in "The House of Black and White"
+    // (42), where Othell counts the votes.
+    {
+      episode: 42,
+      chapter: 223,
+      source: 'episode',
+      value: [wall5.otJon42, wall5.otAlliser42, links.othlSamwell],
     },
     {
       episode: 40,

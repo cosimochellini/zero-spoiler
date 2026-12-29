@@ -282,7 +282,7 @@ is the record's first, at the gate scene the record's comment cites.
 | Night's Watch   | Dareon             |              7 |               — |             20 |               — | Gate: the books' recruit (owner check), sworn at his show gate                        |
 | Night's Watch   | Halder             |              7 |               — |             20 |               — | Gate: the same                                                                        |
 | Night's Watch   | Jaremy Rykker      |              7 |               — |             22 |              61 | Gate: an officer at Castle Black; only the books kill him in the stage                |
-| Night's Watch   | Othell Yarwyck     |              7 |               — |             49 |               — | Gate: First Builder at the swearing                                                   |
+| Night's Watch   | Othell Yarwyck     |             37 |               — |             49 |               — | Gate: First Builder, named in "Mockingbird" (#2514); in the books at the swearing     |
 | Night's Watch   | Othor              |              8 |               8 |             53 |              53 | Gate: his body is found beyond the Wall                                               |
 | Night's Watch   | Jafer Flowers      |              8 |               8 |             53 |              53 | Gate: the same                                                                        |
 | Night's Watch   | Donal Noye         |              — |               — |             20 |               — | Gate, books only: the armorer                                                         |

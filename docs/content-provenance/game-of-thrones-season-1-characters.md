@@ -1498,9 +1498,13 @@ Filed, gates as episode / site chapter:
 - Todder 30 / 20: owner ruling, episode 7 only mentions him. The rangers in the
   book and the builders in the show, so his sworn role names neither. His step
   sits at 31 / 49 for the same reason.
-- Othell Yarwyck 7 / 49: First Builder in both.
+- Othell Yarwyck 37 / 49: First Builder in both. The show gate moved from 7 to
+  "Mockingbird" (#2514): the season 1 officer is never named on screen. Owner
+  check: "Two Swords" (31) lists him on the panel in its synopsis only.
 - Bowen Marsh 41 / 22: Lord Steward in the book and First Steward in the show,
-  so his texts say "head of the stewards".
+  so his texts say "head of the stewards". At 41 he is silent in the background,
+  so the show's office waits for "Kill the Boy" (45), a role step of its own
+  (#2514).
 - Jaremy Rykker 7 / 22: `deceased` at chapter 61, book only, where Jon VIII
   tells it.
 - Othor 8 / 53: opens `deceased`, as Jafer Flowers does. Jon III (chapter 20)
