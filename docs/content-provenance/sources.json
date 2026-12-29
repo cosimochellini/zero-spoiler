@@ -40362,6 +40362,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=26530",
       "contentSha256": "ec4348f337b56719078ee6f433f8de7a879a2a4e3ac8559b68e317e7322c4a22"
     },
+    "iaf-en-Jack_Bulwer-16240.json": {
+      "locale": "en",
+      "title": "Jack Bulwer",
+      "revision": 16240,
+      "revisionDate": "2016-05-26T15:32:09Z",
+      "url": "https://iceandfire.fandom.com/wiki/Jack_Bulwer",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=16240",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=16240",
+      "contentSha256": "f691c4845d1f3dbb52fc43f733ac411148631e4190eea5da5dc576b2ad3216e5"
+    },
     "iaf-en-Jade_Sea-10792.json": {
       "locale": "en",
       "title": "Jade Sea",

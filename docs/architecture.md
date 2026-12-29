@@ -698,10 +698,11 @@ High Sparrow's death and Cersei's crowning, both the show's alone.
 Its Wall group (#1947) files six records, all the books' alone, from Jon's
 chapters: Wun Weg Wun Dar Wun and Leathers (311), Alys Karstark, Sigorn and Ser
 Patrek of King's Mountain (321) and Gerrick Kingsblood (341); #1948 draws them,
-with Patrek's death and Olly's hanging as stages. It steps Val and Cotter Pyke
-in the books, and in the show Jon's return to House Stark and his crown, Edd's
-command of Castle Black, Davos's and Tormund's service with Jon, Melisandre's
-banishment and Olly's hanging. Its inventory is
+with Patrek's death and Olly's hanging as stages. Black Jack Bulwer (300, books
+only) is filed later with the Night's Watch ranks (#2508), dead at 303. It steps
+Val and Cotter Pyke in the books, and in the show Jon's return to House Stark
+and his crown, Edd's command of Castle Black, Davos's and Tormund's service with
+Jon, Melisandre's banishment and Olly's hanging. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-wall.md`.
 
 Its Braavos group (#1953) files Lady Crane, the show's alone (55, ordered at

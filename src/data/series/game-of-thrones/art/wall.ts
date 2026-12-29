@@ -1373,7 +1373,7 @@ const JACK_HOOD: Stroke[] = [
 ]
 
 /**
- * Three spears stood in the snow at night: the heads of his ranging come
+ * Three spears stood up at night: the heads of his ranging come
  * back on them, north of Castle Black, in Melisandre I (chapter 303). The
  * heads are left out; the accent is the middle spear's point.
  */
@@ -1385,11 +1385,6 @@ const JACK_SPEARS: Stroke[] = [
   },
   { d: 'M80 40 l-6 -2 l6 -16 l6 16 Z', role: 'accent' },
   { d: 'M20 150 H140', role: 'ambient', dashed: true },
-  {
-    d: 'M36 150 Q48 142 60 150 M68 150 Q80 142 92 150 M100 150 Q112 142 124 150',
-    role: 'ambient',
-  },
-  { d: 'M44 90 H52 M76 82 H84 M108 90 H116', role: 'soft' },
 ]
 
 export const WALL_DRAWINGS = {
