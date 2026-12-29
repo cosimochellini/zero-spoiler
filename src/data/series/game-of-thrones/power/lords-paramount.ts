@@ -199,6 +199,9 @@ export const LORDS_PARAMOUNT: PowerBody<ThronesVocabulary> = {
         // Man (site chapter 245). In the books he claims the Seastone Chair
         // before it (244), as a claimant.
         { episode: 55, chapter: 245, value: 'euron-greyjoy' },
+        // Killed by Jaime below the Red Keep: "The Bells" (episode 72), the
+        // show's alone, his status step (#2524).
+        { episode: 72, chapter: 344, source: 'episode', value: null },
       ],
     },
     {

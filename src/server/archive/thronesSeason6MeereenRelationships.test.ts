@@ -1218,7 +1218,10 @@ const PINS: RelationshipPin[] = [
     unit: 'episode',
     at: 57,
     order: 328,
-    words: { en: 'to kill Yara and Theon', it: 'vuole uccidere Yara e Theon' },
+    words: {
+      en: 'fled the islands before Euron could kill them',
+      it: 'fuggiti dalle isole prima che Euron potesse ucciderli',
+    },
   },
   {
     owner: 'asha-greyjoy',

@@ -195,13 +195,18 @@ const SMILER: Stroke[] = [
   { d: 'M30 150 H124', role: 'ambient', dashed: true },
 ]
 
-/** Euron's ship's hull, mast and yard, under both his drawings. */
-const SILENCE_HULL: Stroke[] = [
+/** Euron's ship's hull, under all his drawings. */
+const SILENCE_KEEL: Stroke[] = [
   { d: 'M36 124 Q84 140 136 120 L132 132 Q86 152 40 136 Z' },
   { d: 'M36 124 Q28 112 30 98 Q31 90 38 92' },
   { d: 'M136 120 Q142 112 140 104' },
   { d: 'M44 128 Q86 142 130 126', role: 'soft' },
   { d: 'M98 139 l5 -4 M108 136 l5 -4 M118 132 l5 -4', role: 'ambient' },
+]
+
+/** The hull with its mast and yard standing, under both his living drawings. */
+const SILENCE_HULL: Stroke[] = [
+  ...SILENCE_KEEL,
   { d: 'M88 132 V24 M48 38 L128 28' },
 ]
 
@@ -266,6 +271,41 @@ export const ironbornRedrawn: Redrawings = {
         {
           d: 'M56 128 Q54 120 52 112 Q58 116 60 121 Q60 112 63 105 Q67 112 68 120 Q70 110 74 104 Q76 112 76 120 Q80 114 84 109 Q84 117 83 123 Q86 119 91 116 Q89 122 88 128 Q72 134 56 128 Z',
           role: 'accent',
+        },
+        ...SEA,
+      ],
+    },
+    // The same ship wrecked: heeled over, the mast snapped above the yard
+    // that has come down across the deck, the sail, still the accent, torn
+    // and hanging from it, smoke rising. Drogon burns the Iron Fleet and the
+    // Silence with it in "The Bells" (episode 72), and Euron dies of Jaime's
+    // sword the same day (Game of Thrones Wiki, The Bells). The show's alone
+    // (#2524): the books leave him alive, so chapter 344, their last, only
+    // orders it. How he dies is not drawn.
+    {
+      episode: 72,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        ...moved(
+          [
+            ...SILENCE_KEEL,
+            { d: 'M88 91 V70 L92 61 M88 70 L84 63' },
+            { d: 'M44 100 L126 84' },
+            {
+              d: 'M54 98 L116 86 Q122 100 114 116 L108 110 L103 121 L96 112 L88 124 L82 114 L72 122 L66 112 Q56 108 54 98 Z',
+              role: 'accent',
+            },
+            {
+              d: 'M76 94 Q80 104 76 116 M100 89 Q106 100 100 112',
+              role: 'soft',
+            },
+          ],
+          'translate(0 6) rotate(-14 86 132)',
+        ),
+        {
+          d: 'M98 52 Q90 42 97 32 Q104 22 97 12 M112 62 Q106 54 111 46 Q116 38 112 30',
+          role: 'ambient',
         },
         ...SEA,
       ],

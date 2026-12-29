@@ -9808,8 +9808,8 @@ const meereen6 = {
     character: 'euron-greyjoy',
     type: { en: 'Uncle', it: 'Zio' },
     summary: {
-      en: 'Her uncle, who admitted killing Balon and won the kingsmoot over her by promising to marry Daenerys. Euron means to kill Yara and Theon.',
-      it: 'Suo zio, che ha ammesso di aver ucciso Balon e ha vinto contro di lei l’acclamazione di re promettendo di sposare Daenerys. Euron vuole uccidere Yara e Theon.',
+      en: 'Her uncle, who admitted killing Balon and won the kingsmoot over her by promising to marry Daenerys. Yara and Theon fled the islands before Euron could kill them.',
+      it: 'Suo zio, che ha ammesso di aver ucciso Balon e ha vinto contro di lei l’acclamazione di re promettendo di sposare Daenerys. Yara e Theon sono fuggiti dalle isole prima che Euron potesse ucciderli.',
     },
   },
   asBalon57: {
