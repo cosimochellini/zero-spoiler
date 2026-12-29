@@ -256,30 +256,6 @@ const YORK_PLATE: Stroke[] = [
 ]
 
 /**
- * Saturn's square black hat in 3/4, low and wide, flat on top with softened
- * corners, the band in soft, and hatched because it is black.
- */
-const SATURN_HAT: Stroke[] = [
-  {
-    d: 'M34 94 Q32 92 36 91 L78 84 Q80 83.5 82 84 L124 91 Q128 92 126 94 L82 103 Q80 104 78 103 Z',
-  },
-  { d: 'M34 94 V108 Q34 112 38 113.5 Q58 119 80 119 V103' },
-  { d: 'M80 119 Q102 119 122 113.5 Q126 112 126 108 V94' },
-  { d: 'M34 104 Q58 114 80 114 Q102 114 126 104', role: 'soft' },
-  {
-    d: 'M38 106 l8 -6 M44 115 l14 -10 M60 118 l14 -10 M86 118 l14 -10 M104 115 l14 -10 M64 92 l12 -6 M88 96 l12 -6',
-    role: 'ambient',
-  },
-]
-
-/** Saturn's walking cane lying in front of the hat, the round grip as the accent. */
-const SATURN_CANE: Stroke[] = [
-  { d: 'M24 176 L132 152 M25.5 182 L133.5 158' },
-  { d: 'M24 176 L25.5 182' },
-  { d: 'M133 151 c4 -12 26 -10 26 4 c0 12 -16 14 -24 6', role: 'accent' },
-]
-
-/**
  * The Five Elders' awakened forms each wear the ribbon of dark, flaming
  * smoke round the shoulders (ch. 1110 pp. 4-7, ep. 1144): a ribbon looping
  * round, its far side dashed, flames licking up off it, all in ambient.
@@ -418,7 +394,49 @@ const ALPHA_GLASSES: Stroke[] = [
   shadow(42, 176, 32),
 ]
 
-/** The drawings of the records filed in the egghead stretch of the route. */
+const VEGAPUNK_HEAD: Stroke[] = [
+  {
+    d: 'M45 42C30 4 65 6 80 13C101 2 128 15 115 42Q80 49 45 42Z',
+    role: 'accent',
+  },
+  { d: 'M80 13Q85 4 100 4Q96 14 80 13ZM74 45V62M86 45V62' },
+  {
+    d: 'M34 66Q80 57 126 66L122 103Q139 89 138 110Q136 124 120 122L112 145Q80 166 48 145L40 122Q22 124 22 107Q23 92 38 102Z',
+  },
+  {
+    d: 'M36 77Q10 67 6 91L20 85L12 107L26 99M125 74L150 68L141 85L156 96L135 98',
+  },
+  {
+    d: 'M69 114C47 108 50 129 19 132Q45 155 79 134Q111 153 143 130C115 132 112 108 91 114',
+  },
+  { d: 'M69 114C63 94 96 92 91 114Q81 126 69 114Z' },
+  {
+    d: 'M47 29L54 40M54 26L63 41M64 32L69 41M43 72L46 90M50 71L52 82M33 135L55 128M123 136L108 129',
+    role: 'soft',
+  },
+]
+
+const JAYGARCIA_SATURN_HEAD: Stroke[] = [
+  { d: 'M39 54L41 15Q80 8 119 15L122 54Q76 47 39 54Z', role: 'accent' },
+  {
+    d: 'M41 54C6 52 15 91 33 76Q3 81 20 106Q4 128 35 133L47 121M120 54C153 53 148 90 127 77Q155 82 141 107Q156 133 122 133L113 120',
+  },
+  {
+    d: 'M43 54L39 93L52 114M117 53L121 93L108 111M107 53L89 92L114 66M73 77L66 102Q79 110 93 100L87 78',
+  },
+  { d: 'M67 100Q49 93 30 134Q55 134 80 114Q105 134 131 134Q114 94 93 100' },
+  { d: 'M39 134Q32 162 56 158Q63 180 81 171Q101 181 108 158Q133 158 120 134' },
+  {
+    d: 'M47 22L49 45M54 21L56 44M62 21L63 39M27 64Q34 61 34 68M22 94Q31 88 34 96M133 89Q143 95 132 102M51 140L58 151M65 131L73 160M88 134L86 162M104 137L102 151',
+    role: 'soft',
+  },
+]
+
+const SATURN_HORNED: Stroke[] = [
+  ...JAYGARCIA_SATURN_HEAD,
+  { d: 'M35 55Q5 55 12 7Q16 32 38 35M124 55Q153 55 149 7Q143 32 122 35' },
+]
+
 export const eggheadArt = {
   // The cracked laboratory on its cloud before the Frontier Dome appears (1090).
   'egghead': [
@@ -444,31 +462,7 @@ export const eggheadArt = {
     ...EGGHEAD_ISLAND_SEA,
   ],
 
-  // The apple core on its shaft that stands on Vegapunk's sliced head, set
-  // apart as an object, as he is first met at 1096: the red top of the apple
-  // with its cut rim, the stem and leaf as the accent, the core
-  // bitten down to a narrow waist under it with a seed pocket in its flesh, the far side
-  // hatched, and the shaft that is driven into his head. No head.
-  'vegapunk': [
-    { d: 'M38 90 C32 58 60 44 80 54 C100 44 128 58 122 90' },
-    { d: ellipse(80, 90, 42, 9) },
-    { d: 'M52 68 q8 -10 18 -10', role: 'soft' },
-    { d: 'M80 54 C80 46 82 40 86 36', role: 'accent' },
-    { d: 'M86 36 q16 -8 22 4 q-14 8 -22 -4z', role: 'accent' },
-    { d: 'M106 64 l8 -5 M110 76 l8 -5', role: 'ambient' },
-    {
-      d: 'M48 96 q8 0 10 6 q6 2 6 8 q4 4 4 10 q2 6 4 12 M112 96 q-8 0 -10 6 q-6 2 -6 8 q-4 4 -4 10 q-2 6 -4 12',
-    },
-    { d: 'M62 102 q12 4 12 20 q-10 -6 -12 -20', role: 'soft' },
-    {
-      d: 'M66 106 q4 2 3 6 q-4 -2 -3 -6 M69 114 q4 2 3 6 q-4 -2 -3 -6',
-      role: 'soft',
-    },
-    { d: 'M94 110 l6 -4 M90 122 l5 -4', role: 'ambient' },
-    { d: ellipse(80, 132, 8, 2.5), role: 'soft' },
-    { d: 'M77 134.5 V172 L80 178 L83 172 V134.5' },
-    shadow(80, 188, 24),
-  ],
+  'vegapunk': [...VEGAPUNK_HEAD, shadow(80, 188, 47)],
 
   // Shaka's helmet seen from the side, as it first shows at 1091: the black
   // dome hatched on the far side, the edge of the face plate, the band
@@ -654,11 +648,7 @@ export const eggheadArt = {
     shadow(80, 166, 58),
   ],
 
-  // His square black hat and his walking cane, the grip as the accent: he
-  // has both from his first appearance (151) and on the way to Egghead
-  // (1105). His human-beast form at 1128 and his death at 1155, in
-  // `eggheadRedrawn`.
-  'jaygarcia-saturn': [...SATURN_HAT, ...SATURN_CANE, shadow(80, 132, 50)],
+  'jaygarcia-saturn': [...JAYGARCIA_SATURN_HEAD, shadow(80, 188, 47)],
 
   // A joint of meat on the bone with a bite taken out of it, the bite as the
   // accent: she has one when she first turns up beside Ivankov, biting it in
@@ -1325,9 +1315,6 @@ export const eggheadArt = {
   ],
 } satisfies Drawings
 
-/** Vegapunk's apple core on its shaft, without the shadow under it. */
-const VEGAPUNK_APPLE = eggheadArt.vegapunk.slice(0, -1)
-
 /** Edison's plug, without its cord and its shadow. */
 const EDISON_PLUG = eggheadArt.edison.slice(0, -2)
 
@@ -1346,20 +1333,14 @@ const ATLAS_GLOVE: Stroke[] = eggheadArt.atlas
 
 /** The records of this stretch drawn again, from the episode the story changes them. */
 export const eggheadRedrawn: Redrawings = {
-  // The apple core of his first drawing toppled over onto its side, the
-  // shaft sticking out along the ground, and above it the line of a heart
-  // monitor that peaks once and runs flat. Kizaru runs him through with a
-  // sword of light as Sanji carries him off (ch. 1108 p. 12), and the
-  // monitor in his laboratory beeps on as his recorded message starts
-  // (p. 13). Episode 1142 adapts it.
   'vegapunk': [
     {
       episode: 1142,
       chapter: 1108,
       value: [
-        ...moved(VEGAPUNK_APPLE, 'translate(6 26) rotate(-78 80 110)'),
-        { d: 'M6 40 H50 L56 26 L62 52 L68 34 L72 40 H154', role: 'ambient' },
-        shadow(84, 176, 62),
+        ...VEGAPUNK_HEAD,
+        { d: 'M6 169H48L57 154L66 180L77 163L82 169H153' },
+        shadow(80, 188, 47),
       ],
     },
   ],
@@ -1527,66 +1508,28 @@ export const eggheadRedrawn: Redrawings = {
       ],
     },
   ],
-  // The same small black hat, two great ox horns grown out from under its
-  // brim, sweeping out and down and then up to points that turn in, as the
-  // accent, their outer curves hatched because they are black. The cane in
-  // front has grown with him into a long twisted stick with a lumpy knot of
-  // root for a head. He is first seen in this human-beast form on Egghead at
-  // 1128 (ch. 1094 p. 14). A Zoan form is a lasting stage, so Joy Boy's Haki
-  // forcing him out of it at 1153 changes nothing here. At 1155 (ch. 1125
-  // p. 14) Im kills him in front of the vice admirals and leaves only his
-  // bones: his hat knocked over onto its side, the cane lying where it
-  // was, a bone beside them and smoke rising. No skull, which would be a
-  // face.
+
   'jaygarcia-saturn': [
     {
       episode: 1128,
       chapter: 1094,
       value: [
-        ...SATURN_HAT,
+        ...moved(SATURN_HORNED, 'translate(21 0) scale(0.74)'),
         {
-          d: 'M36 112.5 C18 118.5 3 105 7.5 84 C10.5 70.5 19.5 60 31.5 54 C22.5 66 16.5 81 21 93 C24 100.5 30 103.5 36 102',
-          role: 'accent',
+          d: 'M50 95L15 70L5 133L21 83L43 110L20 105L9 166L29 120L53 125L38 145L44 180L50 150L75 130M108 95L145 70L155 133L139 83L117 110L140 105L151 166L131 120L107 125L122 145L116 180L110 150L85 130',
         },
-        {
-          d: 'M124 112.5 C142 118.5 157 105 152.5 84 C149.5 70.5 140.5 60 128.5 54 C137.5 66 143.5 81 139 93 C136 100.5 130 103.5 124 102',
-          role: 'accent',
-        },
-        {
-          d: 'M9.8 97.5 l6.8 -4.5 M16.5 108 l7.5 -5.2 M150.2 97.5 l-6.8 -4.5 M143.5 108 l-7.5 -5.2',
-          role: 'ambient',
-        },
-        { d: 'M14 182 C40 176 60 178 84 170 C102 164 116 162 130 155' },
-        { d: 'M15 187 C42 182 62 184 86 176 C104 170 118 168 134 161' },
-        { d: 'M14 182 L15 187' },
-        {
-          d: 'M40 180 q6 4 12 0 M74 174 q6 4 12 -1 M108 166 q6 3 11 -1',
-          role: 'soft',
-        },
-        {
-          d: 'M130 155 C130 147 136 140 144 141 C150 138 155 143 153 149 C155 155 149 160 143 158 C139 162 134 162 134 161',
-        },
-        shadow(80, 132, 50),
+        shadow(80, 188, 47),
       ],
     },
     {
       episode: 1155,
       chapter: 1125,
       value: [
-        ...moved(SATURN_HAT, 'translate(-14 34) rotate(-74 80 110)'),
-        ...SATURN_CANE,
+        ...moved(JAYGARCIA_SATURN_HEAD, 'translate(15 0) scale(0.8)'),
         {
-          d: 'M96 140 q-5 -4 -2 -8 q4 -2 6 2 L124 126 q2 -5 6 -3 q3 4 -2 7 q4 3 1 6 q-4 2 -6 -2 L104 144 q-1 5 -6 3 q-3 -3 2 -7',
+          d: 'M25 168Q9 148 11 164Q4 186 25 176L121 164Q146 180 140 159Q147 138 121 154ZM56 157Q38 143 50 131M100 149Q120 139 110 128',
         },
-        {
-          d: 'M110 100 c-8 -10 8 -18 0 -28 c-8 -10 8 -18 0 -28',
-          role: 'ambient',
-        },
-        {
-          d: 'M128 106 c-6 -8 6 -14 0 -22 c-6 -8 6 -14 0 -22',
-          role: 'ambient',
-        },
-        shadow(80, 190, 60),
+        shadow(80, 188, 47),
       ],
     },
   ],

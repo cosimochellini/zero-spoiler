@@ -779,6 +779,44 @@ const BUGGY_CLOWN: Stroke[] = [
   { d: 'M73 103Q75 98 82 98', role: 'soft' },
 ]
 
+const ZEFF_HEAD: Stroke[] = [
+  {
+    d: 'M42 96L34 35Q16 10 54 14Q67 2 82 13Q107 2 118 18Q143 16 126 41L117 97Z',
+  },
+  { d: 'M40 80Q80 74 119 80M43 22L51 69M112 23L107 70' },
+  { d: 'M67 24L91 45M91 23L68 45M68 50L91 71M91 50L68 71', role: 'accent' },
+  { d: 'M43 97L48 123M116 97L112 123M74 105L67 125L87 124' },
+  {
+    d: 'M70 125Q46 118 37 135L18 163L25 167L49 143L79 134L112 143L136 168L143 163L124 137Q112 119 87 125',
+  },
+  {
+    d: 'M19 161L6 157L12 170L7 181L24 169L35 177L29 163ZM134 165L125 179L139 174L153 182L149 169L155 157L141 161Z',
+  },
+  { d: 'M52 143L67 157H95L109 143M59 150L43 173L79 162L113 173L99 152' },
+  {
+    d: 'M52 21L59 69M60 20L64 68M100 24L97 69M47 85L50 92M55 84L57 91M62 84L64 91M70 84L72 91',
+    role: 'soft',
+  },
+]
+
+const TASHIGI_HEAD: Stroke[] = [
+  {
+    d: 'M19 144L26 95Q9 20 78 18Q145 12 135 99L147 148L121 137L128 155L96 139M22 143L40 135L36 151L65 135',
+  },
+  { d: 'M31 94L43 57L50 71L69 43L63 70L82 57L99 37L95 62L116 77L127 107' },
+  {
+    d: 'M33 84L70 80L68 101Q41 110 37 98ZM88 80L125 83L119 101Q94 107 90 98ZM70 87Q79 80 89 87',
+    role: 'accent',
+  },
+  { d: 'M41 103Q45 125 80 141Q109 131 117 103M79 94L75 108L83 110' },
+  { d: 'M56 131L22 159L58 151L74 177L108 145L131 156L105 128' },
+  { d: 'M91 166L145 128L151 137L98 176ZM122 132L140 158' },
+  {
+    d: 'M32 72Q34 42 62 30M44 47L55 39M111 41L125 70M39 92L51 84M50 98L62 86M95 94L106 84M109 97L118 88M33 110L30 131M124 111L132 138',
+    role: 'soft',
+  },
+]
+
 export const eastBlueArt = {
   // The drifting barrel (episode 1, chapter 2), caught in a breaking swell.
   'romance-dawn': [
@@ -1754,37 +1792,7 @@ export const eastBlueArt = {
     ...SEA,
   ],
 
-  // His toque, nearly as tall as he is: the pleated puff on top, the tall
-  // crown with its folds, the band, the far side hatched, and the crossed
-  // stitches the show draws down its front, in his colour. He kicks Luffy
-  // into service in it in episode 20.
-  'zeff': [
-    { d: 'M52 152 C50 120 48 92 46 68 M108 152 C110 120 112 92 114 68' },
-    {
-      d: 'M46 68 C34 64 32 46 46 40 C50 26 110 26 114 40 C128 46 126 64 114 68 C96 74 64 74 46 68',
-    },
-    {
-      d: 'M58 66 C54 54 56 42 64 34 M80 70 V30 M102 66 C106 54 104 42 96 34',
-      role: 'soft',
-    },
-    {
-      d: 'M52 152 V166 M108 152 V166 M52 152 Q80 162 108 152 M52 166 Q80 176 108 166',
-    },
-    {
-      d: 'M64 146 C62 122 60 98 58 76 M96 146 C98 122 100 98 102 76',
-      role: 'soft',
-    },
-    { d: 'M80 78 V150', role: 'soft' },
-    {
-      d: 'M74 86 l12 10 M86 86 l-12 10 M74 102 l12 10 M86 102 l-12 10',
-      role: 'accent',
-    },
-    {
-      d: 'M104 90 l8 -6 M105 108 l8 -6 M106 126 l7 -5 M107 144 l6 -4 M116 54 l6 -4',
-      role: 'ambient',
-    },
-    shadow(80, 184, 40),
-  ],
+  'zeff': [...ZEFF_HEAD, shadow(80, 188, 47)],
   // The plate of rice Sanji brings him outside at 21, set back on the table,
   // and in front of it his pair of tonfa laid side by side: each a long bar
   // with a short handle across its end and an iron ball weighting the other,
@@ -2228,39 +2236,7 @@ export const eastBlueArt = {
     { d: 'M145 90C157 72 123 71 139 51Q151 37 135 28', role: 'soft' },
   ],
 
-  // Shigure in its sheath, laid on the diagonal: the wrapped grip, the
-  // four-petalled guard in 3/4, the sheath's dark upper half hatched and its
-  // pale lower half plain. Below it on the table lie her glasses, folded, in
-  // her colour. She collects the sword from the arms shop in episode 49.
-  'tashigi': [
-    {
-      d: 'M14 54 L38.1 69.1 M19.4 45.4 L43.5 60.5 M14 54 A5.1 2.5 122.1 0 1 19.4 45.4',
-    },
-    {
-      d: 'M16 55.2 L24.3 48.5 M21.4 46.6 L18.9 57.1 M19.9 57.7 L28.2 50.9 M25.3 49.1 L22.8 59.5 M23.8 60.1 L32.1 53.4 M29.2 51.5 L26.7 62 M27.7 62.5 L36 55.8 M33 54 L30.6 64.4 M31.5 65 L39.9 58.2 M36.9 56.4 L34.5 66.8 M35.4 67.4 L43.8 60.7 M40.8 58.8 L38.4 69.3',
-      role: 'soft',
-    },
-    {
-      d: 'M37.3 69.1 C29.1 74.4 41.8 82.3 43 72.7 C44.2 81.1 57 60.8 48.9 63.4 C57 58 44.4 50.1 43.1 59.7 C41.9 51.3 29.2 71.7 37.3 69.1 Z',
-    },
-    {
-      d: 'M42 73.2 A6.5 2.6 122.1 0 0 48.9 62.2 M42 73.2 L144.5 137.5 M48.9 62.2 L151.5 126.5 M144.5 137.5 A6.5 3.9 122.1 0 0 151.5 126.5',
-    },
-    {
-      d: 'M88.3 102.2 A6.5 2.6 122.1 0 0 95.2 91.2 M135.2 131.6 A6.5 2.6 122.1 0 0 142.1 120.6',
-      role: 'soft',
-    },
-    {
-      d: 'M46.4 75.2 L56.4 67.7 M51.9 78.6 L61.8 71.1 M57.3 82.1 L67.3 74.5 M62.8 85.5 L72.7 77.9 M68.2 88.9 L78.2 81.3 M73.7 92.3 L83.6 84.8 M79.1 95.7 L89.1 88.2 M84.6 99.2 L94.6 91.6',
-      role: 'ambient',
-    },
-    {
-      d: 'M26.7 152.8 L51.1 146.4 L53.8 160 L30.5 165 Z M63.6 145.1 L88 138.8 L90.8 153.6 L66.2 158.7 Z M51.7 151.4 Q57.3 145.8 64 148.9',
-      role: 'accent',
-    },
-    { d: 'M26.8 154 L60.3 137.9 M88.2 140 L54.9 134.7', role: 'soft' },
-    shadow(84, 176, 60),
-  ],
+  'tashigi': [...TASHIGI_HEAD, shadow(80, 188, 47)],
   // His storm-tossed hood framing the diamond pattern of his tattoo (53).
   'monkey-d-dragon': [
     {

@@ -847,6 +847,10 @@ describe('a record drawn again later in the story', () => {
     // The sword leg and the gun forearm again once Sulong is over.
     ['inuarashi', 3, 1],
     ['nekomamushi', 3, 1],
+    ['killer', 1, 'first'],
+    ['carrot', 1, 'first'],
+    ['carrot', 2, 0],
+    ['carrot', 3, 'first'],
     // Shishilian's hat again once Sulong is over.
     ['shishilian', 1, 'first'],
   ] as const)(
@@ -1072,10 +1076,14 @@ describe('a record drawn again later in the story', () => {
 
   it('gives Momonosuke the whole grown dragon only from episode 1047', () => {
     const momonosuke = filed('momonosuke')
-    const [crest, grown] = REDRAWINGS['momonosuke']!
+    const [child, crest, grown, shogun] = REDRAWINGS['momonosuke']!
     const drawnAt = (bookmark: Bookmark | null): Stroke[] =>
       characterOf(momonosuke, readerFor(bookmark, 'en')).visual.strokes
 
+    expect(drawnAt(ep(621))).toBe(DRAWINGS.momonosuke)
+    expect(drawnAt(ep(622))).toBe(child!.value)
+    expect(drawnAt(ep(1077))).toBe(grown!.value)
+    expect(drawnAt(ep(1078))).toBe(shogun!.value)
     expect(crest!.episode).toBe(768)
     expect(grown!.episode).toBe(1047)
 
