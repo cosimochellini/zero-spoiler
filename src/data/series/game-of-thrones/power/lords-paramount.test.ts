@@ -1,0 +1,225 @@
+import { describe, expect, it } from 'vitest'
+
+import type { Bookmark } from '~/lib/progress/episode'
+import { characterPage } from '~/server/archive/pages.server'
+import { powerPage } from '~/server/archive/power.server'
+import { readerFor } from '~/server/archive/reader.server'
+import {
+  bodyGates,
+  edges,
+  powerLeaks,
+  seatsOf,
+  type Steps,
+  V,
+} from '~/test/power'
+import { loadedSeries } from '~/test/series'
+
+import { LORDS_PARAMOUNT } from './lords-paramount'
+
+const THRONES = loadedSeries('game-of-thrones')
+
+/** The lords' seats at a bookmark: holder ids, `vacant` or `unknown`. */
+const seatsAt = (bookmark: Bookmark): string[] | undefined =>
+  seatsOf(THRONES, 'lords-paramount', bookmark)
+
+const chapter = (at: number): Bookmark => ({ mode: 'chapter', chapter: at })
+const episode = (at: number): Bookmark => ({ mode: 'episode', episode: at })
+
+/**
+ * The books' seats, in the page's order: Winterfell, Casterly Rock,
+ * Riverrun, the Eyrie, Highgarden, Sunspear, Pyke and Storm's End, each
+ * listed once told. Storm's End opens with its castle's record at 105 and
+ * yields to Stannis at 118, Riverrun waits for Emmon from Edmure's capture
+ * at 197 to 259, and Roose holds Winterfell from 197 to the end.
+ */
+const NED = ['eddard-stark']
+const ROBIN = [...NED, 'robin-arryn']
+const TYWIN = ROBIN.toSpliced(1, 0, 'tywin-lannister')
+const NO_NED = TYWIN.with(0, V)
+const ROBB = TYWIN.with(0, 'robb-stark').toSpliced(2, 0, 'hoster-tully')
+const BALON = [...ROBB, 'balon-greyjoy']
+const RENLY = [...BALON, 'renly-baratheon']
+const NO_RENLY = RENLY.with(5, V)
+const STANNIS = RENLY.with(5, 'stannis-baratheon')
+const MACE = STANNIS.toSpliced(4, 0, 'mace-tyrell')
+const EDMURE = MACE.with(2, 'edmure-tully')
+const NO_BALON = EDMURE.with(5, V)
+const NO_ROBB = NO_BALON.with(0, V)
+const ROOSE = NO_ROBB.with(0, 'roose-bolton').with(2, V)
+const NO_TYWIN = ROOSE.with(1, V)
+const DORAN = NO_TYWIN.toSpliced(5, 0, 'doran-martell')
+const EURON = DORAN.with(6, 'euron-greyjoy')
+const EMMON = EURON.with(2, 'emmon-frey')
+
+const CHAPTERS: Steps = [
+  [2, NED],
+  [35, ROBIN],
+  [57, TYWIN],
+  [66, NO_NED],
+  [72, ROBB],
+  [85, BALON],
+  [105, RENLY],
+  [107, NO_RENLY],
+  [118, STANNIS],
+  [139, MACE],
+  [179, EDMURE],
+  [189, NO_BALON],
+  [195, NO_ROBB],
+  [197, ROOSE],
+  [221, NO_TYWIN],
+  [228, DORAN],
+  [245, EURON],
+  [259, EMMON],
+]
+
+/**
+ * The show's: Storm's End opens vacant with its castle's record (18),
+ * Riverrun opens vacant at Hoster's funeral (23), Walder holds Riverrun from
+ * 30 save between 55 and 58, and the season's end hands Winterfell to Jon
+ * and Highgarden to Olenna.
+ */
+const EP_ROBIN = [...NED, 'robin-arryn']
+const EP_TYWIN = EP_ROBIN.toSpliced(1, 0, 'tywin-lannister')
+const EP_NO_NED = EP_TYWIN.with(0, V)
+const EP_ROBB = EP_TYWIN.with(0, 'robb-stark')
+const EP_BALON = [...EP_ROBB, 'balon-greyjoy']
+const EP_STORMS_END = [...EP_BALON, V]
+const EP_FUNERAL = EP_STORMS_END.toSpliced(2, 0, V)
+const EP_EDMURE = EP_FUNERAL.with(2, 'edmure-tully')
+const EP_NO_ROBB = EP_EDMURE.with(0, V)
+const EP_ROOSE = EP_NO_ROBB.with(0, 'roose-bolton').with(2, 'walder-frey')
+const EP_MACE = EP_ROOSE.toSpliced(4, 0, 'mace-tyrell')
+const EP_NO_TYWIN = EP_MACE.with(1, V)
+const EP_DORAN = EP_NO_TYWIN.toSpliced(5, 0, 'doran-martell')
+const EP_NO_DORAN = EP_DORAN.with(5, V)
+const EP_RAMSAY = EP_NO_DORAN.with(0, 'ramsay-snow').with(6, V)
+const EP_EURON = EP_RAMSAY.with(2, V).with(6, 'euron-greyjoy')
+const EP_RETAKEN = EP_EURON.with(2, 'walder-frey')
+const EP_NO_RAMSAY = EP_RETAKEN.with(0, V)
+const EP_END = EP_NO_RAMSAY.with(0, 'jon-snow')
+  .with(2, V)
+  .with(4, 'olenna-tyrell')
+
+const EPISODES: Steps = [
+  [5, EP_ROBIN],
+  [7, EP_TYWIN],
+  [9, EP_NO_NED],
+  [10, EP_ROBB],
+  [12, EP_BALON],
+  [18, EP_STORMS_END],
+  [23, EP_FUNERAL],
+  [26, EP_EDMURE],
+  [29, EP_NO_ROBB],
+  [30, EP_ROOSE],
+  [32, EP_MACE],
+  [40, EP_NO_TYWIN],
+  [44, EP_DORAN],
+  [51, EP_NO_DORAN],
+  [52, EP_RAMSAY],
+  [55, EP_EURON],
+  [58, EP_RETAKEN],
+  [59, EP_NO_RAMSAY],
+  [60, EP_END],
+]
+
+/** The seats a character's page links at a bookmark, in English. */
+function seatLinksAt(id: string, bookmark: Bookmark): unknown {
+  const page = characterPage(id, readerFor(THRONES.archive, bookmark, 'en'))
+
+  return page !== undefined && 'detail' in page ?
+      page.detail.facts.seats
+    : undefined
+}
+
+describe('the Lords Paramount', () => {
+  it.each(edges(CHAPTERS))(
+    'seat at chapter $at what the books have told',
+    ({ at, before, seats }) => {
+      expect(seatsAt(chapter(at - 1))).toStrictEqual(before)
+      expect(seatsAt(chapter(at))).toStrictEqual(seats)
+    },
+  )
+
+  // The show's first change comes after Lord Eddard has held his seat
+  // since episode 1.
+  it.each(edges(EPISODES))(
+    'seat at episode $at what the show has told',
+    ({ at, before = NED, seats }) => {
+      expect(seatsAt(episode(at - 1))).toStrictEqual(before)
+      expect(seatsAt(episode(at))).toStrictEqual(seats)
+    },
+  )
+
+  it('opens with Lord Eddard in both media', () => {
+    expect(seatsAt(chapter(1))).toBeUndefined()
+    expect(seatsAt(chapter(2))).toStrictEqual(NED)
+    expect(seatsAt(episode(1))).toStrictEqual(NED)
+  })
+
+  // Neither medium tells a change past these, to the end of the stage.
+  it.each([
+    [chapter(344), EMMON],
+    [episode(60), EP_END],
+  ] as const)('holds its seats at %o', (at, seats) => {
+    expect(seatsAt(at)).toStrictEqual(seats)
+  })
+
+  it('names the body and titles every seat in Italian', () => {
+    const body = powerPage(
+      readerFor(THRONES.archive, chapter(344), 'it'),
+    ).bodies.find(({ id }) => id === 'lords-paramount')
+
+    expect(body?.name).toBe('Lord supremi')
+    expect(body?.kind).toBe('council')
+    expect(body?.ended).toBe(false)
+    expect(body?.seats.map(({ title }) => title)).toStrictEqual([
+      'Grande Inverno',
+      'Castel Granito',
+      'Delta delle Acque',
+      'Nido dell’Aquila',
+      'Alto Giardino',
+      'Lancia del Sole',
+      'Pyke',
+      'Capo Tempesta',
+    ])
+  })
+
+  it('links Roose’s page to Winterfell in the books, and in the show until his death', () => {
+    const seat = [{ id: 'lords-paramount', title: 'Winterfell' }]
+
+    expect(seatLinksAt('roose-bolton', chapter(196))).toBeUndefined()
+    expect(seatLinksAt('roose-bolton', chapter(197))).toStrictEqual(seat)
+    expect(seatLinksAt('roose-bolton', chapter(344))).toStrictEqual(seat)
+    expect(seatLinksAt('roose-bolton', episode(29))).toBeUndefined()
+    expect(seatLinksAt('roose-bolton', episode(30))).toStrictEqual(seat)
+    expect(seatLinksAt('roose-bolton', episode(51))).toStrictEqual(seat)
+    expect(seatLinksAt('roose-bolton', episode(52))).toBeUndefined()
+  })
+
+  it('links Riverrun to each medium’s Frey alone', () => {
+    const seat = [{ id: 'lords-paramount', title: 'Riverrun' }]
+
+    expect(seatLinksAt('walder-frey', episode(30))).toStrictEqual(seat)
+    expect(seatLinksAt('walder-frey', episode(55))).toBeUndefined()
+    expect(seatLinksAt('walder-frey', episode(58))).toStrictEqual(seat)
+    expect(seatLinksAt('walder-frey', chapter(344))).toBeUndefined()
+    expect(seatLinksAt('emmon-frey', chapter(259))).toStrictEqual(seat)
+    expect(seatLinksAt('emmon-frey', chapter(344))).toStrictEqual(seat)
+    expect(seatLinksAt('emmon-frey', episode(60))).toBeUndefined()
+  })
+
+  it('links Stannis’s page to Storm’s End in the books alone', () => {
+    const seat = [{ id: 'lords-paramount', title: 'Storm’s End' }]
+
+    expect(seatLinksAt('stannis-baratheon', chapter(117))).toBeUndefined()
+    expect(seatLinksAt('stannis-baratheon', chapter(118))).toStrictEqual(seat)
+    expect(seatLinksAt('stannis-baratheon', chapter(344))).toStrictEqual(seat)
+    expect(seatLinksAt('stannis-baratheon', episode(49))).toBeUndefined()
+  })
+
+  it('leaks nothing on either side of any of its gates', () => {
+    expect(
+      powerLeaks(THRONES, bodyGates(THRONES, LORDS_PARAMOUNT)),
+    ).toStrictEqual([])
+  })
+})

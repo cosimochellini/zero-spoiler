@@ -1,13 +1,13 @@
 import type { Locale } from '~/i18n/locales'
 
 /**
- * Game of Thrones' groups. All but one are a faction record (#2024): the
+ * Game of Thrones' groups. All but two are a faction record (#2024): the
  * great houses, the two houses that rise in the riverlands and the north, the
  * two sworn bodies of the realm, and five more bodies the owner added: the
  * City Watch, the Faith Militant, the Golden Company, the Iron Bank and the
- * Sand Snakes. The Iron Throne and its small council is a body of the ranks
- * page alone (#2506), with no faction record, so it has no faction page and
- * no affiliation tags it.
+ * Sand Snakes. The Iron Throne and its small council (#2506) and the Lords
+ * Paramount (#2509) are bodies of the ranks page alone, with no faction
+ * record, so they have no faction page and no affiliation tags them.
  */
 export type ThronesGroup =
   | 'city-watch'
@@ -27,17 +27,21 @@ export type ThronesGroup =
   | 'iron-bank'
   | 'iron-throne'
   | 'kingsguard'
+  | 'lords-paramount'
   | 'nights-watch'
   | 'sand-snakes'
 
 /**
  * The name of every Game of Thrones group, its faction record's own, in both
- * locales; the Iron Throne's is its body's name on the ranks page, opened
- * where both media have named the small council (#2506). Server-only, and not part of the series' copy, which every page
- * ships: some name a house the reader meets late (House Martell). The faction
- * pages and a character's links to them print the record's name, once its
- * gate is reached. The Italian follows the Italian dub, as Italian Wikipedia
- * gives it, as the records' own prose does (#452).
+ * locales; the Iron Throne's and the Lords Paramount's are their bodies'
+ * names on the ranks page, opened where both media have named the small
+ * council (#2506) and met Lord Eddard of Winterfell (#2509). Server-only, and
+ * not part of the series' copy, which every page ships: some name a house the
+ * reader meets late (House Martell). The faction pages and a character's
+ * links to them print the record's name, once its gate is reached. The
+ * Italian follows the Italian dub, as Italian Wikipedia gives it, as the
+ * records' own prose does (#452); "Lord supremi" follows the records' "Lord
+ * supremo del Tridente".
  */
 export const GAME_OF_THRONES_GROUPS: Record<
   Locale,
@@ -63,6 +67,7 @@ export const GAME_OF_THRONES_GROUPS: Record<
     'faith-militant': 'Faith Militant',
     'golden-company': 'Golden Company',
     'iron-throne': 'Iron Throne and small council',
+    'lords-paramount': 'Lords Paramount',
   },
   it: {
     'nights-watch': 'Guardiani della notte',
@@ -84,5 +89,6 @@ export const GAME_OF_THRONES_GROUPS: Record<
     'faith-militant': 'Credo Militante',
     'golden-company': 'Compagnia Dorata',
     'iron-throne': 'Trono di Spade e Concilio ristretto',
+    'lords-paramount': 'Lord supremi',
   },
 }

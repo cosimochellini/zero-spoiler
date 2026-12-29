@@ -186,19 +186,26 @@ describe('the Iron Throne and the small council', () => {
     ])
   })
 
+  // His Highgarden seat among the Lords Paramount (#2509) follows the
+  // council's: until the sept burns in the show, to the end in the books.
   it('links Mace’s page to each medium’s seats', () => {
-    expect(seatLinksAt('mace-tyrell', episode(35))).toBeUndefined()
+    const highgarden = { id: 'lords-paramount', title: 'Highgarden' }
+
+    expect(seatLinksAt('mace-tyrell', episode(35))).toStrictEqual([highgarden])
     expect(seatLinksAt('mace-tyrell', episode(36))).toStrictEqual([
       { ...THRONE, title: 'Master of Ships' },
+      highgarden,
     ])
     expect(seatLinksAt('mace-tyrell', episode(42))).toStrictEqual([
       { ...THRONE, title: 'Master of Coin' },
       { ...THRONE, title: 'Master of Ships' },
+      highgarden,
     ])
     expect(seatLinksAt('mace-tyrell', episode(60))).toBeUndefined()
-    expect(seatLinksAt('mace-tyrell', chapter(325))).toBeUndefined()
+    expect(seatLinksAt('mace-tyrell', chapter(325))).toStrictEqual([highgarden])
     expect(seatLinksAt('mace-tyrell', chapter(326))).toStrictEqual([
       { ...THRONE, title: 'Hand' },
+      highgarden,
     ])
   })
 
