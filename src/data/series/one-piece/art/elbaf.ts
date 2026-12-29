@@ -289,43 +289,30 @@ export const elbafArt = {
     { d: 'M-4 152 H164', role: 'ambient', dashed: true },
   ],
 
-  // The foot of the colossal tree he is bound to in the Underworld, two
-  // turns of heavy chain wound round its trunk, and the drum-shaped cuff
-  // they run down to lying at its foot, every link still whole (1160). The
-  // chains come off in `elbafRedrawn`.
+  // Loki. Swept horns, blindfold, long plaits and the chains across his chest.
   'loki': [
-    { d: 'M30 -4 C34 50 34 104 24 128 C18 140 6 148 -4 150' },
-    { d: 'M130 -4 C126 50 126 104 136 128 C142 140 154 148 164 150' },
+    { d: 'M45 64Q4 76 9 10Q19 40 51 35ZM115 64Q156 76 151 10Q141 40 109 35Z' },
     {
-      d: 'M50 4 C52 18 50 26 52 36 M106 2 C104 18 106 30 104 42 M54 64 C56 72 54 80 56 88',
+      d: 'M36 64Q39 16 80 20Q121 16 124 64ZM38 52H122M73 22L70 50M87 22L90 50',
+    },
+    {
+      d: 'M42 66L115 85L119 66L48 89ZM45 78L69 66M92 89L117 76',
+      role: 'accent',
+    },
+    {
+      d: 'M47 89L58 117L80 131L103 116L116 86M79 88L72 101L86 103M43 67L27 89L37 84L22 118L43 106M117 66L135 88L124 83L140 118L117 106',
+    },
+    {
+      d: 'M43 98Q20 117 44 131Q23 142 44 156L33 176L58 170L44 156Q65 144 44 131Q60 119 43 98M117 98Q140 117 116 131Q137 142 116 156L127 176L102 170L116 156Q95 144 116 131Q100 119 117 98',
+    },
+    {
+      d: 'M16 40L28 34M21 50L36 39M31 56L42 45M144 40L132 34M139 50L124 39M129 56L118 45M35 116L48 126M124 116L111 126M35 141L48 151M124 141L111 151',
       role: 'soft',
     },
     {
-      d: 'M121 18 l7 -4 M121 30 l7 -4 M121 72 l7 -4 M122 132 l8 -4',
-      role: 'ambient',
+      d: 'M9 123L70 169Q87 182 96 166L151 123M9 134L67 178M96 177L151 135M61 156L54 166M101 161L108 170M71 164L89 179',
     },
-    {
-      d: 'M32.3 30.5 A6 3.4 44.1 1 0 40.9 38.8 A6 3.4 44.1 1 0 32.3 30.5 M41.2 39.1 L50.5 46.7 M50.3 46.5 A6 3.4 33.8 1 0 60.2 53.2 A6 3.4 33.8 1 0 50.3 46.5 M59.4 52.7 L70 58.3 M68.6 57.7 A6 3.4 20.9 1 0 79.8 62 A6 3.4 20.9 1 0 68.6 57.7 M78 61.4 L89.6 64.3 M87.5 63.9 A6 3.4 6 1 0 99.5 65.1 A6 3.4 6 1 0 87.5 63.9 M97.3 65.1 L109.2 64.7 M107.2 64.9 A6 3.4 -9.3 1 0 119 62.9 A6 3.4 -9.3 1 0 107.2 64.9 M117.3 63.3 L128.8 59.9',
-      role: 'accent',
-    },
-    {
-      d: 'M32.3 82.5 A6 3.4 44.1 1 0 40.9 90.8 A6 3.4 44.1 1 0 32.3 82.5 M41.2 91.1 L50.5 98.7 M50.3 98.5 A6 3.4 33.8 1 0 60.2 105.2 A6 3.4 33.8 1 0 50.3 98.5 M59.4 104.7 L70 110.3 M68.6 109.7 A6 3.4 20.9 1 0 79.8 114 A6 3.4 20.9 1 0 68.6 109.7 M78 113.4 L89.6 116.3 M87.5 115.9 A6 3.4 6 1 0 99.5 117.1 A6 3.4 6 1 0 87.5 115.9 M97.3 117.1 L109.2 116.7 M107.2 116.9 A6 3.4 -9.3 1 0 119 114.9 A6 3.4 -9.3 1 0 107.2 116.9 M117.3 115.3 L128.8 111.9',
-      role: 'accent',
-    },
-    {
-      d: 'M106.7 116 A6 3.4 56.3 1 0 113.3 126 A6 3.4 56.3 1 0 106.7 116 M110.7 122 L117.3 132',
-      role: 'accent',
-    },
-    { d: 'M104 134 H132 M104 158 H132 M132 134 a6 12 0 0 1 0 24' },
-    { d: ellipse(104, 146, 6, 12) },
-    { d: 'M110 134 a6 12 0 0 1 0 24 M126 134 a6 12 0 0 1 0 24', role: 'soft' },
-    { d: 'M114.5 134 v-3 a3 3 0 0 1 6 0 v3', role: 'accent' },
-    { d: 'M114 150 l4 -4 M120 152 l6 -6 M126 154 l5 -5', role: 'ambient' },
-    {
-      d: 'M-4 150 H20 M140 150 H164 M40 150 H96',
-      role: 'ambient',
-      dashed: true,
-    },
+    shadow(80, 188, 49),
   ],
 
   // His mace, as long as he is tall, the haft swelling towards a round head
@@ -819,12 +806,6 @@ export const elbafArt = {
   ],
 } satisfies Drawings
 
-/** The foot of the tree Loki was bound to, bark and hatching, without its chains. */
-const LOKI_TRUNK = elbafArt.loki.slice(0, 4)
-
-/** The drum-shaped cuff at the tree's foot, as his first drawing has it. */
-const LOKI_CUFF = elbafArt.loki.slice(7, 12)
-
 /** Gunko's bandage strip and its arrowhead, a little smaller, without its shadow. */
 const GUNKO_COIL = moved(
   elbafArt.gunko.slice(0, 7),
@@ -833,30 +814,17 @@ const GUNKO_COIL = moved(
 
 /** The records of this stretch drawn again, from the episode the story changes them. */
 export const elbafRedrawn: Redrawings = {
-  // The same tree with its trunk bare: Luffy unlocks the chains and they lie
-  // slack in a loose ring at its foot, every link whole, and the one chain
-  // left on him, to the shackle on his left ankle, runs taut out of the
-  // picture. He is freed of all but that one in 1171 (ch. 1141).
+  // One chain remains at the ankle when the chains across his body fall away.
   'loki': [
     {
       episode: 1171,
       chapter: 1141,
       value: [
-        ...LOKI_TRUNK,
+        ...elbafArt.loki.slice(0, -2),
         {
-          d: 'M17.2 150.5 A6 3.4 52.8 1 0 24.4 160 A6 3.4 52.8 1 0 17.2 150.5 M24.9 159.4 L35.3 165.2 M35.4 165.5 A6 3.4 14.5 1 0 47.1 168.5 A6 3.4 14.5 1 0 35.4 165.5 M46.9 168.2 L58.9 169.3 M59.1 169.5 A6 3.4 -3.4 1 0 71.1 168.8 A6 3.4 -3.4 1 0 59.1 169.5 M70.8 168.6 L82.5 166 M82.9 166.3 A6 3.4 -25.7 1 0 93.7 161.1 A6 3.4 -25.7 1 0 82.9 166.3',
-          role: 'accent',
+          d: 'M6 156Q18 178 79 174T154 148M9 166Q40 189 98 181T155 157M60 173V181M83 174V182M106 171V180M128 165V173',
         },
-        {
-          d: 'M29.5 151.6 A6 3.4 -56.9 1 0 36.1 141.5 A6 3.4 -56.9 1 0 29.5 151.6 M36.6 142.2 L47.1 136.4 M47.2 136 A6 3.4 -11.6 1 0 58.9 133.6 A6 3.4 -11.6 1 0 47.2 136 M58.8 133.9 L70.7 134.1 M71 133.7 A6 3.4 14.1 1 0 82.7 136.7 A6 3.4 14.1 1 0 71 133.7 M82.3 137 L92.1 143.7',
-          role: 'accent',
-        },
-        {
-          d: 'M118 129 A6 3.4 -36.6 1 0 127.6 121.8 A6 3.4 -36.6 1 0 118 129 M127.5 122 L137.1 114.9 M137.3 114.7 A6 3.4 -36 1 0 147 107.7 A6 3.4 -36 1 0 137.3 114.7 M146.8 107.8 L156.6 100.8 M156.7 100.7 A6 3.4 -35.7 1 0 166.5 93.7 A6 3.4 -35.7 1 0 156.7 100.7 M166.3 93.8 L176.1 86.8',
-          role: 'accent',
-        },
-        ...LOKI_CUFF,
-        { d: 'M-4 150 H12 M140 150 H164', role: 'ambient', dashed: true },
+        shadow(80, 188, 49),
       ],
     },
   ],

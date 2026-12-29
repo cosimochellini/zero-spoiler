@@ -287,53 +287,6 @@ const APOO_SOUND: Stroke[] = [
   },
 ]
 
-/** Drake's cocked hat, side on, plume curling off the back, on the ground. */
-const DRAKE_HAT: Stroke[] = [
-  {
-    d: 'M16 112 C30 80 58 62 92 62 C118 62 138 74 146 94 C130 90 114 92 102 100 C76 108 46 110 16 112 Z',
-  },
-  { d: 'M56 106 C66 92 92 86 112 92', role: 'soft' },
-  {
-    d: 'M40 102 l12 -18 M54 102 l14 -24 M68 100 l14 -26 M82 96 l14 -26 M96 90 l12 -20 M110 80 l10 -14',
-    role: 'ambient',
-  },
-  {
-    d: 'M92 62 C96 48 112 40 124 46 C130 36 146 38 150 50 C158 52 160 64 154 70 C146 66 140 70 140 78',
-    role: 'accent',
-  },
-  { d: 'M108 50 l2 8 M126 48 l-2 8 M142 52 l-4 6 M150 64 l-6 2', role: 'soft' },
-  { d: 'M24 120 H136', role: 'ambient', dashed: true },
-]
-
-/** The sword and the axe he wears at his belt, lying crossed on the ground. */
-const DRAKE_CROSSED: Stroke[] = [
-  { d: 'M32.7 158.9 L146 128 L31.3 153.1' },
-  { d: 'M34.1 164.7 L29.9 147.3 M14 160 L32 156' },
-  { d: 'M17.2 134.4 L123.2 168.4 L124.8 163.6 L18.8 129.6 Z' },
-  {
-    d: 'M122 160 C130 150 144 150 152 156 C146 164 144 172 146 180 C138 180 128 176 124 170 Z',
-  },
-  { d: 'M134 158 l4 10 M142 157 l2 12', role: 'ambient' },
-]
-
-/**
- * The black band he wears across his eyes after the timeskip, lying in 3/4
- * with its knot tails in his colour.
- */
-const DRAKE_EYE_BAND: Stroke[] = [
-  { d: 'M10 70 C10 56 98 54 98 70 C98 84 10 84 10 70 Z' },
-  { d: 'M18 70 C18 62 90 61 90 70', role: 'soft' },
-  { d: 'M10 70 V82 C10 98 98 98 98 82 V70' },
-  {
-    d: 'M18 86 l6 -10 M30 90 l7 -11 M44 92 l7 -12 M58 92 l7 -12 M72 90 l7 -11 M86 86 l6 -10',
-    role: 'ambient',
-  },
-  {
-    d: 'M96 80 C106 84 112 94 112 106 C108 100 104 96 98 94 M94 88 C100 96 100 106 96 114',
-    role: 'accent',
-  },
-]
-
 /** Pappag the starfish in three-quarters, his tam tilted on the top arm. */
 const PAPPAG_STAR: Stroke[] = [
   {
@@ -989,13 +942,27 @@ export const summitWarArt = {
     },
   ],
 
-  // His cocked hat side on, the brim sweeping to a point at the front, the
-  // dark crown hatched and the white plume curling off the back; under it,
-  // lying crossed on the ground, the sword and the axe he wears at his belt.
-  // He arrives at Sabaody in episode 392. The allosaurus foreleg comes at
-  // 402, the eye band at 736 and the Marine gull at 957, in
-  // `summitWarRedrawn`.
-  'x-drake': [...DRAKE_HAT, ...DRAKE_CROSSED, shadow(80, 186, 60)],
+  // Drake. Feathered bicorne, long sideburns and the X on his chin.
+  'x-drake': [
+    {
+      d: 'M28 66L19 102L35 94L30 114L47 102L58 128L80 146L106 127L118 98L131 110L125 91L141 99L132 68M76 84L67 104L82 107',
+    },
+    {
+      d: 'M66 114L80 122L94 111L85 126L90 138L79 130L70 138L74 125Z',
+      role: 'accent',
+    },
+    {
+      d: 'M48 120L18 112L11 156L53 179L80 148L109 180L120 144L107 126M22 124L46 136L34 142L60 161',
+    },
+    {
+      d: 'M34 73L39 84M42 75L47 87M113 79L117 89M122 77L126 87M22 146L37 156M22 153L35 162',
+      role: 'soft',
+    },
+    {
+      d: 'M8 71L51 24Q74 9 101 26L149 72L84 64ZM18 64L61 43L105 44L141 65M96 26Q124 4 151 22L131 25L145 34L116 34L108 45',
+    },
+    shadow(80, 188, 49),
+  ],
   // His pillar stood on end, long and six-sided, in 3/4 with the far
   // face hatched and a few cracks in the near one, his big bead necklace
   // draped over the top in his colour. He carries it on his shoulder at
@@ -1028,30 +995,26 @@ export const summitWarArt = {
     shadow(80, 186, 46),
   ],
 
-  // A steak on a plate with the fork stood upright in it, and a glass of wine
-  // beside it on the restaurant table. He is at dinner in Grove 24 in
-  // episode 392, and the fork is what he hits one of his own men with.
+  // Bege. A low fedora, a narrow beard under the heavy chin and a cigar tucked into the profile.
   'capone-bege': [
-    { d: 'M2 162 Q80 172 158 162', role: 'ambient' },
-    { d: ellipse(64, 146, 46, 14) },
-    { d: ellipse(64, 145, 34, 9), role: 'soft' },
     {
-      d: 'M38 142 C34 132 50 126 66 127 C84 128 92 134 90 141 C88 148 76 151 60 150 C46 149 40 147 38 142 Z',
+      d: 'M34 66L41 21Q53 10 76 20Q112 9 119 23L130 66M10 62Q78 69 150 56L145 68Q78 91 10 72Z',
+    },
+    { d: 'M36 48Q80 56 125 43L128 58Q80 69 34 61Z', role: 'accent' },
+    {
+      d: 'M26 76L29 98Q15 88 22 113L34 122Q42 150 84 152L117 146L134 131L127 107L135 103L122 74M99 81L106 101L94 106',
     },
     {
-      d: 'M38 142 v4 C42 152 58 155 70 154 C84 153 90 149 90 145 v-4 M48 136 l10 -6 M58 140 l12 -7 M70 142 l10 -6',
+      d: 'M53 131Q84 144 114 130L104 146L88 163L66 147ZM113 119L146 102L151 112L118 127ZM140 106L145 115',
+    },
+    {
+      d: 'M31 121L8 138L29 143L21 151L61 180L47 141M132 137L152 146L116 178L123 147',
+    },
+    {
+      d: 'M46 27L69 31M44 34L56 36M34 84L41 94M34 94L41 103M44 111L52 116M68 137L80 150M80 139L87 152M91 138L94 146M35 155L47 164',
       role: 'soft',
     },
-    {
-      d: 'M64 136 V114 M70 136 V114 M76 136 V114 M82 136 V114 M62 114 C62 106 84 106 84 114 M70 106 L70 44 C70 38 76 38 76 44 L76 106',
-      role: 'accent',
-    },
-    { d: 'M118 64 C116 92 124 104 132 104 C140 104 148 92 146 64' },
-    { d: ellipse(132, 64, 14, 3.5) },
-    { d: 'M119 82 C126 85 138 85 145 82', role: 'soft' },
-    { d: 'M121 88 h20 M123 94 h16 M126 99 h10', role: 'ambient' },
-    { d: `M132 104 V140 ${ellipse(132, 142, 13, 3.5)}` },
-    shadow(64, 172, 48),
+    shadow(80, 188, 49),
   ],
 
   // The folded cap, cheek piercing and slice of pizza at Sabaody (392).
@@ -1107,31 +1070,24 @@ export const summitWarArt = {
     shadow(80, 188, 47),
   ],
 
-  // His great two-bladed axe standing on its butt: the socket block in
-  // three-quarters, the near blade's wavy edge in his colour, the far blade's
-  // face hatched, the grip wrapped, and the red-and-white tsuna rope he wears
-  // coiled at its foot, the knot's two tails loose. He has both in
-  // episode 403.
+  // Sentomaru. Bowl cut, cheek scar, thick knotted rope and the twin blades of the axe.
   'sentomaru': [
-    { d: 'M76 62 V172 M84 62 V172 M76 172 h8' },
+    { d: 'M20 96Q7 16 80 13Q150 14 140 98L121 99L121 66L40 66L40 99Z' },
     {
-      d: 'M76 120 l8 -4 M76 128 l8 -4 M76 136 l8 -4 M76 144 l8 -4 M76 152 l8 -4',
+      d: 'M38 81Q24 76 31 97L42 102Q47 132 80 135Q112 133 119 102L130 96Q137 77 122 81M75 78L67 93L85 96M98 81L116 111M98 91L108 85M104 101L114 95',
+    },
+    {
+      d: 'M27 62Q27 34 55 24M34 61L39 43M48 61L52 36M58 62L60 46M71 61L72 30M84 61V45M95 60L94 33M107 61L103 38M118 59L114 43M126 54L132 87',
       role: 'soft',
     },
-    { d: 'M70 50 h20 v32 h-20z M70 50 l4 -4 h20 l-4 4 M90 82 l4 -4 V46' },
-    { d: 'M70 54 C56 52 40 42 28 30 C22 58 22 84 28 112 C40 98 56 86 70 80' },
     {
-      d: 'M28 30 C34 42 26 48 32 58 C38 68 28 76 34 86 C40 96 30 102 28 112',
+      d: 'M7 139Q18 128 11 109Q30 113 34 126L39 120L48 128L42 134Q55 139 54 158Q35 151 25 164L26 146ZM35 139L75 174L69 181L28 146',
       role: 'accent',
     },
     {
-      d: 'M90 54 C104 52 120 42 132 30 C138 58 138 84 132 112 C120 98 104 86 90 80',
+      d: 'M52 136Q93 153 130 115L148 135Q104 177 69 162M78 142L93 164M95 139L111 158M112 130L128 149M125 121L141 139',
     },
-    { d: 'M100 70 l10 -8 M104 82 l14 -12 M112 92 l14 -12', role: 'ambient' },
-    { d: `${ellipse(80, 166, 34, 8)} ${ellipse(80, 166, 26, 5)}` },
-    { d: 'M54 162 l4 6 M66 159 l4 7 M92 159 l4 7 M104 162 l4 6', role: 'soft' },
-    { d: 'M112 168 c8 4 12 10 10 18 M108 170 c6 6 6 12 2 18' },
-    shadow(80, 186, 44),
+    shadow(80, 188, 49),
   ],
 
   // Her anaconda tail rising out of its coil on the arena floor, the outer
@@ -2514,30 +2470,18 @@ export const summitWarArt = {
   ],
 } satisfies Drawings
 
-/** Drake's allosaurus foreleg, scaly, standing on three hooked claws. */
-const ALLOSAURUS_FORELEG: Stroke[] = [
+/** Drake after the timeskip, with the band in place of his hat. */
+const DRAKE_BAND: Stroke[] = [
+  ...summitWarArt['x-drake'].slice(0, 4),
   {
-    d: 'M128 18 C138 36 142 58 140 80 C138 100 142 114 148 126 M112 24 C118 42 120 60 118 80 C116 98 114 112 116 124',
+    d: 'M27 72L19 43L37 54L39 26L56 37L67 14L80 26L94 10L100 35L120 21L118 44L141 38L129 73M30 63H130L123 86L80 78L37 86ZM124 65L148 53L138 80L154 97L126 82',
   },
+  { d: 'M43 69H116M50 75H72M96 75H119', role: 'soft' },
   {
-    d: 'M116 124 C108 132 104 144 106 156 C110 148 114 144 118 142 M126 138 C122 148 122 160 126 168 C128 160 132 154 136 150 M140 136 C142 146 146 154 152 158 C152 150 152 144 150 138',
+    d: 'M152 113Q117 111 111 157L124 147L123 169L135 157L139 178Q154 165 152 113ZM113 145L124 147L135 143L145 150M123 155L135 157L148 154',
   },
-  { d: 'M116 124 C124 132 136 136 148 126' },
-  {
-    d: 'M122 36 q3 -3 6 0 q3 -3 6 0 M120 52 q3 -3 6 0 q3 -3 6 0 q3 -3 6 0 M121 68 q3 -3 6 0 q3 -3 6 0 q3 -3 6 0 M120 84 q3 -3 6 0 q3 -3 6 0 q3 -3 6 0 M119 100 q3 -3 6 0 q3 -3 6 0 q3 -3 6 0 q3 -3 6 0 M121 114 q3 -3 6 0 q3 -3 6 0 q3 -3 6 0',
-    role: 'soft',
-  },
-  {
-    d: 'M136 30 l-4 6 M140 46 l-5 6 M141 62 l-5 6 M140 78 l-5 6 M142 94 l-5 6',
-    role: 'ambient',
-  },
+  shadow(80, 188, 49),
 ]
-
-/** Drake's sword and axe, made smaller and moved left to leave room for it. */
-const DRAKE_WEAPONS: Stroke[] = moved(
-  DRAKE_CROSSED,
-  'translate(-8 46) scale(0.7)',
-)
 
 /** The Marines' emblem, the simplified gull, wings spread. */
 const MARINE_GULL: Stroke = {
@@ -2810,46 +2754,25 @@ export const summitWarRedrawn: Redrawings = {
     },
   ],
 
+  // The allosaur claw appears first, then the band replaces the bicorne. The gull waits for the SWORD reveal.
   'x-drake': [
-    // A foreleg of the allosaurus he turns into stands on the right, scaly,
-    // on three hooked claws; the cocked hat and the crossed sword and axe are
-    // made smaller to the left of it. He turns on Kizaru at 402 (ch. 509).
     {
       episode: 402,
       chapter: 509,
       value: [
-        ...moved(DRAKE_HAT, 'translate(-2 22) scale(0.7)'),
-        ...DRAKE_WEAPONS,
-        ...ALLOSAURUS_FORELEG,
-        shadow(80, 186, 60),
+        ...summitWarArt['x-drake'],
+        {
+          d: 'M152 113Q117 111 111 157L124 147L123 169L135 157L139 178Q154 165 152 113ZM113 145L124 147L135 143L145 150M123 155L135 157L148 154',
+        },
       ],
     },
-    // After the timeskip the cocked hat is gone: in its place the black band
-    // he wears across his eyes, lying in 3/4 with its knot tails in his
-    // colour, beside the same sword, axe and foreleg. Seen at 736 (ch. 793).
-    {
-      episode: 736,
-      chapter: 793,
-      value: [
-        ...DRAKE_EYE_BAND,
-        ...DRAKE_WEAPONS,
-        ...ALLOSAURUS_FORELEG,
-        shadow(80, 186, 60),
-      ],
-    },
-    // The same band (its knot tails now plain), sword, axe and foreleg, and
-    // above the band the Marines' gull emblem in his colour, set beside it as
-    // a symbol: he is a SWORD captain undercover, as his call to Koby shows
-    // at 957 (ch. 956).
+    { episode: 736, chapter: 793, value: DRAKE_BAND },
     {
       episode: 957,
       chapter: 956,
       value: [
-        MARINE_GULL,
-        ...softened(DRAKE_EYE_BAND),
-        ...DRAKE_WEAPONS,
-        ...ALLOSAURUS_FORELEG,
-        shadow(80, 186, 60),
+        ...softened(DRAKE_BAND),
+        ...moved([MARINE_GULL], 'translate(25 134)'),
       ],
     },
   ],

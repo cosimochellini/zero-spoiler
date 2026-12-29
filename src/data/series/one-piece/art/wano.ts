@@ -15,7 +15,7 @@ import { KOZUKI_CREST_LIT } from './whole-cake'
  * turned right with one horn: a plain silhouette, no eye and no mouth.
  */
 const OROCHI_NECK =
-  'M-6 0 C-14 -22 6 -38 -2 -58 C-6 -68 -2 -80 6 -84 C16 -90 32 -88 37 -80 C33 -74 22 -72 14 -72 C12 -68 10 -63 10 -58 C18 -38 -2 -22 6 0 M4 -85 L-2 -98 L12 -87'
+  'M-6 0 C-14 -22 6 -38 -2 -58 C-6 -68 -2 -80 6 -84 C16 -90 32 -88 37 -80 C33 -74 22 -72 14 -72 C12 -68 10 -63 10 -58 C18 -38 -2 -22 6 0 M4 -85 L-2 -98 L12 -87 M2 -76L13 -81L23 -78M0 -60L9 -63M1 -50L11 -54M1 -39L10 -43M-3 -28L8 -32M-6 -17L5 -21'
 
 /**
  * One of Komurasaki's tall geta, its toe at the back, origin under the front
@@ -483,15 +483,27 @@ const KOMURASAKI_HAIRPINS: Stroke[] = [
 ]
 
 /**
- * The oiran is Hiyori, Oden's daughter: Komurasaki's geta and hairpins set
- * back, and the Kozuki crest standing in front of them as the one accent.
+ * The oiran is Hiyori, Oden's daughter: Komurasaki’s pinned hair swept
+ * back, with the Kozuki crest at her collar.
  * She tells Zoro who she is at 935 (ch. 938 p. 12-13), and both of her
  * records take this drawing at that pair.
  */
 const KOMURASAKI_IS_HIYORI: Stroke[] = [
-  ...moved(KOMURASAKI_PAIR, 'translate(34 0) scale(0.8)'),
-  ...moved(softened(KOMURASAKI_HAIRPINS), 'translate(62 48) scale(0.6)'),
-  ...moved(KOZUKI_CREST_LIT, 'translate(4 0)'),
+  {
+    d: 'M20 111Q3 82 30 55Q13 18 58 26Q71 4 95 21Q143 8 130 56Q158 77 139 118L122 103L129 152L110 132M29 93L22 151L51 122',
+  },
+  {
+    d: 'M40 77Q78 69 95 39L117 76L109 106Q83 138 51 108ZM74 85L70 96L80 97M54 110L62 127L19 157L12 178M106 111L98 127L143 155L149 178',
+  },
+  {
+    d: 'M54 132L72 148M106 132L90 149M45 140L63 158M115 140L98 158M8 31L65 62M9 49L54 66M152 29L106 59M153 46L115 65M20 18L60 57M139 13L103 51',
+  },
+  {
+    d: 'M46 36Q78 54 115 30M44 46L67 54M34 79L32 121M124 76L130 102',
+    role: 'soft',
+  },
+  ...moved(KOZUKI_CREST_LIT, 'translate(57 80) scale(0.55)'),
+  shadow(80, 188, 49),
 ]
 
 /** The ink pooled at the end of Kanjuro's last stroke, its dark hatched. */
@@ -814,35 +826,40 @@ export const wanoArt = {
   // and kimono come at 922. His deaths and returns, from 994, are in
   // `wanoRedrawn`.
   'kurozumi-orochi': [
-    { d: 'M16 30 H144 V150 H16 Z' },
-    { d: 'M16 30 L22 24 H150 L144 30 M144 150 L150 144 V24', role: 'soft' },
+    {
+      d: 'M8 16H152V150H8ZM16 30H144V150H16ZM4 150V160H156V150M18 160L10 176H150L142 160',
+    },
+    {
+      d: 'M14 23H146M14 155H146M29 164L23 171M41 164L35 171M53 164L47 171M65 164L59 171',
+      role: 'soft',
+    },
     { d: 'M80 30 V150' },
     {
       d: 'M37.3 30 V150 M58.7 30 V150 M101.3 30 V150 M122.7 30 V150 M16 60 H144 M16 90 H144 M16 120 H144',
       role: 'ambient',
     },
     {
-      d: 'M24 150 C30 132 54 126 80 126 C106 126 130 132 136 150',
       role: 'accent',
+      d: 'M24 150 C30 132 54 126 80 126 C106 126 130 132 136 150',
     },
     {
       d: OROCHI_NECK,
-      role: 'accent',
+
       transform: 'translate(44 140) scale(-0.76 0.7)',
     },
     {
       d: OROCHI_NECK,
-      role: 'accent',
+
       transform: 'translate(64 130) scale(-0.9 0.96)',
     },
     {
       d: OROCHI_NECK,
-      role: 'accent',
+
       transform: 'translate(96 130) scale(0.9 0.9)',
     },
     {
       d: OROCHI_NECK,
-      role: 'accent',
+
       transform: 'translate(118 140) scale(0.76 0.68)',
     },
     { d: 'M4 150 H156', role: 'ambient' },
@@ -1079,35 +1096,23 @@ export const wanoArt = {
     shadow(112, 186, 40),
   ],
 
-  // The top of a mast, whole, and the crew's Jolly Roger hanging from its
-  // yard over a ship's rail: the burning skull in the record's colour, its
-  // flames rising like two horns, the flag's folds and the side turning away
-  // hatched. Sengoku tells of the crew at 958 (ch. 957); the Jolly Roger
-  // itself is first shown on their ship in Kaido's story at 1076 (ch. 1049
-  // p. 5), within the arc. Rocks is long dead when the record opens; the
-  // wiki gives the ship's fate as unknown, so nothing on it is broken.
+  // Rocks as Sengoku remembers him. The wild outline stays in shadow above the crossed bones.
   'rocks-d-xebec': [
-    { d: 'M76 150 V118 M84 150 V118 M76 45 V30 H84 V45 M74 30 H86 V24 H74 Z' },
-    { d: 'M81 40 l3 -2 M81 128 l3 -2 M81 140 l3 -2', role: 'ambient' },
-    { d: 'M24 42 Q80 36 136 42 M24 42 v-4 M136 42 v-4' },
     {
-      d: 'M30 44 C50 48 110 48 130 44 L132 116 C116 122 104 112 88 118 C72 124 60 114 44 120 C38 122 32 120 28 118 Z',
+      d: 'M45 125L19 111L30 110L6 78L27 87L12 42L40 63L31 16L60 48L64 6L81 42L102 9L97 47L136 19L118 60L151 43L131 83L155 76L132 109L146 107L111 132',
     },
     {
-      d: 'M48 50 C46 74 50 98 46 118 M114 50 C116 74 112 96 116 116',
-      role: 'soft',
+      d: 'M43 73L48 109L71 140L94 132L116 99L112 70M48 113L18 136L9 163L46 148M111 118L144 137L152 161L118 148',
     },
-    { d: 'M118 60 l8 6 M118 76 l8 6 M118 92 l8 6', role: 'ambient' },
     {
-      d: `M70 98 C62 96 60 88 60 82 C60 72 70 66 80 66 C90 66 100 72 100 82 C100 88 98 96 90 98 V104 Q80 107 70 104 Z M66 70 C58 66 54 58 58 48 C60 56 64 58 68 58 C66 52 68 48 72 46 C72 54 74 60 78 66 M94 70 C102 66 106 58 102 48 C100 56 96 58 92 58 C94 52 92 48 88 46 C88 54 86 60 82 66 ${circle(72, 84, 4.5)} ${circle(88, 84, 4.5)} M78 96 l2 -5 l2 5`,
+      d: 'M42 145Q32 132 28 143Q17 150 35 154L112 179Q126 188 126 176Q140 169 119 168ZM43 170L65 162M59 174L41 180Q26 185 29 174Q17 164 43 170M92 154L115 144Q129 132 128 144Q144 151 120 154L108 159',
       role: 'accent',
     },
-    { d: 'M24 42 L6 100 M136 42 L154 100', role: 'ambient', dashed: true },
     {
-      d: 'M-4 150 H164 M-4 140 H164 M10 140 V150 M30 140 V150 M50 140 V150 M110 140 V150 M130 140 V150 M150 140 V150',
+      d: 'M30 89L48 75M34 101L73 65M50 99L93 59M52 108L103 62M56 114L115 64M62 120L111 77M68 126L111 89M74 131L105 105M85 130L96 120M45 51L53 64M73 37L76 54M121 60L110 69',
       role: 'soft',
     },
-    ...SEA.slice(1),
+    shadow(80, 188, 49),
   ],
 
   // The wide flat topknot, pointed sideburns and heavy rope at the
@@ -1715,35 +1720,26 @@ export const wanoArt = {
     },
     shadow(80, 186, 70),
   ],
-  // Her father's castle burning twenty years ago, as the anime shows it in
-  // Kin'emon's flashback at 910 (ch. 920): three storeys on a stone base,
-  // fire out of the windows and off the roofs, smoke going up.
+  // Young Hiyori in the castle flashback. Side locks and a child’s kimono, before the oiran reveal.
   'kozuki-hiyori': [
-    { d: 'M26 150 L38 120 H122 L134 150 Z' },
     {
-      d: 'M122 120 L134 150 M118 128 l6 -6 M122 138 l7 -7 M126 148 l7 -7',
-      role: 'ambient',
-    },
-    { d: 'M32 136 H128', role: 'soft' },
-    { d: 'M46 120 V102 H114 V120 M58 92 V80 H102 V92 M66 70 V60 H94 V70' },
-    {
-      d: 'M32 104 Q46 102 54 92 H106 Q114 102 128 104 M46 82 Q58 80 64 70 H96 Q102 80 114 82 M56 62 Q68 58 80 42 Q92 58 104 62',
+      d: 'M23 114Q7 19 75 19Q150 11 135 119L115 106L125 146L98 128M27 86L15 136L43 118L39 142L65 128',
     },
     {
-      d: 'M62 120 V108 h10 V120 M88 120 V108 h10 V120 M74 92 V84 h12 V92',
-      role: 'soft',
+      d: 'M38 74Q46 41 76 38L59 69L83 46L78 69L99 48L121 73L112 108Q78 146 47 108ZM77 83L73 93L81 94',
     },
     {
-      d: 'M66 106 C58 96 68 90 64 78 C74 86 78 98 70 106 M92 106 C86 98 94 90 92 80 C100 88 102 98 96 106 M108 80 C102 70 110 64 108 52 C116 60 118 72 112 80 M48 92 C42 84 50 76 46 66 C54 72 58 84 52 92',
+      d: 'M28 58Q8 61 15 45Q6 26 27 31Q39 12 45 34Q65 39 48 51Q50 73 28 58ZM26 44A6 6 0 1 0 38 44A6 6 0 1 0 26 44',
       role: 'accent',
     },
     {
-      d: 'M80 40 C70 30 84 24 76 14 M98 54 C108 44 96 36 108 26 C114 20 110 12 116 6',
-      role: 'ambient',
-      dashed: true,
+      d: 'M57 117L65 129L21 154L12 177M103 117L95 129L139 154L148 177M55 136L82 161M96 129L60 177M106 135L76 177M64 128L86 150',
     },
-    { d: 'M4 150 H156', role: 'ambient' },
-    { d: 'M14 162 H146 M30 174 H130', role: 'ambient', dashed: true },
+    {
+      d: 'M53 32L67 25M97 30L121 52M115 35L130 54M32 79L29 111M126 75L129 105M33 158L25 174M125 155L134 172',
+      role: 'soft',
+    },
+    shadow(80, 188, 49),
   ],
 
   // A mine entrance cut into a rock face, framed in timber and shut with iron bars, rails running out of it.
@@ -2015,17 +2011,17 @@ const OROCHI_SLUMPED: Stroke[] = [
   },
   {
     d: OROCHI_STUB,
-    role: 'accent',
+
     transform: 'translate(40 126) rotate(-56) scale(1.1)',
   },
   {
     d: OROCHI_STUB,
-    role: 'accent',
+
     transform: 'translate(56 112) rotate(-30) scale(1.5)',
   },
   {
     d: OROCHI_STUB,
-    role: 'accent',
+
     transform: 'translate(80 104) rotate(-4) scale(1.1)',
   },
 ]
@@ -2055,7 +2051,7 @@ const SUKIYAKI_SCROLL_SHUT: Stroke[] = [
  * points round the top.
  */
 const OROCHI_CROWN: Stroke[] = [
-  { d: 'M54 174 Q80 182 106 174 L104 162 Q80 169 56 162 Z', role: 'accent' },
+  { d: 'M54 174 Q80 182 106 174 L104 162 Q80 169 56 162 Z' },
   {
     d: 'M56 162 L58 148 L66 160 L72 142 L80 161 L88 142 L94 160 L102 148 L104 162',
     role: 'accent',
@@ -2496,7 +2492,7 @@ export const wanoRedrawn: Redrawings = {
         ...wanoArt['kurozumi-orochi'].slice(0, 8),
         {
           d: OROCHI_STUB,
-          role: 'accent',
+
           transform: 'translate(118 140) scale(1.3)',
         },
         ...wanoArt['kurozumi-orochi'].slice(9, 10),
@@ -2514,7 +2510,6 @@ export const wanoRedrawn: Redrawings = {
         ...OROCHI_SLUMPED,
         {
           d: 'M108 114 C118 98 136 100 138 116 C139 128 136 140 132 150 M114 118 C120 108 130 110 131 120 C132 130 128 142 124 150 M124 150 Q128 146 132 150',
-          role: 'accent',
         },
         ...wanoArt['kurozumi-orochi'].slice(9, 10),
       ],
@@ -2529,7 +2524,7 @@ export const wanoRedrawn: Redrawings = {
         ...OROCHI_SLUMPED,
         {
           d: OROCHI_NECK,
-          role: 'accent',
+
           transform: 'translate(118 128) scale(0.92 0.9)',
         },
         ...wanoArt['kurozumi-orochi'].slice(9, 10),
@@ -2546,7 +2541,7 @@ export const wanoRedrawn: Redrawings = {
         ...OROCHI_SLUMPED,
         {
           d: OROCHI_STUB,
-          role: 'accent',
+
           transform: 'translate(112 116) rotate(24) scale(1.2)',
         },
         {
@@ -2724,7 +2719,7 @@ export const wanoRedrawn: Redrawings = {
     // tells Zoro she is Kozuki Hiyori at 935 (ch. 938 p. 12-13).
     { episode: 935, chapter: 938, value: KOMURASAKI_IS_HIYORI },
   ],
-  // She is the oiran Komurasaki: the geta and hairpins of the oiran set back
+  // She is the oiran Komurasaki: her hair dressed with long pins
   // behind the Kozuki crest, told at 935 (ch. 938 p. 12-13).
   'kozuki-hiyori': [
     { episode: 935, chapter: 938, value: KOMURASAKI_IS_HIYORI },
