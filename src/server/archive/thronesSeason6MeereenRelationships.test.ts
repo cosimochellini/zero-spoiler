@@ -1848,8 +1848,8 @@ const PINS: RelationshipPin[] = [
     at: 308,
     order: 54,
     words: {
-      en: 'to go on trading slaves',
-      it: 'di continuare a commerciare schiavi',
+      en: 'to trade in slaves again',
+      it: 'di tornare a commerciare schiavi',
     },
   },
   {
