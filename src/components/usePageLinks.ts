@@ -11,21 +11,29 @@ export interface PageEntry<K> {
   to: `/$series/$locale/${SeriesPage}`
 }
 
+/** Each series' own pages, in its own words; a series with none leaves it out. */
+export interface OwnPages {
+  hunter?: PageEntry<TranslationKey<'hunter-x-hunter'>>[]
+  onePiece?: PageEntry<TranslationKey<'one-piece'>>[]
+  thrones?: PageEntry<TranslationKey<'game-of-thrones'>>[]
+}
+
 /**
  * The pages the reader gets (`useReadsPage`), in order and labelled: the
  * shared ones in the shared words or the words every series has for itself
  * (its arcs, Game of Thrones' seasons), One Piece's own (its fruits, its
- * filler guide) and Hunter x Hunter's (its Nen abilities) in their words
- * and on their pages only.
+ * filler guide), Hunter x Hunter's (its Nen abilities) and Game of Thrones'
+ * in their words and on their pages only. The ranks page is in each of the
+ * three lists, worded by each series' own copy.
  */
 export function usePageLinks(
   shared: PageEntry<CommonKey | TranslationKey>[],
-  onePiece: PageEntry<TranslationKey<'one-piece'>>[],
-  hunter: PageEntry<TranslationKey<'hunter-x-hunter'>>[],
+  { hunter = [], onePiece = [], thrones = [] }: OwnPages,
 ): PageEntry<string>[] {
   const t = useSeriesT()
   const own = useSeriesT('one-piece')
   const hunters = useSeriesT('hunter-x-hunter')
+  const westeros = useSeriesT('game-of-thrones')
   const reads = useReadsPage()
   const labelled = [
     ...shared.map((entry) => ({ ...entry, label: t(entry.label) })),
@@ -35,6 +43,9 @@ export function usePageLinks(
     ...(hunters === undefined ?
       []
     : hunter.map((entry) => ({ ...entry, label: hunters(entry.label) }))),
+    ...(westeros === undefined ?
+      []
+    : thrones.map((entry) => ({ ...entry, label: westeros(entry.label) }))),
   ]
 
   return labelled.filter(({ page }) => reads(page))

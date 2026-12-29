@@ -715,7 +715,7 @@ describe('the bodies of power', () => {
     ).toStrictEqual(['warlords description 1 is out of order'])
   })
 
-  it('let a manga-only holding share the episode before it, and only that', () => {
+  it('let a manga-only holding share the episode before it, and hold each medium to its own order', () => {
     const [, crown = THRONE] = FIXTURE_BODY.seats
     const last = crown.holders.at(-1) ?? MIDWAY
     const withNext = (next: Holding): string[] =>
@@ -743,11 +743,23 @@ describe('the bodies of power', () => {
     expect(
       withNext({ ...sameEpisode, chapter: last.chapter + 1 }),
     ).toStrictEqual(['warlords seat 1 holders are out of order'])
+    // An anime-only change is held against the anime's own holders alone
+    // (#2505): here `LATE`'s, so a later episode than theirs is in order,
+    // and theirs again is not.
+    const [anime = last] = crown.holders
     expect(
       withNext({
         ...sameEpisode,
         chapter: last.chapter + 1,
         source: 'episode',
+      }),
+    ).toStrictEqual([])
+    expect(
+      withNext({
+        episode: anime.episode,
+        chapter: anime.chapter,
+        source: 'episode',
+        value: null,
       }),
     ).toStrictEqual(['warlords seat 1 holders are out of order'])
   })

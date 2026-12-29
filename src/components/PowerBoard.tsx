@@ -80,16 +80,19 @@ export function PowerBoard({ page }: PowerBoardProps): ReactElement {
 
 /**
  * The ranks page's words, in the copy of the series whose page it is: One
- * Piece's and Hunter x Hunter's both word it, and only a key both define
- * typechecks, since a call must suit either. Any other series has no ranks
- * page, so reaching here from one is a routing bug.
+ * Piece's, Hunter x Hunter's and Game of Thrones' each word it, and only a
+ * key all of them define typechecks, since a call must suit any. Any other
+ * series has no ranks page, so reaching here from one is a routing bug.
  */
 function useRanksT():
-  SeriesTranslate<'hunter-x-hunter'> | SeriesTranslate<'one-piece'> {
+  | SeriesTranslate<'game-of-thrones'>
+  | SeriesTranslate<'hunter-x-hunter'>
+  | SeriesTranslate<'one-piece'> {
   const onePiece = useSeriesT('one-piece')
   const hunter = useSeriesT('hunter-x-hunter')
+  const thrones = useSeriesT('game-of-thrones')
 
-  return onePiece ?? onlyUnder(hunter, 'hunter-x-hunter')
+  return onePiece ?? hunter ?? onlyUnder(thrones, 'game-of-thrones')
 }
 
 /** A body's number, `01` on: two digits hold every body the epic lists. */

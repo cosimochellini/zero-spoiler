@@ -3,7 +3,7 @@ import { aroundGates } from '~/data/sweep'
 import type { SeriesArchive } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
-import type { Gated } from '~/lib/progress/spoiler'
+import type { Gated, Source } from '~/lib/progress/spoiler'
 import { powerPage } from '~/server/archive/power.server'
 import { readerFor } from '~/server/archive/reader.server'
 
@@ -118,20 +118,53 @@ function noEarlier(later: Gated, earlier: Gated): boolean {
   )
 }
 
-/**
- * Whether a holding comes after the one before it: a later episode, or the
- * same one for a change the manga alone tells at a later chapter, since the
- * manga's changes after the anime has ended share its last episode
- * (Kurapika's Rat seat, #1443). Never an earlier chapter.
- */
-function follows(holding: Holding, previous: Holding): boolean {
-  const later =
-    holding.episode > previous.episode
-    || (holding.episode === previous.episode
-      && holding.source === 'chapter'
-      && holding.chapter > previous.chapter)
+/** A count in each unit: the one a medium reads first, the other second. */
+const UNITS = {
+  chapter: ['chapter', 'episode'],
+  episode: ['episode', 'chapter'],
+} as const satisfies Record<Source, [Source, Source]>
 
-  return later && holding.chapter >= previous.chapter
+/**
+ * Whether a holding comes after the one before it in one medium's own
+ * order (`holdersInOrder`). One both media tell: a later episode and never
+ * an earlier chapter, as every holding was held to before #2505. One that
+ * this medium alone tells: a later count in it, or the same count and a
+ * later one in the other, since the changes one medium tells after the
+ * other has ended share its last count (Kurapika's Rat seat, #1443; the
+ * show's changes past the books, #2504). Never an earlier count in it.
+ */
+function follows(holding: Holding, previous: Holding, medium: Source): boolean {
+  if (holding.source === undefined) {
+    return (
+      holding.episode > previous.episode && holding.chapter >= previous.chapter
+    )
+  }
+  const [own, other] = UNITS[medium]
+
+  return (
+    holding[own] > previous[own]
+    || (holding[own] === previous[own] && holding[other] > previous[other])
+  )
+}
+
+/**
+ * Whether a seat's holders are in order for a reader of each medium: the
+ * ones that reader gets, each after the one before it (`follows`). A
+ * holding one medium alone tells is never compared with one only the other
+ * tells, since no reader gets both (#2505): the show and the books may
+ * change a seat in their own order.
+ */
+function holdersInOrder(holders: Holding[]): boolean {
+  return (['episode', 'chapter'] as const).every((medium) => {
+    const told = holders.filter(
+      ({ source }) => source === undefined || source === medium,
+    )
+
+    return told.every(
+      (holding, at) =>
+        at === 0 || follows(holding, told[at - 1] ?? holding, medium),
+    )
+  })
 }
 
 /** The seat a holding is of, its archive and the label a failure names. */
@@ -141,10 +174,9 @@ interface HoldingContext {
   seat: Seat
 }
 
-/** What is wrong with one holding of a seat, after the one before it. */
+/** What is wrong with one holding of a seat. */
 function holdingFaults(
   holding: Holding,
-  previous: Holding | undefined,
   { archive, label, seat }: HoldingContext,
 ): string[] {
   const ceiling = {
@@ -155,7 +187,6 @@ function holdingFaults(
     revealedAtEpisode: holding.episode,
     revealedAtChapter: holding.chapter,
   }
-  const outOfOrder = previous !== undefined && !follows(holding, previous)
   const unfiled =
     holding.value !== null && archive.getCharacter(holding.value) === undefined
 
@@ -163,7 +194,6 @@ function holdingFaults(
     ...(noEarlier(gate, seat.told) ?
       []
     : [`${label} has a holder before the seat`]),
-    ...(outOfOrder ? [`${label} holders are out of order`] : []),
     ...(noEarlier(ceiling, gate) ?
       []
     : [`${label} has a holder past the ceiling`]),
@@ -187,8 +217,11 @@ function seatFaults(
 ): string[] {
   return [
     ...(noEarlier(seat.told, body) ? [] : [`${label} opens before its body`]),
-    ...seat.holders.flatMap((holding, at) =>
-      holdingFaults(holding, seat.holders[at - 1], { archive, label, seat }),
+    ...(holdersInOrder(seat.holders) ?
+      []
+    : [`${label} holders are out of order`]),
+    ...seat.holders.flatMap((holding) =>
+      holdingFaults(holding, { archive, label, seat }),
     ),
   ]
 }

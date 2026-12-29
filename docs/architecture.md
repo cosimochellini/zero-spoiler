@@ -1243,18 +1243,27 @@ sent. Only `game-of-thrones/archive.ts` imports the geometry
 - The ranks page (`/{series}/{locale}/ranks`, `/power` until #1194, which
   `movedPageRedirect` in `src/lib/legacyRedirect.ts` answers with a 301 that
   keeps the query for every series with the page) draws the bodies of power. One
-  Piece and Hunter x Hunter have it (`Series.features.power`). Hunter x Hunter's
-  opened before its first body was filed (owner, #1442), and #1443 to #1447 file
-  its bodies one by one: a reader sees a body once a seat of it is held or
-  vacant, so with no bookmark the demo's end shows the Hunter Association's
-  Chairman (#1443), and before a body opens the page says nothing is open. The
-  bodies live one per module in `src/data/series/<folder>/power/`, listed in the
-  order of the page in `src/data/series/<folder>/power.ts`. Seat titles are a
-  word or two, so `scripts/archive-gate.power.mjs` looks for each module by its
-  longest hyphenated holder id of 9 or more characters, or, when it seats none,
-  by its longest English seat title of 12 or more, or, when no `value: '`
-  appears anywhere in it (the Ten Dons, #1446), by its longest description, the
-  same string as its description canary; a module with none of these is refused.
+  Piece, Hunter x Hunter and Game of Thrones have it (`Series.features.power`).
+  Hunter x Hunter's opened before its first body was filed (owner, #1442), and
+  #1443 to #1447 file its bodies one by one: a reader sees a body once a seat of
+  it is held or vacant, so with no bookmark the demo's end shows the Hunter
+  Association's Chairman (#1443), and before a body opens the page says nothing
+  is open. Game of Thrones' opened the same way, with no body (#2505); #2506 to
+  #2509 file its four. A holding, a seat's `told` or a body one medium alone
+  tells carries `source` (`Dated.source`), as an affiliation step does: its gate
+  carries it (`withFeatures`), so a reader of the other medium never reaches it
+  and the holder before it stays, on the ranks page and on the holder's own
+  page. A holding's source may only agree with its seat's and its body's
+  (`soleSource`). `bodyFaults` in `src/test/power.ts` holds each medium's
+  holders in their own order, so the show and the books may change a seat at
+  different points; `powerMedia.test.ts` pins both sides. The bodies live one
+  per module in `src/data/series/<folder>/power/`, listed in the order of the
+  page in `src/data/series/<folder>/power.ts`. Seat titles are a word or two, so
+  `scripts/archive-gate.power.mjs` looks for each module by its longest
+  hyphenated holder id of 9 or more characters, or, when it seats none, by its
+  longest English seat title of 12 or more, or, when no `value: '` appears
+  anywhere in it (the Ten Dons, #1446), by its longest description, the same
+  string as its description canary; a module with none of these is refused.
   `descriptionCanaries` adds a second canary per module, its longest quoted
   sentence of 60 or more characters, so every body needs a description of that
   length; `power/` is therefore left out of the prose-module test in

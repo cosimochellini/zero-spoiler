@@ -68,6 +68,8 @@ describe('HomeWelcome', () => {
         '/game-of-thrones/en/characters',
         '/game-of-thrones/en/places',
         ...(seasons ? ['/game-of-thrones/en/arcs'] : []),
+        // The ranks page, in both media (#2505).
+        '/game-of-thrones/en/ranks',
       ])
     },
   )

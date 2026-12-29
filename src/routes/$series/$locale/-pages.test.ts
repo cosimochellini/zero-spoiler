@@ -222,6 +222,10 @@ describe('the pages a series declares', () => {
     expect(hasPage(HUNTER_X_HUNTER_SERIES, 'ranks')).toBe(true)
   })
 
+  it('gives Game of Thrones its ranks page before its first body (#2505)', () => {
+    expect(hasPage(GAME_OF_THRONES_SERIES, 'ranks')).toBe(true)
+  })
+
   // One Piece (#2000) and Hunter x Hunter (#2001) open their arc pages,
   // and Game of Thrones its seasons' (#2002).
   it.each(

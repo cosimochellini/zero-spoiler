@@ -81,7 +81,7 @@ function FillerLine(): null | ReactElement {
   const { locale } = useLocale()
   const onePiece = useSeriesT('one-piece')
   const { series } = useBookmark()
-  const [filler] = usePageLinks([], FILLER, [])
+  const [filler] = usePageLinks([], { onePiece: FILLER })
 
   if (filler === undefined || onePiece === undefined || series === null) {
     return null

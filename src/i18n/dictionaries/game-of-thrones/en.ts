@@ -93,6 +93,24 @@ export const gameOfThronesEn = {
   'region.pageTitle': '{name} | {series} | Zero Spoiler',
   'region.pageDescription':
     '{name}: the region’s map and its places up to your bookmark.',
+  // The ranks page (#2505), worded as One Piece's and Hunter x Hunter's,
+  // episode first as the rest of this copy. No group's name is here: they
+  // are in `./groups`, sent with their bodies only.
+  'nav.ranks': 'Ranks',
+  'character.ranks': 'Ranks',
+  'ranks.title': 'Ranks of the world',
+  'ranks.lede':
+    'The ranks of each group you have reached, and who holds them at your bookmark.',
+  'ranks.pageTitle': 'Ranks of the world | {series} | Zero Spoiler',
+  'ranks.pageDescription':
+    'Who holds each rank in the Game of Thrones world, each holder hidden until the episode or chapter that names them.',
+  'ranks.none': 'Nothing on this page is open at your bookmark.',
+  'ranks.vacant': 'Vacant',
+  'ranks.unknown': 'Under fog',
+  'ranks.ended': 'This group has been dissolved.',
+  'ranks.fogged': 'Other groups under fog',
+  'ranks.allFogged': 'Every group you have reached is under fog.',
+  'ranks.faction': 'Who holds its ranks',
   'characters.count':
     '{count} characters, in the order they appear in the show. Characters under fog do not show up in search.',
   'characters.featuredLede': 'The key characters of the story.',

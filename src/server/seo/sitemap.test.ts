@@ -203,11 +203,16 @@ describe('the sitemap', () => {
           `${SITE_ORIGIN}/game-of-thrones/${locale}${path}`,
         )
       }
-      for (const path of ['fruits', 'filler', 'ranks']) {
-        expect(locations()).not.toContain(
-          `${SITE_ORIGIN}/game-of-thrones/${locale}/${path}`,
-        )
-      }
+      // The ranks page is its own since #2505.
+      expect(locations()).toContain(
+        `${SITE_ORIGIN}/game-of-thrones/${locale}/ranks`,
+      )
+      expect(locations()).not.toContain(
+        `${SITE_ORIGIN}/game-of-thrones/${locale}/fruits`,
+      )
+      expect(locations()).not.toContain(
+        `${SITE_ORIGIN}/game-of-thrones/${locale}/filler`,
+      )
     }
   })
 
