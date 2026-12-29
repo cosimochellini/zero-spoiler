@@ -927,37 +927,42 @@ export const wholeCakeArt = {
     shadow(94, 174, 40),
   ],
 
-  // The white sunhat she wears to the Tea Party, a rose on its band, the
-  // brim seen from a little above, and the pink handbag she carries set down
-  // beside it. She arrives in both with the bosses of the underworld at 830.
-  'stussy': [...STUSSY_HAT_AND_BAG, shadow(84, 176, 70)],
+  // The rose on her wide hat at the Tea Party (830).
+  'stussy': [
+    {
+      d: 'M5 77Q44 46 154 61Q151 76 116 78L28 84ZM36 61Q39 16 73 18Q118 15 125 57M43 79Q15 89 32 110Q14 129 44 133Q51 151 66 134M118 79Q145 87 130 105Q148 122 119 130Q116 149 99 132',
+    },
+    {
+      d: 'M45 83Q47 125 81 142Q114 121 116 80M48 91L70 92Q58 105 48 91M91 91L111 86Q105 101 91 91M78 96L73 108H80M67 117Q79 112 93 116Q81 130 67 117Z',
+    },
+    {
+      d: 'M95 56Q85 38 101 32Q106 13 121 28Q137 21 138 39Q149 51 127 59ZM102 45Q101 31 119 35Q134 40 123 50Q112 55 111 43L121 41',
+      role: 'accent',
+    },
+    {
+      d: 'M41 50L92 43M39 94Q26 100 39 106M122 110Q136 119 119 123M62 131L60 151L24 167M99 131L102 151L138 167M49 157L78 177L113 157',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
+  ],
 
-  // His top hat, standing on a folded newspaper, the striped feather tucked
-  // in its band as the accent and the dark crown hatched on the far side.
-  // He comes to the Tea Party in it at 830, as president of the paper.
+  // The striped feather in his top hat and bow tie at the Tea Party (830).
   'morgans': [
-    { d: 'M8 158 L38 128 H150 L120 158 Z' },
-    { d: 'M79 128 L64 158', role: 'soft' },
     {
-      d: 'M30 150 h24 M38 142 h22 M92 150 h22 M100 142 h22 M108 134 h22',
+      d: 'M16 73Q74 55 145 70Q151 85 34 85Z M42 65L36 19Q74 9 111 19L108 65M45 84L33 107M47 126L39 139L52 129L68 153L100 146L122 154L118 128L140 131L121 99L118 83',
+    },
+    {
+      d: 'M70 100Q37 97 7 125Q50 122 69 136Q88 135 84 111ZM13 123L80 117M68 92H74M93 92H99M41 52H100',
+    },
+    {
+      d: 'M98 66Q101 27 151 7Q148 56 98 66ZM103 60L140 20M115 33L130 41M105 46L118 52M129 21L143 28',
+      role: 'accent',
+    },
+    {
+      d: 'M71 154L47 144L50 174L78 164L109 175L111 150L86 155ZM79 155V165M50 26L52 46M57 25L59 41',
       role: 'soft',
     },
-    { d: ellipse(86, 54, 20, 5) },
-    { d: 'M66 54 L68 116 M106 54 L104 116' },
-    {
-      d: 'M48 124 C56 132 116 132 124 124 C128 116 116 112 104 114 M48 124 C44 116 56 112 68 114',
-    },
-    {
-      d: 'M68 102 C78 106 94 106 104 102 M68 110 C78 114 94 114 104 110',
-      role: 'soft',
-    },
-    {
-      d: 'M98 64 l6 -4 M98 76 l6 -4 M98 88 l6 -4 M98 98 l6 -4',
-      role: 'ambient',
-    },
-    { d: 'M70 104 C58 82 50 60 54 32 C64 50 72 76 74 102', role: 'accent' },
-    { d: 'M56 44 l10 2 M58 58 l12 2 M62 72 l10 2 M66 86 l8 2', role: 'accent' },
-    shadow(80, 172, 62),
+    shadow(80, 188, 46),
   ],
 
   // Judge. Winged helmet framing the long upturned moustache and flowing mane.

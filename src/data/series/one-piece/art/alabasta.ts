@@ -434,37 +434,19 @@ export const alabastaArt = {
     ...SEA,
   ],
 
-  // The whale side on with his head against the cliff of the Red Line, the
-  // scars criss-crossing his forehead, the spout going up and his flukes
-  // out of the water behind (62).
+  // The scarred forehead at Reverse Mountain (62), before Luffy paints it.
   'laboon': [
     {
-      d: 'M44 150 C50 118 76 94 106 88 C126 84 138 90 142 104 C146 120 144 138 140 150',
+      d: 'M18 153C13 97 24 48 78 46Q138 42 150 102Q158 131 126 146L119 156M20 141Q68 120 149 128M37 139Q27 163 4 149L17 132',
     },
     {
-      d: 'M16 150 C16 136 18 126 22 118 M30 150 C28 138 28 128 30 120 M22 118 C14 108 6 106 -2 108 C6 100 18 102 26 112 C30 100 42 96 52 98 C42 104 34 110 30 120',
+      d: 'M49 108A13 13 0 1 0 75 108A13 13 0 1 0 49 108ZM56 109A6 6 0 1 0 68 109A6 6 0 1 0 56 109ZM86 45Q87 12 50 21Q73 1 89 26Q107 3 129 23Q100 14 95 46',
     },
-    { d: 'M50 142 Q94 128 138 136', role: 'soft' },
-    { d: 'M86 140 q-4 12 -18 16', role: 'soft' },
     {
-      d: 'M112 92 L138 116 M120 88 L142 106 M110 106 L134 92 M116 120 L141 100',
+      d: 'M74 60L121 111M93 55L138 99M122 69L87 97M137 86L111 112M69 84L98 62',
       role: 'accent',
     },
-    {
-      d: 'M112 88 V62 M112 62 C104 52 96 52 90 58 M112 62 C120 52 128 52 134 58',
-    },
-    {
-      d: dots([
-        [86, 66],
-        [138, 66],
-        [92, 74],
-        [132, 74],
-      ]),
-      role: 'ambient',
-    },
-    { d: 'M62 146 l6 -7 M76 144 l6 -7 M90 143 l6 -7', role: 'ambient' },
-    { d: 'M146 150 V30 L150 12 M150 150 V40', role: 'ambient' },
-    { d: 'M146 70 l8 -6 M146 96 l8 -6 M146 122 l8 -6', role: 'ambient' },
+    { d: 'M34 100L44 83M32 89L41 74M115 28L122 33M54 33L60 28', role: 'soft' },
     ...SEA,
   ],
 
@@ -600,31 +582,23 @@ export const alabastaArt = {
     shadow(80, 188, 46),
   ],
 
-  // The duck himself, side on: the knitted cap, the saddle and its bag, and
-  // the barrel canteen with its straw hung at his chest (65). The crew's
-  // arm band goes round his wing from 92 to 129, in `alabastaRedrawn`.
+  // The cap and goggles at Whisky Peak (65). The band goes around his wing at 92.
   'karoo': [
     {
-      d: 'M36 120 C36 98 58 90 82 94 C98 96 106 104 108 112 C112 134 94 148 70 148 C48 148 36 138 36 120 Z',
+      d: 'M26 76Q27 20 80 20Q134 20 134 76L141 136L121 143L117 107M26 76L17 138L35 143L42 107M33 87H50Q68 78 88 99L134 111Q161 112 152 125Q143 135 102 132L77 128L60 114L49 122L42 108',
     },
-    { d: 'M38 112 L16 98 L24 112 L12 114 L36 124' },
     {
-      d: 'M94 97 C100 86 100 74 99 64 C96 58 96 54 99 50 M124 46 L148 50 C153 54 151 59 144 61 L122 61 C116 78 118 98 108 114',
+      d: 'M51 97Q82 90 66 119M74 107L82 125M84 114Q115 126 152 121M47 122L40 169M91 133L95 168M41 63Q44 86 55 76L56 64M88 64L89 79Q100 87 101 68',
     },
-    { d: 'M99 50 C99 30 125 28 124 46' },
-    { d: 'M99 50 Q112 45 124 46 M100 53 L97 66', role: 'soft' },
-    { d: 'M128 49 Q131 55 127 60', role: 'soft' },
-    { d: 'M52 96 C54 84 80 82 86 94 L94 88', role: 'accent' },
-    { d: 'M50 104 h20 v16 q-10 5 -20 0z', role: 'soft' },
     {
-      d: 'M103 80 L114 104 M110 104 h16 q3 8 0 16 h-16 q-3 -8 0 -16z M122 104 L128 90',
+      d: 'M27 49Q32 29 65 39L67 60Q32 72 27 49ZM81 39Q117 30 122 48Q117 69 80 60ZM66 45H81M122 47L133 50',
+      role: 'accent',
     },
-    { d: 'M52 114 C66 106 86 110 94 122', role: 'soft' },
-    { d: 'M98 130 l6 -4 M92 140 l6 -4', role: 'ambient' },
     {
-      d: 'M64 148 L60 174 M84 148 L88 174 M52 176 l8 -2 l8 2 M80 176 l8 -2 l8 2',
+      d: 'M36 51L49 42M90 53L104 42M71 19Q61 5 80 6Q95 9 87 19M27 144L20 165M133 142L139 162',
+      role: 'soft',
     },
-    shadow(74, 186, 42),
+    shadow(80, 188, 46),
   ],
 
   // A cactus-shaped rock under the moon, its ribs running round the column
@@ -1274,27 +1248,23 @@ export const alabastaArt = {
     },
   ],
 
-  // His sword with its gold cross-guard, sheathed, laid across a fold of the
-  // white robe of the royal guard, the four-pointed stars of its pattern
-  // on the cloth (91). The falcon's wing joins it from 106, in
-  // `alabastaRedrawn`.
+  // His lined cheeks and star-patterned headcloth (91). The wing first appears at 106.
   'pell': [
-    { d: 'M14 150 L104 136 L148 156 L58 172 Z' },
     {
-      d: 'M14 150 Q12 156 18 160 Q38 168 58 180 Q100 168 148 164 Q152 160 148 156',
+      d: 'M16 162L27 64Q29 19 80 15Q132 19 133 65L146 164L113 147L116 72L96 54L81 62L60 53L44 73L48 147Z M45 91L52 120L79 145L107 119L115 91',
     },
-    { d: 'M24 154 L100 142 L136 158', role: 'soft' },
     {
-      d: 'M44 146 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2 z M86 154 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2 z M110 141 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2 z',
+      d: 'M48 74L72 83L55 85M90 83L112 75L102 85M79 83L73 104L84 103M66 119H94M34 59Q82 32 126 60',
+    },
+    {
+      d: 'M57 88L58 101L44 118L64 105L66 91M103 88L102 101L116 118L96 105L94 91',
       role: 'accent',
     },
-    { d: 'M24 158 l-4 6 M64 174 l2 -6 M120 166 l2 -6', role: 'ambient' },
-    { d: 'M16 132 L112 60 M22 140 L118 68 M16 132 L22 140' },
-    { d: 'M104 52 L126 80' },
-    { d: 'M115 66 L132 53 M119 71 L136 58' },
-    { d: circle(138.4, 52.2, 4) },
-    { d: 'M40 122 l5 6 M64 104 l5 6 M88 86 l5 6', role: 'soft' },
-    shadow(80, 190, 56),
+    {
+      d: 'M80 21L83 30L93 33L83 36L80 45L77 36L67 33L77 30ZM40 131L33 139L37 148L29 144L21 151L24 140M124 140L132 129L139 141L131 152ZM55 143Q80 180 106 142M43 149Q80 201 117 149',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // His massive sword in 3/4, drawn a hand's breadth out of its sheath:
@@ -1696,6 +1666,49 @@ export const alabastaArt = {
   ],
 } satisfies Drawings
 
+const KAROO_SIDE: Stroke[] = [
+  {
+    d: 'M36 120 C36 98 58 90 82 94 C98 96 106 104 108 112 C112 134 94 148 70 148 C48 148 36 138 36 120 Z',
+  },
+  { d: 'M38 112 L16 98 L24 112 L12 114 L36 124' },
+  {
+    d: 'M94 97 C100 86 100 74 99 64 C96 58 96 54 99 50 M124 46 L148 50 C153 54 151 59 144 61 L122 61 C116 78 118 98 108 114',
+  },
+  { d: 'M99 50 C99 30 125 28 124 46' },
+  { d: 'M99 50 Q112 45 124 46 M100 53 L97 66', role: 'soft' },
+  { d: 'M128 49 Q131 55 127 60', role: 'soft' },
+  { d: 'M52 96 C54 84 80 82 86 94 L94 88', role: 'accent' },
+  { d: 'M50 104 h20 v16 q-10 5 -20 0z', role: 'soft' },
+  {
+    d: 'M103 80 L114 104 M110 104 h16 q3 8 0 16 h-16 q-3 -8 0 -16z M122 104 L128 90',
+  },
+  { d: 'M52 114 C66 106 86 110 94 122', role: 'soft' },
+  { d: 'M98 130 l6 -4 M92 140 l6 -4', role: 'ambient' },
+  {
+    d: 'M64 148 L60 174 M84 148 L88 174 M52 176 l8 -2 l8 2 M80 176 l8 -2 l8 2',
+  },
+  shadow(74, 186, 42),
+]
+
+const PELL_ROBE_AND_SWORD: Stroke[] = [
+  { d: 'M14 150 L104 136 L148 156 L58 172 Z' },
+  {
+    d: 'M14 150 Q12 156 18 160 Q38 168 58 180 Q100 168 148 164 Q152 160 148 156',
+  },
+  { d: 'M24 154 L100 142 L136 158', role: 'soft' },
+  {
+    d: 'M44 146 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2 z M86 154 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2 z M110 141 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2 z',
+    role: 'accent',
+  },
+  { d: 'M24 158 l-4 6 M64 174 l2 -6 M120 166 l2 -6', role: 'ambient' },
+  { d: 'M16 132 L112 60 M22 140 L118 68 M16 132 L22 140' },
+  { d: 'M104 52 L126 80' },
+  { d: 'M115 66 L132 53 M119 71 L136 58' },
+  { d: circle(138.4, 52.2, 4) },
+  { d: 'M40 122 l5 6 M64 104 l5 6 M88 86 l5 6', role: 'soft' },
+  shadow(80, 190, 56),
+]
+
 /** Pell's headscarf, hanging empty, as he leaves it behind at 130. */
 const PELL_SCARF: Stroke[] = [
   {
@@ -1706,7 +1719,7 @@ const PELL_SCARF: Stroke[] = [
     d: 'M64 40 C60 80 58 120 56 162 M80 30 C80 80 80 120 80 168 M96 40 C100 80 104 120 106 162',
     role: 'soft',
   },
-  ...moved(alabastaArt.pell.slice(3, 4), 'translate(0 -50)'),
+  ...moved(PELL_ROBE_AND_SWORD.slice(3, 4), 'translate(0 -50)'),
   {
     d: 'M112 70 l6 -4 M116 92 l6 -4 M120 114 l6 -4 M124 136 l6 -4',
     role: 'ambient',
@@ -2218,12 +2231,16 @@ export const alabastaRedrawn: Redrawings = {
   // headscarf: the white cloth alone, hanging, the stars of the robe on it,
   // and beside it the wing he still has.
   'pell': [
-    { episode: 106, chapter: 169, value: [...alabastaArt.pell, ...PELL_WING] },
+    {
+      episode: 106,
+      chapter: 169,
+      value: [...PELL_ROBE_AND_SWORD, ...PELL_WING],
+    },
     {
       episode: 125,
       chapter: 208,
       value: [
-        ...alabastaArt.pell,
+        ...PELL_ROBE_AND_SWORD,
         ...PELL_WING,
         { d: FEATHER, transform: 'translate(60 124) rotate(70)' },
         { d: FEATHER, transform: 'translate(128 24) rotate(20)' },
@@ -2292,16 +2309,16 @@ export const alabastaRedrawn: Redrawings = {
       episode: 92,
       chapter: 157,
       value: [
-        ...alabastaArt.karoo.slice(0, 9),
+        ...KAROO_SIDE.slice(0, 9),
         {
           d: 'M70 112 C78 107 90 103 98 106 C103 110 102 120 96 123 C86 127 74 128 64 124',
         },
         { d: 'M78 108.8 Q81.5 118 79.5 127.6 M87 106.4 Q90.5 116 88.5 126.4' },
         { d: 'M82 107.6 L76 101 M83.6 107.2 L86 99', role: 'soft' },
-        ...alabastaArt.karoo.slice(10),
+        ...KAROO_SIDE.slice(10),
       ],
     },
-    { episode: 129, chapter: 216, value: alabastaArt.karoo },
+    { episode: 129, chapter: 216, value: KAROO_SIDE },
   ],
 
   // Her new beret in 3/4, puffed out into an apple: two round lobes with a

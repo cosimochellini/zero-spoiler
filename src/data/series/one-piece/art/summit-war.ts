@@ -164,39 +164,6 @@ const PEARLS = 'translate(80 104) scale(1.15) translate(-80 -136)'
  */
 const MARIGOLD_COIL = 'translate(12 142) scale(1 0.5)'
 
-/** The beads of Dadan's necklace, laid in a ring on the ground. */
-const DADAN_BEADS = (
-  [
-    [130, 152],
-    [127, 156.8],
-    [118.3, 161],
-    [105, 164.1],
-    [88.7, 165.8],
-    [71.3, 165.8],
-    [55, 164.1],
-    [41.7, 161],
-    [33, 156.8],
-    [30, 152],
-    [33, 147.2],
-    [41.7, 143],
-    [55, 139.9],
-    [71.3, 138.2],
-    [88.7, 138.2],
-    [105, 139.9],
-    [118.3, 143],
-    [127, 147.2],
-  ] as const
-)
-  .map(([x, y]) => circle(x, y, 3.5))
-  .join(' ')
-
-/** One petal of Rouge's hibiscus, turned five ways round the flower's heart. */
-const HIBISCUS_PETAL =
-  'M78 104 C64 96 56 80 60 68 C62 60 68 58 72 60 C74 56 80 55 84 58 C88 56 94 58 96 62 C102 74 92 94 78 104 Z'
-
-/** The hibiscus tipped back into three-quarters. */
-const HIBISCUS_TILT = 'translate(0 30) scale(1 0.7)'
-
 /**
  * The Heart Pirates' Jolly Roger as the flag draws it, centred on the
  * origin: a smiling face with six short spikes round it.
@@ -1350,37 +1317,23 @@ export const summitWarArt = {
     ...SEA,
   ],
 
-  // Her string of big pearls lying in a loose loop, the near ones larger and
-  // in her colour with the light on them, the far ones plain, one end
-  // trailing to the front with its hook and the other with its ring. She
-  // wears it on the Marineford scaffold in episode 484.
+  // Her pigtails, long nose and pearls on the Marineford scaffold (484).
   'catarina-devon': [
     {
-      d: `${circle(138.5, 134.2, 5.7)} ${circle(128.4, 141.4, 6.1)} ${circle(113, 146.8, 6.4)} ${circle(94, 149.6, 6.6)} ${circle(73.9, 149.6, 6.6)} ${circle(55, 146.8, 6.4)} ${circle(39.5, 141.4, 6.1)} ${circle(26.5, 153.5, 6.4)} ${circle(20, 166, 6.2)} ${circle(18, 179, 6)}`,
+      d: 'M37 86L31 55Q48 15 87 18Q118 21 128 55L118 98L104 140H55Z M36 53Q-4 23 10 92L20 133L26 99L22 70L32 75M126 53Q160 23 150 93L138 134L132 96L140 69L126 76',
+    },
+    {
+      d: 'M38 62L69 74L49 76M88 74L119 63L104 76M74 73L48 100Q69 109 88 93L80 78M48 103Q84 118 117 88Q90 157 48 103ZM61 114Q89 121 106 105',
+    },
+    {
+      d: 'M37 134a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M52 147a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M72 152a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M92 147a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M107 134a7 7 0 1 0 14 0a7 7 0 1 0 -14 0',
       role: 'accent',
-      transform: PEARLS,
     },
     {
-      d: `${circle(26, 126, 5.3)} ${circle(29.5, 117.8, 4.9)} ${circle(39.6, 110.6, 4.5)} ${circle(55, 105.2, 4.2)} ${circle(74, 102.4, 4)} ${circle(94.1, 102.4, 4)} ${circle(113, 105.2, 4.2)} ${circle(128.5, 110.6, 4.5)} ${circle(138.5, 117.8, 4.9)} ${circle(142, 126, 5.3)}`,
-      transform: PEARLS,
-    },
-    {
-      d: 'M135.3 133.1 a3.4 3.4 0 0 1 2.9 -2.6 M125 140.2 a3.7 3.7 0 0 1 3.1 -2.8 M109.4 145.5 a3.9 3.9 0 0 1 3.2 -2.9 M90.4 148.3 a3.9 3.9 0 0 1 3.3 -3 M70.3 148.3 a3.9 3.9 0 0 1 3.3 -3 M51.4 145.5 a3.9 3.9 0 0 1 3.2 -2.9 M36.2 140.2 a3.7 3.7 0 0 1 3.1 -2.8',
+      d: 'M52 53L77 38L103 51M65 56L77 50L91 56M44 145L11 164L58 174M114 145L148 164L100 174',
       role: 'soft',
-      transform: PEARLS,
     },
-    {
-      d: 'M33.5 145.5 L30 148 M23.5 159 L22 160.5 M26 131.3 C25 134 24 136 22 138 M18 185 C16 190 22 192 24 188',
-      role: 'soft',
-      transform: PEARLS,
-    },
-    { d: 'M22 138 c-4 2 -4 7 0 8 c3 1 5 -2 3 -4', transform: PEARLS },
-    {
-      d: 'M60 158 l6 -3 M80 160 l6 -3 M100 158 l6 -3 M118 154 l6 -3',
-      role: 'ambient',
-      transform: PEARLS,
-    },
-    { ...shadow(84, 170, 60), transform: PEARLS },
+    shadow(80, 188, 46),
   ],
 
   // His drinking gourd in three-quarters, the stopper in, a cord round its
@@ -1649,24 +1602,23 @@ export const summitWarArt = {
     shadow(76, 182, 66),
   ],
 
-  // A lit cigarette laid across her pink bead necklace, the burning end in
-  // her colour and its smoke rising. The wiki's Appearance, cited to her
-  // introduction in episode 477: "seen smoking a cigarette … a pink beaded
-  // necklace".
+  // The curls, pink beads and cigarette in the flashback (477).
   'curly-dadan': [
-    { d: DADAN_BEADS, role: 'soft' },
-    { d: 'M36 140 L118 120 M38 149 L120 129' },
-    { d: `${ellipse(37, 144.5, 2.5, 4.5)} M50 137 l2 9`, role: 'soft' },
     {
-      d: `M110 121.5 l2 9 ${ellipse(119, 124.5, 2.5, 4.5)} M114 120 l1 4`,
+      d: 'M33 145Q7 152 14 122Q-2 111 15 91Q-6 68 23 58Q13 30 47 32Q49 4 80 20Q105 1 118 31Q151 29 136 62Q160 71 142 94Q157 102 145 116M39 67Q50 55 60 39L73 56L89 40L117 61Q151 143 81 146Q13 146 39 67Z',
+    },
+    {
+      d: 'M37 76L67 85L48 88M90 85L119 72L103 88M75 82L58 107L90 103M51 120Q73 112 106 119L148 130L146 136L104 123L62 127M148 129Q137 117 149 108',
+    },
+    {
+      d: 'M24 146a9 9 0 1 0 18 0a9 9 0 1 0 -18 0M45 159a9 9 0 1 0 18 0a9 9 0 1 0 -18 0M70 166a9 9 0 1 0 18 0a9 9 0 1 0 -18 0M95 159a9 9 0 1 0 18 0a9 9 0 1 0 -18 0M116 146a9 9 0 1 0 18 0a9 9 0 1 0 -18 0',
       role: 'accent',
     },
     {
-      d: 'M121 120 C114 106 130 98 124 84 C118 70 132 62 126 48',
+      d: 'M48 94L57 95M93 95L105 94M66 134H87M24 71Q14 79 25 86M119 44Q125 35 132 45',
       role: 'soft',
     },
-    { d: 'M60 146 l4 6 M80 141 l4 6 M100 136 l4 6', role: 'ambient' },
-    shadow(80, 182, 58),
+    shadow(80, 188, 46),
   ],
 
   // The childhood flashback at Grey Terminal. Curled hair and goggles
@@ -1677,32 +1629,23 @@ export const summitWarArt = {
     { d: 'M54 166L71 165M106 166L89 165', role: 'soft' },
   ],
 
-  // A hibiscus in three-quarters, five petals opening round the long stamen
-  // in her colour, a leaf on the stem. She wears one in her hair when she
-  // is first shown, in episode 459.
+  // The hibiscus above her left temple and freckles across her cheeks (459).
   'portgas-d-rouge': [
-    { d: HIBISCUS_PETAL, transform: HIBISCUS_TILT },
-    { d: HIBISCUS_PETAL, transform: `${HIBISCUS_TILT} rotate(72 78 104)` },
-    { d: HIBISCUS_PETAL, transform: `${HIBISCUS_TILT} rotate(144 78 104)` },
-    { d: HIBISCUS_PETAL, transform: `${HIBISCUS_TILT} rotate(216 78 104)` },
-    { d: HIBISCUS_PETAL, transform: `${HIBISCUS_TILT} rotate(288 78 104)` },
-    { d: 'M78 103 C88 90 98 80 112 72', role: 'accent' },
     {
-      d: dots([
-        [110, 70],
-        [116, 70],
-        [114, 66],
-        [110, 76],
-        [116, 76],
-      ]),
+      d: 'M19 169Q5 150 22 121Q33 105 18 86Q6 65 28 44Q55 0 107 24M140 68Q151 91 133 111Q125 128 141 140Q154 154 141 171M40 77Q42 124 78 141Q116 122 119 76',
+    },
+    {
+      d: 'M30 85Q70 72 77 35Q88 62 116 74M48 84Q57 77 69 85Q60 96 48 84M89 85Q102 77 112 84Q100 96 89 85M78 93L75 103M68 115Q80 125 94 113M49 100h1M56 96h1M62 102h1M98 101h1M104 97h1M110 100h1',
+    },
+    {
+      d: 'M117 43C84 43 90 18 111 28C103 4 137 2 129 28C151 10 160 42 137 44C159 58 135 78 125 55C115 81 90 56 117 43ZM122 41L105 18M101 18H107',
       role: 'accent',
     },
     {
-      d: 'M58 128 C50 140 40 150 28 154 M44 146 C30 140 22 144 18 152 C28 158 38 156 44 146',
+      d: 'M32 114Q50 123 34 145T38 169M122 126Q112 136 125 151T123 170M59 128L57 150L42 160M98 128L102 151L116 159M49 157Q79 185 108 156',
+      role: 'soft',
     },
-    { d: 'M26 151 L40 148', role: 'soft' },
-    { d: 'M66 112 l4 -4 M74 116 l4 -4 M84 116 l4 -4', role: 'ambient' },
-    shadow(80, 176, 54),
+    shadow(80, 188, 46),
   ],
 
   // His cane with its gilded knob in his colour, leaning on a front-row seat
@@ -2435,6 +2378,34 @@ const MARINE_GULL: Stroke = {
   role: 'accent',
 }
 
+const DEVON_PEARLS: Stroke[] = [
+  {
+    d: `${circle(138.5, 134.2, 5.7)} ${circle(128.4, 141.4, 6.1)} ${circle(113, 146.8, 6.4)} ${circle(94, 149.6, 6.6)} ${circle(73.9, 149.6, 6.6)} ${circle(55, 146.8, 6.4)} ${circle(39.5, 141.4, 6.1)} ${circle(26.5, 153.5, 6.4)} ${circle(20, 166, 6.2)} ${circle(18, 179, 6)}`,
+    role: 'accent',
+    transform: PEARLS,
+  },
+  {
+    d: `${circle(26, 126, 5.3)} ${circle(29.5, 117.8, 4.9)} ${circle(39.6, 110.6, 4.5)} ${circle(55, 105.2, 4.2)} ${circle(74, 102.4, 4)} ${circle(94.1, 102.4, 4)} ${circle(113, 105.2, 4.2)} ${circle(128.5, 110.6, 4.5)} ${circle(138.5, 117.8, 4.9)} ${circle(142, 126, 5.3)}`,
+    transform: PEARLS,
+  },
+  {
+    d: 'M135.3 133.1 a3.4 3.4 0 0 1 2.9 -2.6 M125 140.2 a3.7 3.7 0 0 1 3.1 -2.8 M109.4 145.5 a3.9 3.9 0 0 1 3.2 -2.9 M90.4 148.3 a3.9 3.9 0 0 1 3.3 -3 M70.3 148.3 a3.9 3.9 0 0 1 3.3 -3 M51.4 145.5 a3.9 3.9 0 0 1 3.2 -2.9 M36.2 140.2 a3.7 3.7 0 0 1 3.1 -2.8',
+    role: 'soft',
+    transform: PEARLS,
+  },
+  {
+    d: 'M33.5 145.5 L30 148 M23.5 159 L22 160.5 M26 131.3 C25 134 24 136 22 138 M18 185 C16 190 22 192 24 188',
+    role: 'soft',
+    transform: PEARLS,
+  },
+  { d: 'M22 138 c-4 2 -4 7 0 8 c3 1 5 -2 3 -4', transform: PEARLS },
+  {
+    d: 'M60 158 l6 -3 M80 160 l6 -3 M100 158 l6 -3 M118 154 l6 -3',
+    role: 'ambient',
+    transform: PEARLS,
+  },
+]
+
 /** The records of this stretch drawn again, from the episode the story changes them. */
 export const summitWarRedrawn: Redrawings = {
   // Kamazo's identity is withheld until Udon. The helmet returns for the raid.
@@ -2875,7 +2846,7 @@ export const summitWarRedrawn: Redrawings = {
           role: 'soft',
         },
         ...moved(
-          summitWarArt['catarina-devon'].slice(0, 6),
+          DEVON_PEARLS,
           'translate(80 146) scale(0.7) translate(-80 -113)',
         ),
         shadow(80, 188, 54),

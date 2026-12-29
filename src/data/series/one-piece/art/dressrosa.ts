@@ -32,12 +32,6 @@ const HACK_GI = 'rotate(-8 80 110)'
 const VIOLA_SHOE = 'translate(16 -14)'
 
 /**
- * Hajrudin's gauntlet, drawn level and turned so it lies away from us with
- * the fist at the far end; its shadow is drawn level with it.
- */
-const HAJRUDIN_ARM = 'translate(10.6 20) scale(0.88) rotate(-28 88 108)'
-
-/**
  * Leo's crown hat in three-quarters, squat: the band round its base with its
  * front and both edges, three points standing on it, the far two seen inside
  * between them, the right one bent over at a crease and hanging past the
@@ -504,34 +498,23 @@ const CAVENDISH_HAT: Stroke[] = [
 
 /** The drawings of the records filed in the dressrosa stretch of the route. */
 export const dressrosaArt = {
-  // A strip torn from a pair of overalls, bunched on the deck of the Sun
-  // Pirates' ship between the seams of the planks, a strap trailing off it
-  // and a wet sweep on the boards beside. Koala tears it
-  // from her own clothes in episode 541 and scrubs the deck with it, and
-  // will not stop.
+  // Her unkempt hair and fixed smile on the Sun Pirates’ ship (541), before the goggles at 663.
   'koala': [
     {
-      d: 'M8 180 L14 161 M30 112 L40 80 M80 180 V162 M80 102 V80 M152 180 L148 168 M134.1 124 L120 80',
-      role: 'soft',
+      d: 'M15 171L23 107L10 122L19 63Q22 18 60 26L81 8L81 23Q126 10 139 62L153 110L138 101L145 174L116 145L111 166M38 89Q40 136 80 144Q121 137 123 86',
     },
     {
-      d: 'M34.5 115.5 L51.9 103.9 L72.2 109.7 L92.5 98.1 L115.7 106.8 L127.3 121.3 L118.6 132.9 L124.4 147.4 L98.3 153.2 L75.1 159 L49 153.2 L31.6 147.4 L37.4 141.6 L25.8 135.8 L36 130 L27.2 124.2 Z',
+      d: 'M30 90L50 51L48 76L74 44L69 73L93 49L113 78L115 65L131 92M44 90a12 13 0 1 0 24 0a12 13 0 1 0 -24 0M91 90a12 13 0 1 0 24 0a12 13 0 1 0 -24 0M56 87V94M103 87V94',
+    },
+    {
+      d: 'M52 112Q80 125 108 112Q80 151 52 112ZM62 141L48 154L65 174L79 159L96 174L111 154L99 141',
       role: 'accent',
     },
     {
-      d: 'M51.9 103.9 C57.7 118.4 69.3 130 78 141.6 M92.5 98.1 C89.6 115.5 95.4 130 107 138.7',
+      d: 'M33 115L29 149M122 120L132 150M72 102L78 106M41 155L21 172M116 154L139 170',
       role: 'soft',
     },
-    { d: 'M43.2 159 C69.3 167.7 101.2 161.9 127.3 153.2', role: 'ambient' },
-    {
-      d: 'M124.4 127.1 C138.9 130 150.5 141.6 150.5 153.2 M121.5 138.7 C133.1 141.6 138.9 147.4 140.3 156.1',
-      role: 'soft',
-    },
-    {
-      d: 'M20 96 C28 86 38 82 46 84 M104 176 C112 168 124 166 132 170',
-      role: 'ambient',
-      dashed: true,
-    },
+    shadow(80, 188, 46),
   ],
 
   // Fire and ice meet at the inlet. Keep the laboratory out of view.
@@ -635,45 +618,23 @@ export const dressrosaArt = {
     shadow(80, 172, 50),
   ],
 
-  // One harpy's wing, spread: the leading edge up to the tip, the long
-  // flight feathers' rounded ends, the coverts' scalloped edge, the shoulder
-  // side hatched where it turns away, and a feather fallen on the snow below
-  // with flakes coming down. Usopp sees her on a rooftop at 581.
+  // Wavy hair and a feathered wing at Punk Hazard (587).
   'monet': [
     {
-      d: 'M30 150 C34 112 54 78 84 58 C102 46 122 34 146 24 Q152 36 144 46 Q150 58 140 64 Q144 78 132 82 Q134 96 120 98 Q120 112 106 112 Q104 126 90 124 Q86 138 72 134 Q66 146 54 142 Q44 152 30 150 Z',
+      d: 'M23 171Q2 151 20 112C38 74 1 47 54 22Q92 2 122 32Q147 52 133 87L141 111M39 79Q41 124 77 139L106 120L119 83',
+    },
+    {
+      d: 'M26 94Q63 72 79 36Q88 60 124 75M47 84L70 88Q55 98 47 84M89 87L112 81Q105 96 89 87M78 92L72 106H80M63 116Q77 125 96 111M56 130Q67 148 34 160',
+    },
+    {
+      d: 'M76 175Q91 126 151 97L135 125L152 119L127 146L148 140Q126 170 76 175ZM88 164L134 123M103 159L125 151',
       role: 'accent',
     },
     {
-      d: 'M40 132 q6 -2 6 -8 q7 -1 8 -8 q7 -1 9 -8 q7 0 10 -7 q7 0 11 -6 q7 0 12 -6 q7 1 13 -5',
+      d: 'M40 118Q23 144 33 150M96 35Q102 51 129 61M21 164L38 171L61 160M79 142L74 161',
       role: 'soft',
     },
-    {
-      d: 'M110 64 L144 46 M106 72 L140 64 M100 80 L132 82 M94 88 L120 98 M86 96 L106 112 M78 104 L90 124 M70 112 L72 134 M60 120 L54 142',
-      role: 'soft',
-    },
-    {
-      d: 'M40 120 l8 4 M46 108 l9 4 M54 96 l9 4 M62 86 l9 3 M72 76 l8 3',
-      role: 'ambient',
-    },
-    {
-      d: 'M98 166 C110 156 130 154 146 158 C132 166 112 170 98 166 Z M94 168 L146 158',
-    },
-    {
-      d: 'M112 161 l-3 -4 M124 159 l-3 -4 M114 166 l2 3 M126 164 l2 3',
-      role: 'soft',
-    },
-    { d: 'M2 176 C40 170 100 180 158 174', role: 'ambient', dashed: true },
-    {
-      d: dots([
-        [18, 168],
-        [64, 160],
-        [150, 116],
-        [154, 88],
-        [12, 120],
-      ]),
-      role: 'ambient',
-    },
+    shadow(80, 188, 46),
   ],
 
   // The patty on his cheek at Punk Hazard (598). The stick falls at 624.
@@ -1029,60 +990,23 @@ export const dressrosaArt = {
     shadow(82, 190, 72),
   ],
 
-  // His gauntlet lying on the ground, the fist away from us: the cuff
-  // tapering from its open end, hatched inside, to a plain rim at the
-  // wrist, one wide studded plate standing proud near the elbow, the far
-  // side hatched, and the big fist with the fingers curled and the thumb
-  // across them. He wears it when the Block C fighters are brought on in
-  // episode 639. No helmet: with its crest and eye shades it reads as a
-  // head, and the shield on the cuff reads as a watch face.
+  // His metal visor and helmet in Block C (639, ch. 714).
   'hajrudin': [
-    { d: 'M16 78 L92 84 M16 134 L92 128', transform: HAJRUDIN_ARM },
-    { d: ellipse(16, 106, 9, 28), transform: HAJRUDIN_ARM },
     {
-      d: 'M14 90 l6 -6 M12 104 l10 -10 M12 118 l10 -10 M14 130 l6 -6',
-      role: 'ambient',
-      transform: HAJRUDIN_ARM,
+      d: 'M24 164L12 168L28 80Q24 25 79 21Q134 23 132 82L149 169L122 152M33 88L41 136L80 177L120 137L128 88M33 68Q80 54 126 68',
     },
     {
-      d: 'M28 75 C34 86 34 126 28 137 L48 135 C54 124 54 88 48 77 Z M48 77 L53 79.5 C59 90 59 122 53 132.5 L48 135',
+      d: 'M78 85L69 110L89 109L83 86M80 119Q60 102 39 134L67 127L80 134L94 126L123 135Q106 107 80 119M57 136L79 160L99 137',
+    },
+    {
+      d: 'M31 77H128L119 102L94 106L80 87L67 106L42 102ZM49 82L56 98M61 82L65 94M96 81L100 97M109 82L113 96',
       role: 'accent',
-      transform: HAJRUDIN_ARM,
     },
     {
-      d: dots([
-        [40, 86],
-        [42, 99],
-        [42, 113],
-        [40, 126],
-      ]),
+      d: 'M65 60L71 16L90 16L95 61M73 40H88M42 54L49 48M108 48L116 54M27 111L21 145M131 118L138 146',
       role: 'soft',
-      transform: HAJRUDIN_ARM,
     },
-    {
-      d: 'M86 83.5 C90 92 90 120 86 128.5',
-      role: 'soft',
-      transform: HAJRUDIN_ARM,
-    },
-    {
-      d: 'M58 130 l8 -8 M68 130 l8 -8 M78 129 l6 -6',
-      role: 'ambient',
-      transform: HAJRUDIN_ARM,
-    },
-    {
-      d: 'M92 84 C100 76 114 73 130 73 C144 73 154 76 152 88 C158 90 158 102 153 104 C159 106 159 118 153 120 C158 122 157 134 148 136 C134 140 108 138 92 128',
-      transform: HAJRUDIN_ARM,
-    },
-    {
-      d: 'M106 86 C118 82 132 82 142 84 C148 86 147 93 141 95 C130 96 118 98 108 101',
-      transform: HAJRUDIN_ARM,
-    },
-    {
-      d: 'M153 104 H136 C131 106 131 118 136 120 M153 120 H136 C131 122 131 133 138 136 M136 104 C132 102 132 98 135 96',
-      role: 'soft',
-      transform: HAJRUDIN_ARM,
-    },
-    { ...shadow(84, 142, 74), transform: HAJRUDIN_ARM },
+    shadow(80, 188, 46),
   ],
 
   // His zanbato driven point first into the ground and leaning: the long
@@ -1194,44 +1118,23 @@ export const dressrosaArt = {
     },
   ],
 
-  // One of her purple stilettos in three-quarters, the inside of it
-  // hatched, and the red rose from her hair lying in front of it on its
-  // stem. She dances in both in episode 632 and throws Sanji the rose
-  // after. No fan and no castanets: she dances with neither.
+  // The rose and single loose lock in Dressrosa (640), before the flashback at 660.
   'violet': [
     {
-      d: 'M22 162 C22 150 40 144 56 140 C76 134 92 120 104 100 C110 92 120 90 126 96 C132 102 134 112 132 120',
-      transform: VIOLA_SHOE,
+      d: 'M23 161Q9 133 24 100Q12 32 68 23Q107 8 130 53Q151 82 133 117T146 168M41 72Q43 128 79 141Q116 122 118 74M39 74Q83 68 96 32Q96 88 124 89Q104 117 124 139',
     },
     {
-      d: 'M22 162 C46 166 72 160 96 140 C108 128 118 122 128 122',
-      transform: VIOLA_SHOE,
-    },
-    { d: 'M128 122 L132 120 L134 172 L130 172 Z', transform: VIOLA_SHOE },
-    {
-      d: 'M56 140 C70 146 88 138 102 120 C106 114 112 106 120 104 C126 104 128 110 126 118',
-      role: 'soft',
-      transform: VIOLA_SHOE,
+      d: 'M47 82Q58 75 71 83M90 82L104 77M47 90L69 92Q54 102 47 90M89 91L108 87Q103 100 89 91M78 94L72 108L80 109M65 119Q78 114 92 119Q79 131 65 119Z',
     },
     {
-      d: 'M70 140 l6 -6 M80 136 l7 -7 M92 128 l6 -7 M104 116 l5 -6',
-      role: 'ambient',
-      transform: VIOLA_SHOE,
-    },
-    {
-      d: 'M38 150 C30 146 22 152 24 160 C18 166 22 176 30 176 C34 184 46 184 50 176 C58 176 62 166 56 160 C58 152 50 146 44 150 C42 146 40 146 38 150 Z',
+      d: 'M31 61Q7 60 14 42Q3 23 25 22Q36 4 52 21Q73 18 61 39Q65 57 44 55Z M28 45Q14 31 34 27Q53 22 51 38Q48 50 32 43Q24 35 41 34',
       role: 'accent',
     },
     {
-      d: 'M40 166 C36 162 38 156 44 156 C50 156 52 164 46 168 C40 172 32 166 32 160',
-      role: 'accent',
-    },
-    { d: 'M54 174 C70 180 92 184 116 184' },
-    {
-      d: 'M76 180 C78 170 90 166 98 170 C94 178 84 182 76 180 Z M96 183 C100 190 110 192 116 188 C112 182 102 180 96 183 Z',
+      d: 'M30 113a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M62 131L57 151L21 174M97 130L103 153L132 172M52 156Q77 176 108 156',
       role: 'soft',
     },
-    shadow(84, 192, 62),
+    shadow(80, 188, 46),
   ],
 
   // Her little crown and left monocle in Dressrosa (663).
@@ -1316,28 +1219,23 @@ export const dressrosaArt = {
     shadow(86, 182, 56),
   ],
 
-  // His pacifier in profile, standing on the edge of its guard: the ring,
-  // the knob, the guard with its far side hatched, and the teat. He has it in
-  // his mouth from his first scene in episode 632. No bonnet: seen from any
-  // side it reads as a head.
+  // Bonnet, aviators and pacifier in Dressrosa (635). The ground ripples at 664.
   'senor-pink': [
     {
-      d: 'M86 80 C76 80 72 100 72 120 C72 140 76 160 86 160 C96 160 100 140 100 120 C100 100 96 80 86 80 Z',
+      d: 'M28 115Q5 104 18 82Q5 61 24 53Q15 31 42 29Q44 8 66 17Q83 2 99 16Q124 8 126 31Q149 32 139 53Q158 67 143 84Q157 104 133 115M36 68Q30 41 76 33Q130 38 125 69L132 107Q119 149 81 151Q40 148 28 108Z',
+    },
+    {
+      d: 'M35 69L71 73Q76 99 54 97Q36 95 35 69ZM89 73L126 69Q120 97 103 97Q84 98 89 73ZM71 77H89M70 100L80 92L89 100M39 65L49 54L58 61L72 50L85 59L99 47L119 64',
+    },
+    {
+      d: 'M57 113Q80 99 103 113Q100 128 80 128Q59 127 57 113ZM67 125A14 13 0 1 0 93 125M75 115H85V122H75Z',
       role: 'accent',
     },
-    { d: 'M86 80 C80 82 78 100 78 120 C78 140 80 158 86 160', role: 'soft' },
     {
-      d: 'M100 112 C106 112 108 108 112 104 C118 96 134 96 138 108 C142 120 132 132 120 130 C114 129 110 126 106 124 C104 122 102 122 100 122',
-      role: 'accent',
+      d: 'M43 79L53 89M95 79L105 89M38 130L17 151L45 171L79 161L115 171L143 150L121 130M43 151H47M65 155H69M113 151H117',
+      role: 'soft',
     },
-    { d: 'M72 114 H64 V126 H72' },
-    { d: 'M64 120 C52 100 24 104 24 128 C24 152 52 156 64 132' },
-    { d: 'M60 122 C52 112 32 114 32 128 C32 142 50 146 58 134', role: 'soft' },
-    {
-      d: 'M89 98 l5 -3.5 M90 114 l6 -4 M90 130 l6 -4 M89 146 l5 -3.5',
-      role: 'ambient',
-    },
-    shadow(82, 166, 56),
+    shadow(80, 188, 46),
   ],
 
   // His white cap in three-quarters, turned to the left, the seams of its
@@ -2377,8 +2275,81 @@ export const dressrosaArt = {
 /** The rest of Bastille's zanbato: the guard, the grip and its wrap. */
 const BASTILLE_HILT: Stroke[] = dressrosaArt.bastille.slice(4, 7)
 
-/** Monet's wing as first drawn: its outline, the coverts, the feathers and the hatching. */
-const MONET_WING: Stroke[] = dressrosaArt.monet.slice(0, 4)
+const MONET_FEATHERS: Stroke[] = [
+  {
+    d: 'M30 150 C34 112 54 78 84 58 C102 46 122 34 146 24 Q152 36 144 46 Q150 58 140 64 Q144 78 132 82 Q134 96 120 98 Q120 112 106 112 Q104 126 90 124 Q86 138 72 134 Q66 146 54 142 Q44 152 30 150 Z',
+    role: 'accent',
+  },
+  {
+    d: 'M40 132 q6 -2 6 -8 q7 -1 8 -8 q7 -1 9 -8 q7 0 10 -7 q7 0 11 -6 q7 0 12 -6 q7 1 13 -5',
+    role: 'soft',
+  },
+  {
+    d: 'M110 64 L144 46 M106 72 L140 64 M100 80 L132 82 M94 88 L120 98 M86 96 L106 112 M78 104 L90 124 M70 112 L72 134 M60 120 L54 142',
+    role: 'soft',
+  },
+  {
+    d: 'M40 120 l8 4 M46 108 l9 4 M54 96 l9 4 M62 86 l9 3 M72 76 l8 3',
+    role: 'ambient',
+  },
+  {
+    d: 'M98 166 C110 156 130 154 146 158 C132 166 112 170 98 166 Z M94 168 L146 158',
+  },
+  {
+    d: 'M112 161 l-3 -4 M124 159 l-3 -4 M114 166 l2 3 M126 164 l2 3',
+    role: 'soft',
+  },
+  { d: 'M2 176 C40 170 100 180 158 174', role: 'ambient', dashed: true },
+  {
+    d: dots([
+      [18, 168],
+      [64, 160],
+      [150, 116],
+      [154, 88],
+      [12, 120],
+    ]),
+    role: 'ambient',
+  },
+]
+
+const VIOLET_DRESS: Stroke[] = [
+  {
+    d: 'M22 162 C22 150 40 144 56 140 C76 134 92 120 104 100 C110 92 120 90 126 96 C132 102 134 112 132 120',
+    transform: VIOLA_SHOE,
+  },
+  {
+    d: 'M22 162 C46 166 72 160 96 140 C108 128 118 122 128 122',
+    transform: VIOLA_SHOE,
+  },
+  { d: 'M128 122 L132 120 L134 172 L130 172 Z', transform: VIOLA_SHOE },
+  {
+    d: 'M56 140 C70 146 88 138 102 120 C106 114 112 106 120 104 C126 104 128 110 126 118',
+    role: 'soft',
+    transform: VIOLA_SHOE,
+  },
+  {
+    d: 'M70 140 l6 -6 M80 136 l7 -7 M92 128 l6 -7 M104 116 l5 -6',
+    role: 'ambient',
+    transform: VIOLA_SHOE,
+  },
+  {
+    d: 'M38 150 C30 146 22 152 24 160 C18 166 22 176 30 176 C34 184 46 184 50 176 C58 176 62 166 56 160 C58 152 50 146 44 150 C42 146 40 146 38 150 Z',
+    role: 'accent',
+  },
+  {
+    d: 'M40 166 C36 162 38 156 44 156 C50 156 52 164 46 168 C40 172 32 166 32 160',
+    role: 'accent',
+  },
+  { d: 'M54 174 C70 180 92 184 116 184' },
+  {
+    d: 'M76 180 C78 170 90 166 98 170 C94 178 84 182 76 180 Z M96 183 C100 190 110 192 116 188 C112 182 102 180 96 183 Z',
+    role: 'soft',
+  },
+  shadow(84, 192, 62),
+]
+
+/** Monet's wing in the snow: its outline, the coverts, the feathers and the hatching. */
+const MONET_WING: Stroke[] = MONET_FEATHERS.slice(0, 4)
 
 /** The same strokes with the accent handed on: what was the tint goes soft. */
 const withoutAccent = (strokes: Stroke[]): Stroke[] =>
@@ -2929,7 +2900,7 @@ export const dressrosaRedrawn: Redrawings = {
   // Her cap as she is now, grown: a soft newsboy crown turned three-quarters,
   // its short brim down at the front, the panels meeting at a button, and
   // round goggles strapped across the front, rivets round their rims and the
-  // lenses empty. The rag of the first drawing lies small on the deck beside
+  // lenses empty. The rag she used at 541 lies small on the deck beside
   // it. She is first seen grown at the end of 663 (ch. 731).
   'koala': [
     {
@@ -2979,11 +2950,19 @@ export const dressrosaRedrawn: Redrawings = {
         ...moved(
           // The rag gives the accent up to the goggles.
           [
-            ...dressrosaArt.koala.slice(1, 3),
-            ...dressrosaArt.koala.slice(4, 5),
-          ].map((stroke): Stroke =>
-            stroke.role === 'accent' ? { ...stroke, role: 'soft' } : stroke,
-          ),
+            {
+              d: 'M34.5 115.5 L51.9 103.9 L72.2 109.7 L92.5 98.1 L115.7 106.8 L127.3 121.3 L118.6 132.9 L124.4 147.4 L98.3 153.2 L75.1 159 L49 153.2 L31.6 147.4 L37.4 141.6 L25.8 135.8 L36 130 L27.2 124.2 Z',
+              role: 'soft',
+            },
+            {
+              d: 'M51.9 103.9 C57.7 118.4 69.3 130 78 141.6 M92.5 98.1 C89.6 115.5 95.4 130 107 138.7',
+              role: 'soft',
+            },
+            {
+              d: 'M124.4 127.1 C138.9 130 150.5 141.6 150.5 153.2 M121.5 138.7 C133.1 141.6 138.9 147.4 140.3 156.1',
+              role: 'soft',
+            },
+          ],
           'translate(82 106) scale(0.55)',
         ),
       ],
@@ -3103,8 +3082,8 @@ export const dressrosaRedrawn: Redrawings = {
       chapter: 681,
       value: [
         ...withoutAccent(MONET_WING),
-        ...moved(dressrosaArt.monet.slice(4, 6), 'translate(-50 4)'),
-        ...dressrosaArt.monet.slice(6),
+        ...moved(MONET_FEATHERS.slice(4, 6), 'translate(-50 4)'),
+        ...MONET_FEATHERS.slice(6),
         ...MONET_SNOW,
       ],
     },
@@ -3120,8 +3099,8 @@ export const dressrosaRedrawn: Redrawings = {
           d: 'M8 166 l8 -7 l10 3 l-2 7 Z M27 174 l6 -4 l8 2 l1 4 l-7 3 Z',
           role: 'soft',
         },
-        ...moved(dressrosaArt.monet.slice(4, 6), 'translate(-50 10)'),
-        ...dressrosaArt.monet.slice(6),
+        ...moved(MONET_FEATHERS.slice(4, 6), 'translate(-50 10)'),
+        ...MONET_FEATHERS.slice(6),
         ...MONET_SNOW,
       ],
     },
@@ -3207,8 +3186,11 @@ export const dressrosaRedrawn: Redrawings = {
           d: 'M86 80 C80 82 78 100 78 120 C78 128 78.3 134 78.8 140',
           role: 'soft',
         },
-        ...withoutAccent(dressrosaArt['senor-pink'].slice(2, 3)),
-        ...dressrosaArt['senor-pink'].slice(3, 4),
+        {
+          d: 'M100 112 C106 112 108 108 112 104 C118 96 134 96 138 108 C142 120 132 132 120 130 C114 129 110 126 106 124 C104 122 102 122 100 122',
+          role: 'soft',
+        },
+        { d: 'M72 114 H64 V126 H72' },
         {
           d: 'M64 120 C52 100 24 104 24 128 C24 132.8 25.1 136.8 27 140 M58.6 140 Q61.8 136.6 64 132',
         },
@@ -3319,9 +3301,9 @@ export const dressrosaRedrawn: Redrawings = {
       episode: 660,
       chapter: 728,
       value: [
-        ...dressrosaArt.violet.slice(0, 5),
-        ...withoutAccent(dressrosaArt.violet.slice(5, 7)),
-        ...dressrosaArt.violet.slice(7, 9),
+        ...VIOLET_DRESS.slice(0, 5),
+        ...withoutAccent(VIOLET_DRESS.slice(5, 7)),
+        ...VIOLET_DRESS.slice(7, 9),
         {
           d: 'M137.3 161.7 A26 10 0 1 1 139.6 151.8 A3.3 3.3 0 0 1 133.7 153.3 M132 159.7 A3.3 3.3 0 0 0 137.3 161.7',
           role: 'accent',
@@ -3331,7 +3313,7 @@ export const dressrosaRedrawn: Redrawings = {
           d: 'M137.3 165.2 A26 10 0 0 1 90.3 160.9 M137.3 161.7 V165.2 M90.3 157.4 V160.9',
           role: 'soft',
         },
-        ...dressrosaArt.violet.slice(9),
+        ...VIOLET_DRESS.slice(9),
       ],
     },
   ],
