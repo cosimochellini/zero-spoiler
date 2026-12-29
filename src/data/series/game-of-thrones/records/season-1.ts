@@ -3299,14 +3299,17 @@ export const season1: ThronesSaga = {
           },
         },
         // Stage 5 (#1849), the books' alone: with the Brotherhood from the
-        // epilogue (chapter 225), as her role.
+        // epilogue (chapter 225), as her role. Her birth house stays (owner,
+        // 2026-12-28, #2495): she is back among the living there, so she
+        // rejoins House Tully, which her death at the Twins had ended.
         {
           episode: 30,
           chapter: 225,
           source: 'chapter',
+          factions: ['house-tully'],
           value: {
-            it: 'Fratellanza senza vessilli',
-            en: 'Brotherhood Without Banners',
+            it: 'Fratellanza senza vessilli, nata in Casa Tully',
+            en: 'Brotherhood Without Banners, born into House Tully',
           },
         },
       ],
@@ -6944,6 +6947,7 @@ export const season1: ThronesSaga = {
         {
           episode: 31,
           chapter: 213,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],

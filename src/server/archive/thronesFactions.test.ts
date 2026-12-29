@@ -402,7 +402,7 @@ describe('the factions of Game of Thrones', () => {
     expect(
       countsAt(archive, readerAt('chapter', TAGGED.chapter)),
     ).toStrictEqual({
-      'nights-watch': '22/11/0',
+      'nights-watch': '22/11/1',
       'house-stark': '14/11/0',
       'house-baratheon': '6/4/0',
       'house-lannister': '7/1/0',

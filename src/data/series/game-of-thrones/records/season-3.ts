@@ -1968,6 +1968,7 @@ export const season3: ThronesSaga = {
           episode: 32,
           chapter: 284,
           source: 'episode',
+          factions: ['house-bolton'],
           value: { it: 'Casa Bolton', en: 'House Bolton' },
         },
       ],

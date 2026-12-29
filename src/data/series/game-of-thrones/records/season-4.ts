@@ -168,12 +168,19 @@ export const season4: ThronesSaga = {
         // stabs him in the back.
         { episode: 35, chapter: 276, source: 'episode', value: 'deceased' },
       ],
+      // Mutiny ends membership, as desertion does (owner, 2026-12-28,
+      // #2028): he opens as the mutineers' leader, so his one entry is a
+      // former brother's, as the deserters Stiv and Wallen are.
       affiliation: [
         {
           episode: 34,
           chapter: 276,
           source: 'episode',
-          value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
+          formerFactions: ['nights-watch'],
+          value: {
+            it: 'Ammutinato, ex Guardiani della notte',
+            en: 'Mutineer, formerly of the Night’s Watch',
+          },
         },
       ],
     },
@@ -296,6 +303,7 @@ export const season4: ThronesSaga = {
           episode: 40,
           chapter: 222,
           source: 'chapter',
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
