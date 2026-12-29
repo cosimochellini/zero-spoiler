@@ -23142,6 +23142,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735437",
       "contentSha256": "270a1dfb2fff95922e7e440dc9a89997a2ebf1592f5b47be694a64e107024d20"
     },
+    "got-en-House_Tyrell-743871.json": {
+      "locale": "en",
+      "title": "House Tyrell",
+      "revision": 743871,
+      "revisionDate": "2026-07-17T11:08:02Z",
+      "url": "https://gameofthrones.fandom.com/wiki/House_Tyrell",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=743871",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=743871",
+      "contentSha256": "6a204c6b1733b1dea46030e9fcb72a0427d6c1e26c54d8eb56c4922241d9db82"
+    },
     "got-en-House_of_Black_and_White-740205.json": {
       "locale": "en",
       "title": "House of Black and White",
@@ -23852,6 +23862,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=706036",
       "contentSha256": "918b6f0d920dda42a5d0c97f6da5181fe93a524155556f718c518a2d28029386"
     },
+    "got-en-Lord_Paramount-745065.json": {
+      "locale": "en",
+      "title": "Lord Paramount",
+      "revision": 745065,
+      "revisionDate": "2026-07-27T08:44:36Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Lord_Paramount",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=745065",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=745065",
+      "contentSha256": "0d0baeabe3b390af2b82e2e3ee198a9c1010fff06d898bb70c2f6fa6eed4c710"
+    },
     "got-en-Lord_Snow-740188.json": {
       "locale": "en",
       "title": "Lord Snow",
@@ -23871,6 +23891,26 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=749203",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749203",
       "contentSha256": "4f074dc71a9fbbd8a20e94bcba7b5e88897beabbbdb0307828d7b2a48a6af565"
+    },
+    "got-en-Lord_of_Storm's_End-726972.json": {
+      "locale": "en",
+      "title": "Lord of Storm's End",
+      "revision": 726972,
+      "revisionDate": "2026-02-02T04:00:58Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Lord_of_Storm's_End",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=726972",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=726972",
+      "contentSha256": "139ea4c59e73dfbb8c211bb57605da68873131b73d40ca8b2b6a6c4452189f50"
+    },
+    "got-en-Lord_of_Winterfell-717470.json": {
+      "locale": "en",
+      "title": "Lord of Winterfell",
+      "revision": 717470,
+      "revisionDate": "2026-01-02T00:35:01Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Lord_of_Winterfell",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=717470",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=717470",
+      "contentSha256": "b9c51e4d95261f16eb8bb928d49c15a6f88c47ce2cce0d8a84bf64e1ab4b963d"
     },
     "got-en-Lordsport-724048.json": {
       "locale": "en",
@@ -40282,6 +40322,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27434",
       "contentSha256": "6e4de37b95327093167837576982bbcc8ea85694a5fc43bfd25d79f8a1430c8f"
     },
+    "iaf-en-House_Lannister-25682.json": {
+      "locale": "en",
+      "title": "House Lannister",
+      "revision": 25682,
+      "revisionDate": "2022-09-03T14:51:51Z",
+      "url": "https://iceandfire.fandom.com/wiki/House_Lannister",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=25682",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=25682",
+      "contentSha256": "9a6f6533fdb59ed88668609383e13677cc3efd50cda4be58fe5c0c8ba84a54d3"
+    },
     "iaf-en-House_Merryweather-25052.json": {
       "locale": "en",
       "title": "House Merryweather",
@@ -40771,6 +40821,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27334",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27334",
       "contentSha256": "af5ddc745020cffa82079243ccce6b9f7a8aeb26196375df7a669a38f3b3917b"
+    },
+    "iaf-en-Lord_Paramount-26184.json": {
+      "locale": "en",
+      "title": "Lord Paramount",
+      "revision": 26184,
+      "revisionDate": "2022-11-01T18:46:42Z",
+      "url": "https://iceandfire.fandom.com/wiki/Lord_Paramount",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=26184",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=26184",
+      "contentSha256": "9a0f0cd048a431b0f3f0211dc7a83d50920225f9595f6d61d3778dd48ec55cdc"
     },
     "iaf-en-Lords_Declarant-20461.json": {
       "locale": "en",
