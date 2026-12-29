@@ -353,6 +353,25 @@ const MARCO_IN_FLIGHT: Stroke[] = [
   shadow(80, 188, 47),
 ]
 
+// Jaya coat and the scar above his right eye.
+const BELLAMY_HEAD: Stroke[] = [
+  {
+    d: 'M31 102L11 77L24 75L8 50L30 54L19 25L47 37L47 13L69 27L86 7L93 29L125 12L119 38L148 26L134 55L154 51L132 92L118 66L103 60L98 69L77 55L65 67L45 59Z',
+  },
+  {
+    d: 'M31 92L37 133L64 164L95 167L125 138L132 86M31 94Q7 86 21 117L35 124M131 94Q154 86 140 117L127 124',
+  },
+  { d: 'M35 73L65 87M43 69L39 81M54 75L50 86', role: 'accent' },
+  { d: 'M80 89L71 111L88 109' },
+  {
+    d: 'M41 143L16 136L33 156L23 166L59 174M119 148L148 132L132 157L142 170L99 176',
+  },
+  {
+    d: 'M33 51L42 57M59 33L67 49M81 28L81 42M113 43L105 54M134 63L125 71',
+    role: 'ambient',
+  },
+]
+
 /** The drawings of the records filed in the skypiea stretch of the route. */
 export const skypieaArt = {
   // The St. Briss falls bow first as the Log Pose points skyward (143–144, chapter 218).
@@ -482,32 +501,8 @@ export const skypieaArt = {
     shadow(64, 186, 30),
   ],
 
-  // His flintlock laid on the bar counter beside the glass of the expensive
-  // drink he orders for Luffy, just before he smashes Luffy's head into that
-  // counter (ch. 224, ep. 146). He shoots Roshio with it in ch. 222; in the
-  // anime (146) he shoots out the window. The counter's front is hatched. The
-  // springs are left out: he first bounces on them at 150 (ch. 231).
-  'bellamy': [
-    { d: 'M0 140 L24 112 H164 M0 140 H164' },
-    { d: 'M0 140 V188 M0 150 H164', role: 'soft' },
-    {
-      d: 'M12 160 l-6 10 M36 160 l-6 10 M60 160 l-6 10 M84 160 l-6 10 M108 160 l-6 10 M132 160 l-6 10 M156 160 l-6 10',
-      role: 'ambient',
-    },
-    { d: 'M50 112 L116 98 L118 106 L52 121', role: 'accent' },
-    { d: ellipse(117, 102, 2.4, 4.2) },
-    { d: 'M70 108 l2 8 M96 102 l2 8', role: 'soft' },
-    {
-      d: 'M50 112 C40 114 30 120 20 128 C12 134 16 142 24 140 C34 136 44 128 54 124 L52 121',
-    },
-    { d: 'M44 114 C40 104 44 94 54 92 L56 98 C50 100 50 106 52 112' },
-    { d: 'M58 122 q2 9 12 7 q2 -3 0 -9', role: 'soft' },
-    { d: 'M26 130 l6 -6 M34 128 l6 -6', role: 'ambient' },
-    { d: 'M126 118 L122 76 H148 L144 118 Z' },
-    { d: 'M123 88 H147', role: 'soft' },
-    { d: 'M140 82 l4 -4 M140 96 l5 -4 M140 110 l4 -3', role: 'ambient' },
-    { d: 'M118 120 q15 5 32 0', role: 'ambient', dashed: true },
-  ],
+  // Jaya coat and brow scar (ep. 146).
+  'bellamy': [...BELLAMY_HEAD, shadow(80, 188, 47)],
 
   // The castle he lives in, which is a plywood board: onion domes painted on
   // a flat front, its thin edge showing, and the small house standing behind
@@ -1332,22 +1327,6 @@ const GAN_FALL_MANTLE: Stroke[] = [
   },
 ]
 
-/**
- * Bellamy's leg as a spring, coiled upright on the bar behind his
- * flintlock, its two end rings soft: he first bounces on his springs at 150
- * (ch. 231).
- */
-const BELLAMY_SPRING: Stroke[] = [
-  {
-    d: 'M72 106 L96 100 L72 92 L96 86 L72 78 L96 72 L72 64 L96 58 L72 50 L96 44 L72 36',
-    role: 'accent',
-  },
-  {
-    d: `${ellipse(84, 108, 13, 3.5)} ${ellipse(84, 34, 13, 3.5)}`,
-    role: 'soft',
-  },
-]
-
 /** The records of this stretch drawn again, from the episode the story changes them. */
 export const skypieaRedrawn: Redrawings = {
   // Left for dead, the Ace way: the same Waver with the dial gone out, the
@@ -1652,15 +1631,19 @@ export const skypieaRedrawn: Redrawings = {
     },
   ],
 
-  // The same counter and flintlock, the flintlock soft, with his leg as a
-  // coiled spring standing on the bar behind it as the accent: he first
-  // bounces on his springs to beat the Saruyama Alliance at 150 (ch. 231).
-  // At 146 the beaten Roshio only hints at them.
+  // His spring at Jaya.
   'bellamy': [
     {
       episode: 150,
       chapter: 231,
-      value: [...softened(skypieaArt.bellamy), ...BELLAMY_SPRING],
+      value: [
+        ...moved(softened(BELLAMY_HEAD), 'translate(22 0) scale(0.72)'),
+        {
+          d: 'M58 130Q80 125 102 130L58 141L102 151L58 161L102 171Q81 181 58 172L102 161L58 151L102 141Z',
+          role: 'accent',
+        },
+        shadow(80, 188, 47),
+      ],
     },
   ],
 
