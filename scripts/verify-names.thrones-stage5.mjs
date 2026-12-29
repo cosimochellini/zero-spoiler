@@ -82,4 +82,8 @@ export const THRONES_STAGE_5_KEPT = {
   // 2026-12-25), not checked against a printed Mondadori edition.
   'hyle-hunt': 'Hyle Hunt',
   'nimble-dick': 'Dick lo Svelto',
+  // #2506, filed with the Iron Throne's ranks. No Italian Wikipedia section:
+  // the name is as the Casa Tyrell page's Mina section writes it. Kept by
+  // the #2111 ruling's terms; the owner has not checked it by hand.
+  'paxter-redwyne': 'Paxter Redwyne',
 }

@@ -1002,6 +1002,39 @@ const COIN_STACK: Stroke[] = [
   },
 ]
 
+/** The Redwyne grapes, four, three, two and one, hanging from the vine. */
+const GRAPES: [number, number][] = [
+  [62, 76],
+  [74, 76],
+  [86, 76],
+  [98, 76],
+  [68, 88],
+  [80, 88],
+  [92, 88],
+  [74, 100],
+  [86, 100],
+  [80, 112],
+]
+
+/**
+ * Paxter Redwyne: the sigil of House Redwyne, a cluster of grapes on its
+ * vine, on a heater shield, for the lord sworn to the Tyrells whom Jaime
+ * urges Cersei to make master of ships in Jaime II of A Feast for Crows
+ * (chapter 242). The Ice and Fire Wiki gives the arms as a purple grape vine
+ * on a blue field; the books alone have him. The accent is the grapes.
+ */
+const GRAPE_SHIELD: Stroke[] = [
+  ...HEATER,
+  { d: 'M80 70 Q80 60 86 54 M86 54 Q96 46 106 52 Q100 62 86 54 Z' },
+  { d: 'M88 55 L100 52', role: 'soft' },
+  { d: GRAPES.map(([x, y]) => circle(x, y, 6)).join(' '), role: 'accent' },
+  {
+    d: 'M117 62 l4 -3 M117 82 l4 -3 M115 102 l4 -3 M110 122 l4 -3',
+    role: 'ambient',
+  },
+  shadow(82, 160, 30),
+]
+
 /** Gyles Rosby's square of silk, laid over the stack, a corner hanging. */
 const SILK_SQUARE =
   'M60 96 Q74 82 96 82 Q114 86 122 98 Q112 106 98 106 Q82 106 72 104 L58 132 Q52 114 60 96 Z'
@@ -1233,6 +1266,8 @@ export const COURT_DRAWINGS = {
   'orton-merryweather': HORN_STANDARD,
   'harys-swyft': BANTAM_ROOSTER,
   'gyles-rosby': COUGHING_SILK,
+  // #2506: the Iron Throne's ranks.
+  'paxter-redwyne': GRAPE_SHIELD,
   'falyse-stokeworth': LAMB_GOBLET,
   'balman-byrch': BYRCH_SHIELD,
   'blue-bard': LUTE_AND_BOOTS,

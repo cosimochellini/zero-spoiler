@@ -584,7 +584,9 @@ files a record (#1835). The King's Landing group (#1842) files records in both
 media: the High Sparrow at episode 43 and chapter 262, and eight book-only
 members of Cersei's court from chapter 233, so the heading opens in both. Its
 inventory is
-`docs/content-provenance/game-of-thrones-season-5-kings-landing.md`.
+`docs/content-provenance/game-of-thrones-season-5-kings-landing.md`. Paxter
+Redwyne (242, books only) is filed later with the Iron Throne's ranks (#2506),
+master of ships from 326.
 
 The Dorne group (#1843) files Doran Martell and Obara Sand in both media
 (episode 44, chapter 228) and Areo Hotah (46, 228); Trystane Martell in the show
@@ -1253,8 +1255,10 @@ sent. Only `game-of-thrones/archive.ts` imports the geometry
   it is held or vacant, so with no bookmark the demo's end shows the Hunter
   Association's Chairman (#1443), and before a body opens the page says nothing
   is open. Game of Thrones' opened the same way, with no body (#2505); #2506 to
-  #2509 file its four. A holding, a seat's `told` or a body one medium alone
-  tells carries `source` (`Dated.source`), as an affiliation step does: its gate
+  #2509 file its four. The Iron Throne and its small council (#2506) is a group
+  of the ranks page alone, with a label and no faction record, so it has no
+  faction page. A holding, a seat's `told` or a body one medium alone tells
+  carries `source` (`Dated.source`), as an affiliation step does: its gate
   carries it (`withFeatures`), so a reader of the other medium never reaches it
   and the holder before it stays, on the ranks page and on the holder's own
   page. A holding's source may only agree with its seat's and its body's
@@ -1358,17 +1362,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 491                                                                                     |
-| Characters             | 336                                                                                     |
+| Records                | 492                                                                                     |
+| Characters             | 337                                                                                     |
 | Factions               | 18                                                                                      |
-| Bodies of power        | 1, with 5 seats                                                                         |
+| Bodies of power        | 2, with 12 seats                                                                        |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 497, one per record and 6 for the seasons' headings, plus 305 redrawings of 217 records |
-| Chronicle stories      | 3085, for 336 characters                                                                |
-| Dated timelines        | 1716                                                                                    |
-| Affiliation steps      | 420                                                                                     |
-| Status steps           | 651                                                                                     |
+| Line drawings          | 498, one per record and 6 for the seasons' headings, plus 305 redrawings of 217 records |
+| Chronicle stories      | 3089, for 337 characters                                                                |
+| Dated timelines        | 1721                                                                                    |
+| Affiliation steps      | 421                                                                                     |
+| Status steps           | 652                                                                                     |
 | Later visits to places | 50                                                                                      |
 
 <!-- End of the generated counts. -->

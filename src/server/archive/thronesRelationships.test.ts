@@ -698,6 +698,8 @@ const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'high-sparrow',
       'osney-kettleblack',
       'aurane-waters',
+      // #2506, filed with the Iron Throne's ranks.
+      'paxter-redwyne',
       'orton-merryweather',
       'harys-swyft',
       'gyles-rosby',
@@ -899,6 +901,8 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'orton-merryweather',
       'osmund-kettleblack',
       'osney-kettleblack',
+      // #2506: Kevan's council at 326.
+      'paxter-redwyne',
       'pycelle',
       'qyburn',
       'robert-strong',

@@ -9459,6 +9459,26 @@
       "Chronicles (#1866): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses and “In the books” lists; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses of A Feast for Crows (Cersei I to X, Jaime I to IV); the chapters’ own text was not read. Show stories past site 271 (Cersei I and II of A Dance with Dragons, 326 and 337, and Mace’s 344) only order the stories (#852)."
     ]
   },
+  "paxter-redwyne": {
+    "sources": [
+      "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_36",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_16",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_32",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_54",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Epilogue",
+      "https://iceandfire.fandom.com/wiki/Paxter_Redwyne",
+      "https://iceandfire.fandom.com/wiki/House_Redwyne",
+      "https://it.wikipedia.org/wiki/Casa_Tyrell"
+    ],
+    "unverified": [
+      "Book gate 242 (#2506): Jaime II (Chapter 16), where Jaime recommends naming Paxter Redwyne master of ships instead of Aurane Waters, a spoken recommendation in the cached synopsis; the line itself is not quoted on the page. Owner check: Tyrion VIII of A Clash of Kings (110, Chapter 36) has Littlefinger speak of Paxter at the small council in the synopsis's paraphrase. He is in the character lists of 28 (the verify:chapters floor, A Game of Thrones Chapter 27), 163, 172, 203, 210, 233 and 238, which never count.",
+      "Books only: the show has no Paxter Redwyne. Episode 42 only orders the record, as it does Aurane Waters.",
+      "Master of ships at 326: Kevan tells Cersei that Paxter Redwyne is the king's admiral in Cersei I of A Dance with Dragons (Chapter 54, cached synopsis). Hardhome (48) orders the step, as it does Mace's Hand step.",
+      "Italian: no Italian Wikipedia section; the name is as the Casa Tyrell page writes it, kept on the #2111 ruling's terms, with no Mondadori check.",
+      "Drawing (#2506): the Redwyne grapes on a heater shield (art/court.ts), from the Ice and Fire Wiki's House Redwyne arms, a purple grape vine on a blue field. The grapes are drawn by eye; no page or frame was viewed.",
+      "Chronicles (#2506): 4 book stories rest on A Wiki of Ice and Fire's cached synopses of Jaime II and Cersei VII of A Feast for Crows (Chapters 16 and 32) and Cersei I and the Epilogue of A Dance with Dragons (Chapter 54, Epilogue); the chapters' own text was not read."
+    ]
+  },
   "orton-merryweather": {
     "sources": [
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_16",

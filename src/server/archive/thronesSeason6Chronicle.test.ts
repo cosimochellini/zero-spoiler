@@ -541,6 +541,21 @@ const STORIES: Row[] = [
     chapter: 344,
     title: 'An empty treasury',
   },
+  // #2506, filed with the Iron Throne's ranks.
+  {
+    id: 'paxter-redwyne',
+    medium: 'books',
+    episode: 56,
+    chapter: 326,
+    title: 'The king’s admiral',
+  },
+  {
+    id: 'paxter-redwyne',
+    medium: 'books',
+    episode: 60,
+    chapter: 344,
+    title: 'Against the ironborn',
+  },
   {
     id: 'unella',
     medium: 'books',

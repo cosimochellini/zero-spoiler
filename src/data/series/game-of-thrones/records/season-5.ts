@@ -338,6 +338,51 @@ export const season5: ThronesSaga = {
     // husband, Balman Byrch, are Cersei's dinner guests (A Wiki of Ice and
     // Fire, Chapter 24). Cersei II (233) has her speak first at Tywin's
     // funeral, but its synopsis only narrates her (owner check).
+    // Books only: his log is Jaime II's (chapter 242), where Jaime urges
+    // Cersei to make him master of ships instead of Aurane Waters, and the
+    // Lannister host is to board the Redwyne fleet for Dragonstone (A Wiki of
+    // Ice and Fire, Chapter 16). Filed with the Iron Throne's ranks (#2506),
+    // which seat him as master of ships at Cersei I of A Dance with Dragons
+    // (326).
+    'paxter-redwyne': {
+      relationships: season5Relationships['paxter-redwyne'], // #2506
+      chronicle: season5Chronicles['paxter-redwyne'], // #2506
+      role: [
+        {
+          episode: 42,
+          chapter: 242,
+          source: 'chapter',
+          value: {
+            it: 'Lord giurato ai Tyrell',
+            en: 'Lord sworn to the Tyrells',
+          },
+        },
+        // Kevan tells the imprisoned Cersei that Paxter is now the king's
+        // admiral, in Cersei I of A Dance with Dragons (chapter 326,
+        // Chapter 54).
+        {
+          episode: 48,
+          chapter: 326,
+          source: 'chapter',
+          value: { it: 'Maestro delle navi', en: 'Master of ships' },
+        },
+      ],
+      log: {
+        it: 'È un lord giurato ai Tyrell, a capo di una grande flotta. Jaime Lannister consiglia alla regina Cersei di nominarlo maestro delle navi al posto di Aurane Waters, ma Cersei non vuole nel suo concilio ristretto nessun alfiere dei Tyrell. L’esercito dei Lannister accampato fuori Approdo del Re si imbarcherà sulle navi dei Redwyne per assediare Roccia del Drago.',
+        en: 'He is a lord sworn to the Tyrells, at the head of a great fleet. Jaime Lannister urges Queen Cersei to make him master of ships instead of Aurane Waters, but Cersei will have none of the Tyrells’ bannermen on her small council. The Lannister host camped outside King’s Landing is to board the Redwyne fleet and lay siege to Dragonstone.',
+      },
+      status: [
+        { episode: 42, chapter: 242, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 42,
+          chapter: 242,
+          source: 'chapter',
+          value: { it: 'Casa Redwyne', en: 'House Redwyne' },
+        },
+      ],
+    },
     'falyse-stokeworth': {
       relationships: season5Relationships['falyse-stokeworth'],
       chronicle: season5Chronicles['falyse-stokeworth'],
@@ -1718,6 +1763,29 @@ export const season5: ThronesSaga = {
     // funeral, but its synopsis only narrates her (owner check: whether the
     // chapter names her in speech). Stage 2 omitted her as background. The
     // show has no Falyse; episode 43 only orders her.
+    // Books: Jaime II (site chapter 242), where Jaime urges Cersei to name
+    // him master of ships (A Wiki of Ice and Fire, Chapter 16). Owner check:
+    // Tyrion VIII of A Clash of Kings (site 110, Chapter 36) has Littlefinger
+    // speak of Lord Paxter at the small council, in the synopsis's paraphrase,
+    // with no quoted line; the record takes the later chapter that the
+    // already filed texts name him at. The character lists of 28, 163, 172,
+    // 203, 210, 233 and 238 never count. The show has no Paxter; episode 42 only
+    // orders him, as it does Aurane Waters, named in the same scene.
+    {
+      id: 'paxter-redwyne',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 42,
+      revealedAtChapter: 242,
+      name: { it: 'Paxter Redwyne', en: 'Paxter Redwyne' },
+      // Redwyne is also his fleet, his sons and the straits off his island.
+      shortNames: { drop: ['Redwyne'] },
+      summary: {
+        it: 'Un lord giurato ai Tyrell, la cui flotta serve la corona.',
+        en: 'A lord sworn to the Tyrells, whose fleet serves the crown.',
+      },
+      visual: { art: 'paxter-redwyne', tint: 'violet' },
+    },
     {
       id: 'falyse-stokeworth',
       kind: 'character',

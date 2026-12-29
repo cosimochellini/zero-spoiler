@@ -1470,6 +1470,18 @@ export const GAME_OF_THRONES_STAGE_5_SOURCES = {
       note: 'Books only: Cersei IX (site 265), cached synopsis: Pycelle prostrate, accused of letting Gyles Rosby die on Margaery’s orders, and commanded to announce that Lord Rosby’s dying wish was to leave all his lands and incomes to the Crown; Harys made Lord Treasurer at dinner. Cersei VIII (262) has Pycelle’s warning that Gyles may not live long. His deceased step is 46/265; episode 46 adapts the chapter.',
     },
   },
+  // Filed with the Iron Throne's ranks (#2506); his season-6 notes are in
+  // chronicle-sources-got-6.mjs.
+  'paxter-redwyne': {
+    '42:242': {
+      source: KL5_242,
+      note: 'Books only, his gate: Jaime II (site 242), cached synopsis: the Lannister army camped outside the city to board the Redwyne fleet and lay siege to Dragonstone, Jaime asking about the rumour that Cersei will name Aurane Waters master of ships and recommending Paxter Redwyne instead, Cersei refusing to put any Tyrell vassal on her small council. Episode 42 adapts the chapter.',
+    },
+    '44:258': {
+      source: KL5_258,
+      note: 'Books only: Cersei VII (site 258), cached synopsis: the ironborn have taken the Shields, Loras asking Cersei to pull Lord Redwyne’s fleet from the siege of Dragonstone so his brothers can win them back, Cersei refusing until Dragonstone falls, Loras, knowing Lord Paxter means to starve the castle out, asking to lead the assault, and Cersei granting it. Episode 44 orders it, as it does Cersei VII’s other stories.',
+    },
+  },
   'falyse-stokeworth': {
     '43:250': {
       source: KL5_250,

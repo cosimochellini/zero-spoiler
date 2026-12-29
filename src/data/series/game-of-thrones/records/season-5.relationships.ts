@@ -741,6 +741,40 @@ const kingsLanding = {
       it: 'La regina reggente che ha consegnato Falyse a Qyburn, ora anche lei prigioniera della Fede.',
     },
   },
+  // Paxter Redwyne, the books (#2506): Jaime II (242), his gate, and
+  // Cersei I of A Dance with Dragons (326), his seat.
+  paxCersei242: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen regent', it: 'Regina reggente' },
+    summary: {
+      en: 'The queen regent, who will have none of the Tyrells’ bannermen on her small council.',
+      it: 'La regina reggente, che non vuole nel suo concilio ristretto nessun alfiere dei Tyrell.',
+    },
+  },
+  paxJaime242: {
+    character: 'jaime-lannister',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The queen’s twin, who urges her to make him master of ships.',
+      it: 'Il gemello della regina, che le consiglia di nominarlo maestro delle navi.',
+    },
+  },
+  paxKevan326: {
+    character: 'kevan-lannister',
+    type: { en: 'Lord Regent', it: 'Lord reggente' },
+    summary: {
+      en: 'The Lord Regent, on whose small council he is now the king’s admiral.',
+      it: 'Il lord reggente, nel cui concilio ristretto lui è ora l’ammiraglio del re.',
+    },
+  },
+  paxMace326: {
+    character: 'mace-tyrell',
+    type: { en: 'Liege', it: 'Signore' },
+    summary: {
+      en: 'His liege lord, now Hand on the same council.',
+      it: 'Il suo signore, ora Primo Cavaliere nello stesso concilio.',
+    },
+  },
 } satisfies Record<string, Relationship>
 
 /**
@@ -4022,6 +4056,22 @@ export const season5Relationships = {
         kingsLanding.gylCersei265,
         kingsLanding.gylMace233,
       ],
+    },
+  ],
+  // Books only: Jaime II (242), his gate; Cersei I of A Dance with Dragons
+  // (326), Kevan's council (#2506).
+  'paxter-redwyne': [
+    {
+      episode: 42,
+      chapter: 242,
+      source: 'chapter',
+      value: [kingsLanding.paxCersei242, kingsLanding.paxJaime242],
+    },
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'chapter',
+      value: [kingsLanding.paxKevan326, kingsLanding.paxMace326],
     },
   ],
   // Books only: Cersei V (250), her gate; Cersei VII (258), Balman's death
