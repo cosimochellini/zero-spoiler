@@ -3697,7 +3697,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '16:115': {
       source: `${AWOIAF}A_Clash_of_Kings-Chapter_41`,
-      note: 'Book only (#2507); his record opens at Sansa II (site 92), so Sansa I (76), where he beats Sansa on Joffrey’s orders, gets no story. Tyrion IX (site 115), cached synopsis: Myrcella sails for Dorne, the starving crowd turns on Joffrey on the way back, Tyrion shouts for the party to ride for the gates, and Preston is among the dead. A Wiki of Ice and Fire’s Preston Greenfield page, citing the same chapter: the High Septon’s litter overturned, Preston turning back to cut his way to him, and the mob killing him. Episode 16, the riot’s, orders it.',
+      note: 'Book only (#2507); his record opens at Sansa II (site 92), so Sansa I (76), where he beats Sansa on Joffrey’s orders, gets no story. Tyrion IX (site 115), cached synopsis: Myrcella sails for Dorne, the starving crowd turns on Joffrey on the way back, Tyrion shouts for the party to ride for the gates, and Preston is among the dead. The story keeps to that synopsis (review round 2 on #2515): the High Septon’s overturned litter rests on a page not in the cache, so it is left out. Episode 16, the riot’s, orders it.',
     },
   },
   'dontos-hollard': {

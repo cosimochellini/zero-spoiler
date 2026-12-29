@@ -3001,8 +3001,8 @@ export const season2Chronicles = {
       [16, 115],
       { it: 'La sommossa', en: 'The riot' },
       {
-        it: 'Ser Preston Greenfield accompagna il corteo reale al porto, dove la principessa [[myrcella-baratheon|Myrcella]] salpa per Dorne. Al ritorno verso la Fortezza Rossa la folla affamata si rivolta contro re [[joffrey-baratheon|Joffrey]] e travolge il corteo, e [[tyrion-lannister|Tyrion]] grida a tutti di galoppare fino alle porte del castello. Quando la lettiga dell’Alto Septon viene rovesciata, Preston torna indietro e cerca di aprirsi un varco fino a lui, ma la folla lo uccide.',
-        en: 'Ser Preston Greenfield rides with the royal party to the harbour, where Princess [[myrcella-baratheon|Myrcella]] sails for Dorne. On the way back to the Red Keep the starving crowd turns on King [[joffrey-baratheon|Joffrey]] and tramples the procession, and [[tyrion-lannister|Tyrion]] shouts for everyone to ride hard for the castle gates. When the High Septon’s litter is overturned, Preston turns back and tries to cut his way through to him, but the mob kills him.',
+        it: 'Ser Preston Greenfield accompagna il corteo reale al porto, dove la principessa [[myrcella-baratheon|Myrcella]] salpa per Dorne. Al ritorno verso la Fortezza Rossa la folla affamata si rivolta contro re [[joffrey-baratheon|Joffrey]] e travolge il corteo, e [[tyrion-lannister|Tyrion]] grida a tutti di galoppare fino alle porte del castello. Preston è tra quelli che la folla uccide.',
+        en: 'Ser Preston Greenfield rides with the royal party to the harbour, where Princess [[myrcella-baratheon|Myrcella]] sails for Dorne. On the way back to the Red Keep the starving crowd turns on King [[joffrey-baratheon|Joffrey]] and tramples the procession, and [[tyrion-lannister|Tyrion]] shouts for everyone to ride hard for the castle gates. Preston is among those the mob kills.',
       },
     ),
   ],

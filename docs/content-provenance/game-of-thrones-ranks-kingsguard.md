@@ -27,9 +27,9 @@ book 5.
   bodies (Gotoh's in the Zoldyck family, Uvogin's in the Phantom Troupe).
 - **The two media** part after the Blackwater. A change only one medium tells
   carries its `source`; its other number only orders it. A show-only change past
-  the books takes chapter 344. A books-only change's episode is the earliest the
-  seat allows (the seat's own `told`), since no holding both media tell follows
-  it in that seat.
+  the books takes chapter 344. A books-only change's episode is one the seat's
+  order allows, and earlier than the next holding both media tell. It only
+  orders the change.
 - **Scope.** Nothing past episode 60 or chapter 344 is filed, except a death
   through its status step, which ends a holding (epic #2504). Of the holders
   still seated past 60, only Gregor Clegane dies, at 72 in the show; Jaime's and
