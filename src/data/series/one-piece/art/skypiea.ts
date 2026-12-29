@@ -881,30 +881,22 @@ export const skypieaArt = {
     shadow(88, 190, 56),
   ],
 
-  // His logbook open on the desk, lines of writing in it and the quill still
-  // on the page: he is writing in it during the storm when he first hears
-  // the bell (187). The pages' fall into the gutter is hatched.
   'montblanc-noland': [
-    { d: 'M76 152 C60 142 36 142 14 150 L24 98 C44 92 62 94 76 104' },
-    { d: 'M76 152 C92 142 114 142 136 150 L128 98 C110 92 90 94 76 104' },
-    { d: 'M76 104 V152' },
-    { d: 'M14 150 l-2 6 C36 150 58 150 76 158 C94 150 116 150 138 156 l-2 -6' },
     {
-      d: 'M30 108 q4 -2 8 0 t8 0 t8 0 t8 0 M28 118 q4 -2 8 0 t8 0 t8 0 t8 0 M26 128 q4 -2 8 0 t8 0 t8 0 t8 0 M24 138 q4 -2 8 0 t8 0 t8 0',
-      role: 'soft',
+      d: 'M30 104Q18 49 63 52H100Q142 52 130 105L118 137L82 158L41 136Z M32 76L47 65H117L131 79',
     },
     {
-      d: 'M86 108 q4 -2 8 0 t8 0 t8 0 t8 0 M88 118 q4 -2 8 0 t8 0',
-      role: 'soft',
+      d: 'M42 84L68 93L53 95M93 93L120 84L105 95M69 106a12 9 0 1 0 24 0a12 9 0 1 0 -24 0M53 117Q80 131 110 115Q82 157 53 117Z',
     },
-    { d: 'M70 106 l4 6 M70 120 l4 6 M70 134 l4 6', role: 'ambient' },
-    { d: 'M106 120 L138 40' },
     {
-      d: 'M138 40 C148 56 142 80 124 92 M138 40 C128 50 118 70 116 96',
+      d: 'M54 50C38 26 78 22 80 3C84 20 123 31 105 51Z M52 40Q79 33 108 41M79 18L71 32',
       role: 'accent',
     },
-    { d: 'M134 58 l-8 6 M130 70 l-8 6', role: 'soft' },
-    shadow(76, 170, 62),
+    {
+      d: 'M40 133L10 109L23 161L70 176M119 135L150 109L138 161L89 176M48 143L102 171',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // The ball-shaped anchor on its chain that he throws at a fleeing ship, and

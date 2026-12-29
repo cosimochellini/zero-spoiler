@@ -155,9 +155,6 @@ const JINBE_HELM: Stroke[] = [
   { d: `${circle(68, 56, 7)} ${dot(68, 56)}` },
 ]
 
-/** Senriku's slant, the muzzle up to the right. */
-const SENRIKU = 'rotate(-30 80 112)'
-
 /** Devon's pearls, drawn a little larger and higher in the box. */
 const PEARLS = 'translate(80 104) scale(1.15) translate(-80 -136)'
 
@@ -239,16 +236,6 @@ const BEPO_SUIT: Stroke[] = [
     role: 'ambient',
   },
   ...BEPO_BOOT,
-]
-
-/**
- * Bepo's suit with the Heart Pirates' Jolly Roger on its chest in his
- * colour: his first drawing, and the drawing again each time a stage ends.
- */
-const BEPO: Stroke[] = [
-  ...BEPO_SUIT,
-  { d: HEART_ROGER, role: 'accent', transform: 'translate(78 66)' },
-  shadow(80, 182, 64),
 ]
 
 /** Pappag the starfish in three-quarters, his tam tilted on the top arm. */
@@ -868,29 +855,22 @@ export const summitWarArt = {
     shadow(80, 186, 72),
   ],
 
-  // Her bar counter in three-quarters, the top overhanging, the panelled
-  // front and the side going away hatched, and a cigarette resting on top in
-  // her colour, the smoke going up. She is behind that counter with a
-  // cigarette in episode 392.
   'shakky': [
-    { d: 'M2 108 L24 94 H158 L136 108 Z' },
-    { d: 'M2 108 V114 H136 V108 M136 114 L158 100 V94' },
-    { d: 'M8 114 V164 H130 V114 M130 164 L152 150 V104' },
-    { d: 'M38 114 V164 M70 114 V164 M100 114 V164', role: 'soft' },
     {
-      d: 'M132 124 l18 -11 M132 138 l18 -11 M132 152 l18 -11',
-      role: 'ambient',
+      d: 'M21 124Q5 55 42 39L32 10L64 32L95 30L123 8L115 40Q147 55 134 125L116 98L104 131H58L39 101Z',
     },
-    { d: 'M58 102 L94 97 C97 97 98 100 95 101 L59 107 Z', role: 'accent' },
     {
-      d: 'M58 102 L59 107 M52 103 L58 102 M53 108 L59 107 M52 103 L53 108',
+      d: 'M37 89L48 60L59 70L86 44L79 66L115 53L121 91M48 80L70 84Q58 94 48 80M92 83L112 77Q102 91 92 83M80 91L75 102M66 112L96 110',
+    },
+    {
+      d: 'M92 111L144 124L142 130L93 115ZM144 124Q157 115 148 105T152 83',
+      role: 'accent',
+    },
+    {
+      d: 'M61 133V148L20 165M101 132V148L131 165M54 153L80 177L108 153',
       role: 'soft',
     },
-    {
-      d: 'M52 100 C44 90 56 82 48 72 C40 62 52 52 44 42 C38 34 46 26 42 18',
-      role: 'ambient',
-    },
-    shadow(80, 176, 74),
+    shadow(80, 188, 46),
   ],
 
   // The scar across the right lens, the long mane and stepped beard at
@@ -919,12 +899,23 @@ export const summitWarArt = {
 
   'killer': [...KILLER_HEAD, shadow(80, 188, 47)],
 
-  // His orange boiler suit laid out flat, the Heart Pirates' Jolly Roger on
-  // its chest in his colour, one of his small brown boots set down beside
-  // it. He wears it behind Law at Sabaody in episode 392 (ch. 498). In Wano
-  // the suit gives way to a yukata from 899 and comes back at 978; Sulong
-  // grows his fur from 1009 to 1021; both in `summitWarRedrawn`.
-  'bepo': BEPO,
+  'bepo': [
+    {
+      d: 'M30 73C-3 53 24 21 46 45Q79 22 114 45C139 18 163 58 130 74Q161 146 80 148Q0 145 30 73Z',
+    },
+    {
+      d: 'M53 115Q52 84 80 86Q109 85 108 115Q106 135 80 133Q50 135 53 115Z M69 96Q80 91 91 96L80 106Z M80 106V113Q66 122 63 113M80 113Q92 123 99 113',
+    },
+    {
+      d: 'M24 128L9 154L66 176L55 146M136 128L151 154L94 176L105 146M72 150V172H88V150',
+      role: 'accent',
+    },
+    {
+      d: 'M48 78h5M107 78h5M26 57Q27 48 36 53M124 53Q134 47 135 58',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
+  ],
 
   // Headphones and lightning hairline (ep. 392).
   'scratchmen-apoo': [...SCRATCHMEN_APOO_HEAD, shadow(80, 188, 47)],
@@ -1286,65 +1277,40 @@ export const summitWarArt = {
     shadow(80, 188, 47),
   ],
 
-  // His championship belt lying in a loop: the strap with its gold ribs, the
-  // far side seen inside, and the great round plate at the front, its rim in
-  // his colour, its face left blank, the edge turning away hatched. He wears
-  // it in Mock Town in episode 146.
   'jesus-burgess': [
-    { d: 'M14 108 C14 84 146 84 146 108' },
-    { d: 'M28 108 C30 94 130 94 132 108', role: 'soft' },
     {
-      d: 'M14 108 C14 118 28 124 46 128 M114 128 C132 124 146 118 146 108 M14 126 C14 136 28 142 46 146 M114 146 C132 142 146 136 146 126 M14 108 V126 M146 108 V126',
+      d: 'M25 155Q3 153 15 126Q0 106 18 87Q6 63 29 57Q42 18 80 19Q123 18 132 58Q155 68 141 89Q162 104 144 123Q159 154 133 154M29 60L39 123L65 148H98L123 125L132 60',
     },
     {
-      d: 'M22 115 v17 M30 119 v17 M38 122 v18 M122 122 v18 M130 119 v17 M138 115 v17',
+      d: 'M52 105Q81 116 111 103Q83 153 52 105Z M60 116H102M72 91L83 96L92 91',
+    },
+    {
+      d: 'M34 48L78 74L126 47L119 86L92 89L80 79L68 90L42 85Z M45 66L67 79H49ZM94 79L116 65L111 79Z',
+      role: 'accent',
+    },
+    {
+      d: 'M58 31L80 59L103 30M80 31V47M10 174L46 145L70 174M151 174L115 145L91 174',
       role: 'soft',
     },
-    { d: ellipse(80, 130, 34, 28), role: 'accent' },
-    { d: ellipse(80, 130, 25, 20), role: 'soft' },
-    { d: 'M46 133 C46 152 62 162 80 162 C98 162 114 152 114 133' },
-    { d: 'M98 156 l9 -9 M106 150 l6 -7', role: 'ambient' },
-    { d: 'M66 119 C72 114 88 114 94 119', role: 'soft' },
-    shadow(80, 172, 66),
+    shadow(80, 188, 46),
   ],
 
-  // Senriku, laid at a slant: the stock with its wood hatched, the lock and
-  // its wheel, the forestock under half the long barrel, the two sights, and
-  // the flared muzzle in his colour; three gulls far off. He shoots gulls
-  // nobody else can see in episode 146.
   'van-augur': [
     {
-      d: 'M8 100 L46 106 V116 L8 124 C4 116 4 108 8 100 Z',
-      transform: SENRIKU,
+      d: 'M7 79L36 42L50 12L113 17L127 49L154 81Q80 61 7 79Z M41 77L32 151L54 139L78 160L106 139L130 149L117 77',
     },
     {
-      d: 'M14 104 l4 14 M22 105 l4 13 M30 106 l3 11',
-      role: 'ambient',
-      transform: SENRIKU,
-    },
-    { d: 'M46 104 H72 V118 H46', transform: SENRIKU },
-    {
-      d: 'M54 111 a4 4 0 1 0 8 0 a4 4 0 1 0 -8 0 M58 107 v-3 M52 116 C52 124 62 124 62 118',
-      role: 'soft',
-      transform: SENRIKU,
-    },
-    { d: 'M72 110 H104 V116 H72', transform: SENRIKU },
-    { d: 'M72 104 H134 M104 110 H134', transform: SENRIKU },
-    {
-      d: `M84 104 v-4 ${ellipse(84, 96.5, 1.5, 3.5)} M124 104 v-4 ${ellipse(124, 96.5, 1.5, 3.5)}`,
-      role: 'soft',
-      transform: SENRIKU,
+      d: 'M46 111L54 139M111 101L106 139M81 91L71 120H84M65 134H94M89 82H115V99H89ZM94 91H108',
     },
     {
-      d: `M134 104 C140 104 146 100 150 96 M134 110 C140 110 146 114 150 118 ${ellipse(150, 107, 3, 11)}`,
+      d: 'M35 92a18 18 0 1 0 36 0a18 18 0 1 0 -36 0M53 70V114M30 92H77M71 88H89',
       role: 'accent',
-      transform: SENRIKU,
     },
     {
-      d: 'M14 30 q4 -5 8 0 q4 -5 8 0 M38 18 q3 -4 6 0 q3 -4 6 0 M34 42 q3 -4 6 0 q3 -4 6 0',
+      d: 'M25 63Q81 43 139 64M51 145L16 172L65 164M106 145L143 171L94 164',
       role: 'soft',
     },
-    shadow(70, 158, 54),
+    shadow(80, 188, 46),
   ],
   // His basket of apples in three-quarters, the handle over it, the wicker's
   // shaded side hatched, and one apple set apart in his colour with smoke
@@ -2826,7 +2792,7 @@ export const summitWarRedrawn: Redrawings = {
     // back into the story to pull Kin'emon's group out of Orochi's trap at
     // 978 (ch. 975). Inferred, not viewed: which outfit the crew wear there
     // needs a frame check.
-    { episode: 978, chapter: 975, value: BEPO },
+    { episode: 978, chapter: 975, value: summitWarArt.bepo },
     // Sulong under the full moon on Onigashima: the same suit and boot, his
     // fur grown long and wild out of the collar and the cuffs, the full moon
     // above in his colour and the Jolly Roger plain. He transforms at 1009
@@ -2847,7 +2813,7 @@ export const summitWarRedrawn: Redrawings = {
     // The suit as it was, Sulong over: clouds cover the moon over Onigashima
     // and the minks lose the form at 1021 (ch. 1006 p. 6). Inferred from
     // Carrot and Wanda, not viewed for Bepo.
-    { episode: 1021, chapter: 1006, value: BEPO },
+    { episode: 1021, chapter: 1006, value: summitWarArt.bepo },
   ],
 
   // Sound waves at Sabaody, then the Beasts Pirates flag.

@@ -11,7 +11,6 @@
 
 /** Several strokes make up one mark, and the mark is one thing. */
 const CROC = 'the golden crocodile is one mark: body and legs are two strokes'
-const GUARD = 'the knuckle-bow guard is one mark: hilt and bow are two strokes'
 
 /** Drawn before the rule was a test; each is a fix to make, not a precedent. */
 const OLD = 'drawn before the rule was a test (#1300)'
@@ -28,7 +27,6 @@ export const ACCENT_EXCEPTIONS: Record<
   'one-piece/chouchou@first': [2, OLD],
   'one-piece/syrup-village@first': [2, OLD],
   'one-piece/jango@first': [2, OLD],
-  'one-piece/kuina@first': [2, OLD],
   'one-piece/johnny@first': [2, OLD],
   'one-piece/baratie@first': [4, OLD],
   'one-piece/don-krieg@first': [2, OLD],
@@ -160,7 +158,6 @@ export const ACCENT_EXCEPTIONS: Record<
   'one-piece/shaka@first': [2, OLD],
   'one-piece/jiron@first': [2, OLD],
   'one-piece/colon@first': [2, OLD],
-  'one-piece/figarland-shamrock@first': [2, GUARD],
   'one-piece/scopper-gaban@first': [2, OLD],
   'one-piece/jango@128': [2, OLD],
   'one-piece/going-merry@312': [2, OLD],

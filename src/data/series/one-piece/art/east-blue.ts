@@ -1095,30 +1095,22 @@ export const eastBlueArt = {
     { d: 'M140 90 C136 80 150 76 152 86 C160 84 160 98 143 96' },
     shadow(84, 166, 52),
   ],
-  // A flintlock pistol side on, the smoke of its shot in his colour at the
-  // muzzle, the hammer cocked, the barrel's underside hatched, the ball on the
-  // ground. Luffy remembers the marksman who never missed in episode 9. The
-  // musket takes its place from 151, in `eastBlueRedrawn`.
   'yasopp': [
-    { d: 'M54 92 L120 85 M55 100 L121 93' },
-    { d: 'M120 85 A4.2 1.8 84 1 1 121 93 A4.2 1.8 84 1 1 120 85' },
-    { d: 'M55 100 L56 104 L104 99 L103 95', role: 'soft' },
     {
-      d: 'M54 92 C44 94 38 96 36 104 C32 120 22 130 18 142 Q22 152 34 148 C40 134 52 122 58 108 L56 104',
-    },
-    { d: 'M18 142 Q26 140 34 148 M40 108 C36 120 30 130 24 140', role: 'soft' },
-    { d: 'M59 91.6 C53 82 60 74 67 80 M70 91 l2 -9 l5 1', role: 'soft' },
-    { d: 'M60 105 C60 117 76 117 78 103 M68 105 q2 6 -1 9' },
-    {
-      d: 'M68 100.6 l-1.4 4 M80 99.4 l-1.4 4 M92 98 l-1.4 4 M104 96.6 l-1.4 4 M116 95.4 l-1.4 4',
-      role: 'ambient',
+      d: 'M28 148Q5 139 19 111Q4 89 21 70Q9 38 41 36Q43 8 73 22Q102 3 114 30Q145 29 138 61Q157 86 138 108Q159 142 122 149M39 78L48 122L77 148L111 129L123 76',
     },
     {
-      d: 'M128 86 C124 76 134 70 140 76 C142 66 154 68 152 78 C156 84 150 92 142 88 C138 94 128 92 128 86 Z',
+      d: 'M45 83L68 88L55 91M92 88L117 82L106 91M76 90L68 107Q80 114 90 104M55 111Q80 126 107 109Q87 154 55 111Z',
+    },
+    {
+      d: 'M28 55Q79 33 132 54L129 73Q80 61 31 76Z M39 56L45 61L51 53M45 61V68M54 65L60 51L66 64M57 60H63M80 50H70V56H80V62H70M85 50H95V62H85ZM101 64V51H111V58H101M116 66V54H125V61H116',
       role: 'accent',
     },
-    { d: circle(98, 156, 3.6) },
-    shadow(68, 164, 52),
+    {
+      d: 'M32 87Q19 103 34 110T30 135M130 94Q118 108 134 122M46 135L12 170M110 135L148 167',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
   // His sabre, its knuckle-bow guard in his colour, and the bottle he smashed
   // lying on its side: its neck broken off, its underside hatched, the drink
@@ -1586,43 +1578,22 @@ export const eastBlueArt = {
     },
     shadow(84, 178, 58),
   ],
-  // Her bamboo practice sword laid along the dojo's wooden step, its tip
-  // capped, tied and strung, and her white-sheathed katana leaning against
-  // the step: Wado Ichimonji, its oval guard and wrapped hilt above the edge,
-  // the step's front hatched. Both are hers in Zoro's memory of episode 19.
   'kuina': [
-    { d: 'M4 112 H129 M140 112 H156 M4 140 H122 M133 140 H156' },
-    { d: 'M4 140 V160 M156 140 V160 M4 160 H117 M128 160 H156' },
     {
-      d: 'M12 144 l8 12 M30 144 l8 12 M48 144 l8 12 M66 144 l8 12 M84 144 l8 12 M102 144 l8 12 M138 144 l8 12',
-      role: 'ambient',
+      d: 'M24 111Q3 19 79 16Q152 12 134 111L119 97L122 125L105 121M43 96Q49 134 81 144Q114 133 120 94',
     },
     {
-      d: 'M13.8 122.6 L94.2 117 M14.2 129.4 L94.7 123.7 M97.5 116.4 L124.3 114.5 Q128.8 118 124.9 122 L98.1 123.9 Z',
+      d: 'M48 82L70 87M91 87L114 81M52 94Q61 85 68 95Q59 108 52 94M93 94Q100 85 109 93Q101 108 93 94M80 105L77 111M70 123Q83 127 92 121',
     },
     {
-      d: 'M13.8 122.6 Q10.6 126.2 14.2 129.4 M28.8 121.6 L29.3 128.3 M35.6 121.1 L36 127.8 M17.4 125.8 L92.8 120.5',
-      role: 'soft',
-    },
-    {
-      d: 'M98.2 120.1 C98.5 123.8 97.7 126.9 96.6 127 C95.4 127 94.3 124.1 94 120.4 C93.8 116.7 94.5 113.6 95.7 113.6 C96.8 113.5 98 116.4 98.2 120.1 Z',
-    },
-    { d: 'M17.1 122 Q55.4 115.5 92.5 116.7', role: 'soft' },
-    {
-      d: 'M111.6 184.9 Q123.7 130.2 138.7 76.2 L147.5 78.4 Q135.4 133.1 120.4 187.1 Q115 189.9 111.6 184.9',
+      d: 'M28 89L49 48L45 74L70 43L68 70L89 44L107 69L104 48L131 90M36 102L34 126L53 115',
       role: 'accent',
     },
-    { d: 'M113.3 177.1 L122.6 179.4 M137.3 82.1 L146 84.2', role: 'soft' },
     {
-      d: 'M144.4 72 C149.5 73.3 153.4 75.4 153 76.7 C152.7 78.1 148.3 78.1 143.2 76.8 C138.1 75.6 134.3 73.5 134.6 72.1 C134.9 70.8 139.3 70.7 144.4 72 Z',
-      role: 'accent',
-    },
-    { d: 'M140.9 70.6 L150.5 31.8 Q155.2 28.8 157.9 33.6 L148.2 72.4' },
-    {
-      d: 'M142.3 65.8 L150.2 63.6 L144.2 58 L152.2 55.9 L146.1 50.3 L154.1 48.1 L148.1 42.5 L156 40.4 L150 34.7',
+      d: 'M60 92V98M101 92V98M63 138L58 151L18 168M98 137L103 151L142 168M44 158L77 178L103 151M67 154L80 165',
       role: 'soft',
     },
-    shadow(118, 188, 14),
+    shadow(80, 188, 46),
   ],
   // One of the two Nakiri swords, laid on the diagonal: the broad blade
   // widening to its squared tip, the spine side hatched, the bevel along the
@@ -2029,23 +2000,22 @@ export const eastBlueArt = {
     { d: circle(82, 36, 2.5), role: 'accent' },
     shadow(80, 158, 56),
   ],
-  // A mandarin from her grove in 3/4, its leaf and stem, the far side
-  // hatched, the fruit itself as the accent. Episode 34 gives only her name,
-  // and 32 the mandarin house the girls grew up in. Her cigarette joins it
-  // from 35, in `eastBlueRedrawn`.
   'bell-mere': [
-    { d: BELL_MERE_MANDARIN, role: 'accent' },
-    { d: 'M72 80 V70 M66 82 q6 3 12 0', role: 'soft' },
     {
-      d: 'M72 70 C82 56 100 54 112 60 C100 72 86 74 72 70 Z M76 69 C88 66 98 63 106 61',
+      d: 'M37 73Q36 28 76 28Q121 25 122 82L109 120L78 141L46 118Z M37 91Q19 87 28 68L37 74M121 75Q141 62 126 91',
+    },
+    {
+      d: 'M43 75L68 82L50 84M92 82L115 74L103 84M76 86L70 102L80 104M63 115Q81 122 100 110',
+    },
+    {
+      d: 'M55 66Q49 25 68 10L78 24L90 9L106 55L83 41Z M98 25Q149 7 142 83T152 167Q122 154 129 98T108 45',
+      role: 'accent',
+    },
+    {
+      d: 'M43 62L51 55M42 51L50 44M111 59L117 64M57 130L53 149L13 164M99 129L104 149L129 163M41 154L51 177L69 165M113 154L105 177L88 165',
       role: 'soft',
     },
-    { d: 'M36 104 Q40 94 50 90', role: 'soft' },
-    {
-      d: 'M104 112 l10 -6 M102 126 l14 -8 M96 140 l14 -8 M88 150 l10 -6',
-      role: 'ambient',
-    },
-    shadow(72, 166, 50),
+    shadow(80, 188, 46),
   ],
   // His Marine cap with the mouse ears it was cut into, in 3/4 with its back
   // hatched, sitting on two banded bundles of notes, the kind Arlong pays him
@@ -2171,33 +2141,22 @@ export const eastBlueArt = {
   ],
 
   'tashigi': [...TASHIGI_HEAD, shadow(80, 188, 47)],
-  // His storm-tossed hood framing the diamond pattern of his tattoo (53).
   'monkey-d-dragon': [
     {
-      d: 'M17 121 Q31 104 33 72 C37 22 65 34 85 12 C115 22 125 61 119 95 L150 124 Q119 124 90 145 L77 171 Q53 143 17 121 Z',
-    },
-    { d: 'M37 111 Q48 50 91 39 Q115 63 108 109 L78 146 Z' },
-    {
-      d: 'M41 77 Q51 42 79 35 M92 21 Q109 33 110 51 M25 121 Q55 123 78 146 Q107 116 135 118',
-      role: 'soft',
+      d: 'M9 159L22 77Q35 8 84 11Q133 17 141 87L154 158L81 178Z M24 114Q76 5 137 105L86 158Z',
     },
     {
-      d: 'M96 56 L72 76 L96 96 L72 116 M72 56 L96 76 L72 96 L96 116 M84 62 l5 4 -5 4 -5 -4 Z M84 82 l5 4 -5 4 -5 -4 Z M84 102 l5 4 -5 4 -5 -4 Z',
+      d: 'M40 89L56 126L83 146L112 126L123 86 M43 80L72 92L51 91 M91 91L115 79 M80 89L72 110L84 111M67 124L96 119',
+    },
+    {
+      d: 'M128 75L102 112L91 101L117 65Z M109 77L120 87M99 90L109 102',
       role: 'accent',
     },
     {
-      d: 'M45 102 l9 -9 M49 89 l10 -10 M52 76 l11 -11 M110 107 l7 -7 M117 110 l5 -5',
-      role: 'ambient',
-    },
-    {
-      d: 'M7 147 C39 134 88 189 142 150 C161 136 141 125 134 139 Q131 146 140 144 M37 163 Q74 187 113 174',
+      d: 'M27 68L54 44L51 59L72 46L83 61L102 46L123 65M18 146L72 166M144 140L106 162',
       role: 'soft',
     },
-    {
-      d: 'M18 48 l-7 18 M36 20 l-6 15 M145 49 l-8 20 M134 85 l-6 15 M18 86 l-8 19',
-      role: 'ambient',
-    },
-    shadow(80, 190, 46),
+    shadow(80, 188, 46),
   ],
 
   // Its back arching out of the sea, the striped fin running along the ridge
@@ -2267,8 +2226,13 @@ const LEFT_KNUCKLE: Stroke[] = FULLBODY_KNUCKLE.slice(0, 4).map((stroke) =>
 )
 
 /** Yasopp's smoke, his ball on the ground and their shadow, from the pistol. */
-const YASOPP_SMOKE: Stroke[] = eastBlueArt.yasopp.slice(8, 9)
-const YASOPP_BALL: Stroke[] = eastBlueArt.yasopp.slice(9)
+const YASOPP_SMOKE: Stroke[] = [
+  {
+    d: 'M128 86 C124 76 134 70 140 76 C142 66 154 68 152 78 C156 84 150 92 142 88 C138 94 128 92 128 86 Z',
+    role: 'accent',
+  },
+]
+const YASOPP_BALL: Stroke[] = [{ d: circle(98, 156, 3.6) }, shadow(68, 164, 52)]
 
 /**
  * Lucy's gold Viking helmet and red cape: Luffy wears them over the hat at
@@ -3137,7 +3101,18 @@ export const eastBlueRedrawn: Redrawings = {
       chapter: 78,
       value: [
         { d: BELL_MERE_MANDARIN },
-        ...eastBlueArt['bell-mere'].slice(1, -1),
+
+        { d: 'M72 80 V70 M66 82 q6 3 12 0', role: 'soft' },
+        {
+          d: 'M72 70 C82 56 100 54 112 60 C100 72 86 74 72 70 Z M76 69 C88 66 98 63 106 61',
+          role: 'soft',
+        },
+        { d: 'M36 104 Q40 94 50 90', role: 'soft' },
+        {
+          d: 'M104 112 l10 -6 M102 126 l14 -8 M96 140 l14 -8 M88 150 l10 -6',
+          role: 'ambient',
+        },
+
         { d: 'M48 178 L126 160 L128 168 L50 186 Z' },
         { d: 'M112 163 L114 171', role: 'soft' },
         { d: 'M126 160 L128 168 M130 158 l2 -1', role: 'accent' },
