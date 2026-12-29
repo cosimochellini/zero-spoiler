@@ -23142,6 +23142,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735437",
       "contentSha256": "270a1dfb2fff95922e7e440dc9a89997a2ebf1592f5b47be694a64e107024d20"
     },
+    "got-en-House_Tyrell-743871.json": {
+      "locale": "en",
+      "title": "House Tyrell",
+      "revision": 743871,
+      "revisionDate": "2026-07-17T11:08:02Z",
+      "url": "https://gameofthrones.fandom.com/wiki/House_Tyrell",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=743871",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=743871",
+      "contentSha256": "6a204c6b1733b1dea46030e9fcb72a0427d6c1e26c54d8eb56c4922241d9db82"
+    },
     "got-en-House_of_Black_and_White-740205.json": {
       "locale": "en",
       "title": "House of Black and White",
@@ -40311,6 +40321,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27434",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27434",
       "contentSha256": "6e4de37b95327093167837576982bbcc8ea85694a5fc43bfd25d79f8a1430c8f"
+    },
+    "iaf-en-House_Lannister-25682.json": {
+      "locale": "en",
+      "title": "House Lannister",
+      "revision": 25682,
+      "revisionDate": "2022-09-03T14:51:51Z",
+      "url": "https://iceandfire.fandom.com/wiki/House_Lannister",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=25682",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=25682",
+      "contentSha256": "9a6f6533fdb59ed88668609383e13677cc3efd50cda4be58fe5c0c8ba84a54d3"
     },
     "iaf-en-House_Merryweather-25052.json": {
       "locale": "en",

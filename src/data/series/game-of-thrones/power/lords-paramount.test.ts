@@ -30,7 +30,8 @@ const episode = (at: number): Bookmark => ({ mode: 'episode', episode: at })
  * Riverrun, the Eyrie, Highgarden, Sunspear, Pyke and Storm's End, each
  * listed once told. Storm's End opens with its castle's record at 105 and
  * yields to Stannis at 118, Riverrun waits for Emmon from Edmure's capture
- * at 197 to 259, and Roose holds Winterfell from 197 to the end.
+ * at 197 to the castle's surrender at 270, Cersei is Lady of Casterly Rock
+ * from 233, and Roose holds Winterfell from 197 to the end.
  */
 const NED = ['eddard-stark']
 const ROBIN = [...NED, 'robin-arryn']
@@ -47,7 +48,8 @@ const NO_BALON = EDMURE.with(5, V)
 const NO_ROBB = NO_BALON.with(0, V)
 const ROOSE = NO_ROBB.with(0, 'roose-bolton').with(2, V)
 const NO_TYWIN = ROOSE.with(1, V)
-const DORAN = NO_TYWIN.toSpliced(5, 0, 'doran-martell')
+const CERSEI = NO_TYWIN.with(1, 'cersei-lannister')
+const DORAN = CERSEI.toSpliced(5, 0, 'doran-martell')
 const EURON = DORAN.with(6, 'euron-greyjoy')
 const EMMON = EURON.with(2, 'emmon-frey')
 
@@ -67,15 +69,16 @@ const CHAPTERS: Steps = [
   [195, NO_ROBB],
   [197, ROOSE],
   [221, NO_TYWIN],
-  [228, DORAN],
+  [228, DORAN.with(1, V)],
+  [233, DORAN],
   [245, EURON],
-  [259, EMMON],
+  [270, EMMON],
 ]
 
 /**
- * The show's: Storm's End opens vacant with its castle's record (18),
- * Riverrun opens vacant at Hoster's funeral (23), Walder holds Riverrun from
- * 30 save between 55 and 58, and the season's end hands Winterfell to Jon
+ * The show's: Storm's End opens with its castle's record (18), held by
+ * Stannis until his death (50), Edmure is lord at Hoster's funeral (23),
+ * Walder holds Riverrun from 30 save between 55 and 58, and the season's end hands Winterfell to Jon
  * and Highgarden to Olenna.
  */
 const EP_ROBIN = [...NED, 'robin-arryn']
@@ -83,15 +86,15 @@ const EP_TYWIN = EP_ROBIN.toSpliced(1, 0, 'tywin-lannister')
 const EP_NO_NED = EP_TYWIN.with(0, V)
 const EP_ROBB = EP_TYWIN.with(0, 'robb-stark')
 const EP_BALON = [...EP_ROBB, 'balon-greyjoy']
-const EP_STORMS_END = [...EP_BALON, V]
-const EP_FUNERAL = EP_STORMS_END.toSpliced(2, 0, V)
-const EP_EDMURE = EP_FUNERAL.with(2, 'edmure-tully')
-const EP_NO_ROBB = EP_EDMURE.with(0, V)
+const EP_STORMS_END = [...EP_BALON, 'stannis-baratheon']
+const EP_FUNERAL = EP_STORMS_END.toSpliced(2, 0, 'edmure-tully')
+const EP_NO_ROBB = EP_FUNERAL.with(0, V)
 const EP_ROOSE = EP_NO_ROBB.with(0, 'roose-bolton').with(2, 'walder-frey')
 const EP_MACE = EP_ROOSE.toSpliced(4, 0, 'mace-tyrell')
 const EP_NO_TYWIN = EP_MACE.with(1, V)
 const EP_DORAN = EP_NO_TYWIN.toSpliced(5, 0, 'doran-martell')
-const EP_NO_DORAN = EP_DORAN.with(5, V)
+const EP_NO_STANNIS = EP_DORAN.with(7, V)
+const EP_NO_DORAN = EP_NO_STANNIS.with(5, V)
 const EP_RAMSAY = EP_NO_DORAN.with(0, 'ramsay-snow').with(6, V)
 const EP_EURON = EP_RAMSAY.with(2, V).with(6, 'euron-greyjoy')
 const EP_RETAKEN = EP_EURON.with(2, 'walder-frey')
@@ -108,12 +111,12 @@ const EPISODES: Steps = [
   [12, EP_BALON],
   [18, EP_STORMS_END],
   [23, EP_FUNERAL],
-  [26, EP_EDMURE],
   [29, EP_NO_ROBB],
   [30, EP_ROOSE],
   [32, EP_MACE],
   [40, EP_NO_TYWIN],
   [44, EP_DORAN],
+  [50, EP_NO_STANNIS],
   [51, EP_NO_DORAN],
   [52, EP_RAMSAY],
   [55, EP_EURON],
@@ -203,18 +206,32 @@ describe('the Lords Paramount', () => {
     expect(seatLinksAt('walder-frey', episode(55))).toBeUndefined()
     expect(seatLinksAt('walder-frey', episode(58))).toStrictEqual(seat)
     expect(seatLinksAt('walder-frey', chapter(344))).toBeUndefined()
-    expect(seatLinksAt('emmon-frey', chapter(259))).toStrictEqual(seat)
+    expect(seatLinksAt('emmon-frey', chapter(269))).toBeUndefined()
+    expect(seatLinksAt('emmon-frey', chapter(270))).toStrictEqual(seat)
     expect(seatLinksAt('emmon-frey', chapter(344))).toStrictEqual(seat)
     expect(seatLinksAt('emmon-frey', episode(60))).toBeUndefined()
   })
 
-  it('links Stannis’s page to Storm’s End in the books alone', () => {
+  it('links Stannis’s page to Storm’s End in both media', () => {
     const seat = [{ id: 'lords-paramount', title: 'Storm’s End' }]
 
     expect(seatLinksAt('stannis-baratheon', chapter(117))).toBeUndefined()
     expect(seatLinksAt('stannis-baratheon', chapter(118))).toStrictEqual(seat)
     expect(seatLinksAt('stannis-baratheon', chapter(344))).toStrictEqual(seat)
-    expect(seatLinksAt('stannis-baratheon', episode(49))).toBeUndefined()
+    expect(seatLinksAt('stannis-baratheon', episode(17))).toBeUndefined()
+    expect(seatLinksAt('stannis-baratheon', episode(18))).toStrictEqual(seat)
+    expect(seatLinksAt('stannis-baratheon', episode(49))).toStrictEqual(seat)
+    expect(seatLinksAt('stannis-baratheon', episode(50))).toBeUndefined()
+  })
+
+  it('links Cersei’s page to Casterly Rock in the books alone', () => {
+    const seat = [{ id: 'lords-paramount', title: 'Casterly Rock' }]
+
+    expect(seatLinksAt('cersei-lannister', chapter(232))).toBeUndefined()
+    expect(seatLinksAt('cersei-lannister', chapter(233))).toStrictEqual(seat)
+    // A captive of the Faith from 269, she keeps it.
+    expect(seatLinksAt('cersei-lannister', chapter(344))).toStrictEqual(seat)
+    expect(seatLinksAt('cersei-lannister', episode(59))).toBeUndefined()
   })
 
   it('leaks nothing on either side of any of its gates', () => {

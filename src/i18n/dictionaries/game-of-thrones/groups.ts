@@ -40,8 +40,9 @@ export type ThronesGroup =
  * reader meets late (House Martell). The faction pages and a character's
  * links to them print the record's name, once its gate is reached. The
  * Italian follows the Italian dub, as Italian Wikipedia gives it, as the
- * records' own prose does (#452); "Lord supremi" follows the records' "Lord
- * supremo del Tridente".
+ * records' own prose does (#452). "Lord supremi" is the repo's own form,
+ * after the records' "Lord supremo del Tridente"; Italian Wikipedia does not
+ * use it.
  */
 export const GAME_OF_THRONES_GROUPS: Record<
   Locale,

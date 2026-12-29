@@ -28,8 +28,10 @@ const REWARDED = { episode: 30, chapter: 197 }
  * of Winterfell by marriage in the books) is not the seat.
  *
  * A death the story tells empties a seat, as One Piece's and Hunter x
- * Hunter's do, even past episode 60 (owner, #2504). A captive is stripped of
- * it, as Edmure's role step is. A holder whose castle is taken keeps the seat
+ * Hunter's do, even past episode 60 (owner, #2504). A captive keeps the
+ * seat unless their own role step, or a grant to someone else, takes it:
+ * Edmure's does at 30 / 197, while Eddard keeps his from his arrest to his
+ * death, as the Kingsguard's captives keep theirs. A holder whose castle is taken keeps the seat
  * unless their own role step says they lost it (Walder Frey in the show). An
  * acting holder, a regent or a claimant takes no seat, as Feitan does not
  * take the Phantom Troupe's (#1445): Bran as Lord of Winterfell in Robb's
@@ -47,8 +49,8 @@ export const LORDS_PARAMOUNT: PowerBody<ThronesVocabulary> = {
       episode: 1,
       chapter: 2,
       value: {
-        en: 'The heads of the great houses of the Seven Kingdoms. Each rules one region of the realm from the house’s castle, under the king.',
-        it: 'I capi delle grandi casate dei Sette Regni. Ognuno governa una regione del reame dal castello della propria casata, sotto il re.',
+        en: 'The lords who rule the regions of the Seven Kingdoms, each from the castle of a great house, under the king.',
+        it: 'I lord che governano le regioni dei Sette Regni, ognuno dal castello di una grande casata, sotto il re.',
       },
     },
   ],
@@ -87,8 +89,20 @@ export const LORDS_PARAMOUNT: PowerBody<ThronesVocabulary> = {
       holders: [
         { episode: 7, chapter: 57, value: 'tywin-lannister' },
         // Shot by Tyrion: "The Children" (episode 40), Tyrion XI (site
-        // chapter 221). Neither medium names a new lord in the stage.
+        // chapter 221).
         { episode: 40, chapter: 221, value: null },
+        // The books' alone: Cersei is acknowledged Lady of Casterly Rock; A
+        // Feast for Crows' Cersei I (229) and Cersei II (233) index the
+        // title, and the holding takes the later, safe one (Ice and Fire
+        // Wiki, House Lannister). She keeps it as the Faith's captive from
+        // 269. Episode 41 only orders it. The show never says who holds
+        // Tywin's titles.
+        {
+          episode: 41,
+          chapter: 233,
+          source: 'chapter',
+          value: 'cersei-lannister',
+        },
       ],
     },
     {
@@ -101,12 +115,14 @@ export const LORDS_PARAMOUNT: PowerBody<ThronesVocabulary> = {
         // The books' alone: the show never has him alive. Episode 23 only
         // orders it.
         { episode: 23, chapter: 72, source: 'chapter', value: 'hoster-tully' },
-        // The show's alone: dead at his funeral. Chapter 179, his death in
-        // the books, only orders it.
-        { episode: 23, chapter: 179, source: 'episode', value: null },
-        // Lord after his father: Catelyn IV of A Storm of Swords (site
-        // chapter 179), "The Climb" (episode 26), his role step.
-        { episode: 26, chapter: 179, value: 'edmure-tully' },
+        // The show's alone: Hoster is dead at his funeral, and the episode
+        // has Edmure as lord (Game of Thrones Wiki, Edmure Tully, citing
+        // GOT303). Chapter 179, Hoster's death in the books, only orders it.
+        { episode: 23, chapter: 179, source: 'episode', value: 'edmure-tully' },
+        // The books' alone: lord after his father, Catelyn IV of A Storm of
+        // Swords (site chapter 179). Episode 26, his role step's, only
+        // orders it.
+        { episode: 26, chapter: 179, source: 'chapter', value: 'edmure-tully' },
         // A captive of the Freys, stripped of the seat as his role step is;
         // the books' crown promises it to Emmon once the castle yields.
         { ...REWARDED, source: 'chapter', value: null },
@@ -115,10 +131,10 @@ export const LORDS_PARAMOUNT: PowerBody<ThronesVocabulary> = {
         // The Blackfish retakes the castle: "The Door" (episode 55), the
         // show's alone; Walder's role step says he has lost it.
         { episode: 55, chapter: 344, source: 'episode', value: null },
-        // Named Lord of Riverrun, the castle still under siege: Jaime V of A
-        // Feast for Crows (site chapter 259), the books' alone, his role step
-        // and gate. Episode 57 only orders it.
-        { episode: 57, chapter: 259, source: 'chapter', value: 'emmon-frey' },
+        // Named Lord of Riverrun at Jaime V (259), he holds the castle once
+        // it yields: Jaime VII of A Feast for Crows (site chapter 270), the
+        // books' alone, his role step. Episode 58 only orders it.
+        { episode: 58, chapter: 270, source: 'chapter', value: 'emmon-frey' },
         // Back in Frey hands after the surrender: "No One" (episode 58), the
         // show's alone, Walder's role step. Chapter 270 only orders it.
         { episode: 58, chapter: 270, source: 'episode', value: 'walder-frey' },
@@ -189,8 +205,8 @@ export const LORDS_PARAMOUNT: PowerBody<ThronesVocabulary> = {
       // castle's own record (`records/season-2.ts`): Catelyn III (site
       // chapter 105), where Renly's host camps below it, and "The Prince of
       // Winterfell" (episode 18) in the show, by when Renly is dead. So the
-      // books' holdings stand alone, and the show's reader meets the seat
-      // vacant.
+      // show's reader meets the seat held by Stannis, and the books' reader
+      // meets Renly in it at 105 (owner, #2509: late, not a leak).
       told: { revealedAtEpisode: 18, revealedAtChapter: 105 },
       title: { en: 'Storm’s End', it: 'Capo Tempesta' },
       holders: [
@@ -203,12 +219,22 @@ export const LORDS_PARAMOUNT: PowerBody<ThronesVocabulary> = {
         },
         // Killed by the shadow: his status step.
         { episode: 18, chapter: 107, source: 'chapter', value: null },
-        // Dead since "The Ghost of Harrenhal" (15); chapter 105, the seat's,
-        // only orders it.
-        { episode: 18, chapter: 105, source: 'episode', value: null },
+        // The show's alone: Renly's stormlords swear to Stannis in "The
+        // Ghost of Harrenhal" (15), and he takes Storm's End as his own (Game
+        // of Thrones Wiki, Stannis Baratheon, citing GOT205, and Lord of
+        // Storm's End). He holds it when the seat opens; chapter 105, the
+        // seat's, only orders it.
+        {
+          episode: 18,
+          chapter: 105,
+          source: 'episode',
+          value: 'stannis-baratheon',
+        },
+        // Killed by Brienne: "Mother's Mercy" (episode 50), the show's alone,
+        // his status step.
+        { episode: 50, chapter: 344, source: 'episode', value: null },
         // The castle yields to Stannis once Ser Cortnay is dead: Tyrion X of
-        // A Clash of Kings (site chapter 118), the books' alone. The show
-        // never says who holds the castle after Renly.
+        // A Clash of Kings (site chapter 118), the books' alone.
         {
           episode: 18,
           chapter: 118,
