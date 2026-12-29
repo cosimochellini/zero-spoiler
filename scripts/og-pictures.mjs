@@ -91,8 +91,9 @@ function escapeHtml(text) {
 }
 
 /**
- * A name as the card sets it: a hyphen before one or two last letters never
- * ends a line ("Cha-R"), while a longer compound may still break at its own.
+ * A name as the card sets it: a hyphen before a part of one or two letters,
+ * wherever it stands, never ends a line ("Cha-R", "Jack-Be-Lucky"), while a
+ * hyphen before a longer part may still break there ("Dragon-Dragon").
  * @param {string} name The name.
  * @returns {string} The name, escaped.
  */

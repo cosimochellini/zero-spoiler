@@ -4,10 +4,16 @@
 // `test.globals`: this file is linted as plain JavaScript, where ESLint's
 // `no-undef` has no TypeScript program to learn the Vitest globals from.
 import { createHash } from 'node:crypto'
+import { runInNewContext } from 'node:vm'
 import { beforeAll, describe, expect, it } from 'vitest'
 
 import { importArchive } from './archive-loader.mjs'
-import { publishedPictures, readManifest } from './og-images.mjs'
+import {
+  LOAD_FONTS,
+  loadFonts,
+  publishedPictures,
+  readManifest,
+} from './og-images.mjs'
 import {
   cardHtml,
   FIT_NAME,
@@ -429,6 +435,15 @@ describe('a card page', () => {
     ).toStrictEqual([])
   })
 
+  it('keeps every part of one or two letters with its hyphen, not only the last', () => {
+    expect(
+      cardHtml(
+        { strokes: [], tint: 'ivory', brand: 'Z', name: 'Jack-Be-Lucky' },
+        PALETTE,
+      ),
+    ).toContain('Jack&#8209;Be-Lucky<')
+  })
+
   it('hashes to a new value when anything it prints changes', () => {
     const card = { strokes: [], tint: 'ivory', name: 'A', brand: 'Z' }
 
@@ -478,5 +493,117 @@ describe('a run’s work', () => {
     expect(
       workOf([picture], { '/og/a.png': 'h' }, ['/og/a.png']),
     ).toStrictEqual({ draw: [], orphans: [] })
+  })
+})
+
+/** The width of a card's text column, in CSS pixels. */
+const COLUMN = 288
+
+/**
+ * A card's name as `FIT_NAME` measures it: one line as wide as its size, at
+ * `width` pixels when set at 46px, wrapped in the text column.
+ * @param {number} width The name's width at 46px.
+ * @returns {{ style: { fontSize: string }, size: () => number, scrollWidth: number, clientWidth: number, getBoundingClientRect: () => { height: number } }} The element.
+ */
+function nameElement(width) {
+  const name = {
+    style: { fontSize: '' },
+    size: () =>
+      name.style.fontSize === '' ?
+        46
+      : Number(name.style.fontSize.slice(0, -2)),
+    get scrollWidth() {
+      return Math.max(COLUMN, (width * name.size()) / 46)
+    },
+    clientWidth: COLUMN,
+    getBoundingClientRect: () => ({ height: name.size() * 1.04 }),
+  }
+  return name
+}
+
+/**
+ * Runs one of the scripts a picture's tab runs, outside a browser. The
+ * script is the module's own constant, never outside input.
+ * @param {string} script The script.
+ * @param {object} context The globals it sees.
+ * @returns {unknown} What it returns.
+ */
+function runInTab(script, context) {
+  // eslint-disable-next-line sonarjs/code-eval -- runs FIT_NAME and LOAD_FONTS, constants of the scripts under test
+  return runInNewContext(script, context)
+}
+
+/**
+ * Fits a name with `FIT_NAME`.
+ * @param {ReturnType<typeof nameElement>} name The element.
+ * @returns {number} The size it is drawn at.
+ */
+function fitted(name) {
+  runInTab(FIT_NAME, { document: { querySelector: () => name } })
+  return name.size()
+}
+
+describe('a long name', () => {
+  it('shrinks to fit its column instead of running past it', () => {
+    const name = nameElement(400)
+
+    expect(fitted(name)).toBeLessThan(46)
+    expect(name.scrollWidth).toBeLessThanOrEqual(name.clientWidth)
+  })
+
+  it('keeps its size when it fits, and stops at the floor when nothing does', () => {
+    expect(fitted(nameElement(200))).toBe(46)
+    expect(fitted(nameElement(4000))).toBe(24)
+  })
+})
+
+/**
+ * Runs `LOAD_FONTS` on a page of one line of text.
+ * @param {boolean} loads Whether its face loads.
+ * @returns {Promise<string[]>} What is still missing.
+ */
+async function missingOn(loads) {
+  const element = { childNodes: [{ nodeType: 3, data: 'Wildling' }] }
+  const style = {
+    fontStyle: 'normal',
+    fontWeight: '400',
+    fontSize: '21px',
+    fontFamily: '"Instrument Sans", sans-serif',
+  }
+  const missing = await runInTab(LOAD_FONTS, {
+    document: {
+      querySelectorAll: () => [element],
+      fonts: { load: async () => (loads ? [{}] : []), check: () => loads },
+    },
+    getComputedStyle: () => style,
+  })
+  // Copied out of the script's own realm, whose arrays are not this one's.
+  return [.../** @type {string[]} */ (missing)]
+}
+
+/**
+ * A tab whose fonts script answers with what is missing.
+ * @param {string[]} missing What it answers.
+ * @returns {{ evaluate: () => Promise<string[]> }} The tab.
+ */
+function tabMissing(missing) {
+  return { evaluate: async () => missing }
+}
+
+describe('a picture’s fonts', () => {
+  it('are loaded for every piece of text before it is drawn', async () => {
+    await expect(missingOn(true)).resolves.toStrictEqual([])
+    await expect(missingOn(false)).resolves.toStrictEqual([
+      'normal 400 21px "Instrument Sans", sans-serif: Wildling',
+    ])
+  })
+
+  it('stop the draw when one has not loaded (#2476)', async () => {
+    await expect(
+      loadFonts(tabMissing([]), '/og/a.png'),
+    ).resolves.toBeUndefined()
+    await expect(
+      loadFonts(tabMissing(['400 21px Instrument Sans: A']), '/og/a.png'),
+    ).rejects.toThrow(/\/og\/a\.png: a font did not load/u)
   })
 })
