@@ -24,13 +24,16 @@ export interface FactionBandsProps {
 /**
  * The way to the faction's seats on the ranks page, its members, those who no
  * longer are, and one block of fog for the covered ones. A band with no one
- * in it is not drawn. With nobody at all, One Piece's page says so to a
- * reader with a bookmark (#2008). With none the banner has said how far the
- * page goes, and a series with no such words has its stage alone.
+ * in it is not drawn. With nobody at all, One Piece's and Game of Thrones'
+ * pages say so to a reader with a bookmark (#2008, #2032). With none the
+ * banner has said how far the page goes, and a series with no such words has
+ * its stage alone.
  */
 export function FactionBands({ bands, id }: FactionBandsProps): ReactElement {
   const t = useT()
   const onePiece = useSeriesT('one-piece')
+  const thrones = useSeriesT('game-of-thrones')
+  const nobody = onePiece?.('faction.nobody') ?? thrones?.('faction.nobody')
   const { bookmark } = useBookmark()
   const listed = [bands.current, bands.former, bands.covered].flat()
 
@@ -52,8 +55,8 @@ export function FactionBands({ bands, id }: FactionBandsProps): ReactElement {
         records={bands.former}
       />
       <FogRun covered={bands.covered} />
-      {onePiece !== undefined && bookmark !== null && listed.length === 0 ?
-        <p {...stylex.props(styles.nobody)}>{onePiece('faction.nobody')}</p>
+      {nobody !== undefined && bookmark !== null && listed.length === 0 ?
+        <p {...stylex.props(styles.nobody)}>{nobody}</p>
       : null}
     </>
   )

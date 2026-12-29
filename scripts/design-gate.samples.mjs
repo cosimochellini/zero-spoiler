@@ -47,8 +47,16 @@ export const SAMPLES = {
     places: 'winterfell',
     // Open at ep 35, the whole season with its bands and stories (#2002).
     arcs: 'season-3',
+    // Open at ep 35 with current and former members (#2032).
+    factions: 'kingsguard',
     // A region's page (#1921), open at the bookmark. The sitemap lists the
     // regions open with no bookmark (#1933), but not as a kind of its own.
-    pages: ['places/regions/the-north'],
+    // The Iron Bank lists nobody, and the Faith Militant, named at ep 44, is
+    // under fog (#2032).
+    pages: [
+      'places/regions/the-north',
+      'factions/iron-bank',
+      'factions/faith-militant',
+    ],
   },
 }

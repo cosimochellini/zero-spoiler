@@ -73,15 +73,21 @@ describe('the dictionaries', () => {
 const isRanksKey = (key: string): boolean =>
   key === 'nav.ranks' || key === 'character.ranks' || key.startsWith('ranks.')
 
+/**
+ * The line of a faction page with nobody to list, which One Piece and Game of
+ * Thrones word each in their own copy (#2008, #2032).
+ */
+const SHARED_BY_SOME = new Set(['faction.nobody'])
+
 describe('each series’ own copy', () => {
   it('shares no key with another series but the common ones and the ranks page', () => {
     // A later copy spread over an earlier one would silently change a key
     // for the first series. The ranks page's keys are One Piece's and Hunter
-    // x Hunter's, each in its own copy (#1442).
+    // x Hunter's, each in its own copy (#1442), and so is `SHARED_BY_SOME`.
     const owners = new Map<string, string>()
     for (const [slug, copy] of Object.entries(COPIES)) {
       for (const key of Object.keys(copy.en)) {
-        if (COMMON.has(key) || isRanksKey(key)) {
+        if (COMMON.has(key) || isRanksKey(key) || SHARED_BY_SOME.has(key)) {
           continue
         }
 
