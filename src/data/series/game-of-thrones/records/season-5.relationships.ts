@@ -771,8 +771,8 @@ const kingsLanding = {
     character: 'kevan-lannister',
     type: { en: 'The late Lord Regent', it: 'Il defunto lord reggente' },
     summary: {
-      en: 'The late Lord Regent, who had made him the king’s admiral. Varys killed him in the Red Keep.',
-      it: 'Il defunto lord reggente, che lo aveva nominato ammiraglio del re. Varys lo ha ucciso nella Fortezza Rossa.',
+      en: 'The late Lord Regent, on whose small council he was the king’s admiral. Varys killed him in the Red Keep.',
+      it: 'Il defunto lord reggente, nel cui concilio ristretto lui era l’ammiraglio del re. Varys lo ha ucciso nella Fortezza Rossa.',
     },
   },
 

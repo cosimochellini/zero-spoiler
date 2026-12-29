@@ -11575,6 +11575,21 @@ describe.each(LOCALES)(
       )
     })
 
+    // #2506 review: Qyburn is off the small council from 269 (his role
+    // step), so Cersei's book cards on him no longer call him its master.
+    it('types Cersei’s book cards on Qyburn off the council from 269', () => {
+      const type = (at: number): string | undefined =>
+        wordsOf(['cersei-lannister', 'qyburn'], ch(at), locale)?.type
+      const off = {
+        en: 'Off the small council',
+        it: 'Fuori dal concilio ristretto',
+      }[locale]
+
+      expect(type(268)).not.toBe(off)
+      expect(type(269)).toBe(off)
+      expect(type(337)).toBe(off)
+    })
+
     // #2506: Paxter Redwyne's cards, the books' alone.
     it('opens Paxter Redwyne’s cards at their chapters', () => {
       const summary = (person: string, at: number): string | undefined =>
@@ -11588,6 +11603,8 @@ describe.each(LOCALES)(
       for (const person of ['cersei-lannister', 'jaime-lannister']) {
         expect(people('paxter-redwyne', ch(241))).not.toContain(person)
         expect(people('paxter-redwyne', ch(242))).toContain(person)
+        expect(people('paxter-redwyne', ch(325))).toContain(person)
+        expect(people('paxter-redwyne', ch(326))).not.toContain(person)
       }
       // Both 242 cards are held to 326, so they tell the scene as past.
       const refused = {
