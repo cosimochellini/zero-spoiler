@@ -4021,11 +4021,13 @@ export const season1: ThronesSaga = {
         },
         // Stage 6 (#1947), the show's alone: he leaves the Watch in
         // "Oathbreaker" (episode 53) and raises the North for House Stark;
-        // chapter 344 orders it, as it does his role.
+        // chapter 344 orders it, as it does his role. House Stark alone: a
+        // parentage told later is never tagged (owner, 2026-12-28, #2495).
         {
           episode: 53,
           chapter: 344,
           source: 'episode',
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -5160,11 +5162,13 @@ export const season1: ThronesSaga = {
         },
         // Stage 6 (#1983), the show's alone: out of the Kingsguard, he
         // serves his house and his king away from the capital, "Blood of My
-        // Blood" (episode 56), with his role step above.
+        // Blood" (episode 56), with his role step above. His birth house
+        // stays (#2031); the Kingsguard ends here.
         {
           episode: 56,
           chapter: 344,
           source: 'episode',
+          factions: ['house-lannister'],
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
       ],
@@ -5336,12 +5340,17 @@ export const season1: ThronesSaga = {
         },
         // #1957, the books' alone: he signs the register of the Second
         // Sons in Tyrion XII (Chapter 66, site 338), ordered at 60, the
-        // episode at the same point of the stage.
+        // episode at the same point of the stage. His birth house stays
+        // (owner, 2026-12-28, #2495; #2031).
         {
           episode: 60,
           chapter: 338,
           source: 'chapter',
-          value: { it: 'Secondi Figli', en: 'Second Sons' },
+          factions: ['house-lannister'],
+          value: {
+            it: 'Secondi Figli, nato in Casa Lannister',
+            en: 'Second Sons, born into House Lannister',
+          },
         },
       ],
       // Log lengthened for #1831 with what both media hold by episode 1 and site
@@ -7126,6 +7135,19 @@ export const season1: ThronesSaga = {
           episode: 4,
           chapter: 30,
           value: { it: 'Casa Clegane', en: 'House Clegane' },
+        },
+        // #2031, the show's alone: Qyburn presents an unnamed giant as the
+        // newest Kingsguard in "Mother's Mercy" (50). "No One" (58) is the
+        // first episode page that calls Gregor the Kingsguard, when he
+        // beheads one of the Faith Militant at Cersei's side (Game of Thrones
+        // Wiki, "No One"); 52 and 56 name him without the white cloak.
+        // Chapter 344 orders it: the books' giant is Robert Strong.
+        {
+          episode: 58,
+          chapter: 344,
+          source: 'episode',
+          factions: ['kingsguard'],
+          value: { it: 'Guardia reale', en: 'Kingsguard' },
         },
       ],
     },

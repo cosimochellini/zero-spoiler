@@ -502,11 +502,13 @@ describe.each(byUnit(STATUS_STEPS))(
 )
 
 describe('the affiliation of the women who take Dorne', () => {
-  // Obara's text names the Sand Snakes beside the house (#2030).
+  // Obara's text names the Sand Snakes beside the house (#2030), and keeps
+  // them at 53 (#2031).
   it.each([
     {
       id: 'ellaria-sand',
       martell: { en: 'House Martell', it: 'Casa Martell' },
+      dorne: { en: 'Dorne', it: 'Dorne' },
     },
     {
       id: 'obara-sand',
@@ -514,14 +516,13 @@ describe('the affiliation of the women who take Dorne', () => {
         en: 'Sand Snakes, House Martell',
         it: 'Serpi delle Sabbie, Casa Martell',
       },
+      dorne: { en: 'Sand Snakes, Dorne', it: 'Serpi delle Sabbie, Dorne' },
     },
   ])(
     'leaves House Martell for $id in the show at 53, never in the books',
-    ({ id, martell }) => {
+    ({ id, martell, dorne }) => {
       const affiliation = (unit: Unit, count: number): unknown =>
         archive.latestOf(reader(unit, count), character(id), 'affiliation')
-
-      const dorne = { en: 'Dorne', it: 'Dorne' }
 
       expect(affiliation('episode', 52)).toStrictEqual(martell)
       expect(affiliation('episode', 53)).toStrictEqual(dorne)
