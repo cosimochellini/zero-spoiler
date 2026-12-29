@@ -1647,8 +1647,16 @@ export const dressrosaArt = {
     shadow(80, 160, 54),
   ],
 
-  // Kabuki cheek paint and flaring hair (ep. 691).
-  'kanjuro': [...KANJURO_HEAD, shadow(80, 188, 47)],
+  // Kabuki cheek paint and the sparrow he brings to life (ep. 691).
+  'kanjuro': [
+    ...moved(softened(KANJURO_HEAD), 'translate(10 0) scale(0.7)'),
+    {
+      d: 'M92 165Q84 151 102 146Q124 143 126 163Q120 179 92 165ZM96 148Q82 135 97 131Q107 130 103 146M89 136L80 140L90 142M108 152Q117 125 149 115Q145 140 121 154M126 160L144 153L140 167Z',
+      role: 'accent',
+    },
+    { d: 'M103 171V180L98 182M114 171V180L109 182M119 145L132 134' },
+    shadow(80, 188, 47),
+  ],
 
   'donquixote-rosinante': [...DONQUIXOTE_ROSINANTE_HEAD, shadow(80, 188, 47)],
 
