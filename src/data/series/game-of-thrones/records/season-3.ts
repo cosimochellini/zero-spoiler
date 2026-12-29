@@ -1,8 +1,67 @@
-import type { PlaceDossier } from '~/data/types'
+import type {
+  CharacterDossier,
+  LocalizedText,
+  PlaceDossier,
+} from '~/data/types'
 
-import type { ThronesSaga, ThronesVocabulary } from './saga'
+import { mutineer, type ThronesSaga, type ThronesVocabulary } from './saga'
 import { season3Chronicles } from './season-3.chronicle'
 import { season3Relationships } from './season-3.relationships'
+
+/**
+ * The book's three cousins of Margaery at supper with Lady Olenna (Sansa II,
+ * site chapter 150; the show has none of them), who share all but their log:
+ * the role, the status and House Tyrell.
+ */
+function margaerysCousin(
+  log: LocalizedText,
+): Pick<
+  CharacterDossier<ThronesVocabulary>,
+  'affiliation' | 'log' | 'role' | 'status'
+> {
+  return {
+    role: {
+      it: 'Cugina e compagna di Margaery Tyrell',
+      en: 'Margaery Tyrell’s cousin and companion',
+    },
+    log,
+    status: [{ episode: 22, chapter: 150, source: 'chapter', value: 'alive' }],
+    affiliation: [
+      {
+        episode: 22,
+        chapter: 150,
+        source: 'chapter',
+        factions: ['house-tyrell'],
+        value: { it: 'Casa Tyrell', en: 'House Tyrell' },
+      },
+    ],
+  }
+}
+
+/** The log Megga and Alla share. */
+const AT_SUPPER_WITH_THE_COUSINS: LocalizedText = {
+  it: 'Sansa Stark la conosce a cena con Margaery e con lady Olenna, insieme alle altre cugine.',
+  en: 'Sansa Stark meets her at supper with Margaery and Lady Olenna, with the other cousins.',
+}
+
+/**
+ * The affiliation of a brother at the Fist of the First Men in the book's
+ * prologue (site chapter 144) who mutinies at Craster's Keep in Samwell II
+ * (chapter 177): of the Night's Watch, then a mutineer (`mutineer`). Episodes
+ * 21 and 24 only order them; the show has none of these brothers.
+ */
+function brotherOfTheFist(): CharacterDossier<ThronesVocabulary>['affiliation'] {
+  return [
+    {
+      episode: 21,
+      chapter: 144,
+      source: 'chapter',
+      factions: ['nights-watch'],
+      value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
+    },
+    mutineer({ episode: 24, chapter: 177 }, 'chapter'),
+  ]
+}
 
 /**
  * Season 3 of the show and the first part of *A Storm of Swords*: the third
@@ -404,6 +463,7 @@ export const season3: ThronesSaga = {
         {
           episode: 22,
           chapter: 150,
+          factions: ['house-tyrell'],
           value: { it: 'Casa Tyrell', en: 'House Tyrell' },
         },
       ],
@@ -411,71 +471,20 @@ export const season3: ThronesSaga = {
     },
     'megga-tyrell': {
       relationships: season3Relationships['megga-tyrell'],
-      role: {
-        it: 'Cugina e compagna di Margaery Tyrell',
-        en: 'Margaery Tyrell’s cousin and companion',
-      },
-      log: {
-        it: 'Sansa Stark la conosce a cena con Margaery e con lady Olenna, insieme alle altre cugine.',
-        en: 'Sansa Stark meets her at supper with Margaery and Lady Olenna, with the other cousins.',
-      },
-      status: [
-        { episode: 22, chapter: 150, source: 'chapter', value: 'alive' },
-      ],
-      affiliation: [
-        {
-          episode: 22,
-          chapter: 150,
-          source: 'chapter',
-          value: { it: 'Casa Tyrell', en: 'House Tyrell' },
-        },
-      ],
+      ...margaerysCousin(AT_SUPPER_WITH_THE_COUSINS),
       chronicle: season3Chronicles['megga-tyrell'],
     },
     'alla-tyrell': {
       relationships: season3Relationships['alla-tyrell'],
-      role: {
-        it: 'Cugina e compagna di Margaery Tyrell',
-        en: 'Margaery Tyrell’s cousin and companion',
-      },
-      log: {
-        it: 'Sansa Stark la conosce a cena con Margaery e con lady Olenna, insieme alle altre cugine.',
-        en: 'Sansa Stark meets her at supper with Margaery and Lady Olenna, with the other cousins.',
-      },
-      status: [
-        { episode: 22, chapter: 150, source: 'chapter', value: 'alive' },
-      ],
-      affiliation: [
-        {
-          episode: 22,
-          chapter: 150,
-          source: 'chapter',
-          value: { it: 'Casa Tyrell', en: 'House Tyrell' },
-        },
-      ],
+      ...margaerysCousin(AT_SUPPER_WITH_THE_COUSINS),
       chronicle: season3Chronicles['alla-tyrell'],
     },
     'elinor-tyrell': {
       relationships: season3Relationships['elinor-tyrell'],
-      role: {
-        it: 'Cugina e compagna di Margaery Tyrell',
-        en: 'Margaery Tyrell’s cousin and companion',
-      },
-      log: {
+      ...margaerysCousin({
         it: 'Sansa Stark la conosce a cena con Margaery e con lady Olenna, insieme alle cugine più giovani.',
         en: 'Sansa Stark meets her at supper with Margaery and Lady Olenna, with the younger cousins.',
-      },
-      status: [
-        { episode: 22, chapter: 150, source: 'chapter', value: 'alive' },
-      ],
-      affiliation: [
-        {
-          episode: 22,
-          chapter: 150,
-          source: 'chapter',
-          value: { it: 'Casa Tyrell', en: 'House Tyrell' },
-        },
-      ],
+      }),
       chronicle: season3Chronicles['elinor-tyrell'],
     },
     'oberyn-martell': {
@@ -528,6 +537,7 @@ export const season3: ThronesSaga = {
         {
           episode: 31,
           chapter: 182,
+          factions: ['house-martell'],
           value: { it: 'Casa Martell', en: 'House Martell' },
         },
       ],
@@ -611,6 +621,7 @@ export const season3: ThronesSaga = {
         {
           episode: 32,
           chapter: 182,
+          factions: ['house-martell'],
           value: { it: 'Casa Martell', en: 'House Martell' },
         },
         // Stage 6 (#1961), the show's alone, with the role of the same scene:
@@ -796,6 +807,7 @@ export const season3: ThronesSaga = {
         {
           episode: 23,
           chapter: 164,
+          factions: ['house-lannister'],
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
       ],
@@ -822,6 +834,7 @@ export const season3: ThronesSaga = {
           episode: 23,
           chapter: 164,
           source: 'episode',
+          factions: ['house-lannister'],
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
       ],
@@ -846,6 +859,7 @@ export const season3: ThronesSaga = {
         {
           episode: 60,
           chapter: 179,
+          factions: ['house-frey'],
           value: { it: 'Casa Frey', en: 'House Frey' },
         },
       ],
@@ -869,6 +883,7 @@ export const season3: ThronesSaga = {
         {
           episode: 60,
           chapter: 179,
+          factions: ['house-frey'],
           value: { it: 'Casa Frey', en: 'House Frey' },
         },
       ],
@@ -902,6 +917,7 @@ export const season3: ThronesSaga = {
         {
           episode: 26,
           chapter: 179,
+          factions: ['house-frey'],
           value: { it: 'Casa Frey', en: 'House Frey' },
         },
       ],
@@ -929,6 +945,7 @@ export const season3: ThronesSaga = {
           episode: 29,
           chapter: 193,
           source: 'chapter',
+          factions: ['house-frey'],
           value: { it: 'Casa Frey', en: 'House Frey' },
         },
       ],
@@ -954,6 +971,7 @@ export const season3: ThronesSaga = {
           episode: 29,
           chapter: 195,
           source: 'chapter',
+          factions: ['house-frey'],
           value: { it: 'Casa Frey', en: 'House Frey' },
         },
       ],
@@ -1292,6 +1310,7 @@ export const season3: ThronesSaga = {
           episode: 21,
           chapter: 144,
           source: 'chapter',
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -1329,14 +1348,10 @@ export const season3: ThronesSaga = {
       status: [
         { episode: 21, chapter: 144, source: 'chapter', value: 'alive' },
       ],
-      affiliation: [
-        {
-          episode: 21,
-          chapter: 144,
-          source: 'chapter',
-          value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
-        },
-      ],
+      // Mutiny ends his membership (owner, 2026-12-28, #2028), at his role
+      // step: he slits Craster's throat in Samwell II (chapter 177). Episode
+      // 24 only orders it.
+      affiliation: brotherOfTheFist(),
       chronicle: season3Chronicles.dirk,
     },
     'ollo-lophand': {
@@ -1376,14 +1391,10 @@ export const season3: ThronesSaga = {
         // ends the mutineers at Craster's Keep, only orders it.
         { episode: 35, chapter: 276, source: 'chapter', value: 'deceased' },
       ],
-      affiliation: [
-        {
-          episode: 21,
-          chapter: 144,
-          source: 'chapter',
-          value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
-        },
-      ],
+      // Mutiny ends his membership (owner, 2026-12-28, #2028), at his role
+      // step: he stabs the Lord Commander in Samwell II (chapter 177).
+      // Episode 24 only orders it.
+      affiliation: brotherOfTheFist(),
       chronicle: season3Chronicles['ollo-lophand'],
     },
     'clubfoot-karl': {
@@ -1417,14 +1428,10 @@ export const season3: ThronesSaga = {
       status: [
         { episode: 21, chapter: 144, source: 'chapter', value: 'alive' },
       ],
-      affiliation: [
-        {
-          episode: 21,
-          chapter: 144,
-          source: 'chapter',
-          value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
-        },
-      ],
+      // Mutiny ends his membership (owner, 2026-12-28, #2028), at his role
+      // step: Craster goes for him first in Samwell II (chapter 177). Episode
+      // 24 only orders it.
+      affiliation: brotherOfTheFist(),
       chronicle: season3Chronicles['clubfoot-karl'],
     },
     // #1636: Arya, the Brotherhood Without Banners and the Hound.
@@ -1811,6 +1818,7 @@ export const season3: ThronesSaga = {
           episode: 27,
           chapter: 181,
           source: 'chapter',
+          factions: ['house-bolton'],
           value: { it: 'Casa Bolton', en: 'House Bolton' },
         },
       ],
@@ -1909,6 +1917,7 @@ export const season3: ThronesSaga = {
           episode: 28,
           chapter: 180,
           source: 'chapter',
+          factions: ['house-baratheon'],
           value: { it: 'Casa Baratheon', en: 'House Baratheon' },
         },
       ],

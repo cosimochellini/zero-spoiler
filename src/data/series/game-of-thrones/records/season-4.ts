@@ -1,6 +1,6 @@
 import type { PlaceDossier } from '~/data/types'
 
-import type { ThronesSaga, ThronesVocabulary } from './saga'
+import { mutineer, type ThronesSaga, type ThronesVocabulary } from './saga'
 import { season4Chronicles } from './season-4.chronicle'
 import { season4Relationships } from './season-4.relationships'
 
@@ -171,18 +171,7 @@ export const season4: ThronesSaga = {
       // Mutiny ends membership, as desertion does (owner, 2026-12-28,
       // #2028): he opens as the mutineers' leader, so his one entry is a
       // former brother's, as the deserters Stiv and Wallen are.
-      affiliation: [
-        {
-          episode: 34,
-          chapter: 276,
-          source: 'episode',
-          formerFactions: ['nights-watch'],
-          value: {
-            it: 'Ammutinato, ex Guardiani della notte',
-            en: 'Mutineer, formerly of the Night’s Watch',
-          },
-        },
-      ],
+      affiliation: [mutineer({ episode: 34, chapter: 276 }, 'episode')],
     },
     // Books only: his log is Bran IV's (chapter 200), where Gilly and Sam
     // tell Bran's party of the rider who saved them; Samwell III (chapter

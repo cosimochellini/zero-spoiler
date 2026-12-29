@@ -1,6 +1,6 @@
 import type { PlaceDossier } from '~/data/types'
 
-import type { ThronesSaga, ThronesVocabulary } from './saga'
+import { mutineer, type ThronesSaga, type ThronesVocabulary } from './saga'
 import { season1Chronicles } from './season-1.chronicle'
 import { season1Relationships } from './season-1.relationships'
 
@@ -6222,6 +6222,7 @@ export const season1: ThronesSaga = {
         {
           episode: 29,
           chapter: 195,
+          factions: ['house-frey'],
           value: {
             it: 'Casa Frey, alleata di Casa Lannister',
             en: 'House Frey, allied with House Lannister',
@@ -7406,6 +7407,7 @@ export const season1: ThronesSaga = {
         {
           episode: 24,
           chapter: 171,
+          factions: ['house-targaryen'],
           value: {
             it: 'Casa Targaryen, il suo khalasar e gli Immacolati',
             en: 'House Targaryen, her khalasar and the Unsullied',
@@ -8182,6 +8184,7 @@ export const season1: ThronesSaga = {
         {
           episode: 29,
           chapter: 195,
+          factions: ['house-bolton'],
           value: {
             it: 'Casa Bolton, alleata di Casa Lannister',
             en: 'House Bolton, allied with House Lannister',
@@ -8821,6 +8824,7 @@ export const season1: ThronesSaga = {
           episode: 21,
           chapter: 156,
           source: 'chapter',
+          factions: ['kingsguard'],
           value: { it: 'Guardia reale', en: 'Kingsguard' },
         },
       ],
@@ -9941,6 +9945,7 @@ export const season1: ThronesSaga = {
           episode: 29,
           chapter: 195,
           source: 'chapter',
+          factions: ['house-tully'],
           value: { it: 'Casa Tully', en: 'House Tully' },
         },
       ],
@@ -10359,6 +10364,11 @@ export const season1: ThronesSaga = {
           factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
+        // Mutiny ends his membership (owner, 2026-12-28, #2028), at his role
+        // step: he stabs the Lord Commander at Craster's Keep in "And Now His
+        // Watch Is Ended" (episode 24). The books' Rast is not at the keep;
+        // chapter 177 only orders it.
+        mutineer({ episode: 24, chapter: 177 }, 'episode'),
       ],
     },
     'dareon': {
