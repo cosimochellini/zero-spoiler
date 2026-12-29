@@ -2991,10 +2991,10 @@ export const season2Chronicles = {
   'preston-greenfield': [
     inBooks(
       [12, 92],
-      { it: 'Guardia notturna', en: 'The night watch on the bridge' },
+      { it: 'Di guardia al ponte levatoio', en: 'On guard at the drawbridge' },
       {
-        it: 'Ser Preston Greenfield, della Guardia reale, fa la guardia di notte al ponte levatoio della Fortezza di Maegor. Dalla finestra [[sansa-stark|Sansa Stark]] lo vede camminare avanti e indietro. Può girare per la Fortezza Rossa come vuole, ma a quell’ora lui le chiederebbe dove sta andando. Quando dalle mura arrivano delle grida, Preston lascia il ponte, e Sansa lo attraversa senza che nessuno la fermi.',
-        en: 'Ser Preston Greenfield of the Kingsguard keeps the night watch on the drawbridge of Maegor’s Holdfast. From her window [[sansa-stark|Sansa Stark]] watches him pace. She may go where she likes in the Red Keep, but at this hour he would ask her where she was going. When shouting comes from the walls, Preston leaves the bridge, and Sansa crosses it with no one to stop her.',
+        it: 'Ser Preston Greenfield, della Guardia reale, è di guardia di notte al ponte levatoio della Fortezza di Maegor. [[sansa-stark|Sansa Stark]] lo vede dalla finestra. Può girare per la Fortezza Rossa come vuole, ma a quell’ora lui vorrebbe sapere dove sta andando, e a lei non viene in mente nessuna bugia. Quando si sentono delle grida e degli uomini armati corrono alle mura, Preston non è più al suo posto, e Sansa attraversa il ponte incustodito.',
+        en: 'Ser Preston Greenfield of the Kingsguard is on guard at night on the drawbridge of Maegor’s Holdfast. [[sansa-stark|Sansa Stark]] sees him from her window. She may go where she likes in the Red Keep, but so late he would want to know where she is going, and she can think of no lie. When there is shouting and armed men run to the wall, Preston is no longer at his post, and Sansa crosses the unguarded bridge.',
       },
     ),
     inBooks(

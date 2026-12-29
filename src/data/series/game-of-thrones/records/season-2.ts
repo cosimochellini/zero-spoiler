@@ -117,9 +117,10 @@ export const season2: ThronesSaga = {
     },
     // Book only (#2507), filed for his Kingsguard seat. Sansa II of A Clash
     // of Kings (site chapter 92): from her window Sansa watches him on the
-    // drawbridge and knows Ser Preston will ask where she is going. He is in
-    // the throne room at Barristan's dismissal (58) earlier, but no synopsis
-    // has his name said there. The show names a Ser Preston once, in "Two
+    // drawbridge and knows Ser Preston will ask where she is going. Owner-
+    // accepted (2026-12-29): the chapter's prose names him; no page confirms
+    // quoted dialogue before his death. He is in the throne room at
+    // Barristan's dismissal (58) earlier, but no synopsis names him there. The show names a Ser Preston once, in "Two
     // Swords" (31), and never shows which knight he is; episode 12 only
     // orders him.
     {
@@ -1804,8 +1805,8 @@ export const season2: ThronesSaga = {
         en: 'Knight of the Kingsguard',
       },
       log: {
-        it: 'Veste il mantello bianco della Guardia reale. Di notte sorveglia il ponte levatoio della Fortezza di Maegor.',
-        en: 'He wears the white cloak of the Kingsguard. At night he keeps watch on the drawbridge of Maegor’s Holdfast.',
+        it: 'Veste il mantello bianco della Guardia reale. Una notte è di guardia al ponte levatoio della Fortezza di Maegor.',
+        en: 'He wears the white cloak of the Kingsguard. One night he is on guard at the drawbridge of Maegor’s Holdfast.',
       },
       status: [
         { episode: 12, chapter: 92, value: 'alive' },

@@ -3693,7 +3693,7 @@ export const GAME_OF_THRONES_SOURCES = {
   'preston-greenfield': {
     '12:92': {
       source: `${AWOIAF}A_Clash_of_Kings-Chapter_18`,
-      note: 'Book only (#2507), his gate. Sansa II (site 92), cached synopsis: from her window Sansa sees Ser Preston pacing the drawbridge of Maegor’s Holdfast, free to roam the Red Keep but sure he would ask where she is going at night; at the shouting, armed men run to the wall, Preston is gone from the drawbridge, and she crosses it. Episode 12 only orders it.',
+      note: 'Book only (#2507), his gate. Sansa II (site 92), cached synopsis: from her window Sansa sees Ser Preston pacing the drawbridge of Maegor’s Holdfast, free to roam the Red Keep but sure he would ask where she is going at night, and with no lie to give; at the shouting, armed men run to the wall, Preston is gone from the drawbridge, and she crosses it. Episode 12 only orders it.',
     },
     '16:115': {
       source: `${AWOIAF}A_Clash_of_Kings-Chapter_41`,

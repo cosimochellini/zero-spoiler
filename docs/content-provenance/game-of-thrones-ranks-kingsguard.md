@@ -73,9 +73,9 @@ anyone.
   of A Clash of Kings (92), the first cached synopsis that gives his name as
   Sansa's thought ("Ser Preston will still ask where she is going"). Sansa V
   (58), Eddard XIII (48) and Eddard XIV (50) list him only as appearing, so his
-  seat, told at 58, stays unnamed until 92 (the unconfirmed-pin rule). Owner
-  check: whether Sansa II names him in her thoughts or only in narration (the
-  chapter text was not read); the next is Tyrion VI (99). He has a drawing, a
+  seat, told at 58, stays unnamed until 92 (the unconfirmed-pin rule). The gate
+  is owner-accepted, chapter 92: the chapter's prose names him; no page confirms
+  quoted dialogue before his death (owner, 2026-12-29). He has a drawing, a
   death stage at 115 and two book stories, the drawbridge (92) and the riot
   (115). Sansa I (76), where he beats Sansa on Joffrey's orders, is before his
   gate and gets no story. The show names him once and never shows him, so it
