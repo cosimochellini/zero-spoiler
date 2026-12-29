@@ -113,8 +113,8 @@ const STEPS: {
   },
   {
     id: 'harys-swyft',
-    en: 'Lord treasurer',
-    it: 'Tesoriere',
+    en: 'Master of coin',
+    it: 'Maestro del conio',
     episode: 46,
     chapter: 265,
     source: 'chapter',

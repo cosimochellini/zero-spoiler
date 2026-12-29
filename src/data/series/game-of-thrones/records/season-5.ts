@@ -256,12 +256,14 @@ export const season5: ThronesSaga = {
           value: { it: 'Primo Cavaliere del re', en: 'Hand of the King' },
         },
         // Cersei demotes him to lord treasurer after the master of coin
-        // dies, in Cersei IX (chapter 265, Chapter 39).
+        // dies, in Cersei IX (chapter 265, Chapter 39): Gyles Rosby's seat,
+        // as the Ice and Fire Wiki's Harys Swyft page has it ("Cersei names
+        // Harys as Master of Coin"), and as the ranks page seats him (#2506).
         {
           episode: 46,
           chapter: 265,
           source: 'chapter',
-          value: { it: 'Tesoriere', en: 'Lord treasurer' },
+          value: { it: 'Maestro del conio', en: 'Master of coin' },
         },
         // Qyburn tells the imprisoned Cersei that the realm is governed by
         // Ser Harys and Pycelle, in Cersei X (chapter 269, Chapter 43).
@@ -281,7 +283,7 @@ export const season5: ThronesSaga = {
         // chapter 326, Chapter 54), where Ser Kevan is back as Lord Regent
         // with Mace Tyrell as Hand, so the realm is no longer his and
         // Pycelle's to govern; he keeps the treasury he held from chapter
-        // 265. Episode 48, which adapts Cersei I, only orders it.
+        // 265 (#2506). Episode 48, which adapts Cersei I, only orders it.
         {
           episode: 48,
           chapter: 326,

@@ -87,16 +87,10 @@ const STEPS: {
     chapter: 344,
     source: 'episode',
   },
-  // #1983: re-pinned from the epilogue to Cersei I, where Ser Kevan's
-  // regency ends his governing with Pycelle.
-  {
-    id: 'harys-swyft',
-    en: 'Master of coin',
-    it: 'Maestro del conio',
-    episode: 48,
-    chapter: 326,
-    source: 'chapter',
-  },
+  // Harys's "Master of coin" at Cersei I (326, #1983) is a return to the
+  // office he took at Cersei IX (265), where Cersei makes him lord
+  // treasurer in Gyles Rosby's place; the string first shows there, so
+  // the season-5 test pins it (#2506).
 ]
 
 /** Every status step the group adds after a record's gate. */
