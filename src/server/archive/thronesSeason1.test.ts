@@ -1255,7 +1255,7 @@ describe('the season’s leads', () => {
         'robb-stark',
       ],
     ],
-    ['chapter', 2, ['eddard-stark', 'bran-stark', 'jon-snow', 'robb-stark']],
+    ['chapter', 2, ['eddard-stark', 'jon-snow', 'robb-stark', 'bran-stark']],
     [
       'chapter',
       3,
@@ -1268,8 +1268,8 @@ describe('the season’s leads', () => {
         'eddard-stark',
         'bran-stark',
         'jon-snow',
-        'daenerys-targaryen',
         'robb-stark',
+        'daenerys-targaryen',
         'jorah-mormont',
       ],
     ],
@@ -1278,8 +1278,8 @@ describe('the season’s leads', () => {
       10,
       [
         'eddard-stark',
-        'joffrey-baratheon',
         'bran-stark',
+        'joffrey-baratheon',
         'jon-snow',
         'cersei-lannister',
         'sansa-stark',

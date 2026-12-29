@@ -4135,7 +4135,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [6, 41, 'this-little-man-is-going-home'],
+      [6, 41],
       {
         it: 'Questo piccolo uomo torna a casa',
         en: 'This little man is going home',
@@ -4165,7 +4165,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [8, 57, 'the-hill-tribes'],
+      [8, 57],
       { it: 'Le tribù delle montagne', en: 'The hill tribes' },
       {
         it: 'Tyrion promette a [[bronn|Bronn]] di pagarlo più di chiunque provi a comprarlo per tradirlo. Sulle montagne le tribù guidate da [[shagga|Shagga]] li circondano, e Shagga ordina di ucciderli, ma Tyrion offre armi e le terre della Valle in cambio del loro aiuto. Con Shagga, [[timett|Timmet]] e [[chella|Chella]] raggiunge l’esercito del padre, dove [[tywin-lannister|Tywin]], con [[kevan-lannister|Kevan]] al suo fianco, gli dice che re [[robert-baratheon|Robert]] è morto e che [[eddard-stark|Eddard Stark]] è prigioniero. Quando Shagga dice che le tribù combatteranno solo se Tyrion combatterà con loro, Tywin acconsente, con grande sgomento di Tyrion.',
@@ -4930,7 +4930,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [7, 57, 'a-dynasty-or-nothing'],
+      [7, 57],
       { it: 'Una dinastia o niente', en: 'A dynasty or nothing' },
       {
         it: 'Jaime raggiunge l’esercito del padre [[tywin-lannister|Tywin]] al confine delle Terre dei Fiumi, mentre Tywin scuoia un cervo nella sua tenda. Tywin gli rimprovera di aver lasciato vivere [[eddard-stark|Eddard Stark]] solo perché la sua vittoria per strada non era stata pulita. La guerra, dice, deciderà se la loro famiglia fonderà una dinastia destinata a durare mille anni o si estinguerà come i Targaryen. Affida a Jaime trentamila uomini e lo manda ad assediare il castello dei Tully, la famiglia di [[catelyn-stark|Catelyn]]: è stata Catelyn a prendere prigioniero [[tyrion-lannister|Tyrion]].',
@@ -5427,7 +5427,7 @@ export const season1Chronicles = {
   ],
   'tywin-lannister': [
     onScreen(
-      [7, 57, 'a-dynasty-or-nothing'],
+      [7, 57],
       { it: 'Il cervo', en: 'The stag' },
       {
         it: 'Lord Tywin Lannister, signore di Castel Granito, ha radunato un esercito di sessantamila uomini al confine delle Terre dei Fiumi per punire la cattura di suo figlio [[tyrion-lannister|Tyrion]] da parte di [[catelyn-stark|Catelyn]]. Mentre scuoia un cervo nella sua tenda, dice al figlio maggiore [[jaime-lannister|Jaime]] che la guerra deciderà se la loro famiglia fonderà una dinastia destinata a durare mille anni o si estinguerà come i Targaryen. Manda Jaime con trentamila uomini ad assediare il castello dei Tully. Considera Tyrion il meno degno della famiglia, ma ogni offesa a un Lannister va punita.',
@@ -5435,7 +5435,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [8, 57, 'the-clans-at-the-inn'],
+      [8, 57],
       { it: 'I clan alla locanda', en: 'The clans at the inn' },
       {
         it: 'Lord Tywin Lannister occupa con il suo esercito la locanda all’incrocio, e il fratello [[kevan-lannister|Kevan]] comanda al suo fianco. Il figlio maggiore [[jaime-lannister|Jaime]] ha guidato un altro esercito dei Lannister contro i Tully nelle Terre dei Fiumi. Il figlio minore [[tyrion-lannister|Tyrion]] lo raggiunge lì con i clan delle montagne che ha conquistato promettendo armi e ricchezze: [[shagga|Shagga]] dei Corvi di Pietra, [[timett|Timmet]] degli Uomini Bruciati e [[chella|Chella]] delle Orecchie Nere, che si uniscono all’esercito di Tywin.',
@@ -5864,7 +5864,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [1, 9, 'in-the-broken-tower'],
+      [1, 9],
       { it: 'Visti da Bran', en: 'Seen by Bran' },
       {
         it: 'Mentre il castello è quasi vuoto, Cersei e il fratello [[jaime-lannister|Jaime]] si appartano nella torre abbandonata di Grande Inverno. Parlano della nomina di [[eddard-stark|Eddard Stark]] a Primo Cavaliere del Re e del pericolo che viene dalla vedova di Jon Arryn, poi fanno l’amore. [[bran-stark|Bran Stark]], che si è arrampicato fin lì, li vede dalla finestra. Cersei se ne accorge. Jaime tira dentro il ragazzo, gli chiede quanti anni ha e lo getta giù dalla finestra.',
@@ -5944,7 +5944,7 @@ export const season1Chronicles = {
       },
     ),
     inBoth(
-      [9, 66, 'before-the-great-sept'],
+      [9, 66],
       { it: 'La confessione al Tempio', en: 'The confession at the Sept' },
       {
         it: 'Davanti al Grande Tempio di Baelor, [[eddard-stark|Eddard Stark]] confessa il tradimento e riconosce [[joffrey-baratheon|Joffrey]] come re. Joffrey annuncia alla folla che sua madre vorrebbe lasciare che Eddard prenda il nero e che [[sansa-stark|Sansa]] ha chiesto pietà per lui. Poi dice che le donne hanno il cuore tenero e ordina a ser [[ilyn-payne|Ilyn Payne]] di portargli la testa del traditore. Ser Ilyn decapita Eddard con la sua stessa spada, Ghiaccio.',
@@ -6517,7 +6517,7 @@ export const season1Chronicles = {
       },
     ),
     inBoth(
-      [9, 66, 'before-the-great-sept'],
+      [9, 66],
       { it: 'Nessuna pietà', en: 'No mercy' },
       {
         it: 'Davanti al Grande Tempio di Baelor, [[eddard-stark|Eddard Stark]] confessa il tradimento e riconosce Joffrey come vero re. Joffrey dice alla folla che sua madre [[cersei-lannister|Cersei]] vorrebbe lasciare che Eddard prenda il nero e che [[sansa-stark|Sansa]] ha chiesto pietà per il padre. Ma le donne hanno il cuore tenero, dice, e un traditore non resta impunito. Ordina a ser [[ilyn-payne|Ilyn Payne]] di portargli la testa di Eddard, e ser Ilyn lo decapita con Ghiaccio, la spada di Eddard.',
@@ -7511,7 +7511,7 @@ export const season1Chronicles = {
   ],
   'syrio-forel': [
     inBoth(
-      [3, 23, 'the-dancing-master'],
+      [3, 23],
       { it: 'La danza dell’acqua', en: 'The water dance' },
       {
         it: 'Syrio Forel viene da Braavos, dove era la Prima Spada. Ad Approdo del Re [[eddard-stark|Eddard Stark]] trova la figlia [[arya-stark|Arya]] con Ago, la spada sottile che le ha regalato il fratellastro [[jon-snow|Jon Snow]] prima di partire per la Barriera, e le permette di tenerla. Poi assume Syrio perché le insegni a usarla alla maniera di Braavos: la danza dell’acqua. Le lezioni cominciano con spade di legno. Per tutti gli altri, Arya sta prendendo lezioni di danza.',
@@ -11573,7 +11573,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [6, 41, 'this-little-man-is-going-home'],
+      [6, 41],
       { it: 'Il campione di Lysa', en: 'Lysa’s champion' },
       {
         it: 'Davanti alla corte di Lysa, [[tyrion-lannister|Tyrion]] confessa soltanto piccole colpe, poi pretende un processo e infine un processo per singolar tenzone. Lysa chiede chi voglia combattere per lei, e ser [[vardis-egen|Vardis Egen]] accetta. Quando Tyrion sceglie come campione il fratello Jaime, che non è presente, Lysa rifiuta di aspettarlo. Si fa avanti il mercenario [[bronn|Bronn]], che stanca Vardis, lo uccide e ne getta il corpo dalla Porta della Luna. Lysa gli rimprovera di non aver combattuto con onore, e Bronn indica la Porta: Vardis l’ha fatto. Lysa lascia andare Tyrion e Bronn.',
@@ -11640,7 +11640,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [6, 41, 'this-little-man-is-going-home'],
+      [6, 41],
       { it: 'Niente volo', en: 'No flight' },
       {
         it: 'Portato davanti alla corte, [[tyrion-lannister|Tyrion]] confessa una serie di piccole malefatte di quando era bambino, e alcune incuriosiscono molto Robin. Poi Tyrion pretende un processo per singolar tenzone. Il mercenario [[bronn|Bronn]] combatte per lui e uccide il campione di Lysa, ser [[vardis-egen|Vardis Egen]]. Robin chiede se adesso può far volare l’ometto, e Tyrion risponde che l’ometto torna a casa. Robin resta deluso: gli è stata tolta un’esecuzione dalla Porta della Luna.',
@@ -11982,7 +11982,7 @@ export const season1Chronicles = {
   ],
   'marillion': [
     inBoth(
-      [4, 29, 'the-inn-at-the-crossroads'],
+      [4, 29],
       { it: 'Il cantore della locanda', en: 'The singer at the inn' },
       {
         it: 'Marillion è un giovane cantore che si trova alla Locanda all’Incrocio quando arrivano, in incognito, [[catelyn-stark|Catelyn Stark]] e ser [[rodrik-cassel|Rodrik Cassel]]. Si offre di cantare per Catelyn, che lo respinge. Quando arriva [[tyrion-lannister|Tyrion Lannister]], Marillion offre di cantare anche per lui, e Tyrion rifiuta. Poi Catelyn accusa Tyrion di aver cercato di far uccidere suo figlio Bran e, con l’aiuto di alcuni uomini presenti nella locanda, lo prende prigioniero. Marillion assiste alla scena.',
@@ -12087,7 +12087,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [8, 57, 'the-hill-tribes'],
+      [8, 57],
       {
         it: 'L’alleanza con i Lannister',
         en: 'The alliance with the Lannisters',
@@ -12124,7 +12124,7 @@ export const season1Chronicles = {
   ],
   'timett': [
     onScreen(
-      [8, 57, 'the-hill-tribes'],
+      [8, 57],
       { it: 'Gli Uomini Bruciati', en: 'The Burned Men' },
       {
         it: 'Timmet guida gli Uomini Bruciati, uno dei clan delle tribù delle colline. Quando [[shagga|Shagga]] e i Corvi di Pietra catturano [[tyrion-lannister|Tyrion Lannister]], Tyrion propone ai clan un’alleanza: combattere i nemici di Casa Lannister in cambio di armi, oro e indipendenza dal Nido dell’Aquila. Timmet accetta e scorta Tyrion all’accampamento dei Lannister insieme a Shagga e a [[chella|Chella]] delle Orecchie Nere. Lì Tyrion lo presenta al padre, [[tywin-lannister|Tywin]], che accetta l’alleanza.',
@@ -12132,7 +12132,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [8, 57, 'the-clans-at-the-inn'],
+      [8, 57],
       { it: 'La Mano Rossa', en: 'The Red Hand' },
       {
         it: 'Timmet figlio di Timmet è il più temuto degli Uomini Bruciati, il più imprevedibile e feroce dei clan delle Montagne della Luna. Nel rito che li fa uomini, gli Uomini Bruciati si bruciano un dito o un capezzolo; Timmet si è bruciato un occhio, e per questo lo chiamano Mano Rossa. Con i suoi uomini segue [[tyrion-lannister|Tyrion Lannister]] all’accampamento del padre, [[tywin-lannister|lord Tywin]], insieme ai Corvi di Pietra di [[shagga|Shagga]] e alle Orecchie Nere di [[chella|Chella]].',
@@ -12150,7 +12150,7 @@ export const season1Chronicles = {
   ],
   'chella': [
     onScreen(
-      [8, 57, 'the-hill-tribes'],
+      [8, 57],
       { it: 'Le Orecchie Nere', en: 'The Black Ears' },
       {
         it: 'Chella guida le Orecchie Nere, una delle tribù delle colline. Quando [[tyrion-lannister|Tyrion Lannister]] promette ai clan armi e indipendenza dal Nido dell’Aquila, Chella si unisce a [[shagga|Shagga]] dei Corvi di Pietra e a [[timett|Timmet]] degli Uomini Bruciati e accompagna Tyrion e il mercenario [[bronn|Bronn]] all’accampamento dei Lannister. Lì il padre di Tyrion, [[tywin-lannister|Tywin]], accetta di rispettare il patto che il figlio ha stretto con loro.',
@@ -12158,7 +12158,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [8, 57, 'the-clans-at-the-inn'],
+      [8, 57],
       { it: 'La collana di orecchie', en: 'The necklace of ears' },
       {
         it: 'Chella guida le Orecchie Nere, il clan delle Montagne della Luna che prende le orecchie dei nemici sconfitti. È una donna piccola e scura, e porta una collana di quarantasei orecchie; dice che i suoi figli ne hanno prese cinquanta. Con le sue Orecchie Nere segue [[tyrion-lannister|Tyrion Lannister]] all’accampamento del padre, [[tywin-lannister|lord Tywin]], insieme ai Corvi di Pietra di [[shagga|Shagga]] e agli Uomini Bruciati di [[timett|Timmet]].',
@@ -12178,7 +12178,7 @@ export const season1Chronicles = {
   // Winterfell and the North (#1361).
   'eddard-stark': [
     inBooks(
-      [1, 2, 'the-man-who-passes-the-sentence'],
+      [1, 2],
       {
         it: 'Chi pronuncia la sentenza',
         en: 'The man who passes the sentence',
@@ -12335,7 +12335,7 @@ export const season1Chronicles = {
       },
     ),
     inBoth(
-      [9, 66, 'before-the-great-sept'],
+      [9, 66],
       { it: 'La promessa infranta', en: 'The broken promise' },
       {
         it: 'Sansa assiste al giudizio di suo padre sui gradini del Grande Tempio di Baelor. [[eddard-stark|Eddard]] confessa il tradimento e riconosce [[joffrey-baratheon|Joffrey]] come re. Ma Joffrey, nonostante la promessa di clemenza fatta a Sansa, ordina la morte di Eddard. Sansa urla, e ser [[ilyn-payne|Ilyn Payne]] decapita Eddard.',
@@ -12843,7 +12843,7 @@ export const season1Chronicles = {
       },
     ),
     inBoth(
-      [3, 23, 'the-dancing-master'],
+      [3, 23],
       { it: 'Il maestro di danza', en: 'The dancing master' },
       {
         it: 'Ad Approdo del Re Arya è ancora in lite con [[sansa-stark|Sansa]] per quanto è successo lungo la strada. Suo padre [[eddard-stark|Eddard]] trova Ago e, invece di toglierle la spada, gliela lascia e le trova un maestro: [[syrio-forel|Syrio Forel]], che era il primo spadaccino di Braavos. Syrio comincia a insegnarle a combattere con una lama leggera.',
@@ -13774,7 +13774,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [1, 2, 'the-man-who-passes-the-sentence'],
+      [1, 2],
       { it: 'La giustizia del lord', en: 'A lord’s justice' },
       {
         it: 'Per la prima volta il padre, lord [[eddard-stark|Eddard]], porta Bran ad assistere a un’esecuzione: quella di un disertore dei Guardiani della notte. [[theon-greyjoy|Theon]] porta a Eddard la spada, e [[jon-snow|Jon]] dice a Bran di non distogliere lo sguardo. Bran guarda il padre tagliare la testa all’uomo con un solo colpo. Sulla via del ritorno Eddard gli spiega che chi pronuncia la condanna deve eseguirla di persona. Poi [[robb-stark|Robb]] e Jon trovano una meta-lupa morta con un pezzo di corno di cervo in gola, e i suoi cuccioli. Quando Theon propone di ucciderli, Bran protesta. Eddard lascia ai figli i cuccioli, purché li allevino da soli.',
@@ -13846,7 +13846,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [10, 67, 'his-father-in-the-crypts'],
+      [10, 67],
       { it: 'Il padre nelle cripte', en: 'His father in the crypts' },
       {
         it: 'Bran sogna che il corvo con tre occhi lo porta nelle cripte, dove c’è il padre [[eddard-stark|Eddard]]. Il maestro [[luwin|Luwin]] decide di mostrargli che lì non c’è nessuno, e [[osha|Osha]] porta Bran in braccio. Davanti alla tomba preparata per Eddard, [[shaggydog|Cagnaccio]] balza fuori e azzanna il braccio di Luwin, finché [[summer-direwolf|Estate]] non allontana Cagnaccio. Il fratello [[rickon-stark|Rickon]] è lì: ha fatto lo stesso sogno. Nella torre del maestro, Luwin parla ai ragazzi dei Figli della Foresta. Poi arriva un corvo, e Luwin legge la notizia della morte di Eddard.',
@@ -14164,7 +14164,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [10, 67, 'his-father-in-the-crypts'],
+      [10, 67],
       { it: 'Il padre sta tornando', en: 'Father is coming home' },
       {
         it: 'Rickon sogna il padre [[eddard-stark|Eddard]] nelle cripte e ci scende con [[shaggydog|Cagnaccio]]. Quando il maestro [[luwin|Luwin]] porta lì il fratello [[bran-stark|Bran]], Cagnaccio azzanna il braccio del maestro. Rickon esce dalla tomba preparata per Eddard e dice a Luwin di lasciare stare il padre: lo ha visto la notte prima, e sta tornando a casa. Rickon non vuole che Cagnaccio stia alla catena. Segue gli altri nella torre del maestro, dove un corvo porta la notizia della morte di Eddard.',
@@ -14671,7 +14671,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [10, 67, 'the-dream-of-the-crypts'],
+      [10, 67],
       { it: 'La lettera dalla capitale', en: 'The letter from the capital' },
       {
         it: '[[robb-stark|Robb]] è partito per la guerra e ha lasciato Luwin a occuparsi di [[bran-stark|Bran]]. Bran sogna che il padre [[eddard-stark|Eddard]] sia nelle cripte e ci scende con [[osha|Osha]], dove trova il fratello [[rickon-stark|Rickon]], che ha fatto lo stesso sogno. Quando i ragazzi escono, Luwin li aspetta con una lettera in mano. Dal suo sguardo capiscono che Eddard è morto, e Luwin dà loro la notizia.',

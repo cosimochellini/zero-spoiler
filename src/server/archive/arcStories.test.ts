@@ -269,36 +269,16 @@ describe('an arc page’s stories', () => {
   )
 
   it.each([
-    [
-      'en',
-      'Before the Great Sept',
-      [
-        'The broken promise',
-        'No mercy',
-        'Ice',
-        'Held back in the crowd',
-        'The confession at the Sept',
-      ],
-    ],
-    [
-      'it',
-      'Davanti al Grande Tempio',
-      [
-        'La promessa infranta',
-        'Nessuna pietà',
-        'Ghiaccio',
-        'Trattenuta tra la folla',
-        'La confessione al Tempio',
-      ],
-    ],
+    ['en', 'Before the Great Sept', ['Ice', 'Held back in the crowd']],
+    ['it', 'Davanti al Grande Tempio', ['Ghiaccio', 'Trattenuta tra la folla']],
   ] as const)(
-    'tells a Game of Thrones scene six chronicles title apart once (%s)',
+    'tells a Game of Thrones scene three chronicles title apart once (%s)',
     (locale, shown, others) => {
       // Episode 9 and chapter 66, Arya V (Game of Thrones Wiki, "Baelor";
       // Ice and Fire Wiki, Arya V): Eddard confesses before the Great Sept
       // of Baelor and Ser Ilyn beheads him. Eddard's telling is the first
-      // filed; Sansa, Joffrey, Ilyn, Yoren and Cersei tell it too. Arya's
-      // telling stands apart: it adds her climb onto Baelor's statue. A
+      // filed; Ilyn and Yoren tell it too. Sansa's, Arya's, Joffrey's and
+      // Cersei's stand apart: each tells a beat Eddard's leaves out. A
       // book reader has no season page, so the home page gathers it there.
       const storiesOf = (bookmark: NonNullable<Bookmark>): ArcStory[] => {
         const r = readerFor(THRONES, bookmark, locale)
@@ -310,14 +290,7 @@ describe('an arc page’s stories', () => {
         const stories = storiesOf(bookmark)
 
         expect(subjectsOf(titled(stories, shown))).toStrictEqual([
-          [
-            'eddard-stark',
-            'sansa-stark',
-            'cersei-lannister',
-            'joffrey-baratheon',
-            'ilyn-payne',
-            'yoren',
-          ],
+          ['eddard-stark', 'ilyn-payne', 'yoren'],
         ])
         for (const title of others) {
           expect(titled(stories, title), title).toStrictEqual([])
