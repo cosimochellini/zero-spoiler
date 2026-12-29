@@ -136,20 +136,26 @@ relationship cards at the same chapter or episode that tell the same claim. Grep
 its wrong words, English and Italian, at the SHA:
 
 ```sh
-/usr/bin/git grep -n -i '<wrong words>' <sha> -- 'src/data/series/<series>/records/*.chronicle.ts' 'src/data/series/<series>/records/*.relationships.ts'
+/usr/bin/git grep -n -i -F -e '<EN words>' -e '<IT words>' <sha> -- 'src/data/series/<series>/records/*.chronicle.ts' 'src/data/series/<series>/records/*.relationships.ts'
 ```
 
-Keep the hits at the finding's pair (a card by its entry in its owner's
-timeline), diff or no diff, and list each in that finding's exact fix as
-`file:line` with its IT and EN wording.
+Copy the words from the file at the SHA (the prose uses `’`). Add one `-e` for
+each other way to say the claim, including the names or number it turns on. Read
+each hit at that chapter or episode for the claim.
+
+Keep every hit that shares the finding's chapter or its episode. A card counts
+when any timeline entry at that chapter or episode lists it, or carries it there
+from an earlier entry. Keep hits with or without a diff line. List each in that
+finding's exact fix as `file:line` with the IT and EN wording to use there.
 
 ## Final message
 
 The final message is the answer itself: either the findings table or the line
 **no findings**, followed by the counts and the unverified items. It is complete
 when every in-scope story and step has been through every check that applies,
-every fact-correcting finding lists its sibling hits or says `siblings: none`,
-and the counts say so. The table has one row per finding, worst first:
+every fact-correcting finding lists its sibling hits, or says `siblings: none`
+with the patterns searched, and the counts say so. The table has one row per
+finding, worst first:
 
 | story | severity | problem | evidence | exact fix |
 | ----- | -------- | ------- | -------- | --------- |
