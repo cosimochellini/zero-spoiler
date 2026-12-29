@@ -11575,6 +11575,28 @@ describe.each(LOCALES)(
       )
     })
 
+    // #2506: Paxter Redwyne's cards, the books' alone.
+    it('opens Paxter Redwyne’s cards at their chapters', () => {
+      const summary = (person: string, at: number): string | undefined =>
+        wordsOf(['paxter-redwyne', person], ch(at), locale)?.summary
+      const admiral = { en: 'king’s admiral', it: 'ammiraglio del re' }[locale]
+      const hand = { en: 'now Hand', it: 'ora Primo Cavaliere' }[locale]
+      const killed = { en: 'Varys killed him', it: 'Varys lo ha ucciso' }[
+        locale
+      ]
+
+      for (const person of ['cersei-lannister', 'jaime-lannister']) {
+        expect(people('paxter-redwyne', ch(241))).not.toContain(person)
+        expect(people('paxter-redwyne', ch(242))).toContain(person)
+      }
+      expect(summary('kevan-lannister', 325) ?? '').not.toContain(admiral)
+      expect(summary('kevan-lannister', 326)).toContain(admiral)
+      expect(summary('mace-tyrell', 325) ?? '').not.toContain(hand)
+      expect(summary('mace-tyrell', 326)).toContain(hand)
+      expect(summary('kevan-lannister', 343)).not.toContain(killed)
+      expect(summary('kevan-lannister', 344)).toContain(killed)
+    })
+
     it.each([
       'aurane-waters',
       'balman-byrch',
@@ -11585,6 +11607,7 @@ describe.each(LOCALES)(
       'orton-merryweather',
       'osmund-kettleblack',
       'osney-kettleblack',
+      'paxter-redwyne',
       'taena-merryweather',
     ])('keeps %s off show pages', (owner) => {
       expect(

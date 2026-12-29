@@ -5835,7 +5835,8 @@
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_16",
-          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_54"
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_54",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Epilogue"
         ]
       }
     },

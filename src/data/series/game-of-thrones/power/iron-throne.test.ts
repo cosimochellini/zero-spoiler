@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
+import { BODIES } from '~/data/series/game-of-thrones/power'
 import type { Bookmark } from '~/lib/progress/episode'
 import { factionIndex, factionPage } from '~/server/archive/factions.server'
 import { characterPage } from '~/server/archive/pages.server'
@@ -154,6 +155,11 @@ describe('the Iron Throne and the small council', () => {
     [episode(73), EP_BELLS],
   ] as const)('holds its seats at %o', (at, seats) => {
     expect(seatsAt(at)).toStrictEqual(seats)
+  })
+
+  // The page's order (#2504): the throne first; later bodies follow.
+  it('comes first on the page', () => {
+    expect(BODIES[0]?.id).toBe('iron-throne')
   })
 
   it('opens nowhere before the small council is named', () => {

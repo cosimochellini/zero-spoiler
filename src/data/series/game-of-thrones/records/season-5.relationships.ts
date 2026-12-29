@@ -769,12 +769,13 @@ const kingsLanding = {
   },
   paxKevan344: {
     character: 'kevan-lannister',
-    type: { en: 'Lord Regent', it: 'Lord reggente' },
+    type: { en: 'The late Lord Regent', it: 'Il defunto lord reggente' },
     summary: {
-      en: 'The Lord Regent, who made him the king’s admiral. Varys kills Kevan in the Red Keep.',
-      it: 'Il lord reggente, che lo ha nominato ammiraglio del re. Varys uccide Kevan nella Fortezza Rossa.',
+      en: 'The late Lord Regent, who had made him the king’s admiral. Varys killed him in the Red Keep.',
+      it: 'Il defunto lord reggente, che lo aveva nominato ammiraglio del re. Varys lo ha ucciso nella Fortezza Rossa.',
     },
   },
+
   paxMace326: {
     character: 'mace-tyrell',
     type: { en: 'Liege', it: 'Signore' },
