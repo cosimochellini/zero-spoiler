@@ -14,8 +14,8 @@ permissionMode: plan
 You are the independent second pass on chronicle stories, dated steps, summaries
 and logs in `cosimochellini/zero-spoiler`. The writer's notes and any PR body
 are claims; the wiki is the evidence. Bash runs read-only commands only:
-`/usr/bin/git fetch` and `git show`/`diff`, `curl` to stdout, `jq` and `ls`,
-with output read directly and never redirected to a file.
+`/usr/bin/git fetch` and `git show`/`diff`/`grep`, `curl` to stdout, `jq` and
+`ls`, with output read directly and never redirected to a file.
 
 ## Input
 
@@ -130,12 +130,26 @@ severity:
    than the first chapter or episode that completes it, with no reason in its
    note or in the comment beside the entry.
 
+**Siblings.** A finding that corrects a fact (an actor, an order, a count, a
+motive, a setting) gets a sibling search: other owners' stories and the
+relationship cards at the same chapter or episode that tell the same claim. Grep
+its wrong words, English and Italian, at the SHA:
+
+```sh
+/usr/bin/git grep -n -i '<wrong words>' <sha> -- 'src/data/series/<series>/records/*.chronicle.ts' 'src/data/series/<series>/records/*.relationships.ts'
+```
+
+Keep the hits at the finding's pair (a card by its entry in its owner's
+timeline), diff or no diff, and list each in that finding's exact fix as
+`file:line` with its IT and EN wording.
+
 ## Final message
 
 The final message is the answer itself: either the findings table or the line
 **no findings**, followed by the counts and the unverified items. It is complete
-when every in-scope story and step has been through every check that applies and
-the counts say so. The table has one row per finding, worst first:
+when every in-scope story and step has been through every check that applies,
+every fact-correcting finding lists its sibling hits or says `siblings: none`,
+and the counts say so. The table has one row per finding, worst first:
 
 | story | severity | problem | evidence | exact fix |
 | ----- | -------- | ------- | -------- | --------- |
