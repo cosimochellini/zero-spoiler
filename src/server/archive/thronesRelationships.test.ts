@@ -1806,6 +1806,9 @@ describe.each(LOCALES)(
       // "Mockingbird" (37), #2514: the show's season 1 officer is unnamed.
       expect(projected('othell-yarwyck', ep(36), locale)).toStrictEqual([])
       expect(people('othell-yarwyck', ep(37))).toContain('jon-snow')
+      // The choosing (42): Othell counts the votes, and Sam's card opens.
+      expect(people('othell-yarwyck', ep(41))).not.toContain('samwell-tarly')
+      expect(people('othell-yarwyck', ep(42))).toContain('samwell-tarly')
       // Othell's first book cards are the choosing of Jon XII (223, #1768),
       // none of them the oath.
       expect(projected('othell-yarwyck', ch(222), locale)).toStrictEqual([])

@@ -3760,9 +3760,9 @@ export const season1Chronicles = {
     // named on screen.
     onScreen(
       [37, 223],
-      { it: 'La galleria', en: 'The tunnel' },
+      { it: 'Il tunnel', en: 'The tunnel' },
       {
-        it: 'A una riunione dei Guardiani della notte, [[jon-snow|Jon Snow]] propone di sigillare la galleria di Castello Nero con ghiaccio e pietre prima che arrivi l’esercito di [[mance-rayder|Mance Rayder]]. [[alliser-thorne|Alliser Thorne]], Lord Comandante facente funzione, ricorda a Jon che è un attendente e che la galleria spetta ai costruttori, poi chiede il parere di Othell Yarwyck, il Primo Costruttore. Othell si schiera a malincuore con Alliser: i Guardiani possono difendere la galleria.',
+        it: 'A una riunione dei Guardiani della notte, [[jon-snow|Jon Snow]] propone di sigillare il tunnel di Castello Nero con ghiaccio e pietre prima che arrivi l’esercito di [[mance-rayder|Mance Rayder]]. [[alliser-thorne|Alliser Thorne]], Lord Comandante facente funzione, ricorda a Jon che è un attendente e che il tunnel spetta ai costruttori, poi chiede il parere di Othell Yarwyck, il Primo Costruttore. Othell si schiera a malincuore con Alliser: i Guardiani possono difendere il tunnel.',
         en: 'At a meeting of the Night’s Watch, [[jon-snow|Jon Snow]] proposes sealing the tunnel of Castle Black with ice and rock before the army of [[mance-rayder|Mance Rayder]] arrives. [[alliser-thorne|Alliser Thorne]], the acting Lord Commander, reminds Jon that he is a steward and that the tunnel is the builders’ charge, then asks Othell Yarwyck, the First Builder, for his view. Othell reluctantly sides with Alliser: the Watch can defend the tunnel.',
       },
     ),

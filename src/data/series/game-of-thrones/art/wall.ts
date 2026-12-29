@@ -593,7 +593,8 @@ const QUILL = {
  * the stewards who counts the Watch's stores, at Castle Black from "The
  * Wars to Come" (episode 41) and at the Lord Commander's table in Tyrion
  * III (chapter 22). Neither medium shows him with a ledger: it is the
- * steward's work, a declared B. The accent is the quill.
+ * steward's work, a declared B. The show tells his office from “Kill the
+ * Boy” (episode 45). The accent is the quill.
  */
 const LEDGER: Stroke[] = [
   ...OPEN_LEDGER,

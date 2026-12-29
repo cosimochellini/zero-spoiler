@@ -1745,7 +1745,7 @@ export const GAME_OF_THRONES_SOURCES = {
   },
   'othell-yarwyck': {
     '37:49': {
-      source: `${SHOW}Othell_Yarwyck`,
+      source: WALL_AGOT_48,
       note: 'Book only since #2514, at the show gate (episode 37): the First Builder, among the officers at the induction (the Ice and Fire Wiki’s Othell page for Jon VI, site 49), and Halder sent to the builders (Jon VI). The show’s season 1 officer is never named on screen (Mockingbird, Behind the scenes), so the story no longer reads in the show. Corrected after review: the vows are left out, since the Jon VI synopsis on A Wiki of Ice and Fire sends Bowen Marsh, not Othell, to the grove.',
     },
     '37:223': {
