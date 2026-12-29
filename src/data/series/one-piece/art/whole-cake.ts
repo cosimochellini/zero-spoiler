@@ -213,38 +213,6 @@ const PRETZEL: Stroke[] = [
 ]
 
 /**
- * The great biscuit shield his armour carries, in three quarters: the
- * scalloped edge, the thickness turning away and hatched, the docking holes.
- */
-const CRACKER_SHIELD: Stroke[] = [
-  {
-    d: 'M28 64 q4 -5 8 0 q4 -5 8 0 q4 -5 8 0 q4 -5 8 0 q4 -5 8 0 q4 -5 8 0 q4 -5 8 0 L94 58 M28 64 q-5 4 0 8 q-5 4 0 8 q-5 4 0 8 q-5 4 0 8 q-5 4 0 8 q-5 4 0 8 q-5 4 0 8 q-5 4 0 8 q-5 4 0 8 q-5 4 0 8 q-5 4 0 8 M28 152 q4 5 8 0 q4 5 8 0 q4 5 8 0 q4 5 8 0 q4 5 8 0 q4 5 8 0 q4 5 8 0 L94 146',
-  },
-  { d: 'M84 64 V152 M94 58 V146', role: 'soft' },
-  {
-    d: 'M86 74 l6 -6 M86 94 l6 -6 M86 114 l6 -6 M86 134 l6 -6',
-    role: 'ambient',
-  },
-  {
-    d: dots([
-      [40, 80],
-      [56, 80],
-      [72, 80],
-      [40, 100],
-      [56, 100],
-      [72, 100],
-      [40, 120],
-      [56, 120],
-      [72, 120],
-      [40, 138],
-      [56, 138],
-      [72, 138],
-    ]),
-    role: 'soft',
-  },
-]
-
-/**
  * Niji's earphones set down in three quarters, without their shadow: the
  * band arching over, the near cup with its depth hatched, the far cup turned
  * away, and the horn standing up off each cup (the accent).
@@ -763,12 +731,24 @@ export const wholeCakeArt = {
   // Scar, fangs and striped mane (ep. 761).
   'nekomamushi': [...NEKOMAMUSHI_HEAD, shadow(80, 188, 47)],
 
-  // The two diamond-shaped panels he wears on his back, quartered, the
-  // far halves hatched for the dark blue they alternate with, the right one
-  // turned a little away; in front of them the purple nio-dasuki tied on his
-  // back in a great knot (the accent), its two ends hanging. He wears both
-  // from his first pages on Zou, at 768 (ch. 817). Stage: the scroll at 1004.
-  'raizo': [...RAIZO_PANELS, ...RAIZO_KNOT, shadow(80, 176, 56)],
+  // Six tufts and the crescent scar on Zou (768), before the scroll at 1004.
+  'raizo': [
+    {
+      d: 'M22 89Q10 59 45 42L69 38L80 15L88 38Q145 43 139 90L148 107L117 123L114 157H47L43 124L11 108Z M28 74L4 58L31 62L8 30L45 49L29 12L61 41M132 74L156 58L129 62L152 30L115 49L131 12L99 41',
+    },
+    {
+      d: 'M30 76L54 74L46 66L73 84L48 81L55 87ZM130 76L106 74L114 66L87 84L112 81L105 87ZM40 91Q49 106 64 92M96 92Q111 106 120 91M72 91L65 112H96L88 92',
+    },
+    {
+      d: 'M67 48Q78 64 94 47Q87 76 67 48Z M51 121Q79 130 109 121L104 143H56Z M68 126V143M80 127V143M92 126V143',
+      role: 'accent',
+    },
+    {
+      d: 'M25 108L42 103M117 103L135 108M44 153L21 171L61 176M115 153L141 171L99 176',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
+  ],
 
   // Whole Cake Island from the sea: a gathering of frosted cakes on the
   // shore, the tall tiered chateau in the middle with the cream running down
@@ -915,10 +895,24 @@ export const wholeCakeArt = {
     shadow(80, 188, 47),
   ],
 
-  // The great biscuit shield his armour carries, thick in three quarters
-  // with the edge turning away, and the long sword Pretzel crossed behind
-  // it, its round guard as the accent. He first comes on with both at 796.
-  'charlotte-cracker': [...PRETZEL, ...CRACKER_SHIELD, shadow(80, 182, 56)],
+  // Only the horned helmet and beard of the armour (796). It splits at 799.
+  'charlotte-cracker': [
+    {
+      d: 'M33 90Q27 37 80 35Q132 38 127 90L119 115L80 177L39 118Z M38 79Q78 54 122 79M37 56Q9 55 6 18Q27 40 51 43M121 56Q151 55 154 18Q133 40 109 43',
+    },
+    {
+      d: 'M44 80L68 88L52 91M92 88L116 80L109 91M74 78L60 109L98 108L85 78M56 117L103 116M53 67L62 105M45 87L63 81',
+    },
+    {
+      d: 'M61 37L43 14Q79 0 117 14L99 37ZM74 35L69 10M87 35L93 10M36 66Q79 41 125 66',
+      role: 'accent',
+    },
+    {
+      d: 'M62 125L80 158L94 126M79 123V144M42 126L14 148L27 170L54 157M117 126L146 148L133 170L106 157',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
+  ],
 
   // Two of her mirrors standing on their rims in three quarters, the far one
   // smaller, each frame's edge turning away and hatched, a glint across the
@@ -1579,36 +1573,23 @@ export const wholeCakeArt = {
     shadow(80, 184, 64),
   ],
 
-  // An elephant's trunk raised out of the sea, spraying water that falls back
-  // as rain, with a fish tumbling down in it.
+  // The torn ears and deep eye sockets above the tusks (755).
   'zunesha': [
-    { d: 'M34 160 C34 116 56 80 94 64 C106 58 118 58 124 66' },
-    { d: 'M58 160 C60 124 78 96 104 84 C112 80 120 80 124 74' },
-    { d: 'M124 66 C130 68 130 74 124 74', role: 'soft' },
     {
-      d: 'M44 132 l12 4 M52 110 l12 6 M66 90 l10 8 M84 76 l6 10',
-      role: 'soft',
+      d: 'M47 89Q38 40 57 23Q80 10 104 24Q124 44 112 90M47 43Q14 16 6 49L10 90L17 84L16 108L34 124L45 103M112 43Q146 19 154 49L151 87L142 80L144 104L126 122L114 99',
     },
     {
-      d: 'M126 64 C130 32 148 22 156 42 M122 62 C114 30 92 20 80 36',
+      d: 'M47 76Q30 123 8 130Q39 132 59 94M112 76Q131 123 152 130Q119 131 101 94M59 83Q70 115 61 146C49 184 118 186 121 143L108 139Q89 169 91 137L102 82',
+    },
+    {
+      d: 'M50 63Q61 58 68 74Q52 80 50 63ZM92 74Q99 58 110 63Q109 80 92 74Z',
       role: 'accent',
     },
     {
-      d: dots([
-        [150, 60],
-        [156, 78],
-        [146, 96],
-        [82, 52],
-        [76, 70],
-        [92, 44],
-      ]),
-      role: 'accent',
-    },
-    {
-      d: 'M112 118 q14 -10 26 0 q-12 10 -26 0 z M138 118 l8 -6 v12 z',
+      d: 'M60 38Q80 29 100 38M58 48Q79 40 102 48M73 87H88M75 100H94M70 115H87M72 131H84M68 149L81 153M80 164L84 156M20 50L32 96M139 50L129 95',
       role: 'soft',
     },
-    ...SEA,
+    shadow(80, 188, 46),
   ],
   // His black musketeer's hat in three quarters, the broad brim showing its
   // thickness and the crown hatched, the curly plume as the accent. No

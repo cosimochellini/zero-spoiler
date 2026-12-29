@@ -964,36 +964,23 @@ export const summitWarArt = {
     },
     shadow(80, 188, 49),
   ],
-  // His pillar stood on end, long and six-sided, in 3/4 with the far
-  // face hatched and a few cracks in the near one, his big bead necklace
-  // draped over the top in his colour. He carries it on his shoulder at
-  // Sabaody in episode 392. His power swells the beads at 401, in
-  // `summitWarRedrawn`.
+  // The beads at Sabaody (392), before his power changes their scale (401).
   'urouge': [
-    ...UROUGE_PILLAR,
-    { d: 'M54 42 V168 L80 176 L106 168 V42 M80 48 V176' },
     {
-      d: beads(
-        [
-          [52, 50],
-          [52, 62],
-          [54, 74],
-          [58, 86],
-          [64, 96],
-          [72, 103],
-          [81, 106],
-          [90, 103],
-          [98, 96],
-          [104, 86],
-          [107, 74],
-          [108, 62],
-          [108, 50],
-        ],
-        4,
-      ),
+      d: 'M28 75Q22 18 79 15Q137 16 131 75L124 121L111 117L105 140L93 135L81 151L67 135L53 140L48 118L34 122Z M31 72L44 108L61 124H99L117 106L129 73',
+    },
+    {
+      d: 'M40 68Q55 58 70 74M89 74Q110 58 120 68M77 73L66 86L91 87M43 88Q80 109 117 88Q82 152 43 88ZM55 102Q80 112 106 102M100 25L98 59M92 34L106 36M92 45L105 47',
+    },
+    {
+      d: 'M18 146a12 12 0 1 0 24 0a12 12 0 1 0 -24 0 M41 161a12 12 0 1 0 24 0a12 12 0 1 0 -24 0 M68 168a12 12 0 1 0 24 0a12 12 0 1 0 -24 0M95 161a12 12 0 1 0 24 0a12 12 0 1 0 -24 0M118 146a12 12 0 1 0 24 0a12 12 0 1 0 -24 0',
       role: 'accent',
     },
-    shadow(80, 186, 46),
+    {
+      d: 'M41 43Q71 28 91 34M34 126Q13 116 5 88L24 99M124 126Q147 115 155 88L136 99',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // Bege. A low fedora, a narrow beard under the heavy chin and a cigar tucked into the profile.

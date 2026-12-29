@@ -1360,65 +1360,59 @@ export const eastBlueArt = {
     ...SEA.slice(2),
   ],
 
-  // Her window in the mansion, open: the wall turned a little, the depth of
-  // the jamb in shade, both casements swung out and the curtain drawn back to
-  // one side as the episode 9 frames show them, the sill, and the branch
-  // outside where Usopp sits to tell her his stories (chapter 24, episode 9).
+  // The shoulder-length hair at the window in Syrup Village.
   'kaya': [
-    { d: 'M48 56 L104 64 V132 L48 138 Z' },
-    { d: 'M48 56 L56 62 V132 M56 62 L104 68', role: 'soft' },
     {
-      d: 'M48 70 l8 -4 M48 84 l8 -4 M48 98 l8 -4 M48 112 l8 -4 M48 126 l8 -4',
-      role: 'ambient',
+      d: 'M17 155Q29 133 25 86Q17 12 77 13Q140 7 134 82Q126 139 143 156L108 149L97 136M19 154L50 149L63 136',
     },
-    { d: 'M48 56 L28 46 V146 L48 138' },
-    { d: 'M38 51 V142 M28 96 L48 97', role: 'soft' },
-    { d: 'M104 64 L120 58 V138 L104 132' },
-    { d: 'M112 61 V135 M104 98 L120 98', role: 'soft' },
     {
-      d: 'M58 64 C76 68 92 70 102 70 C92 76 82 90 78 108 C76 116 72 120 66 120 C70 126 68 130 62 132',
+      d: 'M26 96Q57 76 63 42L67 67Q78 55 83 32Q99 65 128 79 M39 109Q34 131 25 141M119 107Q119 131 132 141',
       role: 'accent',
     },
     {
-      d: 'M66 68 C70 86 66 104 70 118 M76 69 C80 84 78 100 76 112',
+      d: 'M42 82Q45 125 81 135Q113 125 119 76 M48 73Q54 66 66 72M94 69Q103 61 114 66',
+    },
+    { d: 'M48 88Q58 75 70 87Q59 104 48 88M90 84Q101 71 113 82Q102 99 90 84' },
+    {
+      d: 'M58 84V92M101 80V88M79 97L77 102M68 113Q80 121 94 111',
       role: 'soft',
     },
-    { d: 'M40 138 L112 132 L118 136 L44 143 Z' },
-    { d: 'M44 143 V148 L118 141 V136', role: 'soft' },
     {
-      d: 'M160 156 C146 155 132 159 118 170 M146 156.4 C148 148 150 144 154 140',
-      role: 'ambient',
+      d: 'M65 129L64 144L40 159L16 166M95 128L97 144L119 159L142 166M52 153Q80 192 108 152',
     },
     {
-      d: 'M134 160.6 C128 154 129 146 135 142 C138 149 138 155 134 160.6 Z M154 140 C148 136 148 128 152 122 C156 128 156 134 154 140 Z',
-      role: 'ambient',
+      d: 'M35 69Q35 38 59 28M95 23Q118 29 123 55M51 112L49 138M109 116L111 135',
+      role: 'soft',
     },
+    shadow(80, 188, 48),
   ],
-  // The Cat Claws: one black glove, its far half in shade, the fingers bent
-  // over the knuckles, a full-length blade from the tip of each finger and
-  // the thumb, and the cuff open below. He takes them out of a bag to cut
-  // Merry down in episode 12 (chapter 28).
+  // The butler at Kaya’s house in Syrup Village.
   'kuro': [
     {
-      d: 'M45.3 115.7 Q22.8 99.7 3.7 87.8 Q20.2 104.2 42.7 120.3 M58.3 96.8 Q42.1 60.5 27.5 31.6 Q37.5 63 53.7 99.2 M72.6 91.5 Q68.3 52.1 63.4 20.1 Q63.2 53 67.4 92.5 M88.6 92.4 Q96.8 53.5 102 21.5 Q91.6 52.8 83.4 91.6 M102.3 99.1 Q122.1 64.7 137 35.9 Q117.4 62.5 97.7 96.9',
+      d: 'M32 79L23 38L9 16L52 22L39 8L117 18Q145 21 125 76L109 45L83 57L48 39Z',
+    },
+    {
+      d: 'M32 72L43 114L80 146L116 112L125 69 M34 78Q17 66 23 90L41 103M124 76Q145 65 135 89L119 102',
+    },
+    {
+      d: 'M35 74L72 80L69 96L40 92ZM89 80L126 73L121 91L91 96ZM72 84H89',
       role: 'accent',
     },
     {
-      d: 'M50 104 C50 96 62 92 64 98 M64 98 C64 88 76 86 78 94 M78 94 C80 86 92 88 92 96 M92 96 C96 90 106 94 104 102',
-    },
-    { d: 'M50 104 C48 118 50 136 58 148 H100 C106 134 108 118 104 102' },
-    { d: 'M50 116 C42 114 38 118 40 124 C42 128 48 128 51 126', role: 'soft' },
-    {
-      d: 'M79.6 112.7 L84.1 104.9 M79.5 126.9 L92.1 105 M79.6 140.7 L100.2 105 M86.4 142.9 L100.3 118.9 M94.4 143 L98.2 136.5',
-      role: 'ambient',
-    },
-    {
-      d: 'M64 98 C66 104 66 112 64 120 M78 94 V118 M92 96 C90 104 90 112 92 120',
+      d: 'M50 82L65 86M95 85L112 81M81 87L75 109L86 109M66 119L99 115',
       role: 'soft',
     },
-    { d: 'M57 148 C64 153 94 153 101 148 M57 148 L56 166 M101 148 L102 166' },
-    { d: 'M56 166 C56 162 102 162 102 166 C102 171 56 171 56 166 Z' },
-    shadow(80, 182, 40),
+    {
+      d: 'M47 124L68 154L51 150Q36 146 41 160Q48 169 53 159L48 156M114 121L92 154L107 149Q124 143 119 157Q113 166 108 157L113 154',
+    },
+    {
+      d: 'M68 154L80 146L92 154L85 164L89 176H71L75 164ZM75 164H85M42 133L8 156L50 175M120 133L152 155L111 175',
+    },
+    {
+      d: 'M35 29L54 32M60 25L82 31M81 24L102 27M104 30L123 30',
+      role: 'ambient',
+    },
+    shadow(80, 188, 48),
   ],
   // His ring mid-swing on its string, the edge of its thickness showing and its
   // path trailing behind it, over his heart-shaped glasses folded on the ground
@@ -1702,13 +1696,34 @@ export const eastBlueArt = {
   ],
 
   'zeff': [...ZEFF_HEAD, shadow(80, 188, 47)],
-  // The plate of rice Sanji brings him outside at 21, set back on the table,
-  // and in front of it his pair of tonfa laid side by side: each a long bar
-  // with a short handle across its end and an iron ball weighting the other,
-  // the balls hatched dark, the near one over the far. He breaks Pearl's
-  // iron shield with them in 27 (ch. 59), in the same arc. The plate goes
-  // cold at 29 and steams again at 1150, in `eastBlueRedrawn`.
-  'gin': [...GIN_RICE_SET_BACK, ...GIN_TONFA, shadow(80, 194, 62)],
+  // Striped headband, paired hoops and tired eyes at the Baratie.
+  'gin': [
+    {
+      d: 'M31 56L19 37L39 39L32 16L51 26L56 9L75 24L92 9L101 26L121 15L119 33L141 31L127 57',
+    },
+    {
+      d: 'M28 52Q74 27 131 53L127 74Q79 55 32 74ZM30 60Q77 39 129 61M31 67Q78 46 129 68',
+      role: 'accent',
+    },
+    {
+      d: 'M32 74L43 116L69 145L90 146L117 122L127 74M33 84Q7 67 24 103L40 109M124 84Q151 66 136 101L120 110',
+    },
+    {
+      d: `${circle(24, 105, 6)} ${circle(34, 112, 6)} ${circle(135, 104, 6)} ${circle(126, 112, 6)}`,
+      role: 'soft',
+    },
+    {
+      d: 'M43 79L70 85Q50 96 43 79ZM90 85L117 78Q109 96 90 85ZM46 92Q58 102 68 93M93 93Q107 102 115 91',
+    },
+    {
+      d: 'M80 86L70 109L83 111M61 123Q80 118 99 123M62 129L61 132M71 133L70 137M81 133V139M91 134L92 137M99 130L101 133',
+      role: 'soft',
+    },
+    {
+      d: 'M41 121L9 138L29 168L65 177L43 144M117 123L149 137L132 169L93 177L117 143',
+    },
+    shadow(80, 188, 49),
+  ],
 
   // His iron knuckle in his colour, four rings on a curved grip with a bolt
   // over each, its far end hatched; behind it, the soup he drops a fly into to
@@ -1788,40 +1803,28 @@ export const eastBlueArt = {
     { d: 'M106 144 l-1 30 M135 132 l10 36', role: 'ambient' },
     shadow(82, 184, 64),
   ],
-  // One shoulder plate of his gilded armour in his colour, turned so its face
-  // is away from us: the rivets along its ridge, the fur along its rim, its far
-  // side hatched, and the two gun barrels that slide out beneath it, smoking.
-  // He opens fire on the cooks with them in episode 22. The Daisenso the plates
-  // lock into at 28 (ch. 64) breaks in the same fight, so it is no stage (#2324).
+  // The bandaged head and gold pauldrons at the Baratie.
   'don-krieg': [
-    { d: 'M20 112 C14 66 56 34 104 38 C138 42 152 74 146 102', role: 'accent' },
-    { d: 'M20 112 C40 128 118 126 146 102', role: 'accent' },
-    { d: 'M30 82 C40 62 62 50 84 46', role: 'soft' },
-    { d: 'M34 104 C40 78 72 60 108 62 C124 64 136 72 140 84', role: 'soft' },
     {
-      d: dots([
-        [42, 90],
-        [58, 74],
-        [78, 66],
-        [100, 63],
-        [120, 68],
-      ]),
-      role: 'soft',
+      d: 'M36 65L41 29Q79 5 120 30L126 65L108 59L106 89L122 74L115 110L92 131L65 129L43 108L39 74L53 91L51 57Z',
+    },
+    { d: 'M41 39L124 55M40 50L120 32M57 25L122 43M67 52L97 57', role: 'soft' },
+    {
+      d: 'M53 67L71 77L58 78M89 76L106 65L102 76M80 74L69 93L88 95M55 99L104 98L94 114L65 113ZM63 106L97 105',
     },
     {
-      d: 'M24 118 q4 6 9 3 q4 6 9 3 q4 6 9 3 q4 6 9 3 q4 6 9 2 q4 6 9 1 q4 5 9 0 q4 5 9 -2 q4 4 9 -3 q4 3 9 -5 q4 2 7 -7',
-      role: 'soft',
+      d: 'M40 99L22 91L28 107L8 107L20 119L7 127M120 99L138 91L131 107L152 107L141 119L153 127',
     },
-    { d: 'M134 54 l10 -6 M140 70 l10 -6 M142 86 l8 -5', role: 'ambient' },
     {
-      d: 'M46 134 L126 142 M46 144 L124 152 M52 150 L126 166 M50 160 L122 176',
+      d: 'M5 132Q39 105 53 160L5 173ZM5 142L38 134M155 132Q121 105 107 160L155 173ZM155 142L123 134',
+      role: 'accent',
     },
-    { d: `${ellipse(126, 147, 3, 5)} ${ellipse(125, 171, 3, 5.5)}` },
+    { d: 'M53 134L80 150L108 133M60 148L80 162L100 149M60 163L80 176L99 164' },
     {
-      d: 'M132 140 q8 -6 12 2 q6 2 2 8 M132 166 q8 -4 12 2 q4 4 -2 8',
+      d: 'M16 154L21 148M26 153L31 147M131 152L136 147M141 154L146 148',
       role: 'ambient',
     },
-    shadow(84, 186, 50),
+    shadow(80, 188, 50),
   ],
   // His iron chest plate in 3/4, with rivets round the rim and the bars of
   // its face and the rim's thickness hatched. In front of it is one of his

@@ -435,39 +435,23 @@ export const fishManIslandArt = {
     { d: 'M-4 166 C40 160 120 162 164 168', role: 'ambient', dashed: true },
   ],
 
-  // His gold crown in 3/4, shaped like a tulip, its points in his colour,
-  // the inside and the far side hatched and one jewel on the band, and his
-  // gold trident standing beside it: the outer prongs curving out like a
-  // lyre and a heart-shaped scroll under the head, not his son's square
-  // one. He wears both when he rides down on his whale at 530.
+  // His tulip crown above the curls and round nose (530).
   'neptune': [
     {
-      d: 'M44 132 C42 124 42 114 44 104 C50 112 56 122 60 140 C62 124 70 110 78 100 C86 110 94 124 96 140 C100 122 106 112 112 104 C114 114 114 124 112 132',
+      d: 'M48 48Q18 37 25 68Q-2 80 17 102Q0 130 25 137Q18 161 51 156Q65 182 81 165Q109 181 116 156Q146 163 137 133Q161 124 144 100Q162 77 136 67Q138 35 109 46',
+    },
+    {
+      d: 'M52 51Q32 86 48 101M108 51Q130 80 112 101M46 74L68 79M93 79L116 73M55 84H59M101 84H105M64 96A16 13 0 1 0 96 96A16 13 0 1 0 64 96M67 104Q41 96 29 123Q58 125 80 111Q104 126 130 121Q117 97 93 105',
+    },
+    {
+      d: 'M51 54Q53 30 39 14L67 29L80 6L94 29L122 14Q107 34 110 54Z M51 43H109M74 32L80 24L86 32L80 40Z',
       role: 'accent',
     },
     {
-      d: 'M54 122 C58 114 62 110 66 106 C68 112 70 120 70 126 M86 126 C86 120 88 112 90 106 C94 110 98 114 102 122',
+      d: 'M62 126Q80 138 97 125M39 133Q32 145 50 146M64 145Q82 166 81 142M108 134Q129 144 109 147M30 78Q17 85 29 96M130 79Q143 88 130 96',
       role: 'soft',
     },
-    { d: 'M44 132 A34 8 0 0 0 112 132 M44 132 V160 A34 8 0 0 0 112 160 V132' },
-    { d: 'M78 148 l4 5 l-4 5 l-4 -5 Z', role: 'soft' },
-    { d: 'M46 148 C58 154 98 154 110 148', role: 'soft' },
-    {
-      d: 'M68 122 l4 -4 M74 126 l4 -4 M82 126 l4 -4 M98 140 l6 -3 M100 150 l6 -3 M100 160 l6 -3',
-      role: 'ambient',
-    },
-    { d: 'M128 190 V64 M134 190 V64' },
-    { d: 'M126 190 h10 v4 h-10 Z' },
-    {
-      d: 'M131 64 C122 60 120 50 126 48 C130 48 131 54 131 58 C131 54 132 48 136 48 C142 50 140 60 131 64',
-    },
-    {
-      d: 'M131 48 V16 M131 46 C120 46 116 38 116 22 M131 46 C142 46 146 38 146 22',
-    },
-    {
-      d: 'M131 8 L128 18 H134 Z M116 14 L113 24 H119 Z M146 14 L143 24 H149 Z',
-    },
-    shadow(90, 182, 56),
+    shadow(80, 188, 46),
   ],
   // His gold trident at a slant, long and thin as he carries it: three
   // straight prongs rising from a square-cornered crossbar, the middle one

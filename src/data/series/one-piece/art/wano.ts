@@ -237,14 +237,6 @@ const KURI_FLANKS: Stroke[] = [
   ...SEA.slice(1),
 ]
 
-/**
- * Kiku's gold clover guard, face on about (0, 0): four round lobes meeting
- * in the middle. Her drawing tips it with the blade, at two sizes for the
- * rim and the inner edge.
- */
-const KIKU_CLOVER =
-  'M-2.5 -2.5 A7 7 0 1 1 2.5 -2.5 A7 7 0 1 1 2.5 2.5 A7 7 0 1 1 -2.5 2.5 A7 7 0 1 1 -2.5 -2.5 Z'
-
 /** One small flower of the tattoo on Hyogoro's back: five round petals about (x, y). */
 function blossom(x: number, y: number): string {
   return [0, 72, 144, 216, 288]
@@ -716,36 +708,23 @@ export const wanoArt = {
     shadow(82, 192, 66),
   ],
 
-  // Her katana drawn, the gentle curve of the blade with its ridge, the gold
-  // clover guard in her colour tipped with the blade, the bound red hilt,
-  // and the orange scabbard laid in front, its underside hatched. Tsurujo
-  // says she can use it and she ties back her sleeves to fight at 901
-  // (ch. 914 p. 14-15), two episodes after her record opens: arc latitude.
+  // Her straight fringe and kimono at the tea house (899).
   'kiku': [
-    { d: 'M58 122 C78 97 104 66 136 30 C134 40 112 70 63 126' },
-    { d: 'M61 124 C84 97 108 68 135 34', role: 'soft' },
-    { d: 'M58 122 l5 4', role: 'soft' },
     {
-      d: KIKU_CLOVER,
+      d: 'M18 173Q22 120 25 66Q28 12 79 11Q133 12 135 66L144 172M43 64L45 102Q52 128 80 139Q108 128 115 102L118 64M32 155L43 65H117L128 155M61 41V65M96 37V65',
+    },
+    {
+      d: 'M49 78Q59 71 71 79M89 79Q103 71 111 78M48 86L69 88Q59 99 48 86M92 88L113 85Q104 100 92 88M79 95L76 105M71 116Q81 121 90 115',
+    },
+    {
+      d: 'M38 155L61 139L97 175M120 153L101 139L80 158M49 151L72 176M110 148L90 167',
       role: 'accent',
-      transform: 'translate(53 133) rotate(-51) scale(0.85 1.3)',
     },
     {
-      d: KIKU_CLOVER,
+      d: 'M51 116L47 148M108 116L114 146M60 127V139M100 127V139M34 58Q41 28 66 23M96 23Q121 29 126 56',
       role: 'soft',
-      transform: 'translate(53 133) rotate(-51) scale(0.55 0.85)',
     },
-    { d: 'M47 136 L27 162 L34 168 L54 142' },
-    { d: 'M44 140 l7 5 M40 145 l7 5 M36 150 l7 5 M32 155 l7 5', role: 'soft' },
-    { d: 'M26 162 L22 168 L30 173 L34 168', role: 'soft' },
-    { d: 'M54 178 L146 160 Q151 162 149 167 L56 186 Z' },
-    { d: 'M56 186 Q50 186 50 182 Q50 178 54 178' },
-    {
-      d: 'M60 184 l4 -5 M76 181 l4 -5 M92 178 l4 -5 M108 175 l4 -5 M124 172 l4 -5',
-      role: 'ambient',
-    },
-    { d: 'M70 175 l2 7 M74 174 l2 7', role: 'soft' },
-    shadow(96, 192, 56),
+    shadow(80, 188, 46),
   ],
 
   // Two plain swords at the moment a blow is caught, one held almost level

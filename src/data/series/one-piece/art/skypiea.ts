@@ -577,24 +577,23 @@ export const skypieaArt = {
     shadow(104, 168, 50),
   ],
 
-  // His Burn Bazooka lying in front of his shield, the flared exhaust as the
-  // accent: he charges the Going Merry with both on the White Sea (153). The
-  // shield's edge is hatched.
+  // The tattoo on his left temple once his face is visible (163).
   'wyper': [
-    { d: 'M58 22 H114 V92 L86 146 L58 92 Z' },
-    { d: 'M114 22 l8 6 V94 L92 150 L86 146 M114 92 l8 2' },
     {
-      d: 'M117 40 l3 2 M117 58 l3 2 M117 76 l3 2 M110 106 l4 2 M102 122 l4 2',
-      role: 'ambient',
+      d: 'M38 85Q30 34 61 32L69 14L74 21L83 7L97 33Q128 44 117 87L110 122L79 147L46 120Z M40 85Q19 70 35 103H42M118 85Q135 73 121 103H114',
     },
-    { d: 'M86 26 V140 M64 30 H108', role: 'soft' },
-    { d: 'M24 150 H130 V166 H24 Z' },
-    { d: ellipse(130, 158, 3.5, 8) },
-    { d: 'M24 150 L8 142 V174 L24 166', role: 'accent' },
-    { d: ellipse(8, 158, 3, 16), role: 'accent' },
-    { d: 'M40 153 h22 v10 h-22 z', role: 'soft' },
-    { d: 'M70 150 V142 H84 V150 M100 166 L104 178 H112 L108 166' },
-    shadow(70, 188, 60),
+    {
+      d: 'M48 72L70 83L53 82M90 83L111 73M77 81L70 101L80 104M61 117L93 114L138 128L136 133L94 118 M63 32L80 55L97 33',
+    },
+    {
+      d: 'M94 46Q94 69 113 68L100 82L111 93L91 108L98 91L87 79L99 70Z',
+      role: 'accent',
+    },
+    {
+      d: 'M37 106a4 4 0 1 0 1 0M120 106a4 4 0 1 0 1 0M54 128L48 150Q25 154 9 170M102 129L109 150L150 170M43 149L32 167M118 155L127 170',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
   // His Burn Blade, a wooden grip with a Breath Dial shell at its end and the
   // blade of flame it throws as the accent, lying across his spear: he takes
@@ -899,25 +898,23 @@ export const skypieaArt = {
     shadow(80, 188, 46),
   ],
 
-  // The ball-shaped anchor on its chain that he throws at a fleeing ship, and
-  // the spear he runs Noland through from behind with (187). The ball's
-  // underside is hatched.
+  // Long hair framing his grin in the Noland flashback (187).
   'kalgara': [
-    { d: circle(96, 136, 40) },
     {
-      d: 'M72 166 C88 178 116 176 130 156 M84 172 l6 -8 M96 176 l4 -10 M108 174 l3 -10 M120 168 l2 -10 M128 158 l-2 -8',
-      role: 'ambient',
+      d: 'M42 67L46 107L79 141L114 110L120 65M36 164Q18 142 30 103L12 122L24 69L9 82Q14 27 68 20L51 9L90 13Q144 23 150 87L135 75L153 147L127 124L132 173',
     },
-    { d: 'M70 112 C80 102 96 98 108 100', role: 'soft' },
-    { d: 'M89 97 a7 7 0 0 1 14 0' },
     {
-      d: `${ellipse(98, 82, 4, 8)} ${ellipse(106, 54, 4, 8)} ${ellipse(114, 26, 4, 8)} ${ellipse(122, -2, 4, 8)} M96 92 L94 98 M101 70 L103 64 M109 42 L111 36 M117 14 L119 8`,
+      d: 'M44 74L70 82Q53 102 44 74M90 82L116 73Q108 100 90 82M79 81L70 100L83 102M51 102Q85 121 109 98Q81 157 51 102ZM62 113L98 111',
+    },
+    {
+      d: 'M26 166Q47 140 31 75L52 43L45 66L79 32L105 61L101 41L130 77Q116 117 144 167M56 133L43 173M105 135L117 172',
       role: 'accent',
     },
-    { d: 'M26 186 L48 26 M32 186 L54 26' },
-    { d: 'M48 26 L52 2 L58 28 C56 34 50 34 48 26 Z' },
-    { d: 'M46 40 h10 M45 46 h10', role: 'soft' },
-    shadow(96, 186, 46),
+    {
+      d: 'M56 81V86M104 80V85M64 130L60 151L32 159M97 127L102 151L127 161M21 57L43 33M121 39L141 65',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
   // His headband tied in a loop, his Jolly Roger, a hanged man, repeated
   // along it with the middle one as the accent, the knot's ends trailing,
