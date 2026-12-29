@@ -2869,8 +2869,8 @@ const meereen6 = {
     character: 'daenerys-targaryen',
     type: { en: 'Betrothed', it: 'Promessa sposa' },
     summary: {
-      en: 'The queen, who has agreed to marry him for the good of the city. Over dinner Hizdahr told her that Yunkai will make peace for a price and the freedom to go on trading slaves.',
-      it: 'La regina, che ha accettato di sposarlo per il bene della città. A cena Hizdahr le ha detto che Yunkai farà la pace in cambio di un prezzo e della libertà di continuare a commerciare schiavi.',
+      en: 'The queen, who has agreed to marry him for the good of the city. While they waited to dine, Hizdahr told her that Yunkai will make peace for a price and the freedom to go on trading slaves.',
+      it: 'La regina, che ha accettato di sposarlo per il bene della città. Mentre aspettavano la cena, Hizdahr le ha detto che Yunkai farà la pace in cambio di un prezzo e della libertà di continuare a commerciare schiavi.',
     },
   },
   hizDaenerys315: {
