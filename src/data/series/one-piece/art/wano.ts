@@ -1110,18 +1110,23 @@ export const wanoArt = {
     shadow(80, 188, 47),
   ],
 
-  // An hourglass with cherry petals falling through it.
+  // Flower and string of pearls on her right in the flashback (963).
   'kozuki-toki': [
-    { d: 'M36 34 H124 M36 172 H124' },
-    { d: 'M44 34 V172 M116 34 V172' },
-    { d: 'M52 42 H108 L86 103 L108 164 H52 L74 103 Z' },
-    { d: 'M62 164 q18 -14 36 0', role: 'soft' },
-    { d: 'M80 108 V150', role: 'ambient', dashed: true },
     {
-      d: 'M66 60 c-5 -4 0 -10 6 -8 c5 2 2 10 -6 8z M94 74 c-5 -4 0 -10 6 -8 c5 2 2 10 -6 8z M78 98 c-5 -4 0 -10 6 -8 c5 2 2 10 -6 8z M68 142 c-5 -4 0 -10 6 -8 c5 2 2 10 -6 8z M92 152 c-5 -4 0 -10 6 -8 c5 2 2 10 -6 8z',
+      d: 'M15 173L24 81Q22 12 79 15Q132 14 135 70L146 173M39 83Q75 60 80 32Q91 60 122 75M46 81Q48 125 81 142Q113 125 115 79M47 77L40 157L29 166M114 72L121 154L132 164',
+    },
+    {
+      d: 'M50 83Q59 76 70 84M91 83Q100 75 112 81M51 90L70 92Q59 102 51 90M91 91L111 88Q104 100 91 91M79 96L76 107M69 118Q80 126 92 117',
+    },
+    {
+      d: 'M30 47C5 32 33 18 38 39C43 16 66 34 46 47C69 56 49 76 38 55C30 77 10 57 30 47ZM28 72a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M26 85a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M25 98a4 4 0 1 0 8 0a4 4 0 1 0 -8 0',
       role: 'accent',
     },
-    shadow(80, 184, 48),
+    {
+      d: 'M61 131V146L38 165M99 131V146L122 165M53 151L87 177L113 155M106 147L78 169M91 27L119 54',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // Her headband ring seen from a little above, the inside hatched and the

@@ -1028,35 +1028,23 @@ export const eastBlueArt = {
     ...SEA.slice(1),
   ],
 
-  // A green bottle tipped over a tavern mug, pouring: the bottle's base seen
-  // round, its blank label and its underside hatched, the stream, and the head
-  // of foam rising over the mug's rim. She pours for the Red Hair crew in
-  // episode 4.
+  // Her kerchief at the bar in Foosha Village (4).
   'makino': [
     {
-      d: 'M153 54.5 L119 82.5 Q113.9 84.1 108.4 82.2 L97.8 91.4 M139 37.5 L105 65.5 Q102.4 70.2 103.3 76 L92.2 84.6',
+      d: 'M32 58Q16 88 25 139L41 120L36 145L56 134M128 57Q141 91 135 143L122 125L121 144L104 134M40 77Q43 124 79 141Q116 125 120 77',
+    },
+    {
+      d: 'M35 89Q50 78 59 51L63 70L82 45Q96 70 123 82M47 86Q58 75 71 87Q58 100 47 86M90 87Q102 75 114 86Q102 99 90 87M79 94L76 104M65 115Q81 126 96 114',
+    },
+    {
+      d: 'M28 66Q26 26 54 20Q83 8 111 22Q133 33 132 66Q81 21 28 66ZM32 57Q9 59 5 79L26 72L13 99L29 90',
       role: 'accent',
     },
     {
-      d: 'M153 54.5 A11 4.2 50.6 1 0 139 37.5 A11 4.2 50.6 1 0 153 54.5',
-      role: 'accent',
-    },
-    { d: 'M97.8 91.4 A4.4 1.8 50.6 1 0 92.2 84.6 A4.4 1.8 50.6 1 0 97.8 91.4' },
-    { d: 'M143.7 62.1 L129.7 45.1 M132.9 71 L118.9 54', role: 'soft' },
-    {
-      d: 'M146.8 59.6 L142.3 58.1 M140.6 64.7 L136.2 63.2 M134.5 69.8 L130 68.3 M128.3 74.8 L123.8 73.3',
-      role: 'ambient',
-    },
-    { d: 'M95 88 C89 94 72 92 66 100' },
-    { d: 'M40 106 L42 152 A20 5.5 0 0 0 82 152 L84 106' },
-    { d: ellipse(62, 106, 22, 6) },
-    {
-      d: 'M40 106 C36 96 46 90 52 95 C56 87 70 87 74 94 C80 90 90 96 84 106',
+      d: 'M59 84V91M102 83V91M62 131L58 151L18 163M97 131L102 151L144 164M50 156Q77 184 111 155',
       role: 'soft',
     },
-    { d: 'M40.5 116 C24 116 24 142 41.6 142 M41 122 C33 122 33 136 41.4 136' },
-    { d: 'M54 113 V157 M70 113 V157', role: 'soft' },
-    { d: 'M-4 160 H164', role: 'ambient', dashed: true },
+    shadow(80, 188, 46),
   ],
   // Ponytail and cigarette in Foosha Village (ep. 4).
   'benn-beckman': [
@@ -1075,25 +1063,23 @@ export const eastBlueArt = {
     },
     shadow(80, 188, 47),
   ],
-  // A joint of meat with a bite taken out of it, the bone knuckled at both
-  // ends and the underside hatched. He is chewing one in the tavern in
-  // episode 4.
+  // The striped bandanna and goggles he wears at the bar (4).
   'lucky-roux': [
     {
-      d: 'M30 122 C26 92 50 68 82 66 C88 66 94 67 98 68 Q103 78 108 74 Q112 84 118 80 Q120 89 127 88 C132 96 134 104 132 112 C128 136 100 150 70 148 C48 146 32 138 30 122 Z',
+      d: 'M25 74Q22 21 75 18Q130 12 135 76C178 170 0 174 25 74Z M28 56Q79 39 132 56M44 50Q47 27 59 21M71 45L75 18M99 48Q103 30 95 19M119 52L111 28',
+    },
+    {
+      d: 'M35 96Q79 124 125 96Q85 168 35 96ZM44 108Q79 128 115 108M70 95Q80 82 90 95M22 133L5 158M137 134L154 158M42 146L33 171M119 146L129 172',
+    },
+    {
+      d: 'M28 75A22 19 0 1 0 72 75A22 19 0 1 0 28 75ZM88 75A22 19 0 1 0 132 75A22 19 0 1 0 88 75ZM72 73H88M24 64H32M128 64H136',
       role: 'accent',
     },
-    { d: 'M98 68 Q104 86 127 88', role: 'soft' },
-    { d: 'M104 75 Q108 82 114 82 M110 84 Q116 87 120 87', role: 'soft' },
     {
-      d: 'M50 140 l4 -4 M60 144 l4 -4.4 M71 146.6 l4 -4.4 M83 147 l4 -4.4 M95 145 l4 -4.2 M106 141 l4 -4',
-      role: 'ambient',
+      d: 'M37 76Q40 64 52 64M98 76Q99 65 112 64M62 150L59 174M97 149L102 174',
+      role: 'soft',
     },
-    { d: 'M32 124 L20 132 M36 130 L24 138' },
-    { d: 'M20 132 C12 124 2 134 10 140 C6 148 18 150 24 138' },
-    { d: 'M128 98 L140 90 M131 104 L143 96' },
-    { d: 'M140 90 C136 80 150 76 152 86 C160 84 160 98 143 96' },
-    shadow(84, 166, 52),
+    shadow(80, 188, 46),
   ],
   'yasopp': [
     {
@@ -1954,54 +1940,41 @@ export const eastBlueArt = {
     { d: CHEW_BEADS, role: 'accent' },
     shadow(124, 186, 30),
   ],
-  // Her house among the mandarin trees in 3/4, the far wall and roof
-  // hatched, the fruit as the accent. Usopp wakes up in it in 32 (ch. 70): "I
-  // grow tangerines here."
+  // Short hair above the tattoo on her right shoulder at Cocoyasi (32).
   'nojiko': [
-    { d: 'M50 152 V108 H102 V152 M102 108 L122 96 V142 L102 152' },
-    { d: 'M44 110 L76 82 L108 110 M76 82 L96 70 L128 96 L122 100' },
     {
-      d: 'M106 116 l12 -7 M106 128 l12 -7 M106 140 l12 -7 M100 78 l10 -6 M110 84 l8 -5',
-      role: 'ambient',
+      d: 'M18 132L26 99L12 109L23 73Q20 21 74 17Q127 12 136 71L148 110L133 102L141 133L111 118M39 79Q42 120 81 137Q115 120 121 76M22 126L48 114',
     },
     {
-      d: 'M70 152 V128 H84 V152 M56 116 h10 v10 h-10 z M88 116 h10 v10 h-10 z',
+      d: 'M31 83L46 51L48 67L77 36L67 65L96 42L123 76M47 79L69 82Q59 96 47 79M91 82L114 79Q102 94 91 82M79 91L75 101M68 113Q86 122 95 108',
+    },
+    {
+      d: 'M11 172Q23 143 49 152Q74 166 94 148Q85 175 46 161Q26 154 30 174Q42 164 56 174',
+      role: 'accent',
+    },
+    {
+      d: 'M62 128L57 144L39 151M100 126L105 145Q143 151 148 173M59 83V87M103 82V86M115 151L111 174',
       role: 'soft',
     },
-    {
-      d: `${circle(24, 112, 20)} ${circle(142, 124, 16)} M24 132 V154 M142 140 V154`,
-    },
-    {
-      d: `${circle(16, 108, 3.5)} ${circle(32, 118, 3.5)} ${circle(26, 98, 3.5)} ${circle(136, 120, 3.5)} ${circle(148, 130, 3.5)}`,
-      role: 'accent',
-    },
-    { d: 'M38 116 l5 -3 M36 126 l5 -3 M152 128 l4 -3', role: 'ambient' },
-    { d: 'M2 154 H158', role: 'ambient' },
+    shadow(80, 188, 46),
   ],
-  // His peaked police cap, turned 3/4: the wide flat crown, the band with its
-  // pattern, the black peak jutting forward and hatched, and the pinwheel stuck
-  // in the top on its stick. He wears it from his first scene in 32 (ch. 71).
-  // The pinwheel comes off the cap at 44, in `eastBlueRedrawn`.
+  // His scarred face and peaked cap at Cocoyasi (32). The pinwheel comes off at 44.
   'genzo': [
     {
-      d: 'M16 80 C26 64 112 60 144 72 C150 76 144 84 124 86 C92 90 38 90 16 80 Z',
+      d: 'M32 86L13 67Q71 49 145 65L125 87Q79 77 32 86ZM33 86Q75 108 126 87L118 137L97 161H60L42 140Z M80 59V39',
     },
-    { d: 'M18 84 C20 92 34 98 46 100 M142 78 C142 90 130 98 120 100' },
-    { d: 'M46 100 C66 104 104 104 120 100 V118 C104 124 66 124 46 120 Z' },
-    { d: 'M52 111 q5 -4 10 0 t10 0 t10 0 t10 0 t10 0', role: 'soft' },
-    { d: 'M46 120 C32 124 16 134 14 142 C34 148 66 140 84 124' },
     {
-      d: 'M22 142 l7 -7 M32 143 l9 -9 M44 141 l9 -9 M56 137 l9 -9 M68 132 l6 -6',
-      role: 'ambient',
+      d: 'M45 101L69 107L51 110M91 107L115 101L108 110M78 104L70 122L86 121M80 127Q57 116 45 140L79 134L113 140Q105 117 80 127Z M68 145L93 144',
     },
-    { d: 'M128 88 l8 -5 M124 98 l8 -5', role: 'ambient' },
-    { d: 'M82 72 V40', role: 'soft' },
     {
-      d: 'M83.9 36.7 L104.6 44.2 L92.6 51.4 L81.1 38.3 M81.3 37.9 L73.8 58.6 L66.6 46.6 L79.7 35.1 M80.1 35.3 L59.4 27.8 L71.4 20.6 L82.9 33.7 M82.7 34.1 L90.2 13.4 L97.4 25.4 L84.3 36.9',
+      d: 'M80 34L56 22L69 12L80 34L93 9L104 22L80 34L106 44L92 55L80 34L67 56L55 45Z',
       role: 'accent',
     },
-    { d: circle(82, 36, 2.5), role: 'accent' },
-    shadow(80, 158, 56),
+    {
+      d: 'M34 75Q80 66 124 75M47 93L65 125M45 115L59 106M94 118L113 136M102 132L109 122M51 150L23 168L59 174M109 148L138 169L103 174',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
   'bell-mere': [
     {
@@ -2208,8 +2181,27 @@ const GIN_BLOOD: Stroke[] = [
 ]
 
 /** Genzo's peaked cap, and the pinwheel it wears until 44. */
-const GENZO_CAP: Stroke[] = eastBlueArt.genzo.slice(0, 7)
-const GENZO_PINWHEEL: Stroke[] = eastBlueArt.genzo.slice(8, 10)
+const GENZO_CAP: Stroke[] = [
+  {
+    d: 'M16 80 C26 64 112 60 144 72 C150 76 144 84 124 86 C92 90 38 90 16 80 Z',
+  },
+  { d: 'M18 84 C20 92 34 98 46 100 M142 78 C142 90 130 98 120 100' },
+  { d: 'M46 100 C66 104 104 104 120 100 V118 C104 124 66 124 46 120 Z' },
+  { d: 'M52 111 q5 -4 10 0 t10 0 t10 0 t10 0 t10 0', role: 'soft' },
+  { d: 'M46 120 C32 124 16 134 14 142 C34 148 66 140 84 124' },
+  {
+    d: 'M22 142 l7 -7 M32 143 l9 -9 M44 141 l9 -9 M56 137 l9 -9 M68 132 l6 -6',
+    role: 'ambient',
+  },
+  { d: 'M128 88 l8 -5 M124 98 l8 -5', role: 'ambient' },
+]
+const GENZO_PINWHEEL: Stroke[] = [
+  {
+    d: 'M83.9 36.7 L104.6 44.2 L92.6 51.4 L81.1 38.3 M81.3 37.9 L73.8 58.6 L66.6 46.6 L79.7 35.1 M80.1 35.3 L59.4 27.8 L71.4 20.6 L82.9 33.7 M82.7 34.1 L90.2 13.4 L97.4 25.4 L84.3 36.9',
+    role: 'accent',
+  },
+  { d: circle(82, 36, 2.5), role: 'accent' },
+]
 
 /** Jango's ring on its string, and his heart-shaped glasses. */
 const JANGO_RING: Stroke[] = eastBlueArt.jango.slice(0, 5)
