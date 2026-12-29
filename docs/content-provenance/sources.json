@@ -23252,6 +23252,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728191",
       "contentSha256": "f7382c25c8d0f074258d06f1808ce60842137aa31609f981daec7813a067c8e6"
     },
+    "got-en-Jack_Bulwer-727986.json": {
+      "locale": "en",
+      "title": "Jack Bulwer",
+      "revision": 727986,
+      "revisionDate": "2026-02-05T04:38:22Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Jack_Bulwer",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=727986",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=727986",
+      "contentSha256": "9f93036d479d807b396df33f8b43cd6c826ec77d1738776315e0f39c88f799d1"
+    },
     "got-en-Jade_Sea-658767.json": {
       "locale": "en",
       "title": "Jade Sea",

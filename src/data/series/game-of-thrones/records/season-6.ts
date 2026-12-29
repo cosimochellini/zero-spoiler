@@ -1387,10 +1387,14 @@ export const season6: ThronesSaga = {
     // escort in A Feast for Crows (231) and A Dance with Dragons (279); no
     // page read quotes his name in dialogue, so the record takes the safe
     // later chapter, the one his First Ranger's seat opens at (owner check,
-    // #2508). Only the book's appendix calls him First Ranger. The show
-    // casts a ranger by the name in season 4 but never says it (the Game of
-    // Thrones Wiki has no page for him).
-    // Italian: the name is kept; the Mondadori form is not checked.
+    // #2508). Only the book's appendix calls him First Ranger. The show has
+    // him in "The Mountain and the Viper" (episode 38), where he dies at
+    // Mole's Town, and names him only in dialogue no synopsis gives (Grenn's
+    // "Black Jack", in the Game of Thrones Wiki's quotes; the wiki's prose
+    // and the episode's synopsis never name him, and "Bulwer" is the books'
+    // conjecture there): pending, so the record stays the books' alone.
+    // Italian: the Italian Game of Thrones Wiki's page is titled Jack
+    // Bulwer; not checked against a printed Mondadori edition.
     {
       id: 'jack-bulwer',
       kind: 'character',
