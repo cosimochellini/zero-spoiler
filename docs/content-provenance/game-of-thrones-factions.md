@@ -414,11 +414,11 @@ and tagged with it.
 | Lancel Lannister   | 44 / 262        | Faith Militant; reword to keep the birth house               | 5                 |
 | Catelyn Stark      | 30 / 225, books | Brotherhood Without Banners; reword to keep the birth house  | 4 (done in #2029) |
 | Tyrion Lannister   | 48 / 338, show  | Daenerys Targaryen’s service; reword to keep the birth house | 5                 |
-| Tyrion Lannister   | 60 / 338, books | Second Sons; reword to keep the birth house                  | 6                 |
+| Tyrion Lannister   | 60 / 338, books | Second Sons; reword to keep the birth house                  | 6 (done in #2031) |
 | Varys              | 41 / 233, show  | Supporter of House Targaryen                                 | 5                 |
-| Jon Snow           | 53 / 344, show  | House Stark                                                  | 6                 |
-| Jaime Lannister    | 56 / 344, show  | House Lannister                                              | 6                 |
-| Varys              | 60 / 344, books | Supporter of House Targaryen                                 | 6                 |
+| Jon Snow           | 53 / 344, show  | House Stark                                                  | 6 (done in #2031) |
+| Jaime Lannister    | 56 / 344, show  | House Lannister                                              | 6 (done in #2031) |
+| Varys              | 60 / 344, books | Supporter of House Targaryen                                 | 6 (done in #2031) |
 
 ### Owner checks
 
@@ -838,3 +838,156 @@ move of Catelyn's row to stage 4 right. Its corrections:
   4). The show never names him to the Kingsguard, so it has no entry. At chapter
   143 the Kingsguard holds 6/4/0, not 5/4/0, and at chapter 196 7/3/0, not
   6/3/0.
+
+## Stage 6 tags (#2031)
+
+The members tagged in stage 6: season 6 and _A Dance with Dragons_ (episodes
+51–60, chapters 272–344), which finishes the books. The scope is every character
+filed in `src/data/series/game-of-thrones/records/season-6.ts`, plus the rows
+the earlier stages defer to this one: Tyrion's books entry, Jon's and Jaime's
+show entries and Varys's books entry, of `season-1.ts`, from stage 1, and
+Obara's show entry, of `season-5.ts`, from stage 5. Stages 2 to 4 defer none to
+it. Each tag sits on an affiliation entry the files already held, so it opens
+with the entry's own episode and chapter, at the scene the record sets gave it
+(#1937 and its record sets, #1947, #1957, #1961, #1983). That scene is in the
+comment above the record or the step, and the pages read for it are in
+`game-of-thrones.json` under the character's key. No gate moved and no entry was
+added. Two texts were reworded:
+
+- **Tyrion Lannister**, 60 / 338, the books' alone: "Second Sons" becomes
+  "Second Sons, born into House Lannister" (ruling 3, the birth house stays). He
+  stays House Lannister.
+- **Obara Sand**, 53 / 344, the show's alone: "Dorne" becomes "Sand Snakes,
+  Dorne", tagged with the Sand Snakes, so that she stays one (owner, 2026-12-29,
+  on #2501). Her role there already reads "Sand Snake, in control of Dorne".
+  House Martell ends there, as Ellaria's does.
+
+**Jon Snow's death and return, in the show.** He is of the Night's Watch until
+his death in "Mother's Mercy" (50, stage 5). His status turns alive again in
+"Home" (52), and his text still says "Night’s Watch", so he is a brother again
+there. He leaves the Watch in "Oathbreaker" (53), where his entry reads "House
+Stark" and is tagged with it alone: a parentage the story tells later is never
+tagged (ruling 3). The books leave him presumed dead at 341, which moves nobody,
+so the books' Jon stays a brother to the end of the stage.
+
+**The Castle Black mutineers** stay brothers until their deaths (owner,
+2026-12-29): Alliser Thorne, Bowen Marsh, Othell Yarwyck and Olly are hanged in
+"Oathbreaker" (53), the show's alone. The books' Bowen Marsh is alive at 344.
+
+**Past episode 60** no affiliation entry is filed, so nothing is tagged there.
+`TAGGED` rises to episode 73 and chapter 344, the series' ceilings, only to
+bound the tests: the deaths of seasons 7 and 8 end memberships through the
+status steps, as every death does.
+
+`src/server/archive/thronesSeason6Factions.test.ts` pins a sample of joins,
+leaves and Jon's two returns, on both sides, in each medium that tells them,
+with the checks shared by every stage (`describeStageTags`, which gains a
+`rejoins` table for a former member who comes back).
+
+### Tagged
+
+The columns are those of stage 1's table. A dash means none in that medium by
+the end of stage 6. A member of an earlier stage whose side changes in stage 6
+is listed again, with that change only. A row marked "stage 5" rests on a tag
+#2030 adds.
+
+| Faction         | Member             | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter | Evidence                                                                                |
+| --------------- | ------------------ | -------------: | --------------: | -------------: | --------------: | --------------------------------------------------------------------------------------- |
+| Night's Watch   | Leathers           |              — |               — |            311 |               — | Gate, books only: a wildling sworn at the weirwood grove, made master-at-arms           |
+| Night's Watch   | Jon Snow           |         52, 53 |               — |              — |               — | Back from the dead at 52, a brother by his text; his watch ends at 53. Books: no change |
+| Night's Watch   | Alliser Thorne     |              — |              53 |              — |               — | Hanged for the mutiny, show only; a brother through it (owner, 2026-12-29)              |
+| Night's Watch   | Bowen Marsh        |              — |              53 |              — |               — | The same                                                                                |
+| Night's Watch   | Othell Yarwyck     |              — |              53 |              — |               — | The same                                                                                |
+| Night's Watch   | Olly               |              — |              53 |              — |               — | The same (stage 5)                                                                      |
+| Night's Watch   | Janos Slynt        |              — |               — |              — |             279 | Beheaded by Jon, books only; the show's at 43, in stage 5                               |
+| House Stark     | Jon Snow           |             53 |               — |              — |               — | "House Stark" again as he leaves the Watch; House Stark alone (ruling 3)                |
+| House Stark     | Osha               |              — |              54 |              — |               — | Her death, show only                                                                    |
+| House Stark     | Hodor              |              — |              55 |              — |               — | His death, show only                                                                    |
+| House Stark     | Rickon Stark       |              — |              59 |              — |               — | His death, show only                                                                    |
+| House Baratheon | Tommen Baratheon   |              — |              60 |              — |               — | His death, show only                                                                    |
+| House Lannister | Tyrion Lannister   |              — |               — |              — |               — | Deferred by stage 1: 60 / 338, books only, reworded to keep the house; no change        |
+| House Lannister | Jaime Lannister    |              — |               — |              — |               — | Deferred by stage 1: 56 / 344, show only, "House Lannister"; no change                  |
+| House Lannister | Kevan Lannister    |              — |              60 |              — |             344 | His death, in both media                                                                |
+| Kingsguard      | Jaime Lannister    |              — |              56 |              — |               — | Out of the Kingsguard, show only: his text names House Lannister alone                  |
+| Kingsguard      | Robert Strong      |              — |               — |            337 |               — | Gate, books only: Qyburn presents him as the newest knight of the Kingsguard            |
+| House Greyjoy   | Balon Greyjoy      |              — |              52 |              — |               — | His death, show only; the books' at 189, in stage 3                                     |
+| House Greyjoy   | Aeron Greyjoy      |             55 |               — |              — |               — | His show record opens; tagged in stage 2                                                |
+| House Greyjoy   | Euron Greyjoy      |             55 |               — |              — |               — | His show record opens (stage 5)                                                         |
+| House Tyrell    | Loras Tyrell       |              — |              60 |              — |               — | His death in the Sept of Baelor, show only                                              |
+| House Tyrell    | Margaery Tyrell    |              — |              60 |              — |               — | The same                                                                                |
+| House Tyrell    | Mace Tyrell        |              — |              60 |              — |               — | The same                                                                                |
+| House Tully     | Brynden Tully      |              — |              58 |              — |               — | His death, show only                                                                    |
+| House Frey      | Walder Frey        |              — |              60 |              — |               — | His death at Arya's hand, show only                                                     |
+| House Frey      | Lothar Frey        |   60, met dead |              60 |              — |               — | His show record opens at his death; tagged in stage 3                                   |
+| House Frey      | Walder Rivers      |   60, met dead |              60 |              — |               — | The same                                                                                |
+| House Frey      | Little Walder Frey |              — |               — |              — |             323 | His death, books only                                                                   |
+| House Frey      | Walda Frey         |              — |              52 |            304 |               — | Her books gate and her show death (stage 5)                                             |
+| House Bolton    | Walda Frey         |              — |              52 |            304 |               — | The same (stage 5)                                                                      |
+| House Bolton    | Wolkan             |             51 |              59 |              — |               — | Gate, show only: the Boltons' maester; "Formerly of House Bolton" (`formerFactions`)    |
+| House Bolton    | Roose Bolton       |              — |              52 |              — |               — | His death at Ramsay's hand, show only                                                   |
+| House Bolton    | Ramsay Snow        |              — |              59 |              — |               — | His death, show only                                                                    |
+| House Martell   | Quentyn Martell    |              — |               — |            278 |             342 | Gate, books only: Doran's son; dies of Rhaegal's fire                                   |
+| House Martell   | Ellaria Sand       |              — |              53 |              — |               — | "Dorne", show only: she has overthrown the house                                        |
+| House Martell   | Obara Sand         |              — |              53 |              — |               — | "Sand Snakes, Dorne", show only (stage 5)                                               |
+| House Martell   | Doran Martell      |              — |              51 |              — |               — | Killed by Ellaria, show only (stage 5)                                                  |
+| House Martell   | Areo Hotah         |              — |              51 |              — |               — | Killed by Tyene, show only (stage 5)                                                    |
+| House Martell   | Trystane Martell   |              — |              51 |              — |               — | Killed by Obara and Nymeria, show only (stage 5)                                        |
+| Sand Snakes     | Obara Sand         |              — |               — |              — |               — | Keeps the Sand Snakes at 53, reworded (deferred by stage 5); no change                  |
+| Golden Company  | Harry Strickland   |              — |               — |            333 |               — | Gate, books only: the company's captain-general                                         |
+
+The stage-end counts, at episode 73 and chapter 344, are filed with the raise of
+`TAGGED`, once stage 5 (#2030) has merged.
+
+### Named, not tagged
+
+These texts, told in stage 6, name a faction without making a member of it.
+`NAMED_ONLY` lists them once `TAGGED` reaches the stage.
+
+| Who         | Text                                | Reason                                                             |
+| ----------- | ----------------------------------- | ------------------------------------------------------------------ |
+| Varys       | Supporter of House Targaryen        | His books entry at 60 / 344: a supporter, as an ally, is no member |
+| Duck        | Prince Aegon’s Kingsguard           | A pretender's guard, not the Kingsguard of the realm (owner check) |
+| Young Griff | House Targaryen, by his own account | A claim the text does not take for true (owner check)              |
+
+The earlier stages' rows still stand.
+
+### Not tagged
+
+Every other character of `season-6.ts` has no entry told in stage 6 that names a
+faction: the Faith (Unella, "Faith of the Seven"), the wildlings (Wun Weg Wun
+Dar Wun, Sigorn, Gerrick Kingsblood), the lesser houses (Karstark, Mormont,
+Manderly, Dustin, Connington), the queen's men (Patrek of King's Mountain), the
+players of Braavos (Lady Crane, "No house"), the White Walkers (the Night King),
+Moro's khalasar, the Windblown (the Tattered Prince), Griff's party (Haldon,
+Lemore, and the first entries of Griff and Duck), Volantis and its red temple
+(the Widow of the Waterfront, Moqorro), the Wise Masters (Yezzan zo Qaggaz), the
+Second Sons (Ben Plumm) and Skahaz mo Kandaq ("Daenerys Targaryen’s service").
+The stage-6 entries of earlier characters that name none are left as they are:
+Jorah Mormont's "Second Sons", books only, and Ellaria's "Dorne", show only.
+
+### Deferred
+
+None. No affiliation entry is dated past episode 60, and every entry of
+`season-6.ts` is told in stage 6 in at least one medium, so each is tagged here
+whole (ruling 8). Stage 5's row (Obara, 53 / 344) is done here.
+
+### Owner checks
+
+- **Jon Snow rejoins the Night's Watch at 52**, for one episode. His status
+  turns alive at 52 and his text still says "Night’s Watch", so by rulings 1 and
+  2 he is a brother again until 53, where he says his watch is ended. Catelyn's
+  return in the books' epilogue (stage 4) is the precedent.
+- **Wolkan, House Bolton.** His role puts him "in House Bolton’s service", which
+  ruling 6 does not tag on its own, but his affiliation names the house, and he
+  is the household's maester, as Luwin is of House Stark.
+- **Robert Strong, Kingsguard.** His text says "Kingsguard", and nothing on his
+  page says who he might be. No birth house is tagged.
+- **Leathers** joins at his record's gate, 311, where he swears his vows. He
+  comes to Castle Black with the wildlings of Mole's Town before it, but no tag
+  opens before its record.
+- **Duck's "Prince Aegon’s Kingsguard"** names the Kingsguard of a claimant, not
+  the body sworn to the Iron Throne. It is not tagged; the owner may rule it a
+  membership.
+- **Young Griff's "House Targaryen, by his own account"** names the house as his
+  claim, not as a fact. It is not tagged, so the house's page does not list him
+  as a member; the owner may rule otherwise.
