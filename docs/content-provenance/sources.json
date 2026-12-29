@@ -22402,6 +22402,36 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=723065",
       "contentSha256": "e197d59507393562f3e6ebbc4c77343f89c8c9076b6d85454d0d7b9c9fcd1fe5"
     },
+    "got-en-First_Builder-676675.json": {
+      "locale": "en",
+      "title": "First Builder",
+      "revision": 676675,
+      "revisionDate": "2024-04-17T23:43:03Z",
+      "url": "https://gameofthrones.fandom.com/wiki/First_Builder",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=676675",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=676675",
+      "contentSha256": "7ab9f5f1fde35a3a62fb58555ea860d528a26371c89129e5d16c9a04210e1e5e"
+    },
+    "got-en-First_Ranger-735950.json": {
+      "locale": "en",
+      "title": "First Ranger",
+      "revision": 735950,
+      "revisionDate": "2026-05-16T14:14:25Z",
+      "url": "https://gameofthrones.fandom.com/wiki/First_Ranger",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=735950",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735950",
+      "contentSha256": "efe4298ef322e956eba7ea67ca19c7e28293062bcea7f6f857cd2626a75d367b"
+    },
+    "got-en-First_Steward-676679.json": {
+      "locale": "en",
+      "title": "First Steward",
+      "revision": 676679,
+      "revisionDate": "2024-04-17T23:45:10Z",
+      "url": "https://gameofthrones.fandom.com/wiki/First_Steward",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=676679",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=676679",
+      "contentSha256": "c00aab7e9fb567e04afa8b0a5347dae982833e7849fdaf3815117c4c5c0faeca"
+    },
     "got-en-First_of_His_Name-740194.json": {
       "locale": "en",
       "title": "First of His Name",
@@ -23222,6 +23252,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728191",
       "contentSha256": "f7382c25c8d0f074258d06f1808ce60842137aa31609f981daec7813a067c8e6"
     },
+    "got-en-Jack_Bulwer-727986.json": {
+      "locale": "en",
+      "title": "Jack Bulwer",
+      "revision": 727986,
+      "revisionDate": "2026-02-05T04:38:22Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Jack_Bulwer",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=727986",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=727986",
+      "contentSha256": "9f93036d479d807b396df33f8b43cd6c826ec77d1738776315e0f39c88f799d1"
+    },
     "got-en-Jade_Sea-658767.json": {
       "locale": "en",
       "title": "Jade Sea",
@@ -23761,6 +23801,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=739859",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=739859",
       "contentSha256": "ccdcc3c41d3f71afa9bd054abf4b5342e9b24b99e56bdbe765356bd11da1a2e5"
+    },
+    "got-en-Lord_Commander_of_the_Night's_Watch-726974.json": {
+      "locale": "en",
+      "title": "Lord Commander of the Night's Watch",
+      "revision": 726974,
+      "revisionDate": "2026-02-02T04:01:09Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Lord_Commander_of_the_Night's_Watch",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=726974",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=726974",
+      "contentSha256": "1bd6652a4d07abd53e2b27f9114d064a199688fab2da09e98f6d17a40caae55e"
     },
     "got-en-Lord_Harroway's_Town-706036.json": {
       "locale": "en",
@@ -40312,6 +40362,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=26530",
       "contentSha256": "ec4348f337b56719078ee6f433f8de7a879a2a4e3ac8559b68e317e7322c4a22"
     },
+    "iaf-en-Jack_Bulwer-16240.json": {
+      "locale": "en",
+      "title": "Jack Bulwer",
+      "revision": 16240,
+      "revisionDate": "2016-05-26T15:32:09Z",
+      "url": "https://iceandfire.fandom.com/wiki/Jack_Bulwer",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=16240",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=16240",
+      "contentSha256": "f691c4845d1f3dbb52fc43f733ac411148631e4190eea5da5dc576b2ad3216e5"
+    },
     "iaf-en-Jade_Sea-10792.json": {
       "locale": "en",
       "title": "Jade Sea",
@@ -42091,6 +42151,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=25356",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=25356",
       "contentSha256": "eaa29235113a115523e80fb677b9f88d9057b1f741c3cac1042280c61e85adb0"
+    },
+    "iaf-en-Tyrion_III_-_A_Game_of_Thrones-24728.json": {
+      "locale": "en",
+      "title": "Tyrion III - A Game of Thrones",
+      "revision": 24728,
+      "revisionDate": "2021-04-05T19:59:21Z",
+      "url": "https://iceandfire.fandom.com/wiki/Tyrion_III_-_A_Game_of_Thrones",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=24728",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24728",
+      "contentSha256": "ce6a65945b02bc51f38ab426239f387bc1125587f4d8fc853acb233aa07aef5b"
     },
     "iaf-en-Tyrion_IV_-_A_Game_of_Thrones-23304.json": {
       "locale": "en",

@@ -244,9 +244,10 @@ body) and every other role step leave the drawings as they are.
   (the prologue), Quhuru Mo (the captain of the _Cinnamon Wind_, 261 and 271,
   who speaks through his daughter), Old Tattersalt (241), the Sailor's Wife,
   Meralyn, Yna, Orbelo and Terro (252), Lorcas, Gunthor Hightower and the
-  captain of the _Huntress_ (271); Jack Bulwer, Clydas, Hairy Hal, Kedge
-  Whiteye, Left Hand Lew and Mully (231); Johnna, Willa and Dim Dalba (48), and
-  the ginger brother of the latrine pit.
+  captain of the _Huntress_ (271); Jack Bulwer (filed in the books at 300 with
+  #2508; see the season-6 Wall inventory), Clydas, Hairy Hal, Kedge Whiteye,
+  Left Hand Lew and Mully (231); Johnna, Willa and Dim Dalba (48), and the
+  ginger brother of the latrine pit.
 - **Infants and collectives:** Gilly's son and Mance's son (Aemon Steelsong, a
   name Gilly means to give him at two, 261), the show's Little Sam, the wildling
   elders and chieftains, the White Walkers and wights, the Thenns.

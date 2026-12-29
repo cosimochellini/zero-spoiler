@@ -698,10 +698,11 @@ High Sparrow's death and Cersei's crowning, both the show's alone.
 Its Wall group (#1947) files six records, all the books' alone, from Jon's
 chapters: Wun Weg Wun Dar Wun and Leathers (311), Alys Karstark, Sigorn and Ser
 Patrek of King's Mountain (321) and Gerrick Kingsblood (341); #1948 draws them,
-with Patrek's death and Olly's hanging as stages. It steps Val and Cotter Pyke
-in the books, and in the show Jon's return to House Stark and his crown, Edd's
-command of Castle Black, Davos's and Tormund's service with Jon, Melisandre's
-banishment and Olly's hanging. Its inventory is
+with Patrek's death and Olly's hanging as stages. Black Jack Bulwer (300, books
+only) is filed later with the Night's Watch ranks (#2508), dead at 303. It steps
+Val and Cotter Pyke in the books, and in the show Jon's return to House Stark
+and his crown, Edd's command of Castle Black, Davos's and Tormund's service with
+Jon, Melisandre's banishment and Olly's hanging. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-wall.md`.
 
 Its Braavos group (#1953) files Lady Crane, the show's alone (55, ordered at
@@ -1357,17 +1358,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 491                                                                                     |
-| Characters             | 336                                                                                     |
+| Records                | 492                                                                                     |
+| Characters             | 337                                                                                     |
 | Factions               | 18                                                                                      |
-| Bodies of power        | 1, with 7 seats                                                                         |
+| Bodies of power        | 2, with 12 seats                                                                        |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 497, one per record and 6 for the seasons' headings, plus 305 redrawings of 217 records |
-| Chronicle stories      | 3085, for 336 characters                                                                |
-| Dated timelines        | 1715                                                                                    |
-| Affiliation steps      | 420                                                                                     |
-| Status steps           | 651                                                                                     |
+| Line drawings          | 498, one per record and 6 for the seasons' headings, plus 306 redrawings of 218 records |
+| Chronicle stories      | 3087, for 337 characters                                                                |
+| Dated timelines        | 1720                                                                                    |
+| Affiliation steps      | 421                                                                                     |
+| Status steps           | 653                                                                                     |
 | Later visits to places | 50                                                                                      |
 
 <!-- End of the generated counts. -->

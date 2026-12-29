@@ -6507,6 +6507,16 @@
           "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Epilogue"
         ]
       }
+    },
+    "jack-bulwer": {
+      "sources": [],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_28",
+          "https://awoiaf.westeros.org/index.php/Jack_Bulwer"
+        ]
+      }
     }
   },
   "omitted": {

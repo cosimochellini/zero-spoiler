@@ -110,6 +110,8 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['olly', [43, 53], []],
     // Stage 6 (#2031).
     ['leathers', [], [311]],
+    // #2508: the books' First Ranger, dead at 303.
+    ['jack-bulwer', [], [300, 303]],
   ],
   'house-stark': [
     ['eddard-stark', [1, 9], [2, 66]],
@@ -498,7 +500,7 @@ describe('the factions of Game of Thrones', () => {
     expect(
       countsAt(archive, readerAt('chapter', TAGGED.chapter)),
     ).toStrictEqual({
-      'nights-watch': '17/23/0',
+      'nights-watch': '17/24/0',
       'house-stark': '10/15/0',
       'house-baratheon': '6/5/0',
       'house-lannister': '6/5/0',

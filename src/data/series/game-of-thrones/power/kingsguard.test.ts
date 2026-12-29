@@ -149,10 +149,9 @@ describe('the Kingsguard', () => {
   // the Night's Watch, the Lords Paramount.
   it('stands before the Night’s Watch in the list', () => {
     const ids = BODIES.map(({ id }) => id)
-    const watch = ids.indexOf('nights-watch')
 
-    expect(ids).toContain('kingsguard')
-    expect(watch === -1 || ids.indexOf('kingsguard') < watch).toBe(true)
+    expect(ids).toContain('nights-watch')
+    expect(ids.indexOf('kingsguard')).toBe(ids.indexOf('nights-watch') - 1)
   })
 
   it.each([

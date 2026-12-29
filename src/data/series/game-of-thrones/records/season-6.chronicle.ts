@@ -202,6 +202,24 @@ export const season6Chronicles = {
       },
     ),
   ],
+  'jack-bulwer': [
+    inBooks(
+      [54, 300],
+      { it: 'Tre perlustrazioni', en: 'Three rangings' },
+      {
+        it: 'Il Lord Comandante [[jon-snow|Jon Snow]] manda oltre la Barriera tre piccole perlustrazioni, di tre uomini ciascuna. Una parte con ser [[alliser-thorne|Alliser Thorne]], e un’altra è guidata da Black Jack Bulwer, il ranger che ha scortato [[samwell-tarly|Samwell Tarly]] e [[aemon|maestro Aemon]] verso Forte Orientale.',
+        en: 'Lord Commander [[jon-snow|Jon Snow]] sends three small rangings beyond the Wall, three men in each. One goes with Ser [[alliser-thorne|Alliser Thorne]], and Black Jack Bulwer leads another. He is the ranger who escorted [[samwell-tarly|Samwell Tarly]] and [[aemon|Maester Aemon]] toward Eastwatch.',
+      },
+    ),
+    inBooks(
+      [55, 303],
+      { it: 'A nord di Castello Nero', en: 'North of Castle Black' },
+      {
+        it: 'La perlustrazione di Black Jack Bulwer non torna dalle terre oltre la Barriera. Di notte, a nord di Castello Nero, vengono piantate delle lance con la sua testa e quelle dei due uomini partiti con lui, gli occhi strappati. [[jon-snow|Jon]] fa togliere le lance e bruciare le teste fino alle ossa.',
+        en: 'Black Jack Bulwer’s ranging does not come back from the lands beyond the Wall. In the night, north of Castle Black, spears are set up with his head and the heads of the two men who went with him, their eyes plucked out. [[jon-snow|Jon]] has the spears taken down and the heads burned to the bone.',
+      },
+    ),
+  ],
   'alys-karstark': [
     inBooks(
       [57, 321],

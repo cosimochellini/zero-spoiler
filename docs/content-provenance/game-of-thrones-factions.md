@@ -1048,6 +1048,7 @@ stage 5 (#2030) added.
 | Faction         | Member             | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter | Evidence                                                                                |
 | --------------- | ------------------ | -------------: | --------------: | -------------: | --------------: | --------------------------------------------------------------------------------------- |
 | Night's Watch   | Leathers           |              — |               — |            311 |               — | Gate, books only: a wildling sworn at the weirwood grove, made master-at-arms           |
+| Night's Watch   | Jack Bulwer        |              — |               — |            300 |             303 | Gate, books only (#2508): the First Ranger who leads a ranging; his head on a spear     |
 | Night's Watch   | Jon Snow           |         52, 53 |               — |              — |               — | Back from the dead at 52, a brother by his text; his watch ends at 53. Books: no change |
 | Night's Watch   | Alliser Thorne     |              — |              53 |              — |               — | Hanged for the mutiny, show only; a brother through it (owner, 2026-12-29)              |
 | Night's Watch   | Bowen Marsh        |              — |              53 |              — |               — | The same                                                                                |
@@ -1105,7 +1106,7 @@ Targaryen 0/3/0, Kingsguard 1/6/0, House Arryn 2/2/0, House Greyjoy 3/3/0, House
 Tyrell 0/4/0, House Tully 1/4/0, House Frey 2/4/0, House Bolton 0/5/0, the City
 Watch 0/2/0, House Martell 0/6/0, the Iron Bank and the Golden Company 0/0/0,
 the Sand Snakes 1/0/0 and the Faith Militant 0/1/0. At chapter 344: Night's
-Watch 17/23/0, House Stark 10/15/0, House Baratheon 6/5/0, House Lannister
+Watch 17/24/0, House Stark 10/15/0, House Baratheon 6/5/0, House Lannister
 6/5/0, House Targaryen 1/2/0, Kingsguard 7/4/0, House Arryn 2/2/0, House Greyjoy
 7/2/0, House Tyrell 8/0/0, House Tully 3/2/0, House Frey 7/5/0, House Bolton
 4/0/0, the City Watch 0/2/0, House Martell 7/2/0, the Iron Bank 0/0/0, the
