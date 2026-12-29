@@ -38,12 +38,6 @@ const JERRY_GLOVE =
 /** The Dark-Dark Fruit's own drawing, made smaller and set in Thatch's palm. */
 const PALM = 'translate(40 28.2) scale(0.55)'
 
-/** Wind over the ridge, visible until the giraffe neck takes its place. */
-const KAKU_WIND: Stroke = {
-  d: 'M2 40 H42 M14 28 H52 M8 54 H30',
-  role: 'ambient',
-}
-
 /** The counter lip and continuous skirting before a door opens in it. */
 const BLUENO_TRIM: Stroke = {
   d: 'M8 111 H125 L152 93 M11 155 H121',
@@ -162,7 +156,36 @@ const LUCCI_SPOTS: Stroke[] = [
   },
 ]
 
-/** The drawings of the records filed in the water seven stretch of the route. */
+const KAKU_PROFILE: Stroke[] = [
+  {
+    d: 'M29 79L34 96Q13 89 21 111Q26 123 42 122L55 148L91 155L109 131V112M107 97L108 77',
+  },
+  {
+    d: 'M80 91L145 91L153 99V115L88 113ZM81 92L89 100L153 99M89 100V113',
+    role: 'accent',
+  },
+  {
+    d: 'M46 133L30 148L12 170L59 163L69 181L85 155M99 148L118 166L129 176L90 169',
+  },
+]
+
+const KAKU_HEAD: Stroke[] = [
+  { d: 'M21 83Q12 19 70 17Q118 15 118 65L92 56L37 69Z' },
+  ...KAKU_PROFILE,
+  { d: 'M48 65Q106 46 151 71L119 82Q86 68 48 73Z' },
+  {
+    d: 'M33 55Q35 31 63 23M45 54L55 38M53 56L63 41M64 54L71 43M113 70L132 72M33 105L39 114M96 106L100 111M104 106L109 111M113 106L118 111',
+    role: 'soft',
+  },
+]
+
+const KAKU_FORMAL: Stroke[] = [
+  ...KAKU_PROFILE,
+  {
+    d: 'M29 64L38 15Q79 5 117 15L114 61M34 46L115 43M32 54L115 51M12 67Q76 56 142 63L135 76L21 82ZM29 82L32 96M108 76V91',
+  },
+]
+
 export const waterSevenArt = {
   // His cowboy hat set down on the raft he is building on the beach of
   // Ohara, a pinched crown over a brim turned up at the sides. The raft is
@@ -441,32 +464,7 @@ export const waterSevenArt = {
     ...SEA.slice(1),
   ],
 
-  // His plain white cap sitting on a roof ridge, peak forward, wind going
-  // past. The roof is seen from its corner: the gable end and the wall
-  // under it hatched, the ridge running back, rows of tiles on the near
-  // slope down to the eave, and the house's shadow below. He goes over the
-  // rooftops to look at the Going Merry (231).
-  'kaku': [
-    { d: 'M40 74 L4 112 H78 Z M40 74 L146 50 L160 88 L78 112' },
-    { d: 'M8 112 V150 H74 V112 M74 150 L156 126 V89' },
-    {
-      d: 'M30 92 l-8 14 M44 88 l-10 18 M58 96 l-6 10 M20 120 l-8 12 M40 122 l-10 14 M60 120 l-10 14',
-      role: 'ambient',
-    },
-    { d: 'M64 87 L150 67 M72 100 L155 80', role: 'soft' },
-    {
-      d: 'M84 84 v-6 M100 80 v-6 M116 76 v-6 M132 72 v-6 M90 97 v-6 M106 93 v-6 M122 89 v-6 M138 85 v-6',
-      role: 'soft',
-    },
-    {
-      d: 'M72 70 C68 52 80 40 94 42 C108 44 112 54 110 64 M72 70 Q92 68 110 64 M110 64 C116 62 124 62 130 66 C124 70 116 70 108 68',
-      role: 'accent',
-    },
-    { d: 'M92 42 v-3 M90 44 Q86 56 88 68', role: 'soft' },
-    KAKU_WIND,
-    { d: 'M100 50 l6 -4 M104 58 l6 -4', role: 'ambient' },
-    shadow(82, 170, 72),
-  ],
+  'kaku': [...KAKU_HEAD, shadow(80, 188, 47)],
 
   // The top hat, waved hair and goatee at Water Seven (230). Hattori
   // perches on the brim.
@@ -1418,35 +1416,6 @@ export const waterSevenArt = {
   ],
 } satisfies Drawings
 
-/** Kaku's roof without the cap: the house, its tiles, the wind, the shadow. */
-const KAKU_ROOF: Stroke[] = [
-  ...waterSevenArt.kaku.slice(0, 5),
-  ...waterSevenArt.kaku.slice(9),
-]
-
-/** The CP0 top hat, drawn about its brim's centre, tilted to sit on the ridge. */
-const ON_RIDGE = 'translate(92 53) rotate(-12.8)'
-
-/** Kaku's CP0 top hat on the ridge where the cap was, from 886. */
-const KAKU_TOP_HAT: Stroke[] = [
-  ...KAKU_ROOF,
-  {
-    d: 'M-15 -7.6 A28 9 0 0 0 -28 0 A28 9 0 0 0 28 0 A28 9 0 0 0 15 -7.6',
-    role: 'accent',
-    transform: ON_RIDGE,
-  },
-  {
-    d: `M-15 0 V-24 M15 0 V-24 ${ellipse(0, -24, 15, 4.5)}`,
-    role: 'accent',
-    transform: ON_RIDGE,
-  },
-  {
-    d: 'M-15 0 A15 4.5 0 0 0 15 0 M-24 1 A24 6.5 0 0 0 24 1',
-    role: 'soft',
-    transform: ON_RIDGE,
-  },
-]
-
 /**
  * Kaku's CP0 mask off the face, drawn level about the plate's centre: the
  * square plate and its thickness, the slot on the forehead, three bars on
@@ -1487,24 +1456,11 @@ function plainInk(drawing: Stroke[], omit?: Stroke): Stroke[] {
   return strokes
 }
 
-/** The spotted neck, with two ossicones and no face, behind the ridge. */
-const KAKU_GIRAFFE: Stroke[] = [
-  {
-    d: 'M43 73 Q48 52 39 31 Q34 25 36 20 L34 12 Q31 7 36 6 Q40 5 41 11 L44 17 L49 17 L49 9 Q49 4 53 4 Q58 4 56 10 L56 19 Q63 22 59 29 Q65 46 65 68',
-  },
-  {
-    d: 'M42 29 l6 -3 7 5 -3 7 -7 -1 Z M48 44 l7 -4 5 5 -2 7 -8 1 Z M51 59 l6 -3 4 4 -3 6 -8 1 Z',
-    role: 'accent',
-  },
-  { d: 'M54 23 q5 9 8 19 M58 56 v5', role: 'soft' },
-]
-
 /** The cap darkened when Kaku unmasks in Iceburg's room (243, ch. 345). */
 const KAKU_CP9: Stroke[] = [
-  ...waterSevenArt.kaku,
+  ...KAKU_HEAD,
   {
-    d: 'M75 67 l8 -5.3 M87 66 l8 -5.3 M99 65 l8 -5.3 M75 57 l8 -5.3 M87 57 l8 -5.3 M80 48 l8 -5.3 M92 46 l6 -4 M114 68.5 l3 -5 M120 68.5 l3 -5',
-    role: 'ambient',
+    d: 'M37 61L64 31M47 61L75 28M57 58L84 30M68 55L92 33M79 53L100 37M90 52L107 42',
   },
 ]
 
@@ -1881,45 +1837,53 @@ export const waterSevenRedrawn: Redrawings = {
   ],
 
   'kaku': [
-    { episode: 243, chapter: 345, value: KAKU_CP9 },
+    { episode: 243, chapter: 345, value: [...KAKU_CP9, shadow(80, 188, 47)] },
     {
-      // The giraffe from the fight with Zoro (286, ch. 401).
       episode: 286,
       chapter: 401,
-      value: [...KAKU_GIRAFFE, ...plainInk(KAKU_CP9, KAKU_WIND)],
-    },
-    {
-      // The white CP0 top hat replaces the cap at the Reverie (886, ch. 907).
-      episode: 886,
-      chapter: 907,
-      value: [...KAKU_GIRAFFE, ...plainInk(KAKU_TOP_HAT)],
-    },
-    {
-      // The bearded CP0 mask beside the hat on Egghead (1098, ch. 1067).
-      episode: 1098,
-      chapter: 1067,
       value: [
-        ...moved(
-          plainInk([...KAKU_GIRAFFE, ...KAKU_TOP_HAT]),
-          'translate(0 40) scale(0.74)',
-        ),
-        ...moved(KAKU_MASK, 'translate(136 105.4) rotate(-6) scale(0.85)'),
-        shadow(142, 172, 14),
+        ...moved(KAKU_CP9, 'translate(0 7) scale(0.79)'),
+        {
+          d: 'M103 182L109 129L125 113L123 93L131 106L142 105L149 91L148 115L155 132L148 140L133 135L130 182ZM110 142L120 136L124 147L116 155L109 152ZM125 160L131 163L128 175L118 171Z',
+        },
+        shadow(80, 188, 47),
       ],
     },
     {
-      // The awakened neck stretches down from the ossicones, a mane of
-      // dark flames along its back (1104, ch. 1072).
+      episode: 886,
+      chapter: 907,
+      value: [
+        ...moved(KAKU_FORMAL, 'translate(0 7) scale(0.79)'),
+        {
+          d: 'M103 182L109 129L125 113L123 93L131 106L142 105L149 91L148 115L155 132L148 140L133 135L130 182ZM110 142L120 136L124 147L116 155L109 152ZM125 160L131 163L128 175L118 171Z',
+        },
+        shadow(80, 188, 47),
+      ],
+    },
+    {
+      episode: 1098,
+      chapter: 1067,
+      value: [
+        ...moved(KAKU_FORMAL, 'translate(0 7) scale(0.79)'),
+        {
+          d: 'M103 182L109 129L125 113L123 93L131 106L142 105L149 91L148 115L155 132L148 140L133 135L130 182ZM110 142L120 136L124 147L116 155L109 152ZM125 160L131 163L128 175L118 171Z',
+        },
+        ...moved(softened(KAKU_MASK), 'translate(58 165) scale(0.85)'),
+        shadow(80, 188, 47),
+      ],
+    },
+    {
       episode: 1104,
       chapter: 1072,
       value: [
-        ...moved(plainInk(KAKU_GIRAFFE), 'translate(9 0) scale(0.8 1.39)'),
+        ...moved(KAKU_FORMAL, 'translate(0 7) scale(0.79)'),
         {
-          d: 'M54 43 C43 38 38 29 40 24 C30 32 31 41 37 48 C26 46 24 39 24 36 C17 45 23 56 36 61 C28 61 26 58 24 56 C24 66 33 74 45 74 C38 77 32 74 28 72 C30 84 41 88 50 87',
-          role: 'accent',
+          d: 'M103 182L109 129L125 113L123 93L131 106L142 105L149 91L148 115L155 132L148 140L133 135L130 182ZM110 142L120 136L124 147L116 155L109 152ZM125 160L131 163L128 175L118 171Z',
         },
-        { d: 'M31 51 l13 7 M31 65 l14 5 M37 79 l11 3', role: 'ambient' },
-        ...moved(plainInk(KAKU_TOP_HAT), 'translate(0 26)'),
+        {
+          d: 'M107 172Q81 169 91 146L99 154Q88 124 105 113L102 129Q116 111 106 92Q129 104 117 126M133 174Q158 171 149 145L141 158L141 143',
+        },
+        shadow(80, 188, 47),
       ],
     },
   ],

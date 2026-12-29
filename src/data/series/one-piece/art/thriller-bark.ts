@@ -6,9 +6,6 @@ import {
 } from '~/data/art/stroke'
 import { circle, dots, ellipse, SEA, shadow } from '~/lib/svg/primitives'
 
-/** Perona's parasol, tipped as if over her shoulder. */
-const PARASOL_TILT = 'rotate(-24 80 112)'
-
 /** The plate flying off the top of the stack. */
 const PLATE_FALL = 'rotate(-30 118 76)'
 
@@ -162,6 +159,33 @@ const BROOK_FORMAL: Stroke[] = [
   },
 ]
 
+const PERONA_HEAD: Stroke[] = [
+  {
+    d: 'M13 44C1 36 7 11 23 19Q35 24 26 35L33 43L20 39Q19 50 7 52ZM130 36C118 13 147 12 148 28Q149 36 141 39L152 47Q134 48 130 36Z',
+  },
+  {
+    d: 'M55 47L43 14L67 26L80 4L96 26L116 13L106 48ZM54 39H107',
+    role: 'accent',
+  },
+  {
+    d: 'M34 87Q30 42 79 46Q129 42 126 86L112 74L104 88L93 74L85 88L72 74L61 86L49 73Z',
+  },
+  {
+    d: 'M40 82Q33 129 80 136Q126 128 120 83M32 64L20 52L11 72L30 78M129 62L145 53L151 73L131 77',
+  },
+  {
+    d: 'M26 77C1 93 30 134 5 148C51 148 25 95 36 83M135 76C157 98 133 129 156 152C112 146 136 100 124 86',
+  },
+  {
+    d: 'M53 127L42 140L63 150L37 166L66 169L80 181L94 168L122 165L99 150L117 140L105 126',
+  },
+  { d: 'M80 149L62 139V162L80 153L98 162V139Z' },
+  {
+    d: 'M19 93Q29 133 16 141M138 96Q130 127 143 140M49 65L56 57M58 67L68 55M71 66L77 55M89 66L92 56',
+    role: 'soft',
+  },
+]
+
 /** The drawings of the records filed in the thriller bark stretch of the route. */
 export const thrillerBarkArt = {
   // The fog hides the hull until 343 (ch. 449).
@@ -213,49 +237,7 @@ export const thrillerBarkArt = {
   // shadow yet.
   'brook': BROOK_FORMAL,
 
-  // Her parasol, open and tilted in 3/4: the dome with two small devil
-  // horns, its far side hatched, the band of square teeth round the rim and
-  // the shaft down to its curled handle. Two of her ghosts drift beside it as
-  // eyeless wisps, in her colour. She carries it when she is first seen at
-  // 343 (ch. 449), as her ghosts drift home to her.
-  'perona': [
-    {
-      d: 'M20 96 C24 64 50 44 80 44 C110 44 136 64 140 96',
-      transform: PARASOL_TILT,
-    },
-    { d: ellipse(80, 96, 60, 14), transform: PARASOL_TILT },
-    {
-      d: 'M138.3 99.4 V106.4 L133.1 109.5 V102.5 M124.9 105.3 V112.3 L114.1 114.5 V107.5 M101.3 109.1 V116.1 L87.2 116.9 V109.9 M72.8 109.9 V116.9 L58.7 116.1 V109.1 M45.9 107.5 V114.5 L35.1 112.3 V105.3 M26.9 102.5 V109.5 L21.7 106.4 V99.4',
-      role: 'soft',
-      transform: PARASOL_TILT,
-    },
-    {
-      d: 'M80 44 C68 58 60 80 58 109 M80 44 C92 58 100 80 102 109',
-      role: 'soft',
-      transform: PARASOL_TILT,
-    },
-    {
-      d: 'M120 60 l6 -4 M128 72 l6 -4 M133 84 l6 -4',
-      role: 'ambient',
-      transform: PARASOL_TILT,
-    },
-    {
-      d: 'M64 50 c-6 -3 -10 -10 -9 -17 c4 5 9 8 14 9 M96 50 c6 -3 10 -10 9 -17 c-4 5 -9 8 -14 9',
-      transform: PARASOL_TILT,
-    },
-    {
-      d: 'M80 110 V166 c0 9 -5 13 -11 13 c-6 0 -8 -6 -4 -9 c3 -2 7 0 6 3',
-      transform: PARASOL_TILT,
-    },
-    {
-      d: 'M18 172 C10 162 14 146 26 146 C38 146 42 160 34 168 C29 173 30 182 40 188 C28 190 20 182 18 172 Z',
-      role: 'accent',
-    },
-    {
-      d: 'M146 132 C154 124 154 112 144 110 C134 108 128 118 134 126 C138 132 134 140 124 142 C136 146 142 138 146 132 Z',
-      role: 'accent',
-    },
-  ],
+  'perona': [...PERONA_HEAD, shadow(80, 188, 47)],
 
   // The bridal veil under its crown of flowers, folds falling to a wavy hem,
   // and the two warthog's tusks curving up out from under it. She proposes

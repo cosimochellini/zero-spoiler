@@ -349,6 +349,25 @@ const BENTHAM_SLIPPER: Stroke[] = [
   { d: 'M38 153Q62 166 119 162M52 144L79 161L95 146' },
 ]
 
+const NEFERTARI_COBRA_HEAD: Stroke[] = [
+  {
+    d: 'M38 131Q2 126 21 99Q4 84 25 65Q12 37 40 34Q45 9 73 18Q95 3 114 28Q148 25 135 63Q158 79 134 99Q152 129 121 132',
+  },
+  { d: 'M33 87Q46 69 44 45Q68 57 84 37Q100 56 114 49L127 86' },
+  { d: 'M40 77L48 109L63 123M120 77L113 110L97 123M77 72L70 94L83 97' },
+  {
+    d: 'M47 106Q68 118 79 110Q91 119 113 106L92 142H68ZM69 143V151H91V143M73 151L65 170L91 176L87 152',
+    role: 'accent',
+  },
+  {
+    d: 'M48 113L43 136L9 155L33 159L29 175L63 155M112 113L117 136L150 155L129 160L135 176L98 156',
+  },
+  {
+    d: 'M36 42Q22 51 35 65M114 34Q134 41 125 55M57 64L69 62M87 61L101 64M51 85L62 80M96 80L107 85M59 117L70 134M71 122L77 136M89 122L85 136M74 160L79 167',
+    role: 'soft',
+  },
+]
+
 /** The drawings of the records filed in the alabasta stretch of the route. */
 export const alabastaArt = {
   // The current climbs through the gate to the saddle above Twin Cape (62).
@@ -1298,36 +1317,7 @@ export const alabastaArt = {
     { d: 'M-4 188 q30 -8 60 0 t60 0 t60 0', role: 'ambient', dashed: true },
   ],
 
-  // The throne in 3/4, its tall back crested, the arms and the seat
-  // with its cushion, the underside hatched: where the king hears the news
-  // from his guards (92). Beside it a royal standard on its pole, the
-  // kingdom's sun on the banner: a circle with curved drops round it, as on
-  // the flags and sails of Alabasta (ch 130 p8, ep 79).
-  'nefertari-cobra': [
-    { d: 'M50 110 V36 M126 110 V36' },
-    { d: 'M50 36 Q88 14 126 36', role: 'soft' },
-    { d: 'M58 106 V44 Q88 28 118 44 V106', role: 'soft' },
-    { d: 'M34 118 H110 L126 110 H50 Z' },
-    { d: 'M34 118 V130 H110 V118 M110 130 L126 122 V110' },
-    { d: 'M40 116 Q72 108 104 116', role: 'soft' },
-    {
-      d: 'M34 118 V96 Q34 88 44 90 L50 92 M110 118 V100 Q112 92 120 94 L126 96',
-    },
-    { d: 'M38 130 V172 M106 130 V172 M122 124 V164' },
-    {
-      d: 'M44 140 l8 -6 M60 140 l8 -6 M76 140 l8 -6 M92 140 l8 -6',
-      role: 'ambient',
-    },
-    shadow(80, 182, 56),
-    { d: 'M143 178 V22 M147 178 V22' },
-    { d: `${circle(145, 18, 3)} M129 26 H161` },
-    { d: 'M131 26 V86 L145 77 L159 86 V26' },
-    { d: 'M153 70 l4 -2.5 M153 80 l4 -2.5', role: 'ambient' },
-    {
-      d: `${circle(145, 52, 4)} M145 45.5 Q142.2 42.5 146.8 39.5 Q147.8 42.5 145 45.5 M149.6 47.4 Q149.7 43.3 155.1 44.4 Q153.7 47.3 149.6 47.4 M151.5 52 Q154.5 49.2 157.5 53.8 Q154.5 54.8 151.5 52 M149.6 56.6 Q153.7 56.7 152.6 62.1 Q149.7 60.7 149.6 56.6 M145 58.5 Q147.8 61.5 143.2 64.5 Q142.2 61.5 145 58.5 M140.4 56.6 Q140.3 60.7 134.9 59.6 Q136.3 56.7 140.4 56.6 M138.5 52 Q135.5 54.8 132.5 50.2 Q135.5 49.2 138.5 52 M140.4 47.4 Q136.3 47.3 137.4 41.9 Q140.3 43.3 140.4 47.4`,
-      role: 'accent',
-    },
-  ],
+  'nefertari-cobra': [...NEFERTARI_COBRA_HEAD, shadow(80, 188, 47)],
 
   // The crude wooden club of the Sand-Sand Clan, the one the boy knocks the
   // bandit down with (ch 164 p8, ep 100), lying in 3/4: a heavy head out of
@@ -2406,23 +2396,16 @@ export const alabastaRedrawn: Redrawings = {
     },
   ],
 
-  // The same throne and standard, a newspaper propped on its seat, folded
-  // open: the headline and the columns as lines, a box where the
-  // photographs are.
-  // The paper says he has been murdered at the Levely at 1081 (ch. 1054).
   'nefertari-cobra': [
     {
       episode: 1081,
       chapter: 1054,
       value: [
-        ...alabastaArt['nefertari-cobra'],
-        { d: 'M64 104 L66 64 L104 66 L102 106' },
-        { d: 'M84 65 L83 105', role: 'soft' },
+        ...moved(NEFERTARI_COBRA_HEAD, 'translate(0 7) scale(0.79)'),
         {
-          d: 'M70 72 h10 M70 78 h10 M70 84 h10 M88 74 h10 M88 80 h10 M88 86 h10 M88 92 h10',
-          role: 'ambient',
+          d: 'M90 148L147 126L155 165L101 182ZM101 151L116 145L119 157L105 161ZM124 143L142 137M126 150L144 144M109 169L145 156',
         },
-        { d: 'M70 90 h10 v10 h-10 z', role: 'soft' },
+        shadow(80, 188, 47),
       ],
     },
   ],
