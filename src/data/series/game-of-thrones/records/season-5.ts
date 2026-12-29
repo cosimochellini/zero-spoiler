@@ -1,8 +1,29 @@
-import type { PlaceDossier } from '~/data/types'
+import type { Affiliation, PlaceDossier } from '~/data/types'
 
 import type { ThronesSaga, ThronesVocabulary } from './saga'
 import { season5Chronicles } from './season-5.chronicle'
 import { season5Relationships } from './season-5.relationships'
+
+/**
+ * A Sand Snake's affiliation from her gate (#2030): the Sand Snakes, Oberyn
+ * Martell's bastard daughters, as her log calls them there, and House
+ * Martell, which her text named before. A bastard has no birth house (owner,
+ * 2026-12-28, #2495); she carries the house because her text names it as
+ * her side, as Edric Storm's does. The pair, and the one medium that tells
+ * it, are her gate's.
+ */
+function sandSnake(
+  pin: Pick<Affiliation<ThronesVocabulary>, 'chapter' | 'episode' | 'source'>,
+): Affiliation<ThronesVocabulary> {
+  return {
+    ...pin,
+    factions: ['sand-snakes', 'house-martell'],
+    value: {
+      it: 'Serpi delle Sabbie, Casa Martell',
+      en: 'Sand Snakes, House Martell',
+    },
+  }
+}
 
 /**
  * Season 5 of the show and *A Feast for Crows*: the fifth stage (#1834),
@@ -419,6 +440,7 @@ export const season5: ThronesSaga = {
         {
           episode: 44,
           chapter: 228,
+          factions: ['house-martell'],
           value: { it: 'Casa Martell', en: 'House Martell' },
         },
         // #1874, the books' alone: in The Princess in the Tower (A Feast for
@@ -427,14 +449,17 @@ export const season5: ThronesSaga = {
         // has gone east for their heart's desire, and presses a cyvasse
         // dragon into her hand (A Wiki of Ice and Fire, the chapter). The
         // show never tells the pact; episode 49, where Arianne's heir step
-        // sets the same chapter, only orders it.
+        // sets the same chapter, only orders it. His birth house stays
+        // (owner, 2026-12-28, #2495); a supporter, as an ally, is no member
+        // of the house he supports (#2030).
         {
           episode: 49,
           chapter: 266,
           source: 'chapter',
+          factions: ['house-martell'],
           value: {
-            it: 'Sostenitore di Casa Targaryen',
-            en: 'Supporter of House Targaryen',
+            it: 'Casa Martell, sostenitore di Casa Targaryen',
+            en: 'House Martell, supporter of House Targaryen',
           },
         },
       ],
@@ -461,6 +486,7 @@ export const season5: ThronesSaga = {
         {
           episode: 46,
           chapter: 228,
+          factions: ['house-martell'],
           value: { it: 'Casa Martell', en: 'House Martell' },
         },
       ],
@@ -520,6 +546,7 @@ export const season5: ThronesSaga = {
           episode: 46,
           chapter: 247,
           source: 'episode',
+          factions: ['house-martell'],
           value: { it: 'Casa Martell', en: 'House Martell' },
         },
       ],
@@ -600,11 +627,7 @@ export const season5: ThronesSaga = {
         { episode: 49, chapter: 310, value: 'alive' },
       ],
       affiliation: [
-        {
-          episode: 44,
-          chapter: 228,
-          value: { it: 'Casa Martell', en: 'House Martell' },
-        },
+        sandSnake({ episode: 44, chapter: 228 }),
         // Stage 6 (#1961), the show's alone, with the role of the same scene:
         // Jaime tells the small council that the women have overthrown House
         // Martell, "Oathbreaker" (episode 53; Game of Thrones Wiki). She
@@ -660,12 +683,7 @@ export const season5: ThronesSaga = {
         { episode: 49, chapter: 310, source: 'chapter', value: 'alive' },
       ],
       affiliation: [
-        {
-          episode: 42,
-          chapter: 228,
-          source: 'chapter',
-          value: { it: 'Casa Martell', en: 'House Martell' },
-        },
+        sandSnake({ episode: 42, chapter: 228, source: 'chapter' }),
       ],
     },
     // Books only, as Nymeria above, released with her at 310.
@@ -704,12 +722,7 @@ export const season5: ThronesSaga = {
         { episode: 49, chapter: 310, source: 'chapter', value: 'alive' },
       ],
       affiliation: [
-        {
-          episode: 42,
-          chapter: 228,
-          source: 'chapter',
-          value: { it: 'Casa Martell', en: 'House Martell' },
-        },
+        sandSnake({ episode: 42, chapter: 228, source: 'chapter' }),
       ],
     },
     // Books only: The Captain of Guards (228), then her plot in The Soiled
@@ -755,6 +768,7 @@ export const season5: ThronesSaga = {
           episode: 42,
           chapter: 228,
           source: 'chapter',
+          factions: ['house-martell'],
           value: { it: 'Casa Martell', en: 'House Martell' },
         },
       ],
@@ -940,11 +954,18 @@ export const season5: ThronesSaga = {
         // leave her alive; chapter 344 orders it.
         { episode: 52, chapter: 344, source: 'episode', value: 'deceased' },
       ],
+      // A wife takes the house the story calls her by, and keeps the one she
+      // was born into (owner, 2026-12-28, #2495): her log makes her Lord
+      // Walder Frey's granddaughter at her gate, in both media.
       affiliation: [
         {
           episode: 45,
           chapter: 304,
-          value: { it: 'Casa Bolton', en: 'House Bolton' },
+          factions: ['house-bolton', 'house-frey'],
+          value: {
+            it: 'Casa Bolton, nata in Casa Frey',
+            en: 'House Bolton, born into House Frey',
+          },
         },
       ],
     },
@@ -1151,6 +1172,7 @@ export const season5: ThronesSaga = {
           episode: 43,
           chapter: 279,
           source: 'episode',
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -1179,6 +1201,7 @@ export const season5: ThronesSaga = {
           episode: 42,
           chapter: 222,
           source: 'episode',
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -1449,6 +1472,7 @@ export const season5: ThronesSaga = {
         {
           episode: 55,
           chapter: 244,
+          factions: ['house-greyjoy'],
           value: { it: 'Casa Greyjoy', en: 'House Greyjoy' },
         },
       ],
@@ -1476,6 +1500,7 @@ export const season5: ThronesSaga = {
           episode: 57,
           chapter: 259,
           source: 'chapter',
+          factions: ['house-lannister'],
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
       ],
@@ -1520,6 +1545,7 @@ export const season5: ThronesSaga = {
           episode: 57,
           chapter: 259,
           source: 'chapter',
+          factions: ['house-frey'],
           value: { it: 'Casa Frey', en: 'House Frey' },
         },
       ],
@@ -1565,6 +1591,7 @@ export const season5: ThronesSaga = {
           episode: 57,
           chapter: 259,
           source: 'chapter',
+          factions: ['house-lannister'],
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
       ],

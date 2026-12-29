@@ -887,7 +887,7 @@ saga's in `<saga>.factions.ts`, as
 [the Whole Cake Island saga's](content-provenance/one-piece-factions-whole-cake.md)
 (#2420). Both open the pages (#2022, #2008). Game of Thrones files eighteen:
 eleven houses, two sworn bodies and five other bodies, with gates and drawings
-and the tags of stages 1 to 4
+and the tags of all six stages
 ([its inventory](content-provenance/game-of-thrones-factions.md), #2024); each
 stage tags their members (#2026 to #2031) and #2032 opens the pages. Filing and
 opening are separate: a series lists `faction` in its `kinds` with its first

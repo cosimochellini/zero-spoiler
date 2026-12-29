@@ -47,15 +47,6 @@ const JOINS: TagPin[] = [
     chapter: 344,
     source: 'episode',
   },
-  // She stays a Sand Snake when the women take Dorne. Stage 5 (#2030) tags
-  // her gate, 44, which this pin then follows.
-  {
-    id: 'obara-sand',
-    faction: 'sand-snakes',
-    episode: 53,
-    chapter: 344,
-    source: 'episode',
-  },
 ]
 
 /** Where a member leaves: current one count before, former from the pin. */
@@ -105,6 +96,60 @@ const LEAVES: TagPin[] = [
     id: 'ellaria-sand',
     faction: 'house-martell',
     episode: 53,
+    chapter: 344,
+    source: 'episode',
+  },
+  // Obara's text names the Sand Snakes and Dorne alone once she takes it; she
+  // stays a Sand Snake (owner, 2026-12-29).
+  {
+    id: 'obara-sand',
+    faction: 'house-martell',
+    episode: 53,
+    chapter: 344,
+    source: 'episode',
+  },
+  // Hanged with the others, in the show alone.
+  {
+    id: 'olly',
+    faction: 'nights-watch',
+    episode: 53,
+    chapter: 344,
+    source: 'episode',
+  },
+  // Killed when Ellaria takes Dorne, in the show alone.
+  {
+    id: 'doran-martell',
+    faction: 'house-martell',
+    episode: 51,
+    chapter: 344,
+    source: 'episode',
+  },
+  {
+    id: 'areo-hotah',
+    faction: 'house-martell',
+    episode: 51,
+    chapter: 344,
+    source: 'episode',
+  },
+  {
+    id: 'trystane-martell',
+    faction: 'house-martell',
+    episode: 51,
+    chapter: 310,
+    source: 'episode',
+  },
+  // A wife killed with her newborn son, in the show alone: both her houses.
+  {
+    id: 'walda-frey',
+    faction: 'house-bolton',
+    episode: 52,
+    chapter: 344,
+    source: 'episode',
+  },
+  {
+    id: 'walda-frey',
+    faction: 'house-frey',
+    episode: 52,
     chapter: 344,
     source: 'episode',
   },
