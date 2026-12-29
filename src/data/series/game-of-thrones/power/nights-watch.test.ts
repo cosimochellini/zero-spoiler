@@ -28,8 +28,10 @@ const episode = (at: number): Bookmark => ({ mode: 'episode', episode: at })
 /**
  * The books' seats, in the page's order: Lord Commander, First Ranger,
  * First Builder, head of the stewards, maester, each listed once told.
- * Benjen stays First Ranger while missing, and Jon Lord Commander once
- * left for dead at chapter 341, which tells no death.
+ * Benjen stays First Ranger while missing, until Black Jack Bulwer leads a
+ * ranging at 300; Aemon's seat empties when he leaves for Oldtown at 231;
+ * and Jon stays Lord Commander once left for dead at chapter 341, which
+ * tells no death.
  */
 const MET = ['jeor-mormont', 'benjen-stark']
 const SUPPER = [...MET, 'bowen-marsh', 'aemon']
@@ -37,6 +39,8 @@ const SWORN = [...MET, 'othell-yarwyck', 'bowen-marsh', 'aemon']
 const NO_MORMONT = SWORN.with(0, V)
 const CHOSEN = SWORN.with(0, 'jon-snow')
 const NO_AEMON = CHOSEN.with(4, V)
+const BULWER = NO_AEMON.with(1, 'jack-bulwer')
+const NO_BULWER = NO_AEMON.with(1, V)
 
 const CHAPTERS: Steps = [
   [20, MET],
@@ -44,38 +48,35 @@ const CHAPTERS: Steps = [
   [49, SWORN],
   [177, NO_MORMONT],
   [223, CHOSEN],
-  [261, NO_AEMON],
+  [231, NO_AEMON],
+  [300, BULWER],
+  [303, NO_BULWER],
 ]
 
 /**
- * The show's: the stewards' seat opens with Bowen Marsh on screen at 41,
- * Ser Alliser is First Ranger from 43, and the hangings at 53 empty every
- * seat the mutiny had left standing.
+ * The show's: the First Builder's seat opens with Othell named at 37 and
+ * the stewards' with Bowen speaking at 45, Ser Alliser is First Ranger
+ * from 43, and the hangings at 53 empty every seat the mutiny had left
+ * standing.
  */
 const EP_MET = ['jeor-mormont', 'benjen-stark', 'aemon']
-const EP_SWORN = ['jeor-mormont', 'benjen-stark', 'othell-yarwyck', 'aemon']
-const EP_NO_MORMONT = EP_SWORN.with(0, V)
-const EP_STEWARDS = [
-  V,
-  'benjen-stark',
-  'othell-yarwyck',
-  'bowen-marsh',
-  'aemon',
-]
-const EP_CHOSEN = EP_STEWARDS.with(0, 'jon-snow')
+const EP_NO_MORMONT = EP_MET.with(0, V)
+const EP_BUILDER = [V, 'benjen-stark', 'othell-yarwyck', 'aemon']
+const EP_CHOSEN = EP_BUILDER.with(0, 'jon-snow')
 const EP_FIRST_RANGER = EP_CHOSEN.with(1, 'alliser-thorne')
-const EP_NO_AEMON = EP_FIRST_RANGER.with(4, V)
+const EP_STEWARDS = EP_FIRST_RANGER.toSpliced(3, 0, 'bowen-marsh')
+const EP_NO_AEMON = EP_STEWARDS.with(4, V)
 const EP_KILLED = EP_NO_AEMON.with(0, V)
 const EP_WOKEN = EP_NO_AEMON
 const EP_HANGED = [V, V, V, V, V]
 
 const EPISODES: Steps = [
   [3, EP_MET],
-  [7, EP_SWORN],
   [24, EP_NO_MORMONT],
-  [41, EP_STEWARDS],
+  [37, EP_BUILDER],
   [42, EP_CHOSEN],
   [43, EP_FIRST_RANGER],
+  [45, EP_STEWARDS],
   [47, EP_NO_AEMON],
   [50, EP_KILLED],
   [52, EP_WOKEN],
@@ -110,7 +111,7 @@ describe('the Night’s Watch officers', () => {
 
   // Neither medium tells a change past these, to the end of the stage.
   it.each([
-    [chapter(344), NO_AEMON],
+    [chapter(344), NO_BULWER],
     [episode(60), EP_HANGED],
   ] as const)('holds its seats at %o', (at, seats) => {
     expect(seatsAt(at)).toStrictEqual(seats)
@@ -154,6 +155,14 @@ describe('the Night’s Watch officers', () => {
     expect(seatLinksAt('alliser-thorne', episode(52))).toStrictEqual(seat)
     expect(seatLinksAt('alliser-thorne', episode(53))).toBeUndefined()
     expect(seatLinksAt('alliser-thorne', chapter(344))).toBeUndefined()
+  })
+
+  it('links Black Jack Bulwer’s page to the First Ranger’s seat until his death', () => {
+    const seat = [{ id: 'nights-watch', title: 'First Ranger' }]
+
+    expect(seatLinksAt('jack-bulwer', chapter(300))).toStrictEqual(seat)
+    expect(seatLinksAt('jack-bulwer', chapter(302))).toStrictEqual(seat)
+    expect(seatLinksAt('jack-bulwer', chapter(303))).toBeUndefined()
   })
 
   it('leaks nothing on either side of any of its gates', () => {

@@ -34,12 +34,22 @@ const WOKEN = { episode: 52, chapter: 344, source: 'episode' } as const
 const HANGED = { episode: 53, chapter: 344, source: 'episode' } as const
 
 /**
+ * Black Jack Bulwer, the books' alone: he leads a ranging in Jon VI of A
+ * Dance with Dragons (site chapter 300), and his head comes back on a spear
+ * in Melisandre I (303). The episodes only order them, as his status steps'
+ * do.
+ */
+const BULWER_RANGES = { episode: 54, chapter: 300, source: 'chapter' } as const
+const BULWER_DIES = { episode: 55, chapter: 303, source: 'chapter' } as const
+
+/**
  * The Night's Watch officers (#2508): the Lord Commander on top, the heads
  * of its three orders beneath him, and the maester of Castle Black.
  *
  * A death the story tells empties a seat, as One Piece's and Hunter x
- * Hunter's do. A holder who is missing (Benjen) or left for dead and never
- * told dead (Jon in the books) keeps it. An acting Lord Commander takes no
+ * Hunter's do. A holder who is missing (Benjen, until the books' Black
+ * Jack Bulwer takes his place) or left for dead and never told dead (Jon in
+ * the books) keeps it. An acting Lord Commander takes no
  * seat, as Feitan does not take the Phantom Troupe's (#1445): Alliser Thorne
  * after Mormont's death and after Jon's, and Edd after Jon leaves, both the
  * show's alone. The castle commanders, Cotter Pyke and Denys Mallister, are
@@ -83,7 +93,9 @@ export const NIGHTS_WATCH: PowerBody<ThronesVocabulary> = {
       title: { en: 'First Ranger', it: 'Primo Ranger' },
       holders: [
         // He goes missing beyond the Wall in both media and keeps the seat:
-        // Mormont says so in Jon I of A Clash of Kings (site chapter 80).
+        // Mormont says so in Jon I of A Clash of Kings (site chapter 80). The
+        // show's Jaremy Rykker acts in his place on the ranging; acting
+        // takes no seat.
         { episode: 3, chapter: 20, value: 'benjen-stark' },
         // Jon names Ser Alliser First Ranger: "High Sparrow" (episode 43),
         // the show's alone; the chapter matches his role step.
@@ -93,17 +105,26 @@ export const NIGHTS_WATCH: PowerBody<ThronesVocabulary> = {
           source: 'episode',
           value: 'alliser-thorne',
         },
+        // The books' First Ranger under Jon, a title only A Dance with
+        // Dragons' appendix gives him, so his holding waits for Jon VI (site
+        // chapter 300), where he leads one of Jon's three rangings. The
+        // episode only orders it.
+        { ...BULWER_RANGES, value: 'jack-bulwer' },
+        // His head is found on a spear outside Castle Black: Melisandre I
+        // (site chapter 303).
+        { ...BULWER_DIES, value: null },
         // Hanged in "Oathbreaker".
         { ...HANGED, value: null },
       ],
     },
     {
-      // The swearing in the godswood: "You Win or You Die" (episode 7), Jon
-      // VI (site chapter 49).
-      told: { revealedAtEpisode: 7, revealedAtChapter: 49 },
+      // The books tell the office at the swearing, Jon VI (site chapter
+      // 49). The show's Othell is an unnamed officer in season 1 and is
+      // first named, with his office, in "Mockingbird" (episode 37).
+      told: { revealedAtEpisode: 37, revealedAtChapter: 49 },
       title: { en: 'First Builder', it: 'Primo Costruttore' },
       holders: [
-        { episode: 7, chapter: 49, value: 'othell-yarwyck' },
+        { episode: 37, chapter: 49, value: 'othell-yarwyck' },
         // Hanged in "Oathbreaker"; the books keep him alive.
         { ...HANGED, value: null },
       ],
@@ -111,13 +132,13 @@ export const NIGHTS_WATCH: PowerBody<ThronesVocabulary> = {
     {
       // The books' Lord Steward (site chapter 22) is the show's First
       // Steward, a title no episode in the stage speaks, so the seat says
-      // neither, as his role step does. The show tells his office with his
-      // first time on screen, "The Wars to Come" (episode 41); "You Win or
-      // You Die" only names him.
-      told: { revealedAtEpisode: 41, revealedAtChapter: 22 },
+      // neither, as his role step does. The show tells his office in "Kill
+      // the Boy" (episode 45), his first lines among the officers; at 41 he
+      // is a silent figure, and "You Win or You Die" only names him.
+      told: { revealedAtEpisode: 45, revealedAtChapter: 22 },
       title: { en: 'Head of the stewards', it: 'Capo degli attendenti' },
       holders: [
-        { episode: 41, chapter: 22, value: 'bowen-marsh' },
+        { episode: 45, chapter: 22, value: 'bowen-marsh' },
         // He stabs Jon in both media and keeps the seat; the show hangs him
         // in "Oathbreaker".
         { ...HANGED, value: null },
@@ -127,12 +148,14 @@ export const NIGHTS_WATCH: PowerBody<ThronesVocabulary> = {
       told: AT_SUPPER,
       title: { en: 'Maester of Castle Black', it: 'Maestro di Castello Nero' },
       holders: [
-        // The books send him to Oldtown (site chapter 231) with no other
-        // maester named, and he keeps the seat until he dies.
         { episode: 3, chapter: 22, value: 'aemon' },
-        // He dies: "The Gift" (episode 47), Samwell IV of A Feast for Crows
-        // (site chapter 261). Neither medium names a successor in the stage.
-        { episode: 47, chapter: 261, value: null },
+        // The books send him to Oldtown by sea, Samwell I of A Feast for
+        // Crows (site chapter 231), and his role step drops Castle Black;
+        // no other maester is named. Episode 42 only orders it.
+        { episode: 42, chapter: 231, source: 'chapter', value: null },
+        // The show keeps him at Castle Black until he dies there: "The
+        // Gift" (episode 47). No successor is named in the stage.
+        { episode: 47, chapter: 261, source: 'episode', value: null },
       ],
     },
   ],

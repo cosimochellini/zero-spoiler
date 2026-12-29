@@ -158,6 +158,37 @@ export const season6: ThronesSaga = {
         },
       ],
     },
+    // Books only: Jon VI (300) and Melisandre I (303). Known as Black Jack
+    // Bulwer, he leads the rangers who take Sam, Aemon and Gilly toward
+    // Eastwatch, then one of Jon's three rangings; his head comes back on a
+    // spear (A Wiki of Ice and Fire, Jack Bulwer and Chapters 28 and 31).
+    'jack-bulwer': {
+      relationships: season6Relationships['jack-bulwer'], // #2508
+      chronicle: season6Chronicles['jack-bulwer'], // #2508
+      role: {
+        it: 'Primo Ranger dei Guardiani della notte',
+        en: 'First Ranger of the Night’s Watch',
+      },
+      log: {
+        it: 'Lo chiamano Black Jack Bulwer. Guida i ranger che scortano Samwell Tarly, maestro Aemon e Gilly da Castello Nero verso Forte Orientale. Il lord comandante Jon Snow lo manda poi oltre la Barriera con altri due uomini, a capo di una delle tre perlustrazioni che fa partire insieme.',
+        en: 'He is known as Black Jack Bulwer. He leads the rangers who escort Samwell Tarly, Maester Aemon and Gilly from Castle Black toward Eastwatch. Lord Commander Jon Snow then sends him beyond the Wall with two other men, at the head of one of three rangings he sends out together.',
+      },
+      status: [
+        { episode: 54, chapter: 300, source: 'chapter', value: 'alive' },
+        // Melisandre I (303): his head is found on a spear north of Castle
+        // Black, his eyes gone.
+        { episode: 55, chapter: 303, source: 'chapter', value: 'deceased' },
+      ],
+      affiliation: [
+        {
+          episode: 54,
+          chapter: 300,
+          source: 'chapter',
+          factions: ['nights-watch'],
+          value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
+        },
+      ],
+    },
     // Books only: Jon IX (316) and Jon X (321). She flees to Castle Black
     // from the marriage her great-uncle Arnolf has made for her with his son
     // Cregan, warns Jon of the Karstarks' plan to betray Stannis, and weds
@@ -1349,6 +1380,29 @@ export const season6: ThronesSaga = {
         en: 'A wildling who swears the Night’s Watch’s vows and trains its recruits.',
       },
       visual: { art: 'leathers', tint: 'sand' },
+    },
+    // Books: Jon VI (site chapter 300), where Jon sends out three rangings
+    // and one is Black Jack Bulwer's (A Wiki of Ice and Fire, Chapter 28).
+    // He is first seen in Jon VII of A Storm of Swords (208) and leads Sam's
+    // escort in A Feast for Crows (231) and A Dance with Dragons (279); no
+    // page read quotes his name in dialogue, so the record takes the safe
+    // later chapter, the one his First Ranger's seat opens at (owner check,
+    // #2508). Only the book's appendix calls him First Ranger. The show
+    // casts a ranger by the name in season 4 but never says it (the Game of
+    // Thrones Wiki has no page for him).
+    // Italian: the name is kept; the Mondadori form is not checked.
+    {
+      id: 'jack-bulwer',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 54,
+      revealedAtChapter: 300,
+      name: { it: 'Jack Bulwer', en: 'Jack Bulwer' },
+      summary: {
+        it: 'Un ranger dei Guardiani della notte, a capo di una delle perlustrazioni che Jon Snow manda oltre la Barriera.',
+        en: 'A ranger of the Night’s Watch who leads one of the rangings Jon Snow sends beyond the Wall.',
+      },
+      visual: { art: 'jack-bulwer', tint: 'teal' },
     },
     // Books: Jon X (site chapter 321), Melisandre at the wedding: "Alys, do
     // you swear to share your fire with Sigorn" (A Wiki of Ice and Fire,

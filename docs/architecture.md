@@ -1357,17 +1357,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 490                                                                                     |
-| Characters             | 335                                                                                     |
+| Records                | 491                                                                                     |
+| Characters             | 336                                                                                     |
 | Factions               | 18                                                                                      |
 | Bodies of power        | 1, with 5 seats                                                                         |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 496, one per record and 6 for the seasons' headings, plus 304 redrawings of 216 records |
-| Chronicle stories      | 3083, for 335 characters                                                                |
-| Dated timelines        | 1711                                                                                    |
-| Affiliation steps      | 419                                                                                     |
-| Status steps           | 649                                                                                     |
+| Line drawings          | 497, one per record and 6 for the seasons' headings, plus 305 redrawings of 217 records |
+| Chronicle stories      | 3085, for 336 characters                                                                |
+| Dated timelines        | 1716                                                                                    |
+| Affiliation steps      | 420                                                                                     |
+| Status steps           | 651                                                                                     |
 | Later visits to places | 50                                                                                      |
 
 <!-- End of the generated counts. -->
