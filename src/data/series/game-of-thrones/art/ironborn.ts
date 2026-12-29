@@ -195,25 +195,20 @@ const SMILER: Stroke[] = [
   { d: 'M30 150 H124', role: 'ambient', dashed: true },
 ]
 
-/** Euron's ship's hull, under all his drawings. */
-const SILENCE_KEEL: Stroke[] = [
+/** Euron's ship's hull, mast and yard, under all his drawings. */
+const SILENCE_HULL: Stroke[] = [
   { d: 'M36 124 Q84 140 136 120 L132 132 Q86 152 40 136 Z' },
   { d: 'M36 124 Q28 112 30 98 Q31 90 38 92' },
   { d: 'M136 120 Q142 112 140 104' },
   { d: 'M44 128 Q86 142 130 126', role: 'soft' },
   { d: 'M98 139 l5 -4 M108 136 l5 -4 M118 132 l5 -4', role: 'ambient' },
-]
-
-/** The hull with its mast and yard standing, under both his living drawings. */
-const SILENCE_HULL: Stroke[] = [
-  ...SILENCE_KEEL,
   { d: 'M88 132 V24 M48 38 L128 28' },
 ]
 
 /** The full sail, bellied in the wind. */
 const SILENCE_SAIL = 'M50 40 L126 30 Q140 68 124 106 L62 114 Q44 80 50 40 Z'
 
-/** The sail's seams and the rigging, under both his drawings. */
+/** The sail's seams and the rigging, under all his drawings. */
 const SILENCE_RIGGING: Stroke[] = [
   { d: 'M74 37 Q86 74 78 112 M102 34 Q116 70 104 109', role: 'soft' },
   { d: 'M88 24 L32 94 M62 114 L58 126 M124 106 L130 122', role: 'soft' },
@@ -275,13 +270,15 @@ export const ironbornRedrawn: Redrawings = {
         ...SEA,
       ],
     },
-    // The same ship wrecked: heeled over, the mast snapped above the yard
-    // that has come down across the deck, the sail, still the accent, torn
-    // and hanging from it, smoke rising. Drogon burns the Iron Fleet and the
-    // Silence with it in "The Bells" (episode 72), and Euron dies of Jaime's
-    // sword the same day (Game of Thrones Wiki, The Bells). The show's alone
-    // (#2524): the books leave him alive, so chapter 344, their last, only
-    // orders it. How he dies is not drawn.
+    // The same ship on fire, heeled in the water, its mast and sail still
+    // standing, flames along both sides of the deck as the accent and smoke
+    // above the yard. In "The Bells" (episode 72) Drogon all but destroys
+    // the Iron Fleet with his fire, the Silence included, and Euron jumps
+    // into the sea and dies of Jaime's sword the same day (Game of Thrones
+    // Wiki, The Bells). The fire and the smoke rest on that; the heel is the
+    // ship being destroyed; the shapes of the flames are drawn by eye. The
+    // show's alone (#2524): the books leave him alive, so chapter 344, their
+    // last, only orders it. How he dies is not drawn.
     {
       episode: 72,
       chapter: 344,
@@ -289,22 +286,18 @@ export const ironbornRedrawn: Redrawings = {
       value: [
         ...moved(
           [
-            ...SILENCE_KEEL,
-            { d: 'M88 91 V70 L92 61 M88 70 L84 63' },
-            { d: 'M44 100 L126 84' },
+            ...SILENCE_HULL,
+            { d: SILENCE_SAIL },
+            ...SILENCE_RIGGING,
             {
-              d: 'M54 98 L116 86 Q122 100 114 116 L108 110 L103 121 L96 112 L88 124 L82 114 L72 122 L66 112 Q56 108 54 98 Z',
+              d: 'M40 130 Q30 110 42 94 Q42 108 50 110 Q46 88 60 72 Q60 94 68 100 Q70 86 78 80 Q82 104 72 132 M98 136 Q88 112 100 96 Q102 110 108 112 Q106 88 120 74 Q120 96 128 100 Q132 90 138 86 Q140 110 130 128',
               role: 'accent',
             },
-            {
-              d: 'M76 94 Q80 104 76 116 M100 89 Q106 100 100 112',
-              role: 'soft',
-            },
           ],
-          'translate(0 6) rotate(-14 86 132)',
+          'rotate(-8 86 132)',
         ),
         {
-          d: 'M98 52 Q90 42 97 32 Q104 22 97 12 M112 62 Q106 54 111 46 Q116 38 112 30',
+          d: 'M62 30 Q54 20 62 12 Q70 4 64 -6 M116 24 Q124 14 116 6 Q108 -2 114 -10',
           role: 'ambient',
         },
         ...SEA,

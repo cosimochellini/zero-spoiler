@@ -816,18 +816,18 @@ describe('the stage’s edge', () => {
   })
 
   it.each(LOCALES)(
-    'wrecks Euron’s ship at his show death and keeps his sails in the books, in %s',
+    'burns Euron’s ship at his show death and keeps his sails in the books, in %s',
     (locale) => {
       const euron = character('euron-greyjoy')
       const drawn = (unit: Unit, count: number): Stroke[] =>
         drawingOf(euron, reader(unit, count, locale)).strokes
-      const [crowned, wrecked] = REDRAWINGS['euron-greyjoy'] ?? []
+      const [crowned, burning] = REDRAWINGS['euron-greyjoy'] ?? []
 
-      expect(wrecked?.episode).toBe(72)
-      expect(wrecked?.source).toBe('episode')
+      expect(burning?.episode).toBe(72)
+      expect(burning?.source).toBe('episode')
       expect(drawn('episode', 71)).toStrictEqual(crowned?.value)
-      expect(drawn('episode', 72)).toStrictEqual(wrecked?.value)
-      expect(drawn('episode', 73)).toStrictEqual(wrecked?.value)
+      expect(drawn('episode', 72)).toStrictEqual(burning?.value)
+      expect(drawn('episode', 73)).toStrictEqual(burning?.value)
       expect(drawn('chapter', 344)).toStrictEqual(DRAWINGS['euron-greyjoy'])
     },
   )
@@ -1088,7 +1088,7 @@ describe.each(
  */
 const GROUP_STAGES: Record<string, [number, number][]> = {
   // The show's driftwood crown at his gate, added by #1981, and his ship
-  // wrecked at his show death (#2524).
+  // on fire at his show death (#2524).
   'euron-greyjoy': [
     [55, 245],
     [72, 344],
