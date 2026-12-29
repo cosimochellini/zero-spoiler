@@ -9880,6 +9880,38 @@ const FORMER_HAND: { at: number; owner: string; through: number }[] = [
 ]
 
 /**
+ * Othell's show cards (#2514, review round 1), held in the past tense for
+ * as long as they stay: the tunnel card from the attack on Castle Black
+ * (39) to the eve of the choosing, and Alliser's rival card past it.
+ */
+const OTHELL_HELD: HeldRow[] = [
+  {
+    owner: 'othell-yarwyck',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 39,
+    through: 41,
+    type: { en: 'Steward', it: 'Attendente' },
+    words: {
+      en: 'proposed sealing the tunnel',
+      it: 'ha proposto di sigillare il tunnel',
+    },
+  },
+  {
+    owner: 'othell-yarwyck',
+    person: 'alliser-thorne',
+    unit: 'episode',
+    at: 43,
+    through: 49,
+    type: { en: 'Rival at the choosing', it: 'Rivale alla scelta' },
+    words: {
+      en: 'He was level with Jon when Othell counted the votes',
+      it: 'Era alla pari con Jon quando Othell ha contato i voti',
+    },
+  },
+]
+
+/**
  * Words a snapshot ends: on the card one count before `at`, and on none of
  * the owner's cards on that person from `at` to the end of the show.
  */
@@ -9989,6 +10021,7 @@ describe.each(LOCALES)(
     )
 
     checkHeld(ENDED, locale)
+    checkHeld(OTHELL_HELD, locale)
   },
 )
 

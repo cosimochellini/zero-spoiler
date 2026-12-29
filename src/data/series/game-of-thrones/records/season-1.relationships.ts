@@ -25567,8 +25567,8 @@ const wall4 = {
     character: 'jon-snow',
     type: { en: 'Steward', it: 'Attendente' },
     summary: {
-      en: 'Eddard Stark’s bastard, a steward who wants the tunnel sealed before Mance’s army comes. Othell sides with Alliser against him.',
-      it: 'Il bastardo di Eddard Stark, un attendente che vuole sigillare il tunnel prima che arrivi l’esercito di Mance. Othell si schiera con Alliser contro di lui.',
+      en: 'Eddard Stark’s bastard, a steward who proposed sealing the tunnel before Mance’s army arrived. Othell sided with Alliser against him.',
+      it: 'Il bastardo di Eddard Stark, un attendente che ha proposto di sigillare il tunnel prima dell’arrivo dell’esercito di Mance. Othell si è schierato con Alliser contro di lui.',
     },
   },
   otAlliser37: {
@@ -30761,10 +30761,10 @@ const wall5 = {
   },
   otAlliser42: {
     character: 'alliser-thorne',
-    type: { en: 'Candidate', it: 'Candidato' },
+    type: { en: 'Rival at the choosing', it: 'Rivale alla scelta' },
     summary: {
-      en: 'The candidate level with Jon when Othell counts the votes, until Aemon votes for Jon.',
-      it: 'Il candidato alla pari con Jon quando Othell conta i voti, finché Aemon non vota per Jon.',
+      en: 'He was level with Jon when Othell counted the votes, until Aemon voted for Jon.',
+      it: 'Era alla pari con Jon quando Othell ha contato i voti, finché Aemon non ha votato per Jon.',
     },
   },
   otJon50: {
