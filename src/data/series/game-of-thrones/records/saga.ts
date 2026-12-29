@@ -22,7 +22,8 @@ export interface ThronesEntity extends Entity {
  * place is, and the realm it lies in, beyond the Wall or across the sea in
  * Essos. Only the words a filed place uses (#853): a realm with no place yet
  * comes with its first. Its groups are its houses and sworn bodies, each a
- * faction record (`./factions`), labelled in
+ * faction record (`./factions`), and the Iron Throne's small council, a body
+ * of the ranks page alone (#2506), all labelled in
  * `~/i18n/dictionaries/game-of-thrones/groups` (#2024). An affiliation is
  * still prose alone until each stage tags its members (#2026 to #2031).
  */

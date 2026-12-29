@@ -684,6 +684,21 @@ const STORIES: Row[] = [
     chapter: 243,
     title: 'Grand admiral',
   },
+  // #2506, filed with the Iron Throne's ranks.
+  {
+    id: 'paxter-redwyne',
+    medium: 'books',
+    episode: 42,
+    chapter: 242,
+    title: 'Advice refused',
+  },
+  {
+    id: 'paxter-redwyne',
+    medium: 'books',
+    episode: 44,
+    chapter: 258,
+    title: 'The siege of Dragonstone',
+  },
   {
     id: 'aurane-waters',
     medium: 'books',
@@ -3311,6 +3326,8 @@ const FIRST: { chapter: number; episode: number; id: string }[] = [
   { id: 'falyse-stokeworth', episode: 43, chapter: 250 },
   { id: 'balman-byrch', episode: 43, chapter: 250 },
   { id: 'blue-bard', episode: 46, chapter: 265 },
+  // #2506, filed with the Iron Throne's ranks.
+  { id: 'paxter-redwyne', episode: 42, chapter: 242 },
   // Winterfell (#1870).
   { id: 'walda-frey', episode: 45, chapter: 309 },
   { id: 'lothor-brune', episode: 41, chapter: 236 },

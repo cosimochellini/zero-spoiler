@@ -1,10 +1,13 @@
 import type { Locale } from '~/i18n/locales'
 
 /**
- * Game of Thrones' groups, each a faction record (#2024): the great houses,
- * the two houses that rise in the riverlands and the north, the two sworn
- * bodies of the realm, and five more bodies the owner added: the City Watch,
- * the Faith Militant, the Golden Company, the Iron Bank and the Sand Snakes.
+ * Game of Thrones' groups. All but one are a faction record (#2024): the
+ * great houses, the two houses that rise in the riverlands and the north, the
+ * two sworn bodies of the realm, and five more bodies the owner added: the
+ * City Watch, the Faith Militant, the Golden Company, the Iron Bank and the
+ * Sand Snakes. The Iron Throne and its small council is a body of the ranks
+ * page alone (#2506), with no faction record, so it has no faction page and
+ * no affiliation tags it.
  */
 export type ThronesGroup =
   | 'city-watch'
@@ -22,13 +25,15 @@ export type ThronesGroup =
   | 'house-tully'
   | 'house-tyrell'
   | 'iron-bank'
+  | 'iron-throne'
   | 'kingsguard'
   | 'nights-watch'
   | 'sand-snakes'
 
 /**
  * The name of every Game of Thrones group, its faction record's own, in both
- * locales. Server-only, and not part of the series' copy, which every page
+ * locales; the Iron Throne's is its body's name on the ranks page, opened
+ * where both media have named the small council (#2506). Server-only, and not part of the series' copy, which every page
  * ships: some name a house the reader meets late (House Martell). The faction
  * pages and a character's links to them print the record's name, once its
  * gate is reached. The Italian follows the Italian dub, as Italian Wikipedia
@@ -57,6 +62,7 @@ export const GAME_OF_THRONES_GROUPS: Record<
     'sand-snakes': 'Sand Snakes',
     'faith-militant': 'Faith Militant',
     'golden-company': 'Golden Company',
+    'iron-throne': 'Iron Throne and small council',
   },
   it: {
     'nights-watch': 'Guardiani della notte',
@@ -77,5 +83,6 @@ export const GAME_OF_THRONES_GROUPS: Record<
     'sand-snakes': 'Serpi delle Sabbie',
     'faith-militant': 'Credo Militante',
     'golden-company': 'Compagnia Dorata',
+    'iron-throne': 'Trono di Spade e Concilio ristretto',
   },
 }

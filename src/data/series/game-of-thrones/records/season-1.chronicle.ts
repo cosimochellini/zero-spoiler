@@ -7868,8 +7868,8 @@ export const season1Chronicles = {
       [3, 19],
       { it: 'La visitatrice segreta', en: 'The secret visitor' },
       {
-        it: 'Varys è il maestro dei sussurri nel Concilio ristretto. Sa che [[catelyn-stark|Catelyn Stark]] è giunta ad Approdo del Re in segreto, e del pugnale che ha portato con sé. Quando lei viene condotta da [[petyr-baelish|Petyr Baelish]] al castello, Varys li raggiunge, le esprime il suo dispiacere per il figlio [[bran-stark|Bran]] e chiede di vedere il pugnale. Petyr dice che era suo, finché non lo perse in una scommessa con [[tyrion-lannister|Tyrion Lannister]].',
-        en: 'Varys is the master of whisperers on the small council. He knows that [[catelyn-stark|Catelyn Stark]] has come to King’s Landing in secret, and of the dagger she has brought. When she is taken to [[petyr-baelish|Petyr Baelish]] in the castle, Varys joins them, offers his sympathy for her son [[bran-stark|Bran]] and asks to see the knife. Petyr says it was his, until he lost it in a wager to [[tyrion-lannister|Tyrion Lannister]].',
+        it: 'Varys siede nel Concilio ristretto. Sa che [[catelyn-stark|Catelyn Stark]] è giunta ad Approdo del Re in segreto, e del pugnale che ha portato con sé. Quando lei viene condotta da [[petyr-baelish|Petyr Baelish]] al castello, Varys li raggiunge, le esprime il suo dispiacere per il figlio [[bran-stark|Bran]] e chiede di vedere il pugnale. Petyr dice che era suo, finché non lo perse in una scommessa con [[tyrion-lannister|Tyrion Lannister]].',
+        en: 'Varys sits on the small council. He knows that [[catelyn-stark|Catelyn Stark]] has come to King’s Landing in secret, and of the dagger she has brought. When she is taken to [[petyr-baelish|Petyr Baelish]] in the castle, Varys joins them, offers his sympathy for her son [[bran-stark|Bran]] and asks to see the knife. Petyr says it was his, until he lost it in a wager to [[tyrion-lannister|Tyrion Lannister]].',
       },
     ),
     onScreen(

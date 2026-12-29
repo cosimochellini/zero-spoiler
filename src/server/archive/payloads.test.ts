@@ -749,9 +749,11 @@ const EVERY_LABEL = LOCALES.flatMap((locale) =>
 // its body on the ranks page and a holder's seats, and nowhere else (#988,
 // #1442): a page holds it only once an eater the reader has reached stands
 // in it, or the body is listed.
+// Game of Thrones' place pages take some 36 s once the Iron Throne's seven
+// seats add their gates to the sweep (#2506), hence the minute.
 describe.each(LABELLED)(
   'a group label of $slug',
-  { timeout: 30_000 },
+  { timeout: 60_000 },
   ({ series }) => {
     it.each(payloadsFor(series.archive))(
       'is not in $name before the fruit album or the ranks page has its group',

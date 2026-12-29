@@ -7391,8 +7391,8 @@ const crown = {
     character: 'varys',
     type: { en: 'Fellow councillor', it: 'Collega nel Concilio' },
     summary: {
-      en: 'The master of whisperers, who sits with him on the small council.',
-      it: 'Il maestro dei sussurri, che siede con lui nel Concilio ristretto.',
+      en: 'A councillor who sits with him on the small council.',
+      it: 'Un consigliere che siede con lui nel Concilio ristretto.',
     },
   },
   petNed: {
@@ -28690,12 +28690,13 @@ const kingsLanding5 = {
       it: 'Il più giovane dei Kettleblack, incatenato e frustato dalla Fede. Osney ritratta la storia su Margaery, accusa Cersei e dice di aver ucciso il vecchio Alto Septon per ordine di Cersei.',
     },
   },
+  // His role step at 269 puts him off the small council (#2506 review).
   cerQyburn269: {
     character: 'qyburn',
-    type: { en: 'Master of whisperers', it: 'Maestro dei sussurri' },
+    type: { en: 'Off the small council', it: 'Fuori dal concilio ristretto' },
     summary: {
-      en: 'The master of whisperers, who visits her cell. Qyburn tells her who rules now and writes down her plea to Jaime.',
-      it: 'Il maestro dei sussurri, che va a trovarla in cella. Qyburn le racconta chi governa ora e scrive per lei la supplica a Jaime.',
+      en: 'Put off the small council, though he still runs the whisperers, he visits her cell. Qyburn tells her who rules now and writes down her plea to Jaime.',
+      it: 'Escluso dal concilio ristretto, ma ancora a capo dei sussurratori, va a trovarla in cella. Qyburn le racconta chi governa ora e scrive per lei la supplica a Jaime.',
     },
   },
   cerMargaery269: {
@@ -32634,9 +32635,10 @@ const kingsLanding6 = {
       it: 'Un cavaliere gigantesco della Guardia reale, che la solleva quando crolla alla fine della camminata e la porta dentro la Fortezza Rossa. Qyburn lo presenta come il campione della regina.',
     },
   },
+  // Off the small council since 269, his role step (#2506 review).
   cerQyburn337: {
     character: 'qyburn',
-    type: { en: 'Master of whisperers', it: 'Maestro dei sussurri' },
+    type: { en: 'Off the small council', it: 'Fuori dal concilio ristretto' },
     summary: {
       en: 'Her man, who meets her in the Red Keep’s yard after the walk and presents Ser Robert Strong to her.',
       it: 'L’uomo della regina, che la accoglie nel cortile della Fortezza Rossa dopo la camminata e le presenta ser Robert Strong.',

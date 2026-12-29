@@ -34,6 +34,8 @@ const RECORDS: {
   { id: 'high-sparrow', episode: 43, chapter: 262 },
   { id: 'osney-kettleblack', episode: 42, chapter: 243, source: 'chapter' },
   { id: 'aurane-waters', episode: 42, chapter: 242, source: 'chapter' },
+  // #2506, filed with the Iron Throne's ranks.
+  { id: 'paxter-redwyne', episode: 42, chapter: 242, source: 'chapter' },
   { id: 'orton-merryweather', episode: 42, chapter: 243, source: 'chapter' },
   { id: 'harys-swyft', episode: 42, chapter: 243, source: 'chapter' },
   { id: 'gyles-rosby', episode: 41, chapter: 233, source: 'chapter' },
@@ -76,6 +78,15 @@ const STEPS: {
     chapter: 243,
     source: 'chapter',
   },
+  // #2506: Kevan's council, in Cersei I of A Dance with Dragons.
+  {
+    id: 'paxter-redwyne',
+    en: 'Master of ships',
+    it: 'Maestro delle navi',
+    episode: 48,
+    chapter: 326,
+    source: 'chapter',
+  },
   {
     id: 'aurane-waters',
     en: 'Fled with the royal fleet',
@@ -102,8 +113,8 @@ const STEPS: {
   },
   {
     id: 'harys-swyft',
-    en: 'Lord treasurer',
-    it: 'Tesoriere',
+    en: 'Master of coin',
+    it: 'Maestro del conio',
     episode: 46,
     chapter: 265,
     source: 'chapter',
