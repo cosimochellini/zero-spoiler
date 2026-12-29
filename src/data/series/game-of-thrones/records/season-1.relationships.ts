@@ -2442,15 +2442,7 @@ const links = {
     },
   },
 
-  // Othell Yarwyck (show only within the stage)
-  othlJon: {
-    character: 'jon-snow',
-    type: { en: 'New brother', it: 'Nuovo confratello' },
-    summary: {
-      en: 'Eddard Stark’s bastard son. Othell goes with him beyond the Wall to witness his vow at a heart tree.',
-      it: 'Il figlio bastardo di Eddard Stark. Othell lo accompagna oltre la Barriera come testimone del suo giuramento davanti a un albero del cuore.',
-    },
-  },
+  // Othell Yarwyck, the show: carried into "Mother's Mercy" (episode 50).
   othlSamwell: {
     character: 'samwell-tarly',
     type: { en: 'New brother', it: 'Nuovo confratello' },
@@ -25568,24 +25560,25 @@ const wall4 = {
       it: 'Il bastardo di Eddard Stark, tornato dai bruti, che difende Castello Nero con i pochi confratelli rimasti.',
     },
   },
-  // Othell Yarwyck
-  otJon31: {
+  // Othell Yarwyck. The show's: the meeting on the tunnel in "Mockingbird"
+  // (37), where the show first names him (#2514).
+  otJon37: {
     character: 'jon-snow',
-    type: { en: 'Brother on trial', it: 'Confratello sotto accusa' },
+    type: { en: 'Steward', it: 'Attendente' },
     summary: {
-      en: 'Eddard Stark’s bastard, questioned by the panel Othell sits on. Jon admits killing Qhorin and warns of Mance’s army.',
-      it: 'Il bastardo di Eddard Stark, interrogato dalla commissione di cui Othell fa parte. Jon ammette di aver ucciso Qhorin e avverte dell’esercito di Mance.',
+      en: 'Eddard Stark’s bastard, a steward who wants the tunnel sealed before Mance’s army comes. Othell sides with Alliser against him.',
+      it: 'Il bastardo di Eddard Stark, un attendente che vuole sigillare la galleria prima che arrivi l’esercito di Mance. Othell si schiera con Alliser contro di lui.',
     },
   },
-  otAlliser31: {
+  otAlliser37: {
     character: 'alliser-thorne',
     type: {
       en: 'Acting Lord Commander',
       it: 'Lord Comandante facente funzione',
     },
     summary: {
-      en: 'The acting Lord Commander, who presides over Jon’s hearing.',
-      it: 'Il Lord Comandante facente funzione, che presiede l’udienza di Jon.',
+      en: 'The acting Lord Commander, who asks Othell’s view on sealing the tunnel. Othell reluctantly sides with him.',
+      it: 'Il Lord Comandante facente funzione, che chiede a Othell il suo parere sulla galleria. Othell si schiera con lui a malincuore.',
     },
   },
   otJon223: {
@@ -48027,21 +48020,16 @@ export const season1Relationships = {
       value: [links.todJonDesert, links.todSamwell],
     },
   ],
-  // Show only: the book has him at the oath but tells no tie of his.
+  // The book has him at the oath but tells no tie of his before Jon XII.
   'othell-yarwyck': [
+    // Stage 4 (#1768). The show: the meeting on the tunnel in "Mockingbird"
+    // (37), his show gate (#2514). The books: Jon XII (223), where he
+    // withdraws in Jon's favor.
     {
-      episode: 7,
-      chapter: 49,
-      source: 'episode',
-      value: [links.othlJon, links.othlSamwell],
-    },
-    // Stage 4 (#1768). The show: the hearing (31). The books: Jon XII (223),
-    // where he withdraws in Jon's favor.
-    {
-      episode: 31,
+      episode: 37,
       chapter: 223,
       source: 'episode',
-      value: [wall4.otJon31, wall4.otAlliser31, links.othlSamwell],
+      value: [wall4.otJon37, wall4.otAlliser37],
     },
     {
       episode: 40,

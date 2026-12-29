@@ -2120,8 +2120,8 @@ export const season1Chronicles = {
       [31, 213],
       { it: 'Davanti a cinque confratelli', en: 'Before five brothers' },
       {
-        it: 'Jon è guarito dalle frecce di [[ygritte|Ygritte]]. Confida a [[samwell-tarly|Sam]] di aver sempre invidiato [[robb-stark|Robb]], ora morto, senza mai riuscire a odiarlo. Sam accompagna Jon davanti a cinque confratelli, tra cui maestro [[aemon|Aemon]], [[alliser-thorne|Alliser Thorne]], Lord Comandante facente funzione, [[othell-yarwyck|Othell Yarwyck]] e [[janos-slynt|Janos Slynt]]. Jon ammette di aver ucciso [[qhorin-halfhand|Qhorin]], come Qhorin stesso voleva, di aver vissuto con i bruti e di essere andato a letto con una di loro. Janos chiede la sua testa, e Alliser non crede a una parola di Jon. Jon li avverte che [[mance-rayder|Mance Rayder]] sta arrivando con centomila bruti. Aemon invece crede a Jon, che salva la testa.',
-        en: 'Jon has recovered from [[ygritte|Ygritte]]’s arrows. He tells [[samwell-tarly|Sam]] that he always envied [[robb-stark|Robb]], now dead, but could never hate him. Sam brings Jon before a panel of five brothers, among them Maester [[aemon|Aemon]], [[alliser-thorne|Alliser Thorne]], the acting Lord Commander, [[othell-yarwyck|Othell Yarwyck]] and [[janos-slynt|Janos Slynt]]. Jon admits that he killed [[qhorin-halfhand|Qhorin]], at Qhorin’s own wish, and that he lived with the wildlings and lay with one of them. Janos calls for Jon’s head, and Alliser does not believe a word Jon says. Jon warns them that [[mance-rayder|Mance Rayder]] is coming with a hundred thousand wildlings. Aemon believes Jon, and Jon keeps his head.',
+        it: 'Jon è guarito dalle frecce di [[ygritte|Ygritte]]. Confida a [[samwell-tarly|Sam]] di aver sempre invidiato [[robb-stark|Robb]], ora morto, senza mai riuscire a odiarlo. Sam accompagna Jon davanti a cinque confratelli, tra cui maestro [[aemon|Aemon]], [[alliser-thorne|Alliser Thorne]], Lord Comandante facente funzione, e [[janos-slynt|Janos Slynt]]. Jon ammette di aver ucciso [[qhorin-halfhand|Qhorin]], come Qhorin stesso voleva, di aver vissuto con i bruti e di essere andato a letto con una di loro. Janos chiede la sua testa, e Alliser non crede a una parola di Jon. Jon li avverte che [[mance-rayder|Mance Rayder]] sta arrivando con centomila bruti. Aemon invece crede a Jon, che salva la testa.',
+        en: 'Jon has recovered from [[ygritte|Ygritte]]’s arrows. He tells [[samwell-tarly|Sam]] that he always envied [[robb-stark|Robb]], now dead, but could never hate him. Sam brings Jon before a panel of five brothers, among them Maester [[aemon|Aemon]], [[alliser-thorne|Alliser Thorne]], the acting Lord Commander, and [[janos-slynt|Janos Slynt]]. Jon admits that he killed [[qhorin-halfhand|Qhorin]], at Qhorin’s own wish, and that he lived with the wildlings and lay with one of them. Janos calls for Jon’s head, and Alliser does not believe a word Jon says. Jon warns them that [[mance-rayder|Mance Rayder]] is coming with a hundred thousand wildlings. Aemon believes Jon, and Jon keeps his head.',
       },
     ),
     onScreen(
@@ -3748,20 +3748,22 @@ export const season1Chronicles = {
     ),
   ],
   'othell-yarwyck': [
-    inBoth(
-      [7, 49],
+    inBooks(
+      [37, 49],
       { it: 'Il Primo Costruttore', en: 'The First Builder' },
       {
         it: 'Othell Yarwyck è il Primo Costruttore dei Guardiani della notte. È tra gli ufficiali presenti quando il lord comandante [[jeor-mormont|Jeor Mormont]] accoglie nei Guardiani il gruppo di reclute di [[jon-snow|Jon Snow]] e assegna gli incarichi. [[halder|Halder]] viene destinato ai costruttori di Othell.',
         en: 'Othell Yarwyck is the First Builder of the Night’s Watch. He is among the officers present when Lord Commander [[jeor-mormont|Jeor Mormont]] takes the group of recruits of [[jon-snow|Jon Snow]] into the Watch and gives out their posts. [[halder|Halder]] is sent to the builders under Othell.',
       },
     ),
+    // #2514: the show first names him here; its season 1 officer is never
+    // named on screen.
     onScreen(
-      [8, 53],
-      { it: 'I corpi nel bosco', en: 'The bodies in the woods' },
+      [37, 223],
+      { it: 'La galleria', en: 'The tunnel' },
       {
-        it: 'Othell accompagna [[jon-snow|Jon Snow]] e [[samwell-tarly|Samwell Tarly]] nella Foresta Stregata come testimone del loro giuramento davanti a un albero del cuore, ed è tra i primi a congratularsi con loro. Il suo gruppo trova i corpi di [[othor|Othor]] e [[jafer-flowers|Jafer Flowers]] e li riporta a Castello Nero. Othell conferma a Sam che i cadaveri non puzzano, anche se sembrano morti da settimane. Come Jon, vorrebbe bruciarli subito, ma il lord comandante [[jeor-mormont|Jeor Mormont]] vuole prima farli esaminare.',
-        en: 'Othell goes with [[jon-snow|Jon Snow]] and [[samwell-tarly|Samwell Tarly]] into the Haunted Forest to witness their vows before a heart tree, and is among the first to congratulate them. His party finds the bodies of [[othor|Othor]] and [[jafer-flowers|Jafer Flowers]] and brings them back to Castle Black. Othell agrees with Sam that the corpses do not smell, though they look weeks dead. Like Jon, he wants them burned at once, but Lord Commander [[jeor-mormont|Jeor Mormont]] wants them examined first.',
+        it: 'A una riunione dei Guardiani della notte, [[jon-snow|Jon Snow]] propone di sigillare la galleria di Castello Nero con ghiaccio e pietre prima che arrivi l’esercito di [[mance-rayder|Mance Rayder]]. [[alliser-thorne|Alliser Thorne]], Lord Comandante facente funzione, ricorda a Jon che è un attendente e che la galleria spetta ai costruttori, poi chiede il parere di Othell Yarwyck, il Primo Costruttore. Othell si schiera a malincuore con Alliser: i Guardiani possono difendere la galleria.',
+        en: 'At a meeting of the Night’s Watch, [[jon-snow|Jon Snow]] proposes sealing the tunnel of Castle Black with ice and rock before the army of [[mance-rayder|Mance Rayder]] arrives. [[alliser-thorne|Alliser Thorne]], the acting Lord Commander, reminds Jon that he is a steward and that the tunnel is the builders’ charge, then asks Othell Yarwyck, the First Builder, for his view. Othell reluctantly sides with Alliser: the Watch can defend the tunnel.',
       },
     ),
     // The Wall, the fifth stage (#1869).
@@ -3962,8 +3964,8 @@ export const season1Chronicles = {
       [8, 53],
       { it: 'La mano nel bosco', en: 'The hand in the woods' },
       {
-        it: 'Jafer Flowers era un ranger del gruppo che [[benjen-stark|Benjen Stark]] ha guidato oltre la Barriera e che non è più tornato. Dopo il giuramento dei nuovi confratelli, [[ghost-direwolf|Spettro]] trova nella Foresta Stregata la mano mozzata di Jafer. Il corpo di Jafer viene trovato oltre la Barriera con quello di [[othor|Othor]], e il gruppo di [[othell-yarwyck|Othell Yarwyck]] li riporta entrambi a Castello Nero. Il lord comandante [[jeor-mormont|Jeor Mormont]] vuole che li esamini maestro [[aemon|Aemon]]. Quella notte i cadaveri si rianimano. Mentre Othor attacca Jeor, Jafer semina il caos altrove, finché non viene abbattuto e bruciato.',
-        en: 'Jafer Flowers was a ranger of the party that [[benjen-stark|Benjen Stark]] led beyond the Wall, which has not come back. After the new brothers swear their vows, [[ghost-direwolf|Ghost]] finds the severed hand of Jafer in the Haunted Forest. The body of Jafer is found beyond the Wall with that of [[othor|Othor]], and the party of [[othell-yarwyck|Othell Yarwyck]] brings both back to Castle Black. Lord Commander [[jeor-mormont|Jeor Mormont]] wants Maester [[aemon|Aemon]] to examine them. That night the corpses rise. While Othor attacks Jeor, Jafer causes trouble elsewhere until he is put down and burned.',
+        it: 'Jafer Flowers era un ranger del gruppo che [[benjen-stark|Benjen Stark]] ha guidato oltre la Barriera e che non è più tornato. Dopo il giuramento dei nuovi confratelli, [[ghost-direwolf|Spettro]] trova nella Foresta Stregata la mano mozzata di Jafer. Il corpo di Jafer viene trovato oltre la Barriera con quello di [[othor|Othor]], e i confratelli li riportano entrambi a Castello Nero. Il lord comandante [[jeor-mormont|Jeor Mormont]] vuole che li esamini maestro [[aemon|Aemon]]. Quella notte i cadaveri si rianimano. Mentre Othor attacca Jeor, Jafer semina il caos altrove, finché non viene abbattuto e bruciato.',
+        en: 'Jafer Flowers was a ranger of the party that [[benjen-stark|Benjen Stark]] led beyond the Wall, which has not come back. After the new brothers swear their vows, [[ghost-direwolf|Ghost]] finds the severed hand of Jafer in the Haunted Forest. The body of Jafer is found beyond the Wall with that of [[othor|Othor]], and the brothers bring both back to Castle Black. Lord Commander [[jeor-mormont|Jeor Mormont]] wants Maester [[aemon|Aemon]] to examine them. That night the corpses rise. While Othor attacks Jeor, Jafer causes trouble elsewhere until he is put down and burned.',
       },
     ),
     inBooks(

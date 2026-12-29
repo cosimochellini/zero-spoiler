@@ -1802,9 +1802,10 @@ describe.each(LOCALES)(
       ).not.toContain('jaremy-rykker')
     })
 
-    it('keeps the show’s escort at the oath out of the books', () => {
-      expect(projected('othell-yarwyck', ep(6), locale)).toStrictEqual([])
-      expect(people('othell-yarwyck', ep(7))).toContain('jon-snow')
+    it('opens Othell’s show cards where the show names him', () => {
+      // "Mockingbird" (37), #2514: the show's season 1 officer is unnamed.
+      expect(projected('othell-yarwyck', ep(36), locale)).toStrictEqual([])
+      expect(people('othell-yarwyck', ep(37))).toContain('jon-snow')
       // Othell's first book cards are the choosing of Jon XII (223, #1768),
       // none of them the oath.
       expect(projected('othell-yarwyck', ch(222), locale)).toStrictEqual([])
@@ -1812,7 +1813,7 @@ describe.each(LOCALES)(
       expect(
         wordsOf(['othell-yarwyck', 'jon-snow'], ch(223), locale)?.summary,
       ).not.toBe(
-        wordsOf(['othell-yarwyck', 'jon-snow'], ep(7), locale)?.summary,
+        wordsOf(['othell-yarwyck', 'jon-snow'], ep(37), locale)?.summary,
       )
       expect(people('jaremy-rykker', ep(6))).not.toContain('jon-snow')
       expect(people('jaremy-rykker', ep(7))).toContain('jon-snow')
@@ -8875,10 +8876,11 @@ describe.each(LOCALES)(
         at: 222,
         person: 'stannis-baratheon',
       },
+      // His show gate, "Mockingbird" (#2514).
       {
         owner: 'othell-yarwyck',
         unit: 'episode',
-        at: 31,
+        at: 37,
         person: 'alliser-thorne',
       },
       { owner: 'othell-yarwyck', unit: 'chapter', at: 223, person: 'jon-snow' },

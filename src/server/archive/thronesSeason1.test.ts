@@ -171,7 +171,9 @@ const RECORDS: {
   { id: 'dareon', episode: 7, chapter: 20 },
   { id: 'halder', episode: 7, chapter: 20 },
   { id: 'todder', episode: 30, chapter: 20 },
-  { id: 'othell-yarwyck', episode: 7, chapter: 49 },
+  // Othell's show gate moved to "Mockingbird", where the show first names
+  // him (#2514).
+  { id: 'othell-yarwyck', episode: 37, chapter: 49 },
   { id: 'bowen-marsh', episode: 41, chapter: 22 },
   { id: 'jaremy-rykker', episode: 7, chapter: 22 },
   // Othor's book gate moved to Jon VII, where he is named (#1425).
@@ -784,6 +786,14 @@ const STEPS: {
     episode: 7,
     id: 'samwell-tarly',
   },
+  // The books tell his office at his gate; the show from "Kill the Boy",
+  // where he first sits among the officers with lines (#2514).
+  {
+    chapter: 22,
+    en: 'Head of the stewards of the Night’s Watch',
+    episode: 45,
+    id: 'bowen-marsh',
+  },
   {
     chapter: 50,
     en: 'Queen, mother of the new king',
@@ -1232,12 +1242,14 @@ describe('the season’s leads', () => {
     [
       'episode',
       10,
+      // Robb passes Jon once Othell's season 1 stories, which the show no
+      // longer tells, stop naming Jon (#2514).
       [
         'eddard-stark',
         'tyrion-lannister',
         'joffrey-baratheon',
-        'jon-snow',
         'robb-stark',
+        'jon-snow',
         'catelyn-stark',
       ],
     ],

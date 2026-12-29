@@ -557,9 +557,10 @@ const MUTINY_DAGGER: Stroke[] = [
 ]
 /**
  * Othell Yarwyck: a mason's hammer leaning on a block of the Wall, for the
- * First Builder at the swearing of the new brothers in episode 7 and in
- * Jon VI (chapter 49). The show never puts the tool in his hand: it is his
- * trade, a declared B. The accent is the hammer's head.
+ * First Builder, named with his office in "Mockingbird" (episode 37) and at
+ * the swearing of the new brothers in Jon VI (chapter 49). The show never
+ * puts the tool in his hand: it is his trade, a declared B. The accent is
+ * the hammer's head.
  */
 const MASON_HAMMER: Stroke[] = [
   ...ICE_BLOCK,

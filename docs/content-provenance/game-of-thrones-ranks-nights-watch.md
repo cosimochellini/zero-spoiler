@@ -93,9 +93,10 @@ summary).
 
 ## Unverified
 
-- Othell's and Bowen's own records open earlier in the show (gate 7, role
+- Othell's and Bowen's own records opened earlier in the show (gate 7, role
   step 41) than the scenes that name them in their office (37, 45); the verifier
-  found both, and they are filed as a separate issue, outside this PR.
+  found both. #2514 moved Othell's show gate to 37 and Bowen's office to a show
+  role step at 45.
 - Jack Bulwer's First Ranger title: A Wiki of Ice and Fire cites only A Dance
   with Dragons' appendix, so the holding takes the safe later chapter, 300,
   where he leads a ranging (verifier, #2508). His record's gate is the same

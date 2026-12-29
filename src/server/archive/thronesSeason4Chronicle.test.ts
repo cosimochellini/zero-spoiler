@@ -1609,6 +1609,14 @@ const STORIES: Row[] = [
     chapter: 223,
     title: 'The choosing',
   },
+  // Othell's show gate, where the show first names him (#2514).
+  {
+    id: 'othell-yarwyck',
+    medium: 'show',
+    episode: 37,
+    chapter: 223,
+    title: 'The tunnel',
+  },
   {
     id: 'samwell-tarly',
     medium: 'show',
