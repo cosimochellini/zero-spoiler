@@ -74,10 +74,6 @@ function collarAt(transform: string): Stroke[] {
   return CERBERUS_COLLAR.map((stroke) => ({ ...stroke, transform }))
 }
 
-/** Shamrock's sheathed saber, enlarged and leaning right. */
-const SABER_TILT =
-  'translate(80 104) scale(1.18) translate(-80 -108) rotate(22 80 104)'
-
 /** The same saber drawn, leaning left to leave room for the collars. */
 const DRAWN_TILT = 'translate(-30 10) rotate(-12 80 100)'
 
@@ -569,54 +565,42 @@ export const elbafArt = {
     shadow(96, 190, 26),
   ],
 
-  // The empty throne in 3/4, its far side hatched, under the royal portrait
-  // the crew is shown (1167), framed so it holds only his shoulders: the
-  // cloak with its claw-like points, the chainmail tunic under it.
+  // The frame cuts off the king's face in the hall (1167).
   'harald': [
-    { d: 'M40 2 H120 V58 H40 Z' },
-    { d: 'M47 9 H113 V51 H47 Z', role: 'soft' },
+    { d: 'M11 16H149V171H11Z M18 23H142V164H18Z' },
     {
-      d: 'M74 9 V16 M86 9 V16 M74 16 C64 17 56 21 52 30 C50 38 50 44 50 51 M86 16 C96 17 104 21 108 30 C110 38 110 44 110 51',
+      d: 'M67 23V45Q30 49 25 86L18 152M93 23V45Q130 49 135 86L142 152 M67 45L80 71L93 45',
     },
     {
-      d: 'M54 24 C48 22 44 24 41 28 C45 26 49 27 52 29 M52 31 C46 31 43 34 41 38 C45 35 48 35 51 35 M106 24 C112 22 116 24 119 28 C115 26 111 27 108 29 M108 31 C114 31 117 34 119 38 C115 35 112 35 109 35',
+      d: 'M62 47Q55 89 32 125L49 115L30 153L49 142L42 164M98 47Q105 89 128 125L111 115L130 153L111 142L118 164',
+    },
+    {
+      d: 'M29 70Q46 61 48 78Q31 74 18 90M25 92Q39 85 40 97L18 115 M131 70Q114 61 112 78Q129 74 142 90M135 92Q121 85 120 97L142 115',
       role: 'accent',
     },
     {
-      d: 'M62 26 L86 50 M70 22 L98 50 M80 20 L100 40 M62 38 L74 50 M98 26 L74 50 M90 22 L62 50 M80 20 L60 40 M98 38 L86 50',
-      role: 'soft',
-    },
-    { d: 'M48 129 V74 Q74 62 100 74 V129' },
-    { d: 'M100 74 L110 68 V122' },
-    {
-      d: 'M40 140 H100 V150 H40 Z M40 140 L48 130 H110 L100 140 M100 150 L110 140 V130',
-    },
-    { d: 'M44 150 V180 M96 150 V180 M106 144 V172' },
-    {
-      d: 'M104 84 l4 -3 M104 96 l4 -3 M104 108 l4 -3 M103 148 l5 -5',
+      d: 'M61 79L110 128M56 96L111 151M52 114L102 164M51 135L80 164M99 79L50 128M104 96L49 151M108 114L58 164M109 135L80 164',
       role: 'ambient',
     },
-    { d: 'M58 86 Q74 78 90 86 V122 M58 86 V122', role: 'soft' },
-    shadow(76, 186, 44),
+    shadow(80, 188, 58),
   ],
 
-  // His saber in its white sheath, tilted, the gold knuckle-bow guard bright,
-  // the locket and chape in soft. He wears it at his hip when he arrives
-  // with Gunko (1167).
   'figarland-shamrock': [
-    ...SHAMROCK_HILT.map((stroke) => ({ ...stroke, transform: SABER_TILT })),
     {
-      d: 'M75 75 C74 120 77 156 84 182 M85 75 C84 118 87 154 93 179 M84 182 Q90 186 93 179',
-      transform: SABER_TILT,
+      d: 'M24 153Q10 10 79 15Q137 6 133 102L146 155L102 140M42 70L49 117L78 143L108 123L119 72',
     },
-    { d: 'M75 86 H85 M74.5 92 H84.8', role: 'soft', transform: SABER_TILT },
     {
-      d: 'M81.5 166 L90 163.5 M82.5 172 L91 169',
+      d: 'M78 20Q80 52 31 90L49 53L30 68M81 22Q95 56 121 67L111 47L130 63M47 78L70 85M90 85L114 77M55 86L66 88M95 88L104 85M78 87L72 105L81 106M64 117Q82 113 95 117',
+    },
+    {
+      d: 'M119 88Q141 98 120 111Q102 98 119 88M120 111Q139 122 120 133Q103 122 120 111M120 133Q135 145 119 154Q104 144 120 133M119 154L112 174L129 169Z',
+      role: 'accent',
+    },
+    {
+      d: 'M59 120L57 124M67 125L65 130M76 129V134M86 127V132M96 123L98 127M38 110L31 145M61 131L54 153L18 169',
       role: 'soft',
-      transform: SABER_TILT,
     },
-    { d: 'M80 98 C80 128 82 154 87 174', role: 'soft', transform: SABER_TILT },
-    shadow(96, 190, 34),
+    shadow(80, 188, 46),
   ],
 
   // The same saber drawn, and the three spiked collars of the dog it turns
