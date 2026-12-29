@@ -1,6 +1,7 @@
 import type { PowerBody } from '~/data/features'
 
 import { IRON_THRONE } from './power/iron-throne'
+import { KINGSGUARD } from './power/kingsguard'
 import { NIGHTS_WATCH } from './power/nights-watch'
 import type { ThronesVocabulary } from './records/saga'
 
@@ -18,5 +19,6 @@ import type { ThronesVocabulary } from './records/saga'
  */
 export const BODIES: PowerBody<ThronesVocabulary>[] = [
   IRON_THRONE,
+  KINGSGUARD,
   NIGHTS_WATCH,
 ]

@@ -115,6 +115,27 @@ export const season2: ThronesSaga = {
       },
       visual: { art: 'osmund-kettleblack', tint: 'ivory' },
     },
+    // Book only (#2507), filed for his Kingsguard seat. Sansa II of A Clash
+    // of Kings (site chapter 92): from her window Sansa watches him on the
+    // drawbridge and knows Ser Preston will ask where she is going. Owner-
+    // accepted (2026-12-29): the chapter's prose names him; no page confirms
+    // quoted dialogue before his death. He is in the throne room at
+    // Barristan's dismissal (58) earlier, but no synopsis names him there. The show names a Ser Preston once, in "Two
+    // Swords" (31), and never shows which knight he is; episode 12 only
+    // orders him.
+    {
+      id: 'preston-greenfield',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 12,
+      revealedAtChapter: 92,
+      name: { it: 'Preston Greenfield', en: 'Preston Greenfield' },
+      summary: {
+        it: 'Un cavaliere della Guardia reale, di guardia al ponte levatoio della Fortezza di Maegor.',
+        en: 'A knight of the Kingsguard, on guard at the drawbridge of Maegor’s Holdfast.',
+      },
+      visual: { art: 'preston-greenfield', tint: 'green' },
+    },
     // Books: Tyrion XII (site chapter 128), the queen holds her as a captive,
     // taking her for Tyrion's lover. Earlier chapters at Chataya's are an
     // open check, so the pin takes this one. The show gives the scene to
@@ -1771,6 +1792,33 @@ export const season2: ThronesSaga = {
           episode: 18,
           chapter: 123,
           source: 'chapter',
+          factions: ['kingsguard'],
+          value: { it: 'Guardia reale', en: 'Kingsguard' },
+        },
+      ],
+    },
+    // Filed for his Kingsguard seat on the ranks page (#2507).
+    'preston-greenfield': {
+      chronicle: season2Chronicles['preston-greenfield'],
+      role: {
+        it: 'Cavaliere della Guardia reale',
+        en: 'Knight of the Kingsguard',
+      },
+      log: {
+        it: 'Veste il mantello bianco della Guardia reale. Una notte è di guardia al ponte levatoio della Fortezza di Maegor.',
+        en: 'He wears the white cloak of the Kingsguard. One night he is on guard at the drawbridge of Maegor’s Holdfast.',
+      },
+      status: [
+        { episode: 12, chapter: 92, value: 'alive' },
+        // Killed by the mob in the riot, told in Tyrion IX of A Clash of
+        // Kings (chapter 115). The book's alone; episode 16, the riot's,
+        // orders it.
+        { episode: 16, chapter: 115, source: 'chapter', value: 'deceased' },
+      ],
+      affiliation: [
+        {
+          episode: 12,
+          chapter: 92,
           factions: ['kingsguard'],
           value: { it: 'Guardia reale', en: 'Kingsguard' },
         },

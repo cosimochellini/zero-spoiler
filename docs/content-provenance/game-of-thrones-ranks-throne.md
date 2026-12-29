@@ -140,10 +140,11 @@ ristretto".
   is kept as the safe pin (owner check). The character lists of 28, 163, 172,
   203, 210, 233 and 238 never count.
 - Varys's role step: the books first name his office at Eddard IV (21, Chapter
-  20), so his "Master of whisperers" step moves from 19 to 21, with a "Member of
-  the small council" step at his gate, as his affiliation there says; his
+  20), but his "Master of whisperers" step stays at his gate, 3 / 19: a role
+  opens on its record in both media, and one episode holds one step, so it
+  cannot move to 21 without a books-only step the show's episode 3 shares. His
   summary, his 3 / 19 story and Petyr's 19 card drop the title (verifier,
-  #2506).
+  #2506); the role step needs a ruling.
 - Eddard's Hand seat opens with the body at 3 / 19; the show tells his
   acceptance in "Winter Is Coming" and his role step is 2 / 7. The body cannot
   open before the small council is named.

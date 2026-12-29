@@ -6612,21 +6612,13 @@ export const season1: ThronesSaga = {
       relationships: season1Relationships.varys,
       chronicle: season1Chronicles.varys,
       role: [
-        // At his gate, what his small council affiliation already says.
+        // The books first name his office at Eddard IV's council (site
+        // chapter 21, Chapter 20), the show at his gate, "Lord Snow" (episode
+        // 3). The step stays at his gate: a role opens on its record in both
+        // media, and one episode holds one step (verifier, #2506).
         {
           episode: 3,
           chapter: 19,
-          value: {
-            it: 'Membro del Concilio ristretto',
-            en: 'Member of the small council',
-          },
-        },
-        // The books first name his office at Eddard IV's council (site
-        // chapter 21, Chapter 20), the show at his first one, "Lord Snow"
-        // (episode 3); his record opens at Catelyn IV (19) (verifier, #2506).
-        {
-          episode: 3,
-          chapter: 21,
           value: { it: 'Maestro dei sussurri', en: 'Master of whisperers' },
         },
         // #1848, stage 5: gone from the court since he got Tyrion out of the

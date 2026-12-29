@@ -2986,6 +2986,26 @@ export const season2Chronicles = {
       },
     ),
   ],
+  // Book only (#2507): filed for his Kingsguard seat. Sansa I (76) has him
+  // beat Sansa on Joffrey's orders, but his record opens at 92.
+  'preston-greenfield': [
+    inBooks(
+      [12, 92],
+      { it: 'Di guardia al ponte levatoio', en: 'On guard at the drawbridge' },
+      {
+        it: 'Ser Preston Greenfield, della Guardia reale, è di guardia di notte al ponte levatoio della Fortezza di Maegor. [[sansa-stark|Sansa Stark]] lo vede dalla finestra. Può girare per la Fortezza Rossa come vuole, ma a quell’ora lui vorrebbe sapere dove sta andando, e a lei non viene in mente nessuna bugia. Quando si sentono delle grida e degli uomini armati corrono alle mura, Preston non è più al suo posto, e Sansa attraversa il ponte incustodito.',
+        en: 'Ser Preston Greenfield of the Kingsguard is on guard at night on the drawbridge of Maegor’s Holdfast. [[sansa-stark|Sansa Stark]] sees him from her window. She may go where she likes in the Red Keep, but so late he would want to know where she is going, and she can think of no lie. When there is shouting and armed men run to the wall, Preston is no longer at his post, and Sansa crosses the unguarded bridge.',
+      },
+    ),
+    inBooks(
+      [16, 115],
+      { it: 'La sommossa', en: 'The riot' },
+      {
+        it: 'Ser Preston Greenfield accompagna il corteo reale al porto, dove la principessa [[myrcella-baratheon|Myrcella]] salpa per Dorne. Al ritorno verso la Fortezza Rossa la folla affamata si rivolta contro re [[joffrey-baratheon|Joffrey]] e travolge il corteo, e [[tyrion-lannister|Tyrion]] grida a tutti di galoppare fino alle porte del castello. Preston è tra quelli che la folla uccide.',
+        en: 'Ser Preston Greenfield rides with the royal party to the harbour, where Princess [[myrcella-baratheon|Myrcella]] sails for Dorne. On the way back to the Red Keep the starving crowd turns on King [[joffrey-baratheon|Joffrey]] and tramples the procession, and [[tyrion-lannister|Tyrion]] shouts for everyone to ride hard for the castle gates. Preston is among those the mob kills.',
+      },
+    ),
+  ],
   'osmund-kettleblack': [
     inBooks(
       [18, 123],
