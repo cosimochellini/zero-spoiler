@@ -9901,6 +9901,21 @@ const OTHELL_HELD: HeldRow[] = [
     owner: 'othell-yarwyck',
     person: 'alliser-thorne',
     unit: 'episode',
+    at: 39,
+    through: 41,
+    type: {
+      en: 'Acting Lord Commander',
+      it: 'Lord Comandante facente funzione',
+    },
+    words: {
+      en: 'who asked Othell’s view on sealing the tunnel',
+      it: 'che ha chiesto a Othell il suo parere',
+    },
+  },
+  {
+    owner: 'othell-yarwyck',
+    person: 'alliser-thorne',
+    unit: 'episode',
     at: 43,
     through: 49,
     type: { en: 'Rival at the choosing', it: 'Rivale alla scelta' },

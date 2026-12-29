@@ -25567,8 +25567,8 @@ const wall4 = {
     character: 'jon-snow',
     type: { en: 'Steward', it: 'Attendente' },
     summary: {
-      en: 'Eddard Stark’s bastard, a steward who proposed sealing the tunnel before Mance’s army arrived. Othell sided with Alliser against him.',
-      it: 'Il bastardo di Eddard Stark, un attendente che ha proposto di sigillare il tunnel prima dell’arrivo dell’esercito di Mance. Othell si è schierato con Alliser contro di lui.',
+      en: 'Eddard Stark’s bastard, a steward who proposed sealing the tunnel against Mance’s army. Othell sided with Alliser against him.',
+      it: 'Il bastardo di Eddard Stark, un attendente che ha proposto di sigillare il tunnel contro l’esercito di Mance. Othell si è schierato con Alliser contro di lui.',
     },
   },
   otAlliser37: {
@@ -25578,8 +25578,8 @@ const wall4 = {
       it: 'Lord Comandante facente funzione',
     },
     summary: {
-      en: 'The acting Lord Commander, who asks Othell’s view on sealing the tunnel. Othell reluctantly sides with him.',
-      it: 'Il Lord Comandante facente funzione, che chiede a Othell il suo parere sulla proposta di sigillare il tunnel. Othell si schiera con lui a malincuore.',
+      en: 'The acting Lord Commander, who asked Othell’s view on sealing the tunnel. Othell reluctantly sided with him.',
+      it: 'Il Lord Comandante facente funzione, che ha chiesto a Othell il suo parere sulla proposta di sigillare il tunnel. Othell si è schierato con lui a malincuore.',
     },
   },
   otJon223: {
