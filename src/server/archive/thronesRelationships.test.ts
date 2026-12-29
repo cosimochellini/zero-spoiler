@@ -11589,6 +11589,19 @@ describe.each(LOCALES)(
         expect(people('paxter-redwyne', ch(241))).not.toContain(person)
         expect(people('paxter-redwyne', ch(242))).toContain(person)
       }
+      // Both 242 cards are held to 326, so they tell the scene as past.
+      const refused = {
+        en: 'who refused to have any of the Tyrells’ bannermen',
+        it: 'che non ha voluto nel suo concilio ristretto',
+      }[locale]
+      const urged = {
+        en: 'who urged her to make him master of ships',
+        it: 'che le ha consigliato di nominarlo maestro delle navi',
+      }[locale]
+      for (const at of [242, 300]) {
+        expect(summary('cersei-lannister', at)).toContain(refused)
+        expect(summary('jaime-lannister', at)).toContain(urged)
+      }
       expect(summary('kevan-lannister', 325) ?? '').not.toContain(admiral)
       expect(summary('kevan-lannister', 326)).toContain(admiral)
       expect(summary('mace-tyrell', 325) ?? '').not.toContain(hand)

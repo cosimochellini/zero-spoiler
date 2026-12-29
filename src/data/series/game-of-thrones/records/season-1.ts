@@ -6593,8 +6593,8 @@ export const season1: ThronesSaga = {
       // bringing her to him, their youth together, Varys joining them, the
       // dagger lost to Tyrion at a tourney, and the move to one of his brothels.
       log: {
-        it: 'Petyr Baelish, detto Ditocorto, siede nel Concilio ristretto del re come maestro del conio. Conosce Catelyn Stark fin da quando erano ragazzi. Catelyn arriva in segreto ad Approdo del Re con il pugnale usato contro suo figlio Bran. La notizia del suo arrivo giunge a Petyr, e lei viene condotta da lui. Anche Varys, il maestro dei sussurri del re, viene a sapere di lei. Petyr riconosce il pugnale: era suo, finché non lo ha perso in una scommessa con Tyrion Lannister, il fratello della regina. Offre a Catelyn il suo aiuto, e la tiene nascosta in uno dei suoi bordelli.',
-        en: 'Petyr Baelish, called Littlefinger, sits on the king’s small council as master of coin. He has known Catelyn Stark since they were young. Catelyn comes to King’s Landing in secret, carrying the dagger that was used against her son Bran. Word of her arrival reaches Petyr, and she is brought to him. Varys, the king’s master of whisperers, learns of her too. Petyr recognises the dagger: it used to be his, until he lost it in a wager to Tyrion Lannister, the queen’s brother. He offers Catelyn his help, and keeps her hidden in one of his brothels.',
+        it: 'Petyr Baelish, detto Ditocorto, siede nel Concilio ristretto del re come maestro del conio. Conosce Catelyn Stark fin da quando erano ragazzi. Catelyn arriva in segreto ad Approdo del Re con il pugnale usato contro suo figlio Bran. La notizia del suo arrivo giunge a Petyr, e lei viene condotta da lui. Anche Varys, che siede con lui nel Concilio ristretto, viene a sapere di lei. Petyr riconosce il pugnale: era suo, finché non lo ha perso in una scommessa con Tyrion Lannister, il fratello della regina. Offre a Catelyn il suo aiuto, e la tiene nascosta in uno dei suoi bordelli.',
+        en: 'Petyr Baelish, called Littlefinger, sits on the king’s small council as master of coin. He has known Catelyn Stark since they were young. Catelyn comes to King’s Landing in secret, carrying the dagger that was used against her son Bran. Word of her arrival reaches Petyr, and she is brought to him. Varys, who sits with him on the council, learns of her too. Petyr recognises the dagger: it used to be his, until he lost it in a wager to Tyrion Lannister, the queen’s brother. He offers Catelyn his help, and keeps her hidden in one of his brothels.',
       },
       status: [
         { episode: 3, chapter: 19, value: 'alive' },
@@ -6698,8 +6698,8 @@ export const season1: ThronesSaga = {
         },
       ],
       log: {
-        it: 'Siede nel Concilio ristretto come maestro dei sussurri, e i suoi informatori gli riferiscono ciò che accade in città. Sa che Catelyn è arrivata in segreto e si unisce al suo incontro con Ditocorto per esaminare il pugnale.',
-        en: 'He sits on the small council as master of whisperers, and his informers tell him what happens in the city. He knows Catelyn has arrived in secret and joins her meeting with Littlefinger to look at the dagger.',
+        it: 'Siede nel Concilio ristretto, e i suoi informatori gli riferiscono ciò che accade in città. Sa che Catelyn è arrivata in segreto e si unisce al suo incontro con Ditocorto per esaminare il pugnale.',
+        en: 'He sits on the small council, and his informers tell him what happens in the city. He knows Catelyn has arrived in secret and joins her meeting with Littlefinger to look at the dagger.',
       },
       status: [
         { episode: 3, chapter: 19, value: 'alive' },

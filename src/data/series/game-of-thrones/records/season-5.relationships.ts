@@ -747,16 +747,16 @@ const kingsLanding = {
     character: 'cersei-lannister',
     type: { en: 'Queen regent', it: 'Regina reggente' },
     summary: {
-      en: 'The queen regent, who will have none of the Tyrells’ bannermen on her small council.',
-      it: 'La regina reggente, che non vuole nel suo concilio ristretto nessun alfiere dei Tyrell.',
+      en: 'The queen regent, who refused to have any of the Tyrells’ bannermen on her small council.',
+      it: 'La regina reggente, che non ha voluto nel suo concilio ristretto nessun alfiere dei Tyrell.',
     },
   },
   paxJaime242: {
     character: 'jaime-lannister',
     type: { en: 'Lord Commander', it: 'Lord Comandante' },
     summary: {
-      en: 'The queen’s twin, who urges her to make him master of ships.',
-      it: 'Il gemello della regina, che le consiglia di nominarlo maestro delle navi.',
+      en: 'The queen’s twin, who urged her to make him master of ships.',
+      it: 'Il gemello della regina, che le ha consigliato di nominarlo maestro delle navi.',
     },
   },
   paxKevan326: {
