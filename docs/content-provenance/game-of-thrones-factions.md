@@ -411,11 +411,11 @@ and tagged with it.
 | Roose Bolton       | 29 / 195        | House Bolton, allied with House Lannister                    | 3                 |
 | Brynden Tully      | 29 / 195, books | House Tully                                                  | 3                 |
 | Janos Slynt        | 31 / 213        | Night’s Watch                                                | 4                 |
-| Lancel Lannister   | 44 / 262        | Faith Militant; reword to keep the birth house               | 5                 |
+| Lancel Lannister   | 44 / 262        | Faith Militant; reword to keep the birth house               | 5 (done in #2030) |
 | Catelyn Stark      | 30 / 225, books | Brotherhood Without Banners; reword to keep the birth house  | 4 (done in #2029) |
-| Tyrion Lannister   | 48 / 338, show  | Daenerys Targaryen’s service; reword to keep the birth house | 5                 |
+| Tyrion Lannister   | 48 / 338, show  | Daenerys Targaryen’s service; reword to keep the birth house | 5 (done in #2030) |
 | Tyrion Lannister   | 60 / 338, books | Second Sons; reword to keep the birth house                  | 6                 |
-| Varys              | 41 / 233, show  | Supporter of House Targaryen                                 | 5                 |
+| Varys              | 41 / 233, show  | Supporter of House Targaryen                                 | 5 (done in #2030) |
 | Jon Snow           | 53 / 344, show  | House Stark                                                  | 6                 |
 | Jaime Lannister    | 56 / 344, show  | House Lannister                                              | 6                 |
 | Varys              | 60 / 344, books | Supporter of House Targaryen                                 | 6                 |
@@ -838,3 +838,155 @@ move of Catelyn's row to stage 4 right. Its corrections:
   4). The show never names him to the Kingsguard, so it has no entry. At chapter
   143 the Kingsguard holds 6/4/0, not 5/4/0, and at chapter 196 7/3/0, not
   6/3/0.
+
+## Stage 5 tags (#2030)
+
+The members tagged in stage 5: season 5 and _A Feast for Crows_ (episodes 41–50,
+chapters 226–271). The scope is every character filed in
+`src/data/series/game-of-thrones/records/season-5.ts`, plus the rows of stage
+1's "Deferred" table that fall in this stage (Lancel, Tyrion's show entry,
+Varys's show entry), in `season-1.ts`. Stages 2 to 4 defer none to it. Each tag
+sits on an affiliation entry the files already held, so it opens with the
+entry's own episode and chapter, at the scene the record sets gave it (#1842 to
+#1849, #1874, #1990). That scene is in the comment above the record or the step,
+and the pages read for it are in `game-of-thrones.json` under the character's
+key. No gate moved and no entry was added. Seven texts were reworded:
+
+- **Lancel Lannister**, 44 / 262: "Faith Militant" becomes "Faith Militant, born
+  into House Lannister" (ruling 3, the birth house stays), tagged with both.
+- **Tyrion Lannister**, 48 / 338, the show's alone: "Daenerys Targaryen’s
+  service" becomes "Daenerys Targaryen’s service, born into House Lannister". He
+  stays House Lannister.
+- **Doran Martell**, 49 / 266, the books' alone: "Supporter of House Targaryen"
+  becomes "House Martell, supporter of House Targaryen". He stays House Martell;
+  a supporter, as an ally, is not tagged with the house he supports.
+- **Walda Frey**, 45 / 304, her gate: "House Bolton" becomes "House Bolton, born
+  into House Frey" (rulings 3 and 5): her log makes her Lord Walder's
+  granddaughter there, in both media.
+- **Obara, Nymeria and Tyene Sand**, at their gates: "House Martell" becomes
+  "Sand Snakes, House Martell", tagged with both, so that the Sand Snakes have
+  their members (owner ruling, below). Their logs call Oberyn's bastard
+  daughters the Sand Snakes at those gates. A shared builder, `sandSnake` in
+  `season-5.ts`, files the three entries.
+
+**The Castle Black mutineers stay brothers** (owner, 2026-12-29): Alliser
+Thorne, Olly, Bowen Marsh and the others who stab Jon in "Mother's Mercy"
+(episode 50) keep the Night's Watch. Only the Craster's Keep mutiny ends a
+membership (ruling 9). Their deaths, in stage 6, end it. Jon's death in the same
+scene, in the show's alone, ends his own at 50; the books leave him presumed
+dead at 341, in stage 6.
+
+`src/server/archive/thronesSeason5Factions.test.ts` pins a sample of joins and
+leaves, on both sides, in each medium that tells them, with the checks shared by
+every stage (`describeStageTags`).
+
+### Tagged
+
+The columns are those of stage 1's table. A dash means none in that medium by
+the end of stage 5. A member of an earlier stage whose side changes in stage 5
+is listed again, with that change only.
+
+| Faction         | Member            | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter | Evidence                                                                                     |
+| --------------- | ----------------- | -------------: | --------------: | -------------: | --------------: | -------------------------------------------------------------------------------------------- |
+| Night's Watch   | Olly              |             43 |               — |              — |               — | Gate, show only: Jon's steward; a brother still through the mutiny at 50 (owner, 2026-12-29) |
+| Night's Watch   | Denys Mallister   |             42 |               — |              — |               — | Gate, show only: Commander of the Shadow Tower                                               |
+| Night's Watch   | Bowen Marsh       |             41 |               — |              — |               — | His show record opens; tagged in stage 1. A brother still through the mutiny at 50           |
+| House Greyjoy   | Euron Greyjoy     |              — |               — |            244 |               — | Gate: has taken his brother Balon's throne; the show's opens at 55                           |
+| House Lannister | Genna Lannister   |              — |               — |            259 |               — | Gate, books only: Tywin's sister, Emmon Frey's wife, called by her own house                 |
+| House Lannister | Daven Lannister   |              — |               — |            259 |               — | Gate, books only: Lannister commander at the siege of Riverrun                               |
+| House Frey      | Emmon Frey        |              — |               — |            259 |               — | Gate, books only: named Lord of Riverrun                                                     |
+| House Frey      | Walda Frey        |             45 |               — |              — |               — | Gate: born into the house (reworded); the books' at 304, in stage 6                          |
+| House Bolton    | Walda Frey        |             45 |               — |              — |               — | Gate: Roose Bolton's wife; the books' at 304, in stage 6                                     |
+| House Martell   | Doran Martell     |             44 |               — |            228 |               — | Gate: Prince of Dorne; his books entry at 266 keeps the tag (reworded)                       |
+| House Martell   | Areo Hotah        |             46 |               — |            228 |               — | Gate: captain of Doran's guards, whose text names the house                                  |
+| House Martell   | Trystane Martell  |             46 |               — |              — |               — | Gate, show only: Doran's son                                                                 |
+| House Martell   | Arianne Martell   |              — |               — |            228 |               — | Gate, books only: Doran's heir                                                               |
+| House Martell   | Obara Sand        |             44 |               — |            228 |               — | Gate: "Sand Snakes, House Martell" (reworded)                                                |
+| House Martell   | Nymeria Sand      |              — |               — |            228 |               — | Gate, books only: the same                                                                   |
+| House Martell   | Tyene Sand        |              — |               — |            228 |               — | Gate, books only: the same                                                                   |
+| Sand Snakes     | Obara Sand        |             44 |               — |            228 |               — | Gate: the same entry (owner ruling)                                                          |
+| Sand Snakes     | Nymeria Sand      |              — |               — |            228 |               — | Gate, books only: the same (owner ruling)                                                    |
+| Sand Snakes     | Tyene Sand        |              — |               — |            228 |               — | Gate, books only: the same (owner ruling)                                                    |
+| Faith Militant  | Lancel Lannister  |             44 |               — |            262 |               — | Sworn to the Faith Militant, deferred by stage 1; keeps House Lannister (reworded)           |
+| Night's Watch   | Aemon             |              — |              47 |              — |             261 | His death: at Castle Black in the show, at sea for Oldtown in the books                      |
+| House Targaryen | Aemon             |              — |              47 |              — |             261 | The same                                                                                     |
+| Night's Watch   | Jon Snow          |              — |              50 |              — |               — | Stabbed at Castle Black, show only; the books' presumed dead at 341, in stage 6              |
+| Night's Watch   | Janos Slynt       |              — |              43 |              — |               — | Beheaded by Jon, show only (a stage 4 tag); the books' at 279, in stage 6                    |
+| Night's Watch   | Dareon            |              — |               — |              — |             252 | A deserter in Braavos, books only: "No allegiance"                                           |
+| House Baratheon | Shireen Baratheon |              — |              49 |              — |               — | Her death, show only                                                                         |
+| House Baratheon | Stannis Baratheon |              — |              50 |              — |               — | His death, show only                                                                         |
+| House Baratheon | Selyse Baratheon  |              — |              50 |              — |               — | Her death, show only                                                                         |
+| House Baratheon | Myrcella          |              — |              50 |              — |               — | Her death, show only                                                                         |
+| House Lannister | Tyrion Lannister  |              — |               — |              — |               — | Deferred by stage 1: 48 / 338, show only, reworded to keep the house; no change of side      |
+| House Lannister | Bronn             |              — |               — |              — |             262 | Lord of Stokeworth, books only: "House Stokeworth"                                           |
+| Kingsguard      | Meryn Trant       |              — |              50 |              — |               — | His death in Braavos, show only                                                              |
+| Kingsguard      | Arys Oakheart     |              — |               — |              — |             247 | His death in Dorne, books only                                                               |
+| House Frey      | Ryman Frey        |              — |               — |              — |             270 | His death, books only                                                                        |
+| House Bolton    | Myranda           |              — |              50 |              — |               — | Her death at Winterfell, show only (a stage 4 tag)                                           |
+
+`TAGGED` in `src/server/archive/thronesFactions.test.ts` rises to episode 50 and
+chapter 271, and its member pins, `NAMED_ONLY` and the counts run to them. At
+episode 50 the factions hold, current / former / covered: Night's Watch 12/17/0,
+House Stark 10/9/0, House Baratheon 1/8/0, House Lannister 6/5/0, House
+Targaryen 1/2/0, Kingsguard 2/4/0, House Arryn 2/2/0, House Greyjoy 3/1/2, House
+Tyrell 4/0/0, House Tully 2/3/0, House Frey 4/0/2, House Bolton 3/1/0, the City
+Watch 0/2/0, House Martell 5/1/0, the Iron Bank and the Golden Company 0/0/0,
+the Sand Snakes and the Faith Militant 1/0/0 each. At chapter 271: Night's Watch
+17/22/0, House Stark 10/15/0, House Baratheon 6/5/0, House Lannister 7/4/0,
+House Targaryen 1/2/0, Kingsguard 6/4/0, House Arryn 2/2/0, House Greyjoy 7/2/0,
+House Tyrell 8/0/0, House Tully 3/2/0, House Frey 7/4/1, House Bolton 3/0/0, the
+City Watch 0/2/0, House Martell 7/1/0, the Iron Bank and the Golden Company
+0/0/0, the Sand Snakes 3/0/0 and the Faith Militant 1/0/0.
+
+### Named, not tagged
+
+These texts, told in stage 5, name a faction without making a member of it.
+`NAMED_ONLY` lists them.
+
+| Who           | Text                                        | Reason                                      |
+| ------------- | ------------------------------------------- | ------------------------------------------- |
+| Varys         | Supporter of House Targaryen                | A supporter, as an ally: no member          |
+| Doran Martell | House Martell, supporter of House Targaryen | The same: House Martell alone, his own side |
+
+The earlier stages' rows still stand.
+
+### Not tagged
+
+Every other character of `season-5.ts` has no entry told in stage 5 that names a
+faction: the High Sparrow ("Faith of the Seven": the High Septon, not the armed
+orders), the small council and the court (Gyles Rosby, Harys Swyft, Aurane
+Waters, Orton Merryweather, Osney Kettleblack), the lesser houses (Stokeworth,
+Byrch, Dayne of High Hermitage, Hunt), the Faceless Men (the Waif, and Jaqen
+H'ghar's show entry), the Citadel (Pate, Marwyn, Alleras), Hizdahr zo Loraq (the
+Great Masters), Lothor Brune ("In Petyr Baelish’s service"), Ternesio Terys,
+Xhondo, Brusco, the Blue Bard and Nimble Dick ("No house"). The stage-5 entries
+of earlier characters that name none are left as they are: Varys's "Former
+member of the small council", books only.
+
+### Deferred
+
+| Who        | Entry          | Text                                                 | Stage |
+| ---------- | -------------- | ---------------------------------------------------- | ----- |
+| Obara Sand | 53 / 344, show | Dorne; reword to keep the Sand Snakes (owner ruling) | 6     |
+
+Her role there still reads "Sand Snake, in control of Dorne". Stage 1's rows for
+stage 6 still stand.
+
+### Owner rulings (2026-12-29, on #2501)
+
+The owner approved every check the stage raised, as applied here:
+
+- **The Sand Snakes' texts are reworded** to "Sand Snakes, House Martell", so
+  that the faction has members: no text named it before. Their logs name the
+  Sand Snakes at each gate. Nymeria's and Tyene's records are the books' alone.
+- **Varys and Doran, supporters of House Targaryen,** are not tagged with it, as
+  Walder Frey and Roose Bolton, allied with House Lannister, are not.
+- **Areo Hotah** is captain of Prince Doran's guards. His text says "House
+  Martell", so he is tagged as the household, as Jory Cassel is with House
+  Stark.
+- **Genna Lannister** is Emmon Frey's wife, but her name and her text call her
+  by her own house, so she is House Lannister alone (ruling 5).
+- **Walda Frey's birth house in the show** rests on her record's name and her
+  log, which make her Lord Walder's granddaughter at episode 45.
+- **Olly** is tagged from his gate, 43, where he recites the oath. He trains in
+  the yard at 41, before his record opens.

@@ -5323,13 +5323,15 @@ export const season1: ThronesSaga = {
         },
         // #1848, the show's alone: in Daenerys's service from "Hardhome"
         // (episode 48), ordered at Tyrion XII (338), as his role step is.
+        // His birth house stays (owner, 2026-12-28, #2495; #2030).
         {
           episode: 48,
           chapter: 338,
           source: 'episode',
+          factions: ['house-lannister'],
           value: {
-            it: 'Al servizio di Daenerys Targaryen',
-            en: 'Daenerys Targaryen’s service',
+            it: 'Al servizio di Daenerys Targaryen, nato in Casa Lannister',
+            en: 'Daenerys Targaryen’s service, born into House Lannister',
           },
         },
         // #1957, the books' alone: he signs the register of the Second
@@ -8964,11 +8966,16 @@ export const season1: ThronesSaga = {
           factions: ['house-lannister'],
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
-        // Stage 5 (#1842): with his role step above, 44 / 262.
+        // Stage 5 (#1842): with his role step above, 44 / 262. His birth
+        // house stays (owner, 2026-12-28, #2495; #2030).
         {
           episode: 44,
           chapter: 262,
-          value: { it: 'Credo Militante', en: 'Faith Militant' },
+          factions: ['faith-militant', 'house-lannister'],
+          value: {
+            it: 'Credo Militante, nato in Casa Lannister',
+            en: 'Faith Militant, born into House Lannister',
+          },
         },
       ],
     },

@@ -85,7 +85,8 @@ const STEPS: {
   // The pact Doran reveals to Arianne in The Princess in the Tower (#1874).
   {
     id: 'doran-martell',
-    en: 'Supporter of House Targaryen',
+    // Reworded to keep his birth house (#2030).
+    en: 'House Martell, supporter of House Targaryen',
     episode: 49,
     chapter: 266,
     source: 'chapter',
@@ -436,7 +437,7 @@ describe('Doran’s pact', () => {
     // The show never tells it, so its episode only orders it; this pins
     // that point, which no reader's page can show (#1874).
     const pact = season5.dossiers['doran-martell']?.affiliation.find(
-      ({ value }) => value.en === 'Supporter of House Targaryen',
+      ({ value }) => value.en === 'House Martell, supporter of House Targaryen',
     )
 
     expect(pact).toStrictEqual(
