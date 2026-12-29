@@ -130,23 +130,26 @@ severity:
    than the first chapter or episode that completes it, with no reason in its
    note or in the comment beside the entry.
 
-**Siblings.** A finding that corrects a fact (an actor, an order, a count, a
-motive, a setting) gets a sibling search: other owners' stories and the
-relationship cards at the same chapter or episode that tell the same claim. Grep
-its wrong words, English and Italian, at the SHA:
+**Siblings.** A finding that corrects a fact (any check 3 or 4 finding, or a
+factual one from another check) gets a sibling search: other owners' stories and
+the relationship cards at the same chapter or episode that tell the same claim.
+Grep its wrong words, English and Italian, at the SHA:
 
 ```sh
 /usr/bin/git grep -n -i -F -e '<EN words>' -e '<IT words>' <sha> -- 'src/data/series/<series>/records/*.chronicle.ts' 'src/data/series/<series>/records/*.relationships.ts'
 ```
 
-Copy the words from the file at the SHA (the prose uses `’`). Add one `-e` for
-each other way to say the claim, including the names or number it turns on. Read
-each hit at that chapter or episode for the claim.
+Copy the words from the file at the SHA (the prose uses `’`). Keep each pattern
+clear of `[[id|…]]` markers: a sibling may link the name differently or not at
+all. Add one `-e` for each other way to say the claim, including the names or
+number it turns on.
 
-Keep every hit that shares the finding's chapter or its episode. A card counts
-when any timeline entry at that chapter or episode lists it, or carries it there
-from an earlier entry. Keep hits with or without a diff line. List each in that
-finding's exact fix as `file:line` with the IT and EN wording to use there.
+Keep every hit at the finding's chapter or episode that tells the claim in a
+medium where the claim is wrong. A card counts when any timeline entry at that
+chapter or episode lists it, or carries it there from an earlier entry; search
+for the card's key to find those entries. Keep hits with or without a diff line.
+List each in that finding's exact fix as `file:line` with the IT and EN wording
+to use there.
 
 ## Final message
 
