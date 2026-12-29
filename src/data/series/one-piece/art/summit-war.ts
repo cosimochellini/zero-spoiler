@@ -638,6 +638,49 @@ const BONNEY_CHILD: Stroke[] = [
   { d: 'M14 79L24 88L12 92M146 79L136 88L148 92' },
 ]
 
+const KILLER_HEAD: Stroke[] = [
+  {
+    d: 'M39 65L13 44L33 44L20 12L57 34L67 5L85 27L122 7L114 32L149 21L132 60L155 48L140 91L153 148L130 126L141 179L104 148M28 66L6 111L24 105L8 162L36 140L32 176L61 145',
+  },
+  { d: 'M31 95C27 12 133 10 130 96L118 130Q81 175 43 130Z' },
+  {
+    d: 'M51 44Q41 99 64 146L75 151Q55 96 65 36ZM93 36Q105 94 85 151L98 145Q119 94 107 43Z',
+    role: 'accent',
+  },
+  {
+    d: 'M32 73Q12 69 18 105Q22 121 36 110ZM128 73Q151 68 142 106Q139 118 124 110Z',
+  },
+  {
+    d: 'M73 66h1M83 66h1M92 66h1M72 78h1M82 78h1M92 78h1M72 90h1M82 90h1M92 90h1M74 102h1M82 102h1M90 102h1M77 114h1M85 114h1',
+  },
+  {
+    d: 'M26 80L29 104M135 81L132 105M39 59L40 86M45 113L51 130M117 60L119 92M35 119L24 146M123 127L131 152',
+    role: 'soft',
+  },
+]
+
+const MAGELLAN_HEAD: Stroke[] = [
+  {
+    d: 'M53 176C26 183 15 162 25 153Q34 145 35 159M109 179C143 183 152 156 136 153Q125 152 127 162',
+    role: 'soft',
+  },
+  {
+    d: 'M41 93C3 75 4 38 25 7Q18 47 47 58ZM116 94C155 78 157 45 136 7Q142 46 112 57Z',
+    role: 'accent',
+  },
+  { d: 'M40 58L35 31Q79 7 125 31L119 58L80 73Z' },
+  { d: 'M41 49Q80 35 119 49M73 30H87L80 43Z' },
+  { d: 'M39 87L31 117L53 141L48 150L79 176L110 149L105 142L128 118L119 88' },
+  { d: 'M63 74L51 112L69 122H92L109 111L96 74M62 103L73 111M98 103L87 111' },
+  {
+    d: 'M34 109L8 95L13 148Q25 124 40 143L16 172L59 159M124 111L153 95L148 148Q132 124 120 142L144 172L101 159',
+  },
+  {
+    d: 'M15 45L24 40M17 56L30 49M21 66L36 56M26 75L40 65M138 47L146 51M130 57L141 64M122 66L135 74M54 130L69 148M68 132L78 157M89 132L87 153M104 128L97 143',
+    role: 'soft',
+  },
+]
+
 /** The drawings of the records filed in the summit war stretch of the route. */
 export const summitWarArt = {
   // Sabaody, episode 392. Spotted fur hat, paired earrings and a short goatee.
@@ -909,31 +952,7 @@ export const summitWarArt = {
     shadow(80, 188, 47),
   ],
 
-  // One of his gauntlets lying on its side, the cuff flaring open towards the
-  // reader and its inside hatched, and on the axle at its end the long sickle
-  // blade curling over it in his colour, its edge bevelled. He has the blade
-  // on the gauntlet when Drake breaks up his fight with Urouge in episode 392
-  // (chapter 498).
-  'killer': [
-    { d: ellipse(32, 150, 8, 18) },
-    { d: 'M30 140 l4 -3 M29 150 l6 -5 M30 160 l5 -4', role: 'ambient' },
-    {
-      d: 'M32 132 C40 136 46 137 54 136 L76 133 M32 168 C40 164 46 163 54 164 L76 167',
-    },
-    {
-      d: 'M76 133 C83 137 83 163 76 167 M76 133 H82 C90 137 90 163 82 167 H76',
-    },
-    { d: 'M54 136 C60 141 60 159 54 164', role: 'soft' },
-    { d: 'M44 164 l5 -5 M58 165 l5 -5 M70 166 l4 -4', role: 'ambient' },
-    { d: 'M88 150 H102' },
-    { d: ellipse(103, 150, 3, 6), role: 'soft' },
-    {
-      d: 'M104 146 C142 120 140 44 94 36 C80 34 66 40 56 52 C74 46 92 50 102 62 C118 80 118 116 98 150 Z',
-      role: 'accent',
-    },
-    { d: 'M70 44 C88 42 104 52 114 68 C126 90 124 118 110 138', role: 'soft' },
-    shadow(66, 182, 48),
-  ],
+  'killer': [...KILLER_HEAD, shadow(80, 188, 47)],
 
   // His orange boiler suit laid out flat, the Heart Pirates' Jolly Roger on
   // its chest in his colour, one of his small brown boots set down beside
@@ -1235,30 +1254,7 @@ export const summitWarArt = {
     shadow(72, 178, 66),
   ],
 
-  // The warden's cap between the two horn ornaments he wears either side of
-  // it, the cap's shaded side hatched, and the poison of his breath curling
-  // underneath. He breathes it on his vice warden in episode 425.
-  'magellan': [
-    { d: ellipse(80, 82, 24, 7) },
-    {
-      d: 'M56 82 L54 104 M104 82 L106 104 M54 104 C60 112 100 112 106 104 C112 112 112 120 104 122 C90 126 70 126 56 122 C48 120 48 112 54 104 Z',
-    },
-    { d: 'M55 96 C64 102 96 102 105 96', role: 'soft' },
-    { d: 'M96 88 l-4 10 M102 88 l-3 9', role: 'ambient' },
-    { d: 'M54 96 C36 96 20 80 22 48 C30 64 40 74 56 82' },
-    { d: 'M106 96 C124 96 140 80 138 48 C130 64 120 74 104 82' },
-    {
-      d: 'M30 72 l8 -4 M38 82 l6 -6 M130 72 l-8 -4 M122 82 l-6 -6',
-      role: 'soft',
-    },
-    { d: 'M24 62 l6 2 M136 62 l-6 2', role: 'ambient' },
-    {
-      d: 'M86 132 C96 136 104 146 98 154 C92 162 80 158 84 150 C88 144 96 150 92 154 M66 134 C52 138 44 150 50 160 C56 168 70 166 68 156',
-      role: 'accent',
-      dashed: true,
-    },
-    shadow(80, 184, 44),
-  ],
+  'magellan': [...MAGELLAN_HEAD, shadow(80, 188, 47)],
 
   // The chief warden's chair he wants for himself: the tall arch of its
   // padded back in his colour, the back's thickness and the side going away
@@ -2551,6 +2547,43 @@ const MARINE_GULL: Stroke = {
 
 /** The records of this stretch drawn again, from the episode the story changes them. */
 export const summitWarRedrawn: Redrawings = {
+  // Kamazo's identity is withheld until Udon. The helmet returns for the raid.
+  'killer': [
+    {
+      episode: 942,
+      chapter: 944,
+      value: [
+        {
+          d: 'M61 49Q57 15 91 13L84 23Q119 2 147 30L127 28L154 51L122 42L137 65L102 49L84 30L78 45',
+          role: 'accent',
+        },
+        { d: 'M39 94Q31 44 71 42Q111 42 116 84L106 119L83 142H68L47 121Z' },
+        {
+          d: 'M43 69L102 54M39 81L111 66M40 94L89 79L112 91M46 111L111 94M50 119L109 105M59 131L105 118',
+        },
+        {
+          d: 'M47 64L79 48M61 59L86 49M52 112L69 122M67 133L79 139',
+          role: 'soft',
+        },
+        {
+          d: 'M51 127L11 156L42 151L79 180L123 147L102 125L71 158ZM123 147L149 171L120 163L108 177L92 170',
+        },
+        shadow(80, 188, 47),
+      ],
+    },
+    { episode: 983, chapter: 977, value: summitWarArt.killer },
+    {
+      episode: 1054,
+      chapter: 1029,
+      value: [
+        ...KILLER_HEAD,
+        {
+          d: 'M54 43L68 62L60 79L81 95L70 113L85 125L82 150M60 79L40 74L32 88M70 113L53 125L45 124',
+        },
+        shadow(80, 188, 47),
+      ],
+    },
+  ],
   // The Headquarters split by Whitebeard's quake: the roofs and upper storeys
   // still standing, a jagged crack running down the front and on across the
   // square, the base's right corner crumbled to rubble, shards of the square

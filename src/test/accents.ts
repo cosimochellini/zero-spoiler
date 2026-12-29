@@ -10,7 +10,6 @@
  */
 
 /** Several strokes make up one mark, and the mark is one thing. */
-const HORNS = 'the horns are a pair, one mark that is two strokes'
 const CROC = 'the golden crocodile is one mark: body and legs are two strokes'
 const GUARD = 'the knuckle-bow guard is one mark: hilt and bow are two strokes'
 
@@ -65,7 +64,6 @@ export const ACCENT_EXCEPTIONS: Record<
   'one-piece/puffing-tom@first': [2, OLD],
   'one-piece/sodom-and-gomorrah@first': [2, OLD],
   'one-piece/clover@first': [2, OLD],
-  'one-piece/perona@first': [2, OLD],
   'one-piece/lola@first': [2, OLD],
   'one-piece/absalom@first': [2, OLD],
   'one-piece/hogback@first': [2, OLD],
@@ -108,7 +106,6 @@ export const ACCENT_EXCEPTIONS: Record<
   'one-piece/vergo@first': [2, OLD],
   'one-piece/baby-5@first': [2, OLD],
   'one-piece/buffalo@first': [4, OLD],
-  'one-piece/rebecca@first': [2, OLD],
   'one-piece/cavendish@first': [2, OLD],
   'one-piece/don-chinjao@first': [4, OLD],
   'one-piece/ideo@first': [2, OLD],
@@ -136,7 +133,6 @@ export const ACCENT_EXCEPTIONS: Record<
   'one-piece/jarul@first': [2, OLD],
   'one-piece/jack@first': [2, OLD],
   'one-piece/wanda@first': [2, OLD],
-  'one-piece/carrot@first': [2, OLD],
   'one-piece/inuarashi@first': [3, OLD],
   'one-piece/nekomamushi@first': [2, OLD],
   'one-piece/whole-cake-island-arc@first': [2, OLD],
@@ -155,8 +151,6 @@ export const ACCENT_EXCEPTIONS: Record<
   'one-piece/mary-geoise@first': [4, OLD],
   'one-piece/jorul@first': [2, OLD],
   'one-piece/kurozumi-orochi@first': [5, OLD],
-  'one-piece/queen@first': [2, OLD],
-  'one-piece/king@first': [2, OLD],
   'one-piece/komurasaki@first': [2, OLD],
   'one-piece/toko@first': [3, OLD],
   'one-piece/gyukimaru@first': [2, OLD],
@@ -176,7 +170,6 @@ export const ACCENT_EXCEPTIONS: Record<
   'one-piece/hatcha@first': [2, OLD],
   'one-piece/fuga@first': [3, OLD],
   'one-piece/kazenbo@first': [2, OLD],
-  'one-piece/vegapunk@first': [2, OLD],
   'one-piece/shaka@first': [2, OLD],
   'one-piece/jiron@first': [2, OLD],
   'one-piece/loki@first': [4, OLD],
@@ -216,7 +209,6 @@ export const ACCENT_EXCEPTIONS: Record<
   'one-piece/amazon-lily@1087': [2, OLD],
   'one-piece/marineford@484': [3, OLD],
   'one-piece/shyarly@573': [2, OLD],
-  'one-piece/hody-jones@551': [2, OLD],
   'one-piece/pekoms@572': [2, OLD],
   'one-piece/pekoms@795': [2, OLD],
   'one-piece/pekoms@824': [2, OLD],
@@ -224,7 +216,6 @@ export const ACCENT_EXCEPTIONS: Record<
   'one-piece/momonosuke@1047': [4, OLD],
   'one-piece/baby-5@618': [2, OLD],
   'one-piece/baby-5@622': [2, OLD],
-  'one-piece/rebecca@651': [2, OLD],
   'one-piece/bastille@687': [2, OLD],
   'one-piece/senor-pink@664': [2, OLD],
   'one-piece/kanjuro@977': [2, OLD],
@@ -239,7 +230,6 @@ export const ACCENT_EXCEPTIONS: Record<
   'one-piece/kurozumi-orochi@1051': [5, OLD],
   'one-piece/kurozumi-orochi@1075': [5, OLD],
   'one-piece/shinobu@916': [2, OLD],
-  'one-piece/king@924': [2, OLD],
   'one-piece/komurasaki@928': [2, OLD],
   'one-piece/gyukimaru@954': [2, OLD],
   'one-piece/izo@995': [2, OLD],
@@ -254,8 +244,6 @@ export const ACCENT_EXCEPTIONS: Record<
   'one-piece/kozuki-sukiyaki@965': [2, OLD],
   'one-piece/kozuki-sukiyaki@1080': [3, OLD],
   'one-piece/fuga@1058': [2, OLD],
-  'one-piece/vegapunk@1142': [2, OLD],
-  'one-piece/jaygarcia-saturn@1128': [2, HORNS],
   'one-piece/loki@1171': [4, OLD],
   'one-piece/scopper-gaban@1179': [2, OLD],
   'hunter-x-hunter/kenmi@first': [2, OLD],

@@ -310,23 +310,6 @@ const NEKOMAMUSHI_KISERU: Stroke[] = [
   { d: 'M132 66 c10 -6 0 -14 10 -22 c6 -4 4 -10 8 -14', role: 'soft' },
 ]
 
-/** Pudding's cup of tea on its saucer and the broken chocolate bar, without their shadow. */
-const PUDDING_TEA: Stroke[] = [
-  { d: ellipse(54, 98, 26, 7) },
-  { d: 'M28 98 C30 122 40 134 54 134 C68 134 78 122 80 98' },
-  { d: 'M79 106 C92 104 94 120 76 122', role: 'soft' },
-  { d: 'M34 100 C44 104 64 104 74 100', role: 'soft' },
-  { d: ellipse(54, 136, 42, 9) },
-  { d: 'M16 140 C32 148 76 148 92 140', role: 'soft' },
-  { d: 'M46 86 c-6 -8 6 -12 0 -20 M60 86 c-6 -8 6 -12 0 -20', role: 'soft' },
-  {
-    d: 'M96 164 L112 122 L140 125 l-3 6 l6 4 l-4 6 l6 5 l-5 7 l3 9 Z M112 122 l8 -6 L148 119 l-8 6',
-    role: 'accent',
-  },
-  { d: 'M108 133 l30 3 M103 147 l33 3 M126 124 l-14 40', role: 'soft' },
-  { d: 'M148 119 l-3 6 l6 4 M143 158 l6 -5', role: 'ambient' },
-]
-
 /** Stussy's sunhat with its rose, the accent, and her handbag, without their shadow. */
 const STUSSY_HAT_AND_BAG: Stroke[] = [
   { d: ellipse(70, 118, 54, 15) },
@@ -680,6 +663,55 @@ const KATAKURI_DUEL: Stroke[] = [
   shadow(80, 188, 47),
 ]
 
+const CARROT_HEAD: Stroke[] = [
+  { d: 'M23 76L7 96L16 94L5 116M138 77L153 94L144 92L155 116' },
+  {
+    d: 'M47 83C28 54 13 3 35 5Q53 3 65 73M95 73C106 11 133 1 138 18Q145 37 112 81',
+    role: 'accent',
+  },
+  { d: 'M42 56Q24 6 40 22L55 66M107 67Q135 2 127 36L113 62' },
+  {
+    d: 'M25 129Q7 82 48 71Q82 55 112 74Q146 91 131 129L143 137L116 149L119 134M42 138L43 151L17 139Z',
+  },
+  { d: 'M35 119L44 95L60 102L62 88L73 100L97 86L95 97L116 92L124 117' },
+  { d: 'M40 112Q33 147 80 154Q127 146 120 111M75 122Q80 119 85 122L80 127Z' },
+  {
+    d: 'M56 148L27 167L47 165L44 179L72 165L80 178L94 164L114 177L111 163L136 165L105 148',
+  },
+  {
+    d: 'M30 110L33 94M37 99L43 87M47 91L53 82M108 82L116 87M48 128L54 124M55 132L61 128M102 129L108 125',
+    role: 'soft',
+  },
+]
+
+const CARROT_SULONG: Stroke[] = [
+  ...CARROT_HEAD,
+  {
+    d: 'M29 81Q4 89 6 136L15 124L7 170L29 147L17 182L48 164M129 83Q155 85 154 133L145 125L155 175L132 150L145 183L115 166',
+  },
+  { d: 'M61 28A18 18 0 1 1 97 28A18 18 0 1 1 61 28' },
+  shadow(80, 188, 47),
+]
+
+const CHARLOTTE_PUDDING_HEAD: Stroke[] = [
+  {
+    d: 'M41 50C8 18 2 69 16 98Q28 130 7 148Q37 147 38 106M117 51C148 13 159 57 143 93Q129 132 154 148Q125 151 121 105',
+  },
+  {
+    d: 'M35 94C15 5 145 0 126 93L113 66Q75 101 42 79L53 69L40 73Z',
+    role: 'accent',
+  },
+  {
+    d: 'M40 83Q37 122 80 139Q123 124 120 86M40 85Q25 72 33 104L44 109M120 85Q139 74 126 105L116 111',
+  },
+  { d: 'M63 131L60 148L29 160L16 181M97 131L100 148L130 160L144 181' },
+  { d: 'M59 149L78 156L101 147L105 171L82 164L58 172ZM76 155V165H86V154' },
+  {
+    d: 'M49 58Q57 37 77 35M54 72Q71 66 78 49M70 78Q92 69 96 51M19 56Q17 69 25 86M139 57L134 77M23 163L37 177M31 161L43 172',
+    role: 'soft',
+  },
+]
+
 /** The drawings of the records filed in the whole cake stretch of the route. */
 export const wholeCakeArt = {
   // The yellow checked kerchief she wears over her braids as a child, off
@@ -812,36 +844,7 @@ export const wholeCakeArt = {
     shadow(80, 172, 70),
   ],
 
-  // The rabbit-paw gauntlet she fights in, upright in three quarters: the
-  // three claws over the knuckles, the thumb, the cuff seen from below and
-  // the far side turning away, electro crackling round it. She clashes with
-  // Zoro's sword through it on the night she is first seen, at 753.
-  'carrot': [
-    {
-      d: 'M52 150 C48 128 44 108 46 92 C44 74 50 62 60 60 C64 52 74 50 80 54 C86 48 98 50 102 58 C110 60 114 70 112 82 C116 100 112 124 106 150',
-    },
-    { d: ellipse(79, 150, 27, 7) },
-    { d: 'M62 151 l6 -4 M74 153 l6 -5 M88 153 l6 -5', role: 'ambient' },
-    { d: 'M54 134 C68 140 92 140 106 134', role: 'soft' },
-    {
-      d: 'M62 60 C62 70 66 78 70 82 M80 54 C80 64 84 72 88 76 M102 58 C100 66 102 74 104 80',
-      role: 'soft',
-    },
-    { d: 'M46 96 C38 100 36 110 40 116 C44 120 50 118 52 112', role: 'soft' },
-    { d: 'M108 92 l8 -3 M108 108 l8 -3 M108 124 l7 -3', role: 'ambient' },
-    {
-      d: 'M60 62 C54 50 54 40 58 32 C60 42 64 50 68 58 M80 54 C76 40 78 28 84 20 C84 32 86 42 90 52 M100 58 C100 46 104 38 110 32 C108 42 108 52 106 62',
-    },
-    {
-      d: 'M38 60 l-10 10 l8 2 l-12 14 M34 124 l-12 6 l8 4 l-12 8',
-      role: 'accent',
-    },
-    {
-      d: 'M124 44 l12 6 l-8 4 l14 8 M126 112 l12 4 l-8 4 l12 6',
-      role: 'accent',
-    },
-    shadow(80, 172, 46),
-  ],
+  'carrot': [...CARROT_HEAD, shadow(80, 188, 47)],
 
   // The duke's robe, hung open from the shoulders: the thick fur down both
   // edges and round the collar, the fur at the cuffs, the dark inside showing
@@ -1008,11 +1011,7 @@ export const wholeCakeArt = {
     ...SEA,
   ],
 
-  // The tea she pours the crew to wash the chocolate down, a cup on its
-  // saucer still steaming, and a bar of chocolate broken open beside it,
-  // the minister of chocolate's own. She serves both in Chocolat Town at
-  // 786.
-  'charlotte-pudding': [...PUDDING_TEA, shadow(80, 176, 70)],
+  'charlotte-pudding': [...CHARLOTTE_PUDDING_HEAD, shadow(80, 188, 47)],
 
   // Napoleon over the broad curls, hoop earrings and dotted dress at Whole
   // Cake Island (786).
@@ -2385,14 +2384,6 @@ const RAIZO_SCROLL: Stroke[] = [
   { d: 'M138 50 l6 -4 M140 76 l6 -4 M140 102 l6 -4', role: 'ambient' },
 ]
 
-/** The slant of Pudding's cut film, drawn level. */
-const PUDDING_FILM_TILT = 'rotate(-20 80 150)'
-
-/** Where the sprocket holes run along both edges of Pudding's film. */
-const PUDDING_FILM_HOLES = [
-  12, 20, 28, 36, 44, 52, 60, 88, 96, 104, 112, 120, 128, 136, 144,
-]
-
 /** The jagged break down the middle of Cracker's biscuit shield. */
 const CRACKER_BREAK =
   'M54 64 L60 76 L52 88 L60 100 L52 112 L60 124 L52 138 L56 152'
@@ -2500,6 +2491,13 @@ const CHATEAU_SMOKE: Stroke[] = [
 
 /** The records of this stretch drawn again, from the episode the story changes them. */
 export const wholeCakeRedrawn: Redrawings = {
+  'carrot': [
+    { episode: 862, chapter: 888, value: CARROT_SULONG },
+    { episode: 863, chapter: 889, value: wholeCakeArt.carrot },
+    { episode: 1009, chapter: 995, value: CARROT_SULONG },
+    { episode: 1021, chapter: 1006, value: wholeCakeArt.carrot },
+  ],
+
   // The coat smaller and plain, and above him a great flower spinning on a
   // short stem (the accent): he flies over Wano on a flower at 1079
   // (ch. 1052 p. 17), the Woods-Woods Fruit's first showing.
@@ -3111,39 +3109,20 @@ export const wholeCakeRedrawn: Redrawings = {
     },
   ],
 
-  // The tea and the chocolate smaller and plain, and in front of them a
-  // strip of film cut in two (the accent), its frames and sprocket holes:
-  // she pulls Reiju's memories out of her head as film and cuts them away at
-  // 818 (ch. 851 p. 12-13), the first time the Memo-Memo Fruit is shown. Her
-  // true self, shown to Reiju and overheard by Sanji at 817 (ch. 850-851),
-  // has no object of its own; the film stands for both.
   'charlotte-pudding': [
     {
       episode: 818,
       chapter: 851,
       value: [
-        ...moved(softened(PUDDING_TEA), 'translate(28 -10) scale(0.72)'),
+        ...moved(CHARLOTTE_PUDDING_HEAD, 'translate(12 0) scale(0.85)'),
         {
-          d: 'M8 136 H70 L66 152 H8 Z M84 136 H150 V152 H80 Z',
-          role: 'accent',
-          transform: PUDDING_FILM_TILT,
+          d: 'M10 158L72 155L68 178L10 181ZM90 154L149 150L150 173L86 177ZM28 158V180M49 156V178M109 153V175M130 152V174',
         },
         {
-          d: 'M24 136 V152 M40 136 V152 M56 136 V152 M100 136 V152 M116 136 V152 M132 136 V152',
+          d: 'M16 162L22 162M34 161H41M54 160H62M95 158H102M115 157H122M136 155H143M16 176H22M34 175H41M54 174H61M94 172H101M115 171H122M136 169H143',
           role: 'soft',
-          transform: PUDDING_FILM_TILT,
         },
-        {
-          d: dots(
-            PUDDING_FILM_HOLES.flatMap((x): [number, number][] => [
-              [x, 140],
-              [x, 148],
-            ]),
-          ),
-          role: 'soft',
-          transform: PUDDING_FILM_TILT,
-        },
-        shadow(80, 182, 70),
+        shadow(80, 188, 47),
       ],
     },
   ],

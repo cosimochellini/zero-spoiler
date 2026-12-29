@@ -535,6 +535,83 @@ const YAMATO_CLUB: Stroke[] = [
   },
 ]
 
+const QUEEN_HEAD: Stroke[] = [
+  {
+    d: 'M74 36Q55 25 74 14Q96 2 105 19Q126 11 133 33Q154 39 144 59Q157 76 142 89L132 70L144 59M106 19L99 31M133 33L121 42',
+  },
+  {
+    d: 'M33 89C12 18 123 9 126 83Q155 108 138 144Q121 177 79 176Q20 174 17 130Q13 105 33 89Z',
+  },
+  {
+    d: 'M34 75L48 67H65L70 74L66 90L47 94ZM89 73L97 66H114L123 74L112 90L94 89ZM70 76H89',
+    role: 'accent',
+  },
+  { d: 'M79 78L72 97L88 96' },
+  {
+    d: 'M73 100Q53 97 38 114L15 108L25 124L45 130L79 114L112 129L137 118L146 102L119 113Q101 95 86 100',
+  },
+  { d: 'M101 132L149 151L154 138L108 124ZM139 134L134 145' },
+  {
+    d: 'M43 76L51 70M48 85L63 72M98 81L108 71M105 85L117 75M49 142Q76 162 108 142M51 153L57 160M64 157L70 165M78 160L83 167M95 158L100 163',
+    role: 'soft',
+  },
+]
+
+const KING_HEAD: Stroke[] = [
+  {
+    d: 'M29 113Q11 38 68 35L79 12L92 35Q142 37 130 112L109 147L81 161L51 144Z',
+  },
+  { d: 'M69 35L80 65L92 35M32 68L60 50L80 65L101 50L130 67' },
+  {
+    d: 'M32 76L60 65L80 79L101 65L129 76L119 97L98 99L80 89L62 99L42 96Z',
+    role: 'accent',
+  },
+  { d: 'M49 103L79 91L111 104L101 139L81 151L59 139ZM80 97V149' },
+  {
+    d: 'M34 61L9 47L26 78M127 58L151 42L134 78M31 103L9 111L39 120M126 104L152 112L120 121',
+  },
+  { d: 'M50 143L22 157L12 180L68 167L80 180L94 167L150 180L134 154L111 145' },
+  {
+    d: 'M59 109L64 126M67 106L72 134M92 105L88 135M102 108L96 127M43 78L51 74M46 86L62 76M55 89L66 82M108 85L118 78M103 81L111 74',
+    role: 'soft',
+  },
+]
+
+const ALBER: Stroke[] = [
+  {
+    d: 'M33 112L13 134L25 90L11 103L28 50Q28 11 80 13Q123 5 135 50L148 101L133 88L151 134L119 108',
+  },
+  { d: 'M32 75Q55 67 69 36L64 75L89 40L84 61L101 41L123 79' },
+  { d: 'M39 74L49 114L73 137H87L112 113L121 76M73 80L69 101L83 103' },
+  {
+    d: 'M94 111Q117 91 103 66L100 82L95 76L100 93L92 91L98 99Z',
+    role: 'accent',
+  },
+  {
+    d: 'M24 113L6 152L30 141L18 165L53 142L57 123M129 117L146 144L126 139L136 163L105 143L101 125',
+  },
+  {
+    d: 'M33 55L50 30M44 52L63 28M111 28L125 57M114 57L129 78M25 121L17 137M38 118L29 132',
+    role: 'soft',
+  },
+]
+
+const KING_WING: Stroke[] = [
+  {
+    d: 'M24 116 C36 72 70 48 104 40 L150 26 C140 40 128 50 114 54 C116 64 104 72 92 72 C92 84 78 94 64 94 C62 106 46 116 24 116 Z',
+  },
+  {
+    d: 'M30 108 C44 80 70 58 104 42 M104 42 C102 52 96 62 90 70 M104 42 L146 28',
+    role: 'soft',
+  },
+  {
+    d: 'M40 106 l6 -6 M56 98 l6 -6 M72 86 l6 -6 M96 66 l5 -5',
+    role: 'ambient',
+  },
+  ...KING_FIRE,
+  { d: 'M4 188 H156', role: 'ambient' },
+]
+
 /** The drawings of the records filed in the wano stretch of the route. */
 export const wanoArt = {
   // A cloud belt divides the high peak from the sweeping rooftops below (891).
@@ -834,62 +911,9 @@ export const wanoArt = {
     },
   ],
 
-  // His blond braid hanging through its eight ties down to the stinger-shaped
-  // tuft, and the cigar he always has, set down beside it, still lit. Both are
-  // his when he takes the stage at Udon (930). His brachiosaurus waits for
-  // 944, in `wanoRedrawn`.
-  'queen': [
-    {
-      d: 'M62.6 14 C47.6 16 54.6 28 69.6 30 M69.6 30 C55.2 32 63.4 44 77.8 46 M77.8 46 C64 48 69.4 60 83.2 62 M83.2 62 C70 64 70.2 76 83.4 78 M83.4 78 C70.8 80 65.6 92 78.2 94 M78.2 94 C66.2 96 58.1 108 70.1 110 M70.1 110 C58.7 112 51.5 124 62.9 126 M62.9 126 C52.1 128 49.2 140 60 142',
-    },
-    {
-      d: 'M62.6 14 C77.6 16 84.6 28 69.6 30 M69.6 30 C84 32 92.2 44 77.8 46 M77.8 46 C91.6 48 97 60 83.2 62 M83.2 62 C96.4 64 96.6 76 83.4 78 M83.4 78 C96 80 90.8 92 78.2 94 M78.2 94 C90.2 96 82.1 108 70.1 110 M70.1 110 C81.5 112 74.3 124 62.9 126 M62.9 126 C73.7 128 70.8 140 60 142',
-    },
-    {
-      d: 'M59.6 17 C55.6 21 62.6 24 66.6 27 M65.6 17 C68.6 21 75.6 24 72.6 27 M66.6 33 C62.6 37 70.8 40 74.8 43 M72.6 33 C75.6 37 83.8 40 80.8 43 M74.8 49 C70.8 53 76.2 56 80.2 59 M80.8 49 C83.8 53 89.2 56 86.2 59 M80.2 65 C76.2 69 76.4 72 80.4 75 M86.2 65 C89.2 69 89.4 72 86.4 75 M80.4 81 C76.4 85 71.2 88 75.2 91 M86.4 81 C89.4 85 84.2 88 81.2 91 M75.2 97 C71.2 101 63.1 104 67.1 107 M81.2 97 C84.2 101 76.1 104 73.1 107 M67.1 113 C63.1 117 55.9 120 59.9 123 M73.1 113 C76.1 117 68.9 120 65.9 123 M59.9 129 C55.9 133 53 136 57 139 M65.9 129 C68.9 133 66 136 63 139',
-      role: 'soft',
-    },
-    {
-      d: 'M55.6 14 H69.6 M62.6 30 H76.6 M70.8 46 H84.8 M76.2 62 H90.2 M76.4 78 H90.4 M71.2 94 H85.2 M63.1 110 H77.1 M55.9 126 H69.9',
-      role: 'accent',
-    },
-    {
-      d: 'M53 142 C42 154 52 170 60 184 C68 170 78 154 67 142 M53 142 H67',
-      role: 'accent',
-    },
-    { d: 'M56 150 C53 160 56 170 60 178', role: 'soft' },
-    { d: 'M100 176 L138 166 C142 165 144 171 140 172 L102 182 Z' },
-    { d: 'M130 168 l2 6', role: 'soft' },
-    {
-      d: 'M141 168 C150 160 140 152 148 142 C154 134 146 126 150 118',
-      role: 'ambient',
-      dashed: true,
-    },
-    shadow(96, 190, 52),
-  ],
+  'queen': [...QUEEN_HEAD, shadow(80, 188, 47)],
 
-  // One of his black feathered wings, hatched, with the fire that burns on
-  // his back rising over it in his colour. Both are there from his first
-  // scene on Onigashima (918); the mask is not drawn, a mask is a face.
-  'king': [
-    {
-      d: 'M24 116 C36 70 74 40 122 36 C130 50 128 64 118 76 L130 90 L106 90 L114 106 L90 102 L94 118 L72 112 L72 126 L52 118 L48 130 C38 128 28 124 24 116 Z',
-    },
-    {
-      d: 'M118 76 L100 74 M106 90 L88 86 M90 102 L74 96 M72 112 L60 104 M52 118 L44 110',
-      role: 'soft',
-    },
-    {
-      d: 'M30 104 C50 80 80 60 120 48 M36 112 C56 92 84 74 118 64',
-      role: 'soft',
-    },
-    {
-      d: 'M58 116 l6 -8 M76 106 l6 -8 M94 94 l6 -8 M108 80 l6 -8',
-      role: 'ambient',
-    },
-    ...KING_FIRE,
-    { d: 'M4 188 H156', role: 'ambient' },
-  ],
+  'king': [...KING_HEAD, shadow(80, 188, 47)],
 
   // The oiran's tall geta, a pair set down side by side, and two of the golden
   // hairpins she wears laid in front of them: she parades through the capital
@@ -1950,7 +1974,18 @@ export const wanoArt = {
 } satisfies Drawings
 
 /** Queen's braid, its two chains of links and the eight ties, without the twists or the tuft. */
-const QUEEN_BRAID = [...wanoArt.queen.slice(0, 2), ...wanoArt.queen.slice(3, 4)]
+const QUEEN_BRAID: Stroke[] = [
+  {
+    d: 'M62.6 14 C47.6 16 54.6 28 69.6 30 M69.6 30 C55.2 32 63.4 44 77.8 46 M77.8 46 C64 48 69.4 60 83.2 62 M83.2 62 C70 64 70.2 76 83.4 78 M83.4 78 C70.8 80 65.6 92 78.2 94 M78.2 94 C66.2 96 58.1 108 70.1 110 M70.1 110 C58.7 112 51.5 124 62.9 126 M62.9 126 C52.1 128 49.2 140 60 142',
+  },
+  {
+    d: 'M62.6 14 C77.6 16 84.6 28 69.6 30 M69.6 30 C84 32 92.2 44 77.8 46 M77.8 46 C91.6 48 97 60 83.2 62 M83.2 62 C96.4 64 96.6 76 83.4 78 M83.4 78 C96 80 90.8 92 78.2 94 M78.2 94 C90.2 96 82.1 108 70.1 110 M70.1 110 C81.5 112 74.3 124 62.9 126 M62.9 126 C73.7 128 70.8 140 60 142',
+  },
+  {
+    d: 'M55.6 14 H69.6 M62.6 30 H76.6 M70.8 46 H84.8 M76.2 62 H90.2 M76.4 78 H90.4 M71.2 94 H85.2 M63.1 110 H77.1 M55.9 126 H69.9',
+    role: 'accent',
+  },
+]
 
 /** Black Maria's pipe as her first drawing lays it: mouthpiece, stem, bowl, rim and smoke. */
 const MARIA_LAID_PIPE = [
@@ -2164,28 +2199,24 @@ export const wanoRedrawn: Redrawings = {
       ],
     },
   ],
-  // The same fire over a pteranodon's wing in place of the feathered one,
-  // the long finger running out to its tip and the membrane scalloped
-  // between the bones: he is captioned with the fruit and flies at 924
-  // (ch. 930, below his record's chapter, so pinned at 935 with his record).
+
   'king': [
     {
       episode: 924,
       chapter: 935,
       value: [
-        {
-          d: 'M24 116 C36 72 70 48 104 40 L150 26 C140 40 128 50 114 54 C116 64 104 72 92 72 C92 84 78 94 64 94 C62 106 46 116 24 116 Z',
-        },
-        {
-          d: 'M30 108 C44 80 70 58 104 42 M104 42 C102 52 96 62 90 70 M104 42 L146 28',
-          role: 'soft',
-        },
-        {
-          d: 'M40 106 l6 -6 M56 98 l6 -6 M72 86 l6 -6 M96 66 l5 -5',
-          role: 'ambient',
-        },
-        ...KING_FIRE,
-        { d: 'M4 188 H156', role: 'ambient' },
+        ...moved(KING_HEAD, 'translate(0 10) scale(0.78)'),
+        ...moved(softened(KING_WING), 'translate(86 118) scale(0.45)'),
+        shadow(80, 188, 47),
+      ],
+    },
+    {
+      episode: 1062,
+      chapter: 1035,
+      value: [
+        ...moved(ALBER, 'translate(0 10) scale(0.78)'),
+        ...moved(softened(KING_WING), 'translate(86 118) scale(0.45)'),
+        shadow(80, 188, 47),
       ],
     },
   ],
@@ -2237,40 +2268,43 @@ export const wanoRedrawn: Redrawings = {
       ],
     },
   ],
-  // The brachiosaurus he turns into at the Sumo Inferno, side on: the long
-  // neck bent forward into a small blunt head with no eye, the two strands of
-  // his moustache, the heavy body and the tail curling up, the far legs and
-  // the belly hatched. His braid hangs from the back of the skull down the
-  // neck, ties in his colour. He shows the form at 944 (ch. 945).
+
   'queen': [
     {
       episode: 944,
       chapter: 945,
       value: [
-        {
-          d: 'M14 30 C14 24 20 20 28 20 C38 18 48 18 54 24 C58 28 58 34 56 42 C54 66 64 90 84 104 C98 94 118 96 130 110 C136 118 140 126 142 134 C148 138 154 134 157 126 C159 120 157 114 152 113 C156 122 155 138 147 146 C142 150 138 152 134 152 C126 162 104 166 84 166 C62 166 46 160 42 148 C36 128 30 94 34 58 C35 50 34 44 30 42 C24 42 18 40 16 38 C14 36 14 34 14 30 Z',
-        },
+        ...moved(QUEEN_HEAD, 'translate(0 10) scale(0.78)'),
         ...moved(
-          QUEEN_BRAID,
-          'translate(60 28) rotate(-14) scale(0.42) translate(-62.6 -14)',
+          softened([
+            {
+              d: 'M14 30 C14 24 20 20 28 20 C38 18 48 18 54 24 C58 28 58 34 56 42 C54 66 64 90 84 104 C98 94 118 96 130 110 C136 118 140 126 142 134 C148 138 154 134 157 126 C159 120 157 114 152 113 C156 122 155 138 147 146 C142 150 138 152 134 152 C126 162 104 166 84 166 C62 166 46 160 42 148 C36 128 30 94 34 58 C35 50 34 44 30 42 C24 42 18 40 16 38 C14 36 14 34 14 30 Z',
+            },
+            ...moved(
+              QUEEN_BRAID,
+              'translate(60 28) rotate(-14) scale(0.42) translate(-62.6 -14)',
+            ),
+            {
+              d: 'M16 37 C8 44 8 56 14 62 C18 66 16 72 12 76 M22 40 C18 48 20 56 26 62',
+              role: 'soft',
+            },
+            {
+              d: 'M54 162 C56 170 56 176 54 184 H68 C68 176 68 170 70 166 M116 162 C118 170 118 176 116 184 H130 C130 176 130 164 130 154',
+            },
+            {
+              d: 'M46 158 C46 166 46 174 44 182 H52 M104 166 C104 172 104 178 102 182 H110',
+              role: 'soft',
+            },
+            { d: 'M80 118 C72 130 70 144 72 160', role: 'soft' },
+            {
+              d: 'M46 168 l4 4 M104 170 l4 4 M84 166 l4 4 M94 166 l4 4 M151 121 l4 -2 M150 129 l4 -2',
+              role: 'ambient',
+            },
+            shadow(88, 192, 62),
+          ]),
+          'translate(89 106) scale(0.44)',
         ),
-        {
-          d: 'M16 37 C8 44 8 56 14 62 C18 66 16 72 12 76 M22 40 C18 48 20 56 26 62',
-          role: 'soft',
-        },
-        {
-          d: 'M54 162 C56 170 56 176 54 184 H68 C68 176 68 170 70 166 M116 162 C118 170 118 176 116 184 H130 C130 176 130 164 130 154',
-        },
-        {
-          d: 'M46 158 C46 166 46 174 44 182 H52 M104 166 C104 172 104 178 102 182 H110',
-          role: 'soft',
-        },
-        { d: 'M80 118 C72 130 70 144 72 160', role: 'soft' },
-        {
-          d: 'M46 168 l4 4 M104 170 l4 4 M84 166 l4 4 M94 166 l4 4 M151 121 l4 -2 M150 129 l4 -2',
-          role: 'ambient',
-        },
-        shadow(88, 192, 62),
+        shadow(80, 188, 47),
       ],
     },
   ],

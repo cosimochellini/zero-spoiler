@@ -2,6 +2,7 @@ import {
   type Drawings,
   moved,
   type Redrawings,
+  softened,
   type Stroke,
 } from '~/data/art/stroke'
 import {
@@ -87,13 +88,6 @@ const LEO_FERN: Stroke[] = moved(
 
 /** Kanjuro's brush, drawn level and turned to lie across the ground. */
 const KANJURO_BRUSH = 'rotate(-14 80 150)'
-
-/**
- * The near half of Corazon's open feather mantle, from the collar round the
- * feathered edge to the front; the far half is the same turned over.
- */
-const CORAZON_MANTLE =
-  'M64 46 C50 48 36 56 28 66 q-8 5 -3 15 q-8 5 -3 15 q-8 5 -3 15 q-8 5 -3 15 q-8 5 -3 15 q-8 5 -3 14 q5 8 10 1 q5 8 10 1 q5 8 10 1 q5 8 10 1 q5 8 10 1 L56 100 Z'
 
 /** One of Mocha's wrapped candies, with its shadow; the back two are smaller. */
 const MOCHA_CANDY: Stroke[] = [
@@ -241,59 +235,6 @@ const DRESSROSA_SHORE: Stroke[] = [
   ...SEA,
 ]
 
-/** Issho's cane leaning to the right, pivoting on its foot. */
-const ISSHO_LEAN = 'rotate(12 50 176)'
-
-/**
- * Bartolomeo's plumed collar in 3/4, low over the shoulders and down the
- * lapels, the plumes on the far shoulder smaller. It is the accent of his
- * first drawing and plain ink once the barrier carries the accent at 637.
- */
-const BARTOLOMEO_COLLAR =
-  'M60 97.7 Q35.3 96.6 39.3 94.1 L62.9 94.3 Q41.6 90.8 48.9 88.9 L70.4 91.5 Q55.6 86.2 64.9 85.1 L81.3 89.7 Q75.1 83.2 85.3 83.2 L94 89 Q95.3 82.4 99.2 83.4 L99.1 89.7 Q104.1 83.9 107.1 85.7 L103.5 91.5 Q111.3 87.4 113.1 89.9 L106.4 94.3 Q116.1 92.5 116.3 95.2 L107.6 97.7 L107.4 100 L100.7 112 L98.2 134 L95.7 112 Q94 100 89.8 112 L83.5 134 L77.2 112 L60.4 100 Z'
-
-/**
- * Bartolomeo's coat below the collar, turned so the near shoulder comes
- * forward: the near sleeve full width with its stripe, its plumed cuff seen
- * as an open ring; the far sleeve a narrow hatched strip behind the body;
- * the lining of the back seen through the open front, hatched; the hem
- * lower on the near side. Shared by both his drawings.
- */
-const BARTOLOMEO_COAT: Stroke[] = [
-  {
-    d: 'M77.2 184 Q64 190 49.9 182 L50.9 162 M30 159 C30 136 32.1 114 38.3 101 L60 97.7 M100.7 180 Q106.2 182 111.6 178 L111.2 156 L119.6 154 C119.6 134 118.8 112 116.3 101 L107.6 97.7',
-  },
-  { d: 'M83.5 134 L77.2 184 Q90 175 100.7 180 L98.2 134' },
-  { d: ellipse(40.5, 160, 10.5, 3.2) },
-  { d: 'M54.1 108 L51 157 M110 108 L111.2 156', role: 'soft' },
-  {
-    d: 'M41.5 104 C39.4 122 39.4 138 40 156 M40 100 Q46 106 54.1 108',
-    role: 'soft',
-  },
-  {
-    d: 'M30 160 l2 5 l2.5 -2 l2.5 5 l3 -3 l3 5 l3 -4 l2.5 4 l2.5 -3 l1.5 -7 M111.2 156 l1.1 4 l1.1 -3 l1.1 5 l1.1 -4 l1.1 5 l1.1 -4 l1.1 5 l1.1 -3',
-    role: 'soft',
-  },
-  {
-    d: 'M85.6 168 l8.4 -8 M83.5 180 l14.7 -14 M94.8 180 l4.6 -11',
-    role: 'ambient',
-  },
-  {
-    d: 'M112.1 110 l5 -8 M112.1 124 l6 -10 M112.1 138 l6.5 -11 M112.1 152 l6.5 -11',
-    role: 'ambient',
-  },
-  shadow(76, 192, 52),
-]
-
-/** The barrier: a thin flat pane in 3/4, its top and far edges, two shines. */
-const BARTOLOMEO_BARRIER: Stroke[] = [
-  {
-    d: 'M8 40 L132 58 L132 174 L8 190 Z M8 40 L13 37 L137 55 L132 58 M137 55 L137 171 L132 174',
-    role: 'accent',
-  },
-  { d: 'M18 72 l20 -16 M18 90 l34 -28 M112 160 l14 -11', role: 'soft' },
-]
-
 /**
  * Trebol's coat from the back of the neck over the hump and down the back
  * to the ragged hem. Shared by both his drawings; at 724 it slumps.
@@ -387,6 +328,148 @@ const KINEMON: Stroke[] = [
   },
   { d: 'M15 179L52 174L53 184L16 189ZM51 165L55 192' },
   { d: 'M24 178L30 186L36 177L42 184', role: 'soft' },
+]
+
+const CAESAR_CLOWN_HEAD: Stroke[] = [
+  {
+    d: 'M39 79L21 59L36 60L17 30L50 45L41 17L66 33L77 5L88 29L115 12L107 40L142 24L126 55L145 51L122 81',
+  },
+  {
+    d: 'M45 75C18 100 1 71 8 52Q10 76 28 68L36 62M114 72C138 102 161 66 150 45Q149 73 128 67L123 61',
+    role: 'accent',
+  },
+  { d: 'M39 74L48 52L57 73L65 50L86 70L84 47L111 74L111 60L123 90' },
+  { d: 'M43 72L54 112L76 146L91 137L113 106L119 83M76 84L70 106L85 103' },
+  {
+    d: 'M38 81L12 118L32 113L14 150L48 131L35 154L63 132M123 84L146 115L127 111L150 150L115 130L126 153L99 130',
+  },
+  {
+    d: 'M12 168C1 144 32 141 26 162C62 129 67 179 41 166M120 163C96 174 98 131 131 155C155 141 158 178 130 179Q91 171 78 145Q62 182 24 179',
+  },
+  {
+    d: 'M17 70L12 75M24 73L20 81M31 72L28 82M135 73L139 80M143 69L147 74M54 48L61 54M92 37L100 53M35 110L44 96M112 120L129 134',
+    role: 'soft',
+  },
+]
+
+const MOMONOSUKE_HEAD: Stroke[] = [
+  {
+    d: 'M36 84Q33 35 79 35Q128 35 124 85L115 67L109 82L104 58Q80 68 55 57L49 81L43 66Z',
+  },
+  {
+    d: 'M67 35L66 26L54 18L61 8L78 20L92 9L104 15L90 27L91 35ZM66 26H90',
+    role: 'accent',
+  },
+  {
+    d: 'M39 82Q15 66 27 100L41 108Q44 137 81 143Q119 138 121 108Q143 97 134 79L122 86',
+  },
+  {
+    d: 'M53 134L32 151L11 176L52 167L69 182L117 145L103 134L76 159ZM117 145L148 176L111 168L94 181L83 171',
+  },
+  {
+    d: 'M38 151L66 173M47 146L70 166M90 172L116 152M32 88L37 96M128 88L125 98M39 63L47 50M44 55L53 47',
+    role: 'soft',
+  },
+]
+
+const SHOGUN: Stroke[] = [
+  {
+    d: 'M42 117L9 146L23 104L7 115L19 64L12 73Q25 9 77 19Q136 1 148 80L134 65L154 127L135 113L149 152L112 125',
+    role: 'accent',
+  },
+  {
+    d: 'M28 86Q49 60 58 38L52 76L81 42L74 64L97 41L126 85M38 78L48 114L72 137H90L115 110L120 77M78 77L71 98L84 101',
+  },
+  {
+    d: 'M55 121L19 155L53 150L79 176L125 144L107 121L77 154ZM106 163L137 178L128 153',
+  },
+  {
+    d: 'M28 68L46 36M39 62L59 29M106 33L125 63M116 33L139 77M28 105L37 92M122 95L131 115M51 137L73 159M90 159L111 139',
+    role: 'soft',
+  },
+]
+
+const REBECCA_HEAD: Stroke[] = [
+  {
+    d: 'M60 42Q37 34 21 54Q19 27 41 16Q81 1 101 36L87 41Q67 17 45 32L67 37Z',
+    role: 'accent',
+  },
+  { d: 'M27 89Q26 39 77 36Q130 32 133 89L109 82L78 91L49 81Z' },
+  {
+    d: 'M28 89L24 126L48 109L49 81M133 89L137 125L111 108L109 82M71 39L72 86L85 89L87 38',
+  },
+  {
+    d: 'M43 115Q77 161 115 111M58 130L53 148L9 170L56 165L80 182L106 160L99 128',
+  },
+  {
+    d: 'M123 119Q108 130 124 143Q111 158 130 166L140 182L143 163Q154 146 139 138Q148 121 130 121M124 143L139 138M130 166L143 163',
+  },
+  {
+    d: 'M34 78L44 62M43 73L58 51M55 74L65 57M93 50L107 69M98 49L110 61M38 92L32 110M118 92L128 111M126 124L137 137M127 148L140 157',
+    role: 'soft',
+  },
+]
+
+const ISSHO_HEAD: Stroke[] = [
+  {
+    d: 'M27 81L21 50L29 54L26 32L38 35L41 20L52 24L61 13L72 18L87 10L95 20L116 18L116 30L132 34L129 48L140 54L131 85',
+  },
+  {
+    d: 'M29 79Q10 64 18 95L32 108L43 137L68 149H95L119 135L130 105Q151 84 139 76L131 85',
+  },
+  {
+    d: 'M40 77L95 56L119 25L103 58L127 87L98 65L62 116L86 67Z',
+    role: 'accent',
+  },
+  { d: 'M75 85L67 105L85 108M113 88L122 97M40 91L52 100' },
+  {
+    d: 'M35 42L44 33M43 48L60 27M55 45L68 30M112 42L118 36M43 115L49 124M50 119L55 129M60 126L65 137M74 131L77 142M87 131L89 142M101 127L102 137M110 121L113 131',
+    role: 'soft',
+  },
+  { d: 'M35 122L8 138L50 181L97 149M122 130L148 146L116 181L85 157' },
+  { d: 'M12 164L134 117L140 128L18 176ZM39 154L45 165' },
+  { d: 'M19 164L26 170M26 161L33 167M33 158L40 164', role: 'soft' },
+]
+
+const BARTOLOMEO_HEAD: Stroke[] = [
+  {
+    d: 'M39 85L13 66L32 62L8 33L44 46L31 16L61 32L66 5L84 26L107 6L105 33L145 15L126 47L155 43L127 76L109 60L98 74L79 53L65 72L51 61Z',
+    role: 'accent',
+  },
+  {
+    d: 'M37 78L23 80L39 105L50 107L61 133L84 147L109 124L119 98L136 73L118 79L112 65',
+  },
+  {
+    d: 'M74 88L70 103L85 101M72 104A9 9 0 1 0 86 103M99 90L109 87M100 97L109 93',
+  },
+  {
+    d: 'M43 109L6 122L31 134L14 148L48 151L33 175L78 155L123 178L114 154L149 151L133 135L156 121L116 110',
+  },
+  {
+    d: 'M31 49L47 58M48 36L59 53M70 25L75 42M99 25L91 49M123 39L105 54M134 53L118 62M33 124L53 137M50 145L61 148M114 134L129 123',
+    role: 'soft',
+  },
+]
+
+const DONQUIXOTE_ROSINANTE_HEAD: Stroke[] = [
+  {
+    d: 'M27 74Q23 21 55 18L65 21C52 0 76 2 80 11C93 0 107 7 95 21Q137 16 132 75Q78 48 27 74Z',
+    role: 'accent',
+  },
+  {
+    d: 'M28 70L14 119L35 108L30 136L52 115M132 72L145 120L126 109L131 133L112 116',
+  },
+  { d: 'M40 70L35 98L55 76L51 92L76 65L82 83L94 68L115 91L112 76L126 97' },
+  { d: 'M44 91L54 124L78 143L91 139L114 117L120 91' },
+  { d: 'M62 88L55 104L64 99L69 110L71 89M95 117L103 109L101 121L110 113' },
+  { d: 'M87 129L138 146L140 140L92 123ZM129 137L127 142' },
+  {
+    d: 'M12 125L6 155L22 148L17 171L38 158L45 181L71 144M148 150L142 171L121 160L115 182L94 143',
+  },
+  {
+    d: 'M35 56L42 38M42 54L51 32M52 50L59 36M63 47L67 40M24 145L34 130M34 153L49 132M47 163L55 145M122 151L116 145',
+    role: 'soft',
+  },
 ]
 
 /** The drawings of the records filed in the dressrosa stretch of the route. */
@@ -679,81 +762,18 @@ export const dressrosaArt = {
     ...DRESSROSA_SHORE,
   ],
 
-  // Her ridge helmet in 3/4, the ridge running front to back, the brow band
-  // and a cheek guard, its far side hatched; her long braid falling from
-  // under the back of it to the ground, and her round shield standing
-  // behind. She wears them in the colosseum at 634.
   'rebecca': [
+    ...moved(REBECCA_HEAD, 'translate(0 7) scale(0.79)'),
     {
-      d: 'M152.0 96.0 L151.8 101.1 L151.3 106.1 L150.5 111.0 L149.3 115.8 L147.9 120.5 L146.1 125.0 L144.0 129.3 L141.7 133.3 L139.1 137.0 L136.3 140.4 L133.2 143.5 L130.0 146.2 L126.6 148.6 L123.0 150.5 M66.7 76.2 L68.1 71.5 L69.9 67.0 L72.0 62.7 L74.3 58.7 L76.9 55.0 L79.7 51.6 L82.8 48.5 L86.0 45.8 L89.4 43.4 L93.0 41.5 L96.6 40.0 L100.4 38.9 L104.2 38.2 L108.0 38.0 L111.8 38.2 L115.6 38.9 L119.4 40.0 L123.0 41.5 L126.6 43.4 L130.0 45.8 L133.2 48.5 L136.3 51.6 L139.1 55.0 L141.7 58.7 L144.0 62.7 L146.1 67.0 L147.9 71.5 L149.3 76.2 L150.5 81.0 L151.3 85.9 L151.8 90.9 L152.0 96.0',
+      d: 'M113 144A21 29 0 1 0 155 144A21 29 0 1 0 113 144M119 144A15 22 0 1 0 149 144A15 22 0 1 0 119 144',
     },
-    {
-      d: 'M144.0 96.0 L143.9 100.3 L143.5 104.5 L142.8 108.7 L141.8 112.8 L140.6 116.7 L139.2 120.5 L137.5 124.1 L135.6 127.5 L133.5 130.6 L131.1 133.5 L128.6 136.1 L126.0 138.4 L123.2 140.4 L120.3 142.0 M75.4 75.3 L76.8 71.5 L78.5 67.9 L80.4 64.5 L82.5 61.4 L84.9 58.5 L87.4 55.9 L90.0 53.6 L92.8 51.6 L95.7 50.0 L98.7 48.7 L101.7 47.7 L104.9 47.2 L108.0 47.0 L111.1 47.2 L114.3 47.7 L117.3 48.7 L120.3 50.0 L123.2 51.6 L126.0 53.6 L128.6 55.9 L131.1 58.5 L133.5 61.4 L135.6 64.5 L137.5 67.9 L139.2 71.5 L140.6 75.3 L141.8 79.2 L142.8 83.3 L143.5 87.5 L143.9 91.7 L144.0 96.0',
-      role: 'soft',
-    },
-    {
-      d: 'M144 70 l6 -2 M147 86 l6 -1 M147 102 l6 0 M146 118 l6 1 M142 134 l6 2',
-      role: 'ambient',
-    },
-    { d: 'M24 140 C22 104 42 80 66 80 C90 80 106 100 104 138' },
-    { d: 'M60 78 C52 96 50 118 52 142 M68 78 C60 96 58 118 60 142' },
-    { d: 'M20 140 C40 148 82 150 108 138 L108 148 C82 160 40 158 20 150 Z' },
-    { d: 'M26 154 C28 166 32 172 40 176 C44 168 44 160 42 156', role: 'soft' },
-    { d: 'M90 100 l7 -3 M94 112 l7 -3 M96 124 l7 -3', role: 'ambient' },
-    {
-      d: 'M97.0 121.5 Q98.8 131.1 108.0 134.5 Q106.2 124.9 97.0 121.5 M100.0 135.5 Q101.8 145.1 111.0 148.5 Q109.2 138.9 100.0 135.5 M103.0 149.5 Q104.8 159.1 114.0 162.5 Q112.2 152.9 103.0 149.5 M106.0 163.5 Q107.8 173.1 117.0 176.5 Q115.2 166.9 106.0 163.5',
-      role: 'accent',
-    },
-    {
-      d: 'M116.5 128.5 Q107.3 131.9 105.5 141.5 Q114.7 138.1 116.5 128.5 M119.5 142.5 Q110.3 145.9 108.5 155.5 Q117.7 152.1 119.5 142.5 M122.5 156.5 Q113.3 159.9 111.5 169.5 Q120.7 166.1 122.5 156.5 M125.5 170.5 Q116.3 173.9 114.5 183.5 Q123.7 180.1 125.5 170.5 M118.5 184 l-3 7 M118.5 184 l1 8 M118.5 184 l5 6',
-      role: 'accent',
-    },
-    shadow(66, 188, 50),
+    { d: 'M128 144A6 8 0 1 0 140 144A6 8 0 1 0 128 144' },
+    shadow(80, 188, 47),
   ],
 
-  // His shikomizue, the plain straight cane he walks with, leaning on its
-  // foot with the grip drawn a hand's width out of the shaft so the blade
-  // shows; beside it a meteorite sunk in its crater, the far side hatched.
-  // He taps his way to the roulette table with the cane at 630 and pulls a
-  // meteor down on Law and Doflamingo at 643 (ch. 713).
-  'issho': [
-    {
-      d: `${ellipse(50, 30, 4.5, 1.8)} M45.5 30 V62 M54.5 30 V62 M45.5 62 Q50 64.4 54.5 62`,
-      transform: ISSHO_LEAN,
-    },
-    { d: 'M47.5 63 V84 M52.5 63 V84', role: 'accent', transform: ISSHO_LEAN },
-    {
-      d: `${ellipse(50, 84, 4.5, 1.8)} M45.5 84 V174 M54.5 84 V174 M45.5 174 Q50 177.6 54.5 174`,
-      transform: ISSHO_LEAN,
-    },
-    { d: `${dot(50, 42)} M48 94 V164`, role: 'soft', transform: ISSHO_LEAN },
-    {
-      d: 'M74 152 L68 136 L74 120 L72 106 L84 96 L94 98 L106 84 L122 86 L136 96 L142 110 L150 122 L148 140 L142 152',
-    },
-    {
-      d: 'M94 98 L104 112 L136 96 M104 112 L98 136 M104 112 L142 122',
-      role: 'soft',
-    },
-    { d: 'M136 128 l8 -6 M132 140 l12 -10 M130 152 l14 -12', role: 'ambient' },
-    {
-      d: 'M64 150 L74 160 L90 164 L106 162 L122 166 L138 162 L152 158 L158 150 M64 150 L74 152 M142 152 L158 150',
-    },
-    {
-      d: `M64 150 l-6 -2 M84 164 l-6 10 M128 165 l4 11 ${dots([
-        [66, 178],
-        [146, 178],
-        [106, 174],
-      ])}`,
-      role: 'soft',
-    },
-    shadow(52, 180, 14),
-  ],
+  'issho': [...ISSHO_HEAD, shadow(80, 188, 47)],
 
-  // His long coat standing on its hem, turned a little so the near shoulder
-  // comes forward: the plumed collar, the striped sleeves with their plumed
-  // cuffs, the far sleeve and the lining hatched. He walks into the ring for
-  // Block B in it at the end of 635 (ch. 706). No barrier: that is 637.
-  'bartolomeo': [{ d: BARTOLOMEO_COLLAR, role: 'accent' }, ...BARTOLOMEO_COAT],
+  'bartolomeo': [...BARTOLOMEO_HEAD, shadow(80, 188, 47)],
 
   // Ricky's masked helmet seen from behind and to one side, its face turned
   // away: the bowl, the mask's edge coming down on the far side, the neck
@@ -1682,28 +1702,7 @@ export const dressrosaArt = {
     shadow(58, 138, 22),
   ],
 
-  // His dark feather mantle, open, its far half hatched, over the white
-  // shirt printed with hearts, and the cigarette he keeps setting the
-  // feathers alight with, dropped on the floor. Both are in the flashback
-  // of episode 700.
-  'donquixote-rosinante': [
-    { d: CORAZON_MANTLE },
-    { d: CORAZON_MANTLE, transform: 'matrix(-1 0 0 1 160 0)' },
-    {
-      d: 'M108 112 l14 -12 M108 128 l18 -16 M110 144 l20 -18 M118 154 l16 -14',
-      role: 'ambient',
-    },
-    { d: 'M66 46 L74 60 L80 52 L86 60 L94 46', role: 'soft' },
-    { d: 'M80 52 V156 M36 80 q4 6 2 12 M40 120 q4 6 2 12', role: 'soft' },
-    {
-      d: 'M68 83 C60 79 62 73 68 76.5 C74 73 76 79 68 83 Z M92 103 C84 99 86 93 92 96.5 C98 93 100 99 92 103 Z M70 129 C62 125 64 119 70 122.5 C76 119 78 125 70 129 Z M90 147 C82 143 84 137 90 140.5 C96 137 98 143 90 147 Z',
-      role: 'accent',
-    },
-    { d: 'M22 186 L44 180 L45.5 184 L23.5 190 Z' },
-    { d: 'M27 184.5 l1.2 4', role: 'soft' },
-    { d: 'M20 185 C14 178 24 174 18 166', role: 'soft' },
-    shadow(84, 174, 66),
-  ],
+  'donquixote-rosinante': [...DONQUIXOTE_ROSINANTE_HEAD, shadow(80, 188, 47)],
 
   // The horns and long moustache on the spread in chapter 795 (episode 739).
   'kaido': [
@@ -2709,6 +2708,27 @@ const DRESSROSA_ACACIA_DICED: Stroke[] = [
 
 /** The records of this stretch drawn again, from the episode the story changes them. */
 export const dressrosaRedrawn: Redrawings = {
+  'caesar-clown': [
+    {
+      episode: 589,
+      chapter: 664,
+      value: [...CAESAR_CLOWN_HEAD, shadow(80, 188, 47)],
+    },
+  ],
+  'issho': [
+    {
+      episode: 643,
+      chapter: 713,
+      value: [
+        ...moved(ISSHO_HEAD, 'translate(0 29) scale(0.84)'),
+        {
+          d: 'M114 42L121 27L149 7L139 29L155 21L137 53L123 57ZM115 41L128 36L138 44L137 53M128 36L138 24',
+        },
+        shadow(80, 188, 47),
+      ],
+    },
+  ],
+
   // Her flying goggles, a one-piece frame like a domino mask with rivets
   // round its rim and the strap's two ends, lying beside the headband, which
   // is set back and made smaller; the cannon stays in front. She flies in
@@ -2763,18 +2783,17 @@ export const dressrosaRedrawn: Redrawings = {
     },
     { episode: 622, chapter: 696, value: dressrosaArt['baby-5'] },
   ],
-  // The same coat behind his barrier, a flat wall he raises in front of
-  // himself, drawn as a thin pane with two shines. He first puts one up
-  // against Hack's punch at 637 (ch. 708). The accent leaves the collar for
-  // the barrier.
+
   'bartolomeo': [
     {
       episode: 637,
       chapter: 708,
       value: [
-        { d: BARTOLOMEO_COLLAR },
-        ...BARTOLOMEO_COAT,
-        ...BARTOLOMEO_BARRIER,
+        ...moved(BARTOLOMEO_HEAD, 'translate(15 14) scale(0.81)'),
+        {
+          d: 'M5 18L154 5L150 171L9 182ZM11 23L148 11L144 166L15 175ZM16 64L46 24M17 81L32 62M124 159L140 137',
+        },
+        shadow(80, 188, 47),
       ],
     },
   ],
@@ -3145,37 +3164,38 @@ export const dressrosaRedrawn: Redrawings = {
       ],
     },
   ],
-  // The same dragon, a little smaller and moved right, and the Kozuki crest
-  // standing beside it as a medallion, in plain ink so the horns keep the
-  // accent: Kin'emon tells the crew that Momonosuke is Kozuki Oden's son and
-  // heir at 768 (ch. 817). Then the whole dragon, grown, wound twice round his
-  // father's sword, which he carries from 1023 on, the crest smaller at its
-  // right. Its head is hidden behind the hilt, as the small dragon's is in its
-  // coils, so only the swept-back horns and the long whiskers show past it;
-  // the body crosses in front of the hilt and the blade and behind them, with
-  // its belly plates hatched, and the tail curls past the point. Shinobu's
-  // fruit ages him in ch. 1023, and the anime shows the dragon from 1047.
+
   'momonosuke': [
+    {
+      episode: 622,
+      chapter: 696,
+      value: [...MOMONOSUKE_HEAD, shadow(80, 188, 47)],
+    },
     {
       episode: 768,
       chapter: 817,
       value: [
-        ...moved(
-          MOMONOSUKE_DRAGON,
-          'translate(104 172) scale(0.72) translate(-86 -172)',
-        ),
-        ...KOZUKI_CREST,
+        ...moved(MOMONOSUKE_HEAD, 'translate(0 10) scale(0.78)'),
+        ...moved(softened(KOZUKI_CREST), 'translate(100 35) scale(0.8)'),
+        shadow(80, 188, 47),
       ],
     },
     {
       episode: 1047,
       chapter: 1023,
       value: [
-        ...MOMONOSUKE_GROWN,
-        ...moved(
-          KOZUKI_CREST,
-          'translate(134 168.4) scale(0.8) translate(-31 -156)',
-        ),
+        ...moved(MOMONOSUKE_GROWN, 'translate(0 10) scale(0.78)'),
+        ...moved(softened(KOZUKI_CREST), 'translate(100 35) scale(0.8)'),
+        shadow(80, 188, 47),
+      ],
+    },
+    {
+      episode: 1078,
+      chapter: 1051,
+      value: [
+        ...moved(SHOGUN, 'translate(0 10) scale(0.78)'),
+        ...moved(softened(KOZUKI_CREST), 'translate(100 35) scale(0.8)'),
+        shadow(80, 188, 47),
       ],
     },
   ],
@@ -3274,17 +3294,12 @@ export const dressrosaRedrawn: Redrawings = {
       ],
     },
   ],
-  // The helmet and the braid without the shield, moved over to the middle.
-  // She throws the shield down on her way into the D Block and fights with
-  // the sword alone (651, ch. 721).
+
   'rebecca': [
     {
       episode: 651,
       chapter: 721,
-      value: [
-        ...moved(dressrosaArt.rebecca.slice(3, 10), 'translate(16 0)'),
-        shadow(86, 188, 56),
-      ],
+      value: [...REBECCA_HEAD, shadow(80, 188, 47)],
     },
   ],
   // The same pacifier, sunk to its guard in the ground, which ripples round

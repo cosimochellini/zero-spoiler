@@ -90,36 +90,6 @@ const PEKOMS_BOOT: Stroke[] = [
   { d: 'M42 156 H52', role: 'soft' },
 ]
 
-/**
- * Hody's pink newsboy cap in 3/4: the soft crown puffed out over the band,
- * its panels meeting at the button, the far side of the crown and of the band
- * hatched, the short visor out front with its underside hatched, and the
- * small trident on its left side, the one mark in his colour.
- */
-const HODY_CAP: Stroke[] = [
-  {
-    d: 'M44 126 C26 124 10 112 12 98 C16 72 54 52 94 54 C134 56 160 74 156 98 C154 112 140 120 124 122',
-  },
-  { d: 'M44 126 C68 134 102 132 124 122' },
-  { d: 'M46 136 C70 144 104 142 126 132 V122 M46 136 V126' },
-  { d: 'M46 134 C26 138 14 150 22 160 C32 170 70 166 90 146' },
-  { d: 'M26 154 C40 156 60 152 76 146', role: 'soft' },
-  { d: 'M32 162 l8 -6 M44 164 l9 -7 M58 162 l9 -7', role: 'ambient' },
-  {
-    d: 'M90 54 C76 72 68 98 70 132 M90 54 C110 70 120 94 120 126 M90 54 C58 64 34 84 30 112 M86 53 h8',
-    role: 'soft',
-  },
-  {
-    d: 'M134 70 l8 -5 M142 84 l9 -5 M142 100 l9 -5 M132 112 l9 -5',
-    role: 'ambient',
-  },
-  { d: 'M110 136 l6 -4 M117 133 l6 -4', role: 'ambient' },
-  {
-    d: 'M54 118 V90 M46 100 C46 108 62 108 62 100 M46 100 V93 L48 89 M62 100 V93 L60 89 M54 90 l-2 -4 M54 90 l2 -4',
-    role: 'accent',
-  },
-]
-
 /** Pekoms's two boots, one standing behind the other. */
 const PEKOMS_BOOTS: Stroke[] = [
   ...PEKOMS_BOOT.map((stroke) => ({
@@ -314,6 +284,34 @@ const SHIRAHOSHI_LOCKS: Stroke[] = [
   },
 ]
 
+const HODY_MANE: Stroke[] = [
+  {
+    d: 'M30 66L15 91L30 86L10 125L34 117L20 158L57 138M128 67L151 92L133 88L153 125L130 117L145 157L109 142',
+  },
+  { d: 'M37 68L46 113L64 145L84 153L112 127L126 71M72 79L62 99L87 97' },
+  {
+    d: 'M50 112L39 130L58 124M109 124L125 131L116 107M56 133L54 155L65 145M100 141L110 150L108 132',
+  },
+  { d: 'M44 143L12 174L48 165L77 181L115 164L148 176L125 145' },
+  {
+    d: 'M38 85L26 104M39 98L29 112M45 124L34 142M125 95L136 111M123 121L133 138M61 157L69 169M99 156L91 169',
+    role: 'soft',
+  },
+]
+
+const HODY_JONES_HEAD: Stroke[] = [
+  { d: 'M31 70Q22 10 78 12Q134 11 128 70L110 51L52 55Z', role: 'accent' },
+  ...HODY_MANE,
+]
+
+const HODY_UNCAPPED: Stroke[] = [
+  {
+    d: 'M31 70L15 46L38 53L29 19L57 38L72 7L89 30L123 12L115 41L145 29L128 70',
+    role: 'accent',
+  },
+  ...HODY_MANE,
+]
+
 /** The drawings of the records filed in the fish man island stretch of the route. */
 export const fishManIslandArt = {
   // The crew meets again among the mangrove stilt roots and resin bubbles (517).
@@ -466,12 +464,7 @@ export const fishManIslandArt = {
     ...SEA,
   ],
 
-  // His pink newsboy cap in 3/4 with the small trident on its left side,
-  // which the cap wears from his first scene at 530 (ch. 611). The stages
-  // are in `fishManIslandRedrawn`: the real trident beside the cap at 535
-  // (ch. 616), the trident alone once the cap is gone at 551 (ch. 631), and
-  // the rifle he shot Otohime with at 552 (ch. 632).
-  'hody-jones': [...HODY_CAP, shadow(84, 178, 62)],
+  'hody-jones': [...HODY_JONES_HEAD, shadow(80, 188, 47)],
 
   // Noah looming over the district, the enormous ark in the district's
   // colour with its round curled figurehead, the dip in its rail, the bridge
@@ -1128,48 +1121,6 @@ export const fishManIslandArt = {
   ],
 } satisfies Drawings
 
-/**
- * The head of Hody's trident upright on x 80: the outer prongs, each a thin
- * pole with a plain point, and the one curved base they rise out of. No
- * crossbar and no collar.
- */
-const HODY_PRONGS: Stroke = {
-  d: 'M66 46 V26 L68 18 L70 26 V46 M90 46 V26 L92 18 L94 26 V46',
-}
-const HODY_PRONG_BASE: Stroke = {
-  d: 'M66 46 C66 56 72 62 78 62 M70 46 C70 52 74 57 78 57 M94 46 C94 56 88 62 82 62 M90 46 C90 52 86 57 82 57',
-}
-
-/** The long thin pole of Hody's trident, its middle prong and its capped butt. */
-const HODY_TRIDENT_POLE: Stroke[] = [
-  { d: 'M78 186 V24 L80 14 L82 24 V186' },
-  { d: 'M77 186 h6 v4 h-6 Z' },
-  { d: 'M78 68 h4 M78 72 h4', role: 'soft' },
-]
-
-/** How Hody's trident leans on its butt once the cap is gone. */
-const HODY_LEANING = 'rotate(8 80 188)'
-/** The floor his trident leans on. */
-const HODY_FLOOR: Stroke = { d: 'M30 190 H130', role: 'ambient', dashed: true }
-
-/**
- * The rifle Hody shot Otohime with, lying on the floor at the trident's
- * butt: the stock to the left, the lock and trigger guard, the long barrel,
- * and the smoke still curling off the muzzle in his colour.
- */
-const HODY_RIFLE: Stroke[] = [
-  {
-    d: 'M12 186 C8 178 14 168 26 170 L54 175 L62 168 H128 V176 H66 L58 182 H48 C34 184 22 190 12 186 Z',
-  },
-  { d: 'M52 182 C52 189 60 191 65 187 V182 M62 168 l-3 -7 h7', role: 'soft' },
-  { d: 'M88 168 v8 M110 168 v8', role: 'soft' },
-  { d: 'M20 180 l7 -5 M30 181 l7 -5', role: 'ambient' },
-  {
-    d: 'M134 168 C144 160 132 150 142 140 C152 130 138 122 148 108 M140 172 C148 168 152 160 150 152',
-    role: 'accent',
-  },
-]
-
 /** Shyarly's shark tail behind, drawn a little smaller to make room. */
 const SHYARLY_TAIL = moved(
   fishManIslandArt.shyarly.slice(4, 8),
@@ -1204,54 +1155,41 @@ const BOBBIN_HAT = fishManIslandArt.bobbin.slice(7, 11)
 
 /** The records of this stretch drawn again, from the episode the story changes them. */
 export const fishManIslandRedrawn: Redrawings = {
-  // His cap smaller, and his trident standing beside it: a long thin red
-  // pole taller than he is, three plain prongs. He holds it when he raids
-  // the palace at 535 (ch. 616).
   'hody-jones': [
     {
       episode: 535,
       chapter: 616,
       value: [
-        ...moved(HODY_CAP, 'translate(-6 36) scale(0.8)'),
-        ...moved(
-          [HODY_PRONGS, HODY_PRONG_BASE, ...HODY_TRIDENT_POLE],
-          'translate(56 -2)',
-        ),
-        shadow(84, 190, 70),
+        ...moved(HODY_JONES_HEAD, 'translate(0 7) scale(0.79)'),
+        {
+          d: 'M134 179L139 52M125 27L124 53L153 54L154 27M139 55L140 12M134 24L140 10L145 24',
+        },
+        shadow(80, 188, 47),
       ],
     },
-    // The cap is gone by the time he reaches Gyoncorde Plaza, before his
-    // overdose, and he does not wear it again, so the trident is all he has
-    // left, leaning on its butt, the prongs in his colour. He is bareheaded
-    // from 551 (ch. 631).
     {
       episode: 551,
       chapter: 631,
       value: [
-        ...moved(
-          [
-            { ...HODY_PRONGS, role: 'accent' },
-            { ...HODY_PRONG_BASE, role: 'accent' },
-            ...HODY_TRIDENT_POLE,
-          ],
-          HODY_LEANING,
-        ),
-        HODY_FLOOR,
+        ...moved(HODY_UNCAPPED, 'translate(0 7) scale(0.79)'),
+        {
+          d: 'M134 179L139 52M125 27L124 53L153 54L154 27M139 55L140 12M134 24L140 10L145 24',
+        },
+        shadow(80, 188, 47),
       ],
     },
-    // The same trident with its prongs plain, and lying at its butt the
-    // rifle he shot Otohime with, smoke curling off the muzzle. He tells the
-    // whole plaza that he was the one who killed her at 552 (ch. 632).
     {
       episode: 552,
       chapter: 632,
       value: [
-        ...moved(
-          [HODY_PRONGS, HODY_PRONG_BASE, ...HODY_TRIDENT_POLE],
-          HODY_LEANING,
-        ),
-        HODY_FLOOR,
-        ...HODY_RIFLE,
+        ...moved(HODY_UNCAPPED, 'translate(0 7) scale(0.79)'),
+        {
+          d: 'M134 179L139 52M125 27L124 53L153 54L154 27M139 55L140 12M134 24L140 10L145 24',
+        },
+        {
+          d: 'M10 166L41 165L54 157L114 151L115 158L56 166L49 174L39 172L12 181ZM64 158L109 154',
+        },
+        shadow(80, 188, 47),
       ],
     },
   ],
