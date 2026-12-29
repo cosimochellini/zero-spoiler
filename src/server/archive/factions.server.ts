@@ -1,6 +1,7 @@
 import { byNumber, byValue } from 'sort-es'
 
 import type { Entity } from '~/data/types'
+import { hasPage } from '~/lib/progress/series'
 import { type Gated, type Source, thresholdIn } from '~/lib/progress/spoiler'
 import type {
   FactionBands,
@@ -107,7 +108,8 @@ export function factionRecord(
  *
  * Only bands that stand where a list does (`drawnAsList`) leave drawings
  * behind, and link the ranks page when it lists the faction (`powerPage`):
- * from a faction past the demo, its section would not be there.
+ * from a faction past the demo, its section would not be there. A series with
+ * no ranks page (Game of Thrones', #2032) links none.
  */
 export function factionBands(id: string, r: Reader): FactionBands | undefined {
   const faction = factionOf(id, r)
@@ -117,7 +119,10 @@ export function factionBands(id: string, r: Reader): FactionBands | undefined {
   const { covered, current, former } = factionMembers(faction, r)
   const demo = atDemoEnd(faction, r)
   const asList = drawnAsList(faction, r)
-  const ranks = asList && powerPage(r).bodies.some((body) => body.id === id)
+  const ranks =
+    asList
+    && hasPage(r.archive.series, 'ranks')
+    && powerPage(r).bodies.some((body) => body.id === id)
 
   const drawn = (list: CharacterView[], first: number): CharacterView[] =>
     asList ? inlineFirst(list, first) : list

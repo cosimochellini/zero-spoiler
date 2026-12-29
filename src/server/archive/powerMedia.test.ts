@@ -10,6 +10,7 @@ import { leaksOf } from '~/test/fog'
 import { bodyFaults } from '~/test/power'
 import { LOADED_SERIES, loadedSeries } from '~/test/series'
 
+import { factionBands } from './factions.server'
 import { powerPage, seatsHeldBy } from './power.server'
 import { readerFor } from './reader.server'
 
@@ -117,6 +118,14 @@ function heldAt(id: string, bookmark: Bookmark): string[] {
   return character === undefined ?
       []
     : seatsHeldBy(character, r).map(({ title }) => title)
+}
+
+/** Whether the Kingsguard's faction page links the ranks page (#2032). */
+function ranksAt(
+  bookmark: Bookmark,
+  archive: SeriesArchive,
+): boolean | undefined {
+  return factionBands('kingsguard', readerFor(archive, bookmark, 'en'))?.ranks
 }
 
 describe('a seat the show and the books change apart', () => {
@@ -264,6 +273,15 @@ describe('a body one medium alone tells', () => {
     for (const at of [1, BOOKS_ONLY.chapter, 344]) {
       expect(pageOf(chapter(at), { archive })).toStrictEqual({ bodies: [] })
     }
+  })
+
+  // The faction page links the body's section only where the ranks page
+  // lists it (#2032): for the show's reader, never the books'.
+  it('links the faction page to the ranks for its own medium’s reader alone', () => {
+    expect(ranksAt(episode(SHOW_ONLY.episode), archive)).toBe(true)
+    expect(ranksAt(chapter(BOOKS_ONLY.chapter), archive)).toBeUndefined()
+    // A body both media tell: linked for the books' reader too.
+    expect(ranksAt(chapter(100), ARCHIVE)).toBe(true)
   })
 
   it('may not seat a holding only the other medium tells', () => {

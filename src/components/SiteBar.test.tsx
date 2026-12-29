@@ -388,6 +388,8 @@ describe('SiteBar', () => {
         ['Personaggi', '/game-of-thrones/it/characters'],
         ['Luoghi', '/game-of-thrones/it/places'],
         ...(seasons ? [['Stagioni', '/game-of-thrones/it/arcs']] : []),
+        // Both media read the factions (#2032).
+        ['Fazioni', '/game-of-thrones/it/factions'],
         // The ranks page, in both media (#2505).
         ['Cariche', '/game-of-thrones/it/ranks'],
       ])

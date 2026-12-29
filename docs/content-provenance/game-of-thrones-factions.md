@@ -11,7 +11,8 @@ Italian Wikipedia for the Italian names. No book page and no frame of the show
 was viewed, so every gate rests on a synopsis that reports the line.
 
 Each stage tags its own members (#2026 to #2031), under its own section below,
-from [Stage 1 tags](#stage-1-tags-2026) on; the faction pages open with #2032.
+from [Stage 1 tags](#stage-1-tags-2026) on. The faction pages open with #2032
+([Opening](#opening-2032)).
 
 ## Owner rulings (2026-12-28, on #2494)
 
@@ -1173,3 +1174,19 @@ whole (ruling 8). Stage 5's row (Obara, 53 / 344) is done here.
 - **Young Griff's "House Targaryen, by his own account"** names the house as his
   claim, not as a fact. It is not tagged, so the house's page does not list him
   as a member; the owner may rule otherwise.
+
+## Opening (#2032)
+
+The pages open to readers of both media: `features.factionPages` in
+`src/lib/progress/series.ts`. The copy calls them "Factions" / "Fazioni", not
+"Houses", in the bar, the index and on each page (owner, 2026-12-29, on #2510):
+seven of the eighteen are bodies, and a member's row, a page's kind and a social
+card would otherwise call the Iron Bank a house. The index's meta description
+names the Night's Watch alone, the one faction open at episode 1 and chapter 1,
+since a series' copy reaches every page at every bookmark. Each page has its
+social card (`npm run og:images`), the line under the name being the kind. A
+page links no ranks page, since the series has none (#2072). A page with nobody
+to list says so to a reader with a bookmark (`faction.nobody`): the Iron Bank at
+every point, the Golden Company in the show and up to chapter 332 in the books,
+and for a few counts after their gates the City Watch (episode 3), the Sand
+Snakes (episodes 42 and 43) and the Faith Militant (chapters 254 to 261).

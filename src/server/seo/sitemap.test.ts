@@ -1,3 +1,4 @@
+import { byString } from 'sort-es'
 import { describe, expect, it } from 'vitest'
 
 import { loadMapWorld } from '~/components/maps'
@@ -385,6 +386,47 @@ describe('the sitemap', () => {
         expect(entry, page).toContain('hreflang="x-default"')
         expect(entry, page).toContain(
           `<image:loc>${SITE_ORIGIN}/og/hunter-x-hunter/${page.split('/').at(-1) ?? ''}.png</image:loc>`,
+        )
+      }
+    }
+  })
+
+  it('lists Game of Thrones’ eighteen factions with their pictures (#2032)', () => {
+    const entries = document.split('<url>')
+    const ids = [
+      'city-watch',
+      'faith-militant',
+      'golden-company',
+      'house-arryn',
+      'house-baratheon',
+      'house-bolton',
+      'house-frey',
+      'house-greyjoy',
+      'house-lannister',
+      'house-martell',
+      'house-stark',
+      'house-targaryen',
+      'house-tully',
+      'house-tyrell',
+      'iron-bank',
+      'kingsguard',
+      'nights-watch',
+      'sand-snakes',
+    ]
+    for (const locale of ['en', 'it']) {
+      const root = `${SITE_ORIGIN}/game-of-thrones/${locale}/factions`
+      const pages = locations().filter((url) => url.startsWith(`${root}/`))
+
+      expect(locations()).toContain(root)
+      expect(pages.toSorted(byString())).toStrictEqual(
+        ids.map((id) => `${root}/${id}`),
+      )
+      for (const page of pages) {
+        const entry = entries.find((at) => at.includes(`<loc>${page}</loc>`))
+
+        expect(entry, page).toContain('hreflang="x-default"')
+        expect(entry, page).toContain(
+          `<image:loc>${SITE_ORIGIN}/og/game-of-thrones/${page.split('/').at(-1) ?? ''}.png</image:loc>`,
         )
       }
     }

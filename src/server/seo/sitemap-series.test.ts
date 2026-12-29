@@ -155,9 +155,9 @@ describe('a sitemap with more than one series', () => {
     expect(
       xml.match(/<loc>[^<]*\/test-series\/en\/factions\/[^<]*<\/loc>/gu),
     ).toHaveLength(1)
-    // One Piece opens its own (#2008); Game of Thrones has none yet.
+    // One Piece and Game of Thrones open their own (#2008, #2032).
     expect(xml).toContain(`${SITE_ORIGIN}/one-piece/en/factions</loc>`)
-    expect(xml).not.toContain(`${SITE_ORIGIN}/game-of-thrones/en/factions`)
+    expect(xml).toContain(`${SITE_ORIGIN}/game-of-thrones/en/factions</loc>`)
   })
 
   it('lists the abilities of a series that files the kind', async () => {

@@ -175,7 +175,10 @@ describe('useSeriesT', () => {
     >
 
     expectTypeOf<Shared<'hunter-x-hunter', 'one-piece'>>().toBeNever()
-    expectTypeOf<Shared<'game-of-thrones', 'one-piece'>>().toBeNever()
+    // Game of Thrones words One Piece's "nobody" line too (#2032).
+    expectTypeOf<
+      Shared<'game-of-thrones', 'one-piece'>
+    >().toEqualTypeOf<'faction.nobody'>()
     expectTypeOf<Shared<'game-of-thrones', 'hunter-x-hunter'>>().toBeNever()
     expectTypeOf<
       Extract<keyof SeriesCopies['one-piece'], RanksKey>
