@@ -66,11 +66,11 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['yoren', [3, 13], [14, 93]],
     ['jeor-mormont', [3, 24], [20, 177]],
     ['alliser-thorne', [3], [20]],
-    ['grenn', [3], [20]],
-    ['pypar', [3], [20]],
+    ['grenn', [3, 39], [20]],
+    ['pypar', [3, 39], [20]],
     ['jon-snow', [3], [20]],
     ['aemon', [3], [22]],
-    ['rast', [3, 24], [27]],
+    ['rast', [3, 24], [27, 199]],
     ['samwell-tarly', [4], [27]],
     ['stiv', [6, 6], [38, 38]],
     ['wallen', [6, 6], [38, 38]],
@@ -80,7 +80,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['othell-yarwyck', [7], [49]],
     ['othor', [8, 8], [53, 53]],
     ['jafer-flowers', [8, 8], [53, 53]],
-    ['donal-noye', [], [20]],
+    ['donal-noye', [], [20, 208]],
     ['todder', [30], [20]],
     ['bowen-marsh', [], [22]],
     ['chett', [], [42, 190]],
@@ -98,6 +98,10 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['dirk', [], [144, 177]],
     ['ollo-lophand', [], [144, 177]],
     ['clubfoot-karl', [], [144, 177]],
+    // Stage 4 (#2029).
+    ['janos-slynt', [31], [213]],
+    ['karl-tanner', [34, 34], []],
+    ['cotter-pyke', [], [222]],
   ],
   'house-stark': [
     ['eddard-stark', [1, 9], [2, 66]],
@@ -129,7 +133,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
   ],
   'house-baratheon': [
     ['robert-baratheon', [1, 7], [5, 50]],
-    ['joffrey-baratheon', [1], [5]],
+    ['joffrey-baratheon', [1, 32], [5, 204]],
     ['myrcella-baratheon', [1], [6]],
     ['tommen-baratheon', [1], [6]],
     ['renly-baratheon', [3, 15], [16, 107]],
@@ -160,7 +164,7 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['lancel-lannister', [3], [31]],
     ['sandor-clegane', [4, 8], [5, 58]],
     ['bronn', [6], [41]],
-    ['tywin-lannister', [7], [57]],
+    ['tywin-lannister', [7, 40], [57, 221]],
     ['kevan-lannister', [8], [57]],
     // Stage 2 (#2027).
     ['alton-lannister', [11, 17], []],
@@ -184,13 +188,15 @@ const MEMBERS: Record<string, FactionMember[]> = {
     // Stage 2 (#2027).
     ['balon-swann', [], [123]],
     ['osmund-kettleblack', [], [123]],
+    // Stage 2, corrected in #2029: named to the Kingsguard, books only.
+    ['loras-tyrell', [], [139]],
   ],
   'house-tyrell': [
     ['loras-tyrell', [5], [30]],
     // Stage 2 (#2027).
     ['margaery-tyrell', [13], [96]],
     ['garlan-tyrell', [], [139]],
-    ['mace-tyrell', [], [139]],
+    ['mace-tyrell', [32], [139]],
     // Stage 3 (#2028).
     ['olenna-tyrell', [22], [150]],
     ['megga-tyrell', [], [150]],
@@ -198,14 +204,14 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['elinor-tyrell', [], [150]],
   ],
   'house-arryn': [
-    ['lysa-arryn', [5], [35]],
+    ['lysa-arryn', [5, 37], [35, 224]],
     ['robin-arryn', [5], [35]],
     ['vardis-egen', [6, 6], [35, 41]],
     ['mord', [6], [39]],
   ],
   'house-tully': [
-    ['catelyn-stark', [6, 29], [8, 195]],
-    ['lysa-arryn', [6], [35]],
+    ['catelyn-stark', [6, 29], [8, 195, 225]],
+    ['lysa-arryn', [6, 37], [35, 224]],
     ['brynden-tully', [23], [35]],
     ['edmure-tully', [23], [72]],
     ['hoster-tully', [23, 23], [72, 179]],
@@ -230,11 +236,13 @@ const MEMBERS: Record<string, FactionMember[]> = {
     ['ramsay-snow', [30], [140]],
     // Stage 3 (#2028).
     ['steelshanks-walton', [], [181]],
+    // Stage 4 (#2029).
+    ['myranda', [32], []],
   ],
   'house-martell': [
     // Stage 3 (#2028).
-    ['oberyn-martell', [], [182]],
-    ['ellaria-sand', [], [182]],
+    ['oberyn-martell', [31, 38], [182, 214]],
+    ['ellaria-sand', [32], [182]],
   ],
   'city-watch': [
     ['janos-slynt', [4, 12], [28, 82]],
@@ -249,15 +257,15 @@ const MEMBERS: Record<string, FactionMember[]> = {
 }
 
 /**
- * The last episode and the last chapter of the last stage tagged: stage 3,
- * season 3 and _A Storm of Swords_ through Arya XI. The member pins, the
+ * The last episode and the last chapter of the last stage tagged: stage 4,
+ * season 4 and _A Storm of Swords_ through its epilogue. The member pins, the
  * texts checked and the counts run to them. The stages land in stage order,
  * each raising the bound to its own last episode and chapter; a stage built
  * on a parallel branch merges its predecessor before it raises it. Stage 6 (#2031) sets
  * `{ episode: 73, chapter: 344 }`, the series' ceilings
  * (`src/lib/progress/series.ts`).
  */
-const TAGGED = { chapter: 196, episode: 30 }
+const TAGGED = { chapter: 225, episode: 40 }
 
 /** Whether an affiliation entry is told by `TAGGED`, in a medium that tells it. */
 function isTagged({
@@ -414,39 +422,40 @@ describe('the factions of Game of Thrones', () => {
     expect(
       countsAt(archive, readerAt('episode', TAGGED.episode)),
     ).toStrictEqual({
-      'nights-watch': '13/11/1',
+      'nights-watch': '12/14/1',
       'house-stark': '10/9/0',
-      'house-baratheon': '6/3/0',
-      'house-lannister': '7/4/0',
+      'house-baratheon': '5/4/0',
+      'house-lannister': '6/5/0',
       'house-targaryen': '2/1/0',
       'kingsguard': '3/3/0',
-      'house-arryn': '3/1/0',
+      'house-arryn': '2/2/0',
       'house-greyjoy': '3/1/1',
-      'house-tyrell': '3/0/1',
-      'house-tully': '3/2/0',
+      'house-tyrell': '4/0/0',
+      'house-tully': '2/3/0',
       'house-frey': '3/0/2',
-      'house-bolton': '2/0/0',
+      'house-bolton': '3/0/0',
       'city-watch': '0/2/0',
-      'house-martell': '0/0/2',
+      'house-martell': '1/1/0',
       'iron-bank': '0/0/0',
+      'golden-company': '0/0/0',
     })
     expect(
       countsAt(archive, readerAt('chapter', TAGGED.chapter)),
     ).toStrictEqual({
-      'nights-watch': '19/18/0',
+      'nights-watch': '19/20/0',
       'house-stark': '10/15/0',
-      'house-baratheon': '7/4/0',
-      'house-lannister': '7/2/0',
+      'house-baratheon': '6/5/0',
+      'house-lannister': '6/3/0',
       'house-targaryen': '2/1/0',
-      'kingsguard': '6/3/0',
-      'house-arryn': '3/1/0',
+      'kingsguard': '7/3/0',
+      'house-arryn': '2/2/0',
       'house-greyjoy': '6/2/0',
       'house-tyrell': '8/0/0',
       'house-tully': '3/2/0',
       'house-frey': '7/3/0',
       'house-bolton': '3/0/0',
       'city-watch': '0/2/0',
-      'house-martell': '2/0/0',
+      'house-martell': '1/1/0',
       'iron-bank': '0/0/0',
     })
   })

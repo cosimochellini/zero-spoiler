@@ -400,25 +400,25 @@ The exception is a member's birth house, which stays (ruling 3): each row marked
 "reword to keep the birth house" is rewritten by its stage to name the house,
 and tagged with it.
 
-| Who                | Entry           | Text                                                         | Stage |
-| ------------------ | --------------- | ------------------------------------------------------------ | ----- |
-| Theon Greyjoy      | 13 / 98         | House Greyjoy                                                | 2     |
-| Osha               | 16 / 124        | House Stark                                                  | 2     |
-| Boros Blount       | 21 / 156, books | Kingsguard (back in it)                                      | 3     |
-| Balon Swann        | 18 / 123, books | Kingsguard                                                   | 2     |
-| Daenerys Targaryen | 24 / 171        | House Targaryen, her khalasar and the Unsullied              | 3     |
-| Walder Frey        | 29 / 195        | House Frey, allied with House Lannister                      | 3     |
-| Roose Bolton       | 29 / 195        | House Bolton, allied with House Lannister                    | 3     |
-| Brynden Tully      | 29 / 195, books | House Tully                                                  | 3     |
-| Janos Slynt        | 31 / 213        | Night’s Watch                                                | 4     |
-| Lancel Lannister   | 44 / 262        | Faith Militant; reword to keep the birth house               | 5     |
-| Catelyn Stark      | 30 / 225, books | Brotherhood Without Banners; reword to keep the birth house  | 5     |
-| Tyrion Lannister   | 48 / 338, show  | Daenerys Targaryen’s service; reword to keep the birth house | 5     |
-| Tyrion Lannister   | 60 / 338, books | Second Sons; reword to keep the birth house                  | 6     |
-| Varys              | 41 / 233, show  | Supporter of House Targaryen                                 | 5     |
-| Jon Snow           | 53 / 344, show  | House Stark                                                  | 6     |
-| Jaime Lannister    | 56 / 344, show  | House Lannister                                              | 6     |
-| Varys              | 60 / 344, books | Supporter of House Targaryen                                 | 6     |
+| Who                | Entry           | Text                                                         | Stage             |
+| ------------------ | --------------- | ------------------------------------------------------------ | ----------------- |
+| Theon Greyjoy      | 13 / 98         | House Greyjoy                                                | 2                 |
+| Osha               | 16 / 124        | House Stark                                                  | 2                 |
+| Boros Blount       | 21 / 156, books | Kingsguard (back in it)                                      | 3                 |
+| Balon Swann        | 18 / 123, books | Kingsguard                                                   | 2                 |
+| Daenerys Targaryen | 24 / 171        | House Targaryen, her khalasar and the Unsullied              | 3                 |
+| Walder Frey        | 29 / 195        | House Frey, allied with House Lannister                      | 3                 |
+| Roose Bolton       | 29 / 195        | House Bolton, allied with House Lannister                    | 3                 |
+| Brynden Tully      | 29 / 195, books | House Tully                                                  | 3                 |
+| Janos Slynt        | 31 / 213        | Night’s Watch                                                | 4                 |
+| Lancel Lannister   | 44 / 262        | Faith Militant; reword to keep the birth house               | 5                 |
+| Catelyn Stark      | 30 / 225, books | Brotherhood Without Banners; reword to keep the birth house  | 4 (done in #2029) |
+| Tyrion Lannister   | 48 / 338, show  | Daenerys Targaryen’s service; reword to keep the birth house | 5                 |
+| Tyrion Lannister   | 60 / 338, books | Second Sons; reword to keep the birth house                  | 6                 |
+| Varys              | 41 / 233, show  | Supporter of House Targaryen                                 | 5                 |
+| Jon Snow           | 53 / 344, show  | House Stark                                                  | 6                 |
+| Jaime Lannister    | 56 / 344, show  | House Lannister                                              | 6                 |
+| Varys              | 60 / 344, books | Supporter of House Targaryen                                 | 6                 |
 
 ### Owner checks
 
@@ -699,10 +699,10 @@ Myranda (no allegiance in the stage).
 
 ### Deferred
 
-| Who         | Entry          | Text                                                                                                                     | Stage |
-| ----------- | -------------- | ------------------------------------------------------------------------------------------------------------------------ | ----- |
-| Myranda     | 32 / 284, show | House Bolton                                                                                                             | 4     |
-| Karl Tanner | 34 / 276, show | Night’s Watch; reword to "Mutineer, formerly of the Night’s Watch" (ruling 9): his record opens as the mutineers' leader | 4     |
+| Who         | Entry          | Text                                                                                                                     | Stage             |
+| ----------- | -------------- | ------------------------------------------------------------------------------------------------------------------------ | ----------------- |
+| Myranda     | 32 / 284, show | House Bolton                                                                                                             | 4 (done in #2029) |
+| Karl Tanner | 34 / 276, show | Night’s Watch; reword to "Mutineer, formerly of the Night’s Watch" (ruling 9): his record opens as the mutineers' leader | 4 (done in #2029) |
 
 ### Owner checks
 
@@ -719,3 +719,122 @@ Myranda (no allegiance in the stage).
 - **Harwin** leaves House Stark in the books at 22 / 161, when his entry names
   the Brotherhood alone. He was Eddard's man, not born into the house, so no
   birth house keeps him.
+
+## Stage 4 tags (#2029)
+
+The members tagged in stage 4: season 4 and _A Storm of Swords_ from Tyrion VI
+to the epilogue (episodes 31–40, chapters 197–225). The scope is every character
+filed in `src/data/series/game-of-thrones/records/season-4.ts`, plus the rows
+the earlier stages defer to this one: Janos Slynt, of `season-1.ts`, from stage
+1, and Myranda, of `season-3.ts`, and Karl Tanner, from stage 3. Each tag sits
+on an affiliation entry the file already held, so it opens with the entry's own
+episode and chapter, at the scene the record sets gave it (#1747, #1752, #1753).
+That scene is in the comment above the record or the step, and the pages read
+for it are in `game-of-thrones.json` under the character's key. No gate moved
+and the stage itself adds no entry (one is added for stage 2, below). Two texts
+were reworded:
+
+- **Karl Tanner**, 34 / 276, the show's alone: "Night’s Watch" becomes
+  "Mutineer, formerly of the Night’s Watch", with `formerFactions` (ruling 9,
+  mutiny ends membership). His record opens as the leader of the mutineers at
+  Craster's Keep, so he is met as a former brother, as the deserters Stiv and
+  Wallen are.
+- **Catelyn Stark**, 30 / 225, the books' alone: "Brotherhood Without Banners"
+  becomes "Brotherhood Without Banners, born into House Tully" (ruling 3, the
+  birth house stays). Her status turns alive again in the epilogue, so she
+  rejoins House Tully, which her death at 29 / 195 had ended. Stage 1's
+  "Deferred" table put the row in stage 5, but chapter 225 is the last of stage
+  4, so ruling 8 tags it here.
+
+No character of `season-4.ts` was born into a faction: Cotter Pyke is a bastard
+(ruling 6), and the Three-Eyed Crow's later name tells no house.
+
+`TAGGED` in `src/server/archive/thronesFactions.test.ts` rises to episode 40 and
+chapter 225. Its member pins, `NAMED_ONLY` and the counts now run to them. No
+new text is named and not tagged. Karl Tanner's entry is built by `mutineer` in
+`records/saga.ts`, as stage 3's mutineers are.
+`src/server/archive/thronesSeason4Factions.test.ts` pins a sample of joins,
+leaves and one member met as a former brother, on both sides, in each medium
+that tells them, with the checks shared by every stage (`describeStageTags`).
+
+### Tagged
+
+The columns are those of stage 1's table. A dash means none in that medium by
+the end of stage 4. A member of an earlier stage whose side changes in stage 4
+is listed again, with that change only.
+
+| Faction         | Member          | Joins, episode | Leaves, episode | Joins, chapter | Leaves, chapter | Evidence                                                                                     |
+| --------------- | --------------- | -------------: | --------------: | -------------: | --------------: | -------------------------------------------------------------------------------------------- |
+| Night's Watch   | Janos Slynt     |             31 |               — |            213 |               — | Deferred by stage 1: a brother of the Watch on his arrival at the Wall (ruling 4)            |
+| Night's Watch   | Cotter Pyke     |              — |               — |            222 |               — | Gate, books only: Commander of Eastwatch at the choosing of the Lord Commander               |
+| Night's Watch   | Karl Tanner     |     34, former |               — |              — |               — | Gate, show only: "Mutineer, formerly of the Night’s Watch" (ruling 9), deferred by stage 3   |
+| Night's Watch   | Rast            |              — |               — |              — |             199 | His death at Castle Black, books only; the show's Rast left at the mutiny, 24 (stage 3)      |
+| Night's Watch   | Grenn           |              — |              39 |              — |               — | His death holding the gate, show only                                                        |
+| Night's Watch   | Pypar           |              — |              39 |              — |               — | His death at Castle Black, show only                                                         |
+| Night's Watch   | Donal Noye      |              — |               — |              — |             208 | His death holding the gate against Mag the Mighty, books only                                |
+| House Baratheon | Joffrey         |              — |              32 |              — |             204 | His death at his wedding feast                                                               |
+| House Lannister | Tywin Lannister |              — |              40 |              — |             221 | His death at Tyrion's hand                                                                   |
+| House Arryn     | Lysa Arryn      |              — |              37 |              — |             224 | Her death at the Eyrie                                                                       |
+| House Tully     | Lysa Arryn      |              — |              37 |              — |             224 | The same                                                                                     |
+| House Tully     | Catelyn Stark   |              — |               — |     225, again |               — | Back among the living in the epilogue, books only; her text reworded to keep the birth house |
+| House Tyrell    | Mace Tyrell     |             32 |               — |              — |               — | His show gate, now inside the bound; tagged in stage 2                                       |
+| House Bolton    | Myranda         |             32 |               — |              — |               — | Show only, deferred by stage 3: rides out from the Dreadfort with Ramsay (owner check)       |
+| House Martell   | Oberyn Martell  |             31 |              38 |              — |             214 | His show gate, now inside the bound; his death in the trial by combat                        |
+| House Martell   | Ellaria Sand    |             32 |               — |              — |               — | Her show gate, now inside the bound; tagged in stage 3                                       |
+
+At episode 40 the factions hold, current / former / covered: Night's Watch
+12/14/1, House Stark 10/9/0, House Baratheon 5/4/0, House Lannister 6/5/0, House
+Targaryen 2/1/0, Kingsguard 3/3/0, House Arryn 2/2/0, House Greyjoy 3/1/1, House
+Tyrell 4/0/0, House Tully 2/3/0, House Frey 3/0/2, House Bolton 3/0/0, the City
+Watch 0/2/0, House Martell 1/1/0, and the Iron Bank and the Golden Company
+0/0/0. At chapter 225: Night's Watch 19/20/0, House Stark 10/15/0, House
+Baratheon 6/5/0, House Lannister 6/3/0, House Targaryen 2/1/0, Kingsguard 7/3/0,
+House Arryn 2/2/0, House Greyjoy 6/2/0, House Tyrell 8/0/0, House Tully 3/2/0,
+House Frey 7/3/0, House Bolton 3/0/0, the City Watch 0/2/0, House Martell 1/1/0
+and the Iron Bank 0/0/0. The Kingsguard's 7/3/0 counts Loras Tyrell, a stage 2
+correction (below).
+
+### Named, not tagged
+
+None in stage 4. The earlier stages' rows still stand.
+
+### Not tagged
+
+Every other character of `season-4.ts` has no entry told in stage 4 that names a
+faction: Taena Merryweather (House Merryweather), Oswell Kettleblack (House
+Kettleblack), Oznak zo Pahl (the Great Masters), Coldhands and the Three-Eyed
+Crow ("No allegiance"). The stage-4 entries of earlier characters that name none
+are left as they are: Barristan Selmy ("Daenerys Targaryen’s service", books
+only) and Qyburn ("In Queen Cersei’s service").
+
+### Deferred
+
+None. Every affiliation entry of `season-4.ts` is told in stage 4 in at least
+one medium, so each is tagged here whole (ruling 8).
+
+### Owner checks
+
+- **Myranda, House Bolton.** Ramsay's lover, neither born into the house nor
+  married into it, nor a retainer whose role says so. Her text names the house
+  as her side, so she is tagged by ruling 1, as Ellaria Sand is with House
+  Martell.
+- **Catelyn Stark rejoins House Tully** at 225, as Lady Stoneheart. Ruling 3
+  keeps a birth house on every later entry; this is the first case where the
+  member had died in between. House Stark, hers by marriage, is not kept: her
+  text names only the Brotherhood.
+
+### Independent verifier corrections
+
+The verifier found every tag, rewording and leave of the stage correct, and the
+move of Catelyn's row to stage 4 right. Its corrections:
+
+- **Karl Tanner's summary** now calls him "A former brother of the Night’s
+  Watch", to match his affiliation.
+- **Stage 1's "Deferred" table** marks Catelyn's row as stage 4, done here.
+- **A stage 2 correction: Loras Tyrell joins the Kingsguard** in the books at 20
+  / 139 (Sansa VIII), where his role step already read "Knight of the
+  Kingsguard" and his affiliation stayed "House Tyrell". A new books-only entry
+  at that pin, "Kingsguard, born into House Tyrell", tags both (rulings 3 and
+  4). The show never names him to the Kingsguard, so it has no entry. At chapter
+  143 the Kingsguard holds 6/4/0, not 5/4/0, and at chapter 196 7/3/0, not
+  6/3/0.
