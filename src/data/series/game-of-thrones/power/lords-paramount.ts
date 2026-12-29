@@ -49,8 +49,8 @@ export const LORDS_PARAMOUNT: PowerBody<ThronesVocabulary> = {
       episode: 1,
       chapter: 2,
       value: {
-        en: 'The lords who rule the regions of the Seven Kingdoms, each from the castle of a great house, under the king.',
-        it: 'I lord che governano le regioni dei Sette Regni, ognuno dal castello di una grande casata, sotto il re.',
+        en: 'The lords who rule the regions of the Seven Kingdoms, each from the castle of a great house.',
+        it: 'I lord che governano le regioni dei Sette Regni, ognuno dal castello di una grande casata.',
       },
     },
   ],
