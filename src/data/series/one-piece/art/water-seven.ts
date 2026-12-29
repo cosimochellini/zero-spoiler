@@ -187,39 +187,21 @@ const KAKU_FORMAL: Stroke[] = [
 ]
 
 export const waterSevenArt = {
-  // His cowboy hat set down on the raft he is building on the beach of
-  // Ohara, a pinched crown over a brim turned up at the sides. The raft is
-  // in 3/4, its logs' cut ends to the front, the crossbeams lashed over them
-  // and the last logs still to come; the Tree of Knowledge stands behind on
-  // its roots, the side away from the sun hatched (275, ch. 391-392).
+  // Saul at Ohara. Turned-up brim, unruly hair and the shaggy beard.
   'jaguar-d-saul': [
-    { d: 'M-4 150 C40 142 112 140 164 146' },
+    { d: 'M37 54L47 20L67 25L89 14L114 22L125 56M36 44L119 43' },
+    { d: 'M9 37Q77 76 151 35Q139 84 83 72Q23 85 9 37Z', role: 'accent' },
     {
-      d: 'M106 142 C110 120 108 96 100 78 M128 142 C124 120 128 96 136 78 M106 142 C102 145 98 146 94 146 M128 142 C134 145 142 146 150 146',
+      d: 'M31 70L14 95L27 90L11 120L31 114L23 141L48 130M129 68L145 91L134 89L151 120L133 112L141 141L115 129M44 76L48 100L67 111L80 105L96 112L113 99L118 74M73 81L65 95L86 97',
     },
     {
-      d: 'M96 80 C76 82 68 60 82 52 C78 32 98 22 112 30 C122 16 146 22 148 38 C160 42 160 66 144 72 C140 82 118 84 110 78 C104 84 98 84 96 80 Z',
-    },
-    { d: 'M112 104 q4 10 2 22', role: 'soft' },
-    {
-      d: 'M144 50 l8 -5 M146 60 l8 -5 M138 72 l8 -5 M130 108 l6 -4 M130 122 l6 -4',
-      role: 'ambient',
+      d: 'M36 96L55 120L80 112L104 120L124 98L122 146L112 136L109 163L96 153L79 180L63 155L51 167L47 139L36 146Z',
     },
     {
-      d: `${ellipse(16, 160, 6, 4)} ${ellipse(28, 162, 6, 4)} ${ellipse(40, 164, 6, 4)} ${ellipse(52, 166, 6, 4)}`,
-      role: 'accent',
+      d: 'M20 50L33 65M31 55L40 65M54 31L62 36M50 126L58 144M64 127L72 151M78 123L81 162M92 130L89 149M106 127L103 142M28 105L37 89M124 85L133 103',
+      role: 'soft',
     },
-    {
-      d: 'M16 156 L54 132 M28 158 L66 134 M40 160 L78 136 M52 162 L90 138 M58 166 L96 142 M10 160 L48 136',
-      role: 'accent',
-    },
-    { d: 'M24 148 L64 156 M44 136 L84 144', role: 'soft' },
-    {
-      d: 'M36 140 C32 132 38 128 44 134 C56 140 76 140 88 134 C94 128 100 130 96 140 C86 150 46 150 36 140 Z M52 138 C50 126 54 116 60 118 Q66 124 72 118 C78 116 82 126 80 136',
-    },
-    { d: 'M52 130 q14 4 28 0 M66 122 v6', role: 'soft' },
-    shadow(56, 178, 46),
-    ...SEA.slice(2),
+    shadow(80, 188, 49),
   ],
 
   // Stretch the trees above the thin strip of grass and the low cliff (207).
@@ -661,34 +643,26 @@ export const waterSevenArt = {
     ...SEA.slice(1),
   ],
 
-  // The Judicial Ship at Water Seven eight years ago, a court house on its
-  // deck between two masts with furled sails, hit at the bow by the cannon
-  // of the warships he set on it, smoke rising and a shot raising a column
-  // of water astern (249). No flag on it.
+  // Spandam. Leather mask with riveted straps, a metal nose guard and long parted hair.
   'spandam': [
-    { d: 'M10 128 L132 112 L142 128 Q96 156 22 150 Z' },
-    { d: 'M20 138 Q84 140 136 124', role: 'soft' },
     {
-      d: 'M50 124 V100 H90 V118 M46 100 L70 86 L94 100 M58 104 V122 M70 104 V121 M82 104 V119',
-      role: 'soft',
-    },
-    { d: 'M106 114 V44 M30 126 V58' },
-    {
-      d: 'M94 58 H118 M96 58 Q106 70 116 58 M18 72 H42 M20 72 Q30 84 40 72',
-      role: 'soft',
+      d: 'M20 140L26 62Q22 21 64 17L80 22Q134 3 135 65L144 142L119 125L127 150L104 134M26 118L37 148L54 134',
     },
     {
-      d: 'M122 128 l2 -16 l6 10 l6 -16 l2 14 l10 -8 l-4 14 l10 0 l-10 8',
+      d: 'M40 52L80 34L120 52L128 94L111 129L81 149L49 127L33 91ZM39 64L69 72L67 91L37 85M122 64L92 72L94 91L124 85',
+    },
+    {
+      d: 'M72 40L88 40L92 79L103 106L80 114L57 106L68 78ZM75 86L70 101L90 101L85 86',
       role: 'accent',
     },
     {
-      d: 'M126 104 C114 96 130 86 120 72 C140 74 142 92 134 102',
-      role: 'ambient',
-      dashed: true,
+      d: 'M44 109L80 123L116 108M49 121L80 135L111 120M57 115L61 128M103 114L99 128M47 132L15 153L57 179L79 151L102 179L146 154L112 134',
     },
-    { d: 'M6 156 l-2 -20 l6 10 l4 -18 l4 16 l6 -10 l-2 22', role: 'ambient' },
-    { d: circle(148, 82, 3), role: 'soft' },
-    ...SEA.slice(1),
+    {
+      d: 'M35 51Q43 25 71 26M96 26L116 37M30 90L29 116M131 85L134 119M78 50H82M78 63H82M48 96H52M108 96H112M78 128H82M31 153L52 166M125 152L108 166',
+      role: 'soft',
+    },
+    shadow(80, 188, 49),
   ],
 
   // The Tower of Justice over the island in the falling sea (264, chapter 375).
@@ -1556,9 +1530,6 @@ const OHARA_FIRE: Stroke[] = [
   },
 ]
 
-/** Olvia's stack of the library's books, without her rifle. */
-const OHARA_BOOKS: Stroke[] = waterSevenArt['nico-olvia'].slice(0, 4)
-
 /** The records of this stretch drawn again, from the episode the story changes them. */
 export const waterSevenRedrawn: Redrawings = {
   'jabra': [
@@ -2212,49 +2183,31 @@ export const waterSevenRedrawn: Redrawings = {
       ],
     },
   ],
+  // Ice closes over Saul at Ohara. The books he saved appear only when Robin learns of them.
   'jaguar-d-saul': [
-    // The same raft and hat shut in a block of ice, the tree gone and smoke
-    // rising where it stood: Kuzan freezes him on the beach as Ohara burns,
-    // at 278 (ch. 397).
     {
       episode: 278,
       chapter: 397,
       value: [
-        ...waterSevenArt['jaguar-d-saul'].slice(0, 1),
-        ...waterSevenArt['jaguar-d-saul'].slice(5, 10),
+        ...waterSevenArt['jaguar-d-saul'],
         {
-          d: 'M26 150 L30 108 L60 96 L100 104 L104 146 M30 108 L66 116 L100 104 M66 116 L68 152',
+          d: 'M11 149L6 66L30 15L86 6L139 18L154 81L149 162L82 184ZM6 66L49 85L32 121M149 162L114 135L140 92M30 15L56 52L50 84',
         },
-        { d: 'M38 116 l6 -8 M76 112 l8 -6 M88 126 l6 -10', role: 'soft' },
-        {
-          d: 'M118 140 C110 120 126 106 118 86 C112 70 128 58 122 38 M136 142 C130 126 142 114 136 98 C132 86 142 78 138 64',
-          role: 'ambient',
-          dashed: true,
-        },
-        ...waterSevenArt['jaguar-d-saul'].slice(10),
       ],
     },
-    // His hat on the books of Ohara he took to Elbaph, a second, smaller
-    // stack beside them; the hat takes the accent the raft had. Robin
-    // learns that he saved them, at 1097 (ch. 1066).
     {
       episode: 1097,
       chapter: 1066,
       value: [
-        ...moved(OHARA_BOOKS, 'translate(4 -6)'),
         ...moved(
-          OHARA_BOOKS.slice(0, 3),
-          placed([122, 116], [80, 150], [0, 0.55]),
+          waterSevenArt['jaguar-d-saul'].slice(0, -1),
+          'translate(15 0) scale(0.8)',
         ),
-        ...moved(
-          waterSevenArt['jaguar-d-saul'].slice(8, 10).map((stroke): Stroke => {
-            return stroke.role === undefined ?
-                { ...stroke, role: 'accent' }
-              : stroke
-          }),
-          placed([70, 110], [66, 136], [0, 0.9]),
-        ),
-        shadow(80, 186, 66),
+        {
+          d: 'M20 138H123Q116 145 123 152H20ZM39 153H142V170H39Q47 161 39 153ZM24 171H130V181H24Z',
+        },
+        { d: 'M28 144H105M52 161H133M52 165H108', role: 'soft' },
+        shadow(80, 188, 52),
       ],
     },
   ],

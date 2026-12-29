@@ -130,13 +130,6 @@ const ACE_HAT_OUT: Stroke[] = ACE_HAT.map((stroke): Stroke => {
   return stroke.role === undefined ? { ...stroke, role: 'accent' } : stroke
 })
 
-/** Dorry's cross-guard, green grip and pommel: his 77 stage, and the broken sword at 78. */
-const DORRY_HILT: Stroke[] = [
-  { d: 'M30 140 L60 162' },
-  { d: 'M43 157 L31 175 M37 153 L25 171', role: 'accent' },
-  { d: circle(24, 177, 5), role: 'accent' },
-]
-
 /**
  * A bat's wing, root at 0 0, spread up and to the left: the giants turned
  * demon (1180), and Gunko while Im possesses her (`elbafRedrawn`).
@@ -776,72 +769,52 @@ export const alabastaArt = {
     shadow(80, 172, 56),
   ],
 
-  // A giant's round shield in 3/4, studded, its rim hatched where it turns
-  // away, and the long sword behind it, whole, the green hilt below (71).
-  // Felled, crossed, broken, armed again and turned demon in
-  // `alabastaRedrawn`.
+  // Dorry. Domed helmet with a long nasal, cascading pointed beard and the sword across his shoulder.
   'dorry': [
-    { d: 'M92 58 L126 14 L140 6 L136 22 L108 70' },
-    { d: 'M100 64 L131 18', role: 'soft' },
-    { d: ellipse(74, 104, 34, 46) },
-    { d: 'M74 58 a34 46 0 0 1 0 92 M82 58 a34 46 0 0 1 0 92', role: 'soft' },
     {
-      d: 'M104 80 l7 -3 M108 96 l7 -3 M108 112 l7 -3 M104 128 l7 -3',
-      role: 'ambient',
+      d: 'M26 73Q25 12 81 13Q137 14 134 72ZM26 57H134M67 16L63 56M93 16L97 56',
     },
-    { d: ellipse(74, 104, 9, 12) },
     {
-      d: dots([
-        [74, 66],
-        [74, 142],
-        [44, 104],
-        [100, 88],
-        [52, 76],
-        [96, 76],
-        [52, 132],
-        [96, 132],
-      ]),
-      role: 'soft',
-    },
-    { d: 'M20 144 L52 168' },
-    { d: 'M42 162 L52 146 M30 154 L40 138' },
-    { d: 'M39 160 L27 177 M33 155.5 L21 172.5', role: 'accent' },
-    { d: circle(20, 179, 5), role: 'accent' },
-    shadow(76, 190, 50),
-  ],
-
-  // A giant's battle-axe planted in the field: one crescent blade on a round
-  // base, the haft bound in straps. His red horned helmet lies beside it (71).
-  // Broken, armed again and turned demon in `alabastaRedrawn`.
-  'brogy': [
-    { d: 'M80 176 L90 58 M88 177 L98 59' },
-    { d: 'M81 160 l8 -7 M82 144 l8 -7 M83 128 l8 -7', role: 'soft' },
-    { d: circle(95, 50, 9) },
-    {
-      d: 'M103 46 L108 20 C132 24 150 46 148 72 C146 94 132 106 116 112 L102 56',
-    },
-    { d: 'M112 28 C128 36 138 56 136 74 C134 90 126 98 118 104', role: 'soft' },
-    {
-      d: 'M138 42 l6 -4 M143 58 l6 -3 M144 74 l6 -1 M140 90 l6 1',
-      role: 'ambient',
-    },
-    { d: 'M10 176 C10 140 62 140 62 176 M6 176 H66', role: 'accent' },
-    {
-      d: 'M14 160 C4 150 2 132 10 118 C12 134 18 144 26 149 M58 160 C68 150 70 132 62 118 C60 134 54 144 46 149',
+      d: 'M69 58H91L88 107L80 115L72 107ZM39 65H44M116 65H121',
       role: 'accent',
     },
-    { d: 'M12 164 Q36 156 60 164 M36 145 V158', role: 'soft' },
     {
-      d: dots([
-        [20, 170],
-        [28, 168],
-        [44, 168],
-        [52, 170],
-      ]),
+      d: 'M34 74L45 113L68 97M126 74L115 113L91 97M38 94L22 148L41 135L54 167L60 152L79 180L96 153L102 165L120 136L136 149L122 95',
+    },
+    { d: 'M44 111L70 103M90 103L116 111M57 115L78 129L101 114' },
+    {
+      d: 'M37 50Q39 29 59 23M45 50L55 35M38 113L34 130M52 120L57 144M64 130L74 157M80 137L81 167M98 126L88 152M107 117L103 139',
       role: 'soft',
     },
-    { d: 'M4 176 H156', role: 'ambient' },
-    { d: 'M70 182 q14 -4 30 0', role: 'ambient', dashed: true },
+    {
+      d: 'M20 123L6 62L11 39L23 60L31 100M5 129L30 122M14 128L23 175L31 173L22 127',
+    },
+    shadow(80, 188, 49),
+  ],
+
+  // Brogy. Short horns over the riveted helm, spreading moustache, square beard and axe.
+  'brogy': [
+    {
+      d: 'M36 65L21 60Q4 47 8 11L48 37M124 65L139 60Q156 47 152 11L112 37M11 22L39 49M149 22L121 49',
+    },
+    {
+      d: 'M30 75Q31 14 80 14Q129 14 130 75ZM32 57H128M70 17L65 57M90 17L95 57M42 66H46M61 66H65M95 66H99M114 66H118',
+    },
+    {
+      d: 'M80 105Q48 87 18 123L46 120L38 132Q66 130 80 113Q94 130 122 132L114 120L142 123Q112 87 80 105Z',
+      role: 'accent',
+    },
+    {
+      d: 'M38 76L45 104M122 76L115 104M74 83L65 98L94 98L86 83M32 126L40 159L58 165L65 160L72 168H107L123 139L121 130',
+    },
+    {
+      d: 'M41 49L52 33M49 49L56 40M47 137L53 151M58 136L63 148M70 126L76 156M83 125L86 158M98 134L98 151M111 136L107 148',
+      role: 'soft',
+    },
+    {
+      d: 'M11 172L109 148L111 156L14 180ZM99 141Q123 149 140 128Q155 144 151 171Q130 158 109 167Z',
+    },
+    shadow(80, 188, 49),
   ],
 
   // A long-necked dinosaur looking out over the jungle, the back of its neck
@@ -1784,15 +1757,6 @@ export const alabastaArt = {
   ],
 } satisfies Drawings
 
-/** The lower half of Brogy's haft, snapped off in splinters above the straps (78). */
-const BROGY_HAFT_STUB: Stroke[] = [
-  { d: 'M80 176 L85.5 112 M88 177 L93.6 112' },
-  {
-    d: 'M85.5 112 L83.8 101 L88 107.5 L89.6 95 L91.6 105.5 L96.8 99 L93.6 112',
-  },
-  ...alabastaArt.brogy.slice(1, 2),
-]
-
 /** Pell's headscarf, hanging empty, as he leaves it behind at 130. */
 const PELL_SCARF: Stroke[] = [
   {
@@ -2225,96 +2189,40 @@ export const alabastaRedrawn: Redrawings = {
     },
   ],
 
-  // His shield fallen flat on the ground, seen almost edge on, and his sword
-  // lying across it, the green grip still in his colour. Brogy strikes him
-  // down at 73 (ch. 120).
-  // He wakes at 77 (ch. 127), and the two weapons cross again: his sword,
-  // whole and notched, and Brogy's axe, both worn out by a hundred years.
-  // Both weapons break in the Hakoku that ends the duel at 78 (ch. 129):
-  // his hilt and green grip on a blade snapped short on a slant, beside the
-  // strapped stub of Brogy's haft.
-  // In Elbaf he is armed again, shield and sword, from 1112 (ch. 1079).
-  // Turned demon at 1180 (ch. 1150): the same shield, a bat wing spread
-  // behind it, and his sword made a trident, the old blade its long middle
-  // prong between two curved ones. The form's end has not aired (#612).
+  // Dorry falls, returns to the duel and breaks his blade. Armed again at Elbaf, then winged with a trident.
   'dorry': [
     {
       episode: 73,
       chapter: 120,
       value: [
-        { d: ellipse(80, 150, 54, 16) },
-        { d: 'M26 150 C26 162 134 162 134 150', role: 'soft' },
-        {
-          d: 'M30 158 l-4 6 M50 164 l-3 6 M110 164 l3 6 M130 158 l4 6',
-          role: 'ambient',
-        },
-        { d: ellipse(80, 149, 14, 4.5) },
-        {
-          d: dots([
-            [80, 137],
-            [80, 162],
-            [44, 143],
-            [116, 143],
-            [44, 156],
-            [116, 156],
-          ]),
-          role: 'soft',
-        },
-        { d: 'M44 128 L140 104 L154 104 L142 112 L46 136' },
-        { d: 'M48 132 L144 108', role: 'soft' },
-        { d: 'M38 118 L50 146' },
-        { d: 'M36 132 l-18 4 M37 136 l-18 4', role: 'accent' },
-        { d: circle(13, 137, 5), role: 'accent' },
-        { d: 'M4 172 H156', role: 'ambient' },
-        {
-          d: 'M24 186 q20 -4 40 0 M96 186 q20 -4 40 0',
-          role: 'ambient',
-          dashed: true,
-        },
+        ...moved(
+          alabastaArt.dorry.slice(0, -1),
+          'translate(-4 164) rotate(-78) scale(0.76)',
+        ),
+        { d: 'M8 167Q77 145 152 167Q80 191 8 167ZM60 164Q79 152 99 164Z' },
+        shadow(80, 188, 56),
       ],
     },
     {
       episode: 77,
       chapter: 127,
       value: [
-        { d: 'M40 150 L112 30 L124 20 L122 36 L50 156' },
-        { d: 'M45 153 L117 33', role: 'soft' },
-        { d: 'M78 110 l5 0 l-2 -4 M96 80 l5 0 l-2 -4', role: 'soft' },
-        ...DORRY_HILT,
-        ...moved(
-          alabastaArt.brogy.slice(0, 6),
-          'translate(170 20) scale(-0.86 0.86) rotate(-12 90 110)',
-        ),
-        { d: 'M4 176 H156', role: 'ambient' },
-        shadow(80, 188, 52),
+        ...alabastaArt.dorry,
+        {
+          d: 'M7 166L54 74L62 78L15 170ZM46 86Q30 84 18 69Q7 89 9 109Q25 94 42 98Z',
+        },
       ],
     },
     {
       episode: 78,
       chapter: 129,
       value: [
-        ...moved(
-          [
-            ...DORRY_HILT,
-            {
-              d: 'M40 150 L66 106.8 L66.8 113.6 L69.2 115 L70.2 122.4 L50 156',
-            },
-            { d: 'M45 153 L64 121.4', role: 'soft' },
-          ],
-          'translate(50 112) rotate(112) scale(1.5) translate(-50 -145)',
-        ),
-        ...moved(
-          [
-            ...BROGY_HAFT_STUB,
-            { d: ellipse(84, 176.6, 4.4, 1.6) },
-            {
-              d: 'M92.8 122 l3 2.5 M91.8 138 l3 2.5 M90.8 154 l3 2.5',
-              role: 'ambient',
-            },
-          ],
-          'translate(126 140) rotate(37) scale(1.25) translate(-88 -136)',
-        ),
-        shadow(84, 182, 56),
+        ...alabastaArt.dorry.slice(0, -2),
+        {
+          d: 'M20 123L13 95L21 99L24 90L31 110M5 129L30 122M14 128L23 175L31 173L22 127',
+        },
+        { d: 'M123 143L144 164L134 176L115 151L116 139L122 146Z' },
+        shadow(80, 188, 49),
       ],
     },
     { episode: 1112, chapter: 1079, value: alabastaArt.dorry },
@@ -2322,11 +2230,9 @@ export const alabastaRedrawn: Redrawings = {
       episode: 1180,
       chapter: 1150,
       value: [
-        ...moved(BAT_WING, 'translate(45 84) rotate(20) scale(0.72)'),
+        ...moved(BAT_WING, 'translate(122 143) scale(-0.45 0.66)'),
         ...alabastaArt.dorry,
-        {
-          d: 'M101.7 48.6 Q91.4 40.7 112.9 24.5 M114.3 58.4 Q124.6 66.3 135 41.5',
-        },
+        { d: 'M11 88Q2 76 3 49L8 59M26 87Q42 79 40 44L33 57' },
       ],
     },
   ],
@@ -2579,38 +2485,17 @@ export const alabastaRedrawn: Redrawings = {
     },
   ],
 
-  // His axe snaps in the same Hakoku at 78 (ch. 129): the strapped lower
-  // haft still planted, splintered at the break, the chipped head fallen
-  // beside it on a short stub, his red horned helmet lying by.
-  // In Elbaf he is armed again, axe and helmet, from 1112 (ch. 1079).
-  // Turned demon at 1180 (ch. 1150): the same axe and helmet, the horns
-  // grown into curved demon horns that hook inward, and a bat wing spread
-  // behind the haft. The form's end has not aired (#612).
+  // The axe breaks at Little Garden. Restored at Elbaf, then a bat wing unfolds behind the helm.
   'brogy': [
     {
       episode: 78,
       chapter: 129,
       value: [
-        ...moved(BROGY_HAFT_STUB, 'translate(-22 0)'),
-        ...moved(
-          [
-            { d: circle(95, 50, 9) },
-            {
-              d: 'M103 46 L108 20 C120 21 130 27 136 34 L131 40 L141 45 C146 54 148 63 148 72 C146 94 132 106 116 112 L102 56',
-            },
-            ...alabastaArt.brogy.slice(4, 6),
-            {
-              d: 'M90.4 58.4 L89.4 70 L91.6 66 L93.6 74 L95.4 67 L98 72 L98.6 59.4',
-            },
-          ],
-          'translate(120 138) rotate(45) scale(0.85) translate(-118 -66)',
-        ),
-        ...moved(
-          alabastaArt.brogy.slice(6, 10),
-          'translate(32 176) scale(0.65) translate(-36 -176)',
-        ),
-        ...alabastaArt.brogy.slice(10, 11),
-        ...moved(alabastaArt.brogy.slice(11, 12), 'translate(-22 0)'),
+        ...alabastaArt.brogy.slice(0, -2),
+        {
+          d: 'M11 172L81 155L76 162L87 163L14 180ZM98 152L106 145Q127 149 140 128Q155 144 151 171Q130 158 109 167Z',
+        },
+        shadow(80, 188, 49),
       ],
     },
     { episode: 1112, chapter: 1079, value: alabastaArt.brogy },
@@ -2618,13 +2503,8 @@ export const alabastaRedrawn: Redrawings = {
       episode: 1180,
       chapter: 1150,
       value: [
-        ...moved(BAT_WING, 'translate(87 78) scale(0.85)'),
-        ...alabastaArt.brogy.slice(0, 7),
-        {
-          d: 'M14 160 C0 146 0 116 26 98 C14 116 16 136 26 149 M58 160 C72 146 72 116 46 98 C58 116 56 136 46 149',
-          role: 'accent',
-        },
-        ...alabastaArt.brogy.slice(8),
+        ...moved(BAT_WING, 'translate(36 149) scale(0.46 0.92)'),
+        ...alabastaArt.brogy,
       ],
     },
   ],

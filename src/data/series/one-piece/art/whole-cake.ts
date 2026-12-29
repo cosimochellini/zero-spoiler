@@ -19,47 +19,6 @@ import { KOZUKI_CREST } from './dressrosa'
 import { WORLD_GOVERNMENT_EMBLEM } from './summit-war'
 
 /**
- * Im on the Empty Throne: the platform and its steps, cut where the robe
- * covers them; the throne's back in three quarters, hatched where it turns
- * away; the crown; the head, with no face; the robe and its folds, hatched
- * because the figure is all shadow; two of the swords round the throne.
- */
-const IM_ON_THE_THRONE: Stroke[] = [
-  { d: 'M14 170 H146 V182 H14 Z M14 170 L26 162 H36 M124 162 H134 L146 170' },
-  { d: 'M30 162 V154 H42 M118 154 H130 V162', role: 'soft' },
-  {
-    d: 'M54 104 V60 C54 42 64 28 80 8 C96 28 106 42 106 60 V104',
-    role: 'soft',
-  },
-  { d: 'M106 104 L112 100 V62 C112 46 102 32 88 16', role: 'soft' },
-  { d: 'M106 64 l6 -4 M106 78 l6 -4 M106 92 l6 -4', role: 'ambient' },
-  {
-    d: 'M70 66 L66 38 L75 60 L77 28 L80 58 L83 28 L85 60 L94 38 L90 66 Z',
-    role: 'accent',
-  },
-  { d: ellipse(80, 76, 9, 11) },
-  {
-    d: 'M72 86 C60 90 54 98 52 112 L44 150 C40 158 36 164 32 170 M88 86 C100 90 106 98 108 112 L116 150 C120 158 124 164 128 170',
-  },
-  { d: 'M32 170 C60 175 100 175 128 170' },
-  {
-    d: 'M66 96 C64 120 62 140 60 168 M94 96 C96 120 98 140 100 168',
-    role: 'soft',
-  },
-  {
-    d: 'M58 128 l6 -6 M56 142 l8 -8 M52 158 l10 -10 M96 124 l6 -6 M98 140 l8 -8 M100 158 l10 -10',
-    role: 'ambient',
-  },
-  {
-    d: 'M22 166 L16 134 L20 132 L26 165 M12 136 L24 130 M18 132 C16 126 16 122 14 118',
-  },
-  {
-    d: 'M138 166 L144 134 L140 132 L134 165 M148 136 L136 130 M142 132 C144 126 144 122 146 118',
-  },
-  shadow(80, 192, 70),
-]
-
-/**
  * One of Vito's revolvers, side on and pointing left: the barrel hatched
  * underneath, the fluted drum, the hammer, the trigger guard and the
  * checkered grip. His drawing lays two of them one over the other.
@@ -218,49 +177,6 @@ const BRULEE_MIRROR: Stroke[] = [
     d: 'M124 72 l6 -3 M128 92 l6 -2 M128 114 l6 -1 M124 136 l6 0',
     role: 'ambient',
   },
-]
-
-/** Judge's spear shaft, drawn level, the grip wrapped near the butt. */
-const JUDGE_SPEAR_SHAFT: Stroke[] = [
-  { d: 'M-24 97 H96 M-24 103 H96 M-24 97 V103' },
-  { d: 'M-8 97 l5 6 M0 97 l5 6 M8 97 l5 6 M16 97 l5 6', role: 'soft' },
-]
-
-/**
- * The head of Judge's spear, drawn level to the right: the crossguard with
- * its thickness and the collar, the long blade ridged down the middle with
- * its lower facet hatched.
- */
-const JUDGE_SPEAR_HEAD: Stroke[] = [
-  { d: 'M104 86 l3 -3 h5 v28 l-3 3 M109 86 l3 -3', role: 'soft' },
-  { d: 'M96 94 h8 v12 h-8 Z M104 86 h5 v28 h-5 Z' },
-  { d: 'M109 100 L128 90 L194 100 L128 110 Z' },
-  { d: 'M109 100 H194', role: 'soft' },
-  {
-    d: 'M126 103 l3 5 M138 102 l3 6 M150 102 l3 5 M162 101 l3 5 M174 101 l2 3',
-    role: 'ambient',
-  },
-]
-
-/** Judge's spear stood nearly upright on its butt, behind his helmet. */
-const JUDGE_SPEAR_UPRIGHT =
-  'translate(140 92) rotate(-80) scale(0.82) translate(-85 -100)'
-
-/**
- * Judge's golden helmet set down in three quarters (the accent), drawn by
- * eye because the wiki gives it no shape: a plain dome, an opening low at
- * the front hatched, the brow and the middle line soft, the far side
- * hatched.
- */
-const JUDGE_HELMET: Stroke[] = [
-  {
-    d: 'M26 140 C26 112 46 92 70 92 C94 92 114 112 114 140 C114 150 118 156 126 162 C104 168 72 168 50 164 L48 146 C40 142 32 142 26 146 Z',
-    role: 'accent',
-  },
-  { d: 'M26 140 C50 146 90 146 114 140', role: 'soft' },
-  { d: 'M70 92 C74 108 76 124 78 142', role: 'soft' },
-  { d: 'M30 160 l6 -8 M36 162 l8 -10 M43 164 l5 -6', role: 'ambient' },
-  { d: 'M102 108 l7 -4 M108 122 l7 -4 M110 136 l7 -4', role: 'ambient' },
 ]
 
 /** The duke's robe hung open, its fur trim the accent, without its shadow. */
@@ -431,37 +347,6 @@ const YONJI_ASCOT: Stroke = {
   d: `${ellipse(140, 136, 5, 4)} M136 139 C128 150 124 166 128 182 L136 172 L140 140 M144 139 C152 150 156 166 150 182 L144 172 L140 140`,
   role: 'accent',
 }
-
-/**
- * Ryokugyu from behind, so nothing of his face shows: the wild hair, its
- * dark mass hatched, and the admiral's coat worn as a cape over his
- * shoulders, its empty sleeves hanging, folds down the back, no lettering;
- * the gold epaulettes on the shoulders are the accent. The coat is the one
- * he wears when first seen in full (ch. 1053 p. 10-12, ep 1080); at 882 he
- * is only a silhouette, and its shoulders are not viewed.
- */
-const RYOKUGYU_COAT: Stroke[] = [
-  {
-    d: 'M64 66 C58 58 56 48 60 40 L55 33 L64 34 L66 24 L72 30 L78 20 L84 30 L90 24 L94 34 L103 32 L98 40 C102 48 100 58 96 66',
-  },
-  { d: 'M68 46 l6 -6 M74 54 l10 -10 M86 50 l6 -6', role: 'ambient' },
-  {
-    d: 'M70 68 C56 70 44 74 38 84 C30 108 22 136 16 162 C40 168 120 168 144 162 C138 136 130 108 122 84 C116 74 104 70 90 68',
-  },
-  { d: 'M64 70 C70 62 90 62 96 70' },
-  {
-    d: 'M80 74 V164 M54 100 C50 124 46 146 44 164 M106 100 C110 124 114 146 116 164',
-    role: 'soft',
-  },
-  {
-    d: 'M38 84 C30 100 28 120 30 140 H42 C42 122 44 104 48 92 M122 84 C130 100 132 120 130 140 H118 C118 122 116 104 112 92',
-  },
-  { d: 'M30 132 H42 M118 132 H130', role: 'soft' },
-  {
-    d: 'M36 84 C38 76 52 72 60 78 M38 84 v6 M43 81 v7 M48 79 v7 M53 78 v7 M58 78 v6 M124 84 C122 76 108 72 100 78 M122 84 v6 M117 81 v7 M112 79 v7 M107 78 v7 M102 78 v6',
-    role: 'accent',
-  },
-]
 
 /**
  * The underside of Zunesha seen from the sea, without the sea: the near leg
@@ -793,30 +678,26 @@ export const wholeCakeArt = {
     ZOU_GATE,
   ],
 
-  // Jack's mammoth form, without its head: the two great tusks curving out,
-  // down and back up (the accent), the near one hatched where it turns away,
-  // and the trunk raised between them, its tip curled. He steps onto Zou as
-  // a mammoth at 757 (ch. 807 p. 17), the episode his record opens in.
+  // Jack in mammoth form. Shaggy domed head, paired sweeping tusks and a curled trunk.
   'jack': [
     {
-      d: 'M64 100 C58 130 36 148 20 134 C6 120 12 78 34 44 C22 78 20 112 30 122 C40 130 54 122 68 104',
+      d: 'M29 91L14 104Q2 72 16 54L32 55L29 37L43 40L42 25L58 29L67 12L78 22L96 11L97 26L118 22L114 40L132 35L128 55L145 53Q159 78 146 104L130 91',
+    },
+    {
+      d: 'M29 56L23 78L36 68L34 99L49 85L60 99M131 56L137 78L124 68L126 99L111 85L100 99',
+    },
+    {
+      d: 'M58 103Q21 135 10 77Q6 163 61 125ZM102 103Q139 135 150 77Q154 163 99 125Z',
       role: 'accent',
     },
     {
-      d: 'M96 100 C102 132 126 150 142 136 C158 122 152 76 128 42 C142 76 146 116 134 126 C122 134 106 124 92 104',
-      role: 'accent',
+      d: 'M55 81Q66 101 61 139C55 192 130 193 129 143L107 140Q105 164 94 149L99 80M108 141Q120 129 129 143',
     },
     {
-      d: 'M100 112 C108 128 124 138 138 130 M24 116 C30 126 44 126 56 116',
+      d: 'M41 59L51 38M52 56L62 34M61 68L73 31M75 58L85 29M90 64L97 39M102 57L109 38M66 92L90 88M70 102L94 98M68 115L85 111M68 129L90 125M68 142L86 138M70 156L85 149M82 167L90 157',
       role: 'soft',
     },
-    { d: 'M142 124 l5 -5 M146 108 l6 -4 M146 92 l5 -4', role: 'ambient' },
-    {
-      d: 'M66 106 C60 82 60 56 70 38 C76 26 90 22 96 32 C100 40 92 46 86 40 M94 106 C90 84 88 64 90 52 C90 46 88 42 86 40',
-    },
-    { d: ellipse(91, 36, 4.5, 3), role: 'soft', transform: 'rotate(40 91 36)' },
-    { d: 'M84 102 l6 -6 M84 88 l5 -5 M84 74 l5 -5', role: 'ambient' },
-    shadow(82, 176, 62),
+    shadow(80, 188, 49),
   ],
 
   // Warney, the crocodile-boar she rides, side on: the long ridged body,
@@ -852,30 +733,29 @@ export const wholeCakeArt = {
   // to see him, at 758.
   'inuarashi': [...INUARASHI_ROBE, shadow(80, 184, 52)],
 
-  // The green cape of the Guardians, high collar up, open at the front on
-  // its dark inside and blown out to one side as he stands on a bough of
-  // the Whale Forest. He watches Luffy from up there the day he is first
-  // seen, at 754.
+  // Pedro. Rounded ears, swept fringe, spotted fur and the high collar of the Guardians.
   'pedro': [
-    { d: 'M0 158 C40 152 90 154 160 148', role: 'ambient' },
     {
-      d: 'M60 50 C52 70 48 100 48 124 C48 136 46 146 42 154 C56 150 66 156 80 152 C92 158 104 150 116 146 C126 142 138 136 152 136 C142 124 138 108 140 92 C142 78 150 66 158 60 C138 60 116 56 100 46',
+      d: 'M33 70Q6 58 16 34Q25 17 48 36L64 15L66 25L93 9L86 24L116 16L109 35Q134 11 145 38Q152 62 128 71',
     },
     {
-      d: `${ellipse(80, 46, 20, 6)} M60 46 V36 M100 46 V36 M60 36 C66 32 94 32 100 36`,
+      d: 'M25 51Q19 27 41 45M126 42Q143 33 135 54M41 54L24 95L38 89L28 114L48 109L62 130L80 137L100 128L115 108L134 114L123 94L139 97L119 55',
+    },
+    {
+      d: 'M104 27Q58 30 43 79L68 62L59 86L87 64L98 91Q126 53 104 27Z',
       role: 'accent',
     },
-    { d: 'M100 52 C112 70 122 82 140 92', role: 'soft' },
-    { d: 'M74 52 C72 90 70 122 68 152 M88 52 C92 90 96 120 100 150' },
     {
-      d: 'M74 70 l14 -6 M73 90 l18 -8 M72 110 l20 -8 M70 130 l24 -9 M69 148 l26 -9',
-      role: 'ambient',
+      d: 'M68 90L92 90L81 102ZM55 91L14 86M54 98L8 102M105 91L145 84M107 98L151 102',
     },
     {
-      d: 'M62 70 C58 96 56 124 54 150 M112 76 C118 100 124 120 134 138',
+      d: 'M38 61L44 51M47 54L55 41M106 42L101 68M59 106H61M66 110H68M96 107H98M101 103H103',
       role: 'soft',
     },
-    shadow(96, 178, 50),
+    {
+      d: 'M50 119L9 111L31 149L13 160L56 179L80 143L106 179L149 160L130 149L151 111L112 120',
+    },
+    shadow(80, 188, 49),
   ],
 
   // His kiseru, the long pipe he is never without, the brass bowl still
@@ -946,32 +826,27 @@ export const wholeCakeArt = {
     ...SEA,
   ],
 
-  // The cloak of her raid suit, cut like a moth's wings, hung from the
-  // shoulders and the knotted ascot down to the jagged black hem; the far
-  // side turns away. She lands on the Sunny in it at 784.
+  // Reiju. A swept fringe over one side, a curled brow, round headphones and the butterfly collar.
   'vinsmoke-reiju': [
-    { d: 'M24 56 C42 44 60 40 80 40 C100 40 118 44 136 56' },
     {
-      d: 'M74 40 h12 l-2 7 h-8 Z M76 47 L68 68 L76 64 L78 48 M84 47 L92 66 L85 63 L82 48',
+      d: 'M18 99Q8 25 68 13Q136 4 139 89L149 128L116 116L128 137L101 126M22 96L10 138L47 121L30 143L58 132',
+    },
+    {
+      d: 'M100 24Q92 91 27 115L42 93L19 104Q24 41 80 25Q56 38 48 62Q87 44 100 24Z',
+      role: 'accent',
+    },
+    {
+      d: 'M101 35Q102 53 119 63L114 102Q106 119 82 132Q58 126 48 107M84 83L79 96L86 98M94 69Q110 58 111 68Q111 75 105 70',
+    },
+    { d: 'M124 68Q148 56 146 84Q144 109 122 103ZM132 73L131 96' },
+    {
+      d: 'M65 124L65 143L50 152L73 179L82 158L93 179L113 150L99 141L99 123M66 142L93 156L101 141L73 156ZM49 149L8 131L22 171L60 178M113 147L151 130L139 171L104 178',
+    },
+    {
+      d: 'M29 63Q45 21 79 19M41 88L69 65M112 29L127 54M115 46L126 60M24 147L42 158M136 148L118 159',
       role: 'soft',
     },
-    { d: 'M66 42 C54 24 24 16 8 28 C2 56 22 88 66 94', role: 'accent' },
-    {
-      d: 'M66 94 C36 98 18 120 24 150 L32 144 L38 154 L46 146 L52 156 L60 148 L66 158 L74 150 L80 160 L86 150 L92 156 C90 132 90 112 94 94',
-    },
-    { d: 'M94 42 C104 26 128 20 142 30 C146 56 128 86 94 94' },
-    {
-      d: 'M94 94 C120 98 136 120 132 146 L125 140 L120 150 L113 142 L108 152 L101 144 L92 156',
-    },
-    {
-      d: 'M104 50 l16 -14 M104 62 l30 -18 M106 76 l30 -16 M104 88 l24 -14 M100 110 l22 -8 M100 124 l28 -10 M102 138 l20 -8',
-      role: 'ambient',
-    },
-    {
-      d: 'M62 50 C46 44 28 36 16 32 M46 100 C40 118 40 134 44 150 M70 98 C66 116 68 134 66 152',
-      role: 'soft',
-    },
-    shadow(78, 184, 54),
+    shadow(80, 188, 49),
   ],
 
   // His two big revolvers, the guns he is named for, one laid over the
@@ -1092,15 +967,26 @@ export const wholeCakeArt = {
     shadow(80, 172, 62),
   ],
 
-  // His golden helmet set down in three quarters (the accent), the open
-  // front low on the left and hatched, the far side hatched, and his spear
-  // stood upright behind it on its butt. He always wears the helmet, and he
-  // jabs at Sanji with the spear at 793 (ch. 833). The wiki gives the helmet
-  // no shape, so it is drawn plain, with no crest. Stage: both broken at 842.
+  // Judge. Winged helmet framing the long upturned moustache and flowing mane.
   'vinsmoke-judge': [
-    ...moved([...JUDGE_SPEAR_SHAFT, ...JUDGE_SPEAR_HEAD], JUDGE_SPEAR_UPRIGHT),
-    ...JUDGE_HELMET,
-    shadow(76, 182, 56),
+    {
+      d: 'M36 74L19 113L28 108L8 161L39 144L30 170L60 150M124 74L141 113L132 108L152 161L121 144L130 170L100 150',
+    },
+    {
+      d: 'M40 79L49 112L68 137H94L112 112L120 79M75 79L68 95L90 95M56 133L15 167L59 179L80 141L103 179L144 167L104 133',
+    },
+    {
+      d: 'M80 107Q32 125 13 79Q20 137 80 116Q141 138 147 79Q126 124 80 107Z',
+      role: 'accent',
+    },
+    {
+      d: 'M40 128L27 150M49 129L39 147M121 126L131 147M111 128L121 147M40 163L55 154M117 164L104 154',
+      role: 'soft',
+    },
+    {
+      d: 'M35 83V58Q39 15 80 16Q121 15 125 58V83L108 68L80 76L51 68ZM35 57H125M66 18L71 55M94 18L89 55M35 68L12 50L23 51L6 18L42 37M125 68L148 50L137 51L154 18L118 37',
+    },
+    shadow(80, 188, 49),
   ],
 
   // His white raid-suit cape laid out from the front: the high collar, the
@@ -1568,22 +1454,46 @@ export const wholeCakeArt = {
     shadow(80, 168, 56),
   ],
 
-  // The figure on the Empty Throne, in silhouette as the Five Elders see it
-  // at 889 (ch. 908): the crown of four tall spikes, no face, the long robe
-  // running down the steps, the throne's tall back behind it and the founding
-  // kings' swords planted round it. The arrow-tipped appendage it pierces
-  // Cobra with is a stage of its own, in `wholeCakeRedrawn`.
-  'im': IM_ON_THE_THRONE,
+  // Im on the throne. Only the four long points and the trailing silhouette are visible.
+  'im': [
+    {
+      d: 'M28 129V43L38 32V118M122 118V32L132 43V129M13 146H147L155 160H5ZM25 146V131H135V146',
+    },
+    {
+      d: 'M60 77L44 14L67 56L71 6L82 57L96 7L97 57L119 14L102 77Q80 84 60 77Z',
+      role: 'accent',
+    },
+    {
+      d: 'M60 77Q68 99 53 114L36 145Q54 151 47 161L19 178Q83 169 135 180L108 155Q103 138 118 140L102 113Q94 98 102 77',
+    },
+    {
+      d: 'M68 85L97 80M70 92L96 86M69 100L94 93M64 112L94 100M58 123L98 106M54 133L100 114M49 143L104 121M57 149L103 130M60 156L98 138M56 165L99 148M73 166L104 155M94 167L110 161',
+      role: 'soft',
+    },
+    shadow(80, 188, 49),
+  ],
 
-  // The admiral seen from behind, so his hidden features stay hidden: his
-  // wild hair, and the Marine coat worn as a cape over his shoulders, its
-  // sleeves hanging empty, the gold epaulettes on the shoulders (the
-  // accent), no lettering. He sits with Fujitora at Mary Geoise at 882
-  // (ch. 905 p. 14-15), where the wiki only says he is a silhouette. The
-  // cape and the epaulettes are the coat the reader sees on him in full at
-  // 1080 (ch. 1053 p. 10-12); the silhouette's shoulders are not viewed.
-  // Stage: the flower he flies on at 1079.
-  'ryokugyu': [...RYOKUGYU_COAT, shadow(80, 178, 64)],
+  // Ryokugyu from behind, wild curls spilling over the Marine coat.
+  'ryokugyu': [
+    {
+      d: 'M39 101Q8 96 24 72Q7 49 32 46Q21 23 48 30Q53 5 76 20Q102 1 108 28Q137 16 132 48Q155 56 136 77Q150 103 116 102',
+    },
+    {
+      d: 'M40 43Q66 24 57 53Q77 38 90 53Q115 30 119 62M34 65Q55 59 44 84Q66 76 60 104Q84 80 99 104Q91 76 115 83Q104 56 130 71',
+    },
+    {
+      d: 'M28 115L16 91L65 113L80 128L95 112L144 91L132 115M32 130L23 177L53 170L80 180L108 169L135 177L128 130',
+    },
+    {
+      d: 'M9 123Q22 101 55 124L47 142L7 133ZM151 123Q138 101 105 124L113 142L153 133ZM12 135L8 151M20 137L16 155M28 139L24 156M36 141L32 157M44 143L40 160M148 135L152 151M140 137L144 155M132 139L136 156M124 141L128 157M116 143L120 160',
+      role: 'accent',
+    },
+    {
+      d: 'M54 68L65 58M65 70L77 57M69 80L90 61M82 79L98 65M58 132L70 162M103 130L95 157',
+      role: 'soft',
+    },
+    shadow(80, 188, 49),
+  ],
   // A sheep's curled horn in three quarters, ridged, its underside hatched, as
   // his hands become at 739, above the big sword he carries on his back.
   'sheepshead': [
@@ -2198,11 +2108,6 @@ const ZEUS_IN_THE_STAFF: Stroke[] = [
   shadow(62, 186, 44),
 ]
 
-/** The ring trim down the front edge of Pedro's disguise cape, a ring every 8. */
-const PEDRO_RINGS = [62, 70, 78, 86, 94, 102, 110, 118, 126, 134, 142]
-  .map((y) => circle(88 + (y - 56) * 0.021, y, 3))
-  .join(' ')
-
 /**
  * Pedro's fedora from the suit days, dark, the crown pinched at the front
  * and the brim turned down, a plain band round it.
@@ -2391,9 +2296,6 @@ const CRACKER_BREAK =
 /** The right half of the broken shield, pushed a little apart. */
 const CRACKER_HALF_APART = 'translate(8 2) rotate(3 94 152)'
 
-/** Judge's helmet split in two, the back half tipped over onto its side. */
-const JUDGE_HELMET_TIPPED = 'translate(2 8) rotate(30 126 166)'
-
 /** Electricity crackling round Niji's near earphone (the accent). */
 const NIJI_CRACKLE: Stroke = {
   d: 'M16 96 l11 8 l-7 5 l12 9 M12 148 l12 -3 l-4 8 l13 -2 M82 104 l-9 8 l8 4 l-10 10 M84 150 l-10 3 l6 6 l-11 3',
@@ -2507,7 +2409,10 @@ export const wholeCakeRedrawn: Redrawings = {
       chapter: 1052,
       value: [
         ...RYOKUGYU_FLOWER,
-        ...moved(softened(RYOKUGYU_COAT), 'translate(16 50) scale(0.8)'),
+        ...moved(
+          softened(wholeCakeArt.ryokugyu.slice(0, -1)),
+          'translate(24 54) scale(0.7)',
+        ),
         shadow(80, 190, 52),
       ],
     },
@@ -2592,7 +2497,7 @@ export const wholeCakeRedrawn: Redrawings = {
       episode: 1119,
       chapter: 1085,
       value: [
-        ...softened(IM_ON_THE_THRONE),
+        ...softened(wholeCakeArt.im),
         {
           d: 'M108 138 C136 140 152 124 148 98 C145 78 142 60 150 38 M112 146 C142 148 160 126 156 98 C153 78 152 60 154 40 M146 42 L152 24 L159 44 Z',
           role: 'accent',
@@ -2638,47 +2543,32 @@ export const wholeCakeRedrawn: Redrawings = {
     { episode: 1021, chapter: 1006, value: INUARASHI_ON_THE_SWORD },
   ],
 
-  // His Totto Land disguise: a dark cape, floor length and high in the
-  // collar, hatched all over, its front edge trimmed with a row of rings,
-  // on the same bough. A mink in the street knows him in it all the same
-  // at 786 (ch. 827). Then his fedora from the suit days, dark, the
-  // crown pinched at the front and the brim turned down, a plain band round
-  // it; he wears it with his suit to the meeting at 828 (ch. 858). Then the
-  // same fedora knocked over on the ground, two wisps of smoke rising behind
-  // it: he blows himself up to free the Sunny, and Nami says he gave his life
-  // for them at 850 (ch. 878). No hat is seen after the blast; it stands for
-  // him.
+  // The high ringed collar gives way to the fedora. After the explosion only the fallen hat remains.
   'pedro': [
     {
       episode: 786,
       chapter: 827,
       value: [
-        ...wholeCakeArt.pedro.slice(0, 1),
+        ...wholeCakeArt.pedro,
         {
-          d: 'M68 54 C58 58 50 64 46 74 C42 100 38 126 34 150 C46 154 58 148 70 152 C80 155 92 150 104 153 C114 155 122 150 128 150 C124 126 120 100 116 74 C112 64 104 58 94 54',
+          d: 'M54 144L59 177M62 145L66 169M112 143L106 177M102 145L98 169M48 154H68M96 154H116M46 162H64M100 162H120',
         },
-        { d: `${ellipse(81, 36, 16, 5)} M65 36 L68 56 M97 36 L94 56` },
-        {
-          d: 'M67 40 l6 -4 M68 46 l12 -8 M69 52 l18 -12 M80 54 l14 -9',
-          role: 'ambient',
-        },
-        {
-          d: 'M84 56 C84.5 90 85.5 120 86 152 M92 56 C92.5 90 93.5 120 94 152',
-        },
-        { d: PEDRO_RINGS, role: 'accent' },
-        {
-          d: 'M48 80 l30 -15 M45 100 l35 -18 M42 120 l38 -20 M39 140 l41 -21 M52 150 l28 -14',
-          role: 'ambient',
-        },
-        {
-          d: 'M98 74 l14 -10 M99 92 l16 -11 M100 110 l18 -12 M100 128 l20 -14 M101 146 l22 -15',
-          role: 'ambient',
-        },
-        { d: 'M60 62 C56 90 54 120 52 150', role: 'soft' },
-        ...wholeCakeArt.pedro.slice(-1),
       ],
     },
-    { episode: 828, chapter: 858, value: PEDRO_FEDORA },
+    {
+      episode: 828,
+      chapter: 858,
+      value: [
+        ...moved(
+          wholeCakeArt.pedro.slice(0, -1),
+          'translate(16 39) scale(0.8)',
+        ),
+        {
+          d: 'M37 48L45 13L78 21L113 12L123 48M34 38L123 37M9 47Q80 53 150 45L122 63L31 62Z',
+        },
+        shadow(80, 188, 49),
+      ],
+    },
     {
       episode: 850,
       chapter: 878,
@@ -3197,43 +3087,18 @@ export const wholeCakeRedrawn: Redrawings = {
     },
   ],
 
-  // The helmet split in two (the accent), the back half tipped over on its
-  // side, and the spear shattered: the shaft snapped in two and the head
-  // lying apart. Big Mom shatters his spear and her Zeus's lightning breaks
-  // off his helmet in ch. 871 p. 10-12. Episode 841 shows the spear broken
-  // and the strike; the broken helmet opens episode 842, so the stage dates
-  // from 842, the later of the two.
+  // The helmet splits and the spear snaps under Big Mom’s attack.
   'vinsmoke-judge': [
     {
       episode: 842,
       chapter: 871,
       value: [
+        ...wholeCakeArt['vinsmoke-judge'].slice(0, -2),
         {
-          d: 'M26 140 C26 112 46 92 68 92 L64 102 L72 112 L64 122 L72 132 L66 144 L70 166 C62 166 56 165 50 164 L48 146 C40 142 32 142 26 146 Z',
-          role: 'accent',
+          d: 'M35 83V58Q39 15 74 16L66 32L78 44L65 56L75 76L51 68ZM87 18Q129 20 133 59L130 87L112 70L86 78L78 57L91 45L78 31ZM35 57H65M81 57H132M35 68L12 50L23 51L6 18L42 37M132 68L149 50L138 51L154 18L124 37',
         },
-        {
-          d: 'M72 92 C94 92 114 112 114 140 C114 150 118 156 126 162 C108 167 90 167 74 166 L70 144 L76 132 L68 122 L76 112 L68 102 Z',
-          role: 'accent',
-          transform: JUDGE_HELMET_TIPPED,
-        },
-        { d: 'M26 140 C40 144 52 145 66 145', role: 'soft' },
-        { d: 'M30 160 l6 -8 M36 162 l8 -10 M43 164 l5 -6', role: 'ambient' },
-        {
-          d: 'M102 108 l7 -4 M108 122 l7 -4 M110 136 l7 -4',
-          role: 'ambient',
-          transform: JUDGE_HELMET_TIPPED,
-        },
-        ...moved(
-          JUDGE_SPEAR_HEAD,
-          'translate(96 182) rotate(-6) scale(0.6) translate(-96 -100)',
-        ),
-        {
-          d: 'M-24 97 H30 L34 100 L30 103 H-24 Z M44 97 L48 100 L44 103 H96 V97 Z',
-          transform:
-            'translate(18 180) rotate(4) scale(0.6) translate(-24 -100)',
-        },
-        shadow(80, 186, 68),
+        { d: 'M9 178L55 161L48 172L18 183ZM68 160L74 166L142 137L139 130Z' },
+        shadow(80, 188, 49),
       ],
     },
   ],

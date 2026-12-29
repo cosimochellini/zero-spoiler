@@ -796,33 +796,24 @@ export const fishManIslandArt = {
     },
     shadow(89.4, 181.2, 60),
   ],
-  // The sheer face of the Red Line rising out of the frame, its far side
-  // hatched, the holds he gouged with his bare hands climbing it in his
-  // colour, and a broken shackle lying open at its foot with its chain: the
-  // climb and the freed slaves, as Hancock tells them. No sun: that is the
-  // crew's mark.
+  // Tiger. The striped head wrap, curled side locks, flat nose and long forked beard.
   'fisher-tiger': [
-    { d: 'M106 -4 L112 30 L104 64 L112 98 L104 128 L110 156' },
-    { d: 'M-4 152 C34 150 76 156 110 156 L164 146' },
     {
-      d: 'M116 24 l18 -10 M114 56 l20 -11 M118 88 l20 -11 M114 118 l20 -11 M116 146 l18 -10 M144 30 l16 -9 M144 66 l16 -9 M146 100 l14 -8',
-      role: 'ambient',
+      d: 'M30 79Q17 22 74 16Q132 10 132 75L121 60Q77 43 35 65ZM32 40Q74 16 127 39M27 53Q77 29 131 52',
     },
     {
-      d: 'M-4 40 L18 36 L28 42 L50 38 M40 106 L60 102 L72 108 L96 104',
-      role: 'soft',
-    },
-    {
-      d: 'M58 140 l4 -9 M64 141 l4 -9 M70 142 l4 -9 M76 116 l4 -9 M82 117 l4 -9 M88 118 l4 -9 M50 90 l4 -9 M56 91 l4 -9 M62 92 l4 -9 M74 64 l4 -9 M80 65 l4 -9 M86 66 l4 -9 M52 38 l4 -9 M58 39 l4 -9 M64 40 l4 -9 M74 14 l4 -9 M80 15 l4 -9 M86 16 l4 -9',
+      d: 'M33 78L23 67Q4 64 12 88L23 104Q6 98 12 120L30 138L26 124L45 144L40 113M127 78L138 64Q157 67 147 91L140 103Q156 97 149 121L130 138L135 122L113 145L120 112',
       role: 'accent',
     },
     {
-      d: 'M62 170 C54 156 26 156 20 170 C14 184 30 194 52 190 L50 183 C34 186 26 180 30 172 C34 164 52 164 56 172 Z',
+      d: 'M37 67L43 106L60 118L80 111L101 118L117 106L123 65M69 76L60 94L79 99L99 94L90 77',
     },
-    { d: 'M38 158 v6 M24 166 l4 4', role: 'soft' },
-    { d: 'M64 166 h12 a4 4 0 0 1 0 8 h-12 a4 4 0 0 1 0 -8 Z M76 170 H96' },
-    { d: 'M100 174 a4 4 0 0 1 -4 -4 a4 4 0 0 1 4 -4 h6', role: 'soft' },
-    { d: 'M-4 196 C60 190 120 190 164 194', role: 'ambient', dashed: true },
+    { d: 'M44 109Q68 145 116 109L111 148L91 179L80 152L64 180L50 149Z' },
+    {
+      d: 'M41 44L45 33M56 39L60 28M74 36L76 25M93 36L91 25M109 39L106 31M19 77L29 91M138 85L145 74M59 132L67 158M72 133L74 147M96 131L92 160M103 128L100 143',
+      role: 'soft',
+    },
+    shadow(80, 188, 49),
   ],
   // His plain silver trident at a slant, the three prongs curving up out of
   // a collar in his colour, and the belt he slings it on looped round the
