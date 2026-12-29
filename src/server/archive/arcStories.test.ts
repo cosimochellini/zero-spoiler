@@ -274,7 +274,6 @@ describe('an arc page’s stories', () => {
       'Before the Great Sept',
       [
         'The broken promise',
-        'On Baelor’s statue',
         'No mercy',
         'Ice',
         'Held back in the crowd',
@@ -286,7 +285,6 @@ describe('an arc page’s stories', () => {
       'Davanti al Grande Tempio',
       [
         'La promessa infranta',
-        'Sulla statua di Baelor',
         'Nessuna pietà',
         'Ghiaccio',
         'Trattenuta tra la folla',
@@ -294,12 +292,13 @@ describe('an arc page’s stories', () => {
       ],
     ],
   ] as const)(
-    'tells a Game of Thrones scene seven chronicles title apart once (%s)',
+    'tells a Game of Thrones scene six chronicles title apart once (%s)',
     (locale, shown, others) => {
       // Episode 9 and chapter 66, Arya V (Game of Thrones Wiki, "Baelor";
       // Ice and Fire Wiki, Arya V): Eddard confesses before the Great Sept
       // of Baelor and Ser Ilyn beheads him. Eddard's telling is the first
-      // filed; Sansa, Arya, Joffrey, Ilyn, Yoren and Cersei tell it too. A
+      // filed; Sansa, Joffrey, Ilyn, Yoren and Cersei tell it too. Arya's
+      // telling stands apart: it adds her climb onto Baelor's statue. A
       // book reader has no season page, so the home page gathers it there.
       const storiesOf = (bookmark: NonNullable<Bookmark>): ArcStory[] => {
         const r = readerFor(THRONES, bookmark, locale)
@@ -314,7 +313,6 @@ describe('an arc page’s stories', () => {
           [
             'eddard-stark',
             'sansa-stark',
-            'arya-stark',
             'cersei-lannister',
             'joffrey-baratheon',
             'ilyn-payne',

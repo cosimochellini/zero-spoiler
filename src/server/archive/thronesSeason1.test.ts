@@ -1232,27 +1232,27 @@ describe('the season’s leads', () => {
       1,
       [
         'eddard-stark',
-        'jon-snow',
         'sansa-stark',
-        'catelyn-stark',
         'cersei-lannister',
+        'jon-snow',
+        'catelyn-stark',
         'joffrey-baratheon',
       ],
     ],
     [
       'episode',
       10,
-      // Robb passes Jon once Othell's season 1 stories, which the show no
-      // longer tells, stop naming Jon (#2514), and Joffrey falls behind
-      // Catelyn and Robb once the scenes several chronicles tell count once
+      // Robb passed Jon once Othell's season 1 stories, which the show no
+      // longer tells, stopped naming Jon (#2514); he falls back behind Jon
+      // and Catelyn once the scenes several chronicles tell count once
       // (#2527).
       [
         'eddard-stark',
         'tyrion-lannister',
-        'catelyn-stark',
-        'robb-stark',
         'joffrey-baratheon',
         'jon-snow',
+        'catelyn-stark',
+        'robb-stark',
       ],
     ],
     ['chapter', 2, ['eddard-stark', 'bran-stark', 'jon-snow', 'robb-stark']],
@@ -1268,8 +1268,8 @@ describe('the season’s leads', () => {
         'eddard-stark',
         'bran-stark',
         'jon-snow',
-        'robb-stark',
         'daenerys-targaryen',
+        'robb-stark',
         'jorah-mormont',
       ],
     ],
@@ -1278,11 +1278,11 @@ describe('the season’s leads', () => {
       10,
       [
         'eddard-stark',
-        'bran-stark',
         'joffrey-baratheon',
+        'bran-stark',
         'jon-snow',
         'cersei-lannister',
-        'robb-stark',
+        'sansa-stark',
       ],
     ],
   ])(
