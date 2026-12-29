@@ -358,7 +358,7 @@ export const waterSevenArt = {
     ...SEA.slice(1),
   ],
 
-  // Swept hair, wide striped lapels and Tyrannosaurus in the breast pocket.
+  // Tyrannosaurus in the jacket pocket (ep. 230).
   'iceburg': [
     {
       d: 'M36 89L21 48L37 51L24 29L47 34Q90 2 129 31L143 55L130 54L121 91L112 57L85 48L95 61L72 52L54 59L45 77',
@@ -366,9 +366,7 @@ export const waterSevenArt = {
     {
       d: 'M43 69L44 107L64 137L90 143L115 121L119 76M41 84Q22 73 32 102L45 112M120 82Q141 68 128 102L118 110',
     },
-    {
-      d: 'M51 76L71 82L58 85M92 81L110 74L103 84M81 78L73 100H85M60 111Q79 105 98 110Q80 124 60 111Z',
-    },
+    { d: 'M81 78L73 100H85' },
     {
       d: 'M51 119L10 132L31 145L21 151L57 177L39 132L78 172L100 139M128 123L151 131L142 141M99 155Q125 163 151 151L146 175H103Z',
     },

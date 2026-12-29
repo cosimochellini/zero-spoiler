@@ -241,7 +241,7 @@ const HODY_UNCAPPED: Stroke[] = [
   ...HODY_MANE,
 ]
 
-// Drooping forelock, ringed eyes and a whirl of beard.
+// Drooping forelock, pointed ears and a whirl of beard.
 const CARIBOU_HEAD: Stroke[] = [
   {
     d: 'M33 116L8 156L24 100L11 111Q24 85 23 57Q31 10 84 26Q144 8 140 79L151 108L136 99L151 155L117 127',
@@ -253,11 +253,9 @@ const CARIBOU_HEAD: Stroke[] = [
   {
     d: 'M35 90L11 73L22 104L38 110L49 136L80 151L111 136L122 110L138 104L149 73L125 90M36 83L48 54L59 59M94 55L109 47L124 81',
   },
+  { d: 'M81 90L73 102H88' },
   {
-    d: `${circle(55, 81, 14)} ${circle(55, 81, 7)} ${circle(105, 81, 14)} ${circle(105, 81, 7)} M55 81h0M105 81h0M81 90L73 102H88`,
-  },
-  {
-    d: 'M43 101Q75 127 119 100Q84 175 43 101ZM66 125Q95 120 65 150Q51 158 45 147Q65 144 66 125',
+    d: 'M71 145Q42 159 32 132L48 137L40 120L60 133M106 138L125 119L120 136L139 132L117 149',
   },
   { d: 'M89 146Q65 153 85 171Q111 184 111 151Q107 162 95 158Q86 155 104 144' },
 ]
@@ -303,6 +301,7 @@ export const fishManIslandArt = {
     },
   ],
 
+  // Forelock, pointed ears and spiral beard (ep. 519).
   'caribou': [...CARIBOU_HEAD, shadow(80, 188, 47)],
   // His shovel stood upright with its blade in the ground: the grip, the long
   // wooden handle, the collar and the pointed blade in his colour, its tread

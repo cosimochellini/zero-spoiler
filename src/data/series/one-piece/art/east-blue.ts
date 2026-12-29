@@ -792,18 +792,16 @@ const TASHIGI_HEAD: Stroke[] = [
   },
 ]
 
-// Five spikes, sun mark and a projecting octopus mouth.
+// Five spikes, sun mark and suction cups.
 const HATCHAN_HEAD: Stroke[] = [
   { d: 'M24 96L7 56L39 69L29 24L61 49L79 6L96 48L131 22L122 68L152 53L136 94' },
-  {
-    d: 'M28 90Q6 136 52 146Q83 159 120 141Q151 127 133 87M35 101Q49 86 63 100Q47 116 35 101ZM98 100Q110 86 125 101Q114 116 98 100ZM49 97V105M111 97V105',
-  },
+  { d: 'M28 90Q6 136 52 146Q83 159 120 141Q151 127 133 87' },
   {
     d: `${circle(80, 76, 11)} M80 56V61M80 91V96M60 76H65M95 76H100M66 62L69 65M91 87L94 90M66 90L69 87M91 65L94 62`,
     role: 'accent',
   },
   {
-    d: `M70 111Q75 121 58 131M92 111Q96 118 103 131${ellipse(80, 139, 25, 17)} ${ellipse(80, 139, 15, 9)}`,
+    d: `M23 122Q-5 147 16 172L36 141M137 122Q165 147 144 172L124 141 ${circle(15, 143, 4)} ${circle(17, 155, 4)} ${circle(145, 143, 4)} ${circle(143, 155, 4)}`,
   },
   {
     d: 'M34 119L43 114M40 124L50 118M113 115L124 122M109 121L118 128',
@@ -885,12 +883,11 @@ export const eastBlueArt = {
     },
   ],
 
+  // Cowgirl hat over freckled cheeks (ep. 1).
   'alvida': [
     ...ALVIDA_HAT,
-    {
-      d: 'M33 79Q-6 164 83 169Q164 161 128 77M44 89L68 97L54 100ZM92 97L117 88L106 100ZM72 108Q81 98 90 108',
-    },
-    { d: 'M49 121Q79 144 114 116Q87 165 49 121ZM63 132L102 129' },
+    { d: 'M33 79Q-6 164 83 169Q164 161 128 77' },
+    { d: 'M55 160L44 178L80 168L113 178L101 163' },
     {
       d: `${circle(39, 110, 2)} ${circle(50, 114, 2)} ${circle(36, 121, 2)} ${circle(119, 108, 2)} ${circle(128, 115, 2)} ${circle(119, 120, 2)}`,
     },
@@ -937,16 +934,14 @@ export const eastBlueArt = {
     ...SEA.slice(1),
   ],
 
-  // The mushroom cut and cleft chin before Marine training.
+  // Mushroom haircut and cleft chin (ep. 2).
   'helmeppo': [
     { d: 'M19 93Q6 21 75 19Q143 11 143 92Q77 102 19 93Z' },
     {
       d: 'M32 96Q28 138 61 149Q63 167 80 157Q97 167 99 149Q131 139 128 96M80 157V149M30 102Q7 91 20 119L34 125M130 102Q153 91 140 119L126 125',
     },
-    {
-      d: 'M46 104L66 109Q55 117 46 104M94 109L114 104Q105 117 94 109M78 105L71 122H85',
-    },
-    { d: 'M49 125Q78 147 110 121Q89 157 49 125Z', role: 'accent' },
+    { d: 'M78 105L71 122H85' },
+    { d: 'M18 90Q76 99 143 89L142 96Q79 106 19 96Z', role: 'accent' },
     {
       d: 'M31 84Q29 59 40 46M45 88L49 61M59 89L62 67M77 88V59M95 90L92 62M112 85L107 51M129 83L124 58',
       role: 'ambient',
@@ -1063,7 +1058,7 @@ export const eastBlueArt = {
     { d: 'M54 113 V157 M70 113 V157', role: 'soft' },
     { d: 'M-4 160 H164', role: 'ambient', dashed: true },
   ],
-  // Foosha Village ponytail and cigarette, before the temple scar.
+  // Ponytail and cigarette in Foosha Village (ep. 4).
   'benn-beckman': [
     {
       d: 'M112 44Q133 13 150 38Q132 42 142 79L130 67L133 89L118 74M39 95Q15 63 22 28L38 37L33 17L55 28Q76 5 103 25L122 23L116 36Q135 51 115 96',
@@ -1071,9 +1066,7 @@ export const eastBlueArt = {
     {
       d: 'M39 91L45 59L59 52L67 62L81 48L105 54L115 100L105 134L81 157L60 151L41 124ZM37 91Q14 79 27 110L40 118',
     },
-    {
-      d: 'M49 81L71 88M90 86L109 76M51 88L68 93L60 94M93 91L108 84L101 91M81 86L75 110L85 112M56 124Q78 127 95 120M68 134H81',
-    },
+    { d: 'M81 86L75 110L85 112' },
     { d: 'M61 124L16 141L19 148L64 130ZM26 138L29 144', role: 'accent' },
     { d: 'M10 133Q23 121 9 111Q2 104 13 92M52 144L40 169M99 142L108 163' },
     {
@@ -1947,6 +1940,7 @@ export const eastBlueArt = {
     shadow(80, 188, 51),
   ],
 
+  // Five spikes, sun mark and suction cups (ep. 31).
   'hatchan': [...HATCHAN_HEAD, shadow(80, 188, 47)],
   // His karate gi laid out front on: short sleeves with their cuffs, the
   // lapels crossed, the far side hatched, and the black belt round the waist
@@ -2317,9 +2311,7 @@ export const eastBlueRedrawn: Redrawings = {
         {
           d: 'M43 80Q40 137 80 151Q122 136 117 78M43 81Q24 124 48 162M115 79Q139 118 114 163',
         },
-        {
-          d: 'M51 99Q62 89 73 100Q60 113 51 99ZM87 100Q99 89 109 99Q100 112 87 100ZM62 96V103M98 96V103M79 105L76 116H82M65 125Q80 131 95 124Q77 142 65 125Z',
-        },
+        { d: 'M35 89Q22 103 34 121M124 84Q137 95 126 116M75 99L71 113L81 112' },
         { d: 'M55 139Q79 187 107 139' },
         shadow(80, 188, 47),
       ],
@@ -3056,7 +3048,7 @@ export const eastBlueRedrawn: Redrawings = {
           role: 'accent',
         },
         {
-          d: 'M36 106L47 135L66 152Q68 168 81 158Q96 168 98 152L117 134L124 105M81 158V149M80 105L73 120L86 119M62 131L101 129',
+          d: 'M36 106L47 135L66 152Q68 168 81 158Q96 168 98 152L117 134L124 105M81 158V149M80 105L73 120L86 119',
         },
         {
           d: 'M47 48L59 33M68 41L77 30M87 41L95 32M126 58L138 93',

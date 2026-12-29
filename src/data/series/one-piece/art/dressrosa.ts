@@ -469,7 +469,7 @@ const DONQUIXOTE_ROSINANTE_HEAD: Stroke[] = [
   },
 ]
 
-// Kabuki cheeks and lips framed by the flaring locks.
+// Kabuki cheek paint framed by the flaring locks.
 const KANJURO_HEAD: Stroke[] = [
   {
     d: 'M39 105L9 119L24 85L5 92L20 59L9 57Q31 5 82 19Q131 7 151 56L140 56L156 93L136 85L151 120L121 105',
@@ -477,20 +477,15 @@ const KANJURO_HEAD: Stroke[] = [
   {
     d: 'M80 44Q60 68 40 63L42 112Q50 141 80 148Q110 141 118 112L120 63Q100 68 80 44ZM42 109L15 166L41 155L38 178L65 143M118 109L145 166L119 155L122 178L95 143',
   },
-  {
-    d: 'M49 72Q62 65 71 82M89 82Q98 65 111 72M48 83L71 90L58 91ZM89 90L112 83L102 91ZM80 89L74 108H86',
-  },
-  {
-    d: 'M49 98L62 101L56 112ZM111 98L98 101L104 112ZM61 122L75 115L81 119L87 115L99 122Q81 142 61 122ZM70 123H90',
-    role: 'accent',
-  },
+  { d: 'M49 72Q62 65 71 82M89 82Q98 65 111 72M80 89L74 108H86' },
+  { d: 'M49 98L62 101L56 112ZM111 98L98 101L104 112Z', role: 'accent' },
   {
     d: 'M23 63L47 36M29 81L39 70M55 50L71 30M94 34L109 51M116 37L136 63M123 76L132 92M31 149L42 129M119 129L129 149',
     role: 'ambient',
   },
 ]
 
-// Plumed tricorne, long locks and wide eyes before Hakuba.
+// Plumed tricorne and long locks before Hakuba.
 const CAVENDISH_HAT: Stroke[] = [
   {
     d: 'M9 55L37 62Q78 8 123 61L151 51L128 90Q81 71 31 90ZM19 65L37 78Q83 59 123 78L143 62',
@@ -863,10 +858,11 @@ export const dressrosaArt = {
     shadow(80, 192, 62),
   ],
 
+  // Plumed tricorne and flowing hair (ep. 634).
   'cavendish': [
     ...CAVENDISH_HAT,
     {
-      d: 'M53 109Q60 98 71 106Q64 118 53 109M89 106Q99 98 108 109Q96 118 89 106M62 105V110M98 105V110M68 131Q81 135 93 128',
+      d: 'M20 115Q15 135 23 146M139 113Q146 130 136 148M54 147L46 161M108 145L115 160',
     },
     shadow(80, 188, 47),
   ],
@@ -1651,6 +1647,7 @@ export const dressrosaArt = {
     shadow(80, 160, 54),
   ],
 
+  // Kabuki cheek paint and flaring hair (ep. 691).
   'kanjuro': [...KANJURO_HEAD, shadow(80, 188, 47)],
 
   'donquixote-rosinante': [...DONQUIXOTE_ROSINANTE_HEAD, shadow(80, 188, 47)],
@@ -2788,7 +2785,7 @@ export const dressrosaRedrawn: Redrawings = {
       value: [
         ...softened(CAVENDISH_HAT),
         {
-          d: 'M50 97L73 109L61 112ZM87 109L110 97L99 112ZM55 117Q80 139 105 117Q80 171 55 117ZM64 131Q80 142 96 131',
+          d: 'M8 135Q77 90 151 94Q91 101 8 135ZM5 150Q56 123 106 120',
           role: 'accent',
         },
         {

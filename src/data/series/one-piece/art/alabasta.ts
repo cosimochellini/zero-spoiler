@@ -373,7 +373,7 @@ const MR_3_HEAD: Stroke[] = [
   {
     d: 'M42 106L74 110Q73 129 51 121ZM86 110L118 106L109 121Q86 129 86 110ZM74 112H86M56 112L63 117M102 112L96 117',
   },
-  { d: 'M78 118L69 133L84 130M58 139Q81 148 103 135Q88 162 58 139Z' },
+  { d: 'M78 118L69 133L84 130' },
   {
     d: 'M43 90L60 76M52 80L64 74M63 84L75 75M81 85L91 74M98 82L106 77',
     role: 'ambient',
@@ -745,6 +745,7 @@ export const alabastaArt = {
     ...SEA.slice(1),
   ],
 
+  // Number three topknot and narrow glasses (ep. 70).
   'mr-3': [...MR_3_HEAD, shadow(80, 188, 47)],
 
   // Her wide-brimmed hat in 3/4, the crown standing on the brim and the
@@ -871,7 +872,7 @@ export const alabastaArt = {
     ...SEA.slice(1),
   ],
 
-  // Fur hood around the cylindrical tin jaw.
+  // Fur hood and tin jaw (ep. 79).
   'wapol': [
     {
       d: 'M18 127Q-2 118 12 94Q-2 70 19 63Q9 41 36 36Q37 12 63 22Q78 1 98 21Q123 11 126 36Q150 37 142 63Q162 73 148 97Q162 114 142 126',
@@ -879,9 +880,7 @@ export const alabastaArt = {
     {
       d: 'M30 99Q20 42 78 40Q137 39 130 101M31 76L51 51L55 70L81 47L101 68L108 53L131 77',
     },
-    {
-      d: 'M45 77L68 85Q50 96 45 77M92 85L116 77Q111 96 92 85M69 94Q80 78 91 94Q79 102 69 94Z',
-    },
+    { d: 'M69 94Q80 78 91 94Q79 102 69 94Z' },
     {
       d: 'M19 91Q78 121 141 91V143Q80 184 19 143ZM19 119Q80 152 141 119M36 99V127M55 104V132M80 107V135M105 104V132M124 99V127',
     },
@@ -990,7 +989,7 @@ export const alabastaArt = {
     ...SEA.slice(1),
   ],
 
-  // Small sunglasses high on her forehead, long hair and laughter lines.
+  // Small sunglasses and laughter lines (ep. 82).
   'kureha': [
     {
       d: 'M81 28Q46 1 24 48Q10 78 18 115L7 172L34 151L29 175L63 133M81 28Q118 4 137 51Q151 88 139 120L153 172L127 150L133 175L102 134',
@@ -1001,11 +1000,9 @@ export const alabastaArt = {
       role: 'accent',
     },
     {
-      d: 'M49 80L69 87L57 89M95 85L114 77L106 86M75 85L61 111L86 105M48 93L57 96M103 91L114 88M50 99L56 102M104 97L111 94',
+      d: 'M75 85L61 111L86 105M48 93L57 96M103 91L114 88M50 99L56 102M104 97L111 94',
     },
-    {
-      d: 'M58 115Q92 122 109 99Q89 151 58 115ZM70 123Q88 127 102 112M73 136L88 139',
-    },
+    { d: 'M55 115L64 130M108 104L100 124M74 139L87 143' },
     {
       d: 'M33 71L27 125M39 119L35 137M131 77L133 111M124 115L130 137M53 60L58 65M99 62L104 57',
       role: 'ambient',
@@ -1031,7 +1028,7 @@ export const alabastaArt = {
     shadow(80, 170, 45),
   ],
 
-  // Cross-shaped hair beneath the top hat, moustache and goatee.
+  // Top hat over cross-shaped hair (ep. 85).
   'hiluluk': [
     {
       d: 'M48 62L41 18Q81 6 119 18L112 62M41 18Q79 32 119 18M12 55Q80 67 147 55Q120 84 12 55Z',
@@ -1040,11 +1037,9 @@ export const alabastaArt = {
     {
       d: 'M49 70L7 65L15 79L5 86L19 92L8 104L49 98M111 70L153 65L145 79L155 86L141 92L152 104L111 98',
     },
+    { d: 'M47 72L55 128L80 156L107 128L113 72M78 90L66 112L86 110' },
     {
-      d: 'M47 72L55 128L80 156L107 128L113 72M51 83L71 91L59 94M109 83L89 91L101 94M78 90L66 112L86 110',
-    },
-    {
-      d: 'M79 115Q60 105 35 130L68 125L79 117L91 126L127 130Q104 111 79 115ZM67 134H94M69 142L77 173L82 160L87 173L93 141',
+      d: 'M79 115Q60 105 35 130L68 125L79 117L91 126L127 130Q104 111 79 115ZM69 142L77 173L82 160L87 173L93 141',
     },
     {
       d: 'M96 35L107 29M97 44L108 38M27 77L40 81M125 86L141 80',

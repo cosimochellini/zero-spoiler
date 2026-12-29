@@ -609,9 +609,7 @@ const SHIRYU_HEAD: Stroke[] = [
   {
     d: 'M34 87L40 133L57 168L102 168L122 133L127 87M34 91Q7 82 14 116Q18 133 39 127M126 91Q154 82 146 116Q142 133 122 127',
   },
-  {
-    d: 'M45 93L65 97L57 100ZM115 93L95 97L103 100ZM72 93L63 115Q81 122 96 115L88 93M50 124Q77 136 111 123M62 135Q77 140 92 135M71 154H92',
-  },
+  { d: 'M72 93L63 115Q81 122 96 115L88 93M71 154H92' },
   {
     d: 'M95 128L141 141Q151 150 140 155L93 136ZM133 140L130 150',
     role: 'accent',
@@ -622,7 +620,7 @@ const SHIRYU_HEAD: Stroke[] = [
   },
 ]
 
-// Headphones, lightning hairline and piano-key grin.
+// Headphones, lightning hairline and flared jaw.
 const SCRATCHMEN_APOO_HEAD: Stroke[] = [
   { d: 'M19 84Q6 12 80 13Q154 12 141 84M28 79Q18 23 80 23Q142 23 132 79' },
   {
@@ -632,14 +630,10 @@ const SCRATCHMEN_APOO_HEAD: Stroke[] = [
     d: 'M33 82Q7 71 8 103Q9 130 35 116ZM127 82Q153 71 152 103Q151 130 125 116ZM20 85V113M140 85V113',
     role: 'accent',
   },
+  { d: 'M32 113L23 143Q80 192 137 143L128 113' },
+  { d: 'M52 45L65 32L72 41L80 27L88 41L95 32L108 45' },
   {
-    d: 'M32 113L23 143Q80 192 137 143L128 113M44 83L70 93L52 95ZM90 93L116 83L108 95ZM80 91L73 104H87',
-  },
-  {
-    d: 'M39 102Q80 132 121 102L127 137Q80 168 33 137ZM38 119Q80 145 122 119M47 109L43 142M59 114L56 147M73 117L72 151M87 117L88 151M101 114L104 147M113 109L117 142',
-  },
-  {
-    d: 'M51 114L50 125M64 119V130M94 119V130M108 114L109 125',
+    d: 'M14 93L18 88M14 102L18 97M14 111L18 106M145 94L149 89M145 103L149 98M144 112L148 107',
     role: 'ambient',
   },
 ]
@@ -932,9 +926,10 @@ export const summitWarArt = {
   // grows his fur from 1009 to 1021; both in `summitWarRedrawn`.
   'bepo': BEPO,
 
+  // Headphones and lightning hairline (ep. 392).
   'scratchmen-apoo': [...SCRATCHMEN_APOO_HEAD, shadow(80, 188, 47)],
 
-  // Six triangles above the eyes, long hair and the cross at his throat.
+  // Six brow marks and the cross at his throat (ep. 392).
   'basil-hawkins': [
     {
       d: 'M80 21C51 4 26 31 25 73L8 167L25 153L25 174L49 142L45 163L62 139M80 21C119 4 136 42 134 87L153 171L133 151L137 177L108 145L115 170L98 139',
@@ -946,9 +941,7 @@ export const summitWarArt = {
       d: 'M50 71L51 54L56 70ZM60 72L63 52L67 73ZM70 74L74 57L75 75ZM85 75L86 57L90 74ZM93 73L97 52L100 72ZM104 70L109 54L110 71Z',
       role: 'accent',
     },
-    {
-      d: 'M50 81L71 85Q58 92 50 81M89 85L110 81Q102 92 89 85M61 84V87M99 84V87M80 86L76 105L82 107M69 118Q80 115 91 118',
-    },
+    { d: 'M80 86L76 105L82 107' },
     {
       d: 'M73 149H87L84 156L93 153V167L84 164L87 172H73L76 164L67 167V153L76 156Z',
     },
@@ -1283,6 +1276,7 @@ export const summitWarArt = {
     shadow(80, 184, 38),
   ],
 
+  // Jailer cap and cigar behind the bars (ep. 445).
   'shiryu': [
     ...moved(SHIRYU_HEAD, 'translate(14 16) scale(0.83)'),
     {

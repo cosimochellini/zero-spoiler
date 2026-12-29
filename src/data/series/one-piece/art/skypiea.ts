@@ -353,7 +353,7 @@ const MARCO_IN_FLIGHT: Stroke[] = [
   shadow(80, 188, 47),
 ]
 
-// Jaya grin and the scar above his right eye.
+// Jaya coat and the scar above his right eye.
 const BELLAMY_HEAD: Stroke[] = [
   {
     d: 'M31 102L11 77L24 75L8 50L30 54L19 25L47 37L47 13L69 27L86 7L93 29L125 12L119 38L148 26L134 55L154 51L132 92L118 66L103 60L98 69L77 55L65 67L45 59Z',
@@ -362,9 +362,9 @@ const BELLAMY_HEAD: Stroke[] = [
     d: 'M31 92L37 133L64 164L95 167L125 138L132 86M31 94Q7 86 21 117L35 124M131 94Q154 86 140 117L127 124',
   },
   { d: 'M35 73L65 87M43 69L39 81M54 75L50 86', role: 'accent' },
-  { d: 'M45 89L71 97L56 100ZM90 97L116 85L106 99ZM80 89L71 111L88 109' },
+  { d: 'M80 89L71 111L88 109' },
   {
-    d: 'M42 110Q75 130 119 105Q89 177 42 110ZM52 125Q79 141 107 123M66 119L68 131M91 117L90 130',
+    d: 'M41 143L16 136L33 156L23 166L59 174M119 148L148 132L132 157L142 170L99 176',
   },
   {
     d: 'M33 51L42 57M59 33L67 49M81 28L81 42M113 43L105 54M134 63L125 71',
@@ -501,6 +501,7 @@ export const skypieaArt = {
     shadow(64, 186, 30),
   ],
 
+  // Jaya coat and brow scar (ep. 146).
   'bellamy': [...BELLAMY_HEAD, shadow(80, 188, 47)],
 
   // The castle he lives in, which is a plywood board: onion domes painted on
