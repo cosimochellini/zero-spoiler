@@ -136,6 +136,8 @@ export const THRONES_ITALIAN_TITLES = {
   'boros-blount': characters('Boros Blount'),
   'mandon-moore': characters('Mandon Moore'),
   'arys-oakheart': characters('Arys Oakheart'),
+  // #2507, filed for his Kingsguard seat.
+  'preston-greenfield': characters('Preston Greenfield'),
   'lancel-lannister': 'Casa Lannister#Lancel Lannister',
   'dontos-hollard': characters('Dontos Hollard'),
   'tobho-mott': characters('Tobho Mott'),

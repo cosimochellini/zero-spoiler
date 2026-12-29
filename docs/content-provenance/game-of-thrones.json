@@ -4116,6 +4116,25 @@
       "Chronicles (#1867): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses and “In the books” lists; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses of A Feast for Crows (The Captain of Guards, The Soiled Knight, The Queenmaker and The Princess in the Tower); the chapters’ own text was not read. Show stories past site 271 (The Watcher of A Dance with Dragons, 310, and Myrcella’s death step, 344) only order the stories (#852)."
     ]
   },
+  "preston-greenfield": {
+    "sources": [
+      "https://awoiaf.westeros.org/index.php/Preston_Greenfield",
+      "https://iceandfire.fandom.com/wiki/Preston_Greenfield",
+      "https://gameofthrones.fandom.com/wiki/Preston_Greenfield",
+      "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_47",
+      "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_49",
+      "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_57",
+      "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_41",
+      "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_49"
+    ],
+    "unverified": [
+      "Owner check (#2507): book gate 58 (Sansa V, A Game of Thrones Chapter 57), where A Wiki of Ice and Fire's Preston Greenfield page has him laugh at Barristan's dismissal; the chapter's text was not read, so whether a line of dialogue names him there is not confirmed. Eddard XIII (48) and Eddard XIV (50) list him as appearing and are the lower alternatives.",
+      "Book only: the show names a Ser Preston once, as Jaime posts the Kingsguard for the wedding in \"Two Swords\" (31, per the Game of Thrones Wiki), and never shows which knight he is, so it files no record. Episode 8, which adapts Sansa V, only orders him, as Arys Oakheart.",
+      "Death at 115 (Tyrion IX, A Clash of Kings Chapter 41): the mob kills him as he turns back for the High Septon, from A Wiki of Ice and Fire's cached chapter synopsis and his page; episode 16, the riot's, only orders it. The book was not read.",
+      "Italian: \"Preston Greenfield\", kept as it is; the Mondadori form is not checked.",
+      "Chronicles (#2507): 2 book stories rest on A Wiki of Ice and Fire's cached synopses of Sansa V (Chapter 57, site 58) and Tyrion IX (A Clash of Kings Chapter 41, site 115) and its Preston Greenfield page; the chapters' text was not read."
+    ]
+  },
   "lancel-lannister": {
     "sources": [
       "https://awoiaf.westeros.org/index.php/Lancel_Lannister",

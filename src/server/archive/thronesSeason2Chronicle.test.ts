@@ -1102,6 +1102,14 @@ const STORIES: Row[] = [
     chapter: 100,
     title: 'The sword at his hip',
   },
+  // Filed with the ranks page's Kingsguard (#2507), in `season-1.chronicle.ts`.
+  {
+    id: 'preston-greenfield',
+    medium: 'books',
+    episode: 16,
+    chapter: 115,
+    title: 'The riot',
+  },
   {
     id: 'tickler',
     medium: 'books',

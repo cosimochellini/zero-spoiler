@@ -1457,6 +1457,23 @@ export const season1: ThronesSaga = {
       },
       visual: { art: 'arys-oakheart', tint: 'azure' },
     },
+    // Book only (#2507). The show names a Ser Preston once, in "Two Swords"
+    // (31), and never shows which knight he is; the episode orders him at "The
+    // Pointy End", as Arys Oakheart. Books: Sansa V (site chapter 58), in the
+    // throne room when Barristan is dismissed.
+    {
+      id: 'preston-greenfield',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 8,
+      revealedAtChapter: 58,
+      name: { it: 'Preston Greenfield', en: 'Preston Greenfield' },
+      summary: {
+        it: 'Un cavaliere della Guardia reale, al servizio del nuovo re ad Approdo del Re.',
+        en: 'A knight of the Kingsguard, in the new king’s service in King’s Landing.',
+      },
+      visual: { art: 'preston-greenfield', tint: 'green' },
+    },
     // Show: "Lord Snow", he pours Robert's wine and the king mocks his name.
     // Books: Eddard VII (site chapter 31), one of the squires Robert rages at in
     // his pavilion.
@@ -8914,6 +8931,33 @@ export const season1: ThronesSaga = {
         // Killed on the Greenblood, told in The Queenmaker of A Feast for
         // Crows (chapter 247). The book's alone; episode 8 orders it.
         { episode: 8, chapter: 247, source: 'chapter', value: 'deceased' },
+      ],
+      affiliation: [
+        {
+          episode: 8,
+          chapter: 58,
+          factions: ['kingsguard'],
+          value: { it: 'Guardia reale', en: 'Kingsguard' },
+        },
+      ],
+    },
+    // Filed for his Kingsguard seat on the ranks page (#2507).
+    'preston-greenfield': {
+      chronicle: season1Chronicles['preston-greenfield'],
+      role: {
+        it: 'Cavaliere della Guardia reale',
+        en: 'Knight of the Kingsguard',
+      },
+      log: {
+        it: 'Veste il mantello bianco della Guardia reale. È nella sala del trono quando Barristan Selmy viene congedato.',
+        en: 'He wears the white cloak of the Kingsguard. He is in the throne room when Barristan Selmy is dismissed.',
+      },
+      status: [
+        { episode: 8, chapter: 58, value: 'alive' },
+        // Killed by the mob in the riot, told in Tyrion IX of A Clash of
+        // Kings (chapter 115). The book's alone; episode 16, the riot's,
+        // orders it.
+        { episode: 16, chapter: 115, source: 'chapter', value: 'deceased' },
       ],
       affiliation: [
         {

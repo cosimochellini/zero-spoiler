@@ -3690,6 +3690,16 @@ export const GAME_OF_THRONES_SOURCES = {
       note: `Book only. The Ice and Fire Wiki’s Arys page: the Hand’s tourney, standing by Robert during the Clegane fight. The reviewed pin at 8/58 puts him in the throne room for Barristan’s dismissal. ${PAST_CHAPTER_PAGES}`,
     },
   },
+  'preston-greenfield': {
+    '8:58': {
+      source: `${AWOIAF}Preston_Greenfield`,
+      note: 'Book only (#2507). A Wiki of Ice and Fire’s Preston Greenfield page, citing Sansa V (site 58): present in the throne room when Barristan is dismissed, laughing at his sworn brother’s shame. The cached Sansa V synopsis: Barristan relieved of command, Jaime named Lord Commander in his place, the cloak and armour dropped on the floor, and Littlefinger’s quip that sets the whole hall laughing, the Kingsguard too. The chapter’s text was not read.',
+    },
+    '16:115': {
+      source: `${AWOIAF}A_Clash_of_Kings-Chapter_41`,
+      note: 'Book only (#2507). Tyrion IX (site 115), cached synopsis: Myrcella sails for Dorne, the starving crowd turns on Joffrey on the way back, Tyrion shouts for the party to ride for the gates, and Preston is among the dead. A Wiki of Ice and Fire’s Preston Greenfield page, citing the same chapter: the High Septon’s litter overturned, Preston turning back to cut his way to him, and the mob killing him. Episode 16, the riot’s, orders it.',
+    },
+  },
   'dontos-hollard': {
     '11:58': {
       source: `${AWOIAF}A_Game_of_Thrones-Chapter_57`,

@@ -2220,6 +2220,13 @@ const STORIES: Row[] = [
     title: 'Selmy dismissed',
   },
   {
+    id: 'preston-greenfield',
+    medium: 'books',
+    episode: 8,
+    chapter: 58,
+    title: 'A cloak on the floor',
+  },
+  {
     id: 'dontos-hollard',
     medium: 'books',
     episode: 11,
@@ -3990,6 +3997,7 @@ const FIRST: { chapter: number; episode: number; id: string }[] = [
   { id: 'boros-blount', episode: 19, chapter: 34 },
   { id: 'mandon-moore', episode: 19, chapter: 52 },
   { id: 'arys-oakheart', episode: 8, chapter: 58 },
+  { id: 'preston-greenfield', episode: 8, chapter: 58 },
   { id: 'dontos-hollard', episode: 11, chapter: 58 },
   { id: 'balon-swann', episode: 4, chapter: 30 },
   { id: 'loras-tyrell', episode: 5, chapter: 30 },

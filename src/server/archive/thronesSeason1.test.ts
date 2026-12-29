@@ -129,6 +129,8 @@ const RECORDS: {
   { id: 'boros-blount', episode: 19, chapter: 34 },
   { id: 'mandon-moore', episode: 19, chapter: 52 },
   { id: 'arys-oakheart', episode: 8, chapter: 58, source: 'chapter' },
+  // Filed with the ranks page's Kingsguard (#2507), book only.
+  { id: 'preston-greenfield', episode: 8, chapter: 58, source: 'chapter' },
   { id: 'lancel-lannister', episode: 3, chapter: 31 },
   { id: 'dontos-hollard', episode: 11, chapter: 58 },
   { id: 'hugh-of-the-vale', episode: 4, chapter: 30 },
@@ -578,6 +580,14 @@ const CHANGES: {
     id: 'arys-oakheart',
     episode: 8,
     chapter: 247,
+    value: 'deceased',
+    source: 'chapter',
+  },
+  // Killed in the riot (#2507).
+  {
+    id: 'preston-greenfield',
+    episode: 16,
+    chapter: 115,
     value: 'deceased',
     source: 'chapter',
   },
@@ -1626,6 +1636,7 @@ const STAGES: {
     stage: 1,
   },
   { id: 'arys-oakheart', episode: 8, chapter: 247, source: 'chapter' },
+  { id: 'preston-greenfield', episode: 16, chapter: 115, source: 'chapter' },
   { id: 'lancel-lannister', episode: 44, chapter: 256 },
   {
     id: 'lancel-lannister',
