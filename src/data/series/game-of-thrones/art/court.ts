@@ -113,6 +113,27 @@ const LEAF_CLOAK: Stroke[] = [
   { d: LEAF_BROOCH, role: 'accent', transform: 'translate(0 -4)' },
 ]
 
+/** A knight's plain white shield, the one only the Kingsguard may bear. */
+const WHITE_SHIELD = 'M48 46 H112 V86 Q112 128 80 152 Q48 128 48 86 Z'
+/**
+ * Preston Greenfield: the plain white shield of the Kingsguard with a
+ * longsword held behind it, for the knight on guard at the drawbridge of
+ * Maegor's Holdfast in Sansa II of A Clash of Kings (chapter 92). The book's
+ * alone. White, so only the far edge is hatched; the accent is the sword's
+ * hilt.
+ */
+const PLAIN_SHIELD: Stroke[] = [
+  { d: WHITE_SHIELD },
+  { d: 'M112 46 L118 50 V88 Q116 130 84 156', role: 'soft' },
+  { d: 'M114 64 l4 -2.4 M114 86 l4 -2.4 M110 112 l4 -2.4', role: 'ambient' },
+  {
+    d: `M90 46 V32 M74 32 H106 M90 32 V14 ${circle(90, 9, 5)}`,
+    role: 'accent',
+  },
+  { d: 'M86 147 L90 168 L95 142', role: 'soft' },
+  shadow(80, 178, 30),
+]
+
 /** A cup on its foot. Lancel Lannister's tray carries it. */
 const CUP = 'M98 126 L102 140 H114 L118 126'
 /** The tray Lancel Lannister serves from, on its shadow. */
@@ -1199,6 +1220,7 @@ export const COURT_DRAWINGS = {
   'boros-blount': SHOULDER_CLOAK,
   'mandon-moore': BANNER_POLE,
   'arys-oakheart': LEAF_CLOAK,
+  'preston-greenfield': PLAIN_SHIELD,
   'lancel-lannister': JUG,
   'dontos-hollard': FUNNEL_CASK,
   'hugh-of-the-vale': FALLEN_SHIELD,
@@ -1301,6 +1323,29 @@ export const courtRedrawn: Redrawings = {
           role: 'accent',
           transform: 'translate(56 74) rotate(70 80 65)',
         },
+        GROUND,
+      ],
+    },
+  ],
+  'preston-greenfield': [
+    // The white shield fallen on its side and hacked, the sword lying broken
+    // in two beside it: the mob kills him in the riot, told in Tyrion IX of A Clash
+    // of Kings (chapter 115). The book's alone; episode 16 orders it.
+    {
+      episode: 16,
+      chapter: 115,
+      source: 'chapter',
+      value: [
+        { d: WHITE_SHIELD, transform: 'translate(-24 18) rotate(-90 80 100)' },
+        { d: 'M30 118 l10 8 M52 104 l8 10 M74 116 l10 6', role: 'soft' },
+        { d: 'M18 130 l4 -2.4 M42 140 l4 -2.4', role: 'ambient' },
+        // The hilt with a jagged stub of blade, and apart from it the
+        // broken-off length ending in its point.
+        {
+          d: `M128 133 V151 M128 142 H140 ${circle(145, 142, 5)} M128 139 H117 L120 142 L116 145 H128`,
+          role: 'accent',
+        },
+        { d: 'M121 122 H148 L158 125 L148 128 H121 L124 125 Z' },
         GROUND,
       ],
     },

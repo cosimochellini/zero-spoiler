@@ -61,6 +61,14 @@ const JOINS: TagPin[] = [
     chapter: 123,
     source: 'chapter',
   },
+  // Filed with the ranks page's Kingsguard (#2507).
+  {
+    id: 'preston-greenfield',
+    faction: 'kingsguard',
+    episode: 12,
+    chapter: 92,
+    source: 'chapter',
+  },
   {
     id: 'garlan-tyrell',
     faction: 'house-tyrell',

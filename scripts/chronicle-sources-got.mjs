@@ -3690,6 +3690,16 @@ export const GAME_OF_THRONES_SOURCES = {
       note: `Book only. The Ice and Fire Wiki’s Arys page: the Hand’s tourney, standing by Robert during the Clegane fight. The reviewed pin at 8/58 puts him in the throne room for Barristan’s dismissal. ${PAST_CHAPTER_PAGES}`,
     },
   },
+  'preston-greenfield': {
+    '12:92': {
+      source: `${AWOIAF}A_Clash_of_Kings-Chapter_18`,
+      note: 'Book only (#2507), his gate. Sansa II (site 92), cached synopsis: from her window Sansa sees Ser Preston pacing the drawbridge of Maegor’s Holdfast, free to roam the Red Keep but sure he would ask where she is going at night, and with no lie to give; at the shouting, armed men run to the wall, Preston is gone from the drawbridge, and she crosses it. Episode 12 only orders it.',
+    },
+    '16:115': {
+      source: `${AWOIAF}A_Clash_of_Kings-Chapter_41`,
+      note: 'Book only (#2507); his record opens at Sansa II (site 92), so Sansa I (76), where he beats Sansa on Joffrey’s orders, gets no story. Tyrion IX (site 115), cached synopsis: Myrcella sails for Dorne, the starving crowd turns on Joffrey on the way back, Tyrion shouts for the party to ride for the gates, and Preston is among the dead. The story keeps to that synopsis (review round 2 on #2515): the High Septon’s overturned litter rests on a page not in the cache, so it is left out. Episode 16, the riot’s, orders it.',
+    },
+  },
   'dontos-hollard': {
     '11:58': {
       source: `${AWOIAF}A_Game_of_Thrones-Chapter_57`,

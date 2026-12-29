@@ -208,6 +208,9 @@ const MEMBERS: Record<string, FactionMember[]> = {
     // Stage 6 (#2031).
     ['robert-strong', [], [337]],
     ['gregor-clegane', [58, 72], []],
+    // Filed with the ranks page's Kingsguard (#2507), books only: on the
+    // drawbridge in Sansa II of A Clash of Kings, killed in the riot.
+    ['preston-greenfield', [], [92, 115]],
   ],
   'house-tyrell': [
     ['loras-tyrell', [5, 60], [30]],
@@ -502,7 +505,7 @@ describe('the factions of Game of Thrones', () => {
       'house-baratheon': '6/5/0',
       'house-lannister': '6/5/0',
       'house-targaryen': '1/2/0',
-      'kingsguard': '7/4/0',
+      'kingsguard': '7/5/0',
       'house-arryn': '2/2/0',
       'house-greyjoy': '7/2/0',
       'house-tyrell': '8/0/0',
