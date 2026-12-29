@@ -334,10 +334,6 @@ export const season5: ThronesSaga = {
         },
       ],
     },
-    // Books only: her log is Cersei V's (chapter 250), where she and her
-    // husband, Balman Byrch, are Cersei's dinner guests (A Wiki of Ice and
-    // Fire, Chapter 24). Cersei II (233) has her speak first at Tywin's
-    // funeral, but its synopsis only narrates her (owner check).
     // Books only: his log is Jaime II's (chapter 242), where Jaime urges
     // Cersei to make him master of ships instead of Aurane Waters, and the
     // Lannister host is to board the Redwyne fleet for Dragonstone (A Wiki of
@@ -383,6 +379,10 @@ export const season5: ThronesSaga = {
         },
       ],
     },
+    // Books only: her log is Cersei V's (chapter 250), where she and her
+    // husband, Balman Byrch, are Cersei's dinner guests (A Wiki of Ice and
+    // Fire, Chapter 24). Cersei II (233) has her speak first at Tywin's
+    // funeral, but its synopsis only narrates her (owner check).
     'falyse-stokeworth': {
       relationships: season5Relationships['falyse-stokeworth'],
       chronicle: season5Chronicles['falyse-stokeworth'],
@@ -1757,19 +1757,13 @@ export const season5: ThronesSaga = {
       },
       visual: { art: 'gyles-rosby', tint: 'lavender' },
     },
-    // Books: Cersei V (site chapter 250), Cersei's dinner guests are
-    // "Falyse Stokeworth and her husband, Balman Byrch" (A Wiki of Ice and
-    // Fire, Chapter 24). Cersei II (233) has her speak first at Tywin's
-    // funeral, but its synopsis only narrates her (owner check: whether the
-    // chapter names her in speech). Stage 2 omitted her as background. The
-    // show has no Falyse; episode 43 only orders her.
     // Books: Jaime II (site chapter 242), where Jaime urges Cersei to name
     // him master of ships (A Wiki of Ice and Fire, Chapter 16). Owner check:
     // Tyrion VIII of A Clash of Kings (site 110, Chapter 36) has Littlefinger
-    // speak of Lord Paxter at the small council, in the synopsis's paraphrase,
-    // with no quoted line; the record takes the later chapter that the
-    // already filed texts name him at. The character lists of 28, 163, 172,
-    // 203, 210, 233 and 238 never count. The show has no Paxter; episode 42 only
+    // speak of Lord Paxter at the small council. Both chapters name him only
+    // in reported speech, with no quoted line, so the later one is kept as
+    // the safe pin. The character lists of 28, 163, 172, 203, 210, 233 and
+    // 238 never count. The show has no Paxter; episode 42 only
     // orders him, as it does Aurane Waters, named in the same scene.
     {
       id: 'paxter-redwyne',
@@ -1786,6 +1780,12 @@ export const season5: ThronesSaga = {
       },
       visual: { art: 'paxter-redwyne', tint: 'violet' },
     },
+    // Books: Cersei V (site chapter 250), Cersei's dinner guests are
+    // "Falyse Stokeworth and her husband, Balman Byrch" (A Wiki of Ice and
+    // Fire, Chapter 24). Cersei II (233) has her speak first at Tywin's
+    // funeral, but its synopsis only narrates her (owner check: whether the
+    // chapter names her in speech). Stage 2 omitted her as background. The
+    // show has no Falyse; episode 43 only orders her.
     {
       id: 'falyse-stokeworth',
       kind: 'character',

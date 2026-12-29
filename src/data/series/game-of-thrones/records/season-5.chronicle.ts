@@ -411,8 +411,8 @@ export const season5Chronicles = {
       [56, 326],
       { it: 'L’ammiraglio del re', en: 'The king’s admiral' },
       {
-        it: 'Il lord reggente, [[kevan-lannister|Kevan Lannister]], va a trovare [[cersei-lannister|Cersei]], prigioniera della Fede, e le dice chi siede ora nel concilio ristretto: [[mace-tyrell|Mace Tyrell]] è il Primo Cavaliere, [[randyll-tarly|Randyll Tarly]] il giustiziere e Paxter Redwyne l’ammiraglio del re. I Tyrell hanno portato un esercito in città da quando la Fede ha imprigionato [[margaery-tyrell|Margaery]].',
-        en: 'The Lord Regent, [[kevan-lannister|Kevan Lannister]], visits [[cersei-lannister|Cersei]], a prisoner of the Faith, and tells her who now sits on the small council: [[mace-tyrell|Mace Tyrell]] is Hand, [[randyll-tarly|Randyll Tarly]] justiciar and Paxter Redwyne the king’s admiral. The Tyrells have brought an army to the city since the Faith seized [[margaery-tyrell|Margaery]].',
+        it: 'Il lord reggente, [[kevan-lannister|Kevan Lannister]], va a trovare [[cersei-lannister|Cersei]], prigioniera della Fede, e le dice chi siede ora nel concilio ristretto: [[mace-tyrell|Mace Tyrell]] è il Primo Cavaliere, [[randyll-tarly|Randyll Tarly]] il giustiziere e Paxter Redwyne l’ammiraglio del re. I Tyrell hanno radunato un esercito da quando la Fede ha imprigionato [[margaery-tyrell|Margaery]].',
+        en: 'The Lord Regent, [[kevan-lannister|Kevan Lannister]], visits [[cersei-lannister|Cersei]], a prisoner of the Faith, and tells her who now sits on the small council: [[mace-tyrell|Mace Tyrell]] is Hand, [[randyll-tarly|Randyll Tarly]] justiciar and Paxter Redwyne the king’s admiral. The Tyrells have raised an army since the Faith seized [[margaery-tyrell|Margaery]].',
       },
     ),
     // The books' epilogue (344).
@@ -420,8 +420,8 @@ export const season5Chronicles = {
       [60, 344],
       { it: 'Contro gli uomini di ferro', en: 'Against the ironborn' },
       {
-        it: 'Il concilio del lord reggente, [[kevan-lannister|Kevan]], si riunisce mentre gli uomini di ferro attaccano le terre dell’ovest. Kevan avverte che sfidare ora la Fede spingerebbe il reame tra le braccia di [[griff|Jon Connington]] o di [[stannis-baratheon|Stannis]]. [[mace-tyrell|Mace Tyrell]] ribatte che sarà Paxter Redwyne a ricacciare indietro gli uomini di ferro, e che Stannis deve vedersela con Roose Bolton e con il freddo del Nord.',
-        en: 'The council of the Lord Regent, [[kevan-lannister|Kevan]], meets while the ironborn attack the western lands. Kevan warns that defying the Faith now would drive the realm into the arms of [[griff|Jon Connington]] or [[stannis-baratheon|Stannis]]. [[mace-tyrell|Mace Tyrell]] retorts that Paxter Redwyne will drive the ironmen back, and that Stannis has to face Roose Bolton and the cold of the North.',
+        it: 'Il concilio del lord reggente, [[kevan-lannister|Kevan]], si riunisce mentre gli uomini di ferro attaccano le terre dell’ovest. Kevan avverte che sfidare ora la Fede farebbe il gioco di [[griff|Jon Connington]] o di [[stannis-baratheon|Stannis]]. [[mace-tyrell|Mace Tyrell]] non se ne preoccupa: agli uomini di ferro penserà Paxter Redwyne, risponde, mentre Stannis ha già contro Roose Bolton e il freddo del Nord.',
+        en: 'The council of the Lord Regent, [[kevan-lannister|Kevan]], meets while the ironborn attack the western lands. Kevan warns that defying the Faith now would play into the hands of [[griff|Jon Connington]] or [[stannis-baratheon|Stannis]]. [[mace-tyrell|Mace Tyrell]] is not worried: Paxter Redwyne can deal with the ironborn, he answers, while Stannis already has Roose Bolton and the northern cold against him.',
       },
     ),
   ],

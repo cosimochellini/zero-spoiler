@@ -140,7 +140,8 @@ export const IRON_THRONE: PowerBody<ThronesVocabulary> = {
           source: 'episode',
           value: 'kevan-lannister',
         },
-        // Kevan burns in the sept; Qyburn wears the Hand's badge for Cersei.
+        // Kevan burns in the sept; Qyburn, "who is now her Hand", crowns
+        // Cersei (The Winds of Winter's synopsis).
         { ...THE_SEPT, value: 'qyburn' },
         { ...THE_BELLS, value: null },
       ],
@@ -156,9 +157,9 @@ export const IRON_THRONE: PowerBody<ThronesVocabulary> = {
         // Arrested for the king's murder at the feast (his status step).
         { episode: 32, chapter: 204, value: null },
         // Cersei asks Gyles Rosby to be her master of coin on the ride back
-        // from the sept: Cersei II (site chapter 233), the books' alone.
-        // Episode 42, "The House of Black and White", lists the chapter.
-        { episode: 42, chapter: 233, source: 'chapter', value: 'gyles-rosby' },
+        // from the sept: Cersei II (site chapter 233), the books' alone, at
+        // his gate and step pair (episode 41 only orders it).
+        { episode: 41, chapter: 233, source: 'chapter', value: 'gyles-rosby' },
         // Tommen makes Mace master of coin too: "The House of Black and
         // White" (episode 42), the show's alone; the chapter matches his
         // role step.

@@ -7398,8 +7398,8 @@ const crown = {
     character: 'varys',
     type: { en: 'Fellow councillor', it: 'Collega nel Concilio' },
     summary: {
-      en: 'The master of whisperers, who sits with him on the small council.',
-      it: 'Il maestro dei sussurri, che siede con lui nel Concilio ristretto.',
+      en: 'A councillor who sits with him on the small council.',
+      it: 'Un consigliere che siede con lui nel Concilio ristretto.',
     },
   },
   petNed: {

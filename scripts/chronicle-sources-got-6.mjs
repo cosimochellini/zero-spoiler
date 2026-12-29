@@ -536,11 +536,11 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
   'paxter-redwyne': {
     '56:326': {
       source: KL6_326,
-      note: 'Books only: Cersei I (site 326), cached synopsis: Kevan’s visit to the imprisoned Cersei, and his word that Mace Tyrell is now the Hand, Paxter Redwyne the king’s admiral and Randyll Tarly the justiciar, and that the Tyrells brought up an army when their daughters were seized. Blood of My Blood (56) lists Cersei I and orders it: it is the first episode to list the chapter at which Randyll Tarly, linked, is open. His master of ships seat and role step keep 48 / 326, the pair of Mace’s Hand step.',
+      note: 'Books only: Cersei I (site 326), cached synopsis: Kevan’s visit to the imprisoned Cersei; the new offices: Mace as Hand, Paxter as admiral, Randyll as justiciar; the Tyrell army raised over the arrests. Blood of My Blood (56) lists Cersei I and orders it: it is the first episode to list the chapter at which Randyll Tarly, linked, is open. His master of ships seat and role step keep 48 / 326, the pair of Mace’s Hand step.',
     },
     '60:344': {
       source: ADWD_EPILOGUE,
-      note: 'Books only: the Epilogue (site 344), cached synopsis: Kevan’s council, his insistence that defying the Faith would send them into the arms of Connington or Stannis at a time when the ironborn are attacking the western lands, and Mace retorting that Paxter Redwyne will drive the ironmen back and that Stannis has to face both Roose Bolton and the cold of the North. The Winds of Winter (60) lists the Epilogue and orders it.',
+      note: 'Books only: the Epilogue (site 344), cached synopsis: Kevan’s council; his warning against defying the Faith with the ironborn raiding the west; Mace’s answer that Redwyne will handle the ironborn and that Bolton and the winter stand against Stannis. The Winds of Winter (60) lists the Epilogue and orders it.',
     },
   },
   'unella': {

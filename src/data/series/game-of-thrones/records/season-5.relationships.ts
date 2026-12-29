@@ -741,8 +741,8 @@ const kingsLanding = {
       it: 'La regina reggente che ha consegnato Falyse a Qyburn, ora anche lei prigioniera della Fede.',
     },
   },
-  // Paxter Redwyne, the books (#2506): Jaime II (242), his gate, and
-  // Cersei I of A Dance with Dragons (326), his seat.
+  // Paxter Redwyne, the books (#2506): Jaime II (242), his gate, Cersei I
+  // of A Dance with Dragons (326), his seat, and the Epilogue (344).
   paxCersei242: {
     character: 'cersei-lannister',
     type: { en: 'Queen regent', it: 'Regina reggente' },
@@ -765,6 +765,14 @@ const kingsLanding = {
     summary: {
       en: 'The Lord Regent, on whose small council he is now the king’s admiral.',
       it: 'Il lord reggente, nel cui concilio ristretto lui è ora l’ammiraglio del re.',
+    },
+  },
+  paxKevan344: {
+    character: 'kevan-lannister',
+    type: { en: 'Lord Regent', it: 'Lord reggente' },
+    summary: {
+      en: 'The Lord Regent, who made him the king’s admiral. Varys kills Kevan in the Red Keep.',
+      it: 'Il lord reggente, che lo ha nominato ammiraglio del re. Varys uccide Kevan nella Fortezza Rossa.',
     },
   },
   paxMace326: {
@@ -4059,7 +4067,7 @@ export const season5Relationships = {
     },
   ],
   // Books only: Jaime II (242), his gate; Cersei I of A Dance with Dragons
-  // (326), Kevan's council (#2506).
+  // (326), Kevan's council; the Epilogue (344), Kevan's death (#2506).
   'paxter-redwyne': [
     {
       episode: 42,
@@ -4072,6 +4080,12 @@ export const season5Relationships = {
       chapter: 326,
       source: 'chapter',
       value: [kingsLanding.paxKevan326, kingsLanding.paxMace326],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'chapter',
+      value: [kingsLanding.paxKevan344, kingsLanding.paxMace326],
     },
   ],
   // Books only: Cersei V (250), her gate; Cersei VII (258), Balman's death
