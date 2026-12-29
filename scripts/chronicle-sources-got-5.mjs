@@ -2158,7 +2158,7 @@ export const GAME_OF_THRONES_STAGE_5_SOURCES = {
     },
     '57:251': {
       source: RIVER5_251,
-      note: 'Brienne V (Chapter 25), cached synopsis: Hyle telling Randyll that Brienne has killed three of the Bloody Mummers (the Brave Companions), Randyll warning her once more against playing at knighthood, her refusal to give up the search for Sansa, and Hyle’s word the next morning that Beric’s band had no part in the raid on the Saltpans, a rumour Randyll spread to turn the smallfolk against Beric, and that Hyle has left Tarly’s service. “The Broken Man” (57) lists the chapter and orders it, as it does Hyle’s and Brienne’s stories at 57 / 251.',
+      note: 'Brienne V (Chapter 25), cached synopsis: Hyle telling Randyll that Brienne has killed three of the Bloody Mummers (the Brave Companions), Randyll warning her once more against playing at knighthood, her refusal to give up the search for Sansa, and Hyle’s word the next morning that Beric’s band had no part in the raid on the Saltpans, the tale that it did being a rumour Randyll spread to turn the smallfolk against Beric, and that Hyle has left Tarly’s service. “The Broken Man” (57) lists the chapter and orders it, as it does Hyle’s and Brienne’s stories at 57 / 251.',
     },
   },
   'hyle-hunt': {
