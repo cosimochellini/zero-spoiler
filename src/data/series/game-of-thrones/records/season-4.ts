@@ -360,6 +360,7 @@ export const season4: ThronesSaga = {
     // dead is her page's Background section (GOT403); the rabbit stew is the
     // farmer's line her page quotes.
     'sally': {
+      chronicle: season4Chronicles.sally,
       role: { it: 'Figlia di un contadino', en: 'A farmer’s daughter' },
       log: {
         it: 'È la figlia di un contadino delle Terre dei Fiumi. Sua madre è morta. Arya Stark e Sandor Clegane arrivano alla fattoria, Arya dice che Sandor è un cavaliere al servizio di Casa Tully e il contadino li ospita per la notte. Il contadino racconta che Sally cucina lo stufato di coniglio come faceva sua madre. La mattina dopo Sandor picchia il contadino e lo deruba del suo argento.',

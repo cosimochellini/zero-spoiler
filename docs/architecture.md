@@ -843,8 +843,8 @@ names her, with her death at 61, where the Brotherhood find her body. #2565
 draws Weyland in `art/oldtown.ts`, his body under a sheet with a maester's
 chain, and #2568 draws Sally in `art/riverlands.ts`, a pot of rabbit stew that
 is cold and empty from 61. With them no record shows the placeholder bust any
-more, and `PERSON` is gone. `coverage.json` waives Weyland's stories under #2075
-and Sally's season-4 story until #2605 decides it.
+more, and `PERSON` is gone. `coverage.json` waives Weyland's stories under
+#2075; #2605 wrote Sally's season-4 story.
 
 Its sweep (#2550) adds season-7 steps, the show's alone, to 23 characters filed
 earlier, with drawing stages for Obara's death (62) and Randyll's (65). The
@@ -1441,8 +1441,8 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Places                 | 138                                                                                     |
 | Saga modules           | 7                                                                                       |
 | Line drawings          | 507, one per record and 7 for the seasons' headings, plus 312 redrawings of 223 records |
-| Chronicle stories      | 3091, for 338 characters                                                                |
-| Dated timelines        | 1748                                                                                    |
+| Chronicle stories      | 3092, for 339 characters                                                                |
+| Dated timelines        | 1749                                                                                    |
 | Affiliation steps      | 433                                                                                     |
 | Status steps           | 668                                                                                     |
 | Later visits to places | 53                                                                                      |
