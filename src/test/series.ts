@@ -106,6 +106,22 @@ const EXPECTED: Record<string, Expected> = {
     ],
     namesSaidEarly: true,
   },
+  // Its first story: no chronicle, no relationship and no rank.
+  'harry-potter': {
+    kinds: [
+      'affiliation',
+      'allRegions',
+      'copy',
+      'faction',
+      'form',
+      'landmark',
+      'log',
+      'region',
+      'role',
+      'summary',
+    ],
+    namesSaidEarly: false,
+  },
 }
 
 /** A series' row, or the test is wrong: a series filed needs one. */

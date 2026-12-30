@@ -77,6 +77,18 @@ const SOURCES: {
       WIKIPEDIA_TERMS,
     ],
   },
+  // The Harry Potter Wiki on Fandom for all three media, Italian Wikipedia
+  // for the names of the films' dub.
+  'harry-potter': {
+    rights: 'https://www.harrypotter.com/terms-of-use',
+    licenses: { 'wiki-en': BY_SA_3, 'wiki-it': BY_SA_4 },
+    links: [
+      wikiEn('https://harrypotter.fandom.com/'),
+      WIKIPEDIA_IT,
+      FANDOM_TERMS,
+      WIKIPEDIA_TERMS,
+    ],
+  },
 }
 
 const isLegalKey = (key: string): key is LegalKey =>

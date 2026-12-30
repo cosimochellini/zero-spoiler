@@ -11,6 +11,10 @@ import thronesRelationshipEvidence from '../../docs/content-provenance/game-of-t
 // eslint-disable-next-line no-restricted-imports -- The evidence lives in docs, beside the audit manifest.
 import thronesEvidence from '../../docs/content-provenance/game-of-thrones.json' with { type: 'json' }
 // eslint-disable-next-line no-restricted-imports -- The evidence lives in docs, beside the audit manifest.
+import potterRelationshipEvidence from '../../docs/content-provenance/harry-potter-relationships.json' with { type: 'json' }
+// eslint-disable-next-line no-restricted-imports -- The evidence lives in docs, beside the audit manifest.
+import potterEvidence from '../../docs/content-provenance/harry-potter.json' with { type: 'json' }
+// eslint-disable-next-line no-restricted-imports -- The evidence lives in docs, beside the audit manifest.
 import hunterRelationshipEvidence from '../../docs/content-provenance/hunter-x-hunter-relationships.json' with { type: 'json' }
 // eslint-disable-next-line no-restricted-imports -- The evidence lives in docs, beside the audit manifest.
 import hunterEvidence from '../../docs/content-provenance/hunter-x-hunter.json' with { type: 'json' }
@@ -235,6 +239,16 @@ const PROVENANCE: Provenance[] = [
         'iceandfire.fandom.com',
         'it.wikipedia.org',
       ],
+    },
+  },
+  {
+    name: 'Harry Potter',
+    slug: 'harry-potter',
+    relationships: potterRelationshipEvidence,
+    wikis: { 'hp-': 'harrypotter.fandom.com' },
+    records: {
+      ledger: potterEvidence,
+      hosts: ['harrypotter.fandom.com', 'it.wikipedia.org'],
     },
   },
 ]

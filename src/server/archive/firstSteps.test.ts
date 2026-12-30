@@ -59,6 +59,20 @@ const TOLD_LATER: Record<string, Told[]> = {
     ['puhat', 126],
   ],
   'game-of-thrones': [['aurane-waters', 243]],
+  // The posts at the school at chapter 4, the Sorting at chapter 7, and one
+  // teacher's house at chapter 8 (#2582).
+  'harry-potter': [
+    ['albus-dumbledore', 4],
+    ['minerva-mcgonagall', 4],
+    ['rubeus-hagrid', 4],
+    ['ron-weasley', 7],
+    ['hermione-granger', 7],
+    ['neville-longbottom', 7],
+    ['draco-malfoy', 7],
+    ['crabbe', 7],
+    ['goyle', 7],
+    ['severus-snape', 8],
+  ],
 }
 
 /** A first step a chapter reader meets after its record, by `id.field`. */

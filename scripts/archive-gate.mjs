@@ -105,6 +105,7 @@ export const EXTRA = {
     slugs: [],
   },
   'game-of-thrones': { prose: [], slugs: [] },
+  'harry-potter': { prose: [], slugs: [] },
 }
 
 /**
@@ -309,7 +310,9 @@ export function slugCanaries(repositoryRoot, folder) {
   return [...drawings, ...(EXTRA[folder]?.slugs ?? [])].flatMap((file) => {
     const source = readFileSync(path.join(repositoryRoot, file), 'utf8')
     const slugs = file.endsWith('factions.ts') ? [] : slugsFrom(source)
-    const phrase = slugs[0] ?? pathFrom(source)
+    // A record that goes by its series' own address (Harry Potter) is no
+    // canary: the hub links it.
+    const phrase = slugs.find((slug) => slug !== folder) ?? pathFrom(source)
 
     // `index.ts`: the table itself, keyed by nothing and drawing nothing.
     return phrase === undefined ? [] : { file, phrase }

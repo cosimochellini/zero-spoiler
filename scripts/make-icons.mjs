@@ -112,6 +112,7 @@ const CUTS = {
   'one-piece': { box: [8, 24, 144] },
   'hunter-x-hunter': { box: [4, 33, 152], pen: 1.6 },
   'game-of-thrones': { box: [6, 27, 148] },
+  'harry-potter': { box: [4, 18, 152] },
 }
 
 const TILE = 32

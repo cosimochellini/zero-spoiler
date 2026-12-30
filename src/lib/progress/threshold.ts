@@ -41,6 +41,7 @@ export type ThresholdSentence<S extends SeriesSlug = never> =
   // The sentences of a series' own features, by series.
   | {
       'game-of-thrones': never
+      'harry-potter': never
       'hunter-x-hunter': 'ability.foggedDescription' | 'ability.opensAt'
       'one-piece':
         | 'fruit.foggedDescription'

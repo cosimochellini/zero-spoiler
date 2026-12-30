@@ -1,5 +1,6 @@
 import type { enDictionary } from './dictionaries/en'
 import type { gameOfThronesEn } from './dictionaries/game-of-thrones/en'
+import type { harryPotterEn } from './dictionaries/harry-potter/en'
 import type { hunterXHunterEn } from './dictionaries/hunter-x-hunter/en'
 import type { onePieceEn } from './dictionaries/one-piece/en'
 
@@ -86,6 +87,7 @@ export type CommonKey =
  */
 export interface SeriesCopies {
   'game-of-thrones': typeof gameOfThronesEn
+  'harry-potter': typeof harryPotterEn
   'hunter-x-hunter': typeof hunterXHunterEn
   'one-piece': typeof onePieceEn
 }

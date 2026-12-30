@@ -1,0 +1,1299 @@
+import type { PlaceDossier } from '~/data/types'
+
+import { NOT_SHOWN, type PotterSaga, type PotterVocabulary } from './saga'
+
+/**
+ * The first story: book 1 (chapters 1 to 17), film 1 and the show's episodes
+ * 1 and 2. A gate is the first place where a character says the record's
+ * name, in each medium; a film opens everything it tells once it is finished.
+ * Where the pages read leave a point of the show unsure, the record takes
+ * the later episode, or is marked as not told by the show yet (`NOT_SHOWN`).
+ * No scene was viewed: the points are the Harry Potter Wiki's, listed with
+ * what is still open in `docs/content-provenance/harry-potter-first-story.md`.
+ */
+export const philosophersStone: PotterSaga = {
+  name: { en: 'The Philosopher’s Stone', it: 'La pietra filosofale' },
+  heading: {
+    id: 'philosophers-stone',
+    summary: {
+      en: 'The first story: the first book, the first film and the first season of the show.',
+      it: 'La prima storia: il primo libro, il primo film e la prima stagione della serie.',
+    },
+    visual: { art: 'philosophers-stone', tint: 'red' },
+  },
+  entries: [
+    // Books: he answers McGonagall by his name on the wall of Privet Drive. Show: the same night.
+    {
+      id: 'albus-dumbledore',
+      kind: 'character',
+      revealedAtEpisode: 1,
+      revealedAtChapter: 1,
+      revealedAtFilm: 1,
+      name: { en: 'Albus Dumbledore', it: 'Albus Silente' },
+      summary: {
+        en: 'The wizard who leaves the baby Harry Potter with his aunt and uncle.',
+        it: 'Il mago che affida il piccolo Harry Potter agli zii.',
+      },
+      visual: { art: 'albus-dumbledore', tint: 'lavender' },
+    },
+    // Books: Dumbledore greets the cat as Professor McGonagall. Show: the same night.
+    {
+      id: 'minerva-mcgonagall',
+      kind: 'character',
+      revealedAtEpisode: 1,
+      revealedAtChapter: 1,
+      revealedAtFilm: 1,
+      name: { en: 'Minerva McGonagall', it: 'Minerva McGranitt' },
+      summary: {
+        en: 'A witch who can turn into a tabby cat.',
+        it: 'Una strega che sa trasformarsi in un gatto soriano.',
+      },
+      visual: { art: 'minerva-mcgonagall', tint: 'green' },
+    },
+    // Books: Dumbledore says his name as he lands. Show: the same night.
+    {
+      id: 'rubeus-hagrid',
+      kind: 'character',
+      revealedAtEpisode: 1,
+      revealedAtChapter: 1,
+      revealedAtFilm: 1,
+      name: { en: 'Rubeus Hagrid', it: 'Rubeus Hagrid' },
+      summary: {
+        en: 'A very large man who brings the baby Harry Potter to his relatives on a flying motorbike.',
+        it: 'Un uomo enorme che porta il piccolo Harry Potter dai parenti su una moto volante.',
+      },
+      visual: { art: 'rubeus-hagrid', tint: 'ocher' },
+    },
+    // Books: a man in the street says the Potters and their son, Harry. Show: Petunia says his name to Vernon.
+    {
+      id: 'harry-potter',
+      kind: 'character',
+      revealedAtEpisode: 1,
+      revealedAtChapter: 1,
+      revealedAtFilm: 1,
+      name: { en: 'Harry Potter', it: 'Harry Potter' },
+      summary: {
+        en: 'A boy who survived the wizard who killed his parents. He grows up with his aunt and uncle.',
+        it: 'Un bambino sopravvissuto al mago che ha ucciso i suoi genitori. Cresce con gli zii.',
+      },
+      visual: { art: 'harry-potter', tint: 'yellow' },
+    },
+    // Books: Dumbledore says his name. Show: McGonagall and Dumbledore talk about his fall.
+    {
+      id: 'lord-voldemort',
+      kind: 'character',
+      revealedAtEpisode: 1,
+      revealedAtChapter: 1,
+      revealedAtFilm: 1,
+      name: { en: 'Lord Voldemort', it: 'Lord Voldemort' },
+      summary: {
+        en: 'The Dark wizard who killed Harry Potter’s parents and disappeared that same night.',
+        it: 'Il mago oscuro che ha ucciso i genitori di Harry Potter ed è scomparso quella stessa notte.',
+      },
+      visual: { art: 'lord-voldemort', tint: 'acid' },
+    },
+    // Books: her husband says her name when he asks about her sister. Show: the same evening.
+    {
+      id: 'petunia-dursley',
+      kind: 'character',
+      revealedAtEpisode: 1,
+      revealedAtChapter: 1,
+      revealedAtFilm: 1,
+      name: { en: 'Petunia Dursley', it: 'Petunia Dursley' },
+      summary: {
+        en: 'Harry Potter’s aunt, the sister of his mother.',
+        it: 'La zia di Harry Potter, sorella di sua madre.',
+      },
+      visual: { art: 'petunia-dursley', tint: 'pink' },
+    },
+    // Books: his father says his name on the first evening. Show: his parents teach him to talk.
+    {
+      id: 'dudley-dursley',
+      kind: 'character',
+      revealedAtEpisode: 1,
+      revealedAtChapter: 1,
+      revealedAtFilm: 1,
+      name: { en: 'Dudley Dursley', it: 'Dudley Dursley' },
+      summary: {
+        en: 'Harry Potter’s cousin, the only child of the Dursleys.',
+        it: 'Il cugino di Harry Potter, figlio unico dei Dursley.',
+      },
+      visual: { art: 'dudley-dursley', tint: 'orange' },
+    },
+    // Books: Petunia calls him by name when Mrs Figg breaks her leg. Show: at home with Petunia and Dudley.
+    {
+      id: 'vernon-dursley',
+      kind: 'character',
+      revealedAtEpisode: 1,
+      revealedAtChapter: 2,
+      revealedAtFilm: 1,
+      name: { en: 'Vernon Dursley', it: 'Vernon Dursley' },
+      summary: {
+        en: 'Harry Potter’s uncle, the husband of his mother’s sister.',
+        it: 'Lo zio di Harry Potter, marito della sorella di sua madre.',
+      },
+      visual: { art: 'vernon-dursley', tint: 'wine' },
+    },
+    // Books: Hagrid names the only place for wands. Show: Harry buys his wand.
+    {
+      id: 'ollivander',
+      kind: 'character',
+      revealedAtEpisode: 2,
+      revealedAtChapter: 5,
+      revealedAtFilm: 1,
+      name: { en: 'Ollivander', it: 'Olivander' },
+      summary: {
+        en: 'The wandmaker of Diagon Alley.',
+        it: 'Il fabbricante di bacchette di Diagon Alley.',
+      },
+      visual: { art: 'ollivander', tint: 'ice' },
+    },
+    // Books: Hagrid introduces him in the Leaky Cauldron. Show: at the feast of episode 2, where no source read says who names him.
+    {
+      id: 'quirrell',
+      kind: 'character',
+      revealedAtEpisode: 2,
+      revealedAtChapter: 5,
+      revealedAtFilm: 1,
+      name: { en: 'Quirrell', it: 'Raptor' },
+      summary: {
+        en: 'One of the teachers at Hogwarts.',
+        it: 'Uno degli insegnanti di Hogwarts.',
+      },
+      visual: { art: 'quirrell', tint: 'violet' },
+    },
+    // Books: his mother says his name on the platform. Show: he meets Harry on the train; no source read says he is named at breakfast in episode 1.
+    {
+      id: 'ron-weasley',
+      kind: 'character',
+      revealedAtEpisode: 2,
+      revealedAtChapter: 6,
+      revealedAtFilm: 1,
+      name: { en: 'Ron Weasley', it: 'Ron Weasley' },
+      summary: {
+        en: 'A boy from a large family of wizards. He shares a compartment with Harry on the train to Hogwarts.',
+        it: 'Un ragazzo di una numerosa famiglia di maghi. Divide lo scompartimento con Harry sul treno per Hogwarts.',
+      },
+      visual: { art: 'ron-weasley', tint: 'orange' },
+    },
+    // Books: she gives her name on the train. Show: she boards the same train; no source read says she is named in the visit to her parents in episode 1.
+    {
+      id: 'hermione-granger',
+      kind: 'character',
+      revealedAtEpisode: 2,
+      revealedAtChapter: 6,
+      revealedAtFilm: 1,
+      name: { en: 'Hermione Granger', it: 'Hermione Granger' },
+      summary: {
+        en: 'A girl with Muggle parents who has already studied magic before term starts.',
+        it: 'Una ragazza con genitori babbani che ha studiato la magia ancora prima dell’inizio delle lezioni.',
+      },
+      visual: { art: 'hermione-granger', tint: 'magenta' },
+    },
+    // Books: his grandmother says his name on the platform. Show: he looks for his toad on the train.
+    {
+      id: 'neville-longbottom',
+      kind: 'character',
+      revealedAtEpisode: 2,
+      revealedAtChapter: 6,
+      revealedAtFilm: 1,
+      name: { en: 'Neville Longbottom', it: 'Neville Paciock' },
+      summary: {
+        en: 'A first-year who loses his toad on the way to Hogwarts.',
+        it: 'Uno studente del primo anno che perde il rospo durante il viaggio per Hogwarts.',
+      },
+      visual: { art: 'neville-longbottom', tint: 'sand' },
+    },
+    // Books: he gives his name on the train. Show: his father says it on the platform.
+    {
+      id: 'draco-malfoy',
+      kind: 'character',
+      revealedAtEpisode: 2,
+      revealedAtChapter: 6,
+      revealedAtFilm: 1,
+      name: { en: 'Draco Malfoy', it: 'Draco Malfoy' },
+      summary: {
+        en: 'A boy from an old family of wizards who looks down on anyone with Muggle parents.',
+        it: 'Un ragazzo di un’antica famiglia di maghi che disprezza chi ha genitori babbani.',
+      },
+      visual: { art: 'draco-malfoy', tint: 'ice' },
+    },
+    // Books: Draco introduces him on the train. Show: with Draco on the train.
+    {
+      id: 'crabbe',
+      kind: 'character',
+      revealedAtEpisode: 2,
+      revealedAtChapter: 6,
+      revealedAtFilm: 1,
+      name: { en: 'Crabbe', it: 'Tiger' },
+      summary: {
+        en: 'A big boy who follows Draco Malfoy everywhere.',
+        it: 'Un ragazzo grande e grosso che segue Draco Malfoy ovunque.',
+      },
+      visual: { art: 'crabbe', tint: 'green' },
+    },
+    // Books: Draco introduces him on the train. Show: Draco calls him on the platform.
+    {
+      id: 'goyle',
+      kind: 'character',
+      revealedAtEpisode: 2,
+      revealedAtChapter: 6,
+      revealedAtFilm: 1,
+      name: { en: 'Goyle', it: 'Goyle' },
+      summary: {
+        en: 'One of the two boys who follow Draco Malfoy.',
+        it: 'Uno dei due ragazzi che seguono Draco Malfoy.',
+      },
+      visual: { art: 'goyle', tint: 'teal' },
+    },
+    // Books: his mother sends him through the barrier first. Show: he leads the first-years in episode 2; no source read says he is named at breakfast in episode 1.
+    {
+      id: 'percy-weasley',
+      kind: 'character',
+      revealedAtEpisode: 2,
+      revealedAtChapter: 6,
+      revealedAtFilm: 1,
+      name: { en: 'Percy Weasley', it: 'Percy Weasley' },
+      summary: {
+        en: 'Ron’s older brother, a prefect at Hogwarts.',
+        it: 'Il fratello maggiore di Ron, prefetto a Hogwarts.',
+      },
+      visual: { art: 'percy-weasley', tint: 'ocher' },
+    },
+    // Books: his mother calls him at the barrier. Show: in the cast of episode 2; no source read says he is named at breakfast in episode 1.
+    {
+      id: 'fred-weasley',
+      kind: 'character',
+      revealedAtEpisode: 2,
+      revealedAtChapter: 6,
+      revealedAtFilm: 1,
+      name: { en: 'Fred Weasley', it: 'Fred Weasley' },
+      summary: {
+        en: 'One of Ron’s twin brothers.',
+        it: 'Uno dei fratelli gemelli di Ron.',
+      },
+      visual: { art: 'fred-weasley', tint: 'vermilion' },
+    },
+    // Books: he gives his name at the barrier. Show: in the cast of episode 2; no source read says he is named at breakfast in episode 1.
+    {
+      id: 'george-weasley',
+      kind: 'character',
+      revealedAtEpisode: 2,
+      revealedAtChapter: 6,
+      revealedAtFilm: 1,
+      name: { en: 'George Weasley', it: 'George Weasley' },
+      summary: {
+        en: 'Fred’s twin and one of Ron’s older brothers.',
+        it: 'Il gemello di Fred e uno dei fratelli maggiori di Ron.',
+      },
+      visual: { art: 'george-weasley', tint: 'red' },
+    },
+    // Books: her mother says her name on the platform. Show: with her mother at the station.
+    {
+      id: 'ginny-weasley',
+      kind: 'character',
+      revealedAtEpisode: 2,
+      revealedAtChapter: 6,
+      revealedAtFilm: 1,
+      name: { en: 'Ginny Weasley', it: 'Ginny Weasley' },
+      summary: {
+        en: 'Ron’s younger sister, not yet old enough for Hogwarts.',
+        it: 'La sorella minore di Ron, ancora troppo piccola per Hogwarts.',
+      },
+      visual: { art: 'ginny-weasley', tint: 'flamingo' },
+    },
+    // Books: Percy says his name at the feast. Show: Ron says it at the feast.
+    {
+      id: 'severus-snape',
+      kind: 'character',
+      revealedAtEpisode: 2,
+      revealedAtChapter: 7,
+      revealedAtFilm: 1,
+      name: { en: 'Severus Snape', it: 'Severus Piton' },
+      summary: {
+        en: 'A Hogwarts teacher who stares at Harry during the first feast.',
+        it: 'Un insegnante di Hogwarts che fissa Harry durante il primo banchetto.',
+      },
+      visual: { art: 'severus-snape', tint: 'blue' },
+    },
+    // Books: Dumbledore names him at the feast. Films: the caretaker of the first film. Show: seen at the feast in episode 2, not named by any source read.
+    {
+      id: 'filch',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 7,
+      revealedAtFilm: 1,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Filch', it: 'Gazza' },
+      summary: {
+        en: 'The caretaker of Hogwarts.',
+        it: 'Il custode di Hogwarts.',
+      },
+      visual: { art: 'filch', tint: 'sand' },
+    },
+    // Books: Percy says his name on the way to the common room. Films: cut from the first one. Show: not in episodes 1 and 2.
+    {
+      id: 'peeves',
+      kind: 'character',
+      revealedAtEpisode: 8,
+      revealedAtChapter: 7,
+      source: 'chapter',
+      name: { en: 'Peeves', it: 'Pix' },
+      summary: {
+        en: 'The poltergeist of Hogwarts, who throws things at the first-years.',
+        it: 'Il poltergeist di Hogwarts, che lancia oggetti agli studenti del primo anno.',
+      },
+      visual: { art: 'peeves', tint: 'azure' },
+    },
+    // Books: McGonagall says his name at his classroom door. Films: the teacher of the feather lesson. Show: seen at the feast in episode 2, not named by any source read.
+    {
+      id: 'flitwick',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 9,
+      revealedAtFilm: 1,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Flitwick', it: 'Vitious' },
+      summary: {
+        en: 'The Charms teacher, a very small wizard.',
+        it: 'L’insegnante di Incantesimi, un mago molto piccolo.',
+      },
+      visual: { art: 'flitwick', tint: 'cyan' },
+    },
+    // Books: another centaur says his name. Films: Hagrid greets him. Show: not in episodes 1 and 2.
+    {
+      id: 'firenze',
+      kind: 'character',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 15,
+      revealedAtFilm: 1,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Firenze', it: 'Fiorenzo' },
+      summary: {
+        en: 'A centaur who saves Harry in the Forbidden Forest.',
+        it: 'Un centauro che salva Harry nella Foresta Proibita.',
+      },
+      visual: { art: 'firenze', tint: 'yellow' },
+    },
+    // Books and show: Draco names it in the robe shop.
+    {
+      id: 'slytherin',
+      kind: 'faction',
+      revealedAtEpisode: 2,
+      revealedAtChapter: 5,
+      revealedAtFilm: 1,
+      name: { en: 'Slytherin', it: 'Serpeverde' },
+      summary: {
+        en: 'One of the four houses of Hogwarts. Its emblem is a snake.',
+        it: 'Una delle quattro case di Hogwarts. Il suo simbolo è un serpente.',
+      },
+      visual: { art: 'slytherin', tint: 'green' },
+    },
+    // Books and show: Draco names it in the robe shop.
+    {
+      id: 'hufflepuff',
+      kind: 'faction',
+      revealedAtEpisode: 2,
+      revealedAtChapter: 5,
+      revealedAtFilm: 1,
+      name: { en: 'Hufflepuff', it: 'Tassorosso' },
+      summary: {
+        en: 'One of the four houses of Hogwarts. Its emblem is a badger.',
+        it: 'Una delle quattro case di Hogwarts. Il suo simbolo è un tasso.',
+      },
+      visual: { art: 'hufflepuff', tint: 'yellow' },
+    },
+    // Books: Ron and Hermione name it on the train. Show: Draco names it in the robe shop.
+    {
+      id: 'gryffindor',
+      kind: 'faction',
+      revealedAtEpisode: 2,
+      revealedAtChapter: 6,
+      revealedAtFilm: 1,
+      name: { en: 'Gryffindor', it: 'Grifondoro' },
+      summary: {
+        en: 'One of the four houses of Hogwarts. Its emblem is a lion.',
+        it: 'Una delle quattro case di Hogwarts. Il suo simbolo è un leone.',
+      },
+      visual: { art: 'gryffindor', tint: 'red' },
+    },
+    // Books: Hermione names it on the train. Show: Draco names it in the robe shop.
+    {
+      id: 'ravenclaw',
+      kind: 'faction',
+      revealedAtEpisode: 2,
+      revealedAtChapter: 6,
+      revealedAtFilm: 1,
+      name: { en: 'Ravenclaw', it: 'Corvonero' },
+      summary: {
+        en: 'One of the four houses of Hogwarts. Its emblem is an eagle.',
+        it: 'Una delle quattro case di Hogwarts. Il suo simbolo è un’aquila.',
+      },
+      visual: { art: 'ravenclaw', tint: 'blue' },
+    },
+    // Books: printed on the letters. Show: the Dursleys’ address, where Harry’s letter comes.
+    {
+      id: 'privet-drive',
+      kind: 'place',
+      revealedAtEpisode: 1,
+      revealedAtChapter: 3,
+      revealedAtFilm: 1,
+      name: { en: 'Privet Drive', it: 'Privet Drive' },
+      summary: {
+        en: 'The street of identical houses where the Dursleys live.',
+        it: 'La strada di case tutte uguali dove vivono i Dursley.',
+      },
+      visual: { art: 'privet-drive', tint: 'sand' },
+    },
+    // Books: Hagrid names it in the hut. Show: Hermione’s parents are told about it, and Harry gets his letter.
+    {
+      id: 'hogwarts',
+      kind: 'place',
+      revealedAtEpisode: 1,
+      revealedAtChapter: 4,
+      revealedAtFilm: 1,
+      name: { en: 'Hogwarts', it: 'Hogwarts' },
+      summary: {
+        en: 'A school of witchcraft and wizardry in a castle.',
+        it: 'Una scuola di magia e stregoneria in un castello.',
+      },
+      visual: { art: 'hogwarts', tint: 'lavender' },
+    },
+    // Books: Hagrid welcomes Harry to it. Show: he reaches it at the end of episode 1; its shops are episode 2’s.
+    {
+      id: 'diagon-alley',
+      kind: 'place',
+      revealedAtEpisode: 2,
+      revealedAtChapter: 5,
+      revealedAtFilm: 1,
+      name: { en: 'Diagon Alley', it: 'Diagon Alley' },
+      summary: {
+        en: 'A shopping street for wizards, hidden in London.',
+        it: 'Una via di negozi per maghi, nascosta a Londra.',
+      },
+      visual: { art: 'diagon-alley', tint: 'orange' },
+    },
+    // Books: Hagrid names it at the door. Show: visited in episode 1, where no source read gives its name.
+    {
+      id: 'leaky-cauldron',
+      kind: 'place',
+      revealedAtEpisode: 2,
+      revealedAtChapter: 5,
+      revealedAtFilm: 1,
+      name: { en: 'Leaky Cauldron', it: 'Paiolo Magico' },
+      summary: {
+        en: 'A wizards’ pub in London. The way to Diagon Alley is behind it.',
+        it: 'Un pub per maghi a Londra. Sul retro c’è il passaggio per Diagon Alley.',
+      },
+      visual: { art: 'leaky-cauldron', tint: 'ocher' },
+    },
+    // Books: Hagrid names it on the way to London. Show: Harry and Hagrid visit it.
+    {
+      id: 'gringotts',
+      kind: 'place',
+      revealedAtEpisode: 2,
+      revealedAtChapter: 5,
+      revealedAtFilm: 1,
+      name: { en: 'Gringotts', it: 'Gringott' },
+      summary: {
+        en: 'The wizards’ bank, run by goblins.',
+        it: 'La banca dei maghi, gestita dai folletti.',
+      },
+      visual: { art: 'gringotts', tint: 'ice' },
+    },
+    // Books: Hagrid names it when he gives Harry the ticket. Show: Vernon drives him there.
+    {
+      id: 'kings-cross',
+      kind: 'place',
+      revealedAtEpisode: 2,
+      revealedAtChapter: 5,
+      revealedAtFilm: 1,
+      name: { en: 'King’s Cross', it: 'King’s Cross' },
+      summary: {
+        en: 'The London station where the train to Hogwarts leaves.',
+        it: 'La stazione di Londra da cui parte il treno per Hogwarts.',
+      },
+      visual: { art: 'kings-cross', tint: 'yellow' },
+    },
+    // Books: Vernon reads it off the ticket. Show: Harry tells Vernon.
+    {
+      id: 'platform-nine-and-three-quarters',
+      kind: 'place',
+      revealedAtEpisode: 2,
+      revealedAtChapter: 6,
+      revealedAtFilm: 1,
+      name: {
+        en: 'Platform Nine and Three-Quarters',
+        it: 'Binario Nove e Tre Quarti',
+      },
+      summary: {
+        en: 'The hidden platform of the train to Hogwarts.',
+        it: 'Il binario nascosto del treno per Hogwarts.',
+      },
+      visual: { art: 'platform-nine-and-three-quarters', tint: 'red' },
+    },
+    // Books: McGonagall names it before the Sorting. Show: the Sorting of episode 2.
+    {
+      id: 'great-hall',
+      kind: 'place',
+      revealedAtEpisode: 2,
+      revealedAtChapter: 7,
+      revealedAtFilm: 1,
+      name: { en: 'Great Hall', it: 'Sala Grande' },
+      summary: {
+        en: 'The hall of Hogwarts where the houses eat, each at its own table.',
+        it: 'La sala di Hogwarts in cui le case mangiano, ognuna al suo tavolo.',
+      },
+      visual: { art: 'great-hall', tint: 'yellow' },
+    },
+    // Books: Dumbledore forbids it at the feast. Films: the same speech. Show: not in episodes 1 and 2.
+    {
+      id: 'third-floor-corridor',
+      kind: 'place',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 7,
+      revealedAtFilm: 1,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Third-floor corridor', it: 'Corridoio del terzo piano' },
+      summary: {
+        en: 'A corridor of Hogwarts that is closed to students.',
+        it: 'Un corridoio di Hogwarts vietato agli studenti.',
+      },
+      visual: { art: 'third-floor-corridor', tint: 'wine' },
+    },
+    // Books: the forest is mentioned from chapter 7, and its name is safe from its own chapter. Films: the detention. Show: not in episodes 1 and 2.
+    {
+      id: 'forbidden-forest',
+      kind: 'place',
+      revealedAtEpisode: NOT_SHOWN.episode,
+      revealedAtChapter: 15,
+      revealedAtFilm: 1,
+      untold: NOT_SHOWN.untold,
+      name: { en: 'Forbidden Forest', it: 'Foresta Proibita' },
+      summary: {
+        en: 'The forest in the grounds of Hogwarts, closed to students.',
+        it: 'La foresta nel parco di Hogwarts, vietata agli studenti.',
+      },
+      visual: { art: 'forbidden-forest', tint: 'teal' },
+    },
+  ],
+  dossiers: {
+    'albus-dumbledore': {
+      role: [
+        {
+          episode: 1,
+          chapter: 1,
+          film: 1,
+          value: { en: 'Wizard', it: 'Mago' },
+        },
+        {
+          episode: 2,
+          chapter: 4,
+          film: 1,
+          value: { en: 'Headmaster of Hogwarts', it: 'Preside di Hogwarts' },
+        },
+      ],
+      affiliation: [
+        {
+          episode: 2,
+          chapter: 4,
+          film: 1,
+          value: { en: 'Hogwarts', it: 'Hogwarts' },
+        },
+      ],
+      log: {
+        en: 'He arrives in the Dursleys’ street at night and leaves the baby on their doorstep.',
+        it: 'Arriva di notte nella strada dei Dursley e lascia il bambino davanti alla loro porta.',
+      },
+      status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
+    },
+    'minerva-mcgonagall': {
+      role: [
+        {
+          episode: 1,
+          chapter: 1,
+          film: 1,
+          value: { en: 'Witch', it: 'Strega' },
+        },
+        {
+          episode: 2,
+          chapter: 4,
+          film: 1,
+          value: {
+            en: 'Deputy headmistress of Hogwarts',
+            it: 'Vicepreside di Hogwarts',
+          },
+        },
+      ],
+      affiliation: [
+        {
+          episode: 2,
+          chapter: 4,
+          film: 1,
+          value: { en: 'Hogwarts', it: 'Hogwarts' },
+        },
+      ],
+      log: {
+        en: 'She has spent the day outside the Dursleys’ house as a cat.',
+        it: 'Ha passato la giornata davanti alla casa dei Dursley in forma di gatto.',
+      },
+      status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
+    },
+    'rubeus-hagrid': {
+      role: [
+        {
+          episode: 1,
+          chapter: 1,
+          film: 1,
+          value: {
+            en: 'Trusted by Albus Dumbledore',
+            it: 'Uomo di fiducia di Albus Silente',
+          },
+        },
+        {
+          episode: 2,
+          chapter: 4,
+          film: 1,
+          value: {
+            en: 'Keeper of Keys and Grounds at Hogwarts',
+            it: 'Custode delle Chiavi e dei Luoghi a Hogwarts',
+          },
+        },
+      ],
+      affiliation: [
+        {
+          episode: 2,
+          chapter: 4,
+          film: 1,
+          value: { en: 'Hogwarts', it: 'Hogwarts' },
+        },
+      ],
+      log: {
+        en: 'He lands in the Dursleys’ street at night, with the baby asleep.',
+        it: 'Atterra di notte nella strada dei Dursley, con il bambino addormentato.',
+      },
+      status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
+    },
+    'harry-potter': {
+      role: [
+        {
+          episode: 1,
+          chapter: 1,
+          film: 1,
+          value: { en: 'The boy who survived', it: 'Il bambino sopravvissuto' },
+        },
+        {
+          episode: 2,
+          chapter: 7,
+          film: 1,
+          value: {
+            en: 'First-year at Hogwarts',
+            it: 'Studente del primo anno a Hogwarts',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 9,
+          film: 1,
+          value: {
+            en: 'First-year and Gryffindor Seeker',
+            it: 'Studente del primo anno e Cercatore di Grifondoro',
+          },
+        },
+      ],
+      affiliation: [
+        {
+          episode: 1,
+          chapter: 1,
+          film: 1,
+          value: { en: 'The Dursley family', it: 'Famiglia Dursley' },
+        },
+        {
+          episode: 2,
+          chapter: 7,
+          film: 1,
+          factions: ['gryffindor'],
+          value: { en: 'Gryffindor', it: 'Grifondoro' },
+        },
+      ],
+      log: {
+        en: 'He is one year old when Lord Voldemort attacks his family. It leaves him with a scar shaped like a bolt of lightning.',
+        it: 'Ha un anno quando Lord Voldemort attacca la sua famiglia. Gli resta una cicatrice a forma di saetta.',
+      },
+      status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
+    },
+    'lord-voldemort': {
+      role: { en: 'Dark wizard', it: 'Mago oscuro' },
+      affiliation: [
+        {
+          episode: 1,
+          chapter: 1,
+          film: 1,
+          value: { en: 'None known', it: 'Nessuna nota' },
+        },
+      ],
+      log: {
+        en: 'Most wizards avoid his name and call him You-Know-Who. He could not kill the baby Harry, and nobody knows why.',
+        it: 'Quasi tutti i maghi evitano il suo nome e lo chiamano Tu-Sai-Chi. Non è riuscito a uccidere il piccolo Harry, e nessuno sa perché.',
+      },
+      status: [
+        { episode: 1, chapter: 1, film: 1, value: 'unknown' },
+        { ...NOT_SHOWN, chapter: 15, film: 1, value: 'alive' },
+      ],
+    },
+    'petunia-dursley': {
+      role: { en: 'Harry Potter’s aunt', it: 'Zia di Harry Potter' },
+      affiliation: [
+        {
+          episode: 1,
+          chapter: 1,
+          film: 1,
+          value: { en: 'The Dursley family', it: 'Famiglia Dursley' },
+        },
+      ],
+      log: {
+        en: 'She does not like to talk about her sister.',
+        it: 'Non ama parlare della sorella.',
+      },
+      status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
+    },
+    'dudley-dursley': {
+      role: { en: 'Harry Potter’s cousin', it: 'Cugino di Harry Potter' },
+      affiliation: [
+        {
+          episode: 1,
+          chapter: 1,
+          film: 1,
+          value: { en: 'The Dursley family', it: 'Famiglia Dursley' },
+        },
+      ],
+      log: {
+        en: 'He is about the same age as Harry. His parents give him whatever he asks for.',
+        it: 'Ha più o meno l’età di Harry. I genitori gli danno tutto quello che chiede.',
+      },
+      status: [{ episode: 1, chapter: 1, film: 1, value: 'alive' }],
+    },
+    'vernon-dursley': {
+      role: { en: 'Harry Potter’s uncle', it: 'Zio di Harry Potter' },
+      affiliation: [
+        {
+          episode: 1,
+          chapter: 2,
+          film: 1,
+          value: { en: 'The Dursley family', it: 'Famiglia Dursley' },
+        },
+      ],
+      log: {
+        en: 'He dislikes anything out of the ordinary, and his nephew most of all.',
+        it: 'Non sopporta niente di insolito, e il nipote meno di tutto.',
+      },
+      status: [{ episode: 1, chapter: 2, film: 1, value: 'alive' }],
+    },
+    'ollivander': {
+      role: { en: 'Wandmaker', it: 'Fabbricante di bacchette' },
+      affiliation: [
+        {
+          episode: 2,
+          chapter: 5,
+          film: 1,
+          value: {
+            en: 'His shop in Diagon Alley',
+            it: 'Il suo negozio a Diagon Alley',
+          },
+        },
+      ],
+      log: {
+        en: 'He remembers every wand he has sold. The one that suits Harry has the same core as Voldemort’s.',
+        it: 'Ricorda ogni bacchetta che ha venduto. Quella adatta a Harry ha lo stesso nucleo di quella di Voldemort.',
+      },
+      status: [{ episode: 2, chapter: 5, film: 1, value: 'alive' }],
+    },
+    'quirrell': {
+      role: [
+        {
+          episode: 2,
+          chapter: 5,
+          film: 1,
+          value: {
+            en: 'Defence Against the Dark Arts teacher',
+            it: 'Insegnante di Difesa contro le Arti Oscure',
+          },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 17,
+          film: 1,
+          value: {
+            en: 'Teacher who served Lord Voldemort in secret',
+            it: 'Insegnante che serviva in segreto Lord Voldemort',
+          },
+        },
+      ],
+      affiliation: [
+        {
+          episode: 2,
+          chapter: 5,
+          film: 1,
+          value: { en: 'Hogwarts', it: 'Hogwarts' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 17,
+          film: 1,
+          value: { en: 'Lord Voldemort', it: 'Lord Voldemort' },
+        },
+      ],
+      log: {
+        en: 'His subject teaches students to protect themselves from dark magic.',
+        it: 'La sua materia insegna agli studenti a proteggersi dalla magia oscura.',
+      },
+      status: [
+        { episode: 2, chapter: 5, film: 1, value: 'alive' },
+        { ...NOT_SHOWN, chapter: 17, film: 1, value: 'deceased' },
+      ],
+    },
+    'ron-weasley': {
+      role: {
+        en: 'First-year at Hogwarts',
+        it: 'Studente del primo anno a Hogwarts',
+      },
+      affiliation: [
+        {
+          episode: 2,
+          chapter: 7,
+          film: 1,
+          factions: ['gryffindor'],
+          value: { en: 'Gryffindor', it: 'Grifondoro' },
+        },
+      ],
+      log: {
+        en: 'He travels with an old grey rat called Scabbers.',
+        it: 'Viaggia con un vecchio topo grigio di nome Crosta.',
+      },
+      status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
+    },
+    'hermione-granger': {
+      role: {
+        en: 'First-year at Hogwarts',
+        it: 'Studentessa del primo anno a Hogwarts',
+      },
+      affiliation: [
+        {
+          episode: 2,
+          chapter: 7,
+          film: 1,
+          factions: ['gryffindor'],
+          value: { en: 'Gryffindor', it: 'Grifondoro' },
+        },
+      ],
+      log: {
+        en: 'On the train she helps a boy look for his lost toad.',
+        it: 'Sul treno aiuta un ragazzo a cercare il rospo che ha perso.',
+      },
+      status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
+    },
+    'neville-longbottom': {
+      role: {
+        en: 'First-year at Hogwarts',
+        it: 'Studente del primo anno a Hogwarts',
+      },
+      affiliation: [
+        {
+          episode: 2,
+          chapter: 7,
+          film: 1,
+          factions: ['gryffindor'],
+          value: { en: 'Gryffindor', it: 'Grifondoro' },
+        },
+      ],
+      log: {
+        en: 'He looks for the toad all over the train, and finds it again when the journey is over.',
+        it: 'Cerca il rospo per tutto il treno, e lo ritrova alla fine del viaggio.',
+      },
+      status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
+    },
+    'draco-malfoy': {
+      role: {
+        en: 'First-year at Hogwarts',
+        it: 'Studente del primo anno a Hogwarts',
+      },
+      affiliation: [
+        {
+          episode: 2,
+          chapter: 7,
+          film: 1,
+          factions: ['slytherin'],
+          value: { en: 'Slytherin', it: 'Serpeverde' },
+        },
+      ],
+      log: {
+        en: 'He offers Harry his friendship, and Harry refuses.',
+        it: 'Offre a Harry la sua amicizia, e Harry rifiuta.',
+      },
+      status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
+    },
+    'crabbe': {
+      role: {
+        en: 'First-year at Hogwarts',
+        it: 'Studente del primo anno a Hogwarts',
+      },
+      affiliation: [
+        {
+          episode: 2,
+          chapter: 7,
+          film: 1,
+          factions: ['slytherin'],
+          value: { en: 'Slytherin', it: 'Serpeverde' },
+        },
+      ],
+      log: {
+        en: 'He stands beside Draco like a bodyguard.',
+        it: 'Sta accanto a Draco come una guardia del corpo.',
+      },
+      status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
+    },
+    'goyle': {
+      role: {
+        en: 'First-year at Hogwarts',
+        it: 'Studente del primo anno a Hogwarts',
+      },
+      affiliation: [
+        {
+          episode: 2,
+          chapter: 7,
+          film: 1,
+          factions: ['slytherin'],
+          value: { en: 'Slytherin', it: 'Serpeverde' },
+        },
+      ],
+      log: {
+        en: 'He and Crabbe are never far from Draco.',
+        it: 'Lui e Tiger non si allontanano mai da Draco.',
+      },
+      status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
+    },
+    'percy-weasley': {
+      role: { en: 'Gryffindor prefect', it: 'Prefetto di Grifondoro' },
+      affiliation: [
+        {
+          episode: 2,
+          chapter: 6,
+          film: 1,
+          factions: ['gryffindor'],
+          value: { en: 'Gryffindor', it: 'Grifondoro' },
+        },
+      ],
+      log: {
+        en: 'A prefect is an older student who helps the teachers keep order.',
+        it: 'Un prefetto è uno studente più grande che aiuta gli insegnanti a mantenere l’ordine.',
+      },
+      status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
+    },
+    'fred-weasley': {
+      role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
+      affiliation: [
+        {
+          episode: 2,
+          chapter: 6,
+          film: 1,
+          factions: ['gryffindor'],
+          value: { en: 'Gryffindor', it: 'Grifondoro' },
+        },
+      ],
+      log: {
+        en: 'He and George are hard to tell apart.',
+        it: 'Lui e George sono difficili da distinguere.',
+      },
+      status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
+    },
+    'george-weasley': {
+      role: { en: 'Hogwarts student', it: 'Studente di Hogwarts' },
+      affiliation: [
+        {
+          episode: 2,
+          chapter: 6,
+          film: 1,
+          factions: ['gryffindor'],
+          value: { en: 'Gryffindor', it: 'Grifondoro' },
+        },
+      ],
+      log: {
+        en: 'He goes to Hogwarts with Fred, Percy and Ron.',
+        it: 'Va a Hogwarts con Fred, Percy e Ron.',
+      },
+      status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
+    },
+    'ginny-weasley': {
+      role: { en: 'Ron’s sister', it: 'Sorella di Ron' },
+      affiliation: [
+        {
+          episode: 2,
+          chapter: 6,
+          film: 1,
+          value: { en: 'The Weasley family', it: 'Famiglia Weasley' },
+        },
+      ],
+      log: {
+        en: 'She goes to the station with her mother to see her brothers off.',
+        it: 'Accompagna con la madre i fratelli alla stazione.',
+      },
+      status: [{ episode: 2, chapter: 6, film: 1, value: 'alive' }],
+    },
+    'severus-snape': {
+      role: [
+        {
+          episode: 2,
+          chapter: 7,
+          film: 1,
+          value: { en: 'Hogwarts teacher', it: 'Insegnante di Hogwarts' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 8,
+          film: 1,
+          value: { en: 'Potions teacher', it: 'Insegnante di Pozioni' },
+        },
+        {
+          ...NOT_SHOWN,
+          chapter: 17,
+          film: 1,
+          value: {
+            en: 'Potions teacher, who protected Harry from Quirrell',
+            it: 'Insegnante di Pozioni, che ha protetto Harry da Raptor',
+          },
+        },
+      ],
+      affiliation: [
+        {
+          episode: 2,
+          chapter: 8,
+          film: 1,
+          factions: ['slytherin'],
+          value: { en: 'Slytherin', it: 'Serpeverde' },
+        },
+      ],
+      log: {
+        en: 'When their eyes meet, Harry’s scar hurts.',
+        it: 'Quando i loro sguardi si incrociano, a Harry fa male la cicatrice.',
+      },
+      status: [{ episode: 2, chapter: 7, film: 1, value: 'alive' }],
+    },
+    'filch': {
+      role: { en: 'Caretaker', it: 'Custode' },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 7,
+          film: 1,
+          value: { en: 'Hogwarts', it: 'Hogwarts' },
+        },
+      ],
+      log: {
+        en: 'At the first feast Dumbledore passes on a warning from him to the whole school.',
+        it: 'Al primo banchetto Silente riferisce a tutta la scuola un suo avvertimento.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 7, film: 1, value: 'alive' }],
+    },
+    'peeves': {
+      role: { en: 'Poltergeist', it: 'Poltergeist' },
+      affiliation: [
+        {
+          episode: 8,
+          chapter: 7,
+          source: 'chapter',
+          value: { en: 'Hogwarts', it: 'Hogwarts' },
+        },
+      ],
+      log: {
+        en: 'Percy tells him to leave, and he drops a bundle of walking sticks on Neville.',
+        it: 'Percy gli dice di andarsene, e lui lascia cadere un fascio di bastoni su Neville.',
+      },
+      status: [{ episode: 8, chapter: 7, source: 'chapter', value: 'alive' }],
+    },
+    'flitwick': {
+      role: { en: 'Charms teacher', it: 'Insegnante di Incantesimi' },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 9,
+          film: 1,
+          value: { en: 'Hogwarts', it: 'Hogwarts' },
+        },
+      ],
+      log: {
+        en: 'He stands on a pile of books to see over his desk.',
+        it: 'Sta in piedi su una pila di libri per vedere oltre la cattedra.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 9, film: 1, value: 'alive' }],
+    },
+    'firenze': {
+      role: { en: 'Centaur', it: 'Centauro' },
+      affiliation: [
+        {
+          ...NOT_SHOWN,
+          chapter: 15,
+          film: 1,
+          value: {
+            en: 'The centaurs of the Forbidden Forest',
+            it: 'I centauri della Foresta Proibita',
+          },
+        },
+      ],
+      log: {
+        en: 'He drives away the figure that is drinking a unicorn’s blood.',
+        it: 'Mette in fuga la figura che beve il sangue di un unicorno.',
+      },
+      status: [{ ...NOT_SHOWN, chapter: 15, film: 1, value: 'alive' }],
+    },
+  },
+}
+
+/** What each place of the first story is, and who is first met there. */
+export const PHILOSOPHERS_STONE_PLACES: Record<
+  string,
+  PlaceDossier<PotterVocabulary>
+> = {
+  'privet-drive': {
+    form: 'street',
+    region: 'surrey',
+    landmark: {
+      en: 'The Dursleys’ house, number four',
+      it: 'La casa dei Dursley, al numero quattro',
+    },
+    log: {
+      en: 'Harry grows up here. His bedroom is the cupboard under the stairs.',
+      it: 'Harry cresce qui. La sua camera è il ripostiglio sotto le scale.',
+    },
+    filedHere: [
+      'harry-potter',
+      'petunia-dursley',
+      'dudley-dursley',
+      'vernon-dursley',
+      'albus-dumbledore',
+      'minerva-mcgonagall',
+      'rubeus-hagrid',
+    ],
+  },
+  'hogwarts': {
+    form: 'school',
+    region: 'school-grounds',
+    landmark: {
+      en: 'The castle above the lake',
+      it: 'Il castello sopra il lago',
+    },
+    log: {
+      en: 'Students start at eleven. A letter tells Harry that he has a place here.',
+      it: 'Gli studenti cominciano a undici anni. Una lettera annuncia a Harry che è stato ammesso.',
+    },
+    filedHere: ['filch', 'peeves', 'flitwick'],
+  },
+  'diagon-alley': {
+    form: 'street',
+    region: 'london',
+    landmark: {
+      en: 'The crooked shop fronts',
+      it: 'Le facciate storte dei negozi',
+    },
+    log: {
+      en: 'Harry buys his robes and his wand here before his first year.',
+      it: 'Harry compra qui le divise e la bacchetta prima del primo anno.',
+    },
+    filedHere: ['ollivander'],
+  },
+  'leaky-cauldron': {
+    form: 'pub',
+    region: 'london',
+    landmark: { en: 'The sign with a cauldron', it: 'L’insegna con il paiolo' },
+    log: {
+      en: 'The customers recognise Harry and want to shake his hand.',
+      it: 'I clienti riconoscono Harry e vogliono stringergli la mano.',
+    },
+    filedHere: [],
+  },
+  'gringotts': {
+    form: 'bank',
+    region: 'london',
+    landmark: {
+      en: 'The white building above the shops',
+      it: 'L’edificio bianco che sovrasta i negozi',
+    },
+    log: {
+      en: 'Harry finds the money his parents left him. Hagrid takes a small package from another vault.',
+      it: 'Harry trova il denaro che gli hanno lasciato i genitori. Hagrid ritira un pacchetto da un’altra camera blindata.',
+    },
+    filedHere: [],
+  },
+  'kings-cross': {
+    form: 'station',
+    region: 'london',
+    landmark: {
+      en: 'The two arches and the clock',
+      it: 'I due archi e l’orologio',
+    },
+    log: {
+      en: 'Harry arrives with his trunk and his owl, and cannot find his platform.',
+      it: 'Harry arriva con il baule e la civetta, e non trova il suo binario.',
+    },
+    filedHere: [],
+  },
+  'platform-nine-and-three-quarters': {
+    form: 'platform',
+    region: 'london',
+    landmark: {
+      en: 'The barrier between platforms nine and ten',
+      it: 'La barriera tra i binari nove e dieci',
+    },
+    log: {
+      en: 'To reach it, you walk straight at the barrier. Ron’s mother shows Harry how.',
+      it: 'Per arrivarci bisogna camminare dritti verso la barriera. La madre di Ron spiega a Harry come fare.',
+    },
+    filedHere: [
+      'ron-weasley',
+      'hermione-granger',
+      'neville-longbottom',
+      'draco-malfoy',
+      'crabbe',
+      'goyle',
+      'percy-weasley',
+      'fred-weasley',
+      'george-weasley',
+      'ginny-weasley',
+    ],
+  },
+  'great-hall': {
+    form: 'hall',
+    region: 'school-grounds',
+    landmark: {
+      en: 'The ceiling that looks like the sky',
+      it: 'Il soffitto che sembra il cielo',
+    },
+    log: {
+      en: 'The Sorting Hat puts each first-year in a house here.',
+      it: 'Qui il Cappello Parlante assegna ogni studente del primo anno a una casa.',
+    },
+    filedHere: ['severus-snape'],
+  },
+  'third-floor-corridor': {
+    form: 'corridor',
+    region: 'school-grounds',
+    landmark: { en: 'The door at its end', it: 'La porta in fondo' },
+    log: {
+      en: 'Dumbledore warns the whole school to stay away from it this year.',
+      it: 'Silente avverte tutta la scuola di starne alla larga per quest’anno.',
+    },
+    filedHere: [],
+  },
+  'forbidden-forest': {
+    form: 'forest',
+    region: 'school-grounds',
+    landmark: {
+      en: 'The old trees around the path',
+      it: 'I vecchi alberi intorno al sentiero',
+    },
+    log: {
+      en: 'Harry, Hermione and Draco serve a detention here with Hagrid, who is looking for a wounded unicorn.',
+      it: 'Harry, Hermione e Draco scontano qui una punizione con Hagrid, che cerca un unicorno ferito.',
+    },
+    filedHere: ['firenze'],
+  },
+}

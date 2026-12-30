@@ -121,7 +121,10 @@ function openedBy(
     )
 }
 
-describe.each(LOADED_SERIES)('$slug relationships', (series) => {
+/** Every series but Harry Potter, which files no relationship yet (#2585). */
+const RELATED = LOADED_SERIES.filter(({ slug }) => slug !== 'harry-potter')
+
+describe.each(RELATED)('$slug relationships', (series) => {
   const { archive } = series
   const characterPayload = payloadsFor(archive).find(
     ({ name }) => name === 'loadRelationships',

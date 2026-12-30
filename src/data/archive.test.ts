@@ -479,7 +479,11 @@ describe.each(LOADED_SERIES)(
         expect(first?.gate, label).toStrictEqual({
           revealedAtEpisode: character.revealedAtEpisode,
           revealedAtChapter: character.revealedAtChapter,
+          ...(character.revealedAtFilm !== undefined && {
+            revealedAtFilm: character.revealedAtFilm,
+          }),
           ...(character.source !== undefined && { source: character.source }),
+          ...(character.untold !== undefined && { untold: character.untold }),
         })
         expect(
           changes.filter((step) => step.chapter === undefined),

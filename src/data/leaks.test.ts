@@ -20,7 +20,7 @@ import type {
 } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import { FIRST_CHAPTER, FIRST_EPISODE } from '~/lib/progress/bounds'
-import type { Source } from '~/lib/progress/spoiler'
+import { type Medium, type Source, thresholdIn } from '~/lib/progress/spoiler'
 import { tokenize } from '~/lib/prose/markers'
 import { COPIES } from '~/server/copy.server'
 import { laterNameOf } from '~/test/fog'
@@ -54,12 +54,16 @@ interface Text {
   /** The chapter a reader reaches it at (its gate, `datedOf`). */
   chapter: number
   episode: number
+  /** The film a reader reaches it after, in a series that has films. */
+  film?: number | undefined
   label: string
   /** The record the text belongs to; a filler entry belongs to none. */
   owner: Pick<Entity, 'id'>
   /** The one source that tells it, if one alone does (its gate's). */
   source: Source | undefined
   text: LocalizedText
+  /** The one source that has not told it yet (its gate's). */
+  untold?: Source | undefined
 }
 
 /** Whether a value is a string in every locale, which is a text to scan. */
@@ -120,10 +124,12 @@ function frozen(owner: Entity, field: string, text: LocalizedText): Text {
   return {
     chapter: owner.revealedAtChapter,
     episode: owner.revealedAtEpisode,
+    film: owner.revealedAtFilm,
     label: `${owner.id}.${field}`,
     owner,
     source: owner.source,
     text,
+    untold: owner.untold,
   }
 }
 
@@ -137,6 +143,8 @@ function dated(archive: ReaderArchive, owner: Entity, field: Field): Text[] {
       owner,
       source: entry.gate.source,
       text,
+      film: entry.gate.revealedAtFilm,
+      untold: entry.gate.untold,
     }))
   })
 }
@@ -172,6 +180,8 @@ function factionTexts(archive: ReaderArchive, owner: Entity): Text[] {
           label: `${owner.id}.faction@${String(entry.episode)}`,
           owner,
           source: entry.gate.source,
+          film: entry.gate.revealedAtFilm,
+          untold: entry.gate.untold,
           text: {
             en: factions.map((id) => groupLabel(slug, 'en', id)).join('; '),
             it: factions.map((id) => groupLabel(slug, 'it', id)).join('; '),
@@ -427,16 +437,25 @@ function mayShorten(word: string): boolean {
  * much a spoiler as a person's — "Marineford" in a text at episode 400 says
  * where the war will be. A record's own texts are behind its own threshold
  * already. A record one source alone tells is never reached by a text the
- * other source tells too, so such a text may never name it.
+ * other source tells too, so such a text may never name it. A text is held in
+ * every medium that tells it, the films among them, and in no other.
  */
 function filedAfter(other: Entity, text: Text): boolean {
-  const { chapter, episode, owner, source } = text
+  const { chapter, episode, film, owner, source, untold } = text
+  const reached: [Medium, number | undefined][] = [
+    ['episode', source === 'chapter' ? undefined : episode],
+    ['chapter', source === 'episode' ? undefined : chapter],
+    ['film', film],
+  ]
 
   return (
     other.id !== owner.id
-    && (!toldIn(other, source ?? null)
-      || (source !== 'chapter' && other.revealedAtEpisode > episode)
-      || (source !== 'episode' && other.revealedAtChapter > chapter))
+    && reached.some(
+      ([medium, at]) =>
+        at !== undefined
+        && medium !== untold
+        && (!toldIn(other, medium) || thresholdIn(other, medium) > at),
+    )
   )
 }
 
@@ -1169,14 +1188,51 @@ describe('a place word a series labels itself', () => {
   })
 })
 
+describe('a text of a series told by books, films and a show', () => {
+  const other: Entity = {
+    ...lastScanned(lastFiled().archive.entities),
+    id: 'reordered-person',
+    revealedAtChapter: 7,
+    revealedAtEpisode: 8,
+    revealedAtFilm: 2,
+    untold: 'episode',
+  }
+  delete other.source
+
+  const probe: Text = {
+    chapter: 7,
+    episode: 8,
+    film: 2,
+    label: 'probe',
+    owner: { id: 'probe' },
+    source: undefined,
+    text: everywhere('Probe'),
+    untold: 'episode',
+  }
+
+  it.each([
+    ['at the same points', probe, false],
+    ['a chapter too early', { ...probe, chapter: 6 }, true],
+    ['a film too early', { ...probe, film: 1 }, true],
+    [
+      'that the show tells and the record does not',
+      { ...probe, untold: undefined },
+      true,
+    ],
+  ])('may name a later record only %s: %#', (_label, text, expected) => {
+    expect(filedAfter(other, text)).toBe(expected)
+  })
+})
+
 describe('source-specific prose with reordered introductions', () => {
-  const other = {
+  const other: Entity = {
     ...lastScanned(lastFiled().archive.entities),
     id: 'reordered-person',
     revealedAtEpisode: 4,
     revealedAtChapter: 7,
   }
   delete other.source
+  delete other.untold
 
   it.each([
     ['episode', 4, 1, false],

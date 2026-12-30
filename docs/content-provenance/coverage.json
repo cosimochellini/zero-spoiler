@@ -34,5 +34,11 @@
       "fruits": "ruling:src/lib/progress/series.ts",
       "nen": "ruling:#921"
     }
+  },
+  "harry-potter": {
+    "chronicle": "ruling:#2576",
+    "featured": "ruling:#2576",
+    "features": "ruling:#2576",
+    "leadsNamed": "ruling:#2576"
   }
 }

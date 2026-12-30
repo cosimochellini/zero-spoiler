@@ -1,0 +1,226 @@
+import { describe, expect, it } from 'vitest'
+
+import { toldIn } from '~/data/reveal'
+import { DRAWINGS, REDRAWINGS } from '~/data/series/harry-potter/art'
+import type { Bookmark } from '~/lib/progress/episode'
+import { loadedSeries } from '~/test/series'
+
+import { characterPage } from './pages.server'
+import { drawingOf } from './project.server'
+import { type Reader, readerFor } from './reader.server'
+
+const { archive } = loadedSeries('harry-potter')
+
+type Medium = 'chapter' | 'episode' | 'film'
+
+/**
+ * Each record's gate in the books, the show and the films, by hand (#2576);
+ * `null` for a medium that has not told it.
+ */
+const RECORDS: [
+  id: string,
+  chapter: number,
+  episode: null | number,
+  film: null | number,
+][] = [
+  ['albus-dumbledore', 1, 1, 1],
+  ['minerva-mcgonagall', 1, 1, 1],
+  ['rubeus-hagrid', 1, 1, 1],
+  ['harry-potter', 1, 1, 1],
+  ['lord-voldemort', 1, 1, 1],
+  ['petunia-dursley', 1, 1, 1],
+  ['dudley-dursley', 1, 1, 1],
+  ['vernon-dursley', 2, 1, 1],
+  ['ollivander', 5, 2, 1],
+  ['quirrell', 5, 2, 1],
+  ['ron-weasley', 6, 2, 1],
+  ['hermione-granger', 6, 2, 1],
+  ['neville-longbottom', 6, 2, 1],
+  ['draco-malfoy', 6, 2, 1],
+  ['crabbe', 6, 2, 1],
+  ['goyle', 6, 2, 1],
+  ['percy-weasley', 6, 2, 1],
+  ['fred-weasley', 6, 2, 1],
+  ['george-weasley', 6, 2, 1],
+  ['ginny-weasley', 6, 2, 1],
+  ['severus-snape', 7, 2, 1],
+  ['filch', 7, null, 1],
+  ['peeves', 7, null, null],
+  ['flitwick', 9, null, 1],
+  ['firenze', 15, null, 1],
+  ['slytherin', 5, 2, 1],
+  ['hufflepuff', 5, 2, 1],
+  ['gryffindor', 6, 2, 1],
+  ['ravenclaw', 6, 2, 1],
+  ['privet-drive', 3, 1, 1],
+  ['hogwarts', 4, 1, 1],
+  ['diagon-alley', 5, 2, 1],
+  ['leaky-cauldron', 5, 2, 1],
+  ['gringotts', 5, 2, 1],
+  ['kings-cross', 5, 2, 1],
+  ['platform-nine-and-three-quarters', 6, 2, 1],
+  ['great-hall', 7, 2, 1],
+  ['third-floor-corridor', 7, null, 1],
+  ['forbidden-forest', 15, null, 1],
+]
+
+/** A bookmark at this count of a medium; `null`, nothing read, at 0. */
+function bookmarkAt(medium: Medium, count: number): Bookmark {
+  if (count === 0) {
+    return null
+  }
+  if (medium === 'film') {
+    return { mode: 'film', film: count }
+  }
+
+  return medium === 'chapter' ?
+      { mode: 'chapter', chapter: count }
+    : { mode: 'episode', episode: count }
+}
+
+function readerAt(medium: Medium, count: number): Reader {
+  return readerFor(archive, bookmarkAt(medium, count), 'en')
+}
+
+/** The last count of each medium: a reader who has read or seen it all. */
+const LAST = { chapter: 199, episode: 8, film: 8 } as const
+
+const CASES = RECORDS.flatMap(([id, chapter, episode, film]) => [
+  { id, medium: 'chapter' as const, gate: chapter },
+  { id, medium: 'episode' as const, gate: episode },
+  { id, medium: 'film' as const, gate: film },
+])
+/** A record's gate in a medium that tells it. */
+interface Told {
+  gate: number
+  id: string
+  medium: Medium
+}
+
+const TOLD = CASES.filter((each): each is Told => each.gate !== null)
+const UNTOLD = CASES.filter(({ gate }) => gate === null)
+
+function entityOf(id: string): (typeof archive.entities)[number] {
+  const entity = archive.entities.find((each) => each.id === id)
+  if (entity === undefined) {
+    throw new Error(`no record ${id}`)
+  }
+
+  return entity
+}
+
+/** What a character's page sends a reader, as text. */
+function sent(id: string, medium: Medium, count: number): string {
+  return JSON.stringify(characterPage(id, readerAt(medium, count)))
+}
+
+describe('the first story of Harry Potter', () => {
+  it('pins every record filed, once', () => {
+    const pinned = RECORDS.map(([id]) => id)
+
+    expect(pinned).toHaveLength(39)
+    expect(new Set(archive.entities.map(({ id }) => id))).toStrictEqual(
+      new Set(pinned),
+    )
+  })
+
+  it.each(TOLD)('opens $id at $medium $gate, not before', (pin) => {
+    const entity = entityOf(pin.id)
+
+    expect(readerAt(pin.medium, pin.gate - 1).sees(entity)).toBe(false)
+    expect(readerAt(pin.medium, pin.gate).sees(entity)).toBe(true)
+  })
+
+  it.each(UNTOLD)('never tells a reader by $medium that $id exists', (pin) => {
+    const reader = readerAt(pin.medium, LAST[pin.medium])
+
+    expect(reader.has(entityOf(pin.id))).toBe(false)
+  })
+
+  it('sends a film reader nothing of a character the films cut', () => {
+    expect(characterPage('peeves', readerAt('film', 8))).toBeUndefined()
+    expect(sent('peeves', 'chapter', 7)).toContain('Poltergeist')
+  })
+})
+
+describe('what the first story keeps for its end', () => {
+  const secret = 'served Lord Voldemort'
+
+  it('tells whom Quirrell serves at chapter 17 and film 1', () => {
+    expect(sent('quirrell', 'chapter', 16)).not.toContain(secret)
+    expect(sent('quirrell', 'chapter', 17)).toContain(secret)
+    expect(sent('quirrell', 'film', 1)).toContain(secret)
+  })
+
+  it('never tells it to a reader by episode', () => {
+    for (const episode of [2, 3, 8]) {
+      expect(sent('quirrell', 'episode', episode)).not.toContain(secret)
+      expect(sent('quirrell', 'episode', episode)).not.toContain('deceased')
+    }
+  })
+
+  it('takes the turban off at the same points', () => {
+    const quirrell = entityOf('quirrell')
+    const strokes = (medium: Medium, count: number): unknown =>
+      drawingOf(quirrell, readerAt(medium, count)).strokes
+    const unwound = REDRAWINGS['quirrell']?.[0]?.value
+
+    expect(unwound).toBeDefined()
+    expect(strokes('chapter', 16)).toStrictEqual(DRAWINGS.quirrell)
+    expect(strokes('chapter', 17)).toStrictEqual(unwound)
+    expect(strokes('film', 1)).toStrictEqual(unwound)
+    expect(strokes('episode', 8)).toStrictEqual(DRAWINGS.quirrell)
+  })
+
+  it('tells that Snape protected Harry at chapter 17, and not in the show', () => {
+    expect(sent('severus-snape', 'chapter', 16)).not.toContain('protected')
+    expect(sent('severus-snape', 'chapter', 17)).toContain('protected')
+    expect(sent('severus-snape', 'film', 1)).toContain('protected')
+    expect(sent('severus-snape', 'episode', 8)).not.toContain('protected')
+  })
+
+  it.each([
+    ['chapter', 14, 'unknown'],
+    ['chapter', 15, 'alive'],
+    ['film', 1, 'alive'],
+    ['episode', 8, 'unknown'],
+  ] as const)('reads Voldemort by %s %i as %s', (medium, count, status) => {
+    const reader = readerAt(medium, count)
+
+    expect(archive.latestOf(reader, entityOf('lord-voldemort'), 'status')).toBe(
+      status,
+    )
+  })
+
+  it.each([
+    ['chapter', 6],
+    ['episode', 1],
+  ] as const)('sorts Harry after %s %i', (medium, before) => {
+    expect(sent('harry-potter', medium, before)).not.toContain('Gryffindor')
+    expect(sent('harry-potter', medium, before + 1)).toContain('Gryffindor')
+  })
+})
+
+/** The dated fields a step of the first story is filed in. */
+const FIELDS = ['role', 'affiliation', 'status', 'redrawing'] as const
+
+/** A character's steps past the aired episodes that the show does tell. */
+function lateSteps(entity: (typeof archive.characters)[number]): string[] {
+  return FIELDS.flatMap((field) => {
+    const late = archive
+      .datedOf(entity, field)
+      .filter(({ gate }) => gate.revealedAtEpisode > 2)
+      .filter(({ gate }) => toldIn(gate, 'episode'))
+    return late.map(() => `${entity.id}.${field}`)
+  })
+}
+
+describe('the steps of the first story', () => {
+  it('leaves no step for the end of the season to open by itself', () => {
+    // Episode 8 only orders what the show has not told: a step filed there
+    // must say so, or it would open when the season ends.
+    expect(
+      archive.characters.flatMap((entity) => lateSteps(entity)),
+    ).toStrictEqual([])
+  })
+})

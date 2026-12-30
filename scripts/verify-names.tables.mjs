@@ -3,11 +3,9 @@
 // check found no Italian page. Kept apart so the script stays readable as
 // each arc adds its records here.
 
+import { HARRY_POTTER_TITLES } from './verify-names.harry-potter.mjs'
 import { KAKIN_NAMES_KEPT } from './verify-names.kakin.mjs'
-import {
-  PLACE_ITALIAN_TITLES,
-  PLACE_NAMES_KEPT,
-} from './verify-names.places.mjs'
+import * as places from './verify-names.places.mjs'
 import * as stage3 from './verify-names.thrones-stage3.mjs'
 import * as stage4 from './verify-names.thrones-stage4.mjs'
 import * as stage5 from './verify-names.thrones-stage5.mjs'
@@ -50,7 +48,7 @@ export const ITALIAN_TITLES = {
     // The disguise and the man are two records and one page.
     'tenguyama-hitetsu': 'Kozuki Sukiyaki',
     'terracotta': 'Terracotta',
-    ...PLACE_ITALIAN_TITLES['one-piece'],
+    ...places.PLACE_ITALIAN_TITLES['one-piece'],
   },
   // On Italian Wikipedia.
   'hunter-x-hunter': {
@@ -210,8 +208,9 @@ export const ITALIAN_TITLES = {
     'kortopi': 'Brigata Fantasma#Kortopi',
     'bonolenov': 'Brigata Fantasma#Bonolenov Ndongo',
     'chrollo': 'Brigata Fantasma#Quoll Lucifer',
-    ...PLACE_ITALIAN_TITLES['hunter-x-hunter'],
+    ...places.PLACE_ITALIAN_TITLES['hunter-x-hunter'],
   },
+  'harry-potter': HARRY_POTTER_TITLES,
   // On Italian Wikipedia, which the Ice and Fire Wiki does not link: every
   // Game of Thrones character's page is named in `./verify-names.thrones.mjs`
   // or, from the third stage on, its stage's `./verify-names.thrones-stageN.mjs`.
@@ -222,7 +221,7 @@ export const ITALIAN_TITLES = {
     ...stage5.THRONES_STAGE_5_TITLES,
     ...stage6.THRONES_STAGE_6_TITLES,
     ...stage7.THRONES_STAGE_7_TITLES,
-    ...PLACE_ITALIAN_TITLES['game-of-thrones'],
+    ...places.PLACE_ITALIAN_TITLES['game-of-thrones'],
   },
 }
 
@@ -239,7 +238,7 @@ export const NAMES_KEPT = {
   ...stage6.THRONES_STAGE_6_KEPT,
   ...stage7.THRONES_STAGE_7_KEPT,
   ...KAKIN_NAMES_KEPT,
-  ...PLACE_NAMES_KEPT,
+  ...places.PLACE_NAMES_KEPT,
   // His page is titled Kuzan and gives Aokiji as his nickname; the record
   // keeps the admiral's name, since the real one comes at 276/393 (#2342).
   'kuzan': 'Aokiji',
