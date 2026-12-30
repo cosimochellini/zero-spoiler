@@ -12670,8 +12670,8 @@ const north7 = {
     character: 'jaime-lannister',
     type: { en: 'Old companion', it: 'Vecchio compagno' },
     summary: {
-      en: 'Jaime, at the meeting in the Dragonpit. When Cersei walks out, Brienne begs him to make her see that the dead matter more than houses and thrones. He walks away without an answer.',
-      it: 'Jaime, all’incontro alla Fossa del Drago. Quando Cersei se ne va, Brienne lo supplica di farle capire che i morti contano più delle casate e dei troni. Lui si allontana senza rispondere.',
+      en: 'Jaime, at the meeting in the Dragonpit. When Cersei walks out, Brienne begs him to make her see that the dead matter more than houses and thrones. He does not disagree, but walks away, not knowing what he could say to her.',
+      it: 'Jaime, all’incontro alla Fossa del Drago. Quando Cersei se ne va, Brienne lo supplica di farle capire che i morti contano più delle casate e dei troni. Lui non le dà torto, ma si allontana: non sa che cosa potrebbe dire a Cersei.',
     },
   },
   briSandor67: {
@@ -12679,7 +12679,7 @@ const north7 = {
     type: { en: 'Old opponent', it: 'Vecchio avversario' },
     summary: {
       en: 'The Hound, whom she once fought over Arya. At the Dragonpit the two agree that each fought to protect her, and Brienne tells him that Arya no longer needs looking after.',
-      it: 'Il Mastino, che un tempo ha combattuto per Arya. Alla Fossa del Drago i due convengono di essersi battuti entrambi per proteggerla, e Brienne gli dice che Arya non ha più bisogno di essere protetta.',
+      it: 'Il Mastino, contro cui un tempo Brienne si è battuta per Arya. Alla Fossa del Drago i due convengono di essersi battuti entrambi per proteggerla, e Brienne gli dice che Arya non ha più bisogno di essere protetta.',
     },
   },
   briPodrick67: {
@@ -12690,8 +12690,8 @@ const north7 = {
       it: 'Il suo scudiero, che la accompagna ad Approdo del Re per l’incontro alla Fossa del Drago.',
     },
   },
-  // Meera, the show: Castle Black in "Dragonstone" (61), her farewell in
-  // "The Spoils of War" (64).
+  // Meera, the show: Castle Black in "Dragonstone" (61), Winterfell in "The
+  // Queen's Justice" (63), her farewell in "The Spoils of War" (64).
   meBran61: {
     character: 'bran-stark',
     type: { en: 'Boy she protects', it: 'Ragazzo che protegge' },
@@ -12702,10 +12702,21 @@ const north7 = {
   },
   meEdd61: {
     character: 'eddison-tollett',
-    type: { en: 'Lord Commander', it: 'Lord comandante' },
+    type: {
+      en: 'Acting Lord Commander',
+      it: 'Lord Comandante facente funzione',
+    },
     summary: {
       en: 'The head of the Night’s Watch, who asks who they are at the gate. Meera gives their names, and Edd lets them in once Bran speaks of the battles Edd fought.',
       it: 'Il capo dei Guardiani della notte, che al cancello chiede chi siano. Meera dice i loro nomi, ed Edd li fa entrare quando Bran parla delle battaglie che Edd ha combattuto.',
+    },
+  },
+  meBran63: {
+    character: 'bran-stark',
+    type: { en: 'Boy she protects', it: 'Ragazzo che protegge' },
+    summary: {
+      en: 'The boy she protects. Meera brings him home to Winterfell, where his sister Sansa is waiting.',
+      it: 'Il ragazzo che protegge. Meera lo riporta a casa, a Grande Inverno, dove c’è sua sorella Sansa.',
     },
   },
   meBran64: {
@@ -15682,13 +15693,26 @@ export const season2Relationships = {
         beyond6.meHodor285,
       ],
     },
-    // Season 7, the show (#2615): Castle Black at 61, her farewell at 64.
+    // Season 7, the show (#2615): Castle Black at 61, Winterfell at 63, her farewell
+    // at 64.
     {
       episode: 61,
       chapter: 344,
       source: 'episode',
       value: [
         north7.meBran61,
+        north7.meEdd61,
+        beyond6.meBenjen60,
+        beyond6.meHodor55,
+        wall4.meJojen40,
+      ],
+    },
+    {
+      episode: 63,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        north7.meBran63,
         north7.meEdd61,
         beyond6.meBenjen60,
         beyond6.meHodor55,

@@ -1785,8 +1785,8 @@ const north7 = {
     character: 'jon-snow',
     type: { en: 'King in the North', it: 'Re del Nord' },
     summary: {
-      en: 'The King in the North, at Winterfell. Wolkan brings him a letter from Cersei, who demands that the North bend the knee to her.',
-      it: 'Il Re del Nord, a Grande Inverno. Wolkan gli porta una lettera di Cersei, che pretende che il Nord si sottometta a lei.',
+      en: 'The King in the North. Wolkan brings him a letter from Cersei, who demands that the North bend the knee to her.',
+      it: 'Il Re del Nord. Wolkan gli porta una lettera di Cersei, che pretende che il Nord si sottometta a lei.',
     },
   },
   woSansa61: {

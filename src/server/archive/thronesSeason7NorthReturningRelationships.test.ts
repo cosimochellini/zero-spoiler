@@ -119,7 +119,10 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     unit: 'episode',
     at: 67,
     order: 344,
-    words: { en: 'Jon in a tower in Dorne', it: 'Jon in una torre a Dorne' },
+    words: {
+      en: 'Bran tells Sam that she is his mother',
+      it: 'Bran rivela a Sam che è sua madre',
+    },
   },
   {
     owner: 'jon-snow',
@@ -373,7 +376,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   {
     owner: 'arya-stark',
     person: 'nymeria',
-    type: { en: 'Direwolf', it: 'Metalupo' },
+    type: { en: 'Direwolf', it: 'Meta-lupa' },
     unit: 'episode',
     at: 62,
     order: 344,
@@ -493,7 +496,10 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   {
     owner: 'bran-stark',
     person: 'eddison-tollett',
-    type: { en: 'Lord Commander', it: 'Lord comandante' },
+    type: {
+      en: 'Acting Lord Commander',
+      it: 'Lord Comandante facente funzione',
+    },
     unit: 'episode',
     at: 61,
     order: 344,
@@ -829,7 +835,7 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   {
     owner: 'podrick-payne',
     person: 'tyrion-lannister',
-    type: { en: 'Former master', it: 'Vecchio padrone' },
+    type: { en: 'Former lord', it: 'Ex signore' },
     unit: 'episode',
     at: 67,
     order: 344,
@@ -1005,8 +1011,8 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     at: 67,
     order: 344,
     words: {
-      en: 'He walks away without an answer',
-      it: 'Lui si allontana senza rispondere',
+      en: 'not knowing what he could say to her',
+      it: 'non sa che cosa potrebbe dire a Cersei',
     },
   },
   {
@@ -1048,7 +1054,10 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
   {
     owner: 'meera-reed',
     person: 'eddison-tollett',
-    type: { en: 'Lord Commander', it: 'Lord comandante' },
+    type: {
+      en: 'Acting Lord Commander',
+      it: 'Lord Comandante facente funzione',
+    },
     unit: 'episode',
     at: 61,
     order: 344,
@@ -1187,6 +1196,81 @@ const PINS: (RelationshipPin & { type: Record<Locale, string> })[] = [
     words: {
       en: 'turns away and leaves with the pack',
       it: 'si volta e se ne va con il branco',
+    },
+  },
+  {
+    owner: 'brienne-of-tarth',
+    person: 'sandor-clegane',
+    type: { en: 'Old opponent', it: 'Vecchio avversario' },
+    unit: 'episode',
+    at: 67,
+    order: 344,
+    words: {
+      en: 'The Hound, whom she once fought over Arya',
+      it: 'contro cui un tempo Brienne si è battuta per Arya',
+    },
+  },
+  {
+    owner: 'podrick-payne',
+    person: 'bronn',
+    type: { en: 'Old acquaintance', it: 'Vecchia conoscenza' },
+    unit: 'episode',
+    at: 67,
+    order: 344,
+    words: {
+      en: 'whom he meets again in King’s Landing',
+      it: 'che ritrova ad Approdo del Re',
+    },
+  },
+  {
+    owner: 'hot-pie',
+    person: 'arya-stark',
+    type: { en: 'Friend', it: 'Amica' },
+    unit: 'episode',
+    at: 62,
+    order: 344,
+    words: {
+      en: 'the inn at the Crossroads where he bakes',
+      it: 'nella locanda all’Incrocio dove lui lavora',
+    },
+  },
+  {
+    owner: 'wolkan',
+    person: 'jon-snow',
+    type: { en: 'King in the North', it: 'Re del Nord' },
+    unit: 'episode',
+    at: 61,
+    order: 344,
+    words: {
+      en: 'The King in the North. Wolkan brings him',
+      it: 'Il Re del Nord. Wolkan gli porta',
+    },
+  },
+  {
+    owner: 'robett-glover',
+    person: 'petyr-baelish',
+    type: {
+      en: 'Lord Protector of the Vale',
+      it: 'Lord Protettore della Valle',
+    },
+    unit: 'episode',
+    at: 65,
+    order: 344,
+    words: {
+      en: 'speaks in private with Robett and Lord Royce',
+      it: 'parla in privato con Robett e lord Royce',
+    },
+  },
+  {
+    owner: 'meera-reed',
+    person: 'bran-stark',
+    type: { en: 'Boy she protects', it: 'Ragazzo che protegge' },
+    unit: 'episode',
+    at: 63,
+    order: 344,
+    words: {
+      en: 'Meera brings him home to Winterfell',
+      it: 'Meera lo riporta a casa, a Grande Inverno',
     },
   },
 ]
@@ -1552,7 +1636,13 @@ const SNAPSHOTS: { at: number; owner: string; shown: string[] }[] = [
   {
     owner: 'robett-glover',
     at: 65,
-    shown: ['sansa-stark', 'jon-snow', 'lyanna-mormont', 'robb-stark'],
+    shown: [
+      'sansa-stark',
+      'petyr-baelish',
+      'jon-snow',
+      'lyanna-mormont',
+      'robb-stark',
+    ],
   },
   {
     owner: 'yohn-royce',
@@ -1645,6 +1735,17 @@ const SNAPSHOTS: { at: number; owner: string; shown: string[] }[] = [
   {
     owner: 'meera-reed',
     at: 61,
+    shown: [
+      'bran-stark',
+      'eddison-tollett',
+      'benjen-stark',
+      'hodor',
+      'jojen-reed',
+    ],
+  },
+  {
+    owner: 'meera-reed',
+    at: 63,
     shown: [
       'bran-stark',
       'eddison-tollett',

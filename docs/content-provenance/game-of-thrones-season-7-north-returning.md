@@ -50,7 +50,7 @@ the rest are carried from earlier snapshots.
 |                    | 65      | Sansa, Petyr (the letter in his room)                                |
 |                    | 66      | Sansa                                                                |
 |                    | 67      | Petyr (Accused), Sansa                                               |
-| `bran-stark`       | 61      | Eddison Tollett (Lord Commander), Meera                              |
+| `bran-stark`       | 61      | Eddison Tollett (Acting Lord Commander), Meera                       |
 |                    | 63      | Sansa (Sister)                                                       |
 |                    | 64      | Petyr (the dagger), Meera (her farewell), Arya (Sister)              |
 |                    | 67      | Petyr (Accused), Samwell, Lyanna Stark (Aunt), Rhaegar, Jon (Cousin) |
@@ -68,15 +68,16 @@ the rest are carried from earlier snapshots.
 | `podrick-payne`    | 61      | Brienne, Tormund (Wildling)                                          |
 |                    | 64      | Brienne                                                              |
 |                    | 66      | Brienne                                                              |
-|                    | 67      | Brienne, Bronn, Tyrion (Former master): the Dragonpit                |
+|                    | 67      | Brienne, Bronn, Tyrion (Former lord): the Dragonpit                  |
 | `robett-glover`    | 61      | Jon, Lyanna Mormont                                                  |
 |                    | 62      | Jon                                                                  |
-|                    | 65      | Sansa (Lady of Winterfell)                                           |
+|                    | 65      | Sansa (Lady of Winterfell), Petyr (in private with the lords)        |
 | `yohn-royce`       | 61      | Sansa                                                                |
 |                    | 62      | Jon                                                                  |
 |                    | 65      | Sansa                                                                |
 |                    | 67      | Petyr (Lord Protector): the trial                                    |
-| `meera-reed`       | 61      | Bran, Eddison Tollett (Lord Commander)                               |
+| `meera-reed`       | 61      | Bran, Eddison Tollett (Acting Lord Commander)                        |
+|                    | 63      | Bran (home to Winterfell)                                            |
 |                    | 64      | Bran (her farewell)                                                  |
 | `lyanna-mormont`   | 61      | Jon, Robett Glover                                                   |
 |                    | 62      | Jon                                                                  |
@@ -103,8 +104,8 @@ it, with its type, kept off the books' side, and each snapshot's people.
 - **Jon on Arya and Bran from 65.** Jon never meets them in the season. In
   "Eastwatch" he tells Daenerys that the two are home, which is the first scene
   where the pair changes for him.
-- **Jon on his parents at 67.** Bran and Sam learn it, not Jon; the cards say so
-  ("Far from Jon"). The name Jon is given at birth is left out, as in #2563.
+- **Jon on his parents at 67.** Bran tells Sam, not Jon; the cards say so ("Far
+  from Jon"). The name Jon is given at birth is left out, as in #2563.
 - **Titles name no fate.** Petyr's card on his own trial is typed "Accused" on
   Sansa's, Arya's and Bran's pages; Walder Frey's card on Arya's page changes
   from "Man she killed" to "Enemy" at 61.
@@ -112,6 +113,9 @@ it, with its type, kept off the books' side, and each snapshot's people.
   whether something is the only copy, then Arya finding Sansa's letter. That
   Petyr planned it is told only at 66, as a narrator's aside, so no card says he
   planted it.
+- **Petyr and the lords at 65.** The Yohn Royce page (revision 748395, citing
+  "Eastwatch") tells that Arya sees Petyr speak in private with Robett and Lord
+  Royce; Robett's page gets that card.
 - **The dagger at 66.** Arya leaves Sansa alone with it; the synopsis does not
   say she hands it over.
 

@@ -38639,8 +38639,8 @@ const north7 = {
     character: 'lyanna-stark',
     type: { en: 'Mother', it: 'Madre' },
     summary: {
-      en: 'Eddard Stark’s sister. Far from Jon, Bran and Sam learn that she is his mother: she married Rhaegar Targaryen in secret and gave birth to Jon in a tower in Dorne.',
-      it: 'La sorella di Eddard Stark. Lontano da Jon, Bran e Sam scoprono che è sua madre: ha sposato in segreto Rhaegar Targaryen e ha dato alla luce Jon in una torre a Dorne.',
+      en: 'Eddard Stark’s sister. Far from Jon, Bran tells Sam that she is his mother: she gave birth to Jon in a tower in Dorne. Then, in a vision, Bran sees that she had married Rhaegar Targaryen in secret.',
+      it: 'La sorella di Eddard Stark. Lontano da Jon, Bran rivela a Sam che è sua madre: ha dato alla luce Jon in una torre a Dorne. Poi, in una visione, Bran vede che aveva sposato in segreto Rhaegar Targaryen.',
     },
   },
   jnRhaegar67: {
@@ -38809,7 +38809,7 @@ const north7 = {
   },
   aryNymeria62: {
     character: 'nymeria',
-    type: { en: 'Direwolf', it: 'Metalupo' },
+    type: { en: 'Direwolf', it: 'Meta-lupa' },
     summary: {
       en: 'Her direwolf, grown, at the head of a pack of wolves. Nymeria knows her, but will not come home with her, and leaves with the pack.',
       it: 'La sua meta-lupa, ormai adulta, a capo di un branco di lupi. Nymeria la riconosce, ma non torna a casa con lei e se ne va con il branco.',
@@ -38900,7 +38900,10 @@ const north7 = {
   // Dragon and the Wolf" (67).
   brEdd61: {
     character: 'eddison-tollett',
-    type: { en: 'Lord Commander', it: 'Lord comandante' },
+    type: {
+      en: 'Acting Lord Commander',
+      it: 'Lord Comandante facente funzione',
+    },
     summary: {
       en: 'The head of the Night’s Watch at Castle Black. When Bran and Meera reach the gate, Bran tells Edd that he saw him at the Fist of the First Men and at Hardhome, and Edd lets them in.',
       it: 'Il capo dei Guardiani della notte a Castello Nero. Quando Bran e Meera arrivano al cancello, Bran dice a Edd di averlo visto al Pugno dei Primi Uomini e ad Aspra Dimora, ed Edd li fa entrare.',
@@ -39134,13 +39137,13 @@ const north7 = {
     character: 'bronn',
     type: { en: 'Old acquaintance', it: 'Vecchia conoscenza' },
     summary: {
-      en: 'The sellsword, now Jaime’s man, whom he meets again with Tyrion at the Dragonpit. Podrick goes off with Bronn.',
-      it: 'Il mercenario, ora uomo di Jaime, che ritrova insieme a Tyrion alla Fossa del Drago. Podrick si allontana con Bronn.',
+      en: 'The sellsword, now Jaime’s man, whom he meets again in King’s Landing. At the Dragonpit Podrick goes off with Bronn.',
+      it: 'Il mercenario, ora uomo di Jaime, che ritrova ad Approdo del Re. Alla Fossa del Drago Podrick si allontana con Bronn.',
     },
   },
   podTyrion67: {
     character: 'tyrion-lannister',
-    type: { en: 'Former master', it: 'Vecchio padrone' },
+    type: { en: 'Former lord', it: 'Ex signore' },
     summary: {
       en: 'The Lannister he once squired for, now Daenerys’s Hand. Tyrion greets him at the Dragonpit.',
       it: 'Il Lannister di cui un tempo era scudiero, ora Primo Cavaliere di Daenerys. Tyrion lo saluta alla Fossa del Drago.',
@@ -39181,6 +39184,17 @@ const north7 = {
       it: 'La sorellastra di Jon, che governa in sua assenza. Al suo consiglio Robett dice che il Re del Nord dovrebbe stare nel Nord, come se a governare dovesse essere Sansa. Lei risponde che il loro re è Jon.',
     },
   },
+  rgPetyr65: {
+    character: 'petyr-baelish',
+    type: {
+      en: 'Lord Protector of the Vale',
+      it: 'Lord Protettore della Valle',
+    },
+    summary: {
+      en: 'Littlefinger, who speaks in private with Robett and Lord Royce while Arya watches.',
+      it: 'Ditocorto, che parla in privato con Robett e lord Royce mentre Arya li osserva.',
+    },
+  },
   yrSansa61: {
     character: 'sansa-stark',
     type: { en: 'Lady of Winterfell', it: 'Lady di Grande Inverno' },
@@ -39218,8 +39232,8 @@ const north7 = {
     character: 'arya-stark',
     type: { en: 'Friend', it: 'Amica' },
     summary: {
-      en: 'The girl he fled Harrenhal with, who walks into his inn at the Crossroads. He tells her that the Boltons are dead and Jon is King in the North, and will not take her money for the meal.',
-      it: 'La ragazza con cui è fuggito da Harrenhal, che entra nella sua locanda all’Incrocio. Le racconta che i Bolton sono morti e che Jon è Re del Nord, e non vuole i suoi soldi per il pasto.',
+      en: 'The girl he fled Harrenhal with, who walks into the inn at the Crossroads where he bakes. He tells her that the Boltons are dead and Jon is King in the North, and will not take her money for the meal.',
+      it: 'La ragazza con cui è fuggito da Harrenhal, che entra nella locanda all’Incrocio dove lui lavora. Le racconta che i Bolton sono morti e che Jon è Re del Nord, e non vuole i suoi soldi per il pasto.',
     },
   },
   nymArya62: {
@@ -46348,6 +46362,7 @@ export const season1Relationships = {
       source: 'episode',
       value: [
         north7.rgSansa65,
+        north7.rgPetyr65,
         north7.rgJon62,
         north7.rgLyanna61,
         north6.rgRobb57,
