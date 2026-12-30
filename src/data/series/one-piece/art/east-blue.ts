@@ -1024,48 +1024,23 @@ export const eastBlueArt = {
     },
     shadow(80, 188, 47),
   ],
-  // His axe-hand: the broad blade in his colour with the thickness of its
-  // edge hatched, the spike behind the haft, the rivets, and the steel cuff
-  // where his right hand should be, open below with its inside hatched. He
-  // carries it from episode 2.
+  // The steel jaw and axe on his right at Shells Town (2).
   'morgan': [
-    { d: 'M75 30 V116 M85 30 V116 M75 30 Q80 25 85 30' },
     {
-      d: 'M85 46 C100 42 116 34 130 22 C146 46 150 84 138 116 C124 102 104 92 85 88',
+      d: 'M50 86L46 39L60 46L57 23L80 35L89 14L102 33L125 23L121 43L142 37L133 88M51 88L65 118L93 131L124 117L133 88L112 104H73Z',
+    },
+    {
+      d: 'M57 69L83 79L65 80M101 78L128 65L117 77M92 74L83 94H99M59 90L73 98M121 90L113 97M78 112H109M85 118H102',
+    },
+    {
+      d: 'M27 85L15 86L11 55Q24 62 37 52L44 92Q28 99 6 127L4 94L16 93M20 111L30 166L42 164L32 105',
       role: 'accent',
     },
-    { d: 'M130 22 L134 26 C148 50 152 86 141 118 L138 116' },
     {
-      d: 'M137 34 l4 -1 M141 48 l4 -1 M143 62 l4 -1 M144 76 l4 -1 M144 90 l4 -1 M142 104 l4 -1',
-      role: 'ambient',
-    },
-    { d: 'M126 30 C138 50 142 80 134 106', role: 'soft' },
-    { d: 'M75 48 L58 56 L75 64' },
-    {
-      d: dots([
-        [92, 54],
-        [92, 66],
-        [92, 78],
-      ]),
+      d: 'M60 58L78 62M98 60L116 55M68 137L47 146L73 172L93 143L118 173L150 151L122 136M78 155L92 170L109 154',
       role: 'soft',
     },
-    { d: 'M68 116 Q80 111 92 116 L98 156 M68 116 L62 156' },
-    { d: ellipse(80, 156, 18, 5.5) },
-    { d: 'M70 154.6 l4 4 M78 152.6 l6 6 M86 152.8 l5.4 5.4', role: 'ambient' },
-    { d: 'M66 128 Q80 133 94 128 M64 142 Q80 147.6 96 142', role: 'soft' },
-    {
-      d: dots([
-        [70, 136],
-        [80, 138.2],
-        [90, 136],
-      ]),
-      role: 'soft',
-    },
-    {
-      d: 'M93.6 121 l3 -1.6 M94.8 132 l3 -1.6 M96 143 l3 -1.6',
-      role: 'ambient',
-    },
-    shadow(80, 176, 34),
+    shadow(80, 188, 46),
   ],
 
   // Her two rice balls in 3/4, each with its strip of seaweed and its side
@@ -1174,37 +1149,20 @@ export const eastBlueArt = {
     },
     shadow(80, 188, 46),
   ],
-  // His sabre, its knuckle-bow guard in his colour, and the bottle he smashed
-  // lying on its side: its neck broken off, its underside hatched, the drink
-  // spreading over the floor and two shards of glass. He smashes it in the
-  // tavern in episode 4.
+  // The crossed scar above his right eye and necklace in the tavern (4).
   'higuma': [
-    { d: 'M58 116 C86 92 114 64 138 22 C134 60 104 98 66 124 Z' },
-    { d: 'M64 116 C92 94 116 66 134 34', role: 'soft' },
-    { d: 'M50 110 L74 130', role: 'accent' },
-    { d: 'M72 129 C76 146 62 160 42 152 L38 148', role: 'accent' },
     {
-      d: 'M58 120 L40 140 M64 126 L46 146 M40 140 L46 146 M38 140 Q34 148 40 150',
+      d: 'M33 95L18 60L33 66L19 31L38 38L39 19Q80 38 114 14L111 36L138 25L122 62L141 52L124 93M38 85L52 121L80 146L111 124L123 83',
     },
-    { d: 'M53 126 l6 6 M48 132 l6 6', role: 'soft' },
     {
-      d: 'M148 146 L114 146 Q104 146 100 152 L92 152.5 M148 166 L114 166 Q104 166 100 160 L92 159.5',
+      d: 'M34 69L48 43L78 58L113 41L124 66M44 82L69 89L56 90M90 87L115 77L105 87M79 87L72 106H83M62 118Q79 122 104 110M68 126L79 141L93 123',
     },
-    { d: ellipse(148, 156, 4, 10) },
+    { d: 'M51 56L67 78M68 59L48 76M50 132Q70 186 110 133', role: 'accent' },
     {
-      d: 'M92 152.5 L89 154.6 L92.4 156.2 L88.4 157.8 L92 159.5',
+      d: 'M48 124L11 149L43 147L68 178M111 126L149 148L121 149L97 178M72 157L79 170L87 155',
       role: 'soft',
     },
-    {
-      d: 'M116 162 l4 4 M124 162 l4 4 M132 162 l4 4 M140 162 l4 4',
-      role: 'ambient',
-    },
-    {
-      d: 'M88 162 C80 162 70 166 62 168 C52 170 52 177 62 177.4 C78 178 98 176 110 171',
-      role: 'soft',
-    },
-    { d: 'M70 158 l3 -6 l4 2 l-2 4 z M80 150 l6 -1 l-2 4 z', role: 'soft' },
-    { d: 'M-4 172 H52 M112 172 H164', role: 'ambient', dashed: true },
+    shadow(80, 188, 46),
   ],
   // The flag over the Drinker Pub (episode 5, chapter 9).
   'orange-town-arc': [
@@ -1476,36 +1434,23 @@ export const eastBlueArt = {
     },
     shadow(80, 188, 48),
   ],
-  // His ring mid-swing on its string, the edge of its thickness showing and its
-  // path trailing behind it, over his heart-shaped glasses folded on the ground
-  // with the dark lenses hatched. He swings it at Luffy on the cliff in episode
-  // 10 (chapter 26). The Marine cap joins them from 128, in `eastBlueRedrawn`.
+  // Heart-shaped glasses under the broad brim on the cliff (10), before the Marine cap at 128.
   'jango': [
-    { d: 'M40 4 C52 28 72 46 90.1 65' },
     {
-      d: ellipse(104, 82, 22, 15),
+      d: 'M6 69Q68 40 154 66Q123 77 13 74ZM39 55L50 20Q80 13 110 20L122 55M37 78L20 144L42 124L40 157L57 134M123 78L140 144L118 124L120 157L103 134',
+    },
+    {
+      d: 'M43 101L62 130L79 138L100 130L117 100M80 90L70 109H85M59 114Q79 128 103 110M70 135L76 174L89 163L88 136',
+    },
+    {
+      d: 'M53 109C14 79 46 67 53 84C64 67 86 82 53 109ZM107 109C71 80 96 68 107 84C118 67 143 83 107 109ZM70 88H90',
       role: 'accent',
-      transform: 'rotate(50.8 104 82)',
     },
     {
-      d: ellipse(104, 82, 13, 7.5),
-      role: 'accent',
-      transform: 'rotate(50.8 104 82)',
+      d: 'M44 43Q79 35 117 43M73 144L87 140M74 154L88 150M76 164L88 159M53 144L23 168L65 161M108 144L137 168L98 161',
+      role: 'soft',
     },
-    { d: 'M121 72 C129 82 130 96 121 102', role: 'soft' },
-    {
-      d: 'M79 83.9 A88.9 88.9 0 0 1 52.4 92 M91.3 104.6 A112.9 112.9 0 0 1 63.5 114.4',
-      role: 'ambient',
-    },
-    { d: HEART, transform: 'translate(55 140) scale(1.4 1.15)' },
-    { d: HEART, transform: 'translate(101 138) scale(1.2 1.05)' },
-    { d: 'M71 133 Q78 128 86 131' },
-    {
-      d: 'M48 140 l8 -8 M54 146 l10 -10 M95 139 l7 -7 M100 144 l8 -8',
-      role: 'ambient',
-    },
-    { d: 'M38 130 L116 125 M38 130 l-4 4 M116 125 l4 4', role: 'soft' },
-    shadow(78, 168, 56),
+    shadow(80, 188, 46),
   ],
   // The slim glasses case he collects for Klahadore, opened, with the lid
   // swung up and the new glasses folded inside: Kaya's present for his third
@@ -2280,8 +2225,34 @@ const GENZO_PINWHEEL: Stroke[] = [
 ]
 
 /** Jango's ring on its string, and his heart-shaped glasses. */
-const JANGO_RING: Stroke[] = eastBlueArt.jango.slice(0, 5)
-const JANGO_GLASSES: Stroke[] = eastBlueArt.jango.slice(5, 10)
+const JANGO_RING: Stroke[] = [
+  { d: 'M40 4 C52 28 72 46 90.1 65' },
+  {
+    d: ellipse(104, 82, 22, 15),
+    role: 'accent',
+    transform: 'rotate(50.8 104 82)',
+  },
+  {
+    d: ellipse(104, 82, 13, 7.5),
+    role: 'accent',
+    transform: 'rotate(50.8 104 82)',
+  },
+  { d: 'M121 72 C129 82 130 96 121 102', role: 'soft' },
+  {
+    d: 'M79 83.9 A88.9 88.9 0 0 1 52.4 92 M91.3 104.6 A112.9 112.9 0 0 1 63.5 114.4',
+    role: 'ambient',
+  },
+]
+const JANGO_GLASSES: Stroke[] = [
+  { d: HEART, transform: 'translate(55 140) scale(1.4 1.15)' },
+  { d: HEART, transform: 'translate(101 138) scale(1.2 1.05)' },
+  { d: 'M71 133 Q78 128 86 131' },
+  {
+    d: 'M48 140 l8 -8 M54 146 l10 -10 M95 139 l7 -7 M100 144 l8 -8',
+    role: 'ambient',
+  },
+  { d: 'M38 130 L116 125 M38 130 l-4 4 M116 125 l4 4', role: 'soft' },
+]
 
 /** Fullbody's iron knuckle and its shadow, without the soup. */
 const FULLBODY_KNUCKLE: Stroke[] = eastBlueArt.fullbody.slice(4)
