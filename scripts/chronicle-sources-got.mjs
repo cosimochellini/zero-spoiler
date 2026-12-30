@@ -1196,7 +1196,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '31:213': {
       source: EPISODE_31,
-      note: 'Show: the Wall synopsis (GOT401): Jon recovered, his envy of Robb told to Sam, the panel of five with Aemon, Alliser as acting Lord Commander, Othell and Janos, Qhorin’s death at Qhorin’s wish, living and lying with the wildlings, Janos calling for his execution, Alliser’s disbelief, the hundred thousand wildlings, Aemon believing him. No transcript is used. Jon IX (site 213), which the episode adapts for the hearing, orders it.',
+      note: 'Show: the Wall synopsis (GOT401): Jon recovered, his envy of Robb told to Sam, the panel of five with Aemon, Alliser as acting Lord Commander and Janos (the synopsis names Othell too, but the show names him only from episode 37, #2514, so the story leaves him out), Qhorin’s death at Qhorin’s wish, living and lying with the wildlings, Janos calling for his execution, Alliser’s disbelief, the hundred thousand wildlings, Aemon believing him. No transcript is used. Jon IX (site 213), which the episode adapts for the hearing, orders it.',
     },
     '35:276': {
       source: EPISODE_35,
@@ -1744,13 +1744,13 @@ export const GAME_OF_THRONES_SOURCES = {
     },
   },
   'othell-yarwyck': {
-    '7:49': {
-      source: `${SHOW}Othell_Yarwyck`,
-      note: 'Both media: the First Builder, among the officers at the induction (GOT107; the Ice and Fire Wiki’s Othell page for Jon VI, site 49). Halder to the builders in both (GOT107; Jon VI). Corrected after review: the vows are left out, since the Jon VI synopsis on A Wiki of Ice and Fire sends Bowen Marsh, not Othell, to the grove; the show’s Othell at the heart tree is in his 8/53 story.',
+    '37:49': {
+      source: WALL_AGOT_48,
+      note: 'Book only since #2514, at the show gate (episode 37): the First Builder, among the officers at the induction (the Ice and Fire Wiki’s Othell page for Jon VI, site 49), and Halder sent to the builders (Jon VI). The show’s season 1 officer is never named on screen (Mockingbird, Behind the scenes), so the story no longer reads in the show. Corrected after review: the vows are left out, since the Jon VI synopsis on A Wiki of Ice and Fire sends Bowen Marsh, not Othell, to the grove.',
     },
-    '8:53': {
-      source: `${SHOW}Othell_Yarwyck`,
-      note: 'Show only, citing GOT107 and GOT108: witnessing the vows at the heart tree, congratulating Jon and Sam, his party bringing back the bodies, confirming they do not smell, and wanting them burned before Mormont overrules him. The book does not send him to the grove.',
+    '37:223': {
+      source: EPISODE_37,
+      note: 'Show only (#2514), his show gate: the Wall synopsis of Mockingbird (GOT407) and the Othell Yarwyck page: Jon proposing to seal the tunnel with ice and rock before Mance arrives, Alliser reminding him that he is a steward and that the builders keep the tunnel, Alliser asking Othell, and Othell reluctantly siding with him that the Watch can defend it. The episode’s Behind the scenes says Alliser introduces him by name there, his first naming on screen. No transcript is used. Jon XII (site 223) only orders it.',
     },
   },
   'bowen-marsh': {
@@ -1790,7 +1790,7 @@ export const GAME_OF_THRONES_SOURCES = {
   'jafer-flowers': {
     '8:episode': {
       source: `${SHOW}Jafer_Flowers`,
-      note: 'Show only, citing GOT107 and GOT108: Ghost finding his severed hand, the bodies found by Othell’s party and brought back, Mormont wanting Aemon to examine them, the corpses rising and Jafer causing trouble elsewhere before he is put down and burned.',
+      note: 'Show only, citing GOT107 and GOT108: Ghost finding his severed hand, the bodies found by a party of brothers and brought back (Othell’s, whom the show names only from episode 37, #2514), Mormont wanting Aemon to examine them, the corpses rising and Jafer causing trouble elsewhere before he is put down and burned.',
     },
     '8:chapter': {
       source: WALL_AGOT_52,
@@ -3688,6 +3688,16 @@ export const GAME_OF_THRONES_SOURCES = {
     '8:58': {
       source: `${BOOKS}Arys_Oakheart`,
       note: `Book only. The Ice and Fire Wiki’s Arys page: the Hand’s tourney, standing by Robert during the Clegane fight. The reviewed pin at 8/58 puts him in the throne room for Barristan’s dismissal. ${PAST_CHAPTER_PAGES}`,
+    },
+  },
+  'preston-greenfield': {
+    '12:92': {
+      source: `${AWOIAF}A_Clash_of_Kings-Chapter_18`,
+      note: 'Book only (#2507), his gate. Sansa II (site 92), cached synopsis: from her window Sansa sees Ser Preston pacing the drawbridge of Maegor’s Holdfast, free to roam the Red Keep but sure he would ask where she is going at night, and with no lie to give; at the shouting, armed men run to the wall, Preston is gone from the drawbridge, and she crosses it. Episode 12 only orders it.',
+    },
+    '16:115': {
+      source: `${AWOIAF}A_Clash_of_Kings-Chapter_41`,
+      note: 'Book only (#2507); his record opens at Sansa II (site 92), so Sansa I (76), where he beats Sansa on Joffrey’s orders, gets no story. Tyrion IX (site 115), cached synopsis: Myrcella sails for Dorne, the starving crowd turns on Joffrey on the way back, Tyrion shouts for the party to ride for the gates, and Preston is among the dead. The story keeps to that synopsis (review round 2 on #2515): the High Septon’s overturned litter rests on a page not in the cache, so it is left out. Episode 16, the riot’s, orders it.',
     },
   },
   'dontos-hollard': {
@@ -7539,6 +7549,22 @@ export const GAME_OF_THRONES_SOURCES = {
     '36:214': {
       source: KL_214,
       note: 'Tyrion IX and X (sites 210 and 214), cached synopses: Mace one of the three judges with Tywin and Oberyn; the trial by battle demanded, Cersei insisting it be granted, Mace asking Tyrion who his champion is, Oberyn named to the court’s consternation, and Tywin, angry, granting it. Site 214, the later chapter, holds it all; episode 36 adapts it.',
+    },
+  },
+  // Randyll Tarly's stage-2 book chapters (#2498); his later notes are in
+  // chronicle-sources-got-5.mjs and chronicle-sources-got-6.mjs.
+  'randyll-tarly': {
+    '56:96': {
+      source: ST_96,
+      note: 'Catelyn II (site 96), cached synopsis: Randyll seated with Renly’s lords in the gallery at Bitterbridge, the melee won by Brienne, Catelyn presented as Robb’s envoy and not kneeling, Randyll’s complaint that Robb did not come to do homage himself, Catelyn’s reply that for Robb the war is real, not a game, and Renly’s grin as he tells Randyll he has met his match. Episode 13 adapts the chapter; Randyll’s show gate, 56, is later, so it orders it.',
+    },
+    '56:105': {
+      source: ST_105,
+      note: 'Catelyn III (site 105), cached synopsis: after the failed parley Renly’s lords meet in his tent, Mathis Rowan would let Stannis waste himself on a siege of a castle with ample stores and a strong garrison, Randyll objects that Stannis left at full strength could one day outgrow Renly, most lords agree, battle is set for dawn, Randyll’s claim that his command of the Tyrells’ van is older than most of the men there, and the van going to Loras. Episode 14 adapts the chapter; Randyll’s show gate, 56, orders it. Mace is left unnamed, as his record opens at 139.',
+    },
+    '56:107': {
+      source: ST_107,
+      note: 'Catelyn IV (site 107), cached synopsis: Brienne putting Renly into his armour while Randyll and Mathis Rowan plan the order of battle, Rowan wanting to move before daybreak with the men in place, Randyll backing him because a charge at sunrise would face the sun, perhaps the reason Stannis chose that hour, Renly unwilling to win by a trick, Randyll’s question about a surrender and the lords’ amusement, and their leaving before Catelyn speaks to Renly. Episode 15 adapts the chapter; Randyll’s show gate, 56, orders it.',
     },
   },
   'cortnay-penrose': {

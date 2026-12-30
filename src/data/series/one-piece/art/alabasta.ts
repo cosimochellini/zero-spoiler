@@ -16,37 +16,6 @@ import {
   wave,
 } from '~/lib/svg/primitives'
 
-/** One of Vivi's Peacock Slashers, a pointed jewel, drawn about its centre. */
-const PEACOCK_SLASHER =
-  'M0 -30 C12 -30 18 -16 14 -2 L0 34 L-14 -2 C-18 -16 -12 -30 0 -30 Z'
-const VIVI_SLASHER: Stroke[] = [
-  { d: PEACOCK_SLASHER },
-  {
-    d: 'M0 -21 C9 -21 11 -9 7 0 L0 15 L-7 0 C-11 -9 -9 -21 0 -21Z',
-    role: 'accent',
-  },
-  { d: 'M0 -30 V-21 M-14 -2 L-7 0 M14 -2 L7 0 M0 15 V34', role: 'soft' },
-  { d: 'M8 7 l4 -3 M6 13 l4 -3 M4 19 l4 -3', role: 'ambient' },
-]
-
-/**
- * Bon Clay's ballet shoe and its ribbons, in his first drawing and, smaller,
- * on the sill of the Gate of Justice from 451.
- */
-const BON_CLAY_SHOE: Stroke[] = [
-  {
-    d: 'M34 128 C20 128 14 150 22 166 C50 172 96 170 118 160 C124 157 125 150 120 146 C110 142 96 136 84 134',
-  },
-  { d: 'M84 134 C70 148 46 146 34 128 C48 122 72 124 84 134 Z' },
-  { d: 'M120 146 L118 160 M122 151 h4 M121 156 h4', role: 'soft' },
-  { d: 'M28 160 Q70 172 116 156 M98 138 q5 10 2 26', role: 'soft' },
-  { d: 'M30 138 l-6 4 M28 150 l-6 3', role: 'ambient' },
-  {
-    d: 'M40 136 C22 112 26 88 42 88 C54 88 54 104 44 104 M78 136 C90 110 72 94 58 86 C50 82 50 72 60 72',
-    role: 'accent',
-  },
-]
-
 // Chopper's antlers at Drum (83). The helmets sit at different heights.
 const CHOPPER_ANTLER =
   'M36 93 C27 90 23 84 23 77 Q24 71 30 63 C34 57 28 53 24 58 L20 63 Q18 57 22 47 C25 39 17 37 14 44 Q11 51 12 59 L8 55 C4 51 0 57 4 62 L13 73 Q14 80 17 86 L10 84 C3 82 2 89 8 92 L25 98 Q30 102 36 103'
@@ -160,13 +129,6 @@ const ACE_HAT_OUT: Stroke[] = ACE_HAT.map((stroke): Stroke => {
   // The outline of the hat takes the accent the flame had.
   return stroke.role === undefined ? { ...stroke, role: 'accent' } : stroke
 })
-
-/** Dorry's cross-guard, green grip and pommel: his 77 stage, and the broken sword at 78. */
-const DORRY_HILT: Stroke[] = [
-  { d: 'M30 140 L60 162' },
-  { d: 'M43 157 L31 175 M37 153 L25 171', role: 'accent' },
-  { d: circle(24, 177, 5), role: 'accent' },
-]
 
 /**
  * A bat's wing, root at 0 0, spread up and to the left: the giants turned
@@ -356,6 +318,68 @@ const ROBIN_JAW: Stroke[] = [
   { d: 'M61 132L59 145M99 132L101 145', role: 'soft' },
 ]
 
+const BENTHAM: Stroke[] = [
+  { d: 'M37 82Q29 22 80 20Q131 22 123 82L106 70H54Z' },
+  {
+    d: 'M50 64L55 43M64 61L67 37M79 61V33M94 61L92 37M109 63L105 42',
+    role: 'soft',
+  },
+  { d: 'M43 81Q49 119 80 138Q111 119 117 81' },
+  {
+    d: 'M51 79L68 90L56 86L64 105L49 94M109 79L92 90L104 86L96 105L111 94',
+    role: 'accent',
+  },
+  {
+    d: 'M34 159C10 141 12 109 23 98Q31 88 40 104L29 106Q20 118 46 145M126 159C150 141 148 109 137 98Q129 88 120 104L131 106Q140 118 114 145',
+  },
+  {
+    d: 'M37 150L49 133L63 150L80 140L96 150L111 133L123 150L103 159L111 173L84 165L71 178L54 162L38 169Z',
+  },
+]
+
+const BENTHAM_SLIPPER: Stroke[] = [
+  { d: 'M37 152Q52 127 93 145L117 156Q134 170 100 173H39Q22 172 37 152Z' },
+  { d: 'M38 153Q62 166 119 162M52 144L79 161L95 146' },
+]
+
+const NEFERTARI_COBRA_HEAD: Stroke[] = [
+  {
+    d: 'M38 131Q2 126 21 99Q4 84 25 65Q12 37 40 34Q45 9 73 18Q95 3 114 28Q148 25 135 63Q158 79 134 99Q152 129 121 132',
+  },
+  { d: 'M33 87Q46 69 44 45Q68 57 84 37Q100 56 114 49L127 86' },
+  { d: 'M40 77L48 109L63 123M120 77L113 110L97 123M77 72L70 94L83 97' },
+  {
+    d: 'M47 106Q68 118 79 110Q91 119 113 106L92 142H68ZM69 143V151H91V143M73 151L65 170L91 176L87 152',
+    role: 'accent',
+  },
+  {
+    d: 'M48 113L43 136L9 155L33 159L29 175L63 155M112 113L117 136L150 155L129 160L135 176L98 156',
+  },
+  {
+    d: 'M36 42Q22 51 35 65M114 34Q134 41 125 55M57 64L69 62M87 61L101 64M51 85L62 80M96 80L107 85M59 117L70 134M71 122L77 136M89 122L85 136M74 160L79 167',
+    role: 'soft',
+  },
+]
+
+// Number three topknot, combed hair and narrow glasses.
+const MR_3_HEAD: Stroke[] = [
+  {
+    d: 'M74 69Q103 49 77 44Q47 39 64 29Q88 34 85 21Q81 10 60 22Q65 1 87 10Q105 18 89 34Q116 52 84 70Z',
+    role: 'accent',
+  },
+  {
+    d: 'M42 117Q15 68 76 68Q145 61 117 118L108 87Q78 98 50 86ZM42 117L54 150L80 170L107 149L118 114',
+  },
+  {
+    d: 'M42 106L74 110Q73 129 51 121ZM86 110L118 106L109 121Q86 129 86 110ZM74 112H86M56 112L63 117M102 112L96 117',
+  },
+  { d: 'M78 118L69 133L84 130' },
+  {
+    d: 'M43 90L60 76M52 80L64 74M63 84L75 75M81 85L91 74M98 82L106 77',
+    role: 'ambient',
+  },
+]
+
 /** The drawings of the records filed in the alabasta stretch of the route. */
 export const alabastaArt = {
   // The current climbs through the gate to the saddle above Twin Cape (62).
@@ -410,68 +434,46 @@ export const alabastaArt = {
     ...SEA,
   ],
 
-  // The whale side on with his head against the cliff of the Red Line, the
-  // scars criss-crossing his forehead, the spout going up and his flukes
-  // out of the water behind (62).
+  // The scarred forehead at Reverse Mountain (62), before Luffy paints it.
   'laboon': [
     {
-      d: 'M44 150 C50 118 76 94 106 88 C126 84 138 90 142 104 C146 120 144 138 140 150',
+      d: 'M18 153C13 97 24 48 78 46Q138 42 150 102Q158 131 126 146L119 156M20 141Q68 120 149 128M37 139Q27 163 4 149L17 132',
     },
     {
-      d: 'M16 150 C16 136 18 126 22 118 M30 150 C28 138 28 128 30 120 M22 118 C14 108 6 106 -2 108 C6 100 18 102 26 112 C30 100 42 96 52 98 C42 104 34 110 30 120',
+      d: 'M49 108A13 13 0 1 0 75 108A13 13 0 1 0 49 108ZM56 109A6 6 0 1 0 68 109A6 6 0 1 0 56 109ZM86 45Q87 12 50 21Q73 1 89 26Q107 3 129 23Q100 14 95 46',
     },
-    { d: 'M50 142 Q94 128 138 136', role: 'soft' },
-    { d: 'M86 140 q-4 12 -18 16', role: 'soft' },
     {
-      d: 'M112 92 L138 116 M120 88 L142 106 M110 106 L134 92 M116 120 L141 100',
+      d: 'M74 60L121 111M93 55L138 99M122 69L87 97M137 86L111 112M69 84L98 62',
       role: 'accent',
     },
-    {
-      d: 'M112 88 V62 M112 62 C104 52 96 52 90 58 M112 62 C120 52 128 52 134 58',
-    },
-    {
-      d: dots([
-        [86, 66],
-        [138, 66],
-        [92, 74],
-        [132, 74],
-      ]),
-      role: 'ambient',
-    },
-    { d: 'M62 146 l6 -7 M76 144 l6 -7 M90 143 l6 -7', role: 'ambient' },
-    { d: 'M146 150 V30 L150 12 M150 150 V40', role: 'ambient' },
-    { d: 'M146 70 l8 -6 M146 96 l8 -6 M146 122 l8 -6', role: 'ambient' },
+    { d: 'M34 100L44 83M32 89L41 74M115 28L122 33M54 33L60 28', role: 'soft' },
     ...SEA,
   ],
 
-  // The Twin Cape lighthouse he keeps, in 3/4: the tapering tower with its
-  // bands and the far side hatched, the gallery round the lamp room, the
-  // light going out from it and the door at its foot standing open, and his
-  // deckchair on the cape beside it (62).
+  // Petals and a forked beard at Twin Cape.
   'crocus': [
-    { d: 'M60 150 L68 52 M100 150 L92 52' },
-    { d: ellipse(80, 52, 16, 4) },
     {
-      d: 'M70 50 V32 M90 50 V32 M67 32 H93 M68 32 Q80 14 92 32 M80 23 V16',
+      d: 'M43 101Q3 105 6 76Q15 69 34 80Q3 60 15 33Q31 34 47 58Q23 15 51 9Q66 19 65 41M94 41Q92 20 109 9Q136 15 113 58Q129 34 145 33Q156 60 126 80Q145 69 154 76Q157 105 118 101',
       role: 'accent',
     },
-    { d: 'M75 48 V34 M85 48 V34', role: 'soft' },
-    { d: 'M64 112 Q80 117 96 112 M66 82 Q80 87 94 82', role: 'soft' },
     {
-      d: 'M92 70 l5 -3 M94 96 l5 -3 M96 124 l5 -3 M98 142 l4 -2.5',
+      d: 'M37 81Q42 35 80 37Q120 34 123 81M39 92L46 120L35 155L54 148L57 177L80 141L103 177L106 148L125 155L115 120L121 93',
+    },
+    {
+      d: `${circle(57, 85, 17)} ${circle(103, 85, 17)} M74 84H86M41 81L30 78M119 81L129 78`,
+    },
+    {
+      d: 'M47 82L66 86M94 86L113 82M80 87L70 107H90M59 117L102 116Q81 139 59 117Z',
+    },
+    {
+      d: 'M60 57Q80 52 102 57M58 129L48 141M103 130L112 141M69 134L62 157M91 134L99 157',
+      role: 'soft',
+    },
+    {
+      d: 'M18 85L28 91M23 51L32 64M45 24L53 39M115 23L107 39M135 51L128 64M142 85L132 91',
       role: 'ambient',
     },
-    { d: 'M72 150 V134 Q78 126 84 134 V150' },
-    { d: 'M84 150 L94 146 V130 L84 134', role: 'soft' },
-    {
-      d: 'M98 36 h18 M98 44 l16 6 M62 36 h-18 M62 44 l-16 6',
-      role: 'ambient',
-      dashed: true,
-    },
-    { d: 'M14 116 L26 142 H50 L56 150 M26 142 L22 150 M50 142 L48 150' },
-    { d: 'M19 119 L30 140 H48', role: 'soft' },
-    { d: 'M4 150 H156', role: 'ambient' },
-    ...SEA.slice(1),
+    shadow(80, 188, 48),
   ],
 
   // His crown in 3/4, its points rising off the band, and the bazooka he
@@ -580,31 +582,23 @@ export const alabastaArt = {
     shadow(80, 188, 46),
   ],
 
-  // The duck himself, side on: the knitted cap, the saddle and its bag, and
-  // the barrel canteen with its straw hung at his chest (65). The crew's
-  // arm band goes round his wing from 92 to 129, in `alabastaRedrawn`.
+  // The cap and goggles at Whisky Peak (65). The band goes around his wing at 92.
   'karoo': [
     {
-      d: 'M36 120 C36 98 58 90 82 94 C98 96 106 104 108 112 C112 134 94 148 70 148 C48 148 36 138 36 120 Z',
+      d: 'M26 76Q27 20 80 20Q134 20 134 76L141 136L121 143L117 107M26 76L17 138L35 143L42 107M33 87H50Q68 78 88 99L134 111Q161 112 152 125Q143 135 102 132L77 128L60 114L49 122L42 108',
     },
-    { d: 'M38 112 L16 98 L24 112 L12 114 L36 124' },
     {
-      d: 'M94 97 C100 86 100 74 99 64 C96 58 96 54 99 50 M124 46 L148 50 C153 54 151 59 144 61 L122 61 C116 78 118 98 108 114',
+      d: 'M51 97Q82 90 66 119M74 107L82 125M84 114Q115 126 152 121M47 122L40 169M91 133L95 168M41 63Q44 86 55 76L56 64M88 64L89 79Q100 87 101 68',
     },
-    { d: 'M99 50 C99 30 125 28 124 46' },
-    { d: 'M99 50 Q112 45 124 46 M100 53 L97 66', role: 'soft' },
-    { d: 'M128 49 Q131 55 127 60', role: 'soft' },
-    { d: 'M52 96 C54 84 80 82 86 94 L94 88', role: 'accent' },
-    { d: 'M50 104 h20 v16 q-10 5 -20 0z', role: 'soft' },
     {
-      d: 'M103 80 L114 104 M110 104 h16 q3 8 0 16 h-16 q-3 -8 0 -16z M122 104 L128 90',
+      d: 'M27 49Q32 29 65 39L67 60Q32 72 27 49ZM81 39Q117 30 122 48Q117 69 80 60ZM66 45H81M122 47L133 50',
+      role: 'accent',
     },
-    { d: 'M52 114 C66 106 86 110 94 122', role: 'soft' },
-    { d: 'M98 130 l6 -4 M92 140 l6 -4', role: 'ambient' },
     {
-      d: 'M64 148 L60 174 M84 148 L88 174 M52 176 l8 -2 l8 2 M80 176 l8 -2 l8 2',
+      d: 'M36 51L49 42M90 53L104 42M71 19Q61 5 80 6Q95 9 87 19M27 144L20 165M133 142L139 162',
+      role: 'soft',
     },
-    shadow(74, 186, 42),
+    shadow(80, 188, 46),
   ],
 
   // A cactus-shaped rock under the moon, its ribs running round the column
@@ -676,27 +670,26 @@ export const alabastaArt = {
     shadow(80, 184, 30),
   ],
 
-  // Her paired Peacock Slashers swinging out from their finger rings (65).
+  // At Whiskey Peak (67), the high ponytail and two loose curls above her
+  // Peacock Slashers.
   'nefertari-vivi': [
-    { d: ellipse(52, 30, 14, 7) },
-    { d: ellipse(108, 30, 14, 7) },
+    { d: 'M64 46Q48 17 76 10Q104 3 114 28Q137 55 145 26Q159 63 126 78L115 62' },
+    { d: 'M76 34Q90 12 105 36T138 53', role: 'soft' },
+    { d: 'M60 42Q77 29 95 43L97 51H61Z' },
+    { d: 'M41 113Q22 90 38 63Q52 42 79 48Q103 43 118 63Q136 91 114 119' },
     {
-      d: 'M38 30 v5 a14 7 0 0 0 28 0 v-5 M94 30 v5 a14 7 0 0 0 28 0 v-5',
-      role: 'soft',
+      d: 'M61 72Q44 77 48 104Q54 132 28 128Q45 125 36 96M97 71Q115 80 110 107Q104 138 132 125Q115 128 121 97',
     },
+    { d: 'M60 66Q79 80 99 64M51 108Q62 135 80 137Q97 133 108 109' },
+    { d: 'M43 77Q47 64 66 57M90 56Q104 57 112 72', role: 'soft' },
+    { d: 'M69 133L68 147L42 156M91 132L93 147L118 156' },
+    { d: 'M60 152Q80 166 100 152' },
+    { d: 'M9 102Q10 136 30 147M151 102Q150 136 130 147' },
     {
-      d: 'M54 42 C56 65 96 58 110 86 M106 42 Q101 54 84 60 M76 64 Q56 73 50 86',
+      d: 'M30 146Q12 166 43 178Q30 164 30 146ZM130 146Q148 166 117 178Q130 164 130 146Z',
+      role: 'accent',
     },
-    ...moved(
-      softened(VIVI_SLASHER),
-      'translate(40 122) rotate(15) scale(1.25)',
-    ),
-    ...moved(VIVI_SLASHER, 'translate(120 122) rotate(-15) scale(1.25)'),
-    {
-      d: 'M6 138 Q11 184 80 184 Q149 184 154 138',
-      role: 'ambient',
-      dashed: true,
-    },
+    shadow(80, 188, 47),
   ],
 
   // The smoking volcano above a Sea King skull and the jungle (70).
@@ -722,28 +715,8 @@ export const alabastaArt = {
     ...SEA.slice(1),
   ],
 
-  // A cup of Earl Grey in 3/4 on its saucer, still steaming, and beside it
-  // the sheet of orders he finds his partner has sat on for days (70).
-  'mr-3': [
-    { d: ellipse(66, 98, 24, 6) },
-    { d: 'M46 100 Q66 106 86 100', role: 'accent' },
-    { d: 'M42 98 C42 120 50 134 66 134 C82 134 90 120 90 98' },
-    { d: 'M89 106 q16 -2 15 10 q-1 10 -18 10' },
-    { d: 'M82 112 l6 -4 M80 122 l6 -4', role: 'ambient' },
-    { d: ellipse(66, 136, 40, 10) },
-    { d: 'M44 138 Q66 146 88 138', role: 'soft' },
-    {
-      d: 'M58 88 c-6 -10 4 -14 -2 -26 M74 88 c-6 -10 4 -14 -2 -26',
-      role: 'ambient',
-    },
-    { d: 'M104 150 L136 136 L154 170 L122 184 Z' },
-    { d: 'M113 167 L145 153', role: 'soft' },
-    {
-      d: 'M112 152 l22 -10 M116 159 l18 -8 M121 174 l22 -10 M125 181 l14 -6',
-      role: 'ambient',
-    },
-    shadow(66, 186, 46),
-  ],
+  // Number three topknot and narrow glasses (ep. 70).
+  'mr-3': [...MR_3_HEAD, shadow(80, 188, 47)],
 
   // Her wide-brimmed hat in 3/4, the crown standing on the brim and the
   // checked band round it: what she wears when she is first seen, on
@@ -765,72 +738,52 @@ export const alabastaArt = {
     shadow(80, 172, 56),
   ],
 
-  // A giant's round shield in 3/4, studded, its rim hatched where it turns
-  // away, and the long sword behind it, whole, the green hilt below (71).
-  // Felled, crossed, broken, armed again and turned demon in
-  // `alabastaRedrawn`.
+  // Dorry. Domed helmet with a long nasal, cascading pointed beard and the sword across his shoulder.
   'dorry': [
-    { d: 'M92 58 L126 14 L140 6 L136 22 L108 70' },
-    { d: 'M100 64 L131 18', role: 'soft' },
-    { d: ellipse(74, 104, 34, 46) },
-    { d: 'M74 58 a34 46 0 0 1 0 92 M82 58 a34 46 0 0 1 0 92', role: 'soft' },
     {
-      d: 'M104 80 l7 -3 M108 96 l7 -3 M108 112 l7 -3 M104 128 l7 -3',
-      role: 'ambient',
+      d: 'M26 73Q25 12 81 13Q137 14 134 72ZM26 57H134M67 16L63 56M93 16L97 56',
     },
-    { d: ellipse(74, 104, 9, 12) },
     {
-      d: dots([
-        [74, 66],
-        [74, 142],
-        [44, 104],
-        [100, 88],
-        [52, 76],
-        [96, 76],
-        [52, 132],
-        [96, 132],
-      ]),
-      role: 'soft',
-    },
-    { d: 'M20 144 L52 168' },
-    { d: 'M42 162 L52 146 M30 154 L40 138' },
-    { d: 'M39 160 L27 177 M33 155.5 L21 172.5', role: 'accent' },
-    { d: circle(20, 179, 5), role: 'accent' },
-    shadow(76, 190, 50),
-  ],
-
-  // A giant's battle-axe planted in the field: one crescent blade on a round
-  // base, the haft bound in straps. His red horned helmet lies beside it (71).
-  // Broken, armed again and turned demon in `alabastaRedrawn`.
-  'brogy': [
-    { d: 'M80 176 L90 58 M88 177 L98 59' },
-    { d: 'M81 160 l8 -7 M82 144 l8 -7 M83 128 l8 -7', role: 'soft' },
-    { d: circle(95, 50, 9) },
-    {
-      d: 'M103 46 L108 20 C132 24 150 46 148 72 C146 94 132 106 116 112 L102 56',
-    },
-    { d: 'M112 28 C128 36 138 56 136 74 C134 90 126 98 118 104', role: 'soft' },
-    {
-      d: 'M138 42 l6 -4 M143 58 l6 -3 M144 74 l6 -1 M140 90 l6 1',
-      role: 'ambient',
-    },
-    { d: 'M10 176 C10 140 62 140 62 176 M6 176 H66', role: 'accent' },
-    {
-      d: 'M14 160 C4 150 2 132 10 118 C12 134 18 144 26 149 M58 160 C68 150 70 132 62 118 C60 134 54 144 46 149',
+      d: 'M69 58H91L88 107L80 115L72 107ZM39 65H44M116 65H121',
       role: 'accent',
     },
-    { d: 'M12 164 Q36 156 60 164 M36 145 V158', role: 'soft' },
     {
-      d: dots([
-        [20, 170],
-        [28, 168],
-        [44, 168],
-        [52, 170],
-      ]),
+      d: 'M34 74L45 113L68 97M126 74L115 113L91 97M38 94L22 148L41 135L54 167L60 152L79 180L96 153L102 165L120 136L136 149L122 95',
+    },
+    { d: 'M44 111L70 103M90 103L116 111M57 115L78 129L101 114' },
+    {
+      d: 'M37 50Q39 29 59 23M45 50L55 35M38 113L34 130M52 120L57 144M64 130L74 157M80 137L81 167M98 126L88 152M107 117L103 139',
       role: 'soft',
     },
-    { d: 'M4 176 H156', role: 'ambient' },
-    { d: 'M70 182 q14 -4 30 0', role: 'ambient', dashed: true },
+    {
+      d: 'M20 123L6 62L11 39L23 60L31 100M5 129L30 122M14 128L23 175L31 173L22 127',
+    },
+    shadow(80, 188, 49),
+  ],
+
+  // Brogy. Short horns over the riveted helm, spreading moustache, square beard and axe.
+  'brogy': [
+    {
+      d: 'M36 65L21 60Q4 47 8 11L48 37M124 65L139 60Q156 47 152 11L112 37M11 22L39 49M149 22L121 49',
+    },
+    {
+      d: 'M30 75Q31 14 80 14Q129 14 130 75ZM32 57H128M70 17L65 57M90 17L95 57M42 66H46M61 66H65M95 66H99M114 66H118',
+    },
+    {
+      d: 'M80 105Q48 87 18 123L46 120L38 132Q66 130 80 113Q94 130 122 132L114 120L142 123Q112 87 80 105Z',
+      role: 'accent',
+    },
+    {
+      d: 'M38 76L45 104M122 76L115 104M74 83L65 98L94 98L86 83M32 126L40 159L58 165L65 160L72 168H107L123 139L121 130',
+    },
+    {
+      d: 'M41 49L52 33M49 49L56 40M47 137L53 151M58 136L63 148M70 126L76 156M83 125L86 158M98 134L98 151M111 136L107 148',
+      role: 'soft',
+    },
+    {
+      d: 'M11 172L109 148L111 156L14 180ZM99 141Q123 149 140 128Q155 144 151 171Q130 158 109 167Z',
+    },
+    shadow(80, 188, 49),
   ],
 
   // A long-necked dinosaur looking out over the jungle, the back of its neck
@@ -889,57 +842,28 @@ export const alabastaArt = {
     ...SEA.slice(1),
   ],
 
-  // A hunk of meat skewered on a plain blade, its grip wrapped and no guard,
-  // the blade's tip bitten clean off: aboard the Merry he eats the meat, then
-  // the blade it was on (79). The manga has a knife, the anime a sword.
+  // Fur hood and tin jaw (ep. 79).
   'wapol': [
     {
-      d: 'M17 182.4 L34.7 156.4 M27.5 191.6 L45.3 165.6 M17 182.4 Q18 192 27.5 191.6',
-    },
-    { d: 'M22 177 l8 4.5 M27 170 l8 4.5 M32 163 l8 4.5', role: 'soft' },
-    { d: 'M34.7 156.4 L45.3 165.6' },
-    {
-      d: 'M34.7 156.4 L51.8 136.8 M45.3 165.6 L62.4 146 M84.7 99.2 L97.9 84.1 M95.3 108.4 L125.5 73.7',
+      d: 'M18 127Q-2 118 12 94Q-2 70 19 63Q9 41 36 36Q37 12 63 22Q78 1 98 21Q123 11 126 36Q150 37 142 63Q162 73 148 97Q162 114 142 126',
     },
     {
-      d: 'M50 130 C42 116 50 98 68 96 C76 90 92 92 98 104 C106 116 100 132 92 138 C84 150 64 150 56 142 C52 138 50 134 50 130 Z',
+      d: 'M30 99Q20 42 78 40Q137 39 130 101M31 76L51 51L55 70L81 47L101 68L108 53L131 77',
+    },
+    { d: 'M69 94Q80 78 91 94Q79 102 69 94Z' },
+    {
+      d: 'M19 91Q78 121 141 91V143Q80 184 19 143ZM19 119Q80 152 141 119M36 99V127M55 104V132M80 107V135M105 104V132M124 99V127',
     },
     {
-      d: 'M54 118 C54 106 62 99 72 98 M58 128 C64 116 74 108 88 104 M62 138 C72 130 82 122 96 118',
-      role: 'soft',
-    },
-    { d: 'M90 134 l6 -5 M82 142 l6 -5 M98 124 l4 -3.5', role: 'ambient' },
-    { d: 'M91 102 L108 83', role: 'soft' },
-    {
-      d: 'M97.9 84.1 A6 6 0 0 1 104.5 88 A6 6 0 0 1 112 88.5 A6 6 0 0 1 119 84.5 A7 7 0 0 1 125.5 73.7',
+      d: 'M20 134Q80 168 140 134M39 129V153M80 136V162M121 129V153',
       role: 'accent',
     },
-    {
-      d: dots([
-        [128, 66],
-        [134, 74],
-        [120, 58],
-        [138, 62],
-      ]),
-      role: 'soft',
-    },
-    shadow(70, 194, 52),
+    shadow(80, 188, 47),
   ],
 
-  // A ballet shoe on its side, its ribbons curling loose, and the neck of one
-  // of the swans on his coat rising beside it. He is first seen at 78. The
-  // shoe alone is set down at the Gate of Justice from 451, in
-  // `alabastaRedrawn`.
-  'bon-clay': [
-    ...BON_CLAY_SHOE,
-    {
-      d: 'M146 176 C130 140 154 120 148 84 C144 60 116 52 108 70 L94 72 L106 78 C120 78 134 80 140 88',
-      role: 'soft',
-    },
-    { d: 'M138 176 C124 142 146 122 140 88', role: 'soft' },
-    { d: 'M126 120 l6 -4 M128 132 l6 -4 M130 144 l6 -4', role: 'ambient' },
-    shadow(72, 184, 54),
-  ],
+  // The bowl cut, stage makeup and twin swans on the coat at the first
+  // encounter (78).
+  'bon-clay': [...BENTHAM, shadow(80, 188, 47)],
 
   // His spade in its sheath, slung by its strap: the long round-tipped blade
   // he carries on his back when he turns the ship away at 80. The beast he
@@ -1035,32 +959,25 @@ export const alabastaArt = {
     ...SEA.slice(1),
   ],
 
-  // Her small sunglasses, the lenses dark and hatched, resting on top of a
-  // bottle of plum wine as she wears them on her forehead; the bottle in
-  // 3/4 with its label, the far side hatched, and a plum beside it (82).
+  // Small sunglasses and laughter lines (ep. 82).
   'kureha': [
-    { d: 'M54 82 V150 M98 82 V150 M54 150 Q76 158 98 150' },
-    { d: 'M54 82 C54 70 66 66 68 58 V40 M98 82 C98 70 86 66 84 58 V40' },
-    { d: ellipse(76, 40, 8, 2.5) },
-    { d: 'M70 40 V32 M82 40 V32' },
-    { d: 'M54 104 Q76 110 98 104 M54 132 Q76 138 98 132', role: 'soft' },
     {
-      d: 'M90 112 l6 -4 M90 122 l6 -4 M90 142 l6 -4 M92 90 l5 -3',
-      role: 'ambient',
+      d: 'M81 28Q46 1 24 48Q10 78 18 115L7 172L34 151L29 175L63 133M81 28Q118 4 137 51Q151 88 139 120L153 172L127 150L133 175L102 134',
     },
-    { d: 'M56 92 Q76 97 96 92', role: 'soft' },
+    { d: 'M80 31L41 65L46 109L65 140L86 154L112 126L122 70L95 43' },
     {
-      d: `${ellipse(64, 30, 9, 5.5)} ${ellipse(88, 30, 9, 5.5)} M73 29 Q76 26 79 29`,
+      d: 'M38 53L73 60Q58 92 38 53ZM87 60L122 53Q105 92 87 60ZM73 60L87 60',
       role: 'accent',
     },
     {
-      d: 'M58 32 l6 -5 M61 34 l6 -5 M82 32 l6 -5 M85 34 l6 -5',
+      d: 'M75 85L61 111L86 105M48 93L57 96M103 91L114 88M50 99L56 102M104 97L111 94',
+    },
+    { d: 'M55 115L64 130M108 104L100 124M74 139L87 143' },
+    {
+      d: 'M33 71L27 125M39 119L35 137M131 77L133 111M124 115L130 137M53 60L58 65M99 62L104 57',
       role: 'ambient',
     },
-    { d: 'M55 29 L62 16 M97 29 L104 16' },
-    { d: circle(124, 140, 10) },
-    { d: 'M124 130 q1 -6 4 -8 M128 124 q8 -4 12 2 q-6 4 -12 -2', role: 'soft' },
-    shadow(90, 186, 54),
+    shadow(80, 188, 47),
   ],
 
   // His fuzzy top hat at Drum (83), with the medical cross on its side.
@@ -1081,55 +998,24 @@ export const alabastaArt = {
     shadow(80, 170, 45),
   ],
 
-  // His own Jolly Roger on its pole in the snow, the flag turning away at
-  // its far end, that end hatched: the skull and crossbones with cherry
-  // petals between the bones. He shows it to Chopper as the flag that
-  // rejects the impossible (85, ch 142).
+  // Top hat over cross-shaped hair (ep. 85).
   'hiluluk': [
-    { d: 'M36 158 V22 M41 158 V22' },
-    { d: circle(38.5, 18, 3.5) },
     {
-      d: 'M41 28 C62 20 82 36 106 28 C120 24 132 26 146 32 L144 100 C132 94 120 94 108 100 C84 110 62 94 41 102',
+      d: 'M48 62L41 18Q81 6 119 18L112 62M41 18Q79 32 119 18M12 55Q80 67 147 55Q120 84 12 55Z',
     },
-    { d: 'M118 26 C116 50 118 76 116 98', role: 'soft' },
+    { d: 'M47 48Q81 54 114 48L112 59Q79 65 48 59Z', role: 'accent' },
     {
-      d: 'M124 34 l-4 6 M130 46 l-5 7 M136 58 l-5 7 M138 72 l-5 7 M138 86 l-4 6',
+      d: 'M49 70L7 65L15 79L5 86L19 92L8 104L49 98M111 70L153 65L145 79L155 86L141 92L152 104L111 98',
+    },
+    { d: 'M47 72L55 128L80 156L107 128L113 72M78 90L66 112L86 110' },
+    {
+      d: 'M79 115Q60 105 35 130L68 125L79 117L91 126L127 130Q104 111 79 115ZM69 142L77 173L82 160L87 173L93 141',
+    },
+    {
+      d: 'M96 35L107 29M97 44L108 38M27 77L40 81M125 86L141 80',
       role: 'ambient',
     },
-    {
-      d: 'M73 66 C66 60 68 49 80 49 C92 49 94 60 87 66 V72 H73 Z M77 72 V68 M83 72 V68',
-    },
-    {
-      d: dots([
-        [76, 58],
-        [84, 58],
-      ]),
-      role: 'soft',
-    },
-    { d: 'M65 46 L71 52 M95 46 L89 52 M65 78 L71 72 M95 78 L89 72' },
-    {
-      d: `${circle(62.4, 44.6, 1.8)} ${circle(65.6, 41.4, 1.8)} ${circle(94.4, 41.4, 1.8)} ${circle(97.6, 44.6, 1.8)} ${circle(65.6, 82.6, 1.8)} ${circle(62.4, 79.4, 1.8)} ${circle(97.6, 79.4, 1.8)} ${circle(94.4, 82.6, 1.8)}`,
-      role: 'soft',
-    },
-    {
-      d: 'M80 43 Q74 38.6 76.4 32 L80 34.4 L83.6 32 Q86 38.6 80 43 M99 62 Q103.4 56 110 58.4 L107.6 62 L110 65.6 Q103.4 68 99 62 M80 81 Q86 85.4 83.6 92 L80 89.6 L76.4 92 Q74 85.4 80 81 M61 62 Q56.6 68 50 65.6 L52.4 62 L50 58.4 Q56.6 56 61 62',
-      role: 'accent',
-    },
-    { d: 'M8 158 C18 154 28 151 38 152 C54 153 78 156 104 158' },
-    { d: 'M4 158 H156', role: 'ambient', dashed: true },
-    {
-      d: dots([
-        [16, 40],
-        [22, 120],
-        [152, 18],
-        [150, 120],
-        [70, 130],
-        [110, 140],
-        [128, 122],
-      ]),
-      role: 'ambient',
-    },
-    shadow(40, 172, 30),
+    shadow(80, 188, 47),
   ],
 
   // His longbow in 3/4, the limbs turned to show their thickness, an arrow
@@ -1266,45 +1152,30 @@ export const alabastaArt = {
     ...SEA.slice(1),
   ],
 
-  // His golden hook upright in its banded cuff, smoking cigar and sand at Nanohana (92).
+  // Slicked hair, stitched scar, cigar and the hook on his left hand at
+  // Nanohana (92).
   'crocodile': [
     {
-      d: 'M48 113 C47 91 19 86 19 57 C19 7 101 0 113 53 Q92 31 68 42 C45 52 57 73 72 86 Q83 96 82 113',
+      d: 'M35 89L19 67L25 68L11 37L24 42L18 23Q47 29 65 19Q110 4 131 42L123 77L116 86L112 55Q94 39 73 54Q46 42 37 63Z',
+    },
+    { d: 'M29 36Q43 40 77 28M76 43Q104 24 118 42M27 50L33 56', role: 'soft' },
+    {
+      d: 'M35 86Q19 70 27 96L43 107L54 132L80 146L99 133M116 82Q133 69 123 95',
+    },
+    { d: 'M39 89Q77 98 115 85' },
+    { d: 'M49 85L47 97M63 87L62 99M78 88L79 99M93 86L96 97M106 82L110 94' },
+    { d: 'M68 113L22 123L25 132L70 119Z' },
+    { d: 'M32 121L35 130M17 116C1 108 23 98 10 87', role: 'soft' },
+    {
+      d: 'M117 147C76 112 116 84 150 102C117 102 110 122 134 136Z',
       role: 'accent',
     },
-    { d: 'M29 63 C22 36 57 16 84 28 M61 83 Q77 98 75 110', role: 'soft' },
+    { d: 'M110 150L138 134L145 145L117 161ZM119 160L127 174L153 159L145 145' },
     {
-      d: 'M48 107 C12 113 26 127 66 127 C107 127 114 113 82 107 M48 107 V114 Q64 121 82 114 V107',
+      d: 'M49 131Q24 129 28 144Q8 141 17 157Q4 166 19 175L49 168L72 179L94 156L106 159',
     },
-    { d: 'M29 116 L34 158 C35 171 96 171 97 158 L102 116' },
-    {
-      d: 'M31 134 C38 146 92 146 100 134 M33 151 C44 162 89 162 98 151',
-      role: 'soft',
-    },
-    {
-      d: 'M78 138 l7 -9 M88 136 l7 -9 M76 154 l6 -8 M86 152 l6 -8',
-      role: 'ambient',
-    },
-    { d: 'M87 170 L142 141 Q151 142 148 153 L93 182 Q86 181 87 170Z' },
-    { d: 'M130 148 Q137 150 136 159 M97 165 Q104 167 103 177', role: 'soft' },
-    {
-      d: 'M143 133 C159 111 111 107 134 76 C102 100 140 114 133 127',
-      role: 'ambient',
-    },
-    {
-      d: dots([
-        [11, 174],
-        [18, 167],
-        [20, 179],
-        [26, 172],
-        [34, 176],
-        [43, 180],
-        [53, 174],
-        [61, 178],
-      ]),
-      role: 'soft',
-    },
-    shadow(78, 189, 62),
+    { d: 'M39 146L57 163L55 152', role: 'soft' },
+    shadow(80, 188, 47),
   ],
 
   // A royal palace with a great dome between two towers, the desert below.
@@ -1332,36 +1203,7 @@ export const alabastaArt = {
     { d: 'M-4 188 q30 -8 60 0 t60 0 t60 0', role: 'ambient', dashed: true },
   ],
 
-  // The throne in 3/4, its tall back crested, the arms and the seat
-  // with its cushion, the underside hatched: where the king hears the news
-  // from his guards (92). Beside it a royal standard on its pole, the
-  // kingdom's sun on the banner: a circle with curved drops round it, as on
-  // the flags and sails of Alabasta (ch 130 p8, ep 79).
-  'nefertari-cobra': [
-    { d: 'M50 110 V36 M126 110 V36' },
-    { d: 'M50 36 Q88 14 126 36', role: 'soft' },
-    { d: 'M58 106 V44 Q88 28 118 44 V106', role: 'soft' },
-    { d: 'M34 118 H110 L126 110 H50 Z' },
-    { d: 'M34 118 V130 H110 V118 M110 130 L126 122 V110' },
-    { d: 'M40 116 Q72 108 104 116', role: 'soft' },
-    {
-      d: 'M34 118 V96 Q34 88 44 90 L50 92 M110 118 V100 Q112 92 120 94 L126 96',
-    },
-    { d: 'M38 130 V172 M106 130 V172 M122 124 V164' },
-    {
-      d: 'M44 140 l8 -6 M60 140 l8 -6 M76 140 l8 -6 M92 140 l8 -6',
-      role: 'ambient',
-    },
-    shadow(80, 182, 56),
-    { d: 'M143 178 V22 M147 178 V22' },
-    { d: `${circle(145, 18, 3)} M129 26 H161` },
-    { d: 'M131 26 V86 L145 77 L159 86 V26' },
-    { d: 'M153 70 l4 -2.5 M153 80 l4 -2.5', role: 'ambient' },
-    {
-      d: `${circle(145, 52, 4)} M145 45.5 Q142.2 42.5 146.8 39.5 Q147.8 42.5 145 45.5 M149.6 47.4 Q149.7 43.3 155.1 44.4 Q153.7 47.3 149.6 47.4 M151.5 52 Q154.5 49.2 157.5 53.8 Q154.5 54.8 151.5 52 M149.6 56.6 Q153.7 56.7 152.6 62.1 Q149.7 60.7 149.6 56.6 M145 58.5 Q147.8 61.5 143.2 64.5 Q142.2 61.5 145 58.5 M140.4 56.6 Q140.3 60.7 134.9 59.6 Q136.3 56.7 140.4 56.6 M138.5 52 Q135.5 54.8 132.5 50.2 Q135.5 49.2 138.5 52 M140.4 47.4 Q136.3 47.3 137.4 41.9 Q140.3 43.3 140.4 47.4`,
-      role: 'accent',
-    },
-  ],
+  'nefertari-cobra': [...NEFERTARI_COBRA_HEAD, shadow(80, 188, 47)],
 
   // The crude wooden club of the Sand-Sand Clan, the one the boy knocks the
   // bandit down with (ch 164 p8, ep 100), lying in 3/4: a heavy head out of
@@ -1406,27 +1248,23 @@ export const alabastaArt = {
     },
   ],
 
-  // His sword with its gold cross-guard, sheathed, laid across a fold of the
-  // white robe of the royal guard, the four-pointed stars of its pattern
-  // on the cloth (91). The falcon's wing joins it from 106, in
-  // `alabastaRedrawn`.
+  // His lined cheeks and star-patterned headcloth (91). The wing first appears at 106.
   'pell': [
-    { d: 'M14 150 L104 136 L148 156 L58 172 Z' },
     {
-      d: 'M14 150 Q12 156 18 160 Q38 168 58 180 Q100 168 148 164 Q152 160 148 156',
+      d: 'M16 162L27 64Q29 19 80 15Q132 19 133 65L146 164L113 147L116 72L96 54L81 62L60 53L44 73L48 147Z M45 91L52 120L79 145L107 119L115 91',
     },
-    { d: 'M24 154 L100 142 L136 158', role: 'soft' },
     {
-      d: 'M44 146 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2 z M86 154 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2 z M110 141 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2 z',
+      d: 'M48 74L72 83L55 85M90 83L112 75L102 85M79 83L73 104L84 103M66 119H94M34 59Q82 32 126 60',
+    },
+    {
+      d: 'M57 88L58 101L44 118L64 105L66 91M103 88L102 101L116 118L96 105L94 91',
       role: 'accent',
     },
-    { d: 'M24 158 l-4 6 M64 174 l2 -6 M120 166 l2 -6', role: 'ambient' },
-    { d: 'M16 132 L112 60 M22 140 L118 68 M16 132 L22 140' },
-    { d: 'M104 52 L126 80' },
-    { d: 'M115 66 L132 53 M119 71 L136 58' },
-    { d: circle(138.4, 52.2, 4) },
-    { d: 'M40 122 l5 6 M64 104 l5 6 M88 86 l5 6', role: 'soft' },
-    shadow(80, 190, 56),
+    {
+      d: 'M80 21L83 30L93 33L83 36L80 45L77 36L67 33L77 30ZM40 131L33 139L37 148L29 144L21 151L24 140M124 140L132 129L139 141L131 152ZM55 143Q80 180 106 142M43 149Q80 201 117 149',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // His massive sword in 3/4, drawn a hand's breadth out of its sheath:
@@ -1828,13 +1666,23 @@ export const alabastaArt = {
   ],
 } satisfies Drawings
 
-/** The lower half of Brogy's haft, snapped off in splinters above the straps (78). */
-const BROGY_HAFT_STUB: Stroke[] = [
-  { d: 'M80 176 L85.5 112 M88 177 L93.6 112' },
+const PELL_ROBE_AND_SWORD: Stroke[] = [
+  { d: 'M14 150 L104 136 L148 156 L58 172 Z' },
   {
-    d: 'M85.5 112 L83.8 101 L88 107.5 L89.6 95 L91.6 105.5 L96.8 99 L93.6 112',
+    d: 'M14 150 Q12 156 18 160 Q38 168 58 180 Q100 168 148 164 Q152 160 148 156',
   },
-  ...alabastaArt.brogy.slice(1, 2),
+  { d: 'M24 154 L100 142 L136 158', role: 'soft' },
+  {
+    d: 'M44 146 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2 z M86 154 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2 z M110 141 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2 z',
+    role: 'accent',
+  },
+  { d: 'M24 158 l-4 6 M64 174 l2 -6 M120 166 l2 -6', role: 'ambient' },
+  { d: 'M16 132 L112 60 M22 140 L118 68 M16 132 L22 140' },
+  { d: 'M104 52 L126 80' },
+  { d: 'M115 66 L132 53 M119 71 L136 58' },
+  { d: circle(138.4, 52.2, 4) },
+  { d: 'M40 122 l5 6 M64 104 l5 6 M88 86 l5 6', role: 'soft' },
+  shadow(80, 190, 56),
 ]
 
 /** Pell's headscarf, hanging empty, as he leaves it behind at 130. */
@@ -1847,32 +1695,12 @@ const PELL_SCARF: Stroke[] = [
     d: 'M64 40 C60 80 58 120 56 162 M80 30 C80 80 80 120 80 168 M96 40 C100 80 104 120 106 162',
     role: 'soft',
   },
-  ...moved(alabastaArt.pell.slice(3, 4), 'translate(0 -50)'),
+  ...moved(PELL_ROBE_AND_SWORD.slice(3, 4), 'translate(0 -50)'),
   {
     d: 'M112 70 l6 -4 M116 92 l6 -4 M120 114 l6 -4 M124 136 l6 -4',
     role: 'ambient',
   },
 ]
-
-/**
- * Mr. 3's wax, running down the side of his cup and over the front edge of
- * the saucer in drips, sealing the one to the other: on his cup from 73.
- */
-const MR3_WAX: Stroke = {
-  d: 'M89 103 C92 112 86 118 89 126 C90 131 87 134 88 138 M44 132 C38 136 34 142 38 146 C42 150 46 146 48 147 C49 154 55 154 55 148 C64 150 74 150 80 148 C81 156 88 156 88 147 C94 146 100 142 96 136',
-  role: 'accent',
-}
-
-/** His steaming cup sealed by the wax, the tea a plain line under it. */
-const MR3_WAXED_CUP: Stroke[] = [
-  ...alabastaArt['mr-3'].slice(0, 1),
-  { d: 'M46 100 Q66 106 86 100', role: 'soft' },
-  ...alabastaArt['mr-3'].slice(2, 8),
-  MR3_WAX,
-]
-
-/** Where Bon Clay's raised hand is drawn, above the shoe. */
-const BON_CLAY_HAND_AT = 'translate(30 40) rotate(-12)'
 
 /** The records of this stretch drawn again, from the episode the story changes them. */
 export const alabastaRedrawn: Redrawings = {
@@ -2185,84 +2013,40 @@ export const alabastaRedrawn: Redrawings = {
     },
   ],
 
-  // The shoe and the swan of the first drawing, the ribbons gone quiet, and
-  // above them his right hand raised, fingers spread, in its cuff of
-  // feathers: the hand that copies any face it touches. He shows the crew
-  // the Clone-Clone Fruit aboard the Merry at 92 (ch. 156); no face is drawn.
-  // The same shoe, without the swan, set down on the threshold of the Gate of
-  // Justice: the two riveted leaves of its arch rise out of the sea and all
-  // but meet, the far edge of the gap hatched. He stays behind to open it at
-  // 451 (ch. 548).
   'bon-clay': [
+    // The hand that copies a face aboard the Merry.
     {
       episode: 92,
       chapter: 156,
       value: [
-        ...alabastaArt['bon-clay'].map((stroke): Stroke =>
-          stroke.role === 'accent' ? { ...stroke, role: 'soft' } : stroke,
-        ),
+        ...moved(softened(BENTHAM), 'translate(-6 15) scale(0.78)'),
         {
-          d: 'M-8 30 C-10 22 -12 14 -14 10 L-22 2 C-25 -1 -22 -6 -18 -3 L-10 4 V-18 C-10 -22 -4 -22 -4 -18 V0 V-24 C-4 -28 2 -28 2 -24 V0 V-22 C2 -26 8 -26 8 -22 V2 V-14 C8 -18 14 -18 14 -14 V12 C14 22 12 26 12 30',
+          d: 'M119 150L104 126Q97 107 112 118L118 125L113 94Q118 85 123 100L127 110L125 82Q132 76 134 90L136 108L139 88Q146 83 145 101L144 114Q157 94 154 116L146 147Z',
           role: 'accent',
-          transform: BON_CLAY_HAND_AT,
         },
-        {
-          d: 'M-9 4 l4 -1 M-3 1 l4 -1 M3 2 l4 -1',
-          role: 'soft',
-          transform: BON_CLAY_HAND_AT,
-        },
-        {
-          d: 'M-12 30 q4 -4 8 0 q4 -4 8 0 q4 -4 8 0 q4 4 0 8 h-24 q-4 -4 0 -8',
-          transform: BON_CLAY_HAND_AT,
-        },
-        {
-          d: 'M-12 -30 l-2 -5 M-2 -34 V-39 M8 -32 l2 -5',
-          role: 'ambient',
-          transform: BON_CLAY_HAND_AT,
-        },
+        { d: 'M117 150L148 146L150 161L121 165Z' },
+        shadow(80, 188, 47),
       ],
     },
+    // The slipper at the Gate of Justice.
     {
       episode: 451,
       chapter: 548,
       value: [
         {
-          d: 'M16 150 V70 A64 62 0 0 1 77 8.1 V74 M144 150 V70 A64 62 0 0 0 83 8.1 V74',
+          d: 'M19 143V76A61 61 0 0 1 141 76V143M30 138V77A50 50 0 0 1 130 77V143M76 28V133M85 28V133',
         },
         {
-          d: 'M24 150 V70 A56 54 0 0 1 77 16.1 M136 150 V70 A56 54 0 0 0 83 16.1',
+          d: 'M33 68H43M117 68H127M33 100H43M117 100H127M44 43L53 52M116 43L107 52',
           role: 'soft',
         },
+        ...BENTHAM_SLIPPER,
         {
-          d: dots([
-            [23.6, 50.2],
-            [34, 32.7],
-            [50, 19.8],
-            [66.5, 13.5],
-            [93.5, 13.5],
-            [110, 19.8],
-            [126, 32.7],
-            [136.4, 50.2],
-            [20, 86],
-            [140, 86],
-            [20, 102],
-            [140, 102],
-            [20, 118],
-            [140, 118],
-            [20, 134],
-            [140, 134],
-          ]),
-          role: 'ambient',
+          d: 'M53 142C23 120 58 89 71 109Q91 132 58 127Q42 126 50 113M65 139L87 119Q106 95 120 121',
+          role: 'accent',
         },
-        { d: 'M84 28 h6 M84 40 h6 M84 52 h6 M84 64 h6', role: 'ambient' },
-        { d: 'M6 150 H154' },
-        { d: wave(164), role: 'ambient' },
-        { d: wave(178), role: 'ambient' },
-        ...BON_CLAY_SHOE.map((stroke) => ({
-          // The shoe of the first drawing, smaller, standing on the sill.
-          ...stroke,
-          transform: 'translate(30 30) scale(0.7)',
-        })),
+        { d: wave(181), role: 'ambient' },
+        shadow(80, 188, 47),
       ],
     },
   ],
@@ -2316,96 +2100,40 @@ export const alabastaRedrawn: Redrawings = {
     },
   ],
 
-  // His shield fallen flat on the ground, seen almost edge on, and his sword
-  // lying across it, the green grip still in his colour. Brogy strikes him
-  // down at 73 (ch. 120).
-  // He wakes at 77 (ch. 127), and the two weapons cross again: his sword,
-  // whole and notched, and Brogy's axe, both worn out by a hundred years.
-  // Both weapons break in the Hakoku that ends the duel at 78 (ch. 129):
-  // his hilt and green grip on a blade snapped short on a slant, beside the
-  // strapped stub of Brogy's haft.
-  // In Elbaf he is armed again, shield and sword, from 1112 (ch. 1079).
-  // Turned demon at 1180 (ch. 1150): the same shield, a bat wing spread
-  // behind it, and his sword made a trident, the old blade its long middle
-  // prong between two curved ones. The form's end has not aired (#612).
+  // Dorry falls, returns to the duel and breaks his blade. Armed again at Elbaf, then winged with a trident.
   'dorry': [
     {
       episode: 73,
       chapter: 120,
       value: [
-        { d: ellipse(80, 150, 54, 16) },
-        { d: 'M26 150 C26 162 134 162 134 150', role: 'soft' },
-        {
-          d: 'M30 158 l-4 6 M50 164 l-3 6 M110 164 l3 6 M130 158 l4 6',
-          role: 'ambient',
-        },
-        { d: ellipse(80, 149, 14, 4.5) },
-        {
-          d: dots([
-            [80, 137],
-            [80, 162],
-            [44, 143],
-            [116, 143],
-            [44, 156],
-            [116, 156],
-          ]),
-          role: 'soft',
-        },
-        { d: 'M44 128 L140 104 L154 104 L142 112 L46 136' },
-        { d: 'M48 132 L144 108', role: 'soft' },
-        { d: 'M38 118 L50 146' },
-        { d: 'M36 132 l-18 4 M37 136 l-18 4', role: 'accent' },
-        { d: circle(13, 137, 5), role: 'accent' },
-        { d: 'M4 172 H156', role: 'ambient' },
-        {
-          d: 'M24 186 q20 -4 40 0 M96 186 q20 -4 40 0',
-          role: 'ambient',
-          dashed: true,
-        },
+        ...moved(
+          alabastaArt.dorry.slice(0, -1),
+          'translate(-4 164) rotate(-78) scale(0.76)',
+        ),
+        { d: 'M8 167Q77 145 152 167Q80 191 8 167ZM60 164Q79 152 99 164Z' },
+        shadow(80, 188, 56),
       ],
     },
     {
       episode: 77,
       chapter: 127,
       value: [
-        { d: 'M40 150 L112 30 L124 20 L122 36 L50 156' },
-        { d: 'M45 153 L117 33', role: 'soft' },
-        { d: 'M78 110 l5 0 l-2 -4 M96 80 l5 0 l-2 -4', role: 'soft' },
-        ...DORRY_HILT,
-        ...moved(
-          alabastaArt.brogy.slice(0, 6),
-          'translate(170 20) scale(-0.86 0.86) rotate(-12 90 110)',
-        ),
-        { d: 'M4 176 H156', role: 'ambient' },
-        shadow(80, 188, 52),
+        ...alabastaArt.dorry,
+        {
+          d: 'M7 166L54 74L62 78L15 170ZM46 86Q30 84 18 69Q7 89 9 109Q25 94 42 98Z',
+        },
       ],
     },
     {
       episode: 78,
       chapter: 129,
       value: [
-        ...moved(
-          [
-            ...DORRY_HILT,
-            {
-              d: 'M40 150 L66 106.8 L66.8 113.6 L69.2 115 L70.2 122.4 L50 156',
-            },
-            { d: 'M45 153 L64 121.4', role: 'soft' },
-          ],
-          'translate(50 112) rotate(112) scale(1.5) translate(-50 -145)',
-        ),
-        ...moved(
-          [
-            ...BROGY_HAFT_STUB,
-            { d: ellipse(84, 176.6, 4.4, 1.6) },
-            {
-              d: 'M92.8 122 l3 2.5 M91.8 138 l3 2.5 M90.8 154 l3 2.5',
-              role: 'ambient',
-            },
-          ],
-          'translate(126 140) rotate(37) scale(1.25) translate(-88 -136)',
-        ),
-        shadow(84, 182, 56),
+        ...alabastaArt.dorry.slice(0, -2),
+        {
+          d: 'M20 123L13 95L21 99L24 90L31 110M5 129L30 122M14 128L23 175L31 173L22 127',
+        },
+        { d: 'M123 143L144 164L134 176L115 151L116 139L122 146Z' },
+        shadow(80, 188, 49),
       ],
     },
     { episode: 1112, chapter: 1079, value: alabastaArt.dorry },
@@ -2413,11 +2141,9 @@ export const alabastaRedrawn: Redrawings = {
       episode: 1180,
       chapter: 1150,
       value: [
-        ...moved(BAT_WING, 'translate(45 84) rotate(20) scale(0.72)'),
+        ...moved(BAT_WING, 'translate(122 143) scale(-0.45 0.66)'),
         ...alabastaArt.dorry,
-        {
-          d: 'M101.7 48.6 Q91.4 40.7 112.9 24.5 M114.3 58.4 Q124.6 66.3 135 41.5',
-        },
+        { d: 'M11 88Q2 76 3 49L8 59M26 87Q42 79 40 44L33 57' },
       ],
     },
   ],
@@ -2440,70 +2166,34 @@ export const alabastaRedrawn: Redrawings = {
     },
   ],
 
-  // His top hat, all the blast leaves of him, landed upright in the snow,
-  // its far side hatched, the band in his colour. He drinks his own
-  // explosive medicine at 86 (ch. 145).
+  // The top hat alone in the snow after the blast.
   'hiluluk': [
     {
       episode: 86,
       chapter: 145,
       value: [
+        { d: 'M36 131L26 40Q74 19 127 37L119 128M26 40Q78 64 127 37' },
+        { d: 'M34 104Q78 118 121 102L119 127Q78 143 36 130Z', role: 'accent' },
+        { d: 'M35 119Q-9 125 13 144Q77 173 148 142Q163 125 120 118' },
         {
-          d: 'M4 150 C12 149 18 148 24 148 M138 142 C146 141 152 141 158 140',
+          d: 'M92 66L115 55M94 79L113 68M96 92L111 82M8 172Q38 162 57 173M105 168Q123 161 150 172',
           role: 'ambient',
         },
-        {
-          d: 'M26 146 C40 132 120 126 136 138 C140 150 118 158 82 158 C46 158 22 154 26 146 Z',
-        },
-        { d: 'M48 140 C46 110 50 84 54 64' },
-        { d: 'M112 134 C114 104 112 80 108 60' },
-        { d: ellipse(81, 62, 27, 7) },
-        {
-          d: 'M50 120 C66 128 98 126 112 118 M50 128 C66 136 98 134 112 126',
-          role: 'accent',
-        },
-        {
-          d: 'M96 74 l10 -5 M96 88 l11 -5 M96 102 l12 -5 M98 114 l11 -4',
-          role: 'ambient',
-        },
-        { d: 'M58 74 C56 96 56 110 56 120', role: 'soft' },
-        {
-          d: 'M20 166 q14 -6 28 0 M104 166 q16 -6 32 0',
-          role: 'ambient',
-          dashed: true,
-        },
-        {
-          d: dots([
-            [24, 40],
-            [44, 24],
-            [128, 30],
-            [146, 52],
-            [140, 92],
-            [16, 90],
-          ]),
-          role: 'ambient',
-        },
+        shadow(80, 188, 47),
       ],
     },
   ],
 
-  // The same throne and standard, a newspaper propped on its seat, folded
-  // open: the headline and the columns as lines, a box where the
-  // photographs are.
-  // The paper says he has been murdered at the Levely at 1081 (ch. 1054).
   'nefertari-cobra': [
     {
       episode: 1081,
       chapter: 1054,
       value: [
-        ...alabastaArt['nefertari-cobra'],
-        { d: 'M64 104 L66 64 L104 66 L102 106' },
-        { d: 'M84 65 L83 105', role: 'soft' },
+        ...moved(NEFERTARI_COBRA_HEAD, 'translate(0 7) scale(0.79)'),
         {
-          d: 'M70 72 h10 M70 78 h10 M70 84 h10 M88 74 h10 M88 80 h10 M88 86 h10 M88 92 h10',
-          role: 'ambient',
+          d: 'M90 148L147 126L155 165L101 182ZM101 151L116 145L119 157L105 161ZM124 143L142 137M126 150L144 144M109 169L145 156',
         },
-        { d: 'M70 90 h10 v10 h-10 z', role: 'soft' },
+        shadow(80, 188, 47),
       ],
     },
   ],
@@ -2517,12 +2207,16 @@ export const alabastaRedrawn: Redrawings = {
   // headscarf: the white cloth alone, hanging, the stars of the robe on it,
   // and beside it the wing he still has.
   'pell': [
-    { episode: 106, chapter: 169, value: [...alabastaArt.pell, ...PELL_WING] },
+    {
+      episode: 106,
+      chapter: 169,
+      value: [...PELL_ROBE_AND_SWORD, ...PELL_WING],
+    },
     {
       episode: 125,
       chapter: 208,
       value: [
-        ...alabastaArt.pell,
+        ...PELL_ROBE_AND_SWORD,
         ...PELL_WING,
         { d: FEATHER, transform: 'translate(60 124) rotate(70)' },
         { d: FEATHER, transform: 'translate(128 24) rotate(20)' },
@@ -2539,52 +2233,50 @@ export const alabastaRedrawn: Redrawings = {
     },
   ],
 
-  // The same cup, his wax now running down it and over the saucer's edge:
-  // he holds Brogy's feet in wax and Vivi names the Wax-Wax Fruit at 73
-  // (ch. 120; the wax figures that take Zoro and Nami are in ch. 119, below
-  // his record's chapter, so pinned at 120 with it).
-  // The same cup, dried out, the wax still on it: no steam, and a dry ring on
-  // its bottom where the tea was. Crocodile dries him up and feeds him to the
-  // Bananawani at 104 (ch. 166).
-  // At 109 (ch. 176) a Bananawani spits out the wax ball he sealed himself
-  // in: the waxed cup steams again beside the two halves of the shell.
+  // Wax at Little Garden, then dehydration and the broken wax shell.
   'mr-3': [
     {
       episode: 73,
       chapter: 120,
-      value: [...MR3_WAXED_CUP, ...alabastaArt['mr-3'].slice(8)],
+      value: [
+        ...moved(softened(MR_3_HEAD), 'translate(19 0) scale(0.76)'),
+        {
+          d: 'M22 146Q79 130 138 146L130 158Q120 152 119 167Q110 183 103 154L69 155Q64 172 58 157L45 154Q41 188 33 162Z',
+          role: 'accent',
+        },
+        shadow(80, 188, 47),
+      ],
     },
     {
       episode: 104,
       chapter: 166,
       value: [
-        ...alabastaArt['mr-3'].slice(0, 1),
-        { d: ellipse(66, 124, 12, 3), role: 'soft' },
-        ...alabastaArt['mr-3'].slice(2, 7),
-        MR3_WAX,
-        ...alabastaArt['mr-3'].slice(8),
+        ...moved(softened(MR_3_HEAD), 'translate(39 6) scale(0.51 0.75)'),
+        {
+          d: 'M55 99L62 103L59 108M105 99L98 103L101 108M65 118L69 122M95 118L91 122',
+        },
+        {
+          d: 'M17 145L53 139L45 151L54 157L36 162L22 158ZM64 143L92 140L85 153L94 160L67 168L72 154ZM106 139L146 145L135 162L105 157L114 151Z',
+          role: 'accent',
+        },
+        shadow(80, 188, 47),
       ],
     },
     {
       episode: 109,
       chapter: 176,
       value: [
-        ...moved(MR3_WAXED_CUP, 'translate(-16 0)'),
-        shadow(50, 186, 42),
+        ...moved(softened(MR_3_HEAD), 'translate(16 0) scale(0.8)'),
         {
-          d: 'M100 150 C100 176 150 176 150 150 L144 146 L138 152 L130 144 L122 151 L114 145 L106 152 Z',
+          d: 'M7 119L29 137L23 149L48 145L47 159L73 158L65 177Q11 175 7 119ZM153 119L131 137L137 149L112 145L113 159L87 158L95 177Q149 175 153 119Z',
+          role: 'accent',
         },
-        { d: 'M104 158 C112 168 138 168 146 158', role: 'soft' },
-        {
-          d: 'M114 136 C108 116 124 100 140 104 C154 108 158 124 152 134 L146 130 L140 136 L132 128 L124 134 L118 128 Z',
-        },
-        { d: 'M138 152 l6 -4 M140 162 l6 -4', role: 'ambient' },
-        shadow(126, 186, 30),
+        shadow(80, 188, 47),
       ],
     },
   ],
 
-  // The same duck, a white band now tied round his near wing and knotted on
+  // Karoo in profile, a white band now tied round his near wing and knotted on
   // top: the crew's arm bands, tied on at 92 (ch. 157). The X they hide is
   // not drawn. The bands are off at the farewell, when the crew bare the
   // mark, at 129 (ch. 216).
@@ -2593,13 +2285,31 @@ export const alabastaRedrawn: Redrawings = {
       episode: 92,
       chapter: 157,
       value: [
-        ...alabastaArt.karoo.slice(0, 9),
+        {
+          d: 'M36 120 C36 98 58 90 82 94 C98 96 106 104 108 112 C112 134 94 148 70 148 C48 148 36 138 36 120 Z',
+        },
+        { d: 'M38 112 L16 98 L24 112 L12 114 L36 124' },
+        {
+          d: 'M94 97 C100 86 100 74 99 64 C96 58 96 54 99 50 M124 46 L148 50 C153 54 151 59 144 61 L122 61 C116 78 118 98 108 114',
+        },
+        { d: 'M99 50 C99 30 125 28 124 46' },
+        { d: 'M99 50 Q112 45 124 46 M100 53 L97 66', role: 'soft' },
+        { d: 'M128 49 Q131 55 127 60', role: 'soft' },
+        { d: 'M52 96 C54 84 80 82 86 94 L94 88', role: 'accent' },
+        { d: 'M50 104 h20 v16 q-10 5 -20 0z', role: 'soft' },
+        {
+          d: 'M103 80 L114 104 M110 104 h16 q3 8 0 16 h-16 q-3 -8 0 -16z M122 104 L128 90',
+        },
         {
           d: 'M70 112 C78 107 90 103 98 106 C103 110 102 120 96 123 C86 127 74 128 64 124',
         },
         { d: 'M78 108.8 Q81.5 118 79.5 127.6 M87 106.4 Q90.5 116 88.5 126.4' },
         { d: 'M82 107.6 L76 101 M83.6 107.2 L86 99', role: 'soft' },
-        ...alabastaArt.karoo.slice(10),
+        { d: 'M98 130 l6 -4 M92 140 l6 -4', role: 'ambient' },
+        {
+          d: 'M64 148 L60 174 M84 148 L88 174 M52 176 l8 -2 l8 2 M80 176 l8 -2 l8 2',
+        },
+        shadow(74, 186, 42),
       ],
     },
     { episode: 129, chapter: 216, value: alabastaArt.karoo },
@@ -2677,38 +2387,17 @@ export const alabastaRedrawn: Redrawings = {
     },
   ],
 
-  // His axe snaps in the same Hakoku at 78 (ch. 129): the strapped lower
-  // haft still planted, splintered at the break, the chipped head fallen
-  // beside it on a short stub, his red horned helmet lying by.
-  // In Elbaf he is armed again, axe and helmet, from 1112 (ch. 1079).
-  // Turned demon at 1180 (ch. 1150): the same axe and helmet, the horns
-  // grown into curved demon horns that hook inward, and a bat wing spread
-  // behind the haft. The form's end has not aired (#612).
+  // The axe breaks at Little Garden. Restored at Elbaf, then a bat wing unfolds behind the helm.
   'brogy': [
     {
       episode: 78,
       chapter: 129,
       value: [
-        ...moved(BROGY_HAFT_STUB, 'translate(-22 0)'),
-        ...moved(
-          [
-            { d: circle(95, 50, 9) },
-            {
-              d: 'M103 46 L108 20 C120 21 130 27 136 34 L131 40 L141 45 C146 54 148 63 148 72 C146 94 132 106 116 112 L102 56',
-            },
-            ...alabastaArt.brogy.slice(4, 6),
-            {
-              d: 'M90.4 58.4 L89.4 70 L91.6 66 L93.6 74 L95.4 67 L98 72 L98.6 59.4',
-            },
-          ],
-          'translate(120 138) rotate(45) scale(0.85) translate(-118 -66)',
-        ),
-        ...moved(
-          alabastaArt.brogy.slice(6, 10),
-          'translate(32 176) scale(0.65) translate(-36 -176)',
-        ),
-        ...alabastaArt.brogy.slice(10, 11),
-        ...moved(alabastaArt.brogy.slice(11, 12), 'translate(-22 0)'),
+        ...alabastaArt.brogy.slice(0, -2),
+        {
+          d: 'M11 172L81 155L76 162L87 163L14 180ZM98 152L106 145Q127 149 140 128Q155 144 151 171Q130 158 109 167Z',
+        },
+        shadow(80, 188, 49),
       ],
     },
     { episode: 1112, chapter: 1079, value: alabastaArt.brogy },
@@ -2716,13 +2405,8 @@ export const alabastaRedrawn: Redrawings = {
       episode: 1180,
       chapter: 1150,
       value: [
-        ...moved(BAT_WING, 'translate(87 78) scale(0.85)'),
-        ...alabastaArt.brogy.slice(0, 7),
-        {
-          d: 'M14 160 C0 146 0 116 26 98 C14 116 16 136 26 149 M58 160 C72 146 72 116 46 98 C58 116 56 136 46 149',
-          role: 'accent',
-        },
-        ...alabastaArt.brogy.slice(8),
+        ...moved(BAT_WING, 'translate(36 149) scale(0.46 0.92)'),
+        ...alabastaArt.brogy,
       ],
     },
   ],

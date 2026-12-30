@@ -108,7 +108,8 @@ const ENDS: { books: CharacterStatus; id: string; show: CharacterStatus }[] = [
   { id: 'aeron-greyjoy', show: 'alive', books: 'alive' },
   { id: 'brynden-tully', show: 'deceased', books: 'alive' },
   { id: 'edmure-tully', show: 'captured', books: 'captured' },
-  { id: 'euron-greyjoy', show: 'alive', books: 'alive' },
+  // #2524: Jaime kills him in "The Bells" (episode 72).
+  { id: 'euron-greyjoy', show: 'deceased', books: 'alive' },
   { id: 'lothar-frey', show: 'deceased', books: 'alive' },
   { id: 'walder-frey', show: 'deceased', books: 'alive' },
   { id: 'walder-rivers', show: 'deceased', books: 'alive' },

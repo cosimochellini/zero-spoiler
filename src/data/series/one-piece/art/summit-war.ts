@@ -10,7 +10,6 @@ import {
   dot,
   dots,
   ellipse,
-  polygon,
   SEA,
   shadow,
   star,
@@ -156,17 +155,6 @@ const JINBE_HELM: Stroke[] = [
   { d: `${circle(68, 56, 7)} ${dot(68, 56)}` },
 ]
 
-/** Kid's horseshoe magnet, drawn beside his metal arm from 603. */
-const MAGNET: Stroke[] = [
-  { d: 'M46 60 V126 a34 34 0 0 0 68 0 V60', role: 'accent' },
-  { d: 'M66 60 V126 a14 14 0 0 0 28 0 V60', role: 'accent' },
-  { d: 'M46 52 h20 v8 M94 52 h20 v8 M46 52 v8 M94 52 v8' },
-  { d: 'M56 44 q24 -12 48 0', role: 'ambient', dashed: true },
-]
-
-/** Senriku's slant, the muzzle up to the right. */
-const SENRIKU = 'rotate(-30 80 112)'
-
 /** Devon's pearls, drawn a little larger and higher in the box. */
 const PEARLS = 'translate(80 104) scale(1.15) translate(-80 -136)'
 
@@ -175,39 +163,6 @@ const PEARLS = 'translate(80 104) scale(1.15) translate(-80 -136)'
  * lies on.
  */
 const MARIGOLD_COIL = 'translate(12 142) scale(1 0.5)'
-
-/** The beads of Dadan's necklace, laid in a ring on the ground. */
-const DADAN_BEADS = (
-  [
-    [130, 152],
-    [127, 156.8],
-    [118.3, 161],
-    [105, 164.1],
-    [88.7, 165.8],
-    [71.3, 165.8],
-    [55, 164.1],
-    [41.7, 161],
-    [33, 156.8],
-    [30, 152],
-    [33, 147.2],
-    [41.7, 143],
-    [55, 139.9],
-    [71.3, 138.2],
-    [88.7, 138.2],
-    [105, 139.9],
-    [118.3, 143],
-    [127, 147.2],
-  ] as const
-)
-  .map(([x, y]) => circle(x, y, 3.5))
-  .join(' ')
-
-/** One petal of Rouge's hibiscus, turned five ways round the flower's heart. */
-const HIBISCUS_PETAL =
-  'M78 104 C64 96 56 80 60 68 C62 60 68 58 72 60 C74 56 80 55 84 58 C88 56 94 58 96 62 C102 74 92 94 78 104 Z'
-
-/** The hibiscus tipped back into three-quarters. */
-const HIBISCUS_TILT = 'translate(0 30) scale(1 0.7)'
 
 /**
  * The Heart Pirates' Jolly Roger as the flag draws it, centred on the
@@ -248,99 +203,6 @@ const BEPO_SUIT: Stroke[] = [
     role: 'ambient',
   },
   ...BEPO_BOOT,
-]
-
-/**
- * Bepo's suit with the Heart Pirates' Jolly Roger on its chest in his
- * colour: his first drawing, and the drawing again each time a stage ends.
- */
-const BEPO: Stroke[] = [
-  ...BEPO_SUIT,
-  { d: HEART_ROGER, role: 'accent', transform: 'translate(78 66)' },
-  shadow(80, 182, 64),
-]
-
-/**
- * Apoo's headphones lying in three-quarters, the band doubled, one cup
- * turned to the reader in his colour and the other on its edge, its side
- * hatched.
- */
-const APOO_HEADPHONES: Stroke[] = [
-  { d: 'M42 124 C36 70 60 36 96 38 C126 40 138 70 128 120' },
-  { d: 'M50 122 C46 76 66 48 96 48 C120 50 130 74 122 118', role: 'soft' },
-  { d: ellipse(42, 140, 20, 24), role: 'accent' },
-  { d: ellipse(42, 140, 12, 15), role: 'soft' },
-  {
-    d: 'M22 140 C22 160 30 168 40 170 M62 140 C64 156 58 166 48 168',
-    role: 'soft',
-  },
-  {
-    d: 'M122 116 L138 116 C144 130 144 150 138 162 L122 162 C116 150 116 130 122 116 Z',
-    role: 'soft',
-  },
-  {
-    d: 'M138 116 C146 118 148 160 138 162 M126 124 l8 -4 M124 138 l10 -5 M124 152 l10 -5',
-    role: 'ambient',
-  },
-]
-
-/**
- * The same headphones, smaller and plain, with three rings of sound coming
- * off the far cup in his colour: the music he plays on his own body.
- */
-const APOO_SOUND: Stroke[] = [
-  ...moved(softened(APOO_HEADPHONES), 'translate(0 26) scale(0.8)'),
-  {
-    d: 'M122 112 C130 120 130 136 122 144 M132 104 C144 116 144 140 132 152 M142 96 C158 112 158 144 142 160',
-    role: 'accent',
-  },
-]
-
-/** Drake's cocked hat, side on, plume curling off the back, on the ground. */
-const DRAKE_HAT: Stroke[] = [
-  {
-    d: 'M16 112 C30 80 58 62 92 62 C118 62 138 74 146 94 C130 90 114 92 102 100 C76 108 46 110 16 112 Z',
-  },
-  { d: 'M56 106 C66 92 92 86 112 92', role: 'soft' },
-  {
-    d: 'M40 102 l12 -18 M54 102 l14 -24 M68 100 l14 -26 M82 96 l14 -26 M96 90 l12 -20 M110 80 l10 -14',
-    role: 'ambient',
-  },
-  {
-    d: 'M92 62 C96 48 112 40 124 46 C130 36 146 38 150 50 C158 52 160 64 154 70 C146 66 140 70 140 78',
-    role: 'accent',
-  },
-  { d: 'M108 50 l2 8 M126 48 l-2 8 M142 52 l-4 6 M150 64 l-6 2', role: 'soft' },
-  { d: 'M24 120 H136', role: 'ambient', dashed: true },
-]
-
-/** The sword and the axe he wears at his belt, lying crossed on the ground. */
-const DRAKE_CROSSED: Stroke[] = [
-  { d: 'M32.7 158.9 L146 128 L31.3 153.1' },
-  { d: 'M34.1 164.7 L29.9 147.3 M14 160 L32 156' },
-  { d: 'M17.2 134.4 L123.2 168.4 L124.8 163.6 L18.8 129.6 Z' },
-  {
-    d: 'M122 160 C130 150 144 150 152 156 C146 164 144 172 146 180 C138 180 128 176 124 170 Z',
-  },
-  { d: 'M134 158 l4 10 M142 157 l2 12', role: 'ambient' },
-]
-
-/**
- * The black band he wears across his eyes after the timeskip, lying in 3/4
- * with its knot tails in his colour.
- */
-const DRAKE_EYE_BAND: Stroke[] = [
-  { d: 'M10 70 C10 56 98 54 98 70 C98 84 10 84 10 70 Z' },
-  { d: 'M18 70 C18 62 90 61 90 70', role: 'soft' },
-  { d: 'M10 70 V82 C10 98 98 98 98 82 V70' },
-  {
-    d: 'M18 86 l6 -10 M30 90 l7 -11 M44 92 l7 -12 M58 92 l7 -12 M72 90 l7 -11 M86 86 l6 -10',
-    role: 'ambient',
-  },
-  {
-    d: 'M96 80 C106 84 112 94 112 106 C108 100 104 96 98 94 M94 88 C100 96 100 106 96 114',
-    role: 'accent',
-  },
 ]
 
 /** Pappag the starfish in three-quarters, his tam tilted on the top arm. */
@@ -389,61 +251,6 @@ const UROUGE_PILLAR: Stroke[] = [
 function beads(points: [number, number][], r: number): string {
   return points.map(([x, y]) => circle(x, y, r)).join(' ')
 }
-
-/** Bonney's pizza without the pulled slice: the gap is left in it. */
-const BONNEY_PIZZA: Stroke[] = [
-  {
-    d: 'M14 136 C14 118 46 108 80 108 C114 108 146 118 146 136 C146 154 114 164 80 164 C46 164 14 154 14 136 Z',
-  },
-  {
-    d: 'M24 136 C24 122 50 116 80 116 C110 116 136 122 136 136 C136 150 110 156 80 156 C50 156 24 150 24 136 Z',
-    role: 'soft',
-  },
-  { d: 'M14 136 v6 C14 160 146 160 146 142 v-6', role: 'soft' },
-  { d: 'M80 136 L136 136 L120 120 Z' },
-]
-
-/**
- * The same pizza, smaller and to the left with its toppings, so the slice
- * her power shrinks can lie on the table beside it.
- */
-const BONNEY_PIZZA_LEFT: Stroke[] = moved(
-  [
-    ...BONNEY_PIZZA,
-    {
-      d: `${circle(46, 136, 4)} ${circle(60, 148, 4)} ${circle(84, 148, 4)} ${circle(66, 126, 4)}`,
-      role: 'soft',
-    },
-  ],
-  'translate(-6 34) scale(0.78)',
-)
-
-/** The pulled slice shrunk to a child's size, lying flat on the table. */
-const BONNEY_SMALL_SLICE: Stroke[] = [
-  { d: 'M112 160 L144 148 C149 153 149 160 145 165 Z', role: 'accent' },
-  {
-    d: `M146 150 C152 155 152 162 147 167 ${circle(134, 158, 1.6)}`,
-    role: 'soft',
-  },
-]
-
-/** The ticks round the small slice, pointing in as it shrinks. */
-const BONNEY_SHRINK: Stroke = {
-  d: 'M106 146 l5 4 M150 138 l-3 5 M158 168 l-5 -2 M120 176 l3 -4',
-  role: 'soft',
-}
-
-/** Kuma's paw-shaped bubble, above Bonney's pizza. */
-const BONNEY_KUMA_PAW: Stroke[] = moved([KUMA_PAW_BUBBLE], 'translate(-48 8)')
-
-/** The shadow under the smaller pizza, in all three of Bonney's stages. */
-const BONNEY_PIZZA_SHADOW: Stroke = shadow(54, 182, 48)
-
-/** The shadow under the small slice on the bare table. */
-const BONNEY_SLICE_SHADOW: Stroke = shadow(130, 174, 20)
-
-/** The wider shadow under the child's plate the slice lies on at 1132. */
-const BONNEY_PLATE_SHADOW: Stroke = shadow(130, 178, 24)
 
 /** Doc Q's basket of apples in 3/4, its handle over it, the wicker hatched. */
 const DOC_Q_BASKET: Stroke[] = [
@@ -609,6 +416,190 @@ const IVANKOV: Stroke[] = [
   { d: 'M50 136L29 155L57 153L80 182L103 153L131 155L110 136' },
 ]
 
+const KID_PORTRAIT: Stroke[] = [
+  {
+    d: 'M32 79L10 56L31 57L13 34L43 44L33 13L62 32L61 6L84 26L102 8L101 33L130 16L119 46L150 35L131 59L151 58L128 80',
+  },
+  { d: 'M50 49L45 40M75 41L71 28M93 39L98 26M111 50L120 38', role: 'soft' },
+  {
+    d: 'M28 66L70 56L76 81L34 91ZM90 56L132 66L126 91L84 81ZM73 68H87',
+    role: 'accent',
+  },
+  { d: 'M44 80L56 67M97 74L108 65M115 80L121 73', role: 'soft' },
+  { d: 'M38 91L44 124L70 146H90L115 124L122 91' },
+  {
+    d: 'M43 116L16 104L24 126L7 121L17 146L9 163L34 158L32 175L64 162L48 149L61 139M117 116L144 104L136 126L153 121L143 146L151 163L126 158L128 175L96 162L112 149L99 139',
+  },
+  { d: 'M27 137L39 143M133 137L121 143', role: 'soft' },
+]
+
+const KID_SCAR: Stroke[] = [
+  {
+    d: 'M122 47V69A14 14 0 0 0 150 69V47H142V69A6 6 0 0 1 130 69V47ZM122 56H130M142 56H150',
+  },
+  ...moved(softened(KID_PORTRAIT), 'translate(-2 21) scale(0.77)'),
+  { d: 'M78 56L74 66M77 91L74 105L81 112L71 125' },
+  { d: 'M116 112L136 109L153 114L151 124L118 128Z' },
+  { d: 'M127 109L122 96M137 108L141 97', role: 'soft' },
+]
+
+const KID_METAL: Stroke[] = [
+  ...KID_SCAR,
+  {
+    d: 'M122 128L124 149L116 156L119 166L126 162L129 177L137 173L142 178L149 173L152 154L146 148L147 126Z',
+    role: 'accent',
+  },
+  {
+    d: 'M124 149L146 148M131 133L140 137L131 142M139 159L137 173M147 158L144 170',
+    role: 'soft',
+  },
+  shadow(80, 188, 47),
+]
+
+const KID_EMPTY: Stroke[] = [
+  ...KID_SCAR,
+  {
+    d: 'M125 128L127 146L119 157M137 127L134 143L143 151M146 126L148 139',
+    role: 'accent',
+  },
+  shadow(80, 188, 47),
+]
+
+const BONNEY_PORTRAIT: Stroke[] = [
+  {
+    d: 'M24 74Q16 62 19 49L30 26Q57 7 110 13Q121 16 132 39L134 64L117 59Q96 44 58 63L36 81Z',
+  },
+  { d: 'M20 50Q64 18 116 25L131 41Q79 28 30 69Z' },
+  {
+    d: 'M32 27L39 37M105 15L114 25M109 38L116 57M27 51L33 59M84 18L96 19M33 72L41 66',
+    role: 'soft',
+  },
+  {
+    d: 'M32 79Q14 91 19 120L8 158L29 147L20 169L48 152M129 62Q149 98 139 121L153 152L126 145L137 165L108 155',
+  },
+  {
+    d: 'M49 70C34 93 47 128 21 144Q49 139 54 105L57 92M80 57Q62 75 50 78Q65 80 81 70',
+  },
+  {
+    d: 'M87 52C95 62 96 80 119 87L110 70Q137 92 122 131L113 139Q117 112 102 85',
+  },
+  { d: 'M119 62Q140 83 133 110M30 92L28 117M112 92L118 112', role: 'soft' },
+  { d: 'M54 103Q58 119 76 129Q94 122 105 106' },
+  { d: 'M59 94L68 99' },
+  { d: `${circle(58, 93, 2.4)} ${circle(69, 100, 2.4)}` },
+  { d: 'M73 92L72 101L78 102M80 89L94 81M52 90L61 86', role: 'soft' },
+  { d: 'M60 119L59 134L49 143M94 118L96 128M60 136L70 145M54 141L60 148' },
+  {
+    d: 'M46 133L34 137L39 142L25 151L38 153L30 163L47 158L42 173L55 162M121 135L131 130L128 143L144 147L134 154L147 163L130 162L134 174L117 169',
+  },
+]
+
+const BONNEY_BITE: Stroke[] = [
+  {
+    d: 'M54 172L100 132Q115 136 119 161L91 167L87 178Q83 184 80 178L79 169Z',
+    role: 'accent',
+  },
+  {
+    d: 'M94 138Q106 147 109 163M75 155Q84 152 83 165M90 148A4 4 0 1 0 97 153A4 4 0 1 0 90 148',
+  },
+]
+
+const BONNEY_CHILD: Stroke[] = [
+  ...moved(BONNEY_PORTRAIT, 'translate(20 3) scale(0.74)'),
+  { d: 'M14 79L24 88L12 92M146 79L136 88L148 92' },
+]
+
+const KILLER_HEAD: Stroke[] = [
+  {
+    d: 'M39 65L13 44L33 44L20 12L57 34L67 5L85 27L122 7L114 32L149 21L132 60L155 48L140 91L153 148L130 126L141 179L104 148M28 66L6 111L24 105L8 162L36 140L32 176L61 145',
+  },
+  { d: 'M31 95C27 12 133 10 130 96L118 130Q81 175 43 130Z' },
+  {
+    d: 'M51 44Q41 99 64 146L75 151Q55 96 65 36ZM93 36Q105 94 85 151L98 145Q119 94 107 43Z',
+    role: 'accent',
+  },
+  {
+    d: 'M32 73Q12 69 18 105Q22 121 36 110ZM128 73Q151 68 142 106Q139 118 124 110Z',
+  },
+  {
+    d: 'M73 66h1M83 66h1M92 66h1M72 78h1M82 78h1M92 78h1M72 90h1M82 90h1M92 90h1M74 102h1M82 102h1M90 102h1M77 114h1M85 114h1',
+  },
+  {
+    d: 'M26 80L29 104M135 81L132 105M39 59L40 86M45 113L51 130M117 60L119 92M35 119L24 146M123 127L131 152',
+    role: 'soft',
+  },
+]
+
+const MAGELLAN_HEAD: Stroke[] = [
+  {
+    d: 'M53 176C26 183 15 162 25 153Q34 145 35 159M109 179C143 183 152 156 136 153Q125 152 127 162',
+    role: 'soft',
+  },
+  {
+    d: 'M41 93C3 75 4 38 25 7Q18 47 47 58ZM116 94C155 78 157 45 136 7Q142 46 112 57Z',
+    role: 'accent',
+  },
+  { d: 'M40 58L35 31Q79 7 125 31L119 58L80 73Z' },
+  { d: 'M41 49Q80 35 119 49M73 30H87L80 43Z' },
+  { d: 'M39 87L31 117L53 141L48 150L79 176L110 149L105 142L128 118L119 88' },
+  { d: 'M63 74L51 112L69 122H92L109 111L96 74M62 103L73 111M98 103L87 111' },
+  {
+    d: 'M34 109L8 95L13 148Q25 124 40 143L16 172L59 159M124 111L153 95L148 148Q132 124 120 142L144 172L101 159',
+  },
+  {
+    d: 'M15 45L24 40M17 56L30 49M21 66L36 56M26 75L40 65M138 47L146 51M130 57L141 64M122 66L135 74M54 130L69 148M68 132L78 157M89 132L87 153M104 128L97 143',
+    role: 'soft',
+  },
+]
+
+// Peaked cap, ear flaps and the square jaw. Cell bars stay until Marineford.
+const SHIRYU_HEAD: Stroke[] = [
+  {
+    d: 'M35 64L9 39Q8 23 43 22Q84 1 124 23Q162 25 143 47L125 64M29 52Q80 32 131 52L121 72H39Z',
+  },
+  {
+    d: 'M39 72Q80 56 121 72L137 83Q81 96 23 83ZM65 49L52 45L61 56L75 60L80 65L86 60L99 56L108 45L95 49M74 54V43L80 48L86 43V54Z',
+  },
+  {
+    d: 'M34 87L40 133L57 168L102 168L122 133L127 87M34 91Q7 82 14 116Q18 133 39 127M126 91Q154 82 146 116Q142 133 122 127',
+  },
+  { d: 'M72 93L63 115Q81 122 96 115L88 93M71 154H92' },
+  {
+    d: 'M95 128L141 141Q151 150 140 155L93 136ZM133 140L130 150',
+    role: 'accent',
+  },
+  {
+    d: 'M28 34L43 29M38 40L55 32M117 34L128 39M45 79L59 75M59 81L71 76M73 81L84 76M87 81L98 77',
+    role: 'ambient',
+  },
+]
+
+// Headphones, lightning hairline and flared jaw.
+const SCRATCHMEN_APOO_HEAD: Stroke[] = [
+  { d: 'M19 84Q6 12 80 13Q154 12 141 84M28 79Q18 23 80 23Q142 23 132 79' },
+  {
+    d: 'M31 87Q29 36 80 34Q131 36 129 87L114 65L110 77L94 55V68H66V55L50 77L46 65Z',
+  },
+  {
+    d: 'M33 82Q7 71 8 103Q9 130 35 116ZM127 82Q153 71 152 103Q151 130 125 116ZM20 85V113M140 85V113',
+    role: 'accent',
+  },
+  { d: 'M32 113L23 143Q80 192 137 143L128 113' },
+  { d: 'M52 45L65 32L72 41L80 27L88 41L95 32L108 45' },
+  {
+    d: 'M14 93L18 88M14 102L18 97M14 111L18 106M145 94L149 89M145 103L149 98M144 112L148 107',
+    role: 'ambient',
+  },
+]
+
+const APOO_SOUND: Stroke[] = [
+  ...moved(softened(SCRATCHMEN_APOO_HEAD), 'translate(2 38) scale(0.73)'),
+  {
+    d: 'M121 98Q135 112 121 126M130 90Q153 112 130 134M139 82Q168 112 139 142',
+    role: 'accent',
+  },
+]
+
 /** The drawings of the records filed in the summit war stretch of the route. */
 export const summitWarArt = {
   // Sabaody, episode 392. Spotted fur hat, paired earrings and a short goatee.
@@ -626,50 +617,8 @@ export const summitWarArt = {
     ...LAW,
   ],
 
-  // His long fur coat hung on a peg by its collar, the collar flared and
-  // ragged, studs on the shoulders, the far side of the coat hatched; the
-  // studded square goggles slipping off the peg on their strap. Both are what
-  // he wears into Sabaody in episode 392. The magnet and the metal arm are
-  // drawn from 603, in `summitWarRedrawn`.
-  'eustass-kid': [
-    { d: 'M70 22 h20 M80 22 v10', role: 'ambient' },
-    {
-      d: 'M44 80 L30 74 L38 66 L24 58 L36 52 L30 40 L44 42 L46 30 L58 36 L64 24 L72 32 L80 26 L88 32 L96 24 L102 36 L114 30 L116 42 L130 40 L124 52 L136 58 L122 66 L130 74 L116 80',
-    },
-    {
-      d: 'M44 50 l8 4 M40 64 l8 2 M116 50 l-8 4 M120 64 l-8 2 M66 40 l4 6 M94 40 l-4 6',
-      role: 'soft',
-    },
-    {
-      d: 'M44 80 C36 90 32 110 30 130 L26 178 M116 80 C124 90 128 110 130 130 L134 178',
-    },
-    {
-      d: 'M26 178 Q50 172 64 180 Q80 186 98 178 Q116 172 134 178',
-      role: 'soft',
-    },
-    { d: 'M62 76 L58 180 M98 76 L102 178' },
-    { d: 'M70 90 Q66 130 72 176 M88 90 Q94 130 88 176', role: 'soft' },
-    {
-      d: 'M36 94 l4 -10 l4 8 M46 86 l4 -10 l4 8 M124 94 l-4 -10 l-4 8 M114 86 l-4 -10 l-4 8',
-      role: 'soft',
-    },
-    {
-      d: 'M106 96 l-6 4 M107 110 l-6 4 M108 124 l-6 4 M109 138 l-6 4 M110 152 l-6 4 M111 166 l-6 4',
-      role: 'ambient',
-    },
-    { d: 'M80 32 C92 46 100 70 102 94' },
-    // The goggles, tilted as they slide.
-    {
-      d: 'M56 92 h18 q4 0 4 4 v12 q0 4 -4 4 h-18 q-4 0 -4 -4 v-12 q0 -4 4 -4z M90 92 h18 q4 0 4 4 v12 q0 4 -4 4 h-18 q-4 0 -4 -4 v-12 q0 -4 4 -4z M78 100 h8',
-      role: 'accent',
-      transform: 'translate(26 30) rotate(-20 82 102) scale(0.96)',
-    },
-    {
-      d: 'M58 104 l8 -8 M92 104 l8 -8',
-      role: 'soft',
-      transform: 'translate(26 30) rotate(-20 82 102) scale(0.96)',
-    },
-  ],
+  // The flame-shaped crop, square goggles and ragged coat at Sabaody (392).
+  'eustass-kid': [...KID_PORTRAIT, shadow(80, 188, 47)],
 
   // The empress's hair and snake earrings above her cape and the heart
   // she sends towards Momonga's crew on deck (410).
@@ -873,197 +822,158 @@ export const summitWarArt = {
     shadow(80, 186, 72),
   ],
 
-  // Her bar counter in three-quarters, the top overhanging, the panelled
-  // front and the side going away hatched, and a cigarette resting on top in
-  // her colour, the smoke going up. She is behind that counter with a
-  // cigarette in episode 392.
   'shakky': [
-    { d: 'M2 108 L24 94 H158 L136 108 Z' },
-    { d: 'M2 108 V114 H136 V108 M136 114 L158 100 V94' },
-    { d: 'M8 114 V164 H130 V114 M130 164 L152 150 V104' },
-    { d: 'M38 114 V164 M70 114 V164 M100 114 V164', role: 'soft' },
     {
-      d: 'M132 124 l18 -11 M132 138 l18 -11 M132 152 l18 -11',
-      role: 'ambient',
+      d: 'M21 124Q5 55 42 39L32 10L64 32L95 30L123 8L115 40Q147 55 134 125L116 98L104 131H58L39 101Z',
     },
-    { d: 'M58 102 L94 97 C97 97 98 100 95 101 L59 107 Z', role: 'accent' },
     {
-      d: 'M58 102 L59 107 M52 103 L58 102 M53 108 L59 107 M52 103 L53 108',
+      d: 'M37 89L48 60L59 70L86 44L79 66L115 53L121 91M48 80L70 84Q58 94 48 80M92 83L112 77Q102 91 92 83M80 91L75 102M66 112L96 110',
+    },
+    {
+      d: 'M92 111L144 124L142 130L93 115ZM144 124Q157 115 148 105T152 83',
+      role: 'accent',
+    },
+    {
+      d: 'M61 133V148L20 165M101 132V148L131 165M54 153L80 177L108 153',
       role: 'soft',
     },
-    {
-      d: 'M52 100 C44 90 56 82 48 72 C40 62 52 52 44 42 C38 34 46 26 42 18',
-      role: 'ambient',
-    },
-    shadow(80, 176, 74),
+    shadow(80, 188, 46),
   ],
 
-  // Round spectacles above the straight sword he draws at Sabaody (398, 404).
+  // The scar across the right lens, the long mane and stepped beard at
+  // Sabaody (398).
   'silvers-rayleigh': [
-    { d: `${circle(43, 65, 30)} ${circle(117, 65, 30)}`, role: 'accent' },
-    { d: 'M72 58 Q80 51 88 58 M13 60 H6 V69 H13 M147 60 H154 V69 H147' },
     {
-      d: 'M7 60 L32 22 Q39 14 47 23 M153 60 L128 22 Q121 14 113 23',
+      d: 'M80 40C57 1 17 38 26 81Q24 113 8 138L26 130L18 158L40 146L33 172L62 155M80 40C110 2 142 44 133 85Q132 110 152 142L134 132L143 158L121 147L127 172L98 155',
+    },
+    { d: 'M80 40Q73 62 45 68L36 89M80 40Q91 62 116 66L124 87' },
+    {
+      d: 'M63 33Q59 48 37 58M100 36Q107 50 123 54M32 102L26 119M126 104L132 121',
       role: 'soft',
     },
     {
-      d: 'M24 64 l15 -17 M31 70 l19 -22 M98 64 l15 -17 M105 70 l19 -22',
-      role: 'ambient',
+      d: 'M38 94A17 17 0 1 0 72 94A17 17 0 1 0 38 94M88 94A17 17 0 1 0 122 94A17 17 0 1 0 88 94M72 92Q80 85 88 92',
     },
-    { d: 'M99 132 L23 134 L5 143 L23 152 L99 154 Z' },
-    { d: 'M6 143 H99 M23 134 L31 143 L23 152', role: 'soft' },
-    { d: 'M99 111 Q104 106 109 111 V175 Q104 180 99 175Z' },
-    { d: 'M109 135 H138 V151 H109' },
-    { d: 'M113 135 l6 16 M122 135 l6 16 M131 135 l6 16', role: 'soft' },
-    { d: circle(148, 143, 10) },
-    { d: 'M143 147 l8 -9 M149 149 l5 -6', role: 'ambient' },
-    shadow(81, 185, 63),
+    { d: 'M53 62L55 77M56 111L59 128', role: 'accent' },
+    { d: 'M44 94L53 85M95 95L105 85', role: 'soft' },
+    { d: 'M42 111L46 137L61 156L78 165L97 157L115 137L119 111' },
+    {
+      d: 'M46 129L55 134L60 128L68 138L76 133L84 141L93 132L100 136L104 128L114 127',
+    },
+    { d: 'M70 144L76 154M88 146L85 154', role: 'soft' },
+    shadow(80, 188, 47),
   ],
 
-  // One of his gauntlets lying on its side, the cuff flaring open towards the
-  // reader and its inside hatched, and on the axle at its end the long sickle
-  // blade curling over it in his colour, its edge bevelled. He has the blade
-  // on the gauntlet when Drake breaks up his fight with Urouge in episode 392
-  // (chapter 498).
-  'killer': [
-    { d: ellipse(32, 150, 8, 18) },
-    { d: 'M30 140 l4 -3 M29 150 l6 -5 M30 160 l5 -4', role: 'ambient' },
+  'killer': [...KILLER_HEAD, shadow(80, 188, 47)],
+
+  'bepo': [
     {
-      d: 'M32 132 C40 136 46 137 54 136 L76 133 M32 168 C40 164 46 163 54 164 L76 167',
+      d: 'M30 73C-3 53 24 21 46 45Q79 22 114 45C139 18 163 58 130 74Q161 146 80 148Q0 145 30 73Z',
     },
     {
-      d: 'M76 133 C83 137 83 163 76 167 M76 133 H82 C90 137 90 163 82 167 H76',
+      d: 'M53 115Q52 84 80 86Q109 85 108 115Q106 135 80 133Q50 135 53 115Z M69 96Q80 91 91 96L80 106Z M80 106V113Q66 122 63 113M80 113Q92 123 99 113',
     },
-    { d: 'M54 136 C60 141 60 159 54 164', role: 'soft' },
-    { d: 'M44 164 l5 -5 M58 165 l5 -5 M70 166 l4 -4', role: 'ambient' },
-    { d: 'M88 150 H102' },
-    { d: ellipse(103, 150, 3, 6), role: 'soft' },
     {
-      d: 'M104 146 C142 120 140 44 94 36 C80 34 66 40 56 52 C74 46 92 50 102 62 C118 80 118 116 98 150 Z',
+      d: 'M24 128L9 154L66 176L55 146M136 128L151 154L94 176L105 146M72 150V172H88V150',
       role: 'accent',
     },
-    { d: 'M70 44 C88 42 104 52 114 68 C126 90 124 118 110 138', role: 'soft' },
-    shadow(66, 182, 48),
+    {
+      d: 'M48 78h5M107 78h5M26 57Q27 48 36 53M124 53Q134 47 135 58',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
-  // His orange boiler suit laid out flat, the Heart Pirates' Jolly Roger on
-  // its chest in his colour, one of his small brown boots set down beside
-  // it. He wears it behind Law at Sabaody in episode 392 (ch. 498). In Wano
-  // the suit gives way to a yukata from 899 and comes back at 978; Sulong
-  // grows his fur from 1009 to 1021; both in `summitWarRedrawn`.
-  'bepo': BEPO,
+  // Headphones and lightning hairline (ep. 392).
+  'scratchmen-apoo': [...SCRATCHMEN_APOO_HEAD, shadow(80, 188, 47)],
 
-  // His headphones lying in three-quarters, the band doubled, the cup turned
-  // to the reader in his colour and the other on its edge with its side
-  // hatched. He wears them into Sabaody in episode 392. Their sound shows
-  // from 402 and the Beasts Pirates' flag from 774, in `summitWarRedrawn`.
-  'scratchmen-apoo': [...APOO_HEADPHONES, shadow(84, 180, 60)],
-
-  // A tarot card stood on its edge at an angle, so its thickness shows, its
-  // face left blank; three more lying face down in front of it, their dark
-  // backs hatched. He reads his tarot cards at a Sabaody restaurant table in
-  // episode 392.
+  // Six brow marks and the cross at his throat (ep. 392).
   'basil-hawkins': [
-    { d: 'M58 44 L100 38 L104 118 L62 124 Z', role: 'accent' },
-    { d: 'M100 38 L103 40 L107 119 L104 118', role: 'accent' },
-    { d: 'M65 52 L95 48 L98 111 L68 115 Z', role: 'soft' },
-    shadow(84, 128, 28),
     {
-      d: 'M10 152 L42 144 L52 160 L20 168 Z M108 160 L140 152 L150 168 L118 176 Z M50 174 L82 166 L92 182 L60 190 Z',
+      d: 'M80 21C51 4 26 31 25 73L8 167L25 153L25 174L49 142L45 163L62 139M80 21C119 4 136 42 134 87L153 171L133 151L137 177L108 145L115 170L98 139',
     },
     {
-      d: 'M18 156 L44 150 M22 162 L48 156 M116 164 L142 158 M120 170 L146 164 M58 178 L84 172 M62 184 L88 178',
+      d: 'M80 22Q46 42 43 90L38 124M80 22Q112 41 117 88L125 128M45 87L51 116L75 141H86L110 116L116 86',
+    },
+    {
+      d: 'M50 71L51 54L56 70ZM60 72L63 52L67 73ZM70 74L74 57L75 75ZM85 75L86 57L90 74ZM93 73L97 52L100 72ZM104 70L109 54L110 71Z',
+      role: 'accent',
+    },
+    { d: 'M80 86L76 105L82 107' },
+    {
+      d: 'M73 149H87L84 156L93 153V167L84 164L87 172H73L76 164L67 167V153L76 156Z',
+    },
+    {
+      d: 'M56 31Q33 49 32 91L23 133M106 35Q126 58 125 93L135 130M64 125L55 148M97 125L104 148',
       role: 'ambient',
     },
-    {
-      d: 'M10 152 v3 L20 171 L52 163 v-3 M108 160 v3 L118 179 L150 171 v-3',
-      role: 'soft',
-    },
+    shadow(80, 188, 47),
   ],
 
-  // His cocked hat side on, the brim sweeping to a point at the front, the
-  // dark crown hatched and the white plume curling off the back; under it,
-  // lying crossed on the ground, the sword and the axe he wears at his belt.
-  // He arrives at Sabaody in episode 392. The allosaurus foreleg comes at
-  // 402, the eye band at 736 and the Marine gull at 957, in
-  // `summitWarRedrawn`.
-  'x-drake': [...DRAKE_HAT, ...DRAKE_CROSSED, shadow(80, 186, 60)],
-  // His pillar stood on end, long and six-sided, in 3/4 with the far
-  // face hatched and a few cracks in the near one, his big bead necklace
-  // draped over the top in his colour. He carries it on his shoulder at
-  // Sabaody in episode 392. His power swells the beads at 401, in
-  // `summitWarRedrawn`.
+  // Drake. Feathered bicorne, long sideburns and the X on his chin.
+  'x-drake': [
+    {
+      d: 'M28 66L19 102L35 94L30 114L47 102L58 128L80 146L106 127L118 98L131 110L125 91L141 99L132 68M76 84L67 104L82 107',
+    },
+    {
+      d: 'M66 114L80 122L94 111L85 126L90 138L79 130L70 138L74 125Z',
+      role: 'accent',
+    },
+    {
+      d: 'M48 120L18 112L11 156L53 179L80 148L109 180L120 144L107 126M22 124L46 136L34 142L60 161',
+    },
+    {
+      d: 'M34 73L39 84M42 75L47 87M113 79L117 89M122 77L126 87M22 146L37 156M22 153L35 162',
+      role: 'soft',
+    },
+    {
+      d: 'M8 71L51 24Q74 9 101 26L149 72L84 64ZM18 64L61 43L105 44L141 65M96 26Q124 4 151 22L131 25L145 34L116 34L108 45',
+    },
+    shadow(80, 188, 49),
+  ],
+  // The beads at Sabaody (392), before his power changes their scale (401).
   'urouge': [
-    ...UROUGE_PILLAR,
-    { d: 'M54 42 V168 L80 176 L106 168 V42 M80 48 V176' },
     {
-      d: beads(
-        [
-          [52, 50],
-          [52, 62],
-          [54, 74],
-          [58, 86],
-          [64, 96],
-          [72, 103],
-          [81, 106],
-          [90, 103],
-          [98, 96],
-          [104, 86],
-          [107, 74],
-          [108, 62],
-          [108, 50],
-        ],
-        4,
-      ),
+      d: 'M28 75Q22 18 79 15Q137 16 131 75L124 121L111 117L105 140L93 135L81 151L67 135L53 140L48 118L34 122Z M31 72L44 108L61 124H99L117 106L129 73',
+    },
+    {
+      d: 'M40 68Q55 58 70 74M89 74Q110 58 120 68M77 73L66 86L91 87M43 88Q80 109 117 88Q82 152 43 88ZM55 102Q80 112 106 102M100 25L98 59M92 34L106 36M92 45L105 47',
+    },
+    {
+      d: 'M18 146a12 12 0 1 0 24 0a12 12 0 1 0 -24 0 M41 161a12 12 0 1 0 24 0a12 12 0 1 0 -24 0 M68 168a12 12 0 1 0 24 0a12 12 0 1 0 -24 0M95 161a12 12 0 1 0 24 0a12 12 0 1 0 -24 0M118 146a12 12 0 1 0 24 0a12 12 0 1 0 -24 0',
       role: 'accent',
     },
-    shadow(80, 186, 46),
+    {
+      d: 'M41 43Q71 28 91 34M34 126Q13 116 5 88L24 99M124 126Q147 115 155 88L136 99',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
-  // A steak on a plate with the fork stood upright in it, and a glass of wine
-  // beside it on the restaurant table. He is at dinner in Grove 24 in
-  // episode 392, and the fork is what he hits one of his own men with.
+  // Bege. A low fedora, a narrow beard under the heavy chin and a cigar tucked into the profile.
   'capone-bege': [
-    { d: 'M2 162 Q80 172 158 162', role: 'ambient' },
-    { d: ellipse(64, 146, 46, 14) },
-    { d: ellipse(64, 145, 34, 9), role: 'soft' },
     {
-      d: 'M38 142 C34 132 50 126 66 127 C84 128 92 134 90 141 C88 148 76 151 60 150 C46 149 40 147 38 142 Z',
+      d: 'M34 66L41 21Q53 10 76 20Q112 9 119 23L130 66M10 62Q78 69 150 56L145 68Q78 91 10 72Z',
+    },
+    { d: 'M36 48Q80 56 125 43L128 58Q80 69 34 61Z', role: 'accent' },
+    {
+      d: 'M26 76L29 98Q15 88 22 113L34 122Q42 150 84 152L117 146L134 131L127 107L135 103L122 74M99 81L106 101L94 106',
     },
     {
-      d: 'M38 142 v4 C42 152 58 155 70 154 C84 153 90 149 90 145 v-4 M48 136 l10 -6 M58 140 l12 -7 M70 142 l10 -6',
+      d: 'M53 131Q84 144 114 130L104 146L88 163L66 147ZM113 119L146 102L151 112L118 127ZM140 106L145 115',
+    },
+    {
+      d: 'M31 121L8 138L29 143L21 151L61 180L47 141M132 137L152 146L116 178L123 147',
+    },
+    {
+      d: 'M46 27L69 31M44 34L56 36M34 84L41 94M34 94L41 103M44 111L52 116M68 137L80 150M80 139L87 152M91 138L94 146M35 155L47 164',
       role: 'soft',
     },
-    {
-      d: 'M64 136 V114 M70 136 V114 M76 136 V114 M82 136 V114 M62 114 C62 106 84 106 84 114 M70 106 L70 44 C70 38 76 38 76 44 L76 106',
-      role: 'accent',
-    },
-    { d: 'M118 64 C116 92 124 104 132 104 C140 104 148 92 146 64' },
-    { d: ellipse(132, 64, 14, 3.5) },
-    { d: 'M119 82 C126 85 138 85 145 82', role: 'soft' },
-    { d: 'M121 88 h20 M123 94 h16 M126 99 h10', role: 'ambient' },
-    { d: `M132 104 V140 ${ellipse(132, 142, 13, 3.5)}` },
-    shadow(64, 172, 48),
+    shadow(80, 188, 49),
   ],
 
-  // A pizza in three-quarters with one slice pulled out of it, in her colour,
-  // the gap left behind and the cheese still trailing. She is eating
-  // everything in sight at a Sabaody restaurant in episode 392. Her power
-  // shrinks the slice at 393, Kuma's paw comes at 1092 and the child's plate
-  // at 1132, in `summitWarRedrawn`.
-  'jewelry-bonney': [
-    ...BONNEY_PIZZA,
-    { d: 'M86 128 L144 102 C136 92 120 90 108 92 Z', role: 'accent' },
-    {
-      d: 'M108 92 C122 88 138 92 144 102 M118 122 C112 116 104 112 100 118 M126 128 C118 124 112 120 108 124',
-      role: 'soft',
-    },
-    {
-      d: `${circle(46, 136, 4)} ${circle(60, 148, 4)} ${circle(84, 148, 4)} ${circle(66, 126, 4)} ${circle(116, 104, 3)}`,
-      role: 'soft',
-    },
-    shadow(80, 176, 66),
-  ],
+  // The folded cap, cheek piercing and slice of pizza at Sabaody (392).
+  'jewelry-bonney': [...BONNEY_PORTRAIT, ...BONNEY_BITE, shadow(80, 188, 47)],
 
   // His gold pistol on its side: the round barrel in his colour, the muzzle
   // to the left with the smoke still curling off it, the frame in
@@ -1088,58 +998,51 @@ export const summitWarArt = {
     shadow(82, 166, 58),
   ],
 
-  // His amber shades, striped lapels and a flash of light at Sabaody (401).
+  // At Sabaody (401), amber shades, short curls, a thin beard and
+  // pinstriped lapels.
   'borsalino': [
-    { d: 'M12 56 Q80 41 148 56 M8 58 H18 M142 58 H152 M66 68 Q80 54 94 68' },
     {
-      d: 'M16 57 C28 53 60 52 68 62 C75 73 59 100 36 100 C18 100 11 76 16 57Z M144 57 C132 53 100 52 92 62 C85 73 101 100 124 100 C142 100 149 76 144 57Z',
+      d: 'M37 81Q24 77 30 65Q21 53 33 46Q29 31 44 32Q49 15 64 23Q78 10 91 22Q109 13 114 31Q133 30 128 49Q140 57 128 70L121 83L115 54Q104 46 94 55Q77 46 64 55Q50 44 42 62Z',
+    },
+    { d: 'M41 44Q46 35 54 40M73 33Q83 25 90 34M110 39L117 45', role: 'soft' },
+    {
+      d: 'M32 77Q52 70 75 80Q74 105 52 106Q36 105 32 77ZM85 80Q105 70 128 77Q123 105 108 106Q88 106 85 80ZM75 81H85',
       role: 'accent',
     },
-    { d: 'M25 79 l15 -16 M33 85 l19 -21 M108 84 l16 -18', role: 'soft' },
+    { d: 'M44 91L54 81M52 96L64 84M96 93L108 81', role: 'soft' },
     {
-      d: 'M128 9 L132 36 L155 40 L132 44 L128 72 L124 44 L101 40 L124 36Z',
-      role: 'accent',
+      d: 'M32 86Q18 79 30 105L41 109L52 133L71 146H88L108 134L119 109Q135 103 129 91',
+    },
+    { d: 'M43 110L59 131L75 138H87L104 130L116 110' },
+    {
+      d: 'M52 132L29 123L13 148L34 151L24 162L68 179M108 132L131 123L147 148L126 151L136 162L92 179',
     },
     {
-      d: 'M9 141 L33 110 L77 177 L22 141 L37 136 L19 130 M151 141 L127 110 L83 177 L138 141 L123 136 L141 130',
+      d: 'M40 131L68 179L74 158L67 145M120 131L92 179L86 158L93 145M74 158H86',
     },
-    { d: 'M60 108 H100 L90 125 H70 Z M70 125 L64 143 M90 125 L96 143' },
-    {
-      d: 'M48 112 L66 139 M112 112 L94 139 M76 126 L73 155 M84 126 L87 155',
-      role: 'soft',
-    },
-    {
-      d: 'M34 121 l8 12 M44 141 l10 11 M126 121 l-8 12 M116 141 l-10 11',
-      role: 'ambient',
-    },
-    shadow(80, 187, 48),
+    { d: 'M44 154L51 166M116 154L109 166', role: 'soft' },
+    { d: 'M131 16L135 33L151 37L135 41L131 57L127 41L113 37L127 33Z' },
+    shadow(80, 188, 47),
   ],
 
-  // His great two-bladed axe standing on its butt: the socket block in
-  // three-quarters, the near blade's wavy edge in his colour, the far blade's
-  // face hatched, the grip wrapped, and the red-and-white tsuna rope he wears
-  // coiled at its foot, the knot's two tails loose. He has both in
-  // episode 403.
+  // Sentomaru. Bowl cut, cheek scar, thick knotted rope and the twin blades of the axe.
   'sentomaru': [
-    { d: 'M76 62 V172 M84 62 V172 M76 172 h8' },
+    { d: 'M20 96Q7 16 80 13Q150 14 140 98L121 99L121 66L40 66L40 99Z' },
     {
-      d: 'M76 120 l8 -4 M76 128 l8 -4 M76 136 l8 -4 M76 144 l8 -4 M76 152 l8 -4',
+      d: 'M38 81Q24 76 31 97L42 102Q47 132 80 135Q112 133 119 102L130 96Q137 77 122 81M75 78L67 93L85 96M98 81L116 111M98 91L108 85M104 101L114 95',
+    },
+    {
+      d: 'M27 62Q27 34 55 24M34 61L39 43M48 61L52 36M58 62L60 46M71 61L72 30M84 61V45M95 60L94 33M107 61L103 38M118 59L114 43M126 54L132 87',
       role: 'soft',
     },
-    { d: 'M70 50 h20 v32 h-20z M70 50 l4 -4 h20 l-4 4 M90 82 l4 -4 V46' },
-    { d: 'M70 54 C56 52 40 42 28 30 C22 58 22 84 28 112 C40 98 56 86 70 80' },
     {
-      d: 'M28 30 C34 42 26 48 32 58 C38 68 28 76 34 86 C40 96 30 102 28 112',
+      d: 'M7 139Q18 128 11 109Q30 113 34 126L39 120L48 128L42 134Q55 139 54 158Q35 151 25 164L26 146ZM35 139L75 174L69 181L28 146',
       role: 'accent',
     },
     {
-      d: 'M90 54 C104 52 120 42 132 30 C138 58 138 84 132 112 C120 98 104 86 90 80',
+      d: 'M52 136Q93 153 130 115L148 135Q104 177 69 162M78 142L93 164M95 139L111 158M112 130L128 149M125 121L141 139',
     },
-    { d: 'M100 70 l10 -8 M104 82 l14 -12 M112 92 l14 -12', role: 'ambient' },
-    { d: `${ellipse(80, 166, 34, 8)} ${ellipse(80, 166, 26, 5)}` },
-    { d: 'M54 162 l4 6 M66 159 l4 7 M92 159 l4 7 M104 162 l4 6', role: 'soft' },
-    { d: 'M112 168 c8 4 12 10 10 18 M108 170 c6 6 6 12 2 18' },
-    shadow(80, 186, 44),
+    shadow(80, 188, 49),
   ],
 
   // Her anaconda tail rising out of its coil on the arena floor, the outer
@@ -1262,30 +1165,7 @@ export const summitWarArt = {
     shadow(72, 178, 66),
   ],
 
-  // The warden's cap between the two horn ornaments he wears either side of
-  // it, the cap's shaded side hatched, and the poison of his breath curling
-  // underneath. He breathes it on his vice warden in episode 425.
-  'magellan': [
-    { d: ellipse(80, 82, 24, 7) },
-    {
-      d: 'M56 82 L54 104 M104 82 L106 104 M54 104 C60 112 100 112 106 104 C112 112 112 120 104 122 C90 126 70 126 56 122 C48 120 48 112 54 104 Z',
-    },
-    { d: 'M55 96 C64 102 96 102 105 96', role: 'soft' },
-    { d: 'M96 88 l-4 10 M102 88 l-3 9', role: 'ambient' },
-    { d: 'M54 96 C36 96 20 80 22 48 C30 64 40 74 56 82' },
-    { d: 'M106 96 C124 96 140 80 138 48 C130 64 120 74 104 82' },
-    {
-      d: 'M30 72 l8 -4 M38 82 l6 -6 M130 72 l-8 -4 M122 82 l-6 -6',
-      role: 'soft',
-    },
-    { d: 'M24 62 l6 2 M136 62 l-6 2', role: 'ambient' },
-    {
-      d: 'M86 132 C96 136 104 146 98 154 C92 162 80 158 84 150 C88 144 96 150 92 154 M66 134 C52 138 44 150 50 160 C56 168 70 166 68 156',
-      role: 'accent',
-      dashed: true,
-    },
-    shadow(80, 184, 44),
-  ],
+  'magellan': [...MAGELLAN_HEAD, shadow(80, 188, 47)],
 
   // The chief warden's chair he wants for himself: the tall arch of its
   // padded back in his colour, the back's thickness and the side going away
@@ -1341,92 +1221,50 @@ export const summitWarArt = {
     shadow(80, 184, 38),
   ],
 
-  // Raiu leaning on the bars of his level-six cell: the diamond-wrapped
-  // handle on the floor, the square guard at a slant, the long blade up to
-  // its tip with the edge in his colour, and his cigar on the floor, not yet
-  // lit. He gets the sword back and asks for a light in episode 444.
+  // Jailer cap and cigar behind the bars (ep. 445).
   'shiryu': [
+    ...moved(SHIRYU_HEAD, 'translate(14 16) scale(0.83)'),
     {
-      d: 'M30 14 V162 M58 14 V162 M86 14 V162 M114 14 V162 M142 14 V162 M8 162 H156',
+      d: 'M8 16V171M152 16V171M34 12V32M126 12V32M34 144V171M126 148V171',
       role: 'ambient',
     },
-    {
-      d: 'M28.3 161.9 L47.2 138.6 M23.7 158.1 L42.6 134.8 M23.7 158.1 L28.3 161.9',
-    },
-    {
-      d: 'M26 152 l10 -4 M30 146 l10 -4 M34 141 l9 -4 M26 152 l6 3 M30 146 l8 4 M34 141 l8 4',
-      role: 'soft',
-    },
-    { d: 'M54.6 140.7 L50.8 145.3 L35.3 132.7 L39 128.1 Z' },
-    { d: 'M44.5 132.5 L138 22' },
-    { d: 'M49.1 136.3 C90 92 120 50 138 22', role: 'accent' },
-    { d: 'M62 108 l3 3 M80 87 l3 3 M98 66 l3 3', role: 'ambient' },
-    {
-      d: 'M100 154 L132 148 M101 160 L133 154 M100 154 C97 155 98 160 101 160',
-    },
-    { d: 'M132 148 C135 148 136 153 133 154 M108 153 l1 6', role: 'soft' },
-    shadow(80, 172, 60),
+    shadow(80, 188, 47),
   ],
 
-  // His championship belt lying in a loop: the strap with its gold ribs, the
-  // far side seen inside, and the great round plate at the front, its rim in
-  // his colour, its face left blank, the edge turning away hatched. He wears
-  // it in Mock Town in episode 146.
   'jesus-burgess': [
-    { d: 'M14 108 C14 84 146 84 146 108' },
-    { d: 'M28 108 C30 94 130 94 132 108', role: 'soft' },
     {
-      d: 'M14 108 C14 118 28 124 46 128 M114 128 C132 124 146 118 146 108 M14 126 C14 136 28 142 46 146 M114 146 C132 142 146 136 146 126 M14 108 V126 M146 108 V126',
+      d: 'M25 155Q3 153 15 126Q0 106 18 87Q6 63 29 57Q42 18 80 19Q123 18 132 58Q155 68 141 89Q162 104 144 123Q159 154 133 154M29 60L39 123L65 148H98L123 125L132 60',
     },
     {
-      d: 'M22 115 v17 M30 119 v17 M38 122 v18 M122 122 v18 M130 119 v17 M138 115 v17',
+      d: 'M52 105Q81 116 111 103Q83 153 52 105Z M60 116H102M72 91L83 96L92 91',
+    },
+    {
+      d: 'M34 48L78 74L126 47L119 86L92 89L80 79L68 90L42 85Z M45 66L67 79H49ZM94 79L116 65L111 79Z',
+      role: 'accent',
+    },
+    {
+      d: 'M58 31L80 59L103 30M80 31V47M10 174L46 145L70 174M151 174L115 145L91 174',
       role: 'soft',
     },
-    { d: ellipse(80, 130, 34, 28), role: 'accent' },
-    { d: ellipse(80, 130, 25, 20), role: 'soft' },
-    { d: 'M46 133 C46 152 62 162 80 162 C98 162 114 152 114 133' },
-    { d: 'M98 156 l9 -9 M106 150 l6 -7', role: 'ambient' },
-    { d: 'M66 119 C72 114 88 114 94 119', role: 'soft' },
-    shadow(80, 172, 66),
+    shadow(80, 188, 46),
   ],
 
-  // Senriku, laid at a slant: the stock with its wood hatched, the lock and
-  // its wheel, the forestock under half the long barrel, the two sights, and
-  // the flared muzzle in his colour; three gulls far off. He shoots gulls
-  // nobody else can see in episode 146.
   'van-augur': [
     {
-      d: 'M8 100 L46 106 V116 L8 124 C4 116 4 108 8 100 Z',
-      transform: SENRIKU,
+      d: 'M7 79L36 42L50 12L113 17L127 49L154 81Q80 61 7 79Z M41 77L32 151L54 139L78 160L106 139L130 149L117 77',
     },
     {
-      d: 'M14 104 l4 14 M22 105 l4 13 M30 106 l3 11',
-      role: 'ambient',
-      transform: SENRIKU,
-    },
-    { d: 'M46 104 H72 V118 H46', transform: SENRIKU },
-    {
-      d: 'M54 111 a4 4 0 1 0 8 0 a4 4 0 1 0 -8 0 M58 107 v-3 M52 116 C52 124 62 124 62 118',
-      role: 'soft',
-      transform: SENRIKU,
-    },
-    { d: 'M72 110 H104 V116 H72', transform: SENRIKU },
-    { d: 'M72 104 H134 M104 110 H134', transform: SENRIKU },
-    {
-      d: `M84 104 v-4 ${ellipse(84, 96.5, 1.5, 3.5)} M124 104 v-4 ${ellipse(124, 96.5, 1.5, 3.5)}`,
-      role: 'soft',
-      transform: SENRIKU,
+      d: 'M46 111L54 139M111 101L106 139M81 91L71 120H84M65 134H94M89 82H115V99H89ZM94 91H108',
     },
     {
-      d: `M134 104 C140 104 146 100 150 96 M134 110 C140 110 146 114 150 118 ${ellipse(150, 107, 3, 11)}`,
+      d: 'M35 92a18 18 0 1 0 36 0a18 18 0 1 0 -36 0M53 70V114M30 92H77M71 88H89',
       role: 'accent',
-      transform: SENRIKU,
     },
     {
-      d: 'M14 30 q4 -5 8 0 q4 -5 8 0 M38 18 q3 -4 6 0 q3 -4 6 0 M34 42 q3 -4 6 0 q3 -4 6 0',
+      d: 'M25 63Q81 43 139 64M51 145L16 172L65 164M106 145L143 171L94 164',
       role: 'soft',
     },
-    shadow(70, 158, 54),
+    shadow(80, 188, 46),
   ],
   // His basket of apples in three-quarters, the handle over it, the wicker's
   // shaded side hatched, and one apple set apart in his colour with smoke
@@ -1479,37 +1317,23 @@ export const summitWarArt = {
     ...SEA,
   ],
 
-  // Her string of big pearls lying in a loose loop, the near ones larger and
-  // in her colour with the light on them, the far ones plain, one end
-  // trailing to the front with its hook and the other with its ring. She
-  // wears it on the Marineford scaffold in episode 484.
+  // Her pigtails, long nose and pearls on the Marineford scaffold (484).
   'catarina-devon': [
     {
-      d: `${circle(138.5, 134.2, 5.7)} ${circle(128.4, 141.4, 6.1)} ${circle(113, 146.8, 6.4)} ${circle(94, 149.6, 6.6)} ${circle(73.9, 149.6, 6.6)} ${circle(55, 146.8, 6.4)} ${circle(39.5, 141.4, 6.1)} ${circle(26.5, 153.5, 6.4)} ${circle(20, 166, 6.2)} ${circle(18, 179, 6)}`,
+      d: 'M37 86L31 55Q48 15 87 18Q118 21 128 55L118 98L104 140H55Z M36 53Q-4 23 10 92L20 133L26 99L22 70L32 75M126 53Q160 23 150 93L138 134L132 96L140 69L126 76',
+    },
+    {
+      d: 'M38 62L69 74L49 76M88 74L119 63L104 76M74 73L48 100Q69 109 88 93L80 78M48 103Q84 118 117 88Q90 157 48 103ZM61 114Q89 121 106 105',
+    },
+    {
+      d: 'M37 134a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M52 147a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M72 152a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M92 147a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M107 134a7 7 0 1 0 14 0a7 7 0 1 0 -14 0',
       role: 'accent',
-      transform: PEARLS,
     },
     {
-      d: `${circle(26, 126, 5.3)} ${circle(29.5, 117.8, 4.9)} ${circle(39.6, 110.6, 4.5)} ${circle(55, 105.2, 4.2)} ${circle(74, 102.4, 4)} ${circle(94.1, 102.4, 4)} ${circle(113, 105.2, 4.2)} ${circle(128.5, 110.6, 4.5)} ${circle(138.5, 117.8, 4.9)} ${circle(142, 126, 5.3)}`,
-      transform: PEARLS,
-    },
-    {
-      d: 'M135.3 133.1 a3.4 3.4 0 0 1 2.9 -2.6 M125 140.2 a3.7 3.7 0 0 1 3.1 -2.8 M109.4 145.5 a3.9 3.9 0 0 1 3.2 -2.9 M90.4 148.3 a3.9 3.9 0 0 1 3.3 -3 M70.3 148.3 a3.9 3.9 0 0 1 3.3 -3 M51.4 145.5 a3.9 3.9 0 0 1 3.2 -2.9 M36.2 140.2 a3.7 3.7 0 0 1 3.1 -2.8',
+      d: 'M52 53L77 38L103 51M65 56L77 50L91 56M44 145L11 164L58 174M114 145L148 164L100 174',
       role: 'soft',
-      transform: PEARLS,
     },
-    {
-      d: 'M33.5 145.5 L30 148 M23.5 159 L22 160.5 M26 131.3 C25 134 24 136 22 138 M18 185 C16 190 22 192 24 188',
-      role: 'soft',
-      transform: PEARLS,
-    },
-    { d: 'M22 138 c-4 2 -4 7 0 8 c3 1 5 -2 3 -4', transform: PEARLS },
-    {
-      d: 'M60 158 l6 -3 M80 160 l6 -3 M100 158 l6 -3 M118 154 l6 -3',
-      role: 'ambient',
-      transform: PEARLS,
-    },
-    { ...shadow(84, 170, 60), transform: PEARLS },
+    shadow(80, 188, 46),
   ],
 
   // His drinking gourd in three-quarters, the stopper in, a cord round its
@@ -1778,24 +1602,23 @@ export const summitWarArt = {
     shadow(76, 182, 66),
   ],
 
-  // A lit cigarette laid across her pink bead necklace, the burning end in
-  // her colour and its smoke rising. The wiki's Appearance, cited to her
-  // introduction in episode 477: "seen smoking a cigarette … a pink beaded
-  // necklace".
+  // The curls, pink beads and cigarette in the flashback (477).
   'curly-dadan': [
-    { d: DADAN_BEADS, role: 'soft' },
-    { d: 'M36 140 L118 120 M38 149 L120 129' },
-    { d: `${ellipse(37, 144.5, 2.5, 4.5)} M50 137 l2 9`, role: 'soft' },
     {
-      d: `M110 121.5 l2 9 ${ellipse(119, 124.5, 2.5, 4.5)} M114 120 l1 4`,
+      d: 'M33 145Q7 152 14 122Q-2 111 15 91Q-6 68 23 58Q13 30 47 32Q49 4 80 20Q105 1 118 31Q151 29 136 62Q160 71 142 94Q157 102 145 116M39 67Q50 55 60 39L73 56L89 40L117 61Q151 143 81 146Q13 146 39 67Z',
+    },
+    {
+      d: 'M37 76L67 85L48 88M90 85L119 72L103 88M75 82L58 107L90 103M51 120Q73 112 106 119L148 130L146 136L104 123L62 127M148 129Q137 117 149 108',
+    },
+    {
+      d: 'M24 146a9 9 0 1 0 18 0a9 9 0 1 0 -18 0M45 159a9 9 0 1 0 18 0a9 9 0 1 0 -18 0M70 166a9 9 0 1 0 18 0a9 9 0 1 0 -18 0M95 159a9 9 0 1 0 18 0a9 9 0 1 0 -18 0M116 146a9 9 0 1 0 18 0a9 9 0 1 0 -18 0',
       role: 'accent',
     },
     {
-      d: 'M121 120 C114 106 130 98 124 84 C118 70 132 62 126 48',
+      d: 'M48 94L57 95M93 95L105 94M66 134H87M24 71Q14 79 25 86M119 44Q125 35 132 45',
       role: 'soft',
     },
-    { d: 'M60 146 l4 6 M80 141 l4 6 M100 136 l4 6', role: 'ambient' },
-    shadow(80, 182, 58),
+    shadow(80, 188, 46),
   ],
 
   // The childhood flashback at Grey Terminal. Curled hair and goggles
@@ -1806,32 +1629,23 @@ export const summitWarArt = {
     { d: 'M54 166L71 165M106 166L89 165', role: 'soft' },
   ],
 
-  // A hibiscus in three-quarters, five petals opening round the long stamen
-  // in her colour, a leaf on the stem. She wears one in her hair when she
-  // is first shown, in episode 459.
+  // The hibiscus above her left temple and freckles across her cheeks (459).
   'portgas-d-rouge': [
-    { d: HIBISCUS_PETAL, transform: HIBISCUS_TILT },
-    { d: HIBISCUS_PETAL, transform: `${HIBISCUS_TILT} rotate(72 78 104)` },
-    { d: HIBISCUS_PETAL, transform: `${HIBISCUS_TILT} rotate(144 78 104)` },
-    { d: HIBISCUS_PETAL, transform: `${HIBISCUS_TILT} rotate(216 78 104)` },
-    { d: HIBISCUS_PETAL, transform: `${HIBISCUS_TILT} rotate(288 78 104)` },
-    { d: 'M78 103 C88 90 98 80 112 72', role: 'accent' },
     {
-      d: dots([
-        [110, 70],
-        [116, 70],
-        [114, 66],
-        [110, 76],
-        [116, 76],
-      ]),
+      d: 'M19 169Q5 150 22 121Q33 105 18 86Q6 65 28 44Q55 0 107 24M140 68Q151 91 133 111Q125 128 141 140Q154 154 141 171M40 77Q42 124 78 141Q116 122 119 76',
+    },
+    {
+      d: 'M30 85Q70 72 77 35Q88 62 116 74M48 84Q57 77 69 85Q60 96 48 84M89 85Q102 77 112 84Q100 96 89 85M78 93L75 103M68 115Q80 125 94 113M49 100h1M56 96h1M62 102h1M98 101h1M104 97h1M110 100h1',
+    },
+    {
+      d: 'M117 43C84 43 90 18 111 28C103 4 137 2 129 28C151 10 160 42 137 44C159 58 135 78 125 55C115 81 90 56 117 43ZM122 41L105 18M101 18H107',
       role: 'accent',
     },
     {
-      d: 'M58 128 C50 140 40 150 28 154 M44 146 C30 140 22 144 18 152 C28 158 38 156 44 146',
+      d: 'M32 114Q50 123 34 145T38 169M122 126Q112 136 125 151T123 170M59 128L57 150L42 160M98 128L102 151L116 159M49 157Q79 185 108 156',
+      role: 'soft',
     },
-    { d: 'M26 151 L40 148', role: 'soft' },
-    { d: 'M66 112 l4 -4 M74 116 l4 -4 M84 116 l4 -4', role: 'ambient' },
-    shadow(80, 176, 54),
+    shadow(80, 188, 46),
   ],
 
   // His cane with its gilded knob in his colour, leaning on a front-row seat
@@ -2545,96 +2359,18 @@ export const summitWarArt = {
   ],
 } satisfies Drawings
 
-/**
- * Kid's magnet beside the metal arm he wears after the timeskip, first drawn
- * at 603 and drawn again whenever the arm comes back.
- */
-const KID_ARM: Stroke[] = [
-  ...MAGNET.map((stroke) => ({
-    // Smaller and to the left, to leave the right half to the arm.
-    ...stroke,
-    transform: 'translate(-10 22) scale(0.75)',
-  })),
+/** Drake after the timeskip, with the band in place of his hat. */
+const DRAKE_BAND: Stroke[] = [
+  ...summitWarArt['x-drake'].slice(0, 4),
   {
-    d: `${ellipse(122, 40, 18, 6)} M104 40 V52 M140 40 V52 M104 52 q18 8 36 0`,
+    d: 'M27 72L19 43L37 54L39 26L56 37L67 14L80 26L94 10L100 35L120 21L118 44L141 38L129 73M30 63H130L123 86L80 78L37 86ZM124 65L148 53L138 80L154 97L126 82',
   },
+  { d: 'M43 69H116M50 75H72M96 75H119', role: 'soft' },
   {
-    d: 'M114 35 c-6 -6 4 -10 -2 -18 M130 35 c6 -6 -4 -10 2 -18',
-    role: 'ambient',
+    d: 'M152 113Q117 111 111 157L124 147L123 169L135 157L139 178Q154 165 152 113ZM113 145L124 147L135 143L145 150M123 155L135 157L148 154',
   },
-  { d: 'M110 57 V114 M134 57 V114' },
-  {
-    d: 'M118 60 l8 4 l-8 4 l8 4 l-8 4 l8 4 l-8 4 l8 4 l-8 4 l8 4 l-8 4 l8 4 l-8 4 V114 M126 108 V114',
-  },
-  {
-    d: 'M127 62 l6 -3 M127 74 l6 -3 M127 86 l6 -3 M127 98 l6 -3 M127 110 l6 -3',
-    role: 'ambient',
-  },
-  { d: 'M100 114 h44 v24 h-44z' },
-  { d: 'M100 128 h44', role: 'ambient' },
-  {
-    d: dots([
-      [105, 119],
-      [139, 119],
-      [105, 133],
-      [139, 133],
-    ]),
-  },
-  { d: 'M100 124 l-10 8 l3 7 l9 -5' },
-  // Four fingers, each in two joints, fanned a little from the wrist.
-  ...[
-    [104, 14],
-    [116, 5],
-    [128, -5],
-    [140, -14],
-  ].map(([x = 0, angle = 0]): Stroke => {
-    return {
-      d: `M${String(x - 4)} 141 h8 v14 h-8z M${String(x - 4)} 158 h8 v11 l-4 5 l-4 -5z`,
-      transform: `rotate(${String(angle)} ${String(x)} 138)`,
-    }
-  }),
-  { d: polygon(34, 172, 7, 6) },
-  { d: polygon(66, 180, 7, 6) },
-  { d: polygon(84, 160, 6, 6) },
+  shadow(80, 188, 49),
 ]
-
-/**
- * The same magnet beside the empty socket: the arm is gone, its cut wires
- * hanging where the forearm was, the scraps still on the ground.
- */
-const KID_SOCKET: Stroke[] = [
-  ...KID_ARM.slice(0, 6),
-  {
-    d: 'M112 56 c-3 6 2 10 -1 16 l2 4 M122 58 c3 7 -2 12 1 18 l-3 3 M132 56 c-2 6 2 9 0 14 l3 3',
-    role: 'soft',
-  },
-  ...KID_ARM.slice(-3),
-]
-
-/** Drake's allosaurus foreleg, scaly, standing on three hooked claws. */
-const ALLOSAURUS_FORELEG: Stroke[] = [
-  {
-    d: 'M128 18 C138 36 142 58 140 80 C138 100 142 114 148 126 M112 24 C118 42 120 60 118 80 C116 98 114 112 116 124',
-  },
-  {
-    d: 'M116 124 C108 132 104 144 106 156 C110 148 114 144 118 142 M126 138 C122 148 122 160 126 168 C128 160 132 154 136 150 M140 136 C142 146 146 154 152 158 C152 150 152 144 150 138',
-  },
-  { d: 'M116 124 C124 132 136 136 148 126' },
-  {
-    d: 'M122 36 q3 -3 6 0 q3 -3 6 0 M120 52 q3 -3 6 0 q3 -3 6 0 q3 -3 6 0 M121 68 q3 -3 6 0 q3 -3 6 0 q3 -3 6 0 M120 84 q3 -3 6 0 q3 -3 6 0 q3 -3 6 0 M119 100 q3 -3 6 0 q3 -3 6 0 q3 -3 6 0 q3 -3 6 0 M121 114 q3 -3 6 0 q3 -3 6 0 q3 -3 6 0',
-    role: 'soft',
-  },
-  {
-    d: 'M136 30 l-4 6 M140 46 l-5 6 M141 62 l-5 6 M140 78 l-5 6 M142 94 l-5 6',
-    role: 'ambient',
-  },
-]
-
-/** Drake's sword and axe, made smaller and moved left to leave room for it. */
-const DRAKE_WEAPONS: Stroke[] = moved(
-  DRAKE_CROSSED,
-  'translate(-8 46) scale(0.7)',
-)
 
 /** The Marines' emblem, the simplified gull, wings spread. */
 const MARINE_GULL: Stroke = {
@@ -2642,8 +2378,73 @@ const MARINE_GULL: Stroke = {
   role: 'accent',
 }
 
+const DEVON_PEARLS: Stroke[] = [
+  {
+    d: `${circle(138.5, 134.2, 5.7)} ${circle(128.4, 141.4, 6.1)} ${circle(113, 146.8, 6.4)} ${circle(94, 149.6, 6.6)} ${circle(73.9, 149.6, 6.6)} ${circle(55, 146.8, 6.4)} ${circle(39.5, 141.4, 6.1)} ${circle(26.5, 153.5, 6.4)} ${circle(20, 166, 6.2)} ${circle(18, 179, 6)}`,
+    role: 'accent',
+    transform: PEARLS,
+  },
+  {
+    d: `${circle(26, 126, 5.3)} ${circle(29.5, 117.8, 4.9)} ${circle(39.6, 110.6, 4.5)} ${circle(55, 105.2, 4.2)} ${circle(74, 102.4, 4)} ${circle(94.1, 102.4, 4)} ${circle(113, 105.2, 4.2)} ${circle(128.5, 110.6, 4.5)} ${circle(138.5, 117.8, 4.9)} ${circle(142, 126, 5.3)}`,
+    transform: PEARLS,
+  },
+  {
+    d: 'M135.3 133.1 a3.4 3.4 0 0 1 2.9 -2.6 M125 140.2 a3.7 3.7 0 0 1 3.1 -2.8 M109.4 145.5 a3.9 3.9 0 0 1 3.2 -2.9 M90.4 148.3 a3.9 3.9 0 0 1 3.3 -3 M70.3 148.3 a3.9 3.9 0 0 1 3.3 -3 M51.4 145.5 a3.9 3.9 0 0 1 3.2 -2.9 M36.2 140.2 a3.7 3.7 0 0 1 3.1 -2.8',
+    role: 'soft',
+    transform: PEARLS,
+  },
+  {
+    d: 'M33.5 145.5 L30 148 M23.5 159 L22 160.5 M26 131.3 C25 134 24 136 22 138 M18 185 C16 190 22 192 24 188',
+    role: 'soft',
+    transform: PEARLS,
+  },
+  { d: 'M22 138 c-4 2 -4 7 0 8 c3 1 5 -2 3 -4', transform: PEARLS },
+  {
+    d: 'M60 158 l6 -3 M80 160 l6 -3 M100 158 l6 -3 M118 154 l6 -3',
+    role: 'ambient',
+    transform: PEARLS,
+  },
+]
+
 /** The records of this stretch drawn again, from the episode the story changes them. */
 export const summitWarRedrawn: Redrawings = {
+  // Kamazo's identity is withheld until Udon. The helmet returns for the raid.
+  'killer': [
+    {
+      episode: 942,
+      chapter: 944,
+      value: [
+        {
+          d: 'M61 49Q57 15 91 13L84 23Q119 2 147 30L127 28L154 51L122 42L137 65L102 49L84 30L78 45',
+          role: 'accent',
+        },
+        { d: 'M39 94Q31 44 71 42Q111 42 116 84L106 119L83 142H68L47 121Z' },
+        {
+          d: 'M43 69L102 54M39 81L111 66M40 94L89 79L112 91M46 111L111 94M50 119L109 105M59 131L105 118',
+        },
+        {
+          d: 'M47 64L79 48M61 59L86 49M52 112L69 122M67 133L79 139',
+          role: 'soft',
+        },
+        {
+          d: 'M51 127L11 156L42 151L79 180L123 147L102 125L71 158ZM123 147L149 171L120 163L108 177L92 170',
+        },
+        shadow(80, 188, 47),
+      ],
+    },
+    { episode: 983, chapter: 977, value: summitWarArt.killer },
+    {
+      episode: 1054,
+      chapter: 1029,
+      value: [
+        ...KILLER_HEAD,
+        {
+          d: 'M54 43L68 62L60 79L81 95L70 113L85 125L82 150M60 79L40 74L32 88M70 113L53 125L45 124',
+        },
+        shadow(80, 188, 47),
+      ],
+    },
+  ],
   // The Headquarters split by Whitebeard's quake: the roofs and upper storeys
   // still standing, a jagged crack running down the front and on across the
   // square, the base's right corner crumbled to rubble, shards of the square
@@ -2840,21 +2641,17 @@ export const summitWarRedrawn: Redrawings = {
     },
   ],
 
-  // A horseshoe magnet, beside the metal arm Kid wears after the timeskip:
-  // wires out of the socket, two rods and a spring piston down the forearm,
-  // hatched on its shaded side, a riveted wrist block and jointed fingers.
-  // First seen clearly at 603 (ch. 677); a silhouette only at 600.
   'eustass-kid': [
-    { episode: 603, chapter: 677, value: KID_ARM },
-    // The arm is stripped from him as a prisoner of the Beasts Pirates, and
-    // he comes to Udon without it at 919 (ch. 926).
-    { episode: 919, chapter: 926, value: KID_SOCKET },
-    // A new metal arm, put together for the raid on Onigashima: 977 (ch. 974).
-    { episode: 977, chapter: 974, value: KID_ARM },
-    // Cut off again when Hawkins turns his own wounds on Kid: 1054 (ch. 1029).
-    { episode: 1054, chapter: 1029, value: KID_SOCKET },
-    // Mended, and on again as he sails for Elbaph: 1109 (ch. 1076).
-    { episode: 1109, chapter: 1076, value: KID_ARM },
+    // The new arm after the time skip.
+    { episode: 603, chapter: 677, value: KID_METAL },
+    // The bare socket at Udon.
+    { episode: 919, chapter: 926, value: KID_EMPTY },
+    // A rebuilt arm for the raid.
+    { episode: 977, chapter: 974, value: KID_METAL },
+    // The arm breaks away again.
+    { episode: 1054, chapter: 1029, value: KID_EMPTY },
+    // Reassembled for Elbaph.
+    { episode: 1109, chapter: 1076, value: KID_METAL },
   ],
 
   'trafalgar-law': [
@@ -2874,46 +2671,25 @@ export const summitWarRedrawn: Redrawings = {
     },
   ],
 
+  // The allosaur claw appears first, then the band replaces the bicorne. The gull waits for the SWORD reveal.
   'x-drake': [
-    // A foreleg of the allosaurus he turns into stands on the right, scaly,
-    // on three hooked claws; the cocked hat and the crossed sword and axe are
-    // made smaller to the left of it. He turns on Kizaru at 402 (ch. 509).
     {
       episode: 402,
       chapter: 509,
       value: [
-        ...moved(DRAKE_HAT, 'translate(-2 22) scale(0.7)'),
-        ...DRAKE_WEAPONS,
-        ...ALLOSAURUS_FORELEG,
-        shadow(80, 186, 60),
+        ...summitWarArt['x-drake'],
+        {
+          d: 'M152 113Q117 111 111 157L124 147L123 169L135 157L139 178Q154 165 152 113ZM113 145L124 147L135 143L145 150M123 155L135 157L148 154',
+        },
       ],
     },
-    // After the timeskip the cocked hat is gone: in its place the black band
-    // he wears across his eyes, lying in 3/4 with its knot tails in his
-    // colour, beside the same sword, axe and foreleg. Seen at 736 (ch. 793).
-    {
-      episode: 736,
-      chapter: 793,
-      value: [
-        ...DRAKE_EYE_BAND,
-        ...DRAKE_WEAPONS,
-        ...ALLOSAURUS_FORELEG,
-        shadow(80, 186, 60),
-      ],
-    },
-    // The same band (its knot tails now plain), sword, axe and foreleg, and
-    // above the band the Marines' gull emblem in his colour, set beside it as
-    // a symbol: he is a SWORD captain undercover, as his call to Koby shows
-    // at 957 (ch. 956).
+    { episode: 736, chapter: 793, value: DRAKE_BAND },
     {
       episode: 957,
       chapter: 956,
       value: [
-        MARINE_GULL,
-        ...softened(DRAKE_EYE_BAND),
-        ...DRAKE_WEAPONS,
-        ...ALLOSAURUS_FORELEG,
-        shadow(80, 186, 60),
+        ...softened(DRAKE_BAND),
+        ...moved([MARINE_GULL], 'translate(25 134)'),
       ],
     },
   ],
@@ -2974,7 +2750,7 @@ export const summitWarRedrawn: Redrawings = {
     // back into the story to pull Kin'emon's group out of Orochi's trap at
     // 978 (ch. 975). Inferred, not viewed: which outfit the crew wear there
     // needs a frame check.
-    { episode: 978, chapter: 975, value: BEPO },
+    { episode: 978, chapter: 975, value: summitWarArt.bepo },
     // Sulong under the full moon on Onigashima: the same suit and boot, his
     // fur grown long and wild out of the collar and the cuffs, the full moon
     // above in his colour and the Jolly Roger plain. He transforms at 1009
@@ -2995,18 +2771,12 @@ export const summitWarRedrawn: Redrawings = {
     // The suit as it was, Sulong over: clouds cover the moon over Onigashima
     // and the minks lose the form at 1021 (ch. 1006 p. 6). Inferred from
     // Carrot and Wanda, not viewed for Bepo.
-    { episode: 1021, chapter: 1006, value: BEPO },
+    { episode: 1021, chapter: 1006, value: summitWarArt.bepo },
   ],
 
+  // Sound waves at Sabaody, then the Beasts Pirates flag.
   'scratchmen-apoo': [
-    // His power, first shown when he saves Hawkins from Kizaru: the same
-    // headphones, smaller and plain, with three rings of sound coming off the
-    // far cup in his colour, at 402 (ch. 509 p. 17-19).
-    { episode: 402, chapter: 509, value: [...APOO_SOUND, shadow(70, 180, 50)] },
-    // His secret tie to Kaido: he reports to Kaido after Jack's defeat at 774
-    // (ch. 821 p. 19). The same headphones and sound, plain, with the Beasts
-    // Pirates' Jolly Roger on a small flag above them in his colour: the
-    // horned skull over four crossed bones.
+    { episode: 402, chapter: 509, value: [...APOO_SOUND, shadow(80, 188, 47)] },
     {
       episode: 774,
       chapter: 821,
@@ -3018,21 +2788,20 @@ export const summitWarRedrawn: Redrawings = {
           role: 'accent',
           transform: 'translate(129 29) scale(0.62) translate(-127 -40)',
         },
-        shadow(70, 180, 50),
+        shadow(80, 188, 47),
       ],
     },
   ],
 
-  // Raiu on its own, the cell bars gone and the floor kept, his cigar on the
-  // floor beside it: out of Impel Down with Blackbeard, he is on the
-  // Marineford scaffold at 484 (ch. 575).
+  // On the scaffold at Marineford the prison bars are gone.
   'shiryu': [
     {
       episode: 484,
       chapter: 575,
       value: [
-        { d: 'M8 162 H156', role: 'ambient' },
-        ...summitWarArt.shiryu.slice(1),
+        ...SHIRYU_HEAD,
+        { d: 'M143 131C161 113 132 108 148 89', role: 'ambient' },
+        shadow(80, 188, 47),
       ],
     },
   ],
@@ -3077,7 +2846,7 @@ export const summitWarRedrawn: Redrawings = {
           role: 'soft',
         },
         ...moved(
-          summitWarArt['catarina-devon'].slice(0, 6),
+          DEVON_PEARLS,
           'translate(80 146) scale(0.7) translate(-80 -113)',
         ),
         shadow(80, 188, 54),
@@ -3153,50 +2922,40 @@ export const summitWarRedrawn: Redrawings = {
   ],
 
   'jewelry-bonney': [
-    // The pizza smaller to the left, and the pulled slice shrunk to a
-    // child's size on the table beside it, the ticks pointing in: she turns
-    // herself into a little girl to pass Zoro off as her brother at 393
-    // (ch. 499 p. 15-17), the first time the Age-Age power is shown.
+    // A smaller silhouette and slice as she changes age.
     {
       episode: 393,
       chapter: 499,
       value: [
-        ...BONNEY_PIZZA_LEFT,
-        ...BONNEY_SMALL_SLICE,
-        BONNEY_SHRINK,
-        BONNEY_PIZZA_SHADOW,
-        BONNEY_SLICE_SHADOW,
+        ...BONNEY_CHILD,
+        ...moved(BONNEY_BITE, 'translate(27 49) scale(0.68)'),
+        shadow(80, 188, 47),
       ],
     },
-    // The same, the slice now plain, and Kuma's paw-shaped bubble above it
-    // in her colour: she tells Luffy's group that Kuma is her father when a
-    // Pacifista in his likeness attacks them, at 1092 (ch. 1063 p. 2-9).
+    // The link to Kuma, shown by his paw bubble.
     {
       episode: 1092,
       chapter: 1063,
       value: [
-        ...BONNEY_PIZZA_LEFT,
-        ...softened(BONNEY_SMALL_SLICE),
-        BONNEY_SHRINK,
-        ...BONNEY_KUMA_PAW,
-        BONNEY_PIZZA_SHADOW,
-        BONNEY_SLICE_SHADOW,
+        ...BONNEY_CHILD,
+        ...moved(softened(BONNEY_BITE), 'translate(-3 58) scale(0.56)'),
+        ...moved([KUMA_PAW_BUBBLE], 'translate(-20 104)'),
+        shadow(80, 188, 47),
       ],
     },
-    // The same with the paw plain, and the small slice on a child's plate in
-    // her colour: Kuma's past shows her born twelve years ago, the little
-    // girl her power hides, at 1132 (ch. 1098).
+    // The little plate in Kuma’s memories.
     {
       episode: 1132,
       chapter: 1098,
       value: [
-        ...BONNEY_PIZZA_LEFT,
-        ...softened(BONNEY_SMALL_SLICE),
-        { d: ellipse(130, 164, 27, 8), role: 'accent' },
-        { d: 'M103 164 v2 C106 172 154 172 157 166 v-2', role: 'soft' },
-        ...softened(BONNEY_KUMA_PAW),
-        BONNEY_PIZZA_SHADOW,
-        BONNEY_PLATE_SHADOW,
+        ...BONNEY_CHILD,
+        ...moved(softened(BONNEY_BITE), 'translate(-3 58) scale(0.56)'),
+        ...moved(softened([KUMA_PAW_BUBBLE]), 'translate(-20 104)'),
+        {
+          d: 'M26 148C5 152 13 175 43 175S82 155 66 148M18 163Q44 175 71 161',
+          role: 'accent',
+        },
+        shadow(80, 188, 47),
       ],
     },
   ],

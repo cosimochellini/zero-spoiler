@@ -62,6 +62,19 @@ const RECORDS: {
     affiliation: { en: 'Night’s Watch', it: 'Guardiani della notte' },
     status: 'alive',
   },
+  // #2508: the books' First Ranger, filed with the Night's Watch officers.
+  {
+    id: 'jack-bulwer',
+    episode: 54,
+    chapter: 300,
+    source: 'chapter',
+    role: {
+      en: 'First Ranger of the Night’s Watch',
+      it: 'Primo Ranger dei Guardiani della notte',
+    },
+    affiliation: { en: 'Night’s Watch', it: 'Guardiani della notte' },
+    status: 'alive',
+  },
   {
     id: 'alys-karstark',
     episode: 57,
@@ -242,6 +255,15 @@ const STATUS_STEPS: {
     value: 'alive',
     episode: 56,
     chapter: 311,
+    source: 'chapter',
+  },
+  // His head comes back on a spear (Melisandre I, #2508).
+  {
+    id: 'jack-bulwer',
+    before: 'alive',
+    value: 'deceased',
+    episode: 55,
+    chapter: 303,
     source: 'chapter',
   },
   // Wun Wun kills him at Hardin's Tower (Jon XIII).
@@ -590,9 +612,10 @@ function atTheEnd(unit: Unit): Reader {
 
 /**
  * The new records with a stage, by the stages this test pins (`STAGES`
- * below): Ser Patrek's death at Hardin's Tower.
+ * below): Ser Patrek's death at Hardin's Tower, and Black Jack Bulwer's
+ * head on a spear.
  */
-const STAGED = new Set<string>(['patrek-of-kings-mountain'])
+const STAGED = new Set<string>(['patrek-of-kings-mountain', 'jack-bulwer'])
 
 describe('the new records’ drawings', () => {
   it.each(RECORDS)('draws $id with its own drawing', ({ id }) => {
@@ -642,6 +665,9 @@ const STAGES: {
     index: 0,
   },
   { id: 'olly', episode: 53, chapter: 344, source: 'episode', index: 1 },
+  // His ranging's heads on spears, Melisandre I (303), the books' alone
+  // (#2508), ordered by episode 55.
+  { id: 'jack-bulwer', episode: 55, chapter: 303, source: 'chapter', index: 0 },
 ]
 
 /** The drawing a reader sees just before a record's stage at this index. */

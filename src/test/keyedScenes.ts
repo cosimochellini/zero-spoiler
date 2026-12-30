@@ -142,4 +142,19 @@ export const KEYED_SCENES: Record<string, Record<string, string>> = {
     'an-invitation-to-the-cinema': 'zakuro-custard lynch-fullbokko',
     'the-dead-mans-clothes': 'chiffon-toto montblanc-toto',
   },
+  'game-of-thrones': {
+    // Stage 1: season 1 and A Game of Thrones (#2527).
+    'news-of-bran': 'myrcella-baratheon tommen-baratheon',
+    'the-moon-and-the-sun': 'irri jhiqui',
+    'the-inn-at-the-crossroads': 'catelyn-stark rodrik-cassel',
+    'the-belt': 'daenerys-targaryen doreah',
+    'the-helm': 'gendry tobho-mott',
+    'a-knife-to-brans-throat': 'bran-stark theon-greyjoy osha',
+    'stripped-of-his-titles': 'gregor-clegane beric-dondarrion',
+    'the-poisoned-wine': 'daenerys-targaryen drogo',
+    'armed-with-wood-alone': 'syrio-forel meryn-trant',
+    'before-the-great-sept': 'eddard-stark ilyn-payne yoren',
+    'longclaw': 'jon-snow aemon',
+    'a-new-lover': 'cersei-lannister lancel-lannister',
+  },
 }

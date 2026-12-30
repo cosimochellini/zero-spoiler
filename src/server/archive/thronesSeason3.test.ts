@@ -193,11 +193,15 @@ describe.each(
     })),
   ),
 )('$id: “$en” by $unit', ({ id, en, episode, chapter, unit }) => {
-  // A page names a role or an affiliation as a whole string of its own.
+  // A page names a role or an affiliation as a whole string of its own. Its
+  // seats on the ranks page name their body too, the Kingsguard among them
+  // (#2507), and even at the debut, so they are left out: they are not the
+  // step.
   const shown = (count: number): boolean =>
-    JSON.stringify(characterPage(id, reader(unit, count)) ?? null).includes(
-      JSON.stringify(en),
-    )
+    JSON.stringify(
+      characterPage(id, reader(unit, count)) ?? null,
+      (key, value: unknown) => (key === 'seats' ? undefined : value),
+    ).includes(JSON.stringify(en))
 
   it('at its pin, not one before', () => {
     const pin = unit === 'chapter' ? chapter : episode

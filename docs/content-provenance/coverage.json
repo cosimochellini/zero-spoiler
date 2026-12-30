@@ -29,12 +29,10 @@
     "leadsNamed": {},
     "features": {
       "bounty": "ruling:src/lib/progress/series.ts",
-      "factionPages": "#2032",
       "factions": "ruling:src/lib/progress/series.ts",
       "filler": "ruling:src/lib/progress/series.ts",
       "fruits": "ruling:src/lib/progress/series.ts",
-      "nen": "ruling:#921",
-      "power": "#2072"
+      "nen": "ruling:#921"
     }
   }
 }

@@ -59,6 +59,7 @@ const WALL6_330 = `${ADWD_AWOIAF}58`
 const WALL6_341 = `${ADWD_AWOIAF}69`
 const WUN_WUN_AWOIAF = `${AWOIAF}Wun_Weg_Wun_Dar_Wun`
 const LEATHERS_AWOIAF = `${AWOIAF}Leathers`
+const JACK_BULWER_AWOIAF = `${AWOIAF}Jack_Bulwer`
 const SIGORN_AWOIAF = `${AWOIAF}Sigorn`
 const PATREK_AWOIAF = `${AWOIAF}Patrek_of_King%27s_Mountain`
 const GERRICK_AWOIAF = `${AWOIAF}Gerrick_Kingsblood`
@@ -530,6 +531,18 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
       note: 'Books: the Epilogue (site 344), cached synopsis: Harys as the new master of coin, his answer to Pycelle’s proposal to buy off the Golden Company (the treasury nearly empty, the Iron Bank demanding its money, no favourable answer from Myr, no wealth found on Dragonstone), Kevan’s suggestion of Pentoshi moneylenders or Braavos, Harys’s proposal to let the Dornish deal with Connington and his pretender, Kevan agreeing. The Winds of Winter (60) lists the Epilogue and orders it.',
     },
   },
+  // Filed with the Iron Throne's ranks (#2506); his season-5 notes are in
+  // chronicle-sources-got-5.mjs.
+  'paxter-redwyne': {
+    '56:326': {
+      source: KL6_326,
+      note: 'Books only: Cersei I (site 326), cached synopsis: Kevan’s visit to the imprisoned Cersei; the new offices: Mace as Hand, Paxter as admiral, Randyll as justiciar; the Tyrell army raised over the arrests. Blood of My Blood (56) lists Cersei I and orders it: it is the first episode to list the chapter at which Randyll Tarly, linked, is open. His master of ships seat and role step keep 48 / 326, the pair of Mace’s Hand step.',
+    },
+    '60:344': {
+      source: ADWD_EPILOGUE,
+      note: 'Books only: the Epilogue (site 344), cached synopsis: Kevan’s council; his warning against defying the Faith with the ironborn raiding the west; Mace’s answer that Redwyne will handle the ironborn and that Bolton and the winter stand against Stannis. The Winds of Winter (60) lists the Epilogue and orders it.',
+    },
+  },
   'unella': {
     '51:326': {
       source: UNELLA_AWOIAF,
@@ -962,6 +975,16 @@ export const GAME_OF_THRONES_STAGE_6_SOURCES = {
     '56:311': {
       source: LEATHERS_AWOIAF,
       note: 'Books: A Wiki of Ice and Fire’s Leathers page (cached), citing Jon VII (307) and Jon VIII (311): the sixty-three from Mole’s Town, the first with Jax, the vows at the grove, the Old Tongue, the master-at-arms over Bowen’s objection; Jon’s talks with the giant with Leathers’s help (Wun Weg Wun Dar Wun page, citing Chapter 39). Mance’s host (Chapter 53) and the translating (Chapter 44) are left out: the page cites them past 311 The story sits at Leathers’s gate, 56 / 311: his chronicle opens there. No season-6 episode lists Jon VIII, so the step rule 51 + ⌊10 × (311 − 272) ÷ 73⌋ = 56 orders it.',
+    },
+  },
+  'jack-bulwer': {
+    '54:300': {
+      source: JACK_BULWER_AWOIAF,
+      note: 'Books: Jon VI (site 300), cached synopsis: Alliser sent ranging with Dywen; two other rangings, one led by Black Jack Bulwer and one by Kedge Whiteye. A Wiki of Ice and Fire’s Jack Bulwer page (cached), citing A Dance with Dragons Chapter 28: three groups of three rangers; citing Chapter 7: he leads Samwell’s escort to Eastwatch. The story sits at Jack’s gate, 54 / 300. No season-6 episode lists Jon VI, so the step rule 51 + ⌊10 × (300 − 272) ÷ 73⌋ = 54 orders it.',
+    },
+    '55:303': {
+      source: WALL6_303,
+      note: 'Books: Melisandre I (site 303), cached synopsis: Jon with the heads of Black Jack Bulwer, Hairy Hal and Garth Greyfeather impaled on spears. A Wiki of Ice and Fire’s Jack Bulwer page (cached), citing Chapter 31: the heads cut off, the eyes plucked out, on spears north of Castle Black in the night; Jon has them burned. The pair is his books death. No season-6 episode lists Melisandre I, so the step rule 51 + ⌊10 × (303 − 272) ÷ 73⌋ = 55 orders it.',
     },
   },
   'alys-karstark': {

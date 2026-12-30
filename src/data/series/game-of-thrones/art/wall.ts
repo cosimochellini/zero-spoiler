@@ -557,9 +557,10 @@ const MUTINY_DAGGER: Stroke[] = [
 ]
 /**
  * Othell Yarwyck: a mason's hammer leaning on a block of the Wall, for the
- * First Builder at the swearing of the new brothers in episode 7 and in
- * Jon VI (chapter 49). The show never puts the tool in his hand: it is his
- * trade, a declared B. The accent is the hammer's head.
+ * First Builder, named with his office in "Mockingbird" (episode 37) and at
+ * the swearing of the new brothers in Jon VI (chapter 49). The show never
+ * puts the tool in his hand: it is his trade, a declared B. The accent is
+ * the hammer's head.
  */
 const MASON_HAMMER: Stroke[] = [
   ...ICE_BLOCK,
@@ -592,7 +593,8 @@ const QUILL = {
  * the stewards who counts the Watch's stores, at Castle Black from "The
  * Wars to Come" (episode 41) and at the Lord Commander's table in Tyrion
  * III (chapter 22). Neither medium shows him with a ledger: it is the
- * steward's work, a declared B. The accent is the quill.
+ * steward's work, a declared B. The show tells his office from “Kill the
+ * Boy” (episode 45). The accent is the quill.
  */
 const LEDGER: Stroke[] = [
   ...OPEN_LEDGER,
@@ -1343,6 +1345,50 @@ const FALLEN_SHIELD: Stroke[] = [
  * Olly and Denys Mallister (#1853) and the sixth stage's Leathers, Alys
  * Karstark and Patrek of King's Mountain (#1948), keyed by record id.
  */
+/**
+ * Jack Bulwer: a ranger's hooded black cloak, stood up as if worn, the hood
+ * empty. He is the books' alone, a ranger who leads Sam's escort and then
+ * one of Jon's rangings in Jon VI of A Dance with Dragons (chapter 300);
+ * the books give him no object of his own, so the Watch's black stands in.
+ * The cloak is black, so its sides are hatched; the accent is the clasp.
+ */
+const JACK_HOOD: Stroke[] = [
+  {
+    d: 'M80 30 Q104 34 110 66 Q112 84 106 96 M80 30 Q56 34 50 66 Q48 84 54 96',
+  },
+  {
+    d: 'M80 48 Q98 52 98 74 Q96 92 80 96 Q64 92 62 74 Q62 52 80 48 Z',
+    role: 'soft',
+  },
+  { d: 'M54 96 Q34 104 26 150 M106 96 Q126 104 134 150' },
+  { d: 'M26 150 H134' },
+  {
+    d: 'M80 96 V150 M64 100 Q60 124 56 150 M96 100 Q100 124 104 150',
+    role: 'soft',
+  },
+  { d: 'M74 102 H86', role: 'accent' },
+  {
+    d: 'M36 120 L44 112 M34 132 L48 118 M32 144 L50 126 M116 112 L124 120 M112 118 L126 132 M110 126 L128 144',
+    role: 'ambient',
+  },
+  shadow(80, 160, 56),
+]
+
+/**
+ * Three spears stood up at night: the heads of his ranging come
+ * back on them, north of Castle Black, in Melisandre I (chapter 303). The
+ * heads are left out; the accent is the middle spear's point.
+ */
+const JACK_SPEARS: Stroke[] = [
+  { d: 'M48 150 V52 M80 150 V40 M112 150 V52' },
+  {
+    d: 'M48 52 l-5 -2 l5 -14 l5 14 Z M112 52 l-5 -2 l5 -14 l5 14 Z',
+    role: 'soft',
+  },
+  { d: 'M80 40 l-6 -2 l6 -16 l6 16 Z', role: 'accent' },
+  { d: 'M20 150 H140', role: 'ambient', dashed: true },
+]
+
 export const WALL_DRAWINGS = {
   'jeor-mormont': BEAR,
   'aemon': RAVEN,
@@ -1382,12 +1428,18 @@ export const WALL_DRAWINGS = {
   'olly': OLLY_SHIELD,
   'denys-mallister': MALLISTER_SHIELD,
   'leathers': LEATHERS_AXE,
+  'jack-bulwer': JACK_HOOD,
   'alys-karstark': BURNING_DITCH,
   'patrek-of-kings-mountain': PATREK_SURCOAT,
 } satisfies Drawings
 
 /** The Night's Watch drawn again later in the story. */
 export const wallRedrawn: Redrawings = {
+  'jack-bulwer': [
+    // His ranging's heads on spears: Melisandre I (chapter 303). The record
+    // is the books', and episode 55 only orders it.
+    { episode: 55, chapter: 303, value: JACK_SPEARS },
+  ],
   'aemon': [
     // The same raven, with the three-headed dragon of his house on a banner
     // under the perch: he tells Jon he is a Targaryen in "Baelor" (episode

@@ -115,6 +115,27 @@ export const season2: ThronesSaga = {
       },
       visual: { art: 'osmund-kettleblack', tint: 'ivory' },
     },
+    // Book only (#2507), filed for his Kingsguard seat. Sansa II of A Clash
+    // of Kings (site chapter 92): from her window Sansa watches him on the
+    // drawbridge and knows Ser Preston will ask where she is going. Owner-
+    // accepted (2026-12-29): the chapter's prose names him; no page confirms
+    // quoted dialogue before his death. He is in the throne room at
+    // Barristan's dismissal (58) earlier, but no synopsis names him there. The show names a Ser Preston once, in "Two
+    // Swords" (31), and never shows which knight he is; episode 12 only
+    // orders him.
+    {
+      id: 'preston-greenfield',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 12,
+      revealedAtChapter: 92,
+      name: { it: 'Preston Greenfield', en: 'Preston Greenfield' },
+      summary: {
+        it: 'Un cavaliere della Guardia reale, di guardia al ponte levatoio della Fortezza di Maegor.',
+        en: 'A knight of the Kingsguard, on guard at the drawbridge of Maegor’s Holdfast.',
+      },
+      visual: { art: 'preston-greenfield', tint: 'green' },
+    },
     // Books: Tyrion XII (site chapter 128), the queen holds her as a captive,
     // taking her for Tyrion's lover. Earlier chapters at Chataya's are an
     // open check, so the pin takes this one. The show gives the scene to
@@ -1641,6 +1662,7 @@ export const season2: ThronesSaga = {
           episode: 12,
           chapter: 82,
           source: 'chapter',
+          factions: ['city-watch'],
           value: { it: 'Guardia cittadina', en: 'City Watch' },
         },
       ],
@@ -1770,6 +1792,34 @@ export const season2: ThronesSaga = {
           episode: 18,
           chapter: 123,
           source: 'chapter',
+          factions: ['kingsguard'],
+          value: { it: 'Guardia reale', en: 'Kingsguard' },
+        },
+      ],
+    },
+    // Filed for his Kingsguard seat on the ranks page (#2507).
+    'preston-greenfield': {
+      chronicle: season2Chronicles['preston-greenfield'],
+      role: {
+        it: 'Cavaliere della Guardia reale',
+        en: 'Knight of the Kingsguard',
+      },
+      log: {
+        it: 'Veste il mantello bianco della Guardia reale. Una notte è di guardia al ponte levatoio della Fortezza di Maegor.',
+        en: 'He wears the white cloak of the Kingsguard. One night he is on guard at the drawbridge of Maegor’s Holdfast.',
+      },
+      status: [
+        { episode: 12, chapter: 92, value: 'alive' },
+        // Killed by the mob in the riot, told in Tyrion IX of A Clash of
+        // Kings (chapter 115). The book's alone; episode 16, the riot's,
+        // orders it.
+        { episode: 16, chapter: 115, source: 'chapter', value: 'deceased' },
+      ],
+      affiliation: [
+        {
+          episode: 12,
+          chapter: 92,
+          factions: ['kingsguard'],
           value: { it: 'Guardia reale', en: 'Kingsguard' },
         },
       ],
@@ -1814,6 +1864,7 @@ export const season2: ThronesSaga = {
           episode: 20,
           chapter: 139,
           source: 'chapter',
+          factions: ['house-tyrell'],
           value: { it: 'Casa Tyrell', en: 'House Tyrell' },
         },
       ],
@@ -1886,6 +1937,7 @@ export const season2: ThronesSaga = {
         {
           episode: 11,
           chapter: 74,
+          factions: ['house-baratheon'],
           value: { it: 'Casa Baratheon', en: 'House Baratheon' },
         },
       ],
@@ -2070,6 +2122,7 @@ export const season2: ThronesSaga = {
         {
           episode: 11,
           chapter: 74,
+          factions: ['house-baratheon'],
           value: { it: 'Casa Baratheon', en: 'House Baratheon' },
         },
       ],
@@ -2139,6 +2192,7 @@ export const season2: ThronesSaga = {
         {
           episode: 25,
           chapter: 74,
+          factions: ['house-baratheon'],
           value: { it: 'Casa Baratheon', en: 'House Baratheon' },
         },
       ],
@@ -2165,6 +2219,7 @@ export const season2: ThronesSaga = {
         {
           episode: 25,
           chapter: 74,
+          factions: ['house-baratheon'],
           value: { it: 'Casa Baratheon', en: 'House Baratheon' },
         },
       ],
@@ -2430,6 +2485,7 @@ export const season2: ThronesSaga = {
         {
           episode: 13,
           chapter: 96,
+          factions: ['house-tyrell'],
           value: { it: 'Casa Tyrell', en: 'House Tyrell' },
         },
       ],
@@ -2512,6 +2568,7 @@ export const season2: ThronesSaga = {
         {
           episode: 32,
           chapter: 139,
+          factions: ['house-tyrell'],
           value: { it: 'Casa Tyrell', en: 'House Tyrell' },
         },
       ],
@@ -2605,6 +2662,7 @@ export const season2: ThronesSaga = {
           episode: 14,
           chapter: 116,
           source: 'chapter',
+          factions: ['house-baratheon'],
           value: { it: 'Casa Baratheon', en: 'House Baratheon' },
         },
       ],
@@ -2630,6 +2688,7 @@ export const season2: ThronesSaga = {
           episode: 11,
           chapter: 81,
           source: 'episode',
+          factions: ['house-lannister'],
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
       ],
@@ -2654,6 +2713,7 @@ export const season2: ThronesSaga = {
           episode: 11,
           chapter: 81,
           source: 'chapter',
+          factions: ['house-frey'],
           value: { it: 'Casa Frey', en: 'House Frey' },
         },
       ],
@@ -2952,6 +3012,7 @@ export const season2: ThronesSaga = {
         {
           episode: 12,
           chapter: 85,
+          factions: ['house-greyjoy'],
           value: { it: 'Casa Greyjoy', en: 'House Greyjoy' },
         },
       ],
@@ -3086,6 +3147,7 @@ export const season2: ThronesSaga = {
         {
           episode: 12,
           chapter: 98,
+          factions: ['house-greyjoy'],
           value: { it: 'Casa Greyjoy', en: 'House Greyjoy' },
         },
       ],
@@ -3106,6 +3168,7 @@ export const season2: ThronesSaga = {
         {
           episode: 55,
           chapter: 85,
+          factions: ['house-greyjoy'],
           value: { it: 'Casa Greyjoy', en: 'House Greyjoy' },
         },
       ],
@@ -3147,6 +3210,7 @@ export const season2: ThronesSaga = {
           episode: 13,
           chapter: 98,
           source: 'chapter',
+          factions: ['house-greyjoy'],
           value: { it: 'Casa Greyjoy', en: 'House Greyjoy' },
         },
       ],
@@ -3170,6 +3234,7 @@ export const season2: ThronesSaga = {
         {
           episode: 15,
           chapter: 111,
+          factions: ['house-greyjoy'],
           value: { it: 'Casa Greyjoy', en: 'House Greyjoy' },
         },
       ],
@@ -3194,6 +3259,7 @@ export const season2: ThronesSaga = {
           episode: 17,
           chapter: 124,
           source: 'chapter',
+          factions: ['house-greyjoy'],
           value: { it: 'Casa Greyjoy', en: 'House Greyjoy' },
         },
       ],
@@ -3212,6 +3278,7 @@ export const season2: ThronesSaga = {
           episode: 13,
           chapter: 98,
           source: 'chapter',
+          factions: ['house-greyjoy'],
           value: { it: 'Casa Greyjoy', en: 'House Greyjoy' },
         },
       ],
@@ -3239,6 +3306,7 @@ export const season2: ThronesSaga = {
           episode: 16,
           chapter: 124,
           source: 'chapter',
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -3391,6 +3459,7 @@ export const season2: ThronesSaga = {
         {
           episode: 30,
           chapter: 140,
+          factions: ['house-bolton'],
           value: { it: 'Casa Bolton', en: 'House Bolton' },
         },
       ],
@@ -3429,6 +3498,7 @@ export const season2: ThronesSaga = {
           episode: 13,
           chapter: 90,
           source: 'chapter',
+          factions: ['house-frey'],
           value: { it: 'Casa Frey', en: 'House Frey' },
         },
       ],
@@ -3474,6 +3544,7 @@ export const season2: ThronesSaga = {
           episode: 13,
           chapter: 90,
           source: 'chapter',
+          factions: ['house-frey'],
           value: { it: 'Casa Frey', en: 'House Frey' },
         },
       ],
@@ -3578,6 +3649,7 @@ export const season2: ThronesSaga = {
           episode: 11,
           chapter: 80,
           source: 'chapter',
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -3636,6 +3708,7 @@ export const season2: ThronesSaga = {
         {
           episode: 20,
           chapter: 87,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -3657,6 +3730,7 @@ export const season2: ThronesSaga = {
           episode: 11,
           chapter: 87,
           source: 'chapter',
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -3678,6 +3752,7 @@ export const season2: ThronesSaga = {
           episode: 11,
           chapter: 87,
           source: 'chapter',
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -3841,6 +3916,7 @@ export const season2: ThronesSaga = {
         {
           episode: 15,
           chapter: 117,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -3867,6 +3943,7 @@ export const season2: ThronesSaga = {
           episode: 15,
           chapter: 125,
           source: 'chapter',
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -3930,6 +4007,7 @@ export const season2: ThronesSaga = {
           episode: 17,
           chapter: 127,
           source: 'chapter',
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -3955,6 +4033,7 @@ export const season2: ThronesSaga = {
           episode: 17,
           chapter: 127,
           source: 'chapter',
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],

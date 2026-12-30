@@ -52,19 +52,9 @@ commit-msg:
 pre-push:
   jobs:
     - name: test
-      # Only the tests that the branch's changes reach through imports. All of
-      # them run when a forceRerunTriggers file in vitest.config.ts changes
-      # (package.json, the lockfile, tsconfig.json, the Vite or Vitest config),
-      # and when a change reaches the setup file, an .env file or a config
-      # dependency: the i18n dictionaries reach src/test/setup.ts, so a copy
-      # change runs all of them. A test that reads a file with fs, not an
-      # import, is not picked up. CI runs the full suite on a ready PR, and
-      # that is the gate.
-      # The diff starts at the merge base, so a stale origin/main needs no
-      # fetch; a missing one stops the push with git's error.
-      # The script runs it on two workers when the one-minute load reaches the
-      # core count, as `check:auto` does, and lists the failed tests last. It
-      # does not take the check lock: a push would wait out a whole check.
+      # What this job runs, and when to skip it, is in CONTRIBUTING.md,
+      # Checks; the script's header says how it selects. It does not take the
+      # check lock: a push would wait out a whole check.
       run: node scripts/pre-push-test.mjs
 
     - name: prettier

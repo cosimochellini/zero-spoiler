@@ -80,7 +80,8 @@ const CARDS: { id: string; rows: CardRow[] }[] = [
         chapter: 338,
         role: 'Enlisted in the Second Sons, sellswords in Yunkai’s pay',
         status: 'alive',
-        affiliation: 'Second Sons',
+        // Reworded to keep his birth house (#2031).
+        affiliation: 'Second Sons, born into House Lannister',
       },
     ],
   },

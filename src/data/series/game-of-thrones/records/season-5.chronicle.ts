@@ -386,6 +386,45 @@ export const season5Chronicles = {
       },
     ),
   ],
+  // Books only, filed with the Iron Throne's ranks (#2506).
+  'paxter-redwyne': [
+    inBooks(
+      [42, 242],
+      { it: 'Un consiglio respinto', en: 'Advice refused' },
+      {
+        it: 'L’esercito dei Lannister accampato fuori Approdo del Re si imbarcherà sulla flotta dei Redwyne per assediare Roccia del Drago. A corte si dice che la regina [[cersei-lannister|Cersei]] voglia nominare maestro delle navi [[aurane-waters|Aurane Waters]]. [[jaime-lannister|Jaime]] le consiglia piuttosto lord Paxter Redwyne, ma Cersei non vuole nel suo concilio ristretto nessun alfiere dei Tyrell.',
+        en: 'The Lannister host camped outside King’s Landing is to board the Redwyne fleet and lay siege to Dragonstone. At court the rumour is that Queen [[cersei-lannister|Cersei]] means to make [[aurane-waters|Aurane Waters]] master of ships. [[jaime-lannister|Jaime]] urges her to name Lord Paxter Redwyne instead, but Cersei will have none of the Tyrells’ bannermen on her small council.',
+      },
+    ),
+    inBooks(
+      [44, 258],
+      { it: 'L’assedio di Roccia del Drago', en: 'The siege of Dragonstone' },
+      {
+        it: 'La flotta di lord Paxter assedia Roccia del Drago, e lui conta di prendere il castello per fame. Gli uomini di ferro hanno preso le Isole Scudo, e [[loras-tyrell|Loras Tyrell]] chiede a [[cersei-lannister|Cersei]] di ritirare la flotta dei Redwyne perché i suoi fratelli possano riprenderle. Cersei rifiuta finché Roccia del Drago non sarà caduta. Allora Loras chiede di guidare lui l’assalto al castello, e Cersei glielo concede.',
+        en: 'Lord Paxter’s fleet is besieging Dragonstone, and he means to starve the castle out. The ironborn have taken the Shields, and [[loras-tyrell|Loras Tyrell]] asks [[cersei-lannister|Cersei]] to pull the Redwyne fleet away so that his brothers can win them back. Cersei refuses until Dragonstone falls. Loras then asks to lead the assault on the castle himself, and Cersei grants it.',
+      },
+    ),
+    // The sixth stage: Cersei I of A Dance with Dragons (326), at 56, the
+    // first episode that lists it with Randyll Tarly open, as Cersei's and
+    // Jaime's stories of the chapter are.
+    inBooks(
+      [56, 326],
+      { it: 'L’ammiraglio del re', en: 'The king’s admiral' },
+      {
+        it: 'Il lord reggente, [[kevan-lannister|Kevan Lannister]], va a trovare [[cersei-lannister|Cersei]], prigioniera della Fede, e le dice chi siede ora nel concilio ristretto: [[mace-tyrell|Mace Tyrell]] è il Primo Cavaliere, [[randyll-tarly|Randyll Tarly]] il giustiziere e Paxter Redwyne l’ammiraglio del re. I Tyrell hanno radunato un esercito da quando la Fede ha imprigionato [[margaery-tyrell|Margaery]].',
+        en: 'The Lord Regent, [[kevan-lannister|Kevan Lannister]], visits [[cersei-lannister|Cersei]], a prisoner of the Faith, and tells her who now sits on the small council: [[mace-tyrell|Mace Tyrell]] is Hand, [[randyll-tarly|Randyll Tarly]] justiciar and Paxter Redwyne the king’s admiral. The Tyrells have raised an army since the Faith seized [[margaery-tyrell|Margaery]].',
+      },
+    ),
+    // The books' epilogue (344).
+    inBooks(
+      [60, 344],
+      { it: 'Contro gli uomini di ferro', en: 'Against the ironborn' },
+      {
+        it: 'Il concilio del lord reggente, [[kevan-lannister|Kevan]], si riunisce mentre gli uomini di ferro attaccano le terre dell’ovest. Kevan avverte che sfidare ora la Fede farebbe il gioco di [[griff|Jon Connington]] o di [[stannis-baratheon|Stannis]]. [[mace-tyrell|Mace Tyrell]] non se ne preoccupa: agli uomini di ferro penserà Paxter Redwyne, risponde, mentre Stannis ha già contro [[roose-bolton|Roose Bolton]] e il freddo del Nord.',
+        en: 'The council of the Lord Regent, [[kevan-lannister|Kevan]], meets while the ironborn attack the western lands. Kevan warns that defying the Faith now would play into the hands of [[griff|Jon Connington]] or [[stannis-baratheon|Stannis]]. [[mace-tyrell|Mace Tyrell]] is not worried: Paxter Redwyne can deal with the ironborn, he answers, while Stannis already has [[roose-bolton|Roose Bolton]] and the northern cold against him.',
+      },
+    ),
+  ],
   'falyse-stokeworth': [
     inBooks(
       [43, 250],

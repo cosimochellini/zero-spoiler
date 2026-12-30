@@ -2693,10 +2693,7 @@ const REFRESHED: Refreshed[] = [
     unit: 'episode',
     at: 51,
     fresh: { en: 'Jon has sent Sam south', it: 'Jon lo ha mandato a sud' },
-    stale: {
-      en: ['Othell is there as a witness'],
-      it: ['Othell è presente come testimone'],
-    },
+    stale: { en: ['Othell counts the votes'], it: ['Othell conta i voti'] },
   },
   {
     owner: 'janos-slynt',
@@ -3083,10 +3080,7 @@ const REFRESHED: Refreshed[] = [
     unit: 'episode',
     at: 53,
     fresh: { en: 'Jon has sent Sam south', it: 'Jon lo ha mandato a sud' },
-    stale: {
-      en: ['Othell is there as a witness'],
-      it: ['Othell è presente come testimone'],
-    },
+    stale: { en: ['Othell counts the votes'], it: ['Othell conta i voti'] },
   },
   {
     owner: 'eddison-tollett',

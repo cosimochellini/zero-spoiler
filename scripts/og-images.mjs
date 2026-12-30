@@ -77,6 +77,78 @@ function fontFaces() {
 }
 
 /**
+ * Loads the face every piece of text on the page is set in, and resolves to
+ * the ones still not loaded after that, as `font: text`; an empty list when
+ * the page is ready to draw. `document.fonts.ready` alone is not enough: it
+ * waits only for loads already started, and a face starts loading once the
+ * page is laid out, which a busy machine may not have done yet. The line under
+ * a card's name was drawn in a fallback face that way (#2476). Kept as text,
+ * like `FIT_NAME`, so a test can run it without a browser. It is not digested:
+ * it decides when a picture is drawn, never what it looks like.
+ */
+export const LOAD_FONTS = `(async () => {
+  const missing = []
+  for (const element of document.querySelectorAll('body *')) {
+    const text = [...element.childNodes]
+      .filter((node) => node.nodeType === 3)
+      .map((node) => node.data)
+      .join('')
+      .trim()
+    if (text === '') continue
+    const style = getComputedStyle(element)
+    const font = [style.fontStyle, style.fontWeight, style.fontSize, style.fontFamily].join(' ')
+    // A face that fails to load rejects: it is as missing as one that never came.
+    const faces = await document.fonts.load(font, text).catch(() => [])
+    if (faces.length === 0 || !document.fonts.check(font, text)) {
+      missing.push(font + ': ' + text)
+    }
+  }
+  return missing
+})()`
+
+/**
+ * Waits until every face the page's text is set in has loaded, so no picture
+ * is drawn in a fallback face (#2476).
+ * @param {{ evaluate: (script: string) => Promise<unknown> }} page The tab.
+ * @param {string} file The picture it holds.
+ * @returns {Promise<void>} Once the faces are loaded.
+ * @throws {Error} When a face is still missing: the picture is not drawn.
+ */
+export async function loadFonts(page, file) {
+  const missing = /** @type {string[]} */ (await page.evaluate(LOAD_FONTS))
+  if (missing.length > 0) {
+    throw new Error(
+      `${file}: a font did not load, so it would be drawn in a fallback face:\n${missing.join('\n')}`,
+    )
+  }
+}
+
+/**
+ * Draws one picture in the tab: its page, then its fonts, then its name
+ * fitted to them, then the file.
+ * @param {{ setViewport: (viewport: object) => Promise<unknown>, setContent: (html: string) => Promise<unknown>, evaluate: (script: string) => Promise<unknown>, screenshot: (options: { path: string, type: 'png' }) => Promise<unknown> }} page The tab.
+ * @param {Picture} picture What to draw.
+ * @param {string} fonts The fonts' rules, as a style element.
+ * @param {string} folder Where the site's files are (`public/`).
+ * @returns {Promise<void>} Once the file is written.
+ */
+export async function drawPicture(page, picture, fonts, folder = PUBLIC) {
+  await page.setViewport({
+    width: picture.width,
+    height: picture.height,
+    deviceScaleFactor: SCALE,
+  })
+  await page.setContent(
+    picture.html.replace('<style>', () => `${fonts}<style>`),
+  )
+  await loadFonts(page, picture.file)
+  await page.evaluate(FIT_NAME)
+  const file = path.join(folder, picture.file)
+  mkdirSync(path.dirname(file), { recursive: true })
+  await page.screenshot({ path: file, type: 'png' })
+}
+
+/**
  * Draws the pictures with one Chrome tab.
  * @param {Picture[]} pictures What to draw.
  * @returns {Promise<void>} Once every file is written.
@@ -87,21 +159,7 @@ async function draw(pictures) {
   await using browser = await launch({ executablePath: chromePath() })
   const page = await browser.newPage()
   for (const [index, picture] of pictures.entries()) {
-    await page.setViewport({
-      width: picture.width,
-      height: picture.height,
-      deviceScaleFactor: SCALE,
-    })
-    await page.setContent(
-      picture.html.replace('<style>', () => `${fonts}<style>`),
-    )
-    await page.evaluate(async () => {
-      await globalThis.document.fonts.ready
-    })
-    await page.evaluate(FIT_NAME)
-    const file = path.join(PUBLIC, picture.file)
-    mkdirSync(path.dirname(file), { recursive: true })
-    await page.screenshot({ path: file, type: 'png' })
+    await drawPicture(page, picture, fonts)
     if ((index + 1) % 100 === 0) {
       process.stdout.write(`${index + 1}/${pictures.length}\n`)
     }

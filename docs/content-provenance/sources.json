@@ -22402,6 +22402,36 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=723065",
       "contentSha256": "e197d59507393562f3e6ebbc4c77343f89c8c9076b6d85454d0d7b9c9fcd1fe5"
     },
+    "got-en-First_Builder-676675.json": {
+      "locale": "en",
+      "title": "First Builder",
+      "revision": 676675,
+      "revisionDate": "2024-04-17T23:43:03Z",
+      "url": "https://gameofthrones.fandom.com/wiki/First_Builder",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=676675",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=676675",
+      "contentSha256": "7ab9f5f1fde35a3a62fb58555ea860d528a26371c89129e5d16c9a04210e1e5e"
+    },
+    "got-en-First_Ranger-735950.json": {
+      "locale": "en",
+      "title": "First Ranger",
+      "revision": 735950,
+      "revisionDate": "2026-05-16T14:14:25Z",
+      "url": "https://gameofthrones.fandom.com/wiki/First_Ranger",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=735950",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735950",
+      "contentSha256": "efe4298ef322e956eba7ea67ca19c7e28293062bcea7f6f857cd2626a75d367b"
+    },
+    "got-en-First_Steward-676679.json": {
+      "locale": "en",
+      "title": "First Steward",
+      "revision": 676679,
+      "revisionDate": "2024-04-17T23:45:10Z",
+      "url": "https://gameofthrones.fandom.com/wiki/First_Steward",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=676679",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=676679",
+      "contentSha256": "c00aab7e9fb567e04afa8b0a5347dae982833e7849fdaf3815117c4c5c0faeca"
+    },
     "got-en-First_of_His_Name-740194.json": {
       "locale": "en",
       "title": "First of His Name",
@@ -22612,6 +22642,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=716052",
       "contentSha256": "e97d2c88a86aa6d8241164e743b01449f50727a1a58ac7397dff591aaa2e51ac"
     },
+    "got-en-Grand_Maester-726973.json": {
+      "locale": "en",
+      "title": "Grand Maester",
+      "revision": 726973,
+      "revisionDate": "2026-02-02T04:01:03Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Grand_Maester",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=726973",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=726973",
+      "contentSha256": "81eb3a24597eab3d156010c4449b966ffc0461e86f2f60b018861ceab7a85034"
+    },
     "got-en-Great_Masters-744838.json": {
       "locale": "en",
       "title": "Great Masters",
@@ -22761,6 +22801,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=735718",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735718",
       "contentSha256": "31439b92ed5441640f9f76b67d5c174c94ab88187c23b5038f83d68c220a9fba"
+    },
+    "got-en-Hand_of_the_King-749790.json": {
+      "locale": "en",
+      "title": "Hand of the King",
+      "revision": 749790,
+      "revisionDate": "2026-12-13T14:27:28Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Hand_of_the_King",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=749790",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749790",
+      "contentSha256": "0245cf7b3d66b53b2ae641265d26fc869ac3cdce387e887a34131ac0efdf4fc9"
     },
     "got-en-Harald_Karstark-728202.json": {
       "locale": "en",
@@ -23092,6 +23142,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735437",
       "contentSha256": "270a1dfb2fff95922e7e440dc9a89997a2ebf1592f5b47be694a64e107024d20"
     },
+    "got-en-House_Tyrell-743871.json": {
+      "locale": "en",
+      "title": "House Tyrell",
+      "revision": 743871,
+      "revisionDate": "2026-07-17T11:08:02Z",
+      "url": "https://gameofthrones.fandom.com/wiki/House_Tyrell",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=743871",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=743871",
+      "contentSha256": "6a204c6b1733b1dea46030e9fcb72a0427d6c1e26c54d8eb56c4922241d9db82"
+    },
     "got-en-House_of_Black_and_White-740205.json": {
       "locale": "en",
       "title": "House of Black and White",
@@ -23221,6 +23281,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728191",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728191",
       "contentSha256": "f7382c25c8d0f074258d06f1808ce60842137aa31609f981daec7813a067c8e6"
+    },
+    "got-en-Jack_Bulwer-727986.json": {
+      "locale": "en",
+      "title": "Jack Bulwer",
+      "revision": 727986,
+      "revisionDate": "2026-02-05T04:38:22Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Jack_Bulwer",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=727986",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=727986",
+      "contentSha256": "9f93036d479d807b396df33f8b43cd6c826ec77d1738776315e0f39c88f799d1"
     },
     "got-en-Jade_Sea-658767.json": {
       "locale": "en",
@@ -23461,6 +23531,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=740307",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740307",
       "contentSha256": "d0a5b516c8deb9188bc1a28458bd5043bd743088a2ec4716042d9b5a2237e04a"
+    },
+    "got-en-King_of_the_Andals_and_the_Rhoynar_and_the_First_Men-747938.json": {
+      "locale": "en",
+      "title": "King of the Andals and the Rhoynar and the First Men",
+      "revision": 747938,
+      "revisionDate": "2026-08-13T09:56:38Z",
+      "url": "https://gameofthrones.fandom.com/wiki/King_of_the_Andals_and_the_Rhoynar_and_the_First_Men",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=747938",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=747938",
+      "contentSha256": "3aa08e6310b8ce6068acfecfc1a8f07b062213074b99b31873ac103ed03e9d48"
     },
     "got-en-Kingsgrave-684358.json": {
       "locale": "en",
@@ -23762,6 +23842,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=739859",
       "contentSha256": "ccdcc3c41d3f71afa9bd054abf4b5342e9b24b99e56bdbe765356bd11da1a2e5"
     },
+    "got-en-Lord_Commander_of_the_Night's_Watch-726974.json": {
+      "locale": "en",
+      "title": "Lord Commander of the Night's Watch",
+      "revision": 726974,
+      "revisionDate": "2026-02-02T04:01:09Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Lord_Commander_of_the_Night's_Watch",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=726974",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=726974",
+      "contentSha256": "1bd6652a4d07abd53e2b27f9114d064a199688fab2da09e98f6d17a40caae55e"
+    },
     "got-en-Lord_Harroway's_Town-706036.json": {
       "locale": "en",
       "title": "Lord Harroway's Town",
@@ -23771,6 +23861,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=706036",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=706036",
       "contentSha256": "918b6f0d920dda42a5d0c97f6da5181fe93a524155556f718c518a2d28029386"
+    },
+    "got-en-Lord_Paramount-745065.json": {
+      "locale": "en",
+      "title": "Lord Paramount",
+      "revision": 745065,
+      "revisionDate": "2026-07-27T08:44:36Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Lord_Paramount",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=745065",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=745065",
+      "contentSha256": "0d0baeabe3b390af2b82e2e3ee198a9c1010fff06d898bb70c2f6fa6eed4c710"
     },
     "got-en-Lord_Snow-740188.json": {
       "locale": "en",
@@ -23791,6 +23891,26 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=749203",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749203",
       "contentSha256": "4f074dc71a9fbbd8a20e94bcba7b5e88897beabbbdb0307828d7b2a48a6af565"
+    },
+    "got-en-Lord_of_Storm's_End-726972.json": {
+      "locale": "en",
+      "title": "Lord of Storm's End",
+      "revision": 726972,
+      "revisionDate": "2026-02-02T04:00:58Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Lord_of_Storm's_End",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=726972",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=726972",
+      "contentSha256": "139ea4c59e73dfbb8c211bb57605da68873131b73d40ca8b2b6a6c4452189f50"
+    },
+    "got-en-Lord_of_Winterfell-717470.json": {
+      "locale": "en",
+      "title": "Lord of Winterfell",
+      "revision": 717470,
+      "revisionDate": "2026-01-02T00:35:01Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Lord_of_Winterfell",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=717470",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=717470",
+      "contentSha256": "b9c51e4d95261f16eb8bb928d49c15a6f88c47ce2cce0d8a84bf64e1ab4b963d"
     },
     "got-en-Lordsport-724048.json": {
       "locale": "en",
@@ -24041,6 +24161,46 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728167",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728167",
       "contentSha256": "60c2a091dc3423f588c158bfc3e3ac2c7711d35a0547ff2efa1a6efd7deb3bfe"
+    },
+    "got-en-Master_of_Coin-743390.json": {
+      "locale": "en",
+      "title": "Master of Coin",
+      "revision": 743390,
+      "revisionDate": "2026-07-13T04:18:32Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Master_of_Coin",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=743390",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=743390",
+      "contentSha256": "ce4521473d0cec76df5096effd119b4c5c1d6bf74dff302aee6fa315eaee7c56"
+    },
+    "got-en-Master_of_Laws-666282.json": {
+      "locale": "en",
+      "title": "Master of Laws",
+      "revision": 666282,
+      "revisionDate": "2024-02-18T09:54:40Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Master_of_Laws",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=666282",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=666282",
+      "contentSha256": "391c317cf4e7bddeb39aa2069bebbe10f89c1b5101cf3ee7db83987b91495100"
+    },
+    "got-en-Master_of_Ships-748551.json": {
+      "locale": "en",
+      "title": "Master of Ships",
+      "revision": 748551,
+      "revisionDate": "2026-09-02T08:17:36Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Master_of_Ships",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=748551",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748551",
+      "contentSha256": "608200f14710d432f95ff2c81e99108fb5e18b2ec19100855423cd54be2e6ee0"
+    },
+    "got-en-Master_of_Whisperers-742174.json": {
+      "locale": "en",
+      "title": "Master of Whisperers",
+      "revision": 742174,
+      "revisionDate": "2026-07-06T03:43:50Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Master_of_Whisperers",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=742174",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=742174",
+      "contentSha256": "58fd9191780f1a9963f278193b471af6fd733e090849a29cf373b42779f4b6ee"
     },
     "got-en-Matthos_Seaworth-728423.json": {
       "locale": "en",
@@ -39942,6 +40102,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=16400",
       "contentSha256": "cf4d95dfe5a97ec943567acc4e3b1a741d6db45728ff2e91abf4b62c90b94311"
     },
+    "iaf-en-Hand_of_the_King-23436.json": {
+      "locale": "en",
+      "title": "Hand of the King",
+      "revision": 23436,
+      "revisionDate": "2019-08-13T17:28:00Z",
+      "url": "https://iceandfire.fandom.com/wiki/Hand_of_the_King",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=23436",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=23436",
+      "contentSha256": "aefa362f4f928f332cbef0f8f8043d5c7f1d3e8099425aca79dd1979130d4d84"
+    },
     "iaf-en-Hardhome-25583.json": {
       "locale": "en",
       "title": "Hardhome",
@@ -40152,6 +40322,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27434",
       "contentSha256": "6e4de37b95327093167837576982bbcc8ea85694a5fc43bfd25d79f8a1430c8f"
     },
+    "iaf-en-House_Lannister-25682.json": {
+      "locale": "en",
+      "title": "House Lannister",
+      "revision": 25682,
+      "revisionDate": "2022-09-03T14:51:51Z",
+      "url": "https://iceandfire.fandom.com/wiki/House_Lannister",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=25682",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=25682",
+      "contentSha256": "9a6f6533fdb59ed88668609383e13677cc3efd50cda4be58fe5c0c8ba84a54d3"
+    },
     "iaf-en-House_Merryweather-25052.json": {
       "locale": "en",
       "title": "House Merryweather",
@@ -40311,6 +40491,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=26530",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=26530",
       "contentSha256": "ec4348f337b56719078ee6f433f8de7a879a2a4e3ac8559b68e317e7322c4a22"
+    },
+    "iaf-en-Jack_Bulwer-16240.json": {
+      "locale": "en",
+      "title": "Jack Bulwer",
+      "revision": 16240,
+      "revisionDate": "2016-05-26T15:32:09Z",
+      "url": "https://iceandfire.fandom.com/wiki/Jack_Bulwer",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=16240",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=16240",
+      "contentSha256": "f691c4845d1f3dbb52fc43f733ac411148631e4190eea5da5dc576b2ad3216e5"
     },
     "iaf-en-Jade_Sea-10792.json": {
       "locale": "en",
@@ -40632,6 +40822,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27334",
       "contentSha256": "af5ddc745020cffa82079243ccce6b9f7a8aeb26196375df7a669a38f3b3917b"
     },
+    "iaf-en-Lord_Paramount-26184.json": {
+      "locale": "en",
+      "title": "Lord Paramount",
+      "revision": 26184,
+      "revisionDate": "2022-11-01T18:46:42Z",
+      "url": "https://iceandfire.fandom.com/wiki/Lord_Paramount",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=26184",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=26184",
+      "contentSha256": "9a0f0cd048a431b0f3f0211dc7a83d50920225f9595f6d61d3778dd48ec55cdc"
+    },
     "iaf-en-Lords_Declarant-20461.json": {
       "locale": "en",
       "title": "Lords Declarant",
@@ -40811,6 +41011,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=26963",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=26963",
       "contentSha256": "633e75279479c9958c42895a8aad7e5c9ed02132af4c43685b0c30b140bdee71"
+    },
+    "iaf-en-Master_of_Laws-27357.json": {
+      "locale": "en",
+      "title": "Master of Laws",
+      "revision": 27357,
+      "revisionDate": "2025-05-13T18:45:44Z",
+      "url": "https://iceandfire.fandom.com/wiki/Master_of_Laws",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27357",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27357",
+      "contentSha256": "08a56befcccbdeb65db4bc2402c5a961d6ac2883832639103111504d7c8383e7"
     },
     "iaf-en-Meera_Reed-26589.json": {
       "locale": "en",
@@ -42091,6 +42301,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=25356",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=25356",
       "contentSha256": "eaa29235113a115523e80fb677b9f88d9057b1f741c3cac1042280c61e85adb0"
+    },
+    "iaf-en-Tyrion_III_-_A_Game_of_Thrones-24728.json": {
+      "locale": "en",
+      "title": "Tyrion III - A Game of Thrones",
+      "revision": 24728,
+      "revisionDate": "2021-04-05T19:59:21Z",
+      "url": "https://iceandfire.fandom.com/wiki/Tyrion_III_-_A_Game_of_Thrones",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=24728",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24728",
+      "contentSha256": "ce6a65945b02bc51f38ab426239f387bc1125587f4d8fc853acb233aa07aef5b"
     },
     "iaf-en-Tyrion_IV_-_A_Game_of_Thrones-23304.json": {
       "locale": "en",

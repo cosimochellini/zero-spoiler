@@ -48,20 +48,8 @@ const EGG_OVER_ISLAND = 'translate(40 -12) scale(0.5)'
 const S_HAWK_SLANT = 'rotate(32 80 100)'
 /** The slant Pythagoras's key lies at, its bow up and to the left. */
 const PYTHAGORAS_KEY = 'rotate(-40 80 100)'
-/** The tilt of Mars's globe on its axis. */
-const MARS_TILT = 'rotate(-23 80 90)'
-/** Ginny's joint of meat, enlarged by a quarter toward the top left. */
-const GINNY_MEAT = 'translate(-20 -20) scale(1.25)'
 /** The slant Nusjuro's katana lies at. */
 const NUSJURO_KATANA = 'rotate(-24 80 100)'
-/** One bearded ear of Ju Peter's wheat, and the beard on it. */
-const WHEAT_EAR = 'M80 60 q-7 -12 0 -34 q7 22 0 34'
-const WHEAT_AWNS = 'M76 36 l-8 -8 M84 36 l8 -8 M75 46 l-8 -8 M85 46 l8 -8'
-/** The two side ears, fanned out from the binding. */
-const WHEAT_LEFT = 'rotate(-36 80 118)'
-const WHEAT_RIGHT = 'rotate(36 80 118)'
-/** The slant Garling's sword lies at, the pommel up and to the right. */
-const GARLING_SWORD = 'rotate(-50 80 100)'
 /** The lunarian flame on a Seraphim's back, as S-Bear's first drawing has it. */
 const LUNARIAN_FLAME =
   'M116 106 C134 108 148 96 150 76 C145 84 140 86 136 86 C142 72 140 58 132 46 C132 60 126 68 120 70 C122 62 120 56 116 52 C118 66 116 76 114 84'
@@ -145,25 +133,6 @@ const LILITH_SUNNY: Stroke[] = [
     role: 'soft',
   },
   { d: 'M116 78 V66 H134 V78', role: 'soft' },
-]
-
-/**
- * One fist of the Vegaforce-01 in 3/4, as the accent: the front of the
- * fingers with their joints in soft, the thumb across them, the side face
- * showing its thickness and hatched, and the thin metal bar of the forearm
- * under it, ringed.
- */
-const LILITH_FIST: Stroke[] = [
-  {
-    d: 'M50 102 H104 Q110 102 110 108 V130 Q110 136 104 136 H56 Q50 136 50 130 Z',
-    role: 'accent',
-  },
-  { d: 'M110 106 L120 100 V128 Q120 134 110 136' },
-  { d: 'M64 102 V118 M78 102 V118 M92 102 V118', role: 'soft' },
-  { d: 'M50 120 H84 q6 0 6 6 q0 6 -6 6 H54' },
-  { d: 'M112 116 l6 -4 M112 128 l6 -4', role: 'ambient' },
-  { d: 'M70 136 V160 M90 136 V160' },
-  { d: 'M70 146 Q80 150 90 146', role: 'soft' },
 ]
 
 /**
@@ -253,30 +222,6 @@ const YORK_PLATE: Stroke[] = [
     d: 'M100 108 L122 88 M106 112 L128 92 M122 88 q-4 -8 2 -10 q6 -1 6 6 q6 -1 7 5 q-1 6 -7 4',
   },
   { d: 'M96 155 l6 -4 M110 154 l6 -4', role: 'ambient' },
-]
-
-/**
- * Saturn's square black hat in 3/4, low and wide, flat on top with softened
- * corners, the band in soft, and hatched because it is black.
- */
-const SATURN_HAT: Stroke[] = [
-  {
-    d: 'M34 94 Q32 92 36 91 L78 84 Q80 83.5 82 84 L124 91 Q128 92 126 94 L82 103 Q80 104 78 103 Z',
-  },
-  { d: 'M34 94 V108 Q34 112 38 113.5 Q58 119 80 119 V103' },
-  { d: 'M80 119 Q102 119 122 113.5 Q126 112 126 108 V94' },
-  { d: 'M34 104 Q58 114 80 114 Q102 114 126 104', role: 'soft' },
-  {
-    d: 'M38 106 l8 -6 M44 115 l14 -10 M60 118 l14 -10 M86 118 l14 -10 M104 115 l14 -10 M64 92 l12 -6 M88 96 l12 -6',
-    role: 'ambient',
-  },
-]
-
-/** Saturn's walking cane lying in front of the hat, the round grip as the accent. */
-const SATURN_CANE: Stroke[] = [
-  { d: 'M24 176 L132 152 M25.5 182 L133.5 158' },
-  { d: 'M24 176 L25.5 182' },
-  { d: 'M133 151 c4 -12 26 -10 26 4 c0 12 -16 14 -24 6', role: 'accent' },
 ]
 
 /**
@@ -418,7 +363,49 @@ const ALPHA_GLASSES: Stroke[] = [
   shadow(42, 176, 32),
 ]
 
-/** The drawings of the records filed in the egghead stretch of the route. */
+const VEGAPUNK_HEAD: Stroke[] = [
+  {
+    d: 'M45 42C30 4 65 6 80 13C101 2 128 15 115 42Q80 49 45 42Z',
+    role: 'accent',
+  },
+  { d: 'M80 13Q85 4 100 4Q96 14 80 13ZM74 45V62M86 45V62' },
+  {
+    d: 'M34 66Q80 57 126 66L122 103Q139 89 138 110Q136 124 120 122L112 145Q80 166 48 145L40 122Q22 124 22 107Q23 92 38 102Z',
+  },
+  {
+    d: 'M36 77Q10 67 6 91L20 85L12 107L26 99M125 74L150 68L141 85L156 96L135 98',
+  },
+  {
+    d: 'M69 114C47 108 50 129 19 132Q45 155 79 134Q111 153 143 130C115 132 112 108 91 114',
+  },
+  { d: 'M69 114C63 94 96 92 91 114Q81 126 69 114Z' },
+  {
+    d: 'M47 29L54 40M54 26L63 41M64 32L69 41M43 72L46 90M50 71L52 82M33 135L55 128M123 136L108 129',
+    role: 'soft',
+  },
+]
+
+const JAYGARCIA_SATURN_HEAD: Stroke[] = [
+  { d: 'M39 54L41 15Q80 8 119 15L122 54Q76 47 39 54Z', role: 'accent' },
+  {
+    d: 'M41 54C6 52 15 91 33 76Q3 81 20 106Q4 128 35 133L47 121M120 54C153 53 148 90 127 77Q155 82 141 107Q156 133 122 133L113 120',
+  },
+  {
+    d: 'M43 54L39 93L52 114M117 53L121 93L108 111M107 53L89 92L114 66M73 77L66 102Q79 110 93 100L87 78',
+  },
+  { d: 'M67 100Q49 93 30 134Q55 134 80 114Q105 134 131 134Q114 94 93 100' },
+  { d: 'M39 134Q32 162 56 158Q63 180 81 171Q101 181 108 158Q133 158 120 134' },
+  {
+    d: 'M47 22L49 45M54 21L56 44M62 21L63 39M27 64Q34 61 34 68M22 94Q31 88 34 96M133 89Q143 95 132 102M51 140L58 151M65 131L73 160M88 134L86 162M104 137L102 151',
+    role: 'soft',
+  },
+]
+
+const SATURN_HORNED: Stroke[] = [
+  ...JAYGARCIA_SATURN_HEAD,
+  { d: 'M35 55Q5 55 12 7Q16 32 38 35M124 55Q153 55 149 7Q143 32 122 35' },
+]
+
 export const eggheadArt = {
   // The cracked laboratory on its cloud before the Frontier Dome appears (1090).
   'egghead': [
@@ -444,31 +431,7 @@ export const eggheadArt = {
     ...EGGHEAD_ISLAND_SEA,
   ],
 
-  // The apple core on its shaft that stands on Vegapunk's sliced head, set
-  // apart as an object, as he is first met at 1096: the red top of the apple
-  // with its cut rim, the stem and leaf as the accent, the core
-  // bitten down to a narrow waist under it with a seed pocket in its flesh, the far side
-  // hatched, and the shaft that is driven into his head. No head.
-  'vegapunk': [
-    { d: 'M38 90 C32 58 60 44 80 54 C100 44 128 58 122 90' },
-    { d: ellipse(80, 90, 42, 9) },
-    { d: 'M52 68 q8 -10 18 -10', role: 'soft' },
-    { d: 'M80 54 C80 46 82 40 86 36', role: 'accent' },
-    { d: 'M86 36 q16 -8 22 4 q-14 8 -22 -4z', role: 'accent' },
-    { d: 'M106 64 l8 -5 M110 76 l8 -5', role: 'ambient' },
-    {
-      d: 'M48 96 q8 0 10 6 q6 2 6 8 q4 4 4 10 q2 6 4 12 M112 96 q-8 0 -10 6 q-6 2 -6 8 q-4 4 -4 10 q-2 6 -4 12',
-    },
-    { d: 'M62 102 q12 4 12 20 q-10 -6 -12 -20', role: 'soft' },
-    {
-      d: 'M66 106 q4 2 3 6 q-4 -2 -3 -6 M69 114 q4 2 3 6 q-4 -2 -3 -6',
-      role: 'soft',
-    },
-    { d: 'M94 110 l6 -4 M90 122 l5 -4', role: 'ambient' },
-    { d: ellipse(80, 132, 8, 2.5), role: 'soft' },
-    { d: 'M77 134.5 V172 L80 178 L83 172 V134.5' },
-    shadow(80, 188, 24),
-  ],
+  'vegapunk': [...VEGAPUNK_HEAD, shadow(80, 188, 47)],
 
   // Shaka's helmet seen from the side, as it first shows at 1091: the black
   // dome hatched on the far side, the edge of the face plate, the band
@@ -493,13 +456,20 @@ export const eggheadArt = {
     shadow(82, 178, 50),
   ],
 
-  // One fist of the Vegaforce-01, her giant robot, rising out of the sea
-  // with the Sunny held on it, as she carries the ship up to the Labophase
-  // (ch. 1064, ep. 1094; the robot first lifts the ship out of the water at
-  // 1090): the fist as the accent, in 3/4, and the Sunny side on above it.
-  // No helmet: she wears hers only in the cockpit. Wrecked at 1126, in
-  // `eggheadRedrawn`.
-  'lilith': [...LILITH_SUNNY, ...LILITH_FIST, ...SEA],
+  'lilith': [
+    {
+      d: 'M31 127L11 131L24 96L9 99L24 61L11 64Q31 20 73 24L61 10Q133 18 132 61L148 52L136 94L150 113L123 108L141 133L108 126',
+    },
+    {
+      d: 'M43 104L55 126L83 143L113 121L121 72M94 80L116 74Q107 96 94 80M83 94L79 103M68 113Q89 131 103 107Z',
+    },
+    {
+      d: 'M90 34Q94 86 34 113L53 79L29 90L59 50M91 46L115 65M25 121L39 167L78 176L68 140M133 132L120 165L91 175L99 140',
+      role: 'accent',
+    },
+    { d: 'M101 80V85M64 49L47 67M45 144L54 157M110 156L119 141', role: 'soft' },
+    shadow(80, 188, 46),
+  ],
 
   // Her serpent earring, the same as Hancock's, with her lunarian flame
   // behind it, as she wears it from her first appearance (1087). Her
@@ -641,132 +611,112 @@ export const eggheadArt = {
     },
   ],
 
-  // Her plate heaped with food, a joint of meat sticking out of it and a bone
-  // she has already picked clean beside the plate: she eats for all the
-  // satellites from her first appearance (1095). Her pistol across the plate
-  // from 1111 and the World Government's emblem from 1123, in
-  // `eggheadRedrawn`.
   'york': [
-    ...YORK_PLATE,
     {
-      d: 'M14 172 L46 164 M14 172 q-7 -1 -6 -6 q2 -4 7 -1 M14 172 q-4 6 -8 3 M46 164 q2 -6 7 -4 q3 4 -2 7 q5 3 1 6 q-5 1 -6 -5',
+      d: 'M20 167Q3 147 22 119T22 76Q21 12 81 17Q145 14 137 84Q128 105 145 123T138 168M36 86Q31 132 81 145Q127 134 124 86',
     },
-    shadow(80, 166, 58),
+    {
+      d: 'M33 87L59 44L56 68L82 39L108 69L104 50L129 86M46 81Q58 67 69 83M92 83Q104 68 115 80M79 91L84 96',
+    },
+    {
+      d: 'M44 103Q84 118 117 101Q83 165 44 103Z M56 116Q79 125 105 115',
+      role: 'accent',
+    },
+    {
+      d: 'M44 92h2M53 98h2M61 91h2M100 92h2M111 98h2M118 90h2M34 130Q47 141 32 156M125 130Q111 149 130 159M54 141L51 161L79 172L109 161L104 140',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
-  // His square black hat and his walking cane, the grip as the accent: he
-  // has both from his first appearance (151) and on the way to Egghead
-  // (1105). His human-beast form at 1128 and his death at 1155, in
-  // `eggheadRedrawn`.
-  'jaygarcia-saturn': [...SATURN_HAT, ...SATURN_CANE, shadow(80, 132, 50)],
+  'jaygarcia-saturn': [...JAYGARCIA_SATURN_HEAD, shadow(80, 188, 47)],
 
-  // A joint of meat on the bone with a bite taken out of it, the bite as the
-  // accent: she has one when she first turns up beside Ivankov, biting it in
-  // her debut panel (ch. 1095 p. 15, boxed "Slave Jinny") and holding it up
-  // under the caption "Emporio Ivankov and Ginny, slaves" (ep. 1129,
-  // 21:13). In 3/4: the meat's cut end round the bone in soft, a fold and a
-  // light along its top, its underside hatched, the bone ending in a
-  // knuckle. Her grave from 1132, in `eggheadRedrawn`.
   'ginny': [
     {
-      d: 'M44 120 C38 92 60 72 84 74 C92 72 96 76 98 80 q-6 4 -4 10 q-6 4 -2 10 q-6 4 -2 10 C102 112 98 118 92 122 C76 132 50 134 44 120 Z',
-      transform: GINNY_MEAT,
+      d: 'M16 126L23 94L6 102L21 66L9 70L39 34L27 27L69 25L84 9L90 25L137 32L124 43L151 73L136 71L152 112L128 101L139 135L111 126M32 97Q36 142 80 149Q125 141 128 97',
     },
     {
-      d: 'M98 80 q-6 4 -4 10 q-6 4 -2 10 q-6 4 -2 10',
+      d: 'M28 82L55 52L51 74L77 45L93 70L99 52L129 83M42 89Q52 72 66 87M95 87Q106 72 119 89M42 100h2M50 95h2M59 101h2M103 101h2M111 96h2M119 100h2',
+    },
+    {
+      d: 'M49 109Q81 116 111 108Q83 165 49 109Z M58 119H73V112M85 112V119H103',
       role: 'accent',
-      transform: GINNY_MEAT,
     },
     {
-      d: 'M56 100 q10 -10 22 -8 M54 114 q10 4 20 0',
+      d: 'M68 130Q82 124 94 130M60 145L51 159L31 167M99 145L108 159L131 168M57 161Q80 180 104 161',
       role: 'soft',
-      transform: GINNY_MEAT,
     },
-    { d: 'M58 84 q10 -6 20 -4', role: 'soft', transform: GINNY_MEAT },
-    {
-      d: 'M52 126 l8 -6 M64 128 l10 -8 M80 124 l8 -6',
-      role: 'ambient',
-      transform: GINNY_MEAT,
-    },
-    {
-      d: ellipse(97, 115, 6, 9),
-      role: 'soft',
-      transform: `${GINNY_MEAT} rotate(-50 97 115)`,
-    },
-    { d: 'M94 118 L124 142 M100 112 L130 136', transform: GINNY_MEAT },
-    {
-      d: 'M124 142 q-4 8 4 10 q6 2 8 -4 q8 0 8 -8 q-2 -6 -10 -4 q0 -6 -8 -4',
-      transform: GINNY_MEAT,
-    },
-    { d: 'M130 146 q4 -2 6 -6', role: 'soft', transform: GINNY_MEAT },
-    shadow(84, 180, 54),
+    shadow(80, 188, 46),
   ],
 
-  // A globe tilted on its stand: a title emblem, not an object he holds. It
-  // stands for Warrior God of Environment, the title he is named with at
-  // ch. 1086 / ep. 1120. The equator is the accent, a meridian in soft, the
-  // half ring that holds it, and its night side hatched. His Itsumade form
-  // takes its place at 1144, in `eggheadRedrawn`.
   'marcus-mars': [
-    { d: circle(80, 90, 44) },
-    { d: ellipse(80, 90, 44, 12), role: 'accent', transform: MARS_TILT },
-    { d: ellipse(80, 90, 18, 44), role: 'soft', transform: MARS_TILT },
     {
-      d: 'M98 52 l10 -2 M106 64 l14 -4 M110 78 l12 -4 M112 94 l10 -4 M110 110 l10 -5 M102 124 l12 -7',
-      role: 'ambient',
+      d: 'M16 154Q29 118 29 62Q31 14 80 13Q135 16 132 73L145 154L117 136M45 77Q45 32 80 28Q119 37 114 87L102 111',
     },
-    { d: 'M59.7 42.1 A52 52 0 0 0 100.3 137.9' },
-    { d: 'M100.3 137.9 Q96 150 80 150 V166' },
-    { d: 'M54 170 a26 6 0 0 0 52 0 a26 6 0 0 0 -52 0' },
-    shadow(80, 186, 34),
+    {
+      d: 'M48 65L72 75L54 74M90 75L114 65L99 75M79 72L70 96L85 97M54 50H105M59 58H101',
+    },
+    {
+      d: 'M80 104Q52 92 35 149L57 127L61 163L71 150L80 178L99 150L104 127L127 148Q112 97 80 104Z',
+      role: 'accent',
+    },
+    {
+      d: 'M70 116L91 115M80 126V154M39 69L32 124M121 71L130 123M55 82L66 85M95 84L105 81',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
-  // A pair of scales in 3/4: a title emblem, not an object he holds. It
-  // stands for Warrior God of Justice, the title he is named with at
-  // ch. 1086 / ep. 1120. The beam is the accent, tipped toward the near pan,
-  // which hangs lower and larger, the undersides of the pans hatched. His
-  // Fengxi form takes its place at 1144, in `eggheadRedrawn`.
   'topman-warcury': [
-    { d: 'M80 44 V160' },
-    { d: 'M76 44 L80 38 L84 44 L80 50 Z', role: 'soft' },
-    { d: 'M36 62 L126 76', role: 'accent' },
-    { d: 'M36 62 L24 104 M36 62 L48 104', role: 'soft' },
-    { d: 'M126 76 L106 120 M126 76 L146 120', role: 'soft' },
-    { d: 'M22 104 q14 10 28 0 M22 104 h28' },
-    { d: 'M102 120 q24 18 48 0 M102 120 a24 6 0 0 0 48 0' },
-    { d: 'M110 128 l6 -4 M124 132 l8 -6', role: 'ambient' },
-    { d: 'M30 110 l6 -4', role: 'ambient' },
     {
-      d: 'M56 160 a24 6 0 0 0 48 0 a24 6 0 0 0 -48 0 M56 160 v6 a24 6 0 0 0 48 0 v-6',
+      d: 'M24 100Q8 23 78 19Q147 21 136 101M30 134Q80 184 131 133M29 79L66 92L53 94M94 92L131 79L109 94',
     },
-    shadow(80, 182, 34),
+    {
+      d: 'M68 92Q46 109 79 115Q111 109 91 92M39 71L67 79M93 79L119 69M52 52Q80 45 110 52',
+    },
+    {
+      d: 'M65 112Q33 103 5 151Q52 152 80 121Q111 152 155 151Q127 105 95 112M69 118Q51 133 27 141M92 118Q109 134 134 141',
+      role: 'accent',
+    },
+    {
+      d: 'M86 33a5 4 0 1 0 10 0a5 4 0 1 0 -10 0M101 41h4M31 105h6M42 101h3M50 154L34 174M108 155L124 174',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
-  // His katana alone, half drawn: he always keeps it in his hand, from his
-  // first appearance (151) to Egghead, where his record opens at 1120. His
-  // skeletal horse's foreleg is added at 1144, in `eggheadRedrawn`.
-  'ethanbaron-v-nusjuro': [...NUSJURO_SWORD, shadow(80, 176, 60)],
-
-  // A sheaf of wheat bound at its waist, the binding as the accent: a title
-  // emblem, not something he holds. It stands for Warrior God of
-  // Agriculture, the title he is named with at ch. 1086 / ep. 1120. Three
-  // bearded ears fan out on top, the stalks splay out under the binding, and
-  // the far stalks are hatched. His Sandworm form takes its place at 1144,
-  // in `eggheadRedrawn`.
-  'shepherd-ju-peter': [
-    { d: 'M72 118 L56 166 M76 118 L70 170 M84 118 L90 170 M88 118 L104 166' },
+  'ethanbaron-v-nusjuro': [
     {
-      d: 'M72 118 C70 100 62 84 50 70 M80 118 V60 M88 118 C90 100 98 84 110 70',
+      d: 'M38 87Q28 14 79 13Q132 14 121 87L130 78Q138 103 116 111L105 134L80 149L57 135L45 111Q23 100 30 79Z',
     },
-    { d: 'M70 112 Q80 118 90 112 M70 120 Q80 126 90 120', role: 'accent' },
-    { d: WHEAT_EAR },
-    { d: WHEAT_EAR, transform: WHEAT_LEFT },
-    { d: WHEAT_EAR, transform: WHEAT_RIGHT },
-    { d: `${WHEAT_AWNS} M76 54 l-7 -6 M84 54 l7 -6`, role: 'soft' },
-    { d: WHEAT_AWNS, role: 'soft', transform: WHEAT_LEFT },
-    { d: WHEAT_AWNS, role: 'soft', transform: WHEAT_RIGHT },
-    { d: 'M94 150 l6 -5 M96 162 l6 -5', role: 'ambient' },
-    shadow(80, 180, 40),
+    {
+      d: 'M47 65L70 74M92 74L115 64M78 86L67 111L84 108L80 99M61 122L99 120M62 129H94',
+    },
+    {
+      d: 'M40 87a17 17 0 1 0 34 0a17 17 0 1 0 -34 0M86 87a17 17 0 1 0 34 0a17 17 0 1 0 -34 0M74 84H86M49 85L66 88M94 88L111 85',
+      role: 'accent',
+    },
+    {
+      d: 'M56 42Q80 36 105 42M59 52H100M60 106L51 116M97 105L108 116M47 133L23 155L76 176L127 137M82 162L53 142',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
+  ],
+
+  'shepherd-ju-peter': [
+    {
+      d: 'M34 84L31 45L47 20L106 17L129 43L124 87L116 125L93 148H68L44 128Z M34 62L51 40L108 38L126 62',
+    },
+    { d: 'M46 69L71 79L54 80M91 79L117 69L106 80M79 79L73 100H86M66 119H95' },
+    {
+      d: 'M39 83L56 109Q79 98 105 109L123 84L108 126L90 140H70L50 124Z M58 113Q80 107 102 113',
+      role: 'accent',
+    },
+    {
+      d: 'M45 137L17 161L63 174L48 149M114 138L144 161L98 175L111 149M53 29L61 24M72 30L80 24M91 28L98 23',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // Her pink headphones in 3/4, as she wears them from her first appearance
@@ -984,44 +934,24 @@ export const eggheadArt = {
     { d: 'M126 144 l7 -6 M132 160 l7 -6 M136 176 l7 -6', role: 'ambient' },
     shadow(80, 194, 60),
   ],
-  // His saber in its black sheath, laid at a slant, as he carries it from
-  // his debut at 1120 (ch. 1086): the sheath and its lower face showing its
-  // thickness, hatched because it is black, its two gold bands near the
-  // mouth in soft, the round golden knuckle-bow guard as the accent with its
-  // inner edge in soft, the wrapped grip and the buttoned gold pommel. No
-  // glasses. No stages: he still carries it in his left hand as an Elder.
+  // Garling in profile. The swept hair and pointed beard make one crescent around his round glasses.
   'figarland-garling': [
-    { d: 'M2 95 H100 V105 H2 Q-4 100 2 95 Z', transform: GARLING_SWORD },
-    { d: 'M2 105 L5 109 H100 V105', transform: GARLING_SWORD },
     {
-      d: 'M8 95 l8 10 M24 95 l8 10 M40 95 l8 10 M56 95 l8 10 M72 95 l8 10',
-      role: 'ambient',
-      transform: GARLING_SWORD,
-    },
-    { d: 'M88 95 V109 M94 95 V109', role: 'soft', transform: GARLING_SWORD },
-    {
-      d: 'M100 90 h5 v20 h-5 z M105 90 l2 -2 v20 l-2 2',
-      transform: GARLING_SWORD,
+      d: 'M124 10Q18 7 21 93Q24 172 130 179Q77 155 94 119L85 109L102 105L96 85Q80 47 124 10Z',
     },
     {
-      d: 'M105 106 C116 126 140 128 150 104',
+      d: 'M93 58Q53 76 31 69M77 67L71 88Q53 72 51 98Q53 113 69 110L62 127L82 117',
+    },
+    {
+      d: 'M69 89L86 85A12 12 0 1 0 110 81A12 12 0 1 0 86 85M110 81L117 80',
       role: 'accent',
-      transform: GARLING_SWORD,
     },
+    { d: 'M55 124L51 116L39 132L10 143L47 178L70 161' },
     {
-      d: 'M107 109 C118 132 144 132 153 106',
+      d: 'M91 23Q47 31 36 58M73 40L49 59M32 98L38 110M41 109L48 119M64 138L79 154M75 132L84 148M23 145L45 166',
       role: 'soft',
-      transform: GARLING_SWORD,
     },
-    { d: 'M105 97 H146 M105 103 H146', transform: GARLING_SWORD },
-    {
-      d: 'M112 97 l4 6 M121 97 l4 6 M130 97 l4 6 M139 97 l4 6',
-      role: 'soft',
-      transform: GARLING_SWORD,
-    },
-    { d: circle(151, 100, 5), transform: GARLING_SWORD },
-    { d: dots([[156, 100]]), transform: GARLING_SWORD },
-    shadow(80, 184, 44),
+    shadow(80, 188, 49),
   ],
 
   // Her headphones in 3/4, as she wears them at 1128 (ch. 1094 pp. 7-9): the
@@ -1267,25 +1197,19 @@ export const eggheadArt = {
     shadow(80, 184, 58),
   ],
 
-  // His silhouette, as Emet remembers him at 1153 (ch. 1122), within the arc
-  // his record opens in: a wide-brimmed hat in 3/4, the near edge of the
-  // brim as the accent, the crown hatched because a silhouette is dark, and
-  // the edge of his cape blowing out behind it, hatched. His own hat, not
-  // Luffy's. No stages: his power is only told, in Vegapunk's broadcast.
   'joy-boy': [
-    { d: ellipse(70, 96, 58, 15) },
-    { d: 'M12 96 a58 15 0 0 0 116 0', role: 'accent' },
-    { d: 'M42 94 C40 64 52 54 70 54 C88 54 100 64 98 94' },
-    { d: 'M44 82 Q70 92 96 82', role: 'soft' },
     {
-      d: 'M50 76 l10 -10 M52 90 l20 -20 M68 92 l22 -22 M86 92 l12 -12',
-      role: 'ambient',
+      d: 'M43 69Q46 21 82 23Q118 24 121 66M51 83L43 99L55 96L51 111L66 104L79 119L100 105L114 110L108 96L122 99L111 81',
     },
     {
-      d: 'M104 108 C120 112 134 122 142 138 C148 152 152 164 158 172 L146 168 L148 182 L134 172 L130 186 L120 172 L110 182 C112 160 108 136 96 110',
+      d: 'M61 111Q26 115 10 167L49 149L42 176L84 155L124 171L112 142L150 156Q134 117 103 110',
     },
-    { d: 'M114 116 C124 132 128 150 126 170', role: 'soft' },
-    { d: 'M136 140 l7 -6 M140 156 l7 -6 M120 140 l6 -6', role: 'ambient' },
+    { d: 'M5 77Q71 46 155 69Q122 89 52 84Q20 83 5 77Z', role: 'accent' },
+    {
+      d: 'M46 52Q79 38 118 50M58 84L52 94M72 85L60 103M86 84L70 108M100 83L79 114M111 83L94 107M47 125L26 150M62 124L44 150M76 128L57 153M94 124L77 147M109 124L99 143',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // Its horned helmet in 3/4, missing its left horn, as it is on screen
@@ -1325,9 +1249,6 @@ export const eggheadArt = {
   ],
 } satisfies Drawings
 
-/** Vegapunk's apple core on its shaft, without the shadow under it. */
-const VEGAPUNK_APPLE = eggheadArt.vegapunk.slice(0, -1)
-
 /** Edison's plug, without its cord and its shadow. */
 const EDISON_PLUG = eggheadArt.edison.slice(0, -2)
 
@@ -1346,20 +1267,14 @@ const ATLAS_GLOVE: Stroke[] = eggheadArt.atlas
 
 /** The records of this stretch drawn again, from the episode the story changes them. */
 export const eggheadRedrawn: Redrawings = {
-  // The apple core of his first drawing toppled over onto its side, the
-  // shaft sticking out along the ground, and above it the line of a heart
-  // monitor that peaks once and runs flat. Kizaru runs him through with a
-  // sword of light as Sanji carries him off (ch. 1108 p. 12), and the
-  // monitor in his laboratory beeps on as his recorded message starts
-  // (p. 13). Episode 1142 adapts it.
   'vegapunk': [
     {
       episode: 1142,
       chapter: 1108,
       value: [
-        ...moved(VEGAPUNK_APPLE, 'translate(6 26) rotate(-78 80 110)'),
-        { d: 'M6 40 H50 L56 26 L62 52 L68 34 L72 40 H154', role: 'ambient' },
-        shadow(84, 176, 62),
+        ...VEGAPUNK_HEAD,
+        { d: 'M6 169H48L57 154L66 180L77 163L82 169H153' },
+        shadow(80, 188, 47),
       ],
     },
   ],
@@ -1527,66 +1442,28 @@ export const eggheadRedrawn: Redrawings = {
       ],
     },
   ],
-  // The same small black hat, two great ox horns grown out from under its
-  // brim, sweeping out and down and then up to points that turn in, as the
-  // accent, their outer curves hatched because they are black. The cane in
-  // front has grown with him into a long twisted stick with a lumpy knot of
-  // root for a head. He is first seen in this human-beast form on Egghead at
-  // 1128 (ch. 1094 p. 14). A Zoan form is a lasting stage, so Joy Boy's Haki
-  // forcing him out of it at 1153 changes nothing here. At 1155 (ch. 1125
-  // p. 14) Im kills him in front of the vice admirals and leaves only his
-  // bones: his hat knocked over onto its side, the cane lying where it
-  // was, a bone beside them and smoke rising. No skull, which would be a
-  // face.
+
   'jaygarcia-saturn': [
     {
       episode: 1128,
       chapter: 1094,
       value: [
-        ...SATURN_HAT,
+        ...moved(SATURN_HORNED, 'translate(21 0) scale(0.74)'),
         {
-          d: 'M36 112.5 C18 118.5 3 105 7.5 84 C10.5 70.5 19.5 60 31.5 54 C22.5 66 16.5 81 21 93 C24 100.5 30 103.5 36 102',
-          role: 'accent',
+          d: 'M50 95L15 70L5 133L21 83L43 110L20 105L9 166L29 120L53 125L38 145L44 180L50 150L75 130M108 95L145 70L155 133L139 83L117 110L140 105L151 166L131 120L107 125L122 145L116 180L110 150L85 130',
         },
-        {
-          d: 'M124 112.5 C142 118.5 157 105 152.5 84 C149.5 70.5 140.5 60 128.5 54 C137.5 66 143.5 81 139 93 C136 100.5 130 103.5 124 102',
-          role: 'accent',
-        },
-        {
-          d: 'M9.8 97.5 l6.8 -4.5 M16.5 108 l7.5 -5.2 M150.2 97.5 l-6.8 -4.5 M143.5 108 l-7.5 -5.2',
-          role: 'ambient',
-        },
-        { d: 'M14 182 C40 176 60 178 84 170 C102 164 116 162 130 155' },
-        { d: 'M15 187 C42 182 62 184 86 176 C104 170 118 168 134 161' },
-        { d: 'M14 182 L15 187' },
-        {
-          d: 'M40 180 q6 4 12 0 M74 174 q6 4 12 -1 M108 166 q6 3 11 -1',
-          role: 'soft',
-        },
-        {
-          d: 'M130 155 C130 147 136 140 144 141 C150 138 155 143 153 149 C155 155 149 160 143 158 C139 162 134 162 134 161',
-        },
-        shadow(80, 132, 50),
+        shadow(80, 188, 47),
       ],
     },
     {
       episode: 1155,
       chapter: 1125,
       value: [
-        ...moved(SATURN_HAT, 'translate(-14 34) rotate(-74 80 110)'),
-        ...SATURN_CANE,
+        ...moved(JAYGARCIA_SATURN_HEAD, 'translate(15 0) scale(0.8)'),
         {
-          d: 'M96 140 q-5 -4 -2 -8 q4 -2 6 2 L124 126 q2 -5 6 -3 q3 4 -2 7 q4 3 1 6 q-4 2 -6 -2 L104 144 q-1 5 -6 3 q-3 -3 2 -7',
+          d: 'M25 168Q9 148 11 164Q4 186 25 176L121 164Q146 180 140 159Q147 138 121 154ZM56 157Q38 143 50 131M100 149Q120 139 110 128',
         },
-        {
-          d: 'M110 100 c-8 -10 8 -18 0 -28 c-8 -10 8 -18 0 -28',
-          role: 'ambient',
-        },
-        {
-          d: 'M128 106 c-6 -8 6 -14 0 -22 c-6 -8 6 -14 0 -22',
-          role: 'ambient',
-        },
-        shadow(80, 190, 60),
+        shadow(80, 188, 47),
       ],
     },
   ],

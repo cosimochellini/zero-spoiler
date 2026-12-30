@@ -81,7 +81,7 @@ export const season1Chronicles = {
       },
     ),
     inBoth(
-      [4, 37],
+      [4, 37, 'the-belt'],
       { it: 'La cintura', en: 'The belt' },
       {
         it: 'Il khalasar arriva a Vaes Dothrak. Daenerys manda [[doreah|Doreah]] a invitare a cena il fratello [[viserys-targaryen|Viserys]]. Lui prende l’invito per un ordine e, furioso, trascina Doreah da lei. Quando Viserys la aggredisce, Daenerys lo colpisce in faccia con una pesante cintura. Poi lo avverte che, se alzerà ancora una mano su di lei, perderà le mani.',
@@ -100,7 +100,7 @@ export const season1Chronicles = {
       },
     ),
     inBoth(
-      [7, 55],
+      [7, 55, 'the-poisoned-wine'],
       { it: 'Il vino avvelenato', en: 'The poisoned wine' },
       {
         it: 'In un mercato di Vaes Dothrak un mercante di vino insiste perché Daenerys assaggi il suo vino migliore. [[jorah-mormont|Ser Jorah]] le impedisce di berlo e il mercante, che cerca di fuggire, viene catturato: il vino è avvelenato. [[drogo|Drogo]] permette a Jorah di scegliere un cavallo qualsiasi della sua mandria. Poi giura che porterà il khalasar oltre l’acqua avvelenata e conquisterà per il figlio il Trono di Spade. Il mercante lascia la città a piedi, dietro il cavallo di Daenerys.',
@@ -746,7 +746,7 @@ export const season1Chronicles = {
       },
     ),
     inBoth(
-      [7, 55],
+      [7, 55, 'the-poisoned-wine'],
       { it: 'L’acqua avvelenata', en: 'The poison water' },
       {
         it: 'A Vaes Dothrak un mercante di vino cerca di avvelenare [[daenerys-targaryen|Daenerys]], e [[jorah-mormont|ser Jorah]] le impedisce di bere. Drogo permette a Jorah di scegliere un cavallo qualsiasi della sua mandria. Poi, davanti al khalasar, giura che porterà i suoi cavalieri oltre l’acqua avvelenata, come nessun khal ha mai fatto, e che conquisterà per suo figlio il Trono di Spade.',
@@ -1262,7 +1262,7 @@ export const season1Chronicles = {
   ],
   'irri': [
     onScreen(
-      [2, 12],
+      [2, 12, 'the-moon-and-the-sun'],
       { it: 'La luna e il sole', en: 'The moon and the sun' },
       {
         it: 'Irri è una delle ancelle che servono [[daenerys-targaryen|Daenerys]] durante il viaggio verso est. Aiuta la khaleesi, sfinita, a raggiungere la tenda. Quando Daenerys chiede dei draghi, Irri risponde che sono scomparsi. Ride della storia di [[doreah|Doreah]] sulla seconda luna che si spaccò e da cui uscirono i draghi: la luna, dice, è una dea, la moglie del sole. [[jhiqui|Jhiqui]] le dà ragione, e Daenerys le manda via entrambe per restare sola con Doreah.',
@@ -1353,7 +1353,7 @@ export const season1Chronicles = {
       },
     ),
     inBoth(
-      [4, 37],
+      [4, 37, 'the-belt'],
       { it: 'Trascinata dalla khaleesi', en: 'Dragged to the khaleesi' },
       {
         it: 'A Vaes Dothrak [[daenerys-targaryen|Daenerys]] manda Doreah a invitare a cena il fratello [[viserys-targaryen|Viserys]]. Viserys prende l’invito per un ordine, si infuria e trascina Doreah dalla sorella. Lì aggredisce Daenerys, che lo colpisce con una cintura e lo avverte che, se la toccherà ancora, perderà le mani.',
@@ -1576,7 +1576,7 @@ export const season1Chronicles = {
   ],
   'jhiqui': [
     onScreen(
-      [2, 12],
+      [2, 12, 'the-moon-and-the-sun'],
       { it: 'Una dea nel cielo', en: 'A goddess in the sky' },
       {
         it: 'Jhiqui è una delle ancelle dothraki che servono [[daenerys-targaryen|Daenerys]] durante il viaggio verso est. Quando [[doreah|Doreah]] racconta alla khaleesi che i draghi sono usciti da una seconda luna spaccata, Jhiqui si schiera con [[irri|Irri]] e liquida la storia: la luna è una dea, la moglie del sole. Daenerys manda via le due ancelle e resta con Doreah.',
@@ -1851,7 +1851,7 @@ export const season1Chronicles = {
       },
     ),
     inBoth(
-      [9, 61],
+      [9, 61, 'longclaw'],
       { it: 'Lungo Artiglio', en: 'Longclaw' },
       {
         it: 'Per ringraziare Jon di avergli salvato la vita, il lord comandante [[jeor-mormont|Mormont]] gli dona Lungo Artiglio, una spada d’acciaio di Valyria. Mormont ha mandato ser [[alliser-thorne|Alliser Thorne]] ad Approdo del Re con la mano di uno dei morti, per chiedere aiuto al re. Maestro [[aemon|Aemon]] capisce che Jon è diviso tra il giuramento e la famiglia. Targaryen di nascita, Aemon rivela di essere figlio di un re e fratello di un altro, ed è rimasto alla Barriera mentre la sua casata veniva distrutta. Aemon non dirà a Jon se restare o partire: Jon deve scegliere da solo, e convivere con la scelta.',
@@ -2120,8 +2120,8 @@ export const season1Chronicles = {
       [31, 213],
       { it: 'Davanti a cinque confratelli', en: 'Before five brothers' },
       {
-        it: 'Jon è guarito dalle frecce di [[ygritte|Ygritte]]. Confida a [[samwell-tarly|Sam]] di aver sempre invidiato [[robb-stark|Robb]], ora morto, senza mai riuscire a odiarlo. Sam accompagna Jon davanti a cinque confratelli, tra cui maestro [[aemon|Aemon]], [[alliser-thorne|Alliser Thorne]], Lord Comandante facente funzione, [[othell-yarwyck|Othell Yarwyck]] e [[janos-slynt|Janos Slynt]]. Jon ammette di aver ucciso [[qhorin-halfhand|Qhorin]], come Qhorin stesso voleva, di aver vissuto con i bruti e di essere andato a letto con una di loro. Janos chiede la sua testa, e Alliser non crede a una parola di Jon. Jon li avverte che [[mance-rayder|Mance Rayder]] sta arrivando con centomila bruti. Aemon invece crede a Jon, che salva la testa.',
-        en: 'Jon has recovered from [[ygritte|Ygritte]]’s arrows. He tells [[samwell-tarly|Sam]] that he always envied [[robb-stark|Robb]], now dead, but could never hate him. Sam brings Jon before a panel of five brothers, among them Maester [[aemon|Aemon]], [[alliser-thorne|Alliser Thorne]], the acting Lord Commander, [[othell-yarwyck|Othell Yarwyck]] and [[janos-slynt|Janos Slynt]]. Jon admits that he killed [[qhorin-halfhand|Qhorin]], at Qhorin’s own wish, and that he lived with the wildlings and lay with one of them. Janos calls for Jon’s head, and Alliser does not believe a word Jon says. Jon warns them that [[mance-rayder|Mance Rayder]] is coming with a hundred thousand wildlings. Aemon believes Jon, and Jon keeps his head.',
+        it: 'Jon è guarito dalle frecce di [[ygritte|Ygritte]]. Confida a [[samwell-tarly|Sam]] di aver sempre invidiato [[robb-stark|Robb]], ora morto, senza mai riuscire a odiarlo. Sam accompagna Jon davanti a cinque confratelli, tra cui maestro [[aemon|Aemon]], [[alliser-thorne|Alliser Thorne]], Lord Comandante facente funzione, e [[janos-slynt|Janos Slynt]]. Jon ammette di aver ucciso [[qhorin-halfhand|Qhorin]], come Qhorin stesso voleva, di aver vissuto con i bruti e di essere andato a letto con una di loro. Janos chiede la sua testa, e Alliser non crede a una parola di Jon. Jon li avverte che [[mance-rayder|Mance Rayder]] sta arrivando con centomila bruti. Aemon invece crede a Jon, che salva la testa.',
+        en: 'Jon has recovered from [[ygritte|Ygritte]]’s arrows. He tells [[samwell-tarly|Sam]] that he always envied [[robb-stark|Robb]], now dead, but could never hate him. Sam brings Jon before a panel of five brothers, among them Maester [[aemon|Aemon]], [[alliser-thorne|Alliser Thorne]], the acting Lord Commander, and [[janos-slynt|Janos Slynt]]. Jon admits that he killed [[qhorin-halfhand|Qhorin]], at Qhorin’s own wish, and that he lived with the wildlings and lay with one of them. Janos calls for Jon’s head, and Alliser does not believe a word Jon says. Jon warns them that [[mance-rayder|Mance Rayder]] is coming with a hundred thousand wildlings. Aemon believes Jon, and Jon keeps his head.',
       },
     ),
     onScreen(
@@ -2647,7 +2647,7 @@ export const season1Chronicles = {
       },
     ),
     inBoth(
-      [9, 61],
+      [9, 61, 'longclaw'],
       { it: 'Il dovere e la famiglia', en: 'Duty and family' },
       {
         it: 'Aemon capisce che [[jon-snow|Jon Snow]] è diviso tra il giuramento e la famiglia. Targaryen di nascita, Aemon rivela di essere figlio di un re e fratello di un altro. Quando la sua casata fu distrutta nel sud, Aemon, già vecchio e cieco, rimase alla Barriera senza fare nulla. Per questo non dirà a Jon se restare o partire: Jon deve scegliere da solo e convivere con la scelta per il resto della vita.',
@@ -3262,7 +3262,7 @@ export const season1Chronicles = {
       },
     ),
     inBoth(
-      [9, 66],
+      [9, 66, 'before-the-great-sept'],
       { it: 'Trattenuta tra la folla', en: 'Held back in the crowd' },
       {
         it: 'Yoren è tra la folla davanti al Grande Tempio di Baelor quando [[eddard-stark|Eddard Stark]] viene portato fuori a confessare il tradimento. Re [[joffrey-baratheon|Joffrey]] ordina di decapitare Eddard. [[arya-stark|Arya]], la figlia di Eddard, cerca di farsi strada verso il padre con la spada in mano. Yoren la afferra e la tiene stretta, perché non veda l’esecuzione.',
@@ -3748,20 +3748,22 @@ export const season1Chronicles = {
     ),
   ],
   'othell-yarwyck': [
-    inBoth(
-      [7, 49],
+    inBooks(
+      [37, 49],
       { it: 'Il Primo Costruttore', en: 'The First Builder' },
       {
         it: 'Othell Yarwyck è il Primo Costruttore dei Guardiani della notte. È tra gli ufficiali presenti quando il lord comandante [[jeor-mormont|Jeor Mormont]] accoglie nei Guardiani il gruppo di reclute di [[jon-snow|Jon Snow]] e assegna gli incarichi. [[halder|Halder]] viene destinato ai costruttori di Othell.',
         en: 'Othell Yarwyck is the First Builder of the Night’s Watch. He is among the officers present when Lord Commander [[jeor-mormont|Jeor Mormont]] takes the group of recruits of [[jon-snow|Jon Snow]] into the Watch and gives out their posts. [[halder|Halder]] is sent to the builders under Othell.',
       },
     ),
+    // #2514: the show first names him here; its season 1 officer is never
+    // named on screen.
     onScreen(
-      [8, 53],
-      { it: 'I corpi nel bosco', en: 'The bodies in the woods' },
+      [37, 223],
+      { it: 'Il tunnel', en: 'The tunnel' },
       {
-        it: 'Othell accompagna [[jon-snow|Jon Snow]] e [[samwell-tarly|Samwell Tarly]] nella Foresta Stregata come testimone del loro giuramento davanti a un albero del cuore, ed è tra i primi a congratularsi con loro. Il suo gruppo trova i corpi di [[othor|Othor]] e [[jafer-flowers|Jafer Flowers]] e li riporta a Castello Nero. Othell conferma a Sam che i cadaveri non puzzano, anche se sembrano morti da settimane. Come Jon, vorrebbe bruciarli subito, ma il lord comandante [[jeor-mormont|Jeor Mormont]] vuole prima farli esaminare.',
-        en: 'Othell goes with [[jon-snow|Jon Snow]] and [[samwell-tarly|Samwell Tarly]] into the Haunted Forest to witness their vows before a heart tree, and is among the first to congratulate them. His party finds the bodies of [[othor|Othor]] and [[jafer-flowers|Jafer Flowers]] and brings them back to Castle Black. Othell agrees with Sam that the corpses do not smell, though they look weeks dead. Like Jon, he wants them burned at once, but Lord Commander [[jeor-mormont|Jeor Mormont]] wants them examined first.',
+        it: 'A una riunione dei Guardiani della notte, [[jon-snow|Jon Snow]] propone di sigillare il tunnel di Castello Nero con ghiaccio e pietre prima che arrivi l’esercito di [[mance-rayder|Mance Rayder]]. [[alliser-thorne|Alliser Thorne]], Lord Comandante facente funzione, ricorda a Jon che è un attendente e che il tunnel spetta ai costruttori, poi chiede il parere di Othell Yarwyck, il Primo Costruttore. Othell si schiera a malincuore con Alliser: i Guardiani possono difendere il tunnel.',
+        en: 'At a meeting of the Night’s Watch, [[jon-snow|Jon Snow]] proposes sealing the tunnel of Castle Black with ice and rock before the army of [[mance-rayder|Mance Rayder]] arrives. [[alliser-thorne|Alliser Thorne]], the acting Lord Commander, reminds Jon that he is a steward and that the tunnel is the builders’ charge, then asks Othell Yarwyck, the First Builder, for his view. Othell reluctantly sides with Alliser: the Watch can defend the tunnel.',
       },
     ),
     // The Wall, the fifth stage (#1869).
@@ -3962,8 +3964,8 @@ export const season1Chronicles = {
       [8, 53],
       { it: 'La mano nel bosco', en: 'The hand in the woods' },
       {
-        it: 'Jafer Flowers era un ranger del gruppo che [[benjen-stark|Benjen Stark]] ha guidato oltre la Barriera e che non è più tornato. Dopo il giuramento dei nuovi confratelli, [[ghost-direwolf|Spettro]] trova nella Foresta Stregata la mano mozzata di Jafer. Il corpo di Jafer viene trovato oltre la Barriera con quello di [[othor|Othor]], e il gruppo di [[othell-yarwyck|Othell Yarwyck]] li riporta entrambi a Castello Nero. Il lord comandante [[jeor-mormont|Jeor Mormont]] vuole che li esamini maestro [[aemon|Aemon]]. Quella notte i cadaveri si rianimano. Mentre Othor attacca Jeor, Jafer semina il caos altrove, finché non viene abbattuto e bruciato.',
-        en: 'Jafer Flowers was a ranger of the party that [[benjen-stark|Benjen Stark]] led beyond the Wall, which has not come back. After the new brothers swear their vows, [[ghost-direwolf|Ghost]] finds the severed hand of Jafer in the Haunted Forest. The body of Jafer is found beyond the Wall with that of [[othor|Othor]], and the party of [[othell-yarwyck|Othell Yarwyck]] brings both back to Castle Black. Lord Commander [[jeor-mormont|Jeor Mormont]] wants Maester [[aemon|Aemon]] to examine them. That night the corpses rise. While Othor attacks Jeor, Jafer causes trouble elsewhere until he is put down and burned.',
+        it: 'Jafer Flowers era un ranger del gruppo che [[benjen-stark|Benjen Stark]] ha guidato oltre la Barriera e che non è più tornato. Dopo il giuramento dei nuovi confratelli, [[ghost-direwolf|Spettro]] trova nella Foresta Stregata la mano mozzata di Jafer. Il corpo di Jafer viene trovato oltre la Barriera con quello di [[othor|Othor]], e i confratelli li riportano entrambi a Castello Nero. Il lord comandante [[jeor-mormont|Jeor Mormont]] vuole che li esamini maestro [[aemon|Aemon]]. Quella notte i cadaveri si rianimano. Mentre Othor attacca Jeor, Jafer semina il caos altrove, finché non viene abbattuto e bruciato.',
+        en: 'Jafer Flowers was a ranger of the party that [[benjen-stark|Benjen Stark]] led beyond the Wall, which has not come back. After the new brothers swear their vows, [[ghost-direwolf|Ghost]] finds the severed hand of Jafer in the Haunted Forest. The body of Jafer is found beyond the Wall with that of [[othor|Othor]], and the brothers bring both back to Castle Black. Lord Commander [[jeor-mormont|Jeor Mormont]] wants Maester [[aemon|Aemon]] to examine them. That night the corpses rise. While Othor attacks Jeor, Jafer causes trouble elsewhere until he is put down and burned.',
       },
     ),
     inBooks(
@@ -5950,7 +5952,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [10, 73],
+      [10, 73, 'a-new-lover'],
       { it: 'Un nuovo amante', en: 'A new lover' },
       {
         it: 'Cersei ha preso come amante il cugino [[lancel-lannister|Lancel]], lo scudiero di re [[robert-baratheon|Robert]] che gli versava il vino durante la caccia, appena fatto cavaliere. Riceve una lettera: Robb Stark ha catturato [[jaime-lannister|Jaime]]. Lancel, nudo nella sua stanza, trova la guerra emozionante, le chiede notizie e vuole sapere quale sarà la loro prossima mossa. Cersei gli dice di tacere e di tornare a letto.',
@@ -6902,7 +6904,7 @@ export const season1Chronicles = {
       },
     ),
     inBoth(
-      [2, 10],
+      [2, 10, 'news-of-bran'],
       { it: 'Notizie di Bran', en: 'News of Bran' },
       {
         it: 'Dopo la caduta di [[bran-stark|Bran Stark]], Myrcella fa colazione con la madre [[cersei-lannister|Cersei]], lo zio [[jaime-lannister|Jaime]] e il fratello [[tommen-baratheon|Tommen]]. Arriva lo zio [[tyrion-lannister|Tyrion]]. Myrcella è in pena per Bran, e Tyrion dice che il ragazzo potrebbe vivere, cosa che turba la regina e Jaime. Poi Tyrion annuncia che andrà a nord con [[benjen-stark|Benjen Stark]] e racconta che cosa vuole fare una volta lassù. Cersei si alza e porta via i figli.',
@@ -6986,7 +6988,7 @@ export const season1Chronicles = {
       },
     ),
     inBoth(
-      [2, 10],
+      [2, 10, 'news-of-bran'],
       { it: 'La colazione con lo zio', en: 'Breakfast with his uncle' },
       {
         it: 'Dopo la caduta di [[bran-stark|Bran Stark]], Tommen fa colazione con la madre [[cersei-lannister|Cersei]], lo zio [[jaime-lannister|Jaime]] e la sorella [[myrcella-baratheon|Myrcella]]. Arriva lo zio [[tyrion-lannister|Tyrion]], che dice che Bran potrebbe vivere, cosa che turba la regina e Jaime. Poi Tyrion annuncia che andrà a nord con [[benjen-stark|Benjen Stark]] e racconta che cosa vuole fare una volta lassù. Cersei si alza e porta via i figli.',
@@ -7159,7 +7161,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [10, 73],
+      [10, 73, 'a-new-lover'],
       { it: 'Nel letto della regina', en: 'In the queen’s bed' },
       {
         it: 'Lancel è appena stato fatto cavaliere ed è diventato l’amante di sua cugina, la regina [[cersei-lannister|Cersei]]. Mentre lei riceve la lettera che le annuncia la cattura di suo fratello [[jaime-lannister|Jaime]], Lancel, nudo nella sua stanza, trova la guerra emozionante. Le chiede notizie e vuole sapere quale sarà la loro prossima mossa. Cersei gli dice di tacere e di tornare a letto.',
@@ -7525,7 +7527,7 @@ export const season1Chronicles = {
       },
     ),
     inBoth(
-      [8, 51],
+      [8, 51, 'armed-with-wood-alone'],
       { it: 'Armato solo di legno', en: 'Armed with wood alone' },
       {
         it: 'Dopo l’arresto di [[eddard-stark|Eddard Stark]], il cavaliere della Guardia reale [[meryn-trant|Meryn Trant]] arriva con alcune guardie dei Lannister per prendere [[arya-stark|Arya]] durante una lezione. Syrio si mette tra lei e loro, armato solo di una spada di legno, e tiene testa alle guardie. Meryn gli spezza la spada di legno, ma Syrio continua a combattere e dice ad Arya di scappare. Lei fugge, e non vede come finisce lo scontro.',
@@ -7866,8 +7868,8 @@ export const season1Chronicles = {
       [3, 19],
       { it: 'La visitatrice segreta', en: 'The secret visitor' },
       {
-        it: 'Varys è il maestro dei sussurri nel Concilio ristretto. Sa che [[catelyn-stark|Catelyn Stark]] è giunta ad Approdo del Re in segreto, e del pugnale che ha portato con sé. Quando lei viene condotta da [[petyr-baelish|Petyr Baelish]] al castello, Varys li raggiunge, le esprime il suo dispiacere per il figlio [[bran-stark|Bran]] e chiede di vedere il pugnale. Petyr dice che era suo, finché non lo perse in una scommessa con [[tyrion-lannister|Tyrion Lannister]].',
-        en: 'Varys is the master of whisperers on the small council. He knows that [[catelyn-stark|Catelyn Stark]] has come to King’s Landing in secret, and of the dagger she has brought. When she is taken to [[petyr-baelish|Petyr Baelish]] in the castle, Varys joins them, offers his sympathy for her son [[bran-stark|Bran]] and asks to see the knife. Petyr says it was his, until he lost it in a wager to [[tyrion-lannister|Tyrion Lannister]].',
+        it: 'Varys siede nel Concilio ristretto. Sa che [[catelyn-stark|Catelyn Stark]] è giunta ad Approdo del Re in segreto, e del pugnale che ha portato con sé. Quando lei viene condotta da [[petyr-baelish|Petyr Baelish]] al castello, Varys li raggiunge, le esprime il suo dispiacere per il figlio [[bran-stark|Bran]] e chiede di vedere il pugnale. Petyr dice che era suo, finché non lo perse in una scommessa con [[tyrion-lannister|Tyrion Lannister]].',
+        en: 'Varys sits on the small council. He knows that [[catelyn-stark|Catelyn Stark]] has come to King’s Landing in secret, and of the dagger she has brought. When she is taken to [[petyr-baelish|Petyr Baelish]] in the castle, Varys joins them, offers his sympathy for her son [[bran-stark|Bran]] and asks to see the knife. Petyr says it was his, until he lost it in a wager to [[tyrion-lannister|Tyrion Lannister]].',
       },
     ),
     onScreen(
@@ -8841,7 +8843,7 @@ export const season1Chronicles = {
   ],
   'gendry': [
     inBoth(
-      [4, 28],
+      [4, 28, 'the-helm'],
       { it: 'L’elmo', en: 'The helm' },
       {
         it: 'Gendry è apprendista nella bottega dell’armaiolo [[tobho-mott|Tobho Mott]] ad Approdo del Re. [[eddard-stark|Eddard Stark]], sulle tracce di Jon Arryn, il Primo Cavaliere che lo ha preceduto, scopre che Jon Arryn era venuto alla bottega e aveva chiesto di vedere il ragazzo. Eddard ammira un elmo che Gendry si è fatto da sé. Guardandolo bene in viso, Eddard vi riconosce i lineamenti di [[robert-baratheon|re Robert]]: Gendry è figlio del re, anche se non lo sa.',
@@ -9017,7 +9019,7 @@ export const season1Chronicles = {
       },
     ),
     inBoth(
-      [9, 66],
+      [9, 66, 'before-the-great-sept'],
       { it: 'Ghiaccio', en: 'Ice' },
       {
         it: 'Quando, lungo la strada verso sud, [[cersei-lannister|Cersei]] volle la morte della metalupa di [[sansa-stark|Sansa]], [[eddard-stark|Eddard Stark]] non lasciò il compito a Ilyn e lo eseguì di persona. Ora Eddard, arrestato per tradimento, confessa davanti alla folla al Grande Tempio di Baelor. Re [[joffrey-baratheon|Joffrey]] ordina comunque di tagliargli la testa, e Ilyn lo decapita con Ghiaccio, la spada di Eddard.',
@@ -9148,7 +9150,7 @@ export const season1Chronicles = {
   ],
   'tobho-mott': [
     inBoth(
-      [4, 28],
+      [4, 28, 'the-helm'],
       { it: 'La bottega dell’armaiolo', en: 'The armorer’s shop' },
       {
         it: 'Tobho Mott è un maestro armaiolo di Approdo del Re, e ha come apprendista un ragazzo di nome [[gendry|Gendry]]. [[eddard-stark|Eddard Stark]], che indaga sulla morte di Jon Arryn, il Primo Cavaliere che lo ha preceduto, va alla bottega e scopre che Jon Arryn c’era stato e aveva chiesto di vedere Gendry. Eddard ammira un elmo che il ragazzo si è fatto da sé, e guardandolo in viso vi riconosce i lineamenti di [[robert-baratheon|re Robert]].',
@@ -9166,7 +9168,7 @@ export const season1Chronicles = {
       },
     ),
     inBoth(
-      [8, 51],
+      [8, 51, 'armed-with-wood-alone'],
       { it: 'Mandato a prendere Arya', en: 'Sent for Arya' },
       {
         it: 'Dopo la morte di [[robert-baratheon|re Robert]] e l’arresto di [[eddard-stark|Eddard Stark]], Meryn viene mandato con alcune guardie dei Lannister a prendere la figlia minore di Eddard, [[arya-stark|Arya]]. La trovano a lezione con il suo maestro di spada, [[syrio-forel|Syrio Forel]], che sbarra loro la strada con una spada di legno e tiene testa alle guardie. Meryn sguaina la propria spada e spezza quella di Syrio, ma Arya riesce a fuggire.',
@@ -9356,8 +9358,8 @@ export const season1Chronicles = {
       [18, 123],
       { it: 'Un mantello nel tempio reale', en: 'A cloak in the royal sept' },
       {
-        it: 'Ser Preston Greenfield della Guardia reale è stato ucciso nella rivolta, e [[cersei-lannister|Cersei]] sceglie Balon per sostituirlo. [[tyrion-lannister|Tyrion]] approva la scelta, ma non quella dell’altro nuovo cavaliere, [[osmund-kettleblack|ser Osmund Kettleblack]]. Re [[joffrey-baratheon|Joffrey]] consegna a entrambi il mantello bianco nel tempio reale. La guerra ha diviso la famiglia di Balon: il fratello maggiore ha seguito [[renly-baratheon|Renly]] e poi è passato con [[stannis-baratheon|Stannis]], mentre il padre resta a casa e si dice malato.',
-        en: 'Ser Preston Greenfield of the Kingsguard has been killed in the riot, and [[cersei-lannister|Cersei]] chooses Balon to replace him. [[tyrion-lannister|Tyrion]] approves of the choice, though not of the other new knight, [[osmund-kettleblack|Ser Osmund Kettleblack]]. King [[joffrey-baratheon|Joffrey]] gives them both their white cloaks in the royal sept. Balon’s family is divided by the war: his elder brother followed [[renly-baratheon|Renly]] and then went over to [[stannis-baratheon|Stannis]], while their father stays at home and says he is ill.',
+        it: '[[preston-greenfield|Ser Preston Greenfield]] della Guardia reale è stato ucciso nella rivolta, e [[cersei-lannister|Cersei]] sceglie Balon per sostituirlo. [[tyrion-lannister|Tyrion]] approva la scelta, ma non quella dell’altro nuovo cavaliere, [[osmund-kettleblack|ser Osmund Kettleblack]]. Re [[joffrey-baratheon|Joffrey]] consegna a entrambi il mantello bianco nel tempio reale. La guerra ha diviso la famiglia di Balon: il fratello maggiore ha seguito [[renly-baratheon|Renly]] e poi è passato con [[stannis-baratheon|Stannis]], mentre il padre resta a casa e si dice malato.',
+        en: '[[preston-greenfield|Ser Preston Greenfield]] of the Kingsguard has been killed in the riot, and [[cersei-lannister|Cersei]] chooses Balon to replace him. [[tyrion-lannister|Tyrion]] approves of the choice, though not of the other new knight, [[osmund-kettleblack|Ser Osmund Kettleblack]]. King [[joffrey-baratheon|Joffrey]] gives them both their white cloaks in the royal sept. Balon’s family is divided by the war: his elder brother followed [[renly-baratheon|Renly]] and then went over to [[stannis-baratheon|Stannis]], while their father stays at home and says he is ill.',
       },
     ),
     inBooks(
@@ -9694,7 +9696,7 @@ export const season1Chronicles = {
       },
     ),
     inBoth(
-      [6, 44],
+      [6, 44, 'stripped-of-his-titles'],
       { it: 'Privato dei titoli', en: 'Stripped of his titles' },
       {
         it: 'Nelle Terre dei Fiumi alcuni villaggi vengono saccheggiati e dati alle fiamme, e i sopravvissuti arrivano ad Approdo del Re a chiedere giustizia. [[eddard-stark|Eddard Stark]], che siede sul Trono di Spade in assenza del re, ascolta i loro racconti e ritiene Gregor responsabile delle incursioni. Eddard priva Gregor del titolo di cavaliere, delle terre e dei titoli, e manda lord [[beric-dondarrion|Beric Dondarrion]] alla testa di una compagnia di uomini a consegnarlo alla giustizia del re.',
@@ -9867,7 +9869,7 @@ export const season1Chronicles = {
       },
     ),
     inBoth(
-      [6, 44],
+      [6, 44, 'stripped-of-his-titles'],
       { it: 'Mandato contro la Montagna', en: 'Sent against the Mountain' },
       {
         it: 'Nelle Terre dei Fiumi alcuni villaggi vengono saccheggiati e bruciati, e i sopravvissuti arrivano ad Approdo del Re a chiedere la giustizia del re. [[eddard-stark|Eddard Stark]], che siede sul Trono di Spade in assenza del re, ritiene responsabile ser [[gregor-clegane|Gregor Clegane]] e lo priva del titolo e delle terre. Poi affida a lord Beric il comando di una compagnia di uomini e lo manda nelle Terre dei Fiumi a consegnare Gregor alla giustizia.',
@@ -12267,7 +12269,7 @@ export const season1Chronicles = {
       },
     ),
     inBoth(
-      [9, 66],
+      [9, 66, 'before-the-great-sept'],
       { it: 'Davanti al Grande Tempio', en: 'Before the Great Sept' },
       {
         it: 'Per salvare le figlie, Eddard accetta di confessare. Viene condotto sui gradini del Grande Tempio di Baelor e, davanti alla folla, confessa il tradimento e riconosce [[joffrey-baratheon|Joffrey]] come re. Joffrey però ordina la morte di Eddard. [[arya-stark|Arya]] è tra la folla, e [[yoren|Yoren]] dei Guardiani della notte la trattiene. Anche [[sansa-stark|Sansa]] è presente. Ser [[ilyn-payne|Ilyn Payne]] decapita Eddard con Ghiaccio, la spada di Eddard.',
@@ -13820,7 +13822,7 @@ export const season1Chronicles = {
       },
     ),
     inBoth(
-      [6, 38],
+      [6, 38, 'a-knife-to-brans-throat'],
       { it: 'Un coltello alla gola di Bran', en: 'A knife to Bran’s throat' },
       {
         it: 'Con la sella disegnata da Tyrion, Bran esce a cavallo con il fratello [[robb-stark|Robb]] e con [[theon-greyjoy|Theon]], e si ritrova da solo nella Foresta del Lupo. Lo circonda una banda di fuorilegge che vuole derubarlo. Robb arriva e la attacca, ma uno degli uomini tiene un coltello alla gola di Bran. Theon uccide l’uomo con una freccia, e Robb è furioso. L’unica sopravvissuta, [[osha|Osha]], si arrende, e Robb la porta a Grande Inverno come prigioniera.',
@@ -14272,7 +14274,7 @@ export const season1Chronicles = {
       },
     ),
     inBoth(
-      [6, 38],
+      [6, 38, 'a-knife-to-brans-throat'],
       { it: 'La freccia', en: 'The arrow' },
       {
         it: 'Theon esce a cavallo con [[robb-stark|Robb]] e [[bran-stark|Bran]], che prova la sua nuova sella. Nella Foresta del Lupo una banda di fuorilegge circonda Bran. Robb li attacca, ma uno degli uomini tiene un coltello alla gola del ragazzo. Theon uccide l’uomo con una freccia, e Robb è furioso. La sola superstite, [[osha|Osha]], si arrende e viene portata a Grande Inverno.',
@@ -14924,7 +14926,7 @@ export const season1Chronicles = {
   ],
   'osha': [
     inBoth(
-      [6, 38],
+      [6, 38, 'a-knife-to-brans-throat'],
       { it: 'La resa', en: 'The surrender' },
       {
         it: 'Osha è una donna dei Bruti. Con una banda di fuorilegge sorprende nella Foresta del Lupo [[bran-stark|Bran]], che cavalca da solo, e cercano di derubarlo. Il fratello di Bran, [[robb-stark|Robb]], li attacca, e [[theon-greyjoy|Theon]] uccide con una freccia l’uomo che tiene un coltello alla gola del ragazzo. Rimasta sola, Osha si arrende. Robb la porta a Grande Inverno come prigioniera.',
@@ -15540,7 +15542,7 @@ export const season1Chronicles = {
       },
     ),
     inBoth(
-      [4, 29],
+      [4, 29, 'the-inn-at-the-crossroads'],
       { it: 'La locanda all’incrocio', en: 'The inn at the crossroads' },
       {
         it: 'Sulla via del ritorno verso nord, Catelyn e ser [[rodrik-cassel|Rodrik]] si fermano in una locanda, sperando di passare inosservati. Il cantastorie [[marillion|Marillion]] cerca di ingraziarsi Catelyn, e a Rodrik non piace affatto. Poi arriva [[tyrion-lannister|Tyrion Lannister]] con [[yoren|Yoren]], un uomo dei Guardiani della notte, e la riconosce. Catelyn si rivolge agli uomini presenti che sono al servizio dei vassalli di suo padre, accusa Tyrion di aver cercato di far uccidere suo figlio [[bran-stark|Bran]] e fa catturare Tyrion.',
@@ -16167,7 +16169,7 @@ export const season1Chronicles = {
       },
     ),
     inBoth(
-      [4, 29],
+      [4, 29, 'the-inn-at-the-crossroads'],
       { it: 'Nessuna simpatia per il cantore', en: 'No liking for the singer' },
       {
         it: 'Mentre riaccompagna [[catelyn-stark|Catelyn]] verso nord, ser Rodrik si ferma con lei in una locanda dove sperano di non essere riconosciuti. Il cantastorie [[marillion|Marillion]], che cerca di ingraziarsi Catelyn, non gli piace per niente. Quando arriva [[tyrion-lannister|Tyrion Lannister]] e la riconosce, Catelyn si rivolge agli uomini presenti al servizio dei vassalli di suo padre. Rodrik è al suo fianco quando lei accusa Tyrion di aver tramato la morte di [[bran-stark|Bran]] e fa catturare Tyrion.',

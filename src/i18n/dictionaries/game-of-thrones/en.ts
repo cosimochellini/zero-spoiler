@@ -21,32 +21,35 @@ export const gameOfThronesEn = {
   // and chapter, so it names no one a reader has not met (#2089).
   'characters.searchPlaceholder': 'Waymar Royce',
   'kind.arc': 'Season',
-  // The factions' index and a faction's own page (#2005), in the series'
-  // words.
-  'kind.faction': 'House',
-  'factions.title': 'Houses',
-  'factions.pageTitle': 'Houses | {series} | Zero Spoiler',
+  // The factions' index and a faction's own page (#2005, #2032). Faction,
+  // not House: seven of the eighteen are bodies, such as the Iron Bank.
+  'kind.faction': 'Faction',
+  'factions.title': 'Factions',
+  'factions.pageTitle': 'Factions | {series} | Zero Spoiler',
   'factions.pageDescription':
-    'The houses of Game of Thrones. Each one is hidden until the episode or chapter that names it.',
+    'The houses of Game of Thrones and other groups, such as the Night’s Watch. Each one is hidden until the episode or chapter that names it.',
   'factions.count':
-    '{count} houses. Each one opens at the episode or chapter that names it.',
+    '{count} houses and other groups. Each one opens at the episode or chapter that names it.',
   'factions.countOne':
-    '1 house. It opens at the episode or chapter that names it.',
-  'faction.foggedName': 'A house under fog',
-  'faction.foggedTitle': 'A house under fog | {series} | Zero Spoiler',
+    '1 faction. It opens at the episode or chapter that names it.',
+  'faction.foggedName': 'A faction under fog',
+  'faction.foggedTitle': 'A faction under fog | {series} | Zero Spoiler',
   'faction.foggedDescription.episode':
-    'A {series} house first named in episode {threshold}. Set your bookmark to read this page.',
+    'A {series} faction first named in episode {threshold}. Set your bookmark to read this page.',
   'faction.foggedDescription.season':
-    'A {series} house first named in {threshold}. Set your bookmark to read this page.',
+    'A {series} faction first named in {threshold}. Set your bookmark to read this page.',
   'faction.foggedDescription.chapter':
-    'A {series} house first named in chapter {threshold}. Set your bookmark to read this page.',
+    'A {series} faction first named in chapter {threshold}. Set your bookmark to read this page.',
   'faction.foggedDescription.book':
-    'A {series} house first named in book {book}, chapter {chapter}. Set your bookmark to read this page.',
-  'faction.back': 'All houses',
-  'faction.pageTitle': '{name} | Houses | {series} | Zero Spoiler',
-  'faction.notFoundTitle': 'House not found',
+    'A {series} faction first named in book {book}, chapter {chapter}. Set your bookmark to read this page.',
+  'faction.back': 'All factions',
+  'faction.pageTitle': '{name} | Factions | {series} | Zero Spoiler',
+  'faction.notFoundTitle': 'Faction not found',
   'faction.notFoundBody':
-    'There is no house at this address. The houses page lists all of them.',
+    'There is no faction at this address. The factions page lists all of them.',
+  // With nobody to list: the Iron Bank has no member, and the Golden Company
+  // none in the show. True whether or not a member is still to come.
+  'faction.nobody': 'No members to show at this point of the story.',
   // The arcs' index and an arc's own page (#1997), in the series' words.
   'arcs.title': 'Seasons',
   'arcs.pageTitle': 'Seasons | {series} | Zero Spoiler',
@@ -93,6 +96,24 @@ export const gameOfThronesEn = {
   'region.pageTitle': '{name} | {series} | Zero Spoiler',
   'region.pageDescription':
     '{name}: the region’s map and its places up to your bookmark.',
+  // The ranks page (#2505), worded as One Piece's and Hunter x Hunter's,
+  // episode first as the rest of this copy. No group's name is here: they
+  // are in `./groups`, sent with their bodies only.
+  'nav.ranks': 'Ranks',
+  'character.ranks': 'Ranks',
+  'ranks.title': 'Ranks of the world',
+  'ranks.lede':
+    'The ranks of each group you have reached, and who holds them at your bookmark.',
+  'ranks.pageTitle': 'Ranks of the world | {series} | Zero Spoiler',
+  'ranks.pageDescription':
+    'Who holds each rank in the Game of Thrones world, each holder hidden until the episode or chapter that names them.',
+  'ranks.none': 'Nothing on this page is open at your bookmark.',
+  'ranks.vacant': 'Vacant',
+  'ranks.unknown': 'Under fog',
+  'ranks.ended': 'This group has been dissolved.',
+  'ranks.fogged': 'Other groups under fog',
+  'ranks.allFogged': 'Every group you have reached is under fog.',
+  'ranks.faction': 'Who holds its ranks',
   'characters.count':
     '{count} characters, in the order they appear in the show. Characters under fog do not show up in search.',
   'characters.featuredLede': 'The key characters of the story.',

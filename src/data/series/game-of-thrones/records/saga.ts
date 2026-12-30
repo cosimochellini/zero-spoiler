@@ -1,5 +1,13 @@
 import type { ArtId } from '~/data/series/game-of-thrones/art'
-import type { Entity, Saga, Visual, Vocabulary } from '~/data/types'
+import type {
+  Affiliation,
+  Entity,
+  Saga,
+  Visual,
+  Vocabulary,
+} from '~/data/types'
+import type { ThronesGroup } from '~/i18n/dictionaries/game-of-thrones/groups'
+import type { Source } from '~/lib/progress/spoiler'
 
 /**
  * A Game of Thrones record, drawn by one of its own drawings: `art` is the
@@ -13,8 +21,12 @@ export interface ThronesEntity extends Entity {
  * Game of Thrones' words, labelled in `../placeWords`: what kind of place a
  * place is, and the realm it lies in, beyond the Wall or across the sea in
  * Essos. Only the words a filed place uses (#853): a realm with no place yet
- * comes with its first. It has no groups: a house is prose for now, and
- * houses come later as a kind of their own (#844).
+ * comes with its first. Its groups are its houses and sworn bodies, each a
+ * faction record (`./factions`), and the Iron Throne's small council and the
+ * Lords Paramount, bodies of the ranks page alone (#2506, #2509), all
+ * labelled in `~/i18n/dictionaries/game-of-thrones/groups` (#2024). An
+ * affiliation is still prose alone until each stage tags its members (#2026
+ * to #2031).
  */
 export interface ThronesVocabulary extends Vocabulary {
   form:
@@ -45,7 +57,7 @@ export interface ThronesVocabulary extends Vocabulary {
     | 'sept'
     | 'street'
     | 'town'
-  group: never
+  group: ThronesGroup
   region:
     | 'beyond-the-wall'
     | 'dorne'
@@ -68,4 +80,32 @@ export interface ThronesVocabulary extends Vocabulary {
  */
 export interface ThronesSaga extends Saga<ThronesVocabulary> {
   entries: ThronesEntity[]
+}
+
+/** The pair of a mutineer's role step (`mutineer`). */
+export interface MutineerOptions {
+  chapter: number
+  episode: number
+}
+
+/**
+ * A Craster's Keep mutineer's affiliation from the mutiny on: mutiny ends his
+ * membership of the Night's Watch, as desertion does (owner, 2026-12-28,
+ * #2028). Dated at his "Mutineer at Craster’s Keep" role step, in the one
+ * medium that tells it.
+ */
+export function mutineer(
+  { chapter, episode }: MutineerOptions,
+  source: Source,
+): Affiliation<ThronesVocabulary> {
+  return {
+    episode,
+    chapter,
+    source,
+    formerFactions: ['nights-watch'],
+    value: {
+      it: 'Ammutinato, ex Guardiani della notte',
+      en: 'Mutineer, formerly of the Night’s Watch',
+    },
+  }
 }

@@ -741,6 +741,49 @@ const kingsLanding = {
       it: 'La regina reggente che ha consegnato Falyse a Qyburn, ora anche lei prigioniera della Fede.',
     },
   },
+  // Paxter Redwyne, the books (#2506): Jaime II (242), his gate, Cersei I
+  // of A Dance with Dragons (326), his seat, and the Epilogue (344).
+  paxCersei242: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen regent', it: 'Regina reggente' },
+    summary: {
+      en: 'The queen regent, who refused to have any of the Tyrells’ bannermen on her small council.',
+      it: 'La regina reggente, che non ha voluto nel suo concilio ristretto nessun alfiere dei Tyrell.',
+    },
+  },
+  paxJaime242: {
+    character: 'jaime-lannister',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The queen’s twin, who urged her to make him master of ships.',
+      it: 'Il gemello della regina, che le ha consigliato di nominarlo maestro delle navi.',
+    },
+  },
+  paxKevan326: {
+    character: 'kevan-lannister',
+    type: { en: 'Lord Regent', it: 'Lord reggente' },
+    summary: {
+      en: 'The Lord Regent, on whose small council he is now the king’s admiral.',
+      it: 'Il lord reggente, nel cui concilio ristretto lui è ora l’ammiraglio del re.',
+    },
+  },
+  paxKevan344: {
+    character: 'kevan-lannister',
+    type: { en: 'The late Lord Regent', it: 'Il defunto lord reggente' },
+    summary: {
+      en: 'The late Lord Regent, on whose small council he was the king’s admiral. Varys killed him in the Red Keep.',
+      it: 'Il defunto lord reggente, nel cui concilio ristretto lui era l’ammiraglio del re. Varys lo ha ucciso nella Fortezza Rossa.',
+    },
+  },
+
+  paxMace326: {
+    character: 'mace-tyrell',
+    type: { en: 'Liege', it: 'Signore' },
+    summary: {
+      en: 'His liege lord, now Hand on the same council.',
+      it: 'Il suo signore, ora Primo Cavaliere nello stesso concilio.',
+    },
+  },
 } satisfies Record<string, Relationship>
 
 /**
@@ -2826,8 +2869,8 @@ const meereen6 = {
     character: 'daenerys-targaryen',
     type: { en: 'Betrothed', it: 'Promessa sposa' },
     summary: {
-      en: 'The queen, who has agreed to marry him for the good of the city. Over dinner Hizdahr told her that Yunkai will make peace for a price and the freedom to go on trading slaves.',
-      it: 'La regina, che ha accettato di sposarlo per il bene della città. A cena Hizdahr le ha detto che Yunkai farà la pace in cambio di un prezzo e della libertà di continuare a commerciare schiavi.',
+      en: 'The queen, who has agreed to marry him for the good of the city. While they waited to dine, Hizdahr told her that Yunkai will make peace for a price and the freedom to trade in slaves again.',
+      it: 'La regina, che ha accettato di sposarlo per il bene della città. Mentre aspettavano la cena, Hizdahr le ha detto che Yunkai farà la pace in cambio di un compenso e della libertà di tornare a commerciare schiavi.',
     },
   },
   hizDaenerys315: {
@@ -4022,6 +4065,28 @@ export const season5Relationships = {
         kingsLanding.gylCersei265,
         kingsLanding.gylMace233,
       ],
+    },
+  ],
+  // Books only: Jaime II (242), his gate; Cersei I of A Dance with Dragons
+  // (326), Kevan's council; the Epilogue (344), Kevan's death (#2506).
+  'paxter-redwyne': [
+    {
+      episode: 42,
+      chapter: 242,
+      source: 'chapter',
+      value: [kingsLanding.paxCersei242, kingsLanding.paxJaime242],
+    },
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'chapter',
+      value: [kingsLanding.paxKevan326, kingsLanding.paxMace326],
+    },
+    {
+      episode: 60,
+      chapter: 344,
+      source: 'chapter',
+      value: [kingsLanding.paxKevan344, kingsLanding.paxMace326],
     },
   ],
   // Books only: Cersei V (250), her gate; Cersei VII (258), Balman's death

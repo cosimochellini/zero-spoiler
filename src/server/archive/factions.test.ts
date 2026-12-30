@@ -675,6 +675,26 @@ describe('a faction’s page', () => {
     },
   )
 
+  // A series with no ranks page (`features.power` off): a body would link
+  // nowhere.
+  it.each(UNITS)(
+    'links no ranks page in a series that has none (%s)',
+    (unit) => {
+      const archive = withOneSeat('heir', 10)
+      const { series } = archive
+      const unranked = {
+        ...archive,
+        series: { ...series, features: { ...series.features, power: false } },
+      }
+
+      const { bookmark } = readerAt(unit, 33)
+
+      expect(
+        factionBands(TROUPE.id, readerFor(unranked, bookmark, 'en'))?.ranks,
+      ).toBeUndefined()
+    },
+  )
+
   // With no bookmark and a demo that ends at 45, `loadDrawings` stands where
   // the bands do, at the demo's end.
   it.each([

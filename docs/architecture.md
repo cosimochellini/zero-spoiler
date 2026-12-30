@@ -403,48 +403,49 @@ Samwell Tarly. Essos and Qarth (#1468) adds ten: two the show's alone, four the
 books', and Xaro and the three dragons in both, the dragons' show gates past the
 stage (#852). The owner's rulings of 2026-11-22 add Arstan Whitebeard, books
 only, and move the book gates of Xaro and Pyat Pree from chapter 86 to 114;
-Quaithe opens at 86, where she introduces herself (#1477). The series opened
-before its drawings: Eddard, Jon, Daenerys and Tyrion have their own, with seven
-stages: Eddard's death and Ice melted, Jon's death, return and true name, and
-Daenerys's fire and death from the drawing audit (#1292), the Winterfell
-household's are in `art/winterfell.ts` (#854), with 25 stages after the drawing
-audit (#1285), the southern cast's are in `art/south.ts` (#1051), with forty,
-sixteen of them the later looks and deaths of #1286, eighteen from the drawing
-audit (#1287) and Gendry's lost helm (#1716), and the Night's Watch's and Essos
-cast's are in `art/wall.ts` and `art/essos.ts` (#1052), with twenty, four of
-them the deaths of Jeor, Aemon, Alliser and Yoren from the drawing audit
-(#1290), six from the drawing audit (#1296) and four those of Jorah, Irri,
-Doreah and Rakharo (#1292), and thirteen more of the Watch's in `art/wall.ts`
-(#1295), with ten, the places' are in `art/places.ts` (#1053), with sixteen
-stages for the damage and rebuilding later seasons and books give (#1236),
-Blackwater Bay's burned fleet and the House of the Undying burning among them
-(#1489), the northern household's are in `art/north.ts` (#1054), with fifteen,
-twelve of them the deaths, Roose Bolton's allegiance and Jeyne Poole's false
-identity from the drawing audit (#1288), the Vale cast's are in `art/vale.ts`
-(#1055), with two, the King's Landing cast's are in `art/court.ts` (#1056), with
-thirteen, twelve of them from the drawing audit (#1289), and the Riverlands
-cast's are in `art/riverlands.ts` (#1057), with ten: six of them the deaths
-later seasons and books give (#1242), and the Blackfish's death, Jaqen's coin
-and Pod's axe from the drawing audit (#1290). Every stage-1 and stage-2
-character has its own drawing (the stage-2 casts in #1470–#1475), and the
-drawing tests hold the series like any other. Its places are the 23 a scene of
-the season or the book is set in (#853) and those both name without visiting it
-(#1035: the North's five in #1248, nine of the Riverlands, the Westerlands and
-the Vale in #1249, five of the south and the seas in #1250, Essos's ten in
-#1251), and eight visited places #853 left out (#1252), each filed in one of the
-realms, the Iron Islands, the Reach and the seas among them, beyond the Wall or
-Essos, with no arc: `PlaceDossier.arc` is optional, and an arcless series prints
-no arc row. Darry and six of #1252's places are the book's alone, and the
-Kingswood the show's. The demo shows the places the first ten episodes reach,
-and covers in its tail the four the show first visits in later seasons. Its
-chronicles cover the Essos cast of the first stage (#1360), 89 stories for 18
-characters, the Night's Watch cast (#1363), 88 stories for 22, the King's
-Landing, riverlands and Vale cast (#1362), 228 stories for 65, and the
-Winterfell and northern cast (#1361), 160 stories for 39, in
-`records/season-1.chronicle.ts`: a story both media tell the same way holds at
-an episode and a chapter, and one only a single medium tells, or tells its own
-way, carries `source`, so it never reaches a reader of the other. Their notes
-are in `scripts/chronicle-sources-got.mjs` (the fifth stage's in
+Quaithe opens at 86, where she introduces herself (#1477). The ranks page's
+Kingsguard (#2507) later adds Ser Preston Greenfield, the books' alone, at
+chapter 92. The series opened before its drawings: Eddard, Jon, Daenerys and
+Tyrion have their own, with seven stages: Eddard's death and Ice melted, Jon's
+death, return and true name, and Daenerys's fire and death from the drawing
+audit (#1292), the Winterfell household's are in `art/winterfell.ts` (#854),
+with 25 stages after the drawing audit (#1285), the southern cast's are in
+`art/south.ts` (#1051), with forty, sixteen of them the later looks and deaths
+of #1286, eighteen from the drawing audit (#1287) and Gendry's lost helm
+(#1716), and the Night's Watch's and Essos cast's are in `art/wall.ts` and
+`art/essos.ts` (#1052), with twenty, four of them the deaths of Jeor, Aemon,
+Alliser and Yoren from the drawing audit (#1290), six from the drawing audit
+(#1296) and four those of Jorah, Irri, Doreah and Rakharo (#1292), and thirteen
+more of the Watch's in `art/wall.ts` (#1295), with ten, the places' are in
+`art/places.ts` (#1053), with sixteen stages for the damage and rebuilding later
+seasons and books give (#1236), Blackwater Bay's burned fleet and the House of
+the Undying burning among them (#1489), the northern household's are in
+`art/north.ts` (#1054), with fifteen, twelve of them the deaths, Roose Bolton's
+allegiance and Jeyne Poole's false identity from the drawing audit (#1288), the
+Vale cast's are in `art/vale.ts` (#1055), with two, the King's Landing cast's
+are in `art/court.ts` (#1056), with thirteen, twelve of them from the drawing
+audit (#1289), and the Riverlands cast's are in `art/riverlands.ts` (#1057),
+with ten: six of them the deaths later seasons and books give (#1242), and the
+Blackfish's death, Jaqen's coin and Pod's axe from the drawing audit (#1290).
+Every stage-1 and stage-2 character has its own drawing (the stage-2 casts in
+#1470–#1475), and the drawing tests hold the series like any other. Its places
+are the 23 a scene of the season or the book is set in (#853) and those both
+name without visiting it (#1035: the North's five in #1248, nine of the
+Riverlands, the Westerlands and the Vale in #1249, five of the south and the
+seas in #1250, Essos's ten in #1251), and eight visited places #853 left out
+(#1252), each filed in one of the realms, the Iron Islands, the Reach and the
+seas among them, beyond the Wall or Essos, with no arc: `PlaceDossier.arc` is
+optional, and an arcless series prints no arc row. Darry and six of #1252's
+places are the book's alone, and the Kingswood the show's. The demo shows the
+places the first ten episodes reach, and covers in its tail the four the show
+first visits in later seasons. Its chronicles cover the Essos cast of the first
+stage (#1360), 89 stories for 18 characters, the Night's Watch cast (#1363), 88
+stories for 22, the King's Landing, riverlands and Vale cast (#1362), 228
+stories for 65, and the Winterfell and northern cast (#1361), 160 stories for
+39, in `records/season-1.chronicle.ts`: a story both media tell the same way
+holds at an episode and a chapter, and one only a single medium tells, or tells
+its own way, carries `source`, so it never reaches a reader of the other. Their
+notes are in `scripts/chronicle-sources-got.mjs` (the fifth stage's in
 `scripts/chronicle-sources-got-5.mjs`, the sixth's in
 `scripts/chronicle-sources-got-6.mjs`), and the chronicle lede is the series'
 own copy, since a story starts at an episode or a chapter. The second stage,
@@ -584,7 +585,9 @@ files a record (#1835). The King's Landing group (#1842) files records in both
 media: the High Sparrow at episode 43 and chapter 262, and eight book-only
 members of Cersei's court from chapter 233, so the heading opens in both. Its
 inventory is
-`docs/content-provenance/game-of-thrones-season-5-kings-landing.md`.
+`docs/content-provenance/game-of-thrones-season-5-kings-landing.md`. Paxter
+Redwyne (242, books only) is filed later with the Iron Throne's ranks (#2506),
+master of ships from 326.
 
 The Dorne group (#1843) files Doran Martell and Obara Sand in both media
 (episode 44, chapter 228) and Areo Hotah (46, 228); Trystane Martell in the show
@@ -698,10 +701,11 @@ High Sparrow's death and Cersei's crowning, both the show's alone.
 Its Wall group (#1947) files six records, all the books' alone, from Jon's
 chapters: Wun Weg Wun Dar Wun and Leathers (311), Alys Karstark, Sigorn and Ser
 Patrek of King's Mountain (321) and Gerrick Kingsblood (341); #1948 draws them,
-with Patrek's death and Olly's hanging as stages. It steps Val and Cotter Pyke
-in the books, and in the show Jon's return to House Stark and his crown, Edd's
-command of Castle Black, Davos's and Tormund's service with Jon, Melisandre's
-banishment and Olly's hanging. Its inventory is
+with Patrek's death and Olly's hanging as stages. Black Jack Bulwer (300, books
+only) is filed later with the Night's Watch ranks (#2508), dead at 303. It steps
+Val and Cotter Pyke in the books, and in the show Jon's return to House Stark
+and his crown, Edd's command of Castle Black, Davos's and Tormund's service with
+Jon, Melisandre's banishment and Olly's hanging. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-wall.md`.
 
 Its Braavos group (#1953) files Lady Crane, the show's alone (55, ordered at
@@ -885,49 +889,56 @@ saga's in `<saga>.factions.ts`, as
 (#2018), [the Elbaph saga's](content-provenance/one-piece-factions-elbaf.md)
 (#2019) and
 [the Whole Cake Island saga's](content-provenance/one-piece-factions-whole-cake.md)
-(#2420). Both open the pages (#2022, #2008); Game of Thrones files no faction
-yet. Filing and opening are separate: a series lists `faction` in its `kinds`
-with its first record, and `features.factionPages` opens
-`/{series}/{locale}/factions` and `/{series}/{locale}/factions/{id}`, the link
-in the bar, the links from a character's facts and the sitemap entries. The
-index sends the open factions and one fog block, up to the end of the demo with
-no bookmark. (`features.factions` is something else, the fruit album's faction
-view.) `factionMembers` (`src/server/archive/factions.server.ts`) is the one
-reader of a faction's members at a bookmark. Current: the latest affiliation
-entry reached tags the group, or the character holds a seat of it by their own
-page's rule (`seatsHeldBy`: a body that has ended seats no one). Former: whoever
-was and no longer is, and the `deceased`; `presumed-dead` moves nobody, and a
-later status other than `deceased` moves the dead back. Former too: whoever an
-entry tells had already left (`Affiliation.formerFactions`), from that entry's
-gate on and through the later ones. A tag or a seat of the group makes them
-current again for as long as it lasts. Before that gate they are in no list and
-under no tile, and the fruit album does not read the field. Covered: a character
-not reached yet whose membership opens with their own record. One who joins, or
-is revealed, later is absent from every list and count until then, since a
-covered tile's threshold would tell who it is about. One whose record opens in
-several factions at once is covered in one alone (`homeOf`), since the same
-handle and threshold on two pages would tell that somebody is in both: the
-faction that opens last in the reader's medium, on a tie the first in the order
-of the tags. The archive fixes that choice, not the bookmark, so until that
-faction opens the character is on no page and in no count. With no bookmark the
-medium is the episode. A page sends its covered members only from two up,
-whoever else is listed (`factionBands`): a single threshold under a faction's
-name would date its next member. A faction's page is built as an arc's: the
-stage, a generic page under fog whose "Show anyway" lifts the stage alone
-(`liftFaction`), and the members apart (`loadFactionBands`, `reads: 'band'`),
-drawn with no bookmark at the demo's end once the demo has reached the faction,
-else at the faction's own first appearance; the banner says how far
-(`visitor.faction`). It lists the current members, the former ones and one fog
-block, and draws no band for an empty list. One Piece's page with nobody at all
-says so in a line to a reader with a bookmark (`faction.nobody`), the same
-whether or not a member is still to come. It links the faction's section of the
-ranks page when that page lists it for the same reader (`powerPage`). The
-drawings past the first few of each band come through `loadDrawings`, except
-with no bookmark past the demo, where that call would not send the page's
-(#2385). A character's facts link the factions they belong to now that the
-reader has opened (`factionLinks`, the same rule): the affiliation line itself
-when it is a faction's name and nothing more, else a row of their own; a seat
-leaves out its body's name when that body is the one faction linked.
+(#2420). Both open the pages (#2022, #2008). Game of Thrones files eighteen:
+eleven houses, two sworn bodies and five other bodies, with gates and drawings
+and the tags of all six stages
+([its inventory](content-provenance/game-of-thrones-factions.md), #2024); each
+stage tags their members (#2026 to #2031), and its pages are open (#2032),
+worded "factions" because seven of the eighteen are no house. Filing and opening
+are separate: a series lists `faction` in its `kinds` with its first record, and
+`features.factionPages` opens `/{series}/{locale}/factions` and
+`/{series}/{locale}/factions/{id}`, the link in the bar, the links from a
+character's facts and the sitemap entries. The index sends the open factions and
+one fog block, up to the end of the demo with no bookmark. (`features.factions`
+is something else, the fruit album's faction view.) `factionMembers`
+(`src/server/archive/factions.server.ts`) is the one reader of a faction's
+members at a bookmark. Current: the latest affiliation entry reached tags the
+group, or the character holds a seat of it by their own page's rule
+(`seatsHeldBy`: a body that has ended seats no one). Former: whoever was and no
+longer is, and the `deceased`; `presumed-dead` moves nobody, and a later status
+other than `deceased` moves the dead back. Former too: whoever an entry tells
+had already left (`Affiliation.formerFactions`), from that entry's gate on and
+through the later ones. A tag or a seat of the group makes them current again
+for as long as it lasts. Before that gate they are in no list and under no tile,
+and the fruit album does not read the field. Covered: a character not reached
+yet whose membership opens with their own record. One who joins, or is revealed,
+later is absent from every list and count until then, since a covered tile's
+threshold would tell who it is about. One whose record opens in several factions
+at once is covered in one alone (`homeOf`), since the same handle and threshold
+on two pages would tell that somebody is in both: the faction that opens last in
+the reader's medium, on a tie the first in the order of the tags. The archive
+fixes that choice, not the bookmark, so until that faction opens the character
+is on no page and in no count. With no bookmark the medium is the episode. A
+page sends its covered members only from two up, whoever else is listed
+(`factionBands`): a single threshold under a faction's name would date its next
+member. A faction's page is built as an arc's: the stage, a generic page under
+fog whose "Show anyway" lifts the stage alone (`liftFaction`), and the members
+apart (`loadFactionBands`, `reads: 'band'`), drawn with no bookmark at the
+demo's end once the demo has reached the faction, else at the faction's own
+first appearance; the banner says how far (`visitor.faction`). It lists the
+current members, the former ones and one fog block, and draws no band for an
+empty list. One Piece's and Game of Thrones' pages with nobody at all say so in
+a line to a reader with a bookmark (`faction.nobody`), the same whether or not a
+member is still to come: Game of Thrones' Iron Bank lists nobody at any point.
+It links the faction's section of the ranks page when the series has one and it
+lists the faction for the same reader (`powerPage`); Game of Thrones' factions
+link theirs once their body is filed (#2506–#2509). The drawings past the first
+few of each band come through `loadDrawings`, except with no bookmark past the
+demo, where that call would not send the page's (#2385). A character's facts
+link the factions they belong to now that the reader has opened (`factionLinks`,
+the same rule): the affiliation line itself when it is a faction's name and
+nothing more, else a row of their own; a seat leaves out its body's name when
+that body is the one faction linked.
 
 Content routes are `/<series>/<locale>/…`; `/<locale>` is the hub and hosts
 legal/privacy pages. Unknown series and locales return 404. A 404 without a
@@ -1005,23 +1016,25 @@ emblem, its name, a bookmark ribbon with placeholder tiles under fog after it,
 and chips for what else follows the bookmark), and the hub's pages that carry
 social tags show the hub's (`/og/site/<locale>.png`, with every open series'
 tile); `siteImage` names them. `npm run og:images` draws every picture in
-Chrome, on the developer's machine. They are committed under `public/og/` and
-served as static assets, so the Worker never draws one. Each picture uses the
-record's first drawing, never a redrawing, and prints the name and one line of
-the page a link preview fetches with no bookmark (`pageReader`, drawn at the
-record's first appearance in both media): a character's epithet, else its role;
-a fruit's type; an ability's Nen type, else its kind; a place's form and region;
-a ship's or a faction's kind; where an arc or a season runs (#2038), not its
-saga, whose name can tell what a later arc holds. No word of a name is ever
-broken in two, except a compound at its hyphen: a long one shrinks the name. So
-a card says what the page's title says, the record's own name where the anime
-names it otherwise (Hagya, not Leol, which the manga gives only at chapter 240),
-and `scripts/og-images.test.mjs` holds the two equal for every such record and
-every record of one source only, whose page and card are its source's reader's
-at the record's threshold. Re-run the script after changing a record, a first
-drawing, a layout, a hub emblem, a theme, a series' name, the site cards' words
-or a font. It draws only what changed. `scripts/og-images.test.mjs` fails while
-a picture is missing, stale or orphaned.
+Chrome, on the developer's machine, once every face its text is set in has
+loaded; it stops when one does not, rather than draw it in a fallback face
+(#2476). They are committed under `public/og/` and served as static assets, so
+the Worker never draws one. Each picture uses the record's first drawing, never
+a redrawing, and prints the name and one line of the page a link preview fetches
+with no bookmark (`pageReader`, drawn at the record's first appearance in both
+media): a character's epithet, else its role; a fruit's type; an ability's Nen
+type, else its kind; a place's form and region; a ship's or a faction's kind;
+where an arc or a season runs (#2038), not its saga, whose name can tell what a
+later arc holds. No word of a name is ever broken in two, except a compound at
+its hyphen: a long one shrinks the name. So a card says what the page's title
+says, the record's own name where the anime names it otherwise (Hagya, not Leol,
+which the manga gives only at chapter 240), and `scripts/og-images.test.mjs`
+holds the two equal for every such record and every record of one source only,
+whose page and card are its source's reader's at the record's threshold. Re-run
+the script after changing a record, a first drawing, a layout, a hub emblem, a
+theme, a series' name, the site cards' words or a font. It draws only what
+changed. `scripts/og-images.test.mjs` fails while a picture is missing, stale or
+orphaned.
 
 ## Localization
 
@@ -1039,7 +1052,9 @@ power is met and one of its seats is held or vacant, as that body's name on the
 ranks page and on the seat links of a character who holds one of its seats
 (`seatsHeldBy`). Hunter x Hunter's group names live in
 `src/i18n/dictionaries/hunter-x-hunter/groups.ts` and reach a page the first way
-or the last. Both tables are a series' `groups` in the registry
+or the last. Game of Thrones' house and body names live in
+`src/i18n/dictionaries/game-of-thrones/groups.ts` and reach a page the first way
+or the last (#2032, #2505). These tables are a series' `groups` in the registry
 (`src/data/series/index.ts`), read through `groupLabel`
 (`src/server/archive/printed.server.ts`). One Piece's seas' names live in
 `src/i18n/dictionaries/one-piece/seas.ts` and reach the places page only for the
@@ -1237,11 +1252,22 @@ sent. Only `game-of-thrones/archive.ts` imports the geometry
 - The ranks page (`/{series}/{locale}/ranks`, `/power` until #1194, which
   `movedPageRedirect` in `src/lib/legacyRedirect.ts` answers with a 301 that
   keeps the query for every series with the page) draws the bodies of power. One
-  Piece and Hunter x Hunter have it (`Series.features.power`). Hunter x Hunter's
-  opened before its first body was filed (owner, #1442), and #1443 to #1447 file
-  its bodies one by one: a reader sees a body once a seat of it is held or
-  vacant, so with no bookmark the demo's end shows the Hunter Association's
-  Chairman (#1443), and before a body opens the page says nothing is open. The
+  Piece, Hunter x Hunter and Game of Thrones have it (`Series.features.power`).
+  Hunter x Hunter's opened before its first body was filed (owner, #1442), and
+  #1443 to #1447 file its bodies one by one: a reader sees a body once a seat of
+  it is held or vacant, so with no bookmark the demo's end shows the Hunter
+  Association's Chairman (#1443), and before a body opens the page says nothing
+  is open. Game of Thrones' opened the same way, with no body (#2505); #2506 to
+  #2509 file its four. The Iron Throne and its small council (#2506) and the
+  Lords Paramount (#2509) are groups of the ranks page alone, each with a label
+  and no faction record, so neither has a faction page. A holding, a seat's
+  `told` or a body one medium alone tells carries `source` (`Dated.source`), as
+  an affiliation step does: its gate carries it (`withFeatures`), so a reader of
+  the other medium never reaches it and the holder before it stays, on the ranks
+  page and on the holder's own page. A holding's source may only agree with its
+  seat's and its body's (`soleSource`). `bodyFaults` in `src/test/power.ts`
+  holds each medium's holders in their own order, so the show and the books may
+  change a seat at different points; `powerMedia.test.ts` pins both sides. The
   bodies live one per module in `src/data/series/<folder>/power/`, listed in the
   order of the page in `src/data/series/<folder>/power.ts`. Seat titles are a
   word or two, so `scripts/archive-gate.power.mjs` looks for each module by its
@@ -1308,9 +1334,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Bodies of power           | 15, with 119 seats                                      |
 | Arcs, places, ships       | 33 · 43 · 2                                             |
 | Saga modules              | 12, plus one for the devil fruits                       |
-| Line drawings             | 860, one per record, plus 462 redrawings of 262 records |
+| Line drawings             | 860, one per record, plus 475 redrawings of 267 records |
 | Chronicle stories         | 1924, for 353 characters                                |
-| Dated timelines           | 3007                                                    |
+| Dated timelines           | 3012                                                    |
 | Affiliation steps         | 1204                                                    |
 | Status steps              | 947                                                     |
 | Origins that link a place | 120                                                     |
@@ -1339,15 +1365,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 472                                                                                     |
-| Characters             | 335                                                                                     |
+| Records                | 493                                                                                     |
+| Characters             | 338                                                                                     |
+| Factions               | 18                                                                                      |
+| Bodies of power        | 4, with 27 seats                                                                        |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 478, one per record and 6 for the seasons' headings, plus 304 redrawings of 216 records |
-| Chronicle stories      | 3078, for 335 characters                                                                |
-| Dated timelines        | 1711                                                                                    |
-| Affiliation steps      | 407                                                                                     |
-| Status steps           | 649                                                                                     |
+| Line drawings          | 499, one per record and 6 for the seasons' headings, plus 307 redrawings of 218 records |
+| Chronicle stories      | 3091, for 338 characters                                                                |
+| Dated timelines        | 1725                                                                                    |
+| Affiliation steps      | 422                                                                                     |
+| Status steps           | 655                                                                                     |
 | Later visits to places | 50                                                                                      |
 
 <!-- End of the generated counts. -->

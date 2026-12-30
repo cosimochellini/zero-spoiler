@@ -6,32 +6,6 @@ import {
 } from '~/data/art/stroke'
 import { circle, dots, ellipse, SEA, shadow } from '~/lib/svg/primitives'
 
-/** Perona's parasol, tipped as if over her shoulder. */
-const PARASOL_TILT = 'rotate(-24 80 112)'
-
-/** Brook's violin, with the C-bouts cut deep enough to read on a tile. */
-const BROOK_VIOLIN: Stroke[] = [
-  {
-    d: 'M74 70 C54 66 40 83 48 101 L54 101 Q67 114 44 123 L49 127 C28 155 52 172 78 172 C104 172 128 155 107 127 L112 123 Q89 114 102 101 L108 101 C116 83 102 66 82 70',
-  },
-  {
-    d: 'M99 73 Q122 81 114 105 L108 105 Q102 113 115 119 M114 130 C132 156 111 178 79 178',
-    role: 'soft',
-  },
-  {
-    d: 'M110 88 l6 2 M109 98 l6 2 M116 143 l6 2 M114 154 l5 3 M107 163 l5 4',
-    role: 'ambient',
-  },
-  { d: 'M72 96 L74 33 Q68 16 80 15 C94 15 88 32 80 24 M82 34 L84 96 H72' },
-  { d: 'M73 40 h-9 M83 40 h9 M73 51 h-9 M83 51 h9' },
-  { d: 'M78 40 V144', role: 'ambient' },
-  { d: 'M68 134 Q78 130 88 134 M71 144 H85 L81 166 H75 Z', role: 'soft' },
-  {
-    d: 'M65 108 C55 104 70 137 55 134 M91 108 C101 104 86 137 101 134 M58 120 h7 M91 120 h7',
-    role: 'accent',
-  },
-]
-
 /** The plate flying off the top of the stack. */
 const PLATE_FALL = 'rotate(-30 118 76)'
 
@@ -158,6 +132,60 @@ const MORIA_PORTRAIT: Stroke[] = [
   },
 ]
 
+const BROOK_AFRO: Stroke[] = [
+  {
+    d: 'M47 148Q22 157 22 135Q3 129 15 110Q0 94 16 81Q9 63 28 59Q24 43 46 42M112 44Q135 41 133 63Q151 64 144 84Q161 96 146 110Q156 133 136 136Q136 155 112 149',
+  },
+  {
+    d: 'M26 96Q25 82 37 81M121 79Q134 80 132 95M26 116Q22 124 35 127M132 118Q132 126 124 127',
+    role: 'soft',
+  },
+  {
+    d: 'M45 115Q32 61 80 61Q128 61 115 115L101 123L98 140Q82 150 62 140L59 123Z',
+  },
+  { d: 'M64 65L74 76L69 85L83 89L89 79L97 83' },
+  { d: 'M72 145V159M88 145V159M72 154H88' },
+]
+
+const BROOK_FORMAL: Stroke[] = [
+  ...BROOK_AFRO,
+  {
+    d: 'M47 49L45 14Q67 5 96 10L104 41M34 52Q64 36 115 40Q121 51 84 54Q46 60 34 52Z',
+  },
+  { d: 'M48 33Q70 25 100 26M57 18L59 26', role: 'soft' },
+  {
+    d: 'M71 160L44 149L46 177L71 168H89L114 177L116 149L89 160ZM71 160V168M89 160V168',
+    role: 'accent',
+  },
+]
+
+const PERONA_HEAD: Stroke[] = [
+  {
+    d: 'M13 44C1 36 7 11 23 19Q35 24 26 35L33 43L20 39Q19 50 7 52ZM130 36C118 13 147 12 148 28Q149 36 141 39L152 47Q134 48 130 36Z',
+  },
+  {
+    d: 'M55 47L43 14L67 26L80 4L96 26L116 13L106 48ZM54 39H107',
+    role: 'accent',
+  },
+  {
+    d: 'M34 87Q30 42 79 46Q129 42 126 86L112 74L104 88L93 74L85 88L72 74L61 86L49 73Z',
+  },
+  {
+    d: 'M40 82Q33 129 80 136Q126 128 120 83M32 64L20 52L11 72L30 78M129 62L145 53L151 73L131 77',
+  },
+  {
+    d: 'M26 77C1 93 30 134 5 148C51 148 25 95 36 83M135 76C157 98 133 129 156 152C112 146 136 100 124 86',
+  },
+  {
+    d: 'M53 127L42 140L63 150L37 166L66 169L80 181L94 168L122 165L99 150L117 140L105 126',
+  },
+  { d: 'M80 149L62 139V162L80 153L98 162V139Z' },
+  {
+    d: 'M19 93Q29 133 16 141M138 96Q130 127 143 140M49 65L56 57M58 67L68 55M71 66L77 55M89 66L92 56',
+    role: 'soft',
+  },
+]
+
 /** The drawings of the records filed in the thriller bark stretch of the route. */
 export const thrillerBarkArt = {
   // The fog hides the hull until 343 (ch. 449).
@@ -205,66 +233,11 @@ export const thrillerBarkArt = {
     ...SEA.slice(1),
   ],
 
-  // His top hat and violin from 338 (ch. 443). No shadow until
-  // he gets it back at 362 (ch. 467).
-  'brook': [
-    ...moved(BROOK_VIOLIN, 'translate(-8 0) rotate(16 78 100)'),
-    ...moved(
-      [
-        { d: ellipse(36, 34, 20, 6) },
-        { d: 'M16 34 L20 61 Q36 68 52 61 L56 34 M19 52 Q36 59 53 52' },
-        { d: 'M19 57 C-8 59 17 75 36 73 C55 75 80 59 53 57' },
-        { d: 'M23 41 l1 7 M30 43 l1 7', role: 'ambient' },
-      ],
-      'translate(-3 -10) rotate(-18 36 50)',
-    ),
-    { d: 'M104 174 Q125 98 149 37 L154 44 L146 46' },
-    { d: 'M154 44 L114 161 L108 159 M115 157 L110 172 L105 170', role: 'soft' },
-  ],
+  // The tilted hat, afro, skull crack and cravat on Thriller Bark (339). No
+  // shadow yet.
+  'brook': BROOK_FORMAL,
 
-  // Her parasol, open and tilted in 3/4: the dome with two small devil
-  // horns, its far side hatched, the band of square teeth round the rim and
-  // the shaft down to its curled handle. Two of her ghosts drift beside it as
-  // eyeless wisps, in her colour. She carries it when she is first seen at
-  // 343 (ch. 449), as her ghosts drift home to her.
-  'perona': [
-    {
-      d: 'M20 96 C24 64 50 44 80 44 C110 44 136 64 140 96',
-      transform: PARASOL_TILT,
-    },
-    { d: ellipse(80, 96, 60, 14), transform: PARASOL_TILT },
-    {
-      d: 'M138.3 99.4 V106.4 L133.1 109.5 V102.5 M124.9 105.3 V112.3 L114.1 114.5 V107.5 M101.3 109.1 V116.1 L87.2 116.9 V109.9 M72.8 109.9 V116.9 L58.7 116.1 V109.1 M45.9 107.5 V114.5 L35.1 112.3 V105.3 M26.9 102.5 V109.5 L21.7 106.4 V99.4',
-      role: 'soft',
-      transform: PARASOL_TILT,
-    },
-    {
-      d: 'M80 44 C68 58 60 80 58 109 M80 44 C92 58 100 80 102 109',
-      role: 'soft',
-      transform: PARASOL_TILT,
-    },
-    {
-      d: 'M120 60 l6 -4 M128 72 l6 -4 M133 84 l6 -4',
-      role: 'ambient',
-      transform: PARASOL_TILT,
-    },
-    {
-      d: 'M64 50 c-6 -3 -10 -10 -9 -17 c4 5 9 8 14 9 M96 50 c6 -3 10 -10 9 -17 c-4 5 -9 8 -14 9',
-      transform: PARASOL_TILT,
-    },
-    {
-      d: 'M80 110 V166 c0 9 -5 13 -11 13 c-6 0 -8 -6 -4 -9 c3 -2 7 0 6 3',
-      transform: PARASOL_TILT,
-    },
-    {
-      d: 'M18 172 C10 162 14 146 26 146 C38 146 42 160 34 168 C29 173 30 182 40 188 C28 190 20 182 18 172 Z',
-      role: 'accent',
-    },
-    {
-      d: 'M146 132 C154 124 154 112 144 110 C134 108 128 118 134 126 C138 132 134 140 124 142 C136 146 142 138 146 132 Z',
-      role: 'accent',
-    },
-  ],
+  'perona': [...PERONA_HEAD, shadow(80, 188, 47)],
 
   // The bridal veil under its crown of flowers, folds falling to a wavy hem,
   // and the two warthog's tusks curving up out from under it. She proposes
@@ -892,62 +865,32 @@ export const thrillerBarkRedrawn: Redrawings = {
     },
   ],
 
-  // The shadow returns after Ryuma's defeat. At his farewell concert
-  // (517, ch. 598) he wears heart shades and plays his shark guitar.
   'brook': [
+    // His shadow comes back after the duel with Ryuma.
     {
       episode: 362,
       chapter: 467,
-      value: [...thrillerBarkArt.brook, shadow(70, 185, 48)],
+      value: [...BROOK_FORMAL, shadow(80, 188, 47)],
     },
+    // The Soul King crown and heart shades at the farewell concert.
     {
       episode: 517,
       chapter: 598,
       value: [
-        ...moved(
-          [
-            {
-              d: 'M46 47 C20 15 1 36 17 47 C1 58 20 79 46 47 Z M46 47 C72 15 91 36 75 47 C91 58 72 79 46 47 Z',
-              role: 'accent',
-            },
-            {
-              d: 'M39 47 Q25 31 19 39 M53 47 Q67 31 73 39 M17 47 H6 L9 42 M75 47 H86 L83 42',
-              role: 'soft',
-            },
-          ],
-          'rotate(-12 46 47)',
-        ),
-        ...moved(
-          [
-            {
-              d: 'M-5 -80 L-7 -91 Q-3 -102 12 -106 Q19 -107 21 -101 Q12 -100 5 -80 Z',
-            },
-            {
-              d: 'M-6 -94 l-3 -3 M-2 -98 l-3 -4 M2 -101 l-2 -4 M7 -104 l-2 -4 M12 -106 l-1 -4 M17 -105 v-4',
-            },
-            { d: 'M-5 -80 L-6 2 H6 L5 -80' },
-            {
-              d: 'M-5 -70 h10 M-5 -59 h10 M-5 -48 h10 M-6 -38 h12 M-6 -29 h12 M-6 -21 h12 M-6 -13 h12 M-6 -6 h12',
-              role: 'ambient',
-            },
-            {
-              d: 'M-6 0 Q-13 -6 -15 -23 C-24 0 -12 8 -16 19 Q-23 32 -22 45 Q-24 70 -13 86 L-13 100 Q-7 99 -2 89 L0 61 L11 80 Q18 72 21 51 M22 41 Q22 31 16 19 C12 8 24 0 15 -23 Q13 -6 6 0',
-            },
-            {
-              d: 'M-21 36 Q-27 42 -35 42 Q-31 50 -22 51 M16 43 Q25 42 32 35 Q31 48 18 53',
-            },
-            { d: 'M-7 8 H7 M-8 15 H8' },
-            { d: circle(0, 29, 7) },
-            { d: 'M0 -79 V35', role: 'ambient' },
-            {
-              d: 'M-10 45 Q0 37 10 45 M-10 52 Q0 44 10 52 M-10 59 Q0 51 10 59',
-            },
-            { d: circle(-9, 67, 3) },
-            { d: 'M0 66 L5 71 L0 76 L10 79 L-1 84', role: 'soft' },
-          ],
-          'translate(78 98) rotate(36)',
-        ),
-        shadow(65, 186, 49),
+        ...BROOK_AFRO,
+        {
+          d: 'M45 53L32 18L61 32L79 6L99 31L129 16L114 53Q79 43 45 53ZM43 43Q80 33 117 43',
+        },
+        { d: 'M74 29L80 20L86 29L80 36Z', role: 'soft' },
+        {
+          d: 'M79 101Q62 83 48 94Q35 105 59 115Q71 117 79 101Q96 83 112 94Q124 106 101 115Q89 117 79 101Z',
+          role: 'accent',
+        },
+        {
+          d: 'M68 153Q49 145 48 157Q30 155 36 170Q47 165 51 177Q67 166 81 177Q96 165 110 175Q112 164 129 170Q133 155 115 158Q110 144 92 155',
+        },
+        { d: 'M58 159L64 165M99 164L105 157', role: 'soft' },
+        shadow(80, 188, 47),
       ],
     },
   ],

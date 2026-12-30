@@ -90,36 +90,6 @@ const PEKOMS_BOOT: Stroke[] = [
   { d: 'M42 156 H52', role: 'soft' },
 ]
 
-/**
- * Hody's pink newsboy cap in 3/4: the soft crown puffed out over the band,
- * its panels meeting at the button, the far side of the crown and of the band
- * hatched, the short visor out front with its underside hatched, and the
- * small trident on its left side, the one mark in his colour.
- */
-const HODY_CAP: Stroke[] = [
-  {
-    d: 'M44 126 C26 124 10 112 12 98 C16 72 54 52 94 54 C134 56 160 74 156 98 C154 112 140 120 124 122',
-  },
-  { d: 'M44 126 C68 134 102 132 124 122' },
-  { d: 'M46 136 C70 144 104 142 126 132 V122 M46 136 V126' },
-  { d: 'M46 134 C26 138 14 150 22 160 C32 170 70 166 90 146' },
-  { d: 'M26 154 C40 156 60 152 76 146', role: 'soft' },
-  { d: 'M32 162 l8 -6 M44 164 l9 -7 M58 162 l9 -7', role: 'ambient' },
-  {
-    d: 'M90 54 C76 72 68 98 70 132 M90 54 C110 70 120 94 120 126 M90 54 C58 64 34 84 30 112 M86 53 h8',
-    role: 'soft',
-  },
-  {
-    d: 'M134 70 l8 -5 M142 84 l9 -5 M142 100 l9 -5 M132 112 l9 -5',
-    role: 'ambient',
-  },
-  { d: 'M110 136 l6 -4 M117 133 l6 -4', role: 'ambient' },
-  {
-    d: 'M54 118 V90 M46 100 C46 108 62 108 62 100 M46 100 V93 L48 89 M62 100 V93 L60 89 M54 90 l-2 -4 M54 90 l2 -4',
-    role: 'accent',
-  },
-]
-
 /** Pekoms's two boots, one standing behind the other. */
 const PEKOMS_BOOTS: Stroke[] = [
   ...PEKOMS_BOOT.map((stroke) => ({
@@ -218,138 +188,86 @@ const DUTCHMAN_RIG: Stroke[] = [
   { d: 'M16 48 H54 M82 58 H142', role: 'soft' },
 ]
 
-/** The fur along the collar of Caribou's coat. */
-const CARIBOU_COLLAR: Stroke = {
-  d: 'M56 44 c-4 -6 2 -12 7 -9 c1 -6 9 -7 11 -2 c3 -5 11 -5 12 0 c3 -5 11 -4 11 2 c6 -2 9 5 5 9 c-2 6 -40 8 -46 0 Z',
-  role: 'soft',
-}
-
-/** The very long sleeves of Caribou's shirt inside the coat, his arms hidden in them. */
-const CARIBOU_SLEEVES: Stroke = {
-  d: 'M70 58 C68 80 66 110 68 140 H78 C77 110 78 82 80 60 M90 58 C92 80 94 110 92 140 H82 C83 110 82 82 80 60',
-  role: 'soft',
-}
-
-/** The far side of Caribou's dark coat, hatched. */
-const CARIBOU_HATCHING: Stroke = {
-  d: 'M124 78 l8 -4 M126 100 l9 -4 M128 122 l9 -4 M130 146 l9 -4 M132 168 l8 -4 M28 150 l8 -4 M30 128 l8 -4',
-  role: 'ambient',
-}
-
-/**
- * Caribou's coat sinking into a swamp of himself: the panels end in a
- * ragged hem that runs into a mud pool, bubbles rising off it in his
- * colour, the spots and sleeves above it plain.
- */
-const CARIBOU_SWAMP: Stroke[] = [
+const SHIRAHOSHI_LOCKS: Stroke[] = [
   {
-    d: 'M58 42 C50 46 42 52 38 64 L28 140 C30 146 34 138 38 146 C42 152 48 142 52 148 C56 152 60 144 60 140 L70 56',
+    d: 'M33 95Q13 85 19 65M16 45Q8 17 35 17Q63 9 74 40M84 33Q108 3 133 26Q157 42 138 76Q159 105 136 128Q149 150 157 143Q146 176 115 158',
   },
   {
-    d: 'M102 42 C110 46 118 52 122 64 L132 140 C130 146 126 138 122 146 C118 152 112 142 108 148 C104 152 100 144 100 140 L90 56',
-  },
-  CARIBOU_COLLAR,
-  { d: 'M70 56 L62 72 L56 140 M90 56 L98 72 L104 140', role: 'soft' },
-  {
-    d: 'M58 92 c2 -3 5 -2 4 1 M55 118 c2 -3 5 -2 4 1 M98 86 c2 -3 5 -2 4 1 M101 110 c2 -3 5 -2 4 1 M97 130 c2 -3 5 -2 4 1',
+    d: 'M27 46Q16 24 39 29M109 26Q134 28 128 53M134 86Q145 106 127 119',
     role: 'soft',
   },
-  CARIBOU_SLEEVES,
   {
-    d: 'M124 78 l8 -4 M126 100 l9 -4 M128 122 l9 -4 M30 128 l8 -4',
-    role: 'ambient',
+    d: 'M57 48Q82 20 116 61L126 84Q100 86 83 63Q81 85 60 90L68 75Q46 85 53 114Q63 165 17 165Q42 145 29 126Q13 106 36 83',
   },
   {
-    d: `M8 166 C20 150 52 148 80 152 C108 148 140 150 152 166 C140 182 20 182 8 166 Z M40 152 C38 158 40 162 44 164 M118 152 C120 158 118 162 114 164 ${circle(70, 168, 4)} ${circle(96, 164, 3)} ${circle(30, 168, 2.5)} ${circle(132, 170, 3)}`,
+    d: 'M113 84Q100 102 112 129Q116 158 93 161Q103 142 96 128M53 106Q64 129 82 131L99 121',
+  },
+  { d: 'M38 104Q32 119 41 129L39 146M123 90Q115 108 124 132', role: 'soft' },
+  {
+    d: 'M12 69L12 42L27 51Q48 32 64 55Q50 79 27 60ZM46 44Q39 56 48 67M29 52L36 59',
     role: 'accent',
   },
-  { d: 'M24 174 C50 180 110 180 136 174', role: 'soft' },
+  { d: 'M61 123L59 141L42 161M94 128L95 146' },
+  {
+    d: `${circle(57, 149, 5)} ${circle(68, 157, 5)} ${circle(80, 160, 5)} ${circle(91, 153, 5)}`,
+  },
 ]
 
-/**
- * The iron double door of the Hard-Shell Tower, which Luffy opens on her in
- * ch. 612: the two leaves, ring knockers high up and handles near the
- * floor, three swords and a double-bladed axe stuck in it, the far edge
- * hatched.
- */
-const SHIRAHOSHI_DOOR: Stroke[] = [
-  { d: 'M22 160 V16 H138 V160 M80 16 V88 M80 148 V160' },
+const HODY_MANE: Stroke[] = [
   {
-    d: `${circle(72, 44, 5)} ${circle(88, 44, 5)} M72 150 v8 M88 150 v8`,
-    role: 'soft',
+    d: 'M30 66L15 91L30 86L10 125L34 117L20 158L57 138M128 67L151 92L133 88L153 125L130 117L145 157L109 142',
   },
+  { d: 'M37 68L46 113L64 145L84 153L112 127L126 71M72 79L62 99L87 97' },
   {
-    d: 'M30 24 L50 44 M28 30 l8 -8 M24 20 l4 4 M106 30 L128 50 M104 36 l8 -8 M100 26 l4 4 M30 130 L50 150 M28 136 l8 -8 M24 126 l4 4',
+    d: 'M50 112L39 130L58 124M109 124L125 131L116 107M56 133L54 155L65 145M100 141L110 150L108 132',
   },
+  { d: 'M44 143L12 174L48 165L77 181L115 164L148 176L125 145' },
   {
-    d: 'M100 98 L132 86 M124 76 C134 74 140 80 138 92 C134 90 130 92 128 94 Z M106 88 C96 86 92 94 96 104 C98 100 102 100 104 100 Z',
-  },
-  { d: 'M130 26 l8 -5 M130 64 l8 -5 M130 112 l8 -5', role: 'ambient' },
-  { d: 'M-4 160 H164', role: 'ambient', dashed: true },
-]
-
-/** A long lock of her hair falling across the door, behind the grip. */
-const SHIRAHOSHI_LOCK: Stroke[] = [
-  {
-    d: 'M-4 34 C20 46 36 62 46 80 M86 126 C100 146 114 172 124 200 M-4 54 C18 66 30 80 38 94 M76 136 C88 156 98 178 106 200',
-  },
-  {
-    d: 'M2 46 C22 58 34 70 42 86 M84 146 C96 164 106 182 112 198',
+    d: 'M38 85L26 104M39 98L29 112M45 124L34 142M125 95L136 111M123 121L133 138M61 157L69 169M99 156L91 169',
     role: 'soft',
   },
 ]
 
-/**
- * The taiyaki grip itself in 3/4, clipped onto the lock: the fish-shaped cake
- * and its fin in her colour, the crust in short staggered lines, its edge
- * showing the cake is thick, and the pin through the hair. No eye on the fish.
- */
-const SHIRAHOSHI_GRIP: Stroke[] = moved(
-  [
-    {
-      d: 'M40 132 C40 116 58 108 80 109 C94 110 104 116 108 122 L126 110 C122 122 122 134 126 146 L108 138 C104 146 92 154 80 154 C58 154 40 148 40 132 Z',
-      role: 'accent',
-    },
-    { d: 'M62 110 L72 100 L86 110', role: 'accent' },
-    {
-      d: 'M44 142 C48 152 62 158 80 158 C94 158 104 152 108 146',
-      role: 'soft',
-    },
-    {
-      d: 'M54 116 C48 126 48 140 54 150 M110 130 L120 122 M110 134 L120 140',
-      role: 'soft',
-    },
-    {
-      d: 'M66 117 l7 7 M86 115 l7 7 M56 129 l7 7 M96 128 l6 6 M68 141 l7 7 M86 141 l7 7',
-      role: 'soft',
-    },
-    { d: 'M42 148 H18 Q14 151 18 154 H40' },
-  ],
-  'translate(70 108) rotate(30) scale(0.86) translate(-82 -132)',
-)
-
-/**
- * Caribou's long-sleeved shirt without his coat, as he wears it in the Udon
- * mine: the body and collar, the very long sleeves brought round to the
- * front, the far side hatched.
- */
-const CARIBOU_PRISON_SHIRT: Stroke[] = [
-  {
-    d: 'M56 40 C66 46 94 46 104 40 L124 52 C130 72 132 100 128 128 L112 122 L110 150 H50 L48 122 L32 128 C28 100 30 72 36 52 Z',
-  },
-  { d: 'M66 44 L80 58 L94 44', role: 'soft' },
-  {
-    d: 'M32 128 C38 146 52 160 72 166 M48 122 C52 138 62 150 74 156 M128 128 C122 146 108 160 88 166 M112 122 C108 138 98 150 86 156',
-  },
-  {
-    d: 'M116 60 l8 -4 M120 80 l8 -4 M120 100 l8 -4 M114 136 l8 -4',
-    role: 'ambient',
-  },
-  shadow(80, 186, 46),
+const HODY_JONES_HEAD: Stroke[] = [
+  { d: 'M31 70Q22 10 78 12Q134 11 128 70L110 51L52 55Z', role: 'accent' },
+  ...HODY_MANE,
 ]
 
-/** The cross on the chest of Caribou's shirt. */
-const CARIBOU_CROSS = 'M76 74 h8 v6 h6 v8 h-6 v12 h-8 v-12 h-6 v-8 h6 Z'
+const HODY_UNCAPPED: Stroke[] = [
+  {
+    d: 'M31 70L15 46L38 53L29 19L57 38L72 7L89 30L123 12L115 41L145 29L128 70',
+    role: 'accent',
+  },
+  ...HODY_MANE,
+]
+
+// Drooping forelock, pointed ears and a whirl of beard.
+const CARIBOU_HEAD: Stroke[] = [
+  {
+    d: 'M33 116L8 156L24 100L11 111Q24 85 23 57Q31 10 84 26Q144 8 140 79L151 108L136 99L151 155L117 127',
+  },
+  {
+    d: 'M85 26Q63 43 82 59Q101 76 74 87Q82 76 66 64Q44 43 72 23Q74 9 96 10Q85 15 85 26Z',
+    role: 'accent',
+  },
+  {
+    d: 'M35 90L11 73L22 104L38 110L49 136L80 151L111 136L122 110L138 104L149 73L125 90M36 83L48 54L59 59M94 55L109 47L124 81',
+  },
+  { d: 'M81 90L73 102H88' },
+  {
+    d: 'M71 145Q42 159 32 132L48 137L40 120L60 133M106 138L125 119L120 136L139 132L117 149',
+  },
+  { d: 'M89 146Q65 153 85 171Q111 184 111 151Q107 162 95 158Q86 155 104 144' },
+]
+
+const CARIBOU_SWAMP: Stroke[] = [
+  ...moved(softened(CARIBOU_HEAD), 'translate(19 0) scale(0.76)'),
+  {
+    d: 'M7 162Q32 132 81 140Q139 134 153 162Q80 184 7 162ZM32 157Q53 167 78 158M98 154Q109 149 126 158',
+    role: 'accent',
+  },
+  shadow(80, 188, 47),
+]
 
 /** The drawings of the records filed in the fish man island stretch of the route. */
 export const fishManIslandArt = {
@@ -383,32 +301,8 @@ export const fishManIslandArt = {
     },
   ],
 
-  // His fur coat, worn draped over the shoulders like a cape and hanging
-  // open: dark outside, hatched, the front edges turned back on the spotted
-  // lining, whose spots are in his colour, and the fur of the collar along
-  // the top. Inside it, his arms hidden in the long sleeves of his shirt; across
-  // the hem lies the flintlock he shoots the Marine with. He wears the coat
-  // at Grove 46 from 519 and fires the gun at 521 (ch. 601), still in the
-  // Return to Sabaody arc. The stages are in `fishManIslandRedrawn`: the
-  // swamp at 523, the Udon prison at 919, the cuffs off at 937 and the coat
-  // back at 1088.
-  'caribou': [
-    { d: 'M58 42 C50 46 42 52 38 64 L22 178 Q40 184 58 180 L70 56' },
-    { d: 'M102 42 C110 46 118 52 122 64 L138 178 Q120 184 102 180 L90 56' },
-    CARIBOU_COLLAR,
-    { d: 'M70 56 L62 72 L50 180 M90 56 L98 72 L110 180', role: 'soft' },
-    {
-      d: 'M58 92 c2 -3 5 -2 4 1 M55 118 c2 -3 5 -2 4 1 M59 140 c2 -3 5 -2 4 1 M53 160 c2 -3 5 -2 4 1 M98 86 c2 -3 5 -2 4 1 M101 110 c2 -3 5 -2 4 1 M97 130 c2 -3 5 -2 4 1 M103 152 c2 -3 5 -2 4 1 M99 170 c2 -3 5 -2 4 1 M57 172 c2 -3 5 -2 4 1',
-      role: 'accent',
-    },
-    CARIBOU_SLEEVES,
-    CARIBOU_HATCHING,
-    {
-      d: 'M36 176 C32 170 36 164 44 164 L54 165 L60 160 H124 V166 H64 L58 172 H52 C46 174 42 178 36 176 Z',
-    },
-    { d: 'M56 172 C56 178 62 179 65 176 V172 M60 160 l-3 -6 h6', role: 'soft' },
-    shadow(80, 190, 58),
-  ],
+  // Forelock, pointed ears and spiral beard (ep. 519).
+  'caribou': [...CARIBOU_HEAD, shadow(80, 188, 47)],
   // His shovel stood upright with its blade in the ground: the grip, the long
   // wooden handle, the collar and the pointed blade in his colour, its tread
   // seen from above and the half that turns away hatched. He carries it
@@ -503,12 +397,7 @@ export const fishManIslandArt = {
     ...SEA,
   ],
 
-  // His pink newsboy cap in 3/4 with the small trident on its left side,
-  // which the cap wears from his first scene at 530 (ch. 611). The stages
-  // are in `fishManIslandRedrawn`: the real trident beside the cap at 535
-  // (ch. 616), the trident alone once the cap is gone at 551 (ch. 631), and
-  // the rifle he shot Otohime with at 552 (ch. 632).
-  'hody-jones': [...HODY_CAP, shadow(84, 178, 62)],
+  'hody-jones': [...HODY_JONES_HEAD, shadow(80, 188, 47)],
 
   // Noah looming over the district, the enormous ark in the district's
   // colour with its round curled figurehead, the dip in its rail, the bridge
@@ -546,39 +435,23 @@ export const fishManIslandArt = {
     { d: 'M-4 166 C40 160 120 162 164 168', role: 'ambient', dashed: true },
   ],
 
-  // His gold crown in 3/4, shaped like a tulip, its points in his colour,
-  // the inside and the far side hatched and one jewel on the band, and his
-  // gold trident standing beside it: the outer prongs curving out like a
-  // lyre and a heart-shaped scroll under the head, not his son's square
-  // one. He wears both when he rides down on his whale at 530.
+  // His tulip crown above the curls and round nose (530).
   'neptune': [
     {
-      d: 'M44 132 C42 124 42 114 44 104 C50 112 56 122 60 140 C62 124 70 110 78 100 C86 110 94 124 96 140 C100 122 106 112 112 104 C114 114 114 124 112 132',
+      d: 'M48 48Q18 37 25 68Q-2 80 17 102Q0 130 25 137Q18 161 51 156Q65 182 81 165Q109 181 116 156Q146 163 137 133Q161 124 144 100Q162 77 136 67Q138 35 109 46',
+    },
+    {
+      d: 'M52 51Q32 86 48 101M108 51Q130 80 112 101M46 74L68 79M93 79L116 73M55 84H59M101 84H105M64 96A16 13 0 1 0 96 96A16 13 0 1 0 64 96M67 104Q41 96 29 123Q58 125 80 111Q104 126 130 121Q117 97 93 105',
+    },
+    {
+      d: 'M51 54Q53 30 39 14L67 29L80 6L94 29L122 14Q107 34 110 54Z M51 43H109M74 32L80 24L86 32L80 40Z',
       role: 'accent',
     },
     {
-      d: 'M54 122 C58 114 62 110 66 106 C68 112 70 120 70 126 M86 126 C86 120 88 112 90 106 C94 110 98 114 102 122',
+      d: 'M62 126Q80 138 97 125M39 133Q32 145 50 146M64 145Q82 166 81 142M108 134Q129 144 109 147M30 78Q17 85 29 96M130 79Q143 88 130 96',
       role: 'soft',
     },
-    { d: 'M44 132 A34 8 0 0 0 112 132 M44 132 V160 A34 8 0 0 0 112 160 V132' },
-    { d: 'M78 148 l4 5 l-4 5 l-4 -5 Z', role: 'soft' },
-    { d: 'M46 148 C58 154 98 154 110 148', role: 'soft' },
-    {
-      d: 'M68 122 l4 -4 M74 126 l4 -4 M82 126 l4 -4 M98 140 l6 -3 M100 150 l6 -3 M100 160 l6 -3',
-      role: 'ambient',
-    },
-    { d: 'M128 190 V64 M134 190 V64' },
-    { d: 'M126 190 h10 v4 h-10 Z' },
-    {
-      d: 'M131 64 C122 60 120 50 126 48 C130 48 131 54 131 58 C131 54 132 48 136 48 C142 50 140 60 131 64',
-    },
-    {
-      d: 'M131 48 V16 M131 46 C120 46 116 38 116 22 M131 46 C142 46 146 38 146 22',
-    },
-    {
-      d: 'M131 8 L128 18 H134 Z M116 14 L113 24 H119 Z M146 14 L143 24 H149 Z',
-    },
-    shadow(90, 182, 56),
+    shadow(80, 188, 46),
   ],
   // His gold trident at a slant, long and thin as he carries it: three
   // straight prongs rising from a square-cornered crossbar, the middle one
@@ -658,12 +531,10 @@ export const fishManIslandArt = {
     shadow(80, 180, 54),
   ],
 
-  // Her hairgrip, a taiyaki filled with red bean paste, caught in a long
-  // lock of her pink hair, in front of the iron door of the Hard-Shell
-  // Tower with the blades stuck in it: a grip that size against that door
-  // can only be a giant's. Luffy opens the door on her at 531 (ch. 612). The
-  // stage at 569, in `fishManIslandRedrawn`, brings in the Sea Kings.
-  'shirahoshi': [...SHIRAHOSHI_DOOR, ...SHIRAHOSHI_LOCK, ...SHIRAHOSHI_GRIP],
+  // The taiyaki clip in Shirahoshi’s long locks and the pearls at her neck
+  // in the tower (531).
+  'shirahoshi': [...SHIRAHOSHI_LOCKS, shadow(80, 188, 47)],
+
   // The one sword he is first seen with, a katana with no guard in a sheath
   // covered in long spots, and the gourd he drinks from leaning beside it,
   // a cord tied round its waist. The eight swords come out much later.
@@ -815,60 +686,41 @@ export const fishManIslandArt = {
     shadow(70, 186, 56),
   ],
 
-  // Her petition, a stack of sheets with the top one's corner curling up,
-  // the sheet beneath peeking out askew, and the signatures in her colour.
-  // She asks the people to sign in episode 540 (chapter 621), where Arlong
-  // also snatches "the papers with signatures". No pen: none is shown.
   'otohime': [
-    { d: 'M125.2 123.6 L114 50 L34 58 L49.4 159.2 L101.4 154' },
     {
-      d: 'M125.2 123.6 C119.8 125.9 112.3 126.4 104 123.3 C107.2 132.5 104.6 146.1 101.4 154',
-    },
-    { d: 'M125.2 123.6 C123.4 138.7 116.8 148.7 101.4 154', role: 'soft' },
-    { d: 'M125.2 123.6 L129.4 151.2 L101.4 154', role: 'soft' },
-    { d: 'M39.8 122.8 L26.3 54.1 L102.5 40.9 L105 50.9' },
-    { d: 'M34 58 V70 L49.4 171.2 L129.4 163.2 V151.2' },
-    {
-      d: 'M34.8 67.7 L49.4 163.4 L129.4 155.4 M34.8 71.9 L49.4 167.6 L129.4 159.6',
-      role: 'ambient',
+      d: 'M27 169Q8 143 26 103Q14 61 50 51C-20 1 78 -9 76 52M86 52C79 -12 183 8 110 52Q148 66 132 107Q151 147 129 168',
     },
     {
-      d: 'M48 69.7 L104 64.1 M49.4 78.9 L105.4 73.3 M50.8 88.1 L86.8 84.5',
-      role: 'soft',
+      d: 'M39 88Q46 135 80 148Q119 131 121 88M33 94Q63 74 77 57Q98 82 128 92M46 95Q59 84 70 97Q59 114 46 95M92 97Q104 84 116 95Q103 114 92 97',
     },
     {
-      d: 'M53.6 106.5 C56 98.8 59.9 100.2 59.7 106.8 C59.2 111.5 64.1 103.6 67.5 102.3 S74.2 106.3 77.3 102.2 M85.8 105.1 C88.6 97.4 92.8 98.8 92.5 105.4 C91.9 110.1 97.3 102.1 101 100.8 S108.2 104.8 111.6 100.7 M56.1 123 C59.2 115.3 63.6 116.7 63.2 123.3 C62.5 128 68.4 119.9 72.5 118.6 S80.2 122.5 83.8 118.4 M90.4 121.5 C92.2 113.8 95.5 115.4 95.5 121.9 C95.2 126.6 99.1 118.7 101.9 117.5 S107.6 121.6 110.1 117.6 M60.9 141.2 C63.7 133.5 67.8 134.9 67.5 141.5 C66.9 146.2 72.3 138.2 76.1 136.9 S83.3 140.9 86.6 136.8',
+      d: 'M49 52L39 29L68 39L81 18L94 39L121 28L111 53Q79 46 49 52ZM70 125Q79 119 91 125Q80 136 70 125Z',
       role: 'accent',
     },
-    shadow(89.4, 181.2, 60),
+    {
+      d: 'M58 94V101M104 94V101M47 93L42 87M113 92L118 85M78 109L81 113M35 119Q48 134 39 157M119 123Q111 142 122 154M58 138L53 165L79 176L106 165L102 138',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
-  // The sheer face of the Red Line rising out of the frame, its far side
-  // hatched, the holds he gouged with his bare hands climbing it in his
-  // colour, and a broken shackle lying open at its foot with its chain: the
-  // climb and the freed slaves, as Hancock tells them. No sun: that is the
-  // crew's mark.
+  // Tiger. The striped head wrap, curled side locks, flat nose and long forked beard.
   'fisher-tiger': [
-    { d: 'M106 -4 L112 30 L104 64 L112 98 L104 128 L110 156' },
-    { d: 'M-4 152 C34 150 76 156 110 156 L164 146' },
     {
-      d: 'M116 24 l18 -10 M114 56 l20 -11 M118 88 l20 -11 M114 118 l20 -11 M116 146 l18 -10 M144 30 l16 -9 M144 66 l16 -9 M146 100 l14 -8',
-      role: 'ambient',
+      d: 'M30 79Q17 22 74 16Q132 10 132 75L121 60Q77 43 35 65ZM32 40Q74 16 127 39M27 53Q77 29 131 52',
     },
     {
-      d: 'M-4 40 L18 36 L28 42 L50 38 M40 106 L60 102 L72 108 L96 104',
-      role: 'soft',
-    },
-    {
-      d: 'M58 140 l4 -9 M64 141 l4 -9 M70 142 l4 -9 M76 116 l4 -9 M82 117 l4 -9 M88 118 l4 -9 M50 90 l4 -9 M56 91 l4 -9 M62 92 l4 -9 M74 64 l4 -9 M80 65 l4 -9 M86 66 l4 -9 M52 38 l4 -9 M58 39 l4 -9 M64 40 l4 -9 M74 14 l4 -9 M80 15 l4 -9 M86 16 l4 -9',
+      d: 'M33 78L23 67Q4 64 12 88L23 104Q6 98 12 120L30 138L26 124L45 144L40 113M127 78L138 64Q157 67 147 91L140 103Q156 97 149 121L130 138L135 122L113 145L120 112',
       role: 'accent',
     },
     {
-      d: 'M62 170 C54 156 26 156 20 170 C14 184 30 194 52 190 L50 183 C34 186 26 180 30 172 C34 164 52 164 56 172 Z',
+      d: 'M37 67L43 106L60 118L80 111L101 118L117 106L123 65M69 76L60 94L79 99L99 94L90 77',
     },
-    { d: 'M38 158 v6 M24 166 l4 4', role: 'soft' },
-    { d: 'M64 166 h12 a4 4 0 0 1 0 8 h-12 a4 4 0 0 1 0 -8 Z M76 170 H96' },
-    { d: 'M100 174 a4 4 0 0 1 -4 -4 a4 4 0 0 1 4 -4 h6', role: 'soft' },
-    { d: 'M-4 196 C60 190 120 190 164 194', role: 'ambient', dashed: true },
+    { d: 'M44 109Q68 145 116 109L111 148L91 179L80 152L64 180L50 149Z' },
+    {
+      d: 'M41 44L45 33M56 39L60 28M74 36L76 25M93 36L91 25M109 39L106 31M19 77L29 91M138 85L145 74M59 132L67 158M72 133L74 147M96 131L92 160M103 128L100 143',
+      role: 'soft',
+    },
+    shadow(80, 188, 49),
   ],
   // His plain silver trident at a slant, the three prongs curving up out of
   // a collar in his colour, and the belt he slings it on looped round the
@@ -1167,48 +1019,6 @@ export const fishManIslandArt = {
   ],
 } satisfies Drawings
 
-/**
- * The head of Hody's trident upright on x 80: the outer prongs, each a thin
- * pole with a plain point, and the one curved base they rise out of. No
- * crossbar and no collar.
- */
-const HODY_PRONGS: Stroke = {
-  d: 'M66 46 V26 L68 18 L70 26 V46 M90 46 V26 L92 18 L94 26 V46',
-}
-const HODY_PRONG_BASE: Stroke = {
-  d: 'M66 46 C66 56 72 62 78 62 M70 46 C70 52 74 57 78 57 M94 46 C94 56 88 62 82 62 M90 46 C90 52 86 57 82 57',
-}
-
-/** The long thin pole of Hody's trident, its middle prong and its capped butt. */
-const HODY_TRIDENT_POLE: Stroke[] = [
-  { d: 'M78 186 V24 L80 14 L82 24 V186' },
-  { d: 'M77 186 h6 v4 h-6 Z' },
-  { d: 'M78 68 h4 M78 72 h4', role: 'soft' },
-]
-
-/** How Hody's trident leans on its butt once the cap is gone. */
-const HODY_LEANING = 'rotate(8 80 188)'
-/** The floor his trident leans on. */
-const HODY_FLOOR: Stroke = { d: 'M30 190 H130', role: 'ambient', dashed: true }
-
-/**
- * The rifle Hody shot Otohime with, lying on the floor at the trident's
- * butt: the stock to the left, the lock and trigger guard, the long barrel,
- * and the smoke still curling off the muzzle in his colour.
- */
-const HODY_RIFLE: Stroke[] = [
-  {
-    d: 'M12 186 C8 178 14 168 26 170 L54 175 L62 168 H128 V176 H66 L58 182 H48 C34 184 22 190 12 186 Z',
-  },
-  { d: 'M52 182 C52 189 60 191 65 187 V182 M62 168 l-3 -7 h7', role: 'soft' },
-  { d: 'M88 168 v8 M110 168 v8', role: 'soft' },
-  { d: 'M20 180 l7 -5 M30 181 l7 -5', role: 'ambient' },
-  {
-    d: 'M134 168 C144 160 132 150 142 140 C152 130 138 122 148 108 M140 172 C148 168 152 160 150 152',
-    role: 'accent',
-  },
-]
-
 /** Shyarly's shark tail behind, drawn a little smaller to make room. */
 const SHYARLY_TAIL = moved(
   fishManIslandArt.shyarly.slice(4, 8),
@@ -1243,54 +1053,41 @@ const BOBBIN_HAT = fishManIslandArt.bobbin.slice(7, 11)
 
 /** The records of this stretch drawn again, from the episode the story changes them. */
 export const fishManIslandRedrawn: Redrawings = {
-  // His cap smaller, and his trident standing beside it: a long thin red
-  // pole taller than he is, three plain prongs. He holds it when he raids
-  // the palace at 535 (ch. 616).
   'hody-jones': [
     {
       episode: 535,
       chapter: 616,
       value: [
-        ...moved(HODY_CAP, 'translate(-6 36) scale(0.8)'),
-        ...moved(
-          [HODY_PRONGS, HODY_PRONG_BASE, ...HODY_TRIDENT_POLE],
-          'translate(56 -2)',
-        ),
-        shadow(84, 190, 70),
+        ...moved(HODY_JONES_HEAD, 'translate(0 7) scale(0.79)'),
+        {
+          d: 'M134 179L139 52M125 27L124 53L153 54L154 27M139 55L140 12M134 24L140 10L145 24',
+        },
+        shadow(80, 188, 47),
       ],
     },
-    // The cap is gone by the time he reaches Gyoncorde Plaza, before his
-    // overdose, and he does not wear it again, so the trident is all he has
-    // left, leaning on its butt, the prongs in his colour. He is bareheaded
-    // from 551 (ch. 631).
     {
       episode: 551,
       chapter: 631,
       value: [
-        ...moved(
-          [
-            { ...HODY_PRONGS, role: 'accent' },
-            { ...HODY_PRONG_BASE, role: 'accent' },
-            ...HODY_TRIDENT_POLE,
-          ],
-          HODY_LEANING,
-        ),
-        HODY_FLOOR,
+        ...moved(HODY_UNCAPPED, 'translate(0 7) scale(0.79)'),
+        {
+          d: 'M134 179L139 52M125 27L124 53L153 54L154 27M139 55L140 12M134 24L140 10L145 24',
+        },
+        shadow(80, 188, 47),
       ],
     },
-    // The same trident with its prongs plain, and lying at its butt the
-    // rifle he shot Otohime with, smoke curling off the muzzle. He tells the
-    // whole plaza that he was the one who killed her at 552 (ch. 632).
     {
       episode: 552,
       chapter: 632,
       value: [
-        ...moved(
-          [HODY_PRONGS, HODY_PRONG_BASE, ...HODY_TRIDENT_POLE],
-          HODY_LEANING,
-        ),
-        HODY_FLOOR,
-        ...HODY_RIFLE,
+        ...moved(HODY_UNCAPPED, 'translate(0 7) scale(0.79)'),
+        {
+          d: 'M134 179L139 52M125 27L124 53L153 54L154 27M139 55L140 12M134 24L140 10L145 24',
+        },
+        {
+          d: 'M10 166L41 165L54 157L114 151L115 158L56 166L49 174L39 172L12 181ZM64 158L109 154',
+        },
+        shadow(80, 188, 47),
       ],
     },
   ],
@@ -1495,77 +1292,52 @@ export const fishManIslandRedrawn: Redrawings = {
       ],
     },
   ],
-  // His coat sinking into a swamp of his own: the hem runs into a mud pool
-  // and bubbles rise off it in his colour. He smothers the fake Straw Hats
-  // in it at 523 (ch. 603).
+  // Swamp, Udon cuffs, freedom and the return of his swamp.
   'caribou': [
     { episode: 523, chapter: 603, value: CARIBOU_SWAMP },
-    // No coat in the Udon mine: his long-sleeved shirt, the long sleeves
-    // brought together at the front and shut in handcuffs, the cuffs in his
-    // colour. He is a prisoner there from 919
-    // (ch. 926).
     {
       episode: 919,
       chapter: 926,
       value: [
-        ...CARIBOU_PRISON_SHIRT,
-        { d: CARIBOU_CROSS, role: 'soft' },
+        ...moved(softened(CARIBOU_HEAD), 'translate(19 0) scale(0.76)'),
         {
-          d: `${circle(70, 162, 9)} ${circle(90, 162, 9)} M79 162 h2`,
+          d: `${circle(65, 155, 14)} ${circle(95, 155, 14)} M75 156H85`,
           role: 'accent',
         },
+        { d: 'M31 132L51 150M129 132L109 150' },
+        shadow(80, 188, 47),
       ],
     },
-    // The same shirt with the cuffs gone, the ends of the long sleeves apart
-    // and the cross on its chest now in his colour. Raizo stole the key to his
-    // cuffs by mistake, and he comes to the sumo ring free of them at 937
-    // (ch. 940).
     {
       episode: 937,
       chapter: 940,
       value: [
-        ...CARIBOU_PRISON_SHIRT,
-        { d: CARIBOU_CROSS, role: 'accent' },
-        { d: 'M72 166 L74 156 M88 166 L86 156' },
+        ...moved(softened(CARIBOU_HEAD), 'translate(19 0) scale(0.76)'),
+        { d: 'M74 139H86V149H98V159H86V177H74V159H62V149H74Z', role: 'accent' },
+        { d: 'M31 132L51 150M129 132L109 150' },
+        shadow(80, 188, 47),
       ],
     },
-    // The coat again, sinking into the swamp as before. He rides off Wano
-    // on the Sunny in it, found in a barrel at 1088 (ch. 1060). Inferred,
-    // not viewed: frame-check the outfit. A return to the coat reveals
-    // nothing.
     { episode: 1088, chapter: 1060, value: CARIBOU_SWAMP },
   ],
-  // The door, the lock and the hairgrip smaller, the grip plain now, and
-  // below them the arched backs of Sea Kings breaking the water, their
-  // spined ridges in her colour: a sign of the power, not a scene from the
-  // story. Robin tells
-  // Neptune that she is Poseidon, the ancient weapon who can speak to the
-  // Sea Kings, at 569 (ch. 649).
+
   'shirahoshi': [
+    // Sea Kings surface below her at Fish-Man Island.
     {
       episode: 569,
       chapter: 649,
       value: [
-        ...moved(
-          [
-            ...SHIRAHOSHI_DOOR,
-            ...SHIRAHOSHI_LOCK,
-            ...softened(SHIRAHOSHI_GRIP),
-          ],
-          'translate(80 18) scale(0.7) translate(-80 0)',
-        ),
+        ...moved(softened(SHIRAHOSHI_LOCKS), 'translate(13 1) scale(0.84)'),
         {
-          d: 'M4 178 C8 150 34 146 42 176 M10 160 l2 -7 l4 5 M20 152 l3 -7 l3 6 M30 152 l4 -6 l1 7 M118 176 C124 146 152 148 158 176 M126 156 l1 -7 l4 6 M136 150 l3 -7 l3 7 M147 154 l4 -6 l1 7 M58 172 C62 158 76 158 80 172 M66 162 l2 -6 l3 5 M100 172 C104 160 116 160 118 172',
+          d: 'M5 177Q8 155 18 157L19 148L26 155L33 148L35 158Q44 159 47 177M54 179Q72 156 88 178M102 177Q109 153 118 156L121 143L128 153L138 146L137 157Q150 156 155 177',
           role: 'accent',
         },
-        {
-          d: 'M-4 172 H44 M56 172 H82 M98 172 H120 M154 172 H164',
-          role: 'ambient',
-        },
-        { d: wave(186), role: 'ambient' },
+        { d: wave(181), role: 'ambient' },
+        shadow(80, 188, 47),
       ],
     },
   ],
+
   // His sword fallen flat on the wet street, and his hat knocked off and
   // tipped over against it, the tuft still in his colour, in the rain.
   // Hunting Sanji through Sweet City at night, he is shot and collapses at

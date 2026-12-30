@@ -296,7 +296,7 @@ describe('a Game of Thrones character’s page', () => {
       ],
       more: 0,
       places: ['winterfell'],
-      seats: [],
+      seats: ['lords-paramount Winterfell'],
       unit: 'episode',
     })
   })
@@ -378,11 +378,11 @@ describe('a record the two media first show in different arcs', () => {
         'maege-mormont',
         'othor',
         'jafer-flowers',
-        'othell-yarwyck',
         'shagga',
         'mord',
+        'osha',
       ],
-      more: 83,
+      more: 82,
       places: [],
       seats: [],
       unit: 'chapter',

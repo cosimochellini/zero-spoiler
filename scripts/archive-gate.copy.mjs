@@ -8,7 +8,7 @@ import { importArchive } from './archive-loader.mjs'
 /**
  * The words that stay on the server, under the folder or file that holds
  * them: every series' own copy, One Piece's faction labels and seas, and
- * Hunter x Hunter's group names.
+ * Hunter x Hunter's and Game of Thrones' group names.
  * @returns {Promise<Record<string, Record<string, Record<string, string>>>>} Each one's words, by locale.
  */
 export async function serverCopies() {
@@ -17,16 +17,19 @@ export async function serverCopies() {
     { FACTION_LABELS },
     { SEA_LABELS },
     { HUNTER_X_HUNTER_GROUPS },
+    { GAME_OF_THRONES_GROUPS },
   ] = await Promise.all([
     importArchive('server/copy.server.ts'),
     importArchive('i18n/dictionaries/one-piece/factions.ts'),
     importArchive('i18n/dictionaries/one-piece/seas.ts'),
     importArchive('i18n/dictionaries/hunter-x-hunter/groups.ts'),
+    importArchive('i18n/dictionaries/game-of-thrones/groups.ts'),
   ])
   return {
     ...COPIES,
     'one-piece/factions': FACTION_LABELS,
     'one-piece/seas': SEA_LABELS,
     'hunter-x-hunter/groups': HUNTER_X_HUNTER_GROUPS,
+    'game-of-thrones/groups': GAME_OF_THRONES_GROUPS,
   }
 }

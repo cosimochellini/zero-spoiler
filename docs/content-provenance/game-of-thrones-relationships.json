@@ -958,6 +958,7 @@
         "got-en-Othell_Yarwyck-728549.json",
         "got-en-Two_Swords-748948.json",
         "got-en-Mockingbird-740196.json",
+        "got-en-The_House_of_Black_and_White-748570.json",
         "got-en-Mother's_Mercy-748545.json",
         "got-en-Oathbreaker-740219.json"
       ],
@@ -5829,6 +5830,17 @@
         ]
       }
     },
+    "paxter-redwyne": {
+      "sources": [],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_16",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_54",
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Epilogue"
+        ]
+      }
+    },
     "orton-merryweather": {
       "sources": [],
       "unpinned": {
@@ -6507,8 +6519,20 @@
           "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Epilogue"
         ]
       }
+    },
+    "jack-bulwer": {
+      "sources": [],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_28",
+          "https://awoiaf.westeros.org/index.php/Jack_Bulwer"
+        ]
+      }
     }
   },
-  "omitted": {},
+  "omitted": {
+    "preston-greenfield": "A book-only knight filed for his Kingsguard seat on the ranks page (#2507). He is a guard at court in a few scenes and dies in the riot, so he has no relationships to author."
+  },
   "pending": {}
 }

@@ -1218,7 +1218,10 @@ const PINS: RelationshipPin[] = [
     unit: 'episode',
     at: 57,
     order: 328,
-    words: { en: 'to kill Yara and Theon', it: 'vuole uccidere Yara e Theon' },
+    words: {
+      en: 'fled the islands before Euron could kill them',
+      it: 'fuggiti dalle isole prima che Euron potesse ucciderli',
+    },
   },
   {
     owner: 'asha-greyjoy',
@@ -1845,8 +1848,8 @@ const PINS: RelationshipPin[] = [
     at: 308,
     order: 54,
     words: {
-      en: 'to go on trading slaves',
-      it: 'di continuare a commerciare schiavi',
+      en: 'to trade in slaves again',
+      it: 'di tornare a commerciare schiavi',
     },
   },
   {

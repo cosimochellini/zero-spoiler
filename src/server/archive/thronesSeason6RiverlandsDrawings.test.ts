@@ -142,7 +142,11 @@ const GROUP_STAGES: Record<string, [number, number][]> = {
     [70, 344],
   ],
   'asha-greyjoy': [],
-  'euron-greyjoy': [[55, 245]],
+  // His ship on fire at his show death in "The Bells" (72, #2524).
+  'euron-greyjoy': [
+    [55, 245],
+    [72, 344],
+  ],
   'aeron-greyjoy': [],
   'balon-greyjoy': [[52, 189]],
   'jaime-lannister': [

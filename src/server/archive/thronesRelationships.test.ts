@@ -698,6 +698,8 @@ const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'high-sparrow',
       'osney-kettleblack',
       'aurane-waters',
+      // #2506, filed with the Iron Throne's ranks.
+      'paxter-redwyne',
       'orton-merryweather',
       'harys-swyft',
       'gyles-rosby',
@@ -899,6 +901,8 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'orton-merryweather',
       'osmund-kettleblack',
       'osney-kettleblack',
+      // #2506: Kevan's council at 326.
+      'paxter-redwyne',
       'pycelle',
       'qyburn',
       'robert-strong',
@@ -923,6 +927,7 @@ const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'eddison-tollett',
       'gerrick-kingsblood',
       'ghost-direwolf',
+      'jack-bulwer',
       'janos-slynt',
       'jon-snow',
       'leathers',
@@ -1801,9 +1806,13 @@ describe.each(LOCALES)(
       ).not.toContain('jaremy-rykker')
     })
 
-    it('keeps the show’s escort at the oath out of the books', () => {
-      expect(projected('othell-yarwyck', ep(6), locale)).toStrictEqual([])
-      expect(people('othell-yarwyck', ep(7))).toContain('jon-snow')
+    it('opens Othell’s show cards where the show names him', () => {
+      // "Mockingbird" (37), #2514: the show's season 1 officer is unnamed.
+      expect(projected('othell-yarwyck', ep(36), locale)).toStrictEqual([])
+      expect(people('othell-yarwyck', ep(37))).toContain('jon-snow')
+      // The choosing (42): Othell counts the votes, and Sam's card opens.
+      expect(people('othell-yarwyck', ep(41))).not.toContain('samwell-tarly')
+      expect(people('othell-yarwyck', ep(42))).toContain('samwell-tarly')
       // Othell's first book cards are the choosing of Jon XII (223, #1768),
       // none of them the oath.
       expect(projected('othell-yarwyck', ch(222), locale)).toStrictEqual([])
@@ -1811,7 +1820,7 @@ describe.each(LOCALES)(
       expect(
         wordsOf(['othell-yarwyck', 'jon-snow'], ch(223), locale)?.summary,
       ).not.toBe(
-        wordsOf(['othell-yarwyck', 'jon-snow'], ep(7), locale)?.summary,
+        wordsOf(['othell-yarwyck', 'jon-snow'], ep(37), locale)?.summary,
       )
       expect(people('jaremy-rykker', ep(6))).not.toContain('jon-snow')
       expect(people('jaremy-rykker', ep(7))).toContain('jon-snow')
@@ -8874,10 +8883,11 @@ describe.each(LOCALES)(
         at: 222,
         person: 'stannis-baratheon',
       },
+      // His show gate, "Mockingbird" (#2514).
       {
         owner: 'othell-yarwyck',
         unit: 'episode',
-        at: 31,
+        at: 37,
         person: 'alliser-thorne',
       },
       { owner: 'othell-yarwyck', unit: 'chapter', at: 223, person: 'jon-snow' },
@@ -9874,6 +9884,53 @@ const FORMER_HAND: { at: number; owner: string; through: number }[] = [
 ]
 
 /**
+ * Othell's show cards (#2514, review round 1), held in the past tense for
+ * as long as they stay: the tunnel card from the attack on Castle Black
+ * (39) to the eve of the choosing, and Alliser's rival card past it.
+ */
+const OTHELL_HELD: HeldRow[] = [
+  {
+    owner: 'othell-yarwyck',
+    person: 'jon-snow',
+    unit: 'episode',
+    at: 39,
+    through: 41,
+    type: { en: 'Steward', it: 'Attendente' },
+    words: {
+      en: 'proposed sealing the tunnel',
+      it: 'ha proposto di sigillare il tunnel',
+    },
+  },
+  {
+    owner: 'othell-yarwyck',
+    person: 'alliser-thorne',
+    unit: 'episode',
+    at: 39,
+    through: 41,
+    type: {
+      en: 'Acting Lord Commander',
+      it: 'Lord Comandante facente funzione',
+    },
+    words: {
+      en: 'who asked Othell’s view on sealing the tunnel',
+      it: 'che ha chiesto a Othell il suo parere',
+    },
+  },
+  {
+    owner: 'othell-yarwyck',
+    person: 'alliser-thorne',
+    unit: 'episode',
+    at: 43,
+    through: 49,
+    type: { en: 'Rival at the choosing', it: 'Rivale alla scelta' },
+    words: {
+      en: 'He was level with Jon when Othell counted the votes',
+      it: 'Era alla pari con Jon quando Othell ha contato i voti',
+    },
+  },
+]
+
+/**
  * Words a snapshot ends: on the card one count before `at`, and on none of
  * the owner's cards on that person from `at` to the end of the show.
  */
@@ -9983,6 +10040,7 @@ describe.each(LOCALES)(
     )
 
     checkHeld(ENDED, locale)
+    checkHeld(OTHELL_HELD, locale)
   },
 )
 
@@ -11570,6 +11628,58 @@ describe.each(LOCALES)(
       )
     })
 
+    // #2506 review: Qyburn is off the small council from 269 (his role
+    // step), so Cersei's book cards on him no longer call him its master.
+    it('types Cersei’s book cards on Qyburn off the council from 269', () => {
+      const type = (at: number): string | undefined =>
+        wordsOf(['cersei-lannister', 'qyburn'], ch(at), locale)?.type
+      const off = {
+        en: 'Off the small council',
+        it: 'Fuori dal concilio ristretto',
+      }[locale]
+
+      expect(type(268)).not.toBe(off)
+      expect(type(269)).toBe(off)
+      expect(type(337)).toBe(off)
+    })
+
+    // #2506: Paxter Redwyne's cards, the books' alone.
+    it('opens Paxter Redwyne’s cards at their chapters', () => {
+      const summary = (person: string, at: number): string | undefined =>
+        wordsOf(['paxter-redwyne', person], ch(at), locale)?.summary
+      const admiral = { en: 'king’s admiral', it: 'ammiraglio del re' }[locale]
+      const hand = { en: 'now Hand', it: 'ora Primo Cavaliere' }[locale]
+      const killed = { en: 'Varys killed him', it: 'Varys lo ha ucciso' }[
+        locale
+      ]
+
+      for (const person of ['cersei-lannister', 'jaime-lannister']) {
+        expect(people('paxter-redwyne', ch(241))).not.toContain(person)
+        expect(people('paxter-redwyne', ch(242))).toContain(person)
+        expect(people('paxter-redwyne', ch(325))).toContain(person)
+        expect(people('paxter-redwyne', ch(326))).not.toContain(person)
+      }
+      // Both 242 cards are held to 326, so they tell the scene as past.
+      const refused = {
+        en: 'who refused to have any of the Tyrells’ bannermen',
+        it: 'che non ha voluto nel suo concilio ristretto',
+      }[locale]
+      const urged = {
+        en: 'who urged her to make him master of ships',
+        it: 'che le ha consigliato di nominarlo maestro delle navi',
+      }[locale]
+      for (const at of [242, 300]) {
+        expect(summary('cersei-lannister', at)).toContain(refused)
+        expect(summary('jaime-lannister', at)).toContain(urged)
+      }
+      expect(summary('kevan-lannister', 325) ?? '').not.toContain(admiral)
+      expect(summary('kevan-lannister', 326)).toContain(admiral)
+      expect(summary('mace-tyrell', 325) ?? '').not.toContain(hand)
+      expect(summary('mace-tyrell', 326)).toContain(hand)
+      expect(summary('kevan-lannister', 343)).not.toContain(killed)
+      expect(summary('kevan-lannister', 344)).toContain(killed)
+    })
+
     it.each([
       'aurane-waters',
       'balman-byrch',
@@ -11580,6 +11690,7 @@ describe.each(LOCALES)(
       'orton-merryweather',
       'osmund-kettleblack',
       'osney-kettleblack',
+      'paxter-redwyne',
       'taena-merryweather',
     ])('keeps %s off show pages', (owner) => {
       expect(

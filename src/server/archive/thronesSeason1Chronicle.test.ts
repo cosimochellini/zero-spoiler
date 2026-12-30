@@ -1137,19 +1137,14 @@ const STORIES: Row[] = [
     chapter: 71,
     title: 'After Jon',
   },
+  // The show names Othell only from "Mockingbird" (#2514), so the swearing
+  // is the books' alone; his first show story is stage 4's.
   {
     id: 'othell-yarwyck',
-    medium: 'both',
-    episode: 7,
+    medium: 'books',
+    episode: 37,
     chapter: 49,
     title: 'The First Builder',
-  },
-  {
-    id: 'othell-yarwyck',
-    medium: 'show',
-    episode: 8,
-    chapter: 53,
-    title: 'The bodies in the woods',
   },
   {
     id: 'bowen-marsh',
@@ -3952,7 +3947,7 @@ const FIRST: { chapter: number; episode: number; id: string }[] = [
   { id: 'dareon', episode: 7, chapter: 20 },
   { id: 'halder', episode: 7, chapter: 20 },
   { id: 'jaremy-rykker', episode: 7, chapter: 22 },
-  { id: 'othell-yarwyck', episode: 7, chapter: 49 },
+  { id: 'othell-yarwyck', episode: 37, chapter: 49 },
   { id: 'othor', episode: 8, chapter: 53 },
   { id: 'jafer-flowers', episode: 8, chapter: 53 },
   // Books only: Donal Noye and Chett are not in the show.

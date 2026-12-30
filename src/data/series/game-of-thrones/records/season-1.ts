@@ -1,6 +1,6 @@
 import type { PlaceDossier } from '~/data/types'
 
-import type { ThronesSaga, ThronesVocabulary } from './saga'
+import { mutineer, type ThronesSaga, type ThronesVocabulary } from './saga'
 import { season1Chronicles } from './season-1.chronicle'
 import { season1Relationships } from './season-1.relationships'
 
@@ -771,8 +771,8 @@ export const season1: ThronesSaga = {
       revealedAtChapter: 19,
       name: { it: 'Varys', en: 'Varys' },
       summary: {
-        it: 'Il maestro dei sussurri del Concilio ristretto, che raccoglie tutto ciò che si dice in città.',
-        en: 'The master of whisperers on the small council, who gathers what is said in the city.',
+        it: 'Un membro del Concilio ristretto, che raccoglie tutto ciò che si dice in città.',
+        en: 'A member of the small council, who gathers what is said in the city.',
       },
       visual: { art: 'varys', tint: 'lavender' },
     },
@@ -2027,11 +2027,11 @@ export const season1: ThronesSaga = {
       },
       visual: { art: 'todder', tint: 'green' },
     },
-    // Show: “You Win or You Die” (episode 7), at the swearing of the new brothers. Books: Jon VI (site chapter 49), on the Appearing list at the same ceremony.
+    // Show: “Mockingbird” (episode 37), where Alliser Thorne asks the First Builder's view by name (#2514). The show's officer at the swearing in “You Win or You Die” (episode 7) and on the panel in “Two Swords” (episode 31) is never named on screen. Books: Jon VI (site chapter 49), on the Appearing list at the swearing.
     {
       id: 'othell-yarwyck',
       kind: 'character',
-      revealedAtEpisode: 7,
+      revealedAtEpisode: 37,
       revealedAtChapter: 49,
       name: { it: 'Othell Yarwyck', en: 'Othell Yarwyck' },
       summary: {
@@ -2040,7 +2040,7 @@ export const season1: ThronesSaga = {
       },
       visual: { art: 'othell-yarwyck', tint: 'ivory' },
     },
-    // Show: “The Wars To Come” (episode 41), his first time on screen; episode 7 only names him. Books: Tyrion III (site chapter 22), at the Lord Commander’s table. The book calls him Lord Steward and the show First Steward, so his texts say neither.
+    // Show: “The Wars To Come” (episode 41), his first time on screen; episode 7 only names him. Books: Tyrion III (site chapter 22), at the Lord Commander’s table. The book calls him Lord Steward and the show First Steward, so his texts say neither. At 41 he is a silent figure, so the summary and log keep to what both gates tell, and his office is a dated role step (#2514).
     {
       id: 'bowen-marsh',
       kind: 'character',
@@ -2050,8 +2050,8 @@ export const season1: ThronesSaga = {
       // An ordinary word (a marsh).
       shortNames: { drop: ['Marsh'] },
       summary: {
-        it: 'Il capo degli attendenti dei Guardiani della notte.',
-        en: 'The head of the stewards of the Night’s Watch.',
+        it: 'Un confratello dei Guardiani della notte a Castello Nero.',
+        en: 'A brother of the Night’s Watch at Castle Black.',
       },
       visual: { art: 'bowen-marsh', tint: 'blue' },
     },
@@ -3191,11 +3191,13 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 2,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
         {
           episode: 3,
           chapter: 21,
+          factions: ['house-stark'],
           value: {
             it: 'Casa Stark, Concilio ristretto',
             en: 'House Stark, small council',
@@ -3281,17 +3283,33 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 3,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
+        // Her birth house (owner, 2026-12-28, #2495), from House Tully's own
+        // gate: "A Golden Crown" (episode 6) and Arya I (chapter 8), where the
+        // faction opens as her family before her marriage.
+        {
+          episode: 6,
+          chapter: 8,
+          factions: ['house-stark', 'house-tully'],
+          value: {
+            it: 'Casa Stark, nata in Casa Tully',
+            en: 'House Stark, born into House Tully',
+          },
+        },
         // Stage 5 (#1849), the books' alone: with the Brotherhood from the
-        // epilogue (chapter 225), as her role.
+        // epilogue (chapter 225), as her role. Her birth house stays (owner,
+        // 2026-12-28, #2495): she is back among the living there, so she
+        // rejoins House Tully, which her death at the Twins had ended.
         {
           episode: 30,
           chapter: 225,
           source: 'chapter',
+          factions: ['house-tully'],
           value: {
-            it: 'Fratellanza senza vessilli',
-            en: 'Brotherhood Without Banners',
+            it: 'Fratellanza senza vessilli, nata in Casa Tully',
+            en: 'Brotherhood Without Banners, born into House Tully',
           },
         },
       ],
@@ -3323,6 +3341,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 2,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -3498,6 +3517,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 5,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -3665,6 +3685,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 5,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -3804,6 +3825,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 2,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -3837,6 +3859,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 5,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -3987,20 +4010,24 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 2,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
         {
           episode: 3,
           chapter: 20,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
         // Stage 6 (#1947), the show's alone: he leaves the Watch in
         // "Oathbreaker" (episode 53) and raises the North for House Stark;
-        // chapter 344 orders it, as it does his role.
+        // chapter 344 orders it, as it does his role. House Stark alone: a
+        // parentage told later is never tagged (owner, 2026-12-28, #2495).
         {
           episode: 53,
           chapter: 344,
           source: 'episode',
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -4048,7 +4075,11 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 6,
-          value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
+          factions: ['nights-watch', 'house-stark'],
+          value: {
+            it: 'Guardiani della notte, nato in Casa Stark',
+            en: 'Night’s Watch, born into House Stark',
+          },
         },
       ],
     },
@@ -4373,6 +4404,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 2,
+          factions: ['house-greyjoy'],
           value: {
             it: 'Casa Greyjoy, pupillo di Casa Stark',
             en: 'House Greyjoy, ward of House Stark',
@@ -4384,6 +4416,7 @@ export const season1: ThronesSaga = {
         {
           episode: 13,
           chapter: 98,
+          factions: ['house-greyjoy'],
           value: { it: 'Casa Greyjoy', en: 'House Greyjoy' },
         },
       ],
@@ -4404,6 +4437,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 7,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -4442,6 +4476,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 8,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -4459,6 +4494,7 @@ export const season1: ThronesSaga = {
         {
           episode: 3,
           chapter: 15,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -4538,6 +4574,7 @@ export const season1: ThronesSaga = {
         {
           episode: 4,
           chapter: 25,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -4624,6 +4661,7 @@ export const season1: ThronesSaga = {
         {
           episode: 16,
           chapter: 124,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -4647,6 +4685,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 8,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -4670,6 +4709,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 2,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -4702,6 +4742,7 @@ export const season1: ThronesSaga = {
         {
           episode: 3,
           chapter: 20,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -4745,7 +4786,21 @@ export const season1: ThronesSaga = {
         {
           episode: 3,
           chapter: 22,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
+        },
+        // His birth house (owner, 2026-12-28, #2495), once he tells Jon who
+        // he is: "Baelor" (episode 9) and Jon VIII (chapter 61), where he
+        // reveals he is Aemon Targaryen, son of King Maekar (Game of Thrones
+        // Wiki, "Baelor"; A Wiki of Ice and Fire, Chapter 60).
+        {
+          episode: 9,
+          chapter: 61,
+          factions: ['nights-watch', 'house-targaryen'],
+          value: {
+            it: 'Guardiani della notte, nato in Casa Targaryen',
+            en: 'Night’s Watch, born into House Targaryen',
+          },
         },
       ],
     },
@@ -4856,6 +4911,7 @@ export const season1: ThronesSaga = {
         {
           episode: 4,
           chapter: 27,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -4961,6 +5017,7 @@ export const season1: ThronesSaga = {
         {
           episode: 3,
           chapter: 20,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -4988,6 +5045,7 @@ export const season1: ThronesSaga = {
         {
           episode: 3,
           chapter: 14,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -4999,6 +5057,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 5,
+          factions: ['house-lannister'],
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
       ],
@@ -5095,15 +5154,21 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 5,
-          value: { it: 'Guardia reale', en: 'Kingsguard' },
+          factions: ['kingsguard', 'house-lannister'],
+          value: {
+            it: 'Guardia reale, nato in Casa Lannister',
+            en: 'Kingsguard, born into House Lannister',
+          },
         },
         // Stage 6 (#1983), the show's alone: out of the Kingsguard, he
         // serves his house and his king away from the capital, "Blood of My
-        // Blood" (episode 56), with his role step above.
+        // Blood" (episode 56), with his role step above. His birth house
+        // stays (#2031); the Kingsguard ends here.
         {
           episode: 56,
           chapter: 344,
           source: 'episode',
+          factions: ['house-lannister'],
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
       ],
@@ -5257,27 +5322,35 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 5,
+          factions: ['house-lannister'],
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
         // #1848, the show's alone: in Daenerys's service from "Hardhome"
         // (episode 48), ordered at Tyrion XII (338), as his role step is.
+        // His birth house stays (owner, 2026-12-28, #2495; #2030).
         {
           episode: 48,
           chapter: 338,
           source: 'episode',
+          factions: ['house-lannister'],
           value: {
-            it: 'Al servizio di Daenerys Targaryen',
-            en: 'Daenerys Targaryen’s service',
+            it: 'Al servizio di Daenerys Targaryen, nato in Casa Lannister',
+            en: 'Daenerys Targaryen’s service, born into House Lannister',
           },
         },
         // #1957, the books' alone: he signs the register of the Second
         // Sons in Tyrion XII (Chapter 66, site 338), ordered at 60, the
-        // episode at the same point of the stage.
+        // episode at the same point of the stage. His birth house stays
+        // (owner, 2026-12-28, #2495; #2031).
         {
           episode: 60,
           chapter: 338,
           source: 'chapter',
-          value: { it: 'Secondi Figli', en: 'Second Sons' },
+          factions: ['house-lannister'],
+          value: {
+            it: 'Secondi Figli, nato in Casa Lannister',
+            en: 'Second Sons, born into House Lannister',
+          },
         },
       ],
       // Log lengthened for #1831 with what both media hold by episode 1 and site
@@ -5537,6 +5610,7 @@ export const season1: ThronesSaga = {
         {
           episode: 7,
           chapter: 57,
+          factions: ['house-lannister'],
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
       ],
@@ -5585,6 +5659,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 5,
+          factions: ['house-baratheon'],
           value: { it: 'Casa Baratheon', en: 'House Baratheon' },
         },
       ],
@@ -5616,6 +5691,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 6,
+          factions: ['house-baratheon'],
           value: { it: 'Casa Baratheon', en: 'House Baratheon' },
         },
       ],
@@ -5691,6 +5767,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 6,
+          factions: ['house-baratheon'],
           value: { it: 'Casa Baratheon', en: 'House Baratheon' },
         },
       ],
@@ -5736,6 +5813,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 5,
+          factions: ['house-baratheon'],
           value: { it: 'Casa Baratheon', en: 'House Baratheon' },
         },
       ],
@@ -5756,6 +5834,7 @@ export const season1: ThronesSaga = {
         {
           episode: 3,
           chapter: 16,
+          factions: ['house-baratheon'],
           value: { it: 'Casa Baratheon', en: 'House Baratheon' },
         },
       ],
@@ -5801,7 +5880,20 @@ export const season1: ThronesSaga = {
         {
           episode: 5,
           chapter: 35,
+          factions: ['house-arryn'],
           value: { it: 'Casa Arryn', en: 'House Arryn' },
+        },
+        // Her birth house (owner, 2026-12-28, #2495). Catelyn's sister, so a
+        // Tully, from House Tully's show gate, "A Golden Crown" (episode 6).
+        // The books can name it at her own gate, Catelyn VI (chapter 35).
+        {
+          episode: 6,
+          chapter: 35,
+          factions: ['house-arryn', 'house-tully'],
+          value: {
+            it: 'Casa Arryn, nata in Casa Tully',
+            en: 'House Arryn, born into House Tully',
+          },
         },
       ],
       log: {
@@ -5838,6 +5930,7 @@ export const season1: ThronesSaga = {
         {
           episode: 5,
           chapter: 35,
+          factions: ['house-arryn'],
           value: { it: 'Casa Arryn', en: 'House Arryn' },
         },
       ],
@@ -5880,6 +5973,29 @@ export const season1: ThronesSaga = {
         {
           episode: 6,
           chapter: 41,
+          factions: ['house-lannister'],
+          value: { it: 'Casa Lannister', en: 'House Lannister' },
+        },
+        // Stage 2 (#2027), the show's alone, as his role steps: Tyrion gives
+        // him the City Watch in "The Night Lands" (episode 12), and Tywin
+        // takes it back in "Valar Morghulis" (episode 20). The books give
+        // the command to Jacelyn Bywater; chapters 82 and 141 only order
+        // the steps.
+        {
+          episode: 12,
+          chapter: 82,
+          source: 'episode',
+          factions: ['house-lannister', 'city-watch'],
+          value: {
+            it: 'Casa Lannister, comandante della Guardia cittadina',
+            en: 'House Lannister, commander of the City Watch',
+          },
+        },
+        {
+          episode: 20,
+          chapter: 141,
+          source: 'episode',
+          factions: ['house-lannister'],
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
         // The books' alone (#1990), at the pin of his lordship below.
@@ -6108,6 +6224,7 @@ export const season1: ThronesSaga = {
         {
           episode: 9,
           chapter: 60,
+          factions: ['house-frey'],
           value: { it: 'Casa Frey', en: 'House Frey' },
         },
         // He betrays Robb Stark at the wedding he hosts, and Roose Bolton
@@ -6116,6 +6233,7 @@ export const season1: ThronesSaga = {
         {
           episode: 29,
           chapter: 195,
+          factions: ['house-frey'],
           value: {
             it: 'Casa Frey, alleata di Casa Lannister',
             en: 'House Frey, allied with House Lannister',
@@ -6340,12 +6458,14 @@ export const season1: ThronesSaga = {
         {
           episode: 3,
           chapter: 16,
-          value: { it: 'Guardia Reale', en: 'Kingsguard' },
+          factions: ['kingsguard'],
+          value: { it: 'Guardia reale', en: 'Kingsguard' },
         },
         {
           episode: 8,
           chapter: 58,
-          value: { it: 'Ex Guardia Reale', en: 'Formerly of the Kingsguard' },
+          formerFactions: ['kingsguard'],
+          value: { it: 'Ex Guardia reale', en: 'Formerly of the Kingsguard' },
         },
         // #1639: the show's alone, as his role step above.
         {
@@ -6473,8 +6593,8 @@ export const season1: ThronesSaga = {
       // bringing her to him, their youth together, Varys joining them, the
       // dagger lost to Tyrion at a tourney, and the move to one of his brothels.
       log: {
-        it: 'Petyr Baelish, detto Ditocorto, siede nel Concilio ristretto del re come maestro del conio. Conosce Catelyn Stark fin da quando erano ragazzi. Catelyn arriva in segreto ad Approdo del Re con il pugnale usato contro suo figlio Bran. La notizia del suo arrivo giunge a Petyr, e lei viene condotta da lui. Anche Varys, il maestro dei sussurri del re, viene a sapere di lei. Petyr riconosce il pugnale: era suo, finché non lo ha perso in una scommessa con Tyrion Lannister, il fratello della regina. Offre a Catelyn il suo aiuto, e la tiene nascosta in uno dei suoi bordelli.',
-        en: 'Petyr Baelish, called Littlefinger, sits on the king’s small council as master of coin. He has known Catelyn Stark since they were young. Catelyn comes to King’s Landing in secret, carrying the dagger that was used against her son Bran. Word of her arrival reaches Petyr, and she is brought to him. Varys, the king’s master of whisperers, learns of her too. Petyr recognises the dagger: it used to be his, until he lost it in a wager to Tyrion Lannister, the queen’s brother. He offers Catelyn his help, and keeps her hidden in one of his brothels.',
+        it: 'Petyr Baelish, detto Ditocorto, siede nel Concilio ristretto del re come maestro del conio. Conosce Catelyn Stark fin da quando erano ragazzi. Catelyn arriva in segreto ad Approdo del Re con il pugnale usato contro suo figlio Bran. La notizia del suo arrivo giunge a Petyr, e lei viene condotta da lui. Anche Varys, che siede con lui nel Concilio ristretto, viene a sapere di lei. Petyr riconosce il pugnale: era suo, finché non lo ha perso in una scommessa con Tyrion Lannister, il fratello della regina. Offre a Catelyn il suo aiuto, e la tiene nascosta in uno dei suoi bordelli.',
+        en: 'Petyr Baelish, called Littlefinger, sits on the king’s small council as master of coin. He has known Catelyn Stark since they were young. Catelyn comes to King’s Landing in secret, carrying the dagger that was used against her son Bran. Word of her arrival reaches Petyr, and she is brought to him. Varys, who sits with him on the council, learns of her too. Petyr recognises the dagger: it used to be his, until he lost it in a wager to Tyrion Lannister, the queen’s brother. He offers Catelyn his help, and keeps her hidden in one of his brothels.',
       },
       status: [
         { episode: 3, chapter: 19, value: 'alive' },
@@ -6492,6 +6612,10 @@ export const season1: ThronesSaga = {
       relationships: season1Relationships.varys,
       chronicle: season1Chronicles.varys,
       role: [
+        // The books first name his office at Eddard IV's council (site
+        // chapter 21, Chapter 20), the show at his gate, "Lord Snow" (episode
+        // 3). The step stays at his gate: a role opens on its record in both
+        // media, and one episode holds one step (verifier, #2506).
         {
           episode: 3,
           chapter: 19,
@@ -6574,8 +6698,8 @@ export const season1: ThronesSaga = {
         },
       ],
       log: {
-        it: 'Siede nel Concilio ristretto come maestro dei sussurri, e i suoi informatori gli riferiscono ciò che accade in città. Sa che Catelyn è arrivata in segreto e si unisce al suo incontro con Ditocorto per esaminare il pugnale.',
-        en: 'He sits on the small council as master of whisperers, and his informers tell him what happens in the city. He knows Catelyn has arrived in secret and joins her meeting with Littlefinger to look at the dagger.',
+        it: 'Siede nel Concilio ristretto, e i suoi informatori gli riferiscono ciò che accade in città. Sa che Catelyn è arrivata in segreto e si unisce al suo incontro con Ditocorto per esaminare il pugnale.',
+        en: 'He sits on the small council, and his informers tell him what happens in the city. He knows Catelyn has arrived in secret and joins her meeting with Littlefinger to look at the dagger.',
       },
       status: [
         { episode: 3, chapter: 19, value: 'alive' },
@@ -6747,12 +6871,14 @@ export const season1: ThronesSaga = {
         {
           episode: 4,
           chapter: 5,
+          factions: ['house-lannister'],
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
         {
           episode: 8,
           chapter: 58,
-          value: { it: 'Guardia Reale', en: 'Kingsguard' },
+          factions: ['kingsguard'],
+          value: { it: 'Guardia reale', en: 'Kingsguard' },
         },
         {
           episode: 19,
@@ -6815,13 +6941,29 @@ export const season1: ThronesSaga = {
         {
           episode: 4,
           chapter: 28,
+          factions: ['city-watch'],
           value: { it: 'Guardia cittadina', en: 'City Watch' },
+        },
+        // Stage 2 (#2027): out of the City Watch, at his role step's pin
+        // ("Exiled to the Wall"): Tyrion has him arrested and shipped to the
+        // Wall in "The Night Lands" (episode 12) and Tyrion II of A Clash of
+        // Kings (Chapter 8, site 82). A former member, as Barristan is of the
+        // Kingsguard; of the Night's Watch only from his arrival, below.
+        {
+          episode: 12,
+          chapter: 82,
+          formerFactions: ['city-watch'],
+          value: {
+            it: 'Ex Guardia cittadina',
+            en: 'Formerly of the City Watch',
+          },
         },
         // Stage 4 (#1752): a sworn brother of the Watch, as the role step
         // above.
         {
           episode: 31,
           chapter: 213,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -6998,6 +7140,19 @@ export const season1: ThronesSaga = {
           chapter: 30,
           value: { it: 'Casa Clegane', en: 'House Clegane' },
         },
+        // #2031, the show's alone: Qyburn presents an unnamed giant as the
+        // newest Kingsguard in "Mother's Mercy" (50). "No One" (58) is the
+        // first episode page that calls Gregor the Kingsguard, when he
+        // beheads one of the Faith Militant at Cersei's side (Game of Thrones
+        // Wiki, "No One"); 52 and 56 name him without the white cloak.
+        // Chapter 344 orders it: the books' giant is Robert Strong.
+        {
+          episode: 58,
+          chapter: 344,
+          source: 'episode',
+          factions: ['kingsguard'],
+          value: { it: 'Guardia reale', en: 'Kingsguard' },
+        },
       ],
     },
     'loras-tyrell': {
@@ -7062,7 +7217,22 @@ export const season1: ThronesSaga = {
         {
           episode: 5,
           chapter: 30,
+          factions: ['house-tyrell'],
           value: { it: 'Casa Tyrell', en: 'House Tyrell' },
+        },
+        // Stage 2 correction (#2029, independent verifier): the books name
+        // him to Joffrey's Kingsguard in Sansa VIII (chapter 139), as his
+        // role step above; his birth house stays (owner, 2026-12-28, #2495).
+        // The show never makes him a knight of the Kingsguard.
+        {
+          episode: 20,
+          chapter: 139,
+          source: 'chapter',
+          factions: ['kingsguard', 'house-tyrell'],
+          value: {
+            it: 'Guardia reale, nato in Casa Tyrell',
+            en: 'Kingsguard, born into House Tyrell',
+          },
         },
       ],
     },
@@ -7240,11 +7410,13 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 4,
+          factions: ['house-targaryen'],
           value: { it: 'Casa Targaryen', en: 'House Targaryen' },
         },
         {
           episode: 2,
           chapter: 12,
+          factions: ['house-targaryen'],
           value: {
             it: 'Casa Targaryen, khalasar di Drogo',
             en: 'House Targaryen, Drogo’s khalasar',
@@ -7253,6 +7425,7 @@ export const season1: ThronesSaga = {
         {
           episode: 10,
           chapter: 73,
+          factions: ['house-targaryen'],
           value: {
             it: 'Casa Targaryen, il suo khalasar',
             en: 'House Targaryen, her own khalasar',
@@ -7262,6 +7435,7 @@ export const season1: ThronesSaga = {
         {
           episode: 24,
           chapter: 171,
+          factions: ['house-targaryen'],
           value: {
             it: 'Casa Targaryen, il suo khalasar e gli Immacolati',
             en: 'House Targaryen, her khalasar and the Unsullied',
@@ -7288,6 +7462,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 4,
+          factions: ['house-targaryen'],
           value: { it: 'Casa Targaryen', en: 'House Targaryen' },
         },
       ],
@@ -7656,6 +7831,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 2,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -7737,6 +7913,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 8,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -7759,6 +7936,7 @@ export const season1: ThronesSaga = {
         {
           episode: 2,
           chapter: 54,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -7779,6 +7957,7 @@ export const season1: ThronesSaga = {
         {
           episode: 2,
           chapter: 15,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -7822,6 +8001,7 @@ export const season1: ThronesSaga = {
         {
           episode: 6,
           chapter: 38,
+          formerFactions: ['nights-watch'],
           value: {
             it: 'Disertori dei Guardiani della notte',
             en: 'Deserters of the Night’s Watch',
@@ -7845,6 +8025,7 @@ export const season1: ThronesSaga = {
         {
           episode: 6,
           chapter: 38,
+          formerFactions: ['nights-watch'],
           value: {
             it: 'Disertori dei Guardiani della notte',
             en: 'Deserters of the Night’s Watch',
@@ -8019,6 +8200,7 @@ export const season1: ThronesSaga = {
         {
           episode: 14,
           chapter: 54,
+          factions: ['house-bolton'],
           value: {
             it: 'Casa Bolton, vassalla di Casa Stark',
             en: 'House Bolton, sworn to House Stark',
@@ -8030,6 +8212,7 @@ export const season1: ThronesSaga = {
         {
           episode: 29,
           chapter: 195,
+          factions: ['house-bolton'],
           value: {
             it: 'Casa Bolton, alleata di Casa Lannister',
             en: 'House Bolton, allied with House Lannister',
@@ -8391,6 +8574,7 @@ export const season1: ThronesSaga = {
         {
           episode: 6,
           chapter: 35,
+          factions: ['house-arryn'],
           value: { it: 'Casa Arryn', en: 'House Arryn' },
         },
       ],
@@ -8411,6 +8595,7 @@ export const season1: ThronesSaga = {
         {
           episode: 6,
           chapter: 39,
+          factions: ['house-arryn'],
           value: { it: 'Casa Arryn', en: 'House Arryn' },
         },
       ],
@@ -8595,6 +8780,7 @@ export const season1: ThronesSaga = {
         {
           episode: 8,
           chapter: 30,
+          factions: ['kingsguard'],
           value: { it: 'Guardia reale', en: 'Kingsguard' },
         },
       ],
@@ -8652,6 +8838,7 @@ export const season1: ThronesSaga = {
         {
           episode: 19,
           chapter: 34,
+          factions: ['kingsguard'],
           value: { it: 'Guardia reale', en: 'Kingsguard' },
         },
         // Out of the Kingsguard and back, the books' alone, as his role.
@@ -8665,6 +8852,7 @@ export const season1: ThronesSaga = {
           episode: 21,
           chapter: 156,
           source: 'chapter',
+          factions: ['kingsguard'],
           value: { it: 'Guardia reale', en: 'Kingsguard' },
         },
       ],
@@ -8691,6 +8879,7 @@ export const season1: ThronesSaga = {
         {
           episode: 19,
           chapter: 52,
+          factions: ['kingsguard'],
           value: { it: 'Guardia reale', en: 'Kingsguard' },
         },
       ],
@@ -8734,6 +8923,7 @@ export const season1: ThronesSaga = {
         {
           episode: 8,
           chapter: 58,
+          factions: ['kingsguard'],
           value: { it: 'Guardia reale', en: 'Kingsguard' },
         },
       ],
@@ -8799,13 +8989,19 @@ export const season1: ThronesSaga = {
         {
           episode: 3,
           chapter: 31,
+          factions: ['house-lannister'],
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
-        // Stage 5 (#1842): with his role step above, 44 / 262.
+        // Stage 5 (#1842): with his role step above, 44 / 262. His birth
+        // house stays (owner, 2026-12-28, #2495; #2030).
         {
           episode: 44,
           chapter: 262,
-          value: { it: 'Credo Militante', en: 'Faith Militant' },
+          factions: ['faith-militant', 'house-lannister'],
+          value: {
+            it: 'Credo Militante, nato in Casa Lannister',
+            en: 'Faith Militant, born into House Lannister',
+          },
         },
       ],
     },
@@ -8920,6 +9116,7 @@ export const season1: ThronesSaga = {
         {
           episode: 8,
           chapter: 17,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -8940,6 +9137,7 @@ export const season1: ThronesSaga = {
         {
           episode: 7,
           chapter: 23,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
@@ -8973,6 +9171,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 2,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
         // Eddard XI, the dispatch that sends Alyn's twenty (#1355, #1361).
@@ -8980,6 +9179,7 @@ export const season1: ThronesSaga = {
           episode: 6,
           chapter: 44,
           source: 'chapter',
+          factions: ['house-stark'],
           value: {
             it: 'Casa Stark, uomini di Beric Dondarrion',
             en: 'House Stark, Beric Dondarrion’s company',
@@ -9036,12 +9236,14 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 13,
+          factions: ['house-stark'],
           value: { it: 'Casa Stark', en: 'House Stark' },
         },
         {
           episode: 6,
           chapter: 44,
           source: 'chapter',
+          factions: ['house-stark'],
           value: {
             it: 'Casa Stark, uomini di Beric Dondarrion',
             en: 'House Stark, Beric Dondarrion’s company',
@@ -9223,6 +9425,7 @@ export const season1: ThronesSaga = {
           episode: 18,
           chapter: 123,
           source: 'chapter',
+          factions: ['kingsguard'],
           value: { it: 'Guardia reale', en: 'Kingsguard' },
         },
       ],
@@ -9414,6 +9617,7 @@ export const season1: ThronesSaga = {
         {
           episode: 8,
           chapter: 57,
+          factions: ['house-lannister'],
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
       ],
@@ -9544,6 +9748,7 @@ export const season1: ThronesSaga = {
         {
           episode: 9,
           chapter: 60,
+          factions: ['house-frey'],
           value: { it: 'Casa Frey', en: 'House Frey' },
         },
       ],
@@ -9652,6 +9857,7 @@ export const season1: ThronesSaga = {
         {
           episode: 23,
           chapter: 72,
+          factions: ['house-tully'],
           value: { it: 'Casa Tully', en: 'House Tully' },
         },
       ],
@@ -9674,6 +9880,7 @@ export const season1: ThronesSaga = {
         {
           episode: 23,
           chapter: 72,
+          factions: ['house-tully'],
           value: { it: 'Casa Tully', en: 'House Tully' },
         },
       ],
@@ -9751,12 +9958,14 @@ export const season1: ThronesSaga = {
         {
           episode: 23,
           chapter: 35,
+          factions: ['house-tully'],
           value: { it: 'Casa Tully', en: 'House Tully' },
         },
         {
           episode: 23,
           chapter: 56,
           source: 'chapter',
+          factions: ['house-tully'],
           value: {
             it: 'Casa Tully, esercito di Robb Stark',
             en: 'House Tully, Robb Stark’s host',
@@ -9769,6 +9978,7 @@ export const season1: ThronesSaga = {
           episode: 29,
           chapter: 195,
           source: 'chapter',
+          factions: ['house-tully'],
           value: { it: 'Casa Tully', en: 'House Tully' },
         },
       ],
@@ -10011,6 +10221,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 1,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -10034,6 +10245,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 1,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -10054,6 +10266,7 @@ export const season1: ThronesSaga = {
         {
           episode: 1,
           chapter: 1,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -10091,6 +10304,7 @@ export const season1: ThronesSaga = {
         {
           episode: 3,
           chapter: 20,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -10128,6 +10342,7 @@ export const season1: ThronesSaga = {
         {
           episode: 3,
           chapter: 20,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -10179,8 +10394,14 @@ export const season1: ThronesSaga = {
         {
           episode: 3,
           chapter: 27,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
+        // Mutiny ends his membership (owner, 2026-12-28, #2028), at his role
+        // step: he stabs the Lord Commander at Craster's Keep in "And Now His
+        // Watch Is Ended" (episode 24). The books' Rast is not at the keep;
+        // chapter 177 only orders it.
+        mutineer({ episode: 24, chapter: 177 }, 'episode'),
       ],
     },
     'dareon': {
@@ -10243,6 +10464,7 @@ export const season1: ThronesSaga = {
         {
           episode: 7,
           chapter: 20,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
         // Stage 5 (#1845), the books' alone: he forsakes the black in
@@ -10285,6 +10507,7 @@ export const season1: ThronesSaga = {
         {
           episode: 7,
           chapter: 20,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -10319,6 +10542,7 @@ export const season1: ThronesSaga = {
         {
           episode: 30,
           chapter: 20,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -10331,11 +10555,11 @@ export const season1: ThronesSaga = {
         en: 'First Builder of the Night’s Watch',
       },
       log: {
-        it: 'Comanda i costruttori, che tengono in piedi la Barriera e i suoi castelli. È presente quando i nuovi confratelli pronunciano il giuramento.',
-        en: 'He commands the builders, who maintain the Wall and its castles. He is present when the new brothers swear their oath.',
+        it: 'Comanda i costruttori, che tengono in piedi la Barriera e i suoi castelli.',
+        en: 'He commands the builders, who maintain the Wall and its castles.',
       },
       status: [
-        { episode: 7, chapter: 49, value: 'alive' },
+        { episode: 37, chapter: 49, value: 'alive' },
         // #1984, the show's alone: held in the ice cells from "Home"
         // (episode 52) until the hanging, as Alliser Thorne is: captured,
         // held without a sentence, and ordered at 341 (#1973).
@@ -10344,8 +10568,9 @@ export const season1: ThronesSaga = {
       ],
       affiliation: [
         {
-          episode: 7,
+          episode: 37,
           chapter: 49,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -10353,10 +10578,34 @@ export const season1: ThronesSaga = {
     'bowen-marsh': {
       relationships: season1Relationships['bowen-marsh'],
       chronicle: season1Chronicles['bowen-marsh'],
+      // #2514: the gate's text holds what both media tell there. The books
+      // give his office at once, at the Lord Commander's table in Tyrion III
+      // (site chapter 22). The show's 41 has him silent in the background;
+      // "Kill the Boy" (episode 45) seats him among the command officers,
+      // with his first lines, as the ranks body does. Chapter 22 only orders
+      // the show's step.
       role: [
         {
           episode: 41,
           chapter: 22,
+          value: {
+            it: 'Confratello dei Guardiani della notte',
+            en: 'Brother of the Night’s Watch',
+          },
+        },
+        {
+          episode: 41,
+          chapter: 22,
+          source: 'chapter',
+          value: {
+            it: 'Capo degli attendenti dei Guardiani della notte',
+            en: 'Head of the stewards of the Night’s Watch',
+          },
+        },
+        {
+          episode: 45,
+          chapter: 22,
+          source: 'episode',
           value: {
             it: 'Capo degli attendenti dei Guardiani della notte',
             en: 'Head of the stewards of the Night’s Watch',
@@ -10376,8 +10625,8 @@ export const season1: ThronesSaga = {
         },
       ],
       log: {
-        it: 'Comanda gli attendenti dei Guardiani della notte a Castello Nero.',
-        en: 'He commands the stewards of the Night’s Watch at Castle Black.',
+        it: 'Serve nei Guardiani della notte a Castello Nero.',
+        en: 'He serves in the Night’s Watch at Castle Black.',
       },
       status: [
         { episode: 41, chapter: 22, value: 'alive' },
@@ -10391,6 +10640,7 @@ export const season1: ThronesSaga = {
         {
           episode: 41,
           chapter: 22,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -10414,6 +10664,7 @@ export const season1: ThronesSaga = {
         {
           episode: 7,
           chapter: 22,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -10434,6 +10685,7 @@ export const season1: ThronesSaga = {
         {
           episode: 8,
           chapter: 53,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -10454,6 +10706,7 @@ export const season1: ThronesSaga = {
         {
           episode: 8,
           chapter: 53,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -10477,6 +10730,7 @@ export const season1: ThronesSaga = {
         {
           episode: 3,
           chapter: 20,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -10531,6 +10785,7 @@ export const season1: ThronesSaga = {
         {
           episode: 5,
           chapter: 42,
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],

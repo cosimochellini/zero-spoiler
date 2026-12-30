@@ -15,7 +15,7 @@ import { KOZUKI_CREST_LIT } from './whole-cake'
  * turned right with one horn: a plain silhouette, no eye and no mouth.
  */
 const OROCHI_NECK =
-  'M-6 0 C-14 -22 6 -38 -2 -58 C-6 -68 -2 -80 6 -84 C16 -90 32 -88 37 -80 C33 -74 22 -72 14 -72 C12 -68 10 -63 10 -58 C18 -38 -2 -22 6 0 M4 -85 L-2 -98 L12 -87'
+  'M-6 0 C-14 -22 6 -38 -2 -58 C-6 -68 -2 -80 6 -84 C16 -90 32 -88 37 -80 C33 -74 22 -72 14 -72 C12 -68 10 -63 10 -58 C18 -38 -2 -22 6 0 M4 -85 L-2 -98 L12 -87 M2 -76L13 -81L23 -78M0 -60L9 -63M1 -50L11 -54M1 -39L10 -43M-3 -28L8 -32M-6 -17L5 -21'
 
 /**
  * One of Komurasaki's tall geta, its toe at the back, origin under the front
@@ -237,14 +237,6 @@ const KURI_FLANKS: Stroke[] = [
   ...SEA.slice(1),
 ]
 
-/**
- * Kiku's gold clover guard, face on about (0, 0): four round lobes meeting
- * in the middle. Her drawing tips it with the blade, at two sizes for the
- * rim and the inner edge.
- */
-const KIKU_CLOVER =
-  'M-2.5 -2.5 A7 7 0 1 1 2.5 -2.5 A7 7 0 1 1 2.5 2.5 A7 7 0 1 1 -2.5 2.5 A7 7 0 1 1 -2.5 -2.5 Z'
-
 /** One small flower of the tattoo on Hyogoro's back: five round petals about (x, y). */
 function blossom(x: number, y: number): string {
   return [0, 72, 144, 216, 288]
@@ -267,44 +259,6 @@ const KYOSHIRO_SWORD: Stroke[] = [
   { d: 'M-4 -4 H-42 Q-47 0 -42 4 H-4' },
   { d: 'M-10 -4 l5 8 M-19 -4 l5 8 M-28 -4 l5 8 M-37 -4 l4 8', role: 'soft' },
 ]
-
-/**
- * One of Oden's two swords in its sheath, level, the guard at (0, 0) and
- * the hilt to the left: the lacquered sheath with its round far edge, the
- * cap past its knobbed ring, three of the flowers on it, the lacquered hilt
- * with its bands and the trefoil cap at its end. Enma and Ame no Habakiri
- * are made alike, so one shape serves both.
- */
-const ODEN_SWORD: Stroke[] = [
-  { d: 'M6 -4.5 C40 -6 80 -8 104 -11 L106 -2 C82 1 42 3 6 4.5 Z' },
-  {
-    d: 'M104 -11 C110 -12 114 -10 114 -6.5 C114 -3 110 -2 106 -2 M101 -10.5 L103 -1.5',
-    role: 'soft',
-  },
-  { d: 'M10 1.5 C44 0 80 -2 104 -5', role: 'soft' },
-  {
-    d: `${circle(60, -2, 2)} ${circle(76, -3, 2)} ${circle(92, -5, 2)}`,
-    role: 'soft',
-  },
-  {
-    d: 'M-5 -4 H-38 Q-44 0 -38 4 H-5 M-38 -4 C-46 -8 -50 -2 -46 0 C-50 2 -46 8 -38 4',
-  },
-  { d: 'M-14 -4 V4 M-17 -4 V4 M-28 -4 V4', role: 'soft' },
-]
-
-/**
- * The trefoil guard of one of Oden's swords about (x, 128), where both of
- * his drawing's guards sit, turned by `angle` degrees: three round lobes,
- * each holed in the middle as the wiki has it.
- */
-function trefoil(x: number, angle: number): string {
-  return [0, 120, 240]
-    .map((turn) => {
-      const a = ((angle + turn) * Math.PI) / 180
-      return circle(x + 5.5 * Math.cos(a), 128 + 5.5 * Math.sin(a), 5.2)
-    })
-    .join(' ')
-}
 
 /**
  * Higurashi's headband ring seen from a little above: the front of the band
@@ -521,15 +475,27 @@ const KOMURASAKI_HAIRPINS: Stroke[] = [
 ]
 
 /**
- * The oiran is Hiyori, Oden's daughter: Komurasaki's geta and hairpins set
- * back, and the Kozuki crest standing in front of them as the one accent.
+ * The oiran is Hiyori, Oden's daughter: Komurasaki’s pinned hair swept
+ * back, with the Kozuki crest at her collar.
  * She tells Zoro who she is at 935 (ch. 938 p. 12-13), and both of her
  * records take this drawing at that pair.
  */
 const KOMURASAKI_IS_HIYORI: Stroke[] = [
-  ...moved(KOMURASAKI_PAIR, 'translate(34 0) scale(0.8)'),
-  ...moved(softened(KOMURASAKI_HAIRPINS), 'translate(62 48) scale(0.6)'),
-  ...moved(KOZUKI_CREST_LIT, 'translate(4 0)'),
+  {
+    d: 'M20 111Q3 82 30 55Q13 18 58 26Q71 4 95 21Q143 8 130 56Q158 77 139 118L122 103L129 152L110 132M29 93L22 151L51 122',
+  },
+  {
+    d: 'M40 77Q78 69 95 39L117 76L109 106Q83 138 51 108ZM74 85L70 96L80 97M54 110L62 127L19 157L12 178M106 111L98 127L143 155L149 178',
+  },
+  {
+    d: 'M54 132L72 148M106 132L90 149M45 140L63 158M115 140L98 158M8 31L65 62M9 49L54 66M152 29L106 59M153 46L115 65M20 18L60 57M139 13L103 51',
+  },
+  {
+    d: 'M46 36Q78 54 115 30M44 46L67 54M34 79L32 121M124 76L130 102',
+    role: 'soft',
+  },
+  ...moved(KOZUKI_CREST_LIT, 'translate(57 80) scale(0.55)'),
+  shadow(80, 188, 49),
 ]
 
 /** The ink pooled at the end of Kanjuro's last stroke, its dark hatched. */
@@ -549,6 +515,105 @@ const KANJURO_BRUSH: Stroke[] = [
   { d: 'M22 118 l6 -6 M34 130 l6 -6', role: 'soft' },
   { d: 'M48 150 L54 145 C62 150 70 160 74 172 C62 168 52 160 48 150 Z' },
   { d: 'M56 154 l4 -3 M60 160 l5 -3', role: 'ambient' },
+]
+
+const YAMATO_HORNS: Stroke[] = [
+  {
+    d: 'M45 73Q12 60 17 10Q30 41 59 46ZM101 46Q130 41 143 10Q148 60 115 73Z',
+    role: 'accent',
+  },
+  { d: 'M28 52L38 39M132 52L122 39', role: 'soft' },
+  { d: 'M44 76L57 47Q80 28 103 47L116 76M53 45Q79 5 107 45' },
+  {
+    d: 'M43 69Q6 106 18 153L30 133L26 172L51 154L65 129M117 69Q140 94 133 129L123 113L126 145L106 128',
+  },
+  { d: 'M37 91L26 115M117 92L121 102', role: 'soft' },
+]
+
+const YAMATO_CLUB: Stroke[] = [
+  {
+    d: 'M45 174L135 130L143 147L53 187ZM52 172L57 183M134 131L142 126L151 140L142 146',
+  },
+  {
+    d: 'M63 171L65 175M78 164L80 168M93 156L95 160M108 149L110 153M123 141L125 145',
+  },
+]
+
+const QUEEN_HEAD: Stroke[] = [
+  {
+    d: 'M74 36Q55 25 74 14Q96 2 105 19Q126 11 133 33Q154 39 144 59Q157 76 142 89L132 70L144 59M106 19L99 31M133 33L121 42',
+  },
+  {
+    d: 'M33 89C12 18 123 9 126 83Q155 108 138 144Q121 177 79 176Q20 174 17 130Q13 105 33 89Z',
+  },
+  {
+    d: 'M34 75L48 67H65L70 74L66 90L47 94ZM89 73L97 66H114L123 74L112 90L94 89ZM70 76H89',
+    role: 'accent',
+  },
+  { d: 'M79 78L72 97L88 96' },
+  {
+    d: 'M73 100Q53 97 38 114L15 108L25 124L45 130L79 114L112 129L137 118L146 102L119 113Q101 95 86 100',
+  },
+  { d: 'M101 132L149 151L154 138L108 124ZM139 134L134 145' },
+  {
+    d: 'M43 76L51 70M48 85L63 72M98 81L108 71M105 85L117 75M49 142Q76 162 108 142M51 153L57 160M64 157L70 165M78 160L83 167M95 158L100 163',
+    role: 'soft',
+  },
+]
+
+const KING_HEAD: Stroke[] = [
+  {
+    d: 'M29 113Q11 38 68 35L79 12L92 35Q142 37 130 112L109 147L81 161L51 144Z',
+  },
+  { d: 'M69 35L80 65L92 35M32 68L60 50L80 65L101 50L130 67' },
+  {
+    d: 'M32 76L60 65L80 79L101 65L129 76L119 97L98 99L80 89L62 99L42 96Z',
+    role: 'accent',
+  },
+  { d: 'M49 103L79 91L111 104L101 139L81 151L59 139ZM80 97V149' },
+  {
+    d: 'M34 61L9 47L26 78M127 58L151 42L134 78M31 103L9 111L39 120M126 104L152 112L120 121',
+  },
+  { d: 'M50 143L22 157L12 180L68 167L80 180L94 167L150 180L134 154L111 145' },
+  {
+    d: 'M59 109L64 126M67 106L72 134M92 105L88 135M102 108L96 127M43 78L51 74M46 86L62 76M55 89L66 82M108 85L118 78M103 81L111 74',
+    role: 'soft',
+  },
+]
+
+const ALBER: Stroke[] = [
+  {
+    d: 'M33 112L13 134L25 90L11 103L28 50Q28 11 80 13Q123 5 135 50L148 101L133 88L151 134L119 108',
+  },
+  { d: 'M32 75Q55 67 69 36L64 75L89 40L84 61L101 41L123 79' },
+  { d: 'M39 74L49 114L73 137H87L112 113L121 76M73 80L69 101L83 103' },
+  {
+    d: 'M94 111Q117 91 103 66L100 82L95 76L100 93L92 91L98 99Z',
+    role: 'accent',
+  },
+  {
+    d: 'M24 113L6 152L30 141L18 165L53 142L57 123M129 117L146 144L126 139L136 163L105 143L101 125',
+  },
+  {
+    d: 'M33 55L50 30M44 52L63 28M111 28L125 57M114 57L129 78M25 121L17 137M38 118L29 132',
+    role: 'soft',
+  },
+]
+
+const KING_WING: Stroke[] = [
+  {
+    d: 'M24 116 C36 72 70 48 104 40 L150 26 C140 40 128 50 114 54 C116 64 104 72 92 72 C92 84 78 94 64 94 C62 106 46 116 24 116 Z',
+  },
+  {
+    d: 'M30 108 C44 80 70 58 104 42 M104 42 C102 52 96 62 90 70 M104 42 L146 28',
+    role: 'soft',
+  },
+  {
+    d: 'M40 106 l6 -6 M56 98 l6 -6 M72 86 l6 -6 M96 66 l5 -5',
+    role: 'ambient',
+  },
+  ...KING_FIRE,
+  { d: 'M4 188 H156', role: 'ambient' },
 ]
 
 /** The drawings of the records filed in the wano stretch of the route. */
@@ -598,41 +663,34 @@ export const wanoArt = {
     { d: 'M112 92 L136 104 L134 108 L110 96 Z' },
   ],
 
-  // A bowl of red bean soup, its far side hatched, and three of the dango
-  // she makes from her cheek set down beside it in her colour: loose and
-  // round, no skewer. She tames Hihimaru with one at 893 (ch. 911), and
-  // Tsuru gives her the oshiruko at 900 (ch. 914), after her record opens,
-  // in the same arc: arc latitude.
+  // Shimada bun, flower ornaments and her cheek dango (ep. 893, ch. 911).
   'tama': [
-    { d: 'M18 106 C22 142 40 160 62 160 C84 160 102 142 106 106' },
-    { d: ellipse(62, 106, 44, 10) },
-    { d: ellipse(62, 108, 36, 7), role: 'soft' },
+    ...moved(
+      [
+        {
+          d: 'M49 49Q19 9 79 9Q143 8 110 50M27 86Q20 36 80 36Q140 36 133 86L116 100L107 74L100 88L74 67L53 90L52 78L41 99Z',
+        },
+        {
+          d: 'M57 48L51 27Q80 18 109 27L103 48Q80 42 57 48ZM65 29L67 41M79 28V40M94 29L92 41',
+        },
+        { d: 'M36 94Q25 157 80 160Q135 157 124 94' },
+        {
+          d: `${circle(20, 82, 5)} ${circle(140, 82, 5)} M50 156L74 174L110 149M73 160L91 175`,
+        },
+        {
+          d: 'M20 69C5 58 2 82 13 83C-1 94 18 105 21 93C29 108 44 89 30 83C45 70 29 62 25 70Q25 58 20 69ZM20 98V160L14 150L20 141L26 150L20 160M20 108L13 116L20 125L27 116Z',
+        },
+        {
+          d: 'M140 69C155 58 158 82 147 83C161 94 142 105 139 93C131 108 116 89 130 83C115 70 131 62 135 70Q135 58 140 69ZM140 98V160L134 150L140 141L146 150L140 160M140 108L133 116L140 125L147 116Z',
+        },
+      ],
+      'translate(20 0) scale(0.75)',
+    ),
     {
-      d: dots([
-        [48, 107],
-        [62, 112],
-        [76, 106],
-        [56, 103],
-        [70, 101],
-      ]),
-      role: 'soft',
-    },
-    { d: 'M48 160 Q62 166 76 160 M50 160 V166 Q62 171 74 166 V160' },
-    {
-      d: 'M84 146 l8 -8 M92 150 l9 -10 M96 130 l7 -7 M100 120 l5 -5',
-      role: 'ambient',
-    },
-    { d: 'M26 122 C30 140 42 152 56 156', role: 'soft' },
-    shadow(62, 176, 46),
-    {
-      d: `${circle(117, 170, 10)} ${circle(139, 170, 10)} M120.4 160.6 A10 10 0 1 1 135.6 160.6`,
+      d: `${circle(66, 167, 11)} ${circle(93, 167, 11)} ${circle(80, 148, 10)}`,
       role: 'accent',
     },
-    {
-      d: 'M110 166 q2 -5 7 -5 M132 166 q2 -5 7 -5 M122 148 q2 -4 6 -4',
-      role: 'soft',
-    },
-    shadow(128, 186, 24),
+    shadow(80, 188, 47),
   ],
 
   // His red tengu mask laid flat on its back and seen from the side: the
@@ -650,36 +708,23 @@ export const wanoArt = {
     shadow(82, 192, 66),
   ],
 
-  // Her katana drawn, the gentle curve of the blade with its ridge, the gold
-  // clover guard in her colour tipped with the blade, the bound red hilt,
-  // and the orange scabbard laid in front, its underside hatched. Tsurujo
-  // says she can use it and she ties back her sleeves to fight at 901
-  // (ch. 914 p. 14-15), two episodes after her record opens: arc latitude.
+  // Her straight fringe and kimono at the tea house (899).
   'kiku': [
-    { d: 'M58 122 C78 97 104 66 136 30 C134 40 112 70 63 126' },
-    { d: 'M61 124 C84 97 108 68 135 34', role: 'soft' },
-    { d: 'M58 122 l5 4', role: 'soft' },
     {
-      d: KIKU_CLOVER,
+      d: 'M18 173Q22 120 25 66Q28 12 79 11Q133 12 135 66L144 172M43 64L45 102Q52 128 80 139Q108 128 115 102L118 64M32 155L43 65H117L128 155M61 41V65M96 37V65',
+    },
+    {
+      d: 'M49 78Q59 71 71 79M89 79Q103 71 111 78M48 86L69 88Q59 99 48 86M92 88L113 85Q104 100 92 88M79 95L76 105M71 116Q81 121 90 115',
+    },
+    {
+      d: 'M38 155L61 139L97 175M120 153L101 139L80 158M49 151L72 176M110 148L90 167',
       role: 'accent',
-      transform: 'translate(53 133) rotate(-51) scale(0.85 1.3)',
     },
     {
-      d: KIKU_CLOVER,
+      d: 'M51 116L47 148M108 116L114 146M60 127V139M100 127V139M34 58Q41 28 66 23M96 23Q121 29 126 56',
       role: 'soft',
-      transform: 'translate(53 133) rotate(-51) scale(0.55 0.85)',
     },
-    { d: 'M47 136 L27 162 L34 168 L54 142' },
-    { d: 'M44 140 l7 5 M40 145 l7 5 M36 150 l7 5 M32 155 l7 5', role: 'soft' },
-    { d: 'M26 162 L22 168 L30 173 L34 168', role: 'soft' },
-    { d: 'M54 178 L146 160 Q151 162 149 167 L56 186 Z' },
-    { d: 'M56 186 Q50 186 50 182 Q50 178 54 178' },
-    {
-      d: 'M60 184 l4 -5 M76 181 l4 -5 M92 178 l4 -5 M108 175 l4 -5 M124 172 l4 -5',
-      role: 'ambient',
-    },
-    { d: 'M70 175 l2 7 M74 174 l2 7', role: 'soft' },
-    shadow(96, 192, 56),
+    shadow(80, 188, 46),
   ],
 
   // Two plain swords at the moment a blow is caught, one held almost level
@@ -753,35 +798,40 @@ export const wanoArt = {
   // and kimono come at 922. His deaths and returns, from 994, are in
   // `wanoRedrawn`.
   'kurozumi-orochi': [
-    { d: 'M16 30 H144 V150 H16 Z' },
-    { d: 'M16 30 L22 24 H150 L144 30 M144 150 L150 144 V24', role: 'soft' },
+    {
+      d: 'M8 16H152V150H8ZM16 30H144V150H16ZM4 150V160H156V150M18 160L10 176H150L142 160',
+    },
+    {
+      d: 'M14 23H146M14 155H146M29 164L23 171M41 164L35 171M53 164L47 171M65 164L59 171',
+      role: 'soft',
+    },
     { d: 'M80 30 V150' },
     {
       d: 'M37.3 30 V150 M58.7 30 V150 M101.3 30 V150 M122.7 30 V150 M16 60 H144 M16 90 H144 M16 120 H144',
       role: 'ambient',
     },
     {
-      d: 'M24 150 C30 132 54 126 80 126 C106 126 130 132 136 150',
       role: 'accent',
+      d: 'M24 150 C30 132 54 126 80 126 C106 126 130 132 136 150',
     },
     {
       d: OROCHI_NECK,
-      role: 'accent',
+
       transform: 'translate(44 140) scale(-0.76 0.7)',
     },
     {
       d: OROCHI_NECK,
-      role: 'accent',
+
       transform: 'translate(64 130) scale(-0.9 0.96)',
     },
     {
       d: OROCHI_NECK,
-      role: 'accent',
+
       transform: 'translate(96 130) scale(0.9 0.9)',
     },
     {
       d: OROCHI_NECK,
-      role: 'accent',
+
       transform: 'translate(118 140) scale(0.76 0.68)',
     },
     { d: 'M4 150 H156', role: 'ambient' },
@@ -850,62 +900,9 @@ export const wanoArt = {
     },
   ],
 
-  // His blond braid hanging through its eight ties down to the stinger-shaped
-  // tuft, and the cigar he always has, set down beside it, still lit. Both are
-  // his when he takes the stage at Udon (930). His brachiosaurus waits for
-  // 944, in `wanoRedrawn`.
-  'queen': [
-    {
-      d: 'M62.6 14 C47.6 16 54.6 28 69.6 30 M69.6 30 C55.2 32 63.4 44 77.8 46 M77.8 46 C64 48 69.4 60 83.2 62 M83.2 62 C70 64 70.2 76 83.4 78 M83.4 78 C70.8 80 65.6 92 78.2 94 M78.2 94 C66.2 96 58.1 108 70.1 110 M70.1 110 C58.7 112 51.5 124 62.9 126 M62.9 126 C52.1 128 49.2 140 60 142',
-    },
-    {
-      d: 'M62.6 14 C77.6 16 84.6 28 69.6 30 M69.6 30 C84 32 92.2 44 77.8 46 M77.8 46 C91.6 48 97 60 83.2 62 M83.2 62 C96.4 64 96.6 76 83.4 78 M83.4 78 C96 80 90.8 92 78.2 94 M78.2 94 C90.2 96 82.1 108 70.1 110 M70.1 110 C81.5 112 74.3 124 62.9 126 M62.9 126 C73.7 128 70.8 140 60 142',
-    },
-    {
-      d: 'M59.6 17 C55.6 21 62.6 24 66.6 27 M65.6 17 C68.6 21 75.6 24 72.6 27 M66.6 33 C62.6 37 70.8 40 74.8 43 M72.6 33 C75.6 37 83.8 40 80.8 43 M74.8 49 C70.8 53 76.2 56 80.2 59 M80.8 49 C83.8 53 89.2 56 86.2 59 M80.2 65 C76.2 69 76.4 72 80.4 75 M86.2 65 C89.2 69 89.4 72 86.4 75 M80.4 81 C76.4 85 71.2 88 75.2 91 M86.4 81 C89.4 85 84.2 88 81.2 91 M75.2 97 C71.2 101 63.1 104 67.1 107 M81.2 97 C84.2 101 76.1 104 73.1 107 M67.1 113 C63.1 117 55.9 120 59.9 123 M73.1 113 C76.1 117 68.9 120 65.9 123 M59.9 129 C55.9 133 53 136 57 139 M65.9 129 C68.9 133 66 136 63 139',
-      role: 'soft',
-    },
-    {
-      d: 'M55.6 14 H69.6 M62.6 30 H76.6 M70.8 46 H84.8 M76.2 62 H90.2 M76.4 78 H90.4 M71.2 94 H85.2 M63.1 110 H77.1 M55.9 126 H69.9',
-      role: 'accent',
-    },
-    {
-      d: 'M53 142 C42 154 52 170 60 184 C68 170 78 154 67 142 M53 142 H67',
-      role: 'accent',
-    },
-    { d: 'M56 150 C53 160 56 170 60 178', role: 'soft' },
-    { d: 'M100 176 L138 166 C142 165 144 171 140 172 L102 182 Z' },
-    { d: 'M130 168 l2 6', role: 'soft' },
-    {
-      d: 'M141 168 C150 160 140 152 148 142 C154 134 146 126 150 118',
-      role: 'ambient',
-      dashed: true,
-    },
-    shadow(96, 190, 52),
-  ],
+  'queen': [...QUEEN_HEAD, shadow(80, 188, 47)],
 
-  // One of his black feathered wings, hatched, with the fire that burns on
-  // his back rising over it in his colour. Both are there from his first
-  // scene on Onigashima (918); the mask is not drawn, a mask is a face.
-  'king': [
-    {
-      d: 'M24 116 C36 70 74 40 122 36 C130 50 128 64 118 76 L130 90 L106 90 L114 106 L90 102 L94 118 L72 112 L72 126 L52 118 L48 130 C38 128 28 124 24 116 Z',
-    },
-    {
-      d: 'M118 76 L100 74 M106 90 L88 86 M90 102 L74 96 M72 112 L60 104 M52 118 L44 110',
-      role: 'soft',
-    },
-    {
-      d: 'M30 104 C50 80 80 60 120 48 M36 112 C56 92 84 74 118 64',
-      role: 'soft',
-    },
-    {
-      d: 'M58 116 l6 -8 M76 106 l6 -8 M94 94 l6 -8 M108 80 l6 -8',
-      role: 'ambient',
-    },
-    ...KING_FIRE,
-    { d: 'M4 188 H156', role: 'ambient' },
-  ],
+  'king': [...KING_HEAD, shadow(80, 188, 47)],
 
   // The oiran's tall geta, a pair set down side by side, and two of the golden
   // hairpins she wears laid in front of them: she parades through the capital
@@ -1071,62 +1068,65 @@ export const wanoArt = {
     shadow(112, 186, 40),
   ],
 
-  // The top of a mast, whole, and the crew's Jolly Roger hanging from its
-  // yard over a ship's rail: the burning skull in the record's colour, its
-  // flames rising like two horns, the flag's folds and the side turning away
-  // hatched. Sengoku tells of the crew at 958 (ch. 957); the Jolly Roger
-  // itself is first shown on their ship in Kaido's story at 1076 (ch. 1049
-  // p. 5), within the arc. Rocks is long dead when the record opens; the
-  // wiki gives the ship's fate as unknown, so nothing on it is broken.
+  // Rocks as Sengoku remembers him. The wild outline stays in shadow above the crossed bones.
   'rocks-d-xebec': [
-    { d: 'M76 150 V118 M84 150 V118 M76 45 V30 H84 V45 M74 30 H86 V24 H74 Z' },
-    { d: 'M81 40 l3 -2 M81 128 l3 -2 M81 140 l3 -2', role: 'ambient' },
-    { d: 'M24 42 Q80 36 136 42 M24 42 v-4 M136 42 v-4' },
     {
-      d: 'M30 44 C50 48 110 48 130 44 L132 116 C116 122 104 112 88 118 C72 124 60 114 44 120 C38 122 32 120 28 118 Z',
+      d: 'M45 125L19 111L30 110L6 78L27 87L12 42L40 63L31 16L60 48L64 6L81 42L102 9L97 47L136 19L118 60L151 43L131 83L155 76L132 109L146 107L111 132',
     },
     {
-      d: 'M48 50 C46 74 50 98 46 118 M114 50 C116 74 112 96 116 116',
-      role: 'soft',
+      d: 'M43 73L48 109L71 140L94 132L116 99L112 70M48 113L18 136L9 163L46 148M111 118L144 137L152 161L118 148',
     },
-    { d: 'M118 60 l8 6 M118 76 l8 6 M118 92 l8 6', role: 'ambient' },
     {
-      d: `M70 98 C62 96 60 88 60 82 C60 72 70 66 80 66 C90 66 100 72 100 82 C100 88 98 96 90 98 V104 Q80 107 70 104 Z M66 70 C58 66 54 58 58 48 C60 56 64 58 68 58 C66 52 68 48 72 46 C72 54 74 60 78 66 M94 70 C102 66 106 58 102 48 C100 56 96 58 92 58 C94 52 92 48 88 46 C88 54 86 60 82 66 ${circle(72, 84, 4.5)} ${circle(88, 84, 4.5)} M78 96 l2 -5 l2 5`,
+      d: 'M42 145Q32 132 28 143Q17 150 35 154L112 179Q126 188 126 176Q140 169 119 168ZM43 170L65 162M59 174L41 180Q26 185 29 174Q17 164 43 170M92 154L115 144Q129 132 128 144Q144 151 120 154L108 159',
       role: 'accent',
     },
-    { d: 'M24 42 L6 100 M136 42 L154 100', role: 'ambient', dashed: true },
     {
-      d: 'M-4 150 H164 M-4 140 H164 M10 140 V150 M30 140 V150 M50 140 V150 M110 140 V150 M130 140 V150 M150 140 V150',
+      d: 'M30 89L48 75M34 101L73 65M50 99L93 59M52 108L103 62M56 114L115 64M62 120L111 77M68 126L111 89M74 131L105 105M85 130L96 120M45 51L53 64M73 37L76 54M121 60L110 69',
       role: 'soft',
     },
-    ...SEA.slice(1),
+    shadow(80, 188, 49),
   ],
 
-  // His two swords, Enma and Ame no Habakiri, crossed in their sheaths, the
-  // hilts down: the lacquered sheaths with their flowers, the caps past the
-  // knobbed rings, the trefoil caps on the hilts, and the two trefoil guards
-  // in his colour. He wears both at his hip through his story; they are
-  // named at 955 (ch. 954) and he cuts the Mountain God with them at 961
-  // (ch. 961). His death is told before his record opens, so no stage.
+  // The wide flat topknot, pointed sideburns and heavy rope at the
+  // shoulders in Wano (960).
   'kozuki-oden': [
-    ...placed(ODEN_SWORD, 'translate(56 128) rotate(-38)'),
-    ...placed(ODEN_SWORD, 'translate(104 128) scale(-1 1) rotate(-38)'),
-    { d: `${trefoil(56, -38)} ${trefoil(104, 218)}`, role: 'accent' },
-    shadow(80, 186, 60),
-  ],
-
-  // An hourglass with cherry petals falling through it.
-  'kozuki-toki': [
-    { d: 'M36 34 H124 M36 172 H124' },
-    { d: 'M44 34 V172 M116 34 V172' },
-    { d: 'M52 42 H108 L86 103 L108 164 H52 L74 103 Z' },
-    { d: 'M62 164 q18 -14 36 0', role: 'soft' },
-    { d: 'M80 108 V150', role: 'ambient', dashed: true },
+    { d: 'M16 36C16 9 144 9 144 36S16 63 16 36Z' },
+    { d: 'M16 36Q26 69 61 74M144 36Q134 69 99 74' },
+    { d: 'M30 40Q49 27 80 34T132 34M41 57L52 68M118 57L108 68', role: 'soft' },
     {
-      d: 'M66 60 c-5 -4 0 -10 6 -8 c5 2 2 10 -6 8z M94 74 c-5 -4 0 -10 6 -8 c5 2 2 10 -6 8z M78 98 c-5 -4 0 -10 6 -8 c5 2 2 10 -6 8z M68 142 c-5 -4 0 -10 6 -8 c5 2 2 10 -6 8z M92 152 c-5 -4 0 -10 6 -8 c5 2 2 10 -6 8z',
+      d: 'M49 70L29 102L39 99L22 132L43 120L33 143L57 128M111 70L131 102L121 99L138 132L117 120L127 143L103 128',
+    },
+    { d: 'M48 91L62 72L80 88L98 72L112 91L102 117L98 94M48 91L58 117L62 94' },
+    { d: 'M54 111L60 136L74 146H86L100 136L106 111' },
+    {
+      d: 'M41 126Q3 110 9 151L32 177L51 150Q20 135 41 126ZM119 126Q157 110 151 151L128 177L109 150Q140 135 119 126Z',
       role: 'accent',
     },
-    shadow(80, 184, 48),
+    { d: 'M48 154L83 178L114 155M55 147L81 164L104 147' },
+    {
+      d: 'M12 134L29 139M18 160L36 147M148 134L131 139M142 160L124 147',
+      role: 'soft',
+    },
+    shadow(80, 188, 47),
+  ],
+
+  // Flower and string of pearls on her right in the flashback (963).
+  'kozuki-toki': [
+    {
+      d: 'M15 173L24 81Q22 12 79 15Q132 14 135 70L146 173M39 83Q75 60 80 32Q91 60 122 75M46 81Q48 125 81 142Q113 125 115 79M47 77L40 157L29 166M114 72L121 154L132 164',
+    },
+    {
+      d: 'M50 83Q59 76 70 84M91 83Q100 75 112 81M51 90L70 92Q59 102 51 90M91 91L111 88Q104 100 91 91M79 96L76 107M69 118Q80 126 92 117',
+    },
+    {
+      d: 'M30 47C5 32 33 18 38 39C43 16 66 34 46 47C69 56 49 76 38 55C30 77 10 57 30 47ZM28 72a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M26 85a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M25 98a4 4 0 1 0 8 0a4 4 0 1 0 -8 0',
+      role: 'accent',
+    },
+    {
+      d: 'M61 131V146L38 165M99 131V146L122 165M53 151L87 177L113 155M106 147L78 169M91 27L119 54',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // Her headband ring seen from a little above, the inside hatched and the
@@ -1277,23 +1277,17 @@ export const wanoArt = {
     shadow(80, 172, 64),
   ],
 
-  // The studded kanabo he carries when he first fights at 990 (ch. 983),
-  // leaning on its grip, its far face dark. His wolf's tail waits for 1041,
-  // in `wanoRedrawn`.
+  // The horns and flowing mane of the hannya disguise above the studded
+  // kanabo at Onigashima (990).
   'yamato': [
-    { d: 'M26 182 L50 150 M34 188 L58 156 M26 182 L34 188' },
-    { d: 'M30 176 l7 5 M36 168 l7 5 M42 160 l7 5', role: 'soft' },
-    { d: 'M46 148 L104 36 L122 30 L138 42 L62 160 Z' },
-    { d: 'M104 36 L120 46 L138 42 M120 46 L58 156', role: 'soft' },
+    ...YAMATO_HORNS,
+    { d: 'M47 74L44 101L62 127L80 138L99 126L115 102L112 74' },
     {
-      d: 'M114.1 60.2 L127.4 53.2 M105.4 75.6 L116.7 69.7 M96.7 91 L106.1 86.2 M88 106.4 L95.5 102.7 M79.3 121.8 L84.8 119.2',
-      role: 'ambient',
+      d: 'M51 78L68 88L58 94M109 78L92 88L102 94M73 87L69 105L80 110L91 105L87 87',
     },
-    {
-      d: `${circle(108, 50, 2.5)} ${circle(98, 68, 2.5)} ${circle(88, 86, 2.5)} ${circle(78, 104, 2.5)} ${circle(68, 122, 2.5)} ${circle(114, 62, 2.5)} ${circle(104, 80, 2.5)} ${circle(94, 98, 2.5)} ${circle(84, 116, 2.5)} ${circle(74, 134, 2.5)}`,
-      role: 'accent',
-    },
-    shadow(70, 194, 56),
+    { d: 'M65 129L62 154L73 146L80 156L94 132' },
+    ...YAMATO_CLUB,
+    shadow(80, 188, 47),
   ],
 
   // Her big long-handled fan, the paper on its ribs left blank, and the
@@ -1703,35 +1697,26 @@ export const wanoArt = {
     },
     shadow(80, 186, 70),
   ],
-  // Her father's castle burning twenty years ago, as the anime shows it in
-  // Kin'emon's flashback at 910 (ch. 920): three storeys on a stone base,
-  // fire out of the windows and off the roofs, smoke going up.
+  // Young Hiyori in the castle flashback. Side locks and a child’s kimono, before the oiran reveal.
   'kozuki-hiyori': [
-    { d: 'M26 150 L38 120 H122 L134 150 Z' },
     {
-      d: 'M122 120 L134 150 M118 128 l6 -6 M122 138 l7 -7 M126 148 l7 -7',
-      role: 'ambient',
-    },
-    { d: 'M32 136 H128', role: 'soft' },
-    { d: 'M46 120 V102 H114 V120 M58 92 V80 H102 V92 M66 70 V60 H94 V70' },
-    {
-      d: 'M32 104 Q46 102 54 92 H106 Q114 102 128 104 M46 82 Q58 80 64 70 H96 Q102 80 114 82 M56 62 Q68 58 80 42 Q92 58 104 62',
+      d: 'M23 114Q7 19 75 19Q150 11 135 119L115 106L125 146L98 128M27 86L15 136L43 118L39 142L65 128',
     },
     {
-      d: 'M62 120 V108 h10 V120 M88 120 V108 h10 V120 M74 92 V84 h12 V92',
-      role: 'soft',
+      d: 'M38 74Q46 41 76 38L59 69L83 46L78 69L99 48L121 73L112 108Q78 146 47 108ZM77 83L73 93L81 94',
     },
     {
-      d: 'M66 106 C58 96 68 90 64 78 C74 86 78 98 70 106 M92 106 C86 98 94 90 92 80 C100 88 102 98 96 106 M108 80 C102 70 110 64 108 52 C116 60 118 72 112 80 M48 92 C42 84 50 76 46 66 C54 72 58 84 52 92',
+      d: 'M28 58Q8 61 15 45Q6 26 27 31Q39 12 45 34Q65 39 48 51Q50 73 28 58ZM26 44A6 6 0 1 0 38 44A6 6 0 1 0 26 44',
       role: 'accent',
     },
     {
-      d: 'M80 40 C70 30 84 24 76 14 M98 54 C108 44 96 36 108 26 C114 20 110 12 116 6',
-      role: 'ambient',
-      dashed: true,
+      d: 'M57 117L65 129L21 154L12 177M103 117L95 129L139 154L148 177M55 136L82 161M96 129L60 177M106 135L76 177M64 128L86 150',
     },
-    { d: 'M4 150 H156', role: 'ambient' },
-    { d: 'M14 162 H146 M30 174 H130', role: 'ambient', dashed: true },
+    {
+      d: 'M53 32L67 25M97 30L121 52M115 35L130 54M32 79L29 111M126 75L129 105M33 158L25 174M125 155L134 172',
+      role: 'soft',
+    },
+    shadow(80, 188, 49),
   ],
 
   // A mine entrance cut into a rock face, framed in timber and shut with iron bars, rails running out of it.
@@ -1962,7 +1947,18 @@ export const wanoArt = {
 } satisfies Drawings
 
 /** Queen's braid, its two chains of links and the eight ties, without the twists or the tuft. */
-const QUEEN_BRAID = [...wanoArt.queen.slice(0, 2), ...wanoArt.queen.slice(3, 4)]
+const QUEEN_BRAID: Stroke[] = [
+  {
+    d: 'M62.6 14 C47.6 16 54.6 28 69.6 30 M69.6 30 C55.2 32 63.4 44 77.8 46 M77.8 46 C64 48 69.4 60 83.2 62 M83.2 62 C70 64 70.2 76 83.4 78 M83.4 78 C70.8 80 65.6 92 78.2 94 M78.2 94 C66.2 96 58.1 108 70.1 110 M70.1 110 C58.7 112 51.5 124 62.9 126 M62.9 126 C52.1 128 49.2 140 60 142',
+  },
+  {
+    d: 'M62.6 14 C77.6 16 84.6 28 69.6 30 M69.6 30 C84 32 92.2 44 77.8 46 M77.8 46 C91.6 48 97 60 83.2 62 M83.2 62 C96.4 64 96.6 76 83.4 78 M83.4 78 C96 80 90.8 92 78.2 94 M78.2 94 C90.2 96 82.1 108 70.1 110 M70.1 110 C81.5 112 74.3 124 62.9 126 M62.9 126 C73.7 128 70.8 140 60 142',
+  },
+  {
+    d: 'M55.6 14 H69.6 M62.6 30 H76.6 M70.8 46 H84.8 M76.2 62 H90.2 M76.4 78 H90.4 M71.2 94 H85.2 M63.1 110 H77.1 M55.9 126 H69.9',
+    role: 'accent',
+  },
+]
 
 /** Black Maria's pipe as her first drawing lays it: mouthpiece, stem, bowl, rim and smoke. */
 const MARIA_LAID_PIPE = [
@@ -1992,17 +1988,17 @@ const OROCHI_SLUMPED: Stroke[] = [
   },
   {
     d: OROCHI_STUB,
-    role: 'accent',
+
     transform: 'translate(40 126) rotate(-56) scale(1.1)',
   },
   {
     d: OROCHI_STUB,
-    role: 'accent',
+
     transform: 'translate(56 112) rotate(-30) scale(1.5)',
   },
   {
     d: OROCHI_STUB,
-    role: 'accent',
+
     transform: 'translate(80 104) rotate(-4) scale(1.1)',
   },
 ]
@@ -2032,7 +2028,7 @@ const SUKIYAKI_SCROLL_SHUT: Stroke[] = [
  * points round the top.
  */
 const OROCHI_CROWN: Stroke[] = [
-  { d: 'M54 174 Q80 182 106 174 L104 162 Q80 169 56 162 Z', role: 'accent' },
+  { d: 'M54 174 Q80 182 106 174 L104 162 Q80 169 56 162 Z' },
   {
     d: 'M56 162 L58 148 L66 160 L72 142 L80 161 L88 142 L94 160 L102 148 L104 162',
     role: 'accent',
@@ -2176,28 +2172,24 @@ export const wanoRedrawn: Redrawings = {
       ],
     },
   ],
-  // The same fire over a pteranodon's wing in place of the feathered one,
-  // the long finger running out to its tip and the membrane scalloped
-  // between the bones: he is captioned with the fruit and flies at 924
-  // (ch. 930, below his record's chapter, so pinned at 935 with his record).
+
   'king': [
     {
       episode: 924,
       chapter: 935,
       value: [
-        {
-          d: 'M24 116 C36 72 70 48 104 40 L150 26 C140 40 128 50 114 54 C116 64 104 72 92 72 C92 84 78 94 64 94 C62 106 46 116 24 116 Z',
-        },
-        {
-          d: 'M30 108 C44 80 70 58 104 42 M104 42 C102 52 96 62 90 70 M104 42 L146 28',
-          role: 'soft',
-        },
-        {
-          d: 'M40 106 l6 -6 M56 98 l6 -6 M72 86 l6 -6 M96 66 l5 -5',
-          role: 'ambient',
-        },
-        ...KING_FIRE,
-        { d: 'M4 188 H156', role: 'ambient' },
+        ...moved(KING_HEAD, 'translate(0 10) scale(0.78)'),
+        ...moved(softened(KING_WING), 'translate(86 118) scale(0.45)'),
+        shadow(80, 188, 47),
+      ],
+    },
+    {
+      episode: 1062,
+      chapter: 1035,
+      value: [
+        ...moved(ALBER, 'translate(0 10) scale(0.78)'),
+        ...moved(softened(KING_WING), 'translate(86 118) scale(0.45)'),
+        shadow(80, 188, 47),
       ],
     },
   ],
@@ -2249,40 +2241,43 @@ export const wanoRedrawn: Redrawings = {
       ],
     },
   ],
-  // The brachiosaurus he turns into at the Sumo Inferno, side on: the long
-  // neck bent forward into a small blunt head with no eye, the two strands of
-  // his moustache, the heavy body and the tail curling up, the far legs and
-  // the belly hatched. His braid hangs from the back of the skull down the
-  // neck, ties in his colour. He shows the form at 944 (ch. 945).
+
   'queen': [
     {
       episode: 944,
       chapter: 945,
       value: [
-        {
-          d: 'M14 30 C14 24 20 20 28 20 C38 18 48 18 54 24 C58 28 58 34 56 42 C54 66 64 90 84 104 C98 94 118 96 130 110 C136 118 140 126 142 134 C148 138 154 134 157 126 C159 120 157 114 152 113 C156 122 155 138 147 146 C142 150 138 152 134 152 C126 162 104 166 84 166 C62 166 46 160 42 148 C36 128 30 94 34 58 C35 50 34 44 30 42 C24 42 18 40 16 38 C14 36 14 34 14 30 Z',
-        },
+        ...moved(QUEEN_HEAD, 'translate(0 10) scale(0.78)'),
         ...moved(
-          QUEEN_BRAID,
-          'translate(60 28) rotate(-14) scale(0.42) translate(-62.6 -14)',
+          softened([
+            {
+              d: 'M14 30 C14 24 20 20 28 20 C38 18 48 18 54 24 C58 28 58 34 56 42 C54 66 64 90 84 104 C98 94 118 96 130 110 C136 118 140 126 142 134 C148 138 154 134 157 126 C159 120 157 114 152 113 C156 122 155 138 147 146 C142 150 138 152 134 152 C126 162 104 166 84 166 C62 166 46 160 42 148 C36 128 30 94 34 58 C35 50 34 44 30 42 C24 42 18 40 16 38 C14 36 14 34 14 30 Z',
+            },
+            ...moved(
+              QUEEN_BRAID,
+              'translate(60 28) rotate(-14) scale(0.42) translate(-62.6 -14)',
+            ),
+            {
+              d: 'M16 37 C8 44 8 56 14 62 C18 66 16 72 12 76 M22 40 C18 48 20 56 26 62',
+              role: 'soft',
+            },
+            {
+              d: 'M54 162 C56 170 56 176 54 184 H68 C68 176 68 170 70 166 M116 162 C118 170 118 176 116 184 H130 C130 176 130 164 130 154',
+            },
+            {
+              d: 'M46 158 C46 166 46 174 44 182 H52 M104 166 C104 172 104 178 102 182 H110',
+              role: 'soft',
+            },
+            { d: 'M80 118 C72 130 70 144 72 160', role: 'soft' },
+            {
+              d: 'M46 168 l4 4 M104 170 l4 4 M84 166 l4 4 M94 166 l4 4 M151 121 l4 -2 M150 129 l4 -2',
+              role: 'ambient',
+            },
+            shadow(88, 192, 62),
+          ]),
+          'translate(89 106) scale(0.44)',
         ),
-        {
-          d: 'M16 37 C8 44 8 56 14 62 C18 66 16 72 12 76 M22 40 C18 48 20 56 26 62',
-          role: 'soft',
-        },
-        {
-          d: 'M54 162 C56 170 56 176 54 184 H68 C68 176 68 170 70 166 M116 162 C118 170 118 176 116 184 H130 C130 176 130 164 130 154',
-        },
-        {
-          d: 'M46 158 C46 166 46 174 44 182 H52 M104 166 C104 172 104 178 102 182 H110',
-          role: 'soft',
-        },
-        { d: 'M80 118 C72 130 70 144 72 160', role: 'soft' },
-        {
-          d: 'M46 168 l4 4 M104 170 l4 4 M84 166 l4 4 M94 166 l4 4 M151 121 l4 -2 M150 129 l4 -2',
-          role: 'ambient',
-        },
-        shadow(88, 192, 62),
+        shadow(80, 188, 47),
       ],
     },
   ],
@@ -2427,27 +2422,28 @@ export const wanoRedrawn: Redrawings = {
       ],
     },
   ],
-  // The same kanabo, set aside, and the great tail of his wolf form rising
-  // behind it, its edge in tongues like the cold flame of his mane, the side
-  // that turns away hatched. He fights Kaido in the form at 1041 (ch. 1019).
   'yamato': [
+    // The wolf form against Kaido.
     {
       episode: 1041,
       chapter: 1019,
       value: [
+        ...softened(YAMATO_HORNS),
+        { d: 'M56 68L46 37L67 51M105 68L114 37L93 51' },
         {
-          d: 'M93 92 C88 82 88 70 92 60 Q98 54 106 50 Q98 48 95 44 C94 36 96 28 100 20 Q102.9 23.4 90.7 24.1 Q78.1 20.5 58.7 25.8 Q67.9 31.6 63.7 41.6 Q44.7 39.4 30.5 53.4 Q39 53.5 38.8 64.9 Q24.2 73 18.4 93.1 Q27.5 89.2 33.1 100 Q21.6 113.9 25.2 134.9 Q28.1 129.4 36.4 138.2 Q37.8 152.6 54 169',
+          d: 'M47 79L39 108L56 103L48 122L68 119L80 132L92 119L112 122L104 103L119 108L113 79',
         },
+        { d: 'M72 99H88L80 107Z' },
         {
-          d: 'M66 140 C52 124 48 104 52 84 M80 104 C72 90 70 74 74 58 M48 150 C36 136 32 120 34 104',
-          role: 'soft',
+          d: 'M20 171Q6 135 45 138Q18 120 33 94Q31 114 60 124L54 134Q75 141 67 152ZM100 142Q149 116 147 84Q163 119 144 129L153 127L148 140',
+          role: 'accent',
         },
-        { d: 'M82 66 l6 -3 M82 78 l7 -3 M84 90 l6 -3', role: 'ambient' },
-        ...moved(wanoArt.yamato.slice(0, 6), 'translate(18 0)'),
-        shadow(84, 192, 64),
+        ...YAMATO_CLUB,
+        shadow(80, 188, 47),
       ],
     },
   ],
+
   'kurozumi-orochi': [
     // The same paper door with no shadow behind it, and his small spiked
     // crown fallen on its side in front of it. Kaido cuts off his head at
@@ -2473,7 +2469,7 @@ export const wanoRedrawn: Redrawings = {
         ...wanoArt['kurozumi-orochi'].slice(0, 8),
         {
           d: OROCHI_STUB,
-          role: 'accent',
+
           transform: 'translate(118 140) scale(1.3)',
         },
         ...wanoArt['kurozumi-orochi'].slice(9, 10),
@@ -2491,7 +2487,6 @@ export const wanoRedrawn: Redrawings = {
         ...OROCHI_SLUMPED,
         {
           d: 'M108 114 C118 98 136 100 138 116 C139 128 136 140 132 150 M114 118 C120 108 130 110 131 120 C132 130 128 142 124 150 M124 150 Q128 146 132 150',
-          role: 'accent',
         },
         ...wanoArt['kurozumi-orochi'].slice(9, 10),
       ],
@@ -2506,7 +2501,7 @@ export const wanoRedrawn: Redrawings = {
         ...OROCHI_SLUMPED,
         {
           d: OROCHI_NECK,
-          role: 'accent',
+
           transform: 'translate(118 128) scale(0.92 0.9)',
         },
         ...wanoArt['kurozumi-orochi'].slice(9, 10),
@@ -2523,7 +2518,7 @@ export const wanoRedrawn: Redrawings = {
         ...OROCHI_SLUMPED,
         {
           d: OROCHI_STUB,
-          role: 'accent',
+
           transform: 'translate(112 116) rotate(24) scale(1.2)',
         },
         {
@@ -2701,7 +2696,7 @@ export const wanoRedrawn: Redrawings = {
     // tells Zoro she is Kozuki Hiyori at 935 (ch. 938 p. 12-13).
     { episode: 935, chapter: 938, value: KOMURASAKI_IS_HIYORI },
   ],
-  // She is the oiran Komurasaki: the geta and hairpins of the oiran set back
+  // She is the oiran Komurasaki: her hair dressed with long pins
   // behind the Kozuki crest, told at 935 (ch. 938 p. 12-13).
   'kozuki-hiyori': [
     { episode: 935, chapter: 938, value: KOMURASAKI_IS_HIYORI },

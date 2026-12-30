@@ -244,8 +244,10 @@ crown on the pages read, as at her first wedding).
 - **Background at court, listed as appearing with no scene of their own:** Alyce
   Graceford, Alerie Hightower, Lambert Turnberry, Hobber and Horas Redwyne, Mark
   Mullendore, Janna Fossoway, Meredyth Crane, Alyn Ambrose, Alysanne Bulwer,
-  Jalabhar Xho, Moon Boy and Butterbumps (fools), Arryk and Erryk, Paxter
-  Redwyne and Mathis Rowan.
+  Jalabhar Xho, Moon Boy and Butterbumps (fools), Arryk and Erryk, and Mathis
+  Rowan.
+- **Filed later:** Paxter Redwyne, filed by #2506; see
+  `game-of-thrones-ranks-throne.md`.
 - **Only mentioned in the stage:** Tanda Stokeworth, Septon Torbert, Hugh
   Clifton, Bayard Norcross, Lollys's son (Tyrion Tanner), Pate the whipping boy,
   Wyllis Bracken (the show's new match for Lollys, "The House of Black and

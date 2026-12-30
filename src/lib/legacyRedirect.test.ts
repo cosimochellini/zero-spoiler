@@ -103,6 +103,8 @@ describe('the permanent hop from the power page to the ranks page (#1194)', () =
     // Hunter x Hunter never had `/power`, but it has the ranks page now
     // (#1442), and the hop follows `hasPage`.
     ['/hunter-x-hunter/en/power?ep=26', '/hunter-x-hunter/en/ranks?ep=26'],
+    // Game of Thrones too, since #2505.
+    ['/game-of-thrones/it/power?ep=3', '/game-of-thrones/it/ranks?ep=3'],
   ])('sends %s to %s', (path, location) => {
     for (const method of ['GET', 'HEAD']) {
       const response = moved(path, method)
@@ -114,7 +116,6 @@ describe('the permanent hop from the power page to the ranks page (#1194)', () =
   })
 
   it.each([
-    '/game-of-thrones/it/power?ep=3',
     '/nobody/en/power',
     '/one-piece/fr/power',
     '/one-piece/en/power/anything',

@@ -111,35 +111,6 @@ const LUFFY_BAND_EDGE: Stroke = {
 const LUFFY_HAT_ALONE: Stroke[] = [...LUFFY_BRIM, ...LUFFY_CROWN, LUFFY_BAND]
 const LUFFY_HAT: Stroke[] = [...LUFFY_HAT_ALONE, shadow(80, 172, 56)]
 
-/** The drawings of the records filed in the east blue stretch of the route. */
-// Buggy's cannon at Orange Town (ch. 10, ep. 5). The stepped muzzle
-// sits between the two wheels, behind the Buggy Ball.
-const BUGGY_CANNON: Stroke[] = [
-  { d: 'M49 105 A53 53 0 1 1 111 105' },
-  { d: 'M36 49 A46 46 0 0 1 75 16 M94 18 A46 46 0 0 1 121 41', role: 'soft' },
-  { d: 'M42 99 L35 157 H45.5 M118 99 L125 157 H114.5' },
-  { d: `${ellipse(16, 136, 9, 29)} ${ellipse(144, 136, 9, 29)}` },
-  {
-    d: 'M16 107 H24 C37 107 37 165 24 165 H16 M144 107 H136 C123 107 123 165 136 165 H144',
-  },
-  {
-    d: `${ellipse(16, 136, 3, 7)} ${ellipse(144, 136, 3, 7)} M34 136 H38 M126 136 H122`,
-    role: 'soft',
-  },
-  { d: 'M43 62 A37 37 0 0 1 117 62' },
-  { d: 'M48 54 A33 33 0 0 1 106 42', role: 'soft' },
-  {
-    d: 'M58 38 L70 50 M69 31 L88 50 M82 29 L109 56 M100 36 L116 52',
-    role: 'ambient',
-  },
-  { d: 'M44 130 Q45 123 49 117', role: 'soft' },
-  {
-    d: 'M119 143 l-4 -4 M116 151 l-4 -4 M100 167 l-4 -4 M90 172 l-4 -4',
-    role: 'ambient',
-  },
-  shadow(80, 185, 68),
-]
-
 /** Jango's heart-shaped lens, drawn once and set down twice. */
 const HEART =
   'M0 11 C-13 3 -16 -6 -11 -10.5 C-6.5 -14 -1.5 -11.5 0 -6.5 C1.5 -11.5 6.5 -14 11 -10.5 C16 -6 13 3 0 11 Z'
@@ -228,58 +199,6 @@ const GIN_TONFA: Stroke[] = [
     role: 'ambient',
   },
 ]
-
-/**
- * Arlong's ushanka in 3/4: the crown with its seams, the fur front flap
- * turned up as the accent, an ear flap folded up at each side, the far flap
- * and the far side of the crown hatched.
- */
-const ARLONG_USHANKA: Stroke[] = [
-  { d: 'M50 102 C46 72 62 54 84 54 C106 54 120 70 116 102' },
-  {
-    d: 'M84 54 C78 68 76 84 78 96 M104 60 C110 72 112 86 110 98',
-    role: 'soft',
-  },
-  {
-    d: 'M40 112 q0 -9 9 -10 q2 -9 11 -9 q4 -8 12 -6 q6 -6 13 -2 q7 -4 13 1 q7 -1 10 6 q7 1 8 8 q8 4 6 12 q6 6 0 14 Q80 150 42 140 q-6 -4 -4 -12 q-6 -6 2 -16 Z',
-    role: 'accent',
-  },
-  {
-    d: 'M52 116 l3 7 M64 112 l2 7 M78 110 l1 7 M92 110 v7 M106 112 l-1 7 M58 128 l2 6 M72 126 l1 6 M86 126 v6 M100 126 l-1 6',
-    role: 'soft',
-  },
-  { d: 'M42 116 q-8 -2 -12 4 q-8 4 -6 12 q-6 8 0 14 q4 8 14 6 l6 -6' },
-  { d: 'M30 132 l5 1 M30 142 l5 0', role: 'soft' },
-  { d: 'M122 108 q8 0 10 8 q6 6 2 14 q2 8 -6 12' },
-  { d: 'M124 116 l7 -3 M125 126 l7 -3 M125 136 l5 -2', role: 'ambient' },
-  { d: 'M108 66 l7 -4 M112 78 l7 -4 M114 90 l6 -3', role: 'ambient' },
-]
-
-/** Hatchan's six swords held out, one for each hand. */
-const HATCHAN_SWORDS: Stroke[] = [
-  {
-    d: 'M48.2 39.4 C82.5 33.6 108.8 24.1 130.8 11 C108.3 21.1 81.5 28.1 47.3 34.3 M42.2 64.7 C78.4 61.1 106.5 53.3 130.4 41.2 C106.2 50.3 77.8 55.5 41.6 59.5 M38.1 90 C76.1 88.8 105.9 83 131.5 72.1 C105.8 80 75.9 83.2 37.9 84.8 M37.9 115.2 C75.9 116.8 106 113 132.4 103.9 C106.1 110 76.1 111.2 38.1 110 M41.6 140.5 C77.8 144.5 107 142.7 132.8 135.8 C107.3 139.7 78.4 138.9 42.2 135.3 M47.3 165.7 C81.5 171.9 109.5 172 134.7 167.2 C110 169 82.5 166.4 48.2 160.6',
-  },
-  {
-    d: 'M55.6 35.3 C81.9 30.4 105 23.3 124 15 M49.8 61.1 C78.1 57.9 102.6 52.3 123 44.9 M46 86.9 C76 85.6 101.8 81.7 123.6 75.4 M46 112.7 C76 113.6 102.1 111.5 124.3 106.6 M49.9 138.5 C78.1 141.3 103.3 140.9 124.8 137.9 M55.6 164.3 C82.1 168.8 106.1 170 126.9 168.7',
-    role: 'soft',
-  },
-  {
-    d: 'M45.2 39.8 L31.4 42.2 L30.6 37.5 L44.4 35 M39.2 64.8 L25.2 66.3 L24.7 61.5 L38.7 60 M35.1 89.9 L21.1 90.4 L20.9 85.6 L34.9 85.1 M34.9 114.9 L20.9 114.4 L21.1 109.6 L35.1 110.1 M38.7 140 L24.7 138.5 L25.2 133.7 L39.2 135.2 M44.4 165 L30.6 162.5 L31.4 157.8 L45.2 160.2',
-  },
-  {
-    d: 'M41.2 40.5 L36.5 36.4 M36.3 41.3 L31.6 37.3 M35.2 65.2 L30.7 60.9 M30.2 65.8 L25.7 61.4 M31.1 90 L26.9 85.4 M26.1 90.2 L21.9 85.5 M30.9 114.8 L27.1 109.8 M25.9 114.6 L22.1 109.7 M34.7 139.5 L31.2 134.3 M29.7 139 L26.2 133.8 M40.4 164.3 L37.3 158.9 M35.5 163.4 L32.4 158',
-    role: 'soft',
-  },
-  {
-    d: 'M47.3 46.1 A9 3.6 80 1 0 44.2 28.4 A9 3.6 80 1 0 47.3 46.1 M40.9 71.3 A9 3.6 84 1 0 39 53.4 A9 3.6 84 1 0 40.9 71.3 M36.3 96.4 A9 3.6 88 1 0 35.7 78.4 A9 3.6 88 1 0 36.3 96.4 M35.7 121.6 A9 3.6 92 1 0 36.3 103.6 A9 3.6 92 1 0 35.7 121.6 M39 146.6 A9 3.6 96 1 0 40.9 128.7 A9 3.6 96 1 0 39 146.6 M44.2 171.6 A9 3.6 100 1 0 47.3 153.9 A9 3.6 100 1 0 44.2 171.6',
-    role: 'accent',
-  },
-  shadow(84, 186, 48),
-]
-
-/** His six hilts alone: the grips, their wrapping and the round guards. */
-const HATCHAN_HILTS = HATCHAN_SWORDS.slice(2, 5)
 
 /**
  * The Buggy Pirates' Jolly Roger as the flag draws it, centred on the
@@ -890,6 +809,94 @@ const KOBY_BANDANNA: Stroke[] = [
   { d: 'M23 121L32 134M132 123L118 134', role: 'soft' },
 ]
 
+const BUGGY_CLOWN: Stroke[] = [
+  {
+    d: 'M15 76L8 43Q34 61 49 36Q79 4 111 36Q126 61 152 43L145 76Q80 53 15 76Z',
+  },
+  { d: 'M15 56L21 66Q80 49 139 66L145 56', role: 'soft' },
+  {
+    d: 'M68 46A12 11 0 1 1 92 46L86 50V55H74V50ZM54 38L67 45M93 45L108 38M58 53L68 48M92 48L103 53',
+  },
+  { d: 'M32 72L36 91L22 94L19 77ZM128 72L124 91L138 94L141 77Z' },
+  {
+    d: 'M23 94Q1 105 13 158L23 144L28 167Q46 134 32 92M137 94Q159 105 147 158L137 144L132 167Q114 134 128 92',
+  },
+  { d: 'M25 106L21 133M135 106L139 133', role: 'soft' },
+  { d: 'M43 71L45 119Q48 140 80 150Q112 140 115 119L117 71' },
+  { d: 'M53 81L68 97M107 81L92 97M53 131L67 117M107 131L93 117' },
+  { d: circle(80, 107, 16), role: 'accent' },
+  { d: 'M73 103Q75 98 82 98', role: 'soft' },
+]
+
+const ZEFF_HEAD: Stroke[] = [
+  {
+    d: 'M42 96L34 35Q16 10 54 14Q67 2 82 13Q107 2 118 18Q143 16 126 41L117 97Z',
+  },
+  { d: 'M40 80Q80 74 119 80M43 22L51 69M112 23L107 70' },
+  { d: 'M67 24L91 45M91 23L68 45M68 50L91 71M91 50L68 71', role: 'accent' },
+  { d: 'M43 97L48 123M116 97L112 123M74 105L67 125L87 124' },
+  {
+    d: 'M70 125Q46 118 37 135L18 163L25 167L49 143L79 134L112 143L136 168L143 163L124 137Q112 119 87 125',
+  },
+  {
+    d: 'M19 161L6 157L12 170L7 181L24 169L35 177L29 163ZM134 165L125 179L139 174L153 182L149 169L155 157L141 161Z',
+  },
+  { d: 'M52 143L67 157H95L109 143M59 150L43 173L79 162L113 173L99 152' },
+  {
+    d: 'M52 21L59 69M60 20L64 68M100 24L97 69M47 85L50 92M55 84L57 91M62 84L64 91M70 84L72 91',
+    role: 'soft',
+  },
+]
+
+const TASHIGI_HEAD: Stroke[] = [
+  {
+    d: 'M19 144L26 95Q9 20 78 18Q145 12 135 99L147 148L121 137L128 155L96 139M22 143L40 135L36 151L65 135',
+  },
+  { d: 'M31 94L43 57L50 71L69 43L63 70L82 57L99 37L95 62L116 77L127 107' },
+  {
+    d: 'M33 84L70 80L68 101Q41 110 37 98ZM88 80L125 83L119 101Q94 107 90 98ZM70 87Q79 80 89 87',
+    role: 'accent',
+  },
+  { d: 'M41 103Q45 125 80 141Q109 131 117 103M79 94L75 108L83 110' },
+  { d: 'M56 131L22 159L58 151L74 177L108 145L131 156L105 128' },
+  { d: 'M91 166L145 128L151 137L98 176ZM122 132L140 158' },
+  {
+    d: 'M32 72Q34 42 62 30M44 47L55 39M111 41L125 70M39 92L51 84M50 98L62 86M95 94L106 84M109 97L118 88M33 110L30 131M124 111L132 138',
+    role: 'soft',
+  },
+]
+
+// Five spikes, sun mark and suction cups.
+const HATCHAN_HEAD: Stroke[] = [
+  { d: 'M24 96L7 56L39 69L29 24L61 49L79 6L96 48L131 22L122 68L152 53L136 94' },
+  { d: 'M28 90Q6 136 52 146Q83 159 120 141Q151 127 133 87' },
+  {
+    d: `${circle(80, 76, 11)} M80 56V61M80 91V96M60 76H65M95 76H100M66 62L69 65M91 87L94 90M66 90L69 87M91 65L94 62`,
+    role: 'accent',
+  },
+  {
+    d: `M23 122Q-5 147 16 172L36 141M137 122Q165 147 144 172L124 141 ${circle(15, 143, 4)} ${circle(17, 155, 4)} ${circle(145, 143, 4)} ${circle(143, 155, 4)}`,
+  },
+  {
+    d: 'M34 119L43 114M40 124L50 118M113 115L124 122M109 121L118 128',
+    role: 'ambient',
+  },
+]
+
+// Cowgirl hat and plume above the freckled cheeks of her first appearance.
+const ALVIDA_HAT: Stroke[] = [
+  {
+    d: 'M11 55L38 64L49 22Q65 13 82 25Q113 8 119 59L149 47Q145 82 84 78Q24 89 11 55ZM38 64Q79 73 119 59',
+  },
+  {
+    d: 'M108 63Q114 11 154 7L145 21L154 20Q148 40 127 41L133 46L117 51L116 60Z',
+    role: 'accent',
+  },
+  {
+    d: 'M27 75Q5 90 19 110Q3 129 17 140L10 166Q29 169 42 153M130 72Q155 82 141 108Q156 122 145 140L153 165Q134 170 120 155',
+  },
+]
+
 export const eastBlueArt = {
   // The drifting barrel (episode 1, chapter 2), caught in a breaking swell.
   'romance-dawn': [
@@ -950,39 +957,15 @@ export const eastBlueArt = {
     },
   ],
 
-  // Her iron mace on its side: the long grip with the ring at its end, the
-  // head swelling into a studded barrel with its collar and end seen round,
-  // spikes along both edges and off the end, the studs facing the reader as
-  // small rings, the underside hatched. She swings it in episode 1.
+  // Cowgirl hat over freckled cheeks (ep. 1).
   'alvida': [
-    { d: 'M20.4 47.4 L67.8 79.3 M15.1 55.1 L62.6 87.1' },
+    ...ALVIDA_HAT,
+    { d: 'M33 79Q-6 164 83 169Q164 161 128 77' },
+    { d: 'M55 160L44 178L80 168L113 178L101 163' },
     {
-      d: 'M70.4 75.5 L141.8 111 C151.2 117.4 152 129.3 146.2 137.9 C140.4 146.5 129.1 150.2 119.7 143.8 L59.9 91 Q61.7 80.9 70.4 75.5',
+      d: `${circle(39, 110, 2)} ${circle(50, 114, 2)} ${circle(36, 121, 2)} ${circle(119, 108, 2)} ${circle(128, 115, 2)} ${circle(119, 120, 2)}`,
     },
-    {
-      d: 'M70.4 75.5 Q70.4 86.7 59.9 91 M141.8 111 Q137.6 132.1 119.7 143.8',
-      role: 'soft',
-    },
-    {
-      d: 'M85.4 82.9 L95 76.2 L92.9 86.7 M104.2 92.3 L113.8 85.6 L111.7 96.1 M123 101.7 L132.6 94.9 L130.5 105.4 M147.7 133.9 L154.8 143.7 L143 140.8',
-      role: 'accent',
-    },
-    {
-      d: 'M72.5 102.1 L69.8 113.5 L78.8 107.7 M88.2 116 L85.6 127.4 L94.5 121.6 M103.9 129.9 L101.3 141.3 L110.2 135.5',
-      role: 'accent',
-    },
-    {
-      d: 'M93.4 97.2 C92.4 98.6 90.9 99.3 89.9 98.6 C89 98 89 96.3 89.9 94.9 C90.9 93.5 92.4 92.8 93.4 93.5 C94.3 94.1 94.3 95.8 93.4 97.2 Z M103.1 116.3 C102.1 117.7 100.6 118.4 99.6 117.7 C98.7 117.1 98.7 115.4 99.6 114 C100.6 112.6 102.1 111.9 103.1 112.6 C104 113.2 104 114.9 103.1 116.3 Z M125.6 116.4 C124.6 117.9 123.1 118.5 122.1 117.9 C121.2 117.2 121.2 115.5 122.1 114.1 C123.1 112.7 124.6 112 125.6 112.7 C126.5 113.3 126.5 115 125.6 116.4 Z M126.1 134.3 C125.1 135.7 123.5 136.4 122.6 135.7 C121.6 135.1 121.6 133.4 122.6 132 C123.6 130.6 125.1 129.9 126.1 130.6 C127 131.2 127 132.9 126.1 134.3 Z',
-      role: 'soft',
-    },
-    {
-      d: 'M70.2 98 L76.9 95.6 M79.7 106.4 L86.3 104 M89.1 114.7 L95.8 112.3 M98.5 123 L105.2 120.6 M108 131.4 L114.6 129 M117.4 139.7 L124 137.3',
-      role: 'ambient',
-    },
-    {
-      d: 'M14.3 48.9 C11.6 53 7.8 55.2 5.9 53.9 C4 52.6 4.7 48.3 7.4 44.3 C10.1 40.2 13.9 38 15.8 39.3 C17.7 40.5 17 44.9 14.3 48.9 Z M12.4 47.6 C11 49.8 9.1 51 8.2 50.5 C7.4 49.9 7.9 47.7 9.3 45.5 C10.8 43.4 12.6 42.1 13.5 42.7 C14.3 43.3 13.9 45.5 12.4 47.6 Z M14.3 48.9 L17.8 51.2',
-    },
-    shadow(104, 178, 44),
+    shadow(80, 188, 47),
   ],
   // Loguetown scaffold, episode 1. Tousled hair, sweeping moustache and the
   // execution blades.
@@ -1027,47 +1010,19 @@ export const eastBlueArt = {
     ...SEA.slice(1),
   ],
 
-  // His white lace-up shoe side on, the heel grinding a rice ball into the
-  // ground: the toe cap, the laces, the collar seen from above with its inside
-  // hatched, the sole and heel in yellow, the rice squeezed out either side
-  // with its seaweed and the grains thrown off. He stamps on Rika's rice balls
-  // in episode 2. The kukri replace the shoe from 314, in `eastBlueRedrawn`.
+  // Mushroom haircut and cleft chin (ep. 2).
   'helmeppo': [
+    { d: 'M19 93Q6 21 75 19Q143 11 143 92Q77 102 19 93Z' },
     {
-      d: 'M8.5 144.7 C-1.2 131.1 9.6 119.3 36.3 112.5 C53.4 108.5 65 101.6 76 91 M125.2 82 C129.8 95.2 132.1 110 131.6 122.7',
+      d: 'M32 96Q28 138 61 149Q63 167 80 157Q97 167 99 149Q131 139 128 96M80 157V149M30 102Q7 91 20 119L34 125M130 102Q153 91 140 119L126 125',
     },
+    { d: 'M78 105L71 122H85' },
+    { d: 'M18 90Q76 99 143 89L142 96Q79 106 19 96Z', role: 'accent' },
     {
-      d: 'M125.2 82 C125.7 85.1 115 89.3 101.4 91.4 C87.7 93.6 76.3 92.9 75.8 89.8 C75.3 86.7 86 82.5 99.6 80.3 C113.2 78.2 124.7 78.9 125.2 82 Z',
-    },
-    {
-      d: 'M83.4 89.9 L86.3 84.3 M93.6 90.2 L96 81.5 M104.8 89 L107.2 80.4 M115.8 86.6 L118.6 80.5',
+      d: 'M31 84Q29 59 40 46M45 88L49 61M59 89L62 67M77 88V59M95 90L92 62M112 85L107 51M129 83L124 58',
       role: 'ambient',
     },
-    {
-      d: 'M8.5 144.7 Q12 150.5 21.9 149 L103.4 136.1 L105.1 147.2 L134.7 142.5 L131.6 122.7',
-      role: 'accent',
-    },
-    { d: 'M16 143.6 L130.8 125.4', role: 'soft' },
-    { d: 'M33.9 112.9 Q28.8 128.9 33.2 140.8', role: 'soft' },
-    {
-      d: 'M51 108.9 L62 114.8 M57.8 104 L68.8 109.9 M64.6 99.2 L75.5 103.8 M49.5 115.5 L71.6 95.5',
-      role: 'soft',
-    },
-    { d: 'M90 156 C86 148 94 143 104 147 M135 142.5 C149 136 159 145 155 156' },
-    { d: 'M139 145 l-3 9 M145 143 l-3 11 M151 145 l-2.5 9', role: 'ambient' },
-    {
-      d: dots([
-        [88, 144],
-        [84, 151],
-        [96, 138],
-        [158, 140],
-        [150, 132],
-        [158, 150],
-      ]),
-      role: 'soft',
-    },
-    { d: 'M4 156 H156', role: 'ambient' },
-    shadow(76, 170, 56),
+    shadow(80, 188, 47),
   ],
   // His axe-hand: the broad blade in his colour with the thickness of its
   // edge hatched, the spike behind the haft, the rivets, and the steel cuff
@@ -1149,113 +1104,75 @@ export const eastBlueArt = {
     ...SEA.slice(1),
   ],
 
-  // A green bottle tipped over a tavern mug, pouring: the bottle's base seen
-  // round, its blank label and its underside hatched, the stream, and the head
-  // of foam rising over the mug's rim. She pours for the Red Hair crew in
-  // episode 4.
+  // Her kerchief at the bar in Foosha Village (4).
   'makino': [
     {
-      d: 'M153 54.5 L119 82.5 Q113.9 84.1 108.4 82.2 L97.8 91.4 M139 37.5 L105 65.5 Q102.4 70.2 103.3 76 L92.2 84.6',
+      d: 'M32 58Q16 88 25 139L41 120L36 145L56 134M128 57Q141 91 135 143L122 125L121 144L104 134M40 77Q43 124 79 141Q116 125 120 77',
+    },
+    {
+      d: 'M35 89Q50 78 59 51L63 70L82 45Q96 70 123 82M47 86Q58 75 71 87Q58 100 47 86M90 87Q102 75 114 86Q102 99 90 87M79 94L76 104M65 115Q81 126 96 114',
+    },
+    {
+      d: 'M28 66Q26 26 54 20Q83 8 111 22Q133 33 132 66Q81 21 28 66ZM32 57Q9 59 5 79L26 72L13 99L29 90',
       role: 'accent',
     },
     {
-      d: 'M153 54.5 A11 4.2 50.6 1 0 139 37.5 A11 4.2 50.6 1 0 153 54.5',
-      role: 'accent',
-    },
-    { d: 'M97.8 91.4 A4.4 1.8 50.6 1 0 92.2 84.6 A4.4 1.8 50.6 1 0 97.8 91.4' },
-    { d: 'M143.7 62.1 L129.7 45.1 M132.9 71 L118.9 54', role: 'soft' },
-    {
-      d: 'M146.8 59.6 L142.3 58.1 M140.6 64.7 L136.2 63.2 M134.5 69.8 L130 68.3 M128.3 74.8 L123.8 73.3',
-      role: 'ambient',
-    },
-    { d: 'M95 88 C89 94 72 92 66 100' },
-    { d: 'M40 106 L42 152 A20 5.5 0 0 0 82 152 L84 106' },
-    { d: ellipse(62, 106, 22, 6) },
-    {
-      d: 'M40 106 C36 96 46 90 52 95 C56 87 70 87 74 94 C80 90 90 96 84 106',
+      d: 'M59 84V91M102 83V91M62 131L58 151L18 163M97 131L102 151L144 164M50 156Q77 184 111 155',
       role: 'soft',
     },
-    { d: 'M40.5 116 C24 116 24 142 41.6 142 M41 122 C33 122 33 136 41.4 136' },
-    { d: 'M54 113 V157 M70 113 V157', role: 'soft' },
-    { d: 'M-4 160 H164', role: 'ambient', dashed: true },
+    shadow(80, 188, 46),
   ],
-  // His flintlock rifle laid down: the barrel in his colour with its muzzle
-  // seen round, the lock and the hammer, the grain of the stock and its
-  // underside hatched; in front, a cigarette still smoking. He clubs the
-  // bandits with the rifle and stubs a cigarette out on one in episode 4.
+  // Ponytail and cigarette in Foosha Village (ep. 4).
   'benn-beckman': [
-    { d: 'M62 106 L146 88 M63 112 L147 94', role: 'accent' },
-    { d: 'M146 88 A3.4 1.6 78 1 1 147 94 A3.4 1.6 78 1 1 146 88' },
-    { d: 'M63 112 L64 117 L124 104.2 L123 99', role: 'soft' },
     {
-      d: 'M62 106 C48 108 30 111 14 113 Q8 124 16 136 C30 132 46 126 60 122 L64 117',
+      d: 'M112 44Q133 13 150 38Q132 42 142 79L130 67L133 89L118 74M39 95Q15 63 22 28L38 37L33 17L55 28Q76 5 103 25L122 23L116 36Q135 51 115 96',
     },
     {
-      d: 'M22 124 C34 121 46 117 56 113.6 M106 103.4 l1.2 5 M118 100.8 l1.2 5',
-      role: 'soft',
+      d: 'M39 91L45 59L59 52L67 62L81 48L105 54L115 100L105 134L81 157L60 151L41 124ZM37 91Q14 79 27 110L40 118',
     },
+    { d: 'M81 86L75 110L85 112' },
+    { d: 'M61 124L16 141L19 148L64 130ZM26 138L29 144', role: 'accent' },
+    { d: 'M10 133Q23 121 9 111Q2 104 13 92M52 144L40 169M99 142L108 163' },
     {
-      d: 'M58 110 L72 107 L73 112 L59 115 Z M60 109 C56 102 60 96 66 98',
-      role: 'soft',
-    },
-    { d: 'M66 120 C66 128 76 128 78 116', role: 'soft' },
-    {
-      d: 'M20 134 l1.6 -4 M28 131.6 l1.6 -4 M36 129 l1.6 -4 M44 126.4 l1.6 -4 M52 123.6 l1.6 -4',
+      d: 'M39 51L32 40M50 44L45 35M61 42L57 32M73 40L79 25M88 39L99 31M103 44L111 39M115 58L120 49',
       role: 'ambient',
     },
-    shadow(80, 146, 64),
-    { d: 'M98 162 L124 158 M98.6 166 L124.6 162 M98 162 Q96 164 98.6 166' },
-    { d: 'M124 158 Q126.6 160 124.6 162', role: 'soft' },
-    { d: dot(125.6, 160), role: 'soft' },
-    {
-      d: 'M128 157 C134 150 126 146 132 138 C136 132 132 128 136 122',
-      role: 'ambient',
-    },
+    shadow(80, 188, 47),
   ],
-  // A joint of meat with a bite taken out of it, the bone knuckled at both
-  // ends and the underside hatched. He is chewing one in the tavern in
-  // episode 4.
+  // The striped bandanna and goggles he wears at the bar (4).
   'lucky-roux': [
     {
-      d: 'M30 122 C26 92 50 68 82 66 C88 66 94 67 98 68 Q103 78 108 74 Q112 84 118 80 Q120 89 127 88 C132 96 134 104 132 112 C128 136 100 150 70 148 C48 146 32 138 30 122 Z',
+      d: 'M25 74Q22 21 75 18Q130 12 135 76C178 170 0 174 25 74Z M28 56Q79 39 132 56M44 50Q47 27 59 21M71 45L75 18M99 48Q103 30 95 19M119 52L111 28',
+    },
+    {
+      d: 'M35 96Q79 124 125 96Q85 168 35 96ZM44 108Q79 128 115 108M70 95Q80 82 90 95M22 133L5 158M137 134L154 158M42 146L33 171M119 146L129 172',
+    },
+    {
+      d: 'M28 75A22 19 0 1 0 72 75A22 19 0 1 0 28 75ZM88 75A22 19 0 1 0 132 75A22 19 0 1 0 88 75ZM72 73H88M24 64H32M128 64H136',
       role: 'accent',
     },
-    { d: 'M98 68 Q104 86 127 88', role: 'soft' },
-    { d: 'M104 75 Q108 82 114 82 M110 84 Q116 87 120 87', role: 'soft' },
     {
-      d: 'M50 140 l4 -4 M60 144 l4 -4.4 M71 146.6 l4 -4.4 M83 147 l4 -4.4 M95 145 l4 -4.2 M106 141 l4 -4',
-      role: 'ambient',
+      d: 'M37 76Q40 64 52 64M98 76Q99 65 112 64M62 150L59 174M97 149L102 174',
+      role: 'soft',
     },
-    { d: 'M32 124 L20 132 M36 130 L24 138' },
-    { d: 'M20 132 C12 124 2 134 10 140 C6 148 18 150 24 138' },
-    { d: 'M128 98 L140 90 M131 104 L143 96' },
-    { d: 'M140 90 C136 80 150 76 152 86 C160 84 160 98 143 96' },
-    shadow(84, 166, 52),
+    shadow(80, 188, 46),
   ],
-  // A flintlock pistol side on, the smoke of its shot in his colour at the
-  // muzzle, the hammer cocked, the barrel's underside hatched, the ball on the
-  // ground. Luffy remembers the marksman who never missed in episode 9. The
-  // musket takes its place from 151, in `eastBlueRedrawn`.
   'yasopp': [
-    { d: 'M54 92 L120 85 M55 100 L121 93' },
-    { d: 'M120 85 A4.2 1.8 84 1 1 121 93 A4.2 1.8 84 1 1 120 85' },
-    { d: 'M55 100 L56 104 L104 99 L103 95', role: 'soft' },
     {
-      d: 'M54 92 C44 94 38 96 36 104 C32 120 22 130 18 142 Q22 152 34 148 C40 134 52 122 58 108 L56 104',
-    },
-    { d: 'M18 142 Q26 140 34 148 M40 108 C36 120 30 130 24 140', role: 'soft' },
-    { d: 'M59 91.6 C53 82 60 74 67 80 M70 91 l2 -9 l5 1', role: 'soft' },
-    { d: 'M60 105 C60 117 76 117 78 103 M68 105 q2 6 -1 9' },
-    {
-      d: 'M68 100.6 l-1.4 4 M80 99.4 l-1.4 4 M92 98 l-1.4 4 M104 96.6 l-1.4 4 M116 95.4 l-1.4 4',
-      role: 'ambient',
+      d: 'M28 148Q5 139 19 111Q4 89 21 70Q9 38 41 36Q43 8 73 22Q102 3 114 30Q145 29 138 61Q157 86 138 108Q159 142 122 149M39 78L48 122L77 148L111 129L123 76',
     },
     {
-      d: 'M128 86 C124 76 134 70 140 76 C142 66 154 68 152 78 C156 84 150 92 142 88 C138 94 128 92 128 86 Z',
+      d: 'M45 83L68 88L55 91M92 88L117 82L106 91M76 90L68 107Q80 114 90 104M55 111Q80 126 107 109Q87 154 55 111Z',
+    },
+    {
+      d: 'M28 55Q79 33 132 54L129 73Q80 61 31 76Z M39 56L45 61L51 53M45 61V68M54 65L60 51L66 64M57 60H63M80 50H70V56H80V62H70M85 50H95V62H85ZM101 64V51H111V58H101M116 66V54H125V61H116',
       role: 'accent',
     },
-    { d: circle(98, 156, 3.6) },
-    shadow(68, 164, 52),
+    {
+      d: 'M32 87Q19 103 34 110T30 135M130 94Q118 108 134 122M46 135L12 170M110 135L148 167',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
   // His sabre, its knuckle-bow guard in his colour, and the bottle he smashed
   // lying on its side: its neck broken off, its underside hatched, the drink
@@ -1298,17 +1215,9 @@ export const eastBlueArt = {
     },
     ...moved(PUB_FLAG, 'translate(47 17)'),
   ],
-  // The Buggy Ball carries his crew's Jolly Roger (ch. 10, ep. 5).
-  'buggy': [
-    ...BUGGY_CANNON,
-    { d: 'M43 62 A37 37 0 0 0 63 94.9 M117 62 A37 37 0 0 1 97 94.9' },
-    {
-      d: 'M70 50 L105 85 M88 50 L113 75 M109 56 L116 63 M51 46 L94 89 M44 54 L80 90 M44 69 L66 91',
-      role: 'ambient',
-    },
-    { d: circle(80, 133, 42) },
-    ...moved(BUGGY_JOLLY_ROGER, 'translate(80 133) scale(1.15)'),
-  ],
+  // Twin bunches through the sides of the pirate hat and the round nose at
+  // Orange Town (5).
+  'buggy': [...BUGGY_CLOWN, shadow(80, 188, 47)],
 
   // Orange Town (episode 5). A windswept bob above the rolled edge of the
   // stolen chart.
@@ -1513,65 +1422,59 @@ export const eastBlueArt = {
     ...SEA.slice(2),
   ],
 
-  // Her window in the mansion, open: the wall turned a little, the depth of
-  // the jamb in shade, both casements swung out and the curtain drawn back to
-  // one side as the episode 9 frames show them, the sill, and the branch
-  // outside where Usopp sits to tell her his stories (chapter 24, episode 9).
+  // The shoulder-length hair at the window in Syrup Village.
   'kaya': [
-    { d: 'M48 56 L104 64 V132 L48 138 Z' },
-    { d: 'M48 56 L56 62 V132 M56 62 L104 68', role: 'soft' },
     {
-      d: 'M48 70 l8 -4 M48 84 l8 -4 M48 98 l8 -4 M48 112 l8 -4 M48 126 l8 -4',
-      role: 'ambient',
+      d: 'M17 155Q29 133 25 86Q17 12 77 13Q140 7 134 82Q126 139 143 156L108 149L97 136M19 154L50 149L63 136',
     },
-    { d: 'M48 56 L28 46 V146 L48 138' },
-    { d: 'M38 51 V142 M28 96 L48 97', role: 'soft' },
-    { d: 'M104 64 L120 58 V138 L104 132' },
-    { d: 'M112 61 V135 M104 98 L120 98', role: 'soft' },
     {
-      d: 'M58 64 C76 68 92 70 102 70 C92 76 82 90 78 108 C76 116 72 120 66 120 C70 126 68 130 62 132',
+      d: 'M26 96Q57 76 63 42L67 67Q78 55 83 32Q99 65 128 79 M39 109Q34 131 25 141M119 107Q119 131 132 141',
       role: 'accent',
     },
     {
-      d: 'M66 68 C70 86 66 104 70 118 M76 69 C80 84 78 100 76 112',
+      d: 'M42 82Q45 125 81 135Q113 125 119 76 M48 73Q54 66 66 72M94 69Q103 61 114 66',
+    },
+    { d: 'M48 88Q58 75 70 87Q59 104 48 88M90 84Q101 71 113 82Q102 99 90 84' },
+    {
+      d: 'M58 84V92M101 80V88M79 97L77 102M68 113Q80 121 94 111',
       role: 'soft',
     },
-    { d: 'M40 138 L112 132 L118 136 L44 143 Z' },
-    { d: 'M44 143 V148 L118 141 V136', role: 'soft' },
     {
-      d: 'M160 156 C146 155 132 159 118 170 M146 156.4 C148 148 150 144 154 140',
-      role: 'ambient',
+      d: 'M65 129L64 144L40 159L16 166M95 128L97 144L119 159L142 166M52 153Q80 192 108 152',
     },
     {
-      d: 'M134 160.6 C128 154 129 146 135 142 C138 149 138 155 134 160.6 Z M154 140 C148 136 148 128 152 122 C156 128 156 134 154 140 Z',
-      role: 'ambient',
+      d: 'M35 69Q35 38 59 28M95 23Q118 29 123 55M51 112L49 138M109 116L111 135',
+      role: 'soft',
     },
+    shadow(80, 188, 48),
   ],
-  // The Cat Claws: one black glove, its far half in shade, the fingers bent
-  // over the knuckles, a full-length blade from the tip of each finger and
-  // the thumb, and the cuff open below. He takes them out of a bag to cut
-  // Merry down in episode 12 (chapter 28).
+  // The butler at Kaya’s house in Syrup Village.
   'kuro': [
     {
-      d: 'M45.3 115.7 Q22.8 99.7 3.7 87.8 Q20.2 104.2 42.7 120.3 M58.3 96.8 Q42.1 60.5 27.5 31.6 Q37.5 63 53.7 99.2 M72.6 91.5 Q68.3 52.1 63.4 20.1 Q63.2 53 67.4 92.5 M88.6 92.4 Q96.8 53.5 102 21.5 Q91.6 52.8 83.4 91.6 M102.3 99.1 Q122.1 64.7 137 35.9 Q117.4 62.5 97.7 96.9',
+      d: 'M32 79L23 38L9 16L52 22L39 8L117 18Q145 21 125 76L109 45L83 57L48 39Z',
+    },
+    {
+      d: 'M32 72L43 114L80 146L116 112L125 69 M34 78Q17 66 23 90L41 103M124 76Q145 65 135 89L119 102',
+    },
+    {
+      d: 'M35 74L72 80L69 96L40 92ZM89 80L126 73L121 91L91 96ZM72 84H89',
       role: 'accent',
     },
     {
-      d: 'M50 104 C50 96 62 92 64 98 M64 98 C64 88 76 86 78 94 M78 94 C80 86 92 88 92 96 M92 96 C96 90 106 94 104 102',
-    },
-    { d: 'M50 104 C48 118 50 136 58 148 H100 C106 134 108 118 104 102' },
-    { d: 'M50 116 C42 114 38 118 40 124 C42 128 48 128 51 126', role: 'soft' },
-    {
-      d: 'M79.6 112.7 L84.1 104.9 M79.5 126.9 L92.1 105 M79.6 140.7 L100.2 105 M86.4 142.9 L100.3 118.9 M94.4 143 L98.2 136.5',
-      role: 'ambient',
-    },
-    {
-      d: 'M64 98 C66 104 66 112 64 120 M78 94 V118 M92 96 C90 104 90 112 92 120',
+      d: 'M50 82L65 86M95 85L112 81M81 87L75 109L86 109M66 119L99 115',
       role: 'soft',
     },
-    { d: 'M57 148 C64 153 94 153 101 148 M57 148 L56 166 M101 148 L102 166' },
-    { d: 'M56 166 C56 162 102 162 102 166 C102 171 56 171 56 166 Z' },
-    shadow(80, 182, 40),
+    {
+      d: 'M47 124L68 154L51 150Q36 146 41 160Q48 169 53 159L48 156M114 121L92 154L107 149Q124 143 119 157Q113 166 108 157L113 154',
+    },
+    {
+      d: 'M68 154L80 146L92 154L85 164L89 176H71L75 164ZM75 164H85M42 133L8 156L50 175M120 133L152 155L111 175',
+    },
+    {
+      d: 'M35 29L54 32M60 25L82 31M81 24L102 27M104 30L123 30',
+      role: 'ambient',
+    },
+    shadow(80, 188, 48),
   ],
   // His ring mid-swing on its string, the edge of its thickness showing and its
   // path trailing behind it, over his heart-shaped glasses folded on the ground
@@ -1731,43 +1634,22 @@ export const eastBlueArt = {
     },
     shadow(84, 178, 58),
   ],
-  // Her bamboo practice sword laid along the dojo's wooden step, its tip
-  // capped, tied and strung, and her white-sheathed katana leaning against
-  // the step: Wado Ichimonji, its oval guard and wrapped hilt above the edge,
-  // the step's front hatched. Both are hers in Zoro's memory of episode 19.
   'kuina': [
-    { d: 'M4 112 H129 M140 112 H156 M4 140 H122 M133 140 H156' },
-    { d: 'M4 140 V160 M156 140 V160 M4 160 H117 M128 160 H156' },
     {
-      d: 'M12 144 l8 12 M30 144 l8 12 M48 144 l8 12 M66 144 l8 12 M84 144 l8 12 M102 144 l8 12 M138 144 l8 12',
-      role: 'ambient',
+      d: 'M24 111Q3 19 79 16Q152 12 134 111L119 97L122 125L105 121M43 96Q49 134 81 144Q114 133 120 94',
     },
     {
-      d: 'M13.8 122.6 L94.2 117 M14.2 129.4 L94.7 123.7 M97.5 116.4 L124.3 114.5 Q128.8 118 124.9 122 L98.1 123.9 Z',
+      d: 'M48 82L70 87M91 87L114 81M52 94Q61 85 68 95Q59 108 52 94M93 94Q100 85 109 93Q101 108 93 94M80 105L77 111M70 123Q83 127 92 121',
     },
     {
-      d: 'M13.8 122.6 Q10.6 126.2 14.2 129.4 M28.8 121.6 L29.3 128.3 M35.6 121.1 L36 127.8 M17.4 125.8 L92.8 120.5',
-      role: 'soft',
-    },
-    {
-      d: 'M98.2 120.1 C98.5 123.8 97.7 126.9 96.6 127 C95.4 127 94.3 124.1 94 120.4 C93.8 116.7 94.5 113.6 95.7 113.6 C96.8 113.5 98 116.4 98.2 120.1 Z',
-    },
-    { d: 'M17.1 122 Q55.4 115.5 92.5 116.7', role: 'soft' },
-    {
-      d: 'M111.6 184.9 Q123.7 130.2 138.7 76.2 L147.5 78.4 Q135.4 133.1 120.4 187.1 Q115 189.9 111.6 184.9',
+      d: 'M28 89L49 48L45 74L70 43L68 70L89 44L107 69L104 48L131 90M36 102L34 126L53 115',
       role: 'accent',
     },
-    { d: 'M113.3 177.1 L122.6 179.4 M137.3 82.1 L146 84.2', role: 'soft' },
     {
-      d: 'M144.4 72 C149.5 73.3 153.4 75.4 153 76.7 C152.7 78.1 148.3 78.1 143.2 76.8 C138.1 75.6 134.3 73.5 134.6 72.1 C134.9 70.8 139.3 70.7 144.4 72 Z',
-      role: 'accent',
-    },
-    { d: 'M140.9 70.6 L150.5 31.8 Q155.2 28.8 157.9 33.6 L148.2 72.4' },
-    {
-      d: 'M142.3 65.8 L150.2 63.6 L144.2 58 L152.2 55.9 L146.1 50.3 L154.1 48.1 L148.1 42.5 L156 40.4 L150 34.7',
+      d: 'M60 92V98M101 92V98M63 138L58 151L18 168M98 137L103 151L142 168M44 158L77 178L103 151M67 154L80 165',
       role: 'soft',
     },
-    shadow(118, 188, 14),
+    shadow(80, 188, 46),
   ],
   // One of the two Nakiri swords, laid on the diagonal: the broad blade
   // widening to its squared tip, the spine side hatched, the bevel along the
@@ -1875,44 +1757,35 @@ export const eastBlueArt = {
     ...SEA,
   ],
 
-  // His toque, nearly as tall as he is: the pleated puff on top, the tall
-  // crown with its folds, the band, the far side hatched, and the crossed
-  // stitches the show draws down its front, in his colour. He kicks Luffy
-  // into service in it in episode 20.
-  'zeff': [
-    { d: 'M52 152 C50 120 48 92 46 68 M108 152 C110 120 112 92 114 68' },
+  'zeff': [...ZEFF_HEAD, shadow(80, 188, 47)],
+  // Striped headband, paired hoops and tired eyes at the Baratie.
+  'gin': [
     {
-      d: 'M46 68 C34 64 32 46 46 40 C50 26 110 26 114 40 C128 46 126 64 114 68 C96 74 64 74 46 68',
+      d: 'M31 56L19 37L39 39L32 16L51 26L56 9L75 24L92 9L101 26L121 15L119 33L141 31L127 57',
     },
     {
-      d: 'M58 66 C54 54 56 42 64 34 M80 70 V30 M102 66 C106 54 104 42 96 34',
-      role: 'soft',
-    },
-    {
-      d: 'M52 152 V166 M108 152 V166 M52 152 Q80 162 108 152 M52 166 Q80 176 108 166',
-    },
-    {
-      d: 'M64 146 C62 122 60 98 58 76 M96 146 C98 122 100 98 102 76',
-      role: 'soft',
-    },
-    { d: 'M80 78 V150', role: 'soft' },
-    {
-      d: 'M74 86 l12 10 M86 86 l-12 10 M74 102 l12 10 M86 102 l-12 10',
+      d: 'M28 52Q74 27 131 53L127 74Q79 55 32 74ZM30 60Q77 39 129 61M31 67Q78 46 129 68',
       role: 'accent',
     },
     {
-      d: 'M104 90 l8 -6 M105 108 l8 -6 M106 126 l7 -5 M107 144 l6 -4 M116 54 l6 -4',
-      role: 'ambient',
+      d: 'M32 74L43 116L69 145L90 146L117 122L127 74M33 84Q7 67 24 103L40 109M124 84Q151 66 136 101L120 110',
     },
-    shadow(80, 184, 40),
+    {
+      d: `${circle(24, 105, 6)} ${circle(34, 112, 6)} ${circle(135, 104, 6)} ${circle(126, 112, 6)}`,
+      role: 'soft',
+    },
+    {
+      d: 'M43 79L70 85Q50 96 43 79ZM90 85L117 78Q109 96 90 85ZM46 92Q58 102 68 93M93 93Q107 102 115 91',
+    },
+    {
+      d: 'M80 86L70 109L83 111M61 123Q80 118 99 123M62 129L61 132M71 133L70 137M81 133V139M91 134L92 137M99 130L101 133',
+      role: 'soft',
+    },
+    {
+      d: 'M41 121L9 138L29 168L65 177L43 144M117 123L149 137L132 169L93 177L117 143',
+    },
+    shadow(80, 188, 49),
   ],
-  // The plate of rice Sanji brings him outside at 21, set back on the table,
-  // and in front of it his pair of tonfa laid side by side: each a long bar
-  // with a short handle across its end and an iron ball weighting the other,
-  // the balls hatched dark, the near one over the far. He breaks Pearl's
-  // iron shield with them in 27 (ch. 59), in the same arc. The plate goes
-  // cold at 29 and steams again at 1150, in `eastBlueRedrawn`.
-  'gin': [...GIN_RICE_SET_BACK, ...GIN_TONFA, shadow(80, 194, 62)],
 
   // His iron knuckle in his colour, four rings on a curved grip with a bolt
   // over each, its far end hatched; behind it, the soup he drops a fly into to
@@ -1992,40 +1865,28 @@ export const eastBlueArt = {
     { d: 'M106 144 l-1 30 M135 132 l10 36', role: 'ambient' },
     shadow(82, 184, 64),
   ],
-  // One shoulder plate of his gilded armour in his colour, turned so its face
-  // is away from us: the rivets along its ridge, the fur along its rim, its far
-  // side hatched, and the two gun barrels that slide out beneath it, smoking.
-  // He opens fire on the cooks with them in episode 22. The Daisenso the plates
-  // lock into at 28 (ch. 64) breaks in the same fight, so it is no stage (#2324).
+  // The bandaged head and gold pauldrons at the Baratie.
   'don-krieg': [
-    { d: 'M20 112 C14 66 56 34 104 38 C138 42 152 74 146 102', role: 'accent' },
-    { d: 'M20 112 C40 128 118 126 146 102', role: 'accent' },
-    { d: 'M30 82 C40 62 62 50 84 46', role: 'soft' },
-    { d: 'M34 104 C40 78 72 60 108 62 C124 64 136 72 140 84', role: 'soft' },
     {
-      d: dots([
-        [42, 90],
-        [58, 74],
-        [78, 66],
-        [100, 63],
-        [120, 68],
-      ]),
-      role: 'soft',
+      d: 'M36 65L41 29Q79 5 120 30L126 65L108 59L106 89L122 74L115 110L92 131L65 129L43 108L39 74L53 91L51 57Z',
+    },
+    { d: 'M41 39L124 55M40 50L120 32M57 25L122 43M67 52L97 57', role: 'soft' },
+    {
+      d: 'M53 67L71 77L58 78M89 76L106 65L102 76M80 74L69 93L88 95M55 99L104 98L94 114L65 113ZM63 106L97 105',
     },
     {
-      d: 'M24 118 q4 6 9 3 q4 6 9 3 q4 6 9 3 q4 6 9 3 q4 6 9 2 q4 6 9 1 q4 5 9 0 q4 5 9 -2 q4 4 9 -3 q4 3 9 -5 q4 2 7 -7',
-      role: 'soft',
+      d: 'M40 99L22 91L28 107L8 107L20 119L7 127M120 99L138 91L131 107L152 107L141 119L153 127',
     },
-    { d: 'M134 54 l10 -6 M140 70 l10 -6 M142 86 l8 -5', role: 'ambient' },
     {
-      d: 'M46 134 L126 142 M46 144 L124 152 M52 150 L126 166 M50 160 L122 176',
+      d: 'M5 132Q39 105 53 160L5 173ZM5 142L38 134M155 132Q121 105 107 160L155 173ZM155 142L123 134',
+      role: 'accent',
     },
-    { d: `${ellipse(126, 147, 3, 5)} ${ellipse(125, 171, 3, 5.5)}` },
+    { d: 'M53 134L80 150L108 133M60 148L80 162L100 149M60 163L80 176L99 164' },
     {
-      d: 'M132 140 q8 -6 12 2 q6 2 2 8 M132 166 q8 -4 12 2 q4 4 -2 8',
+      d: 'M16 154L21 148M26 153L31 147M131 152L136 147M141 154L146 148',
       role: 'ambient',
     },
-    shadow(84, 186, 50),
+    shadow(80, 188, 50),
   ],
   // His iron chest plate in 3/4, with rivets round the rim and the bars of
   // its face and the rim's thickness hatched. In front of it is one of his
@@ -2093,41 +1954,30 @@ export const eastBlueArt = {
     ...ARLONG_PARK_SHORE,
   ],
 
-  // His ushanka in 3/4 with the Kiribachi laid in front of it: the long
-  // black blade, six shark's teeth along one side, flat towards the grip,
-  // hatched dark with their edges drawn in; a katana's grip with its wrap
-  // and no guard. He wears the hat from his first scene at Arlong Park in
-  // episode 31, and takes the sword out of his armoury against Luffy in 42
-  // (ch. 92), in the same arc.
+  // Arlong Park (31). His crew’s saw-shark emblem above the six teeth of Kiribachi.
   'arlong': [
-    ...ARLONG_USHANKA,
-    { d: 'M35.8 157.3 L159.6 150.8 Q161.8 153.7 159.9 156.8 L36.1 163.3' },
     {
-      d: 'M41.1 163.1 L42.3 185 Q48.8 171.5 59.1 162.1 M60.7 162 L61.8 184 Q68.3 170.4 78.7 161.1 M80.3 161 L81.4 183 Q87.9 169.4 98.2 160.1 M99.8 160 L101 182 Q107.5 168.4 117.8 159 M119.4 159 L120.6 180.9 Q127 167.4 137.4 158 M139 157.9 L140.1 179.9 Q146.6 166.3 156.9 157',
+      d: 'M29 33C33 25 41 21 50 20L57 7Q62 13 62 22C73 26 80 35 82 43L95 41Q93 52 84 56Q84 65 78 70L83 79Q76 81 70 80C61 91 47 93 33 86L23 94L24 82Q18 76 14 68Q27 74 38 71Q31 68 27 59C51 73 69 52 54 44Q50 43 44 48Q38 54 27 51Q36 49 39 43Q33 44 27 40L3 28L5 23ZM10 25L14 21L16 28M18 29L22 25L24 31M8 31L10 35L14 33M16 35L18 40L22 38M31 42L33 46L37 44M39 31C39 28 44 28 44 31C44 33 39 33 39 31M52 28Q50 33 52 38M58 29Q55 33 58 38',
+      role: 'accent',
     },
     {
-      d: 'M45.2 179.4 Q50.4 169.2 55.1 162.9 M64.7 178.3 Q70 168.2 74.7 161.9 M84.3 177.3 Q89.6 167.1 94.3 160.9 M103.9 176.3 Q109.2 166.1 113.8 159.8 M123.5 175.3 Q128.7 165.1 133.4 158.8 M143 174.2 Q148.3 164.1 153 157.8',
-      role: 'soft',
-    },
-    {
-      d: 'M45.3 165.8 L45.8 175.8 M64.8 164.8 L65.4 174.8 M84.4 163.8 L84.9 173.8 M104 162.8 L104.5 172.8 M123.6 161.7 L124.1 171.7 M143.1 160.7 L143.6 170.7',
+      d: 'M68 39L72 35M70 46L76 40M71 53L78 46M71 60L78 53M67 71L72 66M60 78L65 73',
       role: 'ambient',
     },
     {
-      d: 'M35.7 156.3 L8.8 157.7 Q3.8 158 4 162 Q4.2 166 9.2 165.7 L36.2 164.3 Z',
+      d: 'M46 144L130 32L142 40L154 65Q145 61 134 63L142 81Q133 77 121 79L130 97Q120 93 109 95L118 113Q108 109 97 111L105 128Q96 125 84 127L93 144Q80 140 70 143L61 156Z',
     },
     {
-      d: 'M10.8 157.6 L15.8 165.4 L20 157.2 L25 164.9 L29.2 156.7 L34.2 164.4 M11.2 165.6 L15.4 157.4 L20.4 165.1 L24.6 156.9 L29.6 164.7 L33.7 156.4',
-      role: 'soft',
+      d: 'M51 142L131 35M47 145L26 172L38 181L59 154M29 168L41 177M44 149L56 158M40 154L46 171M34 162L52 163M37 158L49 167',
     },
-    shadow(82, 190, 70),
+    {
+      d: 'M137 46L147 60L138 59M125 62L135 76L127 75M113 78L123 91L114 91M100 94L111 107L102 106M88 110L98 123L90 122M76 126L86 139L77 138',
+    },
+    shadow(80, 188, 51),
   ],
-  // His six swords, one for each hand, stacked as he holds them out: curved
-  // blades with their bevels, the round guards in 3/4 as the accent, the
-  // wrapped grips. He arrives at Arlong Park in episode 31 (ch. 69) and
-  // bursts out of the rubble with all six against Zoro in 39 (ch. 84), in
-  // the same arc. Zoro breaks them in 39 (ch. 85), in `eastBlueRedrawn`.
-  'hatchan': HATCHAN_SWORDS,
+
+  // Five spikes, sun mark and suction cups (ep. 31).
+  'hatchan': [...HATCHAN_HEAD, shadow(80, 188, 47)],
   // His karate gi laid out front on: short sleeves with their cuffs, the
   // lapels crossed, the far side hatched, and the black belt round the waist
   // as the accent, hatched as dark cloth, knotted with both ends hanging. He
@@ -2166,72 +2016,58 @@ export const eastBlueArt = {
     { d: CHEW_BEADS, role: 'accent' },
     shadow(124, 186, 30),
   ],
-  // Her house among the mandarin trees in 3/4, the far wall and roof
-  // hatched, the fruit as the accent. Usopp wakes up in it in 32 (ch. 70): "I
-  // grow tangerines here."
+  // Short hair above the tattoo on her right shoulder at Cocoyasi (32).
   'nojiko': [
-    { d: 'M50 152 V108 H102 V152 M102 108 L122 96 V142 L102 152' },
-    { d: 'M44 110 L76 82 L108 110 M76 82 L96 70 L128 96 L122 100' },
     {
-      d: 'M106 116 l12 -7 M106 128 l12 -7 M106 140 l12 -7 M100 78 l10 -6 M110 84 l8 -5',
-      role: 'ambient',
+      d: 'M18 132L26 99L12 109L23 73Q20 21 74 17Q127 12 136 71L148 110L133 102L141 133L111 118M39 79Q42 120 81 137Q115 120 121 76M22 126L48 114',
     },
     {
-      d: 'M70 152 V128 H84 V152 M56 116 h10 v10 h-10 z M88 116 h10 v10 h-10 z',
-      role: 'soft',
+      d: 'M31 83L46 51L48 67L77 36L67 65L96 42L123 76M47 79L69 82Q59 96 47 79M91 82L114 79Q102 94 91 82M79 91L75 101M68 113Q86 122 95 108',
     },
     {
-      d: `${circle(24, 112, 20)} ${circle(142, 124, 16)} M24 132 V154 M142 140 V154`,
-    },
-    {
-      d: `${circle(16, 108, 3.5)} ${circle(32, 118, 3.5)} ${circle(26, 98, 3.5)} ${circle(136, 120, 3.5)} ${circle(148, 130, 3.5)}`,
+      d: 'M11 172Q23 143 49 152Q74 166 94 148Q85 175 46 161Q26 154 30 174Q42 164 56 174',
       role: 'accent',
     },
-    { d: 'M38 116 l5 -3 M36 126 l5 -3 M152 128 l4 -3', role: 'ambient' },
-    { d: 'M2 154 H158', role: 'ambient' },
+    {
+      d: 'M62 128L57 144L39 151M100 126L105 145Q143 151 148 173M59 83V87M103 82V86M115 151L111 174',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
-  // His peaked police cap, turned 3/4: the wide flat crown, the band with its
-  // pattern, the black peak jutting forward and hatched, and the pinwheel stuck
-  // in the top on its stick. He wears it from his first scene in 32 (ch. 71).
-  // The pinwheel comes off the cap at 44, in `eastBlueRedrawn`.
+  // His scarred face and peaked cap at Cocoyasi (32). The pinwheel comes off at 44.
   'genzo': [
     {
-      d: 'M16 80 C26 64 112 60 144 72 C150 76 144 84 124 86 C92 90 38 90 16 80 Z',
+      d: 'M32 86L13 67Q71 49 145 65L125 87Q79 77 32 86ZM33 86Q75 108 126 87L118 137L97 161H60L42 140Z M80 59V39',
     },
-    { d: 'M18 84 C20 92 34 98 46 100 M142 78 C142 90 130 98 120 100' },
-    { d: 'M46 100 C66 104 104 104 120 100 V118 C104 124 66 124 46 120 Z' },
-    { d: 'M52 111 q5 -4 10 0 t10 0 t10 0 t10 0 t10 0', role: 'soft' },
-    { d: 'M46 120 C32 124 16 134 14 142 C34 148 66 140 84 124' },
     {
-      d: 'M22 142 l7 -7 M32 143 l9 -9 M44 141 l9 -9 M56 137 l9 -9 M68 132 l6 -6',
-      role: 'ambient',
+      d: 'M45 101L69 107L51 110M91 107L115 101L108 110M78 104L70 122L86 121M80 127Q57 116 45 140L79 134L113 140Q105 117 80 127Z M68 145L93 144',
     },
-    { d: 'M128 88 l8 -5 M124 98 l8 -5', role: 'ambient' },
-    { d: 'M82 72 V40', role: 'soft' },
     {
-      d: 'M83.9 36.7 L104.6 44.2 L92.6 51.4 L81.1 38.3 M81.3 37.9 L73.8 58.6 L66.6 46.6 L79.7 35.1 M80.1 35.3 L59.4 27.8 L71.4 20.6 L82.9 33.7 M82.7 34.1 L90.2 13.4 L97.4 25.4 L84.3 36.9',
+      d: 'M80 34L56 22L69 12L80 34L93 9L104 22L80 34L106 44L92 55L80 34L67 56L55 45Z',
       role: 'accent',
     },
-    { d: circle(82, 36, 2.5), role: 'accent' },
-    shadow(80, 158, 56),
-  ],
-  // A mandarin from her grove in 3/4, its leaf and stem, the far side
-  // hatched, the fruit itself as the accent. Episode 34 gives only her name,
-  // and 32 the mandarin house the girls grew up in. Her cigarette joins it
-  // from 35, in `eastBlueRedrawn`.
-  'bell-mere': [
-    { d: BELL_MERE_MANDARIN, role: 'accent' },
-    { d: 'M72 80 V70 M66 82 q6 3 12 0', role: 'soft' },
     {
-      d: 'M72 70 C82 56 100 54 112 60 C100 72 86 74 72 70 Z M76 69 C88 66 98 63 106 61',
+      d: 'M34 75Q80 66 124 75M47 93L65 125M45 115L59 106M94 118L113 136M102 132L109 122M51 150L23 168L59 174M109 148L138 169L103 174',
       role: 'soft',
     },
-    { d: 'M36 104 Q40 94 50 90', role: 'soft' },
+    shadow(80, 188, 46),
+  ],
+  'bell-mere': [
     {
-      d: 'M104 112 l10 -6 M102 126 l14 -8 M96 140 l14 -8 M88 150 l10 -6',
-      role: 'ambient',
+      d: 'M37 73Q36 28 76 28Q121 25 122 82L109 120L78 141L46 118Z M37 91Q19 87 28 68L37 74M121 75Q141 62 126 91',
     },
-    shadow(72, 166, 50),
+    {
+      d: 'M43 75L68 82L50 84M92 82L115 74L103 84M76 86L70 102L80 104M63 115Q81 122 100 110',
+    },
+    {
+      d: 'M55 66Q49 25 68 10L78 24L90 9L106 55L83 41Z M98 25Q149 7 142 83T152 167Q122 154 129 98T108 45',
+      role: 'accent',
+    },
+    {
+      d: 'M43 62L51 55M42 51L50 44M111 59L117 64M57 130L53 149L13 164M99 129L104 149L129 163M41 154L51 177L69 165M113 154L105 177L88 165',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
   // His Marine cap with the mouse ears it was cut into, in 3/4 with its back
   // hatched, sitting on two banded bundles of notes, the kind Arlong pays him
@@ -2356,66 +2192,23 @@ export const eastBlueArt = {
     { d: 'M145 90C157 72 123 71 139 51Q151 37 135 28', role: 'soft' },
   ],
 
-  // Shigure in its sheath, laid on the diagonal: the wrapped grip, the
-  // four-petalled guard in 3/4, the sheath's dark upper half hatched and its
-  // pale lower half plain. Below it on the table lie her glasses, folded, in
-  // her colour. She collects the sword from the arms shop in episode 49.
-  'tashigi': [
-    {
-      d: 'M14 54 L38.1 69.1 M19.4 45.4 L43.5 60.5 M14 54 A5.1 2.5 122.1 0 1 19.4 45.4',
-    },
-    {
-      d: 'M16 55.2 L24.3 48.5 M21.4 46.6 L18.9 57.1 M19.9 57.7 L28.2 50.9 M25.3 49.1 L22.8 59.5 M23.8 60.1 L32.1 53.4 M29.2 51.5 L26.7 62 M27.7 62.5 L36 55.8 M33 54 L30.6 64.4 M31.5 65 L39.9 58.2 M36.9 56.4 L34.5 66.8 M35.4 67.4 L43.8 60.7 M40.8 58.8 L38.4 69.3',
-      role: 'soft',
-    },
-    {
-      d: 'M37.3 69.1 C29.1 74.4 41.8 82.3 43 72.7 C44.2 81.1 57 60.8 48.9 63.4 C57 58 44.4 50.1 43.1 59.7 C41.9 51.3 29.2 71.7 37.3 69.1 Z',
-    },
-    {
-      d: 'M42 73.2 A6.5 2.6 122.1 0 0 48.9 62.2 M42 73.2 L144.5 137.5 M48.9 62.2 L151.5 126.5 M144.5 137.5 A6.5 3.9 122.1 0 0 151.5 126.5',
-    },
-    {
-      d: 'M88.3 102.2 A6.5 2.6 122.1 0 0 95.2 91.2 M135.2 131.6 A6.5 2.6 122.1 0 0 142.1 120.6',
-      role: 'soft',
-    },
-    {
-      d: 'M46.4 75.2 L56.4 67.7 M51.9 78.6 L61.8 71.1 M57.3 82.1 L67.3 74.5 M62.8 85.5 L72.7 77.9 M68.2 88.9 L78.2 81.3 M73.7 92.3 L83.6 84.8 M79.1 95.7 L89.1 88.2 M84.6 99.2 L94.6 91.6',
-      role: 'ambient',
-    },
-    {
-      d: 'M26.7 152.8 L51.1 146.4 L53.8 160 L30.5 165 Z M63.6 145.1 L88 138.8 L90.8 153.6 L66.2 158.7 Z M51.7 151.4 Q57.3 145.8 64 148.9',
-      role: 'accent',
-    },
-    { d: 'M26.8 154 L60.3 137.9 M88.2 140 L54.9 134.7', role: 'soft' },
-    shadow(84, 176, 60),
-  ],
-  // His storm-tossed hood framing the diamond pattern of his tattoo (53).
+  'tashigi': [...TASHIGI_HEAD, shadow(80, 188, 47)],
   'monkey-d-dragon': [
     {
-      d: 'M17 121 Q31 104 33 72 C37 22 65 34 85 12 C115 22 125 61 119 95 L150 124 Q119 124 90 145 L77 171 Q53 143 17 121 Z',
-    },
-    { d: 'M37 111 Q48 50 91 39 Q115 63 108 109 L78 146 Z' },
-    {
-      d: 'M41 77 Q51 42 79 35 M92 21 Q109 33 110 51 M25 121 Q55 123 78 146 Q107 116 135 118',
-      role: 'soft',
+      d: 'M9 159L22 77Q35 8 84 11Q133 17 141 87L154 158L81 178Z M24 114Q76 5 137 105L86 158Z',
     },
     {
-      d: 'M96 56 L72 76 L96 96 L72 116 M72 56 L96 76 L72 96 L96 116 M84 62 l5 4 -5 4 -5 -4 Z M84 82 l5 4 -5 4 -5 -4 Z M84 102 l5 4 -5 4 -5 -4 Z',
+      d: 'M40 89L56 126L83 146L112 126L123 86 M43 80L72 92L51 91 M91 91L115 79 M80 89L72 110L84 111M67 124L96 119',
+    },
+    {
+      d: 'M128 75L102 112L91 101L117 65Z M109 77L120 87M99 90L109 102',
       role: 'accent',
     },
     {
-      d: 'M45 102 l9 -9 M49 89 l10 -10 M52 76 l11 -11 M110 107 l7 -7 M117 110 l5 -5',
-      role: 'ambient',
-    },
-    {
-      d: 'M7 147 C39 134 88 189 142 150 C161 136 141 125 134 139 Q131 146 140 144 M37 163 Q74 187 113 174',
+      d: 'M27 68L54 44L51 59L72 46L83 61L102 46L123 65M18 146L72 166M144 140L106 162',
       role: 'soft',
     },
-    {
-      d: 'M18 48 l-7 18 M36 20 l-6 15 M145 49 l-8 20 M134 85 l-6 15 M18 86 l-8 19',
-      role: 'ambient',
-    },
-    shadow(80, 190, 46),
+    shadow(80, 188, 46),
   ],
 
   // Its back arching out of the sea, the striped fin running along the ridge
@@ -2449,9 +2242,6 @@ export const eastBlueArt = {
   ],
 } satisfies Drawings
 
-/** Buggy's crown, drawn upright and tipped onto the cannonball as one piece. */
-const CROWN_TILT = 'translate(6 5) rotate(-7 70 91.5)'
-
 /** Luffy's hat, smaller, hung by its string from the haft of the Elbaf axe. */
 const LUFFY_HUNG = 'translate(72 92) scale(0.46) rotate(-8 80 110)'
 
@@ -2467,8 +2257,27 @@ const GIN_BLOOD: Stroke[] = [
 ]
 
 /** Genzo's peaked cap, and the pinwheel it wears until 44. */
-const GENZO_CAP: Stroke[] = eastBlueArt.genzo.slice(0, 7)
-const GENZO_PINWHEEL: Stroke[] = eastBlueArt.genzo.slice(8, 10)
+const GENZO_CAP: Stroke[] = [
+  {
+    d: 'M16 80 C26 64 112 60 144 72 C150 76 144 84 124 86 C92 90 38 90 16 80 Z',
+  },
+  { d: 'M18 84 C20 92 34 98 46 100 M142 78 C142 90 130 98 120 100' },
+  { d: 'M46 100 C66 104 104 104 120 100 V118 C104 124 66 124 46 120 Z' },
+  { d: 'M52 111 q5 -4 10 0 t10 0 t10 0 t10 0 t10 0', role: 'soft' },
+  { d: 'M46 120 C32 124 16 134 14 142 C34 148 66 140 84 124' },
+  {
+    d: 'M22 142 l7 -7 M32 143 l9 -9 M44 141 l9 -9 M56 137 l9 -9 M68 132 l6 -6',
+    role: 'ambient',
+  },
+  { d: 'M128 88 l8 -5 M124 98 l8 -5', role: 'ambient' },
+]
+const GENZO_PINWHEEL: Stroke[] = [
+  {
+    d: 'M83.9 36.7 L104.6 44.2 L92.6 51.4 L81.1 38.3 M81.3 37.9 L73.8 58.6 L66.6 46.6 L79.7 35.1 M80.1 35.3 L59.4 27.8 L71.4 20.6 L82.9 33.7 M82.7 34.1 L90.2 13.4 L97.4 25.4 L84.3 36.9',
+    role: 'accent',
+  },
+  { d: circle(82, 36, 2.5), role: 'accent' },
+]
 
 /** Jango's ring on its string, and his heart-shaped glasses. */
 const JANGO_RING: Stroke[] = eastBlueArt.jango.slice(0, 5)
@@ -2488,8 +2297,13 @@ const LEFT_KNUCKLE: Stroke[] = FULLBODY_KNUCKLE.slice(0, 4).map((stroke) =>
 )
 
 /** Yasopp's smoke, his ball on the ground and their shadow, from the pistol. */
-const YASOPP_SMOKE: Stroke[] = eastBlueArt.yasopp.slice(8, 9)
-const YASOPP_BALL: Stroke[] = eastBlueArt.yasopp.slice(9)
+const YASOPP_SMOKE: Stroke[] = [
+  {
+    d: 'M128 86 C124 76 134 70 140 76 C142 66 154 68 152 78 C156 84 150 92 142 88 C138 94 128 92 128 86 Z',
+    role: 'accent',
+  },
+]
+const YASOPP_BALL: Stroke[] = [{ d: circle(98, 156, 3.6) }, shadow(68, 164, 52)]
 
 /**
  * Lucy's gold Viking helmet and red cape: Luffy wears them over the hat at
@@ -2522,6 +2336,22 @@ export const LUCY_HELMET: Stroke[] = [
 
 /** The records of this stretch drawn again, from the episode the story changes them. */
 export const eastBlueRedrawn: Redrawings = {
+  // Loguetown identifies her and explains the change (same pair as her fruit).
+  'alvida': [
+    {
+      episode: 52,
+      chapter: 98,
+      value: [
+        ...ALVIDA_HAT,
+        {
+          d: 'M43 80Q40 137 80 151Q122 136 117 78M43 81Q24 124 48 162M115 79Q139 118 114 163',
+        },
+        { d: 'M35 89Q22 103 34 121M124 84Q137 95 126 116M75 99L71 113L81 112' },
+        { d: 'M55 139Q79 187 107 139' },
+        shadow(80, 188, 47),
+      ],
+    },
+  ],
   'going-merry': [
     // Tin plates riveted round the foot of the mast Luffy tore off and over the
     // figurehead's broken neck, after Laboon, in 62 (ch. 103).
@@ -2742,41 +2572,20 @@ export const eastBlueRedrawn: Redrawings = {
     { episode: 978, chapter: 975, value: [...ZORO_BELT, ...ENMA] },
   ],
 
-  // The crown tips over the ball, hiding part of the bore.
-  // The world names him one of the new Four Emperors in 1080 (ch. 1053).
   'buggy': [
+    // The crown above the hat marks the new Emperor.
     {
       episode: 1080,
       chapter: 1053,
       value: [
-        ...BUGGY_CANNON,
-        { d: 'M43 62 A37 37 0 0 0 52.2 86.4 M117 62 A37 37 0 0 1 97 94.9' },
-        {
-          d: 'M109 56 L116 63 M102 64 L113 75 M98 78 L105 85',
-          role: 'ambient',
-        },
-        { d: 'M55.7 99 A42 42 0 1 0 96.3 94.3', role: 'accent' },
-        {
-          d: 'M49.5 91.5 Q70 97 90.5 91.5 V81.5 Q70 87 49.5 81.5 Z',
-          transform: CROWN_TILT,
-        },
-        {
-          d: 'M49.5 81.5 L46 64 L54.5 77 L58 59 L64.5 78 L70 54 L75.5 78 L82 59 L85.5 77 L94 64 L90.5 81.5',
-          transform: CROWN_TILT,
-        },
-        {
-          d: `${circle(46, 61, 2.5)} ${circle(58, 56, 2.5)} ${circle(70, 51, 2.5)} ${circle(82, 56, 2.5)} ${circle(94, 61, 2.5)}`,
-          role: 'soft',
-          transform: CROWN_TILT,
-        },
-        {
-          d: 'M78 85.8 l-4 7.6 M83 84.8 l-4 7.6 M88 83.2 l-3.4 6.8',
-          role: 'ambient',
-          transform: CROWN_TILT,
-        },
+        ...moved(BUGGY_CLOWN, 'translate(9 30) scale(0.88)'),
+        { d: 'M56 56L49 16L69 31L80 7L92 31L112 16L104 56Q81 42 56 56Z' },
+        { d: 'M57 44Q82 33 104 44', role: 'soft' },
+        shadow(80, 188, 47),
       ],
     },
   ],
+
   'nami': [
     // The sawfish mark replaces the chart.
     {
@@ -2907,56 +2716,36 @@ export const eastBlueRedrawn: Redrawings = {
     },
   ],
 
+  // Broken swords, then the takoyaki stall.
   'hatchan': [
-    // The same six hilts with every blade snapped off short at a ragged
-    // break, and the pieces on the ground beneath them, the longest still
-    // with its tip. Zoro's Oni Giri breaks all six in chapter 85, which
-    // episode 39 adapts.
     {
       episode: 39,
       chapter: 85,
       value: [
+        ...moved(softened(HATCHAN_HEAD), 'translate(22 0) scale(0.72)'),
         {
-          d: 'M70.2 35.4 C76 34.4 81.6 33.3 87 32.1 L93.6 29.6 L82.6 31 L91.2 28 L84.1 28.6 L85.8 27.1 C80.5 28.2 75 29.3 69.3 30.3 M64.2 60.7 C73.6 59.8 82.5 58.5 90.9 57 L85.7 56.9 L96.3 54 L87.3 54.6 L94 52.4 L89.8 52.2 C81.5 53.4 72.8 54.5 63.6 55.5 M60.1 86 C64.7 85.9 69.1 85.6 73.4 85.4 L79.3 83.9 L70.3 83.5 L80.1 81.8 L72.1 81.3 L73 80.2 C68.7 80.4 64.4 80.6 59.9 80.8 M59.9 111.2 C68.3 111.6 76.2 111.6 83.9 111.5 L79.8 110.6 L90.8 109.3 L81.7 108.5 L88.7 107.3 L83.6 106.4 C76.1 106.4 68.3 106.3 60.1 106 M63.6 136.5 C69 137.1 74.3 137.6 79.4 137.9 L84.5 137.2 L75.5 135.6 L87.6 135.3 L79.6 133.7 L79.7 132.7 C74.7 132.3 69.5 131.8 64.2 131.3 M69.3 161.7 C78.9 163.4 88 164.7 96.6 165.5 L93.7 164.2 L102.8 164.1 L91.9 162.1 L99.9 161.9 L97 160.6 C88.5 159.5 79.6 158.2 70.2 156.6',
+          d: 'M16 170L46 139L51 148L60 146L27 179ZM144 170L114 139L109 148L100 146L133 179ZM48 132L58 122L70 131L63 140M112 132L102 122L90 131L97 140',
+          role: 'accent',
         },
-        ...moved(HATCHAN_HILTS, 'translate(22 -4)'),
-        {
-          d: 'M66 180 C86 179.2 104 176.4 120 171.6 L117.6 176 C102 180 86 182.6 68 183.8 L71 181.8 Z M126 186 L148 177 L146.4 181 L128 188 Z M50 176 L62 172 L59 177.6 Z M100 167 L111 162 L109.4 167.4 Z M134 165 L144 163 L140 167.6 Z',
-        },
-        shadow(96, 186, 50),
+        { d: 'M11 159L34 181M149 159L126 181' },
+        shadow(80, 188, 47),
       ],
     },
-    // A paper boat of takoyaki from his stall, the Takoyaki 8: eight balls
-    // in two rows, the sauce drizzled over them in a zigzag, a pick stuck in
-    // the back row, the boat's far end hatched. He feeds the crew from it in
-    // 390 (ch. 496), and keeps selling it from then on.
     {
       episode: 390,
       chapter: 496,
       value: [
-        { d: 'M140.1 103.3 H147 L130.9 128.6 H9 L25.1 103.3 H29.7' },
-        { d: 'M9 128.6 L18.2 151.6 L124 151.6 L130.9 128.6' },
-        { d: 'M124 151.6 L140.1 126.3 L147 103.3' },
-        { d: 'M12.2 136 H128.7', role: 'soft' },
+        ...moved(softened(HATCHAN_HEAD), 'translate(18 8) scale(0.77)'),
         {
-          d: 'M128.3 143.1 L133.1 127 M132.3 136.8 L137.1 120.7 M136.3 130.4 L141.1 114.3',
-          role: 'ambient',
-        },
-        {
-          d: 'M19.4 128.6 A13.8 13.8 0 1 1 40 128.6 M47 128.6 A13.8 13.8 0 1 1 67.6 128.6 M74.6 128.6 A13.8 13.8 0 1 1 95.2 128.6 M102.2 128.6 A13.8 13.8 0 1 1 122.8 128.6',
-        },
-        {
-          d: 'M29.9 105.6 A13.8 13.8 0 0 1 57.1 105.6 M57.5 105.6 A13.8 13.8 0 0 1 84.7 105.6 M85.1 105.6 A13.8 13.8 0 0 1 112.3 105.6 M112.7 105.6 A13.8 13.8 0 0 1 139.3 108',
-        },
-        {
-          d: 'M20.5 119.4 L34.3 98.7 L43.5 117.1 L59.6 96.4 L71.1 114.8 L87.2 94.1 L98.7 112.5 L114.8 91.8 L126.3 110.2',
+          d: 'M23 153H137L118 174H42ZM36 153a11 11 0 0 1 22 0a11 11 0 0 1 22 0a11 11 0 0 1 22 0a11 11 0 0 1 22 0M114 143L132 116',
           role: 'accent',
         },
-        { d: 'M106.8 91.8 L128.6 59.6' },
-        shadow(76, 156, 62),
+        { d: 'M40 43L46 15L65 31M96 31L115 15L120 43' },
+        shadow(80, 188, 47),
       ],
     },
   ],
+
   // The vest and the beads again, and the shot of water he spits from his
   // mouth like a bullet, his Water Gun, flying past. He fires it first on the
   // deck of the 77th Branch's ship in 34 (ch. 75).
@@ -3274,48 +3063,32 @@ export const eastBlueRedrawn: Redrawings = {
     },
   ],
 
+  // Ponytail and visor at Water Seven.
   'helmeppo': [
-    // His pair of kukri crossed, as the reformed trainee wears them at the
-    // back of his belt: each blade bent forward from the handle and swelling
-    // to its point, the notch cut at the foot of the edge, the near blade in
-    // yellow with its bevel, the far one hatched where it turns away, the
-    // grips ringed with flared butts. He draws them on Zoro at Water 7 in 314
-    // (ch. 432); the shoe and the rice ball stay with the boy he was.
     {
       episode: 314,
       chapter: 432,
       value: [
         {
-          d: 'M91.4 124.5 C90.3 123.5 89.2 122.6 88.1 121.7 M72.9 112.3 C58.8 105.8 39.6 102 12.3 105 C13.6 115.1 25.4 125.1 40.4 127 C46.7 127.8 53.6 127.7 60 127.4 M79.6 125.9 C80.9 125.7 81.5 126.6 81.5 128.5 L86.6 131.5',
+          d: 'M109 46Q141 7 150 40L142 41Q155 64 148 127L132 112L129 139L114 125',
         },
+        { d: 'M31 82Q12 21 75 22Q137 16 127 85L112 55L80 49L45 56Z' },
         {
-          d: 'M91.4 124.5 L112.7 139.9 L117.5 140.5 C117.5 145 115.5 148.1 111.3 149.7 L108.9 145.6 L86.6 131.5 L91.4 124.5',
-        },
-        {
-          d: 'M62.3 109.8 L59.3 121.9 M52 106.8 L49.1 118.7 M41.7 103.8 L38.9 115.6 M31.5 100.8 L28.8 112.4',
-          role: 'ambient',
-        },
-        { d: 'M94.9 126.9 L90.2 133.8 M105.2 134.3 L101 140.7', role: 'soft' },
-        {
-          d: 'M16.7 109 C22.6 117 31 122.7 40.9 123.3 C48.2 124.2 56.2 124 63.3 124',
-          role: 'soft',
-        },
-        {
-          d: 'M68.9 121 C80.1 105.8 100.3 89.8 142.3 85.5 C143 95.7 133.6 107.9 119.3 113 C106.8 117.4 90.5 118.3 82.8 120.2 Q78.5 119.1 79.5 123 L75.1 127',
+          d: 'M26 73Q76 86 135 73L126 105L94 111L80 97L66 111L34 105ZM37 84L42 98M48 86L53 100M114 87L109 101',
           role: 'accent',
         },
         {
-          d: 'M68.9 121 L51.2 140.6 L46.8 142.2 Q48.1 148.8 54.7 149.8 L56.1 145.3 L75.1 127 Z',
+          d: 'M36 106L47 135L66 152Q68 168 81 158Q96 168 98 152L117 134L124 105M81 158V149M80 105L73 120L86 119',
         },
         {
-          d: 'M138.7 90.4 C134.7 99.5 127.6 106.8 118 109.4 C107.3 113.2 94.1 114.6 86 117.4',
-          role: 'soft',
+          d: 'M47 48L59 33M68 41L77 30M87 41L95 32M126 58L138 93',
+          role: 'ambient',
         },
-        { d: 'M66.1 124.2 L72 130 M57.4 133.6 L62.9 138.9', role: 'soft' },
-        shadow(80, 170, 56),
+        shadow(80, 188, 47),
       ],
     },
   ],
+
   'gin': [
     // The same plate gone cold, its steam stopped, the tonfa where they lay,
     // and to one side the blood he coughs up falling onto the deck. Poisoned
@@ -3394,7 +3167,18 @@ export const eastBlueRedrawn: Redrawings = {
       chapter: 78,
       value: [
         { d: BELL_MERE_MANDARIN },
-        ...eastBlueArt['bell-mere'].slice(1, -1),
+
+        { d: 'M72 80 V70 M66 82 q6 3 12 0', role: 'soft' },
+        {
+          d: 'M72 70 C82 56 100 54 112 60 C100 72 86 74 72 70 Z M76 69 C88 66 98 63 106 61',
+          role: 'soft',
+        },
+        { d: 'M36 104 Q40 94 50 90', role: 'soft' },
+        {
+          d: 'M104 112 l10 -6 M102 126 l14 -8 M96 140 l14 -8 M88 150 l10 -6',
+          role: 'ambient',
+        },
+
         { d: 'M48 178 L126 160 L128 168 L50 186 Z' },
         { d: 'M112 163 L114 171', role: 'soft' },
         { d: 'M126 160 L128 168 M130 158 l2 -1', role: 'accent' },

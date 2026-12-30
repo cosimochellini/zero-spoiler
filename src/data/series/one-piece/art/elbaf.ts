@@ -74,10 +74,6 @@ function collarAt(transform: string): Stroke[] {
   return CERBERUS_COLLAR.map((stroke) => ({ ...stroke, transform }))
 }
 
-/** Shamrock's sheathed saber, enlarged and leaning right. */
-const SABER_TILT =
-  'translate(80 104) scale(1.18) translate(-80 -108) rotate(22 80 104)'
-
 /** The same saber drawn, leaning left to leave room for the collars. */
 const DRAWN_TILT = 'translate(-30 10) rotate(-12 80 100)'
 
@@ -289,43 +285,30 @@ export const elbafArt = {
     { d: 'M-4 152 H164', role: 'ambient', dashed: true },
   ],
 
-  // The foot of the colossal tree he is bound to in the Underworld, two
-  // turns of heavy chain wound round its trunk, and the drum-shaped cuff
-  // they run down to lying at its foot, every link still whole (1160). The
-  // chains come off in `elbafRedrawn`.
+  // Loki. Swept horns, blindfold, long plaits and the chains across his chest.
   'loki': [
-    { d: 'M30 -4 C34 50 34 104 24 128 C18 140 6 148 -4 150' },
-    { d: 'M130 -4 C126 50 126 104 136 128 C142 140 154 148 164 150' },
+    { d: 'M45 64Q4 76 9 10Q19 40 51 35ZM115 64Q156 76 151 10Q141 40 109 35Z' },
     {
-      d: 'M50 4 C52 18 50 26 52 36 M106 2 C104 18 106 30 104 42 M54 64 C56 72 54 80 56 88',
+      d: 'M36 64Q39 16 80 20Q121 16 124 64ZM38 52H122M73 22L70 50M87 22L90 50',
+    },
+    {
+      d: 'M42 66L115 85L119 66L48 89ZM45 78L69 66M92 89L117 76',
+      role: 'accent',
+    },
+    {
+      d: 'M47 89L58 117L80 131L103 116L116 86M79 88L72 101L86 103M43 67L27 89L37 84L22 118L43 106M117 66L135 88L124 83L140 118L117 106',
+    },
+    {
+      d: 'M43 98Q20 117 44 131Q23 142 44 156L33 176L58 170L44 156Q65 144 44 131Q60 119 43 98M117 98Q140 117 116 131Q137 142 116 156L127 176L102 170L116 156Q95 144 116 131Q100 119 117 98',
+    },
+    {
+      d: 'M16 40L28 34M21 50L36 39M31 56L42 45M144 40L132 34M139 50L124 39M129 56L118 45M35 116L48 126M124 116L111 126M35 141L48 151M124 141L111 151',
       role: 'soft',
     },
     {
-      d: 'M121 18 l7 -4 M121 30 l7 -4 M121 72 l7 -4 M122 132 l8 -4',
-      role: 'ambient',
+      d: 'M9 123L70 169Q87 182 96 166L151 123M9 134L67 178M96 177L151 135M61 156L54 166M101 161L108 170M71 164L89 179',
     },
-    {
-      d: 'M32.3 30.5 A6 3.4 44.1 1 0 40.9 38.8 A6 3.4 44.1 1 0 32.3 30.5 M41.2 39.1 L50.5 46.7 M50.3 46.5 A6 3.4 33.8 1 0 60.2 53.2 A6 3.4 33.8 1 0 50.3 46.5 M59.4 52.7 L70 58.3 M68.6 57.7 A6 3.4 20.9 1 0 79.8 62 A6 3.4 20.9 1 0 68.6 57.7 M78 61.4 L89.6 64.3 M87.5 63.9 A6 3.4 6 1 0 99.5 65.1 A6 3.4 6 1 0 87.5 63.9 M97.3 65.1 L109.2 64.7 M107.2 64.9 A6 3.4 -9.3 1 0 119 62.9 A6 3.4 -9.3 1 0 107.2 64.9 M117.3 63.3 L128.8 59.9',
-      role: 'accent',
-    },
-    {
-      d: 'M32.3 82.5 A6 3.4 44.1 1 0 40.9 90.8 A6 3.4 44.1 1 0 32.3 82.5 M41.2 91.1 L50.5 98.7 M50.3 98.5 A6 3.4 33.8 1 0 60.2 105.2 A6 3.4 33.8 1 0 50.3 98.5 M59.4 104.7 L70 110.3 M68.6 109.7 A6 3.4 20.9 1 0 79.8 114 A6 3.4 20.9 1 0 68.6 109.7 M78 113.4 L89.6 116.3 M87.5 115.9 A6 3.4 6 1 0 99.5 117.1 A6 3.4 6 1 0 87.5 115.9 M97.3 117.1 L109.2 116.7 M107.2 116.9 A6 3.4 -9.3 1 0 119 114.9 A6 3.4 -9.3 1 0 107.2 116.9 M117.3 115.3 L128.8 111.9',
-      role: 'accent',
-    },
-    {
-      d: 'M106.7 116 A6 3.4 56.3 1 0 113.3 126 A6 3.4 56.3 1 0 106.7 116 M110.7 122 L117.3 132',
-      role: 'accent',
-    },
-    { d: 'M104 134 H132 M104 158 H132 M132 134 a6 12 0 0 1 0 24' },
-    { d: ellipse(104, 146, 6, 12) },
-    { d: 'M110 134 a6 12 0 0 1 0 24 M126 134 a6 12 0 0 1 0 24', role: 'soft' },
-    { d: 'M114.5 134 v-3 a3 3 0 0 1 6 0 v3', role: 'accent' },
-    { d: 'M114 150 l4 -4 M120 152 l6 -6 M126 154 l5 -5', role: 'ambient' },
-    {
-      d: 'M-4 150 H20 M140 150 H164 M40 150 H96',
-      role: 'ambient',
-      dashed: true,
-    },
+    shadow(80, 188, 49),
   ],
 
   // His mace, as long as he is tall, the haft swelling towards a round head
@@ -558,78 +541,61 @@ export const elbafArt = {
     shadow(30, 166, 18),
   ],
 
-  // One of the bandage-like strips she cuts the castle guards down with,
-  // spiralling up off the ground and ending in an arrowhead (1165).
+  // Cap, goggles and wrapped face at the castle (1166), before the change at 1180.
   'gunko': [
     {
-      d: 'M80 168 C84 166.8 98.4 163.8 104 160.5 C109.7 157.3 112.3 150.5 114 148.5 M80 177 C84 175.8 98.4 172.8 104 169.5 C109.7 166.3 112.3 159.5 114 157.5 M46 131.5 C47.7 132.1 50.3 134.6 56 135 C61.6 135.4 72 135.4 80 134 C88 132.6 98.4 129.8 104 126.5 C109.7 123.3 112.3 116.5 114 114.5 M46 140.5 C47.7 141.1 50.3 143.6 56 144 C61.6 144.4 72 144.4 80 143 C88 141.6 98.4 138.8 104 135.5 C109.7 132.3 112.3 125.5 114 123.5 M46 97.5 C47.7 98.1 50.3 100.6 56 101 C61.6 101.4 76 100.2 80 100 M46 106.5 C47.7 107.1 50.3 109.6 56 110 C61.6 110.4 76 109.2 80 109',
+      d: 'M27 67Q0 41 36 23Q79 0 123 22Q158 38 134 67L126 77Q78 64 33 77Z M30 75L18 132L41 114L47 130L82 151L116 129L120 112L141 132L130 74',
     },
     {
-      d: 'M114 148.5 C112.3 146.5 109.7 139.7 104 136.5 C98.4 133.2 88 130.4 80 129 C72 127.6 61.6 127.6 56 128 C50.3 128.4 47.7 130.9 46 131.5 M114 157.5 C112.3 155.5 109.7 148.7 104 145.5 C98.4 142.2 88 139.4 80 138 C72 136.6 61.6 136.6 56 137 C50.3 137.4 47.7 139.9 46 140.5 M114 114.5 C112.3 112.5 109.7 105.7 104 102.5 C98.4 99.2 88 96.4 80 95 C72 93.6 61.6 93.6 56 94 C50.3 94.4 47.7 96.9 46 97.5 M114 123.5 C112.3 121.5 109.7 114.7 104 111.5 C98.4 108.2 88 105.4 80 104 C72 102.6 61.6 102.6 56 103 C50.3 103.4 47.7 105.9 46 106.5',
-      role: 'soft',
+      d: 'M36 77L44 107L119 107L125 76M50 87L71 91Q57 103 50 87M90 91L111 86Q105 103 90 91M43 108L106 135M45 119L94 143M69 107L116 126M93 107L119 117',
     },
     {
-      d: 'M109.4 141.7 L109.4 147.7 M97 134.8 L97 140.8 M80 130.5 L80 136.5 M63 129.1 L63 135.1 M50.6 130.3 L50.6 136.3 M109.4 107.7 L109.4 113.7 M97 100.8 L97 106.8 M80 96.5 L80 102.5 M63 95.1 L63 101.1 M50.6 96.3 L50.6 102.3',
-      role: 'ambient',
-    },
-    { d: 'M80 168 C66 170 52 176 38 177 M80 177 C68 180 54 185 40 186' },
-    {
-      d: 'M38 177 l-3 2 l4 2 l-4 2 l5 3 M36 181 l-8 1 M37 184 l-7 4',
-      role: 'soft',
-    },
-    { d: 'M80 100 C100 99 114 88 117 64 M80 109 C106 108 126 92 127 64' },
-    { d: GUNKO_ARROWHEAD, role: 'accent' },
-    shadow(96, 190, 26),
-  ],
-
-  // The empty throne in 3/4, its far side hatched, under the royal portrait
-  // the crew is shown (1167), framed so it holds only his shoulders: the
-  // cloak with its claw-like points, the chainmail tunic under it.
-  'harald': [
-    { d: 'M40 2 H120 V58 H40 Z' },
-    { d: 'M47 9 H113 V51 H47 Z', role: 'soft' },
-    {
-      d: 'M74 9 V16 M86 9 V16 M74 16 C64 17 56 21 52 30 C50 38 50 44 50 51 M86 16 C96 17 104 21 108 30 C110 38 110 44 110 51',
-    },
-    {
-      d: 'M54 24 C48 22 44 24 41 28 C45 26 49 27 52 29 M52 31 C46 31 43 34 41 38 C45 35 48 35 51 35 M106 24 C112 22 116 24 119 28 C115 26 111 27 108 29 M108 31 C114 31 117 34 119 38 C115 35 112 35 109 35',
+      d: 'M36 48a17 17 0 1 0 34 0a17 17 0 1 0 -34 0M90 48a17 17 0 1 0 34 0a17 17 0 1 0 -34 0M70 46H90M24 50H36M124 50H138',
       role: 'accent',
     },
     {
-      d: 'M62 26 L86 50 M70 22 L98 50 M80 20 L100 40 M62 38 L74 50 M98 26 L74 50 M90 22 L62 50 M80 20 L60 40 M98 38 L86 50',
+      d: 'M45 49L54 40M99 49L108 40M34 67Q71 57 90 63M49 138L26 170L64 157L80 174L105 157L140 170L114 139',
       role: 'soft',
     },
-    { d: 'M48 129 V74 Q74 62 100 74 V129' },
-    { d: 'M100 74 L110 68 V122' },
-    {
-      d: 'M40 140 H100 V150 H40 Z M40 140 L48 130 H110 L100 140 M100 150 L110 140 V130',
-    },
-    { d: 'M44 150 V180 M96 150 V180 M106 144 V172' },
-    {
-      d: 'M104 84 l4 -3 M104 96 l4 -3 M104 108 l4 -3 M103 148 l5 -5',
-      role: 'ambient',
-    },
-    { d: 'M58 86 Q74 78 90 86 V122 M58 86 V122', role: 'soft' },
-    shadow(76, 186, 44),
+    shadow(80, 188, 46),
   ],
 
-  // His saber in its white sheath, tilted, the gold knuckle-bow guard bright,
-  // the locket and chape in soft. He wears it at his hip when he arrives
-  // with Gunko (1167).
+  // The frame cuts off the king's face in the hall (1167).
+  'harald': [
+    { d: 'M11 16H149V171H11Z M18 23H142V164H18Z' },
+    {
+      d: 'M67 23V45Q30 49 25 86L18 152M93 23V45Q130 49 135 86L142 152 M67 45L80 71L93 45',
+    },
+    {
+      d: 'M62 47Q55 89 32 125L49 115L30 153L49 142L42 164M98 47Q105 89 128 125L111 115L130 153L111 142L118 164',
+    },
+    {
+      d: 'M29 70Q46 61 48 78Q31 74 18 90M25 92Q39 85 40 97L18 115 M131 70Q114 61 112 78Q129 74 142 90M135 92Q121 85 120 97L142 115',
+      role: 'accent',
+    },
+    {
+      d: 'M61 79L110 128M56 96L111 151M52 114L102 164M51 135L80 164M99 79L50 128M104 96L49 151M108 114L58 164M109 135L80 164',
+      role: 'ambient',
+    },
+    shadow(80, 188, 58),
+  ],
+
   'figarland-shamrock': [
-    ...SHAMROCK_HILT.map((stroke) => ({ ...stroke, transform: SABER_TILT })),
     {
-      d: 'M75 75 C74 120 77 156 84 182 M85 75 C84 118 87 154 93 179 M84 182 Q90 186 93 179',
-      transform: SABER_TILT,
+      d: 'M24 153Q10 10 79 15Q137 6 133 102L146 155L102 140M42 70L49 117L78 143L108 123L119 72',
     },
-    { d: 'M75 86 H85 M74.5 92 H84.8', role: 'soft', transform: SABER_TILT },
     {
-      d: 'M81.5 166 L90 163.5 M82.5 172 L91 169',
+      d: 'M78 20Q80 52 31 90L49 53L30 68M81 22Q95 56 121 67L111 47L130 63M47 78L70 85M90 85L114 77M55 86L66 88M95 88L104 85M78 87L72 105L81 106M64 117Q82 113 95 117',
+    },
+    {
+      d: 'M119 88Q141 98 120 111Q102 98 119 88M120 111Q139 122 120 133Q103 122 120 111M120 133Q135 145 119 154Q104 144 120 133M119 154L112 174L129 169Z',
+      role: 'accent',
+    },
+    {
+      d: 'M59 120L57 124M67 125L65 130M76 129V134M86 127V132M96 123L98 127M38 110L31 145M61 131L54 153L18 169',
       role: 'soft',
-      transform: SABER_TILT,
     },
-    { d: 'M80 98 C80 128 82 154 87 174', role: 'soft', transform: SABER_TILT },
-    shadow(96, 190, 34),
+    shadow(80, 188, 46),
   ],
 
   // The same saber drawn, and the three spiked collars of the dog it turns
@@ -648,21 +614,23 @@ export const elbafArt = {
     shadow(66, 192, 28),
   ],
 
-  // His two single-edged axes crossed, the dark cheeks of their heads
-  // hatched and the cutting edges bright. He throws one at a door the first
-  // time the crew meets him (1169).
+  // The scar above his right eye and braided beard on Elbaph (1169).
   'scopper-gaban': [
-    ...GABAN_AXE.map((stroke) => ({
-      // The right axe, its haft leaning right.
-      ...stroke,
-      transform: 'translate(80 104) rotate(28)',
-    })),
-    ...GABAN_AXE.map((stroke) => ({
-      // The left axe is the right one mirrored.
-      ...stroke,
-      transform: 'translate(80 104) scale(-1 1) rotate(28)',
-    })),
-    shadow(80, 186, 50),
+    {
+      d: 'M27 105L12 122L18 76L7 81L27 43L17 44Q34 10 75 24L116 7L108 23L148 29L131 43L154 81L136 74L148 117L121 102M38 81L43 123L63 147L80 139L96 148L119 119L123 76',
+    },
+    {
+      d: 'M44 70Q49 40 77 35L107 47L118 67M77 81L71 103H86M52 119Q70 98 80 114Q94 101 109 118L84 123L66 122Z M67 144Q81 165 94 145M69 149L90 166L80 179L68 168L87 151',
+    },
+    {
+      d: 'M36 80A18 18 0 1 0 72 80A18 18 0 1 0 36 80M88 80A18 18 0 1 0 124 80A18 18 0 1 0 88 80M72 78H88M44 82L58 69M98 82L110 70',
+      role: 'accent',
+    },
+    {
+      d: 'M48 63L41 49L54 54L60 35L65 60M48 97L56 108L60 97M90 55L108 60M101 99L112 104M41 128L18 162L53 154M117 128L143 166L105 153',
+      role: 'soft',
+    },
+    shadow(80, 188, 46),
   ],
 
   // The sword he keeps at his side, sheathed and tilted, its guard a disc
@@ -819,44 +787,44 @@ export const elbafArt = {
   ],
 } satisfies Drawings
 
-/** The foot of the tree Loki was bound to, bark and hatching, without its chains. */
-const LOKI_TRUNK = elbafArt.loki.slice(0, 4)
-
-/** The drum-shaped cuff at the tree's foot, as his first drawing has it. */
-const LOKI_CUFF = elbafArt.loki.slice(7, 12)
-
 /** Gunko's bandage strip and its arrowhead, a little smaller, without its shadow. */
 const GUNKO_COIL = moved(
-  elbafArt.gunko.slice(0, 7),
+  [
+    {
+      d: 'M80 168 C84 166.8 98.4 163.8 104 160.5 C109.7 157.3 112.3 150.5 114 148.5 M80 177 C84 175.8 98.4 172.8 104 169.5 C109.7 166.3 112.3 159.5 114 157.5 M46 131.5 C47.7 132.1 50.3 134.6 56 135 C61.6 135.4 72 135.4 80 134 C88 132.6 98.4 129.8 104 126.5 C109.7 123.3 112.3 116.5 114 114.5 M46 140.5 C47.7 141.1 50.3 143.6 56 144 C61.6 144.4 72 144.4 80 143 C88 141.6 98.4 138.8 104 135.5 C109.7 132.3 112.3 125.5 114 123.5 M46 97.5 C47.7 98.1 50.3 100.6 56 101 C61.6 101.4 76 100.2 80 100 M46 106.5 C47.7 107.1 50.3 109.6 56 110 C61.6 110.4 76 109.2 80 109',
+    },
+    {
+      d: 'M114 148.5 C112.3 146.5 109.7 139.7 104 136.5 C98.4 133.2 88 130.4 80 129 C72 127.6 61.6 127.6 56 128 C50.3 128.4 47.7 130.9 46 131.5 M114 157.5 C112.3 155.5 109.7 148.7 104 145.5 C98.4 142.2 88 139.4 80 138 C72 136.6 61.6 136.6 56 137 C50.3 137.4 47.7 139.9 46 140.5 M114 114.5 C112.3 112.5 109.7 105.7 104 102.5 C98.4 99.2 88 96.4 80 95 C72 93.6 61.6 93.6 56 94 C50.3 94.4 47.7 96.9 46 97.5 M114 123.5 C112.3 121.5 109.7 114.7 104 111.5 C98.4 108.2 88 105.4 80 104 C72 102.6 61.6 102.6 56 103 C50.3 103.4 47.7 105.9 46 106.5',
+      role: 'soft',
+    },
+    {
+      d: 'M109.4 141.7 L109.4 147.7 M97 134.8 L97 140.8 M80 130.5 L80 136.5 M63 129.1 L63 135.1 M50.6 130.3 L50.6 136.3 M109.4 107.7 L109.4 113.7 M97 100.8 L97 106.8 M80 96.5 L80 102.5 M63 95.1 L63 101.1 M50.6 96.3 L50.6 102.3',
+      role: 'ambient',
+    },
+    { d: 'M80 168 C66 170 52 176 38 177 M80 177 C68 180 54 185 40 186' },
+    {
+      d: 'M38 177 l-3 2 l4 2 l-4 2 l5 3 M36 181 l-8 1 M37 184 l-7 4',
+      role: 'soft',
+    },
+    { d: 'M80 100 C100 99 114 88 117 64 M80 109 C106 108 126 92 127 64' },
+    { d: GUNKO_ARROWHEAD, role: 'accent' },
+  ],
   'translate(80 124) scale(0.8) translate(-80 -124)',
 )
 
 /** The records of this stretch drawn again, from the episode the story changes them. */
 export const elbafRedrawn: Redrawings = {
-  // The same tree with its trunk bare: Luffy unlocks the chains and they lie
-  // slack in a loose ring at its foot, every link whole, and the one chain
-  // left on him, to the shackle on his left ankle, runs taut out of the
-  // picture. He is freed of all but that one in 1171 (ch. 1141).
+  // One chain remains at the ankle when the chains across his body fall away.
   'loki': [
     {
       episode: 1171,
       chapter: 1141,
       value: [
-        ...LOKI_TRUNK,
+        ...elbafArt.loki.slice(0, -2),
         {
-          d: 'M17.2 150.5 A6 3.4 52.8 1 0 24.4 160 A6 3.4 52.8 1 0 17.2 150.5 M24.9 159.4 L35.3 165.2 M35.4 165.5 A6 3.4 14.5 1 0 47.1 168.5 A6 3.4 14.5 1 0 35.4 165.5 M46.9 168.2 L58.9 169.3 M59.1 169.5 A6 3.4 -3.4 1 0 71.1 168.8 A6 3.4 -3.4 1 0 59.1 169.5 M70.8 168.6 L82.5 166 M82.9 166.3 A6 3.4 -25.7 1 0 93.7 161.1 A6 3.4 -25.7 1 0 82.9 166.3',
-          role: 'accent',
+          d: 'M6 156Q18 178 79 174T154 148M9 166Q40 189 98 181T155 157M60 173V181M83 174V182M106 171V180M128 165V173',
         },
-        {
-          d: 'M29.5 151.6 A6 3.4 -56.9 1 0 36.1 141.5 A6 3.4 -56.9 1 0 29.5 151.6 M36.6 142.2 L47.1 136.4 M47.2 136 A6 3.4 -11.6 1 0 58.9 133.6 A6 3.4 -11.6 1 0 47.2 136 M58.8 133.9 L70.7 134.1 M71 133.7 A6 3.4 14.1 1 0 82.7 136.7 A6 3.4 14.1 1 0 71 133.7 M82.3 137 L92.1 143.7',
-          role: 'accent',
-        },
-        {
-          d: 'M118 129 A6 3.4 -36.6 1 0 127.6 121.8 A6 3.4 -36.6 1 0 118 129 M127.5 122 L137.1 114.9 M137.3 114.7 A6 3.4 -36 1 0 147 107.7 A6 3.4 -36 1 0 137.3 114.7 M146.8 107.8 L156.6 100.8 M156.7 100.7 A6 3.4 -35.7 1 0 166.5 93.7 A6 3.4 -35.7 1 0 156.7 100.7 M166.3 93.8 L176.1 86.8',
-          role: 'accent',
-        },
-        ...LOKI_CUFF,
-        { d: 'M-4 150 H12 M140 150 H164', role: 'ambient', dashed: true },
+        shadow(80, 188, 49),
       ],
     },
   ],

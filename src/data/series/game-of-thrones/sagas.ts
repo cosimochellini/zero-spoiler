@@ -1,3 +1,8 @@
+import {
+  SEASON_1_FACTIONS,
+  SEASON_4_FACTIONS,
+  SEASON_5_FACTIONS,
+} from './records/factions'
 import type { ThronesSaga } from './records/saga'
 import { season1 } from './records/season-1'
 import { season2 } from './records/season-2'
@@ -8,13 +13,16 @@ import { season6 } from './records/season-6'
 import { season7 } from './records/season-7'
 import { season8 } from './records/season-8'
 
-/** The show's seasons in order, one module each. */
+/**
+ * The show's seasons in order, one module each. A faction joins the season of
+ * its earlier stage (`./records/factions`).
+ */
 export const sagas: ThronesSaga[] = [
-  season1,
+  { ...season1, entries: [...season1.entries, ...SEASON_1_FACTIONS] },
   season2,
   season3,
-  season4,
-  season5,
+  { ...season4, entries: [...season4.entries, ...SEASON_4_FACTIONS] },
+  { ...season5, entries: [...season5.entries, ...SEASON_5_FACTIONS] },
   season6,
   season7,
   season8,

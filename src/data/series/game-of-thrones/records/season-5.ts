@@ -1,8 +1,29 @@
-import type { PlaceDossier } from '~/data/types'
+import type { Affiliation, PlaceDossier } from '~/data/types'
 
 import type { ThronesSaga, ThronesVocabulary } from './saga'
 import { season5Chronicles } from './season-5.chronicle'
 import { season5Relationships } from './season-5.relationships'
+
+/**
+ * A Sand Snake's affiliation from her gate (#2030): the Sand Snakes, Oberyn
+ * Martell's bastard daughters, as her log calls them there, and House
+ * Martell, which her text named before. A bastard has no birth house (owner,
+ * 2026-12-28, #2495); she carries the house because her text names it as
+ * her side, as Edric Storm's does. The pair, and the one medium that tells
+ * it, are her gate's.
+ */
+function sandSnake(
+  pin: Pick<Affiliation<ThronesVocabulary>, 'chapter' | 'episode' | 'source'>,
+): Affiliation<ThronesVocabulary> {
+  return {
+    ...pin,
+    factions: ['sand-snakes', 'house-martell'],
+    value: {
+      it: 'Serpi delle Sabbie, Casa Martell',
+      en: 'Sand Snakes, House Martell',
+    },
+  }
+}
 
 /**
  * Season 5 of the show and *A Feast for Crows*: the fifth stage (#1834),
@@ -235,12 +256,14 @@ export const season5: ThronesSaga = {
           value: { it: 'Primo Cavaliere del re', en: 'Hand of the King' },
         },
         // Cersei demotes him to lord treasurer after the master of coin
-        // dies, in Cersei IX (chapter 265, Chapter 39).
+        // dies, in Cersei IX (chapter 265, Chapter 39): Gyles Rosby's seat,
+        // as the Ice and Fire Wiki's Harys Swyft page has it ("Cersei names
+        // Harys as Master of Coin"), and as the ranks page seats him (#2506).
         {
           episode: 46,
           chapter: 265,
           source: 'chapter',
-          value: { it: 'Tesoriere', en: 'Lord treasurer' },
+          value: { it: 'Maestro del conio', en: 'Master of coin' },
         },
         // Qyburn tells the imprisoned Cersei that the realm is governed by
         // Ser Harys and Pycelle, in Cersei X (chapter 269, Chapter 43).
@@ -260,7 +283,7 @@ export const season5: ThronesSaga = {
         // chapter 326, Chapter 54), where Ser Kevan is back as Lord Regent
         // with Mace Tyrell as Hand, so the realm is no longer his and
         // Pycelle's to govern; he keeps the treasury he held from chapter
-        // 265. Episode 48, which adapts Cersei I, only orders it.
+        // 265 (#2506). Episode 48, which adapts Cersei I, only orders it.
         {
           episode: 48,
           chapter: 326,
@@ -310,6 +333,51 @@ export const season5: ThronesSaga = {
           chapter: 233,
           source: 'chapter',
           value: { it: 'Concilio ristretto', en: 'Small council' },
+        },
+      ],
+    },
+    // Books only: his log is Jaime II's (chapter 242), where Jaime urges
+    // Cersei to make him master of ships instead of Aurane Waters, and the
+    // Lannister host is to board the Redwyne fleet for Dragonstone (A Wiki of
+    // Ice and Fire, Chapter 16). Filed with the Iron Throne's ranks (#2506),
+    // which seat him as master of ships at Cersei I of A Dance with Dragons
+    // (326).
+    'paxter-redwyne': {
+      relationships: season5Relationships['paxter-redwyne'], // #2506
+      chronicle: season5Chronicles['paxter-redwyne'], // #2506
+      role: [
+        {
+          episode: 42,
+          chapter: 242,
+          source: 'chapter',
+          value: {
+            it: 'Lord giurato ai Tyrell',
+            en: 'Lord sworn to the Tyrells',
+          },
+        },
+        // Kevan tells the imprisoned Cersei that Paxter is now the king's
+        // admiral, in Cersei I of A Dance with Dragons (chapter 326,
+        // Chapter 54).
+        {
+          episode: 48,
+          chapter: 326,
+          source: 'chapter',
+          value: { it: 'Maestro delle navi', en: 'Master of ships' },
+        },
+      ],
+      log: {
+        it: 'È un lord giurato ai Tyrell, a capo di una grande flotta. Jaime Lannister consiglia alla regina Cersei di nominarlo maestro delle navi al posto di Aurane Waters, ma Cersei non vuole nel suo concilio ristretto nessun alfiere dei Tyrell. L’esercito dei Lannister accampato fuori Approdo del Re si imbarcherà sulle navi dei Redwyne per assediare Roccia del Drago.',
+        en: 'He is a lord sworn to the Tyrells, at the head of a great fleet. Jaime Lannister urges Queen Cersei to make him master of ships instead of Aurane Waters, but Cersei will have none of the Tyrells’ bannermen on her small council. The Lannister host camped outside King’s Landing is to board the Redwyne fleet and lay siege to Dragonstone.',
+      },
+      status: [
+        { episode: 42, chapter: 242, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 42,
+          chapter: 242,
+          source: 'chapter',
+          value: { it: 'Casa Redwyne', en: 'House Redwyne' },
         },
       ],
     },
@@ -419,6 +487,7 @@ export const season5: ThronesSaga = {
         {
           episode: 44,
           chapter: 228,
+          factions: ['house-martell'],
           value: { it: 'Casa Martell', en: 'House Martell' },
         },
         // #1874, the books' alone: in The Princess in the Tower (A Feast for
@@ -427,14 +496,17 @@ export const season5: ThronesSaga = {
         // has gone east for their heart's desire, and presses a cyvasse
         // dragon into her hand (A Wiki of Ice and Fire, the chapter). The
         // show never tells the pact; episode 49, where Arianne's heir step
-        // sets the same chapter, only orders it.
+        // sets the same chapter, only orders it. His birth house stays
+        // (owner, 2026-12-28, #2495); a supporter, as an ally, is no member
+        // of the house he supports (#2030).
         {
           episode: 49,
           chapter: 266,
           source: 'chapter',
+          factions: ['house-martell'],
           value: {
-            it: 'Sostenitore di Casa Targaryen',
-            en: 'Supporter of House Targaryen',
+            it: 'Casa Martell, sostenitore di Casa Targaryen',
+            en: 'House Martell, supporter of House Targaryen',
           },
         },
       ],
@@ -461,6 +533,7 @@ export const season5: ThronesSaga = {
         {
           episode: 46,
           chapter: 228,
+          factions: ['house-martell'],
           value: { it: 'Casa Martell', en: 'House Martell' },
         },
       ],
@@ -520,6 +593,7 @@ export const season5: ThronesSaga = {
           episode: 46,
           chapter: 247,
           source: 'episode',
+          factions: ['house-martell'],
           value: { it: 'Casa Martell', en: 'House Martell' },
         },
       ],
@@ -600,19 +674,18 @@ export const season5: ThronesSaga = {
         { episode: 49, chapter: 310, value: 'alive' },
       ],
       affiliation: [
-        {
-          episode: 44,
-          chapter: 228,
-          value: { it: 'Casa Martell', en: 'House Martell' },
-        },
+        sandSnake({ episode: 44, chapter: 228 }),
         // Stage 6 (#1961), the show's alone, with the role of the same scene:
         // Jaime tells the small council that the women have overthrown House
-        // Martell, "Oathbreaker" (episode 53; Game of Thrones Wiki).
+        // Martell, "Oathbreaker" (episode 53; Game of Thrones Wiki). She
+        // stays a Sand Snake, as her role says there (owner, 2026-12-29,
+        // #2501; #2031); House Martell ends here.
         {
           episode: 53,
           chapter: 344,
           source: 'episode',
-          value: { it: 'Dorne', en: 'Dorne' },
+          factions: ['sand-snakes'],
+          value: { it: 'Serpi delle Sabbie, Dorne', en: 'Sand Snakes, Dorne' },
         },
       ],
     },
@@ -657,12 +730,7 @@ export const season5: ThronesSaga = {
         { episode: 49, chapter: 310, source: 'chapter', value: 'alive' },
       ],
       affiliation: [
-        {
-          episode: 42,
-          chapter: 228,
-          source: 'chapter',
-          value: { it: 'Casa Martell', en: 'House Martell' },
-        },
+        sandSnake({ episode: 42, chapter: 228, source: 'chapter' }),
       ],
     },
     // Books only, as Nymeria above, released with her at 310.
@@ -701,12 +769,7 @@ export const season5: ThronesSaga = {
         { episode: 49, chapter: 310, source: 'chapter', value: 'alive' },
       ],
       affiliation: [
-        {
-          episode: 42,
-          chapter: 228,
-          source: 'chapter',
-          value: { it: 'Casa Martell', en: 'House Martell' },
-        },
+        sandSnake({ episode: 42, chapter: 228, source: 'chapter' }),
       ],
     },
     // Books only: The Captain of Guards (228), then her plot in The Soiled
@@ -752,6 +815,7 @@ export const season5: ThronesSaga = {
           episode: 42,
           chapter: 228,
           source: 'chapter',
+          factions: ['house-martell'],
           value: { it: 'Casa Martell', en: 'House Martell' },
         },
       ],
@@ -937,11 +1001,18 @@ export const season5: ThronesSaga = {
         // leave her alive; chapter 344 orders it.
         { episode: 52, chapter: 344, source: 'episode', value: 'deceased' },
       ],
+      // A wife takes the house the story calls her by, and keeps the one she
+      // was born into (owner, 2026-12-28, #2495): her log makes her Lord
+      // Walder Frey's granddaughter at her gate, in both media.
       affiliation: [
         {
           episode: 45,
           chapter: 304,
-          value: { it: 'Casa Bolton', en: 'House Bolton' },
+          factions: ['house-bolton', 'house-frey'],
+          value: {
+            it: 'Casa Bolton, nata in Casa Frey',
+            en: 'House Bolton, born into House Frey',
+          },
         },
       ],
     },
@@ -1148,6 +1219,7 @@ export const season5: ThronesSaga = {
           episode: 43,
           chapter: 279,
           source: 'episode',
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -1176,6 +1248,7 @@ export const season5: ThronesSaga = {
           episode: 42,
           chapter: 222,
           source: 'episode',
+          factions: ['nights-watch'],
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
@@ -1441,11 +1514,18 @@ export const season5: ThronesSaga = {
         it: 'Dopo anni passati per mare è tornato alle Isole di Ferro per reclamare il trono del defunto fratello Balon.',
         en: 'After years at sea, he is back in the Iron Islands to claim the throne of his late brother Balon.',
       },
-      status: [{ episode: 55, chapter: 244, value: 'alive' }],
+      status: [
+        { episode: 55, chapter: 244, value: 'alive' },
+        // Jaime runs him through below the Red Keep and he dies of the
+        // wound in "The Bells" (episode 72, #2524). The show's alone: the
+        // books leave him alive, so chapter 344, their last, only orders it.
+        { episode: 72, chapter: 344, source: 'episode', value: 'deceased' },
+      ],
       affiliation: [
         {
           episode: 55,
           chapter: 244,
+          factions: ['house-greyjoy'],
           value: { it: 'Casa Greyjoy', en: 'House Greyjoy' },
         },
       ],
@@ -1473,6 +1553,7 @@ export const season5: ThronesSaga = {
           episode: 57,
           chapter: 259,
           source: 'chapter',
+          factions: ['house-lannister'],
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
       ],
@@ -1517,6 +1598,7 @@ export const season5: ThronesSaga = {
           episode: 57,
           chapter: 259,
           source: 'chapter',
+          factions: ['house-frey'],
           value: { it: 'Casa Frey', en: 'House Frey' },
         },
       ],
@@ -1562,6 +1644,7 @@ export const season5: ThronesSaga = {
           episode: 57,
           chapter: 259,
           source: 'chapter',
+          factions: ['house-lannister'],
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
       ],
@@ -1681,6 +1764,29 @@ export const season5: ThronesSaga = {
         en: 'An old and sickly lord whom the queen names master of coin.',
       },
       visual: { art: 'gyles-rosby', tint: 'lavender' },
+    },
+    // Books: Jaime II (site chapter 242), where Jaime urges Cersei to name
+    // him master of ships (A Wiki of Ice and Fire, Chapter 16). Owner check:
+    // Tyrion VIII of A Clash of Kings (site 110, Chapter 36) has Littlefinger
+    // speak of Lord Paxter at the small council. Both chapters name him only
+    // in reported speech, with no quoted line, so the later one is kept as
+    // the safe pin. The character lists of 28, 163, 172, 203, 210, 233 and
+    // 238 never count. The show has no Paxter; episode 42 only
+    // orders him, as it does Aurane Waters, named in the same scene.
+    {
+      id: 'paxter-redwyne',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 42,
+      revealedAtChapter: 242,
+      name: { it: 'Paxter Redwyne', en: 'Paxter Redwyne' },
+      // Redwyne is also his fleet, his sons and the straits off his island.
+      shortNames: { drop: ['Redwyne'] },
+      summary: {
+        it: 'Un lord giurato ai Tyrell, la cui flotta serve la corona.',
+        en: 'A lord sworn to the Tyrells, whose fleet serves the crown.',
+      },
+      visual: { art: 'paxter-redwyne', tint: 'violet' },
     },
     // Books: Cersei V (site chapter 250), Cersei's dinner guests are
     // "Falyse Stokeworth and her husband, Balman Byrch" (A Wiki of Ice and

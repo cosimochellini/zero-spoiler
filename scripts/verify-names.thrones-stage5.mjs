@@ -41,6 +41,8 @@ export const THRONES_STAGE_5_TITLES = {
   'genna-lannister': 'Casa Lannister#Genna Lannister',
   'emmon-frey': characters('Emmon Frey'),
   'daven-lannister': 'Casa Lannister#Daven Lannister',
+  // #2506, filed with the Iron Throne's ranks.
+  'paxter-redwyne': characters('Paxter Redwyne'),
 }
 
 /**

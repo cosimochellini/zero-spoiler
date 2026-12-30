@@ -35,7 +35,7 @@ of the Wall, the Karstark wedding, Queen Selyse's court and Hardhome by report.
   Wiki's season-6 episode and character pages. Every open point is under
   `unverified` in `game-of-thrones.json`.
 
-Counts: 6 filed (all books only), 8 earlier records stepped, 4 pending or owner
+Counts: 7 filed (all books only), 8 earlier records stepped, 4 pending or owner
 checks, the rest omitted or left to another group.
 
 ## Filed
@@ -52,6 +52,7 @@ only orders it. Each has its own drawing (#1948, below), and is `pending` →
 | `sigorn`                   | 57 / 321, Jon X: Melisandre, "Sigorn, will you share your fire with Alys"                | 289, Jon IV and 293, Jon V: seen and speaking, no quote read |
 | `patrek-of-kings-mountain` | 57 / 321, Jon X: Axell Florent, "Ser Patrek feels he would have made a better match"     | 316, Jon IX: arrives with Selyse, no quoted naming read      |
 | `gerrick-kingsblood`       | 57 / 341, Jon XIII: Axell Florent, "Gerrick of House Redbeard, King of the Wildlings."   | 330, Jon XII: crosses the Wall, no quoted naming read        |
+| `jack-bulwer`              | 54 / 300, Jon VI: filed with the Night's Watch ranks (#2508), First Ranger from 300      | 231: a bit part (season-5 Wall inventory)                    |
 
 - **Wun Weg Wun Dar Wun**: giant brought to Castle Black by Jon Snow, Wildlings,
   alive. The show shows him from "Hardhome" (48) to "Battle of the Bastards"
@@ -69,6 +70,12 @@ only orders it. Each has its own drawing (#1948, below), and is `pending` →
   Wikipedia's Jon Snow page.
 - **Gerrick Kingsblood**: wildling hailed by Queen Selyse as King of the
   Wildlings, Wildlings, alive.
+- **Jack Bulwer**: Black Jack Bulwer, First Ranger of the Night's Watch, alive
+  at 300, `deceased` at 303 (Melisandre I: his head comes back on a spear).
+  Filed with the ranks body (#2508), not by this group; drawn there too. The
+  show has him from episode 38 but no synopsis read gives his name, so the show
+  side stays pending. Its inventory is
+  [game-of-thrones-ranks-nights-watch.md](game-of-thrones-ranks-nights-watch.md).
 
 Italian names are kept by owner ruling (#2111; no Italian Wikipedia section),
 apart from Patrek's and Gerrick's: "Gerrick Sanguereale" is the Italian Game of

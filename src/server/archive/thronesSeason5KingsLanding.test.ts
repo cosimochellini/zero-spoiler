@@ -34,6 +34,8 @@ const RECORDS: {
   { id: 'high-sparrow', episode: 43, chapter: 262 },
   { id: 'osney-kettleblack', episode: 42, chapter: 243, source: 'chapter' },
   { id: 'aurane-waters', episode: 42, chapter: 242, source: 'chapter' },
+  // #2506, filed with the Iron Throne's ranks.
+  { id: 'paxter-redwyne', episode: 42, chapter: 242, source: 'chapter' },
   { id: 'orton-merryweather', episode: 42, chapter: 243, source: 'chapter' },
   { id: 'harys-swyft', episode: 42, chapter: 243, source: 'chapter' },
   { id: 'gyles-rosby', episode: 41, chapter: 233, source: 'chapter' },
@@ -76,6 +78,15 @@ const STEPS: {
     chapter: 243,
     source: 'chapter',
   },
+  // #2506: Kevan's council, in Cersei I of A Dance with Dragons.
+  {
+    id: 'paxter-redwyne',
+    en: 'Master of ships',
+    it: 'Maestro delle navi',
+    episode: 48,
+    chapter: 326,
+    source: 'chapter',
+  },
   {
     id: 'aurane-waters',
     en: 'Fled with the royal fleet',
@@ -102,8 +113,8 @@ const STEPS: {
   },
   {
     id: 'harys-swyft',
-    en: 'Lord treasurer',
-    it: 'Tesoriere',
+    en: 'Master of coin',
+    it: 'Maestro del conio',
     episode: 46,
     chapter: 265,
     source: 'chapter',
@@ -397,7 +408,11 @@ describe('Lancel’s Faith Militant', () => {
   // Both media: the show's Faith Militant in "Sons of the Harpy" (44), the
   // books' Warrior's Sons by Cersei VIII (262).
   const PIN = { episode: 44, chapter: 262 }
-  const AFFILIATION = { en: 'Faith Militant', it: 'Credo Militante' }
+  // Reworded to keep his birth house (#2030).
+  const AFFILIATION = {
+    en: 'Faith Militant, born into House Lannister',
+    it: 'Credo Militante, nato in Casa Lannister',
+  }
 
   it.each(UNITS.flatMap((unit) => LOCALES.map((locale) => ({ unit, locale }))))(
     'joins it by $unit at its pin, not one before, in $locale',

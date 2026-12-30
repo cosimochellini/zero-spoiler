@@ -13,7 +13,12 @@ import {
   useT,
 } from './LocaleContext'
 import { LocaleProvider } from './LocaleProvider'
-import type { CommonKey, SeriesCopies, TranslationKey } from './types'
+import type {
+  CommonKey,
+  SeriesCopies,
+  SeriesSlug,
+  TranslationKey,
+} from './types'
 
 /** A part of a Hunter x Hunter page. */
 function HunterPage(): ReactElement {
@@ -161,20 +166,29 @@ describe('useSeriesT', () => {
   })
 
   it('keeps the series’ own keys apart, but the common ones and the ranks page', () => {
-    // The ranks page is both series' (#1442), worded by each in the same
-    // keys, so `PowerBoard` reads them in either copy.
+    // The ranks page is each ranks series' (#1442, #2505), worded by each
+    // in the same keys, so `PowerBoard` reads them in any of their copies.
     type RanksKey = 'character.ranks' | 'nav.ranks' | `ranks.${string}`
+    type Shared<A extends SeriesSlug, B extends SeriesSlug> = Exclude<
+      keyof SeriesCopies[A] & keyof SeriesCopies[B],
+      CommonKey | RanksKey
+    >
 
+    expectTypeOf<Shared<'hunter-x-hunter', 'one-piece'>>().toBeNever()
+    // Game of Thrones words One Piece's "nobody" line too (#2032).
     expectTypeOf<
-      Exclude<
-        keyof SeriesCopies['hunter-x-hunter'] & keyof SeriesCopies['one-piece'],
-        CommonKey | RanksKey
-      >
-    >().toBeNever()
+      Shared<'game-of-thrones', 'one-piece'>
+    >().toEqualTypeOf<'faction.nobody'>()
+    expectTypeOf<Shared<'game-of-thrones', 'hunter-x-hunter'>>().toBeNever()
     expectTypeOf<
       Extract<keyof SeriesCopies['one-piece'], RanksKey>
     >().toEqualTypeOf<
       Extract<keyof SeriesCopies['hunter-x-hunter'], RanksKey>
+    >()
+    expectTypeOf<
+      Extract<keyof SeriesCopies['one-piece'], RanksKey>
+    >().toEqualTypeOf<
+      Extract<keyof SeriesCopies['game-of-thrones'], RanksKey>
     >()
   })
 })
