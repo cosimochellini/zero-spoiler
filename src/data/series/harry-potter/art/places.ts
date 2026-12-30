@@ -81,8 +81,8 @@ export const PLACE_DRAWINGS = {
       role: 'ambient',
     },
   ],
-  // The pub's hanging sign, a cauldron with a leak, over its small dark
-  // door: chapter 5, film 1, episode 1.
+  // A hanging sign with what the pub is named for, a cauldron with a leak:
+  // chapter 5, film 1, episode 1.
   'leaky-cauldron': [
     { d: 'M24 24 V176 M18 24 H30' },
     { d: 'M24 38 H128 M24 58 Q44 56 50 38', role: 'soft' },

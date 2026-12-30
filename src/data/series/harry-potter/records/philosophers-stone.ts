@@ -1201,10 +1201,7 @@ export const PHILOSOPHERS_STONE_PLACES: Record<
   'diagon-alley': {
     form: 'street',
     region: 'london',
-    landmark: {
-      en: 'The crooked shop fronts',
-      it: 'Le facciate storte dei negozi',
-    },
+    landmark: { en: 'The cobbled street', it: 'La strada acciottolata' },
     log: {
       en: 'Harry buys what he needs for his first year here, a wand included.',
       it: 'Harry compra qui quello che serve per il primo anno, bacchetta compresa.',
@@ -1214,7 +1211,10 @@ export const PHILOSOPHERS_STONE_PLACES: Record<
   'leaky-cauldron': {
     form: 'pub',
     region: 'london',
-    landmark: { en: 'The sign with a cauldron', it: 'L’insegna con il paiolo' },
+    landmark: {
+      en: 'The pub that Muggles walk past',
+      it: 'Il pub che i babbani non notano',
+    },
     log: {
       en: 'The customers recognise Harry and want to shake his hand.',
       it: 'I clienti riconoscono Harry e vogliono stringergli la mano.',
