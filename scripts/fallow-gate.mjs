@@ -108,8 +108,8 @@ if (newer.length > 0) {
  * @param {string[]} args The arguments after the binary.
  * @param {'inherit' | 'pipe'} [stdout] Where its report goes: this gate's
  *   output, or the result.
- * @returns {{ status: number, report: string }} fallow's exit status, and its
- *   report when piped.
+ * @returns {{ status: number, report: null | string }} fallow's exit status,
+ *   and its report when piped.
  */
 function run(args, stdout = 'inherit') {
   const child = spawnSync(command, args, {
@@ -135,7 +135,7 @@ function run(args, stdout = 'inherit') {
     process.exit(3)
   }
 
-  return { status: child.status ?? 3, report: child.stdout ?? '' }
+  return { status: child.status, report: child.stdout }
 }
 
 /**

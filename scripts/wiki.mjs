@@ -277,6 +277,17 @@ function isCompleteBatch(answer) {
 }
 
 /**
+ * A page's wikitext, under the key either format version of the API uses.
+ * @param {object | undefined} page A page as the API answers it.
+ * @returns {string | undefined} The text; undefined for a missing page.
+ */
+export function wikitextOf(page) {
+  const slot = page?.revisions?.[0]?.slots?.main
+
+  return slot?.content ?? slot?.['*']
+}
+
+/**
  * One chapter page as a (chapter, wikitext) pair, or nothing for a page the
  * API does not know.
  * @param {ChapterPage} page The page.
@@ -285,7 +296,7 @@ function isCompleteBatch(answer) {
  */
 export function textOf(page, titles) {
   const chapter = titles.get(page.title)
-  const text = page.revisions?.[0]?.slots?.main?.['*']
+  const text = wikitextOf(page)
 
   return text === undefined || chapter === undefined ? [] : [[chapter, text]]
 }
@@ -328,7 +339,7 @@ export async function italianPages(titles, wiki) {
 
   return new Map(
     pages.flatMap(([asked, page]) => {
-      const wikitext = page.revisions?.[0]?.slots?.main?.['*']
+      const wikitext = wikitextOf(page)
 
       return wikitext === undefined ?
           []

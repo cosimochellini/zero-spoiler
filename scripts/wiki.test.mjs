@@ -27,6 +27,7 @@ import {
   printPairs,
   textOf,
   wikiOf,
+  wikitextOf,
 } from './wiki.mjs'
 
 // Cache pacing and retry delays need no wall-clock time in unit tests.
@@ -134,6 +135,24 @@ describe('the wiki cache', () => {
       'Luffy: the API did not answer with JSON',
     )
   })
+})
+
+describe('a page’s wikitext', () => {
+  it.each([
+    ['format version 1', { '*': 'text' }, 'text'],
+    ['format version 2', { content: 'text' }, 'text'],
+    ['an empty page', { '*': '' }, ''],
+    ['a slot with no text', {}, undefined],
+  ])('reads %s', (_, main, text) => {
+    expect(wikitextOf({ revisions: [{ slots: { main } }] })).toBe(text)
+  })
+
+  it.each([undefined, {}, { revisions: [] }, { revisions: [{}] }])(
+    'has none for a missing page: %j',
+    (page) => {
+      expect(wikitextOf(page)).toBeUndefined()
+    },
+  )
 })
 
 describe('a chapter page', () => {
