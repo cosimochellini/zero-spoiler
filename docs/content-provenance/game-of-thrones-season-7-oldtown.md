@@ -100,8 +100,8 @@ episode, show only.
   Winterfell and the North (#2561).
 - **Rhaegar Targaryen**, only mentioned in Oldtown (65), first seen at
   Winterfell (67): Winterfell and the North (#2561).
-- **Lyanna Stark**, only mentioned in Oldtown (65), first seen at Winterfell
-  (67): Winterfell and the North (#2561).
+- **Lyanna Stark**, only mentioned in Oldtown (65), seen in visions since season
+  6 (52) and pending since then: Winterfell and the North (#2561).
 - Little Sam at Winterfell (67) is in that episode's cast list, not its
   synopsis; he is omitted above.
 - **Jorah Mormont's** return to Daenerys (63 onward) is Dragonstone's (#2555)
