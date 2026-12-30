@@ -217,14 +217,17 @@ const STATUS_STEPS: {
 const UNITS: Unit[] = ['episode', 'chapter']
 
 /**
- * The records with a stage: Doran's pact (`STAGES` below), and the show's
+ * The records with a stage: Doran's pact (`STAGES` below), the show's
  * three deaths in "The Red Woman" (51), the sixth stage's, which
- * `thronesSeason6Dorne.test.ts` pins (#1962).
+ * `thronesSeason6Dorne.test.ts` pins (#1962), and Obara's in "Stormborn"
+ * (62), the seventh stage's, which `thronesSeason7Pins.test.ts` pins
+ * (#2550).
  */
 const STAGED = new Set<string>([
   'doran-martell',
   'areo-hotah',
   'trystane-martell',
+  'obara-sand',
 ])
 
 /** The fifth stage's last episode and chapter (#1834). */

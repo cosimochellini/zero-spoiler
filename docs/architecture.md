@@ -807,6 +807,10 @@ its only unfiled named newcomer, stays pending: no page read shows his name said
 aloud or in a caption. Its inventory is
 `docs/content-provenance/game-of-thrones-season-7-kings-landing.md`.
 
+Its sweep (#2550) adds season-7 steps, the show's alone, to 23 characters filed
+earlier, with drawing stages for Obara's death (62) and Randyll's (65). Their
+faction tags wait for the stage's factions child (#2573).
+
 Its Winterfell and North group (#2561) files Ned Umber at 61, where Jon calls
 him forward to swear fealty, and Lyanna Stark and Rhaegar Targaryen at 67, where
 Bran names them both as Jon's parents and sees their wedding. Each shows the
@@ -1404,11 +1408,11 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Bodies of power        | 4, with 27 seats                                                                        |
 | Places                 | 138                                                                                     |
 | Saga modules           | 7                                                                                       |
-| Line drawings          | 504, one per record and 7 for the seasons' headings, plus 307 redrawings of 218 records |
+| Line drawings          | 504, one per record and 7 for the seasons' headings, plus 309 redrawings of 220 records |
 | Chronicle stories      | 3091, for 338 characters                                                                |
-| Dated timelines        | 1731                                                                                    |
-| Affiliation steps      | 425                                                                                     |
-| Status steps           | 658                                                                                     |
+| Dated timelines        | 1735                                                                                    |
+| Affiliation steps      | 428                                                                                     |
+| Status steps           | 662                                                                                     |
 | Later visits to places | 53                                                                                      |
 
 <!-- End of the generated counts. -->

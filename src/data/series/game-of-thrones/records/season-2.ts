@@ -2348,6 +2348,29 @@ export const season2: ThronesSaga = {
             en: 'Come to Jaime Lannister, saying she has found Sansa Stark',
           },
         },
+        // Stage 7 (#2550), the show's alone: she is at Winterfell as Sansa's
+        // sworn shield, "Dragonstone" (episode 61), and Sansa sends her to
+        // King's Landing in her place, "Beyond the Wall" (episode 66).
+        // Chapter 344 only orders both.
+        {
+          episode: 61,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Spada giurata di Sansa Stark, a Grande Inverno',
+            en: 'Sworn sword of Sansa Stark, at Winterfell',
+          },
+        },
+        // Stage 7 (#2550), the show's alone, as above.
+        {
+          episode: 66,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Spada giurata di Sansa Stark, mandata al suo posto ad Approdo del Re',
+            en: 'Sworn sword of Sansa Stark, sent to King’s Landing in her place',
+          },
+        },
       ],
       log: {
         it: 'Vince il torneo di re Renly battendo Loras Tyrell, e come ricompensa chiede un posto nella sua guardia.',
@@ -2626,17 +2649,45 @@ export const season2: ThronesSaga = {
             en: 'Lord of Horn Hill and master of laws',
           },
         },
+        // Stage 7 (#2550), the show's alone: he leads the Lannister and Tarly
+        // forces on Highgarden with Jaime, "The Queen's Justice" (episode
+        // 63). Chapter 344 only orders it, and his affiliation below.
+        {
+          episode: 63,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Lord di Collina del Corno, in marcia con l’esercito Lannister',
+            en: 'Lord of Horn Hill, marching with the Lannister army',
+          },
+        },
       ],
       log: {
         it: 'È il padre di Samwell Tarly, il suo primogenito. Lo ha costretto a scegliere tra i Guardiani della notte e la morte, perché Collina del Corno andasse a un figlio minore. Sam ha scelto la Barriera.',
         en: 'He is the father of Samwell Tarly, his eldest son. He made Sam choose between the Night’s Watch and death, so that Horn Hill would go to a younger son. Sam chose the Wall.',
       },
-      status: [{ episode: 56, chapter: 96, value: 'alive' }],
+      status: [
+        { episode: 56, chapter: 96, value: 'alive' },
+        // Stage 7 (#2550), the show's alone: Drogon burns him on Daenerys's
+        // order, "Eastwatch" (episode 65). Chapter 344 only orders it.
+        { episode: 65, chapter: 344, source: 'episode', value: 'deceased' },
+      ],
       affiliation: [
         {
           episode: 56,
           chapter: 96,
           value: { it: 'Casa Tarly', en: 'House Tarly' },
+        },
+        // Stage 7 (#2550), the show's alone: see his role. Untagged, as the
+        // step before it; any tag is the stage's factions child's (#2573).
+        {
+          episode: 63,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Casa Tarly, schierata con la regina Cersei',
+            en: 'House Tarly, fighting for Queen Cersei',
+          },
         },
       ],
     },
@@ -3132,6 +3183,18 @@ export const season2: ThronesSaga = {
             en: 'Ironborn captain, allied with Daenerys Targaryen',
           },
         },
+        // Stage 7 (#2550), the show's alone, with her status: Euron takes her
+        // captive at sea, "Stormborn" (episode 62). Chapter 344 only orders
+        // both.
+        {
+          episode: 62,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Capitana degli uomini di ferro, prigioniera dello zio Euron',
+            en: 'Ironborn captain, her uncle Euron’s captive',
+          },
+        },
       ],
       log: {
         it: 'Incontra Theon al suo ritorno senza dirgli chi è, e cavalca con lui fino a Pyke. Lì il padre mostra di fidarsi più di lei che del figlio.',
@@ -3142,6 +3205,8 @@ export const season2: ThronesSaga = {
         // Stage 6 (#1949), books only: held by Stannis from The King's Prize
         // (chapter 314), as her role says.
         { episode: 57, chapter: 314, source: 'chapter', value: 'captured' },
+        // Stage 7 (#2550), the show's alone: see her role.
+        { episode: 62, chapter: 344, source: 'episode', value: 'captured' },
       ],
       affiliation: [
         {
@@ -3880,6 +3945,28 @@ export const season2: ThronesSaga = {
             en: 'Craster’s daughter, in Oldtown with Samwell Tarly',
           },
         },
+        // Stage 7 (#2550), the show's alone: she leaves the Citadel with Sam,
+        // "Eastwatch" (episode 65), and comes to Winterfell with him, "The
+        // Dragon and the Wolf" (episode 67). Chapter 344 only orders both.
+        {
+          episode: 65,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Figlia di Craster, partita da Vecchia Città con Samwell Tarly',
+            en: 'Craster’s daughter, gone from Oldtown with Samwell Tarly',
+          },
+        },
+        // Stage 7 (#2550), the show's alone, as above.
+        {
+          episode: 67,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Figlia di Craster, a Grande Inverno con Samwell Tarly',
+            en: 'Craster’s daughter, at Winterfell with Samwell Tarly',
+          },
+        },
       ],
       log: {
         it: 'È incinta e ha paura di cosa farà Craster se nascerà un maschio. Chiede ai Guardiani della notte di portarla via, ma la spedizione riparte senza di lei.',
@@ -4260,7 +4347,25 @@ export const season2: ThronesSaga = {
     'viserion': {
       relationships: season2Relationships.viserion,
       chronicle: season2Chronicles.viserion,
-      role: { it: 'Drago di Daenerys', en: 'Daenerys’s dragon' },
+      role: [
+        {
+          episode: 41,
+          chapter: 86,
+          value: { it: 'Drago di Daenerys', en: 'Daenerys’s dragon' },
+        },
+        // Stage 7 (#2550), the show's alone, with his death: the Night King
+        // kills him beyond the Wall and raises him from the dead, "Beyond the
+        // Wall" (episode 66). Chapter 344 only orders it.
+        {
+          episode: 66,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Drago di Daenerys, rianimato dal Re della Notte',
+            en: 'Daenerys’s dragon, raised from the dead by the Night King',
+          },
+        },
+      ],
       log: {
         it: 'È uno dei tre draghi nati dalle uova di Daenerys nella pira funeraria di Drogo.',
         en: 'He is one of the three dragons hatched from Daenerys’s eggs in Drogo’s funeral pyre.',
