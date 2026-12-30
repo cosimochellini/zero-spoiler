@@ -140,7 +140,7 @@ export const season1Chronicles = {
       },
     ),
     inBoth(
-      [10, 73, 'fire-and-blood'],
+      [10, 73],
       { it: 'Fuoco e sangue', en: 'Fire and blood' },
       {
         it: 'Il figlio è morto e Daenerys ha soffocato con le proprie mani [[drogo|Drogo]], rimasto vivo ma vuoto. Gli prepara la pira funebre. Fa mettere sulla pira le sue tre uova di drago e ci fa legare [[mirri-maz-duur|Mirri Maz Duur]]. [[jorah-mormont|Ser Jorah]], che teme che voglia morire, la supplica di non farlo. Lei accende la pira ed entra tra le fiamme. All’alba il fuoco si spegne, e Daenerys siede illesa tra le ceneri con tre draghi appena nati. Jorah e i cavalieri rimasti si inginocchiano davanti a lei.',
@@ -892,7 +892,7 @@ export const season1Chronicles = {
       },
     ),
     inBoth(
-      [10, 73, 'fire-and-blood'],
+      [10, 73],
       { it: 'In ginocchio', en: 'On his knees' },
       {
         it: '[[daenerys-targaryen|Daenerys]] prepara la pira di [[drogo|khal Drogo]] e ordina a Jorah di legarci [[mirri-maz-duur|Mirri Maz Duur]]. Jorah teme che lei voglia morire tra le fiamme e la supplica di non farlo. Daenerys accende la pira ed entra nel fuoco. Quando all’alba il fuoco si spegne, Jorah la trova illesa tra le ceneri con tre draghi appena nati, e si inginocchia davanti a lei.',
@@ -4195,7 +4195,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [10, 70, 'acting-hand-of-the-king'],
+      [10, 70],
       {
         it: 'Primo Cavaliere in vece del padre',
         en: 'Acting Hand of the King',
@@ -4206,7 +4206,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [10, 70, 'sent-to-court'],
+      [10, 70],
       { it: 'Mandato a corte', en: 'Sent to court' },
       {
         it: 'Arriva la notizia che [[robb-stark|Robb Stark]] ha fatto prigioniero in battaglia [[jaime-lannister|Jaime]]. Il padre di Tyrion, [[tywin-lannister|Tywin]], nominato Primo Cavaliere dal nuovo re, manda Tyrion ad Approdo del Re a fare le sue veci, e a tenere a freno la sorella [[cersei-lannister|Cersei]] e suo figlio [[joffrey-baratheon|Joffrey]]. Tywin gli proibisce di portare a corte la sua puttana. Tyrion porta con sé [[shae|Shae]] lo stesso. Tyrion viene a sapere che il padre aveva messo lui e i clan nell’avanguardia alla Forca Verde sperando che cedessero e trascinassero gli Stark in una trappola, e che tenendo la posizione ha mandato all’aria il piano.',
@@ -5467,7 +5467,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [10, 70, 'acting-hand-of-the-king'],
+      [10, 70],
       { it: 'Un Primo Cavaliere al suo posto', en: 'A Hand in his place' },
       {
         it: '[[robb-stark|Robb Stark]] ha fatto prigioniero in battaglia il figlio maggiore di Tywin, [[jaime-lannister|Jaime]]. Tywin, che il nuovo re [[joffrey-baratheon|Joffrey]] ha nominato Primo Cavaliere, tiene consiglio con il fratello [[kevan-lannister|Kevan]] e i suoi comandanti. Manda il figlio minore [[tyrion-lannister|Tyrion]] ad Approdo del Re a fare le sue veci come Primo Cavaliere, e a tenere a freno sua figlia [[cersei-lannister|Cersei]] e il figlio di lei. Proibisce a Tyrion di portare a corte la sua puttana.',
@@ -5475,7 +5475,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [10, 70, 'sent-to-court'],
+      [10, 70],
       { it: 'La trappola fallita', en: 'The trap that failed' },
       {
         it: '[[robb-stark|Robb Stark]] ha fatto prigioniero in battaglia il figlio maggiore di Tywin, [[jaime-lannister|Jaime]]. Tywin, che il nuovo re [[joffrey-baratheon|Joffrey]] ha nominato Primo Cavaliere, tiene consiglio con il fratello [[kevan-lannister|Kevan]] e i suoi comandanti. Manda il figlio minore [[tyrion-lannister|Tyrion]] ad Approdo del Re a fare le sue veci come Primo Cavaliere, e a tenere a freno sua figlia [[cersei-lannister|Cersei]] e il figlio di lei. Proibisce a Tyrion di portare a corte la sua puttana. Tywin aveva messo Tyrion e i clan nell’avanguardia alla Forca Verde sperando che cedessero e trascinassero gli Stark in una trappola. Tyrion ha tenuto la posizione, e il piano è fallito.',
@@ -15907,7 +15907,7 @@ export const season1Chronicles = {
       },
     ),
     inBoth(
-      [8, 54, 'calling-the-banners'],
+      [8, 54],
       { it: 'La chiamata alle armi', en: 'Calling the banners' },
       {
         it: 'Quando arriva la notizia che [[eddard-stark|Eddard]] è stato arrestato nella capitale, Robb chiama a raccolta i vessilli del padre e i lord del Nord si radunano a Grande Inverno. [[greatjon-umber|Greatjon Umber]] pretende il comando e mette mano all’acciaio alla tavola di Robb. Il meta-lupo di Robb, [[grey-wind|Vento Grigio]], getta a terra il Greatjon e gli stacca due dita con un morso. Il Greatjon ride e da allora segue Robb. Robb lascia a Grande Inverno [[bran-stark|Bran]] e il fratellino [[rickon-stark|Rickon]], che è convinto che chi parte non torni più, e marcia verso sud.',
@@ -16257,7 +16257,7 @@ export const season1Chronicles = {
       },
     ),
     inBoth(
-      [8, 54, 'calling-the-banners'],
+      [8, 54],
       { it: 'Due dita', en: 'Two fingers' },
       {
         it: 'Quando [[robb-stark|Robb]] chiama a raccolta i vessilli del padre, Vento Grigio gli resta accanto mentre i lord del Nord si radunano a Grande Inverno. Alla tavola di Robb [[greatjon-umber|Greatjon Umber]] lo sfida e mette mano all’acciaio. Vento Grigio balza addosso al Greatjon, lo getta a terra e gli stacca due dita con un morso. Il Greatjon ci ride sopra e accetta il comando di Robb, che marcia verso sud con il suo meta-lupo.',

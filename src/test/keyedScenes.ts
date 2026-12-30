@@ -152,13 +152,9 @@ export const KEYED_SCENES: Record<string, Record<string, string>> = {
     'a-knife-to-brans-throat': 'bran-stark theon-greyjoy osha',
     'stripped-of-his-titles': 'gregor-clegane beric-dondarrion',
     'the-poisoned-wine': 'daenerys-targaryen drogo',
-    'calling-the-banners': 'robb-stark grey-wind',
     'armed-with-wood-alone': 'syrio-forel meryn-trant',
     'before-the-great-sept': 'eddard-stark ilyn-payne yoren',
     'longclaw': 'jon-snow aemon',
-    'fire-and-blood': 'daenerys-targaryen jorah-mormont',
     'a-new-lover': 'cersei-lannister lancel-lannister',
-    'acting-hand-of-the-king': 'tyrion-lannister tywin-lannister',
-    'sent-to-court': 'tyrion-lannister tywin-lannister',
   },
 }
