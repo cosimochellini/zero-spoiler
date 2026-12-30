@@ -247,8 +247,9 @@ const PERSON: Stroke[] = [
  * #1960). So every sixth-stage record has its own drawing. The seventh
  * stage's Winterfell and North cast (#2561) is drawn in `north.ts` by
  * #2562; its war in the south cast (#2570) shows `PERSON` until #2571
- * draws it (#2553). The houses and sworn bodies filed as factions (#2024)
- * are drawn in `factions.ts`.
+ * draws it (#2553), and so do the named corpses of #2601, Weyland until
+ * #2565 and Sally until #2568. The houses and sworn bodies filed as
+ * factions (#2024) are drawn in `factions.ts`.
  * `satisfies` rather than an annotation, so `ArtId` below stays the literal
  * keys.
  */
@@ -278,6 +279,10 @@ export const DRAWINGS = {
   'daenerys-targaryen': DRAGON_EGG,
   // #2570: the seventh stage's war in the south, until #2571 draws it.
   'dickon-tarly': PERSON,
+  // #2601: the named corpses, Weyland at the Citadel until #2565 draws him,
+  // and Sally, the season-4 farmer's daughter, until #2568 draws her.
+  'weyland': PERSON,
+  'sally': PERSON,
 } satisfies Drawings
 
 /** The drawing a record names, by its own id. */

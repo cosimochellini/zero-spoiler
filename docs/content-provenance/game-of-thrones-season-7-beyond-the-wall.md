@@ -38,13 +38,25 @@ hunt page's participants, and every person those sections link to. "Stormborn"
 (62), "The Queen's Justice" (63) and "The Spoils of War" (64) have no scene at
 the Wall or beyond it.
 
-Counts: 0 filed, 0 pending, the rest omitted or other groups'.
+Counts: 0 filed here, 0 pending, the rest omitted or other groups'. Sally, once
+omitted here, is filed by #2601 at her season-4 gate.
 
 ## Filed
 
-None. Every named character the group's scenes show is filed already, apart from
-Sally (see Omitted). The new faces of the wight hunt, Eastwatch and the Wall's
-fall have no name of their own on the pages read.
+None by this group. Every named character the group's scenes show is filed
+already, Sally included: #2601 files her at her season-4 naming (see below). The
+new faces of the wight hunt, Eastwatch and the Wall's fall have no name of their
+own on the pages read.
+
+- **Sally** (`sally`, show only), filed by #2601 in `season-4.ts` under the
+  owner's ruling of 2026-12-30 that a corpse named on screen counts as a
+  character. Gate **33**, "Breaker of Chains", her father's line "Sally here
+  makes rabbit stew" (Sally page). Her body in "Dragonstone" (61) is her
+  `deceased` step, not her gate: the synopsis names her there in narration only,
+  and no quoted line of 61 read says her name; her page reports Sandor naming
+  her there (that Sally would still be alive), but 33 is the earlier naming.
+  Chapter 344 only orders her. She shows the placeholder bust until this group's
+  drawing child, #2568, draws her, her death included.
 
 ## Pending
 
@@ -74,17 +86,6 @@ None.
   among them the wildling credited only as such. The Brotherhood's other riders
   (61), and the farmer (61; season 4).
 - **Animals with no record:** the wight snow bear (66) and the undead horses.
-- **Sally** ("Breaker of Chains", 33; "Dragonstone", 61). She is the farmer's
-  daughter. Her father names her in his quoted line in season 4 ("Sally here
-  makes rabbit stew", Sally page). In 61 the Brotherhood finds her and her
-  father dead in their house, and the Hound and Thoros bury them. The synopsis
-  names her there in narration only. Her page's season-7 section is empty, and
-  the episode's Quotes give no line from the farmhouse. Her one naming is stage
-  4's, where the Arya and the Hound inventory (#1750) omitted her as a bit part
-  with an owner check. The named-corpse ruling makes her corpse a sighting, but
-  no quoted line of 61 on the pages read says her name, so this stage gives her
-  no gate. Owner check: file her at 33, show only, if the farmer's household
-  should have a record. That gate is the fourth stage's, not this one's.
 - **Only mentioned on the hunt:** Mance Rayder, Jeor Mormont and the mutineers
   of Craster's Keep (66), and the rest of the histories in the synopses and
   notes.

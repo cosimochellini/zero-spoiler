@@ -49,15 +49,17 @@ const RECORDS: {
 
 /**
  * Every season-7 character, across the cast groups (#2552): Winterfell and
- * the North (#2561) and the war in the south (#2570). The Dragonstone, King's
- * Landing and Beyond the Wall groups file none. A group that files a
- * character adds it here; #2601 (Weyland and Sally) will extend it.
+ * the North (#2561), the war in the south (#2570) and Weyland, the named
+ * corpse of the Citadel (#2601). The Dragonstone, King's Landing and Beyond
+ * the Wall groups file none. A group that files a character adds it here.
+ * Sally (#2601) is filed in season 4, so she is not in this list.
  */
 const SEASON_7_CHARACTERS = [
   'dickon-tarly',
   'lyanna-stark',
   'ned-umber',
   'rhaegar-targaryen',
+  'weyland',
 ]
 
 /** The chapter that only orders every season-7 record (#852, #2548). */

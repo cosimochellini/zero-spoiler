@@ -47,4 +47,8 @@ export const THRONES_STAGE_4_KEPT = {
   'mag-the-mighty': 'Mag il Possente',
   'coldhands': 'Manifredde',
   'three-eyed-crow': 'Corvo con tre occhi',
+  // #2601, the farmer's daughter of "Breaker of Chains", filed for her
+  // season-7 corpse. No Italian page or section: Italian Wikipedia's
+  // season-4 cast list writes the name as it is.
+  'sally': 'Sally',
 }
