@@ -368,7 +368,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [34, 201, 'the-great-pyramid'],
+      [34, 201],
       { it: 'La Grande Piramide', en: 'The Great Pyramid' },
       {
         it: 'Daenerys manda [[grey-worm|Verme Grigio]] e alcuni Immacolati dentro Meereen travestiti da schiavi, per convincere gli schiavi della città a ribellarsi ai padroni. Portano armi in un recinto di schiavi e dicono loro che solo loro stessi possono liberarsi. La rivolta riesce, e la città è sua. Daenerys fa crocifiggere centosessantatré Grandi Padroni, uno per ogni bambino schiavo inchiodato lungo la strada. [[barristan-selmy|Ser Barristan]] le consiglia di rispondere a volte all’ingiustizia con la pietà, ma lei sceglie la giustizia. Dalla cima della Grande Piramide sente le grida dei padroni, mentre l’arpia d’oro della città è coperta dallo stendardo dei Targaryen. Ora ha preso tutte e tre le città della Baia degli Schiavisti.',
@@ -424,7 +424,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [38, 215, 'the-envoy-from-astapor'],
+      [38, 215],
       { it: 'L’inviato di Astapor', en: 'The envoy from Astapor' },
       {
         it: 'Meereen è di Daenerys: gli uomini che ha mandato nelle fogne hanno aperto le porte. Un inviato di Astapor le dice che là ora regna un ex macellaio, che si dice re in nome di lei, vuole sposarla e addestra nuovi schiavi come Immacolati. Daenerys manda a chiamare [[jorah-mormont|ser Jorah]] e [[barristan-selmy|ser Barristan]], tornati vivi dalle fogne. Barristan le rivela che il padre di lei era pazzo, e che [[viserys-targaryen|Viserys]], già da bambino, somigliava al padre più che a Rhaegar. Daenerys perdona Barristan, che le giura la propria spada. Jorah non chiede perdono, così lei lo esilia, minacciando di farlo uccidere se lo rivedrà. [[daario-naharis|Daario]] le dice che avrebbe dovuto tenere Jorah vicino o farlo uccidere. Daenerys decide di restare a Meereen e governare come regina.',
@@ -2152,7 +2152,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [39, 199, 'the-stair'],
+      [39, 199],
       { it: 'La scala', en: 'The stair' },
       {
         it: '[[donal-noye|Donal Noye]] e Jon fortificano Castello Nero come possono contro i predoni di [[styr|Styr]], che arrivano da sud. Quando i Thenn attaccano molti difensori muoiono, e Jon tira frecce da un tetto. Ha [[ygritte|Ygritte]] sotto tiro, ma non riesce a scoccare. Noye fa saltare i barili che aveva sistemato lungo la parte bassa della scala, e la scala e un pezzo della Barriera crollano sul Magnar e sui suoi uomini. Dopo, Jon trova Ygritte trafitta al petto da un dardo di balestra scoccato da qualcun altro, e Ygritte gli muore tra le braccia.',
@@ -2160,7 +2160,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [39, 213, 'the-ice-cell'],
+      [39, 213],
       { it: 'La cella di ghiaccio', en: 'The ice cell' },
       {
         it: 'I confratelli distruggono la grande testuggine sotto cui avanzano i predoni di [[mance-rayder|Mance]]. Jon viene tirato giù dal letto da alcuni uomini del Forte Orientale e portato davanti ad [[alliser-thorne|Alliser Thorne]] e a [[janos-slynt|Janos Slynt]]. I due accusano Jon di essere un voltagabbana e uno spergiuro, e usano il prigioniero [[lord-of-bones|Lord delle Ossa]] a sostegno dell’accusa. Maestro [[aemon|Aemon]] non riesce a far cambiare idea a Janos. Janos, contento di punire un figlio di [[eddard-stark|Ned Stark]], fa gettare Jon in una cella di ghiaccio.',
@@ -6713,7 +6713,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [32, 204, 'the-pigeon-pie'],
+      [32, 204],
       { it: 'Il pasticcio di piccione', en: 'The pigeon pie' },
       {
         it: 'Joffrey sposa [[margaery-tyrell|Margaery Tyrell]] nel Grande Tempio di Baelor. Al banchetto fa chiamare due nani giostratori, poi ordina a [[tyrion-lannister|Tyrion]] di battersi con loro come campione del re. Quando Tyrion rifiuta, Joffrey gli rovescia in testa una coppa di vino e lo nomina suo coppiere. Fa portare il nuovo spadone di [[ilyn-payne|ser Ilyn]] per tagliare il pasticcio di piccione, mangia dalla fetta di Tyrion e chiede altro vino. Poi comincia a tossire e si artiglia la gola. [[olenna-tyrell|Lady Olenna]] e Margaery gridano aiuto, ma la Guardia reale non può fare nulla. Ormai nero in volto, Joffrey tende la mano o punta il dito verso Tyrion, e muore.',
@@ -7360,7 +7360,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [34, 201, 'the-great-pyramid'],
+      [34, 201],
       { it: 'Pietà o giustizia', en: 'Mercy or justice' },
       {
         it: 'Dopo che gli uomini di [[grey-worm|Verme Grigio]] hanno sollevato gli schiavi di Meereen e la città è caduta, [[daenerys-targaryen|Daenerys]] fa radunare centosessantatré Grandi Padroni per crocifiggerli, come i bambini schiavi lungo la strada. Barristan le consiglia di rispondere a volte all’ingiustizia con la pietà. Daenerys sceglie invece la giustizia, e i padroni vengono crocifissi mentre lo stendardo dei Targaryen copre l’arpia d’oro sulla Grande Piramide.',
@@ -7400,7 +7400,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [38, 215, 'the-envoy-from-astapor'],
+      [38, 215],
       { it: 'Di ritorno dalle fogne', en: 'Back from the sewers' },
       {
         it: 'Barristan e [[jorah-mormont|ser Jorah]] tornano vivi dalle fogne di Meereen, e gli uomini mandati là sotto hanno aperto le porte. [[daenerys-targaryen|Daenerys]] manda a chiamare i due cavalieri. Barristan le racconta cose che lei non ha mai saputo: il padre di lei era pazzo, e [[viserys-targaryen|Viserys]], già da bambino, somigliava al padre più che a Rhaegar. Daenerys perdona Barristan, che giura la propria spada alla causa della regina. Jorah non chiede perdono, e la regina lo esilia, minacciando di farlo uccidere se lo rivedrà.',
@@ -8716,7 +8716,7 @@ export const season1Chronicles = {
     // and the road after it at 40, the episodes that adapt each part. Neither
     // medium says Sandor dies.
     inBooks(
-      [37, 209, 'toward-the-mountains'],
+      [37, 209],
       { it: 'Le tribù delle montagne', en: 'The mountain clans' },
       {
         it: 'Dopo le Torri Gemelle Sandor vuole consegnare [[arya-stark|Arya]] in cambio di un riscatto alla zia di lei, [[lysa-arryn|Lysa]], al Nido dell’Aquila. Per strada trovano un arciere ferito sopravvissuto alle nozze, e Sandor gli concede il dono della pietà. Per settimane lavorano in un villaggio ai piedi delle Montagne della Luna e aiutano a finire una palizzata. Lì vengono a sapere che le tribù delle montagne sono sempre più audaci e ora portano armi d’acciaio. Sandor capisce che non arriveranno mai al Nido dell’Aquila, e torna indietro verso Delta delle Acque, per chiedere il riscatto al [[brynden-tully|Pesce Nero]]. Quando Arya dice a Sandor che dalla battaglia delle Acque Nere ha perso la voglia di combattere, lui ride.',
@@ -8807,7 +8807,7 @@ export const season1Chronicles = {
       },
     ),
     inBooks(
-      [39, 213, 'the-ice-cell'],
+      [39, 213],
       { it: 'L’accusa contro Jon', en: 'The charge against Jon' },
       {
         it: 'Janos Slynt è arrivato alla Barriera e ha trovato un amico in [[alliser-thorne|Alliser Thorne]]. Alcuni uomini del Forte Orientale trascinano [[jon-snow|Jon]] davanti a loro due, che accusano Jon di essere un voltagabbana e uno spergiuro e usano il prigioniero [[lord-of-bones|Lord delle Ossa]] a sostegno dell’accusa. Maestro [[aemon|Aemon]] non riesce a smuovere Janos. Janos, un tempo comandante della Guardia cittadina di Approdo del Re, si gode l’occasione di punire un figlio di [[eddard-stark|Ned Stark]], e fa gettare Jon in una cella di ghiaccio.',
@@ -11011,7 +11011,7 @@ export const season1Chronicles = {
       },
     ),
     onScreen(
-      [35, 240, 'the-road-north'],
+      [35, 240],
       { it: 'Non solo vino', en: 'More than wine' },
       {
         it: 'In viaggio con [[brienne-of-tarth|Brienne]] verso il Castello Nero, Podrick non sa governare il cavallo e brucia il coniglio che sta cucinando. Brienne si offre di scioglierlo dal giuramento, ma Pod resta. Quando lei gli chiede che cosa facesse per [[tyrion-lannister|Tyrion]], Pod risponde che per lo più versava il vino a Tyrion, e poi che ha ucciso [[mandon-moore|ser Mandon Moore]] della Guardia reale, piantandogli una lancia nella testa mentre ser Mandon cercava di uccidere Tyrion nella battaglia delle Acque Nere. Brienne lascia che Pod la aiuti a togliersi l’armatura.',
@@ -13253,7 +13253,7 @@ export const season1Chronicles = {
     // which adapts its dying man, and Arya XIII (218) twice, the inn at 31
     // and the road after it at 40, the episodes that adapt each part.
     inBooks(
-      [37, 209, 'toward-the-mountains'],
+      [37, 209],
       { it: 'Verso le montagne', en: 'Toward the mountains' },
       {
         it: 'Ogni notte Arya sogna di correre con un branco di lupi; di giorno è ancora prigioniera del [[sandor-clegane|Mastino]]. Ora lui vuole consegnarla in cambio di un riscatto alla zia di lei, [[lysa-arryn|Lysa]], al Nido dell’Aquila. In un sogno Arya trova il corpo di sua madre nel fiume e lo trascina a riva. Per strada trovano un arciere ferito alle Torri Gemelle, e il Mastino gli concede il dono della pietà. Lavorando in un villaggio ai piedi delle Montagne della Luna, scoprono che le tribù delle montagne, più audaci, ora portano l’acciaio. Il Mastino capisce che non arriveranno mai al Nido dell’Aquila, e torna indietro per chiedere il riscatto al [[brynden-tully|Pesce Nero]], a Delta delle Acque. Arya dice al Mastino che dalla battaglia delle Acque Nere ha perso la voglia di combattere. Il Mastino ride.',
@@ -16637,7 +16637,7 @@ export const season1Chronicles = {
     // crown legitimises Ramsay; episode 38, the show's legitimisation, orders
     // it, as it orders Ramsay's role step.
     inBooks(
-      [38, 216, 'a-girl-for-the-dreadfort'],
+      [38, 216],
       { it: 'Una ragazza per Forte Terrore', en: 'A girl for the Dreadfort' },
       {
         it: 'Ad Approdo del Re, re [[tommen-baratheon|Tommen]] firma i documenti che [[kevan-lannister|ser Kevan]] porta davanti al Concilio ristretto. Con questi la corona nomina Roose Bolton Protettore del Nord e legittima il figlio bastardo di Roose, [[ramsay-snow|Ramsay Snow]]. [[steelshanks-walton|Walton Gambe d’Acciaio]], uomo di Roose, si prepara a lasciare la città con i propri soldati e con una ragazza che dice di essere [[arya-stark|Arya Stark]], da presentare a Roose e a Ramsay a Forte Terrore. [[jaime-lannister|Jaime]] è quasi certo che non sia la vera Arya, ma una ragazza del Nord trovata da [[tywin-lannister|lord Tywin]].',

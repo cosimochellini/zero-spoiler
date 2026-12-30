@@ -345,36 +345,6 @@ describe('an arc page’s stories', () => {
     },
   )
 
-  // Stage 4 (#2530).
-  it.each([
-    ['en', 35, ['The road north', 'More than wine']],
-    ['it', 35, ['La strada verso nord', 'Non solo vino']],
-    ['en', 213, ['The ice cell', 'The charge against Jon']],
-    ['it', 213, ['La cella di ghiaccio', 'L’accusa contro Jon']],
-  ] as const)(
-    'tells a season 4 scene two chronicles title apart once (%s, %s)',
-    (locale, count, [shown, other]) => {
-      // The gates already filed: episode 35, "First of His Name", where Pod
-      // tells Brienne on the road that he killed Ser Mandon Moore (the
-      // show's telling), and chapter 213, chapter 69 of A Storm of Swords,
-      // where Janos Slynt has Jon thrown into an ice cell (the books'). The
-      // first filed telling is shown, with both subjects.
-      const [at, tellers] =
-        count === 35 ?
-          [episode, ['brienne-of-tarth', 'podrick-payne']]
-        : [chapter, ['jon-snow', 'janos-slynt']]
-      const stories = thronesStories('season-4', at(count), locale)
-
-      expect(subjectsOf(titled(stories, shown))).toStrictEqual([tellers])
-      expect(toldBy(titled(stories, other), tellers[1] ?? '')).toStrictEqual([])
-      // One unit before, the scene is not told.
-      const before = thronesStories('season-4', at(count - 1), locale)
-
-      expect(before).not.toStrictEqual([])
-      expect(titled(before, shown)).toStrictEqual([])
-    },
-  )
-
   it('keeps a keyed event and its new face covered until its gate', () => {
     // Episode 8 and chapter 17 (Hunter x Hunter Wiki, Bendot): Tonpa gives up
     // against him. Tonpa's telling is shown; Bendot first appears there.
