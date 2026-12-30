@@ -929,9 +929,9 @@ const SUNBURST_LETTER: Stroke[] = [
  * chained to one ring, and below it the sword he draws as he kneels to Jon
  * and swears fealty to the Starks again in "Dragonstone" (episode 61). The
  * show's alone. The sigil is the show's, not the books' giant in chains,
- * and it is not Greatjon's hanging chains: the shield carries it, and the
- * sword is short, a boy's. The side that turns away is hatched; the accent
- * is the ring.
+ * and it is not Greatjon's hanging chains: the shield carries it. The sword's
+ * size and shape are drawn by eye. The side that turns away is hatched;
+ * the accent is the ring, enlarged to read at 56 px.
  */
 const UMBER_OATH: Stroke[] = [
   { d: 'M40 30 Q80 22 116 30 V84 Q114 114 78 138 Q42 114 40 84 Z' },
@@ -944,15 +944,15 @@ const UMBER_OATH: Stroke[] = [
     d: 'M118 46 l4 -4 M118 62 l4 -4 M118 78 l4 -4 M116 96 l4 -4 M110 112 l4 -4 M100 126 l4 -4',
     role: 'ambient',
   },
-  { d: circle(78, 82, 6), role: 'accent' },
+  { d: circle(78, 82, 9), role: 'accent' },
   {
-    d: `${circle(72, 76, 2.5)} ${circle(67, 71, 2.5)} ${circle(84, 76, 2.5)} ${circle(89, 71, 2.5)} ${circle(72, 88, 2.5)} ${circle(67, 93, 2.5)} ${circle(84, 88, 2.5)} ${circle(89, 93, 2.5)}`,
+    d: `${circle(69, 73, 2.5)} ${circle(64, 68, 2.5)} ${circle(87, 73, 2.5)} ${circle(92, 68, 2.5)} ${circle(69, 91, 2.5)} ${circle(64, 96, 2.5)} ${circle(87, 91, 2.5)} ${circle(92, 96, 2.5)}`,
   },
   {
-    d: 'M65 69 a6 6 0 1 0 -8 -8 M91 69 a6 6 0 1 1 8 -8 M65 95 a6 6 0 1 1 -8 8 M91 95 a6 6 0 1 0 8 8',
+    d: 'M62 66 a6 6 0 1 0 -8 -8 M94 66 a6 6 0 1 1 8 -8 M62 98 a6 6 0 1 1 -8 8 M94 98 a6 6 0 1 0 8 8',
   },
   {
-    d: 'M55 59 l-3 -3 M101 59 l3 -3 M55 105 l-3 3 M101 105 l3 3',
+    d: 'M52 56 l-3 -3 M104 56 l3 -3 M52 108 l-3 3 M104 108 l3 3',
     role: 'soft',
   },
   { d: `${circle(30, 152, 4)} M34 150 H44 M34 154 H44` },
@@ -997,12 +997,14 @@ const WINTER_ROSES: Stroke[] = [
 
 /**
  * Rhaegar Targaryen: a portrait with no face, the long silver hair parted
- * at the middle and falling past his shoulders, the high collar of the old
- * Targaryen court and the dragon of his house on his tunic, as he is seen
- * marrying Lyanna in Bran's vision in "The Dragon and the Wolf" (episode
- * 67), his first sight. Littlefinger recalls "that silver hair" in "Sons of
- * the Harpy" (episode 44); the episode's notes say his costume carries the
- * sigil Viserys wore. The show's alone. The dark tunic's sides are
+ * at the middle and falling past his shoulders, a high collar and the dragon
+ * of his house on his tunic, as he is seen marrying Lyanna in Bran's
+ * vision in "The Dragon and the Wolf" (episode 67), his first sight.
+ * Littlefinger recalls "that silver hair" in "Sons of the Harpy" (episode
+ * 44). The wiki's note on episode 67 says his costume appears to reuse
+ * Viserys's, sigil included; it is barely visible on screen and shown in
+ * publicity photos. The collar and the centre parting are drawn by eye.
+ * The show's alone. The dark tunic's sides are
  * hatched; the accent is the dragon.
  */
 const SILVER_HAIR: Stroke[] = [

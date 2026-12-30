@@ -6,14 +6,14 @@ import {
 } from '~/data/art/stroke'
 import { circle } from '~/lib/svg/primitives'
 
-import { CHAPTER_ONE_DRAWINGS } from './chapter-one'
+import { CHAPTER_ONE_DRAWINGS, KITE_CAP } from './chapter-one'
 import { zevilArt } from './zevil'
 
 /** Records filed in earlier arcs whose drawing changes in Chimera Ant phase 2 (#1021): their stages only. */
 export const CHIMERA_ANT_RETURNING_DRAWINGS = {} satisfies Drawings
 
 /** Each first drawing without its shadow, to be laid on the ground. */
-const KITE_CAP = CHAPTER_ONE_DRAWINGS.kite.slice(0, -1)
+const KITE = CHAPTER_ONE_DRAWINGS.kite.slice(0, -1)
 const PONZU_HAT = zevilArt.ponzu.slice(0, -1)
 
 const GROUND: Stroke = { d: 'M4 150 H156', role: 'ambient', dashed: true }
@@ -56,7 +56,7 @@ export const chimeraAntReturningRedrawn: Redrawings = {
       episode: 82,
       chapter: 193,
       value: [
-        ...moved(KITE_CAP, 'translate(84 86) scale(0.8) translate(-76 -100)'),
+        ...moved(KITE, 'translate(24 2) scale(0.7)'),
         ...KITE_CARBINE,
         GROUND_LOW,
       ],
@@ -70,7 +70,7 @@ export const chimeraAntReturningRedrawn: Redrawings = {
       value: [
         ...moved(
           KITE_CAP,
-          'translate(84 120) rotate(26) scale(0.8) translate(-76 -100)',
+          'translate(84 120) rotate(26) scale(0.8) translate(-76 -56)',
         ),
         GROUND,
       ],

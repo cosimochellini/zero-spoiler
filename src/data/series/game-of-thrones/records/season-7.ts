@@ -113,6 +113,51 @@ export const season7: ThronesSaga = {
       ],
     },
     // #2561 end.
+    // #2570: the war in the south. Every fact is the show's alone, told at
+    // the record's gate or at its dated step.
+    // "Stormborn" (episode 62): Cersei gathers the lords of the Reach in the
+    // throne room, Randyll Tarly among them, and Jaime then meets Randyll
+    // alone (the episode's "In King's Landing"); Dickon is at court beside
+    // his father (Game of Thrones Wiki, Dickon Tarly). That he is Randyll's
+    // son and Sam's brother is shown in "Blood of My Blood" (56), at the
+    // Tarlys' table at Horn Hill, where no line read says his name.
+    'dickon-tarly': {
+      role: { it: 'Figlio di Randyll Tarly', en: 'Randyll Tarly’s son' },
+      log: {
+        it: 'È il figlio minore di Randyll Tarly e il fratello di Samwell Tarly. Ad Approdo del Re accompagna il padre alla corte della regina Cersei Lannister, che chiama a raccolta i lord dell’Altopiano. Jaime Lannister sbaglia il suo nome, e lui gli dice come si chiama.',
+        en: 'He is Randyll Tarly’s younger son and Samwell Tarly’s brother. In King’s Landing he comes with his father to the court of Queen Cersei Lannister, who has summoned the lords of the Reach. Jaime Lannister gets his name wrong, and he tells him what it is.',
+      },
+      status: [
+        { episode: 62, chapter: 344, source: 'episode', value: 'alive' },
+        // "Eastwatch" (episode 65): after the battle on the Goldroad he
+        // refuses to bend the knee beside his father, and Drogon burns them
+        // both at Daenerys's command (the episode's "In the Reach", and its
+        // Deaths).
+        { episode: 65, chapter: 344, source: 'episode', value: 'deceased' },
+      ],
+      affiliation: [
+        {
+          episode: 62,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Casa Tarly', en: 'House Tarly' },
+        },
+        // "The Queen's Justice" (episode 63): he rides with his father in the
+        // Lannister army that takes Highgarden (Game of Thrones Wiki, Dickon
+        // Tarly, citing the episode), the step his father's dossier files
+        // there (#2550).
+        {
+          episode: 63,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Casa Tarly, schierata con la regina Cersei',
+            en: 'House Tarly, fighting for Queen Cersei',
+          },
+        },
+      ],
+    },
+    // #2570 end.
   },
   entries: [
     // #2551: the seventh stage's places. Each is a place season 7 first
@@ -152,7 +197,7 @@ export const season7: ThronesSaga = {
     // episode's synopsis says only that Jon summons him. Italian: the name is
     // kept, as Italian Wikipedia's season-7 cast list writes it. Azure, not
     // the filed ivory: an ivory accent is lost against the ink at 56 px
-    // (#2201), and nothing he holds is red (#2562).
+    // (#2201), and the accented ring is silver, not red (#851, #2562).
     {
       id: 'ned-umber',
       kind: 'character',
@@ -221,6 +266,35 @@ export const season7: ThronesSaga = {
       visual: { art: 'rhaegar-targaryen', tint: 'wine' },
     },
     // #2561 end.
+    // #2570: the war in the south. The inventory is
+    // `docs/content-provenance/game-of-thrones-season-7-south.md`. Each
+    // record is the show's alone, and chapter 344 only orders it.
+    //
+    // "Stormborn" (episode 62): at Cersei's court Jaime takes him for
+    // "Rickard", "causing him to announce to both Jaime and the audience that
+    // he is in fact Dickon Tarly" (Game of Thrones Wiki, the episode's Behind
+    // the scenes, In King's Landing; reported speech, an owner check). His
+    // own page reports only the wrong name there, and puts his correction of
+    // a second wrong name, "Rickon", in "The Spoils of War" (64), the later
+    // point if the scene of 62 is found to give no name. He is first seen,
+    // unnamed, at Horn Hill in "Blood of My Blood" (56), a floor (the
+    // sixth stage's Dorne and Reach inventory, #1961). The books name him
+    // and never show him. Italian: the name is kept, as no Italian
+    // Wikipedia page or section has him.
+    {
+      id: 'dickon-tarly',
+      kind: 'character',
+      source: 'episode',
+      revealedAtEpisode: 62,
+      revealedAtChapter: 344,
+      name: { it: 'Dickon Tarly', en: 'Dickon Tarly' },
+      summary: {
+        it: 'Il figlio minore di Randyll Tarly, fratello di Samwell Tarly.',
+        en: 'Randyll Tarly’s younger son, Samwell Tarly’s brother.',
+      },
+      visual: { art: 'dickon-tarly', tint: 'green' },
+    },
+    // #2570 end.
   ],
 }
 
