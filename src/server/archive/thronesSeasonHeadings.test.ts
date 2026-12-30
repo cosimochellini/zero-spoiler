@@ -129,8 +129,8 @@ describe('the seventh season’s heading, before its first record', () => {
   // Season 7 is the show's alone (#2548) and files no record yet (#2549),
   // so the archive holds neither its heading nor its drawing, and a reader
   // anywhere past season 6 is still framed in it. The child that files the
-  // season's first record moves season 7 into `SEASONS` and `OPENINGS`
-  // (episode 61, chapter 344) and drops this block.
+  // season's first record drops this block; the steps are in
+  // `records/season-7.ts`.
   it('holds no season-7 heading, page or drawing', () => {
     expect(archive.arcs.map(({ id }) => id)).not.toContain('season-7')
     expect(archive.drawings['season-7']).toBeUndefined()

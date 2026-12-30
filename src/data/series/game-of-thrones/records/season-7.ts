@@ -18,11 +18,21 @@ import type { ThronesSaga, ThronesVocabulary } from './saga'
  * drawing in `../art/seasons.ts`, which the home page's frame draws (#1601);
  * the archive keeps it out until the season files its first record.
  *
- * That first record adds season 7 to the season tables of
- * `thronesSeasonHeadings.test.ts` (`SEASONS` by episode only, `OPENINGS` at
- * 61 and 344), `arcs.test.ts`, `seasonPages.test.ts` and
- * `seasonTiles.test.ts`, whose made-up seventh season it replaces, and drops
- * the "before its first record" block of the first (#2549).
+ * The child that files the season's first record also (#2549):
+ * - adds season 7 to `SEASONS` and `OPENINGS` (61 and 344) in
+ *   `src/server/archive/thronesSeasonHeadings.test.ts`. Its `SEASONS` row has
+ *   no chapter, so `SEASONS.flatMap` skips the chapter case for it and
+ *   chapter 344 stays season 6's. It drops that file's "before its first
+ *   record" block;
+ * - adds season 7 to `arcs.test.ts`, `seasonPages.test.ts` and
+ *   `seasonTiles.test.ts` in `src/server/archive`; in the last, the real
+ *   season replaces the made-up seventh one;
+ * - adds 7 to the seasons `src/server/seo/sitemap.test.ts` pins (`[1..6]`);
+ * - drops `season-7` from the `unfiled Game of Thrones seasons` test in
+ *   `src/data/series/index.test.ts`;
+ * - corrects "seasons 7 or 8, which have no page" in `currentOf`'s comment
+ *   in `src/server/archive/arcs.server.ts`;
+ * - deletes this paragraph.
  */
 export const season7: ThronesSaga = {
   name: { it: 'Stagione 7', en: 'Season 7' },
