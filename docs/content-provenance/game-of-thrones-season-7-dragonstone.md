@@ -75,3 +75,90 @@ episode, show only.
   "Eastwatch" (65): Beyond the Wall (#2567).
 - **The Loot Train** (64) and the Tarlys (65), where Qhono is also seen: the war
   in the south (#2570).
+
+## Relationships of the returning characters (#2613)
+
+Eleven characters filed before stage 7 get season-7 snapshots, all
+`source: 'episode'` at chapter 344, in the relationships file of the module that
+first filed each: Daenerys, Jon, Tyrion, Varys, Jorah and Theon in
+`season-1.relationships.ts`, Melisandre, Davos and Yara in
+`season-2.relationships.ts`, and Missandei and Grey Worm in
+`season-3.relationships.ts` (each file's `dragonstone7`). Every fact is from the
+Game of Thrones Wiki's episode pages of "Dragonstone" (61) to "The Dragon and
+the Wolf" (67), read through its API; no transcript, and no quote. New cards, by
+owner and episode (a card carried from the snapshot before is not listed):
+
+| Owner      | Episode | New cards                                                    |
+| ---------- | ------- | ------------------------------------------------------------ |
+| Daenerys   | 62      | Tyrion, Jon, Varys, Olenna, Yara                             |
+| Daenerys   | 63      | Jon, Tyrion, Yara (captured), Grey Worm (Casterly Rock)      |
+| Daenerys   | 64      | Jon (the caves), Tyrion, Drogon (the bolt), Jaime, Grey Worm |
+| Daenerys   | 65      | Jon, Jorah (back, healed), Tyrion, Dickon, Drogon            |
+| Daenerys   | 66      | Jon, Tyrion, Viserion, the Night King, Jorah                 |
+| Daenerys   | 67      | Jon (Lover), Cersei, Tyrion, Jorah                           |
+| Jon        | 63      | Daenerys, Tyrion, Davos                                      |
+| Jon        | 64      | Daenerys, Theon, Davos                                       |
+| Jon        | 65      | Daenerys, Jorah, Gendry, Tyrion, Davos                       |
+| Jon        | 66      | Daenerys, Jorah (Longclaw), Benjen, Beric, Gendry            |
+| Jon        | 67      | Daenerys (Lover), Cersei, Theon, Tyrion                      |
+| Tyrion     | 62      | Daenerys, Jon, Ellaria, Grey Worm                            |
+| Tyrion     | 63      | Jon, Daenerys, Grey Worm                                     |
+| Tyrion     | 64      | Daenerys, Jaime                                              |
+| Tyrion     | 65      | Daenerys, Jaime, Randyll, Varys, Davos                       |
+| Tyrion     | 66      | Daenerys                                                     |
+| Tyrion     | 67      | Cersei, Jaime, Daenerys, Jon                                 |
+| Varys      | 62      | Daenerys, Melisandre                                         |
+| Varys      | 63      | Melisandre, Ellaria                                          |
+| Varys      | 65      | Daenerys, Tyrion                                             |
+| Jorah      | 62      | Samwell (the cure)                                           |
+| Jorah      | 63      | Samwell                                                      |
+| Jorah      | 65      | Daenerys, Jon, Thoros                                        |
+| Jorah      | 66      | Daenerys, Jon, Thoros, Jeor                                  |
+| Jorah      | 67      | Daenerys                                                     |
+| Theon      | 62      | Yara, Euron                                                  |
+| Theon      | 64      | Jon                                                          |
+| Theon      | 67      | Jon, Yara, Euron                                             |
+| Melisandre | 62      | Daenerys, Varys, Jon                                         |
+| Melisandre | 63      | Varys                                                        |
+| Davos      | 63      | Jon, Daenerys, Missandei                                     |
+| Davos      | 64      | Jon, Missandei                                               |
+| Davos      | 65      | Gendry, Jon, Tyrion                                          |
+| Davos      | 66      | Gendry, Jon                                                  |
+| Yara       | 62      | Euron, Theon, Ellaria, Daenerys                              |
+| Yara       | 63      | Euron, Cersei, Ellaria                                       |
+| Missandei  | 62      | Grey Worm, Daenerys                                          |
+| Missandei  | 64      | Grey Worm, Jon, Davos                                        |
+| Grey Worm  | 62      | Missandei, Tyrion                                            |
+| Grey Worm  | 63      | Tyrion, Euron                                                |
+
+The Dragonstone row of `STAGE_7_GROUPS` lists the eleven, and
+`thronesSeason7DragonstoneRelationships.test.ts` checks each new card, in both
+locales, closed at its episode − 1 and open at it, with its type, kept off the
+books' pages, and every page's people from each snapshot to the next. A book
+reader sees none of it.
+
+Each card opens no earlier than both records and the fact it states, and none is
+later than 67. A snapshot is the whole page, so a card left out of a later
+snapshot leaves the page there. Choices and omissions:
+
+- **Episode 61** adds no card to these owners: the landing on Dragonstone
+  changes no pair, and Jon's Winterfell council is the North's (#2615).
+- **Jon's cards on Sansa, Arya and Bran** are the North's (#2615), and so are
+  Jon's snapshots at Winterfell (61, 62) and his cards on Lyanna and Rhaegar
+  at 67. Jon's Dragonstone snapshots (63 on) carry his season-6 card on Sansa to
+  64, and his 67 snapshot holds four cards, leaving room for the North's.
+- **Olenna** leaves Daenerys's page at 63 and Varys's at 63, where she dies at
+  Highgarden; no owner here learns of her death on screen before 64, and no card
+  tells it.
+- **Grazdan** leaves Missandei's and Grey Worm's pages at 62, and Daario
+  Tyrion's at 62 and Daenerys's at 62, for the five-card cap.
+- **Tyene and Nymeria Sand** are the books' records alone, so no card names
+  them; Ellaria's cards say "Ellaria" or "her".
+- **Harrag, Qhono and Archmaester Ebrose** have no record. The captain Theon
+  beats at 67 is "the captain who calls him a coward".
+- **Jon's parentage** is not on any card here: Bran tells it at Winterfell at 67
+  (the North's). Theon's card on Jon calls him "Eddard's bastard" at 64 and
+  drops it at 67.
+- **The Goldroad** has no record, so the battle at 64 stays unnamed.
+- **Grey Worm and Missandei at 67** (the Unsullied before King's Landing, the
+  delegation at the Dragonpit) change no pair, and add no card.
