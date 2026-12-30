@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
-import type { DRAWINGS } from '~/data/series/game-of-thrones/art'
+import { DRAWINGS, REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import { season7 } from '~/data/series/game-of-thrones/records/season-7'
 import type { Entity } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
@@ -309,4 +309,59 @@ describe('the season’s leads', () => {
       ]),
     )
   })
+})
+
+describe('the new records’ drawings', () => {
+  it.each(RECORDS)('draws $id with its own drawing', ({ id }) => {
+    // A drawing no other record shares: not the placeholder bust (#2571).
+    const sharers = Object.entries(DRAWINGS)
+      .filter(([sharer, strokes]) => sharer !== id && strokes === DRAWINGS[id])
+      .map(([sharer]) => sharer)
+
+    expect(sharers).toStrictEqual([])
+  })
+
+  // Dickon's standard burns with him in "Eastwatch" (65), his one stage,
+  // the show's alone (#2571).
+  const STAGES: { death: number; gate: number; id: keyof typeof DRAWINGS }[] = [
+    { id: 'dickon-tarly', gate: 62, death: 65 },
+  ]
+
+  it.each(STAGES)(
+    'files $id’s one drawing stage at $death, the show’s alone',
+    ({ id, death }) => {
+      expect(
+        REDRAWINGS[id]?.map(({ episode, chapter, source }) => ({
+          episode,
+          chapter,
+          source,
+        })),
+      ).toStrictEqual([{ episode: death, chapter: ORDER, source: 'episode' }])
+    },
+  )
+
+  it.each(STAGES)(
+    'changes $id’s drawing at $death, not one episode before',
+    ({ id, gate, death }) => {
+      const strokes = (count: number): unknown =>
+        drawingOf(character(id), reader('episode', count)).strokes
+
+      expect(strokes(gate)).toStrictEqual(DRAWINGS[id])
+      expect(strokes(death - 1)).toStrictEqual(DRAWINGS[id])
+      expect(strokes(death)).toStrictEqual(REDRAWINGS[id]?.[0]?.value)
+      expect(strokes(death)).not.toStrictEqual(DRAWINGS[id])
+    },
+  )
+
+  it.each(STAGES)(
+    'never shows $id’s stage to a reader of the books',
+    ({ id }) => {
+      expect(
+        drawingOf(
+          character(id),
+          reader('chapter', archive.series.chapterCeiling),
+        ).strokes,
+      ).not.toStrictEqual(REDRAWINGS[id]?.[0]?.value)
+    },
+  )
 })

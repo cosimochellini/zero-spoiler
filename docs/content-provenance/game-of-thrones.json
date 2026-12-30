@@ -11686,14 +11686,15 @@
   "weyland": {
     "sources": [
       "https://gameofthrones.fandom.com/wiki/Weyland",
-      "https://gameofthrones.fandom.com/wiki/Dragonstone_(episode)"
+      "https://gameofthrones.fandom.com/wiki/Dragonstone_(episode)",
+      "https://gameofthrones.fandom.com/wiki/Order_of_Maesters"
     ],
     "unverified": [
       "Show gate 61, \"Dragonstone\", his one scene: over his body the archmaester says \"Maester Weyland. A drinker's liver if ever I saw one\" (Game of Thrones Wiki, Weyland, quote cited to the episode). The episode's \"In Oldtown\" says only that Sam helps dissect a corpse (narration), and its notes call him \"Maester Weyland\". He is seen only dead, filed under the owner's ruling that a corpse named on screen counts as a character (2026-12-30, #2601); the Oldtown inventory (#2564) had omitted him as a bit part with that owner check. The episode was not viewed; show facts come from the Game of Thrones Wiki, read through its API and pinned in sources.json (#2601).",
       "Show only: the books have no Weyland (the episode's notes). Chapter 344 only orders the record.",
       "Log: the dissection and the archmaester's judgement that drink killed him (Weyland). The archmaester is not filed, so no text names him.",
       "Italian: the name is kept: no Italian Wikipedia page or section has him, and its season-7 episode list does not name him.",
-      "Drawing: the placeholder bust until #2565 draws him."
+      "Drawing (#2565): his body under a sheet on the dissecting table in 3/4, a maester's chain of square links across the chest. The sheet keeps the dissection out of sight. The table, the sheet and the chain on the body are drawn by eye; the chain follows the Order of Maesters page, which says a maester wears his at all times and gives the Order's sigil as a golden chain of square links. No frame viewed. Tint yellow, the Order's gold, not the filed ivory, which is lost against the ink at 56 px (#2201)."
     ]
   },
   "sally": {
@@ -11709,7 +11710,7 @@
       "Show only: the books have no Sally (her page, In the books). Chapter 344 only orders the record.",
       "Log: the farm in the Riverlands, Arya's claim that Sandor is a Tully knight, the night's shelter and the robbery the next morning are the episode's synopsis; her dead mother is her page's Background section (GOT403), and the rabbit stew the farmer's line her page quotes.",
       "Italian: the name is kept, as Italian Wikipedia's season-4 cast list writes it (\"Sally\"); no page or section has her.",
-      "Drawing: the placeholder bust until #2568 draws her, her death at 61 included (waived in coverage.json until then). Her season-4 story waits for #2605."
+      "Drawing (#2568): a pot of rabbit stew, steaming, a ladle in it, for the farmer's line at 33 (Sally, quote); the pot, its feet and the ladle are drawn by eye, no frame viewed. Death stage at 61, \"Dragonstone\": the same pot cold and empty, snow on its rim and falling around it, for the farmhouse found in the snow and the burial (the episode's \"In the Riverlands\"); how she dies is not drawn. Her season-4 story waits for #2605."
     ]
   },
   "henk": {
@@ -11754,7 +11755,8 @@
       "https://gameofthrones.fandom.com/wiki/The_Queen's_Justice",
       "https://gameofthrones.fandom.com/wiki/The_Spoils_of_War",
       "https://gameofthrones.fandom.com/wiki/Eastwatch",
-      "https://gameofthrones.fandom.com/wiki/Eastwatch/Appearances"
+      "https://gameofthrones.fandom.com/wiki/Eastwatch/Appearances",
+      "https://gameofthrones.fandom.com/wiki/House_Tarly"
     ],
     "unverified": [
       "Show gate 62, \"Stormborn\": the episode's Behind the scenes (In King's Landing) says that Jaime, not recognising him, asks if his name is \"Rickard\", \"causing him to announce to both Jaime and the audience that he is in fact Dickon Tarly\" (reported speech, owner check). His own page reports only the wrong name in 62, and has him correct a second wrong name, \"Rickon\", on the ride from Highgarden in \"The Spoils of War\" (64), which 64's notes confirm; 64 is the later point if the scene of 62 gives no name. The season-6 Dorne and Reach inventory (#1961) had him named first in \"Eastwatch\" (65), where Daenerys sentences him. No page read quotes the line of 62. The episodes were not viewed; show facts come from the Game of Thrones Wiki, read through its API and pinned in sources.json (#2570).",
@@ -11763,7 +11765,7 @@
       "Status: deceased at 65, \"Eastwatch\": he refuses to bend the knee with his father and Drogon burns them both (the episode's \"In the Reach\" and Deaths). Chapter 344 pinned.",
       "Affiliation: House Tarly at 62; \"House Tarly, fighting for Queen Cersei\" at 63, \"The Queen's Justice\", where he rides with his father in the Lannister army that takes Highgarden (Dickon Tarly, citing the episode), the same step and text as his father's there (#2550). Chapter 344 pinned.",
       "Italian: the name is kept; no Italian Wikipedia page or section has him.",
-      "Drawing: the placeholder bust until #2571 draws him, and his death drawing waits for it too (coverage.json)."
+      "Drawing (#2571): the standard of House Tarly hung from its crossbar, with the house's striding huntsman drawing his bow (House Tarly: \"a red huntsman drawing his bow on a green field\"; the season-7 Tarly shields carry it). Nothing of his own is singled out at 62, so the sigil stands in. The standard, its dagged hem and the huntsman's pose are drawn by eye; no frame viewed. The accent is the bow in the record's green, not the sigil's red (#851). Death stage at 65, \"Eastwatch\": the same standard burnt off below the huntsman, ash falling, for Drogon's fire; distinct from his father's empty antlers, and how he dies is not drawn."
     ]
   },
   "eddie": {
