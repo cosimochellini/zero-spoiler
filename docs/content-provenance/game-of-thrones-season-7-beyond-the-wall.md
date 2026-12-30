@@ -42,9 +42,9 @@ Counts: 0 filed, 0 pending, the rest omitted or other groups'.
 
 ## Filed
 
-None. Every named character the group's scenes show is filed already. The new
-faces of the wight hunt, Eastwatch and the Wall's fall have no name of their own
-on the pages read.
+None. Every named character the group's scenes show is filed already, apart from
+Sally (see Omitted). The new faces of the wight hunt, Eastwatch and the Wall's
+fall have no name of their own on the pages read.
 
 ## Pending
 
@@ -82,9 +82,9 @@ None.
   the episode's Quotes give no line from the farmhouse. Her one naming is stage
   4's, where the Arya and the Hound inventory (#1750) omitted her as a bit part
   with an owner check. The named-corpse ruling makes her corpse a sighting, but
-  no line of 61 says her name, so this stage gives her no gate. Owner check:
-  file her at 33, show only, if the farmer's household should have a record.
-  That gate is the fourth stage's, not this one's.
+  no quoted line of 61 on the pages read says her name, so this stage gives her
+  no gate. Owner check: file her at 33, show only, if the farmer's household
+  should have a record. That gate is the fourth stage's, not this one's.
 - **Only mentioned on the hunt:** Mance Rayder, Jeor Mormont and the mutineers
   of Craster's Keep (66), and the rest of the histories in the synopses and
   notes.

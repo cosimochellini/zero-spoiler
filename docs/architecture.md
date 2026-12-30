@@ -807,10 +807,10 @@ its only unfiled named newcomer, stays pending: no page read shows his name said
 aloud or in a caption. Its inventory is
 `docs/content-provenance/game-of-thrones-season-7-kings-landing.md`.
 
-Its Beyond the Wall group (#2567) files no new character. The wight hunt's named
-members, Eastwatch's people, the Night King and Viserion are filed already; the
-hunt's captured wight and the White Walkers of 66 and 67 have no name of their
-own. Its inventory is
+Its Beyond the Wall group (#2567) files no new character. The wight hunt's and
+Eastwatch's named characters, the Night King and Viserion are filed already; the
+garrison, the hunt's captured wight and the White Walkers of 66 and 67 have no
+name of their own. Its inventory is
 `docs/content-provenance/game-of-thrones-season-7-beyond-the-wall.md`.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
